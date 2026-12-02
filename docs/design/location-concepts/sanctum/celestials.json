@@ -1,0 +1,386 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Celestials",
+  "location": "The silver vowel chapel",
+  "line": "a celestial choir guards a wind organ built into a temple ridge",
+  "signs": "five ranks of silver organ pipes, white feather engravings, cream hymn cloths",
+  "lair": "a winged choir apse framed by the organ's iridescent throat",
+  "biome": "hills",
+  "mapLook": "five rows of long silver pipes within white temple wings",
+  "lean": 3,
+  "enemies": [
+    "Celestials",
+    "Spirits",
+    "Gargoyles",
+    "Inquisitors"
+  ],
+  "rooms": [
+    {
+      "name": "Gapped octave",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, five short pipe tips stand apart in a rear arc of high arched masonry.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Hanging note porch",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, narrow letter-shaped bronze badges hang from white pleated pennants under a pale roof.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Throat edit room",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, half a plate of scored pipes is fixed before a bright plaster wall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Half-shell stair",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, hollow ends of pale horn pipes point upward from a row of gently curved temple steps.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Wind hood walk",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, open-woven intake hoods float on hooks below an angled copper roof.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Choir list wall",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, fine tablet slots hold white numbered choir masks by their backs.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Countervoice garden",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, five narrow shell-shaped pavilions angle inward around the exposed shrine altar.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Cream pinion canopy",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, the lower edge of the shade is embroidered with a broad pattern of cream feathers.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Pipe bed square",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a dry geometric water bed holds silver pipe joints arranged as lilies.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Silent upper register",
+      "look": "The walking ground is even green marble, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, dull brass levers in a pale central rear frame face down into a group of small pipe elbows.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Choir throat",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, the organ's gilded oval throat crowns a flight of white apse plates over chests of votive discs. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Last breath wall",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, ranks of silver pipes line an open wall with blue hymn parcels and clipped winged fittings. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Vowel tip saucer",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a narrow hammered electrum saucer balanced upside down on a painted cone. With thin gilt or ivory ornamental edges and an embossed three upright silver organ reeds, side-on facing left.",
+      "opened": "the saucer upright on its cone holding five copper coins. The tip saucer keeps its finish, base, height and left-facing side view, with an embossed three upright silver organ reeds visible.",
+      "skills": [
+        "Negotiation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Vowel wedged sledge",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a low goods sledge in faded cream felt with an immovable-looking standing cargo bundle. With thin gilt or ivory ornamental edges and an embossed three upright silver organ reeds, side-on facing left.",
+      "opened": "the cargo wrap split along its top to reveal a closed lidded travel box. The wedged sledge keeps its finish, base, height and left-facing side view, with an embossed three upright silver organ reeds visible.",
+      "skills": [
+        "Athletics",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Vowel tired bearer",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman crouching beneath a small hammered electrum handcart upright on one wheel with head hidden by a cloth veil. Clothing in cream felt with a small fabric patch shaped as three upright silver organ reeds, side-on toward the left.",
+      "opened": "the crouched adult woman with one bare hand showing against the same cart at shoulder height. The same adult woman keeps the cream felt with a small fabric patch shaped as three upright silver organ reeds and the same side-on stance facing left.",
+      "skills": [
+        "Athletics",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Vowel defeated handler",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man kneeling with back three-quarters turned, in a broad cream felt shoulder cape. Clothing in cream felt with a small fabric patch shaped as three upright silver organ reeds, side-on toward the left.",
+      "opened": "the same kneeling adult man holding bound wrists low in front. The same adult man keeps the cream felt with a small fabric patch shaped as three upright silver organ reeds and the same side-on stance facing left.",
+      "skills": [
+        "Animal Handling",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Vowel joint pearl",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "small",
+      "look": "a white joint-shaped stone balanced tightly between paired iron pads. With thin gilt or ivory ornamental edges and an embossed three upright silver organ reeds, side-on facing left.",
+      "opened": "the white joint cracked and one polished pearl removed from its hollow. The joint pearl keeps its finish, base, height and left-facing side view, with an embossed three upright silver organ reeds visible.",
+      "skills": [
+        "Mining",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Vowel wax apron pocket",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "look": "a folded shop apron standing alone in a stiff triangle around a narrow hammered electrum board. With thin gilt or ivory ornamental edges and an embossed three upright silver organ reeds, side-on facing left.",
+      "opened": "three apron flaps spread over the board displaying bundles of votive discs. The wax apron pocket keeps its finish, base, height and left-facing side view, with an embossed three upright silver organ reeds visible.",
+      "skills": [
+        "Crafting",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Vowel dose bladder case",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a narrow pressed cream felt envelope with a stiff round bulge near the top. With thin gilt or ivory ornamental edges and an embossed three upright silver organ reeds, side-on facing left.",
+      "opened": "the envelope corners peeled back with a cleanly bound red dose vial inside. The dose bladder case keeps its finish, base, height and left-facing side view, with an embossed three upright silver organ reeds visible.",
+      "skills": [
+        "Alchemy",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Vowel warming block",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "small",
+      "look": "a folded packet of cream felt around a flat hammered electrum block with round feet. With thin gilt or ivory ornamental edges and an embossed three upright silver organ reeds, side-on facing left.",
+      "opened": "the same block with the top layer folded back to show spare cloth pads. The warming block keeps its finish, base, height and left-facing side view, with an embossed three upright silver organ reeds visible.",
+      "skills": [
+        "Doctor",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Vowel sharp fan",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "an open fan of chipped hammered electrum vanes in a low turning cradle. With thin gilt or ivory ornamental edges and an embossed three upright silver organ reeds, side-on facing left.",
+      "opened": "the fan folded into a narrow stack with the sharp edges enclosed. The sharp fan keeps its finish, base, height and left-facing side view, with an embossed three upright silver organ reeds visible.",
+      "skills": [
+        "Ranged",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Vowel picked-bristle quiver",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a flared hammered electrum quiver attached to a weighted foot, with its mouth hidden by a bristle wreath. With thin gilt or ivory ornamental edges and an embossed three upright silver organ reeds, side-on facing left.",
+      "opened": "the bristle wreath pulled aside to show upright practice arrows and spare fletching. The picked-bristle quiver keeps its finish, base, height and left-facing side view, with an embossed three upright silver organ reeds visible.",
+      "skills": [
+        "Ranged",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Vowel bad salt table",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a short green copper table with overgrown salt cakes in its rimmed recesses. With thin gilt or ivory ornamental edges and an embossed three upright silver organ reeds, side-on facing left.",
+      "opened": "the same table with the salt cakes stacked under a clean thick lid. The bad salt table keeps its finish, base, height and left-facing side view, with an embossed three upright silver organ reeds visible.",
+      "skills": [
+        "Cooking",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Vowel sliding wicket",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a stand-alone frame of hammered electrum with its single panel drawn across. With thin gilt or ivory ornamental edges and an embossed three upright silver organ reeds, side-on facing left.",
+      "opened": "the panel slid fully to one side inside the same frame. The sliding wicket keeps its finish, base, height and left-facing side view, with an embossed three upright silver organ reeds visible.",
+      "skills": [
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Vowel sour vial rack",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "small",
+      "look": "a low hammered electrum tray with tall purple vials and warped open caps. With thin gilt or ivory ornamental edges and an embossed three upright silver organ reeds, side-on facing left.",
+      "opened": "the same vials with solid hammered electrum caps pushed down. The sour vial rack keeps its finish, base, height and left-facing side view, with an embossed three upright silver organ reeds visible.",
+      "skills": [
+        "Alchemy",
+        "Doctor"
+      ]
+    }
+  ]
+}

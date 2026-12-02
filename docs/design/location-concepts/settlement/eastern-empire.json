@@ -1,0 +1,386 @@
+{
+  "locationType": "Settlement",
+  "enemy": "Eastern Empire",
+  "location": "The silk census ward",
+  "line": "imperial census officials control a village built around a striped silk market",
+  "signs": "paper resident tabs, open dye frames, tiled blue foot baths",
+  "lair": "the tally inn theater with colored taxpayer ribbons hanging from the balconies",
+  "biome": "riverlands",
+  "mapLook": "neat blue roof rows around a long striped silk market",
+  "lean": 3,
+  "enemies": [
+    "Eastern Empire",
+    "Soldiers",
+    "Inquisitors",
+    "Constructs"
+  ],
+  "rooms": [
+    {
+      "name": "Slate enrolment",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, polished gray resident plaques hang by blue cords above glimmering low steps.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Housecloth run",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, angular blue awnings shade a row of crisp paper residencies pinned to squares.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Traveler's wash",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, walled porcelain wash troughs stand one after the other under a low roof.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Dyer crossroads",
+      "look": "The walking ground is broad sandstone tiles, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, flat folds of color hang upright on tall frames staggered across a courtyard.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Census-school veranda",
+      "look": "The walking ground is weathered oak planks, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, low square desks hold blank counting boards against a long narrow gallery.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Blue ankle room",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, shallow blue foot baths form raised alcoves along a painted inn wall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Residency gnomons",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, four-height sticks frame individual miniature door models in a market square.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Dye wheel porch",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two broad stain-marked wheels overlap under an upturned shingle roof.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Silk hearth alley",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, rounded chimney shoulders and bolts of dry white cloth look onto a gap between two houses.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Coat stamp room",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, rectangular cotton backings are hung over tiled benches behind a light screen.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Tally inn theater",
+      "look": "The walking ground is pale ash parquet, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, colored taxpayer ribbons fall from three balconies above bolts of tax silk and counters. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Silk inspection square",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, widely clipped silk rectangles form a hanging rectangle around surplus blue display drums. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Census tip saucer",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a narrow blue cloisonné saucer balanced upside down on a painted cone. With clean parallel bands of dye or paint and a painted blue striped paper tab, side-on facing left.",
+      "opened": "the saucer upright on its cone holding five copper coins. The tip saucer keeps its finish, base, height and left-facing side view, with a painted blue striped paper tab visible.",
+      "skills": [
+        "Negotiation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Census blank crown case",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a round crown display with empty hooks above a thick sloping base. With clean parallel bands of dye or paint and a painted blue striped paper tab, side-on facing left.",
+      "opened": "the sloping base revolved, presenting a squat closed box in a deep wedge recess. The blank crown case keeps its finish, base, height and left-facing side view, with a painted blue striped paper tab visible.",
+      "skills": [
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Census unpaid loader",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man in layered blue cotton with a square empty basket held at the hip, face turned away. Clothing in blue cotton with a small fabric patch shaped as blue striped paper tab, side-on toward the left.",
+      "opened": "the same adult man turning the empty basket to the left and gesturing with the free hand. The same adult man keeps the blue cotton with a small fabric patch shaped as blue striped paper tab and the same side-on stance facing left.",
+      "skills": [
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Census failed counterfeiter",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman on one knee behind an empty blue cloisonné plate propped vertically, high collar covering jaw. Clothing in blue cotton with a small fabric patch shaped as blue striped paper tab, side-on toward the left.",
+      "opened": "the kneeling adult woman with the blue cloisonné plate leaned against their knee and wrists loosely tied in front. The same adult woman keeps the blue cotton with a small fabric patch shaped as blue striped paper tab and the same side-on stance facing left.",
+      "skills": [
+        "Artistry",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Census salt dendrite",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a forked salt specimen pressed into a short blue cloisonné frame. With clean parallel bands of dye or paint and a painted blue striped paper tab, side-on facing left.",
+      "opened": "one prismatic fork missing and the fracture clean. The salt dendrite keeps its finish, base, height and left-facing side view, with a painted blue striped paper tab visible.",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Census nested tray trolley",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "an upright two-wheeled frame with four trays fitted flat across the front like shutters. With clean parallel bands of dye or paint and a painted blue striped paper tab, side-on facing left.",
+      "opened": "the trays all pivoted to the left with plain wares in each. The nested tray trolley keeps its finish, base, height and left-facing side view, with a painted blue striped paper tab visible.",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Census charm muzzle",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a blue cloisonné model animal head with its mouth shut and a blue cotton throat wrap. With clean parallel bands of dye or paint and a painted blue striped paper tab, side-on facing left.",
+      "opened": "the jaw hinged open around a carved protective charm. The charm muzzle keeps its finish, base, height and left-facing side view, with a painted blue striped paper tab visible.",
+      "skills": [
+        "Animal Handling",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Census angled berry stone",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "small",
+      "look": "a grooved blue cloisonné wedge with faded berry-deep lines and rolled clean cloths. With clean parallel bands of dye or paint and a painted blue striped paper tab, side-on facing left.",
+      "opened": "one groove wet and purple beside a short clean stone pestle. The angled berry stone keeps its finish, base, height and left-facing side view, with a painted blue striped paper tab visible.",
+      "skills": [
+        "Nature",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Census rolling weight",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "large",
+      "look": "a broad blue cloisonné roller half out of its short stand, its handle bent. With clean parallel bands of dye or paint and a painted blue striped paper tab, side-on facing left.",
+      "opened": "the roller set back level between the two stops. The rolling weight keeps its finish, base, height and left-facing side view, with a painted blue striped paper tab visible.",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Census support sleeve press",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a small blue cloisonné press with two curly fingers holding worn sleeve braces. With clean parallel bands of dye or paint and a painted blue striped paper tab, side-on facing left.",
+      "opened": "the curly fingers unfolded to expose fitted fresh braces at the sides. The support sleeve press keeps its finish, base, height and left-facing side view, with a painted blue striped paper tab visible.",
+      "skills": [
+        "Smithing",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Census salt cure stack",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a short rack of open blue cloisonné soaking pans with dark crystalline scum. With clean parallel bands of dye or paint and a painted blue striped paper tab, side-on facing left.",
+      "opened": "the pans nested mouth to mouth with a plug through their loops. The salt cure stack keeps its finish, base, height and left-facing side view, with a painted blue striped paper tab visible.",
+      "skills": [
+        "Cooking",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Census braid-drop barrier",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a tall pair of bronze poles with a fitted row of plaited rope loops across a swaying blue cotton panel. With clean parallel bands of dye or paint and a painted blue striped paper tab, side-on facing left.",
+      "opened": "the rope loops gathered and the blue cotton panel folded neatly into a lower rail slot. The braid-drop barrier keeps its finish, base, height and left-facing side view, with a painted blue striped paper tab visible.",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Census sour vial rack",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "small",
+      "look": "a low blue cloisonné tray with tall purple vials and warped open caps. With clean parallel bands of dye or paint and a painted blue striped paper tab, side-on facing left.",
+      "opened": "the same vials with solid blue cloisonné caps pushed down. The sour vial rack keeps its finish, base, height and left-facing side view, with a painted blue striped paper tab visible.",
+      "skills": [
+        "Alchemy",
+        "Doctor"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "locationType": "Caves / Undercity",
+  "enemy": "Golems",
+  "location": "The cast-bone ossuary",
+  "line": "a buried mortuary works where pale clay bodies stand in duplicate niches",
+  "signs": "half-mask casts, buff ceramic vertebrae, white slumped kiln racks",
+  "lair": "an unfinished giant head mould faces a stepped clay drying court",
+  "biome": "mountains",
+  "mapLook": "pale stacked body moulds under grey rock",
+  "lean": 3,
+  "enemies": [
+    "Golems",
+    "Constructs",
+    "Skeletons",
+    "Dragon Throne"
+  ],
+  "rooms": [
+    {
+      "name": "Vertebrae tunnel",
+      "look": "The walking ground is flat matte fired-clay bricks, running edge to edge to the bottom. Beyond its far edge, pale spine blocks frame a rectangular entry",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Barrier",
+        "Deadfall",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Head case bay",
+      "look": "The walking ground is flat wide silt-pressed floor tiles, running edge to edge to the bottom. Beyond its far edge, rows of pale skull casts stare toward the rear shadows",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Slipped clay packet store",
+      "look": "The walking ground is flat wide silt-pressed floor tiles, running edge to edge to the bottom. Beyond its far edge, tapered brick stacks turn toward cream ceramic sills",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Throat cast floor",
+      "look": "The walking ground is flat wide silt-pressed floor tiles, running edge to edge to the bottom. Beyond its far edge, an oblique giant neck mould anchors the back",
+      "cover": "indoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cracked forefoot",
+      "look": "The walking ground is flat matte fired-clay bricks, running edge to edge to the bottom. Beyond its far edge, two massive toes tilt out across a far rubble slope",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Barrier",
+        "Deadfall",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Drying thigh shroud",
+      "look": "The walking ground is flat wide silt-pressed floor tiles, running edge to edge to the bottom. Beyond its far edge, curved heavy moulds tower above squared seats",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cast-bone slide pit",
+      "look": "The walking ground is flat wide silt-pressed floor tiles, running edge to edge to the bottom. Beyond its far edge, a sunken recess is piled with broken false vertebrae",
+      "cover": "indoor",
+      "curioTypes": [
+        "Deadfall",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Handcast shelf",
+      "look": "The walking ground is flat wide silt-pressed floor tiles, running edge to edge to the bottom. Beyond its far edge, stubby hands sit upright in a narrowing grid",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Slip washer's nook",
+      "look": "The walking ground is flat wide silt-pressed floor tiles, running edge to edge to the bottom. Beyond its far edge, pale glazing jugs lean above a large carved bench",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Marl chalk arch",
+      "look": "The walking ground is flat wide silt-pressed floor tiles, running edge to edge to the bottom. Beyond its far edge, silver-grey chalk slabs border a low kiln light",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Unfinished head",
+      "look": "The walking ground is flat wide silt-pressed floor tiles, running edge to edge to the bottom. Beyond its far edge, a giant half head mould faces two broad tiers of clay stands",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Rib bracket gallery",
+      "look": "The walking ground is flat wide silt-pressed floor tiles, running edge to edge to the bottom. Beyond its far edge, parallel ceramic ribs arch out from the rear",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Cast-bone shares",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a fat vertebra mug holding ceramic samples and iron weigh coins",
+      "opened": "the same mug lowered open beside both kinds of sorted goods",
+      "skills": [
+        "Mining",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Head shell half",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a small two-piece clay cast of a blank mask with heavy latches",
+      "opened": "the same clay pieces separated around a hermetically boxed lootbox",
+      "skills": [
+        "Crafting",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Kiln hand seal",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a green ceramic wrist stamp fused into its mould",
+      "opened": "the same stamp tilted loose onto the left mould rim",
+      "skills": [
+        "Artistry",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Clay balm wash",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a broad shallow clay pot resting against white folded linen",
+      "opened": "the same pot open with the linen unfolded beside its rim",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Marl knee hinge",
+      "type": "Deadfall",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a small unbalanced clay hinge tacked in a floor stand",
+      "opened": "the same hinge rotated together into its stand",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Grey bone finger bracer",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a ceramic hand form holding protective graphite cloth and split copper bands",
+      "opened": "the same bands unclipped and laid near the mould",
+      "skills": [
+        "Tailoring",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Kiln throat flagon",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a cylindrical jar full of salt crust and old dark kilning water",
+      "opened": "the same jar closed with a thin pale mould lid",
+      "skills": [
+        "Alchemy",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Shoulder cast leaf",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a self-standing pale shoulder form folded across a low ceramic gate",
+      "opened": "the same shoulder cast swung up into its frame",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Mould carrier settling a load",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain brick-colored apron over a shirt, face turned aside, standing in three-quarter back view with a hand resting on an empty half-head case",
+      "opened": "the same empty half-head case on its original spot after the traveller has left",
+      "skills": [
+        "Crafting",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Slip painter behind a casting bench",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a dusty brown tunic, seated against a half-buried marl bucket with the face turned aside",
+      "opened": "the same adult man in a dusty brown tunic kneels upright at the same half-buried marl bucket, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Mining",
+        "Intimidation"
+      ]
+    }
+  ]
+}

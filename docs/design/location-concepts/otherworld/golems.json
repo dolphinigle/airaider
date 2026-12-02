@@ -1,0 +1,386 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Golems",
+  "location": "The quarry of missing shapes",
+  "line": "golems guard a city of cutouts and the negative space left by departed stone giants",
+  "signs": "white chalk outlines, unmarked terracotta frames, bright void seams",
+  "lair": "a suspended mold showing an empty golem shape as tall as the tower",
+  "biome": "desert",
+  "mapLook": "squared cutout city of pearl plaster and tall negative silhouettes",
+  "lean": 1,
+  "enemies": [
+    "Golems",
+    "Constructs",
+    "Eldritch",
+    "Gargoyles"
+  ],
+  "rooms": [
+    {
+      "name": "Empty weight",
+      "look": "The walking ground is packed fine sand, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a square freestanding block has the cutout of a weight shape turning on an off-center axis.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Noon seam",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, pale vertical joints in a thick ceramic backup glow white under a chipped roof beam.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Arms without hands",
+      "look": "The walking ground is level bone-white terrazzo, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, rows of open arm outlines ascend a white wall past many empty broad-nosed shelves.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Missing ring yard",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, cutout rings bracket rectangles of sky in stepped choices over gray upright plates.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Block mold shouldering",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, three open shelves hold negative shapes of hollow carved blocks below a heavy canopy.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "White pocket hall",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two groups of unmarked terracotta pockets run into each other at the ceiling's corner.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Bare interlace",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a pair of cut-brick wall diagrams show another distinct pattern through each opening.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Hole watch",
+      "look": "The walking ground is packed fine sand, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, square long slots in a pale overhead shade are oriented to resemble a tired stone face.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Low pressure line",
+      "look": "The walking ground is broad sandstone tiles, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, carved pressure marks stand in bent frames behind a pair of free-standing knee shapes.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Joining rig",
+      "look": "The walking ground is seamless cold iron plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, thick block frames held on adjustable rails fit around the void of a great shoulder joint.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Golem absence",
+      "look": "The walking ground is level bone-white terrazzo, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a vast suspended empty golem outline is encircled by tribute molds and half-filled casting cups. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Lower hole throne",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a squared brass gate cutout is nested in an immense white casting frame above collected form blocks. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Voidmold tax handle",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a short patched ceramic staff stood upright in a round foot, its cap tied with broad flax webbing. With an unusually pale inner seam and a deep saturated outer color and an inlaid white cutout hands, side-on facing left.",
+      "opened": "the cap lifted above a sheaf of coins in the split handle. The tax handle keeps its finish, base, height and left-facing side view, with an inlaid white cutout hands visible.",
+      "skills": [
+        "Lore",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Voidmold lift locker",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a low patched ceramic locker with a vertical sliding face. With an unusually pale inner seam and a deep saturated outer color and an inlaid white cutout hands, side-on facing left.",
+      "opened": "the face caught at the top, a closed lockbox inside. The lift locker keeps its finish, base, height and left-facing side view, with an inlaid white cutout hands visible.",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Voidmold loose train guard",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman leaning sideways on a narrow patched ceramic chest with their face tucked into a thick collar. Clothing in broad flax webbing with a small fabric patch shaped as white cutout hands, side-on toward the left.",
+      "opened": "the adult woman facing left with their chest still supporting one arm and a rolled charter offered. The same adult woman keeps the broad flax webbing with a small fabric patch shaped as white cutout hands and the same side-on stance facing left.",
+      "skills": [
+        "Intimidation",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Voidmold defeated handler",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man kneeling with back three-quarters turned, in a broad broad flax webbing shoulder cape. Clothing in broad flax webbing with a small fabric patch shaped as white cutout hands, side-on toward the left.",
+      "opened": "the same kneeling adult man holding bound wrists low in front. The same adult man keeps the broad flax webbing with a small fabric patch shaped as white cutout hands and the same side-on stance facing left.",
+      "skills": [
+        "Animal Handling",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Voidmold filigree sand block",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "small",
+      "look": "a layered angular sand block with visible chains of reddish metallic grains. With an unusually pale inner seam and a deep saturated outer color and an inlaid white cutout hands, side-on facing left.",
+      "opened": "the block folded open along two cut sides with a continuous metal strip showing. The filigree sand block keeps its finish, base, height and left-facing side view, with an inlaid white cutout hands visible.",
+      "skills": [
+        "Mining",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Voidmold freight tablet rack",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a patched ceramic stair-rack with shut tabs staggered over each low box. With an unusually pale inner seam and a deep saturated outer color and an inlaid white cutout hands, side-on facing left.",
+      "opened": "a stepped tab lifted over three bundles of good unglazed clay blanks. The freight tablet rack keeps its finish, base, height and left-facing side view, with an inlaid white cutout hands visible.",
+      "skills": [
+        "Negotiation",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Voidmold dose caddy",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a low cylindrical patched ceramic holder with five closed circular ears. With an unusually pale inner seam and a deep saturated outer color and an inlaid white cutout hands, side-on facing left.",
+      "opened": "one ear turned out, exposing a single gold-banded dose vial. The dose caddy keeps its finish, base, height and left-facing side view, with an inlaid white cutout hands visible.",
+      "skills": [
+        "Alchemy",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Voidmold angled berry stone",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "small",
+      "look": "a grooved patched ceramic wedge with faded berry-deep lines and rolled clean cloths. With an unusually pale inner seam and a deep saturated outer color and an inlaid white cutout hands, side-on facing left.",
+      "opened": "one groove wet and purple beside a short clean stone pestle. The angled berry stone keeps its finish, base, height and left-facing side view, with an inlaid white cutout hands visible.",
+      "skills": [
+        "Nature",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Voidmold overbalanced rack",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "large",
+      "look": "a stack of unglazed clay blanks slumped against one side of a patched ceramic sling frame. With an unusually pale inner seam and a deep saturated outer color and an inlaid white cutout hands, side-on facing left.",
+      "opened": "the stack set upright and the frame level. The overbalanced rack keeps its finish, base, height and left-facing side view, with an inlaid white cutout hands visible.",
+      "skills": [
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Voidmold support sleeve press",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a small patched ceramic press with two curly fingers holding worn sleeve braces. With an unusually pale inner seam and a deep saturated outer color and an inlaid white cutout hands, side-on facing left.",
+      "opened": "the curly fingers unfolded to expose fitted fresh braces at the sides. The support sleeve press keeps its finish, base, height and left-facing side view, with an inlaid white cutout hands visible.",
+      "skills": [
+        "Smithing",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Voidmold black feather lash",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a feather-filled forked stand with rotten down clinging to the rib of its open broad flax webbing strap. With an unusually pale inner seam and a deep saturated outer color and an inlaid white cutout hands, side-on facing left.",
+      "opened": "the down held in a narrow cloth pouch still looped round the fork. The black feather lash keeps its finish, base, height and left-facing side view, with an inlaid white cutout hands visible.",
+      "skills": [
+        "Animal Handling",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Voidmold turning screen",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "an upright broad flax webbing screen held closed by a thick patched ceramic gate spindle. With an unusually pale inner seam and a deep saturated outer color and an inlaid white cutout hands, side-on facing left.",
+      "opened": "the frame rotated about the spindle to open the leftward way. The turning screen keeps its finish, base, height and left-facing side view, with an inlaid white cutout hands visible.",
+      "skills": [
+        "Tailoring",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Voidmold oath thorn",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "medium",
+      "look": "a knot of dark spines held upright in a patched ceramic clamp. With an unusually pale inner seam and a deep saturated outer color and an inlaid white cutout hands, side-on facing left.",
+      "opened": "the same knot tucked away inside a folded broad flax webbing sleeve. The oath thorn keeps its finish, base, height and left-facing side view, with an inlaid white cutout hands visible.",
+      "skills": [
+        "Spirit",
+        "Nature"
+      ]
+    }
+  ]
+}

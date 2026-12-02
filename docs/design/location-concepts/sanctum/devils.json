@@ -1,0 +1,386 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Devils",
+  "location": "The ember notary",
+  "line": "a monastery of devil notaries sanctifies dangerous wills in cold volcanic stone",
+  "signs": "hollow red seal tabernacles, rows of black styluses, waxed oxblood veils",
+  "lair": "a black altar surmounted by a giant horned seal and chains of deed packets",
+  "biome": "volcanic",
+  "mapLook": "six black cupels under the shadow of a red horned seal temple",
+  "lean": 3,
+  "enemies": [
+    "Devils",
+    "Cultists",
+    "Eldritch",
+    "Demons"
+  ],
+  "rooms": [
+    {
+      "name": "Witness niches",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, hollow red seals stand in small arch-shaped niches in the temple's rough black front.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Veil hooks",
+      "look": "The walking ground is seamless cold iron plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, oxblood leather panels hang stiffly from hook rows along a low stone eave.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Cold thurible store",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, fat perforated brass bowls sit upright on hooks lined down a dim wall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Wax patient court",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, blunt scales and flat strips of red wax crowd the base of a clean outside wall.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Parchment stile",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, long black styluses pass through one notch each in a staggered wooden deck behind a narrow awning.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Signer's place",
+      "look": "The walking ground is honed purple stone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, long stone booths show yellow vein lines next to deep square openings in a closed hall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Unset signets",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, large red tooth-shaped clay signets stand in naked frames by one half-open exterior shrine door.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Brass docket screen",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, matching drawers hang backwards through a bare panel of square black brass grids.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Horn stand terrace",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, three heavy black supports cradle curved horn staves in an open court.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Red recess bay",
+      "look": "The walking ground is seamless cold iron plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, old indented seals face bright buckles in the assigned niches of a black rectangular alcove.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Witness horn altar",
+      "look": "The walking ground is flat black glass, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a black altar raises a giant horned seal over deed packets chained to red tribute tiles. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Tabernacle for one clause",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, hollow red cabinets converge above iron-stamped tribute and a single wide wax cruse. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Emberwrit coin abacus",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "an arched red-black iron counting rack with blank counter sleeves. With thin gilt or ivory ornamental edges and an embossed notched red horn, side-on facing left.",
+      "opened": "the sleeves swung forward with coins showing. The coin abacus keeps its finish, base, height and left-facing side view, with an embossed notched red horn visible.",
+      "skills": [
+        "Crafting",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Emberwrit pillar basket",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a wide-topped plaited basket that rises above a short leg brace. With thin gilt or ivory ornamental edges and an embossed notched red horn, side-on facing left.",
+      "opened": "the upper braid slipped down around a closed narrow strongbox. The pillar basket keeps its finish, base, height and left-facing side view, with an embossed notched red horn visible.",
+      "skills": [
+        "Tailoring",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Emberwrit tender outside the shrine",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man leaning on a plain one-footed lectern in a plain robe with head turned away. Clothing in dyed oxblood leather with a small fabric patch shaped as notched red horn, side-on toward the left.",
+      "opened": "the adult man turning toward the left, offering a folded tabard from the lectern. The same adult man keeps the dyed oxblood leather with a small fabric patch shaped as notched red horn and the same side-on stance facing left.",
+      "skills": [
+        "Spirit",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Emberwrit cornered scrivener",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman seated with a red-black iron tablet across their lap, forehead hidden by a dyed oxblood leather hood. Clothing in dyed oxblood leather with a small fabric patch shaped as notched red horn, side-on toward the left.",
+      "opened": "the same seated adult woman with the tablet flipped and wrists bound in front. The same adult woman keeps the dyed oxblood leather with a small fabric patch shaped as notched red horn and the same side-on stance facing left.",
+      "skills": [
+        "Lore",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Emberwrit skinned plate",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a series of gnarled bark slabs set upright inside a red-black iron square rim. With thin gilt or ivory ornamental edges and an embossed notched red horn, side-on facing left.",
+      "opened": "one bark slab peeled to show a sound layer of metal-blue wood. The skinned plate keeps its finish, base, height and left-facing side view, with an embossed notched red horn visible.",
+      "skills": [
+        "Nature",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Emberwrit supply bell",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "an upright bell-shaped crock surrounded by short strips of dyed oxblood leather. With thin gilt or ivory ornamental edges and an embossed notched red horn, side-on facing left.",
+      "opened": "a strip pulled forward with a bundle of seal chains attached to the free end. The supply bell keeps its finish, base, height and left-facing side view, with an embossed notched red horn visible.",
+      "skills": [
+        "Survival",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Emberwrit charm muzzle",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a red-black iron model animal head with its mouth shut and a dyed oxblood leather throat wrap. With thin gilt or ivory ornamental edges and an embossed notched red horn, side-on facing left.",
+      "opened": "the jaw hinged open around a carved protective charm. The charm muzzle keeps its finish, base, height and left-facing side view, with an embossed notched red horn visible.",
+      "skills": [
+        "Animal Handling",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Emberwrit soft cedar bench",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "large",
+      "look": "a raised cedar bed frame bearing an intact dyed oxblood leather stretcher panel across a wide lower drawer. With thin gilt or ivory ornamental edges and an embossed notched red horn, side-on facing left.",
+      "opened": "the drawer pulled left with clean replacement pads laid above its contents. The soft cedar bench keeps its finish, base, height and left-facing side view, with an embossed notched red horn visible.",
+      "skills": [
+        "Doctor",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Emberwrit crazed ice lattice",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "a freestanding brace holding wide sharp-edged jagged blue slabs. With thin gilt or ivory ornamental edges and an embossed notched red horn, side-on facing left.",
+      "opened": "the slabs stacked flat within the same brace with the points enclosed. The crazed ice lattice keeps its finish, base, height and left-facing side view, with an embossed notched red horn visible.",
+      "skills": [
+        "Survival",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Emberwrit balance buckler",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a round red-black iron buckler standing sideways in a cradle with the grip covered. With thin gilt or ivory ornamental edges and an embossed notched red horn, side-on facing left.",
+      "opened": "the grip cover turned out to show sound padding and a new brace. The balance buckler keeps its finish, base, height and left-facing side view, with an embossed notched red horn visible.",
+      "skills": [
+        "Melee",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Emberwrit dry bitter sponge",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "small",
+      "look": "a blackened sponge-like lump in a flat red-black iron bowl wearing a fine open ring. With thin gilt or ivory ornamental edges and an embossed notched red horn, side-on facing left.",
+      "opened": "the fine ring lowered with a damp cloth lying flat over the lump. The dry bitter sponge keeps its finish, base, height and left-facing side view, with an embossed notched red horn visible.",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Emberwrit paired leaf handles",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a pair of nested oval wooden frames rotated together between two tapered posts. With thin gilt or ivory ornamental edges and an embossed notched red horn, side-on facing left.",
+      "opened": "the oval frames spread out like a book with a clear opening left. The paired leaf handles keeps its finish, base, height and left-facing side view, with an embossed notched red horn visible.",
+      "skills": [
+        "Nature",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Emberwrit stinging burs",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "medium",
+      "look": "an upright tuft of hooked dark burs in a narrow red-black iron drying cup. With thin gilt or ivory ornamental edges and an embossed notched red horn, side-on facing left.",
+      "opened": "the stalks folded into the cup under a broad cork collar. The stinging burs keeps its finish, base, height and left-facing side view, with an embossed notched red horn visible.",
+      "skills": [
+        "Nature",
+        "Animal Handling"
+      ]
+    }
+  ]
+}

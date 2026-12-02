@@ -1,0 +1,333 @@
+{
+  "locationType": "Waterside",
+  "enemy": "Northern Jarldom",
+  "location": "The salt-shed delta",
+  "line": "cedar smokehouses storing netted winter fish where a river fans into shallows",
+  "signs": "red drag buoys, whole thin smoke slats, sea-ivory cleats",
+  "lair": "a long eaved timber hall at the fork of two reed channels",
+  "biome": "taiga",
+  "mapLook": "timber hall and reed beds with round red net buoys",
+  "lean": 3,
+  "enemies": [
+    "Northern Jarldom",
+    "Beasts",
+    "Bandits",
+    "Western Kingdom"
+  ],
+  "rooms": [
+    {
+      "name": "Delta buoy watch",
+      "look": "The walking ground is flat level hard frost-dusted gravel, running edge to edge to the bottom. Beyond its far edge, clusters of hollow red drag buoys hang over the two fork vistas",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Brine rinse awning",
+      "look": "The walking ground is flat pressed split cedar panels, running edge to edge to the bottom. Beyond its far edge, nested cedar sieves stand beneath ice-white fish leaves",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cleat carving house",
+      "look": "The walking ground is flat flat pitch darkened pine, running edge to edge to the bottom. Beyond its far edge, broad sea-ivory cleat blocks sit by a low vertical rack",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Slat smoke bridge",
+      "look": "The walking ground is flat pressed split cedar panels, running edge to edge to the bottom. Beyond its far edge, a sawtooth cedar roof drifts grey at the end of a narrow channel",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sandbank beak",
+      "look": "The walking ground is flat level hard frost-dusted gravel, running edge to edge to the bottom. Beyond its far edge, miles of pale reeds recede around a pointed river bend",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Curved whalelight stall",
+      "look": "The walking ground is flat pressed split cedar panels, running edge to edge to the bottom. Beyond its far edge, long candles sit at the back under smoke-black cedar ends",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Loose ice bone rack",
+      "look": "The walking ground is flat level hard frost-dusted gravel, running edge to edge to the bottom. Beyond its far edge, vertical white spars stagger below a curved river ice shelf",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Branched net shed",
+      "look": "The walking ground is flat flat pitch darkened pine, running edge to edge to the bottom. Beyond its far edge, large dry net eyes cover a high sloping window",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cedar slat rest",
+      "look": "The walking ground is flat pressed split cedar panels, running edge to edge to the bottom. Beyond its far edge, roomy boards of knitted red bedding follow a driftwood wall",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Towline workbench",
+      "look": "The walking ground is flat flat pitch darkened pine, running edge to edge to the bottom. Beyond its far edge, thick flat ropes hang on a knee-high cabinet of greenish wood",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Fork hall",
+      "look": "The walking ground is flat level hard frost-dusted gravel, running edge to edge to the bottom. Beyond its far edge, a huge rough cedar hall straddles two partially frozen reed channels",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Hearth spire",
+      "look": "The walking ground is flat flat pitch darkened pine, running edge to edge to the bottom. Beyond its far edge, a high slatted chimney with pinned antlers recedes toward a central cold hearth",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Clamp buoys on the till",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a red buoy rack with cedar-pressed trade cuts and a gut crease holding silver",
+      "opened": "a cut low in its own buoy rack with the silver slid towards the nearest round leg",
+      "skills": [
+        "Negotiation",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Tapered cleat family case",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a tapered ivory mooring cleat with a tiny copper foot door",
+      "opened": "the cleat set down with its copper foot door lifted beside a closed walrus-bone case",
+      "skills": [
+        "Roguery",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Buoy-stopper rune section",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a weathered red waterproof stopper with a carved green antler relief tucked into a slit",
+      "opened": "the green antler relief raised out of the red stopper by one clear corner",
+      "skills": [
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Cold-mist wrap binder",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a tight red leaf strainer laid over a small jar of warm compress",
+      "opened": "the red leaves bent and the compress lowered beside the lifted jar",
+      "skills": [
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Tilting hook flitch",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a thin block of cedar stabbed by a half-dislodged steel lifting hook",
+      "opened": "the lifting hook hooked back around the safer lower cedar block",
+      "skills": [
+        "Melee",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Red net-mender twins",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a broad flat ivory gauge with a pair of green finger guards",
+      "opened": "the green finger guards untied from the red dotted gauge",
+      "skills": [
+        "Tailoring",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Burnt fish smoke pail",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a plain red pail with wet smoking rot at its open spout",
+      "opened": "the spout sealed with a dry ivory wedge",
+      "skills": [
+        "Cooking",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Lighter rope fork",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "two narrow feet supporting a fork of stiff tow lines around a flat river rock",
+      "opened": "the cleaned towline loop dropped around just one fork foot",
+      "skills": [
+        "Ranged",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Smoke grader on the wrong pier",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in an ordinary slate apron over wool, face turned aside, leaning forward to check a shallow smoker's cleat case",
+      "opened": "the same shallow smoker's cleat case on its original spot after the traveller has left",
+      "skills": [
+        "Cooking",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Salt lighter keeper in a bind",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain russet padded coat, seated against a coiled towline bolted to a plank with the face turned aside",
+      "opened": "the same adult man in a plain russet padded coat rests low on one knee at the same coiled towline bolted to a plank, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Leadership",
+        "Intimidation"
+      ]
+    }
+  ]
+}

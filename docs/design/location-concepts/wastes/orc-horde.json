@@ -1,0 +1,333 @@
+{
+  "locationType": "Wastes",
+  "enemy": "Orc Horde",
+  "location": "The redslag race ditch",
+  "line": "a circuit of chariot yards within a vast upheaval of copper-red slag",
+  "signs": "axle caps wrapped in red leather, green slag pillars, forked wheel chocks",
+  "lair": "a bend of rounded scarlet chariot aprons beneath a shattered slag ribbon",
+  "biome": "volcanic",
+  "mapLook": "red chariot loops and black slag spines in yellow dust",
+  "lean": 3,
+  "enemies": [
+    "Orc Horde",
+    "Beasts",
+    "Greenskins",
+    "Bandits"
+  ],
+  "rooms": [
+    {
+      "name": "Axle-repair knoll",
+      "look": "The walking ground is flat flat yellow lava gravel, running edge to edge to the bottom. Beyond its far edge, forked chocks fall in front of rising wedges of black slag",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Red-tape service ramp",
+      "look": "The walking ground is flat red hammered iron plates, running edge to edge to the bottom. Beyond its far edge, red leather strip bundles shade a ladder of old axle caps",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Hub cap grind room",
+      "look": "The walking ground is flat flat ground-level russet tile, running edge to edge to the bottom. Beyond its far edge, battered steel hubs accumulate along spoked frames",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Dusky open pit",
+      "look": "The walking ground is flat flat yellow lava gravel, running edge to edge to the bottom. Beyond its far edge, a ring of slag churns around a bare many-laned hardpan track",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Green slag ledge",
+      "look": "The walking ground is flat flat yellow lava gravel, running edge to edge to the bottom. Beyond its far edge, two curved green ledges lean apart at the top of shadow",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Brakeman's drop shed",
+      "look": "The walking ground is flat red hammered iron plates, running edge to edge to the bottom. Beyond its far edge, heavy low brake pipes lie over broad bright paint buckets",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Dented wheel stall",
+      "look": "The walking ground is flat flat yellow lava gravel, running edge to edge to the bottom. Beyond its far edge, a cracked chariot wheel still rides a leaning fork at back",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Leather spoor stretch",
+      "look": "The walking ground is flat flat ground-level russet tile, running edge to edge to the bottom. Beyond its far edge, warped rawhide stripes drape over a vertical tool-board",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Leather crouch couches",
+      "look": "The walking ground is flat red hammered iron plates, running edge to edge to the bottom. Beyond its far edge, a few broad low aprons stretch beneath a wide quilted red shade",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Chock curve storage",
+      "look": "The walking ground is flat flat ground-level russet tile, running edge to edge to the bottom. Beyond its far edge, square wheel chocks stand on end beyond stacked dark pots",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Redslag race bend",
+      "look": "The walking ground is flat flat yellow lava gravel, running edge to edge to the bottom. Beyond its far edge, scarlet aprons curl between dense waves and pillars of volcanic slag",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Axle-mouth concourse",
+      "look": "The walking ground is flat red hammered iron plates, running edge to edge to the bottom. Beyond its far edge, a giant hollow wheel-shaped window faces three tall dotted climb walls",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Tool pin fare flag",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "an axle end plated over leather strap stock with hexagonal bronze fare washers on its lip",
+      "opened": "the fare washers in an uneven count line where two red stock straps part",
+      "skills": [
+        "Smithing",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Rough hub cup",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a red painted cup of hard iron held inside a clay grease cover",
+      "opened": "the clay cover lifted aside with a hexagonal steel vault still closed",
+      "skills": [
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Polished speed check claw",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a white gemstone caught in a copper racing spindle shaped like a claw",
+      "opened": "the gemstone freed from the spindle with its claw end open",
+      "skills": [
+        "Artistry",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Wheel painter's knee box",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a knee-high dark rubberized box with a white cloth dressing wrapped around it",
+      "opened": "the white fabric undone with padded knee blocks loose from the nearest box opening",
+      "skills": [
+        "Doctor",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Forked brace teeth",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a low frame of dark steel holding a sprung forked chock above a notch",
+      "opened": "the chock braced inward to lie flush under the notch",
+      "skills": [
+        "Melee",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Race apron side straps",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a small stout red leather apron armor kit on a curved gear rack",
+      "opened": "the wrapped tails loose with the buckle inside facing up",
+      "skills": [
+        "Melee",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Rancid axle-grease bucket",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a squat steel bucket with dark purple oil caking its upper rim",
+      "opened": "a fitted pad of oiled hide tied around the steel carrying ears",
+      "skills": [
+        "Alchemy",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Three rut-spanners",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "three red iron struts united in a broad chariot stop with two feet",
+      "opened": "two struts tilted upward and one folded beneath its own upright support",
+      "skills": [
+        "Ranged",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Chariot inspector counting axle pins",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain dark-grey apron strapped over linen, face turned aside, bent over to pack a half-open iron axle case",
+      "opened": "the same half-open iron axle case on its original spot after the traveller has left",
+      "skills": [
+        "Negotiation",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Race painter checking rope ends",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain russet shirt over dark trousers, seated against a tin holding two dry brushes with the face turned aside",
+      "opened": "the same adult man in a plain russet shirt over dark trousers kneels with head turned to the left at the same tin holding two dry brushes, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Artistry"
+      ]
+    }
+  ]
+}

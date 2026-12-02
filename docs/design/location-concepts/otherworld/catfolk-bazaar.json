@@ -1,0 +1,386 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Catfolk Bazaar",
+  "location": "The house of second reflections",
+  "line": "catfolk fences pawn reflections in a sand-colored exchange with freestanding mirrors",
+  "signs": "copper sunburst borders, striped folding mirrors, paper reflection tickets",
+  "lair": "a long casino cashier booth where a fan of mirrors reflects a second booth",
+  "biome": "desert",
+  "mapLook": "giant zigzag mirror panes rising over pale flat roofs and striped sails",
+  "lean": 1,
+  "enemies": [
+    "Catfolk Bazaar",
+    "Eldritch",
+    "Ghosts",
+    "Bandits"
+  ],
+  "rooms": [
+    {
+      "name": "Broken double",
+      "look": "The walking ground is flat black glass, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, an opaque copper mirror frame holds two contradictory silhouettes of a neighboring tower.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Folded glass lanes",
+      "look": "The walking ground is packed fine sand, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, double-faced striped shutters hang beneath a steel arch relabeled by reflection tickets.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Mirror inlay booth",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, narrow silver screen shapes are inset upside down into the counter walls.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Empty sky frame",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, four staggered frameless reflections contain separate patches of cloud against their clear sides.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Turn the pawnshop",
+      "look": "The walking ground is broad sandstone tiles, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, several square copper mirrors face opposite directions on a single shelter beam.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Borrowed doors",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, closely packed alternations of white shop doors and painted mirror copies make a striped wall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Unspooled shadows",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, long solid copper disks cast two sharp arcs toward fixed short signposts in the background.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Spun ticket rail",
+      "look": "The walking ground is flat black glass, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, closely spaced paper tags are threaded along low mirror spikes under a small roof.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Roof in glass",
+      "look": "The walking ground is packed fine sand, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, an upside-down red market roof hangs distinctly inside the rear amphitheater's mirrors.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Plain loan",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, polished white brickwork around a rectangular cabinet goes from buff to blue in each reflection.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Second cashier",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a fan of mirrors shows a doubled booth and twin stacks of sealed pawn ledgers. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Glass plaza",
+      "look": "The walking ground is flat black glass, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, alternate sections of striped pavilion bend into a short mirror labyrinth enclosing valuable trade cases. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Secondglass hinged cash tile",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a freestanding striped copper paving sample with a blank hinged square on one face. With an unusually pale inner seam and a deep saturated outer color and an inlaid double copper sunburst, side-on facing left.",
+      "opened": "the hinged square raised to show coins in a shallow cutout. The hinged cash tile keeps its finish, base, height and left-facing side view, with an inlaid double copper sunburst visible.",
+      "skills": [
+        "Mining",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Secondglass spool cupboard",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a squat hourglass cupboard in striped copper with one round door. With an unusually pale inner seam and a deep saturated outer color and an inlaid double copper sunburst, side-on facing left.",
+      "opened": "the round door open beside a closed studded case. The spool cupboard keeps its finish, base, height and left-facing side view, with an inlaid double copper sunburst visible.",
+      "skills": [
+        "Roguery",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Secondglass waiting messenger",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman with a knotted silk scarf pulled close, sitting sideways on a compact striped copper case. Clothing in knotted silk with a small fabric patch shaped as double copper sunburst, side-on toward the left.",
+      "opened": "the same seated adult woman raising a plain travel seal toward the left. The same adult woman keeps the knotted silk with a small fabric patch shaped as double copper sunburst and the same side-on stance facing left.",
+      "skills": [
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Secondglass waiting quartermaster",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man standing with arms folded in a closed knotted silk coat and chin turned away. Clothing in knotted silk with a small fabric patch shaped as double copper sunburst, side-on toward the left.",
+      "opened": "the same standing adult man with hands together in a loose wrist tie. The same adult man keeps the knotted silk with a small fabric patch shaped as double copper sunburst and the same side-on stance facing left.",
+      "skills": [
+        "Leadership",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Secondglass briar amber",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a fossil-colored amber growth wound around a striped copper miniature fork. With an unusually pale inner seam and a deep saturated outer color and an inlaid double copper sunburst, side-on facing left.",
+      "opened": "one ring of the amber lifted away from the fork exposing a clean pale cross section. The briar amber keeps its finish, base, height and left-facing side view, with an inlaid double copper sunburst visible.",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Secondglass wax apron pocket",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "look": "a folded shop apron standing alone in a stiff triangle around a narrow striped copper board. With an unusually pale inner seam and a deep saturated outer color and an inlaid double copper sunburst, side-on facing left.",
+      "opened": "three apron flaps spread over the board displaying bundles of pawn tickets. The wax apron pocket keeps its finish, base, height and left-facing side view, with an inlaid double copper sunburst visible.",
+      "skills": [
+        "Crafting",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Secondglass armorer trophy study",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a layered striped copper display resembling a bent arm and palm. With an unusually pale inner seam and a deep saturated outer color and an inlaid double copper sunburst, side-on facing left.",
+      "opened": "the palm opened like a lid to release a small sound grip charm. The armorer trophy study keeps its finish, base, height and left-facing side view, with an inlaid double copper sunburst visible.",
+      "skills": [
+        "Melee",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Secondglass herb press",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high striped copper mortar set in a square standing rack with folded knotted silk cloths. With an unusually pale inner seam and a deep saturated outer color and an inlaid double copper sunburst, side-on facing left.",
+      "opened": "the pestle on its rest beside green dressing in the exposed bowl. The herb press keeps its finish, base, height and left-facing side view, with an inlaid double copper sunburst visible.",
+      "skills": [
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Secondglass rolling weight",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "large",
+      "look": "a broad striped copper roller half out of its short stand, its handle bent. With an unusually pale inner seam and a deep saturated outer color and an inlaid double copper sunburst, side-on facing left.",
+      "opened": "the roller set back level between the two stops. The rolling weight keeps its finish, base, height and left-facing side view, with an inlaid double copper sunburst visible.",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Secondglass sighting cord",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "small",
+      "look": "a striped copper drum with a loose knotted silk strap and a compact row of worn sights. With an unusually pale inner seam and a deep saturated outer color and an inlaid double copper sunburst, side-on facing left.",
+      "opened": "the sights aligned on the drum under its taut strap. The sighting cord keeps its finish, base, height and left-facing side view, with an inlaid double copper sunburst visible.",
+      "skills": [
+        "Ranged",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Secondglass dry bitter sponge",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "small",
+      "look": "a blackened sponge-like lump in a flat striped copper bowl wearing a fine open ring. With an unusually pale inner seam and a deep saturated outer color and an inlaid double copper sunburst, side-on facing left.",
+      "opened": "the fine ring lowered with a damp cloth lying flat over the lump. The dry bitter sponge keeps its finish, base, height and left-facing side view, with an inlaid double copper sunburst visible.",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Secondglass rotating gap drum",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a hollow split drum turned sideways inside a frame with heavy weighted feet. With an unusually pale inner seam and a deep saturated outer color and an inlaid double copper sunburst, side-on facing left.",
+      "opened": "the split drum turned to face the left to reveal a wide transverse passage. The rotating gap drum keeps its finish, base, height and left-facing side view, with an inlaid double copper sunburst visible.",
+      "skills": [
+        "Athletics",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Secondglass irritant reed head",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "medium",
+      "look": "one dried oversized reed head standing in a triangular copper stand with a stiff spotted sheath. With an unusually pale inner seam and a deep saturated outer color and an inlaid double copper sunburst, side-on facing left.",
+      "opened": "the spotted sheath tucked into a straight cylinder slid down the same stem. The irritant reed head keeps its finish, base, height and left-facing side view, with an inlaid double copper sunburst visible.",
+      "skills": [
+        "Nature",
+        "Tailoring"
+      ]
+    }
+  ]
+}

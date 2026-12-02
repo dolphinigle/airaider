@@ -1,0 +1,386 @@
+{
+  "locationType": "Stronghold",
+  "enemy": "Catfolk Bazaar",
+  "location": "The fort of nine locks",
+  "line": "catfolk black-market wardens control a cliff fort engineered to compartmentalize goods",
+  "signs": "nested brass gate hardware, blue bar codes, copper cat sill plates",
+  "lair": "a circular lockwheel tower controlling nine inner portcullises",
+  "biome": "desert",
+  "mapLook": "a many-sided sandstone fort with blue doors at widely staggered heights",
+  "lean": 2,
+  "enemies": [
+    "Catfolk Bazaar",
+    "Bandits",
+    "Slavers",
+    "Constructs"
+  ],
+  "rooms": [
+    {
+      "name": "Underbolt trenches",
+      "look": "The walking ground is broad sandstone tiles, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, thick brass slide bars disappear into slots between two broad sloping walls.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Shade of round holes",
+      "look": "The walking ground is packed fine sand, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, three small iron grilles rest upright under an angled roof of perforated brass.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Airlock span",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two concentric rings of blue-painted gate teeth show only through their upper housings.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Frayed relief road",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, punched metal pass tokens hang from slanted stone markers before a crenellated wall.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Hasp corridor",
+      "look": "The walking ground is broad sandstone tiles, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, blank hasp-shaped plates hang edge to edge under a ribbed sandstone gallery.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Transit shelves",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, rear cupboards contain rows of iron shipping cases at sharply descending heights.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Slot glass yard",
+      "look": "The walking ground is packed fine sand, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, beyond the route two fine white sand tables hold sliced models of recent trespass mechanisms.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Key profile vault",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, the cut profiles of copper keys rise beside an upside-down locksmith bench framed by sandstone.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Catch spring court",
+      "look": "The walking ground is broad sandstone tiles, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, paired stair-shaped watch towers expose large compressed springs in black painted wall pockets.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Seal inspection",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, narrow shelves of domed copper inspection tags step up into an enclosed stone chamber.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Nine-tooth lockwheel",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, an immense yellow wheel with nine cut teeth stands above guarded contraband stacks. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Accounting motte",
+      "look": "The walking ground is broad sandstone tiles, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a stepped sandstone keep with blue barred windows overlooks satchels of house tags. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Lockwheel tip saucer",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a narrow striped copper saucer balanced upside down on a painted cone. With thick and dark reinforced edges and a riveted blue nine-tooth disc, side-on facing left.",
+      "opened": "the saucer upright on its cone holding five copper coins. The tip saucer keeps its finish, base, height and left-facing side view, with a riveted blue nine-tooth disc visible.",
+      "skills": [
+        "Negotiation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Lockwheel capstone stool",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a three-legged striped copper stool with a separate curved saddle seat. With thick and dark reinforced edges and a riveted blue nine-tooth disc, side-on facing left.",
+      "opened": "the saddle seat resting against its leg with a sealed parcel chest in the empty crown. The capstone stool keeps its finish, base, height and left-facing side view, with a riveted blue nine-tooth disc visible.",
+      "skills": [
+        "Smithing",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Lockwheel shop hand between houses",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman sitting on their heels sorting tied knotted silk bundles with face angled down. Clothing in knotted silk with a small fabric patch shaped as blue nine-tooth disc, side-on toward the left.",
+      "opened": "the kneeling adult woman holding one tied bundle out toward the approaching party. The same adult woman keeps the knotted silk with a small fabric patch shaped as blue nine-tooth disc and the same side-on stance facing left.",
+      "skills": [
+        "Tailoring",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Lockwheel corner runner",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man leaning back against a short bundle of upright hollow reeds, boot planted on a low case. Clothing in knotted silk with a small fabric patch shaped as blue nine-tooth disc, side-on toward the left.",
+      "opened": "the leaning adult man with hands brought together in front in a plain wrist tie beside the same reeds. The same adult man keeps the knotted silk with a small fabric patch shaped as blue nine-tooth disc and the same side-on stance facing left.",
+      "skills": [
+        "Athletics",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Lockwheel relic briquette",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "small",
+      "look": "a wedged prism of striped copper with flecks of unusual metal along its thick flank. With thick and dark reinforced edges and a riveted blue nine-tooth disc, side-on facing left.",
+      "opened": "a wedge chipped loose to expose a single coherent inclusion. The relic briquette keeps its finish, base, height and left-facing side view, with a riveted blue nine-tooth disc visible.",
+      "skills": [
+        "Mining",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Lockwheel tool sash",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "look": "a short knotted silk sash wound on a solid striped copper form. With thick and dark reinforced edges and a riveted blue nine-tooth disc, side-on facing left.",
+      "opened": "the sash laid over the same form with trade tools in its mesh. The tool sash keeps its finish, base, height and left-facing side view, with a riveted blue nine-tooth disc visible.",
+      "skills": [
+        "Tailoring",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Lockwheel sealed lantern",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a short-sided striped copper lantern with opaque shutters on three sides. With thick and dark reinforced edges and a riveted blue nine-tooth disc, side-on facing left.",
+      "opened": "the shutters folded back from a polished blue focus stone. The sealed lantern keeps its finish, base, height and left-facing side view, with a riveted blue nine-tooth disc visible.",
+      "skills": [
+        "Magic",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Lockwheel soft cedar bench",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "large",
+      "look": "a raised cedar bed frame bearing an intact knotted silk stretcher panel across a wide lower drawer. With thick and dark reinforced edges and a riveted blue nine-tooth disc, side-on facing left.",
+      "opened": "the drawer pulled left with clean replacement pads laid above its contents. The soft cedar bench keeps its finish, base, height and left-facing side view, with a riveted blue nine-tooth disc visible.",
+      "skills": [
+        "Doctor",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Lockwheel suspension eggs",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "three gray stone weights hanging close together on a creaking upright stand. With thick and dark reinforced edges and a riveted blue nine-tooth disc, side-on facing left.",
+      "opened": "each weight settled into its own recessed pocket in the foot of the stand. The suspension eggs keeps its finish, base, height and left-facing side view, with a riveted blue nine-tooth disc visible.",
+      "skills": [
+        "Magic",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Lockwheel rolled oath floor",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a partly rolled knotted silk tablet-carpet standing inside a small rigid frame. With thick and dark reinforced edges and a riveted blue nine-tooth disc, side-on facing left.",
+      "opened": "the same tablet-carpet drawn flatter against its frame to show lines of raised silver oaths. The rolled oath floor keeps its finish, base, height and left-facing side view, with a riveted blue nine-tooth disc visible.",
+      "skills": [
+        "Leadership",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Lockwheel spore basket",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a woven striped copper pod carrier with ragged dormant yellow growths inside. With thick and dark reinforced edges and a riveted blue nine-tooth disc, side-on facing left.",
+      "opened": "the same carrier capped by a fitted knotted silk hood. The spore basket keeps its finish, base, height and left-facing side view, with a riveted blue nine-tooth disc visible.",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Lockwheel turning screen",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "an upright knotted silk screen held closed by a thick striped copper gate spindle. With thick and dark reinforced edges and a riveted blue nine-tooth disc, side-on facing left.",
+      "opened": "the frame rotated about the spindle to open the leftward way. The turning screen keeps its finish, base, height and left-facing side view, with a riveted blue nine-tooth disc visible.",
+      "skills": [
+        "Tailoring",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Lockwheel sour vial rack",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "small",
+      "look": "a low striped copper tray with tall purple vials and warped open caps. With thick and dark reinforced edges and a riveted blue nine-tooth disc, side-on facing left.",
+      "opened": "the same vials with solid striped copper caps pushed down. The sour vial rack keeps its finish, base, height and left-facing side view, with a riveted blue nine-tooth disc visible.",
+      "skills": [
+        "Alchemy",
+        "Doctor"
+      ]
+    }
+  ]
+}

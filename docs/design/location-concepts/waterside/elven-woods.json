@@ -1,0 +1,333 @@
+{
+  "locationType": "Waterside",
+  "enemy": "Elven Woods",
+  "location": "The alderlace boardwalks",
+  "line": "a slatted shore garden that braids alder roots into tidal stilts",
+  "signs": "white alder catkins, translucent reed ribbons, spiral lashings",
+  "lair": "a fan of rooted archways at the edge of a flooded forest",
+  "biome": "riverlands",
+  "mapLook": "alder fan lifting above meadows of shallow green water",
+  "lean": 2,
+  "enemies": [
+    "Elven Woods",
+    "Plants",
+    "Spirits",
+    "Beasts"
+  ],
+  "rooms": [
+    {
+      "name": "Stilted ash verge",
+      "look": "The walking ground is flat flat sprung alder boards, running edge to edge to the bottom. Beyond its far edge, water threads behind a few intersecting sapling feet",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Reed braid shed",
+      "look": "The walking ground is flat dark woven rush mats, running edge to edge to the bottom. Beyond its far edge, long translucent ribbons pour from a branch-shaped loom",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sapling cap room",
+      "look": "The walking ground is flat wide peeled alder bark tiles, running edge to edge to the bottom. Beyond its far edge, low bowls of curled alder tips dot an unshaped waypost",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Salt-leaf break",
+      "look": "The walking ground is flat flat sprung alder boards, running edge to edge to the bottom. Beyond its far edge, twigs retain a horizontal dark moss band above the far water",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Curved root hurdle",
+      "look": "The walking ground is flat flat sprung alder boards, running edge to edge to the bottom. Beyond its far edge, root arches cross beyond an open fan of boardwalks",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Shell-silk market",
+      "look": "The walking ground is flat dark woven rush mats, running edge to edge to the bottom. Beyond its far edge, wall ribbons run through a round set of cutout apertures",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "White tide burl",
+      "look": "The walking ground is flat flat sprung alder boards, running edge to edge to the bottom. Beyond its far edge, an exposed stretch of bright roots follows a circle of pale fungi",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Bark relief station",
+      "look": "The walking ground is flat wide peeled alder bark tiles, running edge to edge to the bottom. Beyond its far edge, fixed rounds of smooth wood nest in a highly split wall",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Catkin shade deck",
+      "look": "The walking ground is flat dark woven rush mats, running edge to edge to the bottom. Beyond its far edge, catkin clusters outline a bright sloped cloth canopy",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Cinched bark passage",
+      "look": "The walking ground is flat dark woven rush mats, running edge to edge to the bottom. Beyond its far edge, roots arch low over a sturdy bench of divided wood ribs",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Tidal alder fan",
+      "look": "The walking ground is flat flat sprung alder boards, running edge to edge to the bottom. Beyond its far edge, a forest of arcing roots frames distant blue openings between dark trees",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Tall rooted crossing",
+      "look": "The walking ground is flat dark woven rush mats, running edge to edge to the bottom. Beyond its far edge, root vines climb to a tree-high vault over slotted stilt platforms",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Alder catkin sash-till",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a woven stand supporting leaf-dyed bands and polished shell coins",
+      "opened": "a leaf-dyed sash stretched flat while round shells collect in a deep fold",
+      "skills": [
+        "Negotiation",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Plaited twig drawer",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a short knotted wicker drawer fitted in a twisting channel of alder",
+      "opened": "the willow latch loosely held up beside a bark-centered strongbox",
+      "skills": [
+        "Roguery",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Warm branch marble",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a single root ball twisted around an iridescent amber marble",
+      "opened": "the marble set into the shallow break of a split alder branch",
+      "skills": [
+        "Spirit",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Sapskin binding roll",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a willow round in oiled bark with wound-ready leaves secured underneath",
+      "opened": "the top bark leaf flipped up to show felted dressing leaves below",
+      "skills": [
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Bent root spring",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a freestanding elbow branch caught on a slightly lifted flip lever",
+      "opened": "the root lowered flat against an alder wedge",
+      "skills": [
+        "Melee",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Lapped leaf rain collar",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a broad green collar pinned on a tripod of round alder ends",
+      "opened": "the same collar unfastened at its narrow part with the lapped leaves spread",
+      "skills": [
+        "Tailoring",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Sour root mushroom funnel",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a birchbark funnel holding steaming purple fungi and a damp black cap",
+      "opened": "the black cap spread flat across the fungi with a narrow root band",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Ringed reed wicket",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a straight reed panel growing from a broad woven low trilobed stand",
+      "opened": "the panel spread wide against one ringed reed leg with the path clear",
+      "skills": [
+        "Ranged",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Rush braid keeper collecting ends",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain lichen-colored robe, face turned aside, standing in three-quarter back view with a hand resting on a small angled bark weave frame",
+      "opened": "the same small angled bark weave frame on its original spot after the traveller has left",
+      "skills": [
+        "Nature",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Mud sampler waiting out the tide",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in an ordinary russet rain cape over linen, seated against a low bowl of alder ties with the face turned aside",
+      "opened": "the same adult man in an ordinary russet rain cape over linen kneels upright at the same low bowl of alder ties, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Survival"
+      ]
+    }
+  ]
+}

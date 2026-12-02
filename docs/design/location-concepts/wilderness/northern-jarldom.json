@@ -1,0 +1,333 @@
+{
+  "locationType": "Wilderness",
+  "enemy": "Northern Jarldom",
+  "location": "The resin watch",
+  "line": "a winter pine patrol station above a frozen lake arm",
+  "signs": "red wool watch wraps, bone pegs, split reindeer yokes",
+  "lair": "a long watch lodge below three amber-scarred pines",
+  "biome": "taiga",
+  "mapLook": "red roof watch station in an icy pine grove",
+  "lean": 3,
+  "enemies": [
+    "Northern Jarldom",
+    "Beasts",
+    "Soldiers",
+    "Wolfkin Tribes"
+  ],
+  "rooms": [
+    {
+      "name": "Needle pinch",
+      "look": "The walking ground is flat level hard snow, running edge to edge to the bottom. Beyond its far edge, two snow-laden pines meet above a chain of bone markers",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Yoke swap shed",
+      "look": "The walking ground is flat even flat pine slats, running edge to edge to the bottom. Beyond its far edge, a lean roof bows under snow next to a pile of bent yokes",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Resin peg loft",
+      "look": "The walking ground is flat amber-brown boarded floor, running edge to edge to the bottom. Beyond its far edge, line upon line of drilled pegs fills a corner behind the beams",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Waxing hide side",
+      "look": "The walking ground is flat even flat pine slats, running edge to edge to the bottom. Beyond its far edge, unglazed vent openings frame a row of broad hides",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Frozen peg turn",
+      "look": "The walking ground is flat level hard snow, running edge to edge to the bottom. Beyond its far edge, a band of grey pines leans over long pale frozen roots",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Mantle bend",
+      "look": "The walking ground is flat even flat pine slats, running edge to edge to the bottom. Beyond its far edge, red wool shutters cover wood niches behind the far walkway",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Beaten scuff notch",
+      "look": "The walking ground is flat level hard snow, running edge to edge to the bottom. Beyond its far edge, six old axes hang loose from a rear delivery frame",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Horned rack entry",
+      "look": "The walking ground is flat even flat pine slats, running edge to edge to the bottom. Beyond its far edge, a set of forked yokes rests above a gap in the wood fence",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Bone cup seat",
+      "look": "The walking ground is flat amber-brown boarded floor, running edge to edge to the bottom. Beyond its far edge, broad benches back onto narrow snow-lit ribs",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Rime rest box",
+      "look": "The walking ground is flat even flat pine slats, running edge to edge to the bottom. Beyond its far edge, flat bone discs lie over a plank-sided bench cabinet",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Amber lodge walk",
+      "look": "The walking ground is flat amber-brown boarded floor, running edge to edge to the bottom. Beyond its far edge, warm red felt stretches below three wide pine posts all scarred with resin",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Old signal split",
+      "look": "The walking ground is flat level hard snow, running edge to edge to the bottom. Beyond its far edge, a wide stone fan opens below a creased red watch cloth",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Resin-route tin",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a low iron pay tin fitted above a chute of resin wax stock",
+      "opened": "the same tin open in its chute with coin discs counted out",
+      "skills": [
+        "Negotiation",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Splint cuff case",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a bound curved pine case with padded leather corners",
+      "opened": "the same pine case with a shut covered coffer slid out",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Bone tongue peg",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a polished bone hook wedged into amber wood",
+      "opened": "the same hook turned out onto the wooden saddle",
+      "skills": [
+        "Artistry",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Sled broth bucket",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a narrow iron bucket lashed to a short curved frame",
+      "opened": "the same bucket opened with one small ladle rested in it",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Rime-cracked yoke",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "an angular yoke sprung loose across a stout standing rack under a thin leather tie",
+      "opened": "the severed tie beside the yoke, lowered crosswise and steadied by its brace",
+      "skills": [
+        "Melee",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Split-felt footboard",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a low board bearing left-facing felt foot guards with bone toggles",
+      "opened": "the same foot guards paired openly on its board",
+      "skills": [
+        "Survival",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Sour pitch belly",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a wire-wrapped pin held over foul-looking resin in its carrying mug",
+      "opened": "the same mug with the pin tucked away and the lid snapped shut",
+      "skills": [
+        "Alchemy",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Glove-height catch panel",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a heavy pine panel between two short standing poles with a broad red release paddle inset at top",
+      "opened": "the red paddle knocked down behind the panel swung open inside its pine stand",
+      "skills": [
+        "Ranged",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Ski porter on leave",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain red wool coat, face turned aside, kneeling to tie up a bundle of wax blocks",
+      "opened": "the same bundle of wax blocks on its original spot after the traveller has left",
+      "skills": [
+        "Survival",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Firs patrol lost its banner",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a dull brown felt jerkin, seated against a broken signal board with the face turned aside",
+      "opened": "the same adult woman in a dull brown felt jerkin sits cross-legged at the same broken signal board, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Leadership",
+        "Intimidation"
+      ]
+    }
+  ]
+}

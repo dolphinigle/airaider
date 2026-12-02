@@ -1,0 +1,333 @@
+{
+  "locationType": "Mountains / Frozen North",
+  "enemy": "Wolfkin Tribes",
+  "location": "The howl breaks",
+  "line": "four hunting shelves tucked in a cold boulder labyrinth",
+  "signs": "blue chalk track marks, split antler hoops, loden rawhide windbreaks",
+  "lair": "a fractured cirque ringed with steep hide-backed stands",
+  "biome": "mountains",
+  "mapLook": "a hide-lined wolfkin cirque in steep snowy rock",
+  "lean": 3,
+  "enemies": [
+    "Wolfkin Tribes",
+    "Beasts",
+    "Spirits",
+    "Northern Jarldom"
+  ],
+  "rooms": [
+    {
+      "name": "Howl ladder thicket",
+      "look": "The walking ground is flat hard grey ice crust, running edge to edge to the bottom. Beyond its far edge, two zigzag wooden ladders rise under blue track marks",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sleeved tarp bench",
+      "look": "The walking ground is flat worn pine slats, running edge to edge to the bottom. Beyond its far edge, rawhide windbreaks huddle around paled rocks",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Antler rest shelves",
+      "look": "The walking ground is flat level glacial moraine, running edge to edge to the bottom. Beyond its far edge, split antler hoops stack along an inward curve",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Quartermile pocket",
+      "look": "The walking ground is flat hard grey ice crust, running edge to edge to the bottom. Beyond its far edge, a hollow between three giant boulders looks toward a scree hill",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Snow tooth arch",
+      "look": "The walking ground is flat hard grey ice crust, running edge to edge to the bottom. Beyond its far edge, pale icicles hang under a black pointed rock lip",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Pine wax elbow",
+      "look": "The walking ground is flat worn pine slats, running edge to edge to the bottom. Beyond its far edge, rawhide flags stretch in a line above hazel crates",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Corniced run",
+      "look": "The walking ground is flat hard grey ice crust, running edge to edge to the bottom. Beyond its far edge, white cornices slump away beyond dark shale steps",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Snare chalk fork",
+      "look": "The walking ground is flat worn pine slats, running edge to edge to the bottom. Beyond its far edge, pale forked poles shelter a covered track board",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Grey uphill hide",
+      "look": "The walking ground is flat level glacial moraine, running edge to edge to the bottom. Beyond its far edge, rolled fur pads fill a neat run of back wall cubbies",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Antler notch rest",
+      "look": "The walking ground is flat worn pine slats, running edge to edge to the bottom. Beyond its far edge, curved antler cuttings bracket felt towels overhead",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Howl cirque",
+      "look": "The walking ground is flat hard grey ice crust, running edge to edge to the bottom. Beyond its far edge, a fractured cirque rises in layers above loden viewing stands",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Downwind shoulder",
+      "look": "The walking ground is flat hard grey ice crust, running edge to edge to the bottom. Beyond its far edge, the far snout of a pointed grey ridge hooks above prayer tags",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Scree hide-stock belt",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a portable belt rack holding stitched furs and tiny copper chits",
+      "opened": "the same rack opened out with the chits gathered beside it",
+      "skills": [
+        "Tailoring",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Horn glove nose",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a shaped antler sleeve covered by black wool flap",
+      "opened": "the same sleeve split open by a small sealed tin lootbox",
+      "skills": [
+        "Animal Handling",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Skycut antler disk",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a pale polished disk bolted into an antler foot",
+      "opened": "the same foot unclamped from the etched disk",
+      "skills": [
+        "Artistry",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Packed snowmelt salve",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a small thick-walled wood drink cup beside a packed cloth snowmelt pad",
+      "opened": "the same cup open with a lifted cloth pad",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Stiff-slot ice trap",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a small dry sap trough braced over a hinged rock cover",
+      "opened": "the same rock cover lowered and wedged under the trough",
+      "skills": [
+        "Crafting",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Split-hoop ice mitts",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a divided antler form wearing thick wool ice mitts",
+      "opened": "the same mitts loose and laced beside their form",
+      "skills": [
+        "Tailoring",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Charred bone tube",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a short placed vertical bone tube filled with icy gray resin",
+      "opened": "the same tube capped with a bent darkwood plug",
+      "skills": [
+        "Alchemy",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Rawhide scent baffle",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a freestanding angled sheet of tensed rawhide at a twig frame",
+      "opened": "the same sheet rolled back and secured against its frame",
+      "skills": [
+        "Athletics",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Track elder tending gear",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain blue fur-trimmed wool coat, face turned aside, bent over to pack a leather snow mitt case",
+      "opened": "the same leather snow mitt case on its original spot after the traveller has left",
+      "skills": [
+        "Animal Handling",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Hill nose caught off guard",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain grey hunter wrap, seated against an unlit lantern heel with the face turned aside",
+      "opened": "the same adult man in a plain grey hunter wrap kneels with head turned to the left at the same unlit lantern heel, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Survival",
+        "Intimidation"
+      ]
+    }
+  ]
+}

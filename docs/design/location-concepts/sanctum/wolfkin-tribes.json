@@ -1,0 +1,386 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Wolfkin Tribes",
+  "location": "The chapel of falling wings",
+  "line": "wolfkin pilgrims tie their loss and gratitude to the shapes of molted raptor feathers",
+  "signs": "empty nest circles, layered wing boards, prey-shaped stones",
+  "lair": "a high airy rafter hall whose supports resemble interlocking outspread wings",
+  "biome": "taiga",
+  "mapLook": "two wide spread wing roofs on white trunks round a small stone shrine",
+  "lean": 2,
+  "enemies": [
+    "Wolfkin Tribes",
+    "Beasts",
+    "Spirits",
+    "Elven Woods"
+  ],
+  "rooms": [
+    {
+      "name": "Unoccupied crown",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, several empty wicker nest circles lean back in a high curve behind the open path.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Feathertip shelter",
+      "look": "The walking ground is tamped red earth, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, ashwood tips cross at near right angles under tight strips of pale hide.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Hawk tally",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, polished tally bones stand narrow end out across the top of a low wall of bird marks.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "White hare stones",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, carved prey-shaped stones occupy shelves between bare birch trunks in the open chapel base.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Flight strip veranda",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, gray wing boards narrow to a slender point beneath a curved lane roof.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Slipped quill box",
+      "look": "The walking ground is pale ash parquet, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, feather shapes wrapped in blue-gray buckskin fill broad wall bins striped light and dark.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Stirrup pool",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, rope stirrups dangle above separate little slate basins with pale wing etchings.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Wind ribbon beam",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, blank messenger straps hang looped from a lintel in an open hut.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Loft of strange eggs",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, odd pale stone eggs rest on copper rings on a wall of squat trunks.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Feather trade room",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, narrow shelves hold short footed racks of inlaid shaft fragments.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Interlocked wing hall",
+      "look": "The walking ground is pale ash parquet, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, the rafter ends resemble interlocked outspread wings above tribute baskets of flight gear. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Last empty circle",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, giant bare nest hoops frame the shrine keeper's bench and shelves of woven mourning cloth. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Moltwing purse roll",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a squat blue-gray buckskin roll fastened with three ashwood toggles. With thin gilt or ivory ornamental edges and an embossed long pale shed feather, side-on facing left.",
+      "opened": "the roll opened to show stitched pockets of coins. The purse roll keeps its finish, base, height and left-facing side view, with an embossed long pale shed feather visible.",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Moltwing tally drum",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a flat ashwood reel with a narrow rectangular false cover. With thin gilt or ivory ornamental edges and an embossed long pale shed feather, side-on facing left.",
+      "opened": "the cover turned, exposing an intact square box. The tally drum keeps its finish, base, height and left-facing side view, with an embossed long pale shed feather visible.",
+      "skills": [
+        "Mining",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Moltwing tired interpreter",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman in a loose blue-gray buckskin coat seated with forearms folded and head turned left. Clothing in blue-gray buckskin with a small fabric patch shaped as long pale shed feather, side-on toward the left.",
+      "opened": "the same seated adult woman offering a rolled letter left. The same adult woman keeps the blue-gray buckskin with a small fabric patch shaped as long pale shed feather and the same side-on stance facing left.",
+      "skills": [
+        "Lore",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Moltwing seated runner",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man in an oversized blue-gray buckskin jacket seated on a small ashwood case, eyes under the hood. Clothing in blue-gray buckskin with a small fabric patch shaped as long pale shed feather, side-on toward the left.",
+      "opened": "the same seated adult man with wrists tied loosely together in front. The same adult man keeps the blue-gray buckskin with a small fabric patch shaped as long pale shed feather and the same side-on stance facing left.",
+      "skills": [
+        "Athletics",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Moltwing peel rack",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a narrow standing rack of braided flight jesses, each mortised into a ashwood comb. With thin gilt or ivory ornamental edges and an embossed long pale shed feather, side-on facing left.",
+      "opened": "two blanks pried out, leaving bright clean slots in the comb. The peel rack keeps its finish, base, height and left-facing side view, with an embossed long pale shed feather visible.",
+      "skills": [
+        "Crafting",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Moltwing stock trug",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a long ashwood trug covered by a tightly drawn blue-gray buckskin wrap. With thin gilt or ivory ornamental edges and an embossed long pale shed feather, side-on facing left.",
+      "opened": "the wrap rolled at the side, showing stacks of braided flight jesses. The stock trug keeps its finish, base, height and left-facing side view, with an embossed long pale shed feather visible.",
+      "skills": [
+        "Negotiation",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Moltwing pendant frame",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a flat upright ashwood frame with a narrow blue-gray buckskin privacy flap. With thin gilt or ivory ornamental edges and an embossed long pale shed feather, side-on facing left.",
+      "opened": "the flap folded down and an enamel pendant visible in a recess. The pendant frame keeps its finish, base, height and left-facing side view, with an embossed long pale shed feather visible.",
+      "skills": [
+        "Artistry",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Moltwing herb press",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high ashwood mortar set in a square standing rack with folded blue-gray buckskin cloths. With thin gilt or ivory ornamental edges and an embossed long pale shed feather, side-on facing left.",
+      "opened": "the pestle on its rest beside green dressing in the exposed bowl. The herb press keeps its finish, base, height and left-facing side view, with an embossed long pale shed feather visible.",
+      "skills": [
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Moltwing split bollard",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "a ashwood bollard with a detached jagged top leaning against it. With thin gilt or ivory ornamental edges and an embossed long pale shed feather, side-on facing left.",
+      "opened": "the jagged top laid flat in the foot of the same bollard. The split bollard keeps its finish, base, height and left-facing side view, with an embossed long pale shed feather visible.",
+      "skills": [
+        "Athletics",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Moltwing oath drum",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a low ashwood drum with woven blue-gray buckskin fringe and a corded leather head. With thin gilt or ivory ornamental edges and an embossed long pale shed feather, side-on facing left.",
+      "opened": "the fringe pinned up and two carved beating sticks laid on its head. The oath drum keeps its finish, base, height and left-facing side view, with an embossed long pale shed feather visible.",
+      "skills": [
+        "Leadership",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Moltwing spore basket",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a woven ashwood pod carrier with ragged dormant yellow growths inside. With thin gilt or ivory ornamental edges and an embossed long pale shed feather, side-on facing left.",
+      "opened": "the same carrier capped by a fitted blue-gray buckskin hood. The spore basket keeps its finish, base, height and left-facing side view, with an embossed long pale shed feather visible.",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Moltwing counterweight arch",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a freestanding ashwood trestle with a wide blank barrier held at a diagonal. With thin gilt or ivory ornamental edges and an embossed long pale shed feather, side-on facing left.",
+      "opened": "the same barrier hoisted above a clear opening. The counterweight arch keeps its finish, base, height and left-facing side view, with an embossed long pale shed feather visible.",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Moltwing fever textile",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "medium",
+      "look": "a sodden blue-gray buckskin roll on a narrow ashwood stand, its far end mottled amber. With thin gilt or ivory ornamental edges and an embossed long pale shed feather, side-on facing left.",
+      "opened": "the mottled end folded under a fresh tightly tied cover. The fever textile keeps its finish, base, height and left-facing side view, with an embossed long pale shed feather visible.",
+      "skills": [
+        "Doctor",
+        "Survival"
+      ]
+    }
+  ]
+}

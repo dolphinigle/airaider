@@ -1,0 +1,333 @@
+{
+  "locationType": "Mountains / Frozen North",
+  "enemy": "Orc Horde",
+  "location": "The mule flintcut",
+  "line": "a broken mountain trade route seized to exploit pale flint",
+  "signs": "rawhide haulers, split flint pallets, tusk rope guides",
+  "lair": "a flat raised path through an old flint-cut wound in the cliff",
+  "biome": "mountains",
+  "mapLook": "rawhide hoists on a broad striped flintcut",
+  "lean": 2,
+  "enemies": [
+    "Orc Horde",
+    "Greenskins",
+    "Bandits",
+    "Tribesmen"
+  ],
+  "rooms": [
+    {
+      "name": "Pale flint pass",
+      "look": "The walking ground is flat firm white flint crumbs, running edge to edge to the bottom. Beyond its far edge, long facets rise around pitched rawhide",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Carry rail apron",
+      "look": "The walking ground is flat pressed clay and reed mats, running edge to edge to the bottom. Beyond its far edge, slim hoists divide stacks of flint packets",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Plaited rope stock",
+      "look": "The walking ground is flat flat grey stone, running edge to edge to the bottom. Beyond its far edge, short ropes hang down a narrow boulder shelf",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Tusk marker lip",
+      "look": "The walking ground is flat firm white flint crumbs, running edge to edge to the bottom. Beyond its far edge, scratched horns line an overhang above pointed white stone",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Unsteady flint bend",
+      "look": "The walking ground is flat firm white flint crumbs, running edge to edge to the bottom. Beyond its far edge, sharp grey flint faces split a long smooth ledge behind",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Clay cover bump",
+      "look": "The walking ground is flat pressed clay and reed mats, running edge to edge to the bottom. Beyond its far edge, hide flaps rise beside small drifting shale piles",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Hide scrape truck",
+      "look": "The walking ground is flat firm white flint crumbs, running edge to edge to the bottom. Beyond its far edge, sled pans lie upended against a rock wall",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Chipping-stone vault",
+      "look": "The walking ground is flat flat grey stone, running edge to edge to the bottom. Beyond its far edge, small anvils gleam below a row of pale sharp flakes",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Back shoulder canopy",
+      "look": "The walking ground is flat pressed clay and reed mats, running edge to edge to the bottom. Beyond its far edge, clean reed packs back onto a wide rear brace",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Split upcharge nook",
+      "look": "The walking ground is flat flat grey stone, running edge to edge to the bottom. Beyond its far edge, half-empty stone boxes stand next to battered tusk stands",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Flintcut throat",
+      "look": "The walking ground is flat firm white flint crumbs, running edge to edge to the bottom. Beyond its far edge, the flint quarry face opens wide behind a rough rope ramp",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Winding stone recess",
+      "look": "The walking ground is flat pressed clay and reed mats, running edge to edge to the bottom. Beyond its far edge, a pale arc of sheer flint stretches behind sloped stone tiers",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Rawhide edge purse",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a bag sewn on a stone block holding flint bundles and copper coin bars",
+      "opened": "the same bag split open with coin bars weighed on its block",
+      "skills": [
+        "Mining",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Chipper's flint pouch",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "an oblong flat wood pouch with a knotted grey strap",
+      "opened": "the same pouch unstrapped around an intact flat lootbox",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Tusk inset blade",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a shallow polished flint sign inset in a tusk display brace",
+      "opened": "the same brace loose beside the free flint piece",
+      "skills": [
+        "Mining",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Hide turpentine bowl",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a tan hide holder fitted around a broad wooden salve bowl",
+      "opened": "the same holder laid beside the bowl with its lid tipped up",
+      "skills": [
+        "Alchemy",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Wound-shelf crank",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a heavy stone-tipped crank over its short low metal base",
+      "opened": "the same crank lowered and secured back to its base",
+      "skills": [
+        "Athletics",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Rope grip sole",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a plank with welded thongs, heel guards and ankle wraps",
+      "opened": "the same wraps fitted around a low wooden ankle form",
+      "skills": [
+        "Tailoring",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Flint dust pan",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a dark portable pan full of thick white stone dust",
+      "opened": "the same pan covered with damp hide",
+      "skills": [
+        "Alchemy",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Stacked flint teeth",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a portable slab shield formed by flint blades locked behind loose rope rails",
+      "opened": "the same slab shield hinged open beside the rails",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Hide hauler dropping the load",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain black hide coat, face turned aside, sitting low next to a sack on a small wooden chock",
+      "opened": "the same sack on a small wooden chock on its original spot after the traveller has left",
+      "skills": [
+        "Athletics",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Flint marker overcome",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a plain ochre loin wrap and shirt, seated against a folded pack of stone samples with the face turned aside",
+      "opened": "the same adult woman in a plain ochre loin wrap and shirt sits side-on with knees drawn up at the same folded pack of stone samples, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Mining",
+        "Leadership"
+      ]
+    }
+  ]
+}

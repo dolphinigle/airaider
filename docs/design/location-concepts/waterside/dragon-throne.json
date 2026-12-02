@@ -1,0 +1,333 @@
+{
+  "locationType": "Waterside",
+  "enemy": "Dragon Throne",
+  "location": "The glass slipway",
+  "line": "a quay of flooded annealing channels cooling stamped bronze hulls",
+  "signs": "green bronze scutes, hexagonal vent grilles, black charred hull frames",
+  "lair": "a great copper keel raised over a turquoise channel",
+  "biome": "waterside",
+  "mapLook": "green metal dock and dark hull above blue channels",
+  "lean": 1,
+  "enemies": [
+    "Dragon Throne",
+    "Dragons",
+    "Golems",
+    "Constructs"
+  ],
+  "rooms": [
+    {
+      "name": "Keel approach step",
+      "look": "The walking ground is flat smooth dark wave-cut sandstone, running edge to edge to the bottom. Beyond its far edge, big castle-grey columns bracket a green drydock gap",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Ladder bell canopy",
+      "look": "The walking ground is flat blue-glazed kiln blocks, running edge to edge to the bottom. Beyond its far edge, bronze scales curl under a low terracotta shelter",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Kilnware cage",
+      "look": "The walking ground is flat grooved flat olive slate, running edge to edge to the bottom. Beyond its far edge, hexagonal vent grilles sit above shelved moulds",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Oxidized hull apron",
+      "look": "The walking ground is flat smooth dark wave-cut sandstone, running edge to edge to the bottom. Beyond its far edge, silver panels emerge alongside a huge overturned green hull skeleton",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Hanging vat bank",
+      "look": "The walking ground is flat smooth dark wave-cut sandstone, running edge to edge to the bottom. Beyond its far edge, copper vat rims lean behind a sloped bank open to water",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Tag flue",
+      "look": "The walking ground is flat blue-glazed kiln blocks, running edge to edge to the bottom. Beyond its far edge, burnt tags hang above black charcoal baths",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cracked grille run",
+      "look": "The walking ground is flat blue-glazed kiln blocks, running edge to edge to the bottom. Beyond its far edge, stacking vents reveal golden-lit tubes at the back",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Kilndry floor bench",
+      "look": "The walking ground is flat grooved flat olive slate, running edge to edge to the bottom. Beyond its far edge, narrow ceramic runners rise beside shovel racks",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Slate survey perch",
+      "look": "The walking ground is flat blue-glazed kiln blocks, running edge to edge to the bottom. Beyond its far edge, a pollarded awning covers a low resting wall of warm slate",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Brass dovetail stretch",
+      "look": "The walking ground is flat grooved flat olive slate, running edge to edge to the bottom. Beyond its far edge, cracked square hammers face deep knee braces of wood",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Jade drydock keel",
+      "look": "The walking ground is flat smooth dark wave-cut sandstone, running edge to edge to the bottom. Beyond its far edge, a copper-green keel spans a wide turquoise channel held by huge posts",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Tile firing arches",
+      "look": "The walking ground is flat blue-glazed kiln blocks, running edge to edge to the bottom. Beyond its far edge, three flattened red tile arches frame a steep ramp above the quay",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Laminated rivet scoop",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a shallow fitted scoop with paper-wrapped pins and tapered bronze money",
+      "opened": "the pins ready in a side holder and bronze money stood on edge in the scoop",
+      "skills": [
+        "Negotiation",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Foundry check dome",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a dark shallow dome with a low square catch knob",
+      "opened": "the lifted dome beside a narrow riveted closed lootbox",
+      "skills": [
+        "Crafting",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Vented scute impression",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a rounded relief of emerald metal behind a narrow fired-earth vent grate",
+      "opened": "the grate up on one edge, revealing a loose bronze scute",
+      "skills": [
+        "Artistry",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Braced cooling cravat",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a terracotta cooling jug under a flexible blue flax collar",
+      "opened": "the collar spread along the jug's side next to unscrewed stopper",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Loose bronze jig",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a crouching iron bracket fixture loaded with a springy bent bronze comb",
+      "opened": "the comb set snugly behind its bracket as one flat bundle",
+      "skills": [
+        "Athletics",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Copper-rim welder bib",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a bentwood stand dressed in fringed protective leather and bright copper shoulder rims",
+      "opened": "the shoulder rims unbuckled but threaded on the same waiting board",
+      "skills": [
+        "Tailoring",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Oxide filter cone",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "an openwork square copper cone with powdery green accumulation in its corners",
+      "opened": "the copper cone capped by an octagonal charcoal cartridge",
+      "skills": [
+        "Alchemy",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Bar-weight slip gauge",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a weighed rectangular grille suspended from a pair of long feet",
+      "opened": "the grille tilted up by a copper wedge and hold cord",
+      "skills": [
+        "Ranged",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Slip runner testing the lashings",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain clay-brown work coat, face turned aside, bent over to pack an off-white ceramic wheeled block",
+      "opened": "the same off-white ceramic wheeled block on its original spot after the traveller has left",
+      "skills": [
+        "Negotiation",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Keel clerk at the scale point",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a drab green belted tunic, seated against a closed brass survey box with the face turned aside",
+      "opened": "the same adult man in a drab green belted tunic kneels with head turned to the left at the same closed brass survey box, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Magic"
+      ]
+    }
+  ]
+}

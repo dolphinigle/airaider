@@ -1,0 +1,333 @@
+{
+  "locationType": "Wastes",
+  "enemy": "Elven Woods",
+  "location": "The stone seed asylum",
+  "line": "fossil seedbeds preserved by a green silk refuge on wind-cut benches",
+  "signs": "green gauze slopes, fossil nuts set upright, chalk rings around shallow bowls",
+  "lair": "an excavated library of petrified root tips held in drilled pale stone shelves",
+  "biome": "savanna",
+  "mapLook": "sandstone seed niches under shadowed scraps of green gauze",
+  "lean": 1,
+  "enemies": [
+    "Elven Woods",
+    "Plants",
+    "Spirits",
+    "Beasts"
+  ],
+  "rooms": [
+    {
+      "name": "Upright nut trail",
+      "look": "The walking ground is flat flat chalky green grit, running edge to edge to the bottom. Beyond its far edge, black fossil nuts jut out of pale green pedestals in chalk rings",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Sickness"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Gauze lip shelter",
+      "look": "The walking ground is flat level pale threaded felt, running edge to edge to the bottom. Beyond its far edge, patches of dark green silk drape over slotted pole covers",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Seed slate librarium",
+      "look": "The walking ground is flat flat pale green shale, running edge to edge to the bottom. Beyond its far edge, rows of cut pale green stone bowls spiral around a shaded wall",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Root grid slope",
+      "look": "The walking ground is flat flat chalky green grit, running edge to edge to the bottom. Beyond its far edge, a pair of prehistoric root casts surveys the rear line of nut stands",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Sickness"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Baked leaf bend",
+      "look": "The walking ground is flat flat chalky green grit, running edge to edge to the bottom. Beyond its far edge, outline leaves emerge from a wide uplifted blade of stone",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cool acorn supply shelf",
+      "look": "The walking ground is flat level pale threaded felt, running edge to edge to the bottom. Beyond its far edge, shallow conical bins flank a green curtain knotted into a curved opening",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Low false valley",
+      "look": "The walking ground is flat flat chalky green grit, running edge to edge to the bottom. Beyond its far edge, crumbled plaster bowl caps sit near highly layered ochre rock",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Sickness",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Basket of bare roots",
+      "look": "The walking ground is flat flat pale green shale, running edge to edge to the bottom. Beyond its far edge, large arcing root patterns cast deep shadows on cream floor lights",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Shadow seed bench",
+      "look": "The walking ground is flat level pale threaded felt, running edge to edge to the bottom. Beyond its far edge, green doubled gauze casts cool dapple on old wide rock seats",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Grafted ash apse",
+      "look": "The walking ground is flat flat pale green shale, running edge to edge to the bottom. Beyond its far edge, a round hollow of root tips opens toward ridged dried stone",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Stone seed library",
+      "look": "The walking ground is flat flat chalky green grit, running edge to edge to the bottom. Beyond its far edge, deep drilled shelves show immense petrified tips over a broad flat plaza",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Green gauge hearth",
+      "look": "The walking ground is flat level pale threaded felt, running edge to edge to the bottom. Beyond its far edge, tall silk slopes shade a circular opening framing a massive smooth nut fossil",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Held acorn serving press",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a footed acorn stand grasping compact green cloth bundles and wax fossil coins",
+      "opened": "bundles turned outward and wax fossil circles aligned in the left pressed slot",
+      "skills": [
+        "Negotiation",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Fossil nut lip cowl",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a cap of cut limestone with black ridges running into a tight green seam",
+      "opened": "the seam pulled loose beside a still shut black seed case",
+      "skills": [
+        "Roguery",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Root cross-cut fossil clasp",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a pale cross-section of root ruled with tiny green rings stuck under a loose clasp",
+      "opened": "the green fossil upright in its opened stone clasp with the rings exposed",
+      "skills": [
+        "Artistry",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Seed oil warming sac",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a square canvas water sac with turn-down green bandage loops and a low warm spigot",
+      "opened": "the loops unthreaded and the spigot open over a flat drinking board",
+      "skills": [
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Slung bowl hinge",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a footed clay bowl tilting on a broken hooked ash-wood bearing",
+      "opened": "the bowl angled safely inside its ash frame on a new tripod stop",
+      "skills": [
+        "Melee",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Gauze wind shins",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a red root stand wrapped in protective gauze shinguards stiffened by curved fossil tips",
+      "opened": "the green shinguards unclasped across the low red stand",
+      "skills": [
+        "Tailoring",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Hard nut rind seep",
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "an enormous nut husk carved into a portable bowl with dark green sour oil inside",
+      "opened": "a raised cork round held flush against the oil-stained rim",
+      "skills": [
+        "Alchemy",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Root-grid half fan",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a sloping raised panel of cut branches which closes a carved stone garden gate",
+      "opened": "the half fan pivots across the left stone foot with clear space on the right",
+      "skills": [
+        "Ranged",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Seed tending pilgrim brushing dust away",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain green open work smock over an underdress, face turned aside, sitting low next to a low fossil-acorn cradle",
+      "opened": "the same low fossil-acorn cradle on its original spot after the traveller has left",
+      "skills": [
+        "Nature",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Wind garden guard beside the binder",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a plain white shawl and slate trousers, seated against a green corded seed binder with the face turned aside",
+      "opened": "the same adult woman in a plain white shawl and slate trousers sits side-on with knees drawn up at the same green corded seed binder, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Spirit"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "locationType": "Wastes",
+  "enemy": "Dragon Throne",
+  "location": "The brazed scute road",
+  "line": "a line of dropped kilns and sun-fired post shelters across badlands",
+  "signs": "thin blue tin scutes, sun-red kiln bells, missing yellow sand traps",
+  "lair": "a stack of ceramic kiln bells under a wind-scoured dragon-shaped ridge",
+  "biome": "desert",
+  "mapLook": "dragon bluff and chimney-sized red bells above sand",
+  "lean": 2,
+  "enemies": [
+    "Dragon Throne",
+    "Dragons",
+    "Gargoyles",
+    "Constructs"
+  ],
+  "rooms": [
+    {
+      "name": "Yellow wind scoop",
+      "look": "The walking ground is flat flat yellow sandstone pavement, running edge to edge to the bottom. Beyond its far edge, deposits of straw sand surround deep red fluted scoops",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Tin scale strip",
+      "look": "The walking ground is flat smooth kiln red tile, running edge to edge to the bottom. Beyond its far edge, blue scutes overlap under the eave like a sharp lean-to",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cool bell kiln",
+      "look": "The walking ground is flat flat dark-grey fired clay, running edge to edge to the bottom. Beyond its far edge, fired bells hang loosely in a deep open cabinet",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Stair of black footholes",
+      "look": "The walking ground is flat flat yellow sandstone pavement, running edge to edge to the bottom. Beyond its far edge, a row of slim stairs rises behind an abandoned soot grate",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Bell throat cut",
+      "look": "The walking ground is flat flat yellow sandstone pavement, running edge to edge to the bottom. Beyond its far edge, two dunes lean over a lowered kiln hood cracked in half",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Lip solder booth",
+      "look": "The walking ground is flat smooth kiln red tile, running edge to edge to the bottom. Beyond its far edge, shallow cups of brazing chips sit on red shelves behind a screen",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Pale blister flats",
+      "look": "The walking ground is flat flat yellow sandstone pavement, running edge to edge to the bottom. Beyond its far edge, blisters of fired sand bubble around a jumbled coat of scutes at back",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Dragon foot tray hall",
+      "look": "The walking ground is flat flat dark-grey fired clay, running edge to edge to the bottom. Beyond its far edge, sunlit tall foot-serrated troughs line up on a wet-marked dry wall",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cooling index bench",
+      "look": "The walking ground is flat smooth kiln red tile, running edge to edge to the bottom. Beyond its far edge, a line of straw-filled rest boxes peeks out below a roof stained pale red",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Harvest scute trough",
+      "look": "The walking ground is flat flat dark-grey fired clay, running edge to edge to the bottom. Beyond its far edge, open bowled scute carriers tilt into a V against a dark wall",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Stepped bell kilns",
+      "look": "The walking ground is flat flat yellow sandstone pavement, running edge to edge to the bottom. Beyond its far edge, kiln bells stack like stairheads beneath a dragon-shaped badland ridge",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Sun trap wings",
+      "look": "The walking ground is flat smooth kiln red tile, running edge to edge to the bottom. Beyond its far edge, three red clay walls spread around a mirrored kiln eye with vast blue doorframes",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Kiln belt change rail",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a cupped strip of tin holding blue tin blanks, wrapped washers and cast claw-shaped pennies",
+      "opened": "the curved pennies spread among the raised blue tin shoulders",
+      "skills": [
+        "Negotiation",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Dune capstan eye",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a round fired-sand lump with a half-mounted bright copper cover",
+      "opened": "the cap rolled to its side with a small sealed case in the sandy cavity",
+      "skills": [
+        "Roguery",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Rough sun-scute fork",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a fired yellow scute in a split-jaw tin fork stained blue at its inward tip",
+      "opened": "the scute balanced at an angle on one open jaw, light catching its dark image",
+      "skills": [
+        "Magic",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Pack bell boil pack",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a clay handbell wrapped in thick gauze and a cap of clean water",
+      "opened": "the pale gauze unwound from its ringing mouth with the water cap upright",
+      "skills": [
+        "Doctor",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Glassed lever guard",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a short looped kiln pedal in a thin ceramic base with a crack along one turn",
+      "opened": "the loop tucked under a flat stone pedal rest across its base",
+      "skills": [
+        "Melee",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Kiln-foot slide boots",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "paired hot-floor boots with red padding strapped to a wavy board seen at a left-facing three-quarter view",
+      "opened": "the brown board held flat with the split boots unstrapped across its long side",
+      "skills": [
+        "Athletics",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Rotten scute paint collar",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a round blue metal collar filled with grey pigment bubbling at one protruding fold",
+      "opened": "the pigment held beneath a broad cork pillow lashed over its protruding fold",
+      "skills": [
+        "Alchemy",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Sand trap float jaws",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a portable low tile grate held loosely between two fire-black feet",
+      "opened": "the bright grate lifted onto a copper prong with the gap below clear",
+      "skills": [
+        "Ranged",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Roadsmith waiting at the shade line",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in an ordinary camel-brown work shirt and leggings, face turned aside, kneeling to tie up a small tin scute harness",
+      "opened": "the same small tin scute harness on its original spot after the traveller has left",
+      "skills": [
+        "Smithing",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Sand trap hand resting at the kiln",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a plain smoke-grey close-fitting wool coat, seated against a scattered ceramic sand trap with the face turned aside",
+      "opened": "the same adult woman in a plain smoke-grey close-fitting wool coat sits cross-legged at the same scattered ceramic sand trap, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Survival"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "locationType": "Wilderness",
+  "enemy": "Western Kingdom",
+  "location": "The royal hawthorn hunt",
+  "line": "a showpiece hunting road toward a secluded stag yard",
+  "signs": "brass antler badges, quilted red pads, clean oak rails",
+  "lair": "a long stag pavilion beneath a forked hawthorn",
+  "biome": "forest",
+  "mapLook": "long red hunting pavilion within spring woodland",
+  "lean": 2,
+  "enemies": [
+    "Western Kingdom",
+    "Soldiers",
+    "Beasts",
+    "Bandits"
+  ],
+  "rooms": [
+    {
+      "name": "Royal tag lane",
+      "look": "The walking ground is flat firm chalk trail, running edge to edge to the bottom. Beyond its far edge, gold discs hang from branches above a line of slim painted rails",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Sickness"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Hawthorn roof walk",
+      "look": "The walking ground is flat wide tawny oak boards, running edge to edge to the bottom. Beyond its far edge, broad hawthorn limbs rise around folded hedge tents",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Huntsman's old cupboard",
+      "look": "The walking ground is flat honey-coloured stone tiles, running edge to edge to the bottom. Beyond its far edge, lowered shelves of polished plates fill a spare stables wall",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Horn table",
+      "look": "The walking ground is flat wide tawny oak boards, running edge to edge to the bottom. Beyond its far edge, small stool marks ring a deep oak dais",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Sickness"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Stag hedge zigzag",
+      "look": "The walking ground is flat firm chalk trail, running edge to edge to the bottom. Beyond its far edge, a high parallel hedge leads the eye to a row of thin stakes",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Hand-wash orchard",
+      "look": "The walking ground is flat wide tawny oak boards, running edge to edge to the bottom. Beyond its far edge, a chalk arch shades a pair of rear wash ewers",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Antler rub patch",
+      "look": "The walking ground is flat firm chalk trail, running edge to edge to the bottom. Beyond its far edge, tall deer rubs score pale trunks on the far hillslope",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Sickness",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Footman parcel yard",
+      "look": "The walking ground is flat wide tawny oak boards, running edge to edge to the bottom. Beyond its far edge, a rack of folded quilts stands by the red canopy",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Quilting nook",
+      "look": "The walking ground is flat honey-coloured stone tiles, running edge to edge to the bottom. Beyond its far edge, compact benches shelter green silk pads in glazed cupboards",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Oak screen pavilion",
+      "look": "The walking ground is flat wide tawny oak boards, running edge to edge to the bottom. Beyond its far edge, thin oak slats shape a red eave above a long quiet window",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Forked hawthorn hall",
+      "look": "The walking ground is flat wide tawny oak boards, running edge to edge to the bottom. Beyond its far edge, a tall trunk parts a ceremonial lodge behind the centre",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Antler crest grove",
+      "look": "The walking ground is flat firm chalk trail, running edge to edge to the bottom. Beyond its far edge, broad hawthorn shadows fan away from a gilded antler arch",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Gilt badge levy tray",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a waxed revolving tray carrying wrapped hawthorn pads and a row of royal bronze badges",
+      "opened": "the same tray tipped with its badges sorted beside the fresh padded rolls",
+      "skills": [
+        "Artistry",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Oak parcel skate",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a wooden parcel drawer beneath a narrow hauling skate",
+      "opened": "the same drawer open with a small strapped coffer set by it",
+      "skills": [
+        "Crafting",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Etched horn finial",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a bone horn finial inset in a plain three-foot display mount",
+      "opened": "the same mount with the finial laid along its top",
+      "skills": [
+        "Artistry",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Quilted herb packets",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "folded red quilt pockets full of plain herb packets hanging on a short frame",
+      "opened": "the same frame with one pocket folded open and the packet visible",
+      "skills": [
+        "Doctor",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Fallen rail catch",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a loose oak crossrail resting on its tied hinge frame",
+      "opened": "the same rail blocked upright with a small wedge in its base",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Antler badge belt",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a freestanding peg support for a padded crimson utility belt",
+      "opened": "the same belt opened from its gilt clasp with the loop left hanging",
+      "skills": [
+        "Tailoring",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Vinegar horn jar",
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a brown horn cup full of black sour slush on a portable wooden skirt",
+      "opened": "the same cup sealed under a dark lid",
+      "skills": [
+        "Cooking",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Quilted pavise barrier",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a tall thick folded hide panel fitted to two connected wooden feet",
+      "opened": "the same panel swung entirely to one side of its feet",
+      "skills": [
+        "Athletics",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Falconer's clerk stepping away",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain grey cotehardie, face turned aside, leaning forward to check an empty leather hood box",
+      "opened": "the same empty leather hood box on its original spot after the traveller has left",
+      "skills": [
+        "Artistry",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Hunt marshal without a horse",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain russet cloak, seated against a short oak hunting bench with the face turned aside",
+      "opened": "the same adult man in a plain russet cloak rests low on one knee at the same short oak hunting bench, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Leadership",
+        "Intimidation"
+      ]
+    }
+  ]
+}

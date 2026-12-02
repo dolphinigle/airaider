@@ -1,0 +1,333 @@
+{
+  "locationType": "Waterside",
+  "enemy": "Southern Isles",
+  "location": "The painted reef yard",
+  "line": "a shallow bright reef shelter turned into a field of sailmakers' ramps",
+  "signs": "banana-yellow sail squares, red resin floats, white shell braces",
+  "lair": "a lighthouse rib with scaffolding pointing up out of a coral ring",
+  "biome": "waterside",
+  "mapLook": "lacquered sail panels at a white reef spiral",
+  "lean": 3,
+  "enemies": [
+    "Southern Isles",
+    "Bandits",
+    "Mermen",
+    "Beasts"
+  ],
+  "rooms": [
+    {
+      "name": "Red resin tide steps",
+      "look": "The walking ground is flat level pink shell mortar, running edge to edge to the bottom. Beyond its far edge, flat sky catches on red resin floats along the bay",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Shell saw shelter",
+      "look": "The walking ground is flat blue-washed cypress boards, running edge to edge to the bottom. Beyond its far edge, arched braces curve along the eaves of a bright sloped tray",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Mast-paint nook",
+      "look": "The walking ground is flat flat red coral bricks, running edge to edge to the bottom. Beyond its far edge, square window light falls across red and white half-masts stood up to dry",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Yellow rigging pad",
+      "look": "The walking ground is flat level pink shell mortar, running edge to edge to the bottom. Beyond its far edge, huge sails fold like paper across the rail beyond the walk",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Reef-rib crook",
+      "look": "The walking ground is flat level pink shell mortar, running edge to edge to the bottom. Beyond its far edge, a low coral reef curls beyond an abrupt yellow mooring post",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Gilt sailpatch counter",
+      "look": "The walking ground is flat blue-washed cypress boards, running edge to edge to the bottom. Beyond its far edge, smooth sail patches hang in layered fans along the slats",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Tideway dye lip",
+      "look": "The walking ground is flat level pink shell mortar, running edge to edge to the bottom. Beyond its far edge, blue sea cups spill down a bed of folded painted stone",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Reef tack cupboard",
+      "look": "The walking ground is flat flat red coral bricks, running edge to edge to the bottom. Beyond its far edge, three ropes coil around a tiered coral triangle",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cypress sling camp",
+      "look": "The walking ground is flat blue-washed cypress boards, running edge to edge to the bottom. Beyond its far edge, unoccupied cotton slings sit beneath white braces and red floats",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Flag pin shed",
+      "look": "The walking ground is flat flat red coral bricks, running edge to edge to the bottom. Beyond its far edge, conical rolls of red and blue sailcloth rest in a dark slat corner",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Lighthouse rib",
+      "look": "The walking ground is flat level pink shell mortar, running edge to edge to the bottom. Beyond its far edge, a pale unskinned lighthouse rises out of a ring of washed coral",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Storm pennant ramp",
+      "look": "The walking ground is flat blue-washed cypress boards, running edge to edge to the bottom. Beyond its far edge, two huge painted reef spars are lashed high behind a sloping red hull",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Resin float stamp dues",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a red teardrop float wreathed with lacquer tabs and carved coral money discs",
+      "opened": "the tabs sorted beside a fan of coral coins on the low teardrop stand",
+      "skills": [
+        "Negotiation",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Yellow flag tape tip",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a big folded yellow pennant with a rigid outlined tip",
+      "opened": "the outlined tip flipped back to show a closed green lootbox",
+      "skills": [
+        "Roguery",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Reef rib needle seal",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a bright white brace fragment clasping a curved gold sail needle",
+      "opened": "the needle lifted over a white shell crease on its side",
+      "skills": [
+        "Artistry",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Signal-maker's cold pad",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a folded colored sail patch wound with off-white gauze around a glass cold water holder",
+      "opened": "the holder opened at one end with the gauze flattened on the same patch",
+      "skills": [
+        "Doctor",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Splay-footed reef vice",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a heavy double-tonged red wood vice at the end of a narrow base",
+      "opened": "the tongs firmly lowered around a stop pin inside the foot",
+      "skills": [
+        "Melee",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Flexible lookout gloves",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a wide cutout hook dressed in rimmed gloves with net-mesh palms",
+      "opened": "the net gloves unhooked and open over the side of a hook foot",
+      "skills": [
+        "Tailoring",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Blue patch varnish puffer",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a dark blue creased tube in a red wood stand breathing rancid dye",
+      "opened": "the rim of its creased tube stitched shut over a red drying block",
+      "skills": [
+        "Alchemy",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Lighthouse yard half-door",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a rounded shelf door mounted on two broad red reef-braced feet",
+      "opened": "the door in profile with a slip of yellow cloth tied around the trailing handle",
+      "skills": [
+        "Ranged",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Reef flagger at the rolled sails",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain undyed cotton jacket, face turned aside, bent over to pack a folded banana-yellow cotton flag",
+      "opened": "the same folded banana-yellow cotton flag on its original spot after the traveller has left",
+      "skills": [
+        "Leadership",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Sail dye assistant near the pegs",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain slate cotton shirt and brown trousers, seated against a small indigo sailpin frame with the face turned aside",
+      "opened": "the same adult man in a plain slate cotton shirt and brown trousers kneels with head turned to the left at the same small indigo sailpin frame, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Tailoring",
+        "Intimidation"
+      ]
+    }
+  ]
+}

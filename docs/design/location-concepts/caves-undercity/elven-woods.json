@@ -1,0 +1,333 @@
+{
+  "locationType": "Caves / Undercity",
+  "enemy": "Elven Woods",
+  "location": "The milkroot undergarden",
+  "line": "a subterranean grove planted around an enormous white central taproot",
+  "signs": "silver moss tracers, living wicker gates, cream bark cups",
+  "lair": "a ring of white root terraces around a smooth water eye",
+  "biome": "forest",
+  "mapLook": "cave apertures and white twisted roots under a fern roof",
+  "lean": 2,
+  "enemies": [
+    "Elven Woods",
+    "Plants",
+    "Spirits",
+    "Insects"
+  ],
+  "rooms": [
+    {
+      "name": "Milkroot crevice",
+      "look": "The walking ground is flat broad red clay, running edge to edge to the bottom. Beyond its far edge, thick white roots emerge through a high cleft",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Moss mattress bay",
+      "look": "The walking ground is flat pressed bark ribbons, running edge to edge to the bottom. Beyond its far edge, moss pads hang from slim woven trays",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Root flour chest",
+      "look": "The walking ground is flat even slabs of milk-white stone, running edge to edge to the bottom. Beyond its far edge, white cups stack against shelves of cream wood",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Willow wire atelier",
+      "look": "The walking ground is flat even slabs of milk-white stone, running edge to edge to the bottom. Beyond its far edge, silver roots spread like wires behind square trays",
+      "cover": "indoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Worn silver root turn",
+      "look": "The walking ground is flat pressed bark ribbons, running edge to edge to the bottom. Beyond its far edge, pale roots step in layers behind thick moss perches",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Braid swing shelf",
+      "look": "The walking ground is flat even slabs of milk-white stone, running edge to edge to the bottom. Beyond its far edge, a shallow wall niche holds loops of wicker strands",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Stalactite peat break",
+      "look": "The walking ground is flat even slabs of milk-white stone, running edge to edge to the bottom. Beyond its far edge, thick peat shears away behind a row of low roots",
+      "cover": "indoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Pale splice floor",
+      "look": "The walking ground is flat even slabs of milk-white stone, running edge to edge to the bottom. Beyond its far edge, cream bark boards turn into a kiln-shaped niche",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Moss steam bench",
+      "look": "The walking ground is flat pressed bark ribbons, running edge to edge to the bottom. Beyond its far edge, leaf bowls sit along a rear white-bark bench",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Woven gate race",
+      "look": "The walking ground is flat even slabs of milk-white stone, running edge to edge to the bottom. Beyond its far edge, living gates fold behind standing winding reeds",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Milkroot eye",
+      "look": "The walking ground is flat even slabs of milk-white stone, running edge to edge to the bottom. Beyond its far edge, a ring of white roots terraces down to a round still pool",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Root choir vault",
+      "look": "The walking ground is flat even slabs of milk-white stone, running edge to edge to the bottom. Beyond its far edge, ten large cream roots rise beneath a silver stone curve",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Cream bark tally half",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a buckled bark cup holding wrapped moss goods and rounded shell coins",
+      "opened": "the same cup unfolded with shell coins laid beside the packets",
+      "skills": [
+        "Nature",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Wicker dew box",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a tall sap wicker box fastened under a hard white strap",
+      "opened": "the same box open with a closed reed lootbox tucked beside it",
+      "skills": [
+        "Roguery",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Spider-root amber thread",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a twist of bright amber roots across a white bark ring",
+      "opened": "the same twist hung loose along one side of its ring",
+      "skills": [
+        "Artistry",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Milky fern hand cup",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a low cup of medicinal white fern water in a spare wicker stand",
+      "opened": "the same cup opened in the stand with leaves beside it",
+      "skills": [
+        "Nature",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Bent fern root cleat",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a narrow arch of hard fern roots on a small portable footing",
+      "opened": "the same arch held flat in its slot",
+      "skills": [
+        "Nature",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "White spore wrist splice",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a wide bench form carrying folded barkcloth wraps and waxed fingers",
+      "opened": "the same wrap slipped open at its seams",
+      "skills": [
+        "Tailoring",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Souring peat pipe",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "an upright hollow root holding clotted black peat",
+      "opened": "the same root plugged with a creamy bark lid",
+      "skills": [
+        "Alchemy",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Folded living door",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a self-standing pair of short wicker leaves twisted together on their frame",
+      "opened": "the same leaves separated and kept open against the frame",
+      "skills": [
+        "Nature",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Root braider gathering tools",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a rough cream work apron, face turned aside, kneeling to tie up a bent reed knife sheath",
+      "opened": "the same bent reed knife sheath on its original spot after the traveller has left",
+      "skills": [
+        "Nature",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Moss keeper caught beside their kit",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a plain green tunic, seated against a linen moss satchel with the face turned aside",
+      "opened": "the same adult woman in a plain green tunic sits cross-legged at the same linen moss satchel, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Survival",
+        "Intimidation"
+      ]
+    }
+  ]
+}

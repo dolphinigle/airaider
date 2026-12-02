@@ -1,0 +1,385 @@
+{
+  "locationType": "Ruins",
+  "enemy": "Golems",
+  "location": "The pieced colossus",
+  "line": "clay and stone golems salvage an abandoned city of giant ceramic statues",
+  "signs": "ceramic finger sections, glaze tally plates, mounds of black joint sand",
+  "lair": "an open earthen casting bed framed by the upright halves of a giant statue",
+  "biome": "desert",
+  "mapLook": "terracotta feet, hands and heads clustered around a dry trench",
+  "lean": 3,
+  "enemies": [
+    "Golems",
+    "Constructs",
+    "Slimes"
+  ],
+  "rooms": [
+    {
+      "name": "Heel court",
+      "look": "The walking ground is packed fine sand, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two colossal ceramic shoes stand against a cracked kiln wall with open sky above.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Neck racks",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, bands of immense terracotta neck segments lie on stout timber saddles under mat shade.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Ear room",
+      "look": "The walking ground is level bone-white terrazzo, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, hollow ears in three colors fill a windowless row of round stone holes.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Brow field",
+      "look": "The walking ground is broad sandstone tiles, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a tiled statue face split at the brows rests upright among squared pillars.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Lug shed",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, half-cast ceramic hoops hang from a roof beam over slotted lifting forks.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Turning vault",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a huge blank bead rests on a stone turning bench facing the open rear doorway.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Black joint",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, ridges of glassy dark sand gather behind upright finger joints under sky.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Wet clay shop",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, clay casting shells stand open below scales of rusted roof plates.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Shoulders in rows",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, three carved shoulders face each other at the inside angle of an exterior wall.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Glaze stamp hall",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, flat white disks hang by their centers over a raised inking table.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Split Pupil",
+      "look": "The walking ground is broad sandstone tiles, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, immense hollow statue halves frame stacked clay tribute at the rim of a dry casting bed. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Kneecap mold",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, the wedge halves of a massive kneecap mold flank a shelf of glazed ingots. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Colossus tip saucer",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a narrow patched ceramic saucer balanced upside down on a painted cone. With scuffed edges and patchy gray patina and a chipped pair of clay knuckles, side-on facing left.",
+      "opened": "the saucer upright on its cone holding five copper coins. The tip saucer keeps its finish, base, height and left-facing side view, with a chipped pair of clay knuckles visible.",
+      "skills": [
+        "Negotiation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Colossus spool cupboard",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a squat hourglass cupboard in patched ceramic with one round door. With scuffed edges and patchy gray patina and a chipped pair of clay knuckles, side-on facing left.",
+      "opened": "the round door open beside a closed studded case. The spool cupboard keeps its finish, base, height and left-facing side view, with a chipped pair of clay knuckles visible.",
+      "skills": [
+        "Roguery",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Colossus unhoused cook",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman in a long broad flax webbing apron seated cross-legged behind a closed copper cooking pot facing left. Clothing in broad flax webbing with a small fabric patch shaped as pair of clay knuckles, side-on toward the left.",
+      "opened": "the adult woman lifting the pot cover to show a clean inside and offering it with a palm up. The same adult woman keeps the broad flax webbing with a small fabric patch shaped as pair of clay knuckles and the same side-on stance facing left.",
+      "skills": [
+        "Cooking",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Colossus cornered scrivener",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man seated with a patched ceramic tablet across their lap, forehead hidden by a broad flax webbing hood. Clothing in broad flax webbing with a small fabric patch shaped as pair of clay knuckles, side-on toward the left.",
+      "opened": "the same seated adult man with the tablet flipped and wrists bound in front. The same adult man keeps the broad flax webbing with a small fabric patch shaped as pair of clay knuckles and the same side-on stance facing left.",
+      "skills": [
+        "Lore",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Colossus tallow wood slab",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "an overripe slab of patched ceramic with silky bands piled atop each other on a shallow trestle. With scuffed edges and patchy gray patina and a chipped pair of clay knuckles, side-on facing left.",
+      "opened": "the upper band lifted to show a bright stable vessel-grade sheet. The tallow wood slab keeps its finish, base, height and left-facing side view, with a chipped pair of clay knuckles visible.",
+      "skills": [
+        "Alchemy",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Colossus raised cooper roll",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "three loose barrels tied upright with broad flax webbing webbing to a bent wood frame. With scuffed edges and patchy gray patina and a chipped pair of clay knuckles, side-on facing left.",
+      "opened": "the large barrel cover turned down behind its contents of dry grain. The raised cooper roll keeps its finish, base, height and left-facing side view, with a chipped pair of clay knuckles visible.",
+      "skills": [
+        "Athletics",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Colossus ring case",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a sculpted patched ceramic hand display with stub ends held together. With scuffed edges and patchy gray patina and a chipped pair of clay knuckles, side-on facing left.",
+      "opened": "one stub folded down with a pale stone ring at the knuckle. The ring case keeps its finish, base, height and left-facing side view, with a chipped pair of clay knuckles visible.",
+      "skills": [
+        "Roguery",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Colossus medicine comb",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "an arched rack holding dull bottles tight between blunt patched ceramic teeth. With scuffed edges and patchy gray patina and a chipped pair of clay knuckles, side-on facing left.",
+      "opened": "two of the teeth released to expose a distinct plain corked treatment bottle. The medicine comb keeps its finish, base, height and left-facing side view, with a chipped pair of clay knuckles visible.",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Colossus sharp fan",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "an open fan of chipped patched ceramic vanes in a low turning cradle. With scuffed edges and patchy gray patina and a chipped pair of clay knuckles, side-on facing left.",
+      "opened": "the fan folded into a narrow stack with the sharp edges enclosed. The sharp fan keeps its finish, base, height and left-facing side view, with a chipped pair of clay knuckles visible.",
+      "skills": [
+        "Ranged",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Colossus oath drum",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a low patched ceramic drum with woven broad flax webbing fringe and a corded leather head. With scuffed edges and patchy gray patina and a chipped pair of clay knuckles, side-on facing left.",
+      "opened": "the fringe pinned up and two carved beating sticks laid on its head. The oath drum keeps its finish, base, height and left-facing side view, with a chipped pair of clay knuckles visible.",
+      "skills": [
+        "Leadership",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Colossus broken pickling hoops",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a squat barrel bowed at the sides with one rusted broken green hoop. With scuffed edges and patchy gray patina and a chipped pair of clay knuckles, side-on facing left.",
+      "opened": "the barrel upright with a sound hoop visible on its edge and a capped mouth. The broken pickling hoops keeps its finish, base, height and left-facing side view, with a chipped pair of clay knuckles visible.",
+      "skills": [
+        "Cooking",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Colossus counting barrier",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a pair of patched ceramic stands joined by a wide rigid bar across the path. With scuffed edges and patchy gray patina and a chipped pair of clay knuckles, side-on facing left.",
+      "opened": "the bar folded upright against one stand. The counting barrier keeps its finish, base, height and left-facing side view, with a chipped pair of clay knuckles visible.",
+      "skills": [
+        "Negotiation",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Colossus sour vial rack",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "small",
+      "look": "a low patched ceramic tray with tall purple vials and warped open caps. With scuffed edges and patchy gray patina and a chipped pair of clay knuckles, side-on facing left.",
+      "opened": "the same vials with solid patched ceramic caps pushed down. The sour vial rack keeps its finish, base, height and left-facing side view, with a chipped pair of clay knuckles visible.",
+      "skills": [
+        "Alchemy",
+        "Doctor"
+      ]
+    }
+  ]
+}

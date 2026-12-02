@@ -1,0 +1,386 @@
+{
+  "locationType": "Settlement",
+  "enemy": "Elven Woods",
+  "location": "Samara houses",
+  "line": "forest settlers use wing-shaped seed screens to shelter a hillside weaving hamlet",
+  "signs": "paired maple seed plates, branch frame doorways, narrow paper wind vanes",
+  "lair": "a split-trunk dance house with seven tiers of seed screens and gathering baskets",
+  "biome": "forest",
+  "mapLook": "bent wooden roofs stepping around a maple with doubled seed-shaped leaves",
+  "lean": 1,
+  "enemies": [
+    "Elven Woods",
+    "Plants",
+    "Spirits",
+    "Wolfkin Tribes"
+  ],
+  "rooms": [
+    {
+      "name": "Paired arch",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, carved maple seeds overlap across a bowed entrance between two lean houses.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Candleberry eaves",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, thin wicker drying towers occupy round recesses under a tinted roof.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Shuttle workshop",
+      "look": "The walking ground is pale ash parquet, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, broad ivory shuttle frames stand three deep behind open paper partitions.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Egg shell lane",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, empty hand-painted eggshell husks form a long decorative line beside uneven high rooflines.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Wind loom porch",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, curved wood splits into two bands under a high paper whorl.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Cupped mold shop",
+      "look": "The walking ground is even green marble, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, four slotted pale-wood cups sit upright alongside open bands of kiln-fired leaves.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Drilled maple court",
+      "look": "The walking ground is tamped red earth, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a tall maple branch screen stands before layered balconies with pressed maple seeds.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Vane crossing",
+      "look": "The walking ground is weathered oak planks, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, thin veined paper vanes hang above a half-width covered footway.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Spindle step",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, narrow door fronts with pale double spindles wrap around a huge root rise in the square.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Weather cabinet lane",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, pigment drawers are sheltered under the round wood shutter of a weather cabin.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Split trunk dance house",
+      "look": "The walking ground is pale ash parquet, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, seven tiers of seed screens rise from the shell of a standing maple trunk over baskets of spun cloth. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Swale of three wings",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, triple wing-shaped seed pavilions face each other above stock tied in angular wooden looms. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Samara four-lid candlestick",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a squat unlit pale bentwood candlestick with four brush caps behind it. With clean parallel bands of dye or paint and a painted pale maple seed pair, side-on facing left.",
+      "opened": "its front cap hinged up around two copper coins. The four-lid candlestick keeps its finish, base, height and left-facing side view, with a painted pale maple seed pair visible.",
+      "skills": [
+        "Smithing",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Samara stack vault",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "an upright series of pale bentwood drawers in a matching footed case. With clean parallel bands of dye or paint and a painted pale maple seed pair, side-on facing left.",
+      "opened": "one drawer extended with a locked coffer nested inside. The stack vault keeps its finish, base, height and left-facing side view, with a painted pale maple seed pair visible.",
+      "skills": [
+        "Smithing",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Samara tender outside the shrine",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman leaning on a plain one-footed lectern in a plain robe with head turned away. Clothing in green sailcloth with a small fabric patch shaped as pale maple seed pair, side-on toward the left.",
+      "opened": "the adult woman turning toward the left, offering a folded tabard from the lectern. The same adult woman keeps the green sailcloth with a small fabric patch shaped as pale maple seed pair and the same side-on stance facing left.",
+      "skills": [
+        "Spirit",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Samara waiting quartermaster",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man standing with arms folded in a closed green sailcloth coat and chin turned away. Clothing in green sailcloth with a small fabric patch shaped as pale maple seed pair, side-on toward the left.",
+      "opened": "the same standing adult man with hands together in a loose wrist tie. The same adult man keeps the green sailcloth with a small fabric patch shaped as pale maple seed pair and the same side-on stance facing left.",
+      "skills": [
+        "Leadership",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Samara tallow wood slab",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "an overripe slab of pale bentwood with silky bands piled atop each other on a shallow trestle. With clean parallel bands of dye or paint and a painted pale maple seed pair, side-on facing left.",
+      "opened": "the upper band lifted to show a bright stable vessel-grade sheet. The tallow wood slab keeps its finish, base, height and left-facing side view, with a painted pale maple seed pair visible.",
+      "skills": [
+        "Alchemy",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Samara freight tablet rack",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a pale bentwood stair-rack with shut tabs staggered over each low box. With clean parallel bands of dye or paint and a painted pale maple seed pair, side-on facing left.",
+      "opened": "a stepped tab lifted over three bundles of good carved seed stone. The freight tablet rack keeps its finish, base, height and left-facing side view, with a painted pale maple seed pair visible.",
+      "skills": [
+        "Negotiation",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Samara pendant frame",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a flat upright pale bentwood frame with a narrow green sailcloth privacy flap. With clean parallel bands of dye or paint and a painted pale maple seed pair, side-on facing left.",
+      "opened": "the flap folded down and an enamel pendant visible in a recess. The pendant frame keeps its finish, base, height and left-facing side view, with a painted pale maple seed pair visible.",
+      "skills": [
+        "Artistry",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Samara soft cedar bench",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "large",
+      "look": "a raised cedar bed frame bearing an intact green sailcloth stretcher panel across a wide lower drawer. With clean parallel bands of dye or paint and a painted pale maple seed pair, side-on facing left.",
+      "opened": "the drawer pulled left with clean replacement pads laid above its contents. The soft cedar bench keeps its finish, base, height and left-facing side view, with a painted pale maple seed pair visible.",
+      "skills": [
+        "Doctor",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Samara brittle spool",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall pale bentwood reel sagging under sheets with sharp chipped edges. With clean parallel bands of dye or paint and a painted pale maple seed pair, side-on facing left.",
+      "opened": "the loose sheets folded against the frame under an intact band. The brittle spool keeps its finish, base, height and left-facing side view, with a painted pale maple seed pair visible.",
+      "skills": [
+        "Smithing",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Samara oath drum",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a low pale bentwood drum with woven green sailcloth fringe and a corded leather head. With clean parallel bands of dye or paint and a painted pale maple seed pair, side-on facing left.",
+      "opened": "the fringe pinned up and two carved beating sticks laid on its head. The oath drum keeps its finish, base, height and left-facing side view, with a painted pale maple seed pair visible.",
+      "skills": [
+        "Leadership",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Samara black feather lash",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a feather-filled forked stand with rotten down clinging to the rib of its open green sailcloth strap. With clean parallel bands of dye or paint and a painted pale maple seed pair, side-on facing left.",
+      "opened": "the down held in a narrow cloth pouch still looped round the fork. The black feather lash keeps its finish, base, height and left-facing side view, with a painted pale maple seed pair visible.",
+      "skills": [
+        "Animal Handling",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Samara sliding wicket",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a stand-alone frame of pale bentwood with its single panel drawn across. With clean parallel bands of dye or paint and a painted pale maple seed pair, side-on facing left.",
+      "opened": "the panel slid fully to one side inside the same frame. The sliding wicket keeps its finish, base, height and left-facing side view, with a painted pale maple seed pair visible.",
+      "skills": [
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Samara mottled whitecap",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "small",
+      "look": "a bell fungus with lurid stripes set in a low pale bentwood display cutout opposite a wax cup. With clean parallel bands of dye or paint and a painted pale maple seed pair, side-on facing left.",
+      "opened": "the same fungus fully capped by the inverted wax cup. The mottled whitecap keeps its finish, base, height and left-facing side view, with a painted pale maple seed pair visible.",
+      "skills": [
+        "Nature",
+        "Doctor"
+      ]
+    }
+  ]
+}

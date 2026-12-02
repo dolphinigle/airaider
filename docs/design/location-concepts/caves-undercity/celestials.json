@@ -1,0 +1,333 @@
+{
+  "locationType": "Caves / Undercity",
+  "enemy": "Celestials",
+  "location": "The blind noon cistern",
+  "line": "a buried solar shrine with a single unreachable light shaft",
+  "signs": "mica fronds, white stone dishes, scalloped beam rings",
+  "lair": "a court below an immense pale lens",
+  "biome": "mountains",
+  "mapLook": "pale blind shrine with a shaft of sunlight",
+  "lean": 1,
+  "enemies": [
+    "Celestials",
+    "Spirits",
+    "Constructs",
+    "Gargoyles"
+  ],
+  "rooms": [
+    {
+      "name": "Blank shaft approach",
+      "look": "The walking ground is flat hard pale travertine, running edge to edge to the bottom. Beyond its far edge, an angled split admits noon as a thin ray",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "White sample room",
+      "look": "The walking ground is flat even mica-chip cement, running edge to edge to the bottom. Beyond its far edge, pale tiles form low shelves in shadow",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Bowl stores",
+      "look": "The walking ground is flat even mica-chip cement, running edge to edge to the bottom. Beyond its far edge, round stone dishes rise in a tall corner",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Shrine"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Reflector frame aisle",
+      "look": "The walking ground is flat even mica-chip cement, running edge to edge to the bottom. Beyond its far edge, three mica fans catch a white shaft",
+      "cover": "indoor",
+      "curioTypes": [
+        "Shrine",
+        "Blessing",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Collapsed dish stair",
+      "look": "The walking ground is flat level travertine slabs, running edge to edge to the bottom. Beyond its far edge, white plate shards tumble down a channel behind",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Blessing"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Pendant shelf",
+      "look": "The walking ground is flat even mica-chip cement, running edge to edge to the bottom. Beyond its far edge, tiny mica petals dangle beneath an even lintel",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Dark feeding pipe",
+      "look": "The walking ground is flat even mica-chip cement, running edge to edge to the bottom. Beyond its far edge, broad rings repeat down a dry pipe",
+      "cover": "indoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Light basin room",
+      "look": "The walking ground is flat even mica-chip cement, running edge to edge to the bottom. Beyond its far edge, scalloped mirrors curve around a shallow basin",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Shrine",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Travertine rest bench",
+      "look": "The walking ground is flat even mica-chip cement, running edge to edge to the bottom. Beyond its far edge, pale stone beds line white walls",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Blind shrine lookout",
+      "look": "The walking ground is flat level travertine slabs, running edge to edge to the bottom. Beyond its far edge, a silver cover flutters high above blank rock",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Blessing"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Noon eye vault",
+      "look": "The walking ground is flat even mica-chip cement, running edge to edge to the bottom. Beyond its far edge, one huge circular lens hangs above paled terraces",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Mica rim",
+      "look": "The walking ground is flat level travertine slabs, running edge to edge to the bottom. Beyond its far edge, an immense white gable frames hanging dish rings",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Chalk saucer dues",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a shallow white saucer on a stone foot with mica pins and copper offerings",
+      "opened": "the same saucer lowered to its foot beside sorted offerings",
+      "skills": [
+        "Artistry",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Blind lens collar",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a narrow red-side wooden collar holding a closed sleeve",
+      "opened": "the same collar uncuffed with a sealed lootbox placed beside it",
+      "skills": [
+        "Crafting",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Warm mica stone",
+      "type": "Shrine",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a curved sheet of mica fused around a bone-white bead",
+      "opened": "the same layered mica split beside its freed bead",
+      "skills": [
+        "Mining",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Salt dressing bridge",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a marble dish carrying salt water and a boiled white dressing",
+      "opened": "the same dressing unrolled over the rim with its bowl uncapped",
+      "skills": [
+        "Doctor",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Cracked lens tongue",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a bent metal tongue unseated in a small stand",
+      "opened": "the same tongue wedged securely into its stand",
+      "skills": [
+        "Crafting",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Still ward mantle",
+      "type": "Blessing",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a low fold mat heaped with white arm sashes",
+      "opened": "the same arm sashes folded open",
+      "skills": [
+        "Tailoring",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Mica-black cask",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a white cask with dark residues crusting its lid",
+      "opened": "the same cask plugged in a fresh silver wax seal",
+      "skills": [
+        "Alchemy",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Reflector fin block",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a curved reflector facing forward in a movable two-foot blocking frame",
+      "opened": "the same reflector tilted aside while its frame stays planted",
+      "skills": [
+        "Athletics",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Lens servant taking leave",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain chalk robe, face turned aside, sitting low next to a folded lens cover",
+      "opened": "the same folded lens cover on its original spot after the traveller has left",
+      "skills": [
+        "Spirit",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Mica guard stopped",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a plain dun vest, seated against a sealed reflector satchel with the face turned aside",
+      "opened": "the same adult woman in a plain dun vest sits side-on with knees drawn up at the same sealed reflector satchel, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Lore",
+        "Leadership"
+      ]
+    }
+  ]
+}

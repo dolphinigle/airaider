@@ -1,0 +1,333 @@
+{
+  "locationType": "Mountains / Frozen North",
+  "enemy": "Golems",
+  "location": "The iron snowmelt pit",
+  "line": "a high quarry where hardening basins feed a cast-iron foundry",
+  "signs": "flat iron masks, half-shaped snow bricks, iron boot forms",
+  "lair": "a deep casting platform before a ring of upright iron moulds",
+  "biome": "mountains",
+  "mapLook": "deep snowy iron pit with square basins",
+  "lean": 3,
+  "enemies": [
+    "Golems",
+    "Constructs",
+    "Dragon Throne",
+    "Northern Jarldom"
+  ],
+  "rooms": [
+    {
+      "name": "Braced pit path",
+      "look": "The walking ground is flat packed quarry gravel, running edge to edge to the bottom. Beyond its far edge, square broken brick pillars border a sheer face",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Deadfall",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Iron-face ramp",
+      "look": "The walking ground is flat flat iron grating, running edge to edge to the bottom. Beyond its far edge, flat masks clatter against narrow looped shelves",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Mould stem crypt",
+      "look": "The walking ground is flat large cast iron squares, running edge to edge to the bottom. Beyond its far edge, heavy cast sleeves rest in stacked cubbies",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Hardening rake spur",
+      "look": "The walking ground is flat packed quarry gravel, running edge to edge to the bottom. Beyond its far edge, long sticks shine through meltwater on the far side",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Windmelt foundry turn",
+      "look": "The walking ground is flat packed quarry gravel, running edge to edge to the bottom. Beyond its far edge, broad iron boot forms crown a small snowy terrace",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Deadfall",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Body clasp wash roof",
+      "look": "The walking ground is flat flat iron grating, running edge to edge to the bottom. Beyond its far edge, heavy frozen drops brace icecloth ripples",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Melt sink gate",
+      "look": "The walking ground is flat packed quarry gravel, running edge to edge to the bottom. Beyond its far edge, low drips feed a chain of dull metal bowls beyond the edge",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Deadfall",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Mask rack trough",
+      "look": "The walking ground is flat large cast iron squares, running edge to edge to the bottom. Beyond its far edge, three banks of hanging masks absorb the light",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Slate cloth rest",
+      "look": "The walking ground is flat large cast iron squares, running edge to edge to the bottom. Beyond its far edge, broad pale cloth rests on snow-brick shelves",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Cross mould pit",
+      "look": "The walking ground is flat flat iron grating, running edge to edge to the bottom. Beyond its far edge, a pile of green chalk slabs rises behind a narrow wall",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Snowmelt casting plate",
+      "look": "The walking ground is flat packed quarry gravel, running edge to edge to the bottom. Beyond its far edge, a circular rim of upright iron moulds turns into shadow",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Forged canopy",
+      "look": "The walking ground is flat large cast iron squares, running edge to edge to the bottom. Beyond its far edge, massive ribbed iron pendant forms rise over dark center back",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Mask seller's cowl cup",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a precisely curved iron cowl holding small mould blocks and precious coin disks",
+      "opened": "the same cowl upturned with its coins counted beside the blocks",
+      "skills": [
+        "Smithing",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Half-cast knee peg",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a knee bend cast in two iron parts over a sealed cavity",
+      "opened": "the same cavity parted beside a tight-fitted lodestone box still closed",
+      "skills": [
+        "Crafting",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Fire-set joint swage",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a silver final-form wrist swage strapped into dull iron",
+      "opened": "the same strap open with silver swage on the clamp base",
+      "skills": [
+        "Smithing",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Quarry blanket heater",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a sturdy slate washbasin over a folded red blanket screening its heating cup",
+      "opened": "the same washbasin with the blanket unfolded along the side",
+      "skills": [
+        "Doctor",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Frozen casting crook",
+      "type": "Deadfall",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a massive curved iron cramp braced just out of its own notch",
+      "opened": "the same cramp lowered safely into the notch",
+      "skills": [
+        "Athletics",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Cold mould grip",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a squat hand cast with wrapped cold-suit gloves in fitted slots",
+      "opened": "the same hands freed beside the folded gloves",
+      "skills": [
+        "Tailoring",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Metal-flake trough",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a thick standing snow-brick trough with bubbling green oxidized water",
+      "opened": "the same trough with a fitted stone lid over it",
+      "skills": [
+        "Alchemy",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Laced melt baffle",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a rigid iron grille held shut by a fused dowel on its broad base",
+      "opened": "the same grille levered open to one side of the base",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Mould hand taking a rest",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain slate apron, face turned aside, kneeling to tie up a low iron mold basket",
+      "opened": "the same low iron mold basket on its original spot after the traveller has left",
+      "skills": [
+        "Crafting",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Basin sniffer stranded",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a coat of rough brown weave, seated against an open measuring case with the face turned aside",
+      "opened": "the same adult woman in a coat of rough brown weave sits cross-legged at the same open measuring case, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Survival",
+        "Intimidation"
+      ]
+    }
+  ]
+}

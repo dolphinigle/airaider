@@ -1,0 +1,333 @@
+{
+  "locationType": "Wilderness",
+  "enemy": "Wolfkin Tribes",
+  "location": "The shoulder-pine runs",
+  "line": "a pine-barrens pack trail arranged around windbreaks",
+  "signs": "rawhide scent ribbons, pale shinbone chimes, sanded pine rails",
+  "lair": "a gouged pack clearing under a wind-split pine",
+  "biome": "taiga",
+  "mapLook": "scent-flag pack camp in stunted pines",
+  "lean": 3,
+  "enemies": [
+    "Wolfkin Tribes",
+    "Beasts",
+    "Spirits",
+    "Tribesmen"
+  ],
+  "rooms": [
+    {
+      "name": "Dogleg root",
+      "look": "The walking ground is flat dry grey needle sand, running edge to edge to the bottom. Beyond its far edge, gnarled pine roots crowd high on a brown grit incline",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Track relay frame",
+      "look": "The walking ground is flat weathered pine flatwork, running edge to edge to the bottom. Beyond its far edge, pale dangling twig tags mark a series of separate path widths",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Tallow chime shelter",
+      "look": "The walking ground is flat amber bark boards, running edge to edge to the bottom. Beyond its far edge, soft hangings mute old bone chimes in a low timber hut",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Pack scrape yard",
+      "look": "The walking ground is flat dry grey needle sand, running edge to edge to the bottom. Beyond its far edge, three wide bark poles join a raised patch of scratch marks",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Wind-shag bend",
+      "look": "The walking ground is flat dry grey needle sand, running edge to edge to the bottom. Beyond its far edge, low staggering pines shelter short badger holes on the far rise",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Track caller's blind",
+      "look": "The walking ground is flat weathered pine flatwork, running edge to edge to the bottom. Beyond its far edge, tight rawhide strips divide the light between pine posts",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Dry scent run",
+      "look": "The walking ground is flat dry grey needle sand, running edge to edge to the bottom. Beyond its far edge, sand falls in layers across a line of knotted branches",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Rising tail path",
+      "look": "The walking ground is flat dry grey needle sand, running edge to edge to the bottom. Beyond its far edge, tiny bright markers hang behind tapering pine growth",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Snout warm room",
+      "look": "The walking ground is flat amber bark boards, running edge to edge to the bottom. Beyond its far edge, half-height windows warm a few distant clean pine beds",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Collarless booth",
+      "look": "The walking ground is flat weathered pine flatwork, running edge to edge to the bottom. Beyond its far edge, knotted hooks and rolled hides sit on a plank shelf",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Gouged pine circle",
+      "look": "The walking ground is flat dry grey needle sand, running edge to edge to the bottom. Beyond its far edge, a broad gap is framed by two huge lightning-split pines",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Raised pack seat",
+      "look": "The walking ground is flat weathered pine flatwork, running edge to edge to the bottom. Beyond its far edge, a line of scent flags rises toward a high slanted pine roof",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Split-pine stock cup",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a grey bark container shaped like a split pine cone, with carried dry meat and copper tallies",
+      "opened": "the same cup hinged open beside tallies sorted on its skin base",
+      "skills": [
+        "Survival",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Rawhide track sheath",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a flexed brown sheath cinched shut around a shallow horn tray",
+      "opened": "the same sheath relaxed alongside an intact lashed lootbox",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Windbone anklet",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a loop of pale chime bones resting in a pine bowl",
+      "opened": "the same set unclasped and arranged on its open bowl base",
+      "skills": [
+        "Artistry",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Pine broth carrier",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "an upright thin skin bag seated in a pine cradle with a carved sipping bowl",
+      "opened": "the same bag with a skin flap tipped aside and fresh broth in the bowl",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Rotten brace rail",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a worn standing pine bracer with a sprung crossbar balanced low",
+      "opened": "the same bar eased down into its second fork",
+      "skills": [
+        "Athletics",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Scent wrap tree",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a broad pine trestle hung with fresh red scent wraps and fitted hide wristbands",
+      "opened": "the same rack with the wraps loosened and folded at its foot",
+      "skills": [
+        "Tailoring",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Rancid mark shell",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a self-standing shell bowl filled with clotted scent paste",
+      "opened": "the same bowl capped with a round piece of treated bark",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Packed pine drag",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a portable tied pine bundle blocking the opening of its own cross frame",
+      "opened": "the same bundle laid to the side of the cross frame",
+      "skills": [
+        "Survival",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Track caller ready to travel",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain brown hide shoulder wrap, face turned aside, crouching behind a tiny tracking sack",
+      "opened": "the same tiny tracking sack on its original spot after the traveller has left",
+      "skills": [
+        "Animal Handling",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Pine runner on a hide roll",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a rough blue wool cloak, seated against a striped rolled rug with the face turned aside",
+      "opened": "the same adult woman in a rough blue wool cloak sits between folded knees at the same striped rolled rug, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Survival",
+        "Intimidation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "locationType": "Waterside",
+  "enemy": "Golems",
+  "location": "The tideweight lock",
+  "line": "a weight station cut around dry casting docks and a river lock",
+  "signs": "cubical plumb weights, dried casting mud, square chain guides",
+  "lair": "a square of stepped stone enclosing a river gate and counterweight towers",
+  "biome": "riverlands",
+  "mapLook": "slate lock basin rising between tall square towers",
+  "lean": 2,
+  "enemies": [
+    "Golems",
+    "Constructs",
+    "Slimes",
+    "Mermen"
+  ],
+  "rooms": [
+    {
+      "name": "Dry casting incline",
+      "look": "The walking ground is flat flat cobbled mica redstone, running edge to edge to the bottom. Beyond its far edge, square lock blocks rise at the eye of a low quayside crane",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Plumb weight shelves",
+      "look": "The walking ground is flat short heavy clay blocks, running edge to edge to the bottom. Beyond its far edge, paired black weights sit beneath a roof cut in a right angle",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "White clay finish room",
+      "look": "The walking ground is flat polished grey paving, running edge to edge to the bottom. Beyond its far edge, smooth moulds extend from three rows of niches",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Chain trim apron",
+      "look": "The walking ground is flat flat cobbled mica redstone, running edge to edge to the bottom. Beyond its far edge, a huge square chain guide rises over grassy margins",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Block tug verge",
+      "look": "The walking ground is flat flat cobbled mica redstone, running edge to edge to the bottom. Beyond its far edge, two freestanding stone wheels face the far end of a gravel cut",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sling change hood",
+      "look": "The walking ground is flat short heavy clay blocks, running edge to edge to the bottom. Beyond its far edge, dense copper cable rings hang from tall chains protected by slates",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Fallen paddle shoulder",
+      "look": "The walking ground is flat flat cobbled mica redstone, running edge to edge to the bottom. Beyond its far edge, a dinged river gate paddle lies behind crowded triangular stops",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Clay stencil lane",
+      "look": "The walking ground is flat polished grey paving, running edge to edge to the bottom. Beyond its far edge, long stepped forms line a shaft of light under an angular passage",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Counterweight rest",
+      "look": "The walking ground is flat polished grey paving, running edge to edge to the bottom. Beyond its far edge, pads of thick leather lie under round square-edged windows",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Stoneworker's lock bridge",
+      "look": "The walking ground is flat short heavy clay blocks, running edge to edge to the bottom. Beyond its far edge, a tall sloping window looks through to square towers",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Tideweight towers",
+      "look": "The walking ground is flat flat cobbled mica redstone, running edge to edge to the bottom. Beyond its far edge, two enormous stone cubes hang at different heights above a cubical lock basin",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Dark lift dock",
+      "look": "The walking ground is flat short heavy clay blocks, running edge to edge to the bottom. Beyond its far edge, a vast square window into a quarry stands over divided basalt ribs",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Counterweight mold tender",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a cuboid half-mould with pockets for round lead tokens and small clay casting bars",
+      "opened": "the mould rolled over to reveal paired tokens under its raised lip",
+      "skills": [
+        "Negotiation",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Bent eyed chain guide",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a low metal square funnel with one projecting curved corner",
+      "opened": "the corner bent out to form a support for a shut lead box",
+      "skills": [
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Iron slurry centre",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a black hewn ring with a gemstone set in grey casting paste",
+      "opened": "the broken paste peeled away and the stone sitting above the black ring",
+      "skills": [
+        "Magic",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Piston bandage scuttle",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a weighted clay carrier for thick green pads and two beeswax pills",
+      "opened": "the carrier uncocked with the nearest pad fringes visible underneath",
+      "skills": [
+        "Doctor",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Worn sling clamp",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "an iron triangle on a clay foot with a split black drop-bracket",
+      "opened": "the bracket wedged into the triangle on a replacement pin",
+      "skills": [
+        "Melee",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Checked clay joinery cuffs",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "two grey clay supports dressed with padded square burlap guards",
+      "opened": "the guards fully unrolled for fitting on the broad floor panel",
+      "skills": [
+        "Tailoring",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Lye lock strainer",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a blunt freestanding weight with a pale open strainer near the top",
+      "opened": "the strainer occluded by a clean ceramic cap",
+      "skills": [
+        "Alchemy",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Slab guard gauge",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a rectangular rolling probe blocking two grey plaster blocks mounted on a beam base",
+      "opened": "the probe lever flat directing the blocks away from its shallow opening",
+      "skills": [
+        "Athletics",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Lock tender considering the next shift",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain cream vest over black linen, face turned aside, sitting low next to a narrow casting mould lid",
+      "opened": "the same narrow casting mould lid on its original spot after the traveller has left",
+      "skills": [
+        "Crafting",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Counterweight chief at the sling",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a simple brick-red work coat, seated against a folded grey cable blanket with the face turned aside",
+      "opened": "the same adult woman in a simple brick-red work coat sits side-on with knees drawn up at the same folded grey cable blanket, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Leadership"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "locationType": "Waterside",
+  "enemy": "Devils",
+  "location": "The counting hulk",
+  "line": "a half-grounded court ship collecting salt dues from traffic at low tide",
+  "signs": "black wax scales, lines of red toll pennants, dented plate latches",
+  "lair": "a three-floor stern with deep slots for heralds' pennants",
+  "biome": "waterside",
+  "mapLook": "black broad stern walking deck with dangling red strips",
+  "lean": 1,
+  "enemies": [
+    "Devils",
+    "Demons",
+    "Slavers",
+    "Cultists"
+  ],
+  "rooms": [
+    {
+      "name": "Ship's grounding cradle",
+      "look": "The walking ground is flat flat square pitch-stained timber, running edge to edge to the bottom. Beyond its far edge, three enormous rotten piles hold a hulk stern just over mud",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Pennant sorting quarter",
+      "look": "The walking ground is flat dark smooth oak, running edge to edge to the bottom. Beyond its far edge, an uneven row of red squares drapes along a roof rim",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Black scale oriel",
+      "look": "The walking ground is flat wide reddish beech, running edge to edge to the bottom. Beyond its far edge, curving hull braces hide red-lined cabinets in shadow",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Wax-crusted capstan",
+      "look": "The walking ground is flat dark smooth oak, running edge to edge to the bottom. Beyond its far edge, a giant capstan base fills the far edge of a covered gangway",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Brine jaw cut",
+      "look": "The walking ground is flat flat square pitch-stained timber, running edge to edge to the bottom. Beyond its far edge, a water sluice mouth opens between low angled mud flats",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Charter runner pier",
+      "look": "The walking ground is flat dark smooth oak, running edge to edge to the bottom. Beyond its far edge, rope receipts lie in mesh baskets under a canvas culvert",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Stuck tiller post",
+      "look": "The walking ground is flat flat square pitch-stained timber, running edge to edge to the bottom. Beyond its far edge, broken tiller beams lean over half-open deck doors",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Numberless berth hatch",
+      "look": "The walking ground is flat wide reddish beech, running edge to edge to the bottom. Beyond its far edge, a shallow run of dark wooden frames holds broad red tassels",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Folded sail bunk",
+      "look": "The walking ground is flat wide reddish beech, running edge to edge to the bottom. Beyond its far edge, folded dark sails shade a raised low bed cabinet",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Dry shutter passage",
+      "look": "The walking ground is flat dark smooth oak, running edge to edge to the bottom. Beyond its far edge, plank door frames open behind a long iron mooring rack",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Counting-hulk stern",
+      "look": "The walking ground is flat flat square pitch-stained timber, running edge to edge to the bottom. Beyond its far edge, a towering black stern stacked in three bands shows broken windows and red pennants",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Hull verdict chamber",
+      "look": "The walking ground is flat wide reddish beech, running edge to edge to the bottom. Beyond its far edge, vaulted hull ribs rise high around a massive scarlet rope hearing ring",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Black stamp duty rail",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a squat rack of wax disks, pitch-coated screws and squat coins",
+      "opened": "the red disks fanned over the rack with a tray of coins lifted forward",
+      "skills": [
+        "Negotiation",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Striped grain pin-slide",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a small tapering morocco pocket with a heavy diagonal slide",
+      "opened": "the slide pulled just far enough to set a tight tiny case beside it",
+      "skills": [
+        "Roguery",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Latchplate coral fossil",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a twisted coral head pressed into the center of a small wreck hinge",
+      "opened": "the fossil set alone in the hinge bed with two thin bent pins pulled up",
+      "skills": [
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Sealed tarband warmer",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a broad stout leather packet wrapped round a red clay brick",
+      "opened": "the packet flattened into a dry pad in front of the warmed brick",
+      "skills": [
+        "Doctor",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Snared hatch clasp",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a narrow plank frame with a jammed and springy upper clasp",
+      "opened": "the clasp barely visible behind a fitted high holding tab",
+      "skills": [
+        "Melee",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Motorman's pugil wraps",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a compact coil with split cloth wraps layered and darkened at the corners",
+      "opened": "each wrap rolled to fitting loops beside a round knuckle pad",
+      "skills": [
+        "Melee",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Fee-audit chimney pot",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a crooked burgundy tin chimney pot with green salt smoke in the rim",
+      "opened": "the rusted rim held under a flat wax brake plate",
+      "skills": [
+        "Alchemy",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Capstan-stop gangway rope",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a short slanted rope fence with a central sailweight and square feet",
+      "opened": "the fence angled clear with the weight folded into its left foot",
+      "skills": [
+        "Athletics",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Salt porter giving up the shift",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain grey rope work coat, face turned aside, crouching behind a tile of red wax stamps",
+      "opened": "the same tile of red wax stamps on its original spot after the traveller has left",
+      "skills": [
+        "Negotiation",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Hulk petition reader held in the side cabin",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a coarse black robe and brown shoes, seated against a chipped board of line weights with the face turned aside",
+      "opened": "the same adult woman in a coarse black robe and brown shoes sits between folded knees at the same chipped board of line weights, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Lore"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Wolfkin Tribes",
+  "location": "The wind's empty roosts",
+  "line": "wolfkin hawkers track a phantom migration through closely spaced floating roosts",
+  "signs": "detached birch perches, pale wing markers, spiral trail ropes",
+  "lair": "three stacked nest rings with no trunk and a low chief's watchperch",
+  "biome": "taiga",
+  "mapLook": "long spiraling line of empty birch perches across blue-gray sky",
+  "lean": 1,
+  "enemies": [
+    "Wolfkin Tribes",
+    "Beasts",
+    "Spirits",
+    "Elven Woods"
+  ],
+  "rooms": [
+    {
+      "name": "First pale hold",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, detached birch perches are staggered against a dark forest wall far behind the route.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Wing ticket canopy",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, small flight shapes are staked to the ends of loops hanging from shale roof tiles.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Empty jess hall",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, the loops of dark leather divide the angles of a flat gray rear wooden wall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Thread of roosts",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, upward white poles trace an uneven line against deep open sky above a river bank.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Friction shelter",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a spiral trail rope is wound around three pairs of slanted polished canopy arms.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Southward marks",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, long vanes of bone grow into a narrow frame within a pale stone lookout.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Long neck wind",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, three huge pale and dark wing boards tilt out of reach, with the distant sky visible between them.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Knot of black ash",
+      "look": "The walking ground is weathered oak planks, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, short black rope rings surround tired blue feathers under a raised shingle shed.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Alighting marks",
+      "look": "The walking ground is tamped red earth, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, heavy light rectangles resembling wing spans sit against a low trackside bluff.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Frame of talons",
+      "look": "The walking ground is seamless cold iron plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, hanging black shapes like spread talons silhouette the rear lath of an open slotted room.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Trunkless nest ring",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, three stacked nest rings hover above a chief's wooden watchperch and piles of falconer's tribute. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Unclaimed flight staff",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a vast slanting white staff with carved wing stays points over gift baskets toward empty sky. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Rootless four-lid candlestick",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a squat unlit ashwood candlestick with four brush caps behind it. With an unusually pale inner seam and a deep saturated outer color and an inlaid detached pale birch twig, side-on facing left.",
+      "opened": "its front cap hinged up around two copper coins. The four-lid candlestick keeps its finish, base, height and left-facing side view, with an inlaid detached pale birch twig visible.",
+      "skills": [
+        "Smithing",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Rootless leaf-jaw cupboard",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a split oval ashwood cupboard whose top seam resembles two pressed leaves. With an unusually pale inner seam and a deep saturated outer color and an inlaid detached pale birch twig, side-on facing left.",
+      "opened": "the leaf-jaw halves spread around an intact red-bound coffer. The leaf-jaw cupboard keeps its finish, base, height and left-facing side view, with an inlaid detached pale birch twig visible.",
+      "skills": [
+        "Nature",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Rootless shop hand between houses",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man sitting on their heels sorting tied blue-gray buckskin bundles with face angled down. Clothing in blue-gray buckskin with a small fabric patch shaped as detached pale birch twig, side-on toward the left.",
+      "opened": "the kneeling adult man holding one tied bundle out toward the approaching party. The same adult man keeps the blue-gray buckskin with a small fabric patch shaped as detached pale birch twig and the same side-on stance facing left.",
+      "skills": [
+        "Tailoring",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Rootless route judge caught off duty",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman sitting back on the broad curve of a plain underarm saddle, face angled away. Clothing in blue-gray buckskin with a small fabric patch shaped as detached pale birch twig, side-on toward the left.",
+      "opened": "the adult woman sitting back on the same saddle with wrists tied at the near side. The same adult woman keeps the blue-gray buckskin with a small fabric patch shaped as detached pale birch twig and the same side-on stance facing left.",
+      "skills": [
+        "Animal Handling",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Rootless dried nacre bloom",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "an upright pod of layered shells clamped in a three-footed ashwood base. With an unusually pale inner seam and a deep saturated outer color and an inlaid detached pale birch twig, side-on facing left.",
+      "opened": "one whole layered shell loosened and standing upright against the pod. The dried nacre bloom keeps its finish, base, height and left-facing side view, with an inlaid detached pale birch twig visible.",
+      "skills": [
+        "Nature",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Rootless nested tray trolley",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "an upright two-wheeled frame with four trays fitted flat across the front like shutters. With an unusually pale inner seam and a deep saturated outer color and an inlaid detached pale birch twig, side-on facing left.",
+      "opened": "the trays all pivoted to the left with plain wares in each. The nested tray trolley keeps its finish, base, height and left-facing side view, with an inlaid detached pale birch twig visible.",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Rootless forked shell locket",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "two shell halves standing upright in a split ashwood rack. With an unusually pale inner seam and a deep saturated outer color and an inlaid detached pale birch twig, side-on facing left.",
+      "opened": "one shell half opened on a bright blue locket in its hollow. The forked shell locket keeps its finish, base, height and left-facing side view, with an inlaid detached pale birch twig visible.",
+      "skills": [
+        "Nature",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Rootless medicine comb",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "an arched rack holding dull bottles tight between blunt ashwood teeth. With an unusually pale inner seam and a deep saturated outer color and an inlaid detached pale birch twig, side-on facing left.",
+      "opened": "two of the teeth released to expose a distinct plain corked treatment bottle. The medicine comb keeps its finish, base, height and left-facing side view, with an inlaid detached pale birch twig visible.",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Rootless sagging jar stand",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "large",
+      "look": "a short ashwood cart with its clay jars wedged together on the slumped high side. With an unusually pale inner seam and a deep saturated outer color and an inlaid detached pale birch twig, side-on facing left.",
+      "opened": "the jars packed side to side along the level lower shelves. The sagging jar stand keeps its finish, base, height and left-facing side view, with an inlaid detached pale birch twig visible.",
+      "skills": [
+        "Athletics",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Rootless brazen ration box",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a slightly hinged copper ration oven with a wide round blank lid. With an unusually pale inner seam and a deep saturated outer color and an inlaid detached pale birch twig, side-on facing left.",
+      "opened": "the round lid propped open above four separate squares of food wrapped in bright cloth. The brazen ration box keeps its finish, base, height and left-facing side view, with an inlaid detached pale birch twig visible.",
+      "skills": [
+        "Cooking",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Rootless curdled lantern guts",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "small",
+      "look": "an unlit ashwood lamp sitting sideways with ropy resin at a split seam. With an unusually pale inner seam and a deep saturated outer color and an inlaid detached pale birch twig, side-on facing left.",
+      "opened": "the lamp set upright and its seam wrapped in a solid black binder. The curdled lantern guts keeps its finish, base, height and left-facing side view, with an inlaid detached pale birch twig visible.",
+      "skills": [
+        "Alchemy",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Rootless paired leaf handles",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a pair of nested oval wooden frames rotated together between two tapered posts. With an unusually pale inner seam and a deep saturated outer color and an inlaid detached pale birch twig, side-on facing left.",
+      "opened": "the oval frames spread out like a book with a clear opening left. The paired leaf handles keeps its finish, base, height and left-facing side view, with an inlaid detached pale birch twig visible.",
+      "skills": [
+        "Nature",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Rootless mottled whitecap",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "small",
+      "look": "a bell fungus with lurid stripes set in a low ashwood display cutout opposite a wax cup. With an unusually pale inner seam and a deep saturated outer color and an inlaid detached pale birch twig, side-on facing left.",
+      "opened": "the same fungus fully capped by the inverted wax cup. The mottled whitecap keeps its finish, base, height and left-facing side view, with an inlaid detached pale birch twig visible.",
+      "skills": [
+        "Nature",
+        "Doctor"
+      ]
+    }
+  ]
+}

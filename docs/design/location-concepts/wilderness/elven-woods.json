@@ -1,0 +1,333 @@
+{
+  "locationType": "Wilderness",
+  "enemy": "Elven Woods",
+  "location": "The holly weave",
+  "line": "a braided forest of shaped hollies and ivy terraces",
+  "signs": "raised ivy routes, waxed bark ribbons, bird-shaped amber pins",
+  "lair": "a living root vault below an ivy stair",
+  "biome": "forest",
+  "mapLook": "holly forest with living ivy terraces",
+  "lean": 3,
+  "enemies": [
+    "Elven Woods",
+    "Spirits",
+    "Plants",
+    "Beasts"
+  ],
+  "rooms": [
+    {
+      "name": "Branch ladder turn",
+      "look": "The walking ground is flat firm red needle litter, running edge to edge to the bottom. Beyond its far edge, holly runners fold into clinging ladders under the crown",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Ivy mat court",
+      "look": "The walking ground is flat interlocked bark strips, running edge to edge to the bottom. Beyond its far edge, shallow terraces woven from three ivy trunks curve into shade",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Peeling bark racks",
+      "look": "The walking ground is flat firm red needle litter, running edge to edge to the bottom. Beyond its far edge, waxed bark lays in fans against rowan rails",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Flooded graft niche",
+      "look": "The walking ground is flat interlocked bark strips, running edge to edge to the bottom. Beyond its far edge, a short tree hollow protects amber beads left above water marks",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Winter berry ledge",
+      "look": "The walking ground is flat firm red needle litter, running edge to edge to the bottom. Beyond its far edge, holly clusters frame broken trellis steps in the distance",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Star thicket arch",
+      "look": "The walking ground is flat firm red needle litter, running edge to edge to the bottom. Beyond its far edge, intertwined shrubs form a dark low passage above ivory footstones",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Foxbreak willow",
+      "look": "The walking ground is flat firm red needle litter, running edge to edge to the bottom. Beyond its far edge, red willow bends under a loose toothwork fence",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Wicker rain veil",
+      "look": "The walking ground is flat interlocked bark strips, running edge to edge to the bottom. Beyond its far edge, slanted ivy mats back onto a raised lodge",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Holly drink braid",
+      "look": "The walking ground is flat interlocked bark strips, running edge to edge to the bottom. Beyond its far edge, built-in branch stools turn towards a rain-fed roundel",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Root scribe shed",
+      "look": "The walking ground is flat pale willow floorboards, running edge to edge to the bottom. Beyond its far edge, gold vine joints line inset bark cabinets",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Amber fork",
+      "look": "The walking ground is flat firm red needle litter, running edge to edge to the bottom. Beyond its far edge, two immense holly trunks cross above green spiral terraces",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Ivy stair vault",
+      "look": "The walking ground is flat interlocked bark strips, running edge to edge to the bottom. Beyond its far edge, a winding living stair climbs behind bright tangled roots",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Red berry tally cup",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "an onion-shaped waxed basket with bundles of berries and carved coin slugs",
+      "opened": "the same basket inverted beside its sorted berries and coin slugs",
+      "skills": [
+        "Nature",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Threaded root cap",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a curved bark lid fastened over a hollow knot body",
+      "opened": "the same cap set upright next to a tied birch lootbox",
+      "skills": [
+        "Roguery",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Ivy amber spindle",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a fork-shaped amber spindle pierced inside a woven twig cradle",
+      "opened": "the same cradle open with the spindle pulled halfway out",
+      "skills": [
+        "Artistry",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Bark broth pedestal",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a low hollow cork pedestal holding two ivy-leaf broth cups",
+      "opened": "the same cups with their bark covers turned aside",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Thorn shed sleeve",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a flat split plank on a hinged portable frame with loose sharp seed husks",
+      "opened": "the same frame with its plank opened and the husks collected",
+      "skills": [
+        "Ranged",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Willow grip rack",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a bent willow rack bearing fresh grip bindings and branchwork shields",
+      "opened": "the same rack with bound grips slid out for use",
+      "skills": [
+        "Tailoring",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Bile leaf coil",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a folded ivy mat cased around swollen dark leaf sacs",
+      "opened": "the same ivy mat closed inside a lidded oval reed hoop",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Root turnstile",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a thick twig turnstile on a movable stone mat",
+      "opened": "the same turnstile turned aside into an iron stop",
+      "skills": [
+        "Athletics",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Ivy guide unburdened",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in an unadorned leaf-green cloak, face turned aside, crouching behind a woven heel basket",
+      "opened": "the same woven heel basket on its original spot after the traveller has left",
+      "skills": [
+        "Nature",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Root warden caught outside",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a plain brown apron, seated against a stack of bark shingles with the face turned aside",
+      "opened": "the same adult woman in a plain brown apron sits between folded knees at the same stack of bark shingles, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Leadership",
+        "Spirit"
+      ]
+    }
+  ]
+}

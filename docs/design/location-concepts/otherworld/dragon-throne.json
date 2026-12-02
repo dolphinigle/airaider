@@ -1,0 +1,385 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Dragon Throne",
+  "location": "The bellows of noon",
+  "line": "dragon priests guard an orrery forge where one brass sun bakes model worlds",
+  "signs": "scarlet bellows fins, banded clay planets, brass meridian rings",
+  "lair": "an immense armillary sun over alloy tribute and the priest-captain's shade",
+  "biome": "volcanic",
+  "mapLook": "brass concentric rings around a single hot gold sphere on black rock",
+  "lean": 1,
+  "enemies": [
+    "Dragon Throne",
+    "Dragons",
+    "Constructs"
+  ],
+  "rooms": [
+    {
+      "name": "Model orbit yard",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, dotted bronze arcs curve away behind a row of cold half-round floor molds.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Scarlet air scoop",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a layered red bellows fin forms a windlit canopy above red valve molds.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Cold country sphere",
+      "look": "The walking ground is seamless cold iron plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, four banded clay planets lie behind adjoining hollow openings of the metal workshop wall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Sun disk stock",
+      "look": "The walking ground is flat black glass, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, brass fragments shaped as clipped sun disks stand apart on irregular rows of pegs.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Planet shield shade",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, dark spherical side covers hang under a little vault the width of a globe.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Rim scrolls",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, huge brass meridian rings are set side by side along the back wall like lifted maps.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Middle daylight",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, radius points on tall distant gate wings highlight a diagram of planetary shadows on mounded clay.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Cupped rings",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a column of open clay cups rises beneath a paved brass shade made of worn strips.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Sun valve apron",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, thick radial spokes around black globes form a fan behind the large forge entrance.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Meridian ball store",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, small spherical shapes with sundial-style fins line the rear shelving below vertical copper teeth.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Armillary chamber",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, an enormous golden sun in concentric brass rings overhangs tribute ingots and heavy lacquered helmets. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Noon side shield",
+      "look": "The walking ground is flat black glass, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, wild crescents of copper shield a high solar seat surrounded by segmented model worlds. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Noonsphere purse roll",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a squat cinnabar wool roll fastened with three scored brass toggles. With an unusually pale inner seam and a deep saturated outer color and an inlaid bright sphere under crossed brass rings, side-on facing left.",
+      "opened": "the roll opened to show stitched pockets of coins. The purse roll keeps its finish, base, height and left-facing side view, with an inlaid bright sphere under crossed brass rings visible.",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Noonsphere pillar basket",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a wide-topped plaited basket that rises above a short leg brace. With an unusually pale inner seam and a deep saturated outer color and an inlaid bright sphere under crossed brass rings, side-on facing left.",
+      "opened": "the upper braid slipped down around a closed narrow strongbox. The pillar basket keeps its finish, base, height and left-facing side view, with an inlaid bright sphere under crossed brass rings visible.",
+      "skills": [
+        "Tailoring",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Noonsphere tired bearer",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man crouching beneath a small scored brass handcart upright on one wheel with head hidden by a cloth veil. Clothing in cinnabar wool with a small fabric patch shaped as bright sphere under crossed brass rings, side-on toward the left.",
+      "opened": "the crouched adult man with one bare hand showing against the same cart at shoulder height. The same adult man keeps the cinnabar wool with a small fabric patch shaped as bright sphere under crossed brass rings and the same side-on stance facing left.",
+      "skills": [
+        "Athletics",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Noonsphere cornered scrivener",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman seated with a scored brass tablet across their lap, forehead hidden by a cinnabar wool hood. Clothing in cinnabar wool with a small fabric patch shaped as bright sphere under crossed brass rings, side-on toward the left.",
+      "opened": "the same seated adult woman with the tablet flipped and wrists bound in front. The same adult woman keeps the cinnabar wool with a small fabric patch shaped as bright sphere under crossed brass rings and the same side-on stance facing left.",
+      "skills": [
+        "Lore",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Noonsphere rune crystal",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "small",
+      "look": "a forked short crystal with trapped vein markings held upright in a cinnabar wool collar. With an unusually pale inner seam and a deep saturated outer color and an inlaid bright sphere under crossed brass rings, side-on facing left.",
+      "opened": "one fork wrapped loosely beside the still-standing crystal. The rune crystal keeps its finish, base, height and left-facing side view, with an inlaid bright sphere under crossed brass rings visible.",
+      "skills": [
+        "Magic",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Noonsphere provision hamper",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall narrow cinnabar wool hamper with a horizontal scored brass catch. With an unusually pale inner seam and a deep saturated outer color and an inlaid bright sphere under crossed brass rings, side-on facing left.",
+      "opened": "the catch open over waxed packets of flour and fruit. The provision hamper keeps its finish, base, height and left-facing side view, with an inlaid bright sphere under crossed brass rings visible.",
+      "skills": [
+        "Cooking",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Noonsphere boxed telescope",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a square short telescope case wedged into a solid angled scored brass stand. With an unusually pale inner seam and a deep saturated outer color and an inlaid bright sphere under crossed brass rings, side-on facing left.",
+      "opened": "the slide cap resting on the stand and a faceted sight gem visible behind. The boxed telescope keeps its finish, base, height and left-facing side view, with an inlaid bright sphere under crossed brass rings visible.",
+      "skills": [
+        "Ranged",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Noonsphere linen wind flap",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "large",
+      "look": "an upright cinnabar wool three-leg wind screen with one low shelf hidden under its thick roll. With an unusually pale inner seam and a deep saturated outer color and an inlaid bright sphere under crossed brass rings, side-on facing left.",
+      "opened": "the roll unfolded across the shelf revealing worn but clean medical dressings. The linen wind flap keeps its finish, base, height and left-facing side view, with an inlaid bright sphere under crossed brass rings visible.",
+      "skills": [
+        "Tailoring",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Noonsphere splinter hinge",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "a freestanding scored brass shutter with one splintered foot and its panel slanting. With an unusually pale inner seam and a deep saturated outer color and an inlaid bright sphere under crossed brass rings, side-on facing left.",
+      "opened": "the panel folded down and supported along its foot. The splinter hinge keeps its finish, base, height and left-facing side view, with an inlaid bright sphere under crossed brass rings visible.",
+      "skills": [
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Noonsphere picked-bristle quiver",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a flared scored brass quiver attached to a weighted foot, with its mouth hidden by a bristle wreath. With an unusually pale inner seam and a deep saturated outer color and an inlaid bright sphere under crossed brass rings, side-on facing left.",
+      "opened": "the bristle wreath pulled aside to show upright practice arrows and spare fletching. The picked-bristle quiver keeps its finish, base, height and left-facing side view, with an inlaid bright sphere under crossed brass rings visible.",
+      "skills": [
+        "Ranged",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Noonsphere spore basket",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a woven scored brass pod carrier with ragged dormant yellow growths inside. With an unusually pale inner seam and a deep saturated outer color and an inlaid bright sphere under crossed brass rings, side-on facing left.",
+      "opened": "the same carrier capped by a fitted cinnabar wool hood. The spore basket keeps its finish, base, height and left-facing side view, with an inlaid bright sphere under crossed brass rings visible.",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Noonsphere folding barricade",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a wide hinged scored brass panel standing in a matched pair of weighted feet. With an unusually pale inner seam and a deep saturated outer color and an inlaid bright sphere under crossed brass rings, side-on facing left.",
+      "opened": "the same sections folded to one outer foot. The folding barricade keeps its finish, base, height and left-facing side view, with an inlaid bright sphere under crossed brass rings visible.",
+      "skills": [
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Noonsphere fever textile",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "medium",
+      "look": "a sodden cinnabar wool roll on a narrow scored brass stand, its far end mottled amber. With an unusually pale inner seam and a deep saturated outer color and an inlaid bright sphere under crossed brass rings, side-on facing left.",
+      "opened": "the mottled end folded under a fresh tightly tied cover. The fever textile keeps its finish, base, height and left-facing side view, with an inlaid bright sphere under crossed brass rings visible.",
+      "skills": [
+        "Doctor",
+        "Survival"
+      ]
+    }
+  ]
+}

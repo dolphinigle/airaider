@@ -1,0 +1,333 @@
+{
+  "locationType": "Caves / Undercity",
+  "enemy": "Dragon Throne",
+  "location": "The green-copper lung",
+  "line": "a low duct foundry where ore comes up past split vent stones",
+  "signs": "long copper vent fins, hexagonal bellows, green smelt lenses",
+  "lair": "a vast louvered bronze forge chamber with an empty floor below its lung",
+  "biome": "volcanic",
+  "mapLook": "low green copper vents above a red forge gallery",
+  "lean": 3,
+  "enemies": [
+    "Dragon Throne",
+    "Dragons",
+    "Constructs",
+    "Golems"
+  ],
+  "rooms": [
+    {
+      "name": "Limp vent mouth",
+      "look": "The walking ground is flat pressed basalt rubble, running edge to edge to the bottom. Beyond its far edge, one long green fin projects into daylight",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Smelt sample stall",
+      "look": "The walking ground is flat jigsaw grey metal plates, running edge to edge to the bottom. Beyond its far edge, thin green glass panes frame square display hoods",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Draught stock shed",
+      "look": "The walking ground is flat green bronze grating, running edge to edge to the bottom. Beyond its far edge, flat metal leaves stack below capped spoons",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Bellows spine",
+      "look": "The walking ground is flat green bronze grating, running edge to edge to the bottom. Beyond its far edge, a pair of rusted red ribs encloses a pale vent",
+      "cover": "indoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Jammed duct turn",
+      "look": "The walking ground is flat jigsaw grey metal plates, running edge to edge to the bottom. Beyond its far edge, a raised lump of quenched metal bows a tube in back",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Heat-sink deck",
+      "look": "The walking ground is flat green bronze grating, running edge to edge to the bottom. Beyond its far edge, hexagonal bellows face the far edge below silver bands",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Lens blockage",
+      "look": "The walking ground is flat green bronze grating, running edge to edge to the bottom. Beyond its far edge, broken panes cluster well behind the floor",
+      "cover": "indoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Old slide lab",
+      "look": "The walking ground is flat green bronze grating, running edge to edge to the bottom. Beyond its far edge, small glass gauges share blurred reflections on a metal wall",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Capped lung shelf",
+      "look": "The walking ground is flat green bronze grating, running edge to edge to the bottom. Beyond its far edge, pale thermos jugs face angled padded seats",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Copper wind break",
+      "look": "The walking ground is flat jigsaw grey metal plates, running edge to edge to the bottom. Beyond its far edge, bracket fins rake toward a low hood",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Great forge lung",
+      "look": "The walking ground is flat green bronze grating, running edge to edge to the bottom. Beyond its far edge, massive bronze louvers ring an octagonal forge vent",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Red clinker bowl",
+      "look": "The walking ground is flat green bronze grating, running edge to edge to the bottom. Beyond its far edge, deep cinder basins open under tall basalt fins",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Verdigris inlet purse",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a little fin-cased copper tray full of small trade lenses and coin tokens",
+      "opened": "the same copper tray unfolded beside counted tokens",
+      "skills": [
+        "Smithing",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Smelt-gauge barrel",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a small black hexagonal barrel with a pin-hinged bulkhead",
+      "opened": "the same bulkhead open beside an intact bright lugged coffer",
+      "skills": [
+        "Crafting",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Lungscale test jewel",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a forest-green copper glass lens in a wide flat ring",
+      "opened": "the same lens carried on the ring next to its shield",
+      "skills": [
+        "Mining",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Bellows hand wash",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a hammered copper bowl sitting on a closed low sheath",
+      "opened": "the same bowl with an unrolled cloth on the sheath",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Cracked vent clevis",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a small but heavy rusted clevis shifting on its single black holder",
+      "opened": "the same clevis pinned flat to the holder",
+      "skills": [
+        "Athletics",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Green pressure gauntlets",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a flat-fitting post holding two padded pressure gloves",
+      "opened": "the same gloves laid with cuffs open on its base",
+      "skills": [
+        "Tailoring",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Fostered slag still",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a squat black still with bitter grey scale round the spout",
+      "opened": "the same still stoppered above a dry coal tray",
+      "skills": [
+        "Alchemy",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Louver stack guard",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a freestanding folding gate of horizontal vent fins",
+      "opened": "the same fins folded up to let the gap lie clear",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Vent smith at the end of a shift",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain black apron over a cream tunic, face turned aside, crouching behind a flat blowpipe bag",
+      "opened": "the same flat blowpipe bag on its original spot after the traveller has left",
+      "skills": [
+        "Smithing",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Lung gauge worker on break",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a plain slate work coat, seated against a knockdown pressure stand with the face turned aside",
+      "opened": "the same adult woman in a plain slate work coat sits between folded knees at the same knockdown pressure stand, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Mining",
+        "Intimidation"
+      ]
+    }
+  ]
+}

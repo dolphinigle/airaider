@@ -1,0 +1,333 @@
+{
+  "locationType": "Wastes",
+  "enemy": "Western Kingdom",
+  "location": "The burnt standard roads",
+  "line": "an old Crown road re-routed around a surviving garrison's sandstone monument",
+  "signs": "sun-bleached red pennons, folded shield poles, cream stirrup notches",
+  "lair": "a toppled Crown obelisk held up over a ruined road by painted frames",
+  "biome": "plains",
+  "mapLook": "red triangular wedges holding a tall cream obelisk at a slant",
+  "lean": 1,
+  "enemies": [
+    "Western Kingdom",
+    "Soldiers",
+    "Bandits",
+    "Northern Jarldom"
+  ],
+  "rooms": [
+    {
+      "name": "King's route elbow",
+      "look": "The walking ground is flat flat buff tan pavers, running edge to edge to the bottom. Beyond its far edge, an old red route marker leans over a broad sandstone trough",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Stirrup shade stand",
+      "look": "The walking ground is flat level cream flecked slate, running edge to edge to the bottom. Beyond its far edge, worn leather horseshoe scraps hang from a small arched shade",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cream pole exchange",
+      "look": "The walking ground is flat flat faded dark-blue tile, running edge to edge to the bottom. Beyond its far edge, a row of short spear tubes shadows bare window ledges",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Horn-groove hinge",
+      "look": "The walking ground is flat flat buff tan pavers, running edge to edge to the bottom. Beyond its far edge, a high sandstone bench across the road dissolves into sand at the far side",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Shield-lean quarter",
+      "look": "The walking ground is flat flat buff tan pavers, running edge to edge to the bottom. Beyond its far edge, shield-shaped flat stones jut from pieces of old dry riverbed",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Red felt weight station",
+      "look": "The walking ground is flat level cream flecked slate, running edge to edge to the bottom. Beyond its far edge, riders' bell straps lie over a red and white triangular weight tray",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Pennon dimple",
+      "look": "The walking ground is flat flat buff tan pavers, running edge to edge to the bottom. Beyond its far edge, straight pole stumps bunch where two cracks open in broad dark paving",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Fold-shell armory",
+      "look": "The walking ground is flat flat faded dark-blue tile, running edge to edge to the bottom. Beyond its far edge, broken hammered shield blanks jut from narrow boxes beside black windows",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Dun bench shade",
+      "look": "The walking ground is flat level cream flecked slate, running edge to edge to the bottom. Beyond its far edge, pale horsecloth drapes between closed low bench cases",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Blue-tile road rest",
+      "look": "The walking ground is flat flat faded dark-blue tile, running edge to edge to the bottom. Beyond its far edge, short tile-edged stairs frame a long stash of rolled flag wraps",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Obelisk brace court",
+      "look": "The walking ground is flat flat buff tan pavers, running edge to edge to the bottom. Beyond its far edge, a toppled cream monument hangs at a slant in red-painted braces over stone shoulders",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Dry King's lantern",
+      "look": "The walking ground is flat level cream flecked slate, running edge to edge to the bottom. Beyond its far edge, a tall pale tower aperture illuminates a broken red pollard crossbar",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Crown shoe standard grade",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a sandstone slab holding rolled felt strips and coin pay discs that sit in horseshoe holes",
+      "opened": "the felt rolls shifted clear of three yellow discs set inside fitted shoe notches",
+      "skills": [
+        "Negotiation",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Red pole sleeve rack",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a short leather sleeve tied around a long hollow capped red handle",
+      "opened": "the capped red handle pulled back beside a still closed iron chest",
+      "skills": [
+        "Roguery",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Missing obelisk wedge",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a tiny replica of a fallen obelisk with an inlaid enamel marker above its bent base",
+      "opened": "the enamel marker separated from a scratch in its bent stone base",
+      "skills": [
+        "Magic",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Mounted courier calf roll",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "an oak stirrup form padded with a heated red calf wrap and cotton dressings",
+      "opened": "the red calf wrap spread around both sides of its turned wooden foot",
+      "skills": [
+        "Doctor",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Pinched shield stand",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a double-stem brass brace over a loose small shield sitting on a heavy two-legged rack",
+      "opened": "the shield dropped flat into the brace slot next to the mounted hinge",
+      "skills": [
+        "Melee",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Kingroad dust gloves",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "three pairs of buff leather dust gloves held below a twisted red waist wrap",
+      "opened": "two pairs opened and slid unfastened across its upturned waist board",
+      "skills": [
+        "Melee",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Glued shield coat pot",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a lopsided white brush pot of brittle glue and black stale shield-finish",
+      "opened": "the old brush pressed tight below the white rim by a double canvas plug",
+      "skills": [
+        "Alchemy",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Crossbuck standard trip",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a scarlet triangular trestle serving as a gate with a low swiveling pennon",
+      "opened": "the pennon over the apex of the trestle and the path below free",
+      "skills": [
+        "Ranged",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Route apprentice checking a bag",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain dun wool vest over cream sleeves, face turned aside, standing in three-quarter back view with a hand resting on a shallow frame of loose metal shoes",
+      "opened": "the same shallow frame of loose metal shoes on its original spot after the traveller has left",
+      "skills": [
+        "Survival",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Field sergeant at the broken standard",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain oxblood riding shirt and beige breeches, seated against a rolled silk pole covering with the face turned aside",
+      "opened": "the same adult man in a plain oxblood riding shirt and beige breeches kneels upright at the same rolled silk pole covering, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Leadership"
+      ]
+    }
+  ]
+}

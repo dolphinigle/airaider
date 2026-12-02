@@ -1,0 +1,386 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Dragon Throne",
+  "location": "The kiln-host oracle",
+  "line": "dragon fire priests read fired ceramics in a shrine of arched thermal chambers",
+  "signs": "slip-painted omen masks, brass lid scales, cinnabar row cloth",
+  "lair": "a domed offering oven hung inside with upside-down brass divining pans",
+  "biome": "volcanic",
+  "mapLook": "broad circular red dome beside five low conical clay shrines",
+  "lean": 2,
+  "enemies": [
+    "Dragon Throne",
+    "Dragons",
+    "Spirits",
+    "Constructs"
+  ],
+  "rooms": [
+    {
+      "name": "Omen inlet",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, red clay mouths shaped like half masks open into an outer court beneath brass dome clips.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Unturned open pans",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, enormous divining pans tilt sideways below the pitch of a covered kiln bench.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Sagger chapel",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, pale bottle-shaped containers fill the angling ranks of a closed blue-and-white apse.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Cinnabar roof pins",
+      "look": "The walking ground is tamped red earth, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, clusters of red spikes stand shoulder to shoulder before the priestly kiln hull.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Omen strip arcade",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, fired strips marked with narrow faces hang down the rear half of a thick shelter.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Slip masks room",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, three overlapping rows of copper panels carry baked pale faces at the back wall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Fired wheel basin",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a massive yellow clay turning wheel leans within an unroofed cradle.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Weighted rim porch",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, the half-visible fronts of little plug jars are capped with carefully placed rim weights.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "False cowl",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, an unused priests' cowl stand rises light against a deep black exterior wall.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Brass lid pocket",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, worn small round lid handles punctuate a tight row of sealed tile shelves.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "South offering oven",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, upside-down brass divining pans line the dome above metal offerings and glazed jars. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Omen kiln of both vents",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two black vent mouths face outward from a broad dais ringed with omen molds and prepared ingots. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Omenkiln coin tray",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a shallow scored brass cash tray with a pivoted weighing arm. With thin gilt or ivory ornamental edges and an embossed red clay half-mask, side-on facing left.",
+      "opened": "the arm tilted over a row of bright coins in its groove. The coin tray keeps its finish, base, height and left-facing side view, with an embossed red clay half-mask visible.",
+      "skills": [
+        "Negotiation",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Omenkiln pivot shrine",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a triangular scored brass display frame with an inset plaque on a central axle. With thin gilt or ivory ornamental edges and an embossed red clay half-mask, side-on facing left.",
+      "opened": "the plaque swung inward, revealing a closed ring-handled box. The pivot shrine keeps its finish, base, height and left-facing side view, with an embossed red clay half-mask visible.",
+      "skills": [
+        "Spirit",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Omenkiln shop hand between houses",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman sitting on their heels sorting tied cinnabar wool bundles with face angled down. Clothing in cinnabar wool with a small fabric patch shaped as red clay half-mask, side-on toward the left.",
+      "opened": "the kneeling adult woman holding one tied bundle out toward the approaching party. The same adult woman keeps the cinnabar wool with a small fabric patch shaped as red clay half-mask and the same side-on stance facing left.",
+      "skills": [
+        "Tailoring",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Omenkiln waiting quartermaster",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man standing with arms folded in a closed cinnabar wool coat and chin turned away. Clothing in cinnabar wool with a small fabric patch shaped as red clay half-mask, side-on toward the left.",
+      "opened": "the same standing adult man with hands together in a loose wrist tie. The same adult man keeps the cinnabar wool with a small fabric patch shaped as red clay half-mask and the same side-on stance facing left.",
+      "skills": [
+        "Leadership",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Omenkiln dried nacre bloom",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "an upright pod of layered shells clamped in a three-footed scored brass base. With thin gilt or ivory ornamental edges and an embossed red clay half-mask, side-on facing left.",
+      "opened": "one whole layered shell loosened and standing upright against the pod. The dried nacre bloom keeps its finish, base, height and left-facing side view, with an embossed red clay half-mask visible.",
+      "skills": [
+        "Nature",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Omenkiln double canister",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "two round scored brass canisters coupled under a cinnabar wool carrying loop. With thin gilt or ivory ornamental edges and an embossed red clay half-mask, side-on facing left.",
+      "opened": "both lids flipped, one filled with herbs and the other with fired ingots. The double canister keeps its finish, base, height and left-facing side view, with an embossed red clay half-mask visible.",
+      "skills": [
+        "Nature",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Omenkiln rose compass",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a deeply carved compass rose set into a short hollow column. With thin gilt or ivory ornamental edges and an embossed red clay half-mask, side-on facing left.",
+      "opened": "the needle plate lifted to reveal a gapped brass sundial pendant. The rose compass keeps its finish, base, height and left-facing side view, with an embossed red clay half-mask visible.",
+      "skills": [
+        "Roguery",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Omenkiln arm splint lever",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "a short scored brass stand supporting an adjustable slatted arm cradle in a tight fold. With thin gilt or ivory ornamental edges and an embossed red clay half-mask, side-on facing left.",
+      "opened": "the slats eased apart to show bright padding and soft arm ties. The arm splint lever keeps its finish, base, height and left-facing side view, with an embossed red clay half-mask visible.",
+      "skills": [
+        "Crafting",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Omenkiln overbalanced rack",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "large",
+      "look": "a stack of fired ingots slumped against one side of a scored brass sling frame. With thin gilt or ivory ornamental edges and an embossed red clay half-mask, side-on facing left.",
+      "opened": "the stack set upright and the frame level. The overbalanced rack keeps its finish, base, height and left-facing side view, with an embossed red clay half-mask visible.",
+      "skills": [
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Omenkiln colored handstone",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "small",
+      "look": "a smooth split stone wedged in a springy scored brass base and wrapped at the top. With thin gilt or ivory ornamental edges and an embossed red clay half-mask, side-on facing left.",
+      "opened": "the patterned top uncovered beside a small fan of polished votive tokens. The colored handstone keeps its finish, base, height and left-facing side view, with an embossed red clay half-mask visible.",
+      "skills": [
+        "Spirit",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Omenkiln bitter urn",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a broad cracked scored brass urn with green crust at the rim. With thin gilt or ivory ornamental edges and an embossed red clay half-mask, side-on facing left.",
+      "opened": "the cracks covered in cinnabar wool binding with a solid round plug in the rim. The bitter urn keeps its finish, base, height and left-facing side view, with an embossed red clay half-mask visible.",
+      "skills": [
+        "Alchemy",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Omenkiln lift basket hurdle",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a heavy woven wicker hurdle on one vertical track inside a footed scored brass stand. With thin gilt or ivory ornamental edges and an embossed red clay half-mask, side-on facing left.",
+      "opened": "the wicker hurdle raised with its lower frame above a clear passage. The lift basket hurdle keeps its finish, base, height and left-facing side view, with an embossed red clay half-mask visible.",
+      "skills": [
+        "Athletics",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Omenkiln clasp of burrs",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "small",
+      "look": "an old horseshoe clasp with dirty vegetable burs set in each hollow on a round stand. With thin gilt or ivory ornamental edges and an embossed red clay half-mask, side-on facing left.",
+      "opened": "the clasp bound in a clean sheet of cinnabar wool held along the stand by a single buckle. The clasp of burrs keeps its finish, base, height and left-facing side view, with an embossed red clay half-mask visible.",
+      "skills": [
+        "Doctor",
+        "Animal Handling"
+      ]
+    }
+  ]
+}

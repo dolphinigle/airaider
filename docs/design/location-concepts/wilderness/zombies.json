@@ -1,0 +1,333 @@
+{
+  "locationType": "Wilderness",
+  "enemy": "Zombies",
+  "location": "The windfallen funeral road",
+  "line": "an old cedar funeral path damaged by trees tipped over in flood",
+  "signs": "unlit bark vigil boards, split shroud pins, earth-stained bier stands",
+  "lair": "a sunken funeral court with a washout behind its standing floor",
+  "biome": "forest",
+  "mapLook": "washed-out cedar track and low burial platforms",
+  "lean": 2,
+  "enemies": [
+    "Zombies",
+    "Skeletons",
+    "Ghosts",
+    "Plants"
+  ],
+  "rooms": [
+    {
+      "name": "Vigil dip",
+      "look": "The walking ground is flat old tamped earth, running edge to edge to the bottom. Beyond its far edge, grey candle guards have sagged behind a row of tree roots",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cedar shroud run",
+      "look": "The walking ground is flat scuffed cedar planking, running edge to edge to the bottom. Beyond its far edge, short folded canopy walls hold shroud clips in a rear recess",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Last wash hut",
+      "look": "The walking ground is flat pale square paving stones, running edge to edge to the bottom. Beyond its far edge, dark towel lines cross above three rear stone basins",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Funeral plank join",
+      "look": "The walking ground is flat scuffed cedar planking, running edge to edge to the bottom. Beyond its far edge, scored bier ends show behind stacked rectangular cedar planks",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Lee of the fallen trees",
+      "look": "The walking ground is flat old tamped earth, running edge to edge to the bottom. Beyond its far edge, three collapsed trunks lie across the distant bank behind moss",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Unfinished path cover",
+      "look": "The walking ground is flat scuffed cedar planking, running edge to edge to the bottom. Beyond its far edge, light passes through hanging canvas over a stand of dry wood",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Fungal bier rise",
+      "look": "The walking ground is flat old tamped earth, running edge to edge to the bottom. Beyond its far edge, shale falls in bands behind two rotten wooden bier rims",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Broken urn terrace",
+      "look": "The walking ground is flat old tamped earth, running edge to edge to the bottom. Beyond its far edge, jars line the distant edges of small stony terraces",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Clean condolence tent",
+      "look": "The walking ground is flat scuffed cedar planking, running edge to edge to the bottom. Beyond its far edge, slanted cloth screens give way to broad grounded benches",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Lamp trim alcove",
+      "look": "The walking ground is flat pale square paving stones, running edge to edge to the bottom. Beyond its far edge, unlit lamps fill high wall boxes above a dark wooden shelf",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Washout court",
+      "look": "The walking ground is flat old tamped earth, running edge to edge to the bottom. Beyond its far edge, displaced logs bridge deep corners of a flooded bowl in the background",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Cedar cross chamber",
+      "look": "The walking ground is flat scuffed cedar planking, running edge to edge to the bottom. Beyond its far edge, two mounted coffin boards stand in huge crossed timber recesses",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Vigil board purse",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a stone-backed folding vigil board with dry shroud stock and a strapped purse",
+      "opened": "the same purse opened onto a tray of plain coins beside the board",
+      "skills": [
+        "Survival",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Cedar bier foot",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "an elongated cedar bier-foot casing on a square stone base",
+      "opened": "the same casing open beside a closed bronze-baulded lootbox",
+      "skills": [
+        "Crafting",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Split agate pin",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a bone shroud pin through a central cut of pale agate on a planar stand",
+      "opened": "the same stand with the extracted pin leaned against it",
+      "skills": [
+        "Artistry",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Old attendant's brew",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a dented ceramic brew jug with a fresh folded cloth snug beneath it",
+      "opened": "the same jug open with fresh brew poured into its cup",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Bier rocker",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a shallow freestanding cradle with a heavy sprung timber arm in one cradle slot",
+      "opened": "the same arm lowered and wrapped into its slot",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Cedar shroud guard",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a portable V-shaped rack holding lined shroud armour and folded cedar splints",
+      "opened": "the same rack with one good pair of splints in front of it",
+      "skills": [
+        "Tailoring",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Dye-scum urn",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a sooty mortuary urn with pale oily scum around the lip",
+      "opened": "the same urn with a heavy plug fitted over its lip",
+      "skills": [
+        "Alchemy",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Root-pinned bier",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a broad tipped funeral bier on a standing frame jammed under a separate loose root",
+      "opened": "the same bier swung outward beside its frame and freed root",
+      "skills": [
+        "Athletics",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Vigil hand about to leave",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain russet hooded work coat, face turned aside, bent over to pack a folded tarp bundle",
+      "opened": "the same folded tarp bundle on its original spot after the traveller has left",
+      "skills": [
+        "Negotiation",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Ditch caretaker resting",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in an undyed watch tunic, seated against a low lightless lantern stand with the face turned aside",
+      "opened": "the same adult man in an undyed watch tunic kneels with head turned to the left at the same low lightless lantern stand, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Leadership"
+      ]
+    }
+  ]
+}

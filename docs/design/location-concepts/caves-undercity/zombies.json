@@ -1,0 +1,333 @@
+{
+  "locationType": "Caves / Undercity",
+  "enemy": "Zombies",
+  "location": "The wax urn galleries",
+  "line": "a reoccupied burial store beneath a pale subterranean drainage channel",
+  "signs": "brown mortuary wax, dented copper urn rims, split tally plaques",
+  "lair": "a stepped vault framed by enormous tarnished urns",
+  "biome": "marsh",
+  "mapLook": "buried urn stores beneath pale cave drainage",
+  "lean": 2,
+  "enemies": [
+    "Zombies",
+    "Skeletons",
+    "Ghosts",
+    "Slimes"
+  ],
+  "rooms": [
+    {
+      "name": "Burial trough lip",
+      "look": "The walking ground is flat pressed grey limestone, running edge to edge to the bottom. Beyond its far edge, pale water drips below a series of empty risers at back",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Wax carrier alcove",
+      "look": "The walking ground is flat flat copper-stained slate, running edge to edge to the bottom. Beyond its far edge, lines of cracked wax plates lie on short mortuary shelves",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Night urn bin",
+      "look": "The walking ground is flat flat copper-stained slate, running edge to edge to the bottom. Beyond its far edge, dull bronze necks rise out of straight ash racks",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Shroud shelf step",
+      "look": "The walking ground is flat flat copper-stained slate, running edge to edge to the bottom. Beyond its far edge, thin water stains band high bands of stone",
+      "cover": "indoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Downspill plaque tunnel",
+      "look": "The walking ground is flat pressed grey limestone, running edge to edge to the bottom. Beyond its far edge, shattered copper rings lie behind a limed wall",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Shroud soft arc",
+      "look": "The walking ground is flat flat copper-stained slate, running edge to edge to the bottom. Beyond its far edge, folded cloths hang around a bright short pillar",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Bitter wax dip",
+      "look": "The walking ground is flat flat copper-stained slate, running edge to edge to the bottom. Beyond its far edge, dark old wax lies in a recess behind leaning urns",
+      "cover": "indoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Turned urn cap corridor",
+      "look": "The walking ground is flat flat copper-stained slate, running edge to edge to the bottom. Beyond its far edge, bulbous copper caps tower unevenly above narrow stone furniture",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Registrar resting niche",
+      "look": "The walking ground is flat flat copper-stained slate, running edge to edge to the bottom. Beyond its far edge, fresh cloth bunches at a short under-sill bench",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Candle cupboard arch",
+      "look": "The walking ground is flat flat copper-stained slate, running edge to edge to the bottom. Beyond its far edge, tall candles stretch behind a wide cupboard lid",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Tarnished urn step vault",
+      "look": "The walking ground is flat flat copper-stained slate, running edge to edge to the bottom. Beyond its far edge, huge copper jars lean above flat tiers of glazed slate",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Wax seat undercroft",
+      "look": "The walking ground is flat flat copper-stained slate, running edge to edge to the bottom. Beyond its far edge, short brown wax slabs form shadows below staggered uneven rectangles",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Worn copper urn dues",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a broad shallow urn lid holding dockets and sealed wax goods beside coin weights",
+      "opened": "the same urn lid resting on its foot with the coin weights laid in a row",
+      "skills": [
+        "Lore",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Lidded wax ladle",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a cork-stopped dark wax ladle with a broad hidden latch",
+      "opened": "the same latch lifted beside a tightly fitted shut lootbox",
+      "skills": [
+        "Roguery",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Shroud index bead",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a clay ring wrapped around a white bead held up on a copper leg",
+      "opened": "the same bead lifted from its flat copper stop",
+      "skills": [
+        "Spirit",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Oil-padding slab",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a short wide pad filled with linen and a cap of good pale oil",
+      "opened": "the same oil cap lifted with strips of softened padding spread apart",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Loosened urn ring",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a tall bronze ring leaning loose in a portable wooden foot",
+      "opened": "the same ring strapped flat underneath its foot bar",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Wax-rim forearm board",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a small rack wearing lined waxed cloth gloves and stitched forearm guards",
+      "opened": "the same gloves untied beside the guards",
+      "skills": [
+        "Tailoring",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Mortuary dreg vessel",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a round urn with brown wax scum mottled across its top",
+      "opened": "the same round urn fully corked with a dry plug stack",
+      "skills": [
+        "Alchemy",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Urn track spreader",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a self-standing bent burial chair half blocking the way through its frame",
+      "opened": "the same chair pivoted outward so the frame opening is free",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Burial registrar taking a rest",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain russet cloak, face turned aside, standing in three-quarter back view with a hand resting on a green candle-case",
+      "opened": "the same green candle-case on its original spot after the traveller has left",
+      "skills": [
+        "Lore",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Urn bearer on a low stool",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain rough shawl and coat, seated against a narrow shroud case with the face turned aside",
+      "opened": "the same adult man in a plain rough shawl and coat kneels upright at the same narrow shroud case, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Leadership",
+        "Intimidation"
+      ]
+    }
+  ]
+}

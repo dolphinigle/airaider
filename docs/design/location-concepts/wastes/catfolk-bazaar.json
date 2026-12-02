@@ -1,0 +1,333 @@
+{
+  "locationType": "Wastes",
+  "enemy": "Catfolk Bazaar",
+  "location": "The mirage weighbacks",
+  "line": "a stranded roadside salt fair surviving between pink panes of wind-carved glass",
+  "signs": "tasseled sand ropes, coin cups shaded in silk, loose glass scale pans",
+  "lair": "a tented auction hollow under a sweep of serrated transparent fins",
+  "biome": "desert",
+  "mapLook": "pink glass fins encircling an orange silk fair",
+  "lean": 3,
+  "enemies": [
+    "Catfolk Bazaar",
+    "Bandits",
+    "Beasts",
+    "Eastern Empire"
+  ],
+  "rooms": [
+    {
+      "name": "Mirror dust wayside",
+      "look": "The walking ground is flat flat buff packed gravel, running edge to edge to the bottom. Beyond its far edge, pink glass fins reflect short strips of orange shelter cloth",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Bronze ear awning",
+      "look": "The walking ground is flat orange felt over tamped sand, running edge to edge to the bottom. Beyond its far edge, pendulous half scales glint below a roof with long tasseled ropes",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Salt due stalls",
+      "look": "The walking ground is flat dry red slatted oak, running edge to edge to the bottom. Beyond its far edge, white shell cups shade dark boxes from a long sunlit slit",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Dyed windbreak hem",
+      "look": "The walking ground is flat orange felt over tamped sand, running edge to edge to the bottom. Beyond its far edge, tight silk threads overlap above violet burlap bales",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Crater tail sands",
+      "look": "The walking ground is flat flat buff packed gravel, running edge to edge to the bottom. Beyond its far edge, a wide sweep of bright pink glass emerges beyond a flat gravel lip",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Humpback shade",
+      "look": "The walking ground is flat orange felt over tamped sand, running edge to edge to the bottom. Beyond its far edge, folded camel blankets hang around a squat board lean-to",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Loose glass comb",
+      "look": "The walking ground is flat flat buff packed gravel, running edge to edge to the bottom. Beyond its far edge, drifts of broad pink glass are cracked behind a straight black ridge",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Pockets of white salt",
+      "look": "The walking ground is flat dry red slatted oak, running edge to edge to the bottom. Beyond its far edge, dwarfed jars of pink and white crystals fill crumbling square alcoves",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Felt turn-bench",
+      "look": "The walking ground is flat orange felt over tamped sand, running edge to edge to the bottom. Beyond its far edge, two broad surface mats hang on wood along the foot of a pink light sheet",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Silk wrist shelter",
+      "look": "The walking ground is flat dry red slatted oak, running edge to edge to the bottom. Beyond its far edge, windblown yellow tassels jut from wide shallow repair boxes",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Serrated glass auction",
+      "look": "The walking ground is flat flat buff packed gravel, running edge to edge to the bottom. Beyond its far edge, a tent ring of bright orange silk angles against transparent pink spikes",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Half-buried caravan house",
+      "look": "The walking ground is flat orange felt over tamped sand, running edge to edge to the bottom. Beyond its far edge, a roof of sail strips lifts over shallow red dunes and gold scaffolding",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Overland silk measure",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a split bone tube with loose salt pouches and thin polished tin coins",
+      "opened": "an ivory half measure resting open beside poured tin coins and cinched pink pouches",
+      "skills": [
+        "Negotiation",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Glass-pan cargo tip",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a heavy pink prism set into a shallow worn travel case",
+      "opened": "a lip of the prism pried up beside a shut striped case",
+      "skills": [
+        "Roguery",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Grit-etched day coin",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a bright piece of pink glass set flush into a bone coin mould",
+      "opened": "the transparent glass held above the mould by a single bevel",
+      "skills": [
+        "Artistry",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Silk-shaded salt drink",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a tiny pink terracotta water urn swathed in pale-yellow cloth",
+      "opened": "the cloth untied so the damp cork and two folded salt pads show",
+      "skills": [
+        "Doctor",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Sandloaded scale fork",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a short tipping bone scale frame with a distorted weighted glass pan",
+      "opened": "the distorted pan wedged down inside the foot of its frame",
+      "skills": [
+        "Melee",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Felt breastband coil",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "an orange roll containing doubled felt ties padded for crossing thorn tangles",
+      "opened": "the orange roll spread and its thick knots laid flat in the middle",
+      "skills": [
+        "Tailoring",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Grit-worm salt cup",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a green salt cup with grey lumps weeping along one side",
+      "opened": "the cup held closed by a tightly lashed violet silk flap",
+      "skills": [
+        "Alchemy",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Weighback twin panel",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a low orange sail partition on a brass skid with a trailing pole",
+      "opened": "its orange panel slid against the skid with the pole caught in its lower clip",
+      "skills": [
+        "Ranged",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Wayfarer folding a scale apron",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in an ordinary dusty-yellow desert work wrap, face turned aside, leaning forward to check a shallow sprung stock tray",
+      "opened": "the same shallow sprung stock tray on its original spot after the traveller has left",
+      "skills": [
+        "Negotiation",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Cup bearer sitting at the seam",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain violet riding coat, seated against an oiled bone measure with the face turned aside",
+      "opened": "the same adult man in a plain violet riding coat rests low on one knee at the same oiled bone measure, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Leadership",
+        "Intimidation"
+      ]
+    }
+  ]
+}

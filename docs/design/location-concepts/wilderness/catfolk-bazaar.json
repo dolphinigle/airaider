@@ -1,0 +1,333 @@
+{
+  "locationType": "Wilderness",
+  "enemy": "Catfolk Bazaar",
+  "location": "The lantern orchard",
+  "line": "a forest trade lane threaded through pear trees",
+  "signs": "striped felt awnings, copper ring scales, painted wicker panniers",
+  "lair": "a living-hedge auction ring under giant pears",
+  "biome": "forest",
+  "mapLook": "pear orchard with striped market tents",
+  "lean": 2,
+  "enemies": [
+    "Catfolk Bazaar",
+    "Bandits",
+    "Plants",
+    "Elven Woods"
+  ],
+  "rooms": [
+    {
+      "name": "Gate bough",
+      "look": "The walking ground is flat pressed orchard earth, running edge to edge to the bottom. Beyond its far edge, interlaced pear runners serve as a single high gate, copper scale pans hang at its side",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Windfall arcade",
+      "look": "The walking ground is flat broad straw matting, running edge to edge to the bottom. Beyond its far edge, striped market canopies rise behind drifts of fallen pears",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Weight yard",
+      "look": "The walking ground is flat flattened clay, running edge to edge to the bottom. Beyond its far edge, tall racks of brass weights divide two wicker sheds",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Graft booth",
+      "look": "The walking ground is flat scored larch boards, running edge to edge to the bottom. Beyond its far edge, bundles of grafting splints and copper staples stand in recessed wall pockets",
+      "cover": "indoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Hedge bend",
+      "look": "The walking ground is flat even white grit, running edge to edge to the bottom. Beyond its far edge, the thorn hedge rounds a corner beside an abandoned pruning ladder",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Harness dais",
+      "look": "The walking ground is flat brushed bark tiles, running edge to edge to the bottom. Beyond its far edge, a screen of folded saddlebags frames a wicker mule stall at the back",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Apiary verge",
+      "look": "The walking ground is flat flat tamped loam, running edge to edge to the bottom. Beyond its far edge, clay hives hang under a shade shelter beyond the path",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Orchard cistern",
+      "look": "The walking ground is flat coarse chalk paving, running edge to edge to the bottom. Beyond its far edge, a low round cistern reflects pear branches behind the far edge",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Reed roof sickbay",
+      "look": "The walking ground is flat wide pale boards, running edge to edge to the bottom. Beyond its far edge, tins and rolled cloth line a shelf above curtained wicker beds",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Tether alcove",
+      "look": "The walking ground is flat firm swept soil, running edge to edge to the bottom. Beyond its far edge, a broad willow hut stands against a dark hedge",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Pear auction ring",
+      "look": "The walking ground is flat packed pale earth, running edge to edge to the bottom. Beyond its far edge, three shallow steps form an auction horseshoe beneath one immense fruit tree",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Crown graft dais",
+      "look": "The walking ground is flat wide lapped boards, running edge to edge to the bottom. Beyond its far edge, a grafted giant pear divides a timber arcade behind the centre",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Brass pear till",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a brass pear-shaped toll till with a slatted transfer tray",
+      "opened": "the same till split at its hinged seam beside an empty tray",
+      "skills": [
+        "Roguery",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Spindle case",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a slender waxed-birch spindle case with twine handles",
+      "opened": "the same case with a tied lootbox drawn halfway out",
+      "skills": [
+        "Crafting",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Copper graft die",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a grafting die of hammered copper inset with a cloudy stone",
+      "opened": "the same die opened so the loose stone rests in its shallow cradle",
+      "skills": [
+        "Smithing",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Comfrey poultice stand",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a low three-legged birch stand holding stacked comfrey wraps",
+      "opened": "the same stand with the top wrap unfolded and the salve pot open",
+      "skills": [
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Folded burr rack",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a tilting thorn-branch rack hinged to its own wide base",
+      "opened": "the same rack lowered flat with its lock peg laid at the base",
+      "skills": [
+        "Crafting",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Counterweight harness",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a flat stand carrying a padded red counterweight harness",
+      "opened": "the same stand with its leather harness spread open for fitting",
+      "skills": [
+        "Tailoring",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Sour comb skep",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a crooked wicker skep packed with sulfury green comb",
+      "opened": "the same skep sealed with a fitted clay cap",
+      "skills": [
+        "Cooking",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Pear-run grate",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a freestanding arched willow grate with a low stone footing",
+      "opened": "the same grate swung open into its own frame",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Orchard outrider packing up",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in plain russet riding clothes seen from behind, kneeling at a saddlebag",
+      "opened": "the same saddlebag with its flap tied and the woman gone",
+      "skills": [
+        "Negotiation",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Price-runner resting on a spool",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain green coat seated against a hemp spool, face hidden by a cowl",
+      "opened": "the same man kneeling by the spool with his wrists tied in front",
+      "skills": [
+        "Intimidation",
+        "Leadership"
+      ]
+    }
+  ]
+}

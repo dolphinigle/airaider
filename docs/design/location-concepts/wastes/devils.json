@@ -1,0 +1,333 @@
+{
+  "locationType": "Wastes",
+  "enemy": "Devils",
+  "location": "The cinnabar bill kilns",
+  "line": "a dry basin of court kilns baking hard seals to clip onto old debts",
+  "signs": "faceted blood-red kiln vents, sulphur tally hooks, faded receipt sails",
+  "lair": "a gigantic red ceramic mouth under three patterned tile hearing ledges",
+  "biome": "volcanic",
+  "mapLook": "cinnabar kiln mouth surrounded by dry ochre drains",
+  "lean": 2,
+  "enemies": [
+    "Devils",
+    "Demons",
+    "Cultists",
+    "Slimes"
+  ],
+  "rooms": [
+    {
+      "name": "Blank notice incline",
+      "look": "The walking ground is flat flat copper-red vitrified dust, running edge to edge to the bottom. Beyond its far edge, faded receipt sails stretch above a grove of red vent chimneys",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Red seal sorting booth",
+      "look": "The walking ground is flat charred level brick, running edge to edge to the bottom. Beyond its far edge, low overlapping mud roofs shade narrow pans of fragmented red ceramic",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Tall binder cupboard",
+      "look": "The walking ground is flat wide dark fired tile, running edge to edge to the bottom. Beyond its far edge, pale sulphur hooks hang from ceiling to a foot above worn marker lids",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Six-facet vent break",
+      "look": "The walking ground is flat flat copper-red vitrified dust, running edge to edge to the bottom. Beyond its far edge, hexagonal red rings climb the far wall of a broken firing chamber",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Hardpan loop",
+      "look": "The walking ground is flat flat copper-red vitrified dust, running edge to edge to the bottom. Beyond its far edge, cinnabar flakes shimmer on the edge of an ochre colored cut",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Binder's lead porch",
+      "look": "The walking ground is flat charred level brick, running edge to edge to the bottom. Beyond its far edge, red stamp racks cast lacy shadows over a low side wall",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Alkali stopper ditch",
+      "look": "The walking ground is flat flat copper-red vitrified dust, running edge to edge to the bottom. Beyond its far edge, a quiet sulphur drain passes under a shelf of black cinders",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Fired hook lane",
+      "look": "The walking ground is flat wide dark fired tile, running edge to edge to the bottom. Beyond its far edge, withdrawn dampers slice dark upright stripes through whitish kiln haze",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Boardwalk jury rest",
+      "look": "The walking ground is flat charred level brick, running edge to edge to the bottom. Beyond its far edge, two edged reed benches sit in deep shade under a broad glazed canopy",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Banked boiler alcove",
+      "look": "The walking ground is flat wide dark fired tile, running edge to edge to the bottom. Beyond its far edge, a pair of crooked bores catches light from red coals above simple clay stools",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Red bill-mouth",
+      "look": "The walking ground is flat charred level brick, running edge to edge to the bottom. Beyond its far edge, a colossal open ceramic mouth sits beneath three stacked hearing benches",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Baked-slate cut",
+      "look": "The walking ground is flat flat copper-red vitrified dust, running edge to edge to the bottom. Beyond its far edge, a folded curtain of red granite rises behind black pillars in a dry gully",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Red-syllable duty tablet",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a red punched tile with spare stamped blanks, red ribbon stock and pale coin slugs",
+      "opened": "the chipped tile flipped to its blank face with slugs arranged between two ribbons",
+      "skills": [
+        "Negotiation",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Bent chamber seal sleeve",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a dark sleeve made of thin square slips with a quiet bone sliding keeper",
+      "opened": "the bone slide back beside a red strongbox with its seal intact",
+      "skills": [
+        "Roguery",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Double-fired witness eye",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "an ornate red ceramic eye slipped over a perfectly clear blue bead",
+      "opened": "the bead resting in a shallow hollow at the left of the fired-red eye",
+      "skills": [
+        "Spirit",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Iron ash warmth case",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a closed iron case wrapped in gauze and marked by tiny crimson vents",
+      "opened": "the iron lid propped with warm clean compresses slipped toward the edge",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Slipping damper stopper",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a loose triangular clay lever caught over two metal hinge stacks",
+      "opened": "the lever folded back below both hinge stacks on a new cork stop",
+      "skills": [
+        "Melee",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Furnace step gauntlets",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "two thick seamed leather gauntlets waiting on a squared red form braced with tin",
+      "opened": "the thick gauntlets drawn down to an open fitting on their form",
+      "skills": [
+        "Tailoring",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Bitter sulphur rule-perch",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a freestanding red square vase with pale yellow sulphur flows off its narrow lip",
+      "opened": "the square vase sealed off with four matching side gaskets",
+      "skills": [
+        "Alchemy",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Cinnabar proof rail",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "two portable red lamp posts tied by a flat perforated hearing screen",
+      "opened": "the screen wound up in a red pad resting high against the left post",
+      "skills": [
+        "Ranged",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Fired tally bearer reviewing orders",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain cinnamon overshirt with linen mittens, face turned aside, bent over to pack a hollow cinnabar tool weight",
+      "opened": "the same hollow cinnabar tool weight on its original spot after the traveller has left",
+      "skills": [
+        "Negotiation",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Vent stoker dazed at the ledge",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain dark work coat and canvas skirt, seated against a foul-edged lid of an ash churn with the face turned aside",
+      "opened": "the same adult man in a plain dark work coat and canvas skirt kneels with head turned to the left at the same foul-edged lid of an ash churn, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Smithing"
+      ]
+    }
+  ]
+}

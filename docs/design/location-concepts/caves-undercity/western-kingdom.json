@@ -1,0 +1,333 @@
+{
+  "locationType": "Caves / Undercity",
+  "enemy": "Western Kingdom",
+  "location": "The chalk sapper courts",
+  "line": "a buried training ground following a ruled chalk grid",
+  "signs": "scarlet pegs, square chalk marks, copper screw posts",
+  "lair": "an open mock sally port below a carved white grid",
+  "biome": "hills",
+  "mapLook": "chalk passage with scarlet digging markers and square vents",
+  "lean": 2,
+  "enemies": [
+    "Western Kingdom",
+    "Soldiers",
+    "Bandits",
+    "Inquisitors"
+  ],
+  "rooms": [
+    {
+      "name": "Red peg entry",
+      "look": "The walking ground is flat gritted slate paving, running edge to edge to the bottom. Beyond its far edge, short scarlet pegs rise at intervals under the arched chalk ribs",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Screw awning bay",
+      "look": "The walking ground is flat broad white limestone slabs, running edge to edge to the bottom. Beyond its far edge, many copper screws hang above marked chalk squares",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Chalk practice vault",
+      "look": "The walking ground is flat broad white limestone slabs, running edge to edge to the bottom. Beyond its far edge, square digging bins lie beneath wall racks",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Bent horn shelf",
+      "look": "The walking ground is flat broad white limestone slabs, running edge to edge to the bottom. Beyond its far edge, slate inprints stand above carved sally markers",
+      "cover": "indoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sally-crevice run",
+      "look": "The walking ground is flat gritted slate paving, running edge to edge to the bottom. Beyond its far edge, cracked chalk shelves reveal an inner wall beneath",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cord cover cave",
+      "look": "The walking ground is flat broad white limestone slabs, running edge to edge to the bottom. Beyond its far edge, bright trench cords crisscross above low benches",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Fallen cutout line",
+      "look": "The walking ground is flat broad white limestone slabs, running edge to edge to the bottom. Beyond its far edge, chalk dust and large pale chunks crowd behind the way",
+      "cover": "indoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Lock-step workshop",
+      "look": "The walking ground is flat broad white limestone slabs, running edge to edge to the bottom. Beyond its far edge, many gridded blue bands rise beneath a plain wall",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sapper sit-in niche",
+      "look": "The walking ground is flat broad white limestone slabs, running edge to edge to the bottom. Beyond its far edge, folded deep red cushions lean toward blind lean slits",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Drill porter arch",
+      "look": "The walking ground is flat broad white limestone slabs, running edge to edge to the bottom. Beyond its far edge, wide metal sample shelves bow into an outward curve",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Practice sally port",
+      "look": "The walking ground is flat broad white limestone slabs, running edge to edge to the bottom. Beyond its far edge, an immense chalk grid frames a half raised portcullis far behind",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Copper screw rotunda",
+      "look": "The walking ground is flat broad white limestone slabs, running edge to edge to the bottom. Beyond its far edge, screw posts curve overhead into an enormous round rig",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Royal peg soldier's dues",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a faced chalk wedge used as a till with loose pennies and wrapped scarlet training pegs",
+      "opened": "the same wedge upright with counted pennies on its mounting board",
+      "skills": [
+        "Negotiation",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Chalk-box sizer",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a many-sided chalk specimen case of wood and rawhide",
+      "opened": "the same case open behind a shut lead-edged lootbox",
+      "skills": [
+        "Mining",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Sapper shawm insert",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a silver windpipe insert in a flat wooden hook",
+      "opened": "the same insert unhooked and set upright on the mount",
+      "skills": [
+        "Artistry",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Chalk-dust throat cup",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a dull pale kettle with a wooden cup and red wool",
+      "opened": "the same kettle uncapped beside cup and dry pad",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Side-pin lab ram",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a freestanding low practice ram held askew by a taut cloth strip",
+      "opened": "the iron ram folded down into its block stand, severed strip coiled beside it",
+      "skills": [
+        "Melee",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Sapper padded gripper",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a boot-shaped wooden brace hung with red reinforced padded belts",
+      "opened": "the same belts spread across the boot form",
+      "skills": [
+        "Tailoring",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Brine chalk undertray",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a deep short tray of white chalk riddled with sour looking grey patches",
+      "opened": "the same tray covered with a green thin mat",
+      "skills": [
+        "Alchemy",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Arm-lathe door",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a practice cast steel leaf held across a broad floor frame",
+      "opened": "the same leaf swung back along a tall shoulder stop",
+      "skills": [
+        "Athletics",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Sapper journeyman furloughed",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain ivory work shirt with proper apron, face turned aside, bent over to pack a leather roll of measuring taps",
+      "opened": "the same leather roll of measuring taps on its original spot after the traveller has left",
+      "skills": [
+        "Mining",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Peg lieutenant stopped",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain burgundy mantle, seated against a rounded chalk model with the face turned aside",
+      "opened": "the same adult man in a plain burgundy mantle kneels with head turned to the left at the same rounded chalk model, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Leadership",
+        "Intimidation"
+      ]
+    }
+  ]
+}

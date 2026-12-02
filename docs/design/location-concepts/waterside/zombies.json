@@ -1,0 +1,333 @@
+{
+  "locationType": "Waterside",
+  "enemy": "Zombies",
+  "location": "The tidewake pontoons",
+  "line": "floating funerary platforms slowly breaking loose from a drowned quay",
+  "signs": "tarcloth shrouds, half-sunk lamp cages, rust-ringed wake bells",
+  "lair": "a deranged file of tar-black floats under drowned cobbled arches",
+  "biome": "marsh",
+  "mapLook": "scattered black tar wakes under ruined sea arches",
+  "lean": 2,
+  "enemies": [
+    "Zombies",
+    "Skeletons",
+    "Ghosts",
+    "Slimes"
+  ],
+  "rooms": [
+    {
+      "name": "Cracked lantern pier",
+      "look": "The walking ground is flat flat white shell aggregate, running edge to edge to the bottom. Beyond its far edge, a green brass lamp cage stands over a brackish channel",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Tar mantle porch",
+      "look": "The walking ground is flat level swamp-dark oak boards, running edge to edge to the bottom. Beyond its far edge, long dark strips curl along the sloping roof",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Drowned-ribbon bay",
+      "look": "The walking ground is flat flat grey slate littered with dry chaff, running edge to edge to the bottom. Beyond its far edge, old damp iron rings lean on a far slate shelf",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Drifting prayer tail",
+      "look": "The walking ground is flat flat white shell aggregate, running edge to edge to the bottom. Beyond its far edge, half-submerged ropes trail black banners down into green water",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Split chain dock",
+      "look": "The walking ground is flat flat white shell aggregate, running edge to edge to the bottom. Beyond its far edge, a broad coil of rust-stained chain drifts on muddy white slats",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Night bell table",
+      "look": "The walking ground is flat level swamp-dark oak boards, running edge to edge to the bottom. Beyond its far edge, small red bells clatter in broad shallow wake trays",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Low smoke vent",
+      "look": "The walking ground is flat flat white shell aggregate, running edge to edge to the bottom. Beyond its far edge, thick spots of water-light dot a low wall behind two chipped jars",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Mirrored dead tide",
+      "look": "The walking ground is flat flat grey slate littered with dry chaff, running edge to edge to the bottom. Beyond its far edge, black window recesses catch glints of green reflection",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Clean wick stand",
+      "look": "The walking ground is flat level swamp-dark oak boards, running edge to edge to the bottom. Beyond its far edge, an empty light-sack bed faces stacked white coils",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Sloped wake kneelers",
+      "look": "The walking ground is flat flat grey slate littered with dry chaff, running edge to edge to the bottom. Beyond its far edge, white cloth drips down a stair of broad slate sitting blocks",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Blackwake flotilla",
+      "look": "The walking ground is flat flat white shell aggregate, running edge to edge to the bottom. Beyond its far edge, black floating rafts branch like fingers under three drowned cobbled arches",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Rust bell aisle",
+      "look": "The walking ground is flat level swamp-dark oak boards, running edge to edge to the bottom. Beyond its far edge, a vast broken wake bell rings the opening over a vaulted pontoon head",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Tar-hem offering scoops",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a small square shroud with two pockets of grey wax candles and copper ring offerings",
+      "opened": "the closest cloth fold opened and copper rings sorted along its tarred hem",
+      "skills": [
+        "Lore",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Sealed wake bell clinker",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a rust-ringed slag bell mounted sideways with a wax seal along the mouth",
+      "opened": "the mouth propped with its clapper beside a narrow shut chest",
+      "skills": [
+        "Roguery",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Joined lamp glass fossil",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "two lamp glass halves fitted round an opaque blue plaque with a large tide mark",
+      "opened": "the pale blue plaque stood between the glass halves on their low enclosing wire ring",
+      "skills": [
+        "Magic",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Wake-runner's rolled wick pad",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a clean roll of funeral wick pressed into pale healing cloth along one side",
+      "opened": "the cloth unfurled with the roll still giving its edge some weight",
+      "skills": [
+        "Doctor",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Swinging chain spindle",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a short black spindle wrapped in rusty chain already pulled off its balance",
+      "opened": "the chain folded into the spindle cut with the stand flat on both feet",
+      "skills": [
+        "Melee",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Tarcord fore-finger shield",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "several leather daubs pinned on a stout brass cuff with knotted climbing line",
+      "opened": "the leathers flipped onto the outside with the climbing line clipped in place",
+      "skills": [
+        "Tailoring",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Stagnant perforated shroud cone",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a tarred cloth cone with white dregs coming through its low holes",
+      "opened": "the cone rolled tight around a firm cap of dry wick",
+      "skills": [
+        "Alchemy",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Wake-board rising hinge",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a flat angled rise of hinged oak shrouded with an old canvas flap on its stand",
+      "opened": "the rise lifted to its highest notch under the same bundled flap",
+      "skills": [
+        "Athletics",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Lamp keeper waiting for a boat",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain orange mackintosh with thicker sleeves, face turned aside, sitting low next to a grounded brass lamp chimney",
+      "opened": "the same grounded brass lamp chimney on its original spot after the traveller has left",
+      "skills": [
+        "Lore",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Wake ferryman resting ashore",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a plain dark-brown linen jacket, seated against a bundle of coiled dried tar ribbons with the face turned aside",
+      "opened": "the same adult woman in a plain dark-brown linen jacket sits side-on with knees drawn up at the same bundle of coiled dried tar ribbons, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Survival"
+      ]
+    }
+  ]
+}

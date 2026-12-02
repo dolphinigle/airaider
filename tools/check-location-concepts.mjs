@@ -13,7 +13,8 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const load = (file) => JSON.parse(readFileSync(file, 'utf8'));
 const coverage = load(path.join(root, 'docs/design/location-coverage.json'));
 const concepts = path.join(root, 'docs/design/location-concepts');
-const legacy = load(path.join(root, 'v5/src/engine/data/locations.json')).locations;
+const legacyIds = new Set(coverage.locations.filter((l) => l.status === 'existing').map((l) => l.id));
+const legacy = load(path.join(root, 'v5/src/engine/data/locations.json')).locations.filter((l) => legacyIds.has(l.dir));
 const partial = process.argv.includes('--partial');
 const covers = new Set(['outdoor', 'sheltered', 'indoor']);
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -44,7 +45,7 @@ function inspect(home, cell) {
   const { id } = home;
   const need = (ok, detail) => { if (!ok) errors.push(`${id}: ${detail}`); };
   need(cell.enemy === home.enemy && cell.locationType === home.type, 'founder or terrain differs from coverage table');
-  need(cell.lean === undefined || cell.lean === home.lean, 'lean differs from coverage table');
+  need(cell.lean === home.lean, 'lean differs from coverage table');
   for (const key of ['location', 'line', 'signs', 'lair', 'biome', 'mapLook']) {
     need(typeof cell[key] === 'string' && cell[key].trim().length > 0, `missing ${key}`);
   }
@@ -53,7 +54,8 @@ function inspect(home, cell) {
   need(Array.isArray(cell.enemies) && cell.enemies.length >= 2 && cell.enemies.length <= 5, 'needs two to five hosts');
   if (Array.isArray(cell.enemies)) {
     need(cell.enemies[0] === cell.enemy, 'founder must be the first host');
-    need(cell.enemies.every((x) => known.has(x) && x !== 'Unknown'), 'contains an invalid secondary host');
+    const invalid = cell.enemies.filter((x) => !known.has(x) || x === 'Unknown');
+    need(!invalid.length, `invalid host names: ${invalid.join(', ')}`);
     need(new Set(cell.enemies).size === cell.enemies.length, 'repeated host');
     for (const name of cell.enemies.slice(1)) hostCounts.set(name, (hostCounts.get(name) ?? 0) + 1);
   }
@@ -81,6 +83,9 @@ function inspect(home, cell) {
     unique(curioLooks, [['unopened image look', curio.look], ['opened image look', curio.opened]], where);
     need(typeof curio.look === 'string' && typeof curio.opened === 'string' &&
       describe(curio.look) !== describe(curio.opened), `${curio.name}: needs two distinct image states`);
+    if (curio.holds?.some((key) => key === 'recruit' || key === 'captive')) {
+      need(curio.form === 'person', `${curio.name}: recruit and captive art must show the adult person`);
+    }
   }
 }
 

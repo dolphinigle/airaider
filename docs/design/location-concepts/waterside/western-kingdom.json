@@ -1,0 +1,333 @@
+{
+  "locationType": "Waterside",
+  "enemy": "Western Kingdom",
+  "location": "The silver weir mills",
+  "line": "low flow mills where Crown bailiffs collect fish and flour tolls",
+  "signs": "cast silver salmon badges, red weir bolts, woven water pockets",
+  "lair": "a low stone mill court facing a huge white paddle wheel",
+  "biome": "riverlands",
+  "mapLook": "river mill in silver ripples and jagged red weirs",
+  "lean": 2,
+  "enemies": [
+    "Western Kingdom",
+    "Soldiers",
+    "Bandits",
+    "Slavers"
+  ],
+  "rooms": [
+    {
+      "name": "Swept fish-step",
+      "look": "The walking ground is flat level yellow river gravel, running edge to edge to the bottom. Beyond its far edge, salmon badges glint above a tight gate of angled red boards",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Sickness"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Flour hoop shed",
+      "look": "The walking ground is flat old flat stone drill tiles, running edge to edge to the bottom. Beyond its far edge, small silver scoops stack up along a wall of stitched flour bags",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Fish-pocket booth",
+      "look": "The walking ground is flat flat brown waxed planks, running edge to edge to the bottom. Beyond its far edge, hanging woven water pockets emerge from shadow over spare stave piles",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Red bolt sill",
+      "look": "The walking ground is flat level yellow river gravel, running edge to edge to the bottom. Beyond its far edge, a tier of retaining stone disappears into fast water beyond the walk",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Sickness"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Paddle yard belt",
+      "look": "The walking ground is flat level yellow river gravel, running edge to edge to the bottom. Beyond its far edge, a chain of spare paddle wheels leans between dyke retaining rocks",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Crown scale shelter",
+      "look": "The walking ground is flat old flat stone drill tiles, running edge to edge to the bottom. Beyond its far edge, weighted silver arms hang across broad fish-pocket rafters",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Millstone rim",
+      "look": "The walking ground is flat level yellow river gravel, running edge to edge to the bottom. Beyond its far edge, a broken millstone stands vertical behind a short dam",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Sickness",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Dented chip drop",
+      "look": "The walking ground is flat flat brown waxed planks, running edge to edge to the bottom. Beyond its far edge, sanded chutes emerge together from a dark square aperture",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Salmon cleat rest",
+      "look": "The walking ground is flat old flat stone drill tiles, running edge to edge to the bottom. Beyond its far edge, small plaid bench covers line the far weir wall",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Mill sore-foot shelter",
+      "look": "The walking ground is flat flat brown waxed planks, running edge to edge to the bottom. Beyond its far edge, two deeply backed benches face a red repair cabinet",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Weir court",
+      "look": "The walking ground is flat level yellow river gravel, running edge to edge to the bottom. Beyond its far edge, giant partly submerged white paddles rise above the far edge of a stone yard",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Dry-flour hall",
+      "look": "The walking ground is flat flat brown waxed planks, running edge to edge to the bottom. Beyond its far edge, three narrow red-cased windows show a long view to the millrace",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Salmon fin tallybox",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a broad pewter salmon fin bent around sacks of flour and punched silver toll chits",
+      "opened": "the chits rows separated on the lifted tail while the flour lies below the face",
+      "skills": [
+        "Negotiation",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Woven-water spool",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a stiff band of reed tape on a canister with a fitted wooden end",
+      "opened": "the reed fan opened back, balancing a sealed gold mill box beside it",
+      "skills": [
+        "Crafting",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Privy millstone wipe",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a small dark slice of inscription stone with silver dust polished into its face",
+      "opened": "the damp pad hanging loosely over the same slice with the inscription clean",
+      "skills": [
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Red weir wound comb",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a flat wooden comb wrapped in hot reeds beside a small dressing can",
+      "opened": "the flat comb arranged against the same unstoppered can with reeds unwrapped",
+      "skills": [
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Stuck paddle fork",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a raised pale paddle arm in a braced frame with slack heavy washers",
+      "opened": "the pale arm pressed down flat over its original braced foot",
+      "skills": [
+        "Melee",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Silver tailpad mannequin",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a tiny tool stand wearing a split red pad pinned under a silver fish tail clasp",
+      "opened": "the tailored pad unfastened and flat against the silver clasp",
+      "skills": [
+        "Melee",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Weir scale vinegar cistern",
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a squat portable stone pot of cloudy water with a silver salmon scale caught in it",
+      "opened": "the grey pot sealed by a lime and wooden cork disk",
+      "skills": [
+        "Alchemy",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Chip run shutter",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a grey sluice shutter slipped between two sharply cut fieldstone feet",
+      "opened": "the shutter lifted flush with an upper clamp exposing the path under it",
+      "skills": [
+        "Ranged",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Mill tally keeper waiting at the end of shift",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain flax-grey travel jacket and long skirt, face turned aside, kneeling to tie up a box of chalk weights",
+      "opened": "the same box of chalk weights on its original spot after the traveller has left",
+      "skills": [
+        "Negotiation",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Weir reeve in an empty booth",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a plain wine-red felt coat, seated against a short split fish creel with the face turned aside",
+      "opened": "the same adult woman in a plain wine-red felt coat sits cross-legged at the same short split fish creel, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Leadership",
+        "Intimidation"
+      ]
+    }
+  ]
+}

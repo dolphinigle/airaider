@@ -1,0 +1,386 @@
+{
+  "locationType": "Ruins",
+  "enemy": "Celestials",
+  "location": "The fallen firmament",
+  "line": "a collapsed star observatory seized by a celestial honor guard",
+  "signs": "brass meridian bands, split marble wings, silver lens shutters",
+  "lair": "a horizontal observatory dome with a suspended crown of dented halos",
+  "biome": "mountains",
+  "mapLook": "white dome broken into wedges on a lone mountain spur",
+  "lean": 2,
+  "enemies": [
+    "Celestials",
+    "Gargoyles",
+    "Spirits",
+    "Golems"
+  ],
+  "rooms": [
+    {
+      "name": "Broken zenith",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a detached half dome rests open to the sky beyond a neat line of survey stones.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Wing library",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, carved feather tablets stand in high wall slots under the remnants of a roof.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "East sightline",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, pairs of bronze V-sights climb a bare wall toward the mountain horizon.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Clock well",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, ropes crisscross above a shuttered well, framed behind the path by nested white piers.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Parallax room",
+      "look": "The walking ground is even green marble, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, three lens rings align across marble brackets under a sagging canopy.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Dusk dial",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a many-fingered sundial shadow crosses an outer colonnade of square columns.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Fallen horizon",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a forty-foot scored brass band props up a fragment of painted ceiling.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Lens apse",
+      "look": "The walking ground is level bone-white terrazzo, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, pale saucer lenses fill the niches of a tall curved wall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Wing quarry",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, broken stone pinions stand butt-down in a courtyard cut into the hillside.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Bearing gallery",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, dark notches run over a wheel on paired white supports in a windowed vault.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Halo platform",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a half dome cradles hanging dented halos above folded electrum screens and vow chests. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "White compass",
+      "look": "The walking ground is even green marble, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, four bronze sighters surround a compass star in an upright clerestory broken down the middle. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Meridian sealed thimble",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a wide hammered electrum counting cup with a flat painted thumb cap. With scuffed edges and patchy gray patina and a chipped crossed bronze arcs, side-on facing left.",
+      "opened": "the cap slid sideways, exposing nested coins. The sealed thimble keeps its finish, base, height and left-facing side view, with a chipped crossed bronze arcs visible.",
+      "skills": [
+        "Roguery",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Meridian stack vault",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "an upright series of hammered electrum drawers in a matching footed case. With scuffed edges and patchy gray patina and a chipped crossed bronze arcs, side-on facing left.",
+      "opened": "one drawer extended with a locked coffer nested inside. The stack vault keeps its finish, base, height and left-facing side view, with a chipped crossed bronze arcs visible.",
+      "skills": [
+        "Smithing",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Meridian unhorsed drover",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a tall adult man in a hooked cream felt cape standing behind a small rolled saddle with their face turned away. Clothing in cream felt with a small fabric patch shaped as crossed bronze arcs, side-on toward the left.",
+      "opened": "the standing adult man passing a loose fold of reins over the same saddle. The same adult man keeps the cream felt with a small fabric patch shaped as crossed bronze arcs and the same side-on stance facing left.",
+      "skills": [
+        "Animal Handling",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Meridian route judge caught off duty",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman sitting back on the broad curve of a plain underarm saddle, face angled away. Clothing in cream felt with a small fabric patch shaped as crossed bronze arcs, side-on toward the left.",
+      "opened": "the adult woman sitting back on the same saddle with wrists tied at the near side. The same adult woman keeps the cream felt with a small fabric patch shaped as crossed bronze arcs and the same side-on stance facing left.",
+      "skills": [
+        "Animal Handling",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Meridian peel rack",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a narrow standing rack of votive discs, each mortised into a hammered electrum comb. With scuffed edges and patchy gray patina and a chipped crossed bronze arcs, side-on facing left.",
+      "opened": "two blanks pried out, leaving bright clean slots in the comb. The peel rack keeps its finish, base, height and left-facing side view, with a chipped crossed bronze arcs visible.",
+      "skills": [
+        "Crafting",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Meridian tool sash",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "look": "a short cream felt sash wound on a solid hammered electrum form. With scuffed edges and patchy gray patina and a chipped crossed bronze arcs, side-on facing left.",
+      "opened": "the sash laid over the same form with trade tools in its mesh. The tool sash keeps its finish, base, height and left-facing side view, with a chipped crossed bronze arcs visible.",
+      "skills": [
+        "Tailoring",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Meridian boxed telescope",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a square short telescope case wedged into a solid angled hammered electrum stand. With scuffed edges and patchy gray patina and a chipped crossed bronze arcs, side-on facing left.",
+      "opened": "the slide cap resting on the stand and a faceted sight gem visible behind. The boxed telescope keeps its finish, base, height and left-facing side view, with a chipped crossed bronze arcs visible.",
+      "skills": [
+        "Ranged",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Meridian angled berry stone",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "small",
+      "look": "a grooved hammered electrum wedge with faded berry-deep lines and rolled clean cloths. With scuffed edges and patchy gray patina and a chipped crossed bronze arcs, side-on facing left.",
+      "opened": "one groove wet and purple beside a short clean stone pestle. The angled berry stone keeps its finish, base, height and left-facing side view, with a chipped crossed bronze arcs visible.",
+      "skills": [
+        "Nature",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Meridian top-heavy wax slab",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "large",
+      "look": "an enormous slab of hardened wax tilted on one corner inside a thin frame. With scuffed edges and patchy gray patina and a chipped crossed bronze arcs, side-on facing left.",
+      "opened": "the slab set against the frame in one stable arc with its upper wedge seated. The top-heavy wax slab keeps its finish, base, height and left-facing side view, with a chipped crossed bronze arcs visible.",
+      "skills": [
+        "Spirit",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Meridian balance buckler",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a round hammered electrum buckler standing sideways in a cradle with the grip covered. With scuffed edges and patchy gray patina and a chipped crossed bronze arcs, side-on facing left.",
+      "opened": "the grip cover turned out to show sound padding and a new brace. The balance buckler keeps its finish, base, height and left-facing side view, with a chipped crossed bronze arcs visible.",
+      "skills": [
+        "Melee",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Meridian salt cure stack",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a short rack of open hammered electrum soaking pans with dark crystalline scum. With scuffed edges and patchy gray patina and a chipped crossed bronze arcs, side-on facing left.",
+      "opened": "the pans nested mouth to mouth with a plug through their loops. The salt cure stack keeps its finish, base, height and left-facing side view, with a chipped crossed bronze arcs visible.",
+      "skills": [
+        "Cooking",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Meridian rotating gap drum",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a hollow split drum turned sideways inside a frame with heavy weighted feet. With scuffed edges and patchy gray patina and a chipped crossed bronze arcs, side-on facing left.",
+      "opened": "the split drum turned to face the left to reveal a wide transverse passage. The rotating gap drum keeps its finish, base, height and left-facing side view, with a chipped crossed bronze arcs visible.",
+      "skills": [
+        "Athletics",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Meridian shuttered fever jar",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall angular hammered electrum jar with dark glass inserts and a short loop of ragged cream felt. With scuffed edges and patchy gray patina and a chipped crossed bronze arcs, side-on facing left.",
+      "opened": "the dark inserts slid shut with the now-rolled cream felt loop tucked into its cleft. The shuttered fever jar keeps its finish, base, height and left-facing side view, with a chipped crossed bronze arcs visible.",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "locationType": "Wilderness",
+  "enemy": "Devils",
+  "location": "The hornbeam surety",
+  "line": "a remote contract court sunk into a long coppice",
+  "signs": "brass scales, wire pledge loops, red receipt ribbons",
+  "lair": "a booth of burnished copper behind a twisted hornbeam screen",
+  "biome": "forest",
+  "mapLook": "brass loan stalls in hornbeam coppice",
+  "lean": 1,
+  "enemies": [
+    "Devils",
+    "Demons",
+    "Cultists",
+    "Bandits"
+  ],
+  "rooms": [
+    {
+      "name": "Tally bramble",
+      "look": "The walking ground is flat ochre coppice clay, running edge to edge to the bottom. Beyond its far edge, strings of unlettered brass tallies hang between hornbeam trunks",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Sickness"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Surety awning",
+      "look": "The walking ground is flat bare copper-stained planks, running edge to edge to the bottom. Beyond its far edge, an oiled canopy slopes toward the copper claim stalls",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Return desk",
+      "look": "The walking ground is flat polished cinder block, running edge to edge to the bottom. Beyond its far edge, an iron ledger press sits in a floor-to-ceiling rack",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Seal kiln",
+      "look": "The walking ground is flat polished cinder block, running edge to edge to the bottom. Beyond its far edge, small dark wax briquettes cool under open hoods",
+      "cover": "indoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Sickness"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Wire turn",
+      "look": "The walking ground is flat ochre coppice clay, running edge to edge to the bottom. Beyond its far edge, wire rings hang slack between clay pledge markers",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Red ribbon pullout",
+      "look": "The walking ground is flat ochre coppice clay, running edge to edge to the bottom. Beyond its far edge, broad stepped stumps sit behind a trail of red ties",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sour charcoal bend",
+      "look": "The walking ground is flat ochre coppice clay, running edge to edge to the bottom. Beyond its far edge, square charcoal kilns face the far edge through grey weeds",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Sickness",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Claimant shelf",
+      "look": "The walking ground is flat bare copper-stained planks, running edge to edge to the bottom. Beyond its far edge, boxed debt tokens hang from a wire screen overhead",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Braid rest cupola",
+      "look": "The walking ground is flat bare copper-stained planks, running edge to edge to the bottom. Beyond its far edge, a copper cupola covers a low bench arcade",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Settlement rack",
+      "look": "The walking ground is flat polished cinder block, running edge to edge to the bottom. Beyond its far edge, thick bentwood cages stand above a line of red kneelers",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Surety tribunal",
+      "look": "The walking ground is flat bare copper-stained planks, running edge to edge to the bottom. Beyond its far edge, hornbeam beams lift a copper booth above a semicircle of stone seats",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Claim ring",
+      "look": "The walking ground is flat ochre coppice clay, running edge to edge to the bottom. Beyond its far edge, a wide dish of copper flags sits behind a bare coin-stamp dais",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Red-wire tender bowl",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "an octagonal brass tender bowl supporting rolled ribbon bundles and dull coins",
+      "opened": "the same bowl unhooked from its wire rack with the contents sorted out",
+      "skills": [
+        "Negotiation",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Bond-spindle shell",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a broad black horn spool with a shallow drawer on its face",
+      "opened": "the same drawer open beside a sealed wood lootbox",
+      "skills": [
+        "Crafting",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Melted pledge punch",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "an ivory pledge punch stuck in a patinated block of wax",
+      "opened": "the same punch free in its own little trough",
+      "skills": [
+        "Lore",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Ash paste puck",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a soapstone stand with three warm clay cups of paste",
+      "opened": "the same cups uncapped with a cloth wrapped round one",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Suspended slip ring",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a crooked low wooden trestle supporting a ring of loose iron links",
+      "opened": "the same ring lowered into a wide hanging basket on the trestle",
+      "skills": [
+        "Athletics",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Tin cuff tree",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a low dressed pole bearing copper wrist rubbers and folded hand wraps",
+      "opened": "the same pole with one pair of strong cuffs folded over a hook",
+      "skills": [
+        "Tailoring",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Cracked counterfeit jar",
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a resin-sealed jar with a bleached wax crust around its neck",
+      "opened": "the same jar with the gap around its neck sealed in fresh resin",
+      "skills": [
+        "Alchemy",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Tilted thumb press",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a waist-high hinged oak press with a broad treadle and sealed opening",
+      "opened": "the same press raised on its hinged arms",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Pledge runner in retreat",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain wine jacket, face turned aside, standing in three-quarter back view with a hand resting on a kneeling board",
+      "opened": "the same kneeling board on its original spot after the traveller has left",
+      "skills": [
+        "Negotiation",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Coppice assessor cornered",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in an undyed work gown, seated against an empty brass coal bucket with the face turned aside",
+      "opened": "the same adult man in an undyed work gown kneels upright at the same empty brass coal bucket, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Lore",
+        "Leadership"
+      ]
+    }
+  ]
+}

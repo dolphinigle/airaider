@@ -1,0 +1,385 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Celestials",
+  "location": "The horizon of wings",
+  "line": "a celestial vigil builds wings of stone around a single unchanging sunrise",
+  "signs": "pale fan vanes, gold sunrise plates, sealed bronze horizons",
+  "lair": "a high watch platform with an enormous radial set of folded stone wings",
+  "biome": "mountains",
+  "mapLook": "tall white stone wing arcs framing a fixed amber sun",
+  "lean": 3,
+  "enemies": [
+    "Celestials",
+    "Gargoyles",
+    "Spirits"
+  ],
+  "rooms": [
+    {
+      "name": "Unbroken sightline",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two parallel bronze panels frame a narrow glimpse of a sunrise fixed between distant rocks.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Sun plate canopy",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, toy-sized gold sun plates hang from alternate points of a face-on white wing roof.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Open primaries room",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, five steadily rising white feathers are cut into a thick pale wall around tall open windows.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Daybreak pools",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, each geometric gold-foiled dish on raised blocks catches a different cut of the sun.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Noon fan booth",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, fan-shaped vertical columns support a slim curved brass shelter as wide as a room.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Bronze horizon wall",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a single low engraved line runs above bronze shelves set at varying angles to the light.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Petal braces",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, four white vanes end in open curls at the rear of an exposed span.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Swallow shadow span",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, the shade is shaped in a long slender wing held over engraved hearing beds.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Folded whites",
+      "look": "The walking ground is leveled snow crust, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, through a gap in the outer wall a setback cliff shows folded white spurs in different lights.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Votive strut watch",
+      "look": "The walking ground is even green marble, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a fan of gilded open shelves holds silvery plates against deep green marble.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Dawn wheel",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, folded stone wings radiate over the guard platform around grouped gold voting plates and wrapped electrum bars. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Sunrise helm",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, curved white slab fins enclose a bronze observation seat and offering racks facing permanent sunrise. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Stilldawn coin tray",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a shallow hammered electrum cash tray with a pivoted weighing arm. With an unusually pale inner seam and a deep saturated outer color and an inlaid radiant white wing, side-on facing left.",
+      "opened": "the arm tilted over a row of bright coins in its groove. The coin tray keeps its finish, base, height and left-facing side view, with an inlaid radiant white wing visible.",
+      "skills": [
+        "Negotiation",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Stilldawn travel valise",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a bowed cream felt valise with two rigid hammered electrum ribs. With an unusually pale inner seam and a deep saturated outer color and an inlaid radiant white wing, side-on facing left.",
+      "opened": "its ribs parted around a small closed case. The travel valise keeps its finish, base, height and left-facing side view, with an inlaid radiant white wing visible.",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Stilldawn weary watch hand",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad adult man gate steward perched side-on against a shield-shaped travel bundle with head down. Clothing in cream felt with a small fabric patch shaped as radiant white wing, side-on toward the left.",
+      "opened": "the seated adult man raising an unmarked key cord away from the bundle toward the left. The same adult man keeps the cream felt with a small fabric patch shaped as radiant white wing and the same side-on stance facing left.",
+      "skills": [
+        "Leadership",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Stilldawn lookout behind a folding board",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman seated on a low stool, body hidden partly behind a small painted notice board. Clothing in cream felt with a small fabric patch shaped as radiant white wing, side-on toward the left.",
+      "opened": "the seated adult woman with the board slanted back so a wrist tie is visible in front. The same adult woman keeps the cream felt with a small fabric patch shaped as radiant white wing and the same side-on stance facing left.",
+      "skills": [
+        "Ranged",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Stilldawn tallow wood slab",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "an overripe slab of hammered electrum with silky bands piled atop each other on a shallow trestle. With an unusually pale inner seam and a deep saturated outer color and an inlaid radiant white wing, side-on facing left.",
+      "opened": "the upper band lifted to show a bright stable vessel-grade sheet. The tallow wood slab keeps its finish, base, height and left-facing side view, with an inlaid radiant white wing visible.",
+      "skills": [
+        "Alchemy",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Stilldawn double canister",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "two round hammered electrum canisters coupled under a cream felt carrying loop. With an unusually pale inner seam and a deep saturated outer color and an inlaid radiant white wing, side-on facing left.",
+      "opened": "both lids flipped, one filled with herbs and the other with votive discs. The double canister keeps its finish, base, height and left-facing side view, with an inlaid radiant white wing visible.",
+      "skills": [
+        "Nature",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Stilldawn sealed lantern",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a short-sided hammered electrum lantern with opaque shutters on three sides. With an unusually pale inner seam and a deep saturated outer color and an inlaid radiant white wing, side-on facing left.",
+      "opened": "the shutters folded back from a polished blue focus stone. The sealed lantern keeps its finish, base, height and left-facing side view, with an inlaid radiant white wing visible.",
+      "skills": [
+        "Magic",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Stilldawn spouted broth pot",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "a footed hammered electrum soup bowl with a raised spout sealed by a flat stub. With an unusually pale inner seam and a deep saturated outer color and an inlaid radiant white wing, side-on facing left.",
+      "opened": "the flat stub hinged back and clear broth visible in an inset drinking bowl. The spouted broth pot keeps its finish, base, height and left-facing side view, with an inlaid radiant white wing visible.",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Stilldawn crazed ice lattice",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "a freestanding brace holding wide sharp-edged jagged blue slabs. With an unusually pale inner seam and a deep saturated outer color and an inlaid radiant white wing, side-on facing left.",
+      "opened": "the slabs stacked flat within the same brace with the points enclosed. The crazed ice lattice keeps its finish, base, height and left-facing side view, with an inlaid radiant white wing visible.",
+      "skills": [
+        "Survival",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Stilldawn ribbon standard",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "large",
+      "look": "a three-footed hammered electrum display pole with its cream felt banner gathered behind it. With an unusually pale inner seam and a deep saturated outer color and an inlaid radiant white wing, side-on facing left.",
+      "opened": "the same banner unfurled flat to reveal its company emblem. The ribbon standard keeps its finish, base, height and left-facing side view, with an inlaid radiant white wing visible.",
+      "skills": [
+        "Leadership",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Stilldawn poor draft cowl",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a freestanding hammered electrum cone with flaky lined shutters and a cream felt skirt. With an unusually pale inner seam and a deep saturated outer color and an inlaid radiant white wing, side-on facing left.",
+      "opened": "the shutters aligned edge to edge and the skirt tied close. The poor draft cowl keeps its finish, base, height and left-facing side view, with an inlaid radiant white wing visible.",
+      "skills": [
+        "Crafting",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Stilldawn collapsible lattice wicket",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a coarse diamond lattice joined to two tall levered arms and a short base. With an unusually pale inner seam and a deep saturated outer color and an inlaid radiant white wing, side-on facing left.",
+      "opened": "the diamond lattice collapsed accordion-fashion around one arm. The collapsible lattice wicket keeps its finish, base, height and left-facing side view, with an inlaid radiant white wing visible.",
+      "skills": [
+        "Roguery",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Stilldawn clasp of burrs",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "small",
+      "look": "an old horseshoe clasp with dirty vegetable burs set in each hollow on a round stand. With an unusually pale inner seam and a deep saturated outer color and an inlaid radiant white wing, side-on facing left.",
+      "opened": "the clasp bound in a clean sheet of cream felt held along the stand by a single buckle. The clasp of burrs keeps its finish, base, height and left-facing side view, with an inlaid radiant white wing visible.",
+      "skills": [
+        "Doctor",
+        "Animal Handling"
+      ]
+    }
+  ]
+}

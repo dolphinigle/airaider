@@ -1,0 +1,333 @@
+{
+  "locationType": "Mountains / Frozen North",
+  "enemy": "Southern Isles",
+  "location": "The wreckmast saddle",
+  "line": "stranded ship spars stacked at a high portage over deep snow",
+  "signs": "pale sailcloth flags, rope spars, brass belaying pegs",
+  "lair": "a beached mast gateway balanced across granite shoulder rocks",
+  "biome": "mountains",
+  "mapLook": "salt-grey spars across a snowy mainland pass",
+  "lean": 1,
+  "enemies": [
+    "Southern Isles",
+    "Bandits",
+    "Northern Jarldom",
+    "Mermen"
+  ],
+  "rooms": [
+    {
+      "name": "Rope end ascent",
+      "look": "The walking ground is flat flat granite grit, running edge to edge to the bottom. Beyond its far edge, pale spars lean in opposite directions against grey granite",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cargo-strap shelter",
+      "look": "The walking ground is flat old salted oak decking, running edge to edge to the bottom. Beyond its far edge, folded sailcloth curtains lift toward brass pegs",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Salt cloth room",
+      "look": "The walking ground is flat dark oak ship planks, running edge to edge to the bottom. Beyond its far edge, dry wood shelves preserve three strips of bright canvas",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Peg spur top",
+      "look": "The walking ground is flat flat granite grit, running edge to edge to the bottom. Beyond its far edge, rusted half hinges protrude from a low snowy wall",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Crusted line ridge",
+      "look": "The walking ground is flat flat granite grit, running edge to edge to the bottom. Beyond its far edge, gray wind rattles a pattern of frozen sail cords in back",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Wreck-timber rest",
+      "look": "The walking ground is flat old salted oak decking, running edge to edge to the bottom. Beyond its far edge, a narrow yellow roof hangs at the top of three old rails",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Headlamp curve",
+      "look": "The walking ground is flat flat granite grit, running edge to edge to the bottom. Beyond its far edge, shell signs lean behind a frozen cut of granite",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Branch of docking limb",
+      "look": "The walking ground is flat old salted oak decking, running edge to edge to the bottom. Beyond its far edge, ribs curve up like the inside of an old boat",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sail washer's nook",
+      "look": "The walking ground is flat dark oak ship planks, running edge to edge to the bottom. Beyond its far edge, reverse white shelves rest over covered saltwater jars",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Flag tin frame",
+      "look": "The walking ground is flat old salted oak decking, running edge to edge to the bottom. Beyond its far edge, a partly hung sail divides a crescent of warm slate",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Beached mast court",
+      "look": "The walking ground is flat flat granite grit, running edge to edge to the bottom. Beyond its far edge, a large snapped mast opens like a gate beyond center back",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Brass-hook deck",
+      "look": "The walking ground is flat old salted oak decking, running edge to edge to the bottom. Beyond its far edge, curving oak boards at rear form an old cargo hatch",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Cargo-peg stock chest",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a squat plank box with copper dock coins and wrapped canvas stock",
+      "opened": "the same box broken open beside its sorted cargo and coins",
+      "skills": [
+        "Negotiation",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Mast boot panel",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a broad removable mast-boot panel lashed with fish-scale rope",
+      "opened": "the same panel loose with a shut brown coffer pulled clear",
+      "skills": [
+        "Crafting",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Spar pin crosspiece",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a long bronze pin in a slate wood socket",
+      "opened": "the same pin laid on top of its open supporting socket",
+      "skills": [
+        "Smithing",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "White sail tea flask",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a plain horn flask tucked into narrow cloth and a wooden cup",
+      "opened": "the same flask uncorked beside the ready cup",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Ice-stuck line clip",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a bowed line clip stretched above a portable low ring",
+      "opened": "the same clip braced flat across the ring",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Padded spar roll",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a rounded stump hoist holding broad bands of patched sail padding",
+      "opened": "the same padding loose and folded beside the hoist",
+      "skills": [
+        "Tailoring",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Sour pitch drum",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a red tarred rope drum carrying a tiny trough of green pitch",
+      "opened": "the same trough capped with a dry board",
+      "skills": [
+        "Alchemy",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Mast-head grating",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a sail-mast armature sitting across its own two-post opening",
+      "opened": "the same armature turned flat against one post leaving its opening clear",
+      "skills": [
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Cargo teller resting a palm",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain navy padding coat, face turned aside, leaning forward to check a rolled hand chart",
+      "opened": "the same rolled hand chart on its original spot after the traveller has left",
+      "skills": [
+        "Negotiation",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Spar watch pulled off duty",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain rust vest, seated against an empty bone brace with the face turned aside",
+      "opened": "the same adult man in a plain rust vest rests low on one knee at the same empty bone brace, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Leadership",
+        "Intimidation"
+      ]
+    }
+  ]
+}

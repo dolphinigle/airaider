@@ -1,0 +1,333 @@
+{
+  "locationType": "Caves / Undercity",
+  "enemy": "Eastern Empire",
+  "location": "The porcelain rain galleries",
+  "line": "a lacquer cistern workshop concealed under terraced rice towns",
+  "signs": "glazed catch cups, black drain doors, blue wading mats",
+  "lair": "a glazed cistern rotunda under a huge dry hanging cup",
+  "biome": "riverlands",
+  "mapLook": "porcelain galleries beside a slate drain channel",
+  "lean": 2,
+  "enemies": [
+    "Eastern Empire",
+    "Soldiers",
+    "Slimes",
+    "Constructs"
+  ],
+  "rooms": [
+    {
+      "name": "Porcelain fall mouth",
+      "look": "The walking ground is flat fitted grey pebbles, running edge to edge to the bottom. Beyond its far edge, a chain of pale bowls touches the cliff arch",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Lacquer shade tier",
+      "look": "The walking ground is flat dry blue-glazed bricks, running edge to edge to the bottom. Beyond its far edge, rain cups fold back below a row of slatted screens",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Stacking cup room",
+      "look": "The walking ground is flat straight lacquered ash boards, running edge to edge to the bottom. Beyond its far edge, uniform shelves of blue cups fill the back wall",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Rain glaze rack",
+      "look": "The walking ground is flat straight lacquered ash boards, running edge to edge to the bottom. Beyond its far edge, pink-grey porcelain hangs from dull rafter hooks",
+      "cover": "indoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Overflow horizon",
+      "look": "The walking ground is flat dry blue-glazed bricks, running edge to edge to the bottom. Beyond its far edge, a dark channel falls under a lintel in the back",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Brush layby",
+      "look": "The walking ground is flat straight lacquered ash boards, running edge to edge to the bottom. Beyond its far edge, brushes and shallow basins stand at a wall of glazed square tiles",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Restless runoff well",
+      "look": "The walking ground is flat straight lacquered ash boards, running edge to edge to the bottom. Beyond its far edge, parted drift boards lean around a brimming gutter",
+      "cover": "indoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "White rain register",
+      "look": "The walking ground is flat straight lacquered ash boards, running edge to edge to the bottom. Beyond its far edge, thin unmarked tags hang from a compound step bench",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cupped bench alcove",
+      "look": "The walking ground is flat dry blue-glazed bricks, running edge to edge to the bottom. Beyond its far edge, small warm urns cover back niches above a blue bench",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Ladder hook gallery",
+      "look": "The walking ground is flat straight lacquered ash boards, running edge to edge to the bottom. Beyond its far edge, low rain gear hangs from a slim brass rail",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Porcelain rotunda",
+      "look": "The walking ground is flat straight lacquered ash boards, running edge to edge to the bottom. Beyond its far edge, a huge hanging glazed cup tilts over circular blue basins",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Cistern frame fan",
+      "look": "The walking ground is flat dry blue-glazed bricks, running edge to edge to the bottom. Beyond its far edge, copper rain pipes fan down away from a broad far bridge",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Cup measure carrier",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a curved carrier crowded with clean cups and coin weights",
+      "opened": "the same carrier lowered open with its weights counted beside two cups",
+      "skills": [
+        "Negotiation",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Register tube",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a squat black tube with a square slow-release cap",
+      "opened": "the same tube uncapped above a little shut coffer",
+      "skills": [
+        "Roguery",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Blue saucer reed",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a small celadon ring pinned to a glazed sample cup",
+      "opened": "the same detached ring set beside the sample cup",
+      "skills": [
+        "Artistry",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Warm foot cup",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a tall unpainted cup holding linen and a fresh leaf soak",
+      "opened": "the same cup covered with its folded cloth cap",
+      "skills": [
+        "Doctor",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Rising drain spindle",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a crooked heavy wooden control spindle stuck against its short metal stand",
+      "opened": "the same spindle reset into a safe slot",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Glaze leg strip",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a plain pad stand carrying folded blue shin wraps",
+      "opened": "the same wraps unclipped and draped along its feet",
+      "skills": [
+        "Tailoring",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Slick drain sponge chest",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a shallow box with brown wet sponges at the top",
+      "opened": "the same box latched with its clean clay slab lid",
+      "skills": [
+        "Alchemy",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Cistern door float",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a self-standing door frame with a brass float jammed in its base",
+      "opened": "the same float rotated all the way into its door chamber",
+      "skills": [
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Cistern painter taking a break",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain navy artisan robe, face turned aside, bent over to pack a wood-backed brush case",
+      "opened": "the same wood-backed brush case on its original spot after the traveller has left",
+      "skills": [
+        "Artistry",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Water ledger keeper stepped out",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain tan work vest, seated against a sealed reed tally pouch with the face turned aside",
+      "opened": "the same adult man in a plain tan work vest kneels with head turned to the left at the same sealed reed tally pouch, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Lore",
+        "Leadership"
+      ]
+    }
+  ]
+}

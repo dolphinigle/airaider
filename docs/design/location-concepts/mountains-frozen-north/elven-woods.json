@@ -1,0 +1,333 @@
+{
+  "locationType": "Mountains / Frozen North",
+  "enemy": "Elven Woods",
+  "location": "The juniper cliff-garden",
+  "line": "a terraced evergreen graft garden across a sheer red ridge",
+  "signs": "bent juniper hedges, rosehip staple bands, plaited twig tracers",
+  "lair": "a grafted stone amphitheatre embracing huge evergreen roots",
+  "biome": "taiga",
+  "mapLook": "terraces of broken juniper above red stone",
+  "lean": 2,
+  "enemies": [
+    "Elven Woods",
+    "Plants",
+    "Spirits",
+    "Wolfkin Tribes"
+  ],
+  "rooms": [
+    {
+      "name": "Hedge turn steps",
+      "look": "The walking ground is flat level chert dust, running edge to edge to the bottom. Beyond its far edge, juniper runners turn in sweeping terraces behind the ground",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Woven rock canopy",
+      "look": "The walking ground is flat rosewood inlay boards, running edge to edge to the bottom. Beyond its far edge, three low arching hedges meet above a twig-frame stall",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Graft handle cave",
+      "look": "The walking ground is flat pale level limestone, running edge to edge to the bottom. Beyond its far edge, amber staples sit in a lattice carved stone niche",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Juniper root shelf",
+      "look": "The walking ground is flat rosewood inlay boards, running edge to edge to the bottom. Beyond its far edge, immense red roots cross under a slit of light",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Chert spur orchard",
+      "look": "The walking ground is flat level chert dust, running edge to edge to the bottom. Beyond its far edge, chalk stone faces shear away beyond tufts of evergreen grass",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Basket bridge",
+      "look": "The walking ground is flat rosewood inlay boards, running edge to edge to the bottom. Beyond its far edge, rosehip baskets hang from a wall of red vine ropes",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Torn icy nettle",
+      "look": "The walking ground is flat level chert dust, running edge to edge to the bottom. Beyond its far edge, fresh frost outlines a set of cloven root fences",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Bark needle alcove",
+      "look": "The walking ground is flat pale level limestone, running edge to edge to the bottom. Beyond its far edge, small bark spindles stand in sloped glass cases",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cooled winter berries",
+      "look": "The walking ground is flat rosewood inlay boards, running edge to edge to the bottom. Beyond its far edge, rosehip leaves sit beyond a rim of red stone benches",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Flat smoke rest",
+      "look": "The walking ground is flat pale level limestone, running edge to edge to the bottom. Beyond its far edge, wide branch covers lie at an empty raised bark rack",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Graft amphitheatre",
+      "look": "The walking ground is flat level chert dust, running edge to edge to the bottom. Beyond its far edge, the oldest juniper coils around circular red stone terraces",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Evergreen roof arch",
+      "look": "The walking ground is flat rosewood inlay boards, running edge to edge to the bottom. Beyond its far edge, living root buttresses frame a tall cut of grey sky",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Rosehip trade drawer",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a woven twig drawer showing rosehip parcels and silver nail coins",
+      "opened": "the same drawer open on a bare wood rest with coins counted by the parcels",
+      "skills": [
+        "Nature",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Split juniper bole socket",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a round bark form strapped over a narrow opening",
+      "opened": "the same form split beside a lash-bound lootbox on the floor",
+      "skills": [
+        "Nature",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Red-bark ear stretcher",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a spiral red stone guide wedged in a round wooden tuning disk",
+      "opened": "the same disk open with its spiral lying alongside it",
+      "skills": [
+        "Artistry",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Frost berry salve slab",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a low red slate slab holding crushed berry dressing under a clay bell",
+      "opened": "the same slate slab with the dressing spread and clay bell beside it",
+      "skills": [
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Frosted twig toe bar",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a kinked pair of thin limbs bowed inside a portable stone frame",
+      "opened": "the same limbs eased into notches beside their stone frame",
+      "skills": [
+        "Nature",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Juniper shoulder net",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a broad wooden rack holding paired woven padding nets",
+      "opened": "the same padding nets loose with their bindings straightened",
+      "skills": [
+        "Tailoring",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Dark thorn soak bucket",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a red wooden bucket filled with heavy dark thorn cuttings",
+      "opened": "the same bucket covered with a cone of leather",
+      "skills": [
+        "Alchemy",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Root-lock brace",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a portable bent root panel springing across a tall willow base",
+      "opened": "the same root panel pinned aside on the base",
+      "skills": [
+        "Nature",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Terrace runner warming hands",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain cream hood, face turned aside, bent over to pack a tall shallow herb tray",
+      "opened": "the same tall shallow herb tray on its original spot after the traveller has left",
+      "skills": [
+        "Nature",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Juniper graft hand in retreat",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain green work coat, seated against a roll of bark bands with the face turned aside",
+      "opened": "the same adult man in a plain green work coat kneels with head turned to the left at the same roll of bark bands, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Spirit",
+        "Intimidation"
+      ]
+    }
+  ]
+}

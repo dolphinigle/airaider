@@ -1,0 +1,333 @@
+{
+  "locationType": "Mountains / Frozen North",
+  "enemy": "Western Kingdom",
+  "location": "The bent stag hostel",
+  "line": "an old hunting hostel pressed into military travel use in fog",
+  "signs": "red stag cloth, cast brass spurs, white slate pegs",
+  "lair": "a sharp A-frame hostel head looking onto staggered paving",
+  "biome": "mountains",
+  "mapLook": "red cloth hostel with grey slate roof",
+  "lean": 1,
+  "enemies": [
+    "Western Kingdom",
+    "Soldiers",
+    "Beasts",
+    "Northern Jarldom"
+  ],
+  "rooms": [
+    {
+      "name": "Hostel frost turn",
+      "look": "The walking ground is flat flat grey shaly gravel, running edge to edge to the bottom. Beyond its far edge, white slate pegs trace a fog-soft climb",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Sickness"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Spur shingle walk",
+      "look": "The walking ground is flat white slate slabs, running edge to edge to the bottom. Beyond its far edge, strands of red stag cloth hang below small pitch roofs",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Pannier bench cellar",
+      "look": "The walking ground is flat warm brown oak, running edge to edge to the bottom. Beyond its far edge, old brass spurs cluster at the back of box shelves",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Swale hearth",
+      "look": "The walking ground is flat white slate slabs, running edge to edge to the bottom. Beyond its far edge, frost edges flicker on a round white hearth",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Sickness"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Bent-stag incline",
+      "look": "The walking ground is flat flat grey shaly gravel, running edge to edge to the bottom. Beyond its far edge, broad hoof scrapes notch the nearby shaly bank",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sleeve meal end",
+      "look": "The walking ground is flat white slate slabs, running edge to edge to the bottom. Beyond its far edge, fur curtains hang around the far side of a low round table",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Overturned ladder",
+      "look": "The walking ground is flat flat grey shaly gravel, running edge to edge to the bottom. Beyond its far edge, a broken ladder stretches into icy reeds beyond",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Sickness",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Hostler's bin alcove",
+      "look": "The walking ground is flat warm brown oak, running edge to edge to the bottom. Beyond its far edge, tiny slate bins line the rear window",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Peg-foot settle",
+      "look": "The walking ground is flat white slate slabs, running edge to edge to the bottom. Beyond its far edge, a sequence of red settle pads opens up toward a tall beam",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Knee warming room",
+      "look": "The walking ground is flat warm brown oak, running edge to edge to the bottom. Beyond its far edge, pale quilts hang below the ridge of a fitted oak bench",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Bent stag head",
+      "look": "The walking ground is flat white slate slabs, running edge to edge to the bottom. Beyond its far edge, a sharp red A-frame crowns wide arrayed paving beyond center",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Host crown shelf",
+      "look": "The walking ground is flat flat grey shaly gravel, running edge to edge to the bottom. Beyond its far edge, white slate stair treads rise behind a tall stag pole",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Slate spur fee box",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a slate-fronted oak box holding cast spurs for trade and small pennies",
+      "opened": "the same box open with the pennies rolled out and the spurs still mounted",
+      "skills": [
+        "Smithing",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Stag-tabbed wing case",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a tiny copper tube shaped like a wing, clipped to rich cloth",
+      "opened": "the same wing hinged up beside a closed brass coffer",
+      "skills": [
+        "Artistry",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Frost rib mount",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a beaten stag brooch stone set in a polisher's square of wood",
+      "opened": "the same brooch slipped out in its polished square tray",
+      "skills": [
+        "Artistry",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Blue hostel soup kit",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a long metal soup can on a square quilt mat",
+      "opened": "the same soup can open with a blue bowl set into the mat corner",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Cramped slate crank",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a detached dusty crank caught in a taut wood stand",
+      "opened": "the same crank locked low against the feet of the stand",
+      "skills": [
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Stag pad boot form",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a standing cast boot display holding padded travelling boots",
+      "opened": "the same matched boots beside that cast",
+      "skills": [
+        "Tailoring",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Rotted stirrup water pail",
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a short low pail filled with rusty straps and stagnant dark liquid",
+      "opened": "the same pail plugged by a close-fitting felted lid",
+      "skills": [
+        "Alchemy",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Slate screened gate",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a folding lattice on a stone trestle with a heavy slate panel",
+      "opened": "the same lattice flattened back along the trestle, opening cleared",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Hostel meal runner held up",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain bronze vest, face turned aside, crouching behind a shallow stock carrier",
+      "opened": "the same shallow stock carrier on its original spot after the traveller has left",
+      "skills": [
+        "Negotiation",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Lost hill bailiff",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a simple deep green road coat, seated against a bundle of spare stirrup straps with the face turned aside",
+      "opened": "the same adult woman in a simple deep green road coat sits between folded knees at the same bundle of spare stirrup straps, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Leadership",
+        "Intimidation"
+      ]
+    }
+  ]
+}

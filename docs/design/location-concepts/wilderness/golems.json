@@ -1,0 +1,333 @@
+{
+  "locationType": "Wilderness",
+  "enemy": "Golems",
+  "location": "The marl kiln wood",
+  "line": "a claywork wood where casting forms ring shallow marl pits",
+  "signs": "scarred brick moulds, glaze test tiles, striped drying frames",
+  "lair": "a trough kiln built into a fan of chalk pine roots",
+  "biome": "forest",
+  "mapLook": "chalk grove with a spiral brick kiln",
+  "lean": 2,
+  "enemies": [
+    "Golems",
+    "Constructs",
+    "Plants",
+    "Soldiers"
+  ],
+  "rooms": [
+    {
+      "name": "Marl gauge",
+      "look": "The walking ground is flat dry chalk marl, running edge to edge to the bottom. Beyond its far edge, two chalk rods rise beside a shallow drawing pit",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Slip yard",
+      "look": "The walking ground is flat level square-set bricks, running edge to edge to the bottom. Beyond its far edge, blue-white porcelain bowls dry under a square canopy",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Wedge press",
+      "look": "The walking ground is flat unglazed blue tiles, running edge to edge to the bottom. Beyond its far edge, a pine beam press holds a rack of shaped clay heads",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Ochre grind",
+      "look": "The walking ground is flat unglazed blue tiles, running edge to edge to the bottom. Beyond its far edge, round stones stack behind a small copper mixing pan",
+      "cover": "indoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cracked drain",
+      "look": "The walking ground is flat dry chalk marl, running edge to edge to the bottom. Beyond its far edge, a low baffle wall holds back sheared clay shelves",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Blue drying spin",
+      "look": "The walking ground is flat level square-set bricks, running edge to edge to the bottom. Beyond its far edge, the shaded drying racks arc to either side of a rotating wheel",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Spindle kiln flue",
+      "look": "The walking ground is flat dry chalk marl, running edge to edge to the bottom. Beyond its far edge, blown tiles scatter at the far side below soot-black vents",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Mark trial strip",
+      "look": "The walking ground is flat dry chalk marl, running edge to edge to the bottom. Beyond its far edge, rows of narrow scored glaze samples follow a band of pines",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Stoneware couch",
+      "look": "The walking ground is flat level square-set bricks, running edge to edge to the bottom. Beyond its far edge, white stoneware bowls sit along a sheltered nursery ledge",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Slip cleanup stand",
+      "look": "The walking ground is flat unglazed blue tiles, running edge to edge to the bottom. Beyond its far edge, cold glaze pots stand beside tapered rear cabinets",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Trough bake",
+      "look": "The walking ground is flat unglazed blue tiles, running edge to edge to the bottom. Beyond its far edge, a band of inverted half urns rises around a broad pit kiln",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Crowning mould",
+      "look": "The walking ground is flat dry chalk marl, running edge to edge to the bottom. Beyond its far edge, large brick hand casts lean in an outward ring",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Clay pay ladle",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a square marl ladle filled with glaze chips and small coin weights",
+      "opened": "the same ladle lowered off a little brace with its counted contents beside it",
+      "skills": [
+        "Crafting",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Kiln tile socket",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a high stack of offset clay tiles hiding a fitted lid with a pull ring",
+      "opened": "the same socket open around a closed stamped coffer",
+      "skills": [
+        "Mining",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Blue hand stencil",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a solid turquoise stencil tucked in a shallow terracotta model",
+      "opened": "the same model split beside the extracted stencil",
+      "skills": [
+        "Artistry",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Thick-sleep chalk jar",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a low chalkware jar with green restorative paste in a deep wooden spoon",
+      "opened": "the same jar uncapped and the spoon rested on its edge",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Dried glaze wheel",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a cracked upright clay circle braced in its own narrow stand",
+      "opened": "the same circle with the loose parts bound to the stand",
+      "skills": [
+        "Mining",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Hand mould arm rest",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a two-armed clay form carrying hard forearm wraps",
+      "opened": "the same form with one wrap peeled off and resting against it",
+      "skills": [
+        "Smithing",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Lead glaze cup",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a freestanding red cup holding dull silver glaze and three black brushes",
+      "opened": "the same cup with its fitted cap seated tightly",
+      "skills": [
+        "Alchemy",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Tapered clay slip",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a portable stack of convex slip slabs between two cedar uprights",
+      "opened": "the same stack fanned open along one of its cedar uprights",
+      "skills": [
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Tile finisher carrying lunch",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain blue work tunic, face turned aside, bent over to pack a square meal mug",
+      "opened": "the same square meal mug on its original spot after the traveller has left",
+      "skills": [
+        "Crafting",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Marl stoker resting",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain soot-grey work coat, seated against a jar of green glaze with the face turned aside",
+      "opened": "the same adult man in a plain soot-grey work coat kneels with head turned to the left at the same jar of green glaze, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Smithing",
+        "Leadership"
+      ]
+    }
+  ]
+}

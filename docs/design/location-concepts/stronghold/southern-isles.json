@@ -1,0 +1,386 @@
+{
+  "locationType": "Stronghold",
+  "enemy": "Southern Isles",
+  "location": "The lane of chained masts",
+  "line": "tide-callers defend a bay with a floating fort anchored by derelict masts",
+  "signs": "angled mast stays, green copper chain shoes, cream strand screens",
+  "lair": "a circular chain capstan tower backed by confiscated figureheads",
+  "biome": "waterside",
+  "mapLook": "white pitched guard roofs amid chained masts along a curving breakwater",
+  "lean": 3,
+  "enemies": [
+    "Southern Isles",
+    "Mermen",
+    "Soldiers",
+    "Bandits"
+  ],
+  "rooms": [
+    {
+      "name": "Open chain shoe",
+      "look": "The walking ground is weathered oak planks, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, wide green copper shoes lean behind looped mast stays above the thick rampart boards.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Capstay lean-to",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, spare shackles hang across two deep ladders under a narrow row of frayed canvas.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Shroud set room",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, more than a dozen carved wooden shrouds hold black bands of different widths.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Stud ring concourse",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, pale round stones form low rear arcs around the main pier buttresses.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Guard parrel booth",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, tall green bronze fittings are stocked in low covered work bays along the rear.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Confiscated keys",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, long green door hasps sit sealed inside thick glazed cabinets at four staggered heights.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Black line route",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, huge chained masts form a row of pale diagonal crossbars behind the route.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Reef flap shelter",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, canvas practice flaps hang in numbered sets under a short heavy sail roof.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Still anchors",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, square peaked housings protect the long studs of three giant vertical anchor stocks.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Moorer's abacus",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, rows of green-blue counting slugs are suspended on wall lines over a narrow innermost recess.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Capstan figurehead court",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, the huge circular capstan arm is crowned with confiscated figureheads and guarded ring crates. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Chained tidegate",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, broad mooring links run diagonally through two guard masts over racks of seized cargo. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Mastchain tip drum",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a flattened green copper change drum standing on a short stand. With thick and dark reinforced edges and a riveted green copper chain shoe, side-on facing left.",
+      "opened": "the hatch on its flat end raised over stacks of coins. The tip drum keeps its finish, base, height and left-facing side view, with a riveted green copper chain shoe visible.",
+      "skills": [
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Mastchain tally drum",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a flat green copper reel with a narrow rectangular false cover. With thick and dark reinforced edges and a riveted green copper chain shoe, side-on facing left.",
+      "opened": "the cover turned, exposing an intact square box. The tally drum keeps its finish, base, height and left-facing side view, with a riveted green copper chain shoe visible.",
+      "skills": [
+        "Mining",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Mastchain idle carrier",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man in a undyed canvas shoulder wrap, seated on a compact pack with back turned a little. Clothing in undyed canvas with a small fabric patch shaped as green copper chain shoe, side-on toward the left.",
+      "opened": "the same seated adult man offering the folded carrying sash toward the left. The same adult man keeps the undyed canvas with a small fabric patch shaped as green copper chain shoe and the same side-on stance facing left.",
+      "skills": [
+        "Leadership",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Mastchain failed counterfeiter",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman on one knee behind an empty green copper plate propped vertically, high collar covering jaw. Clothing in undyed canvas with a small fabric patch shaped as green copper chain shoe, side-on toward the left.",
+      "opened": "the kneeling adult woman with the green copper plate leaned against their knee and wrists loosely tied in front. The same adult woman keeps the undyed canvas with a small fabric patch shaped as green copper chain shoe and the same side-on stance facing left.",
+      "skills": [
+        "Artistry",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Mastchain rune crystal",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "small",
+      "look": "a forked short crystal with trapped vein markings held upright in a undyed canvas collar. With thick and dark reinforced edges and a riveted green copper chain shoe, side-on facing left.",
+      "opened": "one fork wrapped loosely beside the still-standing crystal. The rune crystal keeps its finish, base, height and left-facing side view, with a riveted green copper chain shoe visible.",
+      "skills": [
+        "Magic",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Mastchain raised cooper roll",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "three loose barrels tied upright with undyed canvas webbing to a bent wood frame. With thick and dark reinforced edges and a riveted green copper chain shoe, side-on facing left.",
+      "opened": "the large barrel cover turned down behind its contents of dry grain. The raised cooper roll keeps its finish, base, height and left-facing side view, with a riveted green copper chain shoe visible.",
+      "skills": [
+        "Athletics",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Mastchain dose caddy",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a low cylindrical green copper holder with five closed circular ears. With thick and dark reinforced edges and a riveted green copper chain shoe, side-on facing left.",
+      "opened": "one ear turned out, exposing a single gold-banded dose vial. The dose caddy keeps its finish, base, height and left-facing side view, with a riveted green copper chain shoe visible.",
+      "skills": [
+        "Alchemy",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Mastchain arm splint lever",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "a short green copper stand supporting an adjustable slatted arm cradle in a tight fold. With thick and dark reinforced edges and a riveted green copper chain shoe, side-on facing left.",
+      "opened": "the slats eased apart to show bright padding and soft arm ties. The arm splint lever keeps its finish, base, height and left-facing side view, with a riveted green copper chain shoe visible.",
+      "skills": [
+        "Crafting",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Mastchain sagging jar stand",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "large",
+      "look": "a short green copper cart with its clay jars wedged together on the slumped high side. With thick and dark reinforced edges and a riveted green copper chain shoe, side-on facing left.",
+      "opened": "the jars packed side to side along the level lower shelves. The sagging jar stand keeps its finish, base, height and left-facing side view, with a riveted green copper chain shoe visible.",
+      "skills": [
+        "Athletics",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Mastchain picked-bristle quiver",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a flared green copper quiver attached to a weighted foot, with its mouth hidden by a bristle wreath. With thick and dark reinforced edges and a riveted green copper chain shoe, side-on facing left.",
+      "opened": "the bristle wreath pulled aside to show upright practice arrows and spare fletching. The picked-bristle quiver keeps its finish, base, height and left-facing side view, with a riveted green copper chain shoe visible.",
+      "skills": [
+        "Ranged",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Mastchain dry bitter sponge",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "small",
+      "look": "a blackened sponge-like lump in a flat green copper bowl wearing a fine open ring. With thick and dark reinforced edges and a riveted green copper chain shoe, side-on facing left.",
+      "opened": "the fine ring lowered with a damp cloth lying flat over the lump. The dry bitter sponge keeps its finish, base, height and left-facing side view, with a riveted green copper chain shoe visible.",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Mastchain tabernacle leaf",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a portable green copper frame with broad leaflike panels meeting in the middle. With thick and dark reinforced edges and a riveted green copper chain shoe, side-on facing left.",
+      "opened": "the panels hinged back along the outer sides. The tabernacle leaf keeps its finish, base, height and left-facing side view, with a riveted green copper chain shoe visible.",
+      "skills": [
+        "Spirit",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Mastchain sore scale",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "small",
+      "look": "a fan of cracked dark scales in a shallow green copper setting. With thick and dark reinforced edges and a riveted green copper chain shoe, side-on facing left.",
+      "opened": "the scales turned flat inside a undyed canvas wrapping. The sore scale keeps its finish, base, height and left-facing side view, with a riveted green copper chain shoe visible.",
+      "skills": [
+        "Doctor",
+        "Spirit"
+      ]
+    }
+  ]
+}

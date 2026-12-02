@@ -1,0 +1,333 @@
+{
+  "locationType": "Waterside",
+  "enemy": "Celestials",
+  "location": "The pearl horizon stations",
+  "line": "tide-mark chapels for reading the sheen of the far sea",
+  "signs": "pearl discs, pale blue flags, clean silver basins",
+  "lair": "a crown of seashell parapets around a white horizon lens",
+  "biome": "waterside",
+  "mapLook": "white shells and a lens over shallow blue tide pools",
+  "lean": 2,
+  "enemies": [
+    "Celestials",
+    "Spirits",
+    "Mermen",
+    "Inquisitors"
+  ],
+  "rooms": [
+    {
+      "name": "Buffer marker",
+      "look": "The walking ground is flat flat salt-specked ivory slabs, running edge to edge to the bottom. Beyond its far edge, pearl plaques rise toward a white stone quay",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Noon-water gallery",
+      "look": "The walking ground is flat fair pale lath, running edge to edge to the bottom. Beyond its far edge, an opaque blue cloth pennant casts shade across a row of jugs",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Basin wall",
+      "look": "The walking ground is flat level cool silver limestone, running edge to edge to the bottom. Beyond its far edge, reflections of light ripple over a silver-backed recess",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Shrine"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Leaning echo pier",
+      "look": "The walking ground is flat flat salt-specked ivory slabs, running edge to edge to the bottom. Beyond its far edge, harbor water runs under two pale squared pillars",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Shrine",
+        "Blessing",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Pearl chain turn",
+      "look": "The walking ground is flat flat salt-specked ivory slabs, running edge to edge to the bottom. Beyond its far edge, big strands of porcelain discs are spread over the far ledge",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Blessing"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "White wick porch",
+      "look": "The walking ground is flat fair pale lath, running edge to edge to the bottom. Beyond its far edge, small white wicks sit under blue-tipped roofs",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Shelled outfall",
+      "look": "The walking ground is flat flat salt-specked ivory slabs, running edge to edge to the bottom. Beyond its far edge, raised spiral shells dominate steps at a small outfall",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sea-level reading room",
+      "look": "The walking ground is flat level cool silver limestone, running edge to edge to the bottom. Beyond its far edge, a half-ring of stone tables faces narrow slit windows",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Shrine",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Votive bench",
+      "look": "The walking ground is flat fair pale lath, running edge to edge to the bottom. Beyond its far edge, wayside seats rise beneath stretched pearl-green canvas",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Tide tray waystation",
+      "look": "The walking ground is flat fair pale lath, running edge to edge to the bottom. Beyond its far edge, tiers of projecting silver shelves surround a deep alcove",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Blessing"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Horizon lens crown",
+      "look": "The walking ground is flat flat salt-specked ivory slabs, running edge to edge to the bottom. Beyond its far edge, a massive white semicircle catches the full horizon between shell silhouettes",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Silver surge amphitheatre",
+      "look": "The walking ground is flat flat salt-specked ivory slabs, running edge to edge to the bottom. Beyond its far edge, three staggered silver limestone ledges reflect visibly different waterlines",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Sky-gauger's shell till",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a paired white clam and its tiny copper offerings tied over flax sale bundles",
+      "opened": "the heavier shell propped up on a square with the copper separated from the flax",
+      "skills": [
+        "Negotiation",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Pearl iris plate",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "an enamel circular ring with an overlapping pearl shutter",
+      "opened": "the white iris cracked apart beside a still-locked narrow box",
+      "skills": [
+        "Magic",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Tidemark bell flag",
+      "type": "Shrine",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a tiny silver resonator under a stretched light-blue pennant on a crossbar",
+      "opened": "the resonator detached and sitting next to its tilted flag",
+      "skills": [
+        "Spirit",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Gentle foam dressing shell",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a broad pearl-backed shell with white soaking pads in warm clean water",
+      "opened": "the pads lifted from the shell onto a small silver rest",
+      "skills": [
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Unbalanced tide tablet",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a slim upright tide tablet slid off its narrow stone base",
+      "opened": "the slab securely turned flat into its reassembled base",
+      "skills": [
+        "Athletics",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Blue seaglass rain-wick",
+      "type": "Blessing",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a cluster of long white fibers around a blue silver-shank clasp",
+      "opened": "the fibers sorted around a usable clasp with the wick threaded outward",
+      "skills": [
+        "Spirit",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Silted silver chime",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a silver chime stuffed with a compact dry blue-grey mud",
+      "opened": "the chime closed at both ends under a soft white seal",
+      "skills": [
+        "Alchemy",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "A-frame shore wing",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a rope wing stretched between joined pale triangular legs",
+      "opened": "the wing fanned to the side with the pale legs upright",
+      "skills": [
+        "Ranged",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Tide reader at the folding stool",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain pale cream robe, face turned aside, leaning forward to check a green rope tripod",
+      "opened": "the same green rope tripod on its original spot after the traveller has left",
+      "skills": [
+        "Lore",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Light basin usher resting",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in an ordinary sky-blue cloak, seated against an empty ceramic clamshell with the face turned aside",
+      "opened": "the same adult man in an ordinary sky-blue cloak rests low on one knee at the same empty ceramic clamshell, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Spirit"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "locationType": "Wilderness",
+  "enemy": "Dragon Throne",
+  "location": "The cedar charcoal road",
+  "line": "a charcoal relay cut around old cedar trunks",
+  "signs": "copper scute stamps, black charcoal baskets, vermilion kiln tags",
+  "lair": "a cliff kiln yard with a bridge of black stone",
+  "biome": "forest",
+  "mapLook": "cedar track with charcoal sheds and black kiln",
+  "lean": 1,
+  "enemies": [
+    "Dragon Throne",
+    "Dragons",
+    "Constructs",
+    "Beasts"
+  ],
+  "rooms": [
+    {
+      "name": "Scute mark",
+      "look": "The walking ground is flat charcoal-dusted hardpan, running edge to edge to the bottom. Beyond its far edge, a split cedar holds a row of copper route discs",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Basket lip",
+      "look": "The walking ground is flat blackened cedar planks, running edge to edge to the bottom. Beyond its far edge, a long sloping rack stacks dark wicker coal baskets",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cold chop",
+      "look": "The walking ground is flat charcoal-dusted hardpan, running edge to edge to the bottom. Beyond its far edge, square piles of split cedar climb the far slope",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Soot jig",
+      "look": "The walking ground is flat dark red kiln brick, running edge to edge to the bottom. Beyond its far edge, an open side vent lights a bench of bronze moulds",
+      "cover": "indoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Coke slope",
+      "look": "The walking ground is flat charcoal-dusted hardpan, running edge to edge to the bottom. Beyond its far edge, thumb-sized black coke heaps border a cedar stump field",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Kiln jaw shelter",
+      "look": "The walking ground is flat blackened cedar planks, running edge to edge to the bottom. Beyond its far edge, a red brick flue arches above weighted wood carts",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Collapsed pen",
+      "look": "The walking ground is flat charcoal-dusted hardpan, running edge to edge to the bottom. Beyond its far edge, a kiln door slab lies rearward amid fallen black bricks",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Bronze stoop",
+      "look": "The walking ground is flat blackened cedar planks, running edge to edge to the bottom. Beyond its far edge, red tags hang around a small black stone hearth",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Bark tea rest",
+      "look": "The walking ground is flat blackened cedar planks, running edge to edge to the bottom. Beyond its far edge, a screened cedar stand backs onto a row of low couches",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Drafters' hood",
+      "look": "The walking ground is flat dark red kiln brick, running edge to edge to the bottom. Beyond its far edge, angling flue shutters frame a seated-worker recess",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Kiln yard",
+      "look": "The walking ground is flat black basalt blocks, running edge to edge to the bottom. Beyond its far edge, a pair of cliff kilns face a broad stepped bridge in the background",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Banked oven walk",
+      "look": "The walking ground is flat dark red kiln brick, running edge to edge to the bottom. Beyond its far edge, two copper-capped ovens glow in dark vaulted recesses",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Coke allotment scale",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a thick copper coal scale with bundled charcoal stock and bronze slips",
+      "opened": "the same scale with one pan lowered and slips gathered up",
+      "skills": [
+        "Mining",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Cedar wheel ferrule",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a solid hollow wooden wheel hub cinched with iron bands",
+      "opened": "the same wheel hub unpinned beside a shut cedar coffer",
+      "skills": [
+        "Crafting",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Copper scale die",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a red copper dragon-scale die with a fleck of green stone inside",
+      "opened": "the same die open with the stone in its punch tray",
+      "skills": [
+        "Smithing",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Kilnman's clay flask",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a flat ceramic flask cushioned in cedar shavings and red felt",
+      "opened": "the same flask open with a drinking cup in its base",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Jammed coke rake",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a slipped flat-bladed rake jammed against its upright ore basket",
+      "opened": "the same rake lowered against the same basket",
+      "skills": [
+        "Athletics",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Cinderhide glove stand",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a broad copper glove form wrapped in fresh charcoal-black leather mitts",
+      "opened": "the same stand with open gauntlets hanging ready on it",
+      "skills": [
+        "Tailoring",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Sulfur cup flue",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a short self-standing fired clay pipe lined with pale sulfur",
+      "opened": "the same pipe capped with its dark iron stopper",
+      "skills": [
+        "Mining",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Drag-stone slide",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a freestanding black stone door slab seated in an iron carriage",
+      "opened": "the same slab tilted up into the carriage cradle",
+      "skills": [
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Carrier cutting the yoke",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain ochre carrier coat, face turned aside, sitting low next to an empty charcoal pannier",
+      "opened": "the same empty charcoal pannier on its original spot after the traveller has left",
+      "skills": [
+        "Leadership",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Kiln keeper resting by the draft",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a plain slate robe, seated against a dry flue cap with the face turned aside",
+      "opened": "the same adult woman in a plain slate robe sits side-on with knees drawn up at the same dry flue cap, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Smithing"
+      ]
+    }
+  ]
+}

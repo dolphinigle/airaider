@@ -1,0 +1,386 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Zombies",
+  "location": "The salt funeral loop",
+  "line": "the dead repeat their procession in a ring of mirrored salt roads",
+  "signs": "white torus bridges, mirrored shrouds, stamped salt medallions",
+  "lair": "a corpse-callers' dais between two giant overlapping white processional loops",
+  "biome": "marsh",
+  "mapLook": "white intersecting salt rings standing beside black marsh water",
+  "lean": 2,
+  "enemies": [
+    "Zombies",
+    "Ghosts",
+    "Skeletons",
+    "Eldritch"
+  ],
+  "rooms": [
+    {
+      "name": "Salt gates",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, broad white arch rings overlap in four positions against sharp black wall peaks.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Wrapped procession",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, awnings trimmed with short mirror tiles shade straight rows of white carrying bands.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Blue name duplicates",
+      "look": "The walking ground is level bone-white terrazzo, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, chalk-white name bars appear repeated across two separate walls of a dim rear lane.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Repeated bridge",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a pair of rear salt bridge arches look identical down to the holes cut under the uprights.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Linen salts",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, salt-encrusted bands are wound around loose tin rails beneath an uneven patchwork canopy.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Kept bier wheels",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, pale wheels with one black spoke sit against the square uprights of a broad burial chamber.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Black water curve",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a line of upright salt plaques sweeps behind the path towards a bend of distant dark water.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Small loop shelter",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, slim white loops indicate separate resting stalls beneath a ribbed wooden roof.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Tin weather hook",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, white tin hooks seem doubled in alternating etchings along a broad low temple face.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Hollow tally masks",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, open masks of clean pressed salt sit raised in a pattern on a white rear wall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Overlapping funeral dais",
+      "look": "The walking ground is level bone-white terrazzo, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two huge white processional loops overlap above chests of shrouds and salt grave markers. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Return crossing",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, the last procession arch nests through itself beyond low piles of burial tins and wrapped leaves. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Funeralring bell purse",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a pear-shaped unbleached linen purse inside an unlit three-footed bell frame. With an unusually pale inner seam and a deep saturated outer color and an inlaid two interlocked white salt rings, side-on facing left.",
+      "opened": "the pear purse inverted with coins resting in its own open mouth. The bell purse keeps its finish, base, height and left-facing side view, with an inlaid two interlocked white salt rings visible.",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Funeralring blank crown case",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a round crown display with empty hooks above a thick sloping base. With an unusually pale inner seam and a deep saturated outer color and an inlaid two interlocked white salt rings, side-on facing left.",
+      "opened": "the sloping base revolved, presenting a squat closed box in a deep wedge recess. The blank crown case keeps its finish, base, height and left-facing side view, with an inlaid two interlocked white salt rings visible.",
+      "skills": [
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Funeralring idle carrier",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman in a unbleached linen shoulder wrap, seated on a compact pack with back turned a little. Clothing in unbleached linen with a small fabric patch shaped as two interlocked white salt rings, side-on toward the left.",
+      "opened": "the same seated adult woman offering the folded carrying sash toward the left. The same adult woman keeps the unbleached linen with a small fabric patch shaped as two interlocked white salt rings and the same side-on stance facing left.",
+      "skills": [
+        "Leadership",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Funeralring stooping hoarder",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man crouched on a unbleached linen folded blanket gathering inventory slips, face turned down. Clothing in unbleached linen with a small fabric patch shaped as two interlocked white salt rings, side-on toward the left.",
+      "opened": "the same crouching adult man with the slips dropped and bound wrists visible. The same adult man keeps the unbleached linen with a small fabric patch shaped as two interlocked white salt rings and the same side-on stance facing left.",
+      "skills": [
+        "Roguery",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Funeralring inlay bowl",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "small",
+      "look": "a shallow white tin basin with a thick rough-crusted inlay. With an unusually pale inner seam and a deep saturated outer color and an inlaid two interlocked white salt rings, side-on facing left.",
+      "opened": "one inlay plate lifted and a clean pale hollow underneath. The inlay bowl keeps its finish, base, height and left-facing side view, with an inlaid two interlocked white salt rings visible.",
+      "skills": [
+        "Artistry",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Funeralring tool sash",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "look": "a short unbleached linen sash wound on a solid white tin form. With an unusually pale inner seam and a deep saturated outer color and an inlaid two interlocked white salt rings, side-on facing left.",
+      "opened": "the sash laid over the same form with trade tools in its mesh. The tool sash keeps its finish, base, height and left-facing side view, with an inlaid two interlocked white salt rings visible.",
+      "skills": [
+        "Tailoring",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Funeralring prism journal",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a horn-shaped white tin slipcase with a round stopper. With an unusually pale inner seam and a deep saturated outer color and an inlaid two interlocked white salt rings, side-on facing left.",
+      "opened": "the stopper set alongside with an embroidered folded journal showing. The prism journal keeps its finish, base, height and left-facing side view, with an inlaid two interlocked white salt rings visible.",
+      "skills": [
+        "Lore",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Funeralring recovery stool",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "a three-legged white tin folding stool with a closed padded unbleached linen box on its seat. With an unusually pale inner seam and a deep saturated outer color and an inlaid two interlocked white salt rings, side-on facing left.",
+      "opened": "the padded lid flipped to show soft splints and bandage. The recovery stool keeps its finish, base, height and left-facing side view, with an inlaid two interlocked white salt rings visible.",
+      "skills": [
+        "Doctor",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Funeralring split ceramic drum",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "large",
+      "look": "a large white tin drum deformed by an outward crack on one side. With an unusually pale inner seam and a deep saturated outer color and an inlaid two interlocked white salt rings, side-on facing left.",
+      "opened": "the cracked half detached and lying cradled in its unbroken half. The split ceramic drum keeps its finish, base, height and left-facing side view, with an inlaid two interlocked white salt rings visible.",
+      "skills": [
+        "Athletics",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Funeralring jess clasp keeper",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a narrow scissoring rack whose empty hooks surround a squat unbleached linen bundle of reins. With an unusually pale inner seam and a deep saturated outer color and an inlaid two interlocked white salt rings, side-on facing left.",
+      "opened": "the bundle unrolled around clearly separated leather grips and metal rings. The jess clasp keeper keeps its finish, base, height and left-facing side view, with an inlaid two interlocked white salt rings visible.",
+      "skills": [
+        "Animal Handling",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Funeralring broken pickling hoops",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a squat barrel bowed at the sides with one rusted broken green hoop. With an unusually pale inner seam and a deep saturated outer color and an inlaid two interlocked white salt rings, side-on facing left.",
+      "opened": "the barrel upright with a sound hoop visible on its edge and a capped mouth. The broken pickling hoops keeps its finish, base, height and left-facing side view, with an inlaid two interlocked white salt rings visible.",
+      "skills": [
+        "Cooking",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Funeralring stacked weight stair",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "three broad solid treads stacked above one another in a stand with bent brackets. With an unusually pale inner seam and a deep saturated outer color and an inlaid two interlocked white salt rings, side-on facing left.",
+      "opened": "the stacked treads spread sideways into a broad footed stair. The stacked weight stair keeps its finish, base, height and left-facing side view, with an inlaid two interlocked white salt rings visible.",
+      "skills": [
+        "Athletics",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Funeralring flaking curse tokens",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "small",
+      "look": "a ring of bright white tin tokens hanging on a dark curled footed stand. With an unusually pale inner seam and a deep saturated outer color and an inlaid two interlocked white salt rings, side-on facing left.",
+      "opened": "the ring still suspended within a short hinged cloth guard folded around the tokens. The flaking curse tokens keeps its finish, base, height and left-facing side view, with an inlaid two interlocked white salt rings visible.",
+      "skills": [
+        "Spirit",
+        "Lore"
+      ]
+    }
+  ]
+}

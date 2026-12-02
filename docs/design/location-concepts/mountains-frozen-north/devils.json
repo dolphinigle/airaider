@@ -1,0 +1,333 @@
+{
+  "locationType": "Mountains / Frozen North",
+  "enemy": "Devils",
+  "location": "The red frost lien",
+  "line": "a tiny collections route threading cold bronze toll posts",
+  "signs": "scarlet wax tabs, metal pledge wheels, dark bronze ribbons",
+  "lair": "a red-wax lien pole court wedged beneath scree",
+  "biome": "mountains",
+  "mapLook": "bronze toll posts along a slate escarpment",
+  "lean": 1,
+  "enemies": [
+    "Devils",
+    "Cultists",
+    "Bandits",
+    "Constructs"
+  ],
+  "rooms": [
+    {
+      "name": "Bronze ridge split",
+      "look": "The walking ground is flat dark broken scree, running edge to edge to the bottom. Beyond its far edge, metal wheels tilt against a wedge of slate",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Sickness"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Wax-count shelter",
+      "look": "The walking ground is flat coarse bronze mesh over wood, running edge to edge to the bottom. Beyond its far edge, red seals recede into folded vellum screens",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Tallies closet",
+      "look": "The walking ground is flat frost-grey slate paving, running edge to edge to the bottom. Beyond its far edge, long dowels carry disks in hanging rows",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Silence windrow",
+      "look": "The walking ground is flat dark broken scree, running edge to edge to the bottom. Beyond its far edge, bell-shaped metal cups crown a broad cairn row",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Sickness"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Rimed wax ledge",
+      "look": "The walking ground is flat dark broken scree, running edge to edge to the bottom. Beyond its far edge, grey scree slants beneath a row of frozen red blocks",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Small debtor's bay",
+      "look": "The walking ground is flat coarse bronze mesh over wood, running edge to edge to the bottom. Beyond its far edge, heavy lead wool drapes behind a set of low benches",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Iron pledge cut",
+      "look": "The walking ground is flat dark broken scree, running edge to edge to the bottom. Beyond its far edge, loose rusted brackets lean from a split foundation",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Sickness",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Receipt slot hall",
+      "look": "The walking ground is flat frost-grey slate paving, running edge to edge to the bottom. Beyond its far edge, steel slots narrow into a tall taper in the wall",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Clay compress room",
+      "look": "The walking ground is flat frost-grey slate paving, running edge to edge to the bottom. Beyond its far edge, mottled pots line an inset under a wide brick lintel",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Ledge settlement shelf",
+      "look": "The walking ground is flat coarse bronze mesh over wood, running edge to edge to the bottom. Beyond its far edge, red pins glint through a low gleaming roof",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Lien pole court",
+      "look": "The walking ground is flat dark broken scree, running edge to edge to the bottom. Beyond its far edge, tall scarlet poles lean inward around an empty scree bowl",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Weigh station ring",
+      "look": "The walking ground is flat coarse bronze mesh over wood, running edge to edge to the bottom. Beyond its far edge, a half wheel of bronze bays forms the rear crest",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Frost-tally satchel",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a rigid leather satchel with loose copper disks and rolls of receipt cords",
+      "opened": "the same satchel gaped open with tallies and cords separated",
+      "skills": [
+        "Negotiation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Pleated pledge shell",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a thick brass shell with a sealed hook inside a leather flap",
+      "opened": "the same shell unfolded next to a shut black lootbox",
+      "skills": [
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Snow-wax intaglio",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a small glass intaglio sunk into a red-yellow wax casting block",
+      "opened": "the same block open around the free intaglio",
+      "skills": [
+        "Artistry",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Lien office tea jug",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a pale porcelain jug fitted into a sturdy ice pail",
+      "opened": "the same jug open next to one silver sip cup",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Braced tallies crank",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a bent bronze crank springing loose against its rigid short stand",
+      "opened": "the same crank clasped to its stand with an iron clip",
+      "skills": [
+        "Athletics",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Debit-sleeve form",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a copper mannequin arm with black quilt cuffs",
+      "opened": "the same form bare with both cuffs spread against its foot",
+      "skills": [
+        "Tailoring",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Frost varnish cone",
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a short claw-foot pot with brittle dark varnish swelling at the lip",
+      "opened": "the same pot with its clay cone cover forced down",
+      "skills": [
+        "Alchemy",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Hinged lien cleat",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a freestanding pair of bronze cuffs wedged around a treadle gate",
+      "opened": "the same cuffs slid down so the treadle clears the opening",
+      "skills": [
+        "Athletics",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Discharged lien bearer",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain black hood, face turned aside, sitting low next to a folded receipt box",
+      "opened": "the same folded receipt box on its original spot after the traveller has left",
+      "skills": [
+        "Negotiation",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Toll appraiser left behind",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a plain grey cashmere coat, seated against a stone peg bench with the face turned aside",
+      "opened": "the same adult woman in a plain grey cashmere coat sits side-on with knees drawn up at the same stone peg bench, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Leadership",
+        "Lore"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "locationType": "Caves / Undercity",
+  "enemy": "Catfolk Bazaar",
+  "location": "The thimble tunnels",
+  "line": "a smugglers' bazaar tucked into vertical tailors' galleries",
+  "signs": "silver thimble caps, plum silk bags, brass floor spindles",
+  "lair": "an inverted stair of pink limestone above a weighing nook",
+  "biome": "mountains",
+  "mapLook": "plum market stalls under a pink rock shelf",
+  "lean": 2,
+  "enemies": [
+    "Catfolk Bazaar",
+    "Bandits",
+    "Slavers",
+    "Constructs"
+  ],
+  "rooms": [
+    {
+      "name": "Pink seam aperture",
+      "look": "The walking ground is flat flat pink limestone, running edge to edge to the bottom. Beyond its far edge, a square of daylight falls on a pink rift",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cloth funnel",
+      "look": "The walking ground is flat packed red grit, running edge to edge to the bottom. Beyond its far edge, plum cloth sacks taper into boot-high alcoves",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Spindle deposit shelf",
+      "look": "The walking ground is flat plum-dyed cedar, running edge to edge to the bottom. Beyond its far edge, flat brass disks fill smoked niches",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Thimble cap drywell",
+      "look": "The walking ground is flat plum-dyed cedar, running edge to edge to the bottom. Beyond its far edge, dull cap stacks flank a vertical limestone well",
+      "cover": "indoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Fraying shaft mouth",
+      "look": "The walking ground is flat flat pink limestone, running edge to edge to the bottom. Beyond its far edge, sawn hoist brackets border a dark shaft behind",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Pannier sluice",
+      "look": "The walking ground is flat packed red grit, running edge to edge to the bottom. Beyond its far edge, round reed baskets step behind the edge",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Loose hem bridge",
+      "look": "The walking ground is flat packed red grit, running edge to edge to the bottom. Beyond its far edge, frayed cloth shrouds partly hide a recessed chasm",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sample cuff gallery",
+      "look": "The walking ground is flat plum-dyed cedar, running edge to edge to the bottom. Beyond its far edge, stacks of colored cuffs fill a rear grid",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sewn elbow niche",
+      "look": "The walking ground is flat plum-dyed cedar, running edge to edge to the bottom. Beyond its far edge, spare padded bolsters sit at a pale bench",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Wax cloak floor",
+      "look": "The walking ground is flat plum-dyed cedar, running edge to edge to the bottom. Beyond its far edge, little timber pegs run down the recessed wall",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Inverted stair",
+      "look": "The walking ground is flat packed red grit, running edge to edge to the bottom. Beyond its far edge, an inverted zigzag cuts through the rose limestone",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Overhead wheel court",
+      "look": "The walking ground is flat plum-dyed cedar, running edge to edge to the bottom. Beyond its far edge, six spool wheels frame a shallow well at rear",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Pewter cuff till",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a flat pewter cuff display with stacked trade sleeves and coin squares",
+      "opened": "the same tray laid flat with coin squares gathered in front",
+      "skills": [
+        "Negotiation",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Velvet bobbin barrel",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a slender cloth-coated barrel with a brass seam in its body",
+      "opened": "the same seam open beside a shut dark coffer",
+      "skills": [
+        "Crafting",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Kinked glass needle",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a curved red needle inside a crescent of wax",
+      "opened": "the same needle freed in its crescent-shaped holder",
+      "skills": [
+        "Artistry",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Hem-wrapped hand bath",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a small copper hand bath padded with folded violet gauze",
+      "opened": "the same bath with its lid set down on that gauze",
+      "skills": [
+        "Doctor",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Spring shuttle holder",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a loom foot with a stuck shuttle spanning its standing frame",
+      "opened": "the same shuttle eased into its hooked loop",
+      "skills": [
+        "Crafting",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Tail-guard roll",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a small stand with several cut leather tail guards curled around spools",
+      "opened": "the same guards unfastened and flattened along the stand",
+      "skills": [
+        "Tailoring",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Crusted stitch-salve pot",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a bulbous white pot with crusted foul paste in its throat",
+      "opened": "the same pot sealed below the neck",
+      "skills": [
+        "Alchemy",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Spool-pallet gate",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a thin trellis of vertically locked brass spools on a broad self-standing base",
+      "opened": "the same trellis unlatched and folded back over the base",
+      "skills": [
+        "Athletics",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Thread porter out of a job",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain plum work coat, face turned aside, standing in three-quarter back view with a hand resting on a closed reed shoulder box",
+      "opened": "the same closed reed shoulder box on its original spot after the traveller has left",
+      "skills": [
+        "Tailoring",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Silk lane guide spotted",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a rough grey cloak, seated against a short copper bobbin pole with the face turned aside",
+      "opened": "the same adult man in a rough grey cloak kneels upright at the same short copper bobbin pole, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Leadership",
+        "Intimidation"
+      ]
+    }
+  ]
+}

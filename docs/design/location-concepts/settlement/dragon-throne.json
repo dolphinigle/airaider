@@ -1,0 +1,385 @@
+{
+  "locationType": "Settlement",
+  "enemy": "Dragon Throne",
+  "location": "The red potters' row",
+  "line": "a pottery village with dragon guilds controlling heat and clay quotas",
+  "signs": "kiln triangles, brass tap handles, crimson potter's aprons",
+  "lair": "the roofed guild square where fire priests hang accepted wares in a huge ring",
+  "biome": "volcanic",
+  "mapLook": "rows of terracotta chimneys surrounding a wide red guild apron",
+  "lean": 2,
+  "enemies": [
+    "Dragon Throne",
+    "Constructs",
+    "Golems"
+  ],
+  "rooms": [
+    {
+      "name": "Handle stair",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, triangular red pots stand in pairs on squared racks behind a shallow yard.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Heat cooper",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, angled nested kilns show copper door pulls under a long soot-toned canopy.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Tall jigger",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, flat brass potter dies lie against the shoulders of green tall turning frames.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Broken glaze",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, tipped barrel sections with mixed-color glazed lids gather before a low outdoor wall.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Rectory stoop",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, crimson aprons hang on a row of short bent copper rails under an inn roof.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Narrow water gauge",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, an open porcelain water sleeve is nailed beside rows of mold templates.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Bisque crossing",
+      "look": "The walking ground is tamped red earth, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, flat empty dishes stand in thick stacks around a fall of slotted town bricks.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Imperial cutoffs",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, long racks of discarded pot lips follow the lockstep arches of a roofed side lane.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Brass scuttle yard",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, pot-shaped coal scuttles form an uneven silhouette before red chimneys.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Numbered saggar room",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, gray stoneware cylinders stand three high around a broad packing bench.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Guild circle",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, brass horns support a hanging ring of accepted wares over clay tribute on red benches. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "The firing mast",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, soot-black chimneys angle inward over a ring of metal racks stacked with plated ingots. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Pottery purse roll",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a squat cinnabar wool roll fastened with three scored brass toggles. With clean parallel bands of dye or paint and a painted crimson kiln triangle, side-on facing left.",
+      "opened": "the roll opened to show stitched pockets of coins. The purse roll keeps its finish, base, height and left-facing side view, with a painted crimson kiln triangle visible.",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Pottery pillar basket",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a wide-topped plaited basket that rises above a short leg brace. With clean parallel bands of dye or paint and a painted crimson kiln triangle, side-on facing left.",
+      "opened": "the upper braid slipped down around a closed narrow strongbox. The pillar basket keeps its finish, base, height and left-facing side view, with a painted crimson kiln triangle visible.",
+      "skills": [
+        "Tailoring",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Pottery tired bearer",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman crouching beneath a small scored brass handcart upright on one wheel with head hidden by a cloth veil. Clothing in cinnabar wool with a small fabric patch shaped as crimson kiln triangle, side-on toward the left.",
+      "opened": "the crouched adult woman with one bare hand showing against the same cart at shoulder height. The same adult woman keeps the cinnabar wool with a small fabric patch shaped as crimson kiln triangle and the same side-on stance facing left.",
+      "skills": [
+        "Athletics",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Pottery cornered scrivener",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man seated with a scored brass tablet across their lap, forehead hidden by a cinnabar wool hood. Clothing in cinnabar wool with a small fabric patch shaped as crimson kiln triangle, side-on toward the left.",
+      "opened": "the same seated adult man with the tablet flipped and wrists bound in front. The same adult man keeps the cinnabar wool with a small fabric patch shaped as crimson kiln triangle and the same side-on stance facing left.",
+      "skills": [
+        "Lore",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Pottery rune crystal",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "small",
+      "look": "a forked short crystal with trapped vein markings held upright in a cinnabar wool collar. With clean parallel bands of dye or paint and a painted crimson kiln triangle, side-on facing left.",
+      "opened": "one fork wrapped loosely beside the still-standing crystal. The rune crystal keeps its finish, base, height and left-facing side view, with a painted crimson kiln triangle visible.",
+      "skills": [
+        "Magic",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Pottery provision hamper",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall narrow cinnabar wool hamper with a horizontal scored brass catch. With clean parallel bands of dye or paint and a painted crimson kiln triangle, side-on facing left.",
+      "opened": "the catch open over waxed packets of flour and fruit. The provision hamper keeps its finish, base, height and left-facing side view, with a painted crimson kiln triangle visible.",
+      "skills": [
+        "Cooking",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Pottery boxed telescope",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a square short telescope case wedged into a solid angled scored brass stand. With clean parallel bands of dye or paint and a painted crimson kiln triangle, side-on facing left.",
+      "opened": "the slide cap resting on the stand and a faceted sight gem visible behind. The boxed telescope keeps its finish, base, height and left-facing side view, with a painted crimson kiln triangle visible.",
+      "skills": [
+        "Ranged",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Pottery linen wind flap",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "large",
+      "look": "an upright cinnabar wool three-leg wind screen with one low shelf hidden under its thick roll. With clean parallel bands of dye or paint and a painted crimson kiln triangle, side-on facing left.",
+      "opened": "the roll unfolded across the shelf revealing worn but clean medical dressings. The linen wind flap keeps its finish, base, height and left-facing side view, with a painted crimson kiln triangle visible.",
+      "skills": [
+        "Tailoring",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Pottery splinter hinge",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "a freestanding scored brass shutter with one splintered foot and its panel slanting. With clean parallel bands of dye or paint and a painted crimson kiln triangle, side-on facing left.",
+      "opened": "the panel folded down and supported along its foot. The splinter hinge keeps its finish, base, height and left-facing side view, with a painted crimson kiln triangle visible.",
+      "skills": [
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Pottery rolled oath floor",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a partly rolled cinnabar wool tablet-carpet standing inside a small rigid frame. With clean parallel bands of dye or paint and a painted crimson kiln triangle, side-on facing left.",
+      "opened": "the same tablet-carpet drawn flatter against its frame to show lines of raised silver oaths. The rolled oath floor keeps its finish, base, height and left-facing side view, with a painted crimson kiln triangle visible.",
+      "skills": [
+        "Leadership",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Pottery pitch jar",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "small",
+      "look": "an uncapped scored brass pitcher with hardened purple drips along its lip. With clean parallel bands of dye or paint and a painted crimson kiln triangle, side-on facing left.",
+      "opened": "a fitted scored brass lid sealed over the same marked lip. The pitch jar keeps its finish, base, height and left-facing side view, with a painted crimson kiln triangle visible.",
+      "skills": [
+        "Survival",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Pottery rotating gap drum",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a hollow split drum turned sideways inside a frame with heavy weighted feet. With clean parallel bands of dye or paint and a painted crimson kiln triangle, side-on facing left.",
+      "opened": "the split drum turned to face the left to reveal a wide transverse passage. The rotating gap drum keeps its finish, base, height and left-facing side view, with a painted crimson kiln triangle visible.",
+      "skills": [
+        "Athletics",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Pottery fever textile",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "medium",
+      "look": "a sodden cinnabar wool roll on a narrow scored brass stand, its far end mottled amber. With clean parallel bands of dye or paint and a painted crimson kiln triangle, side-on facing left.",
+      "opened": "the mottled end folded under a fresh tightly tied cover. The fever textile keeps its finish, base, height and left-facing side view, with a painted crimson kiln triangle visible.",
+      "skills": [
+        "Doctor",
+        "Survival"
+      ]
+    }
+  ]
+}

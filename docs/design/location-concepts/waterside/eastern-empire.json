@@ -1,0 +1,333 @@
+{
+  "locationType": "Waterside",
+  "enemy": "Eastern Empire",
+  "location": "The mirror-paddy locks",
+  "line": "a chain of wet rice gates regulating a ferry causeway",
+  "signs": "reed tally collars, white rice ferrules, indigo sluice ladders",
+  "lair": "a tiered ferry house on white piers reflected in three flooded dykes",
+  "biome": "riverlands",
+  "mapLook": "a ferry pavilion striped with green paddies and white piers",
+  "lean": 2,
+  "enemies": [
+    "Eastern Empire",
+    "Soldiers",
+    "Plants",
+    "Mermen"
+  ],
+  "rooms": [
+    {
+      "name": "Paddy board junction",
+      "look": "The walking ground is flat dry tamped reed matting, running edge to edge to the bottom. Beyond its far edge, white rice ferrules cap lines of short bed dividers",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Sickness"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sluice counter awning",
+      "look": "The walking ground is flat flat indigo-washed pine, running edge to edge to the bottom. Beyond its far edge, indigo flags shelter a rack of ox wooden yokes",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Reed-weight shed",
+      "look": "The walking ground is flat broad worn river brick, running edge to edge to the bottom. Beyond its far edge, bent collars stack under a neat arched rice window",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Ferry float screen",
+      "look": "The walking ground is flat flat indigo-washed pine, running edge to edge to the bottom. Beyond its far edge, dry orange reeds shine against a pair of reed screens at the back",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Sickness"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Mud lock ridge",
+      "look": "The walking ground is flat dry tamped reed matting, running edge to edge to the bottom. Beyond its far edge, stepped earthen dams terrace a square milk-brown pond",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Pale rice crossing",
+      "look": "The walking ground is flat dry tamped reed matting, running edge to edge to the bottom. Beyond its far edge, white scoops stand below rows of wheatlike waving rice",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Broken lock garden",
+      "look": "The walking ground is flat dry tamped reed matting, running edge to edge to the bottom. Beyond its far edge, a tipped blue sluice wheel hangs above still water and broad lilies",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Sickness",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Ferry clerk pocket",
+      "look": "The walking ground is flat broad worn river brick, running edge to edge to the bottom. Beyond its far edge, a round paper window lights up a waist-high wrung tile rail",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Clean coir stand",
+      "look": "The walking ground is flat flat indigo-washed pine, running edge to edge to the bottom. Beyond its far edge, flax mats curl at the far edge under a narrow blue roof",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Gate brace vestibule",
+      "look": "The walking ground is flat broad worn river brick, running edge to edge to the bottom. Beyond its far edge, loops of dry rope hang over the railing of a high dock door",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Mirror-paddy house",
+      "look": "The walking ground is flat dry tamped reed matting, running edge to edge to the bottom. Beyond its far edge, tiers of ferry house windows mirror in three dykes across a white pier",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "White-riser exchange",
+      "look": "The walking ground is flat flat indigo-washed pine, running edge to edge to the bottom. Beyond its far edge, an unfolded indigo silk awning fills a giant roof opening framed by tiled eaves",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Rice boll tender bowl",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a filled coir spoon dish with bundles of glossy rice and punched cast coins",
+      "opened": "the white rice left in the dish and the punched coins piled in a little well",
+      "skills": [
+        "Cooking",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Ferry knot tray",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a flat rectangular reed tray with an elaborate sealed knot",
+      "opened": "the white knot peeled from one corner beside a closed cinnabar box",
+      "skills": [
+        "Roguery",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Dyke-seal tile",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a wet jade line seal pressed into a square clay irrigation gauge",
+      "opened": "the seal resting raised in one corner exposing a clean white clay relief",
+      "skills": [
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Painted spill flask",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a long-beaked white porcelain flask clipped onto a boiled rice heating sling",
+      "opened": "the heating sling flattened next to the plugged-off white beak",
+      "skills": [
+        "Doctor",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Broken sluice gear cap",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a blue wooden plug on a lightly sprung ramp of reed hinges",
+      "opened": "the plug seated flat with the ramp back on level stops",
+      "skills": [
+        "Melee",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Ferry votary's pass belt",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a cedar spatula wearing a creased spine support and reed tally sash",
+      "opened": "the decorated support opened and ready to fit at the right of the spatula",
+      "skills": [
+        "Tailoring",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Black paddy-grain flask",
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a dirty brown flask of crushed watery pale grain and pitch",
+      "opened": "the flask choked with fresh pale cotton in its tall neck",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Rice-sluice foot bridgelet",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a portable waist-high scaffolding section hung with two close-set indigo spars",
+      "opened": "the nearest spar held high by a hooked white rice ferrule",
+      "skills": [
+        "Athletics",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Paddy ferry caller tucking in cuffs",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain blue linen work wrap, face turned aside, kneeling to tie up a shallow painted reed tray",
+      "opened": "the same shallow painted reed tray on its original spot after the traveller has left",
+      "skills": [
+        "Leadership",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Water bailiff staying near the ledger",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a plain oyster-colored clerk's coat, seated against a tied slate book stand with the face turned aside",
+      "opened": "the same adult woman in a plain oyster-colored clerk's coat sits cross-legged at the same tied slate book stand, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Lore"
+      ]
+    }
+  ]
+}

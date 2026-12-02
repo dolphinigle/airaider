@@ -1,0 +1,385 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Eastern Empire",
+  "location": "The ink river temple",
+  "line": "an imperial temple makes water maps for physicians and supplicants",
+  "signs": "black ink sluices, blue paper fans, porcelain reed palettes",
+  "lair": "a broad rain pavilion containing an ink-dark map table shaped like a river's watershed",
+  "biome": "riverlands",
+  "mapLook": "long blue paper roofs and ink-black miniature tributaries over pale ground",
+  "lean": 2,
+  "enemies": [
+    "Eastern Empire",
+    "Spirits",
+    "Elven Woods"
+  ],
+  "rooms": [
+    {
+      "name": "Black confluence posts",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, tall double tubes form two angled bands feeding into a single porcelain sample bowl.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Fan basket veranda",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, paper fans hang upright from short pointed blue poles across a broad roof.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Long ink breaks",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, brick niche shelves hold rough bowls in black and deep blue descending steps.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Small sluice pattern",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, round white lips align diagonally into a vase set behind a series of rear trim stones.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Consultation eaves",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, clean tablets are hung by their sides at three positions on a wide wooden board.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Shelves for reed marks",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a row of broad porcelain reeds stands shoulder high at the end of a blue reading room.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Dried brush stand",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, rake-shaped brush holds lean gently outward along the river-facing altar wall.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Basin lecture porch",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, flat white porcelain reed palettes fill a line of writing ledges under cloth.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Sandbar model yard",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a set of square white basins contains arrangement after arrangement of glazed river bars.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Dam postcard hall",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, many carved miniature dams rest upright against the rim of a gray stone map cabinet.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Watershed table",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a river-shaped ink map table fills the high rain pavilion with a dark rim of map gifts and lidded medicine chests. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "River mouth lectern",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, split porcelain arms bear a white river mouth model over rolled drawings and blue tribute racks. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Inkdelta four-lid candlestick",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a squat unlit blue cloisonné candlestick with four brush caps behind it. With thin gilt or ivory ornamental edges and an embossed black handpainted river fork, side-on facing left.",
+      "opened": "its front cap hinged up around two copper coins. The four-lid candlestick keeps its finish, base, height and left-facing side view, with an embossed black handpainted river fork visible.",
+      "skills": [
+        "Smithing",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Inkdelta travel valise",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a bowed blue cotton valise with two rigid blue cloisonné ribs. With thin gilt or ivory ornamental edges and an embossed black handpainted river fork, side-on facing left.",
+      "opened": "its ribs parted around a small closed case. The travel valise keeps its finish, base, height and left-facing side view, with an embossed black handpainted river fork visible.",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Inkdelta unhoused cook",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man in a long blue cotton apron seated cross-legged behind a closed copper cooking pot facing left. Clothing in blue cotton with a small fabric patch shaped as black handpainted river fork, side-on toward the left.",
+      "opened": "the adult man lifting the pot cover to show a clean inside and offering it with a palm up. The same adult man keeps the blue cotton with a small fabric patch shaped as black handpainted river fork and the same side-on stance facing left.",
+      "skills": [
+        "Cooking",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Inkdelta route spy turned over",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman squatting with back three-quarters turned and one hand holding a small marked mirror. Clothing in blue cotton with a small fabric patch shaped as black handpainted river fork, side-on toward the left.",
+      "opened": "the squatting adult woman with the small mirror set beside a wrist tie in front. The same adult woman keeps the blue cotton with a small fabric patch shaped as black handpainted river fork and the same side-on stance facing left.",
+      "skills": [
+        "Roguery",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Inkdelta tallow wood slab",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "an overripe slab of blue cloisonné with silky bands piled atop each other on a shallow trestle. With thin gilt or ivory ornamental edges and an embossed black handpainted river fork, side-on facing left.",
+      "opened": "the upper band lifted to show a bright stable vessel-grade sheet. The tallow wood slab keeps its finish, base, height and left-facing side view, with an embossed black handpainted river fork visible.",
+      "skills": [
+        "Alchemy",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Inkdelta freight panniers",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a paired set of tall blue cotton panniers connected by a low blue cloisonné yoke. With thin gilt or ivory ornamental edges and an embossed black handpainted river fork, side-on facing left.",
+      "opened": "one side flap loose over neatly bundled inspection scrolls. The freight panniers keeps its finish, base, height and left-facing side view, with an embossed black handpainted river fork visible.",
+      "skills": [
+        "Animal Handling",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Inkdelta armorer trophy study",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a layered blue cloisonné display resembling a bent arm and palm. With thin gilt or ivory ornamental edges and an embossed black handpainted river fork, side-on facing left.",
+      "opened": "the palm opened like a lid to release a small sound grip charm. The armorer trophy study keeps its finish, base, height and left-facing side view, with an embossed black handpainted river fork visible.",
+      "skills": [
+        "Melee",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Inkdelta salve wheel",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "small",
+      "look": "a capped disk of blue cloisonné with small numbered tabs. With thin gilt or ivory ornamental edges and an embossed black handpainted river fork, side-on facing left.",
+      "opened": "the tab rolled around to present a fresh layer of pale ointment. The salve wheel keeps its finish, base, height and left-facing side view, with an embossed black handpainted river fork visible.",
+      "skills": [
+        "Alchemy",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Inkdelta sagging jar stand",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "large",
+      "look": "a short blue cloisonné cart with its clay jars wedged together on the slumped high side. With thin gilt or ivory ornamental edges and an embossed black handpainted river fork, side-on facing left.",
+      "opened": "the jars packed side to side along the level lower shelves. The sagging jar stand keeps its finish, base, height and left-facing side view, with an embossed black handpainted river fork visible.",
+      "skills": [
+        "Athletics",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Inkdelta oil ram",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "small",
+      "look": "a ram-shaped blue cloisonné flask with a braided blue cotton cover. With thin gilt or ivory ornamental edges and an embossed black handpainted river fork, side-on facing left.",
+      "opened": "the braid slid back from a clean applicator and a ring of oil wells. The oil ram keeps its finish, base, height and left-facing side view, with an embossed black handpainted river fork visible.",
+      "skills": [
+        "Melee",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Inkdelta mold net yoke",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "large",
+      "look": "a high light wooden yoke stretched by a layered green-gray net. With thin gilt or ivory ornamental edges and an embossed black handpainted river fork, side-on facing left.",
+      "opened": "the net rolled tightly against one arm with the other arm bare. The mold net yoke keeps its finish, base, height and left-facing side view, with an embossed black handpainted river fork visible.",
+      "skills": [
+        "Nature",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Inkdelta turning screen",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "an upright blue cotton screen held closed by a thick blue cloisonné gate spindle. With thin gilt or ivory ornamental edges and an embossed black handpainted river fork, side-on facing left.",
+      "opened": "the frame rotated about the spindle to open the leftward way. The turning screen keeps its finish, base, height and left-facing side view, with an embossed black handpainted river fork visible.",
+      "skills": [
+        "Tailoring",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Inkdelta mottled whitecap",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "small",
+      "look": "a bell fungus with lurid stripes set in a low blue cloisonné display cutout opposite a wax cup. With thin gilt or ivory ornamental edges and an embossed black handpainted river fork, side-on facing left.",
+      "opened": "the same fungus fully capped by the inverted wax cup. The mottled whitecap keeps its finish, base, height and left-facing side view, with an embossed black handpainted river fork visible.",
+      "skills": [
+        "Nature",
+        "Doctor"
+      ]
+    }
+  ]
+}

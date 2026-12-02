@@ -1,0 +1,386 @@
+{
+  "locationType": "Stronghold",
+  "enemy": "Dragon Throne",
+  "location": "The brass tooth redoubt",
+  "line": "dragon wardens command a squat industrial fort where fortifications double as casting molds",
+  "signs": "brass dentil-shaped hoard walls, quench hoods, red lap seams",
+  "lair": "a brass-toothed throne gantry backed by old ingot plaques",
+  "biome": "volcanic",
+  "mapLook": "crenellated brass keep sitting low in a black volcanic hollow",
+  "lean": 3,
+  "enemies": [
+    "Dragon Throne",
+    "Dragons",
+    "Constructs",
+    "Soldiers"
+  ],
+  "rooms": [
+    {
+      "name": "Swarf guard lane",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, smooth low brass dentils alternate with deep dark spaces under a pair of basalt towers.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Quenched blades",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, broad blunt blade forms sit in crimson painted cooling slots beneath a pitched metal cover.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Mold brace passage",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, staggered cast-iron bolts join the wall ribs behind blocks of unused plinths.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Pincer apron",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, immense forked tong arms rise behind the redoubt wall sockets.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Pipework",
+      "look": "The walking ground is seamless cold iron plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, rows of flattened hexagonal metal tubes climb toward low ribs under a sheet-metal roof.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Porous baffle room",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, stacked brass honeycomb sections face the squared opening to a black chamber.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Cutter's gate",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a roofless sequence of rising red lap seams borders a large shadowy buttress.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Rivet treads",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, carved rectangular molds open side-on along a covered red control booth.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Sinkwell plugs",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, tall-headed brass plugs stand in oblong racks on the sheltered side of the outer wall.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Ingot assay",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, geometric metal samples fill low wide shelves below an inverted copper balance.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Tooth throne gantry",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, squared brass teeth across a heavy throne beam hang over racks of graded ingots. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Hollow anvil",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a giant casting anvil opens like a two-leaf shell above plated gear and stamped storage jars. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Dentil sealed thimble",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a wide scored brass counting cup with a flat painted thumb cap. With thick and dark reinforced edges and a riveted red-edged square brass tooth, side-on facing left.",
+      "opened": "the cap slid sideways, exposing nested coins. The sealed thimble keeps its finish, base, height and left-facing side view, with a riveted red-edged square brass tooth visible.",
+      "skills": [
+        "Roguery",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Dentil lashing pump",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a squat scored brass pump dummy leaning against a bundle of thick cinnabar wool. With thick and dark reinforced edges and a riveted red-edged square brass tooth, side-on facing left.",
+      "opened": "its shell swung left from the stand to reveal a closed box still strapped inside. The lashing pump keeps its finish, base, height and left-facing side view, with a riveted red-edged square brass tooth visible.",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Dentil tender outside the shrine",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man leaning on a plain one-footed lectern in a plain robe with head turned away. Clothing in cinnabar wool with a small fabric patch shaped as red-edged square brass tooth, side-on toward the left.",
+      "opened": "the adult man turning toward the left, offering a folded tabard from the lectern. The same adult man keeps the cinnabar wool with a small fabric patch shaped as red-edged square brass tooth and the same side-on stance facing left.",
+      "skills": [
+        "Spirit",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Dentil defeated handler",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman kneeling with back three-quarters turned, in a broad cinnabar wool shoulder cape. Clothing in cinnabar wool with a small fabric patch shaped as red-edged square brass tooth, side-on toward the left.",
+      "opened": "the same kneeling adult woman holding bound wrists low in front. The same adult woman keeps the cinnabar wool with a small fabric patch shaped as red-edged square brass tooth and the same side-on stance facing left.",
+      "skills": [
+        "Animal Handling",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Dentil skinned plate",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a series of gnarled bark slabs set upright inside a scored brass square rim. With thick and dark reinforced edges and a riveted red-edged square brass tooth, side-on facing left.",
+      "opened": "one bark slab peeled to show a sound layer of metal-blue wood. The skinned plate keeps its finish, base, height and left-facing side view, with a riveted red-edged square brass tooth visible.",
+      "skills": [
+        "Nature",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Dentil stock trug",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a long scored brass trug covered by a tightly drawn cinnabar wool wrap. With thick and dark reinforced edges and a riveted red-edged square brass tooth, side-on facing left.",
+      "opened": "the wrap rolled at the side, showing stacks of fired ingots. The stock trug keeps its finish, base, height and left-facing side view, with a riveted red-edged square brass tooth visible.",
+      "skills": [
+        "Negotiation",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Dentil script tile fan",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a stiff fanned assembly of pale tiles joined by a narrow scored brass spine. With thick and dark reinforced edges and a riveted red-edged square brass tooth, side-on facing left.",
+      "opened": "two tiles flipped backward to uncover a tightly bound miniature ritual book. The script tile fan keeps its finish, base, height and left-facing side view, with a riveted red-edged square brass tooth visible.",
+      "skills": [
+        "Lore",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Dentil herb press",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high scored brass mortar set in a square standing rack with folded cinnabar wool cloths. With thick and dark reinforced edges and a riveted red-edged square brass tooth, side-on facing left.",
+      "opened": "the pestle on its rest beside green dressing in the exposed bowl. The herb press keeps its finish, base, height and left-facing side view, with a riveted red-edged square brass tooth visible.",
+      "skills": [
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Dentil sharp fan",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "an open fan of chipped scored brass vanes in a low turning cradle. With thick and dark reinforced edges and a riveted red-edged square brass tooth, side-on facing left.",
+      "opened": "the fan folded into a narrow stack with the sharp edges enclosed. The sharp fan keeps its finish, base, height and left-facing side view, with a riveted red-edged square brass tooth visible.",
+      "skills": [
+        "Ranged",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Dentil brazen ration box",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a slightly hinged copper ration oven with a wide round blank lid. With thick and dark reinforced edges and a riveted red-edged square brass tooth, side-on facing left.",
+      "opened": "the round lid propped open above four separate squares of food wrapped in bright cloth. The brazen ration box keeps its finish, base, height and left-facing side view, with a riveted red-edged square brass tooth visible.",
+      "skills": [
+        "Cooking",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Dentil mildewed curtain",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "large",
+      "look": "a bent scored brass clothes horse with a limp spotted cinnabar wool panel. With thick and dark reinforced edges and a riveted red-edged square brass tooth, side-on facing left.",
+      "opened": "the panel folded and tied into a separate tight bundle on its crossbar. The mildewed curtain keeps its finish, base, height and left-facing side view, with a riveted red-edged square brass tooth visible.",
+      "skills": [
+        "Tailoring",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Dentil collapsible lattice wicket",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a coarse diamond lattice joined to two tall levered arms and a short base. With thick and dark reinforced edges and a riveted red-edged square brass tooth, side-on facing left.",
+      "opened": "the diamond lattice collapsed accordion-fashion around one arm. The collapsible lattice wicket keeps its finish, base, height and left-facing side view, with a riveted red-edged square brass tooth visible.",
+      "skills": [
+        "Roguery",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Dentil shuttered fever jar",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall angular scored brass jar with dark glass inserts and a short loop of ragged cinnabar wool. With thick and dark reinforced edges and a riveted red-edged square brass tooth, side-on facing left.",
+      "opened": "the dark inserts slid shut with the now-rolled cinnabar wool loop tucked into its cleft. The shuttered fever jar keeps its finish, base, height and left-facing side view, with a riveted red-edged square brass tooth visible.",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    }
+  ]
+}

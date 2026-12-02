@@ -1,0 +1,333 @@
+{
+  "locationType": "Caves / Undercity",
+  "enemy": "Northern Jarldom",
+  "location": "The whalebone cold dock",
+  "line": "a tide cave vault turned into a winter longboat store",
+  "signs": "whalebone ribs, fresh winter pitch, low pine sledges",
+  "lair": "a beached longboat cradle under reflected ice",
+  "biome": "waterside",
+  "mapLook": "ice-dark cave mouth with whalebone braces",
+  "lean": 2,
+  "enemies": [
+    "Northern Jarldom",
+    "Mermen",
+    "Wolfkin Tribes",
+    "Bandits"
+  ],
+  "rooms": [
+    {
+      "name": "Wide cold mouth",
+      "look": "The walking ground is flat blue crushed ice, running edge to edge to the bottom. Beyond its far edge, left slate ribs form a wedge around ice",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Pine sled crate recess",
+      "look": "The walking ground is flat wide pine slats, running edge to edge to the bottom. Beyond its far edge, bottom light catches rows of pale sled tips",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Winter pitch shelves",
+      "look": "The walking ground is flat flat black slate blocks, running edge to edge to the bottom. Beyond its far edge, narrow tubs stack behind thick plank braces",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Low bone anchor",
+      "look": "The walking ground is flat wide pine slats, running edge to edge to the bottom. Beyond its far edge, a long rib turns down over a tall stone lip",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Thaw slide",
+      "look": "The walking ground is flat blue crushed ice, running edge to edge to the bottom. Beyond its far edge, a blue ice shape hangs beyond a distant set of posts",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Short sled pull bay",
+      "look": "The walking ground is flat wide pine slats, running edge to edge to the bottom. Beyond its far edge, pale cut hooks align at the far side",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Broken hull ledge",
+      "look": "The walking ground is flat flat black slate blocks, running edge to edge to the bottom. Beyond its far edge, empty rib stands bunch up around a black pool",
+      "cover": "indoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Pitch cork screen",
+      "look": "The walking ground is flat flat black slate blocks, running edge to edge to the bottom. Beyond its far edge, older tiny corks poke out through salt-white shelves",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Grey horn rest",
+      "look": "The walking ground is flat flat black slate blocks, running edge to edge to the bottom. Beyond its far edge, low folded sheep blankets lie in the rear",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Strapping bench",
+      "look": "The walking ground is flat wide pine slats, running edge to edge to the bottom. Beyond its far edge, whalebone stretcher hooks stand in pairs at the far edge",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Longboat winter cradle",
+      "look": "The walking ground is flat flat black slate blocks, running edge to edge to the bottom. Beyond its far edge, an enormous upturned longboat fits inside pale bone ribs",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Dock mouth bowl",
+      "look": "The walking ground is flat wide pine slats, running edge to edge to the bottom. Beyond its far edge, raw ice curves over short wooden bleachers",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Whalebone tally rider",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a portable curved bone with small cuts holding sealed pitch and copper tallies",
+      "opened": "the same bone lowered flat with saved tallies in front of its stock",
+      "skills": [
+        "Survival",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Sealed skid toe box",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a caulked pale wooden cubby with a strap over a snowy hinge",
+      "opened": "the same cubby unstrapped beside a still-closed blue coffer",
+      "skills": [
+        "Crafting",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Orca ring spindle",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a mother-of-pearl sail tie ring set in a bleached bone holder",
+      "opened": "the same ring turned toward the left on its opened holder",
+      "skills": [
+        "Artistry",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Salted broth cup",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a blackened soup cup in a small yellow wool cradle",
+      "opened": "the same soup cup open with its polished wooden spoon set by the cradle",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Winter bone roller",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a blocky roller sprung out against its broad wooden footing",
+      "opened": "the same roller strapped down against the footing",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Stiff sled-cord fitting",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a short wool boot form wearing pale rigid boarding guards",
+      "opened": "the same guards laid out loose by the wooden boots",
+      "skills": [
+        "Tailoring",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Foul pitch overflow",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a low under-rim bucket holding black waste pitch and heavy grey flecks",
+      "opened": "the same bucket capped with a wide cover board",
+      "skills": [
+        "Alchemy",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Sled rail plate",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a bent pine grate locked in the footholds of a freestanding grey frame",
+      "opened": "the same grate lifted into a diagonal brace and off the opening",
+      "skills": [
+        "Smithing",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Dock sled hand packing",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain grey shearling coat, face turned aside, sitting low next to a horn-lined strap case",
+      "opened": "the same horn-lined strap case on its original spot after the traveller has left",
+      "skills": [
+        "Survival",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Hull keeper at an empty sled",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a plain dark blue coat, seated against a palm-sized bone pulley with the face turned aside",
+      "opened": "the same adult woman in a plain dark blue coat sits side-on with knees drawn up at the same palm-sized bone pulley, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Leadership"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "locationType": "Ruins",
+  "enemy": "Northern Jarldom",
+  "location": "The burnt moot ship",
+  "line": "jarldom crews convene inside the beached wreck of an ancient assembly ship",
+  "signs": "carbonized ribs, whale-rib benches, blue moot pennons",
+  "lair": "the raked prow with a rebuilt stone voting ring at its back",
+  "biome": "tundra",
+  "mapLook": "a burnt clinker hull with three bleached uprights on white ground",
+  "lean": 2,
+  "enemies": [
+    "Northern Jarldom",
+    "Ghosts",
+    "Tribesmen",
+    "Southern Isles"
+  ],
+  "rooms": [
+    {
+      "name": "Bilge spurs",
+      "look": "The walking ground is leveled snow crust, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, giant charred wooden hooks stand upright along the exposed half of the hull.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Pinned oath board",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, rows of blank verdict tokens line a reconstructed roof beam.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Stored rudder",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, the thick black rudder leans inside a store of white steering tillers.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Salted ribs",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, rough charred ribs curve overhead in broken arches between the path and the sky.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Whale seat",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two pale whale bones lean together under a low roof of ship planks.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Black clinker room",
+      "look": "The walking ground is leveled snow crust, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, overlapping dark hull plates form most of the windowed rear wall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Trestle wake",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, wheeled ship supports stand tilted far behind an exposed line of pale stone.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Furling loft",
+      "look": "The walking ground is weathered oak planks, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, long packed sail rolls lie on raised poles under a gray wool shade.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Shattered tiller",
+      "look": "The walking ground is leveled snow crust, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a wide knotty blade stands among broken barrel rings on the bright snow.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Scrimshaw hold",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, carvings of fishermen fill bone bands along a plain squared chamber.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Vote prow",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a stone voting ring stands at the raked bow with bundled axes and horn chits on its benches. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Windward verdict",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, nine hooped judgment stones stand below a reconstructed stern post dripping old rope. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Keel woven till",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a triangular felted gray wool market sling pinned across a narrow beam stand. With scuffed edges and patchy gray patina and a chipped charred white ship rib, side-on facing left.",
+      "opened": "its upper edge unpinned with coin packets caught in the sagging sling. The woven till keeps its finish, base, height and left-facing side view, with a chipped charred white ship rib visible.",
+      "skills": [
+        "Tailoring",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Keel travel valise",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a bowed felted gray wool valise with two rigid tarred silverwood ribs. With scuffed edges and patchy gray patina and a chipped charred white ship rib, side-on facing left.",
+      "opened": "its ribs parted around a small closed case. The travel valise keeps its finish, base, height and left-facing side view, with a chipped charred white ship rib visible.",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Keel tired bearer",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man crouching beneath a small tarred silverwood handcart upright on one wheel with head hidden by a cloth veil. Clothing in felted gray wool with a small fabric patch shaped as charred white ship rib, side-on toward the left.",
+      "opened": "the crouched adult man with one bare hand showing against the same cart at shoulder height. The same adult man keeps the felted gray wool with a small fabric patch shaped as charred white ship rib and the same side-on stance facing left.",
+      "skills": [
+        "Athletics",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Keel separated keeper",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman kneeling and bent forward over one side of a standing tarred silverwood basket. Clothing in felted gray wool with a small fabric patch shaped as charred white ship rib, side-on toward the left.",
+      "opened": "the kneeling adult woman with the basket turned aside and wrists tied over their closed coat. The same adult woman keeps the felted gray wool with a small fabric patch shaped as charred white ship rib and the same side-on stance facing left.",
+      "skills": [
+        "Athletics",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Keel salt dendrite",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a forked salt specimen pressed into a short tarred silverwood frame. With scuffed edges and patchy gray patina and a chipped charred white ship rib, side-on facing left.",
+      "opened": "one prismatic fork missing and the fracture clean. The salt dendrite keeps its finish, base, height and left-facing side view, with a chipped charred white ship rib visible.",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Keel stock trug",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a long tarred silverwood trug covered by a tightly drawn felted gray wool wrap. With scuffed edges and patchy gray patina and a chipped charred white ship rib, side-on facing left.",
+      "opened": "the wrap rolled at the side, showing stacks of scrimshaw stock. The stock trug keeps its finish, base, height and left-facing side view, with a chipped charred white ship rib visible.",
+      "skills": [
+        "Negotiation",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Keel ring of ampoules",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a tall felted gray wool sleeve stretched over six glass cylinders on a stand. With scuffed edges and patchy gray patina and a chipped charred white ship rib, side-on facing left.",
+      "opened": "the sleeve laced down to reveal a single crystal vial in the center. The ring of ampoules keeps its finish, base, height and left-facing side view, with a chipped charred white ship rib visible.",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Keel recovery stool",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "a three-legged tarred silverwood folding stool with a closed padded felted gray wool box on its seat. With scuffed edges and patchy gray patina and a chipped charred white ship rib, side-on facing left.",
+      "opened": "the padded lid flipped to show soft splints and bandage. The recovery stool keeps its finish, base, height and left-facing side view, with a chipped charred white ship rib visible.",
+      "skills": [
+        "Doctor",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Keel brittle spool",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall tarred silverwood reel sagging under sheets with sharp chipped edges. With scuffed edges and patchy gray patina and a chipped charred white ship rib, side-on facing left.",
+      "opened": "the loose sheets folded against the frame under an intact band. The brittle spool keeps its finish, base, height and left-facing side view, with a chipped charred white ship rib visible.",
+      "skills": [
+        "Smithing",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Keel brazen ration box",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a slightly hinged copper ration oven with a wide round blank lid. With scuffed edges and patchy gray patina and a chipped charred white ship rib, side-on facing left.",
+      "opened": "the round lid propped open above four separate squares of food wrapped in bright cloth. The brazen ration box keeps its finish, base, height and left-facing side view, with a chipped charred white ship rib visible.",
+      "skills": [
+        "Cooking",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Keel dry bitter sponge",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "small",
+      "look": "a blackened sponge-like lump in a flat tarred silverwood bowl wearing a fine open ring. With scuffed edges and patchy gray patina and a chipped charred white ship rib, side-on facing left.",
+      "opened": "the fine ring lowered with a damp cloth lying flat over the lump. The dry bitter sponge keeps its finish, base, height and left-facing side view, with a chipped charred white ship rib visible.",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Keel turning screen",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "an upright felted gray wool screen held closed by a thick tarred silverwood gate spindle. With scuffed edges and patchy gray patina and a chipped charred white ship rib, side-on facing left.",
+      "opened": "the frame rotated about the spindle to open the leftward way. The turning screen keeps its finish, base, height and left-facing side view, with a chipped charred white ship rib visible.",
+      "skills": [
+        "Tailoring",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Keel splitting cinch",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "medium",
+      "look": "a ragged felted gray wool harness wrapped around a stripped tarred silverwood saddle form. With scuffed edges and patchy gray patina and a chipped charred white ship rib, side-on facing left.",
+      "opened": "the same harness folded under a smooth felted gray wool cover on the saddle form. The splitting cinch keeps its finish, base, height and left-facing side view, with a chipped charred white ship rib visible.",
+      "skills": [
+        "Tailoring",
+        "Animal Handling"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Golems",
+  "location": "The quiet mold temple",
+  "line": "golems tend smooth casting patterns as if they were ancestral relics",
+  "signs": "paired ceramic casting halves, chalk seam marks, hollow kneeling stools",
+  "lair": "a pale chamber with a suspended negative mold of enormous fingers",
+  "biome": "desert",
+  "mapLook": "six white ceramic temple vaults surrounding a missing central cast",
+  "lean": 2,
+  "enemies": [
+    "Golems",
+    "Constructs",
+    "Gargoyles"
+  ],
+  "rooms": [
+    {
+      "name": "Bivalve gate",
+      "look": "The walking ground is broad sandstone tiles, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, multiple circular ceramic disk halves point out of the backs of upright clay blocks.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Fitting shelf porch",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, white objects with paired hollow halves sit on low rails beneath a squared low roof.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Temple of rings",
+      "look": "The walking ground is level bone-white terrazzo, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, polished ceramic lip shapes overlap in white on gray grit within a narrow interior wall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Cut template edge",
+      "look": "The walking ground is packed fine sand, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, stone templates fit in high arcs around an unroofed bench of smooth white clay.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Ghost of the lip",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, tooled half bowls hang from an open lattice shelter over shaped blank patterns.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Hollow domes",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, six drilled ceramic domes line the back of a white hall open along its top.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Slip labels court",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, chalk seam marks fly through raised pale blocks like bent bars.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Patched ear molds",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, four broad ceramic covers rest in an uneven line under a narrower stone slab.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Grit assembly row",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, small half-mold stones stand deliberately open on an outdoor bench below two short watch posts.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Retired pour slot",
+      "look": "The walking ground is seamless cold iron plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, worn hinged ceramic scoops are suspended inside a chamber paneled with black iron.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Negative finger apse",
+      "look": "The walking ground is level bone-white terrazzo, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, the negative mold of giant fingers floats above the chamber's chests of attributed casting relics. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Empty thumb temple",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, wide bas-relief thumbs are clustered on a tilted tower over wrapped ancestral patterns. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Negative tip drum",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a flattened patched ceramic change drum standing on a short stand. With thin gilt or ivory ornamental edges and an embossed white oval and its hollow mate, side-on facing left.",
+      "opened": "the hatch on its flat end raised over stacks of coins. The tip drum keeps its finish, base, height and left-facing side view, with an embossed white oval and its hollow mate visible.",
+      "skills": [
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Negative blank crown case",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a round crown display with empty hooks above a thick sloping base. With thin gilt or ivory ornamental edges and an embossed white oval and its hollow mate, side-on facing left.",
+      "opened": "the sloping base revolved, presenting a squat closed box in a deep wedge recess. The blank crown case keeps its finish, base, height and left-facing side view, with an embossed white oval and its hollow mate visible.",
+      "skills": [
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Negative unhorsed drover",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a tall adult man in a hooked broad flax webbing cape standing behind a small rolled saddle with their face turned away. Clothing in broad flax webbing with a small fabric patch shaped as white oval and its hollow mate, side-on toward the left.",
+      "opened": "the standing adult man passing a loose fold of reins over the same saddle. The same adult man keeps the broad flax webbing with a small fabric patch shaped as white oval and its hollow mate and the same side-on stance facing left.",
+      "skills": [
+        "Animal Handling",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Negative separated keeper",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman kneeling and bent forward over one side of a standing patched ceramic basket. Clothing in broad flax webbing with a small fabric patch shaped as white oval and its hollow mate, side-on toward the left.",
+      "opened": "the kneeling adult woman with the basket turned aside and wrists tied over their closed coat. The same adult woman keeps the broad flax webbing with a small fabric patch shaped as white oval and its hollow mate and the same side-on stance facing left.",
+      "skills": [
+        "Athletics",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Negative compressed fiber",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a long upright press cake bound in broad flax webbing with precious fibers showing at both ends. With thin gilt or ivory ornamental edges and an embossed white oval and its hollow mate, side-on facing left.",
+      "opened": "one section sliced away, with bound fibers exposed in cross section. The compressed fiber keeps its finish, base, height and left-facing side view, with an embossed white oval and its hollow mate visible.",
+      "skills": [
+        "Tailoring",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Negative cut grain bowl",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a long patched ceramic bowl with one half split into measuring sections and bound shut. With thin gilt or ivory ornamental edges and an embossed white oval and its hollow mate, side-on facing left.",
+      "opened": "the divided half separated with grain and dried fruit visible beneath. The cut grain bowl keeps its finish, base, height and left-facing side view, with an embossed white oval and its hollow mate visible.",
+      "skills": [
+        "Negotiation",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Negative boxed telescope",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a square short telescope case wedged into a solid angled patched ceramic stand. With thin gilt or ivory ornamental edges and an embossed white oval and its hollow mate, side-on facing left.",
+      "opened": "the slide cap resting on the stand and a faceted sight gem visible behind. The boxed telescope keeps its finish, base, height and left-facing side view, with an embossed white oval and its hollow mate visible.",
+      "skills": [
+        "Ranged",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Negative wash stand",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall patched ceramic ewer in a fitted cradle with a clean broad flax webbing pouch tied at the neck. With thin gilt or ivory ornamental edges and an embossed white oval and its hollow mate, side-on facing left.",
+      "opened": "the same ewer tilted, a basin below holding a shallow measure of clean water. The wash stand keeps its finish, base, height and left-facing side view, with an embossed white oval and its hollow mate visible.",
+      "skills": [
+        "Doctor",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Negative suspension eggs",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "three gray stone weights hanging close together on a creaking upright stand. With thin gilt or ivory ornamental edges and an embossed white oval and its hollow mate, side-on facing left.",
+      "opened": "each weight settled into its own recessed pocket in the foot of the stand. The suspension eggs keeps its finish, base, height and left-facing side view, with an embossed white oval and its hollow mate visible.",
+      "skills": [
+        "Magic",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Negative sighting cord",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "small",
+      "look": "a patched ceramic drum with a loose broad flax webbing strap and a compact row of worn sights. With thin gilt or ivory ornamental edges and an embossed white oval and its hollow mate, side-on facing left.",
+      "opened": "the sights aligned on the drum under its taut strap. The sighting cord keeps its finish, base, height and left-facing side view, with an embossed white oval and its hollow mate visible.",
+      "skills": [
+        "Ranged",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Negative acrid paper pod",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a glazed patched ceramic egg shape with torn treated-paper pinwheels jutting out from a slit. With thin gilt or ivory ornamental edges and an embossed white oval and its hollow mate, side-on facing left.",
+      "opened": "the slit capped with rings of plain wax binding around the captive paper. The acrid paper pod keeps its finish, base, height and left-facing side view, with an embossed white oval and its hollow mate visible.",
+      "skills": [
+        "Artistry",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Negative collapsible lattice wicket",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a coarse diamond lattice joined to two tall levered arms and a short base. With thin gilt or ivory ornamental edges and an embossed white oval and its hollow mate, side-on facing left.",
+      "opened": "the diamond lattice collapsed accordion-fashion around one arm. The collapsible lattice wicket keeps its finish, base, height and left-facing side view, with an embossed white oval and its hollow mate visible.",
+      "skills": [
+        "Roguery",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Negative sore scale",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "small",
+      "look": "a fan of cracked dark scales in a shallow patched ceramic setting. With thin gilt or ivory ornamental edges and an embossed white oval and its hollow mate, side-on facing left.",
+      "opened": "the scales turned flat inside a broad flax webbing wrapping. The sore scale keeps its finish, base, height and left-facing side view, with an embossed white oval and its hollow mate visible.",
+      "skills": [
+        "Doctor",
+        "Spirit"
+      ]
+    }
+  ]
+}

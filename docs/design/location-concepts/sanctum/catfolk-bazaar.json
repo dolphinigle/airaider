@@ -1,0 +1,385 @@
+{
+  "locationType": "Sanctum",
+  "enemy": "Catfolk Bazaar",
+  "location": "The oath of the last weight",
+  "line": "a holy guild of catfolk arbiters weighs contracts beneath a shrine of scales",
+  "signs": "lapis scale trays, copper oath weights, striped votive rugs",
+  "lair": "a suspended balance altar large enough to shade a whole worship court",
+  "biome": "desert",
+  "mapLook": "sandy cloister with an immense copper balance between thin blue pillars",
+  "lean": 1,
+  "enemies": [
+    "Catfolk Bazaar",
+    "Spirits",
+    "Celestials"
+  ],
+  "rooms": [
+    {
+      "name": "Weight steps",
+      "look": "The walking ground is broad sandstone tiles, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, rows of polished tear-shaped oath weights line high pierced stone behind the path.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Gathered rugs",
+      "look": "The walking ground is level bone-white terrazzo, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, heavy striped rugs stack in alternating alcoves of the shaded portico.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Buttered beam",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, small blue dishes flank polished balance beams across a gilded wall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Cat and measure",
+      "look": "The walking ground is packed fine sand, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, upright cats of pale stone hold lapis measure plates under their chins in an open shrine wall.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Pardon nook",
+      "look": "The walking ground is broad sandstone tiles, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two clay benches stand open under blue shade against a low pierced partition.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Tempered vow chest",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, flat drawn vellum forms a fine band beneath narrow shelves of blank oath tags.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Pilgrim's empty hands",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, raised copper palms on short posts form nested loops near one bare arch.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Circuit of pans",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, copper lips of different heights curve behind a small roof marked with lapis squares.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Blue rung refuge",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, three broad bare backlit temple niches lap over a short run of blue pillars.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Clerk of neutral weights",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, contrasting stone cubes hang from weights labeled on a slightly curved rear wall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Equinox balance altar",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a huge copper beam and lapis dishes hang above precious offerings spread on tall rear benches. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Split scale chapel",
+      "look": "The walking ground is even green marble, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two half-dishes balance in an open limestone nave flanked by folded striped tribute. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Lastweight hollow flagstaff",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a footed striped copper flagstaff tipped with a squat flag furled in knotted silk. With thin gilt or ivory ornamental edges and an embossed blue copper scale dish, side-on facing left.",
+      "opened": "the hollow staff end opened over a cylindrical coin packet. The hollow flagstaff keeps its finish, base, height and left-facing side view, with an embossed blue copper scale dish visible.",
+      "skills": [
+        "Roguery",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Lastweight folding chest rest",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a peaked knotted silk cover fixed to two folding crossed legs. With thin gilt or ivory ornamental edges and an embossed blue copper scale dish, side-on facing left.",
+      "opened": "the peak lifted and propped with a short stick, one closed chest on the rest. The folding chest rest keeps its finish, base, height and left-facing side view, with an embossed blue copper scale dish visible.",
+      "skills": [
+        "Survival",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Lastweight idle carrier",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man in a knotted silk shoulder wrap, seated on a compact pack with back turned a little. Clothing in knotted silk with a small fabric patch shaped as blue copper scale dish, side-on toward the left.",
+      "opened": "the same seated adult man offering the folded carrying sash toward the left. The same adult man keeps the knotted silk with a small fabric patch shaped as blue copper scale dish and the same side-on stance facing left.",
+      "skills": [
+        "Leadership",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Lastweight sheltering lookout",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman sitting side-on with head behind a broad knotted silk collar, stool under their feet. Clothing in knotted silk with a small fabric patch shaped as blue copper scale dish, side-on toward the left.",
+      "opened": "the same seated adult woman with upright back and bound wrists resting on their lap. The same adult woman keeps the knotted silk with a small fabric patch shaped as blue copper scale dish and the same side-on stance facing left.",
+      "skills": [
+        "Survival",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Lastweight salt dendrite",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a forked salt specimen pressed into a short striped copper frame. With thin gilt or ivory ornamental edges and an embossed blue copper scale dish, side-on facing left.",
+      "opened": "one prismatic fork missing and the fracture clean. The salt dendrite keeps its finish, base, height and left-facing side view, with an embossed blue copper scale dish visible.",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Lastweight freight tablet rack",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a striped copper stair-rack with shut tabs staggered over each low box. With thin gilt or ivory ornamental edges and an embossed blue copper scale dish, side-on facing left.",
+      "opened": "a stepped tab lifted over three bundles of good pawn tickets. The freight tablet rack keeps its finish, base, height and left-facing side view, with an embossed blue copper scale dish visible.",
+      "skills": [
+        "Negotiation",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Lastweight script tile fan",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a stiff fanned assembly of pale tiles joined by a narrow striped copper spine. With thin gilt or ivory ornamental edges and an embossed blue copper scale dish, side-on facing left.",
+      "opened": "two tiles flipped backward to uncover a tightly bound miniature ritual book. The script tile fan keeps its finish, base, height and left-facing side view, with an embossed blue copper scale dish visible.",
+      "skills": [
+        "Lore",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Lastweight medicine comb",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "an arched rack holding dull bottles tight between blunt striped copper teeth. With thin gilt or ivory ornamental edges and an embossed blue copper scale dish, side-on facing left.",
+      "opened": "two of the teeth released to expose a distinct plain corked treatment bottle. The medicine comb keeps its finish, base, height and left-facing side view, with an embossed blue copper scale dish visible.",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Lastweight top-heavy wax slab",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "large",
+      "look": "an enormous slab of hardened wax tilted on one corner inside a thin frame. With thin gilt or ivory ornamental edges and an embossed blue copper scale dish, side-on facing left.",
+      "opened": "the slab set against the frame in one stable arc with its upper wedge seated. The top-heavy wax slab keeps its finish, base, height and left-facing side view, with an embossed blue copper scale dish visible.",
+      "skills": [
+        "Spirit",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Lastweight ribbon standard",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "large",
+      "look": "a three-footed striped copper display pole with its knotted silk banner gathered behind it. With thin gilt or ivory ornamental edges and an embossed blue copper scale dish, side-on facing left.",
+      "opened": "the same banner unfurled flat to reveal its company emblem. The ribbon standard keeps its finish, base, height and left-facing side view, with an embossed blue copper scale dish visible.",
+      "skills": [
+        "Leadership",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Lastweight pitch jar",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "small",
+      "look": "an uncapped striped copper pitcher with hardened purple drips along its lip. With thin gilt or ivory ornamental edges and an embossed blue copper scale dish, side-on facing left.",
+      "opened": "a fitted striped copper lid sealed over the same marked lip. The pitch jar keeps its finish, base, height and left-facing side view, with an embossed blue copper scale dish visible.",
+      "skills": [
+        "Survival",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Lastweight folding barricade",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a wide hinged striped copper panel standing in a matched pair of weighted feet. With thin gilt or ivory ornamental edges and an embossed blue copper scale dish, side-on facing left.",
+      "opened": "the same sections folded to one outer foot. The folding barricade keeps its finish, base, height and left-facing side view, with an embossed blue copper scale dish visible.",
+      "skills": [
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Lastweight cobbler rash wheel",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "medium",
+      "look": "a broad striped copper stand carrying a pegged circular shoe last smeared with dark pitch. With thin gilt or ivory ornamental edges and an embossed blue copper scale dish, side-on facing left.",
+      "opened": "the wheel covered across its face by a clipped round patch. The cobbler rash wheel keeps its finish, base, height and left-facing side view, with an embossed blue copper scale dish visible.",
+      "skills": [
+        "Tailoring",
+        "Alchemy"
+      ]
+    }
+  ]
+}

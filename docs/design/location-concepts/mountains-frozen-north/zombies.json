@@ -1,0 +1,333 @@
+{
+  "locationType": "Mountains / Frozen North",
+  "enemy": "Zombies",
+  "location": "The avalanche burial chairs",
+  "line": "makeshift rest points along a rescue road abandoned after its last slide",
+  "signs": "folded snow shovels, ice-packed stretchers, red prayer ties",
+  "lair": "a row of huge carved wind chairs at a runout's edge",
+  "biome": "tundra",
+  "mapLook": "wind chairs and ruined rescue huts in white tundra",
+  "lean": 1,
+  "enemies": [
+    "Zombies",
+    "Skeletons",
+    "Ghosts",
+    "Beasts"
+  ],
+  "rooms": [
+    {
+      "name": "Snow chair turn",
+      "look": "The walking ground is flat firm flat packed snow, running edge to edge to the bottom. Beyond its far edge, high rescue chairs sit above piled white shears",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Rescue canvas clutter",
+      "look": "The walking ground is flat flat cedar carrying boards, running edge to edge to the bottom. Beyond its far edge, folded canvas shelters rest on a ledge in the back",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Chalk shovel crib",
+      "look": "The walking ground is flat grey floor slabs, running edge to edge to the bottom. Beyond its far edge, wood shovel heads lean above stacks of black slate",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Tied ridge stairs",
+      "look": "The walking ground is flat firm flat packed snow, running edge to edge to the bottom. Beyond its far edge, red prayer ties edge a high snowy rear channel",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Avalanche arc",
+      "look": "The walking ground is flat firm flat packed snow, running edge to edge to the bottom. Beyond its far edge, slumped snow shelves curl behind knocked down posts",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Rope slip booth",
+      "look": "The walking ground is flat flat cedar carrying boards, running edge to edge to the bottom. Beyond its far edge, limp red rope loops hang above cedar stools",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Chalk-cut scare bench",
+      "look": "The walking ground is flat firm flat packed snow, running edge to edge to the bottom. Beyond its far edge, a chair near the far edge leans into cracked ice",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Twin-stretcher shelter",
+      "look": "The walking ground is flat flat cedar carrying boards, running edge to edge to the bottom. Beyond its far edge, parallel grey sleds tilt above raw snowbags",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "White felt pinch bay",
+      "look": "The walking ground is flat grey floor slabs, running edge to edge to the bottom. Beyond its far edge, short clean snow blankets sit between slit windows",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Stretcher plaque hall",
+      "look": "The walking ground is flat grey floor slabs, running edge to edge to the bottom. Beyond its far edge, three broken black reliefs lean over folded litters",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Avalanche chairs",
+      "look": "The walking ground is flat firm flat packed snow, running edge to edge to the bottom. Beyond its far edge, huge carved wind chairs peer over a white basin behind center",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Runout ice grate",
+      "look": "The walking ground is flat flat cedar carrying boards, running edge to edge to the bottom. Beyond its far edge, a giant frost-covered arch frames the rear dark of an old rescue hall",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Snow-rescue fee tray",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a broad low shovel tray carrying red rope bundles and brass rescue tokens",
+      "opened": "the same tray with its loaded bundles lifted and tokens spread in cups",
+      "skills": [
+        "Negotiation",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Stretcher peg cover",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a thick stretcher boot with a snug peg lid",
+      "opened": "the same peg lid pulled back next to a sealed lootbox",
+      "skills": [
+        "Crafting",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Frozen chair talisman",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a dull red glass eye glazed with persistent icy runes, fused in a bite of walnut wood",
+      "opened": "the glass eye loose in its walnut stand with clear red facets and thawed runes",
+      "skills": [
+        "Magic",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Cold rescue poultice",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a low iced medicine mug braced with a tightly wrapped cloth",
+      "opened": "the same cloth open and the mug unstoppered",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Stretcher swing",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a half-sized wood litter twisted under its own carrying cleats",
+      "opened": "the same litter set lower and retied into its cleats",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Dry rescue gaiters",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a spruce fitting block hung with rolled snow gaiters",
+      "opened": "the same gaiters unfolded beside their block",
+      "skills": [
+        "Tailoring",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Frozen shovel rinse pot",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a squat pail of dull-brown shovel wash with thin black scum",
+      "opened": "the same pail sealed with white wax around its rim",
+      "skills": [
+        "Alchemy",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Buried chair flange",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a short self-standing half chair locked across a bulky opening in its frame",
+      "opened": "the same chair swung out against its own base",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Rescue rope teller leaving",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in an ordinary white rescue coat, face turned aside, kneeling to tie up a loop of coiled red rope",
+      "opened": "the same loop of coiled red rope on its original spot after the traveller has left",
+      "skills": [
+        "Leadership",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Chair keeper called off",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a plain brown travelling poncho, seated against a grounded chalk carrier with the face turned aside",
+      "opened": "the same adult woman in a plain brown travelling poncho sits cross-legged at the same grounded chalk carrier, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Doctor"
+      ]
+    }
+  ]
+}

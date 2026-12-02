@@ -1,0 +1,333 @@
+{
+  "locationType": "Wastes",
+  "enemy": "Celestials",
+  "location": "The house of light measures",
+  "line": "an exposed salt observatory for gauging the longest shadows in the waste",
+  "signs": "sun brass sightplates, bent blue sight rods, bleached twin sundials",
+  "lair": "a vast ring of narrow brass monoliths casting clean lines over salt",
+  "biome": "desert",
+  "mapLook": "thin brass pillars in blinding white salt rows",
+  "lean": 2,
+  "enemies": [
+    "Celestials",
+    "Spirits",
+    "Constructs",
+    "Inquisitors"
+  ],
+  "rooms": [
+    {
+      "name": "First noon rake",
+      "look": "The walking ground is flat flat smooth white salt crust, running edge to edge to the bottom. Beyond its far edge, a single brass sight rod marks off small steps above white ground",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Curse"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Saltside lens booth",
+      "look": "The walking ground is flat flat pale weathered bronze plates, running edge to edge to the bottom. Beyond its far edge, thin blue plates shade increasing rows of clear lenses",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Shadow-rule drawer",
+      "look": "The walking ground is flat broad pale quartz blocks, running edge to edge to the bottom. Beyond its far edge, catch lights along many pale drawers reveal dark brass grooves",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Chipped sight harp",
+      "look": "The walking ground is flat flat smooth white salt crust, running edge to edge to the bottom. Beyond its far edge, a leaning row of five rods has its backs struck by the sun",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Curse"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Burnt heliostat post",
+      "look": "The walking ground is flat flat smooth white salt crust, running edge to edge to the bottom. Beyond its far edge, cracked reflective surfaces stand atop low bleached red dunes",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Votive shade stand",
+      "look": "The walking ground is flat flat pale weathered bronze plates, running edge to edge to the bottom. Beyond its far edge, big chimes dangle at different heights below a short pale-silk canopy",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Trench of black noon",
+      "look": "The walking ground is flat flat smooth white salt crust, running edge to edge to the bottom. Beyond its far edge, a deep shadow line crosses upright quartz flags at back",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Curse",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Half-hour dial cellar",
+      "look": "The walking ground is flat broad pale quartz blocks, running edge to edge to the bottom. Beyond its far edge, a glancing white slit lights the end of a black stone dial",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Quartz healer's shade",
+      "look": "The walking ground is flat flat pale weathered bronze plates, running edge to edge to the bottom. Beyond its far edge, one sprig of blue cloth projects above stacks of heavy pale cushions",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Six-blue sight station",
+      "look": "The walking ground is flat broad pale quartz blocks, running edge to edge to the bottom. Beyond its far edge, six glazed perches ring a stepped viewing window toward the salt pan",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Crown of shadows",
+      "look": "The walking ground is flat flat smooth white salt crust, running edge to edge to the bottom. Beyond its far edge, a vast brass ring of standing monoliths draws black spokes over white salt",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Blue afterlight portico",
+      "look": "The walking ground is flat flat pale weathered bronze plates, running edge to edge to the bottom. Beyond its far edge, vertical gaps in the pale roof create wide bands of light above low quartz rails",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Warm brass plate offertory",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a circular solar gauge with cut quartz for trade and light silver chits under a raised lip",
+      "opened": "the quartz packed into a shallow recess with silver chits along the warm brass edge",
+      "skills": [
+        "Negotiation",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Paired blue louver stamps",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a curved little stand with overlapped panels carved from opaque blue glass",
+      "opened": "both panels open beside an unbroken circular clay strongbox",
+      "skills": [
+        "Roguery",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Transparent hour cork",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a quartz stick through the center of a compass rose cut into a brass key",
+      "opened": "the stick removed to rest in a sharp brass groove beside the compass",
+      "skills": [
+        "Magic",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "White sundial leather",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "two shallow salt-white linen bands looped through the base of a round topped wash flask",
+      "opened": "one white band stretched along the opened flask's rim",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Loose reflected spear",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a long brass sightpiercer lodged askew in a heavy round foot",
+      "opened": "the brass rod braced upright in a lower quartz cleat",
+      "skills": [
+        "Melee",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Laminated sun gaiter tree",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a stack of flat sightplate-shaped leg wraps on a long broad lacquered peg",
+      "opened": "the stiff gaiters separated on the same peg with fasteners showing",
+      "skills": [
+        "Tailoring",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Heat-soured light flask",
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a small bright sight flask gummed with sparkling black salt crystal along its wick",
+      "opened": "a wide pale bung covering the gummed wick stem",
+      "skills": [
+        "Alchemy",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Shadow dam harp",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a rectangular brass sight frame fitted with a stretched grey shade plate",
+      "opened": "a hinge pin knocked clear so the shade lies flush to one long upright",
+      "skills": [
+        "Ranged",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Sightline assistant cleaning a slate",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain beige summer robe, face turned aside, crouching behind a brass tray of wiped quartz chips",
+      "opened": "the same brass tray of wiped quartz chips on its original spot after the traveller has left",
+      "skills": [
+        "Lore",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Blue hour bearer at the gauge",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a simple sky-blue robe and reed sandals, seated against a round bright sundial base with the face turned aside",
+      "opened": "the same adult woman in a simple sky-blue robe and reed sandals sits between folded knees at the same round bright sundial base, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Spirit",
+        "Intimidation"
+      ]
+    }
+  ]
+}

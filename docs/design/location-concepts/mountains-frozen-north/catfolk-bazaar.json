@@ -1,0 +1,333 @@
+{
+  "locationType": "Mountains / Frozen North",
+  "enemy": "Catfolk Bazaar",
+  "location": "The glove pass",
+  "line": "a cold export staging pass with switchback shelves",
+  "signs": "indigo quilt bands, soapstone cash discs, reed cargo cuffs",
+  "lair": "a wind funnel auction hall under a loose rock fin",
+  "biome": "mountains",
+  "mapLook": "cold blue bundles under a forked rock fin",
+  "lean": 1,
+  "enemies": [
+    "Catfolk Bazaar",
+    "Bandits",
+    "Western Kingdom",
+    "Beasts"
+  ],
+  "rooms": [
+    {
+      "name": "Slip col",
+      "look": "The walking ground is flat dry slate grit, running edge to edge to the bottom. Beyond its far edge, ice narrows between two red cairns",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Mitten arcade",
+      "look": "The walking ground is flat padded pine runners, running edge to edge to the bottom. Beyond its far edge, thick hanging wool bends around split stone legs",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Tally drift shelter",
+      "look": "The walking ground is flat soapstone flags, running edge to edge to the bottom. Beyond its far edge, soapstone discs fill a low shelf",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Needle gable",
+      "look": "The walking ground is flat padded pine runners, running edge to edge to the bottom. Beyond its far edge, indigo quilts sag from an overhead saddle",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Bend of rock teeth",
+      "look": "The walking ground is flat dry slate grit, running edge to edge to the bottom. Beyond its far edge, three slate planes rise on the far slope",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Felt stove recess",
+      "look": "The walking ground is flat padded pine runners, running edge to edge to the bottom. Beyond its far edge, a bent chimney vanishes above warm felt screens",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Raw slope",
+      "look": "The walking ground is flat dry slate grit, running edge to edge to the bottom. Beyond its far edge, a steep blockfall rests behind rail ends",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Stock ladder room",
+      "look": "The walking ground is flat soapstone flags, running edge to edge to the bottom. Beyond its far edge, rope loops hang from a high storage niche",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Pine tea loft",
+      "look": "The walking ground is flat soapstone flags, running edge to edge to the bottom. Beyond its far edge, low padded seats face a fixed stone ewer",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Yarn marshal bench",
+      "look": "The walking ground is flat padded pine runners, running edge to edge to the bottom. Beyond its far edge, bundled fur cuffs fill a back crevice",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Wind auction throat",
+      "look": "The walking ground is flat padded pine runners, running edge to edge to the bottom. Beyond its far edge, a diagonal chimney carries light to indigo bleachers",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Overlook of stone fingers",
+      "look": "The walking ground is flat dry slate grit, running edge to edge to the bottom. Beyond its far edge, a bare balcony opens beneath huge rock fins",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Glove-stall fee board",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a strapped wooden fee board holding mitt packs and blue soapstone coins",
+      "opened": "the same board folded flat with coins counted onto a mitten",
+      "skills": [
+        "Tailoring",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Folded cuff trunk",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a barrel-shaped leather carrier tightly cuffed over something hard",
+      "opened": "the same carrier unrolled beside a tied lootbox",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Soapstone needle gauge",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a pierced soapstone gauge in a blue quilt cradle",
+      "opened": "the same gauge laid parallel to its opened cradle",
+      "skills": [
+        "Artistry",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Clove-stove cap",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a three-legged ember cap with a bowl of clove tea",
+      "opened": "the same bowl with a steamed scarf lifted off its rim",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Sheared slate footrest",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a heavy slate footrest wobbling inside a wood frame",
+      "opened": "the same footrest supported on a set of dry wedges",
+      "skills": [
+        "Athletics",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Quilted pass apron",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a block stand with padded aprons tucked into blue cuffs",
+      "opened": "the same aprons unclasped and laid against the stand",
+      "skills": [
+        "Tailoring",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Furred dye bucket",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a short fleece-covered bucket of stale purple dye",
+      "opened": "the same bucket cinched closed with its wool cover",
+      "skills": [
+        "Alchemy",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Hinged slate glove panel",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a freestanding slatted door backed with dense felt",
+      "opened": "the same door folded into its freestanding side legs",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Porter easing a mitt off",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain padded scarf and coat, face turned aside, kneeling to tie up a stack of felt mitts",
+      "opened": "the same stack of felt mitts on its original spot after the traveller has left",
+      "skills": [
+        "Negotiation",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Glove inspector by the tally",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a plain brown cloak, seated against a low cedar carry case with the face turned aside",
+      "opened": "the same adult woman in a plain brown cloak sits cross-legged at the same low cedar carry case, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Lore"
+      ]
+    }
+  ]
+}

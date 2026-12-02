@@ -1,0 +1,387 @@
+{
+  "locationType": "Ruins",
+  "enemy": "Catfolk Bazaar",
+  "location": "The sunken receipt hall",
+  "line": "collapsed courthouse reopened as a feline pawn market",
+  "signs": "ribbed ledger walls, flat copper cat weights, saffron tally pennants",
+  "lair": "a sundial courtroom where the pawnbroker hangs weighed debts from the gnomon",
+  "biome": "hills",
+  "mapLook": "roofless half-round courthouse with one upright pillar and striped market roofs",
+  "lean": 2,
+  "enemies": [
+    "Catfolk Bazaar",
+    "Bandits",
+    "Gargoyles",
+    "Constructs",
+    "Slavers"
+  ],
+  "rooms": [
+    {
+      "name": "Clerks' breach",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a split west wall reveals intact ranks of tiny ledger niches and one broken bronze cat-headed lamp.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Paving auction",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, four low rows of hanging trade slates sit under the sagging remnant of a ceiling arch.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Counter ring",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, oval limestone booths stand separated by low iron bars below pale balance pans.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Blocked ramp",
+      "look": "The walking ground is broad sandstone tiles, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two diagonal courses of fallen masonry cross behind a raised auction desk.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Pigeon gallery",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, copper birds perch over a wall of shallow ruin niches under a narrow remnant roof.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Sealed register",
+      "look": "The walking ground is packed fine sand, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, vertically stacked record tubes line an intact glazed brick vault.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Tumbler lane",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, striped flyweights hang from a heavy timber rack beneath a low colonnade.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Ripped calendar",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a giant wall calendar is split across two exposed sections of stepped exterior wall.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Salvage scales",
+      "look": "The walking ground is broad sandstone tiles, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a full width weighing beam hangs at ceiling height between two carved stone barrels.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Fog docket",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, square open-air writing desks stand below a cracked blind wall with a single open oculus.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Gnomon court",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a giant sundial needle rises above pin-striped debt drapes and chests of weighted coin. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Axle tribunal",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a half-wheel of bronze counterweights hangs from chain galleries above bundled silver receipts. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Receipt coin tray",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a shallow striped copper cash tray with a pivoted weighing arm. With scuffed edges and patchy gray patina and a chipped saffron triangle, side-on facing left.",
+      "opened": "the arm tilted over a row of bright coins in its groove. The coin tray keeps its finish, base, height and left-facing side view, with a chipped saffron triangle visible.",
+      "skills": [
+        "Negotiation",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Receipt tally drum",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a flat striped copper reel with a narrow rectangular false cover. With scuffed edges and patchy gray patina and a chipped saffron triangle, side-on facing left.",
+      "opened": "the cover turned, exposing an intact square box. The tally drum keeps its finish, base, height and left-facing side view, with a chipped saffron triangle visible.",
+      "skills": [
+        "Mining",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Receipt surplus keeper",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman with back three-quarters turned, standing in a long knotted silk work apron. Clothing in knotted silk with a small fabric patch shaped as saffron triangle, side-on toward the left.",
+      "opened": "the same standing adult woman offering an apron badge toward the left. The same adult woman keeps the knotted silk with a small fabric patch shaped as saffron triangle and the same side-on stance facing left.",
+      "skills": [
+        "Survival",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Receipt route spy turned over",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man squatting with back three-quarters turned and one hand holding a small marked mirror. Clothing in knotted silk with a small fabric patch shaped as saffron triangle, side-on toward the left.",
+      "opened": "the squatting adult man with the small mirror set beside a wrist tie in front. The same adult man keeps the knotted silk with a small fabric patch shaped as saffron triangle and the same side-on stance facing left.",
+      "skills": [
+        "Roguery",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Receipt skinned plate",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a series of gnarled bark slabs set upright inside a striped copper square rim. With scuffed edges and patchy gray patina and a chipped saffron triangle, side-on facing left.",
+      "opened": "one bark slab peeled to show a sound layer of metal-blue wood. The skinned plate keeps its finish, base, height and left-facing side view, with a chipped saffron triangle visible.",
+      "skills": [
+        "Nature",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Receipt nested tray trolley",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "an upright two-wheeled frame with four trays fitted flat across the front like shutters. With scuffed edges and patchy gray patina and a chipped saffron triangle, side-on facing left.",
+      "opened": "the trays all pivoted to the left with plain wares in each. The nested tray trolley keeps its finish, base, height and left-facing side view, with a chipped saffron triangle visible.",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Receipt dose bladder case",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a narrow pressed knotted silk envelope with a stiff round bulge near the top. With scuffed edges and patchy gray patina and a chipped saffron triangle, side-on facing left.",
+      "opened": "the envelope corners peeled back with a cleanly bound red dose vial inside. The dose bladder case keeps its finish, base, height and left-facing side view, with a chipped saffron triangle visible.",
+      "skills": [
+        "Alchemy",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Receipt wash stand",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall striped copper ewer in a fitted cradle with a clean knotted silk pouch tied at the neck. With scuffed edges and patchy gray patina and a chipped saffron triangle, side-on facing left.",
+      "opened": "the same ewer tilted, a basin below holding a shallow measure of clean water. The wash stand keeps its finish, base, height and left-facing side view, with a chipped saffron triangle visible.",
+      "skills": [
+        "Doctor",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Receipt splinter hinge",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "a freestanding striped copper shutter with one splintered foot and its panel slanting. With scuffed edges and patchy gray patina and a chipped saffron triangle, side-on facing left.",
+      "opened": "the panel folded down and supported along its foot. The splinter hinge keeps its finish, base, height and left-facing side view, with a chipped saffron triangle visible.",
+      "skills": [
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Receipt relay charms",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a tiered striped copper stand with its knotted silk charm ties bundled together. With scuffed edges and patchy gray patina and a chipped saffron triangle, side-on facing left.",
+      "opened": "the ties spread along the same stand with their polished ends aligned. The relay charms keeps its finish, base, height and left-facing side view, with a chipped saffron triangle visible.",
+      "skills": [
+        "Spirit",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Receipt black feather lash",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a feather-filled forked stand with rotten down clinging to the rib of its open knotted silk strap. With scuffed edges and patchy gray patina and a chipped saffron triangle, side-on facing left.",
+      "opened": "the down held in a narrow cloth pouch still looped round the fork. The black feather lash keeps its finish, base, height and left-facing side view, with a chipped saffron triangle visible.",
+      "skills": [
+        "Animal Handling",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Receipt stacked weight stair",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "three broad solid treads stacked above one another in a stand with bent brackets. With scuffed edges and patchy gray patina and a chipped saffron triangle, side-on facing left.",
+      "opened": "the stacked treads spread sideways into a broad footed stair. The stacked weight stair keeps its finish, base, height and left-facing side view, with a chipped saffron triangle visible.",
+      "skills": [
+        "Athletics",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Receipt clasp of burrs",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "small",
+      "look": "an old horseshoe clasp with dirty vegetable burs set in each hollow on a round stand. With scuffed edges and patchy gray patina and a chipped saffron triangle, side-on facing left.",
+      "opened": "the clasp bound in a clean sheet of knotted silk held along the stand by a single buckle. The clasp of burrs keeps its finish, base, height and left-facing side view, with a chipped saffron triangle visible.",
+      "skills": [
+        "Doctor",
+        "Animal Handling"
+      ]
+    }
+  ]
+}

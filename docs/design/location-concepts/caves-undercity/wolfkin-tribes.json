@@ -1,0 +1,333 @@
+{
+  "locationType": "Caves / Undercity",
+  "enemy": "Wolfkin Tribes",
+  "location": "The basalt sleeping rings",
+  "line": "a nest of dark slopes turned into interlocked winter den stores",
+  "signs": "antler plate stands, warm bark shelves, unfurled blue wraps",
+  "lair": "a shadowy rounded den below interlocked black basalt circles",
+  "biome": "taiga",
+  "mapLook": "low blue den markers around rounded basalt mouths",
+  "lean": 2,
+  "enemies": [
+    "Wolfkin Tribes",
+    "Beasts",
+    "Spirits",
+    "Golems"
+  ],
+  "rooms": [
+    {
+      "name": "Rounded basalt mouth",
+      "look": "The walking ground is flat dry ash slabs, running edge to edge to the bottom. Beyond its far edge, dark rings overlap around a flat route into shadow",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Barrier",
+        "Deadfall",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sleep wrap loft",
+      "look": "The walking ground is flat flat dark basalt, running edge to edge to the bottom. Beyond its far edge, blue wraps pillow into deep gloom under low ribs",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Antler plate stop",
+      "look": "The walking ground is flat flat dark basalt, running edge to edge to the bottom. Beyond its far edge, stacks of antler dishes pile up against dark slots",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Bark shelf of bowls",
+      "look": "The walking ground is flat flat dark basalt, running edge to edge to the bottom. Beyond its far edge, long bands of bark wheel above narrow crate stands",
+      "cover": "indoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Broken basalt wedge",
+      "look": "The walking ground is flat dry ash slabs, running edge to edge to the bottom. Beyond its far edge, the face of the den pulls away behind low broken rings",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Barrier",
+        "Deadfall",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Warm den knot",
+      "look": "The walking ground is flat flat dark basalt, running edge to edge to the bottom. Beyond its far edge, thick strips of blue hide belt run across a plain wall",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Mica paw ledge",
+      "look": "The walking ground is flat flat dark basalt, running edge to edge to the bottom. Beyond its far edge, characteristic silver mica flakes collect around raised rock",
+      "cover": "indoor",
+      "curioTypes": [
+        "Deadfall",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Deep chalk stop",
+      "look": "The walking ground is flat flat dark basalt, running edge to edge to the bottom. Beyond its far edge, chalk slats intersect under a dark cradle",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Warm bark seating",
+      "look": "The walking ground is flat flat dark basalt, running edge to edge to the bottom. Beyond its far edge, thick leafrolled cushions sit inside low white racks",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Sleeping duty cave",
+      "look": "The walking ground is flat flat dark basalt, running edge to edge to the bottom. Beyond its far edge, rims of antler lace together above blue floor blankets",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Black den crown",
+      "look": "The walking ground is flat flat dark basalt, running edge to edge to the bottom. Beyond its far edge, interlocked basalt forms rise in a clear high arc",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Blue marker chamber",
+      "look": "The walking ground is flat dry ash slabs, running edge to edge to the bottom. Beyond its far edge, two converging bands of blue cloth open onto jagged grey rock",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Antler plate tender",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a bowl stack in a small wooden tray with wrapped bark tea and short coins",
+      "opened": "the same tray open beside coins pressed into a wide antler plate",
+      "skills": [
+        "Survival",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Wrap linger case",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a short rounded rawhide case partly open but tethered at its neck",
+      "opened": "the same case unbound beside a small sealed horn coffer",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Black basalt brow ring",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a small basalt plate pierced below an antler loop",
+      "opened": "the same loop eased off and left on its plate",
+      "skills": [
+        "Artistry",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Den leaf mash",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a thick low wooden bowl of warm bark tea under a cloth band",
+      "opened": "the same bowl with the band opened beside two wooden cups",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Scree-fold hide slide",
+      "type": "Deadfall",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a narrow drooping hide over a loose slate block on its own base",
+      "opened": "the same block lowered onto its support",
+      "skills": [
+        "Athletics",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Den throat pad tree",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a short tripod bearing quilts and protective indigo shoulder pads",
+      "opened": "the same tripod with quilts and pads folded open",
+      "skills": [
+        "Tailoring",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Sour antler polish horn",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a curved standing horn full of wet sour polish",
+      "opened": "the same horn plugged with a short bone stopper",
+      "skills": [
+        "Alchemy",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Den rim flap",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a heavy semicircular wicker guard fixed across a basalt foot",
+      "opened": "the same guard propped open in its two bracket latches",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Den watch doffing the cloak",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain dark-blue wool jerkin, face turned aside, kneeling to tie up a low cut bark rack",
+      "opened": "the same low cut bark rack on its original spot after the traveller has left",
+      "skills": [
+        "Survival",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Pack stores guide at the bowls",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a plain grey fur hood and dress, seated against a stack of antler bowls with the face turned aside",
+      "opened": "the same adult woman in a plain grey fur hood and dress sits cross-legged at the same stack of antler bowls, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Leadership"
+      ]
+    }
+  ]
+}

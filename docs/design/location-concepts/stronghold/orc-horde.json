@@ -1,0 +1,386 @@
+{
+  "locationType": "Stronghold",
+  "enemy": "Orc Horde",
+  "location": "The bent-horn corral",
+  "line": "an orc war corral made by knitting wagon tongues and spare cattle yokes into a wall",
+  "signs": "doubled oxhorns, lashed wagon beams, copper hook plates",
+  "lair": "a central animal-shaped ram of bent wood and fitted oxhorn",
+  "biome": "savanna",
+  "mapLook": "thorn stockade with a giant bent horn over the west gate",
+  "lean": 2,
+  "enemies": [
+    "Orc Horde",
+    "Greenskins",
+    "Beasts",
+    "Slavers"
+  ],
+  "rooms": [
+    {
+      "name": "Curved hitch approach",
+      "look": "The walking ground is tamped red earth, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, bowed wagon tongues end in painted double horn clamps along a dark thorn wall.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Jumbo yoke porch",
+      "look": "The walking ground is weathered oak planks, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, pale ox yokes overlap in upright tracks beneath the low shoulder of a harsh-hide canopy.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Tusk key cell",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, rough copper plates with inward points surround short local guard hatches.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Clay wheel niche",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, high clay rims in shades of yellow are hung from the blunt tips of four thorn posts.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Lash repeat gallery",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, layers of tied rope lie across flat angled end grain behind a cloth curtain front.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Blue guard shutters",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, three copper hook plates frame blocky shutters along the back wall of the store.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Old trough turn",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, bare dark trough halves rest end up behind piles of stowed wagon beams.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Hook fowler",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, an iron pole cage hangs upright under a low awning at the rear of the most heavily braced watch.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Round stock yard",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, wide horn tips repeat at unevenly stepped heights along the inner wall shoulder.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Harness turnstile",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, thick wood sockets sit in tall triangular yoke stands around a long narrow fitting table.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Ox ram yard",
+      "look": "The walking ground is tamped red earth, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, fitted oxhorns and bent wagon timbers shape an animal-headed ram over stockpiled tribute tacks. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "The drovers' hutch",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a huge two-tiered horn rack stands beneath a red shelter and suspended captured saddles. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Hitchhorn four-lid candlestick",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a squat unlit beaten copper candlestick with four brush caps behind it. With thick and dark reinforced edges and a riveted crossed ox horns, side-on facing left.",
+      "opened": "its front cap hinged up around two copper coins. The four-lid candlestick keeps its finish, base, height and left-facing side view, with a riveted crossed ox horns visible.",
+      "skills": [
+        "Smithing",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Hitchhorn pillar basket",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a wide-topped plaited basket that rises above a short leg brace. With thick and dark reinforced edges and a riveted crossed ox horns, side-on facing left.",
+      "opened": "the upper braid slipped down around a closed narrow strongbox. The pillar basket keeps its finish, base, height and left-facing side view, with a riveted crossed ox horns visible.",
+      "skills": [
+        "Tailoring",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Hitchhorn surplus keeper",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman with back three-quarters turned, standing in a long rust-colored hide work apron. Clothing in rust-colored hide with a small fabric patch shaped as crossed ox horns, side-on toward the left.",
+      "opened": "the same standing adult woman offering an apron badge toward the left. The same adult woman keeps the rust-colored hide with a small fabric patch shaped as crossed ox horns and the same side-on stance facing left.",
+      "skills": [
+        "Survival",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Hitchhorn stooping hoarder",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man crouched on a rust-colored hide folded blanket gathering inventory slips, face turned down. Clothing in rust-colored hide with a small fabric patch shaped as crossed ox horns, side-on toward the left.",
+      "opened": "the same crouching adult man with the slips dropped and bound wrists visible. The same adult man keeps the rust-colored hide with a small fabric patch shaped as crossed ox horns and the same side-on stance facing left.",
+      "skills": [
+        "Roguery",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Hitchhorn filigree sand block",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "small",
+      "look": "a layered angular sand block with visible chains of reddish metallic grains. With thick and dark reinforced edges and a riveted crossed ox horns, side-on facing left.",
+      "opened": "the block folded open along two cut sides with a continuous metal strip showing. The filigree sand block keeps its finish, base, height and left-facing side view, with a riveted crossed ox horns visible.",
+      "skills": [
+        "Mining",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Hitchhorn blue cargo hose",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a thick woven carrier tube in rust-colored hide, bent at one end and closed with a slotted footplug. With thick and dark reinforced edges and a riveted crossed ox horns, side-on facing left.",
+      "opened": "the footplug pulled out over neatly bound gear of the same weave. The blue cargo hose keeps its finish, base, height and left-facing side view, with a riveted crossed ox horns visible.",
+      "skills": [
+        "Tailoring",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Hitchhorn pendant frame",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a flat upright beaten copper frame with a narrow rust-colored hide privacy flap. With thick and dark reinforced edges and a riveted crossed ox horns, side-on facing left.",
+      "opened": "the flap folded down and an enamel pendant visible in a recess. The pendant frame keeps its finish, base, height and left-facing side view, with a riveted crossed ox horns visible.",
+      "skills": [
+        "Artistry",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Hitchhorn medicine comb",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "an arched rack holding dull bottles tight between blunt beaten copper teeth. With thick and dark reinforced edges and a riveted crossed ox horns, side-on facing left.",
+      "opened": "two of the teeth released to expose a distinct plain corked treatment bottle. The medicine comb keeps its finish, base, height and left-facing side view, with a riveted crossed ox horns visible.",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Hitchhorn tipping column heads",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "three carved triangular column heads together on a tilt in a bent transport trolley. With thick and dark reinforced edges and a riveted crossed ox horns, side-on facing left.",
+      "opened": "the trolley braked flat with each head seated below its raised stop. The tipping column heads keeps its finish, base, height and left-facing side view, with a riveted crossed ox horns visible.",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Hitchhorn sighting cord",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "small",
+      "look": "a beaten copper drum with a loose rust-colored hide strap and a compact row of worn sights. With thick and dark reinforced edges and a riveted crossed ox horns, side-on facing left.",
+      "opened": "the sights aligned on the drum under its taut strap. The sighting cord keeps its finish, base, height and left-facing side view, with a riveted crossed ox horns visible.",
+      "skills": [
+        "Ranged",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Hitchhorn bitter urn",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a broad cracked beaten copper urn with green crust at the rim. With thick and dark reinforced edges and a riveted crossed ox horns, side-on facing left.",
+      "opened": "the cracks covered in rust-colored hide binding with a solid round plug in the rim. The bitter urn keeps its finish, base, height and left-facing side view, with a riveted crossed ox horns visible.",
+      "skills": [
+        "Alchemy",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Hitchhorn braid-drop barrier",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a tall pair of bronze poles with a fitted row of plaited rope loops across a swaying rust-colored hide panel. With thick and dark reinforced edges and a riveted crossed ox horns, side-on facing left.",
+      "opened": "the rope loops gathered and the rust-colored hide panel folded neatly into a lower rail slot. The braid-drop barrier keeps its finish, base, height and left-facing side view, with a riveted crossed ox horns visible.",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Hitchhorn mottled whitecap",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "small",
+      "look": "a bell fungus with lurid stripes set in a low beaten copper display cutout opposite a wax cup. With thick and dark reinforced edges and a riveted crossed ox horns, side-on facing left.",
+      "opened": "the same fungus fully capped by the inverted wax cup. The mottled whitecap keeps its finish, base, height and left-facing side view, with a riveted crossed ox horns visible.",
+      "skills": [
+        "Nature",
+        "Doctor"
+      ]
+    }
+  ]
+}

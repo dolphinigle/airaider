@@ -1,0 +1,386 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Northern Jarldom",
+  "location": "The cairns of twice winter",
+  "line": "jarldom crews guard a valley where cold gray sunlight falls between snow and an inverted glacier",
+  "signs": "pale ice keels, rope rune crowns, doubled drift ridges",
+  "lair": "a roofless jarl's seat beneath two colossal ice keels",
+  "biome": "tundra",
+  "mapLook": "white cairns between an upright valley and a raised inverted glacier",
+  "lean": 1,
+  "enemies": [
+    "Northern Jarldom",
+    "Ghosts",
+    "Spirits",
+    "Wolfkin Tribes"
+  ],
+  "rooms": [
+    {
+      "name": "Drift bracket",
+      "look": "The walking ground is leveled snow crust, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two straight blue ice ridges cross closely in front of a far smoke-gray horizon.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Frozen lead steps",
+      "look": "The walking ground is weathered oak planks, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, tightly spun rope runefaces hang shallow beneath a frame of green boat trim.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Last summer's draw",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, felt-covered ice implements sit in little gray shelters through a thick inner partition.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Drift falls upward",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a pillar of heavy snow trails up toward a distant overlip of dense gray ice.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Gap seam",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two frozen smooth bands cross near the top of the shelter above pegs like little gray frost wedges.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Snow held inside",
+      "look": "The walking ground is leveled snow crust, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, local foot shapes are ringed with a narrow ice border high on the wall of a frozen hall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Winter notch stones",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, rectangular patches of shadow line up between open cairns on three different blue levels.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Leaning northern masts",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two brown mast fragments lean under a low thin lid of snow hardpack.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Twice blind trough",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, an upside-down white riverbed is visible through a tall four-post gap far beyond the markers.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Gray frost armory",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, precise bands of riveted frost plates stack over a group of pale antler switches.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Double keel seat",
+      "look": "The walking ground is leveled snow crust, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two huge ice keels overhang a low jarl's throne and white-cut scrimshaw tribute. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Upward drift hearth",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, inverted snow folds around a clean rectangular black opening beside bundles of fine fur. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Twicewinter tip saucer",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a narrow tarred silverwood saucer balanced upside down on a painted cone. With an unusually pale inner seam and a deep saturated outer color and an inlaid doubled blue ice keels, side-on facing left.",
+      "opened": "the saucer upright on its cone holding five copper coins. The tip saucer keeps its finish, base, height and left-facing side view, with an inlaid doubled blue ice keels visible.",
+      "skills": [
+        "Negotiation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Twicewinter tally drum",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a flat tarred silverwood reel with a narrow rectangular false cover. With an unusually pale inner seam and a deep saturated outer color and an inlaid doubled blue ice keels, side-on facing left.",
+      "opened": "the cover turned, exposing an intact square box. The tally drum keeps its finish, base, height and left-facing side view, with an inlaid doubled blue ice keels visible.",
+      "skills": [
+        "Mining",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Twicewinter tender outside the shrine",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man leaning on a plain one-footed lectern in a plain robe with head turned away. Clothing in felted gray wool with a small fabric patch shaped as doubled blue ice keels, side-on toward the left.",
+      "opened": "the adult man turning toward the left, offering a folded tabard from the lectern. The same adult man keeps the felted gray wool with a small fabric patch shaped as doubled blue ice keels and the same side-on stance facing left.",
+      "skills": [
+        "Spirit",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Twicewinter arrears broker cornered",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman standing before the left edge of an upright drain case, both hands clutching the broad sleeves. Clothing in felted gray wool with a small fabric patch shaped as doubled blue ice keels, side-on toward the left.",
+      "opened": "the standing adult woman against the case with wrists tied over a sleeve fold. The same adult woman keeps the felted gray wool with a small fabric patch shaped as doubled blue ice keels and the same side-on stance facing left.",
+      "skills": [
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Twicewinter compressed fiber",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a long upright press cake bound in felted gray wool with precious fibers showing at both ends. With an unusually pale inner seam and a deep saturated outer color and an inlaid doubled blue ice keels, side-on facing left.",
+      "opened": "one section sliced away, with bound fibers exposed in cross section. The compressed fiber keeps its finish, base, height and left-facing side view, with an inlaid doubled blue ice keels visible.",
+      "skills": [
+        "Tailoring",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Twicewinter supply bell",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "an upright bell-shaped crock surrounded by short strips of felted gray wool. With an unusually pale inner seam and a deep saturated outer color and an inlaid doubled blue ice keels, side-on facing left.",
+      "opened": "a strip pulled forward with a bundle of scrimshaw stock attached to the free end. The supply bell keeps its finish, base, height and left-facing side view, with an inlaid doubled blue ice keels visible.",
+      "skills": [
+        "Survival",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Twicewinter script tile fan",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a stiff fanned assembly of pale tiles joined by a narrow tarred silverwood spine. With an unusually pale inner seam and a deep saturated outer color and an inlaid doubled blue ice keels, side-on facing left.",
+      "opened": "two tiles flipped backward to uncover a tightly bound miniature ritual book. The script tile fan keeps its finish, base, height and left-facing side view, with an inlaid doubled blue ice keels visible.",
+      "skills": [
+        "Lore",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Twicewinter salve wheel",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "small",
+      "look": "a capped disk of tarred silverwood with small numbered tabs. With an unusually pale inner seam and a deep saturated outer color and an inlaid doubled blue ice keels, side-on facing left.",
+      "opened": "the tab rolled around to present a fresh layer of pale ointment. The salve wheel keeps its finish, base, height and left-facing side view, with an inlaid doubled blue ice keels visible.",
+      "skills": [
+        "Alchemy",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Twicewinter split bollard",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "a tarred silverwood bollard with a detached jagged top leaning against it. With an unusually pale inner seam and a deep saturated outer color and an inlaid doubled blue ice keels, side-on facing left.",
+      "opened": "the jagged top laid flat in the foot of the same bollard. The split bollard keeps its finish, base, height and left-facing side view, with an inlaid doubled blue ice keels visible.",
+      "skills": [
+        "Athletics",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Twicewinter colored handstone",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "small",
+      "look": "a smooth split stone wedged in a springy tarred silverwood base and wrapped at the top. With an unusually pale inner seam and a deep saturated outer color and an inlaid doubled blue ice keels, side-on facing left.",
+      "opened": "the patterned top uncovered beside a small fan of polished votive tokens. The colored handstone keeps its finish, base, height and left-facing side view, with an inlaid doubled blue ice keels visible.",
+      "skills": [
+        "Spirit",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Twicewinter salt cure stack",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a short rack of open tarred silverwood soaking pans with dark crystalline scum. With an unusually pale inner seam and a deep saturated outer color and an inlaid doubled blue ice keels, side-on facing left.",
+      "opened": "the pans nested mouth to mouth with a plug through their loops. The salt cure stack keeps its finish, base, height and left-facing side view, with an inlaid doubled blue ice keels visible.",
+      "skills": [
+        "Cooking",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Twicewinter sliding wicket",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a stand-alone frame of tarred silverwood with its single panel drawn across. With an unusually pale inner seam and a deep saturated outer color and an inlaid doubled blue ice keels, side-on facing left.",
+      "opened": "the panel slid fully to one side inside the same frame. The sliding wicket keeps its finish, base, height and left-facing side view, with an inlaid doubled blue ice keels visible.",
+      "skills": [
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Twicewinter sour vial rack",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "small",
+      "look": "a low tarred silverwood tray with tall purple vials and warped open caps. With an unusually pale inner seam and a deep saturated outer color and an inlaid doubled blue ice keels, side-on facing left.",
+      "opened": "the same vials with solid tarred silverwood caps pushed down. The sour vial rack keeps its finish, base, height and left-facing side view, with an inlaid doubled blue ice keels visible.",
+      "skills": [
+        "Alchemy",
+        "Doctor"
+      ]
+    }
+  ]
+}

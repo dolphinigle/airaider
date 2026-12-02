@@ -1,0 +1,386 @@
+{
+  "locationType": "Stronghold",
+  "enemy": "Zombies",
+  "location": "The sealed field citadel",
+  "line": "the dead occupy a quarantine fort built from enormous segmented lime doors",
+  "signs": "pale sealed fire windows, black drop handles, long folded quarantine frames",
+  "lair": "a five-ring disinfecting rotunda occupied by the corpse-callers",
+  "biome": "plains",
+  "mapLook": "white segmented walls with high black shutters and a pale rotunda",
+  "lean": 1,
+  "enemies": [
+    "Zombies",
+    "Skeletons",
+    "Slimes",
+    "Cultists"
+  ],
+  "rooms": [
+    {
+      "name": "Lime intake",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a broad blade-shaped lip above the rear windows carries dark seals in a repeating pattern.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Shutter comb",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, narrow spruce shutter slats bend down in a long row under a thick cap roof.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Open store slots",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, folded quarantine frames sit diagonally against separate windows in a gray storage gallery.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Long lime flank",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, black iron handles stand upright at each pale segment boundary above a crop of chalk blocks.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Desiccator arch",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, opaque dome lids rise behind small glazed vents in a low covered walk.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Tin strap assay",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, broad bands of white tin wrap each thick glazed wall arm of a marked dose stall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Draw handles yard",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, paired black handles stand tall beside crumbly groups of quarantine panels.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Fold cloth support",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, blank white wall cloths stand on short racks in a shaded lean-to.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Two-tone firing wall",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, narrow blue stripes run straight along the raised angle of a cooled brick intake.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Stretcher footroom",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, tall empty metal frames stand on end over rows of clay-lidded bins.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Ring disinfection",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, five overhead wrought hoops surround white-masked examination cases and clustered lime tribute. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Main cordon hold",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, broad segmented lime doors rise around one gate staff and racks of lidded coffin braces. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Limewall hinged cash tile",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a freestanding white tin paving sample with a blank hinged square on one face. With thick and dark reinforced edges and a riveted black handle on a lime-white slab, side-on facing left.",
+      "opened": "the hinged square raised to show coins in a shallow cutout. The hinged cash tile keeps its finish, base, height and left-facing side view, with a riveted black handle on a lime-white slab visible.",
+      "skills": [
+        "Mining",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Limewall lift locker",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a low white tin locker with a vertical sliding face. With thick and dark reinforced edges and a riveted black handle on a lime-white slab, side-on facing left.",
+      "opened": "the face caught at the top, a closed lockbox inside. The lift locker keeps its finish, base, height and left-facing side view, with a riveted black handle on a lime-white slab visible.",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Limewall stranded artisan",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman leaning on a white tin walking stick, lower face hidden by a unbleached linen hood. Clothing in unbleached linen with a small fabric patch shaped as black handle on a lime-white slab, side-on toward the left.",
+      "opened": "the same standing adult woman holding the stick upright and offering an empty hand left. The same adult woman keeps the unbleached linen with a small fabric patch shaped as black handle on a lime-white slab and the same side-on stance facing left.",
+      "skills": [
+        "Crafting",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Limewall sheltering lookout",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man sitting side-on with head behind a broad unbleached linen collar, stool under their feet. Clothing in unbleached linen with a small fabric patch shaped as black handle on a lime-white slab, side-on toward the left.",
+      "opened": "the same seated adult man with upright back and bound wrists resting on their lap. The same adult man keeps the unbleached linen with a small fabric patch shaped as black handle on a lime-white slab and the same side-on stance facing left.",
+      "skills": [
+        "Survival",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Limewall compressed fiber",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a long upright press cake bound in unbleached linen with precious fibers showing at both ends. With thick and dark reinforced edges and a riveted black handle on a lime-white slab, side-on facing left.",
+      "opened": "one section sliced away, with bound fibers exposed in cross section. The compressed fiber keeps its finish, base, height and left-facing side view, with a riveted black handle on a lime-white slab visible.",
+      "skills": [
+        "Tailoring",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Limewall shipment cage",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a squat white tin crate with an intricate slatted front. With thick and dark reinforced edges and a riveted black handle on a lime-white slab, side-on facing left.",
+      "opened": "its small door open on rows of milled salt bars. The shipment cage keeps its finish, base, height and left-facing side view, with a riveted black handle on a lime-white slab visible.",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Limewall prism journal",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a horn-shaped white tin slipcase with a round stopper. With thick and dark reinforced edges and a riveted black handle on a lime-white slab, side-on facing left.",
+      "opened": "the stopper set alongside with an embroidered folded journal showing. The prism journal keeps its finish, base, height and left-facing side view, with a riveted black handle on a lime-white slab visible.",
+      "skills": [
+        "Lore",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Limewall recovery stool",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "a three-legged white tin folding stool with a closed padded unbleached linen box on its seat. With thick and dark reinforced edges and a riveted black handle on a lime-white slab, side-on facing left.",
+      "opened": "the padded lid flipped to show soft splints and bandage. The recovery stool keeps its finish, base, height and left-facing side view, with a riveted black handle on a lime-white slab visible.",
+      "skills": [
+        "Doctor",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Limewall split ceramic drum",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "large",
+      "look": "a large white tin drum deformed by an outward crack on one side. With thick and dark reinforced edges and a riveted black handle on a lime-white slab, side-on facing left.",
+      "opened": "the cracked half detached and lying cradled in its unbroken half. The split ceramic drum keeps its finish, base, height and left-facing side view, with a riveted black handle on a lime-white slab visible.",
+      "skills": [
+        "Athletics",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Limewall jess clasp keeper",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a narrow scissoring rack whose empty hooks surround a squat unbleached linen bundle of reins. With thick and dark reinforced edges and a riveted black handle on a lime-white slab, side-on facing left.",
+      "opened": "the bundle unrolled around clearly separated leather grips and metal rings. The jess clasp keeper keeps its finish, base, height and left-facing side view, with a riveted black handle on a lime-white slab visible.",
+      "skills": [
+        "Animal Handling",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Limewall broken pickling hoops",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a squat barrel bowed at the sides with one rusted broken green hoop. With thick and dark reinforced edges and a riveted black handle on a lime-white slab, side-on facing left.",
+      "opened": "the barrel upright with a sound hoop visible on its edge and a capped mouth. The broken pickling hoops keeps its finish, base, height and left-facing side view, with a riveted black handle on a lime-white slab visible.",
+      "skills": [
+        "Cooking",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Limewall stacked weight stair",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "three broad solid treads stacked above one another in a stand with bent brackets. With thick and dark reinforced edges and a riveted black handle on a lime-white slab, side-on facing left.",
+      "opened": "the stacked treads spread sideways into a broad footed stair. The stacked weight stair keeps its finish, base, height and left-facing side view, with a riveted black handle on a lime-white slab visible.",
+      "skills": [
+        "Athletics",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Limewall irritant reed head",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "medium",
+      "look": "one dried oversized reed head standing in a triangular copper stand with a stiff spotted sheath. With thick and dark reinforced edges and a riveted black handle on a lime-white slab, side-on facing left.",
+      "opened": "the spotted sheath tucked into a straight cylinder slid down the same stem. The irritant reed head keeps its finish, base, height and left-facing side view, with a riveted black handle on a lime-white slab visible.",
+      "skills": [
+        "Nature",
+        "Tailoring"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "locationType": "Wastes",
+  "enemy": "Zombies",
+  "location": "The sunstamp necropolis",
+  "line": "an uncovered desert mortuary cemetery where heat cracked the painted casket stamps",
+  "signs": "sun-black pottery faces, cracked red seals, rusted burner slits",
+  "lair": "a long field of shelved pottery caskets topped by a sunken copper pyre lid",
+  "biome": "desert",
+  "mapLook": "sun-black caskets and a crooked copper pyre lid",
+  "lean": 2,
+  "enemies": [
+    "Zombies",
+    "Skeletons",
+    "Ghosts",
+    "Cultists"
+  ],
+  "rooms": [
+    {
+      "name": "Tomb stamp margin",
+      "look": "The walking ground is flat flat dry umber salt clay, running edge to edge to the bottom. Beyond its far edge, black pottery faces run in a low line above pale creeping dune sand",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Deadfall",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Red seal keeper shed",
+      "look": "The walking ground is flat broad soot grey paving, running edge to edge to the bottom. Beyond its far edge, flat creased seals gather along a sloping pottery lid",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Ash tray recess",
+      "look": "The walking ground is flat level dull red fired tile, running edge to edge to the bottom. Beyond its far edge, tall dark shelves turn toward a tiny red window at the back",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Shrine"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Bone stamp climb",
+      "look": "The walking ground is flat flat dry umber salt clay, running edge to edge to the bottom. Beyond its far edge, broad red and yellow sections of casket lid project from the bank",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Shrine",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Copper neck yard",
+      "look": "The walking ground is flat flat dry umber salt clay, running edge to edge to the bottom. Beyond its far edge, three rusted burn grills jut above the side of a crumbling scorched bowl",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Deadfall",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Slotted hand wharf",
+      "look": "The walking ground is flat broad soot grey paving, running edge to edge to the bottom. Beyond its far edge, narrow wooden rakes lie along a black row of incense slits",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Pyre-mouth closure",
+      "look": "The walking ground is flat flat dry umber salt clay, running edge to edge to the bottom. Beyond its far edge, the collapsed end of a large kiln mouth slopes away behind a fallen cap",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Deadfall",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Long face rack",
+      "look": "The walking ground is flat level dull red fired tile, running edge to edge to the bottom. Beyond its far edge, dull masks look in different directions along a small series of open dark shelves",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Shrine",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Clean pottery stool stops",
+      "look": "The walking ground is flat broad soot grey paving, running edge to edge to the bottom. Beyond its far edge, rust-red bands shade flat seats beside old ash cleanup boxes",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Ash tray border hall",
+      "look": "The walking ground is flat level dull red fired tile, running edge to edge to the bottom. Beyond its far edge, wide shallow copper trays lie below angled red benches",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sunstamped ranks",
+      "look": "The walking ground is flat flat dry umber salt clay, running edge to edge to the bottom. Beyond its far edge, long shelved burial ranks climb beneath a huge half-sunken copper pyre lid",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Pyre sight staircase",
+      "look": "The walking ground is flat broad soot grey paving, running edge to edge to the bottom. Beyond its far edge, two tall pale glass urn shapes light a tall tiered pyre arch",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Casket seal impression tills",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a narrow red stamp longbox packed with mortuary cloth and iron seal coins",
+      "opened": "coins fitted into a double register in its longbox with spare cloth folded back",
+      "skills": [
+        "Lore",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Pyre feeder sluice",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a turned square burner throat with a rigid red press tab near one side",
+      "opened": "the tab standing upright near its burnt frame beside a closed black-glass coffer",
+      "skills": [
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Sun-pressed mourning mouth",
+      "type": "Shrine",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a black cast-pottery casket mouth around a small milky agate mask",
+      "opened": "the tiny facial agate turned out to face left on a shifted pottery spacer",
+      "skills": [
+        "Artistry",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Heated funeral dress roll",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "an upright wide black ointment jar wound in clean pale flax below a red seal",
+      "opened": "the seal lifted from the cleaned neck with strained flax cloth wrapped open",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Oxidized pyre lift",
+      "type": "Deadfall",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a handled grey metal pyre lid tensioned at a dangerous slant on a carved base",
+      "opened": "the handle securely rung inside a curved clamp with the lid lowered",
+      "skills": [
+        "Melee",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Baked ash-arm gloves",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a pair of linen ash guards over a carved hand dressed in tough leather",
+      "opened": "the ash guards relaxed over one lower broad side, leather clips lying open",
+      "skills": [
+        "Melee",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Red mouth censer slug",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a short ceramic mouth holding green oil darkened at its bottom seam",
+      "opened": "a flat iron staple holding a new red stopper across its upper lip",
+      "skills": [
+        "Alchemy",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Pyre pallet latch hurdle",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a black pottery slab on a stout metal end frame with its red seal cracked",
+      "opened": "the heavy slab pivoted away into a red foot with its side rails flush",
+      "skills": [
+        "Ranged",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Funeral carrier putting safe things aside",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain cinnamon work apron and blue undercoat, face turned aside, leaning forward to check a copper pyre tray",
+      "opened": "the same copper pyre tray on its original spot after the traveller has left",
+      "skills": [
+        "Lore",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Ash archive binder taking a rest",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain brown linen shawl and dark underskirt, seated against a clay tray of stamped head rests with the face turned aside",
+      "opened": "the same adult man in a plain brown linen shawl and dark underskirt rests low on one knee at the same clay tray of stamped head rests, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Leadership"
+      ]
+    }
+  ]
+}

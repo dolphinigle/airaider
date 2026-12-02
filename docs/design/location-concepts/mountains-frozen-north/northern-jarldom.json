@@ -1,0 +1,333 @@
+{
+  "locationType": "Mountains / Frozen North",
+  "enemy": "Northern Jarldom",
+  "location": "The snowbound skerry road",
+  "line": "a winter porter fortress on the landward shoulder of an icebound island",
+  "signs": "carved whalebone markers, blue-grey furs, pinned pine runners",
+  "lair": "a snowy couloir before a white slat watch tower",
+  "biome": "taiga",
+  "mapLook": "pine runner gates on a snowy island shoulder",
+  "lean": 3,
+  "enemies": [
+    "Northern Jarldom",
+    "Wolfkin Tribes",
+    "Spirits",
+    "Soldiers"
+  ],
+  "rooms": [
+    {
+      "name": "Whalebone climb",
+      "look": "The walking ground is flat hard blue snow, running edge to edge to the bottom. Beyond its far edge, splayed guide ribs tilt into a slope of snow",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Sickness"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Runner planing roof",
+      "look": "The walking ground is flat whalebone-inlaid cedar, running edge to edge to the bottom. Beyond its far edge, pine runners bridge two oak rails high above",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Skin bundle store",
+      "look": "The walking ground is flat smoke-blue pine boards, running edge to edge to the bottom. Beyond its far edge, fur bundles block half a window over a pulled-out chest",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Wax seam fold",
+      "look": "The walking ground is flat whalebone-inlaid cedar, running edge to edge to the bottom. Beyond its far edge, yellow wax slabs line a thin plank bracing",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Sickness"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "White pass turn",
+      "look": "The walking ground is flat hard blue snow, running edge to edge to the bottom. Beyond its far edge, rimed boards tilt under a low snow cornice",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Camp steam beam",
+      "look": "The walking ground is flat whalebone-inlaid cedar, running edge to edge to the bottom. Beyond its far edge, dark blue felt walls open on either side of a clay bench",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sled crash grade",
+      "look": "The walking ground is flat hard blue snow, running edge to edge to the bottom. Beyond its far edge, sled runners spread across a distant layby below fallen ice",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Sickness",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cliff panel loft",
+      "look": "The walking ground is flat smoke-blue pine boards, running edge to edge to the bottom. Beyond its far edge, brittle white whalebone disks hang on low black brackets",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Warm windsill",
+      "look": "The walking ground is flat smoke-blue pine boards, running edge to edge to the bottom. Beyond its far edge, pale blue couch pads rise just above a broad stone oven",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Courier watch notch",
+      "look": "The walking ground is flat whalebone-inlaid cedar, running edge to edge to the bottom. Beyond its far edge, a clear view down a frost-blue chute opens beyond fur screens",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "White skerry watch",
+      "look": "The walking ground is flat hard blue snow, running edge to edge to the bottom. Beyond its far edge, a tall slatted watchtower frames a steep snow couloir",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Wrapped tower deck",
+      "look": "The walking ground is flat whalebone-inlaid cedar, running edge to edge to the bottom. Beyond its far edge, an open wooden parapet rises opposite a great bank of snow",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Skerry horn levy",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a thick whalebone scoop spiked into a wide box of pine-wax trade slabs and coins",
+      "opened": "the same scoop let down beside sorted coins and stock",
+      "skills": [
+        "Negotiation",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Runner dovetail case",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a squat pine polyhedron with pegged runner dovetails",
+      "opened": "the same pegged case opened beside a bound wooden lootbox",
+      "skills": [
+        "Crafting",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Deepblue bale pin",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a handful of glass turning blue around a long bone needle in a strap clamp",
+      "opened": "the same clamp opened beside the extracted needle",
+      "skills": [
+        "Artistry",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Rimed pine-wax cordial",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a short sealed horn of sweet tonic and a clean pad over a portable warmer",
+      "opened": "the same tonic unstoppered next to the pad",
+      "skills": [
+        "Doctor",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Skin-warp trip rail",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a flat sprung strip of pine wood in a broad standalone sled frame",
+      "opened": "the same rail tied back into its base with a clean peg",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Wool axis guard",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "two blue-grey split sleeves tied around a broad shaft stand",
+      "opened": "the same sleeves opened ready for use",
+      "skills": [
+        "Tailoring",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Burst dead wax bulb",
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a squat cylindrical container with dark vapour caught under a cracked wax lip",
+      "opened": "the same container sealed with a thick cedar plug",
+      "skills": [
+        "Alchemy",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Whalebone slide door",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a movable forked wind door fastened between high whale ribs",
+      "opened": "the same door dragged to one side against its bone frame",
+      "skills": [
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Skin-skier at the rope shed",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain blue wool tunic, face turned aside, standing in three-quarter back view with a hand resting on a feather packed skibag",
+      "opened": "the same feather packed skibag on its original spot after the traveller has left",
+      "skills": [
+        "Survival",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Tower runner lingering",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain brown fur cap and coat, seated against a horn wax holder with the face turned aside",
+      "opened": "the same adult man in a plain brown fur cap and coat kneels upright at the same horn wax holder, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Leadership",
+        "Survival"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "locationType": "Mountains / Frozen North",
+  "enemy": "Eastern Empire",
+  "location": "The frost-screen terraces",
+  "line": "a chain of cantilever covered rice stores under a snowy spur",
+  "signs": "indigo roofing tags, hexagonal grain bins, black timber screens",
+  "lair": "a striking hexagonal granary terrace hung between quartz outcrops",
+  "biome": "mountains",
+  "mapLook": "tiered snow granaries beside a narrow ridge",
+  "lean": 2,
+  "enemies": [
+    "Eastern Empire",
+    "Northern Jarldom",
+    "Soldiers",
+    "Spirits"
+  ],
+  "rooms": [
+    {
+      "name": "Screen ledge",
+      "look": "The walking ground is flat packed snow crust, running edge to edge to the bottom. Beyond its far edge, three carved screens step up behind slate benches",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Frosted store apron",
+      "look": "The walking ground is flat bamboo boards, running edge to edge to the bottom. Beyond its far edge, grain baskets fill pale recesses behind the roof line",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Tag hooks room",
+      "look": "The walking ground is flat black finished ash, running edge to edge to the bottom. Beyond its far edge, indigo tags hang from sloped beams above a deep shelf",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Quartz split porch",
+      "look": "The walking ground is flat bamboo boards, running edge to edge to the bottom. Beyond its far edge, two outcrops show through dark timber slats",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Ice spill stairs",
+      "look": "The walking ground is flat packed snow crust, running edge to edge to the bottom. Beyond its far edge, a gray ice fall slices across old shallow steps behind",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Frost mat screens",
+      "look": "The walking ground is flat bamboo boards, running edge to edge to the bottom. Beyond its far edge, cloth dividers hang above stacks of rice mats",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Dry sluice bridge",
+      "look": "The walking ground is flat packed snow crust, running edge to edge to the bottom. Beyond its far edge, a brick channel cuts a half circle in distance",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Ledger silo",
+      "look": "The walking ground is flat black finished ash, running edge to edge to the bottom. Beyond its far edge, timber beams crisscross the back above grain troughs",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Damp mitten bay",
+      "look": "The walking ground is flat black finished ash, running edge to edge to the bottom. Beyond its far edge, round low cloth pads face covered herb cups",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Sifter watch",
+      "look": "The walking ground is flat bamboo boards, running edge to edge to the bottom. Beyond its far edge, square sieves sit below a broad elm slat window",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Snow granary balcony",
+      "look": "The walking ground is flat bamboo boards, running edge to edge to the bottom. Beyond its far edge, hexagonal bins ring a huge raised screen",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Narrow quartz shelf",
+      "look": "The walking ground is flat packed snow crust, running edge to edge to the bottom. Beyond its far edge, large quartz fins stack towards a black gate outlined in snow",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Indigo millet drawer",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a woven grain cabinet with waxed milled bundles and bronze rice measures",
+      "opened": "the same cabinet open with its coin measures displayed in the flap",
+      "skills": [
+        "Cooking",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Quartz scoop boot",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a wide wooden grain scoop cover with a trembling ring",
+      "opened": "the same cover lifted back with a closed little wooden strongcase beside it",
+      "skills": [
+        "Crafting",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Hex bin plug",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a jade plug locked deep into a faceted grain bin cap",
+      "opened": "the same cap split around the lifted plug",
+      "skills": [
+        "Spirit",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Peony handlepot",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a short wide cooking flask with peeled peony roots and clean linen",
+      "opened": "the same flask uncapped with a filled bowl beside the linen",
+      "skills": [
+        "Nature",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Broken sifter hinge",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a wide angled sieve unpinned on a low frame",
+      "opened": "the same sieve closed and secured on the frame",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Frost bracer block",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a compact wood peg block wrapped with warm indigo pads",
+      "opened": "the same pads shrugged off their pegs and fitted flat",
+      "skills": [
+        "Tailoring",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Rotted husk barrel",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a self-contained short barrel with black damp grain husks and old wax",
+      "opened": "the same barrel fully capped with a clean wooden lid",
+      "skills": [
+        "Alchemy",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Grain-slide screen",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a narrow slatted screen with a dislodged sliding lower panel on its own base",
+      "opened": "the same screen with its door slid clean to the side",
+      "skills": [
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Grain clerk resting the pack",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain rough indigo vest, face turned aside, crouching behind a cloth-covered tally drum",
+      "opened": "the same cloth-covered tally drum on its original spot after the traveller has left",
+      "skills": [
+        "Negotiation",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Frost-screen porter turning back",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a worn grey working coat, seated against a grain scoop case with the face turned aside",
+      "opened": "the same adult woman in a worn grey working coat sits between folded knees at the same grain scoop case, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Leadership",
+        "Athletics"
+      ]
+    }
+  ]
+}

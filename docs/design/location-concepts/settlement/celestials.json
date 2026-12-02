@@ -1,0 +1,385 @@
+{
+  "locationType": "Settlement",
+  "enemy": "Celestials",
+  "location": "The brass hospice",
+  "line": "a hillside almshouse quarter under celestial wardens and their choir",
+  "signs": "brass order signs, cream pennant ladders, glazed sound tiles",
+  "lair": "a seven-sided assembly porch beneath a sundial shaped like a hand",
+  "biome": "hills",
+  "mapLook": "clusters of white hospice houses joined by brass-roofed lanes",
+  "lean": 2,
+  "enemies": [
+    "Celestials",
+    "Inquisitors",
+    "Eastern Empire"
+  ],
+  "rooms": [
+    {
+      "name": "Pilgrim's measurements",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, lines of brass yard rules mark the heights of the village receiving doors.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Bell palm",
+      "look": "The walking ground is pale ash parquet, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, hand-shaped brass plaques stand upright in the sheltered choir porch.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Clay vowel room",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, green, blue and white vowel-shaped tiles fill the back of music school niches.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Laundry forks",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, red clay laundry troughs sit among groups of four tally posts by the inn.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Hour stall",
+      "look": "The walking ground is level bone-white terrazzo, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, an elongated yellow vase hangs from the center of a roof of shallow arches.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Soft echo hall",
+      "look": "The walking ground is even green marble, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, broad felt curtains separate a row of curved seats in a small arts hall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Footbridge houses",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, narrow houses stand at intervals around a shallow drainage street behind the walk.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Bed roll arcade",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, thick blankets stand boxed in the stone arches near the village well.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Hymn terrace",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, rows of tuning stones ascend away from the path in a compact open square.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Pantry thresholds",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, tiny iron doors for baking boards ring the rear of a communal pantry.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Noon palm",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a sundial shaped like an open brass hand rises over offering chests in a seven-sided wooden porch. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Copper hospice roof",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a white gable of raised brass order signs meets two terraces of tribute cloth. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Hospice woven till",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a triangular cream felt market sling pinned across a narrow beam stand. With clean parallel bands of dye or paint and a painted wide brass palm, side-on facing left.",
+      "opened": "its upper edge unpinned with coin packets caught in the sagging sling. The woven till keeps its finish, base, height and left-facing side view, with a painted wide brass palm visible.",
+      "skills": [
+        "Tailoring",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Hospice leaf-jaw cupboard",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a split oval hammered electrum cupboard whose top seam resembles two pressed leaves. With clean parallel bands of dye or paint and a painted wide brass palm, side-on facing left.",
+      "opened": "the leaf-jaw halves spread around an intact red-bound coffer. The leaf-jaw cupboard keeps its finish, base, height and left-facing side view, with a painted wide brass palm visible.",
+      "skills": [
+        "Nature",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Hospice idle carrier",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman in a cream felt shoulder wrap, seated on a compact pack with back turned a little. Clothing in cream felt with a small fabric patch shaped as wide brass palm, side-on toward the left.",
+      "opened": "the same seated adult woman offering the folded carrying sash toward the left. The same adult woman keeps the cream felt with a small fabric patch shaped as wide brass palm and the same side-on stance facing left.",
+      "skills": [
+        "Leadership",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Hospice defeated handler",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man kneeling with back three-quarters turned, in a broad cream felt shoulder cape. Clothing in cream felt with a small fabric patch shaped as wide brass palm, side-on toward the left.",
+      "opened": "the same kneeling adult man holding bound wrists low in front. The same adult man keeps the cream felt with a small fabric patch shaped as wide brass palm and the same side-on stance facing left.",
+      "skills": [
+        "Animal Handling",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Hospice joint pearl",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "small",
+      "look": "a white joint-shaped stone balanced tightly between paired iron pads. With clean parallel bands of dye or paint and a painted wide brass palm, side-on facing left.",
+      "opened": "the white joint cracked and one polished pearl removed from its hollow. The joint pearl keeps its finish, base, height and left-facing side view, with a painted wide brass palm visible.",
+      "skills": [
+        "Mining",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Hospice wax apron pocket",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "look": "a folded shop apron standing alone in a stiff triangle around a narrow hammered electrum board. With clean parallel bands of dye or paint and a painted wide brass palm, side-on facing left.",
+      "opened": "three apron flaps spread over the board displaying bundles of votive discs. The wax apron pocket keeps its finish, base, height and left-facing side view, with a painted wide brass palm visible.",
+      "skills": [
+        "Crafting",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Hospice dose bladder case",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a narrow pressed cream felt envelope with a stiff round bulge near the top. With clean parallel bands of dye or paint and a painted wide brass palm, side-on facing left.",
+      "opened": "the envelope corners peeled back with a cleanly bound red dose vial inside. The dose bladder case keeps its finish, base, height and left-facing side view, with a painted wide brass palm visible.",
+      "skills": [
+        "Alchemy",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Hospice warming block",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "small",
+      "look": "a folded packet of cream felt around a flat hammered electrum block with round feet. With clean parallel bands of dye or paint and a painted wide brass palm, side-on facing left.",
+      "opened": "the same block with the top layer folded back to show spare cloth pads. The warming block keeps its finish, base, height and left-facing side view, with a painted wide brass palm visible.",
+      "skills": [
+        "Doctor",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Hospice sharp fan",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "an open fan of chipped hammered electrum vanes in a low turning cradle. With clean parallel bands of dye or paint and a painted wide brass palm, side-on facing left.",
+      "opened": "the fan folded into a narrow stack with the sharp edges enclosed. The sharp fan keeps its finish, base, height and left-facing side view, with a painted wide brass palm visible.",
+      "skills": [
+        "Ranged",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Hospice colored handstone",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "small",
+      "look": "a smooth split stone wedged in a springy hammered electrum base and wrapped at the top. With clean parallel bands of dye or paint and a painted wide brass palm, side-on facing left.",
+      "opened": "the patterned top uncovered beside a small fan of polished votive tokens. The colored handstone keeps its finish, base, height and left-facing side view, with a painted wide brass palm visible.",
+      "skills": [
+        "Spirit",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Hospice acrid paper pod",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a glazed hammered electrum egg shape with torn treated-paper pinwheels jutting out from a slit. With clean parallel bands of dye or paint and a painted wide brass palm, side-on facing left.",
+      "opened": "the slit capped with rings of plain wax binding around the captive paper. The acrid paper pod keeps its finish, base, height and left-facing side view, with a painted wide brass palm visible.",
+      "skills": [
+        "Artistry",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Hospice turning screen",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "an upright cream felt screen held closed by a thick hammered electrum gate spindle. With clean parallel bands of dye or paint and a painted wide brass palm, side-on facing left.",
+      "opened": "the frame rotated about the spindle to open the leftward way. The turning screen keeps its finish, base, height and left-facing side view, with a painted wide brass palm visible.",
+      "skills": [
+        "Tailoring",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Hospice splitting cinch",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "medium",
+      "look": "a ragged cream felt harness wrapped around a stripped hammered electrum saddle form. With clean parallel bands of dye or paint and a painted wide brass palm, side-on facing left.",
+      "opened": "the same harness folded under a smooth cream felt cover on the saddle form. The splitting cinch keeps its finish, base, height and left-facing side view, with a painted wide brass palm visible.",
+      "skills": [
+        "Tailoring",
+        "Animal Handling"
+      ]
+    }
+  ]
+}

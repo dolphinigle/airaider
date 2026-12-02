@@ -1,0 +1,385 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Eastern Empire",
+  "location": "The pavilion of suspended rain",
+  "line": "court physicians collect motionless rain above a strange glazed palace",
+  "signs": "blue raindrop porcelain, paper flood calendars, black seal rods",
+  "lair": "a blue silk examination dais under a ceiling of hanging porcelain raindrops",
+  "biome": "riverlands",
+  "mapLook": "broad floating blue roofs over spiral paths of porcelain rain",
+  "lean": 2,
+  "enemies": [
+    "Eastern Empire",
+    "Spirits",
+    "Celestials"
+  ],
+  "rooms": [
+    {
+      "name": "First drops",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, strings of solid glazed raindrops stop in a perfectly level row well behind the path.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Threaded flood awning",
+      "look": "The walking ground is pale ash parquet, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, blue roof folds wrap around glass pegs holding paper flood scales.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Sketched shower",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, one wall of translucent gray tile is vertically striped with upside-down reed-pen strokes.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Sheared rainfall",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, three narrow crystal sheets descend on a bias into wide porcelain cups outside the palace wall.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Receding eaves",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, seven narrow lines of cut blue roof tiles step back independently behind a rank of rain plugs.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Last dry physician",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, fine hair-reed bundle shapes lean under a pale stone clinic canopy at the back of a clean hall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Water bird seals",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, white piles of carved duckbill stamps point outward from the holes of a freestanding glazed arch.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Umbrella stem corridor",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, lacquered umbrella stems hang downward directly from a slatted wooden ceiling.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Dry interval",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, blue clay slivers of glazed raindrops glint in recesses between plain black seal rods.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Indigo throat",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, an oval unlit opening in a white wall ends in lines of glazed rods tilted left.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Still rain dais",
+      "look": "The walking ground is pale ash parquet, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a ceiling of porcelain raindrops hangs over the blue silk examination dais and muted flood tribute. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "The physician's cloud",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a low cloud-shaped carved porcelain arch encloses cabinets of dry medicines and record fans. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Stillrain coin abacus",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "an arched blue cloisonné counting rack with blank counter sleeves. With an unusually pale inner seam and a deep saturated outer color and an inlaid row of three glazed blue droplets, side-on facing left.",
+      "opened": "the sleeves swung forward with coins showing. The coin abacus keeps its finish, base, height and left-facing side view, with an inlaid row of three glazed blue droplets visible.",
+      "skills": [
+        "Crafting",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Stillrain wedged sledge",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a low goods sledge in faded blue cotton with an immovable-looking standing cargo bundle. With an unusually pale inner seam and a deep saturated outer color and an inlaid row of three glazed blue droplets, side-on facing left.",
+      "opened": "the cargo wrap split along its top to reveal a closed lidded travel box. The wedged sledge keeps its finish, base, height and left-facing side view, with an inlaid row of three glazed blue droplets visible.",
+      "skills": [
+        "Athletics",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Stillrain tired interpreter",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman in a loose blue cotton coat seated with forearms folded and head turned left. Clothing in blue cotton with a small fabric patch shaped as row of three glazed blue droplets, side-on toward the left.",
+      "opened": "the same seated adult woman offering a rolled letter left. The same adult woman keeps the blue cotton with a small fabric patch shaped as row of three glazed blue droplets and the same side-on stance facing left.",
+      "skills": [
+        "Lore",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Stillrain separated keeper",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man kneeling and bent forward over one side of a standing blue cloisonné basket. Clothing in blue cotton with a small fabric patch shaped as row of three glazed blue droplets, side-on toward the left.",
+      "opened": "the kneeling adult man with the basket turned aside and wrists tied over their closed coat. The same adult man keeps the blue cotton with a small fabric patch shaped as row of three glazed blue droplets and the same side-on stance facing left.",
+      "skills": [
+        "Athletics",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Stillrain relic briquette",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "small",
+      "look": "a wedged prism of blue cloisonné with flecks of unusual metal along its thick flank. With an unusually pale inner seam and a deep saturated outer color and an inlaid row of three glazed blue droplets, side-on facing left.",
+      "opened": "a wedge chipped loose to expose a single coherent inclusion. The relic briquette keeps its finish, base, height and left-facing side view, with an inlaid row of three glazed blue droplets visible.",
+      "skills": [
+        "Mining",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Stillrain raised cooper roll",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "three loose barrels tied upright with blue cotton webbing to a bent wood frame. With an unusually pale inner seam and a deep saturated outer color and an inlaid row of three glazed blue droplets, side-on facing left.",
+      "opened": "the large barrel cover turned down behind its contents of dry grain. The raised cooper roll keeps its finish, base, height and left-facing side view, with an inlaid row of three glazed blue droplets visible.",
+      "skills": [
+        "Athletics",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Stillrain pendant frame",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a flat upright blue cloisonné frame with a narrow blue cotton privacy flap. With an unusually pale inner seam and a deep saturated outer color and an inlaid row of three glazed blue droplets, side-on facing left.",
+      "opened": "the flap folded down and an enamel pendant visible in a recess. The pendant frame keeps its finish, base, height and left-facing side view, with an inlaid row of three glazed blue droplets visible.",
+      "skills": [
+        "Artistry",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Stillrain mender basket",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "a set of stiff blue cotton loops folded around a small wooden oval with a handle. With an unusually pale inner seam and a deep saturated outer color and an inlaid row of three glazed blue droplets, side-on facing left.",
+      "opened": "the woven loops parted to show bandage rolls supported by the wooden oval. The mender basket keeps its finish, base, height and left-facing side view, with an inlaid row of three glazed blue droplets visible.",
+      "skills": [
+        "Doctor",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Stillrain top-heavy wax slab",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "large",
+      "look": "an enormous slab of hardened wax tilted on one corner inside a thin frame. With an unusually pale inner seam and a deep saturated outer color and an inlaid row of three glazed blue droplets, side-on facing left.",
+      "opened": "the slab set against the frame in one stable arc with its upper wedge seated. The top-heavy wax slab keeps its finish, base, height and left-facing side view, with an inlaid row of three glazed blue droplets visible.",
+      "skills": [
+        "Spirit",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Stillrain relay charms",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a tiered blue cloisonné stand with its blue cotton charm ties bundled together. With an unusually pale inner seam and a deep saturated outer color and an inlaid row of three glazed blue droplets, side-on facing left.",
+      "opened": "the ties spread along the same stand with their polished ends aligned. The relay charms keeps its finish, base, height and left-facing side view, with an inlaid row of three glazed blue droplets visible.",
+      "skills": [
+        "Spirit",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Stillrain bad salt table",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a short green copper table with overgrown salt cakes in its rimmed recesses. With an unusually pale inner seam and a deep saturated outer color and an inlaid row of three glazed blue droplets, side-on facing left.",
+      "opened": "the same table with the salt cakes stacked under a clean thick lid. The bad salt table keeps its finish, base, height and left-facing side view, with an inlaid row of three glazed blue droplets visible.",
+      "skills": [
+        "Cooking",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Stillrain tabernacle leaf",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a portable blue cloisonné frame with broad leaflike panels meeting in the middle. With an unusually pale inner seam and a deep saturated outer color and an inlaid row of three glazed blue droplets, side-on facing left.",
+      "opened": "the panels hinged back along the outer sides. The tabernacle leaf keeps its finish, base, height and left-facing side view, with an inlaid row of three glazed blue droplets visible.",
+      "skills": [
+        "Spirit",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Stillrain stinging burs",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "medium",
+      "look": "an upright tuft of hooked dark burs in a narrow blue cloisonné drying cup. With an unusually pale inner seam and a deep saturated outer color and an inlaid row of three glazed blue droplets, side-on facing left.",
+      "opened": "the stalks folded into the cup under a broad cork collar. The stinging burs keeps its finish, base, height and left-facing side view, with an inlaid row of three glazed blue droplets visible.",
+      "skills": [
+        "Nature",
+        "Animal Handling"
+      ]
+    }
+  ]
+}

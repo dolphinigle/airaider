@@ -1,0 +1,387 @@
+{
+  "locationType": "Ruins",
+  "enemy": "Orc Horde",
+  "location": "The toppled racecourse",
+  "line": "orcs run a draft-beast muster in a ruined chariot track",
+  "signs": "flaked zebra shields, chariot axle bundles, painted lap stones",
+  "lair": "the broken finish arch over a high bench of tribute yokes",
+  "biome": "savanna",
+  "mapLook": "wide dust oval with two freestanding brown arches and an orange tent",
+  "lean": 2,
+  "enemies": [
+    "Orc Horde",
+    "Greenskins",
+    "Beasts",
+    "Bandits",
+    "Tribesmen"
+  ],
+  "rooms": [
+    {
+      "name": "Lap clapper",
+      "look": "The walking ground is tamped red earth, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two upright painted lap stones flank a long wooden beam rising into open air.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Wheel apron",
+      "look": "The walking ground is tamped red earth, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, iron banded wheel rims overlap in staggered rows under a leather sunshade.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Lap officials' box",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, racing icons are ghosted onto a wall behind a tilted row of wicker chairs.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Yoke break",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, long ox yokes lean against the open remains of a bronze ticket gate.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Earth-roller shed",
+      "look": "The walking ground is broad sandstone tiles, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a tapering stone roller and wedge handles fill the open front of a low roof.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Shade basin",
+      "look": "The walking ground is tamped red earth, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a dish of thick yellow glaze stands on a rear wall between covered sling racks.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Zebra gate",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, half-painted dark panels run across the flank of a shattered grandstand.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Gutter reach",
+      "look": "The walking ground is weathered oak planks, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, behind the track stand two small portable retaining frames under a stone canopy.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Whip pylon",
+      "look": "The walking ground is tamped red earth, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a tall round marker wrapped in red leather rises from among fallen carved horse panels.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Tack cellar",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, high shelves of empty bridle supports stand behind a low hanging sand screen.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Finish arch",
+      "look": "The walking ground is broad sandstone tiles, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two long arch segments shelter a high array of tribute yokes and stacked chariot hubs. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Outer lap pole",
+      "look": "The walking ground is tamped red earth, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, red and ochre cloths hang halfway up a pair of striped stone pylons over surrendered shields. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Lapstone turning pig bank",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a broad beaten copper bank shaped like a sitting pig with two pointed legs. With scuffed edges and patchy gray patina and a chipped black zebra bar, side-on facing left.",
+      "opened": "the pig rolled halfway on those legs with coins showing between split cheeks. The turning pig bank keeps its finish, base, height and left-facing side view, with a chipped black zebra bar visible.",
+      "skills": [
+        "Artistry",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Lapstone pivot shrine",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a triangular beaten copper display frame with an inset plaque on a central axle. With scuffed edges and patchy gray patina and a chipped black zebra bar, side-on facing left.",
+      "opened": "the plaque swung inward, revealing a closed ring-handled box. The pivot shrine keeps its finish, base, height and left-facing side view, with a chipped black zebra bar visible.",
+      "skills": [
+        "Spirit",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Lapstone tired interpreter",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman in a loose rust-colored hide coat seated with forearms folded and head turned left. Clothing in rust-colored hide with a small fabric patch shaped as black zebra bar, side-on toward the left.",
+      "opened": "the same seated adult woman offering a rolled letter left. The same adult woman keeps the rust-colored hide with a small fabric patch shaped as black zebra bar and the same side-on stance facing left.",
+      "skills": [
+        "Lore",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Lapstone corner runner",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man leaning back against a short bundle of upright hollow reeds, boot planted on a low case. Clothing in rust-colored hide with a small fabric patch shaped as black zebra bar, side-on toward the left.",
+      "opened": "the leaning adult man with hands brought together in front in a plain wrist tie beside the same reeds. The same adult man keeps the rust-colored hide with a small fabric patch shaped as black zebra bar and the same side-on stance facing left.",
+      "skills": [
+        "Athletics",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Lapstone rune crystal",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "small",
+      "look": "a forked short crystal with trapped vein markings held upright in a rust-colored hide collar. With scuffed edges and patchy gray patina and a chipped black zebra bar, side-on facing left.",
+      "opened": "one fork wrapped loosely beside the still-standing crystal. The rune crystal keeps its finish, base, height and left-facing side view, with a chipped black zebra bar visible.",
+      "skills": [
+        "Magic",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Lapstone freight tablet rack",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a beaten copper stair-rack with shut tabs staggered over each low box. With scuffed edges and patchy gray patina and a chipped black zebra bar, side-on facing left.",
+      "opened": "a stepped tab lifted over three bundles of good harness fittings. The freight tablet rack keeps its finish, base, height and left-facing side view, with a chipped black zebra bar visible.",
+      "skills": [
+        "Negotiation",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Lapstone charm muzzle",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a beaten copper model animal head with its mouth shut and a rust-colored hide throat wrap. With scuffed edges and patchy gray patina and a chipped black zebra bar, side-on facing left.",
+      "opened": "the jaw hinged open around a carved protective charm. The charm muzzle keeps its finish, base, height and left-facing side view, with a chipped black zebra bar visible.",
+      "skills": [
+        "Animal Handling",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Lapstone herb press",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high beaten copper mortar set in a square standing rack with folded rust-colored hide cloths. With scuffed edges and patchy gray patina and a chipped black zebra bar, side-on facing left.",
+      "opened": "the pestle on its rest beside green dressing in the exposed bowl. The herb press keeps its finish, base, height and left-facing side view, with a chipped black zebra bar visible.",
+      "skills": [
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Lapstone sagging jar stand",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "large",
+      "look": "a short beaten copper cart with its clay jars wedged together on the slumped high side. With scuffed edges and patchy gray patina and a chipped black zebra bar, side-on facing left.",
+      "opened": "the jars packed side to side along the level lower shelves. The sagging jar stand keeps its finish, base, height and left-facing side view, with a chipped black zebra bar visible.",
+      "skills": [
+        "Athletics",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Lapstone jess clasp keeper",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a narrow scissoring rack whose empty hooks surround a squat rust-colored hide bundle of reins. With scuffed edges and patchy gray patina and a chipped black zebra bar, side-on facing left.",
+      "opened": "the bundle unrolled around clearly separated leather grips and metal rings. The jess clasp keeper keeps its finish, base, height and left-facing side view, with a chipped black zebra bar visible.",
+      "skills": [
+        "Animal Handling",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Lapstone poor draft cowl",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a freestanding beaten copper cone with flaky lined shutters and a rust-colored hide skirt. With scuffed edges and patchy gray patina and a chipped black zebra bar, side-on facing left.",
+      "opened": "the shutters aligned edge to edge and the skirt tied close. The poor draft cowl keeps its finish, base, height and left-facing side view, with a chipped black zebra bar visible.",
+      "skills": [
+        "Crafting",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Lapstone sliding wicket",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a stand-alone frame of beaten copper with its single panel drawn across. With scuffed edges and patchy gray patina and a chipped black zebra bar, side-on facing left.",
+      "opened": "the panel slid fully to one side inside the same frame. The sliding wicket keeps its finish, base, height and left-facing side view, with a chipped black zebra bar visible.",
+      "skills": [
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Lapstone cauterized bark patch",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "medium",
+      "look": "a pale bark plaque with black spiky edges on a footed rack. With scuffed edges and patchy gray patina and a chipped black zebra bar, side-on facing left.",
+      "opened": "the black edges covered with plain linen while the plaque stays upright. The cauterized bark patch keeps its finish, base, height and left-facing side view, with a chipped black zebra bar visible.",
+      "skills": [
+        "Nature",
+        "Doctor"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "locationType": "Stronghold",
+  "enemy": "Western Kingdom",
+  "location": "The faceted shield keep",
+  "line": "kingdom knights built a polygonal keep whose defenses echo their steel shields",
+  "signs": "angled arrow cheeks, painted heraldic shutters, bright escutcheon brackets",
+  "lair": "an eight-sided hall with a freestanding revolving heraldic shield",
+  "biome": "plains",
+  "mapLook": "octagonal white castle with angled shield wings of different widths",
+  "lean": 3,
+  "enemies": [
+    "Western Kingdom",
+    "Soldiers",
+    "Northern Jarldom",
+    "Inquisitors"
+  ],
+  "rooms": [
+    {
+      "name": "Outer arrow cheek",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, each shallow alcove in the low limestone wall repeats two outward angled cheek faces.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Penner screens",
+      "look": "The walking ground is weathered oak planks, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, tall flat heraldic panels stand under a narrow plain plank roof behind a file of pale door posts.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Bracket vault",
+      "look": "The walking ground is seamless cold iron plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, paired black escutcheon brackets hold rows of unpainted shield practice boards.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Spurs stair court",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, long spurred forms shadow a wide open court of short square watch walls.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Angle brace balcony",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, hand-wide brass ribs alternate diagonally under a shelter carried by stout shields.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Withdrawn shutter hall",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, rows of high window toggles project from a wide recessed wall below the gallery.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Forecourse shield pockets",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, high angled webs of masonry line three sides of an open forecourt.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Boot register",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, white tilting bins hold iron foot coverings along one wall of a covered supply porch.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Bannerets crossing",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, small heraldic shutters alternate black and yellow down the rear corner of a sunny lane.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Closed lance trough",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, blank knobs in separate paint colors mark the sheath line of a tall reddish hall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Revolving shield hall",
+      "look": "The walking ground is pale ash parquet, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, an octagonal white chamber frames one immense rotating shield above armored tribute cases. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Graded wall seat",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, three distinct shield wings project from a high dais flanked by clamped records and silver regalia. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Shieldcheek bell purse",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a pear-shaped undyed worsted purse inside an unlit three-footed bell frame. With thick and dark reinforced edges and a riveted clipped silver chevron, side-on facing left.",
+      "opened": "the pear purse inverted with coins resting in its own open mouth. The bell purse keeps its finish, base, height and left-facing side view, with a riveted clipped silver chevron visible.",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Shieldcheek leaf-jaw cupboard",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a split oval tin-plated iron cupboard whose top seam resembles two pressed leaves. With thick and dark reinforced edges and a riveted clipped silver chevron, side-on facing left.",
+      "opened": "the leaf-jaw halves spread around an intact red-bound coffer. The leaf-jaw cupboard keeps its finish, base, height and left-facing side view, with a riveted clipped silver chevron visible.",
+      "skills": [
+        "Nature",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Shieldcheek unhoused cook",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman in a long undyed worsted apron seated cross-legged behind a closed copper cooking pot facing left. Clothing in undyed worsted with a small fabric patch shaped as clipped silver chevron, side-on toward the left.",
+      "opened": "the adult woman lifting the pot cover to show a clean inside and offering it with a palm up. The same adult woman keeps the undyed worsted with a small fabric patch shaped as clipped silver chevron and the same side-on stance facing left.",
+      "skills": [
+        "Cooking",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Shieldcheek separated keeper",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man kneeling and bent forward over one side of a standing tin-plated iron basket. Clothing in undyed worsted with a small fabric patch shaped as clipped silver chevron, side-on toward the left.",
+      "opened": "the kneeling adult man with the basket turned aside and wrists tied over their closed coat. The same adult man keeps the undyed worsted with a small fabric patch shaped as clipped silver chevron and the same side-on stance facing left.",
+      "skills": [
+        "Athletics",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Shieldcheek briar amber",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a fossil-colored amber growth wound around a tin-plated iron miniature fork. With thick and dark reinforced edges and a riveted clipped silver chevron, side-on facing left.",
+      "opened": "one ring of the amber lifted away from the fork exposing a clean pale cross section. The briar amber keeps its finish, base, height and left-facing side view, with a riveted clipped silver chevron visible.",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Shieldcheek freight tablet rack",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a tin-plated iron stair-rack with shut tabs staggered over each low box. With thick and dark reinforced edges and a riveted clipped silver chevron, side-on facing left.",
+      "opened": "a stepped tab lifted over three bundles of good enameled escutcheons. The freight tablet rack keeps its finish, base, height and left-facing side view, with a riveted clipped silver chevron visible.",
+      "skills": [
+        "Negotiation",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Shieldcheek ring case",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a sculpted tin-plated iron hand display with stub ends held together. With thick and dark reinforced edges and a riveted clipped silver chevron, side-on facing left.",
+      "opened": "one stub folded down with a pale stone ring at the knuckle. The ring case keeps its finish, base, height and left-facing side view, with a riveted clipped silver chevron visible.",
+      "skills": [
+        "Roguery",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Shieldcheek wash stand",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall tin-plated iron ewer in a fitted cradle with a clean undyed worsted pouch tied at the neck. With thick and dark reinforced edges and a riveted clipped silver chevron, side-on facing left.",
+      "opened": "the same ewer tilted, a basin below holding a shallow measure of clean water. The wash stand keeps its finish, base, height and left-facing side view, with a riveted clipped silver chevron visible.",
+      "skills": [
+        "Doctor",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Shieldcheek split bollard",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "a tin-plated iron bollard with a detached jagged top leaning against it. With thick and dark reinforced edges and a riveted clipped silver chevron, side-on facing left.",
+      "opened": "the jagged top laid flat in the foot of the same bollard. The split bollard keeps its finish, base, height and left-facing side view, with a riveted clipped silver chevron visible.",
+      "skills": [
+        "Athletics",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Shieldcheek support sleeve press",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a small tin-plated iron press with two curly fingers holding worn sleeve braces. With thick and dark reinforced edges and a riveted clipped silver chevron, side-on facing left.",
+      "opened": "the curly fingers unfolded to expose fitted fresh braces at the sides. The support sleeve press keeps its finish, base, height and left-facing side view, with a riveted clipped silver chevron visible.",
+      "skills": [
+        "Smithing",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Shieldcheek bad salt table",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a short green copper table with overgrown salt cakes in its rimmed recesses. With thick and dark reinforced edges and a riveted clipped silver chevron, side-on facing left.",
+      "opened": "the same table with the salt cakes stacked under a clean thick lid. The bad salt table keeps its finish, base, height and left-facing side view, with a riveted clipped silver chevron visible.",
+      "skills": [
+        "Cooking",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Shieldcheek paired leaf handles",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a pair of nested oval wooden frames rotated together between two tapered posts. With thick and dark reinforced edges and a riveted clipped silver chevron, side-on facing left.",
+      "opened": "the oval frames spread out like a book with a clear opening left. The paired leaf handles keeps its finish, base, height and left-facing side view, with a riveted clipped silver chevron visible.",
+      "skills": [
+        "Nature",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Shieldcheek flaking curse tokens",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "small",
+      "look": "a ring of bright tin-plated iron tokens hanging on a dark curled footed stand. With thick and dark reinforced edges and a riveted clipped silver chevron, side-on facing left.",
+      "opened": "the ring still suspended within a short hinged cloth guard folded around the tokens. The flaking curse tokens keeps its finish, base, height and left-facing side view, with a riveted clipped silver chevron visible.",
+      "skills": [
+        "Spirit",
+        "Lore"
+      ]
+    }
+  ]
+}

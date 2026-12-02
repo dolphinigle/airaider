@@ -1,0 +1,333 @@
+{
+  "locationType": "Caves / Undercity",
+  "enemy": "Orc Horde",
+  "location": "The salting stone warren",
+  "line": "a maze of small dugout salt sheds under a broad abandoned chalk mine",
+  "signs": "red ash wedges, oak salt spades, yellow tusk hooks",
+  "lair": "a broad salt terrace below blocky wooden cutting scaffolds",
+  "biome": "mountains",
+  "mapLook": "blocky chalk mine crowded with small salt sheds",
+  "lean": 2,
+  "enemies": [
+    "Orc Horde",
+    "Greenskins",
+    "Golems",
+    "Slavers"
+  ],
+  "rooms": [
+    {
+      "name": "Spade chalk crack",
+      "look": "The walking ground is flat compacted salt gravel, running edge to edge to the bottom. Beyond its far edge, a low crack holds the beginnings of five pale piers",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Wedge unloading cave",
+      "look": "The walking ground is flat wide slate boards, running edge to edge to the bottom. Beyond its far edge, oak salt spades hang above compact chocks",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Yellow hook stores",
+      "look": "The walking ground is flat wide slate boards, running edge to edge to the bottom. Beyond its far edge, bright tusk hooks suspend bulging mineral stock",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Low salt rack",
+      "look": "The walking ground is flat wide slate boards, running edge to edge to the bottom. Beyond its far edge, small salt cubes hold a square back wall firm",
+      "cover": "indoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sheared column slip",
+      "look": "The walking ground is flat compacted salt gravel, running edge to edge to the bottom. Beyond its far edge, an uneven seam behind the far edge juts toward daylight",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Packed sack crawl",
+      "look": "The walking ground is flat wide slate boards, running edge to edge to the bottom. Beyond its far edge, sacks rest upright in a run of short slots",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Fallen salt chamber",
+      "look": "The walking ground is flat wide slate boards, running edge to edge to the bottom. Beyond its far edge, dark carved wedges along the rear have slipped into a dense pile",
+      "cover": "indoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Wedgework bench stand",
+      "look": "The walking ground is flat wide slate boards, running edge to edge to the bottom. Beyond its far edge, a great triangle of old beams surrounds chocks",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Salt bath bench",
+      "look": "The walking ground is flat wide slate boards, running edge to edge to the bottom. Beyond its far edge, several pails stand up near flat tied-down bench pads",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Red ash steps",
+      "look": "The walking ground is flat compacted salt gravel, running edge to edge to the bottom. Beyond its far edge, red steps steer into a dim upper niche in stone",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Forked salt terrace",
+      "look": "The walking ground is flat wide slate boards, running edge to edge to the bottom. Beyond its far edge, blocky cutting frames lift a broad outcrop above distant steps",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Hook scaffold dome",
+      "look": "The walking ground is flat wide slate boards, running edge to edge to the bottom. Beyond its far edge, heavy tusk hooks arch above a pale ring of scaffolding",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Strong salt bag",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a tight drawstring bag on a slate foot holding salt bricks and red metal chits",
+      "opened": "the same bag gaping with the chits counted alongside bricks",
+      "skills": [
+        "Mining",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Chalk-scraper boot",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a squat rounded wood boot bound around a pale chalk cover",
+      "opened": "the same cover opened to reveal a still-closed shallow lootbox",
+      "skills": [
+        "Crafting",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Red ash lens wedge",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a white and green sliver of glass locked into a short red ash wedge",
+      "opened": "the same wedge parted with the glass resting on its foot",
+      "skills": [
+        "Artistry",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Salt tea clout",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a flat stone jug set against green folded compress cloth",
+      "opened": "the same jug uncapped and layer of cloth pulled open",
+      "skills": [
+        "Alchemy",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Broken salt jack",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a broad oak salt jack with a stuck short sliding foot",
+      "opened": "the same foot adjusted securely beside its jack",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Salt guard arm form",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a stand with stiff protective ash cuffs wrapped in white cloth",
+      "opened": "the same cloth unwrapped and cuffs ready beside it",
+      "skills": [
+        "Smithing",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Waste ash scoop",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a low angled scoop filled with acid salt sludge",
+      "opened": "the same scoop closed off by a flat little board",
+      "skills": [
+        "Alchemy",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Oak mine grate",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a low oak grate on two freestanding support blocks",
+      "opened": "the same grate rotated to the back and held on its blocks",
+      "skills": [
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Crate fitter losing the trail",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain olive working shirt and coat, face turned aside, leaning forward to check a wood rasp case",
+      "opened": "the same wood rasp case on its original spot after the traveller has left",
+      "skills": [
+        "Crafting",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Spade captain backed off",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain russet overcoat, seated against an anchored empty salt tray with the face turned aside",
+      "opened": "the same adult man in a plain russet overcoat rests low on one knee at the same anchored empty salt tray, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Mining",
+        "Leadership"
+      ]
+    }
+  ]
+}

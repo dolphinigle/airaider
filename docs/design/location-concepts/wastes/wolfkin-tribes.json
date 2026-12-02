@@ -1,0 +1,333 @@
+{
+  "locationType": "Wastes",
+  "enemy": "Wolfkin Tribes",
+  "location": "The noon nose stones",
+  "line": "waybends around a canyon marked by tall seasonal scent stacks",
+  "signs": "dark scent plaits, ringed sandstone guideposts, square ochre hide panels",
+  "lair": "a deep orange canyon bowl ringed by tall cinnamon scent stones",
+  "biome": "desert",
+  "mapLook": "large scent posts spiraling around an orange canyon lip",
+  "lean": 2,
+  "enemies": [
+    "Wolfkin Tribes",
+    "Beasts",
+    "Spirits",
+    "Orc Horde"
+  ],
+  "rooms": [
+    {
+      "name": "Shaded nose stack",
+      "look": "The walking ground is flat level dark orange sandstone, running edge to edge to the bottom. Beyond its far edge, five square blocks wrapped in dark braid face one flat side of a canyon",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Brown straw rest",
+      "look": "The walking ground is flat flat gray sanded floorboards, running edge to edge to the bottom. Beyond its far edge, uneven square ochre hides cast bright orange shade along poles",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Chalk scent cupboard",
+      "look": "The walking ground is flat flat light tan rock plates, running edge to edge to the bottom. Beyond its far edge, broad curved slabs back crooked shelving of lidded terracotta cups",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Low red hide screen",
+      "look": "The walking ground is flat level dark orange sandstone, running edge to edge to the bottom. Beyond its far edge, a thin tan ridge marks the lip of a huge red rock formation",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Canyon nose bend",
+      "look": "The walking ground is flat level dark orange sandstone, running edge to edge to the bottom. Beyond its far edge, sandstone pillars of increasing height rise toward a far river cut",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Clear noon turn",
+      "look": "The walking ground is flat flat gray sanded floorboards, running edge to edge to the bottom. Beyond its far edge, low lap cloths hang from a tall and narrow forked overhang",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Dry tumble board",
+      "look": "The walking ground is flat level dark orange sandstone, running edge to edge to the bottom. Beyond its far edge, a broken trail litter sinks into a bed of white ochre scraps",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Birch scent ballway",
+      "look": "The walking ground is flat flat light tan rock plates, running edge to edge to the bottom. Beyond its far edge, tanned strings hang from a narrow light slit behind pale rolling stones",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Scent marks rest",
+      "look": "The walking ground is flat flat gray sanded floorboards, running edge to edge to the bottom. Beyond its far edge, one oak corner overhangs laid brown mats between red clay cups",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Midday scent cabinet",
+      "look": "The walking ground is flat flat light tan rock plates, running edge to edge to the bottom. Beyond its far edge, sections of dry willow stand in painted shelves under a red slit",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Canyon scent bowl",
+      "look": "The walking ground is flat level dark orange sandstone, running edge to edge to the bottom. Beyond its far edge, tall ringed cinnamon waystones sweep along an orange cliff curve",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Dark noon pocket",
+      "look": "The walking ground is flat flat gray sanded floorboards, running edge to edge to the bottom. Beyond its far edge, a deep sandstone eye opens beneath an enormous low eye brow of dark orange rock",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Ochre stripe purse stick",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a half-length oak frame clad with dry scent pouches and drilled bronze track fees",
+      "opened": "the bronze loops separated from the bags and threaded on the short end of the frame",
+      "skills": [
+        "Animal Handling",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Dark plait twist roll",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a narrow sandalwood scent roll wrapped over a concealed tile on a stiff board",
+      "opened": "the roll uncoiled into its outer holder beside a brown tied loot case",
+      "skills": [
+        "Roguery",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Waystone pinch charm",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a short tan rock slab shaped to a bent nose with one carved grey seal plate",
+      "opened": "the grey seal resting along a red groove with the slab's side turned up",
+      "skills": [
+        "Artistry",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Scarf-burn water pan",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a broad footed pan draped with ochre scarf cotton and a flat stoppered water bottle",
+      "opened": "the clean cotton untied and bottle left resting with pale cork removed",
+      "skills": [
+        "Doctor",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Rusted smell pot hook",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a footed post with a square high hook spinning crooked over a stacked dark pot",
+      "opened": "the high hook wound back across the square post and latched lower",
+      "skills": [
+        "Melee",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Canyon side guard cape",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a light sand-bleached trail cape on a short angled fitting stand",
+      "opened": "the trail cape draped open around one rock foot to expose stitched side panels",
+      "skills": [
+        "Tailoring",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Bitter orange scent cube",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a small orange glazed cube with old black scent soaking onto a cracked plate",
+      "opened": "its new clay block cover pressed into the pool around its entire rim",
+      "skills": [
+        "Alchemy",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Cinnamon step-back pole",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "two stone trail feet linked by a dark plaited rope on a center pivot arm",
+      "opened": "the arm turned flush to its right trail foot with the rope coiled up",
+      "skills": [
+        "Ranged",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Scent runner changing markers",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain light-brown cowl and linen coat, face turned aside, sitting low next to a flat spotted amber scent tray",
+      "opened": "the same flat spotted amber scent tray on its original spot after the traveller has left",
+      "skills": [
+        "Animal Handling",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Canyon watcher resting at the signs",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a plain slate-blue tunic with hide shoes, seated against a bound clump of dry willow with the face turned aside",
+      "opened": "the same adult woman in a plain slate-blue tunic with hide shoes sits side-on with knees drawn up at the same bound clump of dry willow, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Survival"
+      ]
+    }
+  ]
+}

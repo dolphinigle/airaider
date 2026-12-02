@@ -1,0 +1,385 @@
+{
+  "locationType": "Settlement",
+  "enemy": "Southern Isles",
+  "location": "The sail block houses",
+  "line": "a southern rope-making neighborhood turns used sail blocks into every dwelling's facade",
+  "signs": "window-length pulley rows, salt-warped boarding, seam-stamped awnings",
+  "lair": "a big sailmaking quadrangle roofed by a four-pocket canvas float",
+  "biome": "waterside",
+  "mapLook": "knot-shaped blocks and cream awnings along a narrow shore street",
+  "lean": 2,
+  "enemies": [
+    "Southern Isles",
+    "Mermen",
+    "Catfolk Bazaar"
+  ],
+  "rooms": [
+    {
+      "name": "Hanging snatch blocks",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, three sizes of pulley block hang from the balconies above a crooked lane.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Bolt shade",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, wide folded canvas bolts are suspended in slings beneath parallel rows of shade beams.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Spin shop",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, rows of small pole tops stick out of a wall-aligned hemp spinning rack.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Free line crossing",
+      "look": "The walking ground is weathered oak planks, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, thick wound rope forms small cloth-covered pylons between high sailor cottages.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Bent coaming",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, salt-warped boat trim and hoop fiddles shade the back of an outdoor cutting table.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Repair linen hall",
+      "look": "The walking ground is pale ash parquet, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, narrow hand nets are pegged between the boards of a high windowless room.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Four cleat stairs",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, bronze mooring hooks span a row of wooden outdoor steps in a central alley.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Tension loom",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, blank upright canvas panels stretch taut under a short pitched sailhouse roof.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Tar-paint lane",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, small gray brushes hang from rope loops on the sunny side of a tar shop.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Pattern bottle desk",
+      "look": "The walking ground is weathered oak planks, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, narrow green bottles hold rolled sail diagrams in high square capboard slots.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Four pocket sail court",
+      "look": "The walking ground is weathered oak planks, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a giant canvas float hangs pocketed beneath a square roof over bundles of sailcloth and ring boxes. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Blockhouse tip",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a lighthouse profile in the rear wall is formed entirely from overlapping pulley blocks and shipping crates. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Sailblock coin tray",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a shallow green copper cash tray with a pivoted weighing arm. With clean parallel bands of dye or paint and a painted salt-white pulley loop, side-on facing left.",
+      "opened": "the arm tilted over a row of bright coins in its groove. The coin tray keeps its finish, base, height and left-facing side view, with a painted salt-white pulley loop visible.",
+      "skills": [
+        "Negotiation",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Sailblock folding chest rest",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a peaked undyed canvas cover fixed to two folding crossed legs. With clean parallel bands of dye or paint and a painted salt-white pulley loop, side-on facing left.",
+      "opened": "the peak lifted and propped with a short stick, one closed chest on the rest. The folding chest rest keeps its finish, base, height and left-facing side view, with a painted salt-white pulley loop visible.",
+      "skills": [
+        "Survival",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Sailblock unhoused cook",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman in a long undyed canvas apron seated cross-legged behind a closed copper cooking pot facing left. Clothing in undyed canvas with a small fabric patch shaped as salt-white pulley loop, side-on toward the left.",
+      "opened": "the adult woman lifting the pot cover to show a clean inside and offering it with a palm up. The same adult woman keeps the undyed canvas with a small fabric patch shaped as salt-white pulley loop and the same side-on stance facing left.",
+      "skills": [
+        "Cooking",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Sailblock arrears broker cornered",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man standing before the left edge of an upright drain case, both hands clutching the broad sleeves. Clothing in undyed canvas with a small fabric patch shaped as salt-white pulley loop, side-on toward the left.",
+      "opened": "the standing adult man against the case with wrists tied over a sleeve fold. The same adult man keeps the undyed canvas with a small fabric patch shaped as salt-white pulley loop and the same side-on stance facing left.",
+      "skills": [
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Sailblock kiln tally",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "small",
+      "look": "a rough round green copper tile with unusual mineral teeth along the rim. With clean parallel bands of dye or paint and a painted salt-white pulley loop, side-on facing left.",
+      "opened": "the mineral teeth removed from one half of the tile. The kiln tally keeps its finish, base, height and left-facing side view, with a painted salt-white pulley loop visible.",
+      "skills": [
+        "Mining",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Sailblock tool sash",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "look": "a short undyed canvas sash wound on a solid green copper form. With clean parallel bands of dye or paint and a painted salt-white pulley loop, side-on facing left.",
+      "opened": "the sash laid over the same form with trade tools in its mesh. The tool sash keeps its finish, base, height and left-facing side view, with a painted salt-white pulley loop visible.",
+      "skills": [
+        "Tailoring",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Sailblock dose caddy",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a low cylindrical green copper holder with five closed circular ears. With clean parallel bands of dye or paint and a painted salt-white pulley loop, side-on facing left.",
+      "opened": "one ear turned out, exposing a single gold-banded dose vial. The dose caddy keeps its finish, base, height and left-facing side view, with a painted salt-white pulley loop visible.",
+      "skills": [
+        "Alchemy",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Sailblock arm splint lever",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "a short green copper stand supporting an adjustable slatted arm cradle in a tight fold. With clean parallel bands of dye or paint and a painted salt-white pulley loop, side-on facing left.",
+      "opened": "the slats eased apart to show bright padding and soft arm ties. The arm splint lever keeps its finish, base, height and left-facing side view, with a painted salt-white pulley loop visible.",
+      "skills": [
+        "Crafting",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Sailblock sagging jar stand",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "large",
+      "look": "a short green copper cart with its clay jars wedged together on the slumped high side. With clean parallel bands of dye or paint and a painted salt-white pulley loop, side-on facing left.",
+      "opened": "the jars packed side to side along the level lower shelves. The sagging jar stand keeps its finish, base, height and left-facing side view, with a painted salt-white pulley loop visible.",
+      "skills": [
+        "Athletics",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Sailblock sighting cord",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "small",
+      "look": "a green copper drum with a loose undyed canvas strap and a compact row of worn sights. With clean parallel bands of dye or paint and a painted salt-white pulley loop, side-on facing left.",
+      "opened": "the sights aligned on the drum under its taut strap. The sighting cord keeps its finish, base, height and left-facing side view, with a painted salt-white pulley loop visible.",
+      "skills": [
+        "Ranged",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Sailblock mildewed curtain",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "large",
+      "look": "a bent green copper clothes horse with a limp spotted undyed canvas panel. With clean parallel bands of dye or paint and a painted salt-white pulley loop, side-on facing left.",
+      "opened": "the panel folded and tied into a separate tight bundle on its crossbar. The mildewed curtain keeps its finish, base, height and left-facing side view, with a painted salt-white pulley loop visible.",
+      "skills": [
+        "Tailoring",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Sailblock counterweight arch",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a freestanding green copper trestle with a wide blank barrier held at a diagonal. With clean parallel bands of dye or paint and a painted salt-white pulley loop, side-on facing left.",
+      "opened": "the same barrier hoisted above a clear opening. The counterweight arch keeps its finish, base, height and left-facing side view, with a painted salt-white pulley loop visible.",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Sailblock clasp of burrs",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "small",
+      "look": "an old horseshoe clasp with dirty vegetable burs set in each hollow on a round stand. With clean parallel bands of dye or paint and a painted salt-white pulley loop, side-on facing left.",
+      "opened": "the clasp bound in a clean sheet of undyed canvas held along the stand by a single buckle. The clasp of burrs keeps its finish, base, height and left-facing side view, with a painted salt-white pulley loop visible.",
+      "skills": [
+        "Doctor",
+        "Animal Handling"
+      ]
+    }
+  ]
+}

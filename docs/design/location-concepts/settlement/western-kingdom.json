@@ -1,0 +1,386 @@
+{
+  "locationType": "Settlement",
+  "enemy": "Western Kingdom",
+  "location": "The foxed ribbon borough",
+  "line": "kingdom patrols run a ribbon guild town whose goods mark family banners",
+  "signs": "iron parcel hooks, narrow colored strips, mock escutcheon doors",
+  "lair": "the round livery hall decked with banners and armor cases",
+  "biome": "plains",
+  "mapLook": "clay roof brick homes radiating out from a circular fenced livery hall",
+  "lean": 3,
+  "enemies": [
+    "Western Kingdom",
+    "Soldiers",
+    "Inquisitors",
+    "Bandits"
+  ],
+  "rooms": [
+    {
+      "name": "Parcel hook end",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, wedge-shaped shops support rows of unusual 'S' parcel hooks across their lintels.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Reed trade porch",
+      "look": "The walking ground is pale ash parquet, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, long reeds in variegated dye bands stand next to little round curling weights.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Spindle smutch",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a squat ribbon cabinet and three sizes of stiff brush occupy the rear of a low shop.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Painted ward doors",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, the columns of an open street spell out civic districts in shields and colored heraldic bands.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Bunting weave arcade",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, small steplooms with varied diagonal ties stand beneath stained elm rafters.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Guide ribbon wall",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, parallel wire arms support long ribbons of changing widths only at their ends.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Parcel square",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, stowed antique parcel barrows have rounded frame parts hung in rows behind a granite planter.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Packet ramp shelter",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, rectangular green marker stones form a semicircle well behind the pitched arcade roof.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Foxed finials",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, ivory fox details stand in front of the gables along a little court of red painted poles.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Shield room of registers",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, tall lidded shields lean in wall recesses alongside numbered cloth censuses.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Livery wall",
+      "look": "The walking ground is pale ash parquet, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, banners run around a sunken ring in the rear of the round livery hall above armor cases and dyed ribbons. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Guildhorse court",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two upright horse stands wear stitched blankets as they face a mock gate of sculpted coats. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Livery tip drum",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a flattened tin-plated iron change drum standing on a short stand. With clean parallel bands of dye or paint and a painted small red fox on a shield, side-on facing left.",
+      "opened": "the hatch on its flat end raised over stacks of coins. The tip drum keeps its finish, base, height and left-facing side view, with a painted small red fox on a shield visible.",
+      "skills": [
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Livery travel valise",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a bowed undyed worsted valise with two rigid tin-plated iron ribs. With clean parallel bands of dye or paint and a painted small red fox on a shield, side-on facing left.",
+      "opened": "its ribs parted around a small closed case. The travel valise keeps its finish, base, height and left-facing side view, with a painted small red fox on a shield visible.",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Livery tired interpreter",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man in a loose undyed worsted coat seated with forearms folded and head turned left. Clothing in undyed worsted with a small fabric patch shaped as small red fox on a shield, side-on toward the left.",
+      "opened": "the same seated adult man offering a rolled letter left. The same adult man keeps the undyed worsted with a small fabric patch shaped as small red fox on a shield and the same side-on stance facing left.",
+      "skills": [
+        "Lore",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Livery stooping hoarder",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman crouched on a undyed worsted folded blanket gathering inventory slips, face turned down. Clothing in undyed worsted with a small fabric patch shaped as small red fox on a shield, side-on toward the left.",
+      "opened": "the same crouching adult woman with the slips dropped and bound wrists visible. The same adult woman keeps the undyed worsted with a small fabric patch shaped as small red fox on a shield and the same side-on stance facing left.",
+      "skills": [
+        "Roguery",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Livery peel rack",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a narrow standing rack of enameled escutcheons, each mortised into a tin-plated iron comb. With clean parallel bands of dye or paint and a painted small red fox on a shield, side-on facing left.",
+      "opened": "two blanks pried out, leaving bright clean slots in the comb. The peel rack keeps its finish, base, height and left-facing side view, with a painted small red fox on a shield visible.",
+      "skills": [
+        "Crafting",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Livery supply bell",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "an upright bell-shaped crock surrounded by short strips of undyed worsted. With clean parallel bands of dye or paint and a painted small red fox on a shield, side-on facing left.",
+      "opened": "a strip pulled forward with a bundle of enameled escutcheons attached to the free end. The supply bell keeps its finish, base, height and left-facing side view, with a painted small red fox on a shield visible.",
+      "skills": [
+        "Survival",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Livery armorer trophy study",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a layered tin-plated iron display resembling a bent arm and palm. With clean parallel bands of dye or paint and a painted small red fox on a shield, side-on facing left.",
+      "opened": "the palm opened like a lid to release a small sound grip charm. The armorer trophy study keeps its finish, base, height and left-facing side view, with a painted small red fox on a shield visible.",
+      "skills": [
+        "Melee",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Livery medicine comb",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "an arched rack holding dull bottles tight between blunt tin-plated iron teeth. With clean parallel bands of dye or paint and a painted small red fox on a shield, side-on facing left.",
+      "opened": "two of the teeth released to expose a distinct plain corked treatment bottle. The medicine comb keeps its finish, base, height and left-facing side view, with a painted small red fox on a shield visible.",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Livery suspension eggs",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "three gray stone weights hanging close together on a creaking upright stand. With clean parallel bands of dye or paint and a painted small red fox on a shield, side-on facing left.",
+      "opened": "each weight settled into its own recessed pocket in the foot of the stand. The suspension eggs keeps its finish, base, height and left-facing side view, with a painted small red fox on a shield visible.",
+      "skills": [
+        "Magic",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Livery relay charms",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a tiered tin-plated iron stand with its undyed worsted charm ties bundled together. With clean parallel bands of dye or paint and a painted small red fox on a shield, side-on facing left.",
+      "opened": "the ties spread along the same stand with their polished ends aligned. The relay charms keeps its finish, base, height and left-facing side view, with a painted small red fox on a shield visible.",
+      "skills": [
+        "Spirit",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Livery poor draft cowl",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a freestanding tin-plated iron cone with flaky lined shutters and a undyed worsted skirt. With clean parallel bands of dye or paint and a painted small red fox on a shield, side-on facing left.",
+      "opened": "the shutters aligned edge to edge and the skirt tied close. The poor draft cowl keeps its finish, base, height and left-facing side view, with a painted small red fox on a shield visible.",
+      "skills": [
+        "Crafting",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Livery counting barrier",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a pair of tin-plated iron stands joined by a wide rigid bar across the path. With clean parallel bands of dye or paint and a painted small red fox on a shield, side-on facing left.",
+      "opened": "the bar folded upright against one stand. The counting barrier keeps its finish, base, height and left-facing side view, with a painted small red fox on a shield visible.",
+      "skills": [
+        "Negotiation",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Livery sore scale",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "small",
+      "look": "a fan of cracked dark scales in a shallow tin-plated iron setting. With clean parallel bands of dye or paint and a painted small red fox on a shield, side-on facing left.",
+      "opened": "the scales turned flat inside a undyed worsted wrapping. The sore scale keeps its finish, base, height and left-facing side view, with a painted small red fox on a shield visible.",
+      "skills": [
+        "Doctor",
+        "Spirit"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "locationType": "Waterside",
+  "enemy": "Orc Horde",
+  "location": "The ox ferry buttress",
+  "line": "a broad river crossing guarded by massive hide-covered ramps",
+  "signs": "wide horn stops, stitched red hides, triple ox yokes",
+  "lair": "a bridgehead of angled timber buttresses around a giant ferry prow",
+  "biome": "riverlands",
+  "mapLook": "huge brown timbers and broad green ox-ferry floats",
+  "lean": 2,
+  "enemies": [
+    "Orc Horde",
+    "Beasts",
+    "Bandits",
+    "Soldiers"
+  ],
+  "rooms": [
+    {
+      "name": "Driftwood ramp",
+      "look": "The walking ground is flat dried cattle-pounded russet mud, running edge to edge to the bottom. Beyond its far edge, low horn stops form a jagged silhouette against a green river",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Yoke roster shed",
+      "look": "The walking ground is flat hide-padded planks, running edge to edge to the bottom. Beyond its far edge, large ox yokes lean beneath a rough sloped hide roof",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Braided rivet hut",
+      "look": "The walking ground is flat brown plank-rimmed field stone, running edge to edge to the bottom. Beyond its far edge, deep hide rolls divide the far wall into stitched stripes",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Prow rigging walkway",
+      "look": "The walking ground is flat dried cattle-pounded russet mud, running edge to edge to the bottom. Beyond its far edge, rough beams intersect where the ferry prow dips out of view",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Pounded ramp turn",
+      "look": "The walking ground is flat dried cattle-pounded russet mud, running edge to edge to the bottom. Beyond its far edge, a low bank widens beside large split timbers filled with mud",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "River hoof awning",
+      "look": "The walking ground is flat hide-padded planks, running edge to edge to the bottom. Beyond its far edge, pace ropes dip from an axle rack behind stacked ox bells",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Hide-end snag",
+      "look": "The walking ground is flat hide-padded planks, running edge to edge to the bottom. Beyond its far edge, thin iron chutes lean behind a great hide brace",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Honed horn stand",
+      "look": "The walking ground is flat brown plank-rimmed field stone, running edge to edge to the bottom. Beyond its far edge, pale horns surround a single high black tack window",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Dock-lead seat",
+      "look": "The walking ground is flat hide-padded planks, running edge to edge to the bottom. Beyond its far edge, a stump near the shelf holds bundles of stable cloth",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Hidestring hoseway",
+      "look": "The walking ground is flat brown plank-rimmed field stone, running edge to edge to the bottom. Beyond its far edge, inclined walls cast a long shadow across rear turning stools",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Ox ferry head",
+      "look": "The walking ground is flat dried cattle-pounded russet mud, running edge to edge to the bottom. Beyond its far edge, a colossal black prow rises between angled buttresses over green water",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Tallow ring",
+      "look": "The walking ground is flat hide-padded planks, running edge to edge to the bottom. Beyond its far edge, two massive barrel drums bracket a bright off-center opening to yellow mudflats",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Braided ferry fare sockets",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a folded hide socket rack enclosing thin horn rings and large bronze penny blanks",
+      "opened": "the plain blanks leaned side by side against the folded red hide",
+      "skills": [
+        "Negotiation",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Bridle hoop rig",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a squat loop of red bridle with a latch under the fat bend",
+      "opened": "the old bridle latch open beside a locked cloth-wrapped case",
+      "skills": [
+        "Roguery",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Carved horn lockjoint",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a thick horn joint shaped into a ferryman's ornate whistle",
+      "opened": "the whistle placed upright over the curved joint held as a support",
+      "skills": [
+        "Artistry",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Burr-knuckle poultice trough",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a battered pointed wooden trough with bunched clean rags and pale fat",
+      "opened": "the clean rags freed from the narrow end and wrapped around a hot red stone",
+      "skills": [
+        "Doctor",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Ox-stall toe clutch",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a chunky hoof cuff pulled out into a wood-crushing lever",
+      "opened": "the lever nestled down below the cuff's floor stops",
+      "skills": [
+        "Athletics",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Red ferry shoulder-roll",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a padded red flap on a wood peggrid with a belt line behind it",
+      "opened": "the red pad and belt both pulled loose on the peggrid for use",
+      "skills": [
+        "Tailoring",
+        "Melee"
+      ]
+    },
+    {
+      "name": "Souring tallow plug",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a dark horn overflowing with reddish tallow spots and yellow mold",
+      "opened": "a wood stop over the mouth secured by grey folded cloth",
+      "skills": [
+        "Alchemy",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Buttress practice rails",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a three-branched portable hide-cord rail fixed flat between heavy square feet",
+      "opened": "its middle branch drawn back over the left weight and the two pillars clear",
+      "skills": [
+        "Melee",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Steerer waiting on the horns",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain tan canvas work jacket, face turned aside, crouching behind a hefty old ox yoke",
+      "opened": "the same hefty old ox yoke on its original spot after the traveller has left",
+      "skills": [
+        "Animal Handling",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Prow tacker against the rack",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a plain reddish buckskin coat and thick gloves, seated against a folded patch of tough hide with the face turned aside",
+      "opened": "the same adult woman in a plain reddish buckskin coat and thick gloves sits between folded knees at the same folded patch of tough hide, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Crafting"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "locationType": "Ruins",
+  "enemy": "Western Kingdom",
+  "location": "The stone siege nursery",
+  "line": "royal sappers study old sieges in the remains of a military school",
+  "signs": "chipped miniature walls, bow scoring plaques, metal footbridge models",
+  "lair": "an old training auditorium behind a crumpled miniature gatehouse",
+  "biome": "hills",
+  "mapLook": "fractured oval masonry yard with white siege models on terraces",
+  "lean": 2,
+  "enemies": [
+    "Western Kingdom",
+    "Soldiers",
+    "Gargoyles",
+    "Golems"
+  ],
+  "rooms": [
+    {
+      "name": "Breaching lessons",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, shoulder-high practice walls stand in a line with different fissures marked in charcoal.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Winch classroom",
+      "look": "The walking ground is weathered oak planks, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, half a roof shades a line of bare gears mounted over sample pegs.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Model gate",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, four miniature portcullises hang in shallow teaching alcoves behind the room.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Arrow histogram",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, scored marble plates stand behind a broken range wall with the sky visible above.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Sump pump",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, wooden pump models with slotted pedals stand under fractured stone lintels.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Scored shield stack",
+      "look": "The walking ground is seamless cold iron plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, overlapping practice shields form bands of light and shadow up a rear workshop wall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Quarry samples",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, freestanding chest-high cutaway arch models hold themselves up without ceiling stone.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Bow room breach",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two unstrung walnut bows rest in an old wall pocket with clipped ceiling rib.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Practice bridge arch",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, white miniature bridge arches rise behind a slit drain in the remains of a teaching yard.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Quiet cadet span",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, high dovetailed training blocks are displayed against an intact schoolroom wall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Gate trial",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, crumpled model gate walls frame a grandstand seat stacked with captured royal blazons. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Storm ladder court",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, miniature trestle ladders ascend toward a high jury platform surrounded by practice arms. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Model four-lid candlestick",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a squat unlit tin-plated iron candlestick with four brush caps behind it. With scuffed edges and patchy gray patina and a chipped stepped gray battlement, side-on facing left.",
+      "opened": "its front cap hinged up around two copper coins. The four-lid candlestick keeps its finish, base, height and left-facing side view, with a chipped stepped gray battlement visible.",
+      "skills": [
+        "Smithing",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Model wedged sledge",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a low goods sledge in faded undyed worsted with an immovable-looking standing cargo bundle. With scuffed edges and patchy gray patina and a chipped stepped gray battlement, side-on facing left.",
+      "opened": "the cargo wrap split along its top to reveal a closed lidded travel box. The wedged sledge keeps its finish, base, height and left-facing side view, with a chipped stepped gray battlement visible.",
+      "skills": [
+        "Athletics",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Model loose train guard",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman leaning sideways on a narrow tin-plated iron chest with their face tucked into a thick collar. Clothing in undyed worsted with a small fabric patch shaped as stepped gray battlement, side-on toward the left.",
+      "opened": "the adult woman facing left with their chest still supporting one arm and a rolled charter offered. The same adult woman keeps the undyed worsted with a small fabric patch shaped as stepped gray battlement and the same side-on stance facing left.",
+      "skills": [
+        "Intimidation",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Model arrears broker cornered",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man standing before the left edge of an upright drain case, both hands clutching the broad sleeves. Clothing in undyed worsted with a small fabric patch shaped as stepped gray battlement, side-on toward the left.",
+      "opened": "the standing adult man against the case with wrists tied over a sleeve fold. The same adult man keeps the undyed worsted with a small fabric patch shaped as stepped gray battlement and the same side-on stance facing left.",
+      "skills": [
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Model joint pearl",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "small",
+      "look": "a white joint-shaped stone balanced tightly between paired iron pads. With scuffed edges and patchy gray patina and a chipped stepped gray battlement, side-on facing left.",
+      "opened": "the white joint cracked and one polished pearl removed from its hollow. The joint pearl keeps its finish, base, height and left-facing side view, with a chipped stepped gray battlement visible.",
+      "skills": [
+        "Mining",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Model freight panniers",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a paired set of tall undyed worsted panniers connected by a low tin-plated iron yoke. With scuffed edges and patchy gray patina and a chipped stepped gray battlement, side-on facing left.",
+      "opened": "one side flap loose over neatly bundled enameled escutcheons. The freight panniers keeps its finish, base, height and left-facing side view, with a chipped stepped gray battlement visible.",
+      "skills": [
+        "Animal Handling",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Model prism journal",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a horn-shaped tin-plated iron slipcase with a round stopper. With scuffed edges and patchy gray patina and a chipped stepped gray battlement, side-on facing left.",
+      "opened": "the stopper set alongside with an embroidered folded journal showing. The prism journal keeps its finish, base, height and left-facing side view, with a chipped stepped gray battlement visible.",
+      "skills": [
+        "Lore",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Model dressing carrier",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "a thin tin-plated iron rack on wheels with six closed undyed worsted sleeves. With scuffed edges and patchy gray patina and a chipped stepped gray battlement, side-on facing left.",
+      "opened": "one sleeve spread over the same rack with dressings stacked inside. The dressing carrier keeps its finish, base, height and left-facing side view, with a chipped stepped gray battlement visible.",
+      "skills": [
+        "Doctor",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Model rolling weight",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "large",
+      "look": "a broad tin-plated iron roller half out of its short stand, its handle bent. With scuffed edges and patchy gray patina and a chipped stepped gray battlement, side-on facing left.",
+      "opened": "the roller set back level between the two stops. The rolling weight keeps its finish, base, height and left-facing side view, with a chipped stepped gray battlement visible.",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Model ribbon standard",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "large",
+      "look": "a three-footed tin-plated iron display pole with its undyed worsted banner gathered behind it. With scuffed edges and patchy gray patina and a chipped stepped gray battlement, side-on facing left.",
+      "opened": "the same banner unfurled flat to reveal its company emblem. The ribbon standard keeps its finish, base, height and left-facing side view, with a chipped stepped gray battlement visible.",
+      "skills": [
+        "Leadership",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Model spore basket",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a woven tin-plated iron pod carrier with ragged dormant yellow growths inside. With scuffed edges and patchy gray patina and a chipped stepped gray battlement, side-on facing left.",
+      "opened": "the same carrier capped by a fitted undyed worsted hood. The spore basket keeps its finish, base, height and left-facing side view, with a chipped stepped gray battlement visible.",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Model suspended pin rack",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a stout tin-plated iron letterbox frame with a row of solid short pins heavy enough to block its opening. With scuffed edges and patchy gray patina and a chipped stepped gray battlement, side-on facing left.",
+      "opened": "the row of pins drawn together up the frame above an open gap. The suspended pin rack keeps its finish, base, height and left-facing side view, with a chipped stepped gray battlement visible.",
+      "skills": [
+        "Smithing",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Model mottled whitecap",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "small",
+      "look": "a bell fungus with lurid stripes set in a low tin-plated iron display cutout opposite a wax cup. With scuffed edges and patchy gray patina and a chipped stepped gray battlement, side-on facing left.",
+      "opened": "the same fungus fully capped by the inverted wax cup. The mottled whitecap keeps its finish, base, height and left-facing side view, with a chipped stepped gray battlement visible.",
+      "skills": [
+        "Nature",
+        "Doctor"
+      ]
+    }
+  ]
+}

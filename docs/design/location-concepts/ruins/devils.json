@@ -1,0 +1,385 @@
+{
+  "locationType": "Ruins",
+  "enemy": "Devils",
+  "location": "The ash chancery",
+  "line": "a roofless deed office where devils have reopened the town accounts",
+  "signs": "scorched filing partitions, oxblood wax bowls, forked deed chains",
+  "lair": "a collapsed archive with a tilted marble bargaining table inside its surviving cage",
+  "biome": "volcanic",
+  "mapLook": "black courthouse skeleton with a lone crimson roof tile tower",
+  "lean": 2,
+  "enemies": [
+    "Devils",
+    "Cultists",
+    "Ghosts"
+  ],
+  "rooms": [
+    {
+      "name": "Notary's breach",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, the broken face of a black wall shows stacked white deed slabs in deep cubbies.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Wax loggia",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, an iron loop canopy shades broad shallow bowls of set red wax on a low bench.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Silent deposition",
+      "look": "The walking ground is tamped red earth, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two enormous stone desks face each other under a surviving ribbed ceiling.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Burnt registry",
+      "look": "The walking ground is honed purple stone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a stair of fallen book ledges climbs an outer wall of red-veined slate.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Foreclosure run",
+      "look": "The walking ground is flat black glass, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, vertical screw shutters seal a string of low vault windows in a black stone gallery.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Lien shed",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, stiff blank warrants hang from wrought forks beneath a two-post slate awning.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Cooling yard",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, orange brick chimneys lean against each other beyond a pool of set slag.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Mislaid seals",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, parallel rows of unmarked stamp handles fill pale shelves behind a half-height rail.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Procession stones",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, flat red wax discs sit in triangular stacks atop an exterior ruin wall.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Closed testimony",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a shallow slab witness booth survives at one end of an open ceiling crack.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Debt cage",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a tilted stone bargaining table sits inside tall bars above bundles of coin pressed into slabs. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Final account",
+      "look": "The walking ground is honed purple stone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a sheet iron pen hangs from an iron chain, poised above trade chests in a caved-in deed court. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Chancery purse roll",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a squat dyed oxblood leather roll fastened with three red-black iron toggles. With scuffed edges and patchy gray patina and a chipped round red seal, side-on facing left.",
+      "opened": "the roll opened to show stitched pockets of coins. The purse roll keeps its finish, base, height and left-facing side view, with a chipped round red seal visible.",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Chancery lashing pump",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a squat red-black iron pump dummy leaning against a bundle of thick dyed oxblood leather. With scuffed edges and patchy gray patina and a chipped round red seal, side-on facing left.",
+      "opened": "its shell swung left from the stand to reveal a closed box still strapped inside. The lashing pump keeps its finish, base, height and left-facing side view, with a chipped round red seal visible.",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Chancery shop hand between houses",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman sitting on their heels sorting tied dyed oxblood leather bundles with face angled down. Clothing in dyed oxblood leather with a small fabric patch shaped as round red seal, side-on toward the left.",
+      "opened": "the kneeling adult woman holding one tied bundle out toward the approaching party. The same adult woman keeps the dyed oxblood leather with a small fabric patch shaped as round red seal and the same side-on stance facing left.",
+      "skills": [
+        "Tailoring",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Chancery stooping hoarder",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man crouched on a dyed oxblood leather folded blanket gathering inventory slips, face turned down. Clothing in dyed oxblood leather with a small fabric patch shaped as round red seal, side-on toward the left.",
+      "opened": "the same crouching adult man with the slips dropped and bound wrists visible. The same adult man keeps the dyed oxblood leather with a small fabric patch shaped as round red seal and the same side-on stance facing left.",
+      "skills": [
+        "Roguery",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Chancery kiln tally",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "small",
+      "look": "a rough round red-black iron tile with unusual mineral teeth along the rim. With scuffed edges and patchy gray patina and a chipped round red seal, side-on facing left.",
+      "opened": "the mineral teeth removed from one half of the tile. The kiln tally keeps its finish, base, height and left-facing side view, with a chipped round red seal visible.",
+      "skills": [
+        "Mining",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Chancery wax apron pocket",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "look": "a folded shop apron standing alone in a stiff triangle around a narrow red-black iron board. With scuffed edges and patchy gray patina and a chipped round red seal, side-on facing left.",
+      "opened": "three apron flaps spread over the board displaying bundles of seal chains. The wax apron pocket keeps its finish, base, height and left-facing side view, with a chipped round red seal visible.",
+      "skills": [
+        "Crafting",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Chancery pendant frame",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a flat upright red-black iron frame with a narrow dyed oxblood leather privacy flap. With scuffed edges and patchy gray patina and a chipped round red seal, side-on facing left.",
+      "opened": "the flap folded down and an enamel pendant visible in a recess. The pendant frame keeps its finish, base, height and left-facing side view, with a chipped round red seal visible.",
+      "skills": [
+        "Artistry",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Chancery salve wheel",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "small",
+      "look": "a capped disk of red-black iron with small numbered tabs. With scuffed edges and patchy gray patina and a chipped round red seal, side-on facing left.",
+      "opened": "the tab rolled around to present a fresh layer of pale ointment. The salve wheel keeps its finish, base, height and left-facing side view, with a chipped round red seal visible.",
+      "skills": [
+        "Alchemy",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Chancery thorn sail",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "large",
+      "look": "a compact upright stand with stiff thorny branches bowed against a torn dyed oxblood leather panel. With scuffed edges and patchy gray patina and a chipped round red seal, side-on facing left.",
+      "opened": "the branches folded back inside a newly bunched section of the same panel. The thorn sail keeps its finish, base, height and left-facing side view, with a chipped round red seal visible.",
+      "skills": [
+        "Nature",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Chancery support sleeve press",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a small red-black iron press with two curly fingers holding worn sleeve braces. With scuffed edges and patchy gray patina and a chipped round red seal, side-on facing left.",
+      "opened": "the curly fingers unfolded to expose fitted fresh braces at the sides. The support sleeve press keeps its finish, base, height and left-facing side view, with a chipped round red seal visible.",
+      "skills": [
+        "Smithing",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Chancery pitch jar",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "small",
+      "look": "an uncapped red-black iron pitcher with hardened purple drips along its lip. With scuffed edges and patchy gray patina and a chipped round red seal, side-on facing left.",
+      "opened": "a fitted red-black iron lid sealed over the same marked lip. The pitch jar keeps its finish, base, height and left-facing side view, with a chipped round red seal visible.",
+      "skills": [
+        "Survival",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Chancery collapsible lattice wicket",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a coarse diamond lattice joined to two tall levered arms and a short base. With scuffed edges and patchy gray patina and a chipped round red seal, side-on facing left.",
+      "opened": "the diamond lattice collapsed accordion-fashion around one arm. The collapsible lattice wicket keeps its finish, base, height and left-facing side view, with a chipped round red seal visible.",
+      "skills": [
+        "Roguery",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Chancery fever textile",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "medium",
+      "look": "a sodden dyed oxblood leather roll on a narrow red-black iron stand, its far end mottled amber. With scuffed edges and patchy gray patina and a chipped round red seal, side-on facing left.",
+      "opened": "the mottled end folded under a fresh tightly tied cover. The fever textile keeps its finish, base, height and left-facing side view, with a chipped round red seal visible.",
+      "skills": [
+        "Doctor",
+        "Survival"
+      ]
+    }
+  ]
+}

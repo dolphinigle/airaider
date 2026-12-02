@@ -1,0 +1,386 @@
+{
+  "locationType": "Stronghold",
+  "enemy": "Golems",
+  "location": "The quarried bolt",
+  "line": "iron and stone golems assemble among the huge sliding blocks of a quarry fortress",
+  "signs": "quarry circles, hinge pins the size of pillars, white block templates",
+  "lair": "an assembly balcony behind a gigantic half-seated gate pin",
+  "biome": "mountains",
+  "mapLook": "heavy square gray fort walls with giant exposed gate pins",
+  "lean": 2,
+  "enemies": [
+    "Golems",
+    "Constructs",
+    "Gargoyles",
+    "Dragon Throne"
+  ],
+  "rooms": [
+    {
+      "name": "Giant pin run",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, pillar-sized gate pins cradle stacked grooves cut by hard tools.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Square track cover",
+      "look": "The walking ground is seamless cold iron plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, broad charcoal plates ascend in the image beneath a low lintel of matching braces.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Yellow layout room",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, squares painted on the upright back wall line up beside standing stone casting forms.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Plumb rock yard",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, four huge strings with stone weights hang at different heights off upright protrusions.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Profile bridge",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, tall unworked granite rail blocks sit under a short roof with a single horizontal cut.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Round door hall",
+      "look": "The walking ground is seamless cold iron plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, flattened circular door shapes are stacked in open square slots along the bolted back wall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Hollow footing",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, five channeled gray block ends stand behind a line of bare iron footings.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Mullion store",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, plate steel templates lean in different directions across a squat rear shelving wall.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Bolt crown gap",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a crescent of short basalt guard pillars fit against the shoulders of an immense socket stop.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Survey coil",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two coiled bronze tapes hang from a tensed stone scale in the vault's rear.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Half seated pin",
+      "look": "The walking ground is seamless cold iron plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, an immense silver gate pin slides into a horizontal hinge behind raw tribute ingots on storage boards. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Jacked false gate",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two stone shackles hold a huge unseated plate above carved block weights and moving aids. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Pinblock hollow flagstaff",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "a footed patched ceramic flagstaff tipped with a squat flag furled in broad flax webbing. With thick and dark reinforced edges and a riveted white circle with broad flat arms, side-on facing left.",
+      "opened": "the hollow staff end opened over a cylindrical coin packet. The hollow flagstaff keeps its finish, base, height and left-facing side view, with a riveted white circle with broad flat arms visible.",
+      "skills": [
+        "Roguery",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Pinblock stack vault",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "an upright series of patched ceramic drawers in a matching footed case. With thick and dark reinforced edges and a riveted white circle with broad flat arms, side-on facing left.",
+      "opened": "one drawer extended with a locked coffer nested inside. The stack vault keeps its finish, base, height and left-facing side view, with a riveted white circle with broad flat arms visible.",
+      "skills": [
+        "Smithing",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Pinblock tired bearer",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman crouching beneath a small patched ceramic handcart upright on one wheel with head hidden by a cloth veil. Clothing in broad flax webbing with a small fabric patch shaped as white circle with broad flat arms, side-on toward the left.",
+      "opened": "the crouched adult woman with one bare hand showing against the same cart at shoulder height. The same adult woman keeps the broad flax webbing with a small fabric patch shaped as white circle with broad flat arms and the same side-on stance facing left.",
+      "skills": [
+        "Athletics",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Pinblock arrears broker cornered",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man standing before the left edge of an upright drain case, both hands clutching the broad sleeves. Clothing in broad flax webbing with a small fabric patch shaped as white circle with broad flat arms, side-on toward the left.",
+      "opened": "the standing adult man against the case with wrists tied over a sleeve fold. The same adult man keeps the broad flax webbing with a small fabric patch shaped as white circle with broad flat arms and the same side-on stance facing left.",
+      "skills": [
+        "Negotiation",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Pinblock inlay bowl",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "small",
+      "look": "a shallow patched ceramic basin with a thick rough-crusted inlay. With thick and dark reinforced edges and a riveted white circle with broad flat arms, side-on facing left.",
+      "opened": "one inlay plate lifted and a clean pale hollow underneath. The inlay bowl keeps its finish, base, height and left-facing side view, with a riveted white circle with broad flat arms visible.",
+      "skills": [
+        "Artistry",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Pinblock nested tray trolley",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "an upright two-wheeled frame with four trays fitted flat across the front like shutters. With thick and dark reinforced edges and a riveted white circle with broad flat arms, side-on facing left.",
+      "opened": "the trays all pivoted to the left with plain wares in each. The nested tray trolley keeps its finish, base, height and left-facing side view, with a riveted white circle with broad flat arms visible.",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Pinblock armorer trophy study",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a layered patched ceramic display resembling a bent arm and palm. With thick and dark reinforced edges and a riveted white circle with broad flat arms, side-on facing left.",
+      "opened": "the palm opened like a lid to release a small sound grip charm. The armorer trophy study keeps its finish, base, height and left-facing side view, with a riveted white circle with broad flat arms visible.",
+      "skills": [
+        "Melee",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Pinblock mender basket",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "a set of stiff broad flax webbing loops folded around a small wooden oval with a handle. With thick and dark reinforced edges and a riveted white circle with broad flat arms, side-on facing left.",
+      "opened": "the woven loops parted to show bandage rolls supported by the wooden oval. The mender basket keeps its finish, base, height and left-facing side view, with a riveted white circle with broad flat arms visible.",
+      "skills": [
+        "Doctor",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Pinblock brittle spool",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall patched ceramic reel sagging under sheets with sharp chipped edges. With thick and dark reinforced edges and a riveted white circle with broad flat arms, side-on facing left.",
+      "opened": "the loose sheets folded against the frame under an intact band. The brittle spool keeps its finish, base, height and left-facing side view, with a riveted white circle with broad flat arms visible.",
+      "skills": [
+        "Smithing",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Pinblock colored handstone",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "small",
+      "look": "a smooth split stone wedged in a springy patched ceramic base and wrapped at the top. With thick and dark reinforced edges and a riveted white circle with broad flat arms, side-on facing left.",
+      "opened": "the patterned top uncovered beside a small fan of polished votive tokens. The colored handstone keeps its finish, base, height and left-facing side view, with a riveted white circle with broad flat arms visible.",
+      "skills": [
+        "Spirit",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Pinblock poor draft cowl",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a freestanding patched ceramic cone with flaky lined shutters and a broad flax webbing skirt. With thick and dark reinforced edges and a riveted white circle with broad flat arms, side-on facing left.",
+      "opened": "the shutters aligned edge to edge and the skirt tied close. The poor draft cowl keeps its finish, base, height and left-facing side view, with a riveted white circle with broad flat arms visible.",
+      "skills": [
+        "Crafting",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Pinblock suspended pin rack",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a stout patched ceramic letterbox frame with a row of solid short pins heavy enough to block its opening. With thick and dark reinforced edges and a riveted white circle with broad flat arms, side-on facing left.",
+      "opened": "the row of pins drawn together up the frame above an open gap. The suspended pin rack keeps its finish, base, height and left-facing side view, with a riveted white circle with broad flat arms visible.",
+      "skills": [
+        "Smithing",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Pinblock cobbler rash wheel",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "medium",
+      "look": "a broad patched ceramic stand carrying a pegged circular shoe last smeared with dark pitch. With thick and dark reinforced edges and a riveted white circle with broad flat arms, side-on facing left.",
+      "opened": "the wheel covered across its face by a clipped round patch. The cobbler rash wheel keeps its finish, base, height and left-facing side view, with a riveted white circle with broad flat arms visible.",
+      "skills": [
+        "Tailoring",
+        "Alchemy"
+      ]
+    }
+  ]
+}

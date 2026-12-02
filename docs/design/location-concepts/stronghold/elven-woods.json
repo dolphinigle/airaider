@@ -1,0 +1,386 @@
+{
+  "locationType": "Stronghold",
+  "enemy": "Elven Woods",
+  "location": "The weirleaf stockade",
+  "line": "archers control the forest outflow using a fortified living weir",
+  "signs": "slotted willow wedges, overlapping leaf screens, branching drawbars",
+  "lair": "a tower grown from interlaced willow ribs around banks of green war fletching",
+  "biome": "forest",
+  "mapLook": "flowering green weir wall broken by two slender living towers",
+  "lean": 2,
+  "enemies": [
+    "Elven Woods",
+    "Plants",
+    "Wolfkin Tribes",
+    "Beasts"
+  ],
+  "rooms": [
+    {
+      "name": "Net sluice bend",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, canted hazel slats narrow to two green doors behind overlapping flat leaf silhouettes.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Moss rung shelter",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, built-in ladder branches run under a slate of broad moss behind a woven parapet.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Wicker tension hall",
+      "look": "The walking ground is pale ash parquet, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, dense tan basket strips rise through open slots along the edge of a bowed room.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Low willows",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two rows of young trunks alternate with low leaf-shaped shields above a dry branch ditch.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Drawbar porch",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, branching levers are held at different angles by an oak wedge line under living leaf shade.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Hardened root room",
+      "look": "The walking ground is even green marble, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, exposed root joints hold round metallic green guard stones in a tall rear wall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Flying stitch yard",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, horizontal green stitches cross wide pale fence plates one branch at a time.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Leverview stand",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, tied willow baskets hang under a wide view hood beyond the pale waterway markers.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Water mark posts",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, rough notch bars stand in front of the bent rear boughs of a roofless lookout.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Closed seed chestroom",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, long narrow seed boxes fill the lower center of tall amber wall slots in a warm room.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Willow rib tower",
+      "look": "The walking ground is pale ash parquet, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, interlaced ribs frame dark green banks of fletching and wrapped carved seed tribute. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Broad weir crossing",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, huge vertical willow lath panels raise into a tower over a spillway and pulled green loot carts. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Drawbough purse roll",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a squat green sailcloth roll fastened with three pale bentwood toggles. With thick and dark reinforced edges and a riveted slotted willow wedge, side-on facing left.",
+      "opened": "the roll opened to show stitched pockets of coins. The purse roll keeps its finish, base, height and left-facing side view, with a riveted slotted willow wedge visible.",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Drawbough wedged sledge",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "large",
+      "look": "a low goods sledge in faded green sailcloth with an immovable-looking standing cargo bundle. With thick and dark reinforced edges and a riveted slotted willow wedge, side-on facing left.",
+      "opened": "the cargo wrap split along its top to reveal a closed lidded travel box. The wedged sledge keeps its finish, base, height and left-facing side view, with a riveted slotted willow wedge visible.",
+      "skills": [
+        "Athletics",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Drawbough waiting messenger",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man with a green sailcloth scarf pulled close, sitting sideways on a compact pale bentwood case. Clothing in green sailcloth with a small fabric patch shaped as slotted willow wedge, side-on toward the left.",
+      "opened": "the same seated adult man raising a plain travel seal toward the left. The same adult man keeps the green sailcloth with a small fabric patch shaped as slotted willow wedge and the same side-on stance facing left.",
+      "skills": [
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Drawbough route judge caught off duty",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman sitting back on the broad curve of a plain underarm saddle, face angled away. Clothing in green sailcloth with a small fabric patch shaped as slotted willow wedge, side-on toward the left.",
+      "opened": "the adult woman sitting back on the same saddle with wrists tied at the near side. The same adult woman keeps the green sailcloth with a small fabric patch shaped as slotted willow wedge and the same side-on stance facing left.",
+      "skills": [
+        "Animal Handling",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Drawbough salt dendrite",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a forked salt specimen pressed into a short pale bentwood frame. With thick and dark reinforced edges and a riveted slotted willow wedge, side-on facing left.",
+      "opened": "one prismatic fork missing and the fracture clean. The salt dendrite keeps its finish, base, height and left-facing side view, with a riveted slotted willow wedge visible.",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Drawbough cut grain bowl",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a long pale bentwood bowl with one half split into measuring sections and bound shut. With thick and dark reinforced edges and a riveted slotted willow wedge, side-on facing left.",
+      "opened": "the divided half separated with grain and dried fruit visible beneath. The cut grain bowl keeps its finish, base, height and left-facing side view, with a riveted slotted willow wedge visible.",
+      "skills": [
+        "Negotiation",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Drawbough forked shell locket",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "two shell halves standing upright in a split pale bentwood rack. With thick and dark reinforced edges and a riveted slotted willow wedge, side-on facing left.",
+      "opened": "one shell half opened on a bright blue locket in its hollow. The forked shell locket keeps its finish, base, height and left-facing side view, with a riveted slotted willow wedge visible.",
+      "skills": [
+        "Nature",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Drawbough salve wheel",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "small",
+      "look": "a capped disk of pale bentwood with small numbered tabs. With thick and dark reinforced edges and a riveted slotted willow wedge, side-on facing left.",
+      "opened": "the tab rolled around to present a fresh layer of pale ointment. The salve wheel keeps its finish, base, height and left-facing side view, with a riveted slotted willow wedge visible.",
+      "skills": [
+        "Alchemy",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Drawbough crazed ice lattice",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "a freestanding brace holding wide sharp-edged jagged blue slabs. With thick and dark reinforced edges and a riveted slotted willow wedge, side-on facing left.",
+      "opened": "the slabs stacked flat within the same brace with the points enclosed. The crazed ice lattice keeps its finish, base, height and left-facing side view, with a riveted slotted willow wedge visible.",
+      "skills": [
+        "Survival",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Drawbough relay charms",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a tiered pale bentwood stand with its green sailcloth charm ties bundled together. With thick and dark reinforced edges and a riveted slotted willow wedge, side-on facing left.",
+      "opened": "the ties spread along the same stand with their polished ends aligned. The relay charms keeps its finish, base, height and left-facing side view, with a riveted slotted willow wedge visible.",
+      "skills": [
+        "Spirit",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Drawbough acrid paper pod",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a glazed pale bentwood egg shape with torn treated-paper pinwheels jutting out from a slit. With thick and dark reinforced edges and a riveted slotted willow wedge, side-on facing left.",
+      "opened": "the slit capped with rings of plain wax binding around the captive paper. The acrid paper pod keeps its finish, base, height and left-facing side view, with a riveted slotted willow wedge visible.",
+      "skills": [
+        "Artistry",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Drawbough lift basket hurdle",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a heavy woven wicker hurdle on one vertical track inside a footed pale bentwood stand. With thick and dark reinforced edges and a riveted slotted willow wedge, side-on facing left.",
+      "opened": "the wicker hurdle raised with its lower frame above a clear passage. The lift basket hurdle keeps its finish, base, height and left-facing side view, with a riveted slotted willow wedge visible.",
+      "skills": [
+        "Athletics",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Drawbough fever textile",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "medium",
+      "look": "a sodden green sailcloth roll on a narrow pale bentwood stand, its far end mottled amber. With thick and dark reinforced edges and a riveted slotted willow wedge, side-on facing left.",
+      "opened": "the mottled end folded under a fresh tightly tied cover. The fever textile keeps its finish, base, height and left-facing side view, with a riveted slotted willow wedge visible.",
+      "skills": [
+        "Doctor",
+        "Survival"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "locationType": "Ruins",
+  "enemy": "Elven Woods",
+  "location": "The seed aqueduct",
+  "line": "elven wardens cultivate seedlings inside a collapsed municipal aqueduct",
+  "signs": "stone sluice faces, hazel trellises, leaf-framed seedbeds",
+  "lair": "the channel's vaulted headworks lined with seven carved seed stones",
+  "biome": "forest",
+  "mapLook": "mossy aqueduct arches rising above a grove of green nursery roofs",
+  "lean": 1,
+  "enemies": [
+    "Elven Woods",
+    "Plants",
+    "Spirits",
+    "Gargoyles"
+  ],
+  "rooms": [
+    {
+      "name": "Gate roots",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a broad scalloped sluice is closed by roots branching through crumbled masonry.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Thimble nursery",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, thimble-shaped terracotta pots hang off a rail in the shadow of a low arch.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Resin room",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, sealed amber trays fill shallow wall recesses behind a hollow wooden duct.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Acorn span",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a crown of old white aqueduct stones frames a green water stripe far behind the path.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Badger culvert",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two perfectly round stone pipe ends sit below a curved leaf mat shelter.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Graft tubes",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, clear bronze cylinders hold woven roots on a rear wall behind a line of ceramic lids.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Coppice breaks",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a broken row of arches climbs up the bank beside leaning wooden sapling shields.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Fibrous screen",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a lattice of pale living roots hangs inside a roofed bay held upright by wicker hoops.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Blue pore",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, mint green tile squares frame a leaking aperture at the rear of an open retaining wall.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Throat gauge",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a copper triangle hangs in a high dry head race, above squat sample bowls beside the rear wall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Stone of shoots",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, seven tall seed stones lean under a vaulted aqueduct arch over seed chests and bundled bows. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Birch siphon",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two huge white root bulbs embrace an open bridge abutment above guardian racks of inlaid seed tins. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Headwater tax handle",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a short pale bentwood staff stood upright in a round foot, its cap tied with green sailcloth. With scuffed edges and patchy gray patina and a chipped open hazel leaf, side-on facing left.",
+      "opened": "the cap lifted above a sheaf of coins in the split handle. The tax handle keeps its finish, base, height and left-facing side view, with a chipped open hazel leaf visible.",
+      "skills": [
+        "Lore",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Headwater blank crown case",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a round crown display with empty hooks above a thick sloping base. With scuffed edges and patchy gray patina and a chipped open hazel leaf, side-on facing left.",
+      "opened": "the sloping base revolved, presenting a squat closed box in a deep wedge recess. The blank crown case keeps its finish, base, height and left-facing side view, with a chipped open hazel leaf visible.",
+      "skills": [
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Headwater weary watch hand",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad adult man gate steward perched side-on against a shield-shaped travel bundle with head down. Clothing in green sailcloth with a small fabric patch shaped as open hazel leaf, side-on toward the left.",
+      "opened": "the seated adult man raising an unmarked key cord away from the bundle toward the left. The same adult man keeps the green sailcloth with a small fabric patch shaped as open hazel leaf and the same side-on stance facing left.",
+      "skills": [
+        "Leadership",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Headwater seated runner",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman in an oversized green sailcloth jacket seated on a small pale bentwood case, eyes under the hood. Clothing in green sailcloth with a small fabric patch shaped as open hazel leaf, side-on toward the left.",
+      "opened": "the same seated adult woman with wrists tied loosely together in front. The same adult woman keeps the green sailcloth with a small fabric patch shaped as open hazel leaf and the same side-on stance facing left.",
+      "skills": [
+        "Athletics",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Headwater briar amber",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a fossil-colored amber growth wound around a pale bentwood miniature fork. With scuffed edges and patchy gray patina and a chipped open hazel leaf, side-on facing left.",
+      "opened": "one ring of the amber lifted away from the fork exposing a clean pale cross section. The briar amber keeps its finish, base, height and left-facing side view, with a chipped open hazel leaf visible.",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Headwater provision hamper",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall narrow green sailcloth hamper with a horizontal pale bentwood catch. With scuffed edges and patchy gray patina and a chipped open hazel leaf, side-on facing left.",
+      "opened": "the catch open over waxed packets of flour and fruit. The provision hamper keeps its finish, base, height and left-facing side view, with a chipped open hazel leaf visible.",
+      "skills": [
+        "Cooking",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Headwater script tile fan",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "medium",
+      "look": "a stiff fanned assembly of pale tiles joined by a narrow pale bentwood spine. With scuffed edges and patchy gray patina and a chipped open hazel leaf, side-on facing left.",
+      "opened": "two tiles flipped backward to uncover a tightly bound miniature ritual book. The script tile fan keeps its finish, base, height and left-facing side view, with a chipped open hazel leaf visible.",
+      "skills": [
+        "Lore",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Headwater warming block",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "small",
+      "look": "a folded packet of green sailcloth around a flat pale bentwood block with round feet. With scuffed edges and patchy gray patina and a chipped open hazel leaf, side-on facing left.",
+      "opened": "the same block with the top layer folded back to show spare cloth pads. The warming block keeps its finish, base, height and left-facing side view, with a chipped open hazel leaf visible.",
+      "skills": [
+        "Doctor",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Headwater suspension eggs",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "three gray stone weights hanging close together on a creaking upright stand. With scuffed edges and patchy gray patina and a chipped open hazel leaf, side-on facing left.",
+      "opened": "each weight settled into its own recessed pocket in the foot of the stand. The suspension eggs keeps its finish, base, height and left-facing side view, with a chipped open hazel leaf visible.",
+      "skills": [
+        "Magic",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Headwater oil ram",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "small",
+      "look": "a ram-shaped pale bentwood flask with a braided green sailcloth cover. With scuffed edges and patchy gray patina and a chipped open hazel leaf, side-on facing left.",
+      "opened": "the braid slid back from a clean applicator and a ring of oil wells. The oil ram keeps its finish, base, height and left-facing side view, with a chipped open hazel leaf visible.",
+      "skills": [
+        "Melee",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Headwater curdled lantern guts",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "small",
+      "look": "an unlit pale bentwood lamp sitting sideways with ropy resin at a split seam. With scuffed edges and patchy gray patina and a chipped open hazel leaf, side-on facing left.",
+      "opened": "the lamp set upright and its seam wrapped in a solid black binder. The curdled lantern guts keeps its finish, base, height and left-facing side view, with a chipped open hazel leaf visible.",
+      "skills": [
+        "Alchemy",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Headwater tabernacle leaf",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a portable pale bentwood frame with broad leaflike panels meeting in the middle. With scuffed edges and patchy gray patina and a chipped open hazel leaf, side-on facing left.",
+      "opened": "the panels hinged back along the outer sides. The tabernacle leaf keeps its finish, base, height and left-facing side view, with a chipped open hazel leaf visible.",
+      "skills": [
+        "Spirit",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Headwater oath thorn",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "medium",
+      "look": "a knot of dark spines held upright in a pale bentwood clamp. With scuffed edges and patchy gray patina and a chipped open hazel leaf, side-on facing left.",
+      "opened": "the same knot tucked away inside a folded green sailcloth sleeve. The oath thorn keeps its finish, base, height and left-facing side view, with a chipped open hazel leaf visible.",
+      "skills": [
+        "Spirit",
+        "Nature"
+      ]
+    }
+  ]
+}

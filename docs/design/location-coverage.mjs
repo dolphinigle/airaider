@@ -48,11 +48,15 @@ const standIn = Object.fromEntries(Array.from(
   fallbackSource.matchAll(/(?:'([^']+)'|([A-Za-z]\w*)):\s*'([^']+)'/g),
   ([, name, identifier, fallback]) => [name ?? identifier, fallback],
 ));
-const runtime = new Map(shipped.locations.map(loc => [pair(loc.type, loc.enemy), loc]));
-const founders = ids(shipped.locations.map(loc => loc.enemy));
+const acceptedKeys = ids(Object.entries(design).flatMap(([type, cells]) => cells.map((cell) => pair(type, cell.enemy))));
+const shippedKeys = ids(shipped.locations.map((loc) => pair(loc.type, loc.enemy)));
+assert.equal(shippedKeys.size, shipped.locations.length, 'Duplicate founded cell in runtime');
+const baseline = shipped.locations.filter((loc) => acceptedKeys.has(pair(loc.type, loc.enemy)));
+const runtime = new Map(baseline.map(loc => [pair(loc.type, loc.enemy), loc]));
+const founders = ids(baseline.map(loc => loc.enemy));
 const known = ids(enemies.map(enemy => enemy.name));
-const registeredHosts = ids(shipped.locations.flatMap(loc => loc.enemies));
-assert.equal(runtime.size, shipped.locations.length, 'Duplicate founded cell in runtime');
+const registeredHosts = ids(baseline.flatMap(loc => loc.enemies));
+assert.equal(runtime.size, acceptedKeys.size, 'An accepted legacy cell is missing from runtime');
 assert.equal(known.size, enemies.length, 'Duplicate enemy type in roster');
 assert.deepEqual(
   Object.keys(draftLeans).sort(localeSort),
@@ -126,8 +130,8 @@ const drafts = locations.filter(loc => loc.status === 'draft');
 const hostCounts = counts(existing.flatMap(loc => loc.hosts));
 const legacyNames = counts(existing.map(loc => loc.name));
 const repeatedNames = Object.entries(legacyNames).filter(([, count]) => count > 1);
-const rooms = shipped.locations.flatMap(loc => loc.rooms);
-const curios = shipped.locations.flatMap(loc => loc.curios);
+const rooms = baseline.flatMap(loc => loc.rooms);
+const curios = baseline.flatMap(loc => loc.curios);
 const totals = {
   existing: existing.length,
   draft: drafts.length,

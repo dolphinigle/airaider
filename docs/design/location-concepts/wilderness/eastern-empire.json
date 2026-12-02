@@ -1,0 +1,333 @@
+{
+  "locationType": "Wilderness",
+  "enemy": "Eastern Empire",
+  "location": "The mulberry relay",
+  "line": "a mulberry road station hemmed by silk plantations",
+  "signs": "indigo inspection tassels, reeded courier baskets, black lacquer screens",
+  "lair": "a wide silk-drying court at a split mulberry",
+  "biome": "forest",
+  "mapLook": "black eaves and indigo poles among mulberries",
+  "lean": 2,
+  "enemies": [
+    "Eastern Empire",
+    "Soldiers",
+    "Bandits",
+    "Plants"
+  ],
+  "rooms": [
+    {
+      "name": "Mulberry rail",
+      "look": "The walking ground is flat raked sandy loam, running edge to edge to the bottom. Beyond its far edge, thin rails connect living trunks below lacquer lintels",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Braced courier bay",
+      "look": "The walking ground is flat bamboo-slat boards, running edge to edge to the bottom. Beyond its far edge, covered letter-shelves terminate in folded black screens",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cocoon grading hall",
+      "look": "The walking ground is flat dark wide timber boards, running edge to edge to the bottom. Beyond its far edge, built-in reed pigeonholes retain rows of silk cocoons",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Silkworm warmer",
+      "look": "The walking ground is flat bamboo-slat boards, running edge to edge to the bottom. Beyond its far edge, black clay warming pots fill a stockade of mulberry branches",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Court water line",
+      "look": "The walking ground is flat raked sandy loam, running edge to edge to the bottom. Beyond its far edge, stone troughs step uphill behind saffron tassels",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Dyed parchment terrace",
+      "look": "The walking ground is flat raked sandy loam, running edge to edge to the bottom. Beyond its far edge, paper resting boards hang from a broad ebony trellis",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Moth net hollow",
+      "look": "The walking ground is flat bamboo-slat boards, running edge to edge to the bottom. Beyond its far edge, a pale net stretches behind low piles of empty wicker frames",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Seal inspection strip",
+      "look": "The walking ground is flat dark wide timber boards, running edge to edge to the bottom. Beyond its far edge, dark benches align at the back below black lacquer strips",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Courser resting bench",
+      "look": "The walking ground is flat bamboo-slat boards, running edge to edge to the bottom. Beyond its far edge, clean cotton rolls stand at the back below a broad raked roof",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Basket records room",
+      "look": "The walking ground is flat dark wide timber boards, running edge to edge to the bottom. Beyond its far edge, reed baskets form a deep curve around the rear of the room",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Silk yard fork",
+      "look": "The walking ground is flat raked sandy loam, running edge to edge to the bottom. Beyond its far edge, a forked mulberry divides a wide court of indigo drying cloths",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Dispatch gallery",
+      "look": "The walking ground is flat dark wide timber boards, running edge to edge to the bottom. Beyond its far edge, lacquer shutters frame a symmetrical long gallery with one circular window",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Mulberry cash frame",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a black lacquer counting frame fitted with silk rolls and pockets of copper coins",
+      "opened": "the same frame with both coin pockets slid out by the intact silk",
+      "skills": [
+        "Negotiation",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Courier reed drum",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a waxed reed cylinder with a square sealed latch",
+      "opened": "the same cylinder opened beside a still-closed lacquer parcel",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Cocoon test lens",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a pale green lens mounted into an opened cocoon-shaped ceramic holder",
+      "opened": "the same holder with the lens drawn into its shallow tray",
+      "skills": [
+        "Nature",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Mulberry tea box",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a warm silk-wrapped drink pot with three low sipping cups",
+      "opened": "the same set with cooling tea in one cup",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Spring courier yoke",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a portable wooden yoke strung tight across its folding stand",
+      "opened": "the same stand with the yoke unstrung and flat",
+      "skills": [
+        "Athletics",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Parcel guards",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a reed stand hung with leather-edged forearm parcel catches",
+      "opened": "the same forearm guards spread at the base",
+      "skills": [
+        "Crafting",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Moth scale sieve",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a deep broad sieve holding green powder in its wire mesh",
+      "opened": "the same sieve covered with a strip of grey wax paper",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Twin relay shutter",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a small two-leaf lacquer shutter on its own wide sandbag base",
+      "opened": "the same shutter on that base with both leafs opened",
+      "skills": [
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Furlough courser at the ford",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain indigo travelling coat, face turned aside, leaning forward to check a cloth satchel",
+      "opened": "the same cloth satchel on its original spot after the traveller has left",
+      "skills": [
+        "Negotiation",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Relay auditor at the gate",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain russet vest, seated against a folded reed chair with the face turned aside",
+      "opened": "the same adult man in a plain russet vest rests low on one knee at the same folded reed chair, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Leadership"
+      ]
+    }
+  ]
+}

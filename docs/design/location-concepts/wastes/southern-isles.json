@@ -1,0 +1,333 @@
+{
+  "locationType": "Wastes",
+  "enemy": "Southern Isles",
+  "location": "The stranded scrimshaw pans",
+  "line": "a salt-evaporation settlement hidden around a shipwreck lifted into the desert",
+  "signs": "ivory rib minarets, rimmed salt pans, turquoise painted bilge strips",
+  "lair": "a salt basin whose far side rises in the tall hull of an up-ended ship",
+  "biome": "desert",
+  "mapLook": "bone-white pans ringed by sea-blue wreck ribs",
+  "lean": 1,
+  "enemies": [
+    "Southern Isles",
+    "Bandits",
+    "Beasts",
+    "Ghosts"
+  ],
+  "rooms": [
+    {
+      "name": "Bitt marker uplift",
+      "look": "The walking ground is flat flat warm white salt brick, running edge to edge to the bottom. Beyond its far edge, pale cleats crown a shallow basin of white tessellated salt pans",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Sickness"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Bilge blue booth",
+      "look": "The walking ground is flat blue paint-flecked pine boards, running edge to edge to the bottom. Beyond its far edge, curved strips of sea blue lumber shade clean ivory offcuts",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Salt stamp crib",
+      "look": "The walking ground is flat flat buff pumice tiles, running edge to edge to the bottom. Beyond its far edge, pale salt bars stack like cordwood in a broad miniature yard",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Steam scar break",
+      "look": "The walking ground is flat flat warm white salt brick, running edge to edge to the bottom. Beyond its far edge, a white bank of chipped salt climbs to a broken turquoise hull segment",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Sickness"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Rim wall return",
+      "look": "The walking ground is flat flat warm white salt brick, running edge to edge to the bottom. Beyond its far edge, four dried turquoise bilge strakes point out of shallow white pans",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Long antler awning",
+      "look": "The walking ground is flat blue paint-flecked pine boards, running edge to edge to the bottom. Beyond its far edge, ivory roof ribs stand on their ends above little brine shakers",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Tipped strainer rim",
+      "look": "The walking ground is flat flat warm white salt brick, running edge to edge to the bottom. Beyond its far edge, a clay strainer the size of a saddle is caught halfway into a deep blue salt jar",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Sickness",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sugar-salt shutter",
+      "look": "The walking ground is flat flat buff pumice tiles, running edge to edge to the bottom. Beyond its far edge, a tight wall opening shines into a narrow lined mesh of turquoise scraps",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Dry lantern nook",
+      "look": "The walking ground is flat blue paint-flecked pine boards, running edge to edge to the bottom. Beyond its far edge, narrow sandlight forms bright bands over old sail benches",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Oval walking bones",
+      "look": "The walking ground is flat flat buff pumice tiles, running edge to edge to the bottom. Beyond its far edge, a cluster of curved rib offcuts lines a long shadow against the rear",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Wreck afloat in salt",
+      "look": "The walking ground is flat flat warm white salt brick, running edge to edge to the bottom. Beyond its far edge, a full ship's hull stands up-ended along one side of a broad salt basin",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Turquoise rib cathedral",
+      "look": "The walking ground is flat blue paint-flecked pine boards, running edge to edge to the bottom. Beyond its far edge, a towering fan of exposed ship ribs rises from blue strakes and pale crossbeams",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Red rind salt trader",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a blue pan with sitting cloth salt rolls and carved long ivory trade coins",
+      "opened": "the longest ivory pieces arranged around one loosened roll of brine flakes",
+      "skills": [
+        "Mining",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Dried bilge crease key",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a twisted blue section of tarred plank with a small white ivory key wedged over a hidden opening",
+      "opened": "the ivory key turned sideways, beside a sealed tall loot case",
+      "skills": [
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Scrimshaw sun shard",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a translucent yellow slice held in a sailor's oval white carving frame",
+      "opened": "the frame tilted back so the bright slice rests against two cleared teeth",
+      "skills": [
+        "Artistry",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Salt-pan back warmer",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a soft blue salt-heated packet leathered above a short clean cloth folded in linen",
+      "opened": "the outer leather pulled unlatched with the clean narrow linen spread",
+      "skills": [
+        "Doctor",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Ivory strainer lever",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a long porous ivory hook stuck into a sideways metal salt pan frame",
+      "opened": "the hook tethered back through a heavy wood predrilled base",
+      "skills": [
+        "Melee",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Bilge cloth face shade",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a freestanding upright blue pole wearing a round stiff brine-worker's face shade",
+      "opened": "the white neck cloth and stiff shade lifted free from the upper pole",
+      "skills": [
+        "Tailoring",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Spent brine settling pot",
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a red and blue clay pot with spoilt hot brine streaking its narrow spout",
+      "opened": "a white salt-stop plate fit precisely over red and blue mouth flares",
+      "skills": [
+        "Alchemy",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Turquoise sluice blocker",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a horizontal blue wreck plank propped on two broad salt tile legs",
+      "opened": "the blue plank angled left into one broad leg with the other empty",
+      "skills": [
+        "Ranged",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Salt scraper watching the sky",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain white light cotton jacket and red belt, face turned aside, kneeling to tie up a worn blue scraper plate",
+      "opened": "the same worn blue scraper plate on its original spot after the traveller has left",
+      "skills": [
+        "Negotiation",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Old deck marker near a cleat",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a plain sea-green vest over white sleeves, seated against a small ivory half-bitt with the face turned aside",
+      "opened": "the same adult woman in a plain sea-green vest over white sleeves sits cross-legged at the same small ivory half-bitt, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Lore"
+      ]
+    }
+  ]
+}

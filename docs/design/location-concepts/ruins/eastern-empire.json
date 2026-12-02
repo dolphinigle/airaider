@@ -1,0 +1,385 @@
+{
+  "locationType": "Ruins",
+  "enemy": "Eastern Empire",
+  "location": "The cracked rain archive",
+  "line": "imperial alchemists occupy an abandoned hydraulic record school",
+  "signs": "warped paper aqueduct charts, blue inspection beads, porcelain overflow mouths",
+  "lair": "a sheltered survey theater below a giant overturned rain gauge",
+  "biome": "riverlands",
+  "mapLook": "scalloped blue tiles scattered around a round observation court",
+  "lean": 2,
+  "enemies": [
+    "Eastern Empire",
+    "Golems",
+    "Spirits"
+  ],
+  "rooms": [
+    {
+      "name": "Dry siphon",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two huge porcelain lips face an empty stone receiving well outside a loose wall.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Gauge veranda",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, marked blue rain tubes hang under the sole intact curved awning.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Carbon stacks",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, dense vertical racks of charcoal rubbings fill a low red-painted archive.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Float basin",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, whittled float markers sit along the dry lip of a vast porcelain tank behind the paving.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Mill cistern",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a huge clay wheel with cutout paddles stands beneath two narrow roof ribs.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Hanging abacus",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, strings of blue malachite beads hang in alternating rows over survey drawers.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Stepped catchment",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, wall channels zigzag down the broken backs of staggered tiled roofs.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Index screen",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, short alphabet plaques hang from a slanted lintel below a paper shade.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "River calendar",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two tall plaques marked with flood bands flank a stone model boat.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Intake ledger",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a large cutaway crock polished by water hangs above a clay chart wall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Broken measure",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, an overturned rain gauge balances over stepped seating and bundles of enamel survey tools. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Flood witness",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, the cracked blue shell of a cistern exposes its upright porcelain measuring ribs and dry strongboxes. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Rainmark tip drum",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a flattened blue cloisonné change drum standing on a short stand. With scuffed edges and patchy gray patina and a chipped blue droplet inside a square, side-on facing left.",
+      "opened": "the hatch on its flat end raised over stacks of coins. The tip drum keeps its finish, base, height and left-facing side view, with a chipped blue droplet inside a square visible.",
+      "skills": [
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Rainmark leaf-jaw cupboard",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a split oval blue cloisonné cupboard whose top seam resembles two pressed leaves. With scuffed edges and patchy gray patina and a chipped blue droplet inside a square, side-on facing left.",
+      "opened": "the leaf-jaw halves spread around an intact red-bound coffer. The leaf-jaw cupboard keeps its finish, base, height and left-facing side view, with a chipped blue droplet inside a square visible.",
+      "skills": [
+        "Nature",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Rainmark waiting messenger",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman with a blue cotton scarf pulled close, sitting sideways on a compact blue cloisonné case. Clothing in blue cotton with a small fabric patch shaped as blue droplet inside a square, side-on toward the left.",
+      "opened": "the same seated adult woman raising a plain travel seal toward the left. The same adult woman keeps the blue cotton with a small fabric patch shaped as blue droplet inside a square and the same side-on stance facing left.",
+      "skills": [
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Rainmark lookout behind a folding board",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man seated on a low stool, body hidden partly behind a small painted notice board. Clothing in blue cotton with a small fabric patch shaped as blue droplet inside a square, side-on toward the left.",
+      "opened": "the seated adult man with the board slanted back so a wrist tie is visible in front. The same adult man keeps the blue cotton with a small fabric patch shaped as blue droplet inside a square and the same side-on stance facing left.",
+      "skills": [
+        "Ranged",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Rainmark inlay bowl",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "small",
+      "look": "a shallow blue cloisonné basin with a thick rough-crusted inlay. With scuffed edges and patchy gray patina and a chipped blue droplet inside a square, side-on facing left.",
+      "opened": "one inlay plate lifted and a clean pale hollow underneath. The inlay bowl keeps its finish, base, height and left-facing side view, with a chipped blue droplet inside a square visible.",
+      "skills": [
+        "Artistry",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Rainmark blue cargo hose",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a thick woven carrier tube in blue cotton, bent at one end and closed with a slotted footplug. With scuffed edges and patchy gray patina and a chipped blue droplet inside a square, side-on facing left.",
+      "opened": "the footplug pulled out over neatly bound gear of the same weave. The blue cargo hose keeps its finish, base, height and left-facing side view, with a chipped blue droplet inside a square visible.",
+      "skills": [
+        "Tailoring",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Rainmark dose caddy",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a low cylindrical blue cloisonné holder with five closed circular ears. With scuffed edges and patchy gray patina and a chipped blue droplet inside a square, side-on facing left.",
+      "opened": "one ear turned out, exposing a single gold-banded dose vial. The dose caddy keeps its finish, base, height and left-facing side view, with a chipped blue droplet inside a square visible.",
+      "skills": [
+        "Alchemy",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Rainmark soft cedar bench",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "large",
+      "look": "a raised cedar bed frame bearing an intact blue cotton stretcher panel across a wide lower drawer. With scuffed edges and patchy gray patina and a chipped blue droplet inside a square, side-on facing left.",
+      "opened": "the drawer pulled left with clean replacement pads laid above its contents. The soft cedar bench keeps its finish, base, height and left-facing side view, with a chipped blue droplet inside a square visible.",
+      "skills": [
+        "Doctor",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Rainmark split bollard",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "a blue cloisonné bollard with a detached jagged top leaning against it. With scuffed edges and patchy gray patina and a chipped blue droplet inside a square, side-on facing left.",
+      "opened": "the jagged top laid flat in the foot of the same bollard. The split bollard keeps its finish, base, height and left-facing side view, with a chipped blue droplet inside a square visible.",
+      "skills": [
+        "Athletics",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Rainmark tool-anointing stride",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "small",
+      "look": "a three-legged blue cloisonné dish with a fat cork and coiled polishing cloths. With scuffed edges and patchy gray patina and a chipped blue droplet inside a square, side-on facing left.",
+      "opened": "the three-legged dish uncorked and a leather applicator folded over its lip. The tool-anointing stride keeps its finish, base, height and left-facing side view, with a chipped blue droplet inside a square visible.",
+      "skills": [
+        "Melee",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Rainmark acrid paper pod",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a glazed blue cloisonné egg shape with torn treated-paper pinwheels jutting out from a slit. With scuffed edges and patchy gray patina and a chipped blue droplet inside a square, side-on facing left.",
+      "opened": "the slit capped with rings of plain wax binding around the captive paper. The acrid paper pod keeps its finish, base, height and left-facing side view, with a chipped blue droplet inside a square visible.",
+      "skills": [
+        "Artistry",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Rainmark folding barricade",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a wide hinged blue cloisonné panel standing in a matched pair of weighted feet. With scuffed edges and patchy gray patina and a chipped blue droplet inside a square, side-on facing left.",
+      "opened": "the same sections folded to one outer foot. The folding barricade keeps its finish, base, height and left-facing side view, with a chipped blue droplet inside a square visible.",
+      "skills": [
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Rainmark sore scale",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "small",
+      "look": "a fan of cracked dark scales in a shallow blue cloisonné setting. With scuffed edges and patchy gray patina and a chipped blue droplet inside a square, side-on facing left.",
+      "opened": "the scales turned flat inside a blue cotton wrapping. The sore scale keeps its finish, base, height and left-facing side view, with a chipped blue droplet inside a square visible.",
+      "skills": [
+        "Doctor",
+        "Spirit"
+      ]
+    }
+  ]
+}

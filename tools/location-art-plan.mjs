@@ -43,7 +43,7 @@ for (const row of coverage.locations) {
   for (const [i, room] of definition.rooms.entries()) {
     const name = `room-${slug(room.name)}`;
     tasks.push({ cell: row.id, kind: 'room', id: `${row.id}/${name}`, name, cover: room.cover, refs: [],
-      prompt: roomPrompt(definition, room, i === 0, hints.signs, hints.line, i),
+      prompt: 'Wide 16:9 landscape room background. ' + roomPrompt(definition, room, i === 0, hints.signs, hints.line, i),
       output: [name + '.png'] });
   }
   for (let i = 0; i < definition.curios.length; i += 2) {
@@ -51,7 +51,7 @@ for (const row of coverage.locations) {
     const name = `curios-${String(i / 2 + 1).padStart(2, '0')}`;
     tasks.push({ cell: row.id, kind: 'curios', id: `${row.id}/${name}`, name,
       refs: sheetHasCharacter(a, b) ? [styleStrip] : [],
-      prompt: curioSheetPrompt(a, b, row.type),
+      prompt: 'Square sheet with four equal cells. ' + curioSheetPrompt(a, b, row.type),
       output: [a, b].filter(Boolean).flatMap((item) =>
         ['closed', 'open'].map((state) => `curio-${slug(item.name)}-${state}.png`)) });
   }

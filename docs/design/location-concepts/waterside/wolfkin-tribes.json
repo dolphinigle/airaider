@@ -1,0 +1,333 @@
+{
+  "locationType": "Waterside",
+  "enemy": "Wolfkin Tribes",
+  "location": "The reed spoor causeway",
+  "line": "a fog-bound track of causeways, hide screens and otter observation hides",
+  "signs": "long reed braids, grey scent cups, blue corner wraps",
+  "lair": "a low crossing of root and stone under a line of dark watch screens",
+  "biome": "marsh",
+  "mapLook": "foggy water meadows and spruce-grey markers",
+  "lean": 2,
+  "enemies": [
+    "Wolfkin Tribes",
+    "Beasts",
+    "Plants",
+    "Tribesmen"
+  ],
+  "rooms": [
+    {
+      "name": "Step cup notch",
+      "look": "The walking ground is flat dry level cane mat, running edge to edge to the bottom. Beyond its far edge, grey scent cups stand on successive small stones above rushes",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Deadfall",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Rush-tail bivouac",
+      "look": "The walking ground is flat black elm lath, running edge to edge to the bottom. Beyond its far edge, a screen of split rushes leans against a low break of spruce",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sedge print shelf",
+      "look": "The walking ground is flat flat resin-stained driftwood, running edge to edge to the bottom. Beyond its far edge, thick stamped mud pads lean under a crooked window",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cold run edge",
+      "look": "The walking ground is flat dry level cane mat, running edge to edge to the bottom. Beyond its far edge, grey standing stones carry blue corner wraps beside a stained reed patch",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Beached trunk track",
+      "look": "The walking ground is flat dry level cane mat, running edge to edge to the bottom. Beyond its far edge, a toppled elm trails a root wheel across the marsh at back",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Deadfall",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Swollen fog awning",
+      "look": "The walking ground is flat black elm lath, running edge to edge to the bottom. Beyond its far edge, sagging blue cloth is deeply scored by stretched lines",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Split swamp eye",
+      "look": "The walking ground is flat dry level cane mat, running edge to edge to the bottom. Beyond its far edge, red water shines through a seam around a high driftwood drift",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Deadfall",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Scent tree hollow",
+      "look": "The walking ground is flat flat resin-stained driftwood, running edge to edge to the bottom. Beyond its far edge, pinched clay scent cups surround the lower hinge of a split trunk",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Knot bed platform",
+      "look": "The walking ground is flat black elm lath, running edge to edge to the bottom. Beyond its far edge, upright grey cloth bundles conceal a thatch resting bay",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Elm bend hide",
+      "look": "The walking ground is flat flat resin-stained driftwood, running edge to edge to the bottom. Beyond its far edge, narrow spy holes punctuate a row of black wood screens",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sedge screen crossing",
+      "look": "The walking ground is flat dry level cane mat, running edge to edge to the bottom. Beyond its far edge, three low-arched stone spans cross grey water toward blue cloth hides",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Far hide ridge",
+      "look": "The walking ground is flat black elm lath, running edge to edge to the bottom. Beyond its far edge, overhung low observatories line the dark side of a crenellated sedge crown",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Reed hook penny pouch",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a low rush flap stretched over hide tool goods and rough mist-silver chits",
+      "opened": "the flap untied above rough chits wedged neatly between reed slots",
+      "skills": [
+        "Survival",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Bent rush jaw grip",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a tiny jaw-shaped rush clasp tacked over one end of a folded sleeve",
+      "opened": "the rush clasp lifted upright next to a locked blue hide box",
+      "skills": [
+        "Animal Handling",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Reed-spoor guide disc",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a grey clay disc with two marks and a sharp jasper point pressed in blue wax",
+      "opened": "the jasper tip popped halfway out of the now-spread disc",
+      "skills": [
+        "Artistry",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Dry-bank mist wrap",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a grey linen apron folded round a low warmed reed milk bottle",
+      "opened": "the linen wrapped over its wood stopper with the bottle neck open",
+      "skills": [
+        "Doctor",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Twisted marsh deadfall",
+      "type": "Deadfall",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a pivoting twig elbow poised over a ring of flat pool stones",
+      "opened": "the twig elbow lined up against its remade stone fork",
+      "skills": [
+        "Melee",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Scent-runner step straps",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a split driftwood step bearing paired waxed shin straps",
+      "opened": "the left strap wrapped on the step while the right is unrolled for fitting",
+      "skills": [
+        "Tailoring",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Damp muskrat rush sack",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a throat-high reed bundle showing yellow-green mottle leaks through five open holes",
+      "opened": "the rush holes plugged by rolled putty strips arranged over a low foot",
+      "skills": [
+        "Alchemy",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Marsh footstop coil",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "three bluish ropes bracketed on a free-standing stepped elm frame",
+      "opened": "the blue rope ends lifted into an arc by a forked driftwood spacer",
+      "skills": [
+        "Ranged",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Fog path watcher packing a cloak",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain grey undyed wool coat, face turned aside, standing in three-quarter back view with a hand resting on an empty reed-and-hide bag",
+      "opened": "the same empty reed-and-hide bag on its original spot after the traveller has left",
+      "skills": [
+        "Survival",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Otter herd watcher quiet on the steps",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain rust-brown rain cape, seated against a low clay scent cup in a wooden frame with the face turned aside",
+      "opened": "the same adult man in a plain rust-brown rain cape kneels upright at the same low clay scent cup in a wooden frame, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Animal Handling",
+        "Intimidation"
+      ]
+    }
+  ]
+}

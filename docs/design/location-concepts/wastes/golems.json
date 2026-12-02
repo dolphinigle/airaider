@@ -1,0 +1,333 @@
+{
+  "locationType": "Wastes",
+  "enemy": "Golems",
+  "location": "The chalk mold terraces",
+  "line": "chalk-cut balconies for assembling blank cylindrical bodies in sun-baked moulds",
+  "signs": "broken chalk hoops, sawtooth cooling ribs, cream thumbprint bricks",
+  "lair": "a succession of chalk terraces rising above an unfinished cylindrical body cast",
+  "biome": "hills",
+  "mapLook": "stepped white molds patterned along a raw chalk cliff",
+  "lean": 2,
+  "enemies": [
+    "Golems",
+    "Constructs",
+    "Gargoyles",
+    "Slimes"
+  ],
+  "rooms": [
+    {
+      "name": "Foot of the circles",
+      "look": "The walking ground is flat flat cream chalk rubble, running edge to edge to the bottom. Beyond its far edge, chalk circles stack beside a zigzag of pale-blue casting cuts",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sun hoop shed",
+      "look": "The walking ground is flat smooth cream mudbrick, running edge to edge to the bottom. Beyond its far edge, short mould segments dry near a sloped cream board roof",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Brick skin shop",
+      "look": "The walking ground is flat flat scored tan plaster tiles, running edge to edge to the bottom. Beyond its far edge, flat mudbrick shingles with thumb dents fan out from a plain cupboard",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "See-through mould neck",
+      "look": "The walking ground is flat flat cream chalk rubble, running edge to edge to the bottom. Beyond its far edge, a tall incomplete cylinder rests on the chipped risers at back",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Serrated cool yard",
+      "look": "The walking ground is flat flat cream chalk rubble, running edge to edge to the bottom. Beyond its far edge, sawtooth cooling ribs run in ranks along a crumbly slope",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Half-hoop shelter",
+      "look": "The walking ground is flat smooth cream mudbrick, running edge to edge to the bottom. Beyond its far edge, big sections of cutback chalk hoops lean below angled blue vents",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Dropped clay blanket",
+      "look": "The walking ground is flat flat cream chalk rubble, running edge to edge to the bottom. Beyond its far edge, a whole rolled plaster skin lies under a straight wall of dust",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Pestle slot hall",
+      "look": "The walking ground is flat flat scored tan plaster tiles, running edge to edge to the bottom. Beyond its far edge, stacked chalk plates retreat along a tall recess",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Flat clay bunk",
+      "look": "The walking ground is flat smooth cream mudbrick, running edge to edge to the bottom. Beyond its far edge, a plain bench of rigid short pads sits where the cool brick wall widens",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Cast-loft rail",
+      "look": "The walking ground is flat flat scored tan plaster tiles, running edge to edge to the bottom. Beyond its far edge, wide metal strips fit around a long slot lit by high triangle windows",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Terraced mould amphitheatre",
+      "look": "The walking ground is flat flat cream chalk rubble, running edge to edge to the bottom. Beyond its far edge, tiers of white chalk climb above a vast cylindrical casting tool",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Clay navel undercroft",
+      "look": "The walking ground is flat smooth cream mudbrick, running edge to edge to the bottom. Beyond its far edge, an incomplete faceted dome of cream body panels projects over a deep lit recess",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Thumbed cast stock",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a split plaster mould with packed cutting strips and squat white square trade chits",
+      "opened": "the cutting strips and separate square chits laid in each cast mark",
+      "skills": [
+        "Negotiation",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Clay nose block sleeve",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a tapered chalk block clasped by a blue wood sewing sleeve",
+      "opened": "the blue sleeve half retracted beside a closed square mold coffer",
+      "skills": [
+        "Roguery",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Chalk-mould turn pebble",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a smooth unmarked pebble set into a chipped pale plaster cap",
+      "opened": "the cap tipped onto its side beside the uncast pebble",
+      "skills": [
+        "Spirit",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Rough clay flask pad",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a lumpy clay bottle tucked into a tied blue gauze pad",
+      "opened": "the blue pad open while the cooling bottle lies on a clay finger tab",
+      "skills": [
+        "Doctor",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Sun-bricked stop lever",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a fractured plaster wedge jutting from a heavy mounted steel knob",
+      "opened": "the steel knob studded into its flat plaster foot with a replacement collar",
+      "skills": [
+        "Melee",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Milky mould strap rolls",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a slanted padded stand carrying two thick white strap rolls with black lining",
+      "opened": "both rolls hung open from one curve of the stand",
+      "skills": [
+        "Tailoring",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Dry-cast alkali cup",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a chunky inverted cup with a hooked handle releasing pale green dust from a white crust",
+      "opened": "the hollow cup sealed down in dark damp chalk with its handle free",
+      "skills": [
+        "Alchemy",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Split cylinder baffle",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "one mould half hinged to a thick trapezoid footplate with rust marks",
+      "opened": "the mould swung back within the plate and a flat clear passage before the hinge",
+      "skills": [
+        "Ranged",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Dry-cast technician at the sand sled",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain tan apron over dark work clothes, face turned aside, leaning forward to check a short blue chalk cold-stop",
+      "opened": "the same short blue chalk cold-stop on its original spot after the traveller has left",
+      "skills": [
+        "Crafting",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Hoop binder crouched at the corner cast",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain cream work vest and black trousers, seated against a round blue chalk hoop with the face turned aside",
+      "opened": "the same adult man in a plain cream work vest and black trousers rests low on one knee at the same round blue chalk hoop, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Mining"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "locationType": "Mountains / Frozen North",
+  "enemy": "Celestials",
+  "location": "The mirror ascent",
+  "line": "a chain of white reflection stations suspended beside the ice",
+  "signs": "mica petals, white felt sun pennants, hammered reflector horns",
+  "lair": "a petalled reflector bowl beneath a curled icefall",
+  "biome": "mountains",
+  "mapLook": "mica reflector chain climbing an icy cliff",
+  "lean": 3,
+  "enemies": [
+    "Celestials",
+    "Spirits",
+    "Northern Jarldom",
+    "Gargoyles"
+  ],
+  "rooms": [
+    {
+      "name": "Frost flake turn",
+      "look": "The walking ground is flat pale quartz grit, running edge to edge to the bottom. Beyond its far edge, large flaking ice plates turn away behind the path",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Curse"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Reflector rest",
+      "look": "The walking ground is flat flat white wood slats, running edge to edge to the bottom. Beyond its far edge, nested mica sheets cup the sky behind white panels",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Lace-box hall",
+      "look": "The walking ground is flat veined mica flags, running edge to edge to the bottom. Beyond its far edge, glass-faced tins on a shelf hold folded white wool",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Shrine"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Horn mount spur",
+      "look": "The walking ground is flat pale quartz grit, running edge to edge to the bottom. Beyond its far edge, hammered brass horns point at shallow ice ridges",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Shrine",
+        "Arms cache",
+        "Curse"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Frost run apron",
+      "look": "The walking ground is flat pale quartz grit, running edge to edge to the bottom. Beyond its far edge, branching ice lines spread beneath cloud",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Mica folding bay",
+      "look": "The walking ground is flat flat white wood slats, running edge to edge to the bottom. Beyond its far edge, pale mirrors hang in pleated linen pockets",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Loose light bend",
+      "look": "The walking ground is flat pale quartz grit, running edge to edge to the bottom. Beyond its far edge, far ice cracks lean through a reflector frame",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Curse",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "White relief step",
+      "look": "The walking ground is flat flat white wood slats, running edge to edge to the bottom. Beyond its far edge, sparse leaf-shaped mica inserts lead to a white recess",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Lucky find",
+        "Shrine",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Linen recovery booth",
+      "look": "The walking ground is flat veined mica flags, running edge to edge to the bottom. Beyond its far edge, a pair of warm silver pans sits behind folded beds",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Polishing cuff bench",
+      "look": "The walking ground is flat flat white wood slats, running edge to edge to the bottom. Beyond its far edge, heavy folded felt rests on a raised wooden sill",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Petal bowl",
+      "look": "The walking ground is flat pale quartz grit, running edge to edge to the bottom. Beyond its far edge, tall white reflectors ring a deep frozen dome behind the floor",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Horn crown",
+      "look": "The walking ground is flat flat white wood slats, running edge to edge to the bottom. Beyond its far edge, a suspended mica canopy crowns a set of arcing polished horns",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Reflected wool purse",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a shallow grey mirror case with a purse of copper and folded white wool",
+      "opened": "the same case open with copper and wool stacked apart",
+      "skills": [
+        "Negotiation",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Light-tack tube",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a folded mica envelope fastened to a wood foot",
+      "opened": "the same envelope unfastened around a shut glass-sided lootbox",
+      "skills": [
+        "Crafting",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Ice-bell tongue",
+      "type": "Shrine",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a gold chime tongue threaded through white leather and glass",
+      "opened": "the same chime tongue lifted from the glass clip",
+      "skills": [
+        "Artistry",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Clearice poultice",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a shallow ceramic pot and rolled pale cloth on a stool",
+      "opened": "the same stool holding the unrolled warmed cloth",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Ice vane footbox",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a heavy mica vane with a slipped stand pin",
+      "opened": "the same vane lowered and propped against its footbox",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "White felt wrist form",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a round icy fitting stand with stiff white wrist warmers",
+      "opened": "the same stand with the warmers turned outward",
+      "skills": [
+        "Tailoring",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Crimped ice vial rack",
+      "type": "Curse",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "an angular vial bracket with dark frost crystallizing on its jars",
+      "opened": "the same rack plugged with white putty",
+      "skills": [
+        "Alchemy",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Petalled reflector shutter",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a snow-white reflector petal hinged across its freestanding frame, red latch target at its upper corner",
+      "opened": "the hit red latch sunk flush and the petal folded back along the white frame",
+      "skills": [
+        "Ranged",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Reflector tender off duty",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain ivory liner coat, face turned aside, standing in three-quarter back view with a hand resting on a covered mirror case",
+      "opened": "the same covered mirror case on its original spot after the traveller has left",
+      "skills": [
+        "Spirit",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Frost cymbal watcher stranded",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain grey-green tunic, seated against a low cymbal pad with the face turned aside",
+      "opened": "the same adult man in a plain grey-green tunic kneels upright at the same low cymbal pad, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Leadership",
+        "Survival"
+      ]
+    }
+  ]
+}

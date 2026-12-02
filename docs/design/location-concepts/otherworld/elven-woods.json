@@ -1,0 +1,386 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Elven Woods",
+  "location": "The tree of inside seasons",
+  "line": "elven wardens tend an immense tree whose roots and crown hold different seasons",
+  "signs": "amber leaf scales, green seed nests, pale branch spirals",
+  "lair": "an upside-down chair crowned by snow-white spring blossoms inside the tree",
+  "biome": "forest",
+  "mapLook": "hollow vertical tree marked with alternating amber, white and green foliage",
+  "lean": 2,
+  "enemies": [
+    "Elven Woods",
+    "Plants",
+    "Spirits",
+    "Wolfkin Tribes"
+  ],
+  "rooms": [
+    {
+      "name": "Spring root",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, young soft green shoots flower on a descending root fan well behind the foreground lane.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Warm winter stripe",
+      "look": "The walking ground is leveled snow crust, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a cold white branch lies rooflike above alternate sections of heavy green seed baskets.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Inner autumn",
+      "look": "The walking ground is pale ash parquet, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, flattened red leaves rise edge-to-edge at the rear from a great open stem shape.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Branch thaw line",
+      "look": "The walking ground is tamped red earth, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, rows of dry seed spirals align into snow-streaked maple posts beside a tall split trunk.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Cold moss awning",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a canopy built from a hinged twig has one mossy side completely iced.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Green sap hearth",
+      "look": "The walking ground is even green marble, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, flattened green sap discs rest in deeply recessed bulb-shaped nests in a close heartwood vault.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Hollow crown",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, red bark plates float in a ring around an upright nesting pattern backed by dark forest silhouettes.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Fallen shadows",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, long leaf-shaped holes pierce pale shelter bark near open staggered pads of flattened birch.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Spent winter branch",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a branch ends in white stones shaped like folds of frost beyond an outdoor forest opening.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Joined seasons cabinet",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, brown, green and pearl-white roots wind over separate bays laden with wood colors.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Spring snow seat",
+      "look": "The walking ground is pale ash parquet, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, an upside-down chair and white spring blossoms crown the warden's inner hall above offerings of carved seed stones. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Amber crown bridge",
+      "look": "The walking ground is tamped red earth, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a colossal thin amber crown leans over precious bark boxes on a bare rear root shelf. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Insideyear tip drum",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a flattened pale bentwood change drum standing on a short stand. With an unusually pale inner seam and a deep saturated outer color and an inlaid two red leaves and one white, side-on facing left.",
+      "opened": "the hatch on its flat end raised over stacks of coins. The tip drum keeps its finish, base, height and left-facing side view, with an inlaid two red leaves and one white visible.",
+      "skills": [
+        "Roguery",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Insideyear folding chest rest",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a peaked green sailcloth cover fixed to two folding crossed legs. With an unusually pale inner seam and a deep saturated outer color and an inlaid two red leaves and one white, side-on facing left.",
+      "opened": "the peak lifted and propped with a short stick, one closed chest on the rest. The folding chest rest keeps its finish, base, height and left-facing side view, with an inlaid two red leaves and one white visible.",
+      "skills": [
+        "Survival",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Insideyear unpaid loader",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man in layered green sailcloth with a square empty basket held at the hip, face turned away. Clothing in green sailcloth with a small fabric patch shaped as two red leaves and one white, side-on toward the left.",
+      "opened": "the same adult man turning the empty basket to the left and gesturing with the free hand. The same adult man keeps the green sailcloth with a small fabric patch shaped as two red leaves and one white and the same side-on stance facing left.",
+      "skills": [
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Insideyear corner runner",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman leaning back against a short bundle of upright hollow reeds, boot planted on a low case. Clothing in green sailcloth with a small fabric patch shaped as two red leaves and one white, side-on toward the left.",
+      "opened": "the leaning adult woman with hands brought together in front in a plain wrist tie beside the same reeds. The same adult woman keeps the green sailcloth with a small fabric patch shaped as two red leaves and one white and the same side-on stance facing left.",
+      "skills": [
+        "Athletics",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Insideyear joint pearl",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "small",
+      "look": "a white joint-shaped stone balanced tightly between paired iron pads. With an unusually pale inner seam and a deep saturated outer color and an inlaid two red leaves and one white, side-on facing left.",
+      "opened": "the white joint cracked and one polished pearl removed from its hollow. The joint pearl keeps its finish, base, height and left-facing side view, with an inlaid two red leaves and one white visible.",
+      "skills": [
+        "Mining",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Insideyear stock trug",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a long pale bentwood trug covered by a tightly drawn green sailcloth wrap. With an unusually pale inner seam and a deep saturated outer color and an inlaid two red leaves and one white, side-on facing left.",
+      "opened": "the wrap rolled at the side, showing stacks of carved seed stone. The stock trug keeps its finish, base, height and left-facing side view, with an inlaid two red leaves and one white visible.",
+      "skills": [
+        "Negotiation",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Insideyear rose compass",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a deeply carved compass rose set into a short hollow column. With an unusually pale inner seam and a deep saturated outer color and an inlaid two red leaves and one white, side-on facing left.",
+      "opened": "the needle plate lifted to reveal a gapped brass sundial pendant. The rose compass keeps its finish, base, height and left-facing side view, with an inlaid two red leaves and one white visible.",
+      "skills": [
+        "Roguery",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Insideyear wash stand",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "a tall pale bentwood ewer in a fitted cradle with a clean green sailcloth pouch tied at the neck. With an unusually pale inner seam and a deep saturated outer color and an inlaid two red leaves and one white, side-on facing left.",
+      "opened": "the same ewer tilted, a basin below holding a shallow measure of clean water. The wash stand keeps its finish, base, height and left-facing side view, with an inlaid two red leaves and one white visible.",
+      "skills": [
+        "Doctor",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Insideyear thorn sail",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "large",
+      "look": "a compact upright stand with stiff thorny branches bowed against a torn green sailcloth panel. With an unusually pale inner seam and a deep saturated outer color and an inlaid two red leaves and one white, side-on facing left.",
+      "opened": "the branches folded back inside a newly bunched section of the same panel. The thorn sail keeps its finish, base, height and left-facing side view, with an inlaid two red leaves and one white visible.",
+      "skills": [
+        "Nature",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Insideyear balance buckler",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a round pale bentwood buckler standing sideways in a cradle with the grip covered. With an unusually pale inner seam and a deep saturated outer color and an inlaid two red leaves and one white, side-on facing left.",
+      "opened": "the grip cover turned out to show sound padding and a new brace. The balance buckler keeps its finish, base, height and left-facing side view, with an inlaid two red leaves and one white visible.",
+      "skills": [
+        "Melee",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Insideyear mold net yoke",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "large",
+      "look": "a high light wooden yoke stretched by a layered green-gray net. With an unusually pale inner seam and a deep saturated outer color and an inlaid two red leaves and one white, side-on facing left.",
+      "opened": "the net rolled tightly against one arm with the other arm bare. The mold net yoke keeps its finish, base, height and left-facing side view, with an inlaid two red leaves and one white visible.",
+      "skills": [
+        "Nature",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Insideyear counting barrier",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a pair of pale bentwood stands joined by a wide rigid bar across the path. With an unusually pale inner seam and a deep saturated outer color and an inlaid two red leaves and one white, side-on facing left.",
+      "opened": "the bar folded upright against one stand. The counting barrier keeps its finish, base, height and left-facing side view, with an inlaid two red leaves and one white visible.",
+      "skills": [
+        "Negotiation",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Insideyear sore scale",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "small",
+      "look": "a fan of cracked dark scales in a shallow pale bentwood setting. With an unusually pale inner seam and a deep saturated outer color and an inlaid two red leaves and one white, side-on facing left.",
+      "opened": "the scales turned flat inside a green sailcloth wrapping. The sore scale keeps its finish, base, height and left-facing side view, with an inlaid two red leaves and one white visible.",
+      "skills": [
+        "Doctor",
+        "Spirit"
+      ]
+    }
+  ]
+}

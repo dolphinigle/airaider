@@ -1,0 +1,386 @@
+{
+  "locationType": "Otherworld",
+  "enemy": "Southern Isles",
+  "location": "The low moon flotilla",
+  "line": "tide-callers sail under coils of still water held high by a low stranded moon",
+  "signs": "hanging water arcs, green moon halyards, curved salt planchets",
+  "lair": "a capstan court sheltering the last hooked canoe under a translucent crescent",
+  "biome": "waterside",
+  "mapLook": "broad crescent water wall over a flotilla of luminous green boats",
+  "lean": 1,
+  "enemies": [
+    "Southern Isles",
+    "Mermen",
+    "Ghosts",
+    "Spirits"
+  ],
+  "rooms": [
+    {
+      "name": "Sky rockpool",
+      "look": "The walking ground is weathered oak planks, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two detached cups of saltwater hover over familiar low ropes beside the outer ship waist.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Drift canvas lean",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, windswept hems hang just below a drift of suspended copper boat nails.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Moon salt plates",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, pale planchets of speckled salt stand on two paired open racks in a snug ship cabin.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Lasso tide",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, wide curves of trailing water wind across mooring frames away behind the planked deck.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Green rope awning",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, moon-marked knots dangle along the underside of an old wooden boat used as a shelter.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Copper moonrise",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, green crescent-shaped capstan ends hang above a round brass inlay in a low quiet room.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Peak shoals",
+      "look": "The walking ground is broad sandstone tiles, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, raised shoal wedges out to sea cast steep shadows against one another through the still water.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Detached wash rail",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a row of water-beaded rails holds narrow white buckets across a covered port.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Salt weather helm",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, three upright pale stone helms mark off a tall crescent of bright blue sky.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Moon cargo closet",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, flat white circle plates are stored in crescent racks on all three high cabin walls.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Crescent capstan",
+      "look": "The walking ground is weathered oak planks, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a huge translucent crescent shelters the hooked canoe above green capstan chests and moon-marked cargo. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Hanging estuary",
+      "look": "The walking ground is level river-pebble paving, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a roofless crescent of suspended water encloses an upright tide seat backed by cut salt tribute. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Moonwake turning pig bank",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a broad green copper bank shaped like a sitting pig with two pointed legs. With an unusually pale inner seam and a deep saturated outer color and an inlaid green moon tied by a silver rope, side-on facing left.",
+      "opened": "the pig rolled halfway on those legs with coins showing between split cheeks. The turning pig bank keeps its finish, base, height and left-facing side view, with an inlaid green moon tied by a silver rope visible.",
+      "skills": [
+        "Artistry",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Moonwake lashing pump",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a squat green copper pump dummy leaning against a bundle of thick undyed canvas. With an unusually pale inner seam and a deep saturated outer color and an inlaid green moon tied by a silver rope, side-on facing left.",
+      "opened": "its shell swung left from the stand to reveal a closed box still strapped inside. The lashing pump keeps its finish, base, height and left-facing side view, with an inlaid green moon tied by a silver rope visible.",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Moonwake surplus keeper",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man with back three-quarters turned, standing in a long undyed canvas work apron. Clothing in undyed canvas with a small fabric patch shaped as green moon tied by a silver rope, side-on toward the left.",
+      "opened": "the same standing adult man offering an apron badge toward the left. The same adult man keeps the undyed canvas with a small fabric patch shaped as green moon tied by a silver rope and the same side-on stance facing left.",
+      "skills": [
+        "Survival",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Moonwake sheltering lookout",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman sitting side-on with head behind a broad undyed canvas collar, stool under their feet. Clothing in undyed canvas with a small fabric patch shaped as green moon tied by a silver rope, side-on toward the left.",
+      "opened": "the same seated adult woman with upright back and bound wrists resting on their lap. The same adult woman keeps the undyed canvas with a small fabric patch shaped as green moon tied by a silver rope and the same side-on stance facing left.",
+      "skills": [
+        "Survival",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Moonwake peel rack",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a narrow standing rack of stamped cargo chits, each mortised into a green copper comb. With an unusually pale inner seam and a deep saturated outer color and an inlaid green moon tied by a silver rope, side-on facing left.",
+      "opened": "two blanks pried out, leaving bright clean slots in the comb. The peel rack keeps its finish, base, height and left-facing side view, with an inlaid green moon tied by a silver rope visible.",
+      "skills": [
+        "Crafting",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Moonwake cut grain bowl",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a long green copper bowl with one half split into measuring sections and bound shut. With an unusually pale inner seam and a deep saturated outer color and an inlaid green moon tied by a silver rope, side-on facing left.",
+      "opened": "the divided half separated with grain and dried fruit visible beneath. The cut grain bowl keeps its finish, base, height and left-facing side view, with an inlaid green moon tied by a silver rope visible.",
+      "skills": [
+        "Negotiation",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Moonwake ring of ampoules",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a tall undyed canvas sleeve stretched over six glass cylinders on a stand. With an unusually pale inner seam and a deep saturated outer color and an inlaid green moon tied by a silver rope, side-on facing left.",
+      "opened": "the sleeve laced down to reveal a single crystal vial in the center. The ring of ampoules keeps its finish, base, height and left-facing side view, with an inlaid green moon tied by a silver rope visible.",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Moonwake soft cedar bench",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "large",
+      "look": "a raised cedar bed frame bearing an intact undyed canvas stretcher panel across a wide lower drawer. With an unusually pale inner seam and a deep saturated outer color and an inlaid green moon tied by a silver rope, side-on facing left.",
+      "opened": "the drawer pulled left with clean replacement pads laid above its contents. The soft cedar bench keeps its finish, base, height and left-facing side view, with an inlaid green moon tied by a silver rope visible.",
+      "skills": [
+        "Doctor",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Moonwake sharp fan",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "an open fan of chipped green copper vanes in a low turning cradle. With an unusually pale inner seam and a deep saturated outer color and an inlaid green moon tied by a silver rope, side-on facing left.",
+      "opened": "the fan folded into a narrow stack with the sharp edges enclosed. The sharp fan keeps its finish, base, height and left-facing side view, with an inlaid green moon tied by a silver rope visible.",
+      "skills": [
+        "Ranged",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Moonwake oil ram",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "small",
+      "look": "a ram-shaped green copper flask with a braided undyed canvas cover. With an unusually pale inner seam and a deep saturated outer color and an inlaid green moon tied by a silver rope, side-on facing left.",
+      "opened": "the braid slid back from a clean applicator and a ring of oil wells. The oil ram keeps its finish, base, height and left-facing side view, with an inlaid green moon tied by a silver rope visible.",
+      "skills": [
+        "Melee",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Moonwake bitter urn",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a broad cracked green copper urn with green crust at the rim. With an unusually pale inner seam and a deep saturated outer color and an inlaid green moon tied by a silver rope, side-on facing left.",
+      "opened": "the cracks covered in undyed canvas binding with a solid round plug in the rim. The bitter urn keeps its finish, base, height and left-facing side view, with an inlaid green moon tied by a silver rope visible.",
+      "skills": [
+        "Alchemy",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Moonwake suspended pin rack",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a stout green copper letterbox frame with a row of solid short pins heavy enough to block its opening. With an unusually pale inner seam and a deep saturated outer color and an inlaid green moon tied by a silver rope, side-on facing left.",
+      "opened": "the row of pins drawn together up the frame above an open gap. The suspended pin rack keeps its finish, base, height and left-facing side view, with an inlaid green moon tied by a silver rope visible.",
+      "skills": [
+        "Smithing",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Moonwake cauterized bark patch",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "medium",
+      "look": "a pale bark plaque with black spiky edges on a footed rack. With an unusually pale inner seam and a deep saturated outer color and an inlaid green moon tied by a silver rope, side-on facing left.",
+      "opened": "the black edges covered with plain linen while the plaque stays upright. The cauterized bark patch keeps its finish, base, height and left-facing side view, with an inlaid green moon tied by a silver rope visible.",
+      "skills": [
+        "Nature",
+        "Doctor"
+      ]
+    }
+  ]
+}

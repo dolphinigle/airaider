@@ -1,0 +1,333 @@
+{
+  "locationType": "Waterside",
+  "enemy": "Catfolk Bazaar",
+  "location": "The tide-scale fair",
+  "line": "a silk and eel market on a group of lashed floating stages",
+  "signs": "silk wind socks, hanging scale pans, square eel baskets",
+  "lair": "a wide octagonal pontoon with swinging scale baskets overhead",
+  "biome": "waterside",
+  "mapLook": "orange square sails and octagonal timber floats",
+  "lean": 2,
+  "enemies": [
+    "Catfolk Bazaar",
+    "Mermen",
+    "Beasts",
+    "Bandits"
+  ],
+  "rooms": [
+    {
+      "name": "Bolt entry float",
+      "look": "The walking ground is flat dry bleached deck boards, running edge to edge to the bottom. Beyond its far edge, wet ropes loop between three floating platforms in green water",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Sickness"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Orange sail stand",
+      "look": "The walking ground is flat tarred split cedar, running edge to edge to the bottom. Beyond its far edge, an orange triangular sail screens lightly stacked eel cages",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Pannier mooring cabinet",
+      "look": "The walking ground is flat ribbed fir flooring, running edge to edge to the bottom. Beyond its far edge, wicker baskets fill green lattices past two small seawater panes",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Side-counter launch",
+      "look": "The walking ground is flat tarred split cedar, running edge to edge to the bottom. Beyond its far edge, a row of copper weights swings over a half-built flatboat",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Sickness"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sunk ladder gap",
+      "look": "The walking ground is flat dry bleached deck boards, running edge to edge to the bottom. Beyond its far edge, a ladder and a slanted pier end vanish into green water",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Fresh bait loft",
+      "look": "The walking ground is flat tarred split cedar, running edge to edge to the bottom. Beyond its far edge, dry seaweed racks line the underside of a dyed canopy",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Collared wind sock square",
+      "look": "The walking ground is flat dry bleached deck boards, running edge to edge to the bottom. Beyond its far edge, a crowded wheel of silk tubes lifts against the distant seawall",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Sickness",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Wide silk island",
+      "look": "The walking ground is flat tarred split cedar, running edge to edge to the bottom. Beyond its far edge, draped undyed bolts stream from a pontoon's long cross arm",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Orange stock rest",
+      "look": "The walking ground is flat tarred split cedar, running edge to edge to the bottom. Beyond its far edge, caned bench backs look toward a short hull of dry linen",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Repairs berth",
+      "look": "The walking ground is flat ribbed fir flooring, running edge to edge to the bottom. Beyond its far edge, narrow sailcloth drawers sit between unfinished folding screens",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Hanging scale pontoon",
+      "look": "The walking ground is flat dry bleached deck boards, running edge to edge to the bottom. Beyond its far edge, large scale baskets hang over octagonal gold-painted corner floats",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Eelway drawspan",
+      "look": "The walking ground is flat dry bleached deck boards, running edge to edge to the bottom. Beyond its far edge, green water frames a towering split footbridge with coiled dark ropes",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Copper eel tender",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a tilted round scale tray of folded eel wrappers and drilled bronze coin",
+      "opened": "the tray lipped flat with the wrappers stacked above a neat bronze row",
+      "skills": [
+        "Negotiation",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Bleached shuttle drawer",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a long white hand shuttle with a notched side drawer in it",
+      "opened": "the shuttle resting partly open beside a shut teak lockbox",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Threaded oyster medallion",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a mother-of-pearl oyster-shell disc knotted through its middle on a card",
+      "opened": "the knotted disc set free on the card next to clipped silk",
+      "skills": [
+        "Artistry",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Dry eel dressing kit",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a folded waterproof apron top strapped to an open wooden first-aid tray",
+      "opened": "the apron loose to one side of the exposed clean cotton",
+      "skills": [
+        "Doctor",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Tipping catch-board",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a steep wood scale platform hanging from a low stand by one peg",
+      "opened": "the platform safely rested inside its low stand over a replacement stop",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Salt-silk shoulder apron",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a small hanging form in split sleeves of reinforced sailcloth",
+      "opened": "the apron's sleeves opened and fitted with short floats",
+      "skills": [
+        "Tailoring",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Sour chum reed pot",
+      "type": "Sickness",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a wide squat reed pot full of pungent black and green fish paste",
+      "opened": "the fish pot fully covered with a laced scale-pan cap",
+      "skills": [
+        "Cooking",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Rope-fan footstop",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "two posts on a rectangular stone tray tied together by sail cords",
+      "opened": "the cord web rolled tightly round one wooden post",
+      "skills": [
+        "Ranged",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Scale keeper waiting on the drawspan",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain golden apron and brown overshirt, face turned aside, sitting low next to an oiled cord basket",
+      "opened": "the same oiled cord basket on its original spot after the traveller has left",
+      "skills": [
+        "Negotiation",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Ferry toll runner at the fan stand",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a plain blue sailor's shirt and trousers, seated against a free-standing folded cane fan with the face turned aside",
+      "opened": "the same adult woman in a plain blue sailor's shirt and trousers sits side-on with knees drawn up at the same free-standing folded cane fan, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Leadership"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "locationType": "Settlement",
+  "enemy": "Devils",
+  "location": "Writwick houses",
+  "line": "a workshop village held by the devils' rent covenants",
+  "signs": "red-stamped rent boards, horn-shaped gears, soot-marked oven facades",
+  "lair": "the covered rent tribunal with an overhead chain of brass house tags",
+  "biome": "plains",
+  "mapLook": "close-packed soot-black row houses beside a vast rust-red lease shed",
+  "lean": 2,
+  "enemies": [
+    "Devils",
+    "Cultists",
+    "Ensorcelled thralls",
+    "Slavers"
+  ],
+  "rooms": [
+    {
+      "name": "Brass tenant row",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, small brass house numbers and rusted carrying hooks repeat over low red doorframes.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Oven blinds",
+      "look": "The walking ground is tamped red earth, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, oval vents sit between half-timbered walls under a roof of distorted oven tiles.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Shared chimney",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, parallel copper channels climb the wall into an enormous understair shared flue.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Credit garden",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, flat wax plaques etched as colored house fronts stand upright in a paved village square.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Door of writs",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a raised wooden porch has twin grooves for iron contract rods beneath each side wall opening.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Red rent bins",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, metal bins shaped like high backed seats fill a narrow store beside a masonry stair.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Latch lane",
+      "look": "The walking ground is tamped red earth, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, every house has a different wide keyway framed by a dark door plate.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Penny weigher",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, brass pans have been yoked back onto a fat timber turning mechanism under the long roof.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Broken gears",
+      "look": "The walking ground is seamless cold iron plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a series of pointed iron cogs rests in cross-cut masonry stocks.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Widow eaves",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, pale brackets shaped like hooked fingers support a red-cord tenant rack.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Lease tribunal",
+      "look": "The walking ground is polished bronze plates, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a draped upper chain of brass house tags crowns tall boxes of collected rents behind a docket desk. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Replevin yard",
+      "look": "The walking ground is smoothed dark basalt, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two blank braces carry the huge silhouette of a town key over square bundles of seized stock. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Leasewick bell purse",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a pear-shaped dyed oxblood leather purse inside an unlit three-footed bell frame. With clean parallel bands of dye or paint and a painted red stamp with a horn-shaped tooth, side-on facing left.",
+      "opened": "the pear purse inverted with coins resting in its own open mouth. The bell purse keeps its finish, base, height and left-facing side view, with a painted red stamp with a horn-shaped tooth visible.",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Leasewick tally drum",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a flat red-black iron reel with a narrow rectangular false cover. With clean parallel bands of dye or paint and a painted red stamp with a horn-shaped tooth, side-on facing left.",
+      "opened": "the cover turned, exposing an intact square box. The tally drum keeps its finish, base, height and left-facing side view, with a painted red stamp with a horn-shaped tooth visible.",
+      "skills": [
+        "Mining",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Leasewick weary watch hand",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "a broad adult man gate steward perched side-on against a shield-shaped travel bundle with head down. Clothing in dyed oxblood leather with a small fabric patch shaped as red stamp with a horn-shaped tooth, side-on toward the left.",
+      "opened": "the seated adult man raising an unmarked key cord away from the bundle toward the left. The same adult man keeps the dyed oxblood leather with a small fabric patch shaped as red stamp with a horn-shaped tooth and the same side-on stance facing left.",
+      "skills": [
+        "Leadership",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Leasewick route judge caught off duty",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman sitting back on the broad curve of a plain underarm saddle, face angled away. Clothing in dyed oxblood leather with a small fabric patch shaped as red stamp with a horn-shaped tooth, side-on toward the left.",
+      "opened": "the adult woman sitting back on the same saddle with wrists tied at the near side. The same adult woman keeps the dyed oxblood leather with a small fabric patch shaped as red stamp with a horn-shaped tooth and the same side-on stance facing left.",
+      "skills": [
+        "Animal Handling",
+        "Intimidation"
+      ]
+    },
+    {
+      "name": "Leasewick relic briquette",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "small",
+      "look": "a wedged prism of red-black iron with flecks of unusual metal along its thick flank. With clean parallel bands of dye or paint and a painted red stamp with a horn-shaped tooth, side-on facing left.",
+      "opened": "a wedge chipped loose to expose a single coherent inclusion. The relic briquette keeps its finish, base, height and left-facing side view, with a painted red stamp with a horn-shaped tooth visible.",
+      "skills": [
+        "Mining",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Leasewick freight panniers",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "medium",
+      "look": "a paired set of tall dyed oxblood leather panniers connected by a low red-black iron yoke. With clean parallel bands of dye or paint and a painted red stamp with a horn-shaped tooth, side-on facing left.",
+      "opened": "one side flap loose over neatly bundled seal chains. The freight panniers keeps its finish, base, height and left-facing side view, with a painted red stamp with a horn-shaped tooth visible.",
+      "skills": [
+        "Animal Handling",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Leasewick ring of ampoules",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a tall dyed oxblood leather sleeve stretched over six glass cylinders on a stand. With clean parallel bands of dye or paint and a painted red stamp with a horn-shaped tooth, side-on facing left.",
+      "opened": "the sleeve laced down to reveal a single crystal vial in the center. The ring of ampoules keeps its finish, base, height and left-facing side view, with a painted red stamp with a horn-shaped tooth visible.",
+      "skills": [
+        "Doctor",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Leasewick herb press",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "a knee-high red-black iron mortar set in a square standing rack with folded dyed oxblood leather cloths. With clean parallel bands of dye or paint and a painted red stamp with a horn-shaped tooth, side-on facing left.",
+      "opened": "the pestle on its rest beside green dressing in the exposed bowl. The herb press keeps its finish, base, height and left-facing side view, with a painted red stamp with a horn-shaped tooth visible.",
+      "skills": [
+        "Doctor",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Leasewick overbalanced rack",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "large",
+      "look": "a stack of seal chains slumped against one side of a red-black iron sling frame. With clean parallel bands of dye or paint and a painted red stamp with a horn-shaped tooth, side-on facing left.",
+      "opened": "the stack set upright and the frame level. The overbalanced rack keeps its finish, base, height and left-facing side view, with a painted red stamp with a horn-shaped tooth visible.",
+      "skills": [
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Leasewick brazen ration box",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a slightly hinged copper ration oven with a wide round blank lid. With clean parallel bands of dye or paint and a painted red stamp with a horn-shaped tooth, side-on facing left.",
+      "opened": "the round lid propped open above four separate squares of food wrapped in bright cloth. The brazen ration box keeps its finish, base, height and left-facing side view, with a painted red stamp with a horn-shaped tooth visible.",
+      "skills": [
+        "Cooking",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Leasewick bitter urn",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "look": "a broad cracked red-black iron urn with green crust at the rim. With clean parallel bands of dye or paint and a painted red stamp with a horn-shaped tooth, side-on facing left.",
+      "opened": "the cracks covered in dyed oxblood leather binding with a solid round plug in the rim. The bitter urn keeps its finish, base, height and left-facing side view, with a painted red stamp with a horn-shaped tooth visible.",
+      "skills": [
+        "Alchemy",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Leasewick folding barricade",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a wide hinged red-black iron panel standing in a matched pair of weighted feet. With clean parallel bands of dye or paint and a painted red stamp with a horn-shaped tooth, side-on facing left.",
+      "opened": "the same sections folded to one outer foot. The folding barricade keeps its finish, base, height and left-facing side view, with a painted red stamp with a horn-shaped tooth visible.",
+      "skills": [
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Leasewick flaking curse tokens",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "small",
+      "look": "a ring of bright red-black iron tokens hanging on a dark curled footed stand. With clean parallel bands of dye or paint and a painted red stamp with a horn-shaped tooth, side-on facing left.",
+      "opened": "the ring still suspended within a short hinged cloth guard folded around the tokens. The flaking curse tokens keeps its finish, base, height and left-facing side view, with a painted red stamp with a horn-shaped tooth visible.",
+      "skills": [
+        "Spirit",
+        "Lore"
+      ]
+    }
+  ]
+}

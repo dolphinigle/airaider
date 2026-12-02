@@ -1,0 +1,386 @@
+{
+  "locationType": "Stronghold",
+  "enemy": "Northern Jarldom",
+  "location": "The shieldloom palisade",
+  "line": "jarldom wall crews lash screens of shields to beams that bend in snow",
+  "signs": "vertical hide lace, rows of painted bucklers, gray shield sails",
+  "lair": "a timber ring where painted old shields fill a great roof with snow-white spokes",
+  "biome": "tundra",
+  "mapLook": "round wall of colored shields beyond a gray sled park",
+  "lean": 3,
+  "enemies": [
+    "Northern Jarldom",
+    "Tribesmen",
+    "Soldiers",
+    "Western Kingdom"
+  ],
+  "rooms": [
+    {
+      "name": "Double latch run",
+      "look": "The walking ground is leveled snow crust, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two tall black latches frame a wall of leaning gray shield sails and snow-dusted poles.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Spare lacing arch",
+      "look": "The walking ground is weathered oak planks, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, broad strip ends curl beneath the shade of a rolled hide lintel.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Dark boss pocket",
+      "look": "The walking ground is pale ash parquet, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, horizontal rows of round bronze shield bosses punctuate a low wooden armory wall.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Sled moat poles",
+      "look": "The walking ground is leveled snow crust, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, tall bent sled backs line up across the rear of the open yard near sparse grey guard poles.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Painted grip bay",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, smooth birch grips are sorted by length beneath a narrow suspended roof.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Iron flap store",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, layered weights and stiff iron flaps hang shoulder height inside a thick low room.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Crooked drum stitch",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, discarded outer shield hides are stitched to a back fence between widely spaced towers.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Winter clamp awning",
+      "look": "The walking ground is honed gray granite, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, arch-shaped snow clamps sit open on a roofed brace at the highest point of the wall.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Slack strap edge",
+      "look": "The walking ground is level larch boards, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, tails of yellow straps hang at angles of different lengths against the fence face.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Powder horn shutters",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, short squared shutters hide racks of bone containers in the little clay store.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Moot shield ceiling",
+      "look": "The walking ground is weathered oak planks, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, painted shields fill a round timber roof among pale spokes over chest rows of gray winter tribute. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Shear wall",
+      "look": "The walking ground is leveled snow crust, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, two high rakes of blue shields frame tied timber carts and a carved jarl's seat. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Shieldloom coin abacus",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "medium",
+      "look": "an arched tarred silverwood counting rack with blank counter sleeves. With thick and dark reinforced edges and a riveted gray shield with a colored leather border, side-on facing left.",
+      "opened": "the sleeves swung forward with coins showing. The coin abacus keeps its finish, base, height and left-facing side view, with a riveted gray shield with a colored leather border visible.",
+      "skills": [
+        "Crafting",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Shieldloom blank crown case",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a round crown display with empty hooks above a thick sloping base. With thick and dark reinforced edges and a riveted gray shield with a colored leather border, side-on facing left.",
+      "opened": "the sloping base revolved, presenting a squat closed box in a deep wedge recess. The blank crown case keeps its finish, base, height and left-facing side view, with a riveted gray shield with a colored leather border visible.",
+      "skills": [
+        "Lore",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Shieldloom loose train guard",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man leaning sideways on a narrow tarred silverwood chest with their face tucked into a thick collar. Clothing in felted gray wool with a small fabric patch shaped as gray shield with a colored leather border, side-on toward the left.",
+      "opened": "the adult man facing left with their chest still supporting one arm and a rolled charter offered. The same adult man keeps the felted gray wool with a small fabric patch shaped as gray shield with a colored leather border and the same side-on stance facing left.",
+      "skills": [
+        "Intimidation",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Shieldloom cornered scrivener",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman seated with a tarred silverwood tablet across their lap, forehead hidden by a felted gray wool hood. Clothing in felted gray wool with a small fabric patch shaped as gray shield with a colored leather border, side-on toward the left.",
+      "opened": "the same seated adult woman with the tablet flipped and wrists bound in front. The same adult woman keeps the felted gray wool with a small fabric patch shaped as gray shield with a colored leather border and the same side-on stance facing left.",
+      "skills": [
+        "Lore",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Shieldloom peel rack",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a narrow standing rack of scrimshaw stock, each mortised into a tarred silverwood comb. With thick and dark reinforced edges and a riveted gray shield with a colored leather border, side-on facing left.",
+      "opened": "two blanks pried out, leaving bright clean slots in the comb. The peel rack keeps its finish, base, height and left-facing side view, with a riveted gray shield with a colored leather border visible.",
+      "skills": [
+        "Crafting",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Shieldloom wax apron pocket",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "look": "a folded shop apron standing alone in a stiff triangle around a narrow tarred silverwood board. With thick and dark reinforced edges and a riveted gray shield with a colored leather border, side-on facing left.",
+      "opened": "three apron flaps spread over the board displaying bundles of scrimshaw stock. The wax apron pocket keeps its finish, base, height and left-facing side view, with a riveted gray shield with a colored leather border visible.",
+      "skills": [
+        "Crafting",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Shieldloom dose bladder case",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a narrow pressed felted gray wool envelope with a stiff round bulge near the top. With thick and dark reinforced edges and a riveted gray shield with a colored leather border, side-on facing left.",
+      "opened": "the envelope corners peeled back with a cleanly bound red dose vial inside. The dose bladder case keeps its finish, base, height and left-facing side view, with a riveted gray shield with a colored leather border visible.",
+      "skills": [
+        "Alchemy",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Shieldloom spouted broth pot",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "a footed tarred silverwood soup bowl with a raised spout sealed by a flat stub. With thick and dark reinforced edges and a riveted gray shield with a colored leather border, side-on facing left.",
+      "opened": "the flat stub hinged back and clear broth visible in an inset drinking bowl. The spouted broth pot keeps its finish, base, height and left-facing side view, with a riveted gray shield with a colored leather border visible.",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Shieldloom overbalanced rack",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "large",
+      "look": "a stack of scrimshaw stock slumped against one side of a tarred silverwood sling frame. With thick and dark reinforced edges and a riveted gray shield with a colored leather border, side-on facing left.",
+      "opened": "the stack set upright and the frame level. The overbalanced rack keeps its finish, base, height and left-facing side view, with a riveted gray shield with a colored leather border visible.",
+      "skills": [
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Shieldloom oath drum",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a low tarred silverwood drum with woven felted gray wool fringe and a corded leather head. With thick and dark reinforced edges and a riveted gray shield with a colored leather border, side-on facing left.",
+      "opened": "the fringe pinned up and two carved beating sticks laid on its head. The oath drum keeps its finish, base, height and left-facing side view, with a riveted gray shield with a colored leather border visible.",
+      "skills": [
+        "Leadership",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Shieldloom mold net yoke",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "large",
+      "look": "a high light wooden yoke stretched by a layered green-gray net. With thick and dark reinforced edges and a riveted gray shield with a colored leather border, side-on facing left.",
+      "opened": "the net rolled tightly against one arm with the other arm bare. The mold net yoke keeps its finish, base, height and left-facing side view, with a riveted gray shield with a colored leather border visible.",
+      "skills": [
+        "Nature",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Shieldloom folding barricade",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a wide hinged tarred silverwood panel standing in a matched pair of weighted feet. With thick and dark reinforced edges and a riveted gray shield with a colored leather border, side-on facing left.",
+      "opened": "the same sections folded to one outer foot. The folding barricade keeps its finish, base, height and left-facing side view, with a riveted gray shield with a colored leather border visible.",
+      "skills": [
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Shieldloom stinging burs",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "medium",
+      "look": "an upright tuft of hooked dark burs in a narrow tarred silverwood drying cup. With thick and dark reinforced edges and a riveted gray shield with a colored leather border, side-on facing left.",
+      "opened": "the stalks folded into the cup under a broad cork collar. The stinging burs keeps its finish, base, height and left-facing side view, with a riveted gray shield with a colored leather border visible.",
+      "skills": [
+        "Nature",
+        "Animal Handling"
+      ]
+    }
+  ]
+}

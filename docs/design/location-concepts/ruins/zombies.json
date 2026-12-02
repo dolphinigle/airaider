@@ -1,0 +1,387 @@
+{
+  "locationType": "Ruins",
+  "enemy": "Zombies",
+  "location": "The bleached infirmary",
+  "line": "corpse-callers occupy a derelict linen hospital emptied in a hurry",
+  "signs": "white tin patient tags, broken partition screens, blue bowl marks",
+  "lair": "an intact bell ward where folded cases surround a giant quarantine clapper",
+  "biome": "plains",
+  "mapLook": "bleached squared hospital shell and blue round quarantine marker",
+  "lean": 3,
+  "enemies": [
+    "Zombies",
+    "Skeletons",
+    "Cultists",
+    "Slimes",
+    "Eastern Empire"
+  ],
+  "rooms": [
+    {
+      "name": "Admission cracks",
+      "look": "The walking ground is compacted white gravel, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, pale empty admission plaques lean in rows against a demolished plaster wall.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Peril",
+        "Stash",
+        "Foul air"
+      ]
+    },
+    {
+      "name": "Last washing line",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, stiff white linens hang from two short poles beneath broken roof laths.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Storage",
+        "Hire",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Sorters' tiers",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, white bins marked with blue bowl circles fill a boxy rear alcove.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Stash",
+        "Storage",
+        "Captive",
+        "Cabinet"
+      ]
+    },
+    {
+      "name": "Capped drain",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, capped earthenware drain pipes project horizontally from a ruined outside wall.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Harvest",
+        "Peril",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Bolster aisle",
+      "look": "The walking ground is weathered oak planks, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, leaning linen bolsters fill cupboard slots under a fractured plank roof.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Healer",
+        "Hire",
+        "Captive",
+        "Arms cache"
+      ]
+    },
+    {
+      "name": "Dose cups",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, copper medicine cups alternate with empty tubes in pale washed wall niches.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Lucky find",
+        "Harvest",
+        "Stash",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Carbolic gate",
+      "look": "The walking ground is even fired clay, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, white glazed ceramic posts with chipped blue disks flank a wide outdoor passage.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Arms cache",
+        "Storage",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Broken dividers",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, pale floor screens now hang flat along a broken row of ceiling hooks.",
+      "cover": "sheltered",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Hire",
+        "Healer",
+        "Lucky find",
+        "Harvest"
+      ]
+    },
+    {
+      "name": "Linen oven mouth",
+      "look": "The walking ground is smooth pale porcelain, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, a huge square drying oven opens into an unroofed yard beside pale stone stools.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Gate",
+        "Cabinet",
+        "Foul air",
+        "Tainted object"
+      ]
+    },
+    {
+      "name": "Milk-white ward",
+      "look": "The walking ground is smoothed slate flags, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, high panels of frosted glass separate a row of abandoned iron bed frames.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "curio"
+      ],
+      "curioTypes": [
+        "Arms cache",
+        "Healer",
+        "Captive",
+        "Peril"
+      ]
+    },
+    {
+      "name": "Clapper ward",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, the raised ward bell's quarantine clapper towers over folded linen cases and white-tin supplies. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "indoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    },
+    {
+      "name": "Firebreak wall",
+      "look": "The walking ground is pale squared limestone, flat across the full width and filling the bottom quarter through the bottom edge. Beyond its far edge, three padded stretcher frames stand upright beneath a roofless flare of blue ceramic and reclaimed tin. Leave the rear center of the walking ground clear for the loot the game places there.",
+      "cover": "outdoor",
+      "hosts": [
+        "fight",
+        "boss"
+      ],
+      "curioTypes": []
+    }
+  ],
+  "curios": [
+    {
+      "name": "Whiteward hinged cash tile",
+      "holds": [
+        "gold"
+      ],
+      "type": "Stash",
+      "form": "object",
+      "size": "small",
+      "look": "a freestanding white tin paving sample with a blank hinged square on one face. With scuffed edges and patchy gray patina and a chipped blue bowl on white tin, side-on facing left.",
+      "opened": "the hinged square raised to show coins in a shallow cutout. The hinged cash tile keeps its finish, base, height and left-facing side view, with a chipped blue bowl on white tin visible.",
+      "skills": [
+        "Mining",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Whiteward lift locker",
+      "holds": [
+        "lootbox"
+      ],
+      "type": "Lucky find",
+      "form": "object",
+      "size": "medium",
+      "look": "a low white tin locker with a vertical sliding face. With scuffed edges and patchy gray patina and a chipped blue bowl on white tin, side-on facing left.",
+      "opened": "the face caught at the top, a closed lockbox inside. The lift locker keeps its finish, base, height and left-facing side view, with a chipped blue bowl on white tin visible.",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Whiteward stranded artisan",
+      "holds": [
+        "recruit"
+      ],
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult woman leaning on a white tin walking stick, lower face hidden by a unbleached linen hood. Clothing in unbleached linen with a small fabric patch shaped as blue bowl on white tin, side-on toward the left.",
+      "opened": "the same standing adult woman holding the stick upright and offering an empty hand left. The same adult woman keeps the unbleached linen with a small fabric patch shaped as blue bowl on white tin and the same side-on stance facing left.",
+      "skills": [
+        "Crafting",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Whiteward sheltering lookout",
+      "holds": [
+        "captive"
+      ],
+      "type": "Captive",
+      "form": "person",
+      "size": "medium",
+      "look": "an adult man sitting side-on with head behind a broad unbleached linen collar, stool under their feet. Clothing in unbleached linen with a small fabric patch shaped as blue bowl on white tin, side-on toward the left.",
+      "opened": "the same seated adult man with upright back and bound wrists resting on their lap. The same adult man keeps the unbleached linen with a small fabric patch shaped as blue bowl on white tin and the same side-on stance facing left.",
+      "skills": [
+        "Survival",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Whiteward compressed fiber",
+      "holds": [
+        "material"
+      ],
+      "type": "Harvest",
+      "form": "object",
+      "size": "medium",
+      "look": "a long upright press cake bound in unbleached linen with precious fibers showing at both ends. With scuffed edges and patchy gray patina and a chipped blue bowl on white tin, side-on facing left.",
+      "opened": "one section sliced away, with bound fibers exposed in cross section. The compressed fiber keeps its finish, base, height and left-facing side view, with a chipped blue bowl on white tin visible.",
+      "skills": [
+        "Tailoring",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Whiteward shipment cage",
+      "holds": [
+        "goods"
+      ],
+      "type": "Storage",
+      "form": "object",
+      "size": "large",
+      "look": "a squat white tin crate with an intricate slatted front. With scuffed edges and patchy gray patina and a chipped blue bowl on white tin, side-on facing left.",
+      "opened": "its small door open on rows of milled salt bars. The shipment cage keeps its finish, base, height and left-facing side view, with a chipped blue bowl on white tin visible.",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Whiteward sealed lantern",
+      "holds": [
+        "item"
+      ],
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "look": "a short-sided white tin lantern with opaque shutters on three sides. With scuffed edges and patchy gray patina and a chipped blue bowl on white tin, side-on facing left.",
+      "opened": "the shutters folded back from a polished blue focus stone. The sealed lantern keeps its finish, base, height and left-facing side view, with a chipped blue bowl on white tin visible.",
+      "skills": [
+        "Magic",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Whiteward mender basket",
+      "holds": [
+        "healing"
+      ],
+      "type": "Healer",
+      "form": "object",
+      "size": "medium",
+      "look": "a set of stiff unbleached linen loops folded around a small wooden oval with a handle. With scuffed edges and patchy gray patina and a chipped blue bowl on white tin, side-on facing left.",
+      "opened": "the woven loops parted to show bandage rolls supported by the wooden oval. The mender basket keeps its finish, base, height and left-facing side view, with a chipped blue bowl on white tin visible.",
+      "skills": [
+        "Doctor",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Whiteward tipping column heads",
+      "holds": [
+        "injure"
+      ],
+      "type": "Peril",
+      "form": "object",
+      "size": "medium",
+      "look": "three carved triangular column heads together on a tilt in a bent transport trolley. With scuffed edges and patchy gray patina and a chipped blue bowl on white tin, side-on facing left.",
+      "opened": "the trolley braked flat with each head seated below its raised stop. The tipping column heads keeps its finish, base, height and left-facing side view, with a chipped blue bowl on white tin visible.",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Whiteward picked-bristle quiver",
+      "holds": [
+        "strengthen"
+      ],
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "look": "a flared white tin quiver attached to a weighted foot, with its mouth hidden by a bristle wreath. With scuffed edges and patchy gray patina and a chipped blue bowl on white tin, side-on facing left.",
+      "opened": "the bristle wreath pulled aside to show upright practice arrows and spare fletching. The picked-bristle quiver keeps its finish, base, height and left-facing side view, with a chipped blue bowl on white tin visible.",
+      "skills": [
+        "Ranged",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Whiteward mold net yoke",
+      "holds": [
+        "weaken"
+      ],
+      "type": "Foul air",
+      "form": "object",
+      "size": "large",
+      "look": "a high light wooden yoke stretched by a layered green-gray net. With scuffed edges and patchy gray patina and a chipped blue bowl on white tin, side-on facing left.",
+      "opened": "the net rolled tightly against one arm with the other arm bare. The mold net yoke keeps its finish, base, height and left-facing side view, with a chipped blue bowl on white tin visible.",
+      "skills": [
+        "Nature",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Whiteward paired leaf handles",
+      "holds": [
+        "gate"
+      ],
+      "type": "Gate",
+      "form": "object",
+      "size": "large",
+      "look": "a pair of nested oval wooden frames rotated together between two tapered posts. With scuffed edges and patchy gray patina and a chipped blue bowl on white tin, side-on facing left.",
+      "opened": "the oval frames spread out like a book with a clear opening left. The paired leaf handles keeps its finish, base, height and left-facing side view, with a chipped blue bowl on white tin visible.",
+      "skills": [
+        "Nature",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Whiteward irritant reed head",
+      "holds": [
+        "wound"
+      ],
+      "type": "Tainted object",
+      "form": "object",
+      "size": "medium",
+      "look": "one dried oversized reed head standing in a triangular copper stand with a stiff spotted sheath. With scuffed edges and patchy gray patina and a chipped blue bowl on white tin, side-on facing left.",
+      "opened": "the spotted sheath tucked into a straight cylinder slid down the same stem. The irritant reed head keeps its finish, base, height and left-facing side view, with a chipped blue bowl on white tin visible.",
+      "skills": [
+        "Nature",
+        "Tailoring"
+      ]
+    }
+  ]
+}

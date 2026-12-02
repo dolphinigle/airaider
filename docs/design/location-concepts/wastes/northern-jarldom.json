@@ -1,0 +1,333 @@
+{
+  "locationType": "Wastes",
+  "enemy": "Northern Jarldom",
+  "location": "The ash antler wells",
+  "line": "a stark Jarldom way camp recovering meltwater under white ash mounds",
+  "signs": "sea-ivory plugs, hanging pale antlers, white waxed covers",
+  "lair": "a crescent of antler-roofed meltwater boxes below an ash cliff",
+  "biome": "hills",
+  "mapLook": "ivory shelters and black wells below white ash breaks",
+  "lean": 1,
+  "enemies": [
+    "Northern Jarldom",
+    "Beasts",
+    "Spirits",
+    "Western Kingdom"
+  ],
+  "rooms": [
+    {
+      "name": "Ash trough slope",
+      "look": "The walking ground is flat level soft pale ash gravel, running edge to edge to the bottom. Beyond its far edge, ash whorls around pale stone well box walls",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Antler ladder roof",
+      "look": "The walking ground is flat flat tar-sealed pine, running edge to edge to the bottom. Beyond its far edge, pointing antler crowns protrude from a low wide birch lean-to",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Wax strap cupboard",
+      "look": "The walking ground is flat flat white ash-specked cedar, running edge to edge to the bottom. Beyond its far edge, broad open timber doors drip pale cloth below peg racks",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Half-sunk meltwater head",
+      "look": "The walking ground is flat level soft pale ash gravel, running edge to edge to the bottom. Beyond its far edge, green waists of well boxes thread small reflective hollows between ash cuts",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Drift lid run",
+      "look": "The walking ground is flat level soft pale ash gravel, running edge to edge to the bottom. Beyond its far edge, rectangular pale lids form a toothed line atop a broad windbreak",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Antler turn market",
+      "look": "The walking ground is flat flat tar-sealed pine, running edge to edge to the bottom. Beyond its far edge, narrow nets of pole hoops bend around a cold fallen dust branch",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Ash clap split",
+      "look": "The walking ground is flat level soft pale ash gravel, running edge to edge to the bottom. Beyond its far edge, whitish landslides stripe a line of dark roots in the far hills",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Tar peg corridor",
+      "look": "The walking ground is flat flat white ash-specked cedar, running edge to edge to the bottom. Beyond its far edge, short pitched pine strips alternate across a bright waxed ravine window",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Dry wax bench",
+      "look": "The walking ground is flat flat tar-sealed pine, running edge to edge to the bottom. Beyond its far edge, a narrow pale fabric shroud shades light grey round cushions",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Well-stave sock cabin",
+      "look": "The walking ground is flat flat white ash-specked cedar, running edge to edge to the bottom. Beyond its far edge, waxed fir wall pockets hide the ends of tall antler tongs",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Crescent meltwater camps",
+      "look": "The walking ground is flat level soft pale ash gravel, running edge to edge to the bottom. Beyond its far edge, white antler shelters curve around icy black boxes under a huge ash cliff",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Watch cairn canopy",
+      "look": "The walking ground is flat flat tar-sealed pine, running edge to edge to the bottom. Beyond its far edge, a gigantic ash flagged cairn supports a thin fan of floating awnings",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Wax leaf tithe peg",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "an oval ivory peg guard holding waxed ash stoppers and silver corn hooks for trade",
+      "opened": "the silver payment hooks lined under the upright guard beside two waxed stoppers",
+      "skills": [
+        "Negotiation",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Ash lid hem sleeve",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a turned-over waxed corner on a low upright wooden lid",
+      "opened": "the weighted corner flipped up with a shallow pale lootbox latched at its foot",
+      "skills": [
+        "Roguery",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Heated well fork gem",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a translucent green gem in a blunt grey antler fork worn white inside",
+      "opened": "the gem loose at the inclined end of the fork with reflective spots showing",
+      "skills": [
+        "Magic",
+        "Spirit"
+      ]
+    },
+    {
+      "name": "Melt-lid footpad cooker",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a pale foot warmer boot hung over a round drinking mug with a crossed ash grip",
+      "opened": "the boot taken off with the drinking mug aired upright",
+      "skills": [
+        "Doctor",
+        "Cooking"
+      ]
+    },
+    {
+      "name": "Peg reamer chute",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a triangular stave jig with a roaming sawtooth short lever above a squat foot",
+      "opened": "the sawtooth edges slipped under the short axle stop in the stave jig",
+      "skills": [
+        "Melee",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Ice-water shoulder scarf set",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "two deep shovel-shaped wool wraps stretched on a flat yellowed oak backing",
+      "opened": "the wraps released from an upper corner and partially rolled for use",
+      "skills": [
+        "Tailoring",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Sour antler ice flask",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a narrow pale bottle flat against ash-black discoloration around its stopper",
+      "opened": "the tall lid pressed tight over black cloth and a fresh red sealing strip",
+      "skills": [
+        "Alchemy",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Slow-trap ash bridge",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a hinged warm plank and two upright pale supports on a portable long ash slab",
+      "opened": "the plank turned up against a hooked upright with the pass wide",
+      "skills": [
+        "Ranged",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Ash cellar tender folding covers",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain faded burgundy coat over underclothes, face turned aside, crouching behind an oval waxed ash lid",
+      "opened": "the same oval waxed ash lid on its original spot after the traveller has left",
+      "skills": [
+        "Survival",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Cairn stair guard near the staves",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a plain grey blanket cloak, seated against a strapped ivory peg stave with the face turned aside",
+      "opened": "the same adult woman in a plain grey blanket cloak sits between folded knees at the same strapped ivory peg stave, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Leadership"
+      ]
+    }
+  ]
+}

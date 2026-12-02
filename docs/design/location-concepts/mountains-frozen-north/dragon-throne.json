@@ -1,0 +1,333 @@
+{
+  "locationType": "Mountains / Frozen North",
+  "enemy": "Dragon Throne",
+  "location": "The hotstone crown",
+  "line": "a high foundry keep encircled by cooling basins",
+  "signs": "scaled copper road caps, ruby slag screes, octagonal crucibles",
+  "lair": "a circular stone bakehouse with a glowing forge mouth below a cut peak",
+  "biome": "mountains",
+  "mapLook": "dark circular foundry below grey high peaks",
+  "lean": 3,
+  "enemies": [
+    "Dragon Throne",
+    "Dragons",
+    "Golems",
+    "Constructs"
+  ],
+  "rooms": [
+    {
+      "name": "Hotstone step",
+      "look": "The walking ground is flat even basalt blocks, running edge to edge to the bottom. Beyond its far edge, broad black stone fins stand below orange slag",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Capsmith hood",
+      "look": "The walking ground is flat deep-fluted iron plates, running edge to edge to the bottom. Beyond its far edge, dull gold caps sit against heavy shutter piles",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cold crucible towers",
+      "look": "The walking ground is flat broad red kiln tiles, running edge to edge to the bottom. Beyond its far edge, octagonal cups stack down on staggered shelves",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Slag skim shelter",
+      "look": "The walking ground is flat deep-fluted iron plates, running edge to edge to the bottom. Beyond its far edge, the rear wainscot is studded with scored stone",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Fused slope",
+      "look": "The walking ground is flat even basalt blocks, running edge to edge to the bottom. Beyond its far edge, bright slag pebbles streak across a distant ridge",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Draft-test deck",
+      "look": "The walking ground is flat deep-fluted iron plates, running edge to edge to the bottom. Beyond its far edge, a heavy hood divides stacks of precast brick",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Failing vent wall",
+      "look": "The walking ground is flat even basalt blocks, running edge to edge to the bottom. Beyond its far edge, ragged vent remains silhouette over drifting grey mica",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Copper ledger alcove",
+      "look": "The walking ground is flat broad red kiln tiles, running edge to edge to the bottom. Beyond its far edge, rear alcoves hold flat stamps over ledgers",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sulfur spring niche",
+      "look": "The walking ground is flat deep-fluted iron plates, running edge to edge to the bottom. Beyond its far edge, terracotta drink bowls circle a quiet side pillar",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Crucible apprentices' shelf",
+      "look": "The walking ground is flat broad red kiln tiles, running edge to edge to the bottom. Beyond its far edge, thin terracotta bands line a recessed staircase",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Forge crown",
+      "look": "The walking ground is flat broad red kiln tiles, running edge to edge to the bottom. Beyond its far edge, an octagonal canopy rises above a broad red forge mouth",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Slag rim dais",
+      "look": "The walking ground is flat even basalt blocks, running edge to edge to the bottom. Beyond its far edge, a deep grey roof of cliffs meets a row of faint warm-slag caps",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Octagon market pan",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a low copper market pan with stamped brass wedges and bundled smelt stock",
+      "opened": "the same pan lowered over a row of counted wedges and stacked stock",
+      "skills": [
+        "Smithing",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Cap templater cylinder",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a black copper cap casing shaped like an oblique cylinder",
+      "opened": "the same casing with its hinge raised beside a latched coffer",
+      "skills": [
+        "Smithing",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Flake ruby dial",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a ragged ruby ring held against a long flat temperature dial",
+      "opened": "the same dial open with its ruby rim resting in its block",
+      "skills": [
+        "Mining",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Strong ale iron kettle",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a compact iron boiling kettle on a dark square hotstone",
+      "opened": "the same kettle uncovered with its spoon left on the hotstone",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Loose drawhook cleat",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a narrow copper drawhook pulled off its stone feet by a taut glazed cord",
+      "opened": "the drawhook settled evenly on both feet with a severed length of cord coiled inside",
+      "skills": [
+        "Melee",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Scutework wrist mold",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a cold two-armed stand holding fitted white copper wrist scutes",
+      "opened": "the same scutes lifted free and paired on the stand",
+      "skills": [
+        "Tailoring",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Slag bloom capsule",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a squat clay capsule with broken grey pellets in a wide mouth",
+      "opened": "the same capsule covered with a renewed black cap",
+      "skills": [
+        "Alchemy",
+        "Mining"
+      ]
+    },
+    {
+      "name": "Crucible door gag",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "an angled copper door panel fitted between low basalt posts on one base",
+      "opened": "the same panel propped back behind one post",
+      "skills": [
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Crucible sorter about to leave",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain brown scale apron, face turned aside, leaning forward to check a strapped sample box",
+      "opened": "the same strapped sample box on its original spot after the traveller has left",
+      "skills": [
+        "Smithing",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Hotstone guide on a block",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a dusky russet robe, seated against a tall narrow cooling brick with the face turned aside",
+      "opened": "the same adult man in a dusky russet robe rests low on one knee at the same tall narrow cooling brick, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Leadership",
+        "Intimidation"
+      ]
+    }
+  ]
+}

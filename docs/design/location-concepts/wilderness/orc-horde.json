@@ -1,0 +1,333 @@
+{
+  "locationType": "Wilderness",
+  "enemy": "Orc Horde",
+  "location": "The split tusk run",
+  "line": "a sapwood stockade at a bend in the boar paths",
+  "signs": "tusk wreaths, peeled ash crosspieces, red rawhide strips",
+  "lair": "a tall stockade of scarfed tree trunks encircling a fighting pit",
+  "biome": "forest",
+  "mapLook": "blood-red rawhide stockade at a woodland bend",
+  "lean": 3,
+  "enemies": [
+    "Orc Horde",
+    "Greenskins",
+    "Beasts",
+    "Tribesmen"
+  ],
+  "rooms": [
+    {
+      "name": "Tusk inlet",
+      "look": "The walking ground is flat tamped reddish dirt, running edge to edge to the bottom. Beyond its far edge, crosscut trunks rise in pairs with tusk wreaths tied midway up",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Deadfall",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Hide bale yard",
+      "look": "The walking ground is flat split ash across packed clay, running edge to edge to the bottom. Beyond its far edge, green hide rolls are hung under a rearing triangle of trunks",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Split grain store",
+      "look": "The walking ground is flat scored hardwood boards, running edge to edge to the bottom. Beyond its far edge, broad wooden trays crowd up behind the back rim",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Rally torch saw",
+      "look": "The walking ground is flat split ash across packed clay, running edge to edge to the bottom. Beyond its far edge, sap drips down a house-length pale ash shingle",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Claw scrape",
+      "look": "The walking ground is flat tamped reddish dirt, running edge to edge to the bottom. Beyond its far edge, heavy boar scrapes ramble behind a line of wedge railings",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Deadfall",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Brush cook bay",
+      "look": "The walking ground is flat split ash across packed clay, running edge to edge to the bottom. Beyond its far edge, stacks of oak rind lean at the back beside tied red shades",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Crushed tusk lowland",
+      "look": "The walking ground is flat tamped reddish dirt, running edge to edge to the bottom. Beyond its far edge, a fallen tusk fence bristles across a mud rise",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Deadfall",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Split stake bend",
+      "look": "The walking ground is flat tamped reddish dirt, running edge to edge to the bottom. Beyond its far edge, black angled stakes line a low bend in the trees",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sour plum seat",
+      "look": "The walking ground is flat split ash across packed clay, running edge to edge to the bottom. Beyond its far edge, covered trollberry jars crowd the far side of a timber shelter",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Bent ash hut",
+      "look": "The walking ground is flat scored hardwood boards, running edge to edge to the bottom. Beyond its far edge, reed pads lie under a pegged ash sidewall",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Split tusk arena",
+      "look": "The walking ground is flat tamped reddish dirt, running edge to edge to the bottom. Beyond its far edge, rounded timber shafts rise around a low pit behind the centre",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Flag gnarl",
+      "look": "The walking ground is flat tamped reddish dirt, running edge to edge to the bottom. Beyond its far edge, a giant ash root props a mass of dangling crimson hide strips",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Ash-cut pay bowl",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a scooped ash half log packed with dried fruit bundles and thick metal coins",
+      "opened": "the same trough set back with its coins spread across a plain hide",
+      "skills": [
+        "Negotiation",
+        "Survival"
+      ]
+    },
+    {
+      "name": "Tusk cap rack",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "two low tusks joined by a dark leather-sided case",
+      "opened": "the same leather case unfolded with a lidded casket drawn out",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Gnarl-clasp tooth",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a green tooth-shaped clasp set in a wedge of split ash",
+      "opened": "the same tooth raised above the split wedge in its small iron rest",
+      "skills": [
+        "Lore",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Sour plum cloth",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a freestanding ash mat frame hung with dyed cloth over a plum syrup cup",
+      "opened": "the same stand with the cloth folded and the cup open",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Split-tusk tipping drum",
+      "type": "Deadfall",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a heavy log on a portable trestle, pulled off centre by one fraying red hide strip",
+      "opened": "the log level in the trestle with its cut red strap gathered below",
+      "skills": [
+        "Melee",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Parade hoof strap",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a strip of bristled hide crossed over a two-legged fitting board",
+      "opened": "the same board with straps unlooped and ready to buckle",
+      "skills": [
+        "Tailoring",
+        "Animal Handling"
+      ]
+    },
+    {
+      "name": "Green tannin tub",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a short copper-banded tub full of heavy green soaked sapwood",
+      "opened": "the same tub sealed with a willow hoop lid",
+      "skills": [
+        "Nature",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Cross-tusk hurdle",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a waist-high ash hurdle with paired tusks in a dark wooden foot",
+      "opened": "the same hurdle folded out of the way, against its own support",
+      "skills": [
+        "Athletics",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Hide runner laying down gear",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain black leather tunic, face turned aside, standing in three-quarter back view with a hand resting on a low ash drum",
+      "opened": "the same low ash drum on its original spot after the traveller has left",
+      "skills": [
+        "Athletics",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Timber guard veering off",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain green work harness, seated against a square wood chock with the face turned aside",
+      "opened": "the same adult man in a plain green work harness kneels upright at the same square wood chock, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Leadership",
+        "Intimidation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "locationType": "Wilderness",
+  "enemy": "Southern Isles",
+  "location": "The breadfruit cordage",
+  "line": "a tropical forest mooring-supply stop around fruit trees",
+  "signs": "knotted red cords, tarred rope wheels, carved turtle cleats",
+  "lair": "a giant tree-trunk windlass yard surrounded by drying rope",
+  "biome": "jungle",
+  "mapLook": "tropical grove with rope walks and windlasses",
+  "lean": 2,
+  "enemies": [
+    "Southern Isles",
+    "Mermen",
+    "Tribesmen",
+    "Plants"
+  ],
+  "rooms": [
+    {
+      "name": "Breadfruit run",
+      "look": "The walking ground is flat white limestone grit, running edge to edge to the bottom. Beyond its far edge, thick roots coil around hanging cargo loops beyond the ground",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cleat wedge yard",
+      "look": "The walking ground is flat polished palm boards, running edge to edge to the bottom. Beyond its far edge, wooden turtle cleats face water-stained planks under canvas",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cooking frond court",
+      "look": "The walking ground is flat white limestone grit, running edge to edge to the bottom. Beyond its far edge, frond fans shade broad limestone cooking stones",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Pitch reel shop",
+      "look": "The walking ground is flat tar-marked dark planks, running edge to edge to the bottom. Beyond its far edge, tarred rope wheels stand at a stagger in the dark",
+      "cover": "indoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Knot valley",
+      "look": "The walking ground is flat white limestone grit, running edge to edge to the bottom. Beyond its far edge, ropes fold in large loops among a series of ordinary posts",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Coil meal halfroof",
+      "look": "The walking ground is flat polished palm boards, running edge to edge to the bottom. Beyond its far edge, tight curtains hang behind short dark logs and dry brown grass",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Beetle line ledge",
+      "look": "The walking ground is flat white limestone grit, running edge to edge to the bottom. Beyond its far edge, hanging shell knots and uneven tree steps frame sheer forest behind",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Cord counting deck",
+      "look": "The walking ground is flat polished palm boards, running edge to edge to the bottom. Beyond its far edge, red knots hang at uniform intervals between tan hammock walls",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Windlass rest cove",
+      "look": "The walking ground is flat polished palm boards, running edge to edge to the bottom. Beyond its far edge, plaited mats line low benches on a curved rear bank",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Line captain's shed",
+      "look": "The walking ground is flat tar-marked dark planks, running edge to edge to the bottom. Beyond its far edge, light picks out dark timber tools lying in deep alcoves",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Trunk windlass",
+      "look": "The walking ground is flat white limestone grit, running edge to edge to the bottom. Beyond its far edge, a huge horizontal trunk makes a reel over yellow limestone cradles",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Breadfruit span",
+      "look": "The walking ground is flat polished palm boards, running edge to edge to the bottom. Beyond its far edge, a double line of thick roots supports a roof of heavy tarred canvas",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Turtle-cleat till",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a three-legged turtle cleat holding a sealed dish of coins and bundled cord",
+      "opened": "the same dish unhooked with a few counted coins along the cleat",
+      "skills": [
+        "Crafting",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Frond twine drum",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a capped hardwood drum covered in braided palm fibre",
+      "opened": "the same drum opened back behind its attached lid with the box still tied",
+      "skills": [
+        "Tailoring",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Abalone socket stone",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a purple abalone inset locked in a small standing limestone block",
+      "opened": "the same block with the purple shell turned out within its cradle",
+      "skills": [
+        "Mining",
+        "Artistry"
+      ]
+    },
+    {
+      "name": "Breadfruit mash bowl",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a low stoneware bowl of wrapped fruit mash and yellow herbs",
+      "opened": "the same bowl with its leaf cover lifted and the ladle beside it",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Loose coil foot",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a freestanding frame carrying a bundle of pitch-glued rope with a slipped support",
+      "opened": "the same frame with dry wedge blocks slipped underneath the coil",
+      "skills": [
+        "Crafting",
+        "Athletics"
+      ]
+    },
+    {
+      "name": "Dockline bracer rack",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a small low rack holding padded canvas bracers over rope spools",
+      "opened": "the same rack with the canvas unrolled from a spool",
+      "skills": [
+        "Tailoring",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Souring pitch rack",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a raised support for a dark leaking pitch container and scraped board",
+      "opened": "the same container sealed with a dry hardwood bung",
+      "skills": [
+        "Survival",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Cleated rope gate",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a hinged rope lattice fixed to a freestanding turtle cleat block",
+      "opened": "the same lattice wound back round its block",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Rope hand ready to follow",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult man in a plain sea-green working skirt, face turned aside, sitting low next to a reel of cord under an awning",
+      "opened": "the same reel of cord under an awning on its original spot after the traveller has left",
+      "skills": [
+        "Negotiation",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Canyon line keeper seated",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult woman in a simple canvas work coat, seated against a grounded turtle-shaped cleat with the face turned aside",
+      "opened": "the same adult woman in a simple canvas work coat sits side-on with knees drawn up at the same grounded turtle-shaped cleat, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Leadership",
+        "Animal Handling"
+      ]
+    }
+  ]
+}

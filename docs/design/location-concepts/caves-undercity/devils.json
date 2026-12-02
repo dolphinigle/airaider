@@ -1,0 +1,333 @@
+{
+  "locationType": "Caves / Undercity",
+  "enemy": "Devils",
+  "location": "The iron debt stacks",
+  "line": "a contract depot built into a maze of split sulphur pillars",
+  "signs": "red key tabs, black bronze drawers, soot-white seals",
+  "lair": "a row of massive lock wheels beneath a broken bronze fan",
+  "biome": "volcanic",
+  "mapLook": "iron racks in a split black lava gully",
+  "lean": 2,
+  "enemies": [
+    "Devils",
+    "Demons",
+    "Cultists",
+    "Constructs"
+  ],
+  "rooms": [
+    {
+      "name": "Keyhole mouth",
+      "look": "The walking ground is flat dark sulphur-stained pumice, running edge to edge to the bottom. Beyond its far edge, a notch frames two hand-height key stands",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Seal stock niche",
+      "look": "The walking ground is flat smooth black volcanic glass, running edge to edge to the bottom. Beyond its far edge, red tabs dangle under a bronze vault",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Borrower box row",
+      "look": "The walking ground is flat smooth black volcanic glass, running edge to edge to the bottom. Beyond its far edge, flat black drawers alternate in outriding bands",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Sulfur stamp ramp",
+      "look": "The walking ground is flat fitted bronze-backed stone, running edge to edge to the bottom. Beyond its far edge, wide copper jaws arch near sulphur pillars",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Grit chute",
+      "look": "The walking ground is flat smooth black volcanic glass, running edge to edge to the bottom. Beyond its far edge, a broken rail leads down into darkness behind the walk",
+      "cover": "indoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Debtor rest passage",
+      "look": "The walking ground is flat fitted bronze-backed stone, running edge to edge to the bottom. Beyond its far edge, a canopy curls upward over empty red benches",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Blown wax bank",
+      "look": "The walking ground is flat smooth black volcanic glass, running edge to edge to the bottom. Beyond its far edge, smashed wax chunks pale around a corroded pit",
+      "cover": "indoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Voucher spindle stack",
+      "look": "The walking ground is flat smooth black volcanic glass, running edge to edge to the bottom. Beyond its far edge, a dense row of red spindles forms a wave over pegged shelves",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Glue warm niche",
+      "look": "The walking ground is flat smooth black volcanic glass, running edge to edge to the bottom. Beyond its far edge, plate jars and low benches stand behind",
+      "cover": "indoor",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Lapsed circuit bench",
+      "look": "The walking ground is flat fitted bronze-backed stone, running edge to edge to the bottom. Beyond its far edge, renewed brass blades angle into a small dark court",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Lock-wheel depot",
+      "look": "The walking ground is flat smooth black volcanic glass, running edge to edge to the bottom. Beyond its far edge, huge lock wheels rise under a broken bronze fan",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "Wax debt chamber",
+      "look": "The walking ground is flat smooth black volcanic glass, running edge to edge to the bottom. Beyond its far edge, long ribs of bronze reach toward an enormous black stamp",
+      "cover": "indoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Iron dues claw",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a claw-shaped due-teller stand with stock seals and bronze disks",
+      "opened": "the same claw opened around a small laid pile of disks",
+      "skills": [
+        "Smithing",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Key-tabbed billet",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a rectangular metal billet bound with red wax strips",
+      "opened": "the same strips peeled from a latched black lootbox",
+      "skills": [
+        "Roguery",
+        "Alchemy"
+      ]
+    },
+    {
+      "name": "Broken chancery cutter",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a tiny sharpened silver stamp wreathed in dull metal petals",
+      "opened": "the same stamp out of those petals and lying on its base",
+      "skills": [
+        "Artistry",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Red wax heat cup",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a capped clay cup resting in a short book-sized warmer",
+      "opened": "the same warm cup opened beside a fresh folded wrap",
+      "skills": [
+        "Cooking",
+        "Doctor"
+      ]
+    },
+    {
+      "name": "Wear-key turntable",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a portable sprung wood turntable with a crooked metal bar",
+      "opened": "the same bar firmly wedged flat against its turntable",
+      "skills": [
+        "Athletics",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Copper finger guards",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a narrow rack showing molded finger guards and padded cuffs",
+      "opened": "the same guards set out in front of the rack",
+      "skills": [
+        "Tailoring",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Seep ink blotter",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a thick self-standing blotter stained with dark clotted ink",
+      "opened": "the same blotter covered by a reed cap",
+      "skills": [
+        "Alchemy",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Stamping office wheel",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "a heavy round blocking wheel in a freestanding copper frame",
+      "opened": "the same wheel cranked back behind the frame",
+      "skills": [
+        "Athletics",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Former contract sorter packing",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain russet gown, face turned aside, leaning forward to check a folded dark receipt bundle",
+      "opened": "the same folded dark receipt bundle on its original spot after the traveller has left",
+      "skills": [
+        "Negotiation",
+        "Roguery"
+      ]
+    },
+    {
+      "name": "Key runner by the broken hinge",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain black tunic, seated against a broad spent copper key with the face turned aside",
+      "opened": "the same adult man in a plain black tunic rests low on one knee at the same broad spent copper key, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Lore"
+      ]
+    }
+  ]
+}

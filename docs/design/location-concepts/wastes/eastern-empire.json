@@ -1,0 +1,333 @@
+{
+  "locationType": "Wastes",
+  "enemy": "Eastern Empire",
+  "location": "The silk rain compasses",
+  "line": "caravan outstations charting vanished rains by frames of silk and bone",
+  "signs": "pink silk dials, brass water spoons, tall crossed well markers",
+  "lair": "a drying well inside a great suspended ring of tattered silk ribbons",
+  "biome": "desert",
+  "mapLook": "wide raised silk compass ring at a dry deep well",
+  "lean": 1,
+  "enemies": [
+    "Eastern Empire",
+    "Bandits",
+    "Soldiers",
+    "Beasts"
+  ],
+  "rooms": [
+    {
+      "name": "Twin marker toe",
+      "look": "The walking ground is flat firm smooth cream sandstone, running edge to edge to the bottom. Beyond its far edge, crossed bone markers rise from the sides of a dried water bed",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Silk petal booth",
+      "look": "The walking ground is flat warm level rust-colored wood, running edge to edge to the bottom. Beyond its far edge, long slips of pink silk sweep from a low drying roof",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Hire"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Compass cabinet",
+      "look": "The walking ground is flat flat milk-grey tile, running edge to edge to the bottom. Beyond its far edge, round brass shelves and cream earthenware arrange around one round window",
+      "cover": "indoor",
+      "curioTypes": [
+        "Storage",
+        "Lucky find",
+        "Cabinet"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Birdwell ridge",
+      "look": "The walking ground is flat firm smooth cream sandstone, running edge to edge to the bottom. Beyond its far edge, a white well lip and bone ladder loom behind loose drifts of sand",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Cabinet",
+        "Arms cache",
+        "Foul air"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Old east-road dip",
+      "look": "The walking ground is flat firm smooth cream sandstone, running edge to edge to the bottom. Beyond its far edge, layers of grainy sandstone lean above the remains of a split ceramic trough",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Barrier",
+        "Trap",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Brass ration stall",
+      "look": "The walking ground is flat warm level rust-colored wood, running edge to edge to the bottom. Beyond its far edge, long spoons reflect pale light back into a crossed cloth screen",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Storage",
+        "Hire",
+        "Rest spot"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Broken reed skywatch",
+      "look": "The walking ground is flat firm smooth cream sandstone, running edge to edge to the bottom. Beyond its far edge, two lateral poles stretch across a rammed dry rain basin",
+      "cover": "outdoor",
+      "curioTypes": [
+        "Trap",
+        "Foul air",
+        "Capture"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Shaded throat passage",
+      "look": "The walking ground is flat flat milk-grey tile, running edge to edge to the bottom. Beyond its far edge, one creamy arch casts half its shadow over a tall basin rack",
+      "cover": "indoor",
+      "curioTypes": [
+        "Lucky find",
+        "Cabinet",
+        "Barrier"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Earthenware warm stool",
+      "look": "The walking ground is flat warm level rust-colored wood, running edge to edge to the bottom. Beyond its far edge, red-brown rafters shelter stools between coils of clean thin rope",
+      "cover": "sheltered",
+      "curioTypes": [
+        "Hire",
+        "Capture",
+        "Rest spot"
+      ],
+      "hosts": [
+        "curio"
+      ]
+    },
+    {
+      "name": "Dial tether room",
+      "look": "The walking ground is flat flat milk-grey tile, running edge to edge to the bottom. Beyond its far edge, broad rain maps face small brass rings fixed to a wall",
+      "cover": "indoor",
+      "curioTypes": [
+        "Capture",
+        "Rest spot",
+        "Arms cache"
+      ],
+      "hosts": [
+        "fight",
+        "curio"
+      ]
+    },
+    {
+      "name": "Silk compass well",
+      "look": "The walking ground is flat firm smooth cream sandstone, running edge to edge to the bottom. Beyond its far edge, a large hanging ring of pink and yellow silk bands aligns over a deep oval well",
+      "cover": "outdoor",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    },
+    {
+      "name": "White rain-temple slit",
+      "look": "The walking ground is flat warm level rust-colored wood, running edge to edge to the bottom. Beyond its far edge, stone brackets enclose a spindle of bright silk against a towering narrow opening",
+      "cover": "sheltered",
+      "curioTypes": [],
+      "hosts": [
+        "fight",
+        "boss"
+      ]
+    }
+  ],
+  "curios": [
+    {
+      "name": "Three-measure spoon tan",
+      "type": "Storage",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "gold",
+        "goods"
+      ],
+      "look": "a tan shallow water spoon holding sheet brass trades and square brown copper coins",
+      "opened": "each coin slipped into a small slot beneath overlapping sheets of brass",
+      "skills": [
+        "Negotiation",
+        "Smithing"
+      ]
+    },
+    {
+      "name": "Dryborn rain measure",
+      "type": "Lucky find",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "lootbox"
+      ],
+      "look": "a dark little flattened outer sleeve with one square plug folded onto pink fabric",
+      "opened": "the fabric spread away from its place beside a closed green dial case",
+      "skills": [
+        "Roguery",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Twinned well sign bead",
+      "type": "Cabinet",
+      "form": "object",
+      "size": "small",
+      "holds": [
+        "material",
+        "item"
+      ],
+      "look": "a close-fitting bone scale marker clasped to a polished red seed-shaped bead",
+      "opened": "the bead lifted out of the bone arms into a reserved hollow in the same marker",
+      "skills": [
+        "Artistry",
+        "Magic"
+      ]
+    },
+    {
+      "name": "Pale kettle wicking sleeve",
+      "type": "Rest spot",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "healing"
+      ],
+      "look": "a clean white flax robe cuff wrapped around a long-necked warming bottle",
+      "opened": "the cuff brought down to reveal the warm neck tip above the spread cloth",
+      "skills": [
+        "Doctor",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Notched bone pivot",
+      "type": "Trap",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "injure",
+        "wound"
+      ],
+      "look": "a short carousel of rain flags held on a chipped angled bone shaft",
+      "opened": "the flags coiled tight with the shaft pegged back into its stopped base",
+      "skills": [
+        "Melee",
+        "Crafting"
+      ]
+    },
+    {
+      "name": "Silk footbind wraps",
+      "type": "Arms cache",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "strengthen"
+      ],
+      "look": "a narrow red carrier wrapped with rolls of soft pink foot protectors",
+      "opened": "the rolls set down partly unwound at the carrier's nearest leg",
+      "skills": [
+        "Athletics",
+        "Tailoring"
+      ]
+    },
+    {
+      "name": "Scoured drywell amphora",
+      "type": "Foul air",
+      "form": "object",
+      "size": "medium",
+      "holds": [
+        "weaken"
+      ],
+      "look": "a tall cream vase with clumps of dark sulphur-sweet liquid running down its side",
+      "opened": "the mouth rolled shut with a strip of tan oilcloth and copper wire",
+      "skills": [
+        "Alchemy",
+        "Nature"
+      ]
+    },
+    {
+      "name": "Spare rain-dial span",
+      "type": "Barrier",
+      "form": "object",
+      "size": "large",
+      "holds": [
+        "gate"
+      ],
+      "look": "two twig feet holding a tilting brass needle and its narrow white slats",
+      "opened": "the needle drawn sideways around one peg so ribs bracket the gap",
+      "skills": [
+        "Ranged",
+        "Lore"
+      ]
+    },
+    {
+      "name": "Rain dial runner in worn sandals",
+      "type": "Hire",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "recruit"
+      ],
+      "look": "an adult woman in a plain mauve travel tunic, face turned aside, standing in three-quarter back view with a hand resting on a capped compass cup",
+      "opened": "the same capped compass cup on its original spot after the traveller has left",
+      "skills": [
+        "Survival",
+        "Negotiation"
+      ]
+    },
+    {
+      "name": "Caravan water registrar at the spare frame",
+      "type": "Capture",
+      "form": "person",
+      "size": "medium",
+      "holds": [
+        "captive"
+      ],
+      "look": "an adult man in a plain light brown clerk wrap, seated against a wedge of white well marker with the face turned aside",
+      "opened": "the same adult man in a plain light brown clerk wrap kneels upright at the same wedge of white well marker, face still turned aside and wrists tied together over the cuffs",
+      "skills": [
+        "Intimidation",
+        "Lore"
+      ]
+    }
+  ]
+}
