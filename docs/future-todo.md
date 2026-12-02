@@ -593,3 +593,13 @@ The designer, verbatim: "btw just add final game todo: polish in particular soun
 - Sprites' work and life animations get occasional sounds tied to their frames: a miner's pick ringing on rock, a smith's hammer, a cook's pot.
 - As in RimWorld, a sound is heard only when its source is on screen, louder the closer the camera is zoomed in and quieter or silent zoomed out.
 - Today the battle stage plays footsteps and hits (web/stage/sound.ts), and the hold is silent.
+
+## FT-067 — Room art: each room drawn distinct, the Farm outdoors
+
+**Status:** for the final game. **Reported:** 2026-12-03
+
+The designer, verbatim: "note for final version: room images are kinda too similar structured right now, e.g., two windows on left right, making all rooms not very visually distinct. in particular, FARM is like indoors for reason??? its a todo, for now its fine"
+
+- The room pictures share one layout (a window on each side, the same wall and frame), so rooms read alike at a glance. Give each room its own structure: shape, openings and props by what the room is.
+- The Farm is drawn as an indoor room; it should read as outdoors (fields, open sky or a yard), as should any other open-air building.
+- Not now: today's room art stands for the prototype.
