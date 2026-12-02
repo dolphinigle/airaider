@@ -143,7 +143,7 @@ const FILTERS: { key: Filter; icon: string; label: string; none: string }[] = [
 
 /** The tray (App.tsx renders it after the stage on every planning screen). */
 export function Tray({ s, cs }: { s: GameState; cs: Choice[] }) {
-  const d = useTrayDrag(), side = useJobsSide(); // D-1103 point 914: on a jobs view, a held unit's or a picked building's panel
+  const d = useTrayDrag(), side = useJobsSide(); // D-1103 point 917: on a jobs view, a held unit's or a picked building's panel
   const [filter, setFilter] = useState<Filter>('all');
   const [sortPick, setSort] = useState<Sort | null>(null);
   const q = pickedQuest(s), onBoard = s.screen.name === 'board';

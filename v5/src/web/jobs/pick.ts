@@ -1,4 +1,4 @@
-// The jobs module's view state (D-1198; D-1103 point 914): whether a jobs view is open (the Jobs screen, or the hold on its Jobs
+// The jobs module's view state (D-1198; D-1103 point 917): whether a jobs view is open (the Jobs screen, or the hold on its Jobs
 // layer), so the right panel turns into the jobs panel, and the building picked on it (its room page). View state only, one per page.
 
 import { useSyncExternalStore } from 'react';

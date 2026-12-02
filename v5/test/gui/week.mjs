@@ -59,14 +59,16 @@ await click('[data-testid="squad-fill"]');
 await shot('board-squad');
 await click('[data-testid="squad-send"]');
 await page.waitForSelector('[data-testid="hold"]');
-// staff two Jobs through the Job board's '+' slots (each opens the picker of the listed assign choices)
+// staff two Jobs on the Jobs board (D-1103 point 917): an idle face picked up from the company list, then the gold card (its best place)
 await click('[data-door="jobs"]');
 await page.waitForSelector('[data-testid="job-tile"]');
 for (let i = 0; i < 2; i++) {
-  const plus = page.locator('[data-testid="job-plus"]').first();
-  if (!(await plus.count())) break;
-  await plus.click();
-  await page.locator('[data-testid="assign-pick"]').first().click();
+  const idle = page.locator('[data-testid="tray-card"][data-idle]').first();
+  if (!(await idle.count())) break;
+  await idle.click();
+  const best = page.locator('[data-testid="jobs"] .jc.best').first();
+  if (!(await best.count())) { await page.keyboard.press('Escape'); break; }
+  await best.click();
   await page.waitForTimeout(150);
 }
 await click('.shead button:has-text("←")'); // ← Back (its destination in the tip)

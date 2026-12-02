@@ -68,13 +68,13 @@ await open({ width: 1366, height: 1500 });
 const bench = page.locator('[data-testid="tray"]'), note = page.locator('[data-testid="tray-note"]'), ctl = page.locator('[data-testid="tray-ctl"]');
 check((await page.locator('[data-testid="bench"], [data-testid="enddock"]').count()) === 0, 'no bench and no second bottom bar');
 check((await bench.locator('[data-testid="tray-card"][data-idle]').count()) >= 1 && /[1-9]/.test(await page.locator('[data-testid="tray-f-idle"]').innerText()), 'the tray holds the worker with no Job (the Idle filter counts it)');
-check((await page.locator('[data-testid="job-tile"] .k-slot.s-filled').count()) >= 2 && (await page.locator('[data-testid="job-tile"] .k-slot.s-empty').count()) >= 1, 'the tiles show their Job slots: workers\' faces and empty slots');
+check((await page.locator('[data-testid="job-tile"] .jc-seat:not(.open)').count()) >= 2 && (await page.locator('[data-testid="job-tile"] .jc-seat.open').count()) >= 1, 'the tiles show their Job slots: workers\' faces and empty slots');
 await shot('base-wide');
 
 // 2. a tray card dragged onto a free lit slot takes the Job (the Job board's assign)
 const free = bench.locator('[data-testid="tray-card"][data-idle]').first(), who = await unitAt(free);
 await lift(free);
-const lit = page.locator('[data-testid="job-tile"] .k-slot.s-empty.lit'), unlit = page.locator('[data-testid="job-tile"] .k-slot.dim');
+const lit = page.locator('[data-testid="job-tile"] .jc-seat.open.lit'), unlit = page.locator('[data-testid="job-tile"] .jc-seat.dim');
 check((await page.locator('.dragghost').count()) === 1, 'a drag ghost follows the pointer');
 check((await lit.count()) >= 1 && (await unlit.count()) >= 1, 'while dragging, the slots the Job board allows are lit and the rest dimmed');
 await shot('dragging');
@@ -91,7 +91,7 @@ const before = JSON.stringify(s.base.buildings);
 // the Job board's placed faces are not drag handles (the hold's Jobs layer brings that back, WP4): a working merc's tray card moves instead
 const working = bench.locator('[data-testid="tray-card"]:not([data-idle])');
 await lift(working.first());
-const no = page.locator('[data-testid="job-tile"] .k-slot.dim').first();
+const no = page.locator('[data-testid="job-tile"] .jc-seat.dim').first();
 if (await no.count()) {
   const nb = await center(no); await page.mouse.move(nb.x, nb.y, { steps: 8 }); await page.waitForTimeout(120);
   check(/can't|no free slot|student|not/i.test(await note.innerText()) && (await note.evaluate(e => e.classList.contains('bad'))), `the tray's note writes the refusal in red while over it (${await note.innerText()})`);
@@ -109,7 +109,7 @@ for (let i = 0; i < Math.min(8, await working.count()) && !swapped; i++) {
   const a = working.nth(i), ua = await unitAt(a);
   s = await save(); const ja = jobOf(s, ua);
   await lift(a);
-  const b = page.locator('[data-testid="job-tile"] .k-slot.s-filled.lit').first();
+  const b = page.locator('[data-testid="job-tile"] .jc-seat:not(.open).lit').first();
   if (!(await b.count())) { await page.mouse.up(); await page.waitForTimeout(100); continue; }
   const ub = await unitAt(b); s = await save(); const jb = jobOf(s, ub);
   await release(b);
@@ -125,12 +125,12 @@ const uw = await unitAt(working.first());
 
 // 6. click, then click: the same move without dragging (keyboard and touch too); Esc cancels
 await bench.locator(`[data-testid="tray-card"][data-u="${uw}"]`).click();
-check((await page.locator('[data-testid="job-tile"] .k-slot.lit').count()) >= 1 && /Moving/.test(await note.innerText()), 'a click picks the card up and lights where it may go');
+check((await page.locator('[data-testid="job-tile"] .jc-seat.lit').count()) >= 1 && /Moving/.test(await note.innerText()), 'a click picks the card up and lights where it may go');
 await page.keyboard.press('Escape');
 await page.waitForTimeout(100);
-check((await page.locator('.k-slot.lit').count()) === 0, 'Esc puts it down');
+check((await page.locator('.jc-seat.lit').count()) === 0, 'Esc puts it down');
 await bench.locator(`[data-testid="tray-card"][data-u="${uw}"]`).click();
-const tapTo = page.locator('[data-testid="job-tile"] .k-slot.s-empty.lit').first(), tapWhere = await tapTo.evaluate(e => `${e.dataset.b}#${e.dataset.k}`);
+const tapTo = page.locator('[data-testid="job-tile"] .jc-seat.open.lit').first(), tapWhere = await tapTo.evaluate(e => `${e.dataset.b}#${e.dataset.k}`);
 await tapTo.click();
 await page.waitForTimeout(200);
 s = await save();
@@ -166,7 +166,7 @@ const a = await center(tb);
 await touch('touchStart', a);
 for (let i = 1; i <= 4; i++) await touch('touchMove', { x: a.x, y: a.y - 4 * i });
 await page.waitForTimeout(150);
-const tt = page.locator('[data-testid="job-tile"] .k-slot.s-empty.lit').first();
+const tt = page.locator('[data-testid="job-tile"] .jc-seat.open.lit').first();
 check((await tt.count()) === 1, 'a touch drag lights the slots too');
 await shot('dragging-phone', false);
 const ttw = await tt.evaluate(e => `${e.dataset.b}#${e.dataset.k}`);

@@ -166,7 +166,7 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
   const rooms = items.filter(i => i.name !== undefined && i.layer === 1);
   const fx = useRaiseFxs(useMemo(() => Object.values(s.base.buildings).map(b => [b.name, b.tier] as [string, number]), [s]));
   const hits = useMemo(() => new Set(eventBanner(s).map(b => b.target.building).filter((x): x is string => !!x)), [s]); // D-0406
-  // D-1103 point 914 (D-1198): the Jobs layer is the jobs board on the rooms: each room with a Job carries its card (jobs/JobCard.tsx),
+  // D-1103 point 917 (D-1198): the Jobs layer is the jobs board on the rooms: each room with a Job carries its card (jobs/JobCard.tsx),
   // the right panel turns into the jobs panel, a held unit lights where it fits
   const jobsOn = v.layer === 'jobs', d = useTrayDrag();
   useEffect(() => (jobsOn ? openJobsView() : undefined), [jobsOn]);

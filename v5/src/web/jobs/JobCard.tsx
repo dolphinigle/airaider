@@ -1,4 +1,4 @@
-// A building's job card (D-1198, E-0427 v6; D-1103 point 914): one card for the Jobs screen and the hold's Jobs layer. The room under a
+// A building's job card (D-1198, E-0427 v6; D-1103 point 917): one card for the Jobs screen and the hold's Jobs layer. The room under a
 // dark wash (on the board its own room picture; on the hold the room itself shows through), the name and tier, the Job's skill icon,
 // ONE number (keyNumber), the goods, and the workers' faces in seats with their level in the Job's skill (amber at that skill's cap).
 // While a unit is held (tray/drag.tsx), the card lights green where it fits, gold on the best, the rest dim; its best seat shows the
@@ -74,7 +74,7 @@ export function JobCard({ s, b, fit, best, look, guard }: {
               onClick={e => { if (guard?.()) return; e.stopPropagation(); if (d.hold) d.drop(seat.at); else if (m && d.mode?.kind === 'job' && !gone) d.pick(m.id, 'job'); else pickBuilding(b.name); }}
               {...tip(m ? [m.name, seat.skill ? `${seat.skill} ${seat.level ?? 0}${seat.capped ? ': at its cap' : ''}` : (JOBS[b.name]?.[seat.job]?.name ?? ''), gone ? 'Away this week' : 'click or drag to move'] : ['Open place', held ? '' : 'pick a face, then click here'])}>
               {ghost ? face(held) : m ? face(m) : null}
-              {ghost && fit ? <span className="jc-plus" data-testid="job-plus">+{f1(fit.gain)}</span> : null}
+              {ghost && fit ? <span className="jc-plus" data-testid="job-gain">+{f1(fit.gain)}</span> : null}
               {!ghost && m && seat.level != null && <span className={`jc-lv${seat.capped ? ' mx' : ''}`}>{seat.level}</span>}
             </span>
           );

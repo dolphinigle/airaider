@@ -18,7 +18,7 @@ import { Badge, Chip, Popover, PortraitCard, Slot, num, tip, type BadgeSpec } fr
 import { dropKey, type DropAt } from './jobdrag';
 import type { ScreenProps } from './props';
 import { SkillIcon } from '../SkillIcon';
-import './jobs.css'; // the slots' own styles (the Building card's Jobs; the old board's tiles are gone, D-1103 point 914)
+import './jobs.css'; // the slots' own styles (the Building card's Jobs; the old board's tiles are gone, D-1103 point 917)
 
 type Send = ScreenProps['send'];
 

@@ -1,4 +1,4 @@
-// GUI check, the jobs module (D-1198, E-0427 v6; D-1103 point 914): the Jobs screen as the board and the hold's Jobs layer. Loads a save
+// GUI check, the jobs module (D-1198, E-0427 v6; D-1103 point 917): the Jobs screen as the board and the hold's Jobs layer. Loads a save
 // (`npx tsx test/gui/hold-save.ts <dir>` writes hold.json: a 5 x 4 hold, many buildings, workers placed). At 1920 x 1080 it measures
 // the board (cards grouped, every card inside the window, no sideways scroll, the zoom's cards across), picks a unit up from the tray
 // (cards light green, one gold, the rest dim; the best seat shows "+work" and the number "→ total"; the panel on the right shows the
@@ -75,7 +75,7 @@ const pickCard = (await idleCard.count()) ? idleCard : page.locator('[data-testi
 const unit = await pickCard.getAttribute('data-u');
 await pickCard.click(); await page.waitForTimeout(400);
 const lit = await page.evaluate(() => ({ can: document.querySelectorAll('.jb-board .jc.can').length, best: document.querySelectorAll('.jb-board .jc.best').length, dim: document.querySelectorAll('.jb-board .jc.dim').length,
-  plus: document.querySelector('.jb-board [data-testid="job-plus"]')?.textContent, to: document.querySelector('.jb-board .jc.best [data-testid="job-to"]')?.textContent,
+  plus: document.querySelector('.jb-board [data-testid="job-gain"]')?.textContent, to: document.querySelector('.jb-board .jc.best [data-testid="job-to"]')?.textContent,
   side: document.querySelector('[data-testid="jobs-side"]')?.dataset.unit, fits: document.querySelectorAll('[data-testid="jobs-fit"]').length }));
 console.log('held', unit, JSON.stringify(lit));
 check(lit.can + lit.best > 0 && lit.dim > 0, `a held unit lights where it fits and dims the rest (${lit.can} green, ${lit.best} gold, ${lit.dim} dim)`);

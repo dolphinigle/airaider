@@ -36,7 +36,7 @@ export interface TrayDrag {
   put: () => void;
   /** drop the held unit on a place */
   drop: (at: DropAt) => void;
-  /** put a unit on a place without holding it first (the jobs panel's rows, D-1103 point 914): the same plan and route as a drop */
+  /** put a unit on a place without holding it first (the jobs panel's rows, D-1103 point 917): the same plan and route as a drop */
   place: (unit: string, at: DropAt) => void;
   /** the pointerdown that starts a drag of `unit` (a press without moving is left to the click) */
   grab: (unit: string, from: HoldFrom) => (e: ReactPointerEvent) => void;

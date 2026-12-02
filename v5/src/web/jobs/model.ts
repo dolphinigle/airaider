@@ -1,4 +1,4 @@
-// The jobs module's reads (D-1198, E-0427 v6; D-1103 point 914): one model for the Jobs screen and the hold's Jobs layer. A building's
+// The jobs module's reads (D-1198, E-0427 v6; D-1103 point 917): one model for the Jobs screen and the hold's Jobs layer. A building's
 // group on the board, its one number, its seats (each a drop target of the existing assign / unassign drops, tray/drag.tsx and
 // screens/jobdrag.ts), and where a held unit fits: each building's best legal seat with the work it adds, read off the drop plans
 // (the board's own assign choice and its preview). Display only: nothing here is a rule; a seat the engine refuses keeps its words.

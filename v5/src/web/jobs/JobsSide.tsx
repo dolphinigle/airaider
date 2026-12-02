@@ -1,4 +1,4 @@
-// The jobs panel on the right (D-1198, E-0427 v4-v6; D-1103 point 914): while a jobs view is open (the Jobs screen or the hold's Jobs
+// The jobs panel on the right (D-1198, E-0427 v4-v6; D-1103 point 917): while a jobs view is open (the Jobs screen or the hold's Jobs
 // layer) the company list turns into it when a unit is held by a click (its detail: level of cap, its skills of cap, then where it
 // fits, best first, with the work it adds; a row places it) or a building is picked (its page: the one number, who works here, a
 // click benches them; who fits, best first, with the work they add; a row places them). Back to the company with ← or Esc.

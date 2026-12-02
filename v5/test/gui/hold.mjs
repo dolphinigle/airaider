@@ -115,7 +115,7 @@ await seg('labels', 'off').click();
 check(!(await page.locator('.hplate').first().isVisible()), 'Labels Off: no plates');
 await seg('labels', 'all').click();
 check(await page.locator('.hix').first().isVisible(), 'Labels All: the room labels show');
-check(await seg('layer', 'jobs').isDisabled() && !(await seg('layer', 'build').isDisabled()) && await attr('data-layer') === 'rooms', 'Layer: Rooms on, Build on offer (test/gui/hold-build.mjs), Jobs not yet');
+check(!(await seg('layer', 'jobs').isDisabled()) && !(await seg('layer', 'build').isDisabled()) && await attr('data-layer') === 'rooms', 'Layer: Rooms on, Build and Jobs on offer (test/gui/hold-build.mjs, test/gui/jobs-board.mjs)');
 await seg('art', 'chibi').click(); await page.waitForTimeout(300);
 const chibi = await page.evaluate(() => ({ cells: document.querySelectorAll('.hroom.chibi').length, gone: document.querySelectorAll('.hstair, .hdecor, .hpano, .hpillar, .hroof, .hcap, .hdirt, .wx, .hfx').length, flat: document.querySelectorAll('.hcorr.hflat').length }));
 const cut = await page.evaluate(() => [...document.querySelectorAll('.hlab .hplate > span')].filter(e => e.scrollWidth > e.clientWidth + 1 || e.getBoundingClientRect().right > e.closest('.hlab').getBoundingClientRect().right + 1).map(e => e.textContent));

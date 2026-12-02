@@ -1,4 +1,4 @@
-// The Jobs screen (D-1198, E-0427 v6; D-1103 point 914, the designer: "job layer: build it too", "it should cover both job layer and new
+// The Jobs screen (D-1198, E-0427 v6; D-1103 point 917, the designer: "job layer: build it too", "it should cover both job layer and new
 // job screen"): the board. Every building with a Job is its card (jobs/JobCard.tsx: the room under a dark wash, name and tier, the
 // skill, one number, the goods, the faces in seats), grouped by function (Gathering, Crafting, Needs, Prestige, Company, Thralls; a
 // small group shares a row), the board scrolling down and zooming 5 to 8 cards across (− and +, kept in the browser). The company list
