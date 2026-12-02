@@ -1,0 +1,21 @@
+[
+ {
+  "name": "Brazier priestess",
+  "rank": "normal",
+  "archetype": "Area Damage Wizard",
+  "held": [
+   "staff"
+  ],
+  "poses": {
+   "idle": "bare feet planted, the brazier staff upright in her right hand, its bowl of coals at head height, a zealous rapt glare",
+   "hurt": "rocked back on one foot, the shawl torn away, the bodice whole, the staff tilting, the bells on her horns jangling",
+   "cry": "bare feet planted wide, the staff raised upright to head height, the free arm thrown wide, a rapt chant",
+   "kneel": "down on one knee with the other leg folded aside, the staff planted upright, glaring right",
+   "windup": "feet planted, the staff drawn across her body, the brazier bowl beside her left ear",
+   "attack": "a step to the right, the staff swept out at full reach, the brazier bowl swinging toward the right",
+   "corpse": "crumpled dead on her side, the red hair spread, the eyes blank, the tail limp, the staff fallen, coals spilled",
+   "castWindup": "feet planted wide, the staff lifted upright before her in both hands, the head thrown back",
+   "cast": "feet planted, the staff swung down to the right at full reach, the brazier bowl tipping its coals"
+  }
+ }
+]

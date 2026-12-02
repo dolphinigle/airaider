@@ -1,0 +1,411 @@
+{
+ "template": "templates/t-foe-v76b.png",
+ "size": [
+  640,
+  504
+ ],
+ "full_size": [
+  1280,
+  1008
+ ],
+ "cells_full": {
+  "idle": [
+   0,
+   0,
+   315,
+   332
+  ],
+  "idle-b": [
+   321,
+   0,
+   636,
+   332
+  ],
+  "hurt": [
+   642,
+   0,
+   958,
+   332
+  ],
+  "cry": [
+   964,
+   0,
+   1280,
+   332
+  ],
+  "kneel": [
+   0,
+   338,
+   315,
+   670
+  ],
+  "windup": [
+   321,
+   338,
+   636,
+   670
+  ],
+  "attack": [
+   642,
+   338,
+   1280,
+   670
+  ],
+  "corpse": [
+   0,
+   676,
+   315,
+   1008
+  ],
+  "cast-windup": [
+   321,
+   676,
+   636,
+   1008
+  ],
+  "cast": [
+   642,
+   676,
+   1280,
+   1008
+  ]
+ },
+ "row_heights_full": [
+  332,
+  332,
+  332
+ ],
+ "vertical_half": [
+  {
+   "at": 157,
+   "from": 0,
+   "to": 503,
+   "drawn_px": 504
+  },
+  {
+   "at": 158,
+   "from": 0,
+   "to": 503,
+   "drawn_px": 504
+  },
+  {
+   "at": 159,
+   "from": 0,
+   "to": 503,
+   "drawn_px": 504
+  },
+  {
+   "at": 318,
+   "from": 0,
+   "to": 503,
+   "drawn_px": 504
+  },
+  {
+   "at": 319,
+   "from": 0,
+   "to": 503,
+   "drawn_px": 504
+  },
+  {
+   "at": 320,
+   "from": 0,
+   "to": 503,
+   "drawn_px": 504
+  },
+  {
+   "at": 479,
+   "from": 0,
+   "to": 337,
+   "drawn_px": 172
+  },
+  {
+   "at": 480,
+   "from": 0,
+   "to": 337,
+   "drawn_px": 172
+  },
+  {
+   "at": 481,
+   "from": 0,
+   "to": 337,
+   "drawn_px": 172
+  }
+ ],
+ "horizontal_half": [
+  {
+   "at": 166,
+   "from": 0,
+   "to": 639,
+   "drawn_px": 640
+  },
+  {
+   "at": 167,
+   "from": 0,
+   "to": 639,
+   "drawn_px": 640
+  },
+  {
+   "at": 168,
+   "from": 0,
+   "to": 639,
+   "drawn_px": 640
+  },
+  {
+   "at": 335,
+   "from": 0,
+   "to": 639,
+   "drawn_px": 640
+  },
+  {
+   "at": 336,
+   "from": 0,
+   "to": 639,
+   "drawn_px": 640
+  },
+  {
+   "at": 337,
+   "from": 0,
+   "to": 639,
+   "drawn_px": 640
+  }
+ ],
+ "outer_border_cyan_px_half": 27,
+ "non_cyan_alpha_on_outer_2px_half": {
+  "top": 0,
+  "left": 0,
+  "right": 0,
+  "bottom": 95
+ },
+ "samples_full": [
+  {
+   "cell": "idle",
+   "figure": "A0",
+   "standing": true,
+   "cell_box": [
+    0,
+    0,
+    315,
+    332
+   ],
+   "sample_box": [
+    88,
+    78,
+    226,
+    332
+   ],
+   "height_pct_of_cell": 76.5,
+   "hair_top_pct": 74.7,
+   "feet_gap_px": 0,
+   "clear_left_px": 88,
+   "clear_right_px": 89,
+   "clear_top_px": 78
+  },
+  {
+   "cell": "idle-b",
+   "figure": "A1",
+   "standing": true,
+   "cell_box": [
+    321,
+    0,
+    636,
+    332
+   ],
+   "sample_box": [
+    411,
+    77,
+    546,
+    332
+   ],
+   "height_pct_of_cell": 76.8,
+   "hair_top_pct": 74.7,
+   "feet_gap_px": 0,
+   "clear_left_px": 90,
+   "clear_right_px": 90,
+   "clear_top_px": 77
+  },
+  {
+   "cell": "hurt",
+   "figure": "A6",
+   "standing": false,
+   "cell_box": [
+    642,
+    0,
+    958,
+    332
+   ],
+   "sample_box": [
+    712,
+    94,
+    887,
+    332
+   ],
+   "height_pct_of_cell": 71.7,
+   "hair_top_pct": null,
+   "feet_gap_px": 0,
+   "clear_left_px": 70,
+   "clear_right_px": 71,
+   "clear_top_px": 94
+  },
+  {
+   "cell": "cry",
+   "figure": "A5",
+   "standing": true,
+   "cell_box": [
+    964,
+    0,
+    1280,
+    332
+   ],
+   "sample_box": [
+    1056,
+    78,
+    1187,
+    332
+   ],
+   "height_pct_of_cell": 76.5,
+   "hair_top_pct": 75.0,
+   "feet_gap_px": 0,
+   "clear_left_px": 92,
+   "clear_right_px": 93,
+   "clear_top_px": 78
+  },
+  {
+   "cell": "kneel",
+   "figure": "B0",
+   "standing": false,
+   "cell_box": [
+    0,
+    338,
+    315,
+    670
+   ],
+   "sample_box": [
+    84,
+    453,
+    232,
+    670
+   ],
+   "height_pct_of_cell": 65.4,
+   "hair_top_pct": null,
+   "feet_gap_px": 0,
+   "clear_left_px": 84,
+   "clear_right_px": 83,
+   "clear_top_px": 115
+  },
+  {
+   "cell": "windup",
+   "figure": "A12",
+   "standing": false,
+   "cell_box": [
+    321,
+    338,
+    636,
+    670
+   ],
+   "sample_box": [
+    375,
+    460,
+    582,
+    670
+   ],
+   "height_pct_of_cell": 63.3,
+   "hair_top_pct": null,
+   "feet_gap_px": 0,
+   "clear_left_px": 54,
+   "clear_right_px": 54,
+   "clear_top_px": 122
+  },
+  {
+   "cell": "attack",
+   "figure": "A13",
+   "standing": false,
+   "cell_box": [
+    642,
+    338,
+    1280,
+    670
+   ],
+   "sample_box": [
+    702,
+    441,
+    1092,
+    670
+   ],
+   "height_pct_of_cell": 69.0,
+   "hair_top_pct": null,
+   "feet_gap_px": 0,
+   "clear_left_px": 60,
+   "clear_right_px": 188,
+   "clear_top_px": 103
+  },
+  {
+   "cell": "corpse",
+   "figure": "A0 lying",
+   "standing": true,
+   "cell_box": [
+    0,
+    676,
+    315,
+    1008
+   ],
+   "sample_box": [
+    30,
+    870,
+    284,
+    1008
+   ],
+   "height_pct_of_cell": 41.6,
+   "hair_top_pct": null,
+   "feet_gap_px": 0,
+   "clear_left_px": 30,
+   "clear_right_px": 31,
+   "clear_top_px": 194
+  },
+  {
+   "cell": "cast-windup",
+   "figure": "B7",
+   "standing": true,
+   "cell_box": [
+    321,
+    676,
+    636,
+    1008
+   ],
+   "sample_box": [
+    416,
+    751,
+    542,
+    1008
+   ],
+   "height_pct_of_cell": 77.4,
+   "hair_top_pct": 75.0,
+   "feet_gap_px": 0,
+   "clear_left_px": 95,
+   "clear_right_px": 94,
+   "clear_top_px": 75
+  },
+  {
+   "cell": "cast",
+   "figure": "A13",
+   "standing": false,
+   "cell_box": [
+    642,
+    676,
+    1280,
+    1008
+   ],
+   "sample_box": [
+    702,
+    779,
+    1092,
+    1008
+   ],
+   "height_pct_of_cell": 69.0,
+   "hair_top_pct": null,
+   "feet_gap_px": 0,
+   "clear_left_px": 60,
+   "clear_right_px": 188,
+   "clear_top_px": 103
+  }
+ ]
+}

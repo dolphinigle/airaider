@@ -90,5 +90,97 @@
   },
   "seconds": 31.646,
   "cost": 0.02968
+ },
+ {
+  "at": "2026-12-02T03:30:10.273Z",
+  "run": "v76b-round2",
+  "tag": "zombies-sheet",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2865,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1521
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "image_tokens": 376,
+    "text_tokens": 0
+   },
+   "total_tokens": 3241
+  },
+  "seconds": 29.838,
+  "cost": 0.02964
+ },
+ {
+  "at": "2026-12-02T03:30:51.002Z",
+  "run": "v76b-round2",
+  "tag": "devils-sheet",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2952,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1608
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "image_tokens": 376,
+    "text_tokens": 0
+   },
+   "total_tokens": 3328
+  },
+  "seconds": 40.725,
+  "cost": 0.03007
+ },
+ {
+  "at": "2026-12-02T03:31:35.873Z",
+  "run": "v76b-round2",
+  "tag": "catfolk-bazaar-sheet",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3050,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1706
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "image_tokens": 376,
+    "text_tokens": 0
+   },
+   "total_tokens": 3426
+  },
+  "seconds": 44.868,
+  "cost": 0.03056
+ },
+ {
+  "at": "2026-12-02T03:32:18.191Z",
+  "run": "v76b-round2",
+  "tag": "dragon-throne-sheet",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2976,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1632
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "image_tokens": 376,
+    "text_tokens": 0
+   },
+   "total_tokens": 3352
+  },
+  "seconds": 42.316,
+  "cost": 0.03019
  }
 ]

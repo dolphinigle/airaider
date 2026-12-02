@@ -1,0 +1,40 @@
+[
+ {
+  "type": "Devils",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Bellows devil",
+  "member": "pit devils",
+  "people": true,
+  "race": "devil",
+  "gender": "man",
+  "height_cm": 198,
+  "build": "lean",
+  "body": "a tall lean build, wiry strong arms, soot-streaked scarlet skin, digitigrade goat legs with black hooves, a long spade-tipped tail",
+  "face": "a lean sharp face, two short curved black horns, slit orange eyes, a soot-black stubble, wild black hair",
+  "expression": "a savage, eager leer",
+  "archetype_family": "savage",
+  "twist": "stoked the pit fires until his own breath came out hot, and now he blows them on the living",
+  "personality": "pumps the bellows and turns the nozzle on the thickest knot of the squad",
+  "clothing_family": "revealing",
+  "clothes": "a short scorch-browned hide apron over a bare soot-streaked chest, black breeches cut for goat legs, an iron-studded belt",
+  "details": "soot handprints on the chest, gold hoops in both ears",
+  "gear": "a great pair of iron-nozzled forge bellows held in both hands",
+  "item": "focus (bellows) · casts from the nozzle",
+  "colors": [
+   [
+    "devil scarlet",
+    "#c41e2a"
+   ],
+   [
+    "soot grey",
+    "#4a4448"
+   ],
+   [
+    "ember orange",
+    "#e0702a"
+   ]
+  ],
+  "change": ""
+ }
+]

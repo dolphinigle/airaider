@@ -105,6 +105,31 @@ Files, all in this folder:
 - **The audit:** stopped after four rounds; the remaining class is listed above.
 - **The checkers:** `check.mjs` skips the 32-row set rules. `cut.py`'s figure mask also drops cyan-hued fringe pixels at a cell's sides. That fix is below.
 
+### Round 2 (D-1222, D-1103 point 883)
+
+The designer accepted the v76 template for enemies (D-1222) and asked for one more round of four sheets. It tests the two fixes from round 1: no painted effects, and a corpse that reads dead.
+
+- **The template:** `make-foe-template.py v76b` writes `templates/t-foe-v76b.png`. It is v76 without the burst. The corpse cell's stand-in is idle A at the sheet's scale, turned onto its back (head left, face up, 254 x 138 px), on the cell bottom and 30 px clear of each side. Laying idle A flat is Claude's choice: E-0211's library has no lying figure.
+- **The rows:** four normal rows copied from E-0432's finished tables, for four types not drawn in round 1. Claude picked them to test a monster, two casters (for the effects line) and a companion:
+  - Zombies Heavyweight "Anvil-chain bloat" (235 cm)
+  - Devils Area Damage Wizard "Bellows devil" (man, 198 cm)
+  - Catfolk Bazaar Animal Master "Cheetah-leash courtesan" (woman, 170 cm, with a cheetah)
+  - Dragon Throne Area Damage Wizard "Brazier priestess" (woman, 178 cm)
+- **The prompt** (`ROUND=2 node sheet.mjs render|draw`) changes four things:
+  - It keeps E-0403's own "No effects are painted at all" line, where round 1 had v76's short-burst line.
+  - The template line no longer mentions a burst, and the Background line ends "the figures and their gear".
+  - The corpse clause "a limp heap where the figure stood, no wider than the figure standing" becomes "lying flat along the cell's bottom edge like the stand-in".
+  - Round 1's per-row pronoun and head-size fixes are now rules applied to every row.
+- **The audit:** one round, four fresh Opus readers, one per prompt. Fixed (`prompt-fixes.json` `all2`, `rows2`):
+  - the flying chips on the monster hurt line, and "soot shaken loose" (both effects)
+  - "Every living face" (which excluded the zombie), now "Every face outside the defeated cell"
+  - the zombie's "short" chain that must reach far
+  - the devil's apron over his bare chest, and its "torn half off" against "nothing taken off"
+  - the priestess's "sheer" shawl against "opaque", and its "torn away"
+- **Left,** as in round 1, because the designer or earlier records set them: the generic garment list on the hurt line, the chunky proportions against the row's build, "opaque" layers, and the skirt rule against a slit skirt.
+- **Left as row design:** the Animal Master's attack is the companion's lunge and its cast is her own thrust; the priestess's brazier holds coals.
+- The comparison sheets are E-0403's Skeletons Heavyweight, Demons Area Damage Wizard, Tribesmen Animal Master and Dragons Area Damage Wizard.
+
 ## Result
 
 **Cost.** Images $0.1216: four sheets at $0.0297-0.0307 each, 27-32 s each. No refusals and no re-rolls. Haiku reads $0.0110 at list price on the subscription: four sheet reads at $0.0021-0.0027 and one page read at $0.0015. The Opus prompt readers were 16 agent runs, about 45k tokens each.
@@ -152,6 +177,25 @@ Files, all in this folder:
 - **Corpses mostly don't read dead (3 of 4).** The E-0211 stand-in in the corpse cell is a kneeling figure (B6), and the library has no lying one. That may hold the pose up.
 - **A code-check fault, found and fixed.** The orc's first count was 6 of 10 frames clear. The four "touches" were the drawn row lines' 2 px dark-cyan anti-aliased fringe (rgb about 25, 150, 155). The bright-cyan mask missed that fringe, so the edge test counted it as figure. `cut.py`'s figure mask now also drops cyan-hued pixels in a cell's 6 px side band. Recounted, the orc is 10 of 10 and the shieldmaiden 10 of 10 (its cast had been 4 px on the top edge).
 - **The page.** `page/index.html`, not published. Each sheet sits beside today's E-0403 sheet of its archetype at the same px per cm.
+
+### Round 2 result
+
+**Cost.** Images $0.1205: four sheets at $0.0296-0.0306 each. The total so far is $0.2421 against the $0.60 stop. The Haiku reads went through the CLI on the subscription. The two sheets recut after the window fix were read again; the reads made on the bad cut are kept in `raw/reads/*-r2-badcut.json`.
+
+| | Bloat (Zombies Heavyweight) | Bellows devil (Devils AoE Wizard) | Courtesan + cheetah (Catfolk Animal Master) | Brazier priestess (Dragon Throne AoE Wizard) |
+|---|---|---|---|---|
+| Frames clear (code) | 6 / 10 (corpse right 82 px; hurt, kneel, cast wind-up 5-8 px) | **10 / 10** | 7 / 10 (corpse right 93 px; hurt and kneel right 22-23 px) | **10 / 10** |
+| Separators matched / border | 9 / 9, no border | 9 / 9, no border | 9 / 9, no border | 9 / 9, no border |
+| Row heights (template 332 each) | 374 / 311 / 306 | 356 / 341 / 297 | 367 / 346 / 284 | 350 / 307 / 337 |
+| Idle head-to-feet vs the cell (stand-in 75%) | 83% | 86% | 82% | 84% |
+| Effects (Haiku) | none | none | none | flame wisps about 20 px over the brazier, ember specks of 10-15 px at the staff tip |
+| Corpse (Haiku) | lies flat, reads dead | lies flat, eyes open looking up: "lying down rather than clearly dead" | on her side, eyes open: "no clear sign of death" | eyes closed: "asleep or knocked out" |
+
+**Findings:**
+- **Effects are fixed.** Three sheets painted none, and the brazier's coals show a 10-20 px flicker on the prop itself. Round 1 had 50-220 px trails and bursts on every sheet. E-0403's no-effects line holds on the v76 template.
+- **The corpse lies flat, but it does not fit the narrow cell.** All four corpses now lie down, where round 1's mostly sat or knelt. But figures are drawn at 82-86% of the cell, not the stand-in's 75%. A body that size lying flat, plus an anvil or a cheetah, ran 82 and 93 px past the corpse cell's right line. Only one corpse reads clearly dead to Haiku: the others have open, looking eyes or closed, sleeping ones.
+- **The model moves the row lines further when the top row is crowded.** The top row came out 350-374 px against 332, on the two biggest subjects (a 235 cm bloat, and a woman with a cheetah). That was 35-48 px past the template, beyond `cut.py`'s 40 px match window, so the cut fell back to the template's lines and cut through figures. The window is now 60 px (D-1214: the cutter follows the lines as drawn). After the recut every sheet matches 9 of 9 lines. Haiku reads the head and feet of the idle cell after the recut.
+- **The other touches are small.** The hurt and kneel cells are 5-23 px over their right line, all on the two big subjects. The devil and the priestess are 10 of 10 clear.
 
 ## Verdict
 

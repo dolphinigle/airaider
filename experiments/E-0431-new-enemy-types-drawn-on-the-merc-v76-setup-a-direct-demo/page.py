@@ -11,6 +11,13 @@ ROWS = [('northern-jarldom', 'soldiers--guardian', 'Soldiers Guardian "Line shie
         ('elven-woods', 'tribesmen--sniper', 'Tribesmen Sniper "Elf long-tube hunter" (elf woman, 178 cm)'),
         ('orc-horde', 'greenskins--heavyweight', 'Greenskins Heavyweight (orc man, 205 cm, drawn to 2 m and scaled 1.025 in game)'),
         ('celestials', 'gargoyles--paladin', 'Gargoyles Paladin (monster, 200 cm)')]
+E03 = [d for d in os.listdir(os.path.join(HERE, '..')) if d.startswith('E-0403-')][0]
+def old_label(old):
+    t, a = old.split('--'); r = next(x for x in json.load(open(os.path.join(HERE, '..', E03, 'table', t + '.json'))) if x['archetype'].lower().replace(' ', '-') == a and x['rank'] == 'normal')
+    return f"{r['type']} {r['archetype']} \"{r['name']}\" ({r['race']}{' ' + r['gender'] if r.get('gender') not in (None, 'none') else ''}, {r['height_cm']} cm)"
+# round 2 (D-1222): rows from E-0432's tables, on the v76b template (no burst, a lying corpse stand-in), no painted effects
+ROWS2 = [(s, o, old_label(o)) for s, o in [('zombies', 'skeletons--heavyweight'), ('devils', 'demons--area-damage-wizard'),
+                                           ('catfolk-bazaar', 'tribesmen--animal-master'), ('dragon-throne', 'dragons--area-damage-wizard')]]
 SCALE = 0.42  # display: frames at 2.2773 px a cm x 0.42
 
 
@@ -36,10 +43,13 @@ def esc(s): return html.escape(str(s))
 
 
 cost = json.load(open(os.path.join(HERE, 'cost.json'))) if os.path.exists(os.path.join(HERE, 'cost.json')) else []
-tmpl = Image.open(os.path.join(HERE, 'templates', 't-foe-v76.png')).convert('RGBA')
+tmpl = Image.open(os.path.join(HERE, 'templates', 't-foe-v76.png')).convert('RGBA'); tmpl2 = Image.open(os.path.join(HERE, 'templates', 't-foe-v76b.png')).convert('RGBA')
 choices = json.load(open(os.path.join(HERE, 'page-notes.json')))
 sections = []
-for slug, old, old_label in ROWS:
+for rnd, rows_, tname in [('Round 2', ROWS2, 'v76b'), ('Round 1', ROWS, 'v76')]:
+  sections.append(f'<h2 class="round">{rnd}: the {tname} template</h2>')
+  for slug, old, old_label in rows_:
+    if not os.path.exists(os.path.join(HERE, 'checks', slug + '.json')): continue
     row = json.load(open(os.path.join(HERE, 'table', slug + '.json')))[0]
     ck = json.load(open(os.path.join(HERE, 'checks', slug + '.json')))
     sheet = Image.open(os.path.join(HERE, 'raw', f'{slug}-sheet.png')).convert('RGBA')
@@ -61,7 +71,7 @@ for slug, old, old_label in ROWS:
     sections.append(f"""
 <section class="unit">
   <h2>{esc(row['type'])} &middot; {esc(row['archetype'])} <span class="sub">{esc(row['name'])} &middot; {esc(row['race'])} {esc(row['gender'] if row['gender'] != 'none' else '')} &middot; {row['height_cm']} cm</span></h2>
-  <figure><figcaption>New, as drawn on the v76 enemy template (1280 &times; 1008, grey = transparent)</figcaption><div class="bg"><img src="{uri(sheet.resize((960, 756), Image.LANCZOS))}" alt="{esc(row['name'])} sheet as drawn" width="960"></div></figure>
+  <figure><figcaption>New, as drawn on the {tname} enemy template (1280 &times; 1008, grey = transparent)</figcaption><div class="bg"><img src="{uri(sheet.resize((960, 756), Image.LANCZOS))}" alt="{esc(row['name'])} sheet as drawn" width="960"></div></figure>
   <figure><figcaption>New, the ten cut frames at the read's scale (idle, idle B, hurt, cry, kneel, wind-up, attack, corpse, cast wind-up, cast)</figcaption><div class="bg scroll"><img src="{uri(new_strip)}" alt="new frames"></div></figure>
   <figure><figcaption>Today (E-0403, magenta-era layout, in the game): {esc(old_label)}, the same ten frames at the same px per cm</figcaption><div class="bg scroll"><img src="{uri(old_strip)}" alt="old frames"></div></figure>
   <table>{''.join(f'<tr><th>{esc(k)}</th><td>{esc(v)}</td></tr>' for k, v in nums)}</table>
@@ -93,8 +103,10 @@ summary {{ cursor: pointer; color: var(--accent); margin-top: 10px; }}
 <h1>New enemy types on the merc v76 setup</h1>
 <p class="muted">E-0431 &middot; D-1103 point 878: four new-type normal enemies (D-1218) drawn direct on the v76 rules (D-1214: separators only, stand-ins at one scale with a standing hair top at 75% of the cell, a short burst at the attack stand-in, the idle read), each beside today's E-0403 sheet of the same archetype. gpt-image-2.5-sunburst, medium, transparent, no re-rolls. Every visual note on this page is Haiku's or a code measurement.</p>
 <div class="kpi"><div><b>{len(cost)}</b>sheets drawn</div><div><b>${total:.4f}</b>total image cost</div><div><b>{sum(json.load(open(os.path.join(HERE, 'checks', s + '.json')))['frames_pass'] for s, _, _ in ROWS)} / 40</b>frames clear</div></div>
-<section><h2>The template</h2><p class="muted">1280 &times; 1008 (sent at half size), three rows of 332 px, cyan separators only (no border), E-0211's stand-ins at one scale, feet on each cell bottom, a short burst at the fist in both wide cells. Measured: {esc(choices['template_measured'])}</p>
-<div class="bg"><img src="{uri(tmpl)}" alt="the v76 enemy template" class="tmpl" width="960"></div></section>
+<section><h2>The templates</h2><h3>Round 1: v76</h3><p class="muted">1280 &times; 1008 (sent at half size), three rows of 332 px, cyan separators only (no border), E-0211's stand-ins at one scale, feet on each cell bottom, a short burst at the fist in both wide cells. Measured: {esc(choices['template_measured'])}</p>
+<div class="bg"><img src="{uri(tmpl)}" alt="the v76 enemy template" class="tmpl" width="960"></div>
+<h3>Round 2: v76b</h3><p class="muted">The same, without the burst, and the corpse cell's stand-in is idle A at the same scale laid flat on its back (head left, 254 px long, on the cell bottom, 30 px clear of each side).</p>
+<div class="bg"><img src="{uri(tmpl2)}" alt="the v76b enemy template" class="tmpl" width="960"></div></section>
 {''.join(sections)}
 <section><h2>Claude's choices (no record or ruling fixed these)</h2><ul>{''.join(f'<li>{esc(x)}</li>' for x in choices['choices'])}</ul></section>
 </main></body></html>"""

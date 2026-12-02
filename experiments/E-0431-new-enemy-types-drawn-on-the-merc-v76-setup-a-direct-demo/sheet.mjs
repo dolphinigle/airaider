@@ -12,8 +12,11 @@ const here = path.dirname(fileURLToPath(import.meta.url)), EXP = path.join(here,
 const dir = p => path.join(EXP, fs.readdirSync(EXP).find(d => d.startsWith(p + '-')));
 const { sheetPrompt } = await import(path.join(dir('E-0401'), 'prompt.mjs'));
 const MODEL = 'gpt-image-2.5-sunburst', Q = 'medium', BUDGET = 0.60;
-const STYLE_PNG = path.join(dir('E-0393'), 'style-ref.png'), TEMPLATE_PNG = path.join(here, 'templates', 't-foe-v76.png');
-const SLUGS = ['northern-jarldom', 'elven-woods', 'orc-horde', 'celestials'];
+// Round 2 (D-1222, ROUND=2): the v76b template (no burst, the corpse stand-in lying flat), E-0403's no-painted-effects line kept, four
+// rows copied from E-0432's tables; the pronoun and head-size fixes that round 1 made per row are applied to every row that needs them.
+const R2 = process.env.ROUND === '2';
+const STYLE_PNG = path.join(dir('E-0393'), 'style-ref.png'), TEMPLATE_PNG = path.join(here, 'templates', R2 ? 't-foe-v76b.png' : 't-foe-v76.png');
+const SLUGS = R2 ? ['zombies', 'devils', 'catfolk-bazaar', 'dragon-throne'] : ['northern-jarldom', 'elven-woods', 'orc-horde', 'celestials'];
 
 // E-0403 run.mjs, word for word: traits(), ownGear(), specOf() (reading this folder), promptOf().
 const traits = p => { const out = []; for (const x of (p ?? '').split(';')[0].split(',')) { const w = x.trim(); if (!w || w.split(/\s+/).length > 2) break; out.push(w); } return out.length >= 2 ? out.join(', ') : ''; };
@@ -41,13 +44,32 @@ const V76 = {
 };
 // Audit fixes (the zero-context readers' rounds, README): exact [from, to] swaps applied after V76, each checked to apply.
 const FIXES = JSON.parse(fs.existsSync(path.join(here, 'prompt-fixes.json')) ? fs.readFileSync(path.join(here, 'prompt-fixes.json'), 'utf8') : '{"all": [], "rows": {}}');
+if (R2) {
+  V76['The first input image is the empty sprite sheet'] = "The first input image is the sprite sheet at half size: scale it up to fill the image and draw the sprites into it, keeping its thin cyan separator lines exactly where they are and the cells' backgrounds transparent. Each cell holds a plain stand-in figure that shows the size, where the feet go and, in the wide cells, how far the reach goes: replace it with this enemy in that cell's pose, and leave no stand-in.";
+  delete V76['No effects are painted at all'];   // E-0403's own line stays
+}
 export function v76Prompt(slug) {
-  const lines = promptOf(specOf(slug)).split('\n');
+  const sp = specOf(slug);
+  const lines = promptOf(sp).split('\n');
   for (const [start, line] of Object.entries(V76)) {
     const i = lines.findIndex(l => l.startsWith(start)); if (i < 0) throw new Error(`${slug}: no line starting "${start}"`); lines[i] = line;
   }
   let p = lines.join('\n').replace(/\bboxes\b/g, 'cells').replace(/\bbox\b/g, 'cell').replace(/,?\s*\d{3}\s*cm( tall)?/g, '');
-  for (const [a, b] of [...FIXES.all, ...(FIXES.rows[slug] ?? [])]) { if (!p.includes(a)) throw new Error(`${slug}: fix does not apply: ${a.slice(0, 70)}`); p = p.split(a).join(b); }
+  if (R2) {   // round 1's per-row fixes, as rules: a person's pronoun from the row's gender; the chunky style keeps no head-size ratio
+    const he = { man: ['He', 'his'], woman: ['She', 'her'] }[sp.gender];
+    if (he) p = p.split('They are a grown adult in their mid-twenties or older').join(`${he[0]} is a grown adult in ${he[1]} mid-twenties or older`);
+    p = p.split('a big head about a quarter of the standing height, broad body').join('big head, broad body');
+    // no painted effects (D-1222), and the corpse lies flat like its stand-in (round 1: three of four corpses did not read dead)
+    for (const [a, b] of [['the figures, their gear and small effects.', 'the figures and their gear.'],
+      ['a limp heap where the figure stood, no wider than the figure standing, the limbs slack, the eyes blank, the whole body inside its narrow cell', "lying flat along the cell's bottom edge like the stand-in, the whole body inside its narrow cell"]]) {
+      if (!p.includes(a)) throw new Error(`${slug}: round-2 swap does not apply: ${a.slice(0, 60)}`); p = p.split(a).join(b);
+    }
+  }
+  for (const [a, b] of [...FIXES.all.filter(([a]) => !(R2 && /thrown weapon or rock|figure's own eyes/.test(a) && !p.includes(a))), ...(FIXES.rows[slug] ?? [])]) { if (!p.includes(a)) throw new Error(`${slug}: fix does not apply: ${a.slice(0, 70)}`); p = p.split(a).join(b); }
+  if (R2) {
+    for (const [a, b] of FIXES.all2 ?? []) p = p.split(a).join(b);
+    for (const [a, b] of FIXES.rows2?.[slug] ?? []) { if (!p.includes(a)) throw new Error(`${slug}: round-2 fix does not apply: ${a.slice(0, 60)}`); p = p.split(a).join(b); }
+  }
   if (/slave/i.test(p) || /undefined|null|\[object/.test(p)) throw new Error(`${slug}: a banned word or empty field`);
   if (!p.trimEnd().split('\n').pop().startsWith('Background:')) throw new Error(`${slug}: the Background line is not last`);
   return p;
@@ -77,7 +99,7 @@ if (mode === 'render') {
     const j = await r.json();
     if (!r.ok) { console.log('FAILED', s, JSON.stringify(j).slice(0, 400).replace(/sk-[A-Za-z0-9_*.-]+/g, 'sk-…')); fs.writeFileSync(path.join(here, 'raw', `${s}-error.json`), JSON.stringify(j, null, 1)); continue; }
     fs.writeFileSync(out, Buffer.from(j.data[0].b64_json, 'base64'));
-    const L = log(); L.push({ at: new Date().toISOString(), run: 'v76-demo', tag: `${s}-sheet`, model: MODEL, quality: Q, direct: true, usage: j.usage ?? null, seconds: (Date.now() - t0) / 1000, cost: +price(j.usage).toFixed(5) });
+    const L = log(); L.push({ at: new Date().toISOString(), run: R2 ? 'v76b-round2' : 'v76-demo', tag: `${s}-sheet`, model: MODEL, quality: Q, direct: true, usage: j.usage ?? null, seconds: (Date.now() - t0) / 1000, cost: +price(j.usage).toFixed(5) });
     fs.writeFileSync(costFile, JSON.stringify(L, null, 1));
     console.log(s, '$' + price(j.usage).toFixed(4), ((Date.now() - t0) / 1000).toFixed(0) + ' s');
   }

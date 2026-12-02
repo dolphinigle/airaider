@@ -1,6 +1,6 @@
 """E-0431: cut and check the four demo sheets (E-0429 free.py's approach on the enemy layout), then one Haiku read per sheet.
   python3 cut.py <slug ...>     raw/<slug>-sheet.png -> raw/cut/<slug>-<frame>.webp, out/<slug>-strip.webp, out/<slug>-sheet.webp, checks/<slug>.json
-Cells: the drawn cyan lines nearest the template's (templates/t-foe-v76.json, full size), matched within 40 px (D-1214); the third cell line
+Cells: the drawn cyan lines nearest the template's (templates/t-foe-v76.json, full size), matched within 60 px (D-1214; round 2 drew row lines up to 48 px off); the third cell line
 only in the top row. The figure in a cell is alpha > 40 minus the cyan near the cell's sides (sep3.py masks/edges/ok, imported from E-0429).
 A cell "touches" a side when more than 3 px of figure lie on its outer 2 px; the bottom is allowed (feet on the ground).
 Stray lines: every drawn row line (expect 2), cyan runs along the bottom 40 rows and the image's sides.
@@ -28,7 +28,7 @@ def cells_of(im):
     t_rows = [(332, 337), (670, 675)]; t_cols = [(315, 320), (636, 641), (958, 963)]
     def match(tb, drawn):
         c = (tb[0] + tb[1] + 1) / 2; best = min(drawn, key=lambda b: abs((b[0] + b[1]) / 2 - c)) if drawn else None
-        return best if best and abs((best[0] + best[1]) / 2 - c) < 40 else None
+        return best if best and abs((best[0] + best[1]) / 2 - c) < 60 else None
     d_h = bands(np.where(cy.mean(1) > 0.5)[0]); ry = []; lines = {'horizontal': [], 'vertical': []}
     for tb in t_rows:
         b = match(tb, d_h); ry.append(b or tb)

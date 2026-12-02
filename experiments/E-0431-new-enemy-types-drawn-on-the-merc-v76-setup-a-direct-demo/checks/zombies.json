@@ -1,0 +1,419 @@
+{
+ "source": "raw/zombies-sheet.png",
+ "size": [
+  1280,
+  1008
+ ],
+ "transparent_pct": 52.7,
+ "alpha_partial_pct": 7.7,
+ "row_heights": [
+  374,
+  311,
+  306
+ ],
+ "lines": {
+  "horizontal": [
+   {
+    "template_px": [
+     332,
+     337
+    ],
+    "drawn_px": [
+     374,
+     381
+    ],
+    "from_x": 0,
+    "to_x": 1279
+   },
+   {
+    "template_px": [
+     670,
+     675
+    ],
+    "drawn_px": [
+     693,
+     701
+    ],
+    "from_x": 0,
+    "to_x": 1279
+   }
+  ],
+  "vertical": [
+   {
+    "row": 0,
+    "template_px": [
+     315,
+     320
+    ],
+    "drawn_px": [
+     316,
+     316
+    ],
+    "from_y": 0,
+    "to_y": 1007
+   },
+   {
+    "row": 0,
+    "template_px": [
+     636,
+     641
+    ],
+    "drawn_px": [
+     635,
+     643
+    ],
+    "from_y": 0,
+    "to_y": 1007
+   },
+   {
+    "row": 0,
+    "template_px": [
+     958,
+     963
+    ],
+    "drawn_px": [
+     958,
+     963
+    ],
+    "from_y": 0,
+    "to_y": 701
+   },
+   {
+    "row": 1,
+    "template_px": [
+     315,
+     320
+    ],
+    "drawn_px": [
+     316,
+     316
+    ],
+    "from_y": 0,
+    "to_y": 1007
+   },
+   {
+    "row": 1,
+    "template_px": [
+     636,
+     641
+    ],
+    "drawn_px": [
+     635,
+     643
+    ],
+    "from_y": 0,
+    "to_y": 1007
+   },
+   {
+    "row": 2,
+    "template_px": [
+     315,
+     320
+    ],
+    "drawn_px": [
+     316,
+     316
+    ],
+    "from_y": 0,
+    "to_y": 1007
+   },
+   {
+    "row": 2,
+    "template_px": [
+     636,
+     641
+    ],
+    "drawn_px": [
+     635,
+     643
+    ],
+    "from_y": 0,
+    "to_y": 1007
+   }
+  ]
+ },
+ "lines_matched": 9,
+ "lines_expected": 9,
+ "border_cyan_pct": {
+  "top": 2.3,
+  "bottom": 1.5,
+  "left": 1.8,
+  "right": 1.7
+ },
+ "height_cm": 235,
+ "frames": {
+  "idle": {
+   "cell": [
+    0,
+    0,
+    316,
+    374
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 150,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 47,
+   "alpha_bottom": 373,
+   "alpha_height_px": 327,
+   "alpha_left": 32,
+   "alpha_right": 292,
+   "clear_right_px": 23
+  },
+  "idle-b": {
+   "cell": [
+    317,
+    0,
+    635,
+    374
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 42,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 1,
+   "alpha_top": 6,
+   "alpha_bottom": 372,
+   "alpha_height_px": 367,
+   "alpha_left": 6,
+   "alpha_right": 308,
+   "clear_right_px": 9
+  },
+  "hurt": {
+   "cell": [
+    644,
+    0,
+    958,
+    374
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 52,
+    "left": 0,
+    "right": 7
+   },
+   "pass": false,
+   "feet_gap_px": 1,
+   "alpha_top": 84,
+   "alpha_bottom": 372,
+   "alpha_height_px": 289,
+   "alpha_left": 18,
+   "alpha_right": 312,
+   "clear_right_px": 1
+  },
+  "cry": {
+   "cell": [
+    964,
+    0,
+    1280,
+    374
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 104,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 3,
+   "alpha_bottom": 373,
+   "alpha_height_px": 371,
+   "alpha_left": 41,
+   "alpha_right": 284,
+   "clear_right_px": 31
+  },
+  "kneel": {
+   "cell": [
+    0,
+    382,
+    316,
+    693
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 200,
+    "left": 0,
+    "right": 8
+   },
+   "pass": false,
+   "feet_gap_px": 0,
+   "alpha_top": 92,
+   "alpha_bottom": 310,
+   "alpha_height_px": 219,
+   "alpha_left": 10,
+   "alpha_right": 315,
+   "clear_right_px": 0
+  },
+  "windup": {
+   "cell": [
+    317,
+    382,
+    635,
+    693
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 182,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 6,
+   "alpha_bottom": 310,
+   "alpha_height_px": 305,
+   "alpha_left": 6,
+   "alpha_right": 311,
+   "clear_right_px": 6
+  },
+  "attack": {
+   "cell": [
+    644,
+    382,
+    1280,
+    693
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 193,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 42,
+   "alpha_bottom": 310,
+   "alpha_height_px": 269,
+   "alpha_left": 36,
+   "alpha_right": 628,
+   "clear_right_px": 7
+  },
+  "corpse": {
+   "cell": [
+    0,
+    702,
+    316,
+    1008
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 55,
+    "left": 0,
+    "right": 82
+   },
+   "pass": false,
+   "feet_gap_px": 0,
+   "alpha_top": 157,
+   "alpha_bottom": 305,
+   "alpha_height_px": 149,
+   "alpha_left": 6,
+   "alpha_right": 315,
+   "clear_right_px": 0
+  },
+  "cast-windup": {
+   "cell": [
+    317,
+    702,
+    635,
+    1008
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 75,
+    "left": 5,
+    "right": 0
+   },
+   "pass": false,
+   "feet_gap_px": 0,
+   "alpha_top": 6,
+   "alpha_bottom": 305,
+   "alpha_height_px": 300,
+   "alpha_left": 0,
+   "alpha_right": 304,
+   "clear_right_px": 13
+  },
+  "cast": {
+   "cell": [
+    644,
+    702,
+    1280,
+    1008
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 43,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 1,
+   "alpha_top": 55,
+   "alpha_bottom": 304,
+   "alpha_height_px": 250,
+   "alpha_left": 28,
+   "alpha_right": 623,
+   "clear_right_px": 12
+  }
+ },
+ "frames_pass": 6,
+ "stray": {
+  "row_lines_drawn": [
+   [
+    374,
+    381
+   ],
+   [
+    693,
+    701
+   ]
+  ],
+  "bottom_40_rows_max_cyan_pct": 1.6,
+  "top_8_rows_max_cyan_pct": 2.3,
+  "left_8_cols_max_cyan_pct": 1.8,
+  "right_8_cols_max_cyan_pct": 1.7
+ },
+ "standing_frames": [
+  "cry",
+  "windup"
+ ],
+ "standing_vs_idle_pct": {
+  "cry": 113.5,
+  "windup": 93.3
+ },
+ "alpha_pct_of_cell": {
+  "idle": 87.4,
+  "idle-b": 98.1,
+  "hurt": 77.3,
+  "cry": 99.2,
+  "kneel": 70.4,
+  "windup": 98.1,
+  "attack": 86.5,
+  "corpse": 48.7,
+  "cast-windup": 98.0,
+  "cast": 81.7
+ },
+ "haiku": {
+  "answer": "1. Yes: the cyan lines divide the sheet into cells and run edge to edge.\n2. Yes: the top row is about 377 px tall and the other two are about 318 and 313 px, so they are close to equal.\n3. Yes: every figure's feet or body sits on its cell's bottom edge.\n4. Yes: the raised hammer in the top-right cell nearly touches the top image edge, and the anvil in the top third cell nearly touches the cyan line at its right.\n5. Yes: the background is plain grey in every cell.\n6. Yes: the character is the same size in every cell, and the wide cells are wider only by design.\n7. No: there are no bursts, trails, glows, or beams, only the chains and weapons.\n8. Yes: the bottom-left figure lies flat with its eyes open and limp, which reads as dead, and the wide cells show a swinging attack followed by a second swing and drag toward the right.\n\nImage 2 readings: the skull top is at about ruler 48, which rounds to 50, and the soles are at about ruler 361, which rounds to 360.\n\n{\"skull_top\": 50, \"feet_bottom\": 360}",
+  "cli_cost_usd": 0.0019861
+ },
+ "idle_read": {
+  "skull_top_px": 50.0,
+  "feet_bottom_px": 360.0,
+  "alpha_top_px": 47,
+  "alpha_bottom_px": 373,
+  "head_vs_alpha_top_px": 3.0,
+  "feet_vs_alpha_bottom_px": -13.0,
+  "head_to_feet_pct_of_cell": 82.9,
+  "px_per_cm": 1.3191
+ },
+ "cut_scale": 1.7263,
+ "cut_frames_touching_canvas_edge": []
+}

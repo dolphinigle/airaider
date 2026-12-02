@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Cheetah-leash courtesan",
+  "rank": "normal",
+  "archetype": "Animal Master",
+  "held": [
+   "spear",
+   "cheetah"
+  ],
+  "poses": {
+   "idle": "feet apart, the spear upright in her right hand, the cheetah standing at her side on its gold chain, its shoulder at her hip, a hungry stare",
+   "hurt": "rocked back on one foot, the rose jacket torn at the sleeve, the spear tilted, the cheetah crouched and hissing at her side",
+   "cry": "feet apart, the spear raised upright to head height, the cheetah snarling at her side, both facing right",
+   "kneel": "down on one knee with the other leg folded aside, leaning on the spear planted upright, the cheetah crouched at her side, glaring right",
+   "windup": "feet apart, the gold chain slipped from the cheetah's collar, the spear held upright, the cheetah crouched to spring at her side",
+   "attack": "a step to the right, the cheetah lunging out at full reach, claws first, the spear upright in her right hand",
+   "corpse": "crumpled dead on her side, the legs folded, the eyes blank, the tail limp, the spear fallen, the cheetah lying dead curled beside her",
+   "castWindup": "feet apart, the spear pointed up toward the right, the left hand on the cheetah's collar at her hip",
+   "cast": "a lunge to the right, the spear thrust out at full reach, the cheetah leaping forward beside it"
+  }
+ }
+]

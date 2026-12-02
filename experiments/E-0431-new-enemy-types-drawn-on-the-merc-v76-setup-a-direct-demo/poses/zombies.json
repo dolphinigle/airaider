@@ -1,0 +1,21 @@
+[
+ {
+  "name": "Anvil-chain bloat",
+  "rank": "normal",
+  "archetype": "Heavyweight",
+  "held": [
+   "anvil"
+  ],
+  "poses": {
+   "idle": "bare feet planted wide, the anvil hanging on its short chain from both fists before its knees, the heavy belly sagging, the one white eye fixed right",
+   "hurt": "rocked back on its heels, the anvil swinging loose on its chain, the hide apron torn, a rot-sac split on its flank, the mouth gaping",
+   "cry": "feet planted wide, the anvil hoisted to head height on its chain in both fists, the jowls shaking in a bellow toward the right",
+   "kneel": "down on one knee, the anvil resting on the ground beside it, the chain slack in both fists, the head sunk, the eye on the right",
+   "windup": "feet planted wide, the body twisted, the anvil drawn up on its chain across the chest to the left shoulder, ready to swing",
+   "attack": "a heavy step to the right, the anvil swung round on its chain at full reach in a wide low arc, the belly swaying with it",
+   "corpse": "fallen dead on its side in a slumped heap, the anvil lying on its chain beside it, the arms limp, the eye blank",
+   "castWindup": "feet planted wide, the anvil lifted before its belly in both fists, the chain wrapped twice round one forearm, the knees bent",
+   "cast": "a stamping step to the right, the anvil slammed down to the ground at full reach on its chain, the belly lurching after it"
+  }
+ }
+]

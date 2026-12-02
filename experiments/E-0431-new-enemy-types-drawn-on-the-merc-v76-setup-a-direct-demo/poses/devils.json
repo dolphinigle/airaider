@@ -1,0 +1,21 @@
+[
+ {
+  "name": "Bellows devil",
+  "rank": "normal",
+  "archetype": "Area Damage Wizard",
+  "held": [
+   "bellows"
+  ],
+  "poses": {
+   "idle": "black hooves planted apart, the bellows held before his belly in both hands, the nozzle aimed right, the tail lashing, a savage eager leer",
+   "hurt": "rocked back on his hooves, the bellows jolted, the hide apron torn half off, soot shaken loose, a savage snarl",
+   "cry": "hooves planted wide, the bellows raised to head height in both fists, the mouth open in a savage whoop",
+   "kneel": "down on his right knee, the bellows resting on his thigh, the nozzle pointed right, the tail curled, leering right",
+   "windup": "hooves planted wide, the bellows drawn open wide across his chest in both hands, the nozzle angled right, the knees bent",
+   "attack": "a stamping step to the right, the bellows clapped shut at full reach, the nozzle thrust out toward the enemy",
+   "corpse": "sprawled dead on his back, the bellows fallen open across his chest, the tail slack, the orange eyes blank",
+   "castWindup": "hooves planted, the bellows tucked under one arm, the other hand gripping the nozzle, aiming it, the eyes narrowed",
+   "cast": "a sweeping step to the right, the bellows pumped and swung across in a wide arc at full reach, the nozzle leading"
+  }
+ }
+]

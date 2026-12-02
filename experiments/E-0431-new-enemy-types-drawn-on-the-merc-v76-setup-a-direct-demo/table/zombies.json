@@ -1,0 +1,42 @@
+[
+ {
+  "type": "Zombies",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Anvil-chain bloat",
+  "member": "plague bloats",
+  "people": false,
+  "race": "plague bloat",
+  "gender": "none",
+  "height_cm": 235,
+  "build": "hulking",
+  "body": "a huge swollen dead man, a heavy hanging belly, thick arms, grey-green flesh hung with rot-sacs along the flanks",
+  "face": "a heavy-jowled dead face, one white eye and one shut, a split lower lip, a bald scalp crusted with mould",
+  "expression": "a dull, heavy hunger",
+  "archetype_family": "devourer",
+  "twist": "was the town smith, and still swings the anvil he was chained to when they sealed the forge",
+  "personality": "swings slow and wide and walks through whatever it hits",
+  "clothing_family": "worn",
+  "clothes": "a smith's heavy hide apron, blackened and mouldering, grey wool breeches, bare feet",
+  "details": "a broken iron shackle on the right ankle, old burns on the forearms",
+  "gear": "a blacksmith's anvil on a short heavy chain held in both fists",
+  "item": "flail (anvil on a chain): the anvil",
+  "colors": [
+   [
+    "grave-mould green",
+    "#6b7a52"
+   ],
+   [
+    "hide tan",
+    "#9a7a52"
+   ],
+   [
+    "slate blue",
+    "#4a5a7a"
+   ]
+  ],
+  "look": "A terrifying, huge swollen dead smith with an anvil on a chain",
+  "tone": "fearsome",
+  "change": ""
+ }
+]
