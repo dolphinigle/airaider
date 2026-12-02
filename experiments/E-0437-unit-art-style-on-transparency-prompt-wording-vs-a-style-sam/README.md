@@ -16,6 +16,9 @@ The designer (2026-12-02): "can you try if changing the prompt for the style can
 
 Why we are asking, and what result would change our minds. Write this BEFORE running.
 
+
+The designer's plan (2026-12-02, verbatim): "first, try reverting to magenta, then try transparent, then try to see if you can make transparent as crisp as magenta with prompt change, all for the same sample mercs (like 3)". So: 3 sample mercs (set rows with a known spec, a man, a woman, a furry), each drawn (splash, then sheet) three ways: (1) magenta as E-0213 (keyed), (2) transparent as today, (3) transparent with the style fix (stronger ink/cel wording, and/or an old set splash as a style sample). Haiku compares each against the set's own art for outline boldness, flat cel colour and crispness; the designer sees the three side by side.
+
 ## Setup
 
 Exactly what was run, so someone else could rerun it: the build, scripts in this folder, prompts, models, seeds, sample size, judges.
