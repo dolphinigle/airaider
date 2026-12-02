@@ -94,6 +94,20 @@ await page.waitForTimeout(300);
 await page.screenshot({ path: join(OUT, 'art-zoom.png') });
 await page.keyboard.press('Escape'); await page.waitForTimeout(250);
 check(!(await page.locator('[data-testid="art-zoom"]').count()) && await page.locator('[data-testid="art-new"]').isVisible(), 'Esc closes the view, the card stays');
+// the splash's zoom: both splashes large, side by side, the whole view on screen
+await click('[data-testid="art-new-splash"]');
+await page.waitForSelector('[data-testid="art-zoom"]', { timeout: 3000 }).catch(() => {});
+await page.waitForTimeout(300);
+const zs = await page.evaluate(() => {
+  const d = document.querySelector('[data-testid="art-zoom"]'), b = d?.getBoundingClientRect(), imgs = [...(d?.querySelectorAll('.az-pair img') ?? [])].map(i => i.getBoundingClientRect());
+  return { at: d?.getAttribute('data-frame'), box: b && [Math.round(b.left), Math.round(b.top), Math.round(b.right), Math.round(b.bottom)], scroll: d && [d.scrollWidth > d.clientWidth + 1, d.scrollHeight > d.clientHeight + 1],
+    imgs: imgs.map(r => [Math.round(r.left), Math.round(r.top), Math.round(r.width), Math.round(r.height)]) };
+});
+const vw = page.viewportSize();
+check(zs.at === 'splash' && zs.imgs.length === 2 && zs.imgs.every(r => r[2] >= 250 && r[3] >= 300) && zs.imgs[0][0] + zs.imgs[0][2] <= zs.imgs[1][0] && !zs.scroll?.[0] && !zs.scroll?.[1]
+  && zs.box[0] >= 0 && zs.box[1] >= 0 && zs.box[2] <= vw.width && zs.box[3] <= vw.height, `the splash's zoom shows both large, side by side, no scrolling (${JSON.stringify(zs)})`);
+await page.screenshot({ path: join(OUT, 'art-zoom-splash.png') });
+await page.keyboard.press('Escape'); await page.waitForTimeout(250);
 
 // Keep new: the card shows the new set and its look
 await click('[data-testid="art-new"] button:has-text("Keep new")');

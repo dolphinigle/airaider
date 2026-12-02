@@ -242,6 +242,6 @@
 .az-pair figure { margin: 0; display: grid; gap: var(--s1); justify-items: center; font: 700 var(--t-sm) var(--body); }
 .az-pair img { display: block; width: 640px; max-width: 100%; height: auto; max-height: 64dvh; object-fit: contain; background: var(--sunk); border-radius: var(--r); }
 .az-pair.wide img { width: 1280px; max-height: 34dvh; }
-.az-pair.splash img { width: auto; height: 64dvh; }
+.az-pair.az-splash img { width: min(40vw, 48dvh); height: 64dvh; max-height: none; } /* a fixed 3:4 box (the splashes' shapes vary; contain fits each). Not .splash: styles.css's portrait rule took the images out of the view */
 .az-tabs { display: flex; flex-wrap: wrap; gap: 4px; }
 .az-tabs .btn.on { background: var(--brass); color: var(--dark); }

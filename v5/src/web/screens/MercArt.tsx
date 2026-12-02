@@ -135,7 +135,7 @@ function ArtZoom({ m, newM, at, setAt, onClose }: { m: Merc; newM: Merc; at: str
       <div ref={box} className="az" role="dialog" aria-modal="true" aria-label={`${m.name}: the new art beside the current`} tabIndex={-1} data-testid="art-zoom" data-frame={at}>
         <button type="button" className="k-ibtn sm k-plain k-x sz-x" aria-label="Close" {...tip(['Close', 'Esc'], { named: true })} onClick={onClose}><span className="k-ic" aria-hidden="true">×</span></button>
         <h3 className="az-title">{m.name}: {label} <small className="note">← → for the next</small></h3>
-        <div className={`az-pair${at === 'attack' ? ' wide' : ''}${at === 'splash' ? ' splash' : ''}`}>
+        <div className={`az-pair${at === 'attack' ? ' wide' : ''}${at === 'splash' ? ' az-splash' : ''}`}>
           <figure><img key={`o-${at}`} src={pic(m, at) ?? ''} alt={`${m.name}, current ${label}`} onError={hideBroken} /><figcaption>Now</figcaption></figure>
           <figure><img key={`n-${at}`} src={pic(newM, at) ?? ''} alt={`${m.name}, new ${label}`} data-testid="art-zoom-new" onError={hideBroken} /><figcaption>New</figcaption></figure>
         </div>
