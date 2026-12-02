@@ -14,7 +14,7 @@ import type { Anchor } from './geom';
 
 /** The art tier (1-6) of an engine tier (1-4): one more once the building's T5 upgrade is bought (D-1122). The only place this maps. */
 export const artTier = (b: Pick<BuildingState, 'tier' | 'nodes'>): number => b.tier + ((b.nodes[T5_NODE] ?? 0) > 0 ? 1 : 0);
-/** D-1103 point 893: the Entrance's art tier (the homecoming backdrop and the gatehouse): 1, plus one at each of P.hold.entranceRungs paid. */
+/** D-1103 point 894: the Entrance's art tier (the homecoming backdrop and the gatehouse): 1, plus one at each of P.hold.entranceRungs paid. */
 export const entranceTier = (s: GameState): number => 1 + P.hold.entranceRungs.filter(k => rungsPaid(s) > k).length;
 /** A key under img/hold (no extension) to its file. */
 export const holdImg = (key: string): string => `img/hold/${key}.webp`;

@@ -109,7 +109,7 @@ describe('D-1117: the scenes', () => {
 
 describe('D-1103 point 889: the homecoming at the fort\'s Entrance, over the hold\'s panorama', () => {
   const E = { wall_line: { t1: 444, t2: 429, t3: 284, t4: 286, t5: 306, t6: 326 }, pano_bottom_below_wall_px: 20 };
-  it('the Entrance in the Prestige ladder\'s tier (D-1103 point 893), over the season\'s sky and the panorama of the base\'s biome and season', () => {
+  it('the Entrance in the Prestige ladder\'s tier (D-1103 point 894), over the season\'s sky and the panorama of the base\'s biome and season', () => {
     const s = newGame({ seed: 5 });
     s.week = 20;
     s.base.prestige.rungs = P.hold.entranceRungs[1]! + 1; // T2's and T3's step rungs paid: tier 3

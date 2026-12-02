@@ -2897,5 +2897,257 @@
   "final_game_quality": 8,
   "notes": "Same layout in all six tiers: tiger cage left, birdcage centre, fish tank right, green cloth throughout. Each tier has a clear material and lighting shift (cave, warm wood, grey stone, arches, gold marble, teal crystal). T1 is dim, and T6 is the most stylised. Caged animals are part of the zoo theme, but the tigers look calm and asleep.",
   "fail": false
+ },
+ "chibi-alchemy-lab": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 8,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "All six keep the same copper alembic, fireplace, potion shelf, and table layout, so they read clearly as one Alchemy Lab. Tiers escalate from log-cabin walls (T1) to stone (T3), wood-panel (T4), marble with gold and chandelier (T5), and teal crystal magic (T6), so each is distinct. Small deviations: T2 and T5 shift the alembic and furniture slightly, and T6's glow and crystals are stylistically busier. Only the yellow T labels are text, which the user said are theirs. No faces. Style is consistent, cute, and readable at icon size.",
+  "fail": false
+ },
+ "chibi-apothecary": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Every tier reads clearly as an apothecary with the same drawer cabinet, mortar, jars, herbs, scales, and towels. The cabinet keeps its shape throughout, with color shifting from wood (T1-T4) to cream (T5) to dark steel with blue knobs (T6). Backdrops, lighting, and decor escalate clearly from log cabin to magical hall. Style is consistent. The yellow T1-T6 labels are excluded as user-added; the art has no text or faces.",
+  "fail": false
+ },
+ "chibi-armory": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Every tier shows the armory: sword-wheel emblem, armor stand, helmets, chest, banners. Materials and palette escalate clearly from log cabin to marble hall to glowing magic room. Small, dense detail may read poorly at button size. No text or faces in the art; the T1-T6 labels are excluded as instructed.",
+  "fail": false
+ },
+ "chibi-brewery": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Copper still, press, ladder, barrels, apple basket and bottle crate persist in every tier. Environment shifts from log cabin (T1) to timber (T2), stone with lanterns (T3), red banners (T4), gold marble (T5), and teal magic (T6). Only the yellow T1-T6 labels are text; the lion and gem crests are not faces.",
+  "fail": false
+ },
+ "chibi-colosseum": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 8,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "All six tiles show the same arena: central circular sand platform with railing posts, arched double doors, red banners, weapon rack, and stands at the sides. Progression is clear: T1 rough log/dirt, T2 timber-framed wood, T3 grey stone with arched windows, T4 dark wood with gold trim and red carpet, T5 white marble with gold chandeliers, T6 teal dark-magic with glowing blue accents. Layout stays consistent across tiers. Minor issues: T1 and T2 banners differ slightly in shape, and the yellow T1-T6 labels were ignored as instructed. No text, badges, or faces in the art itself.",
+  "fail": false
+ },
+ "chibi-contracts-office": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 8,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "All six show the same Contracts Office layout: central throne-like chair with red cushion, desk with scrolls and candle, bookshelf left, crates right. Progression is clear: T1 ruined log cabin with torn banner, T2 timber hall with fleur-de-lis banner, T3 stone room with lanterns, T4 gilded wood with griffin banner, T5 marble with chandeliers, T6 teal crystal-lit magic room. Chair design shifts slightly per tier but stays recognizable. No text, badges, or faces besides the user's own T1-T6 labels, which I excluded. Minor issue: the T6 desk and chair get busier, and the tier-to-tier style jumps are large, so the set reads less as one piece.",
+  "fail": false
+ },
+ "chibi-embassy": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Same layout, banners, table, chairs, chest and pitcher in all six tiers. Materials progress clearly from log cabin to stone, timber, gilded, marble, and magical blue. Art has no text or faces; only the T1-T6 labels, which the user said are theirs. Minor oddities: T1 tablecloth shape, T6 table legs.",
+  "fail": false
+ },
+ "chibi-farm": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Same rack, vegetables, sack, and crates in every tier, with the room changing from log cabin (T1) to wood frame, stone with lanterns, gold banners, marble with chandeliers, and blue magic glow (T6). Clear tier progression in a consistent cartoon style. T6 is busier, and the yellow T1-T6 labels are excluded from the art.",
+  "fail": false
+ },
+ "chibi-garden": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 8,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Fountain, flower planter, rose arch, and bench keep the same layout across all six tiers. Backdrops escalate from log cabin to timber, stone, gilded palace, and glowing magic. T1 and T2 are the closest pair. Art has no text or faces; the T1-T6 labels were excluded as instructed.",
+  "fail": false
+ },
+ "chibi-guild-hall": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 8,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Same layout in all six: banner with shield, round table, chairs, scroll board, and chest. Materials step up from log cabin (T1) to stone (T3), gilded marble (T5), and glowing blue magic (T6). T2 and T4 are the closest pair. The yellow labels are outside the art and were not counted.",
+  "fail": false
+ },
+ "chibi-hunters-lodge": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 8,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "All six show the same lodge layout: antler mount, green banner, fireplace, bow rack, herb bundles, and stool with green blanket. Tiers progress clearly from rough log/stone (T1) to brick (T2), grey stone (T3), gold-trimmed wood (T4), white marble (T5), and ice-blue magic (T6). T6's fireplace and antler coloring drift most from the base design. Yellow T labels are overlays, not art, so no text or faces are counted.",
+  "fail": false
+ },
+ "chibi-kitchen": {
+  "reads_as_the_room": 10,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 8,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "All six keep the same central arched stone hearth, hanging cauldron, shelving, and table with orange cloth, so they read clearly as one kitchen. Tiers escalate from rustic log cabin (T1) to brick (T2), blue stone with windows (T3), dark wood with orange drapes and red rug (T4), ornate white-gold hall (T5), and glowing blue magical sanctum (T6). T1-T2 are a bit similar, and T4-T5 share a fleur-de-lis motif. Clean, consistent cartoon style; no text, badges, or faces. The yellow T1-T6 labels were ignored as instructed.",
+  "fail": false
+ },
+ "chibi-laboratory": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Armillary sphere, glowing crystal orb, navy banners, and potion shelves recur in every tier. Progression runs from rough stone and timber (T1) to cream plaster (T2), lantern-lit stone (T3), dark wood with a rug (T4), marble palace (T5), and teal magical glow (T6). Yellow T-labels excluded; no in-art text or faces.",
+  "fail": false
+ },
+ "chibi-library": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "All six show the same library layout: arched bookshelf with ladder, desk with open book, lectern, stool, and candle. Materials and palette change clearly per tier: T1 log cabin, T2 timber-frame, T3 grey stone with banners, T4 dark wood with green rug, T5 gold and marble, T6 teal with glowing magic. Consistent cute illustration style. No text or faces in the art; the T1-T6 labels were excluded as yours.",
+  "fail": false
+ },
+ "chibi-market": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Same striped-awning market stall, scales, fruit cart, barrels and sacks in every tier. Backdrop and floor escalate from log cabin to timber hall, stone castle, banner-hung wood, gold palace and glowing blue chamber. Consistent cartoon style. No text or faces besides the user's T1-T6 labels.",
+  "fail": false
+ },
+ "chibi-mine": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 8,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "All six clearly show the mine: arch entrance, ore cart, sack, tools, banner, and lanterns. Layout holds across tiers, with minor shifts in cart and barrel placement and some framing differences (T4 and T6 crop slightly differently). Palette progresses clearly from wood to cream to grey stone, gold, marble, and blue crystal. The art has no text or faces; the T1-T6 labels are the user's.",
+  "fail": false
+ },
+ "chibi-museum": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 8,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "All six tiers read clearly as a museum: glass-domed crown, pedestal, display case of gold and goblets, framed flower still life, and rope stanchions. Progression runs from log cabin (T1) to timber (T2), grey stone (T3), dark gilded wood (T4), gold marble (T5), and blue magical (T6), with clear material and palette shifts. Core props hold steady across tiers, though frames and stanchions vary somewhat. No text, badges, or faces in the art; the yellow T-labels were excluded as instructed.",
+  "fail": false
+ },
+ "chibi-pasture": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 8,
+  "any_text_badges_or_faces": true,
+  "quality": 8,
+  "notes": "Hen nest box, eggs, hay, milk churn, sack and barrel persist across all six tiers. Walls, windows, lighting and floors escalate from log cabin to stone, gilded marble and magic-glow. T1 and T2 are the least distinct. Only text is the user's yellow T1-T6 labels; no faces. Hen is an animal, not a face.",
+  "fail": true
+ },
+ "chibi-salon": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 8,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Same layout in all six: purple curtain, harp on a dais, chaise at left, round table with wine and books at right. Tiers move from rustic log (T1) to timber (T2), stone (T3), gilded wood (T4), white-gold marble (T5), and teal magic (T6). Harp color and table/chair details vary slightly. Yellow T1-T6 labels excluded as requested.",
+  "fail": false
+ },
+ "chibi-shrine": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 8,
+  "tiers_distinct": 8,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "All six tiers clearly show the same shrine: central gold sunburst emblem, white/gold banners, altar with candles and lamp, side table with bottles, and chair. Progression runs from rustic log/stone (T1) to wood and plaster (T2), grey stone with lantern (T3), ornate marble with fleur-de-lis and rug (T4), gilded marble with flowers and reflective floor (T5), and magical teal glow with runes (T6). Tiers are distinct in palette and decor. Only the yellow T1-T6 labels appear, which the user said are theirs. Minor: T2 is a bit sparse and the T1 side wall art is cropped.",
+  "fail": false
+ },
+ "chibi-smithy": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 8,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "All six tiers clearly show the same smithy: stone forge with conical chimney, anvil on stump, barrel, weapon rack, and heater shield. Progression is visible: T1 rustic log walls and dirt floor, T2 warm wood and banners, T3 grey stone castle, T4 gold trim and lanterns, T5 white marble with gold, T6 teal magical glow with runes. Tiers are distinct enough for buttons, though T1 and T2 are somewhat similar at icon size. The only text is the yellow T1-T6 labels, which are the user's, so no in-art text or faces.",
+  "fail": false
+ },
+ "chibi-tailor": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Loom, pink fabric, jacket mannequin, and shelf stay consistent across tiers. Upgrades progress clearly from rough log cabin to gold palace to blue ice. Style is uniform. Mannequin is faceless. Yellow T-labels excluded as user-added.",
+  "fail": false
+ },
+ "chibi-training-ground": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 8,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "All six keep the archery target, training dummy, banner, fence, shield and rug, so the room reads clearly. Tiers escalate from log cabin to stone, timber hall, gilded marble and glowing blue magic. The dummy shifts position in T5 and the layout varies slightly, but the core set holds. No text or faces in the art; the T1-T6 labels were excluded as instructed.",
+  "fail": false
+ },
+ "chibi-training-pit": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 8,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Clear training pit in all six tiers: sandbag, rope, sand, post, and trident banner stay consistent. Tiers escalate from rough wood (T1-T2) to stone with lanterns (T3), gilded red carpet (T4), marble and gold (T5), and teal magic (T6). No text or faces in the art; the T1-T6 labels are yours. Style is clean and cohesive, with minor oddities like the sandbag hanging position.",
+  "fail": false
+ },
+ "chibi-warehouse": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 8,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "All six tiles show the same warehouse layout: wooden crane/hoist with pulley and chain, crate, sack shelves, barrel, and sack on the floor. Progression is clear: T1 rough log walls, T2 warmer plaster and wood, T3 gray stone with arched windows, T4 dark wood with red banners and rug, T5 gold-trimmed marble, T6 teal glowing magic runes and blue lights. The crane's structure stays consistent across tiers, with material and color changes only. The T1-T6 labels are excluded, as instructed. Minor note: the T3 and T6 icons are slightly busier in the background, and the small icon scale makes the fine detail hard to read.",
+  "fail": false
+ },
+ "chibi-work-yard": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 8,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Same woodpile, axe, chopping block, saw, and cart layout in all six tiers. Upgrades progress from plain log walls (T1) to stone, gilded, and blue-magic rooms (T6). T1 and T2 are the least distinct from each other. The art has no text or faces; the T1-T6 labels are overlays.",
+  "fail": false
+ },
+ "chibi-workshop": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Every tier keeps the sawmill frame, log, saw blade, workbench, crate and green cloth, so each reads as the Workshop. Palette and materials escalate clearly from rustic wood to stone, gold-trimmed wood, marble, and glowing teal crystal. Outlines and shading are consistent. The yellow T1-T6 labels were excluded as stated; the art itself has no text or faces.",
+  "fail": false
+ },
+ "chibi-zoo": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 8,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Same room layout across T1-T6: gold birdcage with macaw and two smaller parrots, tiger enclosure at left, fish tank at right, arched windows. Progression is clear: rustic log cabin (T1), timber-frame (T2), stone castle with torches and banners (T3), ornate gold hall (T4), marble palace with chandelier (T5), icy crystal/teal glow (T6). The cage keeps its shape and birds throughout, though the fish tank and tiger are small and partly cropped at the edges. Only the user's T1-T6 labels appear; no in-art text or faces.",
+  "fail": false
  }
 }

@@ -2487,5 +2487,537 @@
    "total_tokens": 2001
   },
   "cost": 0.01995
+ },
+ {
+  "at": "2026-12-02T06:22:15.864Z",
+  "id": "chibi-library",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2185,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 673
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2528
+  },
+  "cost": 0.01288
+ },
+ {
+  "at": "2026-12-02T06:22:15.872Z",
+  "id": "chibi-colosseum",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2184,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 672
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2527
+  },
+  "cost": 0.01287
+ },
+ {
+  "at": "2026-12-02T06:22:15.881Z",
+  "id": "chibi-salon",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2178,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 666
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2521
+  },
+  "cost": 0.01286
+ },
+ {
+  "at": "2026-12-02T06:22:15.896Z",
+  "id": "chibi-armory",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2176,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 664
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2519
+  },
+  "cost": 0.01285
+ },
+ {
+  "at": "2026-12-02T06:22:15.904Z",
+  "id": "chibi-museum",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2176,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 664
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2519
+  },
+  "cost": 0.01285
+ },
+ {
+  "at": "2026-12-02T06:22:15.912Z",
+  "id": "chibi-garden",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2176,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 664
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2519
+  },
+  "cost": 0.01285
+ },
+ {
+  "at": "2026-12-02T06:22:15.920Z",
+  "id": "chibi-zoo",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2205,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 693
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2548
+  },
+  "cost": 0.01293
+ },
+ {
+  "at": "2026-12-02T06:22:15.927Z",
+  "id": "chibi-guild-hall",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2179,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 667
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2522
+  },
+  "cost": 0.01286
+ },
+ {
+  "at": "2026-12-02T06:22:15.936Z",
+  "id": "chibi-farm",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2188,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 676
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2531
+  },
+  "cost": 0.01288
+ },
+ {
+  "at": "2026-12-02T06:22:15.943Z",
+  "id": "chibi-pasture",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2194,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 682
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2537
+  },
+  "cost": 0.0129
+ },
+ {
+  "at": "2026-12-02T06:22:15.951Z",
+  "id": "chibi-hunters-lodge",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2188,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 676
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2531
+  },
+  "cost": 0.01288
+ },
+ {
+  "at": "2026-12-02T06:22:15.960Z",
+  "id": "chibi-work-yard",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2181,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 669
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2524
+  },
+  "cost": 0.01287
+ },
+ {
+  "at": "2026-12-02T06:22:15.971Z",
+  "id": "chibi-mine",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2182,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 670
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2525
+  },
+  "cost": 0.01287
+ },
+ {
+  "at": "2026-12-02T06:22:15.979Z",
+  "id": "chibi-workshop",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2174,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 662
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2517
+  },
+  "cost": 0.01285
+ },
+ {
+  "at": "2026-12-02T06:22:15.986Z",
+  "id": "chibi-tailor",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2177,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 665
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2520
+  },
+  "cost": 0.01286
+ },
+ {
+  "at": "2026-12-02T06:22:15.994Z",
+  "id": "chibi-smithy",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2185,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 673
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2528
+  },
+  "cost": 0.01288
+ },
+ {
+  "at": "2026-12-02T06:22:16.002Z",
+  "id": "chibi-alchemy-lab",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2176,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 664
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2519
+  },
+  "cost": 0.01285
+ },
+ {
+  "at": "2026-12-02T06:22:16.010Z",
+  "id": "chibi-apothecary",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2188,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 676
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2531
+  },
+  "cost": 0.01288
+ },
+ {
+  "at": "2026-12-02T06:22:16.018Z",
+  "id": "chibi-kitchen",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2179,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 667
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2522
+  },
+  "cost": 0.01286
+ },
+ {
+  "at": "2026-12-02T06:22:16.026Z",
+  "id": "chibi-brewery",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2182,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 670
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2525
+  },
+  "cost": 0.01287
+ },
+ {
+  "at": "2026-12-02T06:22:16.036Z",
+  "id": "chibi-shrine",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2184,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 672
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2527
+  },
+  "cost": 0.01287
+ },
+ {
+  "at": "2026-12-02T06:22:16.047Z",
+  "id": "chibi-laboratory",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2187,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 675
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2530
+  },
+  "cost": 0.01288
+ },
+ {
+  "at": "2026-12-02T06:22:16.055Z",
+  "id": "chibi-training-ground",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2186,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 674
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2529
+  },
+  "cost": 0.01288
+ },
+ {
+  "at": "2026-12-02T06:22:16.062Z",
+  "id": "chibi-training-pit",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2185,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 673
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2528
+  },
+  "cost": 0.01288
+ },
+ {
+  "at": "2026-12-02T06:22:16.071Z",
+  "id": "chibi-market",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2179,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 667
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2522
+  },
+  "cost": 0.01286
+ },
+ {
+  "at": "2026-12-02T06:22:16.078Z",
+  "id": "chibi-contracts-office",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2189,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 677
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2532
+  },
+  "cost": 0.01289
+ },
+ {
+  "at": "2026-12-02T06:22:16.086Z",
+  "id": "chibi-warehouse",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2180,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 668
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2523
+  },
+  "cost": 0.01286
+ },
+ {
+  "at": "2026-12-02T06:22:16.093Z",
+  "id": "chibi-embassy",
+  "batch": "batch_6b0f8ce4ead0819092581d0f616124ee",
+  "usage": {
+   "input_tokens": 2176,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 664
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2519
+  },
+  "cost": 0.01285
  }
 ]

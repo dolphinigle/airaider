@@ -2,10 +2,10 @@
 id: E-0430
 title: Hold art full set: the mercenary company on Batch at medium
 date: 2026-12-01
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Do E-0428's templates, filled with every building, 48 decorations and 13 biomes and run on the Batch API at medium, give a full mercenary hold set that reads as the slice did, inside the $3.50 cap?
-verdict:
+verdict: "Yes: 159 sheets (93 rooms, 48 icon sheets, 13 panoramas, 4 decoration sheets, the empty slots) all pass Haiku with no re-roll, $2.78 of the $3.50 cap; the panoramas are softer than the rooms and kept by the designer"
 decisions: [D-1206]
 commit:
 ---
@@ -53,8 +53,9 @@ D-1103 point 850 (verbatim there): do the art and the code, all of it. D-1206 pr
 - **Batch:**
   - Stage 1 was 111 requests in 4 batches. The panoramas, decorations and empty slots landed in about 1 hour; the room sheets in 3-11 hours (OpenAI's queue).
   - Stage 2 is 48 icon sheets, submitted in two parts as their room sheets landed.
-  - Spend: $2.42 by stage 1 plus 20 icons; the last 28 icons are estimated at $0.34. The cost is $0.020 a room sheet, as estimated.
-- **Haiku checks:** 131 sheets read (93 rooms, 20 icons, 13 panoramas, 4 decoration sheets, the empty slots), for $0.10.
+  - Spend: $2.783 in all ($2.42 by stage 1 plus 20 icons, then the last 28 icons for $0.360), inside the $3.50 cap. The cost is $0.020 a room sheet, as estimated.
+- **Haiku checks:** all 159 sheets read (93 rooms, 48 icons, 13 panoramas, 4 decoration sheets, the empty slots), for about $0.12.
+  - The last 28 icon sheets read as the room 9 and quality 8. Two were flagged "text, badges or faces": the checker's own T1-T6 labels, and a hen. These are false flags, so there are no re-rolls.
   - Every room scores same room 7-9 and final quality 7-8, with floors to the bottom edge.
   - No re-roll was needed. The flags were the checker's own: its T1-T6 and S1-S4 labels read as text (the questions now say they are ours), the black shown for a transparent sky read as haze (panoramas now read on sky blue), a marble bust read as a person, and notice-board scribbles. The Torture Chamber reads as grim for its chains and restraints, which is the room's job.
 - **Panoramas:** seasons 7-10 and the same land 9-10, but most come out softer and painterly next to the rooms (outline scores 2-8). The slice's accepted panorama had crisp lines. The designer kept them: "its servicable for release" (point 869).
@@ -63,3 +64,12 @@ D-1103 point 850 (verbatim there): do the art and the code, all of it. D-1206 pr
   - 48 decorations. The cutter merged two touching trophies on sheet 1, so it now retries with a narrower join.
   - The files are under img/hold with the build plan's names.
 - **Particles (Haiku, `particles.py`):** 610 images, 2,529 sources, about $0.75. Flames, magic and wisps (tier 6), light rays, embers, water, lava and smoke. Code checks dropped the sources with no matching pixels. Bundled as img/hold/particles.json.
+
+## Verdict
+
+E-0428's templates hold at full scale. Every room, icon, panorama, decoration and empty slot of the mercenary hold passed on its first draw, at $2.78 on Batch at medium, inside the $3.50 cap. The one look gap is the panoramas, softer and more painterly than the rooms; the designer kept them for release (point 869). The set is in the game under img/hold (D-1220).
+
+## Next
+
+- A gallery page of the full set, for the designer.
+- The Entrance art (E-0434) joined the set afterwards; its particle reads are not done (the homecoming composite only).
