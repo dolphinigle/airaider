@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Lynx-keeper huntress",
+  "rank": "normal",
+  "archetype": "Animal Master",
+  "held": [
+   "spear",
+   "lynx"
+  ],
+  "poses": {
+   "idle": "feet apart, the flint spear upright in her right hand, the grey lynx crouched close at her hip, both glaring right, a predatory stare",
+   "hurt": "jolted back onto her left foot, the spear tilted, the lynx flinching at her feet, her leg-wraps torn below the knee, snarling",
+   "cry": "feet apart, the spear raised upright to head height, the lynx rearing at her hip, both with mouths open in a snarl",
+   "kneel": "down on one knee, the spear planted upright, the lynx pressed against her side, both glaring right",
+   "windup": "a low crouch on all fours beside the lynx, the spear gripped flat in her right hand, both coiled to spring",
+   "attack": "a step to the right, the flint spear swept forward to point at the foe, the lynx leaping out to the right ahead of her, claws out",
+   "corpse": "crumpled dead on her side, the spear fallen beside her, the lynx lying dead against her, both limp, eyes blank",
+   "castWindup": "feet apart, the spear held level at her waist, her left hand pointing right, the lynx crouched low at her feet",
+   "cast": "a low crouch, feet wide, the spear planted upright, her left fingers whistling at her lips, the lynx pouncing low to the right just ahead of her"
+  }
+ }
+]

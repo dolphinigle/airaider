@@ -39,12 +39,16 @@ for r, (y0, y1) in enumerate(ROWS):
     cells += [(x0, y0, x1, y1) for x0, x1 in spans]
 for name, (x0, y0, x1, y1) in zip(NAMES, cells):
     sheet, i, standing = PICK[name]; f, bh = (A if sheet == 'A' else B)[i]
-    lying = VARIANT == 'v76b' and name == 'corpse'
-    if lying: f, bh, standing = A[0][0], A[0][1], True; sheet, i = 'A', '0 lying'   # idle A at the standing scale, then turned onto its back below
+    lying = VARIANT in ('v76b', 'v76c') and name == 'corpse'
+    if lying and VARIANT == 'v76b': f, bh, standing = A[0][0], A[0][1], True; sheet, i = 'A', '0 lying'   # idle A at the standing scale, then turned onto its back below
+    ROT = 90
+    if lying and VARIANT == 'v76c':   # round 3 (point 884): a curled figure, from CORPSE="<sheet><index>,<degrees>" (default B6 turned clockwise: Haiku's pick of 8 candidates as the most curled, E-0431 round 3)
+        cs, ROT = os.environ.get('CORPSE', 'B6,-90').split(','); ROT = int(ROT); sheet, i = cs[0], int(cs[1:]); f, bh = (A if sheet == 'A' else B)[i]; standing = False
+        sheet, i = sheet, f'{i} turned {ROT}'
     fa = np.asarray(f)[..., 3] > 40; fbot = int(np.where(fa.any(1))[0].max())
     s = 0.75 * CELL_H / (fbot - hair_top(f)) if standing else (0.75 * CELL_H / (sbot - hair_top(sf))) * sbh / bh
     f2 = f.resize((max(1, round(f.width * s)), max(1, round(f.height * s))), Image.LANCZOS)
-    if lying: f2 = f2.rotate(90, expand=True)   # counter-clockwise: head to the left, face up, feet to the right
+    if lying: f2 = f2.rotate(ROT, expand=True)   # 90 = counter-clockwise: head to the left
     a = np.asarray(f2)[..., 3] > 40; ys, xs = np.where(a); wd = x1 - x0
     cxf = (xs.min() + xs.max() + 1) / 2
     px = round(x0 + (0.4 if name in WIDE else 0.5) * wd - cxf); py = (y1 - 1) - int(ys.max())   # lowest opaque row on the cell's last row
@@ -63,7 +67,7 @@ for c in range(3):
 # the short burst at each wide stand-in's rightmost point, in the stand-in's own median colour (E-0429 v76)
 A_ = np.asarray(im)
 for m in meas:
-    if m['cell'] not in WIDE or VARIANT == 'v76b': continue
+    if m['cell'] not in WIDE or VARIANT in ('v76b', 'v76c'): continue
     x0c, y0c, x1c, y1c = m['cell_box']; sub = A_[y0c:y1c, x0c:x1c, 3] > 40
     # only the stand-in: cyan lines are outside the cell box, so the alpha inside it is the figure
     ys_, xs_ = np.where(sub); xr = int(xs_.max()); yr = int(np.median(ys_[xs_ >= xr - 3]))

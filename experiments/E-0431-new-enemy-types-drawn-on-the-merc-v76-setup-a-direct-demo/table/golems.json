@@ -1,0 +1,42 @@
+[
+ {
+  "type": "Golems",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Flesh hulk",
+  "member": "flesh golems",
+  "people": false,
+  "race": "flesh golem",
+  "gender": "none",
+  "height_cm": 225,
+  "build": "hulking",
+  "body": "a huge stitched body of many men, heavily muscled, broad shoulders and a deep chest, the skin in patches of pale and tan joined by thick black stitches, iron staples at the joints",
+  "face": "a square stitched face, a heavy brow, dull yellow eyes, a flat-topped head with short black hair, two iron bolts at the neck",
+  "expression": "a dull, heavy menace",
+  "archetype_family": "abomination",
+  "twist": "was sewn from the six strongest men in the gaol and has their six tempers",
+  "personality": "walks into the squad and swings both fists like hammers",
+  "clothing_family": "worn",
+  "clothes": "heavy canvas trousers held by a wide hide belt, iron-shod boots, bare chest",
+  "details": "thick black stitching across the chest and arms, iron bolts at the neck",
+  "gear": "its own two huge stitched fists",
+  "item": "unarmed: the fists",
+  "colors": [
+   [
+    "pallid flesh",
+    "#c8a48e"
+   ],
+   [
+    "canvas brown",
+    "#6a5a44"
+   ],
+   [
+    "stitch black",
+    "#1a1818"
+   ]
+  ],
+  "look": "An attractive, heavily muscled stitched giant with iron bolts at the neck",
+  "tone": "attractive",
+  "change": ""
+ }
+]

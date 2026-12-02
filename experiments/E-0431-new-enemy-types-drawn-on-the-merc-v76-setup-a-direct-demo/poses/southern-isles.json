@@ -1,0 +1,21 @@
+[
+ {
+  "name": "Capstan-bar brawler",
+  "rank": "normal",
+  "archetype": "Heavyweight",
+  "held": [
+   "capstan bar"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the capstan bar held upright before him in both hands, its iron-studded end above his head, a greedy brutal snarl",
+   "hurt": "staggering back on his left foot, the capstan bar dropped low, the shark-tooth necklace torn loose, the rope belt still tied",
+   "cry": "feet planted wide, the capstan bar raised upright in both fists before his chest, the mouth wide in a roar",
+   "kneel": "down on his right knee, leaning on the capstan bar planted upright beside him, panting, glaring right",
+   "windup": "feet planted wide, the capstan bar drawn across his chest in both hands, its studded end up beside his left shoulder",
+   "attack": "a lunging step to the right, the capstan bar swung level in both hands at full reach, the studded end leading",
+   "corpse": "sprawled dead on his back, the capstan bar fallen across his belly, the arms limp, the eyes blank",
+   "castWindup": "feet planted wide, the capstan bar held upright before him in both hands, lifted a little off the ground, about to slam",
+   "cast": "crouched on bent knees, the capstan bar slammed end-first into the ground at arm's length to the right, both hands on it"
+  }
+ }
+]

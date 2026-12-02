@@ -14,9 +14,9 @@ const { sheetPrompt } = await import(path.join(dir('E-0401'), 'prompt.mjs'));
 const MODEL = 'gpt-image-2.5-sunburst', Q = 'medium', BUDGET = 0.60;
 // Round 2 (D-1222, ROUND=2): the v76b template (no burst, the corpse stand-in lying flat), E-0403's no-painted-effects line kept, four
 // rows copied from E-0432's tables; the pronoun and head-size fixes that round 1 made per row are applied to every row that needs them.
-const R2 = process.env.ROUND === '2';
-const STYLE_PNG = path.join(dir('E-0393'), 'style-ref.png'), TEMPLATE_PNG = path.join(here, 'templates', R2 ? 't-foe-v76b.png' : 't-foe-v76.png');
-const SLUGS = R2 ? ['zombies', 'devils', 'catfolk-bazaar', 'dragon-throne'] : ['northern-jarldom', 'elven-woods', 'orc-horde', 'celestials'];
+const R3 = process.env.ROUND === '3', R2 = process.env.ROUND === '2' || R3;   // round 3 (point 884): round 2 plus the curled cadaver
+const STYLE_PNG = path.join(dir('E-0393'), 'style-ref.png'), TEMPLATE_PNG = path.join(here, 'templates', R3 ? 't-foe-v76c.png' : R2 ? 't-foe-v76b.png' : 't-foe-v76.png');
+const SLUGS = R3 ? ['golems', 'wolfkin-tribes', 'western-kingdom', 'southern-isles'] : R2 ? ['zombies', 'devils', 'catfolk-bazaar', 'dragon-throne'] : ['northern-jarldom', 'elven-woods', 'orc-horde', 'celestials'];
 
 // E-0403 run.mjs, word for word: traits(), ownGear(), specOf() (reading this folder), promptOf().
 const traits = p => { const out = []; for (const x of (p ?? '').split(';')[0].split(',')) { const w = x.trim(); if (!w || w.split(/\s+/).length > 2) break; out.push(w); } return out.length >= 2 ? out.join(', ') : ''; };
@@ -25,6 +25,8 @@ function specOf(slug, i = 0) {
   const r = JSON.parse(fs.readFileSync(path.join(here, 'table', slug + '.json'), 'utf8'))[i];
   const p = JSON.parse(fs.readFileSync(path.join(here, 'poses', slug + '.json'), 'utf8'))[i];
   if (p.name !== r.name) throw new Error(`${slug}:${i} poses row ${p.name} is not ${r.name}`);
+  // round 3: the row's corpse keeps its details; its body posture yields to the curl (point 884)
+  if (R3) p.poses.corpse = p.poses.corpse.replace(/^(crumpled|sprawled|slumped|fallen|collapsed|lying|curled) dead (on (his|her|its) (back|side|front)|face-down|to (his|her|its) knees and folded forward|on (his|her|its) knees( and folded forward)?)( in a (narrow |heavy |small )?heap)?( with legs [a-z ]+?(?=,)| with knees bent| with legs to one side)?/, (m, v, o, x, y, z, w, pr) => `curled dead on ${pr || x || w || 'its'} side`);
   return { ...r, colors: r.colors.map(c => c[0]), clothes: r.clothes === 'none' ? undefined : r.clothes, personality: traits(r.personality), gear: ownGear(r), poses: p.poses, enemyFace: true };
 }
 const promptOf = sp => {
@@ -61,7 +63,9 @@ export function v76Prompt(slug) {
     p = p.split('a big head about a quarter of the standing height, broad body').join('big head, broad body');
     // no painted effects (D-1222), and the corpse lies flat like its stand-in (round 1: three of four corpses did not read dead)
     for (const [a, b] of [['the figures, their gear and small effects.', 'the figures and their gear.'],
-      ['a limp heap where the figure stood, no wider than the figure standing, the limbs slack, the eyes blank, the whole body inside its narrow cell', "lying flat along the cell's bottom edge like the stand-in, the whole body inside its narrow cell"]]) {
+      ['a limp heap where the figure stood, no wider than the figure standing, the limbs slack, the eyes blank, the whole body inside its narrow cell', R3
+        ? 'a lifeless cadaver like the stand-in, knees drawn up, the eyes rolled back, never closed or looking, the whole body and everything lying with it inside its narrow cell'
+        : "lying flat along the cell's bottom edge like the stand-in, the whole body inside its narrow cell"]]) {
       if (!p.includes(a)) throw new Error(`${slug}: round-2 swap does not apply: ${a.slice(0, 60)}`); p = p.split(a).join(b);
     }
   }

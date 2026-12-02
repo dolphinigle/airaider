@@ -1,0 +1,21 @@
+[
+ {
+  "name": "Sapphire-blade knight",
+  "rank": "normal",
+  "archetype": "Frontline Mage",
+  "held": [
+   "longsword"
+  ],
+  "poses": {
+   "idle": "feet apart, the longsword held point-forward in her right hand, the sapphire pommel at her waist, a proud hungry glare",
+   "hurt": "rocked back on her heels, a doublet sleeve torn, the longsword swept up across her body, teeth bared",
+   "cry": "feet planted, the longsword raised upright beside her face, her chin high, a bold ambitious shout at the right",
+   "kneel": "down on one knee, the longsword planted point-down, her hand on the sapphire pommel, glaring right",
+   "windup": "feet braced, the longsword drawn up across her body, the blued blade beside her left ear, hips turned",
+   "attack": "a rising slash to the right, the front foot stepping in, the longsword swept up diagonally at full reach",
+   "corpse": "fallen dead on her side with legs to one side, the longsword beside her limp hand, the tail of hair loose, eyes blank",
+   "castWindup": "feet planted, the longsword held upright before her face, her left hand along the flat of the blued blade",
+   "cast": "a pivot on her back foot to the right, the longsword spun in a backhand cut at full reach, the blued blade leading"
+  }
+ }
+]

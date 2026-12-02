@@ -18,6 +18,8 @@ def old_label(old):
 # round 2 (D-1222): rows from E-0432's tables, on the v76b template (no burst, a lying corpse stand-in), no painted effects
 ROWS2 = [(s, o, old_label(o)) for s, o in [('zombies', 'skeletons--heavyweight'), ('devils', 'demons--area-damage-wizard'),
                                            ('catfolk-bazaar', 'tribesmen--animal-master'), ('dragon-throne', 'dragons--area-damage-wizard')]]
+ROWS3 = [(s, o, old_label(o)) for s, o in [('golems', 'constructs--heavyweight'), ('wolfkin-tribes', 'tribesmen--animal-master'),
+                                           ('western-kingdom', 'soldiers--frontline-mage'), ('southern-isles', 'mermen--heavyweight')]]
 SCALE = 0.42  # display: frames at 2.2773 px a cm x 0.42
 
 
@@ -43,10 +45,10 @@ def esc(s): return html.escape(str(s))
 
 
 cost = json.load(open(os.path.join(HERE, 'cost.json'))) if os.path.exists(os.path.join(HERE, 'cost.json')) else []
-tmpl = Image.open(os.path.join(HERE, 'templates', 't-foe-v76.png')).convert('RGBA'); tmpl2 = Image.open(os.path.join(HERE, 'templates', 't-foe-v76b.png')).convert('RGBA')
+tmpl = Image.open(os.path.join(HERE, 'templates', 't-foe-v76.png')).convert('RGBA'); tmpl2 = Image.open(os.path.join(HERE, 'templates', 't-foe-v76b.png')).convert('RGBA'); tmpl3 = Image.open(os.path.join(HERE, 'templates', 't-foe-v76c.png')).convert('RGBA')
 choices = json.load(open(os.path.join(HERE, 'page-notes.json')))
 sections = []
-for rnd, rows_, tname in [('Round 2', ROWS2, 'v76b'), ('Round 1', ROWS, 'v76')]:
+for rnd, rows_, tname in [('Round 3', ROWS3, 'v76c'), ('Round 2', ROWS2, 'v76b'), ('Round 1', ROWS, 'v76')]:
   sections.append(f'<h2 class="round">{rnd}: the {tname} template</h2>')
   for slug, old, old_label in rows_:
     if not os.path.exists(os.path.join(HERE, 'checks', slug + '.json')): continue
@@ -106,7 +108,9 @@ summary {{ cursor: pointer; color: var(--accent); margin-top: 10px; }}
 <section><h2>The templates</h2><h3>Round 1: v76</h3><p class="muted">1280 &times; 1008 (sent at half size), three rows of 332 px, cyan separators only (no border), E-0211's stand-ins at one scale, feet on each cell bottom, a short burst at the fist in both wide cells. Measured: {esc(choices['template_measured'])}</p>
 <div class="bg"><img src="{uri(tmpl)}" alt="the v76 enemy template" class="tmpl" width="960"></div>
 <h3>Round 2: v76b</h3><p class="muted">The same, without the burst, and the corpse cell's stand-in is idle A at the same scale laid flat on its back (head left, 254 px long, on the cell bottom, 30 px clear of each side).</p>
-<div class="bg"><img src="{uri(tmpl2)}" alt="the v76b enemy template" class="tmpl" width="960"></div></section>
+<div class="bg"><img src="{uri(tmpl2)}" alt="the v76b enemy template" class="tmpl" width="960"></div>
+<h3>Round 3: v76c</h3><p class="muted">v76b with a curled corpse stand-in (D-1103 point 884): E-0211's knocked-down figure turned onto its side, knees bent, at the sheet's scale (203 &times; 191 px, 56 px clear of each side), Haiku's pick of eight candidates as the most curled.</p>
+<div class="bg"><img src="{uri(tmpl3)}" alt="the v76c enemy template" class="tmpl" width="960"></div></section>
 {''.join(sections)}
 <section><h2>Claude's choices (no record or ruling fixed these)</h2><ul>{''.join(f'<li>{esc(x)}</li>' for x in choices['choices'])}</ul></section>
 </main></body></html>"""

@@ -1,0 +1,19 @@
+[
+ {
+  "name": "Flesh hulk",
+  "rank": "normal",
+  "archetype": "Heavyweight",
+  "held": [],
+  "poses": {
+   "idle": "iron-shod boots planted wide, both stitched fists hanging at its sides, the broad chest out, the dull yellow eyes fixed right",
+   "hurt": "rocked back on its heels, both fists thrown up, a row of stitches pulled open on the chest, the head jolted aside",
+   "cry": "feet planted wide, both fists raised to head height and clenched, the chest swelled, the mouth open in a bellow",
+   "kneel": "down on one knee, one fist braced on the ground, the other raised, the stitched head lowered, the eyes fixed right",
+   "windup": "feet planted wide, the right fist drawn back upright beside its head, the left fist held before its chest",
+   "attack": "a heavy step to the right, the left fist swung up from below at full reach in a rising uppercut, the right fist cocked at its chest",
+   "corpse": "collapsed dead on its back in a heavy heap, the stitched arms limp, the bolts at the neck still, the eyes blank",
+   "castWindup": "feet planted wide, both fists raised and locked together before its chest, the shoulders hunched, the head down",
+   "cast": "a stamping step to the right, both locked fists swung down at full reach like a hammer"
+  }
+ }
+]
