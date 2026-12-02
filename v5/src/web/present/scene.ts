@@ -42,7 +42,7 @@ export const HOME = { location: locationOf('Stronghold', 'Soldiers')!, room: 'tr
 export interface HomePlace { location: Location; room: string; hour: number; weather: string; rooms?: Record<string, RoomSpec> }
 
 /**
- * D-1103 point 889: the squad comes home to the fort's Entrance (E-0434's backdrop, its tier the Prestige ladder's, entranceTier, D-1103 point 892; was the War Room's art tier, tier 1 with no War
+ * D-1103 point 889: the squad comes home to the fort's Entrance (E-0434's backdrop, its tier the Prestige ladder's, entranceTier, D-1103 point 893; was the War Room's art tier, tier 1 with no War
  * Room), drawn over the season's sky and the hold's own panorama for its biome and the current season (the strip the hold view shows),
  * the panorama's bottom 20 px under the tier's wall line (entrance.json). Still HOME's hour and weather; outdoors, footsteps on the dirt
  * and gravel of tiers 1-2 and on stone above (Claude's). No wall line read (entrance.json missing): HOME's training yard as before; the

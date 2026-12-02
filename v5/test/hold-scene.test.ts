@@ -166,7 +166,7 @@ describe('the hold scene', () => {
     expect(artTier({ tier: 2, nodes: { 'up:x': 1 } })).toBe(2);
   });
 
-  it('D-1103 point 891: painted, the gatehouse stands right of the last dirt-walk column on the ground line, in the ladder\'s tier (point 892)', () => {
+  it('D-1103 point 891: painted, the gatehouse stands right of the last dirt-walk column on the ground line, in the ladder\'s tier (point 893)', () => {
     const { frame: f, items } = scene({ gates: { t2: [1473, 796] } }, s => { s.base.prestige.rungs = P.hold.entranceRungs[0]! + 1; }), g = one(items, 'gate');
     expect(f.hw).toBe(RW * (P.hold.cols + 2));
     expect(f.hw).toBe(colX(P.hold.cols) + RW); // the right dirt-walk column's edge
@@ -187,7 +187,7 @@ describe('the hold scene', () => {
     expect(ext.rect.x + ext.rect.w).toBeGreaterThan(f.w + f.hw * 0.05);
   });
 
-  it('the gatehouse: its tier the Prestige ladder\'s (D-1103 point 892), the ?tier override; its aspect 1.8 with no size read', () => {
+  it('the gatehouse: its tier the Prestige ladder\'s (D-1103 point 893), the ?tier override; its aspect 1.8 with no size read', () => {
     const s = hold();
     expect(one(sceneOf(s, { ...O, tier: 5 }).items, 'gate').src).toBe('img/hold/entrance/gatehouse-t5.webp');
     const g = one(sceneOf(s, O).items, 'gate');
