@@ -123,6 +123,24 @@ console.log('hold jobs layer', JSON.stringify(hl));
 check(hl.n > 5 && hl.inside === hl.n, `each room with a Job carries its card, inside the room (${hl.inside}/${hl.n})`);
 check(hl.posts > 0, 'the sprites at their posts stay, behind the cards (point 918)');
 await shot('hold-layer');
+// point 932: a merc picked by a click is put down by a click outside any slot; a pan keeps it held
+{
+  const st = await page.locator('.hstage').boundingBox();
+  const wi = await page.evaluate(() => { const r0 = document.querySelector('.hstage').getBoundingClientRect(); return [...document.querySelectorAll('.jc.hold [data-testid="job-worker"]')].findIndex(e => { const r = e.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2; return x > r0.left + 20 && x < r0.right - 20 && y > r0.top + 80 && y < r0.bottom - 20 && document.elementFromPoint(x, y)?.closest('[data-testid="job-worker"]') === e; }); });
+  await page.locator('.jc.hold [data-testid="job-worker"]').nth(Math.max(0, wi)).click(); await page.waitForTimeout(250);
+  const held = () => page.locator('.jc-seat.held, [data-testid="tray-card"].held').count();
+  const empty = () => page.evaluate(() => { // an empty spot of the stage: no card, seat, door or room label under it
+    const r = document.querySelector('.hstage').getBoundingClientRect();
+    for (let y = r.top + 40; y < r.bottom - 20; y += 30) for (let x = r.left + 30; x < r.right - 30; x += 40) { const e = document.elementFromPoint(x, y); if (e && e.closest('.hstage') && !e.closest('.jc, .hui, .hlab, button, a, [data-drop]')) return { x, y }; }
+    return null;
+  });
+  const h1 = await held(), gap = await empty();
+  await page.mouse.move(gap.x, gap.y); await page.mouse.down(); await page.mouse.move(gap.x - 120, gap.y, { steps: 6 }); await page.mouse.up(); await page.waitForTimeout(300);
+  const h2 = await held();
+  const gap2 = await empty(); await page.mouse.click(gap2.x, gap2.y); await page.waitForTimeout(300);
+  const h3 = await held();
+  check(h1 === 1 && h2 === 1 && h3 === 0, `a picked merc stays held through a pan, and a click on the hold's empty space puts it down (${h1} ${h2} ${h3})`);
+}
 // drag a worker from one room's card onto another room's lit card
 const free = await page.evaluate(() => [...document.querySelectorAll('[data-testid="hold"] [data-testid="job-worker"]')].findIndex(e => { const r = e.getBoundingClientRect(); return document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)?.closest('[data-testid="job-worker"]') === e; }));
 const seat = page.locator('[data-testid="hold"] [data-testid="job-worker"]').nth(Math.max(0, free)), mover = await seat.getAttribute('data-unit');

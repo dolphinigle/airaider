@@ -258,7 +258,7 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
     return { at, it: at ? rooms.find(i => `${i.col},${i.floor}` === at) : undefined };
   };
   const click = (e: MouseEvent<HTMLDivElement>): void => {
-    if (skipClick.current) { skipClick.current = false; return; }
+    if (skipClick.current) { skipClick.current = false; e.stopPropagation(); return; } // a pan's end: not a click (a held merc stays held, point 932)
     const { it } = cellAt(e);
     if (it?.name && v.layer === 'rooms') flyTo(it);
   };

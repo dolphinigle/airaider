@@ -42,9 +42,9 @@ export function JobCard({ s, b, fit, best, look, guard }: {
   // a refused card says why, in the engine's words, on the card (never hover-only): the first seat's refusal
   const why = held && !fit ? seats.map(x => d.plans?.get(dropKey(x.at))).find(p => p && !p.ok) ?? (seats.length ? undefined : { ok: false as const, why: 'No places here yet' }) : undefined;
   const press = (e: MouseEvent): void => {
-    if (guard?.()) return;
     e.stopPropagation();
-    if (d.hold) { if (target) d.drop(target); return; }
+    if (guard?.()) return; // a pan's end
+    if (d.hold) { if (target) d.drop(target); else d.put(); return; } // point 932: a card that takes nobody puts the merc down
     pickBuilding(b.name);
   };
   const goods = k.kind === 'goods' ? k.goods.slice(0, 3).map(g => <GoodIcon key={g.good} good={g.good} />) : k.good || k.icon ? [<GoodOr key="g" good={k.good} icon={k.icon} />] : [];
@@ -72,7 +72,7 @@ export function JobCard({ s, b, fit, best, look, guard }: {
           return (
             <span key={dropKey(seat.at)} className={sc} data-testid={m ? 'job-worker' : 'job-open'} data-unit={m?.id} {...dropAttrs(d.mode?.kind === 'job' ? seat.at : null)}
               onPointerDown={m && d.mode?.kind === 'job' && !gone ? d.grab(m.id, 'job') : undefined}
-              onClick={e => { if (guard?.()) return; e.stopPropagation(); if (d.hold) d.drop(seat.at); else if (m && d.mode?.kind === 'job' && !gone) d.pick(m.id, 'job'); else pickBuilding(b.name); }}
+              onClick={e => { e.stopPropagation(); if (guard?.()) return; if (d.hold) d.drop(seat.at); else if (m && d.mode?.kind === 'job' && !gone) d.pick(m.id, 'job'); else pickBuilding(b.name); }}
               {...tip(m ? [m.name, seat.skill ? `${seat.skill} ${seat.level ?? 0}${seat.capped ? ': at its cap' : ''}` : (JOBS[b.name]?.[seat.job]?.name ?? ''), gone ? 'Away this week' : 'click or drag to move'] : ['Open place', held ? '' : 'pick a face, then click here'])}>
               {ghost ? face(held) : m ? face(m) : null}
               {ghost && fit ? <span className="jc-plus" data-testid="job-gain">+{f1(fit.gain)}</span> : null}

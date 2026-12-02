@@ -84,8 +84,14 @@ export function TrayDragProvider({ s, act, toast, children }: {
   useEffect(() => {
     if (!hold) return;
     const esc = (e: KeyboardEvent): void => { if (e.key === 'Escape') put(); };
+    // D-1103 point 932, the designer: "selecting a merc: clicking anywhere outside of slot should "close" it": a click that no slot,
+    // card or face takes (they stop it before it reaches the window) puts a picked merc down; a press that moved (a pan) is not a click
+    let at = { x: 0, y: 0 };
+    const press = (e: PointerEvent): void => { at = { x: e.clientX, y: e.clientY }; };
+    const away = (e: MouseEvent): void => { if (Math.hypot(e.clientX - at.x, e.clientY - at.y) < 6 && !(e.target as HTMLElement | null)?.closest?.('[data-drop]')) put(); };
+    if (!hold.drag) { window.addEventListener('pointerdown', press, true); window.addEventListener('click', away); }
     window.addEventListener('keydown', esc);
-    return () => window.removeEventListener('keydown', esc);
+    return () => { window.removeEventListener('keydown', esc); window.removeEventListener('pointerdown', press, true); window.removeEventListener('click', away); };
   }, [hold, put]);
 
   /** send a drop's plan; a Job drop off the Job board walks its listed door first (planned again on the live board) and back after */
