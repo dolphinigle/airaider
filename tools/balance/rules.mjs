@@ -272,10 +272,12 @@ export function checkRules(D, C, ops) {
   if (!eqJ(T.MANPOWER_LIMIT, { 1: 5, 2: 6, 3: 7, 4: 10 }) || T.MANPOWER_LIMIT_OVER !== 1 || T.MANPOWER_LIMIT_TOP !== 36 || D.prestige.manpowerBase !== 5 || D.prestige.limitAt[3] < 10 || lr.at(-1) !== 36) bad('R77', `the limit starts at ${D.prestige.manpowerBase}, ${D.prestige.limitAt[3]} at Lv 4, ${lr.at(-1)} at Lv 21`, 'MANPOWER_LIMIT');
   lr.forEach((x, i) => { if (x !== Math.round(x) || (i && x < lr[i - 1]) || (i >= 4 && x < row(i + 1).m + T.MANPOWER_LIMIT_OVER)) bad('R77', `Lv ${i + 1}: the limit row is ${x} (whole, never falling, at least the row + ${T.MANPOWER_LIMIT_OVER})`, 'MANPOWER_LIMIT_TOP'); });
   for (let L = 5; L <= T.MAX_LEVEL; L++) if (D.prestige.limitAt[L - 1] + 1e-9 < row(L).m + T.MANPOWER_LIMIT_OVER) bad('R77', `Lv ${L}: the rungs paid by its reach give ${D.prestige.limitAt[L - 1]} manpower, the row + ${T.MANPOWER_LIMIT_OVER} is ${row(L).m + T.MANPOWER_LIMIT_OVER}`, 'RUNG_WEEKS');
-  // R121 (D-1161: "1-10, 11-20, 21-30, 31-40, 41+ instead", "thrall rooms should be the same"): the rooms' and cells' bands are the designer's
-  { const want = [row(2).m, ...T.ROOM_BANDS], w = p => ops.find(o => o.path === p)?.value;
-    if (!eqJ(T.ROOM_BANDS, [10, 20, 30, 40]) || !eqJ(w('base.dormRooms'), want) || !eqJ(w('base.cells'), want)) bad('R121', `rooms ${JSON.stringify(w('base.dormRooms'))}, cells ${JSON.stringify(w('base.cells'))}: the rooms at build then the designer's bands ${JSON.stringify(want)}`, 'ROOM_BANDS (the designer\'s)');
-    if (D.roomsBought.at(-1) > T.ROOM_BANDS.at(-1)) bad('R121', `the company buys ${D.roomsBought.at(-1)} rooms, past the top band`, 'ROOM_BANDS'); }
+  // R121 (D-1103 point 930: "dorm prices go progressively up instead of on ladders"; D-1161: "thrall rooms should be the same"): room k at the
+  // key table's price at the first level whose manpower row passes the beds it adds to, so each room costs more than the one before
+  { const H = C.P.base.housing, cap = H.beds * H.band * 4, w = ops.find(o => o.path === 'base.cost.room')?.value ?? [];
+    D.roomLevels.forEach((L, k) => { if (row(L).m <= H.beds * (k + 1) || (L > 1 && row(L - 1).m > H.beds * (k + 1))) bad('R121', `room ${k + 1} at Lv ${L}: not the first row whose manpower passes ${H.beds * (k + 1)} beds`, 'the manpower row'); });
+    if (!w.length || w.some((x, k) => k && x[1] <= w[k - 1][1])) bad('R121', `the room prices ${JSON.stringify(w)} do not rise room by room`, 'the key table');
+    if (row(T.MAX_LEVEL).m > cap) bad('R121', `the company's ${row(T.MAX_LEVEL).m} manpower is past the top band's ${cap} beds`, 'base.housing'); }
   // R78: the ladder's prizes: two recruits, later recruit prizes boxes worth a week of progress where they land
   if (lo.ladder.rec !== C.P.prestige.ladder.recruitTickets || lo.boxes.some(b => b.worth !== Math.round(row(b.L).progress * T.WP_TO_GOLD))) bad('R78', `the ladder deals ${lo.ladder.rec} recruits, or a box rung is not a week of progress`, 'the ladder');
   // R87 (D-1103 points 3, 333): the ladder's reward table covers every consumable rung, once each; 18 potions (two of each star); one

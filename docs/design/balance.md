@@ -656,11 +656,11 @@ D-1179 (Claude's pick, D-1103 point 706): no building holds a relic, so the buil
 - **Check:** `R77` (10 by Lv 4; the limit row whole, never falling, at least the row + 1 from Lv 5, 36 at Lv 21; from Lv 5 the rungs paid by a level's reach give its row + 1).
 - **Status:** holds (D-1161): the plateau 9 → 10, the end 35 → 36; the rungs' manpower re-derived (rung 1 +2 → +3; the T4 rungs bring 36). The Dormitory holds 10 rooms at T1 (R121), so the limit's T1 places all have a room at the T1 price.
 
-**R121. The rooms' (and cells') price bands are the designer's: rooms 1-10 at the T1 price, 11-20 T2, 21-30 T3, 31-40 T4, past 40 the T4 price × `extraRoomGrowth` a room past it; the Prison's cells the same.** A room is a TX purchase (R122), so a band's price is its tier's TX price (the row at Lv 2 / 8 / 13 / 18). The rooms at build stay the row at Lv 2 (3, D-1144); a Dormitory (or Prison) holds its band's top until its next tier step. The rooms the company buys are the manpower row's, counted in the tier it reaches each count (so a room the row adds early in T2 pays the T1 band's price; the paper counts it at T2's, a little dear).
-- Designer: "1-10, 11-20, 21-30, 31-40, 41+ instead" and "thrall rooms should be the same" (D-1161, D-1103 point 648; replacing the reading "each tier's cap the limit at its peak").
-- **Reads:** `ROOM_BANDS` (10 / 20 / 30 / 40, the designer's); the rooms at build (the row at Lv 2); the manpower block.
-- **Check:** `R121` (`base.dormRooms` and `base.cells` written as the rooms at build then the bands; the company's rooms within the top band).
-- **Status:** holds (D-1161): rooms and cells 3 / 10 / 20 / 30 / 40 (were 3 / 8 / 18 / 27 / 34, the manpower row at Lv 2 and each peak). **To re-derive (BT-023, D-1200):** the engine now holds housing as hold slots of 4 beds (`base.housing` { beds 4, band 3, price 4 }: bands of 12 beds, each slot 4x its band's room price; 4 beds at build); `base.dormRooms` / `base.cells` are gone, so this rule's check and writes read keys that no longer exist.
+**R121. A room's (and a cell block's) price rises room by room, D-1066's way: bought room k costs the key table's price at the first level whose manpower row passes the beds it adds to; the Prison's cells the same.** Housing is hold slots of `base.housing.beds` (4) beds, one with the build (D-1200); room k (0-based) brings beds 4(k+1)+1 to 4(k+2), so it is bought at the first row whose manpower passes 4(k+1): Lv 3 / 7 / 9 / 11 / 13 / 15 / 18 / 21 (the company 5 / 10 / 14 / 18 / 21 / 25 / 29 / 34), past Lv 21 the last for every further room (D-1066). `base.cost.room` holds those rows' prices split as a tier's (R49); the engine multiplies by `base.housing.price` (4, D-1200's "multiplied by 4") and the Dormitory's first by `firstDorm` (¼, point 929). The bands of `band` (3) slots stay the tier gate (T1 12 beds, T4 48), and past the top band each room costs `extraRoomGrowth` (2) x more (D-0809 point 3); a room pays its gate tier's TX materials (R122).
+- Designer: "in general you should make so dorm prices go progressively up instead of on ladders. also it should be built from the build menu not upgrade / researhc menu" (D-1103 point 930); "thrall rooms should be the same" (D-1161, D-1103 point 648); D-1066's precedent: "the slot prices should increase each time, so when i say T1 T1 T1, should be like T1 early, T1 mid, T1 late".
+- **Reads:** the manpower row (R8), the key table's price, `base.housing`; the manpower block.
+- **Check:** `R121` (each room's level is the first row whose manpower passes its beds; the written `base.cost.room` rises room by room; the company's Lv 21 manpower within the top band's 48 beds).
+- **Status:** holds (D-1103 point 930). Not yet carried into the opening simulation and the purchase counts, which still model D-1161's one-bed rooms (`ROOM_BANDS`, `D.roomCaps`; BT-023).
 
 **R78. The ladder's prizes:** its first relic prize is a finished relic, later ones relic tickets (D-1027; D-1178: were Material tickets); its first two unit tickets are recruits and its later recruit prizes are boxes (D-1028, D-1099 point 25); a ladder box is worth one week of progress at the level where its rung lands, 1★ to 5★ (D-1099 point 23).
 - Designer: "4 yes agree" (D-1099 point 25, keeping only the first two recruit prizes); the box worth is D-1099 point 23's call (the designer's words are in D-1099).
@@ -981,7 +981,7 @@ The opening stock and gold (R24-R26), the paper walkthrough of T1 by level, by g
 | Goods left at the T1 peak | 197.7 WP | the T1 surplus column's goods on the level ledger; drawn at Lv 7 over its weeks (0.86 WP a merc-week on top of its row's goods, counted in Lv 8's threshold) |
 | Gold at the T1 peak | 75 | carried into T2: its price is pinned at its middle row, so its early levels need it (the T2 walkthrough); no separate tier-upgrade sink |
 | Manpower limit at the start | 5 | the Lv 1 row; rung 0 adds 2 |
-| Rooms (and cells) | 3 / 10 / 20 / 30 / 40 | at build (the manpower row at Lv 2), then the designer's price bands (D-1161): a copy up to 10 costs the T1 price, 11-20 T2, 21-30 T3, 31-40 T4, past 40 the T4 price x extraRoomGrowth |
+| Rooms (and cells) | Lv 3: 12 g / Lv 7: 79 g / Lv 9: 107 g / Lv 11: 144 g / Lv 13: 391 g / Lv 15: 497 g / Lv 18: 2853 g / Lv 21: 4283 g | D-1103 point 930: room k (a hold slot of 4 beds, the first with the build) at the key table's price at the first level whose manpower passes its beds, rising room by room; the last for every further room, x extraRoomGrowth a room past the top band (48 beds); x base.housing.price (4) a slot, the Dormitory's first x firstDorm |
 
 **The paper walkthrough of T1** (balance.md principle 5: a failure is reproduced here first): a company that plays the table, one row a level. Morale needs: the Mess Hall with the Library at Lv 1, then one basic need building a level (Food, Drink, Medicine, Hygiene, Clothing); the company reaches T2 on 5 of the 7 T1 goods (D-1103 point 607): Entertainment (smokeleaf) and Quarters (hides) wait for later; no linen and no herbs at the start (D-1046), so Clothing is unmet (its penalty counted in the threshold) and Medicine undrawn (no penalty) until their buildings; a company that makes no linen is short where Clothing first counts, unless it makes the Morale another way (e.g. the Mess Hall's T2 goods early: no rule forces Clothing). Early producers: the Work Yard (Athletics), the Farm (Nature) and the Hunter's Lodge (Survival), common skills every merc has.
 
@@ -1242,32 +1242,32 @@ The options and item sizes by tier (R30, R31-R33), the Morale and Terror to reac
 
 ### Manpower and rooms
 
-The company's manpower (the Core Balancing Table's row, R8) against the limit the rungs give (R77), and the price band of the room that houses the limit's last place (R121; D-1161).
+The company's manpower (the Core Balancing Table's row, R8) against the limit the rungs give (R77), and the rooms the company buys at each level with their price (R121; D-1103 point 930: rising room by room).
 
 <!-- balance:manpower:start -->
-| Lv | Tier | The company (Core Balancing Table manpower) | The limit (the rungs bring it by the level's reach) | The limit's last room: its band | That band's room price (goods WP + gold) |
+| Lv | Tier | The company (Core Balancing Table manpower) | The limit (the rungs bring it by the level's reach) | Rooms bought at this level (the beds after) | Each one's price (goods WP + gold, before x base.housing.price) |
 |---|---|---|---|---|---|
-| 1 | T1 | 3 | 5 | room 5: T1 (rooms 4-10) | 0.8 WP + 15 gold |
-| 2 | T1 | 3 | 6 | room 6: T1 (rooms 4-10) | 0.8 WP + 15 gold |
-| 3 | T1 | 5 | 7 | room 7: T1 (rooms 4-10) | 0.8 WP + 15 gold |
-| 4 | T1 | 6 | 10 | room 10: T1 (rooms 4-10) | 0.8 WP + 15 gold |
-| 5 | T1 | 7 | 10 | room 10: T1 (rooms 4-10) | 0.8 WP + 15 gold |
-| 6 | T1 | 8 | 10 | room 10: T1 (rooms 4-10) | 0.8 WP + 15 gold |
-| 7 | T2 | 10 | 11 | room 11: T2 (rooms 11-20) | 4.4 WP + 87 gold |
-| 8 | T2 | 12 | 13 | room 13: T2 (rooms 11-20) | 4.4 WP + 87 gold |
-| 9 | T2 | 14 | 15 | room 15: T2 (rooms 11-20) | 4.4 WP + 87 gold |
-| 10 | T2 | 16 | 17 | room 17: T2 (rooms 11-20) | 4.4 WP + 87 gold |
-| 11 | T2 | 18 | 19 | room 19: T2 (rooms 11-20) | 4.4 WP + 87 gold |
-| 12 | T3 | 19 | 20 | room 20: T2 (rooms 11-20) | 4.4 WP + 87 gold |
-| 13 | T3 | 21 | 22 | room 22: T3 (rooms 21-30) | 17.5 WP + 349 gold |
-| 14 | T3 | 23 | 24 | room 24: T3 (rooms 21-30) | 17.5 WP + 349 gold |
-| 15 | T3 | 25 | 26 | room 26: T3 (rooms 21-30) | 17.5 WP + 349 gold |
-| 16 | T3 | 27 | 28 | room 28: T3 (rooms 21-30) | 17.5 WP + 349 gold |
-| 17 | T4 | 28 | 30 | room 30: T3 (rooms 21-30) | 17.5 WP + 349 gold |
-| 18 | T4 | 29 | 31 | room 31: T4 (rooms 31-40) | 122.8 WP + 2456 gold |
-| 19 | T4 | 30 | 33 | room 33: T4 (rooms 31-40) | 122.8 WP + 2456 gold |
-| 20 | T4 | 32 | 34 | room 34: T4 (rooms 31-40) | 122.8 WP + 2456 gold |
-| 21 | T4 | 34 | 36 | room 36: T4 (rooms 31-40) | 122.8 WP + 2456 gold |
+| 1 | T1 | 3 | 5 | - | - |
+| 2 | T1 | 3 | 6 | - | - |
+| 3 | T1 | 5 | 7 | room 1 (8 beds) | 0.6 WP + 12 gold |
+| 4 | T1 | 6 | 10 | - | - |
+| 5 | T1 | 7 | 10 | - | - |
+| 6 | T1 | 8 | 10 | - | - |
+| 7 | T2 | 10 | 11 | room 2 (12 beds) | 4 WP + 79 gold |
+| 8 | T2 | 12 | 13 | - | - |
+| 9 | T2 | 14 | 15 | room 3 (16 beds) | 5.4 WP + 107 gold |
+| 10 | T2 | 16 | 17 | - | - |
+| 11 | T2 | 18 | 19 | room 4 (20 beds) | 7.2 WP + 144 gold |
+| 12 | T3 | 19 | 20 | - | - |
+| 13 | T3 | 21 | 22 | room 5 (24 beds) | 19.6 WP + 391 gold |
+| 14 | T3 | 23 | 24 | - | - |
+| 15 | T3 | 25 | 26 | room 6 (28 beds) | 24.9 WP + 497 gold |
+| 16 | T3 | 27 | 28 | - | - |
+| 17 | T4 | 28 | 30 | - | - |
+| 18 | T4 | 29 | 31 | room 7 (32 beds) | 142.7 WP + 2853 gold |
+| 19 | T4 | 30 | 33 | - | - |
+| 20 | T4 | 32 | 34 | - | - |
+| 21 | T4 | 34 | 36 | room 8 (36 beds) | 214.1 WP + 4283 gold |
 <!-- balance:manpower:end -->
 
 ### Prestige and time

@@ -312,6 +312,8 @@ export const P = {
       tierStep: [[1.1, 23], [7.2, 144], [28.1, 561]], // balance-numbers.md "prices": D-1103 point 620: a tier step at its tier's peak row's price (Lv 6 / 11 / 16), between the tier prices (index 0: the T1 -> T2 step); was [[1.1, 23], [7.2, 144], [28.2, 565]]
       // D-1066: an unlimited Job's slot copy k (see base.slotCopyTiers): the key table's price at Lv 2 / 3 / 6 / 7 / 11 / 12 / 16 / 17 / 21
       slotCopy: [[0.2, 3], [0.6, 12], [1.1, 23], [4, 79], [7.2, 144], [17.1, 342], [28.1, 561], [120.9, 2418], [214.1, 4283]] as [number, number][], // balance-numbers.md "prices": D-1066 ("T1 early, T1 mid, T1 late, ..."): the key table's price at Lv 1 / 3 / 6 / 7 / 11 / 12 / 16 / 17 / 21 ([WP of materials, gold], split as a tier's price)
+      // D-1103 point 930 ("dorm prices go progressively up instead of on ladders"): room k of the Dormitory or Prison (base.housing), D-1066's way
+      room: [[0.6, 12], [4, 79], [5.4, 107], [7.2, 144], [19.6, 391], [24.9, 497], [142.7, 2853], [214.1, 4283]] as [number, number][], // balance-numbers.md "manpower": D-1103 point 930 ("dorm prices go progressively up instead of on ladders", D-1066's way): room k (a hold slot of base.housing.beds) at the key table's price at the level the manpower row first passes its beds, Lv 3 / 7 / 9 / 11 / 13 / 15 / 18 / 21, the last for every further room ([WP of materials, gold], split as a tier's price; x base.housing.price)
       slot: [[0.6, 12], [5.4, 107], [21.8, 437], [164.7, 3293]], // balance-numbers.md "prices": one price a tier, the key table's at the tier's middle row (a worker slot keeps its own ladder, D-1066, D-1165); was [[0.6, 12], [5.4, 108], [21.8, 437], [164.7, 3293]]
     } as Record<string, [number, number][]>,
     // D-1136 (FT-048): the build materials moved to the page (production-chains DEFAULT.materialLines, data costMaterials): by line and half-tier (D-1165), every one required
@@ -368,10 +370,11 @@ export const P = {
       // walled weeks 5–13 while 472 g sat idle until the Market came in week 13)
     } as Record<string, number>,
     // D-1200 (D-1103 point 830, BT-023): housing is hold slots of beds: a Dormitory (Prison) slot holds `beds` beds (cells); the
-    // building comes with one slot; another slot costs `price` x the room price of its band (the designer: "roughly the same as the current
-    // \"build new room\" multiplied by 4"), the bands every `band` slots (12 beds, "ceiling" it), each band opened by the next tier step:
-    // T1 holds 12 beds, T4 48; past that each slot costs extraRoomGrowth x more. Claude's numbers (4 beds, a band of 3 slots), paper to re-derive
-    // (BT-023); was dormRooms and cells [3, 10, 20, 30, 40] (D-1161: rooms at build, then the bands of ten)
+    // building comes with one slot; another slot costs `price` x a room's price (the designer: "roughly the same as the current
+    // \"build new room\" multiplied by 4"); D-1103 point 930: a room's price rises room by room (cost.room, was the band's one price);
+    // the bands every `band` slots (12 beds, "ceiling" it) are the tier gate, each band opened by the next tier step: T1 holds 12 beds,
+    // T4 48; past that each slot costs extraRoomGrowth x more. Claude's numbers (4 beds, a band of 3 slots); was dormRooms and cells
+    // [3, 10, 20, 30, 40] (D-1161: rooms at build, then the bands of ten)
     housing: { beds: 4, band: 3, price: 4, firstDorm: 0.25 }, // firstDorm: D-1103 point 929: the Dormitory's first room bought costs a quarter ("the first dormiotyr purchase should be discounted to 1/4th the current price")
     relicModByStar: [0.028, 0.063, 0.111, 0.174, 0.25], // balance-numbers.md "effectiveness": a relic's share by star (1 to 5★), on the unit holding it (D-1179: no building holds one): the quadratic through the anchors' relics' share / relics (D-1046); was [0.047, 0.101, 0.179, 0.279, 0.402]
   },

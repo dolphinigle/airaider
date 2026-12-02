@@ -29,6 +29,10 @@ function effectChip(name: string): ReactNode {
   return <Chip size="sm" icon={skill ? <SkillIcon skill={skill} /> : RESOURCE_GLYPH.work} tip={t} />;
 }
 
+/** D-1103 point 930: the build menu's button for a standing Dormitory's (Prison's) next room. */
+const roomWord = (name: string): string => (name === 'Dormitory' ? 'Another room' : 'Another cell block');
+const cap = (t: string): string => t.charAt(0).toUpperCase() + t.slice(1);
+
 /** A building's picture at its first step, grey until built (its glyph while the art is missing). */
 function MenuArt({ name, grey }: { name: string; grey: boolean }) {
   const src = buildingImg(name, 1), [bad, setBad] = useState('');
@@ -120,7 +124,7 @@ function treeLayout(sectors: BuildSector[], W = 1146, H = 640): { at: Map<string
 const scaleOf = (w: number, h: number): number => Math.max(0.8, Math.min(1, Math.sqrt((w * h) / (1146 * 640))));
 
 /** The node's one mark: ▲N a built building's buys ready, 🔨 can build now, a red coin short, 🔒 behind its parent. */
-const nodeMark = (c: BuildCard): ReactNode => (c.built ? (c.ready ? <b className="bt-up">▲{c.ready}</b> : null)
+const nodeMark = (c: BuildCard): ReactNode => (c.built ? (c.room && c.state === 'ready' ? <b className="bt-mk ready">🔨</b> : c.ready ? <b className="bt-up">▲{c.ready}</b> : null) // D-1103 point 930: another room can be built
   : c.state === 'ready' ? <b className="bt-mk ready">🔨</b> : c.state === 'short' ? <b className="bt-mk short">🪙</b> : <b className="bt-mk lock">🔒</b>);
 
 /**
@@ -156,12 +160,12 @@ export function BuildMenu({ s, cs, send, open, at: slot, onClose, onPick }: Pick
   const node = ({ c, sec }: { c: BuildCard; sec: BuildSector }, style?: { left: string; top: string }) => (
     <button key={c.building} type="button" className={`bt-node st-${c.state}${c.built ? ' built' : ''}${picked?.c.building === c.building ? ' on' : ''}`} style={{ ...style, ['--tone' as string]: SECTOR_TONE[sec.name] }}
       data-testid={`${c.built ? 'built' : c.state === 'locked' ? 'later' : 'build'}-${c.building}`} data-state={c.state} aria-pressed={picked?.c.building === c.building}
-      onClick={() => setSel(c.building)} onDoubleClick={() => go(c.building)} {...tip([c.building, c.line, c.built ? null : c.gate ?? c.why[0] ?? null], { named: true })}>
+      onClick={() => setSel(c.building)} onDoubleClick={() => go(c.building)} {...tip([c.building, c.line, c.room ? `${c.room}: ${c.gate ?? c.why[0] ?? 'can be built'}` : c.built ? null : c.gate ?? c.why[0] ?? null], { named: true })}>
       <span className="bt-pic"><MenuArt name={c.building} grey={!c.built} />{nodeMark(c)}</span>
       <span className="bt-name">{c.building}</span>
     </button>
   );
-  const p = picked?.c, here = p && slot && !p.built ? placeWhy(p.building, slot) : ''; // D-1200: the slot's own rule (Farm on the ground, the Mine below)
+  const p = picked?.c, here = p && slot && (!p.built || p.room) ? placeWhy(p.building, slot) : ''; // D-1200: the slot's own rule (Farm on the ground, the Mine below); D-1103 point 930: another room too
   const b = p?.choice && !here ? byId(cs, p.choice) : undefined, tu = p?.topUp && !here ? byId(cs, p.topUp.choice) : undefined;
   return (
     <Modal open={open} onClose={onClose} title={slot ? 'Which building goes here?' : 'Which building do you want to build?'} icon="🔨" wide testid="build">
@@ -195,9 +199,11 @@ export function BuildMenu({ s, cs, send, open, at: slot, onClose, onPick }: Pick
             <span className="bt-beff">{effectChip(p.building)} <span className="bt-bline">{p.line}{p.recipeLine ? ` · ${p.recipeLine}` : ''}</span></span>
           </div>
           <div className="bt-bbuy">
-            {p.built ? <span className="bt-bstate ok">✓ Built{p.ready ? ` · ▲${p.ready} upgrades ready` : ''}</span>
-              : b ? <ChoiceBtn c={b} send={pick} kind="go bm-btn">🔨 Build <Cost items={p.chips} size="sm" /></ChoiceBtn>
-                : here ? <><button type="button" className="btn go bm-btn" disabled data-testid="build-here-no">🔨 Build</button><span className="bt-bwhy" data-testid="build-here-why">{p.building} {here}</span></>
+            {p.built && <span className="bt-bstate ok">✓ Built{p.ready ? ` · ▲${p.ready} upgrades ready` : ''}</span>}
+            {/* D-1103 point 930 (the designer: "it should be built from the build menu"): a standing Dormitory or Prison builds another room here */}
+            {p.built && !p.room ? null
+              : b ? <ChoiceBtn c={b} send={pick} kind="go bm-btn" title={p.room ? cap(p.room) : undefined}>🔨 {p.room ? roomWord(p.building) : 'Build'} <Cost items={p.chips} size="sm" /></ChoiceBtn>
+                : here ? <><button type="button" className="btn go bm-btn" disabled data-testid="build-here-no">🔨 {p.room ? roomWord(p.building) : 'Build'}</button><span className="bt-bwhy" data-testid="build-here-why">{p.building} {here}</span></>
                 : <><Cost items={p.chips} size="sm" /><span className="bt-bwhy">{(p.gate ? [p.gate.charAt(0).toUpperCase() + p.gate.slice(1)] : p.why).join(' · ')}</span></>}
             {tu && p.topUp && <ChoiceBtn c={tu} send={pick} kind="small topup-btn" title="Buy & build"
               more={['Buys the missing goods at the stall first:', p.topUp.text, `then builds it (${p.topUp.gold} g at the stall on top of its price)`]}>🛒 Buy & build +{p.topUp.gold} g</ChoiceBtn>}{/* D-1157: short only of stall goods */}

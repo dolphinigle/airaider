@@ -21,7 +21,7 @@ import { AUTO_NODE, BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, placeName, N
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, lessonsFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, accessView, goodAccess, holdNobody, setGoodAccess, goodLevel, hasAccess, healFeeText, levelCap, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
 import { figText, toggleCap, toggleLevel, toggleText } from './wp';
-import { PORTIONS_NAME, buildTier as nodeBuildTier, isDread, itemDrawShare, itemPoints } from './tree';
+import { PORTIONS_NAME, PRISON, buildTier as nodeBuildTier, isDread, itemDrawShare, itemPoints, placeBuyName } from './tree';
 import { NEED_BUILDING, needName } from '../data';
 import { buildingWp, staffOf, workerWp, wpCtx } from './wp';
 import { AUTO_NEXT, autoNodeReady, autoOn, boostMods, lastGood, skipWords, startTiles, tileGood, tileKeys, tileLabel, tilePrice, tileRecipe } from './tiles';
@@ -124,7 +124,7 @@ export function topUpFor(s: GameState, building: string, node?: string): { cost:
   const st = nodeState(s, b, n);
   if (st.gate || !st.blocked) return null;
   const t = stallTopUp(s, st.cost);
-  return t ? { cost: st.cost, topUp: t, what: `${building}: ${nodeLabel(b, n, st.copies)}`, label: `upgrade ${building}: ${buyLabel(b, n, st.copies)}` } : null;
+  return t ? { cost: st.cost, topUp: t, what: `${building}: ${nodeLabel(b, n, st.copies)}`, label: n.kind === 'room' ? roomBuyText(b, n) : `upgrade ${building}: ${buyLabel(b, n, st.copies)}` } : null;
 }
 /** D-1157: the buy-and-upgrade choice beside a short buy (`id`: the plain choice's id + "buy"), or [] when topUpFor finds none. */
 function topUpChoice(s: GameState, id: string, building: string, node?: string): Choice[] {
@@ -132,7 +132,7 @@ function topUpChoice(s: GameState, id: string, building: string, node?: string):
   if (!v) return [];
   const t = v.topUp, goods = t.goods.map(x => ({ good: x.good, units: x.units, gold: x.gold }));
   return [{
-    id: `${id}buy`, label: `Buy ${topUpGoodsText(t)} (${t.gold} g) and ${v.label} (${costText(v.cost)})`, group: node == null ? 'build' : 'upgrade',
+    id: `${id}buy`, label: `Buy ${topUpGoodsText(t)} (${t.gold} g) and ${v.label} (${costText(v.cost)})`, group: node == null || node === ROOM_NODE ? 'build' : 'upgrade',
     cmd: node == null ? { t: 'buyAndUpgrade', building } : { t: 'buyAndUpgrade', building, node },
     preview: { ...v.cost, stallGold: t.gold, goods, freeAfter: prestigeFree(s) - v.cost.prestige },
   }];
@@ -254,7 +254,8 @@ export function housingFull(s: GameState, kind: 'room' | 'cell'): string {
   const blocked = b && n ? nodeState(s, b, n).blocked : null;
   const tier = blocked?.match(/^opens at T(\d)/)?.[1];
   // D-1200: housing grows by hold slots of beds (cells)
-  const step = !b ? `build the ${name}` : tier ? `the next ${what} opens at ${name} Tier ${tier}` : blocked === OPEN_SLOT ? `open a slot in the hold, then add another ${what} at the ${name}` : `add another ${what} at the ${name}`;
+  // D-1103 point 930: another room is built from the build menu
+  const step = !b ? `build the ${name}` : tier ? `the next ${what} opens at ${name} Tier ${tier}` : blocked === OPEN_SLOT ? `open a slot in the hold, then build another ${what} from the build menu` : `build another ${what} from the build menu`;
   return kind === 'room' ? `No free Dormitory bed: ${step}; or dismiss a merc (its card) to hire.` : `No free cell: ${step}; or sell a thrall (Market) or send one back to the pens (Pens).`; // D-0857: a thrall comes only from the Warden breaking a captive
 }
 
@@ -300,7 +301,7 @@ export function baseChoices(s: GameState): Choice[] {
   if (s.phase !== 'plan') return [];
   const sc = s.screen;
   switch (sc.name) {
-    case 'base': return [...buildChoices(s), ...openChoices(s), ...upgradeDoors(s)];
+    case 'base': return [...buildChoices(s), ...roomChoices(s), ...openChoices(s), ...upgradeDoors(s)];
     // D-1192 (D-1103 points 778, 796): one building's own upgrade screen (its id): its build while it stands not, else its tree's buys,
     // its gold levels, its Prestige entries' switches and its card; Auto tiles on a production building's
     case 'research': return sc.id && BUILDINGS[sc.id] ? upgradeChoices(s, sc.id) : [];
@@ -309,7 +310,6 @@ export function baseChoices(s: GameState): Choice[] {
     case 'pens': return s.base.buildings[PIT] && !s.screen.id ? [...trainingChoices(s), ...assignFor(s, s.base.buildings[PIT]!, allUnits(s)), ...unassignFor(s, [s.base.buildings[PIT]!])] : trainingChoices(s);
     case 'jobs': return jobsChoices(s);
     case 'training': return s.base.buildings[TRAINING] && !s.screen.id ? [...trainingChoices(s), ...assignFor(s, s.base.buildings[TRAINING]!, allUnits(s)), ...unassignFor(s, [s.base.buildings[TRAINING]!])] : trainingChoices(s);
-    case 'dorm': case 'cells': return housingChoices(s, sc.name === 'dorm' ? 'Dormitory' : 'Prison');
     // D-1179 (D-1103 point 703): every relic action happens on the Relic menu, once the Reliquary stands
     case 'relics': return relicChoices(s);
     case 'needs': return needsChoices(s, sc.id);
@@ -325,6 +325,23 @@ function buildChoices(s: GameState, only?: string): Choice[] {
     if (shortOf(s, cost).length) return topUpChoice(s, buildId(name), name); // D-1157: short only of stall goods
     // ids stable across builds: the building's place in the ledger (E-0039 playtest r3)
     return [{ id: buildId(name), label: `Build ${name} (${costText(cost)}${jobHint(name)})`, group: 'build', cmd: { t: 'build', building: name }, preview: { ...cost, freeAfter: prestigeFree(s) - cost.prestige } }];
+  });
+}
+/** D-1103 point 930 (the designer: "it should be built from the build menu not upgrade / researhc menu"): a standing Dormitory's (Prison's)
+ *  next room is bought from the build menu, under the building's build id (bd<n>, free once it stands; its stall top-up bd<n>buy); the
+ *  room node stays the building's tree data (its copies, nodeCost, nodeState) but no upgrade screen lists it. */
+export const ROOM_NODE = 'room';
+export const HOUSING_NAMES: readonly string[] = ['Dormitory', PRISON];
+/** The room buy in words, both UIs: "build another room at the Dormitory (+4 beds)". */
+export const roomBuyText = (b: BuildingState, n: NodeDef): string => `build ${placeBuyName(b.name, n.id)} at the ${b.name} (+${P.base.housing.beds} ${bedWord(b.name)})`;
+function roomChoices(s: GameState): Choice[] {
+  return HOUSING_NAMES.flatMap(name => {
+    const b = s.base.buildings[name], n = treeOf(name).find(x => x.id === ROOM_NODE);
+    if (!b || !n) return [];
+    const st = nodeState(s, b, n);
+    if (st.blocked) return st.gate ? [] : topUpChoice(s, buildId(name), name, n.id); // D-1157: short only of stall goods
+    const t = roomBuyText(b, n);
+    return [{ id: buildId(name), label: `${t.charAt(0).toUpperCase()}${t.slice(1)} (${costText(st.cost, s)})`, group: 'build', cmd: { t: 'buy', building: name, node: n.id }, preview: { ...st.cost, freeAfter: prestigeFree(s) - st.cost.prestige } }];
   });
 }
 /** D-1200: each slot that can be opened now and paid for: dig below ground, frame above (ids ho<column 1-5>_<floor>, m for a minus sign: ho2_m1). */
@@ -379,6 +396,7 @@ function treeBuyChoices(s: GameState, name: string): Choice[] {
   if (!b) return out;
   const act = activeNodes(s, b);
   treeOf(name).forEach((n, i) => {
+    if (n.kind === 'room') return; // D-1103 point 930: built from the build menu (roomChoices)
     const st = nodeState(s, b, n, act);
     if (!st.blocked) out.push({ id: buyId(name, i), label: `Buy ${name}: ${buyLabel(b, n, st.copies)} (${costText(st.cost, s)})`, group: 'upgrade', cmd: { t: 'buy', building: name, node: n.id }, preview: { ...st.cost, freeAfter: prestigeFree(s) - st.cost.prestige } });
     else if (!st.gate) out.push(...topUpChoice(s, buyId(name, i), name, n.id)); // D-1157
@@ -600,14 +618,6 @@ export function relicChoices(s: GameState): Choice[] {
   return out;
 }
 
-function housingChoices(s: GameState, name: string): Choice[] {
-  const h = s.base.buildings[name];
-  if (!h) return [];
-  const out: Choice[] = [], room = treeOf(name).find(n => n.kind === 'room')!;
-  const st = nodeState(s, h, room);
-  if (!st.blocked) out.push({ id: 'up1', label: `Buy ${nodeLabel(h, room, st.copies)} (${costText(st.cost)})`, group: 'upgrade', cmd: { t: 'buy', building: name, node: room.id }, preview: { ...st.cost } });
-  return out;
-}
 
 /** D-0931: what a good draws and gives at a spending level, for both UIs: "0.03 fish a merc-week for 3 points". */
 export const levelText = (need: string, good: string, level: number): string => {

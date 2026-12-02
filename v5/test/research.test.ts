@@ -217,8 +217,10 @@ describe('the build menu (D-1192; D-1103 point 797: a tree, each sector a specia
     expect(m.flatMap(l => l.cards.map(c => c.building)).sort()).toEqual([...LANE_BUILDINGS].sort());
     for (const c of m.flatMap(l => l.cards)) {
       expect(cs.find(x => x.id === c.door)?.cmd, c.building).toEqual({ t: 'open', screen: 'research', id: c.building });
-      if (c.choice) expect(cs.find(x => x.id === c.choice)?.cmd, c.building).toEqual({ t: 'build', building: c.building });
-      if (c.built) expect(c.chips).toEqual([]);
+      // D-1103 point 930: a standing Dormitory's (Prison's) card builds another room under its build id
+      if (c.choice) expect(cs.find(x => x.id === c.choice)?.cmd, c.building).toEqual(c.room ? { t: 'buy', building: c.building, node: 'room' } : { t: 'build', building: c.building });
+      if (c.built && !c.room) expect(c.chips).toEqual([]);
+      else if (c.room) expect(c.chips.some(x => x.kind === 'gold'), c.building).toBe(true);
       else expect(c.chips.some(x => x.kind === 'prestige') || s.base.research.includes(c.building), c.building).toBe(true); // its research's Prestige on the card
     }
     expect(m.flatMap(l => l.cards).find(c => c.building === 'Shrine')!).toMatchObject({ state: 'locked', gate: 'after the Kitchen' });

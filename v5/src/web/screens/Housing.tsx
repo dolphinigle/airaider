@@ -2,17 +2,17 @@
 // room or cell. Each tile is its occupant's PortraitCard over the room's placeholder art (the emoji stripe until the room sheet
 // ships, D-0318), with the level badge, the Morale (Terror) gauge from levelGate with the next level's tick and this week's ghost,
 // and ⤒ when the level-up is listed; a press opens the unit (through listed choices: back, the Roster door, its open). D-1179: each
-// bed shows its unit's relic read only (a press opens the Relic menu on it, once the Reliquary stands; no room or cell relic slot). The "+ room" / "+ cell block" tile buys the
-// next one here (the designer, 2026-11-20: PlaceBuys, the listed buy with its price, or why not now) and links to Research (🌳), which keeps it too. The cells add the thralls' three need chips
+// bed shows its unit's relic read only (a press opens the Relic menu on it, once the Reliquary stands; no room or cell relic slot). The "+ room" / "+ cell block" tile shows the
+// next one's price and where it is built (D-1103 point 930: the build menu, no longer here or on its upgrades), and links to Research (🌳). The cells add the thralls' three need chips
 // (dreadStatus), each opening its building, the Control line (the Torture Chamber) and the door to the pens (D-1063: the Prison's). Every press is a listed choice or a walk through listed choices.
 
 import type { Choice, Merc } from '../../engine/types';
-import { NEED_GLYPH, P, TORTURE, activeNodes, choices, controlView, dreadStatus, housingCap, levelGate, limitLines, nodeState, pastCapText, penCap, treeOf } from '../../engine/index';
+import { NEED_GLYPH, P, TORTURE, choices, controlView, dreadStatus, housingCap, levelGate, limitLines, pastCapText, penCap, roomBuy } from '../../engine/index';
 import { BUILDINGS } from '../../engine/data';
 import { byId, findChoice } from '../look';
 import { walkToResearch } from '../researchView';
-import { Chip, IconBtn, PortraitCard, ScreenHead, Slot, tip, type BadgeSpec } from '../kit';
-import { PlaceBuys, Rest, UnitRelic, unitOf } from './parts';
+import { Chip, Cost, IconBtn, PortraitCard, ScreenHead, Slot, tip, type BadgeSpec } from '../kit';
+import { Rest, UnitRelic, unitOf } from './parts';
 import type { ScreenProps } from './props';
 import './housing.css';
 
@@ -54,12 +54,12 @@ export function Housing({ s, cs, send, act }: ScreenProps) {
   const dorm = s.screen.name === 'dorm', name = dorm ? 'Dormitory' : 'Prison', h = s.base.buildings[name];
   const Kind = dorm ? 'Bed' : 'Cell', Room = dorm ? 'room' : 'cell block', icon = dorm ? '🛏️' : '⛓️'; // D-1200: a slot of the hold holds P.base.housing.beds
   if (!h) return <section className="screen hs"><ScreenHead title={name} cs={cs} send={send} /><p className="note">🔒 Not built yet</p></section>;
-  const act0 = activeNodes(s, h), node = treeOf(name).find(n => n.kind === 'room'), st = node ? nodeState(s, h, node, act0) : null;
+  const rb = roomBuy(s, name); // D-1103 point 930: the next room, built from the build menu
   const cap = housingCap(s, name);
   const used = h.rooms.filter(r => r.occupant).length, full = used >= h.rooms.length;
   const up = byId(cs, 'research'); // D-1192: the grid lists its own upgrade screen's door
   const research = up ? () => send(up) : undefined;
-  const maxed = st?.blocked === 'maxed';
+  const maxed = rb?.state === 'owned';
   return (
     <section className="screen hs">
       <ScreenHead title={name} cs={cs} send={send} right={
@@ -83,9 +83,9 @@ export function Housing({ s, cs, send, act }: ScreenProps) {
       <div className="grid rooms hs-grid">
         {h.rooms.map((r, i) => <Bed key={i} s={s} cs={cs} send={send} act={act} m={r.occupant ? unitOf(s, r.occupant) : undefined} index={i} dorm={dorm} />)}
         <div className="hs-bed hs-add" data-testid="room-next">
-          <span className="hs-plus" {...tip([`Another ${Room}`, `${P.base.housing.beds} more ${Kind.toLowerCase()}s in a new slot of the hold`, st?.blocked ? stepWords(st.blocked) : 'buy it here or on its upgrades (🌳)'])}>+ {Room} ({P.base.housing.beds} {Kind.toLowerCase()}s)</span>
+          <span className="hs-plus" {...tip([`Another ${Room}`, `${P.base.housing.beds} more ${Kind.toLowerCase()}s in a new slot of the hold`, rb?.choice ? 'build it from the build menu (🔨 on the hold)' : stepWords(rb?.why.join(' · ') ?? '')])}>+ {Room} ({P.base.housing.beds} {Kind.toLowerCase()}s)</span>
           {/* the designer, 2026-11-20: "you should be able to buy a room directly from dormitory, instead of in research" */}
-          {maxed ? <span className="note">every {Room} is built</span> : <PlaceBuys s={s} name={name} cs={cs} send={send} />}
+          {maxed ? <span className="note">every {Room} is built</span> : rb && <span className="note" data-testid="room-buildmenu">🔨 build menu <Cost items={rb.chips} size="sm" />{rb.choice ? '' : ` · ${stepWords(rb.why.join(' · '))}`}</span>}
           <span data-testid="room-research"><IconBtn icon="🌳" tip={['Upgrades', `the ${name}'s own upgrades`]} onClick={research} /></span>
         </div>
       </div>

@@ -305,6 +305,14 @@ function deriveOnce(C) {
   D.slotCopyLevels = [T.TIER_START[0], T.TIER_MID[0], T.TIER_PEAK[0], ...[1, 2, 3].flatMap(i => [T.TIER_START[i], T.TIER_PEAK[i]])];
   D.slotCopyTiers = D.slotCopyLevels.map(tierOf);
   D.cost.slotCopy = D.slotCopyLevels.map(L => split(row(L).price));
+  // D-1103 point 930 (the designer: "in general you should make so dorm prices go progressively up instead of on ladders"), D-1066's way:
+  // the Dormitory's (and Prison's) bought room k (0-based; a hold slot of P.base.housing.beds, the first comes with the build) costs the
+  // key table's price at the level it is bought, the first row whose manpower passes the beds it adds to (beds x (k + 1)): the rooms the
+  // company BUYS are the manpower row's (R121). Past the row's last level, the last for every further room (D-1066); the engine multiplies
+  // by base.housing.price (D-1200's x4) and the Dormitory's first by firstDorm (point 929)
+  { const beds = (D.roomBeds = C.P.base.housing.beds); D.roomLevels = [];
+    for (let k = 0; ; k++) { const r = rows.find(x => x.m > beds * (k + 1)); if (!r) break; D.roomLevels.push(r.L); }
+    D.cost.room = D.roomLevels.map(L => split(row(L).price)); }
   // the surplus's use (D-1052, D-1053; the designer: "there can still be surplus but it has to be recomputed after the 0.5 change"): the producers
   // pay the purchases' goods part (D-1048 point 5), PURCHASES a week x the written goods part; it is its own column, never a hidden slice
   // D-1054: the quest's pay split. Its 1x part in Morale goods (D-1049); of its surplus over 1x, the share in build materials that pays the

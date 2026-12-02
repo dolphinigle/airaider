@@ -337,24 +337,20 @@ describe('D-1123 a seeded game: the week step', () => {
     // joins the ties; Asuro Bansag and Shurka Tarclub rivals at 6, the hatchet buried at 26
     // D-1103 points 928, 929 (a slot 10 / 20 / 40 g; 200 starting gold, the first Dormitory room at a quarter): seed 9's digs, rooms and
     // hires move: Beruna Windtrail and the Asperup kin join the ties, the hatchet buried at 24
+    // D-1103 point 930 (a room's price rises room by room: the second Dormitory room 316 g, was 64; bought from the build menu): seed 9's
+    // rooms and hires move: the Asperup kin and the later friendships never come by week 30, three ties
     expect(ties).toEqual([
       "6 Asuro Bansag and Shurka Tarclub became rivals (a bad time at the base).",
       "16 Savka Roslaniec and Beruna Windtrail became friends (a good time at the base).",
       "24 Asuro Bansag and Shurka Tarclub buried the hatchet.",
-      "26 Savka Roslaniec and Beruna Windtrail became good friends (a good time at the base).",
-      "27 Shurka Tarclub and Beruna Windtrail became friends (a good time at the base).",
-      "28 Alfifa Asperup turned out to be kin of Gudvin Asperup (daughter).",
-      "28 Asuro Bansag and Beruna Windtrail became friends (a good time at the base).",
-      "28 Gudvin Asperup and Alfifa Asperup became good friends (a good time at the base).",
     ]);
     expect(s.report!.company ?? []).toEqual([]); // point 925: no tie in week 30, nothing posted
     // the card: m1 holds no tie on the merged tree, so the card read is Shurka Tarclub's
     const shurka = s.roster.mercs.find(m => m.name === 'Shurka Tarclub')!;
     expect(relationsView(s, shurka.id).rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      "friend of Beruna Windtrail \u00b7 24 \u00b7 2 \u00b7 good at the base (week 29)", // D-1103 points 928, 929: seed 9's ties moved
-      "just met Itti Incense \u00b7 6 \u00b7 3 \u00b7 good at the base (week 30)",
-      "just met Alfifa Asperup \u00b7 6 \u00b7 -3 \u00b7 good at the base (week 30)",
-      "just met Gudvin Asperup \u00b7 5 \u00b7 0 \u00b7 null",
+      "on good terms with Beruna Windtrail \u00b7 19 \u00b7 2 \u00b7 good at the base (week 29)", // D-1103 point 930: seed 9's ties moved
+      "just met Korzan Sableflame \u00b7 11 \u00b7 -4 \u00b7 good at the base (week 30)",
+      "on good terms with Asuro Bansag \u00b7 9 \u00b7 -4 \u00b7 good at the base (week 27)",
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {

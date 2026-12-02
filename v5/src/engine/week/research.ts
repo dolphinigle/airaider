@@ -15,7 +15,7 @@ import { BUILDING_NAMES_DATA, type BuildingNames } from '../data/names';
 import { autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../base/tiles';
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, jobWho, materialUnits, prestigeCovers, prestigeFree, shortOf } from '../base/rules';
-import { boostId, boostView, buildGate, buildId, buildPrice, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, researchId, topUpFor } from '../base/actions';
+import { ROOM_NODE, boostId, boostView, buildGate, buildId, buildPrice, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, researchId, roomBuyText, topUpFor } from '../base/actions';
 import { topUpGoodsText, type TopUpGood } from '../base/stall';
 import { AUTO_NODE, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, bedWord, housingCapAt, hasPlaceNode, NEED_OF, RELIQUARY, SKILL_NOTICE, TYPE_NOTICE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
 import { isConsumed } from '../base/week';
@@ -449,6 +449,25 @@ export function buildBuy(s: GameState, name: string): Pick<RNode, 'state' | 'cos
     ...(tu ? { topUp: { choice: `${buildId(name)}buy`, label: `Buy ${topUpGoodsText(tu.topUp)} (${tu.topUp.gold} g) and ${tu.label}`, text: topUpGoodsText(tu.topUp), gold: tu.topUp.gold, goods: tu.topUp.goods } } : {}),
   };
 }
+/** D-1103 point 930 (the designer: "it should be built from the build menu not upgrade / researhc menu"): a standing Dormitory's
+ *  (Prison's) next room as the build menu shows it, the way buildBuy shows a build: its label ("build another room at the Dormitory
+ *  (+4 beds)"), state, chips, its choice (the building's build id) while it can be bought, its gate or what it lacks, and the stall's
+ *  buy-and-build. null: not a standing housing building. */
+export function roomBuy(s: GameState, name: string): (Pick<RNode, 'state' | 'cost' | 'chips' | 'choice' | 'gate' | 'why' | 'topUp'> & { label: string }) | null {
+  const b = s.base.buildings[name], n = treeOf(name).find(x => x.id === ROOM_NODE);
+  if (!b || !n) return null;
+  const st = nodeState(s, b, n), chips = costView(s, st.cost), label = roomBuyText(b, n);
+  if (!st.blocked) return { label, state: 'ready', cost: st.cost, chips, choice: buildId(name), gate: null, why: [] };
+  if (st.gate) {
+    const at = st.gate.match(/^opens at T(\d)$/), gate = at ? `the next one opens at ${stepName(name, Number(at[1]))}` : st.gate;
+    return { label, state: st.gate === 'maxed' ? 'owned' : 'locked', cost: st.cost, chips, choice: null, gate, why: [cap(gate)] };
+  }
+  const tu = topUpFor(s, name, n.id);
+  return {
+    label, state: 'short', cost: st.cost, chips, choice: null, gate: null, why: shortWhy(s, st.cost),
+    ...(tu ? { topUp: { choice: `${buildId(name)}buy`, label: `Buy ${topUpGoodsText(tu.topUp)} (${tu.topUp.gold} g) and ${tu.label}`, text: topUpGoodsText(tu.topUp), gold: tu.topUp.gold, goods: tu.topUp.goods } } : {}),
+  };
+}
 
 /** One building's tree (research-screen.md "Desktop, building view"): rows Build, then each named step, then the gold row. It
  * runs for a building not yet built too: its whole tree greyed, with Research and Build first in the Build row. Made once per
@@ -485,8 +504,9 @@ function makeTree(s: GameState, name: string): RTree {
 
   // the tree's nodes, each in the row of the step that opens it
   treeOf(name).forEach((n, idx) => {
+    if (n.kind === 'room') return; // D-1103 point 930: another room is built from the build menu (roomBuy), not listed on the upgrade tree
     const fx = nodeEffect(s, name, n, b);
-    const v = base(n.id, n.kind === 'tier' ? 'step' : n.kind === 'slot' || n.kind === 'room' ? 'place' : 'extra', n.kind === 'tier' ? n.tier - 1 : n.parent === 'b' ? 0 : Number(n.parent.slice(1)) - 1, nodeName(name, n), nodeIcon(name, n), fx);
+    const v = base(n.id, n.kind === 'tier' ? 'step' : n.kind === 'slot' ? 'place' : 'extra', n.kind === 'tier' ? n.tier - 1 : n.parent === 'b' ? 0 : Number(n.parent.slice(1)) - 1, nodeName(name, n), nodeIcon(name, n), fx);
     v.repeat = n.max == null || n.max > 1;
     v.max = n.max;
     v.cmd = { t: 'buy', building: name, node: n.id };
@@ -642,6 +662,7 @@ export interface BuildCard extends Pick<RNode, 'state' | 'chips' | 'choice' | 'g
   line: string;              // what it opens, makes or serves (built: its key number in words)
   ready: number;             // its upgrades that can be bought now (built)
   door: string;              // the choice id of its own upgrade screen (rs<n>)
+  room?: string;             // D-1103 point 930: a standing Dormitory or Prison: what its buy builds ("build another room at the Dormitory (+4 beds)"); the state, chips and choice are that buy's
 }
 /** A sector of the build tree: one specialisation with its own name, icon and colour key (D-1103 point 797: "each area with tis own
  *  specializtion, e.g., "thralls", "rpestige""), its cards in tree order (each parent before its children, depth first). */
@@ -671,10 +692,11 @@ export function buildMenu(s: GameState): BuildSector[] {
   const card = (id: string): BuildCard => {
     const t = buildingTree(s, id), built = t.state === 'built';
     const keyLine = built ? `${t.key.kind === 'goods' ? `${t.key.icon} ` : `${t.key.label} `}${n1(t.key.value)}${!t.key.unit ? '' : t.key.unit.startsWith('%') ? t.key.unit : ` ${t.key.unit}`}`.trim() : cardLine(id);
-    const buy = buildBuy(s, id);
+    const room = built ? roomBuy(s, id) : null, buy = room ?? buildBuy(s, id), open = !built || !!room; // D-1103 point 930: a standing housing building's card sells its next room
     return {
       building: id, lane: laneOf(id), icon: t.icon, after: RESEARCH_NODES[id]?.parents[0] ?? null, depth: researchDepth(id), built, tier: t.tier, stepName: t.stepName, line: keyLine, ready: t.ready, door: researchId(id),
-      state: buy.state, chips: built ? [] : buy.chips, choice: buy.choice, gate: built ? null : buy.gate, why: built ? [] : buy.why, ...(buy.topUp ? { topUp: buy.topUp } : {}), ...(built ? { recipes: [], recipeLine: '' } : recipesOf(id, 'build')),
+      state: buy.state, chips: open ? buy.chips : [], choice: buy.choice, gate: open ? buy.gate : null, why: open ? buy.why : [], ...(buy.topUp ? { topUp: buy.topUp } : {}), ...(built ? { recipes: [], recipeLine: '' } : recipesOf(id, 'build')),
+      ...(room ? { room: room.label } : {}),
     };
   };
   const all = LANE_BUILDINGS.filter(b => BUILDINGS[b]);

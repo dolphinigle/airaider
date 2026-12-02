@@ -305,13 +305,14 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
     const r = act(c.cmd);
     if (!r) return;
     toast(r.events, s, r.state); // the gold and goods it cost, as a build from the menu shows them
-    const name = Object.keys(r.state.base.buildings).find(n => !s.base.buildings[n]), from = name ? slotOf(r.state, name)[0] : undefined;
-    if (from && cellKey(from) !== cellKey(at)) { const m = act({ t: 'move', from: cellKey(from), to: cellKey(at) }); if (m) toast(m.events.filter(e => e.t === 'error')); }
+    // the slot the build (or D-1103 point 930's another room of a Dormitory or Prison) took: the one that was open and is not now
+    const from = Object.entries(r.state.base.hold.slots).find(([k, v]) => v && !s.base.hold.slots[k])?.[0];
+    if (from && from !== cellKey(at)) { const m = act({ t: 'move', from, to: cellKey(at) }); if (m) toast(m.events.filter(e => e.t === 'error')); }
   };
   const doors = DOORS.flatMap(([id, label, icon]) => { const c = byId(cs, id); return c ? [{ id, label, icon, c }] : []; });
   const names = Object.keys(s.base.buildings);
   const shown = new Set(['end', 'board', ...doors.map(d => d.id), ...names.map(n => SCREEN_OF[n] ?? ''), ...cs.filter(c => c.cmd.t === 'open' && (c.cmd.screen === 'building' || c.cmd.screen === 'research')).map(c => c.id)]);
-  const builds = cs.filter(c => c.cmd.t === 'build').length;
+  const builds = cs.filter(c => c.cmd.t === 'build' || (c.cmd.t === 'buy' && c.group === 'build')).length; // D-1103 point 930: another room counts
   return (
     <section className="screen hold" data-testid="hold" data-art={v.art} data-lab={v.labels} data-layer={v.layer} data-fg={v.fg} data-zoom={cam.fly ? 'room' : cam.k > 1.001 ? 'in' : cam.k < 0.999 ? 'out' : undefined}>
       <div className="hfill">

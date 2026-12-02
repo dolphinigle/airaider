@@ -103,7 +103,7 @@ export { assignAdd, assignEffect, buildingKey, tileView, tileWaste, tileWastes, 
 export type { AssignEffect, TileCell, TileGood, TilePick, TileView, BuildingKey, BuildingKind, CostItem, LevelGate, LevelSummary, LevelUpPreview, MoraleBreakdown, MoraleBreakdownRow, MoraleParts, MoraleRow, MoraleSources, NeedScore, PrestigeBar, PrestigeRung, LadderRow, LadderView, GoodsBreakdown, GoodsCard } from './week/views';
 // research-screen.md (week/research.ts): the build menu's and each building's upgrade screen's view models (D-1192: trees, the build menu, buy previews, upkeep)
 export {
-  LANES, LANE_BUILDINGS, SECTORS, sectorOf, buildingTree, buildBuy, buildMenu, cardLine, jobLine, treeJob, everyNode, gaugeScale, goalsOf, keyInfo, keyValue, laneOf, namesOf, previewBuy, buyPreviewText, workChange,
+  LANES, LANE_BUILDINGS, SECTORS, sectorOf, buildingTree, buildBuy, roomBuy, buildMenu, cardLine, jobLine, treeJob, everyNode, gaugeScale, goalsOf, keyInfo, keyValue, laneOf, namesOf, previewBuy, buyPreviewText, workChange,
   autoNode, sourceOf, stepName, treeNodes, upkeep, upkeepState, placeBuys,
 } from './week/research';
 export type { Branch, BuildCard, BuildSector, BuyPreview, Goal, KeyInfo, KeyKind, Lane, NodeTopUp, REffect, RNode, RRow, RState, RTree, UpkeepRow } from './week/research';

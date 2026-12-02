@@ -144,7 +144,7 @@ export function renderScreen(s: GameState, cs: Choice[], view?: string[]): strin
   // builds and the upgrade screens' doors (research-screen.md "Text UI", D-1192): the list keeps the rest, each with its own number
   // in the full list, so `do <n>` still means the same choice
   const inline = (c: Choice): boolean => (s.screen.name === 'research' && (RESEARCH_INLINE.has(c.cmd.t) || (c.cmd.t === 'open' && c.cmd.screen === 'building')))
-    || (s.screen.name === 'base' && (c.cmd.t === 'build' || (c.cmd.t === 'buyAndUpgrade' && c.cmd.node == null) || (c.cmd.t === 'open' && c.cmd.screen === 'research')));
+    || (s.screen.name === 'base' && (c.cmd.t === 'build' || c.cmd.t === 'buy' || c.cmd.t === 'buyAndUpgrade' || (c.cmd.t === 'open' && c.cmd.screen === 'research'))); // D-1103 point 930: a room's buy in the build menu
   const list = cs.flatMap((c, i) => (inline(c) ? [] : [`${String(i + 1).padStart(2)}. [${c.id}] ${c.label}`]));
   const guide = !s.base.buildings.Library && ['board', 'base'].includes(s.screen.name)
     ? ['Build the Library next. It opens Prestige and research for more rooms.'] : [];
