@@ -7,7 +7,7 @@ import type { ArtSet, Choice, Merc, UnitLook } from '../src/engine/types';
 import { artBase, frameClass, isV3, mercFace, mercImg, mercPlay, sheetCm, shownCm } from '../src/web/look';
 import { mercSheetOf } from '../src/web/stage/assets';
 import { Actor, CANVAS_PPC, type Sheet } from '../src/web/stage/actor';
-import { redrawGame, startRedraw } from '../src/web/redraw';
+import { canRedraw, redrawGame, startRedraw } from '../src/web/redraw';
 import { pushToast } from '../src/web/kit';
 
 vi.mock('../src/web/kit', async orig => ({ ...(await orig<typeof import('../src/web/kit')>()), pushToast: vi.fn() }));
@@ -83,7 +83,7 @@ describe('D-1215: the redraw client', () => {
     let polls = 0;
     vi.stubGlobal('fetch', (url: string, init?: { body?: string }) => {
       calls.push(url);
-      if (url.endsWith('/art/start')) { expect(JSON.parse(init!.body!).input.id).toBe(m.id); return reply({ job: 'j1' }); }
+      if (url.endsWith('/art/start')) { expect(JSON.parse(init!.body!)).toMatchObject({ input: { id: m.id }, part: 'look' }); expect(JSON.parse(init!.body!).current).toBeUndefined(); return reply({ job: 'j1' }); }
       return reply(polls++ ? { step: 11, of: 11, label: 'Done', done: true, result: { look: LOOK, art: { ...ART, week: 0 } } } : { step: 3, of: 11, label: 'Drawing splash and faces', done: false });
     });
     const s = newGame({ seed: 4 }), m = s.roster.mercs[0]!;
@@ -116,6 +116,20 @@ describe('D-1215: the redraw client', () => {
     redrawGame(null);
     expect(sent).toEqual([]);
     expect(toasts()[0]).toMatch(/another game is open now/);
+  });
+  it('D-1103 point 915: poses and sprites need the merc\'s own look; both parts send the kept art and look', async () => {
+    const bodies: Record<string, unknown>[] = [], m = newGame({ seed: 4 }).roster.mercs[0]!;
+    vi.stubGlobal('fetch', (url: string, init?: { body?: string }) => { if (init?.body) bodies.push(JSON.parse(init.body)); return reply({ error: 'stop here' }, false); });
+    expect(canRedraw(m, 'look')).toBe(true);
+    expect(canRedraw(m, 'sprites')).toBe(false);
+    await startRedraw(m, 1, () => {}, 'sprites');
+    expect(bodies).toEqual([]); // never started
+    const own = { ...m, artSet: ART, look: { ...LOOK, spec: { poses: {} } } };
+    expect(canRedraw(own, 'sprites')).toBe(true);
+    await startRedraw(own, 1, () => {}, 'sprites');
+    await startRedraw(own, 1, () => {}, 'look');
+    expect(bodies.map(b => b.part)).toEqual(['sprites', 'look']);
+    for (const b of bodies) expect(b.current).toEqual({ art: ART, look: own.look });
   });
   it('a proxy that cannot draw art stores nothing', async () => {
     const sent: Choice[] = [];

@@ -7,7 +7,7 @@ import type { Deal } from './deal';
 import type { ArtInput } from './input';
 import { artRace } from './input';
 import { tidy } from './tidy';
-import { BULGE, MOODS, SLOTS } from './write';
+import { BULGE, MOODS, SHEET_SLOTS, SLOTS } from './write';
 
 export type Mood = (typeof MOODS)[number];
 export type PoseAB = { pose: string; a: string; b: string };
@@ -53,6 +53,31 @@ const ideaNo = (fr: unknown): number | 'own' => (isNum(fr) || isDigits(fr) ? Mat
 const str = (v: unknown): string => (typeof v === 'string' ? v.trim() : '');
 const obj = (v: unknown): Record<string, unknown> => (v && typeof v === 'object' && !Array.isArray(v) ? v as Record<string, unknown> : typeof v === 'string' ? { line: v, from: 'own' } : {});
 
+/** The answer's pose lines for the given slots (each its idea's name or 'own' in `sources`). */
+function posesOf(m: ArtInput, d: Deal, answer: unknown, slots: readonly string[], sources: Record<string, Source | string>): Record<string, unknown> {
+  const P = obj(answer), poses: Record<string, unknown> = {};
+  for (const slot of slots) {
+    const p = obj(P[slot]), fr = ideaNo(p.from), opts = d.poses[slot] ?? [];
+    sources[slot] = typeof fr === 'number' && fr >= 1 && fr <= opts.length ? opts[fr - 1]!.name : 'own';
+    const line = str(p.line);
+    if (slot === 'rest') poses.rest = { pose: line, a: str(p.a), b: str(p.b) };
+    else if (slot === 'work') poses.work = { trade: m.job, pose: line, a: str(p.a), b: str(p.b) };
+    else poses[slot] = line;
+  }
+  return poses;
+}
+
+/**
+ * D-1103 point 915: the pose write's answer on the merc's current look: the sheet's pose lines replaced (tidied), everything else
+ * (the look, the splash pose, the faces) kept as drawn.
+ */
+export function buildPoses(m: ArtInput, d: Deal, a: Record<string, unknown>, cur: UnitLook): { look: UnitLook; spec: ArtSpec } {
+  const old = cur.spec as unknown as ArtSpec, sources: Record<string, Source | string> = { ...cur.sources };
+  const poses = posesOf(m, d, a.poses, SHEET_SLOTS, sources);
+  const spec = tidy<ArtSpec>({ ...old, poses: { ...(poses as ArtSpec['poses']), splash: old.poses.splash } });
+  return { look: { ...cur, sources, spec: spec as unknown as Record<string, unknown> }, spec };
+}
+
 export function build(m: ArtInput, d: Deal, a: Record<string, unknown>): { look: UnitLook; spec: ArtSpec; sources: Record<string, Source | string> } {
   const s = d.suggest, sources: Record<string, Source | string> = {};
   const [lv, lsrc] = pick(a.look, s.look);
@@ -71,15 +96,7 @@ export function build(m: ArtInput, d: Deal, a: Record<string, unknown>): { look:
   }
   const twist = look.split(/:(.*)/s)[1]?.trim() ?? look.trim();
   const [clothes, anchored] = m.gender === 'man' && m.bulge ? addBulge(cv as string) : [cv as string, undefined];
-  const P = obj(a.poses), poses: Record<string, unknown> = {};
-  for (const slot of SLOTS) {
-    const p = obj(P[slot]), fr = ideaNo(p.from), opts = d.poses[slot] ?? [];
-    sources[slot] = typeof fr === 'number' && fr >= 1 && fr <= opts.length ? opts[fr - 1]!.name : 'own';
-    const line = str(p.line);
-    if (slot === 'rest') poses.rest = { pose: line, a: str(p.a), b: str(p.b) };
-    else if (slot === 'work') poses.work = { trade: m.job, pose: line, a: str(p.a), b: str(p.b) };
-    else poses[slot] = line;
-  }
+  const poses = posesOf(m, d, a.poses, SLOTS, sources);
   const F = obj(a.faces), faces: Partial<Record<Mood, string>> = {};
   for (const mood of MOODS) {
     const f = obj(F[mood]), fr = ideaNo(f.from), opts = d.poses[`face-${mood}`] ?? [];

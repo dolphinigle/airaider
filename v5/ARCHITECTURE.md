@@ -43,7 +43,7 @@ v5/
                        policy.ts (the auto-player), bench.ts (the balance bench)
   src/web/             GUI from docs/ui-mock.html (stage 7)
   src/unitart/         D-1215: the unit art regenerate's pure steps (docs/design/unit-art.md section 4): deal.ts (the suggestions),
-                       write.ts (the look writer's prompt), build.ts + tidy.ts (answer to look and spec), check.ts (spec check and
+                       write.ts (the look writer's prompt; renderPoses, the pose write), build.ts + tidy.ts (answer to look and spec), check.ts (spec check and
                        fallbacks), prompts.ts (the v76 splash and sheet prompts); data/ holds the pools (server and CLI only: the
                        web imports input.ts alone)
   server/              AI proxy, port 3212 (stage 6)
@@ -167,7 +167,7 @@ On v4's shape (D-0208, D-0322, D-0323): the engine never calls a model. Where it
 - **Pruning** (`pruneAi`, after every step): a request whose artifact is gone, or whose week ended, is dropped.
 - **Orchestrator** (`src/ai/`, v4's, browser-safe): `promptFor(req)`, `aiCommand(req, opts)` (one call, never throws, logs to `aiLog`), `settle(state, opts)` (every waiting request, `P.ai.parallel` at once, up to 3 rounds: abilities follow a landed reveal). Providers luna (OpenAI, `openai.ts`), codex-luna and codex-sol (`codex.ts`, shared 2-process cap), sonnet and haiku (`claude.ts`: one isolated `claude -p` per call, queues Sonnet 2, Haiku 3, 4 processes). Node transports and the log file `saves/ai-calls.jsonl` in `node.ts`; the browser posts to the proxy (`proxy.ts`, `browser.ts` `createGuiAi`); `server/main.ts` is the proxy on port 3212.
 - **Prompts** (`src/ai/prompts/`, one file per kind + `common.ts`): short, positive, voice from samples marked as from elsewhere, each field says where the game shows it, fields in dependency order, counts in words.
-- **CLI:** `--ai off|luna|sonnet|haiku|codex-luna|codex-sol` on any command (default off; settles after each step), `theme <building> <text…>`, `edit <unit> name|height|archetype|lore <text…>` (no AI), `regen <unit>` (a merc's art redraw in process, server/unitart.ts; then `art <unit> new|old`), `ailog [--n] [--full] [--provider]`, `prompts [--seed N]` (one of each kind to `test/prompts/*.txt`, plus `recruit-captive`: a captive Stranger's reveal, the same recruit call, D-0438). The bench always runs offline.
+- **CLI:** `--ai off|luna|sonnet|haiku|codex-luna|codex-sol` on any command (default off; settles after each step), `theme <building> <text…>`, `edit <unit> name|height|archetype|lore <text…>` (no AI), `regen <unit> look|sprites` (a merc's art redraw in process, server/unitart.ts, in D-1103 point 915's two parts; every call to the AI log; then `art <unit> new|old`), `ailog [--n] [--full] [--provider]`, `prompts [--seed N]` (one of each kind to `test/prompts/*.txt`, plus `recruit-captive`: a captive Stranger's reveal, the same recruit call, D-0438). The bench always runs offline.
 - **Tests** (`test/ai.test.ts`): fake transports only: prompt rendering, good and bad answers, the rng contract (an AI reply never moves `s.rng`; a seed answered with its own picks plays exactly as with the AI off), every call failing, pruning, the claude command and queues.
 
 ## GUI (`src/web/`, stage 7)

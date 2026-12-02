@@ -1,11 +1,11 @@
 // D-1215, D-1216 (docs/design/unit-art.md sections 2-3): the text UI's side of the unit art: `edit` (name, height, archetype, lore:
-// stored as typed, no AI call), `regen` (one redraw in process, the same regenerate the proxy server runs, its steps printed) and
+// stored as typed, no AI call), `regen <unit> look|sprites` (one redraw in process, the same regenerate the proxy server runs, its steps printed) and
 // `art <unit> new|old` (the merc card's listed Keep new / Keep old). Text parity with the GUI's merc card (web/screens/MercArt.tsx).
 
 import { step } from '../engine/index';
 import type { Command, GameState, Merc } from '../engine/types';
 import { artInput } from '../unitart/input';
-import type { RegenOpts, RegenResult } from '../../server/unitart';
+import type { RegenOpts, RegenPart, RegenResult } from '../../server/unitart';
 import type { ArtInput } from '../unitart/input';
 import { eventLine, renderScreen, textChoices } from './screen';
 import { unitRef } from './screens/common';
@@ -47,31 +47,41 @@ export function editCmd(s: GameState, args: string[], out: Out): GameState {
 
 /** What the redraw needs: the OpenAI key, the missing tools in words, and the regenerate itself (tests pass a stub). */
 export interface ArtTools { key: string | null; missing: string[]; regenerate: (input: ArtInput, o: RegenOpts) => Promise<RegenResult> }
-/** The live tools, loaded on first use (the pools and prompts load only for a redraw). */
+/** The live tools, loaded on first use (the pools and prompts load only for a redraw). Every call lands in the AI log (D-1103 point 915). */
 export async function liveArtTools(): Promise<ArtTools> {
-  const [{ loadKey }, { claudeBin }, srv] = await Promise.all([import('../ai/node'), import('../ai/claude'), import('../../server/unitart')]);
+  const [{ loadKey, logToFile }, { claudeBin }, srv] = await Promise.all([import('../ai/node'), import('../ai/claude'), import('../../server/unitart')]);
   const key = loadKey();
   const missing = [...(key ? [] : ['no OpenAI key']), ...(claudeBin() ? [] : ['no claude CLI']), ...(srv.pythonFound() ? [] : ['no python3 with numpy and PIL'])];
-  return { key, missing, regenerate: srv.regenerate };
+  return { key, missing, regenerate: (input, o) => srv.regenerate(input, { ...o, log: r => logToFile(r) }) };
 }
 
 const READ_SOURCE: Record<string, string> = { haiku: 'Haiku read the height', alpha: "the height came from the figure's outline (Haiku's read failed)" };
+const PARTS = ['look', 'sprites'] as const;
 
 /**
- * `regen <unit>`: redraw a merc's art (not a thrall's or a captive's: their art is fixed, D-0911), about 2 minutes. The steps print as
- * they run; the new art then waits beside the old (artDrawn, the week it was drawn) until `art <unit> new|old`. A failed run keeps nothing.
+ * `regen <unit> look|sprites`: redraw a merc's art (not a thrall's or a captive's: their art is fixed, D-0911), D-1103 point 915's two
+ * buttons. look: a new look, splash and faces, the current sprites kept (a merc on shared art gets its sprites drawn too); sprites: new
+ * poses and sprites on the current look and splash (needs a kept look). The steps print as they run; the new art then waits beside the
+ * old (artDrawn, the week it was drawn) until `art <unit> new|old`. A failed run keeps nothing.
  */
 export async function regenCmd(s: GameState, args: string[], out: Out, tools: () => Promise<ArtTools> = liveArtTools): Promise<GameState> {
-  const who = args[0] ?? '', m = unitArg(s, who);
+  const [who = '', part = ''] = args, m = unitArg(s, who);
   if (!m) { out(NOT_FOUND(who)); return s; }
   if (m.thrall || m.captive) { out(`! ${m.name} is a ${m.thrall ? 'thrall' : 'captive'}: only a merc's art can be redrawn (thralls and captives keep their art).`); return s; }
-  if (m.artNew) { out(`! New art already waits for ${m.name}: \`art ${unitRef(s, m)} new\` or \`art ${unitRef(s, m)} old\` first.`); return s; }
+  const ref = unitRef(s, m);
+  if (!(PARTS as readonly string[]).includes(part)) { out(`! regen ${ref} look|sprites: look redraws the look, splash and faces (keeping the sprites); sprites redraws the poses and sprites (keeping the look and splash).`); return s; }
+  if (m.artNew) { out(`! New art already waits for ${m.name}: \`art ${ref} new\` or \`art ${ref} old\` first.`); return s; }
+  const own = !!m.artSet && !!m.look?.spec;
+  if (part === 'sprites' && !own) { out(`! ${m.name} has no drawn look to pose yet: \`regen ${ref} look\` first (it draws the sprites too).`); return s; }
   const t = await tools();
   if (t.missing.length || !t.key) { out(`Art drawing is off: ${t.missing.join(', ') || 'no OpenAI key'}.`); return s; }
-  out(`Redrawing ${m.name}: about 2 minutes, about $0.06`);
+  out(part === 'sprites' ? `Redrawing ${m.name}'s poses and sprites (the look and splash stay): about 2 minutes, about $0.04`
+    : own ? `Redrawing ${m.name}'s look and splash (the sprites stay): about 1 minute, about $0.02`
+      : `Redrawing ${m.name}: a new look, splash and sprites (the first redraw draws them all): about 2 minutes, about $0.06`);
   let r: RegenResult;
   try {
-    r = await t.regenerate(artInput(m), { key: t.key, onStep: (n, of, label) => out(`[${n}/${of}] ${label}`) });
+    r = await t.regenerate(artInput(m), { key: t.key, part: part as RegenPart, ...(m.artSet ? { current: { art: m.artSet, ...(m.look ? { look: m.look } : {}) } } : {}),
+      onStep: (n, of, label) => out(`[${n}/${of}] ${label}`) });
   } catch (e) {
     out(`! The redraw failed: ${(e instanceof Error ? e.message : String(e)).replace(/[.\s]+$/, '')}. Nothing was kept; you can try again.`);
     return s;
@@ -80,8 +90,7 @@ export async function regenCmd(s: GameState, args: string[], out: Out, tools: ()
   for (const e of res.events) out(eventLine(e));
   s = onCard(res.state, m);
   show(s, out);
-  const ref = unitRef(s, m);
-  out(`New art: ${r.art.base} (folder ${r.run}) · cost $${r.art.costUsd.toFixed(3)} · ${READ_SOURCE[r.readSource ?? ''] ?? 'no height read reported'}`);
+  out(`New art: ${r.art.base} (folder ${r.run}) · cost $${r.art.costUsd.toFixed(3)} · ${r.part === 'look' ? 'the sprites are the current ones' : READ_SOURCE[r.readSource ?? ''] ?? 'no height read reported'}`);
   out(r.art.checks.ok ? 'Checks: all passed' : `Checks: ${r.art.checks.flags.join('; ') || 'failed'} (some frames may be cut off; you can redraw again)`);
   out(`Type \`art ${ref} new\` to keep it or \`art ${ref} old\` to keep the old art.`);
   return s;
@@ -92,7 +101,7 @@ export function artCmd(s: GameState, args: string[], out: Out): GameState {
   const [who = '', keep = ''] = args, m = unitArg(s, who);
   if (!m) { out(NOT_FOUND(who)); return s; }
   if (keep !== 'new' && keep !== 'old') { out('! art <unit> new|old'); return s; }
-  if (!m.artNew) { out(`! No new art waits for ${m.name} (\`regen ${unitRef(s, m)}\` draws some).`); return s; }
+  if (!m.artNew) { out(`! No new art waits for ${m.name} (\`regen ${unitRef(s, m)} look\` draws some).`); return s; }
   if (s.phase !== 'plan') { out('! Keep new or old art on the base, in the planning phase.'); return s; }
   s = onCard(s, m);
   const c = textChoices(s).find(x => x.cmd.t === 'artKeep' && x.cmd.keep === keep);

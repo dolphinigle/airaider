@@ -2,7 +2,7 @@
 server/unitart.ts as a subprocess (the prototype only: the real game ports this off Python). A port of E-0429's free.py (cells_of, the
 figure, the ruler and the Haiku idle read, the canvas) and sep3.py (masks, bands, edges, ok, square, splash_gaps without its dead scipy code).
 
-  python3 cut.py <rundir> <heightCm> [--no-ai] [--no-fx] [--hint <text>]
+  python3 cut.py <rundir> <heightCm> [--no-ai] [--no-fx] [--hint <text>] [--part all|splash|sheet]
 
 Reads <rundir>/splash.png (the splash and four faces, 1024x1024) and <rundir>/sheet.png (the 14 frames, 1280x1008, drawn on t-v76.png).
 Writes into <rundir>: u-splash.webp, u-face{,-happy,-serious,-shocked}.webp (256x256), u-<frame>.webp (640x512, the attack 1280x512;
@@ -10,9 +10,13 @@ Writes into <rundir>: u-splash.webp, u-face{,-happy,-serious,-shocked}.webp (256
 and u-overlay.jpg (tools/fx-read.py), report.json.
   --no-ai   no claude CLI call: the height read falls back to the idle's alpha box (or UNITART_READ), no image check
   --no-fx   no effects read (tools/fx-read.py calls Haiku itself)
+  --part splash  the splash and faces only (D-1103 point 915's "Redraw look and splash"): cut, code checks and the splash image check;
+                 needs only splash.png. --part sheet: the sprite frames only ("Redraw poses and sprites"): needs only sheet.png, the
+                 splash and faces webps are the caller's. Default all.
   UNITART_READ=<json file>  a canned height read ({"answer_raw": "..."} or {"skull_top", "feet_bottom"}) in place of the Haiku call
+Each Haiku call's prompt, model, tokens and time go into the report (read.call, haiku.<part>.call) for the AI log.
 Prints "STEP <n> <label>" (n 1-6) as it goes. Exits 0 with a report; non-zero only when an image is missing or no cells are found."""
-import base64, io, json, os, re, shutil, subprocess, sys, tempfile
+import base64, io, json, os, re, shutil, subprocess, sys, tempfile, time
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
@@ -185,16 +189,25 @@ def claude_bin():
     return os.environ.get('CLAUDE_BIN') or (os.path.expanduser('~/.local/bin/claude') if os.path.exists(os.path.expanduser('~/.local/bin/claude')) else shutil.which('claude'))
 
 
-def haiku(images, text, system):
+def haiku(images, text, system, meta=None):
     """One Haiku call through the claude CLI (stream-json, base64 images, no tools, settings or MCP), on the subscription login.
-    images: [(bytes, media_type)]. Returns (result text, the CLI's list cost)."""
+    images: [(bytes, media_type)]. Returns (result text, the CLI's list cost). `meta` (a dict) gets the call's prompt, model, tokens and
+    ms for the AI log, filled before the call so a failed one is logged too."""
+    t0 = time.time()
+    if meta is not None: meta.update({'system': system, 'user': text, 'model': 'haiku', 'images': len(images), 'tokens_in': 0, 'tokens_out': 0, 'ms': 0})
     msg = {'type': 'user', 'message': {'role': 'user', 'content': [
         *[{'type': 'image', 'source': {'type': 'base64', 'media_type': mt, 'data': base64.b64encode(b).decode()}} for b, mt in images], {'type': 'text', 'text': text}]}}
     env = {k: v for k, v in os.environ.items() if k not in ('ANTHROPIC_API_KEY', 'OPENAI_API_KEY')}
     out = subprocess.run([claude_bin() or 'claude', '-p', '--model', 'haiku', '--input-format', 'stream-json', '--output-format', 'stream-json', '--verbose', '--tools', '',
                           '--strict-mcp-config', '--disable-slash-commands', '--no-session-persistence', '--system-prompt', system],
                          input=json.dumps(msg) + '\n', capture_output=True, text=True, cwd=tempfile.mkdtemp(prefix='unitart-'), env=env, timeout=300).stdout
+    if meta is not None: meta['ms'] = int((time.time() - t0) * 1000)
     res = [o for o in (json.loads(l) for l in out.strip().split('\n') if l.strip().startswith('{')) if o.get('type') == 'result'][-1]
+    if meta is not None:
+        u = res.get('usage') or {}; mu = res.get('modelUsage') or {}
+        meta['tokens_in'] = int((u.get('input_tokens') or 0) + (u.get('cache_read_input_tokens') or 0) + (u.get('cache_creation_input_tokens') or 0))
+        meta['tokens_out'] = int(u.get('output_tokens') or 0)
+        if mu: meta['model'] = next(iter(mu))
     if res.get('is_error'): raise RuntimeError(str(res.get('result'))[:200])
     return str(res.get('result', '')), res.get('total_cost_usd') or 0
 
@@ -230,7 +243,8 @@ def height_read(idle_rgba, fi, cm, rundir, no_ai):
     if canned:
         d = json.load(open(canned)); raw = d['answer_raw'] if 'answer_raw' in d else json.dumps(d); r['from'] = 'fixture'
     elif not no_ai:
-        try: raw, r['cli_cost_usd'] = haiku([(open(rp, 'rb').read(), 'image/jpeg')], ASK, ASK_SYSTEM)
+        r['call'] = {}
+        try: raw, r['cli_cost_usd'] = haiku([(open(rp, 'rb').read(), 'image/jpeg')], ASK, ASK_SYSTEM, r['call'])
         except Exception as e: r['error'] = str(e)[:200]
     r['answer'] = raw
     a = first_json(raw) if raw else None
@@ -253,10 +267,11 @@ def ask_checks(images, q, no_ai):
     intro, qs = q
     if no_ai: return {'skipped': True}
     text = intro + '\n' + '\n'.join(f'{i + 1}. {t}' for i, (t, _) in enumerate(qs)) + ANSWER
-    try: raw, usd = haiku(images, text, CHECK_SYSTEM)
-    except Exception as e: return {'error': str(e)[:200]}
+    call = {}
+    try: raw, usd = haiku(images, text, CHECK_SYSTEM, call)
+    except Exception as e: return {'error': str(e)[:200], 'call': call}
     a = first_json(raw); ans = a.get('answers') if isinstance(a, dict) else None
-    out = {'answer': raw, 'cli_cost_usd': usd, 'no': []}
+    out = {'answer': raw, 'cli_cost_usd': usd, 'no': [], 'call': call}
     if isinstance(ans, list):
         for x in ans:
             if not isinstance(x, dict) or x.get('yes') is not False: continue
@@ -266,18 +281,48 @@ def ask_checks(images, q, no_ai):
     return out
 
 
+def splash_flags(splash):
+    """The splash and faces' code-check flags (each about the splash or the faces only)."""
+    flags = []
+    empty = [k for k, v in {'splash': splash['splash'], **splash['faces']}.items() if v.get('missing')]
+    if empty: flags.append('Nothing drawn for the splash or faces: ' + ', '.join(empty))
+    if not splash['splash'].get('pass') and not splash['splash'].get('missing'): flags.append('The splash touches its edge or the line')
+    badf = [k.replace('face-', '') if k != 'face' else 'neutral' for k, v in splash['faces'].items() if not v.get('pass') and not v.get('missing')]
+    if badf: flags.append('Some faces touch an edge: ' + ', '.join(badf))
+    sb = {k: v for k, v in splash['border_cyan_pct'].items() if v > BORDER_PCT}
+    if sb: flags.append('A cyan line runs along an outer edge of the splash: ' + ', '.join(f'{k} {v}%' for k, v in sb.items()))
+    return flags
+
+
 def main():
     args = sys.argv[1:]
     if len(args) < 2: print(__doc__); sys.exit(2)
     rundir, cm = args[0], float(args[1]); no_ai, no_fx = '--no-ai' in args, '--no-fx' in args
     hint = args[args.index('--hint') + 1] if '--hint' in args and args.index('--hint') + 1 < len(args) else ''
+    part = args[args.index('--part') + 1] if '--part' in args and args.index('--part') + 1 < len(args) else 'all'
+    if part not in ('all', 'splash', 'sheet'): print(f'unknown part {part}', file=sys.stderr); sys.exit(2)
     sp_path, sh_path = os.path.join(rundir, 'splash.png'), os.path.join(rundir, 'sheet.png')
-    for p in (sp_path, sh_path):
+    for p in ([sp_path] if part != 'sheet' else []) + ([sh_path] if part != 'splash' else []):
         if not os.path.exists(p): print(f'missing {os.path.basename(p)}', file=sys.stderr); sys.exit(3)
-    flags = []; report = {'height_cm': cm}
+    flags = []; report = {'height_cm': cm, 'part': part}
+
+    if part == 'splash':  # the splash and faces only: cut, code checks, the image check
+        step(1, 'Cutting')
+        splash = splash_gaps(np.asarray(Image.open(sp_path).convert('RGBA')), rundir)
+        for n in ['splash'] + FACES:
+            if not os.path.exists(os.path.join(rundir, f'u-{n}.webp')): Image.new('RGBA', (256, 256)).save(os.path.join(rundir, f'u-{n}.webp'), 'WEBP', lossless=True, exact=True)
+        step(2, 'Checking')
+        flags += splash_flags(splash)
+        step(3, 'Checking the images')
+        hk = {'splash': ask_checks([(on_grey(Image.open(sp_path)), 'image/png')], SPLASH_Q, no_ai)}
+        for x in hk['splash'].get('no', []): flags.append(f'Image check (splash): not {x["label"]}' + (f': {x["why"]}' if x['why'] else ''))
+        report['haiku'] = hk; report['checks'] = {'splash': splash, 'ok': not flags, 'flags': flags}
+        report['cost'] = {'haiku_list_usd': round(hk['splash'].get('cli_cost_usd', 0), 5)}
+        json.dump(report, open(os.path.join(rundir, 'report.json'), 'w'), indent=1, default=float)
+        return
 
     step(1, 'Cutting')
-    sim = np.asarray(Image.open(sp_path).convert('RGBA')); splash = splash_gaps(sim, rundir)
+    splash = splash_gaps(np.asarray(Image.open(sp_path).convert('RGBA')), rundir) if part == 'all' else None
     im = np.asarray(Image.open(sh_path).convert('RGBA')); H, W = im.shape[:2]
     cells, rows, lines, d_h, bcy = cells_of(im)
     if len(cells) != len(NAMES): print(f'{len(cells)} cells found, {len(NAMES)} expected', file=sys.stderr); sys.exit(4)
@@ -293,19 +338,17 @@ def main():
     step(2, 'Checking')
     fi = frames['idle']
     stand = {n: round(100 * frames[n]['alpha_height_px'] / fi['alpha_height_px'], 1) for n in STAND if n in figs}
-    checks = {'splash': splash, 'size': [W, H], 'row_heights': [y1 - y0 for y0, y1 in rows], 'lines': lines, 'cells_found': len(cells),
+    checks = {**({'splash': splash} if splash else {}), 'size': [W, H], 'row_heights': [y1 - y0 for y0, y1 in rows], 'lines': lines, 'cells_found': len(cells),
               'stray': {'row_lines_drawn': [list(map(int, b)) for b in d_h]}, 'border_cyan_pct': bcy, 'frames': frames,
               'frames_pass': sum(1 for v in frames.values() if v['pass']), 'standing_vs_idle_pct': stand}
-    empty = [n for n in NAMES if frames[n].get('empty')] + [k for k, v in {'splash': splash['splash'], **splash['faces']}.items() if v.get('missing')]
+    empty = [n for n in NAMES if frames[n].get('empty')]
     if empty: flags.append('Nothing drawn for: ' + ', '.join(empty))
     bad = [n for n in NAMES if not frames[n]['pass'] and not frames[n].get('empty')]
     if bad: flags.append('Some frames touch their edge: ' + ', '.join(bad))
-    if not splash['splash'].get('pass') and not splash['splash'].get('missing'): flags.append('The splash touches its edge or the line')
-    badf = [k.replace('face-', '') if k != 'face' else 'neutral' for k, v in splash['faces'].items() if not v.get('pass') and not v.get('missing')]
-    if badf: flags.append('Some faces touch an edge: ' + ', '.join(badf))
+    if splash: flags += splash_flags(splash)
     if len(d_h) != 2: flags.append(f'The sheet has {len(d_h)} row lines, 2 expected (a stray line or a missing one)')
-    sb = {**{'sheet ' + k: v for k, v in bcy.items() if v > BORDER_PCT}, **{'splash ' + k: v for k, v in splash['border_cyan_pct'].items() if v > BORDER_PCT}}
-    if sb: flags.append('A cyan line runs along an outer edge: ' + ', '.join(f'{k} {v}%' for k, v in sb.items()))
+    sb = {k: v for k, v in bcy.items() if v > BORDER_PCT}
+    if sb: flags.append('A cyan line runs along an outer edge of the sheet: ' + ', '.join(f'{k} {v}%' for k, v in sb.items()))
     off = {n: v for n, v in stand.items() if not STAND_BAND[0] <= v <= STAND_BAND[1]}
     if off: flags.append('Standing frames differ in size from the idle: ' + ', '.join(f'{n} {v}%' for n, v in off.items()))
 
@@ -341,7 +384,7 @@ def main():
         fim = canv[n].crop((max(0, xs.min() - 12), 0, min(canv[n].width, xs.max() + 13), CH)); frs.append(fim.resize((round(fim.width * 0.75), round(CH * 0.75)), Image.LANCZOS))
     strip = Image.new('RGBA', (sum(f.width for f in frs) + 16 * (len(frs) - 1), round(CH * 0.75))); x = 0
     for f in frs: strip.paste(f, (x, 0)); x += f.width + 16
-    hk = {'splash': ask_checks([(on_grey(Image.open(sp_path)), 'image/png')], SPLASH_Q, no_ai),
+    hk = {**({'splash': ask_checks([(on_grey(Image.open(sp_path)), 'image/png')], SPLASH_Q, no_ai)} if part == 'all' else {}),
           'sheet': ask_checks([(on_grey(Image.open(sh_path)), 'image/png'), (on_grey(strip), 'image/png')], SHEET_Q, no_ai)}
     for k, v in hk.items():
         for x in v.get('no', []): flags.append(f'Image check ({k}): not {x["label"]}' + (f': {x["why"]}' if x['why'] else ''))
@@ -351,12 +394,13 @@ def main():
     if no_fx or no_ai: report['fx'] = {'skipped': True}
     else:
         spec = f'u={os.path.join(rundir, "u")}:merc' + (f'|{hint}' if hint else '')
+        t0 = time.time()
         p = subprocess.run(['python3', os.path.join(REPO, 'tools', 'fx-read.py'), rundir, spec], capture_output=True, text=True, cwd=REPO, timeout=900,
                            env={k: v for k, v in os.environ.items() if k not in ('ANTHROPIC_API_KEY', 'OPENAI_API_KEY')})  # Haiku on the login, as haiku()
-        fxp = os.path.join(rundir, 'u.fx.json')
+        fxp = os.path.join(rundir, 'u.fx.json'); ms = int((time.time() - t0) * 1000)
         if p.returncode == 0 and os.path.exists(fxp):
-            fx = json.load(open(fxp)); report['fx'] = {'ok': fx['checks']['ok'], 'flags': fx['checks']['flags'], 'cli_cost_usd': fx.get('cost', 0)}
-        else: report['fx'] = {'error': (p.stderr or p.stdout)[-300:]}
+            fx = json.load(open(fxp)); report['fx'] = {'ok': fx['checks']['ok'], 'flags': fx['checks']['flags'], 'cli_cost_usd': fx.get('cost', 0), 'ms': ms}
+        else: report['fx'] = {'error': (p.stderr or p.stdout)[-300:], 'ms': ms}
 
     checks['ok'] = not flags; checks['flags'] = flags; report['checks'] = checks
     report['cost'] = {'haiku_list_usd': round(read.get('cli_cost_usd', 0) + sum(v.get('cli_cost_usd', 0) for v in hk.values()) + (report['fx'].get('cli_cost_usd') or 0), 5)}

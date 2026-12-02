@@ -1,7 +1,7 @@
 // D-1211, D-1215, D-1216 (docs/design/unit-art.md sections 2-3): the merc card's own-look parts. The player's edits (name, height,
 // archetype, lore: stored as typed, no AI call; free text, so outside choices like a building theme), the height and trade chips, the
-// look the last kept redraw wrote, and the Redraw art button with its progress and the new art waiting beside the old (Keep new / Keep
-// old). Only Redraw calls the AI (web/redraw.ts).
+// look the last kept redraw wrote, and the two redraw buttons (D-1103 point 915: Redraw look and splash, Redraw poses and sprites) with
+// their progress and the new art waiting beside the old (Keep new / Keep old). Only the redraw buttons call the AI (web/redraw.ts).
 
 import { useEffect, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
@@ -10,7 +10,7 @@ import { mercImg } from '../look';
 import { ChoiceBtn, Sprite, type Send } from '../ui';
 import { Chip, Gauge, IconBtn, tip } from '../kit';
 import { SkillIcon } from '../SkillIcon';
-import { bindRedraw, startRedraw, useArtReady, useRedraw } from '../redraw';
+import { bindRedraw, canRedraw, startRedraw, useArtReady, useRedraw } from '../redraw';
 
 type Field = 'name' | 'height' | 'archetype' | 'lore' | 'title';
 const traitOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind === kind)?.name ?? '';
@@ -111,11 +111,11 @@ export function LookLine({ m }: { m: Merc }) {
 
 /**
  * The art column's own-look part: the unit's idle figure at its shown height (a height edit resizes it at once); for a merc (not a
- * thrall or captive, D-0911), Redraw art with its progress; and new art waiting: the old and new splash side by side, the new figure
+ * thrall or captive, D-0911), the two redraw buttons with their progress; and new art waiting: the old and new splash side by side, the new figure
  * beside the old, the check line, Keep new / Keep old (the listed artKeep choices).
  */
 export function ArtPanel({ s, cs, send, m }: { s: GameState; cs: Choice[]; send: Send; m: Merc }) {
-  const job = useRedraw(m.id), ready = useArtReady(), can = !m.thrall && !m.captive;
+  const job = useRedraw(m.id), ready = useArtReady(), can = !m.thrall && !m.captive, own = canRedraw(m, 'sprites');
   useEffect(() => bindRedraw(m.id, s.week, send));
   const nw = m.artNew, newM: Merc | undefined = nw ? { ...m, artSet: nw.art } : undefined;
   const keepNew = cs.find(c => c.cmd.t === 'artKeep' && c.cmd.keep === 'new'), keepOld = cs.find(c => c.cmd.t === 'artKeep' && c.cmd.keep === 'old');
@@ -145,10 +145,17 @@ export function ArtPanel({ s, cs, send, m }: { s: GameState; cs: Choice[]; send:
             <small>{job.step ? `Step ${job.step} of ${job.of}: ${job.label}` : 'Starting the redraw'}</small>
           </div>
         : <div className="mc-job">
-            <button type="button" className="btn small" data-testid="redraw" disabled={ready !== true}
-              {...tip(['Redraw art', 'splash, faces and every pose, in a new look', 'keeps who they are; you pick the old or the new after'])}
-              onClick={() => void startRedraw(m, s.week, send)}>🎨 Redraw art</button>
-            <small className="note">{ready === false ? 'Art drawing is off: no AI key or tools' : 'About 2 minutes · about $0.06'}</small>
+            <span className="row">
+              <button type="button" className="btn small" data-testid="redraw-look" disabled={ready !== true}
+                {...tip(['Redraw look and splash', own ? 'a new look, outfit and colours: the splash and faces; the sprites stay' : 'a new look: the splash, faces and every sprite (the first redraw draws them all)', 'keeps who they are; you pick the old or the new after'])}
+                onClick={() => void startRedraw(m, s.week, send, 'look')}>🎨 Redraw look and splash</button>
+              <button type="button" className="btn small" data-testid="redraw-sprites" disabled={ready !== true || !own}
+                {...tip(['Redraw poses and sprites', 'new poses on the same look: the sprites are drawn again from the current splash, which stays', 'you pick the old or the new after'])}
+                onClick={() => void startRedraw(m, s.week, send, 'sprites')}>🏃 Redraw poses and sprites</button>
+            </span>
+            <small className="note">{ready === false ? 'Art drawing is off: no AI key or tools'
+              : own ? 'Look and splash: about 1 minute, about $0.02 · Poses and sprites: about 2 minutes, about $0.04'
+                : 'The first redraw draws the sprites too: about 2 minutes, about $0.06. Poses and sprites open after it.'}</small>
           </div>)}
     </div>
   );

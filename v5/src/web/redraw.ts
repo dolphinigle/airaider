@@ -1,7 +1,7 @@
 // D-1215 (docs/design/unit-art.md section 3): the GUI's side of the unit art regenerate. One redraw at a time a merc, kept here (not in a
 // screen), so leaving the card keeps it running and showing: start posts the merc's facts (src/unitart/input.ts artInput) to the proxy,
 // then polls its job every 1.5 s; a finished job lands as an artDrawn command (the new art waits beside the old for Keep new / Keep old),
-// a failed one as a toast, nothing stored. Edits never come here: only the Redraw button calls the AI (D-1216).
+// a failed one as a toast, nothing stored. Edits never come here: only the two Redraw buttons call the AI (D-1216, D-1103 point 915).
 
 import { useEffect, useState, useSyncExternalStore } from 'react';
 import type { ArtSet, Choice, Merc, UnitLook } from '../engine/types';
@@ -24,14 +24,23 @@ const fail = (id: string, name: string, text: string): void => {
   pushToast({ icon: '🎨', text: `${name}'s redraw failed: ${text}`, tone: 'bad', kind: `redraw-${id}` });
 };
 
+/**
+ * D-1103 point 915: the redraw's two parts. 'look' draws the look and the splash with faces and keeps the current sprites (a merc on
+ * shared art gets its sprites drawn too); 'sprites' writes new poses on the current look and draws the sheet from the current splash.
+ */
+export type RedrawPart = 'look' | 'sprites';
+/** Whether a part can run for the merc: 'sprites' needs its own kept look and art. */
+export const canRedraw = (m: Merc, part: RedrawPart): boolean => part === 'look' || (!!m.artSet && !!m.look?.spec);
+
 /** Start redrawing a merc (no-op while its redraw runs). `send` and `week` deliver the result; an open card refreshes them (bindRedraw). */
-export async function startRedraw(m: Merc, week: number, send: (c: Choice) => void, base = '/ai'): Promise<void> {
-  if (jobs.has(m.id)) return;
+export async function startRedraw(m: Merc, week: number, send: (c: Choice) => void, part: RedrawPart = 'look', base = '/ai'): Promise<void> {
+  if (jobs.has(m.id) || !canRedraw(m, part)) return;
   const job: Job = { view: { step: 0, of: 1, label: 'Starting' }, week, send, seed: gameSeed };
   jobs.set(m.id, job); changed();
   let id: string;
   try {
-    const r = await fetch(`${base}/art/start`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ input: artInput(m) }) });
+    const current = m.artSet ? { art: m.artSet, ...(m.look ? { look: m.look } : {}) } : undefined;
+    const r = await fetch(`${base}/art/start`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ input: artInput(m), part, ...(current ? { current } : {}) }) });
     const j = await r.json() as { job?: string; error?: string };
     if (!r.ok || !j.job) return fail(m.id, m.name, j.error ?? `the art server answered ${r.status}`);
     id = j.job;

@@ -6,28 +6,51 @@
 // Each run writes a new folder <dir>/<mercId>-<base36 time>/ (served as img/gen/<run>/): the 19 webps, u.fx.json, the raw splash.png and
 // sheet.png, prompts.txt, answer.json, look.json, report.json and run.json (each call's model, tokens and cost). Nothing goes to saves/.
 // One regenerate at a time per server (a queue). The jobs (for the /ai/art routes) live in memory for an hour.
+// D-1103 point 915: the redraw comes in two parts besides the whole (part 'full', the first redraw of a merc on shared art):
+//   'look'    the look write and the splash with faces; the merc's current sprite files are copied into the new run folder, so the new
+//             set is whole (its sprites still show the poses they were drawn with until 'sprites' runs)
+//   'sprites' the pose write on the merc's current look (write.ts renderPoses), then the sheet drawn from its current splash.png and cut;
+//             the current splash and faces are copied in
+// Every call (the writer, each image, cut.py's Haiku reads) also goes to the AI log as an AiCallRecord (o.log: the proxy and the CLI
+// pass logToFile; kinds art-look, art-poses, art-splash, art-sheet, art-read, art-check, art-fx).
 
 import { spawn as nodeSpawn, spawnSync } from 'node:child_process';
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { ArtSet, UnitLook } from '../src/engine/types';
+import type { AiCallRecord } from '../src/ai/types';
+import { IMAGE_MODEL } from '../src/ai/images';
 import { callOpenaiJson, editImage, generateImage, type Fetch } from '../src/ai/images';
 import { limiter } from '../src/ai/claude';
-import { build } from '../src/unitart/build';
+import { build, buildPoses, type ArtSpec } from '../src/unitart/build';
 import { checkSpec } from '../src/unitart/check';
 import { dealSuggestions } from '../src/unitart/deal';
 import type { ArtInput } from '../src/unitart/input';
-import { SHEET_SIZE, SHEET_TEMPLATE, sheetPrompt, splashPrompt } from '../src/unitart/prompts';
-import { renderWrite, WRITE_CALL } from '../src/unitart/write';
+import { SHEET_SIZE, SHEET_TEMPLATE, SPLASH_SIZE, sheetPrompt, splashPrompt } from '../src/unitart/prompts';
+import { renderPoses, renderWrite, WRITE_CALL } from '../src/unitart/write';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 export const CUT_PY = resolve(HERE, 'unitart/cut.py');
 export const TEMPLATE = resolve(HERE, 'unitart', SHEET_TEMPLATE);
 /** Where the run folders go: $UNIT_ART_DIR, else v5/public/img/gen (gitignored; a link to the assets folder on the designer's machine). */
 export const artDir = (): string => process.env.UNIT_ART_DIR ?? resolve(HERE, '../public/img/gen');
-export const STEPS = 11;
-const LABELS = ['Choosing ideas', 'Writing the look', 'Drawing splash and faces', 'Drawing the sprite sheet'];
+/** D-1103 point 915: the whole redraw, or one of its two parts (each button's). */
+export type RegenPart = 'full' | 'look' | 'sprites';
+const CUT_ALL = ['Cutting', 'Checking', 'Reading height', 'Scaling the frames', 'Checking the images', 'Reading effects'];
+/** Each part's step labels, in order (cut.py's are relayed from its STEP lines). */
+export const STEP_LABELS: Record<RegenPart, string[]> = {
+  full: ['Choosing ideas', 'Writing the look', 'Drawing splash and faces', 'Drawing the sprite sheet', ...CUT_ALL, 'Saving'],
+  look: ['Choosing ideas', 'Writing the look', 'Drawing splash and faces', 'Cutting', 'Checking', 'Checking the images', 'Keeping the sprites', 'Saving'],
+  sprites: ['Choosing ideas', 'Writing the poses', 'Drawing the sprite sheet', ...CUT_ALL, 'Saving'],
+};
+export const STEPS = STEP_LABELS.full.length;
+const FRAMES = ['idle', 'idle-b', 'leisure', 'rest', 'rest-b', 'serious', 'hurt', 'celebrate', 'work', 'work-b', 'walk', 'walk-b', 'windup', 'attack'];
+/** The files a run's sheet gave (the 'look' part copies them from the current set) and its splash gave (the 'sprites' part copies them). */
+export const SHEET_FILES = [...FRAMES.map(n => `u-${n}.webp`), 'u.fx.json', 'u-overlay.jpg', 'idle-ruler.jpg', 'sheet.png'];
+export const SPLASH_FILES = ['splash.png', 'u-splash.webp', ...['face', 'face-happy', 'face-serious', 'face-shocked'].map(n => `u-${n}.webp`)];
+/** A check flag about the splash or the faces (cut.py words each flag about one part). */
+export const isSplashFlag = (f: string): boolean => /^(The splash|Some faces|Image check \(splash\)|Nothing drawn for the splash|A cyan line runs along an outer edge of the splash)/.test(f);
 
 export interface RegenOpts {
   key: string;
@@ -38,6 +61,9 @@ export interface RegenOpts {
   seed?: number;                                 // the suggestion deal's seed (default: a fresh random one)
   cutFlags?: string[];                           // extra cut.py flags (tests: --no-fx, --no-ai)
   env?: NodeJS.ProcessEnv;                       // cut.py's environment (tests: UNITART_READ)
+  part?: RegenPart;                              // default 'full'; 'look' with no current art set runs 'full'
+  current?: { art: ArtSet; look?: UnitLook };    // the merc's kept art and look (the parts keep one half of it)
+  log?: (r: AiCallRecord) => void;               // the AI log (the proxy and the CLI: logToFile)
 }
 interface Call { step: string; model: string; tokensIn: number; tokensOut: number; usd: number; seconds: number }
 
@@ -54,9 +80,9 @@ export function pythonFound(): boolean {
 }
 
 /** cut.py as a child process: its "STEP n label" lines relayed as steps 5-10; resolves with report.json. */
-function runCut(run: string, input: ArtInput, o: RegenOpts, step: (label: string) => void): Promise<Record<string, any>> {
+function runCut(run: string, input: ArtInput, o: RegenOpts, step: (label: string) => void, part: 'all' | 'splash' | 'sheet'): Promise<Record<string, any>> {
   const hint = input.weapon ? `fights with ${input.weapon}` : '';
-  const args = [CUT_PY, run, String(input.heightCm), ...(hint ? ['--hint', hint] : []), ...(o.cutFlags ?? [])];
+  const args = [CUT_PY, run, String(input.heightCm), ...(hint ? ['--hint', hint] : []), '--part', part, ...(o.cutFlags ?? [])];
   return new Promise((ok, no) => {
     const child = (o.spawn ?? nodeSpawn)('python3', args, { cwd: run, env: o.env ?? process.env, stdio: ['ignore', 'pipe', 'pipe'] });
     let buf = '', err = '';
@@ -80,65 +106,159 @@ function runCut(run: string, input: ArtInput, o: RegenOpts, step: (label: string
 const queue = limiter(1);
 
 /** One regenerate (queued: one at a time per server). Throws a plain error when a call fails; the run folder then stays unused. */
-export interface RegenResult { look: UnitLook; art: ArtSet; run: string; readSource?: string } // readSource: cut.py's height read ('haiku', or 'alpha' when it fell back)
+export interface RegenResult { look: UnitLook; art: ArtSet; run: string; part: RegenPart; readSource?: string } // readSource: cut.py's height read ('haiku', or 'alpha' when it fell back)
 export function regenerate(input: ArtInput, o: RegenOpts): Promise<RegenResult> {
   return queue(() => regenerateNow(input, o));
 }
 
+/** The part that runs: 'look' on a merc with no art of its own draws everything; 'sprites' needs a kept look and art. */
+export function partFor(want: RegenPart | undefined, current: RegenOpts['current']): RegenPart {
+  if (want === 'sprites') return 'sprites';
+  return want === 'look' && current?.art ? 'look' : 'full';
+}
+
+/** The current set's run folder (its base is img/gen/<run>/u), checked before any paid call to hold `need`. */
+function currentRun(dir: string, art: ArtSet, need: string): string {
+  const m = /^img\/gen\/([A-Za-z0-9_-]+)\/u$/.exec(art.base), run = m ? join(dir, m[1]!) : '';
+  if (!run || !existsSync(run)) throw new Error(`The current art's folder is missing (${art.base})`);
+  if (!existsSync(join(run, need))) throw new Error(`The current art has no ${need} (${art.base})`);
+  return run;
+}
+/** Copies the named files (those there) from one run folder to another. */
+function copyRun(from: string, to: string, files: string[]): void {
+  for (const f of files) if (existsSync(join(from, f))) copyFileSync(join(from, f), join(to, f));
+}
+
 async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult> {
-  const f = o.fetch ?? fetch, t0 = Date.now(), dir = o.dir ?? artDir();
+  const f = o.fetch ?? fetch, t0 = Date.now(), dir = o.dir ?? artDir(), part = partFor(o.part, o.current);
+  const cur = o.current, curSpec = cur?.look?.spec as unknown as ArtSpec | undefined;
+  if (part === 'sprites' && (!cur?.art || !cur.look || !curSpec?.poses)) throw new Error('Redraw the look and splash first: there is no drawn look to pose');
+  const from = part === 'full' ? '' : currentRun(dir, cur!.art, part === 'look' ? 'u-idle.webp' : 'splash.png');
   try { mkdirSync(dir, { recursive: true }); } catch { /* a link to a folder that is there */ }
   const name = `${input.id.replace(/[^A-Za-z0-9_-]/g, '')}-${Date.now().toString(36)}`, run = join(dir, name);
   mkdirSync(run, { recursive: true });
-  const seed = o.seed ?? Math.floor(Math.random() * 2 ** 31);
+  const seed = o.seed ?? Math.floor(Math.random() * 2 ** 31), of = STEP_LABELS[part].length;
   const calls: Call[] = [], steps: { n: number; label: string; at: number }[] = [];
   let n = 0;
-  const step = (label: string): void => { n++; steps.push({ n, label, at: Math.round((Date.now() - t0) / 100) / 10 }); o.onStep?.(n, STEPS, label); };
+  const step = (label: string): void => { n++; steps.push({ n, label, at: Math.round((Date.now() - t0) / 100) / 10 }); o.onStep?.(n, of, label); };
   const runLog = (extra: Record<string, unknown>) => save(run, 'run.json', {
-    merc: input.id, name: input.name, seed, started: new Date(t0).toISOString(), steps, calls,
+    merc: input.id, name: input.name, part, seed, started: new Date(t0).toISOString(), steps, calls,
     openaiUsd: +calls.reduce((s, c) => s + c.usd, 0).toFixed(5), seconds: Math.round((Date.now() - t0) / 100) / 10, ...extra,
   });
-  try {
-    step(LABELS[0]!);
-    const deal = dealSuggestions(input, seed);
-
-    step(LABELS[1]!);
-    const w = renderWrite(input, deal);
-    let t = Date.now();
-    let ans: Awaited<ReturnType<typeof callOpenaiJson>>;
-    try { ans = await callOpenaiJson(o.key, w.system, w.user, { model: WRITE_CALL.model, effort: WRITE_CALL.reasoning_effort }, f); } catch (e) {
-      throw new Error(`The look writer gave no usable answer (${e instanceof Error ? e.message : String(e)})`);
+  /** One AI log row (the AI log's AiCallRecord). */
+  const log = (kind: string, at: number, r: Partial<AiCallRecord> & Pick<AiCallRecord, 'model' | 'prompt'>): void => {
+    try {
+      o.log?.({ at: new Date(at).toISOString(), kind, id: name, ms: Date.now() - at, tokensIn: 0, tokensOut: 0, cost: 0, status: 'ok', raw: '', ...r,
+        ...(r.error ? { error: mask(r.error) } : {}) });
+    } catch { /* the log never stops a redraw */ }
+  };
+  const why = (e: unknown): string => (e instanceof Error ? e.message : String(e));
+  /** One image call, logged; its png saved as `file`. */
+  const image = async (kind: string, label: string, prompt: string, size: string, go: () => ReturnType<typeof generateImage>, file: string): Promise<Buffer> => {
+    const t = Date.now();
+    try {
+      const r = await go();
+      calls.push({ step: kind, model: IMAGE_MODEL, tokensIn: r.usage?.input_tokens ?? 0, tokensOut: r.usage?.output_tokens ?? 0, usd: r.usd, seconds: (Date.now() - t) / 1000 });
+      writeFileSync(join(run, file), r.png);
+      log(`art-${kind}`, t, { provider: 'openai', model: IMAGE_MODEL, tokensIn: r.usage?.input_tokens ?? 0, tokensOut: r.usage?.output_tokens ?? 0, cost: r.usd,
+        prompt: { system: '', user: prompt }, raw: `saved ${join(run, file)} (${size} png, ${r.png.length} bytes)` });
+      return r.png;
+    } catch (e) {
+      log(`art-${kind}`, t, { provider: 'openai', model: IMAGE_MODEL, status: 'fallback', error: why(e), prompt: { system: '', user: prompt } });
+      throw new Error(`${label} could not be drawn (${why(e)})`);
     }
-    calls.push({ step: 'look', model: WRITE_CALL.model, tokensIn: ans.tokensIn, tokensOut: ans.tokensOut, usd: ans.usd, seconds: (Date.now() - t) / 1000 });
-    save(run, 'answer.json', ans.json);
-    const b = build(input, deal, ans.json), checked = checkSpec(b.spec, deal);
-    const look: UnitLook = { ...b.look, spec: checked.spec as unknown as Record<string, unknown> };
-    const pSplash = splashPrompt(checked.spec), pSheet = sheetPrompt(checked.spec);
-    save(run, 'prompts.txt', `== look (system)\n${w.system}\n\n== look (user)\n${w.user}\n\n== splash\n${pSplash}\n\n== sheet\n${pSheet}\n`);
-    save(run, 'look.json', { look, check: checked.check, deal });
+  };
+  /** The writer call (the look, or the poses), logged. */
+  const write = async (kind: string, w: { system: string; user: string }, label: string): Promise<Record<string, unknown>> => {
+    const t = Date.now();
+    try {
+      const ans = await callOpenaiJson(o.key, w.system, w.user, { model: WRITE_CALL.model, effort: WRITE_CALL.reasoning_effort }, f);
+      calls.push({ step: kind, model: WRITE_CALL.model, tokensIn: ans.tokensIn, tokensOut: ans.tokensOut, usd: ans.usd, seconds: (Date.now() - t) / 1000 });
+      log(`art-${kind}`, t, { provider: 'luna', model: WRITE_CALL.model, tokensIn: ans.tokensIn, tokensOut: ans.tokensOut, cost: ans.usd, prompt: w, raw: ans.text });
+      save(run, 'answer.json', ans.json);
+      return ans.json;
+    } catch (e) {
+      log(`art-${kind}`, t, { provider: 'luna', model: WRITE_CALL.model, status: 'fallback', error: why(e), prompt: w });
+      throw new Error(`${label} gave no usable answer (${why(e)})`);
+    }
+  };
+  /** cut.py's Haiku calls (the height read, the image checks, the effects read), from its report, logged. */
+  const logReads = (rep: Record<string, any>): void => {
+    const sub = (c: Record<string, any>, usd: unknown) => ({ provider: 'haiku' as const, model: String(c.model ?? 'haiku'), tokensIn: Number(c.tokens_in) || 0,
+      tokensOut: Number(c.tokens_out) || 0, cost: 'subscription' as const, listUsd: Number(usd) || 0 });
+    const at = (c: Record<string, any>) => Date.now() - (Number(c.ms) || 0);
+    const rd = rep.read as Record<string, any> | undefined;
+    if (rd?.call) {
+      const err = rd.error ?? (rd.source === 'haiku' ? undefined : rd.why_alpha);
+      log('art-read', at(rd.call), { ...sub(rd.call, rd.cli_cost_usd), ms: Number(rd.call.ms) || 0, prompt: { system: String(rd.call.system ?? ''), user: `${rd.call.user ?? ''}\n\n(image: ${join(run, 'idle-ruler.jpg')})` },
+        raw: String(rd.answer ?? ''), ...(err ? { status: 'fallback' as const, error: `${err}; the height came from the figure's outline` } : {}) });
+    }
+    for (const [k, h] of Object.entries((rep.haiku ?? {}) as Record<string, Record<string, any>>)) {
+      if (!h?.call) continue;
+      const err = h.error ?? (h.unparsed ? 'no usable answer' : undefined);
+      log('art-check', at(h.call), { ...sub(h.call, h.cli_cost_usd), id: `${name} ${k}`, ms: Number(h.call.ms) || 0,
+        prompt: { system: String(h.call.system ?? ''), user: `${h.call.user ?? ''}\n\n(images: ${h.call.images ?? 0}, the ${k === 'sheet' ? 'sheet.png and the cut frames' : 'splash.png'} on grey)` },
+        raw: String(h.answer ?? ''), ...(err ? { status: 'fallback' as const, error: String(err) } : {}) });
+    }
+    const fx = rep.fx as Record<string, any> | undefined;
+    if (fx && !fx.skipped) {
+      log('art-fx', Date.now() - (Number(fx.ms) || 0), { ...sub({}, fx.cli_cost_usd), ms: Number(fx.ms) || 0,
+        prompt: { system: '', user: `tools/fx-read.py on ${join(run, 'u')}-*.webp (its own prompts; the read is ${join(run, 'u.fx.json')})` },
+        raw: fx.error ? '' : JSON.stringify({ ok: fx.ok, flags: fx.flags }), ...(fx.error ? { status: 'fallback' as const, error: String(fx.error).slice(-200) } : {}) });
+    }
+  };
+  try {
+    step(STEP_LABELS[part][0]!);
+    const deal = dealSuggestions(input, seed);
+    let look: UnitLook, pSplash = '', pSheet = '', prompts = '';
 
-    step(LABELS[2]!);
-    t = Date.now();
-    const sp = await generateImage(o.key, pSplash, f).catch(e => { throw new Error(`The splash and faces could not be drawn (${e instanceof Error ? e.message : String(e)})`); });
-    calls.push({ step: 'splash', model: 'gpt-image-2.5-sunburst', tokensIn: sp.usage?.input_tokens ?? 0, tokensOut: sp.usage?.output_tokens ?? 0, usd: sp.usd, seconds: (Date.now() - t) / 1000 });
-    writeFileSync(join(run, 'splash.png'), sp.png);
+    step(STEP_LABELS[part][1]!);
+    if (part === 'sprites') {
+      const cl = cur!.look!.look, w = renderPoses(input, deal, { look: cl.look, clothes: cl.clothes, gear: cl.gear, body: curSpec!.body });
+      const b = buildPoses(input, deal, await write('poses', w, 'The pose writer'), cur!.look!), checked = checkSpec(b.spec, deal);
+      // the splash and faces are drawn already: the check's fallbacks never change them
+      const spec: ArtSpec = { ...checked.spec, poses: { ...checked.spec.poses, splash: curSpec!.poses.splash }, faces: curSpec!.faces };
+      look = { ...b.look, spec: spec as unknown as Record<string, unknown> };
+      pSheet = sheetPrompt(spec);
+      prompts = `== poses (system)\n${w.system}\n\n== poses (user)\n${w.user}\n\n== sheet\n${pSheet}\n`;
+      save(run, 'look.json', { look, check: checked.check, deal });
+    } else {
+      const w = renderWrite(input, deal);
+      const b = build(input, deal, await write('look', w, 'The look writer')), checked = checkSpec(b.spec, deal);
+      look = { ...b.look, spec: checked.spec as unknown as Record<string, unknown> };
+      pSplash = splashPrompt(checked.spec); pSheet = part === 'full' ? sheetPrompt(checked.spec) : '';
+      prompts = `== look (system)\n${w.system}\n\n== look (user)\n${w.user}\n\n== splash\n${pSplash}\n` + (pSheet ? `\n== sheet\n${pSheet}\n` : '');
+      save(run, 'look.json', { look, check: checked.check, deal });
+    }
+    save(run, 'prompts.txt', prompts);
 
-    step(LABELS[3]!);
-    t = Date.now();
-    const sh = await editImage(o.key, pSheet, [readFileSync(TEMPLATE), sp.png], SHEET_SIZE, f).catch(e => { throw new Error(`The sprite sheet could not be drawn (${e instanceof Error ? e.message : String(e)})`); });
-    calls.push({ step: 'sheet', model: 'gpt-image-2.5-sunburst', tokensIn: sh.usage?.input_tokens ?? 0, tokensOut: sh.usage?.output_tokens ?? 0, usd: sh.usd, seconds: (Date.now() - t) / 1000 });
-    writeFileSync(join(run, 'sheet.png'), sh.png);
+    let splash: Buffer;
+    if (part === 'sprites') { copyRun(from, run, SPLASH_FILES); splash = readFileSync(join(run, 'splash.png')); }
+    else {
+      step('Drawing splash and faces');
+      splash = await image('splash', 'The splash and faces', pSplash, SPLASH_SIZE, () => generateImage(o.key, pSplash, f), 'splash.png');
+    }
+    if (part !== 'look') {
+      step('Drawing the sprite sheet');
+      await image('sheet', 'The sprite sheet', pSheet, SHEET_SIZE, () => editImage(o.key, pSheet, [readFileSync(TEMPLATE), splash], SHEET_SIZE, f), 'sheet.png');
+    }
 
-    const report = await runCut(run, input, o, step);
+    const report = await runCut(run, input, o, step, part === 'full' ? 'all' : part === 'look' ? 'splash' : 'sheet');
+    logReads(report);
+    if (part === 'look') { step('Keeping the sprites'); copyRun(from, run, SHEET_FILES); }
 
     step('Saving');
     const usd = +calls.reduce((s, c) => s + c.usd, 0).toFixed(5);
+    const mine: string[] = Array.isArray(report.checks?.flags) ? report.checks.flags as string[] : [];
+    // a part keeps the other half's flags from the current set
+    const kept = part === 'full' ? [] : (cur!.art.checks?.flags ?? []).filter(x => (part === 'look' ? !isSplashFlag(x) : isSplashFlag(x)));
+    const flags = [...mine, ...kept];
     const art: ArtSet = {
-      base: `img/gen/${name}/u`, drawnCm: input.heightCm, week: 0,
-      checks: { ok: !!report.checks?.ok, flags: Array.isArray(report.checks?.flags) ? report.checks.flags as string[] : [] }, costUsd: usd,
+      base: `img/gen/${name}/u`, drawnCm: part === 'look' ? cur!.art.drawnCm : input.heightCm, week: 0,
+      checks: { ok: !flags.length, flags }, costUsd: usd,
     };
-    runLog({ ok: true, art, readSource: report.read?.source, haikuListUsd: report.cost?.haiku_list_usd ?? 0 });
-    return { look, art, run, ...(typeof report.read?.source === 'string' ? { readSource: report.read.source as string } : {}) };
+    runLog({ ok: true, art, readSource: report.read?.source, haikuListUsd: report.cost?.haiku_list_usd ?? 0, ...(from ? { kept: from } : {}) });
+    return { look, art, run, part, ...(typeof report.read?.source === 'string' ? { readSource: report.read.source as string } : {}) };
   } catch (e) {
     const msg = mask(e instanceof Error ? e.message : String(e));
     try { runLog({ ok: false, error: msg }); } catch { /* the folder is gone */ }
@@ -153,9 +273,9 @@ const HOUR = 3_600_000;
 let jobNo = 0;
 
 /** Starts a job running `go` (a regenerate) and returns its id at once. */
-export function startJob(go: (onStep: (n: number, of: number, label: string) => void) => Promise<{ look: UnitLook; art: ArtSet }>, now = Date.now()): string {
+export function startJob(go: (onStep: (n: number, of: number, label: string) => void) => Promise<{ look: UnitLook; art: ArtSet }>, now = Date.now(), of = STEPS): string {
   pruneJobs(now);
-  const id = `${now.toString(36)}-${++jobNo}`, job: ArtJob = { id, step: 0, of: STEPS, label: 'Waiting', done: false, at: now };
+  const id = `${now.toString(36)}-${++jobNo}`, job: ArtJob = { id, step: 0, of, label: 'Waiting', done: false, at: now };
   JOBS.set(id, job);
   go((n, of, label) => { job.step = n; job.of = of; job.label = label; })
     .then(r => { job.result = { look: r.look, art: r.art }; job.done = true; job.label = 'Done'; })

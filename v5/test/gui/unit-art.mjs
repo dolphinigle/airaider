@@ -1,5 +1,5 @@
 // GUI check, the merc card's own-look parts (D-1211, D-1215, D-1216; MercArt.tsx, web/redraw.ts): from a new game saved on a merc's card
-// (unit-art-save.ts): edit the name (the head shows it), edit the height (the figure's --k scales by new cm / old cm), press Redraw art against a
+// (unit-art-save.ts): edit the name (the head shows it), edit the height (the figure's --k scales by new cm / old cm), press Redraw look and splash against a
 // stubbed proxy (the progress line shows its step, then the new splash waits with Keep new / Keep old), press Keep new (the card's splash
 // is the new set's, and its look line shows). An existing shared sheet stands in for the redrawn files: nothing is drawn or written.
 //   AI_PROXY_PORT=3299 npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/unit-art.mjs [--url http://localhost:$AIRAIDER_TEST_PORT/]
@@ -42,7 +42,10 @@ const k = () => page.locator('.mc-fig .spr').first().evaluate(e => parseFloat(e.
 await page.goto(URL);
 await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), JSON.stringify(save));
 await page.reload();
-await click('button:has-text("Continue")'); // the save stands on the merc's card
+await click('button:has-text("Continue")'); // the week opens on the hold (D-1199): the merc's card through the roster
+if (!(await page.locator('[data-testid="hold"]').count())) { await click('button:has-text("← Back")'); await page.waitForSelector('[data-testid="hold"]'); }
+await click('[data-door="roster"]'); await page.waitForSelector('[data-testid="roster-cards"]');
+await click(`[data-testid="roster-card"]:has-text("${merc.name}") .k-pc.press`); await click('[data-testid="unit-popup"] [data-testid="inspect-open"]');
 await page.waitForSelector('.mcard [data-testid="art-panel"]');
 check(await page.locator('.mc-who').first().innerText().then(t => t.includes(`${merc.heightCm} cm`) && /Body type: \w+/.test(t)), `the who row shows "${merc.heightCm} cm" and the Body type`);
 
@@ -58,9 +61,13 @@ await page.waitForFunction(old => parseFloat(document.querySelector('.mc-fig .sp
 const h1 = Number((await page.locator('.mc-who').first().innerText()).match(/(\d+) cm/)?.[1]), k1 = await k();
 check(h1 === want && Math.abs(k1 / k0 - h1 / merc.heightCm) < 1e-6, `the height edit ${merc.heightCm} → ${h1} cm scales the figure ${k0.toFixed(4)} → ${k1.toFixed(4)} (× ${(h1 / merc.heightCm).toFixed(4)})`);
 
-// Redraw art: the progress line, then the new art beside the old
-check(await page.locator('[data-testid="redraw"]').isEnabled(), 'Redraw art is on (the stubbed ping says art: true)');
-await click('[data-testid="redraw"]');
+// the two redraw buttons (D-1103 point 915): on shared art only the look and splash one is on (it draws the sprites too the first time)
+check(await page.locator('[data-testid="redraw-look"]').isEnabled(), 'Redraw look and splash is on (the stubbed ping says art: true)');
+check(!(await page.locator('[data-testid="redraw-sprites"]').isEnabled()), 'Redraw poses and sprites is off on shared art');
+const note = await page.locator('.mc-job .note').first().innerText();
+check(note.includes('The first redraw draws the sprites too'), `the note says why: "${note}"`);
+await page.screenshot({ path: join(OUT, 'buttons.png'), fullPage: true });
+await click('[data-testid="redraw-look"]');
 const prog = await page.waitForSelector('[data-testid="redraw-progress"]:has-text("Step 3 of 11")', { timeout: 5000 }).then(e => e.innerText(), () => '');
 check(prog.includes('Step 3 of 11: Drawing splash and faces'), `the progress line reads "${prog.replace(/\s+/g, ' ')}"`);
 await page.waitForSelector('[data-testid="art-new"]', { timeout: 8000 }).catch(() => {});
@@ -79,6 +86,9 @@ const splash = await page.locator('.mc-splashimg img').first().getAttribute('src
 check(splash?.startsWith(STUB) === true, `after Keep new the card's splash is the new set's (${splash})`);
 const look = await page.locator('[data-testid="merc-look"]').innerText().catch(() => '');
 check(look.includes('a rugged ranger') && look.includes('moss'), 'the look line shows the kept look and its colours');
+check(await page.locator('[data-testid="redraw-sprites"]').isEnabled(), 'with its own art, Redraw poses and sprites is on');
+const note2 = await page.locator('.mc-job .note').first().innerText();
+check(note2.includes('Poses and sprites: about 2 minutes'), `the note gives both parts' time and cost: "${note2}"`);
 await page.screenshot({ path: join(OUT, 'kept.png'), fullPage: true });
 console.log(join(OUT, 'new-art.png'), join(OUT, 'kept.png'));
 

@@ -7,7 +7,11 @@ import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { afterAll, describe, expect, it } from 'vitest';
 import { editImage, generateImage, imageUsd, textUsd, type Fetch } from '../src/ai/images';
-import { getJob, pruneJobs, regenerate, startJob, STEPS } from '../server/unitart';
+import { EventEmitter } from 'node:events';
+import { PassThrough } from 'node:stream';
+import { getJob, isSplashFlag, pruneJobs, regenerate, SHEET_FILES, SPLASH_FILES, startJob, STEP_LABELS, STEPS, type RegenResult } from '../server/unitart';
+import type { AiCallRecord } from '../src/ai/types';
+import type { ArtSpec } from '../src/unitart/build';
 import { e0429Input, json, RAW } from './unitart/helpers';
 
 const KEY = 'sk-testkey-not-real-0123456789';
@@ -78,6 +82,12 @@ describe('the job store', () => {
   });
 });
 
+/** A merc's facts with no E-0429 files (the stub-cut test runs in any checkout). */
+const e0429InputLite = {
+  id: 'm7', name: 'Testa', race: 'westerner', gender: 'woman', background: 'Sellsword', weapon: 'longsword', styles: ['Two-handed'], battle: ['Melee'],
+  traits: ['Brave'], personality: ['Brave'], archetypes: ['knight'], persona: 'knight', bio: 'A sellsword.', workSkills: ['Smithing'],
+  body: 'athletic', heightCm: 172, bulge: false, job: 'Smithing',
+};
 const py = spawnSync('python3', ['-c', 'import numpy, PIL'], { timeout: 20_000 }).status === 0;
 describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v76)', () => {
   if (!RAW) console.warn('pipeline skipped: E-0429 raw/ (the v76 images and Luna answers) is not in this checkout or ../airaider');
@@ -90,13 +100,19 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
     expect(asked.map(a => a.url.split('/').pop())).toEqual(['completions']);
   });
 
+  // the full run's folder and result: the two parts below start from it as the merc's current art
+  let dir = '', full: RegenResult | undefined;
+  const answer = () => JSON.stringify(JSON.parse(readFileSync(resolve(RAW!, 'luna/firoz.json'), 'utf8')).answer);
+  const images = () => [readFileSync(resolve(RAW!, 'sep/firoz-v76.png')), readFileSync(resolve(RAW!, 'art/firoz-v76-sheet.png'))] as const;
+  const cut = { cutFlags: ['--no-ai', '--no-fx'], env: { ...process.env, UNITART_READ: FIXTURE } };
+
   it('writes the 19 webps on the game canvas, the report and the run log, and returns the art set', async () => {
-    const dir = mkdtempSync(join(tmpdir(), 'unitart-')); tmp.push(dir);
-    const answer = JSON.stringify(JSON.parse(readFileSync(resolve(RAW!, 'luna/firoz.json'), 'utf8')).answer);
-    const { f, asked } = stubFetch(answer, readFileSync(resolve(RAW!, 'sep/firoz-v76.png')), readFileSync(resolve(RAW!, 'art/firoz-v76-sheet.png')));
-    const steps: [number, number, string][] = [];
-    const r = await regenerate(input, { key: KEY, dir, fetch: f, seed: 42, onStep: (n, of, l) => steps.push([n, of, l]),
-      cutFlags: ['--no-ai', '--no-fx'], env: { ...process.env, UNITART_READ: FIXTURE } });
+    dir = mkdtempSync(join(tmpdir(), 'unitart-')); tmp.push(dir);
+    const { f, asked } = stubFetch(answer(), ...images());
+    const steps: [number, number, string][] = [], logged: AiCallRecord[] = [];
+    const r = await regenerate(input, { key: KEY, dir, fetch: f, seed: 42, onStep: (n, of, l) => steps.push([n, of, l]), log: x => logged.push(x), ...cut });
+    full = r;
+    expect(r.part).toBe('full');
     expect(steps.map(s => s[0])).toEqual(Array.from({ length: STEPS }, (_, i) => i + 1));
     expect(steps.map(s => s[2])).toEqual(['Choosing ideas', 'Writing the look', 'Drawing splash and faces', 'Drawing the sprite sheet',
       'Cutting', 'Checking', 'Reading height', 'Scaling the frames', 'Checking the images', 'Reading effects', 'Saving']);
@@ -137,7 +153,84 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
     expect(r.art.costUsd).toBe(log.openaiUsd);
     for (const x of files) if (/\.(json|txt)$/.test(x)) expect(readFileSync(join(run, x), 'utf8')).not.toContain('sk-');
     expect(existsSync(join(run, 'u.fx.json'))).toBe(false); // --no-fx
+
+    // D-1103 point 915: every call in the AI log (no Haiku row: --no-ai and a canned read)
+    expect(logged.map(x => x.kind)).toEqual(['art-look', 'art-splash', 'art-sheet']);
+    const name = r.run.split('/').pop()!;
+    for (const x of logged) expect(x).toMatchObject({ id: name, status: 'ok' });
+    expect(logged[0]).toMatchObject({ provider: 'luna', model: 'gpt-6-luna', tokensIn: 4200, tokensOut: 2400, cost: textUsd(4200, 2400), raw: answer() });
+    const prompts = readFileSync(join(run, 'prompts.txt'), 'utf8');
+    expect(prompts).toContain(logged[0]!.prompt.user);
+    expect(logged[1]).toMatchObject({ provider: 'openai', model: 'gpt-image-2.5-sunburst', tokensIn: 1500, tokensOut: 1100, cost: imageUsd(usage), prompt: { system: '' } });
+    expect(prompts).toContain(`== splash\n${logged[1]!.prompt.user}\n`);
+    expect(prompts).toContain(`== sheet\n${logged[2]!.prompt.user}\n`);
+    expect(logged[1]!.raw).toMatch(new RegExp(`^saved ${join(run, 'splash.png')} \\(1024x1024 png, \\d+ bytes\\)$`));
+    expect(logged[2]!.raw).toContain(join(run, 'sheet.png'));
+    for (const x of logged) expect(JSON.stringify(x)).not.toContain('sk-');
   }, 180_000);
+
+  it('look and splash: the writer and the splash only; the current sprites are copied in and the new set is whole', async () => {
+    expect(full).toBeDefined();
+    const old = join(dir, full!.run.split('/').pop()!);
+    const { f, asked } = stubFetch(answer(), ...images());
+    const steps: string[] = [], logged: AiCallRecord[] = [];
+    const flagged = { ...full!.art, checks: { ok: false, flags: ['Some frames touch their edge: walk', 'The splash touches its edge or the line'] } };
+    const r = await regenerate(input, { key: KEY, dir, fetch: f, seed: 43, part: 'look', current: { art: flagged, look: full!.look }, onStep: (_n, _of, l) => steps.push(l), log: x => logged.push(x), ...cut });
+    expect(r.part).toBe('look');
+    expect(steps).toEqual(STEP_LABELS.look);
+    expect(asked.map(a => a.url.split('/').pop())).toEqual(['completions', 'generations']);
+    expect(logged.map(x => x.kind)).toEqual(['art-look', 'art-splash']);
+    const run = join(dir, r.run.split('/').pop()!), files = readdirSync(run);
+    expect(files.filter(x => x.endsWith('.webp'))).toHaveLength(19);
+    for (const x of SHEET_FILES) if (existsSync(join(old, x))) expect(readFileSync(join(run, x)).equals(readFileSync(join(old, x)))).toBe(true);
+    expect(r.art.drawnCm).toBe(full!.art.drawnCm);
+    expect(r.art.base).toBe(`img/gen/${r.run.split('/').pop()}/u`);
+    // the sheet's flag is kept from the current set, the splash's comes from this run's cut
+    expect(r.art.checks.flags).toContain('Some frames touch their edge: walk');
+    expect(r.art.checks.flags.filter(isSplashFlag)).toEqual(JSON.parse(readFileSync(join(run, 'report.json'), 'utf8')).checks.flags);
+    expect(JSON.parse(readFileSync(join(run, 'run.json'), 'utf8'))).toMatchObject({ part: 'look', ok: true });
+    expect(readFileSync(join(run, 'prompts.txt'), 'utf8')).not.toContain('== sheet');
+  }, 180_000);
+
+  it('poses and sprites: the pose writer on the current look, the sheet from the current splash; the splash and faces are copied in', async () => {
+    expect(full).toBeDefined();
+    const old = join(dir, full!.run.split('/').pop()!);
+    const { f, asked } = stubFetch(answer(), ...images());
+    const steps: string[] = [], logged: AiCallRecord[] = [];
+    const r = await regenerate(input, { key: KEY, dir, fetch: f, seed: 44, part: 'sprites', current: { art: full!.art, look: full!.look }, onStep: (_n, _of, l) => steps.push(l), log: x => logged.push(x), ...cut });
+    expect(r.part).toBe('sprites');
+    expect(steps).toEqual(STEP_LABELS.sprites);
+    expect(asked.map(a => a.url.split('/').pop())).toEqual(['completions', 'edits']);
+    expect(logged.map(x => x.kind)).toEqual(['art-poses', 'art-sheet']);
+    const user = JSON.parse(asked[0]!.body as string).messages[1].content as string;
+    expect(user).toContain('THE LOOK (already drawn');
+    expect(user).toContain(`Clothes: ${full!.look.look.clothes}`);
+    const ims = (asked[1]!.body as FormData).getAll('image[]') as Blob[];
+    expect(Buffer.from(await ims[1]!.arrayBuffer()).equals(readFileSync(join(old, 'splash.png')))).toBe(true);
+    const run = join(dir, r.run.split('/').pop()!);
+    for (const x of SPLASH_FILES) expect(readFileSync(join(run, x)).equals(readFileSync(join(old, x)))).toBe(true);
+    expect(readdirSync(run).filter(x => x.endsWith('.webp'))).toHaveLength(19);
+    const was = full!.look.spec as unknown as ArtSpec, now = r.look.spec as unknown as ArtSpec;
+    expect(r.look.look).toEqual(full!.look.look);
+    expect(now.poses.splash).toBe(was.poses.splash);
+    expect(now.faces).toEqual(was.faces);
+    expect(now.clothes).toBe(was.clothes);
+    expect(r.art.drawnCm).toBe(input.heightCm);
+    expect(JSON.parse(readFileSync(join(run, 'report.json'), 'utf8')).part).toBe('sheet');
+  }, 180_000);
+
+  it('poses and sprites without a kept look is refused before any call; a failed image call is logged as a fallback', async () => {
+    const { f, asked } = stubFetch(answer(), ...images());
+    await expect(regenerate(input, { key: KEY, dir, fetch: f, part: 'sprites' })).rejects.toThrow(/^Redraw the look and splash first/);
+    await expect(regenerate(input, { key: KEY, dir, fetch: f, part: 'look', current: { art: { ...full!.art, base: 'img/gen/gone-1/u' } } })).rejects.toThrow(/^The current art's folder is missing/);
+    expect(asked).toEqual([]);
+    const logged: AiCallRecord[] = [];
+    const bad = (async (url: string | URL | Request, init?: RequestInit) => (String(url).endsWith('/images/generations') ? reply({ error: { message: 'billing' } }, 400) : f(url, init))) as Fetch;
+    await expect(regenerate(input, { key: KEY, dir, fetch: bad, log: x => logged.push(x) })).rejects.toThrow(/^The splash and faces could not be drawn \(OpenAI image 400: billing\)/);
+    expect(logged.map(x => [x.kind, x.status])).toEqual([['art-look', 'ok'], ['art-splash', 'fallback']]);
+    expect(logged[1]!.error).toBe('OpenAI image 400: billing');
+    expect(logged[1]!.prompt.user).toMatch(/^Use: one character's art/);
+  });
 });
 
 describe('the height read check (cut.py)', () => {
@@ -156,5 +249,37 @@ print(json.dumps(cut.height_read(a, fi, 180.0, sys.argv[2], False)))`;
     writeFileSync(read, JSON.stringify({ skull_top: 120, feet_bottom: 350 })); // a read at the chest still falls back to the alpha box
     const bad = JSON.parse(spawnSync('python3', ['-c', py, resolve(__dirname, '../server/unitart'), dir], { encoding: 'utf8', env: { ...process.env, UNITART_READ: read } }).stdout) as Record<string, unknown>;
     expect(bad).toMatchObject({ source: 'alpha', skull_top_px: 10 });
+  });
+});
+
+describe('D-1103 point 915: cut.py\'s Haiku calls in the AI log (a stub cut: no python, no Haiku)', () => {
+  it('the height read, the two image checks and the effects read each log a row; a read that fell back is a fallback row', async () => {
+    const dir = mkdtempSync(join(tmpdir(), 'unitart-')); tmp.push(dir);
+    const call = (user: string, images: number) => ({ system: 'You check.', user, model: 'claude-haiku-5', images, tokens_in: 1200, tokens_out: 80, ms: 4000 });
+    const report = {
+      read: { source: 'alpha', why_alpha: 'the read is too far from the figure', answer: '{"skull_top": 5, "feet_bottom": 9}', cli_cost_usd: 0.002, call: call('Give two ruler readings', 1) },
+      haiku: { splash: { answer: '{"answers": []}', cli_cost_usd: 0.003, no: [], call: call('splash questions', 1) },
+        sheet: { error: 'timeout', call: call('sheet questions', 2) } },
+      fx: { ok: true, flags: [], cli_cost_usd: 0.004, ms: 9000 },
+      checks: { ok: true, flags: [] }, cost: { haiku_list_usd: 0.009 },
+    };
+    const spawn = ((_cmd: string, _args: string[], o: { cwd: string }) => {
+      const child = Object.assign(new EventEmitter(), { stdout: new PassThrough(), stderr: new PassThrough() });
+      setTimeout(() => { writeFileSync(join(o.cwd, 'report.json'), JSON.stringify(report)); child.stdout.write('STEP 1 Cutting\n'); child.emit('close', 0); }, 5);
+      return child;
+    }) as never;
+    const { f } = stubFetch(JSON.stringify({}), Buffer.from('s'), Buffer.from('h'));
+    const logged: AiCallRecord[] = [];
+    const r = await regenerate({ ...e0429InputLite, id: 'm7' }, { key: KEY, dir, fetch: f, spawn, seed: 1, log: x => logged.push(x) });
+    const name = r.run.split('/').pop()!;
+    expect(logged.map(x => [x.kind, x.id, x.status])).toEqual([['art-look', name, 'ok'], ['art-splash', name, 'ok'], ['art-sheet', name, 'ok'],
+      ['art-read', name, 'fallback'], ['art-check', `${name} splash`, 'ok'], ['art-check', `${name} sheet`, 'fallback'], ['art-fx', name, 'ok']]);
+    const read = logged[3]!;
+    expect(read).toMatchObject({ provider: 'haiku', model: 'claude-haiku-5', cost: 'subscription', listUsd: 0.002, tokensIn: 1200, tokensOut: 80, ms: 4000,
+      raw: report.read.answer, error: "the read is too far from the figure; the height came from the figure's outline" });
+    expect(read.prompt.system).toBe('You check.');
+    expect(read.prompt.user).toContain('Give two ruler readings');
+    expect(logged[5]!.error).toBe('timeout');
+    expect(logged[6]).toMatchObject({ cost: 'subscription', listUsd: 0.004, ms: 9000, raw: '{"ok":true,"flags":[]}' });
   });
 });

@@ -6,6 +6,7 @@ import { artTable, newMerc } from '../src/engine/roster';
 import { seedRng } from '../src/engine/rng';
 import type { ArtSet, GameState, Merc, UnitLook } from '../src/engine/types';
 import { artCmd, editCmd, regenCmd, unitArg, type ArtTools } from '../src/cli/unitart';
+import type { RegenOpts } from '../server/unitart';
 import { renderScreen, textChoices } from '../src/cli/screen';
 
 const traitOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind === kind)?.name ?? '';
@@ -19,12 +20,12 @@ const LOOK: UnitLook = {
 };
 const ART: ArtSet = { base: 'img/gen/m1-abc/u', drawnCm: 181, week: 0, checks: { ok: false, flags: ['walk touches its left edge'] }, costUsd: 0.0612 };
 /** A stub regenerate: the step lines, then a canned result (no OpenAI, no image, no python). */
-const stub = (calls: unknown[] = []): (() => Promise<ArtTools>) => async () => ({
+const stub = (calls: unknown[] = [], opts: RegenOpts[] = []): (() => Promise<ArtTools>) => async () => ({
   key: 'sk-test', missing: [],
   regenerate: async (input, o) => {
-    calls.push(input);
+    calls.push(input); opts.push(o);
     o.onStep?.(1, 11, 'Choosing ideas'); o.onStep?.(3, 11, 'Drawing splash and faces'); o.onStep?.(11, 11, 'Saving');
-    return { look: LOOK, art: ART, run: '/tmp/gen/m1-abc', readSource: 'haiku' };
+    return { look: LOOK, art: ART, run: '/tmp/gen/m1-abc', part: o.part === 'sprites' ? 'sprites' : o.current ? 'look' : 'full', readSource: 'haiku' };
   },
 });
 
@@ -73,10 +74,13 @@ describe('D-1215: cli regen and art new|old', () => {
     const m = s.roster.mercs[0]!, calls: unknown[] = [];
     const before = card({ ...s, screen: { name: 'merc', id: m.id, from: 'roster' } });
     expect(before).toMatch(/ {2}Art: shared set \S+/);
-    expect(before).toContain('Redraw art: `regen m1`');
-    const o = await runAsync(out => regenCmd(s, ['m1'], out, stub(calls))); s = o.r;
+    expect(before).toContain('Redraw: `regen m1 look` (look, splash and sprites the first time, about 2 minutes, about $0.06)');
+    const opts: RegenOpts[] = [];
+    const o = await runAsync(out => regenCmd(s, ['m1', 'look'], out, stub(calls, opts))); s = o.r;
     expect(calls).toHaveLength(1);
-    expect(o.text).toContain(`Redrawing ${m.name}: about 2 minutes, about $0.06`);
+    expect(opts[0]).toMatchObject({ part: 'look' });
+    expect(opts[0]!.current).toBeUndefined();
+    expect(o.text).toContain(`Redrawing ${m.name}: a new look, splash and sprites (the first redraw draws them all): about 2 minutes, about $0.06`);
     expect(o.text).toContain('[1/11] Choosing ideas');
     expect(o.text).toContain('[3/11] Drawing splash and faces');
     expect(o.text).toContain('[11/11] Saving');
@@ -97,10 +101,29 @@ describe('D-1215: cli regen and art new|old', () => {
     expect(k.text).toContain('  Checks: walk touches its left edge');
     expect(k.text).toContain('  Look: road-worn duelist; wears a red sash coat; carries a curved sabre; colours oxblood, brass, ash grey');
     expect(k.text).not.toContain('New art waiting');
+    expect(k.text).toContain('Redraw: `regen m1 look` (look and splash, about 1 minute, about $0.02) or `regen m1 sprites` (poses and sprites, about 2 minutes, about $0.04)');
+  });
+  it('D-1103 point 915: the two parts: sprites needs a kept look; both pass the kept art and look; a part is required', async () => {
+    let s = newGame({ seed: 7 });
+    let o = await runAsync(out => regenCmd(s, ['m1', 'sprites'], out, stub()));
+    expect(o.text).toContain('has no drawn look to pose yet: `regen m1 look` first');
+    o = await runAsync(out => regenCmd(s, ['m1'], out, stub()));
+    expect(o.text).toContain('! regen m1 look|sprites: look redraws the look, splash and faces (keeping the sprites); sprites redraws the poses and sprites');
+    s = (await runAsync(out => regenCmd(s, ['m1', 'look'], out, stub()))).r;
+    s = run(out => artCmd(s, ['m1', 'new'], out)).r;
+    const opts: RegenOpts[] = [];
+    o = await runAsync(out => regenCmd(s, ['m1', 'sprites'], out, stub([], opts)));
+    expect(o.text).toContain(`Redrawing ${s.roster.mercs[0]!.name}'s poses and sprites (the look and splash stay): about 2 minutes, about $0.04`);
+    expect(opts[0]).toMatchObject({ part: 'sprites', current: { art: { base: ART.base }, look: LOOK } });
+    s = run(out => artCmd(o.r, ['m1', 'old'], out)).r;
+    o = await runAsync(out => regenCmd(s, ['m1', 'look'], out, stub([], opts)));
+    expect(o.text).toContain(`Redrawing ${s.roster.mercs[0]!.name}'s look and splash (the sprites stay): about 1 minute, about $0.02`);
+    expect(o.text).toContain('the sprites are the current ones');
+    expect(opts[1]).toMatchObject({ part: 'look', current: { art: { base: ART.base } } });
   });
   it('`art old` clears the waiting art and keeps the old', async () => {
     let s = newGame({ seed: 7 });
-    s = (await runAsync(out => regenCmd(s, ['1'], out, stub()))).r;
+    s = (await runAsync(out => regenCmd(s, ['1', 'look'], out, stub()))).r;
     const k = run(out => artCmd(s, ['m1', 'old'], out)); s = k.r;
     expect(s.roster.mercs[0]!.artNew).toBeUndefined();
     expect(s.roster.mercs[0]!.artSet).toBeUndefined();
@@ -113,13 +136,13 @@ describe('D-1215: cli regen and art new|old', () => {
     const th = newMerc(s, { rng: seedRng(99), id: 'm901', thrall: true });
     s.roster.thralls.push(th);
     expect(unitArg(s, 'th1')).toBe(th);
-    let o = await runAsync(out => regenCmd(s, ['th1'], out, stub()));
+    let o = await runAsync(out => regenCmd(s, ['th1', 'look'], out, stub()));
     expect(o.text).toContain(`! ${th.name} is a thrall: only a merc's art can be redrawn`);
     expect(o.r).toBe(s);
     expect(card({ ...s, screen: { name: 'merc', id: th.id, from: 'roster' } })).not.toContain('regen th1');
-    o = await runAsync(out => regenCmd(s, ['m1'], out, async () => ({ key: null, missing: ['no OpenAI key', 'no claude CLI'], regenerate: async () => { throw new Error('not called'); } })));
+    o = await runAsync(out => regenCmd(s, ['m1', 'look'], out, async () => ({ key: null, missing: ['no OpenAI key', 'no claude CLI'], regenerate: async () => { throw new Error('not called'); } })));
     expect(o.text).toBe('Art drawing is off: no OpenAI key, no claude CLI.');
-    o = await runAsync(out => regenCmd(s, ['m1'], out, async () => ({ key: 'k', missing: [], regenerate: async () => { throw new Error('The splash and faces could not be drawn (500)'); } })));
+    o = await runAsync(out => regenCmd(s, ['m1', 'look'], out, async () => ({ key: 'k', missing: [], regenerate: async () => { throw new Error('The splash and faces could not be drawn (500)'); } })));
     expect(o.text).toContain('! The redraw failed: The splash and faces could not be drawn (500). Nothing was kept; you can try again.');
     expect(o.r).toBe(s);
   });

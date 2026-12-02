@@ -29,7 +29,13 @@ The build handover for v5's regenerate button (D-1215) and the spec the real gam
 
 ## 3. The regenerate: what the player sees
 
-- One button on the merc (card or detail) redraws splash, faces and sprites together (point 792). It takes about a minute (E-0429: 24-32 s a sheet call, about the same for the splash) and costs about $0.06 (section 6).
+- **Two buttons on the merc card, the redraw in two parts (D-1103 point 915; the designer: "image generation should have two buttons, one that generates the concept and splash,a nd one that generates the poses and psrites. so that if player doesnt like the splash they DONT have to do the sprites, and vice versa can just refresh the sprites"):**
+  - **Redraw look and splash:** the look write as today (look, clothes, colours, gear and the pose lines) and the splash with faces (section 4 steps 1-4, the splash part of 6-7). No sprite sheet: the merc's current sprite files are copied into the new run folder, so the new set is whole and Keep new swaps only the look, splash and faces. The stored pose lines change with the new look; the sprites show the old poses until the second button is pressed. About a minute, about $0.02.
+  - **Redraw poses and sprites:** keeps the current look and splash. The pose write (section 4 step 2b) writes new pose lines for the sheet on the stored look, then the sheet is drawn from the current splash.png and cut and read (steps 5-9); the current splash and faces are copied into the new run folder. About two minutes, about $0.04.
+  - A merc never redrawn (on the shared sheet) has no sprites of its own to keep: its Redraw look and splash draws the sprites too (the whole pipeline, about $0.06), and Redraw poses and sprites stays off until then, a note under the buttons saying so (Claude's).
+  - The check flags follow the halves: a part's new flags, plus the kept half's flags from the current set (Claude's).
+- The text UI's commands: `regen <unit> look` and `regen <unit> sprites`.
+- **Every AI call of a redraw is in the AI log** (D-1103 point 915; the designer: "btw also make ai calls by iamge gens and the like to also be in ai log"): the look write (`art-look`), the pose write (`art-poses`), the splash and the sheet (`art-splash`, `art-sheet`: the image prompt and the saved file's path, never the image), and the cut's Haiku calls (`art-read` the height read, `art-check` the image checks, `art-fx` the effects read). Each row: the run folder's name, model, time, tokens, cost (USD; Haiku on the subscription with its list price), ok or fallback with the error.
 - **Only the regenerate calls the AI;** edits never do (D-1216).
 - What is kept: who the merc is (race, gender, skills, archetype, persona, bio and lore) and the dealt body, bulge, fur, height and work job. What is dealt again: the suggestions and the pose ideas, with a new seed each time (E-0429's Nozomi demo, `regen.py`).
 - **Claude's proposal, flagged (on the Unit Art Pipeline page, not ruled by the designer):** the new art shows beside the old with Keep new / Keep old.
@@ -40,6 +46,7 @@ Every step has a working reference in E-0429 (`experiments/E-0429-merc-look-sugg
 
 1. **Deal the suggestions** (`deal.py`, seeded; its body, bulge, fur and height part moves to recruit): 4 look families (archetype family and a twist, toward the merc's temperaments), 4 outfits (toward the body; a large-bulge man gets no front flap, apron, kilt or robe), 9 single named colours with hex spread over the table's colours (point 849), 4 gear lines (the fight style's rows, the merc's race first; a non-fighter gets its trade's tool), 3 pose ideas per slot from `pose-archetypes.json` (the merc's temperaments first, spread apart, filtered by kit). The pools are E-0354's art table (`table/<race>-<gender>.json`, 810 rows) and `pose-archetypes.json`; both become game data.
 2. **Write the look** (`write.py`): one gpt-6-luna call, reasoning medium, JSON mode, about 4,200 tokens in. It gets the game facts, the dealt fields, the numbered suggestions and pose ideas, 14 short pose rules and the answer shape; each field comes back as an idea number or its own text, colours as three entries. `build()` turns it into the stored look and an E-0206 spec, puts the bulge phrase (D-0837) after the lower garment, and tidies every field for mid-sentence use (lower-case leading article, no trailing full stop; `tidy.mjs` is the same rule).
+   - **2b. The pose write** (Redraw poses and sprites; D-1103 point 915, Claude's form): the same call with the look already drawn. In place of the suggestions it gets the stored look, body, clothes and gear as given, the pose ideas and rules for the sheet's nine slots only (no splash, no faces, no splash rule), and answers `{"poses": {...}}`. The splash pose and the faces stay as drawn; the spec check's fallbacks never change them.
 3. **Check the spec** (`check.py`, E-0354's `spec-check.mjs`): a failing pose slot falls back to its first dealt idea's line, the wind-up and faces to the template's own lines.
 4. **Splash and faces** (`sep.mjs`, VARIANT=v76): `images/generations` 1024x1024, no template. The splash prompt as accepted (point 861); one cyan vertical line between the splash and the faces column; four square chest-up faces stacked with clear empty gaps and no lines (D-1213).
 5. **Sprite sheet** (`sepsheet.mjs`, VARIANT=v76): `images/edits` 1280x1008 on the template `templates/t-v76.png`, with the step-4 image as the look reference.
@@ -69,6 +76,8 @@ Every step has a working reference in E-0429 (`experiments/E-0429-merc-look-sugg
 | Sprite sheet (1280x1008 edit, medium) | about $0.036 |
 | Reads (height, effects, checks) | about $0.002-0.003 on Luna; Haiku in the prototype |
 | **Total** | **about $0.06** |
+| Redraw look and splash (look write and splash) | about $0.02 |
+| Redraw poses and sprites (pose write and sheet) | about $0.04 |
 
 ## 7. Still open
 
