@@ -31,6 +31,12 @@ Proposed in full on the AI server page's Production design tab (https://claude.a
 
 Open for the designer: (1) the $51 setup or round 1's $8 box; (2) a failed or flagged call costs nothing (Claude: yes); (3) credits never expire, refunds only through Steam (Claude's proposal); (4) only a hidden daily spend guard, no visible cap (Claude's proposal); (5) keep generated art 30 days for content reports (Claude: yes).
 
+## The designer's answers so far (2026-12-02)
+
+Asked to compare with Google Cloud (Cloud Run, then GKE with Cloud SQL), the designer, verbatim: "(1) why 2 app nodes? -- (2) why public ip address? cant we just use the cloud default address? same can we skip ingress? we just want an endpoint doesnt matter what the url is. (3) cloud sql postgres probably want something small first. (4) dont think staging is needed." then "(1) yea just one. if load high can spawn 2 but 1 should be enough for most. (2) what is the diff between cloud run and gke? (3) small database is fine for now."
+
+So far: one app server, a second only under high load; the smallest database to start (Cloud SQL db-f1-micro on Google, about $10); no staging; no load balancer, just one fixed endpoint. The provider (Hetzner, Cloud Run or GKE) is still open. With these cuts, Claude's figures: GKE about $41 a month flat (one e2-medium node, its IP, f1-micro, Cloudflare Tunnel and a domain); Hetzner about $28 with Neon or $8 with Postgres on the box.
+
 ## Consequences
 
 - FT-064 points at this record and the page's Production design tab; round 1's tab keeps the per-copy split.
