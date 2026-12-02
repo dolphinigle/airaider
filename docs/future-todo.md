@@ -153,7 +153,7 @@ In the currency brainstorm (design/currency.md, D-0965) the designer kept items 
 
 ## FT-017 — Scenarios: a setting and a company theme for each game, replacing per-building theming
 
-**Status:** for the final game (docs/design/final-game.artifact.html, D-1103 point 334); not designed · **Reported:** 2026-11-17 · **When:** the end of v5, or after · **Ruling:** D-0969 (per-building theming is retired, replaced by this)
+**Status:** for the final game (docs/design/final-game.artifact.html, D-1103 point 334); not designed; brainstorm page docs/design/scenarios-avatar.artifact.html (point 903) · **Reported:** 2026-11-17 · **When:** the end of v5, or after · **Ruling:** D-0969 (per-building theming is retired, replaced by this)
 
 The designer, 2026-11-17, verbatim: "also add a todo (after v5 or at the end of v5): scenarios. retire the "per building themeing", this replaces it. for example, scenario can be that your setting is an abandoned prison and the mercenary theme is military company. so your rooms are themed after the keyword (eg kitchen becomes field kitchen), and since its abadndoned perison, the prestige rewards become mostly captive tickets (prisoners found inside the prison still alive). this is for adding replayability. should allow ai to generate the settings too"
 

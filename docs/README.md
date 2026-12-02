@@ -28,6 +28,7 @@ Every piece of knowledge has exactly one home. If you are about to write somethi
 | Core page: the world map, visuals and roleplay; biomes by the base spot, pins placed after it (D-1103 points 335, 337, 451) | [design/world-map.artifact.html](design/world-map.artifact.html), published at claude.ai/artifact/2hdnUXFu8h1xyTAo61fTp7; the grid mock [design/world-map-grid.artifact.html](design/world-map-grid.artifact.html), claude.ai/artifact/DmDqpAbLqcPKHxL3ninZsf | idea pool | ideas dumped in, settled ones move up |
 | Core page: memories and the chronicle, one record for reminiscing (D-1103 points 336-338, 464; FT-038) | [design/memories.artifact.html](design/memories.artifact.html), published at claude.ai/artifact/X3KLmcpimJLiysXriHD4d1 | designed | ideas dumped in, settled ones move up |
 | Core page: the events redesign (effects, one event table, the calendar; system proposed, D-1103 point 467), designed last because events touch everything (D-1103 point 337; the built rules stay in design/events.md) | [design/events.artifact.html](design/events.artifact.html), published at claude.ai/artifact/KxhVDYd6LoNg5pK9AswFXZ | idea pool | ideas dumped in, settled ones move up |
+| Core page, idea pool: scenarios (a setting and a company theme) and character creation (the avatar, the player's own merc); proposed goals and core questions (D-1103 point 903; FT-017, D-0969, D-0167) | [design/scenarios-avatar.artifact.html](design/scenarios-avatar.artifact.html), published at claude.ai/artifact/WeHJS34hUUxzPeNvTMoAte | idea pool | ideas dumped in, settled ones move up |
 | Outside material (other games, research, sample texts we study) and agents' read-only reviews | [reference/](reference/README.md) | notes + sources | add freely |
 | Anything from v1–v4 (marked ARCHIVED, not v5 design) | [archive/](archive/README.md) (catalog by topic) | frozen | never edited; reuse an idea through a v5 decision with `sources:` |
 
@@ -48,6 +49,7 @@ Every live page, at claude.ai/artifact/&lt;id&gt;; the same list as one page wit
 | World Map Grid (mock) | [DmDqpAbLqcPKHxL3ninZsf](https://claude.ai/artifact/DmDqpAbLqcPKHxL3ninZsf) | design/world-map-grid.artifact.html |
 | Memories and Chronicle | [X3KLmcpimJLiysXriHD4d1](https://claude.ai/artifact/X3KLmcpimJLiysXriHD4d1) | design/memories.artifact.html |
 | Events Redesign | [KxhVDYd6LoNg5pK9AswFXZ](https://claude.ai/artifact/KxhVDYd6LoNg5pK9AswFXZ) | design/events.artifact.html |
+| Scenarios and Avatar | [WeHJS34hUUxzPeNvTMoAte](https://claude.ai/artifact/WeHJS34hUUxzPeNvTMoAte) | design/scenarios-avatar.artifact.html |
 | Quest Play | [9vTR4x1u9P2BFGgMpFFnka](https://claude.ai/artifact/9vTR4x1u9P2BFGgMpFFnka) | design/quest-play.artifact.html |
 | Foe Archetypes | [WBVCxrsRuj9LB9Z81KsYk7](https://claude.ai/artifact/WBVCxrsRuj9LB9Z81KsYk7) | design/foe-archetypes.artifact.html |
 | Enemy Mods | [PwsoTFfzSgQnbsFKBcdMxG](https://claude.ai/artifact/PwsoTFfzSgQnbsFKBcdMxG) | design/enemy-mods.artifact.html |

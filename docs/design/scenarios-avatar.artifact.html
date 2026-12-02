@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scenarios and Avatar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* VOICE work: a core design page, the house style of the other core pages (Memories, Factions, Events)
+   IDEA a design dossier with four tabs: the goals to rule on, then each feature's idea pool, then the games
+   PICTURE the split of a scenario into Setting and Company, drawn as two columns of what each part sets
+   COLOUR the core pages' palette: paper, ink, slate-blue accent, brass for quotes, green for settled
+   TYPE Archivo display + IBM Plex Sans text
+   LAYOUT one reading column under a header and a tab row; tables in scrollers; stacks under 600px */
+:root {
+  --bg: #f2f3ef; --surface: #ffffff; --ink: #1e2327; --muted: #5b646b; --line: #d6dad5;
+  --accent: #2f5d7c; --accent-soft: #e2ebf1; --brass: #8a6a1f; --brass-soft: #f3ecd9;
+  --ok: #2e6b45; --ok-soft: #e2efe6; --no: #8f3a32; --no-soft: #f4e3e0;
+  --set: #2f5d7c; --set-soft: #e2ebf1; --co: #7a4a1c; --co-soft: #f4e7d8;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #15191c; --surface: #1d2226; --ink: #e6e9e7; --muted: #9aa3a9; --line: #343b40;
+  --accent: #8cb8d6; --accent-soft: #1f3241; --brass: #d8b763; --brass-soft: #362d17;
+  --ok: #82c79b; --ok-soft: #1c3325; --no: #e39a90; --no-soft: #3a2220;
+  --set: #8cb8d6; --set-soft: #1f3241; --co: #e3ae74; --co-soft: #3a2a19; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #15191c; --surface: #1d2226; --ink: #e6e9e7; --muted: #9aa3a9; --line: #343b40;
+  --accent: #8cb8d6; --accent-soft: #1f3241; --brass: #d8b763; --brass-soft: #362d17;
+  --ok: #82c79b; --ok-soft: #1c3325; --no: #e39a90; --no-soft: #3a2220;
+  --set: #8cb8d6; --set-soft: #1f3241; --co: #e3ae74; --co-soft: #3a2a19; color-scheme: dark }
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 16px/1.6 var(--body); overflow-x: clip; }
+.wrap { max-width: 940px; margin: 0 auto; padding-block: 40px 80px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 32px; }
+header.top { display: grid; gap: 12px; border-bottom: 2px solid var(--ink); padding-bottom: 22px; }
+h1 { font: 800 clamp(32px, 5vw, 46px)/1.05 var(--display); margin: 0; letter-spacing: -.02em; text-wrap: balance; }
+.lede { font-size: 18px; margin: 0; max-width: 68ch; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font: 500 12px/1 var(--mono); padding: 6px 9px; border: 1px solid var(--line); border-radius: 3px; background: var(--surface); color: var(--muted); }
+.chip b { color: var(--ink); font-weight: 500; }
+nav.tabs { display: flex; flex-wrap: wrap; gap: 6px; position: sticky; top: 0; z-index: 2; background: var(--bg); padding-block: 8px; border-bottom: 1px solid var(--line); }
+nav.tabs a { font: 600 15px/1 var(--body); text-decoration: none; color: var(--ink); padding: 13px 16px; min-height: 44px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
+nav.tabs a[aria-current="page"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+nav.tabs a:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.tab { display: none; gap: 40px; }
+.tab.on { display: grid; }
+section { display: grid; gap: 14px; }
+h2 { font: 700 26px/1.15 var(--display); margin: 0; text-wrap: balance; }
+h3 { font: 700 17px/1.3 var(--display); margin: 6px 0 0; }
+p, li { max-width: 72ch; }
+p { margin: 0; }
+ul, ol { margin: 0; padding-left: 22px; display: grid; gap: 7px; }
+code { font: 400 .88em/1.4 var(--mono); background: var(--accent-soft); padding: 1px 5px; border-radius: 3px; overflow-wrap: anywhere; }
+blockquote { margin: 0; padding: 12px 16px; border-left: 3px solid var(--brass); background: var(--brass-soft); font-style: italic; max-width: 72ch; }
+blockquote cite { display: block; font: 500 12px/1.4 var(--mono); font-style: normal; color: var(--muted); margin-top: 6px; }
+.decided { border: 1px solid var(--ok); background: var(--ok-soft); border-radius: 4px; padding: 14px 18px; display: grid; gap: 10px; }
+.decided h2 { font-size: 20px; color: var(--ok); }
+.pool { border: 1px dashed var(--muted); border-radius: 4px; padding: 14px 18px; display: grid; gap: 10px; background: var(--surface); }
+.pool h2 { font-size: 20px; }
+.scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 14.5px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid var(--line); }
+th { font: 600 13px/1.3 var(--body); color: var(--muted); background: var(--bg); }
+tr:last-child td { border-bottom: 0; }
+td b { font-weight: 600; }
+.cite { font: 400 12.5px/1.4 var(--mono); color: var(--muted); white-space: nowrap; }
+.goal { display: grid; grid-template-columns: 3.2em minmax(0, 1fr); gap: 4px 14px; padding: 14px 0; border-top: 1px solid var(--line); }
+.goal .id { font: 800 22px/1.1 var(--display); color: var(--accent); }
+.goal.av .id { color: var(--co); }
+.goal b { font: 700 17px/1.3 var(--display); }
+.goal .test { font-size: 14.5px; color: var(--muted); }
+.goal .test::before { content: "Test: "; font-weight: 600; color: var(--ink); }
+.q { border: 1px solid var(--line); background: var(--surface); border-radius: 4px; padding: 14px 18px; display: grid; gap: 8px; }
+.q b.t { font: 700 16.5px/1.3 var(--display); }
+.q .rec { border-left: 3px solid var(--ok); padding-left: 10px; font-size: 15px; }
+.q .rec::before { content: "Claude recommends: "; font-weight: 600; color: var(--ok); }
+.split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.split > div { padding: 18px 18px 20px; display: grid; gap: 10px; align-content: start; }
+.split .s { background: var(--set-soft); border-right: 1px solid var(--line); }
+.split .c { background: var(--co-soft); }
+.split h3 { margin: 0; font-size: 22px; }
+.split .s h3 { color: var(--set); } .split .c h3 { color: var(--co); }
+.split .sub { font-size: 14.5px; color: var(--muted); margin-top: -6px; }
+.split ul { list-style: none; padding: 0; gap: 6px; }
+.split li { background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 7px 10px; font-size: 14.5px; }
+.split li i { font-style: normal; color: var(--muted); font-size: 13px; }
+.join { grid-column: 1 / -1; background: var(--surface); border-top: 1px solid var(--line); text-align: center; font-size: 15px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; }
+.card { border: 1px solid var(--line); background: var(--surface); border-radius: 4px; padding: 14px 16px; display: grid; gap: 6px; align-content: start; }
+.card b { font: 700 16px/1.3 var(--display); }
+.card span { font-size: 14.5px; color: var(--muted); }
+.tag { display: inline-block; font: 500 12px/1 var(--mono); padding: 4px 6px; border-radius: 3px; white-space: nowrap; background: var(--accent-soft); color: var(--accent); }
+.tag.mine { background: var(--brass-soft); color: var(--brass); }
+.note { font-size: 14px; color: var(--muted); }
+a { color: var(--accent); }
+footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px; color: var(--muted); }
+@media (max-width: 600px) {
+  .split { grid-template-columns: minmax(0, 1fr); }
+  .split .s { border-right: 0; border-bottom: 1px solid var(--line); }
+  nav.tabs a { padding: 12px 11px; font-size: 14px; }
+  table { font-size: 13px; }
+  th, td { padding: 6px 6px; }
+  .stack thead { display: none; }
+  .stack tr { display: grid; padding: 10px 8px; border-bottom: 1px solid var(--line); }
+  .stack td { display: grid; grid-template-columns: 7.5em minmax(0, 1fr); gap: 8px; border: 0; padding: 3px 0; }
+  .stack td::before { content: attr(data-l); font-weight: 600; color: var(--muted); }
+  .stack td:empty { display: none; }
+  .goal { grid-template-columns: minmax(0, 1fr); }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <h1>Scenarios and the Avatar</h1>
+  <p class="lede">The two core features left for the final game. Both decide how a game begins: the scenario sets the world and its rules, and character creation makes the avatar, the player's own merc who leads the company. This page collects every ruling so far and proposes the goals both features must meet.</p>
+  <div class="meta">
+    <span class="chip">Ruling <b>D-1103 point 903</b></span>
+    <span class="chip">To-do <b>FT-017</b></span>
+    <span class="chip">Source <b>docs/design/scenarios-avatar.artifact.html</b></span>
+    <span class="chip">Status <b>idea pool, goals proposed</b></span>
+    <span class="chip">Started <b>2026-12-02</b></span>
+  </div>
+  <blockquote>i want to use this session to brainstorm two core features left: scenario and character creation. In particular, a "avatar" that serves as a merc. pls look, create / check the artifact as the core design docs for these, then propose the goals<cite>the designer, 2026-12-02</cite></blockquote>
+</header>
+
+<nav class="tabs" aria-label="Page tabs">
+  <a href="#goals" data-t="goals">Goals</a>
+  <a href="#scenarios" data-t="scenarios">Scenarios</a>
+  <a href="#avatar" data-t="avatar">The avatar</a>
+  <a href="#games" data-t="games">Games</a>
+</nav>
+
+<!-- ============ GOALS ============ -->
+<div class="tab" id="t-goals">
+  <section>
+    <h2>The goals, proposed</h2>
+    <p>Each goal has a test, so a later question can be settled by checking it (principles are tests). They are Claude's proposals from the rulings on the other tabs, waiting for the designer. S is for scenarios, A for the avatar.</p>
+  </section>
+
+  <section>
+    <h3>Scenarios</h3>
+    <div>
+      <div class="goal"><span class="id">S1</span><b>A scenario plays differently, not just reads differently.</b><span></span><span>It changes what the player builds and chases: the needs and their goods, the toggles, the first Prestige building, the ladder's rewards, the ending. New names alone are re-theming, not a scenario.</span><span></span><span class="test">the sensible opening build order differs between any two scenarios in the first ten weeks.</span></div>
+      <div class="goal"><span class="id">S2</span><b>One system: the mercenary company is scenario number one.</b><span></span><span>The default game is built with the same patches as every other scenario. There are no real rules plus exceptions (Final Game Blueprint, section 2).</span><span></span><span class="test">the default game loads through the scenario loader, and a new need, good or building needs no code.</span></div>
+      <div class="goal"><span class="id">S3</span><b>Balanced by the paper, never by hand.</b><span></span><span>The author, whether the designer or the AI, picks content and targets. The derivation gives every number, per scenario (Blueprint, section 4).</span><span></span><span class="test">every balance rule passes on each scenario, and no scenario file holds a derived number.</span></div>
+      <div class="goal"><span class="id">S4</span><b>Readable before the pick.</b><span></span><span>The pick screen shows what changes as data, not as a blurb: the needs, the start, the first Prestige building, what the ladder pays, the recruits' race mix, the ending.</span><span></span><span class="test">a player tells two scenarios apart from their chips alone.</span></div>
+      <div class="goal"><span class="id">S5</span><b>Each scenario has its own goal.</b><span></span><span>An ending, and any pressure it adds, such as a yearly rent (FT-039, FT-005).</span><span></span><span class="test">every scenario names an ending in its data.</span></div>
+      <div class="goal"><span class="id">S6</span><b>The AI can write scenarios in the same format, and never sets a number.</b><span></span><span>An AI scenario picks from the content pool and writes words, factions and the map. The resolver and the derivation reject what breaks (D-0969 item 5).</span><span></span><span class="test">a broken AI patch is refused at load, and the handmade scenarios play with the AI off.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h3>The avatar</h3>
+    <div>
+      <div class="goal av"><span class="id">A1</span><b>The avatar is the merc you grow all game.</b><span></span><span>It starts strong (today's stand-in: a guaranteed 4★ fighting skill, D-0167) and, like every starter, stays worth keeping to the end (D-0468).</span><span></span><span class="test">the avatar is never the weakest pick for its role at any tier when the player has trained it like the rest.</span></div>
+      <div class="goal av"><span class="id">A2</span><b>A merc under the same rules.</b><span></span><span>Creation fills the merc's own fields (race, skills, traits, looks). The avatar has no stat rules of its own: only a flag with a few rules (never dismissed, sold or leaving).</span><span></span><span class="test">the engine reads the avatar's numbers through the same code as any merc.</span></div>
+      <div class="goal av"><span class="id">A3</span><b>Yours in look and voice, and seen.</b><span></span><span>Race, gender, body, height, looks, name and lore are drawn into its own splash and sprites by the regenerate pipeline (D-1215). It walks the hold and runs into the building the player opens (point 344).</span><span></span><span class="test">opening any building shows the avatar running in from its left side.</span></div>
+      <div class="goal av"><span class="id">A4</span><b>Quick, with no wrong answers.</b><span></span><span>About two minutes. Every step has "deal for me". Power choices are trades inside one budget, so there is no trap build. All of it works in the text UI.</span><span></span><span class="test">a new game with every default is one click, and no two creation paths differ in total power.</span></div>
+      <div class="goal av"><span class="id">A5</span><b>The scenario sets the frame.</b><span></span><span>The scenario says which races and classes are open and what the start must hold, for example the skill its first Prestige building needs (point 557). Creation fills that frame.</span><span></span><span class="test">every scenario's guaranteed start is met whatever the player picks.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>The core questions</h2>
+    <p>Only the decisions that shape everything else. The details are Claude's to draft and fix in play.</p>
+    <div class="q"><b class="t">1. Is a scenario one pack, or a setting and a company picked separately?</b>
+      <span>The designer's own example already splits in two: the prison (the setting) shapes the ladder's rewards, and the military company (the company theme) names the rooms. Vampires are a company: they change the needs. Sand and winterwear come from where you are (point 592): a setting.</span>
+      <span class="rec">two parts picked separately, each a patch (see the Scenarios tab). Three settings and three companies make nine games from six packs, and the derivation balances each pair. A handmade combined scenario stays possible.</span></div>
+    <div class="q"><b class="t">2. How many handmade scenarios at Early Access?</b>
+      <span>Each one costs a balance pass, its room looks (six tiers a building), its map and factions' words.</span>
+      <span class="rec">the default company in its default setting for the vertical slice, then three settings and three companies at Early Access. The numbers are Claude's.</span></div>
+    <div class="q"><b class="t">3. How much power does the player choose for the avatar?</b>
+      <span>Three shapes: looks only, with skills rolled as today; picking from deals, as the engine already deals and the AI picks for a recruit; or point-buy, as in tabletop games.</span>
+      <span class="rec">picking from deals. The player takes the AI's seat in the recruit roll: the class, one of three styles, the starred skills from a deal, the traits. The stars stay one budget (today's guaranteed 4★ lean), so no path is stronger than another.</span></div>
+    <div class="q"><b class="t">4. What makes the avatar special besides its look?</b>
+      <span>"Serves as a merc" points to as little as possible.</span>
+      <span class="rec">only the flag: never dismissed, sold, or leaving over Food and Drink (it loses Morale instead); the mercs speak to it as their captain; it is drawn in the hold. No avatar-only perks.</span></div>
+    <div class="q"><b class="t">5. Do the other starters get created too?</b>
+      <span>D-0969 says "starting merc(s)". The default start has three mercs.</span>
+      <span class="rec">the player creates the avatar only. The scenario deals the companions, with one "deal again" for the whole group before the game begins. A scenario may name fixed companions instead.</span></div>
+  </section>
+</div>
+
+<!-- ============ SCENARIOS ============ -->
+<div class="tab" id="t-scenarios">
+  <section class="decided">
+    <h2>Settled</h2>
+    <ul>
+      <li><b>A scenario is a setting plus a company theme,</b> picked at the start of a game, for replayability. The AI can generate settings too. <span class="cite">D-0969</span></li>
+      <li><b>Theming is company-wide.</b> Per-building theming goes when scenarios are built (its menu stays until then). The player may re-theme the company later. <span class="cite">D-0969</span></li>
+      <li><b>Rooms take the scenario's words:</b> the Kitchen becomes a field kitchen. A scenario may rename or repurpose any building. <span class="cite">D-0969; point 358</span></li>
+      <li><b>The setting shapes the Prestige rewards:</b> an abandoned prison's ladder pays mostly captive tickets. <span class="cite">D-0969</span></li>
+      <li><b>It changes the production rules:</b> toggles re-dealt (a tier-N toggle still draws a tier-N good), item and good tiers swapped, job and check skills swapped, goods found only in some scenarios. It needs its own balance pass. <span class="cite">point 331</span></li>
+      <li><b>It changes the needs:</b> vampires need no Hygiene but need blood. The needs table is a common pool most scenarios pick from (merc needs 1 good at T1 and 3 at each later tier; thrall needs 2, then 4). Sand is a desert good, winterwear a winter good. <span class="cite">points 332, 550, 590, 592</span></li>
+      <li><b>It can set game-wide effects:</b> 80% of recruits are wolfkin. <span class="cite">point 332</span></li>
+      <li><b>It names the first Prestige building</b> (the mercenary company: the Library) and guarantees that building's job skill in the start (Lore). <span class="cite">point 557</span></li>
+      <li><b>It themes the six room tiers' looks</b> (the mercenary company runs from logs to enchanted marble; the vampire draft from a root cellar to an obsidian blood hall). <span class="cite">D-1196; E-0426</span></li>
+      <li><b>It sets the factions:</b> name, home, backstory with its leader and envoys, voice, banner, reward pools, starting favour. <span class="cite">point 395</span></li>
+      <li><b>It has one world map,</b> with territories assigned once. <span class="cite">points 451, 453</span></li>
+      <li><b>It adds, removes or reweights events,</b> and can set calendar dates (a yearly rent) and name its era. <span class="cite">Events page</span></li>
+      <li><b>Its pressure is a time limit</b> such as a yearly rent, in place of hints; each scenario later gets its own ending (for now: a set Prestige). <span class="cite">point 334; FT-005, FT-039</span></li>
+      <li><b>It covers the starting merc or mercs:</b> character building and a self-insert (the Avatar tab). <span class="cite">D-0969</span></li>
+      <li><b>It is a content pack of patches,</b> with every number derived on the resolved rules; difficulty settings, mods and re-theming use the same format. <span class="cite">Final Game Blueprint, section 4</span></li>
+    </ul>
+    <blockquote>also add a todo (after v5 or at the end of v5): scenarios. retire the "per building themeing", this replaces it. for example, scenario can be that your setting is an abandoned prison and the mercenary theme is military company. so your rooms are themed after the keyword (eg kitchen becomes field kitchen), and since its abadndoned perison, the prestige rewards become mostly captive tickets (prisoners found inside the prison still alive). this is for adding replayability. should allow ai to generate the settings too<cite>the designer, 2026-11-17 (D-0969)</cite></blockquote>
+  </section>
+
+  <section>
+    <h2>Proposed: a setting and a company, each its own patch</h2>
+    <p>Every settled item above lands on one of two sides: where the company is, or who the company is. Picked separately, they combine like a RimWorld start and a Battle Brothers origin. <span class="tag mine">Claude's proposal</span></p>
+    <div class="split">
+      <div class="s">
+        <h3>Setting</h3>
+        <p class="sub">Where you are: the place and the world around it.</p>
+        <ul>
+          <li>The base's place and its words <i>an abandoned prison, a ruined abbey</i></li>
+          <li>The Prestige ladder's rewards <i>the prison: captive tickets</i></li>
+          <li>Local goods <i>sand in the desert, winterwear in the cold</i></li>
+          <li>The world map, biomes and quest locations</li>
+          <li>The factions around it</li>
+          <li>Events and the calendar <i>a yearly rent to the warden</i></li>
+          <li>The ending</li>
+        </ul>
+      </div>
+      <div class="c">
+        <h3>Company</h3>
+        <p class="sub">Who you are: the people and their ways.</p>
+        <ul>
+          <li>The company theme and its words <i>the Kitchen becomes a field kitchen</i></li>
+          <li>The needs and their goods <i>vampires: blood, no Hygiene</i></li>
+          <li>The recruits' race mix <i>80% wolfkin</i></li>
+          <li>The first Prestige building and its skill <i>Library, Lore</i></li>
+          <li>The room tiers' looks <i>logs to marble; cellar to obsidian</i></li>
+          <li>The start: the avatar's frame and the companions</li>
+          <li>Toggles and job skills</li>
+        </ul>
+      </div>
+      <div class="join">A <b>scenario</b> = one setting + one company (+ optional rule modifiers). The resolver merges both onto the base; the paper derives the numbers.</div>
+    </div>
+    <p class="note">A clash between the two (a setting's goods a company's needs never use) is reported at load, like any broken patch. A handmade scenario may also ship as one fixed pair with its own story.</p>
+  </section>
+
+  <section>
+    <h2>Sample pairs</h2>
+    <p>Drafts to react to, not designs. <span class="tag mine">Claude's drafts</span></p>
+    <div class="cards">
+      <div class="card"><b>A free company, on the frontier</b><span>The default. Library first (Lore). The needs table's default picks. The ladder pays recruits, relics and goods. Ending: a set Prestige.</span></div>
+      <div class="card"><b>A military company, in an abandoned prison</b><span>The designer's example. Field kitchen, mess, cells. The ladder pays mostly captive tickets, so thralls carry the economy. The warden's yearly rent is its pressure.</span></div>
+      <div class="card"><b>A vampire court, in a ruined abbey</b><span>Blood replaces Hygiene. The room tiers run from a root cellar to an obsidian blood hall. The first Prestige building is something other than the Library, with its own guaranteed skill.</span></div>
+      <div class="card"><b>A wolfkin warband, on the northern tundra</b><span>80% of recruits are wolfkin. Winterwear and furs are local goods. A long winter halt is the pressure.</span></div>
+    </div>
+  </section>
+
+  <section class="pool">
+    <h2>Open, and ideas</h2>
+    <ul>
+      <li><b>What else a scenario may change:</b> starting buildings, quests, recruits' leans, the art (FT-017's list).</li>
+      <li><b>How many handmade scenarios to ship</b> (core question 2).</li>
+      <li><b>How an AI-made one stays balanced:</b> it picks from the pool and the derivation prices it; it never invents a mechanic or a number (goal S6).</li>
+      <li><b>How the player picks:</b> a setting row and a company row of cards, each card showing its changes as chips; "deal for me" picks a pair.</li>
+      <li><b>Can a scenario add a race?</b> Vampires imply one. Every race costs a full art set (splash, faces, sprites per gender and top skill). Option: a company reskins an existing race's words only.</li>
+      <li><b>Re-theming mid-game</b> changes words only, never rules (FT-017).</li>
+      <li><b>Difficulty stays separate</b> from the scenario: its own small patch (FT-036).</li>
+      <li><b>A rule modifier list</b> (RimWorld's scenario parts): small optional twists added on top of a pair, such as "no captives" or "the avatar's death ends the run". Each is one modifier or one module switch.</li>
+    </ul>
+  </section>
+</div>
+
+<!-- ============ AVATAR ============ -->
+<div class="tab" id="t-avatar">
+  <section class="decided">
+    <h2>Settled</h2>
+    <ul>
+      <li><b>The avatar is one of the starters, standing in today as the guaranteed 4★.</b> In the final game the player makes it in character creation. <span class="cite">D-0167</span></li>
+      <li><b>Today's stand-in rules:</b> the first starter rolls with a Guaranteed 4★ combat skill lean (Melee, Ranged or Magic, never Spirit), holds exactly one combat skill, stands first in the roster and is the one sure to fight. The other two starters are plain recruits. <span class="cite">D-0464 item 6, D-0561, D-0585</span></li>
+      <li><b>Character building covers the starting merc or mercs, with a self-insert.</b> <span class="cite">D-0969</span></li>
+      <li><b>The avatar is drawn animated:</b> entering the farm, it runs in from the farm's left side. <span class="cite">point 344</span></li>
+      <li><b>No death:</b> injuries stack in stars instead. <span class="cite">D-1112</span></li>
+      <li><b>Units are grown, never replaced.</b> <span class="cite">D-0468</span></li>
+      <li><b>A merc's name, height, archetype and lore are already player edits,</b> and one regenerate redraws its splash, faces and sprites for about $0.06. <span class="cite">D-1215, D-1216</span></li>
+    </ul>
+    <blockquote>pls add to final version: the character customization creates the player AVATAR or self insert. its used animated for things, e.g., say you enter farm, then its drawn like the character runs into the farm left side<cite>the designer, 2026-11-25 (D-1103 point 344)</cite></blockquote>
+    <blockquote>to make it more interesting guarantee that one of the starting merc is 4 star (in real non v4 game, this will be the 'player avatar' that player creates during character cration)<cite>the designer, 2026-10-24 (D-0167)</cite></blockquote>
+  </section>
+
+  <section>
+    <h2>What creation fills: the merc's own fields</h2>
+    <p>A recruit is already built by dealing options and letting the AI pick (mercs.md, "Rolling a merc's skills"). Character creation hands the player the AI's seat. The power sits in the stars; most other fields are already balanced trades. <span class="tag mine">the right column is Claude's proposal</span></p>
+    <div class="scroll">
+      <table class="stack">
+        <thead><tr><th>Field</th><th>A recruit today</th><th>The avatar</th></tr></thead>
+        <tbody>
+          <tr><td><b>Name</b></td><td>Dealt from the race's name lists (D-1186)</td><td>Typed, or dealt</td></tr>
+          <tr><td><b>Race</b></td><td>9 races, equally common; the five non-human races' attribute shifts form a closed ring, the four humans are neutral (D-0826, D-0827)</td><td>Picked from the scenario's list; already balanced</td></tr>
+          <tr><td><b>Gender</b></td><td>Flavor only</td><td>Picked</td></tr>
+          <tr><td><b>Background</b></td><td>28; skews the skill deal, no effect of its own</td><td>Picked; it shapes the skill deal below</td></tr>
+          <tr><td><b>Fighting class</b></td><td>The AI picks from two dealt</td><td>Picked: Melee, Ranged or Magic (Spirit too, if the designer opens it)</td></tr>
+          <tr><td><b>Style and move</b></td><td>Three dealt each; the fight call picks and names</td><td>Picked from the three; the player may name the move</td></tr>
+          <tr><td><b>Skill stars</b></td><td>3 to 4 starred slots on a fixed curve; the 4★ lean rolls 4★ 64%, 4½★ 26%, 5★ 10%</td><td>The one budget: the fighting skill at the lean's floor, the other stars rolled as today. Rolled, never picked</td></tr>
+          <tr><td><b>Starred skills</b></td><td>The AI picks from a deal of about twice the count</td><td>Picked from the same deal; the scenario's guaranteed skill is held by some starter</td></tr>
+          <tr><td><b>Attributes</b></td><td>Five, rolled 5 to 15 on a bell curve</td><td>Rolled; personality traits shift them</td></tr>
+          <tr><td><b>Personality</b></td><td>1 to 3 traits; each pair trades one attribute for another</td><td>Picked, 1 to 3; already zero-sum</td></tr>
+          <tr><td><b>Looks</b></td><td>Body, height, look family, clothes, colours; drawn on regenerate (D-1211)</td><td>Picked from suggestions or written; one regenerate draws the avatar</td></tr>
+          <tr><td><b>Persona, bio, voice</b></td><td>Written by the recruit call; voice sets (E-0365)</td><td>Typed as lore, or written from the picks; voice picked from the sets</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Spending the same budget different ways keeps goal A4: no path is stronger, and "deal for me" fills any step.</p>
+  </section>
+
+  <section>
+    <h2>The avatar in play</h2>
+    <div class="cards">
+      <div class="card"><b>A merc on the roster</b><span>Works a Job, goes on quests, levels its skills, takes injuries. No avatar-only stats (goal A2).</span></div>
+      <div class="card"><b>Seen in the hold</b><span>Runs into the building the player opens (point 344) and walks the hold's corridors and stairs as workers do (D-1196).</span></div>
+      <div class="card"><b>The captain</b><span>Never dismissed, sold, or leaving; mercs speak to it as the one in charge. A natural centre for relationships and the memory ledger.</span></div>
+      <div class="card"><b>Kept between games</b><span>A saved avatar, art included, can start any scenario whose races allow it, with no new image cost. <span class="tag mine">Claude's idea</span></span></div>
+    </div>
+  </section>
+
+  <section class="pool">
+    <h2>Open, and ideas</h2>
+    <ul>
+      <li><b>Spirit as the avatar's class:</b> today's stand-in never rolls Spirit. Open it for creation, or keep it closed?</li>
+      <li><b>What "self-insert" adds:</b> a free-text lore line the AI reads in dialogue, or more (a chosen title, a banner, a company name)?</li>
+      <li><b>The avatar short of Food or Drink:</b> it cannot leave, so a Morale loss or an injury stands in. Which?</li>
+      <li><b>A run-ending avatar:</b> as a scenario modifier only (Battle Brothers' Lone Wolf): a 5★ injury on the avatar ends the game. Never the default.</li>
+      <li><b>The avatar offline:</b> with the AI off, the avatar wears the nearest shared sheet (race, gender, top skill) until it can be drawn.</li>
+      <li><b>Thralls and captives as the avatar:</b> a prison scenario could start the avatar as a prisoner. Fun, but a second set of rules; later, if ever.</li>
+      <li><b>Text UI:</b> every step is a numbered list with "deal for me" (text-UI parity).</li>
+    </ul>
+  </section>
+</div>
+
+<!-- ============ GAMES ============ -->
+<div class="tab" id="t-games">
+  <section>
+    <h2>Games that did this</h2>
+    <p>The starting survey for both features: what each game does and what we would take. Claude's summaries from memory of the games, to deepen with a research pass before any design ruling.</p>
+    <h3>Scenarios and starts</h3>
+    <div class="scroll">
+      <table class="stack">
+        <thead><tr><th>Game</th><th>What it does</th><th>What we would take</th></tr></thead>
+        <tbody>
+          <tr><td><b>RimWorld</b></td><td>A scenario editor built from parts: starting colonists, items, research, map, forced traits, rule twists. Biotech's sanguophages live on hemogen.</td><td>Scenarios as lists of small parts; a vampire need is already proven fun</td></tr>
+          <tr><td><b>Battle Brothers</b></td><td>Origins: each changes the starting company and one or two rules. Lone Wolf makes you a hedge knight whose death ends the game; Manhunters start with indebted men.</td><td>One origin, one sharp twist; the avatar as an optional run-ender</td></tr>
+          <tr><td><b>Frostpunk</b></td><td>Each scenario has its own goal, threat, laws and ending.</td><td>An ending and a pressure per scenario (goal S5)</td></tr>
+          <tr><td><b>Against the Storm</b></td><td>Each settlement mixes species, biome and modifiers; a points budget buys starting goods and perks at embarkation.</td><td>Setting times company; a start budget</td></tr>
+          <tr><td><b>Song of Syx</b></td><td>The race picked at the start changes the needs, the work and the buildings that matter.</td><td>The company changes the needs</td></tr>
+          <tr><td><b>Kenshi</b></td><td>Start scenarios from rich to rock bottom, each a different first hour.</td><td>Starts that differ in power and in story</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Character creation</h3>
+    <div class="scroll">
+      <table class="stack">
+        <thead><tr><th>Game</th><th>What it does</th><th>What we would take</th></tr></thead>
+        <tbody>
+          <tr><td><b>Mount &amp; Blade</b></td><td>Backstory questions (parents, childhood, youth) set the stats.</td><td>Background as the power choice, told as a story</td></tr>
+          <tr><td><b>RimWorld</b></td><td>Re-roll colonists, edit names; backstories set skills.</td><td>"Deal for me" and re-deal</td></tr>
+          <tr><td><b>Crusader Kings III</b></td><td>The ruler designer buys traits from a points budget.</td><td>One budget so no path is stronger</td></tr>
+          <tr><td><b>Kenshi</b></td><td>A deep body editor, then the start scenario.</td><td>Looks free, power fixed</td></tr>
+          <tr><td><b>Wildermyth</b></td><td>Heroes from origins; their history grows into legend and carries to later campaigns.</td><td>Keeping the avatar between games</td></tr>
+          <tr><td><b>Baldur's Gate 3</b></td><td>Point-buy over six attributes, class and race picks.</td><td>A warning: deep, slow, trap builds</td></tr>
+          <tr><td><b>Darkest Dungeon</b></td><td>No avatar: the player is the estate's heir, never on screen.</td><td>The counterpoint: is a seen avatar worth its cost?</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>
+
+<footer>Kept in the repo at docs/design/scenarios-avatar.artifact.html. Settled points cite their records; proposals are marked. Related: the Final Game Blueprint (section 4, scenarios as patches), docs/future-todo.md FT-017, docs/design/mercs.md (the merc model), docs/design/unit-art.md (the regenerate).</footer>
+</div>
+<script>
+{
+  const tabs = ["goals", "scenarios", "avatar", "games"];
+  const show = () => {
+    const h = location.hash.slice(1);
+    const t = tabs.includes(h) ? h : "goals";
+    for (const k of tabs) {
+      document.getElementById("t-" + k).classList.toggle("on", k === t);
+      const a = document.querySelector('nav.tabs a[data-t="' + k + '"]');
+      if (k === t) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+    }
+  };
+  window.addEventListener("hashchange", () => { show(); window.scrollTo(0, 0); });
+  show();
+}
+</script>
+</body>
+</html>
