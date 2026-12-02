@@ -1,0 +1,208 @@
+{
+ "_why": "E-0433's own fixes. all: every row (a leading ? means: only where the text is present). rows: per row, keyed <slug>-<index>.",
+ "all": [
+  [
+   "?outside the damaged and defeated cells it has",
+   "outside the damaged cell it has"
+  ]
+ ],
+ "rows": {
+  "celestials-2": [
+   [
+    ", snorting",
+    ""
+   ],
+   [
+    "fighting with its own gold-capped horns and its great hooves",
+    "fighting with its own gold-capped horns and huge fists"
+   ]
+  ],
+  "celestials-20": [
+   [
+    "knees drawn up into the stand-in's curled shape",
+    "heaped low in the stand-in's place"
+   ]
+  ],
+  "zombies-10": [
+   [
+    "knees drawn up into the stand-in's curled shape",
+    "heaped low in the stand-in's place"
+   ]
+  ],
+  "devils-4": [
+   [
+    ", the silk skirt's edge ripped below the knee",
+    ""
+   ],
+   [
+    "a spinning lunge to the right, the body turned through",
+    "a lunge to the right out of a spin"
+   ],
+   [
+    "the black bob across her face",
+    "the black bob across her cheek"
+   ],
+   [
+    "the body turned half away, about to spin",
+    "the shoulders wound back, about to spin"
+   ],
+   [
+    "a leaping twist to the right off her hooves",
+    "a lunging twist to the right, the back hoof planted"
+   ]
+  ],
+  "dragon-throne-6": [
+   [
+    "the corselet straps ripped open",
+    "the corselet torn loose and hanging open"
+   ],
+   [
+    "by his open claw",
+    "by his open hand"
+   ]
+  ],
+  "eastern-empire-8": [
+   [
+    ", shooting",
+    ""
+   ],
+   [
+    "the matchlock held level at her hip in both hands, a fresh ball rammed down, the barrel tilted up",
+    "the matchlock held at her hip in both hands, the barrel tilted up"
+   ],
+   [
+    " and shot without aiming",
+    ""
+   ],
+   [
+    "matchlock raised upright in her right fist to head height",
+    "matchlock held upright in her right fist at chest height"
+   ]
+  ],
+  "elven-woods-10": [
+   [
+    " over his bare chest",
+    ""
+   ],
+   [
+    "the arrows scattering",
+    "the nocked arrows knocked askew"
+   ]
+  ],
+  "golems-12": [
+   [
+    "the lump of clay dropped, a chunk of its side knocked away, ",
+    "the lump of clay slipping from its right hand, "
+   ],
+   [
+    "carrying lumps of its own clay torn from its side, one packed and raised in its right hand to throw",
+    "carrying a packed lump of its own clay in its right hand"
+   ],
+   [
+    "a lump of clay leaving each hand",
+    "the lump of clay leaving both hands"
+   ],
+   [
+    "the eyes turned right",
+    "the head turned right"
+   ]
+  ],
+  "northern-jarldom-14": [
+   [
+    ", one firepot held up in her right hand",
+    ""
+   ],
+   [
+    "the satchel on the ground",
+    "the satchel at her hip"
+   ],
+   [
+    "two firepots just leaving her hands, rolling along the ground at full reach",
+    "two firepots rolling along the ground at full reach, her hands just opened"
+   ]
+  ],
+  "orc-horde-16": [
+   [
+    ", a drop of ink flung from its tip",
+    ""
+   ],
+   [
+    ", tracing a mark in the air toward the right.",
+    "."
+   ]
+  ],
+  "southern-isles-18": [
+   [
+    "the cord belt torn, ",
+    ""
+   ],
+   [
+    "the rain-stick turned upright end over end before his chest, both hands gripping it",
+    "the rain-stick drawn back over his rear shoulder in both hands"
+   ],
+   [
+    "rolling-eyed",
+    "wide-eyed"
+   ],
+   [
+    "the rain-stick fallen across his chest",
+    "the rain-stick on the ground beside him"
+   ],
+   [
+    "the rain-stick lifted upright in both fists before him",
+    "the rain-stick held upright in both fists before him"
+   ]
+  ],
+  "western-kingdom-20": [
+   [
+    ", a gold lion signet ring on his pointing finger",
+    ""
+   ],
+   [
+    "the forefinger cocked like a pistol, aiming right",
+    "the fingers held together like a blade, aiming right"
+   ],
+   [
+    "the ring finger pointed straight right like a pistol",
+    "the ringed forefinger pointed straight right"
+   ]
+  ],
+  "wolfkin-tribes-22": [
+   [
+    "both clawed fists raised beside his head",
+    "both clawed hands raised open beside his head"
+   ],
+   [
+    "a leaping slash to the right",
+    "a lunging slash to the right"
+   ]
+  ],
+  "zombies-24": [
+   [
+    ", ringing",
+    ""
+   ],
+   [
+    "the handbell clanging in its fist",
+    "the handbell in its fist"
+   ],
+   [
+    "the broad hat rolled away",
+    "the broad hat fallen beside the head"
+   ],
+   [
+    "milky eyes on the right",
+    "milky eyes turned right"
+   ],
+   [
+    "tucked in the belt",
+    "at the hip"
+   ],
+   [
+    " and shaken, the mouth hanging open in a long drone.",
+    ", the mouth hanging open."
+   ]
+  ]
+ },
+ "_why_rows": "The 13 audited rows' own findings (audit-1.json), smallest change, mostly cuts; plus the two limbless corpses the curl leaves (no knees). Left as set: the generic garment list on the hurt line, chunky proportions against a row's build, opaque layers, clean hems against a fringe or mould, the skirt rule against a slit skirt, the 'cast' labels, vivid colours, a hat fallen with the cadaver (handover section 3.5; E-0431)."
+}

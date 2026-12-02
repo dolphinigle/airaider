@@ -1,0 +1,553 @@
+[
+ {
+  "id": "catfolk-bazaar-0",
+  "findings": [
+   {
+    "quote": "where a cell names no expression: a hard glare in the idle and wind-up cells",
+    "kind": "contradiction",
+    "problem": "Idle A names its own expression (\"a bored contemptuous stare over the rim\") but idle B names none, so this fallback gives idle B a hard glare. The two idle frames, which line 9 says change only the pose, then get different faces and the breathing loop flickers.",
+    "fix": "In idle B add \"the same bored stare\", or change the fallback to \"in the idle cells, idle A's expression\"."
+   },
+   {
+    "quote": "every hem and cloth edge a clean, smooth, unbroken line",
+    "kind": "contradiction",
+    "problem": "The subject gives him \"a wide gold-fringed sash\". A fringe is a broken, tasselled edge, so the model must either drop the fringe or break this rule.",
+    "fix": "Add \"(the sash's fringe stays)\", or cut \"gold-fringed\" from the subject."
+   },
+   {
+    "quote": "9 cast wind-up, feet planted wide, the shield lowered and angled before his body",
+    "kind": "misleading",
+    "problem": "Both the \"cast wind-up\" and \"(wide) cast to the right\" labels point toward a spell or magic gesture, but the poses described are a physical shield shove. The word pulls toward spell hands or glows that line 17 forbids.",
+    "fix": "Rename the labels to \"shove wind-up\" and \"shield shove to the right\"."
+   },
+   {
+    "quote": "In the wide cells the figure is in the left half and strikes to the right.",
+    "kind": "unclear",
+    "problem": "This can be read as the whole figure, shield and dagger included, staying in the left half. That conflicts with \"the shield slammed forward at full reach\" and \"a lunging stride ... at full reach\", which should fill the stand-in's reach into the right half.",
+    "fix": "\"In the wide cells the body stands in the left half and the reach extends into the right half.\""
+   }
+  ]
+ },
+ {
+  "id": "celestials-2",
+  "findings": [
+   {
+    "quote": "the bull's head thrown back in a bellow",
+    "kind": "contradiction",
+    "problem": "A head thrown back points the face at the sky. Line 17 says every face outside the defeated cell is turned on the heroes to the right, so the model has to choose between the two.",
+    "fix": "Change it to \"the bull's head jutted toward the right in a bellow\"."
+   },
+   {
+    "quote": "Every face outside the defeated cell is turned on the heroes to the right",
+    "kind": "contradiction",
+    "problem": "Cell 4 explicitly asks for the head thrown back, and cell 3 asks for it rocked back. This blanket rule fights the cells that call for a different head angle.",
+    "fix": "Add \"unless the cell says otherwise\", or fix cell 4 as above."
+   },
+   {
+    "quote": "snorting",
+    "kind": "misleading",
+    "problem": "A snorting bull is usually drawn with puffs of steam from the nostrils. Line 15 bans breath streams and effects, so this word pulls the model toward an effect it must not paint.",
+    "fix": "Replace it with \"nostrils flared\"."
+   },
+   {
+    "quote": "no fire, glows, rings, waves, bursts",
+    "kind": "unclear",
+    "problem": "The subject asks for \"a gold ring through the nose\" and arm bands. A blanket \"no rings\" can be read as banning the worn ring, so the model may drop the nose ring.",
+    "fix": "Change it to \"no energy rings\" or \"no shockwave rings\"."
+   },
+   {
+    "quote": "fighting with its own gold-capped horns and its great hooves",
+    "kind": "unclear",
+    "problem": "Saying it fights with its hooves, beside \"huge arms\", leaves it open whether the hands are hooves or fists. Cells 4 and 10 need fists, so the model may draw hoof-hands in some cells and fists in others.",
+    "fix": "Change it to \"fighting with its gold-capped horns and huge fists\"."
+   },
+   {
+    "quote": "a mark only where the blow lands (a crack, a dent, a scuff in its own skin, shell, bark or scales)",
+    "kind": "misleading",
+    "problem": "\"Crack\", \"shell\", \"bark\" and \"scales\" don't fit a furred white bull. They may push the model toward a cracked, stony or scaly hide, or a gash, instead of a scuff on the hide.",
+    "fix": "Cut the parenthesis; \"the white hide marked across the chest\" already says it."
+   },
+   {
+    "quote": "the same person as every other cell",
+    "kind": "misleading",
+    "problem": "\"Person\" next to \"An attractive ... bull-man\" may nudge the model toward a human face with horns in the damaged cell, which breaks the bull's-head design.",
+    "fix": "Change \"person\" to \"creature\"."
+   }
+  ]
+ },
+ {
+  "id": "devils-4",
+  "findings": [
+   {
+    "quote": "compact heroic proportions about 3.5 heads tall: big head, broad body, big hands and feet",
+    "kind": "contradiction",
+    "problem": "The subject asks for \"a tall slender build, long legs, a narrow waist\" and \"small black hooves\". A broad, big-footed 3.5-head body can't also be tall and slender with small hooves, so the model has to drop one of the two descriptions.",
+    "fix": "For this row, cut \"broad body, big hands and feet\" (keep \"big head\"), or cut \"tall\" and \"long legs\" from the subject."
+   },
+   {
+    "quote": "the silk skirt's edge ripped below the knee",
+    "kind": "contradiction",
+    "problem": "The skirt is a \"short wrap skirt\", so its edge is above the knee and has no part below it. The same cell also says the skirt must \"stay whole and opaque from the waist to the knee\", so any rip in a short skirt breaks that rule.",
+    "fix": "Change it to \"the leggings ripped below the knee\", or cut the clause."
+   },
+   {
+    "quote": "a few rips on the sleeves, the outer layer (coat, cloak, cape, sash) and the stockings or trouser legs below the knee, scuffs on the boots",
+    "kind": "misleading",
+    "problem": "This devil has hooves and a sleeveless bodice, with no coat, cloak, cape, sash, stockings, trousers or boots. Naming those items invites the model to add sleeves, a cape or boots to the damaged cell, which breaks \"nothing else is added\" and the same-outfit rule.",
+    "fix": "For this row, replace it with the parts she actually wears: \"a few rips on the leggings below the knee\"."
+   },
+   {
+    "quote": "Every layer the outfit names is drawn in full and opaque, torn only in the damaged cell, the bodice and the leggings included.",
+    "kind": "unclear",
+    "problem": "\"the bodice and the leggings included\" can attach to \"torn only in the damaged cell\". The model may then read it as an order to tear the bodice, which contradicts \"the top stays whole, opaque and in place over the bust\".",
+    "fix": "Change it to \"Every layer the outfit names, the bodice and the leggings included, is drawn in full and opaque; only the damaged cell has tears.\""
+   },
+   {
+    "quote": "10 (wide) cast to the right, a leaping twist to the right off her hooves",
+    "kind": "contradiction",
+    "problem": "A leap lifts her feet off the ground. The prompt also says the cast wind-up and the cast keep \"the back foot in the same spot inside its cell\" and that \"The feet ... rest on the cell's bottom edge\". The model can't follow both.",
+    "fix": "Change it to \"a lunging twist to the right, the back hoof planted\"."
+   },
+   {
+    "quote": "a spinning lunge to the right, the body turned through",
+    "kind": "unclear",
+    "problem": "\"Turned through\" mid-spin can be drawn with her back to the viewer or facing left. That conflicts with \"All figures face right\" and with faces \"turned on the heroes to the right\".",
+    "fix": "Change it to \"a lunge to the right out of a spin, the body and face toward the right\"."
+   },
+   {
+    "quote": "the body turned half away, about to spin",
+    "kind": "misleading",
+    "problem": "\"Turned half away\" points her body and face away from the heroes on the right. That contradicts \"All figures face right\" and \"Every face outside the defeated cell is an enemy's, turned on the heroes to the right\".",
+    "fix": "Change it to \"the shoulders wound back, the face still toward the right\"."
+   },
+   {
+    "quote": "the black bob across her face, the eyes blank",
+    "kind": "unclear",
+    "problem": "If the hair covers her face, the blank eyes that are meant to show \"clearly dead\" are hidden. The model has to choose between hiding the eyes and showing them.",
+    "fix": "Change it to \"the black bob fallen across her cheek\"."
+   }
+  ]
+ },
+ {
+  "id": "dragon-throne-6",
+  "findings": [
+   {
+    "quote": "any garment over his chest bursts and rips open to show his chest; if he is bare-chested, his straps, cords and wraps tear instead, and the belt that holds up his lower garment stays fastened; more tears on sleeves, pant legs and outer layers, and the trousers, shorts or loincloth stay whole and in place from the belt to mid-thigh",
+    "kind": "contradiction",
+    "problem": "His only garment under the corselet is a crimson tunic to mid-thigh. It covers both his chest and his legs, so it must burst open at the chest and also stay whole from the belt to mid-thigh. He has no trousers, shorts, loincloth or pant legs, so the model may add trousers to obey the rule, or tear the tunic's skirt.",
+    "fix": "Name his own garments: \"the corselet and the tunic burst open above the belt to show his chest; below the belt the tunic stays whole to mid-thigh\". Drop \"pant legs\" and \"trousers, shorts or loincloth\"."
+   },
+   {
+    "quote": "the corselet straps ripped open on his scaled chest",
+    "kind": "unclear",
+    "problem": "Only the straps are named, while the general rule says every garment over the chest bursts open. The model can't tell whether the bronze scale corselet stays on with broken straps or splits open to bare the chest. Plates of metal scale are also hard to picture as 'ripped'.",
+    "fix": "\"the corselet torn loose and hanging open, baring his scaled chest\""
+   },
+   {
+    "quote": "no fire, glows, rings, waves, bursts",
+    "kind": "misleading",
+    "problem": "The subject wears \"bronze rings on the horns\". A blanket \"no rings\" can lead the model to drop the horn rings, which are real gear.",
+    "fix": "\"no fire, glows, energy rings, waves, bursts\""
+   },
+   {
+    "quote": "the khopesh by his open claw",
+    "kind": "misleading",
+    "problem": "Every other cell calls them hands (\"right hand\", \"left hand\", \"both hands on the hilt\"). \"Claw\" here can make the model draw a beast talon in this one cell, which breaks the identical design.",
+    "fix": "\"the khopesh by his open hand\""
+   }
+  ]
+ },
+ {
+  "id": "eastern-empire-8",
+  "findings": [
+   {
+    "quote": "the matchlock held level at her hip in both hands, a fresh ball rammed down, the barrel tilted up",
+    "kind": "contradiction",
+    "problem": "The gun is told to be both level and tilted up. Ramming a ball also needs a ramrod and a muzzle-up gun, which fits neither 'level at her hip' nor line 18's 'nothing else is added'. The model has to choose which to draw and may add a ramrod.",
+    "fix": "Cut 'a fresh ball rammed down' and 'level': 'the matchlock held at her hip in both hands, the barrel tilted up'."
+   },
+   {
+    "quote": "scuffs on the boots",
+    "kind": "misleading",
+    "problem": "The subject wears split-toe socks and sandals, not boots, so this line can make the model draw boots in the damaged cell. The generic 'stockings', 'skirt or dress, the shorts, leggings or underskirt' list also names clothes she doesn't wear.",
+    "fix": "Change to 'scuffs on the socks and sandals' and cut the garment options she doesn't wear."
+   },
+   {
+    "quote": "a jacket sleeve torn ... the outer layer (coat, cloak, cape, sash) ... the top stays whole, opaque and in place over the bust",
+    "kind": "unclear",
+    "problem": "Her jacket is both her outer layer and her top. The prompt says to rip the outer layer and tear a jacket sleeve, but also says the top stays whole. It never says whether the jacket body may be ripped, so the model may rip the jacket front or leave the sleeve whole.",
+    "fix": "Say 'rips on the jacket sleeves and the sash only; the jacket body stays whole and opaque over the bust'."
+   },
+   {
+    "quote": "7 (wide) attack to the right, kneeling on her right knee, the matchlock levelled at her shoulder, aiming along the long barrel to the right, shooting.",
+    "kind": "contradiction",
+    "problem": "'Shooting', like 'shot without aiming' in cell 10, invites a muzzle flash and smoke, but line 17 bans fire, bursts and every other effect. The model has to choose between the two.",
+    "fix": "Replace 'shooting' with 'the trigger pulled, no flash or smoke', and do the same in cell 10."
+   },
+   {
+    "quote": "the matchlock raised upright in her right fist to head height",
+    "kind": "contradiction",
+    "problem": "A long matchlock held upright with the fist at head height reaches far above her head. Line 10 says a long upright weapon in a narrow cell keeps its top well below the cell top. The model will clip the gun, shrink the figure or break the rule.",
+    "fix": "Have her hold the matchlock at chest height, or angled across her body, in her right fist."
+   },
+   {
+    "quote": "the flat hat fallen",
+    "kind": "contradiction",
+    "problem": "Line 11 says the same outfit in every cell, with nothing taken off or changed. The defeated cell takes the hat off, so the model may keep the hat on or drop it in other cells too.",
+    "fix": "Cut 'the flat hat fallen', or add 'except the hat fallen in the defeated cell' to line 11."
+   },
+   {
+    "quote": "the attack wind-up drawn pulled back and loaded, the attack at full extension",
+    "kind": "misleading",
+    "problem": "For a gun, the wind-up (gun at the cheek, aimed upward) and the attack (gun at the shoulder, aimed level) are both kneeling aims. 'Pulled back' and 'full extension' push the model toward a swinging or thrusting melee pose that doesn't match the described frames.",
+    "fix": "Say 'the move reads in the pose as the cells describe', or cut this line for ranged enemies."
+   }
+  ]
+ },
+ {
+  "id": "elven-woods-10",
+  "findings": [
+   {
+    "quote": "wearing a short sleeveless green vest laced loosely over his bare chest",
+    "kind": "contradiction",
+    "problem": "The damaged-cell rule branches on chest cover: \"any garment over his chest bursts and rips open\" versus \"if he is bare-chested, his straps, cords and wraps tear instead\". This subject is both: he wears a vest and is described as bare-chested. The model can't tell whether to burst the vest or to keep it whole and tear only cords and wraps.",
+    "fix": "Cut \"over his bare chest\" from the subject (\"a short sleeveless green vest laced loosely\"). The damaged cell's own \"the vest torn open on his bare chest\" then selects the garment branch."
+   },
+   {
+    "quote": "the short bow held flat in his left hand with three arrows nocked, pointed at the ground",
+    "kind": "contradiction",
+    "problem": "\"Held flat\" means the bow lies horizontal, but \"pointed at the ground\" tilts the bow and arrows downward. The model has to choose between a level bow and a lowered, angled one.",
+    "fix": "Use \"the short bow held low and flat in his left hand, three arrows nocked\" and drop \"pointed at the ground\"."
+   },
+   {
+    "quote": "and the belt that holds up his lower garment stays fastened; more tears on sleeves, pant legs and outer layers",
+    "kind": "misleading",
+    "problem": "The subject has no belt (only a white sash) and a sleeveless vest. This generic line can make the model add a belt and sleeves to tear, which breaks \"nothing else is added\" and the identical-outfit rule.",
+    "fix": "For this row, use \"the sash stays tied; more tears on the breeches below mid-thigh and the calf wraps\"."
+   },
+   {
+    "quote": "the bow swung wide, the arrows scattering",
+    "kind": "unclear",
+    "problem": "Line 15 says every held weapon is \"drawn whole in every cell\", and line 11 says nothing is taken off or changed. Arrows \"scattering\" could mean loose arrows flying through the cell, or several arrows still nocked. Flying arrows also read close to a motion effect.",
+    "fix": "Use \"the bow swung wide, the nocked arrows knocked askew\"."
+   }
+  ]
+ },
+ {
+  "id": "golems-12",
+  "findings": [
+   {
+    "quote": "a chunk of its side knocked away, river weed hanging loose, the same person as every other cell, a mark only where the blow lands (a crack, a dent, a scuff in its own skin, shell, bark or scales), the body whole",
+    "kind": "contradiction",
+    "problem": "Cell 3 asks for a chunk of the side knocked away, then says the hit leaves only a small mark and the body stays whole. The model has to pick between a missing chunk and an intact body with a crack.",
+    "fix": "Cut \"a chunk of its side knocked away,\" (or cut \"the body whole\" and the \"mark only\" clause if the missing chunk is the point)."
+   },
+   {
+    "quote": "the lump of clay dropped",
+    "kind": "contradiction",
+    "problem": "Line 13 says every held weapon is drawn whole in every cell, and the clay lump is this enemy's only weapon. The model may keep the lump in hand, drop it out of frame, or draw it on the ground. It is also unclear where the dropped lump should end up.",
+    "fix": "Cut \"the lump of clay dropped,\" or write \"the lump of clay slipping from its right hand\"."
+   },
+   {
+    "quote": "carrying lumps of its own clay torn from its side, one packed and raised in its right hand to throw",
+    "kind": "misleading",
+    "problem": "The subject line describes the design that repeats in all ten cells, so \"raised ... to throw\" pushes a raised throwing arm into idle, injured and the other poses. \"Carrying lumps\" (plural) with only one hand named leaves the model unsure where the other lumps go, so it may add extra clay balls or a sack.",
+    "fix": "Change to \"a packed lump of its own clay in its right hand\" and let each cell set the arm pose."
+   },
+   {
+    "quote": "packing a lump of clay between both hands before its chest",
+    "kind": "contradiction",
+    "problem": "Cell 9 packs one lump between both hands, but cell 10 (its animation pair) has \"a lump of clay leaving each hand\". The single lump turns into two between frames.",
+    "fix": "In cell 10, change \"a lump of clay leaving each hand\" to \"the lump of clay leaving both hands\"."
+   },
+   {
+    "quote": "slumped dead in a wet mound of clay and weed where it stood",
+    "kind": "unclear",
+    "problem": "\"Slumped in a wet mound where it stood\" reads as a melted heap or a sitting collapse. The same cell then asks for a curled cadaver lying with its knees drawn up. A spreading mound also tends to overflow the narrow cell.",
+    "fix": "Cut \"in a wet mound of clay and weed where it stood\" and keep \"slumped dead, the brow-word split\" plus the curled-shape wording."
+   },
+   {
+    "quote": "the head bowed",
+    "kind": "contradiction",
+    "problem": "Line 17 says every face outside the defeated cell is turned on the heroes to the right. Cell 9 asks for the head bowed over its hands, so the model is torn between looking down and glaring right.",
+    "fix": "Cut \"the head bowed\", or change line 17 to \"Every face outside the defeated and cast wind-up cells\"."
+   },
+   {
+    "quote": "the eyes turned right",
+    "kind": "misleading",
+    "problem": "The eyes are described as two thumb-holes, which can't turn. Asking for turned eyes may push the model to add pupils or irises inside the holes, which breaks the design.",
+    "fix": "Change to \"the head turned right\"."
+   }
+  ]
+ },
+ {
+  "id": "northern-jarldom-14",
+  "findings": [
+   {
+    "quote": "5 injured, down on one knee with the skirt folded under her, the firepot cradled in her right hand, the satchel on the ground",
+    "kind": "contradiction",
+    "problem": "The satchel is described as worn at her hip. Line 11 says \"nothing taken off\" and line 18 says gear is \"drawn where it says it is worn\". Yet in this cell the satchel is on the ground, and this cell is also an animation frame paired with idle A. The model has to break one rule or the other.",
+    "fix": "Change \"the satchel on the ground\" to \"the satchel at her hip\", or drop the phrase."
+   },
+   {
+    "quote": "two firepots just leaving her hands, rolling along the ground at full reach",
+    "kind": "contradiction",
+    "problem": "The pots can't be leaving her hands and also rolling on the ground at the far end of the wide cell. The model may draw them floating at hand height, draw them twice, or put her hands down on the ground.",
+    "fix": "Choose one: \"two firepots rolling along the ground at full reach, her hands just opened\"."
+   },
+   {
+    "quote": "Every layer the outfit names is drawn in full and opaque, torn only in the damaged cell, the bodice and the leggings included.",
+    "kind": "unclear",
+    "problem": "\"the bodice and the leggings included\" can be read as attached to \"torn only in the damaged cell\", which asks for a torn bodice in cell 3. Cell 3 says the top over the bust stays whole and the leggings stay whole from the waist to the knee.",
+    "fix": "Rewrite as \"Every layer the outfit names, the bodice and the leggings included, is drawn in full and opaque; tears appear only in the damaged cell.\""
+   },
+   {
+    "quote": "the outer layer (coat, cloak, cape, sash) and the stockings or trouser legs below the knee",
+    "kind": "misleading",
+    "problem": "She wears no coat, cloak, cape, sash, stockings or trousers. The model may invent one of these, or treat the bodice or apron as the \"outer layer\" and rip it. A ripped bodice clashes with \"the top stays whole\".",
+    "fix": "For this row, write \"the apron and the leggings below the knee\"."
+   },
+   {
+    "quote": "one firepot held up in her right hand",
+    "kind": "misleading",
+    "problem": "This pose detail sits in the subject, which is described as \"identical design, drawn ten times\". It pulls the model toward a raised pot in the right hand in every cell. That clashes with cells 3, 5, 8, 9 and 10 (pot clutched to her chest, pot cradled, dead, one pot low in each hand, pots released).",
+    "fix": "Cut \"one firepot held up in her right hand\" from the subject. The cells already say how she holds the pots."
+   }
+  ]
+ },
+ {
+  "id": "orc-horde-16",
+  "findings": [
+   {
+    "quote": "a few rips on the sleeves, the outer layer (coat, cloak, cape, sash) and the stockings or trouser legs below the knee, scuffs on the boots",
+    "kind": "misleading",
+    "problem": "This enemy has no sleeves (a laced bodice with arm-rings), no coat, cloak, cape or sash, no stockings or trousers, and goes barefoot. The generic list pushes the model to add sleeves, a cloak or boots in the damaged cell, which breaks 'the same outfit in every cell' and 'nothing else is added'.",
+    "fix": "Cut the generic list. Keep only this outfit's tears: 'the skirt torn below the knee, the bodice whole'."
+   },
+   {
+    "quote": "the skirt or dress, the shorts, leggings or underskirt under it, and any trousers stay whole and opaque from the waist to the knee",
+    "kind": "contradiction",
+    "problem": "The subject gives the skirt a slit to mid-thigh. 'Whole and opaque from the waist to the knee' could be read as closing the slit in the damaged cell, so the design changes between frames.",
+    "fix": "Add 'apart from its slit' after 'the skirt', or cut 'the skirt or dress' here."
+   },
+   {
+    "quote": "tracing a mark in the air toward the right",
+    "kind": "contradiction",
+    "problem": "A mark traced in the air invites a drawn glowing trail or sigil. Line 17 bans all effects: 'no motion arcs or trails ... spells'. The model has to choose between drawing the mark and leaving it out.",
+    "fix": "Cut 'tracing a mark in the air toward the right'."
+   },
+   {
+    "quote": "a drop of ink flung from its tip",
+    "kind": "unclear",
+    "problem": "A flung drop is a projectile or effect. Line 17 says 'No effects are painted at all' and bans spit. The model can't tell whether a flying ink drop or splash is allowed, and it may grow into a big ink-splash effect.",
+    "fix": "Cut 'a drop of ink flung from its tip'."
+   },
+   {
+    "quote": "the needle drawn along her own inked forearm, following a hex line, the head bowed",
+    "kind": "contradiction",
+    "problem": "Line 19 says 'Every face outside the defeated cell is an enemy's, turned on the heroes to the right' and gives a hard glare in wind-up cells. A bowed head looking at her own forearm can't also face right with a glare.",
+    "fix": "Drop 'the head bowed', or add 'except the bowed cast wind-up' to line 19."
+   },
+   {
+    "quote": "big head, broad body, big hands and feet",
+    "kind": "unclear",
+    "problem": "'Broad body' pulls against the subject's 'narrow waist' and voluptuous hourglass. The model may thicken her waist into a blocky heroic torso.",
+    "fix": "Cut 'broad body,' (the line already says 'the same build ... as described')."
+   }
+  ]
+ },
+ {
+  "id": "southern-isles-18",
+  "findings": [
+   {
+    "quote": "the cord belt torn, the loincloth still tied",
+    "kind": "contradiction",
+    "problem": "His only belt is the 'belt of braided cord', and the same cell says 'the belt that holds up his lower garment stays fastened'. The model can't both tear it and keep it fastened, so it may tear it and drop the loincloth, or ignore the tear.",
+    "fix": "Drop 'the cord belt torn,' and let the shark-tooth necklace cord or other cords tear instead (e.g. 'the necklace cord snapped')."
+   },
+   {
+    "quote": "more tears on sleeves, pant legs and outer layers",
+    "kind": "misleading",
+    "problem": "He is bare-chested and wears only a loincloth over shorts, with no sleeves, pant legs or outer layers. The line invites the model to add a shirt or trousers so it has something to tear, which breaks 'nothing taken off, added or changed'.",
+    "fix": "Cut 'more tears on sleeves, pant legs and outer layers' for this bare-chested subject, or make it conditional ('if he wears any')."
+   },
+   {
+    "quote": "6 attack wind-up, feet planted, the rain-stick turned upright end over end before his chest, both hands gripping it",
+    "kind": "contradiction",
+    "problem": "Line 16 says the wind-up is 'drawn pulled back and loaded', but this cell centres the stick upright before his chest, which reads as neutral, not pulled back. 'Turned end over end' means tumbling or spinning, which pushes toward a mid-flip pose or motion blur even though effects are banned.",
+    "fix": "Replace with 'the rain-stick drawn back over his rear shoulder in both hands, loaded to swing'."
+   },
+   {
+    "quote": "a savage rolling-eyed glare",
+    "kind": "unclear",
+    "problem": "'Rolling-eyed' can read as an eye-roll (bored, dismissive) or eyes rolled back (blank, trance-like), and neither fits the 'hard glare turned on the heroes' that line 19 asks for.",
+    "fix": "Use 'a savage wide-eyed glare'."
+   },
+   {
+    "quote": "the rain-stick lifted upright in both fists before him",
+    "kind": "contradiction",
+    "problem": "The stick is 'as tall as he is', and lifting it raises its top above his head, but line 10 says an upright long weapon in a narrow cell 'keeps its top well below the top of the cell'. The model must either shrink the stick or break the headroom rule.",
+    "fix": "Use 'the rain-stick held upright in both fists before him, its foot off the ground' or drop 'lifted'."
+   },
+   {
+    "quote": "the rain-stick fallen across his chest, the arms limp",
+    "kind": "contradiction",
+    "problem": "With the knees drawn up and the body curled on its side, a stick lying across the chest is largely hidden behind the arms and knees, but line 15 says every held weapon is drawn whole 'never ... hidden behind the body'. A stick as tall as he is also has to fit flat inside the narrow cell.",
+    "fix": "Use 'the rain-stick lying on the ground beside him, in full view'."
+   },
+   {
+    "quote": "7 (wide) attack to the right, a long step to the right",
+    "kind": "unclear",
+    "problem": "Line 9 keeps the back foot fixed at the left and the figure 'in the left half', but a long step to the right carries the body toward or past the middle. The model can't tell whether the body may cross into the right half or only the stick may.",
+    "fix": "Use 'a lunge to the right, the body in the left half, only the rain-stick reaching into the right half'."
+   }
+  ]
+ },
+ {
+  "id": "western-kingdom-20",
+  "findings": [
+   {
+    "quote": "a gold lion signet ring on his pointing finger; wearing a fitted black doublet with gold buttons, a short navy cape on one shoulder, fitted black hose, short black boots; carrying a heavy gold signet ring set with a sapphire on his right forefinger",
+    "kind": "contradiction",
+    "problem": "The prompt describes the ring twice, once as a gold lion signet and once as a gold ring set with a sapphire. The model may draw two rings on the same finger, or switch between the two designs from cell to cell.",
+    "fix": "Describe the ring once: \"a heavy gold lion signet ring set with a sapphire on his right forefinger\". Delete the earlier \"a gold lion signet ring on his pointing finger\"."
+   },
+   {
+    "quote": "big head, broad body, big hands and feet, clearly a grown adult with a mature adult face and the same build (muscles, curves) as described",
+    "kind": "contradiction",
+    "problem": "\"Broad body\" clashes with the subject's \"lean build: wiry shoulders, a flat chest\". The model has to choose between a stocky chibi torso and a wiry one.",
+    "fix": "Cut \"broad body,\" and keep \"the same build as described\"."
+   },
+   {
+    "quote": "the forefinger cocked like a pistol, aiming right",
+    "kind": "contradiction",
+    "problem": "The subject line and idle A describe the hand as \"pointed like a blade\", a flat hand with the fingers together. The wind-up and the attack ask for a finger-gun with the thumb up. So the signature gesture changes shape across frames. The word \"pistol\" could also lead the model to draw an actual gun.",
+    "fix": "Use one gesture throughout. For example, cell 6: \"the ring hand drawn up beside his face, fingers held together like a blade, aimed right\". Cell 7: \"the ring hand thrust straight right like a blade\"."
+   },
+   {
+    "quote": "his arm thrust out at full reach, the ring finger pointed straight right like a pistol",
+    "kind": "misleading",
+    "problem": "\"The ring finger\" usually means the fourth finger, but the ring is on his forefinger. The model may point with the wrong finger or move the ring to it. This line also uses the pistol image that clashes with the blade hand.",
+    "fix": "\"the ringed forefinger pointed straight right\""
+   },
+   {
+    "quote": "9 cast wind-up, feet planted, the ring pressed to his lips, his eyes closed",
+    "kind": "contradiction",
+    "problem": "Line 19 asks for \"a hard glare in the idle and wind-up cells\", with every face \"turned on the heroes to the right\". Closed eyes with the ring pressed to his lips cannot also be a glare at the heroes. The model may not count \"eyes closed\" as a named expression, so it is torn between the two.",
+    "fix": "In line 19, write \"a hard glare in the idle and attack wind-up cells\", or drop \"his eyes closed\" from cell 9."
+   },
+   {
+    "quote": "the belt that holds up his lower garment stays fastened; more tears on sleeves, pant legs and outer layers, and the trousers, shorts or loincloth stay whole and in place from the belt to mid-thigh",
+    "kind": "misleading",
+    "problem": "He wears fitted hose and no belt. Generic wording about a belt and \"trousers, shorts or loincloth\" can make the model add a belt or swap the hose for trousers in the damaged cell, against \"nothing taken off, added or changed\".",
+    "fix": "Use the subject's own garment: \"tears on the sleeves, the cape and the hose below mid-thigh; the hose stay whole from the waist to mid-thigh\"."
+   },
+   {
+    "quote": "no fire, glows, rings, waves, bursts",
+    "kind": "unclear",
+    "problem": "The enemy's main prop is a ring, and this line lists \"rings\" among the things never to draw. The model could leave out the signet ring or draw it too faintly.",
+    "fix": "Replace \"rings\" with \"magic circles\"."
+   }
+  ]
+ },
+ {
+  "id": "wolfkin-tribes-22",
+  "findings": [
+   {
+    "quote": "the belt that holds up his lower garment stays fastened",
+    "kind": "contradiction",
+    "problem": "The subject's outfit names no belt, and line 18 says \"Gear the subject names is drawn where it says it is worn; nothing else is added.\" The model must either add a belt in the damaged cell, or in every cell, or ignore the line.",
+    "fix": "Cut the belt clause for this row, or add a hide belt to the subject's outfit."
+   },
+   {
+    "quote": "Every layer the outfit names is drawn in full and opaque, torn only in the damaged cell, the shorts included",
+    "kind": "contradiction",
+    "problem": "Read with \"the shorts included\", this says the shorts tear in the damaged cell. Line 6 says \"the trousers, shorts or loincloth stay whole and in place from the belt to mid-thigh.\" The model gets two opposite answers about tearing the shorts.",
+    "fix": "Change it to \"Every layer the outfit names is drawn in full and opaque, the shorts included, ...\" and drop \"torn only in the damaged cell\" here."
+   },
+   {
+    "quote": "more tears on sleeves, pant legs and outer layers",
+    "kind": "misleading",
+    "problem": "The outfit has no sleeves, pants or outer layers, only a loincloth, shorts, straps and leg-wraps. Naming these items invites the model to add sleeves or trousers so it can tear them, which breaks the same-outfit rule.",
+    "fix": "Replace it with \"more tears on the hide leg-wraps\" for this row, or cut it."
+   },
+   {
+    "quote": "both clawed fists raised beside his head",
+    "kind": "contradiction",
+    "problem": "The subject says he fights \"both hands open\", and the claws are his weapon. Clenched fists hide the long black claws, so the model must pick between fists and open clawed hands. The damaged cell's \"one clawed hand clutching his chest\" pulls the same way.",
+    "fix": "Change it to \"both clawed hands raised open beside his head\"."
+   },
+   {
+    "quote": "a leaping slash to the right, the right claws raking out at full reach in a long downward arc, the front foot stamped",
+    "kind": "contradiction",
+    "problem": "\"Leaping\" puts the figure in the air. \"The front foot stamped\" and line 9's \"the back foot in the same spot inside its cell\" keep him grounded with his feet on the bottom edge. The model could draw him airborne, which breaks the feet anchor.",
+    "fix": "Change \"a leaping slash\" to \"a lunging slash\"."
+   }
+  ]
+ },
+ {
+  "id": "zombies-24",
+  "findings": [
+   {
+    "quote": "a thin stooped dead man, grey-green flesh, long thin arms",
+    "kind": "contradiction",
+    "problem": "The style line asks for \"compact, chunky proportions: a bold body\". The model has to pick between a thin, long-armed, stooped figure and a chunky, compact mini sprite. It will likely bulk him up or draw an awkward mix.",
+    "fix": "In line 14, cut \"compact, chunky proportions: a bold body,\" and keep \"the same shape and build as described\"."
+   },
+   {
+    "quote": "a long mouldering black cart-driver's coat",
+    "kind": "contradiction",
+    "problem": "Line 11 asks for clothes that are \"whole and neatly tailored, every hem and cloth edge a clean, smooth, unbroken line\". A mouldering coat suggests ragged, decayed edges, so the model gets torn between rotting cloth and a crisp tailored coat.",
+    "fix": "Change \"mouldering\" to \"faded\" or \"dusty\", or drop \"neatly tailored\" for this row."
+   },
+   {
+    "quote": "Every face outside the defeated cell is turned on the heroes to the right",
+    "kind": "contradiction",
+    "problem": "Several cells ask for a lowered head: idle A (\"the head hanging forward\"), injured (\"the head hanging\") and especially cast wind-up (\"the head bowed over it\"). A head bowed over the bell can't also have its face turned on the heroes, so the model has to break one of the two rules.",
+    "fix": "Change cell 9 to \"the head bent forward, eyes on the right\", or add \"(a hanging or bowed head still looks right)\" to line 19."
+   },
+   {
+    "quote": "the milky eyes on the right",
+    "kind": "unclear",
+    "problem": "This can mean the eyes look to the right, or that the eyes sit on the right side of the face. Milky, pupil-less eyes also have no clear gaze direction, so the cue may be ignored or drawn oddly.",
+    "fix": "\"the blank eyes glaring to the right\""
+   },
+   {
+    "quote": "the broad hat rolled away",
+    "kind": "contradiction",
+    "problem": "Line 11 says \"nothing taken off, added or changed\". In the defeated cell the hat comes off and lies apart from him, which breaks that rule. The model may keep the hat on, or draw the hat so far away that it leaves the narrow cell.",
+    "fix": "\"the broad hat fallen beside the head\", and add \"outside the defeated cell\" to line 11's \"nothing taken off\"."
+   },
+   {
+    "quote": "the handbell swung forward at full reach toward the enemy, ringing.",
+    "kind": "misleading",
+    "problem": "\"ringing\" here, \"clanging\" in cell 3, \"shaken\" with \"a long drone\" in cell 4 and \"shaken toward the right\" in cell 10 all describe sound. That pushes the model to draw sound waves, vibration lines or motion arcs, which line 17 forbids.",
+    "fix": "Cut \"ringing\", \"clanging\" and \"in a long drone\"; describe the pose only."
+   },
+   {
+    "quote": "color scheme: shroud linen, cart black and bell brass",
+    "kind": "unclear",
+    "problem": "No item in the outfit is linen, so the model doesn't know where the shroud-linen colour goes. It may add a shroud, wraps or bandages, which line 18 forbids (\"nothing else is added\").",
+    "fix": "Name the linen item in the outfit (for example \"a linen shirt\"), or change the scheme to \"grey-green, cart black and bell brass\"."
+   },
+   {
+    "quote": "a cart whip tucked in the belt",
+    "kind": "unclear",
+    "problem": "The outfit list (\"wearing a long ... coat, a broad black hat, wool leggings, cracked boots\") has no belt, and line 18 says gear goes only where the subject says it is worn. The model doesn't know whether a belt goes over the coat or under it, or whether to draw one at all.",
+    "fix": "Add \"a belt over the coat\" to the wearing list, or cut \"tucked in the belt\" to \"a cart whip at the hip\"."
+   },
+   {
+    "quote": "vivid saturated colors",
+    "kind": "contradiction",
+    "problem": "The subject's palette is grey-green flesh, a grey face, black cloth and linen, which is muted and drab. \"vivid saturated colors\" pushes the model to brighten the dead flesh or the coat away from the named scheme.",
+    "fix": "\"clean, strong colors\", or add \"within the subject's colour scheme\"."
+   },
+   {
+    "quote": "a mark only where the blow lands (a crack, a dent, a scuff in its own skin, shell, bark or scales)",
+    "kind": "misleading",
+    "problem": "This is a generic list. For a dead human, \"shell, bark or scales\" invites non-human surface textures, and \"crack\" or \"dent\" suggests a hard body. The same cell also tears the coat at the chest, so the model can't tell whether the mark goes on the cloth or on the skin.",
+    "fix": "\"a scuff in the grey skin where the blow lands\""
+   }
+  ]
+ }
+]

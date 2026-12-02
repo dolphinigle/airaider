@@ -18,8 +18,17 @@
 # 768 px tall (330 cm on 751 px, feet on GROUND), 640 wide (1280 for the wide boxes), the body on the narrow canvas's centre (a wide
 # attack or cast keeps the body there, the reach running right; the wide corpse has its box's centre on the wide canvas's centre).
 # The face is a square cut from the head of idle.
+#   v76 (D-1222, E-0431, E-0433; docs/design/enemy-art.md section 5), chosen with --layout v76: 1280 x 1008, three rows of 332 px with
+#     6 px cyan separators and no border; the E-0393 frames (row 1 idle, idle-b, hurt, cry; row 2 kneel, windup, attack (wide); row 3
+#     corpse (narrow, curled), cast-windup, cast (wide)). No head line: the cells are the drawn cyan lines nearest the template's within
+#     60 px (the third column line in row 1 only), the figure is server/unitart/cut.py's (alpha minus the line within 6 px of a side), and
+#     the scale is the sheet's own: Haiku reads the idle cell's skull top and feet bottom on a px ruler (height_read, checked against the
+#     idle's alpha box), px a cm = (feet - head) / height_cm. Every frame is cut at PPC px a cm (no cap; the tallest normal row is 235 cm)
+#     and foe-arch.json gets "drawnCm" so the game scales by the read, not the alpha box. Reads are cached in --reads <dir>.
 #   python3 scripts/cut-foe-sheets.py <run> [<run> ...] [-- <slug> ...]   (from v5/; runs = E-0388 raw/<run>, later ones win)
-#   options: --exp E-0391 (the experiment folder holding raw/<run> and specs.json; default E-0388)
+#   options: --layout v76 (the v76 sheets; see above), --reads <dir> (v76: the Haiku height reads' cache), --poses <file.json> (v76: {slug:
+#            {frame: pose line}}, so a standing frame whose pose kneels is not held to the idle's height)
+#            --exp E-0391 (the experiment folder holding raw/<run> and specs.json; default E-0388)
 #            --out <dir> (write the frames and foe-art.json there instead of the game's folders; also OUT_DIR)
 #            --report <file.json> (the per-sheet measurements: boxes, head top against the head line, edges, background, each frame's
 #            figure size and feet x, and the kneel frame against idle)
@@ -32,6 +41,8 @@ HERE = os.path.dirname(os.path.abspath(__file__)); V5 = os.path.dirname(HERE); E
 def load(name):
     spec = importlib.util.spec_from_file_location(name.replace('-', '_'), os.path.join(HERE, name + '.py')); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
 old, v3 = load('cut-unit-sheets'), load('cut-unit-v3')
+def load_ua():   # the merc v76 cutter (server/unitart/cut.py): masks, bands, edges, figure, ruler, the Haiku height read
+    spec = importlib.util.spec_from_file_location('unitart_cut', os.path.join(V5, 'server', 'unitart', 'cut.py')); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
 # per layout: each row's (box count, last box wide), the frame names in reading order, the wide frames, what a box stands for, the
 # template's row (px) and its top and ground margins, and the head line's cap (a taller figure is drawn to it; the game scales it up).
 # Layouts with the same row count are tried in this order, the first whose rows all parse winning.
@@ -173,6 +184,76 @@ def cut(slug, sheet, cm, out_dir):
                         'height_share': round(k['size'][1] / i['size'][1], 2)}
     return report, {'layout': layout, 'rows': len(L['rows']), 'boxes': len(bx), 'line_cm': line_cm, 'scale': round(up, 3), 'frames': meas}
 
+# v76: the template's separators, full size (E-0431 make-foe-template.py v76c, templates/t-foe-v76c.json)
+V76_NAMES = ['idle', 'idle-b', 'hurt', 'cry', 'kneel', 'windup', 'attack', 'corpse', 'cast-windup', 'cast']
+V76_ROWS = [(332, 337), (670, 675)]; V76_COLS = [(315, 320), (636, 641), (958, 963)]; V76_MATCH = 60
+V76_STAND = ['idle-b', 'cry', 'windup', 'cast-windup']   # standing frames, checked against the idle's height (a pose naming a knee aside)
+
+def cells_v76(ua, im):
+    H, W = im.shape[:2]; cy, LN, AL = ua.masks(im)
+    def match(tb, drawn):
+        c = (tb[0] + tb[1] + 1) / 2; best = min(drawn, key=lambda b: abs((b[0] + b[1]) / 2 - c)) if drawn else None
+        return best if best and abs((best[0] + best[1]) / 2 - c) < V76_MATCH else None
+    d_h = ua.bands(np.where(cy.mean(1) > 0.5)[0]); ry = []; lines = []
+    for tb in V76_ROWS:
+        b = match(tb, d_h); ry.append(b or tb); lines.append({'row_line': list(tb), 'drawn': list(map(int, b)) if b else None})
+    rows = [(0, ry[0][0]), (ry[0][1] + 1, ry[1][0]), (ry[1][1] + 1, H)]; cells = []
+    for ri, (y0, y1) in enumerate(rows):
+        d_v = ua.bands(np.where(cy[y0 + 10:y1 - 10].mean(0) > 0.5)[0]); xs = []
+        for tb in (V76_COLS if ri == 0 else V76_COLS[:2]):
+            b = match(tb, d_v); xs.append(b or tb); lines.append({'row': ri, 'col_line': list(tb), 'drawn': list(map(int, b)) if b else None})
+        ex = [0] + [x for b in xs for x in (b[0], b[1] + 1)] + [W]
+        cells += [(ex[c], y0, ex[c + 1], y1) for c in range(0, len(ex), 2)]
+    return cells, rows, lines, d_h, ua.border(cy), LN, AL
+
+def cut_v76(slug, sheet, cm, out_dir, reads, pose_lines=None):
+    ua = load_ua(); im = np.asarray(Image.open(sheet).convert('RGBA')); H, W = im.shape[:2]
+    cells, rows, lines, d_h, bcy, LN, AL = cells_v76(ua, im); report, meas, figs = [], {}, {}
+    for (x0, y0, x1, y1), n in zip(cells, V76_NAMES):
+        c = im[y0:y1, x0:x1]; f = ua.figure(LN[y0:y1, x0:x1], AL[y0:y1, x0:x1]); ys, xs = np.where(f)
+        if not len(ys): raise SystemExit(f'{slug}: cell {n} is empty')
+        e = ua.edges(f); figs[n] = (c, f)
+        meas[n] = {'cell': [int(x0), int(y0), int(x1), int(y1)], 'edges_px': e, 'clear': ua.ok(e), 'feet_gap_px': int(c.shape[0] - 1 - ys.max()),
+                   'alpha_top': int(ys.min()), 'alpha_bottom': int(ys.max()), 'alpha_height_px': int(ys.max() - ys.min() + 1)}
+        if not meas[n]['clear']: report.append(f'{n} touches its cell ({e})')
+    fi = meas['idle']
+    stand = {n: round(100 * meas[n]['alpha_height_px'] / fi['alpha_height_px'], 1) for n in V76_STAND
+             if not (pose_lines and any(w in (pose_lines.get(n) or '').lower() for w in ('knee', 'kneel', 'crouch')))}
+    idle = figs['idle'][0].copy(); idle[..., 3] = np.where(figs['idle'][1], idle[..., 3], 0)
+    os.makedirs(reads, exist_ok=True); rp = os.path.join(reads, f'{slug}-read.json')
+    if os.path.exists(rp): read = json.load(open(rp))
+    else:
+        rd = os.path.join(reads, slug); os.makedirs(rd, exist_ok=True)
+        tries = []   # Haiku's ruler read varies (E-0433's demo: 2 of 4 first reads out of the idle's alpha box): up to three asks, the first good
+        for _ in range(3):
+            read = ua.height_read(idle, fi, cm, rd, False); tries.append(read.get('answer'))
+            if read['source'] == 'haiku': break
+        read['asks'] = tries; json.dump(read, open(rp, 'w'), indent=1, default=float)
+    if read['source'] != 'haiku': report.append(f"scale from the idle's alpha box ({read.get('why_alpha')})")
+    s = PPC / read['px_per_cm']; clip = []
+    for n in V76_NAMES:
+        c, f = figs[n]; c = c.copy(); c[..., 3] = np.where(f, c[..., 3], 0); ys, xs = np.where(f); g = int(ys.max()); fh = max(1, g - int(ys.min()))
+        bnd = f[max(0, int(g - 0.85 * fh)):max(1, int(g - 0.55 * fh))]
+        if n in ('attack', 'cast'): bnd = bnd[:, :bnd.shape[1] // 2]   # the body is in the left half; the reach runs right
+        bxs = np.where(bnd)[1]; ax = float(np.median(bxs)) if len(bxs) else c.shape[1] / 2
+        img = Image.fromarray(c, 'RGBA'); img = img.resize((max(1, round(img.width * s)), max(1, round(img.height * s))), Image.LANCZOS)
+        cv = Image.new('RGBA', (2 * CW if n in ('attack', 'cast') else CW, CH)); cv.paste(img, (round(CW / 2 - ax * s), round(GROUND - g * s)), img)
+        ce = ua.edges(np.asarray(cv)[..., 3] > 40); meas[n]['canvas_edges_px'] = ce
+        if any(v > 3 for v in ce.values()): clip.append(n)
+        if n == 'idle': idle_cv = np.asarray(cv)
+        cv.save(os.path.join(out_dir, f'{slug}-{n}.webp'), 'WEBP', quality=90, method=4)
+    if clip: report.append('cut off at the canvas edge: ' + ', '.join(clip))
+    face(idle_cv, cm).save(os.path.join(out_dir, f'{slug}-face.webp'), 'WEBP', quality=90, method=4)
+    off = {n: v for n, v in stand.items() if not 90 <= v <= 110}
+    if off: report.append('standing frames off the idle height: ' + ', '.join(f'{n} {v}%' for n, v in off.items()))
+    if len(d_h) != 2: report.append(f'{len(d_h)} row lines drawn, 2 expected')
+    sb = {k: v for k, v in bcy.items() if v > 10}
+    if sb: report.append('a cyan border: ' + ', '.join(f'{k} {v}%' for k, v in sb.items()))
+    m = {'layout': 'v76', 'rows': 3, 'boxes': len(cells), 'scale': 1, 'drawn_cm': cm, 'row_heights': [y1 - y0 for y0, y1 in rows], 'lines': lines,
+         'lines_matched': sum(l['drawn'] is not None for l in lines), 'border_cyan_pct': bcy, 'read': {k: read.get(k) for k in ('source', 'skull_top_px', 'feet_bottom_px', 'alpha_top_px', 'alpha_bottom_px', 'px_per_cm', 'why_alpha')},
+         'cut_scale': round(s, 4), 'standing_vs_idle_pct': stand, 'canvas_clip': clip, 'frames': meas, 'frames_clear': sum(v['clear'] for v in meas.values())}
+    return report, m
+
 def opt(args, name, default=None):
     if name in args:
         i = args.index(name); v = args[i + 1]; del args[i:i + 2]; return v
@@ -181,6 +262,7 @@ def opt(args, name, default=None):
 if __name__ == '__main__':
     args = sys.argv[1:]
     exp_id = opt(args, '--exp', 'E-0388'); out_arg = opt(args, '--out'); rep_file = opt(args, '--report')
+    layout = opt(args, '--layout'); reads = opt(args, '--reads'); poses_file = opt(args, '--poses')   # v76: reads cache; poses {slug: {frame: pose line}}
     run_names = args[:args.index('--')] if '--' in args else args; only = args[args.index('--') + 1:] if '--' in args else []
     EXPDIR = os.path.join(EXP, next(d for d in os.listdir(EXP) if d.startswith(exp_id + '-')))
     # a folder of its own: the type slugs Eldritch and Unknown are also the old family sheets' file names
@@ -191,12 +273,15 @@ if __name__ == '__main__':
     for run in run_names:
         for p in glob.glob(os.path.join(EXPDIR, 'raw', run, '*-sheet.png')): src[os.path.basename(p)[:-len('-sheet.png')]] = p
     meta = json.load(open(META)) if os.path.exists(META) else {}
+    poses = json.load(open(poses_file)) if poses_file else None
     os.makedirs(OUT, exist_ok=True); full = {}
     for slug in sorted(only or src):
         sp = specs[slug]
-        try: rep, m = cut(slug, src[slug], sp['height_cm'], OUT)
+        try:
+            if layout == 'v76': rep, m = cut_v76(slug, src[slug], sp['height_cm'], OUT, reads or os.path.join(EXPDIR, 'raw', 'reads'), (poses or {}).get(slug))
+            else: rep, m = cut(slug, src[slug], sp['height_cm'], OUT)
         except SystemExit as e: print(slug, 'FAILED', e); full[slug] = {'failed': str(e)}; continue
-        meta[slug] = {'type': sp['type'], 'cm': sp['height_cm'], **({'scale': m['scale']} if m['scale'] != 1 else {})}
+        meta[slug] = {'type': sp['type'], 'cm': sp['height_cm'], **({'scale': m['scale']} if m['scale'] != 1 else {}), **({'drawnCm': m['drawn_cm']} if m.get('drawn_cm') else {})}
         full[slug] = {'type': sp['type'], 'cm': sp['height_cm'], **m, 'notes': rep}
         print(slug, 'ok', f"{m['layout']} layout, {m['rows']} rows, {m['boxes']} boxes, scale x{m['scale']}", '; '.join(rep))
     json.dump(dict(sorted(meta.items())), open(META, 'w'), indent=1); open(META, 'a').write('\n')
