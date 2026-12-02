@@ -1,7 +1,7 @@
 // GUI look (D-0556 item 8): the Loop Hero fight stage. Starts a new game (AI off), sends a squad on a quest that opens on a
 // fight, and saves screenshots: the fight about 3 s in, a hit with its reason tag, the clock if the fight reaches it, Pause
 // holding the fight's clock, the result card, and the stage at a narrow window. Checks the stage's parts are drawn.
-//   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/stage.mjs [--url http://localhost:5199] [--seed 7] [--poster 1] [--out dir]
+//   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/stage.mjs [--url http://localhost:$AIRAIDER_TEST_PORT] [--seed 7] [--poster 1] [--out dir]
 //   a 3-merc fight: npx tsx test/gui/stage-save.ts <dir>, then node test/gui/stage.mjs --save <dir>/stage3.json --out <dir>/three
 // The AI stays off (the proxy is blocked). Exits 1 on a failure.
 import { chromium } from 'playwright';
@@ -11,7 +11,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const URL = arg('--url', 'http://localhost:5199/'), SEED = arg('--seed', '7'), POSTER = arg('--poster', '1'), SAVE = arg('--save', '');
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), SEED = arg('--seed', '7'), POSTER = arg('--poster', '1'), SAVE = arg('--save', '');
 const OUT = arg('--out', join(dirname(fileURLToPath(import.meta.url)), '..', 'screens', 'stage'));
 mkdirSync(OUT, { recursive: true });
 const cache = join(homedir(), '.cache', 'ms-playwright');

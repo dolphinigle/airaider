@@ -1,6 +1,6 @@
 // GUI check (D-1149, D-1103 point 626): the merc card's ability shows its hit ("8 every 2s"), its single-target damage a second, its
 // damage type, and its mods as named chips whose tip opens on hover and on a tap (focus). Saves the card's ability block to test/screens/.
-//   npx vite --port 5199 --strictPort &   (then)   node test/gui/ability-view.mjs [--url http://localhost:5199] [--seed 7]
+//   npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/ability-view.mjs [--url http://localhost:$AIRAIDER_TEST_PORT] [--seed 7]
 // The AI stays off (the proxy is blocked): no model calls, no key. Exits 1 on any failure.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readdirSync } from 'node:fs';
@@ -9,7 +9,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const URL = arg('--url', 'http://localhost:5199/'), SEED = arg('--seed', '7');
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), SEED = arg('--seed', '7');
 const OUT = join(dirname(fileURLToPath(import.meta.url)), '..', 'screens');
 mkdirSync(OUT, { recursive: true });
 const cache = join(homedir(), '.cache', 'ms-playwright');

@@ -2,7 +2,7 @@
 // menu's Library is built: its room plays the construction (data-phase build: scaffold, dust, hammer), then the
 // celebration (party: "Built!"), then nothing. A tier step bought on Research plays "Tier 2" when the hold shows the room again. With
 // reduced motion the room has only the calm highlight. (The sounds are not checked here: the headless page has no audio.)
-//   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/build-fx.mjs --dir <dir> [--out <dir>] [--url http://localhost:5199/]
+//   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/build-fx.mjs --dir <dir> [--out <dir>] [--url http://localhost:$AIRAIDER_TEST_PORT/]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a check that failed.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const URL = arg('--url', 'http://localhost:5199/'), DIR = arg('--dir', '.'), OUT = arg('--out', join(ROOT, 'test', 'screens'));
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), DIR = arg('--dir', '.'), OUT = arg('--out', join(ROOT, 'test', 'screens'));
 mkdirSync(OUT, { recursive: true });
 const cache = join(homedir(), '.cache', 'ms-playwright');
 const shell = existsSync(cache) ? readdirSync(cache).filter(d => d.startsWith('chromium_headless_shell-')).sort().reverse()

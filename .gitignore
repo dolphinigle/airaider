@@ -34,10 +34,11 @@ logs/
 # transient Claude Code runtime locks
 .claude/scheduled_tasks.lock
 
-# Records (D-0001): bulk experiment output stays local; the record itself is committed
-experiments/*/raw/
-experiments/*/raw-*/
-experiments/*/exp/*/raw/
+# Records (D-0001): bulk experiment output stays local; the record itself is committed.
+# No trailing slash: in every clone these are links into ~/airaider-data (D-1103 point 898), and "raw/" does not match a link.
+experiments/*/raw
+experiments/*/raw-*
+experiments/*/exp/*/raw
 # v3 storyteller lab history: local only (designer rule)
 docs/archive/v3/STORY_QUALITY.md
 .claude/worktrees/

@@ -4,7 +4,7 @@
 // there shows why not), drags the Mine to a ground lot (red, refused with the reason), swaps two rooms, slides a stair (it clamps and
 // is kept over a reload), places a decoration from the chest on a walkway (its base on F-16, its name shown) and puts it back.
 // With --haiku it sends the Build screenshot to Haiku (cheap vision) for "labels readable, nothing overlaps".
-//   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/hold-build.mjs --dir <dir> [--out <dir>] [--url http://localhost:5199/] [--haiku]
+//   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/hold-build.mjs --dir <dir> [--out <dir>] [--url http://localhost:$AIRAIDER_TEST_PORT/] [--haiku]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a check that failed.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync } from 'node:fs';
@@ -15,7 +15,7 @@ import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const URL = arg('--url', 'http://localhost:5199/'), DIR = arg('--dir', '.'), OUT = arg('--out', join(ROOT, 'test', 'screens'));
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), DIR = arg('--dir', '.'), OUT = arg('--out', join(ROOT, 'test', 'screens'));
 mkdirSync(OUT, { recursive: true });
 const SAVE = readFileSync(join(DIR, 'hold-build.json'), 'utf8');
 const browser = await chromium.launch({ executablePath: existsSync('/usr/bin/google-chrome') ? '/usr/bin/google-chrome' : undefined });

@@ -3,7 +3,7 @@
 // Unknowns, Needs and a need's tab, Stock's tabs, Market, Research's outline, a building and its card), then one week (board, run, reward, report).
 // Screenshots go to --out (default test/screens/, gitignored), named NN-screen.png; one phone-width pass at the end. The save the CLI
 // makes goes to --save (default <out>/gui-mid-<seed>-<weeks>.json), never saves/, and is reused when it already exists.
-//   npx vite --port 5199 --strictPort &   (then)   node test/gui/screens.mjs [--url http://localhost:5199] [--seed 7] [--weeks 40] [--out DIR] [--save PATH]
+//   npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/screens.mjs [--url http://localhost:$AIRAIDER_TEST_PORT] [--seed 7] [--weeks 40] [--out DIR] [--save PATH]
 // The AI stays off (the proxy is blocked): no model calls, no key. Prints console errors; exits 1 on any.
 import { chromium } from 'playwright';
 import { execFileSync } from 'node:child_process';
@@ -13,7 +13,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const URL = arg('--url', 'http://localhost:5199/'), SEED = arg('--seed', '7'), WEEKS = arg('--weeks', '40');
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), SEED = arg('--seed', '7'), WEEKS = arg('--weeks', '40');
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const OUT = resolve(arg('--out', join(ROOT, 'test', 'screens'))), SAVE = resolve(arg('--save', join(OUT, `gui-mid-${SEED}-${WEEKS}.json`)));
 mkdirSync(OUT, { recursive: true });

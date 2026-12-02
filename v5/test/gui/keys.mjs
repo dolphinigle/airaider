@@ -1,6 +1,6 @@
 // GUI check, D-0603 key events (D-1150: on the week popup and the Paper), D-0605 the met timer, D-0609 the splash zoom: loads the saves `npx tsx test/gui/keys-save.ts <dir>`
 // writes and screenshots each at 1366 and 400 px.
-//   AI_PROXY_PORT=5198 npx vite --port 5192 --strictPort &   (then)   node test/gui/keys.mjs --dir <dir> [--out <dir>] [--url http://localhost:5192/]
+//   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port 5192 --strictPort &   (then)   node test/gui/keys.mjs --dir <dir> [--out <dir>] [--url http://localhost:5192/]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a step that did not happen.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';

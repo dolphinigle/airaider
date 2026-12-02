@@ -1,6 +1,6 @@
 // GUI check (the quest rework, D-0991, D-0993, D-0996): the quest board's battle-item picker (one a merc, greyed with the reason when the
 // stock is short), the elite mod and the consumable drop on the cards, the Arsenal's card, the rarity-coloured frames and Unknown borders.
-//   npx tsx test/gui/items-save.ts <dir>; AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &; node test/gui/items.mjs --save <dir>/items.json
+//   npx tsx test/gui/items-save.ts <dir>; AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &; node test/gui/items.mjs --save <dir>/items.json
 // The AI stays off (the proxy is blocked). Screenshots to test/screens/items-*.png; exits 1 on a failed check or a console error.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
@@ -9,7 +9,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const URL = arg('--url', 'http://localhost:5199/'), SAVE = arg('--save', 'items.json');
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), SAVE = arg('--save', 'items.json');
 const OUT = join(dirname(fileURLToPath(import.meta.url)), '..', 'screens');
 mkdirSync(OUT, { recursive: true });
 const cache = join(homedir(), '.cache', 'ms-playwright');

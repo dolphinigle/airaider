@@ -21,7 +21,7 @@ Shared working rules for coding agents in this repo. `CLAUDE.md` points here so 
 - **Designer rulings are quoted verbatim** in the decision or record, typos included.
 - **design/ can lag the decisions.** When a design page and an accepted decision disagree, the decision wins; fix the page in the same commit.
 - **Decision authority:** design (what the game does) is `decided-by: designer` and stays `proposed` until the designer says yes. Engine and tooling choices are yours: `decided-by: codex`, accepted at once.
-- **NOW.md is REWRITTEN, never appended (D-1014):** live state only, four sections (In flight / Next / Waiting on the designer / Branches and worktrees), under 10 KB; `check` enforces it. Done work leaves the board (its record is the D/E/commit). Deferred ideas → `future-todo.md`, balance feedback → `balancer-todo.md`, working rules → here.
+- **NOW.md is REWRITTEN, never appended (D-1014):** live state only, four sections (In flight / Next / Waiting on the designer / Branches and worktrees), under 10 KB; `check` enforces it. Each folder's In flight lines live in `docs/now/<folder>.md` (under 4 KB), so two folders never edit the same lines; `rec.mjs session` prints them all. Done work leaves the board (its record is the D/E/commit). Deferred ideas → `future-todo.md`, balance feedback → `balancer-todo.md`, working rules → here.
 - **End of session:** rewrite `docs/NOW.md` by that rule, run `rec.mjs check`, commit.
 
 ## Working with the designer
@@ -44,11 +44,12 @@ Shared working rules for coding agents in this repo. `CLAUDE.md` points here so 
 
 ## Working habits (moved from the old status board, 2026-11-18)
 - **Answer the designer's message first, in a line, then build.**
-- **Never edit the live checkout during a playtest.** Inline fixes and merges go through `/home/irvan/airaider-fix` (`fix/inline`): `git merge main`, `git merge --no-ff <branch>`, `npx tsc --noEmit -p .` in v5, the suite under the heavy lock, commit, then `git merge --ff-only fix/inline` on main.
+- **Folder 1 (`~/airaider/1`) is the play folder:** the designer's live game and AI proxy run there. During a playtest, fix in another folder, push, and the play folder takes it with `git pull --rebase` (Vite reloads).
 - **A builder merges main before its final suite.**
-- **A scratch Vite needs its own `cacheDir`** (a `mergeConfig` file in `v5/.tmp/`), because a worktree's `node_modules` is a symlink to main's.
-- **With a parallel session in the checkout:** list `docs/decisions` and `experiments` in every worktree before taking an id, renumber on a clash, and never stash or commit its files.
-- **Merge conflicts in records:** for `decisions/README.md`, `git checkout --ours`, then `rec.mjs index`; for NOW.md, rewrite the board from both sides.
+- **A scratch Vite needs its own `cacheDir`** (a `mergeConfig` file in `v5/.tmp/`) when it shares a `node_modules` with another Vite (an agent's worktree).
+- **Ids come from `rec.mjs`, never by hand:** `decision`, `experiment`, `point` (a D-1103 point) and `ft` take the next number from the counter every folder shares (`~/airaider-data/ids.json`). A clash still found after a merge is renumbered. Never stash or commit another session's files.
+- **Experiments' bulk output** (`raw/`) lives once in `~/airaider-data` and each folder links to it; `rec.mjs experiment` makes the link, `rec.mjs links` (run at session start) adds the ones other folders made.
+- **Merge conflicts in records:** generated indexes (`decisions/README.md` and the others) take either side, then `rec.mjs index`; the D-1103 log, `findings.md` and `future-todo.md` keep both sides' lines; NOW.md is rewritten from both sides.
 - **Never SendMessage a running workflow agent**: it starts a second copy.
 
 ## Who thinks, who builds (designer, 2026-11-10)
@@ -68,17 +69,17 @@ Benches and golden checks are slow (E-0199: `bench --quick` is ~2 min, `--full` 
 
 ## Playtesting and the text UI
 - **Every player-facing feature ships in the text UI** (`v5/src/cli/`) in the same change as the GUI. Playtest by playing the text UI (`npm run -s cli -- …`), never by simulating a UI you can't drive. If the text UI can't show something, fix the text UI.
-- **Browser scripts** (Playwright, port 5199) copy the header of `v5/test/gui/week.mjs`: route-abort or fulfill `/ai/` and set `localStorage['airaider.v5.ai'] = 'off'`. Vite forwards `/ai/` to the designer's live proxy on 3212, whose default is the paid model.
+- **Browser scripts** (Playwright, on your folder's `$AIRAIDER_TEST_PORT`) copy the header of `v5/test/gui/week.mjs`: route-abort or fulfill `/ai/` and set `localStorage['airaider.v5.ai'] = 'off'`. Vite forwards `/ai/` to the designer's live proxy on 3212, whose default is the paid model.
 - **UI readability:** never rotate or skew text; check text contrast on every surface. Readability beats atmosphere.
 
 ## Machine and ports
 - The machine has 4 cores and 31 GB: never run two typechecks, vitest runs, Vite builds or bench sweeps at once. `npm test` already uses one worker.
-- **Never touch ports 5174/3211 (v4) or 5175/3212 (the designer's v5 game and AI proxy).** Your test servers use 5199, a scratch proxy 5198. Kill them by port (`fuser -k 5199/tcp`), never `pkill -f`.
+- **Never touch ports 5174/3211 (v4) or 5175/3212 (the designer's v5 game and AI proxy).** Your test servers use your folder's ports, `$AIRAIDER_TEST_PORT` and a scratch proxy on `$AIRAIDER_PROXY_PORT` (5199/5198 in folder 1, 5299/5298 in folder 2, and so on; set in `.claude/settings.local.json`). Kill them by port (`fuser -k $AIRAIDER_TEST_PORT/tcp`), never `pkill -f`.
 
 ## Git (D-0003)
-`main` is the trunk. Stage files by name. Commit prefixes: `decision:` `exp:` `design:` `docs:` `v5:` `tools:`. Checkpoints are annotated tags `v5-<milestone>`. Never commit secrets, `raw/`, saves or logs. Commit when a change is done and checked; don't push unless asked.
+`main` is the trunk. Stage files by name. Commit prefixes: `decision:` `exp:` `design:` `docs:` `v5:` `tools:`. Checkpoints are annotated tags `v5-<milestone>`. Never commit secrets, `raw/`, saves or logs. Commit when a change is done and checked.
 
-**Several clones (D-1103 point 898; in force once the move is done).** Each coder works in its own clone, never two in one folder, all on `main`.
+**Several clones (D-1103 points 898, 902).** `~/airaider/1` to `~/airaider/4` are clones, one coder each, never two sessions in one folder, all on `main`, meeting on GitHub (`origin`). A new folder: `tools/setup-clone.sh <n>`.
 - **"update" means `git pull --rebase`** (commit your own work first). Do it at the start of every session and whenever the designer says it.
 - **Commit each finished, checked change, then at once `git pull --rebase && git push`.** End every session pushed.
 - **A branch only for work that would break `main` for the others midway** (a large move, a half-built system); merge it when its checks pass.
@@ -86,7 +87,7 @@ Benches and golden checks are slow (E-0199: `bench --quick` is ~2 min, `--full` 
 
 ## Secrets and AI spend
 - **Game AI default: `gpt-6-luna` via API (D-0124, design/ui-ai.md).** The designer also approved explicitly selected `codex-luna` (`gpt-6-luna`) and `codex-sol` (`gpt-6.1-sol`) through Codex/ChatGPT subscription login (D-0336). `OPENAI_API_KEY` lives in `.env` and `~/.airaider/openai.env` (gitignored). Never print or commit it.
-- **Tests, benches and labs never spend the OpenAI key.** Default: AI off (the CLI's default). The CLI's `--ai sonnet|haiku` calls the `claude` CLI directly (on the designer's Claude account; use it only once the designer OKs it); `--ai luna` spends the OpenAI key directly, so only on the designer's word. A Vite you start on 5199 still forwards `/ai/` to the designer's 3212 unless started with `AI_PROXY_PORT=5198`.
+- **Tests, benches and labs never spend the OpenAI key.** Default: AI off (the CLI's default). The CLI's `--ai sonnet|haiku` calls the `claude` CLI directly (on the designer's Claude account; use it only once the designer OKs it); `--ai luna` spends the OpenAI key directly, so only on the designer's word. A Vite you start on your test port still forwards `/ai/` to the designer's 3212 unless started with `AI_PROXY_PORT=$AIRAIDER_PROXY_PORT`.
 - **Images MUST be cheap (D-0209):** game-generated images always use `gpt-image-2` at `low`, one call per character at 2048x1024 (D-0319). Only art made once and reused (final UI or unit art, never placeholders) may use medium/high, and only on the designer's word. **Price every image batch first, and propose re-rolls instead of running them.** Full set runs (a whole art set, bulk re-rolls) go through the OpenAI Batch API at half price; trials, test rounds and sample checks call the API directly so the designer sees them in minutes, as do the online game's on-demand images (D-0581, D-0587).
 - **A keyed background line goes last (D-1103 point 279):** every image prompt that asks for a key-colour background (the plain magenta that gets keyed out, or any other key colour) ends with its Background line, after every other line; a line placed mid-prompt and followed by others let the model paint a gradient. The live builders apply it through `tools/bg-last.mjs`. **The global rule (points 281-282): every image whose background is cut out asks the API for a transparent background (`background: 'transparent'`, PNG, gpt-image-2.5-sunburst, generations and edits) with its last line saying transparent, never a key colour** (E-0402: a location room's sky, goods icons, a merc splash with faces and a merc sheet all clean; curios, trait icons and foe sheets already so). Why: asked to keep magenta, the model sometimes repaints it as a backdrop (a person boss drawn from its splash: 7 of 7 failed on magenta, 4 of 4 clean transparent, E-0401). **No magenta anywhere (point 283):** the templates the model draws into are transparent inside their boxes, the prompts say transparent, and the cutters read the alpha (`v5/scripts/cut-unit-sheets.py` `load_sheet` / `to_rgba`; E-0384 `cut-alpha.py <sheet> <dir> <names> [grid]` for icon sheets; E-0398 `bulk.py` for rooms); the magenta keyer stays only for art drawn before. **Check the alpha after every transparent call (E-0428, D-1201):** at quality high, full hold-room sheets asked for a transparent window sky came back about 96% opaque everywhere, and once with a painted fake checkerboard; hold rooms are drawn opaque with a flat, keyable window sky, and only cut-outs (objects, frames, panoramas) ask for transparency.
 - **Vision work runs on a cheap model, always (D-1103 point 807; after points 197, 203, 242):** every look at an image (verifying sprites, checking a generated set, a trial round, reading points or lines off a frame, checking a rendered page or mock) goes to Haiku via the CLI or another cheap vision model (gpt-6-luna when OpenAI is approved), never to Opus, Sonnet, Sol or another expensive model, Claude itself and Opus agents included. The designer, verbatim: "PLS ADD A GLOBAL RULE: to always use cheap models like haiku for vision work. NEVER use expensive models to do it. for example, for verifying sprites are correct etc." Checks run in code first, then on the cheap model; the designer judges a gallery. A run that makes many images is never inspected image by image.

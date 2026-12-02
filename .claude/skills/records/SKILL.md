@@ -22,6 +22,10 @@ The map is `docs/README.md`. In short:
 
 Before proposing or trying any idea (the designer's or yours), read `docs/findings.md` and say in a line which lessons it touches: repeats something that failed, builds on something that worked, or answers an open question. The SessionStart hook prints the ledger, so it is always in context.
 
+## Numbers
+
+Every number comes from `tools/rec.mjs`, never from reading the folder: `decision` and `experiment` number their records, `point` prints the next D-1103 running-log point, `ft` the next future-todo id. One counter serves every working folder (`~/airaider/<n>`, D-1103 point 898), so two sessions never take the same number.
+
 ## Running an experiment
 
 1. `node tools/rec.mjs experiment "short title"` creates the folder and record, numbered.

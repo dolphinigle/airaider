@@ -4,7 +4,7 @@
 // from the room's top to the corridor), checks there is no sideways page scroll, cycles every switch of the bottom bar, zooms (buttons,
 // wheel, drag), flies into a room and back (the button and Esc), opens a room's door, and keeps the switches over a reload. With
 // --haiku it sends two screenshots to Haiku (cheap vision) for "nothing floats, labels readable".
-//   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/hold.mjs --dir <dir> [--out <dir>] [--url http://localhost:5199/] [--haiku]
+//   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/hold.mjs --dir <dir> [--out <dir>] [--url http://localhost:$AIRAIDER_TEST_PORT/] [--haiku]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a check that failed.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync } from 'node:fs';
@@ -15,7 +15,7 @@ import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const URL = arg('--url', 'http://localhost:5199/'), DIR = arg('--dir', '.'), OUT = arg('--out', join(ROOT, 'test', 'screens'));
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), DIR = arg('--dir', '.'), OUT = arg('--out', join(ROOT, 'test', 'screens'));
 mkdirSync(OUT, { recursive: true });
 const SAVE = readFileSync(join(DIR, 'hold.json'), 'utf8'), G = JSON.parse(SAVE);
 const browser = await chromium.launch({ executablePath: existsSync('/usr/bin/google-chrome') ? '/usr/bin/google-chrome' : undefined });

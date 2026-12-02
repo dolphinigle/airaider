@@ -1,7 +1,7 @@
 // GUI check (the designer, 2026-11-20: "i can give a quest that deals 80 gold and 10 wood"): the poster, the tab and the squad panel
 // show the card's whole reward, its gold and each drop slot as dealt (a material with its count and name, an Unknown with its kind), the
 // squad panel the gold x the squad's CHA, written; the Reward screen the gold paid and the materials as dealt.
-//   npx tsx test/gui/pay-save.ts <dir>; AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &; node test/gui/pay.mjs --dir <dir>
+//   npx tsx test/gui/pay-save.ts <dir>; AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &; node test/gui/pay.mjs --dir <dir>
 // The AI stays off (the proxy is blocked). Screenshots to test/screens/pay-*.png; exits 1 on a failed check or a console error.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
@@ -10,7 +10,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const URL = arg('--url', 'http://localhost:5199/'), DIR = arg('--dir', '.');
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), DIR = arg('--dir', '.');
 const OUT = join(dirname(fileURLToPath(import.meta.url)), '..', 'screens');
 mkdirSync(OUT, { recursive: true });
 const cache = join(homedir(), '.cache', 'ms-playwright');

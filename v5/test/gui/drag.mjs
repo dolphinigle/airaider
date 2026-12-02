@@ -4,7 +4,7 @@
 // shows (the tray's note while over it, a red toast) and nothing changes; a worker dropped on a worker swaps them; a worker dropped
 // on the tray gives up the Job; a click, then a click on a slot, does the same as a drag; Esc cancels; the hold's room still opens the
 // building; a touch drag at phone width; no horizontal scroll; on the quest board a face dragged onto a squad slot, or clicked, joins the squad (D-1148).
-//   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/drag.mjs --dir <dir> [--out <dir>] [--url http://localhost:5199/]
+//   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/drag.mjs --dir <dir> [--out <dir>] [--url http://localhost:$AIRAIDER_TEST_PORT/]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a step that did not happen.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
@@ -14,7 +14,7 @@ import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const URL = arg('--url', 'http://localhost:5199/'), DIR = arg('--dir', '.'), OUT = arg('--out', join(ROOT, 'test', 'screens'));
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), DIR = arg('--dir', '.'), OUT = arg('--out', join(ROOT, 'test', 'screens'));
 mkdirSync(OUT, { recursive: true });
 const cache = join(homedir(), '.cache', 'ms-playwright');
 const shell = existsSync(cache) ? readdirSync(cache).filter(d => d.startsWith('chromium_headless_shell-')).sort().reverse()

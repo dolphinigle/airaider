@@ -1,7 +1,7 @@
 // GUI look, the gamified week report (D-1184): loads a save on the report (`npx tsx test/gui/week-report-save.ts <path>`), closes the
 // week's popups, then shots each page of the report at 1366x768 (the view, not the full page) and at a 420 phone, and measures: the
 // page's height against the view (scrolling is the prototype's allowance, not the aim), no sideways scroll, no overlapping cards.
-//   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/week-report.mjs --save <path> [--out <dir>] [--tag name]
+//   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/week-report.mjs --save <path> [--out <dir>] [--tag name]
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
 import { homedir } from 'node:os';
@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const URL = arg('--url', 'http://localhost:5199/'), SAVE = arg('--save'), OUT = arg('--out', join(ROOT, 'test', 'screens')), TAG = arg('--tag', 'week-report');
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), SAVE = arg('--save'), OUT = arg('--out', join(ROOT, 'test', 'screens')), TAG = arg('--tag', 'week-report');
 mkdirSync(OUT, { recursive: true });
 const save = readFileSync(SAVE, 'utf8');
 const cache = join(homedir(), '.cache', 'ms-playwright');

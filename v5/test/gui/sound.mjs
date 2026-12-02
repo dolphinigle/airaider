@@ -1,7 +1,7 @@
 // GUI check (D-1118): the sound set wired in. Every file of E-0405's set loads (200) and decodes in the browser; the player starts on
 // the first gesture; a press clicks, the settings drawer opens with a sound and its sliders, a disabled button denies; End week
 // sounds; a quest plays its place bed, its weather and its one-shots, and the loops stop when the run is left; no console errors.
-//   npx tsx test/gui/quest-player-save.ts <dir> 7 medium; AI_PROXY_PORT=5198 npx vite --port 5197 --strictPort &; node test/gui/sound.mjs --save <dir>/quest-player.json
+//   npx tsx test/gui/quest-player-save.ts <dir> 7 medium; AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port 5197 --strictPort &; node test/gui/sound.mjs --save <dir>/quest-player.json
 // The AI stays off (the /ai/ requests are aborted and the AI set off). No screenshots. Exits 1 on a failed check or a console error.
 import { chromium } from 'playwright';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';

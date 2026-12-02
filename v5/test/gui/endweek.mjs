@@ -1,13 +1,13 @@
 // GUI check (D-0628): End week asks first. Loads a save (argument 1: a base-screen save JSON, e.g. the auto-player's week 14),
 // presses End week: the popup shows the lanes, gold and goods; Esc closes it and nothing ends; pressed again, Enter ends the week.
-//   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/endweek.mjs <save.json> [--url http://localhost:5199/] [--out dir]
+//   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/endweek.mjs <save.json> [--url http://localhost:$AIRAIDER_TEST_PORT/] [--out dir]
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const URL = arg('--url', 'http://localhost:5199/'), OUT = arg('--out', 'test/screens'), SAVE = process.argv[2];
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), OUT = arg('--out', 'test/screens'), SAVE = process.argv[2];
 mkdirSync(OUT, { recursive: true });
 const cache = join(homedir(), '.cache', 'ms-playwright');
 const shell = existsSync(cache) ? readdirSync(cache).filter(d => d.startsWith('chromium_headless_shell-')).sort().reverse()

@@ -1,7 +1,7 @@
 // GUI check (designer 2026-11-09, AI timing): the quest-run AI call starts when the plan is confirmed, End week waits only for
 // the rest of it (a spinner on the button), the Reward shows one comment per living merc, and the Base report's goods row shows
 // each good's plus or minus. Then the same week with the AI off: nothing waits and the stock lines show.
-//   npx vite --port 5199 --strictPort &   (then)   node test/gui/aitiming.mjs [--url http://localhost:5199] [--seed 7]
+//   npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/aitiming.mjs [--url http://localhost:$AIRAIDER_TEST_PORT] [--seed 7]
 // The proxy is faked in the page (route.fulfill; nothing reaches a real proxy or model): ping says Sonnet is there, the run call
 // answers after 3 s with a reward line per merc, every other call fails at once (the engine's fallbacks stand). Exits 1 on a failure.
 import { chromium } from 'playwright';
@@ -11,7 +11,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const URL = arg('--url', 'http://localhost:5199/'), SEED = arg('--seed', '7');
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), SEED = arg('--seed', '7');
 const OUT = join(dirname(fileURLToPath(import.meta.url)), '..', 'screens');
 mkdirSync(OUT, { recursive: true });
 const cache = join(homedir(), '.cache', 'ms-playwright');

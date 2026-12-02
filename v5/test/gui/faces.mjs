@@ -2,7 +2,7 @@
 // `npx tsx test/gui/faces-save.ts <path>`) and checks in code that each talk row's face portrait is the merc's face at its line's
 // expression (shocked, serious; a line with no face keeps the report's rule) and that its image loaded. The Paper's comments are checked by
 // test/gui/moment.mjs. No console or page errors. Screenshot to test/screens/f01-report-faces.png.
-//   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/faces.mjs --save <path> [--url http://localhost:5199/]
+//   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/faces.mjs --save <path> [--url http://localhost:$AIRAIDER_TEST_PORT/]
 // The AI stays off (the proxy is blocked). Exits 1 on any console error or failed check.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
@@ -11,7 +11,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const URL = arg('--url', 'http://localhost:5199/'), SAVE = arg('--save');
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), SAVE = arg('--save');
 const OUT = join(dirname(fileURLToPath(import.meta.url)), '..', 'screens');
 mkdirSync(OUT, { recursive: true });
 const save = readFileSync(SAVE, 'utf8'), game = JSON.parse(save);

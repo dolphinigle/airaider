@@ -1,6 +1,6 @@
 // GUI check (E-0368, D-0931): a good's spending level on the Needs screen: − and + beside a bar of steps. Loads a CLI save (any
 // auto-played week with a need's portions node bought), opens the Food tab, screenshots the drawer, presses + on the first open bar.
-//   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/levels.mjs --save <cli save.json> [--out <dir>] [--need Food]
+//   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/levels.mjs --save <cli save.json> [--out <dir>] [--need Food]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a missing bar.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const URL = arg('--url', 'http://localhost:5199/'), SAVE = arg('--save', ''), OUT = arg('--out', join(ROOT, 'test', 'screens')), NEED = arg('--need', 'Food');
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), SAVE = arg('--save', ''), OUT = arg('--out', join(ROOT, 'test', 'screens')), NEED = arg('--need', 'Food');
 mkdirSync(OUT, { recursive: true });
 const cache = join(homedir(), '.cache', 'ms-playwright');
 const shell = existsSync(cache) ? readdirSync(cache).filter(d => d.startsWith('chromium_headless_shell-')).sort().reverse()

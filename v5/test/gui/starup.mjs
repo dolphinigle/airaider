@@ -2,7 +2,7 @@
 // D-0632: Skill Star-up is switched off (P.starUp.on false); this check needs it turned on in params.ts to find the Raise buttons.
 // merc's card from the Roster (each tile and the card's gauge show Morale now → after, D-0542): the Morale gauge opens the Morale list (D-0541, also from the board's pinned card); the Skill Star-up box shows each skill's next star and cost, a dear step waits (short of gold or
 // goods), a cheap one is bought (its toast, the gold drops); then phone width.
-//   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/starup.mjs --dir <dir> [--out <dir>] [--url http://localhost:5199/]
+//   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/starup.mjs --dir <dir> [--out <dir>] [--url http://localhost:$AIRAIDER_TEST_PORT/]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a step that did not happen.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const URL = arg('--url', 'http://localhost:5199/'), DIR = arg('--dir', '.'), OUT = arg('--out', join(ROOT, 'test', 'screens'));
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), DIR = arg('--dir', '.'), OUT = arg('--out', join(ROOT, 'test', 'screens'));
 mkdirSync(OUT, { recursive: true });
 const cache = join(homedir(), '.cache', 'ms-playwright');
 const shell = existsSync(cache) ? readdirSync(cache).filter(d => d.startsWith('chromium_headless_shell-')).sort().reverse()

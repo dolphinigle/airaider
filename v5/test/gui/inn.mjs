@@ -1,7 +1,7 @@
 // GUI check, the Inn's notices (D-0939, D-1068): loads a save with the Inn's Wanted and Kin notices bought (made with
 // `npx tsx test/gui/inn-save.ts <path>`), opens the Inn's card, names a skill from its picker, ticks a race and a gender, checks the
 // panel says each in the open (no hover-only fact), unticks the race, then phone width; screenshots to --out (default test/screens/).
-//   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/inn.mjs --save <path> [--out <dir>] [--url http://localhost:5199/]
+//   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/inn.mjs --save <path> [--out <dir>] [--url http://localhost:$AIRAIDER_TEST_PORT/]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a step that did not happen.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const URL = arg('--url', 'http://localhost:5199/'), SAVE = arg('--save'), OUT = arg('--out', join(ROOT, 'test', 'screens'));
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), SAVE = arg('--save'), OUT = arg('--out', join(ROOT, 'test', 'screens'));
 mkdirSync(OUT, { recursive: true });
 const save = readFileSync(SAVE, 'utf8');
 const cache = join(homedir(), '.cache', 'ms-playwright');

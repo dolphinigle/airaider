@@ -1,7 +1,7 @@
 // GUI check, D-0785 merc voices: from test/gui/art-v2-save.ts's game, open each unit's Merc card (its card line's bubble plays the base
 // face sound) and the roster's first card popup; every voice clip the page asks for must load (HTTP 200, audio/ogg). Fails on a clip
 // that 404s, on no clip asked at all, or on a console error.
-//   npx vite --port 5199 --strictPort &   (then)   node test/gui/voice.mjs [--url http://localhost:5199]
+//   npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/voice.mjs [--url http://localhost:$AIRAIDER_TEST_PORT]
 // The AI stays off (the proxy is blocked): no model calls, no key.
 import { chromium } from 'playwright';
 import { execFileSync } from 'node:child_process';
@@ -11,7 +11,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const URL = arg('--url', 'http://localhost:5199/'), ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const OUT = join(ROOT, 'test', 'screens', 'art-v2');
 mkdirSync(OUT, { recursive: true });
 if (!existsSync(join(OUT, 'art-v2.json'))) execFileSync('npx', ['tsx', 'test/gui/art-v2-save.ts', OUT], { cwd: ROOT, stdio: 'pipe' });

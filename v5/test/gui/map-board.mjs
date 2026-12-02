@@ -4,7 +4,7 @@
 // card on a wide screen; no page scrolling at 1366x768 and 1920x1080 (nothing picked and picked: Send in view), no sideways scroll at
 // 1024 and 390; then picks a card (its pin and route light up), sends it (the squad walks on the map as sprites, in view between the
 // cards, while the board stays usable, no overlay; the base opens after the send-off), and plays the week to the reward (--home).
-//   npx tsx test/gui/map-board-save.ts <dir> 1   (then)   npx vite --port 5199 --strictPort &   node test/gui/map-board.mjs [--url ...] [--save <dir>/map-board.json] [--home]
+//   npx tsx test/gui/map-board-save.ts <dir> 1   (then)   npx vite --port $AIRAIDER_TEST_PORT --strictPort &   node test/gui/map-board.mjs [--url ...] [--save <dir>/map-board.json] [--home]
 // The AI stays off (the proxy is blocked): no model calls. Exits 1 on a failed check or a console error.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
@@ -13,7 +13,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const URL = arg('--url', 'http://localhost:5199/'), SAVE = arg('--save', join(tmpdir(), 'map-board.json'));
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), SAVE = arg('--save', join(tmpdir(), 'map-board.json'));
 const OUT = join(dirname(fileURLToPath(import.meta.url)), '..', 'screens');
 mkdirSync(OUT, { recursive: true });
 

@@ -2,7 +2,7 @@
 // opens the paper (the headlines popup closed first, else the paper's button), then shots each page of the paper at 1366x768 and at a
 // 420 phone and measures: each page's height against the view (scrolling is the prototype's allowance, not the aim), the characters on
 // screen, no sideways scroll, no overlapping cards, every headline's comment shown as a face with a bubble, no console errors.
-//   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/paper.mjs --save <path> [--out <dir>] [--tag name]
+//   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/paper.mjs --save <path> [--out <dir>] [--tag name]
 // The AI stays off (every /ai/ request is aborted). Exits 1 on any error.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const URL = arg('--url', 'http://localhost:5199/'), SAVE = arg('--save'), OUT = arg('--out', join(ROOT, 'test', 'screens')), TAG = arg('--tag', 'paper');
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), SAVE = arg('--save'), OUT = arg('--out', join(ROOT, 'test', 'screens')), TAG = arg('--tag', 'paper');
 mkdirSync(OUT, { recursive: true });
 const save = readFileSync(SAVE, 'utf8');
 const cache = join(homedir(), '.cache', 'ms-playwright');

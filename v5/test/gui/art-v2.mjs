@@ -1,7 +1,7 @@
 // GUI check, D-0565/D-0569 unit art in the game: from test/gui/art-v2-save.ts's game (a wolfkin Two-handed man and a human Alchemy
 // woman, the two units with the new art), the Merc card (splash, the playing corner loop, every act and the four faces in the strip),
 // the battle (the walk in, an attack, a hurt), the Reward and the Report. Fails on a broken image or a console error.
-//   npx vite --port 5199 --strictPort &   (then)   node test/gui/art-v2.mjs [--url http://localhost:5199] [--out DIR]
+//   npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/art-v2.mjs [--url http://localhost:$AIRAIDER_TEST_PORT] [--out DIR]
 // The AI stays off (the proxy is blocked): no model calls, no key.
 import { chromium } from 'playwright';
 import { execFileSync } from 'node:child_process';
@@ -11,7 +11,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const URL = arg('--url', 'http://localhost:5199/'), ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const OUT = resolve(arg('--out', join(ROOT, 'test', 'screens', 'art-v2')));
 mkdirSync(OUT, { recursive: true });
 if (!existsSync(join(OUT, 'art-v2.json'))) execFileSync('npx', ['tsx', 'test/gui/art-v2-save.ts', OUT], { cwd: ROOT, stdio: 'pipe' });

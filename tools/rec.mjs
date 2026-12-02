@@ -5,6 +5,11 @@
 //   node tools/rec.mjs index                 → rewrite every generated table (decisions, experiments, design, reference)
 //   node tools/rec.mjs finding works|fails|open "Claim. Detail" E-0001 [D-0004 …]  → add a lesson to docs/findings.md
 //   node tools/rec.mjs check                 → validate fields, links, index freshness, findings, and that the maps name every folder
+//   node tools/rec.mjs links                 → link this clone's experiments to their raw folders in ~/airaider-data (also at session start)
+//   node tools/rec.mjs point | ft            → take the next D-1103 point or FT id (prints it; the text is written by hand)
+// Ids come from one counter shared by every clone on this machine (D-1103 points 898, 902): the clones in ~/airaider/<n> would
+// otherwise each see only their own records and take the same number. The counter is $AIRAIDER_DATA/ids.json (default
+// ~/airaider-data), taken under a lock; an id is the larger of the counter + 1 and this clone's own highest + 1.
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
@@ -26,6 +31,11 @@ const SECTIONS = { works: 'Works', fails: "Doesn't work", open: 'Open' };
 const NOW = path.join(ROOT, 'docs/NOW.md');
 const NOW_CAP = 10_000;
 const NOW_SECTIONS = ['In flight', 'Next', 'Waiting on the designer', 'Branches and worktrees'];
+// Each clone's In flight lines live in docs/now/<its folder>.md (D-1103 point 898), so two clones never edit the same lines;
+// `session` prints NOW.md and every clone's file together.
+const NOW_DIR = path.join(ROOT, 'docs/now');
+const NOW_CLONE_CAP = 4_000;
+const nowFiles = () => fs.existsSync(NOW_DIR) ? fs.readdirSync(NOW_DIR).filter(f => f.endsWith('.md')).sort().map(f => path.join(NOW_DIR, f)) : [];
 const PARAMS = path.join(ROOT, 'v5/src/engine/params.ts');
 
 const today = () => new Date().toISOString().slice(0, 10);
@@ -62,10 +72,68 @@ function records(kind) {
   return out;
 }
 
-function nextId(kind) {
-  const nums = records(kind).map(r => parseInt(r.file.slice(2, 6), 10));
-  return `${kind}-${String((nums.length ? Math.max(...nums) : 0) + 1).padStart(4, '0')}`;
+const DATA = process.env.AIRAIDER_DATA || path.join(os.homedir(), 'airaider-data');
+const RUNNING_LOG = () => fs.readdirSync(DEC).find(f => f.startsWith('D-1103-'));
+// This clone's own highest number of each kind.
+const LOCAL_MAX = {
+  D: () => Math.max(0, ...records('D').map(r => parseInt(r.file.slice(2, 6), 10))),
+  E: () => Math.max(0, ...records('E').map(r => parseInt(r.file.slice(2, 6), 10))),
+  FT: () => Math.max(0, ...[...fs.readFileSync(path.join(ROOT, 'docs/future-todo.md'), 'utf8').matchAll(/FT-(\d{3,})/g)].map(m => +m[1])),
+  point: () => Math.max(0, ...[...fs.readFileSync(path.join(DEC, RUNNING_LOG()), 'utf8').matchAll(/^(\d+)\. /gm)].map(m => +m[1])),
+};
+
+// Take the next number of a kind from the shared counter (or this clone alone when the data folder is absent, e.g. on another machine).
+function take(kind) {
+  const local = LOCAL_MAX[kind]();
+  if (!fs.existsSync(DATA)) return local + 1;
+  const file = path.join(DATA, 'ids.json'), lock = file + '.lock';
+  const until = Date.now() + 10_000;
+  for (;;) {
+    try { fs.mkdirSync(lock); break; }
+    catch (e) {
+      if (e.code !== 'EEXIST') throw e;
+      // A lock older than 30 s is left by a crashed run.
+      try { if (Date.now() - fs.statSync(lock).mtimeMs > 30_000) { fs.rmdirSync(lock); continue; } } catch {}
+      if (Date.now() > until) die(`rec.mjs: ${lock} is held; remove it if no rec.mjs is running`);
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 50);
+    }
+  }
+  try {
+    let ids = {};
+    try { ids = JSON.parse(fs.readFileSync(file, 'utf8')); } catch {}
+    const n = Math.max(local, ids[kind] ?? 0) + 1;
+    ids[kind] = n;
+    fs.writeFileSync(file, JSON.stringify(ids, null, 1) + '\n');
+    return n;
+  } finally { fs.rmdirSync(lock); }
 }
+
+// Experiments' bulk output (the gitignored raw folders) lives once in $AIRAIDER_DATA/experiments, and every clone links to it
+// (D-1103 point 898): $AIRAIDER_DATA/links.txt lists each linked path. `links` (run at every session start) makes the missing ones.
+function linkData() {
+  const list = path.join(DATA, 'links.txt');
+  if (!fs.existsSync(list)) return;
+  for (const rel of fs.readFileSync(list, 'utf8').split('\n').filter(Boolean)) {
+    const here = path.join(ROOT, rel);
+    let st = null;
+    try { st = fs.lstatSync(here); } catch {}
+    if (st) { if (!st.isSymbolicLink()) console.error(`rec.mjs links: ${rel} is a real folder here; move its files into ${path.join(DATA, rel)} and link it`); continue; }
+    if (!fs.existsSync(path.join(ROOT, rel.split('/').slice(0, 2).join('/')))) continue; // the experiment is not in this clone yet
+    fs.mkdirSync(path.dirname(here), { recursive: true });
+    fs.symlinkSync(path.join(DATA, rel), here);
+  }
+}
+
+// A new experiment's raw folder is made in the data folder and linked.
+function newRaw(dir) {
+  if (!fs.existsSync(DATA)) return;
+  const rel = path.relative(ROOT, path.join(dir, 'raw'));
+  fs.mkdirSync(path.join(DATA, rel), { recursive: true });
+  fs.appendFileSync(path.join(DATA, 'links.txt'), rel + '\n');
+  linkData();
+}
+
+const nextId = kind => `${kind}-${String(take(kind)).padStart(4, '0')}`;
 
 function create(kind, title) {
   if (!title) die(`usage: rec.mjs ${kind === 'D' ? 'decision' : 'experiment'} "Title"`);
@@ -81,6 +149,7 @@ function create(kind, title) {
   } else {
     const dir = path.join(EXP, `${id}-${slug(title)}`);
     fs.mkdirSync(dir, { recursive: true });
+    newRaw(dir);
     file = path.join(dir, 'README.md');
   }
   fs.writeFileSync(file, body);
@@ -194,6 +263,10 @@ function nowProblems() {
   const heads = [...text.matchAll(/^## (.*)$/gm)].map(m => m[1].trim());
   for (const h of heads) if (!NOW_SECTIONS.includes(h)) problems.push(`docs/NOW.md: section "## ${h}" is not one of: ${NOW_SECTIONS.join(' / ')} (rewrite the board, never add a section per session)`);
   for (const s of NOW_SECTIONS) if (!heads.includes(s)) problems.push(`docs/NOW.md: missing section "## ${s}"`);
+  for (const f of nowFiles()) {
+    const n = Buffer.byteLength(fs.readFileSync(f, 'utf8'));
+    if (n > NOW_CLONE_CAP) problems.push(`${path.relative(ROOT, f)} is ${n} bytes, over its ${NOW_CLONE_CAP} cap: keep only live work`);
+  }
   return problems;
 }
 
@@ -335,7 +408,10 @@ function check() {
 // SessionStart hook: print the status board, the lessons so far, and the recording rule into Claude's context.
 // Only each lesson's bold claim is printed (the ledger's index); the detail and citations are read in docs/findings.md when a claim touches the work.
 function session() {
-  const now = fs.readFileSync(NOW, 'utf8');
+  try { linkData(); } catch (e) { console.error(`rec.mjs links: ${e.message}`); }
+  const here = path.basename(ROOT);
+  const clones = nowFiles().map(f => `### In flight in folder ${path.basename(f, '.md')}${path.basename(f, '.md') === here ? ' (this folder)' : ''}\n\n${fs.readFileSync(f, 'utf8').trim()}`);
+  const now = fs.readFileSync(NOW, 'utf8') + (clones.length ? `\n\n${clones.join('\n\n')}\n\nThis session's folder: ${here}; its In flight lines go in docs/now/${here}.md.` : '');
   const claim = b => (b.match(/^- \*\*(.*?)\*\*/)?.[1] ?? b.slice(2, 140)).trim();
   const lessons = Object.entries(findings()).map(([name, b]) => `${name}:\n${b.map(x => `- ${claim(x)}`).join('\n') || '- (none yet)'}`).join('\n');
   console.log(`${now}\n---\nLessons so far (docs/findings.md, claims only; read the bullet there for detail and evidence):\n${lessons}\n---\nRecord as you go, unprompted (records skill): open an experiment record BEFORE any test/sim/playtest/lab, ` +
@@ -381,8 +457,11 @@ const title = rest.join(' ').trim();
 if (cmd === 'decision') create('D', title);
 else if (cmd === 'experiment') create('E', title);
 else if (cmd === 'finding') addFinding(rest[0], rest.slice(1));
+else if (cmd === 'links') linkData();
+else if (cmd === 'point') console.log(take('point'));
+else if (cmd === 'ft') console.log(`FT-${String(take('FT')).padStart(3, '0')}`);
 else if (cmd === 'index') index();
 else if (cmd === 'check') check();
 else if (cmd === 'session') session();
 else if (cmd === 'stop-hook') await stopHook();
-else die('usage: rec.mjs decision|experiment "Title" | finding works|fails|open "Claim" E-… | index | check | session | stop-hook');
+else die('usage: rec.mjs decision|experiment "Title" | point | ft | finding works|fails|open "Claim" E-… | index | check | session | stop-hook');

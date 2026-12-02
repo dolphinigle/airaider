@@ -1,7 +1,7 @@
 // GUI check (D-1116): the quest player, full screen on the stage. Loads the save test/gui/quest-player-save.ts writes, sends the squad,
 // and watches the run: the stage fills the window, the path bar and the bag show, a check opens its panel with the odds and the needle,
 // a fight plays, the boss's intro shows, the bag fills, the run ends with "See the reward". Reads the stage's frame times (window.__stage).
-//   npx tsx test/gui/quest-player-save.ts <dir> 7 medium (a run the squad wins); AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &; node test/gui/quest-player.mjs --save <dir>/quest-player.json [--out dir] [--q medium]
+//   npx tsx test/gui/quest-player-save.ts <dir> 7 medium (a run the squad wins); AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &; node test/gui/quest-player.mjs --save <dir>/quest-player.json [--out dir] [--q medium]
 // The AI stays off (the /ai/ requests are aborted and the AI set off). A few screenshots only. Exits 1 on a failed check or a console error.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
@@ -10,7 +10,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const URL = arg('--url', 'http://localhost:5199/'), SAVE = arg('--save', 'quest-player.json'), Q = arg('--q', 'medium');
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), SAVE = arg('--save', 'quest-player.json'), Q = arg('--q', 'medium');
 const OUT = arg('--out', join(dirname(fileURLToPath(import.meta.url)), '..', 'screens', 'quest-player'));
 mkdirSync(OUT, { recursive: true });
 const cache = join(homedir(), '.cache', 'ms-playwright');

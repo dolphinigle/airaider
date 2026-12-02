@@ -1,7 +1,7 @@
 // GUI check (D-1119): battle items show when they act. Loads the save test/gui/battle-items-save.ts writes (Bandages and a Healing draught
 // packed, the draught's carrier at 45% HP), sends the squad and watches the run: each packed item on its merc's card in the squad strip,
 // the draught's pop over its carrier in the first fight, the Bandages' pop at the patch-up between the fights, both named in the log.
-//   npx tsx test/gui/battle-items-save.ts <dir>; AI_PROXY_PORT=5198 npx vite --port 5196 --strictPort &; node test/gui/battle-items.mjs --url http://localhost:5196/ --save <dir>/battle-items.json [--out dir]
+//   npx tsx test/gui/battle-items-save.ts <dir>; AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port 5196 --strictPort &; node test/gui/battle-items.mjs --url http://localhost:5196/ --save <dir>/battle-items.json [--out dir]
 // The AI stays off (the /ai/ requests are aborted and the AI set off). A few screenshots only. Exits 1 on a failed check or a console error.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';

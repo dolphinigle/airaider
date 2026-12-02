@@ -1,6 +1,6 @@
 // GUI check, D-1138: the Market's stall by family (open shelves with an amount box and Buy, locked ones with their upgrade). Loads a save
 // with the Market built, opened on the market screen (any save; the script sets the screen), buys 3 of the first open good.
-//   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/market.mjs --save <path> [--url http://localhost:5199/]
+//   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/market.mjs --save <path> [--url http://localhost:$AIRAIDER_TEST_PORT/]
 // The AI stays off (the proxy is blocked). Exits 1 on any console error or failed check.
 import { chromium } from 'playwright';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
@@ -8,7 +8,7 @@ import { homedir } from 'node:os';
 import { join } from 'node:path';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const URL = arg('--url', 'http://localhost:5199/'), s = JSON.parse(readFileSync(arg('--save'), 'utf8'));
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), s = JSON.parse(readFileSync(arg('--save'), 'utf8'));
 s.phase = 'plan'; s.screen = { name: 'market', from: 'base' }; s.gold = Math.max(s.gold, 500);
 const cache = join(homedir(), '.cache', 'ms-playwright');
 const shell = existsSync(cache) ? readdirSync(cache).filter(d => d.startsWith('chromium_headless_shell-')).sort().reverse()

@@ -1,7 +1,7 @@
 // GUI check, E-0388 enemy-type sheets: the board's posters (each type's face), then a quest's stage: the foes walking in (base-1), a foe's
 // wind-up or blow (the attack or cast pair), a hurt foe, a corpse in its slot. Fails on a broken image or a console error.
 // The game: test/gui/art-v2-save.ts's (seed 3, week 6, planning on the Base screen).
-//   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/foes.mjs [--url http://localhost:5199] [--out DIR]
+//   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/foes.mjs [--url http://localhost:$AIRAIDER_TEST_PORT] [--out DIR]
 // The AI stays off (the proxy is blocked): no model calls, no key.
 import { chromium } from 'playwright';
 import { execFileSync } from 'node:child_process';
@@ -11,7 +11,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const URL = arg('--url', 'http://localhost:5199/'), ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const OUT = resolve(arg('--out', join(ROOT, 'test', 'screens', 'foes')));
 mkdirSync(OUT, { recursive: true });
 if (!existsSync(join(OUT, 'art-v2.json'))) execFileSync('npx', ['tsx', 'test/gui/art-v2-save.ts', OUT], { cwd: ROOT, stdio: 'pipe' });

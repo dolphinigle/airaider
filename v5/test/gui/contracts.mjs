@@ -1,6 +1,6 @@
 // GUI check, the Contracts Office and the Week plan (D-0405): loads a save with the office built, a Broker at work and a dealt
 // board (made with `npx tsx test/gui/contracts-save.ts <path>`), opens both screens and the Pens, accepts an offer, screenshots to test/screens/.
-//   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/contracts.mjs --save <path> [--url http://localhost:5199/]
+//   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/contracts.mjs --save <path> [--url http://localhost:$AIRAIDER_TEST_PORT/]
 // The AI stays off (the proxy is blocked). Prints console errors; exits 1 on any.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
@@ -9,7 +9,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const URL = arg('--url', 'http://localhost:5199/'), SAVE = arg('--save');
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), SAVE = arg('--save');
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..'), OUT = join(ROOT, 'test', 'screens');
 mkdirSync(OUT, { recursive: true });
 const save = readFileSync(SAVE, 'utf8');

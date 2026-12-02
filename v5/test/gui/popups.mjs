@@ -1,6 +1,6 @@
 // GUI check, D-0593 reward popups and D-0601 the merc switcher: loads the saves `npx tsx test/gui/popups-save.ts <dir>` writes
 // (and pull-save.ts's pull-unknowns.json for the Market's ticket cards, D-0602) and screenshots each at 1366 and 400 px.
-//   AI_PROXY_PORT=5198 npx vite --port 5194 --strictPort &   (then)   node test/gui/popups.mjs --dir <dir> [--out <dir>] [--url http://localhost:5194/]
+//   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port 5194 --strictPort &   (then)   node test/gui/popups.mjs --dir <dir> [--out <dir>] [--url http://localhost:5194/]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a step that did not happen.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';

@@ -1,5 +1,5 @@
 // GUI check (stage 7): drives a seeded game through one full week in a headless browser and saves screenshots to test/screens/.
-//   npx vite --port 5199 --strictPort &   (then)   node test/gui/week.mjs [--url http://localhost:5199] [--seed 7]
+//   npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/week.mjs [--url http://localhost:$AIRAIDER_TEST_PORT] [--seed 7]
 // The AI stays off (the proxy is blocked): no model calls, no key. Prints console errors; exits 1 on any.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readdirSync } from 'node:fs';
@@ -8,7 +8,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const URL = arg('--url', 'http://localhost:5199/'), SEED = arg('--seed', '7');
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), SEED = arg('--seed', '7');
 const OUT = join(dirname(fileURLToPath(import.meta.url)), '..', 'screens');
 mkdirSync(OUT, { recursive: true });
 

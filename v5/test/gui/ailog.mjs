@@ -1,5 +1,5 @@
 // GUI check: the AI log (🧾 under the ✍ AI writer, as v4's; in the start screen's ⚙ Options and the top bar's ⚙ drawer) opens on the start screen and in game, lists a faked log, opens a row.
-//   npx vite --port 5199 --strictPort &   (then)   node test/gui/ailog.mjs [--url http://localhost:5199]
+//   npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/ailog.mjs [--url http://localhost:$AIRAIDER_TEST_PORT]
 // The proxy is faked (route.fulfill): no model calls, no key. Exits 1 on a console error or a missing piece.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readdirSync } from 'node:fs';
@@ -8,7 +8,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const URL = arg('--url', 'http://localhost:5199/');
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`);
 const OUT = join(dirname(fileURLToPath(import.meta.url)), '..', 'screens');
 mkdirSync(OUT, { recursive: true });
 const cache = join(homedir(), '.cache', 'ms-playwright');

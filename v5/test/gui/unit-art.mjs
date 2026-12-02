@@ -2,7 +2,7 @@
 // (unit-art-save.ts): edit the name (the head shows it), edit the height (the figure's --k scales by new cm / old cm), press Redraw art against a
 // stubbed proxy (the progress line shows its step, then the new splash waits with Keep new / Keep old), press Keep new (the card's splash
 // is the new set's, and its look line shows). An existing shared sheet stands in for the redrawn files: nothing is drawn or written.
-//   AI_PROXY_PORT=3299 npx vite --port 5199 --strictPort &   (then)   node test/gui/unit-art.mjs [--url http://localhost:5199/]
+//   AI_PROXY_PORT=3299 npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/unit-art.mjs [--url http://localhost:$AIRAIDER_TEST_PORT/]
 // The proxy is stubbed (/ai/ping, /ai/art/start, /ai/art/job) and every other /ai/ call aborted; the AI mode is off. Exits 1 on a failed
 // check or a console error.
 import { chromium } from 'playwright';
@@ -12,7 +12,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const URL = arg('--url', 'http://localhost:5199/'), ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const OUT = join(ROOT, 'test', 'screens', 'unit-art');
 mkdirSync(OUT, { recursive: true });
 execFileSync('npx', ['tsx', 'test/gui/unit-art-save.ts', join(OUT, 'unit-art.json')], { cwd: ROOT, stdio: 'pipe' });

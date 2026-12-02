@@ -1,6 +1,6 @@
 // GUI check (R99, D-1002): each quest card's counter mod chips, the item picker's
 // "counters" / "helps" tags, and the run screen's big "Gained so far" tally ticking up as the run banks.
-//   npx tsx test/gui/mods-save.ts <dir>; AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &; node test/gui/mods.mjs --save <dir>/mods.json
+//   npx tsx test/gui/mods-save.ts <dir>; AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &; node test/gui/mods.mjs --save <dir>/mods.json
 // The AI stays off (the proxy is blocked). Screenshots to test/screens/mods-*.png; exits 1 on a failed check or a console error.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
@@ -9,7 +9,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const URL = arg('--url', 'http://localhost:5199/'), SAVE = arg('--save', 'mods.json');
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), SAVE = arg('--save', 'mods.json');
 const OUT = join(dirname(fileURLToPath(import.meta.url)), '..', 'screens');
 mkdirSync(OUT, { recursive: true });
 const cache = join(homedir(), '.cache', 'ms-playwright');

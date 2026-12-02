@@ -1,13 +1,13 @@
 // GUI check of the quest stage with a full squad (up to 3 mercs) at one viewport: from test/gui/art-v2-save.ts's game, the squad filled
 // to its cap, a quest sent, and the stage shot every 350 ms through the walk-in and the first fight, plus the merc frame boxes measured
 // (every merc's feet on the ground line, no sprite blank). The AI stays off (the proxy is blocked).
-//   node test/gui/stage-check.mjs --url http://localhost:5199/ --save DIR/art-v2.json --out DIR --w 1366 --h 900
+//   node test/gui/stage-check.mjs --url http://localhost:$AIRAIDER_TEST_PORT/ --save DIR/art-v2.json --out DIR --w 1366 --h 900
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join, resolve } from 'node:path';
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const URL = arg('--url', 'http://localhost:5199/'), OUT = resolve(arg('--out', '.')), W = +arg('--w', 1366), H = +arg('--h', 900);
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), OUT = resolve(arg('--out', '.')), W = +arg('--w', 1366), H = +arg('--h', 900);
 mkdirSync(OUT, { recursive: true });
 const saveText = readFileSync(arg('--save'), 'utf8');
 const cache = join(homedir(), '.cache', 'ms-playwright');

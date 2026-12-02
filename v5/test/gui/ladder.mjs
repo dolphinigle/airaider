@@ -3,7 +3,7 @@
 // the top bar's manpower figure, expects the Prestige screen scrolled to the ladder with its summary line, the new-manpower line,
 // manpower badges, the held marker and the next rung; opens the earlier rungs; reads the manpower figure's tip; shoots it at
 // desktop and phone width (no sideways scroll).
-//   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/ladder.mjs --save <path> [--out <dir>] [--url http://localhost:5199/]
+//   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/ladder.mjs --save <path> [--out <dir>] [--url http://localhost:$AIRAIDER_TEST_PORT/]
 // The AI stays off (the proxy is blocked). Fails (exit 1) on a console error or a step that did not happen.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
@@ -12,7 +12,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const URL = arg('--url', 'http://localhost:5199/'), SAVE = arg('--save');
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), SAVE = arg('--save');
 const OUT = arg('--out', join(dirname(fileURLToPath(import.meta.url)), '..', 'screens'));
 mkdirSync(OUT, { recursive: true });
 const state = JSON.parse(readFileSync(SAVE, 'utf8'));

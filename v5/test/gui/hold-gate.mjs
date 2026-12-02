@@ -1,11 +1,11 @@
 // GUI check, the hold's decorative gatehouse (D-1225, D-1103 point 891): the hold at rest, then panned fully right to the gatehouse,
 // in painted mode; then chibi mode panned right (no gatehouse). Screenshots for a Haiku read; the AI proxy is blocked.
-//   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   node test/gui/hold-gate.mjs --dir <dir with hold.json> --out <dir>
+//   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   node test/gui/hold-gate.mjs --dir <dir with hold.json> --out <dir>
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const URL = arg('--url', 'http://localhost:5199/'), DIR = arg('--dir', '.'), OUT = arg('--out', '.'); mkdirSync(OUT, { recursive: true });
+const URL = arg('--url', `http://localhost:${process.env.AIRAIDER_TEST_PORT ?? 5199}/`), DIR = arg('--dir', '.'), OUT = arg('--out', '.'); mkdirSync(OUT, { recursive: true });
 const SAVE = readFileSync(join(DIR, 'hold.json'), 'utf8');
 const browser = await chromium.launch({ executablePath: existsSync('/usr/bin/google-chrome') ? '/usr/bin/google-chrome' : undefined });
 const ctx = await browser.newContext({ viewport: { width: 1920, height: 1080 } });
