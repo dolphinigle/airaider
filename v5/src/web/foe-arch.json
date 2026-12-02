@@ -1887,7 +1887,7 @@
   "greenskins--paladin--boss": {
     "type": "Greenskins",
     "cm": 270,
-    "drawnCm": 255,
+    "drawnCm": 270,
     "splash": true
   },
   "greenskins--rogue": {
@@ -2184,6 +2184,12 @@
     "type": "Mermen",
     "cm": 100
   },
+  "mermen--alchemist--boss": {
+    "type": "Mermen",
+    "cm": 215,
+    "drawnCm": 215,
+    "splash": true
+  },
   "mermen--animal-master": {
     "type": "Mermen",
     "cm": 205,
@@ -2192,6 +2198,12 @@
   "mermen--area-damage-wizard": {
     "type": "Mermen",
     "cm": 170
+  },
+  "mermen--area-damage-wizard--boss": {
+    "type": "Mermen",
+    "cm": 440,
+    "drawnCm": 260,
+    "splash": true
   },
   "mermen--balanced-fighter": {
     "type": "Mermen",
@@ -2226,6 +2238,12 @@
     "type": "Mermen",
     "cm": 130
   },
+  "mermen--hexer--boss": {
+    "type": "Mermen",
+    "cm": 220,
+    "drawnCm": 220,
+    "splash": true
+  },
   "mermen--paladin": {
     "type": "Mermen",
     "cm": 205,
@@ -2255,6 +2273,12 @@
     "type": "Mermen",
     "cm": 172
   },
+  "mermen--single-target-wizard--boss": {
+    "type": "Mermen",
+    "cm": 380,
+    "drawnCm": 305,
+    "splash": true
+  },
   "mermen--sniper": {
     "type": "Mermen",
     "cm": 188
@@ -2272,6 +2296,12 @@
   "mermen--thrower": {
     "type": "Mermen",
     "cm": 190
+  },
+  "mermen--thrower--boss": {
+    "type": "Mermen",
+    "cm": 290,
+    "drawnCm": 266,
+    "splash": true
   },
   "mermen--witch": {
     "type": "Mermen",

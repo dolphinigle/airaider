@@ -221,6 +221,13 @@ def cells_v76(ua, im):
 
 def figure_v76(ua, line, alpha, divider_edges):
     figure = ua.figure(line, alpha)
+    # Some sheets paint a second cyan rule a few pixels inside each cell.
+    # Extend the color mask only along an almost full-length straight rule.
+    for side, rule in ((figure, line), (figure[::-1], line[::-1]),
+                       (figure.T, line.T), (figure.T[::-1], line.T[::-1])):
+        fringe = rule[6:12]
+        for offset in np.flatnonzero(fringe.mean(1) >= .8):
+            side[offset + 6] &= ~fringe[offset]
     # Some separators leave a grey strip. Clear it only where an empty row or
     # column separates it from the art within the narrow separator fringe.
     for side in (figure, figure.T, figure.T[::-1]):
