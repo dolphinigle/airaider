@@ -24,7 +24,7 @@ The [Contracts Office board](requests.md) holds the weekly offers beside the one
 
 The card shows, before the pick (D-0305, D-0310):
 - **Difficulty** (easy, medium, hard, nightmare; D-0804: a nightmare card also writes the weeks it has left), **level**, **star** and **squad size**.
-- **Enemy type** (one of the 22 in `data/foes.json`, Unknown among them; they replace D-0310's six families, D-1103 points 144-152 and 170) with its Weak and Resist.
+- **Enemy type** (one of the 22 in `data/foes.json`, Unknown among them; they replace D-0310's six families, D-1103 points 144-152 and 170) with its Weak and Resist. Designed next: 36 types, 30 on the six-element Weak and Resist table (Spirit included) and 6 neutral, nine of them the factions' own forces (D-1218; the Foe Archetypes page, section 6); not built yet.
 - **Battle mods** of its fights (D-0295, D-0310).
 - **Each check's skill**, so a check that can fail the quest is answerable (D-0305).
 - **Drops** (each Unknown and goods bundle, with the node it sits on) and the **gold** (D-0305).

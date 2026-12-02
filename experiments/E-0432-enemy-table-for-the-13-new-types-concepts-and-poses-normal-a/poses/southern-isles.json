@@ -1,0 +1,682 @@
+[
+ {
+  "name": "Harbour spear-guard",
+  "rank": "normal",
+  "archetype": "Guardian",
+  "held": [
+   "shield",
+   "spear"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the tall oval shield held before him on his left arm, the spear upright in his right hand beside it, a lordly glare over the rim",
+   "hurt": "pushed back a step on his left foot, the shield jolted aside, the spear tilted, the linen shirt torn open on his chest, teeth gritted",
+   "cry": "feet planted apart, the shield braced before him, the spear raised upright in his right fist to head height, a contemptuous shout",
+   "kneel": "down on his right knee, the shield planted upright before him, the spear upright beside it, glaring right over the rim",
+   "windup": "feet set, the shield before him, the spear raised beside his right ear above the rim, its point tilted steeply up",
+   "attack": "a firm step to the right, the shield held to his chest, the spear thrust out over the rim at full reach in his right hand",
+   "corpse": "crumpled dead on his side behind the fallen shield, knees drawn up, the turban knocked loose, the spear beside him, the eyes blank",
+   "castWindup": "feet braced wide, the shield drawn in close against his chest, his shoulder set behind it, the spear upright at his side",
+   "cast": "a hard step to the right, the shield bashed forward rim-first at full reach on his left arm, the spear held upright at his side"
+  }
+ },
+ {
+  "name": "Bosun Tano Hatch-Shield",
+  "rank": "boss",
+  "archetype": "Guardian",
+  "held": [
+   "hatch cover",
+   "axe"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the hatch cover held upright before him on his left arm, the axe in his right hand at his side, a greedy sneer",
+   "hurt": "rocked back on his left foot, the hatch cover jolted aside, the axe lowered, the leather vest torn from his chest, a snarl",
+   "cry": "feet planted wide, the hatch cover braced before him, the axe raised to head height in his right fist, a booming roar",
+   "kneel": "down on his right knee, the hatch cover planted upright before him, the axe resting on its top edge, glaring right",
+   "windup": "feet set wide, the hatch cover held before him, the axe drawn back upright beside his right ear above its edge",
+   "attack": "a heavy step to the right, the hatch cover held to his chest, the axe hacked down past its edge at full reach",
+   "corpse": "sprawled dead on his back, the hatch cover fallen across his legs, the axe beside his limp hand, the eyes blank",
+   "castWindup": "feet braced wide, the hatch cover tilted forward on his arm, his shoulder pressed to the planks, the axe low at his side",
+   "cast": "a charging step to the right, the hatch cover driven forward like a wall at full reach, his whole weight behind it, the axe held low"
+  },
+  "splash": {
+   "expression": "a greedy, imperious sneer at the viewer, a bosun who already counts the viewer's purse as his",
+   "pose": "planted wide toward the viewer, the hatch cover set on the ground before his legs, the axe raised beside his head in his right hand, his bare chest thrust out"
+  }
+ },
+ {
+  "name": "Capstan-bar brawler",
+  "rank": "normal",
+  "archetype": "Heavyweight",
+  "held": [
+   "capstan bar"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the capstan bar held upright before him in both hands, its iron-studded end above his head, a greedy brutal snarl",
+   "hurt": "staggering back on his left foot, the capstan bar dropped low, the shark-tooth necklace torn loose, the rope belt still tied",
+   "cry": "feet planted wide, the capstan bar raised upright in both fists before his chest, the mouth wide in a roar",
+   "kneel": "down on his right knee, leaning on the capstan bar planted upright beside him, panting, glaring right",
+   "windup": "feet planted wide, the capstan bar drawn across his chest in both hands, its studded end up beside his left shoulder",
+   "attack": "a lunging step to the right, the capstan bar swung level in both hands at full reach, the studded end leading",
+   "corpse": "sprawled dead on his back, the capstan bar fallen across his belly, the arms limp, the eyes blank",
+   "castWindup": "feet planted wide, the capstan bar held upright before him in both hands, lifted a little off the ground, about to slam",
+   "cast": "crouched on bent knees, the capstan bar slammed end-first into the ground at arm's length to the right, both hands on it"
+  }
+ },
+ {
+  "name": "Big Coralie the Shipwright",
+  "rank": "boss",
+  "archetype": "Heavyweight",
+  "held": [
+   "maul"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the maul held upright beside her, its keg-sized head resting by her right foot, her hand on the haft, a gloating grin of cold mockery",
+   "hurt": "staggering back on one foot, the maul dragged low, a shirt sleeve torn, a furious snarl",
+   "cry": "feet planted wide, the maul lifted upright before her in both fists, its head at her chest, a booming mocking roar",
+   "kneel": "down on one knee, leaning on the maul planted upright beside her, the red scarf askew, glaring right",
+   "windup": "feet planted wide, the maul drawn across her body in both hands, its heavy head up beside her left shoulder",
+   "attack": "a heavy stamping step to the right, the maul swung down in a long arc in both hands at full reach, the iron-bound head leading",
+   "corpse": "sprawled dead on her back, the maul fallen beside her, its head in the dirt, the arms limp, the eyes blank",
+   "castWindup": "feet planted wide, the maul held level at her waist in both hands, its head turned toward the right, her body twisted",
+   "cast": "a spinning step to the right, the maul swung round level at hip height in both hands at full reach, the head leading"
+  },
+  "splash": {
+   "expression": "a mocking, booming laugh at the viewer, a shipwright about to break a hull",
+   "pose": "feet planted wide, the maul's iron-bound head planted on the ground before her, both hands stacked on the haft, leaning over it toward the viewer"
+  }
+ },
+ {
+  "name": "Twin-cutlass corsair",
+  "rank": "normal",
+  "archetype": "Rogue",
+  "held": [
+   "cutlasses"
+  ],
+  "poses": {
+   "idle": "crouched on light bent knees, the cutlasses held low at her sides, one in each hand, points forward, a mocking wicked grin",
+   "hurt": "flinching back on one foot, the cutlasses spread wide, the open jacket torn at one sleeve, a snarl",
+   "cry": "feet apart, the cutlasses raised crossed before her face, one in each hand, the hibiscus in her hair, a mocking cry",
+   "kneel": "kneeling with her legs folded to one side, the cutlasses planted point-down on either side of her, eyes on the right",
+   "windup": "crouched on bent knees, the cutlasses drawn across her chest, crossed at the wrists, the edges turned out",
+   "attack": "a darting lunge to the right, the cutlasses slashed out in a scissor cut at full reach, both blades crossing",
+   "corpse": "crumpled dead on her side, legs folded, the cutlasses fallen from her limp hands, the hibiscus crushed, the eyes blank",
+   "castWindup": "feet together, the cutlasses raised to her lips, one in each hand, as if to kiss the blades",
+   "cast": "a spinning step to the right, the cutlasses whirled out one after the other at chest height, the right one leading at full reach"
+  }
+ },
+ {
+  "name": "Kawika the Reef Shark",
+  "rank": "boss",
+  "archetype": "Rogue",
+  "held": [
+   "karambits"
+  ],
+  "poses": {
+   "idle": "crouched low on bent knees, the karambits hooked in both fists, the curved blades turned out, a savage hungry snarl",
+   "hurt": "knocked back on one foot, the karambits held up in guard, the braided cord belt torn, a feral snarl",
+   "cry": "feet apart in a crouch, the karambits raised to head height in both fists, the shark tattoo on his chest bared, a savage roar",
+   "kneel": "down on one knee, the karambits held low on either side, his head down, eyes fixed right",
+   "windup": "crouched very low on bent knees, the karambits drawn in across his chest, both blades hooked toward the right",
+   "attack": "a springing low lunge to the right, the karambits raked out in two hooked slashes at full reach at belly height",
+   "corpse": "crumpled dead on his front, legs folded under him, the karambits fallen beside his limp hands, the eyes blank",
+   "castWindup": "crouched on all fours, the karambits in both fists against the ground, his body coiled to spring",
+   "cast": "a pouncing lunge to the right off both feet, arms thrown forward, the karambits hooked down at full reach in a double strike"
+  },
+  "splash": {
+   "expression": "a savage, hungry snarl at the viewer, a night-swimmer who has just come over the rail",
+   "pose": "crouched low toward the viewer on bent knees, the karambits in both fists, one hooked out toward the viewer, the other at his chest, the shark tattoo across his bare chest in full view"
+  }
+ },
+ {
+  "name": "Sun-guard swordsman",
+  "rank": "normal",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "scimitar"
+  ],
+  "poses": {
+   "idle": "feet apart in a guard stance, the scimitar held upright before him in his right hand, the left hand on his sash, a cold domineering stare",
+   "hurt": "knocked back on his left foot, the scimitar dropped low, the saffron coat torn open on his chest, a snarl",
+   "cry": "feet planted, the scimitar raised upright beside his face in his right fist, a haughty shout",
+   "kneel": "down on his right knee, the scimitar point resting on the ground, his left hand on his knee, glaring right",
+   "windup": "feet apart, the scimitar drawn back upright beside his right ear, the curved edge turned forward",
+   "attack": "a long step to the right, the scimitar swept in a wide curved slash at full reach in his right hand",
+   "corpse": "crumpled dead on his side, the head cloth fallen, the scimitar beside his open hand, knees bent, the eyes blank",
+   "castWindup": "feet close, the scimitar held low at his left hip, the edge turned up, his body leaning in",
+   "cast": "a step to the right, the scimitar whipped up in a rising backhand cut at full reach in his right hand"
+  }
+ },
+ {
+  "name": "Captain Marisol Redsail",
+  "rank": "boss",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "cutlass"
+  ],
+  "poses": {
+   "idle": "feet apart, the cutlass held point-up before her in her right hand, the left hand on her hip, a hungry imperious stare under the tricorn",
+   "hurt": "knocked back on one foot, the cutlass dropped low, the coat sleeve torn, a furious snarl",
+   "cry": "feet planted, the cutlass raised upright in her right fist to head height, the coat swinging, a commanding shout",
+   "kneel": "down on one knee, the cutlass planted point-down before her, both hands on the basket guard, glaring right",
+   "windup": "feet apart, the cutlass drawn across her body to her left shoulder, the brass guard at her chin",
+   "attack": "a stepping lunge to the right, the cutlass brought down in a hard chop at full reach, the coat tails flying",
+   "corpse": "sprawled dead on her back, the tricorn fallen beside her, the cutlass by her limp hand, the eyes blank",
+   "castWindup": "feet apart, the cutlass held level at her chest, its point to the right, the left hand raised behind her for balance",
+   "cast": "a long fencing lunge to the right, the cutlass thrust point-first at full reach, the back leg straight"
+  },
+  "splash": {
+   "expression": "a hungry, imperious stare at the viewer from under the red tricorn, a captain claiming a prize",
+   "pose": "a confident lunge toward the viewer, the cutlass pointed at the viewer along the panel's diagonal, the crimson coat flaring behind her, the left fist on her hip"
+  }
+ },
+ {
+  "name": "Pearl-stock musketeer",
+  "rank": "normal",
+  "archetype": "Sniper",
+  "held": [
+   "musket"
+  ],
+  "poses": {
+   "idle": "feet apart, the musket held upright beside him, its butt by his right foot, the left hand on his sash, a mocking half-lidded look",
+   "hurt": "knocked back on one foot, the musket tilted across his body, the waistcoat torn open on his chest, a sneer",
+   "cry": "feet planted, the musket raised upright in his right fist to head height, a mocking shout",
+   "kneel": "down on one knee, the musket upright against his shoulder, the shell powder horn in his left hand, eyes on the right",
+   "windup": "dropping to one knee, the musket brought up to his cheek, the barrel tilted upward, his eye on the sight",
+   "attack": "kneeling on one knee, the musket levelled at his shoulder, aiming along the barrel to the right, shooting",
+   "corpse": "sprawled dead on his back, the musket fallen across his legs, the head scarf loose, the arms limp",
+   "castWindup": "feet apart, the musket held level at his hip, a fresh ball rammed down with his right hand",
+   "cast": "a lazy step to the right, the musket swung up one-handed and shot from the hip toward the right"
+  }
+ },
+ {
+  "name": "Old Gunner Rashid",
+  "rank": "boss",
+  "archetype": "Sniper",
+  "held": [
+   "wall gun"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the wall gun held upright beside him, its butt by his right foot, his hand on the barrel, a cold squint",
+   "hurt": "rocked back on his left foot, the wall gun tilted in his grip, the saffron vest torn from his chest, a grunt",
+   "cry": "feet planted wide, the wall gun raised upright before him in both fists, a deep bellowing shout",
+   "kneel": "down on his right knee, the wall gun upright against his shoulder, his head bowed, glaring right",
+   "windup": "feet braced wide, the wall gun lowered across his chest, its butt set into his shoulder, the barrel tilted up",
+   "attack": "braced wide on bent knees, the wall gun held level at his shoulder, aiming down the long barrel to the right, shooting",
+   "corpse": "sprawled dead on his back, the wall gun across his bare chest, the arms limp, the eyes blank",
+   "castWindup": "feet braced, the wall gun tipped muzzle-up before him, powder being poured down its barrel from his right hand",
+   "cast": "crouched low, the wall gun held at his hip and swept along the line, shooting low toward the right"
+  },
+  "splash": {
+   "expression": "a cold, satisfied squint at the viewer down a barrel as long as a man",
+   "pose": "standing braced wide toward the viewer, the wall gun levelled at the viewer at his hip in both hands, its brass barrel running across the panel, the bare chest squared"
+  }
+ },
+ {
+  "name": "Blunderbuss powder-maker",
+  "rank": "normal",
+  "archetype": "Shooter",
+  "held": [
+   "blunderbuss"
+  ],
+  "poses": {
+   "idle": "feet apart, the blunderbuss held at his hip in both hands, its flared mouth tilted up, a greedy eager sneer",
+   "hurt": "knocked back on one foot, the blunderbuss jolted across his belly, the work shirt torn open on his chest, a snarl",
+   "cry": "feet planted, the blunderbuss raised before his chest in both hands, the mouth pointed up, a loud greedy shout",
+   "kneel": "down on one knee, the blunderbuss upright on the ground beside him, his hand in the powder bag, glaring right",
+   "windup": "feet braced apart, the blunderbuss pulled tight to his hip, the flared mouth levelled toward the right",
+   "attack": "braced on bent knees, the blunderbuss held at his hip, shooting its flared mouth wide to the right",
+   "corpse": "sprawled dead on his back, the blunderbuss fallen on his belly, the apron askew, the arms limp, the eyes blank",
+   "castWindup": "feet apart, the blunderbuss tipped mouth-up before him, a fistful of powder poured into it",
+   "cast": "a step to the right, the blunderbuss swung round and its butt rammed out at full reach toward the right"
+  }
+ },
+ {
+  "name": "Lady Saffron, the Prince's Gunner",
+  "rank": "boss",
+  "archetype": "Shooter",
+  "held": [
+   "blunderbuss"
+  ],
+  "poses": {
+   "idle": "feet apart, the great blunderbuss held at her hip in both hands, its plate-wide mouth tilted up, a domineering stare",
+   "hurt": "rocked back on one foot, the blunderbuss jolted in her grip, a coat sleeve torn, a contemptuous snarl",
+   "cry": "feet planted wide, the blunderbuss raised before her chest, the left fist clenched, a commanding shout",
+   "kneel": "down on one knee, the blunderbuss braced upright on the ground beside her, glaring right",
+   "windup": "feet braced wide, the blunderbuss drawn in tight to her hip, the flared mouth turned toward the right",
+   "attack": "braced wide, the great blunderbuss levelled at her hip and shot in a wide spread to the right, her body rocking with it",
+   "corpse": "sprawled dead on her back, the blunderbuss across her legs, the gold bangles on her limp arms, the eyes blank",
+   "castWindup": "feet apart, the blunderbuss raised before her, mouth up, a handful of shot poured into it",
+   "cast": "feet planted, the blunderbuss tilted up and shot in a high arc toward the right, the recoil jerking her arms"
+  },
+  "splash": {
+   "expression": "a domineering, contemptuous stare at the viewer, a gunner who keelhauls cowards",
+   "pose": "a twisting power stance, her hip turned to the viewer, the great blunderbuss's plate-wide mouth aimed at the viewer, the long braid swinging, the coat flaring"
+  }
+ },
+ {
+  "name": "Shark-tooth stick thrower",
+  "rank": "normal",
+  "archetype": "Thrower",
+  "held": [
+   "throwing stick"
+  ],
+  "poses": {
+   "idle": "feet apart on bare feet, a throwing stick raised in her right hand at shoulder height, the bundle at her hip, a cold calculating stare",
+   "hurt": "knocked back on one foot, a throwing stick clutched in her fist, the shell necklace torn loose, a snarl",
+   "cry": "feet planted, a throwing stick raised beside her face in her right hand, the left fist clenched, a sharp cry",
+   "kneel": "kneeling with her legs folded to one side, a throwing stick held across her knee, eyes fixed right",
+   "windup": "feet apart, her right arm drawn across her chest, a throwing stick held flat at her left shoulder, ready to fling",
+   "attack": "a long step to the right, her right arm whipped out sidearm, a throwing stick just leaving her hand, spinning flat to the right",
+   "corpse": "crumpled dead on her side, legs folded, a throwing stick dropped by her limp hand, the braids spread, the eyes blank",
+   "castWindup": "feet apart, two sticks held in her right hand, the throwing stick on top, her body turned sideways",
+   "cast": "a crouched turning step to the right, a throwing stick skipped low along the ground at full reach toward the right"
+  }
+ },
+ {
+  "name": "Bosun Kahale Cannon-Hand",
+  "rank": "boss",
+  "archetype": "Thrower",
+  "held": [
+   "cannonball"
+  ],
+  "poses": {
+   "idle": "feet planted wide, a cannonball held at chest height in his right hand, the net bag at his hip, a mocking booming laugh",
+   "hurt": "rocked back on his left foot, the cannonball clutched to his chest, the rope belt still tied, the whistle cord torn, a snarl",
+   "cry": "feet planted wide, a cannonball raised beside his head in his right fist, a mocking roar",
+   "kneel": "down on his right knee, a cannonball resting on his knee, the net bag beside him, glaring right",
+   "windup": "feet planted wide, his right arm drawn in to his chest, a cannonball held at his shoulder like a shot-putter",
+   "attack": "a heaving step to the right, his right arm driven out straight, a cannonball just leaving his palm toward the right",
+   "corpse": "sprawled dead on his back, cannonballs spilled from the net bag around him, the arms limp, the eyes blank",
+   "castWindup": "crouched on bent knees, a cannonball held low in both hands between his feet, his back bent, ready to heave",
+   "cast": "rising from a crouch, a cannonball heaved underarm in both hands at full reach, rolled hard along the ground to the right"
+  },
+  "splash": {
+   "expression": "a mocking, booming laugh at the viewer, a giant who throws by hand what a cannon throws",
+   "pose": "leaning back on his rear leg toward the viewer, a cannonball cocked at his ear in his right hand, the left arm pointing at the viewer, the net bag swinging at his hip"
+  }
+ },
+ {
+  "name": "Coconut-bomb cook",
+  "rank": "normal",
+  "archetype": "Alchemist",
+  "held": [
+   "coconut bomb"
+  ],
+  "poses": {
+   "idle": "feet apart, a coconut bomb held up in his right hand at chest height, the basket at his hip, a brutal narrow-eyed glare",
+   "hurt": "knocked back on one foot, the coconut bomb clutched to his belly, the cook's tunic torn open on his chest, a snarl",
+   "cry": "feet planted, a coconut bomb raised beside his head in his right fist, the left fist clenched, a brutal shout",
+   "kneel": "down on one knee, a coconut bomb held on his knee, the basket tipped beside him, glaring right",
+   "windup": "feet apart, his right arm drawn up beside his ear, the coconut bomb in his palm, the left arm pointing right",
+   "attack": "a heavy step to the right, his right arm swung through in a high lob, the coconut bomb just leaving his hand toward the right",
+   "corpse": "sprawled dead on his back, the basket spilled, a coconut bomb rolled from his limp hand, the eyes blank",
+   "castWindup": "feet apart, two coconut bombs held together against his chest, his thumbs twisting their fuses",
+   "cast": "crouched low, a coconut bomb bowled underarm along the ground toward the right from his open hand at full reach"
+  }
+ },
+ {
+  "name": "Mother Anjali of the Fire-Pots",
+  "rank": "boss",
+  "archetype": "Alchemist",
+  "held": [
+   "pole",
+   "firepot"
+  ],
+  "poses": {
+   "idle": "feet apart, the bamboo pole of clay pots held upright in her left hand, a firepot raised in her right, a cruel gloating stare",
+   "hurt": "rocked back on one foot, the pole swaying, the firepot clutched to her chest, a sleeve-band torn, a snarl",
+   "cry": "feet planted, the pole upright in her left hand, the firepot raised beside her head, a cruel shout",
+   "kneel": "kneeling with her legs folded to one side, the pole planted upright beside her, the firepot in her lap, eyes on the right",
+   "windup": "feet apart, the pole upright in her left hand, her right arm drawn up beside her ear with the firepot",
+   "attack": "a long step to the right, her right arm swung through in a lob, the firepot just leaving her hand, the pole upright",
+   "corpse": "crumpled dead on her side, legs folded, the pole fallen beside her, the firepot rolled from her limp hand, the eyes blank",
+   "castWindup": "feet braced, the pole tilted forward in both hands, its hanging pots swaying, the firepot hooked onto its tip",
+   "cast": "a step to the right, the pole swung down in both hands at full reach, flinging the firepot from its tip toward the right"
+  },
+  "splash": {
+   "expression": "a cruel, gloating stare at the viewer, as calm as a cook about to light the oven",
+   "pose": "a slow step toward the viewer, the bamboo pole of clay pots upright beside her in her left hand, the firepot held out toward the viewer, the skirt swinging"
+  }
+ },
+ {
+  "name": "Cowrie-rattle tide caller",
+  "rank": "normal",
+  "archetype": "Hexer",
+  "held": [
+   "rattle"
+  ],
+  "poses": {
+   "idle": "feet apart on bare feet, the rattle held up in her right hand at chest height, the left hand on her hip shells, a feral staring trance",
+   "hurt": "knocked back on one foot, the rattle clutched to her chest, a shell string torn from her hips, a feral snarl",
+   "cry": "feet planted, the rattle shaken beside her head in her right hand, the head thrown back in a wild cry",
+   "kneel": "kneeling with her legs folded to one side, the rattle held up before her, her hair fallen forward, eyes on the right",
+   "windup": "feet apart, the rattle drawn across her body to her left shoulder, her hips swayed, the eyes rolled up",
+   "attack": "a dancing step to the right, the rattle thrust out at full reach toward the right, shaken hard",
+   "corpse": "crumpled dead on her side, legs folded, the rattle fallen beside her limp hand, shells scattered, the eyes blank",
+   "castWindup": "feet together, the rattle held upright before her face, the left hand cupped beneath it, swaying",
+   "cast": "a spinning step to the right, the left palm flung out at full reach toward the right, the rattle shaken at her hip"
+  }
+ },
+ {
+  "name": "Grandmother Nalu of the Glass Float",
+  "rank": "boss",
+  "archetype": "Hexer",
+  "held": [
+   "glass float"
+  ],
+  "poses": {
+   "idle": "feet planted on bare feet, the glass float hanging on its cord from her right hand at knee height, a mocking knowing sneer",
+   "hurt": "rocked back on one foot, the glass float swinging wild on its cord, the shawl torn at one end, a hiss",
+   "cry": "feet planted, the glass float lifted on its cord to head height in her right fist, a mocking cry",
+   "kneel": "kneeling with her legs folded to one side, the glass float resting in her lap, the cord wound round her hand, eyes on the right",
+   "windup": "feet apart, the glass float swung in a short circle at her right side on its cord, her eyes narrowed",
+   "attack": "a step to the right, the glass float slung out on its cord at full reach toward the right, the net taut",
+   "corpse": "crumpled dead on her side, legs folded, the glass float rolled beside her limp hand, the shell crown fallen, the eyes blank",
+   "castWindup": "feet together, the glass float held up before her face in both hands, peering into it",
+   "cast": "a step to the right, the glass float held out at arm's length toward the right in both hands, her lips moving"
+  },
+  "splash": {
+   "expression": "a mocking, knowing sneer at the viewer, as if she can already see how the viewer drowns",
+   "pose": "standing tall toward the viewer, the glass float held up beside her face on its cord, the other hand reaching toward the viewer, the shell crown on her silver-streaked hair"
+  }
+ },
+ {
+  "name": "Rain-stick caller",
+  "rank": "normal",
+  "archetype": "Area Damage Wizard",
+  "held": [
+   "rain-stick"
+  ],
+  "poses": {
+   "idle": "feet planted wide on bare feet, the rain-stick held upright before him in both hands, a savage rolling-eyed glare",
+   "hurt": "staggering back on his left foot, the rain-stick tilted, the cord belt torn, the loincloth still tied, a snarl",
+   "cry": "feet planted wide, the rain-stick lifted upright in both fists before him, the head thrown back in a savage roar",
+   "kneel": "down on his right knee, clutching the rain-stick planted upright beside him, his locks fallen forward, glaring right",
+   "windup": "feet planted, the rain-stick turned upright end over end before his chest, both hands gripping it",
+   "attack": "a long step to the right, the rain-stick swung down level in both hands at full reach, its end aimed at the enemy",
+   "corpse": "sprawled dead on his back, the rain-stick fallen across his chest, the arms limp, the eyes blank",
+   "castWindup": "feet planted wide, the rain-stick held upright in his left hand, his right palm flat on its top",
+   "cast": "feet planted wide, the rain-stick planted upright, his right arm swept out level toward the right at full reach, palm down"
+  }
+ },
+ {
+  "name": "Princess Vasanti of the Parasol",
+  "rank": "boss",
+  "archetype": "Area Damage Wizard",
+  "held": [
+   "parasol"
+  ],
+  "poses": {
+   "idle": "feet together, the parasol held upright beside her in her right hand, its silk canopy above her head, a mocking imperious look",
+   "hurt": "rocked back on one foot, the parasol tilted, a fold of the sari torn at the shoulder, an outraged snarl",
+   "cry": "feet planted, the parasol lifted upright in both hands, the pearls swinging, a cold commanding cry",
+   "kneel": "kneeling with her legs folded to one side, the parasol planted upright beside her, the sari pooled, eyes on the right",
+   "windup": "feet apart, the parasol drawn upright against her body, the canopy closing, her left hand on its pole",
+   "attack": "a gliding step to the right, the parasol snapped shut and thrust out at full reach toward the right, its tip leading",
+   "corpse": "crumpled dead on her side, legs folded under the sari, the parasol fallen open beside her, the eyes blank",
+   "castWindup": "feet together, the parasol tilted down before her, its open canopy turned toward the right like a shield",
+   "cast": "a step to the right, the parasol swept out open at full reach toward the right, its ribs and hanging pearls leading"
+  },
+  "splash": {
+   "expression": "a mocking, imperious look down at the viewer, a princess watching a fleet sink",
+   "pose": "a slow twist toward the viewer, the open parasol resting on her shoulder in her right hand, the left hand held out palm down at the viewer, the sari swinging"
+  }
+ },
+ {
+  "name": "Spyglass tide caller",
+  "rank": "normal",
+  "archetype": "Single Target Wizard",
+  "held": [
+   "spyglass"
+  ],
+  "poses": {
+   "idle": "feet apart, the spyglass held at her chest in her right hand, the left hand on her sash, a cold scheming squint",
+   "hurt": "knocked back on one foot, the spyglass clutched to her chest, a coat sleeve torn, a hiss",
+   "cry": "feet planted, the spyglass raised beside her face in her right fist, a sharp cry",
+   "kneel": "down on one knee, the spyglass held to her eye, the left hand on the ground, looking right",
+   "windup": "feet apart, the spyglass raised to her eye in her right hand, sighting along it to the right",
+   "attack": "a step to the right, the spyglass pointed straight out at full reach in her right hand, its lens toward the enemy",
+   "corpse": "crumpled dead on her side, the bandana fallen, the spyglass beside her limp hand, the eyes blank",
+   "castWindup": "feet apart, the spyglass snapped shut and held up before her face, the compass in her left hand",
+   "cast": "a turning step to the right, the left palm thrust out at full reach toward the right, the spyglass held at her shoulder"
+  }
+ },
+ {
+  "name": "Makoa the Whale-Singer",
+  "rank": "boss",
+  "archetype": "Single Target Wizard",
+  "held": [
+   "wand"
+  ],
+  "poses": {
+   "idle": "feet planted wide on bare feet, the wand held before his chest in his right hand, the left fist clenched, a savage wrathful glare",
+   "hurt": "rocked back on his left foot, the wand jolted aside, the braided belt torn, the wrap still tied, a snarl",
+   "cry": "feet planted wide, the wand raised beside his head in his right fist, the mouth open in a deep chant",
+   "kneel": "down on his right knee, the wand held across his knee, the tattooed shoulders hunched, glaring right",
+   "windup": "feet planted, the wand drawn back upright beside his ear, the left hand flat against his chest",
+   "attack": "a stamping step to the right, the wand pointed straight out at full reach in his right hand, his body behind it",
+   "corpse": "sprawled dead on his back, the wand dropped beside his limp hand, the topknot loose, the eyes blank",
+   "castWindup": "feet planted wide, the wand held to his lips in his right hand, his chest swelled with breath",
+   "cast": "feet planted, the wand swept down and out toward the right at arm's length, his mouth open in a booming song"
+  },
+  "splash": {
+   "expression": "a savage, wrathful glare at the viewer, a whale-singer calling the sea down on them",
+   "pose": "a deep wide stance toward the viewer, the wand thrust toward the viewer in his right hand, the left hand fisted on his tattooed chest, the topknot high"
+  }
+ },
+ {
+  "name": "Coral-kampilan boarder",
+  "rank": "normal",
+  "archetype": "Frontline Mage",
+  "held": [
+   "kampilan"
+  ],
+  "poses": {
+   "idle": "feet apart, the kampilan held upright before him in both hands, its forked tip above his head, a scheming sidelong glare",
+   "hurt": "knocked back on his left foot, the kampilan dropped low, the striped shirt torn from his chest, a snarl",
+   "cry": "feet planted, the kampilan raised upright before his face in both fists, a hard shout",
+   "kneel": "down on his right knee, leaning on the kampilan planted point-down beside him, glaring right",
+   "windup": "feet apart, the kampilan drawn across his body in both hands, its forked tip up beside his left shoulder",
+   "attack": "a stepping lunge to the right, the kampilan swept level in both hands at full reach, the coral-inlaid blade leading",
+   "corpse": "sprawled dead on his back, the kampilan fallen beside him, the red cap rolled away, the arms limp, the eyes blank",
+   "castWindup": "feet apart, the kampilan held point-up before his face in both hands, the coral inlay turned toward him",
+   "cast": "a deep lunge to the right, the kampilan thrust forked-tip first at full reach in both hands"
+  }
+ },
+ {
+  "name": "Zahira of the Burning Wake",
+  "rank": "boss",
+  "archetype": "Frontline Mage",
+  "held": [
+   "kampilan"
+  ],
+  "poses": {
+   "idle": "feet apart, the great kampilan held upright beside her in her right hand, its forked tip above her head, a sadistic heavy-lidded stare",
+   "hurt": "rocked back on one foot, the kampilan dropped low, the open coat torn at one sleeve, a snarl",
+   "cry": "feet planted wide, the kampilan raised upright before her in both fists, a cruel cry",
+   "kneel": "down on one knee, leaning on the kampilan planted upright beside her, the head scarf askew, eyes on the right",
+   "windup": "feet planted wide, the kampilan drawn across her body in both hands, its forked tip up beside her left shoulder",
+   "attack": "a turning step to the right, the kampilan brought down in a long diagonal cut in both hands at full reach",
+   "corpse": "crumpled dead on her side, the kampilan fallen across her, the gold coins scattered, the arms limp, the eyes blank",
+   "castWindup": "feet apart, the kampilan raised level at chest height in both hands, its edge turned up, her body leaning back",
+   "cast": "a spinning step to the right, the kampilan swung round in a full level circle at hip height, ending at full reach right"
+  },
+  "splash": {
+   "expression": "a sadistic, heavy-lidded stare at the viewer, a raider who enjoys a burning deck",
+   "pose": "a slow sway toward the viewer, the great kampilan held diagonally across the panel in both hands, its forked tip high, the coral silk and open coat swinging"
+  }
+ },
+ {
+  "name": "Ship's bell-ringer",
+  "rank": "normal",
+  "archetype": "Support Mage",
+  "held": [
+   "bell",
+   "belaying pin"
+  ],
+  "poses": {
+   "idle": "feet apart, the bell held upright on its pole in his left hand, the belaying pin in his right at his side, a cold indifferent stare",
+   "hurt": "knocked back on one foot, the bell swinging on its pole, the belaying pin dropped low, the jacket torn open on his chest",
+   "cry": "feet planted, the bell held upright, the belaying pin raised beside his head, a curt shout",
+   "kneel": "down on his right knee, the bell pole planted upright beside him, the belaying pin on his knee, eyes flat on the right",
+   "windup": "feet apart, the bell held upright before him, the belaying pin drawn back beside his ear",
+   "attack": "a step to the right, the belaying pin swung out at full reach in a club blow, the bell held upright in his left hand",
+   "corpse": "sprawled dead on his back, the bell fallen on its pole beside him, the belaying pin by his limp hand, the eyes blank",
+   "castWindup": "feet planted, the bell lifted before his face on its pole, the belaying pin resting against it",
+   "cast": "feet planted, the bell held out toward the right at arm's length, the belaying pin struck hard against it"
+  }
+ },
+ {
+  "name": "Sun-Queen Amaya",
+  "rank": "boss",
+  "archetype": "Support Mage",
+  "held": [
+   "staff"
+  ],
+  "poses": {
+   "idle": "feet apart on bare feet, the staff of brass sun-discs held upright in her right hand, the left hand on her hip, a savage ecstatic glare",
+   "hurt": "rocked back on one foot, the staff jangling, the split skirt torn at the calf, a fierce snarl",
+   "cry": "feet planted wide, the staff lifted upright in both fists, the sun-discs clashing, a wild ecstatic cry",
+   "kneel": "kneeling with her legs folded to one side, the staff planted upright beside her, the feather crown tilted, eyes on the right",
+   "windup": "feet apart, the staff drawn upright against her body, her hips turned, about to stamp it down",
+   "attack": "a dancing step to the right, the staff swung out level at full reach, the brass sun-discs leading",
+   "corpse": "crumpled dead on her side, legs folded, the staff fallen beside her, feathers scattered, the eyes blank",
+   "castWindup": "feet together, the staff held upright before her, both hands on it, the head thrown back",
+   "cast": "feet planted, the staff stamped into the ground and tilted toward the right at arm's length, the sun-discs shaken"
+  },
+  "splash": {
+   "expression": "a savage, ecstatic glare at the viewer, a queen dancing her crews into a frenzy",
+   "pose": "mid-dance in a low swaying step toward the viewer, the staff of sun-discs held out at an angle, the feather crown high, the split skirt swinging over the shorts"
+  }
+ },
+ {
+  "name": "Shark-jaw witch",
+  "rank": "normal",
+  "archetype": "Witch",
+  "held": [
+   "shark jaw"
+  ],
+  "poses": {
+   "idle": "feet apart on bare feet, the shark jaw held open before her chest in both hands, a fanatic wide-eyed stare",
+   "hurt": "knocked back on one foot, the shark jaw clutched to her chest, the skirt torn at the calf, a snarl",
+   "cry": "feet planted, the shark jaw raised before her face in both hands, her mouth open in a shriek",
+   "kneel": "kneeling with her legs folded to one side, the shark jaw held in her lap, eyes wide and fixed right",
+   "windup": "feet apart on bare feet, the shark jaw drawn in against her chest in both hands, its teeth turned outward",
+   "attack": "a lunging step to the right, the shark jaw thrust out at full reach in both hands, the teeth gaping toward the right",
+   "corpse": "crumpled dead on her side, legs folded, the shark jaw fallen beside her limp hands, the eyes blank",
+   "castWindup": "feet together, the shark jaw held up beside her face, her teeth bared to match it",
+   "cast": "a step to the right, the shark jaw snapped shut at arm's length toward the right in both hands, her body leaning in"
+  }
+ },
+ {
+  "name": "The Bottle Siren",
+  "rank": "boss",
+  "archetype": "Witch",
+  "held": [
+   "bottle"
+  ],
+  "poses": {
+   "idle": "feet together on bare feet, the bottle held up in her right hand at chest height, the little ship inside, a mocking cruel smile",
+   "hurt": "rocked back on one foot, the bottle clutched to her chest, the net shawl torn, a hiss",
+   "cry": "feet planted, the bottle raised beside her face in her right hand, the left hand on her hip, a mocking cry",
+   "kneel": "kneeling with her legs folded to one side, the bottle cradled in her lap, the gown pooled, eyes on the right",
+   "windup": "feet apart, the bottle drawn up beside her ear in her right hand, her other hand on its neck",
+   "attack": "a gliding step to the right, the bottle shaken out at full reach toward the right, the little ship tossing inside",
+   "corpse": "crumpled dead on her side, legs folded, the bottle rolled from her limp hand, the eyes blank",
+   "castWindup": "feet together, the bottle held up before her eyes, peering at the little ship inside",
+   "cast": "a step to the right, the bottle tipped neck-first at arm's length toward the right, the left palm open beside it"
+  },
+  "splash": {
+   "expression": "a mocking, cruel smile at the viewer, a siren choosing the next ship for her collection",
+   "pose": "a slow seductive turn toward the viewer, the bottle held up at eye height between her and the viewer, the necklace of little bottles at her throat, the gown flowing"
+  }
+ },
+ {
+  "name": "Sun-shield guard",
+  "rank": "normal",
+  "archetype": "Paladin",
+  "held": [
+   "shield",
+   "tulwar"
+  ],
+  "poses": {
+   "idle": "feet apart, the round brass shield held before him on his left arm, the tulwar upright in his right hand, a greedy contemptuous glare",
+   "hurt": "knocked back on his left foot, the shield jolted aside, the tulwar tilted, the teal tunic torn open on his chest",
+   "cry": "feet planted, the shield braced before him, the tulwar raised upright in his right fist to head height, a loud shout",
+   "kneel": "down on his right knee, the shield planted before him, the tulwar point on the ground, glaring right",
+   "windup": "feet set, the shield before him, the tulwar drawn back upright beside his right ear",
+   "attack": "a firm step to the right, the tulwar swept in a flat cut round the shield's edge at full reach, the shield held to his chest",
+   "corpse": "crumpled dead on his side behind the fallen shield, the turban loose, the tulwar beside him, the eyes blank",
+   "castWindup": "feet braced wide, the shield raised to his chin, the sun boss turned forward, the tulwar low at his side",
+   "cast": "a hard step to the right, the shield punched forward boss-first at full reach, the tulwar held low"
+  }
+ },
+ {
+  "name": "Champion of the Sun-Throne",
+  "rank": "boss",
+  "archetype": "Paladin",
+  "held": [
+   "shield",
+   "club"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the great gold shield held before him on his left arm, the club in his right hand at his side, a savage triumphant glare",
+   "hurt": "rocked back on his left foot, the shield jolted aside, the club lowered, the shark-tooth necklace torn, a roar",
+   "cry": "feet planted wide, the shield braced, the club raised to head height in his right fist, a savage triumphant roar",
+   "kneel": "down on his right knee, the shield planted upright before him, the club across his knee, glaring right",
+   "windup": "feet planted wide, the shield held before him, the club drawn back upright beside his ear above the rim",
+   "attack": "a heavy step to the right, the club swung in a wide level sweep at full reach, the shark teeth leading, the shield at his chest",
+   "corpse": "sprawled dead on his back, the gold shield fallen beside him, the club by his limp hand, the eyes blank",
+   "castWindup": "feet braced wide, the shield lifted before him with both arms, the club pressed flat against its back",
+   "cast": "a charging step to the right, the shield slammed forward at full reach with both arms, the sun face leading, the club held behind it"
+  },
+  "splash": {
+   "expression": "a savage, triumphant roar at the viewer, a champion hungry for a bigger fight",
+   "pose": "stepping toward the viewer with the great gold shield on his arm, the club raised upright beside his crested head, the sun face toward the viewer, his feet planted wide"
+  }
+ },
+ {
+  "name": "Cassowary keeper",
+  "rank": "normal",
+  "archetype": "Animal Master",
+  "held": [
+   "spear",
+   "cassowary"
+  ],
+  "poses": {
+   "idle": "feet apart on bare feet, the spear upright in her right hand, the cassowary standing close at her left side, a fanatic protective glare",
+   "hurt": "knocked back on one foot, the spear tilted, the cassowary hissing at her side, the wrap skirt torn at the calf",
+   "cry": "feet planted, the spear raised upright in her right fist to head height, the cassowary rearing beside her, a fierce cry",
+   "kneel": "kneeling with her legs folded to one side, the spear upright beside her, her hand on the cassowary standing over her, eyes on the right",
+   "windup": "feet apart, the spear drawn back upright beside her ear, the cassowary crouched at her side, a dagger claw lifted",
+   "attack": "a step to the right, the spear thrust out at full reach, the cassowary leaping beside her, its dagger claws kicking toward the right",
+   "corpse": "crumpled dead on her side, legs folded, the spear fallen beside her, the cassowary lying limp at her feet, the eyes blank",
+   "castWindup": "feet apart, the spear held low, her left hand on the cassowary's neck, both turned toward the right",
+   "cast": "a step to the right, the spear pointed out at full reach, the cassowary charging beside her with its head low toward the right"
+  }
+ },
+ {
+  "name": "Old Kekoa and the Reef-King",
+  "rank": "boss",
+  "archetype": "Animal Master",
+  "held": [
+   "spear",
+   "crab"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the spear upright in his right hand, the giant crab standing close at his left side, claws raised, a brutal contemptuous glare",
+   "hurt": "rocked back on his left foot, the spear tilted, the crab hunched at his side, the claw belt torn, the loincloth still tied",
+   "cry": "feet planted wide, the spear raised upright in his right fist to head height, the crab's claws raised beside him, a deep roar",
+   "kneel": "down on his right knee, the spear planted upright beside him, the crab hunched close at his side, glaring right",
+   "windup": "feet planted wide, the spear drawn back upright beside his ear, the crab crouched at his side, claws open",
+   "attack": "a step to the right, the spear thrust out at full reach, the crab scuttling forward beside him, both claws snapping toward the right",
+   "corpse": "sprawled dead on his back, the spear fallen beside him, the crab upturned and limp at his side, the eyes blank",
+   "castWindup": "feet planted, the spear held level at his hip, his left hand on the crab's shell, both facing right",
+   "cast": "a stamping step to the right, the spear swept out pointing at full reach, the crab rearing up with one huge claw crushing toward the right"
+  },
+  "splash": {
+   "expression": "a brutal, contemptuous glare at the viewer, an old reef hunter who cracks shields and men alike",
+   "pose": "planted wide toward the viewer, the spear upright beside him, the giant crab rearing at his side with both huge claws open toward the viewer"
+  }
+ }
+]

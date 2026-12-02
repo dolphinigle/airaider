@@ -1,0 +1,1298 @@
+[
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Hall huscarl",
+  "member": "huscarls",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "nordic",
+  "skin": "fair ruddy",
+  "height_cm": 188,
+  "build": "bara",
+  "body": "a bara build: a massive chest and shoulders, thick arms, a solid waist, fair ruddy skin with pale freckles on the forearms",
+  "face": "a Nordic face: fair ruddy skin, a broad flat nose, a heavy brow, pale grey eyes, a thick copper beard in two iron-ringed braids, copper hair shaved at the sides under a round iron helm",
+  "expression": "a wild-eyed glare over the shield rim, teeth bared",
+  "archetype_family": "savage",
+  "twist": "bites the iron rim of his shield until his gums bleed before the wall closes",
+  "personality": "howls with the wall, shoves with the wall, never breaks from it until the blood is up",
+  "clothing_family": "armored",
+  "clothes": "a knee-length mail shirt belted over a slate-grey padded tunic, a round iron helm with a nose guard, wool trousers bound with leg-wraps, fur-lined boots",
+  "details": "a white cloth band tied round the right arm, the Jarl's silver ring on one finger",
+  "gear": "a round linden shield painted slate with two crossed white axes on his left arm, a bearded axe in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "slate",
+    "#4a5560"
+   ],
+   [
+    "copper",
+    "#b0602e"
+   ],
+   [
+    "iron",
+    "#70747a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Door of the Hall",
+  "member": "huscarls",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "slavic",
+  "skin": "fair",
+  "height_cm": 236,
+  "build": "bear",
+  "body": "a towering bear build: a huge barrel chest and belly, enormous arms, thick legs, fair skin under a heavy pelt of ash-brown chest hair",
+  "face": "a Slavic face: fair skin, wide high cheekbones, a broad nose broken twice, small deep-set grey eyes, a huge ash-brown beard to the chest, ash-brown hair in one thick braid",
+  "expression": "an immovable, contemptuous stare down at the enemy",
+  "archetype_family": "fanatic",
+  "twist": "swore on the hall's hearth that no foe would pass him, and has stood at its door through two burnings",
+  "personality": "silent, rooted; answers every blow with a single slow step forward",
+  "clothing_family": "armored",
+  "clothes": "a long coat of iron lamellar over heavy mail, a white bearskin cloak pinned at both shoulders, an iron helm with a mail curtain, iron-shod boots",
+  "details": "a ring of iron keys to the Jarl's hall on his belt, old axe scars across both forearms",
+  "gear": "a round shield as tall as his chest, faced in iron and walrus ivory with the white crossed axes, on his left arm, and a short heavy spear in his right hand",
+  "item": "shield + point",
+  "colors": [
+   [
+    "snow white",
+    "#f1f1ec"
+   ],
+   [
+    "iron",
+    "#5a5e64"
+   ],
+   [
+    "ash brown",
+    "#7a6a58"
+   ]
+  ],
+  "signature": "a chest-high round shield of iron and walrus ivory, and the white bearskin cloak no common may wear",
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Dane-axe shieldmaiden",
+  "member": "shieldmaidens",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 180,
+  "build": "thick",
+  "body": "a thick, powerful build: broad shoulders, heavy arms, a full bust, wide hips and solid thighs, fair skin with a fresh scar on one shoulder",
+  "face": "a Nordic face: fair wind-reddened skin, broad high cheekbones, a strong square jaw, ice-blue eyes, platinum hair in a tight crown braid",
+  "expression": "a fierce, battle-hungry scowl",
+  "archetype_family": "fanatic",
+  "twist": "vowed to fall in battle before her hair goes grey, and picks the biggest foe to make it happen",
+  "personality": "reckless and grim; swings until she or they drop",
+  "clothing_family": "armored",
+  "clothes": "a short-sleeved mail byrnie over a blood-red wool tunic, a wide studded belt, loose grey trousers bound with leg-wraps, fur-trimmed boots",
+  "details": "blue woad bars painted under both eyes, iron arm rings on both biceps",
+  "gear": "a long Dane axe with a broad bearded blade on an ash haft as tall as she is, held in both hands",
+  "item": "haft: the axe head",
+  "colors": [
+   [
+    "blood red",
+    "#8e2a22"
+   ],
+   [
+    "platinum",
+    "#e6e2d2"
+   ],
+   [
+    "woad blue",
+    "#3a5a8a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The White Bear of the Hall",
+  "member": "huscarls",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 240,
+  "build": "bara",
+  "body": "a giant bara build: a vast chest, a thick waist, arms like oak limbs, fair skin crossed with old white scars, platinum hair thick on the chest",
+  "face": "a Nordic face: fair skin, a broad flat nose, a scarred heavy jaw, pale blue eyes, a long platinum beard bound with silver rings, the upper jaw of a white bear skull worn as a helm over his brow",
+  "expression": "a roaring, wrathful glare",
+  "archetype_family": "brute",
+  "twist": "killed a white bear barehanded to earn his place and now wears its skull to every fight",
+  "personality": "loud, crushing, glad of every blow he takes",
+  "clothing_family": "skimpy",
+  "clothes": "a white bear pelt worn as a cloak over his bare chest, a wide iron-studded belt, heavy wool trousers bound with leg-wraps, fur boots",
+  "details": "gold arm rings to the elbow, a necklace of bear claws",
+  "gear": "a huge Dane axe with a black iron blade as broad as a shield, its haft wrapped in white fur, held in both hands",
+  "item": "haft: the axe head",
+  "colors": [
+   [
+    "snow white",
+    "#f1f1ec"
+   ],
+   [
+    "black iron",
+    "#2a2c30"
+   ],
+   [
+    "gold",
+    "#c8902a"
+   ]
+  ],
+  "signature": "the white bear's skull worn as a helm and a Dane axe with a blade as broad as a shield",
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Seax raider",
+  "member": "sea-raiders",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "slavic",
+  "skin": "fair",
+  "height_cm": 184,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a hard chest, a narrow waist, long strong legs, fair skin spattered with pale freckles",
+  "face": "a Slavic face: fair freckled skin, high wide cheekbones, a narrow straight nose, pale green eyes, short ash-blond hair, a short trimmed beard",
+  "expression": "a hungry, feral stare",
+  "archetype_family": "savage",
+  "twist": "climbs the anchor rope of a sleeping ship with a seax in his teeth",
+  "personality": "quick and wild; laughs only when the blood is flowing",
+  "clothing_family": "revealing",
+  "clothes": "a sleeveless sealskin jerkin laced open over a bare chest, a broad belt, tight dark wool trousers, soft sealskin boots",
+  "details": "a blue woad stripe down the chest, a single silver ring in one ear",
+  "gear": "a long single-edged seax in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "frost blue",
+    "#8aa8c0"
+   ],
+   [
+    "sealskin",
+    "#4a4038"
+   ],
+   [
+    "ash blond",
+    "#cfc0a0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "Red Hild of the Longships",
+  "member": "sea-raiders",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 214,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a narrow waist, wide hips, long strong legs, fair skin dusted with freckles",
+  "face": "a Nordic face: fair freckled skin, a sharp straight nose, high cheekbones, narrow green eyes, flame-red hair in many thin braids tied back",
+  "expression": "an imperious, eager sneer",
+  "archetype_family": "fanatic",
+  "twist": "vows each raid to the sea and drowns any of her crew who come back without blood on their axe",
+  "personality": "fierce, fast, merciless to the slow",
+  "clothing_family": "revealing",
+  "clothes": "a fitted black leather corset laced over a short-sleeved blood-red linen shirt, a short mail skirt over fitted black wool shorts to mid-thigh, tall black boots",
+  "details": "a raven-feather cloak clasped at one shoulder, gold rings of robbed jarls braided into her hair",
+  "gear": "a short bearded hand axe with a silver-inlaid head in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "flame red",
+    "#c8402a"
+   ],
+   [
+    "black",
+    "#1c1c20"
+   ],
+   [
+    "snow white",
+    "#f1f1ec"
+   ]
+  ],
+  "signature": "a cloak of black raven feathers, and her hair braided with the gold rings of the jarls she has robbed",
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Shieldmaiden swordswoman",
+  "member": "shieldmaidens",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "slavic",
+  "skin": "fair",
+  "height_cm": 174,
+  "build": "voluptuous",
+  "body": "a voluptuous build: a large bust, a soft waist, wide hips and full thighs, fair rosy skin",
+  "face": "a Slavic face: fair rosy skin, wide high cheekbones, a small straight nose, cool grey eyes under heavy lids, strawberry-blond hair in a long single braid",
+  "expression": "a cold, calculating stare",
+  "archetype_family": "glutton for power",
+  "twist": "counts every kill as a step toward a jarl's seat of her own",
+  "personality": "ambitious, cool, takes the credit for every win",
+  "clothing_family": "military",
+  "clothes": "a slate-blue wool kaftan cut close and belted with a silver-studded belt, the front of the kaftan fully covering the bust, fitted dark trousers, tall red leather boots",
+  "details": "a fur-trimmed cap, a silver torque at her throat",
+  "gear": "a broad double-edged sword with a lobed silver pommel in her right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "slate",
+    "#4a5560"
+   ],
+   [
+    "strawberry blond",
+    "#d8a080"
+   ],
+   [
+    "red leather",
+    "#9a3a2a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "Thorgrim the Jarl's Sword",
+  "member": "huscarls",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 226,
+  "build": "hunk",
+  "body": "a tall hunk build: broad shoulders, a deep chest, heavy arms, a narrow waist, fair skin",
+  "face": "a Nordic face: fair skin, a straight nose, a square jaw, pale blue eyes, a close ice-blond beard, ice-blond hair swept back to the shoulders",
+  "expression": "a proud, brutal sneer",
+  "archetype_family": "brute",
+  "twist": "settles every quarrel in the Jarl's hall with one blow, then asks what the quarrel was",
+  "personality": "proud, heavy-handed, sure of every swing",
+  "clothing_family": "armored",
+  "clothes": "a coat of silver-gilt scale over long mail, a short slate cloak, an open-faced helm with silver brows, armoured boots",
+  "details": "a silver neck ring as thick as a thumb, a gilt brooch shaped as crossed axes",
+  "gear": "a long broad sword with a silver-wire grip in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "silver gilt",
+    "#c8c0a0"
+   ],
+   [
+    "slate",
+    "#4a5560"
+   ],
+   [
+    "ice blue",
+    "#a8c8e0"
+   ]
+  ],
+  "signature": "a coat of silver-gilt scale, the Jarl's own gift, that no other huscarl wears",
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Sea-wall arbalester",
+  "member": "sea-raiders",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 172,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, strong arms, fair wind-burned skin",
+  "face": "a Nordic face: fair wind-burned skin, a narrow nose, deep-set pale blue eyes, a hard mouth, ash-blonde hair cut to the jaw",
+  "expression": "a cold, patient squint down the bolt",
+  "archetype_family": "butcher",
+  "twist": "nails boarding crews to their own mast, one bolt at a time",
+  "personality": "slow, careful, unhurried even when the deck burns",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a hooded sealskin coat belted tight over a grey wool dress to the knee, thick wool leggings, sealskin boots",
+  "details": "a whalebone bolt case at her hip, a tally of notches on its lid",
+  "gear": "a long arbalest of whalebone and iron with a winding crank, its stock carved as a sea serpent, held in both hands",
+  "item": "launcher (crossbow)",
+  "colors": [
+   [
+    "sealskin",
+    "#5a4a3e"
+   ],
+   [
+    "frost blue",
+    "#8aa8c0"
+   ],
+   [
+    "whalebone",
+    "#e8e0d0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "Old Varg of the Sea-Wall",
+  "member": "sea-raiders",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "slavic",
+  "skin": "ruddy",
+  "height_cm": 228,
+  "build": "mature",
+  "body": "a tall mature build: broad bony shoulders, a lean hard chest, long sinewy arms, ruddy weathered skin",
+  "face": "a Slavic face: ruddy weathered skin, a hooked nose, deep lines round narrow grey eyes, one eye clouded, a long white moustache, a shaved scalp with a white topknot",
+  "expression": "a cold, imperious squint",
+  "archetype_family": "tyrant",
+  "twist": "rules the sea-wall from its highest tower and shoots any of his own men who run",
+  "personality": "harsh, sparing with words, never misses twice",
+  "clothing_family": "military",
+  "clothes": "a long slate-blue wool kaftan with silver frogging buttoned to the throat, a wide moss-green sash, loose grey trousers, tall black boots",
+  "details": "a silver ring for each ship he has sunk on a cord at his belt",
+  "gear": "a huge whalebone arbalest as long as he is tall, with an iron winding crank and a sea-serpent stock, held braced in both hands",
+  "item": "launcher (crossbow)",
+  "colors": [
+   [
+    "slate",
+    "#4a5560"
+   ],
+   [
+    "moss green",
+    "#5a6a3a"
+   ],
+   [
+    "silver",
+    "#c0c4c8"
+   ]
+  ],
+  "signature": "the great arbalest of the sea-wall, as long as a man, that has sunk eleven ships",
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Horn-bow beast-warden",
+  "member": "beast-wardens",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "slavic",
+  "skin": "fair",
+  "height_cm": 183,
+  "build": "musclegut",
+  "body": "a musclegut build: a thick chest, heavy arms, a round hard belly, fair skin",
+  "face": "a Slavic face: fair skin, broad cheekbones, a snub nose, small green eyes, a bushy copper-brown beard, a shaved head",
+  "expression": "a fanatic's fixed, narrow-eyed stare",
+  "archetype_family": "zealot",
+  "twist": "feeds the Jarl's bears with the men he shoots and calls it an honour to both",
+  "personality": "devout to the Jarl, quick to shoot, slow to talk",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a belted brown wool tunic to mid-thigh, a fur vest, loose trousers tucked into fur boots, a hide bracer on the left forearm",
+  "details": "bear-claw scars down one cheek, a horn whistle on a cord",
+  "gear": "a short recurved bow of horn and sinew, a hip quiver of grey-fletched arrows",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "bear brown",
+    "#6a4e36"
+   ],
+   [
+    "copper brown",
+    "#9a5a30"
+   ],
+   [
+    "grey fletch",
+    "#9aa0a4"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "Ulfrik Hundred-Arrows",
+  "member": "sea-raiders",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 232,
+  "build": "bara",
+  "body": "a towering bara build: a massive chest, huge shoulders and arms, a thick waist, fair skin with copper hair on the chest",
+  "face": "a Nordic face: fair skin, a broad broken nose, a heavy jaw, fierce blue eyes, a wild flame-red beard, flame-red hair tied in a high knot",
+  "expression": "a booming, savage roar of a laugh",
+  "archetype_family": "brute",
+  "twist": "shoots from the prow with arrows held in his teeth and fingers, three on the string at once",
+  "personality": "loud, wasteful, delighted by every hit",
+  "clothing_family": "skimpy",
+  "clothes": "a sealskin cloak over his bare chest, crossed leather belts, loose red wool trousers bound with leg-wraps, fur boots",
+  "details": "a ring of blue woad round each eye, iron arm rings",
+  "gear": "a big recurved bow of elk horn and black iron, a huge back quiver bristling with red-fletched arrows",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "flame red",
+    "#c04428"
+   ],
+   [
+    "sealskin",
+    "#4a4038"
+   ],
+   [
+    "frost blue",
+    "#8aa8c0"
+   ]
+  ],
+  "signature": "a great elk-horn bow banded with black iron that two men cannot string",
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Harpoon raider",
+  "member": "sea-raiders",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 186,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a hard chest and belly, strong arms, fair sun-reddened skin",
+  "face": "a Nordic face: fair sun-reddened skin, a straight nose, a cleft chin, pale grey eyes, a short platinum beard, long platinum hair tied back",
+  "expression": "a fervent, hard-eyed glare",
+  "archetype_family": "zealot",
+  "twist": "hunted whales before men and still marks each kill with a notch on the harpoon's shaft",
+  "personality": "calm, sure-handed, utterly loyal to his ship",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a close-fitting oiled sealskin tunic, a wide belt, fitted sealskin trousers, soft boots",
+  "details": "a whale-tooth pendant, rope burns on both palms",
+  "gear": "a bundle of short iron-barbed whaling harpoons in a quiver on his back, one raised in his right hand",
+  "item": "thrown (harpoon)",
+  "colors": [
+   [
+    "sea green",
+    "#2e6a5e"
+   ],
+   [
+    "oiled sealskin",
+    "#3a3430"
+   ],
+   [
+    "platinum",
+    "#e4e0d0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "Grima Whale-Killer",
+  "member": "shieldmaidens",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "slavic",
+  "skin": "fair",
+  "height_cm": 222,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a large bust, broad strong shoulders, wide hips, heavy thighs, fair skin",
+  "face": "a Slavic face: fair skin, wide cheekbones, a broad nose, cold grey eyes, a scar through one brow, copper-red hair in two thick braids",
+  "expression": "a cruel, triumphant glare",
+  "archetype_family": "butcher",
+  "twist": "hauls the men she harpoons in on the rope and finishes them on the deck",
+  "personality": "strong, grim, never wastes a throw",
+  "clothing_family": "armored",
+  "clothes": "a riveted iron breastplate over a padded blood-red tunic, a mail skirt over fitted grey wool trousers, iron greaves, fur boots",
+  "details": "a rope coil of braided walrus hide at her hip, whale teeth sewn on her belt",
+  "gear": "a long iron whaling harpoon as tall as she is raised in her right hand, its walrus-hide rope coiled at her hip",
+  "item": "thrown (harpoon on a rope)",
+  "colors": [
+   [
+    "blood red",
+    "#8e2a22"
+   ],
+   [
+    "copper",
+    "#c06838"
+   ],
+   [
+    "iron",
+    "#5c6068"
+   ]
+  ],
+  "signature": "the old whale harpoon of her clan, as tall as she is, on a coil of walrus-hide rope",
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Seal-oil firepot thrower",
+  "member": "rune-callers",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "slavic",
+  "skin": "fair",
+  "height_cm": 170,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, round hips, fair skin with soot on the hands",
+  "face": "a Slavic face: fair skin, wide cheekbones, a soft upturned nose, sharp green eyes, copper-red hair under a wool headscarf tied at the nape",
+  "expression": "an intent, zealous glare",
+  "archetype_family": "fanatic",
+  "twist": "boils seal oil and pitch in the Jarl's kitchens and swears the burning is holy",
+  "personality": "fervent, steady-handed, never flinches from heat",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long-sleeved linen shirt under a laced brown wool bodice, a knee-length wool skirt over thick leggings, a leather apron, felt boots",
+  "details": "soot handprints on the apron, a bone pendant carved with crossed axes",
+  "gear": "a satchel of round clay firepots sealed with pitch at her hip, one firepot held up in her right hand",
+  "item": "thrown (clay firepot)",
+  "colors": [
+   [
+    "bear brown",
+    "#6a4e36"
+   ],
+   [
+    "copper red",
+    "#b8502a"
+   ],
+   [
+    "linen",
+    "#e8e0c8"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "Mother Mjodr the Brewer",
+  "member": "rune-callers",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 210,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a large bust, a full waist, wide hips, strong arms, fair rosy skin",
+  "face": "a Nordic face: fair rosy skin, high cheekbones, a long straight nose, pale blue eyes, thick strawberry-blonde hair piled high and pinned with bone",
+  "expression": "a savage, gloating grin",
+  "archetype_family": "savage",
+  "twist": "brews the berserk-mead that sends the huscarls mad and drinks a horn of it before every fight",
+  "personality": "wild, generous to her own, merciless to everyone else",
+  "clothing_family": "costume",
+  "clothes": "a long-sleeved white linen dress under a slate apron-dress pinned with two great oval brooches, a fur-trimmed cloak, felt boots",
+  "details": "a chain of keys and drinking horns between the brooches",
+  "gear": "a bandolier of wax-sealed drinking horns across her chest and one horn held up in her right hand to throw",
+  "item": "thrown (sealed horn)",
+  "colors": [
+   [
+    "slate",
+    "#4a5560"
+   ],
+   [
+    "white",
+    "#f4f2ea"
+   ],
+   [
+    "mead gold",
+    "#c89a3a"
+   ]
+  ],
+  "signature": "two great oval brooches of gold and a bandolier of berserk-mead horns no common is trusted with",
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Bone-casting seeress",
+  "member": "rune-callers",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "nordic",
+  "skin": "pale",
+  "height_cm": 176,
+  "build": "slender",
+  "body": "a tall slender build: long limbs, a narrow waist, small hips, pale skin",
+  "face": "a Nordic face: pale skin, a long fine nose, hollow cheeks, colourless grey eyes, white-blonde hair loose to the waist",
+  "expression": "a cold, unblinking stare",
+  "archetype_family": "savage",
+  "twist": "throws carved bones on the snow before every raid and kills whoever the bones name",
+  "personality": "distant, unsettling, sudden",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long dark-blue wool cloak over a white linen dress belted with a cord, a hood of white fox fur, soft boots",
+  "details": "a necklace of green glass beads, blue tattooed dots on her chin",
+  "gear": "a handful of carved bone rune-sticks held in her open left hand, a short staff of whalebone in her right",
+  "item": "focus (rune bones) · casts from the open hand",
+  "colors": [
+   [
+    "snow white",
+    "#f1f1ec"
+   ],
+   [
+    "night blue",
+    "#22305a"
+   ],
+   [
+    "glass green",
+    "#3a8a60"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "Hrafna Who Reads the Bones",
+  "member": "rune-callers",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "slavic",
+  "skin": "pale",
+  "height_cm": 214,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a narrow waist, rounded hips, pale skin",
+  "face": "a Slavic face: pale skin, wide high cheekbones, full lips, pale violet-grey eyes, silver-white hair in two long braids wound with black thread",
+  "expression": "a scheming, knowing stare",
+  "archetype_family": "schemer",
+  "twist": "whispers the bones' meaning to the Jarl and has never once read them against her own wishes",
+  "personality": "soft-voiced, patient, always three moves ahead",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a long close-fitted black wool gown with white fur at the hem and cuffs, a slate cloak pinned with a silver brooch, soft boots",
+  "details": "a veil of tiny silver chains hanging from her brow, a cord of bones at her belt",
+  "gear": "a tall staff of whale bone hung with a net of carved rune-bones, held upright in her right hand",
+  "item": "focus (staff) · casts from the hanging bones",
+  "colors": [
+   [
+    "black",
+    "#1a1a1e"
+   ],
+   [
+    "silver",
+    "#c0c4c8"
+   ],
+   [
+    "slate",
+    "#4a5560"
+   ]
+  ],
+  "signature": "a veil of fine silver chain and a staff of whale bone hung with a hundred rune-bones",
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Rune-chain carver",
+  "member": "rune-callers",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "nordic",
+  "skin": "fair ruddy",
+  "height_cm": 186,
+  "build": "mature",
+  "body": "a mature build: broad bony shoulders, a hard lean chest, long ropy arms, fair ruddy skin",
+  "face": "a Nordic face: fair ruddy skin, a long hooked nose, deep-set pale blue eyes, a long grey-blond beard bound in three rings, grey-blond hair to the shoulders",
+  "expression": "a grim, merciless glare",
+  "archetype_family": "butcher",
+  "twist": "carves a man's name on a stone and swings it until the man is dead",
+  "personality": "methodical, tireless, cold to pleading",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long belted grey wool coat to the knee over a dark tunic, a fur mantle, wool trousers and leg-wraps, soft boots",
+  "details": "a carving knife and chisels on his belt, rune marks carved into his bracers",
+  "gear": "a long iron chain hung with five carved rune-stones, gripped in both hands",
+  "item": "focus (rune chain) · casts from the swinging stones",
+  "colors": [
+   [
+    "grey wool",
+    "#7a7e80"
+   ],
+   [
+    "bear brown",
+    "#6a4e36"
+   ],
+   [
+    "rune red",
+    "#a8382a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "Frost-Tongue Ragna",
+  "member": "rune-callers",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "nordic",
+  "skin": "pale",
+  "height_cm": 216,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a large bust, a full waist, wide hips, pale skin with blue-tinged lips",
+  "face": "a Nordic face: pale skin, broad high cheekbones, a straight nose, icy pale-blue eyes, platinum hair standing loose and long",
+  "expression": "a fanatic, wrathful stare",
+  "archetype_family": "fanatic",
+  "twist": "walked out into a blizzard for three days and came back speaking only in curses",
+  "personality": "possessed, cold, unbending",
+  "clothing_family": "revealing",
+  "clothes": "a white fur mantle over a fitted frost-blue wool bodice laced to the bust, a long split wool skirt over fitted white wool leggings, white fur boots",
+  "details": "frost-blue woad spirals on her arms, a crown of iron spikes",
+  "gear": "a great curved whale rib carved with runes, held upright as a staff, hung with clear ice-crystals",
+  "item": "focus (whale rib) · casts from the crystals",
+  "colors": [
+   [
+    "frost blue",
+    "#8aa8c0"
+   ],
+   [
+    "snow white",
+    "#f1f1ec"
+   ],
+   [
+    "ice",
+    "#c8e4f0"
+   ]
+  ],
+  "signature": "a crown of iron spikes and a whole carved whale rib as her staff",
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Rune-spear caller",
+  "member": "rune-callers",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "slavic",
+  "skin": "fair",
+  "height_cm": 185,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a hard chest, a narrow waist, fair skin marked with black rune tattoos",
+  "face": "a Slavic face: fair skin, high cheekbones, a sharp nose, pale green eyes, a black beard cut short, long black hair tied back",
+  "expression": "a feral, hungry stare",
+  "archetype_family": "savage",
+  "twist": "tattoos a rune on his own arm for every man he kills with a word",
+  "personality": "restless, savage, eager",
+  "clothing_family": "revealing",
+  "clothes": "an open bearskin vest over a bare tattooed chest, a wide belt, loose dark trousers bound with leg-wraps, fur boots",
+  "details": "black rune tattoos down both arms, a bone ring through one ear",
+  "gear": "a short spear-staff with a rune-carved iron head, held in his right hand",
+  "item": "focus (spear-staff) · casts from the rune head",
+  "colors": [
+   [
+    "bear brown",
+    "#6a4e36"
+   ],
+   [
+    "black",
+    "#1c1c20"
+   ],
+   [
+    "frost blue",
+    "#8aa8c0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "Bjarni Raven-Staff",
+  "member": "rune-callers",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 226,
+  "build": "lean",
+  "body": "a tall lean build: wiry shoulders, a flat hard chest, long limbs, fair skin",
+  "face": "a Nordic face: fair skin, a long narrow nose, sunken pale grey eyes, a thin ash-blond beard, ash-blond hair to the shoulders, one eye covered by a black patch",
+  "expression": "a cold, zealous glare",
+  "archetype_family": "zealot",
+  "twist": "gave an eye for the runes and demands the same of every student",
+  "personality": "stern, joyless, absolute",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long dark-grey hooded cloak over a black wool tunic to the knee, a belt hung with pouches, dark trousers, soft boots",
+  "details": "a black eye patch, two raven feathers in the hood",
+  "gear": "a long staff of black ash topped by a carved raven skull, held in his right hand",
+  "item": "focus (staff) · casts from the raven skull's beak",
+  "colors": [
+   [
+    "dark grey",
+    "#3a3c40"
+   ],
+   [
+    "ash blond",
+    "#c8b890"
+   ],
+   [
+    "snow white",
+    "#f1f1ec"
+   ]
+  ],
+  "signature": "a staff crowned by a raven skull, the lost eye under the patch",
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Rune-axe huscarl",
+  "member": "huscarls",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 189,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a deep chest, strong arms, a narrow waist, fair skin",
+  "face": "a Nordic face: fair skin, a straight nose, a strong chin, intense blue eyes, a short dark-gold beard, dark-gold hair in a single braid",
+  "expression": "a zealot's burning glare",
+  "archetype_family": "zealot",
+  "twist": "cut his own runes into the axe and swears it hungers when he does",
+  "personality": "grim, devout, eager to prove the runes true",
+  "clothing_family": "armored",
+  "clothes": "a mail shirt over a slate tunic, a leather breastplate, a fur mantle, wool trousers and leg-wraps, iron-toed boots",
+  "details": "rune scars on the backs of both hands, a silver axe pendant",
+  "gear": "a bearded axe with runes cut deep along the blade, in his right hand",
+  "item": "haft: the carved runes glow",
+  "colors": [
+   [
+    "slate",
+    "#4a5560"
+   ],
+   [
+    "dark gold",
+    "#a8883a"
+   ],
+   [
+    "frost blue",
+    "#8aa8c0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "Sigrun Frostbrand",
+  "member": "shieldmaidens",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 222,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a narrow waist, rounded hips, strong arms, fair skin",
+  "face": "a Nordic face: fair skin, high cheekbones, a sharp nose, pale ice-blue eyes, platinum hair cropped short on one side and long on the other",
+  "expression": "a proud, hungry sneer",
+  "archetype_family": "glutton for power",
+  "twist": "took the rune-axe from the hand of her dying jarl and means to take his seat with it",
+  "personality": "cold, ambitious, merciless to rivals",
+  "clothing_family": "armored",
+  "clothes": "a white-enamelled breastplate shaped to her bust over mail, a slate fur-lined cloak, mail sleeves, a mail skirt over fitted slate trousers, white fur boots",
+  "details": "a silver circlet, frost-white woad bands on her arms",
+  "gear": "a great bearded axe with a long frost-white blade cut with runes, held in both hands",
+  "item": "haft: the carved runes glow",
+  "colors": [
+   [
+    "snow white",
+    "#f1f1ec"
+   ],
+   [
+    "slate",
+    "#4a5560"
+   ],
+   [
+    "steel",
+    "#9aa0a8"
+   ]
+  ],
+  "signature": "the dead jarl's rune-axe with a blade of frost-white steel, and his silver circlet",
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Lur-horn skald",
+  "member": "rune-callers",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "slavic",
+  "skin": "ruddy",
+  "height_cm": 184,
+  "build": "musclegut",
+  "body": "a musclegut build: a broad chest, thick arms, a big hard belly, ruddy skin",
+  "face": "a Slavic face: ruddy skin, round high cheekbones, a broad nose, small hard blue eyes, a huge brown beard, brown hair cropped short",
+  "expression": "a booming, brutal bellow",
+  "archetype_family": "brute",
+  "twist": "blows the lur until the enemy's ears bleed and the huscarls go mad",
+  "personality": "loud, heavy, drunk on noise",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a belted red wool tunic to the knee, a fur cloak pinned at one shoulder, loose trousers and leg-wraps, fur boots",
+  "details": "a drinking horn at his belt, arm rings of twisted bronze",
+  "gear": "a tall curved bronze lur war-horn, held upright in both hands",
+  "item": "focus (horn) · casts from the lur's mouth",
+  "colors": [
+   [
+    "bronze",
+    "#a87a3a"
+   ],
+   [
+    "blood red",
+    "#8e2a22"
+   ],
+   [
+    "fur grey",
+    "#8a8680"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "Eyvind the Mocking Skald",
+  "member": "rune-callers",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 228,
+  "build": "hunk",
+  "body": "a tall hunk build: broad shoulders, a hard chest, a narrow waist, long strong legs, fair skin",
+  "face": "a Nordic face: fair skin, a fine straight nose, a sharp jaw, laughing ice-blue eyes, a neat strawberry-blond beard, strawberry-blond hair braided at the temples",
+  "expression": "a mocking, cruel smile",
+  "archetype_family": "mocking duelist",
+  "twist": "makes a mocking verse about every man he sees fall, and the Jarl laughs at all of them",
+  "personality": "sharp-tongued, vain, cutting",
+  "clothing_family": "costume",
+  "clothes": "a long blue wool coat trimmed with white fur and gold tablet-woven bands, a white linen shirt, fitted red trousers, soft tall boots",
+  "details": "gold arm rings given by three jarls, a silver brooch shaped as a lur",
+  "gear": "a great twice-curved bronze lur as tall as he is, held upright in both hands, hung with gold rings",
+  "item": "focus (horn) · casts from the lur's mouth",
+  "colors": [
+   [
+    "frost blue",
+    "#8aa8c0"
+   ],
+   [
+    "gold",
+    "#d0a040"
+   ],
+   [
+    "red",
+    "#b03028"
+   ]
+  ],
+  "signature": "the Jarl's own war-lur, hung with the gold rings of three jarls",
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Raven-skull hag",
+  "member": "rune-callers",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "slavic",
+  "skin": "pale",
+  "height_cm": 172,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, pale skin",
+  "face": "a Slavic face: pale skin, high sharp cheekbones, a long nose, dark-ringed green eyes, black hair with one white streak, loose to the waist",
+  "expression": "a cold, spiteful sneer",
+  "archetype_family": "hollow puppet",
+  "twist": "speaks only with the voice of the raven skull and has forgotten her own name",
+  "personality": "empty, eerie, obeys the skull",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a close-fitted black wool dress with long sleeves, a laced grey bodice over it, a feathered black cloak, soft boots",
+  "details": "black feathers knotted into her hair, bone needles pinned at her collar",
+  "gear": "a raven skull on a long cord held up in her left hand and a long bone needle in her right",
+  "item": "focus (raven skull) · casts from the skull",
+  "colors": [
+   [
+    "black",
+    "#18181c"
+   ],
+   [
+    "raven blue",
+    "#2a3a58"
+   ],
+   [
+    "bone",
+    "#e0d8c4"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "Mother Frost of the Curse-Pole",
+  "member": "rune-callers",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "nordic",
+  "skin": "pale",
+  "height_cm": 210,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a large bust, a soft waist, wide hips, pale skin",
+  "face": "a Nordic face: pale skin, broad cheekbones, a long straight nose, colourless pale eyes, long ice-white hair under a hood of white fur",
+  "expression": "a terrible, gloating stare",
+  "archetype_family": "butcher",
+  "twist": "raises a curse-pole outside every hall that defies the Jarl, and no one in it lives through winter",
+  "personality": "patient, cruel, thorough",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a long white wool gown close to the body, a white fur hood and mantle, a wide black belt hung with bones, white fur boots",
+  "details": "black frost-bitten fingertips, a necklace of small skulls",
+  "gear": "a tall curse-pole of black wood topped with a horse skull, held upright in her right hand",
+  "item": "focus (curse-pole) · casts from the horse skull",
+  "colors": [
+   [
+    "snow white",
+    "#f1f1ec"
+   ],
+   [
+    "black",
+    "#1c1c20"
+   ],
+   [
+    "bone",
+    "#d8d0bc"
+   ]
+  ],
+  "signature": "the curse-pole with its horse skull, which no common dares touch",
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Oath-sworn shieldmaiden",
+  "member": "shieldmaidens",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 176,
+  "build": "athletic",
+  "body": "an athletic build: strong shoulders, a firm bust, a hard waist, muscular legs, fair skin",
+  "face": "a Nordic face: fair skin, high cheekbones, a straight nose, a firm jaw, stern grey eyes, copper hair in a tight braid over one shoulder",
+  "expression": "a stern, domineering glare over the shield",
+  "archetype_family": "tyrant",
+  "twist": "leads a shield-wall of younger maidens and beats any who step back",
+  "personality": "hard, commanding, tolerates no fear",
+  "clothing_family": "armored",
+  "clothes": "a mail byrnie over a padded forest-green tunic, a slate tabard with crossed white axes, an iron helm with a nose guard, fitted wool trousers, iron greaves",
+  "details": "a silver oath ring on her sword arm, a scar across one cheek",
+  "gear": "a round shield painted white with slate crossed axes on her left arm and a winged spear in her right hand",
+  "item": "shield + point",
+  "colors": [
+   [
+    "snow white",
+    "#f1f1ec"
+   ],
+   [
+    "forest green",
+    "#3a5a3a"
+   ],
+   [
+    "copper",
+    "#b0602e"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Jarl's Right Hand",
+  "member": "huscarls",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "slavic",
+  "skin": "fair",
+  "height_cm": 228,
+  "build": "bara",
+  "body": "a huge bara build: a massive chest and shoulders, a thick waist, heavy arms, fair skin",
+  "face": "a Slavic face: fair skin, wide high cheekbones, a broad nose, heavy-lidded grey eyes, a long black beard braided with silver wire, black hair under a tall pointed helm",
+  "expression": "a wrathful, imperious glare",
+  "archetype_family": "brute",
+  "twist": "has carried the Jarl's banner into nine wars and broken the head of every man who reached for it",
+  "personality": "crushing, proud, blunt as a hammer",
+  "clothing_family": "armored",
+  "clothes": "a coat of black lamellar plates over mail, a slate cloak with a white fur collar, a tall pointed steel helm with a mail aventail, armoured boots",
+  "details": "a silver crossed-axe badge on the helm, a belt of silver plaques",
+  "gear": "a huge round iron shield bossed with silver on his left arm and a long-hafted bearded axe in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "black lamellar",
+    "#26282c"
+   ],
+   [
+    "silver",
+    "#c0c4c8"
+   ],
+   [
+    "slate",
+    "#4a5560"
+   ]
+  ],
+  "signature": "the Jarl's silver-bossed iron shield, which only the Right Hand may carry",
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Wolverine warden",
+  "member": "beast-wardens",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "nordic",
+  "skin": "fair ruddy",
+  "height_cm": 186,
+  "build": "bear",
+  "body": "a bear build: a thick barrel chest and belly, heavy shoulders and arms, fair ruddy skin, a thick pelt of red-gold chest hair",
+  "face": "a Nordic face: fair ruddy skin, a broad flat nose, small fierce blue eyes, a thick red-gold beard, red-gold hair shaggy to the shoulders",
+  "expression": "a greedy, hungry stare",
+  "archetype_family": "glutton for power",
+  "twist": "feeds the wolverine from his own plate and means to be the Jarl's master of beasts",
+  "personality": "grasping, rough, jealous of anyone the beasts like",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a thick hide jerkin over a brown wool tunic, a grey fur mantle, heavy trousers and leg-wraps, fur boots",
+  "details": "claw scars on both forearms, a ring of keys to the beast pens",
+  "gear": "a short iron-tipped goad in his right hand; at his feet a knee-high black-and-brown wolverine on a heavy chain held in his left fist",
+  "item": "companion (wolverine) + point",
+  "colors": [
+   [
+    "bear brown",
+    "#6a4e36"
+   ],
+   [
+    "red gold",
+    "#c88848"
+   ],
+   [
+    "iron",
+    "#5c6068"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Northern Jarldom",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "Astrid of the Bear-Pens",
+  "member": "beast-wardens",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "slavic",
+  "skin": "fair",
+  "height_cm": 220,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a large bust, a full waist, wide hips, strong arms, fair skin",
+  "face": "a Slavic face: fair skin, wide cheekbones, a broad straight nose, cold blue eyes, ash-blonde hair in a crown of braids under a fur cap",
+  "expression": "a fervent, imperious stare",
+  "archetype_family": "zealot",
+  "twist": "believes the white bear carries the Jarl's luck and would feed it any number of men to keep it fat",
+  "personality": "devout, protective of the bear, cold to people",
+  "clothing_family": "military",
+  "clothes": "a long slate wool kaftan with white fur cuffs and silver buttons, a broad plum-red sash, fitted grey trousers, tall white fur boots",
+  "details": "a fur cap with a silver crossed-axe badge, bear-tooth earrings",
+  "gear": "a long iron goad in her right hand; standing at her side a huge white snow bear as tall as her shoulder, in an iron-plated harness",
+  "item": "companion (snow bear) + point",
+  "colors": [
+   [
+    "slate",
+    "#4a5560"
+   ],
+   [
+    "white fur",
+    "#f0ece4"
+   ],
+   [
+    "plum red",
+    "#6a2a4a"
+   ]
+  ],
+  "signature": "the Jarl's white snow bear in an iron-plated harness, the beast no common could hold",
+  "change": ""
+ }
+]

@@ -1,0 +1,40 @@
+[
+ {
+  "type": "Elven Woods",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Treetop warden",
+  "member": "wardens",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 188,
+  "build": "lean",
+  "body": "a lean build: wiry shoulders and arms, a narrow waist, pale skin",
+  "face": "a sharp elven face: long pointed ears, pale skin, narrow silver-green eyes, high cheekbones, long straight silver hair tied back at the nape",
+  "expression": "a cold, unblinking stare down the arrow",
+  "archetype_family": "sadist",
+  "twist": "shoots woodcutters through the hand first, and through the heart only if they come back",
+  "personality": "patient, aloof, merciless",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted moss-green leather jerkin laced to the throat over a white linen shirt, a short leaf-green hooded cloak, fitted grey-green breeches, soft knee-high boots",
+  "details": "a silver leaf clasp at the cloak, thin green leaf tattoos along the jaw",
+  "gear": "a white-wood longbow, and a quiver of green-fletched arrows at his right hip",
+  "item": "launcher (bow) · shoots from the bow",
+  "colors": [
+   [
+    "leaf green",
+    "#3f6b3a"
+   ],
+   [
+    "birch white",
+    "#e9ece4"
+   ],
+   [
+    "silver",
+    "#b8bcc0"
+   ]
+  ],
+  "change": ""
+ }
+]

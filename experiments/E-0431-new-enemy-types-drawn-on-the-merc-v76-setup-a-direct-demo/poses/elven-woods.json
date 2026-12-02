@@ -1,0 +1,21 @@
+[
+ {
+  "name": "Treetop warden",
+  "rank": "normal",
+  "archetype": "Sniper",
+  "held": [
+   "longbow"
+  ],
+  "poses": {
+   "idle": "feet apart in a light stance, the longbow held upright in his left hand before him, an arrow in his right hand, the quiver at his hip, a cold stare",
+   "hurt": "stumbling back onto his left foot, the longbow tilted in his left hand, the right arm thrown up, the eyes narrowed, a sharp hiss through the teeth",
+   "cry": "feet apart, the longbow held upright in his left fist, the right hand pointing to the right at head height, the mouth open in a cold ringing call",
+   "kneel": "down on his right knee, leaning on the longbow planted upright beside him, the right hand on the quiver at his hip, glaring right",
+   "windup": "down on his left knee, the longbow held upright before him in his left hand, an arrow nocked and the string drawn back to his cheek, the eyes narrowed right",
+   "attack": "kneeling on his left knee, the longbow held out to the right at full stretch in his left hand, the string just released, the arrow just leaving it",
+   "corpse": "crumpled dead on his side in a narrow heap, the legs folded, one arm limp over the quiver, the eyes blank, the longbow lying along his body",
+   "castWindup": "standing, feet apart, the longbow held upright before him in his left hand, three arrows fanned between the fingers of his right, the eyes half closed",
+   "cast": "feet braced apart, the longbow tilted up to the right in his left hand, the string just loosed, three arrows leaving it together, aimed high to the right"
+  }
+ }
+]

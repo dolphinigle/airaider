@@ -1,0 +1,162 @@
+---
+id: E-0431
+title: New enemy types drawn on the merc v76 setup: a direct demo
+date: 2026-12-02
+status: running           # planned | running | done | abandoned
+type: lab                 # sim | playtest | lab | judge | research
+question: How do the new enemy types (D-1218) look drawn on the merc v76 setup (D-1214), and is that the setup for their 208 normal sheets?
+verdict:                  # one line, filled in when done: the answer
+decisions: [D-1218, D-1219]             # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+The designer (D-1103 point 878): "for generation, can you demo first with the newer merc setup how it looks like?" Before the 13 new types' 208 normal sheets (D-1218), a few new-type enemies are drawn direct on the merc v76 setup (D-1214: separators only, stand-ins at one scale with a standing hair top at 75% of the cell, short effects, the idle read) and shown beside today's enemy sheets (E-0403). If the v76 rules carry to the enemy layout cleanly (cells clear, one scale, short effects), the full run uses them; if not, the run stays on E-0403's setup.
+
+## Setup
+
+Four normal enemies, one per new type: Northern Jarldom Guardian, Elven Woods Sniper, Orc Horde Heavyweight and Celestials Paladin. Each has a table row and poses written to E-0403's brief. The enemy cell layout of E-0393/E-0401 (cut-foe-sheets.py layout "E-0393") is rebuilt as one template on the v76 rules. The enemy sheet prompt gets the v76 lines. The sheet is drawn alone, with no splash reference (normal enemies have no splash).
+
+Files, all in this folder:
+- **The rows.** `quotas-new.json` holds the four types' faction data. `table/<slug>.json` and `poses/<slug>.json` hold one row each, in E-0403's format.
+- **The checkers.** `check.mjs` is E-0403's check.mjs adapted to partial tables. Every per-row rule runs. The full-set rules (32 rows, members used, mains on bosses) are skipped. Twists and persona families are compared across E-0403's 22 tables plus these four. `pose-check.mjs` is E-0403's copy, with E-0403's 704 attack lines loaded so that no attack repeats one of them. Both print ok on all four rows.
+- **The template.** `make-foe-template.py` writes `templates/t-foe-v76.png` (640 x 504, half size) and its measurements in `templates/t-foe-v76.json`. It is E-0429 make-sep2-template.py VARIANT v76 on the enemy layout, with E-0211's lib-v1 stand-ins loaded the same way.
+  - The sheet is 1280 x 1008. Cells are 332 px tall with 6 px separators. Columns are 315, 315, 316 and 316 px. The wide cell is 638 px.
+  - Separators: x 315 and 636 run top to bottom, and x 958 runs through the top row only. y 332 and 670 run edge to edge. There is no border.
+  - Measured on the template:
+    - Every stand-in's feet are on its cell bottom (0 px).
+    - Standing stand-ins' hair tops are at 74.7-75.0% of the cell.
+    - Stand-ins are 54-95 px clear of the cell sides and 75-129 px below the cell top.
+    - The burst (an 8-point star, radius 24 px) is at the fist of both wide stand-ins. It ends 164 px inside the cell's right edge.
+- **The prompt.** `sheet.mjs` builds it from E-0403 run.mjs's specOf/promptOf, which runs E-0401's sheetPrompt. It swaps six lines for E-0429 sepsheet.mjs's v76 wording adapted to the enemy layout: template, layout, frames, size, effects and background. "box" becomes "cell". Then come the audit fixes in `prompt-fixes.json`. The final prompts are `prompts/<slug>.txt`: 1,202-1,356 words, the Background line last.
+  - The draw: images/edits with the template and E-0393's style strip, gpt-image-2.5-sunburst, medium, 1280x1008, background transparent, direct, no re-rolls. The cost goes to `cost.json` (sepsheet.mjs's price formula). The budget stop is at $0.60.
+- **The zero-context audit (D-1214).** Each round sent four fresh Opus readers, one per prompt. Each was told to read only that one file and list contradictions, unclear and misleading lines. There were four rounds: 36, then 31, then 28, then 22 findings. Each round's fixes were made at the source, mostly by deleting words.
+  - **Fixed in the shared lines:**
+    - "the empty sprite sheet" (it holds stand-ins)
+    - "outside the damaged and defeated cells" against "torn only in the damaged cell"
+    - "past the end of its swing"
+    - the thrown-rock clause
+    - the cast clause "casting hand, mouth or focus thrust forward"
+    - "the same face as every other cell", now "the same person", as in v76
+    - "the attack and cast cells" for the narrow wind-ups, now "the wide cells"
+    - "the body in the same spot", now "the back foot", against the attack's step
+    - the long-weapon rule: no longer "close to the body"; it is dropped on the shieldmaiden, who carries none
+    - "Every face", now "Every living face"
+    - "a big head about a quarter of the standing height" against "3.5 heads tall" (people rows)
+    - the monster hurt list naming skin, bark and scales on armour
+    - the generic adult line's "They", now he or she
+  - **Fixed in the rows:**
+    - the jarl's name lower-cased mid-sentence
+    - a look missing its full stop
+    - corpses lying wider than the cell or face down
+    - the elf's bow "as tall as he is"
+    - the knight's "with no person inside it" (it would draw hollow)
+    - "long" spear, "tall" shield and "tall" figure against chunky proportions
+    - the mask lifted off
+    - the shield covering a face or a kneeling body
+    - near-identical wind-ups
+    - the "host-knight" name
+  - **Left, with reasons.** These are designer-set or measured lines that E-0429 also left:
+    - the hurt rule's generic garment branches (E-0354/E-0393)
+    - the mini style's "broad body" and "(muscles, curves)"
+    - "Every layer the outfit names is drawn in full and opaque" (the covers rule)
+    - "every hem ... a clean, smooth, unbroken line"
+    - "cast" as the second move's name (E-0393's layout)
+    - a corpse "no wider than the figure standing" with a long weapon beside it (E-0393's corpse line)
+  - The last round's remaining findings are all of this kind, or pose details (the orc's two wind-ups still read alike).
+- **The checks.** `cut.py` cuts by the drawn cyan lines matched to the template's within 40 px. It uses E-0429 sep3.py's masks, bands, edges and ok. A touch is more than 3 px of figure on a cell's outer 2 px, with feet on the bottom allowed. `checks/<slug>.json` holds the results.
+  - One Haiku read per sheet (claude-haiku-5-5 through the CLI, the haiku-sep3-read.py call): image 1 is the sheet on mid-grey; image 2 is the idle cell on E-0429 free.py's ruler. It asks the sep3 layout questions plus scale, effects, corpse and wide moves, and the D-1214 idle head and feet read. Verbatim answers are in `raw/reads/<slug>-haiku.json`.
+  - The cut frames are scaled by that read to each row's height_cm at 2.2773 px a cm.
+- **The page.** `page.py` writes `page/index.html`: a self-contained 3.6 MB file with 13 inlined webp images. Each new sheet appears as drawn, with its ten frames. Beside it is the nearest E-0403 sheet of the same archetype, from `/home/irvan/airaider-assets/foes/arch` at the same px per cm. The page also carries the numbers, Haiku's answers, the cost and Claude's choices (`page-notes.json`).
+  - Checked headless in light and dark: 13 of 13 images loaded, no horizontal scroll. One Haiku read of both screenshots: text readable in both, images showing, nothing broken (`raw/reads/page-haiku.json`).
+- `raw/` is gitignored (`experiments/*/raw/`). Claude did not look at any image. Every visual note below is Haiku's or a code measurement.
+
+**Claude's choices (no record or designer ruling fixed these):**
+- **The four rows:**
+  - A Nordic shieldmaiden (voluptuous, 186 cm, "fanatic")
+  - An elf longbowman (lean, 188 cm, "sadist")
+  - An orc maul-bruiser (musclegut, 205 cm, "butcher")
+  - A masked winged heaven-knight (210 cm, "relentless sentinel")
+  - For each: the members, twists, outfits, colours and items.
+- **The faction data** in quotas-new.json: members, palettes from factions.ts's banner colours, cast colours and body leanings. E-0403 has none for the new types.
+- **The Celestials Paladin is a monster** (`people: false`): faceless armour with a blank gold mask, so it has no face or gender. Its halo is a flat gold ring fixed behind the head, not a glow.
+- **The template geometry:**
+  - The sheet is 1280 x 1008 (the merc size of D-1214), not E-0403's 1280 x 1024.
+  - The column widths are 315/315/316/316.
+  - The wide stand-ins are centred at 40% of the cell, so the body is in the left half.
+  - The burst is on both wide cells, not only on the attack.
+- **The stand-in for each enemy cell, from E-0211's library:**
+  - idle A0 and idle B A1
+  - hurt A6
+  - cry A5 (standing, arms folded)
+  - kneel B0 (one knee)
+  - wind-up A12 and attack A13
+  - corpse B6 (knocked onto one knee; the library has no lying figure)
+  - cast wind-up B7 (standing)
+  - cast A13
+- **The effects line:** E-0403's "No effects are painted at all" became v76's "at most a short burst just leaving the hand, weapon or focus ... like the stand-in's burst in the wide cells". That way the template's burst and the words agree (point 864).
+- **One Haiku call per sheet** carries both the layout questions and the idle height read (two images).
+- **The comparison sheets:**
+  - Soldiers Guardian
+  - Tribesmen Sniper (an elf)
+  - Greenskins Heavyweight (an orc)
+  - Gargoyles Paladin (a monster)
+- **The audit:** stopped after four rounds; the remaining class is listed above.
+- **The checkers:** `check.mjs` skips the 32-row set rules. `cut.py`'s figure mask also drops cyan-hued fringe pixels at a cell's sides. That fix is below.
+
+## Result
+
+**Cost.** Images $0.1216: four sheets at $0.0297-0.0307 each, 27-32 s each. No refusals and no re-rolls. Haiku reads $0.0110 at list price on the subscription: four sheet reads at $0.0021-0.0027 and one page read at $0.0015. The Opus prompt readers were 16 agent runs, about 45k tokens each.
+
+| | Shieldmaiden (Jarldom Guardian) | Longbowman (Woods Sniper) | Maul-bruiser (Horde Heavyweight) | Heaven-knight (Celestials Paladin) |
+|---|---|---|---|---|
+| Frames clear (code) | **10 / 10** | 9 / 10 (cast: bow tip on the top line, 22 px) | **10 / 10** | 7 / 10 (wind-up: spear butt on the left line, 25 px; corpse: spear on the right line, 18 px; cast: point on the top line, 23 px) |
+| Separators matched / border | 9 / 9, no border | 9 / 9, no border | 9 / 9, no border | 9 / 9, no border |
+| Row heights (template 332 each) | 341 / 329 / 324 | 326 / 323 / 336 | 340 / 317 / 336 | 345 / 320 / 329 |
+| Feet gap, top and middle rows | 0-1 px | 0 px | 0 px | 0-1 px |
+| Feet gap, bottom row (corpse, cast wind-up, cast) | 4 / 8 / 7 | 4 / 0 / 1 | 3 / 2 / 1 | 7 / 9 / 9 |
+| Standing frames vs idle | 100-106%; cast wind-up 90% (ducked behind the shield) | cry 92%; cast wind-up 117% (raised bow counted) | 100-103% | 100-102%; wind-up 92% |
+| Idle head-to-feet (Haiku ruler) vs cell; stand-in 75% | **92%**: head 25 (alpha 23), feet 340 (340) | **83%**: head 55 (alpha 42), feet 325 (325) | **88%**: head 40 (39), feet 340 (339) | **70%**: helmet 100; the ring above starts at 30; feet 340 (344) |
+| Fully transparent pixels | 57% | 64% | 56% | 64% |
+
+**Haiku's reads (verbatim in raw/reads):**
+- **Layout.** All four have separators only, edge to edge, with no border. All four have the background transparent everywhere, with no leftover stand-in. All four have the same character at one scale in every cell.
+- **Rows.** Rows read "close but not equal" on three sheets, and equal on the elf.
+- **Touches.** Haiku named these:
+  - the shieldmaiden's axe almost at the top edge in the cry cell (code: under the 3 px threshold)
+  - the elf's bow tip at the top line in the cast cell
+  - the knight's spear butt near the left line in the wind-up, and its lying spear near the right line in the corpse
+  - nothing on the orc
+- **Effects.** Every sheet drew effects at the attack and the cast, larger than the stand-in's burst:
+  - the shieldmaiden: blue-white swoosh trails, about 110 x 135 and 50 x 130 px
+  - the elf: green arrow trails, about 160 px, and three of about 130 px
+  - the orc: a purple glow, about 150 x 140 px, and a purple impact burst with debris, about 220 x 185 px
+  - the knight: a spear-tip glow of about 140 x 65 px and a glow ring of about 160 x 130 px
+  - plus small debris sparks in the knight's hurt cell
+  - Code confirms the orc's purple: 3,979 and 7,089 purple pixels in the wide cells, none on the other three. Purple is Dark, which is the Horde's own Weakness colour (quotas weakColor #9a3cff). An effect that colour lies about the matchup (notes.md section 3).
+- **Corpses.** Only the knight's read clearly dead. The shieldmaiden's and the elf's read fallen but "not clearly dead", and the orc's read "slumped, sitting".
+
+**Findings:**
+- **The v76 layout carries to the enemy cells.**
+  - All four sheets kept 9 of 9 separators with no border and no stray line.
+  - Transparency is real: 56-64% of pixels are fully clear.
+  - Feet are on the cell bottom in the top and middle rows (0-1 px).
+  - 36 of 40 frames are clear.
+  - All four touches are long weapons: a bow and a spear raised in the cast, a spear butt drawn back, a spear lying in the narrow corpse cell. The cast "point raised high" was Claude's pose wording.
+- **The model drew the figures bigger than the stand-in.** The idle's head-to-feet ran 83-92% of the cell on the three people sheets, against 75%. The mercs in E-0429 v76 ran 80-81%. The knight ran 70%, measured to the helmet top, since its ring rises above it.
+  - The model also redrew the row lines off the template: the first row came out 326-345 px against 332.
+  - The bottom row sat 1-9 px above the image bottom on all four, as Hedran's did in E-0429 (D-1214's open point). The cutter follows the lines as drawn and the idle read sets the scale, so both are absorbed.
+- **Effects regressed.** E-0403 asked for no effects. The v76 line ("at most a short burst ... like the stand-in's burst") let every sheet paint trails, glows or impact bursts of 50-220 px in the wide cells.
+- **The orc's purple is the Weakness colour.** That is a colour that lies about a matchup.
+- **Corpses mostly don't read dead (3 of 4).** The E-0211 stand-in in the corpse cell is a kneeling figure (B6), and the library has no lying one. That may hold the pose up.
+- **A code-check fault, found and fixed.** The orc's first count was 6 of 10 frames clear. The four "touches" were the drawn row lines' 2 px dark-cyan anti-aliased fringe (rgb about 25, 150, 155). The bright-cyan mask missed that fringe, so the edge test counted it as figure. `cut.py`'s figure mask now also drops cyan-hued pixels in a cell's 6 px side band. Recounted, the orc is 10 of 10 and the shieldmaiden 10 of 10 (its cast had been 4 px on the top edge).
+- **The page.** `page/index.html`, not published. Each sheet sits beside today's E-0403 sheet of its archetype at the same px per cm.
+
+## Verdict
+
+What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+
+## Next
+
+Optional. The follow-up it suggests.

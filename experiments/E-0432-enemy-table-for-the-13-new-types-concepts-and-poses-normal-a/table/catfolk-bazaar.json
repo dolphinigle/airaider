@@ -1,0 +1,1234 @@
+[
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Lattice-shield gatecat",
+  "member": "bazaar knives",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 194,
+  "build": "bara",
+  "body": "a bara furry build: a massive chest and shoulders, thick arms, a heavy waist, short sand-coloured fur with a cream chest, a thick ringed tail",
+  "face": "a broad caracal head: sand-coloured fur, long black ear tufts, heavy-lidded amber eyes, a scar splitting the upper lip, no head hair",
+  "expression": "a heavy-lidded, bored contempt over the shield's edge",
+  "archetype_family": "sadist",
+  "twist": "lets thieves past the market gate only to break their fingers on the far side",
+  "personality": "slow and unhurried; enjoys the sound of the gate bolt sliding home",
+  "clothing_family": "armored",
+  "clothes": "a coat of small brass scales over a violet silk shirt, a wide gold-fringed sash, baggy indigo trousers gathered at the ankle, pointed brass-capped boots",
+  "details": "a gold key on a chain round his neck, brass rings through both ears",
+  "gear": "a tall shield of carved latticed cedar like a market window screen, bound in brass, on his left arm, and a heavy curved khanjar dagger in his right hand",
+  "item": "shield + blade",
+  "colors": [
+   [
+    "violet silk",
+    "#5b2a6e"
+   ],
+   [
+    "brass",
+    "#b8903a"
+   ],
+   [
+    "sand fur",
+    "#d0b080"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Lockwarden of the Treasury",
+  "member": "bazaar knives",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 240,
+  "build": "musclegut",
+  "body": "a towering musclegut furry build: a broad round belly over a massively muscled frame, huge arms, dense black fur with a grey-streaked chest, a heavy tail",
+  "face": "a broad black panther head: dense black fur, a grey-streaked muzzle, small hard gold eyes, a notched left ear, a thick black mane braided with gold rings",
+  "expression": "an imperious, unblinking glare that dares anyone to touch the lock",
+  "archetype_family": "glutton for power",
+  "twist": "swallowed the treasury's only spare key years ago and lets every thief know where it is",
+  "personality": "immovable and smug; counts every coin that passes him",
+  "clothing_family": "armored",
+  "clothes": "a heavy cuirass of gold-chased black iron over a violet silk tunic belted at the hips, a broad gold sash, full indigo trousers, iron greaves, curled-toe brass boots",
+  "details": "a hundred small iron keys strung on rings across his belt, gold cuffs on both wrists",
+  "gear": "a great round shield of hammered gold made like a giant lock plate with a keyhole at its centre on his left arm, and a heavy iron-studded club in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "gold",
+    "#d9b44a"
+   ],
+   [
+    "black iron",
+    "#2a2626"
+   ],
+   [
+    "indigo",
+    "#2e2f70"
+   ]
+  ],
+  "signature": "the giant gold lock-plate shield and the hundred treasury keys at his belt",
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Weight-maul debt collector",
+  "member": "bazaar knives",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 190,
+  "build": "musclegut",
+  "body": "a musclegut furry build: a round hard belly over a heavy muscled frame, thick arms, ginger tabby fur with a cream belly, a striped tail",
+  "face": "a broad ginger tabby head: striped orange fur, a torn right ear, small green eyes, a broad flat nose, a short orange mane slicked back",
+  "expression": "a flat, impatient sneer, as if you already owe him",
+  "archetype_family": "butcher",
+  "twist": "weighs each debtor on the market scales and takes the shortfall in bones",
+  "personality": "methodical and patient; never raises his voice before he raises the maul",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long saffron kaftan with the sleeves bound back by cords, a broad violet waist sash, loose brown trousers, heavy sandals with iron-shod soles",
+  "details": "a ledger of knotted cords hung at his belt, a gold key stitched on the kaftan's breast",
+  "gear": "a huge two-handed maul whose head is a brass-bound iron market weight stamped with a gold key",
+  "item": "haft: the weight head",
+  "colors": [
+   [
+    "saffron",
+    "#e09a2a"
+   ],
+   [
+    "tabby orange",
+    "#c8642a"
+   ],
+   [
+    "brown",
+    "#5a3a24"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Camel-Bell Breaker",
+  "member": "bazaar knives",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 250,
+  "build": "bara",
+  "body": "a colossal bara furry build: a gigantic chest and shoulders, huge arms, a thick waist, tawny lion fur with a pale belly, a long tufted tail",
+  "face": "a heavy lion-cat head: tawny fur, a great black mane braided down his back with gold beads, burning amber eyes, a broken nose, a scar across both lips",
+  "expression": "a wrathful roar held in his throat, the fangs bared",
+  "archetype_family": "brute",
+  "twist": "has never lost a bout in the bazaar's fighting pit and never learned that every one was fixed",
+  "personality": "loud and proud; swings at anything that laughs",
+  "clothing_family": "revealing",
+  "clothes": "his bare furry chest crossed by two gold-studded violet straps, a wide champion's belt of beaten gold plates, baggy saffron trousers gathered at the ankle, bare clawed feet",
+  "details": "gold rings in his mane, a gold chain at his throat hung with the teeth of beaten rivals",
+  "gear": "a colossal two-handed maul whose head is a brass caravan bell as big as a barrel, on an iron haft",
+  "item": "haft: the bell head",
+  "colors": [
+   [
+    "tawny",
+    "#c89850"
+   ],
+   [
+    "saffron",
+    "#e09a2a"
+   ],
+   [
+    "scar red",
+    "#8a2a2a"
+   ]
+  ],
+  "signature": "the barrel-sized caravan bell for a maul head and the beaten gold champion's belt",
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Claw-ring cutthroat",
+  "member": "bazaar knives",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 182,
+  "build": "lean",
+  "body": "a lean furry build: wiry shoulders, a narrow hard chest, long arms, short silver-grey fur spotted with black rosettes, a long spotted tail",
+  "face": "a narrow snow-leopard head: silver-grey fur with black rosettes, pale green eyes, a black nose, a silver hoop in one ear, no head hair",
+  "expression": "a narrow-eyed, hungry stare at the purse rather than the face",
+  "archetype_family": "sadist",
+  "twist": "cuts the purse strings first, and the throat too only when the purse is light",
+  "personality": "quick and quiet; always a step to one side of where you look",
+  "clothing_family": "skintight",
+  "clothes": "a sleeveless fitted indigo jerkin laced up the front, a violet sash knotted at the hip, fitted black trousers wrapped from knee to ankle in indigo cloth, soft black slippers",
+  "details": "a row of small gold rings down one ear, black cord bracelets on both wrists",
+  "gear": "steel claw-rings strapped over the fingers of both hands, four curved hooks on each",
+  "item": "claws ×2",
+  "colors": [
+   [
+    "indigo",
+    "#2a2e6a"
+   ],
+   [
+    "silver-grey",
+    "#a8a8b0"
+   ],
+   [
+    "black",
+    "#18161c"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Veil Dancer",
+  "member": "bazaar knives",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 210,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a full bust, a narrow waist, wide hips and long legs, warm golden-tan skin, black cat ears and a long black tail",
+  "face": "a sultry catkin face: warm golden-tan skin, tall black cat ears ringed with gold, heavy-lidded slit-pupilled gold eyes lined with kohl, long black hair in a high braid hung with tiny bells",
+  "expression": "a languid, cruel half-lidded look, the lips curled",
+  "archetype_family": "schemer",
+  "twist": "dances at the caravan feast and is gone before the guards notice the bells on her belt never rang",
+  "personality": "slow and graceful until she is not; never fights where she can be seen",
+  "clothing_family": "revealing",
+  "clothes": "a violet silk bodice cut low, the bust fully covered, a jewelled gold belt over a long split rose skirt slit to mid-thigh over fitted violet shorts, sheer gold veils hanging from the wrists, gold anklets, bare feet",
+  "details": "gold chains draped across the belly, a ruby in her navel",
+  "gear": "two steel-ribbed dancer's war fans with bladed edges, one in each hand",
+  "item": "blade ×2 (bladed fans)",
+  "colors": [
+   [
+    "rose silk",
+    "#b8405a"
+   ],
+   [
+    "gold",
+    "#d9b44a"
+   ],
+   [
+    "black",
+    "#1a1418"
+   ]
+  ],
+  "signature": "the two bladed gold war fans and a belt of tiny bells that never ring",
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Scimitar caravan-guard",
+  "member": "bazaar knives",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 188,
+  "build": "hunk",
+  "body": "a hunk furry build: broad shoulders, a lean muscled chest, a narrow waist, short cream fur with dark brown points on the ears, face and tail, a long thin tail",
+  "face": "a Siamese cat head: cream fur with a dark brown mask, sharp blue eyes, large dark ears, a short dark brown forelock swept to one side",
+  "expression": "a cold, measuring look, the chin up",
+  "archetype_family": "schemer",
+  "twist": "sells his sword to the caravan, then sells the caravan's route to the Bazaar",
+  "personality": "polite, patient and two-faced; waits for the right moment to turn",
+  "clothing_family": "military",
+  "clothes": "a short indigo quilted coat with brass frogging over a white shirt, a saffron turban wound round a steel cap, a violet sash, full white trousers tucked into tall red boots",
+  "details": "a gold key embroidered on the turban's front, a brass tally of caravans pinned to the sash",
+  "gear": "a curved steel scimitar with a brass hilt in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "indigo",
+    "#2e3270"
+   ],
+   [
+    "saffron",
+    "#e0a030"
+   ],
+   [
+    "white",
+    "#ecead8"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Master's Shamshir",
+  "member": "bazaar knives",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 220,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a narrow waist, rounded hips and long legs, honey-brown skin, sand-coloured lynx ears with black tufts and a short tail",
+  "face": "a sharp catkin face: honey-brown skin, tufted lynx ears, slit-pupilled amber eyes, a fine straight nose, a scar through the left brow, long dark brown hair tied low",
+  "expression": "a cold, amused contempt, one brow raised",
+  "archetype_family": "sadist",
+  "twist": "settles the market's quarrels by duelling both sides at once, slowly",
+  "personality": "elegant and unhurried; lets a duel run long to enjoy it",
+  "clothing_family": "armored",
+  "clothes": "a fitted coat of gilded mail and violet silk to mid-thigh over close-fitted rose trousers, a gold-plated corset-belt, gold vambraces, soft tall black boots",
+  "details": "a gold key pendant on a long chain, gold rings in both lynx ears",
+  "gear": "a long curved shamshir with a gold hilt shaped like a key in her right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "gold mail",
+    "#d4ac48"
+   ],
+   [
+    "rose",
+    "#c04a64"
+   ],
+   [
+    "dark brown hair",
+    "#3a2418"
+   ]
+  ],
+  "signature": "the Bazaar Master's own key-hilted shamshir and her gilded mail coat",
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Jezail rooftop-cat",
+  "member": "bazaar knives",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 170,
+  "build": "slender",
+  "body": "a slender build: long limbs, a narrow waist, a modest bust, pale ivory skin, white cat ears tipped grey and a long white tail",
+  "face": "a narrow catkin face: pale ivory skin, white cat ears tipped grey, slit-pupilled pale blue eyes, a beauty mark under the left eye, white hair cut in a sharp bob",
+  "expression": "a cold, patient squint down the barrel",
+  "archetype_family": "mocking duelist",
+  "twist": "shoots the hat off first and the head second, for the crowd on the rooftops",
+  "personality": "lazy, sprawled on rooftops; laughs at her own misses",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted long-sleeved indigo tunic buttoned to the throat, a saffron head-scarf wound loosely round the neck, a violet sash, fitted grey trousers, soft rope-soled boots",
+  "details": "a powder horn of carved bone at her hip, a string of gold coins round one ankle",
+  "gear": "a long jezail musket with a curved stock inlaid with mother-of-pearl, taller than she is",
+  "item": "launcher (musket)",
+  "colors": [
+   [
+    "indigo",
+    "#2a2e6a"
+   ],
+   [
+    "pearl",
+    "#e8e4d8"
+   ],
+   [
+    "saffron",
+    "#d8962a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Minaret Eye",
+  "member": "bazaar knives",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 228,
+  "build": "lean",
+  "body": "a tall lean furry build: wiry shoulders, long hard limbs, a narrow waist, short black fur with a white chest blaze, a long black tail",
+  "face": "a lean black cat head: short black fur, a white whisker patch, a milky scarred left eye and a sharp yellow right eye, a short black topknot",
+  "expression": "a still, one-eyed stare that never blinks",
+  "archetype_family": "schemer",
+  "twist": "keeps a ledger of every merchant he has spared, and what each now pays him",
+  "personality": "patient and silent; keeps score of everything",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long loose violet desert robe over a fitted black tunic, belted with a gold cord, a black turban with a tail wound across the throat, fitted black trousers, soft boots",
+  "details": "a gold key on a cord at his throat, a ledger bound in black leather at his belt",
+  "gear": "a long jezail musket inlaid with silver and pearl, as long as he is tall, with a brass spyglass bound along the barrel",
+  "item": "launcher (musket)",
+  "colors": [
+   [
+    "violet",
+    "#5b2a6e"
+   ],
+   [
+    "black",
+    "#1a1820"
+   ],
+   [
+    "silver",
+    "#b8bcc4"
+   ]
+  ],
+  "signature": "the giant pearl-inlaid jezail with a brass spyglass along its barrel",
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Pepperbox fence",
+  "member": "fences and spies",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 186,
+  "build": "hunk",
+  "body": "a hunk furry build: broad shoulders, a hard chest, a narrow waist, short russet-brown fur with dark stripes, a striped tail",
+  "face": "a russet striped cat head: short russet fur with dark stripes, narrow copper eyes, a gold cap on one fang, a shaggy russet mane tied back",
+  "expression": "a sly, narrow-eyed sneer",
+  "archetype_family": "butcher",
+  "twist": "deals in stolen goods by day and empties all six barrels into their last owners by night",
+  "personality": "greedy and nervous-quick; shoots first and haggles after",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long rose-red waistcoat full of hidden pockets over a loose white shirt, a violet sash stuffed with rings, baggy black trousers, curled-toe slippers",
+  "details": "rings on every finger, a dozen odd keys on a ring at his hip",
+  "gear": "a heavy brass pepperbox pistol with six turning barrels in his right hand",
+  "item": "launcher (pepperbox pistol)",
+  "colors": [
+   [
+    "rose red",
+    "#a83a4a"
+   ],
+   [
+    "white",
+    "#e8e4dc"
+   ],
+   [
+    "russet",
+    "#8a4a2a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Smiling Fence",
+  "member": "fences and spies",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 220,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a full heavy bust, a narrow waist, wide hips and thick thighs, light olive skin, calico cat ears and a long calico tail",
+  "face": "a sly catkin face: light olive skin, calico cat ears of orange, black and white, slit-pupilled green eyes, a gold ring in her lower lip, long auburn hair in loose curls",
+  "expression": "a wide, cruel smile that never reaches the eyes",
+  "archetype_family": "glutton for power",
+  "twist": "buys back everything she ever sold you, from your corpse",
+  "personality": "warm in words, cold in deals; never stops talking",
+  "clothing_family": "costume",
+  "clothes": "a laced gold brocade bodice, the bust fully covered, a long open violet coat with deep cuffs, full saffron harem trousers gathered at the ankle, gold-tipped slippers",
+  "details": "bracelets to the elbows, a jeweller's scale at her belt, a gold key on a chain at her throat",
+  "gear": "a gilded pepperbox pistol in each hand, their six barrels engraved with keys",
+  "item": "launcher (pepperbox pistol ×2)",
+  "colors": [
+   [
+    "violet",
+    "#5e2c70"
+   ],
+   [
+    "saffron",
+    "#e4a030"
+   ],
+   [
+    "auburn",
+    "#8a3a24"
+   ]
+  ],
+  "signature": "two gilded pepperbox pistols and the jeweller's scale at her belt",
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Coin-flicker",
+  "member": "bazaar knives",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 168,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, warm brown skin, orange tabby cat ears and a striped orange tail",
+  "face": "a sharp catkin face: warm brown skin, orange tabby ears with a nick in one, slit-pupilled green eyes, a scatter of freckles, short copper hair cut blunt at the jaw",
+  "expression": "a mocking, narrow-eyed sneer",
+  "archetype_family": "mocking duelist",
+  "twist": "pays for everything in coins thrown edge-first",
+  "personality": "cocky and restless; flips a coin while she talks",
+  "clothing_family": "skimpy",
+  "clothes": "a short saffron vest laced over a violet breastband covering the bust, a coin-fringed hip scarf over fitted indigo shorts to mid-thigh, a bare midriff, wrapped sandals",
+  "details": "a coin necklace, gold coins sewn along the hip scarf",
+  "gear": "a pouch of sharpened gold coins at her hip and a fan of them between the fingers of her right hand",
+  "item": "thrown (coin)",
+  "colors": [
+   [
+    "coin gold",
+    "#d8b44a"
+   ],
+   [
+    "indigo",
+    "#2a3070"
+   ],
+   [
+    "copper",
+    "#b0622a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Weigher",
+  "member": "bazaar knives",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 235,
+  "build": "bear",
+  "body": "a huge bear-built furry build: massive and broad, a deep barrel chest and round belly, enormous arms, thick long grey fur with a pale belly, a short thick tail",
+  "face": "a heavy grey Persian-cat head: long thick grey fur, a flat broad face, small cold copper eyes, a gold ring through one ear, a long grey ruff of fur at the jaw",
+  "expression": "a heavy, contemptuous glower",
+  "archetype_family": "tyrant",
+  "twist": "keeps the Bazaar's honest scales, and throws the weights at anyone who calls them crooked",
+  "personality": "slow, ponderous and vindictive",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long heavy indigo coat with gold-embroidered cuffs open over a cream tunic, a broad saffron sash, baggy grey trousers, heavy curled-toe boots",
+  "details": "a gold chain of office with a small scale pendant, gold rings on every claw",
+  "gear": "a heavy round brass scale-weight raised in his right hand to throw, a belt of more brass weights on cords at his hips",
+  "item": "thrown (scale weight)",
+  "colors": [
+   [
+    "indigo",
+    "#2a2e68"
+   ],
+   [
+    "brass",
+    "#b89038"
+   ],
+   [
+    "grey fur",
+    "#8a8a90"
+   ]
+  ],
+  "signature": "the Bazaar's great brass weights, each the size of a head, and the chain of office",
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Lamp-bomber",
+  "member": "poisoners and charm-sellers",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 166,
+  "build": "slender",
+  "body": "a slender build: long limbs, a narrow waist, a small bust, dusky light-brown skin, black cat ears with white tufts and a long black tail with a white tip",
+  "face": "a fine catkin face: dusky light-brown skin, black ears with white inner tufts, slit-pupilled yellow eyes, black kohl wings, black hair pulled back under a scarf",
+  "expression": "a feral, wide-eyed glare",
+  "archetype_family": "fanatic",
+  "twist": "believes the djinn in each lamp thanks her for setting it free",
+  "personality": "jittery and reverent with her lamps, reckless with everything else",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted long-sleeved violet bodice laced at the sides, a saffron scarf over the hair, a long indigo wrap skirt over fitted black trousers, soft slippers",
+  "details": "scarred fingertips, rows of brass lamp-lids sewn on her belt",
+  "gear": "a satchel of small brass oil lamps packed with powder at her left hip, one lamp with a lit wick in her right hand",
+  "item": "thrown (lamp bomb)",
+  "colors": [
+   [
+    "brass",
+    "#b8903a"
+   ],
+   [
+    "violet",
+    "#5b2a6e"
+   ],
+   [
+    "black",
+    "#1a1a1e"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Pepper Prince",
+  "member": "poisoners and charm-sellers",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 232,
+  "build": "hunk",
+  "body": "a tall hunk furry build: broad shoulders, a hard muscled chest, a narrow waist, short cinnamon-red fur with a cream throat, a long plumed tail",
+  "face": "an Abyssinian cat head: short cinnamon-red fur ticked with gold, large pointed ears, slanted gold eyes, a slicked-back black mane",
+  "expression": "a gloating, heavy-lidded sneer",
+  "archetype_family": "cold killer",
+  "twist": "grinds poison into the spice he sells, so whole caravans die a week down the road",
+  "personality": "suave and patient as a slow poison",
+  "clothing_family": "revealing",
+  "clothes": "an open sleeveless violet silk vest over his bare furry chest, gold armbands, a jewelled belt, full saffron trousers gathered at the ankle, curled gold slippers",
+  "details": "a jewelled turban pin, rings of every gem, a pinch-pouch of red pepper on a cord",
+  "gear": "a great brass spice-merchant's scale hung with lidded pots of poisoned spice held in his left hand, one pot raised in his right hand to throw",
+  "item": "thrown (spice pot) · bursts on impact",
+  "colors": [
+   [
+    "cinnamon",
+    "#a84a2a"
+   ],
+   [
+    "pepper red",
+    "#c02020"
+   ],
+   [
+    "key gold",
+    "#d9b44a"
+   ]
+  ],
+  "signature": "the great brass spice scale hung with poisoned pots",
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Card-reader hexer",
+  "member": "poisoners and charm-sellers",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 170,
+  "build": "voluptuous",
+  "body": "a voluptuous build: a full bust, a narrow waist, wide hips, warm tan skin, grey tabby cat ears and a long grey striped tail",
+  "face": "a heavy-lidded catkin face: warm tan skin, grey tabby ears hung with gold hoops, slit-pupilled violet-grey eyes, a gold chain from ear to nose ring, long dark wavy hair under a coin-fringed scarf",
+  "expression": "a knowing, cold stare that reads your death",
+  "archetype_family": "cold killer",
+  "twist": "turns your death card face up and makes sure it comes true by morning",
+  "personality": "soft-spoken, unhurried and certain",
+  "clothing_family": "costume",
+  "clothes": "a laced violet velvet bodice, the bust fully covered, a coin-fringed rose shawl tied at the hip, a long tiered indigo skirt, bare feet with gold toe-rings",
+  "details": "gold coins sewn on the scarf and shawl, painted hands",
+  "gear": "a fan of painted fortune cards held up in her right hand",
+  "item": "focus (cards) · casts from the turned card",
+  "colors": [
+   [
+    "velvet violet",
+    "#5e2a70"
+   ],
+   [
+    "rose",
+    "#b8405a"
+   ],
+   [
+    "indigo",
+    "#2a2e6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Crystal Matron",
+  "member": "poisoners and charm-sellers",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 215,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a soft narrow waist and full hips, pale golden skin, cream cat ears with dark brown points and a long dark tail",
+  "face": "a regal catkin face: pale golden skin, cream ears with dark points, slit-pupilled blue eyes rimmed in kohl, a jewelled brow-chain, long cream hair coiled high",
+  "expression": "an imperious, pitying stare down the nose",
+  "archetype_family": "schemer",
+  "twist": "sold the Bazaar Master his own future and has been collecting on it ever since",
+  "personality": "grand and theatrical; every word is a hook",
+  "clothing_family": "revealing",
+  "clothes": "a jewelled gold corset over a violet silk blouse with wide sleeves, a long indigo skirt slit to mid-thigh over fitted indigo shorts, a cape of sheer rose silk, jewelled sandals",
+  "details": "a jewelled headdress of gold coins, rings on every finger",
+  "gear": "a crystal ball as big as a head held in a gold claw-stand atop a short gold staff, carried in both hands",
+  "item": "focus (crystal ball) · casts from the ball",
+  "colors": [
+   [
+    "gold",
+    "#d9b44a"
+   ],
+   [
+    "sheer rose",
+    "#d8708a"
+   ],
+   [
+    "cream",
+    "#ece0c8"
+   ]
+  ],
+  "signature": "the head-sized crystal ball on its gold claw-staff and the coin headdress",
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Djinn-lamp caller",
+  "member": "poisoners and charm-sellers",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 188,
+  "build": "hunk",
+  "body": "a hunk furry build: broad shoulders, a muscled chest, a narrow waist, short blue-grey fur with a pale chest, a long blue-grey tail",
+  "face": "a Russian-blue cat head: short blue-grey fur, vivid green eyes, a gold ring through his nose, a black mane bound in a tight tail",
+  "expression": "a zealous, wide-eyed glare",
+  "archetype_family": "fanatic",
+  "twist": "believes the djinn in his lamp will free him once enough strangers have burned",
+  "personality": "intense and whispering; hears his lamp talking",
+  "clothing_family": "revealing",
+  "clothes": "an open saffron vest over his bare furry chest, a broad violet sash, gold armbands, full indigo trousers gathered at the ankle, bare clawed feet",
+  "details": "a lamp shape shaved into the fur of his chest, gold rings on his tail",
+  "gear": "a brass oil lamp with a long spout held out in his right hand",
+  "item": "focus (lamp) · casts from the lamp's spout",
+  "colors": [
+   [
+    "blue-grey",
+    "#6a7a8a"
+   ],
+   [
+    "saffron",
+    "#e09a2a"
+   ],
+   [
+    "indigo",
+    "#2a2e6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Lamp-Keeper of the Oasis",
+  "member": "poisoners and charm-sellers",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 245,
+  "build": "bara",
+  "body": "a colossal bara furry build: a huge thick chest, massive arms, a heavy waist, golden-sand fur with a white chest, a long tufted tail",
+  "face": "a massive sand-cat head: golden-sand fur, broad cheeks, blazing pale gold eyes, wide ears hung with gold chains, a long white ruff of fur braided with blue beads",
+  "expression": "a majestic, wrathful glare",
+  "archetype_family": "zealot",
+  "twist": "has kept the great lamp's wick lit for forty years and will feed it anything to keep it so",
+  "personality": "solemn and chanting; swells with rage at a spilled drop of oil",
+  "clothing_family": "costume",
+  "clothes": "a sleeveless indigo coat embroidered with gold stars open over his bare furry chest, a gold-plated belt, full violet trousers gathered at the ankle, gold-tipped sandals",
+  "details": "gold chains from ear to ear, blue glass beads in his ruff",
+  "gear": "a great brass djinn lamp as big as a cauldron held in both arms, its spout jutting forward",
+  "item": "focus (great lamp) · casts from the spout",
+  "colors": [
+   [
+    "indigo",
+    "#2a2e6a"
+   ],
+   [
+    "star gold",
+    "#e0bc50"
+   ],
+   [
+    "sand",
+    "#d8b878"
+   ]
+  ],
+  "signature": "the cauldron-sized djinn lamp and the coat of gold stars",
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Ring-sorcerer fence",
+  "member": "fences and spies",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 180,
+  "build": "lean",
+  "body": "a lean furry build: narrow shoulders, a wiry chest, long fingers, short smoke-grey fur with faint stripes, a long thin tail",
+  "face": "a narrow grey cat head: smoke-grey fur, slit amber eyes, a split ear, long whiskers, a sleek grey forelock over one eye",
+  "expression": "a thin, contemptuous look",
+  "archetype_family": "glutton for power",
+  "twist": "wears a ring for every rival he has ended and wants the Bazaar Master's ring next",
+  "personality": "fastidious and envious; always looking at other people's hands",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted rose-red silk coat buttoned to the throat and cut to mid-thigh, a narrow gold sash, fitted black trousers, soft pointed boots",
+  "details": "gold rings on his thumbs, a gold key on a ring among them",
+  "gear": "heavy gold rings on every finger of his right hand, the largest set with a violet stone, the hand thrust forward like a blade",
+  "item": "focus (ring) · casts from the violet stone",
+  "colors": [
+   [
+    "rose red",
+    "#a83a50"
+   ],
+   [
+    "smoke grey",
+    "#7a7a80"
+   ],
+   [
+    "violet stone",
+    "#6a2a8a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Jeweller",
+  "member": "poisoners and charm-sellers",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 210,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a narrow waist, rounded hips, deep bronze skin, sleek black panther ears and a long black tail",
+  "face": "a sharp catkin face: deep bronze skin, sleek black ears, slit-pupilled emerald eyes, a gold jeweller's loupe over her right eye, long black hair in a jewelled net",
+  "expression": "a cold, appraising stare that prices you",
+  "archetype_family": "cold killer",
+  "twist": "cuts the gem out of every ring she is paid with, and the finger if it sticks",
+  "personality": "precise and unhurried; bored by anything that is not a gem",
+  "clothing_family": "skintight",
+  "clothes": "a fitted black silk long-sleeved tunic and fitted black trousers, a short violet jacket studded with gems, a gold link belt, soft black ankle boots",
+  "details": "gems set in the tips of her ears, gold rings on every finger",
+  "gear": "a great violet gem held up in long gold tongs in her right hand, a jeweller's hammer at her belt",
+  "item": "focus (gem) · casts from the gem",
+  "colors": [
+   [
+    "black silk",
+    "#1a1618"
+   ],
+   [
+    "gem violet",
+    "#6a2e8a"
+   ],
+   [
+    "emerald",
+    "#2a8a5a"
+   ]
+  ],
+  "signature": "the fist-sized violet gem in its gold tongs and the gold loupe over her eye",
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Urumi whirler",
+  "member": "bazaar knives",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 188,
+  "build": "hunk",
+  "body": "a hunk furry build: broad shoulders, a lean muscled chest, a narrow waist, short golden fur with black rosettes, a long spotted tail",
+  "face": "a leopard head: golden fur with black rosettes, pale yellow eyes, a split upper lip, a wild black mane tied back with a violet cord",
+  "expression": "a mocking sneer, the fangs shown",
+  "archetype_family": "mocking duelist",
+  "twist": "spins the whip-sword in the market square for coins, and for blood when the coins stop",
+  "personality": "showy and fast-talking; loves an audience",
+  "clothing_family": "revealing",
+  "clothes": "his bare furry chest under a short open violet bolero trimmed with gold, wide saffron trousers gathered at the ankle, a gold-buckled belt, bare clawed feet",
+  "details": "gold bangles on both forearms, a gold ring in his nose",
+  "gear": "a long flexible steel whip-sword coiled loosely in his right hand",
+  "item": "blade (whip-sword): the steel coils glow",
+  "colors": [
+   [
+    "leopard gold",
+    "#c8a040"
+   ],
+   [
+    "black",
+    "#1a1616"
+   ],
+   [
+    "rose",
+    "#b8405a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Coiled Blade",
+  "member": "bazaar knives",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 235,
+  "build": "hunk",
+  "body": "a towering hunk furry build: broad shoulders, a powerful chest, a narrow waist, long legs, short dark grey fur with faint black stripes, a long striped tail",
+  "face": "a grey tiger-striped cat head: dark grey fur with black stripes, cold silver eyes, three scars across the muzzle, long silver hair braided down his back",
+  "expression": "a cold, merciless stare",
+  "archetype_family": "cold killer",
+  "twist": "has never cleaned his four-bladed whip-sword, so each new cut carries the last",
+  "personality": "silent and precise; fights with his eyes half closed",
+  "clothing_family": "armored",
+  "clothes": "a sleeveless coat of black lamellar laced with violet cord over his furry chest, a broad gold belt, fitted black trousers, black iron greaves, bare clawed feet",
+  "details": "violet cord tied round his tail, a gold key pinned to his belt",
+  "gear": "a great whip-sword of four flexible steel blades on one gold hilt, coiled in his right hand",
+  "item": "blade (whip-sword ×4): the steel coils glow",
+  "colors": [
+   [
+    "steel grey fur",
+    "#4a4a52"
+   ],
+   [
+    "rose silk",
+    "#b8405a"
+   ],
+   [
+    "silver",
+    "#c0c4cc"
+   ]
+  ],
+  "signature": "the four-bladed whip-sword and the black lamellar coat",
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Tambourine dancer",
+  "member": "poisoners and charm-sellers",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 168,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, warm sand-brown skin, ginger-and-white cat ears and a long ginger tail",
+  "face": "a bold catkin face: warm sand-brown skin, ginger-and-white ears pierced with small bells, slit-pupilled honey eyes, painted red lips, thick russet hair in many braids",
+  "expression": "a cruel, heavy-lidded smile as she drums faster",
+  "archetype_family": "sadist",
+  "twist": "plays faster the louder the wounded scream",
+  "personality": "teasing and tireless; feeds on a crowd's panic",
+  "clothing_family": "skimpy",
+  "clothes": "a gold-coined violet top covering the bust, a low hip belt of gold coins over a sheer rose skirt worn over fitted rose shorts to mid-thigh, gold armlets, bare feet with ankle bells",
+  "details": "henna patterns on her hands and feet, a gold coin on her brow",
+  "gear": "a brass-ringed tambourine hung with gold coins, held up in her left hand and struck with her right",
+  "item": "focus (tambourine) · casts from the tambourine",
+  "colors": [
+   [
+    "violet",
+    "#5b2a6e"
+   ],
+   [
+    "henna red",
+    "#9a3a1e"
+   ],
+   [
+    "sand-brown",
+    "#b08a60"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Oud-Master of the Night Market",
+  "member": "poisoners and charm-sellers",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 230,
+  "build": "mature",
+  "body": "a tall mature furry build: lean and hard, a broad chest, long arms, silver-grey fur with a white chest, a long silver tail",
+  "face": "an aged silver cat head: silver-grey fur whitening at the muzzle, deep-set gold eyes, long white whiskers, a long white mane tied back with gold thread",
+  "expression": "a cold, disdainful look over the strings",
+  "archetype_family": "hollow puppet",
+  "twist": "has played for the Bazaar Master's guests for sixty years and has not chosen a song of his own in all of them",
+  "personality": "detached and precise; plays on through anything",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long flowing indigo robe embroidered with gold vines, belted with a rose silk sash, a short gold-trimmed violet cap, soft pointed slippers",
+  "details": "gold rings on his claws, a gold key on a chain round his neck",
+  "gear": "a great gold-inlaid oud with a long neck, held in both hands across his chest",
+  "item": "focus (oud) · casts from the strings",
+  "colors": [
+   [
+    "indigo",
+    "#2a2e6a"
+   ],
+   [
+    "white mane",
+    "#e8e4dc"
+   ],
+   [
+    "rose",
+    "#b8405a"
+   ]
+  ],
+  "signature": "a great gold-inlaid oud as tall as his chest and the Master's gold key",
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Evil-eye witch",
+  "member": "poisoners and charm-sellers",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 166,
+  "build": "slender",
+  "body": "a slender build: long limbs, a narrow waist, a small bust, light olive skin, brindle cat ears and a long brindle tail",
+  "face": "a narrow catkin face: light olive skin, brindle ears, one slit-pupilled green eye and one milky white eye, thin painted lips, black hair hanging loose to the waist",
+  "expression": "a fixed, unblinking stare with the white eye",
+  "archetype_family": "zealot",
+  "twist": "hangs a blue bead over every stall that pays her and curses every stall that does not",
+  "personality": "silent and watchful; hisses at anyone unwarded",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long loose indigo dress with wide sleeves belted with a cord of blue beads, a violet shawl over the shoulders, bare feet",
+  "details": "strings of blue glass eye beads round her neck, wrists and ankles",
+  "gear": "a long string of blue glass evil-eye beads held up and swung from her right hand",
+  "item": "focus (eye beads) · casts from the largest bead",
+  "colors": [
+   [
+    "eye blue",
+    "#2a5ab8"
+   ],
+   [
+    "indigo",
+    "#2a2e6a"
+   ],
+   [
+    "olive",
+    "#a89a6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Curse-Broker",
+  "member": "fences and spies",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 220,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a full heavy bust, a narrow waist, wide hips and thick thighs, pale rose-gold skin, long silky white cat ears and a plumed white tail",
+  "face": "a cold, beautiful catkin face: pale rose-gold skin, long white ears, slit-pupilled mismatched eyes, one gold and one blue, a gold chain across the brow, long white hair falling to the hips",
+  "expression": "a gloating, cruel smile over the counter",
+  "archetype_family": "schemer",
+  "twist": "sells curses by the ounce and keeps a tab on everyone who has ever bought one",
+  "personality": "charming and exacting; collects every debt",
+  "clothing_family": "revealing",
+  "clothes": "a black velvet bodice laced tight, the bust fully covered, a long open coat of violet brocade, a long black skirt slit to mid-thigh over fitted black shorts, gold-heeled slippers",
+  "details": "a ledger chained at her hip, rings on every finger, a ring of small black keys at her belt",
+  "gear": "a tall gold staff topped with a blue glass evil-eye as big as a shield boss",
+  "item": "focus (staff) · casts from the glass eye",
+  "colors": [
+   [
+    "black velvet",
+    "#1c161a"
+   ],
+   [
+    "brocade violet",
+    "#5b2a6e"
+   ],
+   [
+    "eye blue",
+    "#2a5ab8"
+   ]
+  ],
+  "signature": "the staff of the great glass eye and her chained ledger of curses",
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Key-sworn guard",
+  "member": "bazaar knives",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 190,
+  "build": "hunk",
+  "body": "a hunk furry build: broad shoulders, a deep chest, strong arms, short cream fur with orange patches, a long tail",
+  "face": "an orange-and-white cat head: patched fur, wide green eyes, a broken fang, a short orange crest of hair",
+  "expression": "a hard, unblinking glare",
+  "archetype_family": "brute",
+  "twist": "swore his oath to the gold key, not to whichever cat now holds it",
+  "personality": "loyal to the office and deaf to persuasion",
+  "clothing_family": "uniform, plain",
+  "clothes": "a violet tabard bearing a gold key over a short mail shirt, a gold sash, full indigo trousers, iron greaves, plain boots",
+  "details": "a brass key-shaped badge at his throat",
+  "gear": "a round buckler of gold and violet enamel bearing a gold key on his left arm, and a short flanged mace in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "violet tabard",
+    "#5b2a6e"
+   ],
+   [
+    "mail steel",
+    "#8a9098"
+   ],
+   [
+    "orange fur",
+    "#d8783a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Keyholder",
+  "member": "bazaar knives",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 240,
+  "build": "bara",
+  "body": "a colossal bara furry build: a huge thick chest, massive arms, a heavy waist, dark chocolate-brown fur with a tan chest, a thick tail",
+  "face": "a heavy brown cat head: chocolate fur, a broad muzzle, deep copper eyes, a gold ring in each ear, a short dark mane cropped close",
+  "expression": "an imperious, contemptuous stare",
+  "archetype_family": "butcher",
+  "twist": "has hammered the Master's key-sign into a hundred skulls and keeps count on his mace haft",
+  "personality": "solemn and merciless; recites the market's laws while he fights",
+  "clothing_family": "armored",
+  "clothes": "a gilded plate cuirass and pauldrons over a violet silk surcoat to the knee, a broad gold sash, fitted indigo trousers, gilded greaves, heavy boots",
+  "details": "a gold key chased across the cuirass, violet tassels on the pauldrons",
+  "gear": "a great kite shield of gilded iron shaped like the bow of a key on his left arm, and a heavy mace whose head is a giant iron key bit in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "gilded",
+    "#d4ae4a"
+   ],
+   [
+    "chocolate",
+    "#4a2c1e"
+   ],
+   [
+    "steel",
+    "#9aa0a8"
+   ]
+  ],
+  "signature": "the key-bow shield and the giant key-bit mace",
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Cheetah-leash courtesan",
+  "member": "bazaar knives",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 170,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, warm golden skin, spotted cheetah-cat ears and a long spotted tail",
+  "face": "a fierce catkin face: warm golden skin, spotted ears, slit-pupilled amber eyes with black tear-lines down the cheeks, a sharp nose, long golden-brown hair in a high tail",
+  "expression": "a hungry, narrow-eyed stare",
+  "archetype_family": "tyrant",
+  "twist": "commands the cheetah and the caravan boys with the same gold leash",
+  "personality": "haughty and quick to strike; never runs anywhere herself",
+  "clothing_family": "revealing",
+  "clothes": "a gold-scaled bodice covering the bust, a short rose silk jacket, a long split saffron skirt slit to mid-thigh over fitted saffron shorts, gold arm cuffs, sandals laced to the knee",
+  "details": "gold leash-rings on her belt, spotted fur trim at the cuffs",
+  "gear": "a short gold-headed spear in her right hand; at her side a hunting cheetah in a jewelled collar on a gold chain, its shoulder at her hip",
+  "item": "companion (cheetah) + point",
+  "colors": [
+   [
+    "saffron",
+    "#e09a2a"
+   ],
+   [
+    "rose",
+    "#b8405a"
+   ],
+   [
+    "cheetah tan",
+    "#d0a060"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Catfolk Bazaar",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Cobra Queen",
+  "member": "poisoners and charm-sellers",
+  "people": true,
+  "race": "catkin",
+  "gender": "woman",
+  "height_cm": 215,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a full bust, a narrow waist, wide hips, deep brown skin, black cat ears with gold rims and a long black tail",
+  "face": "a commanding catkin face: deep brown skin, black ears rimmed in gold, slit-pupilled gold eyes, a gold cobra diadem, long black hair in many braids",
+  "expression": "a cold, hooded stare, as still as her snake",
+  "archetype_family": "zealot",
+  "twist": "feeds the great cobra a debtor every new moon and calls it devotion",
+  "personality": "still, ceremonial and unblinking",
+  "clothing_family": "costume",
+  "clothes": "a gold collar over a black silk bodice, the bust fully covered, a long black skirt slit to mid-thigh over fitted black shorts, a belt of gold plates, bare feet",
+  "details": "gold cuffs shaped like snakes on both upper arms, a gold key on her belt",
+  "gear": "a long gold snake-charmer's flute in her right hand; coiled at her side a giant hooded cobra as tall as she is when it rears",
+  "item": "companion (cobra) + focus (flute)",
+  "colors": [
+   [
+    "black silk",
+    "#18141a"
+   ],
+   [
+    "cobra gold",
+    "#d0a43a"
+   ],
+   [
+    "deep brown",
+    "#4a2a1a"
+   ]
+  ],
+  "signature": "a giant hooded cobra as tall as she is, and the gold cobra diadem",
+  "change": ""
+ }
+]

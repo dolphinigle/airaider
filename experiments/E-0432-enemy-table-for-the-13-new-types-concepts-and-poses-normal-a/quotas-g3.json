@@ -1,0 +1,59 @@
+{
+  "zombies": {
+    "name": "Zombies",
+    "weak": "Spirit",
+    "resist": "Frost",
+    "members": [
+      ["the shambling dead", "main", "risen corpses of the plague towns and the bogs: grey-green flesh, grave-clothes, mould and shelf fungus, never bare bone"],
+      ["plague bloats", "main", "swollen dead giants of the plague pits, hung with rot-sacs, bound with iron hoops"],
+      ["ghouls", "main", "lean, fast, long-clawed corpse-eaters, grey-skinned and hairless: the hunters of the dead"],
+      ["corpse-callers", "minor", "living bog-witches and rot-priests of the nine peoples who raise the dead with rot and mould"]
+    ],
+    "palette": [["grave-mould green", "#6b7a52"], ["shroud linen", "#b8ae8c"], ["bruise plum", "#4e3448"], ["dried blood", "#6e2a24"], ["bog peat", "#2e2a22"]],
+    "cast": ["corpse-light sickly green from rot-sacs, open mouths and the corpse-callers' foci", "#96d65a"],
+    "body": {"man": "the corpse-callers lean, mature, a musclegut rot-lord", "woman": "slender and curvy corpse-callers"}
+  },
+  "devils": {
+    "name": "Devils",
+    "weak": "Spirit",
+    "resist": "Fire",
+    "members": [
+      ["archdevils", "main", "devil lords and ladies of the courts below: horned dealmakers in fine dress, contracts, seals and gold"],
+      ["pit devils", "main", "red-skinned, goat-legged, horned and spade-tailed tormentors with forks, hooks, chains and whips"],
+      ["imps", "main", "small winged horned tricksters: coins, dice, hourglasses, stolen trinkets"],
+      ["the bound", "minor", "mortals of the nine peoples sworn to a devil by contract, gold-chained"]
+    ],
+    "palette": [["devil scarlet", "#c41e2a"], ["black silk", "#18121c"], ["contract gold", "#d4a838"], ["parchment", "#e4d4ae"], ["wine", "#5c1630"]],
+    "cast": ["devil-fire crimson-pink from seals, forks, quills and pointing fingers", "#ff2f6a"],
+    "body": {"man": "lean, hunk, slender and mature dealmakers and tormentors, never the Demons' bara brutes", "woman": "curvy, voluptuous and slender devil ladies"}
+  },
+  "celestials": {
+    "name": "Celestials",
+    "weak": "Dark",
+    "resist": "Spirit",
+    "members": [
+      ["angels", "main", "the winged host: marble-pale or star-dusted skin, feathered wings, a ring halo of gold; spears, longbows, horns, lyres"],
+      ["heavenly beasts", "main", "winged white lions, winged bulls, sky lynxes, white serpents and halo-owls of the host"],
+      ["thrones", "minor", "living wheels of white gold, ringed with feathered wings round one great eye"],
+      ["the anointed", "minor", "mortals of the nine peoples raised into the host: haloed, wingless, emptied of their old selves"]
+    ],
+    "palette": [["pearl", "#f0ece4"], ["sky azure", "#6aa6dc"], ["white gold", "#e2c878"], ["silver", "#b4bcc8"], ["dawn rose", "#e4a8a4"]],
+    "cast": ["halo white from halos, horns, eyes and blades", "#f4f6ff"],
+    "body": {"man": "tall hunk and lean angels, a bara archangel", "woman": "tall curvy, slender and voluptuous angels"}
+  },
+  "golems": {
+    "name": "Golems",
+    "weak": "Frost",
+    "resist": "Spirit",
+    "members": [
+      ["clay golems", "main", "hand-shaped clay and river mud, the maker's finger-marks in it, the binding word cut in the brow"],
+      ["flesh golems", "main", "stitched giants of many bodies: sutures, iron staples, bolts"],
+      ["iron golems", "main", "black iron poured in one piece like an idol, no rivets or gears, runes cut deep"],
+      ["rune-binders", "minor", "the living sculptor-mages of the nine peoples who shape and bind them"],
+      ["homunculi", "minor", "small flask-grown mannikins of clay and wax, spiteful errand-runners"]
+    ],
+    "palette": [["river clay", "#8a6a4e"], ["slip grey", "#a8a092"], ["cast iron", "#28282c"], ["pallid flesh", "#c8a48e"], ["straw ochre", "#c4a454"]],
+    "cast": ["binding-word gold from the runes cut in clay and iron", "#ffc23a"],
+    "body": {"man": "bear, musclegut, mature and lean rune-binders", "woman": "thick and curvy rune-binders"}
+  }
+}

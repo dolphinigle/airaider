@@ -1,0 +1,1258 @@
+[
+ {
+  "type": "Celestials",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Host shieldbearer",
+  "member": "angels",
+  "people": true,
+  "race": "celestial",
+  "gender": "man",
+  "height_cm": 216,
+  "build": "hunk",
+  "body": "a tall hunk build, broad shoulders, a broad hard chest, marble-white skin, two great white feathered wings folded at the back",
+  "face": "a stern handsome face carved like marble, pupil-less pale gold eyes, a straight nose, short silver-white curls, a thin ring of gold floating behind the head",
+  "expression": "a cold, unmoved stare over the shield",
+  "archetype_family": "zealot",
+  "twist": "has never taken a step back since the host was made, and does not know how",
+  "personality": "plants the wing-shield and lets the squad break on it",
+  "clothing_family": "armored",
+  "clothes": "a silver scale hauberk to mid-thigh, white-gold pauldrons shaped like folded feathers, a gold sash, silver greaves, sandalled feet",
+  "details": "a thin ring of gold floating behind the head, feather-shaped pauldrons",
+  "gear": "a tall silver tower shield shaped like a folded wing on his left arm, and a long silver-headed spear held upright in his right hand",
+  "item": "shield + point",
+  "colors": [
+   [
+    "silver",
+    "#b4bcc8"
+   ],
+   [
+    "sash gold",
+    "#c89a30"
+   ],
+   [
+    "scale steel",
+    "#6a7280"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Wheel at the Gate",
+  "member": "thrones",
+  "people": false,
+  "race": "throne",
+  "gender": "none",
+  "height_cm": 330,
+  "build": "colossal",
+  "body": "three great interlocking wheels of white gold turning round one another, their rims ringed with white feathered wings, standing on its lowest rim",
+  "face": "one great eye at the hub, blue as the sky, ringed in gold lashes, with no face around it",
+  "expression": "a vast, majestic stillness",
+  "archetype_family": "relentless sentinel",
+  "twist": "has turned at the gate of the host since before the first star and has let no one by",
+  "personality": "rolls into the way and turns, and the squad cannot pass it",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "gold squiggles of a forgotten script round every rim, small wings folded along the spokes",
+  "gear": "its own great rings turned edge-on to the squad as a wall, and its feathered wings",
+  "item": "shield: the rings · the wings strike",
+  "colors": [
+   [
+    "white gold",
+    "#e2c878"
+   ],
+   [
+    "eye blue",
+    "#3a6ad0"
+   ],
+   [
+    "feather white",
+    "#f8f8f4"
+   ]
+  ],
+  "look": "A majestic, terrifying living wheel of white gold ringed with wings round one great eye",
+  "tone": "cool",
+  "signature": "three interlocking wheels the height of a gatehouse",
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Winged bull of the host",
+  "member": "heavenly beasts",
+  "people": false,
+  "race": "winged bull",
+  "gender": "none",
+  "height_cm": 230,
+  "build": "hulking",
+  "body": "a massive white bull standing on its hind legs like a man, a deep muscled chest and huge arms, cloven hooves, white feathered wings folded at its back",
+  "face": "a broad white bull's head, long horns capped in gold, pale gold eyes, a gold ring through the nose",
+  "expression": "a proud, crushing glare",
+  "archetype_family": "territorial brute",
+  "twist": "was the plough-bull of the heavens until the host needed it to plough men",
+  "personality": "lowers the horns and charges straight through the line",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "gold caps on the horns, a gold ring through the nose, a band of white-gold round each arm",
+  "gear": "its own gold-capped horns and its great hooves",
+  "item": "natural (horns) · the horns strike",
+  "colors": [
+   [
+    "pearl",
+    "#f0ece4"
+   ],
+   [
+    "horn gold",
+    "#d0a040"
+   ],
+   [
+    "hoof slate",
+    "#5a5e66"
+   ]
+  ],
+  "look": "An attractive, heavily muscled winged white bull-man with gold-capped horns",
+  "tone": "attractive",
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The White Lion of the Last Gate",
+  "member": "heavenly beasts",
+  "people": false,
+  "race": "winged lion",
+  "gender": "none",
+  "height_cm": 320,
+  "build": "hulking",
+  "body": "a colossal white lion standing on four great paws, a deep muscled chest, a thick white-gold mane, two huge white feathered wings folded high",
+  "face": "a broad noble lion's head, a white-gold mane, pupil-less pale gold eyes, long white fangs",
+  "expression": "a majestic, terrible wrath",
+  "archetype_family": "apex predator",
+  "twist": "guards the last gate of the host and has eaten every thief who reached it",
+  "personality": "pounces into the thick of the squad and bats them aside",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a gold collar of feathers round the neck, gold caps on the claws",
+  "gear": "its own great paws and gold-capped claws",
+  "item": "natural (paws) · the claws strike",
+  "colors": [
+   [
+    "white gold",
+    "#e2c878"
+   ],
+   [
+    "lion white",
+    "#f0ece0"
+   ],
+   [
+    "mane amber",
+    "#d0903a"
+   ]
+  ],
+  "look": "A majestic, huge winged white lion with a white-gold mane",
+  "tone": "cool",
+  "signature": "a body the size of a cart and wings that fold higher than a man",
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Sky lynx",
+  "member": "heavenly beasts",
+  "people": false,
+  "race": "sky lynx",
+  "gender": "none",
+  "height_cm": 150,
+  "build": "lithe",
+  "body": "a long lean white lynx standing on its hind legs, hard sleek muscle, long clawed forepaws, small white feathered wings at the shoulders, a short tail",
+  "face": "a sharp lynx's head, black ear tufts, pale gold eyes with slit pupils, white whiskers",
+  "expression": "a cold, hunting stare",
+  "archetype_family": "cunning stalker",
+  "twist": "falls on its prey out of a clear sky and is gone before the shadow passes",
+  "personality": "drops in, rakes twice, and springs clear",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "faint grey rosettes on the white fur, a thin gold band on one ear",
+  "gear": "its own long hooked claws on both forepaws",
+  "item": "natural (claws ×2) · the claws strike",
+  "colors": [
+   [
+    "sky azure",
+    "#6aa6dc"
+   ],
+   [
+    "lynx white",
+    "#e8e8ec"
+   ],
+   [
+    "rosette grey",
+    "#5a5e6a"
+   ]
+  ],
+  "look": "A sleek, deadly white sky lynx with small feathered wings",
+  "tone": "attractive",
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Blade of Mercy",
+  "member": "angels",
+  "people": true,
+  "race": "celestial",
+  "gender": "woman",
+  "height_cm": 232,
+  "build": "slender",
+  "body": "a very tall slender build, long legs, a narrow waist, night-blue skin dusted with tiny white stars, two dark grey-blue feathered wings",
+  "face": "a cold lovely face, pupil-less silver eyes, a fine straight nose, a thin unsmiling mouth, long straight silver hair, a thin ring of gold floating behind the head",
+  "expression": "a cold, pitiless calm",
+  "archetype_family": "zealot",
+  "twist": "gives every foe the mercy of a quick death and never asks whether they wanted it",
+  "personality": "steps in between heartbeats, cuts twice, and is already elsewhere",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted silver scale bodice covering the bust, a long dark blue skirt split to mid-thigh over fitted silver leggings, silver bracers, sandals",
+  "details": "a thin ring of gold floating behind the head, a silver chain at the brow",
+  "gear": "two long thin silver swords, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "silver",
+    "#b4bcc8"
+   ],
+   [
+    "night blue",
+    "#1e2a4a"
+   ],
+   [
+    "star white",
+    "#f4f4f8"
+   ]
+  ],
+  "signature": "night-blue star-dusted skin and two silver swords no common angel bears",
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Host swordsman",
+  "member": "angels",
+  "people": true,
+  "race": "celestial",
+  "gender": "man",
+  "height_cm": 208,
+  "build": "lean",
+  "body": "a tall lean build, long hard muscle, pale gold skin, two white feathered wings folded at the back",
+  "face": "a calm severe face, pupil-less pale gold eyes, a fine jaw, short swept-back golden hair, a thin ring of gold floating behind the head",
+  "expression": "a cold, zealous stare",
+  "archetype_family": "zealot",
+  "twist": "drills the same cut ten thousand times a day so that no mortal will ever see a second",
+  "personality": "steps in, cuts once, steps back into line",
+  "clothing_family": "uniform, plain",
+  "clothes": "a white linen tunic to the knee under a silver cuirass, a pale blue cloak pinned at one shoulder, silver greaves, sandals",
+  "details": "a thin ring of gold floating behind the head, a bronze band round one arm",
+  "gear": "a straight silver arming sword in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "silver",
+    "#b4bcc8"
+   ],
+   [
+    "tunic white",
+    "#f2f0ea"
+   ],
+   [
+    "bronze",
+    "#9a7a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The First Sword",
+  "member": "angels",
+  "people": true,
+  "race": "celestial",
+  "gender": "man",
+  "height_cm": 245,
+  "build": "hunk",
+  "body": "a towering hunk build, broad shoulders, a broad hard chest, marble-white skin, four white feathered wings, two folded high and two low",
+  "face": "a stern noble face carved like marble, pupil-less white-gold eyes, a square jaw, long white-gold hair tied back, a heavier ring of gold floating behind the head",
+  "expression": "an imperious, cold command",
+  "archetype_family": "tyrant",
+  "twist": "was the first blade the host ever forged and judges every other sword against itself",
+  "personality": "walks in, parries everything, and ends the fight with one cut",
+  "clothing_family": "armored",
+  "clothes": "white-gold plate over a steel-blue gambeson, a long ivory cloak, plated boots",
+  "details": "a heavier gold ring behind the head, four wings, a blue gem at the sword's pommel",
+  "gear": "a long silver bastard sword with a white-gold crossguard in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "white gold",
+    "#e2c878"
+   ],
+   [
+    "gambeson steel-blue",
+    "#5a6a8a"
+   ],
+   [
+    "cloak ivory",
+    "#ece6d6"
+   ]
+  ],
+  "signature": "four wings and the first sword the host ever forged",
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Host archer",
+  "member": "angels",
+  "people": true,
+  "race": "celestial",
+  "gender": "woman",
+  "height_cm": 206,
+  "build": "curvy",
+  "body": "a tall curvy build, a full bust, a narrow waist, full hips, pale rose-gold skin, two white feathered wings tipped in rose",
+  "face": "a cool lovely face, pupil-less pale gold eyes, a fine nose, full lips, long pale rose-blonde hair in a braid, a thin ring of gold floating behind the head",
+  "expression": "a cold, distant stare down the arrow",
+  "archetype_family": "hollow puppet",
+  "twist": "has never seen a face she shot, only the shape against the sky",
+  "personality": "stands back, draws, and lets fly at whatever stands tallest",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted white tunic with a silver scale bodice over the bust, a teal sash, fitted white leggings, silver greaves",
+  "details": "a thin ring of gold floating behind the head, a silver archer's ring on her thumb",
+  "gear": "a tall longbow of white ash strung with gold, and a teal quiver of white-fletched arrows at her hip",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "dawn rose",
+    "#e4a8a4"
+   ],
+   [
+    "bow ash",
+    "#e0d4b8"
+   ],
+   [
+    "quiver teal",
+    "#2a6a6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Watcher on the Spire",
+  "member": "angels",
+  "people": true,
+  "race": "celestial",
+  "gender": "man",
+  "height_cm": 252,
+  "build": "bara",
+  "body": "a towering bara build, a massive chest and shoulders, thick arms, sun-gold skin, two huge grey-white feathered wings",
+  "face": "a broad stern face, pupil-less pale blue eyes, a heavy brow, a short white-gold beard, a thin ring of gold floating behind the head",
+  "expression": "a fanatic, unblinking watch",
+  "archetype_family": "fanatic",
+  "twist": "has watched the mortal world from one spire for a thousand years and shot every sinner he saw",
+  "personality": "plants his feet, draws the great bow, and does not miss",
+  "clothing_family": "armored",
+  "clothes": "a silver breastplate over a sky-blue tunic, a grey-white feathered half-cape, silver vambraces, greaves, sandals",
+  "details": "a thin ring of gold floating behind the head, a silver eye-shaped clasp at the cape",
+  "gear": "a great white longbow as tall as himself, strung with gold, and a quiver of long silver arrows",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "sky azure",
+    "#6aa6dc"
+   ],
+   [
+    "wing grey",
+    "#9aa0aa"
+   ],
+   [
+    "sun gold skin",
+    "#d8a860"
+   ]
+  ],
+  "signature": "a great white bow as tall as himself that shoots from spire to valley",
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Halo-owl",
+  "member": "heavenly beasts",
+  "people": false,
+  "race": "halo-owl",
+  "gender": "none",
+  "height_cm": 95,
+  "build": "small",
+  "body": "a small round white owl barred with grey-brown, standing on gold-taloned feet, broad white wings edged with razor-stiff feathers",
+  "face": "a round flat owl's face, huge pale gold eyes, a small hooked gold beak, a crest of feathers shaped like a little ring",
+  "expression": "a spiteful, unblinking glare",
+  "archetype_family": "cunning stalker",
+  "twist": "plucks its sharpest feathers to throw and grows them back before dawn",
+  "personality": "hops forward and flicks volley after volley of feathers at the squad",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a ring-shaped crest of gold feathers, gold talons",
+  "gear": "its own razor-stiff wing feathers, flicked out in volleys",
+  "item": "natural (wings) · flicks feathers from the wings",
+  "colors": [
+   [
+    "dawn rose",
+    "#e4a8a4"
+   ],
+   [
+    "owl bar grey-brown",
+    "#8a7a6a"
+   ],
+   [
+    "crest gold",
+    "#e0b030"
+   ]
+  ],
+  "look": "A spiteful little round white owl with a ring-shaped gold crest",
+  "tone": "cute",
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Storm of Feathers",
+  "member": "angels",
+  "people": true,
+  "race": "celestial",
+  "gender": "woman",
+  "height_cm": 232,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build, a full bust, a narrow waist, wide hips, marble-white skin, six white feathered wings, two at the shoulders, two at the waist, two at the hips",
+  "face": "a fierce beautiful face, pupil-less white-gold eyes, high cheekbones, long white hair flying loose, a thin ring of gold floating behind the head",
+  "expression": "a zealous, burning glare",
+  "archetype_family": "zealot",
+  "twist": "sheds a feather for every sin she has seen, and she has seen a great many",
+  "personality": "spreads her six wings and sends volley after volley of feathers into the squad",
+  "clothing_family": "armored",
+  "clothes": "a white-gold breastplate fully covering the bust, a short skirt of white-gold plates over fitted white leggings, gold vambraces, sandals",
+  "details": "a thin ring of gold floating behind the head, six wings",
+  "gear": "her own six wings of razor-stiff feathers, flicked out in volleys",
+  "item": "natural (wings ×6) · flicks feathers from the wings",
+  "colors": [
+   [
+    "pearl",
+    "#f0ece4"
+   ],
+   [
+    "plate white-gold",
+    "#e8d8a0"
+   ],
+   [
+    "sky deep",
+    "#3a5a9a"
+   ]
+  ],
+  "signature": "six wings of razor-stiff feathers",
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Javelin angel",
+  "member": "angels",
+  "people": true,
+  "race": "celestial",
+  "gender": "man",
+  "height_cm": 212,
+  "build": "hunk",
+  "body": "a tall hunk build, broad shoulders, a hard chest, a narrow waist, pale bronze skin, two white feathered wings",
+  "face": "a hard handsome face, pupil-less pale gold eyes, a strong jaw, short dark gold hair, a thin ring of gold floating behind the head",
+  "expression": "a cold, zealous glare",
+  "archetype_family": "fanatic",
+  "twist": "counts his throws in prayers and has never finished one",
+  "personality": "steps forward and hurls one javelin after another",
+  "clothing_family": "military",
+  "clothes": "a white linen tunic to mid-thigh under a bronze-studded leather corslet, a pale blue cloak, bronze greaves, sandals",
+  "details": "a thin ring of gold floating behind the head, bronze arm rings",
+  "gear": "a quiver of silver javelins at his hip, one raised in his right hand to throw",
+  "item": "thrown (javelin)",
+  "colors": [
+   [
+    "white gold",
+    "#e2c878"
+   ],
+   [
+    "corslet bronze",
+    "#8a6a3a"
+   ],
+   [
+    "cloak pale blue",
+    "#9ac0e0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Starfall",
+  "member": "angels",
+  "people": true,
+  "race": "celestial",
+  "gender": "woman",
+  "height_cm": 245,
+  "build": "athletic",
+  "body": "a towering athletic build, broad strong shoulders, long powerful arms, hard abs, night-blue skin dusted with white stars, two great dark blue feathered wings",
+  "face": "a fierce face, pupil-less white eyes, a strong jaw, cropped silver hair, a thin ring of gold floating behind the head",
+  "expression": "a savage, triumphant glare",
+  "archetype_family": "savage",
+  "twist": "throws javelins forged from fallen stars and goes to fetch each one from the crater",
+  "personality": "steps forward and hurls the star-iron javelins like falling stars",
+  "clothing_family": "armored",
+  "clothes": "a silver scale cuirass fully covering the bust, a short silver-plated war skirt over fitted dark blue leggings, silver greaves",
+  "details": "a thin ring of gold floating behind the head, star-dust on the shoulders",
+  "gear": "a quiver of long gold-headed javelins of dark star-iron at her hip, one raised in her right hand to throw",
+  "item": "thrown (javelin)",
+  "colors": [
+   [
+    "silver",
+    "#b4bcc8"
+   ],
+   [
+    "star-iron black",
+    "#22242e"
+   ],
+   [
+    "javelin gold",
+    "#e0b848"
+   ]
+  ],
+  "signature": "javelins forged from fallen stars",
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Island anointed phial-bearer",
+  "member": "the anointed",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "beach",
+  "skin": "brown",
+  "height_cm": 176,
+  "build": "curvy",
+  "body": "a curvy build, a full bust, a narrow waist, full hips, warm golden-brown skin",
+  "face": "a Polynesian islander face: warm golden-brown skin, a broad soft nose, full lips, dark eyes gone pale gold, long wavy black hair, a thin ring of gold floating behind the head",
+  "expression": "a hollow, serene blankness",
+  "archetype_family": "hollow puppet",
+  "twist": "forgot her own name the day the host raised her and answers only to the phials",
+  "personality": "walks forward without hurry and throws whatever phial her hand finds",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long white linen dress with a laced silver bodice over the bust, a pale rose sash, bare feet",
+  "details": "a thin ring of gold floating behind the head, a string of pearls round one wrist",
+  "gear": "a sash of glass phials of quicksilver, one raised in her right hand to throw",
+  "item": "thrown (phial)",
+  "colors": [
+   [
+    "dawn rose",
+    "#e4a8a4"
+   ],
+   [
+    "dress white",
+    "#f2efe8"
+   ],
+   [
+    "quicksilver",
+    "#9aa4b0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Alchemist of the Spheres",
+  "member": "angels",
+  "people": true,
+  "race": "celestial",
+  "gender": "man",
+  "height_cm": 238,
+  "build": "mature",
+  "body": "a tall mature build, broad shoulders, a strong lean frame, pale gold skin, four white feathered wings folded close",
+  "face": "a long wise severe face, pupil-less white-gold eyes, a long white beard, long white hair, a thin ring of gold floating behind the head",
+  "expression": "a cold, superior judgement",
+  "archetype_family": "tyrant",
+  "twist": "distilled the first stars and keeps their leavings in glass",
+  "personality": "stands back and lobs his crystal spheres where the squad is thickest",
+  "clothing_family": "costume",
+  "clothes": "long sea-green robes embroidered with gold rings, an indigo mantle, a belt hung with crystal spheres, sandals",
+  "details": "a thin ring of gold floating behind the head, a gold astrolabe at the belt",
+  "gear": "a belt of clear crystal spheres, one raised in his right hand to throw",
+  "item": "thrown (sphere)",
+  "colors": [
+   [
+    "white gold",
+    "#e2c878"
+   ],
+   [
+    "mantle indigo",
+    "#4a4a9a"
+   ],
+   [
+    "robe sea-green",
+    "#3a8a7a"
+   ]
+  ],
+  "signature": "crystal spheres holding the leavings of the first stars",
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Lesser throne",
+  "member": "thrones",
+  "people": false,
+  "race": "throne",
+  "gender": "none",
+  "height_cm": 170,
+  "build": "floating",
+  "body": "a living ring of white gold as tall as a man, standing on its lower rim, four white feathered wings folded round it",
+  "face": "one great eye at the centre of the ring, pale gold, ringed in gold lashes, with no face around it",
+  "expression": "an unblinking, eerie stare",
+  "archetype_family": "hive mind",
+  "twist": "sees every sin the squad ever did and turns them all into chains",
+  "personality": "turns slowly to face the squad and stares until they falter",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "gold squiggles of an old script round the rim",
+  "gear": "its own great eye",
+  "item": "natural (eye) · casts from the eye",
+  "colors": [
+   [
+    "white gold",
+    "#e2c878"
+   ],
+   [
+    "rim pale gold",
+    "#f0dca0"
+   ],
+   [
+    "eye blue",
+    "#4a7ad0"
+   ]
+  ],
+  "look": "An eerie, majestic ring of white gold round one great eye, with feathered wings",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Eye Above",
+  "member": "thrones",
+  "people": false,
+  "race": "throne",
+  "gender": "none",
+  "height_cm": 300,
+  "build": "colossal",
+  "body": "a great sphere of crossed white-gold rings, each rim ringed with white feathered wings, resting on its lowest rim",
+  "face": "one vast eye at the heart of the rings, pale silver-blue, ringed in gold lashes, with no face around it",
+  "expression": "an ancient, crushing gaze",
+  "archetype_family": "relentless sentinel",
+  "twist": "has looked on the world since the first morning and has forgiven nothing it saw",
+  "personality": "turns its vast eye on the squad and they cannot move under it",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "rings of gold squiggles turning inside rings, a hundred small wings",
+  "gear": "its own vast eye",
+  "item": "natural (eye) · casts from the eye",
+  "colors": [
+   [
+    "silver",
+    "#b4bcc8"
+   ],
+   [
+    "ring gold",
+    "#c8a040"
+   ],
+   [
+    "eye silver-blue",
+    "#a0c0e8"
+   ]
+  ],
+  "look": "A terrifying, majestic sphere of white-gold rings and wings round one vast eye",
+  "tone": "fearsome",
+  "signature": "a sphere of crossed rings with a hundred wings round one vast eye",
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Host horn-caller",
+  "member": "angels",
+  "people": true,
+  "race": "celestial",
+  "gender": "woman",
+  "height_cm": 204,
+  "build": "curvy",
+  "body": "a tall curvy build, a full bust, a narrow waist, full hips, pale gold skin, two white feathered wings tipped in gold",
+  "face": "a stern lovely face, pupil-less pale gold eyes, a fine nose, full lips, long honey-gold hair in a crown braid, a thin ring of gold floating behind the head",
+  "expression": "a zealous, blazing glare",
+  "archetype_family": "zealot",
+  "twist": "sounds the horn that topples walls and has toppled a few that had people on them",
+  "personality": "raises the horn and blasts the squad's ranks apart",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted white tunic dress to the knee with a silver scale bodice over the bust, fitted white leggings, a deep teal cloak, sandals",
+  "details": "a thin ring of gold floating behind the head, a silver horn-cord across the chest",
+  "gear": "a long straight silver horn held in both hands",
+  "item": "focus (horn) · casts from the horn's bell",
+  "colors": [
+   [
+    "sky azure",
+    "#6aa6dc"
+   ],
+   [
+    "cloak deep teal",
+    "#1e5a5a"
+   ],
+   [
+    "honey gold",
+    "#d0a050"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Herald of Ruin",
+  "member": "angels",
+  "people": true,
+  "race": "celestial",
+  "gender": "man",
+  "height_cm": 256,
+  "build": "hunk",
+  "body": "a towering hunk build, broad shoulders, a broad hard chest, sun-gold skin, four great white-gold feathered wings",
+  "face": "a fierce noble face, pupil-less white eyes, a strong jaw, long white-gold hair, a thin ring of gold floating behind the head",
+  "expression": "a wrathful, triumphant glare",
+  "archetype_family": "butcher",
+  "twist": "has sounded the fall of three cities and is looking for a fourth",
+  "personality": "plants his feet and sounds the great horn, and the ground breaks under the squad",
+  "clothing_family": "armored",
+  "clothes": "white-gold plate over a white tunic, a long sky-blue cloak, plated boots",
+  "details": "a thin ring of gold floating behind the head, four wings",
+  "gear": "a great straight gold horn as long as a man, held in both hands",
+  "item": "focus (horn) · casts from the horn's bell",
+  "colors": [
+   [
+    "white gold",
+    "#e2c878"
+   ],
+   [
+    "cloak sky",
+    "#5a8ac8"
+   ],
+   [
+    "plate pale gold",
+    "#f0e0b0"
+   ]
+  ],
+  "signature": "a gold horn as long as a man that has sounded the fall of cities",
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "White serpent of the host",
+  "member": "heavenly beasts",
+  "people": false,
+  "race": "winged serpent",
+  "gender": "none",
+  "height_cm": 200,
+  "build": "serpentine",
+  "body": "a long white-scaled serpent reared up on its coils, a pair of white feathered wings at the neck like a hood",
+  "face": "a narrow white serpent's head, pale gold eyes, a gold crest of small feathers, long fangs",
+  "expression": "a cold, majestic stare",
+  "archetype_family": "cunning stalker",
+  "twist": "strikes only the one who lied last",
+  "personality": "rears up, fixes one foe, and strikes from its open jaws",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "gold scales along the belly, a ring of gold feathers round the neck",
+  "gear": "its own jaws",
+  "item": "natural (maw) · casts from the maw",
+  "colors": [
+   [
+    "pearl",
+    "#f0ece4"
+   ],
+   [
+    "belly gold",
+    "#d8b048"
+   ],
+   [
+    "wing blue-grey",
+    "#7a8aa8"
+   ]
+  ],
+  "look": "A cool, sleek white serpent with feathered wings at its neck",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Coiled Dawn",
+  "member": "heavenly beasts",
+  "people": false,
+  "race": "winged serpent",
+  "gender": "none",
+  "height_cm": 380,
+  "build": "serpentine",
+  "body": "a vast white serpent reared up on great coils, scales flushed rose and gold like a dawn sky, four feathered wings spread from its neck like a hood",
+  "face": "a long majestic serpent's head, pupil-less pale gold eyes, a crest of gold feathers, long white fangs",
+  "expression": "a majestic, ancient contempt",
+  "archetype_family": "ancient sovereign",
+  "twist": "coiled round the world's first morning and strikes at whatever wakes too early",
+  "personality": "rears high on its coils and strikes one foe with its open jaws",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "rose and gold scales along the throat, a crest of gold feathers",
+  "gear": "its own jaws",
+  "item": "natural (maw) · casts from the maw",
+  "colors": [
+   [
+    "dawn rose",
+    "#e4a8a4"
+   ],
+   [
+    "scale white",
+    "#f4f0ec"
+   ],
+   [
+    "crest gold",
+    "#e0b040"
+   ]
+  ],
+  "look": "A majestic, vast white serpent flushed with dawn colours, with four feathered wings",
+  "tone": "attractive",
+  "signature": "four feathered wings and coils as thick as a tower",
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Glaive angel",
+  "member": "angels",
+  "people": true,
+  "race": "celestial",
+  "gender": "man",
+  "height_cm": 214,
+  "build": "hunk",
+  "body": "a tall hunk build, broad shoulders, a hard chest, a narrow waist, marble-white skin, two white feathered wings",
+  "face": "a stern handsome face, pupil-less pale gold eyes, a straight nose, short white hair, a thin ring of gold floating behind the head",
+  "expression": "a zealous, wrathful glare",
+  "archetype_family": "zealot",
+  "twist": "carries the glaive that cut a deserter's wings off, and wants another pair",
+  "personality": "charges in and sweeps the glaive through the front rank",
+  "clothing_family": "armored",
+  "clothes": "a silver scale hauberk, white-gold pauldrons, a pale rose sash, silver greaves, sandals",
+  "details": "a thin ring of gold floating behind the head, a rose ribbon on the glaive's haft",
+  "gear": "a long silver glaive with a curved blade, held in both hands",
+  "item": "haft: the glaive blade glows",
+  "colors": [
+   [
+    "dawn rose",
+    "#e4a8a4"
+   ],
+   [
+    "hauberk silver-grey",
+    "#8a9098"
+   ],
+   [
+    "marble white",
+    "#f2f0ec"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Unsheathed",
+  "member": "angels",
+  "people": true,
+  "race": "celestial",
+  "gender": "woman",
+  "height_cm": 252,
+  "build": "voluptuous",
+  "body": "a towering voluptuous build, a full bust, a narrow waist, wide hips, strong arms, sun-gold skin, two huge white-gold feathered wings",
+  "face": "a fierce beautiful face, pupil-less white eyes, high cheekbones, long white-gold hair bound back, a thin ring of gold floating behind the head",
+  "expression": "an imperious, wrathful glare",
+  "archetype_family": "tyrant",
+  "twist": "has not sheathed her sword since the war of the skies and does not mean to",
+  "personality": "strides into the squad swinging the greatsword in long arcs",
+  "clothing_family": "armored",
+  "clothes": "white-gold plate fully covering the bust, a long sky-blue war skirt slit to mid-thigh over plated leggings, plated boots",
+  "details": "a thin ring of gold floating behind the head, gold feathers worked into the pauldrons",
+  "gear": "a great two-handed silver greatsword as long as she is tall, held in both hands",
+  "item": "blade: the greatsword glows",
+  "colors": [
+   [
+    "white gold",
+    "#e2c878"
+   ],
+   [
+    "skirt sky",
+    "#4a7ab8"
+   ],
+   [
+    "gold skin",
+    "#d0a060"
+   ]
+  ],
+  "signature": "a greatsword that has not been sheathed since the war of the skies",
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Lyre angel",
+  "member": "angels",
+  "people": true,
+  "race": "celestial",
+  "gender": "woman",
+  "height_cm": 200,
+  "build": "slender",
+  "body": "a tall slender build, long legs, a narrow waist, pale silver skin, two white feathered wings",
+  "face": "a serene cold face, pupil-less silver eyes, a fine nose, a small mouth, long straight silver-blonde hair, a thin ring of gold floating behind the head",
+  "expression": "a hollow, rapt stillness",
+  "archetype_family": "hollow puppet",
+  "twist": "plays one note the host gave her and has forgotten every other",
+  "personality": "stands at the back and plays, and the host fights harder",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a long fitted white gown with long sleeves, a silver girdle, a pale blue overdress, bare feet",
+  "details": "a thin ring of gold floating behind the head, silver rings on every finger",
+  "gear": "a silver lyre held in her left arm, played with her right hand",
+  "item": "focus (lyre) · casts from the strings",
+  "colors": [
+   [
+    "silver",
+    "#b4bcc8"
+   ],
+   [
+    "overdress pale blue",
+    "#a8c8e8"
+   ],
+   [
+    "gown white",
+    "#f6f4f0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Choirmistress",
+  "member": "angels",
+  "people": true,
+  "race": "celestial",
+  "gender": "woman",
+  "height_cm": 240,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build, a full bust, a narrow waist, wide hips, marble-white skin, four white feathered wings",
+  "face": "an imperious lovely face, pupil-less gold eyes, full lips, long rose-gold hair in coils, a thin ring of gold floating behind the head",
+  "expression": "an imperious, rapt command",
+  "archetype_family": "tyrant",
+  "twist": "conducts the choir of the host and silences forever any voice that sings off key",
+  "personality": "plays the great lyre and the whole host rises at her chord",
+  "clothing_family": "costume",
+  "clothes": "a white silk gown with a boned gold bodice fully covering the bust, a long rose mantle, gold armbands, sandals",
+  "details": "a thin ring of gold floating behind the head, a gold conductor's rod at the girdle",
+  "gear": "a tall gold lyre as tall as her chest, held in her left arm and played with her right hand",
+  "item": "focus (lyre) · casts from the strings",
+  "colors": [
+   [
+    "dawn rose",
+    "#e4a8a4"
+   ],
+   [
+    "bodice gold",
+    "#d8b048"
+   ],
+   [
+    "mantle deep rose",
+    "#a04a5a"
+   ]
+  ],
+  "signature": "a gold lyre whose chord the whole host answers",
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Korean blindfolded anointed",
+  "member": "the anointed",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "korean",
+  "skin": "fair",
+  "height_cm": 180,
+  "build": "lean",
+  "body": "a lean build, long arms, fair skin",
+  "face": "a Korean face: fair skin, a narrow jaw, a straight nose, thin lips, the eyes hidden under a white linen blindfold, short straight black hair, a thin ring of gold floating behind the head",
+  "expression": "a cold, fanatic stillness",
+  "archetype_family": "fanatic",
+  "twist": "gave his eyes to the host and now sees only the sins of whoever stands before him",
+  "personality": "turns his blindfold toward a foe and names their sin aloud",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long white linen robe belted with a silver cord, a charcoal overcoat, white trousers, bare feet",
+  "details": "a thin ring of gold floating behind the head, a white linen blindfold",
+  "gear": "a bundle of white feathers bound with gold thread, held up in his right hand",
+  "item": "focus (feathers) · casts from the feathers",
+  "colors": [
+   [
+    "pearl",
+    "#f0ece4"
+   ],
+   [
+    "overcoat charcoal",
+    "#2e3036"
+   ],
+   [
+    "thread gold",
+    "#c89a30"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Blind Judge",
+  "member": "angels",
+  "people": true,
+  "race": "celestial",
+  "gender": "man",
+  "height_cm": 240,
+  "build": "mature",
+  "body": "a tall mature build, broad shoulders, a lean strong frame, marble-white skin, two great grey-white feathered wings",
+  "face": "a stern aged face, a white silk blindfold over the eyes, a long white beard, long white hair, a heavy ring of gold floating behind the head",
+  "expression": "a cold, final judgement",
+  "archetype_family": "cold killer",
+  "twist": "judged a million souls blind and has never once been wrong, he says",
+  "personality": "raises the feather sceptre and pronounces a sentence on one foe",
+  "clothing_family": "costume",
+  "clothes": "long robes of grey-white silk with a high collar, a silver stole, sandals",
+  "details": "a white silk blindfold, a heavy gold ring behind the head, a silver seal ring",
+  "gear": "a long sceptre of white feathers bound with gold, held up in his right hand",
+  "item": "focus (feather sceptre) · casts from the feathers",
+  "colors": [
+   [
+    "silver",
+    "#b4bcc8"
+   ],
+   [
+    "robe grey-white",
+    "#dcdcd8"
+   ],
+   [
+    "stole slate",
+    "#4a5262"
+   ]
+  ],
+  "signature": "a blindfold that sees sins, and a sceptre of white feathers",
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Host paladin",
+  "member": "angels",
+  "people": true,
+  "race": "celestial",
+  "gender": "man",
+  "height_cm": 212,
+  "build": "hunk",
+  "body": "a tall hunk build, broad shoulders, a broad chest, pale bronze skin, two white feathered wings",
+  "face": "a stern handsome face, pupil-less pale gold eyes, a square jaw, a short dark gold beard, short dark gold hair, a thin ring of gold floating behind the head",
+  "expression": "a fanatic, unbending glare",
+  "archetype_family": "zealot",
+  "twist": "took the host's oath before the world had a name and keeps it word for word",
+  "personality": "holds the line before the choir and answers every blow with the mace",
+  "clothing_family": "armored",
+  "clothes": "white-gold plate over a white surcoat with a silver eight-pointed star, a pale blue cloak, plated boots",
+  "details": "a thin ring of gold floating behind the head, a silver star on the surcoat",
+  "gear": "a silver heater shield bearing a white eight-pointed star on his left arm and a silver flanged mace in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "white gold",
+    "#e2c878"
+   ],
+   [
+    "surcoat white",
+    "#f4f2ee"
+   ],
+   [
+    "cloak deep blue",
+    "#2a3a6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Shield of the Throne",
+  "member": "angels",
+  "people": true,
+  "race": "celestial",
+  "gender": "woman",
+  "height_cm": 248,
+  "build": "curvy",
+  "body": "a towering curvy build, a full bust, a narrow waist, full hips, strong arms, marble-white skin, four white feathered wings tipped in gold",
+  "face": "a stern beautiful face, pupil-less gold eyes, a strong jaw, long white hair bound under a winged silver circlet, a thin ring of gold floating behind the head",
+  "expression": "an imperious, unbending command",
+  "archetype_family": "glutton for power",
+  "twist": "stands at the right hand of the Throne and means to sit in it one day",
+  "personality": "plants the great shield and drives the spear over its rim",
+  "clothing_family": "armored",
+  "clothes": "white-gold plate fully covering the bust, a long dawn-rose war skirt slit to mid-thigh over plated leggings, plated boots",
+  "details": "a thin ring of gold floating behind the head, a winged silver circlet",
+  "gear": "a great round silver shield ringed with gold feathers on her left arm and a long silver spear in her right hand",
+  "item": "shield + point",
+  "colors": [
+   [
+    "dawn rose",
+    "#e4a8a4"
+   ],
+   [
+    "plate white-gold",
+    "#ecdcae"
+   ],
+   [
+    "steel blue",
+    "#4a5a7a"
+   ]
+  ],
+  "signature": "a great round shield ringed with gold feathers",
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Nordic eagle-keeper anointed",
+  "member": "the anointed",
+  "people": true,
+  "race": "northerner",
+  "gender": "man",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 192,
+  "build": "bear",
+  "body": "a big bear build, a broad heavy chest and belly, thick arms, fair ruddy skin with a light dusting of red-gold chest hair",
+  "face": "a Nordic face: fair ruddy skin, broad high cheekbones, pale blue eyes gone silver, a thick red-gold beard, short red-gold hair, a thin ring of gold floating behind the head",
+  "expression": "a cold, zealous glare",
+  "archetype_family": "zealot",
+  "twist": "was a falconer who prayed for a sign, and the host sent him its eagle and took the rest of him",
+  "personality": "looses the eagle at a foe and follows it in with the spear",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long white wool tunic belted with silver, a grey fur-trimmed cloak, white trousers, wrapped boots, a thick falconer's glove",
+  "details": "a thin ring of gold floating behind the head, a falconer's glove",
+  "gear": "a short silver spear in his right hand; a great white eagle perched on his gloved left arm",
+  "item": "companion (white eagle) + point (spear)",
+  "colors": [
+   [
+    "silver",
+    "#b4bcc8"
+   ],
+   [
+    "beard red-gold",
+    "#c06a30"
+   ],
+   [
+    "cloak grey",
+    "#6a6a6e"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Celestials",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Stag-Herd",
+  "member": "angels",
+  "people": true,
+  "race": "celestial",
+  "gender": "woman",
+  "height_cm": 238,
+  "build": "curvy",
+  "body": "a tall curvy build, a full bust, a narrow waist, full hips, pale green-gold skin, two white feathered wings",
+  "face": "a cold lovely face, pupil-less pale gold eyes, a fine nose, long pale gold hair crowned with small white antlers, a thin ring of gold floating behind the head",
+  "expression": "a cold, imperious stare",
+  "archetype_family": "cold killer",
+  "twist": "herds the white stags of the host and drives them through anyone who hunts them",
+  "personality": "points the crook, and the great stag charges",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted moss-green and white gown with long sleeves, a silver girdle, a white fur mantle, soft boots",
+  "details": "a thin ring of gold floating behind the head, small white antlers in the hair",
+  "gear": "a long silver shepherd's crook in her right hand; at her side a white stag as tall as a horse with gold-tipped antlers",
+  "item": "companion (white stag) + point (crook)",
+  "colors": [
+   [
+    "pearl",
+    "#f0ece4"
+   ],
+   [
+    "gown moss green",
+    "#4a6a3a"
+   ],
+   [
+    "antler gold",
+    "#d8b048"
+   ]
+  ],
+  "signature": "a white stag as tall as a horse with gold-tipped antlers",
+  "change": ""
+ }
+]

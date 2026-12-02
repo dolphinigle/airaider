@@ -1,0 +1,1294 @@
+[
+ {
+  "type": "Golems",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Clay wall golem",
+  "member": "clay golems",
+  "people": false,
+  "race": "clay golem",
+  "gender": "none",
+  "height_cm": 215,
+  "build": "hulking",
+  "body": "a broad squat body of grey river clay, the maker's finger-marks pressed all over it, straw showing in the cracks, a left forearm flattened into a wide slab",
+  "face": "a blunt round head pinched out of the clay, two deep thumb-holes for eyes, no mouth, the binding word cut deep in the brow",
+  "expression": "a blank, immovable stillness",
+  "archetype_family": "territorial brute",
+  "twist": "was pressed together in a single night to block a breach, and has stood in it since",
+  "personality": "plants its slab-arm in the way and leans its whole weight into it",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "finger-marks and thumb-prints all over, wisps of straw in the cracks",
+  "gear": "its own left forearm, flattened into a wide clay slab, and a heavy right fist",
+  "item": "shield: the slab arm · the fist strikes",
+  "colors": [
+   [
+    "river clay",
+    "#8a6a4e"
+   ],
+   [
+    "wet clay grey",
+    "#8a8478"
+   ],
+   [
+    "straw",
+    "#d8c078"
+   ]
+  ],
+  "look": "A terrifying, broad clay golem with a slab for a forearm",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Earthwork",
+  "member": "clay golems",
+  "people": false,
+  "race": "clay golem",
+  "gender": "none",
+  "height_cm": 330,
+  "build": "colossal",
+  "body": "a colossal rampart of packed earth and river clay shaped like a man, timber stakes driven through its shoulders and chest, tufts of turf on its back",
+  "face": "a broad flat head of packed earth, two hollow eye-pits, no mouth, a great binding word cut across the brow",
+  "expression": "a vast, unyielding stillness",
+  "archetype_family": "territorial brute",
+  "twist": "was a town wall until its maker woke it, and it still will not let anyone in",
+  "personality": "plants the palisade across the field and lets the squad hack at a wall",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "sharpened timber stakes jutting from the shoulders and chest, turf on its back",
+  "gear": "a section of timber palisade torn from the town wall, held as a shield on its left arm, and a huge earthen right fist",
+  "item": "shield (palisade) + unarmed (the fist)",
+  "colors": [
+   [
+    "straw ochre",
+    "#c4a454"
+   ],
+   [
+    "turf green",
+    "#4a6a2a"
+   ],
+   [
+    "stake brown",
+    "#5a3e24"
+   ]
+  ],
+  "look": "A terrifying, colossal golem of packed earth bristling with timber stakes",
+  "tone": "fearsome",
+  "signature": "a body of packed earth with timber stakes driven through it, a town wall walking",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Flesh hulk",
+  "member": "flesh golems",
+  "people": false,
+  "race": "flesh golem",
+  "gender": "none",
+  "height_cm": 225,
+  "build": "hulking",
+  "body": "a huge stitched body of many men, heavily muscled, broad shoulders and a deep chest, the skin in patches of pale and tan joined by thick black stitches, iron staples at the joints",
+  "face": "a square stitched face, a heavy brow, dull yellow eyes, a flat-topped head with short black hair, two iron bolts at the neck",
+  "expression": "a dull, heavy menace",
+  "archetype_family": "abomination",
+  "twist": "was sewn from the six strongest men in the gaol and has their six tempers",
+  "personality": "walks into the squad and swings both fists like hammers",
+  "clothing_family": "worn",
+  "clothes": "heavy canvas trousers held by a wide hide belt, iron-shod boots, bare chest",
+  "details": "thick black stitching across the chest and arms, iron bolts at the neck",
+  "gear": "its own two huge stitched fists",
+  "item": "unarmed: the fists",
+  "colors": [
+   [
+    "pallid flesh",
+    "#c8a48e"
+   ],
+   [
+    "canvas brown",
+    "#6a5a44"
+   ],
+   [
+    "stitch black",
+    "#1a1818"
+   ]
+  ],
+  "look": "An attractive, heavily muscled stitched giant with iron bolts at the neck",
+  "tone": "attractive",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Patchwork Titan",
+  "member": "flesh golems",
+  "people": false,
+  "race": "flesh golem",
+  "gender": "none",
+  "height_cm": 340,
+  "build": "towering",
+  "body": "a towering stitched giant, every patch of skin a different shade from pale to tan, huge arms longer than its legs, iron bands round the wrists, the back sewn with a spine of iron staples",
+  "face": "a long stitched face of three faces joined, mismatched eyes, one yellow and one grey, a lipless mouth, two great iron bolts at the neck",
+  "expression": "a vast, crushing wrath",
+  "archetype_family": "abomination",
+  "twist": "was built from a whole battlefield's fallen and fights for every side at once",
+  "personality": "wades in and brings both iron-banded fists down together",
+  "clothing_family": "worn",
+  "clothes": "a giant red-brown canvas kilt bound with chain, nothing else",
+  "details": "iron bands on the wrists, a spine of staples, a mismatched pair of eyes",
+  "gear": "its own two huge iron-banded fists",
+  "item": "unarmed: the fists",
+  "colors": [
+   [
+    "slip grey",
+    "#a8a092"
+   ],
+   [
+    "kilt red-brown",
+    "#7a3a2a"
+   ],
+   [
+    "skin tan",
+    "#b07a52"
+   ]
+  ],
+  "look": "A terrifying, towering stitched titan with a face of three faces",
+  "tone": "fearsome",
+  "signature": "a body sewn from a whole battlefield and a face of three faces",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Scalpel homunculus",
+  "member": "homunculi",
+  "people": false,
+  "race": "homunculus",
+  "gender": "none",
+  "height_cm": 95,
+  "build": "small",
+  "body": "a small wiry mannikin of pale wax and clay, long thin arms, long fingers, a large head on a thin neck",
+  "face": "a large round head, big black glass-bead eyes, a thin slit mouth, a tiny binding word cut in the brow",
+  "expression": "a spiteful, needling glare",
+  "archetype_family": "hive mind",
+  "twist": "was grown in a flask to tidy its maker's bench and tidies people now",
+  "personality": "scuttles under guards and nicks at ankles with both scalpels",
+  "clothing_family": "worn",
+  "clothes": "a tiny leather apron, nothing else",
+  "details": "a row of tiny stitches down the chest, wax drips on the arms",
+  "gear": "two long surgeon's scalpels, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "pallid flesh",
+    "#c8a48e"
+   ],
+   [
+    "apron dark leather",
+    "#3a2a22"
+   ],
+   [
+    "scalpel steel",
+    "#c0c4c8"
+   ]
+  ],
+  "look": "A spiteful little wax-and-clay mannikin with two scalpels",
+  "tone": "cute",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Clay Dancer",
+  "member": "clay golems",
+  "people": false,
+  "race": "clay golem",
+  "gender": "none",
+  "height_cm": 225,
+  "build": "lithe",
+  "body": "a tall lithe figure of smooth fired terracotta, shaped like a dancer, long legs and a narrow waist, both forearms drawn out into long flat clay blades",
+  "face": "a smooth oval mask of a face, no eyes but two fine slits, the binding word cut in gold-leafed letters on the brow",
+  "expression": "a cold, poised stillness",
+  "archetype_family": "cunning stalker",
+  "twist": "was shaped for a king's hall to dance, and the king asked it to dance once too often",
+  "personality": "spins into the squad in a whirl of blades and out again",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "gold leaf in the brow's letters, a fine crack down one leg mended with gold",
+  "gear": "its own two forearms drawn out into long flat terracotta blades",
+  "item": "blade ×2 (arm blades)",
+  "colors": [
+   [
+    "river clay",
+    "#8a6a4e"
+   ],
+   [
+    "terracotta",
+    "#c0663e"
+   ],
+   [
+    "gold leaf",
+    "#e0b84a"
+   ]
+  ],
+  "look": "A sleek, deadly terracotta dancer with blades for forearms",
+  "tone": "attractive",
+  "signature": "a body fired smooth as a vase and forearms drawn out into blades",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Terracotta soldier",
+  "member": "clay golems",
+  "people": false,
+  "race": "clay golem",
+  "gender": "none",
+  "height_cm": 190,
+  "build": "armoured",
+  "body": "a man-shaped figure of fired terracotta, its armour moulded in the clay itself, broad and upright",
+  "face": "a moulded terracotta face, a stern mouth, eyes painted dark on the clay, a topknot moulded on the head, the binding word cut in the brow",
+  "expression": "a stern, empty stare",
+  "archetype_family": "relentless sentinel",
+  "twist": "is one of a thousand made for a tomb and has walked off to find the other nine hundred and ninety-nine",
+  "personality": "marches in, cuts, marches on",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "flakes of old paint, red and green, on the moulded armour",
+  "gear": "a bronze sword in its right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "river clay",
+    "#8a6a4e"
+   ],
+   [
+    "paint red",
+    "#a83a2a"
+   ],
+   [
+    "bronze green",
+    "#4a7a5a"
+   ]
+  ],
+  "look": "A cool, stern terracotta soldier with a bronze sword",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Unfired General",
+  "member": "clay golems",
+  "people": false,
+  "race": "clay golem",
+  "gender": "none",
+  "height_cm": 240,
+  "build": "armoured",
+  "body": "a tall broad figure of grey unfired clay, armour moulded in the clay with deep sharp lines, still soft enough to take a blow and close round it",
+  "face": "a moulded clay face of a stern general, a long moustache moulded in the clay, empty eye-hollows, a tall crest moulded on the helm, the binding word cut in the brow",
+  "expression": "an ancient, commanding stillness",
+  "archetype_family": "ancient sovereign",
+  "twist": "was never fired, so every blade that strikes it sinks in and is kept",
+  "personality": "stands at the front and cuts down whoever reaches it",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "old blades sunk in its body, still stuck there, a long clay plume on the helm",
+  "gear": "a long straight black iron sword with a jade-green pommel in its right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "slip grey",
+    "#a8a092"
+   ],
+   [
+    "jade",
+    "#3a8a6a"
+   ],
+   [
+    "sword iron",
+    "#3a3c42"
+   ]
+  ],
+  "look": "A cool, stern unfired clay general with blades sunk in its body",
+  "tone": "cool",
+  "signature": "a body of soft clay holding every blade that ever struck it",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Staff-sling golem",
+  "member": "iron golems",
+  "people": false,
+  "race": "iron golem",
+  "gender": "none",
+  "height_cm": 200,
+  "build": "armoured",
+  "body": "a heavy figure of black cast iron poured in one piece like an idol, smooth broad limbs with no joints showing, runes cut deep across the chest",
+  "face": "a smooth round iron head, two narrow eye-slits, no mouth, the binding word cut deep in the brow",
+  "expression": "a cold, unblinking stare",
+  "archetype_family": "relentless sentinel",
+  "twist": "was cast to guard a hill-fort's gate and still throws iron at anything that climbs the hill",
+  "personality": "stands still at the back and slings one iron ball at a time",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "deep runes across the chest, a casting seam down each side",
+  "gear": "a long staff-sling of pale oak taller than itself, and a sack of iron balls at its hip",
+  "item": "launcher (staff-sling)",
+  "colors": [
+   [
+    "slip grey",
+    "#a8a092"
+   ],
+   [
+    "iron black",
+    "#202024"
+   ],
+   [
+    "oak pale",
+    "#c8a878"
+   ]
+  ],
+  "look": "A cool, heavy cast-iron golem with a long staff-sling",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Siege-Sling",
+  "member": "iron golems",
+  "people": false,
+  "race": "iron golem",
+  "gender": "none",
+  "height_cm": 290,
+  "build": "towering",
+  "body": "a towering figure of black cast iron in one piece, long heavy arms, a broad back, runes cut deep down its spine and arms",
+  "face": "a tall smooth iron head like a helm, two narrow eye-slits, the binding word cut across the brow in letters a hand high",
+  "expression": "a cold, colossal patience",
+  "archetype_family": "territorial brute",
+  "twist": "throws stones from one end of a valley to the other and has knocked down three castles",
+  "personality": "plants its feet and slings a stone the size of a head across the field",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "deep runes down the spine and arms, rust bloom at the feet",
+  "gear": "a huge staff-sling of iron-bound oak as tall as itself, and a heap of round stones at its feet",
+  "item": "launcher (staff-sling)",
+  "colors": [
+   [
+    "straw ochre",
+    "#c4a454"
+   ],
+   [
+    "iron black",
+    "#1e1e22"
+   ],
+   [
+    "rust bloom",
+    "#9a4a2a"
+   ]
+  ],
+  "look": "A terrifying, towering cast-iron golem with a huge staff-sling",
+  "tone": "fearsome",
+  "signature": "a staff-sling as tall as itself that has knocked down three castles",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Clay slinger",
+  "member": "clay golems",
+  "people": false,
+  "race": "clay golem",
+  "gender": "none",
+  "height_cm": 180,
+  "build": "stocky",
+  "body": "a stocky figure of brown river clay, thick arms, short legs, the maker's finger-marks all over it",
+  "face": "a round lump of a head, two deep thumb-holes for eyes, the binding word cut deep in the brow",
+  "expression": "a blank, steady stare",
+  "archetype_family": "hive mind",
+  "twist": "makes its own shot by pinching pellets off its own shoulders",
+  "personality": "whirls the sling and lets fly, again and again",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "pinched-off hollows on the shoulders where pellets were taken",
+  "gear": "a leather hand sling in its right hand and a pouch of fired clay pellets at its hip",
+  "item": "launcher (sling)",
+  "colors": [
+   [
+    "river clay",
+    "#8a6a4e"
+   ],
+   [
+    "sling leather",
+    "#6a4a30"
+   ],
+   [
+    "pellet red",
+    "#b8582e"
+   ]
+  ],
+  "look": "A cool, stocky clay golem whirling a sling",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Four-Armed Slinger",
+  "member": "flesh golems",
+  "people": false,
+  "race": "flesh golem",
+  "gender": "none",
+  "height_cm": 255,
+  "build": "hulking",
+  "body": "a big stitched body with four heavily muscled arms, two at the shoulders and two sewn below them, the skin in pale and tan patches, iron staples at every join",
+  "face": "a broad stitched face, heavy-lidded grey eyes, a flattened nose, a shaved scalp crossed with stitches, two iron bolts at the neck",
+  "expression": "a dull, relentless menace",
+  "archetype_family": "abomination",
+  "twist": "was given four arms so that it would never stop slinging, and it never has",
+  "personality": "whirls two slings at once and never stops",
+  "clothing_family": "worn",
+  "clothes": "heavy canvas trousers belted with chain, a crossed hide harness over the bare chest, iron-shod boots",
+  "details": "iron staples at every join, a sack of stones on each hip",
+  "gear": "a leather sling in each of its two upper hands, and two pouches of iron shot at its hips",
+  "item": "launcher ×2 (slings)",
+  "colors": [
+   [
+    "pallid flesh",
+    "#c8a48e"
+   ],
+   [
+    "harness hide",
+    "#7a4a2a"
+   ],
+   [
+    "chain grey",
+    "#7a7e84"
+   ]
+  ],
+  "look": "A terrifying, four-armed stitched giant whirling two slings",
+  "tone": "fearsome",
+  "signature": "four stitched arms and two slings that never stop",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Clod-hurler",
+  "member": "clay golems",
+  "people": false,
+  "race": "clay golem",
+  "gender": "none",
+  "height_cm": 205,
+  "build": "hulking",
+  "body": "a big lumpy body of wet river clay, thick arms, hollows torn in its sides where lumps have been pulled away, river weed caught in it",
+  "face": "a blunt head with two thumb-holes for eyes and a wide gash for a mouth, the binding word cut deep in the brow",
+  "expression": "a dull, heavy stare",
+  "archetype_family": "territorial brute",
+  "twist": "tears its own body apart to throw it and grows back from the riverbank by night",
+  "personality": "tears a lump of clay from its own side, packs it hard and hurls it",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "river weed and pebbles caught in the clay, torn hollows in the sides",
+  "gear": "lumps of its own clay torn from its side, one packed and raised in its right hand to throw",
+  "item": "thrown (clay lump)",
+  "colors": [
+   [
+    "slip grey",
+    "#a8a092"
+   ],
+   [
+    "river weed",
+    "#4a6a4a"
+   ],
+   [
+    "wet clay brown",
+    "#6a5040"
+   ]
+  ],
+  "look": "A terrifying, lumpy river-clay golem hurling lumps of its own body",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Riverbank",
+  "member": "clay golems",
+  "people": false,
+  "race": "clay golem",
+  "gender": "none",
+  "height_cm": 300,
+  "build": "colossal",
+  "body": "a colossal body of river mud and clay with a whole bank's reeds growing from its shoulders, rounded river stones set in it, water seeping down its legs",
+  "face": "a great blunt head of mud, two deep eye-pits, a wide gash of a mouth, the binding word cut in the brow in letters a hand high",
+  "expression": "a vast, slow wrath",
+  "archetype_family": "devourer",
+  "twist": "swallowed the mill, the ford and the ferryman before its maker could stop it",
+  "personality": "scoops a boulder of mud from its own chest and hurls it into the squad",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "reeds on the shoulders, river stones set in the clay, a broken ferry chain round one arm",
+  "gear": "boulders of mud scooped from its own chest, one raised in its right hand to throw",
+  "item": "thrown (mud boulder)",
+  "colors": [
+   [
+    "river clay",
+    "#8a6a4e"
+   ],
+   [
+    "reed green",
+    "#6a7a3a"
+   ],
+   [
+    "river stone blue-grey",
+    "#6a7480"
+   ]
+  ],
+  "look": "A terrifying, colossal golem of river mud with reeds on its shoulders",
+  "tone": "fearsome",
+  "signature": "a whole riverbank's mud and reeds for a body",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Flask homunculus",
+  "member": "homunculi",
+  "people": false,
+  "race": "homunculus",
+  "gender": "none",
+  "height_cm": 90,
+  "build": "small",
+  "body": "a small round-bellied mannikin of pale wax, short legs, long arms, a stopper-shaped knob on its head",
+  "face": "a round wax face, big glass-bead eyes, a small sharp mouth, a tiny binding word cut in the brow",
+  "expression": "a spiteful, gleeful glare",
+  "archetype_family": "cunning stalker",
+  "twist": "was grown in a flask and throws every other flask it can find out of spite",
+  "personality": "waddles to the front and lobs flask after flask",
+  "clothing_family": "worn",
+  "clothes": "a tiny waistcoat of green felt, nothing else",
+  "details": "drips of wax down the arms, a cork tied round its neck on a string",
+  "gear": "a bandolier of small corked glass flasks, one raised in its right hand to throw",
+  "item": "thrown (flask)",
+  "colors": [
+   [
+    "pallid flesh",
+    "#c8a48e"
+   ],
+   [
+    "felt green",
+    "#3a6a3a"
+   ],
+   [
+    "flask amber",
+    "#d08a2a"
+   ]
+  ],
+  "look": "A spiteful little wax mannikin lobbing flasks",
+  "tone": "cute",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Kiln Mistress",
+  "member": "rune-binders",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "nordic",
+  "skin": "fair",
+  "height_cm": 205,
+  "build": "thick",
+  "body": "a tall thick build, a full bust, broad hips, heavy strong arms, fair ruddy skin with clay to the elbows",
+  "face": "a Nordic face: fair ruddy skin, freckles, broad high cheekbones, pale grey eyes, a strong jaw, copper-red hair tied up in a scarf",
+  "expression": "an imperious, scornful glare",
+  "archetype_family": "tyrant",
+  "twist": "fires her own grenades in the same kiln she fires her golems, and treats both the same",
+  "personality": "stands behind her golems and lobs fired-clay grenades over them",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a heavy laced hide work bodice over a long-sleeved linen shirt, a long clay-stained work apron, thick wool skirt, heavy boots",
+  "details": "clay to the elbows, a kiln key on a chain, freckled forearms",
+  "gear": "a bandolier of round fired-clay grenades, one raised in her right hand to throw, and a kiln poker at her belt",
+  "item": "thrown (clay grenade)",
+  "colors": [
+   [
+    "straw ochre",
+    "#c4a454"
+   ],
+   [
+    "copper red",
+    "#b04a2a"
+   ],
+   [
+    "apron slate",
+    "#4a5058"
+   ]
+  ],
+  "signature": "a kiln poker and grenades fired in the same kiln as her golems",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Desert seal-binder",
+  "member": "rune-binders",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "desert",
+  "skin": "tanned",
+  "height_cm": 186,
+  "build": "mature",
+  "body": "a tall mature build, broad shoulders, a lean strong frame, tanned brown skin, clay-stained hands",
+  "face": "a Bedouin desert face: tanned brown skin, a high-bridged nose, deep-set dark eyes, a grey-shot black beard, a dark head-cloth",
+  "expression": "a cold, covetous stare",
+  "archetype_family": "glutton for power",
+  "twist": "rolls his seal across a man's shadow and the man becomes clay for a heartbeat",
+  "personality": "holds up the seal, rolls it in the air, and the squad stiffens",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long ochre robe belted with a cord, a dark brown sleeveless coat over it, a dark head-cloth, sandals",
+  "details": "a clay seal-cylinder on a cord round the neck, clay under the nails",
+  "gear": "a carved clay cylinder seal held up between the fingers of his right hand",
+  "item": "focus (cylinder seal) · casts from the seal",
+  "colors": [
+   [
+    "straw ochre",
+    "#c4a454"
+   ],
+   [
+    "coat dark brown",
+    "#4a3424"
+   ],
+   [
+    "head-cloth indigo",
+    "#2a2e5a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Word in the Mouth",
+  "member": "clay golems",
+  "people": false,
+  "race": "clay golem",
+  "gender": "none",
+  "height_cm": 270,
+  "build": "towering",
+  "body": "a towering figure of dark red clay, long arms, a hunched broad back, the clay scored all over with lines of tiny cut letters",
+  "face": "a long clay face with a gaping square mouth holding a rolled scroll between its teeth, two deep eye-hollows, the binding word cut in the brow",
+  "expression": "an ancient, silent menace",
+  "archetype_family": "abomination",
+  "twist": "keeps its maker's own name rolled up in its mouth and speaks it to unmake its foes",
+  "personality": "opens its mouth on the scroll and every foe nearby goes still",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "tiny cut letters scored over every inch of clay, a scroll held in the teeth",
+  "gear": "its own gaping mouth with the rolled scroll in its teeth",
+  "item": "natural (mouth) · casts from the scroll in the mouth",
+  "colors": [
+   [
+    "river clay",
+    "#8a6a4e"
+   ],
+   [
+    "clay dark red",
+    "#7a3a2a"
+   ],
+   [
+    "scroll cream",
+    "#e8dcc0"
+   ]
+  ],
+  "look": "A terrifying, towering red-clay golem scored with letters, a scroll in its mouth",
+  "tone": "fearsome",
+  "signature": "a scroll in its mouth holding its maker's own name",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Rune-chest golem",
+  "member": "iron golems",
+  "people": false,
+  "race": "iron golem",
+  "gender": "none",
+  "height_cm": 205,
+  "build": "armoured",
+  "body": "a heavy figure of black cast iron poured in one piece, a broad chest cut with one great rune as wide as the chest, smooth thick limbs",
+  "face": "a smooth domed iron head, two narrow eye-slits, the binding word cut deep in the brow",
+  "expression": "a cold, burning stillness",
+  "archetype_family": "relentless sentinel",
+  "twist": "was cast around a single rune of ruin and does nothing but speak it",
+  "personality": "walks into the squad, opens its arms and lets the chest-rune speak",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "one great rune cut in the chest, casting seams on the arms",
+  "gear": "the great rune cut in its own chest",
+  "item": "natural (chest rune) · casts from the rune",
+  "colors": [
+   [
+    "cast iron",
+    "#28282c"
+   ],
+   [
+    "iron grey-blue",
+    "#4a5464"
+   ],
+   [
+    "rune gold",
+    "#d8a830"
+   ]
+  ],
+  "look": "A cool, heavy cast-iron golem with one great rune cut across its chest",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Molten Word",
+  "member": "iron golems",
+  "people": false,
+  "race": "iron golem",
+  "gender": "none",
+  "height_cm": 300,
+  "build": "colossal",
+  "body": "a colossal figure of black cast iron in one piece like a seated idol rising, the body cut all over with runes, a great rune on the chest, cracks in the iron round it",
+  "face": "a broad smooth iron face like an idol's mask, heavy-lidded slit eyes, a closed mouth, the binding word cut across the brow",
+  "expression": "an ancient, crushing wrath",
+  "archetype_family": "ancient sovereign",
+  "twist": "was worshipped as an idol for a thousand years before anyone thought to read its word",
+  "personality": "raises both arms and the runes across its body speak at once",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "runes over the whole body, hairline cracks round the chest-rune",
+  "gear": "the great rune cut in its own chest and the runes cut over its body",
+  "item": "natural (chest rune) · casts from the rune",
+  "colors": [
+   [
+    "straw ochre",
+    "#c4a454"
+   ],
+   [
+    "idol black",
+    "#18181c"
+   ],
+   [
+    "crack red",
+    "#a03a1e"
+   ]
+  ],
+  "look": "A terrifying, colossal cast-iron idol covered in runes",
+  "tone": "fearsome",
+  "signature": "a body cut all over with runes like a temple idol",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Chinese chisel-binder",
+  "member": "rune-binders",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "chinese",
+  "skin": "fair",
+  "height_cm": 172,
+  "build": "curvy",
+  "body": "a curvy build, a full bust, a narrow waist, full hips, fair skin, strong sculptor's hands",
+  "face": "a Chinese face: fair skin, almond-shaped dark eyes, a small straight nose, full lips, long black hair pinned up with a bronze chisel",
+  "expression": "a cold, scheming stare",
+  "archetype_family": "schemer",
+  "twist": "carves a foe's likeness in clay before every fight and breaks it at the right moment",
+  "personality": "points the chisel at one foe and taps it once",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted slate-blue qipao-cut work dress with long sleeves to the knee over loose black trousers, a clay-stained apron, soft boots",
+  "details": "a bronze chisel through the hair knot, clay on the fingers",
+  "gear": "a long iron sculptor's chisel, pointed in her right hand",
+  "item": "focus (chisel) · casts from the chisel point",
+  "colors": [
+   [
+    "slip grey",
+    "#a8a092"
+   ],
+   [
+    "dress slate-blue",
+    "#3a4a6a"
+   ],
+   [
+    "bronze",
+    "#9a7a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Iron Stylus",
+  "member": "iron golems",
+  "people": false,
+  "race": "iron golem",
+  "gender": "none",
+  "height_cm": 250,
+  "build": "towering",
+  "body": "a tall narrow figure of black cast iron in one piece, a long body, the right forearm drawn out into a long iron stylus point, runes cut down the arm",
+  "face": "a narrow smooth iron head, one long eye-slit across it, the binding word cut in the brow",
+  "expression": "a cold, precise stillness",
+  "archetype_family": "relentless sentinel",
+  "twist": "was cast to write the binding words of other golems and writes endings now",
+  "personality": "points the stylus at one foe and writes them out",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "runes cut down the right arm, green patina in the seams",
+  "gear": "its own right forearm drawn out into a long iron stylus point",
+  "item": "focus (stylus arm) · casts from the stylus point",
+  "colors": [
+   [
+    "cast iron",
+    "#28282c"
+   ],
+   [
+    "patina green",
+    "#4a7a5a"
+   ],
+   [
+    "stylus silver",
+    "#c0c4cc"
+   ]
+  ],
+  "look": "A cool, tall narrow cast-iron golem with a stylus for a forearm",
+  "tone": "cool",
+  "signature": "a forearm drawn out into a stylus that writes binding words",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Bolt-fisted flesh golem",
+  "member": "flesh golems",
+  "people": false,
+  "race": "flesh golem",
+  "gender": "none",
+  "height_cm": 215,
+  "build": "hulking",
+  "body": "a big stitched body, heavily muscled, pale and ruddy patches of skin joined by black stitches, each fist capped with a heavy iron knuckle-plate",
+  "face": "a broad stitched face, a heavy jaw, dull grey eyes, a shaved scalp, iron bolts at the neck",
+  "expression": "a dull, pounding menace",
+  "archetype_family": "abomination",
+  "twist": "its fists were taken from a smith and still remember the hammer",
+  "personality": "steps in and drives the iron-capped fists into the front rank",
+  "clothing_family": "worn",
+  "clothes": "heavy canvas trousers, a hide belt, iron-shod boots, bare chest",
+  "details": "black stitches at the wrists where the smith's fists were joined on",
+  "gear": "its own two fists capped with iron knuckle-plates",
+  "item": "natural (iron-capped fists): the knuckle-plates glow",
+  "colors": [
+   [
+    "pallid flesh",
+    "#c8a48e"
+   ],
+   [
+    "knuckle iron",
+    "#3a3a40"
+   ],
+   [
+    "canvas tan",
+    "#a08a62"
+   ]
+  ],
+  "look": "A terrifying, heavily muscled flesh golem with iron-capped fists",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Kiln-Fired Champion",
+  "member": "clay golems",
+  "people": false,
+  "race": "clay golem",
+  "gender": "none",
+  "height_cm": 260,
+  "build": "armoured",
+  "body": "a tall broad figure of clay fired black and red in the kiln, glazed hard and shining, armour moulded in the clay",
+  "face": "a moulded helm-face of glazed clay, a crested ridge, two eye-slits, the binding word cut in the brow and glazed gold",
+  "expression": "a hard, burning menace",
+  "archetype_family": "apex predator",
+  "twist": "was fired three days in its maker's kiln and came out hungry for the heat",
+  "personality": "charges in and sweeps the glaive through the squad",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "red and black glaze streaks, a gold-glazed word on the brow",
+  "gear": "a long glaive with a broad fired-clay blade on an iron haft, held in both hands",
+  "item": "haft: the clay blade glows",
+  "colors": [
+   [
+    "river clay",
+    "#8a6a4e"
+   ],
+   [
+    "glaze black",
+    "#1e1a1a"
+   ],
+   [
+    "glaze red",
+    "#b03a2a"
+   ]
+  ],
+  "look": "A terrifying kiln-fired champion of glazed black and red clay",
+  "tone": "fearsome",
+  "signature": "a body fired three days and glazed hard as stone",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Drum-belly golem",
+  "member": "clay golems",
+  "people": false,
+  "race": "clay golem",
+  "gender": "none",
+  "height_cm": 190,
+  "build": "stocky",
+  "body": "a stocky round figure of brown clay with a hollow belly stretched over with a drumhead of hide, short thick arms, short legs",
+  "face": "a round head, two thumb-holes for eyes, a small round mouth, the binding word cut deep in the brow",
+  "expression": "a blank, rhythmic stare",
+  "archetype_family": "relentless sentinel",
+  "twist": "beats the rhythm its maker sang into the wet clay and the other golems move to it",
+  "personality": "stands behind the line beating its own belly",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a drumhead of hide stretched over the belly, laced with cord",
+  "gear": "its own hollow drum-belly and its two clay fists",
+  "item": "focus (drum-belly) · casts from the drumhead",
+  "colors": [
+   [
+    "straw ochre",
+    "#c4a454"
+   ],
+   [
+    "drumhead cream",
+    "#e0d4b0"
+   ],
+   [
+    "cord red",
+    "#9a3a2a"
+   ]
+  ],
+  "look": "A cool, stocky clay golem with a drum for a belly",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Drum-Chested",
+  "member": "flesh golems",
+  "people": false,
+  "race": "flesh golem",
+  "gender": "none",
+  "height_cm": 260,
+  "build": "towering",
+  "body": "a towering stitched giant with a great war drum sewn into its open chest, the drumhead stretched across the ribs, heavy muscled arms, patches of pale and tan skin",
+  "face": "a heavy stitched face, sunken grey eyes, a jaw sewn shut with black thread, iron bolts at the neck",
+  "expression": "a vast, pounding menace",
+  "archetype_family": "abomination",
+  "twist": "had its heart taken out to make room for the drum and beats the drum in its place",
+  "personality": "stands at the back and pounds its chest-drum, and every golem marches",
+  "clothing_family": "worn",
+  "clothes": "a giant canvas kilt bound with chain, iron-shod feet",
+  "details": "a jaw sewn shut, black stitches round the drum in the chest",
+  "gear": "the war drum sewn into its own chest and two heavy bone drumsticks in its fists",
+  "item": "focus (chest drum) · casts from the drumhead",
+  "colors": [
+   [
+    "slip grey",
+    "#a8a092"
+   ],
+   [
+    "drumhead hide",
+    "#c8a878"
+   ],
+   [
+    "stitch dark red",
+    "#6a2020"
+   ]
+  ],
+  "look": "A terrifying, towering stitched giant with a war drum sewn into its chest",
+  "tone": "fearsome",
+  "signature": "a war drum sewn into the chest where the heart was",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Candle homunculus",
+  "member": "homunculi",
+  "people": false,
+  "race": "homunculus",
+  "gender": "none",
+  "height_cm": 92,
+  "build": "small",
+  "body": "a small thin mannikin of black wax, long thin arms, long fingers, a big head",
+  "face": "a big round black-wax head, glass-bead eyes, a thin mouth, a tiny binding word cut in the brow, a wick of hair on top",
+  "expression": "a spiteful, sullen glare",
+  "archetype_family": "devourer",
+  "twist": "eats the candles of its maker's house and curses whoever lights them",
+  "personality": "holds up its candle and curses whoever looks at it",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "drips of black wax down the body, a burnt wick of hair",
+  "gear": "a short black candle held up in both hands",
+  "item": "focus (candle) · casts from the wick",
+  "colors": [
+   [
+    "cast iron",
+    "#28282c"
+   ],
+   [
+    "wax black-violet",
+    "#2a1e30"
+   ],
+   [
+    "wick orange",
+    "#e07a2a"
+   ]
+  ],
+  "look": "A spiteful little black-wax mannikin holding a black candle",
+  "tone": "cute",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Stitched Bride",
+  "member": "flesh golems",
+  "people": false,
+  "race": "flesh golem",
+  "gender": "none",
+  "height_cm": 230,
+  "build": "lithe",
+  "body": "a tall lithe stitched figure, long legs, a narrow waist, pale grey-white skin joined with fine black stitches, a long neck",
+  "face": "a striking stitched face, pale grey eyes, a fine nose, black lips, a towering mane of black hair streaked with two white bolts of colour, fine iron bolts at the neck",
+  "expression": "a cold, haunting stare",
+  "archetype_family": "cunning stalker",
+  "twist": "was sewn to be a bride and has unpicked every groom offered to her",
+  "personality": "raises the bouquet and the squad's own stitches seem to pull",
+  "clothing_family": "worn",
+  "clothes": "a long white bridal gown with long sleeves gone grey at the hem, a high lace collar, bandage-wrapped forearms",
+  "details": "fine black stitches at the throat and wrists, white streaks in the hair",
+  "gear": "a withered bouquet of dead roses bound in iron wire, held up in both hands",
+  "item": "focus (bouquet) · casts from the roses",
+  "colors": [
+   [
+    "pallid flesh",
+    "#c8a48e"
+   ],
+   [
+    "gown white-grey",
+    "#dcdad6"
+   ],
+   [
+    "rose black-red",
+    "#4a1a22"
+   ]
+  ],
+  "look": "An attractive, striking stitched bride with a towering streaked mane",
+  "tone": "attractive",
+  "signature": "a towering streaked mane and a bouquet of dead roses bound in wire",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Clay temple guard",
+  "member": "clay golems",
+  "people": false,
+  "race": "clay golem",
+  "gender": "none",
+  "height_cm": 200,
+  "build": "armoured",
+  "body": "a tall upright figure of pale grey clay, smooth-worked, armour moulded in the clay, broad shoulders",
+  "face": "a calm moulded face, the eyes shut, the binding word cut in the brow over them",
+  "expression": "a calm, empty stillness",
+  "archetype_family": "hive mind",
+  "twist": "stands its watch with its eyes shut and opens them only to strike",
+  "personality": "holds the shield before the binders and answers each blow with the spear",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "a clay shield-face moulded with the maker's seal, slip-white streaks",
+  "gear": "a round clay shield moulded with the maker's seal on its left arm and a short bronze spear in its right hand",
+  "item": "shield + point",
+  "colors": [
+   [
+    "slip grey",
+    "#a8a092"
+   ],
+   [
+    "slip white",
+    "#e8e4dc"
+   ],
+   [
+    "spear bronze",
+    "#9a6a3a"
+   ]
+  ],
+  "look": "A cool, calm pale-clay temple guard with a moulded shield",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Iron Warden",
+  "member": "iron golems",
+  "people": false,
+  "race": "iron golem",
+  "gender": "none",
+  "height_cm": 280,
+  "build": "towering",
+  "body": "a towering figure of black cast iron in one piece, broad and upright, its left arm cast as one with a great iron tower shield, runes cut deep down the shield",
+  "face": "a tall smooth iron head shaped like a closed helm, one narrow eye-slit, the binding word cut in the brow",
+  "expression": "a cold, unyielding stillness",
+  "archetype_family": "relentless sentinel",
+  "twist": "was cast around its shield and cannot put it down, so it has never once stopped guarding",
+  "personality": "plants the shield and swings the long hammer over it",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "runes cut deep down the shield, a casting seam down the back",
+  "gear": "a great iron tower shield cast as one with its left arm and a long-hafted iron hammer in its right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "cast iron",
+    "#28282c"
+   ],
+   [
+    "rune gold",
+    "#e0b040"
+   ],
+   [
+    "iron blue",
+    "#3a4a6a"
+   ]
+  ],
+  "look": "A terrifying, towering cast-iron warden with a shield cast as one with its arm",
+  "tone": "fearsome",
+  "signature": "a tower shield cast in one piece with its arm",
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Orc boar-binder",
+  "member": "rune-binders",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 195,
+  "build": "bear",
+  "body": "a big bear build, a broad heavy chest and belly, thick arms, olive-green skin dusted with clay",
+  "face": "a broad orc face, olive-green skin, short tusks, small sharp amber eyes, a heavy brow, a thick black beard, a shaven scalp",
+  "expression": "a brutal, scornful glare",
+  "archetype_family": "brute",
+  "twist": "shaped his boar from the mud of the pit where his own boar died",
+  "personality": "sets the clay boar on the nearest foe and follows with the maul",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a heavy laced hide jerkin, a clay-stained apron, wide brown trousers, heavy boots",
+  "details": "clay to the elbows, a bone ring through one tusk",
+  "gear": "a short stone-headed maul in his right hand; at his side a clay boar the size of a tiger",
+  "item": "companion (clay boar) + haft",
+  "colors": [
+   [
+    "river clay",
+    "#8a6a4e"
+   ],
+   [
+    "olive skin",
+    "#6a7a3a"
+   ],
+   [
+    "jerkin dark",
+    "#3a2e26"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Golems",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Beast-Maker",
+  "member": "rune-binders",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 228,
+  "build": "curvy",
+  "body": "a tall curvy build, a full bust, a narrow waist, full hips, bronze skin with copper scales on the shoulders and thighs, a long scaled tail",
+  "face": "a striking dragonkin face, bronze skin, two swept-back copper horns, narrow amber slit eyes, a fine nose, long copper-red hair in braids",
+  "expression": "a fanatic, proud glare",
+  "archetype_family": "fanatic",
+  "twist": "has shaped a beast for every one the world lost, and wants the world to answer for it",
+  "personality": "points the shaping rod and the great clay bear charges",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted copper-brown long-sleeved dress to the knee with a laced hide bodice over the bust, fitted trousers, boots, a sculptor's apron",
+  "details": "clay on the hands, a copper ring on each horn",
+  "gear": "a long bronze shaping rod in her right hand; at her side a clay bear as tall as a horse, the binding word cut in its brow",
+  "item": "companion (clay bear) + point (rod)",
+  "colors": [
+   [
+    "straw ochre",
+    "#c4a454"
+   ],
+   [
+    "copper",
+    "#b0603a"
+   ],
+   [
+    "scale bronze",
+    "#7a5a2a"
+   ]
+  ],
+  "signature": "a clay bear as tall as a horse, the greatest beast she has made",
+  "change": ""
+ }
+]

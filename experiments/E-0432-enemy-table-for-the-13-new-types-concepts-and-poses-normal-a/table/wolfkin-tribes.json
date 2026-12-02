@@ -1,0 +1,1234 @@
+[
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Log-shield pack warrior",
+  "member": "pack warriors",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 192,
+  "build": "bara",
+  "body": "a bara furry build: a massive furred chest and shoulders, thick arms and legs under dense grey fur, a pale cream chest, a bushy grey tail",
+  "face": "a wolf head: grey fur, a long heavy muzzle, a torn left ear, small amber eyes, a shaggy black mane falling to the shoulders",
+  "expression": "a cold, butcher's stare over the shield",
+  "archetype_family": "butcher",
+  "twist": "holds the line with his shield and kills the wounded who crawl under it",
+  "personality": "steady, grim, thorough",
+  "clothing_family": "skimpy",
+  "clothes": "a short hide kilt over a fitted hide loincloth, a wide belt of braided rawhide, bare furred chest, wrapped hide leg-wraps",
+  "details": "a bone fang on a cord at his throat, ochre bars painted across his chest fur",
+  "gear": "a tall shield of split logs bound with sinew on his left arm, a flint-headed spear in his right hand",
+  "item": "shield + point",
+  "colors": [
+   [
+    "wolf grey",
+    "#6b6f72"
+   ],
+   [
+    "split log",
+    "#9a7a52"
+   ],
+   [
+    "ochre",
+    "#b07a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "Grey Elder Hrok",
+  "member": "pack warriors",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 236,
+  "build": "bear",
+  "body": "a towering bear furry build: a huge barrel chest and belly, enormous arms, thick legs, long shaggy iron-grey fur, a white chest, a thick grizzled tail",
+  "face": "a wolf head: iron-grey fur gone white at the muzzle, a broad heavy muzzle, deep-set pale yellow eyes, one fang broken, no head hair, a mane of long white fur at the neck",
+  "expression": "a savage, wrathful snarl",
+  "archetype_family": "savage",
+  "twist": "bit the throat out of the last chieftain who tried to move the camp, and still guards its old ground",
+  "personality": "wild in a fight, stubborn, old and terrible",
+  "clothing_family": "skimpy",
+  "clothes": "a heavy bearskin cloak over his bare furred chest, a wide hide belt hung with bones, a short hide loincloth, bare clawed feet",
+  "details": "a necklace of bear claws and fangs, blue clay handprints on the chest fur",
+  "gear": "a great shield of stretched bear hide on a frame of elk antlers, as tall as his chest, on his left arm, and a long bone-tipped spear in his right hand",
+  "item": "shield + point",
+  "colors": [
+   [
+    "bone",
+    "#e8e0cc"
+   ],
+   [
+    "blue clay",
+    "#3a6a8a"
+   ],
+   [
+    "bear brown",
+    "#5a4030"
+   ]
+  ],
+  "signature": "a shield of bear hide stretched on a whole elk's antlers, the old camp's door",
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Flint-club bruiser",
+  "member": "pack warriors",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 194,
+  "build": "hunk",
+  "body": "a hunk furry build: broad furred shoulders, a deep chest, a narrow waist, powerful legs under dark brown fur, a tan chest, a long dark tail",
+  "face": "a wolf head: dark brown fur, a long muzzle, narrow yellow eyes, a notched ear, short sleek fur over the crown, no head hair",
+  "expression": "a cold, heavy stare",
+  "archetype_family": "fanatic",
+  "twist": "clubs anyone who flees the fight, friend or foe, because the pack never runs",
+  "personality": "grim, devoted to the pack, unforgiving",
+  "clothing_family": "skimpy",
+  "clothes": "a short hide kilt over a hide loincloth, a broad rawhide belt, bare furred chest, hide wraps on the forearms and shins",
+  "details": "a bone fang through one ear, grey ash smeared on his muzzle",
+  "gear": "a long two-handed club of ironwood studded with flint teeth, held in both hands",
+  "item": "haft: the flint-studded club head",
+  "colors": [
+   [
+    "pelt brown",
+    "#6a5038"
+   ],
+   [
+    "ironwood",
+    "#3a2e26"
+   ],
+   [
+    "flint grey",
+    "#8a8c88"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "Garm the Chieftain's Brother",
+  "member": "pack warriors",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 240,
+  "build": "bara",
+  "body": "a giant bara furry build: a vast furred chest and shoulders, a thick waist, arms like logs under charcoal-grey fur, a silver-grey chest, a heavy tail",
+  "face": "a wolf head: charcoal fur, a broad muzzle crossed by three scars, burning orange eyes, a thick braided black mane bound with bone beads",
+  "expression": "a fanatic, roaring glare",
+  "archetype_family": "fanatic",
+  "twist": "swore to the Chieftain he would die before the camp burned, and burned three villages to keep the oath",
+  "personality": "furious, devoted, unstoppable",
+  "clothing_family": "skimpy",
+  "clothes": "a heavy grey pelt over one shoulder, crossed rawhide straps over his bare furred chest, a short hide loincloth, bone-studded leg-wraps",
+  "details": "red clay handprints on his chest fur, a ring of fangs round his neck",
+  "gear": "a great two-handed maul of a black river boulder lashed with rawhide to an ironwood haft, held in both hands",
+  "item": "haft: the boulder head",
+  "colors": [
+   [
+    "wolf grey",
+    "#6b6f72"
+   ],
+   [
+    "charcoal",
+    "#2e3032"
+   ],
+   [
+    "red clay",
+    "#a8302a"
+   ]
+  ],
+  "signature": "a boulder maul as big as a man's chest that no other warrior can lift",
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Antler-knife huntress",
+  "member": "hunters",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 172,
+  "build": "slender",
+  "body": "a slender build: long limbs, a narrow waist, a small bust, light tan skin, grey wolf ears and a long grey wolf tail",
+  "face": "a wolf-eared woman's face: light tan skin, sharp amber eyes, a narrow nose, thin lips, ash-grey hair in a long braid, tall grey wolf ears",
+  "expression": "a cold, hungry stare",
+  "archetype_family": "butcher",
+  "twist": "guts what she kills where it falls and leaves it for the crows as a warning",
+  "personality": "quiet, practical, merciless",
+  "clothing_family": "revealing",
+  "clothes": "a short hide top laced over the bust, a short hide skirt over fitted hide shorts to mid-thigh, a rawhide belt, hide leg-wraps and soft boots",
+  "details": "ochre stripes under her eyes, a fang on a thong at her hip",
+  "gear": "two long daggers carved from elk antler, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "antler",
+    "#d8c8a8"
+   ],
+   [
+    "wolf grey",
+    "#6b6f72"
+   ],
+   [
+    "moss",
+    "#5a6a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "Varr the Chain-Scarred",
+  "member": "outcast raiders",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 228,
+  "build": "lean",
+  "body": "a tall lean furry build: wiry furred shoulders, a narrow chest, long sinewy limbs under black fur, a smoke-grey chest, a thin black tail",
+  "face": "a wolf head: black fur, a narrow muzzle, pale ice-blue eyes, a ragged left ear, a short shaggy white crest of head hair",
+  "expression": "a fervent, dead-eyed stare",
+  "archetype_family": "zealot",
+  "twist": "wore a slaver's collar for nine years and now hunts collar-makers wherever the tribes go",
+  "personality": "silent, patient, without pity",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a close-fitted dark green hide jerkin, fitted grey hide trousers, soft hide boots, black wraps on the forearms",
+  "details": "old collar scars bare of fur round his neck, a broken rusted shackle still on one wrist",
+  "gear": "two long curved iron knives, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "forest green",
+    "#2e4a32"
+   ],
+   [
+    "rust",
+    "#a0502a"
+   ],
+   [
+    "wolf grey",
+    "#6b6f72"
+   ]
+  ],
+  "signature": "the broken shackle still on his wrist, and the old collar scars no common carries",
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Flint-spear warrior woman",
+  "member": "pack warriors",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 174,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, strong legs, warm tan skin, brown wolf ears and a bushy brown wolf tail",
+  "face": "a wolf-eared woman's face: warm tan skin, slanted golden eyes, a straight nose, full lips, brown hair with grey streaks loose to the shoulders, brown wolf ears",
+  "expression": "a sadistic, narrow-eyed look",
+  "archetype_family": "sadist",
+  "twist": "spears her prey through the leg first so the hunt lasts longer",
+  "personality": "playful with prey, cruel, patient",
+  "clothing_family": "revealing",
+  "clothes": "a fur-trimmed hide bodice laced over the bust, a short hide skirt over fitted shorts to mid-thigh, a rawhide belt, fur-topped boots",
+  "details": "a necklace of small fangs, ochre paint on her cheekbones",
+  "gear": "a long ash spear with a leaf-shaped flint head in her right hand",
+  "item": "haft: the flint spear",
+  "colors": [
+   [
+    "pelt brown",
+    "#6a5038"
+   ],
+   [
+    "fur cream",
+    "#e8dcc0"
+   ],
+   [
+    "ochre",
+    "#b07a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Chieftain's Fang",
+  "member": "pack warriors",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 232,
+  "build": "hunk",
+  "body": "a towering hunk furry build: broad furred shoulders, a deep chest, a narrow waist, powerful legs under silver-grey fur, a white chest, a full silver tail",
+  "face": "a wolf head: silver-grey fur, a long proud muzzle, fierce golden eyes, a long silver-white mane tied back with a rawhide thong",
+  "expression": "a proud, brutal sneer",
+  "archetype_family": "brute",
+  "twist": "carries the Chieftain's own spear and breaks any challenger to it in one fight",
+  "personality": "proud, heavy-handed, sure of himself",
+  "clothing_family": "skimpy",
+  "clothes": "a grey pelt cape over his shoulders, a wide belt of bone plates, a short hide loincloth over fitted hide shorts, bone-studded leg-wraps",
+  "details": "a great bone fang hung on his chest, white clay bars on the fur",
+  "gear": "a long spear whose head is a single huge bone fang, held in his right hand",
+  "item": "haft: the fang spearhead",
+  "colors": [
+   [
+    "bone",
+    "#e8e0cc"
+   ],
+   [
+    "silver grey",
+    "#a0a4a8"
+   ],
+   [
+    "rawhide",
+    "#a88058"
+   ]
+  ],
+  "signature": "the Chieftain's spear, headed with the fang of a beast as big as a hut",
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Ridge tracker",
+  "member": "hawk-masters",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 190,
+  "build": "hunk",
+  "body": "a hunk furry build: broad furred shoulders, a hard chest, a narrow waist, long legs under tawny fur, a cream chest, a long tawny tail",
+  "face": "a wolf head: tawny fur, a long narrow muzzle, sharp green eyes, short sleek fur over the crown, no head hair",
+  "expression": "a cold, scheming squint",
+  "archetype_family": "schemer",
+  "twist": "marks a target for days, learns its paths, and shoots only when it is alone",
+  "personality": "patient, sly, unhurried",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a hooded moss-green hide coat to mid-thigh, a rawhide belt, fitted hide trousers, soft boots",
+  "details": "a hawk feather on the hood, ochre spots painted on his muzzle",
+  "gear": "a tall bow of dark ash with antler tips, a hide quiver of grey-fletched arrows at his hip",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "moss green",
+    "#4a6a3a"
+   ],
+   [
+    "tawny",
+    "#b08850"
+   ],
+   [
+    "wolf grey",
+    "#6b6f72"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "Silent Ulv",
+  "member": "hunters",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 228,
+  "build": "hunk",
+  "body": "a towering hunk furry build: broad furred shoulders, a deep chest, a narrow waist, powerful legs under pale grey fur, a white chest, a long tail",
+  "face": "a wolf head: pale grey fur, a long muzzle, a scar across both eyes, pale silver eyes, a long grey mane in two braids",
+  "expression": "a fanatic, unblinking stare",
+  "archetype_family": "fanatic",
+  "twist": "has not spoken since the hunt that took his brothers, and has not missed since either",
+  "personality": "silent, devoted to the hunt, relentless",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long ice-blue-dyed hide coat with a hood of white fur, a wide belt, fitted hide trousers, soft boots",
+  "details": "a fang for each of his lost brothers on a cord, white ash on his muzzle",
+  "gear": "a huge horn-and-sinew bow as tall as he is, a long hide quiver of black-fletched arrows at his hip",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "bone",
+    "#e8e0cc"
+   ],
+   [
+    "ice blue",
+    "#9ac0d8"
+   ],
+   [
+    "black fletch",
+    "#222224"
+   ]
+  ],
+  "signature": "a great horn bow as tall as a man, strung with the sinew of a giant elk",
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Shackle-wrist raider",
+  "member": "outcast raiders",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 170,
+  "build": "slender",
+  "body": "a slender build: long limbs, a narrow waist, a small bust, pale skin, black wolf ears and a black wolf tail",
+  "face": "a wolf-eared woman's face: pale skin, wild grey eyes, a sharp nose, a scar through her lip, black hair cut short and ragged, black wolf ears",
+  "expression": "a savage, wild-eyed snarl",
+  "archetype_family": "savage",
+  "twist": "was a thrall in a lowland town and shoots anyone with a lowland face",
+  "personality": "wild, bitter, fast to shoot",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted dark hide jerkin laced to the throat, fitted hide trousers, soft boots, a black hide wrap round the hips",
+  "details": "a broken iron shackle on her left wrist, red war paint across the eyes",
+  "gear": "a short bow of horn and wood, three arrows held against the grip in her bow hand",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "black",
+    "#1c1c1e"
+   ],
+   [
+    "iron",
+    "#5c6066"
+   ],
+   [
+    "war red",
+    "#8a2020"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "Yrsa, the Chieftain's Daughter",
+  "member": "hunters",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 206,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a large bust, a narrow waist, wide hips, long strong legs, sun-tanned skin, silver wolf ears and a long silver wolf tail",
+  "face": "a wolf-eared woman's face: sun-tanned skin, sharp golden eyes, a straight nose, full lips, long silver hair braided with bone beads, silver wolf ears",
+  "expression": "a cold, scheming smirk over the bow",
+  "archetype_family": "schemer",
+  "twist": "shoots her rivals for her father's seat in the back during hunts and blames the forest",
+  "personality": "charming, ambitious, utterly faithless",
+  "clothing_family": "revealing",
+  "clothes": "a white fur-trimmed hide bodice laced over the bust, a short hide skirt over fitted shorts to mid-thigh, a wide belt of bone plates, tall fur-topped boots",
+  "details": "a silver-white fang on a cord at her throat, white clay lines on her cheeks",
+  "gear": "a short double-curved bow of black antler, a hip quiver of white-fletched arrows",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "bone",
+    "#e8e0cc"
+   ],
+   [
+    "antler black",
+    "#2a2624"
+   ],
+   [
+    "silver",
+    "#c0c4c8"
+   ]
+  ],
+  "signature": "a bow of black antler from the Chieftain's own hunt, and the white fang of his heir",
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Flint-hatchet outcast",
+  "member": "outcast raiders",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 188,
+  "build": "musclegut",
+  "body": "a musclegut furry build: a thick furred chest, heavy arms, a round hard belly under brindled brown-and-grey fur, a tan chest, a ragged tail",
+  "face": "a wolf head: brindled fur, a short heavy muzzle, small red-brown eyes, a torn ear, a shaggy mop of rust-red head hair",
+  "expression": "a sadistic, toothy leer",
+  "archetype_family": "sadist",
+  "twist": "throws to wound, never to kill, and laughs while the wounded run",
+  "personality": "cruel, lazy, delighted by fear",
+  "clothing_family": "ragged",
+  "clothes": "a frayed sleeveless hide vest over his bare furred belly, a frayed hide loincloth over patched hide shorts, a rope belt, torn leg-wraps",
+  "details": "a crude fang tattoo shaved into the fur of one arm, a broken shackle on one ankle",
+  "gear": "a belt of flint-headed hatchets at his hip, one raised in his right hand to throw",
+  "item": "thrown (hatchet)",
+  "colors": [
+   [
+    "pelt brown",
+    "#6a5038"
+   ],
+   [
+    "rust red",
+    "#a04a2a"
+   ],
+   [
+    "flint grey",
+    "#8a8c88"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "Ashka Stone-Sling",
+  "member": "pack warriors",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 218,
+  "build": "athletic",
+  "body": "a tall athletic build: strong shoulders, a firm bust, a hard waist, muscular legs, weathered tan skin, dark grey wolf ears and tail",
+  "face": "a wolf-eared woman's face: weathered tan skin, narrow pale eyes, a broken nose, a hard mouth, dark grey hair in a tight crown braid, dark grey wolf ears",
+  "expression": "a cold, scheming squint",
+  "archetype_family": "schemer",
+  "twist": "slings stones into the camps of rival tribes at night and lets them blame each other",
+  "personality": "cool, clever, slow to show her hand",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a close-fitted grey hide tunic to mid-thigh, fitted hide trousers, a wide rawhide belt, soft boots",
+  "details": "a pouch of river stones at each hip, ochre lines on her arms",
+  "gear": "a long braided sling of her own grey hair held in her right hand, a fist-sized river stone in its pouch",
+  "item": "thrown (sling stone)",
+  "colors": [
+   [
+    "wolf grey",
+    "#6b6f72"
+   ],
+   [
+    "river stone",
+    "#a09888"
+   ],
+   [
+    "ochre",
+    "#b07a3a"
+   ]
+  ],
+  "signature": "a sling braided from her own hair that throws stones the size of a fist",
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Nightshade flask witch",
+  "member": "bone witches",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 170,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, pale skin, grey wolf ears and a grey tail",
+  "face": "a wolf-eared woman's face: pale skin, heavy-lidded green eyes, a small nose, dark lips, long black hair with braided grey strands, grey wolf ears",
+  "expression": "a cold, calculating stare",
+  "archetype_family": "cold killer",
+  "twist": "brews nightshade into the water the moment a camp turns against the tribes",
+  "personality": "quiet, exact, unhurried",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long dark green hide dress belted with rawhide, a short grey fur cape, soft boots",
+  "details": "bunches of dried herbs at her belt, purple-stained fingers",
+  "gear": "a bandolier of small stoppered bone flasks across her chest, one flask raised in her right hand",
+  "item": "thrown (bone flask)",
+  "colors": [
+   [
+    "forest green",
+    "#2e4a32"
+   ],
+   [
+    "nightshade purple",
+    "#5a3a6a"
+   ],
+   [
+    "grey fur",
+    "#8a8c90"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "Smoke-Father Brann",
+  "member": "bone witches",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 224,
+  "build": "mature",
+  "body": "a tall mature furry build: broad bony furred shoulders, a lean chest, long arms under grizzled grey fur, a dirty-white chest, a thin tail",
+  "face": "a wolf head: grizzled grey fur, a long lined muzzle, milky blue eyes, a long tangle of white head hair tied with cords",
+  "expression": "a fervent, gloating stare",
+  "archetype_family": "fanatic",
+  "twist": "smokes out whole villages with his bark bombs and believes the forest asks him to",
+  "personality": "devout, cackling, merciless",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long grey hide robe belted with rawhide, a hood of grey fur, bone-bead strings at the neck, bare clawed feet",
+  "details": "soot-black fingertips, a necklace of tiny skulls of birds",
+  "gear": "a sack of birch-bark bombs tied with sinew at his hip, one bark bomb held up in his right hand",
+  "item": "thrown (bark bomb)",
+  "colors": [
+   [
+    "birch white",
+    "#ece6da"
+   ],
+   [
+    "soot",
+    "#2a2a2c"
+   ],
+   [
+    "moss green",
+    "#4a6a3a"
+   ]
+  ],
+  "signature": "a hood of grey fur and a sack of bark bombs that can smoke out a whole valley",
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Skull-reading bone witch",
+  "member": "bone witches",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 176,
+  "build": "slender",
+  "body": "a tall slender build: long limbs, a narrow waist, a small bust, pale skin, white wolf ears and a white tail",
+  "face": "a wolf-eared woman's face: pale skin, colourless pale eyes, a long thin nose, thin lips, white hair falling straight to the waist, white wolf ears",
+  "expression": "a cold, unblinking stare",
+  "archetype_family": "cold killer",
+  "twist": "reads a name in the skull's empty eyes and goes to find whoever owns it",
+  "personality": "distant, eerie, certain",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a close-fitted bone-white hide dress to the ankle with long sleeves, a black fur mantle, soft boots",
+  "details": "black ash around her eyes, finger bones knotted into her hair",
+  "gear": "an old wolf skull painted with ochre held up in her left hand",
+  "item": "focus (skull) · casts from the eye sockets",
+  "colors": [
+   [
+    "bone",
+    "#e8e0cc"
+   ],
+   [
+    "black fur",
+    "#1e1e20"
+   ],
+   [
+    "ochre",
+    "#b07a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "Mother Moon-Howl",
+  "member": "bone witches",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 210,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a large bust, a soft waist, wide hips, moon-pale skin, silver wolf ears and a long silver tail",
+  "face": "a wolf-eared woman's face: moon-pale skin, silver eyes, a straight nose, full dark lips, long silver hair crowned with a circlet of fangs, silver wolf ears",
+  "expression": "a fanatic, imperious stare",
+  "archetype_family": "fanatic",
+  "twist": "says the moon speaks through her and has never once let the tribes forget it",
+  "personality": "grand, devout, terrifying when crossed",
+  "clothing_family": "costume",
+  "clothes": "a long silver-grey hide gown sewn with bone beads, a mantle of white fur, a belt of fangs, soft white boots",
+  "details": "a circlet of fangs, white crescent paint on her brow",
+  "gear": "a tall staff topped with a great wolf skull set in a crescent of moon-white bone, held upright in her right hand",
+  "item": "focus (staff) · casts from the skull's eyes",
+  "colors": [
+   [
+    "silver grey",
+    "#a8acb0"
+   ],
+   [
+    "moon white",
+    "#f0ede4"
+   ],
+   [
+    "night blue",
+    "#2a2e4a"
+   ]
+  ],
+  "signature": "a crown of fangs and the staff of the first wolf's skull",
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Bone-chime howler",
+  "member": "bone witches",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 190,
+  "build": "hunk",
+  "body": "a hunk furry build: broad furred shoulders, a hard chest, a narrow waist under slate-grey fur, a pale grey chest, a bushy tail",
+  "face": "a wolf head: slate-grey fur, a long muzzle, wide pale-blue eyes, a long shaggy black mane bound with bone chimes",
+  "expression": "a fervent, howling stare",
+  "archetype_family": "zealot",
+  "twist": "howls the old songs until the hills answer, and tears out the throat of any wolfkin who will not sing",
+  "personality": "devout, loud, fierce",
+  "clothing_family": "skimpy",
+  "clothes": "a short hide loincloth over fitted hide shorts, a wide belt hung with bone chimes, a grey pelt over one shoulder, bare furred chest, leg-wraps",
+  "details": "blue clay circles on his chest fur, bone beads in his mane",
+  "gear": "a long antler staff hung with chimes of carved bone, held upright in both hands",
+  "item": "focus (antler staff) · casts from the bone chimes",
+  "colors": [
+   [
+    "slate grey",
+    "#5a6068"
+   ],
+   [
+    "clay red",
+    "#a8503a"
+   ],
+   [
+    "sky blue",
+    "#7aa0c8"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Howling King",
+  "member": "bone witches",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 236,
+  "build": "bara",
+  "body": "a giant bara furry build: a vast furred chest, huge shoulders, a thick waist under black fur, a silver chest, a great black tail",
+  "face": "a wolf head: black fur, a huge broad muzzle, glowing pale-blue eyes, a long mane of silver head hair falling down his back",
+  "expression": "a terrible, butcherous roar",
+  "archetype_family": "butcher",
+  "twist": "howls once and whole war bands break; the tribes clear the field after him like crows",
+  "personality": "slow, massive, merciless",
+  "clothing_family": "skimpy",
+  "clothes": "a cloak of black bear fur over his bare furred chest, a wide belt of bone plates, a short hide loincloth, bone-studded leg-wraps",
+  "details": "a collar of silver-white fangs, moon crescents in blue clay on his shoulders",
+  "gear": "a huge antler staff as tall as he is, hung with bone chimes and fangs, held upright in his right hand",
+  "item": "focus (antler staff) · casts from his howling maw",
+  "colors": [
+   [
+    "black",
+    "#1c1c1e"
+   ],
+   [
+    "moon blue",
+    "#4a5a9a"
+   ],
+   [
+    "bone",
+    "#e8e0cc"
+   ]
+  ],
+  "signature": "a howl that breaks war bands, and a staff hung with the fangs of every chieftain he outlived",
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Fang-wand witch",
+  "member": "bone witches",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 170,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, light tan skin, russet wolf ears and a russet tail",
+  "face": "a wolf-eared woman's face: light tan skin, glazed amber eyes, a small nose, full lips, russet hair in two long braids, russet wolf ears",
+  "expression": "a blank, glazed stare",
+  "archetype_family": "hollow puppet",
+  "twist": "drank the elder witches' moon-draught and now does only what they whisper",
+  "personality": "empty, obedient, sudden",
+  "clothing_family": "revealing",
+  "clothes": "a short russet hide top laced over the bust, a long split hide skirt over fitted shorts to mid-thigh, bone-bead belt, bare feet",
+  "details": "white clay dots across her cheeks, a bone ring in one ear",
+  "gear": "a wand carved from a single huge fang, held out in her right hand",
+  "item": "focus (wand) · casts from the fang tip",
+  "colors": [
+   [
+    "russet",
+    "#9a4a2a"
+   ],
+   [
+    "bone",
+    "#e8e0cc"
+   ],
+   [
+    "forest green",
+    "#2e4a32"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "Grey Seer Odvar",
+  "member": "bone witches",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 226,
+  "build": "lean",
+  "body": "a tall lean furry build: wiry furred shoulders, a narrow chest, long thin limbs under ash-grey fur, a pale chest, a thin tail",
+  "face": "a wolf head: ash-grey fur, a narrow muzzle, one white blind eye and one amber eye, short sleek fur over the crown, no head hair",
+  "expression": "a cold, unblinking stare",
+  "archetype_family": "butcher",
+  "twist": "points at one foe, and keeps pointing down the line until none behind it stand",
+  "personality": "still, patient, thorough",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long grey hide robe belted with braided hair, a white fur mantle, soft boots",
+  "details": "a string of finger bones at his wrist, black ash in the blind eye's socket",
+  "gear": "a long staff topped with a pale moonstone orb held in a cage of antler, held in his right hand",
+  "item": "focus (staff) · casts from the moonstone orb",
+  "colors": [
+   [
+    "ash grey",
+    "#8a8c8e"
+   ],
+   [
+    "moonstone",
+    "#d0dae8"
+   ],
+   [
+    "bone",
+    "#e8e0cc"
+   ]
+  ],
+  "signature": "a moonstone orb as big as a fist caged in antler, the tribes' oldest seer-stone",
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Moon-claw berserker",
+  "member": "pack warriors",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 194,
+  "build": "bara",
+  "body": "a bara furry build: a massive furred chest and shoulders, thick arms ending in long black claws, under red-brown fur, a cream chest, a thick tail",
+  "face": "a wolf head: red-brown fur, a heavy muzzle, wild yellow eyes, a shaggy mop of black head hair",
+  "expression": "a hungry, frenzied snarl",
+  "archetype_family": "glutton for power",
+  "twist": "drinks the witches' moon-draught to make his claws burn and always wants more of it",
+  "personality": "frenzied, greedy, reckless",
+  "clothing_family": "skimpy",
+  "clothes": "a short hide loincloth over fitted hide shorts, crossed rawhide straps over his bare furred chest, hide leg-wraps",
+  "details": "white crescent marks painted on both forearms, a fang through one ear",
+  "gear": "his own long black claws, both hands open",
+  "item": "natural (claws ×2) · the claws glow moonlight",
+  "colors": [
+   [
+    "red brown",
+    "#8a4a2e"
+   ],
+   [
+    "wolf grey",
+    "#6b6f72"
+   ],
+   [
+    "moon white",
+    "#f0ede4"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "Skarn Moonblood",
+  "member": "pack warriors",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 236,
+  "build": "bara",
+  "body": "a giant bara furry build: a vast furred chest and shoulders, huge arms ending in long silver-tipped claws, under silver-white fur, a pale chest, a great tail",
+  "face": "a wolf head: silver-white fur, a broad scarred muzzle, ice-blue eyes, a wild white mane to the shoulders",
+  "expression": "a cold, deadly calm",
+  "archetype_family": "cold killer",
+  "twist": "was born under a red moon and kills without ever raising his voice",
+  "personality": "calm, cold, final",
+  "clothing_family": "skimpy",
+  "clothes": "a short black hide loincloth over fitted shorts, a wide belt of silver-capped bone plates, bare furred chest, black leg-wraps",
+  "details": "silver caps on every claw, a red crescent painted on his brow",
+  "gear": "his own long claws capped with silver, both hands open",
+  "item": "natural (claws ×2) · the silver claws glow moonlight",
+  "colors": [
+   [
+    "moon white",
+    "#f0ede4"
+   ],
+   [
+    "black",
+    "#1c1c1e"
+   ],
+   [
+    "blood red",
+    "#9a2a2a"
+   ]
+  ],
+  "signature": "silver caps on every claw and a red crescent on the brow, the moonblood's marks",
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Hoof-rattle singer",
+  "member": "bone witches",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 188,
+  "build": "musclegut",
+  "body": "a musclegut furry build: a thick furred chest, heavy arms, a round hard belly under tawny-grey fur, a cream chest and belly, a bushy tail",
+  "face": "a wolf head: tawny-grey fur, a broad muzzle, small hard amber eyes, short sleek fur over the crown, no head hair",
+  "expression": "a domineering, booming glare",
+  "archetype_family": "tyrant",
+  "twist": "leads the war songs and beats any warrior who sings them wrong",
+  "personality": "loud, bossy, proud of his voice",
+  "clothing_family": "skimpy",
+  "clothes": "a short hide kilt over a hide loincloth, a wide rawhide belt, a fur mantle over one shoulder, bare furred chest, leg-wraps",
+  "details": "deer hooves strung round his neck, ochre bands on his arms",
+  "gear": "a staff hung with rattles of deer hooves, held upright in his right hand",
+  "item": "focus (staff) · casts from the hoof rattles",
+  "colors": [
+   [
+    "tawny grey",
+    "#9a8a70"
+   ],
+   [
+    "ochre",
+    "#b07a3a"
+   ],
+   [
+    "rawhide",
+    "#a88058"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "Howl-Mother Siv",
+  "member": "bone witches",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 218,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a large bust, a narrow waist, wide hips, warm tan skin, black wolf ears and a long black tail",
+  "face": "a wolf-eared woman's face: warm tan skin, cold grey eyes, a strong nose, full lips, long black hair streaked with white, black wolf ears",
+  "expression": "a cold, commanding stare",
+  "archetype_family": "cold killer",
+  "twist": "sends the young warriors to die first and sings them on without a tear",
+  "personality": "cold, proud, unbending",
+  "clothing_family": "costume",
+  "clothes": "a long black hide gown fringed with bone and amber beads, a mantle of braided grey cords, a belt of fangs, soft boots",
+  "details": "red handprints on her arms, a fang crown",
+  "gear": "a tall pole topped by a great bone fang and hung with grey hide streamers, held upright in her right hand",
+  "item": "focus (standard) · casts from the bone fang",
+  "colors": [
+   [
+    "black hide",
+    "#24222a"
+   ],
+   [
+    "bone",
+    "#e8e0cc"
+   ],
+   [
+    "amber",
+    "#d09030"
+   ]
+  ],
+  "signature": "the tribes' fang standard, carried only by the howl-mother",
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Hair-cord curse witch",
+  "member": "bone witches",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 172,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, pale skin, brown wolf ears and a brown tail",
+  "face": "a wolf-eared woman's face: pale skin, dark-ringed hazel eyes, a sharp nose, dark lips, a wild mass of dark brown hair with bones knotted in, brown wolf ears",
+  "expression": "a cold, spiteful glare",
+  "archetype_family": "butcher",
+  "twist": "knots a lock of each enemy's hair into her cord and pulls the knots tight one by one",
+  "personality": "patient, spiteful, thorough",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a close-fitted dark hide dress to the knee laced over the bust, hide leggings, a fur shawl, soft boots",
+  "details": "teeth sewn along her neckline, dark paint on her lips",
+  "gear": "a long braided cord of hair hung with teeth, held up between both hands",
+  "item": "focus (cord) · casts from the knotted cord",
+  "colors": [
+   [
+    "pelt brown",
+    "#6a5038"
+   ],
+   [
+    "dark plum",
+    "#4a2a3a"
+   ],
+   [
+    "tooth white",
+    "#ece6d6"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Jaw-Hook Crone",
+  "member": "bone witches",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 208,
+  "build": "slender",
+  "body": "a tall slender build: long limbs, a narrow waist, a small bust, ashen pale skin, grey wolf ears and a ragged grey tail",
+  "face": "a wolf-eared woman's face: ashen pale skin, pale yellow eyes, a long thin nose, a thin cruel mouth, long grey hair hanging loose, grey wolf ears",
+  "expression": "a fanatic, burning stare",
+  "archetype_family": "fanatic",
+  "twist": "curses every lowland town that cuts the deep forest, and has emptied four of them",
+  "personality": "zealous for the forest, merciless, slow",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long grey hide robe belted with braided hair, a mantle of black feathers, soft boots",
+  "details": "a necklace of wolf jaws, black ash on her eyelids",
+  "gear": "a long staff of black ash ending in a hook made from a great wolf's jaw, held upright in her right hand",
+  "item": "focus (jaw-hook staff) · casts from the jaw",
+  "colors": [
+   [
+    "ash grey",
+    "#8a8c8e"
+   ],
+   [
+    "feather black",
+    "#1c1c20"
+   ],
+   [
+    "forest green",
+    "#2e4a32"
+   ]
+  ],
+  "signature": "the jaw-hook staff and a mantle of black feathers, the curse-keeper's marks",
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Bear-shield warrior",
+  "member": "pack warriors",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 192,
+  "build": "hunk",
+  "body": "a hunk furry build: broad furred shoulders, a deep chest, a narrow waist under dark grey fur, a light grey chest, a long tail",
+  "face": "a wolf head: dark grey fur, a long muzzle, cold amber eyes, a black braided mane tied back",
+  "expression": "a sadistic, narrow-eyed glare",
+  "archetype_family": "sadist",
+  "twist": "pins a foe under his shield and lets them watch the axe come down",
+  "personality": "slow, cruel, enjoys the end",
+  "clothing_family": "armored",
+  "clothes": "a vest of overlapping bone plates laced with rawhide over his furred chest, a hide kilt over fitted shorts, bone greaves, hide leg-wraps",
+  "details": "a bear's tooth on a cord, ochre bars on his arms",
+  "gear": "a round shield faced with a bear's pelt on his left arm and a long-hafted bone axe in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "dark grey",
+    "#4a4e52"
+   ],
+   [
+    "bear pelt",
+    "#5a4030"
+   ],
+   [
+    "bone",
+    "#e8e0cc"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "Ulfgar the Chieftain's Champion",
+  "member": "pack warriors",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 238,
+  "build": "bara",
+  "body": "a giant bara furry build: a vast furred chest and shoulders, a thick waist, heavy arms under brindled grey fur, a white chest, a heavy tail",
+  "face": "a wolf head: brindled grey fur, a broad heavy muzzle, deep-set orange eyes, a long grey mane braided with fangs",
+  "expression": "a triumphant, butcherous roar",
+  "archetype_family": "butcher",
+  "twist": "breaks every enemy line he is sent at and lets no one behind it live",
+  "personality": "massive, relentless, glad of slaughter",
+  "clothing_family": "armored",
+  "clothes": "a breastplate of great beast ribs bound with rawhide over his furred chest, a heavy pelt cloak, a short hide kilt over fitted shorts, bone greaves",
+  "details": "a crown of antler tips, ochre handprints on the breastplate",
+  "gear": "a great shield made from the breastbone of a giant elk on his left arm and a huge axe with a fang-shaped bone head in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "bone",
+    "#e8e0cc"
+   ],
+   [
+    "brindle grey",
+    "#7a7470"
+   ],
+   [
+    "ochre",
+    "#b07a3a"
+   ]
+  ],
+  "signature": "a breastplate of beast ribs, a shield of a giant elk's breastbone and a crown of antler tips",
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Lynx-keeper huntress",
+  "member": "hawk-masters",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 170,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, strong legs, light tan skin, tawny wolf ears and a tawny tail",
+  "face": "a wolf-eared woman's face: light tan skin, wild green eyes, a small nose, full lips, tawny hair in a tangle of braids, tawny wolf ears",
+  "expression": "a savage, predatory stare",
+  "archetype_family": "butcher",
+  "twist": "hunts beside the lynx on all fours and leaves nothing of what they catch",
+  "personality": "wild, quick, more beast than wolfkin",
+  "clothing_family": "revealing",
+  "clothes": "a short spotted-fur top laced over the bust, a short hide skirt over fitted shorts to mid-thigh, a rawhide belt, bare feet with hide wraps",
+  "details": "claw marks painted in ochre down her arms, a lynx-tooth necklace",
+  "gear": "a short flint-headed spear in her right hand; at her side a big grey lynx as high as her hip, tufted ears flat",
+  "item": "companion (lynx) + point",
+  "colors": [
+   [
+    "tawny",
+    "#b08850"
+   ],
+   [
+    "lynx grey",
+    "#9a948a"
+   ],
+   [
+    "forest green",
+    "#2e4a32"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Wolfkin Tribes",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "Hawk-Lord Torvi",
+  "member": "hawk-masters",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "man",
+  "height_cm": 226,
+  "build": "hunk",
+  "body": "a towering hunk furry build: broad furred shoulders, a deep chest, a narrow waist under smoke-grey fur, a white chest, a long tail",
+  "face": "a wolf head: smoke-grey fur, a long narrow muzzle, sharp golden eyes, a long swept-back crest of black head hair",
+  "expression": "a cold, scheming stare",
+  "archetype_family": "schemer",
+  "twist": "sends his hawk to blind the scouts of whoever the Chieftain trusts too much",
+  "personality": "quiet, watchful, always plotting",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long moss-green hide coat with a fur collar, a wide rawhide belt, fitted hide trousers, soft boots, a thick hide guard on the left forearm",
+  "details": "a crest of hawk feathers in his hair, ochre bars under the eyes",
+  "gear": "a long hooked staff in his right hand; standing at his side a giant grey goshawk as tall as his hip, wings folded, in a hood of tooled hide",
+  "item": "companion (giant goshawk) + point",
+  "colors": [
+   [
+    "moss green",
+    "#4a6a3a"
+   ],
+   [
+    "smoke grey",
+    "#7a7e82"
+   ],
+   [
+    "hawk gold",
+    "#c8a050"
+   ]
+  ],
+  "signature": "a giant goshawk as tall as a man's hip, the beast no common could fly",
+  "change": ""
+ }
+]

@@ -195,6 +195,8 @@ Rules:
 - **Merging AI calls pays where the parts share a long prompt, not where one part is small.** One call per quest run (before + after lines) and one per board (all quest cards) cut prompts about 19% and Haiku's output 20% with no failures and text judged as good or better; folding the 250-token moment into the week report saved nothing and read worse. Cut a merged answer back into per-artifact answers so each keeps its own fallback and checks; a field named like another (a move's name beside a card's name) or a block that reads as part of a list gets dropped or mixed until a zero-context reader's points are fixed. (E-0421)
 - **A finished room attached as a style reference (images/edits) pulls decorations, stairs, empty slots and the panorama into the rooms' style; at quality high a transparent background fails on full scenes (96% alpha, a painted checkerboard), so scenes are drawn opaque with keyable flat sky and only cut-outs ask for transparency** (E-0428)
 
+- **A finished content table grows cleanly when new writers run its old brief and one checker covers old and new rows together.** E-0432 added 13 enemy types (416 rows and poses) by E-0403's brief with its checkers pointed at the union of 35 tables: three parallel writers cleared every cross-type clash by changing only their own rows, and both checks passed on the first full run. (E-0432)
+
 ## Doesn't work
 
 - **Image moderation refuses captives drawn as appealing.** A sexily dressed woman tied, gagged or stuck (tar, ooze, a burrow), a "slave", a person on an altar, a bare-chested man caged: rewritten plainly (wrists roped, ordinary clothes, sitting) they pass. (E-0398)
