@@ -95,7 +95,7 @@ describe('D-1215: the redraw client', () => {
     const cmd = sent[0]!.cmd as Extract<Choice['cmd'], { t: 'artDrawn' }>;
     expect(cmd).toMatchObject({ t: 'artDrawn', merc: m.id, art: { base: ART.base, week: 5 } });
     // the engine takes it as new art waiting, and lists Keep new / Keep old on the card
-    let g = step(s, { t: 'open', screen: 'merc', id: m.id }).state;
+    let g = step(step(s, { t: 'open', screen: 'roster' }).state, { t: 'open', screen: 'merc', id: m.id }).state; // the week opens on the hold (D-1199): the card through the roster
     g = step(g, cmd).state;
     expect(choices(g).filter(c => c.cmd.t === 'artKeep').map(c => c.label)).toEqual(['Keep new art', 'Keep old art']);
   });

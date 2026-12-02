@@ -14,7 +14,7 @@ import { autoPick } from '../src/cli/policy';
 /** The auto-player plays whole weeks (the CLI's `auto`), back on the next week's board. */
 function auto(s: GameState, weeks: number): GameState {
   const end = s.week + weeks;
-  for (let guard = 0; s.week < end || s.phase !== 'plan' || s.screen.name !== 'board'; guard++) {
+  for (let guard = 0; s.week < end || s.phase !== 'plan' || !['board', 'base'].includes(s.screen.name); guard++) { // D-1199: a week opens on the hold
     if (guard > 20000) throw new Error(`stuck at week ${s.week} ${s.phase}/${s.screen.name}`);
     const c = autoPick(s, choices(s));
     if (!c) throw new Error(`no choice at week ${s.week} ${s.phase}/${s.screen.name}`);
