@@ -2,8 +2,8 @@
 // a Mess Hall upstairs, a worker in the Work Yard, a reader in the Library, a farmer. At 1920 x 1080 it checks the workers stand
 // at their posts (feet 50 above their room's floor line), unassigns the Work Yard worker on the Jobs screen and comes back: a walker
 // starts, the stair shows solid (.inuse) while it climbs, and it reaches its lounge upstairs (its post's box inside that room). Then
-// End week: the goods fly, the Morale pops, the level-up pill shows, in that order, and only then the report opens. Last, a new game
-// opens on the hold, not the quest board.
+// End week (point 919): the report opens at once; past its popups (lootboxes, the level-up card) and Next week, back on the hold the
+// Morale pops, then the level-up pill. Last, a new game opens on the hold, not the quest board.
 //   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/hold-life.mjs --dir <dir> [--out <dir>] [--url http://localhost:$AIRAIDER_TEST_PORT/]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a check that failed.
 import { chromium } from 'playwright';
@@ -100,43 +100,41 @@ const lg = await onPost(META.walker, META.cell); check(lg.ok, `it now stands in 
 check(await page.locator(`.hmerc.post[data-unit="${META.walker}"]`).getAttribute('data-pose') === (META.lounge === 'Dormitory' ? 'rest' : 'leisure'), 'in the lounge pose');
 await shot('lounging');
 
-// 3. End week: Morale pops, then a level-up pill; then the report (point 918: no goods flying)
+// 3. End week (point 919): the week turns at once (the report, no beats first); back on the hold, Morale pops, then a level-up pill
 await page.evaluate(() => {
   const t0 = performance.now(), seen = {};
   window.__beats = seen;
   const vis = sel => [...document.querySelectorAll(sel)].some(e => { const s = getComputedStyle(e.matches('.hpop') ? e.firstElementChild : e); return Number(s.opacity) > 0.5; });
   const tick = () => {
     for (const [k, sel] of [['morale', '[data-testid="beat-morale"]'], ['level', '[data-testid="beat-level"]'], ['report', '.screen.wr']]) if (seen[k] == null && vis(sel)) seen[k] = Math.round(performance.now() - t0);
-    if (seen.report == null) requestAnimationFrame(tick);
+    if (seen.level == null && performance.now() - t0 < 60000) requestAnimationFrame(tick);
   };
   requestAnimationFrame(tick);
 });
 await page.locator('[data-testid="end"] button, button:has-text("End week")').first().click();
 await page.locator('[data-testid="ew-confirm"]').click();
-await page.waitForSelector('[data-testid="beat-morale"]', { state: 'attached', timeout: 3000 }).catch(() => {});
-await page.waitForTimeout(1100);
-await shot('week-end');
 await page.waitForSelector('.screen.wr', { timeout: 20000 }).catch(() => {});
-await page.waitForTimeout(300);
+const early = await page.evaluate(() => ({ ...window.__beats }));
+check(early.report != null && early.report < 1500 && early.morale == null, `the report opens at once, no beats before it (${early.report} ms)`);
+await page.waitForSelector('[data-testid="box-reveal"]', { timeout: 3000 }).catch(() => {});
+const popups = [];
+for (let i = 0; i < 30 && await page.locator('[data-testid="box-reveal"], .rwp-layer').count(); i++) { // the report's popups: lootboxes (Open, Skip, Nice!), reward cards
+  for (const sel of ['[data-testid="box-open"]', '[data-testid="box-reveal-skip"]:not([disabled])', '[data-testid="box-reveal-ok"]', '.rwp-layer .rwp-btn']) {
+    const b = page.locator(sel);
+    if (await b.count()) { if (sel.startsWith('.rwp')) popups.push(await page.locator('.rwp-title').first().innerText()); await b.first().click(); break; }
+  }
+  await page.waitForTimeout(400);
+}
+console.log('popups on the report:', JSON.stringify(popups));
+await page.locator('.screen.wr button:has-text("Continue"), .screen.wr button:has-text("Next week")').first().click();
+await settle();
+await page.waitForSelector('[data-testid="beat-level"]', { state: 'attached', timeout: 5000 }).catch(() => {});
+await page.waitForTimeout(900);
+await shot('week-end');
 const t = await page.evaluate(() => window.__beats);
 console.log('beats (ms after the confirm):', JSON.stringify(t));
-check(t.morale != null && t.level != null && t.goods == null, 'the two beats show (Morale, a level-up), no goods fly');
-check(t.morale < t.level, 'in order: Morale, then the level-up');
-check(t.report != null && t.report > t.level && t.report >= 2400, `the report opens after the beats (${t.report} ms)`);
-
-// 3b. a door opened while the beats play: the week still ends (back to the base, then End week), with no error
-await page.goto(URL);
-await page.evaluate(x => localStorage.setItem('airaider.v5.save', x), SAVE);
-await page.reload();
-await page.locator('button:has-text("Continue")').first().click();
-await settle();
-await page.locator('[data-testid="end"] button, button:has-text("End week")').first().click();
-await page.locator('[data-testid="ew-confirm"]').click();
-await page.waitForTimeout(400);
-await page.locator('[data-door="board"] button').first().click();
-const away = await page.evaluate(() => JSON.parse(localStorage.getItem('airaider.v5.save')).screen.name);
-const ended = await page.waitForSelector('.screen.wr', { timeout: 20000 }).then(() => true, () => false);
-check(away === 'board' && ended, `a door opened during the beats (${away}): the week still ends on the report`);
+check(t.morale != null && t.level != null, 'back on the hold, the two beats show (Morale, a level-up)');
+check(t.report < t.morale && t.morale <= t.level, 'after the report: Morale, then the level-up');
 
 // 4. a new game opens on the hold
 await page.goto(URL);

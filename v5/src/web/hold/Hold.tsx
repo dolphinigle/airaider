@@ -23,7 +23,7 @@ import { RoomFx } from './RoomFx';
 import { RaiseOverlay, useRaiseFxs, type RaiseFx } from './raise';
 import { BuildMarks, BuildTray, useBuild, type BuildWorld } from './BuildLayer';
 import { WEEK_END_MS, WeekEnd, beatsOf, useLife, type Beats } from './Life';
-import { onEndWeek } from './life';
+import { takeWeekEnd, weekEndWaits } from './life';
 import { JobCard } from '../jobs/JobCard';
 import { fitsOf } from '../jobs/model';
 import { clearPick, openJobsView } from '../jobs/pick';
@@ -273,16 +273,23 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
     const r = stage.current?.getBoundingClientRect(), S = p.S || 1;
     return r ? { x: (cx - r.left - p.tx) / S, y: (cy - r.top - p.ty) / S, inside: cx >= r.left && cx <= r.right && cy >= r.top && cy <= r.bottom } : { x: 0, y: 0, inside: false };
   } };
-  // D-1200: the week's end plays here, between End week's confirm and the step (App awaits it; reduced motion: none)
+  // D-1200's beats after the quest (point 919): the first time the hold is in view in a later week (no popup over it: the week's
+  // headline, the paper, a lootbox), it plays the week that ended (App.tsx marks it)
   const [beats, setBeats] = useState<Beats | null>(null);
-  const beatsNow = useRef<() => Beats>(() => ({ morale: [], levels: [] }));
-  beatsNow.current = () => beatsOf(s, cs, fr, life.bodies);
-  useEffect(() => onEndWeek(async () => {
-    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
-    setBeats(beatsNow.current());
-    await new Promise(r => setTimeout(r, WEEK_END_MS));
-    setBeats(null);
-  }), []);
+  const beatsNow = useRef<(before: GameState) => Beats>(() => ({ morale: [], levels: [] }));
+  beatsNow.current = before => beatsOf(before, s, fr, life.bodies);
+  useEffect(() => {
+    if (!weekEndWaits(s) || window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
+    const id = window.setInterval(() => {
+      if (document.querySelector('[aria-modal="true"]')) return;
+      window.clearInterval(id);
+      const before = takeWeekEnd(s);
+      if (!before) return;
+      setBeats(beatsNow.current(before));
+      window.setTimeout(() => setBeats(null), WEEK_END_MS); // not cleared on unmount: a cosmetic reset
+    }, 250);
+    return () => window.clearInterval(id);
+  }, [s.week, s.phase]); // eslint-disable-line react-hooks/exhaustive-deps
   const par = Math.max(-fr.hw * 0.05, Math.min(fr.hw * 0.05, ((size.w / 2 - p.tx) / (p.S || 1) - fr.hw / 2) * 0.3));
   const flown = cam.fly ? s.base.buildings[cam.fly] : undefined;
   const [menu, setMenu] = useState<{ at?: Cell } | null>(null); // the build menu, for an open slot ("+ Build here") or the first that fits
