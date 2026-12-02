@@ -83,9 +83,9 @@ Do A first: boss art is what the game lacks. One pass is about 70 s a splash and
 
 - **The system:** E-0398 (README, versions 21-34, `curios/BRIEF.md`, `check.mjs`, `prompts3.mjs`, `bulk.mjs`, `bulk.py`, `bulk-drive.mjs`). Hosts follow E-0404; the data is `v5/src/engine/data/locations.json`, ported by `v5/scripts/port-locations.mjs`. Images go in `/home/irvan/airaider-assets/locations`.
 - **Rules since then:** real transparency, never a magenta sky key (the cutters read alpha); the room's standing floor runs to the image's bottom edge (E-0425).
-- **Concepts:** [coverage](location-coverage.md) lists all 360 cells and [the image plan](location-image-plan.artifact.html) lists art directions for the 130 new sites and two legacy restorations. `node tools/check-location-concepts.mjs` checks the E-0398 placement and variety rules across the new sites. The designer delegated concept and image review to Codex.
-- **Draw:** generate the queue with `node tools/location-art-plan.mjs`. Sol draws through the built-in image tool. Check rendered, wide full-bleed rooms and square curio sheets in the pilot. Ground opacity and true sky alpha are part of the room check.
-- **Wire:** `tools/install-location-art.py` cuts and publishes complete sites. `v5/scripts/port-locations.mjs` activates a founder's ten sites when their art is present and makes it eligible as a secondary host.
+- [The coverage matrix](location-coverage.md) lists all 360 cells. [The image plan](location-image-plan.artifact.html) gives art directions for the 130 new sites and two legacy restorations. `node tools/check-location-concepts.mjs` checks the E-0398 placement and variety rules across the new sites. The designer delegated concept and image review to Codex.
+- Generate the queue with `node tools/location-art-plan.mjs`. Sol draws through the built-in image tool. Check wide full-bleed rooms and square curio sheets in the pilot. For rooms, check the walking ground's opacity and composite the sky before the vision read.
+- `tools/install-location-art.py` cuts and publishes complete sites. `v5/scripts/port-locations.mjs` activates a founder's ten sites when their art is present and makes it eligible as a secondary host.
 
 ### 0.6 Records
 
