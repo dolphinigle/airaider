@@ -3,7 +3,7 @@ id: D-1226
 title: The Entrance's tier by the Prestige ladder's step rungs
 status: accepted
 date: 2026-12-02
-decided-by: designer      # the ladder as the source is the designer's (D-1103 point 894); the five step points are Claude's reading of the table
+decided-by: designer      # the ladder as the source is the designer's (D-1103 point 895); the five step points are Claude's reading of the table
 supersedes: []
 amends: [D-1225]
 superseded-by:
@@ -13,7 +13,7 @@ sources: [design/balance.md]
 
 ## Context
 
-D-1225 gave the fort's Entrance (the homecoming backdrop and the decorative gatehouse) the War Room's art tier. The designer, verbatim: "instead of basing entrance tier on war room tier, base it on prestige ladder instead. use the core balancing table to find the step points" (D-1103 point 894).
+D-1225 gave the fort's Entrance (the homecoming backdrop and the decorative gatehouse) the War Room's art tier. The designer, verbatim: "instead of basing entrance tier on war room tier, base it on prestige ladder instead. use the core balancing table to find the step points" (D-1103 point 895).
 
 ## Decision
 

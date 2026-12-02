@@ -47,7 +47,7 @@ export function sceneOf(s: GameState, o: SceneOpts): Scene {
   const slots = drawnSlots(s), cells = Object.keys(slots).map(parseCell);
   // Build mode shows the slots that can be opened too, so a floor not yet begun (dug or framed) is in the world
   const f0 = frameOf([...cells, ...(o.layer === 'build' ? frontier(s) : [])].map(c => c.floor)), items: Item[] = [], chibi = o.art === 'chibi';
-  // the gatehouse (painted only): its tier the Prestige ladder's (entranceTier, D-1103 point 894), its band of ground widens the world to the right
+  // the gatehouse (painted only): its tier the Prestige ladder's (entranceTier, D-1103 point 895), its band of ground widens the world to the right
   const gt = o.tier ?? entranceTier(s), gsz = o.gates?.[`t${gt}`];
   const gh = GATE.h, gw = gh * (gsz && gsz[1] > 0 ? gsz[0] / gsz[1] : GATE.aspect);
   const f: Frame = chibi ? f0 : { ...f0, w: f0.hw + 2 * GATE.gap + gw };

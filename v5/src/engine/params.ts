@@ -378,7 +378,7 @@ export const P = {
   // ground, mirrored up and down (D-1200's sketch table 20 / 40 / 60 g)
   hold: {
     cols: 5, low: -3, high: 2, step: 20,
-    // D-1103 point 894: the Entrance's art tier (1-6) rises on the Prestige ladder, one tier at each step rung paid. The step points are the
+    // D-1103 point 895: the Entrance's art tier (1-6) rises on the Prestige ladder, one tier at each step rung paid. The step points are the
     // Core Balancing Table's (tools/balance, Claude's reading of "use the core balancing table to find the step points"): the rung due when
     // the table reaches T2 (Lv 7, week 48, 113.8 held), T3 (Lv 12, week 154, 549.9), T4 (Lv 17, week 350, 1911.2), T4.5 (Lv 18.97, week 431,
     // 3099.1) and the cap (Lv 21, week 752, 4725.7): the first rung priced at or over that held.
