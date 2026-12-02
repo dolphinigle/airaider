@@ -18,6 +18,7 @@ import { ChoiceBtn } from '../ui';
 import { Chip, PortraitCard, num, tip, useUnitCard } from '../kit';
 import { useTrayDrag } from './drag';
 import { pickedQuest } from './drops';
+import { JobsSide, useJobsSide } from '../jobs/JobsSide';
 import './tray.css';
 
 type Send = (c: Choice) => void;
@@ -142,7 +143,7 @@ const FILTERS: { key: Filter; icon: string; label: string; none: string }[] = [
 
 /** The tray (App.tsx renders it after the stage on every planning screen). */
 export function Tray({ s, cs }: { s: GameState; cs: Choice[] }) {
-  const d = useTrayDrag();
+  const d = useTrayDrag(), side = useJobsSide(); // D-1103 point 914: on a jobs view, a held unit's or a picked building's panel
   const [filter, setFilter] = useState<Filter>('all');
   const [sortPick, setSort] = useState<Sort | null>(null);
   const q = pickedQuest(s), onBoard = s.screen.name === 'board';
@@ -184,9 +185,10 @@ export function Tray({ s, cs }: { s: GameState; cs: Choice[] }) {
   const at = sorts.findIndex(x => x.key === sort), cur = sorts[at]!, nextSort = sorts[(at + 1) % sorts.length]!;
   const none = FILTERS.find(f => f.key === active)!.none;
   return (
-    <aside className={`trayp${benchOk ? ' can' : ''}${benchOk && d.over === 'bench' ? ' over' : ''}`} data-drop="bench" data-testid="tray" aria-label="Mercs"
+    <aside className={`trayp${side ? ' jobs' : ''}${benchOk ? ' can' : ''}${benchOk && d.over === 'bench' ? ' over' : ''}`} data-drop="bench" data-testid="tray" aria-label="Mercs"
       onClick={() => { if (d.hold) d.drop('bench'); }}>
       {note && <div className={`tray-strip${why ? ' bad' : ''}`} role="status" aria-live="polite" data-testid="tray-note">{note}</div>}
+      {side ? <JobsSide s={s} /> : <>
       <div className="trayp-grid" data-testid="tray-cards">
         {list.length ? list.map(m => (
           <Card key={m.id} s={s} m={m} q={q} inSquad={squad.has(m.id)} sortKey={sort}
@@ -200,7 +202,7 @@ export function Tray({ s, cs }: { s: GameState; cs: Choice[] }) {
           onClick={e => { e.stopPropagation(); setFilter(f.key); }}><span className={f.key === 'all' ? 'tray-all' : 'tray-ic'} aria-hidden="true">{f.icon}</span><b>{units.filter(is[f.key]).length}</b></button>)}
         <button type="button" className="tray-b tray-sort" data-testid="tray-sort" aria-label={`Sort: ${cur.label}, next ${nextSort.label}`} {...tip(['Sort', `now ${cur.label}; click for ${nextSort.label}`])}
           onClick={e => { e.stopPropagation(); setSort(nextSort.key); }}><span className="tray-ic" aria-hidden="true">{cur.icon}</span><span className="tray-sl">{cur.label}</span></button>
-      </div>
+      </div></>}
     </aside>
   );
 }

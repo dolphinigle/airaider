@@ -24,6 +24,10 @@ import { RaiseOverlay, useRaiseFxs, type RaiseFx } from './raise';
 import { BuildMarks, BuildTray, useBuild, type BuildWorld } from './BuildLayer';
 import { WEEK_END_MS, WeekEnd, beatsOf, useLife, type Beats } from './Life';
 import { onEndWeek } from './life';
+import { JobCard } from '../jobs/JobCard';
+import { fitsOf } from '../jobs/model';
+import { clearPick, openJobsView } from '../jobs/pick';
+import { useTrayDrag } from '../tray/drag';
 import './hold.css';
 import '../screens/inventory.css';
 
@@ -162,6 +166,14 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
   const rooms = items.filter(i => i.name !== undefined && i.layer === 1);
   const fx = useRaiseFxs(useMemo(() => Object.values(s.base.buildings).map(b => [b.name, b.tier] as [string, number]), [s]));
   const hits = useMemo(() => new Set(eventBanner(s).map(b => b.target.building).filter((x): x is string => !!x)), [s]); // D-0406
+  // D-1103 point 914 (D-1198): the Jobs layer is the jobs board on the rooms: each room with a Job carries its card (jobs/JobCard.tsx),
+  // the right panel turns into the jobs panel, a held unit lights where it fits
+  const jobsOn = v.layer === 'jobs', d = useTrayDrag();
+  useEffect(() => (jobsOn ? openJobsView() : undefined), [jobsOn]);
+  useEffect(() => { if (!jobsOn) return; const k = (e: KeyboardEvent): void => { if (e.key === 'Escape') clearPick(); }; window.addEventListener('keydown', k); return () => window.removeEventListener('keydown', k); }, [jobsOn]);
+  const heldU = jobsOn && d.mode?.kind === 'job' && d.hold ? d.hold.unit : null;
+  const fits = useMemo(() => (heldU ? fitsOf(s, d.plans, heldU) : []), [s, d.plans, heldU]);
+  const jobFit = new Map(fits.map(f => [f.building, f])), bestB = fits[0] && fits[0].gain > 0 ? fits[0].building : null;
 
   // the camera: the zoom k over the fit, and the world point at the stage's centre; a fly-in is not held inside the world's edges
   const stage = useRef<HTMLDivElement | null>(null);
@@ -214,7 +226,7 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
   const life = useLife({ s, fr, items, on: painted, breaks: v.layer === 'rooms' && !cam.fly && cam.k <= 1.001, root: worldEl });
   const drag = useRef<{ x: number; y: number; c: Cam; moved: boolean } | null>(null);
   const down = (e: RPointerEvent<HTMLDivElement>): void => {
-    if (e.button !== 0 || (e.target as HTMLElement).closest('.hui, button')) return;
+    if (e.button !== 0 || (e.target as HTMLElement).closest('.hui, button, .jc-seat')) return; // a seat's face is picked up, not panned
     if (building && bm.down(e)) return; // Build mode: a room, a stair or a decoration drags instead of the view
     drag.current = { x: e.clientX, y: e.clientY, c: cam, moved: false };
   };
@@ -273,7 +285,12 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
         <div className={`hworld${cam.anim ? ' anim' : ''}`} data-testid="hold-world" ref={worldEl}
           style={{ width: fr.w, height: fr.h, transform: `translate(${p.tx}px, ${p.ty}px) scale(${p.S})`, ['--s' as string]: p.S || 1, ['--inv' as string]: 1 / (p.S || 1), ['--par' as string]: `${par}px` }}>
           <World items={items} ground={groundLine(fr)} w={fr.w} season={season} painted={painted} fx={fx} hits={hits} sources={data.particles} posts={life.posts} walkers={life.walkers} />
-          {rooms.map(it => <RoomLabel key={it.key} s={s} cs={cs} send={send} it={it} chibi={!painted} fx={it.name ? fx[it.name] : undefined} />)}
+          {rooms.map(it => {
+            const b = jobsOn && it.name ? s.base.buildings[it.name] : undefined;
+            if (b?.jobs.length) return <div key={it.key} className="hjob" data-building={b.name} style={{ left: it.rect.x, top: it.rect.y, width: `calc(${RW}px * var(--s))`, height: `calc(${RH}px * var(--s))` }}>
+              <JobCard s={s} b={b} look="hold" fit={jobFit.get(b.name)} best={bestB === b.name} guard={() => skipClick.current} /></div>;
+            return <RoomLabel key={it.key} s={s} cs={cs} send={send} it={it} chibi={!painted} fx={it.name ? fx[it.name] : undefined} />;
+          })}
           {beats && <WeekEnd b={beats} />}
           {building && <BuildMarks s={s} cs={cs} send={send} fr={fr} items={items} drag={bm.drag} names={v.labels === 'all'} onHere={at => setMenu({ at })} />}
         </div>
@@ -288,7 +305,7 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
       </div>
       {building && <BuildTray s={s} chibi={!painted} grab={bm.grab} onDone={() => set('layer', 'rooms')} />}
       <div className="hbar" data-testid="hold-bar">
-        <Seg label="Layer" testid="hold-layer" value={v.layer} onPick={x => set('layer', x)} items={[['rooms', '🏠 Rooms'], ['jobs', '👥 Jobs', 'Coming soon'], ['build', '🔨 Build']]} />
+        <Seg label="Layer" testid="hold-layer" value={v.layer} onPick={x => set('layer', x)} items={[['rooms', '🏠 Rooms'], ['jobs', '👥 Jobs'], ['build', '🔨 Build']]} />
         <Seg label="Art" testid="hold-art" value={v.art} onPick={x => set('art', x)} items={[['painted', 'Painted'], ['chibi', 'Chibi']]} />
         <Seg label="Front" testid="hold-fg" value={v.fg} onPick={x => set('fg', x)} items={[['full', 'Full'], ['stairs', 'Faded stairs only'], ['faded', 'Faded'], ['hidden', 'Hidden']]} />
         <Seg label="Labels" testid="hold-labels" value={v.labels} onPick={x => set('labels', x)} items={[['all', 'All'], ['titles', 'Titles'], ['off', 'Off']]} />

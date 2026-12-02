@@ -36,6 +36,8 @@ export interface TrayDrag {
   put: () => void;
   /** drop the held unit on a place */
   drop: (at: DropAt) => void;
+  /** put a unit on a place without holding it first (the jobs panel's rows, D-1103 point 914): the same plan and route as a drop */
+  place: (unit: string, at: DropAt) => void;
   /** the pointerdown that starts a drag of `unit` (a press without moving is left to the click) */
   grab: (unit: string, from: HoldFrom) => (e: ReactPointerEvent) => void;
   /** the board's one click (the coordinator's amendment): add to the squad's next free slot, or take out of it */
@@ -45,7 +47,7 @@ export interface TrayDrag {
 const Ctx = createContext<TrayDrag | null>(null);
 const NONE: TrayDrag = {
   hold: null, mode: null, plans: null, over: null, overWhy: null, overNote: null, refused: null, state: () => ({ lit: false, dim: false, over: false }),
-  pick: () => undefined, put: () => undefined, drop: () => undefined, grab: () => () => undefined, squadClick: () => undefined,
+  pick: () => undefined, put: () => undefined, drop: () => undefined, place: () => undefined, grab: () => () => undefined, squadClick: () => undefined,
 };
 export const useTrayDrag = (): TrayDrag => useContext(Ctx) ?? NONE;
 
@@ -113,6 +115,7 @@ export function TrayDragProvider({ s, act, toast, children }: {
     run(planAll(g, m, h.unit).get(dropKey(at)) ?? null, m.route.map(c => c.cmd), board => planDrop(board, h.unit, at));
   };
   const drop = useCallback((at: DropAt) => { if (hold) dropRef.current(at, hold); }, [hold]);
+  const place = useCallback((unit: string, at: DropAt) => dropRef.current(at, { unit, from: 'job', drag: false }), []);
   const squadClick = useCallback((unit: string) => { put(); run(planSquadClick(live.current, unit), []); }, [put, run]);
 
   const grab = useCallback((unit: string, from: HoldFrom) => (e: ReactPointerEvent): void => {
@@ -154,9 +157,9 @@ export function TrayDragProvider({ s, act, toast, children }: {
   const overWhy = op && !op.ok ? op.why : null, overNote = op?.ok ? op.note ?? null : null;
 
   const value = useMemo<TrayDrag>(() => ({
-    hold, mode, plans, over, state, overWhy, overNote, refused: refused?.why ?? null, put, drop, grab, squadClick,
+    hold, mode, plans, over, state, overWhy, overNote, refused: refused?.why ?? null, put, drop, place, grab, squadClick,
     pick: (unit, from) => { setOver(null); setRefused(null); if (hold?.unit !== unit) sfx('pick-up'); setHold(h => (h?.unit === unit ? null : { unit, from, drag: false })); },
-  }), [hold, mode, plans, over, state, overWhy, overNote, refused, put, drop, grab, squadClick]);
+  }), [hold, mode, plans, over, state, overWhy, overNote, refused, put, drop, place, grab, squadClick]);
 
   const m = hold?.drag ? unitById(s, hold.unit) : undefined;
   return (

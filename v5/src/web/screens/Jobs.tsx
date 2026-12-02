@@ -1,116 +1,76 @@
-// Job board (D-0320; ui-language.md; the designer's "Work Yard: Laborer" redundancy and "it feels like a spreadsheet"): the
-// buildings with a Job as dense tiles in four foldable sections by kind (buildingKey.kind: 🍲 Needs, 🪵 Goods, ◆ Prestige,
-// ⚙ Services). A tile is the step's art, the name, ONE output Gauge from buildingKey (last week filled, this week's projection as the
-// ghost, so a worker assigned moves it at once; one scale per section, so the bars compare buildings) ending in its unit icon, then JobSlots in compact mode (round faces with the skill
-// level, '+' slots, × to unassign). A need nobody serves this week (unstaffedNeeds, or buildingKey's short) gives the tile a red
-// pulsing edge and a ❗ badge with the reason in the tip. The unit tray (D-0700) holds every unit: click a card, then a '+' (or a
-// worker, a swap), or drag it there; each drop is the board's own listed choices (jobdrag.ts planDrop, D-0485), a refused one shows
-// the engine's reason. A '+' clicked with nothing held opens JobSlots' picker. Standing Jobs; display only.
+// The Jobs screen (D-1198, E-0427 v6; D-1103 point 914, the designer: "job layer: build it too", "it should cover both job layer and new
+// job screen"): the board. Every building with a Job is its card (jobs/JobCard.tsx: the room under a dark wash, name and tier, the
+// skill, one number, the goods, the faces in seats), grouped by function (Gathering, Crafting, Needs, Prestige, Company, Thralls; a
+// small group shares a row), the board scrolling down and zooming 5 to 8 cards across (− and +, kept in the browser). The company list
+// on the right (the tray) turns into the jobs panel (jobs/JobsSide.tsx) for a held unit or a picked building. Full screen; the stock
+// panel and the company float (D-1103 point 913). Every move is the existing assign / unassign drops (tray/drag.tsx, jobdrag.ts).
 
-import { useState, type ReactNode } from 'react';
-import type { BuildingState, GameState } from '../../engine/types';
-import { buildingKey, type BuildingKey, type BuildingKind } from '../../engine/index';
-import { unstaffedNeeds } from '../../engine/base';
-import { buildingImg } from '../look';
-import { GoodOr } from '../GoodIcon';
-import { Badge, Gauge, ScreenHead, num, tip, type Tone } from '../kit';
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
+import { ScreenHead, tip } from '../kit';
 import { Rest, byPos } from './parts';
-import { JobSlots, type SlotHold } from './JobSlots';
 import { useTrayDrag } from '../tray/drag';
+import { JobCard } from '../jobs/JobCard';
+import { GROUPS, fitsOf, groupOf, keyOf } from '../jobs/model';
+import { clearPick, openJobsView } from '../jobs/pick';
 import type { ScreenProps } from './props';
-import './jobs.css';
+import '../jobs/jobs.css';
 
-/** The board's sections, by the building's kind (buildingKey.kind). */
-const SECTIONS: { key: string; icon: string; title: string; of: BuildingKind[] }[] = [
-  { key: 'need', icon: '🍲', title: 'Needs', of: ['need'] },
-  { key: 'goods', icon: '🪵', title: 'Goods', of: ['goods'] },
-  { key: 'prestige', icon: '◆', title: 'Prestige', of: ['prestige'] },
-  { key: 'service', icon: '⚙', title: 'Services', of: ['service', 'housing', 'none'] },
-];
-const TONE: Record<BuildingKind, Tone> = { need: 'morale', goods: 'ok', prestige: 'prestige', service: 'gold', housing: 'morale', none: 'plain' };
-const FOLD_KEY = 'airaider.v5.jobfold'; // the folded sections (view state only)
+const ZOOM_KEY = 'airaider.v5.jobzoom', GAP = 8;
+/** E-0427 v6's sizes at 5..8 across, for its 286..176 px cards: [card w, seat, name, number, label, good, skill]; scaled to the card here. */
+const SIZES: Record<number, number[]> = { 5: [286, 62, 22, 32, 15, 38, 46], 6: [237, 58, 20, 28, 14.5, 32, 40], 7: [202, 52, 18, 24, 14, 26, 34], 8: [176, 46, 15.5, 20, 13, 21, 28] };
+const readZoom = (): number => { try { const n = Number(localStorage.getItem(ZOOM_KEY)); return n >= 5 && n <= 8 ? n : 7; } catch { return 7; } };
 
-function useFolds(): [Set<string>, (k: string) => void] {
-  const [fold, setFold] = useState<Set<string>>(() => { try { return new Set(JSON.parse(localStorage.getItem(FOLD_KEY) ?? '[]') as string[]); } catch { return new Set(); } });
-  const flip = (k: string) => setFold(f => {
-    const n = new Set(f); if (n.has(k)) n.delete(k); else n.add(k);
-    try { localStorage.setItem(FOLD_KEY, JSON.stringify([...n])); } catch { /* view state only */ }
-    return n;
-  });
-  return [fold, flip];
-}
-
-/** A tile's output pair: this week's projection and last week (a need building's work, else its key number). */
-const outOf = (k: BuildingKey): [number, number] => (k.kind === 'need' ? [k.wp, k.lastWp] : [k.value, k.last]);
-
-/** The tile's thumbnail: the step's art, the building's key icon while the file is missing. */
-function Thumb({ b, icon }: { b: BuildingState; icon: ReactNode }) {
-  const src = buildingImg(b.name, b.tier), [bad, setBad] = useState('');
-  return <span className="jt-pic" aria-hidden="true">{bad === src ? <span className="jt-noart">{icon}</span> : <img src={src} alt="" draggable={false} onError={() => setBad(src)} />}</span>;
-}
-
-/**
- * One building: thumbnail, name, status badges, the output Gauge, its Jobs' slots. `short`: the not-served reason, or null. `scale`:
- * the Gauge's full length, shared by the section's tiles so the bars compare buildings (display only).
- */
-function Tile({ s, b, k, cs, send, hold, short, scale }: { s: GameState; b: BuildingState; k: BuildingKey; hold: SlotHold; short: string[] | null; scale: number } & Pick<ScreenProps, 'cs' | 'send'>) {
-  const [value, last] = outOf(k);
-  const label = <span className="jt-out">{k.kind === 'housing' ? `${k.value}/${k.slots}` : num(value)}<span className="jt-u" aria-hidden="true"><GoodOr good={k.good} icon={k.icon} /></span></span>;
-  return (
-    <div className={`jt${short ? ' short' : ''}`} data-testid="job-tile" data-building={b.name}>
-      <Thumb b={b} icon={<GoodOr good={k.good} icon={k.icon} />} />
-      <span className="jt-head">
-        <b className="jt-name">{b.name}</b>
-        {short && <Badge kind="short" tip={short} />}
-        {k.eff != null && <Badge kind="lowEff" tip={['Efficiency', `${Math.round(k.eff * 100)}%`, 'Prestige short or an entry disabled']} />}
-        {k.blocked.length > 0 && <Badge kind="warn" tip={['Out of inputs', ...k.blocked.map(x => `${x.icon} ${x.good} needs ${x.icons.join(' ')}`)]} />}
-      </span>
-      <span className="jt-gauge">
-        {k.kind === 'housing'
-          ? <Gauge size="sm" tone="morale" value={k.value} max={Math.max(1, k.slots)} label={label} tip={k.tip} />
-          : <Gauge size="sm" tone={TONE[k.kind]} value={last} ghost={value} max={scale} label={label} tip={k.tip} />}
-      </span>
-      <JobSlots s={s} b={b} cs={cs} send={send} compact hold={hold} />
-    </div>
-  );
-}
-
-/** The tray's hold as JobSlots reads it: the held unit, each slot's legal state (tray/drag.tsx's plans), the slot under the pointer. */
-function useSlotHold(): SlotHold {
-  const d = useTrayDrag();
-  const legal = d.plans ? new Map([...d.plans].map(([k, p]) => [k, p ? p.ok : null])) : null;
-  return { unit: d.hold?.unit ?? null, legal, over: d.over, drop: d.drop };
+/** The card sizes for `n` across a board `w` wide (CSS variables on the board). */
+export function cardVars(n: number, w: number): CSSProperties {
+  const z = SIZES[n]!, cw = Math.max(150, (w - (n - 1) * GAP) / n), r = cw / z[0]!;
+  const px = (i: number, min: number): string => `${Math.max(min, z[i]! * Math.min(1.15, r))}px`;
+  return { ['--cw' as string]: `${cw}px`, ['--ch' as string]: `${cw * 0.9}px`, ['--seat' as string]: px(1, 40), ['--namef' as string]: px(2, 14), ['--numf' as string]: px(3, 18), ['--labf' as string]: px(4, 13), ['--good' as string]: px(5, 20), ['--skb' as string]: px(6, 26) };
 }
 
 export function Jobs({ s, cs, send }: ScreenProps) {
-  const [fold, flip] = useFolds();
-  const hold = useSlotHold();
-  const unstaffed = new Map(unstaffedNeeds(s).map(u => [u.building, u.need]));
-  const tiles = byPos(s).filter(b => b.jobs.length).map(b => {
-    const k = buildingKey(s, b.name), need = unstaffed.get(b.name) ?? k.short;
-    const short = need ? [`${need} not served`, unstaffed.has(b.name) ? 'nobody works here this week' : 'short this week'] : null;
-    return { b, k, kind: k.kind, short };
-  });
+  useEffect(() => openJobsView(), []);
+  useEffect(() => { const k = (e: KeyboardEvent): void => { if (e.key === 'Escape') clearPick(); }; window.addEventListener('keydown', k); return () => window.removeEventListener('keydown', k); }, []);
+  const d = useTrayDrag();
+  const [zoom, setZoomS] = useState(readZoom);
+  const setZoom = (n: number): void => { const z = Math.max(5, Math.min(8, n)); setZoomS(z); try { localStorage.setItem(ZOOM_KEY, String(z)); } catch { /* view state only */ } };
+  const board = useRef<HTMLDivElement | null>(null), [w, setW] = useState(1200);
+  // the floating panels (D-1103 point 913) stay within the board's height
+  useEffect(() => { const el = board.current; if (el) document.documentElement.style.setProperty('--stage-h', `${el.getBoundingClientRect().bottom - (el.parentElement?.getBoundingClientRect().top ?? 0)}px`); return () => { document.documentElement.style.removeProperty('--stage-h'); }; }, [w]);
+  useEffect(() => {
+    const el = board.current;
+    if (!el || typeof ResizeObserver === 'undefined') return;
+    const inner = (): number => { const c = getComputedStyle(el); return el.clientWidth - parseFloat(c.paddingLeft) - parseFloat(c.paddingRight) - 2; }; // less its padding (the floating panels' room)
+    const ro = new ResizeObserver(() => setW(inner()));
+    ro.observe(el); setW(inner());
+    return () => ro.disconnect();
+  }, []);
+  const cards = useMemo(() => byPos(s).filter(b => b.jobs.length).map(b => ({ b, g: groupOf(b.name, keyOf(s, b.name)) })), [s]);
+  const held = d.mode?.kind === 'job' && d.hold ? d.hold.unit : null;
+  const fits = useMemo(() => (held ? fitsOf(s, d.plans, held) : []), [s, d.plans, held]);
+  const fit = new Map(fits.map(f => [f.building, f])), best = fits[0] && fits[0].gain > 0 ? fits[0].building : null;
+  const zoomer = (
+    <span className="jb-zoom" data-testid="jobs-zoom">
+      <button type="button" className="btn small" data-testid="jobs-zout" disabled={zoom >= 8} onClick={() => setZoom(zoom + 1)} {...tip(['Smaller cards', 'more across'])}>−</button>
+      <b>{zoom} across</b>
+      <button type="button" className="btn small" data-testid="jobs-zin" disabled={zoom <= 5} onClick={() => setZoom(zoom - 1)} {...tip(['Bigger cards', 'fewer across'])}>+</button>
+    </span>
+  );
   return (
-    <section className="screen jboard" data-testid="jobs">
-      <ScreenHead title="Jobs" icon="🧰" cs={cs} send={send} />
-      {SECTIONS.map(sec => {
-        const list = tiles.filter(t => sec.of.includes(t.kind));
-        if (!list.length) return null;
-        const open = !fold.has(sec.key), shorts = list.filter(t => t.short).length;
-        const scale = Math.max(1, ...list.filter(t => t.kind !== 'housing').flatMap(t => outOf(t.k))); // the section's largest fills its bar
-        return (
-          <div key={sec.key} className="js-sec" data-testid={`job-sec-${sec.key}`}>
-            <button type="button" className="js-head" aria-expanded={open} onClick={() => flip(sec.key)} {...tip([sec.title, `${list.length} buildings`, open ? 'Fold' : 'Unfold'])}>
-              <span className="js-ic" aria-hidden="true">{sec.icon}</span>{sec.title}
-              {shorts > 0 && <Badge kind="short" n={shorts} tip={['Not served', ...list.filter(t => t.short).map(t => t.short![0]!)]} />}
-              <span className="js-chev" aria-hidden="true">{open ? '▾' : '▸'}</span>
-            </button>
-            {open && <div className="jt-grid">{list.map(t => <Tile key={t.b.name} s={s} b={t.b} k={t.k} scale={scale} cs={cs} send={send} hold={hold} short={t.short} />)}</div>}
-          </div>
-        );
-      })}
-      <Rest cs={cs} send={send} handled={['assign', 'unassign']} />
+    <section className="screen jobs2" data-testid="jobs">
+      <ScreenHead title="Jobs" icon="🧰" cs={cs} send={send} right={zoomer} />
+      <div className="jb-board" ref={board} style={cardVars(zoom, w)} data-across={zoom}>
+        {GROUPS.map(g => {
+          const list = cards.filter(c => c.g === g.key);
+          if (!list.length) return null;
+          return (
+            <div key={g.key} className="jb-grp" data-testid={`job-grp-${g.key}`} style={{ ['--n' as string]: Math.min(list.length, zoom) }}>
+              <h5>{g.title}{g.sub && <span>{g.sub}</span>}</h5>
+              <div className="jb-tiles">{list.map(c => <JobCard key={c.b.name} s={s} b={c.b} look="board" fit={fit.get(c.b.name)} best={best === c.b.name} />)}</div>
+            </div>
+          );
+        })}
+        <div className="jb-rest"><Rest cs={cs} send={send} handled={['assign', 'unassign']} /></div>
+      </div>
     </section>
   );
 }
