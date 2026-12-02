@@ -107,7 +107,7 @@ HOW TO WRITE THE POSES
 - For rest and work, "line" holds the pose, and the two frames go in "a" and "b".
 - leisure: one held moment from what they probably like, going by their lore and traits, with the count of what they hold ("one cup").
 - faces: one short expression each (8 to 16 words), in their own manner.
-- A grown adult, attractive and confident, safe for work. Props carry no readable writing. A tongue out in one pose at most.
+- A grown adult, sexy and hot, still safe for work: the look, the outfit and every pose show off their body and their confidence, like popular game character art. Props carry no readable writing. A tongue out in one pose at most.
 
 ANSWER with JSON in this shape. Replace each <...> with your answer. A pick is a bare number without quotes; your own text goes in quotes. Example values: "look": 3; "look": "brawler: one line about them"; "colours": [3, 7, "sea teal #2a8f88"]; "from": 2; "from": "own".
 {

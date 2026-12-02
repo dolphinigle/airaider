@@ -102,7 +102,7 @@ export function renderWrite(m: ArtInput, d: Deal): { system: string; user: strin
     'For rest and work, "line" holds the pose, and the two frames go in "a" and "b".',
     'leisure: one held moment from what they probably like, going by their lore and traits, with the count of what they hold ("one cup").',
     'faces: one short expression each (8 to 16 words), in their own manner.',
-    'A grown adult, attractive and confident, safe for work. Props carry no readable writing. A tongue out in one pose at most.',
+    'A grown adult, sexy and hot, still safe for work: the look, the outfit and every pose show off their body and their confidence, like popular game character art. Props carry no readable writing. A tongue out in one pose at most.',
   ];
   const carried = !weapon ? `["<the noun of ${his} tool, e.g. pickaxe>"]` : bodyWeapon ? '[]' : '["<the noun of the weapon carried in every pose, e.g. staff>"]';
   const P = (k: string, extra = '') => `  "${k}": {"from": <idea number> or "own", "line": "<your pose for this merc, adapted from the idea, 15-30 words>"${extra}}`;
