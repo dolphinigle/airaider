@@ -246,8 +246,11 @@ def figure_v76(ua, line, alpha, divider_edges, pixels=None):
             if not divider: continue
             r, g, b, a = colors[:8].astype(int).transpose(2, 0, 1)
             visible = side[:8]
-            trace = visible & (a <= 75) & (g - r >= 24) & (b - r >= 20)
-            if not np.any(visible & (a > 75)) and np.count_nonzero(trace.any(0)) >= 24:
+            trace = visible & (g - r >= 24) & (b - r >= 12)
+            mostly_teal = np.count_nonzero(trace) >= .9 * np.count_nonzero(visible)
+            weak_only = not np.any(visible & (a > 75))
+            if ((weak_only or mostly_teal) and not np.any(visible & (a > 140))
+                    and np.count_nonzero(trace.any(0)) >= 24):
                 visible[trace] = False
     height, width = figure.shape
     fringe = np.zeros_like(figure)
@@ -268,12 +271,16 @@ def figure_v76(ua, line, alpha, divider_edges, pixels=None):
         frame = (ys.stop - ys.start >= .8 * height and xs.stop - xs.start >= .8 * width
                  and np.all(perimeter[bounds][component]))
         pale_divider = False
-        if pixels is not None and np.all(fringe[bounds][component]):
+        soft_divider = False
+        edge_trace = ((tall and ((left and xs.stop <= 6) or (right and xs.start >= width - 6)))
+                      or (wide and ((top and ys.stop <= 6) or (bottom and ys.start >= height - 6))))
+        pale_fringe = np.all(fringe[bounds][component])
+        if pixels is not None and (pale_fringe or edge_trace):
             # Some rules fade to near-white cyan and turn a corner inside a cell.
-            rgb = pixels[bounds][component, :3].astype(int)
-            r, g, b = rgb.T
-            pale_divider = np.mean((g >= 210) & (b >= 210) & (g - r >= 8) & (b - r >= 5)) >= .6
-        if vertical or horizontal or frame or pale_divider:
+            r, g, b, a = pixels[bounds][component].astype(int).T
+            pale_divider = pale_fringe and np.mean((g >= 210) & (b >= 210) & (g - r >= 8) & (b - r >= 5)) >= .6
+            soft_divider = edge_trace and np.mean((a <= 110) & (g - r >= 24) & (b - r >= 20)) >= .8
+        if vertical or horizontal or frame or pale_divider or soft_divider:
             figure[bounds] &= ~component
     return figure
 
