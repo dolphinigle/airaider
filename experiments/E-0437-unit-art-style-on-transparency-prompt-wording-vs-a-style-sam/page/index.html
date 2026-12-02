@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unit art: magenta vs transparent</title>
+<style>
+/* VOICE: a lab bench sheet for the designer, plain and exact
+   IDEA: a contact sheet: the same three mercs, one row per way of drawing
+   PICTURE: the game view strip first (what the zoom shows), then the full contact sheet
+   COLOUR and TYPE: the hold's dark umber ground, one warm accent; Hanken Grotesk
+   LAYOUT: tabs per merc, a short finding above, images full width and zoomable */
+:root{color-scheme:light dark;--bg:light-dark(#f3efe9,#1e1c1a);--ink:light-dark(#221e1a,#ece6dd);--mute:light-dark(#6b6259,#a69c90);--card:light-dark(#fff,#2a2724);--acc:#d9822b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px);max-width:1240px;margin:auto}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.08;margin:0 0 10px;text-wrap:balance}
+h2{font-size:20px;margin:28px 0 8px}
+p,li{max-width:72ch}
+.key{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;background:var(--card);padding:14px 16px;border-radius:10px;margin:14px 0}
+.key b{color:var(--acc)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 10px}
+.tabs button{font:inherit;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--mute);background:transparent;color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--acc);border-color:var(--acc);color:#1e1c1a;font-weight:600}
+.tabs button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.pane{display:none}.pane.on{display:block}
+.scroll{overflow-x:auto;background:#1e1c1a;border-radius:10px;padding:8px}
+.scroll img{display:block;image-rendering:auto}
+.zoom img{width:100%;height:auto;cursor:zoom-in}.zoom.big img{width:auto;cursor:zoom-out}
+table{border-collapse:collapse;margin:8px 0;font-size:15px}td,th{padding:4px 10px;text-align:right;border-bottom:1px solid color-mix(in srgb,var(--mute) 30%,transparent)}td:first-child,th:first-child{text-align:left}
+small{color:var(--mute)}
+</style></head><body><div class="band">
+<h1>Transparency is fine: one ink line in the prompt and a harder edge in the cut beat the magenta set</h1>
+<p>Same three set mercs, today's prompts, drawn four ways. On transparency the API feathers every figure's edge over 4-7 px; the set's magenta key gave about 2 px. Hardening that fade in the cut (free, no new image calls) brings the edge back to the set's. The drawing itself (outlines, cel colour) measured about the same on magenta and on transparency; the ink line ("c") gives the darkest outlines of all.</p>
+<p><b>Blind vision check of the game view (wolfkin):</b> crispest to softest: c and ch (tied), then the set (a purple fringe from its magenta key), then th and t (tied: "smooth low-contrast interiors and soft hair edges"). On the raw pixels, magenta (mo) and transparent (t) traded places merc to merc: no style gap from the background.</p>
+<div class="key">
+<b>set</b><span>the in-game set (E-0213, drawn on magenta, keyed)</span>
+<b>mo</b><span>today's prompt, background said magenta, API opaque: a true magenta redraw</span>
+<b>m</b><span>today's prompt said magenta, API transparent: the model ignored the magenta, so this is another transparent one</span>
+<b>t</b><span>today's redraw as it is (transparent)</span>
+<b>c</b><span>transparent + one new "ink and paint" line (bold near-black outline, flat opaque fills, hard cut-out edge)</span>
+<b>th, ch</b><span>t and c with the edge fade hardened in the cut</span>
+</div>
+<h2>Edge fade after the game's cut (px of half-clear edge per px of outline; idle frame)</h2>
+<table><tr><th>Merc</th><th>set</th><th>t</th><th>th</th><th>c</th><th>ch</th></tr>
+<tr><td>Landsknecht (woman)</td><td></td><td>5.6</td><td>1.8</td><td>5.7</td><td>1.8</td></tr>
+<tr><td>Longbow ranger (man)</td><td></td><td>5.8</td><td>2.1</td><td>5.1</td><td>1.9</td></tr>
+<tr><td>Wolfkin ronin</td><td>2.1</td><td>7.0</td><td>2.0</td><td>7.0</td><td>2.1</td></tr></table>
+<small>The set's art exists in game only for the wolfkin (the human rows were redrawn as the four peoples later).</small>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div id="panes"></div>
+<p><small>Click an image to see it at full size (scroll sideways). Contact sheet columns: the splash, the idle sprite at 2x and its head at 4x, raw pixels. Game view: the cut idle frame at 2x, smooth, as a zoom on the base shows it. E-0437.</small></p>
+</div>
+<script>{
+const M=[['wolfkin-man__dual-wield','Wolfkin ronin'],['human-woman__two-handed-heavy','Landsknecht'],['human-man__bow','Longbow ranger']];
+const tabs=document.getElementById('tabs'),panes=document.getElementById('panes');
+tabs.innerHTML=M.map(([id,n],i)=>`<button role="tab" id="tab-${i}" aria-selected="${i===0}">${n}</button>`).join('');
+panes.innerHTML=M.map(([id,n],i)=>`<section class="pane${i===0?' on':''}" id="pane-${i}"><h2>Game view: the cut idle frame, zoomed</h2><div class="scroll zoom"><img src="game-${id}.png" alt="${n}: cut idle frames side by side"></div><h2>Contact sheet: rows set, mo, m, t, c, th, ch</h2><div class="scroll zoom"><img src="${id}.png" alt="${n}: every variant's splash, idle and head"></div></section>`).join('');
+const pick=i=>{tabs.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-selected',String(j===i)));panes.querySelectorAll('.pane').forEach((p,j)=>p.classList.toggle('on',j===i));};
+tabs.querySelectorAll('button').forEach((b,i)=>b.addEventListener('click',()=>pick(i)));
+document.querySelectorAll('.zoom').forEach(z=>z.addEventListener('click',()=>z.classList.toggle('big')));
+}</script>
+</body></html>
