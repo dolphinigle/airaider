@@ -27,7 +27,7 @@ export function questText(s: GameState, q: Pick<Quest, 'id' | 'foeType' | 'diffi
 /** The quest's place (the fallback title's, and the words the quest card call is dealt): D-1114, its LOCATION's name ("the robbers'
  *  woods"); a hand-built quest without one, a hashed place word. */
 export const questPlace = (s: GameState, q: Pick<Quest, 'id'> & Partial<Pick<Quest, 'place'>>): string =>
-  q.place?.location ? q.place.location.replace(/^The /, 'the ') : hashPick(`${s.seed}:${q.id}:p`, PLACES);
+  q.place?.home ? 'the hold' : q.place?.location ? q.place.location.replace(/^The /, 'the ') : hashPick(`${s.seed}:${q.id}:p`, PLACES); // D-1103 point 887: a raid at home
 
 /** The word the quest's boss name is built on: the card call's dealt word (E-0040: variety), and the fallback's. */
 export const bossWord = (s: GameState, q: Pick<Quest, 'id'>): string => hashPick(`${s.seed}:${q.id}:boss`, BOSS_WORDS);

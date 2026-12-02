@@ -349,7 +349,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
       const st = stageRef.current, r0 = cur.quest.run;
       if (st && r0 && !r0.result) {
         const a = questAssets(cur), q = r0.quest;
-        st.setPlace({ location: a.location, hour: nodeHour(q, r0.at), weather: q.place?.weather ?? 'clear' });
+        st.setPlace({ location: a.location, hour: nodeHour(q, r0.at), weather: q.place?.weather ?? 'clear', rooms: a.hold }); // D-1103 point 887: a raid at home, in the hold's rooms
         st.speed = c.speed;
         const sheets = [...a.mercs, foeSheet(a.foe)];
         await Promise.race([st.preload({ rooms: [nodeRoom(q, r0.at)], curios: a.curios, sheets }).catch(() => undefined), new Promise(r => setTimeout(r, 8000))]);

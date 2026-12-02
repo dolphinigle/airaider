@@ -56,7 +56,9 @@ export type QuestNode =
  * (weighted by the enemy type's leaning, data/locations.ts), its LOCATION (that pair's name), ONE weather for the whole quest (evenly over the
  * type's kinds, clear among them; a quest event's weather wins), and the hour it starts (0-23; the UI shifts the light gently room to room).
  */
-export interface QuestPlace { locationType: string; location: string; dir: string; weather: string; hour: number } // dir: the LOCATION's id (D-1103 point 339)
+// dir: the LOCATION's id (D-1103 point 339). home: a raid on the base (D-1103 points 887-888), fought in the hold's own rooms (each node's
+// room a building's name); the dealt LOCATION stays for its curios, weather and region only, never a map pin or a walk.
+export interface QuestPlace { locationType: string; location: string; dir: string; weather: string; hour: number; home?: true }
 
 /** One quest card (quests.md "The quest card"). */
 export interface Quest {

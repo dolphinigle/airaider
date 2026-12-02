@@ -6,14 +6,15 @@
 
 import type { GameState, Quest } from '../types';
 import { BIOMES, FACTION_HOMES, type Biome } from '../data/worldmap';
-import { questLocation } from '../quest/board';
+import { atHome, questLocation } from '../quest/board';
 import { baseBiome, baseBiomeLine, baseCell, biomeEffectText, cellX, cellY, placeOf, type MapPlace, type Region } from './map';
 
 export * from './map';
 export { BIOMES, FACTION_HOMES, GATHERERS, MAP_BIO, MAP_H, MAP_OWNER, MAP_W, homeAt, homeOf, type Biome, type BiomeDef, type FactionHome } from '../data/worldmap';
 
-/** D-1125 (the page's "In v5", point 5 of the build): a quest's place on the map: its LOCATION's name, biome, compass region and pin cell. */
-export const questPlace = (s: GameState, q: Pick<Quest, 'place' | 'foeType'>): MapPlace | null => placeOf(s, questLocation(q).dir);
+/** D-1125 (the page's "In v5", point 5 of the build): a quest's place on the map: its LOCATION's name, biome, compass region and pin cell;
+ *  none for a raid fought at home (D-1103 point 887: no pin, no route, no walk). */
+export const questPlace = (s: GameState, q: Pick<Quest, 'place' | 'foeType'>): MapPlace | null => (atHome(q) ? null : placeOf(s, questLocation(q).dir));
 /** A quest's biome (its LOCATION's), for regional conditions ("quests in the north: tundra, taiga"). */
 export const questBiome = (q: Pick<Quest, 'place' | 'foeType'>): Biome => questLocation(q).biome as Biome;
 /** A quest's compass region in this game. */

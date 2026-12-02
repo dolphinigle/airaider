@@ -10,11 +10,12 @@
 //   - battle items (D-1119): each one's moment on its carrier as it acts: the stage's look, its icon and name popped big, its sound, a log line.
 import type { Drop, FightHit, Foe, GameEvent, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { BATTLE_ITEM, BATTLE_ITEMS, ENEMY_TYPES, ELITE_TEXT, itemGlyph, typeLabel, type BattleItemDef, type Location, type PrizeHold } from '../../engine/data';
-import { P, attackOf, dropWords, effLevel, hazardOf, hazardText, itemLabel, itemMoment, modChips, questLocation, questMaxHp, ruleOf } from '../../engine/index';
+import { P, atHome, attackOf, dropWords, effLevel, hazardOf, hazardText, itemLabel, itemMoment, modChips, questLocation, questMaxHp, ruleOf } from '../../engine/index';
 import { abilityOf } from '../../engine/fight';
 import { RARITY_COLOR, wordOf } from '../../engine/loot/table';
 import { foeArchSheet, mercSheetOf } from '../stage/assets';
-import type { ActorSpec, StageBeat } from '../stage/stage';
+import type { ActorSpec, RoomSpec, StageBeat } from '../stage/stage';
+import { holdRoomSpecs } from '../hold/art';
 import type { SheetRef } from '../stage/actor';
 import type { Outcome, Tier } from '../stage/beat';
 import type { WorkMaterial } from '../stage/fx';
@@ -65,9 +66,11 @@ const hash = (s: string): number => { let h = 2166136261; for (let i = 0; i < s.
 export const HOUR_STEP = 0.5;
 export const nodeHour = (q: Pick<Quest, 'place'>, idx: number): number => ((q.place?.hour ?? 12) + idx * HOUR_STEP) % 24;
 
-/** A node's room: its own (D-1114), else the LOCATION's first room that hosts its kind (a hand-built node). */
+/** A node's room: its own (D-1114), else the LOCATION's first room that hosts its kind (a hand-built node); a raid fought at home (D-1103
+ *  point 887), the hold's building it plays in ('' with none: the stage shows the hold's open slot, hold/art.ts holdRoomSpec). */
 export function nodeRoom(q: Quest, i: number): string {
   const n = q.nodes[i]!, loc = questLocation(q);
+  if (atHome(q)) return n.room ?? '';
   if (n.room && loc.rooms.some(r => r.slug === n.room)) return n.room;
   const host = n.kind === 'check' ? 'curio' : n.kind === 'treasure' || (n.kind === 'fight' && n.boss) ? 'boss' : 'fight';
   return (loc.rooms.find(r => r.hosts.includes(host)) ?? loc.rooms[0]!).slug;
@@ -129,12 +132,13 @@ export function rewardCurios(q: Quest): { hoard: string; of: Map<PrizeHold, stri
   const at = REWARD_AT(order.length);
   return { hoard, of, at: order.map((curio, i) => ({ curio, ...at[i]! })) };
 }
-/** Everything a quest's stage loads ahead: its LOCATION, every room and curio of its nodes, the hoard, the squad's and foes' sheets. */
-export function questAssets(s: GameState): { location: Location; rooms: string[]; curios: string[]; hoard: string; mercs: SheetRef[]; foe: string } {
+/** Everything a quest's stage loads ahead: its LOCATION, every room and curio of its nodes, the hoard, the squad's and foes' sheets; `hold`:
+ *  a raid fought at home's rooms (the stage's setPlace `rooms`, D-1103 point 887), else none. */
+export function questAssets(s: GameState): { location: Location; rooms: string[]; curios: string[]; hoard: string; mercs: SheetRef[]; foe: string; hold: Record<string, RoomSpec> } {
   const run = s.quest.run!, q = run.quest;
   const rooms = [...new Set(q.nodes.map((_, i) => nodeRoom(q, i)))], hoard = hoardOf(q), ends = rewardCurios(q).at.map(x => x.curio);
   const curios = [...new Set([...q.nodes.flatMap((n, i) => (n.kind === 'check' ? [nodeCurio(q, i)] : [])), hoard, ...ends])];
-  return { location: questLocation(q), rooms, curios, hoard, mercs: run.squad.flatMap(id => { const m = mercOf(s, id), sh = m && mercSheetOf(m); return sh ? [sh] : []; }), foe: q.foeType };
+  return { location: questLocation(q), rooms, curios, hoard, hold: holdRoomSpecs(s, q), mercs: run.squad.flatMap(id => { const m = mercOf(s, id), sh = m && mercSheetOf(m); return sh ? [sh] : []; }), foe: q.foeType };
 }
 
 const mercOf = (s: GameState, id: string): Merc | undefined => s.roster.mercs.find(m => m.id === id);

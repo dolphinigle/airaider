@@ -13,7 +13,7 @@ import { FACTION, envoyName, factionHook, factionLoot, factionOf, leanPick, othe
 import { edgeState, power } from '../fight';
 import { dealLine, fightSlots } from '../fight/foes';
 import { abilityLevel } from '../roster';
-import { activeNodes, buildingEff, rungsPaid, treeOf } from '../base';
+import { activeNodes, buildingEff, holdOrder, rungsPaid, treeOf } from '../base';
 import { questSky, questStamp } from '../events/read';
 import { difficultyOdds, dropWords, loot } from '../loot';
 import { goldChance, goldShare, levelTier } from '../loot/table';
@@ -271,13 +271,38 @@ function dealRooms(s: GameState, q: Quest): void {
   });
 }
 
-/** D-1114: the quest's place in words, both UIs and the AI's lines: "The robbers' woods (Wilderness), rain, from 14:00". */
-export const placeText = (q: Pick<Quest, 'place'>): string =>
-  `${q.place.location || q.place.locationType} (${q.place.locationType}), ${weatherWord(q.place.weather)}, from ${String(q.place.hour).padStart(2, '0')}:00`;
+/** D-1114: the quest's place in words, both UIs and the AI's lines: "The robbers' woods (Wilderness), rain, from 14:00"; a raid fought at
+ *  home (D-1103 point 887): "The hold (at home), rain outside, from 14:00". */
+export const placeText = (q: Pick<Quest, 'place'>): string => atHome(q)
+  ? `The hold (at home), ${weatherWord(q.place.weather)} outside, from ${String(q.place.hour).padStart(2, '0')}:00`
+  : `${q.place.location || q.place.locationType} (${q.place.locationType}), ${weatherWord(q.place.weather)}, from ${String(q.place.hour).padStart(2, '0')}:00`;
 /** D-1114: a weather kind in words, lower case ("cold snap"). */
 export const weatherWord = (w: string): string => (WEATHER_LABEL[w] ?? w).toLowerCase();
-/** D-1114: a node's room by name ('' when it has none). */
-export const roomName = (q: Pick<Quest, 'place' | 'foeType'>, slug: string | undefined): string => (slug ? questLocation(q).rooms.find(x => x.slug === slug)?.name ?? '' : '');
+/** D-1114: a node's room by name ('' when it has none); at home (D-1103 point 887) the room is the hold's building, by its name. */
+export const roomName = (q: Pick<Quest, 'place' | 'foeType'>, slug: string | undefined): string =>
+  (!slug ? '' : atHome(q) ? slug : questLocation(q).rooms.find(x => x.slug === slug)?.name ?? '');
+
+/** D-1103 point 887: a raid on the base (a threat's raid or debt) is fought at home, in the hold's own rooms: no map pin, no route, no walk. */
+export const atHome = (q: Pick<Quest, 'place'>): boolean => !!q.place?.home;
+/** The quest's LOCATION as a place on the map and in the memories (its dir); none for a raid fought at home. */
+export const questDir = (q: Partial<Pick<Quest, 'place'>>): string | undefined => (q.place?.dir && !q.place.home ? q.place.dir : undefined);
+/** Both UIs' line for a raid fought at home where a quest names its map pin or its walk (the board, the reward, the report). */
+export const HOME_LINE = 'At home: they attack the fort, and the squad fights them in the hold\'s own rooms (no walk out)';
+export const HOME_BACK = 'Fought at home, in the hold: no walk back';
+
+/**
+ * D-1103 points 887-888 (the designer: "just random rooms of the player's hold"): a raid fought at home plays in the hold's built rooms,
+ * picked at random, hashed from the card (presentation only, no rng): each room once while the hold has enough, then again; the treasure
+ * in the last fight's room, as on a LOCATION (Claude's). A hold with no building leaves the nodes without a room.
+ */
+function homeRooms(s: GameState, q: Quest): void {
+  const built = new Set(Object.values(s.base.hold.slots));
+  const rooms = holdOrder(s).filter(n => built.has(n)).map(n => ({ n, h: hash(`${s.seed}:${q.id}:hold:${n}`) })).sort((a, b) => a.h - b.h || (a.n < b.n ? -1 : 1)).map(x => x.n);
+  const boss = q.nodes[q.nodes.map(n => n.kind).lastIndexOf('fight')];
+  let k = 0;
+  for (const n of q.nodes) if (n.kind !== 'treasure') { if (rooms.length) n.room = rooms[k++ % rooms.length]!; else delete n.room; }
+  for (const n of q.nodes) if (n.kind === 'treasure') { if (boss?.room) n.room = boss.room; else delete n.room; }
+}
 /** D-1114: a hand-built check node's hazard: its own, else a Gate when it ends the quest, else an Injure at h 1 (today's 15% of max HP). */
 export const hazardOf = (n: Extract<QuestNode, { kind: 'check' }>): { kind: HazardKind; h: number } =>
   ({ kind: n.hazard ?? (n.ends ? 'gate' : 'injure'), h: n.h ?? 1 });
@@ -477,7 +502,7 @@ export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
   // D-1127: the live threat cards stand to their deadline, one try: a squad sent on one, won or lost, ends it
   const threats = s.quest.board.filter(q => q.threat && (q.stands ?? 0) >= s.week && last?.quest.id !== q.id);
   // D-1103 point 338: no two cards of a week at one LOCATION (a standing nightmare's and a threat's place count)
-  const used = new Set<string>([...(standing?.place ? [questLocation(standing).dir] : []), ...threats.filter(q => q.place).map(q => questLocation(q).dir)]);
+  const used = new Set<string>([...(standing?.place ? [questLocation(standing).dir] : []), ...threats.filter(q => q.place && !atHome(q)).map(q => questLocation(q).dir)]); // D-1103 point 887: a raid at home holds no LOCATION
   // D-1124 (D-1103 point 402): each card first rolls faction-or-not (no draw while no faction deals work)
   const diffs = weeklyDiffs(s), n = diffs.length + (!standing && nightmareOpen(s) ? 1 : 0);
   const weekly = diffs.map(d => { const deal = rollDeal(s, 'quest', n); return makeQuest(s, d, cardSize(d, s), level, d === 'easy' ? two : squad, used, deal); }); // D-0991, D-1105
@@ -507,7 +532,7 @@ export function makeThreatQuest(s: GameState, t: QuestThreat): Quest {
   const world = worldLevel(s, worldSquad(s)), top: Difficulty = hardOpen(s) ? 'hard' : mediumOpen(s) ? 'medium' : 'easy';
   const d: Difficulty = t.kind === 'escape' && top === 'hard' ? 'medium' : top;
   const squad = d === 'easy' ? boardSquad(s, squadSize(s)) : boardSquad(s, 3);
-  const used = new Set(s.quest.board.filter(q => q.place).map(q => questLocation(q).dir));
+  const used = new Set(s.quest.board.filter(q => q.place && !atHome(q)).map(q => questLocation(q).dir));
   const q = makeQuest(s, d, cardSize(d, s), world, squad, used, null, t.kind === 'raid' ? { foe: 'Bandits' } : t.kind === 'debt' ? { foe: debtFoe(t) } : {});
   q.threat = t;
   q.stands = t.due;
@@ -516,6 +541,9 @@ export function makeThreatQuest(s: GameState, t: QuestThreat): Quest {
   Object.assign(q, questStamp(s, q));
   fillRewards(s, q, targetingOpen(s) ? s.quest.target.kinds : [], squad);
   Object.assign(q.place, questSky(s, q));
+  // D-1103 points 887-888: a raid on the base (the bandits' or a debtor's) is fought at home, in the hold's rooms; the LOCATION dealt above
+  // stays for its curios (the raiders' gear at the checks and the hoard), its weather and its region's conditions (Claude's), as dealt
+  if (t.kind !== 'escape') { q.place.home = true; homeRooms(s, q); }
   return q;
 }
 

@@ -5,9 +5,9 @@
 import type { Choice, GameEvent, GameState } from '../engine/types';
 import { NEED_OF, P, decayText, itemMoment, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, injuryLabel, worstInjury, isHalt, isPlaceNode, levelSummary, graceView, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, rationView, sectionLines, topBar, xpPct } from '../engine/index';
 import { BATTLE_ITEMS, BUILDINGS, JOBS } from '../engine/data';
-import { calendarLines, conditionLines, factionLines, mapLines, nextThreat, paperLines, questRoute } from '../engine/index';
+import { HOME_BACK, atHome, calendarLines, conditionLines, factionLines, mapLines, nextThreat, paperLines, questRoute } from '../engine/index';
 /** D-1146: where the week's squad went (the report's quest line; the run stays on the state until next week's board). */
-const wentTo = (s: GameState, id: string): string => { const run = s.quest.run, r = run && run.quest.id === id ? questRoute(s, run.quest) : null; return r ? ` · the squad went to ${r.place.name}, ${r.where}, and back` : ''; };
+const wentTo = (s: GameState, id: string): string => { const run = s.quest.run, mine = !!run && run.quest.id === id, r = mine ? questRoute(s, run!.quest) : null; return r ? ` · the squad went to ${r.place.name}, ${r.where}, and back` : mine && atHome(run!.quest) ? ` · ${HOME_BACK.toLowerCase()}` : ''; }; // D-1103 point 887: a raid fought at home
 import { r1, skillXpLines, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
 import { RESEARCH_INLINE } from './screens/research';

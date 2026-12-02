@@ -16,7 +16,7 @@ import { faceKey, useSpeakOnShow } from '../voice';
 import type { FactKind, FactPart, GameState, Merc, ReportSkillUp, RungPaid, TopicFact, WorkLine } from '../../engine/types';
 import type { ReportTalk } from '../../engine/quest/dialogue';
 import { BUILDINGS } from '../../engine/data';
-import { NEED_OF, P, moraleNeed, RESOURCE_GLYPH, RUNG_GLYPH, decayText, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, reportSections, rungsPaid, standingAt, questRoute, xpPct, type PrestigeBar } from '../../engine/index';
+import { NEED_OF, P, moraleNeed, RESOURCE_GLYPH, RUNG_GLYPH, decayText, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, reportSections, rungsPaid, standingAt, questRoute, atHome, HOME_BACK, xpPct, type PrestigeBar } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, buildingImg, byId, goodIcon, mercImg, mercPlay, r1, unitById, type Act, type Mood } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TicketChips } from '../icons';
@@ -629,6 +629,7 @@ export function Report({ s, cs, send, aiWait, prepping }: ScreenProps) {
                 {questGold > 0 && <span className="wr-bgold"><Chip icon="🪙" n={`+${num(questGold)}`} tone="ok" tip={['Quest pay', `+${num(questGold)} gold`]} /></span>}</span>
               <span className="wr-btitle">{r.quest.title}</span>
               {way && <span className="wr-bwhere"><span aria-hidden="true">📍</span> {way.place.name}, {way.where}</span>}
+              {!way && run && atHome(run.quest) && <span className="wr-bwhere"><span aria-hidden="true">🏠</span> {HOME_BACK}</span>}{/* D-1103 point 887: a raid fought at home */}
             </span>
           </div>
         )}

@@ -19,7 +19,7 @@ import {
   NEED_GLYPH, awayCost, checkPreview, checkStakeText, questDrops, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, matchups, maxHp, nextSquadStep, power, questGold,
   attackOf, placeBonus, placeRule, shownSquad, targetingOpen, ticketShown, worldView, lockedPlaces, weeksLeft, P, type LockedPlace,
   BATTLE_ITEM, eliteLine, itemLabel, itemOptions, itemSlots, itemText, arsenalOpen, packOf, RARITY_COLOR, LOOT_RARITY, dropLabel, dropWords, type ItemOption,
-  dealtStar, downCostText, downText, injuryLabel, injuryStarText, baseCell, questRoute, wonPlaces,
+  dealtStar, downCostText, downText, injuryLabel, injuryStarText, baseCell, questRoute, wonPlaces, atHome, HOME_LINE,
 } from '../../engine/index';
 import { broughtBy, factionOf, favourWords, weatherWord, weirdNeeds, weirdText } from '../../engine/index'; // D-1124
 import { dueText, threatLine } from '../../engine/events'; // D-1127
@@ -54,6 +54,9 @@ function Stays({ s, q }: { s: GameState; q: Quest }) {
 /** D-1146: where a card's quest is, in words (no hover-only facts): its number (the same on its map pin), the place, the way from the base. */
 function PlaceLine({ s, q, n, short }: { s: GameState; q: Quest; n: number; short?: boolean }) {
   const r = questRoute(s, q);
+  // D-1103 point 887: a raid on the fort is fought at home: no pin, no route; the card says so (the text board's map line)
+  if (!r && atHome(q)) return <span className={`qb-where home${short ? ' short' : ''}`} data-testid="card-place" data-n={n} {...tip(['At home', HOME_LINE])}>
+    <b className="qb-pinno" aria-hidden="true">🏠</b><span><b>The fort is attacked</b>{short ? null : <> · fought in the hold · {weatherWord(q.place.weather)} outside, {String(q.place.hour).padStart(2, '0')}:00</>}</span></span>;
   if (!r) return null;
   return <span className={`qb-where${short ? ' short' : ''}`} data-testid="card-place" data-n={n}>
     <b className="qb-pinno" aria-label={`pin ${n}`}>{n}</b><span><b>{r.place.name}</b> · {r.where}{short ? null : <> · {weatherWord(q.place.weather)}, {String(q.place.hour).padStart(2, '0')}:00</>}</span></span>;
@@ -165,7 +168,7 @@ function Poster({ s, q, n, picked, c, send, wide, brief, hot }: { s: GameState; 
       </>;
       return brief
         ? <Briefing ref={brief} s={s} q={q} squad={s.quest.plan.squad}>{chips}</Briefing>
-        : <span className="qb-art"><PosterWindow q={q} fallback={<FoeArt key={q.foeType} q={q} />} />{chips}</span>;
+        : <span className="qb-art"><PosterWindow q={q} s={s} fallback={<FoeArt key={q.foeType} q={q} />} />{chips}</span>;
     })()}
     <span className="qb-text">
       <span className="qb-title">{q.title}</span>

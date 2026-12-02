@@ -21,7 +21,7 @@ const SLOT_LEFT = (i: number): number => 0.37 - i * 0.11;
 const sleep = (ms: number): Promise<void> => new Promise(r => setTimeout(r, ms));
 
 export const Briefing = forwardRef<BriefingHandle, { s: GameState; q: Quest; squad: string[]; children?: ReactNode }>(function Briefing({ s, q, squad, children }, ref) {
-  const sc = useMemo(() => questScene(q), [q.id]); // eslint-disable-line react-hooks/exhaustive-deps
+  const sc = useMemo(() => questScene(q, s), [q.id]); // eslint-disable-line react-hooks/exhaustive-deps
   const [stage, setStage] = useState<Stage | null>(null), [ready, setReady] = useState(false), [sent, setSent] = useState(false), [going, setGoing] = useState(false);
   const shown = useRef<string[]>([]), live = useRef(true), sending = useRef<{ skip: () => void } | null>(null), setUp = useRef<Stage | null>(null);
   const box = useRef<HTMLSpanElement>(null), tags = useRef<Record<string, HTMLSpanElement | null>>({});
@@ -33,7 +33,7 @@ export const Briefing = forwardRef<BriefingHandle, { s: GameState; q: Quest; squ
     if (!stage || setUp.current === stage) return; // once a stage (StrictMode runs effects twice)
     setUp.current = stage;
     (window as unknown as { __briefing?: Stage }).__briefing = stage; // GUI checks read its actors (like the dev page's __stage)
-    stage.setPlace({ location: sc.location, hour: sc.hour, weather: sc.weather });
+    stage.setPlace({ location: sc.location, hour: sc.hour, weather: sc.weather, ...(sc.rooms ? { rooms: sc.rooms } : {}) }); // D-1103 point 887: a raid at home
     void stage.play(sceneBeats(sc)).then(() => { if (live.current) setReady(true); });
   }, [stage, sc]);
 

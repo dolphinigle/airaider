@@ -16,6 +16,10 @@ import { locationAt } from '../data/locations';
 import { STAR_NUM } from '../roster';
 import { seasonKey, seasonLabel } from '../calendar';
 import { postEvent } from '../events/post';
+import type { Quest } from '../types';
+
+/** The quest's LOCATION for a memory's place (quest/board questDir): none for a raid fought at home (D-1103 point 887). */
+const questDir = (q: Partial<Pick<Quest, 'place'>>): string | undefined => (q.place?.dir && !q.place.home ? q.place.dir : undefined);
 
 // ------------------------------------------------------------ the kinds table (the page's "The kinds table: extendable")
 
@@ -122,7 +126,7 @@ export function rememberFounders(s: GameState): void {
  */
 export function chronicleStep(input: GameState, s: GameState, ev: GameEvent[]): void {
   const before = new Map([...input.roster.mercs, ...input.roster.thralls, ...(input.roster.pens ?? [])].map(u => [u.id, u]));
-  const run = s.quest.run, onRun = (id: string): string | undefined => (input.phase === 'run' && run?.squad.includes(id) ? run.quest.place?.dir : undefined);
+  const run = s.quest.run, onRun = (id: string): string | undefined => (input.phase === 'run' && run?.squad.includes(id) ? questDir(run.quest) : undefined); // D-1103 point 887: a raid at home names no place
   for (const u of [...s.roster.mercs, ...s.roster.thralls]) {
     const was = before.get(u.id);
     if (!was) continue;
@@ -163,7 +167,7 @@ export function chronicleStep(input: GameState, s: GameState, ev: GameEvent[]): 
         // says who; only a find nobody brought (a Prestige prize, an event) is the whole company's
         const t = s.roster.tickets.find(x => x.id === e.ref), b = t ? FIND_BUILDING[t.from] : undefined;
         const by = !fromRun && b ? [...new Set(s.base.buildings[b]?.jobs.flatMap(j => j.workers) ?? [])] : [];
-        remember(s, { kind: 'found', people: fromRun ? who(...run!.squad) : who(...by), ...(fromRun ? (run!.quest.place?.dir ? { place: run!.quest.place.dir } : {}) : by.length ? {} : { all: true }), about: { ref: e.kind, star: e.star } });
+        remember(s, { kind: 'found', people: fromRun ? who(...run!.squad) : who(...by), ...(fromRun ? (questDir(run!.quest) ? { place: questDir(run!.quest)! } : {}) : by.length ? {} : { all: true }), about: { ref: e.kind, star: e.star } });
         break;
       }
       case 'dismiss': case 'leave': left(gone(e.unit), 'left'); break;
@@ -186,7 +190,7 @@ function notice(s: GameState, e: Memory, kind = e.kind): void {
 
 /** A quest's end: won or lost; on a win, its boss when that memory reaches the chronicle (P.memories.chronicleFrom), and the company's firsts. */
 function questEntries(s: GameState, q: GameState['quest']['board'][number], squad: string[], won: boolean): void {
-  const place = q.place?.dir ? { place: q.place.dir } : {}, d = q.difficulty;
+  const dir = questDir(q), place = dir ? { place: dir } : {}, d = q.difficulty; // D-1103 point 887: a raid at home leaves no mark on the map
   const wins = (s.chronicle ?? []).filter(x => x.kind === 'quest_won'), firstWin = !wins.length, firstOfD = !wins.some(x => x.about?.difficulty === d);
   remember(s, { kind: won ? 'quest_won' : 'quest_lost', people: who(...squad), ...place, about: { ref: q.id, name: q.title, difficulty: d, foe: q.foeType } });
   if (!won) return;

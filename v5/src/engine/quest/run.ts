@@ -7,7 +7,7 @@ import { isBattleSkill, type SkillName } from '../data';
 import type { Drop, FightResult, GameEvent, GameState, Merc, NodeFacts, Quest, Run, Ticket } from '../types';
 import { clamp, clone, findMerc, tally } from '../util';
 import { buffed, fightInput, fightLine, healMostHurt, healShare, makeFoes, questMaxHp, runFight, softens, startHp } from '../fight';
-import { checkStakeText, hazardOf, placeText, questDrops, roomName } from './board';
+import { atHome, checkStakeText, hazardOf, placeText, questDrops, roomName } from './board';
 import { HAZARD_WORD } from '../data/checks';
 import { BATTLE_ITEM } from '../data';
 import { giveItem, itemLabel } from '../inventory';
@@ -58,7 +58,7 @@ export function startRun(s: GameState, ev: GameEvent[]): GameState {
     banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, skillUse: {}, log: [], result: null, paid: null, checks: [],
     ...(Object.keys(items).length ? { items, upkeep, spent: {}, soft: softens(quest, items), right: Object.entries(items).filter(([u, i]) => answers(s, quest, BATTLE_ITEM[i]!, u).counters.length).length } : {}),
   };
-  const text = `The squad sets out: ${quest.title}, to ${placeText(quest)}.${Object.keys(items).length ? ` Packed: ${Object.entries(items).map(([u, i]) => `${findMerc(s, u)?.name ?? u} ${BATTLE_ITEM[i]?.name ?? i}`).join(', ')}.` : ''}`;
+  const text = `${atHome(quest) ? `The squad takes up arms: ${quest.title}, in the hold (at home)` : `The squad sets out: ${quest.title}, to ${placeText(quest)}`}.${Object.keys(items).length ? ` Packed: ${Object.entries(items).map(([u, i]) => `${findMerc(s, u)?.name ?? u} ${BATTLE_ITEM[i]?.name ?? i}`).join(', ')}.` : ''}`;
   s.quest.run.log.push(text);
   ev.push({ t: 'depart', quest: quest.id, text });
   runRequest(s, s.quest.run); // ui-ai.md: the run's before lines (D-1191: one call at departure with the after lines below)

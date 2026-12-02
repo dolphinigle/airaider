@@ -41,6 +41,13 @@ export type StageBeat =
   | { t: 'wait'; ms: number }
   | { t: 'time'; at: number; reset?: boolean } // D-1103 point 787: the fight clock moves on to this fight second (reset: a fight starts)
   ;
+/** A room the stage shows that is not one of its LOCATION's (D-1103 point 887: a hold room, for a raid fought at home), by slug: its picture
+ *  (relative, like the rest of the art), the picture shown when that one is missing, its name and cover, its particle read (a json of reads
+ *  by key: img/hold/particles.json) and its footstep. */
+export interface RoomSpec { src: string; fallback?: string; name: string; cover: string; particles?: { url: string; key: string }; step?: SoundName }
+/** One fetch a particle file for the session (img/hold/particles.json holds every hold room's reads). */
+const sharedJson = new Map<string, Promise<any>>();
+const jsonOnce = (src: string): Promise<any> => { let p = sharedJson.get(src); if (!p) { p = loadJson(src); sharedJson.set(src, p); } return p; };
 export interface StageOptions { quality?: Quality; onSound?: SoundHook; onCue?: (name: string, data: any) => void; assetBase?: string; hud?: boolean }
 export interface StageStats { fps: number; frameMs: number; drawMs: number; parts: number }
 
@@ -54,7 +61,7 @@ export class Stage implements BeatHost {
   hud: boolean;
   /** measuring only: read a pixel after each draw, so the frame time includes the canvas's rasterizing (off in play) */
   flush = false;
-  private loc: Location | null = null; private hour = 12; private hourTo: { from: number; to: number; t: number; ms: number } | null = null; private weather = 'clear';
+  private loc: Location | null = null; private own: Record<string, RoomSpec> | null = null; private hour = 12; private hourTo: { from: number; to: number; t: number; ms: number } | null = null; private weather = 'clear';
   private room: RoomArt | null = null; private roomOld: { art: RoomArt; land: Land; a: number } | null = null; private land = new Land(); private wx = new Weather();
   private rooms = new Map<string, Promise<RoomArt>>(); private curios = new Map<string, Promise<CurioArt>>();
   private curio: CurioOnStage | null = null;
@@ -80,9 +87,11 @@ export class Stage implements BeatHost {
 
   // ------------------------------------------------------------------ settings and place
   setQuality(q: Quality): void { this.quality = q; this.q = QUALITY[q]; this.resize(); for (const a of this.actors.values()) { a.em = {}; a.dotEl = null; a.glowEl = null; a.breathEm = null; } if (this.room) this.room.em = null; if (this.curio) this.curio.em = {}; }
-  /** The quest's place: its LOCATION (engine `questLocation(quest)`), the starting hour (0-24) and the one weather (Quest.place). */
-  setPlace(p: { location: Location; hour?: number; weather?: string }): void {
-    this.loc = p.location; if (p.hour !== undefined) this.hour = p.hour; if (p.weather !== undefined) this.weather = p.weather;
+  /** The quest's place: its LOCATION (engine `questLocation(quest)`), the starting hour (0-24) and the one weather (Quest.place). `rooms`:
+   *  rooms of the place's own by slug, shown instead of the LOCATION's (D-1103 point 887: a raid at home, in the hold's rooms); its curios
+   *  stay the LOCATION's, and with them the LOCATION's ambience is not played (the fort is not out there). */
+  setPlace(p: { location: Location; hour?: number; weather?: string; rooms?: Record<string, RoomSpec> }): void {
+    this.loc = p.location; this.own = p.rooms && Object.keys(p.rooms).length ? p.rooms : null; if (p.hour !== undefined) this.hour = p.hour; if (p.weather !== undefined) this.weather = p.weather;
     this.syncLoops();
   }
   setHour(hour: number, ms = 0): void { if (ms > 0) this.hourTo = { from: this.hour, to: hour, t: 0, ms }; else { this.hour = hour; this.hourTo = null; } }
@@ -97,6 +106,14 @@ export class Stage implements BeatHost {
   // ------------------------------------------------------------------ assets
   loadRoom(slug: string): Promise<RoomArt> {
     const loc = this.loc; if (!loc) return Promise.reject(new Error('setPlace first'));
+    const own = this.own?.[slug];
+    if (own) { // D-1103 point 887: a room of the place's own (a hold room), its fallback picture when its own is missing
+      const key = `own:${slug}:${own.src}`, hit = this.rooms.get(key); if (hit) return hit;
+      const img = loadImage(this.base + own.src).then((im) => im ?? (own.fallback ? loadImage(this.base + own.fallback) : null));
+      const parts = own.particles ? jsonOnce(this.base + own.particles.url).then((j) => ({ sources: j?.[own.particles!.key] })) : Promise.resolve(null);
+      const p = Promise.all([img, parts]).then(([im, j]) => ({ slug, name: own.name, cover: own.cover, img: im, sources: cleanSources(j), em: null }));
+      this.rooms.set(key, p); return p;
+    }
     const key = `${loc.dir}/${slug}`, hit = this.rooms.get(key); if (hit) return hit;
     const meta = loc.rooms.find((r) => r.slug === slug), src = roomSrc(loc, slug, this.base);
     const p = Promise.all([loadImage(src), loadJson(particlesOf(src))]).then(([img, j]) => ({ slug, name: meta?.name ?? slug, cover: meta?.cover ?? 'outdoor', img, sources: cleanSources(j), em: null }));
@@ -205,7 +222,8 @@ export class Stage implements BeatHost {
   private stepHook = (u: Actor, role: string): void => { // footsteps with dust and sound by ground (point 232)
     if (!role.startsWith('walk')) return;
     const g = u.P(u.fr().points.ground), loc = this.loc; this.fx.puff(g[0], g[1], u.f);
-    if (loc) this.sound(stepSound(loc.type, this.cover, this.weather), 0.5);
+    const own = this.room ? this.own?.[this.room.slug]?.step : undefined; // a hold room's own footstep (D-1103 point 887)
+    if (own) this.sound(own, 0.5); else if (loc) this.sound(stepSound(loc.type, this.cover, this.weather), 0.5);
   };
   private walkRunner(slug: string, setup: StageBeat[]): Runner {
     const p = this.loadRoom(slug); let art: RoomArt | null = null; p.then((a) => { art = a; }, () => {});
@@ -293,7 +311,7 @@ export class Stage implements BeatHost {
   cue(name: string, data: any): void { this.onCueFn?.(name, data); }
   private syncLoops(): void { // the ambience by place and the weather layer over it, muffled indoors
     const want = new Map<string, SoundCue>(), muffled = this.cover === 'indoor';
-    const amb = this.loc ? ambOf(this.loc.dir) : undefined; if (amb) want.set(amb, { name: amb, kind: 'loop-start' });
+    const amb = this.loc && !this.own ? ambOf(this.loc.dir) : undefined; if (amb) want.set(amb, { name: amb, kind: 'loop-start' });
     const wx = wxOf(this.weather); if (wx) want.set(wx, { name: wx, kind: 'loop-start', muffled });
     for (const [k, c] of this.loops) { const w = want.get(k); if (!w || w.muffled !== c.muffled) { this.onSound?.({ ...c, kind: 'loop-stop' }); this.loops.delete(k); } }
     for (const [k, c] of want) if (!this.loops.has(k)) { this.loops.set(k, c); this.onSound?.(c); }

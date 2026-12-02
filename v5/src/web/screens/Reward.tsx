@@ -8,7 +8,7 @@
 import { useEffect, useState } from 'react';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import { FACTION } from '../../engine/data/factions';
-import { levelNote, freePens, joinBlock, manpowerWarn, penCap, pensFull, rareDrops, wage, unitStar, abilityText, attrsText, starColor, QUEST_XP_RULE, itemLabel, itemName, itemText, rarityColor, rarityWord, dropLabel, baseCell, questRoute, type Lootbox } from '../../engine/index';
+import { levelNote, freePens, joinBlock, manpowerWarn, penCap, pensFull, rareDrops, wage, unitStar, abilityText, attrsText, starColor, QUEST_XP_RULE, itemLabel, itemName, itemText, rarityColor, rarityWord, dropLabel, baseCell, questRoute, atHome, HOME_BACK, type Lootbox } from '../../engine/index';
 import { starNum } from '../icons';
 
 /** A box's contents in words, one line each (its tip; the reveal popup shows them big). */
@@ -128,6 +128,8 @@ const homeRange = (W: number): [number, number] => [140, W < 700 ? 170 : 210];
  *  under it (text-UI parity: the text reward prints the same "Back from" line). */
 function WalkHome({ s }: { s: GameState }) {
   const run = s.quest.run!, r = questRoute(s, run.quest), base = baseCell(s);
+  // D-1103 point 887: a raid fought at home has no walk back: a short home line (the text reward prints the same)
+  if (atHome(run.quest)) return <div className="rw-walkhome"><p className="note rw-where" data-testid="home-where">🏠 {HOME_BACK}</p></div>;
   if (!r || base == null) return null;
   const mercs = run.squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m);
   return (

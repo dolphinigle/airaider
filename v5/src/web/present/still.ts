@@ -24,7 +24,7 @@ async function render(sc: Scene): Promise<string | null> {
   if (!cv.getContext('2d')) return null;
   const st = new Stage(cv, { quality: 'high', hud: false });
   try {
-    st.setPlace({ location: sc.location, hour: sc.hour, weather: sc.weather });
+    st.setPlace({ location: sc.location, hour: sc.hour, weather: sc.weather, ...(sc.rooms ? { rooms: sc.rooms } : {}) });
     await st.preload({ rooms: [sc.room] });             // the room is the picture: without it, no still
     const prize = sc.prize && (await st.preload({ curios: [sc.prize] }).then(() => true, () => false)) ? sc.prize : null;
     await st.preload({ sheets: sc.foes.map(f => f.sheet) }).catch(() => undefined); // a foe without a sheet is left out (spawn skips it)

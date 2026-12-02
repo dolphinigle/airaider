@@ -4,8 +4,9 @@
 // anchors.json (the stairs' reads) and particles.json (the rooms' and panoramas' particle sources) load once.
 
 import { useEffect, useState } from 'react';
-import type { BuildingState } from '../../engine/types';
-import { T5_NODE } from '../../engine/index';
+import type { BuildingState, GameState, Quest } from '../../engine/types';
+import { T5_NODE, atHome, slotOf } from '../../engine/index';
+import type { RoomSpec } from '../stage/stage';
 import { buildingSlug } from '../look';
 import type { ParticleSource } from '../stage/particle-system';
 import type { Anchor } from './geom';
@@ -23,6 +24,24 @@ export function fallbackOf(key: string): string | undefined {
   if (room) return `img/buildings/${room[1] ?? room[2]}-t${Math.min(4, Number(room[3]))}.jpg`;
   const pano = /^pano\/(.+)-s(\d)$/.exec(key);
   return pano && pano[1] !== 'plains' ? holdImg(`pano/plains-s${pano[2]}`) : undefined;
+}
+
+/**
+ * D-1103 point 887: a hold room as the battle stage's room (a raid fought at home; the node's room is the building's name). Its painted room
+ * at its first slot's place (above or below ground) and art tier; when that file is missing, the open slot's picture of that place (the
+ * stage is 16:9, so never the square building picture the hold falls back to). Indoors, its particles from particles.json, footsteps on wood
+ * above ground and on stone below (Claude's). A name with no slot or no building ('' too: a hold with no rooms) shows the open slot.
+ */
+export function holdRoomSpec(s: GameState, name: string): RoomSpec {
+  const b = name ? s.base.buildings[name] : undefined, cell = name ? slotOf(s, name)[0] : undefined, below = (cell?.floor ?? 0) < 0;
+  const open = holdImg(`open/open-${below ? 'below' : 'above'}`), step = below ? 'step-stone' as const : 'step-wood' as const;
+  if (!b || !cell) return { src: open, name: name || 'The hold', cover: 'indoor', step };
+  const key = roomKey(name, below, artTier(b));
+  return { src: holdImg(key), fallback: open, name, cover: 'indoor', particles: { url: holdImg('particles').replace(/\.webp$/, '.json'), key }, step };
+}
+/** Every room a quest fought at home plays in, by its nodes' room (a node without one: ''); none for a quest away. */
+export function holdRoomSpecs(s: GameState, q: Quest): Record<string, RoomSpec> {
+  return atHome(q) ? Object.fromEntries([...new Set(q.nodes.map(n => n.room ?? ''))].map(r => [r, holdRoomSpec(s, r)])) : {};
 }
 
 /** A decoration's height in the scene (the slice's sizes where it drew one; the rest one size until the designer sets them). */

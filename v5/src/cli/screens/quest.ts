@@ -4,7 +4,7 @@ import type { Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types
 import { typeLabel } from '../../engine/data';
 import { P, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardBudget, rewardText, rareDrops, starText, targetingOpen, ticketShown, stallFamilies, stallGoods, stallUnit, placeTier, marketClosed, isHalt, projectDims, placeBonus, holderOf, takeOffPreview, traitWants, homecoming, homeCardText, recapText, squadPower, targetPower, worldView, lockedPlaces, weeksLeft, eliteLine, questRoute, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, BATTLE_ITEM, modChips, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
 import { mercLine, skillXpLines, unitName, type Render } from './common';
-import { foeText, makeFoes, HAZARD_WORD, hazardText, placeText, roomName } from '../../engine/index';
+import { foeText, makeFoes, HAZARD_WORD, hazardText, placeText, roomName, atHome, HOME_LINE, HOME_BACK } from '../../engine/index';
 import { threatLine } from '../../engine/events';
 import { NO_FACTION, answersWeird, broughtBy, dealFactionName, factionsOpen, favourWords, relationsOf, shapeName, weirdNeeds, weirdText } from '../../engine/index';
 import { metLines } from './roster';
@@ -58,7 +58,7 @@ function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[]
     `     INJURY: ${downCostText(q)} (a held kind stacks a star over; a bed heals it for that fee)`, // D-1112
     ...(traitWants(q).length ? [`     wants: ${traitWants(q).map(w => `${w.trait} ${w.wants}`).join(' · ')}`] : []), // D-0556 item 7
     `     place: ${placeText(q)}`, // D-1114: the LOCATION, its type, the one weather and the hour it starts
-    ...(questRoute(s, q) ? [`     map: pin ${i + 1} · ${questRoute(s, q)!.line}`] : []), // D-1146: the board's map pin, the way from the base in words
+    ...(questRoute(s, q) ? [`     map: pin ${i + 1} · ${questRoute(s, q)!.line}`] : atHome(q) ? [`     map: ${HOME_LINE}`] : []), // D-1146: the board's map pin, the way from the base in words; D-1103 point 887: a raid at home has none
     `     line: ${q.nodes.map((n, k) => `${k + 1}.${nodeText(q, n)}`).join(' → ')}`,
     ...(eliteLine(q) ? [`     ELITE ${eliteLine(q)!.mod}: ${eliteLine(q)!.text}; ${eliteLine(q)!.softener} (${eliteLine(q)!.who}) answers it for the whole squad: ${eliteLine(q)!.answered}`] : []), // D-0982, R99
     `     items: ${itemSlots(q) ? `one battle item a merc${arsenalOpen(s) ? '' : ' (build the Arsenal to unlock them)'}${q.difficulty === 'easy' ? '; easy: rarely worth it' : ''}` : 'none'}`, // D-0991, D-1001
@@ -153,7 +153,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     return [
       `${run.quest.title}: ${run.result?.toUpperCase()} · ${run.paid ?? run.banked.gold} gold paid (${run.banked.gold} banked${run.payout && run.payout.omens !== 1 ? ` × ${run.payout.omens} omens` : ''}${run.payout ? ` × ${run.payout.cha.toFixed(2)} CHA and traits` : ''}) · ${goods || 'no goods'} · ${run.banked.tickets.length} Unknowns${(run.banked.items ?? []).map(x => ` · ${itemLabel(x)}`).join('')}`,
       ...(run.favour ?? []).map(l => `Favour: ${l}`), // D-1174: a won faction quest's free favour, as paid
-      ...(questRoute(s, run.quest) ? [`Back from ${questRoute(s, run.quest)!.line}`] : []), // D-1146: the walk home, in words
+      ...(questRoute(s, run.quest) ? [`Back from ${questRoute(s, run.quest)!.line}`] : atHome(run.quest) ? [HOME_BACK] : []), // D-1146: the walk home, in words (D-1103 point 887: none from a raid at home)
       ...checksLine(s),
       ...(s.report ? skillXpLines(s, `SKILL XP: ${QUEST_XP_RULE}`, run.squad) : []), // D-1020
       ...(run.banked.boxes ?? []).map(b => `  ${boxText(b)}`), // D-1099: each lootbox opened on the way, its stars and contents

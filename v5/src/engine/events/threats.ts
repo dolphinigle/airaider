@@ -17,7 +17,7 @@ import { FACTION } from '../data/factions';
 import { raceWord } from '../data';
 import { FACTIONS, factionsInDebt, favour, originOf } from '../factions';
 import { runningRelations, shapeName } from '../factions/relations';
-import { makeThreatQuest, questLocation, questValue } from '../quest/board';
+import { makeThreatQuest, questDir, questLocation, questValue } from '../quest/board';
 import { escapeUnit } from '../roster';
 import { dropMoodlet, giveMoodlet } from '../relations/moodlets';
 import { familyOf, genderOf, kinName, kinTie, raceOf } from '../relations/kin';
@@ -55,11 +55,12 @@ export function threatLine(s: GameState, q: Quest): string {
   return `THREAT ${what}: ${dueText(s, q)}, one try; ${threatStakes(s, q)}`;
 }
 
-/** The card's title and hook (fixed words: the card is the warning, its stakes must read exactly; no AI card call). */
+/** The card's title and hook (fixed words: the card is the warning, its stakes must read exactly; no AI card call). D-1103 point 887: a
+ *  raid (the bandits' or a debtor's) attacks the fort and is fought in the hold, so its words name no place on the map. */
 function threatText(s: GameState, q: Quest): { title: string; hook: string } {
   const t = q.threat!, place = questLocation(q).name.replace(/^The /, 'the '), by = `by ${dateShort(s, t.due)}`;
-  if (t.kind === 'raid') return { title: `Raiders' camp at ${place}`, hook: `Bandits are gathering at ${place}, and they mean to raid the fort. Beat them ${by}.` };
-  if (t.kind === 'debt') { const f = FACTION[t.faction!]!; return { title: `${POSTS.debt.title} of ${f.name}`, hook: `${f.name} has sent soldiers to collect what the company owes. They camp at ${place}. Beat them ${by}.` }; }
+  if (t.kind === 'raid') return { title: 'Raiders at the gates', hook: `Bandits are coming to raid the fort. Fight them off in the hold ${by}.` };
+  if (t.kind === 'debt') { const f = FACTION[t.faction!]!; return { title: `${POSTS.debt.title} of ${f.name} at the gates`, hook: `${f.name} has sent soldiers to the fort to collect what the company owes. Fight them off in the hold ${by}.` }; }
   return { title: `${EVENT_BY_ID[ESCAPE]!.title}: ${t.name}`, hook: `${t.name} broke out and is hiding at ${place}. Catch them ${by}, or they are gone for good.` };
 }
 
@@ -104,8 +105,8 @@ function announce(s: GameState, q: Quest, ev: GameEvent[]): void {
     return;
   }
   const f = t.faction ? FACTION[t.faction] : undefined, P_ = t.kind === 'raid' ? POSTS.raid : POSTS.debt;
-  const line = t.kind === 'raid' ? `Bandits are gathering to raid the fort. Their camp is on the board ("${q.title}"), ${stakes}.`
-    : `${f!.name} wants its debt (favour ${Math.round(favour(s, f!.id))}) and sends soldiers to collect. Their camp is on the board ("${q.title}")${q.faction?.weird ? ', with their own weird mod' : ''}, ${stakes}.`;
+  const line = t.kind === 'raid' ? `Bandits are coming to raid the fort, to be fought in the hold. Their attack is on the board ("${q.title}"), ${stakes}.`
+    : `${f!.name} wants its debt (favour ${Math.round(favour(s, f!.id))}) and sends soldiers to the fort to collect, to be fought in the hold. Their attack is on the board ("${q.title}")${q.faction?.weird ? ', with their own weird mod' : ''}, ${stakes}.`;
   postEvent(s, { id: P_.id, poster: 'threats', class: P_.class, star: P_.star, title: f ? `${P_.title} from ${f.name}` : P_.title, line, good: false, start: true, deals: [q.id], ...(f ? { faction: f.id } : {}) }, ev);
 }
 
@@ -231,7 +232,7 @@ function momentOfWeek(s: GameState): void {
   if (!xs.length) return;
   const tied = xs.filter(i => { const p = pairOf(s, i.a, i.b); return (!!p && (p.status !== 0 || isCouple(p))) || !!kinTie(s, i.a, i.b); });
   const i = pick(seedRng(hash(`${s.seed}:moment:${s.week}`)), tied.length ? tied : xs), line = momentTemplate(s, i);
-  const dir = i.where === 'quest' ? s.quest.run?.quest.place?.dir : undefined;
+  const dir = i.where === 'quest' && s.quest.run ? questDir(s.quest.run.quest) : undefined;
   remember(s, { kind: 'moment', people: [{ id: i.a, role: 'who' }, { id: i.b, role: 'who' }], ...(dir ? { place: dir } : {}), line, rarity: starTier(POSTS.moment.star) });
   postEvent(s, { id: POSTS.moment.id, poster: 'relations', class: POSTS.moment.class, star: POSTS.moment.star, title: POSTS.moment.title, line, good: i.good, people: [i.a, i.b], memory: false });
   momentRequest(s, i, line);
