@@ -69,17 +69,17 @@ a{color:var(--s1)}
 <div class="figs">
  <div class="fig1"><b>≈ $8</b><span>a month to keep it running (cheapest box)</span></div>
  <div class="fig1"><b>≈ $24</b><span>a month if that box can't be ordered</span></div>
- <div class="fig1"><b id="fk"></b><span>kept per US copy after Steam and the allowance (sample price)</span></div>
+ <div class="fig1"><b id="fk"></b><span>kept per US copy after Steam and the $2 allowance</span></div>
  <div class="fig1"><b>$3 / $1.83</b><span>kept from each $10 of tokens, US / EU (D-1217)</span></div>
 </div>
 
 <div class="calc">
  <div class="panel">
-  <div class="ctl"><label for="np">Game price <output id="npo"></output></label><input id="np" type="range" min="5" max="30" step="1" value="15"></div>
-  <div class="ctl"><label for="al">Free allowance per new player <output id="alo"></output></label><input id="al" type="range" min="0" max="2" step="0.05" value="0.5"></div>
+  <div class="ctl"><label for="np">Game price <output id="npo"></output></label><input id="np" type="range" min="4.99" max="29.99" step="1" value="9.99"></div>
+  <div class="ctl"><label for="al">Free allowance per new player <output id="alo"></output></label><input id="al" type="range" min="0" max="5" step="0.05" value="2"></div>
   <div class="ctl"><label for="bx">Server box</label>
    <select id="bx"><option value="7">Hetzner CX23, 2 vCPU 4 GB (≈ $7)</option><option value="23">Hetzner CPX22, 2 vCPU 4 GB (≈ $23)</option><option value="46">Two CPX22 boxes (≈ $46)</option></select></div>
-  <p class="note">The $15 price and the $0.50 allowance are sample numbers, not decisions (grand plan item 6). EU prices include VAT, taken here as 20%, the same method as D-1217. At $0.50 a player gets about 9 merc redraws ($0.055 each, D-1215) or about 200 text calls ($0.0015–0.003 each, E-0428).</p>
+  <p class="note">The designer's numbers (point 896): $9.99 a copy and a $2 allowance. Here the $2 is counted as $2 of our provider spend, the costlier reading; if it is $2 of credits at the shop's rate (D-1217: $10 buys $4 of spend), it costs us $0.80. EU prices include VAT, taken here as 20%, the same method as D-1217. $2 of provider spend is about 36 merc redraws ($0.055 each, D-1215) or about 900 text calls ($0.0015–0.003 each, E-0428).</p>
  </div>
  <div class="panel">
   <div class="note">One copy sold, split up</div>
@@ -193,7 +193,7 @@ const $=id=>document.getElementById(id);
 const money=v=>v>=100?'$'+Math.round(v).toLocaleString('en-US'):'$'+v.toFixed(2).replace(/\.00$/,'');
 const draw=()=>{
  const P=+$('np').value,A=+$('al').value,bx=+$('bx').value;
- $('npo').textContent='$'+P;
+ $('npo').textContent='$'+P.toFixed(2);
  $('alo').textContent='$'+A.toFixed(2);
  const reg=[['US',P,0],['EU',P,P-P/1.2]];
  let usKept=0;
