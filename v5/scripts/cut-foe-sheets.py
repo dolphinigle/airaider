@@ -24,7 +24,8 @@
 #     60 px (the third column line in row 1 only), the figure is server/unitart/cut.py's (alpha minus the line within 6 px of a side), and
 #     the scale is the sheet's own: Haiku reads the idle cell's skull top and feet bottom on a px ruler (height_read, checked against the
 #     idle's alpha box), px a cm = (feet - head) / height_cm. Every frame is cut at PPC px a cm (no cap; the tallest normal row is 235 cm)
-#     and foe-arch.json gets "drawnCm" so the game scales by the read, not the alpha box. Reads are cached in --reads <dir>.
+#     and foe-arch.json gets "drawnCm" so the game scales by the read, not the alpha box. Reads are cached in --reads <dir>. Canvases
+#     960 wide (1,600 for attack and cast), the body on x 480 (V76_CW).
 #   python3 scripts/cut-foe-sheets.py <run> [<run> ...] [-- <slug> ...]   (from v5/; runs = E-0388 raw/<run>, later ones win)
 #   options: --layout v76 (the v76 sheets; see above), --reads <dir> (v76: the Haiku height reads' cache), --poses <file.json> (v76: {slug:
 #            {frame: pose line}}, so a standing frame whose pose kneels is not held to the idle's height)
@@ -188,6 +189,10 @@ def cut(slug, sheet, cm, out_dir):
 V76_NAMES = ['idle', 'idle-b', 'hurt', 'cry', 'kneel', 'windup', 'attack', 'corpse', 'cast-windup', 'cast']
 V76_ROWS = [(332, 337), (670, 675)]; V76_COLS = [(315, 320), (636, 641), (958, 963)]; V76_MATCH = 60
 V76_STAND = ['idle-b', 'cry', 'windup', 'cast-windup']   # standing frames, checked against the idle's height (a pose naming a knee aside)
+# E-0433: the v76 canvases are wider than the E-0403 ones (640, 1280 with the body on x 320): 82 of the first 1,600 frames ran past the
+# left edge (a back swing, a tail, a companion; median 86 px). The body stands on x 480 of 960, a wide frame 1,600 wide (1,120 px of reach);
+# the actor aligns every frame by the idle's ground point in its own canvas (gx0), so a sheet's canvas size is its own.
+V76_CW, V76_REACH = 960, 640
 
 def cells_v76(ua, im):
     H, W = im.shape[:2]; cy, LN, AL = ua.masks(im)
@@ -237,7 +242,7 @@ def cut_v76(slug, sheet, cm, out_dir, reads, pose_lines=None):
         if n in ('attack', 'cast'): bnd = bnd[:, :bnd.shape[1] // 2]   # the body is in the left half; the reach runs right
         bxs = np.where(bnd)[1]; ax = float(np.median(bxs)) if len(bxs) else c.shape[1] / 2
         img = Image.fromarray(c, 'RGBA'); img = img.resize((max(1, round(img.width * s)), max(1, round(img.height * s))), Image.LANCZOS)
-        cv = Image.new('RGBA', (2 * CW if n in ('attack', 'cast') else CW, CH)); cv.paste(img, (round(CW / 2 - ax * s), round(GROUND - g * s)), img)
+        cv = Image.new('RGBA', (V76_CW + V76_REACH if n in ('attack', 'cast') else V76_CW, CH)); cv.paste(img, (round(V76_CW / 2 - ax * s), round(GROUND - g * s)), img)
         ce = ua.edges(np.asarray(cv)[..., 3] > 40); meas[n]['canvas_edges_px'] = ce
         if any(v > 3 for v in ce.values()): clip.append(n)
         if n == 'idle': idle_cv = np.asarray(cv)

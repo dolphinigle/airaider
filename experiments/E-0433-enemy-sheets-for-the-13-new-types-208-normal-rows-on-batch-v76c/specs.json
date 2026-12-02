@@ -1,0 +1,1458 @@
+{
+ "catfolk-bazaar--alchemist": {
+  "type": "Catfolk Bazaar",
+  "height_cm": 166,
+  "name": "Lamp-bomber",
+  "archetype": "Alchemist",
+  "row": "catfolk-bazaar-14"
+ },
+ "catfolk-bazaar--animal-master": {
+  "type": "Catfolk Bazaar",
+  "height_cm": 170,
+  "name": "Cheetah-leash courtesan",
+  "archetype": "Animal Master",
+  "row": "catfolk-bazaar-30"
+ },
+ "catfolk-bazaar--area-damage-wizard": {
+  "type": "Catfolk Bazaar",
+  "height_cm": 188,
+  "name": "Djinn-lamp caller",
+  "archetype": "Area Damage Wizard",
+  "row": "catfolk-bazaar-18"
+ },
+ "catfolk-bazaar--balanced-fighter": {
+  "type": "Catfolk Bazaar",
+  "height_cm": 188,
+  "name": "Scimitar caravan-guard",
+  "archetype": "Balanced Fighter",
+  "row": "catfolk-bazaar-6"
+ },
+ "catfolk-bazaar--frontline-mage": {
+  "type": "Catfolk Bazaar",
+  "height_cm": 188,
+  "name": "Urumi whirler",
+  "archetype": "Frontline Mage",
+  "row": "catfolk-bazaar-22"
+ },
+ "catfolk-bazaar--guardian": {
+  "type": "Catfolk Bazaar",
+  "height_cm": 194,
+  "name": "Lattice-shield gatecat",
+  "archetype": "Guardian",
+  "row": "catfolk-bazaar-0"
+ },
+ "catfolk-bazaar--heavyweight": {
+  "type": "Catfolk Bazaar",
+  "height_cm": 190,
+  "name": "Weight-maul debt collector",
+  "archetype": "Heavyweight",
+  "row": "catfolk-bazaar-2"
+ },
+ "catfolk-bazaar--hexer": {
+  "type": "Catfolk Bazaar",
+  "height_cm": 170,
+  "name": "Card-reader hexer",
+  "archetype": "Hexer",
+  "row": "catfolk-bazaar-16"
+ },
+ "catfolk-bazaar--paladin": {
+  "type": "Catfolk Bazaar",
+  "height_cm": 190,
+  "name": "Key-sworn guard",
+  "archetype": "Paladin",
+  "row": "catfolk-bazaar-28"
+ },
+ "catfolk-bazaar--rogue": {
+  "type": "Catfolk Bazaar",
+  "height_cm": 182,
+  "name": "Claw-ring cutthroat",
+  "archetype": "Rogue",
+  "row": "catfolk-bazaar-4"
+ },
+ "catfolk-bazaar--shooter": {
+  "type": "Catfolk Bazaar",
+  "height_cm": 186,
+  "name": "Pepperbox fence",
+  "archetype": "Shooter",
+  "row": "catfolk-bazaar-10"
+ },
+ "catfolk-bazaar--single-target-wizard": {
+  "type": "Catfolk Bazaar",
+  "height_cm": 180,
+  "name": "Ring-sorcerer fence",
+  "archetype": "Single Target Wizard",
+  "row": "catfolk-bazaar-20"
+ },
+ "catfolk-bazaar--sniper": {
+  "type": "Catfolk Bazaar",
+  "height_cm": 170,
+  "name": "Jezail rooftop-cat",
+  "archetype": "Sniper",
+  "row": "catfolk-bazaar-8"
+ },
+ "catfolk-bazaar--support-mage": {
+  "type": "Catfolk Bazaar",
+  "height_cm": 168,
+  "name": "Tambourine dancer",
+  "archetype": "Support Mage",
+  "row": "catfolk-bazaar-24"
+ },
+ "catfolk-bazaar--thrower": {
+  "type": "Catfolk Bazaar",
+  "height_cm": 168,
+  "name": "Coin-flicker",
+  "archetype": "Thrower",
+  "row": "catfolk-bazaar-12"
+ },
+ "catfolk-bazaar--witch": {
+  "type": "Catfolk Bazaar",
+  "height_cm": 166,
+  "name": "Evil-eye witch",
+  "archetype": "Witch",
+  "row": "catfolk-bazaar-26"
+ },
+ "celestials--alchemist": {
+  "type": "Celestials",
+  "height_cm": 176,
+  "name": "Island anointed phial-bearer",
+  "archetype": "Alchemist",
+  "row": "celestials-14"
+ },
+ "celestials--animal-master": {
+  "type": "Celestials",
+  "height_cm": 192,
+  "name": "Nordic eagle-keeper anointed",
+  "archetype": "Animal Master",
+  "row": "celestials-30"
+ },
+ "celestials--area-damage-wizard": {
+  "type": "Celestials",
+  "height_cm": 204,
+  "name": "Host horn-caller",
+  "archetype": "Area Damage Wizard",
+  "row": "celestials-18"
+ },
+ "celestials--balanced-fighter": {
+  "type": "Celestials",
+  "height_cm": 208,
+  "name": "Host swordsman",
+  "archetype": "Balanced Fighter",
+  "row": "celestials-6"
+ },
+ "celestials--frontline-mage": {
+  "type": "Celestials",
+  "height_cm": 214,
+  "name": "Glaive angel",
+  "archetype": "Frontline Mage",
+  "row": "celestials-22"
+ },
+ "celestials--guardian": {
+  "type": "Celestials",
+  "height_cm": 216,
+  "name": "Host shieldbearer",
+  "archetype": "Guardian",
+  "row": "celestials-0"
+ },
+ "celestials--heavyweight": {
+  "type": "Celestials",
+  "height_cm": 230,
+  "name": "Winged bull of the host",
+  "archetype": "Heavyweight",
+  "row": "celestials-2"
+ },
+ "celestials--hexer": {
+  "type": "Celestials",
+  "height_cm": 170,
+  "name": "Lesser throne",
+  "archetype": "Hexer",
+  "row": "celestials-16"
+ },
+ "celestials--paladin": {
+  "type": "Celestials",
+  "height_cm": 212,
+  "name": "Host paladin",
+  "archetype": "Paladin",
+  "row": "celestials-28"
+ },
+ "celestials--rogue": {
+  "type": "Celestials",
+  "height_cm": 150,
+  "name": "Sky lynx",
+  "archetype": "Rogue",
+  "row": "celestials-4"
+ },
+ "celestials--shooter": {
+  "type": "Celestials",
+  "height_cm": 95,
+  "name": "Halo-owl",
+  "archetype": "Shooter",
+  "row": "celestials-10"
+ },
+ "celestials--single-target-wizard": {
+  "type": "Celestials",
+  "height_cm": 200,
+  "name": "White serpent of the host",
+  "archetype": "Single Target Wizard",
+  "row": "celestials-20"
+ },
+ "celestials--sniper": {
+  "type": "Celestials",
+  "height_cm": 206,
+  "name": "Host archer",
+  "archetype": "Sniper",
+  "row": "celestials-8"
+ },
+ "celestials--support-mage": {
+  "type": "Celestials",
+  "height_cm": 200,
+  "name": "Lyre angel",
+  "archetype": "Support Mage",
+  "row": "celestials-24"
+ },
+ "celestials--thrower": {
+  "type": "Celestials",
+  "height_cm": 212,
+  "name": "Javelin angel",
+  "archetype": "Thrower",
+  "row": "celestials-12"
+ },
+ "celestials--witch": {
+  "type": "Celestials",
+  "height_cm": 180,
+  "name": "Korean blindfolded anointed",
+  "archetype": "Witch",
+  "row": "celestials-26"
+ },
+ "devils--alchemist": {
+  "type": "Devils",
+  "height_cm": 188,
+  "name": "Sulphur-flask devil",
+  "archetype": "Alchemist",
+  "row": "devils-14"
+ },
+ "devils--animal-master": {
+  "type": "Devils",
+  "height_cm": 186,
+  "name": "Hellcat keeper devil",
+  "archetype": "Animal Master",
+  "row": "devils-30"
+ },
+ "devils--area-damage-wizard": {
+  "type": "Devils",
+  "height_cm": 198,
+  "name": "Bellows devil",
+  "archetype": "Area Damage Wizard",
+  "row": "devils-18"
+ },
+ "devils--balanced-fighter": {
+  "type": "Devils",
+  "height_cm": 194,
+  "name": "Sabre devil",
+  "archetype": "Balanced Fighter",
+  "row": "devils-6"
+ },
+ "devils--frontline-mage": {
+  "type": "Devils",
+  "height_cm": 192,
+  "name": "Brand-fork devil",
+  "archetype": "Frontline Mage",
+  "row": "devils-22"
+ },
+ "devils--guardian": {
+  "type": "Devils",
+  "height_cm": 198,
+  "name": "Pit warden devil",
+  "archetype": "Guardian",
+  "row": "devils-0"
+ },
+ "devils--heavyweight": {
+  "type": "Devils",
+  "height_cm": 212,
+  "name": "Fork tormentor",
+  "archetype": "Heavyweight",
+  "row": "devils-2"
+ },
+ "devils--hexer": {
+  "type": "Devils",
+  "height_cm": 100,
+  "name": "Hourglass imp",
+  "archetype": "Hexer",
+  "row": "devils-16"
+ },
+ "devils--paladin": {
+  "type": "Devils",
+  "height_cm": 194,
+  "name": "Dragonkin oath-knight of the pit",
+  "archetype": "Paladin",
+  "row": "devils-28"
+ },
+ "devils--rogue": {
+  "type": "Devils",
+  "height_cm": 186,
+  "name": "Knife-dancer devil",
+  "archetype": "Rogue",
+  "row": "devils-4"
+ },
+ "devils--shooter": {
+  "type": "Devils",
+  "height_cm": 95,
+  "name": "Crossbow imp",
+  "archetype": "Shooter",
+  "row": "devils-10"
+ },
+ "devils--single-target-wizard": {
+  "type": "Devils",
+  "height_cm": 170,
+  "name": "Japanese bound scrivener",
+  "archetype": "Single Target Wizard",
+  "row": "devils-20"
+ },
+ "devils--sniper": {
+  "type": "Devils",
+  "height_cm": 182,
+  "name": "Catkin bound musketeer",
+  "archetype": "Sniper",
+  "row": "devils-8"
+ },
+ "devils--support-mage": {
+  "type": "Devils",
+  "height_cm": 95,
+  "name": "Drum imp",
+  "archetype": "Support Mage",
+  "row": "devils-24"
+ },
+ "devils--thrower": {
+  "type": "Devils",
+  "height_cm": 90,
+  "name": "Coin imp",
+  "archetype": "Thrower",
+  "row": "devils-12"
+ },
+ "devils--witch": {
+  "type": "Devils",
+  "height_cm": 172,
+  "name": "Roman bound hedge-witch",
+  "archetype": "Witch",
+  "row": "devils-26"
+ },
+ "dragon-throne--alchemist": {
+  "type": "Dragon Throne",
+  "height_cm": 194,
+  "name": "Crucible-thrower",
+  "archetype": "Alchemist",
+  "row": "dragon-throne-14"
+ },
+ "dragon-throne--animal-master": {
+  "type": "Dragon Throne",
+  "height_cm": 194,
+  "name": "Pangolin-goad warden",
+  "archetype": "Animal Master",
+  "row": "dragon-throne-30"
+ },
+ "dragon-throne--area-damage-wizard": {
+  "type": "Dragon Throne",
+  "height_cm": 178,
+  "name": "Brazier priestess",
+  "archetype": "Area Damage Wizard",
+  "row": "dragon-throne-18"
+ },
+ "dragon-throne--balanced-fighter": {
+  "type": "Dragon Throne",
+  "height_cm": 194,
+  "name": "Khopesh warden",
+  "archetype": "Balanced Fighter",
+  "row": "dragon-throne-6"
+ },
+ "dragon-throne--frontline-mage": {
+  "type": "Dragon Throne",
+  "height_cm": 198,
+  "name": "Falchion forge-knight",
+  "archetype": "Frontline Mage",
+  "row": "dragon-throne-22"
+ },
+ "dragon-throne--guardian": {
+  "type": "Dragon Throne",
+  "height_cm": 196,
+  "name": "Scale-shield warden",
+  "archetype": "Guardian",
+  "row": "dragon-throne-0"
+ },
+ "dragon-throne--heavyweight": {
+  "type": "Dragon Throne",
+  "height_cm": 196,
+  "name": "Sledge-smith",
+  "archetype": "Heavyweight",
+  "row": "dragon-throne-2"
+ },
+ "dragon-throne--hexer": {
+  "type": "Dragon Throne",
+  "height_cm": 174,
+  "name": "Scale-weighing appraiser",
+  "archetype": "Hexer",
+  "row": "dragon-throne-16"
+ },
+ "dragon-throne--paladin": {
+  "type": "Dragon Throne",
+  "height_cm": 180,
+  "name": "Ember-shield priestess",
+  "archetype": "Paladin",
+  "row": "dragon-throne-28"
+ },
+ "dragon-throne--rogue": {
+  "type": "Dragon Throne",
+  "height_cm": 176,
+  "name": "Katar vault-knife",
+  "archetype": "Rogue",
+  "row": "dragon-throne-4"
+ },
+ "dragon-throne--shooter": {
+  "type": "Dragon Throne",
+  "height_cm": 192,
+  "name": "Bolt-gauntlet smith",
+  "archetype": "Shooter",
+  "row": "dragon-throne-10"
+ },
+ "dragon-throne--single-target-wizard": {
+  "type": "Dragon Throne",
+  "height_cm": 192,
+  "name": "Ember-rod priest",
+  "archetype": "Single Target Wizard",
+  "row": "dragon-throne-20"
+ },
+ "dragon-throne--sniper": {
+  "type": "Dragon Throne",
+  "height_cm": 176,
+  "name": "Iron-bow vault sentry",
+  "archetype": "Sniper",
+  "row": "dragon-throne-8"
+ },
+ "dragon-throne--support-mage": {
+  "type": "Dragon Throne",
+  "height_cm": 174,
+  "name": "Singing-bowl priestess",
+  "archetype": "Support Mage",
+  "row": "dragon-throne-24"
+ },
+ "dragon-throne--thrower": {
+  "type": "Dragon Throne",
+  "height_cm": 178,
+  "name": "Hammer-hurler",
+  "archetype": "Thrower",
+  "row": "dragon-throne-12"
+ },
+ "dragon-throne--witch": {
+  "type": "Dragon Throne",
+  "height_cm": 172,
+  "name": "Hourglass appraiser",
+  "archetype": "Witch",
+  "row": "dragon-throne-26"
+ },
+ "eastern-empire--alchemist": {
+  "type": "Eastern Empire",
+  "height_cm": 164,
+  "name": "Powder-gourd alchemist",
+  "archetype": "Alchemist",
+  "row": "eastern-empire-14"
+ },
+ "eastern-empire--animal-master": {
+  "type": "Eastern Empire",
+  "height_cm": 176,
+  "name": "Centipede keeper",
+  "archetype": "Animal Master",
+  "row": "eastern-empire-30"
+ },
+ "eastern-empire--area-damage-wizard": {
+  "type": "Eastern Empire",
+  "height_cm": 178,
+  "name": "Lantern-pole sorcerer",
+  "archetype": "Area Damage Wizard",
+  "row": "eastern-empire-18"
+ },
+ "eastern-empire--balanced-fighter": {
+  "type": "Eastern Empire",
+  "height_cm": 168,
+  "name": "Korean sword officer",
+  "archetype": "Balanced Fighter",
+  "row": "eastern-empire-6"
+ },
+ "eastern-empire--frontline-mage": {
+  "type": "Eastern Empire",
+  "height_cm": 178,
+  "name": "Iron-staff adept",
+  "archetype": "Frontline Mage",
+  "row": "eastern-empire-22"
+ },
+ "eastern-empire--guardian": {
+  "type": "Eastern Empire",
+  "height_cm": 180,
+  "name": "Rattan-shield guardsman",
+  "archetype": "Guardian",
+  "row": "eastern-empire-0"
+ },
+ "eastern-empire--heavyweight": {
+  "type": "Eastern Empire",
+  "height_cm": 182,
+  "name": "Nodachi palace guard",
+  "archetype": "Heavyweight",
+  "row": "eastern-empire-2"
+ },
+ "eastern-empire--hexer": {
+  "type": "Eastern Empire",
+  "height_cm": 168,
+  "name": "Ink-brush sorceress",
+  "archetype": "Hexer",
+  "row": "eastern-empire-16"
+ },
+ "eastern-empire--paladin": {
+  "type": "Eastern Empire",
+  "height_cm": 180,
+  "name": "Halberd shield-guard",
+  "archetype": "Paladin",
+  "row": "eastern-empire-28"
+ },
+ "eastern-empire--rogue": {
+  "type": "Eastern Empire",
+  "height_cm": 166,
+  "name": "Hook-sword shadow",
+  "archetype": "Rogue",
+  "row": "eastern-empire-4"
+ },
+ "eastern-empire--shooter": {
+  "type": "Eastern Empire",
+  "height_cm": 176,
+  "name": "Rocket-tube gunner",
+  "archetype": "Shooter",
+  "row": "eastern-empire-10"
+ },
+ "eastern-empire--single-target-wizard": {
+  "type": "Eastern Empire",
+  "height_cm": 164,
+  "name": "Needle physician",
+  "archetype": "Single Target Wizard",
+  "row": "eastern-empire-20"
+ },
+ "eastern-empire--sniper": {
+  "type": "Eastern Empire",
+  "height_cm": 166,
+  "name": "Matchlock markswoman",
+  "archetype": "Sniper",
+  "row": "eastern-empire-8"
+ },
+ "eastern-empire--support-mage": {
+  "type": "Eastern Empire",
+  "height_cm": 178,
+  "name": "Gong-bearer of the court",
+  "archetype": "Support Mage",
+  "row": "eastern-empire-24"
+ },
+ "eastern-empire--thrower": {
+  "type": "Eastern Empire",
+  "height_cm": 174,
+  "name": "Star-throwing shadow",
+  "archetype": "Thrower",
+  "row": "eastern-empire-12"
+ },
+ "eastern-empire--witch": {
+  "type": "Eastern Empire",
+  "height_cm": 166,
+  "name": "Fox-mask court lady",
+  "archetype": "Witch",
+  "row": "eastern-empire-26"
+ },
+ "elven-woods--alchemist": {
+  "type": "Elven Woods",
+  "height_cm": 182,
+  "name": "Acorn-bomb druid",
+  "archetype": "Alchemist",
+  "row": "elven-woods-14"
+ },
+ "elven-woods--animal-master": {
+  "type": "Elven Woods",
+  "height_cm": 170,
+  "name": "Owl-caller",
+  "archetype": "Animal Master",
+  "row": "elven-woods-30"
+ },
+ "elven-woods--area-damage-wizard": {
+  "type": "Elven Woods",
+  "height_cm": 188,
+  "name": "Storm-leaf druid",
+  "archetype": "Area Damage Wizard",
+  "row": "elven-woods-18"
+ },
+ "elven-woods--balanced-fighter": {
+  "type": "Elven Woods",
+  "height_cm": 186,
+  "name": "Leaf-sword warden",
+  "archetype": "Balanced Fighter",
+  "row": "elven-woods-6"
+ },
+ "elven-woods--frontline-mage": {
+  "type": "Elven Woods",
+  "height_cm": 174,
+  "name": "Moon-glaive warden",
+  "archetype": "Frontline Mage",
+  "row": "elven-woods-22"
+ },
+ "elven-woods--guardian": {
+  "type": "Elven Woods",
+  "height_cm": 192,
+  "name": "Root-gate warden",
+  "archetype": "Guardian",
+  "row": "elven-woods-0"
+ },
+ "elven-woods--heavyweight": {
+  "type": "Elven Woods",
+  "height_cm": 196,
+  "name": "Silver-bardiche warden",
+  "archetype": "Heavyweight",
+  "row": "elven-woods-2"
+ },
+ "elven-woods--hexer": {
+  "type": "Elven Woods",
+  "height_cm": 174,
+  "name": "Fate-weaver emissary",
+  "archetype": "Hexer",
+  "row": "elven-woods-16"
+ },
+ "elven-woods--paladin": {
+  "type": "Elven Woods",
+  "height_cm": 190,
+  "name": "Leaf-shield knight",
+  "archetype": "Paladin",
+  "row": "elven-woods-28"
+ },
+ "elven-woods--rogue": {
+  "type": "Elven Woods",
+  "height_cm": 172,
+  "name": "Leaf-blade dancer",
+  "archetype": "Rogue",
+  "row": "elven-woods-4"
+ },
+ "elven-woods--shooter": {
+  "type": "Elven Woods",
+  "height_cm": 186,
+  "name": "Three-arrow skirmisher",
+  "archetype": "Shooter",
+  "row": "elven-woods-10"
+ },
+ "elven-woods--single-target-wizard": {
+  "type": "Elven Woods",
+  "height_cm": 170,
+  "name": "Glass-leaf wandbearer",
+  "archetype": "Single Target Wizard",
+  "row": "elven-woods-20"
+ },
+ "elven-woods--sniper": {
+  "type": "Elven Woods",
+  "height_cm": 176,
+  "name": "Birch-bow warden",
+  "archetype": "Sniper",
+  "row": "elven-woods-8"
+ },
+ "elven-woods--support-mage": {
+  "type": "Elven Woods",
+  "height_cm": 172,
+  "name": "Silver-harp sage",
+  "archetype": "Support Mage",
+  "row": "elven-woods-24"
+ },
+ "elven-woods--thrower": {
+  "type": "Elven Woods",
+  "height_cm": 170,
+  "name": "Silver-leaf emissary",
+  "archetype": "Thrower",
+  "row": "elven-woods-12"
+ },
+ "elven-woods--witch": {
+  "type": "Elven Woods",
+  "height_cm": 172,
+  "name": "Mistletoe witch",
+  "archetype": "Witch",
+  "row": "elven-woods-26"
+ },
+ "golems--alchemist": {
+  "type": "Golems",
+  "height_cm": 90,
+  "name": "Flask homunculus",
+  "archetype": "Alchemist",
+  "row": "golems-14"
+ },
+ "golems--animal-master": {
+  "type": "Golems",
+  "height_cm": 195,
+  "name": "Orc boar-binder",
+  "archetype": "Animal Master",
+  "row": "golems-30"
+ },
+ "golems--area-damage-wizard": {
+  "type": "Golems",
+  "height_cm": 205,
+  "name": "Rune-chest golem",
+  "archetype": "Area Damage Wizard",
+  "row": "golems-18"
+ },
+ "golems--balanced-fighter": {
+  "type": "Golems",
+  "height_cm": 190,
+  "name": "Terracotta soldier",
+  "archetype": "Balanced Fighter",
+  "row": "golems-6"
+ },
+ "golems--frontline-mage": {
+  "type": "Golems",
+  "height_cm": 215,
+  "name": "Bolt-fisted flesh golem",
+  "archetype": "Frontline Mage",
+  "row": "golems-22"
+ },
+ "golems--guardian": {
+  "type": "Golems",
+  "height_cm": 215,
+  "name": "Clay wall golem",
+  "archetype": "Guardian",
+  "row": "golems-0"
+ },
+ "golems--heavyweight": {
+  "type": "Golems",
+  "height_cm": 225,
+  "name": "Flesh hulk",
+  "archetype": "Heavyweight",
+  "row": "golems-2"
+ },
+ "golems--hexer": {
+  "type": "Golems",
+  "height_cm": 186,
+  "name": "Desert seal-binder",
+  "archetype": "Hexer",
+  "row": "golems-16"
+ },
+ "golems--paladin": {
+  "type": "Golems",
+  "height_cm": 200,
+  "name": "Clay temple guard",
+  "archetype": "Paladin",
+  "row": "golems-28"
+ },
+ "golems--rogue": {
+  "type": "Golems",
+  "height_cm": 95,
+  "name": "Scalpel homunculus",
+  "archetype": "Rogue",
+  "row": "golems-4"
+ },
+ "golems--shooter": {
+  "type": "Golems",
+  "height_cm": 180,
+  "name": "Clay slinger",
+  "archetype": "Shooter",
+  "row": "golems-10"
+ },
+ "golems--single-target-wizard": {
+  "type": "Golems",
+  "height_cm": 172,
+  "name": "Chinese chisel-binder",
+  "archetype": "Single Target Wizard",
+  "row": "golems-20"
+ },
+ "golems--sniper": {
+  "type": "Golems",
+  "height_cm": 200,
+  "name": "Staff-sling golem",
+  "archetype": "Sniper",
+  "row": "golems-8"
+ },
+ "golems--support-mage": {
+  "type": "Golems",
+  "height_cm": 190,
+  "name": "Drum-belly golem",
+  "archetype": "Support Mage",
+  "row": "golems-24"
+ },
+ "golems--thrower": {
+  "type": "Golems",
+  "height_cm": 205,
+  "name": "Clod-hurler",
+  "archetype": "Thrower",
+  "row": "golems-12"
+ },
+ "golems--witch": {
+  "type": "Golems",
+  "height_cm": 92,
+  "name": "Candle homunculus",
+  "archetype": "Witch",
+  "row": "golems-26"
+ },
+ "northern-jarldom--alchemist": {
+  "type": "Northern Jarldom",
+  "height_cm": 170,
+  "name": "Seal-oil firepot thrower",
+  "archetype": "Alchemist",
+  "row": "northern-jarldom-14"
+ },
+ "northern-jarldom--animal-master": {
+  "type": "Northern Jarldom",
+  "height_cm": 186,
+  "name": "Wolverine warden",
+  "archetype": "Animal Master",
+  "row": "northern-jarldom-30"
+ },
+ "northern-jarldom--area-damage-wizard": {
+  "type": "Northern Jarldom",
+  "height_cm": 186,
+  "name": "Rune-chain carver",
+  "archetype": "Area Damage Wizard",
+  "row": "northern-jarldom-18"
+ },
+ "northern-jarldom--balanced-fighter": {
+  "type": "Northern Jarldom",
+  "height_cm": 174,
+  "name": "Shieldmaiden swordswoman",
+  "archetype": "Balanced Fighter",
+  "row": "northern-jarldom-6"
+ },
+ "northern-jarldom--frontline-mage": {
+  "type": "Northern Jarldom",
+  "height_cm": 189,
+  "name": "Rune-axe huscarl",
+  "archetype": "Frontline Mage",
+  "row": "northern-jarldom-22"
+ },
+ "northern-jarldom--guardian": {
+  "type": "Northern Jarldom",
+  "height_cm": 188,
+  "name": "Hall huscarl",
+  "archetype": "Guardian",
+  "row": "northern-jarldom-0"
+ },
+ "northern-jarldom--heavyweight": {
+  "type": "Northern Jarldom",
+  "height_cm": 180,
+  "name": "Dane-axe shieldmaiden",
+  "archetype": "Heavyweight",
+  "row": "northern-jarldom-2"
+ },
+ "northern-jarldom--hexer": {
+  "type": "Northern Jarldom",
+  "height_cm": 176,
+  "name": "Bone-casting seeress",
+  "archetype": "Hexer",
+  "row": "northern-jarldom-16"
+ },
+ "northern-jarldom--paladin": {
+  "type": "Northern Jarldom",
+  "height_cm": 176,
+  "name": "Oath-sworn shieldmaiden",
+  "archetype": "Paladin",
+  "row": "northern-jarldom-28"
+ },
+ "northern-jarldom--rogue": {
+  "type": "Northern Jarldom",
+  "height_cm": 184,
+  "name": "Seax raider",
+  "archetype": "Rogue",
+  "row": "northern-jarldom-4"
+ },
+ "northern-jarldom--shooter": {
+  "type": "Northern Jarldom",
+  "height_cm": 183,
+  "name": "Horn-bow beast-warden",
+  "archetype": "Shooter",
+  "row": "northern-jarldom-10"
+ },
+ "northern-jarldom--single-target-wizard": {
+  "type": "Northern Jarldom",
+  "height_cm": 185,
+  "name": "Rune-spear caller",
+  "archetype": "Single Target Wizard",
+  "row": "northern-jarldom-20"
+ },
+ "northern-jarldom--sniper": {
+  "type": "Northern Jarldom",
+  "height_cm": 172,
+  "name": "Sea-wall arbalester",
+  "archetype": "Sniper",
+  "row": "northern-jarldom-8"
+ },
+ "northern-jarldom--support-mage": {
+  "type": "Northern Jarldom",
+  "height_cm": 184,
+  "name": "Lur-horn skald",
+  "archetype": "Support Mage",
+  "row": "northern-jarldom-24"
+ },
+ "northern-jarldom--thrower": {
+  "type": "Northern Jarldom",
+  "height_cm": 186,
+  "name": "Harpoon raider",
+  "archetype": "Thrower",
+  "row": "northern-jarldom-12"
+ },
+ "northern-jarldom--witch": {
+  "type": "Northern Jarldom",
+  "height_cm": 172,
+  "name": "Raven-skull hag",
+  "archetype": "Witch",
+  "row": "northern-jarldom-26"
+ },
+ "orc-horde--alchemist": {
+  "type": "Orc Horde",
+  "height_cm": 192,
+  "name": "Blasting sapper",
+  "archetype": "Alchemist",
+  "row": "orc-horde-14"
+ },
+ "orc-horde--animal-master": {
+  "type": "Orc Horde",
+  "height_cm": 176,
+  "name": "Vulture-keeper",
+  "archetype": "Animal Master",
+  "row": "orc-horde-30"
+ },
+ "orc-horde--area-damage-wizard": {
+  "type": "Orc Horde",
+  "height_cm": 176,
+  "name": "Crystal-sapper",
+  "archetype": "Area Damage Wizard",
+  "row": "orc-horde-18"
+ },
+ "orc-horde--balanced-fighter": {
+  "type": "Orc Horde",
+  "height_cm": 192,
+  "name": "Bearded-axe raider",
+  "archetype": "Balanced Fighter",
+  "row": "orc-horde-6"
+ },
+ "orc-horde--frontline-mage": {
+  "type": "Orc Horde",
+  "height_cm": 198,
+  "name": "Barb-spear raider",
+  "archetype": "Frontline Mage",
+  "row": "orc-horde-22"
+ },
+ "orc-horde--guardian": {
+  "type": "Orc Horde",
+  "height_cm": 196,
+  "name": "Cart-shield sapper",
+  "archetype": "Guardian",
+  "row": "orc-horde-0"
+ },
+ "orc-horde--heavyweight": {
+  "type": "Orc Horde",
+  "height_cm": 194,
+  "name": "Pick-bruiser",
+  "archetype": "Heavyweight",
+  "row": "orc-horde-2"
+ },
+ "orc-horde--hexer": {
+  "type": "Orc Horde",
+  "height_cm": 180,
+  "name": "Scar-ink shaman",
+  "archetype": "Hexer",
+  "row": "orc-horde-16"
+ },
+ "orc-horde--paladin": {
+  "type": "Orc Horde",
+  "height_cm": 192,
+  "name": "Tusk-oath guard",
+  "archetype": "Paladin",
+  "row": "orc-horde-28"
+ },
+ "orc-horde--rogue": {
+  "type": "Orc Horde",
+  "height_cm": 178,
+  "name": "Twin-hatchet raider",
+  "archetype": "Rogue",
+  "row": "orc-horde-4"
+ },
+ "orc-horde--shooter": {
+  "type": "Orc Horde",
+  "height_cm": 190,
+  "name": "Nail-gun raider",
+  "archetype": "Shooter",
+  "row": "orc-horde-10"
+ },
+ "orc-horde--single-target-wizard": {
+  "type": "Orc Horde",
+  "height_cm": 192,
+  "name": "Goad-pointer taker",
+  "archetype": "Single Target Wizard",
+  "row": "orc-horde-20"
+ },
+ "orc-horde--sniper": {
+  "type": "Orc Horde",
+  "height_cm": 180,
+  "name": "Hook-arrow archer",
+  "archetype": "Sniper",
+  "row": "orc-horde-8"
+ },
+ "orc-horde--support-mage": {
+  "type": "Orc Horde",
+  "height_cm": 182,
+  "name": "Kettle-drummer",
+  "archetype": "Support Mage",
+  "row": "orc-horde-24"
+ },
+ "orc-horde--thrower": {
+  "type": "Orc Horde",
+  "height_cm": 180,
+  "name": "Francisca thrower",
+  "archetype": "Thrower",
+  "row": "orc-horde-12"
+ },
+ "orc-horde--witch": {
+  "type": "Orc Horde",
+  "height_cm": 176,
+  "name": "Crow-cage witch",
+  "archetype": "Witch",
+  "row": "orc-horde-26"
+ },
+ "southern-isles--alchemist": {
+  "type": "Southern Isles",
+  "height_cm": 178,
+  "name": "Coconut-bomb cook",
+  "archetype": "Alchemist",
+  "row": "southern-isles-14"
+ },
+ "southern-isles--animal-master": {
+  "type": "Southern Isles",
+  "height_cm": 168,
+  "name": "Cassowary keeper",
+  "archetype": "Animal Master",
+  "row": "southern-isles-30"
+ },
+ "southern-isles--area-damage-wizard": {
+  "type": "Southern Isles",
+  "height_cm": 182,
+  "name": "Rain-stick caller",
+  "archetype": "Area Damage Wizard",
+  "row": "southern-isles-18"
+ },
+ "southern-isles--balanced-fighter": {
+  "type": "Southern Isles",
+  "height_cm": 182,
+  "name": "Sun-guard swordsman",
+  "archetype": "Balanced Fighter",
+  "row": "southern-isles-6"
+ },
+ "southern-isles--frontline-mage": {
+  "type": "Southern Isles",
+  "height_cm": 182,
+  "name": "Coral-kampilan boarder",
+  "archetype": "Frontline Mage",
+  "row": "southern-isles-22"
+ },
+ "southern-isles--guardian": {
+  "type": "Southern Isles",
+  "height_cm": 184,
+  "name": "Harbour spear-guard",
+  "archetype": "Guardian",
+  "row": "southern-isles-0"
+ },
+ "southern-isles--heavyweight": {
+  "type": "Southern Isles",
+  "height_cm": 182,
+  "name": "Capstan-bar brawler",
+  "archetype": "Heavyweight",
+  "row": "southern-isles-2"
+ },
+ "southern-isles--hexer": {
+  "type": "Southern Isles",
+  "height_cm": 168,
+  "name": "Cowrie-rattle tide caller",
+  "archetype": "Hexer",
+  "row": "southern-isles-16"
+ },
+ "southern-isles--paladin": {
+  "type": "Southern Isles",
+  "height_cm": 182,
+  "name": "Sun-shield guard",
+  "archetype": "Paladin",
+  "row": "southern-isles-28"
+ },
+ "southern-isles--rogue": {
+  "type": "Southern Isles",
+  "height_cm": 168,
+  "name": "Twin-cutlass corsair",
+  "archetype": "Rogue",
+  "row": "southern-isles-4"
+ },
+ "southern-isles--shooter": {
+  "type": "Southern Isles",
+  "height_cm": 180,
+  "name": "Blunderbuss powder-maker",
+  "archetype": "Shooter",
+  "row": "southern-isles-10"
+ },
+ "southern-isles--single-target-wizard": {
+  "type": "Southern Isles",
+  "height_cm": 170,
+  "name": "Spyglass tide caller",
+  "archetype": "Single Target Wizard",
+  "row": "southern-isles-20"
+ },
+ "southern-isles--sniper": {
+  "type": "Southern Isles",
+  "height_cm": 180,
+  "name": "Pearl-stock musketeer",
+  "archetype": "Sniper",
+  "row": "southern-isles-8"
+ },
+ "southern-isles--support-mage": {
+  "type": "Southern Isles",
+  "height_cm": 178,
+  "name": "Ship's bell-ringer",
+  "archetype": "Support Mage",
+  "row": "southern-isles-24"
+ },
+ "southern-isles--thrower": {
+  "type": "Southern Isles",
+  "height_cm": 170,
+  "name": "Shark-tooth stick thrower",
+  "archetype": "Thrower",
+  "row": "southern-isles-12"
+ },
+ "southern-isles--witch": {
+  "type": "Southern Isles",
+  "height_cm": 170,
+  "name": "Shark-jaw witch",
+  "archetype": "Witch",
+  "row": "southern-isles-26"
+ },
+ "western-kingdom--alchemist": {
+  "type": "Western Kingdom",
+  "height_cm": 180,
+  "name": "Court fire-alchemist",
+  "archetype": "Alchemist",
+  "row": "western-kingdom-14"
+ },
+ "western-kingdom--animal-master": {
+  "type": "Western Kingdom",
+  "height_cm": 172,
+  "name": "Leopard-keeper of the royal hunt",
+  "archetype": "Animal Master",
+  "row": "western-kingdom-30"
+ },
+ "western-kingdom--area-damage-wizard": {
+  "type": "Western Kingdom",
+  "height_cm": 182,
+  "name": "Hourglass magister",
+  "archetype": "Area Damage Wizard",
+  "row": "western-kingdom-18"
+ },
+ "western-kingdom--balanced-fighter": {
+  "type": "Western Kingdom",
+  "height_cm": 186,
+  "name": "Tourney knight",
+  "archetype": "Balanced Fighter",
+  "row": "western-kingdom-6"
+ },
+ "western-kingdom--frontline-mage": {
+  "type": "Western Kingdom",
+  "height_cm": 176,
+  "name": "Sapphire-blade knight",
+  "archetype": "Frontline Mage",
+  "row": "western-kingdom-22"
+ },
+ "western-kingdom--guardian": {
+  "type": "Western Kingdom",
+  "height_cm": 186,
+  "name": "Pavise man-at-arms",
+  "archetype": "Guardian",
+  "row": "western-kingdom-0"
+ },
+ "western-kingdom--heavyweight": {
+  "type": "Western Kingdom",
+  "height_cm": 188,
+  "name": "Greatsword man-at-arms",
+  "archetype": "Heavyweight",
+  "row": "western-kingdom-2"
+ },
+ "western-kingdom--hexer": {
+  "type": "Western Kingdom",
+  "height_cm": 172,
+  "name": "Card-reading courtesan",
+  "archetype": "Hexer",
+  "row": "western-kingdom-16"
+ },
+ "western-kingdom--paladin": {
+  "type": "Western Kingdom",
+  "height_cm": 188,
+  "name": "Lion-shield knight",
+  "archetype": "Paladin",
+  "row": "western-kingdom-28"
+ },
+ "western-kingdom--rogue": {
+  "type": "Western Kingdom",
+  "height_cm": 168,
+  "name": "Court hairpin assassin",
+  "archetype": "Rogue",
+  "row": "western-kingdom-4"
+ },
+ "western-kingdom--shooter": {
+  "type": "Western Kingdom",
+  "height_cm": 180,
+  "name": "Stonebow sergeant",
+  "archetype": "Shooter",
+  "row": "western-kingdom-10"
+ },
+ "western-kingdom--single-target-wizard": {
+  "type": "Western Kingdom",
+  "height_cm": 182,
+  "name": "Signet-ring mage",
+  "archetype": "Single Target Wizard",
+  "row": "western-kingdom-20"
+ },
+ "western-kingdom--sniper": {
+  "type": "Western Kingdom",
+  "height_cm": 188,
+  "name": "Yeoman longbowman",
+  "archetype": "Sniper",
+  "row": "western-kingdom-8"
+ },
+ "western-kingdom--support-mage": {
+  "type": "Western Kingdom",
+  "height_cm": 182,
+  "name": "Trumpet herald",
+  "archetype": "Support Mage",
+  "row": "western-kingdom-24"
+ },
+ "western-kingdom--thrower": {
+  "type": "Western Kingdom",
+  "height_cm": 170,
+  "name": "Knife-throwing lady-in-waiting",
+  "archetype": "Thrower",
+  "row": "western-kingdom-12"
+ },
+ "western-kingdom--witch": {
+  "type": "Western Kingdom",
+  "height_cm": 168,
+  "name": "Pomander poisoner",
+  "archetype": "Witch",
+  "row": "western-kingdom-26"
+ },
+ "wolfkin-tribes--alchemist": {
+  "type": "Wolfkin Tribes",
+  "height_cm": 170,
+  "name": "Nightshade flask witch",
+  "archetype": "Alchemist",
+  "row": "wolfkin-tribes-14"
+ },
+ "wolfkin-tribes--animal-master": {
+  "type": "Wolfkin Tribes",
+  "height_cm": 170,
+  "name": "Lynx-keeper huntress",
+  "archetype": "Animal Master",
+  "row": "wolfkin-tribes-30"
+ },
+ "wolfkin-tribes--area-damage-wizard": {
+  "type": "Wolfkin Tribes",
+  "height_cm": 190,
+  "name": "Bone-chime howler",
+  "archetype": "Area Damage Wizard",
+  "row": "wolfkin-tribes-18"
+ },
+ "wolfkin-tribes--balanced-fighter": {
+  "type": "Wolfkin Tribes",
+  "height_cm": 174,
+  "name": "Flint-spear warrior woman",
+  "archetype": "Balanced Fighter",
+  "row": "wolfkin-tribes-6"
+ },
+ "wolfkin-tribes--frontline-mage": {
+  "type": "Wolfkin Tribes",
+  "height_cm": 194,
+  "name": "Moon-claw berserker",
+  "archetype": "Frontline Mage",
+  "row": "wolfkin-tribes-22"
+ },
+ "wolfkin-tribes--guardian": {
+  "type": "Wolfkin Tribes",
+  "height_cm": 192,
+  "name": "Log-shield pack warrior",
+  "archetype": "Guardian",
+  "row": "wolfkin-tribes-0"
+ },
+ "wolfkin-tribes--heavyweight": {
+  "type": "Wolfkin Tribes",
+  "height_cm": 194,
+  "name": "Flint-club bruiser",
+  "archetype": "Heavyweight",
+  "row": "wolfkin-tribes-2"
+ },
+ "wolfkin-tribes--hexer": {
+  "type": "Wolfkin Tribes",
+  "height_cm": 176,
+  "name": "Skull-reading bone witch",
+  "archetype": "Hexer",
+  "row": "wolfkin-tribes-16"
+ },
+ "wolfkin-tribes--paladin": {
+  "type": "Wolfkin Tribes",
+  "height_cm": 192,
+  "name": "Bear-shield warrior",
+  "archetype": "Paladin",
+  "row": "wolfkin-tribes-28"
+ },
+ "wolfkin-tribes--rogue": {
+  "type": "Wolfkin Tribes",
+  "height_cm": 172,
+  "name": "Antler-knife huntress",
+  "archetype": "Rogue",
+  "row": "wolfkin-tribes-4"
+ },
+ "wolfkin-tribes--shooter": {
+  "type": "Wolfkin Tribes",
+  "height_cm": 170,
+  "name": "Shackle-wrist raider",
+  "archetype": "Shooter",
+  "row": "wolfkin-tribes-10"
+ },
+ "wolfkin-tribes--single-target-wizard": {
+  "type": "Wolfkin Tribes",
+  "height_cm": 170,
+  "name": "Fang-wand witch",
+  "archetype": "Single Target Wizard",
+  "row": "wolfkin-tribes-20"
+ },
+ "wolfkin-tribes--sniper": {
+  "type": "Wolfkin Tribes",
+  "height_cm": 190,
+  "name": "Ridge tracker",
+  "archetype": "Sniper",
+  "row": "wolfkin-tribes-8"
+ },
+ "wolfkin-tribes--support-mage": {
+  "type": "Wolfkin Tribes",
+  "height_cm": 188,
+  "name": "Hoof-rattle singer",
+  "archetype": "Support Mage",
+  "row": "wolfkin-tribes-24"
+ },
+ "wolfkin-tribes--thrower": {
+  "type": "Wolfkin Tribes",
+  "height_cm": 188,
+  "name": "Flint-hatchet outcast",
+  "archetype": "Thrower",
+  "row": "wolfkin-tribes-12"
+ },
+ "wolfkin-tribes--witch": {
+  "type": "Wolfkin Tribes",
+  "height_cm": 172,
+  "name": "Hair-cord curse witch",
+  "archetype": "Witch",
+  "row": "wolfkin-tribes-26"
+ },
+ "zombies--alchemist": {
+  "type": "Zombies",
+  "height_cm": 172,
+  "name": "Slavic rot-brewer",
+  "archetype": "Alchemist",
+  "row": "zombies-14"
+ },
+ "zombies--animal-master": {
+  "type": "Zombies",
+  "height_cm": 190,
+  "name": "Bear-chain dead",
+  "archetype": "Animal Master",
+  "row": "zombies-30"
+ },
+ "zombies--area-damage-wizard": {
+  "type": "Zombies",
+  "height_cm": 198,
+  "name": "Splitting bloat",
+  "archetype": "Area Damage Wizard",
+  "row": "zombies-18"
+ },
+ "zombies--balanced-fighter": {
+  "type": "Zombies",
+  "height_cm": 184,
+  "name": "Plague-town watchman",
+  "archetype": "Balanced Fighter",
+  "row": "zombies-6"
+ },
+ "zombies--frontline-mage": {
+  "type": "Zombies",
+  "height_cm": 188,
+  "name": "Grave-spade dead",
+  "archetype": "Frontline Mage",
+  "row": "zombies-22"
+ },
+ "zombies--guardian": {
+  "type": "Zombies",
+  "height_cm": 192,
+  "name": "Coffin-lid shambler",
+  "archetype": "Guardian",
+  "row": "zombies-0"
+ },
+ "zombies--heavyweight": {
+  "type": "Zombies",
+  "height_cm": 235,
+  "name": "Anvil-chain bloat",
+  "archetype": "Heavyweight",
+  "row": "zombies-2"
+ },
+ "zombies--hexer": {
+  "type": "Zombies",
+  "height_cm": 182,
+  "name": "European hand-of-glory caller",
+  "archetype": "Hexer",
+  "row": "zombies-16"
+ },
+ "zombies--paladin": {
+  "type": "Zombies",
+  "height_cm": 190,
+  "name": "Risen sworn knight",
+  "archetype": "Paladin",
+  "row": "zombies-28"
+ },
+ "zombies--rogue": {
+  "type": "Zombies",
+  "height_cm": 178,
+  "name": "Ghoul",
+  "archetype": "Rogue",
+  "row": "zombies-4"
+ },
+ "zombies--shooter": {
+  "type": "Zombies",
+  "height_cm": 105,
+  "name": "Bloatling",
+  "archetype": "Shooter",
+  "row": "zombies-10"
+ },
+ "zombies--single-target-wizard": {
+  "type": "Zombies",
+  "height_cm": 178,
+  "name": "Elf fungus-staff caller",
+  "archetype": "Single Target Wizard",
+  "row": "zombies-20"
+ },
+ "zombies--sniper": {
+  "type": "Zombies",
+  "height_cm": 182,
+  "name": "Risen poacher",
+  "archetype": "Sniper",
+  "row": "zombies-8"
+ },
+ "zombies--support-mage": {
+  "type": "Zombies",
+  "height_cm": 180,
+  "name": "Death-cart bell-ringer",
+  "archetype": "Support Mage",
+  "row": "zombies-24"
+ },
+ "zombies--thrower": {
+  "type": "Zombies",
+  "height_cm": 186,
+  "name": "Hatchet dead",
+  "archetype": "Thrower",
+  "row": "zombies-12"
+ },
+ "zombies--witch": {
+  "type": "Zombies",
+  "height_cm": 174,
+  "name": "Wolfkin poppet-maker",
+  "archetype": "Witch",
+  "row": "zombies-26"
+ }
+}

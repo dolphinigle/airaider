@@ -2,10 +2,10 @@
 id: E-0434
 title: The fort's Entrance: a six-tier backdrop over the panorama
 date: 2026-12-02
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Does one six-tier sheet of the fort's gate, cut out with a transparent sky, sit over the hold's panorama as the homecoming's backdrop?
-verdict:
+verdict: "Yes, both ways: the gate-wall backdrop sits over the panorama once its bottom is set under each tier's wall line (Haiku 8), and the standalone gatehouse cuts clean (Haiku 7, a little flatter than the painted fort); both built (D-1225), tier by the ladder (D-1226)"
 decisions: [D-1225]
 commit:
 ---
@@ -58,4 +58,9 @@ The designer (D-1103 point 889) wants the homecoming at the fort's Entrance, wit
 
 ## Verdict
 
+Both Entrance versions work from one sheet each ($0.05 each, direct): the backdrop over the panorama, and the decorative gatehouse right of the hold. Both are in the game for the designer to compare (D-1225). Their tier now comes from the Prestige ladder (D-1226).
+
 ## Next
+
+- The designer picks or keeps both in play. The gatehouse reads flatter than the painted fort (Haiku 5 of 10 for fitting the scene); a style pass if it stays.
+- The homecoming backdrop has not been seen on screen yet.

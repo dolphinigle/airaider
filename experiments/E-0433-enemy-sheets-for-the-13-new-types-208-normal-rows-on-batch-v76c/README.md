@@ -2,12 +2,12 @@
 id: E-0433
 title: Enemy sheets for the 13 new types: 208 normal rows on Batch (v76c)
 date: 2026-12-02
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Do the 13 new enemy types' 208 normal sheets, drawn on E-0431's tested v76c setup on Batch, cut cleanly into the game's frames?
-verdict:
+verdict: "Yes: all 208 sheets drew (no refusals, $3.13 on Batch) and cut into the game on the v76 layout; 134 with all ten frames clear of their cells, 195 scaled by Haiku's head-and-feet read; the corpse reads knocked out more than dead on 149 of 208 (the open question in the handover)"
 decisions: [D-1218, D-1222]
-commit:
+commit: 
 ---
 
 ## Question
@@ -70,6 +70,32 @@ The handover `docs/design/enemy-art.md` (D-1103 points 885, 886): draw the 208 `
 
 ## Result
 
+- **Drawn:** 208 of 208 sheets in 13 batches, no refusals, $3.134 (the handover estimated about $3.15). Every batch landed within its 24-hour window; the last three types (Celestials, Elven Woods, Zombies) took longest in OpenAI's queue.
+- **Cut** (`wire.sh`: `name.py`, then `cut-foe-sheets.py --layout v76`): 208 of 208.
+  - Lines: 206 of 208 matched all nine of the template's lines within 60 px.
+  - Cells: 134 have all ten frames clear of their cells. Touches by frame, in the drawn sheet: cast wind-up, wind-up, cast, corpse and battle cry about 12-19 each.
+  - Rows: the model drew them unequal on most sheets (row heights such as 352 / 315 / 341). The cutter follows the drawn lines, so this costs nothing.
+  - A drawn border or extra row line on 27 sheets: read as line, not figure.
+- **The height read:** 195 of 208 sheets are Haiku's (up to three asks); 13 fall back to the idle's alpha box. Their px per cm runs 1.16 to 2.95: small creatures are drawn large and scaled down.
+- **The canvases, widened:** on the first cut, 59 of 160 sheets had a frame past the game canvas's left edge (82 of 1,600 frames, median 86 px). The causes were a back swing, a tail or a companion more than 140 cm behind the body on E-0403's canvas (640 / 1280, body on x 320). The v76 canvases are now 960 / 1,600 with the body on x 480; the actor aligns frames by the idle's own ground point, so a sheet's canvas size is its own. After the re-cut: 1 sheet, 1 frame.
+- **Effects reads** (`tools/fx-read.py`, foe3): all 208, about $1.5 in all (the first 160 read twice, once per canvas). Every idle's ground point sits at x 394-528 (median 480).
+- **One Haiku read a sheet** (`sheet-read.py`, $0.36): "no" answers to the layout questions:
+  - rows equal: 166 (true, and harmless, as above);
+  - the corpse clearly dead, two moves: 149. Most say the body lies with its eyes open and reads knocked out. This is the handover's open question (section 7, point 884);
+  - inside its cell: 84;
+  - no effects: 54 (small sparks or bursts painted despite the no-effects line);
+  - on the ground: 36;
+  - one character, one size: 20;
+  - separators only: 8.
+- **A check at game scale:** seven new and old sheets (idle and attack each) laid out by the actor's rule and read by Haiku. All 14 frames whole, feet on one line, no misaligned pair; sizes plausible 7, new against old style 7.
+- **Wired:** `v5/src/web/foe-arch.json` holds 560 entries (352 + 208). The 208 carry `drawnCm`, so the game scales them by the read. The 13 new types now show their own sheets, not their stand-ins' (D-1223).
+- **No results page:** the designer, on the hold art, "no need gallery page, its never rea" (point 899). `page.py` is kept for when one is wanted.
+
 ## Verdict
 
+The v76c setup held at full scale: 208 sheets on Batch at the handover's price, no refusals, every sheet cut and in the game. The cutter's 60 px line match and the checked height read carried the drawn variance. One thing is unsettled: most corpses read knocked out rather than dead (eyes open), as round 3 warned. If it reads wrong in play, the corpse clause is the one line to change and the 208 corpse cells the ones to redraw.
+
 ## Next
+
+- The designer judges the corpse in play (handover section 7).
+- Boss art and the first 22 types' redraw stay open (FT-063).

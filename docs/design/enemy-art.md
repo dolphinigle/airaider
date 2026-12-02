@@ -4,7 +4,7 @@ The build handover for the enemy images on the v76 setup (D-1222). It covers wha
 
 **Status (2026-12-02).**
 - **Tested:** E-0431 ran three rounds of four sheets on the template. The setup below is the one that passed: round 3 drew 40 of 40 frames clear, with no painted effects and every corpse inside its cell.
-- **Next:** the 208 normal sheets of the 13 new types, on Batch.
+- **Done (E-0433, D-1223):** the 208 normal sheets of the 13 new types drawn on Batch ($3.13, no refusals), cut on the v76 layout (canvases 960 / 1,600, body on x 480) and wired into `foe-arch.json`; the engine's 36 types built. Open: section 7.
 - **Not drawn:** no boss art, and no redraw of the first 22 types. Neither is decided.
 
 ## 1. What is drawn
