@@ -78,6 +78,13 @@ Benches and golden checks are slow (E-0199: `bench --quick` is ~2 min, `--full` 
 ## Git (D-0003)
 `main` is the trunk. Stage files by name. Commit prefixes: `decision:` `exp:` `design:` `docs:` `v5:` `tools:`. Checkpoints are annotated tags `v5-<milestone>`. Never commit secrets, `raw/`, saves or logs. Commit when a change is done and checked; don't push unless asked.
 
+**Several clones (D-1103 point 898; in force once the move is done).** Each coder works in its own clone under `~/airaider/`, never two in one folder. The clones meet at one hub, the bare repo `~/airaider/hub.git` on this machine; GitHub (`origin`) is a backup, pushed only when the designer asks.
+- **"sync" or "update" means: bring this clone up to the hub's latest.** When the designer says either word, and at the start of every session, run `node tools/sync.mjs`. It commits any uncommitted work as a WIP first (never stashes or drops it), fetches the hub, rebases this clone's commits onto the hub's `main`, rebuilds the record indexes, reinstalls packages when a lockfile changed, and prints what came in.
+- **Share each change as soon as it is committed:** commit a finished, checked change, then `node tools/sync.mjs --push` (sync, then push to the hub). Work never sits unshared across a break; every session ends pushed.
+- **Conflicts:** generated indexes are rebuilt, never merged by hand; the list files (the D-1103 log, `findings.md`, `future-todo.md`) keep both sides; anything else is resolved by reading both sides. Never force-push the hub or reset away another clone's work.
+- **Work that would break `main` for others** (a large move, a half-built system) goes on a branch pushed to the hub and merges once it passes its checks.
+- Record ids, D-1103 point numbers included, come only from `rec.mjs`, which takes them from the shared counter.
+
 ## Secrets and AI spend
 - **Game AI default: `gpt-6-luna` via API (D-0124, design/ui-ai.md).** The designer also approved explicitly selected `codex-luna` (`gpt-6-luna`) and `codex-sol` (`gpt-6.1-sol`) through Codex/ChatGPT subscription login (D-0336). `OPENAI_API_KEY` lives in `.env` and `~/.airaider/openai.env` (gitignored). Never print or commit it.
 - **Tests, benches and labs never spend the OpenAI key.** Default: AI off (the CLI's default). The CLI's `--ai sonnet|haiku` calls the `claude` CLI directly (on the designer's Claude account; use it only once the designer OKs it); `--ai luna` spends the OpenAI key directly, so only on the designer's word. A Vite you start on 5199 still forwards `/ai/` to the designer's 3212 unless started with `AI_PROXY_PORT=5198`.
