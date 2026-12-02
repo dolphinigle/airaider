@@ -10,9 +10,11 @@ Read D-0389 plus design/requests.md and training.md. Prisoners for preparation/p
 
 ## FT-002 — Achievement-like objectives
 
-**Status:** placement was discussed in D-0364 (superseded by D-0366); recommendation is after v5 · **Reported:** 2026-11-05
+**Status:** for Early Access (D-1103 point 905); placement was discussed in D-0364 (superseded by D-0366) · **Reported:** 2026-11-05
 
 Objectives such as hiring a mercenary could supply extra direction and rewards. Record this broader system for later; the current Prestige ladder/integration proposal is [D-0364](decisions/D-0364-show-prestige-milestones-with-an-opening-motivation-and-cont.md), not approval to build a full achievement system now.
+
+**2026-12-02 (D-1103 point 905):** the designer, verbatim: "pls add a ACHIEVEMENT as todo for the early access". Achievements ship in Early Access. Each one unlocked raises the avatar's Build budget for good (point 904). Which achievements, and how many points each adds, are to design; the Scenarios and Avatar page (docs/design/scenarios-avatar.artifact.html) tracks it.
 
 ## FT-003 — Random weekly events
 
