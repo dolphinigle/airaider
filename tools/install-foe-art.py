@@ -73,7 +73,7 @@ def asset_folder(run):
     return overlay
 
 
-def install(run, wanted, no_ai=False, refresh=False):
+def install(run, wanted, no_ai=False, refresh=False, reviewed_crowding=False):
     jobs = json.loads((run / 'jobs.json').read_text())
     pending = {j['id']: j for j in jobs if j['kind'] == 'sheet' and (run / 'raw' / (j['id'] + '-sheet.png')).exists()}
     if wanted and not set(wanted) <= pending.keys():
@@ -106,7 +106,7 @@ def install(run, wanted, no_ai=False, refresh=False):
             if report['canvas_clip']:
                 raise ValueError(f"{id}: the cut clips {', '.join(report['canvas_clip'])}")
             crowded = crowded_cells(report)
-            if len(crowded) >= 2:
+            if len(crowded) >= 2 and not (reviewed_crowding and report['lines_matched'] == 9):
                 review = run / 'review'
                 review.mkdir(exist_ok=True)
                 (review / report_path.name).write_text(json.dumps({**report, 'crowded': crowded, 'notes': notes}, indent=2) + '\n')
@@ -163,9 +163,12 @@ if __name__ == '__main__':
     parser.add_argument('--run', type=Path, default=ROOT / '.enemy-art-run')
     parser.add_argument('--no-ai', action='store_true', help='use the pixel height when the vision transport is unavailable')
     parser.add_argument('--refresh', action='store_true', help='rebuild a set already installed by this run')
+    parser.add_argument('--reviewed-crowding', action='store_true', help='install explicitly named, visually reviewed crowded cuts')
     parser.add_argument('ids', nargs='*')
     args = parser.parse_args()
+    if args.reviewed_crowding and not args.ids:
+        parser.error('--reviewed-crowding requires explicitly named sets')
     run = args.run.resolve()
     with (run / 'install.lock').open('w') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
-        install(run, args.ids, args.no_ai, args.refresh)
+        install(run, args.ids, args.no_ai, args.refresh, args.reviewed_crowding)

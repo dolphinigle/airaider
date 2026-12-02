@@ -41,6 +41,7 @@ Do A first: boss art is what the game lacks. One pass is about 70 s a splash and
 - **Automatic redraws** (mechanical failures only; point 170 stands for taste):
   - no `out.png`, or a refusal: retry once; if refused again, reword the row plainly as E-0403's `fix-refused.mjs` did;
   - **the pale wash:** a sheet or splash under 10% fully clear pixels (alpha ≤ 8) came back under an opaque pale wash (2 of 7 sheet draws in E-0436). Redraw it, up to twice.
+- For a persistent wash with an intact sprite layout, a transparency-only edit can recover the sheet. Supply the washed sheet as the sole reference and keep the silhouettes and separator lines in place. The Ghost Guardian recovery passed the alpha and cutter checks, then Luna confirmed that the cape and pale wisps survived in the installed frames.
 - **The meter:** every 50 images, read `rate_limits` from the latest rollout. Stop and tell the designer on any `usage_limit_reached` or `rate_limit_reached_type`, or if `used_percent` climbs past 50. E-0436 read 0.0% after 14 images; codex issue #49214 reports a hidden image cap.
 
 ### 0.2 Phase A: bosses
@@ -84,7 +85,7 @@ Do A first: boss art is what the game lacks. One pass is about 70 s a splash and
 - **The system:** E-0398 (README, versions 21-34, `curios/BRIEF.md`, `check.mjs`, `prompts3.mjs`, `bulk.mjs`, `bulk.py`, `bulk-drive.mjs`). Hosts follow E-0404; the data is `v5/src/engine/data/locations.json`, ported by `v5/scripts/port-locations.mjs`. Images go in `/home/irvan/airaider-assets/locations`.
 - **Rules since then:** real transparency, never a magenta sky key (the cutters read alpha); the room's standing floor runs to the image's bottom edge (E-0425).
 - [The coverage matrix](location-coverage.md) lists all 360 cells. [The image plan](location-image-plan.artifact.html) gives art directions for the 130 new sites and two legacy restorations. `node tools/check-location-concepts.mjs` checks the E-0398 placement and variety rules across the new sites. The designer delegated concept and image review to Codex.
-- Generate the queue with `node tools/location-art-plan.mjs`. Sol draws through the built-in image tool. Check wide full-bleed rooms and square curio sheets in the pilot. For rooms, check the walking ground's opacity and composite the sky before the vision read.
+- Generate the queue with `node tools/location-art-plan.mjs`. Sol draws through the built-in image tool. Check wide full-bleed rooms and square curio sheets in the pilot. Give scenes with a view of the sky true alpha at those openings. Draw fully enclosed rooms opaque across the full frame. Check the walking ground's opacity and composite the sky before the vision read.
 - `tools/install-location-art.py` cuts and publishes complete sites. `v5/scripts/port-locations.mjs` activates a founder's ten sites when their art is present and makes it eligible as a secondary host.
 
 ### 0.6 Records

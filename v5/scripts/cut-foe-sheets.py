@@ -219,20 +219,35 @@ def cells_v76(ua, im):
         cells += [(ex[c], y0, ex[c + 1], y1) for c in range(0, len(ex), 2)]
     return cells, rows, lines, d_h, ua.border(cy), LN, AL
 
-def figure_v76(ua, line, alpha):
+def figure_v76(ua, line, alpha, divider_edges):
     figure = ua.figure(line, alpha)
     # Some separators leave a grey strip. Clear it only where an empty row or
     # column separates it from the art within the narrow separator fringe.
     for side in (figure, figure.T, figure.T[::-1]):
         empty = np.flatnonzero(~side[:8].any(1))
         if len(empty): side[:empty[-1]] = False
+    # A neutral antialiased remnant can survive the cyan mask along a divider.
+    # Remove only detached straight components confined to its first two pixels.
+    top, bottom, left, right = divider_edges
+    height, width = figure.shape
+    labels, _ = ndimage.label(figure, structure=np.ones((3, 3)))
+    for label, bounds in enumerate(ndimage.find_objects(labels), 1):
+        ys, xs = bounds
+        tall = ys.stop - ys.start >= 24
+        wide = xs.stop - xs.start >= 24
+        vertical = tall and ((left and xs.stop <= 2) or (right and xs.start >= width - 2))
+        horizontal = wide and ((top and ys.stop <= 2) or (bottom and ys.start >= height - 2))
+        if vertical or horizontal:
+            figure[bounds] &= labels[bounds] != label
     return figure
 
 def cut_v76(slug, sheet, cm, out_dir, reads, pose_lines=None, no_ai=False):
     ua = load_ua(); im = np.asarray(Image.open(sheet).convert('RGBA')); H, W = im.shape[:2]
     cells, rows, lines, d_h, bcy, LN, AL = cells_v76(ua, im); report, meas, figs = [], {}, {}
     for (x0, y0, x1, y1), n in zip(cells, V76_NAMES):
-        c = im[y0:y1, x0:x1]; f = figure_v76(ua, LN[y0:y1, x0:x1], AL[y0:y1, x0:x1]); ys, xs = np.where(f)
+        c = im[y0:y1, x0:x1]
+        f = figure_v76(ua, LN[y0:y1, x0:x1], AL[y0:y1, x0:x1], (y0 > 0, y1 < H, x0 > 0, x1 < W))
+        ys, xs = np.where(f)
         if not len(ys): raise SystemExit(f'{slug}: cell {n} is empty')
         e = ua.edges(f); figs[n] = (c, f)
         meas[n] = {'cell': [int(x0), int(y0), int(x1), int(y1)], 'edges_px': e, 'clear': ua.ok(e), 'feet_gap_px': int(c.shape[0] - 1 - ys.max()),

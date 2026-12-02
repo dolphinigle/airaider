@@ -428,6 +428,12 @@
     "type": "Cultists",
     "cm": 192
   },
+  "cultists--heavyweight--boss": {
+    "type": "Cultists",
+    "cm": 300,
+    "drawnCm": 222,
+    "splash": true
+  },
   "cultists--hexer": {
     "type": "Cultists",
     "cm": 172
@@ -522,13 +528,31 @@
     "type": "Demons",
     "cm": 110
   },
+  "demons--alchemist--boss": {
+    "type": "Demons",
+    "cm": 205,
+    "drawnCm": 205,
+    "splash": true
+  },
   "demons--animal-master": {
     "type": "Demons",
     "cm": 176
   },
+  "demons--animal-master--boss": {
+    "type": "Demons",
+    "cm": 230,
+    "drawnCm": 230,
+    "splash": true
+  },
   "demons--area-damage-wizard": {
     "type": "Demons",
     "cm": 175
+  },
+  "demons--area-damage-wizard--boss": {
+    "type": "Demons",
+    "cm": 290,
+    "drawnCm": 290,
+    "splash": true
   },
   "demons--balanced-fighter": {
     "type": "Demons",
@@ -544,6 +568,12 @@
   "demons--frontline-mage": {
     "type": "Demons",
     "cm": 196
+  },
+  "demons--frontline-mage--boss": {
+    "type": "Demons",
+    "cm": 275,
+    "drawnCm": 275,
+    "splash": true
   },
   "demons--guardian": {
     "type": "Demons",
@@ -570,10 +600,22 @@
     "type": "Demons",
     "cm": 182
   },
+  "demons--hexer--boss": {
+    "type": "Demons",
+    "cm": 230,
+    "drawnCm": 230,
+    "splash": true
+  },
   "demons--paladin": {
     "type": "Demons",
     "cm": 218,
     "scale": 1.09
+  },
+  "demons--paladin--boss": {
+    "type": "Demons",
+    "cm": 265,
+    "drawnCm": 265,
+    "splash": true
   },
   "demons--rogue": {
     "type": "Demons",
@@ -589,26 +631,62 @@
     "type": "Demons",
     "cm": 110
   },
+  "demons--shooter--boss": {
+    "type": "Demons",
+    "cm": 230,
+    "drawnCm": 230,
+    "splash": true
+  },
   "demons--single-target-wizard": {
     "type": "Demons",
     "cm": 190
+  },
+  "demons--single-target-wizard--boss": {
+    "type": "Demons",
+    "cm": 225,
+    "drawnCm": 225,
+    "splash": true
   },
   "demons--sniper": {
     "type": "Demons",
     "cm": 190
   },
+  "demons--sniper--boss": {
+    "type": "Demons",
+    "cm": 230,
+    "drawnCm": 230,
+    "splash": true
+  },
   "demons--support-mage": {
     "type": "Demons",
     "cm": 178
+  },
+  "demons--support-mage--boss": {
+    "type": "Demons",
+    "cm": 232,
+    "drawnCm": 232,
+    "splash": true
   },
   "demons--thrower": {
     "type": "Demons",
     "cm": 215,
     "scale": 1.075
   },
+  "demons--thrower--boss": {
+    "type": "Demons",
+    "cm": 250,
+    "drawnCm": 250,
+    "splash": true
+  },
   "demons--witch": {
     "type": "Demons",
     "cm": 178
+  },
+  "demons--witch--boss": {
+    "type": "Demons",
+    "cm": 215,
+    "drawnCm": 215,
+    "splash": true
   },
   "devils--alchemist": {
     "type": "Devils",
@@ -710,6 +788,12 @@
     "cm": 194,
     "drawnCm": 194
   },
+  "dragon-throne--balanced-fighter--boss": {
+    "type": "Dragon Throne",
+    "cm": 226,
+    "drawnCm": 226,
+    "splash": true
+  },
   "dragon-throne--frontline-mage": {
     "type": "Dragon Throne",
     "cm": 198,
@@ -720,10 +804,22 @@
     "cm": 196,
     "drawnCm": 196
   },
+  "dragon-throne--guardian--boss": {
+    "type": "Dragon Throne",
+    "cm": 250,
+    "drawnCm": 250,
+    "splash": true
+  },
   "dragon-throne--heavyweight": {
     "type": "Dragon Throne",
     "cm": 196,
     "drawnCm": 196
+  },
+  "dragon-throne--heavyweight--boss": {
+    "type": "Dragon Throne",
+    "cm": 252,
+    "drawnCm": 252,
+    "splash": true
   },
   "dragon-throne--hexer": {
     "type": "Dragon Throne",
@@ -739,6 +835,12 @@
     "type": "Dragon Throne",
     "cm": 176,
     "drawnCm": 176
+  },
+  "dragon-throne--rogue--boss": {
+    "type": "Dragon Throne",
+    "cm": 236,
+    "drawnCm": 236,
+    "splash": true
   },
   "dragon-throne--shooter": {
     "type": "Dragon Throne",
@@ -1250,6 +1352,12 @@
   "ghosts--guardian": {
     "type": "Ghosts",
     "cm": 186
+  },
+  "ghosts--guardian--boss": {
+    "type": "Ghosts",
+    "cm": 262,
+    "drawnCm": 262,
+    "splash": true
   },
   "ghosts--heavyweight": {
     "type": "Ghosts",
@@ -1916,6 +2024,12 @@
     "type": "Orc Horde",
     "cm": 176,
     "drawnCm": 176
+  },
+  "orc-horde--animal-master--boss": {
+    "type": "Orc Horde",
+    "cm": 258,
+    "drawnCm": 258,
+    "splash": true
   },
   "orc-horde--area-damage-wizard": {
     "type": "Orc Horde",
