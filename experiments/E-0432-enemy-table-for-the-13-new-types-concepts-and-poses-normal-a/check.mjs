@@ -12,6 +12,8 @@ const OLD = path.join(here, '..', 'E-0403-enemy-art-table-704-rows-22-faction-ty
 const Q = JSON.parse(fs.readFileSync(path.join(OLD, 'quotas.json'), 'utf8'));
 for (const f of fs.readdirSync(here).filter(f => /^quotas-.*\.json$/.test(f))) Object.assign(Q.types, JSON.parse(fs.readFileSync(path.join(here, f), 'utf8')));
 Q.weakColor.Spirit = '#ffe7a0';
+const FACTION_RACE = { 'northern-jarldom': 'northerner', 'western-kingdom': 'westerner', 'eastern-empire': 'easterner', 'southern-isles': 'southerner',
+  'wolfkin-tribes': 'wolfkin', 'catfolk-bazaar': 'catkin', 'elven-woods': 'elf', 'dragon-throne': 'dragonkin', 'orc-horde': 'orc' };
 const D1218 = JSON.parse(fs.readFileSync(path.join(here, 'd1218-pairs.json'), 'utf8'));
 for (const [slug, q] of Object.entries(Q.types)) if (D1218[q.name]) { q.resist = D1218[q.name][0]; q.weak = D1218[q.name][1]; }
 const dir = path.join(here, 'table'), odir = path.join(OLD, 'table');
@@ -60,6 +62,8 @@ for (const slug of (only.length ? only : present)) {
     if (r.member && !members.includes(r.member)) p.push(`${id}: member "${r.member}" not one of ${members.join(', ')}`);
     if (!Array.isArray(r.colors) || r.colors.length !== 3 || r.colors.some(c => !Array.isArray(c) || !/^#[0-9a-f]{6}$/i.test(c[1] ?? ''))) p.push(`${id}: colors must be three [name, "#rrggbb"]`);
     else if (!r.colors.some(c => q.palette.some(s => dist(c[1], s[1]) < 45))) p.push(`${id}: no colour within 45 of a faction swatch`);
+    // a faction type is its faction's own forces: every row a person of the faction's one race (D-1103 points 875, 882)
+    if (FACTION_RACE[slug] && (!r.people || r.race !== FACTION_RACE[slug])) p.push(`${id}: a ${q.name} row must be a ${FACTION_RACE[slug]} person (race "${r.race}", people ${r.people})`);
     const text = JSON.stringify({ ...r, change: '' });
     if (r.people) {
       if (!['man', 'woman'].includes(r.gender)) p.push(`${id}: a person needs gender man or woman`);

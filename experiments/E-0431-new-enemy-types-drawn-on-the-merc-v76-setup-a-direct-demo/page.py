@@ -81,7 +81,7 @@ h1 {{ font-size: 1.6rem; margin: 0 0 6px; }} h2 {{ font-size: 1.2rem; margin: 0 
 p, li {{ color: var(--fg); }} .muted {{ color: var(--muted); }}
 section {{ background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin: 18px 0; }}
 figure {{ margin: 12px 0; }} figcaption {{ color: var(--muted); font-size: .88rem; margin-bottom: 4px; }}
-.bg {{ background: var(--grey); border-radius: 6px; padding: 6px; }} .bg img {{ display: block; max-width: 100%; height: auto; }}
+.bg {{ line-height: 0; }} .bg img {{ display: block; max-width: 100%; height: auto; background: var(--grey); }} .bg img.tmpl {{ image-rendering: pixelated; }}
 .scroll {{ overflow-x: auto; }} .scroll img {{ max-width: none; }}
 table {{ border-collapse: collapse; width: 100%; font-size: .9rem; }} th, td {{ text-align: left; vertical-align: top; padding: 5px 8px; border-top: 1px solid var(--line); }}
 th {{ width: 34%; color: var(--muted); font-weight: 600; }}
@@ -94,7 +94,7 @@ summary {{ cursor: pointer; color: var(--accent); margin-top: 10px; }}
 <p class="muted">E-0431 &middot; D-1103 point 878: four new-type normal enemies (D-1218) drawn direct on the v76 rules (D-1214: separators only, stand-ins at one scale with a standing hair top at 75% of the cell, a short burst at the attack stand-in, the idle read), each beside today's E-0403 sheet of the same archetype. gpt-image-2.5-sunburst, medium, transparent, no re-rolls. Every visual note on this page is Haiku's or a code measurement.</p>
 <div class="kpi"><div><b>{len(cost)}</b>sheets drawn</div><div><b>${total:.4f}</b>total image cost</div><div><b>{sum(json.load(open(os.path.join(HERE, 'checks', s + '.json')))['frames_pass'] for s, _, _ in ROWS)} / 40</b>frames clear</div></div>
 <section><h2>The template</h2><p class="muted">1280 &times; 1008 (sent at half size), three rows of 332 px, cyan separators only (no border), E-0211's stand-ins at one scale, feet on each cell bottom, a short burst at the fist in both wide cells. Measured: {esc(choices['template_measured'])}</p>
-<div class="bg"><img src="{uri(tmpl)}" alt="the v76 enemy template" width="640"></div></section>
+<div class="bg"><img src="{uri(tmpl)}" alt="the v76 enemy template" class="tmpl" width="960"></div></section>
 {''.join(sections)}
 <section><h2>Claude's choices (no record or ruling fixed these)</h2><ul>{''.join(f'<li>{esc(x)}</li>' for x in choices['choices'])}</ul></section>
 </main></body></html>"""
