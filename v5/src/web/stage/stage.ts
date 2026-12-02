@@ -392,7 +392,10 @@ export class Stage implements BeatHost {
     c.setTransform(s * Z, 0, 0, s * Z, this.ox, this.oy);
     if (this.push && this.push.a > 0.001) { const p = this.push; c.translate(p.x, p.y); c.scale(1 + p.a, 1 + p.a); c.translate(-p.x, -p.y); }
     this.fx.drawUnder(c);
-    const units = [...this.actors.values()].sort((a, b) => (Number(b.dead) - Number(a.dead)) || (b.back - a.back));
+    // D-1103 point 918, the designer: "the sprite when someone attack should be at the TOP layer": the fight beat's attacker draws last,
+    // its weapon over its targets
+    const atk: Actor | undefined = this.beat?.p.A, top = (u: Actor): number => Number(u === atk);
+    const units = [...this.actors.values()].sort((a, b) => (top(a) - top(b)) || (Number(b.dead) - Number(a.dead)) || (b.back - a.back));
     this.drawCastShadows(c, units, cover);
     for (const u of units) u.drawShadow(c);
     for (const u of units) u.drawRing(c);

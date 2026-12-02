@@ -60,7 +60,7 @@
 .jb-zoom b { min-width: 74px; text-align: center; }
 .jb-board { flex: 1 1 auto; min-height: 0; overflow-y: auto; scrollbar-gutter: stable; display: flex; flex-wrap: wrap; align-content: flex-start; gap: 10px 8px;
   padding: 4px calc(var(--float-r, 12px) + 4px) 14px var(--float-l, 12px); box-sizing: border-box; }
-.jb-grp { display: flex; flex-direction: column; gap: 4px; flex: none; width: calc(var(--n) * var(--cw) + (var(--n) - 1) * 8px); }
+.jb-grp { display: flex; flex-direction: column; gap: 4px; flex: 1 1 100%; min-width: 0; } /* point 918, the designer: "dont put different categories next to each other": each group starts its own row */
 .jb-grp > h5 { display: flex; align-items: baseline; gap: 10px; height: 22px; margin: 0; border-bottom: 1.5px solid var(--hair); white-space: nowrap; overflow: hidden;
   font: 700 16px var(--display); letter-spacing: .06em; color: var(--muted); }
 .jb-grp > h5 span { font: 600 14px var(--body); letter-spacing: 0; }
@@ -74,7 +74,7 @@ main.stagewrap.wide:has(> .trayp.jobs) .jb-board { padding-right: calc(400px + 2
 /* ---------------------------------------------------------------- the hold's Jobs layer: the card on its room, at screen size */
 .hworld > .hjob { transform: scale(var(--inv)); transform-origin: 0 0; }
 .jc.hold { --jc-wash: none; --jw: calc(464px * var(--s) - 18px); position: absolute; inset: calc(6px * var(--s)) calc(8px * var(--s)) calc(52px * var(--s)); pointer-events: auto; border-radius: 9px;
-  background: linear-gradient(180deg, rgba(18,13,9,.72) 0, rgba(18,13,9,.25) 30%, rgba(18,13,9,.35) 45%, rgba(18,13,9,.85) 70%, rgba(18,13,9,.92) 100%);
+  background: linear-gradient(180deg, rgba(18,13,9,.6) 0, rgba(18,13,9,0) 26%, rgba(18,13,9,0) 58%, rgba(18,13,9,.45) 80%, rgba(18,13,9,.55) 100%); /* point 918: a layer in front, the room and its sprites show through */
   --seat: clamp(34px, calc(58px * var(--s) * 1.25), 64px); --namef: clamp(14px, calc(22px * var(--s) * 1.2), 22px); --numf: clamp(16px, calc(26px * var(--s) * 1.2), 28px);
   --skb: clamp(24px, calc(38px * var(--s) * 1.2), 40px); --good: clamp(18px, calc(28px * var(--s) * 1.2), 30px); --labf: 13px; cursor: pointer; }
 .hold[data-layer="jobs"] .hroom { cursor: default; }

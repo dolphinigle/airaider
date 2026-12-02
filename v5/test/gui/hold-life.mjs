@@ -71,7 +71,8 @@ await shot('posts');
 // 2. unassigned on the Jobs screen: back on the hold it walks to its lounge upstairs, the stair solid while it climbs
 await page.locator('[data-door="jobs"] button').first().click();
 await page.waitForSelector(`[data-testid="job-worker"][data-unit="${META.walker}"]`);
-await page.locator(`[data-testid="job-worker"][data-unit="${META.walker}"] .jb-x`).first().click({ force: true });
+await page.locator(`[data-testid="job-worker"][data-unit="${META.walker}"]`).first().click(); // the jobs board (point 917): pick the face, then To the bench
+await page.locator('[data-testid="jobs-bench"]').click();
 await page.waitForTimeout(300);
 await page.locator('.shead button:has-text("←")').first().click();
 await page.waitForSelector('[data-testid="hold"] .hroom');
@@ -99,28 +100,28 @@ const lg = await onPost(META.walker, META.cell); check(lg.ok, `it now stands in 
 check(await page.locator(`.hmerc.post[data-unit="${META.walker}"]`).getAttribute('data-pose') === (META.lounge === 'Dormitory' ? 'rest' : 'leisure'), 'in the lounge pose');
 await shot('lounging');
 
-// 3. End week: goods fly, Morale pops, a level-up pill, in that order; then the report
+// 3. End week: Morale pops, then a level-up pill; then the report (point 918: no goods flying)
 await page.evaluate(() => {
   const t0 = performance.now(), seen = {};
   window.__beats = seen;
   const vis = sel => [...document.querySelectorAll(sel)].some(e => { const s = getComputedStyle(e.matches('.hpop') ? e.firstElementChild : e); return Number(s.opacity) > 0.5; });
   const tick = () => {
-    for (const [k, sel] of [['goods', '[data-testid="beat-good"]'], ['morale', '[data-testid="beat-morale"]'], ['level', '[data-testid="beat-level"]'], ['report', '.screen.wr']]) if (seen[k] == null && vis(sel)) seen[k] = Math.round(performance.now() - t0);
+    for (const [k, sel] of [['morale', '[data-testid="beat-morale"]'], ['level', '[data-testid="beat-level"]'], ['report', '.screen.wr']]) if (seen[k] == null && vis(sel)) seen[k] = Math.round(performance.now() - t0);
     if (seen.report == null) requestAnimationFrame(tick);
   };
   requestAnimationFrame(tick);
 });
 await page.locator('[data-testid="end"] button, button:has-text("End week")').first().click();
 await page.locator('[data-testid="ew-confirm"]').click();
-await page.waitForSelector('[data-testid="beat-good"]', { state: 'attached', timeout: 3000 }).catch(() => {});
+await page.waitForSelector('[data-testid="beat-morale"]', { state: 'attached', timeout: 3000 }).catch(() => {});
 await page.waitForTimeout(1100);
 await shot('week-end');
 await page.waitForSelector('.screen.wr', { timeout: 20000 }).catch(() => {});
 await page.waitForTimeout(300);
 const t = await page.evaluate(() => window.__beats);
 console.log('beats (ms after the confirm):', JSON.stringify(t));
-check(t.goods != null && t.morale != null && t.level != null, 'the three beats show (goods, Morale, a level-up)');
-check(t.goods < t.morale && t.morale < t.level, 'in order: goods, then Morale, then the level-up');
+check(t.morale != null && t.level != null && t.goods == null, 'the two beats show (Morale, a level-up), no goods fly');
+check(t.morale < t.level, 'in order: Morale, then the level-up');
 check(t.report != null && t.report > t.level && t.report >= 2400, `the report opens after the beats (${t.report} ms)`);
 
 // 3b. a door opened while the beats play: the week still ends (back to the base, then End week), with no error

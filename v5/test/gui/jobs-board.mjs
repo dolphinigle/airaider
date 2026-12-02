@@ -55,6 +55,8 @@ console.log('cards', JSON.stringify(b0.cards.map(c => [c.name, Math.round(c.x), 
 console.log('board', JSON.stringify({ cards: b0.cards.length, groups: b0.groups, board: b0.bd, res: b0.res, tray: b0.tray, card: b0.cards[0] && [Math.round(b0.cards[0].w), Math.round(b0.cards[0].h)], rows: b0.rows }));
 check(b0.cards.length > 10, `every building with a Job is a card (${b0.cards.length})`);
 check(b0.groups.length >= 3 && b0.groups[0] === 'job-grp-gather', `grouped by function (${b0.groups.join(', ')})`);
+const gtops = await page.evaluate(() => [...document.querySelectorAll('.jb-grp')].map(g => { const r = g.getBoundingClientRect(); return [Math.round(r.top), Math.round(r.bottom)]; }));
+check(gtops.every((g, i) => i === 0 || g[0] >= gtops[i - 1][1] - 1), 'each group starts its own row, below the one before (point 918)');
 check(b0.scrollW <= b0.win, 'no sideways page scroll');
 check(b0.spill.length === 0, `nothing spills past its card${b0.spill.length ? ` (${b0.spill.join(', ')})` : ''}`);
 check(b0.cards.every(c => c.x >= b0.res.r - 1 && c.r <= b0.tray.x + 1), 'the cards sit between the floating stock panel and the company list');
@@ -111,7 +113,7 @@ const hl = await page.evaluate(() => {
 });
 console.log('hold jobs layer', JSON.stringify(hl));
 check(hl.n > 5 && hl.inside === hl.n, `each room with a Job carries its card, inside the room (${hl.inside}/${hl.n})`);
-check(hl.posts === 0, 'the sprites at their posts give way to the cards');
+check(hl.posts > 0, 'the sprites at their posts stay, behind the cards (point 918)');
 await shot('hold-layer');
 // drag a worker from one room's card onto another room's lit card
 const free = await page.evaluate(() => [...document.querySelectorAll('[data-testid="hold"] [data-testid="job-worker"]')].findIndex(e => { const r = e.getBoundingClientRect(); return document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)?.closest('[data-testid="job-worker"]') === e; }));
