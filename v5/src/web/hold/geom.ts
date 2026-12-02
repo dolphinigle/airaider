@@ -30,7 +30,7 @@ export function frameOf(floors: number[]): Frame {
 }
 /** The decorative gatehouse right of the hold (D-1103 point 891; Claude's numbers): 1.3 room heights tall, its width from its picture's
  *  aspect (gatehouse.json; 1.8 when unknown), a quarter room's gap of ground on each side of it. */
-export const GATE = { h: 1.3 * RH, aspect: 1.8, gap: RW / 4 } as const;
+export const GATE = { h: 1.3 * RH, aspect: 1.8, gap: RW / 4, sink: 10 } as const; // sink: its base 10 below the ground line, so its road meets the dirt walk (a Haiku read of the GUI: it sat on the grass line, reading as hovering)
 
 /** The view's scale at zoom 1: the hold's own width and the floors' height fit the stage (the gatehouse's band never shrinks it). */
 export const fitOf = (f: Frame, vw: number, vh: number): number => (vw && vh ? Math.min(vw / f.hw, vh / f.h) : 0);

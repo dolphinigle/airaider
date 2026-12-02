@@ -175,7 +175,7 @@ describe('the hold scene', () => {
     expect(g.name).toBeUndefined(); // no slot, no click, no label
     expect(g.rect.x).toBe(f.hw + GATE.gap);
     expect(g.rect.h).toBeCloseTo(1.3 * RH);
-    expect(g.rect.y + g.rect.h).toBe(groundLine(f));
+    expect(g.rect.y + g.rect.h).toBe(groundLine(f) + GATE.sink); // its road meets the dirt walk
     expect(g.rect.w).toBeCloseTo((1.3 * RH * 1473) / 796);
     expect(f.w).toBeCloseTo(g.rect.x + g.rect.w + GATE.gap); // the world widens by its band
     for (const k of ['earth', 'grass']) expect(one(items, k).rect.x + one(items, k).rect.w).toBe(f.w); // the ground runs on under it

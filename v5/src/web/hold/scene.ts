@@ -68,7 +68,7 @@ export function sceneOf(s: GameState, o: SceneOpts): Scene {
   items.push({ key: 'earth', layer: 0, cls: 'earth', rect: { x: 0, y: G, w: f.w, h: f.h - G } });
   items.push({ key: 'grass', layer: 0, cls: `grass s${o.season}`, rect: { x: 0, y: G - 10, w: f.w, h: 14 } });
   // 1: the gatehouse, its base on the ground line (behind the dirt walk, as the rooms are)
-  if (!chibi) items.push({ key: 'gate', layer: 1, cls: 'gate', tier: gt, rect: { x: f.hw + GATE.gap, y: G - gh, w: gw, h: gh }, ...pic(`entrance/gatehouse-t${gt}`) });
+  if (!chibi) items.push({ key: 'gate', layer: 1, cls: 'gate', tier: gt, rect: { x: f.hw + GATE.gap, y: G - gh + GATE.sink, w: gw, h: gh }, ...pic(`entrance/gatehouse-t${gt}`) });
 
   // 1: rooms and open slots
   for (const c of cells.sort((a, b) => b.floor - a.floor || a.col - b.col)) {
