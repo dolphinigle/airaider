@@ -16,6 +16,8 @@ Objectives such as hiring a mercenary could supply extra direction and rewards. 
 
 **2026-12-02 (D-1103 point 905):** the designer, verbatim: "pls add a ACHIEVEMENT as todo for the early access". Achievements ship in Early Access. Each one unlocked raises the avatar's Build budget for good (point 904). Which achievements, and how many points each adds, are to design; the Scenarios and Avatar page (docs/design/scenarios-avatar.artifact.html) tracks it.
 
+**2026-12-02 (D-1103 point 907):** the designer, verbatim: "achievements will depend on the achievements, some are locked behind hard only. but no need design this for now, as always achievement is the FINAL thing implemented in games". Together they raise the Build budget from 30 to 100. Designed and built last.
+
 ## FT-003 — Random weekly events
 
 **Status:** built (D-0417; reworked as Events part 1 and 2, D-1126, D-1127; one event a week from week 10, D-1153) · **Reported:** 2026-11-05
