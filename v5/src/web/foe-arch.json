@@ -783,15 +783,33 @@
     "cm": 188,
     "drawnCm": 188
   },
+  "devils--alchemist--boss": {
+    "type": "Devils",
+    "cm": 222,
+    "drawnCm": 222,
+    "splash": true
+  },
   "devils--animal-master": {
     "type": "Devils",
     "cm": 186,
     "drawnCm": 186
   },
+  "devils--animal-master--boss": {
+    "type": "Devils",
+    "cm": 246,
+    "drawnCm": 246,
+    "splash": true
+  },
   "devils--area-damage-wizard": {
     "type": "Devils",
     "cm": 198,
     "drawnCm": 198
+  },
+  "devils--area-damage-wizard--boss": {
+    "type": "Devils",
+    "cm": 240,
+    "drawnCm": 240,
+    "splash": true
   },
   "devils--balanced-fighter": {
     "type": "Devils",
@@ -808,6 +826,12 @@
     "type": "Devils",
     "cm": 192,
     "drawnCm": 192
+  },
+  "devils--frontline-mage--boss": {
+    "type": "Devils",
+    "cm": 258,
+    "drawnCm": 258,
+    "splash": true
   },
   "devils--guardian": {
     "type": "Devils",
@@ -836,10 +860,22 @@
     "cm": 100,
     "drawnCm": 100
   },
+  "devils--hexer--boss": {
+    "type": "Devils",
+    "cm": 232,
+    "drawnCm": 232,
+    "splash": true
+  },
   "devils--paladin": {
     "type": "Devils",
     "cm": 194,
     "drawnCm": 194
+  },
+  "devils--paladin--boss": {
+    "type": "Devils",
+    "cm": 252,
+    "drawnCm": 252,
+    "splash": true
   },
   "devils--rogue": {
     "type": "Devils",
@@ -857,10 +893,22 @@
     "cm": 95,
     "drawnCm": 95
   },
+  "devils--shooter--boss": {
+    "type": "Devils",
+    "cm": 228,
+    "drawnCm": 228,
+    "splash": true
+  },
   "devils--single-target-wizard": {
     "type": "Devils",
     "cm": 170,
     "drawnCm": 170
+  },
+  "devils--single-target-wizard--boss": {
+    "type": "Devils",
+    "cm": 226,
+    "drawnCm": 226,
+    "splash": true
   },
   "devils--sniper": {
     "type": "Devils",
@@ -878,15 +926,33 @@
     "cm": 95,
     "drawnCm": 95
   },
+  "devils--support-mage--boss": {
+    "type": "Devils",
+    "cm": 230,
+    "drawnCm": 230,
+    "splash": true
+  },
   "devils--thrower": {
     "type": "Devils",
     "cm": 90,
     "drawnCm": 90
   },
+  "devils--thrower--boss": {
+    "type": "Devils",
+    "cm": 216,
+    "drawnCm": 216,
+    "splash": true
+  },
   "devils--witch": {
     "type": "Devils",
     "cm": 172,
     "drawnCm": 172
+  },
+  "devils--witch--boss": {
+    "type": "Devils",
+    "cm": 226,
+    "drawnCm": 226,
+    "splash": true
   },
   "dragon-throne--alchemist": {
     "type": "Dragon Throne",
@@ -1736,43 +1802,103 @@
     "type": "Greenskins",
     "cm": 135
   },
+  "greenskins--alchemist--boss": {
+    "type": "Greenskins",
+    "cm": 160,
+    "drawnCm": 160,
+    "splash": true
+  },
   "greenskins--animal-master": {
     "type": "Greenskins",
     "cm": 135
+  },
+  "greenskins--animal-master--boss": {
+    "type": "Greenskins",
+    "cm": 160,
+    "drawnCm": 160,
+    "splash": true
   },
   "greenskins--area-damage-wizard": {
     "type": "Greenskins",
     "cm": 135
   },
+  "greenskins--area-damage-wizard--boss": {
+    "type": "Greenskins",
+    "cm": 245,
+    "drawnCm": 245,
+    "splash": true
+  },
   "greenskins--balanced-fighter": {
     "type": "Greenskins",
     "cm": 200
   },
+  "greenskins--balanced-fighter--boss": {
+    "type": "Greenskins",
+    "cm": 260,
+    "drawnCm": 260,
+    "splash": true
+  },
   "greenskins--frontline-mage": {
     "type": "Greenskins",
     "cm": 195
+  },
+  "greenskins--frontline-mage--boss": {
+    "type": "Greenskins",
+    "cm": 265,
+    "drawnCm": 265,
+    "splash": true
   },
   "greenskins--guardian": {
     "type": "Greenskins",
     "cm": 270,
     "scale": 1.35
   },
+  "greenskins--guardian--boss": {
+    "type": "Greenskins",
+    "cm": 320,
+    "drawnCm": 277,
+    "splash": true
+  },
   "greenskins--heavyweight": {
     "type": "Greenskins",
     "cm": 205,
     "scale": 1.025
   },
+  "greenskins--heavyweight--boss": {
+    "type": "Greenskins",
+    "cm": 280,
+    "drawnCm": 280,
+    "splash": true
+  },
   "greenskins--hexer": {
     "type": "Greenskins",
     "cm": 130
+  },
+  "greenskins--hexer--boss": {
+    "type": "Greenskins",
+    "cm": 235,
+    "drawnCm": 235,
+    "splash": true
   },
   "greenskins--paladin": {
     "type": "Greenskins",
     "cm": 200
   },
+  "greenskins--paladin--boss": {
+    "type": "Greenskins",
+    "cm": 270,
+    "drawnCm": 255,
+    "splash": true
+  },
   "greenskins--rogue": {
     "type": "Greenskins",
     "cm": 135
+  },
+  "greenskins--rogue--boss": {
+    "type": "Greenskins",
+    "cm": 200,
+    "drawnCm": 200,
+    "splash": true
   },
   "greenskins--shooter": {
     "type": "Greenskins",
@@ -1782,21 +1908,51 @@
     "type": "Greenskins",
     "cm": 130
   },
+  "greenskins--single-target-wizard--boss": {
+    "type": "Greenskins",
+    "cm": 240,
+    "drawnCm": 240,
+    "splash": true
+  },
   "greenskins--sniper": {
     "type": "Greenskins",
     "cm": 135
+  },
+  "greenskins--sniper--boss": {
+    "type": "Greenskins",
+    "cm": 240,
+    "drawnCm": 240,
+    "splash": true
   },
   "greenskins--support-mage": {
     "type": "Greenskins",
     "cm": 135
   },
+  "greenskins--support-mage--boss": {
+    "type": "Greenskins",
+    "cm": 300,
+    "drawnCm": 300,
+    "splash": true
+  },
   "greenskins--thrower": {
     "type": "Greenskins",
     "cm": 195
   },
+  "greenskins--thrower--boss": {
+    "type": "Greenskins",
+    "cm": 320,
+    "drawnCm": 299,
+    "splash": true
+  },
   "greenskins--witch": {
     "type": "Greenskins",
     "cm": 130
+  },
+  "greenskins--witch--boss": {
+    "type": "Greenskins",
+    "cm": 235,
+    "drawnCm": 203,
+    "splash": true
   },
   "inquisitors--alchemist": {
     "type": "Inquisitors",
@@ -2041,6 +2197,12 @@
     "type": "Mermen",
     "cm": 192
   },
+  "mermen--balanced-fighter--boss": {
+    "type": "Mermen",
+    "cm": 245,
+    "drawnCm": 245,
+    "splash": true
+  },
   "mermen--frontline-mage": {
     "type": "Mermen",
     "cm": 200
@@ -2053,6 +2215,12 @@
     "type": "Mermen",
     "cm": 215,
     "scale": 1.075
+  },
+  "mermen--heavyweight--boss": {
+    "type": "Mermen",
+    "cm": 285,
+    "drawnCm": 268,
+    "splash": true
   },
   "mermen--hexer": {
     "type": "Mermen",
@@ -2067,9 +2235,21 @@
     "type": "Mermen",
     "cm": 130
   },
+  "mermen--rogue--boss": {
+    "type": "Mermen",
+    "cm": 200,
+    "drawnCm": 200,
+    "splash": true
+  },
   "mermen--shooter": {
     "type": "Mermen",
     "cm": 180
+  },
+  "mermen--shooter--boss": {
+    "type": "Mermen",
+    "cm": 215,
+    "drawnCm": 215,
+    "splash": true
   },
   "mermen--single-target-wizard": {
     "type": "Mermen",
@@ -2078,6 +2258,12 @@
   "mermen--sniper": {
     "type": "Mermen",
     "cm": 188
+  },
+  "mermen--sniper--boss": {
+    "type": "Mermen",
+    "cm": 230,
+    "drawnCm": 203,
+    "splash": true
   },
   "mermen--support-mage": {
     "type": "Mermen",
@@ -3246,80 +3432,176 @@
     "cm": 170,
     "drawnCm": 170
   },
+  "wolfkin-tribes--alchemist--boss": {
+    "type": "Wolfkin Tribes",
+    "cm": 224,
+    "drawnCm": 218,
+    "splash": true
+  },
   "wolfkin-tribes--animal-master": {
     "type": "Wolfkin Tribes",
     "cm": 170,
     "drawnCm": 170
+  },
+  "wolfkin-tribes--animal-master--boss": {
+    "type": "Wolfkin Tribes",
+    "cm": 226,
+    "drawnCm": 226,
+    "splash": true
   },
   "wolfkin-tribes--area-damage-wizard": {
     "type": "Wolfkin Tribes",
     "cm": 190,
     "drawnCm": 190
   },
+  "wolfkin-tribes--area-damage-wizard--boss": {
+    "type": "Wolfkin Tribes",
+    "cm": 236,
+    "drawnCm": 236,
+    "splash": true
+  },
   "wolfkin-tribes--balanced-fighter": {
     "type": "Wolfkin Tribes",
     "cm": 174,
     "drawnCm": 174
+  },
+  "wolfkin-tribes--balanced-fighter--boss": {
+    "type": "Wolfkin Tribes",
+    "cm": 232,
+    "drawnCm": 232,
+    "splash": true
   },
   "wolfkin-tribes--frontline-mage": {
     "type": "Wolfkin Tribes",
     "cm": 194,
     "drawnCm": 194
   },
+  "wolfkin-tribes--frontline-mage--boss": {
+    "type": "Wolfkin Tribes",
+    "cm": 236,
+    "drawnCm": 236,
+    "splash": true
+  },
   "wolfkin-tribes--guardian": {
     "type": "Wolfkin Tribes",
     "cm": 192,
     "drawnCm": 192
+  },
+  "wolfkin-tribes--guardian--boss": {
+    "type": "Wolfkin Tribes",
+    "cm": 236,
+    "drawnCm": 236,
+    "splash": true
   },
   "wolfkin-tribes--heavyweight": {
     "type": "Wolfkin Tribes",
     "cm": 194,
     "drawnCm": 194
   },
+  "wolfkin-tribes--heavyweight--boss": {
+    "type": "Wolfkin Tribes",
+    "cm": 240,
+    "drawnCm": 240,
+    "splash": true
+  },
   "wolfkin-tribes--hexer": {
     "type": "Wolfkin Tribes",
     "cm": 176,
     "drawnCm": 176
+  },
+  "wolfkin-tribes--hexer--boss": {
+    "type": "Wolfkin Tribes",
+    "cm": 210,
+    "drawnCm": 210,
+    "splash": true
   },
   "wolfkin-tribes--paladin": {
     "type": "Wolfkin Tribes",
     "cm": 192,
     "drawnCm": 192
   },
+  "wolfkin-tribes--paladin--boss": {
+    "type": "Wolfkin Tribes",
+    "cm": 238,
+    "drawnCm": 238,
+    "splash": true
+  },
   "wolfkin-tribes--rogue": {
     "type": "Wolfkin Tribes",
     "cm": 172,
     "drawnCm": 172
+  },
+  "wolfkin-tribes--rogue--boss": {
+    "type": "Wolfkin Tribes",
+    "cm": 228,
+    "drawnCm": 228,
+    "splash": true
   },
   "wolfkin-tribes--shooter": {
     "type": "Wolfkin Tribes",
     "cm": 170,
     "drawnCm": 170
   },
+  "wolfkin-tribes--shooter--boss": {
+    "type": "Wolfkin Tribes",
+    "cm": 206,
+    "drawnCm": 206,
+    "splash": true
+  },
   "wolfkin-tribes--single-target-wizard": {
     "type": "Wolfkin Tribes",
     "cm": 170,
     "drawnCm": 170
+  },
+  "wolfkin-tribes--single-target-wizard--boss": {
+    "type": "Wolfkin Tribes",
+    "cm": 226,
+    "drawnCm": 226,
+    "splash": true
   },
   "wolfkin-tribes--sniper": {
     "type": "Wolfkin Tribes",
     "cm": 190,
     "drawnCm": 190
   },
+  "wolfkin-tribes--sniper--boss": {
+    "type": "Wolfkin Tribes",
+    "cm": 228,
+    "drawnCm": 228,
+    "splash": true
+  },
   "wolfkin-tribes--support-mage": {
     "type": "Wolfkin Tribes",
     "cm": 188,
     "drawnCm": 188
+  },
+  "wolfkin-tribes--support-mage--boss": {
+    "type": "Wolfkin Tribes",
+    "cm": 218,
+    "drawnCm": 218,
+    "splash": true
   },
   "wolfkin-tribes--thrower": {
     "type": "Wolfkin Tribes",
     "cm": 188,
     "drawnCm": 188
   },
+  "wolfkin-tribes--thrower--boss": {
+    "type": "Wolfkin Tribes",
+    "cm": 218,
+    "drawnCm": 218,
+    "splash": true
+  },
   "wolfkin-tribes--witch": {
     "type": "Wolfkin Tribes",
     "cm": 172,
     "drawnCm": 172
+  },
+  "wolfkin-tribes--witch--boss": {
+    "type": "Wolfkin Tribes",
+    "cm": 208,
+    "drawnCm": 208,
+    "splash": true
   },
   "zombies--alchemist": {
     "type": "Zombies",
