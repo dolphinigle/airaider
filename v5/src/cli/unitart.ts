@@ -65,6 +65,7 @@ export async function regenCmd(s: GameState, args: string[], out: Out, tools: ()
   const who = args[0] ?? '', m = unitArg(s, who);
   if (!m) { out(NOT_FOUND(who)); return s; }
   if (m.thrall || m.captive) { out(`! ${m.name} is a ${m.thrall ? 'thrall' : 'captive'}: only a merc's art can be redrawn (thralls and captives keep their art).`); return s; }
+  if (m.artNew) { out(`! New art already waits for ${m.name}: \`art ${unitRef(s, m)} new\` or \`art ${unitRef(s, m)} old\` first.`); return s; }
   const t = await tools();
   if (t.missing.length || !t.key) { out(`Art drawing is off: ${t.missing.join(', ') || 'no OpenAI key'}.`); return s; }
   out(`Redrawing ${m.name}: about 2 minutes, about $0.06`);

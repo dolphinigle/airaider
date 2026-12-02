@@ -136,7 +136,7 @@ export function ArtPanel({ s, cs, send, m }: { s: GameState; cs: Choice[]; send:
         {newM && <figure className="mc-fig"><Sprite m={newM} pose="idle" name={`${m.name}, new`} /><figcaption>New</figcaption></figure>}
       </div>
       {can && m.artSet && !nw && !m.artSet.checks.ok && <p className="note small">Some frames may be cut off; you can redraw again</p>}
-      {can && (job
+      {can && !nw && (job  // new art waiting: pick Keep new or Keep old first, then redraw (a second redraw would overwrite the unkept one)
         ? <div className="mc-job" data-testid="redraw-progress">
             <Gauge tone="xp" value={job.step} max={Math.max(1, job.of)} tip={['Redrawing', 'about 2 minutes; you can leave this card']} />
             <small>{job.step ? `Step ${job.step} of ${job.of}: ${job.label}` : 'Starting the redraw'}</small>
