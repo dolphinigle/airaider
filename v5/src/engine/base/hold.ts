@@ -35,8 +35,9 @@ export function canOpen(s: GameState, c: Cell): boolean {
   if (c.floor === -1) return true;
   return at(c.col, c.floor + 1) !== undefined || at(c.col - 1, c.floor) !== undefined || at(c.col + 1, c.floor) !== undefined;
 }
-/** D-1200 (Claude's sketch numbers): gold per floor away from the ground, the same up and down (20 / 40 / 60 g). */
-export const openPrice = (c: Cell): number => P.hold.step * Math.abs(c.floor);
+/** D-1103 point 928 (the designer: "10 for first floor, 20 for second, 40 for next, and so on"): the gold doubles each floor away from the
+ *  ground, the same up and down (10 / 20 / 40 g). */
+export const openPrice = (c: Cell): number => P.hold.first * 2 ** (Math.abs(c.floor) - 1);
 /** Every slot that can be opened now, in hold order. */
 export function frontier(s: GameState): Cell[] {
   const out: Cell[] = [];

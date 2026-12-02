@@ -380,7 +380,8 @@ export const P = {
   // 5 columns, the ground and 2 floors up, 3 dug down (D-1206: ~30 buildings, six floors); a slot costs step x its floors from the
   // ground, mirrored up and down (D-1200's sketch table 20 / 40 / 60 g)
   hold: {
-    cols: 5, low: -3, high: 2, step: 20,
+    cols: 5, low: -3, high: 2,
+    first: 10,               // D-1103 point 928: opening a slot on the first floor up or down costs 10 g, each floor further doubles it (10 / 20 / 40)
     // D-1103 point 895: the Entrance's art tier (1-6) rises on the Prestige ladder, one tier at each step rung paid. The step points are the
     // Core Balancing Table's (tools/balance, Claude's reading of "use the core balancing table to find the step points"): the rung due when
     // the table reaches T2 (Lv 7, week 48, 113.8 held), T3 (Lv 12, week 154, 549.9), T4 (Lv 17, week 350, 1911.2), T4.5 (Lv 18.97, week 431,

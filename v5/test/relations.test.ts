@@ -335,18 +335,23 @@ describe('D-1123 a seeded game: the week step', () => {
     // Savka Roslaniec and Ska become best friends at 28, Shurka and Ska good friends at 30
     // D-1103 point 925 (the easy squad 1 until 5 manpower is filled): seed 9's quests and gold move from week 2: Ska Heathbite never
     // joins the ties; Asuro Bansag and Shurka Tarclub rivals at 6, the hatchet buried at 26
+    // D-1103 point 928 (a slot 10 / 20 / 40 g, doubling by floor): seed 9's digs and hires move: Audgeir Helgerud joins the ties, Savka
+    // Roslaniec and Audgeir fall in love at 21, Savka and Shurka Tarclub rivals at 27
     expect(ties).toEqual([
       "6 Asuro Bansag and Shurka Tarclub became rivals (a bad time at the base).",
-      "22 Savka Roslaniec and Asuro Bansag became friends (a good time at the base).",
-      "23 Savka Roslaniec and Shurka Tarclub became friends (a good time at the base).",
-      "26 Asuro Bansag and Shurka Tarclub buried the hatchet.",
+      "16 Savka Roslaniec and Audgeir Helgerud became friends (a good time at the base).",
+      "19 Savka Roslaniec and Audgeir Helgerud became good friends (a good time at the base).",
+      "21 Savka Roslaniec and Audgeir Helgerud fell in love.",
+      "26 Asuro Bansag and Shurka Tarclub buried the hatchet (a good time at the base).",
+      "27 Savka Roslaniec and Shurka Tarclub became rivals (a bad time at the base).",
     ]);
     expect(s.report!.company ?? []).toEqual([]); // point 925: no tie in week 30, nothing posted
     // the card: m1 holds no tie on the merged tree, so the card read is Shurka Tarclub's
     const shurka = s.roster.mercs.find(m => m.name === 'Shurka Tarclub')!;
     expect(relationsView(s, shurka.id).rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      "friend of Savka Roslaniec \u00b7 20 \u00b7 -1 \u00b7 good at the base (week 28)", // D-1103 point 925: seed 9's ties moved
-      "on bad terms with Asuro Bansag \u00b7 -9 \u00b7 -4 \u00b7 bad at the base (week 29)",
+      "rival of Savka Roslaniec \u00b7 -18 \u00b7 -1 \u00b7 bad at the base (week 27)", // D-1103 point 928: seed 9's ties moved
+      "on good terms with Audgeir Helgerud \u00b7 16 \u00b7 2 \u00b7 good at the base (week 28)",
+      "on bad terms with Asuro Bansag \u00b7 -6 \u00b7 -4 \u00b7 bad at the base (week 30)",
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {
