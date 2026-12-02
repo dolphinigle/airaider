@@ -1081,4 +1081,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1224](D-1224-raids-on-the-base-fought-in-the-hold-s-own-rooms.md) | Raids on the base fought in the hold's own rooms | accepted | designer | 2026-12-02 |
 | [D-1225](D-1225-the-fort-s-entrance-a-homecoming-backdrop-and-a-decorative-gatehouse.md) | The fort's Entrance: a homecoming backdrop and a decorative gatehouse | accepted, amended by D-1226 | designer | 2026-12-02 |
 | [D-1226](D-1226-the-entrance-s-tier-by-the-prestige-ladder-s-step-rungs.md) | The Entrance's tier by the Prestige ladder's step rungs | accepted | designer | 2026-12-02 |
+| [D-1227](D-1227-the-production-ai-server-two-boxes-managed-postgres-sync-tex.md) | The production AI server: two boxes, managed Postgres, sync text and async art, a metered credit ledger | proposed | designer | 2026-12-02 |
 <!-- index:end -->
