@@ -200,12 +200,33 @@ describe('E-0039 playtest r5 fixes', () => {
     const s = newGame({ seed: 5 });
     const step1 = nextSquadStep(s)!;
     expect(step1.size).toBe(squadSize(s) + 1);
-    expect(step1.line).toContain(`Lv ${P.quest.squadSize.find(([, n]) => n === step1.size)![0]}`);
+    expect(step1.line).toBe(`once ${P.quest.squadManpower} manpower is filled (now 3; then for good)`); // point 925
     for (const m of s.roster.mercs) if (m.battle.length) m.level = 20;
-    while (s.roster.mercs.filter(m => m.battle.length).length < 3) s.roster.mercs.push({ ...s.roster.mercs.find(m => m.battle.length)!, id: `m${900 + s.roster.mercs.length}` });
+    while (s.roster.mercs.length < P.quest.squadManpower) s.roster.mercs.push({ ...s.roster.mercs.find(m => m.battle.length)!, id: `m${900 + s.roster.mercs.length}` });
     // D-1105: the easy squad stops at two, however many fighters; the third seat is a medium+ card's, so no step is named
     expect(squadSize(s)).toBe(2);
     expect(nextSquadStep(s)).toBeNull();
+  });
+
+  it('D-1103 point 925: the easy squad is 1 until 5 manpower is filled (thralls at their share), then 2 for good, whatever the levels', async () => {
+    const { choices, nextSquadStep, squadSize, step } = await import('../src/engine');
+    const { P } = await import('../src/engine/params');
+    let s = newGame({ seed: 5 });
+    for (const m of s.roster.mercs) m.level = 10; // levels no longer open it
+    expect(squadSize(s)).toBe(1);
+    const extra = (n: number) => Array.from({ length: n }, (_, i) => ({ ...s.roster.mercs[0]!, id: `m${950 + i}`, name: `Extra ${i}` }));
+    s.roster.mercs.push(...extra(1)); // 4 mercs and one thrall: 4.5, still short
+    s.roster.thralls.push({ ...s.roster.mercs[1]!, id: 't1', thrall: true });
+    expect(squadSize(s)).toBe(1);
+    s.roster.thralls.push({ ...s.roster.mercs[1]!, id: 't2', thrall: true }); // 5 filled
+    expect(squadSize(s)).toBe(2);
+    expect(s.quest.pair).toBeUndefined(); // a state made by hand: the switch turns on at the next step
+    s = step(s, choices(s).find(c => c.cmd.t === 'open')!.cmd).state;
+    expect(s.quest.pair).toBe(true);
+    s.roster.thralls = []; s.roster.mercs = s.roster.mercs.slice(0, 3); // manpower falls back to 3: the switch stays on
+    expect(squadSize(s)).toBe(2);
+    expect(nextSquadStep(s)).toBeNull();
+    expect(P.quest.squadManpower).toBe(5);
   });
 
   it('D-1105: easy cards ask two, medium and harder always three (no War Room upgrade); a card of three is picked only with three mercs free', async () => {
@@ -216,6 +237,7 @@ describe('E-0039 playtest r5 fixes', () => {
     const fighter = s.roster.mercs.find(m => m.battle.length)!;
     s.roster.mercs = [fighter, { ...fighter, id: 'm901' }, { ...fighter, id: 'm902' }];
     for (const m of s.roster.mercs) m.level = 3;
+    s.quest.pair = true; // point 925: the switch to two is on (5 manpower was filled once)
     expect(squadSize(s)).toBe(2);
     expect(cardSize('easy', s)).toBe(2);
     for (const d of ['medium', 'hard', 'nightmare'] as const) expect(cardSize(d, s)).toBe(3);

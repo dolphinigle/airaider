@@ -15,7 +15,7 @@ export const ENGINE = {
   // roster/index.ts starters(): the founder a Guaranteed 4★ battle lean; Lore 2★, Cooking 1½★ and Leadership 2★ handed to the starters that
   // lack them (order: non-fighters first, then fighters from the last, so the founder gets Leadership); every merc Nature and Athletics 1★
   founder: { battle: 4, Leadership: 2 }, scribe: { Lore: 2 }, third: { Cooking: 1.5 },
-  // the third starter's battle skill (the 2nd fighter that opens the easy squad of 2, quest/board.ts squadSize): a non-founder starter fights
+  // the third starter's battle skill (the 2nd fighter of the easy squad of 2, quest/board.ts squadSize): a non-founder starter fights
   // at 50% (P.roster.battleCount [50, 35, 15]), so one of the two does at 75%: the plan's case; its star the curve's 2★ (Claude's)
   thirdBattle: 2,
   // quest/board.ts: the T1 board deals 3 easy cards; the player picks the one whose reward check its squad answers
@@ -56,7 +56,7 @@ function simulate1(x) {
   const mk = (id, skills, job, joined) => ({ id, joined, job, sk: Object.fromEntries(Object.entries({ Nature: 1, Athletics: 1, ...skills }).map(([k, star]) => [k, { star, lv: 1, xp: 0 }])) });
   const lvl = m => Math.max(...Object.values(m.sk).map(s => s.lv));
   const mercs = [mk('F (founder)', ENGINE.founder, 'quest', 1), mk('A', ENGINE.scribe, 'Library', 1), mk('B', { ...ENGINE.third, battle: ENGINE.thirdBattle }, 'Work Yard', 1)];
-  let recruits = 0;
+  let recruits = 0, pair = false; // pair: the easy squad's one-off switch to 2 (point 925)
   const recruit = w => { recruits++; const sk = recruits === nth ? { Survival: 1.5 } : recruits === nth + 1 ? { Tailoring: 1.5 } : {};
     // a specific skill's Job first (the Hunter's Lodge, the Tailor), then the Garden's place (a second Prestige staff), then the gatherers
     const job = sk.Survival ? "Hunter's Lodge" : sk.Tailoring ? 'Tailor' : mercs.filter(m => m.job === 'Work Yard').length <= mercs.filter(m => m.job === 'Farm').length ? 'Work Yard' : 'Farm';
@@ -130,10 +130,12 @@ function simulate1(x) {
       else { gold -= (1 - s1) * priceT15[1] + s1 * stepPrice[1]; spendMats((1 - s1) * priceT15[0] + s1 * stepPrice[0], mixT15); } }
     if (gen[0] + gen[1]) acts.push(`${gen[0] + gen[1]} other T1 purchase${gen[0] + gen[1] > 1 ? 's' : ''} (${gen[0]} T1, ${gen[1]} T1.5: ${Math.round(s1 * 100)}% of the T1.5 ones tier steps; stone and hides from the stall)`);
     const bought0 = Object.fromEntries(Object.keys(st0).map(g => [g, Math.max(0, (st0[g] ?? 0) - (st[g] ?? 0))])); // the goods the week's purchases took
-    // ---- staffing: the Librarian (Lore) always; the founder and the 2nd fighter quest (squad 2 once the 2nd fighter is Lv 2); an Inn week
+    // ---- staffing: the Librarian (Lore) always; the founder and the 2nd fighter quest (squad 2 for good once the company's manpower in use
+    // reaches SQUAD_MANPOWER, D-1103 point 925: the mercs, no thralls in T1 here); an Inn week
     // (the founder, the one Leadership merc, recruits; no quest) while the company is under the next level's manpower row
     const target = row(Math.min(T.MAX_LEVEL, lead + 1)).m, inn = standing.has('Inn') && mercs.length + tickets < Math.min(limit, roomCaps[1], target);
-    const F = mercs[0], B = mercs[2], squad = inn ? [] : lvl(B) >= 2 ? [F, B] : [F];
+    if (mercs.length >= T.SQUAD_MANPOWER) pair = true;
+    const F = mercs[0], B = mercs[2], squad = inn ? [] : pair ? [F, B] : [F];
     // the Garden is staffed once Prestige binds (Claude's sensible player): the free Prestige under a week's purchases, or the next rung's
     // manpower wanted (the company at its limit, the next row asking more); its Gardener works the Farm or the Work Yard before that
     const nextRung = rungs[paidRungs], wantP = free() < 2 * treePer || (mercs.length + tickets >= limit && target > limit && nextRung && nextRung[1] > 0);

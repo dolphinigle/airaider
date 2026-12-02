@@ -13,7 +13,7 @@ import { FACTION, envoyName, factionHook, factionLoot, factionOf, leanPick, othe
 import { edgeState, power } from '../fight';
 import { dealLine, fightSlots } from '../fight/foes';
 import { abilityLevel } from '../roster';
-import { activeNodes, buildingEff, holdOrder, rungsPaid, treeOf } from '../base';
+import { activeNodes, buildingEff, holdOrder, manpowerUsed, mpText, rungsPaid, treeOf } from '../base';
 import { questSky, questStamp } from '../events/read';
 import { difficultyOdds, dropWords, loot } from '../loot';
 import { goldChance, goldShare, levelTier } from '../loot/table';
@@ -60,18 +60,19 @@ export const weeksLeft = (s: GameState, q: Quest): number | null => (q.stands ==
 export const TARGET_KINDS: TargetKind[] = ['gold', 'recruit', 'captive', 'goods'];
 
 /**
- * The easy squad's size by the game's progress, 1 → 2 (D-0293), never above the roster. balance.md (E-0039 r4): size 2 once the 2nd
- * best fighter (merc level, battle skill held) reaches its row's level (P.quest.squadSize).
+ * The easy squad's size, 1 → 2 (D-0293), never above the roster. D-1103 point 925 (the designer: "switch to 2 mercs should only happen once
+ * you have 5 manpower", "5 FILLED manpower", "its a one off switch, once turned on, doesnt go back even if later manpower decrease"): 2 once
+ * the manpower in use (mercs + thralls at their share, manpowerUsed) reaches P.quest.squadManpower, kept on for good by s.quest.pair
+ * (latchSquad, after every step). Was: 2 once the 2nd best fighter reached Lv 2 (P.quest.squadSize, D-1106).
  */
-const fighterLevels = (s: GameState): number[] => s.roster.mercs.filter(m => m.battle.length).map(m => m.level).sort((a, b) => b - a);
+const pairNow = (s: GameState): boolean => !!s.quest.pair || manpowerUsed(s) >= P.quest.squadManpower - 1e-9;
 export function squadSize(s: GameState): 1 | 2 {
-  const lv = fighterLevels(s);
-  let size = 1;
-  for (const [level, n] of P.quest.squadSize) if ((lv[n - 1] ?? (n === 1 ? 1 : 0)) >= level) size = n;
-  return Math.max(1, Math.min(2, size, s.roster.mercs.length)) as 1 | 2;
+  return Math.max(1, Math.min(pairNow(s) ? 2 : 1, s.roster.mercs.length)) as 1 | 2;
 }
+/** Point 924: the switch to 2 turns on for good the first step the manpower in use reaches the line (index.ts step). */
+export function latchSquad(s: GameState): void { if (!s.quest.pair && pairNow(s)) s.quest.pair = true; }
 /** D-1105 (the designer: "easy always 2", "merc third slot is ALWAYS NECESSARY for medium/hard/nightmare quests"): a card's squad is its
- *  difficulty's: easy the easy squad (squadSize: 2, 1 before the 2nd fighter's step), medium and harder always 3 (replaces D-0940's upgrade). */
+ *  difficulty's: easy the easy squad (squadSize: 2, 1 before the manpower step, point 925), medium and harder always 3 (replaces D-0940's upgrade). */
 export const cardSize = (d: Difficulty, s: GameState): 1 | 2 | 3 => (d === 'easy' ? squadSize(s) : 3);
 /** The squad the board's world level reads (D-0521): its largest card's, three once the War Room deals medium or harder cards. */
 export const worldSquad = (s: GameState): 1 | 2 | 3 => (mediumOpen(s) || hardOpen(s) || nightmareOpen(s) ? 3 : squadSize(s));
@@ -81,11 +82,9 @@ export interface SquadStep { size: number; line: string; short: string }
 /** Read helper (board): the easy squad's next step and how far the roster is from it, so the player sees the goal
  *  (E-0039 playtest r5: a step came with nothing on screen saying so). D-1105: none past 2 (the third seat is a medium+ card's). */
 export function nextSquadStep(s: GameState): SquadStep | null {
-  const size = squadSize(s), lv = fighterLevels(s);
-  const row = P.quest.squadSize.find(([, n]) => n > size);
-  if (!row) return null;
-  const [level, n] = row;
-  return { size: n, line: `once a ${n === 2 ? '2nd' : `${n}th`} fighter reaches Lv ${level} (now Lv ${lv[n - 1] ?? 0})`, short: `Lv ${level} fighter opens this` };
+  if (pairNow(s)) return null;
+  const want = P.quest.squadManpower;
+  return { size: 2, line: `once ${want} manpower is filled (now ${mpText(manpowerUsed(s))}; then for good)`, short: `${want} manpower opens this` };
 }
 
 /**

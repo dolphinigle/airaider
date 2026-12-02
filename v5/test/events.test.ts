@@ -443,6 +443,7 @@ describe('D-1131 (D-1103 point 505): the Windfall Cart pays one or two mercs\' W
     const cart = (lv: number): [number, number, string] => {
       const s = newGame({ seed: 1 });
       for (const m of s.roster.mercs) { m.level = lv; m.moraleLevel = lv; for (const k of Object.values(m.skills)) if (k) k.level = lv; }
+      s.quest.pair = true; // D-1103 point 925: a company this far on has filled 5 manpower once (its easy squad is 2)
       s.rng = seedRng(7);
       // D-1136: the cart's good is one of the base's own goods (ownGoods: every line's build materials since FT-048), read off its note
       const note = dealNow(s, EVENT_BY_ID['free.goods']!, [])!, L = worldLevel(s, worldSquad(s)), merc = workW(L) * (1 + effTarget(L));

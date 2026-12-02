@@ -333,21 +333,20 @@ describe('D-1123 a seeded game: the week step', () => {
     // ties, Asuro Bansag and Shurka Tarclub drift apart at 13 and become rivals at 17, two friendships drift apart at week 29
     // D-1103 point 911 (the founder is the avatar: no wage, never leaves): seed 9's gold and hires move: Ska Heathbite joins the ties,
     // Savka Roslaniec and Ska become best friends at 28, Shurka and Ska good friends at 30
+    // D-1103 point 925 (the easy squad 1 until 5 manpower is filled): seed 9's quests and gold move from week 2: Ska Heathbite never
+    // joins the ties; Asuro Bansag and Shurka Tarclub rivals at 6, the hatchet buried at 26
     expect(ties).toEqual([
-      "8 Asuro Bansag and Shurka Tarclub became friends (a good time at the base).",
-      "20 Savka Roslaniec and Ska Heathbite became friends (a good time at the base).",
-      "21 Shurka Tarclub and Ska Heathbite became friends (a good time at the base).",
-      "23 Savka Roslaniec and Ska Heathbite became good friends (a good time at the base).",
-      "28 Savka Roslaniec and Ska Heathbite became best friends (a good time at the base).",
-      "30 Shurka Tarclub and Ska Heathbite became good friends (a good time at the base).",
+      "6 Asuro Bansag and Shurka Tarclub became rivals (a bad time at the base).",
+      "22 Savka Roslaniec and Asuro Bansag became friends (a good time at the base).",
+      "23 Savka Roslaniec and Shurka Tarclub became friends (a good time at the base).",
+      "26 Asuro Bansag and Shurka Tarclub buried the hatchet.",
     ]);
-    expect(s.report!.company ?? []).toEqual(["★★½ Shurka Tarclub and Ska Heathbite became good friends (a good time at the base)."]); // D-1103 point 911: week 30's tie posted
-    // the card: m1 holds no tie on the merged tree, so the card read is Shurka Tarclub's (in every tie above)
+    expect(s.report!.company ?? []).toEqual([]); // point 925: no tie in week 30, nothing posted
+    // the card: m1 holds no tie on the merged tree, so the card read is Shurka Tarclub's
     const shurka = s.roster.mercs.find(m => m.name === 'Shurka Tarclub')!;
     expect(relationsView(s, shurka.id).rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      "good friend of Ska Heathbite \u00b7 40 \u00b7 3 \u00b7 good at the base (week 30)", // D-1103 point 911: seed 9's ties moved
-      "on bad terms with Savka Roslaniec \u00b7 -7 \u00b7 -1 \u00b7 bad at the base (week 26)",
-      "just met Sukki Saffron \u00b7 6 \u00b7 1 \u00b7 good at the base (week 28)",
+      "friend of Savka Roslaniec \u00b7 20 \u00b7 -1 \u00b7 good at the base (week 28)", // D-1103 point 925: seed 9's ties moved
+      "on bad terms with Asuro Bansag \u00b7 -9 \u00b7 -4 \u00b7 bad at the base (week 29)",
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {

@@ -42,8 +42,9 @@ export function checkRules(D, C, ops) {
   for (const [L, sp] of [[16, [3, 13, 5, 6]], [21, [3, 15, 7, 9]]]) { const r = row(L); if (!eqJ([r.squad, r.producers, r.mStaff, r.pStaff], sp)) bad('R8', `Lv ${L}: squad / producers / Morale / Prestige staff ${[r.squad, r.producers, r.mStaff, r.pStaff].join(' / ')}, the designer's ${sp.join(' / ')}`, 'the staff rows'); }
   for (let L = 2; L <= T.MAX_LEVEL; L++) if (row(L).m < row(L - 1).m) bad('R8', `Lv ${L}: manpower falls`, 'MANPOWER');
   // R9 (D-1105, the designer: "easy always 2", "merc third slot is ALWAYS NECESSARY for medium/hard/nightmare quests"): the squad is the
-  // difficulty's, easy 2 (1 at Lv 1), medium and harder 3, and the row's squad column is its weekly quest's
-  for (const L of LEVELS) for (const d of Object.keys(T.QUEST)) { const want = d === 'easy' ? (L === 1 ? 1 : 2) : 3;
+  // difficulty's, easy 2 (1 until the manpower row holds SQUAD_MANPOWER, D-1103 point 925), medium and harder 3, and the row's squad column
+  // is its weekly quest's
+  for (const L of LEVELS) for (const d of Object.keys(T.QUEST)) { const want = d === 'easy' ? (row(L).m >= T.SQUAD_MANPOWER ? 2 : 1) : 3;
     if (T.SQUAD(d, L) !== want) { bad('R9', `Lv ${L}: ${d}'s squad ${T.SQUAD(d, L)}, the ruling's ${want}`, 'SQUAD'); break; } }
   for (const r of D.rows) if (r.squad !== T.SQUAD(r.wq.d, r.L)) bad('R9', `Lv ${r.L}: the row's squad ${r.squad}, its weekly ${r.wq.d} quest's ${T.SQUAD(r.wq.d, r.L)}`, 'keyRow');
   // R10: the worker places read the Morale goods with the squad's WP in (T1: the walkthrough's draw)

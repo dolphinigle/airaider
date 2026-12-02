@@ -8,7 +8,7 @@ import { clone, cmdKey, err } from './util';
 import { applyWeekCommand, settle, weekChoices } from './week';
 import { applyBaseCommand, baseChoices, hasEff, houseUnit, isHousing, newBase, recountPrestige, syncOver, syncWorn } from './base';
 import { applyRosterCommand, newRoster, rosterChoices, starters } from './roster';
-import { applyQuestCommand, makeBoard, newQuestState, questChoices } from './quest';
+import { applyQuestCommand, latchSquad, makeBoard, newQuestState, questChoices } from './quest';
 import { BROKER, OFFICE, applyContractsCommand, brokerChoices, contractsChoices, dealBoard, dealBroker, newContracts } from './contracts';
 import { applyAiText, pruneAi, recruitRequest } from './text';
 import { applyInventoryCommand, inventoryChoices, newInventory } from './inventory';
@@ -207,6 +207,7 @@ export function step(input: GameState, cmd: Command, listed?: Choice[]): StepRes
   settle(s, ev);
   syncWorn(s);
   syncOver(s);
+  latchSquad(s); // D-1103 point 925: the easy squad's switch to 2 stays on once the manpower in use has reached its line
   relationsStep(input, s, ev); // D-1123: newcomers roll kin and take their first standings; a unit gone gives its leaving moodlets
   chronicleStep(input, s, ev); // D-1121: the step's memories, from its events and what changed on the units
   pruneAi(s);

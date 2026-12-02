@@ -95,9 +95,11 @@ describe('housing slots (D-1200)', () => {
     expect(dorm(s).tier).toBe(2); // one BuildingState for both slots
   });
 
-  it('the auto-player fills the 4 beds, then buys a second Dormitory slot into an opened slot (seed 1, by week 40)', () => {
+  // D-1103 point 925 (the easy squad 1 until 5 manpower is filled): seed 1's auto-player earns at one merc longer and opens the second
+  // Dormitory slot at week 64 (was before week 40)
+  it('the auto-player fills the 4 beds, then buys a second Dormitory slot into an opened slot (seed 1, by week 80)', () => {
     let s = newGame({ seed: 1 });
-    const end = s.week + 40, before = Object.keys(s.base.hold.slots).length;
+    const end = s.week + 80, before = Object.keys(s.base.hold.slots).length;
     let full = false, grew = false;
     for (let guard = 0; (s.week < end && !grew) || s.phase !== 'plan' || s.screen.name !== 'board'; guard++) {
       if (guard > 200000) throw new Error(`stuck at week ${s.week}`);
