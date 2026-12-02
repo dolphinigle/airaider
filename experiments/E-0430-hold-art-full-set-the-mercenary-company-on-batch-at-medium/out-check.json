@@ -1339,5 +1339,1563 @@
   "final_game_quality": 8,
   "notes": "Same layout, props, and royal blue banner and table cloth across all six tiers. T1 to T2 is the weakest step: the walls and lighting warm up but the change is subtle. T3 shifts to cold grey stone, T4 to dark warm wood with gold trim, T5 to marble and chandeliers, and T6 to glowing teal magic. Each step reads clearly. The T6 magic theme drifts from the royal blue palette, though the blue cloth and banners keep it tied to the room colour. Tiers 1-5 are the priority and look coherent.",
   "fail": false
+ },
+ "chibi-arsenal": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Same layout in all six: central cabinet with bombs, scrolls and potions, side shelf, barrel, arrow stand, and sack. Each tier changes walls, floor, lighting and materials clearly, from log cabin to crystal-blue magic. The yellow T1-T6 labels are outside the art and excluded. No faces or text in the art. Tier 6's glow and tile floor shift the style a bit more than the others.",
+  "fail": false
+ },
+ "chibi-atelier": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "All six keep the same layout: easel with still life, stool, central table with teal cloth, chessboard, dice, pawn, brush pot, teal curtains, window, and shelf. Tiers escalate clearly from rustic log cabin (T1) to timber (T2), stone (T3), gilded royal (T4-T5), and glowing ice-magic (T6). Yellow T labels are outside the art and excluded. No text, badges, or faces in the art.",
+  "fail": false
+ },
+ "chibi-bathhouse": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 8,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Every tier reads clearly as a bathhouse with a tub, towels, bucket, and stone heater. Tub and stove layout stay consistent while materials and decor escalate from log cabin to gilded marble to crystal-blue. T6's tub and stove drift most in design. The art has no text or faces; the T1-T6 labels are outside the art.",
+  "fail": false
+ },
+ "chibi-brokers-hall": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 8,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Every tier keeps the same layout: green-draped counter, gold bell, brown chest, papers cabinet, chair, and a window with green curtains. Tiers escalate clearly from log cabin to wood hall, stone, gilded wood, marble with chandeliers, and teal magic. Minor drift: the cabinet and chair change design in T4 and T6, and the T1 cloth hangs differently. No text or faces in the art.",
+  "fail": false
+ },
+ "chibi-captive-market": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Gavel podium, orange drape, bench and chest layout stay consistent across all six tiers. Each tier shifts clearly in material and theme: rustic logs, timber frame, grey stone, dark wood with carpet, gold marble, and teal sci-fi. No text or faces in the art; the yellow labels are yours. Minor issues only: T1's torn drape reads as intentional damage, and T6's floor glow is busier than the rest.",
+  "fail": false
+ },
+ "chibi-captive-yard": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 9,
+  "notes": "Every tier keeps the same layout: well, bucket, planter, stool, pitcher stand, teal drape, and windows. Materials escalate from log cabin to wood, castle stone, gilded, marble, and ice crystal. Art has no text or faces; yellow T-labels excluded as instructed.",
+  "fail": false
+ },
+ "chibi-common-room": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Every tier keeps the same layout: window over fireplace, two armchairs, round rug, side table, shelf, and target shield. Materials and decor change clearly from log cabin (T1) to half-timber (T2), stone castle (T3), dark wood (T4), marble palace (T5), and magical blue (T6). Banners show heraldic emblems, not text. Clean cartoon style; T6 is slightly busier than the rest.",
+  "fail": false
+ },
+ "chibi-discipline-yard": {
+  "reads_as_the_room": 8,
+  "same_piece_every_tier": 8,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Bell frame, banner, pillars and broom rack stay consistent across all six tiers. Each tier shifts clearly in palette and material: damaged log cabin, warm timber, grey stone, rug, marble, and cyan magic. The T1 banner's ragged edge reads as intentional wear. Yellow T-labels ignored; no faces.",
+  "fail": false
+ },
+ "chibi-dormitory": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 8,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Same bunk bed silhouette, blue bedding, wardrobe, nightstand, and rug across all tiers, with materials progressing from log to wood, iron, gold, and glowing crystal. Backgrounds and palettes differ clearly per tier. No text or faces; wall banners show lion emblems only. Minor oddities: T1 bed posts are loosely drawn, and T6 floating orbs are a bit busy.",
+  "fail": false
+ },
+ "chibi-infirmary": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 8,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Every tier keeps the same infirmary layout: two beds, teal privacy curtain, shelf with jars, sink, mortar, stool, and bucket. Each tier changes the setting clearly, from log cabin to timber, stone, lantern-lit wood, gold palace, and glowing blue magic. Minor layout shifts occur, such as window and cabinet placement in T4 and T5. Yellow labels are the only text and are excluded as instructed.",
+  "fail": false
+ },
+ "chibi-inn": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Clear inn in every tile: banner, barrel stack, bell, tankards, bar, stools. Same layout throughout. Tiers escalate from log cabin to stone, paneled wood, marble with chandelier, then teal magical. Art has no text or faces; the yellow T labels are yours.",
+  "fail": false
+ },
+ "chibi-laundry": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 8,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Every tier reads clearly as a laundry: the tub, wringer, purple cloth, and clothesline persist. Backgrounds escalate from log cabin to wood, stone, gold marble, and cyan magic, with added lamps, lavender, and chandelier. Clean cartoon outlines and consistent style. Minor issues: the hanging shirts are a bit awkward in places. Yellow T1-T6 labels excluded as user-added.",
+  "fail": false
+ },
+ "chibi-mess-hall": {
+  "reads_as_the_room": 8,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Table, bench, pitcher, bowls, and window stay in the same spots across all tiers. Progression runs log cabin, timber, stone with banners, gold/red royal, marble with chandelier, then teal magic. Clean outlines and consistent style. The T1-T6 labels are your overlay and were excluded. Minor stylistic drift in T6's glow and floor pattern.",
+  "fail": false
+ },
+ "chibi-prison": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": true,
+  "quality": 8,
+  "notes": "Every tier keeps the same layout: barred cells with red cushions, key ring on the wall, table with kettle and chest, stool, and a top window. Materials and decor escalate from log cabin to timber, stone with torches, gold and banners, marble with chandelier, and finally blue magic glow. The yellow T1-T6 labels are present as text, as you noted. No faces appear. Style is consistent and clean at icon size.",
+  "fail": true
+ },
+ "chibi-reliquary": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Same arched Reliquary alcove, crown, chalice, orb, banners, and side table in all six. Tiers progress clearly from rough log cabin (T1) to timber (T2), grey stone (T3), gold-lit with rug (T4), marble and gold (T5), and teal magical (T6). Style is consistent. Art has no text or faces; the T1-T6 labels are the user's overlay. Minor busyness in T1's ceiling and T5's candle clustering at small size.",
+  "fail": false
+ },
+ "chibi-scriptorium": {
+  "reads_as_the_room": 8,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Desk, quill and ink, scroll shelf, and parchment frame stay consistent across all six tiers. Materials and palette escalate clearly from log cabin to timber, stone, dark wood, gold marble, and teal crystal. Style is cohesive. The yellow T1-T6 labels are excluded as instructed; the art itself has no text or faces.",
+  "fail": false
+ },
+ "chibi-tavern": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Barrel pyramid, taps, stool, guitar, and jugs stay in the same layout across all six tiers. Materials and palette escalate clearly from log cabin (T1) to stone (T3), gold marble (T5), and teal magic (T6). No text or faces in the art; the T1-T6 labels are the user's overlay.",
+  "fail": false
+ },
+ "chibi-thrall-mess": {
+  "reads_as_the_room": 8,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Same cauldron, table, bread chair, sack, barrel, and towel layout in all six tiers. Walls and lighting progress from log cabin to timber, stone with lanterns, banners and red rug, gold marble, then teal magic glow. Clean cartoon outlines and consistent style. The yellow T1-T6 labels are the user's and were excluded. No text or faces in the art.",
+  "fail": false
+ },
+ "chibi-torture-chamber": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 8,
+  "tiers_distinct": 8,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "All six tiers show the same throne, chains, candelabra, and bookshelf layout, with a red banner and red seat cushion as constants. Progression is clear: T1 rustic log walls and sack, T2 timber-frame with a lit warm interior, T3 grey stone with fleur-de-lis banners, T4 wood panels with curtains and a red runner, T5 marble with gold and chandeliers, T6 teal crystal with glowing blue magic circles and orbs. Minor drift: the throne's back and armrest ornaments vary slightly between tiers, and T1 lacks the candelabra on the left. Icons read clearly at small size. No text, badges, or faces apart from the user's own T1-T6 labels.",
+  "fail": false
+ },
+ "chibi-war-room": {
+  "reads_as_the_room": 9,
+  "same_piece_every_tier": 9,
+  "tiers_distinct": 9,
+  "any_text_badges_or_faces": false,
+  "quality": 8,
+  "notes": "Same War Room layout in all six tiers: banner, map table, cannon, spears, shields. Materials and palette escalate from rough log cabin (T1) to stone (T3), dark wood with rug (T4), gold marble (T5), and blue magic glow (T6). Yellow T1-T6 labels excluded as instructed. No faces or art text.",
+  "fail": false
+ },
+ "room-alchemy-lab-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   8,
+   8,
+   8,
+   8,
+   9,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 7,
+   "2-3": 8,
+   "3-4": 8,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 7,
+  "windows": "Blue sky in every tier. T1 and T2 have small rectangular windows, T3 and T5 have arched windows, T4 has rectangular windows, and T6 has arched teal-framed windows.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same room, layout, and props in all six tiers, and the lilac cloth appears in each. Tiers progress clearly from rustic cabin (T1) to timber (T2), stone castle (T3), dark wood (T4), gold marble (T5), and teal crystal (T6). T6 is the most stylised and busiest, and its teal palette strongly overrides the room's original warm tones.",
+  "fail": false
+ },
+ "room-alchemy-lab-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   7,
+   8,
+   8,
+   8,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 6,
+   "2-3": 8,
+   "3-4": 8,
+   "4-5": 8,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "None visible in any tier. Light comes from wall sconces and hanging lanterns, plus chandeliers in T5 and blue glowing lanterns in T6.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Layout, still, shelves, table and lilac banner stay consistent across all tiers. T1-T2 use exposed timber beams and warm plaster that read more above-ground than the below-ground brief; T3-T6 fit better with stone arches. T5-T6 are the most distinct steps.",
+  "fail": false
+ },
+ "room-apothecary-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   6,
+   7,
+   8,
+   8,
+   8,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 6,
+   "2-3": 7,
+   "3-4": 6,
+   "4-5": 8,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "Blue daytime sky in every tier. T1 and T2 have rectangular windows, T3 arched stone windows, T4 rectangular windows with green curtains, T5 and T6 arched windows.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 7,
+  "notes": "Layout, props, and the olive-green banners and cloths stay consistent across all six tiers, so it reads as one room upgraded. T1 to T2 and T3 to T4 are the weakest steps, since the main change is wall and floor material. T5 to T6 is the most distinct, with a dark teal palette and glowing blue accents that may feel less apothecary-like. Floors run to the bottom edge in every panel. The yellow labels were excluded from the assessment.",
+  "fail": false
+ },
+ "room-apothecary-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   7,
+   6,
+   8,
+   8,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 5,
+   "2-3": 7,
+   "3-4": 8,
+   "4-5": 8,
+   "5-6": 9
+  },
+  "room_colour_kept": 8,
+  "windows": "None visible. The walls show only lanterns, banners, and herb bundles.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Layout is consistent across all six tiers: central cabinet, olive banner, mortar and scales, scroll table, stools, chest, and hanging herbs. Tiers 1-2 lack arches and tier 3 is a cool grey that reads a bit flat. Tiers 4-6 step up clearly in materials and lighting. Tier 6's glowing floor circle is the busiest element. The olive cloth stays in every tier, but the overall palette shifts strongly by design.",
+  "fail": false
+ },
+ "room-armory-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   8,
+   9,
+   8,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 6,
+   "2-3": 8,
+   "3-4": 8,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 8,
+  "windows": "Blue sky in every tier: small rectangular windows in T1, T2 and T4; arched windows in T3, T5 and T6.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Layout is consistent across all tiers: armor stand left, sword-sunburst shield centre, helmet shelf and chest right. Materials escalate from rough wood and dirt (T1) through plank, stone, dark wood and gold (T3-T4) to marble (T5) and glowing teal magic (T6). T1 reads a little plain and T6's glow and tint shift is the strongest departure from the base style. Navy banners appear in every tier, though faded in T1. The armor figures are mannequin suits, not people.",
+  "fail": false
+ },
+ "room-armory-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   6,
+   7,
+   8,
+   7,
+   6
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 8,
+   "2-3": 7,
+   "3-4": 8,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "none visible",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 7,
+  "notes": "Layout, sword wheel, armour stand, banner, helmet shelf and chest stay consistent across all tiers, and navy cloth is kept throughout. T2 reads more like a bright above-ground room than a below-ground armory, and T5's chandeliers and T6's glowing teal crystal push the room away from its base. The T1 to T4 progression is clear, and T4 looks best.",
+  "fail": false
+ },
+ "room-brewery-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   7,
+   8,
+   8,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 8,
+   "2-3": 8,
+   "3-4": 7,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 8,
+  "windows": "Blue daytime sky through windows in every tier: square windows in T1, T2 and T4, arched windows in T3, T5 and T6.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Layout, copper still, press, barrels, ladder, bottle crate and orange-cloth sack are consistent across all tiers. Walls and floors change clearly per tier (log cabin, timber hall, stone castle, panelled hall with banners, marble palace, teal crystal). T3 and T4 are the closest pair. T6 is the busiest and could use a calmer floor. The orange cloth stays visible in every tier but is muted in T1.",
+  "fail": false
+ },
+ "room-brewery-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   7,
+   7,
+   8,
+   8,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 6,
+   "2-3": 7,
+   "3-4": 8,
+   "4-5": 8,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "none visible",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Layout, copper still, press, barrels, ladder and orange cloth stay constant across all tiers. T1 and T2 differ mainly in wall tone and lighting, so 1-2 is the weakest step. T6's glowing floor and teal magic is a strong jump. Floors run to the bottom edge in every tier. The T1-T6 labels were ignored.",
+  "fail": false
+ },
+ "room-colosseum-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   7,
+   7,
+   8,
+   9,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 6,
+   "2-3": 7,
+   "3-4": 7,
+   "4-5": 8,
+   "5-6": 8
+  },
+  "room_colour_kept": 8,
+  "windows": "T1-T2: small square windows showing blue sky. T3-T6: arched windows showing blue sky.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same layout in every tier (central arched double door, spear rack left, tiered benches right, railing and posts). Red banners and red cushions carry through all six. Palette and materials shift per tier. T6 ice/teal is the most divergent. T1 and T2 are the closest pair. Yellow T-labels excluded from the text check.",
+  "fail": false
+ },
+ "room-colosseum-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   7,
+   7,
+   8,
+   9,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 7,
+   "2-3": 6,
+   "3-4": 8,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "None visible. The room is shown as underground with no windows or openings to outside in any tier.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same layout in all six tiers: arched double doors, red and cream banners, spear rack left, red-cushioned seat right, rope barriers. T2 and T3 share the same palette family, so that step is the weakest. T1 is dim and T6 has a strong blue shift, but both still read as the same room. Floor runs to the bottom edge in every tier.",
+  "fail": false
+ },
+ "room-contracts-office-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   8,
+   8,
+   9,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 8,
+   "2-3": 9,
+   "3-4": 9,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "Arched or square windows showing plain blue sky only, no scenery or clouds, in all six tiers",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same layout in all tiers: bookshelf left, central desk with candle and vase, throne-style chair, crates right. Red sealing-wax cloth on desk and chair is present throughout. T1 is the roughest, with a torn tent canopy and dim log walls. T5 and T6 are the most ornate. Scroll stacks have no legible text.",
+  "fail": false
+ },
+ "room-contracts-office-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   6,
+   8,
+   7,
+   8,
+   8,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 7,
+   "2-3": 6,
+   "3-4": 7,
+   "4-5": 7,
+   "5-6": 8
+  },
+  "room_colour_kept": 9,
+  "windows": "None visible in any tier. Light comes from lanterns (T1-T4), chandeliers (T5), and glowing blue orbs and runes (T6).",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 7,
+  "notes": "Layout, props, and red cloth stay consistent across all six tiers, so it reads as one room. T1 is muddy and dim. T2 and T4 look the most finished. T2-T3 is the weakest step, since the banners and layout barely change. T6's teal palette and glowing runes break from the warm red-and-gold scheme, though they still read as an upgrade. No text, people, or windows appear in any tier.",
+  "fail": false
+ },
+ "room-embassy-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   6,
+   7,
+   8,
+   8,
+   9,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 7,
+   "2-3": 8,
+   "3-4": 7,
+   "4-5": 8,
+   "5-6": 6
+  },
+  "room_colour_kept": 9,
+  "windows": "Arched or rectangular windows showing a plain pale blue sky in all tiers; no scenery, no people visible through them.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same room layout and purple banner/table set carried through all six tiers, with the materials progressing from rough log cabin (T1) to timber hall, grey stone, dark wood, gilded marble, and a glowing crystal/ice variant (T6). T1 reads as the weakest, with a muddy floor and drab palette. T5 to T6 is the largest jump in mood and is the most stylistically divergent; T6 may need its magical glow toned down to stay consistent with the Embassy's royal theme. Purple cloth is present in every tier.",
+  "fail": false
+ },
+ "room-embassy-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   6,
+   8,
+   8,
+   8,
+   8,
+   6
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 7,
+   "2-3": 6,
+   "3-4": 6,
+   "4-5": 8,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "None visible. Walls are stone, wood, marble or glowing rock; no windows in any tier.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 7,
+  "notes": "Same layout, table, banners, chest and ewer in all tiers, with purple cloth kept throughout. T1 is rough and dim, T2 warm and bright, T3 cool grey stone, T4 dark wood and gold-trimmed, T5 gleaming marble with chandeliers, T6 teal and glowing arcane. T1 and T6 look least polished, and T2 vs T3 and T3 vs T4 are the least distinct steps. The floor reaches the bottom edge in all panels.",
+  "fail": false
+ },
+ "room-farm-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   7,
+   8,
+   9,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 8,
+   "2-3": 8,
+   "3-4": 9,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 3,
+  "windows": "Every tier shows a plain blue sky with no clouds. T1 and T2 have small rectangular windows; T3 to T6 have tall arched windows (gold-framed in T5).",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Layout, props, and the produce stall are identical across tiers, so it reads as one room upgraded. Wall, floor, and lighting materials change clearly at each step. The straw-yellow cloth is only present in T1 (tan tarp ceiling). T4 and T5 switch to gold banners and trim, and T6 uses blue banners and a glowing teal look, so the colour requirement is not met from T2 onward. T3 is cold grey stone and reads a little flat next to T2 and T4.",
+  "fail": false
+ },
+ "room-garden-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   8,
+   8,
+   9,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 7,
+   "2-3": 8,
+   "3-4": 8,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 7,
+  "windows": "Clear blue daytime sky in every tier. Rectangular in T1, T2 and T4 (T4 with gold curtains), arched in T3, T5 and T6. No scenery visible.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Fountain, planter, arch, bench and windows stay in the same positions across tiers, so it reads as one room. Yellow cloth appears in all six, but the overall palette shifts a lot (wood, grey stone, dark wood, white marble, teal magic), so the room colour is only partly kept. T1's dirt floor is the weakest. T6's glowing floor cracks are busy but fit the magic theme. Fleur-de-lis motifs are symbols, not text.",
+  "fail": false
+ },
+ "room-garden-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   6,
+   7,
+   6,
+   7,
+   8,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 7,
+   "2-3": 8,
+   "3-4": 7,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 5,
+  "windows": "none visible; the room is below ground with no windows",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 7,
+  "notes": "Same layout in all tiers (fountain, flower arch, planter, bench, lanterns). Yellow cloth appears in every tier. Walls and palette shift a lot, from brown and grey to white-gold and teal, so the room's identity drifts. T5 is the most polished. T6's teal, crystal look is a strong jump but reads as a different room style. T1 is the dimmest and reads most like a starting state.",
+  "fail": false
+ },
+ "room-guild-hall-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   7,
+   8,
+   8,
+   8,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 7,
+   "2-3": 8,
+   "3-4": 8,
+   "4-5": 8,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "Plain clear blue sky in every tier, with no landscape, buildings, or other detail visible. T1/T2 have small square windows, T3/T5/T6 arched, T4 rectangular.",
+  "floor_to_bottom": true,
+  "any_text_or_people": true,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same room layout and props carry across all tiers, so the upgrade reads clearly. Burgundy banner and runner stay consistent. T1 is the grimiest, with torn cloth, but nothing cruel. Notice-board papers show illegible scribbles only; no readable text or people.",
+  "fail": true
+ },
+ "room-guild-hall-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   6,
+   8,
+   8,
+   8,
+   9,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 6,
+   "2-3": 6,
+   "3-4": 6,
+   "4-5": 7,
+   "5-6": 7
+  },
+  "room_colour_kept": 9,
+  "windows": "None visible. Walls are stone, wood, or marble with lanterns, chandeliers, or glowing blue orbs as the light sources.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same layout, table, banner, noticeboard, lectern, and chest in all six tiers, with burgundy cloth kept throughout. Each tier shifts material and lighting: T1 rough earth-toned stone, T2 warm cream and wood, T3 cool grey stone, T4 dark wood and arches, T5 gilded marble with chandeliers, T6 teal crystal with blue glow. T1 and T2 are the least distinct pair because their palettes are close. T6 is a strong endpoint but its cool palette is a large jump from the warm tiers, so consider a mid-step between T5 and T6. The noticeboard shows documents with seals, and the paper has no legible text. Floors run to the bottom edge in every panel.",
+  "fail": false
+ },
+ "room-hunters-lodge-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   8,
+   8,
+   8,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 8,
+   "2-3": 8,
+   "3-4": 8,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 6,
+  "windows": "Daytime blue sky through rectangular windows in T1-T2 and arched windows in T3-T6, with no visible scenery.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Layout (antler mount, fireplace, bow rack, herb rack, table, stool) is consistent across all tiers, and each tier changes materials and palette clearly. Green cloth is muted in T1 and T3 and shifts to teal in T6, so it is not bright moss green in every tier. T6's cyan magic glow departs from the lodge theme. Antlers and bows are normal hunting decor.",
+  "fail": false
+ },
+ "room-hunters-lodge-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   7,
+   7,
+   8,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 7,
+   "2-3": 7,
+   "3-4": 7,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 7,
+  "windows": "None visible; the room is underground, with arched stone or wood walls and lanterns instead.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Layout, props, and the moss-green cloak stay consistent across all tiers, so it reads as one room. T1 and T4 are both dark wood and fairly close. T5 and T6 are the most distinct steps. The green cloak is more muted in T1, T3, and T4 than in T2 and T5, so the bright moss green is only partly kept.",
+  "fail": false
+ },
+ "room-kitchen-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   8,
+   8,
+   8,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 7,
+   "2-3": 7,
+   "3-4": 8,
+   "4-5": 8,
+   "5-6": 8
+  },
+  "room_colour_kept": 7,
+  "windows": "Clear blue sky in every tier. T1 has small square windows, T2 and T4 have rectangular windows, T3, T5 and T6 have arched windows. No scenery or other content is visible.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same room layout, fireplace, cauldron, table and shelf are consistent across all six tiers, with a clear material progression from log cabin to brick, stone, ornate wood, marble and magical. The orange cloth stays in every tier. The palette shifts strongly (cool grey in T3, white and gold in T5, teal in T6), so colour continuity is the weakest point. T1 and T2 are the least distinct pair. The yellow labels are not part of the art and were excluded from scoring.",
+  "fail": false
+ },
+ "room-kitchen-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   6,
+   8,
+   8,
+   6
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 8,
+   "2-3": 7,
+   "3-4": 8,
+   "4-5": 8,
+   "5-6": 9
+  },
+  "room_colour_kept": 8,
+  "windows": "None visible. The room is below ground and is lit by lanterns, the fire, and blue crystal lights in T6.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Layout, fireplace, cauldron, shelves, and sacks stay consistent across all six tiers, and the orange cloths appear in each. T3 reads cold and grey, and T6's teal and blue crystal lighting drifts toward fantasy more than a kitchen. T1 is a bit dim. Floors reach the bottom edge in every tier.",
+  "fail": false
+ },
+ "room-laboratory-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   8,
+   8,
+   9,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 6,
+   "2-3": 7,
+   "3-4": 8,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "Daytime blue sky in every tier. T1, T2 and T4 have small rectangular windows; T3, T5 and T6 have arched windows.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same layout in all six tiers (armillary sphere, glowing orb, desk, bookshelf, banner), so the upgrade reads clearly. T1 is murky and T2 is closest to T1 in palette. T6 adds faint decorative rune glyphs on the floor and banner, which are not readable text. Tiers 3 to 6 change the wall material most clearly. The indigo-and-gold banner and desk cloth persist in every tier.",
+  "fail": false
+ },
+ "room-library-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   8,
+   8,
+   9,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 8,
+   "2-3": 8,
+   "3-4": 8,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 7,
+  "windows": "Every tier has window openings showing plain blue sky with no outside scenery. T1 has two small square windows, T2 two windows with green curtains, T3 two tall arched windows in stone, T4 two windows with green drapes, T5 two arched gold-framed windows, T6 two arched windows.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Layout is consistent across tiers: arched central bookshelf, ladder, desk left, lectern right, windows flanking. Each tier changes walls, floor, and materials clearly. T1's green cloth reads olive and muted rather than bright emerald. T6's teal palette shifts the room away from emerald, though its desk cloth stays green. Floors reach the bottom edge in all tiers.",
+  "fail": false
+ },
+ "room-library-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   6,
+   8,
+   8,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 8,
+   "2-3": 7,
+   "3-4": 7,
+   "4-5": 7,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "None visible. The room is below ground and has no windows in any tier.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same bookshelf arch, green banners, ladder, reading stand, stool and book stacks in all six tiers, so the room reads as one room. T1 is dim and T3 is cool and flat, the weakest of the set. T2, T4 and T5 are the clearest upgrades. T6's teal magic glow is a bigger jump than the other steps and fits a high tier, though it departs most from the earlier palette. Book pages show no legible text.",
+  "fail": false
+ },
+ "room-market-above": {
+  "same_room": 8,
+  "each_tier_looks_good": [
+   7,
+   8,
+   8,
+   8,
+   9,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 7,
+   "2-3": 8,
+   "3-4": 7,
+   "4-5": 7,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "Arched or rectangular windows in every tier showing a plain light-blue sky; no scenery, no people visible through them.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same market layout (striped stall, scales, fruit stand, barrels, sacks, cloth crate) carried across all six tiers, with the room's materials upgraded from rough log cabin (T1) to timber hall, stone keep, gilded marble, and finally a glowing teal magic hall (T6). The red-and-yellow striped awning appears in every tier. T6's magical styling is the biggest departure from the others, which is why 5-6 is the most distinct step. T1 is the roughest and reads a bit plain next to the rest. Floors run to the bottom edge in all tiers. No text, signs, or people appear. Nothing grim in any panel.",
+  "fail": false
+ },
+ "room-market-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   6,
+   8,
+   7,
+   8,
+   9,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 8,
+   "2-3": 7,
+   "3-4": 8,
+   "4-5": 8,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "none visible in any tier",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same layout in all six: fruit stall left, scales counter centre, barrels right, striped awnings and lanterns. T1 is dim cave with dirt walls and a wooden floor. T2 is warm cream plaster with stone tiles. T3 is cool grey stone arches. T4 is dark wood panelling with a gold-trimmed counter. T5 is marble and gold with chandeliers. T6 is teal crystal with blue glow. Red-and-yellow cloth appears in every tier. T1 is the weakest for readability, and T6 shifts the mood more than the other steps. The T1 and T6 floors are the least consistent with the rest of the set.",
+  "fail": false
+ },
+ "room-mine-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   8,
+   8,
+   8,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 7,
+   "2-3": 6,
+   "3-4": 8,
+   "4-5": 7,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "No windows in any tier. The only openings are the dark arched mine tunnels in the centre.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Layout, props, and ochre cloth stay consistent across all six tiers. T2 to T3 differs mainly in wall and floor colour, so it is the weakest step. T6 shifts furthest from a mine toward a crystal cavern but still reads as the same room. The yellow labels are not part of the art.",
+  "fail": false
+ },
+ "room-museum-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   8,
+   9,
+   9,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 7,
+   "2-3": 8,
+   "3-4": 8,
+   "4-5": 8,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "Arched or rectangular windows showing plain blue daytime sky in all tiers; no landscape or other scenery visible.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same layout, props, and teal drapes, banners, and ropes in every tier, so it reads as one room upgraded. T1 cabin is rough but readable. T2 and T3 differ clearly in material. T4 and T5 are both warm and gilded, so their step is the least distinct. T6 shifts to a dark teal crystal palette with glowing blue orbs, which is a bold change but still fits the teal theme. Yellow T-labels are excluded from the text check.",
+  "fail": false
+ },
+ "room-museum-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   6,
+   8,
+   7,
+   8,
+   9,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 8,
+   "2-3": 8,
+   "3-4": 8,
+   "4-5": 8,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "None visible. Only lanterns, chandeliers, and (T6) glowing blue orbs.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Layout, props, and teal banners and rope stay consistent across all six tiers. T1 is murky and low-contrast, so it may need brighter lighting to read well in side view. T6's blue glow and ice texture are busy and may compete with gameplay sprites. Each step changes material and palette clearly (rustic wood, cream, grey stone, arched wood, gold marble, crystal).",
+  "fail": false
+ },
+ "room-pasture-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   8,
+   8,
+   9,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 6,
+   "2-3": 8,
+   "3-4": 8,
+   "4-5": 8,
+   "5-6": 8
+  },
+  "room_colour_kept": 7,
+  "windows": "Arched or rectangular openings showing a plain light-blue sky in all tiers; no scenery, birds, or other content visible.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same room layout, goats, sheep, hay, milk churn, and egg basket carry through all six tiers, so the room reads as one space. T1 to T2 changes are subtle (wood floor and timber framing). Upgrades to T3 (stone), T4 (dark wood and gold), T5 (marble and gold), and T6 (crystal and ice) are clearly distinct. Barn-red cloth appears in every tier but is less prominent in T3 and T6, where it is mostly replaced by cooler tones. T6 is the most stylised and reads as a magical variant; the sky-blue windows keep it grounded. Floors reach the bottom edge in every panel.",
+  "fail": false
+ },
+ "room-reliquary-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   8,
+   8,
+   7,
+   8,
+   8,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 8,
+   "2-3": 7,
+   "3-4": 8,
+   "4-5": 7,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "No true windows. Arches and wall niches only. T6's arches show a dark teal backdrop with glowing blue orbs that could read as openings.",
+  "floor_to_bottom": true,
+  "any_text_or_people": true,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same layout, cabinet, crown, crystal, bust, and purple banners in all six tiers, so the upgrade reads clearly. T1 is murky and T3 is a bit cold and flat. T6's glowing floor circle is a strong finale. The stone bust is the only figure, and no text is visible.",
+  "fail": true
+ },
+ "room-salon-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   8,
+   8,
+   9,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 8,
+   "2-3": 9,
+   "3-4": 9,
+   "4-5": 10,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "Clear blue sky in all tiers, with no visible scenery. T1 and T2 have small square windows, T3, T5 and T6 have tall arched windows, and T4 has square windows with curtains.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same layout, sofa, harp, purple drapes, platform and table in all six, so the tiers read as one room. Each step changes the materials clearly: log cabin, timber tavern, grey stone, dark panelled wood, white marble and gold, then teal magic. T1 has a tent canvas ceiling and dirt floor that feel less finished. T6's glowing floor runes and orbs are the biggest style departure and may not suit the others.",
+  "fail": false
+ },
+ "room-salon-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   6,
+   7,
+   7,
+   8,
+   8,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 7,
+   "2-3": 8,
+   "3-4": 8,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "none visible",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Layout is consistent across tiers: chaise left, harp on dais under plum drapes, round table with chairs right. Palette and materials escalate from rustic wood (T1) to cream (T2), cold grey stone (T3), dark panelled wood (T4), white gold marble (T5), and glowing teal crystal (T6). T1 is murky and cluttered; T6 is the most stylised and could read as overdone.",
+  "fail": false
+ },
+ "room-shrine-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   8,
+   8,
+   9,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 8,
+   "2-3": 9,
+   "3-4": 9,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "Blue sky with soft clouds in all six tiers. Square openings in T1, T2 and T4, arched openings in T3, T5 and T6.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same layout, props and white-and-gold palette across all tiers, so the upgrade reads clearly. Materials change each step: logs, planks, grey stone, dark wood, marble, then teal magic. T1 has a tent-like cloth ceiling that is a little odd for a shrine. T6's blue lightning and glow is ominous but not grim. Floors run to the bottom edge in every panel.",
+  "fail": false
+ },
+ "room-shrine-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   7,
+   8,
+   9,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 8,
+   "2-3": 7,
+   "3-4": 8,
+   "4-5": 8,
+   "5-6": 8
+  },
+  "room_colour_kept": 6,
+  "windows": "none visible; the shrine is below ground and has no windows",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Layout, altar, sun medallion, side tables, chair and incense burner stay fixed across tiers, so it reads as one room. The white altar cloth with saffron border is kept in every tier, but wall and floor colour swing widely (dark brown T1/T4, cool grey T3, teal magic T6), so the palette is only partly kept. T1 has torn banners and a dim, rustic mood. T6's glowing orbs and reflective floor are a stylistic jump from the others. The yellow T labels are ignored.",
+  "fail": false
+ },
+ "room-smithy-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   7,
+   8,
+   8,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 7,
+   "2-3": 8,
+   "3-4": 8,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "Blue daytime sky in every tier. Square windows in T1, T2, and T4; arched windows in T3, T5, and T6.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Layout, fireplace, anvil, weapon rack, barrel, and shields stay consistent across tiers. Materials and palette shift clearly per tier: log cabin, plank, stone, dark wood with gold, marble, and magical ice-blue. T1 is the weakest, with a plain dirt floor and flatter lighting. T6 changes the colour palette strongly, so it may need a check for readability against other game elements.",
+  "fail": false
+ },
+ "room-smithy-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   7,
+   8,
+   8,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 8,
+   "2-3": 6,
+   "3-4": 7,
+   "4-5": 8,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "None visible. The room is below ground; light comes from lanterns, chandeliers, the forge fire and (in T6) blue crystals.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same camera, layout and props in all six tiers, so the upgrade reads clearly. T1 is quite dim and its floor is plain wood. T2 and T3 are close in layout, and T3 is the most muted. T5 is the busiest tier. T6 shifts to a teal fantasy palette, a bigger jump than the others. The red banner or drape appears in every tier.",
+  "fail": false
+ },
+ "room-tailor-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   8,
+   8,
+   9,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 7,
+   "2-3": 8,
+   "3-4": 6,
+   "4-5": 7,
+   "5-6": 7
+  },
+  "room_colour_kept": 9,
+  "windows": "Blue sky with light clouds through arched or rectangular windows in T1-T6; no outdoor scenery beyond sky. T2 and T4 have pink curtains; T5 and T6 have gold or ornate frames.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same layout, mannequin, loom, shelving, and rose-pink cloth carried through all tiers, so the room reads as one progression. Upgrades move from rough log cabin (T1) to timber-frame, stone, panelled wood, gilded marble, and crystal-blue magic (T6). T3-T4 are the least distinct pair since both add lanterns and warm wood tones. T6's blue glowing orbs and crystal floor are a strong endgame step. Labels are the only text; no people appear.",
+  "fail": false
+ },
+ "room-tailor-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   8,
+   8,
+   9,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 8,
+   "2-3": 8,
+   "3-4": 7,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "None visible. Lanterns and chandeliers serve as the light sources.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Layout is consistent across all tiers: mannequin left, loom centre, shelf right, pink banner, lanterns. Rose pink cloth stays the constant accent. T1 is dim and rustic, T2 is warm cream, T3 is cool grey stone, T4 is dark gothic wood with gold, T5 is white marble with chandeliers, and T6 is dark teal with glowing magic. T3 and T4 share arch structure, so that step is the least distinct. T6's cool magic palette is a strong tonal jump. The fleur-de-lis banners are symbols, not text.",
+  "fail": false
+ },
+ "room-training-ground-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   8,
+   8,
+   8,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 9,
+   "2-3": 8,
+   "3-4": 8,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 8,
+  "windows": "Pale blue daytime sky, some with light clouds, in every tier. T1, T2 and T4 have small square windows; T3, T5 and T6 have tall arched windows.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Layout, target, weapon rack, shields and training dummy stay fixed across all six tiers, so the room reads as one place. Each upgrade changes materials and palette: rough log cabin, timber hall, grey stone, dark panelled wood, white marble with gold, then teal marble with cyan runes. T1 has no banners, so blue appears only on the dummy tunic and shields there. T6 is the busiest tier, with glowing orbs and floor runes that may compete with the training props. The art contains no text or people; the dummy is an armoured training figure.",
+  "fail": false
+ },
+ "room-training-ground-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   6,
+   7,
+   8,
+   8,
+   9,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 6,
+   "2-3": 7,
+   "3-4": 7,
+   "4-5": 8,
+   "5-6": 9
+  },
+  "room_colour_kept": 8,
+  "windows": "none visible; the room has no windows. T1 shows rough stone walls with wooden beams, T2 has light plaster walls, T3 grey stone with arches, T4 arched wood-panelled walls, T5 white marble with gold, T6 teal marble with glowing blue runes.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same layout in all six tiers: scarecrow-like dummy left, central archery target, weapon rack with shields right, blue fleur-de-lis banners. Each tier changes materials, lighting and palette clearly. T1 to T2 is the weakest step since both are warm and share the same layout, and T5 to T6 changes the most. Blue cloth is kept in every tier, though T6 shifts the blue toward cyan glow. Floors reach the bottom edge in all panels.",
+  "fail": false
+ },
+ "room-training-pit-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   8,
+   8,
+   9,
+   9
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 6,
+   "2-3": 8,
+   "3-4": 6,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "Blue sky through wooden-framed rectangular windows in T1-T2 and T4; arched stone windows showing sky in T3; arched gold-framed windows showing sky in T5; arched windows showing sky in T6 (wall cracks-free, plain sky, no scenery).",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same room layout, rig, sandbag, pillar, barrels and dumbbells throughout, with the burnt orange banner kept in all tiers. Progression reads clearly from rough log cabin to wood hall, stone keep, gilded marble, and glowing arcane. T1-T2 and T3-T4 are the weakest steps: T1 vs T2 mainly changes wall and floor, and T3 vs T4 mainly swaps material palette. T6's glowing runes and blue floor are a strong visual jump. Floors fill the bottom edge in every tier.",
+  "fail": false
+ },
+ "room-training-pit-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   8,
+   8,
+   7,
+   8,
+   8,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 9,
+   "2-3": 7,
+   "3-4": 8,
+   "4-5": 8,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "none visible; the room is lit by torches and lanterns",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Layout, props, sand pit, and burnt-orange banner are consistent across all six tiers. T2 and T3 are the closest pair in palette. T6's glowing sigil and reflective floor are the strongest style shift.",
+  "fail": false
+ },
+ "room-warehouse-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   8,
+   8,
+   7,
+   8,
+   8,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 6,
+   "2-3": 7,
+   "3-4": 9,
+   "4-5": 10,
+   "5-6": 9
+  },
+  "room_colour_kept": 7,
+  "windows": "Blue sky only, no outdoor scenery. T1, T2 and T4 have square windows; T3, T5 and T6 have arched windows.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Layout is identical across all six tiers: crate shelves left, crane with wheel and chain centre, sack and barrels, ladder right. Tiers change material and palette clearly: logs, plaster timber, grey stone, dark panelled wood, marble and gold, teal crystal. T3 and T6 are the weakest on readability; T6's glow competes with the props. Tan canvas cloth stays recognisable in every tier, though its hue shifts with the palette.",
+  "fail": false
+ },
+ "room-warehouse-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   8,
+   8,
+   7,
+   8,
+   8,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 7,
+   "2-3": 8,
+   "3-4": 7,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 7,
+  "windows": "None visible. Walls, arches, and lanterns only.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Layout (shelves left, hoist centre, ladder right, barrels, crate) is identical across tiers. Palette and materials step clearly up from T1 to T6. T3 is the dullest tier. The cloth reads pale tan/cream rather than brown, and it is consistent across tiers. T5 is the busiest tier.",
+  "fail": false
+ },
+ "room-work-yard-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   8,
+   8,
+   8,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 5,
+   "2-3": 8,
+   "3-4": 8,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 7,
+  "windows": "Every tier shows a clear blue sky with no scenery. T1 and T2 have small rectangular windows, T3 and T6 have arched stone or dark-framed windows, T4 has rectangular windows in dark wood, and T5 has arched gold-framed windows.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Props and layout hold steady across all six tiers, so the room reads as one upgraded space. The progression runs from rough cabin to timber hall, stone castle, panelled hall, gilded palace, and magic-lit chamber, with clear steps at each change. Rust orange cloth appears in every tier except T5, where the cart cover is olive and only the banners are orange-red. T1's dirt floor is flat compared with the rest, and T6's dark tones lower prop contrast a little.",
+  "fail": false
+ },
+ "room-work-yard-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   8,
+   8,
+   7,
+   8,
+   8,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 6,
+   "2-3": 8,
+   "3-4": 8,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 9,
+  "windows": "None visible; only hanging lanterns and banners on the walls.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same layout, props and placement in all six tiers, with the rust orange cloth kept throughout. T1 and T2 are the closest pair, differing mainly in wall and lighting tone. T3 is cool grey stone, T4 dark wood with gold arches, T5 white marble and gold, and T6 teal with glowing blue accents. T6's glow is the strongest effect and may be busy at small sizes. T1 and T4 are fairly dark.",
+  "fail": false
+ },
+ "room-workshop-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   8,
+   8,
+   8,
+   8,
+   9,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 7,
+   "2-3": 9,
+   "3-4": 8,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 8,
+  "windows": "All six tiers show two windows with a blue sky: T1 small square, T2 small square, T3 tall arched, T4 square, T5 tall arched with gold frames, T6 arched with dark frames.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Layout, bench, saw frame, log and plank stack stay fixed across tiers, and the moss green cloth appears in all six. T1 and T2 are both wood-based, so they are the least distinct pair. T6's glowing teal treatment is the most stylised and may need toning down for consistency.",
+  "fail": false
+ },
+ "room-workshop-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   8,
+   7,
+   8,
+   8,
+   8,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 6,
+   "2-3": 8,
+   "3-4": 8,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 5,
+  "windows": "None visible in any tier",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 7,
+  "notes": "Layout, props and moss green cloth stay consistent across all six tiers, so it reads as one room. T1 and T2 are close (both wood beams and lanterns), so that step is the weakest. Palette swings widely between tiers (brown, cream, grey, dark wood, white-gold, teal), so room colour is only kept through the cloth. T2 is bright and washed out and T6's glowing blue is a strong jump in tone. Floor runs to the bottom edge in every tier.",
+  "fail": false
+ },
+ "room-zoo-above": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   8,
+   9,
+   9,
+   9
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 4,
+   "2-3": 8,
+   "3-4": 8,
+   "4-5": 8,
+   "5-6": 9
+  },
+  "room_colour_kept": 8,
+  "windows": "Arched or square windows showing a clear blue sky in every tier; T1-T2 use plain rectangular windows, T3 and T5 arched stone/marble windows, T6 arched windows with a bluish icy glow around the frame.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same layout (tiger cage left, parrot cage centre, aquarium right, green banners) carried through all six tiers, so the room reads as one progression. T1 and T2 are close: the main change is the wall and floor material, so the step is weak. T3 to T6 each add clear upgrades in materials, lighting and ornament. T6 introduces an icy teal palette that shifts away from the earlier warm and green tones, though the leaf green cloth stays. The tiger is sleeping in every panel, so nothing reads as grim. No text or people appear.",
+  "fail": false
+ },
+ "room-zoo-below": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   7,
+   8,
+   8,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 8,
+   "2-3": 7,
+   "3-4": 7,
+   "4-5": 8,
+   "5-6": 9
+  },
+  "room_colour_kept": 8,
+  "windows": "None. The room has no windows, only wall-mounted lanterns, arches, and green banners.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "anything_cruel_or_grim": false,
+  "final_game_quality": 8,
+  "notes": "Same layout in all six tiers: tiger cage left, birdcage centre, fish tank right, green cloth throughout. Each tier has a clear material and lighting shift (cave, warm wood, grey stone, arches, gold marble, teal crystal). T1 is dim, and T6 is the most stylised. Caged animals are part of the zoo theme, but the tigers look calm and asleep.",
+  "fail": false
  }
 }
