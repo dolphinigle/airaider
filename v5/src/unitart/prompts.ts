@@ -29,6 +29,9 @@ const NO_TEXT = 'Writing: any lettering on a prop, label, tag, scroll, banner, s
 const SCALES = 'Scales: a fully scaled anthro dragon: the same scales cover the whole body, the chest, belly, arms, hands and legs included, with scaled, clawed hands and a thick dragon tail; the skin never shows.';
 /** D-1103 point 919 (the designer: "say in prompt to make them sharp explicitly"): the sheet's sprites as crisp, full-resolution art. */
 const SHARP = 'Sharpness: draw every sprite fresh at the full 1280 by 1008 resolution, as crisp, high-detail finished game art: sharp hard-edged lineart, clean flat color fills with sharp edges between tones, and fine details (eyes, hair strands, buckles, weapon edges) drawn clearly; the sheet\'s stand-ins are only soft placeholders for size and place.';
+/** D-1103 point 924, E-0437 (the designer: "make transparent as crisp as magenta with prompt change"): the set's bold ink on a
+ *  transparent background; before the Background line of both prompts. */
+const INK = 'Ink and paint: finished cel-animation ink and paint, drawn exactly as on a cel over a plain flat backdrop: every shape outlined in a bold, solid, near-black ink line, the whole outer silhouette traced by the thickest line; flat, fully opaque color fills with one hard-edged shadow tone and a glossy highlight; the figure ends at that outline in a hard, clean cut-out edge.';
 const MINI = 'Style: stylized "mini" anime game sprites with compact heroic proportions about 3.5 heads tall: big head, broad body, big hands and feet, clearly a grown adult with a mature adult face and the same build (muscles, curves) as the splash; modern anime cel shading with crisp clean lineart, a thick dark outline of even weight, smooth flat cel colors with one hard shadow tone and one glossy highlight, vivid saturated colors, simple bold shapes that read at small size.';
 const IDLE_A = 'full body in three-quarter view facing right';
 const IDLE_B = 'the same stance breathing in: the chest heaved up, the shoulders raised, the hair, clothes and gear shifted with the breath, a clearly visible change from idle A, like a classic tactics-RPG battle sprite';
@@ -93,6 +96,7 @@ export function splashPrompt(sp: ArtSpec): string {
     NO_TEXT,
     STYLE,
     RENDER,
+    INK,
     'Background: fully transparent everywhere; the image holds only the separator line, the character, what they hold, their effects and the four portraits.',
   ].join('\n');
 }
@@ -119,6 +123,7 @@ export function sheetPrompt(sp: ArtSpec): string {
     NO_TEXT,
     MINI,
     SHARP, // D-1103 point 919: the template is half size with soft stand-ins, and the cut enlarges each figure about 1.4x
+    INK,
     'Background: transparent in every cell; the image holds only the cyan separator lines, the figures, their tools and small effects.',
   ].join('\n').replace(/\bboxes\b/g, 'cells').replace(/\bbox\b/g, 'cell'); // one word for the parts, the spec's own words too (as v76 drew)
 }

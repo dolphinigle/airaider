@@ -38,7 +38,7 @@ Do A first: boss art is what the game lacks. One pass is about 70 s a splash and
 
 ### 0.2 Phase A: bosses
 
-- **Prompts:** generalise E-0436 `prompts.mjs` from its five ids to every boss row.
+- **Prompts:** generalise E-0436 `prompts.mjs` from its five ids to every boss row. Add the ink line (AGENTS.md, D-1103 point 924) before the Background line of every splash and sheet prompt.
   - **Splash:** E-0401 `demo-splash.mjs` `bossSplashPrompt`, with the row's `splash.expression` and `splash.pose` (every boss row in both pose folders has them). The rim colour is the type's `cast`: E-0432 `quotas-g*.json`, or E-0403 `quotas.json` `.types[slug].cast`. The personality is the row's full line.
   - **Sheet:** E-0433 `run.mjs` `prompt(slug, i)`, with E-0401's splash line naming the splash as the second input image (E-0436 `sheetOf`). Inputs, in order: the v76c template (`E-0431/templates/t-foe-v76c.png`), the boss's splash, then E-0393's `style-ref.png`.
   - **For E-0403 rows:** `prompt()` reads E-0432's tables, so give it a table-folder parameter in your own copy. Assert that the 13 E-0432 types still render byte for byte as E-0433's do.
