@@ -2136,3 +2136,12 @@ Asked "why not create a branch for every work then merge to main?", Claude recom
       - Recruit: "The player leads the company. Everyone calls the leader Captain; this character may too, in some lines."
       The first names and the wording follow the zero-context reader check: "They lead..." read as either speaker, and with no "now and then" the title went into every bubble.
     - **The card's stock greeting** (D-0598, the unit to the leader) says the title in place of "boss". The avatar's own card has no greeting.
+
+915. **The unit art writer asks for sexy and hot; image calls in the AI log; the redraw in two parts.** The designer, verbatim, 2026-12-02:
+    - "(btw also pls instruct the image generator prompt that decides the poses / concept to make the characters sexy / hot but still SFW)"
+    - "btw also make ai calls by iamge gens and the like to also be in ai log"
+    - "image generation should have two buttons, one that generates the concept and splash,a nd one that generates the poses and psrites. so that if player doesnt like the splash they DONT have to do the sprites, and vice versa can just refresh the sprites"
+
+    Done in a2777dc18: the look and pose writer's last rule now reads "A grown adult, sexy and hot, still safe for work: the look, the outfit and every pose show off their body and their confidence, like popular game character art." It replaces "attractive and confident, safe for work".
+
+    The AI log and the two buttons are being built in folder 3; their commit cites this point.
