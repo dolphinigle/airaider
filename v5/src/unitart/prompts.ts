@@ -27,6 +27,8 @@ const ADULT = 'They are a grown adult in their mid-twenties or older, with a mat
 const WHOLE = 'the clothes are whole and neatly tailored, every hem and cloth edge a clean, smooth, unbroken line';
 const NO_TEXT = 'Writing: any lettering on a prop, label, tag, scroll, banner, sign, brand or tattoo is drawn as abstract squiggles or plain marks, so no readable letters, digits or characters appear anywhere.';
 const SCALES = 'Scales: a fully scaled anthro dragon: the same scales cover the whole body, the chest, belly, arms, hands and legs included, with scaled, clawed hands and a thick dragon tail; the skin never shows.';
+/** D-1103 point 919 (the designer: "say in prompt to make them sharp explicitly"): the sheet's sprites as crisp, full-resolution art. */
+const SHARP = 'Sharpness: draw every sprite fresh at the full 1280 by 1008 resolution, as crisp, high-detail finished game art: sharp hard-edged lineart, clean flat color fills with sharp edges between tones, and fine details (eyes, hair strands, buckles, weapon edges) drawn clearly; the sheet\'s stand-ins are only soft placeholders for size and place.';
 const MINI = 'Style: stylized "mini" anime game sprites with compact heroic proportions about 3.5 heads tall: big head, broad body, big hands and feet, clearly a grown adult with a mature adult face and the same build (muscles, curves) as the splash; modern anime cel shading with crisp clean lineart, a thick dark outline of even weight, smooth flat cel colors with one hard shadow tone and one glossy highlight, vivid saturated colors, simple bold shapes that read at small size.';
 const IDLE_A = 'full body in three-quarter view facing right';
 const IDLE_B = 'the same stance breathing in: the chest heaved up, the shoulders raised, the hair, clothes and gear shifted with the breath, a clearly visible change from idle A, like a classic tactics-RPG battle sprite';
@@ -101,7 +103,7 @@ export function sheetPrompt(sp: ArtSpec): string {
   // the subject names no height (the template's stand-ins carry the scale)
   const subject = `Subject: ${subjectShort(sp)}. The same character, identical design, drawn fourteen times. ${ADULT}${manFace(sp)}${tailLine(sp)}`.replace(/,?\s*\d{3}\s*cm( tall)?/g, '');
   return [
-    `The first input image is the empty sprite sheet at half size: scale it up to fill the image and draw the sprites into it, keeping its thin cyan separator lines exactly where they are and the cells' backgrounds transparent. Each cell holds a plain stand-in figure that shows the size, where the feet go and, in the wide cell, how far the attack's burst reaches: replace it with the character in that cell's pose, and leave no stand-in. The second input image is this character's splash art (left of its vertical cyan line) and four face portraits (right of it): draw the sprites as exactly this character, with the same face, ${sp.furry === 'scales' ? 'scales,' : 'hair, fur or skin,'} build, outfit, colors and gear.`,
+    `The first input image is the empty sprite sheet at half size, a rough layout guide: scale it up to fill the image and draw the sprites into it, keeping its thin cyan separator lines exactly where they are and the cells' backgrounds transparent. Each cell holds a plain stand-in figure that shows the size, where the feet go and, in the wide cell, how far the attack's burst reaches: replace it with the character in that cell's pose, and leave no stand-in. The second input image is this character's splash art (left of its vertical cyan line) and four face portraits (right of it): draw the sprites as exactly this character, with the same face, ${sp.furry === 'scales' ? 'scales,' : 'hair, fur or skin,'} build, outfit, colors and gear.`,
     `Use: one character's art sheet for a Japanese anime mobile gacha game${kemono(sp)}: fourteen animation sprites for a side-view auto-battler and a colony base.`,
     subject,
     'Layout: the image (1280 by 1008 pixels) is divided into cells by thin cyan (#00FFFF) separator lines between neighbouring cells, each running from edge to edge or to the line it meets; no outline around the image or any cell. Three rows of equal height. Top row: five narrow cells. Middle row: five narrow cells. Bottom row: three narrow cells, then one wide cell as wide as two narrow ones.',
@@ -116,6 +118,7 @@ export function sheetPrompt(sp: ArtSpec): string {
     `Outside the hurt cell, ${layers(sp)}`,
     NO_TEXT,
     MINI,
+    SHARP, // D-1103 point 919: the template is half size with soft stand-ins, and the cut enlarges each figure about 1.4x
     'Background: transparent in every cell; the image holds only the cyan separator lines, the figures, their tools and small effects.',
   ].join('\n').replace(/\bboxes\b/g, 'cells').replace(/\bbox\b/g, 'cell'); // one word for the parts, the spec's own words too (as v76 drew)
 }

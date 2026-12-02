@@ -118,7 +118,7 @@ export function ArtPanel({ s, cs, send, m }: { s: GameState; cs: Choice[]; send:
   const job = useRedraw(m.id), ready = useArtReady(), can = !m.thrall && !m.captive, own = canRedraw(m, 'sprites');
   useEffect(() => bindRedraw(m.id, s.week, send));
   const nw = m.artNew, newM: Merc | undefined = nw ? { ...m, artSet: nw.art } : undefined;
-  const keepNew = cs.find(c => c.cmd.t === 'artKeep' && c.cmd.keep === 'new'), keepOld = cs.find(c => c.cmd.t === 'artKeep' && c.cmd.keep === 'old');
+  const keepNew = cs.find(c => c.cmd.t === 'artKeep' && c.cmd.merc === m.id && c.cmd.keep === 'new'), keepOld = cs.find(c => c.cmd.t === 'artKeep' && c.cmd.merc === m.id && c.cmd.keep === 'old');
   if (!mercImg(m, 'idle') && !can) return null;
   return (
     <div className="mc-redraw" data-testid="art-panel">

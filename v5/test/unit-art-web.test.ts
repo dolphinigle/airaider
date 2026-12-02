@@ -97,7 +97,7 @@ describe('D-1215: the redraw client', () => {
     // the engine takes it as new art waiting, and lists Keep new / Keep old on the card
     let g = step(step(s, { t: 'open', screen: 'roster' }).state, { t: 'open', screen: 'merc', id: m.id }).state; // the week opens on the hold (D-1199): the card through the roster
     g = step(g, cmd).state;
-    expect(choices(g).filter(c => c.cmd.t === 'artKeep').map(c => c.label)).toEqual(['Keep new art', 'Keep old art']);
+    expect(choices(g).filter(c => c.cmd.t === 'artKeep').map(c => c.label.replace(/: .*/, ''))).toEqual(['Keep new art', 'Keep old art']); // point 919: the label names the unit
   });
   it('a failed job stores nothing and says why in a toast', async () => {
     const sent: Choice[] = [], m = newGame({ seed: 4 }).roster.mercs[1]!;

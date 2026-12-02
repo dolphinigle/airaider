@@ -1284,12 +1284,13 @@ export function rosterChoices(s: GameState): Choice[] {
     if (m && !isAvatar(m)) { // D-1103 point 904: the avatar is never dismissed
       out.push({ id: 'dm', label: `Dismiss ${m.name} for good`, group: 'dismiss', cmd: { t: 'dismiss', unit: m.id } });
     }
-    // D-1215: a finished regenerate waits beside the old art until the player keeps one (any unit whose card this is: a captive's too)
-    const u = rosterUnit(s, s.screen.id ?? '');
-    if (u?.artNew) {
-      out.push({ id: 'artn', label: 'Keep new art', group: 'art', cmd: { t: 'artKeep', merc: u.id, keep: 'new' } });
-      out.push({ id: 'arto', label: 'Keep old art', group: 'art', cmd: { t: 'artKeep', merc: u.id, keep: 'old' } });
-    }
+  }
+  // D-1215: a finished regenerate waits beside the old art until the player keeps one (a captive's too). D-1103 point 919: on every
+  // screen and phase, so the popup card (point 913) and a card opened mid-quest can keep it (the designer: "why the "keep new" and
+  // "keep old" buttons greyed out?")
+  for (const u of [...allUnits(s), ...s.roster.pens]) if (u.artNew) {
+    out.push({ id: `artn-${u.id}`, label: `Keep new art: ${u.name}`, group: 'art', cmd: { t: 'artKeep', merc: u.id, keep: 'new' } });
+    out.push({ id: `arto-${u.id}`, label: `Keep old art: ${u.name}`, group: 'art', cmd: { t: 'artKeep', merc: u.id, keep: 'old' } });
   }
   // D-0304: reveals and the hire / keep / pass that follow, on the Unknowns screen and on the Reward screen
   if ((plan && sc === 'unknowns') || (s.phase === 'reward' && sc === 'reward')) {
