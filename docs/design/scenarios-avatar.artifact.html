@@ -120,10 +120,10 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h1>Scenarios and the Avatar</h1>
   <p class="lede">The two core features left for the final game. Both decide how a game begins: the scenario sets the world and its rules, and character creation makes the avatar, the player's own merc who leads the company. This page collects every ruling so far and proposes the goals both features must meet.</p>
   <div class="meta">
-    <span class="chip">Ruling <b>D-1103 point 903</b></span>
+    <span class="chip">Rulings <b>D-1103 points 903, 904</b></span>
     <span class="chip">To-do <b>FT-017</b></span>
     <span class="chip">Source <b>docs/design/scenarios-avatar.artifact.html</b></span>
-    <span class="chip">Status <b>idea pool, goals proposed</b></span>
+    <span class="chip">Status <b>idea pool; goals partly ruled</b></span>
     <span class="chip">Started <b>2026-12-02</b></span>
   </div>
   <blockquote>i want to use this session to brainstorm two core features left: scenario and character creation. In particular, a "avatar" that serves as a merc. pls look, create / check the artifact as the core design docs for these, then propose the goals<cite>the designer, 2026-12-02</cite></blockquote>
@@ -140,7 +140,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 <div class="tab" id="t-goals">
   <section>
     <h2>The goals, proposed</h2>
-    <p>Each goal has a test, so a later question can be settled by checking it (principles are tests). They are Claude's proposals from the rulings on the other tabs, waiting for the designer. S is for scenarios, A for the avatar.</p>
+    <p>Each goal has a test, so a later question can be settled by checking it (principles are tests). Claude proposed them from the rulings on the other tabs; the ones the designer has ruled carry a tag, the rest still wait. S is for scenarios, A for the avatar.</p>
   </section>
 
   <section>
@@ -148,10 +148,10 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <div>
       <div class="goal"><span class="id">S1</span><b>A scenario plays differently, not just reads differently.</b><span></span><span>It changes what the player builds and chases: the needs and their goods, the toggles, the first Prestige building, the ladder's rewards, the ending. New names alone are re-theming, not a scenario.</span><span></span><span class="test">the sensible opening build order differs between any two scenarios in the first ten weeks.</span></div>
       <div class="goal"><span class="id">S2</span><b>One system: the mercenary company is scenario number one.</b><span></span><span>The default game is built with the same patches as every other scenario. There are no real rules plus exceptions (Final Game Blueprint, section 2).</span><span></span><span class="test">the default game loads through the scenario loader, and a new need, good or building needs no code.</span></div>
-      <div class="goal"><span class="id">S3</span><b>Balanced by the paper, never by hand.</b><span></span><span>The author, whether the designer or the AI, picks content and targets. The derivation gives every number, per scenario (Blueprint, section 4).</span><span></span><span class="test">every balance rule passes on each scenario, and no scenario file holds a derived number.</span></div>
+      <div class="goal"><span class="id">S3</span><b>Balanced once: a scenario swaps equivalent options, never re-prices them.</b><span></span><span>The balance is roughly the same in every scenario. A scenario swaps content for options of equal value on the one key table: the Prestige ladder keeps its numbers and only changes which reward a rung pays (a captive ticket in place of a recruit ticket in the prison). <span class="tag">ruled, point 904</span></span><span></span><span class="test">the paper is derived once, on the base; every swap in a scenario stays inside its equivalence, and no scenario file holds a number.</span></div>
       <div class="goal"><span class="id">S4</span><b>Readable before the pick.</b><span></span><span>The pick screen shows what changes as data, not as a blurb: the needs, the start, the first Prestige building, what the ladder pays, the recruits' race mix, the ending.</span><span></span><span class="test">a player tells two scenarios apart from their chips alone.</span></div>
       <div class="goal"><span class="id">S5</span><b>Each scenario has its own goal.</b><span></span><span>An ending, and any pressure it adds, such as a yearly rent (FT-039, FT-005).</span><span></span><span class="test">every scenario names an ending in its data.</span></div>
-      <div class="goal"><span class="id">S6</span><b>The AI can write scenarios in the same format, and never sets a number.</b><span></span><span>An AI scenario picks from the content pool and writes words, factions and the map. The resolver and the derivation reject what breaks (D-0969 item 5).</span><span></span><span class="test">a broken AI patch is refused at load, and the handmade scenarios play with the AI off.</span></div>
+      <div class="goal"><span class="id">S6</span><b>Players can generate scenarios with the AI, in the same format, and the AI never sets a number.</b><span></span><span>A to-do after Early Access, which ships the default only. An AI scenario picks swaps from the content pool and writes the words, the factions and the map. The resolver refuses a swap outside its equivalence (D-0969 item 5). <span class="tag">ruled, point 904</span></span><span></span><span class="test">a broken AI patch is refused at load, and the handmade scenarios play with the AI off.</span></div>
     </div>
   </section>
 
@@ -159,31 +159,41 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <h3>The avatar</h3>
     <div>
       <div class="goal av"><span class="id">A1</span><b>The avatar is the merc you grow all game.</b><span></span><span>It starts strong (today's stand-in: a guaranteed 4★ fighting skill, D-0167) and, like every starter, stays worth keeping to the end (D-0468).</span><span></span><span class="test">the avatar is never the weakest pick for its role at any tier when the player has trained it like the rest.</span></div>
-      <div class="goal av"><span class="id">A2</span><b>A merc under the same rules.</b><span></span><span>Creation fills the merc's own fields (race, skills, traits, looks). The avatar has no stat rules of its own: only a flag with a few rules (never dismissed, sold or leaving).</span><span></span><span class="test">the engine reads the avatar's numbers through the same code as any merc.</span></div>
+      <div class="goal av"><span class="id">A2</span><b>A merc under the same rules.</b><span></span><span>Creation fills the merc's own fields (race, skills, traits, looks). The avatar has no stat rules of its own: the AVATAR trait marks it (no effect), it cannot be dismissed, and everyone calls it by its title. <span class="tag">ruled, point 904</span></span><span></span><span class="test">the engine reads the avatar's numbers through the same code as any merc.</span></div>
       <div class="goal av"><span class="id">A3</span><b>Yours in look and voice, and seen.</b><span></span><span>Race, gender, body, height, looks, name and lore are drawn into its own splash and sprites by the regenerate pipeline (D-1215). It walks the hold and runs into the building the player opens (point 344).</span><span></span><span class="test">opening any building shows the avatar running in from its left side.</span></div>
-      <div class="goal av"><span class="id">A4</span><b>Quick, with no wrong answers.</b><span></span><span>About two minutes. Every step has "deal for me". Power choices are trades inside one budget, so there is no trap build. All of it works in the text UI.</span><span></span><span class="test">a new game with every default is one click, and no two creation paths differ in total power.</span></div>
+      <div class="goal av"><span class="id">A4</span><b>Two ways to make it, both quick.</b><span></span><span>Roll: free re-rolls of the whole merc, as in RimWorld, with no AI call until the player settles. Build: a budget spread over skills and traits, as in RimWorld's character-creation mod. Either way the name and looks are free input. All of it works in the text UI. <span class="tag">ruled, point 904</span></span><span></span><span class="test">a re-roll makes no AI call; a new game with every default is one click; the budget buys exactly one 4★ and one 2★ skill at the start.</span></div>
+      <div class="goal av"><span class="id">A6</span><b>Achievements raise the budget for good.</b><span></span><span>A light roguelite thread: each achievement unlocked adds to the Build budget in every later game. <span class="tag">ruled, point 904</span></span><span></span><span class="test">the budget is a save-independent profile number that only grows.</span></div>
       <div class="goal av"><span class="id">A5</span><b>The scenario sets the frame.</b><span></span><span>The scenario says which races and classes are open and what the start must hold, for example the skill its first Prestige building needs (point 557). Creation fills that frame.</span><span></span><span class="test">every scenario's guaranteed start is met whatever the player picks.</span></div>
     </div>
   </section>
 
+  <section class="decided">
+    <h2>Ruled, 2026-12-02 (point 904)</h2>
+    <blockquote>scenario: in general balancing should NOT be redone everys cneario. ALSO a todo is to allow player to GENERATE scenarios with AI. the balance should be roughly the same between scenarios - starting merc: allow two ways to do it: first is a randomization like in rimworld where you can freely reroll a merc (note: ai calls only start once you settle, not during rolls, otherwise crazy amt of tokens). second: you are allocated a budget that you can spread around, like rimworld "character creation mod". minor roguelite elements: as you unlock achievements in the game, it PERMANENTLY increase the budget. Initially the budget should be such that its enough for exactly one 4* skill and 1 2* skill, without traits. - either way, you can freely input name, look (like body type), etc. -- prestige ladder should be on the same numbers as before, scenarios just CHANGE the rewards between equivalent options, e.g., instead of initial reruit ticket it can giev captive ticket for prison gameplay for example. -- for early access we just want the default -- makes avatar special: a special trait AVATAR (no effect just marking it), cannto be dismissed, special title that everyone calls him by (again problby done via lore / avatar).<cite>the designer, 2026-12-02</cite></blockquote>
+    <ul>
+      <li><b>Balance is not redone per scenario;</b> scenarios swap equivalent options, the ladder keeps its numbers (goal S3; the Final Game Blueprint's section 4 is rewritten to match). This settles former question 1's balance worry either way.</li>
+      <li><b>Players will generate scenarios with the AI</b> (a to-do, goal S6).</li>
+      <li><b>Early Access ships the default scenario only</b> (former question 2).</li>
+      <li><b>Two ways to make the starting merc:</b> Roll (free re-rolls, AI only on settle) or Build (a budget); name and looks free either way (former question 3, goal A4).</li>
+      <li><b>Achievements raise the Build budget for good</b> (goal A6).</li>
+      <li><b>The avatar:</b> the AVATAR trait (no effect, a marker), never dismissed, a title everyone calls it by, carried by its lore (former question 4).</li>
+    </ul>
+  </section>
+
   <section>
-    <h2>The core questions</h2>
-    <p>Only the decisions that shape everything else. The details are Claude's to draft and fix in play.</p>
+    <h2>Still open</h2>
     <div class="q"><b class="t">1. Is a scenario one pack, or a setting and a company picked separately?</b>
-      <span>The designer's own example already splits in two: the prison (the setting) shapes the ladder's rewards, and the military company (the company theme) names the rooms. Vampires are a company: they change the needs. Sand and winterwear come from where you are (point 592): a setting.</span>
-      <span class="rec">two parts picked separately, each a patch (see the Scenarios tab). Three settings and three companies make nine games from six packs, and the derivation balances each pair. A handmade combined scenario stays possible.</span></div>
-    <div class="q"><b class="t">2. How many handmade scenarios at Early Access?</b>
-      <span>Each one costs a balance pass, its room looks (six tiers a building), its map and factions' words.</span>
-      <span class="rec">the default company in its default setting for the vertical slice, then three settings and three companies at Early Access. The numbers are Claude's.</span></div>
-    <div class="q"><b class="t">3. How much power does the player choose for the avatar?</b>
-      <span>Three shapes: looks only, with skills rolled as today; picking from deals, as the engine already deals and the AI picks for a recruit; or point-buy, as in tabletop games.</span>
-      <span class="rec">picking from deals. The player takes the AI's seat in the recruit roll: the class, one of three styles, the starred skills from a deal, the traits. The stars stay one budget (today's guaranteed 4★ lean), so no path is stronger than another.</span></div>
-    <div class="q"><b class="t">4. What makes the avatar special besides its look?</b>
-      <span>"Serves as a merc" points to as little as possible.</span>
-      <span class="rec">only the flag: never dismissed, sold, or leaving over Food and Drink (it loses Morale instead); the mercs speak to it as their captain; it is drawn in the hold. No avatar-only perks.</span></div>
-    <div class="q"><b class="t">5. Do the other starters get created too?</b>
-      <span>D-0969 says "starting merc(s)". The default start has three mercs.</span>
-      <span class="rec">the player creates the avatar only. The scenario deals the companions, with one "deal again" for the whole group before the game begins. A scenario may name fixed companions instead.</span></div>
+      <span>With balance fixed by equivalent swaps, any pair is balanced for free, so the split costs only content. It matters after Early Access, since EA ships the default.</span>
+      <span class="rec">two parts picked separately, each a patch (the Scenarios tab). Not needed before the AI generator.</span></div>
+    <div class="q"><b class="t">2. Do the other starters get made too?</b>
+      <span>The default start has three mercs; the ruling speaks of "starting merc".</span>
+      <span class="rec">the player makes the avatar; the companions are rolled, re-rollable for free in the same Roll screen (no AI until settle). The Build budget is the avatar's alone.</span></div>
+    <div class="q"><b class="t">3. What does the budget buy besides skill stars?</b>
+      <span>The skill stars have a value line already (R67, the Avatar tab). Traits and attributes have none, so their prices would be new numbers.</span>
+      <span class="rec">skills and personality traits only; attributes stay rolled. Good traits cost and bad ones refund, as in RimWorld's mod; their prices are the designer's targets.</span></div>
+    <div class="q"><b class="t">4. Can the avatar leave when short of Food or Drink?</b>
+      <span>"Cannot be dismissed" is ruled; leaving after three short weeks is a separate rule.</span>
+      <span class="rec">it stays and takes the short weeks as Morale loss, so the pressure holds without losing the avatar.</span></div>
   </section>
 </div>
 
@@ -196,7 +206,9 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
       <li><b>Theming is company-wide.</b> Per-building theming goes when scenarios are built (its menu stays until then). The player may re-theme the company later. <span class="cite">D-0969</span></li>
       <li><b>Rooms take the scenario's words:</b> the Kitchen becomes a field kitchen. A scenario may rename or repurpose any building. <span class="cite">D-0969; point 358</span></li>
       <li><b>The setting shapes the Prestige rewards:</b> an abandoned prison's ladder pays mostly captive tickets. <span class="cite">D-0969</span></li>
-      <li><b>It changes the production rules:</b> toggles re-dealt (a tier-N toggle still draws a tier-N good), item and good tiers swapped, job and check skills swapped, goods found only in some scenarios. It needs its own balance pass. <span class="cite">point 331</span></li>
+      <li><b>Balance is not redone per scenario.</b> The balance is roughly the same in all of them: a scenario swaps between equivalent options. The ladder keeps its numbers and only changes which reward a rung pays (a captive ticket where the default pays a recruit ticket). <span class="cite">point 904</span></li>
+      <li><b>Early Access ships the default scenario only.</b> Players generating scenarios with the AI is a to-do. <span class="cite">point 904</span></li>
+      <li><b>It changes the production rules:</b> toggles re-dealt (a tier-N toggle still draws a tier-N good), item and good tiers swapped, job and check skills swapped, goods found only in some scenarios. Point 331 asked for a balance pass; point 904 makes it one pass on the base, with each swap kept between equivalent options. <span class="cite">points 331, 904</span></li>
       <li><b>It changes the needs:</b> vampires need no Hygiene but need blood. The needs table is a common pool most scenarios pick from (merc needs 1 good at T1 and 3 at each later tier; thrall needs 2, then 4). Sand is a desert good, winterwear a winter good. <span class="cite">points 332, 550, 590, 592</span></li>
       <li><b>It can set game-wide effects:</b> 80% of recruits are wolfkin. <span class="cite">point 332</span></li>
       <li><b>It names the first Prestige building</b> (the mercenary company: the Library) and guarantees that building's job skill in the start (Lore). <span class="cite">point 557</span></li>
@@ -206,7 +218,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
       <li><b>It adds, removes or reweights events,</b> and can set calendar dates (a yearly rent) and name its era. <span class="cite">Events page</span></li>
       <li><b>Its pressure is a time limit</b> such as a yearly rent, in place of hints; each scenario later gets its own ending (for now: a set Prestige). <span class="cite">point 334; FT-005, FT-039</span></li>
       <li><b>It covers the starting merc or mercs:</b> character building and a self-insert (the Avatar tab). <span class="cite">D-0969</span></li>
-      <li><b>It is a content pack of patches,</b> with every number derived on the resolved rules; difficulty settings, mods and re-theming use the same format. <span class="cite">Final Game Blueprint, section 4</span></li>
+      <li><b>It is a content pack of patches,</b> balanced once on the base; difficulty settings, mods and re-theming use the same format. <span class="cite">Final Game Blueprint, section 4</span></li>
     </ul>
     <blockquote>also add a todo (after v5 or at the end of v5): scenarios. retire the "per building themeing", this replaces it. for example, scenario can be that your setting is an abandoned prison and the mercenary theme is military company. so your rooms are themed after the keyword (eg kitchen becomes field kitchen), and since its abadndoned perison, the prestige rewards become mostly captive tickets (prisoners found inside the prison still alive). this is for adding replayability. should allow ai to generate the settings too<cite>the designer, 2026-11-17 (D-0969)</cite></blockquote>
   </section>
@@ -241,7 +253,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
           <li>Toggles and job skills</li>
         </ul>
       </div>
-      <div class="join">A <b>scenario</b> = one setting + one company (+ optional rule modifiers). The resolver merges both onto the base; the paper derives the numbers.</div>
+      <div class="join">A <b>scenario</b> = one setting + one company (+ optional rule modifiers). The resolver merges both onto the base; the numbers stay the base's.</div>
     </div>
     <p class="note">A clash between the two (a setting's goods a company's needs never use) is reported at load, like any broken patch. A handmade scenario may also ship as one fixed pair with its own story.</p>
   </section>
@@ -261,8 +273,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <h2>Open, and ideas</h2>
     <ul>
       <li><b>What else a scenario may change:</b> starting buildings, quests, recruits' leans, the art (FT-017's list).</li>
-      <li><b>How many handmade scenarios to ship</b> (core question 2).</li>
-      <li><b>How an AI-made one stays balanced:</b> it picks from the pool and the derivation prices it; it never invents a mechanic or a number (goal S6).</li>
+      <li><b>What counts as equivalent:</b> the swap tables. A ladder reward for one of the same value (a recruit ticket for a captive ticket of the same star), a good for a pool good of its tier, a job skill for a skill of the same minimum star. Each table is content the resolver checks a scenario against.</li>
+      <li><b>How an AI-made one stays balanced:</b> it may only swap inside those tables; it never invents a mechanic or a number (goal S6).</li>
       <li><b>How the player picks:</b> a setting row and a company row of cards, each card showing its changes as chips; "deal for me" picks a pair.</li>
       <li><b>Can a scenario add a race?</b> Vampires imply one. Every race costs a full art set (splash, faces, sprites per gender and top skill). Option: a company reskins an existing race's words only.</li>
       <li><b>Re-theming mid-game</b> changes words only, never rules (FT-017).</li>
@@ -281,6 +293,9 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
       <li><b>Today's stand-in rules:</b> the first starter rolls with a Guaranteed 4★ combat skill lean (Melee, Ranged or Magic, never Spirit), holds exactly one combat skill, stands first in the roster and is the one sure to fight. The other two starters are plain recruits. <span class="cite">D-0464 item 6, D-0561, D-0585</span></li>
       <li><b>Character building covers the starting merc or mercs, with a self-insert.</b> <span class="cite">D-0969</span></li>
       <li><b>The avatar is drawn animated:</b> entering the farm, it runs in from the farm's left side. <span class="cite">point 344</span></li>
+      <li><b>Two ways to make the starting merc.</b> Roll: free re-rolls, as in RimWorld; AI calls start only once the player settles. Build: a budget to spread, as in RimWorld's character-creation mod, enough at first for exactly one 4★ skill and one 2★ skill, with no traits. Either way, name and looks (body type and the rest) are free input. <span class="cite">point 904</span></li>
+      <li><b>Achievements raise the budget permanently,</b> a minor roguelite element. <span class="cite">point 904</span></li>
+      <li><b>What marks the avatar:</b> the AVATAR trait (no effect, a marker), it cannot be dismissed, and it has a title everyone calls it by, probably carried by its lore. <span class="cite">point 904</span></li>
       <li><b>No death:</b> injuries stack in stars instead. <span class="cite">D-1112</span></li>
       <li><b>Units are grown, never replaced.</b> <span class="cite">D-0468</span></li>
       <li><b>A merc's name, height, archetype and lore are already player edits,</b> and one regenerate redraws its splash, faces and sprites for about $0.06. <span class="cite">D-1215, D-1216</span></li>
@@ -296,17 +311,17 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
       <table class="stack">
         <thead><tr><th>Field</th><th>A recruit today</th><th>The avatar</th></tr></thead>
         <tbody>
-          <tr><td><b>Name</b></td><td>Dealt from the race's name lists (D-1186)</td><td>Typed, or dealt</td></tr>
+          <tr><td><b>Name</b></td><td>Dealt from the race's name lists (D-1186)</td><td>Free input, or dealt; plus the title everyone calls it by</td></tr>
           <tr><td><b>Race</b></td><td>9 races, equally common; the five non-human races' attribute shifts form a closed ring, the four humans are neutral (D-0826, D-0827)</td><td>Picked from the scenario's list; already balanced</td></tr>
           <tr><td><b>Gender</b></td><td>Flavor only</td><td>Picked</td></tr>
           <tr><td><b>Background</b></td><td>28; skews the skill deal, no effect of its own</td><td>Picked; it shapes the skill deal below</td></tr>
           <tr><td><b>Fighting class</b></td><td>The AI picks from two dealt</td><td>Picked: Melee, Ranged or Magic (Spirit too, if the designer opens it)</td></tr>
           <tr><td><b>Style and move</b></td><td>Three dealt each; the fight call picks and names</td><td>Picked from the three; the player may name the move</td></tr>
-          <tr><td><b>Skill stars</b></td><td>3 to 4 starred slots on a fixed curve; the 4★ lean rolls 4★ 64%, 4½★ 26%, 5★ 10%</td><td>The one budget: the fighting skill at the lean's floor, the other stars rolled as today. Rolled, never picked</td></tr>
-          <tr><td><b>Starred skills</b></td><td>The AI picks from a deal of about twice the count</td><td>Picked from the same deal; the scenario's guaranteed skill is held by some starter</td></tr>
+          <tr><td><b>Skill stars</b></td><td>3 to 4 starred slots on a fixed curve; the 4★ lean rolls 4★ 64%, 4½★ 26%, 5★ 10%</td><td>Roll: as today (the 4★ lean on the fighting skill). Build: bought from the budget (below)</td></tr>
+          <tr><td><b>Starred skills</b></td><td>The AI picks from a deal of about twice the count</td><td>Roll: dealt, re-rolled freely. Build: any skill, at the star bought. The scenario's guaranteed skill is held by some starter</td></tr>
           <tr><td><b>Attributes</b></td><td>Five, rolled 5 to 15 on a bell curve</td><td>Rolled; personality traits shift them</td></tr>
-          <tr><td><b>Personality</b></td><td>1 to 3 traits; each pair trades one attribute for another</td><td>Picked, 1 to 3; already zero-sum</td></tr>
-          <tr><td><b>Looks</b></td><td>Body, height, look family, clothes, colours; drawn on regenerate (D-1211)</td><td>Picked from suggestions or written; one regenerate draws the avatar</td></tr>
+          <tr><td><b>Personality</b></td><td>1 to 3 traits; each pair trades one attribute for another</td><td>Roll: dealt. Build: bought; the start budget has no room for traits</td></tr>
+          <tr><td><b>Looks</b></td><td>Body, height, look family, clothes, colours; drawn on regenerate (D-1211)</td><td>Free input either way; one regenerate draws the avatar once settled</td></tr>
           <tr><td><b>Persona, bio, voice</b></td><td>Written by the recruit call; voice sets (E-0365)</td><td>Typed as lore, or written from the picks; voice picked from the sets</td></tr>
         </tbody>
       </table>
@@ -315,11 +330,29 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   </section>
 
   <section>
+    <h2>The Build budget, in star worth</h2>
+    <p>A skill's star already has a value line on the key table: a star is worth 10 + 22.5 &times; (star &minus; 1) gold (R67, <code>starWorth</code>). A plain 1★ is free, so a half star above it costs one point (11.25 of worth). The start budget is the designer's: one 4★ and one 2★, <b>8 points</b>. <span class="tag mine">Claude's reading of R67</span></p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Star</th><th>1&frac12;★</th><th>2★</th><th>2&frac12;★</th><th>3★</th><th>3&frac12;★</th><th>4★</th><th>4&frac12;★</th><th>5★</th></tr></thead>
+        <tbody><tr><td><b>Points</b></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr></tbody>
+      </table>
+    </div>
+    <ul>
+      <li>8 points buy 4★ + 2★ (the designer's start), or one 5★, or two 3★, or four 2★. Linear, because R67 is: a 5★ costs the same as 4★ + 2★, though the roll makes it far rarer. A steeper price is the designer's call.</li>
+      <li>The skills' minimum stars still hold (Magic and Spirit 2★, Alchemy 3★).</li>
+      <li>Traits are left out of the start budget. Their prices have no value line yet (open question 3).</li>
+      <li>Each achievement adds points for good. How many, and which achievements, are open (FT-002).</li>
+    </ul>
+    <p class="note">Roll mode re-rolls through the engine alone (the name lists, D-1186, are the engine's too). Settling the merc runs the recruit call (persona, bio, voice, the move's name) and the regenerate (the art) once.</p>
+  </section>
+
+  <section>
     <h2>The avatar in play</h2>
     <div class="cards">
       <div class="card"><b>A merc on the roster</b><span>Works a Job, goes on quests, levels its skills, takes injuries. No avatar-only stats (goal A2).</span></div>
       <div class="card"><b>Seen in the hold</b><span>Runs into the building the player opens (point 344) and walks the hold's corridors and stairs as workers do (D-1196).</span></div>
-      <div class="card"><b>The captain</b><span>Never dismissed, sold, or leaving; mercs speak to it as the one in charge. A natural centre for relationships and the memory ledger.</span></div>
+      <div class="card"><b>Marked, never dismissed</b><span>The AVATAR trait marks it; it cannot be dismissed; mercs call it by its title. A natural centre for relationships and the memory ledger. <span class="tag">ruled, point 904</span></span></div>
       <div class="card"><b>Kept between games</b><span>A saved avatar, art included, can start any scenario whose races allow it, with no new image cost. <span class="tag mine">Claude's idea</span></span></div>
     </div>
   </section>
@@ -329,7 +362,6 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <ul>
       <li><b>Spirit as the avatar's class:</b> today's stand-in never rolls Spirit. Open it for creation, or keep it closed?</li>
       <li><b>What "self-insert" adds:</b> a free-text lore line the AI reads in dialogue, or more (a chosen title, a banner, a company name)?</li>
-      <li><b>The avatar short of Food or Drink:</b> it cannot leave, so a Morale loss or an injury stands in. Which?</li>
       <li><b>A run-ending avatar:</b> as a scenario modifier only (Battle Brothers' Lone Wolf): a 5★ injury on the avatar ends the game. Never the default.</li>
       <li><b>The avatar offline:</b> with the AI off, the avatar wears the nearest shared sheet (race, gender, top skill) until it can be drawn.</li>
       <li><b>Thralls and captives as the avatar:</b> a prison scenario could start the avatar as a prisoner. Fun, but a second set of rules; later, if ever.</li>
