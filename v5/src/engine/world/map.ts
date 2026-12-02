@@ -3,13 +3,18 @@
 // (data/worldmap.ts); a game's MapState only says where the base settled and which LOCATION moved for it.
 
 import { P } from '../params';
-import { BIOMES, FACTION_HOMES, MAP_BIO, MAP_H, MAP_OWNER, MAP_W, homeAt, type Biome } from '../data/worldmap';
+import { BIOMES, FACTION_HOMES, MAP_BIO, MAP_H, MAP_OWNER, MAP_SUBDIVISION, MAP_W, PAINT_H, PAINT_W, homeAt, type Biome } from '../data/worldmap';
 import { locationAt } from '../data/locations';
 import type { GameState, MapState } from '../types';
 import { hash } from '../util';
 
 export const cellX = (c: number): number => c % MAP_W;
 export const cellY = (c: number): number => Math.floor(c / MAP_W);
+const tileX = (c: number): number => Math.floor(cellX(c) / MAP_SUBDIVISION);
+const tileY = (c: number): number => Math.floor(cellY(c) / MAP_SUBDIVISION);
+/** The original painted tile that contains a cell. */
+export const paintedTile = (c: number): number => tileY(c) * PAINT_W + tileX(c);
+const firstCell = (tile: number): number => (tile % PAINT_W + Math.floor(tile / PAINT_W) * MAP_W) * MAP_SUBDIVISION;
 const nb4 = (c: number): number[] => {
   const x = cellX(c), y = cellY(c), o: number[] = [];
   if (x > 0) o.push(c - 1); if (x < MAP_W - 1) o.push(c + 1); if (y > 0) o.push(c - MAP_W); if (y < MAP_H - 1) o.push(c + MAP_W);
@@ -19,7 +24,12 @@ const dist = (a: number, b: number): number => Math.hypot(cellX(a) - cellX(b), c
 export const isWater = (c: number): boolean => !!BIOMES[MAP_BIO[c]!]?.water;
 /** The cells each territory ships with (before the base settles). */
 const STATIC_CELLS = new Map<string, number[]>();
-MAP_OWNER.forEach((o, c) => { if (o) STATIC_CELLS.set(o, [...(STATIC_CELLS.get(o) ?? []), c]); });
+MAP_OWNER.forEach((o, c) => {
+  if (!o) return;
+  const cells = STATIC_CELLS.get(o);
+  if (cells) cells.push(c);
+  else STATIC_CELLS.set(o, [c]);
+});
 /** Are these cells one piece (4-neighbours)? */
 function onePiece(cells: readonly number[]): boolean {
   if (!cells.length) return true;
@@ -29,27 +39,41 @@ function onePiece(cells: readonly number[]): boolean {
   return left.size === 0;
 }
 
-/**
- * The page's "In v5" (point 451: "for v5 just pick the base location randomly"): the base settles on a random land cell of a LOCATION's
- * territory (never water, never a faction home), at least P.worldMap.baseEdge cells from the map's edge, picked by a hash of the seed
- * (deterministic per seed; it draws nothing from s.rng, so every other draw of the game stays where it was). The base takes the cell
- * from its territory; a territory left with none moves its LOCATION to the nearest free cell of its biome (else of any biome, the
- * World Map Grid mock's fallback), taken from a territory with cells to spare that stays in one piece (the mock's settle()).
- */
-export function settleBase(seed: number): MapState {
-  const e = P.worldMap.baseEdge, W = MAP_W, H = MAP_H;
-  const cand = MAP_OWNER.flatMap((o, c) => (o && !homeAt(o) && cellX(c) >= e && cellY(c) >= e && cellX(c) < W - e && cellY(c) < H - e ? [c] : []));
-  const base = cand[hash(`${seed}:map:base`) % cand.length]!, loc = MAP_OWNER[base]!;
-  if ((STATIC_CELLS.get(loc) ?? []).length > 1) return { base, moved: null };
-  const biome = locationAt(loc)?.biome ?? MAP_BIO[base];
-  const spare: { c: number; from: string; same: boolean; d: number }[] = [];
+const BASE_CANDIDATES = Array.from({ length: PAINT_W * PAINT_H }, (_, tile) => firstCell(tile)).filter(c => {
+  const e = P.worldMap.baseEdge, x = tileX(c), y = tileY(c), o = MAP_OWNER[c];
+  return o && !homeAt(o) && x >= e && y >= e && x < PAINT_W - e && y < PAINT_H - e;
+});
+const TILE_OFFSETS = Array.from({ length: MAP_SUBDIVISION ** 2 }, (_, i) => i % MAP_SUBDIVISION + Math.floor(i / MAP_SUBDIVISION) * MAP_W);
+
+/** The nearest same-biome cell that a territory can spare without splitting. */
+function donor(base: number, loc: string): MapState['moved'] {
+  const spare: { c: number; from: string; d: number }[] = [];
   for (const [id, cells] of STATIC_CELLS) {
     if (id === loc || homeAt(id) || cells.length < 2) continue;
-    for (const c of cells) spare.push({ c, from: id, same: MAP_BIO[c] === biome, d: dist(c, base) });
+    for (const c of cells) if (MAP_BIO[c] === MAP_BIO[base]) spare.push({ c, from: id, d: dist(c, base) });
   }
-  spare.sort((a, b) => Number(b.same) - Number(a.same) || a.d - b.d || a.c - b.c);
+  spare.sort((a, b) => a.d - b.d || a.c - b.c);
   const k = spare.find(x => onePiece(STATIC_CELLS.get(x.from)!.filter(c => c !== x.c)));
-  return { base, moved: k ? { loc, to: k.c, from: k.from } : null };
+  return k ? { loc, to: k.c, from: k.from } : null;
+}
+
+/**
+ * D-1125: hash the seed into the original row-major painted tiles, at least P.worldMap.baseEdge in, with no game RNG draw.
+ * Settle on the first cell of that tile whose loss leaves a connected territory, relocating a singleton to a same-biome donor.
+ */
+export function settleBase(seed: number): MapState {
+  const first = BASE_CANDIDATES[hash(`${seed}:map:base`) % BASE_CANDIDATES.length]!;
+  for (const offset of TILE_OFFSETS) {
+    const base = first + offset, loc = MAP_OWNER[base]!;
+    const cells = STATIC_CELLS.get(loc)!;
+    if (cells.length > 1) {
+      if (onePiece(cells.filter(c => c !== base))) return { base, moved: null };
+    } else {
+      const moved = donor(base, loc);
+      if (moved) return { base, moved };
+    }
+  }
+  throw new Error(`No base cell in painted tile ${paintedTile(first)}`);
 }
 
 /** The base's cell (null on a state made without a map). */
@@ -113,7 +137,7 @@ export const placeCell = (s: GameState, id: string): number | null => (id === 'b
 export const REGIONS = ['north-west', 'north', 'north-east', 'west', 'centre', 'east', 'south-west', 'south', 'south-east'] as const;
 export type Region = (typeof REGIONS)[number];
 /** A cell's compass region. */
-export const regionOf = (c: number): Region => REGIONS[Math.min(2, Math.floor((cellY(c) * 3) / MAP_H)) * 3 + Math.min(2, Math.floor((cellX(c) * 3) / MAP_W))]!;
+export const regionOf = (c: number): Region => REGIONS[Math.floor((tileY(c) * 3) / PAINT_H) * 3 + Math.floor((tileX(c) * 3) / PAINT_W)]!;
 
 /** A place on the map (a LOCATION, a faction home or the base): its name, biome, region and pin cell. */
 export interface MapPlace { id: string; name: string; biome: Biome; biomeName: string; region: Region; cell: number }
@@ -125,11 +149,14 @@ export function placeOf(s: GameState, id: string): MapPlace | null {
   return { id, name: home ? home.name : loc ? loc.name : 'The company\'s base', biome, biomeName: BIOMES[biome].name, region: regionOf(cell), cell };
 }
 
-/** D-1125 (the page's "Faction lands: code tints the ground around each home"): each land cell within P.worldMap.landRadius of a home,
- *  the nearest home's faction id; null elsewhere. Presentation only (the web map's tint). */
-export const FACTION_LAND: readonly (string | null)[] = MAP_BIO.map((_, c) => {
+/** D-1125: each painted land tile within P.worldMap.landRadius of a home, the nearest home's faction id; null elsewhere. */
+export const FACTION_LAND: readonly (string | null)[] = Array.from({ length: PAINT_W * PAINT_H }, (_, tile) => {
+  const c = firstCell(tile);
   if (isWater(c)) return null;
   let best: string | null = null, bd = Infinity;
-  for (const h of FACTION_HOMES) { const d = dist(c, h.cell); if (d <= P.worldMap.landRadius && d < bd) { bd = d; best = h.faction.id; } }
+  for (const h of FACTION_HOMES) {
+    const d = dist(c, h.cell) / MAP_SUBDIVISION;
+    if (d <= P.worldMap.landRadius && d < bd) { bd = d; best = h.faction.id; }
+  }
   return best;
 });

@@ -86,7 +86,7 @@ Do A first: boss art is what the game lacks. One pass is about 70 s a splash and
 - **Rules since then:** real transparency, never a magenta sky key (the cutters read alpha); the room's standing floor runs to the image's bottom edge (E-0425).
 - [The coverage matrix](location-coverage.md) lists all 360 cells. [The image plan](location-image-plan.artifact.html) gives art directions for the 130 new sites and two legacy restorations. `node tools/check-location-concepts.mjs` checks the E-0398 placement and variety rules across the new sites. The designer delegated concept and image review to Codex.
 - Generate the queue with `node tools/location-art-plan.mjs`. Sol draws through the built-in image tool. Check wide full-bleed rooms and square curio sheets in the pilot. Give scenes with a view of the sky true alpha at those openings. Draw fully enclosed rooms opaque across the full frame. Check the walking ground's opacity and composite the sky before the vision read.
-- `tools/install-location-art.py` cuts and publishes complete sites. `v5/scripts/port-locations.mjs` activates a founder's ten sites when their art is present and makes it eligible as a secondary host.
+- `tools/install-location-art.py` cuts and publishes complete sites. `v5/scripts/port-locations.mjs` activates a founder's ten sites when their art is present and makes it eligible as a secondary host. Run `v5/scripts/port-worldmap.mjs` at the same boundary to place the new territories on the finer ownership grid of the existing painting.
 
 ### 0.6 Records
 

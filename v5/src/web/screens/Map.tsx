@@ -1,5 +1,5 @@
 // D-1125, D-1146: the world map. One painting for the scenario (public/img/map/world.jpg, E-0408's accepted paint-4-high-v6, point 462);
-// everything on it is drawn by code over the 30 x 20 cell grid, in one SVG in cell units whose view box frames any part of the map:
+// everything on it is drawn in one SVG in the painting's 30 x 20 tile units, whose view box frames any part of the map:
 // faction lands tinted around each home in its banner colour, the homes, the base, the quests as pins at their territory's middle with
 // the enemy's face (a number on the board's pins, matching the cards), a small mark on a place won before (the chronicle, D-1121),
 // and the labels laid out last, on top, at least LABEL_MIN_PX on screen and clear of each other (D-1143).
@@ -8,7 +8,7 @@
 // walk (a full-screen overlay played after the send-off, in sequence): the walk now plays on the map behind the screen, nothing waits on it.
 
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type MouseEvent, type ReactNode, type RefObject } from 'react';
-import { FACTIONS, FACTION_LAND, MAP_H, MAP_W, cellX, cellY, homeAt, mapView, ownerAt, placeOf, territoryCells, type MapView } from '../../engine/index';
+import { FACTIONS, FACTION_LAND, MAP_H, MAP_SUBDIVISION, MAP_W, PAINT_H, PAINT_W, cellX, cellY, homeAt, mapView, ownerAt, placeOf, territoryCells, type MapView } from '../../engine/index';
 import { locationAt } from '../../engine/data';
 import type { GameState, Merc } from '../../engine/types';
 import { foeTypeImg, mercFace, mercPlay } from '../look';
@@ -18,26 +18,27 @@ import './map.css';
 
 const IMG = 'img/map/world.jpg';
 const BANNER: Record<string, string> = Object.fromEntries(FACTIONS.map(f => [f.id, f.banner[0]]));
-export const mid = (c: number): [number, number] => [cellX(c) + 0.5, cellY(c) + 0.5];
+const CELL_SIZE = 1 / MAP_SUBDIVISION;
+export const mid = (c: number): [number, number] => [(cellX(c) + 0.5) * CELL_SIZE, (cellY(c) + 0.5) * CELL_SIZE];
 
 /** The part of the map a drawing shows, in cell units (may reach past the painting's edge: the sea colour fills it). */
 export interface View { x: number; y: number; w: number; h: number }
-const FULL: View = { x: 0, y: 0, w: MAP_W, h: MAP_H };
+const FULL: View = { x: 0, y: 0, w: PAINT_W, h: PAINT_H };
 
-/** The outline of a set of cells: every cell edge with the set on one side only, as one SVG path in cell units. */
+/** The outline of a set of cells, projected into painted tile units. */
 function outline(cells: readonly number[]): string {
   const set = new Set(cells), d: string[] = [];
   for (const c of cells) {
-    const x = cellX(c), y = cellY(c);
-    if (y === 0 || !set.has(c - MAP_W)) d.push(`M${x} ${y}h1`);
-    if (y === MAP_H - 1 || !set.has(c + MAP_W)) d.push(`M${x} ${y + 1}h1`);
-    if (x === 0 || !set.has(c - 1)) d.push(`M${x} ${y}v1`);
-    if (x === MAP_W - 1 || !set.has(c + 1)) d.push(`M${x + 1} ${y}v1`);
+    const cx = cellX(c), cy = cellY(c), x = cx * CELL_SIZE, y = cy * CELL_SIZE;
+    if (cy === 0 || !set.has(c - MAP_W)) d.push(`M${x} ${y}h${CELL_SIZE}`);
+    if (cy === MAP_H - 1 || !set.has(c + MAP_W)) d.push(`M${x} ${y + CELL_SIZE}h${CELL_SIZE}`);
+    if (cx === 0 || !set.has(c - 1)) d.push(`M${x} ${y}v${CELL_SIZE}`);
+    if (cx === MAP_W - 1 || !set.has(c + 1)) d.push(`M${x + CELL_SIZE} ${y}v${CELL_SIZE}`);
   }
   return d.join('');
 }
-/** The faction lands' tint, one rect a cell (built once: the lands are fixed in v5). */
-const LAND_RECTS = FACTION_LAND.flatMap((f, c) => (f ? [{ c, f }] : []));
+/** The faction lands' tint, one rect per painted tile (built once: the lands are fixed in v5). */
+const LAND_RECTS = FACTION_LAND.flatMap((f, tile) => (f ? [{ tile, f }] : []));
 /** The name a territory shows on hover. */
 const nameOf = (id: string): string => (id === 'base' ? "The company's base" : homeAt(id)?.name ?? locationAt(id)?.name ?? id);
 
@@ -133,8 +134,8 @@ export function MapLayer({ v, view = FULL, k, pins, routes = [], hover, homeLabe
   return (
     <svg ref={svgRef} className={className} viewBox={`${view.x} ${view.y} ${view.w} ${view.h}`} preserveAspectRatio="none" onMouseMove={onMove} onMouseLeave={onLeave}>
       <rect x={view.x} y={view.y} width={view.w} height={view.h} className="wm-sea" />
-      <image href={IMG} x={0} y={0} width={MAP_W} height={MAP_H} preserveAspectRatio="none" />
-      {LAND_RECTS.map(({ c, f }) => <rect key={c} x={cellX(c)} y={cellY(c)} width={1} height={1} fill={BANNER[f]} className="wm-tint" />)}
+      <image href={IMG} x={0} y={0} width={PAINT_W} height={PAINT_H} preserveAspectRatio="none" />
+      {LAND_RECTS.map(({ tile, f }) => <rect key={tile} x={tile % PAINT_W} y={Math.floor(tile / PAINT_W)} width={1} height={1} fill={BANNER[f]} className="wm-tint" />)}
       {hover && hover.cells.length > 0 && <path d={outline(hover.cells)} className="wm-hover" />}
       {v.won.map(p => <WonMark key={p.id} x={mid(p.cell)[0]} y={mid(p.cell)[1]} n={p.won} />)}
       {v.homes.map(h => { const [x, y] = mid(h.cell); return (
@@ -153,7 +154,7 @@ export function MapLayer({ v, view = FULL, k, pins, routes = [], hover, homeLabe
 
 export function WorldMap({ s, cs, send }: ScreenProps) {
   const v = mapView(s), [hover, setHover] = useState<string | null>(null), box = useRef<SVGSVGElement>(null);
-  const k = (useWidth(box) || 30 * MAP_W) / MAP_W;
+  const k = (useWidth(box) || 30 * PAINT_W) / PAINT_W;
   const onMove = (e: MouseEvent<SVGSVGElement>): void => {
     const r = box.current?.getBoundingClientRect();
     if (!r) return;
@@ -194,7 +195,7 @@ export function frameFor(cells: number[], W: number, H: number): View {
   let w = Math.max(x1 - x0, MIN_CELLS), h = y1 - y0;
   if (w / h < A) w = h * A; else h = w / A;
   const fit = (lo: number, size: number, span: number, max: number): number => (size >= max ? (max - size) / 2 : Math.max(0, Math.min(max - size, lo + span / 2 - size / 2)));
-  return { x: fit(x0, w, x1 - x0, MAP_W), y: fit(y0, h, y1 - y0, MAP_H), w, h };
+  return { x: fit(x0, w, x1 - x0, PAINT_W), y: fit(y0, h, y1 - y0, PAINT_H), w, h };
 }
 /** A cell's middle in the band's pixels. */
 export const toPx = (f: View, k: number, c: number): [number, number] => { const [x, y] = mid(c); return [(x - f.x) * k, (y - f.y) * k]; };
@@ -243,7 +244,7 @@ function Walkers({ w, f, k }: { w: WalkSpec; f: View; k: number }) {
 /** The band's height for its width: tall enough that the places fill the width (never past the painting's own width), within [lo, hi]. */
 export function bandHeight(cells: number[], W: number, lo: number, hi: number, under = 0): number {
   if (!cells.length) return lo;
-  const b = bbox(cells), w = Math.min(MAP_W, Math.max(MIN_CELLS, b.x1 - b.x0));
+  const b = bbox(cells), w = Math.min(PAINT_W, Math.max(MIN_CELLS, b.x1 - b.x0));
   return Math.round(Math.max(lo, Math.min(hi, (W * (b.y1 - b.y0)) / w + under)));
 }
 

@@ -5,12 +5,12 @@
 // (from the chronicle, D-1121), and the views both UIs show (the web map; the text UI's `map` screen lists the same places).
 
 import type { GameState, Quest } from '../types';
-import { BIOMES, FACTION_HOMES, type Biome } from '../data/worldmap';
+import { BIOMES, FACTION_HOMES, MAP_SUBDIVISION, PAINT_W, type Biome } from '../data/worldmap';
 import { atHome, questLocation } from '../quest/board';
-import { baseBiome, baseBiomeLine, baseCell, biomeEffectText, cellX, cellY, placeOf, type MapPlace, type Region } from './map';
+import { baseBiome, baseBiomeLine, baseCell, biomeEffectText, cellX, cellY, paintedTile, placeOf, type MapPlace, type Region } from './map';
 
 export * from './map';
-export { BIOMES, FACTION_HOMES, GATHERERS, MAP_BIO, MAP_H, MAP_OWNER, MAP_W, homeAt, homeOf, type Biome, type BiomeDef, type FactionHome } from '../data/worldmap';
+export { BIOMES, FACTION_HOMES, GATHERERS, MAP_BIO, MAP_H, MAP_OWNER, MAP_SUBDIVISION, MAP_W, PAINT_H, PAINT_W, homeAt, homeOf, type Biome, type BiomeDef, type FactionHome } from '../data/worldmap';
 
 /** D-1125 (the page's "In v5", point 5 of the build): a quest's place on the map: its LOCATION's name, biome, compass region and pin cell;
  *  none for a raid fought at home (D-1103 point 887: no pin, no route, no walk). */
@@ -21,8 +21,7 @@ export const questBiome = (q: Pick<Quest, 'place' | 'foeType'>): Biome => questL
 export const questRegion = (s: GameState, q: Pick<Quest, 'place' | 'foeType'>): Region | null => questPlace(s, q)?.region ?? null;
 
 /** D-1146: the way from the base to a quest's place in words, for the board's cards, the text board, the reward and the report. Display
- *  only (D-1125: distance never matters): the compass direction from the base, one of eight winds, and the distance in leagues, a map
- *  cell LEAGUES leagues, rounded to the cell. */
+ *  only (D-1125: distance never matters): one of eight winds and the distance in leagues, rounded to the painted tile. */
 export const LEAGUES = 10;
 const WINDS = ['east', 'north-east', 'north', 'north-west', 'west', 'south-west', 'south', 'south-east'] as const;
 export interface QuestRoute { place: MapPlace; from: number; dir: string; leagues: number; where: string; line: string }
@@ -31,7 +30,7 @@ export function questRoute(s: GameState, q: Pick<Quest, 'place' | 'foeType'>): Q
   if (!p || b == null) return null;
   const dx = cellX(p.cell) - cellX(b), dy = cellY(p.cell) - cellY(b), d = Math.hypot(dx, dy);
   const dir = d === 0 ? 'beside the base' : WINDS[(Math.round(Math.atan2(-dy, dx) / (Math.PI / 4)) + 8) % 8]!;
-  const leagues = Math.max(1, Math.round(d)) * LEAGUES, where = d === 0 ? 'beside the base' : `${dir} of the base, ${leagues} leagues`;
+  const leagues = Math.max(1, Math.round(d / MAP_SUBDIVISION)) * LEAGUES, where = d === 0 ? 'beside the base' : `${dir} of the base, ${leagues} leagues`;
   return { place: p, from: b, dir, leagues, where, line: `${p.name} · ${where} · ${p.biomeName}` };
 }
 
@@ -75,8 +74,9 @@ const routeWhere = (s: GameState, id: string): string => { const q = s.quest.boa
 /** The text UI's `map` screen (text parity: the map is a picture only): the base, this week's quests with their region and biome, the faction homes. */
 export function mapLines(s: GameState): string[] {
   const v = mapView(s);
+  const tile = paintedTile(v.base.cell);
   return [
-    `World map (a picture in the GUI, the quest board's background; distance never matters). ${v.base.line}, at the ${v.base.region} (cell ${v.base.cell % 30 + 1}, ${Math.floor(v.base.cell / 30) + 1}).`,
+    `World map (a picture in the GUI, the quest board's background; distance never matters). ${v.base.line}, at the ${v.base.region} (cell ${tile % PAINT_W + 1}, ${Math.floor(tile / PAINT_W) + 1}).`,
     ...(v.moved ? [`  The base took the only cell of ${v.moved.name}, which moved to a cell taken from ${v.moved.from}.`] : []),
     'This week\'s quests:',
     ...(v.quests.length ? v.quests.map(q => `  ${q.quest!.difficulty} · ${q.quest!.title} · ${q.name} (${at(q)}; ${routeWhere(s, q.quest!.id)})${q.quest!.planned ? ' · the plan: the squad goes here' : ''}${q.won ? ` · won here ${q.won}×` : ''}`) : ['  (none)']),

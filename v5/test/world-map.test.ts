@@ -1,8 +1,9 @@
 // D-1125: the world map (docs/design/world-map.artifact.html; D-1103 points 337-338, 451-464). Golden tests: the ported map gives every
 // LOCATION a territory on its own biome in one piece; the nine homes link to the factions and stay off the board; the base settles on
-// a land cell, the same per seed (exact cells on fixed seeds), and a one-cell territory's LOCATION moves; the base's biome multiplies the
+// a land cell in the same painted tile per seed, and a one-cell territory's LOCATION moves; the base's biome multiplies the
 // two gatherers' goods and never their work; each quest's place carries its biome and region; a won quest marks its place.
 import { describe, expect, it } from 'vitest';
+import layout from '../../experiments/E-0408-world-map-painting-trial-gpt-image-2-5-sunburst-paints-over-/layout-4.json';
 import { newGame } from '../src/engine';
 import type { GameState } from '../src/engine/types';
 import { goodsMult, weekTiles, buildingWp } from '../src/engine/base/wp';
@@ -10,11 +11,14 @@ import { buildingKey } from '../src/engine/week/views';
 import { LOCATIONS } from '../src/engine/data';
 import { FACTIONS } from '../src/engine/data/factions';
 import { remember } from '../src/engine/chronicle';
+import { hash } from '../src/engine/util';
 import {
-  BIOMES, FACTION_HOMES, GATHERERS, MAP_BIO, MAP_OWNER, MAP_W, MAP_H, baseBiomeLine, biomeMult, cellX, cellY, homeOf, isWater, mapLines, mapView,
-  ownerAt, placeOf, questPlace, questRoute, regionOf, settleBase, territoryCells, wonPlaces,
+  BIOMES, FACTION_HOMES, FACTION_LAND, GATHERERS, MAP_BIO, MAP_OWNER, MAP_W, MAP_H, PAINT_W, PAINT_H, REGIONS, baseBiomeLine, biomeMult, cellX, cellY, homeOf, isWater, mapLines, mapView,
+  ownerAt, paintedTile, placeOf, questPlace, questRoute, regionOf, settleBase, territoryCells, wonPlaces,
 } from '../src/engine/world';
 
+const homeTiles = new Map(layout.terr.flatMap(t => t.home ? t.cells.map(c => [c, t.home] as const) : []));
+const water = (b: string): boolean => b === 'sea' || b === 'lake';
 const nb4 = (c: number): number[] => [c - 1, c + 1, c - MAP_W, c + MAP_W].filter(j => j >= 0 && j < MAP_W * MAP_H && (Math.abs(cellX(j) - cellX(c)) + Math.abs(cellY(j) - cellY(c)) === 1));
 const onePiece = (cells: number[]): boolean => {
   const left = new Set(cells), q = [cells[0]!]; left.delete(cells[0]!);
@@ -40,7 +44,23 @@ describe('D-1125: the ported map', () => {
     // every land cell is owned, no water cell is
     expect(MAP_BIO.every((_, c) => (isWater(c) ? MAP_OWNER[c] === null : MAP_OWNER[c] !== null))).toBe(true);
     expect([MAP_W, MAP_H, MAP_BIO.filter((_, c) => !isWater(c)).length, new Set(MAP_OWNER.filter(Boolean)).size])
-      .toEqual([30, 20, 370, LOCATIONS.length + FACTION_HOMES.length]);
+      .toEqual([60, 40, 1480, LOCATIONS.length + FACTION_HOMES.length]);
+  });
+
+  it('keeps the painting’s original biomes, coastlines, home footprints and faction tint', () => {
+    expect([PAINT_W, PAINT_H]).toEqual([layout.W, layout.H]);
+    const homes = new Map(layout.homes.map((h, i) => [h.name, FACTION_HOMES[i]!]));
+    expect(MAP_BIO.filter((b, c) => b !== layout.bio[paintedTile(c)])).toEqual([]);
+    expect(MAP_OWNER.filter((o, c) => {
+      const home = homeTiles.get(paintedTile(c));
+      return (o?.startsWith('home/') ? o : undefined) !== (home ? homes.get(home)?.dir : undefined);
+    })).toEqual([]);
+    expect(FACTION_LAND).toEqual(layout.bio.map((b, tile) => {
+      if (water(b)) return null;
+      const distance = (c: number): number => Math.hypot(c % layout.W - tile % layout.W, Math.floor(c / layout.W) - Math.floor(tile / layout.W));
+      const nearest = [...layout.homes].sort((a, b) => distance(a.cell) - distance(b.cell))[0]!;
+      return distance(nearest.cell) <= 3.5 ? homes.get(nearest.name)!.faction.id : null;
+    }));
   });
 
   it('the nine homes link to the factions, one each, at their compass spot, and are never board LOCATIONs', () => {
@@ -58,36 +78,50 @@ describe('D-1125: the ported map', () => {
 });
 
 describe('D-1125: the base spot', () => {
-  it('is the same per seed, on a LOCATION\'s land cell at least 3 cells in (exact cells on fixed seeds)', () => {
-    const got = [1, 2, 3, 7].map(seed => { const s = newGame({ seed }); return [s.map!.base, MAP_BIO[s.map!.base], s.map!.moved?.loc ?? null, s.map!.moved?.to ?? null]; });
-    expect(got).toEqual([
-      [438, 'waterside', 'otherworld/slimes', 444],
-      [224, 'volcanic', null, null],
-      [159, 'riverlands', 'settlement/inquisitors', 165],
-      [217, 'plains', 'sanctum/inquisitors', 187],
-    ]);
-    for (let seed = 1; seed <= 60; seed++) {
+  it('hashes to the same painted tile per seed and can take a cell at all 276 original landing tiles', () => {
+    const candidates = layout.bio.flatMap((b, c) => {
+      const x = c % layout.W, y = Math.floor(c / layout.W);
+      return !water(b) && !homeTiles.has(c) && Math.min(x, y, layout.W - 1 - x, layout.H - 1 - y) >= 3 ? [c] : [];
+    });
+    expect(candidates).toHaveLength(276);
+    const seen = new Set<number>();
+    const s = newGame({ seed: 1 });
+    for (let seed = 1; seed <= 4096 && seen.size < candidates.length; seed++) {
+      const tile = candidates[hash(`${seed}:map:base`) % candidates.length]!;
+      if (seen.has(tile)) continue;
+      seen.add(tile);
       const m = settleBase(seed), c = m.base;
       expect(settleBase(seed)).toEqual(m);
+      expect(paintedTile(c)).toBe(tile);
+      expect(MAP_BIO[c]).toBe(layout.bio[tile]);
+      const x = tile % layout.W, y = Math.floor(tile / layout.W);
+      expect(regionOf(c)).toBe(REGIONS[Math.floor(y * 3 / layout.H) * 3 + Math.floor(x * 3 / layout.W)]);
       expect(isWater(c)).toBe(false);
-      expect(MAP_OWNER[c]!.startsWith('home/')).toBe(false);
-      expect(Math.min(cellX(c), cellY(c), MAP_W - 1 - cellX(c), MAP_H - 1 - cellY(c))).toBeGreaterThanOrEqual(3);
+      const loc = MAP_OWNER[c]!;
+      expect(loc.startsWith('home/')).toBe(false);
+      s.map = m;
+      expect(ownerAt(s, c)).toBe('base');
+      const rest = territoryCells(s, loc);
+      expect(rest).not.toContain(c);
+      expect(rest.length).toBeGreaterThan(0);
+      expect(rest.every(c => MAP_BIO[c] === MAP_BIO[m.base])).toBe(true);
+      expect(onePiece(rest)).toBe(true);
+      if (m.moved) expect(onePiece(territoryCells(s, m.moved.from))).toBe(true);
     }
+    expect(seen.size).toBe(candidates.length);
   });
 
-  it('takes its cell from its territory; a one-cell territory moves its LOCATION to a cell of its biome that leaves the donor in one piece', () => {
-    const s = newGame({ seed: 1 }), m = s.map!;
-    expect(ownerAt(s, m.base)).toBe('base');
-    expect(MAP_OWNER[m.base]).toBe('otherworld/slimes'); // its only cell
-    expect(territoryCells(s, 'otherworld/slimes')).toEqual([444]);
-    expect(MAP_BIO[444]).toBe(LOCATIONS.find(l => l.dir === 'otherworld/slimes')!.biome);
-    const donor = territoryCells(s, 'waterside/slimes');
-    expect(donor.includes(444)).toBe(false);
-    expect(onePiece(donor)).toBe(true);
-    // every LOCATION still has a cell in this game
+  it('moves a singleton to a donor of the same biome when the base takes its cell', () => {
+    const seed = Array.from({ length: 4096 }, (_, i) => i + 1).find(seed => settleBase(seed).moved);
+    expect(seed).toBeDefined();
+    const s = newGame({ seed: seed! }), m = s.map!;
+    const { loc, to, from } = m.moved!;
+    expect(MAP_OWNER.filter(o => o === loc)).toHaveLength(1);
+    expect(territoryCells(s, loc)).toEqual([to]);
+    expect(MAP_BIO[to]).toBe(MAP_BIO[m.base]);
+    expect(MAP_OWNER[to]).toBe(from);
+    expect(territoryCells(s, from)).not.toContain(to);
     expect(LOCATIONS.every(l => territoryCells(s, l.dir).length > 0)).toBe(true);
-    // the draw comes from the seed, not s.rng: two games of one seed start with the same rng words
-    expect(newGame({ seed: 1 }).rng).toEqual(s.rng);
   });
 });
 
@@ -125,7 +159,7 @@ describe('D-1125: the biome effect', () => {
 describe('D-1125: places on the map', () => {
   it('each quest\'s place carries its LOCATION\'s biome and its region (seed 1\'s first board)', () => {
     const s = newGame({ seed: 1 });
-    expect(s.quest.board.map(q => { const p = questPlace(s, q)!; return [p.name, p.biome, p.region, p.cell]; })).toEqual([
+    expect(s.quest.board.map(q => { const p = questPlace(s, q)!; return [p.name, p.biome, p.region, paintedTile(p.cell)]; })).toEqual([
       // D-1219: seed 1's first board moved with the enemy deal's weights (the 36 types); D-1185, D-1179, D-1136 before it
       ["The old gods' shrine", 'forest', 'east', 232],
       ['The dig site', 'desert', 'centre', 409],
