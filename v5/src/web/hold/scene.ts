@@ -8,7 +8,7 @@
 import type { GameState } from '../../engine/types';
 import { firstSlotFor, frontier, parseCell, walkSpan } from '../../engine/index';
 import { decorName } from '../../engine/data';
-import { artTier, chibiKey, decorH, fallbackOf, holdImg, roomKey } from './art';
+import { artTier, chibiKey, entranceTier, decorH, fallbackOf, holdImg, roomKey } from './art';
 import { CORR_H, CORR_TOP, DECOR, EDGE, GATE, PILLAR, RH, ROOF, RW, STAIR_DEFAULT, cellRect, colX, floorLine, frameOf, groundLine, rowTop, stairRect, type Anchor, type Frame, type Rect } from './geom';
 
 export type Art = 'painted' | 'chibi';
@@ -47,8 +47,8 @@ export function sceneOf(s: GameState, o: SceneOpts): Scene {
   const slots = drawnSlots(s), cells = Object.keys(slots).map(parseCell);
   // Build mode shows the slots that can be opened too, so a floor not yet begun (dug or framed) is in the world
   const f0 = frameOf([...cells, ...(o.layer === 'build' ? frontier(s) : [])].map(c => c.floor)), items: Item[] = [], chibi = o.art === 'chibi';
-  // the gatehouse (painted only): its tier the War Room's (tier 1 with none), its band of ground widens the world to the right
-  const wr = s.base.buildings['War Room'], gt = o.tier ?? (wr ? artTier(wr) : 1), gsz = o.gates?.[`t${gt}`];
+  // the gatehouse (painted only): its tier the Prestige ladder's (entranceTier, D-1103 point 892), its band of ground widens the world to the right
+  const gt = o.tier ?? entranceTier(s), gsz = o.gates?.[`t${gt}`];
   const gh = GATE.h, gw = gh * (gsz && gsz[1] > 0 ? gsz[0] / gsz[1] : GATE.aspect);
   const f: Frame = chibi ? f0 : { ...f0, w: f0.hw + 2 * GATE.gap + gw };
   const at = (col: number, floor: number): string | undefined => slots[`${col},${floor}`];

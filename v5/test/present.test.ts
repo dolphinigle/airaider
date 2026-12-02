@@ -109,10 +109,10 @@ describe('D-1117: the scenes', () => {
 
 describe('D-1103 point 889: the homecoming at the fort\'s Entrance, over the hold\'s panorama', () => {
   const E = { wall_line: { t1: 444, t2: 429, t3: 284, t4: 286, t5: 306, t6: 326 }, pano_bottom_below_wall_px: 20 };
-  it('the Entrance in the War Room\'s art tier, over the season\'s sky and the panorama of the base\'s biome and season', () => {
+  it('the Entrance in the Prestige ladder\'s tier (D-1103 point 892), over the season\'s sky and the panorama of the base\'s biome and season', () => {
     const s = newGame({ seed: 5 });
     s.week = 20;
-    s.base.buildings['War Room']!.tier = 3;
+    s.base.prestige.rungs = P.hold.entranceRungs[1]! + 1; // T2's and T3's step rungs paid: tier 3
     const h = homePlace(s, E), season = seasonAt(s, s.week).index + 1, biome = baseBiome(s);
     expect(h).toMatchObject({ location: HOME.location, hour: HOME.hour, weather: HOME.weather, room: 'entrance' });
     const r = h.rooms!.entrance!;
@@ -120,12 +120,14 @@ describe('D-1103 point 889: the homecoming at the fort\'s Entrance, over the hol
     expect(r.under).toMatchObject({ src: `img/hold/pano/${biome}-s${season}.webp`, bottom: 284 + 20 });
     expect(r.under!.sky).toHaveLength(2);
     expect(r.under!.fallback).toBe(biome === 'plains' ? undefined : `img/hold/pano/plains-s${season}.webp`);
-    s.base.buildings['War Room']!.tier = 4; s.base.buildings['War Room']!.nodes[T5_NODE] = 1;
-    expect(homePlace(s, E).rooms!.entrance).toMatchObject({ src: 'img/hold/entrance/entrance-t5.webp', under: { bottom: 306 + 20 } });
+    s.base.prestige.rungs = P.hold.entranceRungs[3]!; // the T4.5 rung not yet paid: tier 4
+    expect(homePlace(s, E).rooms!.entrance).toMatchObject({ src: 'img/hold/entrance/entrance-t4.webp', under: { bottom: 286 + 20 } });
+    s.base.prestige.rungs = 10_000; // past the cap's rung: tier 6
+    expect(homePlace(s, E).rooms!.entrance).toMatchObject({ src: 'img/hold/entrance/entrance-t6.webp', under: { bottom: 326 + 20 } });
   });
-  it('no War Room: tier 1, on dirt; the season follows the week', () => {
+  it('no step rung paid: tier 1, on dirt; the season follows the week', () => {
     const s = newGame({ seed: 5 });
-    delete s.base.buildings['War Room'];
+    s.base.prestige.rungs = P.hold.entranceRungs[0]!; // rung 16 not yet paid
     const r = homePlace(s, E).rooms!.entrance!;
     expect(r).toMatchObject({ src: 'img/hold/entrance/entrance-t1.webp', step: 'step-dirt', under: { bottom: 464 } });
     const seasons = new Set([1, 14, 27, 40].map(w => { s.week = w; return homePlace(s, E).rooms!.entrance!.under!.src; }));
@@ -134,6 +136,6 @@ describe('D-1103 point 889: the homecoming at the fort\'s Entrance, over the hol
   it('no wall line read (entrance.json missing): the training yard as before, no rooms of its own', () => {
     const s = newGame({ seed: 5 });
     expect(homePlace(s, {})).toEqual(HOME);
-    expect(homePlace(s, { wall_line: { t2: 400 } })).toEqual(HOME); // the War Room's tier not read
+    expect(homePlace(s, { wall_line: { t2: 400 } })).toEqual(HOME); // a new game's tier 1 has no wall line here
   });
 });

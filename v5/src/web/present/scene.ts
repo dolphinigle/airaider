@@ -5,7 +5,7 @@ import { artKey, atHome, baseBiome, locationOf, questLocation, seasonAt, type Lo
 import { foeArchSheet, hasFoeSheet, mercSheetOf, roomSrc } from '../stage/assets';
 import { ARCHETYPES } from '../../engine/data/foes';
 import type { ActorSpec, RoomSpec } from '../stage/stage';
-import { artTier, fallbackOf, holdImg, holdRoomSpecs, type EntranceData } from '../hold/art';
+import { entranceTier, fallbackOf, holdImg, holdRoomSpecs, type EntranceData } from '../hold/art';
 import { skyStops } from '../hold/Backdrop';
 
 export interface Scene { location: Location; room: string; hour: number; weather: string; foes: ActorSpec[]; prize: string | null; rooms?: Record<string, RoomSpec> } // rooms: a raid at home's hold rooms (the stage's setPlace rooms)
@@ -42,14 +42,14 @@ export const HOME = { location: locationOf('Stronghold', 'Soldiers')!, room: 'tr
 export interface HomePlace { location: Location; room: string; hour: number; weather: string; rooms?: Record<string, RoomSpec> }
 
 /**
- * D-1103 point 889: the squad comes home to the fort's Entrance (E-0434's backdrop, its tier the War Room's art tier, tier 1 with no War
+ * D-1103 point 889: the squad comes home to the fort's Entrance (E-0434's backdrop, its tier the Prestige ladder's, entranceTier, D-1103 point 892; was the War Room's art tier, tier 1 with no War
  * Room), drawn over the season's sky and the hold's own panorama for its biome and the current season (the strip the hold view shows),
  * the panorama's bottom 20 px under the tier's wall line (entrance.json). Still HOME's hour and weather; outdoors, footsteps on the dirt
  * and gravel of tiers 1-2 and on stone above (Claude's). No wall line read (entrance.json missing): HOME's training yard as before; the
  * Entrance's picture missing: the yard's picture (the stage's own-room fallback).
  */
 export function homePlace(s: GameState, e: EntranceData): HomePlace {
-  const wr = s.base.buildings['War Room'], t = wr ? artTier(wr) : 1, wall = e.wall_line?.[`t${t}`];
+  const t = entranceTier(s), wall = e.wall_line?.[`t${t}`];
   if (typeof wall !== 'number') return HOME;
   const season = seasonAt(s, s.week).index + 1, pano = `pano/${baseBiome(s)}-s${season}`, fb = fallbackOf(pano);
   const spec: RoomSpec = {

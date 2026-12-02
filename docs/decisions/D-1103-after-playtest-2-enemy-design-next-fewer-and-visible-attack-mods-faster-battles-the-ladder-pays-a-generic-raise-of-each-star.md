@@ -2044,3 +2044,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 [ ] [ ] [ ]
 ```
 So E-0434 tries both. (A) is point 889's backdrop: the gate wall edge to edge over the panorama, at the War Room's tier. (B) is a standalone gatehouse cut-out standing right of the hold's grid on the ground row. It is decorative (no slot, job or cost), seen only when the view is scrolled there, and hidden in chibi mode; its tier is the War Room's too (Claude's).
+
+892. **The Entrance's tier rises on the Prestige ladder.** The designer, verbatim: "instead of basing entrance tier on war room tier, base it on prestige ladder instead. use the core balancing table to find the step points". D-1226: one tier at each of five step rungs, the rung due when the Core Balancing Table reaches T2, T3, T4, T4.5 and the cap.

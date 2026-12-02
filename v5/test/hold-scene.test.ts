@@ -18,7 +18,7 @@ function hold(): GameState {
   return s;
 }
 const O: SceneOpts = { art: 'painted', fg: 'full', layer: 'rooms', season: 4, biome: 'forest' };
-const scene = (o: Partial<SceneOpts> = {}) => sceneOf(hold(), { ...O, ...o });
+const scene = (o: Partial<SceneOpts> = {}, set?: (s: GameState) => void) => { const s = hold(); set?.(s); return sceneOf(s, { ...O, ...o }); };
 const one = (items: Item[], key: string): Item => { const x = items.find(i => i.key === key); expect(x, key).toBeTruthy(); return x!; };
 
 describe('the hold scene', () => {
@@ -166,8 +166,8 @@ describe('the hold scene', () => {
     expect(artTier({ tier: 2, nodes: { 'up:x': 1 } })).toBe(2);
   });
 
-  it('D-1103 point 891: painted, the gatehouse stands right of the last dirt-walk column on the ground line, in the War Room\'s art tier', () => {
-    const { frame: f, items } = scene({ gates: { t2: [1473, 796] } }), g = one(items, 'gate');
+  it('D-1103 point 891: painted, the gatehouse stands right of the last dirt-walk column on the ground line, in the ladder\'s tier (point 892)', () => {
+    const { frame: f, items } = scene({ gates: { t2: [1473, 796] } }, s => { s.base.prestige.rungs = P.hold.entranceRungs[0]! + 1; }), g = one(items, 'gate');
     expect(f.hw).toBe(RW * (P.hold.cols + 2));
     expect(f.hw).toBe(colX(P.hold.cols) + RW); // the right dirt-walk column's edge
     expect(g).toMatchObject({ src: 'img/hold/entrance/gatehouse-t2.webp', tier: 2, layer: 1 });
@@ -187,15 +187,17 @@ describe('the hold scene', () => {
     expect(ext.rect.x + ext.rect.w).toBeGreaterThan(f.w + f.hw * 0.05);
   });
 
-  it('the gatehouse: tier 1 with no War Room, the T5 upgrade\'s tier, the ?tier override; its aspect 1.8 with no size read', () => {
+  it('the gatehouse: its tier the Prestige ladder\'s (D-1103 point 892), the ?tier override; its aspect 1.8 with no size read', () => {
     const s = hold();
     expect(one(sceneOf(s, { ...O, tier: 5 }).items, 'gate').src).toBe('img/hold/entrance/gatehouse-t5.webp');
     const g = one(sceneOf(s, O).items, 'gate');
     expect(g.rect.w).toBeCloseTo(1.3 * RH * GATE.aspect);
-    s.base.buildings['War Room']!.tier = 4; s.base.buildings['War Room']!.nodes[T5_NODE] = 1;
-    expect(one(sceneOf(s, O).items, 'gate').tier).toBe(5);
-    delete s.base.buildings['War Room']; s.base.hold.slots['1,1'] = '';
+    s.base.prestige.rungs = 0;
     expect(one(sceneOf(s, O).items, 'gate').src).toBe('img/hold/entrance/gatehouse-t1.webp');
+    s.base.buildings['War Room']!.tier = 4; s.base.buildings['War Room']!.nodes[T5_NODE] = 1; // the War Room no longer sets it
+    expect(one(sceneOf(s, O).items, 'gate').tier).toBe(1);
+    s.base.prestige.rungs = P.hold.entranceRungs[3]! + 1; // the T4.5 step rung paid: tier 5
+    expect(one(sceneOf(s, O).items, 'gate').tier).toBe(5);
   });
 
   it('chibi has no gatehouse and no band; painted, every room, part and cell sits where chibi\'s frame puts it', () => {
