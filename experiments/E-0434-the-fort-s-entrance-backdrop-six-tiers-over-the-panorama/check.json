@@ -24,5 +24,31 @@
   "final_game_quality": 7,
   "notes": "Consistent centred gate across tiers; T1 and T2 use different wall types, and T3 and T4 share a similar stone-and-tower look. Ground runs to the bottom edge in every panel. A thin teal seam line and sky show through above or between the wall and the landscape, which may need masking. No text or people in the art."
  },
- "cost": 0.0011946
+ "cost": 0.0011946,
+ "answer2": {
+  "same_gate_layout": 6,
+  "each_tier_looks_good": [
+   7,
+   8,
+   8,
+   8,
+   8,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 9,
+   "2-3": 7,
+   "3-4": 6,
+   "4-5": 7,
+   "5-6": 8
+  },
+  "ground_to_bottom": true,
+  "sits_well_over_the_landscape": 7,
+  "any_leftover_sky_or_haze_behind_the_wall": false,
+  "any_text_or_people": false,
+  "final_game_quality": 8,
+  "notes": "Consistent two-tower-plus-central-gate layout, but T1 uses a fence and cloth flaps, so it breaks the sequence most. T3 and T4 are the most similar neighbours. Sky visible above walls and through gate openings is expected background, not leftover haze. Yellow labels are excluded from scoring."
+ },
+ "cost2": 0.0011213,
+ "note2": "the panorama moved up: its bottom 20 px under each tier wall line"
 }

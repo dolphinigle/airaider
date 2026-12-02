@@ -1,0 +1,28 @@
+{
+ "question": "Six cut-out pictures T1-T6 of a fort gatehouse for a 2D fantasy base-building game, at six upgrade tiers, each shown on a flat pale-blue backing (the blue is transparent in the game); the yellow T1-T6 labels are ours. JSON: {\"same_layout\": 0-10, \"each_tier_looks_good\": [6 scores 0-10], \"neighbour_steps_distinct\": {\"1-2\": 0-10, \"2-3\": 0-10, \"3-4\": 0-10, \"4-5\": 0-10, \"5-6\": 0-10}, \"base_flat_on_bottom\": true/false, \"clean_cut_edges\": 0-10, \"anything_cut_off\": true/false, \"any_text_or_people\": true/false, \"final_game_quality\": 0-10, \"notes\": \"short\"}",
+ "answer": {
+  "same_layout": 7,
+  "each_tier_looks_good": [
+   7,
+   7,
+   8,
+   8,
+   8,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 6,
+   "2-3": 8,
+   "3-4": 6,
+   "4-5": 7,
+   "5-6": 8
+  },
+  "base_flat_on_bottom": true,
+  "clean_cut_edges": 6,
+  "anything_cut_off": false,
+  "any_text_or_people": false,
+  "final_game_quality": 7,
+  "notes": "Consistent centred gatehouse with two flanking towers and a central opening across all tiers. Materials escalate from wood to brick to stone, sandstone, gold, and crystal-silver. T1 and T2 are the least distinct from each other, and T3 and T4 share a similar stone-arch silhouette. Bottoms sit flat. T1 fence and T6 glow edges are rougher, and T6 spire tips sit close to the top edge. Edges could not be fully verified against transparency in this image."
+ },
+ "cost": 0.0010296
+}
