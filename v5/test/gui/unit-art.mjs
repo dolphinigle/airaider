@@ -1,6 +1,7 @@
 // GUI check, the merc card's own-look parts (D-1211, D-1215, D-1216; MercArt.tsx, web/redraw.ts): from a new game saved on a merc's card
 // (unit-art-save.ts): edit the name (the head shows it), edit the height (the figure's --k scales by new cm / old cm), press Redraw look and splash against a
-// stubbed proxy (the progress line shows its step, then the new splash waits with Keep new / Keep old), press Keep new (the card's splash
+// stubbed proxy (the progress line shows its step, then the new splash and its 14 frames wait with Keep new / Keep old; a frame opens
+// large beside the current, point 922), press Keep new (the card's splash
 // is the new set's, and its look line shows). An existing shared sheet stands in for the redrawn files: nothing is drawn or written.
 //   AI_PROXY_PORT=3299 npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/unit-art.mjs [--url http://localhost:$AIRAIDER_TEST_PORT/]
 // The proxy is stubbed (/ai/ping, /ai/art/start, /ai/art/job) and every other /ai/ call aborted; the AI mode is off. Exits 1 on a failed
@@ -78,6 +79,21 @@ check(await page.locator('[data-testid="art-checks"]').isVisible(), 'the checks 
 check(await page.locator('.mc-fig').count() === 2, 'the new figure stands beside the old');
 await page.waitForTimeout(400);
 await page.screenshot({ path: join(OUT, 'new-art.png'), fullPage: true });
+// point 922: the new sprites under the new splash; a click opens one large, the current beside it; ← → step; Esc closes only the view
+const frames = await page.locator('[data-testid="art-new-frames"] img').evaluateAll(es => es.map(e => ({ src: e.getAttribute('src'), ok: e.complete && e.naturalWidth > 0 })));
+check(frames.length === 14 && frames.every(f => f.src.startsWith(STUB) && f.ok), `the 14 new frames show under the splash (${frames.filter(f => f.ok).length} loaded)`);
+const inPanel = await page.evaluate(() => { const p = document.querySelector('[data-testid="art-new"]').getBoundingClientRect(); return [...document.querySelectorAll('[data-testid="art-new"] img')].every(i => { const r = i.getBoundingClientRect(); return r.left >= p.left - 1 && r.right <= p.right + 1; }); });
+check(inPanel, 'the splashes and frames sit inside the new-art panel');
+await click('[data-testid="art-new-frames"] [data-frame="work"]');
+await page.waitForSelector('[data-testid="art-zoom"]', { timeout: 3000 }).catch(() => {});
+const z = await page.evaluate(() => { const d = document.querySelector('[data-testid="art-zoom"]'), imgs = [...(d?.querySelectorAll('.az-pair img') ?? [])]; return { at: d?.getAttribute('data-frame'), n: imgs.length, w: imgs.map(i => Math.round(i.getBoundingClientRect().width)), src: d?.querySelector('[data-testid="art-zoom-new"]')?.getAttribute('src') }; });
+check(z.at === 'work' && z.n === 2 && z.src === `${STUB}-work.webp` && z.w.every(w => w >= 400), `a frame's click opens it large, the current beside the new (${JSON.stringify(z)})`);
+await page.keyboard.press('ArrowRight'); await page.waitForTimeout(150);
+check(await page.locator('[data-testid="art-zoom"]').getAttribute('data-frame') === 'work-b', 'the right arrow steps to the next frame');
+await page.waitForTimeout(300);
+await page.screenshot({ path: join(OUT, 'art-zoom.png') });
+await page.keyboard.press('Escape'); await page.waitForTimeout(250);
+check(!(await page.locator('[data-testid="art-zoom"]').count()) && await page.locator('[data-testid="art-new"]').isVisible(), 'Esc closes the view, the card stays');
 
 // Keep new: the card shows the new set and its look
 await click('[data-testid="art-new"] button:has-text("Keep new")');

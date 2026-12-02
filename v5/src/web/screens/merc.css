@@ -225,3 +225,23 @@
 .mc-pair { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s2); }
 .mc-pair figure { margin: 0; display: grid; gap: 2px; justify-items: center; font: 700 var(--t-sm) var(--body); }
 .mc-pair img { width: 100%; aspect-ratio: 3 / 4; object-fit: contain; background: var(--sunk); border-radius: var(--r); }
+/* point 922: the new sprites under the new splash, each a click to the compare view (MercArt.tsx ArtZoom) */
+.mc-zoomable { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.mc-frames { display: grid; grid-template-columns: repeat(auto-fill, minmax(56px, 1fr)); gap: 4px; }
+.mc-frame { padding: 0; border: 1px solid var(--edge); border-radius: var(--r); background: var(--sunk); cursor: zoom-in; }
+.mc-frame.wide { grid-column: span 2; }
+.mc-frame img { display: block; width: 100%; aspect-ratio: 5 / 4; object-fit: contain; }
+.mc-frame.wide img { aspect-ratio: 5 / 2; }
+.mc-frame:hover, .mc-frame:focus-visible, .mc-zoomable:hover img, .mc-zoomable:focus-visible img { border-color: var(--brass); outline: 2px solid var(--brass); }
+.az { position: relative; display: grid; gap: var(--s3); max-width: calc(100vw - 2 * var(--s4)); max-height: calc(100dvh - 2 * var(--s4)); overflow: auto;
+  padding: var(--s4); background: var(--panel); color: var(--ink); border: 1px solid var(--edge); border-radius: var(--r-lg); box-shadow: 0 16px 48px rgba(0, 0, 0, .5); }
+.az:focus { outline: none; }
+.az-title { margin: 0; padding-right: 40px; font: 700 var(--t-lg) var(--display, var(--body)); }
+.az-pair { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s3); }
+.az-pair.wide { grid-template-columns: 1fr; }
+.az-pair figure { margin: 0; display: grid; gap: var(--s1); justify-items: center; font: 700 var(--t-sm) var(--body); }
+.az-pair img { display: block; width: 640px; max-width: 100%; height: auto; max-height: 64dvh; object-fit: contain; background: var(--sunk); border-radius: var(--r); }
+.az-pair.wide img { width: 1280px; max-height: 34dvh; }
+.az-pair.splash img { width: auto; height: 64dvh; }
+.az-tabs { display: flex; flex-wrap: wrap; gap: 4px; }
+.az-tabs .btn.on { background: var(--brass); color: var(--dark); }
