@@ -55,7 +55,7 @@ export async function liveArtTools(): Promise<ArtTools> {
   return { key, missing, regenerate: (input, o) => srv.regenerate(input, { ...o, log: r => logToFile(r) }) };
 }
 
-const READ_SOURCE: Record<string, string> = { haiku: 'Haiku read the height', alpha: "the height came from the figure's outline (Haiku's read failed)" };
+const READ_SOURCE: Record<string, string> = { luna: 'Luna read the height', haiku: 'Haiku read the height', alpha: 'the height came from the figure’s outline' };
 const PARTS = ['look', 'sprites'] as const;
 
 /**

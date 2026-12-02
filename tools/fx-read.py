@@ -16,6 +16,7 @@ from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from scipy import ndimage
+from art_vision import read_luna, use_luna
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TYPES = json.loads(subprocess.check_output(['node', '-e', "const P=require(process.argv[1]);console.log(JSON.stringify(Object.fromEntries(Object.entries(P.TYPES).map(([k,t])=>[k,t.sources.split(/[,(]/).slice(0,3).join(',').trim()]))))", os.path.join(HERE, '../v5/src/web/stage/particles.js')], text=True))
@@ -107,6 +108,9 @@ def ask(img, roles, hint=''):
     work = tempfile.mkdtemp(prefix='fx-read-')
     for attempt in range(2):
         try:
+            if use_luna():
+                reply = read_luna([img], prompt, 'You locate points on game character sprites and answer with JSON only.')
+                return json.loads(re.search(r'\{[\s\S]*\}', reply).group(0)), 0
             out = subprocess.run(['claude', '-p', '--model', 'haiku', '--input-format', 'stream-json', '--output-format', 'stream-json', '--verbose', '--tools', '',
                                   '--strict-mcp-config', '--disable-slash-commands', '--no-session-persistence', '--system-prompt',
                                   'You locate points on game character sprites and answer with JSON only.'],

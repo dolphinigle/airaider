@@ -232,9 +232,9 @@ def cut_v76(slug, sheet, cm, out_dir, reads, pose_lines=None):
         tries = []   # Haiku's ruler read varies (E-0433's demo: 2 of 4 first reads out of the idle's alpha box): up to three asks, the first good
         for _ in range(3):
             read = ua.height_read(idle, fi, cm, rd, False); tries.append(read.get('answer'))
-            if read['source'] == 'haiku': break
+            if read['source'] != 'alpha': break
         read['asks'] = tries; json.dump(read, open(rp, 'w'), indent=1, default=float)
-    if read['source'] != 'haiku': report.append(f"scale from the idle's alpha box ({read.get('why_alpha')})")
+    if read['source'] == 'alpha': report.append(f"scale from the idle's alpha box ({read.get('why_alpha')})")
     s = PPC / read['px_per_cm']; clip = []
     for n in V76_NAMES:
         c, f = figs[n]; c = c.copy(); c[..., 3] = np.where(f, c[..., 3], 0); ys, xs = np.where(f); g = int(ys.max()); fh = max(1, g - int(ys.min()))

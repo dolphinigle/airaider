@@ -106,7 +106,7 @@ function runCut(run: string, input: ArtInput, o: RegenOpts, step: (label: string
 const queue = limiter(1);
 
 /** One regenerate (queued: one at a time per server). Throws a plain error when a call fails; the run folder then stays unused. */
-export interface RegenResult { look: UnitLook; art: ArtSet; run: string; part: RegenPart; readSource?: string } // readSource: cut.py's height read ('haiku', or 'alpha' when it fell back)
+export interface RegenResult { look: UnitLook; art: ArtSet; run: string; part: RegenPart; readSource?: string } // cut.py's height read: haiku, luna or alpha
 export function regenerate(input: ArtInput, o: RegenOpts): Promise<RegenResult> {
   return queue(() => regenerateNow(input, o));
 }
@@ -182,14 +182,15 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
       throw new Error(`${label} gave no usable answer (${why(e)})`);
     }
   };
-  /** cut.py's Haiku calls (the height read, the image checks, the effects read), from its report, logged. */
+  /** Log cut.py's vision calls for the height, image checks and effects. */
   const logReads = (rep: Record<string, any>): void => {
-    const sub = (c: Record<string, any>, usd: unknown) => ({ provider: 'haiku' as const, model: String(c.model ?? 'haiku'), tokensIn: Number(c.tokens_in) || 0,
+    const sub = (c: Record<string, any>, usd: unknown) => ({ provider: c.model === 'gpt-6-luna' ? 'codex-luna' as const : 'haiku' as const,
+      model: String(c.model ?? 'haiku'), tokensIn: Number(c.tokens_in) || 0,
       tokensOut: Number(c.tokens_out) || 0, cost: 'subscription' as const, listUsd: Number(usd) || 0 });
     const at = (c: Record<string, any>) => Date.now() - (Number(c.ms) || 0);
     const rd = rep.read as Record<string, any> | undefined;
     if (rd?.call) {
-      const err = rd.error ?? (rd.source === 'haiku' ? undefined : rd.why_alpha);
+      const err = rd.error ?? (rd.source === 'alpha' ? rd.why_alpha : undefined);
       log('art-read', at(rd.call), { ...sub(rd.call, rd.cli_cost_usd), ms: Number(rd.call.ms) || 0, prompt: { system: String(rd.call.system ?? ''), user: `${rd.call.user ?? ''}\n\n(image: ${join(run, 'idle-ruler.jpg')})` },
         raw: String(rd.answer ?? ''), ...(err ? { status: 'fallback' as const, error: `${err}; the height came from the figure's outline` } : {}) });
     }
@@ -202,7 +203,7 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
     }
     const fx = rep.fx as Record<string, any> | undefined;
     if (fx && !fx.skipped) {
-      log('art-fx', Date.now() - (Number(fx.ms) || 0), { ...sub({}, fx.cli_cost_usd), ms: Number(fx.ms) || 0,
+      log('art-fx', Date.now() - (Number(fx.ms) || 0), { ...sub(fx, fx.cli_cost_usd), ms: Number(fx.ms) || 0,
         prompt: { system: '', user: `tools/fx-read.py on ${join(run, 'u')}-*.webp (its own prompts; the read is ${join(run, 'u.fx.json')})` },
         raw: fx.error ? '' : JSON.stringify({ ok: fx.ok, flags: fx.flags }), ...(fx.error ? { status: 'fallback' as const, error: String(fx.error).slice(-200) } : {}) });
     }

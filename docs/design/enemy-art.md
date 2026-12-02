@@ -9,7 +9,11 @@ The build handover for the enemy images on the v76 setup (D-1222). It covers wha
 
 ## 0. Start here: the Codex run (D-1228, 2026-12-02)
 
-Codex resumes the enemy work here. All enemy art now goes through the Codex CLI's image tool on the designer's ChatGPT login, at no API cost. The designer approved E-0436's five demo bosses ("ok looks good, i think its usable"). Read E-0436 first: its README, `prompts.mjs`, `draw.mjs`, `cut.py`, and the page https://claude.ai/artifact/KUbDVyCUaPG2FZ6F6xnMsG. Its scripts are the tested recipe; scale them up, do not rewrite them.
+Codex owns project image work. Enemy art goes through the Codex CLI's image tool on the designer's ChatGPT login. The designer approved E-0436's five demo bosses ("ok looks good, i think its usable") and said "we already did pilot earlier. so just go ahead and do the work." Reuse its `prompts.mjs`, `draw.mjs` and `cut.py` recipe. The [Enemy Concepts table](enemy-concepts.artifact.html) and [data](enemy-concepts-data.json) carry every normal, elite and boss concept, its sheet poses and the boss splash directions. Regenerate the data with `python3 tools/build-enemy-elites.py`.
+
+The designer, verbatim: "i think with unlimited image generation, we can do (enemy type x archetype x [normal, elite, boss]). only boss has splash." This replaces D-1103 point 273's two visual ranks. Elite drafts share the archetype's gear and stance with the normal. The rank reads through a faction-specific silhouette detail, a material and a palette accent. See [elite profiles](enemy-elite-profiles.tsv).
+
+Codex runs use `gpt-6-luna` at medium effort for vision (`AIRAIDER_VISION=luna` for the cut, effects and particle scripts; auto-selected in Codex). Attach the image directly. E-0422 established the model choice. The historical experiments retain the model they measured.
 
 **The work, in order** (one experiment record each, `node tools/rec.mjs experiment "..."`):
 
@@ -17,7 +21,8 @@ Codex resumes the enemy work here. All enemy art now goes through the Codex CLI'
 |---|---|---|---|
 | A | Boss art: a splash, then a sheet drawn from it | 352 boss rows in `E-0403/table` + 208 in `E-0432/table` | 1,120 |
 | B | The first 22 types' normal sheets redrawn on v76c (they are on E-0403's older layout) | 352 normal rows in `E-0403/table` | 352 |
-| C | The 13 new types' own LOCATIONs, 10 each (today they borrow their stand-in's, `STAND_IN` in `v5/src/engine/data/foes.ts`) | 130 | rooms and curio sheets |
+| C | Elite sheets on v76c | 560 elite rows in `enemy-concepts-data.json` | 560 |
+| D | The 13 new types' own LOCATIONs, 10 each (today they borrow their stand-in's, `STAND_IN` in `v5/src/engine/data/foes.ts`) | 130 | rooms and curio sheets |
 
 Do A first: boss art is what the game lacks. One pass is about 70 s a splash and 2 minutes a sheet, five at once, so A takes about 6 hours.
 
@@ -46,7 +51,7 @@ Do A first: boss art is what the game lacks. One pass is about 70 s a splash and
   - **Titles:** a boss's name is a title ("The Grinning Debt"), so both prompts name the plain noun where the title stands (E-0436 `unTitle`: race and gender, or the monster's race).
 - **Before any draw** (D-1214, section 3.5): render every prompt, and have zero-context readers on Opus list contradictions on one boss row a type, splash and sheet (35 types). Fix shared lines at the source, by cutting words first.
 - **Cut:**
-  - `v5/scripts/cut-foe-sheets.py --layout v76` (the game's format, canvases 960 / 1,600; not E-0436's 800 px demo cut), on the sheets scaled to 1280 wide, with its Haiku height reads cached in the run's `raw/reads`.
+  - `v5/scripts/cut-foe-sheets.py --layout v76` uses the game's 960 / 1,600 px canvases. Scale the input sheets to 1280 px wide and cache the Luna height reads in the run’s `raw/reads`.
   - Name the sheets `<type>--<archetype>--boss`.
   - Copy each splash full size (Steam: never shrink) as `<type>--<archetype>--boss-splash.webp` into `/home/irvan/airaider-assets/foes/arch`.
   - Then the effects reads (`tools/fx-read.py`, foe3 layout), as E-0433 `wire.sh`.
@@ -56,7 +61,7 @@ Do A first: boss art is what the game lacks. One pass is about 70 s a splash and
   - `quest/beats.ts`: the fight's actor (line ~297, `f.boss`), and `bossView`'s `img` is the splash when it exists.
   - Remove the "until boss art is drawn" comments.
   - Add a test, then typecheck and the full suite (a small rule change).
-- **Checks to report** (never re-roll on them): code first (clear share, lines matched, frames touching, edge pixels on splashes), then one Haiku read a sheet (E-0431 `cut.py` `Q`) and one a splash (E-0436 `splash-read.py`). Every image check goes to Haiku, never Opus, Sonnet or GPT (point 807).
+- **Checks to report** (never re-roll on them): code first (clear share, lines matched, frames touching, edge pixels on splashes), then one Luna read a sheet (questions from E-0431 `cut.py` `Q`) and one a splash (questions from E-0436 `splash-read.py`).
   - **Watch:** the corpse reads (2 of 5 face-down "knocked out" in E-0436), splashes touching the edge, and the outline Codex draws round every sheet (the cutter's fringe mask strips it; confirm on the game cutter).
 
 ### 0.3 Phase B: the first 22 types on v76c
@@ -67,7 +72,12 @@ Do A first: boss art is what the game lacks. One pass is about 70 s a splash and
   - Move the old E-0403 frames to `/home/irvan/airaider-assets/foes/arch-e0403` first; never delete them.
   - The new entries carry `drawnCm`.
 
-### 0.4 Phase C: the 13 new types' LOCATIONs
+### 0.4 Phase C: elites
+
+- Read rows with `rank: "elite"` from the concept data. Each carries its held items and nine pose directions. Render the v76c sheet prompt with the template and the style strip.
+- Cut and wire as for normal sheets, with keys `<type>--<archetype>--elite` and the existing foe rank selecting the art in battle. Use the normal sheet when an elite sheet is missing.
+
+### 0.5 Phase D: the 13 new types' LOCATIONs
 
 - **The system:** E-0398 (README, versions 21-34, `curios/BRIEF.md`, `check.mjs`, `prompts3.mjs`, `bulk.mjs`, `bulk.py`, `bulk-drive.mjs`). Hosts follow E-0404; the data is `v5/src/engine/data/locations.json`, ported by `v5/scripts/port-locations.mjs`. Images go in `/home/irvan/airaider-assets/locations`.
 - **Rules since then:** real transparency, never a magenta sky key (the cutters read alpha); the room's standing floor runs to the image's bottom edge (E-0425).
@@ -75,14 +85,14 @@ Do A first: boss art is what the game lacks. One pass is about 70 s a splash and
 - **Draw:** through Codex in place of Batch. Its size follows the input's shape, so test two rooms and one curio sheet first: rooms are 1824 × 1024 on the API.
 - **Wire:** port the data; add the new types as painted and host types; drop their `STAND_IN` for locations once theirs exist.
 
-### 0.5 Records
+### 0.6 Records
 
 Each phase:
 - opens its experiment before the first draw;
 - writes its lesson with `rec.mjs finding`;
 - updates this page's status and section 7;
 - names in its folder's `docs/now/<n>.md` what is left;
-- shows the designer a page of samples with the counts and failures (one artifact with tabs, A/B/C).
+- shows the designer a page of samples with the counts and failures.
 
 Commit the records and code, never `raw/`.
 
@@ -145,7 +155,7 @@ The game's cutter `v5/scripts/cut-foe-sheets.py` knows the E-0388, E-0391 and E-
 - **The figure in a cell:** alpha above 40, minus cyan and the cyan-hued anti-aliased fringe in the cell's 6 px side band (`figure()` in E-0431 `cut.py`).
   - A cell is touched when more than 3 px of figure lie on its outer 2 px; the bottom is allowed (D-1214).
 - **One scale for the sheet:**
-  - Haiku reads the skull top and the feet bottom of the **idle cell only**, on a px ruler (E-0429 `free.py` `ruler` and `ASK`; D-1214, the designer's "leftmost sprite"). Then px per cm = (feet − head) / the row's `height_cm`.
+  - Luna reads the skull top and the feet bottom of the **idle cell only**, on a px ruler (E-0429 `free.py` `ruler` and `ASK`; D-1214, the designer's "leftmost sprite"). Then px per cm = (feet − head) / the row's `height_cm`.
   - No height line is drawn anywhere (point 882).
 - **The game's frame format** (what `foeArchSheet` in `v5/src/web/stage/assets.ts` loads):
   - Files: `<type-slug>--<archetype-slug>-<pose>.webp` for idle, idle-b, hurt, cry, kneel, windup, attack, corpse, cast-windup, cast, plus `-face.webp` and `.fx.json`.
@@ -153,13 +163,13 @@ The game's cutter `v5/scripts/cut-foe-sheets.py` knows the E-0388, E-0391 and E-
   - The face is a square cut from the idle's head.
   - The cm go into `foe-arch.json` as `{type, cm}`.
   - E-0431 `cut.py` writes 800 × 800 demo canvases. Use the game's format instead.
-- **Effects points:** `tools/fx-read.py` on Haiku (the foe3 layout, the row's name, archetype, gear and item as the hint), as in E-0403 `wire.sh`.
+- **Effects points:** `tools/fx-read.py` on Luna. Use the foe3 layout and the row's name, archetype, gear and item as the hint.
 - **Wiring:** follow E-0403 `wire.sh`.
   1. Name each sheet `<type>--<archetype>`.
   2. Cut into `/home/irvan/airaider-assets/foes/arch`.
   3. Copy `foe-art.json` to `v5/src/web/foe-arch.json`, merging with the 352 existing entries.
   4. Run the fx reads.
-- **Checks to report, not re-roll:** frames clear, lines matched, border, row heights, idle head-to-feet against the cell, effects and the corpse. Use code first, then one Haiku read a sheet (E-0431 `cut.py` `Q`). Every image check goes to Haiku, never Opus or Sonnet (point 807).
+- **Checks to report:** frames clear, lines matched, border, row heights, idle head-to-feet against the cell, effects and the corpse. Use code first, then one Luna read per sheet with the E-0431 `cut.py` `Q` questions.
 - **The page:** follow E-0431 `page.py`. Show each image at its own edges, with grey only behind its pixels (point 882), and measure the page as shown before handing it over.
 
 ## 6. What the engine still needs for 36 types (D-1218, D-1219)

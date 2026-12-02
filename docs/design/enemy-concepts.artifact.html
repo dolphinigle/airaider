@@ -62,7 +62,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 
 .classhead { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; border-left: 5px solid var(--c); padding-left: 10px; margin-top: 10px; }
 .classhead h3 { color: var(--c); }
-.colheads, .row { display: grid; grid-template-columns: 170px repeat(2, minmax(0, 1fr)); gap: 10px; }
+.colheads, .row { display: grid; grid-template-columns: 150px repeat(3, minmax(0, 1fr)); gap: 10px; }
 .colheads div { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding-left: 2px; }
 .colheads .e { color: var(--elite); } .colheads .b { color: var(--boss); }
 .row { padding-block: 10px; border-top: 1px solid var(--line); }
@@ -114,19 +114,19 @@ th { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-tran
 <header>
   <div class="eyebrow">airaider v5 · enemy presentation · D-1103 points 272-300, 874-879 · D-1218 · 2026-12-02</div>
   <h1>Enemy Concepts</h1>
-  <p class="lede">Every (enemy type, archetype, rank) the art draws, rank normal or boss, with its look and its poses: 35 drawn types (Unknown borrows the others' sheets) × 16 archetypes × 2 = 1120 concepts. The first 22 types are E-0403's table; the 13 new types of D-1218 (marked new) are E-0432's. Tap a card's poses to read the nine boxes its sheet draws.</p>
+  <p class="lede">1,680 concepts across 35 enemy types, 16 archetypes and three ranks. Open a card’s poses to see its sheet directions. Boss cards also include the splash pose and expression.</p>
 </header>
 
 <section>
   <div class="sec-head"><div class="eyebrow">1</div><h2>The rules every concept follows</h2></div>
   <ul class="rules">
-    <li><b>The role reads the same at both ranks.</b> A rank keeps its archetype's weapon family and stance: a Heavyweight always swings something big and slow, a Sniper always has the long launcher.</li>
-    <li><b>Normal and boss only</b> (point 273): an elite fights on its normal sheet. A boss is a titled champion, 20-40% taller, with a signature no common has (an outsized weapon, a crown, armour no common wears), never a mount (point 289). Boss titles are stand-ins the AI renames.</li>
+    <li><b>The role reads across all three ranks.</b> Each rank keeps its archetype's weapon family and stance. A Heavyweight swings something big and slow. A Sniper carries a long launcher.</li>
+    <li><b>Normal, elite and boss each have a sheet.</b> Elites carry a faction-specific silhouette detail and a distinct palette. Bosses are taller titled champions with their own signature gear. The boss splash establishes the look of its sheet.</li>
     <li><b>Types are factions with members</b> (point 287): a type's rows draw from its members, a main member carrying it and a minor one about a tenth. <b>The nine faction types are that faction's own forces, all of its race</b> (point 875), used above all in faction conflict quests and rarely as ordinary enemies (D-1219).</li>
     <li><b>Enemies feel good to defeat</b> (point 288): menacing, evil, cool, drawn well, never goofy (point 276); personas from a short evil list; smiles rare and cruel.</li>
     <li><b>The art rules are the mercs'</b>: people hot but SFW, adults only, the mercs' body words as an inspiration; no bulge; no dogs or hounds outside the Beasts; no riders; never the word "slave".</li>
     <li><b>The sheet draws no effects</b> (point 261): each card's last line names the item the effects read will find and where a cast leaves from. Each type has a cast colour of its own, never its Weakness's colour.</li>
-    <li><b>Poses</b> (points 299-300): nine boxes a sheet (idle, hurt, cry, kneel, wind-up, attack, corpse, cast wind-up, cast), the attack and cast at most a short burst at the hand or weapon (point 864).</li>
+    <li><b>Poses follow v76c.</b> Ten frames use nine authored directions, with an alternate idle from the standing pose.</li>
   </ul>
 </section>
 
@@ -136,12 +136,11 @@ th { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-tran
 <section>
   <div class="sec-head"><div class="eyebrow">3</div><h2>The count</h2></div>
   <div class="scroll"><table>
-    <thead><tr><th>What</th><th>How many</th><th>Why</th></tr></thead>
+    <thead><tr><th>Rank</th><th>Sheets</th><th>Splashes</th></tr></thead>
     <tbody>
-      <tr><td>Normal sheets</td><td>560</td><td>35 drawn types × 16 archetypes (E-0403 draws a boss on its archetype's normal sheet); 352 drawn, 208 for the new types</td></tr>
-      <tr><td>Boss concepts</td><td>560</td><td>one per (type, archetype); a boss's own splash and sheet wait (presentation.md)</td></tr>
-      <tr><td>Written so far</td><td>35 of 35 types</td><td>1120 rows, 1120 with poses</td></tr>
-      <tr><td>Real game, later</td><td>× 2</td><td>two versions of every concept: male and female when gendered, two distinct ones when not (FT-034)</td></tr>
+      <tr><td>Normal</td><td>560</td><td>0</td></tr>
+      <tr><td>Elite</td><td>560</td><td>0</td></tr>
+      <tr><td>Boss</td><td>560</td><td>560</td></tr>
     </tbody>
   </table></div>
   <p class="note">The type's leaning (1 rare to 3 common, Foe Archetypes section 6) is shown beside each archetype: a rare one is still drawn, since every combination can be dealt.</p>
@@ -160,7 +159,9 @@ function card(r) {
   const who = [r.member, r.people ? [r.race, r.gender, r.build].filter(Boolean).join(' ') : [r.race, r.build, r.tone].filter(Boolean).join(' · ')].filter(Boolean).join(' · ');
   const ln = (k, v) => v ? `<div class="ln"><b>${k}</b> ${esc(v)}</div>` : '';
   const poses = r.poses ? `<details><summary>poses</summary><dl>${SLOTS.filter(k => r.poses[k]).map(k => `<dt>${k}</dt><dd>${esc(r.poses[k])}</dd>`).join('')}</dl></details>` : '';
-  return `<div class="card ${r.rank === 'boss' ? 'boss' : 'common'}"><div class="rk">${r.rank}</div>
+  const splash = r.splash ? `<details><summary>splash</summary><dl><dt>pose</dt><dd>${esc(r.splash.pose)}</dd><dt>expression</dt><dd>${esc(r.splash.expression)}</dd></dl></details>` : '';
+  const rankClass = { normal: 'common', elite: 'elite', boss: 'boss' }[r.rank];
+  return `<div class="card ${rankClass}"><div class="rk">${esc(r.rank)}</div>
     <div class="top"><span class="nm">${esc(r.name)}</span><span class="h">${esc(r.height_cm)} cm</span></div>
     <div class="who">${esc(who)}</div>
     ${r.look ? `<div class="look">${esc(r.look)}</div>` : ''}
@@ -168,7 +169,7 @@ function card(r) {
     ${r.signature ? `<div class="sig">★ ${esc(r.signature)}</div>` : ''}
     <div class="ln"><b>persona</b> ${esc(r.archetype_family)}: ${esc(r.twist)}</div>
     <div class="cols">${(r.colors ?? []).map(c => `<span style="background:${hex(Array.isArray(c) ? c[1] : c)}" title="${esc(Array.isArray(c) ? c[0] : c)}"></span>`).join('')}</div>
-    <div class="fx">${esc(r.item)}</div>${poses}</div>`;
+    <div class="fx">${esc(r.item)}</div>${poses}${splash}</div>`;
 }
 function render(id) {
   const t = D.types.find(x => x.id === id) || D.types[0];
@@ -183,13 +184,14 @@ function render(id) {
     <dt>Palette</dt><dd><div class="swatches">${t.palette.map(c => `<span style="background:${hex(c[1])}" title="${esc(c[0])}"></span>`).join('')}</div><div class="note">${t.palette.map(c => esc(c[0])).join(', ')}</div></dd>
     <dt>Cast colour</dt><dd>${t.cast ? `<div class="swatches"><span style="background:${hex(t.cast[1])}"></span></div><div class="note">${esc(t.cast[0])}</div>` : ''}</dd>
   </dl></div>
-  <div class="colheads"><div>Archetype</div><div>Normal</div><div class="b">Boss</div></div>`;
+  <div class="colheads"><div>Archetype</div><div>Normal</div><div class="e">Elite</div><div class="b">Boss</div></div>`;
   let cls = '';
   D.arch.forEach(([c, a, role], i) => {
     if (c !== cls) { cls = c; html += `<div class="classhead" style="--c:var(${CLS[c]})"><h3>${c}</h3></div>`; }
-    const L = t.lean[i], n = t.rows.find(r => r.archetype === a && r.rank === 'normal'), b = t.rows.find(r => r.archetype === a && r.rank === 'boss');
+    const L = t.lean[i];
+    const cards = ['normal', 'elite', 'boss'].map(rank => card(t.rows.find(r => r.archetype === a && r.rank === rank))).join('');
     html += `<div class="row" style="--c:var(${CLS[c]})"><div class="arch"><b>${a}</b><span class="role">${role}</span>
-      <span class="lean">lean <i>${'●'.repeat(L)}${'○'.repeat(3 - L)}</i></span></div>${card(n)}${card(b)}</div>`;
+      <span class="lean">lean <i>${'●'.repeat(L)}${'○'.repeat(3 - L)}</i></span></div>${cards}</div>`;
   });
   host.innerHTML = html + '</section>';
 }

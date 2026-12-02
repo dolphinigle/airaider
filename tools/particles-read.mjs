@@ -15,8 +15,12 @@ import os from 'node:os';
 import path from 'node:path';
 import { execFileSync, execFile } from 'node:child_process';
 import { createRequire } from 'node:module';
+import { fileURLToPath } from 'node:url';
 const require = createRequire(import.meta.url);
 const Particles = require('../v5/src/web/stage/particles.js');
+const luna = process.env.AIRAIDER_VISION === 'luna' || Boolean(process.env.CODEX_THREAD_ID);
+const vision = fileURLToPath(new URL('./art_vision.py', import.meta.url));
+const system = 'You locate particle-effect sources in game images and answer with JSON only.';
 
 const [kind, ...rest] = process.argv.slice(2);
 const imgs = (rest[0] === '--list' ? fs.readFileSync(rest[1], 'utf8').split('\n').filter(Boolean) : rest).map((f) => path.resolve(f));
@@ -97,6 +101,16 @@ function ask(img) {
   return new Promise((resolve) => {
     const grid = path.join(work, path.basename(img).replace(/\.\w+$/, '') + '-grid.jpg');
     execFileSync('python3', ['-I', gridPy, img, grid]);
+    if (luna) {
+      const ch = execFile('python3', [vision, system, grid], { encoding: 'utf8', timeout: 190000 }, (err, out) => {
+        fs.rmSync(grid, { force: true });
+        if (err) return resolve({ error: String(err.message || err).slice(-200) });
+        try { resolve(JSON.parse(out.match(/\{[\s\S]*\}/)[0])); }
+        catch { resolve({ error: 'no JSON: ' + out.slice(-200) }); }
+      });
+      ch.stdin.on('error', () => {}); ch.stdin.end(Particles.READ_PROMPT(kind));
+      return;
+    }
     const msg = { type: 'user', message: { role: 'user', content: [
       { type: 'image', source: { type: 'base64', media_type: 'image/jpeg', data: fs.readFileSync(grid).toString('base64') } },
       { type: 'text', text: Particles.READ_PROMPT(kind) }] } };
@@ -126,7 +140,7 @@ await Promise.all(Array.from({ length: +(process.env.READS || 4) }, async () => 
     if (a.error) { console.log('fail', path.basename(img), a.error); continue; }
     spent += a.cost || 0; done++;
     const { kept, dropped } = check(img, a.sources || []);
-    fs.writeFileSync(out, JSON.stringify({ _doc: `Particle sources read by Haiku (tools/particles-read.mjs, kind "${kind}"), checked by code; x/y centre, w/h size, fractions of the image; strength 1 faint, 2 normal, 3 bright.`, sources: kept, dropped }, null, 1));
+    fs.writeFileSync(out, JSON.stringify({ _doc: `Particle sources read by ${luna ? 'Luna' : 'Haiku'} (tools/particles-read.mjs, kind "${kind}"), checked by code; x/y centre, w/h size, fractions of the image; strength 1 faint, 2 normal, 3 bright.`, sources: kept, dropped }, null, 1));
     console.log('ok', done + '/' + total, '$' + spent.toFixed(3), path.basename(img), kept.map((s) => s.type).join(' ') || '(none)', dropped.length ? `dropped ${dropped.length}: ${dropped.map((d) => d.type + ' ' + d.why).join('; ')}` : '');
   }
 }));

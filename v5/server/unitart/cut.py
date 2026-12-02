@@ -22,6 +22,8 @@ from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.normpath(os.path.join(HERE, '..', '..', '..'))
+sys.path.insert(0, os.path.join(REPO, 'tools'))
+from art_vision import MODEL as LUNA_MODEL, read_luna_bytes, use_luna
 FACES = ['face', 'face-happy', 'face-serious', 'face-shocked']
 NAMES = ['idle', 'idle-b', 'leisure', 'rest', 'rest-b', 'serious', 'hurt', 'celebrate', 'work', 'work-b', 'walk', 'walk-b', 'windup', 'attack']
 STAND = ['idle-b', 'leisure', 'serious', 'celebrate', 'work', 'work-b', 'walk', 'walk-b']  # E-0211's standing cells, the idle's peers
@@ -212,6 +214,12 @@ def haiku(images, text, system, meta=None):
     return str(res.get('result', '')), res.get('total_cost_usd') or 0
 
 
+def vision(images, text, system, meta):
+    if use_luna():
+        return read_luna_bytes(images, text, system, meta), 0
+    return haiku(images, text, system, meta)
+
+
 def on_grey(img):
     bg = Image.new('RGBA', img.size, (128, 128, 128, 255)); bg.alpha_composite(img.convert('RGBA')); b = io.BytesIO(); bg.convert('RGB').save(b, 'PNG'); return b.getvalue()
 
@@ -244,7 +252,7 @@ def height_read(idle_rgba, fi, cm, rundir, no_ai):
         d = json.load(open(canned)); raw = d['answer_raw'] if 'answer_raw' in d else json.dumps(d); r['from'] = 'fixture'
     elif not no_ai:
         r['call'] = {}
-        try: raw, r['cli_cost_usd'] = haiku([(open(rp, 'rb').read(), 'image/jpeg')], ASK, ASK_SYSTEM, r['call'])
+        try: raw, r['cli_cost_usd'] = vision([(open(rp, 'rb').read(), 'image/jpeg')], ASK, ASK_SYSTEM, r['call'])
         except Exception as e: r['error'] = str(e)[:200]
     r['answer'] = raw
     a = first_json(raw) if raw else None
@@ -257,7 +265,7 @@ def height_read(idle_rgba, fi, cm, rundir, no_ai):
         if not good: r['why_alpha'] = 'the read is too far from the figure'
     else:
         good = False; r['why_alpha'] = 'no read' if not raw else 'no usable numbers in the read'
-    if good: r['source'], r['skull_top_px'], r['feet_bottom_px'] = 'haiku', float(head), float(feet)
+    if good: r['source'], r['skull_top_px'], r['feet_bottom_px'] = ('luna' if use_luna() and not canned else 'haiku'), float(head), float(feet)
     else: r['source'], r['skull_top_px'], r['feet_bottom_px'] = 'alpha', float(fi['alpha_top']), float(fi['alpha_bottom'])
     r['px_per_cm'] = round((r['feet_bottom_px'] - r['skull_top_px']) / cm, 4)
     return r
@@ -268,7 +276,7 @@ def ask_checks(images, q, no_ai):
     if no_ai: return {'skipped': True}
     text = intro + '\n' + '\n'.join(f'{i + 1}. {t}' for i, (t, _) in enumerate(qs)) + ANSWER
     call = {}
-    try: raw, usd = haiku(images, text, CHECK_SYSTEM, call)
+    try: raw, usd = vision(images, text, CHECK_SYSTEM, call)
     except Exception as e: return {'error': str(e)[:200], 'call': call}
     a = first_json(raw); ans = a.get('answers') if isinstance(a, dict) else None
     out = {'answer': raw, 'cli_cost_usd': usd, 'no': [], 'call': call}
@@ -401,6 +409,7 @@ def main():
         if p.returncode == 0 and os.path.exists(fxp):
             fx = json.load(open(fxp)); report['fx'] = {'ok': fx['checks']['ok'], 'flags': fx['checks']['flags'], 'cli_cost_usd': fx.get('cost', 0), 'ms': ms}
         else: report['fx'] = {'error': (p.stderr or p.stdout)[-300:], 'ms': ms}
+        if use_luna(): report['fx']['model'] = LUNA_MODEL
 
     checks['ok'] = not flags; checks['flags'] = flags; report['checks'] = checks
     report['cost'] = {'haiku_list_usd': round(read.get('cli_cost_usd', 0) + sum(v.get('cli_cost_usd', 0) for v in hk.values()) + (report['fx'].get('cli_cost_usd') or 0), 5)}
