@@ -7,7 +7,7 @@
 import type { CSSProperties, MouseEvent } from 'react';
 import type { BuildingState, GameState } from '../../engine/types';
 import { JOBS } from '../../engine/data';
-import { awayIds, slotOf } from '../../engine/index';
+import { awayIds, slotOf, tileWaste } from '../../engine/index';
 import { mercFace, unitById } from '../look';
 import { GoodIcon, GoodOr } from '../GoodIcon';
 import { SkillIcon } from '../SkillIcon';
@@ -38,7 +38,7 @@ export function JobCard({ s, b, fit, best, look, guard }: {
   const held = d.mode?.kind === 'job' && d.hold ? unitById(s, d.hold.unit) : undefined, away = new Set(awayIds(s));
   const seats = seatsOf(s, b), skill = JOBS[b.name]?.find(j => j.kind === 'worker' && j.skill)?.skill ?? null;
   const cls = ['jc', look, key.bad ? 'bad' : '', held ? (fit ? (best ? 'best' : 'can') : 'dim') : '', pick.building === b.name ? 'sel' : ''].filter(Boolean).join(' ');
-  const target = held ? cardTarget(s, b, fit) : null;
+  const target = held ? cardTarget(s, b, fit) : null, waste = tileWaste(s, b.name); // point 931: the Rooms layer's "+ Tile" warning, on the card too
   // a refused card says why, in the engine's words, on the card (never hover-only): the first seat's refusal
   const why = held && !fit ? seats.map(x => d.plans?.get(dropKey(x.at))).find(p => p && !p.ok) ?? (seats.length ? undefined : { ok: false as const, why: 'No places here yet' }) : undefined;
   const press = (e: MouseEvent): void => {
@@ -52,7 +52,8 @@ export function JobCard({ s, b, fit, best, look, guard }: {
   return (
     <div className={cls} style={style} data-testid="job-tile" data-building={b.name} {...dropAttrs(target)} onClick={press}
       {...tip([`${b.name} ${ROMAN[b.tier]}`, `${key.n} ${key.label}`, held ? (fit ? `${held.name}: +${f1(fit.gain)} work${fit.swap ? `, in place of ${unitById(s, fit.swap)?.name ?? ''}` : ''}` : `${held.name} cannot work here`) : 'click: its page on the right'])}>
-      <div className="jc-top"><b className={`jc-name${b.name.length > 12 ? ' long' : ''}`}>{b.name}</b><span className="jc-tier">{ROMAN[b.tier]}</span></div>
+      <div className="jc-top"><b className={`jc-name${b.name.length > 12 ? ' long' : ''}`}>{b.name}</b><span className="jc-tier">{ROMAN[b.tier]}</span>
+        {waste && <span className="jc-tile" data-testid="job-tile-need" {...tip(['Needs a tile', waste.text, 'click: its page, where tiles are bought'])}>+ Tile <small>{waste.unused} WP</small></span>}</div>
       <div className="jc-key">
         {skill && <span className="jc-sk"><SkillIcon skill={skill} /></span>}
         <span className="jc-kn">

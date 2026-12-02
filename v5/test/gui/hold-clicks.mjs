@@ -82,6 +82,16 @@ if (open.length) {
   check(await page.locator('[data-testid="build-tree"]').count() > 0, `a double click on an open slot opens the build menu (${open[0]})`);
   await shot('slot-menu');
 } else console.log('skip: no open slot in this save');
+// point 931: the Jobs layer: a double click on a room's card opens the room's card too, and the Rooms layer's "+ Tile" warnings show on the cards
+await page.keyboard.press('Escape'); await page.waitForTimeout(300);
+if (await page.locator('[data-testid="building-card"]').count()) { await page.locator('.shead button:has-text("←")').first().click(); await toHold(); }
+const tilesRooms = await page.locator('[data-testid="tile-need"]').count();
+await page.locator('[data-testid="hold-layer"] button[data-v="jobs"]').click(); await page.waitForTimeout(600);
+const tilesJobs = await page.locator('[data-testid="job-tile-need"]').count();
+check(tilesJobs === tilesRooms, `the Jobs layer's cards carry the + Tile warnings (${tilesJobs} on Jobs, ${tilesRooms} on Rooms)`);
+await shot('jobs-layer-tiles');
+await page.locator(`[data-testid="hold"] .jc.hold[data-building="${BUSY}"] .jc-name`).first().dblclick(); await page.waitForTimeout(900);
+check(await page.locator('[data-testid="building-card"]').count() === 1, 'a double click on a room\'s card on the Jobs layer opens the room\'s card');
 check(errors.length === 0, `no console errors${errors.length ? `: ${errors.slice(0, 3).join(' | ')}` : ''}`);
 await browser.close();
 console.log(fails.length ? `${fails.length} failed` : 'all ok');

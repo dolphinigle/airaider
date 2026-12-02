@@ -266,8 +266,11 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
   // then "clicking should be changed to double click maybe., clicking and zooming is cute": a click flies in, a double click opens the
   // room's door (its own screen, else its card: workers, places, tiles) or, on an open slot, the build menu for it ("+ Build here")
   const dbl = (e: MouseEvent<HTMLDivElement>): void => {
-    if (v.layer !== 'rooms' || (e.target as HTMLElement).closest('.hui, button')) return;
-    const { at, it } = cellAt(e), door = it?.name ? doorOf(cs, it.name) : undefined;
+    // point 931, the designer: "double clicking room to open its menu should work from all layers, including job layer": a room, or its
+    // Jobs-layer card (a seat's face is picked up, not opened)
+    const t = e.target as HTMLElement;
+    if (t.closest('.hui, button, .jc-seat')) return;
+    const { at, it } = cellAt(e), name = t.closest('[data-building]')?.getAttribute('data-building') ?? it?.name, door = name ? doorOf(cs, name) : undefined;
     if (door) { send(door); return; }
     if (at && !it?.name && s.base.hold.slots[at] === '') setMenu({ at: parseCell(at) });
   };
