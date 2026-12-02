@@ -69,3 +69,10 @@ Magenta is not needed. The proposal for the designer: adopt both in the redraw p
 ## Next
 
 If the designer approves: add the INK line to `splashPrompt` and `sheetPrompt` (after a zero-context read, D-1214), and harden alpha in `cut.py` before the scale. A redraw in play confirms it.
+
+**Zero-context read of the line (after it shipped, D-1103 point 924):** the reader's top risks:
+- "over a plain flat backdrop" could make the model paint a backdrop;
+- "cut-out edge" could add a white sticker border;
+- "flat ... one hard-edged shadow tone" pulls against the splash's Rendering line, which asks for dense hatching and painted shading.
+
+None showed in the 6 drawn images: the figure share and the empty corners match the unchanged prompt's, and Haiku flagged no border. The third conflict already existed between the Style and Rendering lines. The line stays as drawn; changing its words would make it a different, untested line. Watch the first live redraws for a painted backdrop.
