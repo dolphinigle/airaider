@@ -2049,3 +2049,5 @@ So E-0434 tries both. (A) is point 889's backdrop: the gate wall edge to edge ov
 894. **Async PvP is dropped.** The designer, verbatim: "async pvp is dropped, pls remove". The grand plan's item 14 keeps only auto jobs; the PvP half (an uploaded squad fought by another player's tactics, its anti-cheat and content check) is gone.
 
 895. **The Entrance's tier rises on the Prestige ladder.** The designer, verbatim: "instead of basing entrance tier on war room tier, base it on prestige ladder instead. use the core balancing table to find the step points". D-1226: one tier at each of five step rungs, the rung due when the Core Balancing Table reaches T2, T3, T4, T4.5 and the cap.
+
+896. **No gallery page for the hold art.** The designer, verbatim: "no need gallery page, its never rea". The E-0430 gallery is dropped. Claude's reading, for art runs generally: the art is seen in the game, and a results page is made only when the designer asks for one.

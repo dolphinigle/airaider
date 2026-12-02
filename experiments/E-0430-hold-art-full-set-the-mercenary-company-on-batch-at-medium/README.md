@@ -71,5 +71,5 @@ E-0428's templates hold at full scale. Every room, icon, panorama, decoration an
 
 ## Next
 
-- A gallery page of the full set, for the designer.
+- No gallery page: the designer, verbatim, "no need gallery page, its never rea" (D-1103 point 896).
 - The Entrance art (E-0434) joined the set afterwards; its particle reads are not done (the homecoming composite only).
