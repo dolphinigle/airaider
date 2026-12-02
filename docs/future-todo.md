@@ -577,3 +577,13 @@ This builds on D-0247 (every shipped AI call goes through our server; players sp
 **Status:** for the final game. The designer, verbatim (D-1103 point 881): "(btw pls add todo for final game to try gpt 2.5 LOW for splash/sprite generation to lower token usage)"
 
 Splash-and-faces and sprite sheets are drawn at medium today (D-1203; about $0.054 a unit, design/unit-art.md section 6). Trial low quality on the same E-0429 v76 setup: compare a few mercs at low and at medium on the code checks (edges, standing frames, faces) and a Haiku read, and measure the tokens. If low passes, the in-game regenerate (FT-064's server, credits by spend, D-1217) costs players less.
+
+## FT-066 — Polish: sound effects on sprites, heard by where the camera is
+
+**Status:** for the final game. **Reported:** 2026-12-02 (D-1103 point 901)
+
+The designer, verbatim: "btw just add final game todo: polish in particular sound effects. eg sprites should have sound effects sometimes, eg mining animation has rock hitting steel sound. like in rimowrld whether the sound is visible or not depends on map location / zoom"
+
+- Sprites' work and life animations get occasional sounds tied to their frames: a miner's pick ringing on rock, a smith's hammer, a cook's pot.
+- As in RimWorld, a sound is heard only when its source is on screen, louder the closer the camera is zoomed in and quieter or silent zoomed out.
+- Today the battle stage plays footsteps and hits (web/stage/sound.ts), and the hold is silent.
