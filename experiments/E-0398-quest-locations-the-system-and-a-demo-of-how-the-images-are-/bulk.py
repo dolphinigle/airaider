@@ -133,5 +133,6 @@ def todo(t, what):
             for f in sorted(os.listdir(raw)):
                 if f.startswith('sheet-') and f.endswith('.png') and not os.path.exists(os.path.join(raw, f[:-4] + '.particles.json')): print(os.path.join(raw, f))
 
-mode, t = sys.argv[1], sys.argv[2]
-{'cut': lambda: cut(t), 'map': lambda: mapread(t), 'list': lambda: todo(t, sys.argv[3])}[mode]()
+if __name__ == '__main__':
+    mode, t = sys.argv[1], sys.argv[2]
+    {'cut': lambda: cut(t), 'map': lambda: mapread(t), 'list': lambda: todo(t, sys.argv[3])}[mode]()

@@ -4,9 +4,9 @@
 // allows from v5/src/web/stage/particles.js (WEATHER, points 247-249), and each LOCATION's other enemy types (E-0404, D-1103 point 339). Writes src/engine/data/locations.json (compact; never hand-edit it).
 // The slugs mirror E-0398 bulk.mjs / bulk.py: lower case, every run of non [a-z0-9] a dash, the dashes at the ends dropped. The images
 // (outside git, /home/irvan/airaider-assets/locations; the GUI serves them at /loc/, v5/public/loc) are <type slug>/<enemy slug>/cut/room-<room slug>.png and curio-<curio slug>-closed|open.png, so `dir` + slug finds them.
-// Slavers are dealt since D-1218. D-1218's thirteen new types have no LOCATIONs yet: the deal sends them to their stand-in's (data/locations locationFoe).
+// D-1218's new founders use their stand-in until the art for all ten of their LOCATIONs is present.
 
-import { readFileSync, readdirSync, writeFileSync, existsSync } from 'node:fs';
+import { readFileSync, readdirSync, writeFileSync, existsSync, statSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
@@ -19,6 +19,41 @@ const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, 
 const Particles = createRequire(import.meta.url)(join(REPO, 'v5', 'src', 'web', 'stage', 'particles.js'));
 
 const input = JSON.parse(readFileSync(join(E, 'curios', 'input.json'), 'utf8'));
+const design = join(REPO, 'docs', 'design');
+const coveragePath = join(design, 'location-coverage.json');
+const draftCells = existsSync(coveragePath)
+  ? JSON.parse(readFileSync(coveragePath, 'utf8')).locations.filter(row => row.status === 'draft')
+  : [];
+const assets = join(REPO, 'v5', 'public', 'loc');
+const pending = new Map();
+for (const row of draftCells) {
+  const group = pending.get(row.enemy) ?? [];
+  group.push(row);
+  pending.set(row.enemy, group);
+}
+
+function paintedDesign(row) {
+  const file = join(design, 'location-concepts', `${row.id}.json`);
+  if (!existsSync(file)) return;
+  const d = JSON.parse(readFileSync(file, 'utf8'));
+  const images = [
+    ...d.rooms.map(room => `room-${slug(room.name)}.png`),
+    ...d.curios.flatMap(curio => ['closed', 'open'].map(state => `curio-${slug(curio.name)}-${state}.png`)),
+  ];
+  if (!images.length || !images.every(name => statSync(join(assets, row.id, 'cut', name), { throwIfNoEntry: false })?.isFile())) return;
+  if (d.enemy !== row.enemy || d.locationType !== row.type || d.lean !== row.lean || ![1, 2, 3].includes(d.lean)) {
+    throw new Error(`${row.id}: LOCATION concept disagrees with its coverage row`);
+  }
+  return d;
+}
+
+const activeDrafts = new Map();
+for (const rows of pending.values()) {
+  if (rows.length !== Object.keys(input).length || new Set(rows.map(row => row.type)).size !== rows.length) continue;
+  const designs = rows.map(paintedDesign);
+  if (designs.every(Boolean)) rows.forEach((row, i) => activeDrafts.set(row.id, designs[i]));
+}
+const activeFounders = new Set([...activeDrafts.values()].map(d => d.enemy));
 // D-1103 points 339, 341: the other enemy types each LOCATION allows, as Sonnet proposed them and then narrowed to 1-4
 // (E-0404 narrow/<type slug>__<enemy slug>.json; round 1, about 10 each, in out/)
 const hostsExp = readdirSync(join(REPO, 'experiments')).find(d => d.startsWith('E-0404-'));
@@ -33,14 +68,17 @@ const HOLDS = ['gold', 'lootbox', 'recruit', 'captive', 'relic', 'goods', 'item'
 const holdOf = h => (h === 'material' ? 'relic' : h);
 const HOSTS = ['curio', 'fight', 'boss'], COVERS = ['outdoor', 'sheltered', 'indoor'];
 const types = {}, locations = [], problems = [];
-for (const [type, cells] of Object.entries(input)) {
+for (const [type, legacy] of Object.entries(input)) {
+  const additions = [...activeDrafts.values()].filter(d => d.locationType === type);
+  const cells = [...legacy, ...additions];
   const weather = Particles.weatherFor(type);
   if (!weather.includes('clear')) problems.push(`${type}: no clear weather`);
   types[type] = { weather, lean: Object.fromEntries(cells.map(c => [c.enemy, c.lean])) };
   for (const c of cells) {
     const dir = `${slug(type)}/${slug(c.enemy)}`, f = join(E, 'curios', 'out', `${dir}.json`);
-    if (!existsSync(f)) { problems.push(`${dir}: no design file`); continue; }
-    const d = JSON.parse(readFileSync(f, 'utf8'));
+    const addition = activeDrafts.get(dir);
+    if (!addition && !existsSync(f)) { problems.push(`${dir}: no design file`); continue; }
+    const d = addition ?? JSON.parse(readFileSync(f, 'utf8'));
     const rooms = d.rooms.map(r => ({ name: r.name, slug: slug(r.name), hosts: HOSTS.filter(h => r.hosts.includes(h)), curioTypes: r.curioTypes, cover: r.cover }));
     const curios = d.curios.map(x => ({ name: x.name, slug: slug(x.name), type: x.type, holds: HOLDS.filter(h => x.holds.map(holdOf).includes(h)), skills: x.skills, size: x.size, form: x.form }));
     // the checks the engine leans on: every kind held, every curio standing in a curio room of its type, a boss room, distinct slugs
@@ -53,16 +91,18 @@ for (const [type, cells] of Object.entries(input)) {
     if (!rooms.some(r => r.hosts.includes('boss'))) problems.push(`${dir}: no boss room`);
     if (new Set(rooms.map(r => r.slug)).size !== rooms.length || new Set(curios.map(x => x.slug)).size !== curios.length) problems.push(`${dir}: slug clash`);
     const hf = join(HOSTS_DIR, `${dir.replace('/', '__')}.json`);
-    if (!existsSync(hf)) problems.push(`${dir}: no E-0404 hosts file`);
-    const others = existsSync(hf) ? JSON.parse(readFileSync(hf, 'utf8')).enemies.filter(e => e !== c.enemy && cells.some(x => x.enemy === e)) : [];
+    if (!addition && !existsSync(hf)) problems.push(`${dir}: no E-0404 hosts file`);
+    const proposed = addition?.enemies ?? (existsSync(hf) ? JSON.parse(readFileSync(hf, 'utf8')).enemies : []);
+    const others = proposed.filter(e => e !== c.enemy && (legacy.some(x => x.enemy === e) || (addition && activeFounders.has(e))));
     const lf = join(LOOKS_DIR, `${dir.replace('/', '__')}.json`);
-    if (!existsSync(lf)) problems.push(`${dir}: no E-0408 map look`);
-    const map = existsSync(lf) ? JSON.parse(readFileSync(lf, 'utf8')) : {};
+    if (!addition && !existsSync(lf)) problems.push(`${dir}: no E-0408 map look`);
+    const map = addition ? { biome: addition.biome, look: addition.mapLook } : existsSync(lf) ? JSON.parse(readFileSync(lf, 'utf8')) : {};
     locations.push({ type, enemy: c.enemy, enemies: [c.enemy, ...others], name: d.location ?? c.location, dir, biome: map.biome, mapLook: map.look, rooms, curios });
   }
 }
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
 const weather = Object.fromEntries(Object.entries(Particles.WEATHER).map(([k, w]) => [k, w.label]));
-const out = { source: `experiments/${exp}/curios (scripts/port-locations.mjs)`, weather, types, locations };
+const extraSource = activeDrafts.size ? ' + docs/design/location-concepts' : '';
+const out = { source: `experiments/${exp}/curios${extraSource} (scripts/port-locations.mjs)`, weather, types, locations };
 writeFileSync(join(HERE, '..', 'src', 'engine', 'data', 'locations.json'), JSON.stringify(out) + '\n');
 console.log(`locations.json: ${Object.keys(types).length} location types, ${locations.length} LOCATIONs (${(locations.reduce((a, l) => a + l.enemies.length, 0) / locations.length).toFixed(1)} enemy types each), ${locations.reduce((a, l) => a + l.rooms.length, 0)} rooms, ${locations.reduce((a, l) => a + l.curios.length, 0)} curios`);

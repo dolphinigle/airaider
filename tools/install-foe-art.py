@@ -123,7 +123,7 @@ def install(run, wanted, no_ai=False, refresh=False):
                 if len(json.loads(fx.read_text())['frames']) != 10:
                     raise ValueError(f'{id}: incomplete Luna effects read')
                 files.append(fx)
-            info = {'type': job['slug'], 'cm': cm, 'drawnCm': drawn}
+            info = {'type': job['row']['type'], 'cm': cm, 'drawnCm': drawn}
             if job['row']['rank'] == 'boss':
                 splash = open_cutout(run / 'raw' / (id + '-splash.png'))
                 dest = stage / (id + '-splash.webp')

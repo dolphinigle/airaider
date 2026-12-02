@@ -20,7 +20,7 @@
     "cm": 176
   },
   "bandits--guardian": {
-    "type": "bandits",
+    "type": "Bandits",
     "cm": 196,
     "drawnCm": 196
   },
@@ -69,7 +69,7 @@
     "cm": 172
   },
   "beasts--alchemist--elite": {
-    "type": "beasts",
+    "type": "Beasts",
     "cm": 189,
     "drawnCm": 189
   },
@@ -1087,6 +1087,12 @@
     "type": "Ghosts",
     "cm": 170
   },
+  "ghosts--alchemist--boss": {
+    "type": "Ghosts",
+    "cm": 200,
+    "drawnCm": 200,
+    "splash": true
+  },
   "ghosts--animal-master": {
     "type": "Ghosts",
     "cm": 176
@@ -1095,9 +1101,21 @@
     "type": "Ghosts",
     "cm": 185
   },
+  "ghosts--area-damage-wizard--boss": {
+    "type": "Ghosts",
+    "cm": 215,
+    "drawnCm": 215,
+    "splash": true
+  },
   "ghosts--balanced-fighter": {
     "type": "Ghosts",
     "cm": 180
+  },
+  "ghosts--balanced-fighter--boss": {
+    "type": "Ghosts",
+    "cm": 215,
+    "drawnCm": 215,
+    "splash": true
   },
   "ghosts--frontline-mage": {
     "type": "Ghosts",
@@ -1112,9 +1130,21 @@
     "cm": 220,
     "scale": 1.1
   },
+  "ghosts--heavyweight--boss": {
+    "type": "Ghosts",
+    "cm": 270,
+    "drawnCm": 270,
+    "splash": true
+  },
   "ghosts--hexer": {
     "type": "Ghosts",
     "cm": 190
+  },
+  "ghosts--hexer--boss": {
+    "type": "Ghosts",
+    "cm": 222,
+    "drawnCm": 222,
+    "splash": true
   },
   "ghosts--paladin": {
     "type": "Ghosts",
@@ -1124,17 +1154,41 @@
     "type": "Ghosts",
     "cm": 180
   },
+  "ghosts--rogue--boss": {
+    "type": "Ghosts",
+    "cm": 210,
+    "drawnCm": 210,
+    "splash": true
+  },
   "ghosts--shooter": {
     "type": "Ghosts",
     "cm": 184
+  },
+  "ghosts--shooter--boss": {
+    "type": "Ghosts",
+    "cm": 215,
+    "drawnCm": 215,
+    "splash": true
   },
   "ghosts--single-target-wizard": {
     "type": "Ghosts",
     "cm": 178
   },
+  "ghosts--single-target-wizard--boss": {
+    "type": "Ghosts",
+    "cm": 240,
+    "drawnCm": 240,
+    "splash": true
+  },
   "ghosts--sniper": {
     "type": "Ghosts",
     "cm": 172
+  },
+  "ghosts--sniper--boss": {
+    "type": "Ghosts",
+    "cm": 260,
+    "drawnCm": 260,
+    "splash": true
   },
   "ghosts--support-mage": {
     "type": "Ghosts",
@@ -1143,6 +1197,12 @@
   "ghosts--thrower": {
     "type": "Ghosts",
     "cm": 105
+  },
+  "ghosts--thrower--boss": {
+    "type": "Ghosts",
+    "cm": 205,
+    "drawnCm": 205,
+    "splash": true
   },
   "ghosts--witch": {
     "type": "Ghosts",
@@ -1363,7 +1423,7 @@
     "cm": 90
   },
   "insects--alchemist--boss": {
-    "type": "insects",
+    "type": "Insects",
     "cm": 205,
     "drawnCm": 205,
     "splash": true
@@ -1374,7 +1434,7 @@
     "scale": 1.025
   },
   "insects--animal-master--boss": {
-    "type": "insects",
+    "type": "Insects",
     "cm": 260,
     "drawnCm": 260,
     "splash": true
@@ -1384,7 +1444,7 @@
     "cm": 120
   },
   "insects--area-damage-wizard--boss": {
-    "type": "insects",
+    "type": "Insects",
     "cm": 260,
     "drawnCm": 231,
     "splash": true
@@ -1394,7 +1454,7 @@
     "cm": 150
   },
   "insects--balanced-fighter--boss": {
-    "type": "insects",
+    "type": "Insects",
     "cm": 250,
     "drawnCm": 246,
     "splash": true
@@ -1404,7 +1464,7 @@
     "cm": 195
   },
   "insects--frontline-mage--boss": {
-    "type": "insects",
+    "type": "Insects",
     "cm": 235,
     "drawnCm": 235,
     "splash": true
@@ -1414,7 +1474,7 @@
     "cm": 140
   },
   "insects--guardian--boss": {
-    "type": "insects",
+    "type": "Insects",
     "cm": 200,
     "drawnCm": 200,
     "splash": true
@@ -1425,7 +1485,7 @@
     "scale": 1.05
   },
   "insects--heavyweight--boss": {
-    "type": "insects",
+    "type": "Insects",
     "cm": 290,
     "drawnCm": 270,
     "splash": true
@@ -1435,7 +1495,7 @@
     "cm": 180
   },
   "insects--hexer--boss": {
-    "type": "insects",
+    "type": "Insects",
     "cm": 230,
     "drawnCm": 230,
     "splash": true
@@ -1445,7 +1505,7 @@
     "cm": 195
   },
   "insects--paladin--boss": {
-    "type": "insects",
+    "type": "Insects",
     "cm": 235,
     "drawnCm": 167,
     "splash": true
@@ -1455,7 +1515,7 @@
     "cm": 180
   },
   "insects--rogue--boss": {
-    "type": "insects",
+    "type": "Insects",
     "cm": 240,
     "drawnCm": 240,
     "splash": true
@@ -1465,7 +1525,7 @@
     "cm": 120
   },
   "insects--shooter--boss": {
-    "type": "insects",
+    "type": "Insects",
     "cm": 200,
     "drawnCm": 200,
     "splash": true
@@ -1475,7 +1535,7 @@
     "cm": 90
   },
   "insects--single-target-wizard--boss": {
-    "type": "insects",
+    "type": "Insects",
     "cm": 245,
     "drawnCm": 245,
     "splash": true
@@ -1485,7 +1545,7 @@
     "cm": 130
   },
   "insects--sniper--boss": {
-    "type": "insects",
+    "type": "Insects",
     "cm": 200,
     "drawnCm": 200,
     "splash": true
@@ -1495,7 +1555,7 @@
     "cm": 185
   },
   "insects--support-mage--boss": {
-    "type": "insects",
+    "type": "Insects",
     "cm": 250,
     "drawnCm": 250,
     "splash": true
@@ -1505,7 +1565,7 @@
     "cm": 130
   },
   "insects--thrower--boss": {
-    "type": "insects",
+    "type": "Insects",
     "cm": 170,
     "drawnCm": 170,
     "splash": true
@@ -1515,7 +1575,7 @@
     "cm": 190
   },
   "insects--witch--boss": {
-    "type": "insects",
+    "type": "Insects",
     "cm": 250,
     "drawnCm": 208,
     "splash": true
@@ -1608,7 +1668,7 @@
     "drawnCm": 174
   },
   "northern-jarldom--balanced-fighter--boss": {
-    "type": "northern-jarldom",
+    "type": "Northern Jarldom",
     "cm": 226,
     "drawnCm": 226,
     "splash": true
@@ -1624,7 +1684,7 @@
     "drawnCm": 188
   },
   "northern-jarldom--guardian--boss": {
-    "type": "northern-jarldom",
+    "type": "Northern Jarldom",
     "cm": 236,
     "drawnCm": 236,
     "splash": true
@@ -1635,7 +1695,7 @@
     "drawnCm": 180
   },
   "northern-jarldom--heavyweight--boss": {
-    "type": "northern-jarldom",
+    "type": "Northern Jarldom",
     "cm": 240,
     "drawnCm": 240,
     "splash": true
@@ -1656,7 +1716,7 @@
     "drawnCm": 184
   },
   "northern-jarldom--rogue--boss": {
-    "type": "northern-jarldom",
+    "type": "Northern Jarldom",
     "cm": 214,
     "drawnCm": 214,
     "splash": true
@@ -1677,7 +1737,7 @@
     "drawnCm": 172
   },
   "northern-jarldom--sniper--boss": {
-    "type": "northern-jarldom",
+    "type": "Northern Jarldom",
     "cm": 228,
     "drawnCm": 228,
     "splash": true
@@ -1702,6 +1762,12 @@
     "cm": 192,
     "drawnCm": 192
   },
+  "orc-horde--alchemist--boss": {
+    "type": "Orc Horde",
+    "cm": 228,
+    "drawnCm": 228,
+    "splash": true
+  },
   "orc-horde--animal-master": {
     "type": "Orc Horde",
     "cm": 176,
@@ -1711,6 +1777,12 @@
     "type": "Orc Horde",
     "cm": 176,
     "drawnCm": 176
+  },
+  "orc-horde--area-damage-wizard--boss": {
+    "type": "Orc Horde",
+    "cm": 250,
+    "drawnCm": 250,
+    "splash": true
   },
   "orc-horde--balanced-fighter": {
     "type": "Orc Horde",
@@ -1722,25 +1794,55 @@
     "cm": 198,
     "drawnCm": 198
   },
+  "orc-horde--frontline-mage--boss": {
+    "type": "Orc Horde",
+    "cm": 230,
+    "drawnCm": 230,
+    "splash": true
+  },
   "orc-horde--guardian": {
     "type": "Orc Horde",
     "cm": 196,
     "drawnCm": 196
+  },
+  "orc-horde--guardian--boss": {
+    "type": "Orc Horde",
+    "cm": 228,
+    "drawnCm": 228,
+    "splash": true
   },
   "orc-horde--heavyweight": {
     "type": "Orc Horde",
     "cm": 194,
     "drawnCm": 194
   },
+  "orc-horde--heavyweight--boss": {
+    "type": "Orc Horde",
+    "cm": 262,
+    "drawnCm": 217,
+    "splash": true
+  },
   "orc-horde--hexer": {
     "type": "Orc Horde",
     "cm": 180,
     "drawnCm": 180
   },
+  "orc-horde--hexer--boss": {
+    "type": "Orc Horde",
+    "cm": 240,
+    "drawnCm": 240,
+    "splash": true
+  },
   "orc-horde--paladin": {
     "type": "Orc Horde",
     "cm": 192,
     "drawnCm": 192
+  },
+  "orc-horde--paladin--boss": {
+    "type": "Orc Horde",
+    "cm": 258,
+    "drawnCm": 258,
+    "splash": true
   },
   "orc-horde--rogue": {
     "type": "Orc Horde",
@@ -1752,30 +1854,66 @@
     "cm": 190,
     "drawnCm": 190
   },
+  "orc-horde--shooter--boss": {
+    "type": "Orc Horde",
+    "cm": 224,
+    "drawnCm": 224,
+    "splash": true
+  },
   "orc-horde--single-target-wizard": {
     "type": "Orc Horde",
     "cm": 192,
     "drawnCm": 192
+  },
+  "orc-horde--single-target-wizard--boss": {
+    "type": "Orc Horde",
+    "cm": 226,
+    "drawnCm": 226,
+    "splash": true
   },
   "orc-horde--sniper": {
     "type": "Orc Horde",
     "cm": 180,
     "drawnCm": 180
   },
+  "orc-horde--sniper--boss": {
+    "type": "Orc Horde",
+    "cm": 248,
+    "drawnCm": 248,
+    "splash": true
+  },
   "orc-horde--support-mage": {
     "type": "Orc Horde",
     "cm": 182,
     "drawnCm": 182
+  },
+  "orc-horde--support-mage--boss": {
+    "type": "Orc Horde",
+    "cm": 250,
+    "drawnCm": 250,
+    "splash": true
   },
   "orc-horde--thrower": {
     "type": "Orc Horde",
     "cm": 180,
     "drawnCm": 180
   },
+  "orc-horde--thrower--boss": {
+    "type": "Orc Horde",
+    "cm": 262,
+    "drawnCm": 262,
+    "splash": true
+  },
   "orc-horde--witch": {
     "type": "Orc Horde",
     "cm": 176,
     "drawnCm": 176
+  },
+  "orc-horde--witch--boss": {
+    "type": "Orc Horde",
+    "cm": 230,
+    "drawnCm": 230,
+    "splash": true
   },
   "plants--alchemist": {
     "type": "Plants",
@@ -1976,7 +2114,7 @@
     "cm": 175
   },
   "slimes--alchemist--boss": {
-    "type": "slimes",
+    "type": "Slimes",
     "cm": 240,
     "drawnCm": 205,
     "splash": true
@@ -1986,7 +2124,7 @@
     "cm": 100
   },
   "slimes--animal-master--boss": {
-    "type": "slimes",
+    "type": "Slimes",
     "cm": 230,
     "drawnCm": 230,
     "splash": true
@@ -1996,7 +2134,7 @@
     "cm": 130
   },
   "slimes--area-damage-wizard--boss": {
-    "type": "slimes",
+    "type": "Slimes",
     "cm": 260,
     "drawnCm": 211,
     "splash": true
@@ -2006,7 +2144,7 @@
     "cm": 175
   },
   "slimes--balanced-fighter--boss": {
-    "type": "slimes",
+    "type": "Slimes",
     "cm": 230,
     "drawnCm": 230,
     "splash": true
@@ -2016,7 +2154,7 @@
     "cm": 190
   },
   "slimes--frontline-mage--boss": {
-    "type": "slimes",
+    "type": "Slimes",
     "cm": 235,
     "drawnCm": 235,
     "splash": true
@@ -2026,7 +2164,7 @@
     "cm": 150
   },
   "slimes--guardian--boss": {
-    "type": "slimes",
+    "type": "Slimes",
     "cm": 260,
     "drawnCm": 231,
     "splash": true
@@ -2037,7 +2175,7 @@
     "scale": 1.05
   },
   "slimes--heavyweight--boss": {
-    "type": "slimes",
+    "type": "Slimes",
     "cm": 270,
     "drawnCm": 226,
     "splash": true
@@ -2047,7 +2185,7 @@
     "cm": 145
   },
   "slimes--hexer--boss": {
-    "type": "slimes",
+    "type": "Slimes",
     "cm": 240,
     "drawnCm": 200,
     "splash": true
@@ -2057,7 +2195,7 @@
     "cm": 185
   },
   "slimes--paladin--boss": {
-    "type": "slimes",
+    "type": "Slimes",
     "cm": 240,
     "drawnCm": 240,
     "splash": true
@@ -2067,7 +2205,7 @@
     "cm": 110
   },
   "slimes--rogue--boss": {
-    "type": "slimes",
+    "type": "Slimes",
     "cm": 190,
     "drawnCm": 190,
     "splash": true
@@ -2077,7 +2215,7 @@
     "cm": 90
   },
   "slimes--shooter--boss": {
-    "type": "slimes",
+    "type": "Slimes",
     "cm": 220,
     "drawnCm": 220,
     "splash": true
@@ -2087,7 +2225,7 @@
     "cm": 110
   },
   "slimes--single-target-wizard--boss": {
-    "type": "slimes",
+    "type": "Slimes",
     "cm": 240,
     "drawnCm": 240,
     "splash": true
@@ -2096,12 +2234,18 @@
     "type": "Slimes",
     "cm": 95
   },
+  "slimes--sniper--boss": {
+    "type": "Slimes",
+    "cm": 280,
+    "drawnCm": 235,
+    "splash": true
+  },
   "slimes--support-mage": {
     "type": "Slimes",
     "cm": 90
   },
   "slimes--support-mage--boss": {
-    "type": "slimes",
+    "type": "Slimes",
     "cm": 240,
     "drawnCm": 240,
     "splash": true
@@ -2111,7 +2255,7 @@
     "cm": 130
   },
   "slimes--thrower--boss": {
-    "type": "slimes",
+    "type": "Slimes",
     "cm": 250,
     "drawnCm": 250,
     "splash": true
@@ -2121,7 +2265,7 @@
     "cm": 140
   },
   "slimes--witch--boss": {
-    "type": "slimes",
+    "type": "Slimes",
     "cm": 240,
     "drawnCm": 240,
     "splash": true
@@ -2470,6 +2614,12 @@
     "cm": 180,
     "drawnCm": 180
   },
+  "western-kingdom--alchemist--boss": {
+    "type": "Western Kingdom",
+    "cm": 212,
+    "drawnCm": 212,
+    "splash": true
+  },
   "western-kingdom--animal-master": {
     "type": "Western Kingdom",
     "cm": 172,
@@ -2480,70 +2630,154 @@
     "cm": 182,
     "drawnCm": 182
   },
+  "western-kingdom--area-damage-wizard--boss": {
+    "type": "Western Kingdom",
+    "cm": 224,
+    "drawnCm": 224,
+    "splash": true
+  },
   "western-kingdom--balanced-fighter": {
     "type": "Western Kingdom",
     "cm": 186,
     "drawnCm": 186
+  },
+  "western-kingdom--balanced-fighter--boss": {
+    "type": "Western Kingdom",
+    "cm": 218,
+    "drawnCm": 218,
+    "splash": true
   },
   "western-kingdom--frontline-mage": {
     "type": "Western Kingdom",
     "cm": 176,
     "drawnCm": 176
   },
+  "western-kingdom--frontline-mage--boss": {
+    "type": "Western Kingdom",
+    "cm": 226,
+    "drawnCm": 226,
+    "splash": true
+  },
   "western-kingdom--guardian": {
     "type": "Western Kingdom",
     "cm": 186,
     "drawnCm": 186
+  },
+  "western-kingdom--guardian--boss": {
+    "type": "Western Kingdom",
+    "cm": 218,
+    "drawnCm": 218,
+    "splash": true
   },
   "western-kingdom--heavyweight": {
     "type": "Western Kingdom",
     "cm": 188,
     "drawnCm": 188
   },
+  "western-kingdom--heavyweight--boss": {
+    "type": "Western Kingdom",
+    "cm": 232,
+    "drawnCm": 232,
+    "splash": true
+  },
   "western-kingdom--hexer": {
     "type": "Western Kingdom",
     "cm": 172,
     "drawnCm": 172
+  },
+  "western-kingdom--hexer--boss": {
+    "type": "Western Kingdom",
+    "cm": 214,
+    "drawnCm": 214,
+    "splash": true
   },
   "western-kingdom--paladin": {
     "type": "Western Kingdom",
     "cm": 188,
     "drawnCm": 188
   },
+  "western-kingdom--paladin--boss": {
+    "type": "Western Kingdom",
+    "cm": 232,
+    "drawnCm": 232,
+    "splash": true
+  },
   "western-kingdom--rogue": {
     "type": "Western Kingdom",
     "cm": 168,
     "drawnCm": 168
+  },
+  "western-kingdom--rogue--boss": {
+    "type": "Western Kingdom",
+    "cm": 208,
+    "drawnCm": 208,
+    "splash": true
   },
   "western-kingdom--shooter": {
     "type": "Western Kingdom",
     "cm": 180,
     "drawnCm": 180
   },
+  "western-kingdom--shooter--boss": {
+    "type": "Western Kingdom",
+    "cm": 218,
+    "drawnCm": 218,
+    "splash": true
+  },
   "western-kingdom--single-target-wizard": {
     "type": "Western Kingdom",
     "cm": 182,
     "drawnCm": 182
+  },
+  "western-kingdom--single-target-wizard--boss": {
+    "type": "Western Kingdom",
+    "cm": 212,
+    "drawnCm": 212,
+    "splash": true
   },
   "western-kingdom--sniper": {
     "type": "Western Kingdom",
     "cm": 188,
     "drawnCm": 188
   },
+  "western-kingdom--sniper--boss": {
+    "type": "Western Kingdom",
+    "cm": 220,
+    "drawnCm": 220,
+    "splash": true
+  },
   "western-kingdom--support-mage": {
     "type": "Western Kingdom",
     "cm": 182,
     "drawnCm": 182
+  },
+  "western-kingdom--support-mage--boss": {
+    "type": "Western Kingdom",
+    "cm": 212,
+    "drawnCm": 212,
+    "splash": true
   },
   "western-kingdom--thrower": {
     "type": "Western Kingdom",
     "cm": 170,
     "drawnCm": 170
   },
+  "western-kingdom--thrower--boss": {
+    "type": "Western Kingdom",
+    "cm": 228,
+    "drawnCm": 228,
+    "splash": true
+  },
   "western-kingdom--witch": {
     "type": "Western Kingdom",
     "cm": 168,
     "drawnCm": 168
+  },
+  "western-kingdom--witch--boss": {
+    "type": "Western Kingdom",
+    "cm": 208,
+    "drawnCm": 208,
+    "splash": true
   },
   "wolfkin-tribes--alchemist": {
     "type": "Wolfkin Tribes",
