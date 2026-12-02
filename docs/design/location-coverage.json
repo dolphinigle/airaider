@@ -1,0 +1,5449 @@
+{
+ "sources": [
+  "D-1218",
+  "D-1228",
+  "D-1103 points 221–249 and 338–341",
+  "E-0398",
+  "E-0404"
+ ],
+ "locationTypes": [
+  {
+   "name": "Wilderness",
+   "slug": "wilderness",
+   "weather": [
+    "clear",
+    "rain",
+    "storm",
+    "snowfall",
+    "fog",
+    "smoky",
+    "cold"
+   ]
+  },
+  {
+   "name": "Mountains / Frozen North",
+   "slug": "mountains-frozen-north",
+   "weather": [
+    "clear",
+    "storm",
+    "snowfall",
+    "fog",
+    "dusty",
+    "smoky",
+    "cold"
+   ]
+  },
+  {
+   "name": "Caves / Undercity",
+   "slug": "caves-undercity",
+   "weather": [
+    "clear",
+    "rain",
+    "gloom",
+    "dusty",
+    "smoky"
+   ]
+  },
+  {
+   "name": "Waterside",
+   "slug": "waterside",
+   "weather": [
+    "clear",
+    "rain",
+    "storm",
+    "fog",
+    "smoky"
+   ]
+  },
+  {
+   "name": "Wastes",
+   "slug": "wastes",
+   "weather": [
+    "clear",
+    "sandstorm",
+    "ashfall",
+    "dusty",
+    "smoky"
+   ]
+  },
+  {
+   "name": "Ruins",
+   "slug": "ruins",
+   "weather": [
+    "clear",
+    "rain",
+    "storm",
+    "snowfall",
+    "fog",
+    "gloom",
+    "dusty",
+    "cold"
+   ]
+  },
+  {
+   "name": "Settlement",
+   "slug": "settlement",
+   "weather": [
+    "clear",
+    "rain",
+    "storm",
+    "snowfall",
+    "fog",
+    "gloom",
+    "dusty",
+    "smoky",
+    "cold"
+   ]
+  },
+  {
+   "name": "Stronghold",
+   "slug": "stronghold",
+   "weather": [
+    "clear",
+    "rain",
+    "storm",
+    "snowfall",
+    "fog",
+    "gloom",
+    "dusty",
+    "smoky",
+    "cold"
+   ]
+  },
+  {
+   "name": "Sanctum",
+   "slug": "sanctum",
+   "weather": [
+    "clear",
+    "rain",
+    "fog",
+    "gloom",
+    "dusty"
+   ]
+  },
+  {
+   "name": "Otherworld",
+   "slug": "otherworld",
+   "weather": [
+    "clear",
+    "fog",
+    "ashfall",
+    "gloom",
+    "cold"
+   ]
+  }
+ ],
+ "enemies": [
+  {
+   "name": "Insects",
+   "look": "insects and arachnids: carapace walls, stingers, venom sacs"
+  },
+  {
+   "name": "Slimes",
+   "look": "oozes and jellies: engulfing blobs, acid spitters"
+  },
+  {
+   "name": "Western Kingdom",
+   "look": "the King's host: knights in plate, longbows, a court mage",
+   "faction": "westerner"
+  },
+  {
+   "name": "Orc Horde",
+   "look": "the Warchief's warband: bruisers, throwers, slave takers, war drummers",
+   "faction": "orc"
+  },
+  {
+   "name": "Ghosts",
+   "look": "the restless dead: wraiths, banshees, wailing shades"
+  },
+  {
+   "name": "Cultists",
+   "look": "robed fanatics: hexes, fire rites, sacrificial knives"
+  },
+  {
+   "name": "Demons",
+   "look": "muscular brutes from below: horned bruisers, hellfire blades"
+  },
+  {
+   "name": "Dragon Throne",
+   "look": "the Hoardlord's guard: forge-plated wardens, fire priests",
+   "faction": "dragonkin"
+  },
+  {
+   "name": "Catfolk Bazaar",
+   "look": "the Bazaar Master's knives: quick blades, poisoners, fences",
+   "faction": "catfolk"
+  },
+  {
+   "name": "Devils",
+   "look": "horned tricksters from below: hellfire, binding contracts, imps"
+  },
+  {
+   "name": "Wolfkin Tribes",
+   "look": "the Chieftain's hunters: spears, bows, trackers and their hunting hawks",
+   "faction": "wolfkin"
+  },
+  {
+   "name": "Greenskins",
+   "look": "orc bruisers, goblin sneaks and archers with their bombs, a goblin shaman, wolf riders"
+  },
+  {
+   "name": "Mermen",
+   "look": "sea folk: trident fighters, net throwers, tide callers"
+  },
+  {
+   "name": "Northern Jarldom",
+   "look": "the Jarl's warband: axes and round shields, shieldbearers, rune-callers",
+   "faction": "northerner"
+  },
+  {
+   "name": "Zombies",
+   "look": "shambling dead and plague carriers, raised by a corpse-caller"
+  },
+  {
+   "name": "Gargoyles",
+   "look": "gargoyles and living statues: stone walls, crushing fists, warding idols"
+  },
+  {
+   "name": "Plants",
+   "look": "walking thorns and carnivorous blooms: vine walls, spore pods"
+  },
+  {
+   "name": "Dragons",
+   "look": "drakes and wyverns with their kobold broods: fire breath, claws"
+  },
+  {
+   "name": "Southern Isles",
+   "look": "the Prince's crews: cutlasses, harpoons, tide callers",
+   "faction": "southerner"
+  },
+  {
+   "name": "Skeletons",
+   "look": "skeleton shields and bone archers, raised by necromancers"
+  },
+  {
+   "name": "Eldritch",
+   "look": "tentacled things from beyond: watching eyes, mind blasts"
+  },
+  {
+   "name": "Vampires",
+   "look": "pale nobles and their thralls: quick claws, blood magic, bats and wolves"
+  },
+  {
+   "name": "Inquisitors",
+   "look": "zealous witch hunters: holy knights, crossbows, burning blades"
+  },
+  {
+   "name": "Eastern Empire",
+   "look": "the Empress's guard: drilled spears, physicians, court mages and alchemists",
+   "faction": "easterner"
+  },
+  {
+   "name": "Ensorcelled thralls",
+   "look": "men and women held by the mind control of their enchanter masters and mistresses, who dress them up and drive them"
+  },
+  {
+   "name": "Elven Woods",
+   "look": "the Elder's wardens: archers, druids, sages",
+   "faction": "elf"
+  },
+  {
+   "name": "Spirits",
+   "look": "nature and ancestor spirits: wisps, totems, spirit animals"
+  },
+  {
+   "name": "Golems",
+   "look": "clay, flesh and iron golems and the rune-binder who drives them"
+  },
+  {
+   "name": "Constructs",
+   "look": "clockwork machines: plated walls, turrets, flamers"
+  },
+  {
+   "name": "Celestials",
+   "look": "a stern heavenly host: halos, spears, wings, choir-callers"
+  },
+  {
+   "name": "Bandits",
+   "look": "outlaws of every people: cutthroats, archers, thugs"
+  },
+  {
+   "name": "Slavers",
+   "look": "slave-takers of every people with nets, clubs and hounds, cruel and heavy with restraints, and the chained warrior thralls they drive into the fight"
+  },
+  {
+   "name": "Soldiers",
+   "look": "a drilled company: shield line, crossbows, sergeants, a chaplain"
+  },
+  {
+   "name": "Tribesmen",
+   "look": "tribal warriors: spears and javelins, shamans, war hounds"
+  },
+  {
+   "name": "Beasts",
+   "look": "wild animals: wolves, bears, boars and their pack leaders"
+  },
+  {
+   "name": "Unknown",
+   "look": "dealt a Resist / Weak pair each quest; borrows the other types' sheets"
+  }
+ ],
+ "totals": {
+  "existing": 230,
+  "draft": 130,
+  "rooms": 2804,
+  "curios": 3076,
+  "enemyTypes": 36,
+  "locationTypes": 10,
+  "hostsPerSite": {
+   "3": 2,
+   "4": 89,
+   "5": 139
+  },
+  "legacyHostsByEnemy": {
+   "Bandits": 118,
+   "Greenskins": 35,
+   "Beasts": 84,
+   "Tribesmen": 48,
+   "Spirits": 56,
+   "Constructs": 29,
+   "Insects": 41,
+   "Slimes": 30,
+   "Cultists": 110,
+   "Ensorcelled thralls": 71,
+   "Inquisitors": 34,
+   "Ghosts": 93,
+   "Demons": 22,
+   "Dragons": 19,
+   "Eldritch": 26,
+   "Plants": 27,
+   "Gargoyles": 36,
+   "Vampires": 32,
+   "Skeletons": 50,
+   "Soldiers": 39,
+   "Mermen": 37,
+   "Slavers": 10,
+   "Unknown": 10
+  },
+  "legacyBiomes": {
+   "forest": 32,
+   "marsh": 8,
+   "hills": 34,
+   "volcanic": 13,
+   "jungle": 5,
+   "plains": 22,
+   "mountains": 24,
+   "tundra": 11,
+   "waterside": 26,
+   "riverlands": 22,
+   "desert": 23,
+   "savanna": 7,
+   "taiga": 3
+  },
+  "legacyRoomCover": {
+   "outdoor": 1377,
+   "sheltered": 634,
+   "indoor": 793
+  },
+  "legacyDistinctRoomNames": 2345,
+  "legacyDistinctCurioNames": 3076,
+  "legacyRepeatedNames": [
+   {
+    "name": "The thrall mines",
+    "ids": [
+     "caves-undercity/ensorcelled-thralls",
+     "caves-undercity/slavers"
+    ]
+   }
+  ]
+ },
+ "locations": [
+  {
+   "id": "wilderness/bandits",
+   "type": "Wilderness",
+   "enemy": "Bandits",
+   "status": "existing",
+   "lean": 3,
+   "name": "The robbers' woods",
+   "hosts": [
+    "Bandits",
+    "Greenskins",
+    "Beasts",
+    "Tribesmen"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "wilderness/beasts",
+   "type": "Wilderness",
+   "enemy": "Beasts",
+   "status": "existing",
+   "lean": 3,
+   "name": "The hunting woods",
+   "hosts": [
+    "Beasts",
+    "Greenskins",
+    "Tribesmen",
+    "Bandits",
+    "Spirits"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wilderness/catfolk-bazaar",
+   "type": "Wilderness",
+   "enemy": "Catfolk Bazaar",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Bandits"
+  },
+  {
+   "id": "wilderness/celestials",
+   "type": "Wilderness",
+   "enemy": "Celestials",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Inquisitors"
+  },
+  {
+   "id": "wilderness/constructs",
+   "type": "Wilderness",
+   "enemy": "Constructs",
+   "status": "existing",
+   "lean": 1,
+   "name": "The sunken engines",
+   "hosts": [
+    "Constructs",
+    "Bandits",
+    "Insects",
+    "Slimes"
+   ],
+   "biome": "marsh",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wilderness/cultists",
+   "type": "Wilderness",
+   "enemy": "Cultists",
+   "status": "existing",
+   "lean": 2,
+   "name": "The standing stones",
+   "hosts": [
+    "Cultists",
+    "Spirits",
+    "Ensorcelled thralls",
+    "Inquisitors",
+    "Ghosts"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wilderness/demons",
+   "type": "Wilderness",
+   "enemy": "Demons",
+   "status": "existing",
+   "lean": 1,
+   "name": "The burning forest",
+   "hosts": [
+    "Demons",
+    "Cultists",
+    "Inquisitors",
+    "Dragons",
+    "Spirits"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wilderness/devils",
+   "type": "Wilderness",
+   "enemy": "Devils",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Demons"
+  },
+  {
+   "id": "wilderness/dragon-throne",
+   "type": "Wilderness",
+   "enemy": "Dragon Throne",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "wilderness/dragons",
+   "type": "Wilderness",
+   "enemy": "Dragons",
+   "status": "existing",
+   "lean": 1,
+   "name": "The scorched forest",
+   "hosts": [
+    "Dragons",
+    "Greenskins",
+    "Bandits",
+    "Beasts"
+   ],
+   "biome": "volcanic",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wilderness/eastern-empire",
+   "type": "Wilderness",
+   "enemy": "Eastern Empire",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "wilderness/eldritch",
+   "type": "Wilderness",
+   "enemy": "Eldritch",
+   "status": "existing",
+   "lean": 2,
+   "name": "The warped forest",
+   "hosts": [
+    "Eldritch",
+    "Plants",
+    "Spirits",
+    "Cultists"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 12
+  },
+  {
+   "id": "wilderness/elven-woods",
+   "type": "Wilderness",
+   "enemy": "Elven Woods",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Tribesmen"
+  },
+  {
+   "id": "wilderness/ensorcelled-thralls",
+   "type": "Wilderness",
+   "enemy": "Ensorcelled thralls",
+   "status": "existing",
+   "lean": 1,
+   "name": "The logging camp",
+   "hosts": [
+    "Ensorcelled thralls",
+    "Bandits",
+    "Cultists",
+    "Tribesmen"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wilderness/gargoyles",
+   "type": "Wilderness",
+   "enemy": "Gargoyles",
+   "status": "existing",
+   "lean": 1,
+   "name": "The statue garden",
+   "hosts": [
+    "Gargoyles",
+    "Ensorcelled thralls",
+    "Ghosts",
+    "Vampires",
+    "Cultists"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 12
+  },
+  {
+   "id": "wilderness/ghosts",
+   "type": "Wilderness",
+   "enemy": "Ghosts",
+   "status": "existing",
+   "lean": 3,
+   "name": "The fog woods",
+   "hosts": [
+    "Ghosts",
+    "Vampires",
+    "Skeletons",
+    "Spirits",
+    "Cultists"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wilderness/golems",
+   "type": "Wilderness",
+   "enemy": "Golems",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Gargoyles"
+  },
+  {
+   "id": "wilderness/greenskins",
+   "type": "Wilderness",
+   "enemy": "Greenskins",
+   "status": "existing",
+   "lean": 3,
+   "name": "The war camp in the woods",
+   "hosts": [
+    "Greenskins",
+    "Tribesmen",
+    "Bandits",
+    "Beasts"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 12
+  },
+  {
+   "id": "wilderness/inquisitors",
+   "type": "Wilderness",
+   "enemy": "Inquisitors",
+   "status": "existing",
+   "lean": 1,
+   "name": "The witch hunt",
+   "hosts": [
+    "Inquisitors",
+    "Soldiers",
+    "Cultists",
+    "Bandits",
+    "Beasts"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wilderness/insects",
+   "type": "Wilderness",
+   "enemy": "Insects",
+   "status": "existing",
+   "lean": 3,
+   "name": "The webbed forest",
+   "hosts": [
+    "Insects",
+    "Beasts",
+    "Plants",
+    "Bandits"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 12
+  },
+  {
+   "id": "wilderness/mermen",
+   "type": "Wilderness",
+   "enemy": "Mermen",
+   "status": "existing",
+   "lean": 2,
+   "name": "The flooded mangroves",
+   "hosts": [
+    "Mermen",
+    "Bandits",
+    "Slimes",
+    "Ghosts",
+    "Beasts"
+   ],
+   "biome": "marsh",
+   "rooms": 12,
+   "curios": 12
+  },
+  {
+   "id": "wilderness/northern-jarldom",
+   "type": "Wilderness",
+   "enemy": "Northern Jarldom",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "wilderness/orc-horde",
+   "type": "Wilderness",
+   "enemy": "Orc Horde",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Greenskins"
+  },
+  {
+   "id": "wilderness/plants",
+   "type": "Wilderness",
+   "enemy": "Plants",
+   "status": "existing",
+   "lean": 3,
+   "name": "The strangling jungle",
+   "hosts": [
+    "Plants",
+    "Spirits",
+    "Insects",
+    "Beasts",
+    "Slimes"
+   ],
+   "biome": "jungle",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wilderness/skeletons",
+   "type": "Wilderness",
+   "enemy": "Skeletons",
+   "status": "existing",
+   "lean": 2,
+   "name": "The barrow woods",
+   "hosts": [
+    "Skeletons",
+    "Ghosts",
+    "Cultists",
+    "Spirits",
+    "Bandits"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 12
+  },
+  {
+   "id": "wilderness/slavers",
+   "type": "Wilderness",
+   "enemy": "Slavers",
+   "status": "existing",
+   "lean": 2,
+   "name": "The netting woods",
+   "hosts": [
+    "Slavers",
+    "Bandits",
+    "Greenskins",
+    "Beasts"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "wilderness/slimes",
+   "type": "Wilderness",
+   "enemy": "Slimes",
+   "status": "existing",
+   "lean": 3,
+   "name": "The ooze swamp",
+   "hosts": [
+    "Slimes",
+    "Plants",
+    "Mermen",
+    "Insects",
+    "Bandits"
+   ],
+   "biome": "marsh",
+   "rooms": 12,
+   "curios": 12
+  },
+  {
+   "id": "wilderness/soldiers",
+   "type": "Wilderness",
+   "enemy": "Soldiers",
+   "status": "existing",
+   "lean": 2,
+   "name": "The forest camp",
+   "hosts": [
+    "Soldiers",
+    "Bandits",
+    "Greenskins",
+    "Tribesmen"
+   ],
+   "biome": "plains",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wilderness/southern-isles",
+   "type": "Wilderness",
+   "enemy": "Southern Isles",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Bandits"
+  },
+  {
+   "id": "wilderness/spirits",
+   "type": "Wilderness",
+   "enemy": "Spirits",
+   "status": "existing",
+   "lean": 3,
+   "name": "The sacred grove",
+   "hosts": [
+    "Spirits",
+    "Beasts",
+    "Plants",
+    "Insects",
+    "Cultists"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wilderness/tribesmen",
+   "type": "Wilderness",
+   "enemy": "Tribesmen",
+   "status": "existing",
+   "lean": 3,
+   "name": "The jungle village",
+   "hosts": [
+    "Tribesmen",
+    "Beasts",
+    "Spirits",
+    "Insects",
+    "Plants"
+   ],
+   "biome": "jungle",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wilderness/unknown",
+   "type": "Wilderness",
+   "enemy": "Unknown",
+   "status": "existing",
+   "lean": 1,
+   "name": "The silent woods",
+   "hosts": [
+    "Unknown",
+    "Beasts",
+    "Bandits",
+    "Greenskins"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wilderness/vampires",
+   "type": "Wilderness",
+   "enemy": "Vampires",
+   "status": "existing",
+   "lean": 2,
+   "name": "The black woods",
+   "hosts": [
+    "Vampires",
+    "Beasts",
+    "Ensorcelled thralls",
+    "Inquisitors",
+    "Bandits"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wilderness/western-kingdom",
+   "type": "Wilderness",
+   "enemy": "Western Kingdom",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "wilderness/wolfkin-tribes",
+   "type": "Wilderness",
+   "enemy": "Wolfkin Tribes",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Tribesmen"
+  },
+  {
+   "id": "wilderness/zombies",
+   "type": "Wilderness",
+   "enemy": "Zombies",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Skeletons"
+  },
+  {
+   "id": "mountains-frozen-north/bandits",
+   "type": "Mountains / Frozen North",
+   "enemy": "Bandits",
+   "status": "existing",
+   "lean": 2,
+   "name": "The toll pass",
+   "hosts": [
+    "Bandits",
+    "Greenskins",
+    "Tribesmen",
+    "Soldiers",
+    "Beasts"
+   ],
+   "biome": "mountains",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "mountains-frozen-north/beasts",
+   "type": "Mountains / Frozen North",
+   "enemy": "Beasts",
+   "status": "existing",
+   "lean": 3,
+   "name": "The snow wastes",
+   "hosts": [
+    "Beasts",
+    "Greenskins",
+    "Tribesmen",
+    "Bandits",
+    "Spirits"
+   ],
+   "biome": "tundra",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "mountains-frozen-north/catfolk-bazaar",
+   "type": "Mountains / Frozen North",
+   "enemy": "Catfolk Bazaar",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Bandits"
+  },
+  {
+   "id": "mountains-frozen-north/celestials",
+   "type": "Mountains / Frozen North",
+   "enemy": "Celestials",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Inquisitors"
+  },
+  {
+   "id": "mountains-frozen-north/constructs",
+   "type": "Mountains / Frozen North",
+   "enemy": "Constructs",
+   "status": "existing",
+   "lean": 2,
+   "name": "The sealed gate",
+   "hosts": [
+    "Constructs",
+    "Gargoyles",
+    "Soldiers"
+   ],
+   "biome": "mountains",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "mountains-frozen-north/cultists",
+   "type": "Mountains / Frozen North",
+   "enemy": "Cultists",
+   "status": "existing",
+   "lean": 1,
+   "name": "The summit cairn",
+   "hosts": [
+    "Cultists",
+    "Spirits",
+    "Ghosts",
+    "Ensorcelled thralls",
+    "Demons"
+   ],
+   "biome": "mountains",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "mountains-frozen-north/demons",
+   "type": "Mountains / Frozen North",
+   "enemy": "Demons",
+   "status": "existing",
+   "lean": 2,
+   "name": "The volcano",
+   "hosts": [
+    "Demons",
+    "Cultists",
+    "Dragons",
+    "Constructs",
+    "Gargoyles"
+   ],
+   "biome": "volcanic",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "mountains-frozen-north/devils",
+   "type": "Mountains / Frozen North",
+   "enemy": "Devils",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Demons"
+  },
+  {
+   "id": "mountains-frozen-north/dragon-throne",
+   "type": "Mountains / Frozen North",
+   "enemy": "Dragon Throne",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "mountains-frozen-north/dragons",
+   "type": "Mountains / Frozen North",
+   "enemy": "Dragons",
+   "status": "existing",
+   "lean": 3,
+   "name": "The scorched peak",
+   "hosts": [
+    "Dragons",
+    "Cultists",
+    "Greenskins",
+    "Bandits",
+    "Demons"
+   ],
+   "biome": "mountains",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "mountains-frozen-north/eastern-empire",
+   "type": "Mountains / Frozen North",
+   "enemy": "Eastern Empire",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "mountains-frozen-north/eldritch",
+   "type": "Mountains / Frozen North",
+   "enemy": "Eldritch",
+   "status": "existing",
+   "lean": 1,
+   "name": "The impossible peak",
+   "hosts": [
+    "Eldritch",
+    "Cultists",
+    "Ensorcelled thralls",
+    "Constructs"
+   ],
+   "biome": "mountains",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "mountains-frozen-north/elven-woods",
+   "type": "Mountains / Frozen North",
+   "enemy": "Elven Woods",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Tribesmen"
+  },
+  {
+   "id": "mountains-frozen-north/ensorcelled-thralls",
+   "type": "Mountains / Frozen North",
+   "enemy": "Ensorcelled thralls",
+   "status": "existing",
+   "lean": 1,
+   "name": "The pilgrim road",
+   "hosts": [
+    "Ensorcelled thralls",
+    "Cultists",
+    "Inquisitors",
+    "Bandits"
+   ],
+   "biome": "mountains",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "mountains-frozen-north/gargoyles",
+   "type": "Mountains / Frozen North",
+   "enemy": "Gargoyles",
+   "status": "existing",
+   "lean": 3,
+   "name": "The carved cliffs",
+   "hosts": [
+    "Gargoyles",
+    "Spirits",
+    "Dragons",
+    "Beasts",
+    "Bandits"
+   ],
+   "biome": "mountains",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "mountains-frozen-north/ghosts",
+   "type": "Mountains / Frozen North",
+   "enemy": "Ghosts",
+   "status": "existing",
+   "lean": 1,
+   "name": "The lost camp",
+   "hosts": [
+    "Ghosts",
+    "Skeletons",
+    "Bandits",
+    "Beasts",
+    "Spirits"
+   ],
+   "biome": "tundra",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "mountains-frozen-north/golems",
+   "type": "Mountains / Frozen North",
+   "enemy": "Golems",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Gargoyles"
+  },
+  {
+   "id": "mountains-frozen-north/greenskins",
+   "type": "Mountains / Frozen North",
+   "enemy": "Greenskins",
+   "status": "existing",
+   "lean": 3,
+   "name": "The pass stockade",
+   "hosts": [
+    "Greenskins",
+    "Tribesmen",
+    "Bandits",
+    "Beasts"
+   ],
+   "biome": "mountains",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "mountains-frozen-north/inquisitors",
+   "type": "Mountains / Frozen North",
+   "enemy": "Inquisitors",
+   "status": "existing",
+   "lean": 1,
+   "name": "The penitents' road",
+   "hosts": [
+    "Inquisitors",
+    "Soldiers",
+    "Cultists",
+    "Bandits"
+   ],
+   "biome": "mountains",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "mountains-frozen-north/insects",
+   "type": "Mountains / Frozen North",
+   "enemy": "Insects",
+   "status": "existing",
+   "lean": 1,
+   "name": "The nest cliffs",
+   "hosts": [
+    "Insects",
+    "Beasts",
+    "Dragons",
+    "Tribesmen"
+   ],
+   "biome": "mountains",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "mountains-frozen-north/mermen",
+   "type": "Mountains / Frozen North",
+   "enemy": "Mermen",
+   "status": "existing",
+   "lean": 1,
+   "name": "The frozen fjord",
+   "hosts": [
+    "Mermen",
+    "Ghosts",
+    "Spirits",
+    "Tribesmen",
+    "Skeletons"
+   ],
+   "biome": "tundra",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "mountains-frozen-north/northern-jarldom",
+   "type": "Mountains / Frozen North",
+   "enemy": "Northern Jarldom",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "mountains-frozen-north/orc-horde",
+   "type": "Mountains / Frozen North",
+   "enemy": "Orc Horde",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Greenskins"
+  },
+  {
+   "id": "mountains-frozen-north/plants",
+   "type": "Mountains / Frozen North",
+   "enemy": "Plants",
+   "status": "existing",
+   "lean": 1,
+   "name": "The frost-bloom slopes",
+   "hosts": [
+    "Plants",
+    "Spirits",
+    "Beasts",
+    "Insects",
+    "Slimes"
+   ],
+   "biome": "mountains",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "mountains-frozen-north/skeletons",
+   "type": "Mountains / Frozen North",
+   "enemy": "Skeletons",
+   "status": "existing",
+   "lean": 1,
+   "name": "The frozen battlefield",
+   "hosts": [
+    "Skeletons",
+    "Ghosts",
+    "Cultists",
+    "Bandits",
+    "Beasts"
+   ],
+   "biome": "tundra",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "mountains-frozen-north/slavers",
+   "type": "Mountains / Frozen North",
+   "enemy": "Slavers",
+   "status": "existing",
+   "lean": 1,
+   "name": "The frozen quarry",
+   "hosts": [
+    "Slavers",
+    "Bandits",
+    "Beasts",
+    "Ensorcelled thralls"
+   ],
+   "biome": "tundra",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "mountains-frozen-north/slimes",
+   "type": "Mountains / Frozen North",
+   "enemy": "Slimes",
+   "status": "existing",
+   "lean": 1,
+   "name": "The ice crevasse",
+   "hosts": [
+    "Slimes",
+    "Insects",
+    "Spirits",
+    "Ghosts",
+    "Beasts"
+   ],
+   "biome": "tundra",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "mountains-frozen-north/soldiers",
+   "type": "Mountains / Frozen North",
+   "enemy": "Soldiers",
+   "status": "existing",
+   "lean": 2,
+   "name": "The border wall",
+   "hosts": [
+    "Soldiers",
+    "Bandits",
+    "Tribesmen",
+    "Inquisitors",
+    "Greenskins"
+   ],
+   "biome": "mountains",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "mountains-frozen-north/southern-isles",
+   "type": "Mountains / Frozen North",
+   "enemy": "Southern Isles",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Bandits"
+  },
+  {
+   "id": "mountains-frozen-north/spirits",
+   "type": "Mountains / Frozen North",
+   "enemy": "Spirits",
+   "status": "existing",
+   "lean": 3,
+   "name": "The peak shrine",
+   "hosts": [
+    "Spirits",
+    "Ghosts",
+    "Tribesmen",
+    "Beasts"
+   ],
+   "biome": "mountains",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "mountains-frozen-north/tribesmen",
+   "type": "Mountains / Frozen North",
+   "enemy": "Tribesmen",
+   "status": "existing",
+   "lean": 3,
+   "name": "The frost camp",
+   "hosts": [
+    "Tribesmen",
+    "Beasts",
+    "Spirits",
+    "Ghosts"
+   ],
+   "biome": "tundra",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "mountains-frozen-north/unknown",
+   "type": "Mountains / Frozen North",
+   "enemy": "Unknown",
+   "status": "existing",
+   "lean": 1,
+   "name": "The empty pass",
+   "hosts": [
+    "Unknown",
+    "Beasts",
+    "Ghosts",
+    "Bandits",
+    "Spirits"
+   ],
+   "biome": "tundra",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "mountains-frozen-north/vampires",
+   "type": "Mountains / Frozen North",
+   "enemy": "Vampires",
+   "status": "existing",
+   "lean": 1,
+   "name": "The ice palace",
+   "hosts": [
+    "Vampires",
+    "Ensorcelled thralls",
+    "Beasts",
+    "Gargoyles",
+    "Ghosts"
+   ],
+   "biome": "tundra",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "mountains-frozen-north/western-kingdom",
+   "type": "Mountains / Frozen North",
+   "enemy": "Western Kingdom",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "mountains-frozen-north/wolfkin-tribes",
+   "type": "Mountains / Frozen North",
+   "enemy": "Wolfkin Tribes",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Tribesmen"
+  },
+  {
+   "id": "mountains-frozen-north/zombies",
+   "type": "Mountains / Frozen North",
+   "enemy": "Zombies",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Skeletons"
+  },
+  {
+   "id": "caves-undercity/bandits",
+   "type": "Caves / Undercity",
+   "enemy": "Bandits",
+   "status": "existing",
+   "lean": 3,
+   "name": "The smugglers' caves",
+   "hosts": [
+    "Bandits",
+    "Mermen",
+    "Soldiers",
+    "Cultists"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "caves-undercity/beasts",
+   "type": "Caves / Undercity",
+   "enemy": "Beasts",
+   "status": "existing",
+   "lean": 2,
+   "name": "The great den",
+   "hosts": [
+    "Beasts",
+    "Greenskins",
+    "Bandits",
+    "Insects",
+    "Spirits"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "caves-undercity/catfolk-bazaar",
+   "type": "Caves / Undercity",
+   "enemy": "Catfolk Bazaar",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Bandits"
+  },
+  {
+   "id": "caves-undercity/celestials",
+   "type": "Caves / Undercity",
+   "enemy": "Celestials",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Inquisitors"
+  },
+  {
+   "id": "caves-undercity/constructs",
+   "type": "Caves / Undercity",
+   "enemy": "Constructs",
+   "status": "existing",
+   "lean": 3,
+   "name": "The deep mine",
+   "hosts": [
+    "Constructs",
+    "Bandits",
+    "Skeletons",
+    "Slimes"
+   ],
+   "biome": "mountains",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "caves-undercity/cultists",
+   "type": "Caves / Undercity",
+   "enemy": "Cultists",
+   "status": "existing",
+   "lean": 3,
+   "name": "The temple under the town",
+   "hosts": [
+    "Cultists",
+    "Ensorcelled thralls",
+    "Demons",
+    "Ghosts",
+    "Skeletons"
+   ],
+   "biome": "plains",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "caves-undercity/demons",
+   "type": "Caves / Undercity",
+   "enemy": "Demons",
+   "status": "existing",
+   "lean": 2,
+   "name": "The red depths",
+   "hosts": [
+    "Demons",
+    "Cultists",
+    "Gargoyles",
+    "Constructs",
+    "Ensorcelled thralls"
+   ],
+   "biome": "volcanic",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "caves-undercity/devils",
+   "type": "Caves / Undercity",
+   "enemy": "Devils",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Demons"
+  },
+  {
+   "id": "caves-undercity/dragon-throne",
+   "type": "Caves / Undercity",
+   "enemy": "Dragon Throne",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "caves-undercity/dragons",
+   "type": "Caves / Undercity",
+   "enemy": "Dragons",
+   "status": "existing",
+   "lean": 3,
+   "name": "The hoard cavern",
+   "hosts": [
+    "Dragons",
+    "Constructs",
+    "Cultists",
+    "Greenskins",
+    "Bandits"
+   ],
+   "biome": "volcanic",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "caves-undercity/eastern-empire",
+   "type": "Caves / Undercity",
+   "enemy": "Eastern Empire",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "caves-undercity/eldritch",
+   "type": "Caves / Undercity",
+   "enemy": "Eldritch",
+   "status": "existing",
+   "lean": 3,
+   "name": "The breathing deep",
+   "hosts": [
+    "Eldritch",
+    "Cultists",
+    "Ensorcelled thralls",
+    "Slimes",
+    "Ghosts"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "caves-undercity/elven-woods",
+   "type": "Caves / Undercity",
+   "enemy": "Elven Woods",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Tribesmen"
+  },
+  {
+   "id": "caves-undercity/ensorcelled-thralls",
+   "type": "Caves / Undercity",
+   "enemy": "Ensorcelled thralls",
+   "status": "existing",
+   "lean": 2,
+   "name": "The thrall mines",
+   "hosts": [
+    "Ensorcelled thralls",
+    "Cultists",
+    "Constructs",
+    "Skeletons",
+    "Ghosts"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "caves-undercity/gargoyles",
+   "type": "Caves / Undercity",
+   "enemy": "Gargoyles",
+   "status": "existing",
+   "lean": 2,
+   "name": "The carved underhall",
+   "hosts": [
+    "Gargoyles",
+    "Constructs",
+    "Ghosts",
+    "Cultists",
+    "Demons"
+   ],
+   "biome": "mountains",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "caves-undercity/ghosts",
+   "type": "Caves / Undercity",
+   "enemy": "Ghosts",
+   "status": "existing",
+   "lean": 2,
+   "name": "The flooded mine",
+   "hosts": [
+    "Ghosts",
+    "Skeletons",
+    "Cultists",
+    "Mermen"
+   ],
+   "biome": "mountains",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "caves-undercity/golems",
+   "type": "Caves / Undercity",
+   "enemy": "Golems",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Gargoyles"
+  },
+  {
+   "id": "caves-undercity/greenskins",
+   "type": "Caves / Undercity",
+   "enemy": "Greenskins",
+   "status": "existing",
+   "lean": 3,
+   "name": "The warrens",
+   "hosts": [
+    "Greenskins",
+    "Bandits",
+    "Tribesmen",
+    "Beasts",
+    "Slimes"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "caves-undercity/inquisitors",
+   "type": "Caves / Undercity",
+   "enemy": "Inquisitors",
+   "status": "existing",
+   "lean": 2,
+   "name": "The dungeons",
+   "hosts": [
+    "Inquisitors",
+    "Soldiers",
+    "Cultists",
+    "Ghosts",
+    "Skeletons"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "caves-undercity/insects",
+   "type": "Caves / Undercity",
+   "enemy": "Insects",
+   "status": "existing",
+   "lean": 3,
+   "name": "The web caves",
+   "hosts": [
+    "Insects",
+    "Plants",
+    "Slimes",
+    "Beasts"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "caves-undercity/mermen",
+   "type": "Caves / Undercity",
+   "enemy": "Mermen",
+   "status": "existing",
+   "lean": 2,
+   "name": "The underground sea",
+   "hosts": [
+    "Mermen",
+    "Eldritch",
+    "Slimes",
+    "Cultists",
+    "Ghosts"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "caves-undercity/northern-jarldom",
+   "type": "Caves / Undercity",
+   "enemy": "Northern Jarldom",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "caves-undercity/orc-horde",
+   "type": "Caves / Undercity",
+   "enemy": "Orc Horde",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Greenskins"
+  },
+  {
+   "id": "caves-undercity/plants",
+   "type": "Caves / Undercity",
+   "enemy": "Plants",
+   "status": "existing",
+   "lean": 2,
+   "name": "The fungal caverns",
+   "hosts": [
+    "Plants",
+    "Insects",
+    "Slimes",
+    "Spirits"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "caves-undercity/skeletons",
+   "type": "Caves / Undercity",
+   "enemy": "Skeletons",
+   "status": "existing",
+   "lean": 3,
+   "name": "The catacombs",
+   "hosts": [
+    "Skeletons",
+    "Ghosts",
+    "Vampires",
+    "Cultists"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "caves-undercity/slavers",
+   "type": "Caves / Undercity",
+   "enemy": "Slavers",
+   "status": "existing",
+   "lean": 2,
+   "name": "The thrall mines",
+   "hosts": [
+    "Slavers",
+    "Bandits",
+    "Ensorcelled thralls",
+    "Beasts"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "caves-undercity/slimes",
+   "type": "Caves / Undercity",
+   "enemy": "Slimes",
+   "status": "existing",
+   "lean": 3,
+   "name": "The sewers",
+   "hosts": [
+    "Slimes",
+    "Bandits",
+    "Insects",
+    "Beasts",
+    "Skeletons"
+   ],
+   "biome": "riverlands",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "caves-undercity/soldiers",
+   "type": "Caves / Undercity",
+   "enemy": "Soldiers",
+   "status": "existing",
+   "lean": 1,
+   "name": "The siege tunnels",
+   "hosts": [
+    "Soldiers",
+    "Skeletons",
+    "Bandits",
+    "Insects",
+    "Cultists"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "caves-undercity/southern-isles",
+   "type": "Caves / Undercity",
+   "enemy": "Southern Isles",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Bandits"
+  },
+  {
+   "id": "caves-undercity/spirits",
+   "type": "Caves / Undercity",
+   "enemy": "Spirits",
+   "status": "existing",
+   "lean": 1,
+   "name": "The holy grotto",
+   "hosts": [
+    "Spirits",
+    "Ghosts",
+    "Beasts",
+    "Tribesmen",
+    "Plants"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "caves-undercity/tribesmen",
+   "type": "Caves / Undercity",
+   "enemy": "Tribesmen",
+   "status": "existing",
+   "lean": 2,
+   "name": "The painted caves",
+   "hosts": [
+    "Tribesmen",
+    "Spirits",
+    "Beasts",
+    "Bandits",
+    "Skeletons"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "caves-undercity/unknown",
+   "type": "Caves / Undercity",
+   "enemy": "Unknown",
+   "status": "existing",
+   "lean": 1,
+   "name": "The empty mine",
+   "hosts": [
+    "Unknown",
+    "Bandits",
+    "Insects",
+    "Skeletons",
+    "Ghosts"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "caves-undercity/vampires",
+   "type": "Caves / Undercity",
+   "enemy": "Vampires",
+   "status": "existing",
+   "lean": 2,
+   "name": "The blood cellars",
+   "hosts": [
+    "Vampires",
+    "Ensorcelled thralls",
+    "Cultists",
+    "Inquisitors",
+    "Bandits"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "caves-undercity/western-kingdom",
+   "type": "Caves / Undercity",
+   "enemy": "Western Kingdom",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "caves-undercity/wolfkin-tribes",
+   "type": "Caves / Undercity",
+   "enemy": "Wolfkin Tribes",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Tribesmen"
+  },
+  {
+   "id": "caves-undercity/zombies",
+   "type": "Caves / Undercity",
+   "enemy": "Zombies",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Skeletons"
+  },
+  {
+   "id": "waterside/bandits",
+   "type": "Waterside",
+   "enemy": "Bandits",
+   "status": "existing",
+   "lean": 2,
+   "name": "The pirate cove",
+   "hosts": [
+    "Bandits",
+    "Mermen",
+    "Skeletons",
+    "Ghosts",
+    "Beasts"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 12
+  },
+  {
+   "id": "waterside/beasts",
+   "type": "Waterside",
+   "enemy": "Beasts",
+   "status": "existing",
+   "lean": 2,
+   "name": "The river banks",
+   "hosts": [
+    "Beasts",
+    "Bandits",
+    "Tribesmen",
+    "Mermen",
+    "Spirits"
+   ],
+   "biome": "riverlands",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "waterside/catfolk-bazaar",
+   "type": "Waterside",
+   "enemy": "Catfolk Bazaar",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Bandits"
+  },
+  {
+   "id": "waterside/celestials",
+   "type": "Waterside",
+   "enemy": "Celestials",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Inquisitors"
+  },
+  {
+   "id": "waterside/constructs",
+   "type": "Waterside",
+   "enemy": "Constructs",
+   "status": "existing",
+   "lean": 1,
+   "name": "The waterworks",
+   "hosts": [
+    "Constructs",
+    "Bandits",
+    "Ensorcelled thralls",
+    "Slimes",
+    "Mermen"
+   ],
+   "biome": "riverlands",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "waterside/cultists",
+   "type": "Waterside",
+   "enemy": "Cultists",
+   "status": "existing",
+   "lean": 1,
+   "name": "The drowning cove",
+   "hosts": [
+    "Cultists",
+    "Mermen",
+    "Eldritch",
+    "Ensorcelled thralls",
+    "Inquisitors"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "waterside/demons",
+   "type": "Waterside",
+   "enemy": "Demons",
+   "status": "existing",
+   "lean": 1,
+   "name": "The boiling lake",
+   "hosts": [
+    "Demons",
+    "Cultists",
+    "Constructs",
+    "Dragons",
+    "Gargoyles"
+   ],
+   "biome": "volcanic",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "waterside/devils",
+   "type": "Waterside",
+   "enemy": "Devils",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Demons"
+  },
+  {
+   "id": "waterside/dragon-throne",
+   "type": "Waterside",
+   "enemy": "Dragon Throne",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "waterside/dragons",
+   "type": "Waterside",
+   "enemy": "Dragons",
+   "status": "existing",
+   "lean": 2,
+   "name": "The serpent cove",
+   "hosts": [
+    "Dragons",
+    "Bandits",
+    "Mermen",
+    "Greenskins"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "waterside/eastern-empire",
+   "type": "Waterside",
+   "enemy": "Eastern Empire",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "waterside/eldritch",
+   "type": "Waterside",
+   "enemy": "Eldritch",
+   "status": "existing",
+   "lean": 3,
+   "name": "The black cove",
+   "hosts": [
+    "Eldritch",
+    "Cultists",
+    "Mermen",
+    "Ensorcelled thralls",
+    "Ghosts"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 12
+  },
+  {
+   "id": "waterside/elven-woods",
+   "type": "Waterside",
+   "enemy": "Elven Woods",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Tribesmen"
+  },
+  {
+   "id": "waterside/ensorcelled-thralls",
+   "type": "Waterside",
+   "enemy": "Ensorcelled thralls",
+   "status": "existing",
+   "lean": 1,
+   "name": "The river barges",
+   "hosts": [
+    "Ensorcelled thralls",
+    "Cultists",
+    "Bandits",
+    "Soldiers",
+    "Mermen"
+   ],
+   "biome": "riverlands",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "waterside/gargoyles",
+   "type": "Waterside",
+   "enemy": "Gargoyles",
+   "status": "existing",
+   "lean": 1,
+   "name": "The lighthouse cliffs",
+   "hosts": [
+    "Gargoyles",
+    "Mermen",
+    "Bandits",
+    "Ghosts"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "waterside/ghosts",
+   "type": "Waterside",
+   "enemy": "Ghosts",
+   "status": "existing",
+   "lean": 2,
+   "name": "The ghost ship",
+   "hosts": [
+    "Ghosts",
+    "Mermen",
+    "Skeletons",
+    "Cultists",
+    "Spirits"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "waterside/golems",
+   "type": "Waterside",
+   "enemy": "Golems",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Gargoyles"
+  },
+  {
+   "id": "waterside/greenskins",
+   "type": "Waterside",
+   "enemy": "Greenskins",
+   "status": "existing",
+   "lean": 1,
+   "name": "The raider beach",
+   "hosts": [
+    "Greenskins",
+    "Mermen",
+    "Bandits",
+    "Tribesmen",
+    "Beasts"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 12
+  },
+  {
+   "id": "waterside/inquisitors",
+   "type": "Waterside",
+   "enemy": "Inquisitors",
+   "status": "existing",
+   "lean": 1,
+   "name": "The ducking river",
+   "hosts": [
+    "Inquisitors",
+    "Soldiers",
+    "Cultists",
+    "Bandits"
+   ],
+   "biome": "riverlands",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "waterside/insects",
+   "type": "Waterside",
+   "enemy": "Insects",
+   "status": "existing",
+   "lean": 1,
+   "name": "The burrow beach",
+   "hosts": [
+    "Insects",
+    "Mermen",
+    "Beasts",
+    "Slimes"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "waterside/mermen",
+   "type": "Waterside",
+   "enemy": "Mermen",
+   "status": "existing",
+   "lean": 3,
+   "name": "The tide grotto",
+   "hosts": [
+    "Mermen",
+    "Slimes",
+    "Bandits",
+    "Ghosts",
+    "Eldritch"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "waterside/northern-jarldom",
+   "type": "Waterside",
+   "enemy": "Northern Jarldom",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "waterside/orc-horde",
+   "type": "Waterside",
+   "enemy": "Orc Horde",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Greenskins"
+  },
+  {
+   "id": "waterside/plants",
+   "type": "Waterside",
+   "enemy": "Plants",
+   "status": "existing",
+   "lean": 2,
+   "name": "The lily lake",
+   "hosts": [
+    "Plants",
+    "Spirits",
+    "Slimes",
+    "Insects",
+    "Beasts"
+   ],
+   "biome": "marsh",
+   "rooms": 12,
+   "curios": 12
+  },
+  {
+   "id": "waterside/skeletons",
+   "type": "Waterside",
+   "enemy": "Skeletons",
+   "status": "existing",
+   "lean": 1,
+   "name": "The wreck shore",
+   "hosts": [
+    "Skeletons",
+    "Ghosts",
+    "Mermen",
+    "Cultists"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "waterside/slavers",
+   "type": "Waterside",
+   "enemy": "Slavers",
+   "status": "existing",
+   "lean": 3,
+   "name": "The galley docks",
+   "hosts": [
+    "Slavers",
+    "Bandits",
+    "Mermen",
+    "Soldiers"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "waterside/slimes",
+   "type": "Waterside",
+   "enemy": "Slimes",
+   "status": "existing",
+   "lean": 2,
+   "name": "The tide pools",
+   "hosts": [
+    "Slimes",
+    "Mermen",
+    "Bandits",
+    "Skeletons",
+    "Insects"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 12
+  },
+  {
+   "id": "waterside/soldiers",
+   "type": "Waterside",
+   "enemy": "Soldiers",
+   "status": "existing",
+   "lean": 2,
+   "name": "The river crossing",
+   "hosts": [
+    "Soldiers",
+    "Bandits",
+    "Mermen",
+    "Inquisitors"
+   ],
+   "biome": "riverlands",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "waterside/southern-isles",
+   "type": "Waterside",
+   "enemy": "Southern Isles",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Bandits"
+  },
+  {
+   "id": "waterside/spirits",
+   "type": "Waterside",
+   "enemy": "Spirits",
+   "status": "existing",
+   "lean": 3,
+   "name": "The holy lake",
+   "hosts": [
+    "Spirits",
+    "Plants",
+    "Tribesmen",
+    "Ghosts",
+    "Mermen"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "waterside/tribesmen",
+   "type": "Waterside",
+   "enemy": "Tribesmen",
+   "status": "existing",
+   "lean": 2,
+   "name": "The stilt village",
+   "hosts": [
+    "Tribesmen",
+    "Mermen",
+    "Beasts",
+    "Spirits",
+    "Bandits"
+   ],
+   "biome": "marsh",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "waterside/unknown",
+   "type": "Waterside",
+   "enemy": "Unknown",
+   "status": "existing",
+   "lean": 1,
+   "name": "The fog shore",
+   "hosts": [
+    "Unknown",
+    "Mermen",
+    "Ghosts",
+    "Eldritch",
+    "Beasts"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "waterside/vampires",
+   "type": "Waterside",
+   "enemy": "Vampires",
+   "status": "existing",
+   "lean": 1,
+   "name": "The misty lake isle",
+   "hosts": [
+    "Vampires",
+    "Ghosts",
+    "Mermen",
+    "Beasts",
+    "Ensorcelled thralls"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 12
+  },
+  {
+   "id": "waterside/western-kingdom",
+   "type": "Waterside",
+   "enemy": "Western Kingdom",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "waterside/wolfkin-tribes",
+   "type": "Waterside",
+   "enemy": "Wolfkin Tribes",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Tribesmen"
+  },
+  {
+   "id": "waterside/zombies",
+   "type": "Waterside",
+   "enemy": "Zombies",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Skeletons"
+  },
+  {
+   "id": "wastes/bandits",
+   "type": "Wastes",
+   "enemy": "Bandits",
+   "status": "existing",
+   "lean": 2,
+   "name": "The raiders' oasis",
+   "hosts": [
+    "Bandits",
+    "Greenskins",
+    "Tribesmen",
+    "Beasts"
+   ],
+   "biome": "desert",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "wastes/beasts",
+   "type": "Wastes",
+   "enemy": "Beasts",
+   "status": "existing",
+   "lean": 2,
+   "name": "The canyon lands",
+   "hosts": [
+    "Beasts",
+    "Bandits",
+    "Tribesmen",
+    "Insects"
+   ],
+   "biome": "desert",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wastes/catfolk-bazaar",
+   "type": "Wastes",
+   "enemy": "Catfolk Bazaar",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Bandits"
+  },
+  {
+   "id": "wastes/celestials",
+   "type": "Wastes",
+   "enemy": "Celestials",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Inquisitors"
+  },
+  {
+   "id": "wastes/constructs",
+   "type": "Wastes",
+   "enemy": "Constructs",
+   "status": "existing",
+   "lean": 2,
+   "name": "The buried colossus",
+   "hosts": [
+    "Constructs",
+    "Bandits",
+    "Skeletons",
+    "Insects"
+   ],
+   "biome": "desert",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "wastes/cultists",
+   "type": "Wastes",
+   "enemy": "Cultists",
+   "status": "existing",
+   "lean": 2,
+   "name": "The sun pyramid",
+   "hosts": [
+    "Cultists",
+    "Skeletons",
+    "Ghosts",
+    "Gargoyles",
+    "Insects"
+   ],
+   "biome": "desert",
+   "rooms": 12,
+   "curios": 12
+  },
+  {
+   "id": "wastes/demons",
+   "type": "Wastes",
+   "enemy": "Demons",
+   "status": "existing",
+   "lean": 3,
+   "name": "The ash waste",
+   "hosts": [
+    "Demons",
+    "Cultists",
+    "Ghosts",
+    "Ensorcelled thralls",
+    "Bandits"
+   ],
+   "biome": "volcanic",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wastes/devils",
+   "type": "Wastes",
+   "enemy": "Devils",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Demons"
+  },
+  {
+   "id": "wastes/dragon-throne",
+   "type": "Wastes",
+   "enemy": "Dragon Throne",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "wastes/dragons",
+   "type": "Wastes",
+   "enemy": "Dragons",
+   "status": "existing",
+   "lean": 3,
+   "name": "The glass desert",
+   "hosts": [
+    "Dragons",
+    "Bandits",
+    "Cultists",
+    "Demons"
+   ],
+   "biome": "volcanic",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wastes/eastern-empire",
+   "type": "Wastes",
+   "enemy": "Eastern Empire",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "wastes/eldritch",
+   "type": "Wastes",
+   "enemy": "Eldritch",
+   "status": "existing",
+   "lean": 1,
+   "name": "The fallen star",
+   "hosts": [
+    "Eldritch",
+    "Cultists",
+    "Ensorcelled thralls",
+    "Ghosts"
+   ],
+   "biome": "desert",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wastes/elven-woods",
+   "type": "Wastes",
+   "enemy": "Elven Woods",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Tribesmen"
+  },
+  {
+   "id": "wastes/ensorcelled-thralls",
+   "type": "Wastes",
+   "enemy": "Ensorcelled thralls",
+   "status": "existing",
+   "lean": 1,
+   "name": "The quarry",
+   "hosts": [
+    "Ensorcelled thralls",
+    "Gargoyles",
+    "Constructs",
+    "Cultists"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wastes/gargoyles",
+   "type": "Wastes",
+   "enemy": "Gargoyles",
+   "status": "existing",
+   "lean": 1,
+   "name": "The valley of statues",
+   "hosts": [
+    "Gargoyles",
+    "Spirits",
+    "Cultists",
+    "Ensorcelled thralls",
+    "Bandits"
+   ],
+   "biome": "desert",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "wastes/ghosts",
+   "type": "Wastes",
+   "enemy": "Ghosts",
+   "status": "existing",
+   "lean": 1,
+   "name": "The mirage road",
+   "hosts": [
+    "Ghosts",
+    "Skeletons",
+    "Bandits",
+    "Vampires",
+    "Ensorcelled thralls"
+   ],
+   "biome": "desert",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wastes/golems",
+   "type": "Wastes",
+   "enemy": "Golems",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Gargoyles"
+  },
+  {
+   "id": "wastes/greenskins",
+   "type": "Wastes",
+   "enemy": "Greenskins",
+   "status": "existing",
+   "lean": 2,
+   "name": "The horde camp",
+   "hosts": [
+    "Greenskins",
+    "Bandits",
+    "Tribesmen",
+    "Beasts"
+   ],
+   "biome": "savanna",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wastes/inquisitors",
+   "type": "Wastes",
+   "enemy": "Inquisitors",
+   "status": "existing",
+   "lean": 1,
+   "name": "The crusade camp",
+   "hosts": [
+    "Inquisitors",
+    "Soldiers",
+    "Cultists",
+    "Bandits"
+   ],
+   "biome": "desert",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "wastes/insects",
+   "type": "Wastes",
+   "enemy": "Insects",
+   "status": "existing",
+   "lean": 3,
+   "name": "The pit desert",
+   "hosts": [
+    "Insects",
+    "Beasts",
+    "Tribesmen",
+    "Bandits"
+   ],
+   "biome": "desert",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wastes/mermen",
+   "type": "Wastes",
+   "enemy": "Mermen",
+   "status": "existing",
+   "lean": 1,
+   "name": "The dead oasis",
+   "hosts": [
+    "Mermen",
+    "Bandits",
+    "Skeletons",
+    "Ghosts",
+    "Insects"
+   ],
+   "biome": "desert",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wastes/northern-jarldom",
+   "type": "Wastes",
+   "enemy": "Northern Jarldom",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "wastes/orc-horde",
+   "type": "Wastes",
+   "enemy": "Orc Horde",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Greenskins"
+  },
+  {
+   "id": "wastes/plants",
+   "type": "Wastes",
+   "enemy": "Plants",
+   "status": "existing",
+   "lean": 1,
+   "name": "The hungry oasis",
+   "hosts": [
+    "Plants",
+    "Spirits",
+    "Insects",
+    "Beasts",
+    "Cultists"
+   ],
+   "biome": "desert",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wastes/skeletons",
+   "type": "Wastes",
+   "enemy": "Skeletons",
+   "status": "existing",
+   "lean": 2,
+   "name": "The bone flats",
+   "hosts": [
+    "Skeletons",
+    "Ghosts",
+    "Bandits",
+    "Insects",
+    "Ensorcelled thralls"
+   ],
+   "biome": "desert",
+   "rooms": 13,
+   "curios": 12
+  },
+  {
+   "id": "wastes/slavers",
+   "type": "Wastes",
+   "enemy": "Slavers",
+   "status": "existing",
+   "lean": 3,
+   "name": "The slavers' camp",
+   "hosts": [
+    "Slavers",
+    "Bandits",
+    "Tribesmen",
+    "Ensorcelled thralls"
+   ],
+   "biome": "desert",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "wastes/slimes",
+   "type": "Wastes",
+   "enemy": "Slimes",
+   "status": "existing",
+   "lean": 1,
+   "name": "The tar pits",
+   "hosts": [
+    "Slimes",
+    "Bandits",
+    "Beasts",
+    "Insects",
+    "Tribesmen"
+   ],
+   "biome": "desert",
+   "rooms": 12,
+   "curios": 12
+  },
+  {
+   "id": "wastes/soldiers",
+   "type": "Wastes",
+   "enemy": "Soldiers",
+   "status": "existing",
+   "lean": 1,
+   "name": "The desert fort",
+   "hosts": [
+    "Soldiers",
+    "Bandits",
+    "Tribesmen",
+    "Insects"
+   ],
+   "biome": "desert",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "wastes/southern-isles",
+   "type": "Wastes",
+   "enemy": "Southern Isles",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Bandits"
+  },
+  {
+   "id": "wastes/spirits",
+   "type": "Wastes",
+   "enemy": "Spirits",
+   "status": "existing",
+   "lean": 1,
+   "name": "The cairn wastes",
+   "hosts": [
+    "Spirits",
+    "Tribesmen",
+    "Bandits",
+    "Beasts"
+   ],
+   "biome": "desert",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "wastes/tribesmen",
+   "type": "Wastes",
+   "enemy": "Tribesmen",
+   "status": "existing",
+   "lean": 2,
+   "name": "The nomad tents",
+   "hosts": [
+    "Tribesmen",
+    "Bandits",
+    "Beasts",
+    "Greenskins",
+    "Spirits"
+   ],
+   "biome": "desert",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "wastes/unknown",
+   "type": "Wastes",
+   "enemy": "Unknown",
+   "status": "existing",
+   "lean": 1,
+   "name": "Footprints in the sand",
+   "hosts": [
+    "Unknown",
+    "Beasts",
+    "Ghosts",
+    "Bandits"
+   ],
+   "biome": "desert",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "wastes/vampires",
+   "type": "Wastes",
+   "enemy": "Vampires",
+   "status": "existing",
+   "lean": 1,
+   "name": "The desert caravanserai",
+   "hosts": [
+    "Vampires",
+    "Ensorcelled thralls",
+    "Bandits",
+    "Ghosts"
+   ],
+   "biome": "desert",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "wastes/western-kingdom",
+   "type": "Wastes",
+   "enemy": "Western Kingdom",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "wastes/wolfkin-tribes",
+   "type": "Wastes",
+   "enemy": "Wolfkin Tribes",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Tribesmen"
+  },
+  {
+   "id": "wastes/zombies",
+   "type": "Wastes",
+   "enemy": "Zombies",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Skeletons"
+  },
+  {
+   "id": "ruins/bandits",
+   "type": "Ruins",
+   "enemy": "Bandits",
+   "status": "existing",
+   "lean": 2,
+   "name": "The outlaw ruins",
+   "hosts": [
+    "Bandits",
+    "Soldiers",
+    "Cultists",
+    "Beasts",
+    "Ensorcelled thralls"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "ruins/beasts",
+   "type": "Ruins",
+   "enemy": "Beasts",
+   "status": "existing",
+   "lean": 1,
+   "name": "The den ruins",
+   "hosts": [
+    "Beasts",
+    "Bandits",
+    "Tribesmen",
+    "Vampires",
+    "Greenskins"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "ruins/catfolk-bazaar",
+   "type": "Ruins",
+   "enemy": "Catfolk Bazaar",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Bandits"
+  },
+  {
+   "id": "ruins/celestials",
+   "type": "Ruins",
+   "enemy": "Celestials",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Inquisitors"
+  },
+  {
+   "id": "ruins/constructs",
+   "type": "Ruins",
+   "enemy": "Constructs",
+   "status": "existing",
+   "lean": 3,
+   "name": "The city of gears",
+   "hosts": [
+    "Constructs",
+    "Ensorcelled thralls",
+    "Gargoyles",
+    "Cultists",
+    "Ghosts"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "ruins/cultists",
+   "type": "Ruins",
+   "enemy": "Cultists",
+   "status": "existing",
+   "lean": 2,
+   "name": "The reclaimed temple",
+   "hosts": [
+    "Cultists",
+    "Inquisitors",
+    "Demons",
+    "Ensorcelled thralls",
+    "Gargoyles"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "ruins/demons",
+   "type": "Ruins",
+   "enemy": "Demons",
+   "status": "existing",
+   "lean": 2,
+   "name": "The cursed city",
+   "hosts": [
+    "Demons",
+    "Cultists",
+    "Ghosts",
+    "Skeletons",
+    "Vampires"
+   ],
+   "biome": "volcanic",
+   "rooms": 12,
+   "curios": 15
+  },
+  {
+   "id": "ruins/devils",
+   "type": "Ruins",
+   "enemy": "Devils",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Demons"
+  },
+  {
+   "id": "ruins/dragon-throne",
+   "type": "Ruins",
+   "enemy": "Dragon Throne",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "ruins/dragons",
+   "type": "Ruins",
+   "enemy": "Dragons",
+   "status": "existing",
+   "lean": 2,
+   "name": "The razed city",
+   "hosts": [
+    "Dragons",
+    "Bandits",
+    "Cultists",
+    "Demons",
+    "Gargoyles"
+   ],
+   "biome": "volcanic",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "ruins/eastern-empire",
+   "type": "Ruins",
+   "enemy": "Eastern Empire",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "ruins/eldritch",
+   "type": "Ruins",
+   "enemy": "Eldritch",
+   "status": "existing",
+   "lean": 3,
+   "name": "The elder ruins",
+   "hosts": [
+    "Eldritch",
+    "Cultists",
+    "Ensorcelled thralls",
+    "Ghosts",
+    "Gargoyles"
+   ],
+   "biome": "mountains",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "ruins/elven-woods",
+   "type": "Ruins",
+   "enemy": "Elven Woods",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Tribesmen"
+  },
+  {
+   "id": "ruins/ensorcelled-thralls",
+   "type": "Ruins",
+   "enemy": "Ensorcelled thralls",
+   "status": "existing",
+   "lean": 1,
+   "name": "The dig site",
+   "hosts": [
+    "Ensorcelled thralls",
+    "Cultists",
+    "Gargoyles",
+    "Skeletons",
+    "Constructs"
+   ],
+   "biome": "desert",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "ruins/gargoyles",
+   "type": "Ruins",
+   "enemy": "Gargoyles",
+   "status": "existing",
+   "lean": 3,
+   "name": "The statue plaza",
+   "hosts": [
+    "Gargoyles",
+    "Constructs",
+    "Ensorcelled thralls",
+    "Spirits",
+    "Ghosts"
+   ],
+   "biome": "plains",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "ruins/ghosts",
+   "type": "Ruins",
+   "enemy": "Ghosts",
+   "status": "existing",
+   "lean": 3,
+   "name": "The plague city",
+   "hosts": [
+    "Ghosts",
+    "Skeletons",
+    "Vampires",
+    "Cultists"
+   ],
+   "biome": "riverlands",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "ruins/golems",
+   "type": "Ruins",
+   "enemy": "Golems",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Gargoyles"
+  },
+  {
+   "id": "ruins/greenskins",
+   "type": "Ruins",
+   "enemy": "Greenskins",
+   "status": "existing",
+   "lean": 2,
+   "name": "The junk town",
+   "hosts": [
+    "Greenskins",
+    "Bandits",
+    "Gargoyles",
+    "Tribesmen"
+   ],
+   "biome": "savanna",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "ruins/inquisitors",
+   "type": "Ruins",
+   "enemy": "Inquisitors",
+   "status": "existing",
+   "lean": 2,
+   "name": "The burned city",
+   "hosts": [
+    "Inquisitors",
+    "Soldiers",
+    "Cultists",
+    "Bandits",
+    "Ghosts"
+   ],
+   "biome": "plains",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "ruins/insects",
+   "type": "Ruins",
+   "enemy": "Insects",
+   "status": "existing",
+   "lean": 2,
+   "name": "The mound ruins",
+   "hosts": [
+    "Insects",
+    "Plants",
+    "Slimes",
+    "Beasts"
+   ],
+   "biome": "savanna",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "ruins/mermen",
+   "type": "Ruins",
+   "enemy": "Mermen",
+   "status": "existing",
+   "lean": 2,
+   "name": "The sunken city",
+   "hosts": [
+    "Mermen",
+    "Ghosts",
+    "Skeletons",
+    "Cultists",
+    "Eldritch"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "ruins/northern-jarldom",
+   "type": "Ruins",
+   "enemy": "Northern Jarldom",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "ruins/orc-horde",
+   "type": "Ruins",
+   "enemy": "Orc Horde",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Greenskins"
+  },
+  {
+   "id": "ruins/plants",
+   "type": "Ruins",
+   "enemy": "Plants",
+   "status": "existing",
+   "lean": 3,
+   "name": "The overgrown city",
+   "hosts": [
+    "Plants",
+    "Spirits",
+    "Insects",
+    "Beasts",
+    "Slimes"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "ruins/skeletons",
+   "type": "Ruins",
+   "enemy": "Skeletons",
+   "status": "existing",
+   "lean": 3,
+   "name": "The necropolis",
+   "hosts": [
+    "Skeletons",
+    "Ghosts",
+    "Vampires",
+    "Cultists",
+    "Ensorcelled thralls"
+   ],
+   "biome": "plains",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "ruins/slavers",
+   "type": "Ruins",
+   "enemy": "Slavers",
+   "status": "existing",
+   "lean": 2,
+   "name": "The dig of the bound",
+   "hosts": [
+    "Slavers",
+    "Bandits",
+    "Cultists",
+    "Skeletons",
+    "Ghosts"
+   ],
+   "biome": "desert",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "ruins/slimes",
+   "type": "Ruins",
+   "enemy": "Slimes",
+   "status": "existing",
+   "lean": 1,
+   "name": "The flooded ruins",
+   "hosts": [
+    "Slimes",
+    "Mermen",
+    "Ghosts",
+    "Cultists",
+    "Eldritch"
+   ],
+   "biome": "marsh",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "ruins/soldiers",
+   "type": "Ruins",
+   "enemy": "Soldiers",
+   "status": "existing",
+   "lean": 1,
+   "name": "The dug-in ruins",
+   "hosts": [
+    "Soldiers",
+    "Bandits",
+    "Skeletons",
+    "Ghosts"
+   ],
+   "biome": "plains",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "ruins/southern-isles",
+   "type": "Ruins",
+   "enemy": "Southern Isles",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Bandits"
+  },
+  {
+   "id": "ruins/spirits",
+   "type": "Ruins",
+   "enemy": "Spirits",
+   "status": "existing",
+   "lean": 2,
+   "name": "The old gods' shrine",
+   "hosts": [
+    "Spirits",
+    "Ghosts",
+    "Gargoyles",
+    "Plants",
+    "Insects"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "ruins/tribesmen",
+   "type": "Ruins",
+   "enemy": "Tribesmen",
+   "status": "existing",
+   "lean": 1,
+   "name": "The giants' halls",
+   "hosts": [
+    "Tribesmen",
+    "Greenskins",
+    "Bandits",
+    "Beasts"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "ruins/unknown",
+   "type": "Ruins",
+   "enemy": "Unknown",
+   "status": "existing",
+   "lean": 1,
+   "name": "The silent ruins",
+   "hosts": [
+    "Unknown",
+    "Ghosts",
+    "Skeletons",
+    "Beasts",
+    "Vampires"
+   ],
+   "biome": "plains",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "ruins/vampires",
+   "type": "Ruins",
+   "enemy": "Vampires",
+   "status": "existing",
+   "lean": 2,
+   "name": "The old noble quarter",
+   "hosts": [
+    "Vampires",
+    "Ghosts",
+    "Ensorcelled thralls",
+    "Skeletons"
+   ],
+   "biome": "plains",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "ruins/western-kingdom",
+   "type": "Ruins",
+   "enemy": "Western Kingdom",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "ruins/wolfkin-tribes",
+   "type": "Ruins",
+   "enemy": "Wolfkin Tribes",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Tribesmen"
+  },
+  {
+   "id": "ruins/zombies",
+   "type": "Ruins",
+   "enemy": "Zombies",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Skeletons"
+  },
+  {
+   "id": "settlement/bandits",
+   "type": "Settlement",
+   "enemy": "Bandits",
+   "status": "existing",
+   "lean": 3,
+   "name": "The thieves' quarter",
+   "hosts": [
+    "Bandits",
+    "Soldiers",
+    "Inquisitors",
+    "Cultists"
+   ],
+   "biome": "riverlands",
+   "rooms": 14,
+   "curios": 14
+  },
+  {
+   "id": "settlement/beasts",
+   "type": "Settlement",
+   "enemy": "Beasts",
+   "status": "existing",
+   "lean": 1,
+   "name": "The farmstead",
+   "hosts": [
+    "Beasts",
+    "Bandits",
+    "Greenskins",
+    "Vampires",
+    "Plants"
+   ],
+   "biome": "riverlands",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "settlement/catfolk-bazaar",
+   "type": "Settlement",
+   "enemy": "Catfolk Bazaar",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Bandits"
+  },
+  {
+   "id": "settlement/celestials",
+   "type": "Settlement",
+   "enemy": "Celestials",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Inquisitors"
+  },
+  {
+   "id": "settlement/constructs",
+   "type": "Settlement",
+   "enemy": "Constructs",
+   "status": "existing",
+   "lean": 2,
+   "name": "The mill town",
+   "hosts": [
+    "Constructs",
+    "Bandits",
+    "Cultists",
+    "Soldiers"
+   ],
+   "biome": "riverlands",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "settlement/cultists",
+   "type": "Settlement",
+   "enemy": "Cultists",
+   "status": "existing",
+   "lean": 2,
+   "name": "The masked town",
+   "hosts": [
+    "Cultists",
+    "Ensorcelled thralls",
+    "Inquisitors",
+    "Demons",
+    "Vampires"
+   ],
+   "biome": "plains",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "settlement/demons",
+   "type": "Settlement",
+   "enemy": "Demons",
+   "status": "existing",
+   "lean": 2,
+   "name": "The possessed town",
+   "hosts": [
+    "Demons",
+    "Cultists",
+    "Ensorcelled thralls",
+    "Inquisitors"
+   ],
+   "biome": "plains",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "settlement/devils",
+   "type": "Settlement",
+   "enemy": "Devils",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Demons"
+  },
+  {
+   "id": "settlement/dragon-throne",
+   "type": "Settlement",
+   "enemy": "Dragon Throne",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "settlement/dragons",
+   "type": "Settlement",
+   "enemy": "Dragons",
+   "status": "existing",
+   "lean": 1,
+   "name": "The burned town",
+   "hosts": [
+    "Dragons",
+    "Bandits",
+    "Beasts",
+    "Cultists",
+    "Soldiers"
+   ],
+   "biome": "plains",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "settlement/eastern-empire",
+   "type": "Settlement",
+   "enemy": "Eastern Empire",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "settlement/eldritch",
+   "type": "Settlement",
+   "enemy": "Eldritch",
+   "status": "existing",
+   "lean": 1,
+   "name": "The fishing village",
+   "hosts": [
+    "Eldritch",
+    "Cultists",
+    "Ensorcelled thralls",
+    "Mermen",
+    "Ghosts"
+   ],
+   "biome": "waterside",
+   "rooms": 13,
+   "curios": 13
+  },
+  {
+   "id": "settlement/elven-woods",
+   "type": "Settlement",
+   "enemy": "Elven Woods",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Tribesmen"
+  },
+  {
+   "id": "settlement/ensorcelled-thralls",
+   "type": "Settlement",
+   "enemy": "Ensorcelled thralls",
+   "status": "existing",
+   "lean": 3,
+   "name": "The smiling town",
+   "hosts": [
+    "Ensorcelled thralls",
+    "Cultists",
+    "Constructs",
+    "Eldritch"
+   ],
+   "biome": "riverlands",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "settlement/gargoyles",
+   "type": "Settlement",
+   "enemy": "Gargoyles",
+   "status": "existing",
+   "lean": 2,
+   "name": "The rooftops",
+   "hosts": [
+    "Gargoyles",
+    "Constructs",
+    "Bandits",
+    "Cultists",
+    "Ghosts"
+   ],
+   "biome": "plains",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "settlement/ghosts",
+   "type": "Settlement",
+   "enemy": "Ghosts",
+   "status": "existing",
+   "lean": 2,
+   "name": "The quiet village",
+   "hosts": [
+    "Ghosts",
+    "Cultists",
+    "Ensorcelled thralls",
+    "Vampires"
+   ],
+   "biome": "hills",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "settlement/golems",
+   "type": "Settlement",
+   "enemy": "Golems",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Gargoyles"
+  },
+  {
+   "id": "settlement/greenskins",
+   "type": "Settlement",
+   "enemy": "Greenskins",
+   "status": "existing",
+   "lean": 2,
+   "name": "The raided village",
+   "hosts": [
+    "Greenskins",
+    "Bandits",
+    "Beasts",
+    "Tribesmen",
+    "Soldiers"
+   ],
+   "biome": "riverlands",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "settlement/inquisitors",
+   "type": "Settlement",
+   "enemy": "Inquisitors",
+   "status": "existing",
+   "lean": 3,
+   "name": "The town on trial",
+   "hosts": [
+    "Inquisitors",
+    "Soldiers",
+    "Cultists",
+    "Bandits",
+    "Vampires"
+   ],
+   "biome": "riverlands",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "settlement/insects",
+   "type": "Settlement",
+   "enemy": "Insects",
+   "status": "existing",
+   "lean": 1,
+   "name": "The hive village",
+   "hosts": [
+    "Insects",
+    "Plants",
+    "Beasts",
+    "Cultists"
+   ],
+   "biome": "riverlands",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "settlement/mermen",
+   "type": "Settlement",
+   "enemy": "Mermen",
+   "status": "existing",
+   "lean": 2,
+   "name": "The harbour town",
+   "hosts": [
+    "Mermen",
+    "Bandits",
+    "Ghosts",
+    "Cultists",
+    "Eldritch"
+   ],
+   "biome": "waterside",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "settlement/northern-jarldom",
+   "type": "Settlement",
+   "enemy": "Northern Jarldom",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "settlement/orc-horde",
+   "type": "Settlement",
+   "enemy": "Orc Horde",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Greenskins"
+  },
+  {
+   "id": "settlement/plants",
+   "type": "Settlement",
+   "enemy": "Plants",
+   "status": "existing",
+   "lean": 1,
+   "name": "The wild orchard",
+   "hosts": [
+    "Plants",
+    "Insects",
+    "Spirits",
+    "Beasts"
+   ],
+   "biome": "riverlands",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "settlement/skeletons",
+   "type": "Settlement",
+   "enemy": "Skeletons",
+   "status": "existing",
+   "lean": 1,
+   "name": "The open churchyard",
+   "hosts": [
+    "Skeletons",
+    "Ghosts",
+    "Cultists",
+    "Vampires",
+    "Ensorcelled thralls"
+   ],
+   "biome": "plains",
+   "rooms": 13,
+   "curios": 13
+  },
+  {
+   "id": "settlement/slavers",
+   "type": "Settlement",
+   "enemy": "Slavers",
+   "status": "existing",
+   "lean": 2,
+   "name": "The emptied village",
+   "hosts": [
+    "Slavers",
+    "Bandits",
+    "Soldiers",
+    "Beasts"
+   ],
+   "biome": "riverlands",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "settlement/slimes",
+   "type": "Settlement",
+   "enemy": "Slimes",
+   "status": "existing",
+   "lean": 1,
+   "name": "The spill town",
+   "hosts": [
+    "Slimes",
+    "Constructs",
+    "Cultists",
+    "Bandits"
+   ],
+   "biome": "riverlands",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "settlement/soldiers",
+   "type": "Settlement",
+   "enemy": "Soldiers",
+   "status": "existing",
+   "lean": 3,
+   "name": "The occupied town",
+   "hosts": [
+    "Soldiers",
+    "Bandits",
+    "Inquisitors",
+    "Cultists",
+    "Ensorcelled thralls"
+   ],
+   "biome": "plains",
+   "rooms": 14,
+   "curios": 14
+  },
+  {
+   "id": "settlement/southern-isles",
+   "type": "Settlement",
+   "enemy": "Southern Isles",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Bandits"
+  },
+  {
+   "id": "settlement/spirits",
+   "type": "Settlement",
+   "enemy": "Spirits",
+   "status": "existing",
+   "lean": 1,
+   "name": "The festival village",
+   "hosts": [
+    "Spirits",
+    "Cultists",
+    "Tribesmen",
+    "Bandits",
+    "Beasts"
+   ],
+   "biome": "riverlands",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "settlement/tribesmen",
+   "type": "Settlement",
+   "enemy": "Tribesmen",
+   "status": "existing",
+   "lean": 1,
+   "name": "The frontier post",
+   "hosts": [
+    "Tribesmen",
+    "Bandits",
+    "Beasts",
+    "Spirits"
+   ],
+   "biome": "plains",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "settlement/unknown",
+   "type": "Settlement",
+   "enemy": "Unknown",
+   "status": "existing",
+   "lean": 1,
+   "name": "The empty village",
+   "hosts": [
+    "Unknown",
+    "Ghosts",
+    "Ensorcelled thralls",
+    "Cultists",
+    "Bandits"
+   ],
+   "biome": "riverlands",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "settlement/vampires",
+   "type": "Settlement",
+   "enemy": "Vampires",
+   "status": "existing",
+   "lean": 2,
+   "name": "The shuttered town",
+   "hosts": [
+    "Vampires",
+    "Inquisitors",
+    "Ghosts",
+    "Beasts",
+    "Ensorcelled thralls"
+   ],
+   "biome": "taiga",
+   "rooms": 14,
+   "curios": 14
+  },
+  {
+   "id": "settlement/western-kingdom",
+   "type": "Settlement",
+   "enemy": "Western Kingdom",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "settlement/wolfkin-tribes",
+   "type": "Settlement",
+   "enemy": "Wolfkin Tribes",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Tribesmen"
+  },
+  {
+   "id": "settlement/zombies",
+   "type": "Settlement",
+   "enemy": "Zombies",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Skeletons"
+  },
+  {
+   "id": "stronghold/bandits",
+   "type": "Stronghold",
+   "enemy": "Bandits",
+   "status": "existing",
+   "lean": 2,
+   "name": "The outlaw fort",
+   "hosts": [
+    "Bandits",
+    "Greenskins",
+    "Soldiers",
+    "Tribesmen"
+   ],
+   "biome": "hills",
+   "rooms": 13,
+   "curios": 13
+  },
+  {
+   "id": "stronghold/beasts",
+   "type": "Stronghold",
+   "enemy": "Beasts",
+   "status": "existing",
+   "lean": 1,
+   "name": "The broken menagerie",
+   "hosts": [
+    "Beasts",
+    "Bandits",
+    "Greenskins",
+    "Tribesmen",
+    "Dragons"
+   ],
+   "biome": "forest",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "stronghold/catfolk-bazaar",
+   "type": "Stronghold",
+   "enemy": "Catfolk Bazaar",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Bandits"
+  },
+  {
+   "id": "stronghold/celestials",
+   "type": "Stronghold",
+   "enemy": "Celestials",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Inquisitors"
+  },
+  {
+   "id": "stronghold/constructs",
+   "type": "Stronghold",
+   "enemy": "Constructs",
+   "status": "existing",
+   "lean": 2,
+   "name": "The turret fort",
+   "hosts": [
+    "Constructs",
+    "Soldiers",
+    "Bandits",
+    "Cultists"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "stronghold/cultists",
+   "type": "Stronghold",
+   "enemy": "Cultists",
+   "status": "existing",
+   "lean": 1,
+   "name": "The patron's manor",
+   "hosts": [
+    "Cultists",
+    "Ensorcelled thralls",
+    "Vampires",
+    "Inquisitors"
+   ],
+   "biome": "riverlands",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "stronghold/demons",
+   "type": "Stronghold",
+   "enemy": "Demons",
+   "status": "existing",
+   "lean": 2,
+   "name": "The black iron keep",
+   "hosts": [
+    "Demons",
+    "Cultists",
+    "Constructs",
+    "Ensorcelled thralls",
+    "Skeletons"
+   ],
+   "biome": "volcanic",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "stronghold/devils",
+   "type": "Stronghold",
+   "enemy": "Devils",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Demons"
+  },
+  {
+   "id": "stronghold/dragon-throne",
+   "type": "Stronghold",
+   "enemy": "Dragon Throne",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "stronghold/dragons",
+   "type": "Stronghold",
+   "enemy": "Dragons",
+   "status": "existing",
+   "lean": 2,
+   "name": "The roosted castle",
+   "hosts": [
+    "Dragons",
+    "Cultists",
+    "Bandits",
+    "Greenskins",
+    "Demons"
+   ],
+   "biome": "mountains",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "stronghold/eastern-empire",
+   "type": "Stronghold",
+   "enemy": "Eastern Empire",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "stronghold/eldritch",
+   "type": "Stronghold",
+   "enemy": "Eldritch",
+   "status": "existing",
+   "lean": 1,
+   "name": "The asylum keep",
+   "hosts": [
+    "Eldritch",
+    "Cultists",
+    "Ghosts",
+    "Ensorcelled thralls",
+    "Vampires"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "stronghold/elven-woods",
+   "type": "Stronghold",
+   "enemy": "Elven Woods",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Tribesmen"
+  },
+  {
+   "id": "stronghold/ensorcelled-thralls",
+   "type": "Stronghold",
+   "enemy": "Ensorcelled thralls",
+   "status": "existing",
+   "lean": 2,
+   "name": "The puppet castle",
+   "hosts": [
+    "Ensorcelled thralls",
+    "Constructs",
+    "Skeletons",
+    "Soldiers"
+   ],
+   "biome": "hills",
+   "rooms": 13,
+   "curios": 13
+  },
+  {
+   "id": "stronghold/gargoyles",
+   "type": "Stronghold",
+   "enemy": "Gargoyles",
+   "status": "existing",
+   "lean": 3,
+   "name": "The watchtower",
+   "hosts": [
+    "Gargoyles",
+    "Soldiers",
+    "Bandits",
+    "Dragons",
+    "Inquisitors"
+   ],
+   "biome": "mountains",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "stronghold/ghosts",
+   "type": "Stronghold",
+   "enemy": "Ghosts",
+   "status": "existing",
+   "lean": 2,
+   "name": "The feast hall",
+   "hosts": [
+    "Ghosts",
+    "Vampires",
+    "Ensorcelled thralls",
+    "Cultists",
+    "Skeletons"
+   ],
+   "biome": "taiga",
+   "rooms": 13,
+   "curios": 13
+  },
+  {
+   "id": "stronghold/golems",
+   "type": "Stronghold",
+   "enemy": "Golems",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Gargoyles"
+  },
+  {
+   "id": "stronghold/greenskins",
+   "type": "Stronghold",
+   "enemy": "Greenskins",
+   "status": "existing",
+   "lean": 2,
+   "name": "The captured fort",
+   "hosts": [
+    "Greenskins",
+    "Bandits",
+    "Tribesmen",
+    "Beasts"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "stronghold/inquisitors",
+   "type": "Stronghold",
+   "enemy": "Inquisitors",
+   "status": "existing",
+   "lean": 2,
+   "name": "The chapter house",
+   "hosts": [
+    "Inquisitors",
+    "Soldiers",
+    "Cultists",
+    "Demons"
+   ],
+   "biome": "plains",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "stronghold/insects",
+   "type": "Stronghold",
+   "enemy": "Insects",
+   "status": "existing",
+   "lean": 1,
+   "name": "The hollowed fort",
+   "hosts": [
+    "Insects",
+    "Bandits",
+    "Skeletons",
+    "Slimes",
+    "Beasts"
+   ],
+   "biome": "savanna",
+   "rooms": 13,
+   "curios": 13
+  },
+  {
+   "id": "stronghold/mermen",
+   "type": "Stronghold",
+   "enemy": "Mermen",
+   "status": "existing",
+   "lean": 1,
+   "name": "The sea fort",
+   "hosts": [
+    "Mermen",
+    "Ghosts",
+    "Skeletons",
+    "Bandits",
+    "Soldiers"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "stronghold/northern-jarldom",
+   "type": "Stronghold",
+   "enemy": "Northern Jarldom",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "stronghold/orc-horde",
+   "type": "Stronghold",
+   "enemy": "Orc Horde",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Greenskins"
+  },
+  {
+   "id": "stronghold/plants",
+   "type": "Stronghold",
+   "enemy": "Plants",
+   "status": "existing",
+   "lean": 1,
+   "name": "The thorn castle",
+   "hosts": [
+    "Plants",
+    "Spirits",
+    "Insects",
+    "Beasts",
+    "Slimes"
+   ],
+   "biome": "forest",
+   "rooms": 13,
+   "curios": 13
+  },
+  {
+   "id": "stronghold/skeletons",
+   "type": "Stronghold",
+   "enemy": "Skeletons",
+   "status": "existing",
+   "lean": 2,
+   "name": "The fallen keep",
+   "hosts": [
+    "Skeletons",
+    "Ghosts",
+    "Vampires",
+    "Cultists",
+    "Bandits"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "stronghold/slavers",
+   "type": "Stronghold",
+   "enemy": "Slavers",
+   "status": "existing",
+   "lean": 3,
+   "name": "The thrall prison",
+   "hosts": [
+    "Slavers",
+    "Soldiers",
+    "Bandits",
+    "Ensorcelled thralls"
+   ],
+   "biome": "marsh",
+   "rooms": 13,
+   "curios": 14
+  },
+  {
+   "id": "stronghold/slimes",
+   "type": "Stronghold",
+   "enemy": "Slimes",
+   "status": "existing",
+   "lean": 1,
+   "name": "The moat and drains",
+   "hosts": [
+    "Slimes",
+    "Bandits",
+    "Mermen",
+    "Insects",
+    "Beasts"
+   ],
+   "biome": "riverlands",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "stronghold/soldiers",
+   "type": "Stronghold",
+   "enemy": "Soldiers",
+   "status": "existing",
+   "lean": 3,
+   "name": "The fort",
+   "hosts": [
+    "Soldiers",
+    "Bandits",
+    "Greenskins",
+    "Inquisitors"
+   ],
+   "biome": "plains",
+   "rooms": 14,
+   "curios": 14
+  },
+  {
+   "id": "stronghold/southern-isles",
+   "type": "Stronghold",
+   "enemy": "Southern Isles",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Bandits"
+  },
+  {
+   "id": "stronghold/spirits",
+   "type": "Stronghold",
+   "enemy": "Spirits",
+   "status": "existing",
+   "lean": 1,
+   "name": "The ancestral hillfort",
+   "hosts": [
+    "Spirits",
+    "Ghosts",
+    "Tribesmen",
+    "Beasts",
+    "Skeletons"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "stronghold/tribesmen",
+   "type": "Stronghold",
+   "enemy": "Tribesmen",
+   "status": "existing",
+   "lean": 1,
+   "name": "The hillfort",
+   "hosts": [
+    "Tribesmen",
+    "Bandits",
+    "Beasts",
+    "Spirits"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "stronghold/unknown",
+   "type": "Stronghold",
+   "enemy": "Unknown",
+   "status": "existing",
+   "lean": 1,
+   "name": "The abandoned fort",
+   "hosts": [
+    "Unknown",
+    "Soldiers",
+    "Bandits",
+    "Beasts",
+    "Ghosts"
+   ],
+   "biome": "hills",
+   "rooms": 13,
+   "curios": 13
+  },
+  {
+   "id": "stronghold/vampires",
+   "type": "Stronghold",
+   "enemy": "Vampires",
+   "status": "existing",
+   "lean": 3,
+   "name": "The dark castle",
+   "hosts": [
+    "Vampires",
+    "Skeletons",
+    "Ensorcelled thralls",
+    "Ghosts",
+    "Beasts"
+   ],
+   "biome": "mountains",
+   "rooms": 14,
+   "curios": 14
+  },
+  {
+   "id": "stronghold/western-kingdom",
+   "type": "Stronghold",
+   "enemy": "Western Kingdom",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "stronghold/wolfkin-tribes",
+   "type": "Stronghold",
+   "enemy": "Wolfkin Tribes",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Tribesmen"
+  },
+  {
+   "id": "stronghold/zombies",
+   "type": "Stronghold",
+   "enemy": "Zombies",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Skeletons"
+  },
+  {
+   "id": "sanctum/bandits",
+   "type": "Sanctum",
+   "enemy": "Bandits",
+   "status": "existing",
+   "lean": 1,
+   "name": "The robbed crypt",
+   "hosts": [
+    "Bandits",
+    "Skeletons",
+    "Ghosts",
+    "Cultists"
+   ],
+   "biome": "desert",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "sanctum/beasts",
+   "type": "Sanctum",
+   "enemy": "Beasts",
+   "status": "existing",
+   "lean": 1,
+   "name": "The beast idol",
+   "hosts": [
+    "Beasts",
+    "Tribesmen",
+    "Spirits",
+    "Cultists"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "sanctum/catfolk-bazaar",
+   "type": "Sanctum",
+   "enemy": "Catfolk Bazaar",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Bandits"
+  },
+  {
+   "id": "sanctum/celestials",
+   "type": "Sanctum",
+   "enemy": "Celestials",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Inquisitors"
+  },
+  {
+   "id": "sanctum/constructs",
+   "type": "Sanctum",
+   "enemy": "Constructs",
+   "status": "existing",
+   "lean": 2,
+   "name": "The artificer's tower",
+   "hosts": [
+    "Constructs",
+    "Gargoyles",
+    "Ensorcelled thralls"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "sanctum/cultists",
+   "type": "Sanctum",
+   "enemy": "Cultists",
+   "status": "existing",
+   "lean": 3,
+   "name": "The hijacked cathedral",
+   "hosts": [
+    "Cultists",
+    "Ensorcelled thralls",
+    "Inquisitors",
+    "Demons",
+    "Gargoyles"
+   ],
+   "biome": "plains",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "sanctum/demons",
+   "type": "Sanctum",
+   "enemy": "Demons",
+   "status": "existing",
+   "lean": 3,
+   "name": "The summoning temple",
+   "hosts": [
+    "Demons",
+    "Cultists",
+    "Ghosts",
+    "Gargoyles"
+   ],
+   "biome": "volcanic",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "sanctum/devils",
+   "type": "Sanctum",
+   "enemy": "Devils",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Demons"
+  },
+  {
+   "id": "sanctum/dragon-throne",
+   "type": "Sanctum",
+   "enemy": "Dragon Throne",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "sanctum/dragons",
+   "type": "Sanctum",
+   "enemy": "Dragons",
+   "status": "existing",
+   "lean": 1,
+   "name": "The dragon idol",
+   "hosts": [
+    "Dragons",
+    "Cultists",
+    "Gargoyles",
+    "Bandits",
+    "Constructs"
+   ],
+   "biome": "volcanic",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "sanctum/eastern-empire",
+   "type": "Sanctum",
+   "enemy": "Eastern Empire",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "sanctum/eldritch",
+   "type": "Sanctum",
+   "enemy": "Eldritch",
+   "status": "existing",
+   "lean": 2,
+   "name": "The forbidden library",
+   "hosts": [
+    "Eldritch",
+    "Cultists",
+    "Ensorcelled thralls",
+    "Ghosts",
+    "Gargoyles"
+   ],
+   "biome": "marsh",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "sanctum/elven-woods",
+   "type": "Sanctum",
+   "enemy": "Elven Woods",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Tribesmen"
+  },
+  {
+   "id": "sanctum/ensorcelled-thralls",
+   "type": "Sanctum",
+   "enemy": "Ensorcelled thralls",
+   "status": "existing",
+   "lean": 2,
+   "name": "The mesmerist's temple",
+   "hosts": [
+    "Ensorcelled thralls",
+    "Cultists",
+    "Eldritch",
+    "Inquisitors"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "sanctum/gargoyles",
+   "type": "Sanctum",
+   "enemy": "Gargoyles",
+   "status": "existing",
+   "lean": 3,
+   "name": "The cathedral spires",
+   "hosts": [
+    "Gargoyles",
+    "Constructs",
+    "Ghosts",
+    "Cultists",
+    "Inquisitors"
+   ],
+   "biome": "plains",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "sanctum/ghosts",
+   "type": "Sanctum",
+   "enemy": "Ghosts",
+   "status": "existing",
+   "lean": 3,
+   "name": "The empty abbey",
+   "hosts": [
+    "Ghosts",
+    "Skeletons",
+    "Cultists",
+    "Vampires",
+    "Inquisitors"
+   ],
+   "biome": "taiga",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "sanctum/golems",
+   "type": "Sanctum",
+   "enemy": "Golems",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Gargoyles"
+  },
+  {
+   "id": "sanctum/greenskins",
+   "type": "Sanctum",
+   "enemy": "Greenskins",
+   "status": "existing",
+   "lean": 1,
+   "name": "The looted temple",
+   "hosts": [
+    "Greenskins",
+    "Cultists",
+    "Bandits",
+    "Tribesmen",
+    "Beasts"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "sanctum/inquisitors",
+   "type": "Sanctum",
+   "enemy": "Inquisitors",
+   "status": "existing",
+   "lean": 3,
+   "name": "The white cathedral",
+   "hosts": [
+    "Inquisitors",
+    "Soldiers",
+    "Cultists",
+    "Bandits"
+   ],
+   "biome": "plains",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "sanctum/insects",
+   "type": "Sanctum",
+   "enemy": "Insects",
+   "status": "existing",
+   "lean": 1,
+   "name": "The swarmed temple",
+   "hosts": [
+    "Insects",
+    "Cultists",
+    "Skeletons",
+    "Ghosts",
+    "Plants"
+   ],
+   "biome": "jungle",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "sanctum/mermen",
+   "type": "Sanctum",
+   "enemy": "Mermen",
+   "status": "existing",
+   "lean": 1,
+   "name": "The drowned temple",
+   "hosts": [
+    "Mermen",
+    "Ghosts",
+    "Spirits",
+    "Cultists",
+    "Eldritch"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "sanctum/northern-jarldom",
+   "type": "Sanctum",
+   "enemy": "Northern Jarldom",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "sanctum/orc-horde",
+   "type": "Sanctum",
+   "enemy": "Orc Horde",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Greenskins"
+  },
+  {
+   "id": "sanctum/plants",
+   "type": "Sanctum",
+   "enemy": "Plants",
+   "status": "existing",
+   "lean": 1,
+   "name": "The glasshouse",
+   "hosts": [
+    "Plants",
+    "Spirits",
+    "Insects",
+    "Slimes",
+    "Cultists"
+   ],
+   "biome": "jungle",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "sanctum/skeletons",
+   "type": "Sanctum",
+   "enemy": "Skeletons",
+   "status": "existing",
+   "lean": 3,
+   "name": "The crypt",
+   "hosts": [
+    "Skeletons",
+    "Ghosts",
+    "Cultists",
+    "Vampires",
+    "Ensorcelled thralls"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "sanctum/slavers",
+   "type": "Sanctum",
+   "enemy": "Slavers",
+   "status": "existing",
+   "lean": 1,
+   "name": "The taken temple",
+   "hosts": [
+    "Slavers",
+    "Cultists",
+    "Inquisitors",
+    "Bandits",
+    "Gargoyles"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 15
+  },
+  {
+   "id": "sanctum/slimes",
+   "type": "Sanctum",
+   "enemy": "Slimes",
+   "status": "existing",
+   "lean": 1,
+   "name": "The broken laboratory",
+   "hosts": [
+    "Slimes",
+    "Constructs",
+    "Cultists",
+    "Ensorcelled thralls",
+    "Eldritch"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "sanctum/soldiers",
+   "type": "Sanctum",
+   "enemy": "Soldiers",
+   "status": "existing",
+   "lean": 1,
+   "name": "The garrisoned abbey",
+   "hosts": [
+    "Soldiers",
+    "Bandits",
+    "Inquisitors",
+    "Skeletons"
+   ],
+   "biome": "riverlands",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "sanctum/southern-isles",
+   "type": "Sanctum",
+   "enemy": "Southern Isles",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Bandits"
+  },
+  {
+   "id": "sanctum/spirits",
+   "type": "Sanctum",
+   "enemy": "Spirits",
+   "status": "existing",
+   "lean": 2,
+   "name": "The bell temple",
+   "hosts": [
+    "Spirits",
+    "Ghosts",
+    "Tribesmen",
+    "Plants",
+    "Gargoyles"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "sanctum/tribesmen",
+   "type": "Sanctum",
+   "enemy": "Tribesmen",
+   "status": "existing",
+   "lean": 1,
+   "name": "The ancestor mound",
+   "hosts": [
+    "Tribesmen",
+    "Spirits",
+    "Ghosts",
+    "Beasts",
+    "Bandits"
+   ],
+   "biome": "savanna",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "sanctum/unknown",
+   "type": "Sanctum",
+   "enemy": "Unknown",
+   "status": "existing",
+   "lean": 1,
+   "name": "The empty chapel",
+   "hosts": [
+    "Unknown",
+    "Vampires",
+    "Ghosts",
+    "Beasts",
+    "Cultists"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "sanctum/vampires",
+   "type": "Sanctum",
+   "enemy": "Vampires",
+   "status": "existing",
+   "lean": 2,
+   "name": "The desecrated cathedral",
+   "hosts": [
+    "Vampires",
+    "Ghosts",
+    "Cultists",
+    "Ensorcelled thralls",
+    "Gargoyles"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "sanctum/western-kingdom",
+   "type": "Sanctum",
+   "enemy": "Western Kingdom",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "sanctum/wolfkin-tribes",
+   "type": "Sanctum",
+   "enemy": "Wolfkin Tribes",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Tribesmen"
+  },
+  {
+   "id": "sanctum/zombies",
+   "type": "Sanctum",
+   "enemy": "Zombies",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Skeletons"
+  },
+  {
+   "id": "otherworld/bandits",
+   "type": "Otherworld",
+   "enemy": "Bandits",
+   "status": "existing",
+   "lean": 1,
+   "name": "The stolen market",
+   "hosts": [
+    "Bandits",
+    "Greenskins",
+    "Cultists",
+    "Ensorcelled thralls",
+    "Beasts"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "otherworld/beasts",
+   "type": "Otherworld",
+   "enemy": "Beasts",
+   "status": "existing",
+   "lean": 2,
+   "name": "The primal wilds",
+   "hosts": [
+    "Beasts",
+    "Tribesmen",
+    "Greenskins",
+    "Dragons",
+    "Bandits"
+   ],
+   "biome": "savanna",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "otherworld/catfolk-bazaar",
+   "type": "Otherworld",
+   "enemy": "Catfolk Bazaar",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Bandits"
+  },
+  {
+   "id": "otherworld/celestials",
+   "type": "Otherworld",
+   "enemy": "Celestials",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Inquisitors"
+  },
+  {
+   "id": "otherworld/constructs",
+   "type": "Otherworld",
+   "enemy": "Constructs",
+   "status": "existing",
+   "lean": 1,
+   "name": "The great clock",
+   "hosts": [
+    "Constructs",
+    "Ensorcelled thralls",
+    "Gargoyles",
+    "Soldiers"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "otherworld/cultists",
+   "type": "Otherworld",
+   "enemy": "Cultists",
+   "status": "existing",
+   "lean": 2,
+   "name": "The dreaming god",
+   "hosts": [
+    "Cultists",
+    "Eldritch",
+    "Ensorcelled thralls",
+    "Ghosts"
+   ],
+   "biome": "mountains",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "otherworld/demons",
+   "type": "Otherworld",
+   "enemy": "Demons",
+   "status": "existing",
+   "lean": 3,
+   "name": "The Abyss",
+   "hosts": [
+    "Demons",
+    "Cultists",
+    "Dragons",
+    "Ghosts",
+    "Ensorcelled thralls"
+   ],
+   "biome": "volcanic",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "otherworld/devils",
+   "type": "Otherworld",
+   "enemy": "Devils",
+   "status": "draft",
+   "lean": 3,
+   "fallback": "Demons"
+  },
+  {
+   "id": "otherworld/dragon-throne",
+   "type": "Otherworld",
+   "enemy": "Dragon Throne",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "otherworld/dragons",
+   "type": "Otherworld",
+   "enemy": "Dragons",
+   "status": "existing",
+   "lean": 1,
+   "name": "The sky isles",
+   "hosts": [
+    "Dragons",
+    "Greenskins",
+    "Gargoyles",
+    "Spirits",
+    "Bandits"
+   ],
+   "biome": "mountains",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "otherworld/eastern-empire",
+   "type": "Otherworld",
+   "enemy": "Eastern Empire",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "otherworld/eldritch",
+   "type": "Otherworld",
+   "enemy": "Eldritch",
+   "status": "existing",
+   "lean": 3,
+   "name": "Beyond the stars",
+   "hosts": [
+    "Eldritch",
+    "Cultists",
+    "Ensorcelled thralls",
+    "Ghosts"
+   ],
+   "biome": "tundra",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "otherworld/elven-woods",
+   "type": "Otherworld",
+   "enemy": "Elven Woods",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Tribesmen"
+  },
+  {
+   "id": "otherworld/ensorcelled-thralls",
+   "type": "Otherworld",
+   "enemy": "Ensorcelled thralls",
+   "status": "existing",
+   "lean": 2,
+   "name": "The puppet stage",
+   "hosts": [
+    "Ensorcelled thralls",
+    "Cultists",
+    "Constructs",
+    "Ghosts"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "otherworld/gargoyles",
+   "type": "Otherworld",
+   "enemy": "Gargoyles",
+   "status": "existing",
+   "lean": 2,
+   "name": "The petrified realm",
+   "hosts": [
+    "Gargoyles",
+    "Spirits",
+    "Cultists",
+    "Eldritch",
+    "Ensorcelled thralls"
+   ],
+   "biome": "hills",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "otherworld/ghosts",
+   "type": "Otherworld",
+   "enemy": "Ghosts",
+   "status": "existing",
+   "lean": 3,
+   "name": "The Veil",
+   "hosts": [
+    "Ghosts",
+    "Spirits",
+    "Vampires",
+    "Ensorcelled thralls"
+   ],
+   "biome": "tundra",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "otherworld/golems",
+   "type": "Otherworld",
+   "enemy": "Golems",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Gargoyles"
+  },
+  {
+   "id": "otherworld/greenskins",
+   "type": "Otherworld",
+   "enemy": "Greenskins",
+   "status": "existing",
+   "lean": 1,
+   "name": "The mushroom wild",
+   "hosts": [
+    "Greenskins",
+    "Plants",
+    "Insects",
+    "Spirits"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "otherworld/inquisitors",
+   "type": "Otherworld",
+   "enemy": "Inquisitors",
+   "status": "existing",
+   "lean": 1,
+   "name": "The white heaven",
+   "hosts": [
+    "Inquisitors",
+    "Soldiers",
+    "Cultists",
+    "Gargoyles"
+   ],
+   "biome": "mountains",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "otherworld/insects",
+   "type": "Otherworld",
+   "enemy": "Insects",
+   "status": "existing",
+   "lean": 2,
+   "name": "The hive world",
+   "hosts": [
+    "Insects",
+    "Plants",
+    "Slimes",
+    "Beasts"
+   ],
+   "biome": "jungle",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "otherworld/mermen",
+   "type": "Otherworld",
+   "enemy": "Mermen",
+   "status": "existing",
+   "lean": 1,
+   "name": "The deep",
+   "hosts": [
+    "Mermen",
+    "Ghosts",
+    "Skeletons",
+    "Eldritch",
+    "Spirits"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "otherworld/northern-jarldom",
+   "type": "Otherworld",
+   "enemy": "Northern Jarldom",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "otherworld/orc-horde",
+   "type": "Otherworld",
+   "enemy": "Orc Horde",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Greenskins"
+  },
+  {
+   "id": "otherworld/plants",
+   "type": "Otherworld",
+   "enemy": "Plants",
+   "status": "existing",
+   "lean": 3,
+   "name": "The fey garden",
+   "hosts": [
+    "Plants",
+    "Spirits",
+    "Insects",
+    "Ensorcelled thralls"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "otherworld/skeletons",
+   "type": "Otherworld",
+   "enemy": "Skeletons",
+   "status": "existing",
+   "lean": 2,
+   "name": "The grey shore",
+   "hosts": [
+    "Skeletons",
+    "Ghosts",
+    "Cultists",
+    "Spirits",
+    "Mermen"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "otherworld/slavers",
+   "type": "Otherworld",
+   "enemy": "Slavers",
+   "status": "existing",
+   "lean": 1,
+   "name": "The demon bazaar",
+   "hosts": [
+    "Slavers",
+    "Demons",
+    "Cultists",
+    "Bandits",
+    "Ensorcelled thralls"
+   ],
+   "biome": "desert",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "otherworld/slimes",
+   "type": "Otherworld",
+   "enemy": "Slimes",
+   "status": "existing",
+   "lean": 2,
+   "name": "The primordial sea",
+   "hosts": [
+    "Slimes",
+    "Mermen",
+    "Eldritch",
+    "Insects"
+   ],
+   "biome": "waterside",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "otherworld/soldiers",
+   "type": "Otherworld",
+   "enemy": "Soldiers",
+   "status": "existing",
+   "lean": 1,
+   "name": "The endless war",
+   "hosts": [
+    "Soldiers",
+    "Skeletons",
+    "Ghosts",
+    "Bandits",
+    "Ensorcelled thralls"
+   ],
+   "biome": "plains",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "otherworld/southern-isles",
+   "type": "Otherworld",
+   "enemy": "Southern Isles",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Bandits"
+  },
+  {
+   "id": "otherworld/spirits",
+   "type": "Otherworld",
+   "enemy": "Spirits",
+   "status": "existing",
+   "lean": 3,
+   "name": "The spirit tree",
+   "hosts": [
+    "Spirits",
+    "Plants",
+    "Beasts",
+    "Tribesmen",
+    "Ghosts"
+   ],
+   "biome": "forest",
+   "rooms": 12,
+   "curios": 14
+  },
+  {
+   "id": "otherworld/tribesmen",
+   "type": "Otherworld",
+   "enemy": "Tribesmen",
+   "status": "existing",
+   "lean": 1,
+   "name": "The ancestors' hunting grounds",
+   "hosts": [
+    "Tribesmen",
+    "Spirits",
+    "Beasts",
+    "Ghosts"
+   ],
+   "biome": "savanna",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "otherworld/unknown",
+   "type": "Otherworld",
+   "enemy": "Unknown",
+   "status": "existing",
+   "lean": 1,
+   "name": "The blank",
+   "hosts": [
+    "Unknown",
+    "Eldritch",
+    "Ghosts",
+    "Spirits"
+   ],
+   "biome": "plains",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "otherworld/vampires",
+   "type": "Otherworld",
+   "enemy": "Vampires",
+   "status": "existing",
+   "lean": 2,
+   "name": "The red-moon ballroom",
+   "hosts": [
+    "Vampires",
+    "Ensorcelled thralls",
+    "Ghosts",
+    "Inquisitors",
+    "Gargoyles"
+   ],
+   "biome": "mountains",
+   "rooms": 12,
+   "curios": 13
+  },
+  {
+   "id": "otherworld/western-kingdom",
+   "type": "Otherworld",
+   "enemy": "Western Kingdom",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Soldiers"
+  },
+  {
+   "id": "otherworld/wolfkin-tribes",
+   "type": "Otherworld",
+   "enemy": "Wolfkin Tribes",
+   "status": "draft",
+   "lean": 1,
+   "fallback": "Tribesmen"
+  },
+  {
+   "id": "otherworld/zombies",
+   "type": "Otherworld",
+   "enemy": "Zombies",
+   "status": "draft",
+   "lean": 2,
+   "fallback": "Skeletons"
+  }
+ ]
+}
