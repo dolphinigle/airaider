@@ -39,6 +39,8 @@ select{font:16px Inter,sans-serif;width:100%;padding:8px;border-radius:6px;borde
 .row{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr) 5.5em;gap:10px;align-items:center;font-size:14px}
 .bar{height:16px;border-radius:0 4px 4px 0;background:var(--s1);min-width:2px}
 .bar.a{background:var(--s2)}
+.stack{display:flex;height:22px;border-radius:4px;overflow:hidden;gap:2px;background:var(--panel)}
+.stack div{height:100%}
 .val{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .key{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--soft);margin-top:12px}
 .key i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
@@ -63,27 +65,28 @@ a{color:var(--s1)}
 
 <section class="band"><div class="wrap">
 <h1>AI Server</h1>
-<p class="lede">Keeping the server running costs about <b>$8 a month</b>, or about $24 if Hetzner's cheapest box can't be ordered. The real monthly cost is the <b>free AI allowance</b> given to each new player, and that size is yours to set. AI paid for with tokens covers its own cost (D-1217).</p>
+<p class="lede">Keeping the server running costs about <b>$8 a month</b>, or about $24 if Hetzner's cheapest box can't be ordered. That is the only monthly cost. The <b>free AI allowance</b> comes with each copy, so the game's price pays for it (point 895). AI bought with tokens covers its own cost (D-1217).</p>
 <div class="figs">
  <div class="fig1"><b>≈ $8</b><span>a month to keep it running (cheapest box)</span></div>
  <div class="fig1"><b>≈ $24</b><span>a month if that box can't be ordered</span></div>
- <div class="fig1"><b>$0</b><span>for Steam login, Steam payments and moderation</span></div>
+ <div class="fig1"><b id="fk"></b><span>kept per US copy after Steam and the allowance (sample price)</span></div>
  <div class="fig1"><b>$3 / $1.83</b><span>kept from each $10 of tokens, US / EU (D-1217)</span></div>
 </div>
 
 <div class="calc">
  <div class="panel">
-  <div class="ctl"><label for="np">New players a month <output id="npo"></output></label><input id="np" type="range" min="0" max="20000" step="250" value="2000"></div>
+  <div class="ctl"><label for="np">Game price <output id="npo"></output></label><input id="np" type="range" min="5" max="30" step="1" value="15"></div>
   <div class="ctl"><label for="al">Free allowance per new player <output id="alo"></output></label><input id="al" type="range" min="0" max="2" step="0.05" value="0.5"></div>
   <div class="ctl"><label for="bx">Server box</label>
    <select id="bx"><option value="7">Hetzner CX23, 2 vCPU 4 GB (≈ $7)</option><option value="23">Hetzner CPX22, 2 vCPU 4 GB (≈ $23)</option><option value="46">Two CPX22 boxes (≈ $46)</option></select></div>
-  <p class="note">The player counts and the $0.50 allowance are sample numbers, not decisions. At $0.50 a player gets about 9 merc redraws ($0.055 each, D-1215) or about 200 text calls ($0.0015–0.003 each, E-0428).</p>
+  <p class="note">The $15 price and the $0.50 allowance are sample numbers, not decisions (grand plan item 6). EU prices include VAT, taken here as 20%, the same method as D-1217. At $0.50 a player gets about 9 merc redraws ($0.055 each, D-1215) or about 200 text calls ($0.0015–0.003 each, E-0428).</p>
  </div>
  <div class="panel">
-  <div class="note">Monthly bill</div>
+  <div class="note">One copy sold, split up</div>
   <div class="total" id="tot"></div>
   <div class="rows" id="rows"></div>
-  <div class="key"><span><i style="background:var(--s1)"></i>Hosting</span><span><i style="background:var(--s2)"></i>Free allowance</span></div>
+  <div class="key"><span><i style="background:var(--s1)"></i>Kept</span><span><i style="background:var(--s2)"></i>Free allowance</span><span><i style="background:var(--rule)"></i>Steam's 30% and VAT</span></div>
+  <p class="note" style="margin-top:12px">Monthly hosting, paid from all sales together: <b id="host"></b>.</p>
  </div>
 </div>
 </div></section>
@@ -102,7 +105,7 @@ a{color:var(--s1)}
 <tr><td>Moderation</td><td>OpenAI omni-moderation</td><td class="n">$0</td><td>Free for inputs to and outputs of OpenAI calls, with rate limits.</td></tr>
 <tr><td>Steam login and payments</td><td>Steam Web API (AuthenticateUserTicket, ISteamMicroTxn)</td><td class="n">$0</td><td>No fee for the calls. Valve's 30% comes out of each sale and is already counted in D-1217. Steam Direct's one-off $100 is not monthly.</td></tr>
 <tr><td><b>Total, fixed</b></td><td></td><td class="n"><b>≈ $8</b></td><td>About $24 on CPX22. The box mostly waits on OpenAI; the CPU work is cutting image sheets. A load test before launch sets when a second box is needed (Claude's estimate: not at launch).</td></tr>
-<tr><td>Free allowance</td><td>Given once to each new player</td><td class="n">players × $</td><td>The only line that grows with players. Its size is open on the grand plan (item 6).</td></tr>
+<tr><td>Free allowance</td><td>Comes with each copy, used once</td><td class="n">not monthly</td><td>Paid for by the game's price (point 895); the calculator shows its share of one copy. Its size is open (grand plan item 6). Leaks: a copy refunded after its allowance is spent, and Family Sharing. The server grants the allowance only to the owning SteamID (the Steam ticket says who owns the copy).</td></tr>
 <tr><td>Paid AI use</td><td>Bought with tokens</td><td class="n">self-funding</td><td>$10 of tokens buys about $4 of provider spend; about $3 (US) or $1.83 (EU) is left after Steam and VAT (D-1217). The OpenAI balance is prepaid: cash tied up in advance, not an extra cost.</td></tr>
 </tbody></table></div>
 </div></section>
@@ -172,7 +175,7 @@ a{color:var(--s1)}
 <div>
 <h2>Open, for the designer</h2>
 <ol>
-<li><b>How big the free allowance is</b> (grand plan item 6). It is the only cost that grows with players.</li>
+<li><b>The game's price and the free allowance</b> (grand plan item 6). The allowance is a share of each copy's price.</li>
 <li><b>Whether to store generated images.</b> Today they go straight to the player's save. Keeping 30 days' worth for reports would cost cents at launch.</li>
 <li><b>Refunds and failed calls</b> (D-1217): Claude suggests a failed call costs nothing.</li>
 <li><b>Spend caps</b> per player per day, against abuse and runaway bills.</li>
@@ -189,13 +192,17 @@ a{color:var(--s1)}
 const $=id=>document.getElementById(id);
 const money=v=>v>=100?'$'+Math.round(v).toLocaleString('en-US'):'$'+v.toFixed(2).replace(/\.00$/,'');
 const draw=()=>{
- const np=+$('np').value,al=+$('al').value,bx=+$('bx').value;
- $('npo').textContent=np.toLocaleString('en-US');
- $('alo').textContent='$'+al.toFixed(2);
- const lines=[['Server box',bx,0],['Domain and DNS',1,0],['Database, storage, errors, uptime, moderation, Steam',0,0],['Free allowance ('+np.toLocaleString('en-US')+' × $'+al.toFixed(2)+')',np*al,1]];
- const tot=lines.reduce((s,l)=>s+l[1],0),max=Math.max(...lines.map(l=>l[1]),1);
- $('tot').textContent=money(tot)+' / month';
- $('rows').innerHTML=lines.map(l=>'<div class="row"><span>'+l[0]+'</span><div class="bar'+(l[2]?' a':'')+'" style="width:'+(l[1]/max*100).toFixed(1)+'%"></div><span class="val">'+money(l[1])+'</span></div>').join('');
+ const P=+$('np').value,A=+$('al').value,bx=+$('bx').value;
+ $('npo').textContent='$'+P;
+ $('alo').textContent='$'+A.toFixed(2);
+ const reg=[['US',P,0],['EU',P,P-P/1.2]];
+ let usKept=0;
+ $('rows').innerHTML=reg.map(([n,p,vat])=>{const net=p-vat,steam=net*.3,kept=net-steam-A;if(n==='US')usKept=kept;
+  const seg=(v,c)=>'<div style="width:'+(Math.max(v,0)/p*100).toFixed(1)+'%;background:'+c+'"></div>';
+  return '<div class="row"><span>'+n+', $'+p+' copy</span><div class="stack">'+seg(kept,'var(--s1)')+seg(A,'var(--s2)')+seg(steam+vat,'var(--rule)')+'</div><span class="val">'+money(kept)+' kept</span></div>';}).join('');
+ $('tot').textContent=(A/(0.7*P)*100).toFixed(1)+'% of a US copy';
+ $('fk').textContent='$'+usKept.toFixed(2);
+ $('host').textContent='$'+(bx+1)+' a month';
 };
 ['np','al','bx'].forEach(id=>$(id).addEventListener('input',draw));
 draw();
