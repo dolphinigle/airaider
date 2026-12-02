@@ -151,10 +151,10 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h1>Scenarios and the Avatar</h1>
   <p class="lede">The two core features left for the final game. Both decide how a game begins: the scenario sets the world and its rules, and character creation makes the avatar, the player's own merc who leads the company. This page collects every ruling so far and proposes the goals both features must meet.</p>
   <div class="meta">
-    <span class="chip">Rulings <b>D-1103 points 903-909</b></span>
+    <span class="chip">Rulings <b>D-1103 points 903-910</b></span>
     <span class="chip">To-do <b>FT-017</b></span>
     <span class="chip">Source <b>docs/design/scenarios-avatar.artifact.html</b></span>
-    <span class="chip">Status <b>idea pool; goals partly ruled</b></span>
+    <span class="chip">Status <b>core questions ruled; idea pool</b></span>
     <span class="chip">Started <b>2026-12-02</b></span>
   </div>
   <blockquote>i want to use this session to brainstorm two core features left: scenario and character creation. In particular, a "avatar" that serves as a merc. pls look, create / check the artifact as the core design docs for these, then propose the goals<cite>the designer, 2026-12-02</cite></blockquote>
@@ -191,7 +191,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <h3>The avatar</h3>
     <div>
       <div class="goal av"><span class="id">A1</span><b>The avatar is the merc you grow all game.</b><span></span><span>It starts strong (today's stand-in: a guaranteed 4★ fighting skill, D-0167) and, like every starter, stays worth keeping to the end (D-0468).</span><span></span><span class="test">the avatar is never the weakest pick for its role at any tier when the player has trained it like the rest.</span></div>
-      <div class="goal av"><span class="id">A2</span><b>A merc under the same rules.</b><span></span><span>Creation fills the merc's own fields (race, skills, traits, looks). Its only rules sit in the AVATAR trait: a permanent Morale boost, no wages, never dismissed, never leaving; everyone calls it by its title. <span class="tag">ruled, points 904, 906</span></span><span></span><span class="test">the engine reads the avatar through the same code as any merc, with the AVATAR trait's effects as ordinary trait effects.</span></div>
+      <div class="goal av"><span class="id">A2</span><b>A merc under the same rules.</b><span></span><span>Creation fills the merc's own fields (race, skills, traits, looks). Its only rules sit in the AVATAR trait: a permanent +2 Morale, no wages, never dismissed, never leaving; everyone calls it by its title. <span class="tag">ruled, points 904, 906</span></span><span></span><span class="test">the engine reads the avatar through the same code as any merc, with the AVATAR trait's effects as ordinary trait effects.</span></div>
       <div class="goal av"><span class="id">A3</span><b>Yours in look and voice, and seen.</b><span></span><span>Race, gender, body, height, looks, name and lore are drawn into its own splash and sprites by the regenerate pipeline (D-1215). It walks the hold and runs into the building the player opens (point 344).</span><span></span><span class="test">opening any building shows the avatar running in from its left side.</span></div>
       <div class="goal av"><span class="id">A4</span><b>Two ways to make it, both quick.</b><span></span><span>Roll: free re-rolls of the whole merc, as in RimWorld, with no AI call until the player settles. Build: a budget spread over skills and traits, as in RimWorld's character-creation mod. Either way the name and looks are free input. All of it works in the text UI. <span class="tag">ruled, point 904</span></span><span></span><span class="test">a re-roll makes no AI call; a new game with every default is one click; stars, traits and attributes spend one 30-point pool.</span></div>
       <div class="goal av"><span class="id">A6</span><b>Achievements raise the budget for good.</b><span></span><span>A light roguelite thread: each achievement unlocked adds to the Build budget in every later game, from 30 to 100 with all unlocked. Some achievements are Hard only. Achievements ship in Early Access and are built last. <span class="tag">ruled, points 904, 905, 907</span></span><span></span><span class="test">the budget is a profile number, kept outside any save, that only grows, from 30 to 100.</span></div>
@@ -251,20 +251,18 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     </ul>
   </section>
 
-  <section>
-    <h2>Still open</h2>
-    <div class="q"><b class="t">1. Is a scenario one pack, or a setting and a company picked separately?</b>
-      <span>With balance fixed by equivalent swaps, any pair is balanced for free, so the split costs only content. It matters after Early Access, since EA ships the selector with the default alone.</span>
-      <span class="rec">two parts picked separately, each a patch (the Scenarios tab). Not needed before the AI generator.</span></div>
-    <div class="q"><b class="t">2. A cap on points given back?</b>
-      <span>With point 909's prices, all five attributes at 5 give 50, and the eight bad traits 40 more. Dumping three attributes to 5 (30) plus the start's 30 still buys STR 15 (60) exactly; with bad traits added there is room beside it.</span>
-      <span class="rec">no attribute cap now that drops give back so little; a cap on bad traits instead: at most two taken in Build mode (10 points).</span></div>
-    <div class="q"><b class="t">3. Which traits are bad?</b>
-      <span>Claude's list (the Avatar tab): the body traits' down ends (Weak, Frail, Clumsy, Dim, Ugly, Very Ugly) and the two low moods (Pessimist, Depressive). The paired personality traits are trades, so they cost 5.</span>
-      <span class="rec">this list.</span></div>
-    <div class="q"><b class="t">4. How big is the AVATAR trait's Morale boost?</b>
-      <span>The largest Morale a trait gives today is Sanguine's +2 (Optimist +1).</span>
-      <span class="rec">+2, Sanguine's size, so it reuses an existing number. Note for the balancer: the avatar's missing wage and its boost change the opening's paper (the starters' wages), a paper-only fix when it is built.</span></div>
+  <section class="decided">
+    <h2>Ruled, 2026-12-02 (points 909, 910)</h2>
+    <blockquote>ok just +2 +4 +6 +8 +10<cite>the designer, 2026-12-02 (point 909)</cite></blockquote>
+    <blockquote>(1) uncapped, lets KISS. (2) lets redo them when we make them. (3) yes. (4) scenario plus settings. settings is like difficulty settings<cite>the designer, 2026-12-02 (point 910)</cite></blockquote>
+    <ul>
+      <li><b>Lowering an attribute gives back 2, 4, 6, 8, 10</b> (9 to 5).</li>
+      <li><b>No cap</b> on points given back.</li>
+      <li><b>Which traits are bad</b> is redone when the traits are made; Claude's list is a placeholder.</li>
+      <li><b>The AVATAR trait's Morale boost is +2,</b> Sanguine's size.</li>
+      <li><b>A scenario is one pack; settings sit beside it,</b> like difficulty settings (the Scenarios tab).</li>
+    </ul>
+    <p>No core question is left open. The smaller ones are in each tab's idea pool.</p>
   </section>
 </div>
 
@@ -295,42 +293,38 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   </section>
 
   <section>
-    <h2>Proposed: a setting and a company, each its own patch</h2>
-    <p>Every settled item above lands on one of two sides: where the company is, or who the company is. Picked separately, they combine like a RimWorld start and a Battle Brothers origin. <span class="tag mine">Claude's proposal</span></p>
+    <h2>A scenario, plus settings</h2>
+    <p>A scenario is one pack: its place and its company together. The player's own options sit beside it as settings, the way difficulty does. <span class="tag">ruled, point 910</span></p>
     <div class="split">
       <div class="s">
-        <h3>Setting</h3>
-        <p class="sub">Where you are: the place and the world around it.</p>
+        <h3>Scenario</h3>
+        <p class="sub">One pack, picked in the scenario selector: the world and who you are in it.</p>
         <ul>
-          <li>The base's place and its words <i>an abandoned prison, a ruined abbey</i></li>
-          <li>The Prestige ladder's rewards <i>the prison: captive tickets</i></li>
-          <li>Local goods <i>sand in the desert, winterwear in the cold</i></li>
-          <li>The world map, biomes and quest locations</li>
-          <li>The factions around it</li>
-          <li>Events and the calendar <i>a yearly rent to the warden</i></li>
-          <li>The ending</li>
+          <li>The setting and the company theme, its words <i>an abandoned prison; the Kitchen becomes a field kitchen</i></li>
+          <li>The Prestige ladder's rewards, swapped between equivalents <i>the prison: captive tickets</i></li>
+          <li>The needs and their goods <i>vampires: blood, no Hygiene</i></li>
+          <li>Goods, toggles and job skills <i>sand in the desert</i></li>
+          <li>The recruits' race mix <i>80% wolfkin</i></li>
+          <li>The first Prestige building and its skill <i>Library, Lore</i></li>
+          <li>The room tiers' looks, the world map, the factions</li>
+          <li>Events, the calendar, the pressure and the ending <i>a yearly rent</i></li>
+          <li>The start: how many starting mercs</li>
         </ul>
       </div>
       <div class="c">
-        <h3>Company</h3>
-        <p class="sub">Who you are: the people and their ways.</p>
+        <h3>Settings</h3>
+        <p class="sub">The player's options on the new-game screen, like difficulty settings.</p>
         <ul>
-          <li>The company theme and its words <i>the Kitchen becomes a field kitchen</i></li>
-          <li>The needs and their goods <i>vampires: blood, no Hygiene</i></li>
-          <li>The recruits' race mix <i>80% wolfkin</i></li>
-          <li>The first Prestige building and its skill <i>Library, Lore</i></li>
-          <li>The room tiers' looks <i>logs to marble; cellar to obsidian</i></li>
-          <li>The start: the avatar's frame and the companions</li>
-          <li>Toggles and job skills</li>
+          <li>Difficulty <i>Hard, Normal, Easy: the needs' consumption</i></li>
+          <li>Candidates, Claude's: small rule twists <i>no captives; the avatar's death ends the run</i></li>
         </ul>
       </div>
-      <div class="join">A <b>scenario</b> = one setting + one company (+ optional rule modifiers). The resolver merges both onto the base; the numbers stay the base's.</div>
+      <div class="join">The new game: <b>a scenario</b> + <b>settings</b> + <b>the avatar</b> (with the rolled companions). The scenario's numbers stay the base's.</div>
     </div>
-    <p class="note">A clash between the two (a setting's goods a company's needs never use) is reported at load, like any broken patch. A handmade scenario may also ship as one fixed pair with its own story.</p>
   </section>
 
   <section>
-    <h2>Sample pairs</h2>
+    <h2>Sample scenarios</h2>
     <p>Drafts to react to, not designs. <span class="tag mine">Claude's drafts</span></p>
     <div class="cards">
       <div class="card"><b>A free company, on the frontier</b><span>The default. Library first (Lore). The needs table's default picks. The ladder pays recruits, relics and goods. Ending: a set Prestige.</span></div>
@@ -346,11 +340,10 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
       <li><b>What else a scenario may change:</b> starting buildings, quests, recruits' leans, the art (FT-017's list).</li>
       <li><b>What counts as equivalent:</b> the swap tables. A ladder reward for one of the same value (a recruit ticket for a captive ticket of the same star), a good for a pool good of its tier, a job skill for a skill of the same minimum star. Each table is content the resolver checks a scenario against.</li>
       <li><b>How an AI-made one stays balanced:</b> it may only swap inside those tables; it never invents a mechanic or a number (goal S6).</li>
-      <li><b>How the player picks:</b> a setting row and a company row of cards, each card showing its changes as chips; "deal for me" picks a pair.</li>
+      <li><b>How the player picks:</b> a row of scenario cards, each showing its changes as chips (one card at Early Access).</li>
       <li><b>Can a scenario add a race?</b> Vampires imply one. Every race costs a full art set (splash, faces, sprites per gender and top skill). Option: a company reskins an existing race's words only.</li>
       <li><b>Re-theming mid-game</b> changes words only, never rules (FT-017).</li>
-      <li><b>Difficulty stays separate</b> from the scenario: its own small patch (FT-036).</li>
-      <li><b>A rule modifier list</b> (RimWorld's scenario parts): small optional twists added on top of a pair, such as "no captives" or "the avatar's death ends the run". Each is one modifier or one module switch.</li>
+      <li><b>Settings beyond difficulty:</b> which rule twists, if any, become settings (each one modifier or one module switch).</li>
     </ul>
   </section>
 </div>
@@ -366,7 +359,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
       <li><b>The avatar is drawn animated:</b> entering the farm, it runs in from the farm's left side. <span class="cite">point 344</span></li>
       <li><b>Two ways to make the starting merc.</b> Roll: free re-rolls, as in RimWorld; AI calls start only once the player settles. Build: a budget to spread, as in RimWorld's character-creation mod, enough at first for exactly one 4★ skill and one 2★ skill, with no traits. Either way, name and looks (body type and the rest) are free input. <span class="cite">point 904</span></li>
       <li><b>Achievements raise the budget permanently,</b> a minor roguelite element. Achievements are an Early Access to-do. <span class="cite">points 904, 905; FT-002</span></li>
-      <li><b>The AVATAR trait:</b> a permanent Morale boost and no wages. The avatar cannot be dismissed, and never leaves, even when short of Food or Drink. Everyone calls it by its title, carried by its lore. <span class="cite">points 904, 906</span></li>
+      <li><b>The AVATAR trait:</b> a permanent Morale boost of +2 (point 910) and no wages. The avatar cannot be dismissed, and never leaves, even when short of Food or Drink. Everyone calls it by its title, carried by its lore. <span class="cite">points 904, 906</span></li>
       <li><b>The other starters are not made:</b> they are rolled on the start screen, as in RimWorld, as many as the scenario's starting mercs. <span class="cite">point 906</span></li>
       <li><b>The Build budget, one pool:</b> stars from 1½★ at 4, 6, 8, 10, 14, 18, 25, 30; each trait 5; attributes from 10 free, raised at a cost and lowered for a refund. It starts at exactly 30, achievements raise it, and with all unlocked it is 100. <span class="cite">point 907 (replacing point 906's 2 points a half star)</span></li>
       <li><b>No death:</b> injuries stack in stars instead. <span class="cite">D-1112</span></li>
@@ -392,8 +385,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
           <tr><td><b>Style and move</b></td><td>Three dealt each; the fight call picks and names</td><td>Picked from the three; the player may name the move</td></tr>
           <tr><td><b>Skill stars</b></td><td>3 to 4 starred slots on a fixed curve; the 4★ lean rolls 4★ 64%, 4½★ 26%, 5★ 10%</td><td>Roll: as today (the 4★ lean on the fighting skill). Build: bought from the budget (below)</td></tr>
           <tr><td><b>Starred skills</b></td><td>The AI picks from a deal of about twice the count</td><td>Roll: dealt, re-rolled freely. Build: any skill, at the star bought. The scenario's guaranteed skill is held by some starter</td></tr>
-          <tr><td><b>Attributes</b></td><td>Five, rolled 5 to 15 on a bell curve</td><td>Rolled; personality traits shift them</td></tr>
-          <tr><td><b>Personality</b></td><td>1 to 3 traits; each pair trades one attribute for another</td><td>Roll: dealt. Build: bought; the start budget has no room for traits</td></tr>
+          <tr><td><b>Attributes</b></td><td>Five, rolled 5 to 15 on a bell curve</td><td>Roll: rolled. Build: 10 free, raised or lowered from the pool</td></tr>
+          <tr><td><b>Personality</b></td><td>1 to 3 traits; each pair trades one attribute for another</td><td>Roll: dealt. Build: 5 points each; a bad trait gives 5</td></tr>
           <tr><td><b>Looks</b></td><td>Body, height, look family, clothes, colours; drawn on regenerate (D-1211)</td><td>Free input either way; one regenerate draws the avatar once settled</td></tr>
           <tr><td><b>Persona, bio, voice</b></td><td>Written by the recruit call; voice sets (E-0365)</td><td>Typed as lore, or written from the picks; voice picked from the sets</td></tr>
         </tbody>
@@ -424,7 +417,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     </div>
     <p class="note">Points are the total from 10, for one attribute; the bars share one scale. The roll column is how often a recruit rolls that value or further from 10. Each of the five attributes is bought on its own.</p>
     <h3>Traits: 5 each, bad ones give 5</h3>
-    <p>A trait costs 5; a bad trait gives 5 back. <span class="tag">ruled, point 908</span> Which traits count as bad: those with only a downside. <span class="tag mine">Claude's list</span></p>
+    <p>A trait costs 5; a bad trait gives 5 back; no cap. <span class="tag">ruled, points 908, 910</span> Which traits are bad is redone when the traits are made. <span class="tag mine">Claude's placeholder list</span></p>
     <ul>
       <li><b>Bad (+5 points):</b> Weak, Frail, Clumsy, Dim, Ugly, Very Ugly; Pessimist, Depressive.</li>
       <li><b>Cost 5:</b> every other trait, the trades included (Brave, Lazy, Short and the rest of the personality pairs: each has an up and a down).</li>
@@ -437,7 +430,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <div class="cards">
       <div class="card"><b>A merc on the roster</b><span>Works a Job, goes on quests, levels its skills, takes injuries. No avatar-only stats (goal A2).</span></div>
       <div class="card"><b>Seen in the hold</b><span>Runs into the building the player opens (point 344) and walks the hold's corridors and stairs as workers do (D-1196).</span></div>
-      <div class="card"><b>The AVATAR trait</b><span>A permanent Morale boost, no wages, never dismissed, never leaves; mercs call it by its title. A natural centre for relationships and the memory ledger. <span class="tag">ruled, points 904, 906</span></span></div>
+      <div class="card"><b>The AVATAR trait</b><span>A permanent +2 Morale, no wages, never dismissed, never leaves; mercs call it by its title. A natural centre for relationships and the memory ledger. <span class="tag">ruled, points 904, 906</span></span></div>
       <div class="card"><b>Kept between games</b><span>A saved avatar, art included, can start any scenario whose races allow it, with no new image cost. <span class="tag mine">Claude's idea</span></span></div>
     </div>
   </section>
