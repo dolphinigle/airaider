@@ -561,7 +561,7 @@ When all unit art is redrawn (mercs, thralls, enemies), every pipeline uses the 
 - the prompt fixes and contradiction audit from E-0429's last round;
 - body, height and work job dealt from the art table's quota per race and gender (D-1211), and Body type as a trait (D-1212).
 
-v5 builds the in-game regenerate on this setup first (D-1215, spec [design/unit-art.md](design/unit-art.md)); this entry stays for the full redraw, run with the same instructions: the offline merc images, the thralls, and the enemy images, first the bosses with none (D-1103 point 867).
+The enemy images are taken out of this entry by D-1228 (drawn on Codex now, [design/enemy-art.md](design/enemy-art.md) section 0); mercs and thralls stay. v5 builds the in-game regenerate on this setup first (D-1215, spec [design/unit-art.md](design/unit-art.md)); this entry stays for the full redraw, run with the same instructions: the offline merc images, the thralls, and the enemy images, first the bosses with none (D-1103 point 867).
 
 ## FT-064 — Our own AI server for the real game
 

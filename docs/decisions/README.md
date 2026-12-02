@@ -560,7 +560,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0578](D-0578-natural-weapons-is-dealt-to-every-race-for-non-beastfolk-it-.md) | Natural weapons is dealt to every race; for non-beastfolk it is a mid-fight transformation | superseded → D-0580 | designer | 2026-11-13 |
 | [D-0579](D-0579-the-natural-weapons-style-is-written-natural-weapons-transfo.md) | The Natural weapons style is written Natural weapons / Transformation | superseded → D-0580 | designer | 2026-11-13 |
 | [D-0580](D-0580-natural-weapons-for-the-beast-races-beast-form-for-the-other.md) | Natural weapons for the beast races, Beast form for the others: two Melee styles dealt by race | accepted | designer | 2026-11-13 |
-| [D-0581](D-0581-image-work-uses-the-openai-batch-api-half-price-only-in-game.md) | Image work uses the OpenAI Batch API (half price); only in-game on-demand generation calls the API directly | superseded → D-0587 | designer | 2026-11-13 |
+| [D-0581](D-0581-image-work-uses-the-openai-batch-api-half-price-only-in-game.md) | Image work uses the OpenAI Batch API (half price); only in-game on-demand generation calls the API directly | superseded → D-0587, amended by D-1228 | designer | 2026-11-13 |
 | [D-0582](D-0582-pre-playtest-balance-pass-spirit-help-up-magic-and-the-slow-.md) | Pre-playtest balance pass: Spirit help up, Magic and the slow solo moves up, foe hits re-tuned | accepted | claude | 2026-11-13 |
 | [D-0583](D-0583-class-passives-by-place-in-the-squad-melee-stronger-at-the-f.md) | Class passives by place in the squad: Melee stronger at the front, Ranged stronger behind | accepted | designer | 2026-11-13 |
 | [D-0584](D-0584-a-merc-s-fighting-style-is-a-trait.md) | A merc's fighting style is a trait | accepted | designer | 2026-11-13 |
@@ -1082,4 +1082,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1225](D-1225-the-fort-s-entrance-a-homecoming-backdrop-and-a-decorative-gatehouse.md) | The fort's Entrance: a homecoming backdrop and a decorative gatehouse | accepted, amended by D-1226 | designer | 2026-12-02 |
 | [D-1226](D-1226-the-entrance-s-tier-by-the-prestige-ladder-s-step-rungs.md) | The Entrance's tier by the Prestige ladder's step rungs | accepted | designer | 2026-12-02 |
 | [D-1227](D-1227-the-production-ai-server-two-boxes-managed-postgres-sync-tex.md) | "The production AI server: Cloud Run and a small Cloud SQL, sync text and queued art, a metered credit ledger" | proposed | designer | 2026-12-02 |
+| [D-1228](D-1228-enemy-art-is-drawn-on-the-codex-cli-image-tool-every-boss-s-.md) | Enemy art is drawn on the Codex CLI image tool: every boss's splash and sheet, the first 22 types redrawn on the v76 setup, the 13 new types' locations | accepted | designer | 2026-12-02 |
 <!-- index:end -->
