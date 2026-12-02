@@ -23,3 +23,7 @@
 
 .mi-acts { display: flex; flex-wrap: wrap; gap: var(--s2); justify-content: flex-end; }
 .mi-hint { max-width: 22ch; }
+
+/* the unit card popup (unitcard.tsx; D-1103 point 913): the card screen's own sheet in the wide popup, which scrolls; Open card ▸ on top */
+.unitpop { display: grid; gap: var(--s2); }
+.unitpop .mc-art { top: 0; } /* sticky inside the popup's own scroll, not under the top bar */

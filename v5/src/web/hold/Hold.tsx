@@ -1,5 +1,6 @@
-// The hold (D-1193..D-1207): the base screen as a painted side-on cross-section. The world (scene.ts) sits in a stage with free zoom
-// (wheel and -/+, k 1..4.5), drag to pan, and a click on a room flies in to its picture with a panel (name, tier, output, faces, its
+// The hold (D-1193..D-1207): the base screen as a painted side-on cross-section. The world (scene.ts) sits in a stage that fills the
+// window (D-1103 point 913: the five rooms span it; the stock panel and the hero list float over it, App.tsx) with free zoom (wheel and
+// -/+, k 0.5..4.5: below 1 the player sees past the floating panels), drag to pan, and a click on a room flies in to its picture with a panel (name, tier, output, faces, its
 // door); Esc or "← the hold" flies back. The bottom bar holds the view switches, kept in the prefs: the layer (Rooms; Build, BuildLayer.tsx;
 // Jobs comes later), Painted / Chibi, the foreground level, the labels (All / Titles / Off) and the zoom. Labels and panels are drawn at screen
 // size over the world (the --inv counter-scale), so they read at every zoom. The doors, the Library guide and the build menu stay.
@@ -40,7 +41,7 @@ const SCREEN_OF: Record<string, string> = {
 };
 const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI'];
 const OPEN_NAME = (floor: number): string => (floor > 0 ? 'Foundation' : floor === 0 ? 'Open lot' : 'Dug room');
-const KMAX = 4.5, PANEL = 132; // the wheel's zoom limit; the fly-in panel's height (px)
+const KMIN = 0.5, KMAX = 4.5, PANEL = 132; // the zoom's limits (k 1 is the fit; point 913: zoom out to see under the floating panels); the fly-in panel's height (px)
 
 /** A display-only switch from the page's address (?tier=1..6 paints every room in one tier; ?season=1..4), for reviewing the art. */
 const dev = (k: string, max: number): number | undefined => {
@@ -172,8 +173,11 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
     ro.observe(el); setSize({ w: el.clientWidth, h: el.clientHeight });
     return () => ro.disconnect();
   }, []);
+  // point 913: the floating panels (App.tsx's stock panel and hero list) stay within the stage's height, the Build chest's included
+  useEffect(() => { if (size.h) document.documentElement.style.setProperty('--stage-h', `${size.h}px`); }, [size.h]);
+  useEffect(() => () => { document.documentElement.style.removeProperty('--stage-h'); }, []);
   const fit = fitOf(fr, size.w, size.h); // the hold's own width: the gatehouse's band right of it is panned to, never fitted
-  const [cam, setCam] = useState<Cam>({ k: 1, fx: 0, fy: 0 });
+  const [cam, setCam] = useState<Cam>(() => ({ k: 1, fx: fr.hw / 2, fy: fr.h / 2 })); // opens on the hold's middle (a world lower than the stage: its ground at the bottom)
   const place = (c: Cam): { S: number; tx: number; ty: number } => {
     const S = fit * c.k;
     return { S, ...viewAt(fr, size.w, size.h, S, c.fx, c.fy, !!c.fly) };
@@ -181,7 +185,7 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
   const held = (c: Cam): Cam => { const p = place(c); return { ...c, fx: (size.w / 2 - p.tx) / (p.S || 1), fy: (size.h / 2 - p.ty) / (p.S || 1) }; };
   const geo = useRef({ place, held, fit }); geo.current = { place, held, fit };
   const zoomAt = (mx: number, my: number, by: number, anim = false): void => setCam(c => {
-    const g = geo.current, p = g.place(c), k = Math.min(Math.max(KMAX, c.k), Math.max(1, c.k * by)), S = g.fit * k;
+    const g = geo.current, p = g.place(c), k = Math.min(Math.max(KMAX, c.k), Math.max(Math.min(KMIN, c.k), c.k * by)), S = g.fit * k;
     if (!S || !p.S) return c;
     const wx = (mx - p.tx) / p.S, wy = (my - p.ty) / p.S;
     return g.held({ k, fx: wx + (size.w / 2 - mx) / S, fy: wy + (size.h / 2 - my) / S, anim });
@@ -263,7 +267,8 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
   const shown = new Set(['end', 'board', ...doors.map(d => d.id), ...names.map(n => SCREEN_OF[n] ?? ''), ...cs.filter(c => c.cmd.t === 'open' && (c.cmd.screen === 'building' || c.cmd.screen === 'research')).map(c => c.id)]);
   const builds = cs.filter(c => c.cmd.t === 'build').length;
   return (
-    <section className="screen hold" data-testid="hold" data-art={v.art} data-lab={v.labels} data-layer={v.layer} data-fg={v.fg} data-zoom={cam.fly ? 'room' : cam.k > 1.001 ? 'in' : undefined}>
+    <section className="screen hold" data-testid="hold" data-art={v.art} data-lab={v.labels} data-layer={v.layer} data-fg={v.fg} data-zoom={cam.fly ? 'room' : cam.k > 1.001 ? 'in' : cam.k < 0.999 ? 'out' : undefined}>
+      <div className="hfill">
       <div className="hstage" ref={stage} style={{ background: skyOf(season) }} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} onClick={click}>
         <div className={`hworld${cam.anim ? ' anim' : ''}`} data-testid="hold-world" ref={worldEl}
           style={{ width: fr.w, height: fr.h, transform: `translate(${p.tx}px, ${p.ty}px) scale(${p.S})`, ['--s' as string]: p.S || 1, ['--inv' as string]: 1 / (p.S || 1), ['--par' as string]: `${par}px` }}>
@@ -288,11 +293,12 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
         <Seg label="Front" testid="hold-fg" value={v.fg} onPick={x => set('fg', x)} items={[['full', 'Full'], ['stairs', 'Faded stairs only'], ['faded', 'Faded'], ['hidden', 'Hidden']]} />
         <Seg label="Labels" testid="hold-labels" value={v.labels} onPick={x => set('labels', x)} items={[['all', 'All'], ['titles', 'Titles'], ['off', 'Off']]} />
         <span className="hseg" role="group" aria-label="Zoom">
-          <button type="button" data-testid="zoom-out" {...tip(['Zoom out'])} disabled={cam.k <= 1.001} onClick={() => zoomAt(size.w / 2, size.h / 2, 0.8, true)}>−</button>
+          <button type="button" data-testid="zoom-out" {...tip(['Zoom out'])} disabled={cam.k <= KMIN + 0.001} onClick={() => zoomAt(size.w / 2, size.h / 2, 0.8, true)}>−</button>
           <button type="button" data-testid="zoom-in" {...tip(['Zoom in'])} disabled={cam.k >= KMAX - 0.001} onClick={() => zoomAt(size.w / 2, size.h / 2, 1.25, true)}>+</button>
         </span>
         <button type="button" className="btn go hnew" data-testid="build-open" onClick={() => setMenu({})} {...tip(['New building', builds ? `${builds} affordable now` : 'nothing affordable yet'])}>
           🏗️ New building{builds > 0 && <span className="hcount">{builds}</span>}</button>
+      </div>
       </div>
       {!inventoryOpen(s) && (s.inv?.stacks ?? []).some(x => x.n > 0) && <p className="binvlock" data-testid="inventory-lock-line">🎒 {inventoryLine(s)}</p>}
       <p className="note" data-testid="base-biome">🗺️ {baseBiomeLine(s)}</p>

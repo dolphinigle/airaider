@@ -78,7 +78,20 @@ check(geo.dirt.length === 2 && near(geo.dirt[0].x, world.x) && near(geo.dirt[1].
 check(geo.ends.some(e => /end:roof/.test(e.k)) && geo.ends.some(e => /end:upper/.test(e.k)) && geo.ends.some(e => /end:ground/.test(e.k)) && geo.ends.some(e => /end:below/.test(e.k)), 'end pieces of all four kinds');
 check(geo.page[0] <= geo.page[1], `no sideways page scroll at 1920 x 1080 (${geo.page[0]} <= ${geo.page[1]})`);
 const stage = await page.locator('.hstage').boundingBox();
-check(world.width <= stage.width + 1 && near(world.y + world.height, stage.y + stage.height + 2, 4), 'at zoom 1 the whole world fits the stage, its ground at the bottom');
+// D-1103 point 913: the base is full screen, the five rooms span it, the stock panel and the hero list float over it with a border
+const lay = await page.evaluate(() => {
+  const box = e => { if (!e) return null; const r = e.getBoundingClientRect(), c = getComputedStyle(e); return { x: r.left, y: r.top, w: r.width, h: r.height, r: r.right, b: r.bottom, pos: c.position, bw: parseFloat(c.borderTopWidth) }; };
+  const ground = [...document.querySelectorAll('.hroom[data-cell$=",0"]')].map(e => e.getBoundingClientRect());
+  return { win: [innerWidth, innerHeight], bar: box(document.querySelector('[data-testid="topbar"]')), res: box(document.querySelector('[data-testid="respanel"]')), tray: box(document.querySelector('[data-testid="tray"]')),
+    rows: ground.length ? [Math.min(...ground.map(r => r.left)), Math.max(...ground.map(r => r.right))] : null };
+});
+console.log('layout', JSON.stringify({ win: lay.win, stage: [stage.x, stage.y, stage.width, stage.height], world: [world.x, world.width], res: lay.res, tray: lay.tray, rooms: lay.rows }));
+check(near(stage.x, 0, 1) && near(stage.width, lay.win[0], 1) && near(stage.y, lay.bar.b, 2), `the stage takes the window's width, under the top bar (${Math.round(stage.width)} of ${lay.win[0]})`);
+check(lay.rows && near(lay.rows[0], stage.x, 2) && near(lay.rows[1], stage.x + stage.width, 2), `at zoom 1 the room columns span the stage (${lay.rows?.map(Math.round).join('..')})`);
+check(world.height > stage.height ? world.y <= stage.y + 1 && world.y + world.height >= stage.y + stage.height - 1 : near(world.y + world.height, stage.y + stage.height, 3),
+  'at zoom 1 the world fills the stage\'s height (a taller hold is panned), or a lower one has its ground at the bottom');
+for (const [k, b] of [['stock panel', lay.res], ['hero list', lay.tray]])
+  check(b && b.pos === 'absolute' && b.bw >= 2 && b.x >= stage.x && b.r <= stage.x + stage.width + 0.5 && b.y >= stage.y && b.b <= stage.y + stage.height + 0.5, `the ${k} floats over the stage with a border (${b && [Math.round(b.x), Math.round(b.y), Math.round(b.w), Math.round(b.h)].join(',')})`);
 const plateSize = await page.locator('.hplate').first().evaluate(e => parseFloat(getComputedStyle(e).fontSize) * (e.getBoundingClientRect().height / e.offsetHeight));
 check(plateSize >= 12, `name plates read at ${plateSize.toFixed(1)} px on screen`);
 const cutP = await page.evaluate(() => [...document.querySelectorAll('.hlab .hplate > span')].filter(e => e.scrollWidth > e.clientWidth + 1 || e.getBoundingClientRect().right > e.closest('.hlab').getBoundingClientRect().right + 1).map(e => e.textContent));
@@ -135,12 +148,17 @@ await page.mouse.move(stage.x + 400, stage.y + 300); await page.mouse.down(); aw
 check(await tr() !== before && await page.locator('[data-testid="room-panel"]').count() === 0, 'a drag pans (and is not a click)');
 for (let i = 0; i < 8; i++) await page.locator('[data-testid="zoom-out"]').click({ force: true }).catch(() => {});
 await page.waitForTimeout(600);
-check(near(await scaleOf(), s0, 0.0005), 'zoom out returns to the fit');
+check(near(await scaleOf(), s0 * 0.5, 0.0005), 'zoom out goes past the fit, to half of it (point 913: to see under the floating panels)');
+const out = await page.locator('[data-testid="hold-world"]').boundingBox();
+check(out.width < stage.width, `zoomed out, the whole world shows (${Math.round(out.width)} < ${Math.round(stage.width)})`);
 await page.locator('.hroom[data-building="Library"]').click(); await page.waitForTimeout(100); await settle();
 const lib = await page.locator('.hroom[data-building="Library"]').boundingBox();
 check(await page.locator('[data-testid="room-panel"]').isVisible() && (lib.width >= stage.width * 0.9 || lib.height >= (stage.height - 132) * 0.9), `a click flies into the room (${Math.round(lib.width)} x ${Math.round(lib.height)}) with its panel`);
 check((await page.locator('[data-testid="room-panel"]').innerText()).includes('Library'), 'the panel names the room');
 await page.keyboard.press('Escape'); await page.waitForTimeout(100); await settle();
+// a hold taller than the stage is panned (point 913): the view comes back where it flew from, so zoom out to reach any room
+const whole = async () => { for (let i = 0; i < 4; i++) await page.locator('[data-testid="zoom-out"]').click({ force: true }).catch(() => {}); await page.waitForTimeout(600); };
+await whole();
 await page.locator('.hroom[data-building="Dormitory"]').click(); await page.waitForTimeout(100); await settle(); // a room with its 16:9 picture (the placeholder pack's)
 const flown = await shot('flown');
 await page.keyboard.press('Escape'); await page.waitForTimeout(700);
@@ -148,6 +166,7 @@ check(await page.locator('[data-testid="room-panel"]').count() === 0 && near(awa
 await page.locator('.hroom[data-building="Library"]').click(); await page.waitForTimeout(600);
 await page.locator('[data-testid="room-back"]').click(); await page.waitForTimeout(600);
 check(await page.locator('[data-testid="room-panel"]').count() === 0, '"← the hold" flies back');
+await whole();
 await page.locator('.hroom[data-building="Market"]').click(); await page.waitForTimeout(600);
 await page.locator('[data-testid="room-open"]').click();
 await page.waitForFunction(() => !document.querySelector('[data-testid="hold"]'));

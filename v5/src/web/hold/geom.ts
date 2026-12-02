@@ -32,8 +32,10 @@ export function frameOf(floors: number[]): Frame {
  *  aspect (gatehouse.json; 1.8 when unknown), a quarter room's gap of ground on each side of it. */
 export const GATE = { h: 1.3 * RH, aspect: 1.8, gap: RW / 4, sink: 10 } as const; // sink: its base 10 below the ground line, so its road meets the dirt walk (a Haiku read of the GUI: it sat on the grass line, reading as hovering)
 
-/** The view's scale at zoom 1: the hold's own width and the floors' height fit the stage (the gatehouse's band never shrinks it). */
-export const fitOf = (f: Frame, vw: number, vh: number): number => (vw && vh ? Math.min(vw / f.hw, vh / f.h) : 0);
+/** The view's scale at zoom 1 (D-1103 point 913, the designer: "you want the five rooms to span the entire screen"): the hold's room
+ *  columns span the stage's width; the dirt walks either side and floors taller than the stage are panned to, or seen by zooming out.
+ *  The gatehouse's band never shrinks it. */
+export const fitOf = (f: Frame, vw: number, vh: number): number => (vw && vh ? vw / (f.hw - 2 * RW) : 0);
 /** The world's offset on the stage for a view centred on world point (fx, fy) at scale S. Held (free false): a world narrower than the stage
  *  sits centred (bottom-aligned in height), a wider one inside its edges. The gatehouse's band only lets the view pan further right: the
  *  left bound and the rest position are the hold's own, so the view opens on the hold as before. */

@@ -228,7 +228,7 @@ export function App() {
   if (!showRun) runBar.current = null;
   else if (!runBar.current) runBar.current = game;
   return (
-    <UnitCardHost s={showRun ? runBar.current ?? game : game} act={act}>
+    <UnitCardHost s={showRun ? runBar.current ?? game : game} act={act} send={send}>
     <TrayDragProvider s={game} act={act} toast={toast}>
     <div className="app">
       <TopBar week={trayOn && endC ? <EndGroup s={game} end={endC} send={send} wait={aiWait} /> : undefined} s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} onPrestige={!showRun && prestige ? () => send(prestige) : undefined}

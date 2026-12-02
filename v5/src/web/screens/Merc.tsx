@@ -513,12 +513,25 @@ export function MercCard({ s, cs, send, act }: ScreenProps) {
   const captive = m ? undefined : findCaptive(s, s.screen.id ?? '');
   if (captive) return <CaptiveCard s={s} cs={cs} send={send} m={captive} />;
   if (!m) return <section className="screen"><ScreenHead title="Gone" cs={cs} send={send} /></section>;
-  const lv = byId(cs, 'lv'), dm = byId(cs, 'dm'), pb = cs.find(c => c.cmd.t === 'toPens');
+  const dm = byId(cs, 'dm');
   return (
     <section className="screen">
       <ScreenHead title={<><Edit m={m} field="name" send={send} what="name"><span data-testid="merc-name">{m.name}</span></Edit> <StarRow n={unitStar(m)} size="sm" focus /></>} cs={cs} send={send}
         right={<More cs={cs} send={send} dm={dm} name={m.name} handled={['dismiss', 'starUp', 'toPens', 'artKeep']} />} />
       <Switcher s={s} cs={cs} send={send} />
+      <MercSheet s={s} cs={cs} send={send} act={act} m={m} />
+    </section>
+  );
+}
+
+/**
+ * The merc's full card below its head strip: the splash column and the sheet. The card screen draws it, and so does the unit card popup
+ * (unitcard.tsx; D-1103 point 913, the designer: "just use the same exact thing /c ode includes text etc"), with the choices listed
+ * where the popup opened: a press the card screen lists (Level up, a star-up) shows there only when it is listed here too.
+ */
+export function MercSheet({ s, cs, send, act, m }: Cs & { act: (cmd: Command) => StepResult | null; m: Merc }) {
+  const lv = byId(cs, 'lv'), pb = cs.find(c => c.cmd.t === 'toPens' && c.cmd.unit === m.id);
+  return (
       <div className="mcard mc">
         <Art m={m}><ArtPanel s={s} cs={cs} send={send} m={m} /></Art>
         <div className="mc-sheet">
@@ -545,6 +558,5 @@ export function MercCard({ s, cs, send, act }: ScreenProps) {
           <Memories s={s} id={m.id} />
         </div>
       </div>
-    </section>
   );
 }

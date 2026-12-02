@@ -223,7 +223,7 @@ describe('the hold scene', () => {
     for (const [vw, vh] of [[1600, 800], [1200, 900], [900, 900]] as const) {
       const fit = fitOf(f, vw, vh);
       expect(fit).toBe(fitOf(bare, vw, vh));
-      expect(fit).toBe(Math.min(vw / f.hw, vh / f.h));
+      expect(fit).toBe(vw / (f.hw - 2 * RW)); // the room columns span the stage's width (D-1103 point 913)
       for (const k of [1, 2, 4]) {
         const S = fit * k;
         expect(viewAt(f, vw, vh, S, 0, 0), `${vw}x${vh} k${k} at rest`).toEqual(viewAt(bare, vw, vh, S, 0, 0)); // the view opens where it did

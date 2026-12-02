@@ -1,14 +1,18 @@
 // The unit card popup (D-0545; the designer 2026-11-11: "on any screen should be able to click a unit to see its card. maybe as popup
 // like in rimworld"): one host around the game holds which unit is open; a face anywhere (the kit's PortraitCard) calls openUnit(id).
 // The popup is the inspector card over the current screen (nothing navigates, nothing changes), drawn from the live state, so it
-// follows the state under it. A roster unit shows MercInspect; a captive in the pens or a met Stranger OtherInspect; a unit that no
+// follows the state under it. A roster unit shows its full card, the card screen's own MercSheet (D-1103 point 913, the designer: "fix
+// the merc card that spawns when you right click a merc to be the same as the "view card"" and "just use the same exact thing /c ode
+// includes text etc"), with the choices listed where it opened; a captive in the pens or a met Stranger OtherInspect; a unit that no
 // longer exists closes it. 'Open card ▸' walks listed choices only (back, the Roster or Pens door) to the unit's full card.
 
 import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { choices, findCaptive, step } from '../engine/index';
-import type { Command, GameState, StepResult } from '../engine/types';
+import type { Choice, Command, GameState, StepResult } from '../engine/types';
 import { Modal, UnitCardContext, type UnitCardApi } from './kit';
-import { MercInspect, OtherInspect } from './screens/Merc';
+import { MercSheet, OtherInspect } from './screens/Merc';
+import { StarRow } from './icons';
+import { unitStar } from '../engine/index';
 import { unitOf } from './screens/parts';
 import { SplashZoom } from './zoom';
 import './screens/merc.css';
@@ -49,7 +53,7 @@ const findUnit = (s: GameState, id: string) => {
   return o ? { m: o, roster: false } : null;
 };
 
-export function UnitCardHost({ s, act, children }: { s: GameState; act: (cmd: Command) => StepResult | null; children?: ReactNode }) {
+export function UnitCardHost({ s, act, send, children }: { s: GameState; act: (cmd: Command) => StepResult | null; send: (c: Choice) => void; children?: ReactNode }) {
   const [id, setId] = useState<string | null>(null);
   const [zoom, setZoom] = useState<string | null>(null); // D-0609: the unit whose splash is zoomed
   const api = useMemo<UnitCardApi>(() => ({ openUnit: (u: string) => setId(u), zoomUnit: (u: string) => setZoom(u), openId: id ?? zoom }), [id, zoom]);
@@ -63,8 +67,13 @@ export function UnitCardHost({ s, act, children }: { s: GameState; act: (cmd: Co
   return (
     <UnitCardContext.Provider value={api}>
       {children}
-      <Modal open={!!u} onClose={close} title={u?.m.name ?? ''} icon="🪪" narrow testid="unit-popup">
-        {u && (u.roster ? <MercInspect s={s} m={u.m} open={open} /> : <OtherInspect s={s} m={u.m} open={open} />)}
+      <Modal open={!!u} onClose={close} title={u?.roster ? <>{u.m.name} <StarRow n={unitStar(u.m)} size="sm" tip={false} /></> : u?.m.name ?? ''} icon="🪪" wide={!!u?.roster} narrow={!u?.roster} testid="unit-popup">
+        {u && (u.roster
+          ? <div className="unitpop" data-testid="inspect" data-unit={u.m.id}>
+              {open && <div className="mi-acts"><button type="button" className="btn sm mi-open" data-testid="inspect-open" onClick={open}>Open card ▸</button></div>}
+              <MercSheet s={s} cs={choices(s)} send={send} act={act} m={u.m} />
+            </div>
+          : <OtherInspect s={s} m={u.m} open={open} />)}
       </Modal>
       <SplashZoom s={s} m={z?.m ?? null} roster={!!z?.roster} onClose={closeZoom} />
     </UnitCardContext.Provider>
