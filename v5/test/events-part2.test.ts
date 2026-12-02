@@ -138,7 +138,7 @@ describe('D-1127 threats: the debt collectors (points 481, 486-488)', () => {
         if (up) expect(got, `seed ${seed} week ${w}: a card already up`).toHaveLength(0);
         for (const q of got) {
           cards++;
-          expect([q.threat!.faction, q.faction!.id, q.faction!.favour, q.foeType]).toEqual(['horde', 'horde', {}, 'Soldiers']);
+          expect([q.threat!.faction, q.faction!.id, q.faction!.favour, q.foeType]).toEqual(['horde', 'horde', {}, 'Orc Horde']); // D-1219: the faction's own forces
           if (q.faction!.weird) weird++;
         }
       }

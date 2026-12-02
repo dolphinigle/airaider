@@ -4,7 +4,7 @@
 // allows from v5/src/web/stage/particles.js (WEATHER, points 247-249), and each LOCATION's other enemy types (E-0404, D-1103 point 339). Writes src/engine/data/locations.json (compact; never hand-edit it).
 // The slugs mirror E-0398 bulk.mjs / bulk.py: lower case, every run of non [a-z0-9] a dash, the dashes at the ends dropped. The images
 // (outside git, /home/irvan/airaider-assets/locations; the GUI serves them at /loc/, v5/public/loc) are <type slug>/<enemy slug>/cut/room-<room slug>.png and curio-<curio slug>-closed|open.png, so `dir` + slug finds them.
-// Slavers are in the data (point 245) but not in foes.json, so the deal never reaches their LOCATIONs until they get sprites.
+// Slavers are dealt since D-1218. D-1218's thirteen new types have no LOCATIONs yet: the deal sends them to their stand-in's (data/locations locationFoe).
 
 import { readFileSync, readdirSync, writeFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';

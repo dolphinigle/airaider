@@ -31,6 +31,10 @@ export const FOE_WORD: Record<string, string> = {
   Spirits: 'Spiritbane', Slimes: 'Slimebane', Demons: 'Demonbane', Cultists: 'Cultbreaker', Eldritch: 'the Unshaken', 'Ensorcelled thralls': 'Chainbreaker',
   Soldiers: 'Shieldbreaker', Tribesmen: 'Warbreaker', Inquisitors: 'the Unbowed', Insects: 'Swarmbane', Plants: 'Thornbane', Mermen: 'Tidebane',
   Beasts: 'Beastbane', Dragons: 'Dragonbane', Bandits: 'Banditbane', Unknown: 'the Unafraid',
+  // D-1218's new types (Claude's)
+  Zombies: 'Gravebane', Devils: 'Devilbane', Celestials: 'the Defiant', Golems: 'Golembreaker', Slavers: 'Shacklebreaker',
+  'Northern Jarldom': 'Jarlbreaker', 'Western Kingdom': 'Crownbreaker', 'Eastern Empire': 'Throneshaker', 'Southern Isles': 'Reefbreaker',
+  'Wolfkin Tribes': 'Wolfbane', 'Catfolk Bazaar': 'Knifebreaker', 'Elven Woods': 'Oakfeller', 'Dragon Throne': 'Hoardbreaker', 'Orc Horde': 'Hordebreaker',
 };
 const fiveStar = (c: Ctx): string[] => Object.entries(c.u.skills).filter(([, v]) => (v?.star ?? 0) >= 5).map(([k]) => k).filter(k => SKILL_WORD[k]);
 const nightmareFoes = (c: Ctx): string[] => c.mine.filter(e => e.kind === 'quest_won' && e.about?.difficulty === 'nightmare' && e.about.foe).map(e => e.about!.foe!);

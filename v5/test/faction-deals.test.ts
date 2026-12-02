@@ -12,6 +12,7 @@ import { fightLine, fightMerc } from '../src/engine/fight';
 import { makeBoard } from '../src/engine/quest/board';
 import { dealBoard, OFFICE } from '../src/engine/contracts';
 import { factionLoot } from '../src/engine/factions';
+import { ENEMY_TYPE, ENEMY_TYPES } from '../src/engine/data';
 import { bankRun } from '../src/engine/quest/run';
 import { QUEST_SCREENS } from '../src/cli/screens/quest';
 import {
@@ -187,15 +188,31 @@ describe('the board and the office (D-1103 points 397-402)', () => {
     for (let w = 0; w < 20 && cards.filter(q => q.faction).length < 3; w++) { s.rng = seedRng(100 + w); cards = [...cards, ...makeBoard(s)]; }
     const f = cards.filter(q => q.faction).slice(0, 3);
     expect(f.map(q => ({ d: q.difficulty, f: q.faction!.id, weird: q.faction!.weird ?? null, favour: q.faction!.favour, foot: broughtBy(q.faction), hook: q.hook }))).toEqual([
-      // D-1185: the board draws no Resist star, so the cards and envoys moved; D-1179: the paper's weights moved the dice (was Cato, Malia);
+      // D-1219: the enemy deal's weights (the 36 types) moved the foes; D-1185: the board draws no Resist star, so the cards and envoys moved; D-1179: the paper's weights moved the dice (was Cato, Malia);
       // D-1178: the relic row deals from week 1, so the pulls' dice and the envoys moved
       { d: 'easy', f: 'empire', favour: { empire: 1.3 }, foot: 'Brought by Wushan, court scribe of Eastern Empire', weird: { kind: 'race', race: 'easterner' },
-        hook: 'To the honoured captain, greetings. Her Radiance wonders, humbly, whether you might look into the demons near the ash waste.' },
+        hook: 'To the honoured captain, greetings. Her Radiance wonders, humbly, whether you might look into the plants near the holy lake.' },
       { d: 'easy', f: 'isles', favour: { isles: 0.4 }, foot: 'Brought by Atmojo, trade captain of Southern Isles', weird: null,
-        hook: 'Ahoy, friend! There be tribesmen at the raider beach, and the Prince wants ’em gone. What say ye?' },
+        hook: 'Ahoy, friend! There be ensorcelled thralls at the open churchyard, and the Prince wants ’em gone. What say ye?' },
       { d: 'easy', f: 'horde', favour: { horde: 1.3 }, foot: 'Brought by Gulvluz, slave trader of Orc Horde', weird: { kind: 'skill', skill: 'Lore' },
-        hook: 'Oi! Warchief got a job. Spirits at the blank. Go smash ’em.' },
+        hook: 'Oi! Warchief got a job. Mermen at the deep. Go smash ’em.' },
     ]); // Lv 1 easy cards: tiny budgets, so tenths of a point (10%; 30% with a weird mod)
+  });
+  it("D-1219: a military conflict's quest is fought against the other side's own forces (its faction type); elsewhere a faction type is dealt at a tenth of an ordinary type's weight, never on its own faction's card", () => {
+    const s = withFavour({ woods: 1000, horde: 1000 });
+    s.week = 10;
+    s.factions!.relations = [{ id: 'rel1', a: 'woods', b: 'horde', kind: 'military', stance: 'conflict', announced: 3, starts: 7, ends: 16 }];
+    const cards: Quest[] = [];
+    for (let w = 0; w < 60; w++) { s.rng = seedRng(300 + w); cards.push(...makeBoard(s)); }
+    const conflict = cards.filter(q => q.faction?.event === 'rel1');
+    expect(conflict.length).toBeGreaterThan(5);
+    for (const q of conflict) expect([q.faction!.id, q.foeType]).toEqual([q.faction!.id, q.faction!.id === 'woods' ? 'Orc Horde' : 'Elven Woods']);
+    const rest = cards.filter(q => q.faction?.event !== 'rel1');
+    for (const q of rest.filter(x => x.faction)) expect(ENEMY_TYPE[q.foeType]!.faction).not.toBe(FACTION[q.faction!.id]!.race);
+    const ordinary = ENEMY_TYPES.filter(t => !t.faction).length, share = (ENEMY_TYPES.length - ordinary) * P.quest.factionFoeWeight;
+    expect(P.quest.factionFoeWeight).toBe(0.1);
+    expect(share / (ordinary + share)).toBeCloseTo(0.032, 3); // nine at a tenth each: about a third of one ordinary type's share, 3% of the cards
+    expect([rest.length, rest.filter(q => ENEMY_TYPE[q.foeType]!.faction).length]).toEqual([145, 3]); // golden on these seeds (3% of 145: about 4.6)
   });
   it('a faction pull: its own table with the Favour row at Common, the budget left at 5 gold a point', () => {
     const s = withFavour({ woods: 40 }), kinds: Record<string, number> = {};

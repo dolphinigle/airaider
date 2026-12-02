@@ -133,7 +133,7 @@
   },
   {
    "name": "Production",
-   "note": "A building follows the one that makes its first input. Every production building opens at T1 but the Laboratory, at T3 (points 526, 547, 548).",
+   "note": "A building follows the one that makes its first input. Every production building opens at T1 but the Laboratory, at T3.",
    "ramp": false,
    "nodes": [
     {
@@ -264,7 +264,7 @@
   },
   {
    "name": "Prestige",
-   "note": "Opened by building any Prestige building (point 557); the default company owns the Library at the start. Pick by playstyle; each costs more than the last, whichever it is.",
+   "note": "Opened by building any Prestige building; the default company owns the Library at the start. Pick by playstyle; each costs more than the last, whichever it is.",
    "ramp": true,
    "nodes": [
     {

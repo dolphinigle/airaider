@@ -3729,19 +3729,19 @@
  "categories": [
   {
    "name": "Prestige",
-   "note": "One Job slot each (made the Colosseum's 1 as well). A unique soft-capped bonus, about 20% of the building's Prestige. Building any Prestige building opens Prestige and the research tree, even unstaffed (point 557): each scenario owns its first one at the start and guarantees its Job's skill; the default company's is the Library, and Lore."
+   "note": "One Job slot each (made the Colosseum's 1 as well). A unique soft-capped bonus, about 20% of the building's Prestige. Building any Prestige building opens Prestige and the research tree, even unstaffed: each scenario owns its first one at the start and guarantees its Job's skill; the default company's is the Library, and Lore."
   },
   {
    "name": "Gatherers",
-   "note": "Unlimited Job slots; every one opens at T1 (point 526). Build gives the first good; every other good is a yield upgrade at its tier. One toggle a tier from T2."
+   "note": "Unlimited Job slots; every one opens at T1. Build gives the first good; every other good is a yield upgrade at its tier. One toggle a tier from T2."
   },
   {
    "name": "Workshops",
-   "note": "Unlimited Job slots; every one opens at T1 except the Laboratory, at T3 (points 526, 547, 548). Build gives the first good; every other good is a recipe upgrade at its tier. One toggle a tier from T2 (the Laboratory's from T3)."
+   "note": "Unlimited Job slots; every one opens at T1 except the Laboratory, at T3. Build gives the first good; every other good is a recipe upgrade at its tier. One toggle a tier from T2 (the Laboratory's from T3)."
   },
   {
    "name": "Morale",
-   "note": "One core building per need, built from tier 1. One staff Job each, max 1 (point 532). Mercs consume a need's goods only through its building: the T1 goods come with it, every later good is a toggle bought at its tier."
+   "note": "One core building per need, built from tier 1. One staff Job each, max 1. Mercs consume a need's goods only through its building: the T1 goods come with it, every later good is a toggle bought at its tier."
   },
   {
    "name": "Captives",
@@ -3797,7 +3797,7 @@
     }
    ],
    "prestigeBonus": "Prestige spent",
-   "note": "The default company's first Prestige building: owned at the start (point 557)."
+   "note": "The default company's first Prestige building: owned at the start."
   },
   {
    "category": "Prestige",
@@ -5097,7 +5097,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "The drinks moved to the Brewery (point 558)."
+   "note": "The drinks moved to the Brewery."
   },
   {
    "category": "Workshops",
@@ -5187,7 +5187,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "New (points 558-559): the moonshiner and bootlegger."
+   "note": "New: the moonshiner and bootlegger."
   },
   {
    "category": "Workshops",
@@ -5259,7 +5259,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "Opens at T1 (point 548)."
+   "note": "Opens at T1."
   },
   {
    "category": "Workshops",
@@ -5383,7 +5383,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "New (points 561-562)."
+   "note": "New."
   },
   {
    "category": "Workshops",
@@ -5455,7 +5455,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "New (point 553)."
+   "note": "New."
   },
   {
    "category": "Morale",
@@ -6042,7 +6042,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "One Entertainer slot, like every need building (point 532; was 2)."
+   "note": "One Entertainer slot, like every need building (was 2)."
   },
   {
    "category": "Morale",
@@ -6110,7 +6110,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "Serves Quarters (points 531-542, 594): a need building with Effectiveness and tier steps, its rooms kept (no room relics; a merc holds its relic itself). Each room adds 1 to the fort's max mercs and holds no Prestige. At T2-T4 each merc also wants 2 goods of its own, picked once by the game's AI from that tier's pool (the Chains tab), optional extras."
+   "note": "Serves Quarters: a need building with Effectiveness and tier steps, its rooms kept (no room relics; a merc holds its relic itself). Each room adds 1 to the fort's max mercs and holds no Prestige. At T2-T4 each merc also wants 2 goods of its own, picked once by the game's AI from that tier's pool (the Chains tab), optional extras."
   },
   {
    "category": "Captives",
@@ -6599,7 +6599,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "The Inn for captives: built, it sells captives (at half their price). A Trafficker at work brings one captive Unknown a week, free; its Effectiveness raises the ticket's rarity. The Trafficker moved from Negotiation to Leadership (point 561)."
+   "note": "The Inn for captives: built, it sells captives (at half their price). A Trafficker at work brings one captive Unknown a week, free; its Effectiveness raises the ticket's rarity. The Trafficker moved from Negotiation to Leadership."
   },
   {
    "category": "Captives",
@@ -6658,7 +6658,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "The captive requests' War Room: buyers who want a trained captive; a request stands for weeks and pays the captive's full price plus a bonus, half gold, half loot. Opens at T2 (point 647); its T1 Medium Requests opens with it."
+   "note": "The captive requests' War Room: buyers who want a trained captive; a request stands for weeks and pays the captive's full price plus a bonus, half gold, half loot. Opens at T2; its T1 Medium Requests opens with it."
   },
   {
    "category": "Quest and other",

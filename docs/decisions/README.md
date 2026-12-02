@@ -1072,9 +1072,10 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1215](D-1215-v5-builds-the-in-game-regenerate-of-a-unit-s-image-on-the-d-.md) | v5 builds the in-game regenerate of a unit's image on the D-1214 setup; the real game reuses the same instructions for the offline merc images and the missing enemy and boss images | accepted, amended by D-1216 | designer | 2026-12-02 |
 | [D-1216](D-1216-edits-never-call-the-ai-bulge-is-dealt-with-the-body-at-recr.md) | Edits never call the AI; bulge is dealt with the body at recruit, fur with the race; the look suggestions stay inspiration | accepted | designer | 2026-12-02 |
 | [D-1217](D-1217-ai-credits-sell-on-steam-first-10-buys-about-4-of-provider-spend.md) | AI credits sell on Steam first; $10 buys about $4 of provider spend | accepted | designer | 2026-12-02 |
-| [D-1218](D-1218-36-enemy-types-30-on-the-six-element-weak-and-resist-table-6.md) | "36 enemy types: 30 on the six-element Weak and Resist table, 6 neutral; nine are the factions' own forces" | accepted, amended by D-1219 | designer | 2026-12-02 |
-| [D-1219](D-1219-faction-enemy-types-are-also-dealt-as-ordinary-enemies-rarel.md) | Faction enemy types are also dealt as ordinary enemies, rarely | accepted | designer | 2026-12-02 |
+| [D-1218](D-1218-36-enemy-types-30-on-the-six-element-weak-and-resist-table-6.md) | "36 enemy types: 30 on the six-element Weak and Resist table, 6 neutral; nine are the factions' own forces" | accepted, amended by D-1219, D-1223 | designer | 2026-12-02 |
+| [D-1219](D-1219-faction-enemy-types-are-also-dealt-as-ordinary-enemies-rarel.md) | Faction enemy types are also dealt as ordinary enemies, rarely | accepted, amended by D-1223 | designer | 2026-12-02 |
 | [D-1220](D-1220-the-hold-as-built-in-v5-claude-s-choices.md) | The hold as built in v5 (Claude's choices) | accepted | claude | 2026-12-02 |
 | [D-1221](D-1221-the-unit-art-regenerate-as-built-in-v5-claude-s-choices.md) | The unit art regenerate as built in v5 (Claude's choices) | accepted | claude | 2026-12-02 |
 | [D-1222](D-1222-enemy-sheets-drawn-on-the-v76-template.md) | Enemy sheets drawn on the v76 template | accepted | designer | 2026-12-02 |
+| [D-1223](D-1223-the-engine-s-36-enemy-types-faction-types-dealt-by-conflict-and-debt-and-a-tenth-on-the-board.md) | The engine's 36 enemy types; faction types dealt by conflict and debt, and a tenth on the board | accepted | claude | 2026-12-02 |
 <!-- index:end -->

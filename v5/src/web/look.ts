@@ -4,6 +4,7 @@
 
 import type { Choice, Command, Foe, GameState, Merc } from '../engine/types';
 import { BATTLE_GLYPH, SKILL_GLYPH, TYPE_GLYPH, artKey, goodGlyph, manpowerWarn } from '../engine/index';
+import { STAND_IN } from '../engine/data';
 import UNIT_ART from './unit-art.json';
 import FOE_ART_JSON from './foe-art.json';
 import FOES_JSON from '../engine/data/foes.json';
@@ -112,6 +113,7 @@ const ART_FAMILY: Record<string, string> = {
   Skeletons: 'Undead', Ghosts: 'Undead', Vampires: 'Undead',
   Beasts: 'Beast', Insects: 'Beast', Dragons: 'Beast', Slimes: 'Beast', Plants: 'Beast',
   Constructs: 'Construct', Gargoyles: 'Construct', Eldritch: 'Eldritch', Spirits: 'Eldritch', Demons: 'Eldritch', Unknown: 'Unknown',
+  Zombies: 'Undead', Golems: 'Construct', Devils: 'Eldritch', // D-1218's new types (Claude's); Celestials, Slavers and the faction types Humanoid
 };
 const artFamily = (type: string | undefined): string => (type ? ART_FAMILY[type] ?? 'Humanoid' : 'Unknown');
 const FAMILY_ICON: Record<string, string> = { Humanoid: '🧑', Beast: '🐗', Undead: '💀', Construct: '⚙️', Eldritch: '👁️', Unknown: '❓' };
@@ -128,7 +130,10 @@ export const foeImg = (type: string | undefined, pose: Pose | 'face', boss = fal
 /** The enemy types with their own sheet (foe-art.json: slug -> type and the figure's height). One sheet a type; a boss wears it bigger. */
 const FOE_ART = FOE_ART_JSON as Record<string, { type: string; cm: number }>;
 export const foeSlug = (type: string | undefined): string => (type ?? '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-export const hasFoeArt = (type: string | undefined): boolean => foeSlug(type) in FOE_ART;
+const STAND_IN_SLUG: Record<string, string> = Object.fromEntries(Object.entries(STAND_IN).map(([t, x]) => [foeSlug(t), foeSlug(x)]));
+/** D-1218: the type sheet a type (or its slug) shows: its own, else its stand-in's (data/foes STAND_IN) until its own is cut. */
+export const foeSheetSlug = (type: string | undefined): string => { const k = foeSlug(type); return k in FOE_ART ? k : STAND_IN_SLUG[k] ?? k; };
+export const hasFoeArt = (type: string | undefined): boolean => foeSheetSlug(type) in FOE_ART;
 /** Abilities that work by an effect, not a big hit (heal, ward, rally, weaken, mark, the area spells): their user plays the cast pair. */
 const CAST_ABILITIES = new Set(['heal', 'selfheal', 'ward', 'rally', 'inspire', 'empower', 'weaken', 'areaweak', 'mark', 'area', 'slowarea', 'areastun', 'areadot', 'puredot', 'slowpuredot']);
 const ARCH_CLS = new Map((FOES_JSON as { archetypes: { name: string; cls: string }[] }).archetypes.map(a => [a.name, a.cls]));
@@ -139,7 +144,7 @@ export const foeCasts = (f: Pick<Foe, 'arch' | 'ability'>): boolean =>
  * a foe without a walk frame enters in idle while the ground scrolls; the beat's wind-up and blow are the attack pair, or the cast pair
  * for a caster; a downed foe lies as its corpse; a held pose stands idle. */
 export const foePlay = (type: string | undefined, act: Act, cast = false, down = false): { src: string[]; ms: number; loop: boolean } | null => {
-  const k = foeSlug(type);
+  const k = foeSheetSlug(type);
   if (!(k in FOE_ART)) return null;
   const f = (...n: string[]): string[] => n.map(x => `img/units/foes/type/${k}-${x}.webp`);
   if (down) return { src: f('corpse'), ms: 0, loop: false };
@@ -151,12 +156,12 @@ export const foePlay = (type: string | undefined, act: Act, cast = false, down =
 };
 /** Every frame of a type's sheet (preloading, and the stage keeps them all mounted). */
 export const foeFrames = (type: string | undefined): string[] => {
-  const k = foeSlug(type);
+  const k = foeSheetSlug(type);
   return k in FOE_ART ? ['idle', 'idle-b', 'windup', 'attack', 'hurt', 'corpse', 'cast-windup', 'cast'].map(x => `img/units/foes/type/${k}-${x}.webp`) : [];
 };
 /** A type's still picture (the quest card, the bars' headroom): its own sheet, else the family's (foeImg). */
 export const foeTypeImg = (type: string | undefined, pose: 'idle' | 'face', boss = false): string =>
-  hasFoeArt(type) ? `img/units/foes/type/${foeSlug(type)}-${pose}.webp` : foeImg(type, pose, boss);
+  hasFoeArt(type) ? `img/units/foes/type/${foeSheetSlug(type)}-${pose}.webp` : foeImg(type, pose, boss);
 
 /** Heights in cm, top of head (E-0041 prompt.mjs HEIGHTS): the GUI scales sprites and splashes by them. Looks only. */
 const HEIGHTS: Record<string, [number, number]> = {

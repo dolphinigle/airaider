@@ -3,7 +3,7 @@
 import { describe, expect, it } from 'vitest';
 import { P, newGame } from '../src/engine';
 import type { GameState, Quest } from '../src/engine/types';
-import { LOCATION_TYPES, LOCATIONS } from '../src/engine/data';
+import { ENEMY_TYPES, LOCATION_TYPES, LOCATIONS, locationFoe } from '../src/engine/data';
 import { prizeKind } from '../src/engine/data/checks';
 import { bossShare, makeBoard, questLocation } from '../src/engine/quest/board';
 import { advanceRun, startRun } from '../src/engine/quest/run';
@@ -35,14 +35,14 @@ describe('D-1103 point 339 (E-0404): a LOCATION hosts more enemy types than the 
 
 describe('D-1114: the place and the rooms', () => {
   const qs = boards(12);
-  it('every quest has a LOCATION its enemy type can be fought at, one of its type\'s weathers and an hour; every node a room of that LOCATION that hosts it', () => {
+  it('every quest has a LOCATION its enemy type (D-1218: a new type\'s stand-in) can be fought at, one of its type\'s weathers and an hour; every node a room of that LOCATION that hosts it', () => {
     for (const q of qs) {
-      const loc = questLocation(q);
-      expect(loc.enemies).toContain(q.foeType);
+      const loc = questLocation(q), foe = locationFoe(q.foeType);
+      expect(loc.enemies).toContain(foe);
       expect(q.place.dir).toBe(loc.dir);
       expect(loc.type).toBe(q.place.locationType);
       expect(q.place.location).toBe(loc.name);
-      expect(LOCATION_TYPES[q.place.locationType]!.lean[q.foeType]).toBeGreaterThan(0);
+      expect(LOCATION_TYPES[q.place.locationType]!.lean[foe]).toBeGreaterThan(0);
       expect(q.place.hour).toBeGreaterThanOrEqual(0); expect(q.place.hour).toBeLessThan(24);
       expect([...LOCATION_TYPES[q.place.locationType]!.weather, 'storm', 'fog']).toContain(q.place.weather); // an event's weather may win
       const last = q.nodes.map(n => n.kind).lastIndexOf('fight'), room = (slug?: string) => loc.rooms.find(r => r.slug === slug)!;
@@ -60,9 +60,11 @@ describe('D-1114: the place and the rooms', () => {
       }
     }
   });
-  it('the data: 230 LOCATIONs (Slavers in the data, never dealt: not in foes.json), each holding every prize and hazard', () => {
+  it('the data: 230 LOCATIONs, each holding every prize and hazard; each of the 36 enemy types (Slavers dealt since D-1218) is fought at some, its own or its stand-in\'s', () => {
     expect(LOCATIONS.length).toBe(230);
-    expect(qs.some(q => q.foeType === 'Slavers')).toBe(false);
+    expect(ENEMY_TYPES.length).toBe(36);
+    for (const t of ENEMY_TYPES) expect(LOCATIONS.some(l => l.enemies.includes(locationFoe(t.name))), t.name).toBe(true);
+    expect(locationFoe('Slavers')).toBe('Slavers');
     for (const l of LOCATIONS) for (const k of ['gold', 'lootbox', 'recruit', 'captive', 'relic', 'goods', 'item', 'healing', 'injure', 'strengthen', 'weaken', 'gate', 'wound']) expect(l.curios.some(c => c.holds.includes(k as never))).toBe(true);
   });
 });

@@ -329,17 +329,25 @@ describe('D-1123 a seeded game: the week step', () => {
     // week 2: Sylvar Glimmerbower never joins, three ties, a friendship drifts apart at week 17
     // merged D-1212 (Fat and Skinny gone, Tall and Short from the height: the RNG stream moves) with the hold (2026-12-02): re-pinned on the
     // merged tree: Rujiwati Tambunan joins the ties, a friendship drifts apart at week 30
+    // D-1219 (the enemy deal's weights, the 36 types): seed 9's quests move from week 1: Orelirion Larkweave and Savka Roslaniec join the
+    // ties, Asuro Bansag and Shurka Tarclub drift apart at 13 and become rivals at 17, two friendships drift apart at week 29
     expect(ties).toEqual([
       "8 Asuro Bansag and Shurka Tarclub became friends (a good time at the base).",
-      "15 Asuro Bansag and Rujiwati Tambunan became friends (a good time at the base).",
-      "23 Shurka Tarclub and Rujiwati Tambunan became friends (a good time at the base).",
-      "30 Shurka Tarclub and Rujiwati Tambunan drifted apart.",
+      "13 Asuro Bansag and Shurka Tarclub drifted apart.",
+      "17 Asuro Bansag and Shurka Tarclub became rivals (a bad time at the base).",
+      "22 Shurka Tarclub and Orelirion Larkweave became friends (a good time at the base).",
+      "24 Savka Roslaniec and Orelirion Larkweave became friends (a good time at the base).",
+      "26 Asuro Bansag and Orelirion Larkweave became friends (a good time at the base).",
+      "29 Savka Roslaniec and Orelirion Larkweave drifted apart.",
+      "29 Shurka Tarclub and Orelirion Larkweave drifted apart.",
     ]);
-    expect(s.report!.company ?? []).toEqual(["★ Shurka Tarclub and Rujiwati Tambunan drifted apart."]); // week 30's tie, posted
+    expect(s.report!.company ?? []).toEqual([]); // D-1219: no tie in week 30, nothing posted (was the drift)
     // the card: m1 holds no tie on the merged tree, so the card read is Shurka Tarclub's (in every tie above)
     const shurka = s.roster.mercs.find(m => m.name === 'Shurka Tarclub')!;
     expect(relationsView(s, shurka.id).rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      "on good terms with Rujiwati Tambunan \u00b7 10 \u00b7 -1 \u00b7 bad at the base (week 28)",
+      "rival of Asuro Bansag \u00b7 -28 \u00b7 -4 \u00b7 bad at the base (week 27)", // D-1219: seed 9's ties moved
+      "on good terms with Orelirion Larkweave \u00b7 15 \u00b7 -3 \u00b7 good at the base (week 30)",
+      "on good terms with Savka Roslaniec \u00b7 9 \u00b7 -1 \u00b7 bad at the base (week 30)",
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {

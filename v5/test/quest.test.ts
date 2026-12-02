@@ -6,7 +6,7 @@ import { attrTenths, choices, effLevel, newGame, P, skillAttr, step, worldView }
 import type { Command, GameEvent, GameState, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';
 import { applyBaseCommand, goodValue, makeBuilding, runHomeWork, treeOf } from '../src/engine/base';
-import { ATTRS, GOODS, JOBS } from '../src/engine/data';
+import { ATTRS, ENEMY_TYPE, GOODS, JOBS } from '../src/engine/data';
 import { newInjury, newRelic, sellables } from '../src/engine/roster';
 import { autoPick } from '../src/cli/policy';
 import { makeFoes, questMaxHp } from '../src/engine/fight';
@@ -113,7 +113,7 @@ describe('the quest card (quests.md "The quest card")', () => {
         expect(q.nodes.filter(n => n.kind === 'fight' && n.boss)).toHaveLength(q.difficulty === 'easy' ? 0 : 1);
         if (q.difficulty !== 'easy') expect(last.kind === 'fight' && last.boss).toBe(true);
         for (const n of q.nodes) if (n.kind === 'check') expect(n.skill).toBeTruthy();
-        if (q.foeType !== 'Unknown' && q.foeType !== 'Bandits') expect(q.weak && q.resist).toBeTruthy();
+        if (q.foeType !== 'Unknown') expect(!!(q.weak && q.resist)).toBe(!!ENEMY_TYPE[q.foeType]!.weak); // D-1218: the six neutral types have none
         // D-1103 point 154: the first check is the reward check (its prize), the rest hazards; no fight holds a piece
         q.nodes.filter(n => n.kind === 'check').forEach((n, i) => { if (n.kind === 'check') { expect(!!n.prize).toBe(i === 0); expect(n.place).toBeTruthy(); } });
       }

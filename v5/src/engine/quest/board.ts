@@ -4,12 +4,12 @@
 
 import { P, levelValue } from '../params';
 import { chance, float, int, pick, shuffle, weighted } from '../rng';
-import { BATTLE_MODS, DAMAGE_TYPES, ELITE_MODS, ENEMY_TYPES, LOCATIONS, LOCATION_TYPES, LOCATION_TYPE_NAMES, WEATHER_LABEL, elementType, locationOf, type BattleMod, type Curio, type DamageType, type HazardKind, type HoldKind, type Location, locationAt, locationsFor, type SkillName } from '../data';
+import { BATTLE_MODS, DAMAGE_TYPES, ELITE_MODS, ENEMY_TYPE, ENEMY_TYPES, LOCATIONS, LOCATION_TYPES, LOCATION_TYPE_NAMES, WEATHER_LABEL, elementType, locationOf, type BattleMod, type Curio, type DamageType, type HazardKind, type HoldKind, type Location, locationAt, locationFoe, locationsFor, factionFoeType, type EnemyType, type SkillName } from '../data';
 import type { CheckPrize, Difficulty, Drop, GameState, Merc, Quest, QuestNode, QuestPlace, QuestThreat, Run, TargetKind } from '../types';
 import { HAZARD_WORD, prizeKind } from '../data/checks';
 import { hash, hashPick, newId } from '../util';
 import { questDeal, questFoes, questPlace, questRequest, questText } from '../text';
-import { FACTION, envoyName, factionHook, factionLoot, factionOf, leanPick, rollDeal, rollWeird, stampDeal, type DealPick } from '../factions';
+import { FACTION, envoyName, factionHook, factionLoot, factionOf, leanPick, otherSide, rollDeal, rollWeird, stampDeal, type DealPick } from '../factions';
 import { edgeState, power } from '../fight';
 import { dealLine, fightSlots } from '../fight/foes';
 import { abilityLevel } from '../roster';
@@ -156,7 +156,7 @@ function checkLean(s: GameState, squad: Merc[], level: number, favoured?: readon
 
 /** The quest's LOCATION (D-1114, point 339): its place's; a hand-built quest without one falls back to its enemy type's own, then the first. */
 export const questLocation = (q: Pick<Quest, 'place' | 'foeType'>): Location =>
-  (q.place?.dir && locationAt(q.place.dir)) || (q.place && locationOf(q.place.locationType, q.foeType)) || LOCATIONS.find(l => l.enemy === q.foeType) || LOCATIONS[0]!;
+  (q.place?.dir && locationAt(q.place.dir)) || (q.place && locationOf(q.place.locationType, locationFoe(q.foeType))) || LOCATIONS.find(l => l.enemy === locationFoe(q.foeType)) || LOCATIONS[0]!;
 
 /**
  * D-1103 points 155, 247-249, 289 (D-1114): where a quest plays, dealt with the card. The location type by the enemy type's leanings (1-3,
@@ -164,7 +164,8 @@ export const questLocation = (q: Pick<Quest, 'place' | 'foeType'>): Location =>
  * another that allows it, E-0404); ONE weather, evenly over the type's kinds with clear among them, and the starting
  * hour (0-23), both hashed from the card (presentation only, no rng). A quest event's weather wins (makeBoard, events questSky).
  */
-function dealPlace(s: GameState, id: string, enemy: string, used: Set<string> = new Set()): QuestPlace {
+function dealPlace(s: GameState, id: string, foe: string, used: Set<string> = new Set()): QuestPlace {
+  const enemy = locationFoe(foe); // D-1218: a new type before its LOCATIONs are drawn is dealt to its stand-in's
   // D-1103 point 338 (the designer: "on a ny given weeks, no two same locations can appear as choices"): a LOCATION already on this
   // week's board is out; with none of the leaned types free, any free type of the enemy evenly (the card's rng)
   // drawn as before; only a type with no LOCATION left free is redrawn among the free leaned ones (the board's LOCATIONs by `dir`)
@@ -339,22 +340,32 @@ export const targetingOpen = (s: GameState): boolean => (s.base.buildings['War R
 /** The tier of a quest's level (P.quest.tierStart). */
 export const questTier = levelTier;
 
+/** D-1219: the enemy type a faction deal names: a military conflict's quest is fought against the other side's own forces (its faction type). */
+function conflictFoe(d: DealPick | null): string | undefined {
+  const e = d?.event, other = e?.stance === 'conflict' ? FACTION[otherSide(e, d!.faction.id)] : undefined;
+  return other ? factionFoeType(other.race)?.name : undefined;
+}
+
 /** One quest's skeleton: level, enemy type, mods, the node line with each fight's foes (D-0305, D-0310, E-0387). Drops and gold come after (fillRewards). */
 function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLevel: number, squad: Merc[], used?: Set<string>, dealt: DealPick | null = null, o: { foe?: string } = {}): Quest {
   const r = s.rng, q = P.quest;
   const id = newId(s, 'q'), level = Math.max(1, baseLevel); // R88 (D-1103 point 51): every card at the squad's level, no level offset
-  // E-0387 (D-1103 points 144-152): the enemy type fixes Weak and Resist (Storm = Lightning, Dark = Chaos); Bandits have none; Unknown
-  // keeps D-0310's deal of about 3 ordered pairs or none, of Physical, Fire, Frost, Lightning and Chaos (never Spirit, point 144)
-  // D-1103 point 338: an enemy type with no leaned LOCATION left free this week is not dealt (only then does the pick differ)
-  const leanFree = (e: string): boolean => LOCATION_TYPE_NAMES.some(t => (LOCATION_TYPES[t]?.lean[e] ?? 0) > 0 && locationsFor(t, e).some(l => !used?.has(l.dir)));
-  // D-1127: a threat card names its foes (the raid's bandits, the debtor's soldiers)
-  let type = (o.foe ? ENEMY_TYPES.find(t => t.name === o.foe) : undefined) ?? pick(r, ENEMY_TYPES);
-  if (used?.size && !leanFree(type.name)) { const ok = ENEMY_TYPES.filter(t => leanFree(t.name)); if (ok.length) type = pick(r, ok); }
+  // E-0387 (D-1103 points 144-152, D-1218): the enemy type fixes Weak and Resist (Storm = Lightning, Dark = Chaos); the six neutral types have
+  // none; Unknown keeps D-0310's deal of about 3 ordered pairs or none, of the six elements (D-1218: Spirit among them, amending point 144)
+  // D-1103 point 338: an enemy type with no leaned LOCATION left free this week is not dealt (only then does the pick differ; a new type reads its stand-in's)
+  const leanFree = (foe: string): boolean => { const e = locationFoe(foe); return LOCATION_TYPE_NAMES.some(t => (LOCATION_TYPES[t]?.lean[e] ?? 0) > 0 && locationsFor(t, e).some(l => !used?.has(l.dir))); };
+  // D-1127: a threat card names its foes (the raid's bandits, the debtor's faction type). D-1219: a military conflict's quest names the other
+  // side's faction type (the quest that lowers its favour); on every other card a faction type draws P.quest.factionFoeWeight of an ordinary
+  // type's weight, and never on a card its own faction brings (Claude's). A named type is never redrawn.
+  const named = o.foe ?? conflictFoe(dealt);
+  const weight = (t: EnemyType): number => (!t.faction ? 1 : t.faction === dealt?.faction.race ? 0 : q.factionFoeWeight);
+  let type = (named ? ENEMY_TYPE[named] : undefined) ?? weighted(r, ENEMY_TYPES, weight);
+  if (!named && used?.size && !leanFree(type.name)) { const ok = ENEMY_TYPES.filter(t => weight(t) > 0 && leanFree(t.name)); if (ok.length) type = weighted(r, ok, weight); }
   let weak: DamageType | null, resist: DamageType | null;
   const pairs: ([DamageType, DamageType] | null)[] = [];
   if (type.name === 'Unknown') {
     pairs.push(null);
-    for (let i = 0; i < q.unknownPairDeal; i++) { const [w, x] = shuffle(r, DAMAGE_TYPES.filter(t => t !== 'Spirit')); pairs.push([w!, x!]); }
+    for (let i = 0; i < q.unknownPairDeal; i++) { const [w, x] = shuffle(r, DAMAGE_TYPES); pairs.push([w!, x!]); }
     const p = pick(r, pairs);
     [weak, resist] = p ?? [null, null];
   } else [weak, resist] = [elementType(type.weak), elementType(type.resist)];
@@ -483,6 +494,8 @@ export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
   return [...(standing ? [...weekly, standing] : made), ...threats];
 }
 
+/** D-1219 (FT-051): a debtor's raid is its faction's own forces (its faction type); Soldiers with no faction. */
+const debtFoe = (t: QuestThreat): string => factionFoeType(FACTION[t.faction ?? '']?.race ?? '')?.name ?? 'Soldiers';
 /**
  * D-1127 (D-1103 points 481-487; the Events page "Threats"): a threat card, an extra card on the board (never one of its places). Its
  * level comes from Prestige like every quest's: a raid (or a debtor's) at the board's top open difficulty, the nightmare aside, at the
@@ -495,7 +508,7 @@ export function makeThreatQuest(s: GameState, t: QuestThreat): Quest {
   const d: Difficulty = t.kind === 'escape' && top === 'hard' ? 'medium' : top;
   const squad = d === 'easy' ? boardSquad(s, squadSize(s)) : boardSquad(s, 3);
   const used = new Set(s.quest.board.filter(q => q.place).map(q => questLocation(q).dir));
-  const q = makeQuest(s, d, cardSize(d, s), world, squad, used, null, t.kind === 'raid' ? { foe: 'Bandits' } : t.kind === 'debt' ? { foe: 'Soldiers' } : {});
+  const q = makeQuest(s, d, cardSize(d, s), world, squad, used, null, t.kind === 'raid' ? { foe: 'Bandits' } : t.kind === 'debt' ? { foe: debtFoe(t) } : {});
   q.threat = t;
   q.stands = t.due;
   const f = t.faction ? FACTION[t.faction] : undefined;

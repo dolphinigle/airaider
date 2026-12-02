@@ -912,6 +912,7 @@ export const P = {
     gateMinChance: 0.5,      //   a check is a gate (fail ends the quest) only if the board's squad passes it at least this often
                              //   (r7: was 0.3; gates at 48% ended 3 hards in playtest 5, the only hard losses once squad 3 came)
     unknownPairDeal: 3,      // combat.md: an Unknown family deals about 3 Weak/Resist pairs or none
+    factionFoeWeight: 0.1,   // D-1219 (Claude's, flagged): off its faction's conflict quests and debt raids, a faction enemy type draws a tenth of an ordinary type's weight
     // balance.md: Inn quality-star rows (v4; the lean budget, D-0472 item 1), % for 1 / 1½ / 2 / 2½ / 3 / 3½ / 4★; row = 1 + the Inn's output above 1 (innRowPerOutput)
 innRows: [
       // D-0668 (the designer, 2026-11-15: "i think 1star should be gone by wp 4, 1.5 by wp 8", a tiny chance of 3★ and up even at one work, rows past 7,

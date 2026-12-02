@@ -6,6 +6,7 @@
 
 import locJson from './locations.json';
 import type { SkillName } from './content';
+import { STAND_IN } from './foes';
 
 /** The seven prizes (D-1103 point 215) and six hazards (points 210-217) a curio can hold. */
 export type PrizeHold = 'gold' | 'lootbox' | 'recruit' | 'captive' | 'relic' | 'goods' | 'item';
@@ -39,5 +40,8 @@ const BY_DIR = new Map(L.locations.map(l => [l.dir, l]));
 export const locationAt = (dir: string): Location | undefined => BY_DIR.get(dir);
 /** D-1103 point 339 (E-0404): the LOCATIONs of a location type where an enemy type can be fought. */
 export const locationsFor = (type: string, enemy: string): Location[] => L.locations.filter(l => l.type === type && l.enemies.includes(enemy));
+const HOSTED = new Set(L.locations.flatMap(l => l.enemies));
+/** D-1218: the enemy type whose LOCATIONs a type is dealt to: its own, else (a new type before its LOCATIONs are drawn) its stand-in's (data/foes STAND_IN). */
+export const locationFoe = (enemy: string): string => (HOSTED.has(enemy) ? enemy : STAND_IN[enemy] ?? enemy);
 export const PRIZE_HOLDS: PrizeHold[] = ['gold', 'lootbox', 'recruit', 'captive', 'relic', 'goods', 'item'];
 export const HAZARD_KINDS: HazardKind[] = ['healing', 'injure', 'strengthen', 'weaken', 'gate', 'wound'];

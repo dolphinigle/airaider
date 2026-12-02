@@ -53,7 +53,7 @@ Written by `node tools/balance-apply.mjs` from the balance derivation (`tools/ba
 |---|---|---|
 | `abilities` | AB | `{id: {name, rule, parts, byArch?, scale?}}`: the 29 foe abilities. `parts[]` `{label, pct, worth}`: the first part is the damage %/s (of the foe's damage a second), the second its effect's size (Block 20, Weak 15, a DoT's 44.4, a cleave's next-foe 40); `pct` null where the page gives none. `byArch`: the damage %/s by archetype where the page names one each (Mark, Rally). `scale`: Berserk's and Execute's 0.9. The rules each id plays are `fight/foes.ts` `FOE_RULES`. |
 | `archetypes[]` | CLS | `{name, cls, role, ranks, hp, pool, job}`: the sixteen archetypes. `ranks` four letters for ranks 1-4 (S strong, w weak, - none); `hp` the HP share (damage share 1 − hp); `pool` ability ids. |
-| `types[]` | TYPES | `{name, resist, weak, people, look, lean}`: the 22 enemy types; `resist`/`weak` in the page's words (Storm, Dark: `elementType` maps them to Lightning, Chaos); `lean` 1-3 by archetype name. |
+| `types[]` | TYPES | `{name, resist, weak, people, look, lean, faction?}`: the 36 enemy types (D-1218); `resist`/`weak` in the page's words (Storm, Dark: `elementType` maps them to Lightning, Chaos), both null on the six neutral types; `lean` 1-3 by archetype name; `faction` the race of the faction whose own forces the type is (the nine faction types). |
 
 ## locations.json ← experiments/E-0398-*/curios (D-1114; `node scripts/port-locations.mjs`, not part of port-data)
 

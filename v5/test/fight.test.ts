@@ -320,11 +320,11 @@ describe('combat.md: foes and battle mods', () => {
     }
   });
 
-  it('C18, E-0387 section 2: Weak and Resist come from the enemy type (Storm = Lightning, Dark = Chaos); Unknown takes a dealt pair (never Spirit) or none; Bandits none', () => {
+  it('C18, E-0387 section 2, D-1218: Weak and Resist come from the enemy type (Storm = Lightning, Dark = Chaos); Unknown takes a dealt pair of the six elements (Spirit among them) or none; the six neutral types none', () => {
     for (const q of boards()) {
       const t = ENEMY_TYPE[q.foeType]!;
       expect(t).toBeTruthy();
-      if (q.foeType === 'Unknown') { if (q.weak) { expect(q.resist).not.toBe(q.weak); expect([q.weak, q.resist]).not.toContain('Spirit'); } else expect(q.resist).toBeNull(); }
+      if (q.foeType === 'Unknown') { if (q.weak) { expect(q.resist).not.toBe(q.weak); for (const x of [q.weak, q.resist]) expect(DAMAGE_TYPES).toContain(x); } else expect(q.resist).toBeNull(); }
       else expect({ weak: q.weak, resist: q.resist }).toEqual({ weak: elementType(t.weak), resist: elementType(t.resist) });
     }
   });

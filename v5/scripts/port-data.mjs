@@ -219,7 +219,7 @@ for (const [b, t] of Object.entries(trees)) {
 const research = { source: 'docs/research-mock.html', sections, trees, genericTree };
 
 // ---------- design/foe-archetypes.artifact.html → foes.json (D-1103 points 89-152; the build spec E-0387) ----------
-// AB: the abilities (each part [label, %/s, worth]); CLS: the sixteen archetypes by class; MERC: the mercs' pools by class; TYPES: the 22 enemy types and their leanings.
+// AB: the abilities (each part [label, %/s, worth]); CLS: the sixteen archetypes by class; MERC: the mercs' pools by class; TYPES: the 36 enemy types (D-1218) and their leanings.
 // Where a part's %/s is per archetype (Mark "77 / 76", Rally's damage in its rule text), the page names each archetype's number in
 // words ("a Witch 77, a Hexer 76"): read them as `byArch` (the archetype's damage %/s), so no number is typed here.
 const FA = 'design/foe-archetypes.artifact.html';
@@ -246,12 +246,14 @@ const foes = { source: `docs/${FA}`, abilities, archetypes, mercPools: F.MERC, t
 // id, so every string value loses its ids here: an id alone in brackets drops with the brackets, "(D-0574: the one Magic building)"
 // keeps its words, a bare id drops. Keys never change.
 const ID = String.raw`\b[DE]-\d{4}(?:\s*(?:\.\.|to)\s*[DE]-\d{4})?(?:\s+items?\s+\d+(?:\s*(?:,|and)\s*\d+)*)?\b`;
+// D-1103's points cited in brackets ("(points 290, 876)", "(point 557)") are record ids too; a bare "point" in a sentence is left
+const IN_BRACKETS = String.raw`(?:${ID}|\bpoints?\s+\d+(?:\s*(?:,|and|-|–)\s*\d+)*\b)`;
 function noRecordIds(t) {
-  if (!/\b[DE]-\d{4}\b/.test(t)) return t;
+  if (!/\b[DE]-\d{4}\b|\(([^()]*\s)?points?\s+\d/.test(t)) return t;
   return t
     .replace(/\s*\(([^()]*)\)/g, (all, inner) => {
-      if (!new RegExp(ID).test(inner)) return all;
-      const rest = inner.replace(new RegExp(`${ID}\\s*:\\s*`, 'g'), '').replace(new RegExp(`(?:\\s*[,;]\\s*)?${ID}`, 'g'), '').replace(/^\s*[,;]\s*/, '').trim();
+      if (!new RegExp(IN_BRACKETS).test(inner)) return all;
+      const rest = inner.replace(new RegExp(`${IN_BRACKETS}\\s*:\\s*`, 'g'), '').replace(new RegExp(`(?:\\s*[,;]\\s*)?${IN_BRACKETS}`, 'g'), '').replace(/^\s*[,;]\s*/, '').trim();
       return rest ? ` (${rest})` : '';
     })
     .replace(new RegExp(`\\s*${ID}`, 'g'), '');
