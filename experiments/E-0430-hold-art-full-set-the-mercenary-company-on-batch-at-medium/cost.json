@@ -1100,5 +1100,1392 @@
    "total_tokens": 2080
   },
   "cost": 0.02015
+ },
+ {
+  "at": "2026-12-01T21:10:00.633Z",
+  "id": "room-library-above",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 890,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 890
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2086
+  },
+  "cost": 0.02016
+ },
+ {
+  "at": "2026-12-01T21:10:00.731Z",
+  "id": "room-library-below",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 812,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 812
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2008
+  },
+  "cost": 0.01997
+ },
+ {
+  "at": "2026-12-01T21:10:00.775Z",
+  "id": "room-colosseum-above",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 923,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 923
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2119
+  },
+  "cost": 0.02025
+ },
+ {
+  "at": "2026-12-01T21:10:00.813Z",
+  "id": "room-colosseum-below",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 843,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 843
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2039
+  },
+  "cost": 0.02005
+ },
+ {
+  "at": "2026-12-01T21:10:00.851Z",
+  "id": "room-salon-above",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 891,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 891
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2087
+  },
+  "cost": 0.02017
+ },
+ {
+  "at": "2026-12-01T21:10:00.892Z",
+  "id": "room-salon-below",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 811,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 811
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2007
+  },
+  "cost": 0.01997
+ },
+ {
+  "at": "2026-12-01T21:10:00.931Z",
+  "id": "room-armory-above",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 890,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 890
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2086
+  },
+  "cost": 0.02016
+ },
+ {
+  "at": "2026-12-01T21:10:00.982Z",
+  "id": "room-armory-below",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 810,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 810
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2006
+  },
+  "cost": 0.01997
+ },
+ {
+  "at": "2026-12-01T21:10:01.018Z",
+  "id": "room-museum-above",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 889,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 889
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2085
+  },
+  "cost": 0.02016
+ },
+ {
+  "at": "2026-12-01T21:10:01.057Z",
+  "id": "room-museum-below",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 810,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 810
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2006
+  },
+  "cost": 0.01997
+ },
+ {
+  "at": "2026-12-01T21:10:01.095Z",
+  "id": "room-garden-above",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 884,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 884
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2080
+  },
+  "cost": 0.02015
+ },
+ {
+  "at": "2026-12-01T21:10:01.138Z",
+  "id": "room-garden-below",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 804,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 804
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2000
+  },
+  "cost": 0.01995
+ },
+ {
+  "at": "2026-12-01T21:10:01.189Z",
+  "id": "room-zoo-above",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 927,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 927
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2123
+  },
+  "cost": 0.02026
+ },
+ {
+  "at": "2026-12-01T21:10:01.231Z",
+  "id": "room-zoo-below",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 847,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 847
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2043
+  },
+  "cost": 0.02006
+ },
+ {
+  "at": "2026-12-01T21:10:01.268Z",
+  "id": "room-guild-hall-above",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 886,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 886
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2082
+  },
+  "cost": 0.02015
+ },
+ {
+  "at": "2026-12-01T21:10:01.304Z",
+  "id": "room-guild-hall-below",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 806,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 806
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2002
+  },
+  "cost": 0.01996
+ },
+ {
+  "at": "2026-12-01T21:10:01.342Z",
+  "id": "room-farm-above",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 895,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 895
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2091
+  },
+  "cost": 0.02018
+ },
+ {
+  "at": "2026-12-01T21:10:01.390Z",
+  "id": "room-pasture-above",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 915,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 915
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2111
+  },
+  "cost": 0.02023
+ },
+ {
+  "at": "2026-12-01T21:10:01.427Z",
+  "id": "room-hunters-lodge-above",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 896,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 896
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2092
+  },
+  "cost": 0.02018
+ },
+ {
+  "at": "2026-12-01T21:10:01.468Z",
+  "id": "room-hunters-lodge-below",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 816,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 816
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2012
+  },
+  "cost": 0.01998
+ },
+ {
+  "at": "2026-12-01T21:10:01.506Z",
+  "id": "room-work-yard-above",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 909,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 909
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2105
+  },
+  "cost": 0.02021
+ },
+ {
+  "at": "2026-12-01T21:10:01.548Z",
+  "id": "room-work-yard-below",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 829,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 829
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2025
+  },
+  "cost": 0.02001
+ },
+ {
+  "at": "2026-12-01T21:10:01.600Z",
+  "id": "room-mine-below",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 821,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 821
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2017
+  },
+  "cost": 0.01999
+ },
+ {
+  "at": "2026-12-01T21:10:01.635Z",
+  "id": "room-workshop-above",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 860,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 860
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2056
+  },
+  "cost": 0.02009
+ },
+ {
+  "at": "2026-12-01T21:10:01.674Z",
+  "id": "room-workshop-below",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 780,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 780
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 1976
+  },
+  "cost": 0.01989
+ },
+ {
+  "at": "2026-12-01T21:10:01.710Z",
+  "id": "room-tailor-above",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 866,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 866
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2062
+  },
+  "cost": 0.02011
+ },
+ {
+  "at": "2026-12-01T21:10:01.747Z",
+  "id": "room-tailor-below",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 787,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 787
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 1983
+  },
+  "cost": 0.01991
+ },
+ {
+  "at": "2026-12-01T21:10:01.784Z",
+  "id": "room-smithy-above",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 896,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 896
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2092
+  },
+  "cost": 0.02018
+ },
+ {
+  "at": "2026-12-01T21:10:01.833Z",
+  "id": "room-smithy-below",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 816,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 816
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2012
+  },
+  "cost": 0.01998
+ },
+ {
+  "at": "2026-12-01T21:10:01.871Z",
+  "id": "room-alchemy-lab-above",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 887,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 887
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2083
+  },
+  "cost": 0.02016
+ },
+ {
+  "at": "2026-12-01T21:10:01.910Z",
+  "id": "room-alchemy-lab-below",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 809,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 809
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2005
+  },
+  "cost": 0.01996
+ },
+ {
+  "at": "2026-12-01T21:10:01.946Z",
+  "id": "room-apothecary-above",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 881,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 881
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2077
+  },
+  "cost": 0.02014
+ },
+ {
+  "at": "2026-12-01T21:10:01.983Z",
+  "id": "room-apothecary-below",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 803,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 803
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 1999
+  },
+  "cost": 0.01995
+ },
+ {
+  "at": "2026-12-01T21:10:02.029Z",
+  "id": "room-kitchen-above",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 857,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 857
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2053
+  },
+  "cost": 0.02008
+ },
+ {
+  "at": "2026-12-01T21:10:02.071Z",
+  "id": "room-kitchen-below",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 777,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 777
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 1973
+  },
+  "cost": 0.01988
+ },
+ {
+  "at": "2026-12-01T21:10:02.109Z",
+  "id": "room-brewery-above",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 874,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 874
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2070
+  },
+  "cost": 0.02013
+ },
+ {
+  "at": "2026-12-01T21:10:02.147Z",
+  "id": "room-brewery-below",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 794,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 794
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 1990
+  },
+  "cost": 0.01992
+ },
+ {
+  "at": "2026-12-01T21:10:02.182Z",
+  "id": "room-shrine-above",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 871,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 871
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2067
+  },
+  "cost": 0.02012
+ },
+ {
+  "at": "2026-12-01T21:10:02.232Z",
+  "id": "room-shrine-below",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 791,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 791
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 1987
+  },
+  "cost": 0.01992
+ },
+ {
+  "at": "2026-12-01T21:10:02.269Z",
+  "id": "room-laboratory-above",
+  "batch": "batch_6b0ef3f4abd8819083b533cc5e81883e",
+  "usage": {
+   "input_tokens": 886,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 886
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2082
+  },
+  "cost": 0.02015
+ },
+ {
+  "at": "2026-12-01T23:35:03.835Z",
+  "id": "chibi-scriptorium",
+  "batch": "batch_6b0f1457e8e8819084f4ed4ee4791c49",
+  "usage": {
+   "input_tokens": 2185,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 673
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2528
+  },
+  "cost": 0.01288
+ },
+ {
+  "at": "2026-12-01T23:35:03.845Z",
+  "id": "chibi-atelier",
+  "batch": "batch_6b0f1457e8e8819084f4ed4ee4791c49",
+  "usage": {
+   "input_tokens": 2205,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 693
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2548
+  },
+  "cost": 0.01293
+ },
+ {
+  "at": "2026-12-01T23:35:03.855Z",
+  "id": "chibi-mess-hall",
+  "batch": "batch_6b0f1457e8e8819084f4ed4ee4791c49",
+  "usage": {
+   "input_tokens": 2181,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 669
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2524
+  },
+  "cost": 0.01287
+ },
+ {
+  "at": "2026-12-01T23:35:03.873Z",
+  "id": "chibi-tavern",
+  "batch": "batch_6b0f1457e8e8819084f4ed4ee4791c49",
+  "usage": {
+   "input_tokens": 2176,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 664
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2519
+  },
+  "cost": 0.01285
+ },
+ {
+  "at": "2026-12-01T23:35:03.881Z",
+  "id": "chibi-bathhouse",
+  "batch": "batch_6b0f1457e8e8819084f4ed4ee4791c49",
+  "usage": {
+   "input_tokens": 2170,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 658
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2513
+  },
+  "cost": 0.01284
+ },
+ {
+  "at": "2026-12-01T23:35:03.889Z",
+  "id": "chibi-laundry",
+  "batch": "batch_6b0f1457e8e8819084f4ed4ee4791c49",
+  "usage": {
+   "input_tokens": 2192,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 680
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2535
+  },
+  "cost": 0.01289
+ },
+ {
+  "at": "2026-12-01T23:35:03.898Z",
+  "id": "chibi-infirmary",
+  "batch": "batch_6b0f1457e8e8819084f4ed4ee4791c49",
+  "usage": {
+   "input_tokens": 2186,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 674
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2529
+  },
+  "cost": 0.01288
+ },
+ {
+  "at": "2026-12-01T23:35:03.906Z",
+  "id": "chibi-common-room",
+  "batch": "batch_6b0f1457e8e8819084f4ed4ee4791c49",
+  "usage": {
+   "input_tokens": 2181,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 669
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2524
+  },
+  "cost": 0.01287
+ },
+ {
+  "at": "2026-12-01T23:35:03.915Z",
+  "id": "chibi-dormitory",
+  "batch": "batch_6b0f1457e8e8819084f4ed4ee4791c49",
+  "usage": {
+   "input_tokens": 2183,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 671
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2526
+  },
+  "cost": 0.01287
+ },
+ {
+  "at": "2026-12-01T23:35:03.924Z",
+  "id": "chibi-prison",
+  "batch": "batch_6b0f1457e8e8819084f4ed4ee4791c49",
+  "usage": {
+   "input_tokens": 2176,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 664
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2519
+  },
+  "cost": 0.01285
+ },
+ {
+  "at": "2026-12-01T23:35:03.932Z",
+  "id": "chibi-torture-chamber",
+  "batch": "batch_6b0f1457e8e8819084f4ed4ee4791c49",
+  "usage": {
+   "input_tokens": 2182,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 670
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2525
+  },
+  "cost": 0.01287
+ },
+ {
+  "at": "2026-12-01T23:35:03.942Z",
+  "id": "chibi-thrall-mess",
+  "batch": "batch_6b0f1457e8e8819084f4ed4ee4791c49",
+  "usage": {
+   "input_tokens": 2198,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 686
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2541
+  },
+  "cost": 0.01291
+ },
+ {
+  "at": "2026-12-01T23:35:03.954Z",
+  "id": "chibi-discipline-yard",
+  "batch": "batch_6b0f1457e8e8819084f4ed4ee4791c49",
+  "usage": {
+   "input_tokens": 2176,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 664
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2519
+  },
+  "cost": 0.01285
+ },
+ {
+  "at": "2026-12-01T23:35:03.962Z",
+  "id": "chibi-captive-yard",
+  "batch": "batch_6b0f1457e8e8819084f4ed4ee4791c49",
+  "usage": {
+   "input_tokens": 2175,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 663
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2518
+  },
+  "cost": 0.01285
+ },
+ {
+  "at": "2026-12-01T23:35:03.969Z",
+  "id": "chibi-captive-market",
+  "batch": "batch_6b0f1457e8e8819084f4ed4ee4791c49",
+  "usage": {
+   "input_tokens": 2179,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 667
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2522
+  },
+  "cost": 0.01286
+ },
+ {
+  "at": "2026-12-01T23:35:03.978Z",
+  "id": "chibi-brokers-hall",
+  "batch": "batch_6b0f1457e8e8819084f4ed4ee4791c49",
+  "usage": {
+   "input_tokens": 2180,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 668
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2523
+  },
+  "cost": 0.01286
+ },
+ {
+  "at": "2026-12-01T23:35:03.985Z",
+  "id": "chibi-war-room",
+  "batch": "batch_6b0f1457e8e8819084f4ed4ee4791c49",
+  "usage": {
+   "input_tokens": 2184,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 672
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2527
+  },
+  "cost": 0.01287
+ },
+ {
+  "at": "2026-12-01T23:35:03.995Z",
+  "id": "chibi-arsenal",
+  "batch": "batch_6b0f1457e8e8819084f4ed4ee4791c49",
+  "usage": {
+   "input_tokens": 2180,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 668
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2523
+  },
+  "cost": 0.01286
+ },
+ {
+  "at": "2026-12-01T23:35:04.003Z",
+  "id": "chibi-inn",
+  "batch": "batch_6b0f1457e8e8819084f4ed4ee4791c49",
+  "usage": {
+   "input_tokens": 2193,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 681
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2536
+  },
+  "cost": 0.0129
+ },
+ {
+  "at": "2026-12-01T23:35:04.011Z",
+  "id": "chibi-reliquary",
+  "batch": "batch_6b0f1457e8e8819084f4ed4ee4791c49",
+  "usage": {
+   "input_tokens": 2189,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 677
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2532
+  },
+  "cost": 0.01289
+ },
+ {
+  "at": "2026-12-02T01:45:35.581Z",
+  "id": "room-reliquary-below",
+  "batch": "batch_6b0ef3f8fc98819082ab23fd2d7cf5a4",
+  "usage": {
+   "input_tokens": 805,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 805
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2001
+  },
+  "cost": 0.01995
+ },
+ {
+  "at": "2026-12-02T01:45:35.634Z",
+  "id": "room-training-ground-above",
+  "batch": "batch_6b0ef3f8fc98819082ab23fd2d7cf5a4",
+  "usage": {
+   "input_tokens": 865,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 865
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2061
+  },
+  "cost": 0.0201
+ },
+ {
+  "at": "2026-12-02T01:45:35.679Z",
+  "id": "room-training-ground-below",
+  "batch": "batch_6b0ef3f8fc98819082ab23fd2d7cf5a4",
+  "usage": {
+   "input_tokens": 785,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 785
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 1981
+  },
+  "cost": 0.0199
+ },
+ {
+  "at": "2026-12-02T01:45:35.716Z",
+  "id": "room-training-pit-above",
+  "batch": "batch_6b0ef3f8fc98819082ab23fd2d7cf5a4",
+  "usage": {
+   "input_tokens": 895,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 895
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2091
+  },
+  "cost": 0.02018
+ },
+ {
+  "at": "2026-12-02T01:45:35.755Z",
+  "id": "room-training-pit-below",
+  "batch": "batch_6b0ef3f8fc98819082ab23fd2d7cf5a4",
+  "usage": {
+   "input_tokens": 815,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 815
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2011
+  },
+  "cost": 0.01998
+ },
+ {
+  "at": "2026-12-02T01:45:35.791Z",
+  "id": "room-market-above",
+  "batch": "batch_6b0ef3f8fc98819082ab23fd2d7cf5a4",
+  "usage": {
+   "input_tokens": 869,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 869
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2065
+  },
+  "cost": 0.02011
+ },
+ {
+  "at": "2026-12-02T01:45:35.841Z",
+  "id": "room-market-below",
+  "batch": "batch_6b0ef3f8fc98819082ab23fd2d7cf5a4",
+  "usage": {
+   "input_tokens": 789,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 789
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 1985
+  },
+  "cost": 0.01991
+ },
+ {
+  "at": "2026-12-02T01:45:35.874Z",
+  "id": "room-contracts-office-above",
+  "batch": "batch_6b0ef3f8fc98819082ab23fd2d7cf5a4",
+  "usage": {
+   "input_tokens": 874,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 874
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2070
+  },
+  "cost": 0.02013
+ },
+ {
+  "at": "2026-12-02T01:45:35.912Z",
+  "id": "room-contracts-office-below",
+  "batch": "batch_6b0ef3f8fc98819082ab23fd2d7cf5a4",
+  "usage": {
+   "input_tokens": 795,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 795
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 1991
+  },
+  "cost": 0.01993
+ },
+ {
+  "at": "2026-12-02T01:45:35.947Z",
+  "id": "room-warehouse-above",
+  "batch": "batch_6b0ef3f8fc98819082ab23fd2d7cf5a4",
+  "usage": {
+   "input_tokens": 898,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 898
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2094
+  },
+  "cost": 0.02019
+ },
+ {
+  "at": "2026-12-02T01:45:35.998Z",
+  "id": "room-warehouse-below",
+  "batch": "batch_6b0ef3f8fc98819082ab23fd2d7cf5a4",
+  "usage": {
+   "input_tokens": 818,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 818
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2014
+  },
+  "cost": 0.01998
+ },
+ {
+  "at": "2026-12-02T01:45:36.043Z",
+  "id": "room-embassy-above",
+  "batch": "batch_6b0ef3f8fc98819082ab23fd2d7cf5a4",
+  "usage": {
+   "input_tokens": 885,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 885
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2081
+  },
+  "cost": 0.02015
+ },
+ {
+  "at": "2026-12-02T01:45:36.082Z",
+  "id": "room-embassy-below",
+  "batch": "batch_6b0ef3f8fc98819082ab23fd2d7cf5a4",
+  "usage": {
+   "input_tokens": 805,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 805
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2001
+  },
+  "cost": 0.01995
  }
 ]
