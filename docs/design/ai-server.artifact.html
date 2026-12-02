@@ -145,7 +145,7 @@ a{color:var(--s1)}
 <li><b>Hold</b> the call's top cost (its output cap at our price) in one transaction that also counts the rate limit. Not enough credits: <b>402</b>, and the game offers <i>Continue offline</i> or <i>Buy tokens</i> (point 893).</li>
 <li><b>Fill the template on the server</b> and call the provider. A 429 or 5xx before any answer gets one retry, then the fallback provider. A valid answer is never re-rolled (single-shot).</li>
 <li><b>Check the answer:</b> the schema, then moderation on every line the player will see (free at OpenAI). A flagged line counts as a failed call.</li>
-<li><b>Charge</b> what the provider metered, times the price table (point 871), and free the rest of the hold. A failed call charges nothing (Claude's proposal).</li>
+<li><b>Charge</b> what the provider metered, times the price table (point 871), and free the rest of the hold. A failed or flagged call charges nothing (the designer, D-1227).</li>
 <li><b>Answer</b> with the outputs, the charge and the new balance. Store the answer under its idempotency key for a day, so a retry after a dropped line returns it again for free.</li>
 </ol>
 </div>
@@ -252,12 +252,11 @@ a{color:var(--s1)}
 <div>
 <h2>Open, for the designer</h2>
 <ol>
-<li><b>A failed or flagged call costs nothing?</b> Claude: yes.</li>
 <li><b>Do credits expire, and can bought credits be refunded?</b> Claude: they never expire; refunds only through Steam's own refund of the purchase.</li>
 <li><b>A daily spend cap the player sees,</b> or only the hidden $3 guard? Claude: only the guard.</li>
 <li><b>Keep generated art 30 days</b> on our side, for content reports? Claude: yes, it costs cents.</li>
 </ol>
-<p class="note">Settled (D-1227): Cloud Run; one copy, a second only under load; the smallest database to start; no staging; just an endpoint, no load balancer.</p>
+<p class="note">Settled (D-1227): a failed or flagged call costs nothing; Cloud Run; one copy, a second only under load; the smallest database to start; no staging; just an endpoint, no load balancer.</p>
 <p><b>Verify before building (the designer):</b> it is not yet sure that Cloud Run suits the queued redraw jobs better than GKE. The build starts with a small mock of the job path on Cloud Run: Cloud Tasks calling the job route, a 3-minute redraw with a stubbed provider, a copy stopped mid-job, two copies under load, the database connections. It goes on only if that works; otherwise GKE.</p>
 </div>
 </div></section>

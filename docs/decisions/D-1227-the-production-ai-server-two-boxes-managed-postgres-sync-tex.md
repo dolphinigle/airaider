@@ -29,7 +29,7 @@ Proposed in full on the AI server page's Production design tab (https://claude.a
 - **Running it:** one container image (Node plus Python for the cut), built by GitHub Actions on a `server-v*` tag into Artifact Registry; a new revision deploys with no traffic and its own test address, is smoke-tested, then takes the traffic (a rollback moves it back); add-then-remove database changes; Cloud SQL daily backups and point-in-time restore; Cloud Monitoring, Sentry, Better Stack; alerts on provider errors, spend, credit runway, job wait and the Google budget; 99.5% a month (offline mode covers the rest).
 - **About three weeks to build** once started, after the Steamworks app, publisher key, legal entity, terms and privacy policy, a Google Cloud billing account and OpenAI's Grow tier; the game side waits on the engine choice (FT-031).
 
-Open for the designer: (1) a failed or flagged call costs nothing (Claude: yes); (2) credits never expire, refunds only through Steam (Claude's proposal); (3) only a hidden daily spend guard, no visible cap (Claude's proposal); (4) keep generated art 30 days for content reports (Claude: yes).
+Open for the designer: (1) credits never expire, refunds only through Steam (Claude's proposal); (2) only a hidden daily spend guard, no visible cap (Claude's proposal); (3) keep generated art 30 days for content reports (Claude: yes).
 
 ## The designer's answers so far (2026-12-02)
 
@@ -40,6 +40,8 @@ Then, on Claude's comparison of Cloud Run and GKE, verbatim: "ok lets do cloud r
 Then, verbatim: "ok just put notes that i am unsure if cloud run works better than GKE for our case with async jobs, so when we actually implement they should verify this / mock the implementation first to experiment if it actually works." So the build starts with a mock of the redraw job path on Cloud Run (Cloud Tasks calling the job route, a 3-minute job on a stubbed provider, a copy stopped mid-job, two copies under load, the database connections), recorded as an experiment; Cloud Run stays only if it works, else GKE.
 
 So: Google Cloud Run; one app server, a second only under high load; the smallest database to start (Cloud SQL db-f1-micro, about $10); no staging; no load balancer, just one fixed endpoint. With these cuts, Claude's figures: GKE about $41 a month flat (one e2-medium node, its IP, f1-micro, Cloudflare Tunnel and a domain); Hetzner about $28 with Neon or $8 with Postgres on the box.
+
+On the open points, verbatim: "(1) yes failed or flagged costs nothing". So a call that fails, or whose answer moderation flags, charges the player nothing: its hold is released in full and we carry the provider cost (D-1217's open "is a failed call charged" is answered).
 
 ## Consequences
 
