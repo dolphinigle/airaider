@@ -1,0 +1,122 @@
+{
+  "plants/Animal Master": {
+    "member": "dryads and alraune", "people": true, "race": "dryad", "gender": "woman", "heritage": "", "skin": "olive-green", "build": "athletic",
+    "body": "an athletic adult dryad with long limbs, olive-green skin and small woody plates along her forearms",
+    "face": "a long olive-green face, a straight broad nose, a ring of deep amber around each pupil and stiff black hair sweeping to one side",
+    "expression": "a cold measuring stare", "clothing_family": "non-revealing, body-hugging",
+    "clothes": "a fitted barkcloth coat with split tails, wide cuffs of glossy new leaves and laced knee boots",
+    "details": "three seed rings wound around one wrist",
+    "gear": "a waist-high flytrap with a broad round base and two pale green jaws, guided by her empty hands", "item": "companion",
+    "poses": {
+      "idle": "feet planted apart, hands low and open, the flytrap crouched on its broad stem base beside her front boot",
+      "hurt": "one foot sliding back, a barkcloth cuff split, the flytrap drawing its pale jaws in close beside her boot",
+      "cry": "knees bent wide and jaw set, both hands raised to chest level, the flytrap opening its jaws below them",
+      "kneel": "on one knee with one palm on the ground, the flytrap leaning low beside her with its jaws held shut",
+      "windup": "feet braced, elbows tucked, one hand curling inward as the flytrap turns its base to face the right",
+      "attack": "one sharp step right, her open hand low, the flytrap lunging right in a wide arc at full reach",
+      "corpse": "curled dead on her side, knees drawn up, the flytrap folded lifeless at her boots with its jaws sideways",
+      "castWindup": "feet close and knees bent, both open hands close together as the flytrap bunches in beside her lead knee",
+      "cast": "planted wide as the front hand presses right, the flytrap extending its stiff stem right with both jaws open"
+    }
+  },
+  "golems/Animal Master": {
+    "member": "iron golems", "people": false, "race": "iron golem", "gender": "none", "heritage": "", "skin": "", "build": "compact iron hauler",
+    "body": "a compact upright iron golem with wide bowed legs, narrow shoulders and a rectangular torso fitted with small key slots",
+    "face": "a flat blank plate with twin deep eye slits and a rounded iron jaw",
+    "expression": "an unblinking stare from a slight forward tilt", "clothing_family": "none", "clothes": "none",
+    "look": "An iron hauler with a small clay boar that follows its angular gestures", "tone": "fearsome",
+    "details": "rust red in the deeper joints and clean forge scale on the outer surfaces",
+    "gear": "a low clay boar with iron tusks and two ridges of stamped clay, directed with one open hand", "item": "companion",
+    "poses": {
+      "idle": "feet wide, one open hand down at waist level, the clay boar squared to the right in front of its ankles",
+      "hurt": "one leg jerking backward, the torso tipped, the clay boar tightening beside its feet with both tusks held low",
+      "cry": "knees braced, both arms held rigid by its torso, the clay boar raising its snout toward the right",
+      "kneel": "one knee planted, the blocky head tilted down, the clay boar crouching close under its raised shin",
+      "windup": "feet planted wide, one open hand drawn close to the chest, the clay boar set low beside the near foot",
+      "attack": "one hard step right, its hand extended at waist height, the clay boar charging to the right with lowered tusks",
+      "corpse": "collapsed lifeless onto its side with both knees folded, the clay boar lying dead against its shins with tusks visible",
+      "castWindup": "feet planted, one hand pressed flat to a key slot as the clay boar squares its forelegs at the right",
+      "cast": "a short step right as its palm points right at full length, the clay boar bounding along the ground"
+    }
+  },
+  "beasts/Sniper": {
+    "member": "wild beasts", "people": false, "race": "porcupine", "gender": "none", "heritage": "", "skin": "", "build": "long-backed",
+    "body": "a long-backed porcupine with a high fan of charcoal quills and a narrow pale ridge of unusually long shooting quills",
+    "face": "a low narrow muzzle with a split pale stripe and close-set slate eyes",
+    "expression": "a still intent stare", "clothing_family": "none", "clothes": "none",
+    "look": "A long-bodied ridge porcupine with a narrow line of oversized quills sighted like a bow",
+    "tone": "fearsome", "details": "amber rings along the distal half of each long quill",
+    "gear": "a single rigid shooting quill aligned along the middle of its back, with smaller quills around the base", "item": "natural, quill",
+    "poses": {
+      "idle": "all four feet planted, head low and quills swept flat except the rigid centre quill, aimed along its back",
+      "hurt": "all four legs crouched, its muzzle dragged sideways and the tall quill tilted askew above the flattened ridge",
+      "cry": "forefeet firmly planted, muzzle lifted with lips drawn back, its quills starting to open into a tight fan",
+      "kneel": "body hunched low on folded legs, its nose against the ground and its quills still angled toward the right",
+      "windup": "hind feet dug in, all short quills held tight, its tall centre quill lined up toward the right",
+      "attack": "body crouched on four braced feet, the single long quill snapping straight right while the other quills stay folded",
+      "corpse": "lying dead curled on its side, snout slack beside folded forefeet, quills flattened close enough to clear the cell edges",
+      "castWindup": "all four feet low, head tucked, the quills making a narrow upright fan close against its own outline",
+      "cast": "front feet stamping low as its ridge flexes right, the central quill held at full reach above its lowered muzzle"
+    }
+  },
+  "beasts/Alchemist": {
+    "member": "wild beasts", "people": false, "race": "polecat", "gender": "none", "heritage": "", "skin": "", "build": "long and low",
+    "body": "a large low polecat with striped dark fur, rounded haunches and paired hard amber musk sacs close below the jaw",
+    "face": "a narrow black muzzle with white cheek stripes and small flat ears",
+    "expression": "a hostile crooked snarl", "clothing_family": "none", "clothes": "none",
+    "look": "A broad striped polecat with hard throwaway resin pellets in its two cheek sacs",
+    "tone": "fearsome", "details": "dull yellow rings on both cheeks above the amber sacs",
+    "gear": "its cheek sacs and compact amber pellets, released in an arc from its mouth", "item": "natural, mouth",
+    "poses": {
+      "idle": "all four paws planted under its long body, snout angled right with both amber cheek sacs snug below its jaw",
+      "hurt": "front paws braced, head jerked sideward and low, the near sac held tight against the side of its neck",
+      "cry": "forelegs low, body arched only slightly, upper lip drawn back and both little ears flat against the skull",
+      "kneel": "all paws bent low, its body resting close to the ground while its swollen cheek sacs stay in profile",
+      "windup": "hind paws tucked beneath its hips, head set low and drawn inward, compact pellet visible just inside its mouth",
+      "attack": "short front step right, muzzle flicking upward and right as a solid amber pellet leaves its mouth in a shallow arc",
+      "corpse": "dead and folded on its side, legs limp and close, one cracked amber sac lying against its lowered muzzle",
+      "castWindup": "all four paws braced close, head fixed to the right with its throat compressed and cheek sacs held apart",
+      "cast": "front paws stretched low to the right, jaw extended and one hard amber pellet pitched down to the right"
+    }
+  },
+  "beasts/Animal Master": {
+    "member": "wild beasts", "people": false, "race": "dire wolf", "gender": "none", "heritage": "", "skin": "", "build": "high-shouldered",
+    "body": "a high-shouldered black dire wolf with heavy forelegs and a single black raven parked low against its near flank",
+    "face": "a broad black muzzle, small ears and a narrow pale patch above one eye",
+    "expression": "a grim steady stare", "clothing_family": "none", "clothes": "none",
+    "look": "A black dire wolf whose raven companion waits for a small signal from its head",
+    "tone": "fearsome", "details": "pale bands of guard hair high on the flank",
+    "gear": "a low-perched black raven, its beak and folded wings visible alongside the wolf", "item": "companion",
+    "poses": {
+      "idle": "paws planted low, head pointed right, the raven waiting on the ground close to the wolf's foreleg",
+      "hurt": "front paws skidding back, ears folded, the raven crouched close to its flank with both wings held in",
+      "cry": "forelegs planted wide and muzzle raised to shoulder height, the raven watching beside one forepaw with folded wings",
+      "kneel": "all four paws drawn low under its weight, the raven standing by its shoulder with its head turned",
+      "windup": "hind legs bent and head dipping, the raven balanced low on its feet and pointed toward the right",
+      "attack": "one long step right and the wolf's jaw flicking upward, the raven launching low to the right with wings extended",
+      "corpse": "curled dead on its side with paws slack, the raven lying lifeless close against its near foreleg with folded wings",
+      "castWindup": "paws braced, head close to shoulder level, the raven crouched at its foreleg with its beak pointing right",
+      "cast": "the wolf holding its paws low as it turns its muzzle right, the raven stretching in a shallow glide right"
+    }
+  },
+  "beasts/Thrower": {
+    "member": "wild beasts", "people": false, "race": "crag ape", "gender": "none", "heritage": "", "skin": "", "build": "long-armed",
+    "body": "a long-armed crag ape with bowed legs, a deep slate coat and pale ropey hair along both thick forearms",
+    "face": "a flat dark muzzle with a low square brow and a chipped lower tusk",
+    "expression": "a hard fixed scowl", "clothing_family": "none", "clothes": "none",
+    "look": "A slate-furred crag ape that hurls a single dense slab of hill stone",
+    "tone": "fearsome", "details": "a pale diagonal patch across the outside of the throwing arm",
+    "gear": "one palm-sized chipped granite stone in its right hand", "item": "natural, throwing hand", "held": ["stone"],
+    "poses": {
+      "idle": "feet wide and knees bowed, one fist braced before its hip with the granite stone visible in its other hand",
+      "hurt": "one foot skidding wide, head tucked, the stone still locked in its downturned right fist close to its ribs",
+      "cry": "feet planted, lips pulled back, the fist with the stone held against its chest and its other fist clenched low",
+      "kneel": "knees bent low and one knuckle planted, its stone held beside the calf by its right hand",
+      "windup": "feet planted, stone drawn alongside its right ear in a short tight arc, left knuckles still close to the chest",
+      "attack": "one foot stamping right, right arm opened at full length as the granite stone is released straight toward the right",
+      "corpse": "curled dead on its side, long arms drawn close, the stone lying still between two folded knees",
+      "castWindup": "heels down and knees bent, stone tight between both hands near its chest, its broad head lowered",
+      "cast": "one wide step right with its shoulders low, right hand thrusting the granite stone right in a shallow throw"
+    }
+  }
+}

@@ -3,6 +3,7 @@
 import argparse
 import json
 import re
+from collections import Counter
 from itertools import permutations
 from math import dist
 from pathlib import Path
@@ -80,6 +81,58 @@ ATTACK_BEATS = {
     'Animal Master': 'a clipped final signal',
 }
 
+PEOPLE_PERSONAS = {
+    'brute': ('blunt, relentless', 'puts their weight behind each motion'),
+    'sadist': ('cold, exacting', 'waits for a flinch before committing'),
+    'zealot': ('severe, devout', 'starts each bout with a short ritual'),
+    'tyrant': ('imperious, rigid', 'signals like the rest of the line owes them obedience'),
+    'schemer': ('wary, calculating', 'looks for a second target before committing to the first'),
+    'cold killer': ('quiet, precise', 'keeps watching the opening after every strike'),
+    'savage': ('fierce, impatient', 'throws their weight forward as soon as a gap opens'),
+    'fanatic': ('grim, fixated', 'keeps the same ritual despite a fractured line'),
+    'butcher': ('methodical, harsh', 'squares up and repeats the same motion until the line yields'),
+    'mocking duelist': ('haughty, deft', 'deliberately leaves a narrow opening to bait a reply'),
+    'hollow puppet': ('stiff, watchful', 'resets to the same posture between blows'),
+    'glutton for power': ('hungry, deliberate', 'lingers over the handoff from one move to the next'),
+}
+
+MONSTER_PERSONAS = {
+    'apex predator': ('alert, patient', 'stillness gives way to a sudden straight-line attack'),
+    'ancient sovereign': ('slow, imperious', 'holds a stance as though it expects the line to move first'),
+    'territorial brute': ('reactive, heavy', 'plants its weight over the same narrow patch of ground'),
+    'cunning stalker': ('quiet, wary', 'aims while keeping close to its own outline'),
+    'hive mind': ('rhythmic, intent', 'moves in short patterned starts and stops'),
+    'relentless sentinel': ('rigid, persistent', 'returns to the same blocking posture after each move'),
+    'devourer': ('ravenous, blunt', 'keeps its forward edge aimed at the nearest prey'),
+    'abomination': ('erratic, alert', 'twists back to centre after an abrupt release'),
+}
+
+
+def elite_persona(row, name, local, across):
+    role = row['archetype']
+    choices = PEOPLE_PERSONAS if row['people'] else MONSTER_PERSONAS
+    allowed = [f for f in choices if local[f] < 8 and across[role, f] < 4]
+    if not allowed:
+        raise ValueError(f'{name}: all persona families are full')
+    family = min(allowed, key=lambda f: (local[f], across[role, f], f != row['archetype_family']))
+    local[family] += 1
+    across[role, family] += 1
+    temperament, behavior = choices[family]
+    return family, f'{name} {behavior[0].lower() + behavior[1:]}', temperament
+
+
+def read_variants():
+    variants = {}
+    for line in (DESIGN / 'enemy-elite-variants.tsv').read_text().splitlines():
+        if not line or line.startswith('#'):
+            continue
+        slug, role, source, name, member, detail = line.split('|')
+        key = (slug, role)
+        if key in variants or source not in ('normal', 'boss', 'bespoke') or not name or not detail:
+            raise ValueError(f'invalid elite variant: {key}')
+        variants[key] = source, name, member, detail
+    return variants
+
 
 def read_profiles():
     profiles = {}
@@ -139,25 +192,74 @@ def elite_palette(normal, faction, used, slug):
     raise ValueError(f"{slug}: no distinct palette for {normal['name']}")
 
 
-def elite_row(normal, pose_row, company, material, colors, accent):
-    role = normal['archetype']
-    person = normal['people']
-    marker = ROLE[role][0 if person else 1]
-    fitted = f'{marker} in {material}' if person else f'{marker}, textured like {material}'
-    name = f"{normal['name']} of {company}"
+WORD = re.compile(r"[A-Za-z0-9'-]+")
+STANCE = re.compile(r'\b(feet|foot|knees?|legs?|stance|crouch\w*|kneel\w*|toes|heels?|stride|step\w*|lung\w*|squat\w*|sitting|seated|planted|braced|haunches|paws?|claws?|talons?|hooves|hoof|base|coils?|roots?|tail|tentacles?|hover\w*|float\w*|drift\w*|limbs|lying|sprawled|heap|slumped|crumpled|collapsed|flat|pool|puddle|mound|tendrils?|stalk|trunk|wings?|on all fours|spread out)\b', re.I)
+
+
+def elite_attack(line, beat, held, used):
+    def allowed(candidate):
+        return 15 <= len(WORD.findall(candidate)) <= 30 and candidate.lower() not in used
+
+    for finish in (beat, 'a short abrupt stop'):
+        candidate = f'{line}; {finish}'
+        if allowed(candidate):
+            return candidate
+    parts = [part.strip() for part in line.split(',')]
+    for i in range(len(parts) - 1, 0, -1):
+        trimmed = ', '.join(parts[:i] + parts[i + 1:])
+        if re.search(r'\bright\b', trimmed, re.I) and STANCE.search(trimmed) and all(h.lower() in trimmed.lower() for h in held):
+            for finish in (beat, 'a short abrupt stop'):
+                candidate = f'{trimmed}; {finish}'
+                if allowed(candidate):
+                    return candidate
+    # A long single clause already has its fighting pose and all its gear.
+    directed = re.sub(r'\b(?:toward|towards|to) the right\b', 'hard right', line, count=1)
+    if directed != line and allowed(directed):
+        return directed
+    directed = re.sub(r'\b(full reach|at full length|full extension)\b', 'full stretch', line, count=1)
+    if directed != line and allowed(directed):
+        return directed
+    raise ValueError(f'cannot fit a distinct elite attack within 30 words: {line}')
+
+
+def elite_row(source, pose_row, name, marker, material, colors, accent, height, member, local, across, attacks):
+    role = source['archetype']
+    person = source['people']
+    fitted = f'{marker} in {material}, edged in {accent}' if person else f'{marker}, textured like {material} and edged in {accent}'
+    family, twist, personality = elite_persona(source, name, local, across)
     poses = {}
     for slot, beats in POSE_BEATS.items():
         line = pose_row['poses'][slot].rstrip('.')
-        beat = ATTACK_BEATS[role] if slot == 'attack' else beats[person]
-        layered = f'{line}; {beat}'
+        line = re.sub(r',?\s*(?:the|its|his|her) tongue between (?:its|his|her) teeth', '', line, flags=re.I)
+        if slot == 'attack':
+            poses[slot] = elite_attack(line, ATTACK_BEATS[role], pose_row['held'], attacks)
+            attacks.add(poses[slot].lower())
+            continue
+        layered = f'{line}; {beats[person]}'
         # Keep the original gear and stance when a pose is already near the cap.
-        poses[slot] = layered if len(re.findall(r"[A-Za-z0-9'-]+", layered)) <= 30 else line
+        poses[slot] = layered if len(WORD.findall(layered)) <= 30 else line
+    expression = source['expression']
+    if re.search(r'smil|grin|smirk|tongue', expression, re.I):
+        expression = 'a thin-lipped look of contempt'
+    tone = source.get('tone')
+    if tone == 'cute':
+        if local['cute tone'] < 4:
+            local['cute tone'] += 1
+        else:
+            tone = 'cool'
     return {
-        **normal,
+        **{key: value for key, value in source.items() if key not in ('splash', 'signature')},
         'rank': 'elite',
         'name': name,
-        'details': f"{fitted}, edged in {accent}; {normal['details']}",
-        'twist': f"{company} veteran; {normal['twist']}",
+        'member': member or source['member'],
+        'height_cm': height,
+        'expression': expression,
+        'archetype_family': family,
+        'twist': twist,
+        'personality': personality,
+        **({'tone': tone} if tone else {}),
+        'clothes': f"{fitted} over {source['clothes']}" if person else source['clothes'],
+        'details': source['details'] if person else f"{fitted}; {source['details']}",
         'colors': colors,
         'held': pose_row['held'],
         'poses': poses,
@@ -167,6 +269,8 @@ def elite_row(normal, pose_row, company, material, colors, accent):
 def build():
     base = json.loads(OUT.read_text())
     profiles = read_profiles()
+    variants = read_variants()
+    bespoke = json.loads((DESIGN / 'enemy-elite-bespoke.json').read_text())
     types = {t['id']: t for t in base['types']}
     if profiles.keys() != types.keys():
         raise ValueError('elite profiles and enemy types differ')
@@ -175,8 +279,11 @@ def build():
         raise ValueError('elite role notes and enemy archetypes differ')
 
     result = {}
-    for source in ('E-0403', 'E-0432'):
-        exp, = (ROOT / 'experiments').glob(f'{source}-*')
+    across = Counter()
+    sources = [next((ROOT / 'experiments').glob(f'{source}-*')) for source in ('E-0403', 'E-0432')]
+    attacks = {row['poses']['attack'].lower() for exp in sources for file in (exp / 'poses').glob('*.json')
+               for row in json.loads(file.read_text())}
+    for exp in sources:
         for tf in sorted((exp / 'table').glob('*.json')):
             slug = tf.stem
             table = json.loads(tf.read_text())
@@ -185,15 +292,29 @@ def build():
                 raise ValueError(f'{slug}: duplicate type or missing pose rows')
             faction = [rgb(hex_color) for _, hex_color in types[slug]['palette']]
             used = [[rgb(hex_color) for _, hex_color in row['colors']] for row in table]
+            local = Counter(row['archetype_family'] for row in table)
+            local['cute tone'] = sum(row.get('tone') == 'cute' for row in table)
+            by_role = {(r['archetype'], r['rank']): (r, p) for r, p in zip(table, posed)}
             rows = []
             for row, pose in zip(table, posed):
                 if any(row[k] != pose[k] for k in ('name', 'rank', 'archetype')):
                     raise ValueError(f"{slug}: poses do not match {row['name']}")
                 rows.append({**row, **pose})
                 if row['rank'] == 'normal':
-                    company, material = profiles[slug][groups[row['archetype']]]
-                    colors, accent = elite_palette(row, faction, used, slug)
-                    rows.append(elite_row(row, pose, company, material, colors, accent))
+                    role = row['archetype']
+                    company, material = profiles[slug][groups[role]]
+                    boss = by_role[role, 'boss'][0]
+                    kind, name, member, marker = variants.pop((slug, role), ('normal', f"{row['name']} of {company}", '', ''))
+                    if kind == 'bespoke':
+                        special = bespoke.pop(f'{slug}/{role}')
+                        source = {**row, **{k: v for k, v in special.items() if k not in ('poses', 'held')}}
+                        origin_pose = {**special, 'held': special.get('held', [])}
+                    else:
+                        source, origin_pose = by_role[role, kind]
+                    colors, accent = elite_palette(source, faction, used, slug)
+                    height = min(round(row['height_cm'] * 1.1), boss['height_cm'] - 1)
+                    marker = marker or ROLE[role][0 if source['people'] else 1]
+                    rows.append(elite_row(source, origin_pose, name, marker, material, colors, accent, height, member, local, across, attacks))
             expected = {(role, rank) for role in groups for rank in ('normal', 'elite', 'boss')}
             if len(rows) != len(expected) or {(row['archetype'], row['rank']) for row in rows} != expected:
                 raise ValueError(f'{slug}: expected all 48 archetype and rank pairs')
@@ -202,6 +323,8 @@ def build():
             result[slug] = rows
     if result.keys() != profiles.keys():
         raise ValueError('elite source tables and profiles differ')
+    if variants or bespoke:
+        raise ValueError('unused elite variant or bespoke entry')
     if len({row['name'] for rows in result.values() for row in rows if row['rank'] == 'elite'}) != 560:
         raise ValueError('elite names must be unique')
     return '{"arch":' + json.dumps(base['arch'], ensure_ascii=False) + ',\n"types":[\n' + ',\n'.join(
