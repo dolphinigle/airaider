@@ -34,7 +34,7 @@ label{display:block;font-weight:600;font-size:15px;margin:0 0 4px}
 .ctl output{float:right;font-variant-numeric:tabular-nums;font-weight:600}
 input[type=range]{width:100%;accent-color:var(--s2);height:28px}
 select{font:16px Inter,sans-serif;width:100%;padding:8px;border-radius:6px;border:1px solid var(--rule);background:var(--bg);color:var(--ink)}
-.total{font:600 clamp(40px,6vw,60px)/1 "Space Grotesk",sans-serif;white-space:nowrap}
+.total{font:600 clamp(30px,6vw,54px)/1.05 "Space Grotesk",sans-serif}
 .rows{margin-top:16px;display:grid;gap:8px}
 .row{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr) max-content;gap:10px;align-items:center;font-size:14px}
 .bar{height:16px;border-radius:0 4px 4px 0;background:var(--s1);min-width:2px}
@@ -105,7 +105,7 @@ a{color:var(--s1)}
 <tr><td>Moderation</td><td>OpenAI omni-moderation</td><td class="n">$0</td><td>Free for inputs to and outputs of OpenAI calls, with rate limits.</td></tr>
 <tr><td>Steam login and payments</td><td>Steam Web API (AuthenticateUserTicket, ISteamMicroTxn)</td><td class="n">$0</td><td>No fee for the calls. Valve's 30% comes out of each sale and is already counted in D-1217. Steam Direct's one-off $100 is not monthly.</td></tr>
 <tr><td><b>Total, fixed</b></td><td></td><td class="n"><b>≈ $8</b></td><td>About $24 on CPX22. The box mostly waits on OpenAI; the CPU work is cutting image sheets. A load test before launch sets when a second box is needed (Claude's estimate: not at launch).</td></tr>
-<tr><td>Free allowance</td><td>Comes with each copy, used once</td><td class="n">not monthly</td><td>Paid for by the game's price (point 895); the calculator shows its share of one copy. Its size is open (grand plan item 6). Leaks: a copy refunded after its allowance is spent, and Family Sharing. The server grants the allowance only to the owning SteamID (the Steam ticket says who owns the copy).</td></tr>
+<tr><td>Free allowance</td><td>Comes with each copy, used once</td><td class="n">not monthly</td><td>Paid for by the game's price (point 895); the calculator shows its share of one copy. Its size is open (grand plan item 6). One allowance for each purchase, granted once to the SteamID that owns the purchased copy (point 897). No purchase, no allowance: Family Sharing, free weekends, giveaway and press keys. The one leak left: a copy refunded after its allowance is spent.</td></tr>
 <tr><td>Paid AI use</td><td>Bought with tokens</td><td class="n">self-funding</td><td>$10 of tokens buys about $4 of provider spend; about $3 (US) or $1.83 (EU) is left after Steam and VAT (D-1217). The OpenAI balance is prepaid: cash tied up in advance, not an extra cost.</td></tr>
 </tbody></table></div>
 </div></section>
