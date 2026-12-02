@@ -6,7 +6,7 @@ import { traitMoraleOf } from '../../engine/base/week';
 import { payWords } from '../../engine/contracts';
 import { BATTLE_ITEMS, BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUILDING, NEEDS, decorName, needName } from '../../engine/data';
 import {
-  P, SHORTAGE_RULE, slotOf, TORTURE, controlView, defianceOf, limitLines, manpowerView, manpowerWords, mpText, pastCapText, prestigeBar, placeTier, placeName, placeShut, accessLock, accessView, hasAccess, needNotes, shortAfterWork, rationItems, activeNodes, activeTier, buildCost, buildable, nodeRecipes, recipeText, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing,
+  P, SHORTAGE_RULE, slotOf, TORTURE, controlView, defianceOf, limitLines, manpowerView, manpowerWords, mpText, prestigeBar, placeTier, placeName, placeShut, accessLock, accessView, hasAccess, needNotes, shortAfterWork, rationItems, activeNodes, activeTier, buildCost, buildable, nodeRecipes, recipeText, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing,
   relicSummary, servedItems, shortOf, effLevelText, treeOf, heldRelicLine, holderOf, relicMenuState, RELIQUARY, noticeLines, craftLines,
   unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   OFFICE, officeLines, PIT, penCap, pitXp, skillCapWhy, teacherSkill, trainerPlaces, trainerPlacesLocked, traineeOf, lessonScreen,
@@ -316,7 +316,7 @@ const housing = (name: 'Dormitory' | 'Prison'): Render => s => {
   });
   // E-0039 playtest: the next room's price and what stops it; D-1103 point 930: it is built from the Base screen's build menu (its bd id there)
   const rb = roomBuy(s, name);
-  if (rb) out.push(`  Next: ${rb.label}: ${chipsText(rb.chips)} · ${rb.choice ? `from the build menu (back to the Base screen, do ${rb.choice})` : rb.why.join('; ')}${pastCapText(s, name) ? ` · ${pastCapText(s, name)}` : ''}`); // D-0809 point 3
+  if (rb) out.push(`  Next: ${rb.label}: ${chipsText(rb.chips)} · ${rb.choice ? `from the build menu (back to the Base screen, do ${rb.choice})` : rb.why.join('; ')}`);
   out.push(`  Limits: ${limitLines(s).join(' · ')}`); // D-0813: the three limits and what is used
   if (name === 'Prison') out.push(`  Pens: ${s.roster.pens.length}/${penCap(s)} captives (see pens; +${P.captives.pensPerTier} a Prison tier)`, terrorLine(s)); // D-1063: the pens are the Prison's
   return out;

@@ -9,7 +9,7 @@
 import type { GameState } from '../../engine/types';
 import {
   buildMenu, buildingTree, buyPreviewText, jobLine, jobWho, treeJob, gaugeScale, choices, libraryOpen, prestigeInUse, previewBuy,
-  limitLines, manpowerWords, pastCapText, topBar, treeNodes, upkeep, upkeepState, type CostItem, type RNode, type RTree,
+  limitLines, manpowerWords, topBar, treeNodes, upkeep, upkeepState, type CostItem, type RNode, type RTree,
 } from '../../engine/index';
 import { r1, type Render } from './common';
 
@@ -54,7 +54,7 @@ function treeLines(s: GameState, t: RTree): string[] {
   if (tj) out.push(`👤 ${jobLine(t.building)} (${jobWho(tj).text})`); // the GUI's Job line under the role, its who icons as words (D-0842, D-0844)
   const key = keyText(t), full = t.state === 'built' ? `${t.stepName}: full at ${r1(gaugeScale(s, t.building))}` : '';
   out.push([key, full, `${t.ready} ready`].filter(Boolean).join(' · '));
-  if (t.building === 'Dormitory' || t.building === 'Prison') out.push(`Limits: ${limitLines(s).join(' · ')}${pastCapText(s, t.building) ? ` · ${pastCapText(s, t.building)}` : ''}`); // D-0813, D-0809 point 3
+  if (t.building === 'Dormitory' || t.building === 'Prison') out.push(`Limits: ${limitLines(s).join(' · ')}`); // D-0813
   t.rows.forEach((r, i) => {
     out.push(`STEP ${i + 1}${r.step ? ` · ${nodeLine(r.step).replace(`${r.step.icon} `, '')}` : ` · ${r.name}`}`);
     for (const n of r.nodes) out.push(`    ${nodeLine(n)}`);

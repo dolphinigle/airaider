@@ -345,8 +345,6 @@ export const P = {
       gateByTier: [1, 3, 6, 10],
       autoGold: 161, // balance-numbers.md "prices": one T2 purchase; was 162
     },
-    // D-0809 point 3 (soft cap): past the top tier's cap a room or cell can still be bought, each at the rising price x this per room past the cap (compounding); the balancer's
-    extraRoomGrowth: 2,
     thrallHousing: 0.5,      // D-0810, D-0813, D-0843 (was 0.75, D-0816): a thrall takes this much of the overall manpower limit (a merc 1), so a Thrall master and his four thralls take three; captives in the pens take none
     targetStepWp: 40,        // D-0324 (Claude's reading): the listed "make until" choice raises a target by 40 WP of the good (40 wood, 10 iron)
     seedUnits: 3,            // balance.md: a seeded yield upgrade costs 3 units of that good (D-0305, D-0308)
@@ -373,9 +371,11 @@ export const P = {
     // building comes with one slot; another slot costs `price` x a room's price (the designer: "roughly the same as the current
     // \"build new room\" multiplied by 4"); D-1103 point 930: a room's price rises room by room (cost.room, was the band's one price);
     // the bands every `band` slots (12 beds, "ceiling" it) are the tier gate, each band opened by the next tier step: T1 holds 12 beds,
-    // T4 48; past that each slot costs extraRoomGrowth x more. Claude's numbers (4 beds, a band of 3 slots); was dormRooms and cells
-    // [3, 10, 20, 30, 40] (D-1161: rooms at build, then the bands of ten)
-    housing: { beds: 4, band: 3, price: 4, firstDorm: 0.25 }, // firstDorm: D-1103 point 929: the Dormitory's first room bought costs a quarter ("the first dormiotyr purchase should be discounted to 1/4th the current price")
+    // T4 48. Claude's numbers (4 beds, a band of 3 slots); was dormRooms and cells [3, 10, 20, 30, 40] (D-1161: rooms at build, then the
+    // bands of ten). `gold`: D-1103 point 933, the designer's prices of the slots bought, in order, the last for every further one ("ok make
+    // it like: 12, 100, 200, 400, 800, 1600, 10k, 20k each after"; were cost.room x price 4, the first Dormitory one x 0.25 (point 929), and
+    // past the top tier's 48 beds x2 a slot (D-0809 point 3, gone)); a slot's materials keep cost.room's share of its price
+    housing: { beds: 4, band: 3, gold: [12, 100, 200, 400, 800, 1600, 10000, 20000] },
     relicModByStar: [0.028, 0.063, 0.111, 0.174, 0.25], // balance-numbers.md "effectiveness": a relic's share by star (1 to 5★), on the unit holding it (D-1179: no building holds one): the quadratic through the anchors' relics' share / relics (D-1046); was [0.047, 0.101, 0.179, 0.279, 0.402]
   },
 

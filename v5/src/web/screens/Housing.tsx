@@ -7,7 +7,7 @@
 // (dreadStatus), each opening its building, the Control line (the Torture Chamber) and the door to the pens (D-1063: the Prison's). Every press is a listed choice or a walk through listed choices.
 
 import type { Choice, Merc } from '../../engine/types';
-import { NEED_GLYPH, P, TORTURE, choices, controlView, dreadStatus, housingCap, levelGate, limitLines, pastCapText, penCap, roomBuy } from '../../engine/index';
+import { NEED_GLYPH, P, TORTURE, choices, controlView, dreadStatus, housingCap, levelGate, limitLines, penCap, roomBuy } from '../../engine/index';
 import { BUILDINGS } from '../../engine/data';
 import { byId, findChoice } from '../look';
 import { walkToResearch } from '../researchView';
@@ -66,7 +66,7 @@ export function Housing({ s, cs, send, act }: ScreenProps) {
         <Chip icon={icon} n={`${used}/${h.rooms.length}`} tone={full ? 'warn' : 'plain'}
           tip={[`${Kind}s`, `${h.rooms.length} built, ${used} taken`, cap > h.rooms.length ? `up to ${cap} at this step` : 'more cost extra past the top step', dorm ? 'Each bed holds one merc, so beds cap the roster.' : 'Each cell holds one thrall.']} />
       } />
-      <ul className="hs-limits" data-testid="housing-limits">{limitLines(s).map(l => <li key={l}>{l}</li>)}{pastCapText(s, name) && <li className="warn">{pastCapText(s, name)}</li>}</ul>
+      <ul className="hs-limits" data-testid="housing-limits">{limitLines(s).map(l => <li key={l}>{l}</li>)}</ul>
       {!dorm && <div className="hs-top">
         {!dorm && dreadStatus(s).map(d => {
           const mark = d.serving ? '✓' : d.built ? '⚠' : '🔒';

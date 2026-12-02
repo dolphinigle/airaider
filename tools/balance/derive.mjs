@@ -308,8 +308,8 @@ function deriveOnce(C) {
   // D-1103 point 930 (the designer: "in general you should make so dorm prices go progressively up instead of on ladders"), D-1066's way:
   // the Dormitory's (and Prison's) bought room k (0-based; a hold slot of P.base.housing.beds, the first comes with the build) costs the
   // key table's price at the level it is bought, the first row whose manpower passes the beds it adds to (beds x (k + 1)): the rooms the
-  // company BUYS are the manpower row's (R121). Past the row's last level, the last for every further room (D-1066); the engine multiplies
-  // by base.housing.price (D-1200's x4) and the Dormitory's first by firstDorm (point 929)
+  // company BUYS are the manpower row's (R121). Past the row's last level, the last for every further room (D-1066). D-1103 point 933: the
+  // engine charges the designer's gold (base.housing.gold); these rows give each room's materials their share of it
   { const beds = (D.roomBeds = C.P.base.housing.beds); D.roomLevels = [];
     for (let k = 0; ; k++) { const r = rows.find(x => x.m > beds * (k + 1)); if (!r) break; D.roomLevels.push(r.L); }
     D.cost.room = D.roomLevels.map(L => split(row(L).price)); }

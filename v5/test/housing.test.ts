@@ -54,18 +54,12 @@ describe('housing slots (D-1200)', () => {
     expect(dorm(s).rooms).toHaveLength(3 * H.beds);
   });
 
-  it('room k costs 4x its own rising price; slot 4 needs T2 (bands of 3 slots); the cap is beds x band x tier', () => {
+  it('room k costs the designer\'s gold k (point 933); slot 4 needs T2 (bands of 3 slots); the cap is beds x band x tier', () => {
     const R = P.base.cost.room!;
-    expect(nodeCost('Dormitory', room, 1).gold).toBe(Math.round(H.price * R[1]![1]));
-    expect(nodeCost('Dormitory', room, 1).wp).toBeCloseTo(H.price * R[1]![0]);
+    // D-1103 point 933 (the designer: "12, 100, 200, 400, 800, 1600, 10k, 20k each after"): the Dormitory and the Prison alike
+    for (const name of ['Dormitory', 'Prison']) expect([0, 1, 2, 3, 4, 5, 6, 7, 8, 11].map(k => nodeCost(name, room, k).gold)).toEqual([12, 100, 200, 400, 800, 1600, 10000, 20000, 20000, 20000]);
+    expect(nodeCost('Dormitory', room, 1).wp).toBeCloseTo(100 * R[1]![0] / R[1]![1]); // the materials keep cost.room's share of the price
     expect(nodeCost('Dormitory', room, 1).materials).toEqual(nodeCost('Dormitory', room, 0).materials); // its tier's TX materials (both T1)
-    // D-1103 point 929: the Dormitory's first room bought at a quarter; the Prison's first cell block at the full price
-    expect(nodeCost('Dormitory', room, 0).gold).toBe(Math.round(H.firstDorm * H.price * R[0]![1]));
-    expect(nodeCost('Prison', room, 0).gold).toBe(Math.round(H.price * R[0]![1]));
-    // D-1103 point 930: each room dearer than the one before (no flat band), the Prison's cells the same from the second on
-    for (let k = 1; k < R.length; k++) expect(nodeCost('Dormitory', room, k).gold).toBeGreaterThan(nodeCost('Dormitory', room, k - 1).gold);
-    for (let k = 1; k < 12; k++) expect(nodeCost('Prison', room, k).gold).toBe(nodeCost('Dormitory', room, k).gold);
-    expect(nodeCost('Dormitory', room, R.length).gold).toBe(nodeCost('Dormitory', room, R.length - 1).gold); // past the list, the last
     const s = rich();
     run(s, { t: 'build', building: 'Library' });
     run(s, { t: 'openSlot', col: 0, floor: 1 }); run(s, { t: 'openSlot', col: 1, floor: 1 });
