@@ -464,7 +464,7 @@ The designer, verbatim: "merc dont recall memories: future todo, not in v5." D-1
 
 ## FT-051 — A "supremacist" enemy type for each race, the factions' own
 
-**Status:** designed (D-1218: the nine faction types, each its faction's own forces, on the 6 × 6 table; used above all in faction conflict quests, point 875); to build with the factions' quests · **Reported:** 2026-11-28 (D-1103 point 641)
+**Status:** built (D-1218, D-1223: the nine faction types, each its faction's own forces, on the 6 × 6 table; used above all in faction conflict quests, point 875, and in that faction's debt raids at favour −10 or below, `P.factionDeals.debtLine`: point 900 corrects "negative" below) · **Reported:** 2026-11-28 (D-1103 point 641)
 
 The designer, verbatim: "btw add todo for enemy types: there should be a "supremacist" enemy type for each race, i.e., an enemy type consisting solely of a specific race." and "it corresponds to the factions -- it is used for raids by that faction when your favor is negative w/ them and for quests that lowerse their favor only". So each of the nine races gets an enemy type whose foes are all of that race, tied to that race's faction (D-1122's roster, one faction a race). It appears only in two places: the raids that faction sends while your favour with it is below 0 (point 637's debt raids), and the quests that lower that faction's favour. It is never a random enemy type on the board. Its foes, archetypes and look come from the foe tables (Foe Archetypes, D-1109) and the unit art for that race; the art waits on tokens (D-1103 point 609).
 
@@ -570,7 +570,7 @@ The shipped game holds no provider keys. Clients send only their inputs (a unit'
 
 Today's v5 proxy (`v5/server`, `src/ai/proxy.ts`) is the seed: it forwards text calls for the prototype.
 
-This builds on D-0247 (every shipped AI call goes through our server; players spend AI tokens, an in-game currency, and can buy more) and D-0248, amended by D-1217 (sold on Steam first; $10 buys about $4 of provider spend). Point 871 adds the metering: each call takes tokens in proportion to what the server actually spent at the provider (its measured usage, such as image and text tokens, times our price), never a flat fee per call. Point 893: the game is fully playable offline; when a player's credits run out, the game offers to continue offline or to buy more tokens.
+This builds on D-0247 (every shipped AI call goes through our server; players spend AI tokens, an in-game currency, and can buy more) and D-0248, amended by D-1217 (sold on Steam first; $10 buys about $4 of provider spend). Point 871 adds the metering: each call takes tokens in proportion to what the server actually spent at the provider (its measured usage, such as image and text tokens, times our price), never a flat fee per call. Point 893: the game is fully playable offline; when a player's credits run out, the game offers to continue offline or to buy more tokens. The draft plan, monorepo and monthly cost: [design/ai-server.artifact.html](design/ai-server.artifact.html) (https://claude.ai/artifact/UFCQCiJi9Uq6Y6cNPSL7C6).
 
 ## FT-065 — Try gpt-image 2.5 at LOW quality for unit splash and sprites
 

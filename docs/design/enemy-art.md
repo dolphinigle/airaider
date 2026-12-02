@@ -95,7 +95,7 @@ These are separate from the images. The game falls back to an enemy type's share
   - Check every place that lists the five elements: `quest/board.ts`, `fight/sim.ts`, `web/screens/parts.tsx` and `cli/screens/quest.ts`.
   - Spirit's colour is `#ffe7a0` (`v5/src/web/stage/fx.ts` `EL.Spirit`, flagged as Claude's pick).
 - **The deal (D-1219):**
-  - Faction types go above all to faction conflict quests, debt raids while favour is below 0, and favour-losing quests (FT-051).
+  - Faction types go above all to faction conflict quests, debt raids at favour −10 or below (the Debt Collectors, `P.factionDeals.debtLine`; D-1103 point 900), and favour-losing quests (FT-051).
   - They are also dealt on the ordinary board, rarely. Claude's flagged reading: a tenth of an ordinary type's draw weight.
   - Slavers join the deal.
 - **Location art:** each new type needs its quest locations (the 130 LOCATION images of D-1218's consequences). This is not costed here.
