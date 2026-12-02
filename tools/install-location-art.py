@@ -26,12 +26,18 @@ def cut_room(job, image, out):
     if width < 1280 or height < 720 or not 1.70 <= width / height <= 1.85:
         raise ValueError(f'expected a full-size 16:9 room, got {width}×{height}')
     alpha = np.asarray(image)[..., 3]
+    floor_start = int(height * .75)
     sky = float((alpha < 128).mean())
-    ground = float((alpha[int(height * .75):] < 128).mean())
+    ground = float((alpha[floor_start:] < 128).mean())
     if ground > .02:
         raise ValueError(f'{ground:.1%} transparent walking ground')
-    if job['cover'] == 'outdoor' and sky < .01:
-        raise ValueError('outdoor room has no clear sky pixels')
+    if job['cover'] == 'outdoor':
+        from scipy.ndimage import label
+
+        openings, count = label(alpha[2:floor_start, 2:-2] <= 8)
+        # A cave's opening can be a thin slit. Check for a whole opening beyond edge fringes.
+        if not count or np.bincount(openings.ravel())[1:].max() < alpha.size * .001:
+            raise ValueError('outdoor room has no clear sky pixels in a connected opening')
     image.save(out / job['output'][0])
     return {'size': [width, height], 'clear': sky, 'ground_clear': ground}
 
@@ -148,9 +154,10 @@ def main():
     parser.add_argument('--publish', action='store_true')
     parser.add_argument('--next', metavar='COUNT', type=int)
     parser.add_argument('--scope', metavar='CELL_OR_FOUNDER', help='filter --next by site id or founder slug')
+    parser.add_argument('--ids', action='store_true', help='print only job ids with --next')
     args = parser.parse_args()
     manifest = RUN / 'jobs.json'
-    if (RUN / 'hold-for-design').exists() or not manifest.exists():
+    if not manifest.exists() or (args.next is not None and (RUN / 'hold-for-design').exists()):
         parser.exit(2, 'Waiting for the audited LOCATION manifest\n')
     jobs = {job['id']: job for job in json.loads(manifest.read_text())}
     cells = defaultdict(list)
@@ -166,7 +173,8 @@ def main():
             pending = [job for job in jobs.values() if not checked(job) and
                        (not args.scope or args.scope in {job['cell'], job['cell'].split('/')[1]})]
             pending.sort(key=lambda job: (RUN / 'raw' / f"{job['id']}.png").exists())
-            print(json.dumps(pending[:args.next], indent=2))
+            selected = pending[:args.next]
+            print(json.dumps([job['id'] for job in selected] if args.ids else selected, indent=2))
         else:
             count = sum(map(checked, jobs.values()))
             complete = sum(all(map(checked, group)) for group in cells.values())

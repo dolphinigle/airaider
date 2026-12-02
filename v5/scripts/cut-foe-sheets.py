@@ -219,7 +219,7 @@ def cells_v76(ua, im):
         cells += [(ex[c], y0, ex[c + 1], y1) for c in range(0, len(ex), 2)]
     return cells, rows, lines, d_h, ua.border(cy), LN, AL
 
-def figure_v76(ua, line, alpha, divider_edges):
+def figure_v76(ua, line, alpha, divider_edges, pixels=None):
     figure = ua.figure(line, alpha)
     # Some sheets paint a second cyan rule a few pixels inside each cell.
     # Extend the color mask only along an almost full-length straight rule.
@@ -236,7 +236,27 @@ def figure_v76(ua, line, alpha, divider_edges):
     # A neutral antialiased remnant can survive the cyan mask along a divider.
     # Remove only detached straight components confined to its first two pixels.
     top, bottom, left, right = divider_edges
+    if pixels is not None:
+        # Weak teal residue can join the figure through antialiasing. Where no
+        # opaque artwork enters the divider fringe, trim only a long teal trace.
+        bands = ((top, figure, pixels), (bottom, figure[::-1], pixels[::-1]),
+                 (left, figure.T, pixels.transpose(1, 0, 2)),
+                 (right, figure.T[::-1], pixels.transpose(1, 0, 2)[::-1]))
+        for divider, side, colors in bands:
+            if not divider: continue
+            r, g, b, a = colors[:8].astype(int).transpose(2, 0, 1)
+            visible = side[:8]
+            trace = visible & (a <= 75) & (g - r >= 24) & (b - r >= 20)
+            if not np.any(visible & (a > 75)) and np.count_nonzero(trace.any(0)) >= 24:
+                visible[trace] = False
     height, width = figure.shape
+    fringe = np.zeros_like(figure)
+    if top: fringe[:2] = True
+    if bottom: fringe[-2:] = True
+    if left: fringe[:, :2] = True
+    if right: fringe[:, -2:] = True
+    perimeter = np.ones_like(figure)
+    perimeter[3:-3, 3:-3] = False
     labels, _ = ndimage.label(figure, structure=np.ones((3, 3)))
     for label, bounds in enumerate(ndimage.find_objects(labels), 1):
         ys, xs = bounds
@@ -244,8 +264,17 @@ def figure_v76(ua, line, alpha, divider_edges):
         wide = xs.stop - xs.start >= 24
         vertical = tall and ((left and xs.stop <= 2) or (right and xs.start >= width - 2))
         horizontal = wide and ((top and ys.stop <= 2) or (bottom and ys.start >= height - 2))
-        if vertical or horizontal:
-            figure[bounds] &= labels[bounds] != label
+        component = labels[bounds] == label
+        frame = (ys.stop - ys.start >= .8 * height and xs.stop - xs.start >= .8 * width
+                 and np.all(perimeter[bounds][component]))
+        pale_divider = False
+        if pixels is not None and np.all(fringe[bounds][component]):
+            # Some rules fade to near-white cyan and turn a corner inside a cell.
+            rgb = pixels[bounds][component, :3].astype(int)
+            r, g, b = rgb.T
+            pale_divider = np.mean((g >= 210) & (b >= 210) & (g - r >= 8) & (b - r >= 5)) >= .6
+        if vertical or horizontal or frame or pale_divider:
+            figure[bounds] &= ~component
     return figure
 
 def cut_v76(slug, sheet, cm, out_dir, reads, pose_lines=None, no_ai=False):
@@ -253,7 +282,7 @@ def cut_v76(slug, sheet, cm, out_dir, reads, pose_lines=None, no_ai=False):
     cells, rows, lines, d_h, bcy, LN, AL = cells_v76(ua, im); report, meas, figs = [], {}, {}
     for (x0, y0, x1, y1), n in zip(cells, V76_NAMES):
         c = im[y0:y1, x0:x1]
-        f = figure_v76(ua, LN[y0:y1, x0:x1], AL[y0:y1, x0:x1], (y0 > 0, y1 < H, x0 > 0, x1 < W))
+        f = figure_v76(ua, LN[y0:y1, x0:x1], AL[y0:y1, x0:x1], (y0 > 0, y1 < H, x0 > 0, x1 < W), c)
         ys, xs = np.where(f)
         if not len(ys): raise SystemExit(f'{slug}: cell {n} is empty')
         e = ua.edges(f); figs[n] = (c, f)

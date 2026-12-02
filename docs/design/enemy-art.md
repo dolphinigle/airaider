@@ -42,6 +42,7 @@ Do A first: boss art is what the game lacks. One pass is about 70 s a splash and
   - no `out.png`, or a refusal: retry once; if refused again, reword the row plainly as E-0403's `fix-refused.mjs` did;
   - **the pale wash:** a sheet or splash under 10% fully clear pixels (alpha ≤ 8) came back under an opaque pale wash (2 of 7 sheet draws in E-0436). Redraw it, up to twice.
 - For a persistent wash with an intact sprite layout, a transparency-only edit can recover the sheet. Supply the washed sheet as the sole reference and keep the silhouettes and separator lines in place. The Ghost Guardian recovery passed the alpha and cutter checks, then Luna confirmed that the cape and pale wisps survived in the installed frames.
+- For sheets that still wash, draw an isolated idle from the accepted boss splash. Check its identity, use it as the reference for the other nine isolated poses, and assemble them in the v76c layout. Orc Rogue passed alpha on all ten poses, and Luna checked the complete game cut for pose identity, clarity and clean edges.
 - **The meter:** every 50 images, read `rate_limits` from the latest rollout. Stop and tell the designer on any `usage_limit_reached` or `rate_limit_reached_type`, or if `used_percent` climbs past 50. E-0436 read 0.0% after 14 images; codex issue #49214 reports a hidden image cap.
 
 ### 0.2 Phase A: bosses
