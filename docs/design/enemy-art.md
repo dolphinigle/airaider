@@ -15,7 +15,7 @@ The designer, verbatim: "i think with unlimited image generation, we can do (ene
 
 Run `python3 tools/build-enemy-elites.py --check` and `node tools/check-enemy-concepts.mjs` before drawing. The latter applies the original concept and pose checks across all three ranks, including the faction mix, persona and expression limits, palette distances, rank heights, held items, attack variety and boss splash poses. It increases the freely selectable member capacity from 32 to 48 for the larger table. Minor members still have at most five rows per type.
 
-Codex runs use `gpt-6-luna` at medium effort for vision (`AIRAIDER_VISION=luna` for the cut, effects and particle scripts; auto-selected in Codex). Attach the image directly. E-0422 established the model choice. The historical experiments retain the model they measured.
+Codex runs use `gpt-6-luna` at medium effort for vision (`AIRAIDER_VISION=luna` for the cut, effects and particle scripts; auto-selected in Codex). Attach the image directly. Where the read-only Codex startup path blocks the nested CLI, send a contact sheet of installed assets to a Luna subagent for the batch check. E-0422 established the model choice. The historical experiments retain the model they measured.
 
 **The work, in order** (one experiment record each, `node tools/rec.mjs experiment "..."`):
 
@@ -24,7 +24,7 @@ Codex runs use `gpt-6-luna` at medium effort for vision (`AIRAIDER_VISION=luna` 
 | A | Boss art: a splash, then a sheet drawn from it | 352 boss rows in `E-0403/table` + 208 in `E-0432/table` | 1,120 |
 | B | The first 22 types' normal sheets redrawn on v76c (they are on E-0403's older layout) | 352 normal rows in `E-0403/table` | 352 |
 | C | Elite sheets on v76c | 560 elite rows in `enemy-concepts-data.json` | 560 |
-| D | The 13 new types' own LOCATIONs, 10 each (today they borrow their stand-in's, `STAND_IN` in `v5/src/engine/data/foes.ts`) | 130 | rooms and curio sheets |
+| D | The 13 new types' own LOCATIONs, 10 each, plus two legacy sites with missing art | 132 | 2,380 rooms and curio sheets |
 
 Do A first: boss art is what the game lacks. One pass is about 70 s a splash and 2 minutes a sheet, five at once, so A takes about 6 hours.
 
@@ -83,9 +83,9 @@ Do A first: boss art is what the game lacks. One pass is about 70 s a splash and
 
 - **The system:** E-0398 (README, versions 21-34, `curios/BRIEF.md`, `check.mjs`, `prompts3.mjs`, `bulk.mjs`, `bulk.py`, `bulk-drive.mjs`). Hosts follow E-0404; the data is `v5/src/engine/data/locations.json`, ported by `v5/scripts/port-locations.mjs`. Images go in `/home/irvan/airaider-assets/locations`.
 - **Rules since then:** real transparency, never a magenta sky key (the cutters read alpha); the room's standing floor runs to the image's bottom edge (E-0425).
-- **Design first:** one agent a location type, from the brief, each file passing `check.mjs`. Show the designer one new type's 10 LOCATIONs before drawing the rest.
-- **Draw:** through Codex in place of Batch. Its size follows the input's shape, so test two rooms and one curio sheet first: rooms are 1824 × 1024 on the API.
-- **Wire:** port the data; add the new types as painted and host types; drop their `STAND_IN` for locations once theirs exist.
+- **Concepts:** [coverage](location-coverage.md) lists all 360 cells and [the image plan](location-image-plan.artifact.html) lists art directions for the 130 new sites and two legacy restorations. `node tools/check-location-concepts.mjs` checks the E-0398 placement and variety rules across the new sites. The designer delegated concept and image review to Codex.
+- **Draw:** generate the queue with `node tools/location-art-plan.mjs`. Sol draws through the built-in image tool. Check rendered, wide full-bleed rooms and square curio sheets in the pilot. Ground opacity and true sky alpha are part of the room check.
+- **Wire:** `tools/install-location-art.py` cuts and publishes complete sites. `v5/scripts/port-locations.mjs` activates a founder's ten sites when their art is present and makes it eligible as a secondary host.
 
 ### 0.6 Records
 

@@ -1,6 +1,6 @@
 // Retable the LOCATION image definitions and render the existing room/curio prompts for Codex.
 import assert from 'node:assert/strict';
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -102,7 +102,9 @@ if (preview) {
   writeFileSync(path.join(run, 'concept-preview.html'), page);
 } else {
   writeFileSync(path.join(design, 'location-image-plan.artifact.html'), page);
-  writeFileSync(path.join(run, 'jobs.json'), JSON.stringify(tasks) + '\n');
+  const pending = path.join(run, `jobs-${process.pid}.json`);
+  writeFileSync(pending, JSON.stringify(tasks) + '\n');
+  renameSync(pending, path.join(run, 'jobs.json'));
 }
 console.log(`${draftCount} new LOCATIONs, ${scopes.length - draftCount} restorations, ${tasks.length} image prompts`);
 if (tasks.length) {
