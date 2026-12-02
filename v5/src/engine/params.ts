@@ -7,7 +7,7 @@
 export const P = {
   // ------------------------------------------------------------ the opening (loop.md "The opening", D-0309; balance.md "Starting state")
   start: {
-    gold: 150, // TEMPORARY (D-1103 point 623): the playtest's quick fix, the cushion for the stall after the Market (the paper writes 115); // balance-numbers.md "simulation": the lowest point of T1's gold on the opening simulation (D-1144, R118; the reward check booked passed, R101); was 260
+    gold: 200, // D-1103 point 929 (the designer: "increase the starting gold by around 50 gold, to account that now we have to excavate rooms to build them"; was 150); TEMPORARY (D-1103 point 623): the playtest's quick fix, the cushion for the stall after the Market (the paper writes 115); // balance-numbers.md "simulation": the lowest point of T1's gold on the opening simulation (D-1144, R118; the reward check booked passed, R101); was 260
     // D-0452: one tier-1 ration good per basic need (data RATION_GOOD), a clock that runs down on purpose. Placeholders for the balancer
     // (BT-005, BT-006): a ration is P.morale.basketQ (0.15) a merc a week, so the 3 starters draw 0.45 of each a week: vegetables and
     // water about 4 weeks (they run out first: mercs leave over them), herbs and linen about 7; wood is the 6 WP build wood
@@ -372,7 +372,7 @@ export const P = {
     // \"build new room\" multiplied by 4"), the bands every `band` slots (12 beds, "ceiling" it), each band opened by the next tier step:
     // T1 holds 12 beds, T4 48; past that each slot costs extraRoomGrowth x more. Claude's numbers (4 beds, a band of 3 slots), paper to re-derive
     // (BT-023); was dormRooms and cells [3, 10, 20, 30, 40] (D-1161: rooms at build, then the bands of ten)
-    housing: { beds: 4, band: 3, price: 4 },
+    housing: { beds: 4, band: 3, price: 4, firstDorm: 0.25 }, // firstDorm: D-1103 point 929: the Dormitory's first room bought costs a quarter ("the first dormiotyr purchase should be discounted to 1/4th the current price")
     relicModByStar: [0.028, 0.063, 0.111, 0.174, 0.25], // balance-numbers.md "effectiveness": a relic's share by star (1 to 5★), on the unit holding it (D-1179: no building holds one): the quadratic through the anchors' relics' share / relics (D-1046); was [0.047, 0.101, 0.179, 0.279, 0.402]
   },
 

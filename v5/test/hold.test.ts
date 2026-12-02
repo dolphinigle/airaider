@@ -178,6 +178,6 @@ describe('the hold (D-1200)', () => {
     const opened = Object.keys(s.base.hold.slots).length - P.hold.cols;
     expect(built).toBeGreaterThanOrEqual(3);
     expect(opened).toBeGreaterThanOrEqual(1);
-    expect(Object.values(s.base.hold.slots).filter(Boolean).sort()).toEqual(Object.keys(s.base.buildings).sort()); // every building stands in one slot
+    expect([...new Set(Object.values(s.base.hold.slots).filter(Boolean))].sort()).toEqual(Object.keys(s.base.buildings).sort()); // every building stands in the hold (a Dormitory room takes a slot of its own)
   });
 });

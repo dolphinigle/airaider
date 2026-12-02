@@ -54,8 +54,11 @@ describe('housing slots (D-1200)', () => {
   });
 
   it('slot 2 costs 4x the T1 room price; slot 4 needs T2 (bands of 3 slots); the cap is beds x band x tier', () => {
-    expect(nodeCost('Dormitory', room, 0).gold).toBe(Math.round(H.price * P.base.cost.half![0]![1]));
-    expect(nodeCost('Dormitory', room, 0).wp).toBeCloseTo(H.price * P.base.cost.half![0]![0]);
+    expect(nodeCost('Dormitory', room, 1).gold).toBe(Math.round(H.price * P.base.cost.half![0]![1]));
+    expect(nodeCost('Dormitory', room, 1).wp).toBeCloseTo(H.price * P.base.cost.half![0]![0]);
+    // D-1103 point 929: the Dormitory's first room bought at a quarter; the Prison's first cell block at the full price
+    expect(nodeCost('Dormitory', room, 0).gold).toBe(Math.round(H.firstDorm * H.price * P.base.cost.half![0]![1]));
+    expect(nodeCost('Prison', room, 0).gold).toBe(Math.round(H.price * P.base.cost.half![0]![1]));
     expect(nodeCost('Dormitory', room, 2).gold).toBe(Math.round(H.price * P.base.cost.half![2]![1])); // slot 4: T2's
     const s = rich();
     run(s, { t: 'build', building: 'Library' });

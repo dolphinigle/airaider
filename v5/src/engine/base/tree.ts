@@ -353,7 +353,9 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
     case 'room': {
       // D-0809 point 3: a slot past the top tier's band: its half's price x extraRoomGrowth per slot past it. E-0357 (D-0854: the
       // manpower limit is the gate, not the rooms): a room or cell holds P.prestige.roomPrestige (rungs already raise the limit)
-      return priced(building, c.half![h!]!, h!, P.base.housing.price * Math.pow(P.base.extraRoomGrowth, roomsPastCap(n, copies)), pr.roomPrestige); // D-1200: a slot of beds, x price
+      // D-1103 point 929: the Dormitory's first room bought (the 5th to 8th bed, the 5 manpower the easy squad of 2 waits on, point 925) at P.base.housing.firstDorm
+      const first = building === 'Dormitory' && copies === 0 ? P.base.housing.firstDorm : 1;
+      return priced(building, c.half![h!]!, h!, first * P.base.housing.price * Math.pow(P.base.extraRoomGrowth, roomsPastCap(n, copies)), pr.roomPrestige); // D-1200: a slot of beds, x price
     }
     default: {
       // D-0790: the decay research: each level its half's price × growth^level, its Prestige + level
