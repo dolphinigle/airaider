@@ -4,7 +4,7 @@ Designer ideas recorded for later consideration. These are not approved implemen
 
 ## FT-001 — Deadline request system
 
-**Status:** consolidated accepted handover D-0389; implementation pending · **Reported:** 2026-11-06
+**Status:** superseded and built: the Contracts Office board (D-0405, D-0418) and the captives and training rework (D-1094, D-1096; design/captives.md, training.md) replaced D-0389's request handover · **Reported:** 2026-11-06
 
 Read D-0389 plus design/requests.md and training.md. Prisoners for preparation/permanent sale only; Thralls workforce/loans. Unified teacher WP, one/two students. Docile earned by Intimidation-led preparation then permits prisoner skill lessons; other lessons do not require Intimidation but benefit. No prisoner character EXP/Terror ceiling. Mercs/Thralls retain real level/EXP and support-limited effective HP; wages real, XP bar holds one level of overflow (D-0390; supersedes D-0389's cap+1 rule). Build order and gold paths: D-0390/D-0391. Skill requirements/goals/caps use BASE learned level before modifiers, independent of actor-level ceiling. War Room-unlocked costly ticket leanings, separate random Contracts/longer Prisoner Orders, ordinary forge commissions and required weekly-report batch flavor retained. Exact tuning/defaults and next sequence in D-0389. No new system implemented; factions after v5 FT-006, rejected types stay rejected.
 
@@ -16,7 +16,7 @@ Objectives such as hiring a mercenary could supply extra direction and rewards. 
 
 ## FT-003 — Random weekly events
 
-**Status:** start-of-week good/bad events after opening, accepted D-0372; list not drafted · **Reported:** 2026-11-05
+**Status:** built (D-0417; reworked as Events part 1 and 2, D-1126, D-1127; one event a week from week 10, D-1153) · **Reported:** 2026-11-05
 
 Events include favorable opportunities and adverse conditions, independently of the request-unlocking building and request generation. Proposed examples include extra harvest/hunting, favorable trade, heavy rain, crop trouble and temporary Morale pressure. Start at the beginning of a week around week3–5, never at game start, with Darkest Dungeon town events as the reference. Exact onset/frequency/effects remain undecided. Draft this list after the request-list review. Show conditions on main planning screen/forecast. Engine fixes mechanics; AI writes presentation.
 
@@ -34,7 +34,7 @@ Contextual explanations for Prestige production, Morale/food and workforce bottl
 
 ## FT-006 — Factions and requests tied to them
 
-**Status:** in v5, with relationships (D-1103 point 334), after the events rebalancing; not designed · **Reported:** 2026-11-05
+**Status:** built (factions D-1124, D-1137; the world map D-1125) · **Reported:** 2026-11-05
 
 Add factions later; requests could come from named factions and connect to relationships and differing interests. Persistent reputation, competing employers and faction-specific demand/rewards are possible future design questions, not accepted mechanics. V5 requests work without factions. Do not introduce a v5 faction dependency or revive rejected sponsored expeditions/paid burdens through this TODO. Designer's verbatim instruction is in D-0376.
 
@@ -44,7 +44,7 @@ Add factions later; requests could come from named factions and connect to relat
 
 ## FT-007 — Merc relationships
 
-**Status:** in v5, with factions (D-1103 point 334), after the events rebalancing; not designed · **Reported:** 2026-11-14
+**Status:** built (relationships and the Morale moodlets, D-1123) · **Reported:** 2026-11-14
 
 The designer, during the 2026-11-14 playtest, verbatim: "add a future todo: merc relationship". Nothing more was said about its shape. Related ideas already on record and not built: events that involve certain mercs (FT-018, idea only); the quest and end-of-week dialogue already lets mercs answer and name each other (D-0358, D-0590). The design (what a relationship is, what it changes, how it is shown) is the designer's to open.
 
@@ -212,7 +212,7 @@ The fixed offline set is one sheet per race × gender × top skill, so a merc we
 
 ## FT-023 — Events: forecasts and a calendar
 
-**Status:** designer note, later (with the event design) · **Reported:** 2026-11-22 (D-1103 point 7)
+**Status:** built (the forecast's rumours and the calendar with years, D-1126) · **Reported:** 2026-11-22 (D-1103 point 7)
 
 The designer, verbatim: "btw add todo later for events to add FORECASTS and CALENDAR so shortages etc are predictable."
 
@@ -335,7 +335,7 @@ The designer, verbatim: "add todo for release: difficulty settings: game is bala
 
 ## FT-037 — A world map
 
-**Status:** designed, draft for review (D-1103 point 451); built with factions (FT-006) · **Reported:** 2026-11-25 (D-1103 point 335)
+**Status:** built (D-1125; the quest board's background, D-1146, D-1150) · **Reported:** 2026-11-25 (D-1103 point 335)
 
 The designer, verbatim, on what RimWorld has that we lack: "a world map i guess". In RimWorld the world map holds the factions' settlements, biomes and travel by caravan. For airaider, Claude's reading: the week's quests are pins on a map, with distance (travel weeks), regions by danger and biome, faction lands and towns to trade with. The quest board becomes a view of the map. Not designed.
 
@@ -405,7 +405,7 @@ The designer, verbatim: "(wait im wrong. blueprint should be for T5 buldings, wh
 
 ## FT-044 — Moodlets: one system for temporary effects, designed with the events rework
 
-**Status:** todo, designed in the events rework; relationships assume it exists · **Reported:** 2026-11-26 (D-1103 point 434)
+**Status:** built (the Morale moodlets, D-1123; conditions as one list, D-1126) · **Reported:** 2026-11-26 (D-1103 point 434)
 
 The designer, verbatim: "i think we are at the point where we need to add MOODLETS. for example, say you dismiss a merc's lover. then, they get morale penalty that lasts for several weeks. like in rimworld. things to consider: - how to make them scale with level? percentage penalty? - need items related to them, e.g., to halve moodlet effects for a few weeks, etc. - need a PROPER system for this, in particular, the system is basically to cover temporary effects. this should be folded with EVENTS design since it share similarity. - ok just put this in the same TODO with events design. for now assume it exists and we can use it for relationships."
 
