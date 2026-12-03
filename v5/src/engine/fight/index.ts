@@ -97,28 +97,22 @@ export function fightLine(s: GameState, ms: Merc[], hp: Record<string, number>, 
   });
 }
 
-/** D-1124 (D-1103 points 402-407): does a merc answer a weird mod (it holds the skill, or is of the race)? */
-export const answersWeird = (m: Pick<Merc, 'skills' | 'traits'>, w: WeirdMod): boolean =>
-  w.kind === 'skill' ? !!m.skills[w.skill as SkillName] : m.traits.some(t => t.kind === 'race' && t.name === w.race);
 /**
- * D-1124 (D-1103 points 402-407): a merc's fight entry on a faction quest with a weird mod: the squad deals x P.factionDeals.weirdSquad
- * (40% less); a merc that answers it hits x weirdAnswer on top (x2.4 net). Claude's reading of "hits with its level in X in place of its
- * battle skill": a skill answer's damage is read at its ability level in X, as if X were its battle skill (no improvised half); a race
- * answer hits with its own skill. Its hit and damage a second scale as the Whetstone's do (R93).
+ * D-1124 (D-1103 points 402-407): does a merc answer a weird mod? A skill mod: its ability is built on the skill (its battle ability's
+ * skill, or the skill it improvises with); holding the skill alone is not enough (designer 2026-12-04, D-1103 point 963: "only merc whose
+ * ability is BASED on athletics"; "the 4x damage is only for the athletic merc"). A race mod: it is of the race.
+ */
+export const answersWeird = (m: Merc, w: WeirdMod): boolean =>
+  w.kind === 'skill' ? (m.battle.length ? attackOf(m)!.skill : bestSkill(m)) === w.skill : m.traits.some(t => t.kind === 'race' && t.name === w.race);
+/**
+ * D-1124 (D-1103 points 402-407, 962): a merc's fight entry on a faction quest with a weird mod: the squad deals x P.factionDeals.weirdSquad
+ * (40% less); a merc that answers it (its ability is built on the skill, or it is of the race) hits x weirdAnswer on top (x2.4 net).
+ * Its hit and damage a second scale as the Whetstone's do (R93).
  */
 export function weirdMerc(m: Merc, f: FightMerc, w: WeirdMod | undefined): FightMerc {
   if (!w) return f;
-  const D = P.factionDeals;
-  let k = D.weirdSquad, at: Partial<FightMerc> = {};
-  if (answersWeird(m, w)) {
-    k *= D.weirdAnswer;
-    if (w.kind === 'skill') {
-      const level = abilityLevel(m, w.skill as SkillName);
-      k *= workW(level) / workW(f.level) / (f.improvised ? P.fight.improvised : 1);
-      at = { skill: w.skill as SkillName, level, improvised: undefined };
-    }
-  }
-  return { ...f, ...at, hit: Math.max(1, Math.round(f.hit * k)), dps: f.dps * k };
+  const D = P.factionDeals, k = D.weirdSquad * (answersWeird(m, w) ? D.weirdAnswer : 1);
+  return { ...f, hit: Math.max(1, Math.round(f.hit * k)), dps: f.dps * k };
 }
 
 /** D-1114 (D-1103 points 210, 214): a merc's fight entry under the squad's damage factor for this fight (a Strengthen passed × (1 + h), a

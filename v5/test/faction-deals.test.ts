@@ -4,11 +4,12 @@
 // a request's 10%) and a relation event's split, the weird mod's damage (x0.6 the squad, x2.4 its answer), relation events' forecast,
 // length and cap of 2, the board's and the office's faction deals, and a win paying the favour.
 import { describe, expect, it } from 'vitest';
-import { P, newGame, workW } from '../src/engine';
+import { P, newGame } from '../src/engine';
 import type { GameEvent, GameState, Merc, Quest, RelationEvent } from '../src/engine/types';
 import { makeBuilding } from '../src/engine/base';
 import { seedRng } from '../src/engine/rng';
 import { fightLine, fightMerc } from '../src/engine/fight';
+import { attackOf, bestSkill } from '../src/engine/roster';
 import { makeBoard } from '../src/engine/quest/board';
 import { dealBoard, OFFICE } from '../src/engine/contracts';
 import { factionLoot } from '../src/engine/factions';
@@ -107,19 +108,20 @@ describe('weird mods (D-1103 points 402-407)', () => {
     expect(weirdNeeds({ kind: 'race', race: 'elf' })).toBe('needs: an elf');
     expect(weirdNeeds({ kind: 'race', race: 'orc' })).toBe('needs: an orc');
   });
-  it('the squad deals x0.6; a merc with the answer hits x4 on top (x2.4 net); a skill answer fights at its level in X', () => {
+  it('the squad deals x0.6; a merc that answers hits x4 on top (x2.4 net); a skill answer is an ability built on X', () => {
     const s = newGame({ seed: 5 }), ms = s.roster.mercs.slice(0, 3), hp = Object.fromEntries(ms.map(m => [m.id, 100]));
     const plain = fightLine(s, ms, hp);
     const raceOf = (m: Merc): string => m.traits.find(t => t.kind === 'race')!.name;
     const race = raceOf(ms[0]!), w = { kind: 'race' as const, race };
     const weird = fightLine(s, ms, hp, undefined, undefined, w);
     ms.forEach((m, i) => expect(r3(weird[i]!.dps / plain[i]!.dps)).toBe(raceOf(m) === race ? 2.4 : 0.6));
-    // a skill answer: its damage read at its ability level in X, x2.4
-    const m = ms[0]!, skill = Object.keys(m.skills).find(k => !['Melee', 'Ranged', 'Magic', 'Spirit'].includes(k))!;
-    const f = fightLine(s, [m], hp, undefined, undefined, { kind: 'skill', skill })[0]!, base = fightMerc(s, m, 100);
-    expect(f.skill).toBe(skill);
-    expect(r3(f.dps / base.dps)).toBe(r3(2.4 * workW(f.level) / workW(base.level) / (base.improvised ? P.fight.improvised : 1)));
-    expect({ skill, level: f.level, ratio: r3(f.dps / base.dps) }).toEqual({ skill: 'Nature', level: 1.085, ratio: 2.327 });
+    // D-1103 point 963: a skill answer is a merc whose ability is built on X (x2.4); a merc that merely holds X takes the cut (x0.6)
+    ms.forEach(m => {
+      const own = m.battle.length ? attackOf(m)!.skill : bestSkill(m), held = Object.keys(m.skills).find(k => k !== own && (m.skills as Record<string, unknown>)[k])!;
+      const base = fightMerc(s, m, 100);
+      expect(r3(fightLine(s, [m], hp, undefined, undefined, { kind: 'skill', skill: own })[0]!.dps / base.dps)).toBe(2.4);
+      expect(r3(fightLine(s, [m], hp, undefined, undefined, { kind: 'skill', skill: held })[0]!.dps / base.dps)).toBe(0.6);
+    });
   });
 });
 
