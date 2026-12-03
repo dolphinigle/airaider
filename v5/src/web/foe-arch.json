@@ -1304,6 +1304,12 @@
     "cm": 164,
     "drawnCm": 164
   },
+  "eastern-empire--alchemist--boss": {
+    "type": "Eastern Empire",
+    "cm": 208,
+    "drawnCm": 208,
+    "splash": true
+  },
   "eastern-empire--animal-master": {
     "type": "Eastern Empire",
     "cm": 176,
@@ -1319,6 +1325,12 @@
     "cm": 168,
     "drawnCm": 168
   },
+  "eastern-empire--balanced-fighter--boss": {
+    "type": "Eastern Empire",
+    "cm": 212,
+    "drawnCm": 212,
+    "splash": true
+  },
   "eastern-empire--frontline-mage": {
     "type": "Eastern Empire",
     "cm": 178,
@@ -1329,10 +1341,22 @@
     "cm": 180,
     "drawnCm": 180
   },
+  "eastern-empire--guardian--boss": {
+    "type": "Eastern Empire",
+    "cm": 208,
+    "drawnCm": 208,
+    "splash": true
+  },
   "eastern-empire--heavyweight": {
     "type": "Eastern Empire",
     "cm": 182,
     "drawnCm": 182
+  },
+  "eastern-empire--heavyweight--boss": {
+    "type": "Eastern Empire",
+    "cm": 226,
+    "drawnCm": 226,
+    "splash": true
   },
   "eastern-empire--hexer": {
     "type": "Eastern Empire",
@@ -1349,10 +1373,22 @@
     "cm": 166,
     "drawnCm": 166
   },
+  "eastern-empire--rogue--boss": {
+    "type": "Eastern Empire",
+    "cm": 206,
+    "drawnCm": 206,
+    "splash": true
+  },
   "eastern-empire--shooter": {
     "type": "Eastern Empire",
     "cm": 176,
     "drawnCm": 176
+  },
+  "eastern-empire--shooter--boss": {
+    "type": "Eastern Empire",
+    "cm": 208,
+    "drawnCm": 208,
+    "splash": true
   },
   "eastern-empire--single-target-wizard": {
     "type": "Eastern Empire",
@@ -1364,6 +1400,12 @@
     "cm": 166,
     "drawnCm": 166
   },
+  "eastern-empire--sniper--boss": {
+    "type": "Eastern Empire",
+    "cm": 210,
+    "drawnCm": 210,
+    "splash": true
+  },
   "eastern-empire--support-mage": {
     "type": "Eastern Empire",
     "cm": 178,
@@ -1373,6 +1415,12 @@
     "type": "Eastern Empire",
     "cm": 174,
     "drawnCm": 174
+  },
+  "eastern-empire--thrower--boss": {
+    "type": "Eastern Empire",
+    "cm": 212,
+    "drawnCm": 212,
+    "splash": true
   },
   "eastern-empire--witch": {
     "type": "Eastern Empire",
@@ -2258,65 +2306,161 @@
     "type": "Inquisitors",
     "cm": 180
   },
+  "inquisitors--alchemist--boss": {
+    "type": "Inquisitors",
+    "cm": 230,
+    "drawnCm": 230,
+    "splash": true
+  },
   "inquisitors--animal-master": {
     "type": "Inquisitors",
     "cm": 185
+  },
+  "inquisitors--animal-master--boss": {
+    "type": "Inquisitors",
+    "cm": 245,
+    "drawnCm": 245,
+    "splash": true
   },
   "inquisitors--area-damage-wizard": {
     "type": "Inquisitors",
     "cm": 185
   },
+  "inquisitors--area-damage-wizard--boss": {
+    "type": "Inquisitors",
+    "cm": 240,
+    "drawnCm": 240,
+    "splash": true
+  },
   "inquisitors--balanced-fighter": {
     "type": "Inquisitors",
     "cm": 185
+  },
+  "inquisitors--balanced-fighter--boss": {
+    "type": "Inquisitors",
+    "cm": 235,
+    "drawnCm": 235,
+    "splash": true
   },
   "inquisitors--frontline-mage": {
     "type": "Inquisitors",
     "cm": 195
   },
+  "inquisitors--frontline-mage--boss": {
+    "type": "Inquisitors",
+    "cm": 245,
+    "drawnCm": 245,
+    "splash": true
+  },
   "inquisitors--guardian": {
     "type": "Inquisitors",
     "cm": 190
+  },
+  "inquisitors--guardian--boss": {
+    "type": "Inquisitors",
+    "cm": 250,
+    "drawnCm": 250,
+    "splash": true
   },
   "inquisitors--heavyweight": {
     "type": "Inquisitors",
     "cm": 195
   },
+  "inquisitors--heavyweight--boss": {
+    "type": "Inquisitors",
+    "cm": 255,
+    "drawnCm": 255,
+    "splash": true
+  },
   "inquisitors--hexer": {
     "type": "Inquisitors",
     "cm": 180
+  },
+  "inquisitors--hexer--boss": {
+    "type": "Inquisitors",
+    "cm": 235,
+    "drawnCm": 235,
+    "splash": true
   },
   "inquisitors--paladin": {
     "type": "Inquisitors",
     "cm": 190
   },
+  "inquisitors--paladin--boss": {
+    "type": "Inquisitors",
+    "cm": 245,
+    "drawnCm": 245,
+    "splash": true
+  },
   "inquisitors--rogue": {
     "type": "Inquisitors",
     "cm": 175
+  },
+  "inquisitors--rogue--boss": {
+    "type": "Inquisitors",
+    "cm": 205,
+    "drawnCm": 205,
+    "splash": true
   },
   "inquisitors--shooter": {
     "type": "Inquisitors",
     "cm": 175
   },
+  "inquisitors--shooter--boss": {
+    "type": "Inquisitors",
+    "cm": 215,
+    "drawnCm": 215,
+    "splash": true
+  },
   "inquisitors--single-target-wizard": {
     "type": "Inquisitors",
     "cm": 180
+  },
+  "inquisitors--single-target-wizard--boss": {
+    "type": "Inquisitors",
+    "cm": 230,
+    "drawnCm": 230,
+    "splash": true
   },
   "inquisitors--sniper": {
     "type": "Inquisitors",
     "cm": 180
   },
+  "inquisitors--sniper--boss": {
+    "type": "Inquisitors",
+    "cm": 225,
+    "drawnCm": 225,
+    "splash": true
+  },
   "inquisitors--support-mage": {
     "type": "Inquisitors",
     "cm": 175
+  },
+  "inquisitors--support-mage--boss": {
+    "type": "Inquisitors",
+    "cm": 220,
+    "drawnCm": 220,
+    "splash": true
   },
   "inquisitors--thrower": {
     "type": "Inquisitors",
     "cm": 190
   },
+  "inquisitors--thrower--boss": {
+    "type": "Inquisitors",
+    "cm": 240,
+    "drawnCm": 240,
+    "splash": true
+  },
   "inquisitors--witch": {
     "type": "Inquisitors",
     "cm": 185
+  },
+  "inquisitors--witch--boss": {
+    "type": "Inquisitors",
+    "cm": 235,
+    "drawnCm": 235,
+    "splash": true
   },
   "insects--alchemist": {
     "type": "Insects",
@@ -3926,6 +4070,12 @@
     "type": "Vampires",
     "cm": 170
   },
+  "vampires--animal-master--boss": {
+    "type": "Vampires",
+    "cm": 222,
+    "drawnCm": 222,
+    "splash": true
+  },
   "vampires--area-damage-wizard": {
     "type": "Vampires",
     "cm": 160
@@ -3991,6 +4141,12 @@
     "type": "Vampires",
     "cm": 186
   },
+  "vampires--paladin--boss": {
+    "type": "Vampires",
+    "cm": 235,
+    "drawnCm": 235,
+    "splash": true
+  },
   "vampires--rogue": {
     "type": "Vampires",
     "cm": 140
@@ -4035,6 +4191,12 @@
     "type": "Vampires",
     "cm": 182
   },
+  "vampires--support-mage--boss": {
+    "type": "Vampires",
+    "cm": 212,
+    "drawnCm": 212,
+    "splash": true
+  },
   "vampires--thrower": {
     "type": "Vampires",
     "cm": 192
@@ -4048,6 +4210,12 @@
   "vampires--witch": {
     "type": "Vampires",
     "cm": 175
+  },
+  "vampires--witch--boss": {
+    "type": "Vampires",
+    "cm": 212,
+    "drawnCm": 212,
+    "splash": true
   },
   "western-kingdom--alchemist": {
     "type": "Western Kingdom",
