@@ -318,6 +318,12 @@
     "cm": 176,
     "drawnCm": 176
   },
+  "celestials--alchemist--boss": {
+    "type": "Celestials",
+    "cm": 238,
+    "drawnCm": 238,
+    "splash": true
+  },
   "celestials--animal-master": {
     "type": "Celestials",
     "cm": 192,
@@ -328,45 +334,99 @@
     "cm": 204,
     "drawnCm": 204
   },
+  "celestials--area-damage-wizard--boss": {
+    "type": "Celestials",
+    "cm": 256,
+    "drawnCm": 256,
+    "splash": true
+  },
   "celestials--balanced-fighter": {
     "type": "Celestials",
     "cm": 208,
     "drawnCm": 208
+  },
+  "celestials--balanced-fighter--boss": {
+    "type": "Celestials",
+    "cm": 245,
+    "drawnCm": 245,
+    "splash": true
   },
   "celestials--frontline-mage": {
     "type": "Celestials",
     "cm": 214,
     "drawnCm": 214
   },
+  "celestials--frontline-mage--boss": {
+    "type": "Celestials",
+    "cm": 252,
+    "drawnCm": 252,
+    "splash": true
+  },
   "celestials--guardian": {
     "type": "Celestials",
     "cm": 216,
     "drawnCm": 216
+  },
+  "celestials--guardian--boss": {
+    "type": "Celestials",
+    "cm": 330,
+    "drawnCm": 278,
+    "splash": true
   },
   "celestials--heavyweight": {
     "type": "Celestials",
     "cm": 230,
     "drawnCm": 230
   },
+  "celestials--heavyweight--boss": {
+    "type": "Celestials",
+    "cm": 320,
+    "drawnCm": 253,
+    "splash": true
+  },
   "celestials--hexer": {
     "type": "Celestials",
     "cm": 170,
     "drawnCm": 170
+  },
+  "celestials--hexer--boss": {
+    "type": "Celestials",
+    "cm": 300,
+    "drawnCm": 278,
+    "splash": true
   },
   "celestials--paladin": {
     "type": "Celestials",
     "cm": 212,
     "drawnCm": 212
   },
+  "celestials--paladin--boss": {
+    "type": "Celestials",
+    "cm": 248,
+    "drawnCm": 248,
+    "splash": true
+  },
   "celestials--rogue": {
     "type": "Celestials",
     "cm": 150,
     "drawnCm": 150
   },
+  "celestials--rogue--boss": {
+    "type": "Celestials",
+    "cm": 232,
+    "drawnCm": 232,
+    "splash": true
+  },
   "celestials--shooter": {
     "type": "Celestials",
     "cm": 95,
     "drawnCm": 95
+  },
+  "celestials--shooter--boss": {
+    "type": "Celestials",
+    "cm": 232,
+    "drawnCm": 232,
+    "splash": true
   },
   "celestials--single-target-wizard": {
     "type": "Celestials",
@@ -378,20 +438,44 @@
     "cm": 206,
     "drawnCm": 206
   },
+  "celestials--sniper--boss": {
+    "type": "Celestials",
+    "cm": 252,
+    "drawnCm": 252,
+    "splash": true
+  },
   "celestials--support-mage": {
     "type": "Celestials",
     "cm": 200,
     "drawnCm": 200
+  },
+  "celestials--support-mage--boss": {
+    "type": "Celestials",
+    "cm": 240,
+    "drawnCm": 240,
+    "splash": true
   },
   "celestials--thrower": {
     "type": "Celestials",
     "cm": 212,
     "drawnCm": 212
   },
+  "celestials--thrower--boss": {
+    "type": "Celestials",
+    "cm": 245,
+    "drawnCm": 245,
+    "splash": true
+  },
   "celestials--witch": {
     "type": "Celestials",
     "cm": 180,
     "drawnCm": 180
+  },
+  "celestials--witch--boss": {
+    "type": "Celestials",
+    "cm": 240,
+    "drawnCm": 240,
+    "splash": true
   },
   "constructs--alchemist": {
     "type": "Constructs",
@@ -552,7 +636,8 @@
   },
   "cultists--alchemist": {
     "type": "Cultists",
-    "cm": 165
+    "cm": 165,
+    "drawnCm": 165
   },
   "cultists--alchemist--boss": {
     "type": "Cultists",
@@ -562,7 +647,8 @@
   },
   "cultists--animal-master": {
     "type": "Cultists",
-    "cm": 170
+    "cm": 170,
+    "drawnCm": 170
   },
   "cultists--animal-master--boss": {
     "type": "Cultists",
@@ -572,7 +658,8 @@
   },
   "cultists--area-damage-wizard": {
     "type": "Cultists",
-    "cm": 200
+    "cm": 200,
+    "drawnCm": 200
   },
   "cultists--area-damage-wizard--boss": {
     "type": "Cultists",
@@ -582,7 +669,8 @@
   },
   "cultists--balanced-fighter": {
     "type": "Cultists",
-    "cm": 178
+    "cm": 178,
+    "drawnCm": 178
   },
   "cultists--balanced-fighter--boss": {
     "type": "Cultists",
@@ -592,7 +680,8 @@
   },
   "cultists--frontline-mage": {
     "type": "Cultists",
-    "cm": 170
+    "cm": 170,
+    "drawnCm": 170
   },
   "cultists--frontline-mage--boss": {
     "type": "Cultists",
@@ -602,7 +691,8 @@
   },
   "cultists--guardian": {
     "type": "Cultists",
-    "cm": 182
+    "cm": 182,
+    "drawnCm": 182
   },
   "cultists--guardian--boss": {
     "type": "Cultists",
@@ -612,7 +702,8 @@
   },
   "cultists--heavyweight": {
     "type": "Cultists",
-    "cm": 192
+    "cm": 192,
+    "drawnCm": 192
   },
   "cultists--heavyweight--boss": {
     "type": "Cultists",
@@ -622,7 +713,8 @@
   },
   "cultists--hexer": {
     "type": "Cultists",
-    "cm": 172
+    "cm": 172,
+    "drawnCm": 172
   },
   "cultists--hexer--boss": {
     "type": "Cultists",
@@ -632,7 +724,8 @@
   },
   "cultists--paladin": {
     "type": "Cultists",
-    "cm": 186
+    "cm": 186,
+    "drawnCm": 186
   },
   "cultists--paladin--boss": {
     "type": "Cultists",
@@ -642,7 +735,8 @@
   },
   "cultists--rogue": {
     "type": "Cultists",
-    "cm": 168
+    "cm": 168,
+    "drawnCm": 168
   },
   "cultists--rogue--boss": {
     "type": "Cultists",
@@ -652,7 +746,8 @@
   },
   "cultists--shooter": {
     "type": "Cultists",
-    "cm": 170
+    "cm": 170,
+    "drawnCm": 170
   },
   "cultists--shooter--boss": {
     "type": "Cultists",
@@ -662,7 +757,8 @@
   },
   "cultists--single-target-wizard": {
     "type": "Cultists",
-    "cm": 184
+    "cm": 184,
+    "drawnCm": 184
   },
   "cultists--single-target-wizard--boss": {
     "type": "Cultists",
@@ -672,7 +768,8 @@
   },
   "cultists--sniper": {
     "type": "Cultists",
-    "cm": 172
+    "cm": 172,
+    "drawnCm": 172
   },
   "cultists--sniper--boss": {
     "type": "Cultists",
@@ -682,7 +779,8 @@
   },
   "cultists--support-mage": {
     "type": "Cultists",
-    "cm": 180
+    "cm": 180,
+    "drawnCm": 180
   },
   "cultists--support-mage--boss": {
     "type": "Cultists",
@@ -692,7 +790,8 @@
   },
   "cultists--thrower": {
     "type": "Cultists",
-    "cm": 195
+    "cm": 195,
+    "drawnCm": 195
   },
   "cultists--thrower--boss": {
     "type": "Cultists",
@@ -702,7 +801,8 @@
   },
   "cultists--witch": {
     "type": "Cultists",
-    "cm": 190
+    "cm": 190,
+    "drawnCm": 190
   },
   "cultists--witch--boss": {
     "type": "Cultists",
@@ -712,7 +812,8 @@
   },
   "demons--alchemist": {
     "type": "Demons",
-    "cm": 110
+    "cm": 110,
+    "drawnCm": 110
   },
   "demons--alchemist--boss": {
     "type": "Demons",
@@ -732,7 +833,8 @@
   },
   "demons--area-damage-wizard": {
     "type": "Demons",
-    "cm": 175
+    "cm": 175,
+    "drawnCm": 175
   },
   "demons--area-damage-wizard--boss": {
     "type": "Demons",
@@ -743,7 +845,7 @@
   "demons--balanced-fighter": {
     "type": "Demons",
     "cm": 205,
-    "scale": 1.025
+    "drawnCm": 205
   },
   "demons--balanced-fighter--boss": {
     "type": "Demons",
@@ -763,7 +865,8 @@
   },
   "demons--guardian": {
     "type": "Demons",
-    "cm": 198
+    "cm": 198,
+    "drawnCm": 198
   },
   "demons--guardian--boss": {
     "type": "Demons",
@@ -774,7 +877,7 @@
   "demons--heavyweight": {
     "type": "Demons",
     "cm": 225,
-    "scale": 1.125
+    "drawnCm": 225
   },
   "demons--heavyweight--boss": {
     "type": "Demons",
@@ -784,7 +887,8 @@
   },
   "demons--hexer": {
     "type": "Demons",
-    "cm": 182
+    "cm": 182,
+    "drawnCm": 182
   },
   "demons--hexer--boss": {
     "type": "Demons",
@@ -805,7 +909,8 @@
   },
   "demons--rogue": {
     "type": "Demons",
-    "cm": 150
+    "cm": 150,
+    "drawnCm": 150
   },
   "demons--rogue--boss": {
     "type": "Demons",
@@ -815,7 +920,8 @@
   },
   "demons--shooter": {
     "type": "Demons",
-    "cm": 110
+    "cm": 110,
+    "drawnCm": 110
   },
   "demons--shooter--boss": {
     "type": "Demons",
@@ -835,7 +941,8 @@
   },
   "demons--sniper": {
     "type": "Demons",
-    "cm": 190
+    "cm": 190,
+    "drawnCm": 190
   },
   "demons--sniper--boss": {
     "type": "Demons",
@@ -856,7 +963,7 @@
   "demons--thrower": {
     "type": "Demons",
     "cm": 215,
-    "scale": 1.075
+    "drawnCm": 215
   },
   "demons--thrower--boss": {
     "type": "Demons",
@@ -2242,7 +2349,8 @@
   },
   "ghosts--animal-master": {
     "type": "Ghosts",
-    "cm": 176
+    "cm": 176,
+    "drawnCm": 176
   },
   "ghosts--animal-master--boss": {
     "type": "Ghosts",
@@ -2274,7 +2382,8 @@
   },
   "ghosts--frontline-mage": {
     "type": "Ghosts",
-    "cm": 174
+    "cm": 174,
+    "drawnCm": 174
   },
   "ghosts--frontline-mage--boss": {
     "type": "Ghosts",
@@ -2317,7 +2426,8 @@
   },
   "ghosts--paladin": {
     "type": "Ghosts",
-    "cm": 186
+    "cm": 186,
+    "drawnCm": 186
   },
   "ghosts--paladin--boss": {
     "type": "Ghosts",
@@ -2349,7 +2459,8 @@
   },
   "ghosts--single-target-wizard": {
     "type": "Ghosts",
-    "cm": 178
+    "cm": 178,
+    "drawnCm": 178
   },
   "ghosts--single-target-wizard--boss": {
     "type": "Ghosts",
@@ -2370,7 +2481,8 @@
   },
   "ghosts--support-mage": {
     "type": "Ghosts",
-    "cm": 172
+    "cm": 172,
+    "drawnCm": 172
   },
   "ghosts--support-mage--boss": {
     "type": "Ghosts",
@@ -2391,7 +2503,8 @@
   },
   "ghosts--witch": {
     "type": "Ghosts",
-    "cm": 170
+    "cm": 170,
+    "drawnCm": 170
   },
   "ghosts--witch--boss": {
     "type": "Ghosts",
