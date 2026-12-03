@@ -20,11 +20,19 @@ At the first subscription reset, 1,125 of 2,032 enemy sources and 1,363 of 2,380
 
 ## Resumed production
 
-At 2026-12-03 16:19:57 UTC, 3,074 of 4,412 sources had passed. The game registry and runtime paths verify 902 new sets (560 boss, 260 normal and 82 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,465/2,032 and LOCATION sources are at 1,609/2,380. 89 new or restored sites have installed cuts, and 310 sites are active. 335 new sets have ten-frame Luna effects reads. 567 use the game's alpha-based effects fallback.
+At 2026-12-03 17:00:43 UTC, 3,206 of 4,412 sources had passed. The game registry and runtime paths verify 977 new sets (560 boss, 294 normal and 123 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,540/2,032 and LOCATION sources are at 1,666/2,380. 92 new or restored sites have installed cuts, and 320 sites are active. 428 new sets have ten-frame Luna effects reads. 549 use the game's alpha-based effects fallback.
 
-At 900 sets, Luna checked the Spirits Hexer, Constructs Sniper, Ghosts Sniper elite and Cultists Guardian elite. All poses were intact. Separate dark and light matte checks traced the spectral softness to attached wisps. The Ghosts Heavyweight elite portrait had centered the hammer, so its face was recropped from the same native idle; Luna confirmed the hood and eyes. An Orc Horde room with a visible sky opening kept the exact authored prompt and passed with 27.53% clear alpha and a fully opaque walking floor.
+Orc Horde added ten sites and ten territories, bringing the map to 320 sites and nine homes. All 350 published PNGs verified. Luna confirmed the repaired Hanging Drum Altar retains its drum, stained glass and solid floor, with real sky visible in a side arch. The 950-set sample traced portrait-edge marks to gear in the original idle. A focused source-grid check also confirmed ten intact poses on the low-divider Eldritch Animal Master sheet. Typecheck and 33 stage, quest and map tests passed.
 
-Continue eligible normals, elites and Orc Horde. Keep Slimes Rogue elite on its recorded moderation hold. Use the native JPEG only after the final 360-site overlay check.
+Continue Southern Isles locations and the remaining eligible normal and elite rows. Preserve the Slimes Rogue elite hold. Arm the native JPEG only at the 360-site geometry check.
+
+
+## Production checks
+
+- The boss inventory passed at 560 sheets, 560 native splashes and 560 registered sets before Sol switched the three lanes to elite. Each new sprite prompt included the E-0437 ink line. The 208 preserved normals matched the original registry and all 2,288 shared WebPs and 208 effects reads verified.
+- Northern Jarldom added ten sites and ten territories after all 180 sources and 350 game PNGs passed. Nineteen room repairs removed painted sky placeholders, restored the walking floor, or finished a closed window. The original sources and prompts remain in the run. For subsequent rooms with plausible sky openings, the image tool requests real alpha with the authored prompt verbatim. Fully enclosed rooms use opaque mode.
+- Native-scale checks caught detached divider strips in the Slimes Sniper elite and a hammer-centered Ghosts Heavyweight elite portrait. The corrected cuts passed Luna. The Insects Balanced Fighter elite idle retained nine clear rows beneath both feet in its native canvas. A tight contact-sheet thumbnail had hidden the margin.
+- Enemy installs, location publication and shared-store snapshots use the same lock. Complete founders publish with the runtime port. All four local clones resolved the sampled boss splash and Northern room to the same canonical files. Linking 2,733 byte-identical historical source copies recovered 6.58 GiB.
 
 ## World map
 
