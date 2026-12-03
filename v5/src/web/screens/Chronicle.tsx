@@ -1,10 +1,12 @@
-// D-1121: memories and the chronicle, plain (the layout goes to playtest). `Memories`: a unit card's list (memoryRows: oldest first,
+// D-1121: memories and the chronicle, plain (the layout goes to playtest). `Memories`: a unit card's list (memoryRows: newest first,
 // the Common ones folded by season), each row its season, its sentence and its rarity chip. `Chronicle`: the company's whole list by
 // season, Rare and up (chronicleView), then the memorial of everyone gone. Reads engine helpers only; the CLI prints the same rows.
 
-import { P, RARITY, chronicleView, memoryRows, starText, type MemoryRow } from '../../engine/index';
+import { P, RARITY, chronicleView, memoryRows, personName, starText, type MemoryRow } from '../../engine/index';
 import type { GameState } from '../../engine/types';
+import { useState } from 'react';
 import { ScreenHead } from './common';
+import { Modal } from '../kit';
 import { RarityChip } from './Inventory';
 import type { ScreenProps } from './props';
 import './chronicle.css';
@@ -19,13 +21,18 @@ function Row({ r, when = true }: { r: MemoryRow; when?: boolean }) {
   );
 }
 
-/** A merc's or thrall's Memories (its card's section). */
+/** A merc's or thrall's Memories: on its card a button, the list in a popup, newest first (D-1103 point 941, the designer: "memories
+ *  just put as a menu button that when clicked shows it in a modal, not shown by default" and "memories should be sorted in reverse so
+ *  latest at top"). */
 export function Memories({ s, id }: { s: GameState; id: string }) {
-  const rows = memoryRows(s, id);
+  const [open, setOpen] = useState(false);
+  const rows = memoryRows(s, id), name = personName(s, id);
   return (
-    <div className="chr-mem" data-testid="memories">
-      <h3 className="chr-h">Memories</h3>
-      {rows.length ? <ul className="chr-list">{rows.map((r, i) => <Row key={i} r={r} />)}</ul> : <p className="note">None yet.</p>}
+    <div className="chr-mem chr-membtn" data-testid="memories">
+      <button type="button" className="btn small" data-testid="memories-open" onClick={() => setOpen(true)} disabled={!rows.length}>📜 Memories ({rows.length})</button>
+      <Modal open={open} onClose={() => setOpen(false)} title={`${name}'s memories`} icon="📜" testid="memories-pop">
+        <ul className="chr-list">{rows.map((r, i) => <Row key={i} r={r} />)}</ul>
+      </Modal>
     </div>
   );
 }

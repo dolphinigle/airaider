@@ -7,3 +7,12 @@
 .chr-mem { margin-top: 10px; }
 .chr-rel { flex-wrap: wrap; row-gap: 2px; } /* a relation: the blurb on its own line, the chips and the last interaction under it (a narrow card column squeezed the blurb to a word a line) */
 .chr-rel > .chr-text { flex-basis: 100%; }
+/* D-1103 point 941: a relation's colour by its tie (Relations.tsx relTone) */
+.chr-rel[data-tone] { padding: 4px 8px; margin: 3px 0; border-bottom: 0; border-left: 4px solid; border-radius: 6px; }
+.chr-rel.tone-friend { border-color: var(--ok); background: var(--ok-soft); }
+.chr-rel.tone-foe { border-color: var(--bad); background: var(--bad-soft); }
+.chr-rel.tone-ex { border-color: var(--warn); background: var(--warn-soft); }
+.chr-rel.tone-love { border-color: #d0508f; background: color-mix(in srgb, #d0508f 16%, transparent); }
+.chr-rel.tone-kin { border-color: #4f86c6; background: color-mix(in srgb, #4f86c6 16%, transparent); }
+.chip.op.up { color: var(--ok); font-weight: 700; }
+.chip.op.down { color: var(--bad); font-weight: 700; }
