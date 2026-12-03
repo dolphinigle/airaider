@@ -52,16 +52,16 @@ function starts(s: GameState, to: number): Record<number, string[]> {
 const condOf = (id: string) => EVENT_BY_ID[id]!.condition!;
 
 describe('D-1126: the tables (the Event list tab, as reviewed)', () => {
-  it('the director pools: production 91 (13 built-able buildings x 7), needs 18, quests 14, the Market and visitors 12; D-1127: the escape and company mood 9', () => {
+  it('the director pools: production 91 (13 built-able buildings x 7), needs 36 (point 946: 9 needs x drain, free, and their mild pair), quests 14, the Market and visitors 12; D-1127: the escape and company mood 9', () => {
     const out = EVENTS.filter(e => e.condition?.effect.kind === 'output');
     expect(out).toHaveLength(91); // the Event list's 12 x 7, and D-1070's Apothecary
-    expect(EVENTS.filter(e => ['drain', 'free'].includes(e.condition?.effect.kind ?? ''))).toHaveLength(18);
+    expect(EVENTS.filter(e => ['drain', 'free'].includes(e.condition?.effect.kind ?? ''))).toHaveLength(36);
     expect(EVENTS.filter(e => e.condition?.effect.kind === 'quest')).toHaveLength(14);
     expect(EVENTS.filter(e => e.target === 'market' || e.target.startsWith('free:'))).toHaveLength(12);
     expect(EVENTS.filter(e => e.mood)).toHaveLength(9); // D-1127 (point 494): company mood
     expect(EVENTS.filter(e => e.key === 'escape')).toHaveLength(1); // D-1127 (point 487): the escape attempt shares the bad pool
-    expect(EVENTS).toHaveLength(145);
-    expect(new Set(EVENTS.map(e => e.title)).size).toBe(145);
+    expect(EVENTS).toHaveLength(163); // point 946: +18, the needs' mild pair
+    expect(new Set(EVENTS.map(e => e.title)).size).toBe(163);
     for (const cut of ['Foul Weather', 'Favourable Omens', "Hero's Welcome", 'Travelling Merchant', 'Mercenary Caravan', 'Quiet Road', 'Found Cache', 'Washed-Out Road', 'Market Day'])
       expect(EVENTS.some(e => e.title === cut), cut).toBe(false);
   });
@@ -186,8 +186,10 @@ describe('D-0406, D-1126: the director (drawn ahead, the pacing kept)', () => {
       return c;
     };
     const late = count(40, false);
-    expect(late.outputMild!).toBeGreaterThan(late.needDrain!);
-    expect(late.needDrain!).toBeGreaterThan(late.regionBad!);
+    const needs = (late.needDrain ?? 0) + (late.needDrainMild ?? 0); // point 946: the need drains split in a mild and a strong one
+    expect(late.outputMild!).toBeGreaterThan(needs);
+    expect(needs).toBeGreaterThan(late.regionBad!);
+    expect(late.needDrainMild!).toBeGreaterThan(late.needDrain!);
     expect(late.regionBad!).toBeGreaterThan(late.bloodMoon!);
     expect(late.bloodMoon!).toBeGreaterThan(late.dreadFog!);
     expect(late.dreadFog!).toBeGreaterThan(late.outputDisaster!);
@@ -289,6 +291,9 @@ describe('D-1126: conditions (one list; stacking, refresh, nothing below zero; t
     expect(feed('need.food.drain')).toBeCloseTo(base * P.events.drainMult);
     expect(feed('need.drink.drain')).toBeCloseTo(base);
     expect(feed('need.food.free', 0)).toBe(0);
+    // D-1103 point 946: the mild pair, half again as much and half as much
+    expect(feed('need.food.drain.mild')).toBeCloseTo(base * 1.5);
+    expect(feed('need.food.free.mild')).toBeCloseTo(base * 0.5);
   });
   it('output: ±10 / ±50 / ±100% of the goods; the work itself (labour) is exempt', () => {
     const yard = (event?: string): { made: number; out: number } => {

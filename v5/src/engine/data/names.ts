@@ -156,7 +156,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     items: { 'Animal Treats': 'Animal Treats', 'Salt Lick': 'Salt Lick', 'Blessed Herd': 'Blessed Herd' },
   },
   "Hunter's Lodge": {
-    icon: '🏹', role: 'Hunters gather herbs here, and hides, fish and mushrooms, and later catch beasts.', build: 'A hut at the forest edge.', gold: 'Keener Eyes', verb: 'brings in',
+    icon: '🏹', role: 'Hunters bring in hides here, and with upgrades herbs, fish and mushrooms, and later catch beasts.', build: 'A hut at the forest edge.', gold: 'Keener Eyes', verb: 'brings in',
     steps: [s('Trapper Camp', 'Snares on every trail.'), s('Hunting Lodge', 'Antlers over the door.'), s("Ranger's Hall", 'The woods have no secrets left.')],
     items: { Snares: 'Snares', 'Cage Traps': 'Cage Traps', 'Hunting Hounds': 'Hunting Hounds' },
   },

@@ -7,7 +7,7 @@ import { P } from '../params';
 import type { EventClass } from '../types';
 
 export type EventKey =
-  | 'outputMild' | 'outputStrong' | 'outputHuge' | 'outputDisaster' | 'needDrain' | 'needFree' | 'marketBad' | 'bloodMoon' | 'dreadFog'
+  | 'outputMild' | 'outputStrong' | 'outputHuge' | 'outputDisaster' | 'needDrain' | 'needFree' | 'needDrainMild' | 'needFreeMild' | 'marketBad' | 'bloodMoon' | 'dreadFog'
   | 'regionBad' | 'regionBoon' | 'freeGoods' | 'freeTicket' | 'freeTicketRare' | 'freeTicketTop' | 'refugees'
   | 'escape' | 'moodGood' | 'moodBad'; // D-1127: the escape attempt (the bad roll's pool), company mood (the director's mood roll)
 
@@ -77,10 +77,13 @@ const BUILDING_NAMES: [string, string, string, string, string, string, string, s
   ['Laboratory', 'Static Haze', 'Short-Circuited Coils', 'Charged Air', 'Storm Overhead', 'Coil Meltdown', 'Lightning Harvest', 'The Great Burnout'],
 ];
 /** [need key, name shown, used ×2, met free] (the Event list tab; the thralls' three after the mercs' six). */
-const NEED_NAMES: [string, string, string, string][] = [
-  ['Hygiene', 'Hygiene', 'Mud Season', 'Bath Day'], ['Food', 'Food', 'Hungry Week', 'Feast Day'], ['Drink', 'Drink', 'Heat Wave', 'Open Cellar'],
-  ['Clothing', 'Clothing', 'Cold Snap', 'Clothing Drive'], ['Entertainment', 'Entertainment', 'Dull Week', 'Festival Week'], ['Medicine', 'Medicine', 'Cough Season', "Healer's Fair"],
-  ['ThrallFood', "thralls' Food", 'Lean Rations', 'Charity Bread'], ['Discipline', "thralls' Discipline", 'Restless Cells', 'Iron Calm'], ['Wellbeing', "thralls' Wellbeing", 'Damp Cells', 'Fresh Straw'],
+/** [need, shown, drain ×2, free, D-1103 point 946: mild drain ×1.5, mild saving ×0.5] */
+const NEED_NAMES: [string, string, string, string, string, string][] = [
+  ['Hygiene', 'Hygiene', 'Mud Season', 'Bath Day', 'Dusty Week', 'Soap Sale'], ['Food', 'Food', 'Hungry Week', 'Feast Day', 'Big Appetites', "Neighbours' Pot"],
+  ['Drink', 'Drink', 'Heat Wave', 'Open Cellar', 'Dry Throats', 'Cool Spell'], ['Clothing', 'Clothing', 'Cold Snap', 'Clothing Drive', 'Chilly Week', 'Mild Weather'],
+  ['Entertainment', 'Entertainment', 'Dull Week', 'Festival Week', 'Restless Week', 'Street Players'], ['Medicine', 'Medicine', 'Cough Season', "Healer's Fair", 'Sniffles', 'Clean Air'],
+  ['ThrallFood', "thralls' Food", 'Lean Rations', 'Charity Bread', 'Hungry Cells', 'Kitchen Scraps'], ['Discipline', "thralls' Discipline", 'Restless Cells', 'Iron Calm', 'Grumbling Cells', 'Quiet Cells'],
+  ['Wellbeing', "thralls' Wellbeing", 'Damp Cells', 'Fresh Straw', 'Drafty Cells', 'Dry Spell'],
 ];
 const THRALL_NEEDS = new Set(['ThrallFood', 'Discipline', 'Wellbeing']);
 
@@ -125,12 +128,19 @@ function build(): EventDef[] {
     }
   }
   // the director: needs (point 478: the thralls' three only while thralls are held), 1½★
-  for (const [n, shown, drain, free] of NEED_NAMES) {
+  for (const [n, shown, drain, free, drainMild, freeMild] of NEED_NAMES) {
     const th = THRALL_NEEDS.has(n), idD = `need.${lower(n)}.drain`, idF = `need.${lower(n)}.free`;
     out.push({ id: idD, title: drain, good: false, key: 'needDrain', target: `need:${n}`, star: 1.5, class: 'headline', forecast: E.forecast.bad, ...(th ? { thralls: true } : {}),
       flavor: `${shown.charAt(0).toUpperCase()}${shown.slice(1)} runs down twice as fast this week: everyone draws double.`, condition: cond(idD, drain, false, { kind: 'drain', need: n, mult: E.drainMult }) });
     out.push({ id: idF, title: free, good: true, key: 'needFree', target: `need:${n}`, star: 1.5, class: 'headline', forecast: 0, ...(th ? { thralls: true } : {}),
       flavor: `${shown.charAt(0).toUpperCase()}${shown.slice(1)} is seen to for free this week: every item is out and nothing is drawn from the stock.`, condition: cond(idF, free, true, { kind: 'free', need: n }) });
+    // D-1103 point 946, the designer: "add the midler version of goods event, e.g, dinstead of free drink, 50% less drink. similarly to
+    // consumption, 50% more and 100%": the mild pair, the need's baskets ×1.5 and ×0.5 (the drain effect), 1★
+    const idDm = `need.${lower(n)}.drain.mild`, idFm = `need.${lower(n)}.free.mild`, Shown = `${shown.charAt(0).toUpperCase()}${shown.slice(1)}`;
+    out.push({ id: idDm, title: drainMild, good: false, key: 'needDrainMild', target: `need:${n}`, star: 1, class: 'headline', forecast: E.forecast.bad, ...(th ? { thralls: true } : {}),
+      flavor: `${Shown} runs down faster this week: everyone draws half again as much.`, condition: cond(idDm, drainMild, false, { kind: 'drain', need: n, mult: E.drainMild }) });
+    out.push({ id: idFm, title: freeMild, good: true, key: 'needFreeMild', target: `need:${n}`, star: 1, class: 'headline', forecast: 0, ...(th ? { thralls: true } : {}),
+      flavor: `${Shown} goes further this week: everyone draws half as much.`, condition: cond(idFm, freeMild, true, { kind: 'drain', need: n, mult: E.saveMild }) });
   }
   // the director: quests (point 478: every danger that makes foes stronger raises the rewards by the same share; Blood Moon's extra foe cut)
   out.push(

@@ -66,7 +66,13 @@ export function EndWeekConfirm({ s, cs, send, act, onConfirm, onClose }: Pick<Sc
               </div>
               {!w.quest.full && <p className="ew-qoff" data-testid="ew-qoff">Squad {w.quest.squad.length}/{w.quest.size}: the quest will not run this week</p>}
             </div>
-          ) : <p className="ew-none">⚔️ No quest this week</p>}
+          ) : s.quest.board.length > 0
+            // D-1103 point 945, the designer: "end week should have a warning if you forgot to do quests": loud, with the way to the board
+            ? <div className="ew-noquest" data-testid="ew-noquest" role="alert">
+                <span aria-hidden="true">⚠️</span><b>No quest picked this week</b><span className="note">the board has {s.quest.board.length}: nobody goes out, nothing is won</span>
+                {(() => { const b = cs.find(c => c.id === 'board'); return b ? <button type="button" className="btn go" data-testid="ew-pick-quest" onClick={() => { onClose(); send(b); }}>⚔️ Pick a quest ▸</button> : null; })()}
+              </div>
+            : <p className="ew-none">⚔️ No quest this week</p>}
         </section>
         <section className="ew-sec" data-testid="ew-lanes">
           <div className="ew-lanes">

@@ -42,14 +42,16 @@ The Icehouse, the Pyre and the Ritual Site and their events went with D-0574 (me
 
 ## Names: needs
 
-| Need | Drain ×2 | Met free |
-|---|---|---|
-| Hygiene | Mud Season | Bath Day |
-| Food | Hungry Week | Feast Day |
-| Drink | Heat Wave | Open Cellar |
-| Clothing | Cold Snap | Clothing Drive |
-| Entertainment | Dull Week | Festival Week |
-| Medicine | Cough Season | Healer's Fair |
+Each need has a strong pair and a mild pair (D-1103 point 946, the designer: "add the midler version of goods event, e.g, dinstead of free drink, 50% less drink. similarly to consumption, 50% more and 100%"). The mild pair is 1★ and is drawn twice as often as the strong one (weights 4 and 2, the old 6 split; Claude's numbers). The thralls' three needs (Lean Rations and the rest) have the same four, in `engine/events/data.ts`.
+
+| Need | Drain ×2 | Met free | Mild: used ×1.5 | Mild: used ×0.5 |
+|---|---|---|---|---|
+| Hygiene | Mud Season | Bath Day | Dusty Week | Soap Sale |
+| Food | Hungry Week | Feast Day | Big Appetites | Neighbours' Pot |
+| Drink | Heat Wave | Open Cellar | Dry Throats | Cool Spell |
+| Clothing | Cold Snap | Clothing Drive | Chilly Week | Mild Weather |
+| Entertainment | Dull Week | Festival Week | Restless Week | Street Players |
+| Medicine | Cough Season | Healer's Fair | Sniffles | Clean Air |
 
 ## Director and weights (placeholders, the balancer's)
 

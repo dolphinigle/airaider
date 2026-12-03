@@ -172,15 +172,16 @@ export const P = {
       // and the escape at that x w / (W0 + w) (W0 the other bad types, Market Closed out of its halt weeks): 1 in 24 at w = 7 (D-1129's
       // 6.26 was the two rolls' with their none weight; D-1127's 4.85 left the spacing out). Its own 4-week target rule makes it rarer ("can
       // be less"). moodBad and moodGood: the mood side's one type each (its own side, so their weight is never weighed against another)
-      bad: { outputMild: 8, needDrain: 6, marketBad: 4, outputStrong: 3, regionBad: 3, bloodMoon: 1.5, dreadFog: 1, outputHuge: 1.125, outputDisaster: 0.258, escape: 7, moodBad: 1 },
-      good: { outputMild: 8, needFree: 6, outputStrong: 3, regionBoon: 3, freeGoods: 3, freeTicket: 3.5, refugees: 2, freeTicketRare: 1.313, freeTicketTop: 0.492, outputHuge: 1.125, moodGood: 1 },
+      // D-1103 point 946: the need events split, the total kept: the mild pair (×1.5, ×0.5) 4, the strong (×2, free) 2 (Claude's numbers)
+      bad: { outputMild: 8, needDrain: 2, needDrainMild: 4, marketBad: 4, outputStrong: 3, regionBad: 3, bloodMoon: 1.5, dreadFog: 1, outputHuge: 1.125, outputDisaster: 0.258, escape: 7, moodBad: 1 },
+      good: { outputMild: 8, needFree: 2, needFreeMild: 4, outputStrong: 3, regionBoon: 3, freeGoods: 3, freeTicket: 3.5, refugees: 2, freeTicketRare: 1.313, freeTicketTop: 0.492, outputHuge: 1.125, moodGood: 1 },
     } as Record<'bad' | 'good', Record<string, number>>, // D-0406's weights; D-1129: the new shapes and the escape derived (above)
     // D-0406: heavier events come later (default: from the first deal). D-1129 (R110): a gate 10 weeks a star from the two gates with a star
     // (the 2★ strong output at week 10, the 2½★ Blood Moon at 15): -100% and +100% (3★) from week 20, the 4½★ catastrophe from 35 (was 15,
     // 20, 15: D-1126's placeholders); Refugees (2★, new in D-1126) from week 10 (E-0410). Dread Fog's 20 and the free tickets' none are D-0406's
     // own (Dread Fog's 2★ star, D-1126's, sits off the line; the free recruit had no gate)
     minWeek: { bad: { outputStrong: 10, bloodMoon: 15, dreadFog: 20, outputHuge: 20, outputDisaster: 35 }, good: { outputStrong: 10, outputHuge: 20, refugees: 10 } } as Record<'bad' | 'good', Record<string, number>>,
-    scariness: { outputMild: 0, needDrain: 0, marketBad: 0, regionBad: 0, outputStrong: 1, bloodMoon: 2, dreadFog: 2, outputHuge: 2, outputDisaster: 3 } as Record<string, number>, // sketch: a bad type's scariness tier
+    scariness: { outputMild: 0, needDrain: 0, needDrainMild: 0, marketBad: 0, regionBad: 0, outputStrong: 1, bloodMoon: 2, dreadFog: 2, outputHuge: 2, outputDisaster: 3 } as Record<string, number>, // sketch: a bad type's scariness tier
     scarinessWeightCurve: [1, 1, 1, 1], // sketch: a bad type's weight factor by scariness tier (the balancer's "how scary" knob)
     // magnitudes (D-0406 families; D-1103 point 478)
     mild: 0.1,               // Output down/up, mild: ±10% of the building's goods
@@ -188,6 +189,8 @@ export const P = {
     huge: 1,                 // D-1103 point 478: −100% and +100% (3★); the 4½★ catastrophe −100% ...
     disasterWeeks: 4,        //   ... for 4 weeks (point 478)
     drainMult: 2,            // Need Drain: the need's baskets draw ×2
+    drainMild: 1.5,          // D-1103 point 946: the mild Need Drain, ×1.5 (the designer: "50% more")
+    saveMild: 0.5,           // D-1103 point 946: the mild saving, ×0.5 (the designer: "instead of free drink, 50% less drink")
     // Blood Moon: foes +40%, rewards +40% (point 478: its extra foe cut; a danger that strengthens foes raises the rewards by the same share).
     // D-1129 (balance.md R117): a condition's "foes +x" is the fight's budget +x, its foes' HP (R95), the hits unchanged (fight/index.ts makeFoes),
     // so the rewards +x keep the pay a budget (R96); HP and hits both made it x (1 + x)² the threat (R101) for x (1 + x) the pay
@@ -833,10 +836,15 @@ export const P = {
   // Display only: nothing in the game reads a memory's rarity (point 336: never Morale).
   // D-1186 (E-0418 names-spec.md section 5): the epithet table's thresholds and its quiet rule; flavor only
   epithets: {
-    minWeeks: 8,             // none in a unit's first eight weeks with the company
-    quests: 25,              // "Won 25 quests with the company"
-    healed: 4,               // "Wounded and healed four times"
-    lost: 3,                 // "On the squad of three lost quests, came home every time"
+    // D-1103 point 947, the designer: "epithets should be harder to get. eg the wall should be at level 10 instead, etc. theyre too common
+    // now": a skill's word at a skill of level 10 (was a 5★ skill); the rest raised (Claude's numbers; were 8 weeks, 25, 4, 3, one Hard win)
+    minWeeks: 12,            // none in a unit's first twelve weeks with the company
+    quests: 40,              // "Won 40 quests with the company"
+    healed: 6,               // "Wounded and healed six times"
+    lost: 5,                 // "On the squad of five lost quests, came home every time"
+    hardWins: 3,             // "On the squad that beat three Hard bosses"
+    skillLevel: 10,          // a skill's word (the Wall, Deadeye...): that skill at level 10
+    years: 3,                // "three years with the company" (36 weeks; was one 12-week year, which named every unit that stayed)
   },
   memories: {
     // the kinds table (point 466's page): quest_won, quest_lost "easy Common to nightmare Epic" (Claude's reading: a word a step)

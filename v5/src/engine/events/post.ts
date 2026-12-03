@@ -67,7 +67,7 @@ export function pruneLog(s: GameState): void {
 function commentLine(e: PostedEvent): string {
   const d = EVENT_BY_ID[e.id], eff: CondEffect | undefined = d?.condition?.effect;
   if (eff?.kind === 'output') return eff.pct < 0 ? `The ${eff.building} will be slow this week. We can buy what we're short of.` : `The ${eff.building} is doing well this week. Let's make the most of it.`;
-  if (eff?.kind === 'drain') return `We'll go through twice the usual this week. Check the stores.`;
+  if (eff?.kind === 'drain') return eff.mult < 1 ? `We'll need less than usual this week. The stores will last.` : eff.mult >= 2 ? `We'll go through twice the usual this week. Check the stores.` : `We'll go through more than usual this week. Check the stores.`; // D-1103 point 946: the mild pair
   if (eff?.kind === 'free') return `That's one less thing to worry about this week.`;
   if (eff?.kind === 'marketClosed') return `No market this week. Good thing we have some stock.`;
   if (eff?.kind === 'quest') {
