@@ -11,9 +11,6 @@
 /* four or five cards: the locked places go in a row of their own under the cards, side by side */
 .qb-posters.c4 .qb-locks, .qb-posters.c5 .qb-locks { grid-column: 1 / -1; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
 /* a narrow card wraps its consumable line, never pushes past its column */
-.qb-poster .qb-cdrop { flex-wrap: wrap; max-width: 100%; }
-.qb-poster .qb-cdrop .rar { white-space: normal; }
-.qb-posters .qb-poster:not(.wide) { grid-template-columns: minmax(0, 1fr); } /* the card's own column never wider than its grid cell */
 .qb-posters.c2.locks { grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(200px, .62fr); }
 .qb-posters.c3.locks { grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(200px, .62fr); }
 .qb-locks { display: grid; gap: var(--s3); align-content: start; min-width: 0; }
@@ -24,70 +21,6 @@
 .qb-lhead span { font-family: "Game Emoji", var(--body); font-size: var(--i-md); }
 .qb-lline { font: 400 var(--t-sm)/1.35 var(--body); color: var(--muted); }
 .qb-locked.small .qb-lline { font-size: var(--t-xs); }
-.qb-diff { font: 700 var(--t-xs)/1 var(--body); text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
-.qb-diff.d-nightmare { color: var(--bad); }
-.qb-poster.nightmare { border: 2px solid var(--bad); }
-.qb-stays { display: inline-flex; align-items: center; gap: var(--s1); justify-self: start; padding: 2px var(--s2); border-radius: var(--r-pill); background: var(--bad-soft);
-  border: 1px solid var(--bad); color: var(--ink); font: 700 var(--t-sm)/1.2 var(--body); }
-.qb-stays span { font-family: "Game Emoji", var(--body); }
-.qb-qstays { margin-left: var(--s2); color: var(--bad); font: 700 var(--t-xs) var(--body); }
-.qb-poster { position: relative; display: grid; grid-template-rows: auto auto auto auto 1fr; gap: var(--s2); min-width: 0; padding: var(--s3);
-  text-align: left; font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--edge); border-radius: var(--r-lg); box-shadow: var(--sh1);
-  transition: transform var(--m-fast) var(--ease), box-shadow var(--m-fast) var(--ease), border-color var(--m-fast) var(--ease); }
-button.qb-poster { cursor: pointer; }
-button.qb-poster:hover { transform: translateY(-3px); box-shadow: var(--sh2); border-color: var(--gold); }
-button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
-.qb-poster.sel { border: 2px solid var(--gold); }
-.qb-poster.targeted { border-color: var(--gold); }
-
-.qb-band { display: flex; flex-wrap: wrap; align-items: center; gap: 2px var(--s2); min-height: 22px; min-width: 0; }
-.qb-skulls .k-pip.ic { opacity: .25; }
-.qb-skulls .k-pip.ic.on { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: var(--r-pill); background: var(--bad); opacity: 1; }
-.qb-tri { font: 700 var(--t-xs)/1 var(--body); }
-.qb-tri.up { color: var(--ok); } .qb-tri.down { color: var(--bad); }
-.qb-size { margin-left: auto; display: inline-flex; align-items: center; gap: 2px; font: 700 var(--t-sm) var(--mono); }
-.qb-size span { font-family: "Game Emoji", var(--body); }
-
-.qb-art { position: relative; display: block; height: 170px; border-radius: var(--r); overflow: hidden; background: var(--dark); box-shadow: inset 0 0 0 1px var(--edge); }
-.qb-foe { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; -webkit-user-drag: none; user-select: none; }
-.qb-foe.idle { object-position: 50% 15%; transform: scale(1.4); transform-origin: 50% 15%; }
-.qb-fam { position: absolute; left: var(--s1); bottom: var(--s1); display: grid; place-items: center; width: 28px; height: 28px; border-radius: var(--r-pill);
-  background: var(--dark); border: 1px solid var(--dark-muted); font-size: var(--i-sm); font-family: "Game Emoji", var(--body); }
-.qb-types { position: absolute; top: var(--s1); left: var(--s1); display: flex; gap: var(--s1); }
-.qb-mods { position: absolute; top: var(--s1); right: var(--s1); display: flex; gap: var(--s1); }
-.qb-types .k-chip, .qb-mods .k-chip { background: var(--panel); }
-/* D-1000: a mod chip with its star row under it, the stars in their rarity colour (D-0996) on a panel so they read on the foe art */
-.qb-modchip { display: inline-flex; flex-direction: column; align-items: center; gap: 1px; }
-.qb-modchip .sr { padding: 0 2px; border-radius: var(--r-sm); background: var(--panel); }
-.qb-ribbon { position: absolute; right: var(--s1); bottom: var(--s1); display: grid; place-items: center; width: 32px; height: 32px; border-radius: var(--r-pill);
-  background: var(--focus); border: 2px solid var(--dark); font-size: var(--i-md); font-family: "Game Emoji", var(--body); box-shadow: var(--sh1); }
-
-.qb-text { display: grid; gap: 2px; min-width: 0; }
-.qb-title { font: 700 var(--t-lg)/1.2 var(--display); color: var(--ink); }
-.qb-hook { font: italic 400 var(--t-sm)/1.3 var(--body); color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-
-.qb-path { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
-.qb-path .k-nchip { flex: none; }
-
-.qb-foot { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); align-self: end; padding-top: var(--s2); border-top: 1px solid var(--hair); }
-.qb-gold { display: inline-flex; align-items: center; gap: var(--s1); font: 700 var(--t-xl)/1 var(--mono); color: var(--gold); font-variant-numeric: tabular-nums; }
-.qb-gold span, .qb-dgold span, .qb-qgold span { font-family: "Game Emoji", var(--body); font-size: var(--i-md); }
-.qb-drops { display: inline-flex; flex-wrap: wrap; gap: var(--s2); }
-.qb-drop { display: inline-flex; align-items: center; gap: 2px; font: 700 var(--t-xs) var(--mono); }
-.qb-drop > span:first-child { font-family: "Game Emoji", var(--body); font-size: var(--i-sm); }
-.qb-drop b { color: var(--ink); }
-.qb-dkind { margin-left: 2px; font: 600 var(--t-xs) var(--body); }
-.qb-qgold .qb-drop { margin-left: var(--s1); }
-.qb-risk { margin-left: auto; display: inline-flex; align-items: center; gap: var(--s2); }
-.qb-risk .k-chip .k-ic { font-size: var(--i-md); }
-.qb-risk .k-chip { background: var(--panel); }
-.qb-risk .k-chip.t-bad { border-width: 2px; box-shadow: 0 0 0 2px var(--bad-soft); }
-
-/* the picked poster, wide: the art left, the rest right */
-.qb-top { display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: var(--s3); align-items: start; }
-.qb-poster.wide { grid-template-columns: 220px minmax(0, 1fr); grid-template-rows: auto auto auto 1fr; column-gap: var(--s3); }
-.qb-poster.wide .qb-art { grid-column: 1; grid-row: 1 / span 4; height: 100%; min-height: 150px; }
-.qb-poster.wide > :not(.qb-art) { grid-column: 2; }
 .qb-tabs { display: grid; gap: var(--s2); }
 .qb-qtab { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "pips ring" "title ring" "gold ring"; align-items: center; gap: var(--s1) var(--s2);
   padding: var(--s2) var(--s3); min-height: 40px; text-align: left; font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--edge);
@@ -121,8 +54,6 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
   background: var(--panel); color: var(--ink); font: 700 var(--t-md)/1 var(--body); cursor: pointer; }
 .qb-up:hover { border-color: var(--gold); }
 .qb-up:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; }
-.qb-sum { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s2); flex: 1 1 auto; min-width: 0; }
-.qb-dgold { display: inline-flex; align-items: center; gap: var(--s1); font: 700 var(--t-xl)/1 var(--mono); color: var(--gold); font-variant-numeric: tabular-nums; }
 .qb-verbs { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s2); margin-left: auto; }
 
 /* ---------------------------------------------------------------- the merc Drawer */
@@ -142,20 +73,13 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 /* ---------------------------------------------------------------- phone */
 @media (max-width: 1100px) {
   .qb-posters, .qb-posters.c2, .qb-posters.c4, .qb-posters.c5, .qb-posters.c2.locks, .qb-posters.c3.locks { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
-  .qb-top { grid-template-columns: minmax(0, 1fr); }
   .qb-tabs { grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); } /* two a row, one on a phone (up to four tabs with five cards) */
   .qb-qtab { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "pips ring" "gold ring" "title title"; }
 }
 @media (max-width: 700px) {
   .qb-posters, .qb-posters.c2, .qb-posters.c4, .qb-posters.c5, .qb-posters.c2.locks, .qb-posters.c3.locks { grid-template-columns: minmax(0, 1fr); }
-  .qb-art { height: min(150px, 40vh); }
-  .qb-poster.wide { grid-template-columns: minmax(0, 1fr); }
-  .qb-poster.wide .qb-art { grid-column: 1; grid-row: auto; height: 120px; min-height: 0; }
-  .qb-poster.wide > :not(.qb-art) { grid-column: 1; }
   .qb-squad { padding: var(--s2); gap: var(--s2); }
   .qb-slots { gap: var(--s2); }
-  .qb-sum { flex: 0 1 auto; }
-  .qb-dgold { font-size: var(--t-lg); }
   .qb-dhead { flex-direction: column; align-items: center; }
 }
 /* D-0993: the battle-item picker under a squad slot; D-0982: the nightmare's elite mod; D-0996: the consumable drop */
@@ -243,46 +167,8 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
   .qb-screen > .qb-world.picked { flex: 1 0 0; }
   .qb-world.picked .qb-side { container-type: inline-size; }
   .qb-world.picked .qb-side .qb-hole { align-self: stretch; aspect-ratio: auto; max-height: calc(100cqw * 2 / 3); } /* no taller than the painting's shape */
-  .qb-cards > .qb-posters, .qb-cards > .qb-posters.c2, .qb-cards > .qb-posters.c4, .qb-cards > .qb-posters.c5 { grid-template-columns: minmax(0, 1fr); align-content: start; gap: var(--s2); }
-  .qb-locks { gap: var(--s1); }
-  .qb-locked.small { gap: 0; padding: var(--s1) var(--s2); }
-  .qb-locked.small .qb-lhead { font-size: var(--t-sm); }
-  .qb-locked.tiny { display: flex; align-items: center; gap: var(--s2); padding: 2px var(--s2); white-space: nowrap; }
-  .qb-locked.tiny .qb-lhead { font-size: var(--t-sm); }
-  .qb-locked.tiny .qb-lline { overflow: hidden; text-overflow: ellipsis; font-size: var(--t-xs); }
-  /* a poster as a row: the art left; the words beside it with the skulls in the top corner; the path and the pay along the bottom
-     (every fact kept, smaller type) */
-  .qb-cards .qb-poster, .qb-cards .qb-posters .qb-poster:not(.wide) { grid-template-columns: 100px minmax(0, 1fr) auto; grid-template-rows: none;
-    gap: 0 var(--s3); padding: var(--s2) var(--s2) var(--s1); align-items: start; }
-  .qb-cards .qb-poster.wide { grid-template-columns: 180px minmax(0, 1fr) auto; }
-  .qb-cards .qb-poster.qb-poster > :not(.qb-art) { grid-column: 2 / span 2; }
-  .qb-cards .qb-poster > .qb-art { grid-column: 1; grid-row: 1 / span 4; height: 100%; min-height: 84px; align-self: stretch; }
-  .qb-cards .qb-poster.wide > .qb-art.pb-brief { height: auto; align-self: start; }
-  .qb-cards .qb-poster > .qb-band { position: absolute; top: var(--s1); right: var(--s2); min-height: 0; }
-  .qb-cards .qb-poster .qb-title { padding-right: 130px; min-height: 22px; }
-  .qb-cards .qb-poster > .qb-text { gap: 0; }
-  .qb-cards .qb-poster.qb-poster > .qb-path { grid-column: 2; align-self: end; gap: var(--s1); margin-top: var(--s1); }
-  .qb-cards .qb-poster.qb-poster > .qb-foot { grid-column: 3; align-self: end; margin-top: var(--s1); padding-top: 0; border-top: 0; gap: var(--s1) var(--s2); flex-wrap: nowrap; }
-  .qb-poster .qb-title { font-size: var(--t-md); }
-  .qb-posters .qb-hook { display: none; }        /* the hook (flavour, D-0467) reads on the picked poster; the facts all stay */
-  .qb-poster .qb-where, .qb-poster .qb-slotsline, .qb-poster .qb-hook, .qb-poster .qb-elite { font-size: var(--t-xs); }
-  .qb-poster .qb-gold { font-size: var(--t-lg); }
-  /* point 960: the badges, checks and verdict kept tight so the board still fits the window */
-  .qb-tags { margin-top: 2px; gap: 3px; }
-  .qb-tag { padding: 0 6px; line-height: 1.25; }
-  .qb-ck { padding: 0 6px 0 3px; gap: 4px; }
-  .qb-ck .k-skill, .qb-ck svg, .qb-ck img { max-height: 16px; }
-  .qb-ck-pct { font-size: var(--t-sm); }
-  .qb-ck-stake { padding: 0 5px; }
-  .qb-win { flex-direction: row; gap: 4px; }
-  button.qb-poster:hover { transform: none; }
   .qb-tabs { gap: var(--s1); }
   .qb-qtab { padding: var(--s1) var(--s2); }
-  /* the squad panel in one block: the slots left; the odds and gold, then Skip and Send, on their right */
-  .qb-squad { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "slots sum" "slots verbs"; align-items: center; padding: var(--s2) var(--s3); gap: var(--s2) var(--s3); }
-  .qb-squad > .qb-slots { grid-area: slots; }
-  .qb-squad > .qb-sum { grid-area: sum; align-self: end; }
-  .qb-squad > .qb-verbs { grid-area: verbs; align-self: start; justify-content: flex-end; }
 }
 /* a card's place: its pin number (the same on the map) and the way from the base, in words */
 .qb-where { display: flex; align-items: baseline; gap: var(--s1); min-width: 0; font: 400 var(--t-sm)/1.3 var(--body); color: var(--ink); }
@@ -293,41 +179,244 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 .qb-qtab { grid-template-areas: "pips ring" "title ring" "place ring" "gold ring"; }
 @media (max-width: 1100px) { .qb-qtab { grid-template-areas: "pips ring" "gold ring" "title title" "place place"; } }
 
-/* ------------------------------------------------------------ D-1103 point 960: the gamified poster */
-/* the facts as badges in one row */
-.qb-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: var(--s1); }
-.qb-tag { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--edge); background: var(--panel);
-  font: 700 var(--t-xs)/1.3 var(--body); white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
-.qb-tag.gold { border-color: var(--gold); background: color-mix(in srgb, var(--gold-l) 22%, var(--panel)); }
-.qb-tag.warn { border-color: var(--warn); background: var(--warn-soft); }
-.qb-tag.bad { border-color: var(--bad); background: var(--bad-soft); color: var(--bad); }
-.qb-tag.dim { opacity: .7; }
-/* the checks: skill, who, the odds big, the stake */
-.qb-checks { display: flex; flex-wrap: wrap; gap: 6px; margin-top: var(--s1); }
-.qb-ck { display: inline-flex; align-items: center; gap: 6px; padding: 3px 8px 3px 4px; border-radius: var(--r-sm); background: var(--panel); border: 1px solid var(--edge); border-left: 4px solid var(--ok); }
-.qb-ck.warn { border-left-color: var(--warn); }
-.qb-ck.bad { border-left-color: var(--bad); }
-.qb-ck-who { font: 700 var(--t-xs) var(--body); }
-.qb-ck-pct { font: 800 var(--t-md, 1.05rem)/1 var(--mono); }
-.qb-ck.ok .qb-ck-pct { color: var(--ok); }
-.qb-ck.warn .qb-ck-pct { color: var(--warn); }
-.qb-ck.bad .qb-ck-pct { color: var(--bad); }
-.qb-ck-stake { font: 700 var(--t-xs) var(--body); padding: 1px 6px; border-radius: 999px; background: var(--card); }
-.qb-ck-stake.ok { color: var(--ok); }
-.qb-ck-stake.bad { color: var(--bad); }
-.qb-ck-stake.warn { color: var(--warn); }
-/* the win ring with its verdict */
-.qb-win { display: inline-flex; flex-direction: column; align-items: center; gap: 1px; }
-.qb-verdict { font: 800 11px/1 var(--display); text-shadow: var(--outline); color: #fff; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
-.qb-win.ok .qb-verdict { color: var(--ok); }
-.qb-win.warn .qb-verdict { color: var(--warn); }
-.qb-win.bad .qb-verdict { color: var(--bad); }
-/* juice: a poster tilts as it lifts; the picked one lands with a stamp */
-button.qb-poster:hover { transform: translateY(-4px) rotate(-.6deg); }
-.qb-poster.sel.wide { animation: qb-stamp .32s var(--ease) both; }
-@keyframes qb-stamp { 0% { transform: scale(.96); box-shadow: 0 0 0 0 var(--gold-l); } 60% { transform: scale(1.01); box-shadow: 0 0 0 6px color-mix(in srgb, var(--gold-l) 45%, transparent); } 100% { transform: none; } }
-/* the overview: the quest being planned carries a ribbon */
-.qb-poster.mine { border: 2px solid var(--gold); box-shadow: 0 0 0 3px color-mix(in srgb, var(--gold-l) 40%, transparent), var(--sh2); }
-.qb-mine { position: absolute; top: -11px; left: 50%; transform: translateX(-50%); z-index: 3; padding: 2px 10px; border-radius: 999px; background: var(--gold); color: #2a1c08;
-  font: 800 var(--t-xs)/1.4 var(--display); letter-spacing: .04em; box-shadow: var(--sh1); }
-@media (prefers-reduced-motion: reduce) { .qb-poster.sel.wide { animation: none; } button.qb-poster:hover { transform: translateY(-3px); } }
+/* ------------------------------------------------------------ D-1103 point 964: the contract poster (mock A, "Quest board mocks") */
+/* parchment cards with the place's art on top; at rest only the facts a pick rests on, big */
+.qb-poster { --paper: #f4e7c9; --ink2: #6b5536; position: relative; display: flex; flex-direction: column; min-width: 0; padding: 0; overflow: hidden;
+  text-align: left; font: inherit; color: #2a1c08; background: var(--paper); border: 3px solid transparent; border-radius: 14px; box-shadow: 0 10px 24px rgba(0, 0, 0, .38);
+  transition: transform var(--m-fast) var(--ease), box-shadow var(--m-fast) var(--ease), border-color var(--m-fast) var(--ease); }
+button.qb-poster { cursor: pointer; }
+button.qb-poster:hover { transform: translateY(-4px); box-shadow: 0 16px 30px rgba(0, 0, 0, .45); border-color: var(--gold-l); }
+button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.qb-poster.deadly { border-color: var(--bad); }
+.qb-poster.nightmare { border-color: var(--bad); }
+.qb-poster.targeted { border-color: var(--gold-l); }
+.qb-fband { display: block; height: 8px; flex: none; }
+/* the art: the place's still, the foe's face in a medallion over its foot, the skulls top right, the flags top left */
+.qb-art { position: relative; display: block; flex: none; height: 132px; background: var(--dark); }
+.qb-art > .qb-window, .qb-art > .qb-foe { width: 100%; height: 100%; }
+.qb-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0, 0, 0, 0) 45%, rgba(0, 0, 0, .5) 100%); pointer-events: none; }
+.qb-foe { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; -webkit-user-drag: none; user-select: none; }
+.qb-foe.idle { object-position: 50% 15%; transform: scale(1.4); transform-origin: 50% 15%; }
+.qb-medal { position: absolute; z-index: 2; left: 12px; bottom: -34px; width: 76px; height: 76px; border-radius: 50%; overflow: hidden; background: #3a2a18;
+  border: 4px solid var(--paper, #f4e7c9); box-shadow: 0 4px 10px rgba(0, 0, 0, .4); }
+.qb-medal .qb-foe { transform: none; object-position: 50% 20%; }
+.qb-dpill { position: absolute; z-index: 2; right: 8px; top: 8px; display: inline-flex; align-items: center; gap: 2px; padding: 3px 9px 3px 6px; border-radius: 999px;
+  background: rgba(20, 14, 8, .85); color: #f6ead0; font: 800 var(--t-sm)/1 var(--body); }
+.qb-dpill b { margin-left: 4px; }
+.qb-skull { width: 16px; height: 16px; fill: rgba(246, 234, 208, .32); }
+.qb-skull.on { fill: #e0483a; }
+.qb-dpill.d-nightmare { background: #5a0f0a; }
+.qb-flags { position: absolute; z-index: 2; left: 0; top: 10px; display: grid; justify-items: start; gap: 4px; max-width: calc(100% - 120px); }
+.qb-flag { display: inline-flex; align-items: center; gap: 5px; max-width: 100%; padding: 4px 12px 4px 10px; border-radius: 0 999px 999px 0; font: 800 var(--t-sm)/1.15 var(--body);
+  color: #fff; background: #8e1f16; box-shadow: 0 2px 6px rgba(0, 0, 0, .35); }
+.qb-flag.gold { background: #f0cd6a; color: #2a1a05; }
+.qb-flag.dark { background: rgba(20, 14, 8, .88); }
+.qb-flag .gi, .qb-flag .gi-emo { width: 18px; height: 18px; flex: none; }
+.qb-ribbon { position: absolute; z-index: 2; right: 8px; bottom: 8px; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 999px;
+  background: var(--focus); border: 2px solid var(--dark); font: 16px/1 "Game Emoji", var(--body); }
+/* the words: the title and where */
+.qb-text { display: grid; gap: 2px; min-width: 0; padding: 40px 14px 0; }
+.qb-title { font: 700 1.2rem/1.12 var(--display); color: #2a1c08; }
+.qb-poster .qb-where { font-size: var(--t-sm); color: var(--ink2); }
+.qb-fac { font: 400 var(--t-sm)/1.25 var(--body); color: var(--ink2); }
+.qb-fac b { color: #2a1c08; }
+/* the odds: the seal and its word, the injuries under it */
+.qb-odds { display: flex; align-items: center; gap: 12px; margin: 10px 14px 0; }
+.qb-seal { --p: 0deg; --c: var(--ok); flex: none; display: grid; place-items: center; width: 72px; height: 72px; border-radius: 50%;
+  background: conic-gradient(var(--c) var(--p), rgba(42, 28, 8, .14) 0); }
+.qb-seal.warn { --c: #b26a00; } .qb-seal.bad { --c: var(--bad); }
+.qb-seal-in { display: grid; place-items: center; width: 78%; height: 78%; border-radius: 50%; background: var(--paper, #f4e7c9); }
+.qb-seal-in b { font: 800 1.35rem/1 var(--body); color: #2a1c08; font-variant-numeric: tabular-nums; }
+.qb-seal.big { width: 112px; height: 112px; }
+.qb-seal.big .qb-seal-in b { font-size: 2rem; }
+.qb-oddsw { display: grid; gap: 2px; min-width: 0; }
+.qb-verdict { font: 700 1.25rem/1.05 var(--display); }
+.qb-verdict.ok { color: var(--ok); } .qb-verdict.warn { color: #a85a00; } .qb-verdict.bad { color: var(--bad); }
+.qb-ko { font: 700 var(--t-sm)/1.25 var(--body); }
+.qb-ko.ok { color: var(--ok); } .qb-ko.warn { color: #8a4a00; } .qb-ko.bad { color: var(--bad); }
+.qb-risk { font: 400 var(--t-sm)/1.25 var(--body); color: var(--ink2, var(--muted)); }
+/* the reward: the coin and the gold big, the drops as pictures */
+.qb-reward { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 10px 14px 0; padding-top: 10px; border-top: 2px dashed rgba(42, 28, 8, .22); }
+.qb-gold, .qb-dgold { display: inline-flex; align-items: center; gap: 6px; font: 800 1.75rem/1 var(--body); color: #2a1c08; font-variant-numeric: tabular-nums; }
+.qb-coin { flex: none; }
+.qb-loot { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; padding: 3px 10px 3px 3px; border-radius: 10px; background: #fff7e4; border: 2px solid #8a8a8a; }
+.qb-loot.rar-green { border-color: #3d8a3d; } .qb-loot.rar-blue { border-color: #2f6fc0; } .qb-loot.rar-purple { border-color: #7a3fb0; } .qb-loot.rar-orange, .qb-loot.rar-gold { border-color: #c98a1a; }
+.qb-lpic { display: grid; place-items: center; width: 40px; height: 40px; flex: none; }
+.qb-lpic img, .qb-lpic .gi { width: 40px; height: 40px; object-fit: contain; }
+.qb-lpic .qb-seat { width: 34px; height: 34px; border: 0; }
+.qb-lname { display: grid; min-width: 0; font: 700 var(--t-sm)/1.15 var(--body); color: #2a1c08; }
+.qb-lname b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.qb-loot.short { padding: 1px 6px 1px 1px; border-radius: 8px; gap: 3px; font: 700 var(--t-sm)/1 var(--body); }
+.qb-loot.short .qb-lpic, .qb-loot.short .qb-lpic img, .qb-loot.short .qb-lpic .gi { width: 26px; height: 26px; }
+/* the squad's size as empty seats */
+.qb-seats { display: flex; align-items: center; gap: 6px; margin-top: auto; padding: 10px 14px 12px; background: rgba(42, 28, 8, .06); font: 700 var(--t-sm)/1 var(--body); color: var(--ink2); }
+.qb-reward + .qb-seats { margin-top: auto; }
+.qb-poster > .qb-reward { margin-bottom: 10px; }
+.qb-seat { display: inline-grid; place-items: center; width: 30px; height: 30px; flex: none; border-radius: 50%; border: 2px dashed #8a7250; }
+.qb-seat svg { width: 60%; height: 60%; fill: #8a7250; }
+/* the overview marks the quest being planned */
+.qb-poster.mine { border-color: var(--gold-l); box-shadow: 0 0 0 3px color-mix(in srgb, var(--gold-l) 45%, transparent), 0 10px 24px rgba(0, 0, 0, .38); }
+.qb-mine { position: absolute; top: 8px; left: 50%; transform: translateX(-50%); z-index: 3; padding: 3px 12px; border-radius: 999px; background: var(--gold-l); color: #2a1c08;
+  font: 800 var(--t-sm)/1.3 var(--display); box-shadow: var(--sh1); }
+
+/* the picked poster: the live briefing stage left, the words right, the route along the bottom */
+.qb-poster.wide { display: grid; grid-template-columns: minmax(180px, 34%) minmax(0, 1fr); grid-template-rows: auto auto 1fr; overflow: hidden; }
+.qb-poster.wide > .qb-fband { grid-column: 1 / -1; }
+.qb-poster.wide > .qb-art { grid-column: 1; grid-row: 2; height: auto; min-height: 150px; }
+.qb-poster.wide > .qb-text { grid-column: 2; grid-row: 2; padding: 10px 14px; gap: 4px; align-content: start; }
+.qb-poster.wide .qb-hook { font: italic 400 var(--t-sm)/1.3 var(--body); color: #5a4526; }
+.qb-poster.wide .qb-elite { margin: 0; padding: 2px 8px; border-radius: 6px; background: var(--bad-soft); color: var(--bad); font: 700 var(--t-sm)/1.3 var(--body); }
+.qb-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.qb-chips .k-chip { background: #fff7e4; }
+.qb-conds { font: 400 var(--t-xs)/1.2 var(--body); color: #8a7a62; } /* point 961: the weather's conditions quiet, never a badge */
+.qb-poster.wide .qb-reward { margin: 4px 0 0; padding-top: 6px; }
+.qb-poster.wide .qb-gold { font-size: 1.5rem; }
+/* the route: one stop a node, the foe or the skill drawn in a ring, the odds big, who takes a check and what rides on it */
+.qb-route { grid-column: 1 / -1; grid-row: 3; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 8px; margin: 0; padding: 10px 12px 12px; list-style: none;
+  background: rgba(42, 28, 8, .06); border-top: 2px dashed rgba(42, 28, 8, .2); position: relative; }
+.qb-stop { display: grid; justify-items: center; align-content: start; gap: 2px; min-width: 0; text-align: center; }
+.qb-spic { display: grid; place-items: center; width: 60px; height: 60px; border-radius: 50%; overflow: hidden; background: #3a2a18; border: 4px solid #8a7250; }
+.qb-spic img, .qb-spic .gi { width: 70%; height: 70%; object-fit: contain; }
+.qb-spic.foe img { width: 100%; height: 100%; object-fit: cover; transform: none; }
+.qb-stop.boss .qb-spic { border-color: var(--bad); }
+.qb-stop.gold .qb-spic { border-color: #d1a33a; }
+.qb-stop.gate .qb-spic { border-color: var(--bad); }
+.qb-skind { font: 800 var(--t-sm)/1.15 var(--body); color: #2a1c08; }
+.qb-sdet { max-width: 100%; font: 400 var(--t-xs)/1.2 var(--body); color: var(--ink2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.qb-sodds { font: 800 1.3rem/1 var(--body); }
+.qb-sodds.ok { color: var(--ok); } .qb-sodds.warn { color: #a85a00; } .qb-sodds.bad { color: var(--bad); }
+.qb-swho { display: inline-flex; align-items: center; gap: 4px; font: 700 var(--t-xs)/1 var(--body); color: #2a1c08; }
+.qb-swho .k-pc.xs { --face-xs: 22px; }
+.qb-stake { padding: 2px 8px; border-radius: 999px; font: 800 var(--t-xs)/1.2 var(--body); }
+.qb-stake.ok { background: #e6f2dc; color: #2f6b2a; } .qb-stake.warn { background: #f6e3d6; color: #8a4a00; } .qb-stake.bad { background: var(--bad-soft); color: var(--bad); }
+
+/* the squad panel: the slots, then the big seal with its word and the injuries, the gold, and Send */
+.qb-squad { --paper: #f4e7c9; --ink2: #6b5536; background: var(--paper); border: 0; border-radius: 14px; box-shadow: 0 10px 24px rgba(0, 0, 0, .38); color: #2a1c08; }
+.qb-sum { display: grid; gap: 8px; flex: 1 1 220px; min-width: 0; }
+.qb-bigodds { display: flex; align-items: center; gap: 12px; }
+.qb-bigodds.empty { font: 700 var(--t-md)/1.3 var(--body); color: var(--ink2); }
+.qb-spay { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.qb-cha { font: 700 var(--t-sm)/1 var(--body); }
+.qb-cha.ok { color: var(--ok); } .qb-cha.bad { color: var(--bad); }
+.qb-verbs .btn.go.big { padding: 12px 26px; font-size: 1.15rem; font-weight: 800; }
+
+/* the quest tabs beside the picked poster: the parchment look, small */
+.qb-qtab { background: #f4e7c9; color: #2a1c08; border: 2px solid transparent; }
+.qb-qtab .qb-dpill { position: static; padding: 2px 7px 2px 4px; font-size: var(--t-xs); }
+.qb-qtab .qb-skull { width: 13px; height: 13px; }
+.qb-qtab .qb-seal { width: 48px; height: 48px; }
+.qb-qtab .qb-seal-in b { font-size: .95rem; }
+.qb-qgold { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px; font: 800 var(--t-md)/1 var(--body); color: #2a1c08; }
+.qb-qtab .qb-ko { font-size: var(--t-xs); }
+
+/* the desktop layout: at rest the posters in one row, the locked places and the map's window under them */
+@media (min-width: 1101px) and (min-height: 600px) {
+  .screen.qb-screen:has(> .qb-world.list) { min-height: calc(100dvh - var(--res-top, 64px) - 36px); }
+  .qb-screen > .qb-world.list { flex: 1 0 0; }
+  .qb-world.list .qb-cards { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(120px, 1fr); }
+  .qb-world.list .qb-posters { grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); grid-auto-flow: column; gap: var(--s2); align-items: stretch; }
+  .qb-world.list .qb-side { grid-template-columns: auto minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); }
+  .qb-world.list .qb-side .qb-hole { align-self: stretch; aspect-ratio: auto; max-height: none; min-height: 120px; }
+  .qb-world.list .qb-locks { align-content: end; max-width: 240px; }
+  .qb-world.list .qb-side:not(:has(.qb-locks)) { grid-template-columns: minmax(0, 1fr); }
+  /* picked: the wide poster and the squad left, the other quests and the map right */
+  .qb-world.picked .qb-cards { grid-template-columns: minmax(0, 1fr) clamp(230px, 28%, 400px); }
+  .qb-squad { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "slots sum" "slots verbs"; align-items: center; padding: var(--s2) var(--s3); gap: var(--s2) var(--s3); }
+  .qb-squad > .qb-slots { grid-area: slots; }
+  .qb-squad > .qb-sum { grid-area: sum; align-self: end; }
+  .qb-squad > .qb-verbs { grid-area: verbs; align-self: start; justify-content: flex-end; }
+}
+@media (prefers-reduced-motion: reduce) { button.qb-poster:hover { transform: none; } }
+/* a short desktop window (768 tall): tighter art, medal and seal, so the posters and the map's window fit with no scrolling */
+@media (min-width: 1101px) and (max-height: 900px) {
+  .qb-world.list .qb-art { height: 104px; }
+  .qb-world.list .qb-medal { width: 60px; height: 60px; bottom: -26px; border-width: 3px; }
+  .qb-world.list .qb-text { padding: 30px 10px 0; gap: 0; }
+  .qb-world.list .qb-title { font-size: 1.05rem; }
+  .qb-world.list .qb-poster .qb-where { font-size: var(--t-xs); line-height: 1.25; }
+  .qb-world.list .qb-odds { margin: 6px 10px 0; gap: 8px; }
+  .qb-world.list .qb-seal { width: 58px; height: 58px; }
+  .qb-world.list .qb-seal-in b { font-size: 1.1rem; }
+  .qb-world.list .qb-verdict { font-size: 1.05rem; }
+  .qb-world.list .qb-reward { margin: 6px 10px 6px; padding-top: 6px; gap: 6px 8px; }
+  .qb-world.list .qb-gold { font-size: 1.4rem; }
+  .qb-world.list .qb-gold .qb-coin { width: 24px; height: 24px; }
+  .qb-world.list .qb-lpic, .qb-world.list .qb-lpic img, .qb-world.list .qb-lpic .gi { width: 30px; height: 30px; }
+  .qb-world.list .qb-seats { padding: 6px 10px 8px; }
+  .qb-world.list .qb-seat { width: 24px; height: 24px; }
+}
+/* the picked view fits a 1366 x 768 window: the stage a fixed column at the painting's shape, the route compact, the squad's verbs under it */
+.qb-poster.wide { grid-template-columns: 240px minmax(0, 1fr); }
+.qb-poster.wide > .qb-art.pb-brief { width: 100%; height: auto; min-height: 0; aspect-ratio: 1824 / 1024; align-self: start; margin: 8px 0 8px 8px; width: calc(100% - 8px); border-radius: 10px; overflow: hidden; }
+.qb-poster.wide .qb-hook { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.qb-spic { width: 50px; height: 50px; border-width: 3px; }
+.qb-sodds { font-size: 1.15rem; }
+.qb-route { padding: 8px 10px 10px; }
+.qb-qtab { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "pips ring" "title ring" "place ring" "gold ring"; gap: 2px var(--s2); padding: 6px 8px; }
+.qb-qtab > * { min-width: 0; }
+.qb-qtab .qb-where.short { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.qb-qtab .qb-qgold { flex-wrap: nowrap; overflow: hidden; }
+@media (min-width: 1101px) and (min-height: 600px) {
+  .qb-squad { grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "slots sum" "verbs verbs"; }
+  .qb-squad > .qb-sum { align-self: center; }
+  .qb-squad > .qb-verbs { justify-content: flex-end; flex-wrap: nowrap; }
+  .qb-verbs .btn { white-space: nowrap; }
+  .qb-bigodds { gap: 8px; }
+  .qb-squad .qb-seal.big { width: 84px; height: 84px; }
+  .qb-squad .qb-seal.big .qb-seal-in b { font-size: 1.45rem; }
+}
+.qb-cards .qb-poster.wide.brief { grid-template-columns: 300px minmax(0, 1fr); }
+.qb-cards .qb-poster.wide > .qb-art.pb-brief { width: calc(100% - 8px); }
+.qb-sline { display: inline-flex; align-items: center; gap: 6px; }
+.qb-qtab { grid-template-rows: repeat(4, auto); align-content: start; align-self: start; }
+.qb-tabs { align-content: start; }
+.qb-poster.wide .qb-hook { -webkit-line-clamp: 1; }
+.qb-cards .qb-poster.wide > .qb-art.pb-brief { margin: 6px 0 6px 6px; width: calc(100% - 6px); }
+@media (min-width: 1101px) and (min-height: 600px) {
+  .qb-slot { width: calc(var(--face-md) + 12px); }
+  .qb-verbs .btn.go.big { padding: 9px 22px; }
+  .qb-squad { row-gap: 6px; padding-block: 8px; }
+}
+.qb-qtab > .qb-seal { grid-area: ring; }
+/* the squad panel: the slots left, the summary right (the seal and its words, the pay, Auto-pick and Send); wider squads wrap the summary under */
+@media (min-width: 1101px) and (min-height: 600px) {
+  .qb-squad { display: flex; flex-wrap: wrap; align-items: stretch; gap: 8px 12px; padding: 8px 12px; }
+  .qb-squad > .qb-slots { gap: 8px; }
+  .qb-slot { width: calc(var(--face-md) + 4px); }
+  .qb-squad > .qb-sum { flex: 1 1 200px; align-self: center; gap: 6px; }
+  .qb-sum .qb-verbs { margin: 0; justify-content: flex-start; flex-wrap: nowrap; gap: 6px; }
+  .qb-verbs .btn.go.big { padding: 8px 14px; font-size: 1.05rem; }
+}
+@media (min-width: 1101px) and (max-height: 900px) {
+  .qb-cards .qb-poster.wide.brief { grid-template-columns: 240px minmax(0, 1fr); }
+  .qb-stop .qb-sdet { display: none; }
+}
+@media (min-width: 1101px) and (min-height: 600px) {
+  .qb-world.list .qb-posters { grid-auto-flow: row; grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr)); }
+  .qb-world.list .qb-side { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); gap: 6px; }
+  .qb-world.list .qb-side > .qb-locks { display: flex; flex-wrap: wrap; gap: 6px; max-width: none; align-content: start; }
+  .qb-world.list .qb-locked.tiny { background: rgba(244, 231, 201, .92); border-color: #8a7250; color: #2a1c08; }
+  .qb-world.list .qb-locked.tiny .qb-lline { color: #5a4526; }
+}
+@media (min-width: 1101px) and (min-height: 600px) {
+  .qb-world.list .qb-cards { grid-template-rows: auto minmax(100px, 1fr); }
+  .qb-world.list .qb-side { gap: 4px; }
+  .qb-world.list .qb-side > .qb-locks { flex-wrap: nowrap; overflow: hidden; }
+  .qb-world.list .qb-locked.tiny { flex: 0 1 auto; min-width: 0; padding: 2px 10px; }
+  .qb-world.list .qb-locked.tiny .qb-lline { display: none; }
+  .qb-world.list .qb-side .qb-hole { min-height: 100px; }
+}
+@media (min-width: 1101px) and (max-height: 900px) { .qb-world.list .qb-art { height: 96px; } }
+.qb-qtab { grid-template-areas: "pips ring" "title ring" "gold ring"; grid-template-rows: repeat(3, auto); }
+.qb-qtitle { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.2; }
+.qb-qtitle .qb-pinno { display: inline-grid; vertical-align: 1px; }
+@media (min-width: 1101px) and (max-height: 900px) {
+  .qb-poster.wide > .qb-text { padding: 6px 12px; gap: 2px; }
+  .qb-poster.wide .qb-title { font-size: 1.1rem; }
+}
+@media (min-width: 1101px) and (max-height: 900px) {
+  .qb-route { padding: 6px 8px 6px; }
+  .qb-stop { gap: 1px; }
+  .qb-spic { width: 44px; height: 44px; }
+  .qb-stake { padding: 1px 6px; line-height: 1.15; }
+}

@@ -36,32 +36,33 @@ const load = async (file, wait) => {
   await page.waitForTimeout(600);
   const begin = page.locator('.k-modal-layer button:has-text("Begin the week")');
   if (await begin.count()) { await begin.first().click(); await page.waitForTimeout(300); }
+  // the week opens on its paper first: back to the board when the board is what is waited for
+  if (/squad-bar|poster/.test(wait) && !(await page.locator(wait).count())) { const back = page.locator('.shead button:has-text("←")'); if (await back.count()) await back.first().click(); }
   await page.waitForSelector(wait);
 };
-const fightsGold = q => q.nodes.reduce((a, n) => a + (n.kind === 'fight' ? n.gold : 0), 0);
-const questGold = q => Math.round(fightsGold(q) * (q.goldMult ?? 1));
+// the engine's questGold and questDrops (quest/board.ts): the fights', the treasure's and a gold prize, × Favourable Omens; a drop prize and the treasure's drops
+const lineGold = q => q.nodes.reduce((a, n) => a + (n.kind === 'check' ? (n.prize?.kind === 'gold' ? n.prize.amount : 0) : (n.gold ?? 0)), 0);
+const questGold = q => Math.round(lineGold(q) * (q.goldMult ?? 1));
+const questDrops = q => q.nodes.flatMap(n => (n.kind === 'check' ? (n.prize?.kind === 'drop' ? [n.prize.drop] : []) : n.kind === 'treasure' ? n.drops : []));
 const dropText = d => (d.kind === 'goods' ? `${d.qty} ${d.good}` : `${d.ticket.kind} Unknown`);
 
 // the board: the picked poster shows its gold and each drop slot as dealt, written; the squad panel the gold × the squad's CHA
 const board = JSON.parse(readFileSync(join(DIR, 'pay-board.json'), 'utf8'));
-const q = board.quest.board.find(x => x.id === board.quest.plan.quest), drops = q.nodes.flatMap(n => (n.drop ? [n.drop] : []));
+const q = board.quest.board.find(x => x.id === board.quest.plan.quest), drops = questDrops(q);
 await load('pay-board.json', '[data-testid="squad-bar"]');
-const poster = page.locator('[data-testid="poster"][aria-current="true"]');
-const gold = Number((await poster.locator('[data-testid="pay-gold"]').innerText()).match(/\d+/)?.[0] ?? -1);
-check(gold === questGold(q), `the poster's gold is the card's (${gold} = ${questGold(q)})`);
-const shown = (await poster.locator('[data-testid="reward-drop"]').allInnerTexts()).map(t => t.replace(/\s+/g, ' ').trim());
-check(drops.length > 0 && drops.every((d, k) => shown[k]?.endsWith(dropText(d))), `the poster writes each drop slot as dealt (${shown.join(' · ')})`);
+// D-1103 point 964: the picked poster carries the route; its gold and drops sit beside Send in the squad panel, as pictures
+const bar = page.locator('[data-testid="squad-bar"]');
+const kinds = await bar.locator('[data-testid="reward-drop"]').evaluateAll(es => es.map(e => e.getAttribute('data-good') ?? e.getAttribute('data-kind')));
+check(drops.length > 0 && drops.every((d, k) => kinds[k] === (d.kind === 'goods' ? d.good : d.kind)), `the squad panel shows each drop slot as dealt (${kinds.join(' · ')})`);
 check(drops.some(d => d.kind === 'goods'), 'the picked card carries a material slot');
 const cha = await page.locator('[data-testid="squad-cha"]').innerText();
 const mult = Number(cha.match(/[\d.]+/)?.[0] ?? NaN);
-check(/CHA × \d\.\d\d/.test(cha), `the squad panel writes the CHA factor (${cha.replace(/\s+/g, ' ').trim()})`);
+check(/×\d\.\d\d charm/.test(cha), `the squad panel writes the charm factor (${cha.replace(/\s+/g, ' ').trim()})`);
 const sgold = Number((await page.locator('[data-testid="squad-gold"]').innerText()).match(/\d+/)?.[0] ?? -1);
 check(Math.abs(sgold - questGold(q) * mult) <= 1, `the squad panel's gold is the card's × CHA (${sgold} ≈ ${questGold(q)} × ${mult})`);
-const sdrops = await page.locator('[data-testid="squad-bar"] [data-testid="reward-drop"]').count();
-check(sdrops === drops.length, `the squad panel shows the drop slots too (${sdrops})`);
 const tab = await page.locator('[data-testid="tab-pay"]').first().innerText();
 check(/\d/.test(tab), `a quest tab shows its reward (${tab.replace(/\s+/g, ' ').trim()})`);
-await poster.locator('[data-testid="reward-drop"]').first().hover();
+await bar.locator('[data-testid="reward-drop"]').first().hover();
 await page.waitForTimeout(400);
 const tipText = await page.locator('[role="tooltip"], .k-tip').allInnerTexts().then(x => x.join(' '));
 check(/part of the reward/.test(tipText), `a drop's tip says it is part of the reward (${tipText.replace(/\s+/g, ' ').slice(0, 90)})`);
@@ -76,7 +77,7 @@ check(rgold === run.paid && run.paid === Math.round(run.banked.gold * run.payout
 const rgoods = (await page.locator('[data-testid="reward-pay-good"]').allInnerTexts()).map(t => t.replace(/\s+/g, ' ').trim());
 const rwant = Object.entries(run.banked.goods).map(([g, n]) => `${n} ${g}`);
 check(rwant.length > 0 && JSON.stringify(rgoods) === JSON.stringify(rwant), `the Reward screen lists the materials as dealt (${rgoods.join(', ')})`);
-const dealt = run.quest.nodes.flatMap(n => (n.drop?.kind === 'goods' ? [[n.drop.good, n.drop.qty]] : [])), banked = run.banked.goods;
+const dealt = questDrops(run.quest).flatMap(d => (d.kind === 'goods' ? [[d.good, d.qty]] : [])), banked = run.banked.goods;
 check(run.result !== 'win' || dealt.every(([g]) => banked[g] === dealt.filter(x => x[0] === g).reduce((a, x) => a + x[1], 0)), 'a win brings every material slot home whole');
 await shot('reward');
 await page.setViewportSize({ width: 390, height: 844 });
