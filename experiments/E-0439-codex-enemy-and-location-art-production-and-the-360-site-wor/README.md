@@ -20,11 +20,11 @@ At the first subscription reset, 1,125 of 2,032 enemy sources and 1,363 of 2,380
 
 ## Resumed production
 
-At 2026-12-03 15:32:21 UTC, 2,895 of 4,412 sources had passed. The game registry and runtime paths verify 810 new sets (560 boss, 215 normal and 35 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,373/2,032 and LOCATION sources are at 1,522/2,380. 84 new or restored sites have installed cuts, and 310 sites are active. 231 new sets have ten-frame Luna effects reads. 579 use the game's alpha-based effects fallback.
+At 2026-12-03 15:56:54 UTC, 2,981 of 4,412 sources had passed. The game registry and runtime paths verify 854 new sets (560 boss, 238 normal and 56 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,416/2,032 and LOCATION sources are at 1,565/2,380. 87 new or restored sites have installed cuts, and 310 sites are active. 281 new sets have ten-frame Luna effects reads. 573 use the game's alpha-based effects fallback.
 
-All 560 boss sets and splashes passed the rank gate. The 800-set review traced suspected Vampire and Slime artifacts to the original weapon, companion or face crops. A separate Slimes Sniper check found two actual four-pixel divider strips. The repaired set passed all nine dividers and ten cells, and all eleven installed WebPs matched staging. The Slimes Rogue elite remains on its provider moderation hold. For rooms with plausible sky openings, the remaining LOCATION lanes request real alpha with the authored prompt unchanged. The opaque mode remains in use for fully enclosed rooms.
+The 850-set review covered two normals and two elites. Luna found intact battle poses with the expected square face crops. The Western Kingdom Witch transparency recovery preserved all ten poses, and its eleven installed WebPs match the staged files. The original 208 normals still match their pre-resume registry entries, with 2,288 intact shared WebPs and 208 complete effects reads. Slimes Rogue elite remains on a genuine moderation hold.
 
-Continue the eligible elite and normal rows and Orc Horde. A founder enters the shared release after all ten sites pass the installed-cut review. Preserve the Slimes Rogue elite hold.
+Continue eligible normals and elites and the ten Orc Horde sites. The room tool mode now follows the visible sky opening while retaining every authored prompt. Keep the Slimes Rogue elite hold.
 
 ## World map
 

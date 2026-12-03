@@ -2254,7 +2254,8 @@
   },
   "ensorcelled-thralls--alchemist": {
     "type": "Ensorcelled thralls",
-    "cm": 180
+    "cm": 180,
+    "drawnCm": 180
   },
   "ensorcelled-thralls--alchemist--boss": {
     "type": "Ensorcelled thralls",
@@ -2274,7 +2275,8 @@
   },
   "ensorcelled-thralls--area-damage-wizard": {
     "type": "Ensorcelled thralls",
-    "cm": 175
+    "cm": 175,
+    "drawnCm": 175
   },
   "ensorcelled-thralls--area-damage-wizard--boss": {
     "type": "Ensorcelled thralls",
@@ -2284,7 +2286,8 @@
   },
   "ensorcelled-thralls--balanced-fighter": {
     "type": "Ensorcelled thralls",
-    "cm": 178
+    "cm": 178,
+    "drawnCm": 178
   },
   "ensorcelled-thralls--balanced-fighter--boss": {
     "type": "Ensorcelled thralls",
@@ -2294,7 +2297,8 @@
   },
   "ensorcelled-thralls--frontline-mage": {
     "type": "Ensorcelled thralls",
-    "cm": 190
+    "cm": 190,
+    "drawnCm": 190
   },
   "ensorcelled-thralls--frontline-mage--boss": {
     "type": "Ensorcelled thralls",
@@ -2304,7 +2308,8 @@
   },
   "ensorcelled-thralls--guardian": {
     "type": "Ensorcelled thralls",
-    "cm": 192
+    "cm": 192,
+    "drawnCm": 192
   },
   "ensorcelled-thralls--guardian--boss": {
     "type": "Ensorcelled thralls",
@@ -2314,7 +2319,8 @@
   },
   "ensorcelled-thralls--heavyweight": {
     "type": "Ensorcelled thralls",
-    "cm": 188
+    "cm": 188,
+    "drawnCm": 188
   },
   "ensorcelled-thralls--heavyweight--boss": {
     "type": "Ensorcelled thralls",
@@ -2324,7 +2330,8 @@
   },
   "ensorcelled-thralls--hexer": {
     "type": "Ensorcelled thralls",
-    "cm": 176
+    "cm": 176,
+    "drawnCm": 176
   },
   "ensorcelled-thralls--hexer--boss": {
     "type": "Ensorcelled thralls",
@@ -2344,7 +2351,8 @@
   },
   "ensorcelled-thralls--rogue": {
     "type": "Ensorcelled thralls",
-    "cm": 170
+    "cm": 170,
+    "drawnCm": 170
   },
   "ensorcelled-thralls--rogue--boss": {
     "type": "Ensorcelled thralls",
@@ -2354,7 +2362,8 @@
   },
   "ensorcelled-thralls--shooter": {
     "type": "Ensorcelled thralls",
-    "cm": 182
+    "cm": 182,
+    "drawnCm": 182
   },
   "ensorcelled-thralls--shooter--boss": {
     "type": "Ensorcelled thralls",
@@ -2364,7 +2373,8 @@
   },
   "ensorcelled-thralls--single-target-wizard": {
     "type": "Ensorcelled thralls",
-    "cm": 183
+    "cm": 183,
+    "drawnCm": 183
   },
   "ensorcelled-thralls--single-target-wizard--boss": {
     "type": "Ensorcelled thralls",
@@ -2374,7 +2384,8 @@
   },
   "ensorcelled-thralls--sniper": {
     "type": "Ensorcelled thralls",
-    "cm": 172
+    "cm": 172,
+    "drawnCm": 172
   },
   "ensorcelled-thralls--sniper--boss": {
     "type": "Ensorcelled thralls",
@@ -2384,7 +2395,8 @@
   },
   "ensorcelled-thralls--support-mage": {
     "type": "Ensorcelled thralls",
-    "cm": 168
+    "cm": 168,
+    "drawnCm": 168
   },
   "ensorcelled-thralls--support-mage--boss": {
     "type": "Ensorcelled thralls",
@@ -2394,7 +2406,8 @@
   },
   "ensorcelled-thralls--thrower": {
     "type": "Ensorcelled thralls",
-    "cm": 170
+    "cm": 170,
+    "drawnCm": 170
   },
   "ensorcelled-thralls--thrower--boss": {
     "type": "Ensorcelled thralls",
@@ -2404,7 +2417,8 @@
   },
   "ensorcelled-thralls--witch": {
     "type": "Ensorcelled thralls",
-    "cm": 170
+    "cm": 170,
+    "drawnCm": 170
   },
   "ensorcelled-thralls--witch--boss": {
     "type": "Ensorcelled thralls",
@@ -3118,7 +3132,8 @@
   },
   "inquisitors--alchemist": {
     "type": "Inquisitors",
-    "cm": 180
+    "cm": 180,
+    "drawnCm": 180
   },
   "inquisitors--alchemist--boss": {
     "type": "Inquisitors",
@@ -3128,7 +3143,8 @@
   },
   "inquisitors--animal-master": {
     "type": "Inquisitors",
-    "cm": 185
+    "cm": 185,
+    "drawnCm": 185
   },
   "inquisitors--animal-master--boss": {
     "type": "Inquisitors",
@@ -3138,7 +3154,8 @@
   },
   "inquisitors--area-damage-wizard": {
     "type": "Inquisitors",
-    "cm": 185
+    "cm": 185,
+    "drawnCm": 185
   },
   "inquisitors--area-damage-wizard--boss": {
     "type": "Inquisitors",
@@ -3159,7 +3176,8 @@
   },
   "inquisitors--frontline-mage": {
     "type": "Inquisitors",
-    "cm": 195
+    "cm": 195,
+    "drawnCm": 195
   },
   "inquisitors--frontline-mage--boss": {
     "type": "Inquisitors",
@@ -3191,7 +3209,8 @@
   },
   "inquisitors--hexer": {
     "type": "Inquisitors",
-    "cm": 180
+    "cm": 180,
+    "drawnCm": 180
   },
   "inquisitors--hexer--boss": {
     "type": "Inquisitors",
@@ -3201,7 +3220,8 @@
   },
   "inquisitors--paladin": {
     "type": "Inquisitors",
-    "cm": 190
+    "cm": 190,
+    "drawnCm": 190
   },
   "inquisitors--paladin--boss": {
     "type": "Inquisitors",
@@ -3233,7 +3253,8 @@
   },
   "inquisitors--single-target-wizard": {
     "type": "Inquisitors",
-    "cm": 180
+    "cm": 180,
+    "drawnCm": 180
   },
   "inquisitors--single-target-wizard--boss": {
     "type": "Inquisitors",
@@ -3254,7 +3275,8 @@
   },
   "inquisitors--support-mage": {
     "type": "Inquisitors",
-    "cm": 175
+    "cm": 175,
+    "drawnCm": 175
   },
   "inquisitors--support-mage--boss": {
     "type": "Inquisitors",
@@ -3274,7 +3296,8 @@
   },
   "inquisitors--witch": {
     "type": "Inquisitors",
-    "cm": 185
+    "cm": 185,
+    "drawnCm": 185
   },
   "inquisitors--witch--boss": {
     "type": "Inquisitors",
@@ -3901,6 +3924,11 @@
     "drawnCm": 228,
     "splash": true
   },
+  "orc-horde--alchemist--elite": {
+    "type": "Orc Horde",
+    "cm": 211,
+    "drawnCm": 211
+  },
   "orc-horde--animal-master": {
     "type": "Orc Horde",
     "cm": 176,
@@ -3934,6 +3962,11 @@
     "drawnCm": 226,
     "splash": true
   },
+  "orc-horde--balanced-fighter--elite": {
+    "type": "Orc Horde",
+    "cm": 211,
+    "drawnCm": 211
+  },
   "orc-horde--frontline-mage": {
     "type": "Orc Horde",
     "cm": 198,
@@ -3956,6 +3989,11 @@
     "drawnCm": 228,
     "splash": true
   },
+  "orc-horde--guardian--elite": {
+    "type": "Orc Horde",
+    "cm": 216,
+    "drawnCm": 216
+  },
   "orc-horde--heavyweight": {
     "type": "Orc Horde",
     "cm": 194,
@@ -3966,6 +4004,11 @@
     "cm": 262,
     "drawnCm": 217,
     "splash": true
+  },
+  "orc-horde--heavyweight--elite": {
+    "type": "Orc Horde",
+    "cm": 213,
+    "drawnCm": 213
   },
   "orc-horde--hexer": {
     "type": "Orc Horde",
@@ -4000,6 +4043,11 @@
     "drawnCm": 238,
     "splash": true
   },
+  "orc-horde--rogue--elite": {
+    "type": "Orc Horde",
+    "cm": 196,
+    "drawnCm": 196
+  },
   "orc-horde--shooter": {
     "type": "Orc Horde",
     "cm": 190,
@@ -4010,6 +4058,11 @@
     "cm": 224,
     "drawnCm": 224,
     "splash": true
+  },
+  "orc-horde--shooter--elite": {
+    "type": "Orc Horde",
+    "cm": 209,
+    "drawnCm": 209
   },
   "orc-horde--single-target-wizard": {
     "type": "Orc Horde",
@@ -4033,6 +4086,11 @@
     "drawnCm": 248,
     "splash": true
   },
+  "orc-horde--sniper--elite": {
+    "type": "Orc Horde",
+    "cm": 198,
+    "drawnCm": 198
+  },
   "orc-horde--support-mage": {
     "type": "Orc Horde",
     "cm": 182,
@@ -4054,6 +4112,11 @@
     "cm": 262,
     "drawnCm": 262,
     "splash": true
+  },
+  "orc-horde--thrower--elite": {
+    "type": "Orc Horde",
+    "cm": 198,
+    "drawnCm": 198
   },
   "orc-horde--witch": {
     "type": "Orc Horde",
@@ -5674,6 +5737,11 @@
     "drawnCm": 212,
     "splash": true
   },
+  "western-kingdom--alchemist--elite": {
+    "type": "Western Kingdom",
+    "cm": 198,
+    "drawnCm": 198
+  },
   "western-kingdom--animal-master": {
     "type": "Western Kingdom",
     "cm": 172,
@@ -5684,6 +5752,11 @@
     "cm": 226,
     "drawnCm": 226,
     "splash": true
+  },
+  "western-kingdom--animal-master--elite": {
+    "type": "Western Kingdom",
+    "cm": 189,
+    "drawnCm": 189
   },
   "western-kingdom--area-damage-wizard": {
     "type": "Western Kingdom",
@@ -5696,6 +5769,11 @@
     "drawnCm": 224,
     "splash": true
   },
+  "western-kingdom--area-damage-wizard--elite": {
+    "type": "Western Kingdom",
+    "cm": 200,
+    "drawnCm": 200
+  },
   "western-kingdom--balanced-fighter": {
     "type": "Western Kingdom",
     "cm": 186,
@@ -5707,6 +5785,11 @@
     "drawnCm": 218,
     "splash": true
   },
+  "western-kingdom--balanced-fighter--elite": {
+    "type": "Western Kingdom",
+    "cm": 205,
+    "drawnCm": 205
+  },
   "western-kingdom--frontline-mage": {
     "type": "Western Kingdom",
     "cm": 176,
@@ -5717,6 +5800,11 @@
     "cm": 226,
     "drawnCm": 226,
     "splash": true
+  },
+  "western-kingdom--frontline-mage--elite": {
+    "type": "Western Kingdom",
+    "cm": 194,
+    "drawnCm": 194
   },
   "western-kingdom--guardian": {
     "type": "Western Kingdom",
@@ -5761,6 +5849,11 @@
     "drawnCm": 214,
     "splash": true
   },
+  "western-kingdom--hexer--elite": {
+    "type": "Western Kingdom",
+    "cm": 189,
+    "drawnCm": 189
+  },
   "western-kingdom--paladin": {
     "type": "Western Kingdom",
     "cm": 188,
@@ -5771,6 +5864,11 @@
     "cm": 232,
     "drawnCm": 232,
     "splash": true
+  },
+  "western-kingdom--paladin--elite": {
+    "type": "Western Kingdom",
+    "cm": 207,
+    "drawnCm": 207
   },
   "western-kingdom--rogue": {
     "type": "Western Kingdom",
@@ -5799,6 +5897,11 @@
     "drawnCm": 218,
     "splash": true
   },
+  "western-kingdom--shooter--elite": {
+    "type": "Western Kingdom",
+    "cm": 198,
+    "drawnCm": 198
+  },
   "western-kingdom--single-target-wizard": {
     "type": "Western Kingdom",
     "cm": 182,
@@ -5809,6 +5912,11 @@
     "cm": 212,
     "drawnCm": 212,
     "splash": true
+  },
+  "western-kingdom--single-target-wizard--elite": {
+    "type": "Western Kingdom",
+    "cm": 200,
+    "drawnCm": 200
   },
   "western-kingdom--sniper": {
     "type": "Western Kingdom",
@@ -5821,6 +5929,11 @@
     "drawnCm": 220,
     "splash": true
   },
+  "western-kingdom--sniper--elite": {
+    "type": "Western Kingdom",
+    "cm": 207,
+    "drawnCm": 207
+  },
   "western-kingdom--support-mage": {
     "type": "Western Kingdom",
     "cm": 182,
@@ -5831,6 +5944,11 @@
     "cm": 212,
     "drawnCm": 212,
     "splash": true
+  },
+  "western-kingdom--support-mage--elite": {
+    "type": "Western Kingdom",
+    "cm": 200,
+    "drawnCm": 200
   },
   "western-kingdom--thrower": {
     "type": "Western Kingdom",
@@ -5843,6 +5961,11 @@
     "drawnCm": 228,
     "splash": true
   },
+  "western-kingdom--thrower--elite": {
+    "type": "Western Kingdom",
+    "cm": 187,
+    "drawnCm": 187
+  },
   "western-kingdom--witch": {
     "type": "Western Kingdom",
     "cm": 168,
@@ -5853,6 +5976,11 @@
     "cm": 208,
     "drawnCm": 208,
     "splash": true
+  },
+  "western-kingdom--witch--elite": {
+    "type": "Western Kingdom",
+    "cm": 185,
+    "drawnCm": 185
   },
   "wolfkin-tribes--alchemist": {
     "type": "Wolfkin Tribes",
