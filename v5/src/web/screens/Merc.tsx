@@ -515,7 +515,7 @@ export function MercCard({ s, cs, send, act }: ScreenProps) {
   if (!m) return <section className="screen"><ScreenHead title="Gone" cs={cs} send={send} /></section>;
   const dm = byId(cs, 'dm');
   return (
-    <section className="screen">
+    <section className="screen mscreen">
       <ScreenHead title={<><Edit m={m} field="name" send={send} what="name"><span data-testid="merc-name">{m.name}</span></Edit> <StarRow n={unitStar(m)} size="sm" focus /></>} cs={cs} send={send}
         right={<More cs={cs} send={send} dm={dm} name={m.name} handled={['dismiss', 'starUp', 'toPens', 'artKeep']} />} />
       <Switcher s={s} cs={cs} send={send} />

@@ -68,7 +68,7 @@ await page.goto(URL);
 await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), save);
 await page.reload();
 await click('button:has-text("Continue")');
-await page.waitForSelector('[data-testid="hold"]');
+await page.waitForSelector('[data-testid="hold"], [data-testid="paper"]'); // a save of a week with no headline opens straight on the paper (D-1126)
 await page.waitForTimeout(1200); // the week's events modal opens a moment after the hold: Begin
 { const begin = page.locator('.k-modal-layer button:has-text("Begin")'); if (await begin.count()) { await begin.first().click(); await page.locator('.k-modal-layer').first().waitFor({ state: 'detached' }); } }
 await page.waitForSelector('[data-testid="paper"], [data-testid="hold"] .hroom'); // Begin opens the week's paper (D-1126): put it away
