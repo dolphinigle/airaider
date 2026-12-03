@@ -20,6 +20,10 @@ import type { SheetRef } from '../stage/actor';
 import type { Outcome, Tier } from '../stage/beat';
 import type { WorkMaterial } from '../stage/fx';
 import type { SoundName } from '../stage/sound';
+
+/** D-1103 point 954, the designer: "when mercs say something in quests pls add their 'grunts' to it", "the sound effects": a quest line's
+ *  face sound (voice.ts): setting out plain, before a node serious, after it pleased. */
+const SAY_VOICE: Record<'intro' | 'before' | 'after', string> = { intro: 'base', before: 'angry', after: 'happy' };
 import { KIND_ICON, foeCasts, goodIcon, goodImg } from '../look';
 
 /** A piece of loot as the bag and the loot show draw it: its words, its icon, its rarity colour (RARITY_COLOR), its tier. */
@@ -309,7 +313,7 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
   if (idx > 0) S({ t: 'hour', hour: nodeHour(q, idx), ms: 2500 });
   memo.room = room;
   const speeches = events.filter((e): e is Extract<GameEvent, { t: 'speech' }> => e.t === 'speech');
-  const say = (e: Extract<GameEvent, { t: 'speech' }>): void => { if (isMerc(e.unit)) S({ t: 'say', actor: e.unit, text: e.line, ms: 2400, wait: true }); log(e.text, 'ai'); };
+  const say = (e: Extract<GameEvent, { t: 'speech' }>): void => { if (isMerc(e.unit)) S({ t: 'say', actor: e.unit, text: e.line, ms: 2400, wait: true, voice: SAY_VOICE[e.moment] }); log(e.text, 'ai'); };
   for (const e of speeches) if (e.moment === 'intro') say(e); // D-1075: as the squad sets out
 
   if (node.kind === 'fight') {

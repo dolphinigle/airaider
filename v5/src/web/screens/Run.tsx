@@ -21,7 +21,7 @@ import { SKILL_ICON, byId, cap, mercImg, pct } from '../look';
 import { GoodOr } from '../GoodIcon';
 import { Face } from '../ui';
 import { CountUp, Drawer, Gauge, IconBtn, NodeChip, Ring, Tabs, tip, useUnitCard, type ChipState } from '../kit';
-import { preloadVoices, speak } from '../voice';
+import { preloadVoices, speak, type VoiceKey } from '../voice';
 import { ModChips, TypeChips } from './parts';
 import type { ScreenProps } from './props';
 import { SkillIcon } from '../SkillIcon';
@@ -237,7 +237,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
     void fly('💀', 'kill', p, to, 650, 34).then(() => setKills(k => ({ ...k, [killer]: (k[killer] ?? 0) + 1 })));
   };
   const squadSet = new Set(squad);
-  const onCue = (name: string, d: { target?: string; actor?: string; key?: string; index?: number; dmg?: number; kill?: boolean }): void => {
+  const onCue = (name: string, d: { target?: string; actor?: string; key?: string; index?: number; dmg?: number; kill?: boolean; voice?: string }): void => {
     if (ctl.current.all) return;
     if (name === 'hit' && d.target && d.actor) {
       if (squadSet.has(d.actor) && !squadSet.has(d.target) && d.dmg) setMeter(m => ({ ...m, [d.actor!]: (m[d.actor!] ?? 0) + d.dmg! }));
@@ -246,6 +246,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
       if (d.index === 0 && squadSet.has(d.target) && Math.random() < 0.5) speak(first.current.roster.mercs.find(m => m.id === d.target), 'hurt', true);
       else if (d.index === 0 && squadSet.has(d.actor) && Math.random() < 0.3) speak(first.current.roster.mercs.find(m => m.id === d.actor), 'attack');
     } else if (name === 'kill' && d.target && d.actor && squadSet.has(d.actor) && !squadSet.has(d.target)) credit(d.target, d.actor);
+    else if (name === 'say' && d.actor && squadSet.has(d.actor)) speak(first.current.roster.mercs.find(m => m.id === d.actor), (d.voice ?? 'base') as VoiceKey, true); // point 954: a line's grunt
     else if (name === 'check-roll') setRoll('go');
     else if (name === 'check-result') setRoll('done');
   };

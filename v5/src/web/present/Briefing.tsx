@@ -12,6 +12,7 @@ import { cryOf, mercSpec, questScene } from './scene';
 import { sceneBeats } from './still';
 import { hold, marchOut } from './march';
 import { playOnce, presentSound } from './sound';
+import { speak } from '../voice';
 import './present.css';
 
 export interface BriefingHandle { sendOff: (go: () => void) => void; skip: () => void; busy: boolean }
@@ -86,7 +87,7 @@ export const Briefing = forwardRef<BriefingHandle, { s: GameState; q: Quest; squ
     void (async () => {
       stage.skip();                                                     // the walk-ins land in their slots
       playOnce('send-off');
-      if (sh && stage.actors.has(sh.unit)) await stage.play([{ t: 'say', actor: sh.unit, text: sh.line, ms: 1300, wait: true }]);
+      if (sh && stage.actors.has(sh.unit)) { speak(mercs.find(m => m.id === sh.unit), 'angry'); await stage.play([{ t: 'say', actor: sh.unit, text: sh.line, ms: 1300, wait: true }]); } // D-1103 point 954: the shout's grunt
       if (over || !live.current) return;
       hold(stage, ids, 'celebrate');                                    // the battle cry
       for (const m of mercs) playOnce(cryOf(m));

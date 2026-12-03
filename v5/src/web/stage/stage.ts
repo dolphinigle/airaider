@@ -34,7 +34,7 @@ export type StageBeat =
   | { t: 'check'; actor: string; pass: boolean; impact?: WorkMaterial | 'none'; word?: string } // the checker steps up, works, the curio opens or holds
   | ({ t: 'attack' } & AttackSpec)                                      // one fight action (beat.ts)
   | { t: 'status'; actor: string; set: Partial<Status>; hp?: number; dead?: boolean; shield?: number; ready?: number | null; cd?: number } // dead false: stands again (a downed merc at the next node, D-1116)
-  | { t: 'say'; actor: string; text: string; ms?: number; wait?: boolean }
+  | { t: 'say'; actor: string; text: string; ms?: number; wait?: boolean; voice?: string } // voice: the face sound the owner plays with it (D-1103 point 954)
   | { t: 'item'; actor: string; look: 'heal' | 'rise' | 'buff' | 'ward' | 'bomb'; el?: string } // D-1119: a battle item takes effect on its carrier
   | { t: 'hour'; hour: number; ms?: number }                            // the light shifts (gently, room to room: point 289)
   | { t: 'weather'; weather: string }
@@ -177,7 +177,7 @@ export class Stage implements BeatHost {
       case 'check': return this.checkRunner(b);
       case 'attack': return this.attackRunner(b);
       case 'status': return done(() => { const a = this.actors.get(b.actor); if (!a) return; Object.assign(a.st, b.set); if (b.set.dot !== undefined && b.set.dot) a.st.dot = elementOf(b.set.dot); if (b.set.glow) a.st.glow = elementOf(b.set.glow); if (b.hp !== undefined && a.bars) a.bars.hp = b.hp; if (b.shield !== undefined && a.bars) a.bars.shield = b.shield; if (b.ready !== undefined && a.bars) a.bars.ready = b.ready ?? undefined; if (b.cd !== undefined && a.bars) a.bars.cd = b.cd; if (b.dead) { a.dead = true; a.force = a.has('corpse') ? 'corpse' : 'hurt'; } else if (b.dead === false && a.dead) { a.dead = false; a.force = null; a.alpha = 1; } });
-      case 'say': { const a = this.actors.get(b.actor), ms = b.ms ?? 1800; if (a) a.say = { text: b.text, age: 0, life: ms / 1000 };
+      case 'say': { const a = this.actors.get(b.actor), ms = b.ms ?? 1800; if (a) { a.say = { text: b.text, age: 0, life: ms / 1000 }; this.cue('say', { actor: b.actor, voice: b.voice }); }
         if (!b.wait) return done(() => {});
         let t = 0; const r: Runner = { done: false, step: (dt) => { t += dt * 1000; if (t >= ms) r.done = true; }, finish: () => { if (a) a.say = null; r.done = true; } }; return r; }
       case 'item': return done(() => { const a = this.actors.get(b.actor); if (!a) return; const F = a.fr(), c = a.P(F.points.chest), g = a.P(F.points.ground); this.fx.boon(b.look, c[0], c[1], g[1], a.figH(), elementOf(b.el)); });
