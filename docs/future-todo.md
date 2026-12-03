@@ -624,3 +624,9 @@ Builds on FT-064 (our own AI server) and D-1227 (its production design, Cloud Ru
 **Status:** v6 (the real game). **Reported:** 2026-12-03
 
 On Claude's base-flow list (D-1103 point 949): a room built in the hold is not drawn as built until the view is panned. The designer, verbatim: "(2) minor, ignore until v6 the real game."
+
+## FT-070 — Music for the final game
+
+**Status:** final version (v6, the real game). **Reported:** 2026-12-03
+
+Nothing about music is designed yet: no style, no source (commissioned, licensed or generated), no list of tracks per screen or mood, no budget. Settle it for the real game. The designer, verbatim: "pls add a note for final version to figure out music."
