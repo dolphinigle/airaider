@@ -14,6 +14,8 @@ import { logToFile, nodeTransport, tailLog, V5_ROOT } from '../ai/node';
 import { logTotals, prettyJson } from '../ai/log';
 import { clone } from '../engine/util';
 import { QUIRKS } from '../engine/text/atoms';
+import { epithetWeek } from '../engine/names/epithets';
+import { P } from '../engine/params';
 import { raceForAi } from '../engine/data';
 
 /** --ai off|luna|sonnet|haiku|codex-luna|codex-sol → the options for settle, or null (off, or no transport: the fallbacks stand) */
@@ -60,6 +62,12 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   const out = new Map<string, AiRequest>();
   const take = (st: GameState): void => { for (const r of aiRequests(st)) if (!out.has(sampleKey(r)) || (r.kind === 'quest' && r.drops.length > (out.get('quest') as typeof r).drops.length)) out.set(sampleKey(r), r); };
   take(s);
+  const veteran = clone(s);
+  veteran.week += P.epithets.minWeeks;
+  const doctor = veteran.roster.mercs[0]!;
+  doctor.skills.Doctor = { level: 1, xp: 0, star: P.epithets.stars };
+  doctor.backstory = 'A former sailmaker who sews wounds with a curved needle.';
+  const epithet = epithetWeek(veteran)!.naming;
   // a met recruit (not a starter: its skills are picked) and its battle skill's ability call
   // D-0466: its ticket's leans (Guaranteed, so they apply): a skill, a battle skill and a race, given to the call as facts
   const leans: Lean[] = [{ group: 'Skill', name: 'Doctor', star: 2, strength: 'guaranteed' }, { group: 'Skill', name: 'Magic', star: 2, strength: 'guaranteed' }, { group: 'Trait', kind: 'race', name: 'northerner', strength: 'guaranteed' }];
@@ -100,7 +108,10 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   // D-1187: the week report's call also writing the next paper's headline comments (a winter week's, the calendar's own words)
   const rep = out.get('report'), rm = s.roster.mercs.at(-1);
   const paperReq = rep?.kind === 'report' && rm ? { ...rep, speakers: [...rep.speakers, { unit: rm.id, who: `${rm.name} (plain)`, about: newsWords({ title: CALENDAR_EVENTS.winter.title, line: CALENDAR_EVENTS.winter.flavor, good: false }), paper: { id: CALENDAR_EVENTS.winter.id, week: s.week + 1, title: CALENDAR_EVENTS.winter.title } }] } : undefined;
-  return [...out.entries(), ...(capReq ? [['recruit-captive', capReq] as [string, AiRequest]] : []), ...(quirkReq ? [['recruit-quirk', quirkReq] as [string, AiRequest]] : []), ...(paperReq ? [['report-paper', paperReq] as [string, AiRequest]] : []), ...masks];
+  const reportVariants: [string, AiRequest][] = rep?.kind === 'report' ? [
+    ['report-epithet', { ...rep, epithet }], ['report-epithet-alone', { ...rep, speakers: [], epithet }],
+  ] : [];
+  return [...out.entries(), ...reportVariants, ...(capReq ? [['recruit-captive', capReq] as [string, AiRequest]] : []), ...(quirkReq ? [['recruit-quirk', quirkReq] as [string, AiRequest]] : []), ...(paperReq ? [['report-paper', paperReq] as [string, AiRequest]] : []), ...masks];
 }
 
 /** `prompts [--seed 7]`: render one prompt of each call to test/prompts/<kind>.txt; prints each one's size in characters. D-1191: as the

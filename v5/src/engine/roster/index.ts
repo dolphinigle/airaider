@@ -10,6 +10,7 @@
 // rest, and picks from the deal. With the AI off the engine's own pick from the deal stands. A unit's star is a readout of its
 // best skill star, display and flavor only (D-0464 item 2): no rule reads it (unitStar).
 
+import { editEpithet, recordSkillMilestone } from '../names/epithets';
 import { P, levelRow, workW } from '../params';
 import { chance, float, int, pick, seedRng, shuffle, weighted, type RngState } from '../rng';
 import {
@@ -1155,6 +1156,7 @@ export function settleSkills(m: Merc, ev: GameEvent[]): void {
     while (sk.level < top && sk.xp >= skillXpNeed(sk.level)) {
       sk.xp -= skillXpNeed(sk.level);
       sk.level++;
+      recordSkillMilestone(m, k, sk.level);
       ev.push({ t: 'skillUp', unit: m.id, skill: k, level: sk.level, text: `${m.name}'s ${k} reaches ${sk.level}.` });
     }
     if (sk.level === top) sk.xp = Math.min(sk.xp, skillXpNeed(sk.level) * P.roster.xpBank);
@@ -1258,6 +1260,7 @@ export function gainSkillXp(m: Merc, skill: string, amount: number, ev: GameEven
     got += need;
     sk.xp = 0;
     sk.level++;
+    recordSkillMilestone(m, skill, sk.level);
     ev.push({ t: 'skillUp', unit: m.id, skill, level: sk.level, text: `${m.name}'s ${skill} reaches ${sk.level}.` });
   }
   if (raw > 0) {
@@ -1376,6 +1379,10 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
     }
     case 'starUp': return applyStarUp(s, cmd, ev); // D-0474
     // D-1216: edits on any unit on the roster or in the pens; D-1215: the regenerate's art and the player's keep
+    case 'epithet': {
+      const m = rosterUnit(s, cmd.merc);
+      return m ? editEpithet(s, m, cmd, ev) : err(ev, 'No such unit.');
+    }
     case 'edit': { const m = rosterUnit(s, cmd.merc); return m ? applyEdit(m, cmd.field, cmd.value, ev) : err(ev, 'No such unit.'); }
     case 'artDrawn': return applyArtDrawn(rosterUnit(s, cmd.merc), cmd.look, cmd.art, ev);
     case 'artKeep': return applyArtKeep(rosterUnit(s, cmd.merc), cmd.keep, ev);

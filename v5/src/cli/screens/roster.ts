@@ -1,5 +1,6 @@
 // Text views of the roster module's screens: roster, merc card, unknowns (roster agent's file).
 
+import { displayedEpithet, earnedEpithets } from '../../engine/names/epithets';
 import type { GameState, Merc } from '../../engine/types';
 import { ALL_SKILLS, ATTRS, isBattleSkill, traitKindLabel, type SkillName } from '../../engine/data';
 import { originText, ticketCarryText } from '../../engine/index';
@@ -107,7 +108,8 @@ function mercCard(s: GameState, m: Merc): string[] {
   const held = Object.keys(m.skills) as SkillName[], work = held.filter(k => !isBattleSkill(k) || k !== m.battle[0]?.skill); // D-0332; D-0585: a second combat skill lists with the work skills
   return [
     mercLine(s, m),
-    ...(m.epithet ? [`  Called ${m.epithet.word} (${m.epithet.why}; flavor only)`] : []), // D-1186: the epithet and its reason
+    ...earnedEpithets(m).map((t, i) => `  Epithet ${i + 1}${displayedEpithet(m)?.id === t.id ? ' [displayed]' : ''}: ${t.word || 'Unnamed'} · ${t.why}`),
+    ...(earnedEpithets(m).length ? ['  epithet <unit> <number> to display, or add a new name to rename.'] : []),
     `  ${m.thrall ? 'Thrall' : 'Merc'} ${starText(unitStar(m))} (its best skill star, display only) · Lv ${m.level} (its top skill) · top skill XP ${r1(xpBar(m).xp)}/${xpBar(m).need ?? '-'}${xpBoostText(m) ? ` (${xpBoostText(m)}: Job and quest XP)` : ''} · ${gateText(s, m)} · wage ${wage(m)} · joined week ${m.joined}${m.obedience ? ` · Obedience ${m.obedience.level} (caps its skills)` : ''}${m.thrall ? ` · sells ${marketSale(m)}g (worth ${captivePrice(m)}g)` : ''}`,
     ...(xpBar(m).why ? [`  XP bar (one level held): ${xpBar(m).why}`] : []),
     ...bodyLines(m),

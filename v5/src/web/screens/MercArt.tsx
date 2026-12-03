@@ -4,8 +4,8 @@
 // their progress and the new art waiting beside the old (Keep new / Keep old). Only the redraw buttons call the AI (web/redraw.ts).
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import type { Choice, GameState, Merc } from '../../engine/types';
-import { ARCHETYPES, LORE_MAX, NAME_MAX, archetypeName, artTable } from '../../engine/index';
+import type { Choice, EarnedEpithet, GameState, Merc } from '../../engine/types';
+import { P, ARCHETYPES, LORE_MAX, NAME_MAX, archetypeName, artTable } from '../../engine/index';
 import { artBase, mercImg } from '../look';
 import { ChoiceBtn, Sprite, type Send } from '../ui';
 import { Chip, Gauge, IconBtn, portal, tip, useOverlay } from '../kit';
@@ -35,14 +35,14 @@ function current(m: Merc, field: Field): string {
  * A pencil beside a fact; pressed, an inline editor in its place: Enter or ✓ sends the edit, Esc or ✕ closes. The height takes a
  * whole cm in the race's range (the engine clamps); the archetype one or two from the list; the lore up to LORE_MAX letters.
  */
-export function Edit({ m, field, send, what, children }: { m: Merc; field: Field; send: Send; what: string; children: ReactNode }) {
+export function Edit({ m, field, send, what, children, epithet }: { m: Merc; send: Send; what: string; children: ReactNode } & ({ field: Field; epithet?: never } | { field: 'epithet'; epithet: EarnedEpithet })) {
   const [open, setOpen] = useState(false), [v, setV] = useState('');
   const t = field === 'height' ? artTable(traitOf(m, 'race'), traitOf(m, 'gender')) : undefined;
-  const start = (): void => { setV(current(m, field)); setOpen(true); };
+  const start = (): void => { setV(field === 'epithet' ? epithet.word : current(m, field)); setOpen(true); };
   const ok = field === 'lore' || (field === 'archetype' ? !!v.split(',')[0]?.trim() : !!v.trim()); // an empty lore clears it
   const save = (): void => {
     if (!ok) return;
-    send({ id: 'edit', label: `Change ${what}`, cmd: { t: 'edit', merc: m.id, field, value: v } });
+    send({ id: 'edit', label: `Change ${what}`, cmd: field === 'epithet' ? { t: 'epithet', merc: m.id, milestone: epithet.id, name: v } : { t: 'edit', merc: m.id, field, value: v } });
     setOpen(false);
   };
   const keys = (e: React.KeyboardEvent): void => { if (e.key === 'Enter') { e.preventDefault(); save(); } else if (e.key === 'Escape') setOpen(false); };
@@ -61,7 +61,7 @@ export function Edit({ m, field, send, what, children }: { m: Merc; field: Field
     </>;
   } else {
     input = <input className="txt" autoFocus aria-label={cap(what)} value={v} onKeyDown={keys} onChange={e => setV(e.target.value)}
-      {...(field === 'height' ? { type: 'number', min: t?.minCm, max: t?.maxCm, step: 1 } : { maxLength: field === 'name' ? NAME_MAX : LORE_MAX })}
+      {...(field === 'height' ? { type: 'number', min: t?.minCm, max: t?.maxCm, step: 1 } : { maxLength: field === 'epithet' ? P.epithets.titleChars : field === 'name' ? NAME_MAX : LORE_MAX })}
       placeholder={field === 'lore' ? 'a line of your own about them' : undefined} />;
   }
   return (

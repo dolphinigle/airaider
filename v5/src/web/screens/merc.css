@@ -253,7 +253,7 @@
 .mc-voice { display: flex; align-items: center; gap: var(--s3); min-width: 0; }
 .mc-voice > .say { flex: 1 1 auto; min-width: 0; }
 .mc-voice .say .face.big { width: 56px; height: 56px; }
-.mc-voice > .mc-epithet { flex: 0 1 34%; }
+.mc-voice > .mc-epithets { flex: 0 1 34%; }
 /* narrow: two columns (stats and story | skills and the fight); wide: the columns dissolve into three across */
 .mc-panels { display: grid; gap: var(--s2); align-items: start; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 .mc-col { display: grid; gap: var(--s2); align-content: start; min-width: 0; }

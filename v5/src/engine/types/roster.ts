@@ -49,7 +49,10 @@ export interface Merc {
   id: string;
   name: string;            // "Given Family", dealt by the engine (engine/names; E-0418, D-1186): never written by the AI
   strand?: string;         // D-1186: the people its name comes from (a human race's strand: nordic, slavic, castle, ...; a non-human race: the race); kin share it
-  epithet?: Epithet;       // D-1186: what the company calls it, earned once and kept (engine/names/epithets): flavor only
+  epithet?: Epithet;       // the single earned title in older companies
+  epithets?: EarnedEpithet[];
+  displayedEpithet?: string; // defaults to the first earned title
+  firstSkillAt?: Record<number, string>; // first to reach each epithet threshold, even before the announcement
   thrall: boolean;
   /** D-0911: a captive's or thrall's art key, fixed when the unit is made ("<race>-<gender>/thrall-<skill>"); it keeps that image for good,
    *  also when it converts to a merc (the designer: "captives that get CONVERTED to merc doesnt get heir image changes. images are generated once"). */
@@ -236,6 +239,7 @@ export type RosterCommand =
   | { t: 'starUp'; unit: string; skill: SkillName } // D-0308, D-0468, D-0474: raise one held skill of a merc or thrall ½★ for gold and goods (the Library first)
   // D-1216: the player's edits, stored as typed, no AI call (free text: outside choices, like theme); any unit on the roster or in the pens
   | { t: 'edit'; merc: string; field: 'name' | 'height' | 'archetype' | 'lore' | 'title'; value: string }
+  | { t: 'epithet'; merc: string; milestone: string; name?: string } // omit name to display this earned title
   | { t: 'artDrawn'; merc: string; look: UnitLook; art: ArtSet } // D-1215: a regenerate's result (the server's, async like aiText): waits as artNew
   | { t: 'artKeep'; merc: string; keep: 'new' | 'old' };          // the player's pick while artNew waits (Claude's proposal, unit-art.md section 3)
 
@@ -265,6 +269,7 @@ export type RosterEvent =
 /** D-1186 (E-0418 names-spec.md section 5): a unit's epithet ("the Unbroken"), flavor only: its words, why it was earned (the card's line
  *  under it), the week, and its rarity tier (the chronicle's). */
 export interface Epithet { word: string; why: string; week: number; rarity: number }
+export interface EarnedEpithet extends Epithet { id: string }
 
 /** D-1186: the names dealt in this game (engine/names): every given name and family name, lower-case, so none comes back; and the one
  *  envoy and the one leader of each faction, the same person all game. */

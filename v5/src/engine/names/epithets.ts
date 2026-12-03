@@ -1,88 +1,115 @@
-// engine/names/epithets: D-1186, what the company comes to call a unit ("Bryn the Unbroken"; E-0418 names-spec.md section 5; D-1103 point 737:
-// "epithtet is a good idea, just make suer ites not annoying"; "epithet flavor only"). One table read off the chronicle at the week's end.
-// Flavor only: no bonus, no unlock, no number. The quiet rules: none in a unit's first eight weeks; at most one new epithet across the
-// company a week (the rarest feat first, a tie to the longest-serving); one per unit, kept for good (a rarer feat never replaces it); said
-// once, as one line of the week report (no popup, no sound); shown on the unit card with its reason and in the chronicle; never in fights,
-// the tray or quest text; never shared by two living units (the row's next word, or it waits). The AI is handed it only for a big moment.
-
+// Milestones belong to the unit. The AI supplies only the nickname, and the player chooses which one to wear.
+import { remember, memoryText } from '../chronicle';
 import { P } from '../params';
-import type { GameState, Memory, Merc } from '../types';
-import { hash } from '../util';
-import { remember } from '../chronicle';
+import type { Command, EarnedEpithet, EpithetNaming, GameEvent, GameState, Merc } from '../types';
+import { allUnits, err, info } from '../util';
 
-/** What a row reads: the unit, its chronicle entries (as who), and the game. */
-interface Ctx { s: GameState; u: Merc; mine: Memory[] }
-/** One row of the table: its rarity tier (the chronicle's: Uncommon 2, Rare 4, Epic 6, Legendary 8), when it fires, its words (one dealt
- *  per unit), and the reason the card shows under it. */
-export interface EpithetRow { id: string; rarity: number; fires: (c: Ctx) => boolean; words: (c: Ctx) => string[]; why: (c: Ctx) => string }
+export function earnedEpithets(m: Merc): EarnedEpithet[] {
+  if (m.epithets) return m.epithets;
+  if (!m.epithet) return [];
+  const skill = /^(.+) reached 5★$/.exec(m.epithet.why)?.[1];
+  const id = skill ? `star-${skill}` : m.epithet.why.endsWith(' reached level 10') ? 'level-10' : 'legacy';
+  return [{ ...m.epithet, id }];
+}
 
-const count = (c: Ctx, kind: string, f: (e: Memory) => boolean = () => true): number => c.mine.filter(e => e.kind === kind && f(e)).length;
-const gender = (u: Merc): string => u.traits.find(t => t.kind === 'gender')?.name ?? 'man';
-/** A skill's word (D-1103 point 947: at level 10, was 5 stars), one per skill (the spec's Deadeye, the Wall, Firebrand, Beastfriend, Silvertongue, Lightfingers, Anvilhand; the rest Claude's). */
-export const SKILL_WORD: Record<string, string> = {
-  Melee: 'the Wall', Ranged: 'Deadeye', Magic: 'Firebrand', Spirit: 'the Radiant',
-  Nature: 'Greenhand', Athletics: 'the Swift', Cooking: 'Stewmaster', Crafting: 'Quickhands', Tailoring: 'the Needle', Mining: 'Deepdelver',
-  Artistry: 'Brightbrush', Negotiation: 'Silvertongue', Leadership: 'the Captain', Intimidation: 'the Grim', Lore: 'the Learned',
-  Smithing: 'Anvilhand', Roguery: 'Lightfingers', 'Animal Handling': 'Beastfriend', Doctor: 'the Mender', Alchemy: 'the Brewer', Survival: 'the Wayfinder',
-};
-/** A Nightmare boss's word, one per enemy type (the spec's Dragonbane, Ghostbane, Bonebreaker; the rest Claude's). */
-export const FOE_WORD: Record<string, string> = {
-  Greenskins: 'Goblinbane', Vampires: 'Vampirebane', Skeletons: 'Bonebreaker', Ghosts: 'Ghostbane', Constructs: 'Ironbreaker', Gargoyles: 'Stonebreaker',
-  Spirits: 'Spiritbane', Slimes: 'Slimebane', Demons: 'Demonbane', Cultists: 'Cultbreaker', Eldritch: 'the Unshaken', 'Ensorcelled thralls': 'Chainbreaker',
-  Soldiers: 'Shieldbreaker', Tribesmen: 'Warbreaker', Inquisitors: 'the Unbowed', Insects: 'Swarmbane', Plants: 'Thornbane', Mermen: 'Tidebane',
-  Beasts: 'Beastbane', Dragons: 'Dragonbane', Bandits: 'Banditbane', Unknown: 'the Unafraid',
-  // D-1218's new types (Claude's)
-  Zombies: 'Gravebane', Devils: 'Devilbane', Celestials: 'the Defiant', Golems: 'Golembreaker', Slavers: 'Shacklebreaker',
-  'Northern Jarldom': 'Jarlbreaker', 'Western Kingdom': 'Crownbreaker', 'Eastern Empire': 'Throneshaker', 'Southern Isles': 'Reefbreaker',
-  'Wolfkin Tribes': 'Wolfbane', 'Catfolk Bazaar': 'Knifebreaker', 'Elven Woods': 'Oakfeller', 'Dragon Throne': 'Hoardbreaker', 'Orc Horde': 'Hordebreaker',
-};
-/** D-1103 point 947: the skills at level P.epithets.skillLevel (10) or more (was a 5★ skill), highest first */
-const fiveStar = (c: Ctx): string[] => Object.entries(c.u.skills).filter(([, v]) => (v?.level ?? 0) >= P.epithets.skillLevel).sort(([, a], [, b]) => (b?.level ?? 0) - (a?.level ?? 0)).map(([k]) => k).filter(k => SKILL_WORD[k]);
-const nightmareFoes = (c: Ctx): string[] => c.mine.filter(e => e.kind === 'quest_won' && e.about?.difficulty === 'nightmare' && e.about.foe).map(e => e.about!.foe!);
+export function displayedEpithet(m: Merc): EarnedEpithet | undefined {
+  const titles = earnedEpithets(m);
+  return titles.find(t => t.id === m.displayedEpithet) ?? titles[0];
+}
 
-/** The epithet table (names-spec.md section 5), rarest last. */
-export const EPITHETS: EpithetRow[] = [
-  { id: 'quests', rarity: 2, fires: c => count(c, 'quest_won') >= P.epithets.quests, words: () => ['the Steady', 'Old Hand', 'the Seasoned'], why: () => `won ${P.epithets.quests} quests with the company` },
-  { id: 'healed', rarity: 2, fires: c => count(c, 'healed') >= P.epithets.healed, words: () => ['the Scarred', 'the Stubborn', 'the Unbroken'], why: () => `wounded and healed ${P.epithets.healed} times` },
-  { id: 'spared', rarity: 2, fires: c => count(c, 'quest_lost') >= P.epithets.lost, words: () => ['the Lucky', 'Thrice-Spared'], why: () => `came home from ${P.epithets.lost} lost quests` },
-  { id: 'unchained', rarity: 4, fires: c => count(c, 'joined', e => e.about?.ref === 'pens') + count(c, 'freed') > 0, words: () => ['the Unchained', 'Freeborn'], why: () => 'came in a captive and was won over' },
-  { id: 'year', rarity: 4, fires: c => c.s.week - c.u.joined >= P.epithets.years * P.calendar.yearWeeks, words: c => ['the Faithful', 'the Old Guard', gender(c.u) === 'woman' ? 'Greycloak' : 'Greybeard'], why: () => `${P.epithets.years} years with the company` },
-  { id: 'hardBoss', rarity: 4, fires: c => count(c, 'quest_won', e => e.about?.difficulty === 'hard') >= P.epithets.hardWins, words: () => ['the Bold', 'the Fearless', 'Giantkiller'], why: () => `on the squad that beat ${P.epithets.hardWins} Hard bosses` },
-  { id: 'skill', rarity: 6, fires: c => fiveStar(c).length > 0, words: c => fiveStar(c).map(k => SKILL_WORD[k]!), why: c => `${fiveStar(c)[0]} reached level ${P.epithets.skillLevel}` },
-  { id: 'nightmareBoss', rarity: 6, fires: c => nightmareFoes(c).some(f => FOE_WORD[f]), words: c => nightmareFoes(c).map(f => FOE_WORD[f]).filter((w): w is string => !!w), why: c => `on the squad that beat a Nightmare boss (${nightmareFoes(c)[0]})` },
-  { id: 'finder', rarity: 6, fires: c => count(c, 'found', e => (e.about?.star ?? 0) >= 5 && e.people.some(p => p.id === c.u.id && p.role === 'who')) > 0, words: () => ['Goldhand', 'the Finder'], why: () => 'found a Legendary thing' },
-  { id: 'first', rarity: 8, fires: c => count(c, 'first', e => e.about?.ref === 'nightmare') > 0, words: () => ['the First', 'the Legend'], why: () => "on the squad of the company's first Nightmare win" },
-];
+export function withEpithet(m: Merc): string {
+  const word = displayedEpithet(m)?.word;
+  return word ? `${m.name} ${word}` : m.name;
+}
 
-/** A shown name with its epithet ("Bryn Halvorsen the Unbroken"): the unit card, the roster and the chronicle; never a fight or the tray. */
-export const withEpithet = (u: Pick<Merc, 'name' | 'epithet'>): string => (u.epithet ? `${u.name} ${u.epithet.word}` : u.name);
-/** The week report's one line. */
-export const epithetLine = (u: Pick<Merc, 'name' | 'epithet'>): string => `The company has started calling ${u.name.split(' ')[0]} ${u.epithet!.word}.`;
+/** Capture the first skill at the instant it levels, including when the award must wait. */
+export function recordSkillMilestone(m: Merc, skill: string, level: number): void {
+  if (!P.epithets.levels.includes(level) || !(skill in m.skills)) return;
+  if (!m.firstSkillAt?.[level]) m.firstSkillAt = { ...m.firstSkillAt, [level]: skill };
+}
 
-/**
- * The week's end (week/index.ts resolveWeek): at most one new epithet across the company. Each unit with none, eight weeks in or more, takes
- * its rarest row that fires and has a word no living unit carries (the row's words dealt in an order hashed per unit); the rarest such feat
- * wins the week, a tie to the longest-serving. Writes the chronicle's entry; returns the report's line (none: []).
- */
-export function epithetWeek(s: GameState): string[] {
-  const living = [...s.roster.mercs, ...s.roster.thralls, ...(s.roster.pens ?? []), ...s.roster.met];
-  const held = new Set(living.flatMap(u => (u.epithet ? [u.epithet.word] : [])));
-  const chronicle = s.chronicle ?? [];
-  let best: { u: Merc; row: EpithetRow; word: string; why: string } | null = null;
-  for (const u of [...s.roster.mercs, ...s.roster.thralls]) {
-    if (u.epithet || s.week - u.joined < P.epithets.minWeeks) continue;
-    const c: Ctx = { s, u, mine: chronicle.filter(e => e.people.some(p => p.id === u.id && p.role === 'who')) };
-    for (const row of [...EPITHETS].sort((a, b) => b.rarity - a.rarity)) {
-      if (!row.fires(c)) continue;
-      const ws = [...new Set(row.words(c))].sort((a, b) => hash(`${s.seed}:${u.id}:${a}`) - hash(`${s.seed}:${u.id}:${b}`));
-      const word = ws.find(w => !held.has(w));
-      if (!word) continue; // every word of the row carried by a living unit: a lesser row, or it waits
-      if (!best || row.rarity > best.row.rarity || (row.rarity === best.row.rarity && u.joined < best.u.joined)) best = { u, row, word, why: row.why(c) };
-      break;
+interface Milestone { id: string; why: string; feat: string; rarity: number }
+
+function milestones(m: Merc, week: number, owned: EarnedEpithet[]): Milestone[] {
+  const found: Milestone[] = [];
+  const skills = Object.entries(m.skills);
+  for (const [i, level] of P.epithets.levels.entries()) {
+    // A hire or an existing company can already meet a threshold at its first check.
+    let skill = m.firstSkillAt?.[level];
+    if (!skill) {
+      skill = skills.find(([, v]) => v && v.level >= level)?.[0];
+      if (!skill) continue;
+      recordSkillMilestone(m, skill, level);
+    }
+    // Announce the earlier level first if both titles have been waiting.
+    if (found.length || owned.some(t => t.id === `level-${level}`)) continue;
+    found.push({ id: `level-${level}`, why: `reached ${skill} level ${level}`, feat: `${i ? 'mastered' : 'became accomplished at'} ${skill}`, rarity: i ? 8 : 4 });
+  }
+  for (const [skill, v] of skills) {
+    if (v && v.star >= P.epithets.stars) found.push({ id: `star-${skill}`, why: `has ${P.epithets.stars}★ ${skill}`, feat: `has a legendary gift for ${skill}`, rarity: 6 });
+  }
+  if (week - m.joined >= P.epithets.serviceYears * P.calendar.yearWeeks) {
+    found.push({ id: 'service', why: `served ${P.epithets.serviceYears} years with the company`, feat: 'served the company for a decade', rarity: 8 });
+  }
+  return found;
+}
+
+export function epithetWeek(s: GameState): { naming: EpithetNaming; line: string } | undefined {
+  let best: { m: Merc; feat: Milestone } | undefined;
+  for (const m of allUnits(s)) {
+    const owned = earnedEpithets(m);
+    if (owned.some(e => e.week === s.week)) return;
+    const feats = milestones(m, s.week, owned);
+    if (s.week - m.joined < P.epithets.minWeeks) continue;
+    for (const feat of feats) {
+      if (owned.some(e => e.id === feat.id)) continue;
+      if (!best || feat.rarity > best.feat.rarity || (feat.rarity === best.feat.rarity && m.joined < best.m.joined)) best = { m, feat };
     }
   }
-  if (!best) return [];
-  best.u.epithet = { word: best.word, why: best.why, week: s.week, rarity: best.row.rarity };
-  remember(s, { kind: 'epithet', people: [{ id: best.u.id, role: 'who' }], about: { ref: best.row.id, name: best.word }, line: best.why, rarity: Math.max(best.row.rarity, P.memories.chronicleFrom) });
-  return [epithetLine(best.u)];
+  if (!best) return;
+  const { m, feat } = best;
+  m.epithets = [...earnedEpithets(m), { id: feat.id, why: feat.why, word: '', week: s.week, rarity: feat.rarity }];
+  delete m.epithet;
+  const memory = remember(s, { kind: 'epithet', people: [{ id: m.id, role: 'who' }], about: { ref: feat.id }, line: feat.why, rarity: feat.rarity });
+  const detail = m.lore?.trim() || m.backstory || m.persona || m.traits.find(t => t.kind === 'background')?.name || '';
+  const naming = { unit: m.id, milestone: feat.id, name: m.name, feat: feat.feat, detail };
+  return { naming, line: memoryText(s, memory) };
+}
+
+/** Update the earned title wherever the award is shown. Chronicle entries are shared by step's input and output. */
+export function nameEpithet(s: GameState, m: Merc, id: string, name: string): boolean {
+  const titles = earnedEpithets(m), title = titles.find(t => t.id === id);
+  if (!title) return false;
+  const living = [...allUnits(s), ...(s.roster.pens ?? []), ...s.roster.met];
+  const taken = living.some(u => earnedEpithets(u).some(t => (u.id !== m.id || t.id !== id) && t.word.toLowerCase() === name.toLowerCase()));
+  if (taken) return false;
+  title.word = name;
+  m.epithets = titles;
+  delete m.epithet;
+  const log = s.chronicle ?? [];
+  const index = log.findIndex(e => e.kind === 'epithet' && e.week === title.week && e.people.some(p => p.id === m.id));
+  const entry = log[index];
+  if (!entry) return true;
+  log[index] = { ...entry, about: { ...entry.about, name } };
+  const report = s.report;
+  if (report?.epithet?.unit !== m.id || report.epithet.milestone !== id || !report.company?.length) return true;
+  // The award is the final company notice. A player may also have renamed the unit since it was announced.
+  const last = report.company.length - 1, previous = report.company[last];
+  const updated = memoryText(s, log[index]);
+  report.company[last] = updated;
+  for (const fact of report.topics?.company ?? []) if (fact.text === previous) fact.text = updated;
+  return true;
+}
+
+export function editEpithet(s: GameState, m: Merc, cmd: Extract<Command, { t: 'epithet' }>, ev: GameEvent[]): void {
+  const title = earnedEpithets(m).find(t => t.id === cmd.milestone);
+  if (!title) return err(ev, 'Choose an earned epithet.');
+  if (cmd.name === undefined) {
+    m.displayedEpithet = title.id;
+    return info(ev, `Displaying the epithet for ${title.why}.`);
+  }
+  const name = cmd.name.trim().replace(/\s+/g, ' ');
+  if (!name || name.length > P.epithets.titleChars) return err(ev, `An epithet needs 1 to ${P.epithets.titleChars} characters.`);
+  if (!nameEpithet(s, m, title.id, name)) return err(ev, 'That epithet is already in use.');
+  return info(ev, `Epithet renamed to ${name}.`);
 }

@@ -6,6 +6,7 @@
 // as the building's small art. Hover shows the battle abilities and the two best skills as icon chips. The fallen sit in a Drawer.
 // Numbers are the engine's (power, maxHp, levelGate's XP bar, gate and projection, hungerStatus, jobOf, awayIds).
 
+import { withEpithet } from '../../engine/names/epithets';
 import { useState } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
 import { ABILITY_WORDS, JOBS, isWorkSkill } from '../../engine/data';
@@ -76,7 +77,7 @@ function Card({ s, m, away, cs, send }: { s: GameState; m: Merc; away: boolean; 
   const jobName = job && (JOBS[job.building]?.length ?? 0) > 1 ? JOBS[job.building]?.[job.job]?.name : null;
   return (
     <div className="ro-card" data-testid="roster-card" data-unit={m.id}>
-      <PortraitCard m={m} size="md" stars dim={away} badges={badgesOf(s, m, away, xp.frozen ? xp.why : '')} bars={{ hp: { hp: m.hp, max: mx }, [g.stat === 'Morale' ? 'morale' : 'terror']: g }}
+      <PortraitCard m={m} name={withEpithet(m)} size="md" stars dim={away} badges={badgesOf(s, m, away, xp.frozen ? xp.why : '')} bars={{ hp: { hp: m.hp, max: mx }, [g.stat === 'Morale' ? 'morale' : 'terror']: g }}
         keyNumber={<span className="ro-key">{!m.thrall && <Chip size="sm" icon="⚔" n={power(s, m)} tip={['⚔ Power', 'abilities × damage × speed × HP']} />}
           <Chip size="sm" icon={stat} tone={m.thrall ? 'terror' : 'morale'} n={<MoraleArrow now={g.morale} after={g.projected} />}
             tip={[g.stat, `now ${num(g.morale)} → ${num(g.projected)} after this week`, ...(g.ahead.length ? g.ahead.map(a => `Lv ${a.level} needs ${a.need != null ? num(a.need) : '(out of reach)'}`) : ['top level'])]} /></span>}

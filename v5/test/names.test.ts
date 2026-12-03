@@ -2,15 +2,16 @@
 import { describe, expect, it } from 'vitest';
 import HUMAN_NAMES from '../src/engine/data/names/human.json';
 import GEN from '../src/engine/data/names/generators.json';
-import { aiRequests, newGame } from '../src/engine/index';
-import { newMerc } from '../src/engine/roster';
-import { recruitRequest } from '../src/engine/text';
+import { aiRequests, newGame, step } from '../src/engine/index';
+import { gainSkillXp, newMerc, skillXpNeed } from '../src/engine/roster';
+import { recruitRequest, reportRequest } from '../src/engine/text';
 import { promptFor } from '../src/ai/index';
 import { dealName, factionPerson, familyNameOf, givenOf, strandsOf } from '../src/engine/names';
 import { MADE_RACES, makeFamily, makeGiven, readsWrong, voiceOk } from '../src/engine/names/generate';
-import { EPITHETS, epithetWeek } from '../src/engine/names/epithets';
+import { displayedEpithet, earnedEpithets, epithetWeek, withEpithet } from '../src/engine/names/epithets';
+import { epithetCmd } from '../src/cli/unitart';
 import { joinKin } from '../src/engine/relations/kin';
-import { remember } from '../src/engine/chronicle';
+import { memoryText, remember } from '../src/engine/chronicle';
 import { FACTIONS } from '../src/engine/data/factions';
 import { P } from '../src/engine/params';
 import { seedRng } from '../src/engine/rng';
@@ -167,77 +168,132 @@ describe('D-1186: the AI is handed names, never writes them', () => {
   });
 });
 
-describe('D-1186: epithets, flavor only and quiet', () => {
-  /** a starter's skills kept under level 10 (D-1103 point 947: the skill row's level; was 5 stars), so that row stays out of a test about another row */
-  const no5 = (s: GameState): void => { for (const m of s.roster.mercs) for (const v of Object.values(m.skills)) if (v) v.level = Math.min(v.level, P.epithets.skillLevel - 1); };
-  const healed = (s: GameState, id: string, n: number, week = 2): void => { for (let i = 0; i < n; i++) remember(s, { kind: 'healed', people: [{ id, role: 'who' }], about: { ref: 'cut', name: 'cut', star: 1 }, week }); };
+describe('rare personal epithets', () => {
+  function company(): GameState {
+    const s = newGame({ seed: 30 });
+    for (const m of s.roster.mercs) {
+      for (const skill of Object.values(m.skills)) if (skill) skill.star = 2;
+      m.skills.Cooking = { level: 1, star: 2, xp: 0 };
+    }
+    return s;
+  }
 
-  it('a feat earns its row word, said once as one report line, written in the chronicle; the reason is kept', () => {
-    const s = newGame({ seed: 30 }), m = s.roster.mercs[0]!;
-    no5(s);
-    s.week = 2 + P.epithets.minWeeks; // past the first weeks, short of a year
-    healed(s, m.id, P.epithets.healed);
-    const lines = epithetWeek(s);
-    expect(lines).toHaveLength(1);
-    expect(['the Scarred', 'the Stubborn', 'the Unbroken']).toContain(m.epithet!.word);
-    expect(lines[0]).toBe(`The company has started calling ${givenOf(m.name)} ${m.epithet!.word}.`);
-    expect(m.epithet!.why).toMatch(/wounded and healed/);
-    expect((s.chronicle ?? []).filter(e => e.kind === 'epithet')).toHaveLength(1);
-    expect((s.chronicle ?? []).find(e => e.kind === 'epithet')!.rarity).toBeGreaterThanOrEqual(P.memories.chronicleFrom);
+  function reportWithAward(s: GameState) {
+    const award = epithetWeek(s)!;
+    const lines = [award.line];
+    s.report = { week: s.week, epithet: award.naming, company: lines, topics: { company: lines.map(text => ({ text, icon: '💬' })) } } as NonNullable<GameState['report']>;
+    reportRequest(s);
+    return aiRequests(s).find(r => r.kind === 'report' && r.ref === String(s.week))!;
+  }
+
+  it('remembers the first skill to cross each level, even before the first announcement', () => {
+    const s = company(), m = s.roster.mercs[0]!;
+    m.morale = 10000;
+    m.skills.Cooking = { level: 9, star: 4, xp: 0 };
+    gainSkillXp(m, 'Cooking', skillXpNeed(9), []);
+    expect(m.firstSkillAt?.[10]).toBe('Cooking');
+    m.skills.Doctor = { level: 20, star: 4, xp: 0 };
+    expect(epithetWeek(s)).toBeUndefined();
+    s.week = m.joined + P.epithets.minWeeks;
+    expect(epithetWeek(s)?.line).toBe(`${m.name} earned an epithet: reached Cooking level 10.`);
+    expect(epithetWeek(s)).toBeUndefined();
+    s.week++;
+    expect(epithetWeek(s)?.line).toContain('Doctor level 20');
+    s.week++;
+    expect(epithetWeek(s)).toBeUndefined();
+    expect(displayedEpithet(m)?.id).toBe('level-10');
   });
 
-  it('none in the first eight weeks; one a week across the company; one per unit for good; never shared by two living units', () => {
-    const s = newGame({ seed: 31 }), [a, b, c] = s.roster.mercs as [Merc, Merc, Merc];
-    no5(s);
-    s.week = 1 + P.epithets.minWeeks - 1;
-    for (const u of [a, b, c]) healed(s, u.id, P.epithets.healed);
-    expect(epithetWeek(s)).toEqual([]); // too soon
-    s.week = 1 + P.epithets.minWeeks;
-    expect(epithetWeek(s)).toHaveLength(1);
-    expect([a, b, c].filter(u => u.epithet)).toHaveLength(1); // one a week: the others wait
-    const first = [a, b, c].find(u => u.epithet)!, word = first.epithet!.word;
-    s.week++; expect(epithetWeek(s)).toHaveLength(1);
-    s.week++; expect(epithetWeek(s)).toHaveLength(1);
-    const words = [a, b, c].map(u => u.epithet!.word);
-    expect(new Set(words).size).toBe(3); // never shared (the row has three words)
-    // a rarer feat later never replaces it
-    s.week += P.calendar.yearWeeks; remember(s, { kind: 'first', people: [{ id: first.id, role: 'who' }], about: { ref: 'nightmare' }, rarity: 12 });
-    expect(epithetWeek(s)).toEqual([]);
-    expect(first.epithet!.word).toBe(word);
+  it('starts with one five-star skill per week, credits distinct skills, and waits ten full years for service', () => {
+    const s = company(), m = s.roster.mercs[0]!;
+    m.skills.Cooking!.star = 5;
+    m.skills.Doctor = { star: 5, level: 1, xp: 0 };
+    s.roster.thralls.push(s.roster.mercs.pop()!);
+    const veteran = s.roster.thralls[0]!;
+    veteran.thrall = true;
+    veteran.joined = 1;
+    m.joined = 4;
+    s.roster.mercs[1]!.joined = 4;
+    s.week = m.joined + P.epithets.minWeeks;
+    expect(epithetWeek(s)).toBeDefined();
+    s.week++;
+    expect(epithetWeek(s)).toBeDefined();
+    expect(earnedEpithets(m).map(t => t.id)).toEqual(['star-Cooking', 'star-Doctor']);
+    remember(s, { kind: 'quest_won', people: [{ id: veteran.id, role: 'who' }], about: { difficulty: 'hard' } });
+    s.week = veteran.joined + 10 * P.calendar.yearWeeks - 1;
+    expect(epithetWeek(s)).toBeUndefined();
+    s.week++;
+    expect(epithetWeek(s)?.line).toContain('served 10 years');
+    expect(displayedEpithet(veteran)?.id).toBe('service');
   });
 
-  it('the rarest feat wins the week; a fourth unit waits when every word of its row is carried', () => {
-    const s = newGame({ seed: 32 }), [a, b] = s.roster.mercs as [Merc, Merc];
-    no5(s);
-    s.week = 2 + P.epithets.minWeeks; // past the first weeks, short of a year
-    healed(s, a.id, P.epithets.healed);
-    remember(s, { kind: 'joined', people: [{ id: b.id, role: 'who' }], about: { ref: 'pens', star: 2 } }); // won over: Rare
-    epithetWeek(s);
-    expect(b.epithet?.rarity).toBe(4);
-    expect(a.epithet).toBeUndefined();
-    expect(EPITHETS.every(r => r.rarity >= 2 && r.rarity <= 8)).toBe(true);
+  it('lands personal AI text once, preserves player renames and keeps the chosen title through a saved game', () => {
+    let s = company();
+    const m = s.roster.mercs[0]!;
+    m.backstory = 'A sailmaker who sews wounds.';
+    m.skills.Doctor = { star: 5, level: 10, xp: 0 };
+    s.week = 10;
+    const request = reportWithAward(s);
+    expect(promptFor(request).user).toContain(m.backstory);
+    expect(promptFor(request).user).toContain('Doctor');
+    const original = s;
+    s = step(s, { t: 'aiText', id: request.id, out: { title: 'Sailstitch' } }).state;
+    expect(withEpithet(s.roster.mercs[0]!)).toBe(`${m.name} Sailstitch`);
+    expect(original.chronicle?.find(e => e.kind === 'epithet')?.about?.name).toBeUndefined();
+    expect(s.report?.topics?.company?.[0]?.text).toContain('Sailstitch');
+    s.week++;
+    const late = reportWithAward(s);
+    s = epithetCmd(s, ['m1', '2', 'Red', 'Thread'], () => {});
+    expect(displayedEpithet(s.roster.mercs[0]!)?.word).toBe('Sailstitch');
+    expect(step(s, { t: 'epithet', merc: m.id, milestone: 'level-10', name: 'sailstitch' }).events[0]?.t).toBe('error');
+    const output: string[] = [];
+    s = epithetCmd(s, ['m1', '2'], line => output.push(line));
+    expect(output.join(' ')).toContain('Epithet 2 [displayed]: Red Thread');
+    s = step(JSON.parse(JSON.stringify(s)), { t: 'aiText', id: late.id, out: { title: 'Too Late' } }).state;
+    expect(displayedEpithet(s.roster.mercs[0]!)).toMatchObject({ word: 'Red Thread', why: 'reached Doctor level 10' });
+    expect(memoryText(s, s.chronicle!.filter(e => e.kind === 'epithet')[1]!)).toContain('Red Thread');
+    expect(step(s, { t: 'epithet', merc: m.id, milestone: 'service' }).events[0]?.t).toBe('error');
   });
 
-  it('D-1103 point 947: a skill\'s word at level 10 of that skill, not at 5 stars; three Hard wins, not one', () => {
-    const s = newGame({ seed: 33 }), m = s.roster.mercs[0]!;
-    no5(s);
-    s.week = 2 + P.epithets.minWeeks;
-    m.skills.Melee = { ...(m.skills.Melee ?? { level: 1, xp: 0 }), star: 5, level: P.epithets.skillLevel - 1 } as typeof m.skills.Melee;
-    expect(epithetWeek(s)).toEqual([]); // 5 stars alone no longer names it
-    m.skills.Melee!.level = P.epithets.skillLevel;
-    epithetWeek(s);
-    expect(m.epithet?.word).toBe('the Wall');
-    expect(m.epithet?.why).toBe(`Melee reached level ${P.epithets.skillLevel}`);
-    const t = newGame({ seed: 34 }), u = t.roster.mercs[0]!;
-    no5(t);
-    t.week = 2 + P.epithets.minWeeks;
-    const hard = () => remember(t, { kind: 'quest_won', people: [{ id: u.id, role: 'who' }], about: { ref: 'q', name: 'Q', difficulty: 'hard' } });
-    hard(); hard();
-    epithetWeek(t);
-    expect(u.epithet).toBeUndefined();
-    hard();
-    epithetWeek(t);
-    expect(['the Bold', 'the Fearless', 'Giantkiller']).toContain(u.epithet?.word);
+  it('keeps an old title and leaves an offline or rejected award available for the player to name', () => {
+    let s = company();
+    const m = s.roster.mercs[0]!;
+    m.epithet = { word: 'Old Hand', why: 'won 25 quests', rarity: 2, week: 8 };
+    m.skills.Cooking!.level = 10;
+    s.week = 12;
+    const req = reportWithAward(s);
+    s = step(s, { t: 'aiText', id: req.id, out: { title: '<bad>' } }).state;
+    expect(displayedEpithet(s.roster.mercs[0]!)?.word).toBe('Old Hand');
+    expect(earnedEpithets(s.roster.mercs[0]!)[1]?.word).toBe('');
+    s = epithetCmd(s, ['m1', '2', 'Longshovel'], () => {});
+    expect(earnedEpithets(s.roster.mercs[0]!)[1]?.word).toBe('Longshovel');
+  });
+
+  it('credits a level-ten epithet earned under the earlier rules', () => {
+    const s = company(), m = s.roster.mercs[0]!;
+    m.epithet = { word: 'the Wall', why: 'Melee reached level 10', rarity: 6, week: 13 };
+    m.skills.Melee = { level: 10, star: 4, xp: 0 };
+    s.week = 14;
+    expect(epithetWeek(s)).toBeUndefined();
+    m.skills.Melee.level = 20;
+    expect(epithetWeek(s)?.naming.milestone).toBe('level-20');
+    expect(displayedEpithet(m)?.word).toBe('the Wall');
+  });
+
+  it('ends a normal week with one title attached to the report, even after the next board has been prepared', () => {
+    let s = company();
+    const m = s.roster.mercs[0]!;
+    m.skills.Doctor = { star: 5, level: 1, xp: 0 };
+    s.week = 10;
+    s.screen = { name: 'board' };
+    s = step(s, { t: 'skipQuest' }).state;
+    s = step(s, { t: 'endWeek' }).state;
+    const reports = s.ai.requests.filter(r => r.kind === 'report');
+    expect(reports).toHaveLength(1);
+    expect(reports[0]).toMatchObject({ epithet: { unit: m.id, milestone: 'star-Doctor' } });
+    s = step(s, { t: 'aiText', id: reports[0]!.id, out: { title: 'Sailstitch' } }).state;
+    expect(s.report?.company?.at(-1)).toContain('Sailstitch');
+    expect(s.chronicle?.filter(e => e.kind === 'epithet')).toHaveLength(1);
   });
 
   it('the AI hears an epithet only on a boss win, in the departure call', async () => {

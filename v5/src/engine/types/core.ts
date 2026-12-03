@@ -7,7 +7,7 @@ import type { BaseCommand, BaseEvent, BaseState, RungPaid, Stock } from './base'
 import type { Merc, NamesState, RosterCommand, RosterEvent, RosterState, Ticket } from './roster';
 import type { Lootbox, Quest, QuestCommand, QuestEvent, QuestState } from './quest';
 import type { FightEvent } from './fight';
-import type { AiState, TextCommand } from './text';
+import type { AiState, EpithetNaming, TextCommand } from './text';
 import type { EventsState, PostedEvent } from './events';
 import type { BrokerState, ContractsCommand, ContractsEvent, ContractsState } from './contracts';
 import type { InventoryCommand, InventoryEvent, InventoryState } from './inventory';
@@ -158,6 +158,7 @@ export interface WeekReport {
   skillXp?: ReportSkillXp[];             // D-1020: each skill a merc or thrall trained this week, or tried to (from the week's skillXp events)
   combined?: { relic: string } | null;   // D-0968: the relic the Warehouse combined this week (the foresee copy's AI name, week/index.ts prepareWeek)
   rungs?: RungPaid[];                    // D-0593: the Prestige rungs paid this week, in order (the popup; the line stays in lines)
+  epithet?: EpithetNaming;  // this week’s award, named on the report call
   company?: string[];                    // D-1123: "In the company": the relationship notices posted since the last report (engine/relations)
 }
 /** D-0543: a skill that went up this week, from level `from` to `to`. */

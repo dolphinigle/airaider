@@ -834,17 +834,13 @@ export const P = {
   // ------------------------------------------------------------ memories and the chronicle (D-1121; design/memories.artifact.html, D-1103 points 336-338, 464-466)
   // Every number is a tier of the rarity table (loot/table RARITY: 0 Common, 2 Uncommon, 4 Rare, 6 Epic, 8 Legendary, 10 Mythic, 12 Mythic++).
   // Display only: nothing in the game reads a memory's rarity (point 336: never Morale).
-  // D-1186 (E-0418 names-spec.md section 5): the epithet table's thresholds and its quiet rule; flavor only
+  // Rare personal epithets (design/mercs.md): flavor only, one company-wide announcement per week.
   epithets: {
-    // D-1103 point 947, the designer: "epithets should be harder to get. eg the wall should be at level 10 instead, etc. theyre too common
-    // now": a skill's word at a skill of level 10 (was a 5★ skill); the rest raised (Claude's numbers; were 8 weeks, 25, 4, 3, one Hard win)
-    minWeeks: 12,            // none in a unit's first twelve weeks with the company
-    quests: 40,              // "Won 40 quests with the company"
-    healed: 6,               // "Wounded and healed six times"
-    lost: 5,                 // "On the squad of five lost quests, came home every time"
-    hardWins: 3,             // "On the squad that beat three Hard bosses"
-    skillLevel: 10,          // a skill's word (the Wall, Deadeye...): that skill at level 10
-    years: 3,                // "three years with the company" (36 weeks; was one 12-week year, which named every unit that stayed)
+    minWeeks: 8,             // none in a unit's first eight weeks with the company
+    levels: [10, 20],        // the first trained skill to reach each level
+    stars: 5,                // once for each distinct skill
+    serviceYears: 10,
+    titleChars: 36,
   },
   memories: {
     // the kinds table (point 466's page): quest_won, quest_lost "easy Common to nightmare Epic" (Claude's reading: a word a step)

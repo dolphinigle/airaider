@@ -1,0 +1,20 @@
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Garlak Flintshank has a legendary gift for Doctor. A former sailmaker who sews wounds with a curved needle.
+title: a short nickname the company would give this merc for that deed. Draw on their background.
+
+=== schema
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "title"
+ ],
+ "properties": {
+  "title": {
+   "type": "string"
+  }
+ }
+}

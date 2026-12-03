@@ -330,7 +330,8 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const factionLines = factionWeek(s, ev);        // 7f. D-1122: favour decays by its ladder step; the factions' lanes fill and their rewards arrive
   const relationLines = relationWeek(s, ev);      // 7g. D-1124: relation events end, start and are forecast (their own dice; D-1153: only once the Embassy stands)
   standingWeek(s, ev);                            // 7h. D-1127: a faction's new standing, out of favour, in debt, debt settled (events)
-  const epithetLines = epithetWeek(s);            // 7i. D-1186: at most one new epithet across the company (flavor only, one report line)
+  const award = epithetWeek(s);
+  if (award) companyLines.push(award.line); // one company-wide announcement per week
 
   const made: Record<string, number> = {};
   for (const w of work) for (const [g, n] of Object.entries(w.made)) made[g] = (made[g] ?? 0) + n;
@@ -350,7 +351,8 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     skillUps,
     skillXp,
     rungs: ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.rung ? [e.rung] : [])), // D-0593: the rungs paid this week, for the popup
-    ...(companyLines.length || epithetLines.length ? { company: [...companyLines, ...epithetLines] } : {}), // D-1123: "In the company": the relationship notices since the last report; D-1186: an epithet's one line
+    ...(award ? { epithet: award.naming } : {}),
+    ...(companyLines.length ? { company: companyLines } : {}), // D-1123: "In the company": the relationship notices since the last report; D-1186: an epithet's one line
     combined: combined ? { relic: combined.relic } : null, // D-0968: the combined relic, for the foresee copy's AI name
     lines: [`Gold ${gold0} → ${s.gold}.`, ...combineLines, ...wardLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...threatLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.grace != null ? [e.text] : [])), ...contractLines, ...(run?.favour ?? []), ...factionLines, ...relationLines, ...lessonSummary(s, work, gone)],
   };

@@ -6,6 +6,7 @@
 // includes text etc"), with the choices listed where it opened; a captive in the pens or a met Stranger OtherInspect; a unit that no
 // longer exists closes it. 'Open card ▸' walks listed choices only (back, the Roster or Pens door) to the unit's full card.
 
+import { withEpithet } from '../engine/names/epithets';
 import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { choices, findCaptive, step } from '../engine/index';
 import type { Choice, Command, GameState, StepResult } from '../engine/types';
@@ -67,7 +68,7 @@ export function UnitCardHost({ s, act, send, children }: { s: GameState; act: (c
   return (
     <UnitCardContext.Provider value={api}>
       {children}
-      <Modal open={!!u} onClose={close} title={u?.roster ? <>{u.m.name} <StarRow n={unitStar(u.m)} size="sm" tip={false} /></> : u?.m.name ?? ''} icon="🪪" wide={!!u?.roster} narrow={!u?.roster} testid="unit-popup">
+      <Modal open={!!u} onClose={close} title={u?.roster ? <>{withEpithet(u.m)} <StarRow n={unitStar(u.m)} size="sm" tip={false} /></> : u?.m.name ?? ''} icon="🪪" wide={!!u?.roster} narrow={!u?.roster} testid="unit-popup">
         {u && (u.roster
           ? <div className="unitpop" data-testid="inspect" data-unit={u.m.id}>
               {open && <div className="mi-acts"><button type="button" className="btn sm mi-open" data-testid="inspect-open" onClick={open}>Open card ▸</button></div>}

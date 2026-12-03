@@ -1,5 +1,6 @@
 // Shared text helpers for the per-system screen renderers. Reads state only; no rules here.
 
+import { withEpithet } from '../../engine/names/epithets';
 import type { GameState, Merc } from '../../engine/types';
 import { FOE_ABILITIES, JOBS, SKILL_ATTR, isBattleSkill, type SkillName } from '../../engine/data';
 import { P, abilityLine, fighterView, supported, attackOf, jobWho, bestSkill, improvisedText, hungerStatus, levelGate, maxHp, moraleArrowText, power, skillLevel, starText, unitStar, xpBar, starRarity, skillXpGroups, skillXpText } from '../../engine/index';
@@ -50,5 +51,5 @@ export function mercLine(s: GameState, m: Merc, n?: number): string {
   const skillRows: string[] = [];
   for (let i = 0; i < work.length; i += 2) skillRows.push(`     ${work[i]!.padEnd(40)}${work[i + 1] ?? ''}`);
   const job = Object.values(s.base.buildings).flatMap(b => b.jobs.map((j, i) => ({ b, i, j }))).find(x => x.j.workers.includes(m.id));
-  return `${n != null ? `#${n} ` : ''}${m.name} ${starText(unitStar(m))} ${starRarity(unitStar(m))} Lv${m.level} XP ${Math.round(xpBar(m).xp)}/${xpBar(m).need ?? '-'}${xpTag(m)} · HP ${m.hp}/${maxHp(m)} · Power ${power(s, m)} · ${m.thrall ? 'Terror' : 'Morale'} ${moraleArrowText(m.morale, levelGate(s, m).projected)} (cap Lv${supported(m)})${m.injuries.length ? ` · inj ${m.injuries.length}/3` : ''}${hungerStatus(m).map(h => ` · ${h.need === 'Food' ? 'HUNGRY' : 'THIRSTY'}${h.leaving ? ', LEAVING' : ''} ${h.streak}/${P.food.leaveAt}`).join('')} · ${job ? `${JOBS[job.b.name]!.length > 1 ? `${JOBS[job.b.name]![job.i]!.name} @ ${job.b.name}` : job.b.name} (${jobWho(JOBS[job.b.name]![job.i]!).text})` : 'no Job'}\n     Battle: ${bs}${b && !m.thrall ? ` · ${abilityLine(fighterView(s, m).ab)}` : ''}\n     Skills ([B] = battle):\n${skillRows.join('\n')}`;
+  return `${n != null ? `#${n} ` : ''}${withEpithet(m)} ${starText(unitStar(m))} ${starRarity(unitStar(m))} Lv${m.level} XP ${Math.round(xpBar(m).xp)}/${xpBar(m).need ?? '-'}${xpTag(m)} · HP ${m.hp}/${maxHp(m)} · Power ${power(s, m)} · ${m.thrall ? 'Terror' : 'Morale'} ${moraleArrowText(m.morale, levelGate(s, m).projected)} (cap Lv${supported(m)})${m.injuries.length ? ` · inj ${m.injuries.length}/3` : ''}${hungerStatus(m).map(h => ` · ${h.need === 'Food' ? 'HUNGRY' : 'THIRSTY'}${h.leaving ? ', LEAVING' : ''} ${h.streak}/${P.food.leaveAt}`).join('')} · ${job ? `${JOBS[job.b.name]!.length > 1 ? `${JOBS[job.b.name]![job.i]!.name} @ ${job.b.name}` : job.b.name} (${jobWho(JOBS[job.b.name]![job.i]!).text})` : 'no Job'}\n     Battle: ${bs}${b && !m.thrall ? ` · ${abilityLine(fighterView(s, m).ab)}` : ''}\n     Skills ([B] = battle):\n${skillRows.join('\n')}`;
 }

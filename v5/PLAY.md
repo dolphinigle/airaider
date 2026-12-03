@@ -37,6 +37,7 @@ The rules are the same in every mode. **🧾** beside the dropdown opens the AI 
 - **The run's tally:** while a quest plays, the big "Gained so far" panel counts the gold and lists each drop as it lands; the text UI's run screen leads with "== GAINED SO FAR ==" after every step.
 - **Rarity colours** (D-0996): a merc's frame, a star row and an Unknown's border take the rarity colour of its star (Common grey to Legendary orange); the text UI writes the word.
 - **The Market** sells a small stock with no Trader. A Trader at work opens the full stall and the premium tickets, which are where late gold goes.
+- **Epithets** appear on the unit card when earned. Use the pencil to rename a title or **Display** to wear it. In the text UI, `epithet m1 2` displays the second title and `epithet m1 2 Red Thread` renames it.
 
 ## Feedback
 

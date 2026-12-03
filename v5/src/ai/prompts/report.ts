@@ -8,7 +8,7 @@ import { FACES, SYSTEM, TIES, obj, str, strEnum } from './common';
 
 /** D-0627: each speaker's reply is its text, then its face (E-0218 samples/faces.md: either order varied the faces; after had no rejected line) */
 export function reportPrompt(r: ReportReq): AiPrompt {
-  const user = [
+  const lines = r.speakers.length ? [
     "The week ends at a mercenary company's base. Each speaker below says one plain remark, three to eight words, about the entry after their name, in the tone in brackets.", // D-1180: each remark shows in its own topic section (the context-free verifier: "their own entry", not "what their line says")
     // D-0548: a dealt quirk rides after a semicolon in the tone, on one week in P.ai.quirkEvery; the sentence shows only then
     ...(r.speakers.some(x => /\(.*;.*\)/.test(x.who)) ? ['A habit after a semicolon in the brackets: that speaker uses it in their remark.'] : []),
@@ -21,6 +21,12 @@ export function reportPrompt(r: ReportReq): AiPrompt {
     'Sample lines from another company, to show the style only: We earned this one. / Pay me first, Hale!', // D-1180: the verifier read "for the level only" as the level-up
     '',
     ...r.speakers.map((x, i) => `n${i + 1}: ${x.who}, who ${x.about}.${x.ties ? ` Background: ${x.ties}.` : ''}`), // D-1123, D-1159: a tie to a speaker the subject names, as background
-  ].join('\n');
-  return { name: 'report', system: SYSTEM, user, schema: obj(Object.fromEntries(r.speakers.map((_, i) => [`n${i + 1}`, obj({ text: str, face: strEnum(FACES) })]))) };
+  ] : [];
+  const fields = Object.fromEntries(r.speakers.map((_, i) => [`n${i + 1}`, obj({ text: str, face: strEnum(FACES) })]));
+  if (r.epithet) {
+    const e = r.epithet;
+    lines.push(`${e.name} ${e.feat}. ${e.detail}`.trim(), 'title: a short nickname the company would give this merc for that deed. Draw on their background.');
+    fields.title = str;
+  }
+  return { name: 'report', system: SYSTEM, user: lines.join('\n'), schema: obj(fields) };
 }

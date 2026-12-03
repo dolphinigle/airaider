@@ -6,6 +6,7 @@
 // every other listed choice in the ⋯ menu. Thralls use the same card (Terror for Morale). Numbers come from engine reads
 // (levelGate, moraleParts, xpBar, skillBar, power, fightMerc, attrText, attrEffects, starUpRows, costView, hungerStatus, captivePrice).
 
+import { displayedEpithet, earnedEpithets, withEpithet } from '../../engine/names/epithets';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, Command, GameState, Merc, StepResult } from '../../engine/types';
 import { ATTRS, ATTR_NAME, JOBS, raceLabel, traitGlyph, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
@@ -105,10 +106,17 @@ function PowerEmblem({ s, m }: { s: GameState; m: Merc }) {
   );
 }
 
-/** D-1186 (E-0418 names-spec.md section 5): the unit's epithet, if any, with its reason under it: flavor only, the card's quiet line. */
-function EpithetLine({ m }: { m: Merc }) {
-  if (!m.epithet) return null;
-  return <p className="mc-epithet" data-testid="merc-epithet" {...tip([`${m.name} ${m.epithet.word}`, m.epithet.why])}>“{m.epithet.word}” <small className="note">· {m.epithet.why}</small></p>;
+function EpithetLine({ m, send }: { m: Merc; send: Send }) {
+  const selected = displayedEpithet(m);
+  if (!selected) return null;
+  return <div className="mc-epithets" data-testid="merc-epithet">{earnedEpithets(m).map(t =>
+    <p className="mc-epithet" key={m.id + t.id}>
+      <Edit m={m} field="epithet" epithet={t} send={send} what="epithet">{t.word || 'Unnamed epithet'}</Edit>
+      {' '}<small className="note">· {t.why}</small>{' '}
+      {t.id === selected.id ? <small>Displayed</small> :
+        <button type="button" className="btn small" onClick={() => send({ id: 'epithet', label: 'Display epithet', cmd: { t: 'epithet', merc: m.id, milestone: t.id } })}>Display</button>}
+    </p>
+  )}</div>;
 }
 
 /** D-0344 and ui-language.md 4 (AI lines): the Bio, then the Persona, as one italic muted line cut to one line; the tip holds the
@@ -435,7 +443,7 @@ function CaptiveCard({ s, cs, send, m }: Cs & { m: Merc }) {
           {wants.map(w => <p key={w} data-testid="captive-want">⚖️ {w}</p>)}
           <p className={captiveConvertNote(s, m) ? 'warnline' : 'note'} data-testid="captive-convert">⛓ {captiveConvertNote(s, m) || captiveConvertHint(s, m)}</p>
           <SpeechBubble m={m} line={mercCardLine(s, m)} testid="merc-say" />
-          <EpithetLine m={m} />
+          <EpithetLine m={m} send={send} />
           <Bio m={m} />
           <WhoLines m={m} send={send} />
           <LookLine m={m} />
@@ -460,7 +468,7 @@ export function MercInspect({ s, m, open, onClose, actions }: { s: GameState; m:
     <div className={`mi tier${Math.min(5, unitStar(m))}`} data-testid="inspect" data-unit={m.id}>
       <header className="mi-head">
         <span className="mc-lvbadge" {...tip([`Level ${m.level}`, m.thrall ? 'thrall' : 'merc'])}>{m.level}</span>
-        <b className="mi-name">{m.name}</b>
+        <b className="mi-name">{withEpithet(m)}</b>
         <StarRow n={unitStar(m)} size="xs" tip={false} />
         {!m.thrall && <PowerEmblem s={s} m={m} />}
         {onClose && <button type="button" className="mi-x" aria-label="Close" {...tip(['Close'])} onClick={onClose}>✕</button>}
@@ -492,7 +500,7 @@ export function OtherInspect({ s, m, open }: { s: GameState; m: Merc; open?: () 
   return (
     <div className={`mi tier${Math.min(5, unitStar(m))}`} data-testid="inspect" data-unit={m.id}>
       <header className="mi-head">
-        <b className="mi-name">{m.name}</b>
+        <b className="mi-name">{withEpithet(m)}</b>
         <StarRow n={unitStar(m)} size="xs" tip={false} />
         {m.captive && <span className="mc-emblem gold" {...tip(['💰 Price', penned ? 'its sale price in the pens' : 'its price as a captive'])}><span className="mc-eic" aria-hidden="true">💰</span><b className="mc-en">{captivePrice(m)}</b></span>}
       </header>
@@ -516,7 +524,7 @@ export function MercCard({ s, cs, send, act }: ScreenProps) {
   const dm = byId(cs, 'dm');
   return (
     <section className="screen mscreen">
-      <ScreenHead title={<><Edit m={m} field="name" send={send} what="name"><span data-testid="merc-name">{m.name}</span></Edit> <StarRow n={unitStar(m)} size="sm" focus /></>} cs={cs} send={send}
+      <ScreenHead title={<><Edit m={m} field="name" send={send} what="name"><span data-testid="merc-name">{withEpithet(m)}</span></Edit> <StarRow n={unitStar(m)} size="sm" focus /></>} cs={cs} send={send}
         right={<More cs={cs} send={send} dm={dm} name={m.name} handled={['dismiss', 'starUp', 'toPens', 'artKeep']} />} />
       <Switcher s={s} cs={cs} send={send} />
       <MercSheet s={s} cs={cs} send={send} act={act} m={m} />
@@ -555,7 +563,7 @@ export function MercSheet({ s, cs, send, act, m }: Cs & { act: (cmd: Command) =>
           </div>
           <div className="mc-voice">
             <SpeechBubble m={m} line={mercCardLine(s, m)} testid="merc-say" />
-            <EpithetLine m={m} />
+            <EpithetLine m={m} send={send} />
           </div>
           {pb && <p className="row" data-testid="to-pens"><ChoiceBtn c={pb} send={send} kind="small" title={pb.label}>↩ Back to the pens</ChoiceBtn><span className="note small"> free: keeps its skills and traits, loses its level; frees its cell</span></p>}
           <div className="mc-panels">

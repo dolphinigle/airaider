@@ -73,7 +73,7 @@ export const MEMORY_KINDS: Record<string, MemoryKind> = {
   },
   moment: { text: ['{line}'], rarity: 'given', rule: 'set by whoever writes it' },
   // D-1186 (E-0418 names-spec.md section 5): an epithet earned (engine/names/epithets); its rarity the row's, at least the chronicle's floor
-  epithet: { text: ['The company started calling {who} {about}[: {line}].'], rarity: 'given', rule: "the epithet row's (Uncommon to Legendary), shown in the chronicle" },
+  epithet: { text: ['The company started calling {who} {about}[: {line}].', '{who} earned an epithet: {line}.'], rarity: 'given', rule: "the milestone's rarity" },
 };
 
 /** D-1103 point 753: the building whose workers bring a find from each source (the memory's who). */

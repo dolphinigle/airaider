@@ -8,6 +8,7 @@ import { artInput, canPose, setBaseOf } from '../unitart/input';
 import type { RegenOpts, RegenPart, RegenResult } from '../../server/unitart';
 import type { ArtInput } from '../unitart/input';
 import { eventLine, renderScreen, textChoices } from './screen';
+import { earnedEpithets } from '../engine/names/epithets';
 import { unitRef } from './screens/common';
 
 export type Out = (line: string) => void;
@@ -43,6 +44,18 @@ export function editCmd(s: GameState, args: string[], out: Out): GameState {
   s = onCard(r.state, m);
   show(s, out);
   return s;
+}
+
+export function epithetCmd(s: GameState, args: string[], out: Out): GameState {
+  const [who = '', number = '', ...words] = args, m = unitArg(s, who);
+  if (!m) { out(NOT_FOUND(who)); return s; }
+  const title = earnedEpithets(m)[Number(number) - 1];
+  if (!title) { out('! Choose an earned epithet by its number on the unit card.'); return s; }
+  const r = step(s, { t: 'epithet', merc: m.id, milestone: title.id, ...(words.length ? { name: words.join(' ') } : {}) });
+  for (const e of r.events) out(eventLine(e));
+  const result = onCard(r.state, m);
+  show(result, out);
+  return result;
 }
 
 /** What the redraw needs: the OpenAI key, the missing tools in words, and the regenerate itself (tests pass a stub). */

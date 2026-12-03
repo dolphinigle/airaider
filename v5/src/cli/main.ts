@@ -15,7 +15,7 @@ import { calib, curve } from './calib';
 import { eventLine, itemLines, openByName, renderScreen, textChoices } from './screen';
 import { endWeekText } from './screens/contracts';
 import { aiOptions, printAiLog, renderPrompts, settleAi } from './ai';
-import { artCmd, editCmd, regenCmd } from './unitart';
+import { artCmd, editCmd, epithetCmd, regenCmd } from './unitart';
 import type { AiOptions } from '../ai/index';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
@@ -30,6 +30,7 @@ const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli calib --seeds N --weeks N [--every 3] [--runs 40] [--node-runs 6] [--from S] [--set k=v]   shown odds against the real run (calibration bins)
        cli curve --seeds N --weeks N [--every 2] [--from S] [--set k=v]   the board's odds by week, squad size and difficulty (the fighter curve)
        cli theme <building> <text...>        theme a building (free text; the AI writes the rest)
+       cli epithet <unit> <number> [new name...]   display an earned epithet, or rename it
        cli edit <unit> name|height|archetype|lore <text...>   change a unit's name, height (cm), archetype (one or two, comma-separated) or lore (empty clears it); no AI call
        cli regen <unit> look|sprites         redraw a merc's art (needs the OpenAI key, python3 and the claude CLI): look = a new look, splash and faces, the sprites kept
                                              (about 1 minute, $0.02; the first redraw draws the sprites too, about $0.06); sprites = new poses and sprites on the same look and splash (about 2 minutes, $0.04)
@@ -196,6 +197,11 @@ async function main(): Promise<void> {
       s = await settled(r.state);
       save(path, s);
       console.log(renderScreen(s, textChoices(s)));
+      return;
+    }
+    case 'epithet': {
+      s = epithetCmd(load(path), rest, console.log);
+      save(path, s);
       return;
     }
     case 'edit': case 'regen': case 'art': { // D-1215, D-1216: the unit art (text parity with the merc card's pencils, the two Redraw buttons (D-1103 point 915), Keep new / Keep old)

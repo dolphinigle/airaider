@@ -34,6 +34,7 @@ import { bossWord, questPlace, ticketPrefix } from './index';
 import { FACTION } from '../data/factions';
 import { memoriesOf, memoryText } from '../chronicle';
 import { envoyTitle } from '../factions/deals';
+import { displayedEpithet, earnedEpithets, nameEpithet } from '../names/epithets';
 import { factionPerson } from '../names';
 
 type Req<K extends AiRequest['kind']> = Extract<AiRequest, { kind: K }>;
@@ -129,7 +130,10 @@ export function runAfterRequest(s: GameState, run: Run): void {
   }
   // D-1186 (names-spec.md section 5 rule 6): a boss beaten is a big moment: each merc's epithet is handed over, to be said at most once
   const big = f.result === 'win' && q.difficulty !== 'easy';
-  if (big) base.party = base.party.map(p => { const e = findMerc(s, p.id)?.epithet; return e ? { ...p, epithet: e.word } : p; });
+  if (big) base.party = base.party.map(p => {
+    const merc = findMerc(s, p.id), word = merc && displayedEpithet(merc)?.word;
+    return word ? { ...p, epithet: word } : p;
+  });
   put(s, { ...base, id: `runAfter:${q.id}`, speaking, after: { facts, end: endWords(s, run), alive: run.squad, talk: Object.fromEntries(Object.entries(endTalk(s, run)).map(([id, t]) => [id, t.words])) }, fallback: {} });
 }
 
@@ -289,8 +293,8 @@ export function themeRequest(s: GameState, b: BuildingState): void {
 export function reportRequest(s: GameState): void {
   const r = s.report;
   if (!r) return;
-  const heads = paperHeads(s);
-  if (!r.notes?.length && !heads.length) { s.ai.requests = s.ai.requests.filter(x => x.id !== `report:${r.week}`); return; }
+  const heads = paperHeads(s), epithet = r.epithet;
+  if (!r.notes?.length && !heads.length && !epithet) { s.ai.requests = s.ai.requests.filter(x => x.id !== `report:${r.week}`); return; }
   // D-0548: the speaker's tone in brackets; race, gender and trade stay out (the trade became the joke). A quirk (after the semicolon)
   // stays on one week in P.ai.quirkEvery, by hash, so it stays rare.
   const tone = (m: Merc | undefined): string => quirkSpeech(m?.speech ?? '', `${s.seed}:${r.week}:${m?.id ?? ''}:quirk`);
@@ -310,7 +314,7 @@ export function reportRequest(s: GameState): void {
     const m = findMerc(s, e.comment!.unit);
     speakers.push({ unit: e.comment!.unit, who: `${m?.name ?? e.comment!.unit} (${tone(m) || 'plain'})`, about: newsWords(e), paper: { id: e.id, week: e.week, title: e.title } });
   }
-  put(s, { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: heads.length ? s.week + 1 : s.week, speakers,
+  put(s, { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: heads.length ? s.week + 1 : s.week, speakers, ...(epithet ? { epithet } : {}),
     fallback: { lines: notes.map(n => n.line), ...(heads.length ? { paper: heads.map(e => e.comment!.line) } : {}) } });
 }
 
@@ -508,11 +512,14 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       f('name', nameOf(out.name, 36, 3)); f('line', line(out.line, req.maker ? 260 : 150, { min: 8 })); // D-1181: a crafted relic's art text runs two sentences
       break;
     }
-    case 'report': req.speakers.forEach((x, i) => { // D-0627: a line and a face (a bare string still reads as a line with no face)
-      const v = out[`n${i + 1}`], o = typeof v === 'string' ? { text: v } : obj(v), text = shortUtterance(unlabel(o.text, [x.who.split(' (')[0]!]));
-      const face = pickOne(o.face, FACE_NAMES);
-      f(`n${i + 1}`, text ? { text, ...(face ? { face } : {}) } : null);
-    }); break;
+    case 'report':
+      if (req.epithet) f('title', nameOf(out.title, P.epithets.titleChars));
+      req.speakers.forEach((x, i) => { // D-0627: a line and a face (a bare string still reads as a line with no face)
+        const v = out[`n${i + 1}`], o = typeof v === 'string' ? { text: v } : obj(v), text = shortUtterance(unlabel(o.text, [x.who.split(' (')[0]!]));
+        const face = pickOne(o.face, FACE_NAMES);
+        f(`n${i + 1}`, text ? { text, ...(face ? { face } : {}) } : null);
+      });
+      break;
     case 'moment': f('line', line(out.line, 160, { min: 10 })); break; // D-1127: one plain sentence
     case 'theme': {
       f('title', nameOf(out.title, 28, 3));
@@ -727,6 +734,10 @@ function applyTheme(s: GameState, req: Req<'theme'>, ok: Record<string, unknown>
 
 /** D-0320: the bubbles land on the report they were asked for; a field that failed its check is skipped (no fallback line). */
 function applyReport(s: GameState, req: Req<'report'>, ok: Record<string, unknown>): void {
+  if (req.epithet && typeof ok.title === 'string') {
+    const { unit, milestone } = req.epithet, m = anyUnit(s, unit);
+    if (m && earnedEpithets(m).some(t => t.id === milestone && !t.word)) nameEpithet(s, m, milestone, ok.title);
+  }
   req.speakers.forEach((x, i) => { // D-1187: a paper speaker's line lands on its headline's comment (the template stands for a field that failed)
     const v = ok[`n${i + 1}`] as { text: string; face?: string } | undefined, e = v && paperHead(s, x);
     if (e?.comment) e.comment = { unit: x.unit, line: v!.text, ...(v!.face ? { face: v!.face } : {}) };
