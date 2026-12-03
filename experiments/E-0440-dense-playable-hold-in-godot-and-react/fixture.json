@@ -1,0 +1,307 @@
+{
+  "week": 24,
+  "stock": {
+    "Food": 26,
+    "Timber": 40,
+    "Iron": 13,
+    "Cloth": 21
+  },
+  "demand": {
+    "Food": 20,
+    "Timber": 8,
+    "Iron": 4,
+    "Cloth": 4
+  },
+  "rooms": [
+    {
+      "id": "hunterslodge",
+      "name": "Hunter’s Lodge",
+      "good": "Food",
+      "rate": 5,
+      "capacity": 3,
+      "art": "rooms/hunterslodge-above-t2.webp"
+    },
+    {
+      "id": "farm",
+      "name": "Farm",
+      "good": "Food",
+      "rate": 3,
+      "capacity": 3,
+      "art": "rooms/farm-above-t2.webp"
+    },
+    {
+      "id": "pasture",
+      "name": "Pasture",
+      "good": "Food",
+      "rate": 3,
+      "capacity": 3,
+      "art": "rooms/pasture-above-t2.webp"
+    },
+    {
+      "id": "kitchen",
+      "name": "Kitchen",
+      "good": "Food",
+      "rate": 2,
+      "capacity": 2,
+      "art": "rooms/kitchen-above-t2.webp"
+    },
+    {
+      "id": "woodyard",
+      "name": "Wood Yard",
+      "good": "Timber",
+      "rate": 3,
+      "capacity": 3,
+      "art": "rooms/workyard-above-t2.webp"
+    },
+    {
+      "id": "sawmill",
+      "name": "Sawmill",
+      "good": "Timber",
+      "rate": 2,
+      "capacity": 3,
+      "art": "rooms/workshop-above-t2.webp"
+    },
+    {
+      "id": "spinnery",
+      "name": "Spinning Room",
+      "good": "Cloth",
+      "rate": 2,
+      "capacity": 2,
+      "art": "rooms/atelier-above-t2.webp"
+    },
+    {
+      "id": "tailor",
+      "name": "Tailor",
+      "good": "Cloth",
+      "rate": 2,
+      "capacity": 3,
+      "art": "rooms/tailor-above-t2.webp"
+    },
+    {
+      "id": "mine",
+      "name": "Iron Mine",
+      "good": "Iron",
+      "rate": 3,
+      "capacity": 4,
+      "art": "rooms/mine-below-t2.webp"
+    },
+    {
+      "id": "smelter",
+      "name": "Smelter",
+      "good": "Iron",
+      "rate": 2,
+      "capacity": 3,
+      "art": "rooms/arsenal-below-t2.webp"
+    },
+    {
+      "id": "smithy",
+      "name": "Smithy",
+      "good": "Iron",
+      "rate": 2,
+      "capacity": 3,
+      "art": "rooms/smithy-below-t2.webp"
+    },
+    {
+      "id": "weavery",
+      "name": "Weaving Room",
+      "good": "Cloth",
+      "rate": 2,
+      "capacity": 3,
+      "art": "rooms/laundry-below-t2.webp"
+    }
+  ],
+  "crew": [
+    {
+      "id": "brann",
+      "name": "Brann",
+      "role": "Tracker",
+      "room": "hunterslodge",
+      "face": "crew/northerner-man/animal-handling-face.webp",
+      "sprite": "crew/northerner-man/animal-handling-work.webp"
+    },
+    {
+      "id": "elin",
+      "name": "Elin",
+      "role": "Grower",
+      "room": "farm",
+      "face": "crew/elf-woman/athletics-face.webp",
+      "sprite": "crew/elf-woman/athletics-work.webp"
+    },
+    {
+      "id": "yara",
+      "name": "Yara",
+      "role": "Herbalist",
+      "room": "farm",
+      "face": "crew/easterner-woman/alchemy-face.webp",
+      "sprite": "crew/easterner-woman/alchemy-work.webp"
+    },
+    {
+      "id": "vale",
+      "name": "Vale",
+      "role": "Herder",
+      "room": "pasture",
+      "face": "crew/orc-man/animal-handling-face.webp",
+      "sprite": "crew/orc-man/animal-handling-work.webp"
+    },
+    {
+      "id": "marta",
+      "name": "Marta",
+      "role": "Cook",
+      "room": "kitchen",
+      "face": "crew/westerner-woman/cooking-face.webp",
+      "sprite": "crew/westerner-woman/cooking-work.webp"
+    },
+    {
+      "id": "penn",
+      "name": "Penn",
+      "role": "Forester",
+      "room": "woodyard",
+      "face": "crew/dragonkin-man/athletics-face.webp",
+      "sprite": "crew/dragonkin-man/athletics-work.webp"
+    },
+    {
+      "id": "ren",
+      "name": "Ren",
+      "role": "Woodcutter",
+      "room": "woodyard",
+      "face": "crew/southerner-man/athletics-face.webp",
+      "sprite": "crew/southerner-man/athletics-work.webp"
+    },
+    {
+      "id": "kest",
+      "name": "Kest",
+      "role": "Sawyer",
+      "room": "sawmill",
+      "face": "crew/catkin-man/smithing-face.webp",
+      "sprite": "crew/catkin-man/smithing-work.webp"
+    },
+    {
+      "id": "orla",
+      "name": "Orla",
+      "role": "Joiner",
+      "room": "sawmill",
+      "face": "crew/wolfkin-woman/smithing-face.webp",
+      "sprite": "crew/wolfkin-woman/smithing-work.webp"
+    },
+    {
+      "id": "rook",
+      "name": "Rook",
+      "role": "Spinner",
+      "room": "spinnery",
+      "face": "crew/westerner-man/tailoring-face.webp",
+      "sprite": "crew/westerner-man/tailoring-work.webp"
+    },
+    {
+      "id": "neve",
+      "name": "Neve",
+      "role": "Dyer",
+      "room": "spinnery",
+      "face": "crew/elf-woman/alchemy-face.webp",
+      "sprite": "crew/elf-woman/alchemy-work.webp"
+    },
+    {
+      "id": "cal",
+      "name": "Cal",
+      "role": "Tailor",
+      "room": "tailor",
+      "face": "crew/southerner-man/tailoring-face.webp",
+      "sprite": "crew/southerner-man/tailoring-work.webp"
+    },
+    {
+      "id": "sable",
+      "name": "Sable",
+      "role": "Weaver",
+      "room": "tailor",
+      "face": "crew/northerner-woman/tailoring-face.webp",
+      "sprite": "crew/northerner-woman/tailoring-work.webp"
+    },
+    {
+      "id": "mira",
+      "name": "Mira",
+      "role": "Miner",
+      "room": "mine",
+      "face": "crew/orc-woman/mining-face.webp",
+      "sprite": "crew/orc-woman/mining-work.webp"
+    },
+    {
+      "id": "ash",
+      "name": "Ash",
+      "role": "Prospector",
+      "room": "mine",
+      "face": "crew/wolfkin-man/mining-face.webp",
+      "sprite": "crew/wolfkin-man/mining-work.webp"
+    },
+    {
+      "id": "edda",
+      "name": "Edda",
+      "role": "Smelter",
+      "room": "smelter",
+      "face": "crew/easterner-woman/smithing-face.webp",
+      "sprite": "crew/easterner-woman/smithing-work.webp"
+    },
+    {
+      "id": "lark",
+      "name": "Lark",
+      "role": "Refiner",
+      "room": "smelter",
+      "face": "crew/catkin-woman/smithing-face.webp",
+      "sprite": "crew/catkin-woman/smithing-work.webp"
+    },
+    {
+      "id": "eryk",
+      "name": "Eryk",
+      "role": "Smith",
+      "room": "smithy",
+      "face": "crew/dragonkin-man/smithing-face.webp",
+      "sprite": "crew/dragonkin-man/smithing-work.webp"
+    },
+    {
+      "id": "sora",
+      "name": "Sora",
+      "role": "Armorer",
+      "room": "smithy",
+      "face": "crew/easterner-man/smithing-face.webp",
+      "sprite": "crew/easterner-man/smithing-work.webp"
+    },
+    {
+      "id": "tamsin",
+      "name": "Tamsin",
+      "role": "Weaver",
+      "room": "weavery",
+      "face": "crew/elf-woman/tailoring-face.webp",
+      "sprite": "crew/elf-woman/tailoring-work.webp"
+    },
+    {
+      "id": "iona",
+      "name": "Iona",
+      "role": "Scout",
+      "room": "",
+      "face": "crew/westerner-woman/crossbow-face.webp",
+      "sprite": "crew/westerner-woman/crossbow-work.webp"
+    },
+    {
+      "id": "joss",
+      "name": "Joss",
+      "role": "Carpenter",
+      "room": "",
+      "face": "crew/dragonkin-woman/smithing-face.webp",
+      "sprite": "crew/dragonkin-woman/smithing-work.webp"
+    },
+    {
+      "id": "dara",
+      "name": "Dara",
+      "role": "Gatherer",
+      "room": "",
+      "face": "crew/orc-woman/animal-handling-face.webp",
+      "sprite": "crew/orc-woman/animal-handling-work.webp"
+    },
+    {
+      "id": "finn",
+      "name": "Finn",
+      "role": "Porter",
+      "room": "",
+      "face": "crew/northerner-man/athletics-face.webp",
+      "sprite": "crew/northerner-man/athletics-work.webp"
+    }
+  ]
+}
