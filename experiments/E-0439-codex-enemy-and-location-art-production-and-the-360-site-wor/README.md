@@ -20,11 +20,11 @@ At the first subscription reset, 1,125 of 2,032 enemy sources and 1,363 of 2,380
 
 ## Resumed production
 
-At 2026-12-03 20:22:15 UTC, 3,838 of 4,412 sources had passed. The game registry and runtime paths verify 1,256 new sets (560 boss, 352 normal and 344 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,818/2,032 and LOCATION sources are at 2,020/2,380. 112 new or restored sites have installed cuts, and 340 sites are active. 911 new sets have ten-frame Luna effects reads. 345 use the game's alpha-based effects fallback.
+At 2026-12-03 21:05:43 UTC, 3,973 of 4,412 sources had passed. The game registry and runtime paths verify 1,308 new sets (560 boss, 352 normal and 396 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,869/2,032 and LOCATION sources are at 2,104/2,380. 116 new or restored sites have installed cuts, and 340 sites are active. 1015 new sets have ten-frame Luna effects reads. 293 use the game's alpha-based effects fallback.
 
-Western Kingdom added ten sites and ten territories. Its 350 published PNGs passed the decode and Luna checks after eleven cave-opening alpha repairs. The four flagged floor surfaces all had a fully opaque bottom quarter. The 1,250-set sample cleared Skeletons Frontline Mage elite and Vampires Balanced Fighter elite. Typecheck and the 33 affected tests passed.
+The 1,300-set check traced the Inquisitors Witch portrait edge to the staff finial in its native idle. The Inquisitors Paladin recovery passed all ten poses and its eleven installed WebPs matched the reviewed cuts. Wolfkin Tribes remains in staging.
 
-Continue Wolfkin Tribes and Zombies and the remaining eligible elites. Preserve the Slimes Rogue, Devils Shooter and Dragons Paladin elite moderation holds.
+Finish Wolfkin Tribes, Zombies and the eligible elite sheets. Preserve the Slimes Rogue, Devils Shooter and Dragons Paladin elite moderation holds.
 
 
 ## Production checks
