@@ -267,6 +267,14 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
   .qb-posters .qb-hook { display: none; }        /* the hook (flavour, D-0467) reads on the picked poster; the facts all stay */
   .qb-poster .qb-where, .qb-poster .qb-slotsline, .qb-poster .qb-hook, .qb-poster .qb-elite { font-size: var(--t-xs); }
   .qb-poster .qb-gold { font-size: var(--t-lg); }
+  /* point 960: the badges, checks and verdict kept tight so the board still fits the window */
+  .qb-tags { margin-top: 2px; gap: 3px; }
+  .qb-tag { padding: 0 6px; line-height: 1.25; }
+  .qb-ck { padding: 0 6px 0 3px; gap: 4px; }
+  .qb-ck .k-skill, .qb-ck svg, .qb-ck img { max-height: 16px; }
+  .qb-ck-pct { font-size: var(--t-sm); }
+  .qb-ck-stake { padding: 0 5px; }
+  .qb-win { flex-direction: row; gap: 4px; }
   button.qb-poster:hover { transform: none; }
   .qb-tabs { gap: var(--s1); }
   .qb-qtab { padding: var(--s1) var(--s2); }
@@ -284,3 +292,42 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 .qb-where.short { grid-area: place; font-size: var(--t-xs); }
 .qb-qtab { grid-template-areas: "pips ring" "title ring" "place ring" "gold ring"; }
 @media (max-width: 1100px) { .qb-qtab { grid-template-areas: "pips ring" "gold ring" "title title" "place place"; } }
+
+/* ------------------------------------------------------------ D-1103 point 960: the gamified poster */
+/* the facts as badges in one row */
+.qb-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: var(--s1); }
+.qb-tag { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--edge); background: var(--panel);
+  font: 700 var(--t-xs)/1.3 var(--body); white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+.qb-tag.gold { border-color: var(--gold); background: color-mix(in srgb, var(--gold-l) 22%, var(--panel)); }
+.qb-tag.warn { border-color: var(--warn); background: var(--warn-soft); }
+.qb-tag.bad { border-color: var(--bad); background: var(--bad-soft); color: var(--bad); }
+.qb-tag.dim { opacity: .7; }
+/* the checks: skill, who, the odds big, the stake */
+.qb-checks { display: flex; flex-wrap: wrap; gap: 6px; margin-top: var(--s1); }
+.qb-ck { display: inline-flex; align-items: center; gap: 6px; padding: 3px 8px 3px 4px; border-radius: var(--r-sm); background: var(--panel); border: 1px solid var(--edge); border-left: 4px solid var(--ok); }
+.qb-ck.warn { border-left-color: var(--warn); }
+.qb-ck.bad { border-left-color: var(--bad); }
+.qb-ck-who { font: 700 var(--t-xs) var(--body); }
+.qb-ck-pct { font: 800 var(--t-md, 1.05rem)/1 var(--mono); }
+.qb-ck.ok .qb-ck-pct { color: var(--ok); }
+.qb-ck.warn .qb-ck-pct { color: var(--warn); }
+.qb-ck.bad .qb-ck-pct { color: var(--bad); }
+.qb-ck-stake { font: 700 var(--t-xs) var(--body); padding: 1px 6px; border-radius: 999px; background: var(--card); }
+.qb-ck-stake.ok { color: var(--ok); }
+.qb-ck-stake.bad { color: var(--bad); }
+.qb-ck-stake.warn { color: var(--warn); }
+/* the win ring with its verdict */
+.qb-win { display: inline-flex; flex-direction: column; align-items: center; gap: 1px; }
+.qb-verdict { font: 800 11px/1 var(--display); text-shadow: var(--outline); color: #fff; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+.qb-win.ok .qb-verdict { color: var(--ok); }
+.qb-win.warn .qb-verdict { color: var(--warn); }
+.qb-win.bad .qb-verdict { color: var(--bad); }
+/* juice: a poster tilts as it lifts; the picked one lands with a stamp */
+button.qb-poster:hover { transform: translateY(-4px) rotate(-.6deg); }
+.qb-poster.sel.wide { animation: qb-stamp .32s var(--ease) both; }
+@keyframes qb-stamp { 0% { transform: scale(.96); box-shadow: 0 0 0 0 var(--gold-l); } 60% { transform: scale(1.01); box-shadow: 0 0 0 6px color-mix(in srgb, var(--gold-l) 45%, transparent); } 100% { transform: none; } }
+/* the overview: the quest being planned carries a ribbon */
+.qb-poster.mine { border: 2px solid var(--gold); box-shadow: 0 0 0 3px color-mix(in srgb, var(--gold-l) 40%, transparent), var(--sh2); }
+.qb-mine { position: absolute; top: -11px; left: 50%; transform: translateX(-50%); z-index: 3; padding: 2px 10px; border-radius: 999px; background: var(--gold); color: #2a1c08;
+  font: 800 var(--t-xs)/1.4 var(--display); letter-spacing: .04em; box-shadow: var(--sh1); }
+@media (prefers-reduced-motion: reduce) { .qb-poster.sel.wide { animation: none; } button.qb-poster:hover { transform: translateY(-3px); } }

@@ -17,7 +17,7 @@ import { FACTION } from '../../engine/data/factions';
 import {
   foeText, makeFoes,
   NEED_GLYPH, awayCost, checkPreview, checkStakeText, questDrops, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, matchups, maxHp, nextSquadStep, power, questGold,
-  attackOf, placeBonus, placeRule, shownSquad, targetingOpen, ticketShown, worldView, lockedPlaces, weeksLeft, P, type LockedPlace,
+  attackOf, placeBonus, placeRule, shownSquad, hazardOf, HAZARD_WORD, targetingOpen, ticketShown, worldView, lockedPlaces, weeksLeft, P, type LockedPlace,
   BATTLE_ITEM, eliteLine, itemLabel, itemOptions, itemSlots, itemText, arsenalOpen, packOf, RARITY_COLOR, LOOT_RARITY, dropLabel, dropWords, type ItemOption,
   dealtStar, downCostText, downText, injuryLabel, injuryStarText, baseCell, questRoute, wonPlaces, atHome, HOME_LINE,
 } from '../../engine/index';
@@ -142,8 +142,39 @@ function FoeArt({ q }: { q: Quest }) {
   return <img className={`qb-foe${src === idle ? ' idle' : ''}`} src={src} alt="" draggable={false} onError={() => { if (src !== idle) setSrc(idle); }} />;
 }
 
+// ------------------------------------------------------------ D-1103 point 960: the gamified poster (the designer: "pls gamify the quest board")
+
+const HAZARD_ICON: Record<string, string> = { gate: '⛔', wound: '🩸', injure: '💥', healing: '💚', strengthen: '💪', weaken: '🥀' };
+/** A check's stake in two or three words (the full sentence stays in its tip). */
+function stakeShort(n: Extract<QuestNode, { kind: 'check' }>): { icon: ReactNode; text: string; tone: 'ok' | 'bad' | 'warn' } {
+  if (n.prize) return { icon: '🎁', text: n.prize.kind === 'gold' ? `${n.prize.amount} 🪙` : 'prize', tone: 'ok' };
+  const { kind, h } = hazardOf(n), pc = (x: number): number => Math.round(x * 100), hp = pc(h * P.foes.fightShare);
+  const text = kind === 'gate' ? 'ends the quest' : kind === 'wound' ? 'an injury' : kind === 'injure' ? `−${hp}% HP` : kind === 'healing' ? `heal ${hp}%`
+    : kind === 'strengthen' ? `+${pc(h)}% dmg` : `−${pc(1 - 1 / (1 + h))}% dmg`;
+  return { icon: HAZARD_ICON[kind] ?? '⚠', text: `${HAZARD_WORD[kind]}: ${text}`, tone: kind === 'healing' || kind === 'strengthen' ? 'ok' : kind === 'gate' || kind === 'wound' ? 'bad' : 'warn' };
+}
+/** The poster's checks as chips: the skill, who takes it and the odds big, then what is at stake; the sentence in the tip. */
+function CheckChips({ s, q, sq }: { s: GameState; q: Quest; sq: string[] }) {
+  const nodes = q.nodes.filter((n): n is Extract<QuestNode, { kind: 'check' }> => n.kind === 'check'), cks = checkPreview(s, q, sq, packOf(s, q));
+  if (!cks.length) return null;
+  return <>{cks.map((c, i) => {
+    const n = nodes[i]!, st = stakeShort(n), odds = c.unit ? (c.chance >= 0.8 ? 'ok' : c.chance >= 0.5 ? 'warn' : 'bad') : 'bad';
+    return <span key={i} className={`qb-ck ${odds}`} data-testid="check-line" {...tip([`${c.place}: ${c.skill} check`, c.unit ? `${c.name} at ${c.level}: ${pct(c.chance)}` : 'nobody in the squad has it', c.stake], { named: true })}>
+      <SkillIcon skill={c.skill} /><span className="qb-ck-who">{c.unit ? c.name.split(' ')[0] : 'nobody'}</span>
+      <b className="qb-ck-pct">{c.unit ? pct(c.chance) : '—'}</b>
+      <span className={`qb-ck-stake ${st.tone}`}><span aria-hidden="true">{st.icon}</span> {st.text}</span>
+    </span>;
+  })}</>;
+}
+/** The odds in a word under the ring (Claude's bands). */
+const verdict = (w: number): { word: string; tone: string } =>
+  w >= 0.9 ? { word: 'Sure thing', tone: 'ok' } : w >= 0.7 ? { word: 'Good odds', tone: 'ok' } : w >= 0.4 ? { word: 'Risky', tone: 'warn' } : { word: 'Deadly', tone: 'bad' };
+/** One short badge (a fact in a few words, the sentence in its tip). */
+const Tag = ({ icon, text, tone, testid, tipLines }: { icon: ReactNode; text: ReactNode; tone?: string; testid: string; tipLines: (string | null)[] }) =>
+  <span className={`qb-tag${tone ? ` ${tone}` : ''}`} data-testid={testid} {...tip(tipLines.filter((x): x is string => !!x), { named: true })}><span aria-hidden="true">{icon}</span>{text}</span>;
+
 /** A contract poster: the difficulty band, the foe art with Weak / Resist and the mods, the title and hook, the path, the payout. */
-function Poster({ s, q, n, picked, c, send, wide, brief, hot }: { s: GameState; q: Quest; n: number; picked: boolean; c?: Choice; send: Send; wide?: boolean; brief?: Ref<BriefingHandle>; hot?: (id: string | null) => void }) {
+function Poster({ s, q, n, picked, c, send, wide, brief, hot, mine, onOpen }: { s: GameState; q: Quest; n: number; picked: boolean; c?: Choice; send: Send; wide?: boolean; brief?: Ref<BriefingHandle>; hot?: (id: string | null) => void; mine?: boolean; onOpen?: () => void }) {
   const sq = squadFor(s, q), est = estimateQuest(s, q, sq, undefined, packOf(s, q)), drops = questDrops(q);
   const el = eliteLine(q);
   const sims = est.sims?.of ? `from ${est.sims.of} test fights` : null, who = first(s, sq), gate = gateChance(s, q, sq);
@@ -175,15 +206,18 @@ function Poster({ s, q, n, picked, c, send, wide, brief, hot }: { s: GameState; 
       <PlaceLine s={s} q={q} n={n} />
       <span className="qb-hook" {...tip([q.hook])}>{q.hook}</span>
       {q.threat && <span className="qb-elite" data-testid="threat">⚔ {threatLine(s, q)}</span>}{/* D-1127: a threat card's deadline and stakes, written on the card */}
-      {fd && !q.threat && <span className="qb-slotsline" data-testid="faction-foot"><i>{broughtBy(fd)}</i> · free favour on a win: {favourWords(fd)}</span>}
-      {fd?.weird && <span className="qb-elite" data-testid="weird-mod" {...tip(['Weird mod', weirdText(fd.weird)])}>✦ {weirdNeeds(fd.weird)}: {weirdText(fd.weird)}</span>}
-      {q.conds?.length ? <span className="qb-elite" data-testid="card-conds">⚖ {q.conds.join(', ')}: {[q.foeMult ? `foes ×${q.foeMult}` : '', q.rewardMult ? `rewards ×${q.rewardMult}` : '', q.goldMult ? `gold ×${q.goldMult}` : ''].filter(Boolean).join(', ')}</span> : null}{/* D-1126: the card's conditions (the "why") */}
+      {(() => { // the card's facts as badges (point 960); each sentence in its badge's tip
+        const tags = [
+          fd && !q.threat ? <Tag key="f" icon="📜" text={broughtBy(fd).replace(/^brought by /i, '')} testid="faction-foot" tipLines={[broughtBy(fd), `free favour on a win: ${favourWords(fd)}`]} /> : null,
+          fd?.weird ? <Tag key="w" icon="✦" text={weirdNeeds(fd.weird)} tone="gold" testid="weird-mod" tipLines={['Weird mod', weirdText(fd.weird)]} /> : null,
+          q.conds?.length ? <Tag key="c" icon="⚖" text={q.conds.join(', ')} tone="warn" testid="card-conds" tipLines={[q.conds.join(', '), q.foeMult ? `foes ×${q.foeMult}` : null, q.rewardMult ? `rewards ×${q.rewardMult}` : null, q.goldMult ? `gold ×${q.goldMult}` : null]} /> : null,
+          el ? <Tag key="e" icon="☠" text={el.mod} tone="bad" testid="elite" tipLines={[`${el.mod}: ${el.text}`, `${el.softener} (${el.who}) answers it: ${el.answered}`]} /> : null,
+          <Tag key="i" icon="🎒" text={itemSlots(q) ? (arsenalOpen(s) ? '1 item each' : 'items: build the Arsenal') : 'no items'} tone={itemSlots(q) && arsenalOpen(s) ? undefined : 'dim'} testid="items-tag"
+            tipLines={[itemSlots(q) ? `one battle item a merc${arsenalOpen(s) ? '' : ' (build the Arsenal)'}` : 'no battle items on this quest', itemSlots(q) && q.difficulty === 'easy' ? 'rarely needed' : null]} />,
+        ].filter(Boolean);
+        return <span className="qb-tags"><CheckChips s={s} q={q} sq={sq} />{tags}</span>; {/* the checks first, then the facts, in one wrapping row */}
+      })()}
       {q.stands != null && !q.threat && <Stays s={s} q={q} />}
-      {el && <span className="qb-elite" data-testid="elite">☠ {el.mod}: {el.text} · {el.softener} ({el.who}) answers it: {el.answered}</span>}
-      <span className="qb-slotsline">{itemSlots(q) ? `🎒 one battle item a merc${arsenalOpen(s) ? '' : ' (build the Arsenal)'}${q.difficulty === 'easy' ? ' · rarely needed' : ''}` : '🎒 no items'}</span>
-      {checkPreview(s, q, sq, packOf(s, q)).map((c, i) => ( // D-1103 points 153-154: each check's node, skill, odds and stake as plain text (text-UI parity)
-        <span key={`ck${i}`} className="qb-slotsline" data-testid="check-line">{c.prize ? '🎁' : '⚠'} {c.place} · {c.skill} {c.unit ? `${c.name.split(' ')[0]} ${pct(c.chance)}` : 'nobody has it'} · {c.stake}</span>
-      ))}
     </span>
     <Path s={s} q={q} sq={sq} />
     <span className="qb-foot">
@@ -191,19 +225,21 @@ function Poster({ s, q, n, picked, c, send, wide, brief, hot }: { s: GameState; 
       {drops.length > 0 && <span className="qb-drops">{drops.map((d, i) => <DropIcon key={i} d={d} />)}</span>}
       <FavourChips q={q} />
       <span className="qb-risk">
-        <span data-testid="down-cost"><Chip icon="🩹" text={`${pct(est.hurt)} · ${injuryStarText(dealtStar(q))}`} tone={est.hurt >= HURT_RED ? 'bad' : 'plain'}
-          tip={['Injuries', `someone goes down in ${pct(est.hurt)} of runs`, downCostText(q), est.hurt >= 0.05 ? `about ${num(est.downs)} a run` : null, sims]} /></span>
+        <span data-testid="down-cost"><Chip icon="🩹" text={`${pct(est.hurt)} hurt`} tone={est.hurt >= HURT_RED ? 'bad' : 'plain'}
+          tip={['Injuries', `someone goes down in ${pct(est.hurt)} of runs`, `an injury: ${injuryStarText(dealtStar(q))}`, downCostText(q), est.hurt >= 0.05 ? `about ${num(est.downs)} a run` : null, sims]} /></span>
         {gate < 1 && <span data-testid="gate"><Chip icon="⛔" text={pct(gate)} tone="bad"
           tip={['Checks that end the quest', `passes the checks that end it ${pct(gate)}`, 'the win odds leave these out']} /></span>}
-        <span data-testid="win"><Ring size="sm" pct={est.win * 100} tip={[`Win ${pct(est.win)}`, who ? `with ${who}` : null,
-          est.fights.length ? `per fight ${est.fights.map(x => pct(x.win)).join(' · ')}` : null, gate < 1 ? `passes the checks that end it ${pct(gate)}` : null, sims]} /></span>
+        <span data-testid="win" className={`qb-win ${verdict(est.win).tone}`}><Ring size="sm" pct={est.win * 100} tip={[`Win ${pct(est.win)}`, who ? `with ${who}` : null,
+          est.fights.length ? `per fight ${est.fights.map(x => pct(x.win)).join(' · ')}` : null, gate < 1 ? `passes the checks that end it ${pct(gate)}` : null, sims]} /><b className="qb-verdict" data-testid="verdict">{verdict(est.win).word}</b></span>
       </span>
     </span>
   </>;
   const cls = `qb-poster${picked ? ' sel' : ''}${wide ? ' wide' : ''}${brief ? ' brief' : ''}${q.targeted ? ' targeted' : ''}${q.difficulty === 'nightmare' ? ' nightmare' : ''}`;
   const on = hot ? { onMouseEnter: () => hot(q.id), onMouseLeave: () => hot(null), onFocus: () => hot(q.id), onBlur: () => hot(null) } : {};
+  const ribbon = mine ? <span className="qb-mine" data-testid="poster-mine" aria-hidden="true">✔ Your pick</span> : null; // D-1103 point 960: the overview marks the quest being planned
+  if (onOpen) return <button type="button" className={`${cls}${mine ? ' mine' : ''}`} data-testid="poster" data-diff={q.difficulty} data-qid={q.id} onClick={onOpen} aria-label={`${q.title}: back to its squad`} {...on}>{ribbon}{body}</button>;
   return c && !picked
-    ? <button type="button" className={cls} data-testid="poster" data-diff={q.difficulty} data-qid={q.id} onClick={() => send(c)} aria-label={`${q.title}: ${c.label}`} {...on}>{body}</button>
+    ? <button type="button" className={`${cls}${mine ? ' mine' : ''}`} data-testid="poster" data-diff={q.difficulty} data-qid={q.id} onClick={() => send(c)} aria-label={`${q.title}: ${c.label}`} {...on}>{ribbon}{body}</button>
     : <div className={cls} data-testid="poster" data-diff={q.difficulty} data-qid={q.id} aria-current={picked || undefined} {...on}>{body}</div>;
 }
 
@@ -451,6 +487,10 @@ export function Board({ s, cs, send }: ScreenProps) {
   const world = useRef<HTMLDivElement>(null), hole = useRef<HTMLDivElement>(null), W = useWidth(world);
   const [hot, setHot] = useState<string | null>(null), [frame, setFrame] = useState<{ f: View; k: number; H: number } | null>(null);
   const [walk, setWalk] = useState<WalkSpec | null>(null);
+  // D-1103 point 960 (the designer: "add a way to look at the overall quest board again"): with a quest picked, All quests shows every
+  // poster again (the pick marked); a press on another picks it and goes back to the squad, on the pick (or Esc) just goes back
+  const [all, setAll] = useState(false), overview = !!sel && all;
+  useLayoutEffect(() => { if (!overview) return; const k = (e: KeyboardEvent): void => { if (e.key === 'Escape') setAll(false); }; window.addEventListener('keydown', k); return () => window.removeEventListener('keydown', k); }, [overview]);
   const walking = !!walk && !!sel && walk.key.startsWith(`${sel.id}:`); // the squad is on its way: its route stays lit, whatever the pointer is over
   const base = baseCell(s), won = wonPlaces(s), lit = (walking ? sel?.id : hot ?? sel?.id) ?? null;
   const routes = s.quest.board.map((q, i) => ({ q, n: i + 1, r: questRoute(s, q) })).filter((x): x is { q: Quest; n: number; r: NonNullable<ReturnType<typeof questRoute>> } => !!x.r);
@@ -462,7 +502,7 @@ export function Board({ s, cs, send }: ScreenProps) {
   });
   const litRoute = lit && base != null && cells[lit] != null ? [{ key: lit, from: base, to: cells[lit]!, lit: true }] : [];
   const onFrame = useCallback((f: View, k: number, H: number) => setFrame({ f, k, H }), []);
-  const layout = `${sel?.id ?? ''}:${s.quest.board.length}:${locked.length}`, clear = useHole(world, hole, layout);
+  const layout = `${sel?.id ?? ''}:${overview}:${s.quest.board.length}:${locked.length}`, clear = useHole(world, hole, layout);
   const leaders = useLeaders(world, frame, cells, lit, `${layout}:${clear ? `${clear.x},${clear.y},${clear.w},${clear.h}` : ''}`);
   // Send: the send-off on the poster and the squad's walk on the map, at once; the listed Send goes when the send-off is done (a click
   // on the poster or the map skips it). Whatever the player pressed meanwhile stands: the choice goes only while it is still listed.
@@ -488,11 +528,13 @@ export function Board({ s, cs, send }: ScreenProps) {
           tip={['War Room target', `next week's loot leans to: ${t.kinds.join(', ') || 'none'}`, 'set it on the War Room\'s card']} /></span>}
         {wp && <Act c={wp} send={send} kind="small" testid="weekplan">Week plan</Act>}
         {mapC && <Act c={mapC} send={send} kind="small" testid="map-open">🗺️ Map</Act>}
+        {sel && <button type="button" className={`btn small${overview ? ' go' : ''}`} data-testid="board-overview" aria-pressed={overview} onClick={() => setAll(x => !x)}
+          {...tip(overview ? ['Back to the squad', `${sel.title} (Esc)`] : ['All quests', 'see every quest on the board again; your pick stays'], { named: true })}>{overview ? '↩ Back to the squad' : '🗂 All quests'}</button>}
         {!sel && <Act c={skip} send={send} kind="small" testid="skip" tipLines={skip ? [skip.label] : undefined}>Skip</Act>}
       </>} />
       <LibraryGuide s={s} cs={cs} send={send} />
       {/* D-1150 (D-1103 point 627): the quests first, the map behind them; the places framed in the window the cards leave open (.qb-hole) */}
-      <div className={`qb-world${sel ? ' picked' : ' list'}`} ref={world} data-testid="board-map">
+      <div className={`qb-world${sel && !overview ? ' picked' : ' list'}`} ref={world} data-testid="board-map">
         {base != null && <MapBand s={s} cells={[base, ...Object.values(cells)]} pins={pins} routes={litRoute} walk={walking ? walk : null}
           clear={clear} onFrame={onFrame} className="qb-mapband" testid="board-band" onClick={() => brief.current?.skip()} homeLabels={W >= 700}>
           {clear && <div className="qb-dim" aria-hidden="true" style={{ left: clear.x, top: clear.y, width: clear.w, height: clear.h }} />}
@@ -501,7 +543,7 @@ export function Board({ s, cs, send }: ScreenProps) {
           {leaders.map(l => <line key={l.id} x1={l.x1} y1={l.y1} x2={l.x2} y2={l.y2} className={l.lit ? "lit" : ""} data-leader={l.id} />)}
         </svg>}
         <div className="qb-cards">
-          {sel ? (
+          {sel && !overview ? (
             <>
               <div className="qb-main">
                 <Poster key={sel.id} s={s} q={sel} n={s.quest.board.indexOf(sel) + 1} picked wide send={send} brief={brief} hot={setHot} />
@@ -515,7 +557,8 @@ export function Board({ s, cs, send }: ScreenProps) {
             </>
           ) : (
             <>
-              <div className={`qb-posters c${s.quest.board.length}`}>{s.quest.board.map((q, i) => <Poster key={q.id} s={s} q={q} n={i + 1} picked={false} c={pick(q)} send={send} hot={setHot} />)}</div>
+              <div className={`qb-posters c${s.quest.board.length}`}>{s.quest.board.map((q, i) => <Poster key={q.id} s={s} q={q} n={i + 1} picked={false} c={pick(q)} hot={setHot}
+                mine={q.id === sel?.id} onOpen={q.id === sel?.id ? () => setAll(false) : undefined} send={c => { setAll(false); send(c); }} />)}</div>
               <div className="qb-side">
                 {locked.length > 0 && <div className="qb-locks">{locked.map(l => <LockedCard key={l.difficulty} l={l} small />)}</div>}
                 <div className="qb-hole" ref={hole} data-testid="map-window" />
