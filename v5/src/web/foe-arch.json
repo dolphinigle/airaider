@@ -2421,6 +2421,11 @@
     "drawnCm": 205,
     "splash": true
   },
+  "eldritch--alchemist--elite": {
+    "type": "Eldritch",
+    "cm": 185,
+    "drawnCm": 185
+  },
   "eldritch--animal-master": {
     "type": "Eldritch",
     "cm": 190,
@@ -2431,6 +2436,11 @@
     "cm": 245,
     "drawnCm": 245,
     "splash": true
+  },
+  "eldritch--animal-master--elite": {
+    "type": "Eldritch",
+    "cm": 209,
+    "drawnCm": 209
   },
   "eldritch--area-damage-wizard": {
     "type": "Eldritch",
@@ -2443,6 +2453,11 @@
     "drawnCm": 294,
     "splash": true
   },
+  "eldritch--area-damage-wizard--elite": {
+    "type": "Eldritch",
+    "cm": 196,
+    "drawnCm": 196
+  },
   "eldritch--balanced-fighter": {
     "type": "Eldritch",
     "cm": 182,
@@ -2453,6 +2468,11 @@
     "cm": 265,
     "drawnCm": 265,
     "splash": true
+  },
+  "eldritch--balanced-fighter--elite": {
+    "type": "Eldritch",
+    "cm": 200,
+    "drawnCm": 200
   },
   "eldritch--frontline-mage": {
     "type": "Eldritch",
@@ -2465,6 +2485,11 @@
     "drawnCm": 265,
     "splash": true
   },
+  "eldritch--frontline-mage--elite": {
+    "type": "Eldritch",
+    "cm": 218,
+    "drawnCm": 218
+  },
   "eldritch--guardian": {
     "type": "Eldritch",
     "cm": 205,
@@ -2475,6 +2500,11 @@
     "cm": 330,
     "drawnCm": 222,
     "splash": true
+  },
+  "eldritch--guardian--elite": {
+    "type": "Eldritch",
+    "cm": 226,
+    "drawnCm": 226
   },
   "eldritch--heavyweight": {
     "type": "Eldritch",
@@ -2487,6 +2517,11 @@
     "drawnCm": 275,
     "splash": true
   },
+  "eldritch--heavyweight--elite": {
+    "type": "Eldritch",
+    "cm": 264,
+    "drawnCm": 229
+  },
   "eldritch--hexer": {
     "type": "Eldritch",
     "cm": 190,
@@ -2497,6 +2532,11 @@
     "cm": 220,
     "drawnCm": 220,
     "splash": true
+  },
+  "eldritch--hexer--elite": {
+    "type": "Eldritch",
+    "cm": 209,
+    "drawnCm": 209
   },
   "eldritch--paladin": {
     "type": "Eldritch",
@@ -2509,6 +2549,11 @@
     "drawnCm": 250,
     "splash": true
   },
+  "eldritch--paladin--elite": {
+    "type": "Eldritch",
+    "cm": 227,
+    "drawnCm": 227
+  },
   "eldritch--rogue": {
     "type": "Eldritch",
     "cm": 176,
@@ -2519,6 +2564,11 @@
     "cm": 225,
     "drawnCm": 225,
     "splash": true
+  },
+  "eldritch--rogue--elite": {
+    "type": "Eldritch",
+    "cm": 194,
+    "drawnCm": 194
   },
   "eldritch--shooter": {
     "type": "Eldritch",
@@ -2531,6 +2581,11 @@
     "drawnCm": 205,
     "splash": true
   },
+  "eldritch--shooter--elite": {
+    "type": "Eldritch",
+    "cm": 189,
+    "drawnCm": 189
+  },
   "eldritch--single-target-wizard": {
     "type": "Eldritch",
     "cm": 180,
@@ -2541,6 +2596,11 @@
     "cm": 260,
     "drawnCm": 260,
     "splash": true
+  },
+  "eldritch--single-target-wizard--elite": {
+    "type": "Eldritch",
+    "cm": 198,
+    "drawnCm": 198
   },
   "eldritch--sniper": {
     "type": "Eldritch",
@@ -2553,6 +2613,11 @@
     "drawnCm": 245,
     "splash": true
   },
+  "eldritch--sniper--elite": {
+    "type": "Eldritch",
+    "cm": 231,
+    "drawnCm": 231
+  },
   "eldritch--support-mage": {
     "type": "Eldritch",
     "cm": 172,
@@ -2563,6 +2628,11 @@
     "cm": 220,
     "drawnCm": 220,
     "splash": true
+  },
+  "eldritch--support-mage--elite": {
+    "type": "Eldritch",
+    "cm": 189,
+    "drawnCm": 189
   },
   "eldritch--thrower": {
     "type": "Eldritch",
@@ -2575,6 +2645,11 @@
     "drawnCm": 264,
     "splash": true
   },
+  "eldritch--thrower--elite": {
+    "type": "Eldritch",
+    "cm": 229,
+    "drawnCm": 229
+  },
   "eldritch--witch": {
     "type": "Eldritch",
     "cm": 176,
@@ -2585,6 +2660,11 @@
     "cm": 270,
     "drawnCm": 257,
     "splash": true
+  },
+  "eldritch--witch--elite": {
+    "type": "Eldritch",
+    "cm": 194,
+    "drawnCm": 194
   },
   "elven-woods--alchemist": {
     "type": "Elven Woods",
@@ -5349,6 +5429,11 @@
     "drawnCm": 215,
     "splash": true
   },
+  "skeletons--alchemist--elite": {
+    "type": "Skeletons",
+    "cm": 189,
+    "drawnCm": 189
+  },
   "skeletons--animal-master": {
     "type": "Skeletons",
     "cm": 196,
@@ -5359,6 +5444,11 @@
     "cm": 232,
     "drawnCm": 232,
     "splash": true
+  },
+  "skeletons--animal-master--elite": {
+    "type": "Skeletons",
+    "cm": 216,
+    "drawnCm": 216
   },
   "skeletons--area-damage-wizard": {
     "type": "Skeletons",
@@ -5371,6 +5461,11 @@
     "drawnCm": 263,
     "splash": true
   },
+  "skeletons--area-damage-wizard--elite": {
+    "type": "Skeletons",
+    "cm": 198,
+    "drawnCm": 198
+  },
   "skeletons--balanced-fighter": {
     "type": "Skeletons",
     "cm": 180,
@@ -5381,6 +5476,11 @@
     "cm": 230,
     "drawnCm": 230,
     "splash": true
+  },
+  "skeletons--balanced-fighter--elite": {
+    "type": "Skeletons",
+    "cm": 198,
+    "drawnCm": 198
   },
   "skeletons--frontline-mage": {
     "type": "Skeletons",
@@ -5393,6 +5493,11 @@
     "drawnCm": 240,
     "splash": true
   },
+  "skeletons--frontline-mage--elite": {
+    "type": "Skeletons",
+    "cm": 207,
+    "drawnCm": 207
+  },
   "skeletons--guardian": {
     "type": "Skeletons",
     "cm": 185,
@@ -5403,6 +5508,11 @@
     "cm": 320,
     "drawnCm": 255,
     "splash": true
+  },
+  "skeletons--guardian--elite": {
+    "type": "Skeletons",
+    "cm": 204,
+    "drawnCm": 204
   },
   "skeletons--heavyweight": {
     "type": "Skeletons",
@@ -5415,6 +5525,11 @@
     "drawnCm": 241,
     "splash": true
   },
+  "skeletons--heavyweight--elite": {
+    "type": "Skeletons",
+    "cm": 220,
+    "drawnCm": 220
+  },
   "skeletons--hexer": {
     "type": "Skeletons",
     "cm": 185,
@@ -5425,6 +5540,11 @@
     "cm": 225,
     "drawnCm": 225,
     "splash": true
+  },
+  "skeletons--hexer--elite": {
+    "type": "Skeletons",
+    "cm": 204,
+    "drawnCm": 204
   },
   "skeletons--paladin": {
     "type": "Skeletons",
@@ -5437,6 +5557,11 @@
     "drawnCm": 250,
     "splash": true
   },
+  "skeletons--paladin--elite": {
+    "type": "Skeletons",
+    "cm": 209,
+    "drawnCm": 209
+  },
   "skeletons--rogue": {
     "type": "Skeletons",
     "cm": 182,
@@ -5447,6 +5572,11 @@
     "cm": 260,
     "drawnCm": 191,
     "splash": true
+  },
+  "skeletons--rogue--elite": {
+    "type": "Skeletons",
+    "cm": 200,
+    "drawnCm": 200
   },
   "skeletons--shooter": {
     "type": "Skeletons",
@@ -5459,6 +5589,11 @@
     "drawnCm": 225,
     "splash": true
   },
+  "skeletons--shooter--elite": {
+    "type": "Skeletons",
+    "cm": 196,
+    "drawnCm": 196
+  },
   "skeletons--single-target-wizard": {
     "type": "Skeletons",
     "cm": 190,
@@ -5469,6 +5604,11 @@
     "cm": 225,
     "drawnCm": 225,
     "splash": true
+  },
+  "skeletons--single-target-wizard--elite": {
+    "type": "Skeletons",
+    "cm": 209,
+    "drawnCm": 209
   },
   "skeletons--sniper": {
     "type": "Skeletons",
@@ -5481,6 +5621,11 @@
     "drawnCm": 250,
     "splash": true
   },
+  "skeletons--sniper--elite": {
+    "type": "Skeletons",
+    "cm": 200,
+    "drawnCm": 200
+  },
   "skeletons--support-mage": {
     "type": "Skeletons",
     "cm": 182,
@@ -5491,6 +5636,11 @@
     "cm": 230,
     "drawnCm": 230,
     "splash": true
+  },
+  "skeletons--support-mage--elite": {
+    "type": "Skeletons",
+    "cm": 200,
+    "drawnCm": 200
   },
   "skeletons--thrower": {
     "type": "Skeletons",
@@ -5503,6 +5653,11 @@
     "drawnCm": 260,
     "splash": true
   },
+  "skeletons--thrower--elite": {
+    "type": "Skeletons",
+    "cm": 202,
+    "drawnCm": 202
+  },
   "skeletons--witch": {
     "type": "Skeletons",
     "cm": 110,
@@ -5513,6 +5668,11 @@
     "cm": 186,
     "drawnCm": 186,
     "splash": true
+  },
+  "skeletons--witch--elite": {
+    "type": "Skeletons",
+    "cm": 121,
+    "drawnCm": 121
   },
   "slavers--alchemist": {
     "type": "Slavers",
@@ -6128,6 +6288,11 @@
     "drawnCm": 208,
     "splash": true
   },
+  "southern-isles--alchemist--elite": {
+    "type": "Southern Isles",
+    "cm": 196,
+    "drawnCm": 196
+  },
   "southern-isles--animal-master": {
     "type": "Southern Isles",
     "cm": 168,
@@ -6139,6 +6304,11 @@
     "drawnCm": 218,
     "splash": true
   },
+  "southern-isles--animal-master--elite": {
+    "type": "Southern Isles",
+    "cm": 185,
+    "drawnCm": 185
+  },
   "southern-isles--area-damage-wizard": {
     "type": "Southern Isles",
     "cm": 182,
@@ -6149,6 +6319,11 @@
     "cm": 212,
     "drawnCm": 212,
     "splash": true
+  },
+  "southern-isles--area-damage-wizard--elite": {
+    "type": "Southern Isles",
+    "cm": 200,
+    "drawnCm": 200
   },
   "southern-isles--balanced-fighter": {
     "type": "Southern Isles",
@@ -6176,6 +6351,11 @@
     "cm": 212,
     "drawnCm": 212,
     "splash": true
+  },
+  "southern-isles--frontline-mage--elite": {
+    "type": "Southern Isles",
+    "cm": 200,
+    "drawnCm": 200
   },
   "southern-isles--guardian": {
     "type": "Southern Isles",
@@ -6220,6 +6400,11 @@
     "drawnCm": 206,
     "splash": true
   },
+  "southern-isles--hexer--elite": {
+    "type": "Southern Isles",
+    "cm": 185,
+    "drawnCm": 185
+  },
   "southern-isles--paladin": {
     "type": "Southern Isles",
     "cm": 182,
@@ -6230,6 +6415,11 @@
     "cm": 222,
     "drawnCm": 222,
     "splash": true
+  },
+  "southern-isles--paladin--elite": {
+    "type": "Southern Isles",
+    "cm": 200,
+    "drawnCm": 200
   },
   "southern-isles--rogue": {
     "type": "Southern Isles",
@@ -6274,6 +6464,11 @@
     "drawnCm": 214,
     "splash": true
   },
+  "southern-isles--single-target-wizard--elite": {
+    "type": "Southern Isles",
+    "cm": 187,
+    "drawnCm": 187
+  },
   "southern-isles--sniper": {
     "type": "Southern Isles",
     "cm": 180,
@@ -6301,6 +6496,11 @@
     "drawnCm": 208,
     "splash": true
   },
+  "southern-isles--support-mage--elite": {
+    "type": "Southern Isles",
+    "cm": 196,
+    "drawnCm": 196
+  },
   "southern-isles--thrower": {
     "type": "Southern Isles",
     "cm": 170,
@@ -6327,6 +6527,11 @@
     "cm": 204,
     "drawnCm": 204,
     "splash": true
+  },
+  "southern-isles--witch--elite": {
+    "type": "Southern Isles",
+    "cm": 187,
+    "drawnCm": 187
   },
   "spirits--alchemist": {
     "type": "Spirits",
@@ -6691,6 +6896,11 @@
     "drawnCm": 212,
     "splash": true
   },
+  "vampires--alchemist--elite": {
+    "type": "Vampires",
+    "cm": 185,
+    "drawnCm": 185
+  },
   "vampires--animal-master": {
     "type": "Vampires",
     "cm": 170,
@@ -6713,6 +6923,11 @@
     "drawnCm": 230,
     "splash": true
   },
+  "vampires--area-damage-wizard--elite": {
+    "type": "Vampires",
+    "cm": 176,
+    "drawnCm": 176
+  },
   "vampires--balanced-fighter": {
     "type": "Vampires",
     "cm": 168,
@@ -6723,6 +6938,11 @@
     "cm": 210,
     "drawnCm": 210,
     "splash": true
+  },
+  "vampires--balanced-fighter--elite": {
+    "type": "Vampires",
+    "cm": 185,
+    "drawnCm": 185
   },
   "vampires--frontline-mage": {
     "type": "Vampires",
@@ -6746,6 +6966,11 @@
     "drawnCm": 230,
     "splash": true
   },
+  "vampires--guardian--elite": {
+    "type": "Vampires",
+    "cm": 205,
+    "drawnCm": 205
+  },
   "vampires--heavyweight": {
     "type": "Vampires",
     "cm": 220,
@@ -6757,6 +6982,11 @@
     "drawnCm": 260,
     "splash": true
   },
+  "vampires--heavyweight--elite": {
+    "type": "Vampires",
+    "cm": 242,
+    "drawnCm": 227
+  },
   "vampires--hexer": {
     "type": "Vampires",
     "cm": 95,
@@ -6767,6 +6997,11 @@
     "cm": 210,
     "drawnCm": 210,
     "splash": true
+  },
+  "vampires--hexer--elite": {
+    "type": "Vampires",
+    "cm": 105,
+    "drawnCm": 105
   },
   "vampires--paladin": {
     "type": "Vampires",
@@ -6790,6 +7025,11 @@
     "drawnCm": 210,
     "splash": true
   },
+  "vampires--rogue--elite": {
+    "type": "Vampires",
+    "cm": 154,
+    "drawnCm": 154
+  },
   "vampires--shooter": {
     "type": "Vampires",
     "cm": 165,
@@ -6800,6 +7040,11 @@
     "cm": 205,
     "drawnCm": 205,
     "splash": true
+  },
+  "vampires--shooter--elite": {
+    "type": "Vampires",
+    "cm": 182,
+    "drawnCm": 182
   },
   "vampires--single-target-wizard": {
     "type": "Vampires",
@@ -6823,6 +7068,11 @@
     "drawnCm": 215,
     "splash": true
   },
+  "vampires--sniper--elite": {
+    "type": "Vampires",
+    "cm": 191,
+    "drawnCm": 191
+  },
   "vampires--support-mage": {
     "type": "Vampires",
     "cm": 182,
@@ -6844,6 +7094,11 @@
     "cm": 270,
     "drawnCm": 270,
     "splash": true
+  },
+  "vampires--thrower--elite": {
+    "type": "Vampires",
+    "cm": 211,
+    "drawnCm": 211
   },
   "vampires--witch": {
     "type": "Vampires",
