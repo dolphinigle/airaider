@@ -20,11 +20,11 @@ At the first subscription reset, 1,125 of 2,032 enemy sources and 1,363 of 2,380
 
 ## Resumed production
 
-At 2026-12-03 23:22:26 UTC, 4,368 of 4,412 sources had passed. The game registry and runtime paths verify 1,459 new sets (560 boss, 352 normal and 547 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 2,021/2,032 and LOCATION sources are at 2,347/2,380. 129 new or restored sites have installed cuts, and 350 sites are active. 1321 new sets have ten-frame Luna effects reads. 138 use the game's alpha-based effects fallback.
+At 2026-12-03 23:30:57 UTC, 4,392 of 4,412 sources had passed. The game registry and runtime paths verify 1,469 new sets (560 boss, 352 normal and 557 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 2,029/2,032 and LOCATION sources are at 2,363/2,380. 131 new or restored sites have installed cuts, and 350 sites are active. 1340 new sets have ten-frame Luna effects reads. 129 use the game's alpha-based effects fallback.
 
-The 1,450-set review caught a Soldiers Sniper elite portrait centered on its arm. The corrected 256-pixel portrait matches the staged native face crop. The apparent seam was absent from the native idle and attack. Tribesmen Support Mage passed. Zombies Draw Handles Yard retained its authored floor and every source RGB sample after its sky alpha repair.
+Enemy generation drained at 560 bosses with native splashes, 352 redrawn normals and 557 elites. All 16,719 new game WebPs verified. Battle resolves each of the three moderation-held elites to its matching normal. The 208 preserved normals still match the original registry and all 2,288 preserved WebPs decoded. The final Beasts Paladin portrait now includes the eye and muzzle.
 
-Finish the eligible elites and Zombies, install the native map with the checked 360-site port and complete effects reads. Three elite moderation holds remain.
+Finish Zombies and the corresponding native map activation. Complete the ten-frame effects reads. Keep the Slimes Rogue, Devils Shooter and Dragons Paladin elite provider holds in place.
 
 
 ## Production checks

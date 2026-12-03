@@ -282,6 +282,11 @@
     "drawnCm": 250,
     "splash": true
   },
+  "beasts--animal-master--elite": {
+    "type": "Beasts",
+    "cm": 194,
+    "drawnCm": 194
+  },
   "beasts--area-damage-wizard": {
     "type": "Beasts",
     "cm": 200,
@@ -292,6 +297,11 @@
     "cm": 280,
     "drawnCm": 200,
     "splash": true
+  },
+  "beasts--area-damage-wizard--elite": {
+    "type": "Beasts",
+    "cm": 220,
+    "drawnCm": 220
   },
   "beasts--balanced-fighter": {
     "type": "Beasts",
@@ -319,6 +329,11 @@
     "cm": 240,
     "drawnCm": 227,
     "splash": true
+  },
+  "beasts--frontline-mage--elite": {
+    "type": "Beasts",
+    "cm": 220,
+    "drawnCm": 220
   },
   "beasts--guardian": {
     "type": "Beasts",
@@ -363,6 +378,11 @@
     "drawnCm": 190,
     "splash": true
   },
+  "beasts--hexer--elite": {
+    "type": "Beasts",
+    "cm": 127,
+    "drawnCm": 127
+  },
   "beasts--paladin": {
     "type": "Beasts",
     "cm": 150,
@@ -373,6 +393,11 @@
     "cm": 290,
     "drawnCm": 290,
     "splash": true
+  },
+  "beasts--paladin--elite": {
+    "type": "Beasts",
+    "cm": 165,
+    "drawnCm": 165
   },
   "beasts--rogue": {
     "type": "Beasts",
@@ -417,6 +442,11 @@
     "drawnCm": 160,
     "splash": true
   },
+  "beasts--single-target-wizard--elite": {
+    "type": "Beasts",
+    "cm": 116,
+    "drawnCm": 116
+  },
   "beasts--sniper": {
     "type": "Beasts",
     "cm": 186,
@@ -444,6 +474,11 @@
     "drawnCm": 302,
     "splash": true
   },
+  "beasts--support-mage--elite": {
+    "type": "Beasts",
+    "cm": 253,
+    "drawnCm": 253
+  },
   "beasts--thrower": {
     "type": "Beasts",
     "cm": 215,
@@ -455,6 +490,11 @@
     "drawnCm": 280,
     "splash": true
   },
+  "beasts--thrower--elite": {
+    "type": "Beasts",
+    "cm": 237,
+    "drawnCm": 237
+  },
   "beasts--witch": {
     "type": "Beasts",
     "cm": 90,
@@ -465,6 +505,11 @@
     "cm": 200,
     "drawnCm": 200,
     "splash": true
+  },
+  "beasts--witch--elite": {
+    "type": "Beasts",
+    "cm": 99,
+    "drawnCm": 99
   },
   "catfolk-bazaar--alchemist": {
     "type": "Catfolk Bazaar",
@@ -7645,6 +7690,11 @@
     "cm": 240,
     "drawnCm": 240,
     "splash": true
+  },
+  "tribesmen--animal-master--elite": {
+    "type": "Tribesmen",
+    "cm": 187,
+    "drawnCm": 187
   },
   "tribesmen--area-damage-wizard": {
     "type": "Tribesmen",
