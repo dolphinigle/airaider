@@ -4,6 +4,7 @@
 // engine's (the ability's rule, the archetype's job, the quest's counter mods and elite mod). The picture is the boss's splash where its
 // sheet has one (foe-arch.json `splash`: bosses only), else the foe's own idle frame, else its type's.
 
+import { useState } from 'react';
 import type { Foe, Quest } from '../../engine/types';
 import { ARCHETYPE, ELITE_TEXT, typeLabel } from '../../engine/data';
 import { P, modChips } from '../../engine/index';
@@ -11,7 +12,8 @@ import { foeAbility, starF } from '../../engine/fight';
 import { MOD_ICON, TYPE_ICON, foeTypeImg } from '../look';
 import { foeArchSheet } from '../stage';
 import { foeBossImage } from '../stage/assets';
-import { Gauge, Modal } from '../kit';
+import { Gauge, Modal, tip } from '../kit';
+import { ImageZoom } from '../zoom';
 import { SkillIcon } from '../SkillIcon';
 import { MOD_ICON as ABILITY_MOD_ICON } from './Merc';
 
@@ -65,13 +67,19 @@ export function FoeCard({ q, f, live, onClose }: { q: Quest; f: Foe; live: FoeLi
     ...(f.starred ?? []).map(m => ({ key: `*${m.mod}`, icon: ABILITY_MOD_ICON[m.mod] ?? '★', name: `${m.mod} ${stars(m.star)}`, text: starWords(m) }))];
   const all = [...modChips(q).map(c => ({ key: c.mod, icon: MOD_ICON[c.mod] ?? '❔', name: c.mod, text: c.text })),
     ...(q.elite ? [{ key: q.elite, icon: '☠', name: q.elite, text: ELITE_TEXT[q.elite] }] : [])];
-  const img = foeCardImg(q, f);
+  const img = foeCardImg(q, f), [big, setBig] = useState<string | null>(null);
   return (
     <Modal open onClose={onClose} title={f.name} icon={f.boss ? '☠' : '⚔'} testid="run-foe">
       <div className="qp-foe" data-foe={f.id}>
         <div className={`qp-fart${f.boss ? ' boss' : ''}`}>
-          <img src={img} alt={f.name} data-testid="run-foe-img" onError={e => { const el = e.currentTarget, alt = foeTypeImg(q.foeType, 'idle', f.boss); if (!el.src.endsWith(alt)) el.src = alt; }} />
+          {/* point 967: a press zooms the picture (the splash, or the figure) */}
+          <button type="button" className="qp-fzoom" data-testid="run-foe-zoom" aria-label={`Zoom: ${f.name}`} {...tip(['Zoom', 'see the picture large'], { named: true })}
+            onClick={e => setBig((e.currentTarget.querySelector('img') as HTMLImageElement | null)?.currentSrc || img)}>
+            <img src={img} alt={f.name} data-testid="run-foe-img" onError={e => { const el = e.currentTarget, alt = foeTypeImg(q.foeType, 'idle', f.boss); if (!el.src.endsWith(alt)) el.src = alt; }} />
+            <span className="qp-fzoom-ic" aria-hidden="true">⤢</span>
+          </button>
         </div>
+        <ImageZoom src={big} alt={f.name} onClose={() => setBig(null)} />
         <div className="qp-ffacts">
           <span className={`qp-fkind${f.boss ? ' boss' : f.ver === 'elite' ? ' elite' : ''}`}>{kind} · {q.foeType}{live?.down ? ' · down' : ''}</span>
           <dl className="qp-frows">

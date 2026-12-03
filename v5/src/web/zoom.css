@@ -20,3 +20,6 @@
   .sz-card { flex: none; width: 100%; padding-top: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .sz { animation: none; } }
+/* point 967: a picture alone (a foe's splash), zoomed */
+.sz.sz-only { padding: var(--s3); cursor: zoom-out; }
+.sz-only .sz-art img { max-height: calc(100dvh - 2 * var(--s4) - 2 * var(--s3)); }

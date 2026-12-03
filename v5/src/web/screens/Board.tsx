@@ -112,6 +112,8 @@ function knocked(e: { hurt: number; downs: number }): { text: string; tone: 'ok'
   const n = Math.round(e.downs);
   return n >= 1 ? { text: `Expect ${n} knocked out`, tone: n >= 3 ? 'bad' : 'warn' } : e.hurt >= 0.25 ? { text: 'Someone may get hurt', tone: 'warn' } : { text: 'Nobody gets hurt', tone: 'ok' };
 }
+/** D-1103 point 966 (the designer: "the injury chance should be shown"): the share of runs where someone goes down, in its band's colour. */
+const hurtTone = (h: number): 'ok' | 'warn' | 'bad' => (h >= 0.5 ? 'bad' : h >= 0.15 ? 'warn' : 'ok');
 /** The win seal: a ring filled to the odds in its verdict's colour, the share big inside. */
 const Seal = ({ win, big, tipLines }: { win: number; big?: boolean; tipLines: (string | null)[] }) =>
   <span className={`qb-seal ${verdict(win).tone}${big ? ' big' : ''}`} style={{ '--p': `${Math.round(win * 360)}deg` } as CSSProperties} role="img" aria-label={`${pct(win)} to win`}
@@ -196,6 +198,29 @@ function Route({ s, q, sq }: { s: GameState; q: Quest; sq: string[] }) {
   );
 }
 
+/** D-1103 point 966 (the designer: "it should show the checks and the probabilities at first glance"): the route on the poster at rest, one
+ *  small stop a node with its odds under it: a fight's foe, a check's skill (who takes it, the stake in its tip), the treasure. */
+function MiniRoute({ s, q, sq }: { s: GameState; q: Quest; sq: string[] }) {
+  const est = estimateQuest(s, q, sq, undefined, packOf(s, q)), checks = checkPreview(s, q, sq, packOf(s, q));
+  let f = 0, c = 0;
+  return (
+    <span className="qb-mroute" data-testid="path">
+      {q.nodes.map((n: QuestNode, i) => {
+        if (n.kind === 'fight') {
+          const fe = est.fights[f++], won = fe?.sims?.of ? fe.win : null;
+          return <span key={i} className={`qb-mstop${n.boss ? ' boss' : ''}`} {...tip([n.boss ? `Boss fight: ${q.bossName}` : n.elite ? 'Elite fight' : 'Fight', won != null ? `win ${pct(won)} with ${first(s, sq)}` : null].filter((x): x is string => !!x))}>
+            <span className="qb-mpic foe"><FoeArt q={q} /></span><b className={won != null ? oddsTone(won) : ''}>{won != null ? pct(won) : ''}</b></span>;
+        }
+        if (n.kind === 'treasure') return <span key={i} className="qb-mstop gold" {...tip(['Treasure, after the last fight', `${n.gold} gold`, ...n.drops.map(dropTip)])}>
+          <span className="qb-mpic"><img src={PROPS.chest} alt="" draggable={false} /></span><b aria-hidden="true">&nbsp;</b></span>;
+        const ck = checks[c++], p = ck?.unit ? ck.chance : 0;
+        return <span key={i} className={`qb-mstop check${ck?.failsQuest ? ' gate' : ''}`} data-testid="check-line" {...tip([`${n.place}: ${n.skill} check`, ck?.unit ? `${ck.name} at ${ck.level}: ${pct(ck.chance)}` : 'nobody in the squad has it', checkStakeText(n)], { named: true })}>
+          <span className="qb-mpic"><SkillIcon skill={n.skill} /></span><b className={ck?.unit ? oddsTone(p) : 'bad'}>{ck?.unit ? pct(p) : '—'}</b></span>;
+      })}
+    </span>
+  );
+}
+
 /** A contract poster. At rest: the place and the foe, the difficulty, the flags, the title and place, the win seal and its word, the
  *  injuries to expect, the reward and the squad's seats. Picked (wide): the live briefing stage, the hook, Weak / Resist and the mods,
  *  the reward, then the route. */
@@ -208,6 +233,7 @@ function Poster({ s, q, n, picked, c, send, wide, brief, hot, mine, onOpen }: { 
     : <span className="qb-art"><PosterWindow q={q} s={s} fallback={<FoeArt key={q.foeType} q={q} />} />
       <span className="qb-medal" {...tip([q.foeType, q.difficulty === 'easy' ? null : `boss ${q.bossName}`].filter((x): x is string => !!x))}><FoeArt q={q} /></span>
       <DiffPill q={q} /><Flags s={s} q={q} />
+      {!wide && <span className="qb-seats" {...tip([`Squad of ${q.size}`])}>{Array.from({ length: q.size }, (_, i) => <Seat key={i} />)}<span>{q.size === 1 ? '1 merc' : `${q.size} mercs`}</span></span>}
       {q.targeted && <span className="qb-ribbon" data-testid="target-ribbon" {...tip(['War Room target', 'its loot leans to the kinds ticked at the War Room'])}>🎯</span>}
     </span>;
   const body = wide ? <>
@@ -236,12 +262,12 @@ function Poster({ s, q, n, picked, c, send, wide, brief, hot, mine, onOpen }: { 
         est.fights.length ? `per fight ${est.fights.map(x => pct(x.win)).join(' · ')}` : null, gate < 1 ? `passes the checks that end it ${pct(gate)}` : null, sims]} /></span>
       <span className="qb-oddsw">
         <b className={`qb-verdict ${v.tone}`} data-testid="verdict">{v.word}</b>
-        <span className={`qb-ko ${ko.tone}`} data-testid="down-cost" {...tip(['Injuries', `someone goes down in ${pct(est.hurt)} of runs`, `an injury: ${injuryStarText(dealtStar(q))}`, downCostText(q), sims].filter((x): x is string => !!x))}>{ko.text}</span>
+        <span className={`qb-ko ${hurtTone(est.hurt)}`} data-testid="down-cost" {...tip(['Injuries', `someone goes down in ${pct(est.hurt)} of runs`, ko.text, `an injury: ${injuryStarText(dealtStar(q))}`, downCostText(q), sims].filter((x): x is string => !!x))}>Injury chance {pct(est.hurt)}</span>
         {gate < 1 && <span className="qb-ko bad" data-testid="gate" {...tip(['Checks that end the quest', `passes them ${pct(gate)}`, 'the win odds leave these out'])}>{pct(1 - gate)}: a check ends it</span>}
       </span>
     </span>
+    <MiniRoute s={s} q={q} sq={sq} />
     <Reward q={q} gold={questGold(q)} />
-    <span className="qb-seats">{Array.from({ length: q.size }, (_, i) => <Seat key={i} />)}<span>{q.size === 1 ? '1 merc' : `${q.size} mercs`}</span></span>
   </>;
   const cls = `qb-poster${picked ? ' sel' : ''}${wide ? ' wide' : ''}${brief ? ' brief' : ''}${q.targeted ? ' targeted' : ''}${q.difficulty === 'nightmare' ? ' nightmare' : ''}${est.win < 0.4 ? ' deadly' : ''}`;
   const on = hot ? { onMouseEnter: () => hot(q.id), onMouseLeave: () => hot(null), onFocus: () => hot(q.id), onBlur: () => hot(null) } : {};
@@ -412,7 +438,7 @@ function SquadPanel({ s, q, cs, send, onSend }: { s: GameState; q: Quest; cs: Ch
             <Seal win={est.win} big tipLines={[`Win ${pct(est.win)}`, est.fights.length ? `per fight ${est.fights.map(f => pct(f.win)).join(' · ')}` : null, sims]} />
             <span className="qb-oddsw">
               <b className={`qb-verdict ${v.tone}`}>{v.word}</b>
-              <span className={`qb-ko ${ko.tone}`} data-testid="squad-hurt" {...tip(['Injuries', `someone goes down in ${pct(est.hurt)} of runs`, downCostText(q), sims].filter((x): x is string => !!x))}>{ko.text}</span>
+              <span className={`qb-ko ${hurtTone(est.hurt)}`} data-testid="squad-hurt" {...tip(['Injuries', `someone goes down in ${pct(est.hurt)} of runs`, downCostText(q), sims].filter((x): x is string => !!x))}>Injury chance {pct(est.hurt)}{est.downs >= 0.5 ? ` · ${ko.text.replace(/^Expect/, 'expect')}` : ''}</span>
               {low && lf && est.fights.length > 1 && low.win < 0.97 ? <span className="qb-risk">{lf.boss ? 'The boss' : lf.elite ? 'The elite fight' : `Fight ${lo + 1}`} is the risk: {pct(low.win)}</span> : null}
             </span>
           </span>;
