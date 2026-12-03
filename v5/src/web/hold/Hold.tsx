@@ -25,6 +25,7 @@ import { BuildMarks, BuildTray, useBuild, type BuildWorld } from './BuildLayer';
 import { WEEK_END_MS, WeekEnd, beatsOf, useLife, type Beats } from './Life';
 import { takeWeekEnd, weekEndWaits } from './life';
 import { JobCard } from '../jobs/JobCard';
+import { ToggleCard } from './ToggleCard';
 import { fitsOf } from '../jobs/model';
 import { clearPick, openJobsView } from '../jobs/pick';
 import { useTrayDrag } from '../tray/drag';
@@ -324,6 +325,8 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
             const b = jobsOn && it.name ? s.base.buildings[it.name] : undefined;
             if (b?.jobs.length) return <div key={it.key} className="hjob" data-building={b.name} style={{ left: it.rect.x, top: it.rect.y, width: `calc(${RW}px * var(--s))`, height: `calc(${RH}px * var(--s))` }}>
               <JobCard s={s} b={b} look="hold" fit={jobFit.get(b.name)} best={bestB === b.name} guard={() => skipClick.current} /></div>;
+            if (v.layer === 'toggles' && it.name && s.base.buildings[it.name]) return <div key={it.key} className="htog" data-building={it.name} style={{ left: it.rect.x, top: it.rect.y, width: `calc(${RW}px * var(--s))`, height: `calc(${RH}px * var(--s))` }}>
+              <ToggleCard s={s} cs={cs} send={send} name={it.name} /></div>; // D-1103 point 952: the Toggles layer
             return <RoomLabel key={it.key} s={s} cs={cs} send={send} it={it} chibi={!painted} fx={it.name ? fx[it.name] : undefined} />;
           })}
           {beats && <WeekEnd b={beats} />}
@@ -339,7 +342,7 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
       </div>
       {building && <BuildTray s={s} chibi={!painted} grab={bm.grab} onDone={() => set('layer', 'rooms')} />}
       <div className="hbar" data-testid="hold-bar">
-        <Seg label="Layer" testid="hold-layer" value={v.layer} onPick={x => set('layer', x)} items={[['rooms', '🏠 Rooms'], ['jobs', '👥 Jobs'], ['build', '🔨 Build']]} />
+        <Seg label="Layer" testid="hold-layer" value={v.layer} onPick={x => set('layer', x)} items={[['rooms', '🏠 Rooms'], ['jobs', '👥 Jobs'], ['toggles', '🎛️ Toggles'], ['build', '🔨 Build']]} />
         <Seg label="Art" testid="hold-art" value={v.art} onPick={x => set('art', x)} items={[['painted', 'Painted'], ['chibi', 'Chibi']]} />
         <Seg label="Front" testid="hold-fg" value={v.fg} onPick={x => set('fg', x)} items={[['full', 'Full'], ['stairs', 'Faded stairs only'], ['faded', 'Faded'], ['hidden', 'Hidden']]} />
         <Seg label="Labels" testid="hold-labels" value={v.labels} onPick={x => set('labels', x)} items={[['all', 'All'], ['titles', 'Titles'], ['off', 'Off']]} />
@@ -353,7 +356,7 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
       </div>
       {!inventoryOpen(s) && (s.inv?.stacks ?? []).some(x => x.n > 0) && <p className="binvlock" data-testid="inventory-lock-line">🎒 {inventoryLine(s)}</p>}
       <p className="note" data-testid="base-biome">🗺️ {baseBiomeLine(s)}</p>
-      <Rest cs={cs} send={send} handled={['build', 'buyAndUpgrade', 'endWeek']} skip={[...shown]} />
+      <Rest cs={cs} send={send} handled={['build', 'buyAndUpgrade', 'endWeek', 'toggle']} skip={[...shown]} />
       <BuildMenu s={s} cs={cs} send={send} open={!!menu} at={menu?.at} onClose={() => setMenu(null)} onPick={menu?.at ? buildHere(menu.at) : send} />
     </section>
   );

@@ -301,7 +301,7 @@ export function baseChoices(s: GameState): Choice[] {
   if (s.phase !== 'plan') return [];
   const sc = s.screen;
   switch (sc.name) {
-    case 'base': return [...buildChoices(s), ...roomChoices(s), ...openChoices(s), ...upgradeDoors(s)];
+    case 'base': return [...buildChoices(s), ...roomChoices(s), ...openChoices(s), ...upgradeDoors(s), ...switchChoices(s)];
     // D-1192 (D-1103 points 778, 796): one building's own upgrade screen (its id): its build while it stands not, else its tree's buys,
     // its gold levels, its Prestige entries' switches and its card; Auto tiles on a production building's
     case 'research': return sc.id && BUILDINGS[sc.id] ? upgradeChoices(s, sc.id) : [];
@@ -483,6 +483,19 @@ function unassignFor(s: GameState, bs: BuildingState[]): Choice[] {
     const m = findUnit(s, id);
     return { id: m ? `un${unitNo(s, m)}` : `un${id}`, label: `Unassign ${m?.name ?? id} from ${JOBS[b.name]![k]!.name} @ ${b.name}`, group: 'jobs', cmd: { t: 'unassign', unit: id } } as Choice;
   })));
+}
+
+/** D-1103 point 952 (the designer: "a new LAYER where i can see what toggles are available on the rooms, their effectiveness, and whether
+ *  the toggles are activated/not ... and i can toggle/untoggle them"): the hold lists every room's toggle switches, as its card does
+ *  (sw<room's ledger number>_<the toggle's place on its card>); the steps stay on the card. */
+function switchChoices(s: GameState): Choice[] {
+  return holdOrder(s).flatMap(name => {
+    const b = s.base.buildings[name]!, act = activeNodes(s, b), bi = BUILDING_NAMES.indexOf(name) + 1;
+    return treeOf(name).filter(n => n.kind === 'toggle' && act[n.id]).map((n, i): Choice => {
+      const on = b.toggles[n.id] !== false;
+      return { id: `sw${bi}_${i + 1}`, label: `${name}: switch ${n.label} ${on ? 'off' : 'on'}`, group: 'toggle', cmd: { t: 'toggle', building: name, toggle: n.id, on: !on } };
+    });
+  });
 }
 
 function buildingChoices(s: GameState, b: BuildingState): Choice[] {

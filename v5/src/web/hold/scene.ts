@@ -13,7 +13,7 @@ import { CORR_H, CORR_TOP, DECOR, EDGE, GATE, PILLAR, RH, ROOF, RW, STAIR_DEFAUL
 
 export type Art = 'painted' | 'chibi';
 export type Fg = 'full' | 'stairs' | 'faded' | 'hidden';
-export type Layer = 'rooms' | 'jobs' | 'build';
+export type Layer = 'rooms' | 'jobs' | 'toggles' | 'build'; // D-1103 point 952: the Toggles layer
 /** D-1202 (Claude's opacities): [stairs, decorations] per foreground level. */
 export const FG: Record<Fg, [number, number]> = { full: [1, 1], stairs: [0.2, 1], faded: [0.3, 0.3], hidden: [0, 0] };
 

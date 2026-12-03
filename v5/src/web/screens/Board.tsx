@@ -21,7 +21,7 @@ import {
   BATTLE_ITEM, eliteLine, itemLabel, itemOptions, itemSlots, itemText, arsenalOpen, packOf, RARITY_COLOR, LOOT_RARITY, dropLabel, dropWords, type ItemOption,
   dealtStar, downCostText, downText, injuryLabel, injuryStarText, baseCell, questRoute, wonPlaces, atHome, HOME_LINE,
 } from '../../engine/index';
-import { broughtBy, factionOf, favourWords, weatherWord, weirdNeeds, weirdText } from '../../engine/index'; // D-1124
+import { answersWeird, broughtBy, factionOf, favourWords, weatherWord, weirdMerc, weirdNeeds, weirdText } from '../../engine/index'; // D-1124
 import { dueText, threatLine } from '../../engine/events'; // D-1127
 import { KIND_ICON, SKILL_ICON, byId, findChoice, foeIcon, foeTypeImg, goodIcon, pct } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -290,6 +290,18 @@ function ItemPicker({ s, q, id, cs, send }: { s: GameState; q: Quest; id: string
   );
 }
 
+/** D-1103 point 953, the designer: "the need 'athletics' mod when staffed should indicate whtehrt the participating merc will deal less or
+ *  more damage. in particular, only merc whose ability is BASED on athletics do that": a faction quest's weird mod (D-1124) on each squad
+ *  member, its damage factor as the fight takes it (weirdMerc: the squad's x0.6, a merc that answers it x2.4 more, a skill answer at its
+ *  level in that skill): ▲ more or ▼ less. */
+function WeirdFit({ s, m, q }: { s: GameState; m: Merc; q: Quest }) {
+  const w = q.faction!.weird!, f = fightMerc(s, m, m.hp), k = f.dps > 0 ? weirdMerc(m, f, w).dps / f.dps : 0, yes = answersWeird(m, w), more = k > 1;
+  const what = w.kind === 'skill' ? w.skill : 'race';
+  const why = yes ? (w.kind === 'skill' ? `fights with its ${w.skill} (Lv ${num(effLevel(m, w.skill as Parameters<typeof effLevel>[1]))}) in place of its battle skill` : 'answers it with its race') : `has no ${what}: only the squad's cut`;
+  return <span data-testid="squad-weird" data-more={more ? 'yes' : 'no'}><Chip size="sm" tone={more ? 'ok' : 'bad'} icon={more ? '▲' : '▼'} n={`×${k.toFixed(2)}`}
+    tip={[weirdNeeds(w), `${more ? 'deals more' : 'deals less'} damage: ×${k.toFixed(2)}`, why, weirdText(w)]} /></span>;
+}
+
 /** One squad slot: the face (a drop target for a tray card, D-0700; it drags to another slot or back to the tray; a click takes it
  *  out), the name, ⚔ Power, the merc's fit to the quest (Weak / Resist, each check skill's level) and its place passive. */
 function SquadSlot({ s, q, i, cs, send, goes }: { s: GameState; q: Quest; i: number; cs: Choice[]; send: Send; goes: Set<string> }) {
@@ -318,6 +330,7 @@ function SquadSlot({ s, q, i, cs, send, goes }: { s: GameState; q: Quest; i: num
         <Chip size="sm" icon="⚔" n={power(s, m)} tip={['⚔ Power', 'abilities × damage × speed × HP']} />
         <span data-testid="squad-down"><Chip size="sm" icon="🩹" n={m.injuries.length} tone={m.injuries.length ? 'bad' : 'plain'} tip={['A down', downText(m, dealtStar(q)), ...m.injuries.map(injuryLabel)]} /></span>
         {matchups(fightMerc(s, m, m.hp), q).map(c => <Chip key={c.trait} size="sm" tone={c.good ? 'ok' : 'bad'} icon={c.good ? '▲' : '▼'} tip={[c.trait, c.why]} />)}
+        {q.faction?.weird && <WeirdFit s={s} m={m} q={q} />}
         {skills.map(k => {
           const lv = effLevel(m, k);
           return lv >= 1 ? <Chip key={k} size="sm" tone={goes.has(`${k}:${m.id}`) ? 'ok' : 'plain'} icon={<SkillIcon skill={k} />} n={Math.floor(lv)}

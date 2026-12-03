@@ -26,7 +26,7 @@ export type Frame = { top: number; bot: number; w: number; h: number; hw: number
 
 export function frameOf(floors: number[]): Frame {
   const top = Math.max(0, ...floors), bot = Math.min(0, ...floors), w = RW * (P.hold.cols + 2);
-  return { top, bot, w, h: RH * (top - bot + 2) + FOOT, hw: w };
+  return { top, bot, w, h: RH * (top - bot + 3) + FOOT, hw: w }; // a row of sky over the top floor, the floors, and a row of earth under the lowest (D-1103 point 951: the view drags one level below it)
 }
 /** The decorative gatehouse right of the hold (D-1103 point 891; Claude's numbers): 1.3 room heights tall, its width from its picture's
  *  aspect (gatehouse.json; 1.8 when unknown), a quarter room's gap of ground on each side of it. */
