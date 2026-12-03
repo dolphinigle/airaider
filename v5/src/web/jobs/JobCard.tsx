@@ -65,12 +65,13 @@ export function JobCard({ s, b, fit, best, look, guard }: {
       {why && !why.ok && <div className="jc-why" data-testid="job-why">{why.why}</div>}
       <div className="jc-seats" style={{ ['--seats' as string]: Math.max(1, seats.length) }}>
         {seats.length === 0 && <span className="jc-none" data-testid="job-none">No places yet: its upgrades open them</span>}
-        {seats.map(seat => {
+        {seats.map((seat, i) => {
           const m = seat.unit, st = d.state(seat.at), ghost = !!held && !!fit && dropKey(fit.at) === dropKey(seat.at), gone = !!m && away.has(m.id);
           const face = (u: typeof m) => { const f = u ? mercFace(u) : null; return f ? <img src={f} alt="" draggable={false} /> : <span className="jc-ini">{u?.name.charAt(0)}</span>; };
           const sc = ['jc-seat', m ? '' : 'open', st.lit ? 'lit' : '', st.dim ? 'dim' : '', st.over ? 'over' : '', ghost ? 'ghost' : '', m?.thrall ? 'thr' : '', gone ? 'gone' : '', m && d.hold?.unit === m.id ? 'held' : ''].filter(Boolean).join(' ');
           return (
-            <span key={dropKey(seat.at)} className={sc} data-testid={m ? 'job-worker' : 'job-open'} data-unit={m?.id} {...dropAttrs(d.mode?.kind === 'job' ? seat.at : null)}
+            // point 934: a Job's open places share one drop key, so the React key adds the seat's place (a shared key left stale faces behind)
+            <span key={m ? dropKey(seat.at) : `${dropKey(seat.at)}#${i}`} className={sc} data-testid={m ? 'job-worker' : 'job-open'} data-unit={m?.id} {...dropAttrs(d.mode?.kind === 'job' ? seat.at : null)}
               onPointerDown={m && d.mode?.kind === 'job' && !gone ? d.grab(m.id, 'job') : undefined}
               onClick={e => { e.stopPropagation(); if (guard?.()) return; if (d.hold) d.drop(seat.at); else if (m && d.mode?.kind === 'job' && !gone) d.pick(m.id, 'job'); else pickBuilding(b.name); }}
               {...tip(m ? [m.name, seat.skill ? `${seat.skill} ${seat.level ?? 0}${seat.capped ? ': at its cap' : ''}` : (JOBS[b.name]?.[seat.job]?.name ?? ''), gone ? 'Away this week' : 'click or drag to move'] : ['Open place', held ? '' : 'pick a face, then click here'])}>

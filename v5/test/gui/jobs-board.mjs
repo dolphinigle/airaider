@@ -159,6 +159,11 @@ if (await goal.count()) {
   check(to && to !== from && to.startsWith(gname), `a face dragged onto a lit room's card moves there (${from} -> ${to})`);
 } else { await page.mouse.up(); check(false, 'a lit room to drag onto'); }
 
+// point 934: a worker moved back and forth leaves no stale face behind: on every card, faces = workers (open places shared one React key)
+{
+  const stale = await page.evaluate(() => [...document.querySelectorAll('[data-testid="hold"] .jc.hold')].filter(c => c.querySelectorAll('.jc-seat:not(.ghost) img, .jc-seat:not(.ghost) .jc-ini').length !== c.querySelectorAll('[data-testid="job-worker"]').length).map(c => c.dataset.building));
+  check(stale.length === 0, `every card shows one face per worker${stale.length ? `: stale on ${stale.join(', ')}` : ''}`);
+}
 check(errors.length === 0, `no console errors${errors.length ? `: ${errors.slice(0, 3).join(' | ')}` : ''}`);
 await browser.close();
 console.log(fails.length ? `${fails.length} FAILED` : 'all ok');
