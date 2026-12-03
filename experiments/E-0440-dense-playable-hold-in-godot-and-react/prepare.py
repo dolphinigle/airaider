@@ -18,7 +18,7 @@ def prepare(key, source, size, trim=False):
     with Image.open(source) as art:
         if trim and 'A' in art.getbands():
             art = art.crop(art.getchannel('A').getbbox())
-        art.thumbnail(size, Image.Resampling.LANCZOS)
+        art.thumbnail(size, getattr(Image, 'Resampling', Image).LANCZOS)
         destination.parent.mkdir(parents=True, exist_ok=True)
         art.save(destination, quality=90, method=4)
 
