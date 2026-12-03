@@ -9,7 +9,6 @@ import {
 import { newMerc } from '../src/engine/roster';
 import type { Choice, GameState, Merc, PairState, Trait } from '../src/engine/types';
 import { clone } from '../src/engine/util';
-import { autoPick } from '../src/cli/policy';
 
 const go = (s: GameState, f: (c: Choice) => boolean): GameState => {
   s = forPick(s, f);
@@ -279,75 +278,41 @@ describe('D-1123 leaving and the slight effects', () => {
   });
 });
 
-describe('D-1123 a seeded game: the week step', () => {
-  // D-1126: seed 2 (seed 7's company, its events redrawn, starved in its first winter: too few left for ties to read)
-  // D-1185: seed 9 now (the board draws no Resist star, so seed 2's company moved and died of thirst at weeks 27-29: too few left for a card)
-  it('seed 9, the auto-player for 30 weeks: the notices (each naming the interaction that tipped it) and a card\'s Relations', () => {
-    let s = newGame({ seed: 9 });
-    for (let guard = 0; s.history.length < 30 && guard < 20000; guard++) s = step(s, autoPick(s, choices(s))!.cmd).state;
-    const ties = (s.chronicle ?? []).filter(e => e.kind === 'tie').map(e => `${e.week} ${memoryText(s, e)}`);
-    // D-1130: the real opening (D-1128's 6.34 / 7.14 / 11.24): the auto-player stocks its first winter (7.2 vegetables at week 9) and the
-    // company lives (it emptied by week 15 before; D-1128 had pinned the old opening here). D-1129 (the director's star scheme: Refugees from
-    // week 10, the 3★ shapes from 20, the 4½★ from 35; the escape's weight, a debtor's chance, a quest danger's foes on HP only): seed 2's
-    // director draws differently from week 3 (no Refugees before week 10), so its company and its ties differ: a rivalry, Quin Crane and Daphne Doukas.
-    // D-1131 (the director's calm removed, the Windfall Cart at the row's Merc WP): from its first changed draw the late weeks differ: the
-    // rivals bury the hatchet at week 27, a friendship with Cecily Doukas at week 30 (posted that week).
-    // D-1132 (the Morale thresholds less one everyday moodlet's leeway): mercs reach Lv 3 a week sooner (Morale 4), so the auto-player's
-    // company and its squads differ from week 9: Sigrid Vik joins the ties (friends at week 18, good friends at 25), the hatchet is buried at
-    // week 25, and week 30's notice is Pell Fallow's rivalry with Quin Crane
-    // D-1076 (the manpower limit follows the Prestige held with everyone home): the company's hires differ, so Lian Zhao and Quin Crane
-    // become friends at week 23 and the late notices move
-    // D-1138 (the stall sells goods only, any amount, no weekly wares drawn): seed 2's dice move from week 5 (its Market stands from week 4),
-    // so its hires and ties differ from week 12: Edda Rook joins the ties, and the late notices move
-    // D-1144 (the opening simulation's opening: more stock and gold, 3 rooms at build, the manpower limit +1, the grace pool, the T1 costs in wood
-    // (+ clay), the tier step at the peak row): seed 2's company and its squads differ from week 6; Orla Holt joins the ties
-    // D-1103 point 623 (the playtest's temporary opening, 13 vegetables / 9 water / 12 wood / 3 clay / 150 gold): seed 2's company and its ties move again
-    // D-1103 point 628 (the quest's ±5% roll moves its reward too): seed 2's quest pay moves from its first reward, so its hires, squads and
-    // ties differ from week 15: Freya Novak joins the ties, Pell Fallow and Gale Vale fall in love at week 26, and no tie is posted in week 30
-    // D-1153 (D-1103 point 635: no random event before week 10, one at most a week; points 637-638, the raid clock at the Prestige of Lv 6):
-    // seed 2's company differs from week 3 (its scripted good event gone): Gareth Blackwell joins the ties, a romance at week 29
-    // merged D-1153 with point 628 (2026-11-28): re-pinned on the merged tree: Yara Ashford joins the ties, the romance at week 29
-    // merged D-1158 (D-1103 point 644: skill XP at the skill's own level, faster far under its level cap) with D-1153 (2026-11-28): re-pinned
-    // on the merged tree: seed 2's skills climb faster from week 2, so its squads and hires differ: Hale Fallow and Leif Moroz join the ties,
-    // the rivalry comes at week 20 and is buried at 25, the romance stays at week 29; no tie is posted in week 30; m1 holds four ties
-    // D-1165 (the half-tier prices, D-1103 point 669's boundary by purchase length: a T1 build 17 gold, was 14; the T1.5 costs in clay, stone
-    // and hides): seed 2's buys and company differ from its first purchases: Yara Thorne joins the ties, best friends at 16, the romance stays
-    // at week 29, no tie posted in week 30; m1 holds two ties
-    // D-1169, D-1170 (the multipliers x1.22 with the reward check at 30%, loot recruits x2.5, the captive buildings at T1): seed 2's quest pay
-    // and hires differ from its first reward: Zed Crane joins the ties, two rivalries (weeks 8 and 19), no romance by week 30
-    // D-1178 (relic Unknowns from week 1, revealed into relics at once): seed 2's drops, sales and hires differ from its first quests: Cato
-    // Ember and Orla Dunmore join the ties, no rivalry, Pell Fallow and Gale Vale fall in love at week 29
-    // D-1179 (the Reliquary, the units' relics, the RNG stream without room wants, the paper re-derived): seed 2's company differs from week 1:
-    // Vane Ironside and Parisa Bahrami join the ties, a rivalry at week 3 buried at 22, no romance by week 30
-    // D-1185 (no Resist star dealt): seed 9, its company whole at week 30: friendships, one drifting apart, good friends at week 29
-    // D-1103 points 766-772 (the relic re-paper, the Training Pit and the Broker's Hall at T1 and the paper's purchases after them): seed 9's company moves from week 8; D-1186: the engine's names
-    // D-1192 (a building's research and its build are one purchase): the auto-player opens its buildings with their gold in hand, so seed 9's
-    // buys and company move from week 2: Bruzga Dreadsmasher joins the ties, Asuro Bansag and Bruzga fall in love at week 30
-    // D-1200 (the hold: a building goes only into an open slot, opened for gold): the auto-player pays its slots from week 2, so seed 9's buys
-    // and company move: Sylvar Glimmerbower joins the ties, a friendship drifts apart at week 16, no romance by week 30 (nothing posted then)
-    // D-1200 (housing as hold slots of 4 beds: 4 at the start, another room 4x a room's price): seed 9's room buys and hires move from
-    // week 2: Sylvar Glimmerbower never joins, three ties, a friendship drifts apart at week 17
-    // merged D-1212 (Fat and Skinny gone, Tall and Short from the height: the RNG stream moves) with the hold (2026-12-02): re-pinned on the
-    // merged tree: Rujiwati Tambunan joins the ties, a friendship drifts apart at week 30
-    // D-1219 (the enemy deal's weights, the 36 types): seed 9's quests move from week 1: Orelirion Larkweave and Savka Roslaniec join the
-    // ties, Asuro Bansag and Shurka Tarclub drift apart at 13 and become rivals at 17, two friendships drift apart at week 29
-    // D-1103 point 911 (the founder is the avatar: no wage, never leaves): seed 9's gold and hires move: Ska Heathbite joins the ties,
-    // Savka Roslaniec and Ska become best friends at 28, Shurka and Ska good friends at 30
-    expect(ties).toEqual([
-      "8 Asuro Bansag and Shurka Tarclub became friends (a good time at the base).",
-      "20 Savka Roslaniec and Ska Heathbite became friends (a good time at the base).",
-      "21 Shurka Tarclub and Ska Heathbite became friends (a good time at the base).",
-      "23 Savka Roslaniec and Ska Heathbite became good friends (a good time at the base).",
-      "28 Savka Roslaniec and Ska Heathbite became best friends (a good time at the base).",
-      "30 Shurka Tarclub and Ska Heathbite became good friends (a good time at the base).",
-    ]);
-    expect(s.report!.company ?? []).toEqual(["★★½ Shurka Tarclub and Ska Heathbite became good friends (a good time at the base)."]); // D-1103 point 911: week 30's tie posted
-    // the card: m1 holds no tie on the merged tree, so the card read is Shurka Tarclub's (in every tie above)
-    const shurka = s.roster.mercs.find(m => m.name === 'Shurka Tarclub')!;
-    expect(relationsView(s, shurka.id).rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      "good friend of Ska Heathbite \u00b7 40 \u00b7 3 \u00b7 good at the base (week 30)", // D-1103 point 911: seed 9's ties moved
-      "on bad terms with Savka Roslaniec \u00b7 -7 \u00b7 -1 \u00b7 bad at the base (week 26)",
-      "just met Sukki Saffron \u00b7 6 \u00b7 1 \u00b7 good at the base (week 28)",
+describe('D-1123 relationships in the week step', () => {
+  it('posts friendship changes with their reasons and shows them in the report and on a card', () => {
+    const week = 26; // Seed 7's relationship dice give each of the three near-threshold pairs a good time at the base.
+    let s = company(...['a', 'b', 'c', 'd'].map(id => (s: GameState) => unit(s, id, 'elf', 'man', 'Monk', ['Kind'], { joined: week - 7 })));
+    s.week = week;
+    s.chronicle = [];
+    const goodAt = (...weeks: number[]): PairState['ops'] => weeks.map(w => [w, 6]);
+    pair(s, 'a', 'b', { status: 1, ops: goodAt(21, 22, 23, 24, 25) }); // opinion 36.25 before the week, just short of Good friend
+    pair(s, 'b', 'c', { ops: goodAt(25) }); // 15.75, just short of Friend
+    pair(s, 'c', 'd', { status: 2, ops: goodAt(20, 21, 21, 22, 22, 23, 23, 24, 24, 25, 25) }); // 67, just short of Best friend
+    pair(s, 'a', 'c', { ops: [[23, -6], [24, -6], [25, -6]], last: { week: 25, a: 'a', b: 'c', good: false, where: 'base' } });
+    pair(s, 'a', 'd', { ops: [[23, -6], [24, 6]], last: { week: 24, a: 'a', b: 'd', good: true, where: 'building', at: 'Work Yard' } });
+
+    s = go(s, c => c.cmd.t === 'skipQuest');
+    s = go(s, c => c.cmd.t === 'endWeek');
+
+    const reason = 'a good time at the base';
+    const notices = [
+      { kind: 'goodFriend', people: ['a', 'b'], star: 2.5, rarity: 3, badge: '★★½', text: 'A Holt and B Holt became good friends' },
+      { kind: 'friend', people: ['b', 'c'], star: 2, rarity: 2, badge: '★★', text: 'B Holt and C Holt became friends' },
+      { kind: 'bestFriend', people: ['c', 'd'], star: 3, rarity: 4, badge: '★★★', text: 'C Holt and D Holt became best friends' },
+    ].map(n => ({ ...n, text: `${n.text} (${reason}).` }));
+    const posted = s.events?.log?.filter(n => n.id.startsWith('rel.'));
+    expect(posted?.map(n => [n.id, n.week, n.paper, n.class, n.star, n.people, n.line])).toEqual(
+      notices.map(n => [`rel.${n.kind}`, week, week + 1, 'notice', n.star, n.people, n.text]),
+    );
+    const ties = s.chronicle?.filter(e => e.kind === 'tie');
+    expect(ties?.map(e => [e.week, e.people.map(p => p.id), e.about, e.rarity, memoryText(s, e)])).toEqual(
+      notices.map(n => [week, n.people, { ref: n.kind, star: n.star, name: reason }, n.rarity, n.text]),
+    );
+    expect(s.report!.company).toEqual(notices.map(n => `${n.badge} ${n.text}`));
+    expect(relationsView(s, 'a').rows.map(r => [r.blurb, r.opinion, r.chem, r.last])).toEqual([
+      ['good friend of B Holt', 42, 5, 'good at the base (week 26)'],
+      ['on good terms with D Holt', 10, 9, 'good at the Work Yard (week 24)'],
+      ['on bad terms with C Holt', -6, 5, 'bad at the base (week 25)'],
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {
