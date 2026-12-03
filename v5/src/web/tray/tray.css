@@ -90,3 +90,11 @@
   .trayp .k-pc.xs, .tcard { --tray-face: 64px; }
   .tray-strip { right: var(--s2); }
 }
+
+/* D-1103 point 958, the designer: "idle mercs should be highlighted somehow on the right bar": a unit with no Job (the tray's Idle
+   filter, data-idle) carries an orange ring, a slow pulse and a 💤 badge at its left edge, whatever the sort (held and squad rings win) */
+.tcard[data-idle]:not(.held):not(.squad) .k-pc-face { box-shadow: 0 0 0 1px var(--dark), 0 0 0 3px #ff9f1a; animation: tc-idle 1.8s ease-in-out infinite; }
+.tcard[data-idle]::after { content: '💤'; position: absolute; left: -4px; top: 50%; transform: translateY(-50%); font-size: 15px; line-height: 1; padding: 2px; border-radius: 999px;
+  background: #ff9f1a; box-shadow: 0 0 0 1px var(--dark); pointer-events: none; z-index: 2; }
+@keyframes tc-idle { 50% { box-shadow: 0 0 0 1px var(--dark), 0 0 0 3px #ff9f1a, 0 0 10px 3px rgb(255 159 26 / .55); } }
+@media (prefers-reduced-motion: reduce) { .tcard[data-idle]:not(.held):not(.squad) .k-pc-face { animation: none; } }
