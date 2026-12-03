@@ -609,6 +609,12 @@
     "type": "Constructs",
     "cm": 120
   },
+  "constructs--area-damage-wizard--boss": {
+    "type": "Constructs",
+    "cm": 400,
+    "drawnCm": 222,
+    "splash": true
+  },
   "constructs--balanced-fighter": {
     "type": "Constructs",
     "cm": 195
@@ -3315,7 +3321,8 @@
   },
   "mermen--alchemist": {
     "type": "Mermen",
-    "cm": 100
+    "cm": 100,
+    "drawnCm": 100
   },
   "mermen--alchemist--boss": {
     "type": "Mermen",
@@ -3336,7 +3343,8 @@
   },
   "mermen--area-damage-wizard": {
     "type": "Mermen",
-    "cm": 170
+    "cm": 170,
+    "drawnCm": 170
   },
   "mermen--area-damage-wizard--boss": {
     "type": "Mermen",
@@ -3357,7 +3365,8 @@
   },
   "mermen--frontline-mage": {
     "type": "Mermen",
-    "cm": 200
+    "cm": 200,
+    "drawnCm": 200
   },
   "mermen--frontline-mage--boss": {
     "type": "Mermen",
@@ -3389,7 +3398,8 @@
   },
   "mermen--hexer": {
     "type": "Mermen",
-    "cm": 130
+    "cm": 130,
+    "drawnCm": 130
   },
   "mermen--hexer--boss": {
     "type": "Mermen",
@@ -3400,7 +3410,7 @@
   "mermen--paladin": {
     "type": "Mermen",
     "cm": 205,
-    "scale": 1.025
+    "drawnCm": 205
   },
   "mermen--paladin--boss": {
     "type": "Mermen",
@@ -3432,7 +3442,8 @@
   },
   "mermen--single-target-wizard": {
     "type": "Mermen",
-    "cm": 172
+    "cm": 172,
+    "drawnCm": 172
   },
   "mermen--single-target-wizard--boss": {
     "type": "Mermen",
@@ -3453,7 +3464,8 @@
   },
   "mermen--support-mage": {
     "type": "Mermen",
-    "cm": 190
+    "cm": 190,
+    "drawnCm": 190
   },
   "mermen--support-mage--boss": {
     "type": "Mermen",
@@ -3474,7 +3486,8 @@
   },
   "mermen--witch": {
     "type": "Mermen",
-    "cm": 172
+    "cm": 172,
+    "drawnCm": 172
   },
   "mermen--witch--boss": {
     "type": "Mermen",
@@ -4160,6 +4173,12 @@
     "type": "Slavers",
     "cm": 176
   },
+  "slavers--alchemist--boss": {
+    "type": "Slavers",
+    "cm": 226,
+    "drawnCm": 226,
+    "splash": true
+  },
   "slavers--animal-master": {
     "type": "Slavers",
     "cm": 178
@@ -4171,6 +4190,12 @@
   "slavers--balanced-fighter": {
     "type": "Slavers",
     "cm": 188
+  },
+  "slavers--balanced-fighter--boss": {
+    "type": "Slavers",
+    "cm": 220,
+    "drawnCm": 220,
+    "splash": true
   },
   "slavers--frontline-mage": {
     "type": "Slavers",
@@ -4200,6 +4225,12 @@
     "type": "Slavers",
     "cm": 178
   },
+  "slavers--hexer--boss": {
+    "type": "Slavers",
+    "cm": 214,
+    "drawnCm": 214,
+    "splash": true
+  },
   "slavers--paladin": {
     "type": "Slavers",
     "cm": 186
@@ -4218,6 +4249,12 @@
     "type": "Slavers",
     "cm": 170
   },
+  "slavers--shooter--boss": {
+    "type": "Slavers",
+    "cm": 222,
+    "drawnCm": 222,
+    "splash": true
+  },
   "slavers--single-target-wizard": {
     "type": "Slavers",
     "cm": 172
@@ -4226,6 +4263,12 @@
     "type": "Slavers",
     "cm": 184
   },
+  "slavers--sniper--boss": {
+    "type": "Slavers",
+    "cm": 216,
+    "drawnCm": 216,
+    "splash": true
+  },
   "slavers--support-mage": {
     "type": "Slavers",
     "cm": 186
@@ -4233,6 +4276,12 @@
   "slavers--thrower": {
     "type": "Slavers",
     "cm": 194
+  },
+  "slavers--thrower--boss": {
+    "type": "Slavers",
+    "cm": 228,
+    "drawnCm": 228,
+    "splash": true
   },
   "slavers--witch": {
     "type": "Slavers",
