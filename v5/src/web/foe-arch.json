@@ -1315,10 +1315,22 @@
     "cm": 176,
     "drawnCm": 176
   },
+  "eastern-empire--animal-master--boss": {
+    "type": "Eastern Empire",
+    "cm": 222,
+    "drawnCm": 222,
+    "splash": true
+  },
   "eastern-empire--area-damage-wizard": {
     "type": "Eastern Empire",
     "cm": 178,
     "drawnCm": 178
+  },
+  "eastern-empire--area-damage-wizard--boss": {
+    "type": "Eastern Empire",
+    "cm": 210,
+    "drawnCm": 210,
+    "splash": true
   },
   "eastern-empire--balanced-fighter": {
     "type": "Eastern Empire",
@@ -1335,6 +1347,12 @@
     "type": "Eastern Empire",
     "cm": 178,
     "drawnCm": 178
+  },
+  "eastern-empire--frontline-mage--boss": {
+    "type": "Eastern Empire",
+    "cm": 208,
+    "drawnCm": 208,
+    "splash": true
   },
   "eastern-empire--guardian": {
     "type": "Eastern Empire",
@@ -1363,10 +1381,22 @@
     "cm": 168,
     "drawnCm": 168
   },
+  "eastern-empire--hexer--boss": {
+    "type": "Eastern Empire",
+    "cm": 210,
+    "drawnCm": 210,
+    "splash": true
+  },
   "eastern-empire--paladin": {
     "type": "Eastern Empire",
     "cm": 180,
     "drawnCm": 180
+  },
+  "eastern-empire--paladin--boss": {
+    "type": "Eastern Empire",
+    "cm": 212,
+    "drawnCm": 212,
+    "splash": true
   },
   "eastern-empire--rogue": {
     "type": "Eastern Empire",
@@ -1395,6 +1425,12 @@
     "cm": 164,
     "drawnCm": 164
   },
+  "eastern-empire--single-target-wizard--boss": {
+    "type": "Eastern Empire",
+    "cm": 212,
+    "drawnCm": 212,
+    "splash": true
+  },
   "eastern-empire--sniper": {
     "type": "Eastern Empire",
     "cm": 166,
@@ -1411,6 +1447,12 @@
     "cm": 178,
     "drawnCm": 178
   },
+  "eastern-empire--support-mage--boss": {
+    "type": "Eastern Empire",
+    "cm": 208,
+    "drawnCm": 208,
+    "splash": true
+  },
   "eastern-empire--thrower": {
     "type": "Eastern Empire",
     "cm": 174,
@@ -1426,6 +1468,12 @@
     "type": "Eastern Empire",
     "cm": 166,
     "drawnCm": 166
+  },
+  "eastern-empire--witch--boss": {
+    "type": "Eastern Empire",
+    "cm": 206,
+    "drawnCm": 206,
+    "splash": true
   },
   "eldritch--alchemist": {
     "type": "Eldritch",
@@ -1676,6 +1724,12 @@
     "type": "Ensorcelled thralls",
     "cm": 180
   },
+  "ensorcelled-thralls--alchemist--boss": {
+    "type": "Ensorcelled thralls",
+    "cm": 210,
+    "drawnCm": 210,
+    "splash": true
+  },
   "ensorcelled-thralls--animal-master": {
     "type": "Ensorcelled thralls",
     "cm": 172
@@ -1684,57 +1738,141 @@
     "type": "Ensorcelled thralls",
     "cm": 175
   },
+  "ensorcelled-thralls--area-damage-wizard--boss": {
+    "type": "Ensorcelled thralls",
+    "cm": 210,
+    "drawnCm": 210,
+    "splash": true
+  },
   "ensorcelled-thralls--balanced-fighter": {
     "type": "Ensorcelled thralls",
     "cm": 178
+  },
+  "ensorcelled-thralls--balanced-fighter--boss": {
+    "type": "Ensorcelled thralls",
+    "cm": 225,
+    "drawnCm": 225,
+    "splash": true
   },
   "ensorcelled-thralls--frontline-mage": {
     "type": "Ensorcelled thralls",
     "cm": 190
   },
+  "ensorcelled-thralls--frontline-mage--boss": {
+    "type": "Ensorcelled thralls",
+    "cm": 220,
+    "drawnCm": 220,
+    "splash": true
+  },
   "ensorcelled-thralls--guardian": {
     "type": "Ensorcelled thralls",
     "cm": 192
+  },
+  "ensorcelled-thralls--guardian--boss": {
+    "type": "Ensorcelled thralls",
+    "cm": 240,
+    "drawnCm": 240,
+    "splash": true
   },
   "ensorcelled-thralls--heavyweight": {
     "type": "Ensorcelled thralls",
     "cm": 188
   },
+  "ensorcelled-thralls--heavyweight--boss": {
+    "type": "Ensorcelled thralls",
+    "cm": 235,
+    "drawnCm": 235,
+    "splash": true
+  },
   "ensorcelled-thralls--hexer": {
     "type": "Ensorcelled thralls",
     "cm": 176
+  },
+  "ensorcelled-thralls--hexer--boss": {
+    "type": "Ensorcelled thralls",
+    "cm": 220,
+    "drawnCm": 220,
+    "splash": true
   },
   "ensorcelled-thralls--paladin": {
     "type": "Ensorcelled thralls",
     "cm": 184
   },
+  "ensorcelled-thralls--paladin--boss": {
+    "type": "Ensorcelled thralls",
+    "cm": 235,
+    "drawnCm": 235,
+    "splash": true
+  },
   "ensorcelled-thralls--rogue": {
     "type": "Ensorcelled thralls",
     "cm": 170
+  },
+  "ensorcelled-thralls--rogue--boss": {
+    "type": "Ensorcelled thralls",
+    "cm": 205,
+    "drawnCm": 205,
+    "splash": true
   },
   "ensorcelled-thralls--shooter": {
     "type": "Ensorcelled thralls",
     "cm": 182
   },
+  "ensorcelled-thralls--shooter--boss": {
+    "type": "Ensorcelled thralls",
+    "cm": 212,
+    "drawnCm": 212,
+    "splash": true
+  },
   "ensorcelled-thralls--single-target-wizard": {
     "type": "Ensorcelled thralls",
     "cm": 183
+  },
+  "ensorcelled-thralls--single-target-wizard--boss": {
+    "type": "Ensorcelled thralls",
+    "cm": 212,
+    "drawnCm": 212,
+    "splash": true
   },
   "ensorcelled-thralls--sniper": {
     "type": "Ensorcelled thralls",
     "cm": 172
   },
+  "ensorcelled-thralls--sniper--boss": {
+    "type": "Ensorcelled thralls",
+    "cm": 210,
+    "drawnCm": 210,
+    "splash": true
+  },
   "ensorcelled-thralls--support-mage": {
     "type": "Ensorcelled thralls",
     "cm": 168
+  },
+  "ensorcelled-thralls--support-mage--boss": {
+    "type": "Ensorcelled thralls",
+    "cm": 220,
+    "drawnCm": 220,
+    "splash": true
   },
   "ensorcelled-thralls--thrower": {
     "type": "Ensorcelled thralls",
     "cm": 170
   },
+  "ensorcelled-thralls--thrower--boss": {
+    "type": "Ensorcelled thralls",
+    "cm": 230,
+    "drawnCm": 230,
+    "splash": true
+  },
   "ensorcelled-thralls--witch": {
     "type": "Ensorcelled thralls",
     "cm": 170
+  },
+  "ensorcelled-thralls--witch--boss": {
+    "type": "Ensorcelled thralls",
+    "cm": 220,
+    "drawnCm": 220,
+    "splash": true
   },
   "gargoyles--alchemist": {
     "type": "Gargoyles",
