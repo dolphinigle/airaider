@@ -7,11 +7,11 @@
 // (dreadStatus), each opening its building, the Control line (the Torture Chamber) and the door to the pens (D-1063: the Prison's). Every press is a listed choice or a walk through listed choices.
 
 import type { Choice, Merc } from '../../engine/types';
-import { NEED_GLYPH, P, TORTURE, choices, controlView, dreadStatus, housingCap, levelGate, limitLines, penCap, roomBuy } from '../../engine/index';
+import { NEED_GLYPH, TORTURE, choices, controlView, dreadStatus, housingCap, levelGate, limitLines, penCap } from '../../engine/index';
 import { BUILDINGS } from '../../engine/data';
 import { byId, findChoice } from '../look';
 import { walkToResearch } from '../researchView';
-import { Chip, Cost, IconBtn, PortraitCard, ScreenHead, Slot, tip, type BadgeSpec } from '../kit';
+import { Chip, IconBtn, PortraitCard, ScreenHead, Slot, tip, type BadgeSpec } from '../kit';
 import { Rest, UnitRelic, unitOf } from './parts';
 import type { ScreenProps } from './props';
 import './housing.css';
@@ -33,7 +33,6 @@ export function walkTo(cs: Choice[], act: Act, find: (now: Choice[]) => Choice |
 }
 const openBuilding = (cs: Choice[], act: Act, name: string): void => walkTo(cs, act, now => findChoice(now, 'open', x => x.screen === 'building' && x.id === name));
 export const toResearch = (cs: Choice[], act: Act, name: string): void => walkToResearch(cs, act, name); // D-1192: its own upgrade screen
-const stepWords = (why: string): string => why.replace(/\bT(\d)\b/g, 'step $1');
 
 function Bed({ s, cs, act, m, index, dorm }: Pick<ScreenProps, 's' | 'cs' | 'send' | 'act'> & { m: Merc | undefined; index: number; dorm: boolean }) {
   const art = dorm ? VARIANT[index % 4] : '⛓️';
@@ -52,20 +51,21 @@ function Bed({ s, cs, act, m, index, dorm }: Pick<ScreenProps, 's' | 'cs' | 'sen
 
 export function Housing({ s, cs, send, act }: ScreenProps) {
   const dorm = s.screen.name === 'dorm', name = dorm ? 'Dormitory' : 'Prison', h = s.base.buildings[name];
-  const Kind = dorm ? 'Bed' : 'Cell', Room = dorm ? 'room' : 'cell block', icon = dorm ? '🛏️' : '⛓️'; // D-1200: a slot of the hold holds P.base.housing.beds
+  const Kind = dorm ? 'Bed' : 'Cell', icon = dorm ? '🛏️' : '⛓️'; // D-1200: a slot of the hold holds P.base.housing.beds
   if (!h) return <section className="screen hs"><ScreenHead title={name} cs={cs} send={send} /><p className="note">🔒 Not built yet</p></section>;
-  const rb = roomBuy(s, name); // D-1103 point 930: the next room, built from the build menu
   const cap = housingCap(s, name);
   const used = h.rooms.filter(r => r.occupant).length, full = used >= h.rooms.length;
   const up = byId(cs, 'research'); // D-1192: the grid lists its own upgrade screen's door
   const research = up ? () => send(up) : undefined;
-  const maxed = rb?.state === 'owned';
   return (
     <section className="screen hs">
-      <ScreenHead title={name} cs={cs} send={send} right={
+      <ScreenHead title={name} cs={cs} send={send} right={<>
+        {/* D-1103 point 936, the designer: "remove buy another room from dormitory then. same mech for prison": more rooms come from the
+            build menu only, so the grid lists the beds alone; the building's upgrades stay one press away */}
+        <span data-testid="room-research"><IconBtn icon="🌳" tip={['Upgrades', `the ${name}'s own upgrades`]} onClick={research} /></span>
         <Chip icon={icon} n={`${used}/${h.rooms.length}`} tone={full ? 'warn' : 'plain'}
-          tip={[`${Kind}s`, `${h.rooms.length} built, ${used} taken`, cap > h.rooms.length ? `up to ${cap} at this step` : 'more cost extra past the top step', dorm ? 'Each bed holds one merc, so beds cap the roster.' : 'Each cell holds one thrall.']} />
-      } />
+          tip={[`${Kind}s`, `${h.rooms.length} built, ${used} taken`, cap > h.rooms.length ? `up to ${cap} at this step` : 'more cost extra past the top step', dorm ? 'Each bed holds one merc, so beds cap the roster.' : 'Each cell holds one thrall.', `more: another ${name} from the build menu (🔨 on the hold)`]} />
+      </>} />
       <ul className="hs-limits" data-testid="housing-limits">{limitLines(s).map(l => <li key={l}>{l}</li>)}</ul>
       {!dorm && <div className="hs-top">
         {!dorm && dreadStatus(s).map(d => {
@@ -82,12 +82,6 @@ export function Housing({ s, cs, send, act }: ScreenProps) {
       </div>}
       <div className="grid rooms hs-grid">
         {h.rooms.map((r, i) => <Bed key={i} s={s} cs={cs} send={send} act={act} m={r.occupant ? unitOf(s, r.occupant) : undefined} index={i} dorm={dorm} />)}
-        <div className="hs-bed hs-add" data-testid="room-next">
-          <span className="hs-plus" {...tip([`Another ${Room}`, `${P.base.housing.beds} more ${Kind.toLowerCase()}s in a new slot of the hold`, rb?.choice ? 'build it from the build menu (🔨 on the hold)' : stepWords(rb?.why.join(' · ') ?? '')])}>+ {Room} ({P.base.housing.beds} {Kind.toLowerCase()}s)</span>
-          {/* the designer, 2026-11-20: "you should be able to buy a room directly from dormitory, instead of in research" */}
-          {maxed ? <span className="note">every {Room} is built</span> : rb && <span className="note" data-testid="room-buildmenu">🔨 build menu <Cost items={rb.chips} size="sm" />{rb.choice ? '' : ` · ${stepWords(rb.why.join(' · '))}`}</span>}
-          <span data-testid="room-research"><IconBtn icon="🌳" tip={['Upgrades', `the ${name}'s own upgrades`]} onClick={research} /></span>
-        </div>
       </div>
       <Rest cs={cs} send={send} handled={['buy']} skip={['research']} />
     </section>

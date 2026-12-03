@@ -57,6 +57,7 @@ export {
   attackOf, bestSkill, improvisedAttack, improvisedClass, styleOf, styleText, ticketValue, topSkill, trainedLevel, baseLevel, lessonWeeks, skillCap, skillCapWhy, skillXpToReach, unitSummary, wage, ticketFrom, workingLevel, xpBar, skillBar, xpBoostText, skillXpBoost, skillHeadroom, skillLevelCap, boostAt, supportLevel, supported, moraleNeed, overLost,
 } from './roster';
 export { LESSON_BUILDINGS, TRAINING, activeLessons, capNote, isTrainer, learnable, lessonFor, lessonLine, lessonNote, lessonScreen, lessonStatus, lessonsFor, lessonsOf, paceRule, studentsOf, teachable, trainerAt, trainerOutput, trainerPlaces, trainerPlacesLocked, trainersOf, traineeOf, weeksText } from './base';
+export { bedWord } from './base'; // D-1103 point 936: the build menu's "Another Dormitory (+4 beds)"
 export type { LessonStatus } from './base';
 export type { StarUpRow } from './roster';
 export type { RelicFor } from './roster/relics'; // D-1179: the Relic menu's read of a relic on a unit

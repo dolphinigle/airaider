@@ -249,13 +249,13 @@ export function unstaffedNeeds(_s: GameState): { need: string; building: string 
  * cell of the tier stood, and the cells screen offered none; the next step is the tier that opens one).
  */
 export function housingFull(s: GameState, kind: 'room' | 'cell'): string {
-  const name = kind === 'room' ? 'Dormitory' : 'Prison', b = s.base.buildings[name], what = kind === 'room' ? 'room' : 'cell block';
+  const name = kind === 'room' ? 'Dormitory' : 'Prison', b = s.base.buildings[name], what = name; // D-1103 point 936: "another Dormitory"
   const n = b ? treeOf(name).find(x => x.kind === 'room') : undefined;
   const blocked = b && n ? nodeState(s, b, n).blocked : null;
   const tier = blocked?.match(/^opens at T(\d)/)?.[1];
   // D-1200: housing grows by hold slots of beds (cells)
   // D-1103 point 930: another room is built from the build menu
-  const step = !b ? `build the ${name}` : tier ? `the next ${what} opens at ${name} Tier ${tier}` : blocked === OPEN_SLOT ? `open a slot in the hold, then build another ${what} from the build menu` : `build another ${what} from the build menu`;
+  const step = !b ? `build the ${name}` : tier ? `another ${what} opens at ${name} Tier ${tier}` : blocked === OPEN_SLOT ? `open a slot in the hold, then build another ${what} from the build menu` : `build another ${what} from the build menu`;
   return kind === 'room' ? `No free Dormitory bed: ${step}; or dismiss a merc (its card) to hire.` : `No free cell: ${step}; or sell a thrall (Market) or send one back to the pens (Pens).`; // D-0857: a thrall comes only from the Warden breaking a captive
 }
 
@@ -332,8 +332,8 @@ function buildChoices(s: GameState, only?: string): Choice[] {
  *  room node stays the building's tree data (its copies, nodeCost, nodeState) but no upgrade screen lists it. */
 export const ROOM_NODE = 'room';
 export const HOUSING_NAMES: readonly string[] = ['Dormitory', PRISON];
-/** The room buy in words, both UIs: "build another room at the Dormitory (+4 beds)". */
-export const roomBuyText = (b: BuildingState, n: NodeDef): string => `build ${placeBuyName(b.name, n.id)} at the ${b.name} (+${P.base.housing.beds} ${bedWord(b.name)})`;
+/** The room buy in words, both UIs: "build another Dormitory (+4 beds)" (D-1103 point 936). */
+export const roomBuyText = (b: BuildingState, n: NodeDef): string => `build ${placeBuyName(b.name, n.id)} (+${P.base.housing.beds} ${bedWord(b.name)})`;
 function roomChoices(s: GameState): Choice[] {
   return HOUSING_NAMES.flatMap(name => {
     const b = s.base.buildings[name], n = treeOf(name).find(x => x.id === ROOM_NODE);

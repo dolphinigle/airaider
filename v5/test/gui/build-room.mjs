@@ -1,6 +1,6 @@
 // GUI check, D-1103 point 930 (the designer: "it should be built from the build menu not upgrade / researhc menu"): another Dormitory
 // room from the build menu. The save from `npx tsx test/gui/build-room-save.ts <dir>`: seed 7's opening with the Library built, the
-// ground lot 4,0 and the dug room 1,-1 open. At 1920 x 1080: the build menu's Dormitory (built) offers "Another room" at the engine's
+// ground lot 4,0 and the dug room 1,-1 open. At 1920 x 1080: the build menu's Dormitory (built) offers "Another Dormitory (+4 beds)" at the engine's
 // price; a press builds it into the first open slot (4,0, 4 more beds); the Dormitory's own upgrade screen no longer lists a room; in
 // Build mode "+ Build here" on 1,-1 puts the next room in that slot. Screenshots for a cheap vision read.
 //   AI_PROXY_PORT=3299 npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/build-room.mjs --dir <dir> [--out <dir>] [--url http://localhost:$AIRAIDER_TEST_PORT/]
@@ -47,10 +47,10 @@ await page.locator('[data-testid="build"]').waitFor();
 await page.locator('[data-testid="built-Dormitory"]').click();
 const bar = page.locator('[data-testid="build-picked"]');
 const barText = await bar.innerText();
-check(/Built/.test(barText) && /Another room/.test(barText), `the Dormitory's bar: built, with an Another room button (${barText.replace(/\s+/g, ' ').slice(0, 160)})`);
-check(/🪙\s*12\b|\b12\b/.test(barText), 'its price is the first room\'s quarter (12 gold)');
+check(/Built/.test(barText) && /Another Dormitory/.test(barText), `the Dormitory's bar: built, with an Another Dormitory button (${barText.replace(/\s+/g, ' ').slice(0, 160)})`);
+check(/🪙\s*12\b|\b12\b/.test(barText), 'its price is the designer\'s first, 12 gold');
 await shot('menu-dorm');
-await bar.locator('button:has-text("Another room")').first().click();
+await bar.locator('button:has-text("Another Dormitory")').first().click();
 await page.waitForTimeout(500);
 sv = await save();
 check(sv.base.buildings.Dormitory.rooms.length === beds0 + 4 && sv.base.hold.slots['4,0'] === 'Dormitory', `another room: 4 more beds in the first open slot 4,0 (${sv.base.buildings.Dormitory.rooms.length} beds, 4,0 = ${sv.base.hold.slots['4,0']})`);
@@ -61,11 +61,11 @@ await page.locator('[data-testid="build-open"]').click();
 await page.locator('[data-testid="build"]').waitFor();
 await page.locator('[data-testid="built-Dormitory"]').click();
 const bar2 = await bar.innerText();
-check(/Another room/.test(bar2) && /316/.test(bar2), `the next room's price rises (316 gold): ${bar2.replace(/\s+/g, ' ').slice(0, 160)}`);
+check(/Another Dormitory/.test(bar2) && /🪙\s*50\s+2\.5/.test(bar2), `the next room costs the designer's 50 gold and 2.5 wood (point 937): ${bar2.replace(/\s+/g, ' ').slice(0, 160)}`);
 await page.locator('[data-testid="bm-open"]').click();
 await page.waitForTimeout(500);
 const up = await page.locator('section.screen').first().innerText();
-check(/Dormitory/.test(up) && !/Another room/i.test(up), `the Dormitory's upgrade screen lists no "Another room" (its room lines: ${up.split('\n').filter(l => /room/i.test(l)).join(' / ') || 'none'})`);
+check(/Dormitory/.test(up) && !/Another (room|Dormitory)/i.test(up), `the Dormitory's upgrade screen lists no "Another Dormitory" (its room lines: ${up.split('\n').filter(l => /room/i.test(l)).join(' / ') || 'none'})`);
 await shot('upgrades');
 await page.locator('.shead button:has-text("←")').first().click().catch(() => {});
 await page.waitForSelector('[data-testid="hold"] .hroom');
@@ -76,7 +76,7 @@ await page.locator('[data-empty="1,-1"]').click();
 await page.locator('[data-testid="build"]').waitFor();
 await page.locator('[data-testid="built-Dormitory"]').click();
 await shot('here');
-await bar.locator('button:has-text("Another room")').first().click();
+await bar.locator('button:has-text("Another Dormitory")').first().click();
 await page.waitForTimeout(600);
 sv = await save();
 check(sv.base.hold.slots['1,-1'] === 'Dormitory' && sv.base.buildings.Dormitory.rooms.length === beds0 + 8, `the room stands in the chosen slot 1,-1 (${sv.base.hold.slots['1,-1']}, ${sv.base.buildings.Dormitory.rooms.length} beds)`);

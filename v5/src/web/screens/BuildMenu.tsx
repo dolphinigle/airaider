@@ -6,7 +6,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { Choice } from '../../engine/types';
 import { BUILDINGS, DREADS, JOBS } from '../../engine/data';
 import { GoodIcon } from '../GoodIcon';
-import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, needName, nodeRecipes, placeWhy, recipeText, buildMenu, type BuildCard, type BuildSector, type Cell, namesOf } from '../../engine/index';
+import { NEED_GLYPH, NEED_OF, P, bedWord, RESOURCE_GLYPH, needName, nodeRecipes, placeWhy, recipeText, buildMenu, type BuildCard, type BuildSector, type Cell, namesOf } from '../../engine/index';
 import { buildingImg, byId, findChoice } from '../look';
 import { Chip, Cost, Modal, tip, useNarrow } from '../kit';
 import { ChoiceBtn } from '../ui';
@@ -30,7 +30,7 @@ function effectChip(name: string): ReactNode {
 }
 
 /** D-1103 point 930: the build menu's button for a standing Dormitory's (Prison's) next room. */
-const roomWord = (name: string): string => (name === 'Dormitory' ? 'Another room' : 'Another cell block');
+const roomWord = (name: string): string => `Another ${name} (+${P.base.housing.beds} ${bedWord(name)})`; // D-1103 point 936
 const cap = (t: string): string => t.charAt(0).toUpperCase() + t.slice(1);
 
 /** A building's picture at its first step, grey until built (its glyph while the art is missing). */

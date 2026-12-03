@@ -90,7 +90,7 @@ function lookLines(s: GameState, n: RNode, t: RTree): string[] {
 /** D-1192: the build menu on the Base screen, one line a lane: each building to build with its one purchase (◆ and the build) and
  *  its id, or what it lacks; the ones still behind a parent; and every building's own upgrade screen's door (rs<n>). */
 export function buildMenuLines(s: GameState): string[] {
-  const out = ['BUILD MENU, a tree from the centre (one purchase pays its ◆ and its build · do <bd id> builds; a standing Dormitory or Prison\'s bd id builds another room · do <rs id> opens a building\'s upgrades, built or not)'];
+  const out = ['BUILD MENU, a tree from the centre (one purchase pays its ◆ and its build · do <bd id> builds; a standing Dormitory or Prison\'s bd id builds another one (+4 beds or cells) · do <rs id> opens a building\'s upgrades, built or not)'];
   for (const x of buildMenu(s)) {
     out.push(`  ${x.icon} ${x.label.toUpperCase()}`);
     // D-1103 point 797: each building under the one it needs (the Kitchen behind the Farm), in tree order

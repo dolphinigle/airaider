@@ -170,7 +170,7 @@ function buildTree(name: string): NodeDef[] {
   const housingNodes = (): NodeDef[] => {
     const { band } = P.base.housing, copyTiers: number[] = [];
     for (let n = 2; n <= band * 4; n++) copyTiers.push(Math.ceil(n / band));
-    return [{ id: 'room', label: name === 'Dormitory' ? 'Another room' : 'Another cell block', kind: 'room', tier: copyTiers[0] ?? 1, parent: 'b', max: null, copyTiers }];
+    return [{ id: 'room', label: `Another ${name}`, kind: 'room', tier: copyTiers[0] ?? 1, parent: 'b', max: null, copyTiers }];
   };
   const housingSpecial = (u: { kind: string; name: string }): boolean => isHousing(name) && u.kind === 'special' && /^(Rooms|Cells) up to \d+$/.test(u.name);
   if (isHousing(name) && !hasEff(name)) {
@@ -431,7 +431,7 @@ export const isPlaceNode = (building: string, id: string): boolean => {
 export function placeBuyName(building: string, id: string): string {
   const n = treeOf(building).find(x => x.id === id);
   if (!n) return id;
-  if (n.kind === 'room') return building === 'Dormitory' ? 'another room' : 'another cell block';
+  if (n.kind === 'room') return `another ${building}`; // D-1103 point 936: "Another Dormitory (+4 beds)", not "another room"
   if (n.id === PLACE_NODE) return `the ${placeName(building)}`;
   return `a ${JOBS[building]?.[n.job ?? 0]?.name ?? 'Worker'} place`;
 }

@@ -374,8 +374,9 @@ export const P = {
     // T4 48. Claude's numbers (4 beds, a band of 3 slots); was dormRooms and cells [3, 10, 20, 30, 40] (D-1161: rooms at build, then the
     // bands of ten). `gold`: D-1103 point 933, the designer's prices of the slots bought, in order, the last for every further one ("ok make
     // it like: 12, 100, 200, 400, 800, 1600, 10k, 20k each after"; were cost.room x price 4, the first Dormitory one x 0.25 (point 929), and
-    // past the top tier's 48 beds x2 a slot (D-0809 point 3, gone)); a slot's materials keep cost.room's share of its price
-    housing: { beds: 4, band: 3, gold: [12, 100, 200, 400, 800, 1600, 10000, 20000] },
+    // past the top tier's 48 beds x2 a slot (D-0809 point 3, gone)); a slot's materials keep cost.room's share of its price. Point 937, the
+    // designer: "second dormitory upgrade should be discounted by 50%. so 50 gold and 2.5 wood": the second slot bought 50 (was 100)
+    housing: { beds: 4, band: 3, gold: [12, 50, 200, 400, 800, 1600, 10000, 20000] },
     relicModByStar: [0.028, 0.063, 0.111, 0.174, 0.25], // balance-numbers.md "effectiveness": a relic's share by star (1 to 5★), on the unit holding it (D-1179: no building holds one): the quadratic through the anchors' relics' share / relics (D-1046); was [0.047, 0.101, 0.179, 0.279, 0.402]
   },
 

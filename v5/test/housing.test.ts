@@ -43,7 +43,7 @@ describe('housing slots (D-1200)', () => {
     run(s, { t: 'build', building: 'Library' }); // takes 3,0
     expect(blocked(s)).toBeNull();
     const ev = run(s, { t: 'buy', building: 'Dormitory', node: 'room' }); // takes 4,0
-    expect(ev.find(e => e.t === 'upgraded')?.text).toContain('Another room (+4 beds)');
+    expect(ev.find(e => e.t === 'upgraded')?.text).toContain('Another Dormitory (+4 beds)');
     expect(dorm(s).rooms).toHaveLength(2 * H.beds);
     expect(slotOf(s, 'Dormitory')).toEqual([{ col: 0, floor: 0 }, { col: 4, floor: 0 }]);
     expect(blocked(s)).toBe(OPEN_SLOT);
@@ -56,9 +56,9 @@ describe('housing slots (D-1200)', () => {
 
   it('room k costs the designer\'s gold k (point 933); slot 4 needs T2 (bands of 3 slots); the cap is beds x band x tier', () => {
     const R = P.base.cost.room!;
-    // D-1103 point 933 (the designer: "12, 100, 200, 400, 800, 1600, 10k, 20k each after"): the Dormitory and the Prison alike
-    for (const name of ['Dormitory', 'Prison']) expect([0, 1, 2, 3, 4, 5, 6, 7, 8, 11].map(k => nodeCost(name, room, k).gold)).toEqual([12, 100, 200, 400, 800, 1600, 10000, 20000, 20000, 20000]);
-    expect(nodeCost('Dormitory', room, 1).wp).toBeCloseTo(100 * R[1]![0] / R[1]![1]); // the materials keep cost.room's share of the price
+    // D-1103 point 933 (the designer: "12, 100, 200, 400, 800, 1600, 10k, 20k each after"; point 937: the second at half, 50): the Dormitory and the Prison alike
+    for (const name of ['Dormitory', 'Prison']) expect([0, 1, 2, 3, 4, 5, 6, 7, 8, 11].map(k => nodeCost(name, room, k).gold)).toEqual([12, 50, 200, 400, 800, 1600, 10000, 20000, 20000, 20000]);
+    expect(nodeCost('Dormitory', room, 1).wp).toBeCloseTo(50 * R[1]![0] / R[1]![1]); // the materials keep cost.room's share of the price
     expect(nodeCost('Dormitory', room, 1).materials).toEqual(nodeCost('Dormitory', room, 0).materials); // its tier's TX materials (both T1)
     const s = rich();
     run(s, { t: 'build', building: 'Library' });
@@ -68,7 +68,7 @@ describe('housing slots (D-1200)', () => {
     run(s, { t: 'buy', building: 'Dormitory', node: 'room' }); // slot 3, the T1 band full
     expect(dorm(s).rooms).toHaveLength(housingCap(s, 'Dormitory'));
     expect(blocked(s)).toBe('opens at T2');
-    expect(housingFull(s, 'room')).toContain('the next room opens at Dormitory Tier 2');
+    expect(housingFull(s, 'room')).toContain('another Dormitory opens at Dormitory Tier 2');
     run(s, { t: 'buy', building: 'Dormitory', node: 't2' });
     expect(housingCap(s, 'Dormitory')).toBe(2 * H.beds * H.band);
     expect(blocked(s)).toBeNull();
@@ -83,9 +83,9 @@ describe('housing slots (D-1200)', () => {
     s = step(s, choices(s).find(c => c.cmd.t === 'hire')!.cmd).state;
     expect(freeRooms(s)).toBe(0);
     expect(choices(s).some(c => c.cmd.t === 'hire')).toBe(false);
-    expect(joinBlock(s, 'merc')).toBe('No free Dormitory bed: build another room from the build menu; or dismiss a merc (its card) to hire.');
+    expect(joinBlock(s, 'merc')).toBe('No free Dormitory bed: build another Dormitory from the build menu; or dismiss a merc (its card) to hire.');
     s.base.hold.slots['3,0'] = 'Work Yard'; s.base.hold.slots['4,0'] = 'War Room'; // no open slot
-    expect(joinBlock(s, 'merc')).toContain('open a slot in the hold, then build another room from the build menu');
+    expect(joinBlock(s, 'merc')).toContain('open a slot in the hold, then build another Dormitory from the build menu');
   });
 
   // D-1103 point 930 (the designer: "it should be built from the build menu not upgrade / researhc menu")
@@ -96,9 +96,9 @@ describe('housing slots (D-1200)', () => {
     const c = choices(s).find(x => x.cmd.t === 'buy' && x.cmd.building === 'Dormitory' && x.cmd.node === 'room')!;
     expect(c.id).toBe(buildId('Dormitory'));
     expect(c.group).toBe('build');
-    expect(c.label).toMatch(/^Build another room at the Dormitory \(\+4 beds\) \(/);
+    expect(c.label).toMatch(/^Build another Dormitory \(\+4 beds\) \(/);
     const card = buildMenu(s).flatMap(x => x.cards).find(x => x.building === 'Dormitory')!;
-    expect(card).toMatchObject({ built: true, room: 'build another room at the Dormitory (+4 beds)', state: 'ready', choice: c.id });
+    expect(card).toMatchObject({ built: true, room: 'build another Dormitory (+4 beds)', state: 'ready', choice: c.id });
     const up = { ...s, screen: { name: 'research' as const, id: 'Dormitory', from: 'base' as const } };
     expect(choices(up).some(x => x.cmd.t === 'buy' && x.cmd.node === 'room')).toBe(false);
     expect(treeNodes(buildingTree(up, 'Dormitory')).some(n => n.key === 'room')).toBe(false);

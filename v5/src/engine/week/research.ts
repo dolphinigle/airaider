@@ -308,7 +308,7 @@ function nodeName(name: string, n: NodeDef): string {
   const nm = namesOf(name);
   if (n.kind === 'tier') return stepName(name, n.tier);
   if (n.kind === 'slot') return JOBS[name]!.length > 1 ? `${JOBS[name]![n.job!]!.name} place` : 'Extra place';
-  if (n.kind === 'room') return name === 'Dormitory' ? 'Another room' : 'Another cell block';
+  if (n.kind === 'room') return `Another ${name}`;
   return nm.items?.[n.id] ?? nm.items?.[n.label] ?? cap(n.label);
 }
 const nodeIcon = (name: string, n: NodeDef): string => {
@@ -450,7 +450,7 @@ export function buildBuy(s: GameState, name: string): Pick<RNode, 'state' | 'cos
   };
 }
 /** D-1103 point 930 (the designer: "it should be built from the build menu not upgrade / researhc menu"): a standing Dormitory's
- *  (Prison's) next room as the build menu shows it, the way buildBuy shows a build: its label ("build another room at the Dormitory
+ *  (Prison's) next room as the build menu shows it, the way buildBuy shows a build: its label ("build another Dormitory
  *  (+4 beds)"), state, chips, its choice (the building's build id) while it can be bought, its gate or what it lacks, and the stall's
  *  buy-and-build. null: not a standing housing building. */
 export function roomBuy(s: GameState, name: string): (Pick<RNode, 'state' | 'cost' | 'chips' | 'choice' | 'gate' | 'why' | 'topUp'> & { label: string }) | null {
@@ -662,7 +662,7 @@ export interface BuildCard extends Pick<RNode, 'state' | 'chips' | 'choice' | 'g
   line: string;              // what it opens, makes or serves (built: its key number in words)
   ready: number;             // its upgrades that can be bought now (built)
   door: string;              // the choice id of its own upgrade screen (rs<n>)
-  room?: string;             // D-1103 point 930: a standing Dormitory or Prison: what its buy builds ("build another room at the Dormitory (+4 beds)"); the state, chips and choice are that buy's
+  room?: string;             // D-1103 point 930: a standing Dormitory or Prison: what its buy builds ("build another Dormitory (+4 beds)"); the state, chips and choice are that buy's
 }
 /** A sector of the build tree: one specialisation with its own name, icon and colour key (D-1103 point 797: "each area with tis own
  *  specializtion, e.g., "thralls", "rpestige""), its cards in tree order (each parent before its children, depth first). */

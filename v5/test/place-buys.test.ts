@@ -40,7 +40,7 @@ describe('place buys on the building itself', () => {
     const st = nodeState(s, s.base.buildings.Dormitory!, room), c = buyOf(choices(on(s, 'base')), 'Dormitory', room.id)!;
     expect(c.preview).toMatchObject({ gold: st.cost.gold, prestige: st.cost.prestige });
     const text = renderScreen(s, textChoices(s));
-    expect(text).toContain(`Next: build another room at the Dormitory (+4 beds): `);
+    expect(text).toContain(`Next: build another Dormitory (+4 beds): `);
     expect(text).toContain(`🪙 ${st.cost.gold}`);
     expect(text).toContain(`do ${c.id})`);
     const rooms = s.base.buildings.Dormitory!.rooms.length, after = step(on(s, 'base'), c.cmd).state;
