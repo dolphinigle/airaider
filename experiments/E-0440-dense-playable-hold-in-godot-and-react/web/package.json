@@ -1,0 +1,7 @@
+{
+  "name": "e0440-hold-web",
+  "private": true,
+  "version": "0.0.0",
+  "description": "E-0440 disposable dense hold mock: Electron 36 + React 19 + PixiJS 8 (deps borrowed from E-0438/web/node_modules)",
+  "main": "electron/main.cjs"
+}
