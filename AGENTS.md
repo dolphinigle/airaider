@@ -2,7 +2,7 @@
 
 Shared working rules for coding agents in this repo. `CLAUDE.md` points here so Claude Code follows the same rules. **New here? Read `docs/NOW.md`, `docs/vision.md`, and `docs/README.md`.**
 
-> **v6 is the production game.** Write v6 from scratch for the Steam release, starting with the mid-game vertical slice. The prototype shortcuts below apply to v5 work. See the [v6 architecture proposal](docs/decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md).
+> **v6 is the production game.** Write v6 from scratch for the Steam release, starting with the mid-game vertical slice. The prototype shortcuts below apply to v5 work. See the [v6 architecture decision](docs/decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md).
 
 > **v5 PROTOTYPE: build the core game only (designer, 2026-11-10: "rmb we are PROTOTYPING so we want the core game"; "u seem to forget that often").** Before adding anything ask: is it the core loop (base, quests, Prestige, Morale, the opening and the pressure to keep playing)? If not, cut it or leave it. Prefer changing one number to adding a rule, a rule to adding a system, and deleting to either. No polish, no chores for the player, no systems for later, no migrations, no new screens for edge cases. The smallest change that works; fun first. Agents: put this at the top of every v5 brief.
 

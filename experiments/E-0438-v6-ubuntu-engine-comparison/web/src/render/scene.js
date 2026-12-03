@@ -35,6 +35,7 @@ export class FightScene {
     this.world = new Container({ label: 'world' });
     this.world.filterArea = full;
     this.bloom = new AdvancedBloomFilter({ threshold: 0.6, bloomScale: 1.15, brightness: 1.0, blur: 7, quality: 5 });
+    this.bloom.resolution = app.renderer.resolution;
     this.world.filters = [this.bloom];
     app.stage.addChild(this.world);
 
@@ -61,6 +62,7 @@ export class FightScene {
     this.hazeSprite.anchor.set(0.5, 0.7);
     this.floor.addChild(this.hazeSprite);
     this.haze = new DisplacementFilter({ sprite: this.hazeSprite, scale: 0 });
+    this.haze.resolution = app.renderer.resolution;
     this.haze.enabled = false;
     this.bgLayer.filters = [this.haze];
 
@@ -77,10 +79,11 @@ export class FightScene {
     this.orc = new Actor('orc', oc, art.orc, art.anchors.orc);
     this.brann.face(oc.x); this.orc.face(bc.x);
     for (const a of [this.brann, this.orc]) {
-      a.flash = new ColorMatrixFilter(); a.flash.enabled = false;
+      a.flash = new ColorMatrixFilter(); a.flash.resolution = app.renderer.resolution; a.flash.enabled = false;
       a.sprite.filters = [a.flash];
     }
     this.aura = new GlowFilter({ distance: 14, outerStrength: 0, innerStrength: 0, color: 0xb060ff, quality: 0.25 });
+    this.aura.resolution = app.renderer.resolution;
     this.aura.enabled = false;
     this.orc.sprite.filters = [this.aura, this.orc.flash];
     this.actorLayer.addChild(this.brann.sprite, this.orc.sprite);

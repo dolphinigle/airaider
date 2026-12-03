@@ -1,25 +1,25 @@
 ---
 id: D-1230
 title: v6 production architecture and the Ubuntu renderer choice
-status: proposed          # proposed | accepted | rejected | superseded
+status: accepted
 date: 2026-12-03
 decided-by: codex      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # e.g. [D-0003]: replaces it whole (set its status: superseded and superseded-by)
 amends: []                # e.g. [D-0003]: changes part of it; the index shows "amended by" on it, its own file is never edited
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
-evidence: []              # experiments behind it, e.g. [E-0002]
+evidence: [E-0438]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---
 
 # Airaider v6 · Production architecture
 
-**Naming settled by the designer, 2026-12-03. Architecture proposed by Codex for FT-068.** v5 is the final prototype. v6 is the game intended to ship on Steam. Production work starts with the mid-game vertical slice in the [Final Game Blueprint](../design/final-game.artifact.html).
+**Naming settled by the designer, 2026-12-03. Engineering decision by Codex for FT-068 and FT-031.** v5 is the final prototype. v6 is the game intended to ship on Steam. Production work starts with the mid-game vertical slice in the [Final Game Blueprint](../design/final-game.artifact.html).
 
 > starting from v6, the design is NO LONGER for prototype but should be for the main game.
 
 > reuse is out of question though, we're going to code from scratch.
 
-v6 gets a fresh implementation in either stack. v5 supplies design decisions, content specifications and examples of how a week plays.
+v6 gets a fresh implementation. v5 supplies design decisions, content specifications and examples of how a week plays.
 
 ## Where a turn runs
 
@@ -33,7 +33,7 @@ v6 gets a fresh implementation in either stack. v5 supplies design decisions, co
 | AI service | Steam authentication and purchases, credit ledger, moderation, private prompts, provider calls and generation jobs | Our hosted service and its workers |
 | Content build and art tools | Compile scenarios and balance tables, generate or import assets, validate and package release content | Author machine or build runner. The live art worker imports the same art recipe |
 
-**Concrete example.** Assign a merc to the hunting grounds, then send that merc on a quest. The hold's production preview and the CLI both ask the simulation how much work the remaining crew can do. On End week the simulation applies the accepted weekly order, resolves the squad and produces one record of production, injuries and rewards. The session commits the result and the presentation record together. The player can watch, skip or close the game during the fight. Reopening can show the recorded result without paying the reward twice. This is the first interaction I would implement. It crosses home, quest, combat, economy, presentation and saving in one week. [Weekly rules](../design/loop.md)
+**Concrete example.** Assign a merc to the hunting grounds, then send that merc on a quest. The hold's production preview and the CLI both ask the simulation how much work the remaining crew can do. On End week the simulation applies the accepted weekly order, resolves the squad and produces one record of production, injuries and rewards. The session commits the result and the presentation record together. The player can watch, skip or close the game during the fight. Reopening can show the recorded result without paying the reward twice. Implement this interaction in the first production slice. It crosses home, quest, combat, economy, presentation and saving in one week. [Weekly rules](../design/loop.md)
 
 ## Rules, content and the local interface
 
@@ -51,7 +51,7 @@ The game sends the minimum typed facts for a call, plus a contract version and a
 
 ## Where scripts belong
 
-Keep v6 together in this repo. These are proposed source locations under `v6/`. Each release packages only the parts it executes.
+Keep v6 together in this repo. Use these source locations under `v6/`. Each release packages only the parts it executes.
 
 | Location | Responsibility and delivery |
 |---|---|
@@ -70,19 +70,21 @@ From the first public build, a save slot carries its schema version, simulation 
 
 Keep released content manifests and migration fixtures. An update either opens the pinned compatible ruleset or migrates a copy of the slot and its content IDs, validates the result, then promotes it. If the required content is unavailable, preserve the slot and identify the missing pack. Save versions, network contract versions and art recipe versions advance independently. A server deployment must pass contract fixtures for supported released clients. A game update must load representative public saves, including one with custom art, offline.
 
-## Stack recommendation and first milestone
+## Engine decision and first milestone
 
-**Build one vertical slice. Start with Godot 4 .NET**, with the simulation and session in a plain C# library shared by the game and CLI. Write the v6 rules, screens, tests and tools from their specifications. The AI service can use TypeScript and the new art tooling can use Python independently of the desktop choice.
+Use **Godot 4 .NET for the Steam client and a plain C# library for the simulation and session**. The CLI references those libraries directly. Use TypeScript for the remote AI service, with language-neutral contracts across the network. Begin the production client separately from the two disposable trial projects.
 
-Godot's case is recurring production work. A designer can place a merc in a painted room, adjust an attack's timing and preview lighting and particles in the same editor. The web stack's case is the management UI. React and CSS are a good fit for the hold's jobs, rosters, quest cards, tooltips and keyboard navigation. PixiJS drew the approved battle look in E-0397. That trial lagged on the designer's PC, and its separate headless measurement does not predict how either packaged game performs there. [Battle trial E-0397](../../experiments/E-0397-particles-and-trails-at-shipped-quality-a-webgl-mock-on-the-/README.md) · [Godot 2D tools](https://docs.godotengine.org/en/stable/tutorials/2d/introduction_to_2d.html) · [PixiJS rendering](https://pixijs.com/8.x/guides/components/renderers)
+The designer requested both implementations before committing to the engine, verbatim: “ok i think you can decide which one is better by just coding them. go ahead and try to code both version, with all the effects in so you know the advantage. it WILL GET DISCARDED so just code attempt it. once both done running etc and you have a conclusion which one is more suitable let me know. do know this pc is on ubuntu.”
 
-**First slice work.** In a packaged Godot build, play a recorded busy fight with the approved effects and full-resolution art on the designer's integrated graphics. Build one jobs interaction end to end: assign a merc, inspect the change in production and navigate back by keyboard. These cover the two risks while the implementation is small. If the fight is smooth and the interaction reads and feels right, expand that build into the slice. If profiling or a concrete UI problem puts the choice in doubt, reproduce only the troublesome scene or interaction in a fresh PixiJS/React desktop build under the same conditions. Choose the engine before expanding to the full week. Duplicating weekly settlement, saves and AI integration would give little evidence about either renderer.
+E-0438 ran both stacks on the same Ubuntu GTX 1070. Both reached the same report and rendered the eight attacks. At native 1080p on High, Godot averaged 59.92 FPS on both runs and PixiJS averaged 58.18–58.41 FPS. Both reached the 60 Hz display ceiling at 720p. In Godot the engine updates particle motion and animation from emitter materials. The PixiJS implementation needed a particle pool and JavaScript updates, but its supplied bloom and displacement filters simplified compositing. React was a natural fit for the jobs screen. Godot's controls also handled assignment, previews, keyboard input and fullscreen. In a separate Full HD fight, median process memory was 247 MiB in Godot and 412 MiB in Electron. Godot's self-contained .NET export was about 143 MiB before the common art. Electron's unpacked runtime alone was about 279 MiB.
+
+For a game that will author many fights and animated rooms, the native particle tooling and smaller distribution justify Godot. This choice assumes desktop Steam as the target. Integrated graphics and a densely populated hold remain separate performance checks for the production slice. The two renderers have different bloom and particle implementations, and the measurements describe these builds on this driver. [Trial, frame times and paired screenshots](../../experiments/E-0438-v6-ubuntu-engine-comparison/README.md)
 
 Start from the blueprint's prepared tier 2–3 company. Ship one week through the hold, quest board, fight, homecoming and report in both interfaces. Use shipped content and a recorded AI response first. Four checks determine whether to expand that slice:
 
 1. The same input transcript in desktop and CLI gives matching state and gameplay-event hashes after every accepted command. The whole week plays with the network disconnected.
 2. Quit during fight playback, reload the slot and finish the report. Wages, injuries and rewards agree with uninterrupted play. Deliver a stale AI answer after reveal and confirm that the board and odds stay fixed.
 3. Import one studio merc and complete one redraw using the same recipe and manifest. Interrupt the download, retry, and confirm one usable installation and one player charge against a test ledger.
-4. Run the approved busy battle on the designer's integrated graphics, using its full-resolution art, effects anchors and graphics settings. Review frame times and legibility. Record the result against the early Godot check as the slice gains content.
+4. Run the approved busy battle on integrated graphics, using its full-resolution art, effects anchors and graphics settings. Review frame times and legibility. Record the result against the early Godot check as the slice gains content.
 
-The naming and production scope are the designer's ruling. The package boundaries and stack are engineering recommendations. FT-031's renderer check and D-1227's Cloud Run worker trial are still open.
+The designer settled the naming and production scope. Codex chose the stack. D-1227's Cloud Run worker trial remains a separate deployment check.

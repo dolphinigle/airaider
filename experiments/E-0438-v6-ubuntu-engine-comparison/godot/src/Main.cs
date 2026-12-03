@@ -38,6 +38,8 @@ public partial class Main : Node
     readonly Dictionary<string, int> measuredBeatPlays = new();
     double fpsAcc; int fpsFrames;
 
+    Vector2I capturedPixels;
+    readonly bool fullHd = OS.GetEnvironment("TRIAL_HD") == "1";
     public override void _Ready()
     {
         trialOut = OS.GetEnvironment("TRIAL_OUT");
@@ -49,8 +51,12 @@ public partial class Main : Node
         DisplayServer.WindowSetVsyncMode(DisplayServer.VSyncMode.Enabled);
         if (trial)
         {
-            DisplayServer.WindowSetMode(DisplayServer.WindowMode.Windowed);
-            DisplayServer.WindowSetSize(new Vector2I(1280, 720));
+            if (fullHd) DisplayServer.WindowSetMode(DisplayServer.WindowMode.Fullscreen);
+            else
+            {
+                DisplayServer.WindowSetMode(DisplayServer.WindowMode.Windowed);
+                DisplayServer.WindowSetSize(new Vector2I(1280, 720));
+            }
             stillsDir = Path.Combine(Path.GetDirectoryName(trialOut) ?? ".", Path.GetFileNameWithoutExtension(trialOut) + "-stills");
             Directory.CreateDirectory(stillsDir);
         }
@@ -96,27 +102,29 @@ public partial class Main : Node
 
     void BuildPipeline()
     {
-        // The scene renders into a fixed 1280x720 SubViewport whatever the window size.
-        sceneVp = Vp(assets.Width, assets.Height);
+        // Compose in 1280x720 logical units and rasterize at the selected physical resolution.
+        float density = fullHd ? 1.5f : 1f;
+        int width = (int)(assets.Width * density), height = (int)(assets.Height * density);
+        sceneVp = Vp(width, height);
         battle = new Battle();
         sceneVp.AddChild(battle);
-        battle.Setup(assets, quality);
+        battle.Setup(assets, quality, density);
 
         // Bloom: bright pass at 1/2, two separable blur levels at 1/4 and 1/8.
         // Each pass's SubViewport is nested inside the next one so it renders first.
-        var bright = Vp(assets.Width / 2, assets.Height / 2);
+        var bright = Vp(width / 2, height / 2);
         bright.AddChild(sceneVp);
         bright.AddChild(Pass(sceneVp.GetTexture(), "bright.gdshader"));
-        var h1 = Vp(assets.Width / 4, assets.Height / 4);
+        var h1 = Vp(width / 4, height / 4);
         h1.AddChild(bright);
         h1.AddChild(Pass(bright.GetTexture(), "blur.gdshader", ("dir", new Vector2(1, 0)), ("spread", 1.2f)));
-        var v1 = Vp(assets.Width / 4, assets.Height / 4);
+        var v1 = Vp(width / 4, height / 4);
         v1.AddChild(h1);
         v1.AddChild(Pass(h1.GetTexture(), "blur.gdshader", ("dir", new Vector2(0, 1)), ("spread", 1.2f)));
-        var h2 = Vp(assets.Width / 8, assets.Height / 8);
+        var h2 = Vp(width / 8, height / 8);
         h2.AddChild(v1);
         h2.AddChild(Pass(v1.GetTexture(), "blur.gdshader", ("dir", new Vector2(1, 0)), ("spread", 1.6f)));
-        var v2 = Vp(assets.Width / 8, assets.Height / 8);
+        var v2 = Vp(width / 8, height / 8);
         v2.AddChild(h2);
         v2.AddChild(Pass(h2.GetTexture(), "blur.gdshader", ("dir", new Vector2(0, 1)), ("spread", 1.6f)));
         AddChild(v2);
@@ -352,6 +360,7 @@ public partial class Main : Node
         if (!trial || DisplayServer.GetName() == "headless") return;
         var img = GetViewport().GetTexture()?.GetImage();
         if (img == null || img.IsEmpty()) return; // headless/dummy renderer
+        capturedPixels = img.GetSize();
         string path = Path.Combine(stillsDir, name + ".png");
         img.SavePng(path);
         stills.Add(path);
@@ -442,7 +451,7 @@ public partial class Main : Node
             {
                 ["window"] = new[] { DisplayServer.WindowGetSize().X, DisplayServer.WindowGetSize().Y },
                 ["scene"] = new[] { sceneVp.Size.X, sceneVp.Size.Y },
-                ["output"] = new[] { (int)GetViewport().GetVisibleRect().Size.X, (int)GetViewport().GetVisibleRect().Size.Y },
+                ["output"] = new[] { capturedPixels.X, capturedPixels.Y },
                 ["fullscreen"] = DisplayServer.WindowGetMode() == DisplayServer.WindowMode.Fullscreen,
                 ["screenRefreshHz"] = DisplayServer.ScreenGetRefreshRate(),
             },

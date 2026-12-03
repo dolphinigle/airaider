@@ -13,7 +13,7 @@ args = parser.parse_args()
 here = Path(__file__).resolve().parent
 out = args.output.resolve()
 out.mkdir(parents=True,exist_ok=False)
-env = {**os.environ,"TRIAL_ASSETS": str(here / "raw/assets"), "TRIAL_QUALITY":"high",
+env = {**os.environ,"TRIAL_ASSETS": str(here / "raw/assets"), "TRIAL_QUALITY":"high", "TRIAL_INPUT":"keyboard",
        "TRIAL_OUT":str(out / "result.json")}
 with (out / "console.txt").open("w") as log:
     command = ["bash",str(here / args.desktop / "run.sh")]

@@ -156,7 +156,7 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; font-size: 13.5px
 <section id="arch">
   <h2><span class="n">3</span>The architecture</h2>
   <p>The resolver applies each scenario to the base pack. The balance checks verify its swaps against the common table derived once from the paper.</p>
-  <p>The <a href="../decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md">v6 production architecture proposal (FT-068)</a> describes where a turn runs, what the Steam game and AI server share, and how player redraws and studio batches use the same recipe.</p>
+  <p>The <a href="../decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md">v6 production architecture decision (FT-068)</a> describes where a turn runs, what the Steam game and AI server share, and how player redraws and studio batches use the same recipe.</p>
   <div class="scroll" role="img" aria-label="Pipeline: content packs, resolver, ruleset, balance derivation, simulation core, views">
     <div class="flow">
       <div class="step"><span class="k">Author</span><b>Content packs</b><span>Base pack, the scenario's patch, the difficulty patch, mods. Plain data files.</span></div>
@@ -221,7 +221,7 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; font-size: 13.5px
   </ul>
 
   <h3>3.8 Engine choice</h3>
-  <p>Still open (FT-031). It must handle the approved battle look:</p>
+  <p>D-1230 selects Godot 4 .NET for the Steam client, with a separate C# simulation library shared by the text UI. The battle renderer must handle the approved look:</p>
   <ul>
     <li>hundreds of GPU particles, additive blending under bloom, ribbon trails, heat haze, glow outlines and colour shaders on sprites;</li>
     <li>data-driven effect anchors;</li>
@@ -229,7 +229,7 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; font-size: 13.5px
     <li>Low, Medium and High graphics settings that run smoothly on integrated graphics;</li>
     <li>full screen.</li>
   </ul>
-  <p>The <a href="../decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md">v6 architecture proposal</a> recommends one vertical slice, starting in Godot. Test a busy battle and a jobs interaction early. A targeted comparison in PixiJS and React is warranted if either exposes an engine limitation.</p>
+  <p>Both disposable builds ran the same week and effects on Ubuntu in <a href="../../experiments/E-0438-v6-ubuntu-engine-comparison/README.md">E-0438</a>. The production vertical slice starts fresh in Godot under the <a href="../decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md">v6 architecture decision</a>. Verify performance on integrated graphics as the slice grows.</p>
 </section>
 
 <section id="scen">
@@ -307,7 +307,7 @@ systems: { captives: on }</pre>
       <tr><td>Body type as a trait</td><td>Open question: should the picture's body type become a trait?</td><td><span class="tag t-final">question</span> FT-008</td></tr>
       <tr><td>Events, relationships, factions</td><td>Designed in v5 and implemented afresh in v6.</td><td><span class="tag t-v5">v5</span> FT-006, 007, 023, 024</td></tr>
       <tr><td colspan="3"><b>Presentation and tech</b></td></tr>
-      <tr><td>Engine choice</td><td>The requirements are listed in 3.8.</td><td><span class="tag t-final">after v5</span> FT-031</td></tr>
+      <tr><td>Engine choice</td><td>Godot 4 .NET, D-1230. Requirements in 3.8.</td><td><span class="tag t-final">v6</span> FT-031</td></tr>
       <tr><td>Full screen, graphics settings</td><td>Full screen on every screen; Low, Medium and High.</td><td><span class="tag t-final">final game</span> FT-029</td></tr>
       <tr><td>Music</td><td>Free libraries or a few AI tracks for testing; a commissioned score for release. About 8 loops: base, travel, battle, boss, Inn, title, win and lose stings.</td><td><span class="tag t-final">final game</span></td></tr>
       <tr><td>Art style for non-splash art</td><td>The designer: the splash art is fine, the rest may want another style.</td><td><span class="tag t-final">question</span></td></tr>

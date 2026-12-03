@@ -15,7 +15,8 @@ const OUT = process.env.TRIAL_OUT ? path.resolve(process.env.TRIAL_OUT) : null;
 // Keep the physical desktop window equal to the Godot trial on fractional-scale desktops.
 if (OUT) app.commandLine.appendSwitch('force-device-scale-factor', '1');
 const QUALITY = ['low', 'medium', 'high'].includes(process.env.TRIAL_QUALITY) ? process.env.TRIAL_QUALITY : (OUT ? 'high' : 'medium');
-const FULLSCREEN = process.env.TRIAL_FULLSCREEN === '1';
+const HD = process.env.TRIAL_HD === '1';
+const FULLSCREEN = HD || process.env.TRIAL_FULLSCREEN === '1';
 
 // Stills sit next to the result file: /x/result.json -> /x/result.fire-axe.png
 function stillPath(name) {
@@ -38,8 +39,8 @@ let win = null;
 
 function createWindow() {
   win = new BrowserWindow({
-    width: 1280,
-    height: 720,
+    width: HD ? 1920 : 1280,
+    height: HD ? 1080 : 720,
     useContentSize: true,
     resizable: false,
     fullscreenable: true,
@@ -70,6 +71,7 @@ ipcMain.on('trial:config', (e) => {
   e.returnValue = {
     mode: OUT ? 'trial' : 'interactive',
     quality: QUALITY,
+    renderScale: HD ? 1.5 : 1,
     outPath: OUT,
     stillsBase: OUT ? OUT.replace(/\.json$/i, '') : null,
     input: process.env.TRIAL_INPUT === 'keyboard' ? 'keyboard' : 'mouse',

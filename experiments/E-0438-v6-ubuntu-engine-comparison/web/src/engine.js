@@ -27,7 +27,7 @@ export async function boot(stageEl) {
 
   const app = new Application();
   await app.init({
-    width: W, height: H, resolution: 1, autoDensity: false, antialias: false,
+    width: W, height: H, resolution: cfg.renderScale || 1, autoDensity: false, antialias: false,
     preference: 'webgl', powerPreference: 'high-performance', backgroundColor: 0x000000,
     autoStart: false, sharedTicker: false, hello: false,
   });

@@ -130,13 +130,14 @@ public partial class Battle : Node2D
     int scorchNext;
     double boltRegenAt;
 
-    public void Setup(Assets assets, string quality)
+    public void Setup(Assets assets, string quality, float pixelDensity)
     {
         A = assets;
         beatSec = A.BeatSeconds;
         rng.Seed = 438;
         Recipes = BuildRecipes();
         BuildScene();
+        cam.Zoom = Vector2.One * pixelDensity;
         SetQuality(quality);
         StopFight();
     }

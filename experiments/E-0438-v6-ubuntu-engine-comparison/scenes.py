@@ -5,7 +5,7 @@ import sys
 godot, web, target = map(Path, sys.argv[1:])
 out = Image.new('RGB',(1440,1302),'#131921')
 pen = ImageDraw.Draw(out)
-pairs = [('Jobs','01-jobs-assigned.png','result.jobs.png'),
+pairs = [('Jobs','00-jobs.png','result.jobs.png'),
          ('Fire axe','beat-2-fire-axe.png','result.fire-axe.png'),
          ('Storm bolt','beat-5-storm-bolt.png','result.storm-bolt.png')]
 for row,(subject,a,b) in enumerate(pairs):

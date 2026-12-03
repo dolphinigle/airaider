@@ -1,0 +1,292 @@
+{
+  "runs": [
+    {
+      "series": "final",
+      "run": "01-godot-high",
+      "frames": 1439,
+      "seconds": 23.98,
+      "fps": 60.0,
+      "p50ms": 16.67,
+      "p95ms": 18.72,
+      "p99ms": 21.7,
+      "over33pct": 0.07,
+      "size": [
+        1280,
+        720
+      ],
+      "gpu": "NV134",
+      "particles": 512,
+      "beatsSeen": 8,
+      "endWeekGoldFood": [
+        25,
+        136,
+        22
+      ]
+    },
+    {
+      "series": "final",
+      "run": "02-web-high",
+      "frames": 1441,
+      "seconds": 23.98,
+      "fps": 60.08,
+      "p50ms": 16.7,
+      "p95ms": 17.7,
+      "p99ms": 19.9,
+      "over33pct": 0.0,
+      "size": [
+        1280,
+        720
+      ],
+      "gpu": "ANGLE (Mesa, NV134, OpenGL 4.3)",
+      "particles": 512,
+      "beatsSeen": 8,
+      "endWeekGoldFood": [
+        25,
+        136,
+        22
+      ]
+    },
+    {
+      "series": "final",
+      "run": "03-web-low",
+      "frames": 1438,
+      "seconds": 23.98,
+      "fps": 59.96,
+      "p50ms": 16.7,
+      "p95ms": 17.5,
+      "p99ms": 18,
+      "over33pct": 0.0,
+      "size": [
+        1280,
+        720
+      ],
+      "gpu": "ANGLE (Mesa, NV134, OpenGL 4.3)",
+      "particles": 128,
+      "beatsSeen": 8,
+      "endWeekGoldFood": [
+        25,
+        136,
+        22
+      ]
+    },
+    {
+      "series": "final",
+      "run": "04-godot-low",
+      "frames": 1439,
+      "seconds": 23.98,
+      "fps": 60.0,
+      "p50ms": 16.68,
+      "p95ms": 17.87,
+      "p99ms": 19.52,
+      "over33pct": 0.0,
+      "size": [
+        1280,
+        720
+      ],
+      "gpu": "NV134",
+      "particles": 128,
+      "beatsSeen": 8,
+      "endWeekGoldFood": [
+        25,
+        136,
+        22
+      ]
+    },
+    {
+      "series": "final",
+      "run": "05-godot-medium",
+      "frames": 1439,
+      "seconds": 23.98,
+      "fps": 60.0,
+      "p50ms": 16.68,
+      "p95ms": 17.82,
+      "p99ms": 19.4,
+      "over33pct": 0.0,
+      "size": [
+        1280,
+        720
+      ],
+      "gpu": "NV134",
+      "particles": 256,
+      "beatsSeen": 8,
+      "endWeekGoldFood": [
+        25,
+        136,
+        22
+      ]
+    },
+    {
+      "series": "final",
+      "run": "06-web-medium",
+      "frames": 1439,
+      "seconds": 23.98,
+      "fps": 60.0,
+      "p50ms": 16.6,
+      "p95ms": 17.5,
+      "p99ms": 17.8,
+      "over33pct": 0.0,
+      "size": [
+        1280,
+        720
+      ],
+      "gpu": "ANGLE (Mesa, NV134, OpenGL 4.3)",
+      "particles": 256,
+      "beatsSeen": 8,
+      "endWeekGoldFood": [
+        25,
+        136,
+        22
+      ]
+    },
+    {
+      "series": "final",
+      "run": "07-web-high",
+      "frames": 1439,
+      "seconds": 23.98,
+      "fps": 60.0,
+      "p50ms": 16.7,
+      "p95ms": 17.5,
+      "p99ms": 17.9,
+      "over33pct": 0.0,
+      "size": [
+        1280,
+        720
+      ],
+      "gpu": "ANGLE (Mesa, NV134, OpenGL 4.3)",
+      "particles": 512,
+      "beatsSeen": 8,
+      "endWeekGoldFood": [
+        25,
+        136,
+        22
+      ]
+    },
+    {
+      "series": "final",
+      "run": "08-godot-high",
+      "frames": 1437,
+      "seconds": 23.97,
+      "fps": 59.96,
+      "p50ms": 16.66,
+      "p95ms": 17.71,
+      "p99ms": 19.63,
+      "over33pct": 0.07,
+      "size": [
+        1280,
+        720
+      ],
+      "gpu": "NV134",
+      "particles": 512,
+      "beatsSeen": 8,
+      "endWeekGoldFood": [
+        25,
+        136,
+        22
+      ]
+    },
+    {
+      "series": "fullhd",
+      "run": "01-godot-high",
+      "frames": 1437,
+      "seconds": 23.98,
+      "fps": 59.92,
+      "p50ms": 16.66,
+      "p95ms": 19.21,
+      "p99ms": 24.2,
+      "over33pct": 0.28,
+      "size": [
+        1920,
+        1080
+      ],
+      "gpu": "NV134",
+      "particles": 512,
+      "beatsSeen": 8,
+      "endWeekGoldFood": [
+        25,
+        136,
+        22
+      ]
+    },
+    {
+      "series": "fullhd",
+      "run": "02-web-high",
+      "frames": 1401,
+      "seconds": 23.98,
+      "fps": 58.41,
+      "p50ms": 16.8,
+      "p95ms": 20,
+      "p99ms": 24.1,
+      "over33pct": 0.36,
+      "size": [
+        1920,
+        1080
+      ],
+      "gpu": "ANGLE (Mesa, NV134, OpenGL 4.3)",
+      "particles": 512,
+      "beatsSeen": 8,
+      "endWeekGoldFood": [
+        25,
+        136,
+        22
+      ]
+    },
+    {
+      "series": "fullhd",
+      "run": "03-web-high",
+      "frames": 1395,
+      "seconds": 23.98,
+      "fps": 58.18,
+      "p50ms": 16.8,
+      "p95ms": 20.9,
+      "p99ms": 27.8,
+      "over33pct": 0.14,
+      "size": [
+        1920,
+        1080
+      ],
+      "gpu": "ANGLE (Mesa, NV134, OpenGL 4.3)",
+      "particles": 512,
+      "beatsSeen": 8,
+      "endWeekGoldFood": [
+        25,
+        136,
+        22
+      ]
+    },
+    {
+      "series": "fullhd",
+      "run": "04-godot-high",
+      "frames": 1437,
+      "seconds": 23.98,
+      "fps": 59.92,
+      "p50ms": 16.67,
+      "p95ms": 18.86,
+      "p99ms": 21.17,
+      "over33pct": 0.07,
+      "size": [
+        1920,
+        1080
+      ],
+      "gpu": "NV134",
+      "particles": 512,
+      "beatsSeen": 8,
+      "endWeekGoldFood": [
+        25,
+        136,
+        22
+      ]
+    }
+  ],
+  "processGroupMemory": {
+    "godot": {
+      "pssMedianMiB": 247.05,
+      "count": 10,
+      "maxUnreadableProcesses": 0
+    },
+    "web": {
+      "pssMedianMiB": 412.35,
+      "count": 10,
+      "maxUnreadableProcesses": 0
+    }
+  }
+}

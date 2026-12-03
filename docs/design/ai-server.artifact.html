@@ -248,7 +248,7 @@ a{color:var(--s1)}
 <li><b>Week 2:</b> redraw jobs (Cloud Tasks, Cloud Storage), the shop on Steam's test purchases, limits and caps, moderation, the Haiku fallback; the Google project, CI and deploys, dashboards and alerts.</li>
 <li><b>Week 3:</b> a load test (k6, stubbed provider, 2,000 simulated players), a restore drill; the game side: the Steam ticket, the 402 and 503 flows, the buy screen; a test purchase end to end; a security review.</li>
 </ol>
-<p class="note">Needed first, outside the code: the Steamworks account and app id ($100), the publisher Web API key, a legal entity, terms and a privacy policy, a Google Cloud billing account, OpenAI at the Grow tier, an Anthropic org. The game side of week 3 waits on the engine choice (FT-031); the server can be done and tested before it.</p>
+<p class="note">Needed first, outside the code: the Steamworks account and app id ($100), the publisher Web API key, a legal entity, terms and a privacy policy, a Google Cloud billing account, OpenAI at the Grow tier, an Anthropic org. The game side targets the Godot .NET client selected in D-1230. The server can be tested independently.</p>
 </div>
 <div>
 <h2>Settled</h2>
@@ -327,6 +327,7 @@ a{color:var(--s1)}
 <section class="band" style="padding-top:0"><div class="wrap two">
 <div>
 <h2>The monorepo</h2>
+<p>The deployed components and private art package follow the <a href="../decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md">v6 architecture decision</a>. The earlier layout sketch follows.</p>
 <pre>airaider/
 ├─ package.json         npm workspaces
 ├─ packages/
@@ -358,7 +359,7 @@ a{color:var(--s1)}
 <li><b>Prompts live only in <code>ai-server/prompts</code></b> and are never shipped to players (FT-064).</li>
 <li><b>The engine never calls AI.</b> AI results come in as data, written ahead and shown once complete (the preload rule, D-0720).</li>
 <li><b>The server keeps the last two API versions working,</b> so a player who hasn't updated yet still gets AI.</li>
-<li><b>Contracts are written as JSON Schema.</b> If the engine decision (FT-031) picks Godot, its client can read the same schemas.</li>
+<li><b>Contracts are written as JSON Schema.</b> The Godot .NET client and the service read the same schemas (D-1230).</li>
 <li><b>Deployment:</b> a <code>server-v*</code> tag builds the container in CI and ships it to the box. The Steam publisher key and the provider keys live only in the box's environment.</li>
 </ol>
 <h3 style="margin-top:18px">Where today's v5 code goes</h3>

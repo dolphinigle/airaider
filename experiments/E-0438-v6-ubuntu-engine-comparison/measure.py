@@ -5,6 +5,7 @@ import math
 import os
 from pathlib import Path
 import statistics
+import struct
 import subprocess
 import time
 
@@ -32,6 +33,8 @@ for index, case in enumerate(args.cases):
     with (run / "console.txt").open("w") as log:
         subprocess.run(command, cwd=here / desktop,
                        env=environment, stdout=log, stderr=subprocess.STDOUT, timeout=180, check=True)
+    if desktop == "godot" and "ERROR:" in (run / "console.txt").read_text():
+        raise RuntimeError(f"{case} reported an engine error in {run / 'console.txt'}")
     result = json.loads(output.read_text())
     state = result["endState"]
     assert (state["screen"], state["week"], state["gold"], state["food"]) == ("report",25,136,22)
@@ -39,7 +42,15 @@ for index, case in enumerate(args.cases):
     assert result["particleBudget"] == {"low":128,"medium":256,"high":512}[quality]
     assert not result.get("effectsMissing") and len(result.get("beats",result.get("beatCoverage",[]))) == 8
     resolution = result["resolution"]
-    assert resolution.get("output",resolution.get("drawingBuffer")) == [1280,720]
+    expected_size = [1920,1080] if os.environ.get("TRIAL_HD") == "1" else [1280,720]
+    # Read the actual GPU captures. Logical screen coordinates can differ under XWayland scaling.
+    screenshots = list(run.rglob("*.png"))
+    assert screenshots, f"No screenshot produced for {case}"
+    for screenshot in screenshots:
+        with screenshot.open("rb") as png:
+            assert png.read(16).startswith(b"\x89PNG\r\n\x1a\n")
+            assert list(struct.unpack(">II", png.read(8))) == expected_size, screenshot
+    assert resolution.get("scene",resolution.get("canvas")) == expected_size, resolution
     frames = result["frameMs"]
     if not frames or not all(math.isfinite(f) and f > 0 for f in frames):
         raise ValueError(f"{case} produced invalid frame intervals")

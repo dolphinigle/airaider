@@ -273,7 +273,7 @@ The designer, verbatim: "(4) effects painted should be redrawn but yea later aft
 
 ## FT-031 — Choosing the game engine: what it must support
 
-**Status:** for the engine decision after v5 (D-1103 point 195) · **Reported:** 2026-11-23
+**Status:** decided for the v6 vertical slice. [D-1230](decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) selects Godot 4 .NET after E-0438. Integrated graphics remains a production hardware check (D-1103 point 195) · **Reported:** 2026-11-23
 
 The designer, verbatim: "ok just pls add a note for this when we later need to decide engine, has to support this. looks good!" (on E-0397's battle effects, which lagged on the designer's PC without a graphics card).
 
@@ -291,7 +291,7 @@ The engine must support:
 - **Full screen everywhere** (point 188, FT-029).
 - **Parallax layers, with weather and light graded in code** (E-0395, E-0396).
 
-E-0389's comparison: Godot 4 is the best all-round fit, and PixiJS in Electron is the least migration from v5.
+E-0389 identified the two candidates. E-0438 implemented both from scratch and ran them on Ubuntu.
 
 ## Source and priority
 
@@ -606,7 +606,7 @@ The designer, verbatim: "note for final version: room images are kinda too simil
 
 ## FT-068 — The real game's architecture: the game, the AI server and the content scripts
 
-**Status:** the [v6 architecture proposal](decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) is ready for review before the vertical slice. **Reported:** 2026-12-03
+**Status:** the [v6 architecture decision](decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) sets the boundaries for the vertical slice. **Reported:** 2026-12-03
 
 The designer, verbatim: "need to decide game ARCHITECTURE, in particular, we have ai server, game, and "scripts" like regenerating unit iamges, need to design the structure (probably part of ai server arch? unsure but yea)."
 
@@ -615,7 +615,7 @@ The v5 prototype runs three kinds of code in loose places:
 - **The AI server:** today's prompt proxy (`v5/server`, `src/ai/proxy.ts`), which becomes FT-064's server with the prompt templates, the provider keys and the credit ledger (D-1227, proposed).
 - **The content scripts:** the redraw pipeline (`server/unitart.ts`, `server/unitart/cut.py`), batch art runs, data porting (`scripts/port-data.mjs`), balance tools (`tools/balance`) and experiment scripts.
 
-The proposal places campaign rules in one local library shared by the Steam game and CLI. The AI service and game share versioned messages. Live art workers and studio batches share a private generation package. Balance derivation, content compilation and release packaging run on author machines or in the build.
+D-1230 places campaign rules in one local library shared by the Steam game and CLI. The AI service and game share versioned messages. Live art workers and studio batches share a private generation package. Balance derivation, content compilation and release packaging run on author machines or in the build.
 
 Builds on FT-064 (our own AI server) and D-1227 (its production design, Cloud Run), and on the monorepo sketch on the AI server page, design/ai-server.artifact.html.
 
