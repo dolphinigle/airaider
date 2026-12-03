@@ -26,6 +26,11 @@
     "drawnCm": 224,
     "splash": true
   },
+  "bandits--animal-master--elite": {
+    "type": "Bandits",
+    "cm": 209,
+    "drawnCm": 209
+  },
   "bandits--area-damage-wizard": {
     "type": "Bandits",
     "cm": 174,
@@ -132,6 +137,11 @@
     "cm": 244,
     "drawnCm": 244,
     "splash": true
+  },
+  "bandits--paladin--elite": {
+    "type": "Bandits",
+    "cm": 205,
+    "drawnCm": 205
   },
   "bandits--rogue": {
     "type": "Bandits",
@@ -294,6 +304,11 @@
     "drawnCm": 224,
     "splash": true
   },
+  "beasts--balanced-fighter--elite": {
+    "type": "Beasts",
+    "cm": 226,
+    "drawnCm": 226
+  },
   "beasts--frontline-mage": {
     "type": "Beasts",
     "cm": 200,
@@ -316,6 +331,11 @@
     "drawnCm": 190,
     "splash": true
   },
+  "beasts--guardian--elite": {
+    "type": "Beasts",
+    "cm": 143,
+    "drawnCm": 143
+  },
   "beasts--heavyweight": {
     "type": "Beasts",
     "cm": 250,
@@ -326,6 +346,11 @@
     "cm": 330,
     "drawnCm": 273,
     "splash": true
+  },
+  "beasts--heavyweight--elite": {
+    "type": "Beasts",
+    "cm": 275,
+    "drawnCm": 256
   },
   "beasts--hexer": {
     "type": "Beasts",
@@ -360,6 +385,11 @@
     "drawnCm": 168,
     "splash": true
   },
+  "beasts--rogue--elite": {
+    "type": "Beasts",
+    "cm": 154,
+    "drawnCm": 154
+  },
   "beasts--shooter": {
     "type": "Beasts",
     "cm": 95,
@@ -370,6 +400,11 @@
     "cm": 180,
     "drawnCm": 180,
     "splash": true
+  },
+  "beasts--shooter--elite": {
+    "type": "Beasts",
+    "cm": 105,
+    "drawnCm": 105
   },
   "beasts--single-target-wizard": {
     "type": "Beasts",
@@ -392,6 +427,11 @@
     "cm": 220,
     "drawnCm": 220,
     "splash": true
+  },
+  "beasts--sniper--elite": {
+    "type": "Beasts",
+    "cm": 205,
+    "drawnCm": 190
   },
   "beasts--support-mage": {
     "type": "Beasts",
@@ -6315,6 +6355,11 @@
     "drawnCm": 226,
     "splash": true
   },
+  "slavers--alchemist--elite": {
+    "type": "Slavers",
+    "cm": 194,
+    "drawnCm": 194
+  },
   "slavers--animal-master": {
     "type": "Slavers",
     "cm": 178,
@@ -6325,6 +6370,11 @@
     "cm": 230,
     "drawnCm": 230,
     "splash": true
+  },
+  "slavers--animal-master--elite": {
+    "type": "Slavers",
+    "cm": 196,
+    "drawnCm": 196
   },
   "slavers--area-damage-wizard": {
     "type": "Slavers",
@@ -6337,6 +6387,11 @@
     "drawnCm": 228,
     "splash": true
   },
+  "slavers--area-damage-wizard--elite": {
+    "type": "Slavers",
+    "cm": 198,
+    "drawnCm": 198
+  },
   "slavers--balanced-fighter": {
     "type": "Slavers",
     "cm": 188,
@@ -6347,6 +6402,11 @@
     "cm": 220,
     "drawnCm": 220,
     "splash": true
+  },
+  "slavers--balanced-fighter--elite": {
+    "type": "Slavers",
+    "cm": 207,
+    "drawnCm": 207
   },
   "slavers--frontline-mage": {
     "type": "Slavers",
@@ -6359,6 +6419,11 @@
     "drawnCm": 250,
     "splash": true
   },
+  "slavers--frontline-mage--elite": {
+    "type": "Slavers",
+    "cm": 200,
+    "drawnCm": 200
+  },
   "slavers--guardian": {
     "type": "Slavers",
     "cm": 200,
@@ -6369,6 +6434,11 @@
     "cm": 245,
     "drawnCm": 245,
     "splash": true
+  },
+  "slavers--guardian--elite": {
+    "type": "Slavers",
+    "cm": 220,
+    "drawnCm": 220
   },
   "slavers--heavyweight": {
     "type": "Slavers",
@@ -6381,6 +6451,11 @@
     "drawnCm": 240,
     "splash": true
   },
+  "slavers--heavyweight--elite": {
+    "type": "Slavers",
+    "cm": 218,
+    "drawnCm": 218
+  },
   "slavers--hexer": {
     "type": "Slavers",
     "cm": 178,
@@ -6391,6 +6466,11 @@
     "cm": 214,
     "drawnCm": 214,
     "splash": true
+  },
+  "slavers--hexer--elite": {
+    "type": "Slavers",
+    "cm": 196,
+    "drawnCm": 196
   },
   "slavers--paladin": {
     "type": "Slavers",
@@ -6403,6 +6483,11 @@
     "drawnCm": 228,
     "splash": true
   },
+  "slavers--paladin--elite": {
+    "type": "Slavers",
+    "cm": 205,
+    "drawnCm": 205
+  },
   "slavers--rogue": {
     "type": "Slavers",
     "cm": 168,
@@ -6413,6 +6498,11 @@
     "cm": 205,
     "drawnCm": 205,
     "splash": true
+  },
+  "slavers--rogue--elite": {
+    "type": "Slavers",
+    "cm": 185,
+    "drawnCm": 185
   },
   "slavers--shooter": {
     "type": "Slavers",
@@ -6425,6 +6515,11 @@
     "drawnCm": 222,
     "splash": true
   },
+  "slavers--shooter--elite": {
+    "type": "Slavers",
+    "cm": 187,
+    "drawnCm": 187
+  },
   "slavers--single-target-wizard": {
     "type": "Slavers",
     "cm": 172,
@@ -6435,6 +6530,11 @@
     "cm": 222,
     "drawnCm": 222,
     "splash": true
+  },
+  "slavers--single-target-wizard--elite": {
+    "type": "Slavers",
+    "cm": 189,
+    "drawnCm": 189
   },
   "slavers--sniper": {
     "type": "Slavers",
@@ -6447,6 +6547,11 @@
     "drawnCm": 216,
     "splash": true
   },
+  "slavers--sniper--elite": {
+    "type": "Slavers",
+    "cm": 202,
+    "drawnCm": 202
+  },
   "slavers--support-mage": {
     "type": "Slavers",
     "cm": 186,
@@ -6457,6 +6562,11 @@
     "cm": 222,
     "drawnCm": 222,
     "splash": true
+  },
+  "slavers--support-mage--elite": {
+    "type": "Slavers",
+    "cm": 205,
+    "drawnCm": 205
   },
   "slavers--thrower": {
     "type": "Slavers",
@@ -6469,6 +6579,11 @@
     "drawnCm": 228,
     "splash": true
   },
+  "slavers--thrower--elite": {
+    "type": "Slavers",
+    "cm": 213,
+    "drawnCm": 213
+  },
   "slavers--witch": {
     "type": "Slavers",
     "cm": 172,
@@ -6479,6 +6594,11 @@
     "cm": 216,
     "drawnCm": 216,
     "splash": true
+  },
+  "slavers--witch--elite": {
+    "type": "Slavers",
+    "cm": 189,
+    "drawnCm": 189
   },
   "slimes--alchemist": {
     "type": "Slimes",
@@ -6742,6 +6862,11 @@
     "drawnCm": 230,
     "splash": true
   },
+  "soldiers--alchemist--elite": {
+    "type": "Soldiers",
+    "cm": 200,
+    "drawnCm": 200
+  },
   "soldiers--animal-master": {
     "type": "Soldiers",
     "cm": 190,
@@ -6752,6 +6877,11 @@
     "cm": 220,
     "drawnCm": 220,
     "splash": true
+  },
+  "soldiers--animal-master--elite": {
+    "type": "Soldiers",
+    "cm": 209,
+    "drawnCm": 209
   },
   "soldiers--area-damage-wizard": {
     "type": "Soldiers",
@@ -6764,6 +6894,11 @@
     "drawnCm": 232,
     "splash": true
   },
+  "soldiers--area-damage-wizard--elite": {
+    "type": "Soldiers",
+    "cm": 216,
+    "drawnCm": 216
+  },
   "soldiers--balanced-fighter": {
     "type": "Soldiers",
     "cm": 186,
@@ -6774,6 +6909,11 @@
     "cm": 220,
     "drawnCm": 220,
     "splash": true
+  },
+  "soldiers--balanced-fighter--elite": {
+    "type": "Soldiers",
+    "cm": 205,
+    "drawnCm": 205
   },
   "soldiers--frontline-mage": {
     "type": "Soldiers",
@@ -6786,6 +6926,11 @@
     "drawnCm": 230,
     "splash": true
   },
+  "soldiers--frontline-mage--elite": {
+    "type": "Soldiers",
+    "cm": 196,
+    "drawnCm": 196
+  },
   "soldiers--guardian": {
     "type": "Soldiers",
     "cm": 192,
@@ -6796,6 +6941,11 @@
     "cm": 340,
     "drawnCm": 314,
     "splash": true
+  },
+  "soldiers--guardian--elite": {
+    "type": "Soldiers",
+    "cm": 211,
+    "drawnCm": 211
   },
   "soldiers--heavyweight": {
     "type": "Soldiers",
@@ -6808,6 +6958,11 @@
     "drawnCm": 300,
     "splash": true
   },
+  "soldiers--heavyweight--elite": {
+    "type": "Soldiers",
+    "cm": 213,
+    "drawnCm": 213
+  },
   "soldiers--hexer": {
     "type": "Soldiers",
     "cm": 180,
@@ -6818,6 +6973,11 @@
     "cm": 218,
     "drawnCm": 218,
     "splash": true
+  },
+  "soldiers--hexer--elite": {
+    "type": "Soldiers",
+    "cm": 198,
+    "drawnCm": 198
   },
   "soldiers--paladin": {
     "type": "Soldiers",
@@ -6830,6 +6990,11 @@
     "drawnCm": 236,
     "splash": true
   },
+  "soldiers--paladin--elite": {
+    "type": "Soldiers",
+    "cm": 198,
+    "drawnCm": 198
+  },
   "soldiers--rogue": {
     "type": "Soldiers",
     "cm": 178,
@@ -6840,6 +7005,11 @@
     "cm": 212,
     "drawnCm": 212,
     "splash": true
+  },
+  "soldiers--rogue--elite": {
+    "type": "Soldiers",
+    "cm": 196,
+    "drawnCm": 196
   },
   "soldiers--shooter": {
     "type": "Soldiers",
@@ -6852,6 +7022,11 @@
     "drawnCm": 222,
     "splash": true
   },
+  "soldiers--shooter--elite": {
+    "type": "Soldiers",
+    "cm": 189,
+    "drawnCm": 189
+  },
   "soldiers--single-target-wizard": {
     "type": "Soldiers",
     "cm": 172,
@@ -6862,6 +7037,11 @@
     "cm": 222,
     "drawnCm": 222,
     "splash": true
+  },
+  "soldiers--single-target-wizard--elite": {
+    "type": "Soldiers",
+    "cm": 189,
+    "drawnCm": 189
   },
   "soldiers--sniper": {
     "type": "Soldiers",
@@ -6874,6 +7054,11 @@
     "drawnCm": 236,
     "splash": true
   },
+  "soldiers--sniper--elite": {
+    "type": "Soldiers",
+    "cm": 220,
+    "drawnCm": 185
+  },
   "soldiers--support-mage": {
     "type": "Soldiers",
     "cm": 170,
@@ -6884,6 +7069,11 @@
     "cm": 228,
     "drawnCm": 228,
     "splash": true
+  },
+  "soldiers--support-mage--elite": {
+    "type": "Soldiers",
+    "cm": 187,
+    "drawnCm": 187
   },
   "soldiers--thrower": {
     "type": "Soldiers",
@@ -6896,6 +7086,11 @@
     "drawnCm": 236,
     "splash": true
   },
+  "soldiers--thrower--elite": {
+    "type": "Soldiers",
+    "cm": 187,
+    "drawnCm": 187
+  },
   "soldiers--witch": {
     "type": "Soldiers",
     "cm": 184,
@@ -6906,6 +7101,11 @@
     "cm": 216,
     "drawnCm": 216,
     "splash": true
+  },
+  "soldiers--witch--elite": {
+    "type": "Soldiers",
+    "cm": 202,
+    "drawnCm": 202
   },
   "southern-isles--alchemist": {
     "type": "Southern Isles",
@@ -7430,6 +7630,11 @@
     "drawnCm": 205,
     "splash": true
   },
+  "tribesmen--alchemist--elite": {
+    "type": "Tribesmen",
+    "cm": 189,
+    "drawnCm": 189
+  },
   "tribesmen--animal-master": {
     "type": "Tribesmen",
     "cm": 170,
@@ -7452,6 +7657,11 @@
     "drawnCm": 230,
     "splash": true
   },
+  "tribesmen--area-damage-wizard--elite": {
+    "type": "Tribesmen",
+    "cm": 196,
+    "drawnCm": 196
+  },
   "tribesmen--balanced-fighter": {
     "type": "Tribesmen",
     "cm": 194,
@@ -7462,6 +7672,11 @@
     "cm": 235,
     "drawnCm": 235,
     "splash": true
+  },
+  "tribesmen--balanced-fighter--elite": {
+    "type": "Tribesmen",
+    "cm": 213,
+    "drawnCm": 213
   },
   "tribesmen--frontline-mage": {
     "type": "Tribesmen",
@@ -7474,6 +7689,11 @@
     "drawnCm": 225,
     "splash": true
   },
+  "tribesmen--frontline-mage--elite": {
+    "type": "Tribesmen",
+    "cm": 208,
+    "drawnCm": 208
+  },
   "tribesmen--guardian": {
     "type": "Tribesmen",
     "cm": 188,
@@ -7484,6 +7704,11 @@
     "cm": 240,
     "drawnCm": 230,
     "splash": true
+  },
+  "tribesmen--guardian--elite": {
+    "type": "Tribesmen",
+    "cm": 207,
+    "drawnCm": 207
   },
   "tribesmen--heavyweight": {
     "type": "Tribesmen",
@@ -7496,6 +7721,11 @@
     "drawnCm": 250,
     "splash": true
   },
+  "tribesmen--heavyweight--elite": {
+    "type": "Tribesmen",
+    "cm": 176,
+    "drawnCm": 176
+  },
   "tribesmen--hexer": {
     "type": "Tribesmen",
     "cm": 178,
@@ -7506,6 +7736,11 @@
     "cm": 225,
     "drawnCm": 225,
     "splash": true
+  },
+  "tribesmen--hexer--elite": {
+    "type": "Tribesmen",
+    "cm": 196,
+    "drawnCm": 196
   },
   "tribesmen--paladin": {
     "type": "Tribesmen",
@@ -7518,6 +7753,11 @@
     "drawnCm": 235,
     "splash": true
   },
+  "tribesmen--paladin--elite": {
+    "type": "Tribesmen",
+    "cm": 187,
+    "drawnCm": 187
+  },
   "tribesmen--rogue": {
     "type": "Tribesmen",
     "cm": 130,
@@ -7528,6 +7768,11 @@
     "cm": 205,
     "drawnCm": 205,
     "splash": true
+  },
+  "tribesmen--rogue--elite": {
+    "type": "Tribesmen",
+    "cm": 143,
+    "drawnCm": 143
   },
   "tribesmen--shooter": {
     "type": "Tribesmen",
@@ -7540,6 +7785,11 @@
     "drawnCm": 218,
     "splash": true
   },
+  "tribesmen--shooter--elite": {
+    "type": "Tribesmen",
+    "cm": 205,
+    "drawnCm": 205
+  },
   "tribesmen--single-target-wizard": {
     "type": "Tribesmen",
     "cm": 190,
@@ -7550,6 +7800,11 @@
     "cm": 222,
     "drawnCm": 222,
     "splash": true
+  },
+  "tribesmen--single-target-wizard--elite": {
+    "type": "Tribesmen",
+    "cm": 209,
+    "drawnCm": 209
   },
   "tribesmen--sniper": {
     "type": "Tribesmen",
@@ -7562,6 +7817,11 @@
     "drawnCm": 215,
     "splash": true
   },
+  "tribesmen--sniper--elite": {
+    "type": "Tribesmen",
+    "cm": 196,
+    "drawnCm": 196
+  },
   "tribesmen--support-mage": {
     "type": "Tribesmen",
     "cm": 184,
@@ -7572,6 +7832,11 @@
     "cm": 212,
     "drawnCm": 212,
     "splash": true
+  },
+  "tribesmen--support-mage--elite": {
+    "type": "Tribesmen",
+    "cm": 202,
+    "drawnCm": 202
   },
   "tribesmen--thrower": {
     "type": "Tribesmen",
@@ -7584,6 +7849,11 @@
     "drawnCm": 245,
     "splash": true
   },
+  "tribesmen--thrower--elite": {
+    "type": "Tribesmen",
+    "cm": 191,
+    "drawnCm": 191
+  },
   "tribesmen--witch": {
     "type": "Tribesmen",
     "cm": 176,
@@ -7594,6 +7864,11 @@
     "cm": 228,
     "drawnCm": 228,
     "splash": true
+  },
+  "tribesmen--witch--elite": {
+    "type": "Tribesmen",
+    "cm": 194,
+    "drawnCm": 194
   },
   "vampires--alchemist": {
     "type": "Vampires",

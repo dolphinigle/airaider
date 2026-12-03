@@ -20,11 +20,11 @@ At the first subscription reset, 1,125 of 2,032 enemy sources and 1,363 of 2,380
 
 ## Resumed production
 
-At 2026-12-03 22:29:44 UTC, 4,220 of 4,412 sources had passed. The game registry and runtime paths verify 1,404 new sets (560 boss, 352 normal and 492 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,967/2,032 and LOCATION sources are at 2,253/2,380. 125 new or restored sites have installed cuts, and 350 sites are active. 1202 new sets have ten-frame Luna effects reads. 202 use the game's alpha-based effects fallback.
+At 2026-12-03 23:22:26 UTC, 4,368 of 4,412 sources had passed. The game registry and runtime paths verify 1,459 new sets (560 boss, 352 normal and 547 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 2,021/2,032 and LOCATION sources are at 2,347/2,380. 129 new or restored sites have installed cuts, and 350 sites are active. 1321 new sets have ten-frame Luna effects reads. 138 use the game's alpha-based effects fallback.
 
-The 1,400-set Luna review passed Celestials Heavyweight and Bandits Frontline Mage after native inspection. The recovered Constructs Balanced Fighter and Celestials Area Damage Wizard game cuts each match all eleven staged WebPs after a detached divider was removed.
+The 1,450-set review caught a Soldiers Sniper elite portrait centered on its arm. The corrected 256-pixel portrait matches the staged native face crop. The apparent seam was absent from the native idle and attack. Tribesmen Support Mage passed. Zombies Draw Handles Yard retained its authored floor and every source RGB sample after its sky alpha repair.
 
-Finish the eligible elites, their ten-frame effects reads and the ten Zombies sites. Maintain the three provider moderation holds.
+Finish the eligible elites and Zombies, install the native map with the checked 360-site port and complete effects reads. Three elite moderation holds remain.
 
 
 ## Production checks
