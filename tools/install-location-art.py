@@ -2,6 +2,7 @@
 """Validate and cut Codex LOCATION images; publish only complete cells to a local overlay."""
 import argparse
 from collections import defaultdict
+import fcntl
 import importlib.util
 import json
 from pathlib import Path
@@ -176,7 +177,10 @@ def main():
             job = jobs[job_id]
             cut(job, RUN / 'raw' / f'{job_id}.png')
         if args.publish:
-            publish(cells)
+            # The shared-media checkpoint snapshots both game overlays under this lock.
+            with (RUN.parent / 'install.lock').open('a') as lock:
+                fcntl.flock(lock, fcntl.LOCK_EX)
+                publish(cells)
         if args.next is not None:
             pending = [job for job in jobs.values() if not checked(job) and
                        (not args.scope or args.scope in {job['cell'], job['cell'].split('/')[1]})]

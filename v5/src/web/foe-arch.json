@@ -2294,7 +2294,8 @@
   },
   "gargoyles--alchemist": {
     "type": "Gargoyles",
-    "cm": 95
+    "cm": 95,
+    "drawnCm": 95
   },
   "gargoyles--alchemist--boss": {
     "type": "Gargoyles",
@@ -2314,7 +2315,8 @@
   },
   "gargoyles--area-damage-wizard": {
     "type": "Gargoyles",
-    "cm": 190
+    "cm": 190,
+    "drawnCm": 190
   },
   "gargoyles--area-damage-wizard--boss": {
     "type": "Gargoyles",
@@ -2324,7 +2326,8 @@
   },
   "gargoyles--balanced-fighter": {
     "type": "Gargoyles",
-    "cm": 200
+    "cm": 200,
+    "drawnCm": 200
   },
   "gargoyles--balanced-fighter--boss": {
     "type": "Gargoyles",
@@ -2335,7 +2338,7 @@
   "gargoyles--frontline-mage": {
     "type": "Gargoyles",
     "cm": 205,
-    "scale": 1.025
+    "drawnCm": 205
   },
   "gargoyles--frontline-mage--boss": {
     "type": "Gargoyles",
@@ -2346,7 +2349,7 @@
   "gargoyles--guardian": {
     "type": "Gargoyles",
     "cm": 220,
-    "scale": 1.1
+    "drawnCm": 220
   },
   "gargoyles--guardian--boss": {
     "type": "Gargoyles",
@@ -2357,7 +2360,7 @@
   "gargoyles--heavyweight": {
     "type": "Gargoyles",
     "cm": 220,
-    "scale": 1.1
+    "drawnCm": 220
   },
   "gargoyles--heavyweight--boss": {
     "type": "Gargoyles",
@@ -2367,7 +2370,8 @@
   },
   "gargoyles--hexer": {
     "type": "Gargoyles",
-    "cm": 160
+    "cm": 160,
+    "drawnCm": 160
   },
   "gargoyles--hexer--boss": {
     "type": "Gargoyles",
@@ -2377,7 +2381,8 @@
   },
   "gargoyles--paladin": {
     "type": "Gargoyles",
-    "cm": 200
+    "cm": 200,
+    "drawnCm": 200
   },
   "gargoyles--paladin--boss": {
     "type": "Gargoyles",
@@ -2387,7 +2392,8 @@
   },
   "gargoyles--rogue": {
     "type": "Gargoyles",
-    "cm": 160
+    "cm": 160,
+    "drawnCm": 160
   },
   "gargoyles--rogue--boss": {
     "type": "Gargoyles",
@@ -2397,7 +2403,8 @@
   },
   "gargoyles--shooter": {
     "type": "Gargoyles",
-    "cm": 130
+    "cm": 130,
+    "drawnCm": 130
   },
   "gargoyles--shooter--boss": {
     "type": "Gargoyles",
@@ -2407,7 +2414,8 @@
   },
   "gargoyles--single-target-wizard": {
     "type": "Gargoyles",
-    "cm": 195
+    "cm": 195,
+    "drawnCm": 195
   },
   "gargoyles--single-target-wizard--boss": {
     "type": "Gargoyles",
@@ -2417,7 +2425,8 @@
   },
   "gargoyles--sniper": {
     "type": "Gargoyles",
-    "cm": 195
+    "cm": 195,
+    "drawnCm": 195
   },
   "gargoyles--sniper--boss": {
     "type": "Gargoyles",
@@ -2427,7 +2436,8 @@
   },
   "gargoyles--support-mage": {
     "type": "Gargoyles",
-    "cm": 150
+    "cm": 150,
+    "drawnCm": 150
   },
   "gargoyles--support-mage--boss": {
     "type": "Gargoyles",
@@ -2437,7 +2447,8 @@
   },
   "gargoyles--thrower": {
     "type": "Gargoyles",
-    "cm": 180
+    "cm": 180,
+    "drawnCm": 180
   },
   "gargoyles--thrower--boss": {
     "type": "Gargoyles",
@@ -2447,7 +2458,8 @@
   },
   "gargoyles--witch": {
     "type": "Gargoyles",
-    "cm": 185
+    "cm": 185,
+    "drawnCm": 185
   },
   "gargoyles--witch--boss": {
     "type": "Gargoyles",
@@ -3879,7 +3891,8 @@
   },
   "plants--balanced-fighter": {
     "type": "Plants",
-    "cm": 198
+    "cm": 198,
+    "drawnCm": 198
   },
   "plants--balanced-fighter--boss": {
     "type": "Plants",
@@ -3899,7 +3912,8 @@
   },
   "plants--guardian": {
     "type": "Plants",
-    "cm": 190
+    "cm": 190,
+    "drawnCm": 190
   },
   "plants--guardian--boss": {
     "type": "Plants",
@@ -3910,7 +3924,7 @@
   "plants--heavyweight": {
     "type": "Plants",
     "cm": 215,
-    "scale": 1.075
+    "drawnCm": 215
   },
   "plants--heavyweight--boss": {
     "type": "Plants",
@@ -3940,7 +3954,8 @@
   },
   "plants--rogue": {
     "type": "Plants",
-    "cm": 160
+    "cm": 160,
+    "drawnCm": 160
   },
   "plants--rogue--boss": {
     "type": "Plants",
@@ -4183,9 +4198,21 @@
     "type": "Slavers",
     "cm": 178
   },
+  "slavers--animal-master--boss": {
+    "type": "Slavers",
+    "cm": 230,
+    "drawnCm": 230,
+    "splash": true
+  },
   "slavers--area-damage-wizard": {
     "type": "Slavers",
     "cm": 180
+  },
+  "slavers--area-damage-wizard--boss": {
+    "type": "Slavers",
+    "cm": 228,
+    "drawnCm": 228,
+    "splash": true
   },
   "slavers--balanced-fighter": {
     "type": "Slavers",
@@ -4200,6 +4227,12 @@
   "slavers--frontline-mage": {
     "type": "Slavers",
     "cm": 182
+  },
+  "slavers--frontline-mage--boss": {
+    "type": "Slavers",
+    "cm": 250,
+    "drawnCm": 250,
+    "splash": true
   },
   "slavers--guardian": {
     "type": "Slavers",
@@ -4235,6 +4268,12 @@
     "type": "Slavers",
     "cm": 186
   },
+  "slavers--paladin--boss": {
+    "type": "Slavers",
+    "cm": 228,
+    "drawnCm": 228,
+    "splash": true
+  },
   "slavers--rogue": {
     "type": "Slavers",
     "cm": 168
@@ -4259,6 +4298,12 @@
     "type": "Slavers",
     "cm": 172
   },
+  "slavers--single-target-wizard--boss": {
+    "type": "Slavers",
+    "cm": 222,
+    "drawnCm": 222,
+    "splash": true
+  },
   "slavers--sniper": {
     "type": "Slavers",
     "cm": 184
@@ -4273,6 +4318,12 @@
     "type": "Slavers",
     "cm": 186
   },
+  "slavers--support-mage--boss": {
+    "type": "Slavers",
+    "cm": 222,
+    "drawnCm": 222,
+    "splash": true
+  },
   "slavers--thrower": {
     "type": "Slavers",
     "cm": 194
@@ -4286,6 +4337,12 @@
   "slavers--witch": {
     "type": "Slavers",
     "cm": 172
+  },
+  "slavers--witch--boss": {
+    "type": "Slavers",
+    "cm": 216,
+    "drawnCm": 216,
+    "splash": true
   },
   "slimes--alchemist": {
     "type": "Slimes",
@@ -4467,6 +4524,12 @@
     "type": "Soldiers",
     "cm": 182
   },
+  "soldiers--alchemist--boss": {
+    "type": "Soldiers",
+    "cm": 230,
+    "drawnCm": 230,
+    "splash": true
+  },
   "soldiers--animal-master": {
     "type": "Soldiers",
     "cm": 190
@@ -4475,9 +4538,21 @@
     "type": "Soldiers",
     "cm": 196
   },
+  "soldiers--area-damage-wizard--boss": {
+    "type": "Soldiers",
+    "cm": 232,
+    "drawnCm": 232,
+    "splash": true
+  },
   "soldiers--balanced-fighter": {
     "type": "Soldiers",
     "cm": 186
+  },
+  "soldiers--balanced-fighter--boss": {
+    "type": "Soldiers",
+    "cm": 220,
+    "drawnCm": 220,
+    "splash": true
   },
   "soldiers--frontline-mage": {
     "type": "Soldiers",
@@ -4487,13 +4562,31 @@
     "type": "Soldiers",
     "cm": 192
   },
+  "soldiers--guardian--boss": {
+    "type": "Soldiers",
+    "cm": 340,
+    "drawnCm": 314,
+    "splash": true
+  },
   "soldiers--heavyweight": {
     "type": "Soldiers",
     "cm": 194
   },
+  "soldiers--heavyweight--boss": {
+    "type": "Soldiers",
+    "cm": 300,
+    "drawnCm": 300,
+    "splash": true
+  },
   "soldiers--hexer": {
     "type": "Soldiers",
     "cm": 180
+  },
+  "soldiers--hexer--boss": {
+    "type": "Soldiers",
+    "cm": 218,
+    "drawnCm": 218,
+    "splash": true
   },
   "soldiers--paladin": {
     "type": "Soldiers",
@@ -4503,17 +4596,41 @@
     "type": "Soldiers",
     "cm": 178
   },
+  "soldiers--rogue--boss": {
+    "type": "Soldiers",
+    "cm": 212,
+    "drawnCm": 212,
+    "splash": true
+  },
   "soldiers--shooter": {
     "type": "Soldiers",
     "cm": 172
+  },
+  "soldiers--shooter--boss": {
+    "type": "Soldiers",
+    "cm": 222,
+    "drawnCm": 222,
+    "splash": true
   },
   "soldiers--single-target-wizard": {
     "type": "Soldiers",
     "cm": 172
   },
+  "soldiers--single-target-wizard--boss": {
+    "type": "Soldiers",
+    "cm": 222,
+    "drawnCm": 222,
+    "splash": true
+  },
   "soldiers--sniper": {
     "type": "Soldiers",
     "cm": 200
+  },
+  "soldiers--sniper--boss": {
+    "type": "Soldiers",
+    "cm": 236,
+    "drawnCm": 236,
+    "splash": true
   },
   "soldiers--support-mage": {
     "type": "Soldiers",
@@ -4522,6 +4639,12 @@
   "soldiers--thrower": {
     "type": "Soldiers",
     "cm": 170
+  },
+  "soldiers--thrower--boss": {
+    "type": "Soldiers",
+    "cm": 236,
+    "drawnCm": 236,
+    "splash": true
   },
   "soldiers--witch": {
     "type": "Soldiers",
