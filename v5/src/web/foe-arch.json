@@ -418,6 +418,12 @@
     "cm": 210,
     "scale": 1.05
   },
+  "constructs--guardian--boss": {
+    "type": "Constructs",
+    "cm": 290,
+    "drawnCm": 263,
+    "splash": true
+  },
   "constructs--heavyweight": {
     "type": "Constructs",
     "cm": 230,
@@ -1645,80 +1651,176 @@
     "cm": 182,
     "drawnCm": 182
   },
+  "elven-woods--alchemist--boss": {
+    "type": "Elven Woods",
+    "cm": 212,
+    "drawnCm": 212,
+    "splash": true
+  },
   "elven-woods--animal-master": {
     "type": "Elven Woods",
     "cm": 170,
     "drawnCm": 170
+  },
+  "elven-woods--animal-master--boss": {
+    "type": "Elven Woods",
+    "cm": 240,
+    "drawnCm": 240,
+    "splash": true
   },
   "elven-woods--area-damage-wizard": {
     "type": "Elven Woods",
     "cm": 188,
     "drawnCm": 188
   },
+  "elven-woods--area-damage-wizard--boss": {
+    "type": "Elven Woods",
+    "cm": 228,
+    "drawnCm": 228,
+    "splash": true
+  },
   "elven-woods--balanced-fighter": {
     "type": "Elven Woods",
     "cm": 186,
     "drawnCm": 186
+  },
+  "elven-woods--balanced-fighter--boss": {
+    "type": "Elven Woods",
+    "cm": 215,
+    "drawnCm": 215,
+    "splash": true
   },
   "elven-woods--frontline-mage": {
     "type": "Elven Woods",
     "cm": 174,
     "drawnCm": 174
   },
+  "elven-woods--frontline-mage--boss": {
+    "type": "Elven Woods",
+    "cm": 240,
+    "drawnCm": 240,
+    "splash": true
+  },
   "elven-woods--guardian": {
     "type": "Elven Woods",
     "cm": 192,
     "drawnCm": 192
+  },
+  "elven-woods--guardian--boss": {
+    "type": "Elven Woods",
+    "cm": 235,
+    "drawnCm": 235,
+    "splash": true
   },
   "elven-woods--heavyweight": {
     "type": "Elven Woods",
     "cm": 196,
     "drawnCm": 196
   },
+  "elven-woods--heavyweight--boss": {
+    "type": "Elven Woods",
+    "cm": 240,
+    "drawnCm": 240,
+    "splash": true
+  },
   "elven-woods--hexer": {
     "type": "Elven Woods",
     "cm": 174,
     "drawnCm": 174
+  },
+  "elven-woods--hexer--boss": {
+    "type": "Elven Woods",
+    "cm": 230,
+    "drawnCm": 230,
+    "splash": true
   },
   "elven-woods--paladin": {
     "type": "Elven Woods",
     "cm": 190,
     "drawnCm": 190
   },
+  "elven-woods--paladin--boss": {
+    "type": "Elven Woods",
+    "cm": 222,
+    "drawnCm": 222,
+    "splash": true
+  },
   "elven-woods--rogue": {
     "type": "Elven Woods",
     "cm": 172,
     "drawnCm": 172
+  },
+  "elven-woods--rogue--boss": {
+    "type": "Elven Woods",
+    "cm": 222,
+    "drawnCm": 222,
+    "splash": true
   },
   "elven-woods--shooter": {
     "type": "Elven Woods",
     "cm": 186,
     "drawnCm": 186
   },
+  "elven-woods--shooter--boss": {
+    "type": "Elven Woods",
+    "cm": 216,
+    "drawnCm": 216,
+    "splash": true
+  },
   "elven-woods--single-target-wizard": {
     "type": "Elven Woods",
     "cm": 170,
     "drawnCm": 170
+  },
+  "elven-woods--single-target-wizard--boss": {
+    "type": "Elven Woods",
+    "cm": 225,
+    "drawnCm": 225,
+    "splash": true
   },
   "elven-woods--sniper": {
     "type": "Elven Woods",
     "cm": 176,
     "drawnCm": 176
   },
+  "elven-woods--sniper--boss": {
+    "type": "Elven Woods",
+    "cm": 228,
+    "drawnCm": 228,
+    "splash": true
+  },
   "elven-woods--support-mage": {
     "type": "Elven Woods",
     "cm": 172,
     "drawnCm": 172
+  },
+  "elven-woods--support-mage--boss": {
+    "type": "Elven Woods",
+    "cm": 230,
+    "drawnCm": 230,
+    "splash": true
   },
   "elven-woods--thrower": {
     "type": "Elven Woods",
     "cm": 170,
     "drawnCm": 170
   },
+  "elven-woods--thrower--boss": {
+    "type": "Elven Woods",
+    "cm": 232,
+    "drawnCm": 232,
+    "splash": true
+  },
   "elven-woods--witch": {
     "type": "Elven Woods",
     "cm": 172,
     "drawnCm": 172
+  },
+  "elven-woods--witch--boss": {
+    "type": "Elven Woods",
+    "cm": 222,
+    "drawnCm": 222,
+    "splash": true
   },
   "ensorcelled-thralls--alchemist": {
     "type": "Ensorcelled thralls",
@@ -1733,6 +1835,12 @@
   "ensorcelled-thralls--animal-master": {
     "type": "Ensorcelled thralls",
     "cm": 172
+  },
+  "ensorcelled-thralls--animal-master--boss": {
+    "type": "Ensorcelled thralls",
+    "cm": 235,
+    "drawnCm": 235,
+    "splash": true
   },
   "ensorcelled-thralls--area-damage-wizard": {
     "type": "Ensorcelled thralls",
@@ -2203,80 +2311,176 @@
     "cm": 90,
     "drawnCm": 90
   },
+  "golems--alchemist--boss": {
+    "type": "Golems",
+    "cm": 205,
+    "drawnCm": 205,
+    "splash": true
+  },
   "golems--animal-master": {
     "type": "Golems",
     "cm": 195,
     "drawnCm": 195
+  },
+  "golems--animal-master--boss": {
+    "type": "Golems",
+    "cm": 228,
+    "drawnCm": 228,
+    "splash": true
   },
   "golems--area-damage-wizard": {
     "type": "Golems",
     "cm": 205,
     "drawnCm": 205
   },
+  "golems--area-damage-wizard--boss": {
+    "type": "Golems",
+    "cm": 300,
+    "drawnCm": 252,
+    "splash": true
+  },
   "golems--balanced-fighter": {
     "type": "Golems",
     "cm": 190,
     "drawnCm": 190
+  },
+  "golems--balanced-fighter--boss": {
+    "type": "Golems",
+    "cm": 240,
+    "drawnCm": 240,
+    "splash": true
   },
   "golems--frontline-mage": {
     "type": "Golems",
     "cm": 215,
     "drawnCm": 215
   },
+  "golems--frontline-mage--boss": {
+    "type": "Golems",
+    "cm": 260,
+    "drawnCm": 260,
+    "splash": true
+  },
   "golems--guardian": {
     "type": "Golems",
     "cm": 215,
     "drawnCm": 215
+  },
+  "golems--guardian--boss": {
+    "type": "Golems",
+    "cm": 330,
+    "drawnCm": 248,
+    "splash": true
   },
   "golems--heavyweight": {
     "type": "Golems",
     "cm": 225,
     "drawnCm": 225
   },
+  "golems--heavyweight--boss": {
+    "type": "Golems",
+    "cm": 340,
+    "drawnCm": 238,
+    "splash": true
+  },
   "golems--hexer": {
     "type": "Golems",
     "cm": 186,
     "drawnCm": 186
+  },
+  "golems--hexer--boss": {
+    "type": "Golems",
+    "cm": 270,
+    "drawnCm": 270,
+    "splash": true
   },
   "golems--paladin": {
     "type": "Golems",
     "cm": 200,
     "drawnCm": 200
   },
+  "golems--paladin--boss": {
+    "type": "Golems",
+    "cm": 280,
+    "drawnCm": 280,
+    "splash": true
+  },
   "golems--rogue": {
     "type": "Golems",
     "cm": 95,
     "drawnCm": 95
+  },
+  "golems--rogue--boss": {
+    "type": "Golems",
+    "cm": 225,
+    "drawnCm": 225,
+    "splash": true
   },
   "golems--shooter": {
     "type": "Golems",
     "cm": 180,
     "drawnCm": 180
   },
+  "golems--shooter--boss": {
+    "type": "Golems",
+    "cm": 255,
+    "drawnCm": 239,
+    "splash": true
+  },
   "golems--single-target-wizard": {
     "type": "Golems",
     "cm": 172,
     "drawnCm": 172
+  },
+  "golems--single-target-wizard--boss": {
+    "type": "Golems",
+    "cm": 250,
+    "drawnCm": 250,
+    "splash": true
   },
   "golems--sniper": {
     "type": "Golems",
     "cm": 200,
     "drawnCm": 200
   },
+  "golems--sniper--boss": {
+    "type": "Golems",
+    "cm": 290,
+    "drawnCm": 241,
+    "splash": true
+  },
   "golems--support-mage": {
     "type": "Golems",
     "cm": 190,
     "drawnCm": 190
+  },
+  "golems--support-mage--boss": {
+    "type": "Golems",
+    "cm": 260,
+    "drawnCm": 260,
+    "splash": true
   },
   "golems--thrower": {
     "type": "Golems",
     "cm": 205,
     "drawnCm": 205
   },
+  "golems--thrower--boss": {
+    "type": "Golems",
+    "cm": 300,
+    "drawnCm": 253,
+    "splash": true
+  },
   "golems--witch": {
     "type": "Golems",
     "cm": 92,
     "drawnCm": 92
+  },
+  "golems--witch--boss": {
+    "type": "Golems",
+    "cm": 230,
+    "drawnCm": 230,
+    "splash": true
   },
   "greenskins--alchemist": {
     "type": "Greenskins",
@@ -2602,7 +2806,8 @@
   },
   "insects--alchemist": {
     "type": "Insects",
-    "cm": 90
+    "cm": 90,
+    "drawnCm": 90
   },
   "insects--alchemist--boss": {
     "type": "Insects",
@@ -2623,7 +2828,8 @@
   },
   "insects--area-damage-wizard": {
     "type": "Insects",
-    "cm": 120
+    "cm": 120,
+    "drawnCm": 120
   },
   "insects--area-damage-wizard--boss": {
     "type": "Insects",
@@ -2633,7 +2839,8 @@
   },
   "insects--balanced-fighter": {
     "type": "Insects",
-    "cm": 150
+    "cm": 150,
+    "drawnCm": 150
   },
   "insects--balanced-fighter--boss": {
     "type": "Insects",
@@ -2653,7 +2860,8 @@
   },
   "insects--guardian": {
     "type": "Insects",
-    "cm": 140
+    "cm": 140,
+    "drawnCm": 140
   },
   "insects--guardian--boss": {
     "type": "Insects",
@@ -2664,7 +2872,7 @@
   "insects--heavyweight": {
     "type": "Insects",
     "cm": 210,
-    "scale": 1.05
+    "drawnCm": 210
   },
   "insects--heavyweight--boss": {
     "type": "Insects",
@@ -2674,7 +2882,8 @@
   },
   "insects--hexer": {
     "type": "Insects",
-    "cm": 180
+    "cm": 180,
+    "drawnCm": 180
   },
   "insects--hexer--boss": {
     "type": "Insects",
@@ -2694,7 +2903,8 @@
   },
   "insects--rogue": {
     "type": "Insects",
-    "cm": 180
+    "cm": 180,
+    "drawnCm": 180
   },
   "insects--rogue--boss": {
     "type": "Insects",
@@ -2704,7 +2914,8 @@
   },
   "insects--shooter": {
     "type": "Insects",
-    "cm": 120
+    "cm": 120,
+    "drawnCm": 120
   },
   "insects--shooter--boss": {
     "type": "Insects",
@@ -2724,7 +2935,8 @@
   },
   "insects--sniper": {
     "type": "Insects",
-    "cm": 130
+    "cm": 130,
+    "drawnCm": 130
   },
   "insects--sniper--boss": {
     "type": "Insects",
@@ -2744,7 +2956,8 @@
   },
   "insects--thrower": {
     "type": "Insects",
-    "cm": 130
+    "cm": 130,
+    "drawnCm": 130
   },
   "insects--thrower--boss": {
     "type": "Insects",
@@ -4068,9 +4281,21 @@
     "type": "Spirits",
     "cm": 180
   },
+  "spirits--alchemist--boss": {
+    "type": "Spirits",
+    "cm": 215,
+    "drawnCm": 215,
+    "splash": true
+  },
   "spirits--animal-master": {
     "type": "Spirits",
     "cm": 186
+  },
+  "spirits--animal-master--boss": {
+    "type": "Spirits",
+    "cm": 215,
+    "drawnCm": 215,
+    "splash": true
   },
   "spirits--area-damage-wizard": {
     "type": "Spirits",
@@ -4081,54 +4306,132 @@
     "type": "Spirits",
     "cm": 192
   },
+  "spirits--balanced-fighter--boss": {
+    "type": "Spirits",
+    "cm": 228,
+    "drawnCm": 228,
+    "splash": true
+  },
   "spirits--frontline-mage": {
     "type": "Spirits",
     "cm": 195
   },
+  "spirits--frontline-mage--boss": {
+    "type": "Spirits",
+    "cm": 245,
+    "drawnCm": 245,
+    "splash": true
+  },
   "spirits--guardian": {
     "type": "Spirits",
     "cm": 198
+  },
+  "spirits--guardian--boss": {
+    "type": "Spirits",
+    "cm": 340,
+    "drawnCm": 292,
+    "splash": true
   },
   "spirits--heavyweight": {
     "type": "Spirits",
     "cm": 230,
     "scale": 1.15
   },
+  "spirits--heavyweight--boss": {
+    "type": "Spirits",
+    "cm": 270,
+    "drawnCm": 270,
+    "splash": true
+  },
   "spirits--hexer": {
     "type": "Spirits",
     "cm": 110
+  },
+  "spirits--hexer--boss": {
+    "type": "Spirits",
+    "cm": 260,
+    "drawnCm": 260,
+    "splash": true
   },
   "spirits--paladin": {
     "type": "Spirits",
     "cm": 194
   },
+  "spirits--paladin--boss": {
+    "type": "Spirits",
+    "cm": 245,
+    "drawnCm": 245,
+    "splash": true
+  },
   "spirits--rogue": {
     "type": "Spirits",
     "cm": 150
+  },
+  "spirits--rogue--boss": {
+    "type": "Spirits",
+    "cm": 205,
+    "drawnCm": 205,
+    "splash": true
   },
   "spirits--shooter": {
     "type": "Spirits",
     "cm": 100
   },
+  "spirits--shooter--boss": {
+    "type": "Spirits",
+    "cm": 210,
+    "drawnCm": 210,
+    "splash": true
+  },
   "spirits--single-target-wizard": {
     "type": "Spirits",
     "cm": 176
+  },
+  "spirits--single-target-wizard--boss": {
+    "type": "Spirits",
+    "cm": 215,
+    "drawnCm": 215,
+    "splash": true
   },
   "spirits--sniper": {
     "type": "Spirits",
     "cm": 178
   },
+  "spirits--sniper--boss": {
+    "type": "Spirits",
+    "cm": 235,
+    "drawnCm": 235,
+    "splash": true
+  },
   "spirits--support-mage": {
     "type": "Spirits",
     "cm": 172
+  },
+  "spirits--support-mage--boss": {
+    "type": "Spirits",
+    "cm": 260,
+    "drawnCm": 260,
+    "splash": true
   },
   "spirits--thrower": {
     "type": "Spirits",
     "cm": 180
   },
+  "spirits--thrower--boss": {
+    "type": "Spirits",
+    "cm": 215,
+    "drawnCm": 215,
+    "splash": true
+  },
   "spirits--witch": {
     "type": "Spirits",
     "cm": 165
+  },
+  "spirits--witch--boss": {
+    "type": "Spirits",
+    "cm": 200,
+    "drawnCm": 200,
+    "splash": true
   },
   "tribesmen--alchemist": {
     "type": "Tribesmen",
