@@ -20,11 +20,11 @@ At the first subscription reset, 1,125 of 2,032 enemy sources and 1,363 of 2,380
 
 ## Resumed production
 
-At 2026-12-03 14:40:02 UTC, 2,718 of 4,412 sources had passed. The game registry and runtime paths verify 709 new sets (546 boss, 162 normal and 1 elite), in addition to the 208 preserved normals. 548 boss splashes are on disk. Enemy sources are at 1,258/2,032 and LOCATION sources are at 1,460/2,380. 79 new or restored sites have installed cuts, and 300 sites are active. 112 new sets have ten-frame Luna effects reads. 597 use the game's alpha-based effects fallback.
+At 2026-12-03 15:11:48 UTC, 2,811 of 4,412 sources had passed. The game registry and runtime paths verify 765 new sets (560 boss, 191 normal and 14 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,328/2,032 and LOCATION sources are at 1,483/2,380. 82 new or restored sites have installed cuts, and 310 sites are active. 183 new sets have ten-frame Luna effects reads. 582 use the game's alpha-based effects fallback.
 
-Luna cleared the 700-set sample: Plants Animal Master, Dragons Frontline Mage, Tribesmen Thrower boss and Tribesmen Paladin boss. Transparency edits recovered the Mermen and Gargoyles Animal Master sheets. Both passed alpha, staged Luna review and a byte comparison with the installed frames. The earlier 650-set review also passed. Across the four local clones, the sampled boss splash and Northern Jarldom room resolve to their canonical shared files. Reusing 2,733 byte-identical source PNGs saved 6.58 GiB.
+The boss gate passed for all 560 sheets, native splashes and game entries before the first elite batch. At 750 installed sets, a suspected clipped elite idle was checked on its untrimmed canvas: nine transparent rows remain below the intact feet. Northern Jarldom added ten locations and ten territories. Nineteen room corrections removed painted sky placeholders or restored a readable walking floor. Luna reviewed the final published cuts. All 350 Northern PNGs decoded, all 310 active sites have territories, and typecheck plus 33 affected game tests passed.
 
-Sol is finishing bosses and drawing normals and Northern Jarldom. Verify 560 installed bosses before switching to elite. Activate Northern Jarldom after its ten sites pass.
+Sol is drawing elites, the remaining normal sheets and Orc Horde. Activate the next ten-site founder after its exact game cuts pass Luna.
 
 ## World map
 
