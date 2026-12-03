@@ -21,7 +21,7 @@ import { unlockedGoods } from './tiles';
 import { claimRungs, manpowerAt, rungsPaid, rungsReached } from './ladder';
 import { TORTURE, mpText, syncOver, weekControlShare } from './manpower';
 import { moodletMorale } from '../relations/moodlets';
-import { LIFT_NODE, NEED_OF, PRISON, WORK_ORDER, goodValue, inputUnits, isDread, itemDrawShare, itemPoints, rationDraw, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
+import { LIFT_NODE, NEED_OF, OWN_NODE, PRISON, WORK_ORDER, goodValue, inputUnits, isDread, itemDrawShare, itemPoints, rationDraw, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
 export { needItems };
 
 const EPS = 1e-9;
@@ -497,7 +497,7 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
         }
         // D-1103 points 538-540 (D-1136): a merc's own Quarters goods, beside the fixed ones: a tier's picks once that tier's fixed item is
         // bought and lit (its toggle aside), each an item of its tier; optional extras, drawn only while the stock holds the good
-        if (need === 'Quarters' && !u.thrall) for (const i of needItems(need).filter(x => x.tier >= 2 && x.node && (activeNodes(s, nb!)[x.node] ?? 0) > 0))
+        if (need === 'Quarters' && !u.thrall) for (const i of needItems(need).filter(x => x.tier >= 2 && x.node && (activeNodes(s, nb!)[x.node] ?? 0) > 0 && (activeNodes(s, nb!)[OWN_NODE(x.tier)] ?? 0) > 0)) // point 959: and its own comforts bought
           for (const g of u.quarters?.[i.tier] ?? []) if (hasAccess(s, u.id, g) && (free || (s.stock[g] ?? 0) > EPS))
             items.push({ tier: goodLevel(s, need, g, i.tier), own: i.tier, good: g, cover: 1, eff: ne[i.node!] ?? 1 });
       } else for (const i of needItems(need).filter(x => x.tier === 1 && x.goods.length)) items.push({ tier: 1, own: 1, good: i.goods[0]!, cover: 1, eff: 1 });

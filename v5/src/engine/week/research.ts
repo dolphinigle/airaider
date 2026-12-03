@@ -393,6 +393,8 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
         const odds = timesText(P.relic.noticeStrength);
         return { effect: e('special', 'building', 0, ''), line: n.id === TYPE_NOTICE ? `name one of the crafting skill's Types: each relic it brings leans to that Type's pieces ${odds}, free` : `name a skill: each relic it brings has it as its Skill quality ${odds}, free` };
       }
+      // D-1103 point 959: the own comforts node lets each merc draw its own picks of that tier
+      if (/^special:own\d$/.test(n.id)) return { effect: e('special', 'building', 0, ''), line: `each merc may draw its own tier-${n.tier} Quarters picks (on its card) beside the Dormitory's tier-${n.tier} goods, while the stock holds them. ⚠ Very hard to satisfy: each merc's picks are random, so they want different goods and most go without unless you stock many kinds` };
       // D-0929, D-0931: the portions node raises how far each good's spending bar goes on the Needs screen
       if (NEED_OF[name] && /^special:portions\d$/.test(n.id)) return { effect: e('special', 'building', 0, ''), line: `each ${needName(NEED_OF[name])} good's bar on the Needs screen goes up to tier ${n.tier}: a raised good draws tier ${n.tier}'s portion and gives tier ${n.tier}'s points` };
       // D-1016: the place upgrade opens the worker place; the building already serves with nobody in it

@@ -4,6 +4,10 @@ Open designer feedback from the current v5 playtest. Keep this list curated as m
 
 ## Open
 
+### BT-024 — The Dormitory's three Own comforts buys (D-1103 point 959)
+
+The designer: "i think should ask player to buy since otherwise its a surprise", "yes do that". The mercs' own Quarters picks (tiers 2-4) now open with a Dormitory buy a tier, Own / Fine own / Lavish own comforts, priced as the servings node of the tier (gold and goods, no Prestige; 125 / 487 / 3641 g today). Three more buys in the Dormitory's tree: put them on the paper's upgrade count, and check the extras' draw against the tier's Quarters budget once a merc's picks are bought (the designer: "its VERY hard to satisfy that need ... because its random").
+
 ### BT-001 — Too much Prestige in the early game
 
 **Priority:** high · **Status:** DONE in the night pass (D-0422, E-0101; fix round D-0424, E-0102): blanket removed, ladder built (first rung 32, paid in weeks 2 to 4, never from the starting baseline, rungs spread), Prestige yields offset · **Reported:** 2026-11-04

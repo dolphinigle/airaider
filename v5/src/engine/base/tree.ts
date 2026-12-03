@@ -215,6 +215,8 @@ function buildTree(name: string): NodeDef[] {
   // the tier-1 step (balance-numbers.md "The target split over the sources": a step a tier, T1 to T4): a named tier-1 upgrade, last so the other nodes keep their places
   // D-1122 (D-1103 point 368): every building's one T5 upgrade, +P.factions.t5Mod Effectiveness, bought at tier 4 once its blueprint is owned; last, so every other node keeps its place
   out.push({ id: T5_NODE, label: 'T5 upgrade', kind: 'special', tier: 4, parent: 't4', max: 1 });
+  // D-1103 point 959: Quarters' own comforts, one a tier, after everything so every other node keeps its place
+  if (need === 'Quarters') for (let t = 2; t <= 4; t++) out.push({ id: OWN_NODE(t), label: OWN_NAME(t), kind: 'special', tier: t, parent: tierParent(t), max: 1 });
   return out;
 }
 // ------------------------------------------------------------ the Market's stall (D-1138, FT-049; D-1103 point 585)
@@ -257,6 +259,10 @@ export const SUPPLIES_NAME = (t: number): string => `${t >= 4 ? 'Lavish' : 'Fine
 export const LIFT_NODE = (t: number): string => `special:portions${t}`;
 /** The portions node's name in both UIs (the wording rules name steps, never "Tier"): Second / Fine / Lavish servings for tier 2 / 3 / 4. */
 export const PORTIONS_NAME = (t: number): string => `${['Second', 'Fine', 'Lavish'][t - 2] ?? 'Lavish'} servings`;
+/** D-1103 point 959 (the designer: "i think should ask player to buy since otherwise its a surprise"): the Dormitory's node that lets the
+ *  mercs' own Quarters goods of tier t (2-4) be drawn, beside the tier's fixed item; Own / Fine own / Lavish own comforts. */
+export const OWN_NODE = (t: number): string => `special:own${t}`;
+export const OWN_NAME = (t: number): string => `${['', 'Fine own', 'Lavish own'][t - 2] ?? 'Lavish own'} comforts`.replace(/^ /, 'Own ');
 /** D-0790: the decay research node's id (in P.base.decaySlow.building's tree). */
 export const DECAY_NODE = 'special:decay';
 export const nodeDef = (building: string, id: string): NodeDef | undefined => treeOf(building).find(n => n.id === id);
@@ -365,7 +371,8 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
       // nodes dimmed a seed's other upgrades into a Prestige stall (the confirm's seed 1: 21 rungs at week 120, Prestige the wall 71% of weeks)
       // D-0978: the Arsenal's item unlocks cost gold and goods only, never Prestige ("no prestige cost, just gold and goods")
       // D-1068: the Kin notices are cosmetic: no Prestige
-      const cost = priced(building, c.half![h!]!, h!, 1, /^special:portions\d$/.test(n.id) || building === P.items.building || KIN_NODES.includes(n.id) ? 0 : held(nt));
+      // D-1103 point 959: the own comforts are priced as the servings of their tier, no Prestige either
+      const cost = priced(building, c.half![h!]!, h!, 1, /^special:(portions|own)\d$/.test(n.id) || building === P.items.building || KIN_NODES.includes(n.id) ? 0 : held(nt));
       // D-0305, D-0308: a gathered good's yield upgrade costs some of that good (a seed); recipes and starting goods do not.
       // D-1103 point 319: only a good grown from its own stock (P.base.seedGoods: the crops, the mushrooms' spawn)
       const src = n.good ? GOODS[n.good]?.sources.find(x => x.building === building) : undefined;

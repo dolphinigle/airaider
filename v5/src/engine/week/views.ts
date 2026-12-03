@@ -9,7 +9,7 @@ import { P } from '../params';
 import { stallFamilies } from '../base/stall';
 import { holdOrder, boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungReward, rungsPaid, relicMorale, RELIQUARY, graceLine, graceView, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialUnits, placeTier, prestigeCovers } from '../base/rules';
-import { goodValue, inputUnits, isPrestigeBuilding, needItems } from '../base/tree';
+import { OWN_NODE, goodValue, inputUnits, isPrestigeBuilding, needItems } from '../base/tree';
 import { buildingTicketOdds, ticketIr, moraleNeed, overLost, innLookFor, looksLines, noticeLines, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
@@ -819,7 +819,7 @@ export function quartersPicks(s: GameState, m: Merc): QuartersPick[] {
   const d = s.base.buildings.Dormitory, act = d ? activeNodes(s, d) : {};
   const node = (t: number): string | null => needItems('Quarters').find(i => i.tier === t && i.node)?.node ?? null;
   return [2, 3, 4].flatMap(t => (m.quarters?.[t] ?? []).map(good => ({
-    tier: t, good, icon: goodGlyph(good), open: !!node(t) && (act[node(t)!] ?? 0) > 0, held: (s.stock[good] ?? 0) > 1e-9, on: hasAccess(s, m.id, good),
+    tier: t, good, icon: goodGlyph(good), open: !!node(t) && (act[node(t)!] ?? 0) > 0 && (act[OWN_NODE(t)] ?? 0) > 0, /* D-1103 point 959 */ held: (s.stock[good] ?? 0) > 1e-9, on: hasAccess(s, m.id, good),
   })));
 }
 /** The picks in words, both UIs: "T2 rugs, candles · T3 velvet (in stock), cage · T4 ...", with what serves them. */
@@ -827,5 +827,5 @@ export function quartersText(s: GameState, m: Merc): string {
   const ps = quartersPicks(s, m);
   if (!ps.length) return '';
   const tier = (t: number): string => `T${t} ${ps.filter(p => p.tier === t).map(p => `${p.good}${!p.on ? ' (off)' : p.open && p.held ? ' (served)' : p.held ? ' (in stock)' : ''}`).join(', ')}`;
-  return `${[2, 3, 4].map(tier).join(' · ')} (extras beside the Dormitory's own goods: each served once the Dormitory has its tier's goods, while the stock holds it)`;
+  return `${[2, 3, 4].map(tier).join(' · ')} (extras beside the Dormitory's own goods: each served once the Dormitory has its tier's goods and its own comforts, while the stock holds it)`;
 }
