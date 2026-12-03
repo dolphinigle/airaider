@@ -20,11 +20,11 @@ At the first subscription reset, 1,125 of 2,032 enemy sources and 1,363 of 2,380
 
 ## Resumed production
 
-At 2026-12-03 21:05:43 UTC, 3,973 of 4,412 sources had passed. The game registry and runtime paths verify 1,308 new sets (560 boss, 352 normal and 396 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,869/2,032 and LOCATION sources are at 2,104/2,380. 116 new or restored sites have installed cuts, and 340 sites are active. 1015 new sets have ten-frame Luna effects reads. 293 use the game's alpha-based effects fallback.
+At 2026-12-03 21:49:48 UTC, 4,101 of 4,412 sources had passed. The game registry and runtime paths verify 1,359 new sets (560 boss, 352 normal and 447 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,919/2,032 and LOCATION sources are at 2,182/2,380. 120 new or restored sites have installed cuts, and 340 sites are active. 1118 new sets have ten-frame Luna effects reads. 241 use the game's alpha-based effects fallback.
 
-The 1,300-set check traced the Inquisitors Witch portrait edge to the staff finial in its native idle. The Inquisitors Paladin recovery passed all ten poses and its eleven installed WebPs matched the reviewed cuts. Wolfkin Tribes remains in staging.
+The 1,350-set Luna review passed Elven Woods Paladin and Golems Thrower, including the detached rock in the throw pose. Wolfkin Tribes has eight staged sites. Its Unoccupied Crown room now has real sky alpha and a solid floor after a focused repair.
 
-Finish Wolfkin Tribes, Zombies and the eligible elite sheets. Preserve the Slimes Rogue, Devils Shooter and Dragons Paladin elite moderation holds.
+Finish and review Wolfkin Tribes and Zombies. Continue eligible elites and ten-frame effects reads. Three elite moderation holds remain.
 
 
 ## Production checks

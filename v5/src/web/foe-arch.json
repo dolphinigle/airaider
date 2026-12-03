@@ -854,6 +854,11 @@
     "drawnCm": 263,
     "splash": true
   },
+  "constructs--guardian--elite": {
+    "type": "Constructs",
+    "cm": 231,
+    "drawnCm": 231
+  },
   "constructs--heavyweight": {
     "type": "Constructs",
     "cm": 230,
@@ -2757,6 +2762,11 @@
     "drawnCm": 212,
     "splash": true
   },
+  "elven-woods--alchemist--elite": {
+    "type": "Elven Woods",
+    "cm": 200,
+    "drawnCm": 200
+  },
   "elven-woods--animal-master": {
     "type": "Elven Woods",
     "cm": 170,
@@ -2767,6 +2777,11 @@
     "cm": 240,
     "drawnCm": 240,
     "splash": true
+  },
+  "elven-woods--animal-master--elite": {
+    "type": "Elven Woods",
+    "cm": 187,
+    "drawnCm": 187
   },
   "elven-woods--area-damage-wizard": {
     "type": "Elven Woods",
@@ -2779,6 +2794,11 @@
     "drawnCm": 228,
     "splash": true
   },
+  "elven-woods--area-damage-wizard--elite": {
+    "type": "Elven Woods",
+    "cm": 207,
+    "drawnCm": 207
+  },
   "elven-woods--balanced-fighter": {
     "type": "Elven Woods",
     "cm": 186,
@@ -2789,6 +2809,11 @@
     "cm": 215,
     "drawnCm": 215,
     "splash": true
+  },
+  "elven-woods--balanced-fighter--elite": {
+    "type": "Elven Woods",
+    "cm": 205,
+    "drawnCm": 205
   },
   "elven-woods--frontline-mage": {
     "type": "Elven Woods",
@@ -2801,6 +2826,11 @@
     "drawnCm": 240,
     "splash": true
   },
+  "elven-woods--frontline-mage--elite": {
+    "type": "Elven Woods",
+    "cm": 191,
+    "drawnCm": 191
+  },
   "elven-woods--guardian": {
     "type": "Elven Woods",
     "cm": 192,
@@ -2811,6 +2841,11 @@
     "cm": 235,
     "drawnCm": 235,
     "splash": true
+  },
+  "elven-woods--guardian--elite": {
+    "type": "Elven Woods",
+    "cm": 211,
+    "drawnCm": 211
   },
   "elven-woods--heavyweight": {
     "type": "Elven Woods",
@@ -2823,6 +2858,11 @@
     "drawnCm": 240,
     "splash": true
   },
+  "elven-woods--heavyweight--elite": {
+    "type": "Elven Woods",
+    "cm": 216,
+    "drawnCm": 216
+  },
   "elven-woods--hexer": {
     "type": "Elven Woods",
     "cm": 174,
@@ -2833,6 +2873,11 @@
     "cm": 230,
     "drawnCm": 230,
     "splash": true
+  },
+  "elven-woods--hexer--elite": {
+    "type": "Elven Woods",
+    "cm": 191,
+    "drawnCm": 191
   },
   "elven-woods--paladin": {
     "type": "Elven Woods",
@@ -2845,6 +2890,11 @@
     "drawnCm": 222,
     "splash": true
   },
+  "elven-woods--paladin--elite": {
+    "type": "Elven Woods",
+    "cm": 209,
+    "drawnCm": 209
+  },
   "elven-woods--rogue": {
     "type": "Elven Woods",
     "cm": 172,
@@ -2855,6 +2905,11 @@
     "cm": 222,
     "drawnCm": 222,
     "splash": true
+  },
+  "elven-woods--rogue--elite": {
+    "type": "Elven Woods",
+    "cm": 189,
+    "drawnCm": 189
   },
   "elven-woods--shooter": {
     "type": "Elven Woods",
@@ -2867,6 +2922,11 @@
     "drawnCm": 216,
     "splash": true
   },
+  "elven-woods--shooter--elite": {
+    "type": "Elven Woods",
+    "cm": 205,
+    "drawnCm": 205
+  },
   "elven-woods--single-target-wizard": {
     "type": "Elven Woods",
     "cm": 170,
@@ -2877,6 +2937,11 @@
     "cm": 225,
     "drawnCm": 225,
     "splash": true
+  },
+  "elven-woods--single-target-wizard--elite": {
+    "type": "Elven Woods",
+    "cm": 187,
+    "drawnCm": 187
   },
   "elven-woods--sniper": {
     "type": "Elven Woods",
@@ -2889,6 +2954,11 @@
     "drawnCm": 228,
     "splash": true
   },
+  "elven-woods--sniper--elite": {
+    "type": "Elven Woods",
+    "cm": 194,
+    "drawnCm": 194
+  },
   "elven-woods--support-mage": {
     "type": "Elven Woods",
     "cm": 172,
@@ -2899,6 +2969,11 @@
     "cm": 230,
     "drawnCm": 230,
     "splash": true
+  },
+  "elven-woods--support-mage--elite": {
+    "type": "Elven Woods",
+    "cm": 189,
+    "drawnCm": 189
   },
   "elven-woods--thrower": {
     "type": "Elven Woods",
@@ -2911,6 +2986,11 @@
     "drawnCm": 232,
     "splash": true
   },
+  "elven-woods--thrower--elite": {
+    "type": "Elven Woods",
+    "cm": 187,
+    "drawnCm": 187
+  },
   "elven-woods--witch": {
     "type": "Elven Woods",
     "cm": 172,
@@ -2921,6 +3001,11 @@
     "cm": 222,
     "drawnCm": 222,
     "splash": true
+  },
+  "elven-woods--witch--elite": {
+    "type": "Elven Woods",
+    "cm": 189,
+    "drawnCm": 189
   },
   "ensorcelled-thralls--alchemist": {
     "type": "Ensorcelled thralls",
@@ -2948,6 +3033,11 @@
     "cm": 235,
     "drawnCm": 235,
     "splash": true
+  },
+  "ensorcelled-thralls--animal-master--elite": {
+    "type": "Ensorcelled thralls",
+    "cm": 189,
+    "drawnCm": 189
   },
   "ensorcelled-thralls--area-damage-wizard": {
     "type": "Ensorcelled thralls",
@@ -3055,6 +3145,11 @@
     "cm": 235,
     "drawnCm": 235,
     "splash": true
+  },
+  "ensorcelled-thralls--paladin--elite": {
+    "type": "Ensorcelled thralls",
+    "cm": 202,
+    "drawnCm": 202
   },
   "ensorcelled-thralls--rogue": {
     "type": "Ensorcelled thralls",
@@ -3691,6 +3786,11 @@
     "drawnCm": 205,
     "splash": true
   },
+  "golems--alchemist--elite": {
+    "type": "Golems",
+    "cm": 99,
+    "drawnCm": 99
+  },
   "golems--animal-master": {
     "type": "Golems",
     "cm": 195,
@@ -3701,6 +3801,11 @@
     "cm": 228,
     "drawnCm": 228,
     "splash": true
+  },
+  "golems--animal-master--elite": {
+    "type": "Golems",
+    "cm": 215,
+    "drawnCm": 215
   },
   "golems--area-damage-wizard": {
     "type": "Golems",
@@ -3713,6 +3818,11 @@
     "drawnCm": 252,
     "splash": true
   },
+  "golems--area-damage-wizard--elite": {
+    "type": "Golems",
+    "cm": 226,
+    "drawnCm": 226
+  },
   "golems--balanced-fighter": {
     "type": "Golems",
     "cm": 190,
@@ -3723,6 +3833,11 @@
     "cm": 240,
     "drawnCm": 240,
     "splash": true
+  },
+  "golems--balanced-fighter--elite": {
+    "type": "Golems",
+    "cm": 209,
+    "drawnCm": 209
   },
   "golems--frontline-mage": {
     "type": "Golems",
@@ -3735,6 +3850,11 @@
     "drawnCm": 260,
     "splash": true
   },
+  "golems--frontline-mage--elite": {
+    "type": "Golems",
+    "cm": 237,
+    "drawnCm": 237
+  },
   "golems--guardian": {
     "type": "Golems",
     "cm": 215,
@@ -3745,6 +3865,11 @@
     "cm": 330,
     "drawnCm": 248,
     "splash": true
+  },
+  "golems--guardian--elite": {
+    "type": "Golems",
+    "cm": 237,
+    "drawnCm": 237
   },
   "golems--heavyweight": {
     "type": "Golems",
@@ -3757,6 +3882,11 @@
     "drawnCm": 238,
     "splash": true
   },
+  "golems--heavyweight--elite": {
+    "type": "Golems",
+    "cm": 248,
+    "drawnCm": 248
+  },
   "golems--hexer": {
     "type": "Golems",
     "cm": 186,
@@ -3767,6 +3897,11 @@
     "cm": 270,
     "drawnCm": 270,
     "splash": true
+  },
+  "golems--hexer--elite": {
+    "type": "Golems",
+    "cm": 205,
+    "drawnCm": 205
   },
   "golems--paladin": {
     "type": "Golems",
@@ -3779,6 +3914,11 @@
     "drawnCm": 280,
     "splash": true
   },
+  "golems--paladin--elite": {
+    "type": "Golems",
+    "cm": 220,
+    "drawnCm": 220
+  },
   "golems--rogue": {
     "type": "Golems",
     "cm": 95,
@@ -3789,6 +3929,11 @@
     "cm": 225,
     "drawnCm": 225,
     "splash": true
+  },
+  "golems--rogue--elite": {
+    "type": "Golems",
+    "cm": 105,
+    "drawnCm": 105
   },
   "golems--shooter": {
     "type": "Golems",
@@ -3801,6 +3946,11 @@
     "drawnCm": 239,
     "splash": true
   },
+  "golems--shooter--elite": {
+    "type": "Golems",
+    "cm": 198,
+    "drawnCm": 198
+  },
   "golems--single-target-wizard": {
     "type": "Golems",
     "cm": 172,
@@ -3811,6 +3961,11 @@
     "cm": 250,
     "drawnCm": 250,
     "splash": true
+  },
+  "golems--single-target-wizard--elite": {
+    "type": "Golems",
+    "cm": 189,
+    "drawnCm": 189
   },
   "golems--sniper": {
     "type": "Golems",
@@ -3823,6 +3978,11 @@
     "drawnCm": 241,
     "splash": true
   },
+  "golems--sniper--elite": {
+    "type": "Golems",
+    "cm": 220,
+    "drawnCm": 220
+  },
   "golems--support-mage": {
     "type": "Golems",
     "cm": 190,
@@ -3833,6 +3993,11 @@
     "cm": 260,
     "drawnCm": 260,
     "splash": true
+  },
+  "golems--support-mage--elite": {
+    "type": "Golems",
+    "cm": 209,
+    "drawnCm": 209
   },
   "golems--thrower": {
     "type": "Golems",
@@ -3845,6 +4010,11 @@
     "drawnCm": 253,
     "splash": true
   },
+  "golems--thrower--elite": {
+    "type": "Golems",
+    "cm": 226,
+    "drawnCm": 226
+  },
   "golems--witch": {
     "type": "Golems",
     "cm": 92,
@@ -3855,6 +4025,11 @@
     "cm": 230,
     "drawnCm": 230,
     "splash": true
+  },
+  "golems--witch--elite": {
+    "type": "Golems",
+    "cm": 101,
+    "drawnCm": 101
   },
   "greenskins--alchemist": {
     "type": "Greenskins",
@@ -6774,6 +6949,11 @@
     "drawnCm": 215,
     "splash": true
   },
+  "spirits--alchemist--elite": {
+    "type": "Spirits",
+    "cm": 198,
+    "drawnCm": 198
+  },
   "spirits--animal-master": {
     "type": "Spirits",
     "cm": 186,
@@ -6784,6 +6964,11 @@
     "cm": 215,
     "drawnCm": 215,
     "splash": true
+  },
+  "spirits--animal-master--elite": {
+    "type": "Spirits",
+    "cm": 205,
+    "drawnCm": 205
   },
   "spirits--area-damage-wizard": {
     "type": "Spirits",
@@ -6796,6 +6981,11 @@
     "drawnCm": 267,
     "splash": true
   },
+  "spirits--area-damage-wizard--elite": {
+    "type": "Spirits",
+    "cm": 237,
+    "drawnCm": 237
+  },
   "spirits--balanced-fighter": {
     "type": "Spirits",
     "cm": 192,
@@ -6806,6 +6996,11 @@
     "cm": 228,
     "drawnCm": 228,
     "splash": true
+  },
+  "spirits--balanced-fighter--elite": {
+    "type": "Spirits",
+    "cm": 211,
+    "drawnCm": 211
   },
   "spirits--frontline-mage": {
     "type": "Spirits",
@@ -6818,6 +7013,11 @@
     "drawnCm": 245,
     "splash": true
   },
+  "spirits--frontline-mage--elite": {
+    "type": "Spirits",
+    "cm": 215,
+    "drawnCm": 215
+  },
   "spirits--guardian": {
     "type": "Spirits",
     "cm": 198,
@@ -6828,6 +7028,11 @@
     "cm": 340,
     "drawnCm": 292,
     "splash": true
+  },
+  "spirits--guardian--elite": {
+    "type": "Spirits",
+    "cm": 218,
+    "drawnCm": 218
   },
   "spirits--heavyweight": {
     "type": "Spirits",
@@ -6840,6 +7045,11 @@
     "drawnCm": 270,
     "splash": true
   },
+  "spirits--heavyweight--elite": {
+    "type": "Spirits",
+    "cm": 253,
+    "drawnCm": 222
+  },
   "spirits--hexer": {
     "type": "Spirits",
     "cm": 110,
@@ -6850,6 +7060,11 @@
     "cm": 260,
     "drawnCm": 260,
     "splash": true
+  },
+  "spirits--hexer--elite": {
+    "type": "Spirits",
+    "cm": 121,
+    "drawnCm": 121
   },
   "spirits--paladin": {
     "type": "Spirits",
@@ -6862,6 +7077,11 @@
     "drawnCm": 245,
     "splash": true
   },
+  "spirits--paladin--elite": {
+    "type": "Spirits",
+    "cm": 213,
+    "drawnCm": 213
+  },
   "spirits--rogue": {
     "type": "Spirits",
     "cm": 150,
@@ -6872,6 +7092,11 @@
     "cm": 205,
     "drawnCm": 205,
     "splash": true
+  },
+  "spirits--rogue--elite": {
+    "type": "Spirits",
+    "cm": 165,
+    "drawnCm": 153
   },
   "spirits--shooter": {
     "type": "Spirits",
@@ -6884,6 +7109,11 @@
     "drawnCm": 210,
     "splash": true
   },
+  "spirits--shooter--elite": {
+    "type": "Spirits",
+    "cm": 110,
+    "drawnCm": 110
+  },
   "spirits--single-target-wizard": {
     "type": "Spirits",
     "cm": 176,
@@ -6894,6 +7124,11 @@
     "cm": 215,
     "drawnCm": 215,
     "splash": true
+  },
+  "spirits--single-target-wizard--elite": {
+    "type": "Spirits",
+    "cm": 194,
+    "drawnCm": 194
   },
   "spirits--sniper": {
     "type": "Spirits",
@@ -6906,6 +7141,11 @@
     "drawnCm": 235,
     "splash": true
   },
+  "spirits--sniper--elite": {
+    "type": "Spirits",
+    "cm": 196,
+    "drawnCm": 196
+  },
   "spirits--support-mage": {
     "type": "Spirits",
     "cm": 172,
@@ -6916,6 +7156,11 @@
     "cm": 260,
     "drawnCm": 260,
     "splash": true
+  },
+  "spirits--support-mage--elite": {
+    "type": "Spirits",
+    "cm": 189,
+    "drawnCm": 189
   },
   "spirits--thrower": {
     "type": "Spirits",
@@ -6928,6 +7173,11 @@
     "drawnCm": 215,
     "splash": true
   },
+  "spirits--thrower--elite": {
+    "type": "Spirits",
+    "cm": 198,
+    "drawnCm": 198
+  },
   "spirits--witch": {
     "type": "Spirits",
     "cm": 165,
@@ -6938,6 +7188,11 @@
     "cm": 200,
     "drawnCm": 200,
     "splash": true
+  },
+  "spirits--witch--elite": {
+    "type": "Spirits",
+    "cm": 182,
+    "drawnCm": 182
   },
   "tribesmen--alchemist": {
     "type": "Tribesmen",
