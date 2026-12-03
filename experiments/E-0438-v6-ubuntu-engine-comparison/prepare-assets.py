@@ -21,7 +21,13 @@ for name in ("brann", "orc"):
         with Image.open(source) as image:
             image.save(assets / f"{name}-{pose}.png")
             records[name][pose] = {"size": list(image.size), **anchors[name]["frames"].get(pose, {})}
-source = root / "v5/public/loc/ruins/vampires/raw/room-castle-hall.png"
-copyfile(source, assets / "hall.png")
+source = root / "v5/public/loc/ruins/vampires/cut/room-castle-hall.png"
+# Use the finished transparent windows against a common dusk sky.
+with Image.open(source).convert("RGBA") as room:
+    sky = Image.new("RGB", (1, room.height))
+    sky.putdata([(25 + 31*y//room.height, 35 + 33*y//room.height, 60 + 26*y//room.height) for y in range(room.height)])
+    background = sky.resize(room.size).convert("RGBA")
+    background.alpha_composite(room)
+    background.convert("RGB").save(assets / "hall.png")
 (assets / "anchors.json").write_text(json.dumps(records, indent=2))
 copyfile(here / "fixture.json", assets / "fixture.json")

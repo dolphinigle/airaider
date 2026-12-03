@@ -1,0 +1,8 @@
+.godot/
+.nuget/
+.dotnet-home/
+bin/
+obj/
+nuget.config
+*.uid
+export_presets.cfg
