@@ -20,11 +20,11 @@ At the first subscription reset, 1,125 of 2,032 enemy sources and 1,363 of 2,380
 
 ## Resumed production
 
-At 2026-12-03 22:19:04 UTC, 4,189 of 4,412 sources had passed. The game registry and runtime paths verify 1,395 new sets (560 boss, 352 normal and 483 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,956/2,032 and LOCATION sources are at 2,233/2,380. 123 new or restored sites have installed cuts, and 350 sites are active. 1187 new sets have ten-frame Luna effects reads. 208 use the game's alpha-based effects fallback.
+At 2026-12-03 22:29:44 UTC, 4,220 of 4,412 sources had passed. The game registry and runtime paths verify 1,404 new sets (560 boss, 352 normal and 492 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,967/2,032 and LOCATION sources are at 2,253/2,380. 125 new or restored sites have installed cuts, and 350 sites are active. 1202 new sets have ten-frame Luna effects reads. 202 use the game's alpha-based effects fallback.
 
-Wolfkin Tribes added ten sites. All 350 active PNGs match the native cuts Luna reviewed. The Stirrup Pool repair changed only 30,833 sky alpha samples and preserved every RGB sample, the ropes, the basin details and the full floor. Typecheck, 33 affected tests and the isolated server checks passed.
+The 1,400-set Luna review passed Celestials Heavyweight and Bandits Frontline Mage after native inspection. The recovered Constructs Balanced Fighter and Celestials Area Damage Wizard game cuts each match all eleven staged WebPs after a detached divider was removed.
 
-Finish and review the ten Zombies sites. Continue eligible elite sheets and effects reads. Slimes Rogue, Devils Shooter and Dragons Paladin elite remain on moderation hold.
+Finish the eligible elites, their ten-frame effects reads and the ten Zombies sites. Maintain the three provider moderation holds.
 
 
 ## Production checks
