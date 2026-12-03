@@ -70,7 +70,7 @@ await shot('research-bought');
 // 2. the Work Yard's card: its short place buy (a Laborer place, short of clay) has the button too
 await page.locator('.shead button:has-text("Back"), .shead button:has-text("←")').first().click();
 await page.waitForSelector('[data-testid="hold"]');
-await page.locator('.hroom[data-building="Work Yard"]').dispatchEvent('click'); await page.locator('[data-testid="room-open"]').click(); // the hold: the room flies in; Open
+await page.locator('.hroom[data-building="Work Yard"]').dispatchEvent('click'); // the hold: a click opens the room (point 949)
 await page.waitForSelector('[data-testid="building-card"]');
 const pbtn = page.locator('[data-testid="place-buy"] [data-testid="topup"] button');
 check((await pbtn.count()) >= 1, 'the card\'s short place buy shows Buy & upgrade');

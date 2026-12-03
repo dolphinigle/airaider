@@ -58,9 +58,9 @@ const popup = async (sel, where, how = 'click', force = false) => {
   await page.keyboard.press('Escape');
   check(await page.locator(POP).count() === 0 && at === await page.evaluate(() => location.hash + document.querySelector('h2')?.textContent), `${where}: Esc closes it and the screen stays`);
 };
-const door = async (label, wait) => { // a door, or a room that owns the screen (it flies in; its panel's Open)
+const door = async (label, wait) => { // a door, or a room that owns the screen (one click opens it, point 949)
   const room = page.locator(`.hroom[data-door="${DOOR[label]}"]`);
-  if (await room.count()) { await room.first().dispatchEvent('click'); await click('[data-testid="room-open"]'); } else await click(`[data-door="${DOOR[label]}"]`);
+  if (await room.count()) { await room.first().dispatchEvent('click'); } else await click(`[data-door="${DOOR[label]}"]`);
   await page.waitForSelector(wait);
 };
 
@@ -75,13 +75,12 @@ await page.waitForSelector('[data-testid="paper"], [data-testid="hold"] .hroom')
 if (await page.locator('[data-testid="paper"]').count()) await back();
 await shot('base');
 check(await page.locator('[data-testid="tray"] [data-testid="tray-card"]').count() >= 1 && await page.locator('[data-testid="bench"], [data-testid="enddock"]').count() === 0, 'Base: the unit tray, no bench or second bottom bar');
-await page.locator('.hroom[data-building="Work Yard"]').first().dispatchEvent('click'); await popup('[data-testid="room-panel"] .k-pc', 'Hold room panel'); await page.keyboard.press('Escape'); // the flown-in room's faces open the card
 
 await door('Job board', '[data-testid="job-tile"]'); await shot('jobs'); await back();
 for (const b of ['Work Yard', 'Mess Hall', 'War Room', 'Dormitory']) {
   const room = page.locator(`.hroom[data-building="${b}"]`).first();
   if (!(await room.count())) continue;
-  await room.dispatchEvent('click'); await click('[data-testid="room-open"]'); // the hold: the room flies in; Open
+  await room.dispatchEvent('click'); // the hold: a click opens the room (point 949)
   await page.waitForSelector('[data-testid="building-card"], .grid.rooms');
   await shot(`building-${b.toLowerCase().replace(/\W+/g, '-')}`);
   await back();

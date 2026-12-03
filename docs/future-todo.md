@@ -624,3 +624,9 @@ To decide:
 The designer's first guess is that the scripts belong to the AI server's architecture; to be settled.
 
 Builds on FT-064 (our own AI server) and D-1227 (its production design, Cloud Run), and on the monorepo sketch on the AI server page, design/ai-server.artifact.html.
+
+## FT-069 — The hold shows a new build at once
+
+**Status:** v6 (the real game). **Reported:** 2026-12-03
+
+On Claude's base-flow list (D-1103 point 949): a room built in the hold is not drawn as built until the view is panned. The designer, verbatim: "(2) minor, ignore until v6 the real game."

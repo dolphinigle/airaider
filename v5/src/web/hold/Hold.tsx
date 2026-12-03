@@ -1,12 +1,12 @@
 // The hold (D-1193..D-1207): the base screen as a painted side-on cross-section. The world (scene.ts) sits in a stage that fills the
 // window (D-1103 point 913: the five rooms span it; the stock panel and the hero list float over it, App.tsx) with free zoom (wheel and
-// -/+, k 0.5..4.5: below 1 the player sees past the floating panels), drag to pan, and a click on a room flies in to its picture with a panel (name, tier, output, faces, its
-// door); Esc or "← the hold" flies back. The bottom bar holds the view switches, kept in the prefs: the layer (Rooms; Build, BuildLayer.tsx;
+// -/+, k 0.5..4.5: below 1 the player sees past the floating panels), drag to pan, and a click on a room opens it (D-1103 point 949: its own screen, else its card; a right-click its card) and a click
+// on an open slot the build menu. The bottom bar holds the view switches, kept in the prefs: the layer (Rooms; Build, BuildLayer.tsx;
 // Jobs comes later), Painted / Chibi, the foreground level, the labels (All / Titles / Off) and the zoom. Labels and panels are drawn at screen
 // size over the world (the --inv counter-scale), so they read at every zoom. The doors, the Library guide and the build menu stay.
 
 import { memo, useEffect, useMemo, useRef, useState, type CSSProperties, type MouseEvent, type PointerEvent as RPointerEvent, type ReactNode } from 'react';
-import type { BuildingState, Choice, GameState } from '../../engine/types';
+import type { Choice, GameState } from '../../engine/types';
 import { awayIds, baseBiome, baseBiomeLine, buildingKey, buildingTree, cellKey, parseCell, eventBanner, inventoryLine, inventoryOpen, relicMenuOpen, relicMenuState, seasonAt, sectorOf, slotOf, tileWaste, type Cell } from '../../engine/index';
 import { GoodOr } from '../GoodIcon';
 import { byId, findChoice, mercFace, unitById } from '../look';
@@ -45,7 +45,7 @@ const SCREEN_OF: Record<string, string> = {
 };
 const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI'];
 const OPEN_NAME = (floor: number): string => (floor > 0 ? 'Foundation' : floor === 0 ? 'Open lot' : 'Dug room');
-const KMIN = 0.5, KMAX = 4.5, PANEL = 132; // the zoom's limits (k 1 is the fit; point 913: zoom out to see under the floating panels); the fly-in panel's height (px)
+const KMIN = 0.5, KMAX = 4.5; // the zoom's limits (k 1 is the fit; point 913: zoom out to see under the floating panels)
 
 /** A display-only switch from the page's address (?tier=1..6 paints every room in one tier; ?season=1..4), for reviewing the art. */
 const dev = (k: string, max: number): number | undefined => {
@@ -153,7 +153,7 @@ function Seg<T extends string>({ label, value, items, onPick, testid }: { label:
   </span>;
 }
 
-type Cam = { k: number; fx: number; fy: number; fly?: string; anim?: boolean };
+type Cam = { k: number; fx: number; fy: number; anim?: boolean };
 
 export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) {
   const v: HoldView = { ...VIEW, ...prefs.hold };
@@ -179,7 +179,7 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
   const fits = useMemo(() => (heldU ? fitsOf(s, d.plans, heldU) : []), [s, d.plans, heldU]);
   const jobFit = new Map(fits.map(f => [f.building, f])), bestB = fits[0] && fits[0].gain > 0 ? fits[0].building : null;
 
-  // the camera: the zoom k over the fit, and the world point at the stage's centre; a fly-in is not held inside the world's edges
+  // the camera: the zoom k over the fit, and the world point at the stage's centre
   const stage = useRef<HTMLDivElement | null>(null);
   const [size, setSize] = useState({ w: 0, h: 0 });
   useEffect(() => {
@@ -196,7 +196,7 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
   const [cam, setCam] = useState<Cam>(() => ({ k: 1, fx: fr.hw / 2, fy: fr.h / 2 })); // opens on the hold's middle (a world lower than the stage: its ground at the bottom)
   const place = (c: Cam): { S: number; tx: number; ty: number } => {
     const S = fit * c.k;
-    return { S, ...viewAt(fr, size.w, size.h, S, c.fx, c.fy, !!c.fly) };
+    return { S, ...viewAt(fr, size.w, size.h, S, c.fx, c.fy, false) };
   };
   const held = (c: Cam): Cam => { const p = place(c); return { ...c, fx: (size.w / 2 - p.tx) / (p.S || 1), fy: (size.h / 2 - p.ty) / (p.S || 1) }; };
   const geo = useRef({ place, held, fit }); geo.current = { place, held, fit };
@@ -221,21 +221,10 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
     el.addEventListener('wheel', wheel, { passive: false });
     return () => el.removeEventListener('wheel', wheel);
   });
-  const back = (): void => setCam(c => geo.current.held({ k: 1, fx: c.fx, fy: c.fy, anim: true }));
-  const flyTo = (it: Item): void => {
-    const k = (Math.min(size.w / RW, (size.h - PANEL) / RH) * 0.96) / (fit || 1), S = fit * k;
-    setCam({ k, fx: it.rect.x + RW / 2, fy: it.rect.y + RH / 2 + PANEL / 2 / (S || 1), fly: it.name, anim: true });
-  };
-  useEffect(() => {
-    if (!cam.fly) return;
-    const key = (e: KeyboardEvent): void => { if (e.key === 'Escape') back(); };
-    window.addEventListener('keydown', key);
-    return () => window.removeEventListener('keydown', key);
-  });
   // drag to pan (past 4 px; the click that ends a drag is swallowed)
   // the life layer (Life.tsx): painted only, on every layer, the Jobs layer's cards in front (point 918); breaks on the Rooms and Jobs layers at the full view
   const worldEl = useRef<HTMLDivElement | null>(null);
-  const life = useLife({ s, fr, items, on: painted, breaks: v.layer !== 'build' && !cam.fly && cam.k <= 1.001, root: worldEl });
+  const life = useLife({ s, fr, items, on: painted, breaks: v.layer !== 'build' && cam.k <= 1.001, root: worldEl });
   const drag = useRef<{ x: number; y: number; c: Cam; moved: boolean; mid?: boolean } | null>(null);
   const down = (e: RPointerEvent<HTMLDivElement>): void => {
     // D-1103 point 944, the designer: "need to be able to drag base by mid click hold so i can use it in like the job layer": the middle
@@ -260,22 +249,31 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
     const at = (e.target as HTMLElement).closest('[data-cell]')?.getAttribute('data-cell') ?? undefined;
     return { at, it: at ? rooms.find(i => `${i.col},${i.floor}` === at) : undefined };
   };
-  const click = (e: MouseEvent<HTMLDivElement>): void => {
-    if (skipClick.current) { skipClick.current = false; e.stopPropagation(); return; } // a pan's end: not a click (a held merc stays held, point 932)
-    const { it } = cellAt(e);
-    if (it?.name && v.layer === 'rooms') flyTo(it);
-  };
-  // D-1103 point 918, the designer: "clicking a room should open the room details" and "clicking an open slot should go to build menu",
-  // then "clicking should be changed to double click maybe., clicking and zooming is cute": a click flies in, a double click opens the
-  // room's door (its own screen, else its card: workers, places, tiles) or, on an open slot, the build menu for it ("+ Build here")
-  const dbl = (e: MouseEvent<HTMLDivElement>): void => {
-    // point 931, the designer: "double clicking room to open its menu should work from all layers, including job layer": a room, or its
-    // Jobs-layer card (a seat's face is picked up, not opened)
+  // D-1103 point 918, the designer: "clicking a room should open the room details" and "clicking an open slot should go to build menu";
+  // point 931: from every layer (a room, or its Jobs-layer card); point 949, the designer: "just switch most to single click. if player
+  // want to zoom they can just zoom manually. click should SELECT it like most games": on the Rooms layer one click opens the room's
+  // door (its own screen, else its card) or, on an open slot, the build menu; no fly-in. The Jobs layer's click picks its card (and
+  // drops a held merc), so a double click opens the room there; the Build layer's click is its own (the marks' buttons)
+  const openAt = (e: MouseEvent<HTMLDivElement>): void => {
     const t = e.target as HTMLElement;
-    if (t.closest('.hui, button, .jc-seat')) return;
+    if (t.closest('.hui, button, .jc-seat')) return; // a seat's face is picked up, not opened
     const { at, it } = cellAt(e), name = t.closest('[data-building]')?.getAttribute('data-building') ?? it?.name, door = name ? doorOf(cs, name) : undefined;
     if (door) { send(door); return; }
     if (at && !it?.name && s.base.hold.slots[at] === '') setMenu({ at: parseCell(at) });
+  };
+  const click = (e: MouseEvent<HTMLDivElement>): void => {
+    if (skipClick.current) { skipClick.current = false; e.stopPropagation(); return; } // a pan's end: not a click (a held merc stays held, point 932)
+    if (v.layer === 'rooms') openAt(e);
+  };
+  const dbl = (e: MouseEvent<HTMLDivElement>): void => { if (v.layer !== 'rooms') openAt(e); };
+  /** a right-click on a room with its own screen (the Market, the Dormitory, ...) opens its building card instead (a
+   *  face's right-click, its unit card, stops before it) */
+  const menuAt = (e: MouseEvent<HTMLDivElement>): void => {
+    const t = e.target as HTMLElement;
+    if (t.closest('.hui, button')) return;
+    const name = t.closest('[data-building]')?.getAttribute('data-building') ?? cellAt(e).it?.name;
+    const card = name ? findChoice(cs, 'open', c => c.screen === 'building' && c.id === name) : undefined;
+    if (card) { e.preventDefault(); send(card); }
   };
 
   const p = place(cam);
@@ -301,7 +299,6 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
     return () => window.clearInterval(id);
   }, [s.week, s.phase]); // eslint-disable-line react-hooks/exhaustive-deps
   const par = Math.max(-fr.hw * 0.05, Math.min(fr.hw * 0.05, ((size.w / 2 - p.tx) / (p.S || 1) - fr.hw / 2) * 0.3));
-  const flown = cam.fly ? s.base.buildings[cam.fly] : undefined;
   const [menu, setMenu] = useState<{ at?: Cell } | null>(null); // the build menu, for an open slot ("+ Build here") or the first that fits
   /** "+ Build here": the listed build (or buy and build), then the move from the slot it landed in to the chosen one (free). */
   const buildHere = (at: Cell) => (c: Choice): void => {
@@ -317,9 +314,9 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
   const shown = new Set(['end', 'board', ...doors.map(d => d.id), ...names.map(n => SCREEN_OF[n] ?? ''), ...cs.filter(c => c.cmd.t === 'open' && (c.cmd.screen === 'building' || c.cmd.screen === 'research')).map(c => c.id)]);
   const builds = cs.filter(c => c.cmd.t === 'build' || (c.cmd.t === 'buy' && c.group === 'build')).length; // D-1103 point 930: another room counts
   return (
-    <section className="screen hold" data-testid="hold" data-art={v.art} data-lab={v.labels} data-layer={v.layer} data-fg={v.fg} data-zoom={cam.fly ? 'room' : cam.k > 1.001 ? 'in' : cam.k < 0.999 ? 'out' : undefined}>
+    <section className="screen hold" data-testid="hold" data-art={v.art} data-lab={v.labels} data-layer={v.layer} data-fg={v.fg} data-zoom={cam.k > 1.001 ? 'in' : cam.k < 0.999 ? 'out' : undefined}>
       <div className="hfill">
-      <div className="hstage" ref={stage} style={{ background: skyOf(season) }} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} onClick={click} onDoubleClick={dbl}>
+      <div className="hstage" ref={stage} style={{ background: skyOf(season) }} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} onClick={click} onDoubleClick={dbl} onContextMenu={menuAt}>
         <div className={`hworld${cam.anim ? ' anim' : ''}`} data-testid="hold-world" ref={worldEl}
           style={{ width: fr.w, height: fr.h, transform: `translate(${p.tx}px, ${p.ty}px) scale(${p.S})`, ['--s' as string]: p.S || 1, ['--inv' as string]: 1 / (p.S || 1), ['--par' as string]: `${par}px` }}>
           <World items={items} ground={groundLine(fr)} w={fr.w} season={season} painted={painted} fx={fx} hits={hits} sources={data.particles} posts={life.posts} walkers={life.walkers} />
@@ -339,7 +336,6 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
           {!inventoryOpen(s) && <span className="door" data-door="inventory-locked" data-testid="inventory-locked"><IconBtn icon="🎒" tip={['Inventory', inventoryLine(s)]} why={inventoryLine(s)} badge={{ kind: 'lock' }} onClick={undefined} /></span>}
         </nav>
         <div className="hguide hui"><LibraryGuide s={s} cs={cs} send={send} /></div>
-        {flown && <RoomPanel s={s} cs={cs} send={send} b={flown} onBack={back} />}
       </div>
       {building && <BuildTray s={s} chibi={!painted} grab={bm.grab} onDone={() => set('layer', 'rooms')} />}
       <div className="hbar" data-testid="hold-bar">
@@ -367,21 +363,3 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
 const doorOf = (cs: Choice[], name: string): Choice | undefined =>
   (SCREEN_OF[name] ? byId(cs, SCREEN_OF[name]!) : undefined) ?? findChoice(cs, 'open', c => c.screen === 'building' && c.id === name);
 
-/** The flown-in room's panel: its tier and name, output, the faces working there, its door (its own screen, else its card). */
-function RoomPanel({ s, cs, send, b, onBack }: Pick<ScreenProps, 's' | 'cs' | 'send'> & { b: BuildingState; onBack: () => void }) {
-  const away = new Set(awayIds(s)), card = findChoice(cs, 'open', c => c.screen === 'building' && c.id === b.name);
-  const own: Choice | undefined = SCREEN_OF[b.name] ? byId(cs, SCREEN_OF[b.name]!) : undefined, door = doorOf(cs, b.name);
-  const faces = b.jobs.flatMap(j => j.workers).map(id => unitById(s, id)).filter(m => !!m);
-  return (
-    <div className="hpanel hui" data-testid="room-panel" style={{ height: PANEL }}>
-      <span className="hp-tier">{ROMAN[artTier(b)]}</span>
-      <div className="hp-what"><b>{b.name}</b><OutputChip s={s} name={b.name} /></div>
-      <div className="hp-faces">{faces.length ? faces.map(m => <PortraitCard key={m.id} m={m} size="xs" level={false} dim={away.has(m.id)} tip={[m.name, away.has(m.id) ? 'Away this week' : null]} />) : <span className="muted">Nobody works here</span>}</div>
-      <div className="hp-go">
-        {door && <button type="button" className="btn go" data-testid="room-open" onClick={() => send(door)}>Open ▸</button>}
-        {own && card && <button type="button" className="btn small" data-testid="room-card" onClick={() => send(card)} {...tip([`${b.name}: card`])}>⋯ Card</button>}
-        <button type="button" className="btn small" data-testid="room-back" onClick={onBack}>← the hold</button>
-      </div>
-    </div>
-  );
-}

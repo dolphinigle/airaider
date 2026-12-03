@@ -143,7 +143,7 @@ await lift(working.first());
 await release(page.locator('.shead').first());
 check(JSON.stringify((await save()).base.buildings) === keep && (await page.locator('.dragghost').count()) === 0, 'a face dropped off any slot snaps back');
 await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('[data-testid="hold"] .hroom');
-await page.locator('.hroom[data-building="Farm"]').dispatchEvent('click'); await page.locator('[data-testid="room-open"]').click(); // the hold: a room flies in; Open
+await page.locator('.hroom[data-building="Farm"]').dispatchEvent('click'); // the hold: a click opens the room (point 949)
 await page.waitForSelector('[data-testid="building-card"]');
 check((await save()).screen.name === 'building', 'the hold\'s room opens the building card');
 await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('[data-testid="hold"]');

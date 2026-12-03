@@ -43,6 +43,8 @@ await page.goto(URL);
 await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), saveText);
 await page.reload();
 await click('button:has-text("Continue")');
+await page.waitForSelector('[data-testid="hold"], [data-testid="paper"]');
+if (await page.locator('[data-testid="paper"]').count()) await click('.shead button:has-text("←")'); // a week opens on its paper (D-1103 point 919)
 await page.waitForSelector('[data-testid="hold"]');
 for (const [i, n] of NAMES.entries()) {
   await click('[data-door="roster"]'); await page.waitForSelector('[data-testid="roster-cards"]');
@@ -59,7 +61,7 @@ for (const [i, n] of NAMES.entries()) {
 for (const name of ['Farm', 'Work Yard', "Hunter's Lodge", 'Mine', 'Pasture', 'Kitchen', 'Workshop']) {
   const bt = page.locator(`.hroom[data-building="${name}"]`);
   if (!(await bt.count())) continue;
-  await bt.first().dispatchEvent('click'); await click('[data-testid="room-open"]'); await page.waitForTimeout(600);
+  await bt.first().dispatchEvent('click'); await page.waitForTimeout(600);
   if (await page.locator('.tl-worker').count()) { await page.waitForTimeout(500); await shot('fields'); await page.locator('.tl-map').first().screenshot({ path: join(OUT, 'fields-map.png') }); await click('.shead button:has-text("←")'); await page.waitForSelector('[data-testid="hold"]'); break; }
   await click('.shead button:has-text("←")'); await page.waitForSelector('[data-testid="hold"]');
 }

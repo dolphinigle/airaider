@@ -1,5 +1,5 @@
-// D-1103 point 918: the hold opens one floor under the ground; a click on a room flies in, a double click opens its details (the building
-// card, its picture the room as the hold draws it) and a double click on an open slot opens the build menu for it.
+// D-1103 point 918: the hold opens one floor under the ground; one click on a room opens its details (point 949; the building card, its
+// picture the room as the hold draws it) and a click on an open slot opens the build menu for it; on the Jobs layer a double click opens it.
 // Run (a save from test/gui/hold-save.ts):  AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   node test/gui/hold-clicks.mjs --dir <dir> [--out <dir>]
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync } from 'node:fs';
@@ -47,7 +47,7 @@ await shot('open-view');
 check(v.g != null && v.g < v.stB - 50, 'the ground floor sits above the stage bottom, the ground under it in view');
 if (v.u) check(Math.abs(v.u.b - v.stB) < 40, `the first floor underground ends at the stage's bottom (${Math.round(v.u.b)} vs ${Math.round(v.stB)})`);
 
-// a click flies in (the panel), a double click opens the card
+// point 949: one click opens the room's card (no fly-in); a right-click on a room with its own screen opens its card
 const BUSY = await page.evaluate(() => { // the room a worker stands in (its sprite's feet inside the room)
   const rooms = [...document.querySelectorAll('.hworld > .hroom[data-building]')].map(e => ({ n: e.dataset.building, r: e.getBoundingClientRect() }));
   for (const im of document.querySelectorAll('.hmerc.post img')) { const b = im.getBoundingClientRect(), x = b.left + b.width / 2, y = b.bottom - 4; const h = rooms.find(o => x > o.r.left && x < o.r.right && y > o.r.top && y < o.r.bottom); if (h) return h.n; }
@@ -55,11 +55,8 @@ const BUSY = await page.evaluate(() => { // the room a worker stands in (its spr
 });
 console.log('room', BUSY);
 const room = page.locator(`.hworld > .hroom[data-building="${BUSY}"]`).first();
-await room.click(); await page.waitForTimeout(700);
-check(await page.locator('[data-testid="room-panel"]').count() === 1, 'a click on a room flies in to it');
-await page.keyboard.press('Escape'); await page.waitForTimeout(600);
-await room.dblclick(); await page.waitForTimeout(900);
-check(await page.locator('[data-testid="building-card"]').count() === 1, 'a double click opens the room\'s card');
+await room.click(); await page.waitForTimeout(900);
+check(await page.locator('[data-testid="building-card"]').count() === 1, 'a click opens the room\'s card');
 await page.waitForSelector('[data-testid="room-view"] .hworld .hroom', { timeout: 5000 }).catch(() => {});
 await page.waitForTimeout(1500);
 const rv = await page.evaluate(() => {
@@ -72,14 +69,14 @@ check(rv.w > 300 && rv.rooms > 0, `the card's picture is the room as the hold dr
 check(rv.inside >= 1, `a worker stands in the picture (${rv.inside} sprites in view)`);
 await shot('card-room');
 
-// a double click on an open slot opens the build menu for it
+// a click on an open slot opens the build menu for it
 await page.locator('.shead button:has-text("←")').first().click();
 await toHold(); await page.waitForTimeout(700);
 const open = await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('airaider.v5.save')); return Object.entries(s.base?.hold?.slots ?? s.state?.base?.hold?.slots ?? {}).filter(([, v]) => v === '').map(([k]) => k); });
 console.log('open slots', JSON.stringify(open));
 if (open.length) {
-  await page.locator(`.hworld > .hroom[data-cell="${open[0]}"]`).first().dblclick(); await page.waitForTimeout(700);
-  check(await page.locator('[data-testid="build-tree"]').count() > 0, `a double click on an open slot opens the build menu (${open[0]})`);
+  await page.locator(`.hworld > .hroom[data-cell="${open[0]}"]`).first().click(); await page.waitForTimeout(700);
+  check(await page.locator('[data-testid="build-tree"]').count() > 0, `a click on an open slot opens the build menu (${open[0]})`);
   await shot('slot-menu');
 } else console.log('skip: no open slot in this save');
 // point 931: the Jobs layer: a double click on a room's card opens the room's card too, and the Rooms layer's "+ Tile" warnings show on the cards

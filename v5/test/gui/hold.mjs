@@ -2,7 +2,7 @@
 // with stairs, two open foundations and four decorations. At 1920 x 1080 it measures the scene's DOM boxes against each floor's floor
 // line F (corridor top F-48 and 60 high, the stair's bottom step and top tread on the walking lines F-32, decorations' base F-16, pillars
 // from the room's top to the corridor), checks there is no sideways page scroll, cycles every switch of the bottom bar, zooms (buttons,
-// wheel, drag), flies into a room and back (the button and Esc), opens a room's door, and keeps the switches over a reload. With
+// wheel, drag), opens a room's door with one click (point 949), and keeps the switches over a reload. With
 // --haiku it sends two screenshots to Haiku (cheap vision) for "nothing floats, labels readable".
 //   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/hold.mjs --dir <dir> [--out <dir>] [--url http://localhost:$AIRAIDER_TEST_PORT/] [--haiku]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a check that failed.
@@ -145,33 +145,17 @@ const settle = () => page.waitForFunction(() => { const w = document.querySelect
 const tr = () => page.evaluate(() => document.querySelector('[data-testid="hold-world"]').style.transform);
 const before = await tr();
 await page.mouse.move(stage.x + 400, stage.y + 300); await page.mouse.down(); await page.mouse.move(stage.x + 600, stage.y + 380, { steps: 6 }); await page.mouse.up();
-check(await tr() !== before && await page.locator('[data-testid="room-panel"]').count() === 0, 'a drag pans (and is not a click)');
+check(await tr() !== before && await page.locator('[data-testid="hold"]').count() === 1, 'a drag pans (and is not a click: the hold stays)');
 for (let i = 0; i < 8; i++) await page.locator('[data-testid="zoom-out"]').click({ force: true }).catch(() => {});
 await page.waitForTimeout(600);
 check(near(await scaleOf(), s0 * 0.5, 0.0005), 'zoom out goes past the fit, to half of it (point 913: to see under the floating panels)');
 const out = await page.locator('[data-testid="hold-world"]').boundingBox();
 check(out.width < stage.width, `zoomed out, the whole world shows (${Math.round(out.width)} < ${Math.round(stage.width)})`);
-await page.locator('.hroom[data-building="Library"]').click(); await page.waitForTimeout(100); await settle();
-const lib = await page.locator('.hroom[data-building="Library"]').boundingBox();
-check(await page.locator('[data-testid="room-panel"]').isVisible() && (lib.width >= stage.width * 0.9 || lib.height >= (stage.height - 132) * 0.9), `a click flies into the room (${Math.round(lib.width)} x ${Math.round(lib.height)}) with its panel`);
-check((await page.locator('[data-testid="room-panel"]').innerText()).includes('Library'), 'the panel names the room');
-await page.keyboard.press('Escape'); await page.waitForTimeout(100); await settle();
-// a hold taller than the stage is panned (point 913): the view comes back where it flew from, so zoom out to reach any room
-const whole = async () => { for (let i = 0; i < 4; i++) await page.locator('[data-testid="zoom-out"]').click({ force: true }).catch(() => {}); await page.waitForTimeout(600); };
-await whole();
-await page.locator('.hroom[data-building="Dormitory"]').click(); await page.waitForTimeout(100); await settle(); // a room with its 16:9 picture (the placeholder pack's)
-const flown = await shot('flown');
-await page.keyboard.press('Escape'); await page.waitForTimeout(700);
-check(await page.locator('[data-testid="room-panel"]').count() === 0 && near(await scaleOf(), s0, 0.0005), 'Esc flies back to the hold');
-await page.locator('.hroom[data-building="Library"]').click(); await page.waitForTimeout(600);
-await page.locator('[data-testid="room-back"]').click(); await page.waitForTimeout(600);
-check(await page.locator('[data-testid="room-panel"]').count() === 0, '"← the hold" flies back');
-await whole();
-await page.locator('.hroom[data-building="Market"]').click(); await page.waitForTimeout(600);
-await page.locator('[data-testid="room-open"]').click();
+// point 949: one click opens the room (its own screen, else its card); no fly-in, the zoom is the player's
+await page.locator('.hroom[data-building="Market"]').click();
 await page.waitForFunction(() => !document.querySelector('[data-testid="hold"]'));
 const scr = await page.evaluate(() => JSON.parse(localStorage.getItem('airaider.v5.save')).screen.name);
-check(scr === 'market', `Open goes to the room's own screen (${scr})`);
+check(scr === 'market', `a click opens the room's own screen (${scr})`);
 await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('[data-testid="hold"] .hroom');
 await page.locator('[data-testid="build-open"]').click();
 check(await page.locator('[data-testid="build"]').isVisible(), 'New building opens the build menu');
@@ -198,7 +182,7 @@ if (process.argv.includes('--haiku')) {
   // judge the hold only (the middle picture and its bottom bar): the side panels are other screens' parts; petals, leaves, motes and
   // snow drifting in the sky are the season's weather; greyed-out buttons are disabled on purpose
   const Q = 'This is a game screen. Judge ONLY the large picture in the middle: a side-on cross-section of a fortress with rooms in rows, walkways along the front of each row, stairs between rows, and small objects standing on the walkways, with name labels on the rooms. Ignore the panels on the left and right and the bar at the top. Small petals, leaves, motes or snowflakes drifting in the sky are weather and belong there. Answer JSON {"floating": [solid things (stairs, walkway pieces, objects, roof pieces) that hang in the air with no support, or stand above or below the walkway they belong on], "unreadable": [room labels too small, cut off or too low-contrast to read], "ok": true|false}.';
-  for (const f of [painted, chibiShot, flown]) { const a = ask(f, Q); console.log('haiku', f.split('/').at(-1), JSON.stringify(a)); check(a.ok !== false, `Haiku: ${f.split('/').at(-1)} reads fine`); }
+  for (const f of [painted, chibiShot]) { const a = ask(f, Q); console.log('haiku', f.split('/').at(-1), JSON.stringify(a)); check(a.ok !== false, `Haiku: ${f.split('/').at(-1)} reads fine`); }
 }
 
 check(errors.length === 0, `no console errors${errors.length ? `: ${errors.slice(0, 3).join(' | ')}` : ''}`);
