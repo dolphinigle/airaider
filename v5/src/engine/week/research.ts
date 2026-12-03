@@ -15,7 +15,7 @@ import { BUILDING_NAMES_DATA, type BuildingNames } from '../data/names';
 import { autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../base/tiles';
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, jobWho, materialUnits, prestigeCovers, prestigeFree, shortOf } from '../base/rules';
-import { ROOM_NODE, boostId, boostView, buildGate, buildId, buildPrice, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, researchId, roomBuyText, topUpFor } from '../base/actions';
+import { ROOM_NODE, boostId, boostView, buildGate, buildId, buildPrice, buyId, goldLevelId, goldLevelView, firstPrestigeText, libraryOpen, nodeState, researchId, roomBuyText, topUpFor } from '../base/actions';
 import { topUpGoodsText, type TopUpGood } from '../base/stall';
 import { AUTO_NODE, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, bedWord, housingCapAt, hasPlaceNode, NEED_OF, RELIQUARY, SKILL_NOTICE, TYPE_NOTICE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
 import { isConsumed } from '../base/week';
@@ -643,7 +643,8 @@ export function autoNode(s: GameState, building: string): RNode {
     choice: null, cmd: { t: 'research', building: AUTO_NODE }, gate: null, why: [], note: null, sources: [], idle: false, goals: ['Goods'], recipes: [], recipeLine: '',
   };
   if (owned) return n;
-  if (!ready) { n.gate = 'after a production building\'s first named step'; n.why = ['Raise a gatherer or workshop to its second step first']; }
+  if (!libraryOpen(s)) { n.gate = firstPrestigeText; n.why = [firstPrestigeText]; } // D-1103 point 957: the engine lists its buy only then (researchChoices)
+  else if (!ready) { n.gate = 'after a production building\'s first named step'; n.why = ['Raise a gatherer or workshop to its second step first']; }
   else if (sh.length) { n.state = 'short'; n.why = shortWhy(s, c); }
   else { n.state = 'ready'; n.choice = 'rsauto'; }
   return n;
