@@ -734,7 +734,7 @@
   "constructs--guardian": {
     "type": "Constructs",
     "cm": 210,
-    "scale": 1.05
+    "drawnCm": 210
   },
   "constructs--guardian--boss": {
     "type": "Constructs",
@@ -745,7 +745,7 @@
   "constructs--heavyweight": {
     "type": "Constructs",
     "cm": 230,
-    "scale": 1.15
+    "drawnCm": 230
   },
   "constructs--heavyweight--boss": {
     "type": "Constructs",
@@ -776,7 +776,8 @@
   },
   "constructs--rogue": {
     "type": "Constructs",
-    "cm": 180
+    "cm": 180,
+    "drawnCm": 180
   },
   "constructs--rogue--boss": {
     "type": "Constructs",
@@ -806,7 +807,8 @@
   },
   "constructs--sniper": {
     "type": "Constructs",
-    "cm": 170
+    "cm": 170,
+    "drawnCm": 170
   },
   "constructs--sniper--boss": {
     "type": "Constructs",
@@ -910,6 +912,11 @@
     "drawnCm": 245,
     "splash": true
   },
+  "cultists--guardian--elite": {
+    "type": "Cultists",
+    "cm": 200,
+    "drawnCm": 200
+  },
   "cultists--heavyweight": {
     "type": "Cultists",
     "cm": 192,
@@ -920,6 +927,11 @@
     "cm": 300,
     "drawnCm": 222,
     "splash": true
+  },
+  "cultists--heavyweight--elite": {
+    "type": "Cultists",
+    "cm": 211,
+    "drawnCm": 211
   },
   "cultists--hexer": {
     "type": "Cultists",
@@ -2265,7 +2277,8 @@
   },
   "ensorcelled-thralls--animal-master": {
     "type": "Ensorcelled thralls",
-    "cm": 172
+    "cm": 172,
+    "drawnCm": 172
   },
   "ensorcelled-thralls--animal-master--boss": {
     "type": "Ensorcelled thralls",
@@ -2341,7 +2354,8 @@
   },
   "ensorcelled-thralls--paladin": {
     "type": "Ensorcelled thralls",
-    "cm": 184
+    "cm": 184,
+    "drawnCm": 184
   },
   "ensorcelled-thralls--paladin--boss": {
     "type": "Ensorcelled thralls",
@@ -2613,6 +2627,11 @@
     "drawnCm": 200,
     "splash": true
   },
+  "ghosts--alchemist--elite": {
+    "type": "Ghosts",
+    "cm": 187,
+    "drawnCm": 187
+  },
   "ghosts--animal-master": {
     "type": "Ghosts",
     "cm": 176,
@@ -2623,6 +2642,11 @@
     "cm": 215,
     "drawnCm": 215,
     "splash": true
+  },
+  "ghosts--animal-master--elite": {
+    "type": "Ghosts",
+    "cm": 194,
+    "drawnCm": 194
   },
   "ghosts--area-damage-wizard": {
     "type": "Ghosts",
@@ -2635,6 +2659,11 @@
     "drawnCm": 215,
     "splash": true
   },
+  "ghosts--area-damage-wizard--elite": {
+    "type": "Ghosts",
+    "cm": 204,
+    "drawnCm": 204
+  },
   "ghosts--balanced-fighter": {
     "type": "Ghosts",
     "cm": 180,
@@ -2645,6 +2674,11 @@
     "cm": 215,
     "drawnCm": 215,
     "splash": true
+  },
+  "ghosts--balanced-fighter--elite": {
+    "type": "Ghosts",
+    "cm": 198,
+    "drawnCm": 198
   },
   "ghosts--frontline-mage": {
     "type": "Ghosts",
@@ -2657,6 +2691,11 @@
     "drawnCm": 232,
     "splash": true
   },
+  "ghosts--frontline-mage--elite": {
+    "type": "Ghosts",
+    "cm": 191,
+    "drawnCm": 191
+  },
   "ghosts--guardian": {
     "type": "Ghosts",
     "cm": 186,
@@ -2667,6 +2706,11 @@
     "cm": 262,
     "drawnCm": 262,
     "splash": true
+  },
+  "ghosts--guardian--elite": {
+    "type": "Ghosts",
+    "cm": 205,
+    "drawnCm": 205
   },
   "ghosts--heavyweight": {
     "type": "Ghosts",
@@ -2679,6 +2723,11 @@
     "drawnCm": 270,
     "splash": true
   },
+  "ghosts--heavyweight--elite": {
+    "type": "Ghosts",
+    "cm": 242,
+    "drawnCm": 242
+  },
   "ghosts--hexer": {
     "type": "Ghosts",
     "cm": 190,
@@ -2689,6 +2738,11 @@
     "cm": 222,
     "drawnCm": 222,
     "splash": true
+  },
+  "ghosts--hexer--elite": {
+    "type": "Ghosts",
+    "cm": 209,
+    "drawnCm": 209
   },
   "ghosts--paladin": {
     "type": "Ghosts",
@@ -2701,6 +2755,11 @@
     "drawnCm": 216,
     "splash": true
   },
+  "ghosts--paladin--elite": {
+    "type": "Ghosts",
+    "cm": 205,
+    "drawnCm": 205
+  },
   "ghosts--rogue": {
     "type": "Ghosts",
     "cm": 180,
@@ -2711,6 +2770,11 @@
     "cm": 210,
     "drawnCm": 210,
     "splash": true
+  },
+  "ghosts--rogue--elite": {
+    "type": "Ghosts",
+    "cm": 198,
+    "drawnCm": 198
   },
   "ghosts--shooter": {
     "type": "Ghosts",
@@ -2723,6 +2787,11 @@
     "drawnCm": 215,
     "splash": true
   },
+  "ghosts--shooter--elite": {
+    "type": "Ghosts",
+    "cm": 202,
+    "drawnCm": 202
+  },
   "ghosts--single-target-wizard": {
     "type": "Ghosts",
     "cm": 178,
@@ -2733,6 +2802,11 @@
     "cm": 240,
     "drawnCm": 240,
     "splash": true
+  },
+  "ghosts--single-target-wizard--elite": {
+    "type": "Ghosts",
+    "cm": 196,
+    "drawnCm": 196
   },
   "ghosts--sniper": {
     "type": "Ghosts",
@@ -2745,6 +2819,11 @@
     "drawnCm": 260,
     "splash": true
   },
+  "ghosts--sniper--elite": {
+    "type": "Ghosts",
+    "cm": 189,
+    "drawnCm": 189
+  },
   "ghosts--support-mage": {
     "type": "Ghosts",
     "cm": 172,
@@ -2755,6 +2834,11 @@
     "cm": 250,
     "drawnCm": 214,
     "splash": true
+  },
+  "ghosts--support-mage--elite": {
+    "type": "Ghosts",
+    "cm": 189,
+    "drawnCm": 189
   },
   "ghosts--thrower": {
     "type": "Ghosts",
@@ -2767,6 +2851,11 @@
     "drawnCm": 205,
     "splash": true
   },
+  "ghosts--thrower--elite": {
+    "type": "Ghosts",
+    "cm": 116,
+    "drawnCm": 116
+  },
   "ghosts--witch": {
     "type": "Ghosts",
     "cm": 170,
@@ -2777,6 +2866,11 @@
     "cm": 200,
     "drawnCm": 200,
     "splash": true
+  },
+  "ghosts--witch--elite": {
+    "type": "Ghosts",
+    "cm": 187,
+    "drawnCm": 187
   },
   "golems--alchemist": {
     "type": "Golems",
@@ -3940,6 +4034,11 @@
     "drawnCm": 258,
     "splash": true
   },
+  "orc-horde--animal-master--elite": {
+    "type": "Orc Horde",
+    "cm": 194,
+    "drawnCm": 194
+  },
   "orc-horde--area-damage-wizard": {
     "type": "Orc Horde",
     "cm": 176,
@@ -3950,6 +4049,11 @@
     "cm": 250,
     "drawnCm": 250,
     "splash": true
+  },
+  "orc-horde--area-damage-wizard--elite": {
+    "type": "Orc Horde",
+    "cm": 194,
+    "drawnCm": 194
   },
   "orc-horde--balanced-fighter": {
     "type": "Orc Horde",
@@ -3977,6 +4081,11 @@
     "cm": 230,
     "drawnCm": 230,
     "splash": true
+  },
+  "orc-horde--frontline-mage--elite": {
+    "type": "Orc Horde",
+    "cm": 218,
+    "drawnCm": 218
   },
   "orc-horde--guardian": {
     "type": "Orc Horde",
@@ -4021,6 +4130,11 @@
     "drawnCm": 240,
     "splash": true
   },
+  "orc-horde--hexer--elite": {
+    "type": "Orc Horde",
+    "cm": 198,
+    "drawnCm": 198
+  },
   "orc-horde--paladin": {
     "type": "Orc Horde",
     "cm": 192,
@@ -4031,6 +4145,11 @@
     "cm": 258,
     "drawnCm": 258,
     "splash": true
+  },
+  "orc-horde--paladin--elite": {
+    "type": "Orc Horde",
+    "cm": 211,
+    "drawnCm": 211
   },
   "orc-horde--rogue": {
     "type": "Orc Horde",
@@ -4075,6 +4194,11 @@
     "drawnCm": 226,
     "splash": true
   },
+  "orc-horde--single-target-wizard--elite": {
+    "type": "Orc Horde",
+    "cm": 211,
+    "drawnCm": 211
+  },
   "orc-horde--sniper": {
     "type": "Orc Horde",
     "cm": 180,
@@ -4102,6 +4226,11 @@
     "drawnCm": 250,
     "splash": true
   },
+  "orc-horde--support-mage--elite": {
+    "type": "Orc Horde",
+    "cm": 200,
+    "drawnCm": 200
+  },
   "orc-horde--thrower": {
     "type": "Orc Horde",
     "cm": 180,
@@ -4128,6 +4257,11 @@
     "cm": 230,
     "drawnCm": 230,
     "splash": true
+  },
+  "orc-horde--witch--elite": {
+    "type": "Orc Horde",
+    "cm": 194,
+    "drawnCm": 194
   },
   "plants--alchemist": {
     "type": "Plants",
@@ -5230,7 +5364,8 @@
   },
   "spirits--alchemist": {
     "type": "Spirits",
-    "cm": 180
+    "cm": 180,
+    "drawnCm": 180
   },
   "spirits--alchemist--boss": {
     "type": "Spirits",
@@ -5240,7 +5375,8 @@
   },
   "spirits--animal-master": {
     "type": "Spirits",
-    "cm": 186
+    "cm": 186,
+    "drawnCm": 186
   },
   "spirits--animal-master--boss": {
     "type": "Spirits",
@@ -5251,7 +5387,7 @@
   "spirits--area-damage-wizard": {
     "type": "Spirits",
     "cm": 215,
-    "scale": 1.075
+    "drawnCm": 215
   },
   "spirits--area-damage-wizard--boss": {
     "type": "Spirits",
@@ -5261,7 +5397,8 @@
   },
   "spirits--balanced-fighter": {
     "type": "Spirits",
-    "cm": 192
+    "cm": 192,
+    "drawnCm": 192
   },
   "spirits--balanced-fighter--boss": {
     "type": "Spirits",
@@ -5271,7 +5408,8 @@
   },
   "spirits--frontline-mage": {
     "type": "Spirits",
-    "cm": 195
+    "cm": 195,
+    "drawnCm": 195
   },
   "spirits--frontline-mage--boss": {
     "type": "Spirits",
@@ -5281,7 +5419,8 @@
   },
   "spirits--guardian": {
     "type": "Spirits",
-    "cm": 198
+    "cm": 198,
+    "drawnCm": 198
   },
   "spirits--guardian--boss": {
     "type": "Spirits",
@@ -5292,7 +5431,7 @@
   "spirits--heavyweight": {
     "type": "Spirits",
     "cm": 230,
-    "scale": 1.15
+    "drawnCm": 212
   },
   "spirits--heavyweight--boss": {
     "type": "Spirits",
@@ -5302,7 +5441,8 @@
   },
   "spirits--hexer": {
     "type": "Spirits",
-    "cm": 110
+    "cm": 110,
+    "drawnCm": 110
   },
   "spirits--hexer--boss": {
     "type": "Spirits",
@@ -5312,7 +5452,8 @@
   },
   "spirits--paladin": {
     "type": "Spirits",
-    "cm": 194
+    "cm": 194,
+    "drawnCm": 194
   },
   "spirits--paladin--boss": {
     "type": "Spirits",
@@ -5322,7 +5463,8 @@
   },
   "spirits--rogue": {
     "type": "Spirits",
-    "cm": 150
+    "cm": 150,
+    "drawnCm": 150
   },
   "spirits--rogue--boss": {
     "type": "Spirits",
@@ -5332,7 +5474,8 @@
   },
   "spirits--shooter": {
     "type": "Spirits",
-    "cm": 100
+    "cm": 100,
+    "drawnCm": 100
   },
   "spirits--shooter--boss": {
     "type": "Spirits",
@@ -5342,7 +5485,8 @@
   },
   "spirits--single-target-wizard": {
     "type": "Spirits",
-    "cm": 176
+    "cm": 176,
+    "drawnCm": 176
   },
   "spirits--single-target-wizard--boss": {
     "type": "Spirits",
@@ -5352,7 +5496,8 @@
   },
   "spirits--sniper": {
     "type": "Spirits",
-    "cm": 178
+    "cm": 178,
+    "drawnCm": 178
   },
   "spirits--sniper--boss": {
     "type": "Spirits",
@@ -5362,7 +5507,8 @@
   },
   "spirits--support-mage": {
     "type": "Spirits",
-    "cm": 172
+    "cm": 172,
+    "drawnCm": 172
   },
   "spirits--support-mage--boss": {
     "type": "Spirits",
@@ -5372,7 +5518,8 @@
   },
   "spirits--thrower": {
     "type": "Spirits",
-    "cm": 180
+    "cm": 180,
+    "drawnCm": 180
   },
   "spirits--thrower--boss": {
     "type": "Spirits",
@@ -5382,7 +5529,8 @@
   },
   "spirits--witch": {
     "type": "Spirits",
-    "cm": 165
+    "cm": 165,
+    "drawnCm": 165
   },
   "spirits--witch--boss": {
     "type": "Spirits",

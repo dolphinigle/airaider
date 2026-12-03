@@ -20,11 +20,11 @@ At the first subscription reset, 1,125 of 2,032 enemy sources and 1,363 of 2,380
 
 ## Resumed production
 
-At 2026-12-03 15:56:54 UTC, 2,981 of 4,412 sources had passed. The game registry and runtime paths verify 854 new sets (560 boss, 238 normal and 56 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,416/2,032 and LOCATION sources are at 1,565/2,380. 87 new or restored sites have installed cuts, and 310 sites are active. 281 new sets have ten-frame Luna effects reads. 573 use the game's alpha-based effects fallback.
+At 2026-12-03 16:19:57 UTC, 3,074 of 4,412 sources had passed. The game registry and runtime paths verify 902 new sets (560 boss, 260 normal and 82 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,465/2,032 and LOCATION sources are at 1,609/2,380. 89 new or restored sites have installed cuts, and 310 sites are active. 335 new sets have ten-frame Luna effects reads. 567 use the game's alpha-based effects fallback.
 
-The 850-set review covered two normals and two elites. Luna found intact battle poses with the expected square face crops. The Western Kingdom Witch transparency recovery preserved all ten poses, and its eleven installed WebPs match the staged files. The original 208 normals still match their pre-resume registry entries, with 2,288 intact shared WebPs and 208 complete effects reads. Slimes Rogue elite remains on a genuine moderation hold.
+At 900 sets, Luna checked the Spirits Hexer, Constructs Sniper, Ghosts Sniper elite and Cultists Guardian elite. All poses were intact. Separate dark and light matte checks traced the spectral softness to attached wisps. The Ghosts Heavyweight elite portrait had centered the hammer, so its face was recropped from the same native idle; Luna confirmed the hood and eyes. An Orc Horde room with a visible sky opening kept the exact authored prompt and passed with 27.53% clear alpha and a fully opaque walking floor.
 
-Continue eligible normals and elites and the ten Orc Horde sites. The room tool mode now follows the visible sky opening while retaining every authored prompt. Keep the Slimes Rogue elite hold.
+Continue eligible normals, elites and Orc Horde. Keep Slimes Rogue elite on its recorded moderation hold. Use the native JPEG only after the final 360-site overlay check.
 
 ## World map
 
