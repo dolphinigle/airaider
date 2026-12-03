@@ -20,11 +20,11 @@ At the first subscription reset, 1,125 of 2,032 enemy sources and 1,363 of 2,380
 
 ## Resumed production
 
-At 2026-12-03 17:36:08 UTC, 3,350 of 4,412 sources had passed. The game registry and runtime paths verify 1,051 new sets (560 boss, 328 normal and 163 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,615/2,032 and LOCATION sources are at 1,735/2,380. 96 new or restored sites have installed cuts, and 320 sites are active. 509 new sets have ten-frame Luna effects reads. 542 use the game's alpha-based effects fallback.
+At 2026-12-03 18:04:36 UTC, 3,453 of 4,412 sources had passed. The game registry and runtime paths verify 1,102 new sets (560 boss, 352 normal and 190 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,664/2,032 and LOCATION sources are at 1,789/2,380. 99 new or restored sites have installed cuts, and 320 sites are active. 577 new sets have ten-frame Luna effects reads. 525 use the game's alpha-based effects fallback.
 
-The 1,050-set review found intact game poses for Soldiers Witch, Tribesmen Alchemist, Devils Sniper elite and Wolfkin Tribes Rogue elite. FX retirement now versions each replaced read before updating the local pointer. A regression check reproduced repeated replacements of a shared hardlink and confirmed that the prior bytes survived. All 3,706 archived shared files still matched their recorded SHA-256 hashes.
+The normal rank gate passed for all 352 redraws. All 3,872 normal game WebPs have genuine transparency, and all 240 sets installed after the reset matched their staged game cuts byte for byte. Six opaque sheets were recovered. The 1,100-set sample traced the Beasts Sniper portrait line to its bowstring; the reproduced 256-pixel crop had identical alpha. With the 208 original normal sets, all 560 authored normal slots now serve their own art.
 
-Continue eligible art and Southern Isles. Two genuine moderation holds remain: Slimes Rogue elite and Devils Shooter elite. Keep both held.
+Normal drawing is complete. Continue three elite lanes and three Southern Isles LOCATION lanes. Preserve the Slimes Rogue and Devils Shooter elite moderation holds.
 
 
 ## Production checks
