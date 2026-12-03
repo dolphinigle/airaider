@@ -319,4 +319,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0438](E-0438-v6-ubuntu-engine-comparison/) | v6 Ubuntu engine comparison | lab | done | "Choose Godot 4 .NET. Both stacks held about 60 FPS at 720p. At native 1080p High, Godot held 59.92 FPS with lower process memory and native GPU emitters." | 2026-12-03 |
 | [E-0439](E-0439-codex-enemy-and-location-art-production-and-the-360-site-wor/) | Codex enemy and location art production and the 360-site world map | lab | running |  | 2026-12-03 |
 | [E-0440](E-0440-dense-playable-hold-in-godot-and-react/) | Dense playable hold in Godot and React | lab | done | "Both holds passed the same staffing interaction with twelve painted rooms and 24 crew. The player can compare them directly." | 2026-12-03 |
+| [E-0441](E-0441-recipe-tiles-a-picture-for-each-recipe-of-a-multi-recipe-goo/) | Recipe tiles: a picture for each recipe of a multi-recipe good | lab | done | Yes, one medium batch ($0.066) drew all 36 recipe tiles, each pair distinct (cow vs goat, pigs vs hens, sheep vs alpaca) | 2026-12-03 |
 <!-- index:end -->

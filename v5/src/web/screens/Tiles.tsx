@@ -33,7 +33,8 @@ function Face({ s, id, ghost }: { s: GameState; id: string; ghost?: boolean }) {
 }
 
 function Tile({ s, b, c, v, auto, onPick }: { s: GameState; b: BuildingState; c: TileCell; v: TileView; auto: boolean; onPick: (el: HTMLElement) => void }) {
-  const key = c.state === 'empty' ? 'empty' : c.why === 'winter' ? (tileImg(b.name, 'winter') ? 'winter' : c.good!) : c.good!;
+  // E-0441: a recipe tile shows its own recipe's picture (its tile key), a single-recipe one its good's
+  const key = c.state === 'empty' ? 'empty' : c.why === 'winter' ? (tileImg(b.name, 'winter') ? 'winter' : c.key ?? c.good!) : c.key ?? c.good!;
   // the top view where the building has one; else the good's icon on its ground (an empty tile: the empty-plot icon)
   const top = tileImg(b.name, key), flat = !top ? goodImg(c.good ?? 'empty') : null;
   const shade = c.state === 'part' || c.state === 'target' || c.state === 'idle'; // designer: "no hands" greys like a part-worked tile's unworked part
@@ -86,7 +87,10 @@ function Picker({ b, v, at, tile, onClose, send }: { b: BuildingState; v: TileVi
           return (
             <button key={g.key} type="button" className={`tl-pick${b.tiles[tile] === g.key ? ' on' : ''}`} onClick={() => paint(g.key, g.label)} data-testid="tile-pick" data-key={g.key}
               {...tip([cap1(g.label), g.ratio ?? 'made from nothing', g.inputs.length ? `in stock: ${g.inputs.map(x => `${x.good} ${num(x.have)}`).join(', ')}` : null])}>
-              <span className="tl-pic" style={{ background: goodBg(g.good) }}><GoodIcon good={g.good} /></span>
+              {/* E-0441: a recipe's row shows its own tile picture (the cow, the goat), a single-recipe good its icon */}
+              {g.key.includes('/') && tileImg(b.name, g.key)?.includes('--')
+                ? <span className="tl-pic tl-ptile" style={{ backgroundImage: `url(${tileImg(b.name, g.key)})` }} aria-hidden="true" />
+                : <span className="tl-pic" style={{ background: goodBg(g.good) }}><GoodIcon good={g.good} /></span>}
               <span className="tl-pname">{cap1(g.label)}{g.gateText && <small className={`tl-pgate${g.met ? '' : ' no'}`}>{g.met ? g.gateText : `Needs ${g.gateText} · best here ${v.best}`}</small>}</span>
               <Chip size="sm" icon={<GoodIcon good={g.good} />} n={`+${num(g.perTile)}`} tip={[cap1(g.label), `a full tile makes ${num(g.perTile)} a week`]} />
             </button>

@@ -204,6 +204,7 @@ Rules:
 - **Transparent unit art matches the magenta set's crispness with one ink-and-paint prompt line and a hardened alpha in the cut; magenta is not needed.** Magenta and transparent drawings of the same merc trade places on outline and cel measures; the visible blur is the API's 4-7 px alpha fade around each figure (the set's key gave ~2 px), which hardening (smoothstep over alpha 112..176) brings to the set's width while keeping the dark edge; a line asking for bold near-black outlines, flat opaque fills and a hard cut-out edge gave the darkest rims of all and ranked above the set in a blind game-view check. With the API's transparent setting the model ignores a magenta background in the prompt (E-0437)
 - **Both fresh desktop stacks rendered the approved fight on Ubuntu.** Godot's native GPU emitters carried the eight beats with a smaller self-contained runtime; PixiJS and React also completed the same playable week. Verify physical pixels and room framing before comparing frame times on a scaled desktop. (E-0438)
 - **Check the final pixels where a native control layer sits over rendered art.** In the dense hold the web input and bounds checks passed while the canvas covered the room labels; an explicit layer order restored them. (E-0440)
+- **Drawing a good's recipes side by side on one sheet, each panel naming its own input or animal, keeps every pair visibly distinct (36 of 36).** The designer asked for a picture per recipe (E-0441)
 
 ## Doesn't work
 

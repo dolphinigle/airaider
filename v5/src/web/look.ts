@@ -260,8 +260,26 @@ TILE_ART.Scriptorium = [...Object.keys(TILE_FROM.Scriptorium!), 'books'];
 TILE_ART.Atelier = [...Object.keys(TILE_FROM.Atelier!), 'instruments', 'art', 'figurines', 'fine art'];
 /** D-1136 (D-1103 points 544, 560, 574): a renamed good keeps its old picture file until it is redrawn. */
 const OLD_FILE: Record<string, string> = { ore: 'iron ore', moonshine: 'spirits', buckles: 'belts and clasps' };
-export const tileImg = (building: string, key: string): string | null =>
-  TILE_ART[building]?.includes(key) ? `img/tiles/${buildingSlug(TILE_FROM[building]?.[key] ?? building)}-${(OLD_FILE[key] ?? key).replace(/ /g, '-')}.jpg` : null;
+/** E-0441 (the designer, 2026-12-04: "for tiles that have multiple recipes, pls make each recipe image different"): every recipe key of a good
+ *  with several recipes in its building (tiles.ts tileKey, "milk/grain") has its own picture, `<building>-<good>--<inputs>.jpg`. */
+const RECIPE_ART: Record<string, string[]> = {
+  Pasture: ['milk/vegetables', 'milk/grain', 'meat/vegetables', 'meat/grain', 'wool/vegetables', 'wool/grain'],
+  Tailor: ['basic clothes/linen', 'basic clothes/wool', 'hats/grain', 'hats/wool', 'cloak/wool+oil', 'cloak/velvet'],
+  Smithy: ['iron/ore+wood', 'iron/ore+coal'],
+  'Alchemy Lab': ['oil/fish', 'oil/flax', 'dye/flowers+lye', 'dye/mushrooms+lye', 'poison/flowers+moonshine', 'poison/mushrooms+moonshine'],
+  Kitchen: ['gruel/grain+water', 'gruel/vegetables+water', 'soup/fish+water', 'soup/mushrooms+water', 'meal/vegetables+eggs+fish', 'meal/vegetables+mushrooms+fish',
+    'meal/vegetables+eggs+mushrooms', 'meal/eggs+fish+mushrooms', 'preserved food/fish+salt+pottery', 'preserved food/vegetables+salt+pottery',
+    'feast/meal+soup+jerky', 'feast/meal+soup+preserved food'],
+  Brewery: ['moonshine/grog+coal', 'moonshine/mead+coal'],
+  Scriptorium: ['parchment/hides', 'parchment/flax'],
+};
+/** A recipe key's file name: "meal/vegetables+eggs+fish" → "meal--vegetables-eggs-fish" (E-0441 cut.py writes the same). */
+export const recipeFile = (key: string): string => key.replace('/', '--').replace(/[+ ]/g, '-');
+/** A tile's top view by its tile key: a recipe key's own picture (E-0441), else its good's; null where none is drawn. */
+export const tileImg = (building: string, key: string): string | null => {
+  if (key.includes('/')) return RECIPE_ART[building]?.includes(key) ? `img/tiles/${buildingSlug(building)}-${recipeFile(key)}.jpg` : tileImg(building, key.slice(0, key.indexOf('/')));
+  return TILE_ART[building]?.includes(key) ? `img/tiles/${buildingSlug(TILE_FROM[building]?.[key] ?? building)}-${(OLD_FILE[key] ?? key).replace(/ /g, '-')}.jpg` : null;
+};
 
 // ------------------------------------------------------------ goods icons (D-0551 designer note: one transparent icon a good, a ground added where needed)
 
