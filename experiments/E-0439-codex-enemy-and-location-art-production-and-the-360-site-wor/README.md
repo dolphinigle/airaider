@@ -20,11 +20,11 @@ At the first subscription reset, 1,125 of 2,032 enemy sources and 1,363 of 2,380
 
 ## Resumed production
 
-At 2026-12-03 14:07:08 UTC, 2,587 of 4,412 sources had passed. The game registry and runtime paths verify 655 new sets (523 boss, 131 normal and 1 elite), in addition to the 208 preserved normals. 526 boss splashes are on disk. Enemy sources are at 1,184/2,032 and LOCATION sources are at 1,403/2,380. 77 new or restored sites have installed cuts, and 300 sites are active. 37 new sets have ten-frame Luna effects reads. 618 use the game's alpha-based effects fallback.
+At 2026-12-03 14:40:02 UTC, 2,718 of 4,412 sources had passed. The game registry and runtime paths verify 709 new sets (546 boss, 162 normal and 1 elite), in addition to the 208 preserved normals. 548 boss splashes are on disk. Enemy sources are at 1,258/2,032 and LOCATION sources are at 1,460/2,380. 79 new or restored sites have installed cuts, and 300 sites are active. 112 new sets have ten-frame Luna effects reads. 597 use the game's alpha-based effects fallback.
 
-At the 650-set check, Luna inspected the installed Gargoyles Rogue, Plants Heavyweight, Slavers Paladin boss and Soldiers Area-Damage Wizard boss. It found clean silhouettes and matching boss splashes. A separate read caught a detached translucent mark in the Slavers Support Mage cast. The corrected cast passed a second read and the other ten cuts matched byte for byte. Typecheck and all 33 affected game tests passed.
+Luna cleared the 700-set sample: Plants Animal Master, Dragons Frontline Mage, Tribesmen Thrower boss and Tribesmen Paladin boss. Transparency edits recovered the Mermen and Gargoyles Animal Master sheets. Both passed alpha, staged Luna review and a byte comparison with the installed frames. The earlier 650-set review also passed. Across the four local clones, the sampled boss splash and Northern Jarldom room resolve to their canonical shared files. Reusing 2,733 byte-identical source PNGs saved 6.58 GiB.
 
-Sol is drawing bosses, normals and Northern Jarldom. The elite queue opens once all 560 boss sets verify. The shared media store and the play overlay serve the checked cuts.
+Sol is finishing bosses and drawing normals and Northern Jarldom. Verify 560 installed bosses before switching to elite. Activate Northern Jarldom after its ten sites pass.
 
 ## World map
 
