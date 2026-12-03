@@ -20,11 +20,11 @@ At the first subscription reset, 1,125 of 2,032 enemy sources and 1,363 of 2,380
 
 ## Resumed production
 
-At 2026-12-03 17:00:43 UTC, 3,206 of 4,412 sources had passed. The game registry and runtime paths verify 977 new sets (560 boss, 294 normal and 123 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,540/2,032 and LOCATION sources are at 1,666/2,380. 92 new or restored sites have installed cuts, and 320 sites are active. 428 new sets have ten-frame Luna effects reads. 549 use the game's alpha-based effects fallback.
+At 2026-12-03 17:12:21 UTC, 3,254 of 4,412 sources had passed. The game registry and runtime paths verify 1,005 new sets (560 boss, 308 normal and 137 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,566/2,032 and LOCATION sources are at 1,688/2,380. 93 new or restored sites have installed cuts, and 320 sites are active. 455 new sets have ten-frame Luna effects reads. 550 use the game's alpha-based effects fallback.
 
-Orc Horde added ten sites and ten territories, bringing the map to 320 sites and nine homes. All 350 published PNGs verified. Luna confirmed the repaired Hanging Drum Altar retains its drum, stained glass and solid floor, with real sky visible in a side arch. The 950-set sample traced portrait-edge marks to gear in the original idle. A focused source-grid check also confirmed ten intact poses on the low-divider Eldritch Animal Master sheet. Typecheck and 33 stage, quest and map tests passed.
+The 1,000-set review covered Slavers Thrower and Soldiers Heavyweight normals, Dragon Throne Hexer elite and Catfolk Bazaar Thrower elite. Luna found intact poses, portraits and native details across the four sets. The 320-site runtime includes Orc Horde. New rooms for Southern Isles stay staged while the founder is incomplete.
 
-Continue Southern Isles locations and the remaining eligible normal and elite rows. Preserve the Slimes Rogue elite hold. Arm the native JPEG only at the 360-site geometry check.
+Finish the eligible normal and elite rows and the remaining Southern Isles sites. Keep the Slimes Rogue elite moderation hold.
 
 
 ## Production checks

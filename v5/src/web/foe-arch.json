@@ -354,6 +354,11 @@
     "drawnCm": 232,
     "splash": true
   },
+  "catfolk-bazaar--alchemist--elite": {
+    "type": "Catfolk Bazaar",
+    "cm": 183,
+    "drawnCm": 183
+  },
   "catfolk-bazaar--animal-master": {
     "type": "Catfolk Bazaar",
     "cm": 170,
@@ -387,6 +392,11 @@
     "drawnCm": 220,
     "splash": true
   },
+  "catfolk-bazaar--balanced-fighter--elite": {
+    "type": "Catfolk Bazaar",
+    "cm": 207,
+    "drawnCm": 207
+  },
   "catfolk-bazaar--frontline-mage": {
     "type": "Catfolk Bazaar",
     "cm": 188,
@@ -409,6 +419,11 @@
     "drawnCm": 240,
     "splash": true
   },
+  "catfolk-bazaar--guardian--elite": {
+    "type": "Catfolk Bazaar",
+    "cm": 213,
+    "drawnCm": 213
+  },
   "catfolk-bazaar--heavyweight": {
     "type": "Catfolk Bazaar",
     "cm": 190,
@@ -420,6 +435,11 @@
     "drawnCm": 250,
     "splash": true
   },
+  "catfolk-bazaar--heavyweight--elite": {
+    "type": "Catfolk Bazaar",
+    "cm": 209,
+    "drawnCm": 209
+  },
   "catfolk-bazaar--hexer": {
     "type": "Catfolk Bazaar",
     "cm": 170,
@@ -430,6 +450,11 @@
     "cm": 215,
     "drawnCm": 215,
     "splash": true
+  },
+  "catfolk-bazaar--hexer--elite": {
+    "type": "Catfolk Bazaar",
+    "cm": 187,
+    "drawnCm": 187
   },
   "catfolk-bazaar--paladin": {
     "type": "Catfolk Bazaar",
@@ -453,6 +478,11 @@
     "drawnCm": 210,
     "splash": true
   },
+  "catfolk-bazaar--rogue--elite": {
+    "type": "Catfolk Bazaar",
+    "cm": 200,
+    "drawnCm": 200
+  },
   "catfolk-bazaar--shooter": {
     "type": "Catfolk Bazaar",
     "cm": 186,
@@ -463,6 +493,11 @@
     "cm": 220,
     "drawnCm": 220,
     "splash": true
+  },
+  "catfolk-bazaar--shooter--elite": {
+    "type": "Catfolk Bazaar",
+    "cm": 205,
+    "drawnCm": 205
   },
   "catfolk-bazaar--single-target-wizard": {
     "type": "Catfolk Bazaar",
@@ -486,6 +521,11 @@
     "drawnCm": 228,
     "splash": true
   },
+  "catfolk-bazaar--sniper--elite": {
+    "type": "Catfolk Bazaar",
+    "cm": 187,
+    "drawnCm": 187
+  },
   "catfolk-bazaar--support-mage": {
     "type": "Catfolk Bazaar",
     "cm": 168,
@@ -507,6 +547,11 @@
     "cm": 235,
     "drawnCm": 235,
     "splash": true
+  },
+  "catfolk-bazaar--thrower--elite": {
+    "type": "Catfolk Bazaar",
+    "cm": 185,
+    "drawnCm": 185
   },
   "catfolk-bazaar--witch": {
     "type": "Catfolk Bazaar",
@@ -1586,6 +1631,11 @@
     "drawnCm": 226,
     "splash": true
   },
+  "dragon-throne--animal-master--elite": {
+    "type": "Dragon Throne",
+    "cm": 213,
+    "drawnCm": 213
+  },
   "dragon-throne--area-damage-wizard": {
     "type": "Dragon Throne",
     "cm": 178,
@@ -1628,6 +1678,11 @@
     "cm": 252,
     "drawnCm": 252,
     "splash": true
+  },
+  "dragon-throne--frontline-mage--elite": {
+    "type": "Dragon Throne",
+    "cm": 218,
+    "drawnCm": 218
   },
   "dragon-throne--guardian": {
     "type": "Dragon Throne",
@@ -1687,6 +1742,11 @@
     "cm": 250,
     "drawnCm": 250,
     "splash": true
+  },
+  "dragon-throne--paladin--elite": {
+    "type": "Dragon Throne",
+    "cm": 198,
+    "drawnCm": 198
   },
   "dragon-throne--rogue": {
     "type": "Dragon Throne",
@@ -1763,6 +1823,11 @@
     "drawnCm": 240,
     "splash": true
   },
+  "dragon-throne--support-mage--elite": {
+    "type": "Dragon Throne",
+    "cm": 191,
+    "drawnCm": 191
+  },
   "dragon-throne--thrower": {
     "type": "Dragon Throne",
     "cm": 178,
@@ -1789,6 +1854,11 @@
     "cm": 222,
     "drawnCm": 222,
     "splash": true
+  },
+  "dragon-throne--witch--elite": {
+    "type": "Dragon Throne",
+    "cm": 189,
+    "drawnCm": 189
   },
   "dragons--alchemist": {
     "type": "Dragons",
@@ -4848,7 +4918,8 @@
   },
   "slavers--alchemist": {
     "type": "Slavers",
-    "cm": 176
+    "cm": 176,
+    "drawnCm": 176
   },
   "slavers--alchemist--boss": {
     "type": "Slavers",
@@ -4858,7 +4929,8 @@
   },
   "slavers--animal-master": {
     "type": "Slavers",
-    "cm": 178
+    "cm": 178,
+    "drawnCm": 178
   },
   "slavers--animal-master--boss": {
     "type": "Slavers",
@@ -4868,7 +4940,8 @@
   },
   "slavers--area-damage-wizard": {
     "type": "Slavers",
-    "cm": 180
+    "cm": 180,
+    "drawnCm": 180
   },
   "slavers--area-damage-wizard--boss": {
     "type": "Slavers",
@@ -4889,7 +4962,8 @@
   },
   "slavers--frontline-mage": {
     "type": "Slavers",
-    "cm": 182
+    "cm": 182,
+    "drawnCm": 182
   },
   "slavers--frontline-mage--boss": {
     "type": "Slavers",
@@ -4921,7 +4995,8 @@
   },
   "slavers--hexer": {
     "type": "Slavers",
-    "cm": 178
+    "cm": 178,
+    "drawnCm": 178
   },
   "slavers--hexer--boss": {
     "type": "Slavers",
@@ -4931,7 +5006,8 @@
   },
   "slavers--paladin": {
     "type": "Slavers",
-    "cm": 186
+    "cm": 186,
+    "drawnCm": 186
   },
   "slavers--paladin--boss": {
     "type": "Slavers",
@@ -4963,7 +5039,8 @@
   },
   "slavers--single-target-wizard": {
     "type": "Slavers",
-    "cm": 172
+    "cm": 172,
+    "drawnCm": 172
   },
   "slavers--single-target-wizard--boss": {
     "type": "Slavers",
@@ -4984,7 +5061,8 @@
   },
   "slavers--support-mage": {
     "type": "Slavers",
-    "cm": 186
+    "cm": 186,
+    "drawnCm": 186
   },
   "slavers--support-mage--boss": {
     "type": "Slavers",
@@ -5005,7 +5083,8 @@
   },
   "slavers--witch": {
     "type": "Slavers",
-    "cm": 172
+    "cm": 172,
+    "drawnCm": 172
   },
   "slavers--witch--boss": {
     "type": "Slavers",
@@ -5296,7 +5375,8 @@
   },
   "soldiers--balanced-fighter": {
     "type": "Soldiers",
-    "cm": 186
+    "cm": 186,
+    "drawnCm": 186
   },
   "soldiers--balanced-fighter--boss": {
     "type": "Soldiers",
@@ -5316,7 +5396,8 @@
   },
   "soldiers--guardian": {
     "type": "Soldiers",
-    "cm": 192
+    "cm": 192,
+    "drawnCm": 192
   },
   "soldiers--guardian--boss": {
     "type": "Soldiers",
@@ -5326,7 +5407,8 @@
   },
   "soldiers--heavyweight": {
     "type": "Soldiers",
-    "cm": 194
+    "cm": 194,
+    "drawnCm": 194
   },
   "soldiers--heavyweight--boss": {
     "type": "Soldiers",
@@ -5356,7 +5438,8 @@
   },
   "soldiers--rogue": {
     "type": "Soldiers",
-    "cm": 178
+    "cm": 178,
+    "drawnCm": 178
   },
   "soldiers--rogue--boss": {
     "type": "Soldiers",
@@ -5386,7 +5469,8 @@
   },
   "soldiers--sniper": {
     "type": "Soldiers",
-    "cm": 200
+    "cm": 200,
+    "drawnCm": 157
   },
   "soldiers--sniper--boss": {
     "type": "Soldiers",
