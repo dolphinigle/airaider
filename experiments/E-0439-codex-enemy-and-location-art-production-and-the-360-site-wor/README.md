@@ -20,11 +20,11 @@ At the first subscription reset, 1,125 of 2,032 enemy sources and 1,363 of 2,380
 
 ## Resumed production
 
-At 2026-12-03 18:42:08 UTC, 3,548 of 4,412 sources had passed. The game registry and runtime paths verify 1,143 new sets (560 boss, 352 normal and 231 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,704/2,032 and LOCATION sources are at 1,844/2,380. 102 new or restored sites have installed cuts, and 330 sites are active. 669 new sets have ten-frame Luna effects reads. 474 use the game's alpha-based effects fallback.
+At 2026-12-03 18:55:17 UTC, 3,587 of 4,412 sources had passed. The game registry and runtime paths verify 1,156 new sets (560 boss, 352 normal and 244 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,718/2,032 and LOCATION sources are at 1,869/2,380. 103 new or restored sites have installed cuts, and 330 sites are active. 701 new sets have ten-frame Luna effects reads. 455 use the game's alpha-based effects fallback.
 
-Southern Isles added ten sites, bringing the map to 330 locations and nine homes. All 350 published PNGs decoded. Eight sky corrections restored real openings, and a ninth finished a closed basalt ceiling. The repaired floors had zero transparency in the bottom quarter. A scratch Vite served byte-identical native room, curio, enemy and map files with the correct image types. Typecheck and all 33 affected tests passed. A source-grid and native-canvas check also cleared the Zombies Balanced Fighter elite lower row.
+At 1,150 sets, dark and light matte checks cleared Northern Jarldom Alchemist elite and Zombies Animal Master elite. Both had transparent canvas edges and intact outlines. The two detached bottles matched the Alchemist’s authored firepot throw. The current 330-site port also passed an independent check using the game’s placeCell and Map.mid functions for every site and home.
 
-Continue Western Kingdom, then Wolfkin Tribes and Zombies, while the elite lanes fill eligible rows. Preserve the two recorded elite moderation holds.
+Continue the three elite and three Western Kingdom lanes. Slimes Rogue elite and Devils Shooter elite remain held by the provider.
 
 
 ## Production checks

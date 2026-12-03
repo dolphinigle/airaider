@@ -2907,6 +2907,11 @@
     "drawnCm": 240,
     "splash": true
   },
+  "gargoyles--balanced-fighter--elite": {
+    "type": "Gargoyles",
+    "cm": 220,
+    "drawnCm": 220
+  },
   "gargoyles--frontline-mage": {
     "type": "Gargoyles",
     "cm": 205,
@@ -2929,6 +2934,11 @@
     "drawnCm": 287,
     "splash": true
   },
+  "gargoyles--guardian--elite": {
+    "type": "Gargoyles",
+    "cm": 242,
+    "drawnCm": 242
+  },
   "gargoyles--heavyweight": {
     "type": "Gargoyles",
     "cm": 220,
@@ -2939,6 +2949,11 @@
     "cm": 420,
     "drawnCm": 209,
     "splash": true
+  },
+  "gargoyles--heavyweight--elite": {
+    "type": "Gargoyles",
+    "cm": 242,
+    "drawnCm": 214
   },
   "gargoyles--hexer": {
     "type": "Gargoyles",
@@ -2973,6 +2988,11 @@
     "drawnCm": 205,
     "splash": true
   },
+  "gargoyles--rogue--elite": {
+    "type": "Gargoyles",
+    "cm": 176,
+    "drawnCm": 176
+  },
   "gargoyles--shooter": {
     "type": "Gargoyles",
     "cm": 130,
@@ -2983,6 +3003,11 @@
     "cm": 200,
     "drawnCm": 200,
     "splash": true
+  },
+  "gargoyles--shooter--elite": {
+    "type": "Gargoyles",
+    "cm": 143,
+    "drawnCm": 143
   },
   "gargoyles--single-target-wizard": {
     "type": "Gargoyles",
@@ -3005,6 +3030,11 @@
     "cm": 300,
     "drawnCm": 300,
     "splash": true
+  },
+  "gargoyles--sniper--elite": {
+    "type": "Gargoyles",
+    "cm": 215,
+    "drawnCm": 215
   },
   "gargoyles--support-mage": {
     "type": "Gargoyles",
@@ -7120,6 +7150,11 @@
     "drawnCm": 222,
     "splash": true
   },
+  "zombies--animal-master--elite": {
+    "type": "Zombies",
+    "cm": 209,
+    "drawnCm": 209
+  },
   "zombies--area-damage-wizard": {
     "type": "Zombies",
     "cm": 198,
@@ -7130,6 +7165,11 @@
     "cm": 228,
     "drawnCm": 228,
     "splash": true
+  },
+  "zombies--area-damage-wizard--elite": {
+    "type": "Zombies",
+    "cm": 218,
+    "drawnCm": 218
   },
   "zombies--balanced-fighter": {
     "type": "Zombies",
@@ -7157,6 +7197,11 @@
     "cm": 270,
     "drawnCm": 270,
     "splash": true
+  },
+  "zombies--frontline-mage--elite": {
+    "type": "Zombies",
+    "cm": 207,
+    "drawnCm": 207
   },
   "zombies--guardian": {
     "type": "Zombies",
@@ -7217,6 +7262,11 @@
     "drawnCm": 250,
     "splash": true
   },
+  "zombies--paladin--elite": {
+    "type": "Zombies",
+    "cm": 209,
+    "drawnCm": 209
+  },
   "zombies--rogue": {
     "type": "Zombies",
     "cm": 178,
@@ -7260,6 +7310,11 @@
     "drawnCm": 232,
     "splash": true
   },
+  "zombies--single-target-wizard--elite": {
+    "type": "Zombies",
+    "cm": 196,
+    "drawnCm": 196
+  },
   "zombies--sniper": {
     "type": "Zombies",
     "cm": 182,
@@ -7287,6 +7342,11 @@
     "drawnCm": 255,
     "splash": true
   },
+  "zombies--support-mage--elite": {
+    "type": "Zombies",
+    "cm": 198,
+    "drawnCm": 198
+  },
   "zombies--thrower": {
     "type": "Zombies",
     "cm": 186,
@@ -7313,5 +7373,10 @@
     "cm": 230,
     "drawnCm": 230,
     "splash": true
+  },
+  "zombies--witch--elite": {
+    "type": "Zombies",
+    "cm": 191,
+    "drawnCm": 191
   }
 }
