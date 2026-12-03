@@ -27,3 +27,14 @@
 /* the unit card popup (unitcard.tsx; D-1103 point 913): the card screen's own sheet in the wide popup, which scrolls; Open card ▸ on top */
 .unitpop { display: grid; gap: var(--s2); }
 .unitpop .mc-art { top: 0; } /* sticky inside the popup's own scroll, not under the top bar */
+/* D-1103 point 942 (the designer: "the merc card thing needs gamifying, i have to scroll to see their skills not acceptable"): the card
+   screen takes the popup's layout too. D-1103 point 935, the designer: "pls improve the merc card you get when right clicking a merc so it mostly fits in 1 screen. lots of
+   wasted spaces": the popup takes the screen's width, the splash a fixed column fitted to the window's height, and the sheet's panels (merc.css, point 943) beside it; the speech line's face is small (the splash is beside it) */
+.k-modal.wide:has(> .k-obody > .unitpop) { width: min(1760px, 100%); }
+:is(.unitpop, .mscreen) .mcard.mc { grid-template-columns: auto minmax(0, 1fr); gap: var(--s3); }
+:is(.unitpop, .mscreen) .mc-art { width: min(26vw, 420px); }
+:is(.unitpop, .mscreen) .mc-splashimg { max-height: calc(100vh - 240px); }
+:is(.unitpop, .mscreen) .say .face.big { width: 64px; height: 64px; }
+:is(.unitpop, .mscreen) .ur-line { flex: 1 1 16ch; } /* the relic's line beside its slot, not under it */
+/* the card screen sits between the side panels (about 1076 px at 1920): a narrower splash leaves the two columns their room */
+.mscreen .mc-art { width: min(17vw, 300px); }

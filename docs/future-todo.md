@@ -593,3 +593,40 @@ The designer, verbatim: "btw just add final game todo: polish in particular soun
 - Sprites' work and life animations get occasional sounds tied to their frames: a miner's pick ringing on rock, a smith's hammer, a cook's pot.
 - As in RimWorld, a sound is heard only when its source is on screen, louder the closer the camera is zoomed in and quieter or silent zoomed out.
 - Today the battle stage plays footsteps and hits (web/stage/sound.ts), and the hold is silent.
+
+## FT-067 — Room art: each room drawn distinct, the Farm outdoors
+
+**Status:** for the final game. **Reported:** 2026-12-03
+
+The designer, verbatim: "note for final version: room images are kinda too similar structured right now, e.g., two windows on left right, making all rooms not very visually distinct. in particular, FARM is like indoors for reason??? its a todo, for now its fine"
+
+- The room pictures share one layout (a window on each side, the same wall and frame), so rooms read alike at a glance. Give each room its own structure: shape, openings and props by what the room is.
+- The Farm is drawn as an indoor room; it should read as outdoors (fields, open sky or a yard), as should any other open-air building.
+- Not now: today's room art stands for the prototype.
+
+## FT-068 — The real game's architecture: the game, the AI server and the content scripts
+
+**Status:** for the full game, a design task before the real build. **Reported:** 2026-12-03
+
+The designer, verbatim: "need to decide game ARCHITECTURE, in particular, we have ai server, game, and "scripts" like regenerating unit iamges, need to design the structure (probably part of ai server arch? unsure but yea)."
+
+The v5 prototype runs three kinds of code in loose places:
+- **The game:** the engine and the web client (`v5/src`).
+- **The AI server:** today's prompt proxy (`v5/server`, `src/ai/proxy.ts`), which becomes FT-064's server with the prompt templates, the provider keys and the credit ledger (D-1227, proposed).
+- **The content scripts:** the redraw pipeline (`server/unitart.ts`, `server/unitart/cut.py`), batch art runs, data porting (`scripts/port-data.mjs`), balance tools (`tools/balance`) and experiment scripts.
+
+To decide:
+- where each kind lives;
+- which parts ship to players, and which run only on our machines or the AI server;
+- how the in-game redraw (a player's request) and our own batch runs share one pipeline;
+- how the pieces talk to each other.
+
+The designer's first guess is that the scripts belong to the AI server's architecture; to be settled.
+
+Builds on FT-064 (our own AI server) and D-1227 (its production design, Cloud Run), and on the monorepo sketch on the AI server page, design/ai-server.artifact.html.
+
+## FT-069 — The hold shows a new build at once
+
+**Status:** v6 (the real game). **Reported:** 2026-12-03
+
+On Claude's base-flow list (D-1103 point 949): a room built in the hold is not drawn as built until the view is panned. The designer, verbatim: "(2) minor, ignore until v6 the real game."

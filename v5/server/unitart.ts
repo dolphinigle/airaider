@@ -10,7 +10,8 @@
 //   'look'    the look write and the splash with faces; the merc's current sprite files are copied into the new run folder, so the new
 //             set is whole (its sprites still show the poses they were drawn with until 'sprites' runs)
 //   'sprites' the pose write on the merc's current look (write.ts renderPoses), then the sheet drawn from its current splash.png and cut;
-//             the current splash and faces are copied in
+//             the current splash and faces are copied in. Point 923: a merc still on the shared set art (no art of its own) runs it too,
+//             on the set's own spec (E-0354's tables) and a reference composed from the set's cut splash and faces (unitart/setref.py)
 // Every call (the writer, each image, cut.py's Haiku reads) also goes to the AI log as an AiCallRecord (o.log: the proxy and the CLI
 // pass logToFile; kinds art-look, art-poses, art-splash, art-sheet, art-read, art-check, art-fx).
 
@@ -28,11 +29,17 @@ import { checkSpec } from '../src/unitart/check';
 import { dealSuggestions } from '../src/unitart/deal';
 import type { ArtInput } from '../src/unitart/input';
 import { SHEET_SIZE, SHEET_TEMPLATE, SPLASH_SIZE, sheetPrompt, splashPrompt } from '../src/unitart/prompts';
-import { renderPoses, renderWrite, WRITE_CALL } from '../src/unitart/write';
+import { BULGE, renderPoses, renderWrite, WRITE_CALL } from '../src/unitart/write';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 export const CUT_PY = resolve(HERE, 'unitart/cut.py');
 export const TEMPLATE = resolve(HERE, 'unitart', SHEET_TEMPLATE);
+/** Point 923: the shared set's specs, one file a race and gender. E-0354's tables hold every race the game shows: E-0213's rows, its 48
+ *  bulge redraws and the four human races, each as its art was drawn (the shared pictures in public/img/units were cut from them). */
+export const SET_SPECS = resolve(HERE, '../../experiments/E-0354-unit-art-table-v4-the-four-human-races-replace-the-human-row/specs');
+const SET_REF_PY = resolve(HERE, 'unitart/setref.py'), UNITS = resolve(HERE, '../public/img/units');
+/** A shared set's base as the GUI names it (web/look.ts artBase): img/units/<race>-<gender>/<key>. */
+export const SET_BASE = /^img\/units\/([a-z]+-(?:man|woman))\/([a-z0-9-]+)$/;
 /** Where the run folders go: $UNIT_ART_DIR, else v5/public/img/gen (gitignored; a link to the assets folder on the designer's machine). */
 export const artDir = (): string => process.env.UNIT_ART_DIR ?? resolve(HERE, '../public/img/gen');
 /** D-1103 point 915: the whole redraw, or one of its two parts (each button's). */
@@ -61,8 +68,9 @@ export interface RegenOpts {
   seed?: number;                                 // the suggestion deal's seed (default: a fresh random one)
   cutFlags?: string[];                           // extra cut.py flags (tests: --no-fx, --no-ai)
   env?: NodeJS.ProcessEnv;                       // cut.py's environment (tests: UNITART_READ)
-  part?: RegenPart;                              // default 'full'; 'look' with no current art set runs 'full'
+  part?: RegenPart;                              // default 'full'; 'look' with neither current art nor a v3 set runs 'full'
   current?: { art: ArtSet; look?: UnitLook };    // the merc's kept art and look (the parts keep one half of it)
+  set?: string;                                  // with no current art, the shared set the merc shows (SET_BASE): 'sprites' poses its look (point 923), 'look' keeps its sprites (point 927)
   log?: (r: AiCallRecord) => void;               // the AI log (the proxy and the CLI: logToFile)
 }
 interface Call { step: string; model: string; tokensIn: number; tokensOut: number; usd: number; seconds: number }
@@ -111,10 +119,22 @@ export function regenerate(input: ArtInput, o: RegenOpts): Promise<RegenResult> 
   return queue(() => regenerateNow(input, o));
 }
 
-/** The part that runs: 'look' on a merc with no art of its own draws everything; 'sprites' needs a kept look and art. */
-export function partFor(want: RegenPart | undefined, current: RegenOpts['current']): RegenPart {
+/** The part that runs: 'look' keeps the kept art's sprites, or the shared set's (point 927, the designer: "its fine for spalsh only and
+ *  reuse the stock sprite"); with neither it draws everything. 'sprites' needs a kept look and art, or the set. */
+export function partFor(want: RegenPart | undefined, current: RegenOpts['current'], set?: string): RegenPart {
   if (want === 'sprites') return 'sprites';
-  return want === 'look' && current?.art ? 'look' : 'full';
+  return want === 'look' && (current?.art || (set && setSprites(set))) ? 'look' : 'full';
+}
+/** Point 927: a shared set's sprite files and drawn height, when it is the v3 set (the redraw's canvas and scale) with every frame; else null. */
+const V3_CM = (): Record<string, { cm: number }> => (JSON.parse(readFileSync(resolve(HERE, '../src/web/unit-art.json'), 'utf8')) as { v3?: Record<string, { cm: number }> }).v3 ?? {};
+export function setSprites(base: string): { prefix: string; cm: number } | null {
+  const m = SET_BASE.exec(base), key = m ? `${m[1]}/${m[2]}` : '', cm = key ? V3_CM()[key]?.cm : undefined, prefix = join(UNITS, key);
+  return m && cm && FRAMES.every(n => existsSync(`${prefix}-${n}.webp`)) ? { prefix, cm } : null;
+}
+/** Point 927: the set's frames and effects into the run folder as a kept redraw's sprites. */
+function copySetSprites(prefix: string, run: string): void {
+  for (const n of FRAMES) copyFileSync(`${prefix}-${n}.webp`, join(run, `u-${n}.webp`));
+  if (existsSync(`${prefix}.fx.json`)) copyFileSync(`${prefix}.fx.json`, join(run, 'u.fx.json'));
 }
 
 /** The current set's run folder (its base is img/gen/<run>/u), checked before any paid call to hold `need`. */
@@ -129,11 +149,40 @@ function copyRun(from: string, to: string, files: string[]): void {
   for (const f of files) if (existsSync(join(from, f))) copyFileSync(join(from, f), join(to, f));
 }
 
+/**
+ * Point 923: a shared set as a merc's current look: its spec (SET_SPECS) as the stored look, so the pose writer and the sheet prompt
+ * read it as they read a kept redraw's. Throws (before any paid call) when the set or its pictures are not there.
+ */
+export function setLook(base: string, specs = SET_SPECS): UnitLook {
+  const m = SET_BASE.exec(base), file = m ? join(specs, `${m[1]}.json`) : '';
+  if (!m || !existsSync(file)) throw new Error(`No spec for the shared art ${base}`);
+  const e = (JSON.parse(readFileSync(file, 'utf8')) as Record<string, any>)[m[2]!];
+  if (!e?.poses || !existsSync(join(UNITS, `${m[1]}/${m[2]}-splash.webp`))) throw new Error(`No spec or pictures for the shared art ${base}`);
+  const sh = e._sheet ?? {}, family = [sh.archetype_family, sh.twist].filter(Boolean).join(': ');
+  const spec = {
+    ...e, _sheet: { body: String(sh.body ?? ''), bulge: e.gender === 'man' && String(e.clothes).includes(BULGE) ? 'large' : 'none', body_hair: 'no', look_family: family },
+    _kit: Array.isArray(e._kit) ? e._kit : [],
+  };
+  for (const k of ['transform', '_beast', '_trial', '_companion', '_flushed']) delete spec[k];
+  const colours = (Array.isArray(e.colors) ? e.colors as [string, string][] : []).slice(0, 3).map(([name, hex]) => ({ name, hex, source: 'own' }));
+  return { seed: 0, look: { look: family || String(e.persona ?? ''), clothes: String(e.clothes), gear: String(e.gear), colours }, sources: {},
+    ...(spec._kit[0] ? { carried: String(spec._kit[0]) } : {}), spec };
+}
+/** Point 923: the set's splash and faces into the run folder as a kept redraw's (the webps), with the composed reference splash.png. */
+function setSplash(base: string, run: string): void {
+  const m = SET_BASE.exec(base)!, prefix = join(UNITS, `${m[1]}/${m[2]}`);
+  for (const n of ['splash', 'face', 'face-happy', 'face-serious', 'face-shocked']) copyFileSync(`${prefix}-${n}.webp`, join(run, `u-${n}.webp`));
+  const r = spawnSync('python3', [SET_REF_PY, prefix, join(run, 'splash.png')], { encoding: 'utf8', timeout: 60_000 });
+  if (r.status !== 0 || !existsSync(join(run, 'splash.png'))) throw new Error(`The shared art's reference could not be made: ${(r.stderr ?? '').trim().split('\n').pop() || `exit ${r.status}`}`);
+}
+
 async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult> {
-  const f = o.fetch ?? fetch, t0 = Date.now(), dir = o.dir ?? artDir(), part = partFor(o.part, o.current);
-  const cur = o.current, curSpec = cur?.look?.spec as unknown as ArtSpec | undefined;
-  if (part === 'sprites' && (!cur?.art || !cur.look || !curSpec?.poses)) throw new Error('Redraw the look and splash first: there is no drawn look to pose');
-  const from = part === 'full' ? '' : currentRun(dir, cur!.art, part === 'look' ? 'u-idle.webp' : 'splash.png');
+  const f = o.fetch ?? fetch, t0 = Date.now(), dir = o.dir ?? artDir(), part = partFor(o.part, o.current, o.set);
+  // point 923: a merc on the shared set art poses the set's look (its spec and pictures), when the GUI names the set; point 927: or keeps its sprites
+  const fromSet = part !== 'full' && !o.current?.art && o.set ? o.set : '', setSp = part === 'look' && fromSet ? setSprites(fromSet) : null;
+  const cur: { art?: ArtSet; look?: UnitLook } | undefined = fromSet && part === 'sprites' ? { look: setLook(fromSet) } : o.current, curSpec = cur?.look?.spec as unknown as ArtSpec | undefined;
+  if (part === 'sprites' && (!(cur?.art || fromSet) || !cur?.look || !curSpec?.poses)) throw new Error('Redraw the look and splash first: there is no drawn look to pose');
+  const from = part === 'full' || fromSet ? '' : currentRun(dir, cur!.art!, part === 'look' ? 'u-idle.webp' : 'splash.png');
   try { mkdirSync(dir, { recursive: true }); } catch { /* a link to a folder that is there */ }
   const name = `${input.id.replace(/[^A-Za-z0-9_-]/g, '')}-${Date.now().toString(36)}`, run = join(dir, name);
   mkdirSync(run, { recursive: true });
@@ -234,7 +283,7 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
     save(run, 'prompts.txt', prompts);
 
     let splash: Buffer;
-    if (part === 'sprites') { copyRun(from, run, SPLASH_FILES); splash = readFileSync(join(run, 'splash.png')); }
+    if (part === 'sprites') { if (fromSet) setSplash(fromSet, run); else copyRun(from, run, SPLASH_FILES); splash = readFileSync(join(run, 'splash.png')); }
     else {
       step('Drawing splash and faces');
       splash = await image('splash', 'The splash and faces', pSplash, SPLASH_SIZE, () => generateImage(o.key, pSplash, f), 'splash.png');
@@ -246,19 +295,19 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
 
     const report = await runCut(run, input, o, step, part === 'full' ? 'all' : part === 'look' ? 'splash' : 'sheet');
     logReads(report);
-    if (part === 'look') { step('Keeping the sprites'); copyRun(from, run, SHEET_FILES); }
+    if (part === 'look') { step('Keeping the sprites'); if (setSp) copySetSprites(setSp.prefix, run); else copyRun(from, run, SHEET_FILES); }
 
     step('Saving');
     const usd = +calls.reduce((s, c) => s + c.usd, 0).toFixed(5);
     const mine: string[] = Array.isArray(report.checks?.flags) ? report.checks.flags as string[] : [];
     // a part keeps the other half's flags from the current set
-    const kept = part === 'full' ? [] : (cur!.art.checks?.flags ?? []).filter(x => (part === 'look' ? !isSplashFlag(x) : isSplashFlag(x)));
+    const kept = part === 'full' ? [] : (cur?.art?.checks?.flags ?? []).filter(x => (part === 'look' ? !isSplashFlag(x) : isSplashFlag(x)));
     const flags = [...mine, ...kept];
     const art: ArtSet = {
-      base: `img/gen/${name}/u`, drawnCm: part === 'look' ? cur!.art.drawnCm : input.heightCm, week: 0,
+      base: `img/gen/${name}/u`, drawnCm: part === 'look' ? setSp?.cm ?? cur!.art!.drawnCm : input.heightCm, week: 0,
       checks: { ok: !flags.length, flags }, costUsd: usd,
     };
-    runLog({ ok: true, art, readSource: report.read?.source, haikuListUsd: report.cost?.haiku_list_usd ?? 0, ...(from ? { kept: from } : {}) });
+    runLog({ ok: true, art, readSource: report.read?.source, haikuListUsd: report.cost?.haiku_list_usd ?? 0, ...(from || fromSet ? { kept: from || fromSet } : {}) });
     return { look, art, run, part, ...(typeof report.read?.source === 'string' ? { readSource: report.read.source as string } : {}) };
   } catch (e) {
     const msg = mask(e instanceof Error ? e.message : String(e));

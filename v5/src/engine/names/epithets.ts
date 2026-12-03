@@ -18,7 +18,7 @@ export interface EpithetRow { id: string; rarity: number; fires: (c: Ctx) => boo
 
 const count = (c: Ctx, kind: string, f: (e: Memory) => boolean = () => true): number => c.mine.filter(e => e.kind === kind && f(e)).length;
 const gender = (u: Merc): string => u.traits.find(t => t.kind === 'gender')?.name ?? 'man';
-/** A 5-star skill's word, one per skill (the spec's Deadeye, the Wall, Firebrand, Beastfriend, Silvertongue, Lightfingers, Anvilhand; the rest Claude's). */
+/** A skill's word (D-1103 point 947: at level 10, was 5 stars), one per skill (the spec's Deadeye, the Wall, Firebrand, Beastfriend, Silvertongue, Lightfingers, Anvilhand; the rest Claude's). */
 export const SKILL_WORD: Record<string, string> = {
   Melee: 'the Wall', Ranged: 'Deadeye', Magic: 'Firebrand', Spirit: 'the Radiant',
   Nature: 'Greenhand', Athletics: 'the Swift', Cooking: 'Stewmaster', Crafting: 'Quickhands', Tailoring: 'the Needle', Mining: 'Deepdelver',
@@ -36,7 +36,8 @@ export const FOE_WORD: Record<string, string> = {
   'Northern Jarldom': 'Jarlbreaker', 'Western Kingdom': 'Crownbreaker', 'Eastern Empire': 'Throneshaker', 'Southern Isles': 'Reefbreaker',
   'Wolfkin Tribes': 'Wolfbane', 'Catfolk Bazaar': 'Knifebreaker', 'Elven Woods': 'Oakfeller', 'Dragon Throne': 'Hoardbreaker', 'Orc Horde': 'Hordebreaker',
 };
-const fiveStar = (c: Ctx): string[] => Object.entries(c.u.skills).filter(([, v]) => (v?.star ?? 0) >= 5).map(([k]) => k).filter(k => SKILL_WORD[k]);
+/** D-1103 point 947: the skills at level P.epithets.skillLevel (10) or more (was a 5★ skill), highest first */
+const fiveStar = (c: Ctx): string[] => Object.entries(c.u.skills).filter(([, v]) => (v?.level ?? 0) >= P.epithets.skillLevel).sort(([, a], [, b]) => (b?.level ?? 0) - (a?.level ?? 0)).map(([k]) => k).filter(k => SKILL_WORD[k]);
 const nightmareFoes = (c: Ctx): string[] => c.mine.filter(e => e.kind === 'quest_won' && e.about?.difficulty === 'nightmare' && e.about.foe).map(e => e.about!.foe!);
 
 /** The epithet table (names-spec.md section 5), rarest last. */
@@ -45,9 +46,9 @@ export const EPITHETS: EpithetRow[] = [
   { id: 'healed', rarity: 2, fires: c => count(c, 'healed') >= P.epithets.healed, words: () => ['the Scarred', 'the Stubborn', 'the Unbroken'], why: () => `wounded and healed ${P.epithets.healed} times` },
   { id: 'spared', rarity: 2, fires: c => count(c, 'quest_lost') >= P.epithets.lost, words: () => ['the Lucky', 'Thrice-Spared'], why: () => `came home from ${P.epithets.lost} lost quests` },
   { id: 'unchained', rarity: 4, fires: c => count(c, 'joined', e => e.about?.ref === 'pens') + count(c, 'freed') > 0, words: () => ['the Unchained', 'Freeborn'], why: () => 'came in a captive and was won over' },
-  { id: 'year', rarity: 4, fires: c => c.s.week - c.u.joined >= P.calendar.yearWeeks, words: c => ['the Faithful', 'the Old Guard', gender(c.u) === 'woman' ? 'Greycloak' : 'Greybeard'], why: () => 'a year with the company' },
-  { id: 'hardBoss', rarity: 4, fires: c => count(c, 'quest_won', e => e.about?.difficulty === 'hard') > 0, words: () => ['the Bold', 'the Fearless', 'Giantkiller'], why: () => 'on the squad that beat a Hard boss' },
-  { id: 'skill', rarity: 6, fires: c => fiveStar(c).length > 0, words: c => fiveStar(c).map(k => SKILL_WORD[k]!), why: c => `${fiveStar(c)[0]} reached 5★` },
+  { id: 'year', rarity: 4, fires: c => c.s.week - c.u.joined >= P.epithets.years * P.calendar.yearWeeks, words: c => ['the Faithful', 'the Old Guard', gender(c.u) === 'woman' ? 'Greycloak' : 'Greybeard'], why: () => `${P.epithets.years} years with the company` },
+  { id: 'hardBoss', rarity: 4, fires: c => count(c, 'quest_won', e => e.about?.difficulty === 'hard') >= P.epithets.hardWins, words: () => ['the Bold', 'the Fearless', 'Giantkiller'], why: () => `on the squad that beat ${P.epithets.hardWins} Hard bosses` },
+  { id: 'skill', rarity: 6, fires: c => fiveStar(c).length > 0, words: c => fiveStar(c).map(k => SKILL_WORD[k]!), why: c => `${fiveStar(c)[0]} reached level ${P.epithets.skillLevel}` },
   { id: 'nightmareBoss', rarity: 6, fires: c => nightmareFoes(c).some(f => FOE_WORD[f]), words: c => nightmareFoes(c).map(f => FOE_WORD[f]).filter((w): w is string => !!w), why: c => `on the squad that beat a Nightmare boss (${nightmareFoes(c)[0]})` },
   { id: 'finder', rarity: 6, fires: c => count(c, 'found', e => (e.about?.star ?? 0) >= 5 && e.people.some(p => p.id === c.u.id && p.role === 'who')) > 0, words: () => ['Goldhand', 'the Finder'], why: () => 'found a Legendary thing' },
   { id: 'first', rarity: 8, fires: c => count(c, 'first', e => e.about?.ref === 'nightmare') > 0, words: () => ['the First', 'the Legend'], why: () => "on the squad of the company's first Nightmare win" },

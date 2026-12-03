@@ -216,6 +216,7 @@ export interface QuestState {
   target: WarRoomTarget;
   completed: number;       // quests won (the Guild Hall's bonus stat)
   skipped?: number;        // D-0750: weeks in a row ended with no quest sent (absent: 0); next week's board eases one threat level a week
+  pair?: boolean;          // D-1103 point 925: the easy squad's one-off switch to 2 (on once the manpower in use reaches P.quest.squadManpower)
 }
 
 // ------------------------------------------------------------ commands (engine/quest)

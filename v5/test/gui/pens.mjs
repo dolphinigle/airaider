@@ -41,7 +41,7 @@ await click('button:has-text("Continue")');
 await page.waitForSelector('[data-testid="paper"], [data-testid="hold"]'); // the week's paper opens by itself (D-1126): put it away
 if (await page.locator('[data-testid="paper"]').count()) await click('.shead button:has-text("←")');
 await page.waitForSelector('[data-testid="hold"]');
-await page.locator('.hroom[data-door="pens"]').first().dispatchEvent('click'); await click('[data-testid="room-open"]'); // the hold: the room flies in; Open
+await page.locator('.hroom[data-door="pens"]').first().dispatchEvent('click'); // the hold: a click opens the room (point 949)
 await page.waitForSelector('[data-testid="pens"]');
 await shot('pens');
 let st = await state();
@@ -82,7 +82,7 @@ await page.waitForSelector('[data-testid="pens"]');
 await toBase();
 
 // the Captive buyer on the Contracts screen: sell the captive that fills it
-await page.locator('.hroom[data-door="contracts"]').first().dispatchEvent('click'); await click('[data-testid="room-open"]'); // the hold: the room flies in; Open
+await page.locator('.hroom[data-door="contracts"]').first().dispatchEvent('click'); // the hold: a click opens the room (point 949)
 await page.waitForSelector('[data-testid="offer"][data-kind="captive"]');
 await shot('contracts-buyers');
 const pick = page.locator('[data-testid="offer"][data-kind="captive"] [data-testid="buyer-fill"]').first();
@@ -107,17 +107,17 @@ check(st.roster.pens.length === pens0 - 1, 'the met captive kept into a pen');
 await toBase();
 
 // the Yard's card opens the Pens; the Pit's card lists the lessons
-await page.locator('.hroom[data-building="Prison"]').first().dispatchEvent('click'); await click('[data-testid="room-card"]'); // D-1063: the Prison's room opens the cells; its ⋯ Card the card (its Pens panel)
+await page.locator('.hroom[data-building="Prison"]').first().dispatchEvent('contextmenu'); // D-1063: the Prison's room opens the cells; a right-click its card (its Pens panel, point 949)
 await page.waitForSelector('[data-testid="yard-pens"]');
 await shot('yard-card');
 await click('[data-testid="yard-pens"] button:has-text("Open")');
 await page.waitForSelector('[data-testid="pens"]');
 await toBase();
-await page.locator('.hroom[data-building="Training Pit"]').first().dispatchEvent('click'); await click('[data-testid="room-card"], [data-testid="room-open"]'); // its card (the Pens screen is the door above)
+await page.locator('.hroom[data-building="Training Pit"]').first().dispatchEvent('contextmenu'); // a right-click: its card (the Pens screen is the door above)
 await page.waitForSelector('[data-testid="pit-lessons"]');
 await shot('pit-card');
 await toBase();
-await page.locator('.hroom[data-door="pens"]').first().dispatchEvent('click'); await click('[data-testid="room-open"]'); // the hold: the room flies in; Open
+await page.locator('.hroom[data-door="pens"]').first().dispatchEvent('click'); // the hold: a click opens the room (point 949)
 await page.waitForSelector('[data-testid="pens"]');
 await page.setViewportSize({ width: 390, height: 800 });
 await shot('pens-phone');

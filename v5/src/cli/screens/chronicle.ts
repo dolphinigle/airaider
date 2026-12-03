@@ -7,7 +7,7 @@ import type { Render } from './common';
 
 const rowLine = (r: MemoryRow, when = true): string => `${when ? `${r.when.padEnd(7)} ` : ''}${r.text} (${r.word})`;
 
-/** A merc's or thrall's Memories (the card's tab): its entries oldest first, Common ones folded by season. */
+/** A merc's or thrall's Memories (the card's tab): its entries newest first (D-1103 point 941), Common ones folded by season. */
 export function memoryLines(s: GameState, id: string): string[] {
   const rows = memoryRows(s, id);
   if (!rows.length) return ['  Memories: none yet'];

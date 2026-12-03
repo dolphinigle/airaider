@@ -143,11 +143,11 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Check:** `R8` (the designer's manpower rows, Lv 1-2 `STARTERS`, and the Lv 16 / 21 splits; manpower never falls; no row under 0 producers).
 - **Status:** holds (D-1144): Lv 1-2 read the engine's three starters (`STARTERS` 3, `start.starters`): D-1073's 4 at Lv 1 was the starting limit too ("three starters and room for one hire"), which `MANPOWER_LIMIT` is since D-1081 (5), so the company's row reads the starters; the 4th merc comes with the Inn at Lv 3 on the opening simulation (R118), so Lv 2 is 3 as well (D-1046's row was 3 / 4 / 5). The rooms at build follow (the manpower row at Lv 2: 4 → 3, a room for the 4th merc bought at Lv 3, 14 gold); past them the rooms' bands are the designer's (R121, D-1161).
 
-**R9. The squad is the quest's difficulty's: easy 2 (1 at Lv 1, the designer, D-1106), medium, hard and nightmare always 3; the row's squad column is its weekly quest's squad (R44), all the gold-gaining work** (quests and captive lessons, up to 3 units). With R44's weekly quest the column is 1 at Lv 1, 2 at Lv 2-6 (easy), 3 from Lv 7 (medium, then hard and nightmare). A 4th merc is special events only (R88).
-- Designer: "medium pack agnet: make hard/nightmare not possible to do with two mercs." / "> paper prices easy at 3 mercs from lv 12 -- fix this" / "easy always 2" / "ok i think you should REMOVE the "upgrade" that unlocks merc third slot. instead, merc third slot is ALWAYS NECESSARY for medium/hard/nightmare quests." / "so third slot is "unlocked" when you pick a medium+ quest" / "anyways just do that." (D-1105); "week 1 easy quest still take 1 merc" / "the current system of 1 merc until a while is fine" (D-1106: the engine's step, 1 until a 2nd fighter reaches Lv 2); "so for the pillar just fold into the squad one, assume player spend 3 units on "gold gaining activies" basically." (D-1094 point 36a).
+**R9. The squad is the quest's difficulty's: easy 2 (1 until the company has 5 manpower filled, then 2 for good, D-1103 point 925), medium, hard and nightmare always 3; the row's squad column is its weekly quest's squad (R44), all the gold-gaining work** (quests and captive lessons, up to 3 units). With R44's weekly quest and R8's manpower row (3 / 3 / 5 at Lv 1-3) the column is 1 at Lv 1-2, 2 at Lv 3-6 (easy), 3 from Lv 7 (medium, then hard and nightmare). A 4th merc is special events only (R88).
+- Designer: "medium pack agnet: make hard/nightmare not possible to do with two mercs." / "> paper prices easy at 3 mercs from lv 12 -- fix this" / "easy always 2" / "ok i think you should REMOVE the "upgrade" that unlocks merc third slot. instead, merc third slot is ALWAYS NECESSARY for medium/hard/nightmare quests." / "so third slot is "unlocked" when you pick a medium+ quest" / "anyways just do that." (D-1105); "week 1 easy quest still take 1 merc" / "the current system of 1 merc until a while is fine" (D-1106: the engine's step, 1 until a 2nd fighter reaches Lv 2, replaced by point 925); "feedback; switch to 2 mercs should only happen once you have 5 manpower", "5 FILLED manpower", "its a one off switch, once turned on, doesnt go back even if later manpower decrease" (D-1103 point 925: the engine counts the manpower in use, mercs and thralls at their share; the paper reads the manpower row, `SQUAD_MANPOWER` 5); "so for the pillar just fold into the squad one, assume player spend 3 units on "gold gaining activies" basically." (D-1094 point 36a).
 - **Reads:** `SQUAD` (by difficulty and level); every row's weekly quest.
-- **Check:** `R9` (each difficulty's squad at every level is the ruling's, Lv 1's 1 Claude's; the row's squad is its weekly quest's, true by construction: keyRow reads `wq.n`).
-- **Status:** holds (D-1105): replaces the rows 1 / 2 / 3-from-Lv 12 and the War Room's Squads of three upgrade (D-0940, removed; the 2026-11-18 reading "for 11 its still T2 and hence squad is likely still 2" read the squad by tier, the ruling reads it by difficulty). T2's row squad 2 → 3 (its weekly medium); easy is priced at 2 from Lv 12 (was 3). Lv 1's squad of 1 is section 6's question 4.
+- **Check:** `R9` (each difficulty's squad at every level is the ruling's: easy 2 where the row's manpower holds `SQUAD_MANPOWER`, else 1; the row's squad is its weekly quest's, true by construction: keyRow reads `wq.n`).
+- **Status:** holds (D-1105): replaces the rows 1 / 2 / 3-from-Lv 12 and the War Room's Squads of three upgrade (D-0940, removed; the 2026-11-18 reading "for 11 its still T2 and hence squad is likely still 2" read the squad by tier, the ruling reads it by difficulty). T2's row squad 2 → 3 (its weekly medium); easy is priced at 2 from Lv 12 (was 3). Point 924 moved easy's step from Lv 2 to Lv 3 (the manpower row's 5): Lv 2's squad 2 → 1, so its easy reward 65 → 32 gold (`loot.easyReward`), its side offer 1 → 0.5 WP (`contracts.surplusWp`) and the Unknown kinds' weights by 0.03 or less; R35's Lv 3 progress dip under Lv 2 is gone with it.
 
 **R10. Producers are what the goods need, never what is left over;** the worker places bought follow from the goods (D-1069 point 4).
 - Designer: "at level 6 only two producers seems extreme?" (2026-11-18); "bought worker places: pls see my guide earlier." (D-1069).
@@ -656,11 +656,11 @@ D-1179 (Claude's pick, D-1103 point 706): no building holds a relic, so the buil
 - **Check:** `R77` (10 by Lv 4; the limit row whole, never falling, at least the row + 1 from Lv 5, 36 at Lv 21; from Lv 5 the rungs paid by a level's reach give its row + 1).
 - **Status:** holds (D-1161): the plateau 9 → 10, the end 35 → 36; the rungs' manpower re-derived (rung 1 +2 → +3; the T4 rungs bring 36). The Dormitory holds 10 rooms at T1 (R121), so the limit's T1 places all have a room at the T1 price.
 
-**R121. The rooms' (and cells') price bands are the designer's: rooms 1-10 at the T1 price, 11-20 T2, 21-30 T3, 31-40 T4, past 40 the T4 price × `extraRoomGrowth` a room past it; the Prison's cells the same.** A room is a TX purchase (R122), so a band's price is its tier's TX price (the row at Lv 2 / 8 / 13 / 18). The rooms at build stay the row at Lv 2 (3, D-1144); a Dormitory (or Prison) holds its band's top until its next tier step. The rooms the company buys are the manpower row's, counted in the tier it reaches each count (so a room the row adds early in T2 pays the T1 band's price; the paper counts it at T2's, a little dear).
-- Designer: "1-10, 11-20, 21-30, 31-40, 41+ instead" and "thrall rooms should be the same" (D-1161, D-1103 point 648; replacing the reading "each tier's cap the limit at its peak").
-- **Reads:** `ROOM_BANDS` (10 / 20 / 30 / 40, the designer's); the rooms at build (the row at Lv 2); the manpower block.
-- **Check:** `R121` (`base.dormRooms` and `base.cells` written as the rooms at build then the bands; the company's rooms within the top band).
-- **Status:** holds (D-1161): rooms and cells 3 / 10 / 20 / 30 / 40 (were 3 / 8 / 18 / 27 / 34, the manpower row at Lv 2 and each peak). **To re-derive (BT-023, D-1200):** the engine now holds housing as hold slots of 4 beds (`base.housing` { beds 4, band 3, price 4 }: bands of 12 beds, each slot 4x its band's room price; 4 beds at build); `base.dormRooms` / `base.cells` are gone, so this rule's check and writes read keys that no longer exist.
+**R121. A room's (and a cell block's) price rises room by room, D-1066's way: bought room k costs the key table's price at the first level whose manpower row passes the beds it adds to; the Prison's cells the same.** Housing is hold slots of `base.housing.beds` (4) beds, one with the build (D-1200); room k (0-based) brings beds 4(k+1)+1 to 4(k+2), so it is bought at the first row whose manpower passes 4(k+1): Lv 3 / 7 / 9 / 11 / 13 / 15 / 18 / 21 (the company 5 / 10 / 14 / 18 / 21 / 25 / 29 / 34), past Lv 21 the last for every further room (D-1066). `base.cost.room` holds those rows' prices split as a tier's (R49). **The engine charges the designer's gold instead (D-1103 point 933: "ok make it like: 12, 100, 200, 400, 800, 1600, 10k, 20k each after"; point 937: the second at half, 50; `base.housing.gold`, the last for every further room, the Dormitory and the Prison alike), and `cost.room` gives each room's materials their share of that gold** (was x `base.housing.price` 4, the Dormitory's first x ¼ (point 929), past the top band x `extraRoomGrowth` 2 a room (D-0809 point 3)). The bands of `band` (3) slots stay the tier gate (T1 12 beds, T4 48); a room pays its gate tier's TX materials (R122).
+- Designer: "in general you should make so dorm prices go progressively up instead of on ladders. also it should be built from the build menu not upgrade / researhc menu" (D-1103 point 930); "thrall rooms should be the same" (D-1161, D-1103 point 648); D-1066's precedent: "the slot prices should increase each time, so when i say T1 T1 T1, should be like T1 early, T1 mid, T1 late".
+- **Reads:** the manpower row (R8), the key table's price, `base.housing`; the manpower block.
+- **Check:** `R121` (each room's level is the first row whose manpower passes its beds; the written `base.cost.room` rises room by room; the company's Lv 21 manpower within the top band's 48 beds).
+- **Status:** holds (D-1103 point 930). Not yet carried into the opening simulation and the purchase counts, which still model D-1161's one-bed rooms (`ROOM_BANDS`, `D.roomCaps`; BT-023).
 
 **R78. The ladder's prizes:** its first relic prize is a finished relic, later ones relic tickets (D-1027; D-1178: were Material tickets); its first two unit tickets are recruits and its later recruit prizes are boxes (D-1028, D-1099 point 25); a ladder box is worth one week of progress at the level where its rung lands, 1★ to 5★ (D-1099 point 23).
 - Designer: "4 yes agree" (D-1099 point 25, keeping only the first two recruit prizes); the box worth is D-1099 point 23's call (the designer's words are in D-1099).
@@ -911,7 +911,7 @@ The designer, verbatim (2026-11-22, on the 11-17 lessons): "the rest are kinda m
 ### Who sets each tunable
 
 `balance-table.mjs --check` flags a tunable in `tools/balance/tunables.mjs` missing from this list. A tunable added in a pass is flagged to the designer. Today's values are the "tunables" block (section 5).
-- **Fixed by the design** (a pass never moves them): `TIER_START` `TIER_PEAK` `TIER_MID` `SQUAD` (its Lv 1 value Claude's, section 6 point 4) `START_BUILDINGS` `STARTERS` `PRESTIGE_BUILDINGS` `MAX_LEVEL` (`BASIC_NEEDS` deleted, D-1139: the basic needs are read from the content).
+- **Fixed by the design** (a pass never moves them): `TIER_START` `TIER_PEAK` `TIER_MID` `SQUAD` and `SQUAD_MANPOWER` (the designer's 5, D-1103 point 925) `START_BUILDINGS` `STARTERS` `PRESTIGE_BUILDINGS` `MAX_LEVEL` (`BASIC_NEEDS` deleted, D-1139: the basic needs are read from the content).
 - **The designer's:** `RECRUIT_FACTOR` (2.5, loot recruits a game over the manpower the rows add, D-1169) `REWARD_CHECK_PASS` (0.3, the reward check's pass rate the quest pay is booked at, D-1169) `ROUTE_SHARE` (0.9: the captive route earns "slightly less" than questing, the designer's, 0.9 Claude's, D-1173) `SKILL_GATE` (a good's skill gate by its tier, [1, 3, 6, 10], D-1167) `INJURY_FIRST` (the fee ladder's 1★ at 20 gold, D-1112; geometric up to the Lv 21 weekly quest's cap, D-1113) `TRAIT_SHARE` (0.05: ±1 / ±2 points ±5% / ±10% of the next level's Morale, D-1102 point 10) `INCREMENT` (D-1051) `EFF` (2026-11-18; Lv 21 250%, D-1100 point 17) `STEPS` `TOGGLES` `RELICS` `GOLD_LEVELS` (2026-11-18; Lv 21 40%, four levels, Claude's, D-1100 point 17; D-1179: the building relic's half moved from `RELICS` into `TOGGLES`, Claude's pick) `RELIC_SHARE` (the designer's relics' share 5 / 20 / 45%, D-1046, which the anchors read) `RELIC_VALUE_STAR` (4: the anchors' share is met at a 4★ Value, D-1103 point 766: "re-paper the relic effects, so that the OLD effect aim (45% i think) is assuming 4* value"; Value is +20% a star, `P.relic.valueBonus`) `TOGGLE_NET` `TOGGLE_SHOWN` (D-1024) `GOLD_LEVEL_PCT` `GOLD_LEVEL_GROWTH` (D-1023) `QUEST` `ITEM_WP` (2026-11-18) `PURCHASES` (2026-11-19) `SIDE_PEG` (2026-11-18) `GOODS_MARKUP` (D-1085) `MANPOWER` (D-1046, D-1070, D-1073) `MANPOWER_LIMIT` (D-1081; Lv 4 10, D-1161) `MANPOWER_LIMIT_OVER` (1, the limit past Lv 4 the row + 1, D-1103 point 611, D-1144) `MANPOWER_LIMIT_TOP` (36 at Lv 21, D-1161) `ROOM_BANDS` (10 / 20 / 30 / 40, D-1161) `WP_TO_GOLD` (accepted 2026-11-19) `OPENING_OUT` `RAW_VALUE` (D-1046) `RELIC_ANCHORS` (D-1046; the Lv 21 5★ Claude's) `LEVEL_WEEKS` (D-1079) `THRALL_UPKEEP_SHARE` `THRALLS_PER_MASTER` (D-1060) `INN_IR_TOP` (D-1099 point 15) `COIN_SHARE` (D-1100 point 1) `START_WOOD` (D-1100 point 5) `BOX_SHARE` (D-1100 point 14) `ESCAPE_WEEKS` (the escape attempt "1 every 24 weeks, can be less", D-1103 point 487) `DEBT_RAID_WEEKS` (a debtor "on average maybe one raid every 18 weeks", point 487) `NO_EVENT_SHARE` (0.2: "sometimes can be no events too (liek 20% of the time or something?)", D-1103 point 635, D-1153) `FIRST_EVENT_WEEK` (10: "events should only start from like week 10", point 635) `RAID_TAKE` (2: "losing a raid should be 2x its pay", point 638) `LEEWAY_MAX` (2: "if neede you can give 1-2 morale leeways to the leveling requirements", point 504; R34's leeway is one everyday moodlet's Morale, at most this; D-1132; with the rival a fixed 1 Morale, point 516, the leeway is 1 at every level and the cap does not bind, D-1133).
 - **Claude's** (open to the designer): `INJURY_CAP_SHARE` (⅔ of a won quest's profit share, accepted by the designer, D-1112) `SOFT_CAP` (the designer's 20) `GRIND` `POINTS_PER_WP` `TOGGLE_MIN` `TILE_STEP_GOLD` (D-1066) `WALK_MEDIUM` `WALK_OFFICE` `WALK_MARKET` `WALK_ORDER` `WALK_MAKERS` `WALK_MATERIALS` (the walkthrough's plan, D-1045, D-1050, D-1055; `WALK_MARKET` E-0383; `WALK_MATERIALS` D-1139: the Work Yard's clay yield at Lv 1) `MORALE_STAFF` `PRESTIGE_STAFF` (beyond the designer's Lv 16 / 21 splits) `OLD_MORALE_POINTS` (D-1054) `OLD_FORGE_MODS` (D-1178: the Forge's tier-step and upgrade mods 0.05 / 0.25, frozen as the Warden's Resistance's inputs when the Forge went) `UNMET_ITEMS` `ROOM_RELIC_SHARE` `PRODUCTION_BONUS` (from the designer's "eg 5%/10%") `DRAW_MIN` `SIZE_OVERRIDE` `PROGRESS_SHARE` (a check target only) `BOUGHT` `GOODS_SHARE` `UNLIMITED_COUNT` `OFFERS` `SUPPLY_SPREAD` `RUNG_WEEKS` (from "every few weeks") `WAGE_SHARE` `WORK_XP` `WORK_XP_PER_LEVEL` `SKILL_XP_WORK`.
 
@@ -981,7 +981,7 @@ The opening stock and gold (R24-R26), the paper walkthrough of T1 by level, by g
 | Goods left at the T1 peak | 197.7 WP | the T1 surplus column's goods on the level ledger; drawn at Lv 7 over its weeks (0.86 WP a merc-week on top of its row's goods, counted in Lv 8's threshold) |
 | Gold at the T1 peak | 75 | carried into T2: its price is pinned at its middle row, so its early levels need it (the T2 walkthrough); no separate tier-upgrade sink |
 | Manpower limit at the start | 5 | the Lv 1 row; rung 0 adds 2 |
-| Rooms (and cells) | 3 / 10 / 20 / 30 / 40 | at build (the manpower row at Lv 2), then the designer's price bands (D-1161): a copy up to 10 costs the T1 price, 11-20 T2, 21-30 T3, 31-40 T4, past 40 the T4 price x extraRoomGrowth |
+| Rooms (and cells) | Lv 3: 12 g / Lv 7: 79 g / Lv 9: 107 g / Lv 11: 144 g / Lv 13: 391 g / Lv 15: 497 g / Lv 18: 2853 g / Lv 21: 4283 g | D-1103 point 930: room k (a hold slot of 4 beds, the first with the build) at the key table's price at the first level whose manpower passes its beds, rising room by room; the last for every further room. D-1103 point 933: the engine charges the designer's gold (base.housing.gold: 12 / 50 / 200 / 400 / 800 / 1600 / 10000 / 20000, the last for every further room); this row gives each room's materials share |
 
 **The paper walkthrough of T1** (balance.md principle 5: a failure is reproduced here first): a company that plays the table, one row a level. Morale needs: the Mess Hall with the Library at Lv 1, then one basic need building a level (Food, Drink, Medicine, Hygiene, Clothing); the company reaches T2 on 5 of the 7 T1 goods (D-1103 point 607): Entertainment (smokeleaf) and Quarters (hides) wait for later; no linen and no herbs at the start (D-1046), so Clothing is unmet (its penalty counted in the threshold) and Medicine undrawn (no penalty) until their buildings; a company that makes no linen is short where Clothing first counts, unless it makes the Morale another way (e.g. the Mess Hall's T2 goods early: no rule forces Clothing). Early producers: the Work Yard (Athletics), the Farm (Nature) and the Hunter's Lodge (Survival), common skills every merc has.
 
@@ -1242,32 +1242,32 @@ The options and item sizes by tier (R30, R31-R33), the Morale and Terror to reac
 
 ### Manpower and rooms
 
-The company's manpower (the Core Balancing Table's row, R8) against the limit the rungs give (R77), and the price band of the room that houses the limit's last place (R121; D-1161).
+The company's manpower (the Core Balancing Table's row, R8) against the limit the rungs give (R77), and the rooms the company buys at each level with their price (R121; D-1103 point 930: rising room by room).
 
 <!-- balance:manpower:start -->
-| Lv | Tier | The company (Core Balancing Table manpower) | The limit (the rungs bring it by the level's reach) | The limit's last room: its band | That band's room price (goods WP + gold) |
+| Lv | Tier | The company (Core Balancing Table manpower) | The limit (the rungs bring it by the level's reach) | Rooms bought at this level (the beds after) | Each one's price (goods WP + gold, before x base.housing.price) |
 |---|---|---|---|---|---|
-| 1 | T1 | 3 | 5 | room 5: T1 (rooms 4-10) | 0.8 WP + 15 gold |
-| 2 | T1 | 3 | 6 | room 6: T1 (rooms 4-10) | 0.8 WP + 15 gold |
-| 3 | T1 | 5 | 7 | room 7: T1 (rooms 4-10) | 0.8 WP + 15 gold |
-| 4 | T1 | 6 | 10 | room 10: T1 (rooms 4-10) | 0.8 WP + 15 gold |
-| 5 | T1 | 7 | 10 | room 10: T1 (rooms 4-10) | 0.8 WP + 15 gold |
-| 6 | T1 | 8 | 10 | room 10: T1 (rooms 4-10) | 0.8 WP + 15 gold |
-| 7 | T2 | 10 | 11 | room 11: T2 (rooms 11-20) | 4.4 WP + 87 gold |
-| 8 | T2 | 12 | 13 | room 13: T2 (rooms 11-20) | 4.4 WP + 87 gold |
-| 9 | T2 | 14 | 15 | room 15: T2 (rooms 11-20) | 4.4 WP + 87 gold |
-| 10 | T2 | 16 | 17 | room 17: T2 (rooms 11-20) | 4.4 WP + 87 gold |
-| 11 | T2 | 18 | 19 | room 19: T2 (rooms 11-20) | 4.4 WP + 87 gold |
-| 12 | T3 | 19 | 20 | room 20: T2 (rooms 11-20) | 4.4 WP + 87 gold |
-| 13 | T3 | 21 | 22 | room 22: T3 (rooms 21-30) | 17.5 WP + 349 gold |
-| 14 | T3 | 23 | 24 | room 24: T3 (rooms 21-30) | 17.5 WP + 349 gold |
-| 15 | T3 | 25 | 26 | room 26: T3 (rooms 21-30) | 17.5 WP + 349 gold |
-| 16 | T3 | 27 | 28 | room 28: T3 (rooms 21-30) | 17.5 WP + 349 gold |
-| 17 | T4 | 28 | 30 | room 30: T3 (rooms 21-30) | 17.5 WP + 349 gold |
-| 18 | T4 | 29 | 31 | room 31: T4 (rooms 31-40) | 122.8 WP + 2456 gold |
-| 19 | T4 | 30 | 33 | room 33: T4 (rooms 31-40) | 122.8 WP + 2456 gold |
-| 20 | T4 | 32 | 34 | room 34: T4 (rooms 31-40) | 122.8 WP + 2456 gold |
-| 21 | T4 | 34 | 36 | room 36: T4 (rooms 31-40) | 122.8 WP + 2456 gold |
+| 1 | T1 | 3 | 5 | - | - |
+| 2 | T1 | 3 | 6 | - | - |
+| 3 | T1 | 5 | 7 | room 1 (8 beds) | 0.6 WP + 12 gold |
+| 4 | T1 | 6 | 10 | - | - |
+| 5 | T1 | 7 | 10 | - | - |
+| 6 | T1 | 8 | 10 | - | - |
+| 7 | T2 | 10 | 11 | room 2 (12 beds) | 4 WP + 79 gold |
+| 8 | T2 | 12 | 13 | - | - |
+| 9 | T2 | 14 | 15 | room 3 (16 beds) | 5.4 WP + 107 gold |
+| 10 | T2 | 16 | 17 | - | - |
+| 11 | T2 | 18 | 19 | room 4 (20 beds) | 7.2 WP + 144 gold |
+| 12 | T3 | 19 | 20 | - | - |
+| 13 | T3 | 21 | 22 | room 5 (24 beds) | 19.6 WP + 391 gold |
+| 14 | T3 | 23 | 24 | - | - |
+| 15 | T3 | 25 | 26 | room 6 (28 beds) | 24.9 WP + 497 gold |
+| 16 | T3 | 27 | 28 | - | - |
+| 17 | T4 | 28 | 30 | - | - |
+| 18 | T4 | 29 | 31 | room 7 (32 beds) | 142.7 WP + 2853 gold |
+| 19 | T4 | 30 | 33 | - | - |
+| 20 | T4 | 32 | 34 | - | - |
+| 21 | T4 | 34 | 36 | room 8 (36 beds) | 214.1 WP + 4283 gold |
 <!-- balance:manpower:end -->
 
 ### Prestige and time

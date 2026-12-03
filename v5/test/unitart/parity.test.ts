@@ -23,16 +23,20 @@ function v76spec(sp: ArtSpec, m: string): ArtSpec {
   return t;
 }
 const raw = (p: string) => readFileSync(resolve(RAW!, p), 'utf8');
+/** D-1103 point 919 added the sharpness line and "a rough layout guide" to the sheet prompt, point 924 the ink line to both; the rest
+ *  is still E-0429's word for word. */
+const noInk = (p: string): string => p.split('\n').filter(l => !l.startsWith('Ink and paint: ')).join('\n');
+const pre919 = (p: string): string => noInk(p.replace(', a rough layout guide', '')).split('\n').filter(l => !l.startsWith('Sharpness: ')).join('\n');
 
 describe.skipIf(!RAW)('E-0429 v76 prompts, word for word', () => {
   if (!RAW) console.warn('parity skipped: E-0429 raw/ (the rendered v76 prompts) is not in this checkout or ../airaider');
   for (const m of MERCS) {
     it(`${m}: the splash and faces prompt`, () => {
       const sp0 = drawn(m);
-      expect(splashPrompt({ ...sp0, faces: tidy(sp0).faces })).toBe(raw(`sep/${m}-v76-prompt.txt`));
+      expect(noInk(splashPrompt({ ...sp0, faces: tidy(sp0).faces }))).toBe(raw(`sep/${m}-v76-prompt.txt`));
     });
     it(`${m}: the sheet prompt`, () => {
-      expect(sheetPrompt(v76spec(drawn(m), m))).toBe(raw(`art/${m}-v76-sheet-prompt.txt`));
+      expect(pre919(sheetPrompt(v76spec(drawn(m), m)))).toBe(raw(`art/${m}-v76-sheet-prompt.txt`));
     });
   }
 });

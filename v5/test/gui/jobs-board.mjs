@@ -2,8 +2,8 @@
 // (`npx tsx test/gui/hold-save.ts <dir>` writes hold.json: a 5 x 4 hold, many buildings, workers placed). At 1920 x 1080 it measures
 // the board (cards grouped, every card inside the window, no sideways scroll, the zoom's cards across), picks a unit up from the tray
 // (cards light green, one gold, the rest dim; the best seat shows "+work" and the number "→ total"; the panel on the right shows the
-// unit and where it fits), places it from the panel and checks the save, opens a building's page, then the hold's Jobs layer: a card
-// on each room with a Job, a seat dragged onto another room's card moves the worker. Screenshots for a cheap vision read.
+// unit and where it fits), places it from the panel and checks the save, opens a building's page, then the hold's Jobs layer (a merc dragged on the Rooms layer switches
+// to it, point 921): a card on each room with a Job, a seat dragged onto another room's card moves the worker. Screenshots for a cheap vision read.
 //   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/jobs-board.mjs --dir <dir> [--out <dir>]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a check that failed.
 import { chromium } from 'playwright';
@@ -55,6 +55,8 @@ console.log('cards', JSON.stringify(b0.cards.map(c => [c.name, Math.round(c.x), 
 console.log('board', JSON.stringify({ cards: b0.cards.length, groups: b0.groups, board: b0.bd, res: b0.res, tray: b0.tray, card: b0.cards[0] && [Math.round(b0.cards[0].w), Math.round(b0.cards[0].h)], rows: b0.rows }));
 check(b0.cards.length > 10, `every building with a Job is a card (${b0.cards.length})`);
 check(b0.groups.length >= 3 && b0.groups[0] === 'job-grp-gather', `grouped by function (${b0.groups.join(', ')})`);
+const gtops = await page.evaluate(() => [...document.querySelectorAll('.jb-grp')].map(g => { const r = g.getBoundingClientRect(); return [Math.round(r.top), Math.round(r.bottom)]; }));
+check(gtops.every((g, i) => i === 0 || g[0] >= gtops[i - 1][1] - 1), 'each group starts its own row, below the one before (point 918)');
 check(b0.scrollW <= b0.win, 'no sideways page scroll');
 check(b0.spill.length === 0, `nothing spills past its card${b0.spill.length ? ` (${b0.spill.join(', ')})` : ''}`);
 check(b0.cards.every(c => c.x >= b0.res.r - 1 && c.r <= b0.tray.x + 1), 'the cards sit between the floating stock panel and the company list');
@@ -104,6 +106,14 @@ await page.keyboard.press('Escape'); await page.waitForTimeout(200);
 
 // ------------------------------------------------------------------ the hold's Jobs layer
 await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('[data-testid="hold"] .hroom');
+// point 921: a merc dragged from the company list on the Rooms layer switches the hold to the Jobs layer
+const lay0 = await page.locator('[data-testid="hold"]').getAttribute('data-layer');
+const tcb = await page.locator('[data-testid="tray-card"]').first().boundingBox();
+await page.mouse.move(tcb.x + tcb.width / 2, tcb.y + tcb.height / 2); await page.mouse.down();
+await page.mouse.move(tcb.x + tcb.width / 2 - 40, tcb.y + tcb.height / 2 + 20, { steps: 5 }); await page.waitForTimeout(400);
+const lay1 = await page.locator('[data-testid="hold"]').getAttribute('data-layer');
+await page.mouse.move(960, 8, { steps: 4 }); await page.mouse.up(); await page.waitForTimeout(300); // dropped nowhere: it snaps back
+check(lay0 === 'rooms' && lay1 === 'jobs', `a merc dragged on the Rooms layer switches to the Jobs layer (${lay0} -> ${lay1})`);
 await page.locator('[data-testid="hold-layer"] button[data-v="jobs"]').click(); await page.waitForTimeout(500);
 const hl = await page.evaluate(() => {
   const cards = [...document.querySelectorAll('[data-testid="hold"] .jc.hold')].map(e => { const r = e.getBoundingClientRect(), room = document.querySelector(`.hroom[data-building="${e.dataset.building}"]`)?.getBoundingClientRect(); return { b: e.dataset.building, in: !!room && r.left >= room.left - 1 && r.right <= room.right + 1 && r.top >= room.top - 1 && r.bottom <= room.bottom + 1 }; });
@@ -111,8 +121,26 @@ const hl = await page.evaluate(() => {
 });
 console.log('hold jobs layer', JSON.stringify(hl));
 check(hl.n > 5 && hl.inside === hl.n, `each room with a Job carries its card, inside the room (${hl.inside}/${hl.n})`);
-check(hl.posts === 0, 'the sprites at their posts give way to the cards');
+check(hl.posts > 0, 'the sprites at their posts stay, behind the cards (point 918)');
 await shot('hold-layer');
+// point 932: a merc picked by a click is put down by a click outside any slot; a pan keeps it held
+{
+  const st = await page.locator('.hstage').boundingBox();
+  const wi = await page.evaluate(() => { const r0 = document.querySelector('.hstage').getBoundingClientRect(); return [...document.querySelectorAll('.jc.hold [data-testid="job-worker"]')].findIndex(e => { const r = e.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2; return x > r0.left + 20 && x < r0.right - 20 && y > r0.top + 80 && y < r0.bottom - 20 && document.elementFromPoint(x, y)?.closest('[data-testid="job-worker"]') === e; }); });
+  await page.locator('.jc.hold [data-testid="job-worker"]').nth(Math.max(0, wi)).click(); await page.waitForTimeout(250);
+  const held = () => page.locator('.jc-seat.held, [data-testid="tray-card"].held').count();
+  const empty = () => page.evaluate(() => { // an empty spot of the stage: no card, seat, door or room label under it
+    const r = document.querySelector('.hstage').getBoundingClientRect();
+    for (let y = r.top + 40; y < r.bottom - 20; y += 30) for (let x = r.left + 30; x < r.right - 30; x += 40) { const e = document.elementFromPoint(x, y); if (e && e.closest('.hstage') && !e.closest('.jc, .hui, .hlab, button, a, [data-drop]')) return { x, y }; }
+    return null;
+  });
+  const h1 = await held(), gap = await empty();
+  await page.mouse.move(gap.x, gap.y); await page.mouse.down(); await page.mouse.move(gap.x - 120, gap.y, { steps: 6 }); await page.mouse.up(); await page.waitForTimeout(300);
+  const h2 = await held();
+  const gap2 = await empty(); await page.mouse.click(gap2.x, gap2.y); await page.waitForTimeout(300);
+  const h3 = await held();
+  check(h1 === 1 && h2 === 1 && h3 === 0, `a picked merc stays held through a pan, and a click on the hold's empty space puts it down (${h1} ${h2} ${h3})`);
+}
 // drag a worker from one room's card onto another room's lit card
 const free = await page.evaluate(() => [...document.querySelectorAll('[data-testid="hold"] [data-testid="job-worker"]')].findIndex(e => { const r = e.getBoundingClientRect(); return document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)?.closest('[data-testid="job-worker"]') === e; }));
 const seat = page.locator('[data-testid="hold"] [data-testid="job-worker"]').nth(Math.max(0, free)), mover = await seat.getAttribute('data-unit');
@@ -131,6 +159,11 @@ if (await goal.count()) {
   check(to && to !== from && to.startsWith(gname), `a face dragged onto a lit room's card moves there (${from} -> ${to})`);
 } else { await page.mouse.up(); check(false, 'a lit room to drag onto'); }
 
+// point 934: a worker moved back and forth leaves no stale face behind: on every card, faces = workers (open places shared one React key)
+{
+  const stale = await page.evaluate(() => [...document.querySelectorAll('[data-testid="hold"] .jc.hold')].filter(c => c.querySelectorAll('.jc-seat:not(.ghost) img, .jc-seat:not(.ghost) .jc-ini').length !== c.querySelectorAll('[data-testid="job-worker"]').length).map(c => c.dataset.building));
+  check(stale.length === 0, `every card shows one face per worker${stale.length ? `: stale on ${stale.join(', ')}` : ''}`);
+}
 check(errors.length === 0, `no console errors${errors.length ? `: ${errors.slice(0, 3).join(' | ')}` : ''}`);
 await browser.close();
 console.log(fails.length ? `${fails.length} FAILED` : 'all ok');

@@ -28,9 +28,28 @@ export const BATTLE_MOD: Record<string, string> = {
   Mirrored: 'foes that reflect spells', Ethereal: 'ghostly foes', 'Fire-touched': 'foes that hit with fire', 'Frost-touched': 'foes that hit with frost',
   'Storm-touched': 'foes that hit with lightning', 'Iron-skinned': 'foes with iron skin', 'Hex-skinned': 'foes with hexed skin', 'Radiant-skinned': 'foes with radiant skin',
 };
-/** D-0298: what each non-battle skill is about, so a check or a pick reads as a scene */
+/** D-1103 point 938: a skill's name as the model reads it, where the engine's name misleads it (the designer: "ai keeps confusing
+ *  athletics with sports / acrobatics, where in game its acutally used for things like work yard etc"). The game keeps its own name;
+ *  every prompt passes through aiFacing (src/ai promptFor) and the unit-art writer through aiSkill, and a reply's pick maps back (fromAi). */
+export const AI_SKILL_NAME: Record<string, string> = { Athletics: 'Physical labor' };
+export const aiSkill = (k: string): string => AI_SKILL_NAME[k] ?? k;
+const TO_AI = new RegExp(`\\b(${Object.keys(AI_SKILL_NAME).join('|')})\\b`, 'g');
+const FROM_AI = new Map(Object.entries(AI_SKILL_NAME).map(([k, v]) => [v.toLowerCase(), k]));
+/** any text with the engine's skill names put as the model reads them */
+export const aiWords = (s: string): string => s.replace(TO_AI, k => aiSkill(k));
+/** a whole prompt as the model sees it: system, user and the schema's enums */
+export const aiFacing = <T extends { system: string; user: string; schema: Record<string, unknown> }>(p: T): T =>
+  ({ ...p, system: aiWords(p.system), user: aiWords(p.user), schema: JSON.parse(aiWords(JSON.stringify(p.schema))) as Record<string, unknown> });
+/** a reply read along its schema: every enum pick that is an AI skill name back to the engine's name (written text stays as written) */
+export function fromAi(x: unknown, s: Record<string, unknown>): unknown {
+  if (typeof x === 'string') return s.enum ? FROM_AI.get(x.trim().toLowerCase()) ?? x : x;
+  if (Array.isArray(x)) return s.items ? x.map(v => fromAi(v, s.items as Record<string, unknown>)) : x;
+  const ps = s.properties as Record<string, Record<string, unknown>> | undefined;
+  return x && typeof x === 'object' && ps ? Object.fromEntries(Object.entries(x).map(([k, v]) => [k, ps[k] ? fromAi(v, ps[k]) : v])) : x;
+}
+/** D-0298: what each non-battle skill is about, so a check or a pick reads as a scene (keyed by the engine's names; aiWords renames) */
 export const SKILL: Record<string, string> = {
-  Nature: 'plants and weather', Athletics: 'climbing and running', Mining: 'digging and rock', Cooking: 'food', Crafting: 'making and mending',
+  Nature: 'plants and weather', Athletics: 'hauling, lifting, digging and building; climbing and forcing a way through', Mining: 'digging and rock', Cooking: 'food', Crafting: 'making and mending',
   Tailoring: 'cloth and sewing', Survival: 'tracking and the wild', Artistry: 'art, song and show', Negotiation: 'talk and bargains',
   Leadership: 'leading people', Intimidation: 'threats', Lore: 'old writing and riddles', Smithing: 'metal and forges',
   Roguery: 'locks, traps and sneaking', 'Animal Handling': 'calming beasts', Doctor: 'wounds and sickness', Alchemy: 'potions and poisons',

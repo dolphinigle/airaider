@@ -35,7 +35,8 @@ const load = async file => {
   await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), readFileSync(join(DIR, file), 'utf8'));
   await page.reload();
   await click('button:has-text("Continue")');
-  await page.waitForSelector('[data-testid="hold"]');
+  await page.waitForSelector('[data-testid="hold"], [data-testid="paper"]'); // a week opens on its paper (D-1103 point 919)
+  if (await page.locator('[data-testid="paper"]').count()) { await click('.shead button:has-text("←")'); await page.waitForSelector('[data-testid="hold"]'); }
 };
 /** An element's words: its text and every tip in it (the End-week dock's warnings are icon chips with their sentence in the tip). */
 const tips = loc => loc.first().evaluate(e => [e.innerText, ...[e, ...e.querySelectorAll('[data-tip]')].map(x => x.getAttribute('data-tip') ?? '')].join(' '));
@@ -82,7 +83,7 @@ await load('food-winter.json');
 check((await cal.count()) === 1 && /Winter: no food is gathered/.test(await calTip()) && (await cal.evaluate(e => e.classList.contains('now'))), 'the top bar names the winter while it lasts');
 await page.locator('header.gamebar').screenshot({ path: join(OUT, `f${String(++n).padStart(2, '0')}-topbar-winter.png`) });
 console.log(join(OUT, `f${String(n).padStart(2, '0')}-topbar-winter.png`));
-await page.locator('.hroom[data-door="market"]').first().dispatchEvent('click'); await click('[data-testid="room-open"]'); // the hold: the room flies in; Open
+await page.locator('.hroom[data-door="market"]').first().dispatchEvent('click'); // the hold: a click opens the room (point 949)
 await page.waitForSelector('[data-testid="market-winter"]');
 check(true, 'the Market says food costs more in winter');
 await shot('market-winter');

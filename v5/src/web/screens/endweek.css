@@ -48,3 +48,9 @@
 .ew-qrow { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
 .ew-qif { font: 500 var(--t-sm) var(--body); color: var(--muted); }
 .ew-qoff { margin: 0; font: 700 var(--t-sm) var(--body); color: var(--bad); }
+/* D-1103 point 945: no quest picked while the board has one: a red warning with the way to the board */
+.ew-noquest { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); padding: var(--s2) var(--s3); border: 2px solid var(--bad);
+  border-radius: var(--r-lg); background: var(--bad-soft); color: var(--bad); font: 600 var(--t-md) var(--body); }
+.ew-noquest > b { font-size: var(--t-md); }
+.ew-noquest > .note { color: var(--ink); }
+.ew-noquest > .btn { margin-left: auto; }

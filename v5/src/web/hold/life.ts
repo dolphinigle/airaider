@@ -110,9 +110,16 @@ export function useLoop(tick: (now: number) => void, on: boolean): void {
   }, [on]);
 }
 
-// D-1200: the week's end plays on the hold before the week turns. A shown hold registers its beats; App.tsx awaits them all after
-// End week is confirmed and before the step (nothing registered, or reduced motion: no wait). Cosmetic only, as raised.ts.
-type Beats = () => Promise<void>;
-const beats = new Set<Beats>();
-export function onEndWeek(b: Beats): () => void { beats.add(b); return () => { beats.delete(b); }; }
-export const beforeEndWeek = (): Promise<void> => Promise.all([...beats].map(b => b().catch(() => undefined))).then(() => undefined);
+// D-1200's beats, moved after the quest (D-1103 point 919, the designer: "the end of week "level up" or "wood -> x" thing should happen
+// after quest not before quest"): End week marks the state it ended from and the week turns at once; the first time the hold is in
+// view in a later week of the same game (no popup over it), it plays the beats read off the two states (reduced motion: none).
+// Cosmetic only, as raised.ts.
+let ended: GameState | null = null;
+export const markWeekEnd = (before: GameState): void => { ended = before; };
+/** Whether the last End week's beats wait for `now`, a later planning week of the same game. */
+export const weekEndWaits = (now: GameState): boolean => !!ended && now.seed === ended.seed && now.week > ended.week && now.phase === 'plan';
+/** The state the last End week left from, once (see weekEndWaits). */
+export function takeWeekEnd(now: GameState): GameState | null {
+  if (!weekEndWaits(now)) return null;
+  const b = ended; ended = null; return b;
+}

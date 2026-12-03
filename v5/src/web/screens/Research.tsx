@@ -8,7 +8,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Choice, GameState } from '../../engine/types';
 import {
-  buildingTree, gaugeScale, limitLines, pastCapText, prestigeBar, previewBuy, workChange, treeNodes, jobLine, treeJob, namesOf,
+  buildingTree, gaugeScale, limitLines, prestigeBar, previewBuy, workChange, treeNodes, jobLine, treeJob, namesOf,
   type BuyPreview, type RNode, type RTree,
 } from '../../engine/index';
 import { buildingImg, byId } from '../look';
@@ -168,7 +168,7 @@ function Hero({ s, t, preview }: { s: GameState; t: RTree; preview: BuyPreview |
         <h3 className="ub-hname">{built ? <>{t.stepName} <Pips n={t.tier} max={4} tip={[t.stepName]} /></> : <span className="ub-hstep">not built yet</span>}</h3>
         <p className="rs-role">{t.role}</p>
         {tj && <p className="rs-job" data-testid="rs-job"><span aria-hidden="true">👤</span> {jobLine(t.building)} <JobWhoIcons j={tj} small /></p>}
-        {(t.building === 'Dormitory' || t.building === 'Prison') && <p className="rs-limits" data-testid="rs-limits">{limitLines(s).join(' · ')}{pastCapText(s, t.building) && <span className="warn"> · {pastCapText(s, t.building)}</span>}</p>}
+        {(t.building === 'Dormitory' || t.building === 'Prison') && <p className="rs-limits" data-testid="rs-limits">{limitLines(s).join(' · ')}</p>}
       </div>
       {built && (
         <div className="ub-key">

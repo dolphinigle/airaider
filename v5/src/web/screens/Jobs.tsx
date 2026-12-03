@@ -1,7 +1,7 @@
 // The Jobs screen (D-1198, E-0427 v6; D-1103 point 917, the designer: "job layer: build it too", "it should cover both job layer and new
 // job screen"): the board. Every building with a Job is its card (jobs/JobCard.tsx: the room under a dark wash, name and tier, the
 // skill, one number, the goods, the faces in seats), grouped by function (Gathering, Crafting, Needs, Prestige, Company, Thralls; a
-// small group shares a row), the board scrolling down and zooming 5 to 8 cards across (− and +, kept in the browser). The company list
+// group starts its own row, point 918), the board scrolling down and zooming 5 to 8 cards across (− and +, kept in the browser). The company list
 // on the right (the tray) turns into the jobs panel (jobs/JobsSide.tsx) for a held unit or a picked building. Full screen; the stock
 // panel and the company float (D-1103 point 913). Every move is the existing assign / unassign drops (tray/drag.tsx, jobdrag.ts).
 
@@ -63,7 +63,7 @@ export function Jobs({ s, cs, send }: ScreenProps) {
           const list = cards.filter(c => c.g === g.key);
           if (!list.length) return null;
           return (
-            <div key={g.key} className="jb-grp" data-testid={`job-grp-${g.key}`} style={{ ['--n' as string]: Math.min(list.length, zoom) }}>
+            <div key={g.key} className="jb-grp" data-testid={`job-grp-${g.key}`}>
               <h5>{g.title}{g.sub && <span>{g.sub}</span>}</h5>
               <div className="jb-tiles">{list.map(c => <JobCard key={c.b.name} s={s} b={c.b} look="board" fit={fit.get(c.b.name)} best={best === c.b.name} />)}</div>
             </div>

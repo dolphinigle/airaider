@@ -475,7 +475,10 @@ function endChoice(s: GameState): Choice {
   const p = libraryOpen(s) ? expected.prestige : null, idle = idleUnits(s).length, unserved = unstaffedNeeds(s), short = shortAfterWork(s, expected);
   const lessons = lessonNote(s);
   const hunger = hungerPreview(s, expected), cal = calendarView(s), unmet = unmetText(expected.unmet);
+  // D-1103 point 945, the designer: "end week should have a warning if you forgot to do quests": no quest picked while the board has one
+  const noQuest = !s.quest.plan.quest && s.quest.board.length > 0;
   const notes = [
+    ...(noQuest ? [`NO QUEST picked this week (the board has ${s.quest.board.length})`] : []),
     ...hunger.filter(h => h.leaving).map(h => `LEAVING: ${h.name} goes if ${h.need} is short this week (${h.streak} short weeks in a row${h.shortNow ? '; this week looks short' : `; this week looks ${h.need === 'Food' ? 'fed' : 'watered'}`})`),
     ...(['Food', 'Drink'] as const).flatMap(n => (hunger.some(h => h.need === n && !h.leaving) ? [`${n === 'Food' ? 'Hungry' : 'Thirsty'}: ${hunger.filter(h => h.need === n && !h.leaving).map(h => h.name).join(', ')}`] : [])),
     ...(controlWarning(s) ? [controlWarning(s).replace(/\.$/, '')] : []), // D-1063: the thralls' Defiance over Control

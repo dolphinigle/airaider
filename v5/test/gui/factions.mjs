@@ -84,9 +84,14 @@ console.log('base buttons:', (await page.locator('button').allInnerTexts()).map(
 await shot('base');
 for (const [label, sel, name] of [['paper', '[data-testid="paper"]', 'paper'], ['Conditions', '[data-testid="conditions"]', 'conditions'], ['Calendar', '[data-testid="calendar-view"]', 'calendar'],
   ['Factions', '[data-testid="factions"]', 'factions'], ['Chronicle', '[data-testid="chronicle"]', 'chronicle']]) {
+  if (name === 'paper') { // D-1103 point 936: the paper is the hold's 📰 News door (was a More actions line)
+    if (!(await page.locator('[data-door="paper"] button').count())) { fails.push('paper: no 📰 News door on the base'); continue; }
+    await page.locator('[data-door="paper"] button').click(); await page.waitForSelector(sel);
+  } else {
   const b = page.locator(`button:has-text("${label}")`);
   if (!(await b.count())) { fails.push(`${name}: no "${label}" button on the base`); continue; }
   await open(label, sel);
+  }
   await check(name, sel);
   await shot(name);
   await back();
@@ -114,7 +119,9 @@ await page.waitForTimeout(400);
 if (await page.locator('[data-testid="merc-relations"]').count()) {
   console.log(`merc: ${await page.locator('[data-testid="relation"]').count()} relation rows, ${await page.locator('[data-testid="memory"]').count()} memories; ${await page.locator('[data-testid="merc-origin"]').innerText().catch(() => 'no origin line')}`);
   await check('merc-relations', '[data-testid="merc-relations"]');
-  await check('merc-memories', '[data-testid="memories"]');
+  await page.locator('[data-testid="memories-open"]').click(); await page.waitForSelector('[data-testid="memories-pop"]'); // point 941: a button and its popup
+  await check('merc-memories', '[data-testid="memories-pop"]');
+  await page.keyboard.press('Escape'); await page.waitForTimeout(200);
   await shot('merc');
   await page.locator('[data-testid="merc-relations"]').screenshot({ path: join(OUT, `f${String(++n).padStart(2, '0')}-merc-relations.png`) });
 } else fails.push('merc: no Relations section');

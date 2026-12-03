@@ -6,11 +6,9 @@
 
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
-import { buildingKey, choices, holdOrder, needScore, slotOf, step } from '../../engine/index';
+import { buildingKey, holdOrder, needScore, slotOf } from '../../engine/index';
 import { Frames } from '../ui';
 import { mercImg, mercPlay, type Act } from '../look';
-import { GoodIcon } from '../GoodIcon';
-import { portal } from '../kit';
 import { MH, POST, RH, RW, colX, floorLine, walkLine, type Frame } from './geom';
 import type { Item } from './scene';
 import { BREAK, SPEED, along, lifeOf, pathTo, pickBreak, postX, useLoop, walking, type Body, type Flight, type Path } from './life';
@@ -137,56 +135,37 @@ export function useLife({ s, fr, items, on, breaks, root }: { s: GameState; fr: 
 
 export const WEEK_END_MS = 2600;
 export interface Beats {
-  goods: { key: string; good: string; x0: number; y0: number; x1: number; y1: number; delay: number }[]; // screen points
   morale: { key: string; x: number; y: number; text: string }[];                                         // world points
   levels: { key: string; x: number; y: number; text: string }[];                                         // world points
 }
 
-/** The beats drawn: the goods in a fixed layer over the page (they fly out of the hold to the stock panel), the pops in the world. */
+/** The beats drawn: the pops in the world (D-1103 point 918: the goods flying to the stock panel are gone, the designer: "the rss flying into the bar at end week bad, remove it"). */
 export function WeekEnd({ b }: { b: Beats }) {
   return <>
     {b.morale.map(p => <span key={p.key} className="hpop morale" data-testid="beat-morale" style={{ left: p.x, top: p.y }}><span>{p.text}</span></span>)}
     {b.levels.map(p => <span key={p.key} className="hpop level" data-testid="beat-level" style={{ left: p.x, top: p.y }}><span>{p.text}</span></span>)}
-    {portal(<div className="hfly" aria-hidden="true">
-      {b.goods.map(g => <span key={g.key} className="hfly-it" data-testid="beat-good" style={{ left: g.x0, top: g.y0, animationDelay: `${g.delay}ms`, ['--dx' as string]: `${g.x1 - g.x0}px`, ['--dy' as string]: `${g.y1 - g.y0}px` }}>
-        <GoodIcon good={g.good} /></span>)}
-    </div>)}
   </>;
 }
 
-/** The week's end beats as they will play (End week confirmed, the step not yet made): each goods room's goods this week, each need
- *  room that serves its need with the Morale it gives, and the level-ups the week brings to the mercs at home (read off the pure step,
- *  the quest played out on the copy; the squad's own are the quest's to show). `toScreen` maps a world point to the page. */
-export function beatsOf(s: GameState, cs: Choice[], fr: Frame, bodies: Body[], toScreen: (wx: number, wy: number) => [number, number]): Beats {
-  const out: Beats = { goods: [], morale: [], levels: [] };
-  const rail = document.querySelector('[data-testid="respanel"]')?.getBoundingClientRect();
-  const stock = (good: string): [number, number] => {
-    const r = document.querySelector(`[data-testid="rgood-${good}"]`)?.getBoundingClientRect();
-    return r && r.width ? [r.left + 16, r.top + r.height / 2] : rail ? [rail.left + rail.width / 2, rail.top + 60] : [0, 0];
-  };
-  for (const name of holdOrder(s)) {
-    const c = slotOf(s, name)[0];
+/** The week's end beats, played on the hold after the quest (point 919): each need room that served its need in the week that ended,
+ *  with the Morale it gave (read off `before`, the state End week left from), and each merc at home whose level rose since. */
+export function beatsOf(before: GameState, now: GameState, fr: Frame, bodies: Body[]): Beats {
+  const out: Beats = { morale: [], levels: [] };
+  for (const name of holdOrder(before)) {
+    const c = slotOf(now, name)[0];
     if (!c) continue;
-    const k = buildingKey(s, name), cx = colX(c.col) + RW / 2, top = floorLine(fr, c.floor) - RH;
-    if (k.kind === 'goods') for (const g of k.goods.filter(x => x.units > 0).slice(0, 3)) {
-      const [x0, y0] = toScreen(cx, top + RH / 2), [x1, y1] = stock(g.good);
-      out.goods.push({ key: `${name}:${g.good}`, good: g.good, x0, y0, x1, y1, delay: 120 * out.goods.length });
-    }
+    const k = buildingKey(before, name), cx = colX(c.col) + RW / 2, top = floorLine(fr, c.floor) - RH;
     if (k.kind === 'need' && k.serves && k.need) {
-      const n = needScore(s, k.need).projected;
+      const n = needScore(before, k.need).projected;
       out.morale.push({ key: name, x: cx, y: top + 96, text: n > 0 ? `🙂 +${n >= 10 ? Math.round(n) : Math.round(n * 10) / 10} Morale` : '🙂 Morale' });
     }
   }
-  const end = cs.find(c => c.id === 'end');
-  if (end) {
-    const r = step(s, end.cmd), ev = [...r.events], all = r.state.phase === 'run' ? choices(r.state).find(c => c.cmd.t === 'goAll') : undefined;
-    if (all) ev.push(...step(r.state, all.cmd).events);
-    for (const e of ev) {
-      const b = e.t === 'levelUp' ? bodies.find(x => x.id === e.unit && !x.away) : undefined;
-      if (!b || e.t !== 'levelUp') continue;
-      const sp = spotOf(b);
-      out.levels.push({ key: e.unit, x: sp.x, y: floorLine(fr, sp.floor) - POST - MH, text: `▲ Lv ${e.level}!` });
-    }
+  const was = new Map(before.roster.mercs.map(m => [m.id, m.level]));
+  for (const m of now.roster.mercs) {
+    const b = bodies.find(x => x.id === m.id && !x.away), old = was.get(m.id);
+    if (!b || old == null || m.level <= old) continue;
+    const sp = spotOf(b);
+    out.levels.push({ key: m.id, x: sp.x, y: floorLine(fr, sp.floor) - POST - MH, text: `▲ Lv ${m.level}!` });
   }
   return out;
 }

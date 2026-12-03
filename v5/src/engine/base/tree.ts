@@ -166,11 +166,11 @@ function buildTree(name: string): NodeDef[] {
   const tierParent = (t: number): string => (t <= 1 ? 'b' : `t${t}`);
   // housing: the repeatable room (cell block), a hold slot of P.base.housing.beds (D-1200; the card's "Rooms up to N" specials stand for it;
   // D-1179: no room or cell relic node). Slot n (the first comes with the build) opens at tier ceil(n / band): 2-3 at T1, 4-6 T2, 7-9 T3,
-  // 10-12 T4; D-0809 point 3: no hard cap; past the last each further slot is dearer by P.base.extraRoomGrowth (nodeCost)
+  // 10-12 T4; D-0809 point 3: no hard cap (D-1103 point 933: every further slot at the last price)
   const housingNodes = (): NodeDef[] => {
     const { band } = P.base.housing, copyTiers: number[] = [];
     for (let n = 2; n <= band * 4; n++) copyTiers.push(Math.ceil(n / band));
-    return [{ id: 'room', label: name === 'Dormitory' ? 'Another room' : 'Another cell block', kind: 'room', tier: copyTiers[0] ?? 1, parent: 'b', max: null, copyTiers }];
+    return [{ id: 'room', label: `Another ${name}`, kind: 'room', tier: copyTiers[0] ?? 1, parent: 'b', max: null, copyTiers }];
   };
   const housingSpecial = (u: { kind: string; name: string }): boolean => isHousing(name) && u.kind === 'special' && /^(Rooms|Cells) up to \d+$/.test(u.name);
   if (isHousing(name) && !hasEff(name)) {
@@ -262,7 +262,6 @@ export const DECAY_NODE = 'special:decay';
 export const nodeDef = (building: string, id: string): NodeDef | undefined => treeOf(building).find(n => n.id === id);
 
 /** D-0809 point 3: how far copy `copies` (0-based) of a room or cell node stands past the top tier's cap (0 within it; 1 the first past it). */
-export const roomsPastCap = (n: NodeDef, copies: number): number => (n.kind === 'room' ? Math.max(0, copies - (n.copyTiers?.length ?? 0) + 1) : 0);
 
 /** The tier a copy (0-based) of a repeatable node opens at. */
 export const copyTier = (n: NodeDef, copy: number): number => (n.copyTiers ? n.copyTiers[Math.min(copy, n.copyTiers.length - 1)] ?? n.tier : n.tier);
@@ -351,9 +350,13 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
       return priced(building, c.slot![t - 1]!, tierHalf(t), 1, n.max == null ? 0 : held(t));
     }
     case 'room': {
-      // D-0809 point 3: a slot past the top tier's band: its half's price x extraRoomGrowth per slot past it. E-0357 (D-0854: the
-      // manpower limit is the gate, not the rooms): a room or cell holds P.prestige.roomPrestige (rungs already raise the limit)
-      return priced(building, c.half![h!]!, h!, P.base.housing.price * Math.pow(P.base.extraRoomGrowth, roomsPastCap(n, copies)), pr.roomPrestige); // D-1200: a slot of beds, x price
+      // D-1103 point 930 (the designer: "in general you should make so dorm prices go progressively up instead of on ladders"): room by
+      // room; its materials still its tier's TX (nodeHalf). E-0357 (D-0854: the manpower limit is the gate, not the rooms): a room or cell
+      // holds P.prestige.roomPrestige (rungs already raise the limit)
+      // D-1103 point 933: the designer's gold by the slot bought (P.base.housing.gold, the last for every further one); its materials
+      // keep cost.room's share of the price (that row's WP per gold)
+      const g = P.base.housing.gold, gold = g[Math.min(copies, g.length - 1)]!, row = c.room![Math.min(copies, c.room!.length - 1)]!;
+      return priced(building, [gold * row[0] / row[1], gold], h!, 1, pr.roomPrestige);
     }
     default: {
       // D-0790: the decay research: each level its half's price × growth^level, its Prestige + level
@@ -428,7 +431,7 @@ export const isPlaceNode = (building: string, id: string): boolean => {
 export function placeBuyName(building: string, id: string): string {
   const n = treeOf(building).find(x => x.id === id);
   if (!n) return id;
-  if (n.kind === 'room') return building === 'Dormitory' ? 'another room' : 'another cell block';
+  if (n.kind === 'room') return `another ${building}`; // D-1103 point 936: "Another Dormitory (+4 beds)", not "another room"
   if (n.id === PLACE_NODE) return `the ${placeName(building)}`;
   return `a ${JOBS[building]?.[n.job ?? 0]?.name ?? 'Worker'} place`;
 }

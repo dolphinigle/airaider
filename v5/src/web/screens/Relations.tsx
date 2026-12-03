@@ -7,6 +7,12 @@ import type { GameState } from '../../engine/types';
 import './chronicle.css';
 
 const sg = (n: number): string => (n > 0 ? `+${n}` : `${n}`);
+const LOVE = new Set(['lover', 'fiancé', 'fiancée', 'wife', 'husband', 'spouse']);
+/** D-1103 point 941, the designer: "pls put oclors on relations eg green for friends etc": a row's colour by its tie (love pink, family
+ *  blue, friend green, rival red, an ex amber), else by the opinion's side (on good terms green, on bad terms red); display only. */
+type Row = ReturnType<typeof relationsView>['rows'][number];
+export const relTone = (r: Row): string => (LOVE.has(r.status) ? 'love' : r.status === 'ex' ? 'ex' : /friend/.test(r.status) ? 'friend'
+  : /rival|nemesis/.test(r.status) ? 'foe' : r.family ? 'kin' : r.opinion != null && r.opinion > 0 ? 'friend' : r.opinion != null && r.opinion < 0 ? 'foe' : '');
 
 export function Relations({ s, id }: { s: GameState; id: string }) {
   const v = relationsView(s, id);
@@ -15,9 +21,9 @@ export function Relations({ s, id }: { s: GameState; id: string }) {
       <h3 className="chr-h">Relations <span className="note small">({v.orientation})</span></h3>
       {v.rows.length ? (
         <ul className="chr-list">{v.rows.map(r => (
-          <li key={r.id} className="chr-row chr-rel" data-testid="relation">
+          <li key={r.id} className={`chr-row chr-rel${relTone(r) ? ` tone-${relTone(r)}` : ''}`} data-testid="relation" data-tone={relTone(r) || undefined}>
             <span className="chr-text">{r.blurb}</span>
-            {r.opinion != null && <span className="chip" title="Opinion: shared both ways, −100 to +100">opinion {sg(r.opinion)}</span>}
+            {r.opinion != null && <span className={`chip op${r.opinion > 0 ? ' up' : r.opinion < 0 ? ' down' : ''}`} title="Opinion: shared both ways, −100 to +100">opinion {sg(r.opinion)}</span>}
             {r.chem != null && <span className="chip" title="Chemistry: the odds an interaction goes well">chemistry {sg(r.chem)}{r.why ? ` · ${r.why}` : ''}</span>}
             {r.last && <span className="note small">last: {r.last}</span>}
           </li>

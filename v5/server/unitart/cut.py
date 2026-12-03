@@ -10,6 +10,7 @@ Writes into <rundir>: u-splash.webp, u-face{,-happy,-serious,-shocked}.webp (256
 and u-overlay.jpg (tools/fx-read.py), report.json.
   --no-ai   no claude CLI call: the height read falls back to the idle's alpha box (or UNITART_READ), no image check
   --no-fx   no effects read (tools/fx-read.py calls Haiku itself)
+  --part faces   only the four faces cut again from splash.png (D-1103 point 940: older runs' faces, no other file touched).
   --part splash  the splash and faces only (D-1103 point 915's "Redraw look and splash"): cut, code checks and the splash image check;
                  needs only splash.png. --part sheet: the sprite frames only ("Redraw poses and sprites"): needs only sheet.png, the
                  splash and faces webps are the caller's. Default all.
@@ -99,9 +100,17 @@ def border(cy): return {k: round(100 * float(v.mean()), 1) for k, v in {'top': c
 def save(arr, path): Image.fromarray(arr.astype(np.uint8), 'RGBA').save(path, 'WEBP', lossless=True, exact=True)
 
 
+FACE_TOP = 6  # px of headroom kept above the hair in a face square
+
+
 def square(img, m, side_px=256):
-    ys, xs = np.where(m); side = max(ys.max() - ys.min(), xs.max() - xs.min()) + 13; cy, cx = (ys.min() + ys.max()) // 2, (xs.min() + xs.max()) // 2
-    src = img.copy(); src[..., 3] = np.where(m, src[..., 3], 0); sq = np.zeros((side, side, 4), np.uint8); sy, sx = cy - side // 2, cx - side // 2
+    """D-1103 point 940: a chest-up portrait into its square: as tall as the portrait plus FACE_TOP of headroom, its bottom on the
+    portrait's lowest row (the chest is drawn cut straight across, so it runs to the square's bottom edge, as the set's faces), centred
+    across (a portrait wider than tall loses its outer shoulders, not a band under the chest). Was: a square of the longer side plus
+    13 px, centred, which left an empty band under the chest of a wide portrait (E-0429's sep3.py)."""
+    ys, xs = np.where(m); fill = m.sum(1); bot = int(np.where(fill >= fill.max() / 2)[0].max())  # the chest's last full row (not its anti-aliased fringe)
+    side = bot - int(ys.min()) + 1 + FACE_TOP; cx = (xs.min() + xs.max()) // 2
+    src = img.copy(); src[..., 3] = np.where(m, src[..., 3], 0); sq = np.zeros((side, side, 4), np.uint8); sy, sx = bot + 1 - side, cx - side // 2
     H, W = m.shape; y0, x0, y1, x1 = max(0, sy), max(0, sx), min(H, sy + side), min(W, sx + side)
     sq[y0 - sy:y1 - sy, x0 - sx:x1 - sx] = src[y0:y1, x0:x1]
     return np.asarray(Image.fromarray(sq, 'RGBA').resize((side_px, side_px), Image.LANCZOS))
@@ -308,11 +317,17 @@ def main():
     rundir, cm = args[0], float(args[1]); no_ai, no_fx = '--no-ai' in args, '--no-fx' in args
     hint = args[args.index('--hint') + 1] if '--hint' in args and args.index('--hint') + 1 < len(args) else ''
     part = args[args.index('--part') + 1] if '--part' in args and args.index('--part') + 1 < len(args) else 'all'
-    if part not in ('all', 'splash', 'sheet'): print(f'unknown part {part}', file=sys.stderr); sys.exit(2)
+    if part not in ('all', 'splash', 'sheet', 'faces'): print(f'unknown part {part}', file=sys.stderr); sys.exit(2)
     sp_path, sh_path = os.path.join(rundir, 'splash.png'), os.path.join(rundir, 'sheet.png')
-    for p in ([sp_path] if part != 'sheet' else []) + ([sh_path] if part != 'splash' else []):
+    for p in ([sp_path] if part != 'sheet' else []) + ([sh_path] if part not in ('splash', 'faces') else []):
         if not os.path.exists(p): print(f'missing {os.path.basename(p)}', file=sys.stderr); sys.exit(3)
     flags = []; report = {'height_cm': cm, 'part': part}
+
+    if part == 'faces':  # D-1103 point 940: the four faces cut again from a run's kept splash.png, nothing else written
+        tmp = tempfile.mkdtemp(); splash_gaps(np.asarray(Image.open(sp_path).convert('RGBA')), tmp)
+        for n in FACES:
+            if os.path.exists(os.path.join(tmp, f'u-{n}.webp')): shutil.copy(os.path.join(tmp, f'u-{n}.webp'), os.path.join(rundir, f'u-{n}.webp'))
+        shutil.rmtree(tmp); return
 
     if part == 'splash':  # the splash and faces only: cut, code checks, the image check
         step(1, 'Cutting')

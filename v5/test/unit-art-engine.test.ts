@@ -123,7 +123,7 @@ describe('D-1215: the new art waits for Keep new / Keep old', () => {
   it('artDrawn sets artNew; the card lists the two keeps; a gone unit is ignored', () => {
     const s = drawn();
     expect(s.roster.mercs[0]!.artNew?.art.base).toBe('img/gen/x/u');
-    expect(choices(s).filter(c => c.cmd.t === 'artKeep').map(c => c.label)).toEqual(['Keep new art', 'Keep old art']);
+    expect(choices(s).filter(c => c.cmd.t === 'artKeep').map(c => c.label.replace(/: .*/, ''))).toEqual(['Keep new art', 'Keep old art']); // point 919: the label names the unit
     const gone = step(s, { t: 'artDrawn', merc: 'm999', look, art: art('y') });
     expect(gone.events.some(e => e.t === 'error')).toBe(false);
   });

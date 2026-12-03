@@ -7,7 +7,7 @@
 export const P = {
   // ------------------------------------------------------------ the opening (loop.md "The opening", D-0309; balance.md "Starting state")
   start: {
-    gold: 150, // TEMPORARY (D-1103 point 623): the playtest's quick fix, the cushion for the stall after the Market (the paper writes 115); // balance-numbers.md "simulation": the lowest point of T1's gold on the opening simulation (D-1144, R118; the reward check booked passed, R101); was 260
+    gold: 200, // D-1103 point 929 (the designer: "increase the starting gold by around 50 gold, to account that now we have to excavate rooms to build them"; was 150); TEMPORARY (D-1103 point 623): the playtest's quick fix, the cushion for the stall after the Market (the paper writes 115); // balance-numbers.md "simulation": the lowest point of T1's gold on the opening simulation (D-1144, R118; the reward check booked passed, R101); was 260
     // D-0452: one tier-1 ration good per basic need (data RATION_GOOD), a clock that runs down on purpose. Placeholders for the balancer
     // (BT-005, BT-006): a ration is P.morale.basketQ (0.15) a merc a week, so the 3 starters draw 0.45 of each a week: vegetables and
     // water about 4 weeks (they run out first: mercs leave over them), herbs and linen about 7; wood is the 6 WP build wood
@@ -63,7 +63,7 @@ export const P = {
     // D-1019 (balance-numbers.md, the office table; the peg: side incomes a week = 1/2 the weekly quest's expected surplus, split over the
     // offers): every offer pays what it takes (the goods' value, the loaned merc's week, the item's floor) plus its surplus S. S an offer in
     // WP by the board's threat level, Lv 1 to 21 (the last repeats above), for an office at its level's tier and target Effectiveness:
-    surplusWp: [0.3, 1, 1.4, 1.8, 2.2, 2.6, 3.3, 4, 4.7, 5.4, 6.2, 6.3, 7.4, 8.4, 9.6, 10.9, 13.1, 15.4, 17.7, 20.2, 23] as number[], // balance-numbers.md "office": S an offer by the board's level: SIDE_PEG x the weekly quest's whole surplus over its 1x part / the tier's offers (D-1058)
+    surplusWp: [0.3, 0.5, 1.4, 1.8, 2.2, 2.6, 3.3, 4, 4.7, 5.4, 6.2, 6.3, 7.4, 8.4, 9.6, 10.9, 13.1, 15.4, 17.7, 20.2, 23] as number[], // balance-numbers.md "office": S an offer by the board's level: SIDE_PEG x the weekly quest's whole surplus over its 1x part / the tier's offers (D-1058)
     // D-1019: the office's Effectiveness scales S: x (1 + its Effectiveness) / (1 + the level's target). The target is the key table's
     // Effectiveness row, [level, target], linear between (balance-numbers.md "Root targets": 0 / 0 / 10 / 50 / 120 / 250% at Lv 1 / 2 / 6 / 11 / 16 / 21)
     effTarget: [[1, 0], [2, 0], [6, 0.1], [11, 0.5], [16, 1.2], [21, 2.5]] as [number, number][], // balance-numbers.md "key-table": the Effectiveness row; was [[1, 0], [2, 0], [6, 0.1], [11, 0.5], [16, 1.2], [21, 2.4]]
@@ -172,15 +172,16 @@ export const P = {
       // and the escape at that x w / (W0 + w) (W0 the other bad types, Market Closed out of its halt weeks): 1 in 24 at w = 7 (D-1129's
       // 6.26 was the two rolls' with their none weight; D-1127's 4.85 left the spacing out). Its own 4-week target rule makes it rarer ("can
       // be less"). moodBad and moodGood: the mood side's one type each (its own side, so their weight is never weighed against another)
-      bad: { outputMild: 8, needDrain: 6, marketBad: 4, outputStrong: 3, regionBad: 3, bloodMoon: 1.5, dreadFog: 1, outputHuge: 1.125, outputDisaster: 0.258, escape: 7, moodBad: 1 },
-      good: { outputMild: 8, needFree: 6, outputStrong: 3, regionBoon: 3, freeGoods: 3, freeTicket: 3.5, refugees: 2, freeTicketRare: 1.313, freeTicketTop: 0.492, outputHuge: 1.125, moodGood: 1 },
+      // D-1103 point 946: the need events split, the total kept: the mild pair (×1.5, ×0.5) 4, the strong (×2, free) 2 (Claude's numbers)
+      bad: { outputMild: 8, needDrain: 2, needDrainMild: 4, marketBad: 4, outputStrong: 3, regionBad: 3, bloodMoon: 1.5, dreadFog: 1, outputHuge: 1.125, outputDisaster: 0.258, escape: 7, moodBad: 1 },
+      good: { outputMild: 8, needFree: 2, needFreeMild: 4, outputStrong: 3, regionBoon: 3, freeGoods: 3, freeTicket: 3.5, refugees: 2, freeTicketRare: 1.313, freeTicketTop: 0.492, outputHuge: 1.125, moodGood: 1 },
     } as Record<'bad' | 'good', Record<string, number>>, // D-0406's weights; D-1129: the new shapes and the escape derived (above)
     // D-0406: heavier events come later (default: from the first deal). D-1129 (R110): a gate 10 weeks a star from the two gates with a star
     // (the 2★ strong output at week 10, the 2½★ Blood Moon at 15): -100% and +100% (3★) from week 20, the 4½★ catastrophe from 35 (was 15,
     // 20, 15: D-1126's placeholders); Refugees (2★, new in D-1126) from week 10 (E-0410). Dread Fog's 20 and the free tickets' none are D-0406's
     // own (Dread Fog's 2★ star, D-1126's, sits off the line; the free recruit had no gate)
     minWeek: { bad: { outputStrong: 10, bloodMoon: 15, dreadFog: 20, outputHuge: 20, outputDisaster: 35 }, good: { outputStrong: 10, outputHuge: 20, refugees: 10 } } as Record<'bad' | 'good', Record<string, number>>,
-    scariness: { outputMild: 0, needDrain: 0, marketBad: 0, regionBad: 0, outputStrong: 1, bloodMoon: 2, dreadFog: 2, outputHuge: 2, outputDisaster: 3 } as Record<string, number>, // sketch: a bad type's scariness tier
+    scariness: { outputMild: 0, needDrain: 0, needDrainMild: 0, marketBad: 0, regionBad: 0, outputStrong: 1, bloodMoon: 2, dreadFog: 2, outputHuge: 2, outputDisaster: 3 } as Record<string, number>, // sketch: a bad type's scariness tier
     scarinessWeightCurve: [1, 1, 1, 1], // sketch: a bad type's weight factor by scariness tier (the balancer's "how scary" knob)
     // magnitudes (D-0406 families; D-1103 point 478)
     mild: 0.1,               // Output down/up, mild: ±10% of the building's goods
@@ -188,6 +189,8 @@ export const P = {
     huge: 1,                 // D-1103 point 478: −100% and +100% (3★); the 4½★ catastrophe −100% ...
     disasterWeeks: 4,        //   ... for 4 weeks (point 478)
     drainMult: 2,            // Need Drain: the need's baskets draw ×2
+    drainMild: 1.5,          // D-1103 point 946: the mild Need Drain, ×1.5 (the designer: "50% more")
+    saveMild: 0.5,           // D-1103 point 946: the mild saving, ×0.5 (the designer: "instead of free drink, 50% less drink")
     // Blood Moon: foes +40%, rewards +40% (point 478: its extra foe cut; a danger that strengthens foes raises the rewards by the same share).
     // D-1129 (balance.md R117): a condition's "foes +x" is the fight's budget +x, its foes' HP (R95), the hits unchanged (fight/index.ts makeFoes),
     // so the rewards +x keep the pay a budget (R96); HP and hits both made it x (1 + x)² the threat (R101) for x (1 + x) the pay
@@ -312,6 +315,8 @@ export const P = {
       tierStep: [[1.1, 23], [7.2, 144], [28.1, 561]], // balance-numbers.md "prices": D-1103 point 620: a tier step at its tier's peak row's price (Lv 6 / 11 / 16), between the tier prices (index 0: the T1 -> T2 step); was [[1.1, 23], [7.2, 144], [28.2, 565]]
       // D-1066: an unlimited Job's slot copy k (see base.slotCopyTiers): the key table's price at Lv 2 / 3 / 6 / 7 / 11 / 12 / 16 / 17 / 21
       slotCopy: [[0.2, 3], [0.6, 12], [1.1, 23], [4, 79], [7.2, 144], [17.1, 342], [28.1, 561], [120.9, 2418], [214.1, 4283]] as [number, number][], // balance-numbers.md "prices": D-1066 ("T1 early, T1 mid, T1 late, ..."): the key table's price at Lv 1 / 3 / 6 / 7 / 11 / 12 / 16 / 17 / 21 ([WP of materials, gold], split as a tier's price)
+      // D-1103 point 930 ("dorm prices go progressively up instead of on ladders"): room k of the Dormitory or Prison (base.housing), D-1066's way
+      room: [[0.6, 12], [4, 79], [5.4, 107], [7.2, 144], [19.6, 391], [24.9, 497], [142.7, 2853], [214.1, 4283]] as [number, number][], // balance-numbers.md "manpower": D-1103 point 930 ("dorm prices go progressively up instead of on ladders", D-1066's way): room k (a hold slot of base.housing.beds) at the key table's price at the level the manpower row first passes its beds, Lv 3 / 7 / 9 / 11 / 13 / 15 / 18 / 21, the last for every further room ([WP of materials, gold], split as a tier's price; x base.housing.price)
       slot: [[0.6, 12], [5.4, 107], [21.8, 437], [164.7, 3293]], // balance-numbers.md "prices": one price a tier, the key table's at the tier's middle row (a worker slot keeps its own ladder, D-1066, D-1165); was [[0.6, 12], [5.4, 108], [21.8, 437], [164.7, 3293]]
     } as Record<string, [number, number][]>,
     // D-1136 (FT-048): the build materials moved to the page (production-chains DEFAULT.materialLines, data costMaterials): by line and half-tier (D-1165), every one required
@@ -343,8 +348,6 @@ export const P = {
       gateByTier: [1, 3, 6, 10],
       autoGold: 161, // balance-numbers.md "prices": one T2 purchase; was 162
     },
-    // D-0809 point 3 (soft cap): past the top tier's cap a room or cell can still be bought, each at the rising price x this per room past the cap (compounding); the balancer's
-    extraRoomGrowth: 2,
     thrallHousing: 0.5,      // D-0810, D-0813, D-0843 (was 0.75, D-0816): a thrall takes this much of the overall manpower limit (a merc 1), so a Thrall master and his four thralls take three; captives in the pens take none
     targetStepWp: 40,        // D-0324 (Claude's reading): the listed "make until" choice raises a target by 40 WP of the good (40 wood, 10 iron)
     seedUnits: 3,            // balance.md: a seeded yield upgrade costs 3 units of that good (D-0305, D-0308)
@@ -368,11 +371,15 @@ export const P = {
       // walled weeks 5–13 while 472 g sat idle until the Market came in week 13)
     } as Record<string, number>,
     // D-1200 (D-1103 point 830, BT-023): housing is hold slots of beds: a Dormitory (Prison) slot holds `beds` beds (cells); the
-    // building comes with one slot; another slot costs `price` x the room price of its band (the designer: "roughly the same as the current
-    // \"build new room\" multiplied by 4"), the bands every `band` slots (12 beds, "ceiling" it), each band opened by the next tier step:
-    // T1 holds 12 beds, T4 48; past that each slot costs extraRoomGrowth x more. Claude's numbers (4 beds, a band of 3 slots), paper to re-derive
-    // (BT-023); was dormRooms and cells [3, 10, 20, 30, 40] (D-1161: rooms at build, then the bands of ten)
-    housing: { beds: 4, band: 3, price: 4 },
+    // building comes with one slot; another slot costs `price` x a room's price (the designer: "roughly the same as the current
+    // \"build new room\" multiplied by 4"); D-1103 point 930: a room's price rises room by room (cost.room, was the band's one price);
+    // the bands every `band` slots (12 beds, "ceiling" it) are the tier gate, each band opened by the next tier step: T1 holds 12 beds,
+    // T4 48. Claude's numbers (4 beds, a band of 3 slots); was dormRooms and cells [3, 10, 20, 30, 40] (D-1161: rooms at build, then the
+    // bands of ten). `gold`: D-1103 point 933, the designer's prices of the slots bought, in order, the last for every further one ("ok make
+    // it like: 12, 100, 200, 400, 800, 1600, 10k, 20k each after"; were cost.room x price 4, the first Dormitory one x 0.25 (point 929), and
+    // past the top tier's 48 beds x2 a slot (D-0809 point 3, gone)); a slot's materials keep cost.room's share of its price. Point 937, the
+    // designer: "second dormitory upgrade should be discounted by 50%. so 50 gold and 2.5 wood": the second slot bought 50 (was 100)
+    housing: { beds: 4, band: 3, gold: [12, 50, 200, 400, 800, 1600, 10000, 20000] },
     relicModByStar: [0.028, 0.063, 0.111, 0.174, 0.25], // balance-numbers.md "effectiveness": a relic's share by star (1 to 5★), on the unit holding it (D-1179: no building holds one): the quadratic through the anchors' relics' share / relics (D-1046); was [0.047, 0.101, 0.179, 0.279, 0.402]
   },
 
@@ -380,7 +387,8 @@ export const P = {
   // 5 columns, the ground and 2 floors up, 3 dug down (D-1206: ~30 buildings, six floors); a slot costs step x its floors from the
   // ground, mirrored up and down (D-1200's sketch table 20 / 40 / 60 g)
   hold: {
-    cols: 5, low: -3, high: 2, step: 20,
+    cols: 5, low: -3, high: 2,
+    first: 10,               // D-1103 point 928: opening a slot on the first floor up or down costs 10 g, each floor further doubles it (10 / 20 / 40)
     // D-1103 point 895: the Entrance's art tier (1-6) rises on the Prestige ladder, one tier at each step rung paid. The step points are the
     // Core Balancing Table's (tools/balance, Claude's reading of "use the core balancing table to find the step points"): the rung due when
     // the table reaches T2 (Lv 7, week 48, 113.8 held), T3 (Lv 12, week 154, 549.9), T4 (Lv 17, week 350, 1911.2), T4.5 (Lv 18.97, week 431,
@@ -828,10 +836,15 @@ export const P = {
   // Display only: nothing in the game reads a memory's rarity (point 336: never Morale).
   // D-1186 (E-0418 names-spec.md section 5): the epithet table's thresholds and its quiet rule; flavor only
   epithets: {
-    minWeeks: 8,             // none in a unit's first eight weeks with the company
-    quests: 25,              // "Won 25 quests with the company"
-    healed: 4,               // "Wounded and healed four times"
-    lost: 3,                 // "On the squad of three lost quests, came home every time"
+    // D-1103 point 947, the designer: "epithets should be harder to get. eg the wall should be at level 10 instead, etc. theyre too common
+    // now": a skill's word at a skill of level 10 (was a 5★ skill); the rest raised (Claude's numbers; were 8 weeks, 25, 4, 3, one Hard win)
+    minWeeks: 12,            // none in a unit's first twelve weeks with the company
+    quests: 40,              // "Won 40 quests with the company"
+    healed: 6,               // "Wounded and healed six times"
+    lost: 5,                 // "On the squad of five lost quests, came home every time"
+    hardWins: 3,             // "On the squad that beat three Hard bosses"
+    skillLevel: 10,          // a skill's word (the Wall, Deadeye...): that skill at level 10
+    years: 3,                // "three years with the company" (36 weeks; was one 12-week year, which named every unit that stayed)
   },
   memories: {
     // the kinds table (point 466's page): quest_won, quest_lost "easy Common to nightmare Epic" (Claude's reading: a word a step)
@@ -854,10 +867,6 @@ export const P = {
     mult: { easy: 2.15, medium: 2.45, hard: 2.75, nightmare: 3.05 } as Record<string, number>, // balance-numbers.md "quests": the difficulty's multiplier; was { easy: 1.75, medium: 2, hard: 2.25, nightmare: 2.5 }
     pack: { easy: [], medium: [1, 1, 1], hard: [1, 1, 3], nightmare: [1, 3, 4] } as Record<string, number[]>, // balance-numbers.md "quests": the balanced pack's item tiers
     itemWp: [1 / 3, 1 / 3, 1.3, 4.2] as number[], // balance-numbers.md "items": a battle item's goods in a merc's WP by tier, before the Arsenal's discount
-    // balance.md: [level, size]: size n once the n-th best fighter reaches the level (E-0039 r4: was the top fighter's level,
-    // 2 from Lv 4, 3 from Lv 10, and squad 3 came with a third fighter at Lv 2–5; r3 had moved 6 / 12 to 4 / 10)
-    // D-1105: the easy squad's steps only; medium and harder cards always ask 3 (board.ts cardSize; D-0940's upgrade removed)
-    squadSize: [[1, 1], [2, 2]] as [number, number][], // balance-numbers.md "key-table": squad n once the n-th fighter reaches the first level whose easy squad is n (SQUAD; medium and harder ask 3, D-1105); was [[1, 1], [3, 2]]
     dialogueFraction: 0.5, // D-0358: half rounded up, always final; hashed presentation selection
     // D-0604 (designer: "harder quests should have LESS combat nodes"): fights 3 / 2 / 2, checks 1 / 2 / 1, the boss in the last fight (was
     // 2 / 3 / 4 fights and 1 / 2 / 2 checks, the quests.md sketch, D-0305); every quest keeps two fights so the retreat between them stays
@@ -880,7 +889,7 @@ export const P = {
     // E-0387 (R100): the enemy budget, the boss share, the squad-size threat and the foe count are gone: the foe generator (P.foes) derives every fight
     nightmareWeeks: 4,       // D-0804 (designer: "only gets rerolled once you do it or after 4 weeks"): the weeks a nightmare quest stands on the board
     // balance.md: the rest are Unknowns; D-1178: a relic Unknown from week 1 (roster's ticketKinds); D-0428: a captive only once the pens stand
-    unknownKinds: { recruit: 51.23, captive: 9.63, relic: 39.14 } as Record<string, number>, // balance-numbers.md "loot": the Unknown kinds' weights = each kind's share of the tickets loot deals a game (E-0382 step 4); was { recruit: 51.24, captive: 9.63, relic: 39.14 }
+    unknownKinds: { recruit: 51.21, captive: 9.62, relic: 39.17 } as Record<string, number>, // balance-numbers.md "loot": the Unknown kinds' weights = each kind's share of the tickets loot deals a game (E-0382 step 4); was { recruit: 51.23, captive: 9.63, relic: 39.14 }
     // balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold
     // R99 (Enemy Mods section 1, point 134): the T3 counter mods a quest carries, on every foe: hard and nightmare one (the nightmare's T4 is
     // Quest.elite), easy and medium none ("easy and medium are plain"); picked from a deal of modDeal (D-0310). Was 1 / 1 / 2 / 2 starred mods
@@ -941,6 +950,7 @@ innRows: [
     tierStart: [1, 7, 12, 17], // balance-numbers.md "quests": the level each tier starts at (TIER_START): a quest's materials are its level's tier's (D-1054)
     // D-1097 points 13, 14: half a card's value is gold, the other half a loot pull (P.loot; engine/loot): the drop slots, their kinds and the
     // discount (D-1088) are gone
+    squadManpower: 5, // balance-numbers.md "key-table": the easy squad is 2 for good once the company's manpower in use reaches this (SQUAD_MANPOWER, D-1103 point 925; medium and harder ask 3, D-1105)
   },
 
   // ------------------------------------------------------------ the fight (combat.md, D-0293–D-0297, D-0306, D-0315; balance.md "Foes")
@@ -1146,7 +1156,7 @@ innRows: [
     ticketWeights: { recruit: 0.189, captive: 0.0854, relic: 0.335, box: 0.247 } as Record<string, number>, // balance-numbers.md "loot": D-1098 point 37, D-1099 points 9 and 11: each ticket row's weight fitted so loot deals the tickets a game the rows need: recruits = the Lv 21 manpower less the starters less the ladder's recruits; captives = half the recruits loot deals; relics (D-1179) = one relic a merc at each anchor's star from T1, less the ladder's relic Unknowns, each tier (the Reliquary's outside, as the Inn's: D-1103 point 710); the box row's so no difficulty deals a box in more than 10% of its quests at any level (R61, D-1100 point 14)
     // D-1097 points 8, 15: the easy quest's whole reward (gold) at each level, Lv 1 to 21: an item's value is this at its level. Written by
     // tools/balance-apply.mjs from the paper's quest('easy', L) (2 mercs to Lv 11, 3 from Lv 12, at the threat a level below, x 1.75 x 10 gold a WP)
-    easyReward: [22, 65, 88, 113, 139, 166, 203, 244, 288, 336, 387, 458, 536, 619, 709, 804, 952, 1111, 1281, 1463, 1655] as number[], // D-1097 points 8, 15: the easy quest's whole reward (gold) at each level, Lv 1 to 21: an item's value is this at its level (the paper's quest('easy', L))
+    easyReward: [22, 32, 88, 113, 139, 166, 203, 244, 288, 336, 387, 458, 536, 619, 709, 804, 952, 1111, 1281, 1463, 1655] as number[], // D-1097 points 8, 15: the easy quest's whole reward (gold) at each level, Lv 1 to 21: an item's value is this at its level (the paper's quest('easy', L))
     // D-1097 (currency.md "Values"): each item's level by its star, by kind and form; a half star's level the rounded mean of its neighbours'
     // (D-1098 point 25, Claude's). Raises 2½★ to 5★ on the star cap's levels (point 25); Skill XP's form spread 2 levels either way (point 10)
     itemLevel: {

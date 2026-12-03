@@ -1,13 +1,13 @@
 // The hold (D-1193..D-1207): the base screen as a painted side-on cross-section. The world (scene.ts) sits in a stage that fills the
 // window (D-1103 point 913: the five rooms span it; the stock panel and the hero list float over it, App.tsx) with free zoom (wheel and
-// -/+, k 0.5..4.5: below 1 the player sees past the floating panels), drag to pan, and a click on a room flies in to its picture with a panel (name, tier, output, faces, its
-// door); Esc or "← the hold" flies back. The bottom bar holds the view switches, kept in the prefs: the layer (Rooms; Build, BuildLayer.tsx;
+// -/+, k 0.5..4.5: below 1 the player sees past the floating panels), drag to pan, and a click on a room opens it (D-1103 point 949: its own screen, else its card; a right-click its card) and a click
+// on an open slot the build menu. The bottom bar holds the view switches, kept in the prefs: the layer (Rooms; Build, BuildLayer.tsx;
 // Jobs comes later), Painted / Chibi, the foreground level, the labels (All / Titles / Off) and the zoom. Labels and panels are drawn at screen
 // size over the world (the --inv counter-scale), so they read at every zoom. The doors, the Library guide and the build menu stay.
 
 import { memo, useEffect, useMemo, useRef, useState, type CSSProperties, type MouseEvent, type PointerEvent as RPointerEvent, type ReactNode } from 'react';
-import type { BuildingState, Choice, GameState } from '../../engine/types';
-import { awayIds, baseBiome, baseBiomeLine, buildingKey, buildingTree, cellKey, eventBanner, inventoryLine, inventoryOpen, relicMenuOpen, relicMenuState, seasonAt, sectorOf, slotOf, tileWaste, type Cell } from '../../engine/index';
+import type { Choice, GameState } from '../../engine/types';
+import { awayIds, baseBiome, baseBiomeLine, buildingKey, buildingTree, cellKey, parseCell, eventBanner, inventoryLine, inventoryOpen, relicMenuOpen, relicMenuState, seasonAt, sectorOf, slotOf, tileWaste, type Cell } from '../../engine/index';
 import { GoodOr } from '../GoodIcon';
 import { byId, findChoice, mercFace, unitById } from '../look';
 import { Badge, Chip, IconBtn, PortraitCard, num, tip, type BadgeSpec } from '../kit';
@@ -23,7 +23,7 @@ import { RoomFx } from './RoomFx';
 import { RaiseOverlay, useRaiseFxs, type RaiseFx } from './raise';
 import { BuildMarks, BuildTray, useBuild, type BuildWorld } from './BuildLayer';
 import { WEEK_END_MS, WeekEnd, beatsOf, useLife, type Beats } from './Life';
-import { onEndWeek } from './life';
+import { takeWeekEnd, weekEndWaits } from './life';
 import { JobCard } from '../jobs/JobCard';
 import { fitsOf } from '../jobs/model';
 import { clearPick, openJobsView } from '../jobs/pick';
@@ -37,7 +37,7 @@ const VIEW: HoldView = { layer: 'rooms', art: 'painted', fg: 'full', labels: 'al
 
 /** The doors with no room of their own (ui-language.md: names in the tips). */
 const DOORS: [string, string, string][] = [
-  ['board', 'Quests', '⚔️'], ['weekplan', 'Week plan', '📋'], ['jobs', 'Jobs', '🧰'], ['roster', 'Roster', '👥'], ['unknowns', 'Unknowns', '❔'], ['inventory', 'Inventory', '🎒'], ['relics', 'Relics', '🏺'], ['needs', 'Needs', '🍲'], ['stock', 'Stock', '📦'], ['prestige', 'Prestige', '◆'], ['map', 'World map', '🗺️'],
+  ['board', 'Quests', '⚔️'], ['weekplan', 'Week plan', '📋'], ['jobs', 'Jobs', '🧰'], ['roster', 'Roster', '👥'], ['unknowns', 'Unknowns', '❔'], ['inventory', 'Inventory', '🎒'], ['relics', 'Relics', '🏺'], ['needs', 'Needs', '🍲'], ['stock', 'Stock', '📦'], ['prestige', 'Prestige', '◆'], ['map', 'World map', '🗺️'], ['paper', 'News: the week\'s paper', '📰'], // D-1103 point 936: the paper reread from the hold
 ];
 /** A building that owns a screen opens it (the base screen's listed open choice); its card is the second door. */
 const SCREEN_OF: Record<string, string> = {
@@ -45,7 +45,7 @@ const SCREEN_OF: Record<string, string> = {
 };
 const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI'];
 const OPEN_NAME = (floor: number): string => (floor > 0 ? 'Foundation' : floor === 0 ? 'Open lot' : 'Dug room');
-const KMIN = 0.5, KMAX = 4.5, PANEL = 132; // the zoom's limits (k 1 is the fit; point 913: zoom out to see under the floating panels); the fly-in panel's height (px)
+const KMIN = 0.5, KMAX = 4.5; // the zoom's limits (k 1 is the fit; point 913: zoom out to see under the floating panels)
 
 /** A display-only switch from the page's address (?tier=1..6 paints every room in one tier; ?season=1..4), for reviewing the art. */
 const dev = (k: string, max: number): number | undefined => {
@@ -87,7 +87,7 @@ function Draw({ it, fx, hit }: { it: Item; fx?: RaiseFx; hit?: boolean }) {
 }
 
 /** The world's picture: the land, the weather, the rooms with their particles, then the parts in front (D-1205's order). Pure display. */
-const World = memo(function World({ items, ground, w, season, painted, fx, hits, sources, posts, walkers }: {
+export const World = memo(function World({ items, ground, w, season, painted, fx, hits, sources, posts, walkers }: {
   items: Item[]; ground: number; w: number; season: number; painted: boolean; fx: Record<string, RaiseFx>; hits: Set<string>; sources: ReturnType<typeof useHoldData>['particles'];
   posts: ReactNode; walkers: ReactNode; // the life layer (Life.tsx): workers after the rooms, walkers after the stairs
 }) {
@@ -153,7 +153,7 @@ function Seg<T extends string>({ label, value, items, onPick, testid }: { label:
   </span>;
 }
 
-type Cam = { k: number; fx: number; fy: number; fly?: string; anim?: boolean };
+type Cam = { k: number; fx: number; fy: number; anim?: boolean };
 
 export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) {
   const v: HoldView = { ...VIEW, ...prefs.hold };
@@ -171,11 +171,15 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
   const jobsOn = v.layer === 'jobs', d = useTrayDrag();
   useEffect(() => (jobsOn ? openJobsView() : undefined), [jobsOn]);
   useEffect(() => { if (!jobsOn) return; const k = (e: KeyboardEvent): void => { if (e.key === 'Escape') clearPick(); }; window.addEventListener('keydown', k); return () => window.removeEventListener('keydown', k); }, [jobsOn]);
+  // point 921, the designer: "if you drag a merc in base menu it should automatically switch to job layer": a unit picked up on the
+  // Rooms or Build layer (a drag, or a click's pick) switches the layer to Jobs, where its places light
+  const picked = d.mode?.kind === 'job' && !!d.hold;
+  useEffect(() => { if (picked && !jobsOn) set('layer', 'jobs'); }, [picked]); // eslint-disable-line react-hooks/exhaustive-deps
   const heldU = jobsOn && d.mode?.kind === 'job' && d.hold ? d.hold.unit : null;
   const fits = useMemo(() => (heldU ? fitsOf(s, d.plans, heldU) : []), [s, d.plans, heldU]);
   const jobFit = new Map(fits.map(f => [f.building, f])), bestB = fits[0] && fits[0].gain > 0 ? fits[0].building : null;
 
-  // the camera: the zoom k over the fit, and the world point at the stage's centre; a fly-in is not held inside the world's edges
+  // the camera: the zoom k over the fit, and the world point at the stage's centre
   const stage = useRef<HTMLDivElement | null>(null);
   const [size, setSize] = useState({ w: 0, h: 0 });
   useEffect(() => {
@@ -192,10 +196,18 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
   const [cam, setCam] = useState<Cam>(() => ({ k: 1, fx: fr.hw / 2, fy: fr.h / 2 })); // opens on the hold's middle (a world lower than the stage: its ground at the bottom)
   const place = (c: Cam): { S: number; tx: number; ty: number } => {
     const S = fit * c.k;
-    return { S, ...viewAt(fr, size.w, size.h, S, c.fx, c.fy, !!c.fly) };
+    return { S, ...viewAt(fr, size.w, size.h, S, c.fx, c.fy, false) };
   };
   const held = (c: Cam): Cam => { const p = place(c); return { ...c, fx: (size.w / 2 - p.tx) / (p.S || 1), fy: (size.h / 2 - p.ty) / (p.S || 1) }; };
   const geo = useRef({ place, held, fit }); geo.current = { place, held, fit };
+  // D-1103 point 918, the designer: "the view for base should by default show one layer of ground underneath": the opening view's bottom
+  // edge is one room's height below the ground line (the first floor underground), once the stage has its size
+  const opened = useRef(false);
+  useEffect(() => {
+    if (opened.current || !size.w || !size.h || !fit) return;
+    opened.current = true;
+    setCam(c => geo.current.held({ ...c, fy: groundLine(fr) + RH - size.h / 2 / fit }));
+  }, [size.w, size.h, fit, fr]);
   const zoomAt = (mx: number, my: number, by: number, anim = false): void => setCam(c => {
     const g = geo.current, p = g.place(c), k = Math.min(Math.max(KMAX, c.k), Math.max(Math.min(KMIN, c.k), c.k * by)), S = g.fit * k;
     if (!S || !p.S) return c;
@@ -209,23 +221,15 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
     el.addEventListener('wheel', wheel, { passive: false });
     return () => el.removeEventListener('wheel', wheel);
   });
-  const back = (): void => setCam(c => geo.current.held({ k: 1, fx: c.fx, fy: c.fy, anim: true }));
-  const flyTo = (it: Item): void => {
-    const k = (Math.min(size.w / RW, (size.h - PANEL) / RH) * 0.96) / (fit || 1), S = fit * k;
-    setCam({ k, fx: it.rect.x + RW / 2, fy: it.rect.y + RH / 2 + PANEL / 2 / (S || 1), fly: it.name, anim: true });
-  };
-  useEffect(() => {
-    if (!cam.fly) return;
-    const key = (e: KeyboardEvent): void => { if (e.key === 'Escape') back(); };
-    window.addEventListener('keydown', key);
-    return () => window.removeEventListener('keydown', key);
-  });
   // drag to pan (past 4 px; the click that ends a drag is swallowed)
-  // the life layer (Life.tsx): painted only; breaks only on the Rooms layer at the full view
+  // the life layer (Life.tsx): painted only, on every layer, the Jobs layer's cards in front (point 918); breaks on the Rooms and Jobs layers at the full view
   const worldEl = useRef<HTMLDivElement | null>(null);
-  const life = useLife({ s, fr, items, on: painted, breaks: v.layer === 'rooms' && !cam.fly && cam.k <= 1.001, root: worldEl });
-  const drag = useRef<{ x: number; y: number; c: Cam; moved: boolean } | null>(null);
+  const life = useLife({ s, fr, items, on: painted, breaks: v.layer !== 'build' && cam.k <= 1.001, root: worldEl });
+  const drag = useRef<{ x: number; y: number; c: Cam; moved: boolean; mid?: boolean } | null>(null);
   const down = (e: RPointerEvent<HTMLDivElement>): void => {
+    // D-1103 point 944, the designer: "need to be able to drag base by mid click hold so i can use it in like the job layer": the middle
+    // button pans from anywhere on the stage (over a Job card, a seat or a room in Build mode too), and never picks or clicks anything
+    if (e.button === 1 && !(e.target as HTMLElement).closest('.hui')) { e.preventDefault(); drag.current = { x: e.clientX, y: e.clientY, c: cam, moved: false, mid: true }; return; }
     if (e.button !== 0 || (e.target as HTMLElement).closest('.hui, button, .jc-seat')) return; // a seat's face is picked up, not panned
     if (building && bm.down(e)) return; // Build mode: a room, a stair or a decoration drags instead of the view
     drag.current = { x: e.clientX, y: e.clientY, c: cam, moved: false };
@@ -239,13 +243,37 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
     const S = fit * d.c.k || 1;
     setCam(geo.current.held({ k: d.c.k, fx: d.c.fx - dx / S, fy: d.c.fy - dy / S }));
   };
-  const up = (): void => { const d = drag.current; drag.current = null; if (d?.moved) skipClick.current = true; };
+  const up = (): void => { const d = drag.current; drag.current = null; if (d?.moved && !d.mid) skipClick.current = true; }; // a middle press ends with no click
   const skipClick = useRef(false);
+  const cellAt = (e: MouseEvent<HTMLDivElement>): { at?: string; it?: Item } => {
+    const at = (e.target as HTMLElement).closest('[data-cell]')?.getAttribute('data-cell') ?? undefined;
+    return { at, it: at ? rooms.find(i => `${i.col},${i.floor}` === at) : undefined };
+  };
+  // D-1103 point 918, the designer: "clicking a room should open the room details" and "clicking an open slot should go to build menu";
+  // point 931: from every layer (a room, or its Jobs-layer card); point 949, the designer: "just switch most to single click. if player
+  // want to zoom they can just zoom manually. click should SELECT it like most games": on the Rooms layer one click opens the room's
+  // door (its own screen, else its card) or, on an open slot, the build menu; no fly-in. The Jobs layer's click picks its card (and
+  // drops a held merc), so a double click opens the room there; the Build layer's click is its own (the marks' buttons)
+  const openAt = (e: MouseEvent<HTMLDivElement>): void => {
+    const t = e.target as HTMLElement;
+    if (t.closest('.hui, button, .jc-seat')) return; // a seat's face is picked up, not opened
+    const { at, it } = cellAt(e), name = t.closest('[data-building]')?.getAttribute('data-building') ?? it?.name, door = name ? doorOf(cs, name) : undefined;
+    if (door) { send(door); return; }
+    if (at && !it?.name && s.base.hold.slots[at] === '') setMenu({ at: parseCell(at) });
+  };
   const click = (e: MouseEvent<HTMLDivElement>): void => {
-    if (skipClick.current) { skipClick.current = false; return; }
-    const at = (e.target as HTMLElement).closest('[data-cell]')?.getAttribute('data-cell');
-    const it = at ? rooms.find(i => `${i.col},${i.floor}` === at) : undefined;
-    if (it?.name && v.layer === 'rooms') flyTo(it);
+    if (skipClick.current) { skipClick.current = false; e.stopPropagation(); return; } // a pan's end: not a click (a held merc stays held, point 932)
+    if (v.layer === 'rooms') openAt(e);
+  };
+  const dbl = (e: MouseEvent<HTMLDivElement>): void => { if (v.layer !== 'rooms') openAt(e); };
+  /** a right-click on a room with its own screen (the Market, the Dormitory, ...) opens its building card instead (a
+   *  face's right-click, its unit card, stops before it) */
+  const menuAt = (e: MouseEvent<HTMLDivElement>): void => {
+    const t = e.target as HTMLElement;
+    if (t.closest('.hui, button')) return;
+    const name = t.closest('[data-building]')?.getAttribute('data-building') ?? cellAt(e).it?.name;
+    const card = name ? findChoice(cs, 'open', c => c.screen === 'building' && c.id === name) : undefined;
+    if (card) { e.preventDefault(); send(card); }
   };
 
   const p = place(cam);
@@ -253,35 +281,42 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
     const r = stage.current?.getBoundingClientRect(), S = p.S || 1;
     return r ? { x: (cx - r.left - p.tx) / S, y: (cy - r.top - p.ty) / S, inside: cx >= r.left && cx <= r.right && cy >= r.top && cy <= r.bottom } : { x: 0, y: 0, inside: false };
   } };
-  // D-1200: the week's end plays here, between End week's confirm and the step (App awaits it; reduced motion: none)
+  // D-1200's beats after the quest (point 919): the first time the hold is in view in a later week (no popup over it: the week's
+  // headline, the paper, a lootbox), it plays the week that ended (App.tsx marks it)
   const [beats, setBeats] = useState<Beats | null>(null);
-  const beatsNow = useRef<() => Beats>(() => ({ goods: [], morale: [], levels: [] }));
-  beatsNow.current = () => beatsOf(s, cs, fr, life.bodies, (wx, wy) => { const r = stage.current?.getBoundingClientRect(); return r ? [r.left + p.tx + wx * p.S, r.top + p.ty + wy * p.S] : [0, 0]; });
-  useEffect(() => onEndWeek(async () => {
-    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
-    setBeats(beatsNow.current());
-    await new Promise(r => setTimeout(r, WEEK_END_MS));
-    setBeats(null);
-  }), []);
+  const beatsNow = useRef<(before: GameState) => Beats>(() => ({ morale: [], levels: [] }));
+  beatsNow.current = before => beatsOf(before, s, fr, life.bodies);
+  useEffect(() => {
+    if (!weekEndWaits(s) || window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
+    const id = window.setInterval(() => {
+      if (document.querySelector('[aria-modal="true"]')) return;
+      window.clearInterval(id);
+      const before = takeWeekEnd(s);
+      if (!before) return;
+      setBeats(beatsNow.current(before));
+      window.setTimeout(() => setBeats(null), WEEK_END_MS); // not cleared on unmount: a cosmetic reset
+    }, 250);
+    return () => window.clearInterval(id);
+  }, [s.week, s.phase]); // eslint-disable-line react-hooks/exhaustive-deps
   const par = Math.max(-fr.hw * 0.05, Math.min(fr.hw * 0.05, ((size.w / 2 - p.tx) / (p.S || 1) - fr.hw / 2) * 0.3));
-  const flown = cam.fly ? s.base.buildings[cam.fly] : undefined;
   const [menu, setMenu] = useState<{ at?: Cell } | null>(null); // the build menu, for an open slot ("+ Build here") or the first that fits
   /** "+ Build here": the listed build (or buy and build), then the move from the slot it landed in to the chosen one (free). */
   const buildHere = (at: Cell) => (c: Choice): void => {
     const r = act(c.cmd);
     if (!r) return;
     toast(r.events, s, r.state); // the gold and goods it cost, as a build from the menu shows them
-    const name = Object.keys(r.state.base.buildings).find(n => !s.base.buildings[n]), from = name ? slotOf(r.state, name)[0] : undefined;
-    if (from && cellKey(from) !== cellKey(at)) { const m = act({ t: 'move', from: cellKey(from), to: cellKey(at) }); if (m) toast(m.events.filter(e => e.t === 'error')); }
+    // the slot the build (or D-1103 point 930's another room of a Dormitory or Prison) took: the one that was open and is not now
+    const from = Object.entries(r.state.base.hold.slots).find(([k, v]) => v && !s.base.hold.slots[k])?.[0];
+    if (from && from !== cellKey(at)) { const m = act({ t: 'move', from, to: cellKey(at) }); if (m) toast(m.events.filter(e => e.t === 'error')); }
   };
   const doors = DOORS.flatMap(([id, label, icon]) => { const c = byId(cs, id); return c ? [{ id, label, icon, c }] : []; });
   const names = Object.keys(s.base.buildings);
   const shown = new Set(['end', 'board', ...doors.map(d => d.id), ...names.map(n => SCREEN_OF[n] ?? ''), ...cs.filter(c => c.cmd.t === 'open' && (c.cmd.screen === 'building' || c.cmd.screen === 'research')).map(c => c.id)]);
-  const builds = cs.filter(c => c.cmd.t === 'build').length;
+  const builds = cs.filter(c => c.cmd.t === 'build' || (c.cmd.t === 'buy' && c.group === 'build')).length; // D-1103 point 930: another room counts
   return (
-    <section className="screen hold" data-testid="hold" data-art={v.art} data-lab={v.labels} data-layer={v.layer} data-fg={v.fg} data-zoom={cam.fly ? 'room' : cam.k > 1.001 ? 'in' : cam.k < 0.999 ? 'out' : undefined}>
+    <section className="screen hold" data-testid="hold" data-art={v.art} data-lab={v.labels} data-layer={v.layer} data-fg={v.fg} data-zoom={cam.k > 1.001 ? 'in' : cam.k < 0.999 ? 'out' : undefined}>
       <div className="hfill">
-      <div className="hstage" ref={stage} style={{ background: skyOf(season) }} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} onClick={click}>
+      <div className="hstage" ref={stage} style={{ background: skyOf(season) }} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} onClick={click} onDoubleClick={dbl} onContextMenu={menuAt}>
         <div className={`hworld${cam.anim ? ' anim' : ''}`} data-testid="hold-world" ref={worldEl}
           style={{ width: fr.w, height: fr.h, transform: `translate(${p.tx}px, ${p.ty}px) scale(${p.S})`, ['--s' as string]: p.S || 1, ['--inv' as string]: 1 / (p.S || 1), ['--par' as string]: `${par}px` }}>
           <World items={items} ground={groundLine(fr)} w={fr.w} season={season} painted={painted} fx={fx} hits={hits} sources={data.particles} posts={life.posts} walkers={life.walkers} />
@@ -301,7 +336,6 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
           {!inventoryOpen(s) && <span className="door" data-door="inventory-locked" data-testid="inventory-locked"><IconBtn icon="🎒" tip={['Inventory', inventoryLine(s)]} why={inventoryLine(s)} badge={{ kind: 'lock' }} onClick={undefined} /></span>}
         </nav>
         <div className="hguide hui"><LibraryGuide s={s} cs={cs} send={send} /></div>
-        {flown && <RoomPanel s={s} cs={cs} send={send} b={flown} onBack={back} />}
       </div>
       {building && <BuildTray s={s} chibi={!painted} grab={bm.grab} onDone={() => set('layer', 'rooms')} />}
       <div className="hbar" data-testid="hold-bar">
@@ -325,21 +359,7 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
   );
 }
 
-/** The flown-in room's panel: its tier and name, output, the faces working there, its door (its own screen, else its card). */
-function RoomPanel({ s, cs, send, b, onBack }: Pick<ScreenProps, 's' | 'cs' | 'send'> & { b: BuildingState; onBack: () => void }) {
-  const away = new Set(awayIds(s)), card = findChoice(cs, 'open', c => c.screen === 'building' && c.id === b.name);
-  const own: Choice | undefined = SCREEN_OF[b.name] ? byId(cs, SCREEN_OF[b.name]!) : undefined, door = own ?? card;
-  const faces = b.jobs.flatMap(j => j.workers).map(id => unitById(s, id)).filter(m => !!m);
-  return (
-    <div className="hpanel hui" data-testid="room-panel" style={{ height: PANEL }}>
-      <span className="hp-tier">{ROMAN[artTier(b)]}</span>
-      <div className="hp-what"><b>{b.name}</b><OutputChip s={s} name={b.name} /></div>
-      <div className="hp-faces">{faces.length ? faces.map(m => <PortraitCard key={m.id} m={m} size="xs" level={false} dim={away.has(m.id)} tip={[m.name, away.has(m.id) ? 'Away this week' : null]} />) : <span className="muted">Nobody works here</span>}</div>
-      <div className="hp-go">
-        {door && <button type="button" className="btn go" data-testid="room-open" onClick={() => send(door)}>Open ▸</button>}
-        {own && card && <button type="button" className="btn small" data-testid="room-card" onClick={() => send(card)} {...tip([`${b.name}: card`])}>⋯ Card</button>}
-        <button type="button" className="btn small" data-testid="room-back" onClick={onBack}>← the hold</button>
-      </div>
-    </div>
-  );
-}
+/** A room's door: its own screen (the Market, the Dormitory, ...), else its building card. */
+const doorOf = (cs: Choice[], name: string): Choice | undefined =>
+  (SCREEN_OF[name] ? byId(cs, SCREEN_OF[name]!) : undefined) ?? findChoice(cs, 'open', c => c.screen === 'building' && c.id === name);
+

@@ -251,7 +251,8 @@ const row = (s: GameState, week: number, text: string, rarity: number, n = 1): M
   ({ week, when: seasonLabel(s, week), text, rarity, word: RARITY[rarity]!, color: RARITY_COLOR[rarity]!, n });
 
 /**
- * A unit's Memories tab: its entries oldest first, the Common ones of a kind with a fold line folded by season into one row at the
+ * A unit's Memories tab: its entries newest first (D-1103 point 941, the designer: "memories should be sorted in reverse so latest at
+ * top"), the Common ones of a kind with a fold line folded by season into one row at the
  * season's first such entry ("Won 6 quests, with Tomas, Ilse and Garr.", the others named in them).
  */
 export function memoryRows(s: GameState, id: string): MemoryRow[] {
@@ -266,7 +267,7 @@ export function memoryRows(s: GameState, id: string): MemoryRow[] {
     const others = [...new Set(g.flatMap(x => x.people.map(p => p.id)).filter(x => x !== id))].map(x => personName(s, x));
     out.push(row(s, e.week, fill(MEMORY_KINDS[e.kind]!.fold!, { n: String(g.length), with: namesText(others) })!, Math.max(...g.map(x => x.rarity)), g.length));
   }
-  return out;
+  return out.reverse();
 }
 
 /** The memorial's card for one unit gone. */

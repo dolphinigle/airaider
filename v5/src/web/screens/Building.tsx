@@ -28,8 +28,9 @@ import './building.css';
 import './needs.css'; // the step bar (.nd-level), shared with the Needs screen's goods (D-1023)
 import { SkillIcon } from '../SkillIcon';
 import { carryText, craftPlan, craftWhy, effLevel, materialOpen } from '../../engine/index';
-import { combineView, combinatorOpen, decayRate, inventoryLine, starText, warehouseE, arsenalE, unlockedItems, BATTLE_ITEMS, SUPPLIES_NAME, activeNodes, toggleCap, toggleLevel, toggleShown, toggleText, toggleUnits, toggleWork } from '../../engine/index';
+import { slotOf, combineView, combinatorOpen, decayRate, inventoryLine, starText, warehouseE, arsenalE, unlockedItems, BATTLE_ITEMS, SUPPLIES_NAME, activeNodes, toggleCap, toggleLevel, toggleShown, toggleText, toggleUnits, toggleWork } from '../../engine/index';
 import './inventory.css';
+import { RoomView } from '../hold/RoomView';
 
 type Send = ScreenProps['send'];
 
@@ -474,7 +475,7 @@ export function Building({ s, cs, send, act, aiOn }: ScreenProps) {
       <ScreenHead title={<span className="bs-title">{name}</span>} cs={cs} send={send}
         right={<><InUse s={s} name={name} cs={cs} send={send} /><Upgrades s={s} name={name} cs={cs} send={send} /><Menu s={s} name={name} cs={cs} send={send} aiOn={aiOn} /></>} />
       <div className="bs-hero">
-        <span className="bs-art" {...tip([name, b.theme?.title ?? null, def.base.text && !/^(Unlocks around tier|Keep from tier)/.test(def.base.text) ? def.base.text : null])}><Art name={name} tier={b.tier} /></span>
+        <span className="bs-art bs-room" {...tip([name, b.theme?.title ?? null, def.base.text && !/^(Unlocks around tier|Keep from tier)/.test(def.base.text) ? def.base.text : null])}>{/* point 918: the room as the hold draws it */}{slotOf(s, name)[0] ? <RoomView s={s} name={name} /> : <Art name={name} tier={b.tier} />}</span>
         <Panel className="bs-headline">
           {name === P.inventory.building ? <Warehouse s={s} cs={cs} send={send} /> : name === P.items.building ? <Arsenal s={s} /> : <KeyNumber s={s} name={name} cs={cs} />}{/* D-0968: no Job, no work: its decay and combinator are its key */}
           {cs.some(c => c.cmd.t === 'toggle') && <div className="bs-mods"><Toggles s={s} name={name} cs={cs} send={send} /></div>}

@@ -6,18 +6,18 @@ import { traitMoraleOf } from '../../engine/base/week';
 import { payWords } from '../../engine/contracts';
 import { BATTLE_ITEMS, BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUILDING, NEEDS, decorName, needName } from '../../engine/data';
 import {
-  P, SHORTAGE_RULE, slotOf, TORTURE, controlView, defianceOf, limitLines, manpowerView, manpowerWords, mpText, pastCapText, prestigeBar, placeTier, placeName, placeShut, accessLock, accessView, hasAccess, needNotes, shortAfterWork, rationItems, activeNodes, activeTier, buildCost, buildable, nodeRecipes, recipeText, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing,
+  P, SHORTAGE_RULE, slotOf, TORTURE, controlView, defianceOf, limitLines, manpowerView, manpowerWords, mpText, prestigeBar, placeTier, placeName, placeShut, accessLock, accessView, hasAccess, needNotes, shortAfterWork, rationItems, activeNodes, activeTier, buildCost, buildable, nodeRecipes, recipeText, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing,
   relicSummary, servedItems, shortOf, effLevelText, treeOf, heldRelicLine, holderOf, relicMenuState, RELIQUARY, noticeLines, craftLines,
   unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   OFFICE, officeLines, PIT, penCap, pitXp, skillCapWhy, teacherSkill, trainerPlaces, trainerPlacesLocked, traineeOf, lessonScreen,
   choices, buildingTree, canOpen, cellKey, floorName, holdOrder, openPrice, tileView, tileWaste, healFeeText, injuryLabel, worstInjury,
   assignAdd, buildingKey, jobWho, whoRefusedText, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
   assignEffect, conditions, effectText, needFree, outputMult, outputWhy, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, studentsOf, teachable, trainerOutput, trainersOf,
-  supported, placeBuys, placeBuyName, ladderView,
+  supported, placeBuys, placeBuyName, ladderView, roomBuy,
 } from '../../engine/index';
 import { PORTIONS_NAME, SUPPLIES_NAME, goodLevel, levelCap, levelText, tileLabel, toggleCap, toggleLevel, toggleText, toggleUnits, toggleWork } from '../../engine/base';
 import { gateText, r1, unitName, type Render } from './common';
-import { RESEARCH_SCREEN, buildMenuLines } from './research';
+import { RESEARCH_SCREEN, buildMenuLines, chipsText } from './research';
 import { INVENTORY, warehouseLines } from './inventory';
 import { RELICS } from './relics';
 import { baseBiomeLine, inventoryLine, arsenalE, unlockedItems, raceLabel, CAPTIVE_MARKET, kinOf, kinOpen, kinStrength, gendersWord, ticketShown, workJob } from '../../engine/index';
@@ -314,9 +314,9 @@ const housing = (name: 'Dormitory' | 'Prison'): Render => s => {
     const u = r.occupant ? [...s.roster.mercs, ...s.roster.thralls].find(x => x.id === r.occupant) : undefined;
     out.push(`  ${kind} ${i + 1} (image ${r.variant + 1}): ${r.occupant ? unitName(s, r.occupant) : '(empty)'}${u ? ` · ${heldRelicLine(s, u)}` : ''}`);
   });
-  // E-0039 playtest: the next room's price and what stops it (the buy choice alone vanished when short); the designer, 2026-11-20:
-  // bought here (its listed id), its upgrade screen keeps it too (D-1192)
-  out.push(...placeBuyLines(s, name).map(l => `${l}${pastCapText(s, name) ? ` · ${pastCapText(s, name)}` : ''} · or on its upgrades (do research)`)); // D-0809 point 3
+  // E-0039 playtest: the next room's price and what stops it; D-1103 point 930: it is built from the Base screen's build menu (its bd id there)
+  const rb = roomBuy(s, name);
+  if (rb) out.push(`  Next: ${rb.label}: ${chipsText(rb.chips)} · ${rb.choice ? `from the build menu (back to the Base screen, do ${rb.choice})` : rb.why.join('; ')}`);
   out.push(`  Limits: ${limitLines(s).join(' · ')}`); // D-0813: the three limits and what is used
   if (name === 'Prison') out.push(`  Pens: ${s.roster.pens.length}/${penCap(s)} captives (see pens; +${P.captives.pensPerTier} a Prison tier)`, terrorLine(s)); // D-1063: the pens are the Prison's
   return out;

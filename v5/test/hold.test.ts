@@ -59,21 +59,21 @@ describe('the hold (D-1200)', () => {
     expect(canOpen(s, { col: 2, floor: P.hold.low - 1 })).toBe(false);
   });
 
-  it('prices 20 / 40 / 60 g by floors from the ground, a listed choice that is refused short of gold', () => {
-    expect([1, -1, 2, -2, -3].map(floor => openPrice({ col: 0, floor }))).toEqual([20, 20, 40, 40, 60]);
+  it('prices 10 / 20 / 40 g by floors from the ground (point 928), a listed choice that is refused short of gold', () => {
+    expect([1, -1, 2, -2, -3].map(floor => openPrice({ col: 0, floor }))).toEqual([10, 10, 20, 20, 40]);
     const s = rich();
     s.screen = { name: 'base' };
     const c = choices(s).find(x => x.id === 'ho3_m1')!;
     expect(c.cmd).toEqual({ t: 'openSlot', col: 2, floor: -1 });
     const gold = s.gold, r = step(s, c.cmd);
     expect(r.state.base.hold.slots['2,-1']).toBe('');
-    expect(r.state.gold).toBe(gold - 20);
-    s.gold = 19;
+    expect(r.state.gold).toBe(gold - 10);
+    s.gold = 9;
     expect(choices(s).some(x => x.cmd.t === 'openSlot')).toBe(false);
     expect(refusal(s, { t: 'openSlot', col: 2, floor: -1 })).toMatch(/Illegal/); // not listed
     const ev: GameEvent[] = [];
     applyBaseCommand(s, { t: 'openSlot', col: 2, floor: -1 }, ev);
-    expect(ev.find(e => e.t === 'error')?.text).toBe('Opening a room needs 20 g.');
+    expect(ev.find(e => e.t === 'error')?.text).toBe('Opening a room needs 10 g.');
   });
 
   it('builds into the first open slot it may stand on, and is refused with no open slot', () => {
@@ -178,6 +178,6 @@ describe('the hold (D-1200)', () => {
     const opened = Object.keys(s.base.hold.slots).length - P.hold.cols;
     expect(built).toBeGreaterThanOrEqual(3);
     expect(opened).toBeGreaterThanOrEqual(1);
-    expect(Object.values(s.base.hold.slots).filter(Boolean).sort()).toEqual(Object.keys(s.base.buildings).sort()); // every building stands in one slot
+    expect([...new Set(Object.values(s.base.hold.slots).filter(Boolean))].sort()).toEqual(Object.keys(s.base.buildings).sort()); // every building stands in the hold (a Dormitory room takes a slot of its own)
   });
 });

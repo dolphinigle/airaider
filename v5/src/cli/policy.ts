@@ -1116,7 +1116,7 @@ const keptStarter = (m: Merc): boolean => HABITS.keepStarters && m.joined <= 1 &
 /** The Dormitory's next room (a slot of beds), if it can be bought now (gold reserve kept); D-1200: with no open slot, the slot is opened
  *  first; D-1157: short only of goods the stall sells, they are bought with it (a waiting recruit is worth the stall's price). */
 function roomAct(s: GameState): Act | null {
-  const at = upgradesOf('Dormitory'); // D-1192: on its own upgrade screen
+  const at: Target = { screen: 'base' }; // D-1103 point 930: the build menu
   const d = s.base.buildings.Dormitory, n = treeOf('Dormitory').find(x => x.kind === 'room')!, st = d ? nodeState(s, d, n) : null;
   if (!st) return null;
   const slot = st.blocked === OPEN_SLOT ? roomFor(s, 'Dormitory') : undefined, top = st.blocked?.startsWith('short of') ? topUpFor(s, 'Dormitory', 'room') : null;
@@ -2794,6 +2794,7 @@ function roomFor(s: GameState, name: string): { cmd: Command; gold: number } | n
 function candidateAct(s: GameState, c: Candidate): Act {
   if (c.kind === 'research' || c.kind === 'build') return { at: { screen: 'base' }, cmd: { t: 'build', building: c.building } }; // D-1192: one purchase, its Prestige and its build
   if (c.kind === 'enable') return { at: entryAt(s, c.building), cmd: { t: 'enable', entry: c.building } };
+  if (c.node === 'room') return { at: { screen: 'base' }, cmd: { t: 'buy', building: c.building, node: 'room' } }; // D-1103 point 930: another room from the build menu
   return { at: upgradesOf(c.building), cmd: { t: 'buy', building: c.building, node: c.node! } }; // D-1192: on the building's own upgrade screen
 }
 

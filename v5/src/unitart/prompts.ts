@@ -3,6 +3,7 @@
 // VARIANT=v76 for the sheet). The text is the accepted one word for word: change it only after a zero-context read (D-1214).
 
 import type { ArtSpec } from './build';
+import { aiSkill } from '../ai/prompts/common';
 
 /** Call 1: images/generations, no template. */
 export const SPLASH_SIZE = '1024x1024';
@@ -27,6 +28,11 @@ const ADULT = 'They are a grown adult in their mid-twenties or older, with a mat
 const WHOLE = 'the clothes are whole and neatly tailored, every hem and cloth edge a clean, smooth, unbroken line';
 const NO_TEXT = 'Writing: any lettering on a prop, label, tag, scroll, banner, sign, brand or tattoo is drawn as abstract squiggles or plain marks, so no readable letters, digits or characters appear anywhere.';
 const SCALES = 'Scales: a fully scaled anthro dragon: the same scales cover the whole body, the chest, belly, arms, hands and legs included, with scaled, clawed hands and a thick dragon tail; the skin never shows.';
+/** D-1103 point 919 (the designer: "say in prompt to make them sharp explicitly"): the sheet's sprites as crisp, full-resolution art. */
+const SHARP = 'Sharpness: draw every sprite fresh at the full 1280 by 1008 resolution, as crisp, high-detail finished game art: sharp hard-edged lineart, clean flat color fills with sharp edges between tones, and fine details (eyes, hair strands, buckles, weapon edges) drawn clearly; the sheet\'s stand-ins are only soft placeholders for size and place.';
+/** D-1103 point 924, E-0437 (the designer: "make transparent as crisp as magenta with prompt change"): the set's bold ink on a
+ *  transparent background; before the Background line of both prompts. */
+const INK = 'Ink and paint: finished cel-animation ink and paint, drawn exactly as on a cel over a plain flat backdrop: every shape outlined in a bold, solid, near-black ink line, the whole outer silhouette traced by the thickest line; flat, fully opaque color fills with one hard-edged shadow tone and a glossy highlight; the figure ends at that outline in a hard, clean cut-out edge.';
 const MINI = 'Style: stylized "mini" anime game sprites with compact heroic proportions about 3.5 heads tall: big head, broad body, big hands and feet, clearly a grown adult with a mature adult face and the same build (muscles, curves) as the splash; modern anime cel shading with crisp clean lineart, a thick dark outline of even weight, smooth flat cel colors with one hard shadow tone and one glossy highlight, vivid saturated colors, simple bold shapes that read at small size.';
 const IDLE_A = 'full body in three-quarter view facing right';
 const IDLE_B = 'the same stance breathing in: the chest heaved up, the shoulders raised, the hair, clothes and gear shifted with the breath, a clearly visible change from idle A, like a classic tactics-RPG battle sprite';
@@ -91,6 +97,7 @@ export function splashPrompt(sp: ArtSpec): string {
     NO_TEXT,
     STYLE,
     RENDER,
+    INK,
     'Background: fully transparent everywhere; the image holds only the separator line, the character, what they hold, their effects and the four portraits.',
   ].join('\n');
 }
@@ -101,12 +108,12 @@ export function sheetPrompt(sp: ArtSpec): string {
   // the subject names no height (the template's stand-ins carry the scale)
   const subject = `Subject: ${subjectShort(sp)}. The same character, identical design, drawn fourteen times. ${ADULT}${manFace(sp)}${tailLine(sp)}`.replace(/,?\s*\d{3}\s*cm( tall)?/g, '');
   return [
-    `The first input image is the empty sprite sheet at half size: scale it up to fill the image and draw the sprites into it, keeping its thin cyan separator lines exactly where they are and the cells' backgrounds transparent. Each cell holds a plain stand-in figure that shows the size, where the feet go and, in the wide cell, how far the attack's burst reaches: replace it with the character in that cell's pose, and leave no stand-in. The second input image is this character's splash art (left of its vertical cyan line) and four face portraits (right of it): draw the sprites as exactly this character, with the same face, ${sp.furry === 'scales' ? 'scales,' : 'hair, fur or skin,'} build, outfit, colors and gear.`,
+    `The first input image is the empty sprite sheet at half size, a rough layout guide: scale it up to fill the image and draw the sprites into it, keeping its thin cyan separator lines exactly where they are and the cells' backgrounds transparent. Each cell holds a plain stand-in figure that shows the size, where the feet go and, in the wide cell, how far the attack's burst reaches: replace it with the character in that cell's pose, and leave no stand-in. The second input image is this character's splash art (left of its vertical cyan line) and four face portraits (right of it): draw the sprites as exactly this character, with the same face, ${sp.furry === 'scales' ? 'scales,' : 'hair, fur or skin,'} build, outfit, colors and gear.`,
     `Use: one character's art sheet for a Japanese anime mobile gacha game${kemono(sp)}: fourteen animation sprites for a side-view auto-battler and a colony base.`,
     subject,
     'Layout: the image (1280 by 1008 pixels) is divided into cells by thin cyan (#00FFFF) separator lines between neighbouring cells, each running from edge to edge or to the line it meets; no outline around the image or any cell. Three rows of equal height. Top row: five narrow cells. Middle row: five narrow cells. Bottom row: three narrow cells, then one wide cell as wide as two narrow ones.',
     `Top row, left to right: 1 idle A, ${IDLE_A}, ${p.idle}; 2 idle B, ${IDLE_B}; 3 leisure, ${p.leisure}; 4 rest A: ${r.pose}, ${r.a}; 5 rest B: the same pose, ${r.b}.`,
-    `Middle row, left to right: 6 serious, ${p.serious}; 7 hurt by a blow from the right, ${p.hurt}, the same face as every other cell (the same age, head shape, ears, skin or fur colour, hair, facial hair, glasses and markings), clothes torn and scuffed in this pose only (${hurtTears(sp)}); 8 victory, ${p.victory}; 9 work A, the work is ${w.trade.toLowerCase()}: ${w.pose}, ${w.a ?? 'the start of the motion'}; 10 work B, the same work with the same tool, object and carried items, at the other end of its motion (the arms, hands and tool clearly moved from work A, not just the face): ${w.b ?? 'the end of the motion'}. ${PROPS}`,
+    `Middle row, left to right: 6 serious, ${p.serious}; 7 hurt by a blow from the right, ${p.hurt}, the same face as every other cell (the same age, head shape, ears, skin or fur colour, hair, facial hair, glasses and markings), clothes torn and scuffed in this pose only (${hurtTears(sp)}); 8 victory, ${p.victory}; 9 work A, the work is ${aiSkill(w.trade).toLowerCase()}: ${w.pose}, ${w.a ?? 'the start of the motion'}; 10 work B, the same work with the same tool, object and carried items, at the other end of its motion (the arms, hands and tool clearly moved from work A, not just the face): ${w.b ?? 'the end of the motion'}. ${PROPS}`,
     `Bottom row, left to right: 11 walk A, the weapon carried as in idle, ${STEP}; 12 walk B, the weapon carried the same way, ${PASSING}; 13 attack wind-up, ${p.windup ?? WINDUP}; 14 (wide) attack to the right, ${p.attack}.`,
     'Each A and B pair, and the wind-up with the attack, are animation frames: the same character at the same size, the body in the same spot inside its cell (in the wide cell, at its left), only the pose changing. The walk alternates step, passing, step, passing, so its two frames have clearly different leg outlines. In the wide cell the attacker stands in the left half and strikes to the right. The wind-up and the attack show at most a short burst just leaving the hand or weapon, well inside the cell, like the wide cell\'s stand-in burst; the game adds the big effects later.',
     'Size: in every cell draw the character at the stand-in\'s scale, one consistent size throughout (a sitting or crouching pose keeps that scale and is lower). The feet, the seat when sitting, and anything set on the ground rest on the cell\'s bottom edge; everything else stays inside its cell, clear of every line and every image edge. In the bottom row the cell\'s bottom edge is the image\'s bottom edge: the feet stand on it and no line is drawn there. A long weapon stays inside its cell, its top well below the top of the cell.',
@@ -116,6 +123,8 @@ export function sheetPrompt(sp: ArtSpec): string {
     `Outside the hurt cell, ${layers(sp)}`,
     NO_TEXT,
     MINI,
+    SHARP, // D-1103 point 919: the template is half size with soft stand-ins, and the cut enlarges each figure about 1.4x
+    INK,
     'Background: transparent in every cell; the image holds only the cyan separator lines, the figures, their tools and small effects.',
   ].join('\n').replace(/\bboxes\b/g, 'cells').replace(/\bbox\b/g, 'cell'); // one word for the parts, the spec's own words too (as v76 drew)
 }

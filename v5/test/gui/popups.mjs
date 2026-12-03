@@ -92,7 +92,7 @@ if (existsSync(join(DIR, 'pull-unknowns.json'))) {
   for (const [w, h, tag] of [[1366, 900, 'desk'], [400, 800, 'phone']]) {
     await load('pull-unknowns.json', w, h);
     await page.waitForSelector('[data-testid="hold"]');
-    await page.locator('.hroom[data-door="market"]').first().dispatchEvent('click'); await page.locator('[data-testid="room-open"]').click();
+    await page.locator('.hroom[data-door="market"]').first().dispatchEvent('click');
     await page.waitForSelector('[data-testid="market-pull"]');
     const t = page.locator('[data-testid="ware-ticket"]').first();
     await t.scrollIntoViewIfNeeded();

@@ -110,14 +110,6 @@ main.stagewrap.wide { position: relative; display: block; max-width: none; paddi
 .hold .door { display: inline-grid; padding: 0; border: 0; background: none; box-shadow: none; border-radius: var(--r); }
 .hguide { right: var(--float-r, 8px); top: 8px; max-width: 380px; }
 .hguide .box { margin: 0; padding: var(--s2) var(--s3); }
-.hpanel { left: var(--float-l, 0px); right: var(--float-r, 0px); bottom: var(--s3); border-radius: var(--r-lg); border: 2px solid var(--gold); box-sizing: border-box; display: grid; grid-template-columns: auto minmax(0, auto) minmax(0, 1fr) auto; gap: var(--s3); align-items: center;
-  padding: var(--s2) var(--s4); background: #17110c; color: #fff; box-shadow: var(--sh2); }
-.hp-tier { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 8px; background: var(--gold-l); color: #2a1c08; font: 800 var(--t-lg)/1 var(--display); }
-.hp-what { display: grid; gap: 4px; justify-items: start; }
-.hp-what b { font: 700 var(--t-lg) var(--display); }
-.hp-faces { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; min-width: 0; }
-.hp-faces .muted { color: #cbbfae; }
-.hp-go { display: flex; gap: var(--s2); align-items: center; }
 
 /* ---------------------------------------------------------------- the bottom bar */
 .hbar { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s4); padding: var(--s2) var(--s3); background: var(--dark); color: var(--dark-ink); border-top: 2px solid var(--gold); }
@@ -163,25 +155,18 @@ main.stagewrap.wide { position: relative; display: block; max-width: none; paddi
 .hchest-none { font: 600 var(--t-sm) var(--body); color: #8fc9d3; }
 
 /* ---------------------------------------------------------------- life (hold/Life.tsx): a merc's box is a point at its feet (translate),
-   its frames 140 high (MH) centred on it; a thin outline, no glow. A stair someone is on shows solid. The Jobs layer hides the posts. */
+   its frames 140 high (MH) centred on it; a thin outline, no glow. A stair someone is on shows solid. The Jobs layer's cards sit in front of them (D-1103 point 918). */
 .hworld > .hmerc { left: 0; top: 0; width: 0; height: 140px; will-change: transform; }
 .hmerc .hsp { position: absolute; left: 0; top: 0; height: 140px; width: auto; max-width: none; transform: translateX(-50%);
   filter: drop-shadow(0 0 1.5px rgba(255,255,255,.9)) drop-shadow(0 0 1px rgba(0,0,0,.6)); }
 .hmerc.flip .hsp { transform: translateX(-50%) scaleX(-1); }
-.hold[data-layer="jobs"] .hmerc.post { display: none; }
 .hworld > .hstair.inuse { opacity: 1 !important; }
 .hbub { position: absolute; left: 0; top: -6px; transform: translate(-50%, -100%) scale(var(--inv)); transform-origin: 50% 100%; display: grid; place-items: center;
   width: 34px; height: 34px; border-radius: 50%; background: #fbfaf7; border: 2px solid #5a3e00; font-size: 18px; line-height: 1; box-shadow: var(--sh1); animation: hbob 1.6s ease-in-out infinite; }
 .hold[data-lab="off"] .hbub { display: none; }
 @keyframes hbob { 50% { margin-top: -4px; } }
 
-/* the week's end (D-1200): goods fly from their rooms to the stock panel, Morale pops over the need rooms, level-ups over heads */
-.hfly { position: fixed; inset: 0; z-index: 60; pointer-events: none; }
-.hfly-it { position: absolute; display: grid; place-items: center; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 8px; background: #fbfaf7; border: 2px solid #e8b64a;
-  box-shadow: var(--sh2); opacity: 0; animation: hflyto 1.5s cubic-bezier(.5, 0, .3, 1) both; }
-.hfly-it img { width: 28px; height: 28px; object-fit: contain; }
-@keyframes hflyto { 0% { transform: translate(0, 0) scale(.4); opacity: 0; } 30% { transform: translate(0, -40px) scale(1.2); opacity: 1; }
-  100% { transform: translate(var(--dx), var(--dy)) scale(.7); opacity: .9; } }
+/* the week's end (D-1200): Morale pops over the need rooms, level-ups over heads (point 918: no goods flying) */
 .hworld > .hpop { width: 0; height: 0; }
 .hpop > span { position: absolute; left: 0; top: 0; transform: translate(-50%, -50%) scale(var(--inv)); white-space: nowrap; padding: 4px 12px; border-radius: 999px; font: 700 var(--t-md)/1.2 var(--display); box-shadow: var(--sh2); }
 .hpop.morale > span { background: rgba(18,14,10,.85); color: #bff3a8; animation: hpopup 1.8s ease-out .5s both; }
@@ -233,5 +218,8 @@ main.stagewrap.wide { position: relative; display: block; max-width: none; paddi
   .hstage { flex: none; height: 60vh; min-height: 300px; }
   .hdoors { max-width: calc(100% - 16px); }
   .hguide { top: auto; bottom: 8px; }
-  .hpanel { grid-template-columns: auto minmax(0, 1fr); }
 }
+
+/* ---------------------------------------------------------------- the building card's picture: the hold cropped to the room (RoomView.tsx, point 918) */
+.hold.hrv { display: block; }
+.hold.hrv > .hrv-st { margin: 0; min-height: 0; flex: none; width: 100%; cursor: default; pointer-events: none; border-radius: var(--r-lg); border: 1px solid var(--edge); box-shadow: var(--sh1); }

@@ -56,9 +56,14 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // it (was each tier's cap the manpower row at its peak: 8 / 18 / 27 / 34). The rooms at build stay the row at Lv 2 (3, D-1144)
   ROOM_BANDS: [10, 20, 30, 40],
   // the squad a quest asks, by its difficulty (D-1105, the designer: "easy always 2", "merc third slot is ALWAYS NECESSARY for
-  // medium/hard/nightmare quests"): easy 2 (1 at Lv 1, R9's old row, a question for the designer), medium and harder 3. The row's squad
+  // medium/hard/nightmare quests"): easy 2 (1 until the company's manpower reaches SQUAD_MANPOWER, point 925), medium and harder 3. The row's squad
   // column is its weekly quest's (derive.mjs keyRow). Was L => 1 / 2 / 3 from Lv 12, the War Room's Squads of three (D-0940, removed)
-  SQUAD: (d, L) => (d === 'easy' ? (L === 1 ? 1 : 2) : 3),
+  // D-1103 point 925, the designer: "switch to 2 mercs should only happen once you have 5 manpower", "5 FILLED manpower", "its a one off
+  // switch, once turned on, doesnt go back even if later manpower decrease": easy's squad is 2 from the first level whose manpower row
+  // (the company's size, MANPOWER) holds SQUAD_MANPOWER, 1 before (was 2 from Lv 2, the engine's 2nd fighter at Lv 2, D-1106). The row's
+  // Lv 1-6 are each a key, so the key at or below L is the row there (R9 checks it against the derived row)
+  SQUAD_MANPOWER: 5,
+  SQUAD: (d, L) => (d === 'easy' ? (T.MANPOWER[Math.max(...Object.keys(T.MANPOWER).map(Number).filter(k => k <= L))] >= T.SQUAD_MANPOWER ? 2 : 1) : 3),
   // SQUAD_FIGHTER_LEVEL ({ 2: 3 }, D-1044) deleted (D-1050): a patch to pass a run; the engine's squad step follows SQUAD (squad 2 from Lv 2)
   MORALE_STAFF: { 1: 0, 7: 0, 11: 2, 16: 5, 21: 7 },         // a bought place from T2 (designer: 0 at Lv 6); 7 places
   // moved, pass 1: Lv 11 3 -> 4. The row did not sum: at 3 staff the Prestige buildings and their toggles (a toggle's goods are its

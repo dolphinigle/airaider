@@ -1,6 +1,7 @@
 // GUI check, the merc card's own-look parts (D-1211, D-1215, D-1216; MercArt.tsx, web/redraw.ts): from a new game saved on a merc's card
 // (unit-art-save.ts): edit the name (the head shows it), edit the height (the figure's --k scales by new cm / old cm), press Redraw look and splash against a
-// stubbed proxy (the progress line shows its step, then the new splash waits with Keep new / Keep old), press Keep new (the card's splash
+// stubbed proxy (the progress line shows its step, then the new splash and its 14 frames wait with Keep new / Keep old; a frame opens
+// large beside the current, point 922), press Keep new (the card's splash
 // is the new set's, and its look line shows). An existing shared sheet stands in for the redrawn files: nothing is drawn or written.
 //   AI_PROXY_PORT=3299 npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/unit-art.mjs [--url http://localhost:$AIRAIDER_TEST_PORT/]
 // The proxy is stubbed (/ai/ping, /ai/art/start, /ai/art/job) and every other /ai/ call aborted; the AI mode is off. Exits 1 on a failed
@@ -61,11 +62,11 @@ await page.waitForFunction(old => parseFloat(document.querySelector('.mc-fig .sp
 const h1 = Number((await page.locator('.mc-who').first().innerText()).match(/(\d+) cm/)?.[1]), k1 = await k();
 check(h1 === want && Math.abs(k1 / k0 - h1 / merc.heightCm) < 1e-6, `the height edit ${merc.heightCm} → ${h1} cm scales the figure ${k0.toFixed(4)} → ${k1.toFixed(4)} (× ${(h1 / merc.heightCm).toFixed(4)})`);
 
-// the two redraw buttons (D-1103 point 915): on shared art only the look and splash one is on (it draws the sprites too the first time)
+// the two redraw buttons (D-1103 point 915): both on for a merc on the shared art (point 923: poses and sprites on the set's look)
 check(await page.locator('[data-testid="redraw-look"]').isEnabled(), 'Redraw look and splash is on (the stubbed ping says art: true)');
-check(!(await page.locator('[data-testid="redraw-sprites"]').isEnabled()), 'Redraw poses and sprites is off on shared art');
+check(await page.locator('[data-testid="redraw-sprites"]').isEnabled(), 'Redraw poses and sprites is on for the shared art too (point 923)');
 const note = await page.locator('.mc-job .note').first().innerText();
-check(note.includes('The first redraw draws the sprites too'), `the note says why: "${note}"`);
+check(note.includes('Look and splash: about 1 minute') && note.includes('Poses and sprites: about 2 minutes'), `the note gives both parts: "${note}"`);
 await page.screenshot({ path: join(OUT, 'buttons.png'), fullPage: true });
 await click('[data-testid="redraw-look"]');
 const prog = await page.waitForSelector('[data-testid="redraw-progress"]:has-text("Step 3 of 11")', { timeout: 5000 }).then(e => e.innerText(), () => '');
@@ -78,6 +79,35 @@ check(await page.locator('[data-testid="art-checks"]').isVisible(), 'the checks 
 check(await page.locator('.mc-fig').count() === 2, 'the new figure stands beside the old');
 await page.waitForTimeout(400);
 await page.screenshot({ path: join(OUT, 'new-art.png'), fullPage: true });
+// point 922: the new sprites under the new splash; a click opens one large, the current beside it; ← → step; Esc closes only the view
+const frames = await page.locator('[data-testid="art-new-frames"] img').evaluateAll(es => es.map(e => ({ src: e.getAttribute('src'), ok: e.complete && e.naturalWidth > 0 })));
+check(frames.length === 14 && frames.every(f => f.src.startsWith(STUB) && f.ok), `the 14 new frames show under the splash (${frames.filter(f => f.ok).length} loaded)`);
+const inPanel = await page.evaluate(() => { const p = document.querySelector('[data-testid="art-new"]').getBoundingClientRect(); return [...document.querySelectorAll('[data-testid="art-new"] img')].every(i => { const r = i.getBoundingClientRect(); return r.left >= p.left - 1 && r.right <= p.right + 1; }); });
+check(inPanel, 'the splashes and frames sit inside the new-art panel');
+await click('[data-testid="art-new-frames"] [data-frame="work"]');
+await page.waitForSelector('[data-testid="art-zoom"]', { timeout: 3000 }).catch(() => {});
+const z = await page.evaluate(() => { const d = document.querySelector('[data-testid="art-zoom"]'), imgs = [...(d?.querySelectorAll('.az-pair img') ?? [])]; return { at: d?.getAttribute('data-frame'), n: imgs.length, w: imgs.map(i => Math.round(i.getBoundingClientRect().width)), src: d?.querySelector('[data-testid="art-zoom-new"]')?.getAttribute('src') }; });
+check(z.at === 'work' && z.n === 2 && z.src === `${STUB}-work.webp` && z.w.every(w => w >= 400), `a frame's click opens it large, the current beside the new (${JSON.stringify(z)})`);
+await page.keyboard.press('ArrowRight'); await page.waitForTimeout(150);
+check(await page.locator('[data-testid="art-zoom"]').getAttribute('data-frame') === 'work-b', 'the right arrow steps to the next frame');
+await page.waitForTimeout(300);
+await page.screenshot({ path: join(OUT, 'art-zoom.png') });
+await page.keyboard.press('Escape'); await page.waitForTimeout(250);
+check(!(await page.locator('[data-testid="art-zoom"]').count()) && await page.locator('[data-testid="art-new"]').isVisible(), 'Esc closes the view, the card stays');
+// the splash's zoom: both splashes large, side by side, the whole view on screen
+await click('[data-testid="art-new-splash"]');
+await page.waitForSelector('[data-testid="art-zoom"]', { timeout: 3000 }).catch(() => {});
+await page.waitForTimeout(300);
+const zs = await page.evaluate(() => {
+  const d = document.querySelector('[data-testid="art-zoom"]'), b = d?.getBoundingClientRect(), imgs = [...(d?.querySelectorAll('.az-pair img') ?? [])].map(i => i.getBoundingClientRect());
+  return { at: d?.getAttribute('data-frame'), box: b && [Math.round(b.left), Math.round(b.top), Math.round(b.right), Math.round(b.bottom)], scroll: d && [d.scrollWidth > d.clientWidth + 1, d.scrollHeight > d.clientHeight + 1],
+    imgs: imgs.map(r => [Math.round(r.left), Math.round(r.top), Math.round(r.width), Math.round(r.height)]) };
+});
+const vw = page.viewportSize();
+check(zs.at === 'splash' && zs.imgs.length === 2 && zs.imgs.every(r => r[2] >= 250 && r[3] >= 300) && zs.imgs[0][0] + zs.imgs[0][2] <= zs.imgs[1][0] && !zs.scroll?.[0] && !zs.scroll?.[1]
+  && zs.box[0] >= 0 && zs.box[1] >= 0 && zs.box[2] <= vw.width && zs.box[3] <= vw.height, `the splash's zoom shows both large, side by side, no scrolling (${JSON.stringify(zs)})`);
+await page.screenshot({ path: join(OUT, 'art-zoom-splash.png') });
+await page.keyboard.press('Escape'); await page.waitForTimeout(250);
 
 // Keep new: the card shows the new set and its look
 await click('[data-testid="art-new"] button:has-text("Keep new")');

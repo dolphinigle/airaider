@@ -31,22 +31,19 @@ const on = (s: GameState, name: GameState['screen']['name'], id?: string): GameS
 const buyOf = (cs: Choice[], building: string, node: string): Choice | undefined => cs.find(c => c.cmd.t === 'buy' && c.cmd.building === building && c.cmd.node === node);
 
 describe('place buys on the building itself', () => {
-  it('the Dormitory grid lists the next room as the same buy Research issues, at the engine price, in both UIs', () => {
+  // D-1103 point 930 (the designer: "it should be built from the build menu not upgrade / researhc menu"): the room is no place buy
+  // any more; the Dormitory screen shows its price and points to the build menu, whose listed choice builds it
+  it('the Dormitory grid shows the next room at the engine price and points to the build menu, which builds it', () => {
     const s = on(rich(), 'dorm'), room = treeOf('Dormitory').find(n => n.kind === 'room')!;
-    const [pb] = placeBuys(s, 'Dormitory');
-    expect(pb?.key).toBe(room.id);
-    const st = nodeState(s, s.base.buildings.Dormitory!, room);
-    expect(pb!.cost).toEqual(st.cost);
-    const c = buyOf(textChoices(s), 'Dormitory', room.id);
-    expect(c).toBeDefined(); // the text UI keeps the place buy on the card screen
-    const research = buyOf(choices(on(s, 'research', 'Dormitory')), 'Dormitory', room.id)!; // D-1192: its own upgrade screen
-    expect(c!.cmd).toEqual(research.cmd);
-    expect(c!.preview).toMatchObject({ gold: st.cost.gold, prestige: st.cost.prestige });
+    expect(placeBuys(s, 'Dormitory').some(n => n.key === room.id)).toBe(false);
+    expect(buyOf(textChoices(s), 'Dormitory', room.id)).toBeUndefined();
+    const st = nodeState(s, s.base.buildings.Dormitory!, room), c = buyOf(choices(on(s, 'base')), 'Dormitory', room.id)!;
+    expect(c.preview).toMatchObject({ gold: st.cost.gold, prestige: st.cost.prestige });
     const text = renderScreen(s, textChoices(s));
-    expect(text).toContain(`Buy another room: `);
-    expect(text).toContain(` · ${pb!.line}`);
-    expect(text).toContain(`[${c!.id}]`);
-    const rooms = s.base.buildings.Dormitory!.rooms.length, after = step(s, c!.cmd).state;
+    expect(text).toContain(`Next: build another Dormitory (+4 beds): `);
+    expect(text).toContain(`🪙 ${st.cost.gold}`);
+    expect(text).toContain(`do ${c.id})`);
+    const rooms = s.base.buildings.Dormitory!.rooms.length, after = step(on(s, 'base'), c.cmd).state;
     expect(after.base.buildings.Dormitory!.rooms.length).toBe(rooms + P.base.housing.beds); // D-1200: a slot of beds
   });
 

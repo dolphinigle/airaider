@@ -168,14 +168,14 @@ describe('D-1186: the AI is handed names, never writes them', () => {
 });
 
 describe('D-1186: epithets, flavor only and quiet', () => {
-  /** a starter's stars kept under 5, so the 5-star row stays out of a test about another row */
-  const no5 = (s: GameState): void => { for (const m of s.roster.mercs) for (const v of Object.values(m.skills)) if (v) v.star = Math.min(v.star, 4); };
+  /** a starter's skills kept under level 10 (D-1103 point 947: the skill row's level; was 5 stars), so that row stays out of a test about another row */
+  const no5 = (s: GameState): void => { for (const m of s.roster.mercs) for (const v of Object.values(m.skills)) if (v) v.level = Math.min(v.level, P.epithets.skillLevel - 1); };
   const healed = (s: GameState, id: string, n: number, week = 2): void => { for (let i = 0; i < n; i++) remember(s, { kind: 'healed', people: [{ id, role: 'who' }], about: { ref: 'cut', name: 'cut', star: 1 }, week }); };
 
   it('a feat earns its row word, said once as one report line, written in the chronicle; the reason is kept', () => {
     const s = newGame({ seed: 30 }), m = s.roster.mercs[0]!;
     no5(s);
-    s.week = 10; // past the first eight weeks, short of a year
+    s.week = 2 + P.epithets.minWeeks; // past the first weeks, short of a year
     healed(s, m.id, P.epithets.healed);
     const lines = epithetWeek(s);
     expect(lines).toHaveLength(1);
@@ -209,13 +209,35 @@ describe('D-1186: epithets, flavor only and quiet', () => {
   it('the rarest feat wins the week; a fourth unit waits when every word of its row is carried', () => {
     const s = newGame({ seed: 32 }), [a, b] = s.roster.mercs as [Merc, Merc];
     no5(s);
-    s.week = 10; // past the first eight weeks, short of a year
+    s.week = 2 + P.epithets.minWeeks; // past the first weeks, short of a year
     healed(s, a.id, P.epithets.healed);
     remember(s, { kind: 'joined', people: [{ id: b.id, role: 'who' }], about: { ref: 'pens', star: 2 } }); // won over: Rare
     epithetWeek(s);
     expect(b.epithet?.rarity).toBe(4);
     expect(a.epithet).toBeUndefined();
     expect(EPITHETS.every(r => r.rarity >= 2 && r.rarity <= 8)).toBe(true);
+  });
+
+  it('D-1103 point 947: a skill\'s word at level 10 of that skill, not at 5 stars; three Hard wins, not one', () => {
+    const s = newGame({ seed: 33 }), m = s.roster.mercs[0]!;
+    no5(s);
+    s.week = 2 + P.epithets.minWeeks;
+    m.skills.Melee = { ...(m.skills.Melee ?? { level: 1, xp: 0 }), star: 5, level: P.epithets.skillLevel - 1 } as typeof m.skills.Melee;
+    expect(epithetWeek(s)).toEqual([]); // 5 stars alone no longer names it
+    m.skills.Melee!.level = P.epithets.skillLevel;
+    epithetWeek(s);
+    expect(m.epithet?.word).toBe('the Wall');
+    expect(m.epithet?.why).toBe(`Melee reached level ${P.epithets.skillLevel}`);
+    const t = newGame({ seed: 34 }), u = t.roster.mercs[0]!;
+    no5(t);
+    t.week = 2 + P.epithets.minWeeks;
+    const hard = () => remember(t, { kind: 'quest_won', people: [{ id: u.id, role: 'who' }], about: { ref: 'q', name: 'Q', difficulty: 'hard' } });
+    hard(); hard();
+    epithetWeek(t);
+    expect(u.epithet).toBeUndefined();
+    hard();
+    epithetWeek(t);
+    expect(['the Bold', 'the Fearless', 'Giantkiller']).toContain(u.epithet?.word);
   });
 
   it('the AI hears an epithet only on a boss win, in the departure call', async () => {

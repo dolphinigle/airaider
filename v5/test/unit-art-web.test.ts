@@ -4,6 +4,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { choices, newGame, step } from '../src/engine';
 import type { ArtSet, Choice, Merc, UnitLook } from '../src/engine/types';
+import { artKey } from '../src/engine/roster';
 import { artBase, frameClass, isV3, mercFace, mercImg, mercPlay, sheetCm, shownCm } from '../src/web/look';
 import { mercSheetOf } from '../src/web/stage/assets';
 import { Actor, CANVAS_PPC, type Sheet } from '../src/web/stage/actor';
@@ -97,7 +98,7 @@ describe('D-1215: the redraw client', () => {
     // the engine takes it as new art waiting, and lists Keep new / Keep old on the card
     let g = step(step(s, { t: 'open', screen: 'roster' }).state, { t: 'open', screen: 'merc', id: m.id }).state; // the week opens on the hold (D-1199): the card through the roster
     g = step(g, cmd).state;
-    expect(choices(g).filter(c => c.cmd.t === 'artKeep').map(c => c.label)).toEqual(['Keep new art', 'Keep old art']);
+    expect(choices(g).filter(c => c.cmd.t === 'artKeep').map(c => c.label.replace(/: .*/, ''))).toEqual(['Keep new art', 'Keep old art']); // point 919: the label names the unit
   });
   it('a failed job stores nothing and says why in a toast', async () => {
     const sent: Choice[] = [], m = newGame({ seed: 4 }).roster.mercs[1]!;
@@ -117,13 +118,16 @@ describe('D-1215: the redraw client', () => {
     expect(sent).toEqual([]);
     expect(toasts()[0]).toMatch(/another game is open now/);
   });
-  it('D-1103 point 915: poses and sprites need the merc\'s own look; both parts send the kept art and look', async () => {
+  it('D-1103 point 915: poses and sprites on the merc\'s own look, or the shared set it shows (point 923); both parts send the kept art and look', async () => {
     const bodies: Record<string, unknown>[] = [], m = newGame({ seed: 4 }).roster.mercs[0]!;
     vi.stubGlobal('fetch', (url: string, init?: { body?: string }) => { if (init?.body) bodies.push(JSON.parse(init.body)); return reply({ error: 'stop here' }, false); });
     expect(canRedraw(m, 'look')).toBe(true);
-    expect(canRedraw(m, 'sprites')).toBe(false);
+    expect(canRedraw(m, 'sprites')).toBe(true); // the shared set's look
     await startRedraw(m, 1, () => {}, 'sprites');
-    expect(bodies).toEqual([]); // never started
+    expect(bodies[0]).toMatchObject({ part: 'sprites', set: `img/units/${artKey(m)}` });
+    expect(bodies[0]!.current).toBeUndefined();
+    expect(canRedraw({ ...m, traits: m.traits.filter(t => t.kind !== 'race') }, 'sprites')).toBe(false); // no art key: nothing to pose
+    bodies.length = 0;
     const own = { ...m, artSet: ART, look: { ...LOOK, spec: { poses: {} } } };
     expect(canRedraw(own, 'sprites')).toBe(true);
     await startRedraw(own, 1, () => {}, 'sprites');

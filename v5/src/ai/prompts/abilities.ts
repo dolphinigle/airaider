@@ -28,7 +28,8 @@ export function abilitiesPrompt(r: AbilitiesReq): AiPrompt {
     '',
     ...(!styled ? [] : [r.elements.length ? `style: the flavour of their magic, from: ${list(r.styles)}.` : `style: how they fight, from: ${list(r.styles)}.`]),
     ...(r.elements.length ? [`element: what their magic deals, from: ${list(r.elements)}.`] : []),
-    ...(!styled ? [] : [`weapon: ${WEAPON[r.skill] ?? 'the weapon they fight with, two to four words'}, fitting the style.`]),
+    // D-1103 point 939: an Animal companion's "weapon" is the animal (the art drew "wolf spirit fangs" as a blade in each hand)
+    ...(!styled ? [] : [`weapon: ${WEAPON[r.skill] ?? 'the weapon they fight with, two to four words'}, fitting the style.${r.styles.includes('Animal companion') ? ' With Animal companion, the animal itself, as "grey hunting wolf".' : ''}`]),
     'move: the move that fits them best:',
     ...r.deal.map(d => `- ${d.name}: ${d.text}`),
   ];

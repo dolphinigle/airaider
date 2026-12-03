@@ -8,7 +8,7 @@ import { choices, estimateQuest, newGame, P, step, moraleSources, weekPlan } fro
 import { JOBS } from '../src/engine/data';
 import {
   applyBaseCommand, canWork, workerWp, claimRungs, consumeNeeds, houseUnit, joinBlock, levelsLost, levelsLostAt, limitLines, makeBuilding, manpowerFits, manpowerLimit, manpowerUsed,
-  manpowerView, manpowerWarn, nextRung, nodeCost, nodeState, overLine, overWarning, pastCapText, rungAt, rungManpower, runHomeWork, syncOver, treeOf,
+  manpowerView, manpowerWarn, nextRung, nodeCost, nodeState, overLine, overWarning, rungAt, rungManpower, runHomeWork, syncOver, treeOf,
 } from '../src/engine/base';
 import { PIT, YARD, effLevel, newMerc, skillXpNeed, supportLevel, trainedLevel, workingLevel, xpBar } from '../src/engine/roster';
 import { resolveWeek } from '../src/engine/week';
@@ -269,16 +269,13 @@ describe('D-0840: over the limit, Morale (Terror) supports ceil(points over x ov
   });
 });
 
-describe('D-0809 point 3: past the top tier the rooms and cells go on, at the steep price', () => {
+describe('D-0809 point 3: past the top tier the rooms and cells go on, at the last price (D-1103 point 933)', () => {
   for (const name of ['Dormitory', QUARTERS] as const) {
-    it(`${name}: no max; the copy past the cap costs the rising price x ${P.base.extraRoomGrowth}, the next x ${P.base.extraRoomGrowth ** 2}; it can be bought`, () => {
-      const n = treeOf(name).find(x => x.kind === 'room')!, L = n.copyTiers!.length, step2 = 0; // one price a tier: no rise a copy
+    it(`${name}: no max; the copy past the cap costs the last price; it can be bought`, () => {
+      const n = treeOf(name).find(x => x.kind === 'room')!, L = n.copyTiers!.length, g = P.base.housing.gold;
       expect(n.max).toBeNull();
-      const rise = (k: number): number => 1 + step2 * k;
-      const w = (k: number): number => nodeCost(name, n, k).wp;
-      expect(w(L) / rise(L)).toBeCloseTo((w(L - 1) / rise(L - 1)) * P.base.extraRoomGrowth); // the first past the cap
-      expect(w(L + 1) / rise(L + 1)).toBeCloseTo((w(L - 1) / rise(L - 1)) * P.base.extraRoomGrowth ** 2);
-      // a top-tier building with every room of the ladder: the next is on sale (no "maxed"), and the screens say how much dearer
+      expect([nodeCost(name, n, L).gold, nodeCost(name, n, L + 1).gold]).toEqual([g[g.length - 1], g[g.length - 1]]);
+      // a top-tier building with every room of the ladder: the next is on sale (no "maxed")
       const s = game();
       s.base.buildings.Library = makeBuilding('Library');
       s.base.prestige.held = 1000; s.gold = 1e7;
@@ -289,7 +286,6 @@ describe('D-0809 point 3: past the top tier the rooms and cells go on, at the st
       while (b.rooms.length < top) b.rooms.push({ variant: 0, occupant: null });
       const st = nodeState(s, b, n);
       expect(st.blocked).toBeNull();
-      expect(pastCapText(s, name)).toMatch(new RegExp(`past the top tier's ${top} .* this one x${P.base.extraRoomGrowth} the usual price`));
       const ev: GameEvent[] = [];
       applyBaseCommand(s, { t: 'buy', building: name, node: 'room' }, ev);
       expect(ev.filter(e => e.t === 'error')).toEqual([]);

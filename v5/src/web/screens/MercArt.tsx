@@ -3,14 +3,15 @@
 // look the last kept redraw wrote, and the two redraw buttons (D-1103 point 915: Redraw look and splash, Redraw poses and sprites) with
 // their progress and the new art waiting beside the old (Keep new / Keep old). Only the redraw buttons call the AI (web/redraw.ts).
 
-import { useEffect, useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
 import { ARCHETYPES, LORE_MAX, NAME_MAX, archetypeName, artTable } from '../../engine/index';
-import { mercImg } from '../look';
+import { artBase, mercImg } from '../look';
 import { ChoiceBtn, Sprite, type Send } from '../ui';
-import { Chip, Gauge, IconBtn, tip } from '../kit';
+import { Chip, Gauge, IconBtn, portal, tip, useOverlay } from '../kit';
 import { SkillIcon } from '../SkillIcon';
 import { bindRedraw, canRedraw, startRedraw, useArtReady, useRedraw } from '../redraw';
+import { setBaseOf } from '../../unitart/input';
 
 type Field = 'name' | 'height' | 'archetype' | 'lore' | 'title';
 const traitOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind === kind)?.name ?? '';
@@ -109,25 +110,70 @@ export function LookLine({ m }: { m: Merc }) {
   );
 }
 
+/** Point 922: the pictures a redraw makes, as the compare view names them: the splash, then every sprite frame (the files' order). */
+const FRAMES: [string, string][] = [['idle', 'Idle'], ['idle-b', 'Idle 2'], ['walk', 'Walk'], ['walk-b', 'Walk 2'], ['work', 'Work'], ['work-b', 'Work 2'],
+  ['rest', 'Rest'], ['rest-b', 'Rest 2'], ['leisure', 'Leisure'], ['serious', 'Serious'], ['celebrate', 'Victory'], ['hurt', 'Hurt'], ['windup', 'Wind-up'], ['attack', 'Attack']];
+const LOOKS: [string, string][] = [['splash', 'Splash'], ...FRAMES];
+const pic = (m: Merc, f: string): string | null => { const b = artBase(m); return b ? `${b}-${f}.webp` : null; };
+const hideBroken = (e: React.SyntheticEvent<HTMLImageElement>): void => { e.currentTarget.style.visibility = 'hidden'; }; // older art lacks some frames
+
+/** Point 922, the designer: "also need to be able to preview / zoom on the new sprites before you decide to keep or not": one picture
+ *  large, the current beside the new; the tabs (or ← →) step through the splash and every frame. Esc, × or the backdrop close it. */
+function ArtZoom({ m, newM, at, setAt, onClose }: { m: Merc; newM: Merc; at: string; setAt: (f: string) => void; onClose: () => void }) {
+  const box = useRef<HTMLDivElement>(null);
+  useOverlay(true, onClose, box, true);
+  const i = Math.max(0, LOOKS.findIndex(x => x[0] === at)), label = LOOKS[i]![1];
+  useEffect(() => {
+    const k = (e: KeyboardEvent): void => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      e.preventDefault(); setAt(LOOKS[(i + (e.key === 'ArrowRight' ? 1 : LOOKS.length - 1)) % LOOKS.length]![0]);
+    };
+    window.addEventListener('keydown', k); return () => window.removeEventListener('keydown', k);
+  }, [i, setAt]);
+  return portal(
+    <div className="k-layer k-modal-layer sz-layer">
+      <div className="k-backdrop sz-backdrop" onClick={onClose} aria-hidden="true" />
+      <div ref={box} className="az" role="dialog" aria-modal="true" aria-label={`${m.name}: the new art beside the current`} tabIndex={-1} data-testid="art-zoom" data-frame={at}>
+        <button type="button" className="k-ibtn sm k-plain k-x sz-x" aria-label="Close" {...tip(['Close', 'Esc'], { named: true })} onClick={onClose}><span className="k-ic" aria-hidden="true">×</span></button>
+        <h3 className="az-title">{m.name}: {label} <small className="note">← → for the next</small></h3>
+        <div className={`az-pair${at === 'attack' ? ' wide' : ''}${at === 'splash' ? ' az-splash' : ''}`}>
+          <figure><img key={`o-${at}`} src={pic(m, at) ?? ''} alt={`${m.name}, current ${label}`} onError={hideBroken} /><figcaption>Now</figcaption></figure>
+          <figure><img key={`n-${at}`} src={pic(newM, at) ?? ''} alt={`${m.name}, new ${label}`} data-testid="art-zoom-new" onError={hideBroken} /><figcaption>New</figcaption></figure>
+        </div>
+        <div className="az-tabs" role="tablist">
+          {LOOKS.map(([f, l]) => <button key={f} type="button" role="tab" aria-selected={f === at} className={`btn small${f === at ? ' on' : ''}`} onClick={() => setAt(f)}>{l}</button>)}
+        </div>
+      </div>
+    </div>,
+  );
+}
+
 /**
  * The art column's own-look part: the unit's idle figure at its shown height (a height edit resizes it at once); for a merc (not a
  * thrall or captive, D-0911), the two redraw buttons with their progress; and new art waiting: the old and new splash side by side, the new figure
  * beside the old, the check line, Keep new / Keep old (the listed artKeep choices).
  */
 export function ArtPanel({ s, cs, send, m }: { s: GameState; cs: Choice[]; send: Send; m: Merc }) {
-  const job = useRedraw(m.id), ready = useArtReady(), can = !m.thrall && !m.captive, own = canRedraw(m, 'sprites');
+  const job = useRedraw(m.id), ready = useArtReady(), can = !m.thrall && !m.captive, pose = canRedraw(m, 'sprites'), keeps = (!!m.artSet && !!m.look?.spec) || !!setBaseOf(m); // point 927: the look part keeps the set's sprites too
   useEffect(() => bindRedraw(m.id, s.week, send));
   const nw = m.artNew, newM: Merc | undefined = nw ? { ...m, artSet: nw.art } : undefined;
-  const keepNew = cs.find(c => c.cmd.t === 'artKeep' && c.cmd.keep === 'new'), keepOld = cs.find(c => c.cmd.t === 'artKeep' && c.cmd.keep === 'old');
+  const [zoom, setZoom] = useState<string | null>(null);
+  const keepNew = cs.find(c => c.cmd.t === 'artKeep' && c.cmd.merc === m.id && c.cmd.keep === 'new'), keepOld = cs.find(c => c.cmd.t === 'artKeep' && c.cmd.merc === m.id && c.cmd.keep === 'old');
   if (!mercImg(m, 'idle') && !can) return null;
   return (
     <div className="mc-redraw" data-testid="art-panel">
       {nw && newM && <div className="mc-new" data-testid="art-new">
         <b>New art is ready</b>
         <div className="mc-pair">
-          <figure><img src={mercImg(m, 'splash')!} alt={`${m.name}, current splash`} /><figcaption>Now</figcaption></figure>
-          <figure><img src={mercImg(newM, 'splash')!} alt={`${m.name}, new splash`} data-testid="art-new-splash" /><figcaption>New</figcaption></figure>
+          <figure><button type="button" className="mc-zoomable" {...tip(['Current splash', 'click: see it large'])} onClick={() => setZoom('splash')}><img src={mercImg(m, 'splash')!} alt={`${m.name}, current splash`} /></button><figcaption>Now</figcaption></figure>
+          <figure><button type="button" className="mc-zoomable" {...tip(['New splash', 'click: see it large'])} onClick={() => setZoom('splash')}><img src={mercImg(newM, 'splash')!} alt={`${m.name}, new splash`} data-testid="art-new-splash" /></button><figcaption>New</figcaption></figure>
         </div>
+        <div className="mc-frames" data-testid="art-new-frames" aria-label="The new sprites">
+          {FRAMES.map(([f, l]) => <button key={f} type="button" className={`mc-frame${f === 'attack' ? ' wide' : ''}`} data-frame={f} {...tip([`New ${l}`, 'click: see it large, the current beside it'])} onClick={() => setZoom(f)}>
+            <img src={pic(newM, f) ?? ''} alt={`${m.name}, new ${l}`} onError={hideBroken} />
+          </button>)}
+        </div>
+        {zoom && <ArtZoom m={m} newM={newM} at={zoom} setAt={setZoom} onClose={() => setZoom(null)} />}
         {!nw.art.checks.ok && <p className="warnline small" data-testid="art-checks" {...tip(['What the checks found', ...nw.art.checks.flags])}>Some frames may be cut off; you can redraw again</p>}
         <span className="row">
           <ChoiceBtn c={keepNew} send={send} kind="small go">Keep new</ChoiceBtn>
@@ -147,15 +193,15 @@ export function ArtPanel({ s, cs, send, m }: { s: GameState; cs: Choice[]; send:
         : <div className="mc-job">
             <span className="row">
               <button type="button" className="btn small" data-testid="redraw-look" disabled={ready !== true}
-                {...tip(['Redraw look and splash', own ? 'a new look, outfit and colours: the splash and faces; the sprites stay' : 'a new look: the splash, faces and every sprite (the first redraw draws them all)', 'keeps who they are; you pick the old or the new after'])}
+                {...tip(['Redraw look and splash', keeps ? 'a new look, outfit and colours: the splash and faces; the sprites stay' : 'a new look: the splash, faces and every sprite', 'keeps who they are; you pick the old or the new after'])}
                 onClick={() => void startRedraw(m, s.week, send, 'look')}>🎨 Redraw look and splash</button>
-              <button type="button" className="btn small" data-testid="redraw-sprites" disabled={ready !== true || !own}
+              <button type="button" className="btn small" data-testid="redraw-sprites" disabled={ready !== true || !pose}
                 {...tip(['Redraw poses and sprites', 'new poses on the same look: the sprites are drawn again from the current splash, which stays', 'you pick the old or the new after'])}
                 onClick={() => void startRedraw(m, s.week, send, 'sprites')}>🏃 Redraw poses and sprites</button>
             </span>
             <small className="note">{ready === false ? 'Art drawing is off: no AI key or tools'
-              : own ? 'Look and splash: about 1 minute, about $0.02 · Poses and sprites: about 2 minutes, about $0.04'
-                : 'The first redraw draws the sprites too: about 2 minutes, about $0.06. Poses and sprites open after it.'}</small>
+              : keeps ? 'Look and splash: about 1 minute, about $0.02 · Poses and sprites: about 2 minutes, about $0.04'
+                : 'Look and splash draws the sprites too: about 2 minutes, about $0.06 · Poses and sprites: about 2 minutes, about $0.04'}</small>
           </div>)}
     </div>
   );

@@ -4291,7 +4291,7 @@
    ],
    "base": {
     "goods": [
-     "herbs"
+     "hides"
     ],
     "text": ""
    },
@@ -4299,9 +4299,9 @@
    "upgrades": [
     {
      "kind": "yield",
-     "name": "hides",
+     "name": "herbs",
      "tier": 1,
-     "good": "hides"
+     "good": "herbs"
     },
     {
      "kind": "yield",

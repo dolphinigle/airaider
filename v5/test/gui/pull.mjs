@@ -35,6 +35,8 @@ const load = async (file, wait) => {
   await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), readFileSync(join(DIR, file), 'utf8'));
   await page.reload();
   await click('button:has-text("Continue")');
+  await page.waitForSelector(`${wait}, [data-testid="paper"]`);
+  if (await page.locator('[data-testid="paper"]').count()) await click('.shead button:has-text("←")'); // a week opens on its paper (D-1103 point 919)
   await page.waitForSelector(wait);
 };
 const noScroll = async what => check(!(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1)), `no horizontal scroll: ${what}`);
@@ -108,7 +110,7 @@ await shot('merc-card');
 
 // ---- the Market: wares with chips and the pull button
 await load('pull-unknowns.json', '[data-testid="hold"]');
-await page.locator('.hroom[data-door="market"]').first().dispatchEvent('click'); await click('[data-testid="room-open"]'); // the hold: the room flies in; Open
+await page.locator('.hroom[data-door="market"]').first().dispatchEvent('click'); // the hold: a click opens the room (point 949)
 await page.waitForSelector('[data-testid="market-pull"]');
 check((await page.locator('[data-testid="ware-ticket"]').count()) > 0, 'the Market lists its Unknown wares as ticket cards');
 await shot('market');

@@ -13,7 +13,7 @@ import { ResourcePanel, TopBar, StartScreen, stepToasts } from './shell';
 import { ToastLayer } from './kit';
 import { Board } from './screens/Board';
 import { Hold, type HoldView } from './hold/Hold';
-import { beforeEndWeek } from './hold/life';
+import { markWeekEnd } from './hold/life';
 import { screenPath } from './screens/common';
 import { Run } from './screens/Run';
 import { Reward } from './screens/Reward';
@@ -173,21 +173,14 @@ export function App() {
     else sendNow(c);
   }, [sendNow, continueNow]);
   const closeAsk = useCallback(() => setAsking(null), []);
-  // D-1200: the hold's week-end beats (goods to the stock, Morale, level-ups) play first, then the week turns; a second confirm waits
-  const ending = useRef(false);
+  // D-1200's beats now play after the quest (D-1103 point 919): End week marks the state it leaves and the week turns at once; the
+  // hold shows the beats when the player is back on it
   const confirmEnd = useCallback(() => {
     const a = asking; setAsking(null);
-    if (!a || ending.current) return;
-    ending.current = true;
-    void beforeEndWeek().then(() => {
-      ending.current = false;
-      // a door opened while the beats played: back to the base first, then its End week as it stands now
-      const g = gameRef.current;
-      if (g && g.phase === 'plan' && g.screen.name !== 'base') for (const c of screenPath(g, 'base') ?? []) act(c.cmd);
-      const now = gameRef.current, end = now?.phase === 'plan' ? choices(now).find(c => c.cmd.t === 'endWeek') : undefined;
-      if (end) sendNow(end);
-    });
-  }, [asking, sendNow, act]);
+    if (!a) return;
+    if (gameRef.current) markWeekEnd(gameRef.current);
+    sendNow(a);
+  }, [asking, sendNow]);
 
   const closePull = useCallback(() => setPull(null), []);
   // D-0547: the week the event card was put away for (the shell's own state, not the save: a reload shows it again)

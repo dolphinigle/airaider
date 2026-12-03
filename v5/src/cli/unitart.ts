@@ -4,7 +4,7 @@
 
 import { step } from '../engine/index';
 import type { Command, GameState, Merc } from '../engine/types';
-import { artInput } from '../unitart/input';
+import { artInput, canPose, setBaseOf } from '../unitart/input';
 import type { RegenOpts, RegenPart, RegenResult } from '../../server/unitart';
 import type { ArtInput } from '../unitart/input';
 import { eventLine, renderScreen, textChoices } from './screen';
@@ -60,8 +60,8 @@ const PARTS = ['look', 'sprites'] as const;
 
 /**
  * `regen <unit> look|sprites`: redraw a merc's art (not a thrall's or a captive's: their art is fixed, D-0911), D-1103 point 915's two
- * buttons. look: a new look, splash and faces, the current sprites kept (a merc on shared art gets its sprites drawn too); sprites: new
- * poses and sprites on the current look and splash (needs a kept look). The steps print as they run; the new art then waits beside the
+ * buttons. look: a new look, splash and faces, the current sprites kept (a merc on shared art keeps the set's, point 927); sprites: new
+ * poses and sprites on the current look and splash (a kept look, or the shared set's, point 923). The steps print as they run; the new art then waits beside the
  * old (artDrawn, the week it was drawn) until `art <unit> new|old`. A failed run keeps nothing.
  */
 export async function regenCmd(s: GameState, args: string[], out: Out, tools: () => Promise<ArtTools> = liveArtTools): Promise<GameState> {
@@ -71,16 +71,16 @@ export async function regenCmd(s: GameState, args: string[], out: Out, tools: ()
   const ref = unitRef(s, m);
   if (!(PARTS as readonly string[]).includes(part)) { out(`! regen ${ref} look|sprites: look redraws the look, splash and faces (keeping the sprites); sprites redraws the poses and sprites (keeping the look and splash).`); return s; }
   if (m.artNew) { out(`! New art already waits for ${m.name}: \`art ${ref} new\` or \`art ${ref} old\` first.`); return s; }
-  const own = !!m.artSet && !!m.look?.spec;
-  if (part === 'sprites' && !own) { out(`! ${m.name} has no drawn look to pose yet: \`regen ${ref} look\` first (it draws the sprites too).`); return s; }
+  const keeps = (!!m.artSet && !!m.look?.spec) || !!setBaseOf(m), set = setBaseOf(m); // point 923: a merc on the shared set art poses the set's look
+  if (part === 'sprites' && !canPose(m)) { out(`! ${m.name} has no drawn look to pose yet: \`regen ${ref} look\` first (it keeps the sprites).`); return s; }
   const t = await tools();
   if (t.missing.length || !t.key) { out(`Art drawing is off: ${t.missing.join(', ') || 'no OpenAI key'}.`); return s; }
   out(part === 'sprites' ? `Redrawing ${m.name}'s poses and sprites (the look and splash stay): about 2 minutes, about $0.04`
-    : own ? `Redrawing ${m.name}'s look and splash (the sprites stay): about 1 minute, about $0.02`
-      : `Redrawing ${m.name}: a new look, splash and sprites (the first redraw draws them all): about 2 minutes, about $0.06`);
+    : keeps ? `Redrawing ${m.name}'s look and splash (the sprites stay): about 1 minute, about $0.02`
+      : `Redrawing ${m.name}: a new look, splash and sprites: about 2 minutes, about $0.06`);
   let r: RegenResult;
   try {
-    r = await t.regenerate(artInput(m), { key: t.key, part: part as RegenPart, ...(m.artSet ? { current: { art: m.artSet, ...(m.look ? { look: m.look } : {}) } } : {}),
+    r = await t.regenerate(artInput(m), { key: t.key, part: part as RegenPart, ...(m.artSet ? { current: { art: m.artSet, ...(m.look ? { look: m.look } : {}) } } : {}), ...(set ? { set } : {}),
       onStep: (n, of, label) => out(`[${n}/${of}] ${label}`) });
   } catch (e) {
     out(`! The redraw failed: ${(e instanceof Error ? e.message : String(e)).replace(/[.\s]+$/, '')}. Nothing was kept; you can try again.`);

@@ -4,6 +4,7 @@
 
 import type { Deal } from './deal';
 import type { ArtInput } from './input';
+import { aiSkill } from '../ai/prompts/common';
 
 /** P3's call: gpt-6-luna, reasoning medium, JSON mode (single-shot: an invalid answer ends the run). */
 export const WRITE_CALL = { model: 'gpt-6-luna', reasoning_effort: 'medium', response_format: { type: 'json_object' } } as const;
@@ -44,27 +45,32 @@ function furLine(m: ArtInput): string | null {
   return null;
 }
 
-interface Parts { he: string; his: string; weapon?: string; noun: string; bodyWeapon: boolean; facts: string[]; dealt: string[] }
+interface Parts { he: string; his: string; weapon?: string; noun: string; bodyWeapon: boolean; companion: boolean; facts: string[]; dealt: string[] }
 function parts(m: ArtInput): Parts {
-  const g = m.gender, [he, his] = g === 'man' ? ['he', 'his'] : ['she', 'her'];
+  const g = m.gender, [he, his, him] = g === 'man' ? ['he', 'his', 'him'] : ['she', 'her', 'her'];
   const weapon = m.battle.length ? m.weapon : undefined, style = m.styles[0] ?? '';
-  const fight = weapon ? `${m.battle.join(', ')}; style ${style}; game weapon "${weapon}"` : `no combat skill: ${he} fights with ${his} ${m.workSkills[0]} skill and its tool`;
+  // D-1103 point 939: an Animal companion's skin is the creature that fights beside them, never a weapon in the hands
+  const companion = !!weapon && style === 'Animal companion';
+  const fight = !weapon ? `no combat skill: ${he} fights with ${his} ${aiSkill(m.workSkills[0]!)} skill and its tool`
+    : companion ? `${m.battle.join(', ')}; style Animal companion; game companion "${weapon}": the animal or spirit creature this names, fighting beside ${him}`
+      : `${m.battle.join(', ')}; style ${style}; game weapon "${weapon}"`;
   const facts = [
     `Name: ${m.name}. ${capitalize(art(RACE_WORD[m.race] ?? m.race))} ${g}, once ${art(m.background.toLowerCase())}.`,
     `Traits: ${m.traits.join(', ')}.`,
     `Archetypes: ${m.archetypes.join(', ')} (persona "${m.persona}").`,
     `Lore: ${m.bio}` + (m.lore ? ` ${m.lore}` : ''),
-    `Fights with: ${fight}.` + (weapon ? ' Where the lore names another weapon, the game weapon is the one drawn.' : ''),
-    `Work skills: ${m.workSkills.join(', ')}.`,
+    `Fights with: ${fight}.` + (companion ? ` The companion is drawn as a creature at ${his} side in every pose, never as a weapon in ${his} hands.`
+      : weapon ? ' Where the lore names another weapon, the game weapon is the one drawn.' : ''),
+    `Work skills: ${m.workSkills.map(aiSkill).join(', ')}.`,
   ];
   const fl = furLine(m);
   const dealt = [
     `Body type for the art: ${BODY_GLOSS[m.body] ?? m.body}. Height: ${m.heightCm} cm.` + (fl ? ` Species look: ${fl}.` : ''),
-    `Work trade: ${m.job} (the work pose is this trade's job).`,
+    `Work trade: ${aiSkill(m.job)} (the work pose is this trade's job).`,
   ];
   const bodyWeapon = style === 'Natural weapons' || style === 'Unarmed';
-  const noun = bodyWeapon ? `${his} ${weapon}` : weapon ? `the ${weapon}` : `${his} tool`;
-  return { he, his, ...(weapon ? { weapon } : {}), noun, bodyWeapon, facts, dealt };
+  const noun = companion ? 'the companion' : bodyWeapon ? `${his} ${weapon}` : weapon ? `the ${weapon}` : `${his} tool`;
+  return { he, his, ...(weapon ? { weapon } : {}), noun, bodyWeapon, companion, facts, dealt };
 }
 
 /** The pose ideas of the given slots (and moods), numbered. */
@@ -81,17 +87,21 @@ function poseIdeas(d: Deal, slots: readonly string[]): string[] {
 
 /** The pose rules; `full` adds the splash and faces rules (the look write), else the sheet's poses only (the pose write). */
 function poseRules(m: ArtInput, p: Parts, full: boolean): string[] {
-  const { he, his, weapon, noun, bodyWeapon } = p;
+  const { he, his, weapon, noun, bodyWeapon, companion } = p;
   const hurt = m.gender === 'man'
     ? 'his top bursts open on the chest' + (m.fur === 'furry' ? ' (fur under it)' : m.fur === 'scales' ? ' (scales under it)' : '') + ' (if he is bare-chested, his straps and cords tear instead), tears on sleeves and trouser legs; the lower garment stays on and whole'
     : 'tears on her sleeves, outer layer (coat, cloak, sash) and stockings or trouser legs below the knee; her top and skirt stay whole';
-  const place = bodyWeapon
+  const place = companion
+    ? `Name the companion and its place in every pose: at ${his} side, at the boots, on the shoulder or leaping out; it moves on its own and is never held in ${his} hands.`
+    : bodyWeapon
     ? `Show ${noun} in every pose, bared, curled or flexed: they are part of ${his} body.`
     : `Name ${noun} and its place in every pose: in hand, at the hip, slung on the back, or leaning upright against the body.` + (weapon ? '' : ` ${capitalize(his)} tool is both ${his} weapon and ${his} work tool.`);
   const narrow = 'Every other box except the attack is narrow, taller than wide: long weapons stand upright close to the body, and hands, weapons and effects stay at head height or lower.';
   return [
     `Each pose line is 15 to 30 words and says the stance with the feet, where each hand is, where ${noun} ${bodyWeapon ? 'are' : 'is'}, and the look on the face.`,
-    `The ideas say "the weapon" or "the focus" for whatever is carried: write ${noun} there, and leave out any part of an idea that does not fit ${bodyWeapon ? 'them' : 'it'}.`,
+    companion
+      ? `The ideas say "the weapon" or "the focus" for anything ${he} carries: leave out any part of an idea that does not fit.`
+      : `The ideas say "the weapon" or "the focus" for whatever is carried: write ${noun} there, and leave out any part of an idea that does not fit ${bodyWeapon ? 'them' : 'it'}.`,
     `The figure faces right; blows come from the right. ${capitalize(he)} is alone in every box; a companion (an animal or spirit that moves on its own) appears only if the gear names one.`,
     full ? `The splash is its own big panel. ${narrow}` : narrow.replace('Every other box', 'Every box'),
     place,
@@ -115,7 +125,7 @@ const poseShape = (slots: readonly string[]): string[] => [...slots.filter(k => 
 
 /** The writer's user message (SYSTEM is the system message). */
 export function renderWrite(m: ArtInput, d: Deal): { system: string; user: string } {
-  const g = m.gender, s = d.suggest, p = parts(m), { he, his, weapon, bodyWeapon } = p;
+  const g = m.gender, s = d.suggest, p = parts(m), { he, his, weapon, bodyWeapon, companion } = p;
   const dealt = [...p.dealt];
   if (PEOPLE[m.race]) dealt.push(`People: the "face" field opens with one of ${PEOPLE[m.race]}, followed by a colon, and names the skin colour; the "body" field names the skin colour too.`);
   if (g === 'man' && m.bulge) dealt.push('Lower garment: fitted trousers, breeches or a loincloth with nothing hanging over the front.');
@@ -124,12 +134,14 @@ export function renderWrite(m: ArtInput, d: Deal): { system: string; user: strin
     'clothes (the outfit, top to boots):', ...s.clothes.map((x, i) => `  ${i + 1}. ${x.line}`),
     'colours (choose three, main colour first; add your own "name #hex" where it fits better):', '  ' + s.colours.map((c, i) => `${i + 1}. ${c.name} ${c.hex}`).join('; '),
   ];
-  const gw = weapon
+  const gw = companion
+    ? `the full line of what ${he} carries and ${his} companion, the creature "${weapon}" names, at ${his} side: pick a suggestion when its companion fits, else write your own with this companion`
+    : weapon
     ? `the full line of what ${he} carries, built around ${his} game weapon "${weapon}": pick a suggestion when it fits that weapon, else write your own around it`
-    : `the ${m.workSkills[0]!.toLowerCase()} tool ${he} carries, since ${he} has no weapon`;
+    : `the ${aiSkill(m.workSkills[0]!).toLowerCase()} tool ${he} carries, since ${he} has no weapon`;
   sug.push(`gear (${gw}):`, ...s.gear.map((x, i) => `  ${i + 1}. ${x.line}`));
   const pz = poseIdeas(d, [...SLOTS, ...MOODS.map(x => `face-${x}`)]);
-  const carried = !weapon ? `["<the noun of ${his} tool, e.g. pickaxe>"]` : bodyWeapon ? '[]' : '["<the noun of the weapon carried in every pose, e.g. staff>"]';
+  const carried = !weapon ? `["<the noun of ${his} tool, e.g. pickaxe>"]` : companion ? '["<the noun of the companion creature, named in every pose, e.g. wolf>"]' : bodyWeapon ? '[]' : '["<the noun of the weapon carried in every pose, e.g. staff>"]';
   const shape = ['{',
     ' "look": <number> or "<your own: a family label, a colon, one line about them, 10-25 words>",',
     ' "clothes": <number> or "<your own outfit, top to boots, 25-45 words>",',

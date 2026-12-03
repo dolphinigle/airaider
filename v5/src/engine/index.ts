@@ -8,7 +8,7 @@ import { clone, cmdKey, err } from './util';
 import { applyWeekCommand, settle, weekChoices } from './week';
 import { applyBaseCommand, baseChoices, hasEff, houseUnit, isHousing, newBase, recountPrestige, syncOver, syncWorn } from './base';
 import { applyRosterCommand, newRoster, rosterChoices, starters } from './roster';
-import { applyQuestCommand, makeBoard, newQuestState, questChoices } from './quest';
+import { applyQuestCommand, latchSquad, makeBoard, newQuestState, questChoices } from './quest';
 import { BROKER, OFFICE, applyContractsCommand, brokerChoices, contractsChoices, dealBoard, dealBroker, newContracts } from './contracts';
 import { applyAiText, pruneAi, recruitRequest } from './text';
 import { applyInventoryCommand, inventoryChoices, newInventory } from './inventory';
@@ -57,6 +57,7 @@ export {
   attackOf, bestSkill, improvisedAttack, improvisedClass, styleOf, styleText, ticketValue, topSkill, trainedLevel, baseLevel, lessonWeeks, skillCap, skillCapWhy, skillXpToReach, unitSummary, wage, ticketFrom, workingLevel, xpBar, skillBar, xpBoostText, skillXpBoost, skillHeadroom, skillLevelCap, boostAt, supportLevel, supported, moraleNeed, overLost,
 } from './roster';
 export { LESSON_BUILDINGS, TRAINING, activeLessons, capNote, isTrainer, learnable, lessonFor, lessonLine, lessonNote, lessonScreen, lessonStatus, lessonsFor, lessonsOf, paceRule, studentsOf, teachable, trainerAt, trainerOutput, trainerPlaces, trainerPlacesLocked, trainersOf, traineeOf, weeksText } from './base';
+export { bedWord } from './base'; // D-1103 point 936: the build menu's "Another Dormitory (+4 beds)"
 export type { LessonStatus } from './base';
 export type { StarUpRow } from './roster';
 export type { RelicFor } from './roster/relics'; // D-1179: the Relic menu's read of a relic on a unit
@@ -73,7 +74,7 @@ export { CAPTIVE_MARKET, KIN_NODE, SHARP_NODE, EXACT_NODE, KIN_NODES } from './b
 export { RELIQUARY, TYPE_NOTICE, SKILL_NOTICE, canHoldRelic, holderOf, relicChoices, relicHolders, relicMenuOpen, relicMorale, relicOf, relicsInUse, relicWorks, takeOffPreview, thrallRelicsOpen, worksFrom } from './base'; // D-1179
 export { MARKET, STALL_FAMILIES, STALL_NODE, STALL_START, buyGoods, buyTopUp, stallTopUp, topUpGoodsText, type StallTopUp, type TopUpGood, buyWhy, familyGoods, familyOpen, goodFamily, onStall, stallCost, stallFamilies, stallFree, stallGoods, stallLabel, stallSelling, stallUnit, type StallFamilyView } from './base'; // D-1138
 export type { Rung, RungView } from './base';
-export { TORTURE, controlNow, controlShare, controlView, controlWarning, defianceOf, defianceSum, weekControlShare, joinBlock, limitLines, levelsLost, levelsLostAt, manpowerFits, manpowerOver, manpowerWarn, overLine, overWarning, pastCapText, syncOver, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, nextManpower, nextManpowerText, type ManpowerNext } from './base'; // D-0813, D-0815, D-0812 point 3
+export { TORTURE, controlNow, controlShare, controlView, controlWarning, defianceOf, defianceSum, weekControlShare, joinBlock, limitLines, levelsLost, levelsLostAt, manpowerFits, manpowerOver, manpowerWarn, overLine, overWarning, syncOver, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, nextManpower, nextManpowerText, type ManpowerNext } from './base'; // D-0813, D-0815, D-0812 point 3
 export type { ControlView, ManKind, ManpowerView } from './base';
 export type { JobWho, AccessView } from './base';
 export { OPEN_SLOT, canOpen, cellKey, firstSlotFor, floorName, frontier, holdOrder, moveWhy, openPrice, parseCell, placeWhy, slotOf, span, stairClamp, walkSpan, type Cell } from './base'; // D-1200: the hold
@@ -103,7 +104,7 @@ export { assignAdd, assignEffect, buildingKey, tileView, tileWaste, tileWastes, 
 export type { AssignEffect, TileCell, TileGood, TilePick, TileView, BuildingKey, BuildingKind, CostItem, LevelGate, LevelSummary, LevelUpPreview, MoraleBreakdown, MoraleBreakdownRow, MoraleParts, MoraleRow, MoraleSources, NeedScore, PrestigeBar, PrestigeRung, LadderRow, LadderView, GoodsBreakdown, GoodsCard } from './week/views';
 // research-screen.md (week/research.ts): the build menu's and each building's upgrade screen's view models (D-1192: trees, the build menu, buy previews, upkeep)
 export {
-  LANES, LANE_BUILDINGS, SECTORS, sectorOf, buildingTree, buildBuy, buildMenu, cardLine, jobLine, treeJob, everyNode, gaugeScale, goalsOf, keyInfo, keyValue, laneOf, namesOf, previewBuy, buyPreviewText, workChange,
+  LANES, LANE_BUILDINGS, SECTORS, sectorOf, buildingTree, buildBuy, roomBuy, buildMenu, cardLine, jobLine, treeJob, everyNode, gaugeScale, goalsOf, keyInfo, keyValue, laneOf, namesOf, previewBuy, buyPreviewText, workChange,
   autoNode, sourceOf, stepName, treeNodes, upkeep, upkeepState, placeBuys,
 } from './week/research';
 export type { Branch, BuildCard, BuildSector, BuyPreview, Goal, KeyInfo, KeyKind, Lane, NodeTopUp, REffect, RNode, RRow, RState, RTree, UpkeepRow } from './week/research';
@@ -207,6 +208,7 @@ export function step(input: GameState, cmd: Command, listed?: Choice[]): StepRes
   settle(s, ev);
   syncWorn(s);
   syncOver(s);
+  latchSquad(s); // D-1103 point 925: the easy squad's switch to 2 stays on once the manpower in use has reached its line
   relationsStep(input, s, ev); // D-1123: newcomers roll kin and take their first standings; a unit gone gives its leaving moodlets
   chronicleStep(input, s, ev); // D-1121: the step's memories, from its events and what changed on the units
   pruneAi(s);

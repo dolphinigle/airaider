@@ -108,7 +108,10 @@ export function fallbackLine(slot: string, deal: Deal, kit: string[]): string | 
   let a = deal.poses[slot]?.[0]?.line ?? '';
   if (slot === 'hurt') a = a.split(';')[0]!; // the idea ends with both genders' tears; the sheet prompt says this merc's own
   const noun = kit[0];
-  if (noun) {
+  if (noun && deal.kit === 'companion') { // D-1103 point 939: the noun is the companion creature, at the boots, never in hand
+    a = a.replace(/\bthe companion\b/g, `the ${noun}`);
+    if (!a.includes(noun)) a = a.includes('. A:') ? a.replace('. A:', `, the ${noun} at the boots. A:`) : `${a}, the ${noun} at the boots`;
+  } else if (noun) {
     a = a.replace(/\bthe (weapon|focus|tool|throwing weapon)\b/g, `the ${noun}`);
     if (!a.includes(noun)) a = a.includes('. A:') ? a.replace('. A:', `, the ${noun} slung on the back. A:`) : `${a}, the ${noun} at the hip`;
   }

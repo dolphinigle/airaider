@@ -25,6 +25,7 @@ import { relicPrompt } from './prompts/relic';
 import { themePrompt } from './prompts/theme';
 import { reportPrompt } from './prompts/report';
 import { momentPrompt } from './prompts/moment';
+import { aiFacing, fromAi } from './prompts/common';
 
 export type { AiCallRecord, AiOptions, AiPrompt, AiReply, Transport, Provider } from './types';
 export { PROVIDERS, DEFAULT_PROVIDER, isProvider } from './providers';
@@ -58,8 +59,9 @@ export function callGroups(reqs: readonly AiRequest[]): AiRequest[][] {
 }
 
 type Of<K extends AiRequest['kind']> = Extract<AiRequest, { kind: K }>;
-/** the rendered prompt for a group of requests (callGroups), or for one request alone */
-export function promptFor(reqs: AiRequest | readonly AiRequest[]): AiPrompt {
+/** the rendered prompt for a group of requests (callGroups), or for one request alone; skill names as the model reads them (aiFacing) */
+export const promptFor = (reqs: AiRequest | readonly AiRequest[]): AiPrompt => aiFacing(built(reqs));
+function built(reqs: AiRequest | readonly AiRequest[]): AiPrompt {
   const g: readonly AiRequest[] = Array.isArray(reqs) ? reqs : [reqs as AiRequest], req = g[0]!;
   switch (req.kind) {
     case 'quest': return boardPrompt(g as Of<'quest'>[]);
@@ -99,7 +101,7 @@ export async function aiCommands(reqs: readonly AiRequest[], opts: AiOptions): P
     if (reply.listUsd != null) rec.listUsd = reply.listUsd;
     const parsed: unknown = JSON.parse(reply.text);
     if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) throw new Error('not a JSON object');
-    outs = splitOut(reqs, parsed as Out);
+    outs = splitOut(reqs, fromAi(parsed, prompt.schema) as Out); // an AI skill name picked back to the engine's (aiFacing)
     const rejected = reqs.flatMap((r, i) => { const o = outs[i]; return (o ? auditAi(r, o) : ['(missing)']).map(f => (many ? `${r.id}.${f}` : f)); });
     rec.status = rejected.length ? 'partial' : 'ok';
     if (rejected.length) rec.rejected = rejected;
