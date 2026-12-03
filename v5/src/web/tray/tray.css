@@ -42,13 +42,13 @@
 /* the first name inside the photo, along its bottom edge: white with a black outline over a thin dark fade (reads on any photo) */
 .tc-name { position: absolute; left: 2px; right: 2px; bottom: 2px; padding: 6px 2px 1px; border-radius: 0 0 2px 2px; box-sizing: border-box; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
   text-align: center; font: 700 var(--t-xs)/1.1 var(--body); color: #fff; pointer-events: none;
-  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000, 0 0 3px #000;
+  text-shadow: var(--outline);
   background: linear-gradient(to top, rgb(0 0 0 / .55), rgb(0 0 0 / 0)); }
 .tcard.away .tc-name { color: var(--dark-muted); }
 /* the value the panel is sorted by (power, level, place), inside the photo's top edge, in the name's white-on-black-outline */
 .tc-key { position: absolute; left: 2px; right: 2px; top: 2px; padding: 1px 2px 6px; border-radius: 2px 2px 0 0; box-sizing: border-box; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
   text-align: left; font: 700 var(--t-xs)/1.1 var(--body); color: #fff; pointer-events: none;
-  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000, 0 0 3px #000;
+  text-shadow: var(--outline);
   background: linear-gradient(to bottom, rgb(0 0 0 / .55), rgb(0 0 0 / 0)); }
 .tc-key:empty { display: none; }
 .tc-key { right: auto; max-width: calc(100% - 2.3em); } /* the level sits at the top right */
@@ -56,7 +56,7 @@
 .tc-lv.at { color: #ffd76a; } /* at the level its Morale supports: it cannot level until Morale rises */
 /* the level, always at the photo's top right */
 .tc-lv { position: absolute; right: 3px; top: 2px; font: 800 var(--t-sm)/1.1 var(--body); color: #fff; pointer-events: none;
-  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000, 0 0 3px #000; }
+  text-shadow: var(--outline); }
 .tc-key.idle { color: #ffd76a; }
 
 /* the week's warning chips and End week, in the top bar (shell.tsx TopBar `week`) */

@@ -186,7 +186,7 @@ button { font: inherit; color: inherit; }
 .bolt.physical { --c: #d9c7a4; height: 4px; border-radius: 2px; } .bolt.fire { --c: #ff8a2a; } .bolt.frost { --c: #8fdcff; }
 .bolt.lightning { --c: #fff35a; } .bolt.chaos { --c: #b25bff; } .bolt.holy { --c: #ffe08a; }
 @keyframes fly { to { left: var(--x1); } }
-.dmg { position: absolute; top: 42%; left: 50%; transform: translateX(-50%); font: 800 1.25rem var(--body); color: #fff; text-shadow: 0 2px 0 #000, 0 0 6px #000; pointer-events: none; animation: rise .9s ease-out forwards; white-space: nowrap; z-index: 3; }
+.dmg { position: absolute; top: 42%; left: 50%; transform: translateX(-50%); font: 800 1.25rem var(--body); color: #fff; text-shadow: var(--outline); pointer-events: none; animation: rise .9s ease-out forwards; white-space: nowrap; z-index: 3; }
 .dmg.bad { color: #ff8a80; } .dmg.heal { color: #8ff0b0; } .dmg.good { color: #ffd76a; } .dmg.miss { color: #d8e6f3; font-size: 1rem; }
 .dmg.crit { font-size: 1.6rem; color: #ffcf40; }
 .dmg.center { top: 35%; left: 50%; font-size: 1.1rem; }

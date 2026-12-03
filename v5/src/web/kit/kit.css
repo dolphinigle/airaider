@@ -336,7 +336,7 @@ body:has(.trayp) .k-toasts { right: calc(max(0px, (100vw - 1600px) / 2) + var(--
 /* a worker's face in its Job place: level / Morale's level at the top left, the Job skill's level / its star's cap along the bottom;
    white with a black outline over a thin dark fade (reads on any photo), amber at the cap */
 .k-pc-wl, .k-pc-ws { position: absolute; left: 0; box-sizing: border-box; overflow: hidden; white-space: nowrap; pointer-events: none;
-  font: 700 var(--t-xs)/1.1 var(--body); color: #fff; text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000, 0 0 3px #000; }
+  font: 700 var(--t-xs)/1.1 var(--body); color: #fff; text-shadow: var(--outline); }
 .k-pc-wl { top: 0; padding: 1px 3px 5px; border-radius: inherit; background: linear-gradient(to bottom, rgb(0 0 0 / .5), rgb(0 0 0 / 0)); }
 .k-pc-ws { right: 0; bottom: 0; padding: 5px 3px 1px; text-align: center; text-overflow: ellipsis; border-radius: 0 0 2px 2px; background: linear-gradient(to top, rgb(0 0 0 / .6), rgb(0 0 0 / 0)); }
 .k-pc-wl.at, .k-pc-ws.at { color: #ffd76a; }

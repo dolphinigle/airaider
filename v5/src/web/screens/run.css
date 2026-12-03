@@ -38,7 +38,7 @@
 .qp-inj { font: 600 var(--t-xs)/1 var(--body); color: var(--hp-foe-l); }
 .qp-dealt { position: relative; height: 12px; border-radius: 3px; background: var(--dark-track); overflow: hidden; }
 .qp-dealt i { position: absolute; inset: 0 auto 0 0; background: linear-gradient(90deg, #b8862c, var(--gold-l)); transition: width .3s; }
-.qp-dealt b { position: absolute; right: 4px; top: 50%; transform: translateY(-50%); font: 700 10px/1 var(--mono); color: #fff; text-shadow: 0 1px 2px #000; }
+.qp-dealt b { position: absolute; right: 4px; top: 50%; transform: translateY(-50%); font: 700 10px/1 var(--mono); color: #fff; text-shadow: var(--outline); }
 .qp-kills { position: absolute; }
 .qp-merc { position: relative; }
 .qp-merc .qp-kills { right: 8px; top: 6px; font: 700 var(--t-xs)/1 var(--mono); color: var(--dark-ink); }
@@ -64,11 +64,11 @@
 .qp-cskill img { width: 22px; height: 22px; }
 .qp-meter { grid-column: 1 / -1; position: relative; height: 24px; border-radius: 6px; background: #6a2a24; border: 1px solid #000; }
 .qp-pass { position: absolute; inset: 0 auto 0 0; border-radius: 5px 0 0 5px; background: linear-gradient(#3f8f5c, #2e764d); }
-.qp-pct { position: absolute; left: 8px; top: 50%; transform: translateY(-50%); font: 700 13px/1 var(--mono); color: #fff; text-shadow: 0 1px 2px #000; }
+.qp-pct { position: absolute; left: 8px; top: 50%; transform: translateY(-50%); font: 700 13px/1 var(--mono); color: #fff; text-shadow: var(--outline); }
 .qp-needle { position: absolute; top: -7px; bottom: -7px; width: 4px; margin-left: -2px; border-radius: 2px; background: #fff; box-shadow: 0 0 6px #fff, 0 0 2px #000; left: 0; opacity: 0; }
 .qp-needle.go { opacity: 1; animation: qp-sweep calc(1150ms / var(--spd, 1)) cubic-bezier(.25,.1,.25,1) forwards; }
 @keyframes qp-sweep { 0% { left: 0%; } 35% { left: 100%; } 70% { left: 15%; } 100% { left: var(--land); } }
-.qp-res { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); font: 800 15px/1 var(--display); letter-spacing: .06em; text-shadow: 0 1px 2px #000; }
+.qp-res { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); font: 800 15px/1 var(--display); letter-spacing: .06em; text-shadow: var(--outline); }
 .qp-res.ok { color: var(--hp-l); } .qp-res.no { color: var(--hp-foe-l); }
 .qp-stake { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: var(--t-sm); }
 .qp-stake > span:first-child { font: 600 11px/1 var(--display); letter-spacing: .1em; text-transform: uppercase; color: var(--dark-muted); }
@@ -81,7 +81,7 @@
 @keyframes qp-rise { from { transform: translateY(40px) scale(.92); opacity: 0; } }
 .qp-btext { display: grid; gap: 10px; max-width: 40vw; }
 .qp-bkind { font: 700 var(--t-sm)/1 var(--display); letter-spacing: .16em; text-transform: uppercase; color: var(--hp-foe-l); }
-.qp-btext h2 { margin: 0; font: 800 clamp(32px, 5vw, 64px)/1 var(--display); color: #fff; text-shadow: 0 0 20px rgba(255,80,60,.7); }
+.qp-btext h2 { margin: 0; font: 800 clamp(32px, 5vw, 64px)/1 var(--display); color: #fff; text-shadow: var(--outline); }
 .qp-bab { margin: 0; font-size: var(--t-lg); color: var(--dark-ink); }
 .qp-btext ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
 .qp-btext li { display: grid; gap: 1px; }
@@ -94,19 +94,19 @@
   animation: qp-cut var(--cd, 720ms) cubic-bezier(.2,.9,.2,1) forwards; }
 .qp-cutin img { height: 130%; align-self: flex-end; filter: drop-shadow(0 0 12px var(--gold-l)); }
 .qp-ct { display: grid; gap: 2px; }
-.qp-ct b { font: 800 clamp(22px, 3.6vw, 44px)/1 var(--display); color: #fff; letter-spacing: .04em; text-shadow: 0 0 12px var(--gold-l); }
+.qp-ct b { font: 800 clamp(22px, 3.6vw, 44px)/1 var(--display); color: #fff; letter-spacing: .04em; text-shadow: var(--outline); }
 .qp-ct small { font: 700 clamp(11px, 1.3vw, 15px)/1.2 var(--body); color: var(--gold-l); letter-spacing: .08em; text-transform: uppercase; }
 @keyframes qp-cut { 0% { opacity: 0; transform: translateX(-24%); } 17% { opacity: 1; transform: translateX(0); } 83% { opacity: 1; transform: translateX(2%); } 100% { opacity: 0; transform: translateX(18%); } }
 
 /* the click before a fight or a claim; the end banner; paused */
 .qp-gate { position: absolute; left: 50%; top: 46%; transform: translate(-50%, -50%); z-index: 6; font-size: var(--t-xl); padding: 12px 28px; box-shadow: 0 0 0 3px var(--gold-l), 0 10px 30px #000a; }
-.qp-banner { position: absolute; left: 50%; top: 36%; transform: translateX(-50%); z-index: 3; font: 800 clamp(28px, 4vw, 52px)/1 var(--display); color: #fff; text-shadow: 0 0 18px var(--gold-l), 0 2px 4px #000; pointer-events: none; animation: qp-fade .4s ease; }
+.qp-banner { position: absolute; left: 50%; top: 36%; transform: translateX(-50%); z-index: 3; font: 800 clamp(28px, 4vw, 52px)/1 var(--display); color: #fff; text-shadow: var(--outline); pointer-events: none; animation: qp-fade .4s ease; }
 .qp-paused { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 6; font: 800 var(--t-2xl)/1 var(--display); color: #fff; background: rgba(0,0,0,.6); padding: 10px 24px; border-radius: var(--r-lg); pointer-events: none; }
 .qp.paused .qp-check, .qp.paused .qp-needle, .qp.paused .qp-cutin { animation-play-state: paused; }
 
 /* the overlay layer: pops, flights, the loot show (fixed, viewport px) */
 .qp-fx { position: fixed; inset: 0; z-index: 8; pointer-events: none; }
-.qp-pop { position: fixed; transform: translate(-50%, 0); font: 800 20px/1 var(--display); color: #fff; text-shadow: 0 0 3px #000, 0 2px 3px #000; white-space: nowrap; }
+.qp-pop { position: fixed; transform: translate(-50%, 0); font: 800 20px/1 var(--display); color: #fff; text-shadow: var(--outline); white-space: nowrap; }
 .qp-pop.heal { color: var(--hp-l); } .qp-pop.bad { color: var(--hp-foe-l); font-size: 17px; } .qp-pop.ward { color: #9fd0ff; }
 .qp-pop.word { font: 800 15px/1 var(--mono); letter-spacing: .06em; color: #ffe8a3; background: rgba(10,12,18,.82); border: 1px solid #ffe8a3; border-radius: var(--r-pill); padding: 3px 9px; }
 /* D-1119: a battle item taking effect: icon and name over the carrier, bigger than a number */
@@ -114,7 +114,7 @@
   background: rgba(14,20,14,.88); border: 2px solid #ffe08a; box-shadow: 0 0 18px rgba(255,224,138,.55), 0 3px 8px rgba(0,0,0,.6); color: #fff; }
 .qp-ipop .qp-iic { font: 34px/1 var(--body); filter: drop-shadow(0 0 6px rgba(255,236,170,.8)); }
 .qp-ipop .qp-itx { display: grid; line-height: 1.05; }
-.qp-ipop b { font: 800 20px/1.05 var(--display); color: #ffe8a3; text-shadow: 0 1px 2px #000; }
+.qp-ipop b { font: 800 20px/1.05 var(--display); color: #ffe8a3; text-shadow: var(--outline); }
 .qp-ipop small { font: 700 15px/1.1 var(--body); color: #c9f5d0; }
 .qp-cmap { display: inline-flex; align-items: center; gap: 5px; font-weight: 700; color: #ffe8a3; }
 .qp-fly { position: fixed; display: grid; place-items: center; font: 28px/1 var(--body); }

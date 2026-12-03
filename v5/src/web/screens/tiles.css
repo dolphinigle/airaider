@@ -23,8 +23,8 @@
   box-shadow: 0 1px 3px rgba(0, 0, 0, .55); }
 .tl-chip .gi { width: 86%; height: 86%; vertical-align: 0; }
 .tl-chip .gi-emo { font-size: 18cqw; }
-.tl-pct { position: absolute; top: 6px; left: calc(34% + 9px); z-index: 2; font: 700 var(--t-xs) var(--mono); color: #fff; text-shadow: 0 1px 2px rgba(0, 0, 0, .85); }
-.tl-num { position: absolute; top: 3px; right: 5px; z-index: 2; font: 700 .7rem var(--mono); color: #fff; text-shadow: 0 1px 2px rgba(0, 0, 0, .85); }
+.tl-pct { position: absolute; top: 6px; left: calc(34% + 9px); z-index: 2; font: 700 var(--t-xs) var(--mono); color: #fff; text-shadow: var(--outline); }
+.tl-num { position: absolute; top: 3px; right: 5px; z-index: 2; font: 700 .7rem var(--mono); color: #fff; text-shadow: var(--outline); }
 .tl.empty .tl-num, .tl:not([style]) .tl-num { color: var(--muted); text-shadow: none; }
 .tl-badge { position: absolute; top: 16px; right: 4px; z-index: 3; display: grid; place-items: center; width: 32%; aspect-ratio: 1; border-radius: 50%; background: #fff;
   border: 2px solid var(--ink); box-shadow: 0 1px 4px rgba(0, 0, 0, .6); font-size: 18cqw; line-height: 1; font-family: "Game Emoji", var(--body); }
