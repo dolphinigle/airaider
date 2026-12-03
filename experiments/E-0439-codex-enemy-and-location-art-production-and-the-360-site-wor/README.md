@@ -20,11 +20,11 @@ At the first subscription reset, 1,125 of 2,032 enemy sources and 1,363 of 2,380
 
 ## Resumed production
 
-At 2026-12-03 18:55:17 UTC, 3,587 of 4,412 sources had passed. The game registry and runtime paths verify 1,156 new sets (560 boss, 352 normal and 244 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,718/2,032 and LOCATION sources are at 1,869/2,380. 103 new or restored sites have installed cuts, and 330 sites are active. 701 new sets have ten-frame Luna effects reads. 455 use the game's alpha-based effects fallback.
+At 2026-12-03 19:38:45 UTC, 3,722 of 4,412 sources had passed. The game registry and runtime paths verify 1,205 new sets (560 boss, 352 normal and 293 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,766/2,032 and LOCATION sources are at 1,956/2,380. 108 new or restored sites have installed cuts, and 330 sites are active. 807 new sets have ten-frame Luna effects reads. 398 use the game's alpha-based effects fallback.
 
-At 1,150 sets, dark and light matte checks cleared Northern Jarldom Alchemist elite and Zombies Animal Master elite. Both had transparent canvas edges and intact outlines. The two detached bottles matched the Alchemist’s authored firepot throw. The current 330-site port also passed an independent check using the game’s placeCell and Map.mid functions for every site and home.
+At the 1,200-set check, Luna cleared the recovered Mermen Witch elite and Southern Isles Heavyweight elite. The witch used three screened pose groups after the full sheet stayed opaque. The assembled source retained 58.17% clear alpha, all nine dividers and ten clear frames. The complete 330-site runtime audit decoded 4,004 rooms and 8,452 curio states and checked their canonical shared paths. All installed effects reads predate no subsequent pose replacements.
 
-Continue the three elite and three Western Kingdom lanes. Slimes Rogue elite and Devils Shooter elite remain held by the provider.
+Continue the eligible elite rows and Western Kingdom. Preserve the Slimes Rogue, Devils Shooter and Dragons Paladin elite moderation holds.
 
 
 ## Production checks
