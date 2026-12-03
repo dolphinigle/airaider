@@ -20,11 +20,11 @@ At the first subscription reset, 1,125 of 2,032 enemy sources and 1,363 of 2,380
 
 ## Resumed production
 
-At 2026-12-03 18:04:36 UTC, 3,453 of 4,412 sources had passed. The game registry and runtime paths verify 1,102 new sets (560 boss, 352 normal and 190 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,664/2,032 and LOCATION sources are at 1,789/2,380. 99 new or restored sites have installed cuts, and 320 sites are active. 577 new sets have ten-frame Luna effects reads. 525 use the game's alpha-based effects fallback.
+At 2026-12-03 18:42:08 UTC, 3,548 of 4,412 sources had passed. The game registry and runtime paths verify 1,143 new sets (560 boss, 352 normal and 231 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,704/2,032 and LOCATION sources are at 1,844/2,380. 102 new or restored sites have installed cuts, and 330 sites are active. 669 new sets have ten-frame Luna effects reads. 474 use the game's alpha-based effects fallback.
 
-The normal rank gate passed for all 352 redraws. All 3,872 normal game WebPs have genuine transparency, and all 240 sets installed after the reset matched their staged game cuts byte for byte. Six opaque sheets were recovered. The 1,100-set sample traced the Beasts Sniper portrait line to its bowstring; the reproduced 256-pixel crop had identical alpha. With the 208 original normal sets, all 560 authored normal slots now serve their own art.
+Southern Isles added ten sites, bringing the map to 330 locations and nine homes. All 350 published PNGs decoded. Eight sky corrections restored real openings, and a ninth finished a closed basalt ceiling. The repaired floors had zero transparency in the bottom quarter. A scratch Vite served byte-identical native room, curio, enemy and map files with the correct image types. Typecheck and all 33 affected tests passed. A source-grid and native-canvas check also cleared the Zombies Balanced Fighter elite lower row.
 
-Normal drawing is complete. Continue three elite lanes and three Southern Isles LOCATION lanes. Preserve the Slimes Rogue and Devils Shooter elite moderation holds.
+Continue Western Kingdom, then Wolfkin Tribes and Zombies, while the elite lanes fill eligible rows. Preserve the two recorded elite moderation holds.
 
 
 ## Production checks
