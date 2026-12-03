@@ -21,7 +21,7 @@ import { buildingImg, byId, findChoice } from '../look';
 import { ChoiceBtn } from '../ui';
 import { Badge, Chip, Gauge, Panel, Popover, PortraitCard, ScreenHead, Slot, Stepper, num, tip } from '../kit';
 import { WorkDoes } from './common';
-import { Rest } from './parts';
+import { Rest, Upgrades } from './parts';
 import { toResearch } from './Housing';
 import type { ScreenProps } from './props';
 import './training.css';
@@ -284,7 +284,7 @@ export function Training(props: ScreenProps) {
   if (!b) return <section className="screen tg"><ScreenHead title={title} cs={cs} send={send} /><p className="note">🔒 Build the {TRAINING}</p></section>;
   return (
     <section className="screen tg" data-testid="training">
-      <ScreenHead title={title} cs={cs} send={send} />
+      <ScreenHead title={title} cs={cs} send={send} right={<Upgrades s={s} name={TRAINING} cs={cs} send={send} />} />
       <WorkDoes s={s} name={TRAINING} />
       <LessonBench {...props} building={TRAINING} />
       <Rest cs={cs} send={send} handled={['lesson', 'endLesson', 'assign', 'unassign', 'open']} />

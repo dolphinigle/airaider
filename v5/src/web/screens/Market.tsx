@@ -16,6 +16,7 @@ import { IconKey, LeanChips, StarRow, TicketStar, starNum } from '../icons';
 import { Badge, Chip, NodeCard, Panel, Popover, PortraitCard, ScreenHead, Slot, Tabs, num, tip, type NodeState, type TipLines } from '../kit';
 import { WorkDoes } from './common';
 import { MoreMenu } from './Stock';
+import { Upgrades } from './parts';
 import type { ScreenProps } from './props';
 import './stock.css';
 
@@ -184,7 +185,7 @@ export function Market({ s, cs, send, act }: ScreenProps) {
   return (
     <section className="screen mk-screen">
       <ScreenHead title="Market" cs={cs} send={send}
-        right={<><IconKey /><MoreMenu cs={cs} send={send} handled={['buyGoods', 'sell', 'reveal']} skip={open ? [open.id] : []} testid="market-more" /></>} />
+        right={<><IconKey /><Upgrades s={s} name="Market" cs={cs} send={send} /><MoreMenu cs={cs} send={send} handled={['buyGoods', 'sell', 'reveal']} skip={[...(open ? [open.id] : []), 'research']} testid="market-more" /></>} />
       <WorkDoes s={s} name="Market" />
       <div className="mk-head">
         <span className="mk-hl">

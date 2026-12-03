@@ -20,7 +20,7 @@ import { Badge, Chip, CountUp, Drawer, Gauge, IconBtn, Panel, Pips, Popover, Por
 import { JobSlots } from './JobSlots';
 import { CropCards, TileGrid } from './Tiles';
 import { GoodIcon } from '../GoodIcon';
-import { PlaceBuys, Rest, UnitRelic, unitOf, walkToRelics } from './parts';
+import { PlaceBuys, Rest, UnitRelic, Upgrades, unitOf, walkToRelics } from './parts';
 const walkMenu = (cs: Choice[], act: ScreenProps['act']): void => walkToRelics(cs, act);
 import { TypeIcon } from '../TypeIcon';
 import type { ScreenProps } from './props';
@@ -457,14 +457,6 @@ function ArsenalItems({ s }: { s: GameState }) {
       {rest.length > 0 && <p className="note">Still to unlock: {rest.join(', ')}.</p>}
     </Panel>
   );
-}
-
-/** 🌳 Upgrades: the card's `research` choice, opening this building's own upgrade screen (D-1192); the count of what it can buy now as a Badge. */
-function Upgrades({ s, name, cs, send }: { s: GameState; name: string; cs: Choice[]; send: Send }) {
-  const go = byId(cs, 'research');
-  if (!go) return null;
-  const ready = buildingTree(s, name).ready; // the same count as the build menu's and the Base tile's ▲N
-  return <span data-testid="card-upgrades"><IconBtn icon="🌳" tip={['Upgrades', ready ? `▲${ready} can be bought now` : 'nothing to buy now']} badge={ready || undefined} c={go} send={send} /></span>;
 }
 
 export function Building({ s, cs, send, act, aiOn }: ScreenProps) {

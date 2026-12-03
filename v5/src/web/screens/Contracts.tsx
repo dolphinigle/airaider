@@ -17,7 +17,7 @@ import { StarRow, ValueChip } from '../icons';
 import { ChoiceBtn } from '../ui';
 import { Badge, Chip, Gauge, IconBtn, NodeCard, Pips, PortraitCard, ScreenHead, Slot, tip, type NodeState } from '../kit';
 import { WorkDoes } from './common';
-import { Rest, unitOf } from './parts';
+import { Rest, Upgrades, unitOf } from './parts';
 import type { ScreenProps } from './props';
 import './training.css';
 import { SkillIcon } from '../SkillIcon';
@@ -167,7 +167,7 @@ function BrokerHall({ s, cs, send }: Cs) {
   const easy = (l: number): number | undefined => (cs.find(c => c.id === `hl${l}`)?.preview as { budget?: number } | undefined)?.budget;
   return (
     <div className="ct-hall" data-testid="broker">
-      <h3 className="uh">⚖️ {BROKER}</h3>
+      <h3 className="uh">⚖️ {BROKER} <Upgrades s={s} name={BROKER} cs={cs} send={send} label /></h3>
       <div className="ct-tiers">
         <label className="ct-slider" {...tip(['Asked level', `new requests ask and pay at Lv ${at}`, `up to Lv ${top}, your best merc's level`])}>
           <span>Asked level <b>{at}</b></span>
@@ -193,7 +193,7 @@ export function Contracts({ s, cs, send }: ScreenProps) {
     <section className="screen ct" data-testid="contracts">
       <ScreenHead title="Requests" cs={cs} send={send} right={b ? <Head s={s} /> : undefined} />
       {b && <>
-        <h3 className="uh">📜 {OFFICE}</h3>
+        <h3 className="uh">📜 {OFFICE} <Upgrades s={s} name={OFFICE} cs={cs} send={send} label /></h3>
         <div className="ct-tiers" data-testid="office-tiers">{officeLines(s).map(l => <p key={l} className="note">{l}</p>)}</div>
         <WorkDoes s={s} name={OFFICE} />
         {c.closed && <p className="ct-closed" data-testid="closed">📜 {c.closed}</p>}

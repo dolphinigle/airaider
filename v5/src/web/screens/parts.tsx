@@ -6,12 +6,12 @@ import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, Command, GameState, Lean, Merc, Quality, Quest, Relic, StepResult } from '../../engine/types';
 import { TypeIcon } from '../TypeIcon';
 import { typeLabel } from '../../engine/data';
-import { P, choices, holdOrder, modChips, ATTR_GLYPH, canHoldRelic, heldRelicLine, holderOf, relicFor, relicMenuOpen, relicOf, traitGlyph, traitWants, placeBuys, placeBuyName, type GoodLine, type LevelGate } from '../../engine/index';
+import { P, choices, holdOrder, modChips, ATTR_GLYPH, canHoldRelic, heldRelicLine, holderOf, relicFor, relicMenuOpen, relicOf, traitGlyph, traitWants, placeBuys, placeBuyName, buildingTree, type GoodLine, type LevelGate } from '../../engine/index';
 import { QualityStar, StarRow, ValueChip, starNum, tipProps } from '../icons';
 import { MOD_ICON, TYPE_ICON, buildingImg, findChoice, goodIcon, hireWarning, r1 } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { ChoiceBtn, type Send } from '../ui';
-import { Badge, Chip, Cost, Gauge, Modal, Popover, Slot, tip } from '../kit';
+import { Badge, Chip, Cost, Gauge, IconBtn, Modal, Popover, Slot, tip } from '../kit';
 export { LeanChips } from '../icons';
 import './base.css';
 import './relics.css'; // D-1179: UnitRelic's badges
@@ -260,4 +260,13 @@ export function GoodsTable({ goods, compact, focus }: { goods: GoodLine[]; compa
       ))}</tbody>
     </table></div>
   );
+}
+
+/** 🌳 Upgrades: the open choice to a room's own upgrade screen (D-1192), on its card and on every room screen the hold opens (D-1103 point 950);
+ *  the count of what it can buy now as a Badge, the same as the hold's ▲N. Nothing when the room is not built. */
+export function Upgrades({ s, name, cs, send, label }: { s: GameState; name: string; cs: Choice[]; send: Send; label?: boolean }) {
+  const go = findChoice(cs, 'open', c => c.screen === 'research' && c.id === name);
+  if (!go) return null;
+  const ready = buildingTree(s, name).ready;
+  return <span data-testid="card-upgrades" data-building={name}><IconBtn icon="🌳" tip={[label ? `${name}: upgrades` : 'Upgrades', ready ? `▲${ready} can be bought now` : 'nothing to buy now']} badge={ready || undefined} c={go} send={send} /></span>;
 }

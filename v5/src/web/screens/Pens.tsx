@@ -20,7 +20,7 @@ import { byId, findChoice } from '../look';
 import { StarRow } from '../icons';
 import { ChoiceBtn } from '../ui';
 import { Chip, NodeCard, Pips, PortraitCard, ScreenHead, tip } from '../kit';
-import { Rest } from './parts';
+import { Rest, Upgrades } from './parts';
 import { toResearch, walkTo } from './Housing';
 import type { ScreenProps } from './props';
 import './housing.css';
@@ -117,6 +117,7 @@ export function Pens({ s, cs, send, act }: ScreenProps) {
   return (
     <section className="screen pn" data-testid="pens">
       <ScreenHead title={title} cs={cs} send={send} right={<span className="pn-strip">
+        <Upgrades s={s} name={PIT} cs={cs} send={send} />
         <Pips n={ro.pens.length} max={penCap(s)} tone={freePens(s) <= 0 ? 'warn' : 'plain'} tip={['Pens', `${ro.pens.length} of ${penCap(s)} held`, `${freePens(s)} free`, `the ${PENS}'s next step adds more`]} />
         {pit
           ? <Chip icon="🎯" n={`+${xp}`} text="✦" tone={xp > 0 ? 'xp' : 'warn'} tip={[PIT, `${xp} skill XP this week from its lessons`, xp <= 0 ? 'no lesson teaching this week' : null]} />

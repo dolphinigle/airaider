@@ -23,7 +23,7 @@
 .bs-hero:has(> .bs-room .hrv) { grid-template-columns: minmax(360px, 46%) minmax(0, 1fr); } /* point 918: the room's own picture, 16:9-ish */
 .bs-art.bs-room:has(.hrv) { aspect-ratio: auto; align-self: start; border: 0; background: none; box-shadow: none; overflow: visible; }
 .bs-art { display: block; aspect-ratio: 1; border-radius: var(--r-lg); overflow: hidden; border: 1px solid var(--edge); background: var(--sunk); box-shadow: var(--sh1); }
-.bs-art img { display: block; width: 100%; height: 100%; object-fit: cover; -webkit-user-drag: none; user-select: none; }
+.bs-art img:not(.hrv img) { display: block; width: 100%; height: 100%; object-fit: cover; -webkit-user-drag: none; user-select: none; } /* the flat picture only: the room view's own images keep the hold's sizes (point 950: this stretched its decorations to the world's width, a blur over the card) */
 .bs-noart { display: block; width: 100%; height: 100%; background: repeating-linear-gradient(45deg, var(--hair) 0 2px, var(--card) 2px 12px); }
 .bs-headline { display: grid; align-content: center; gap: var(--s3); padding: var(--s4); }
 .bs-key { display: grid; gap: var(--s2); }

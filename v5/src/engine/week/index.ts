@@ -11,8 +11,8 @@
 import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportSkillXp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { weekNotes } from './notes';
 import { weekTopics } from './topics';
-import { holdOrder, relicMenuOpen, consumeNeeds, taughtStudents, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
-import { supported, convertWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, skillBar, unitStar, weeklyXp, xpBar } from '../roster';
+import { TRAINING, holdOrder, relicMenuOpen, consumeNeeds, taughtStudents, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
+import { PENS, PIT, supported, convertWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, skillBar, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, NEEDS, type LeaveNeed } from '../data';
 import { needItems } from '../base/tree';
 import { unmetShown } from './unmet';
@@ -26,7 +26,7 @@ import { reportRequest } from '../text';
 import { drawEvents, eventTitles, eventsWeek, moodWeek, rememberStart, threatStart } from '../events';
 import { weekPlan } from './plan';
 import { controlWarning } from '../base/manpower';
-import { BROKER, awayIds, dealBoard, dealBroker, loanedOut, resolveContracts } from '../contracts';
+import { BROKER, OFFICE, awayIds, dealBoard, dealBroker, loanedOut, resolveContracts } from '../contracts';
 import { allUnits, clone, err, findUnit, hash, idNum, tally } from '../util';
 import { seedRng } from '../rng';
 import { adoptPrep, checkPrep, keepPrep, prepMark } from './prep';
@@ -35,6 +35,9 @@ import { combineWeek, inventoryOpen } from '../inventory';
 import { factionWeek, factionsOpen, isFavourKey, relationWeek, standingWeek } from '../factions';
 import { relationsWeek } from '../relations';
 import { epithetWeek } from '../names/epithets';
+
+/** The room screens with their rooms (the hold's SCREEN_OF): each links to its rooms' upgrade screens (D-1192, D-1103 point 950). */
+const ROOM_SCREEN: Partial<Record<ScreenName, string[]>> = { dorm: ['Dormitory'], cells: [PENS], market: ['Market'], training: [TRAINING], contracts: [OFFICE, BROKER], pens: [PIT] };
 
 export { weekPlan } from './plan';
 export { prepPending, reportPending } from './prep';
@@ -206,8 +209,9 @@ export function weekChoices(s: GameState): Choice[] {
     // D-0428 (ui-ai.md Pens), D-1063: the pens also open from the Prison's cells screen and card, and from a captive's card (its way back)
     if (pensOpen(s) && ((sc === 'building' && s.screen.id === 'Prison') || sc === 'cells' || sc === 'roster' || (sc === 'merc' && (s.roster.pens ?? []).some(c => c.id === s.screen.id)))) out.push({ id: 'pens', label: LABEL.pens!, group: 'open', cmd: { t: 'open', screen: 'pens' } });
     // D-1192: a building's card (and the Dormitory's and Prison's grids) links to its own upgrade screen, where its upgrades and gold levels are bought
-    const own = sc === 'building' ? s.screen.id ?? '' : sc === 'dorm' ? 'Dormitory' : sc === 'cells' ? 'Prison' : '';
-    if (own && s.base.buildings[own]) out.push({ id: 'research', label: `${own}'s upgrades (buy its upgrades and gold levels)`, group: 'open', cmd: { t: 'open', screen: 'research', id: own } });
+    // D-1103 point 950: and every room screen the hold opens on a click (point 949) links to its rooms' upgrade screens
+    const owns = sc === 'building' ? [s.screen.id ?? ''] : (ROOM_SCREEN[sc] ?? []);
+    owns.filter(own => own && s.base.buildings[own]).forEach((own, i) => out.push({ id: i ? `research${i + 1}` : 'research', label: `${own}'s upgrades (buy its upgrades and gold levels)`, group: 'open', cmd: { t: 'open', screen: 'research', id: own } }));
     if (sc === 'board') out.push({ id: 'roster', label: 'Roster', group: 'open', cmd: { t: 'open', screen: 'roster' } });
     if (sc === 'board' || sc === 'roster') out.push({ id: 'chronicle', label: LABEL.chronicle!, group: 'open', cmd: { t: 'open', screen: 'chronicle' } }); // D-1121: also from the board and the Roster
     if (sc === 'board') out.push({ id: 'map', label: LABEL.map!, group: 'open', cmd: { t: 'open', screen: 'map' } }); // D-1125: the map shows the board's quests as pins
