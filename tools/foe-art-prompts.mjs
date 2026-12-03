@@ -4,6 +4,15 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+const INK = 'Ink and paint: finished cel-animation ink and paint, drawn exactly as on a cel over a plain flat backdrop: every shape outlined in a bold, solid, near-black ink line, the whole outer silhouette traced by the thickest line; flat, fully opaque color fills with one hard-edged shadow tone and a glossy highlight; the figure ends at that outline in a hard, clean cut-out edge.';
+
+function withInk(prompt, id) {
+  const lines = prompt.trimEnd().split('\n');
+  const background = lines.pop();
+  if (!background.startsWith('Background:')) throw new Error(`${id}: the Background line is not last`);
+  return [...lines, INK, background].join('\n');
+}
+
 export const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const EXP = path.join(ROOT, 'experiments');
 const dir = id => path.join(EXP, fs.readdirSync(EXP).find(entry => entry.startsWith(id + '-')));
@@ -86,8 +95,7 @@ function sheetOf({ id, slug, oldIndex, row, cast }) {
     p = swap(p, "The second input image shows four of the game's hero sprites, a style reference only",
       "The second input image is this enemy's splash art: draw the sprites as exactly this " + identity + ". The third input image shows four of the game's hero sprites, a style reference only", id);
   }
-  if (!p.trimEnd().split('\n').pop().startsWith('Background:')) throw new Error(`${id}: the Background line is not last`);
-  return p;
+  return withInk(p, id);
 }
 const keyOf = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'docs/design/enemy-concepts-data.json'), 'utf8'));
@@ -100,15 +108,18 @@ export const jobs = data.types.flatMap(t => {
     const sheet = { ...job, kind: 'sheet', prompt: sheetOf(job) };
     if (row.rank !== 'boss') return [sheet];
     const splash = bossSplashPrompt({ ...specOf(row, t.cast), personality: row.personality }, row.splash);
-    return [{ ...job, kind: 'splash', prompt: splash }, sheet];
+    return [{ ...job, kind: 'splash', prompt: withInk(splash, id) }, sheet];
   });
 });
 
-if (process.argv[1] === fileURLToPath(import.meta.url)) {
+if (process.argv[1] === fileURLToPath(import.meta.url) && process.argv[2] === '--ink-line') {
+  console.log(INK);
+} else if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const where = path.resolve(process.argv[2] || '.enemy-art-run');
   fs.mkdirSync(path.join(where, 'prompts'), { recursive: true });
   for (const { id, kind, prompt } of jobs) {
-    if (!prompt.trimEnd().split('\n').at(-1).startsWith('Background:')) throw new Error(id + ': missing final Background line');
+    const lines = prompt.split('\n');
+    if (lines.at(-2) !== INK || !lines.at(-1).startsWith('Background:')) throw new Error(id + ': missing final ink and Background lines');
     fs.writeFileSync(path.join(where, 'prompts', id + '-' + kind + '.txt'), prompt);
   }
   const sizes = jobs.map(j => j.prompt.trim().split(/\s+/).length);

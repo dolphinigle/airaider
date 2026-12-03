@@ -1082,6 +1082,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1225](D-1225-the-fort-s-entrance-a-homecoming-backdrop-and-a-decorative-gatehouse.md) | The fort's Entrance: a homecoming backdrop and a decorative gatehouse | accepted, amended by D-1226 | designer | 2026-12-02 |
 | [D-1226](D-1226-the-entrance-s-tier-by-the-prestige-ladder-s-step-rungs.md) | The Entrance's tier by the Prestige ladder's step rungs | accepted | designer | 2026-12-02 |
 | [D-1227](D-1227-the-production-ai-server-two-boxes-managed-postgres-sync-tex.md) | "The production AI server: Cloud Run and a small Cloud SQL, sync text and queued art, a metered credit ledger" | proposed | designer | 2026-12-02 |
-| [D-1228](D-1228-enemy-art-is-drawn-on-the-codex-cli-image-tool-every-boss-s-.md) | Enemy art is drawn on the Codex CLI image tool: every boss's splash and sheet, the first 22 types redrawn on the v76 setup, the 13 new types' locations | accepted | designer | 2026-12-02 |
+| [D-1228](D-1228-enemy-art-is-drawn-on-the-codex-cli-image-tool-every-boss-s-.md) | Enemy art is drawn on the Codex CLI image tool: every boss's splash and sheet, the first 22 types redrawn on the v76 setup, the 13 new types' locations | accepted, amended by D-1231 | designer | 2026-12-02 |
 | [D-1230](D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) | v6 production architecture and the Ubuntu renderer choice | proposed | codex | 2026-12-03 |
+| [D-1231](D-1231-codex-owns-game-art-and-uses-luna-for-vision-normal-elite-an.md) | Codex owns game art and uses Luna for vision across all enemy ranks | accepted | designer | 2026-12-03 |
 <!-- index:end -->

@@ -9,7 +9,7 @@ The build handover for the enemy images on the v76 setup (D-1222). It covers wha
 
 ## 0. Start here: the Codex run (D-1228, 2026-12-02)
 
-Codex owns project image work. Enemy art goes through the Codex CLI's image tool on the designer's ChatGPT login. The designer approved E-0436's five demo bosses ("ok looks good, i think its usable") and said "we already did pilot earlier. so just go ahead and do the work." Reuse its `prompts.mjs`, `draw.mjs` and `cut.py` recipe. The [Enemy Concepts table](enemy-concepts.artifact.html) and [data](enemy-concepts-data.json) carry every normal, elite and boss concept, its sheet poses and the boss splash directions. Regenerate the data with `python3 tools/build-enemy-elites.py`.
+Codex owns project image work (D-1231). Enemy art goes through the Codex CLI's image tool on the designer's ChatGPT login. The designer approved E-0436's five demo bosses ("ok looks good, i think its usable") and said "we already did pilot earlier. so just go ahead and do the work." Reuse its `prompts.mjs`, `draw.mjs` and `cut.py` recipe. The [Enemy Concepts table](enemy-concepts.artifact.html) and [data](enemy-concepts-data.json) carry every normal, elite and boss concept, its sheet poses and the boss splash directions. Regenerate the data with `python3 tools/build-enemy-elites.py`.
 
 The designer, verbatim: "i think with unlimited image generation, we can do (enemy type x archetype x [normal, elite, boss]). only boss has splash." This replaces D-1103 point 273's two visual ranks. Each elite sits between normal and boss height, carries its archetype's role, and has its own attack direction and silhouette detail. [Elite profiles](enemy-elite-profiles.tsv) supply faction materials. [Elite variants](enemy-elite-variants.tsv) and [bespoke concepts and poses](enemy-elite-bespoke.json) adapt the creature or member where the roster needs more variety.
 
@@ -37,6 +37,7 @@ Do A first: boss art is what the game lacks. One pass is about 70 s a splash and
   - copy the PNG to `./out.png`.
 - **Verbatim check:** read the prompt the tool actually got from the session rollout (`~/.codex/sessions/**/rollout-*<thread>*.jsonl`, the item with `kind: "image_gen.generation"`, field `revisedPrompt`). If it differs from ours, discard the image and redraw.
 - **Size:** no setting exists; the tool sizes to the input's shape. Splashes come back 1024×1536 to 1328×1184. Sheets come back about 1402×1122 on the 1280×1008 template: scale them to 1280 wide, aspect kept, before cutting.
+- **Ink and paint (D-1103 point 924):** use the exact E-0437 line from the unit art prompts immediately before the final Background line in every normal, elite and boss sheet, boss splash and recovery sprite prompt.
 - **Five at once:** run calls 5 at a time (E-0436 ran 5 sheets together). Make the runner resumable: skip any image already on disk, and log every call to `runs.json` (id, kind, seconds, thread, verbatim).
 - **Automatic redraws** (mechanical failures only; point 170 stands for taste):
   - no `out.png`, or a refusal: retry once; if refused again, reword the row plainly as E-0403's `fix-refused.mjs` did;

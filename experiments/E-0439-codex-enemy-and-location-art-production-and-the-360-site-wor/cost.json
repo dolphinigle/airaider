@@ -1,0 +1,21 @@
+[
+ {
+  "at": "2026-12-03T10:00:08.702Z",
+  "tag": "paint-360-high-v6-3072x2048",
+  "usage": {
+   "input_tokens": 2290,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 754
+   },
+   "output_tokens": 3184,
+   "output_tokens_details": {
+    "image_tokens": 3184,
+    "text_tokens": 0
+   },
+   "total_tokens": 5474
+  },
+  "cost": 0.11158,
+  "secs": 93
+ }
+]
