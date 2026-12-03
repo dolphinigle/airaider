@@ -3,6 +3,7 @@
 import argparse
 from errno import EXDEV
 import fcntl
+import hashlib
 import importlib.util
 import json
 import os
@@ -71,6 +72,34 @@ def asset_folder(run):
     temporary.symlink_to(overlay, target_is_directory=True)
     temporary.replace(ARCH)
     return overlay
+
+
+def retire_fx(old_fx, backup):
+    """Keep each replaced FX read intact, including targets shared by hardlink."""
+    backup.mkdir(exist_ok=True)
+    prior = backup / old_fx.name
+    for source in (prior, old_fx):
+        if not source.is_file():
+            continue
+        digest = hashlib.sha256(source.read_bytes()).hexdigest()
+        version = backup / 'versions' / digest / old_fx.name
+        if not version.exists():
+            version.parent.mkdir(parents=True, exist_ok=True)
+            with TemporaryDirectory(dir=version.parent) as temp:
+                staged = Path(temp) / 'read'
+                try:
+                    os.link(source.resolve(), staged)
+                except OSError as error:
+                    if error.errno != EXDEV:
+                        raise
+                    copyfile(source, staged)
+                staged.replace(version)
+        if source == old_fx:
+            with TemporaryDirectory(dir=backup) as temp:
+                staged = Path(temp) / 'prior'
+                os.link(version, staged)
+                staged.replace(prior)
+    old_fx.unlink()
 
 
 def install(run, wanted, no_ai=False, refresh=False, reviewed_crowding=False):
@@ -142,13 +171,7 @@ def install(run, wanted, no_ai=False, refresh=False, reviewed_crowding=False):
                     temp.replace(dest)
             old_fx = output / fx.name
             if no_ai and (old_fx.exists() or old_fx.is_symlink()):
-                backup = run / 'prior-fx'
-                backup.mkdir(exist_ok=True)
-                if old_fx.is_symlink():
-                    (backup / old_fx.name).symlink_to(old_fx.resolve())
-                else:
-                    copyfile(old_fx, backup / old_fx.name)
-                old_fx.unlink()
+                retire_fx(old_fx, run / 'prior-fx')
             index[id] = info
             tmp = INDEX.with_suffix('.tmp')
             tmp.write_text(json.dumps(dict(sorted(index.items())), indent=2) + '\n')

@@ -12,7 +12,8 @@
   },
   "bandits--animal-master": {
     "type": "Bandits",
-    "cm": 190
+    "cm": 190,
+    "drawnCm": 190
   },
   "bandits--animal-master--boss": {
     "type": "Bandits",
@@ -370,6 +371,11 @@
     "drawnCm": 215,
     "splash": true
   },
+  "catfolk-bazaar--animal-master--elite": {
+    "type": "Catfolk Bazaar",
+    "cm": 187,
+    "drawnCm": 187
+  },
   "catfolk-bazaar--area-damage-wizard": {
     "type": "Catfolk Bazaar",
     "cm": 188,
@@ -380,6 +386,11 @@
     "cm": 245,
     "drawnCm": 245,
     "splash": true
+  },
+  "catfolk-bazaar--area-damage-wizard--elite": {
+    "type": "Catfolk Bazaar",
+    "cm": 207,
+    "drawnCm": 207
   },
   "catfolk-bazaar--balanced-fighter": {
     "type": "Catfolk Bazaar",
@@ -407,6 +418,11 @@
     "cm": 235,
     "drawnCm": 235,
     "splash": true
+  },
+  "catfolk-bazaar--frontline-mage--elite": {
+    "type": "Catfolk Bazaar",
+    "cm": 207,
+    "drawnCm": 207
   },
   "catfolk-bazaar--guardian": {
     "type": "Catfolk Bazaar",
@@ -467,6 +483,11 @@
     "drawnCm": 240,
     "splash": true
   },
+  "catfolk-bazaar--paladin--elite": {
+    "type": "Catfolk Bazaar",
+    "cm": 209,
+    "drawnCm": 209
+  },
   "catfolk-bazaar--rogue": {
     "type": "Catfolk Bazaar",
     "cm": 182,
@@ -510,6 +531,11 @@
     "drawnCm": 210,
     "splash": true
   },
+  "catfolk-bazaar--single-target-wizard--elite": {
+    "type": "Catfolk Bazaar",
+    "cm": 198,
+    "drawnCm": 198
+  },
   "catfolk-bazaar--sniper": {
     "type": "Catfolk Bazaar",
     "cm": 170,
@@ -537,6 +563,11 @@
     "drawnCm": 230,
     "splash": true
   },
+  "catfolk-bazaar--support-mage--elite": {
+    "type": "Catfolk Bazaar",
+    "cm": 185,
+    "drawnCm": 185
+  },
   "catfolk-bazaar--thrower": {
     "type": "Catfolk Bazaar",
     "cm": 168,
@@ -563,6 +594,11 @@
     "cm": 220,
     "drawnCm": 220,
     "splash": true
+  },
+  "catfolk-bazaar--witch--elite": {
+    "type": "Catfolk Bazaar",
+    "cm": 183,
+    "drawnCm": 183
   },
   "celestials--alchemist": {
     "type": "Celestials",
@@ -1439,6 +1475,11 @@
     "drawnCm": 222,
     "splash": true
   },
+  "devils--alchemist--elite": {
+    "type": "Devils",
+    "cm": 207,
+    "drawnCm": 207
+  },
   "devils--animal-master": {
     "type": "Devils",
     "cm": 186,
@@ -1449,6 +1490,11 @@
     "cm": 246,
     "drawnCm": 246,
     "splash": true
+  },
+  "devils--animal-master--elite": {
+    "type": "Devils",
+    "cm": 205,
+    "drawnCm": 205
   },
   "devils--area-damage-wizard": {
     "type": "Devils",
@@ -1461,6 +1507,11 @@
     "drawnCm": 240,
     "splash": true
   },
+  "devils--area-damage-wizard--elite": {
+    "type": "Devils",
+    "cm": 218,
+    "drawnCm": 218
+  },
   "devils--balanced-fighter": {
     "type": "Devils",
     "cm": 194,
@@ -1471,6 +1522,11 @@
     "cm": 232,
     "drawnCm": 232,
     "splash": true
+  },
+  "devils--balanced-fighter--elite": {
+    "type": "Devils",
+    "cm": 213,
+    "drawnCm": 213
   },
   "devils--frontline-mage": {
     "type": "Devils",
@@ -1483,6 +1539,11 @@
     "drawnCm": 258,
     "splash": true
   },
+  "devils--frontline-mage--elite": {
+    "type": "Devils",
+    "cm": 211,
+    "drawnCm": 211
+  },
   "devils--guardian": {
     "type": "Devils",
     "cm": 198,
@@ -1493,6 +1554,11 @@
     "cm": 245,
     "drawnCm": 245,
     "splash": true
+  },
+  "devils--guardian--elite": {
+    "type": "Devils",
+    "cm": 218,
+    "drawnCm": 218
   },
   "devils--heavyweight": {
     "type": "Devils",
@@ -1505,6 +1571,11 @@
     "drawnCm": 265,
     "splash": true
   },
+  "devils--heavyweight--elite": {
+    "type": "Devils",
+    "cm": 233,
+    "drawnCm": 233
+  },
   "devils--hexer": {
     "type": "Devils",
     "cm": 100,
@@ -1515,6 +1586,11 @@
     "cm": 232,
     "drawnCm": 232,
     "splash": true
+  },
+  "devils--hexer--elite": {
+    "type": "Devils",
+    "cm": 110,
+    "drawnCm": 110
   },
   "devils--paladin": {
     "type": "Devils",
@@ -1527,6 +1603,11 @@
     "drawnCm": 252,
     "splash": true
   },
+  "devils--paladin--elite": {
+    "type": "Devils",
+    "cm": 213,
+    "drawnCm": 213
+  },
   "devils--rogue": {
     "type": "Devils",
     "cm": 186,
@@ -1537,6 +1618,11 @@
     "cm": 228,
     "drawnCm": 228,
     "splash": true
+  },
+  "devils--rogue--elite": {
+    "type": "Devils",
+    "cm": 205,
+    "drawnCm": 205
   },
   "devils--shooter": {
     "type": "Devils",
@@ -1560,6 +1646,11 @@
     "drawnCm": 226,
     "splash": true
   },
+  "devils--single-target-wizard--elite": {
+    "type": "Devils",
+    "cm": 187,
+    "drawnCm": 187
+  },
   "devils--sniper": {
     "type": "Devils",
     "cm": 182,
@@ -1570,6 +1661,11 @@
     "cm": 222,
     "drawnCm": 222,
     "splash": true
+  },
+  "devils--sniper--elite": {
+    "type": "Devils",
+    "cm": 200,
+    "drawnCm": 200
   },
   "devils--support-mage": {
     "type": "Devils",
@@ -1582,6 +1678,11 @@
     "drawnCm": 230,
     "splash": true
   },
+  "devils--support-mage--elite": {
+    "type": "Devils",
+    "cm": 105,
+    "drawnCm": 105
+  },
   "devils--thrower": {
     "type": "Devils",
     "cm": 90,
@@ -1593,6 +1694,11 @@
     "drawnCm": 216,
     "splash": true
   },
+  "devils--thrower--elite": {
+    "type": "Devils",
+    "cm": 99,
+    "drawnCm": 99
+  },
   "devils--witch": {
     "type": "Devils",
     "cm": 172,
@@ -1603,6 +1709,11 @@
     "cm": 226,
     "drawnCm": 226,
     "splash": true
+  },
+  "devils--witch--elite": {
+    "type": "Devils",
+    "cm": 189,
+    "drawnCm": 189
   },
   "dragon-throne--alchemist": {
     "type": "Dragon Throne",
@@ -5345,7 +5456,8 @@
   },
   "soldiers--alchemist": {
     "type": "Soldiers",
-    "cm": 182
+    "cm": 182,
+    "drawnCm": 182
   },
   "soldiers--alchemist--boss": {
     "type": "Soldiers",
@@ -5355,7 +5467,8 @@
   },
   "soldiers--animal-master": {
     "type": "Soldiers",
-    "cm": 190
+    "cm": 190,
+    "drawnCm": 190
   },
   "soldiers--animal-master--boss": {
     "type": "Soldiers",
@@ -5365,7 +5478,8 @@
   },
   "soldiers--area-damage-wizard": {
     "type": "Soldiers",
-    "cm": 196
+    "cm": 196,
+    "drawnCm": 196
   },
   "soldiers--area-damage-wizard--boss": {
     "type": "Soldiers",
@@ -5386,7 +5500,8 @@
   },
   "soldiers--frontline-mage": {
     "type": "Soldiers",
-    "cm": 178
+    "cm": 178,
+    "drawnCm": 178
   },
   "soldiers--frontline-mage--boss": {
     "type": "Soldiers",
@@ -5418,7 +5533,8 @@
   },
   "soldiers--hexer": {
     "type": "Soldiers",
-    "cm": 180
+    "cm": 180,
+    "drawnCm": 180
   },
   "soldiers--hexer--boss": {
     "type": "Soldiers",
@@ -5428,7 +5544,8 @@
   },
   "soldiers--paladin": {
     "type": "Soldiers",
-    "cm": 180
+    "cm": 180,
+    "drawnCm": 180
   },
   "soldiers--paladin--boss": {
     "type": "Soldiers",
@@ -5449,7 +5566,8 @@
   },
   "soldiers--shooter": {
     "type": "Soldiers",
-    "cm": 172
+    "cm": 172,
+    "drawnCm": 172
   },
   "soldiers--shooter--boss": {
     "type": "Soldiers",
@@ -5459,7 +5577,8 @@
   },
   "soldiers--single-target-wizard": {
     "type": "Soldiers",
-    "cm": 172
+    "cm": 172,
+    "drawnCm": 172
   },
   "soldiers--single-target-wizard--boss": {
     "type": "Soldiers",
@@ -5480,7 +5599,8 @@
   },
   "soldiers--support-mage": {
     "type": "Soldiers",
-    "cm": 170
+    "cm": 170,
+    "drawnCm": 170
   },
   "soldiers--support-mage--boss": {
     "type": "Soldiers",
@@ -5490,7 +5610,8 @@
   },
   "soldiers--thrower": {
     "type": "Soldiers",
-    "cm": 170
+    "cm": 170,
+    "drawnCm": 170
   },
   "soldiers--thrower--boss": {
     "type": "Soldiers",
@@ -5500,7 +5621,8 @@
   },
   "soldiers--witch": {
     "type": "Soldiers",
-    "cm": 184
+    "cm": 184,
+    "drawnCm": 184
   },
   "soldiers--witch--boss": {
     "type": "Soldiers",
@@ -5862,7 +5984,8 @@
   },
   "tribesmen--alchemist": {
     "type": "Tribesmen",
-    "cm": 172
+    "cm": 172,
+    "drawnCm": 172
   },
   "tribesmen--alchemist--boss": {
     "type": "Tribesmen",
@@ -5892,7 +6015,8 @@
   },
   "tribesmen--balanced-fighter": {
     "type": "Tribesmen",
-    "cm": 194
+    "cm": 194,
+    "drawnCm": 194
   },
   "tribesmen--balanced-fighter--boss": {
     "type": "Tribesmen",
@@ -5912,7 +6036,8 @@
   },
   "tribesmen--guardian": {
     "type": "Tribesmen",
-    "cm": 188
+    "cm": 188,
+    "drawnCm": 188
   },
   "tribesmen--guardian--boss": {
     "type": "Tribesmen",
@@ -5922,7 +6047,8 @@
   },
   "tribesmen--heavyweight": {
     "type": "Tribesmen",
-    "cm": 160
+    "cm": 160,
+    "drawnCm": 160
   },
   "tribesmen--heavyweight--boss": {
     "type": "Tribesmen",
@@ -5952,7 +6078,8 @@
   },
   "tribesmen--rogue": {
     "type": "Tribesmen",
-    "cm": 130
+    "cm": 130,
+    "drawnCm": 130
   },
   "tribesmen--rogue--boss": {
     "type": "Tribesmen",
@@ -5962,7 +6089,8 @@
   },
   "tribesmen--shooter": {
     "type": "Tribesmen",
-    "cm": 186
+    "cm": 186,
+    "drawnCm": 186
   },
   "tribesmen--shooter--boss": {
     "type": "Tribesmen",
@@ -5982,7 +6110,8 @@
   },
   "tribesmen--sniper": {
     "type": "Tribesmen",
-    "cm": 178
+    "cm": 178,
+    "drawnCm": 178
   },
   "tribesmen--sniper--boss": {
     "type": "Tribesmen",
@@ -6002,7 +6131,8 @@
   },
   "tribesmen--thrower": {
     "type": "Tribesmen",
-    "cm": 174
+    "cm": 174,
+    "drawnCm": 174
   },
   "tribesmen--thrower--boss": {
     "type": "Tribesmen",
@@ -6496,6 +6626,11 @@
     "drawnCm": 232,
     "splash": true
   },
+  "wolfkin-tribes--balanced-fighter--elite": {
+    "type": "Wolfkin Tribes",
+    "cm": 191,
+    "drawnCm": 191
+  },
   "wolfkin-tribes--frontline-mage": {
     "type": "Wolfkin Tribes",
     "cm": 194,
@@ -6518,6 +6653,11 @@
     "drawnCm": 236,
     "splash": true
   },
+  "wolfkin-tribes--guardian--elite": {
+    "type": "Wolfkin Tribes",
+    "cm": 211,
+    "drawnCm": 211
+  },
   "wolfkin-tribes--heavyweight": {
     "type": "Wolfkin Tribes",
     "cm": 194,
@@ -6528,6 +6668,11 @@
     "cm": 240,
     "drawnCm": 240,
     "splash": true
+  },
+  "wolfkin-tribes--heavyweight--elite": {
+    "type": "Wolfkin Tribes",
+    "cm": 213,
+    "drawnCm": 213
   },
   "wolfkin-tribes--hexer": {
     "type": "Wolfkin Tribes",
@@ -6561,6 +6706,11 @@
     "cm": 228,
     "drawnCm": 228,
     "splash": true
+  },
+  "wolfkin-tribes--rogue--elite": {
+    "type": "Wolfkin Tribes",
+    "cm": 189,
+    "drawnCm": 189
   },
   "wolfkin-tribes--shooter": {
     "type": "Wolfkin Tribes",
