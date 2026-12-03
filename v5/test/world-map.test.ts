@@ -33,6 +33,20 @@ function baseOn(biome: string): GameState {
   return s;
 }
 
+/** Fixed cases for the map reads, since adding LOCATIONs changes the dealt board. */
+function mapBoard(): GameState {
+  const s = newGame({ seed: 1 });
+  const card = s.quest.board[0]!;
+  s.quest.board = ['ruins/spirits', 'ruins/ensorcelled-thralls', 'sanctum/cultists'].map(dir => {
+    const l = LOCATIONS.find(l => l.dir === dir)!;
+    return {
+      ...card, id: dir, title: `Hunt at ${l.name}`, foeType: 'Gargoyles',
+      place: { dir, location: l.name, locationType: l.type, weather: 'clear', hour: 12 },
+    };
+  });
+  return s;
+}
+
 describe('D-1125: the ported map', () => {
   it('every LOCATION has at least one cell, every cell of its territory on its own biome, in one piece', () => {
     for (const l of LOCATIONS) {
@@ -157,19 +171,24 @@ describe('D-1125: the biome effect', () => {
 });
 
 describe('D-1125: places on the map', () => {
-  it('each quest\'s place carries its LOCATION\'s biome and its region (seed 1\'s first board)', () => {
-    const s = newGame({ seed: 1 });
-    expect(s.quest.board.map(q => { const p = questPlace(s, q)!; return [p.name, p.biome, p.region, paintedTile(p.cell)]; })).toEqual([
-      // D-1219: seed 1's first board moved with the enemy deal's weights (the 36 types); D-1185, D-1179, D-1136 before it
+  it('each quest pin belongs to its LOCATION and carries its name, biome and compass region', () => {
+    const s = mapBoard();
+    const places = s.quest.board.map(q => {
+      const p = questPlace(s, q)!;
+      expect(p.id).toBe(q.place.dir);
+      expect(ownerAt(s, p.cell)).toBe(q.place.dir);
+      expect(MAP_BIO[p.cell]).toBe(p.biome);
+      return [p.name, p.biome, p.region, paintedTile(p.cell)];
+    });
+    expect(places).toEqual([
       ["The old gods' shrine", 'forest', 'east', 232],
       ['The dig site', 'desert', 'centre', 409],
       ['The hijacked cathedral', 'plains', 'north-west', 128],
     ]);
-    for (const q of s.quest.board) expect(questPlace(s, q)!.biome).toBe(LOCATIONS.find(l => l.dir === q.place.dir)!.biome);
   });
 
   it('a won quest marks its place (the chronicle\'s quest_won entries), and the text map lists it', () => {
-    const s = newGame({ seed: 1 }), dir = 'ruins/ensorcelled-thralls'; // D-1219: a place on seed 1's first board
+    const s = mapBoard(), dir = 'ruins/ensorcelled-thralls';
     remember(s, { kind: 'quest_won', people: [], place: dir, about: { ref: 'q1', name: 'Test', difficulty: 'easy' } });
     remember(s, { kind: 'quest_won', people: [], place: dir, about: { ref: 'q2', name: 'Test', difficulty: 'easy' } });
     expect(wonPlaces(s)).toEqual({ [dir]: 2 });
@@ -180,10 +199,16 @@ describe('D-1125: places on the map', () => {
     expect(placeOf(s, 'home/horde')).toMatchObject({ name: 'The war camp, always on the move', biome: 'savanna', region: 'south-west' });
   });
 
-  it('D-1146: each quest\'s way from the base in words: eight winds and leagues, ten a cell (display only)', () => {
-    const s = newGame({ seed: 1 }); // the base at cell (19, 15), 0-based (18, 14)
-    expect(s.quest.board.map(q => questRoute(s, q)!.line)).toEqual([
-      "The old gods' shrine · north-east of the base, 80 leagues · Forest", // D-1219: seed 1's board moved
+  it('D-1146: quest routes show a compass direction and ten leagues per painted tile', () => {
+    const s = mapBoard(); // seed 1 keeps the base in painted tile (19, 15)
+    const routes = s.quest.board.map(q => questRoute(s, q)!);
+    expect(routes.map(r => [r.dir, r.leagues])).toEqual([
+      ['north-east', 80],
+      ['north-east', 10],
+      ['north-west', 140],
+    ]);
+    expect(routes.map(r => r.line)).toEqual([
+      "The old gods' shrine · north-east of the base, 80 leagues · Forest",
       'The dig site · north-east of the base, 10 leagues · Desert',
       'The hijacked cathedral · north-west of the base, 140 leagues · Plains',
     ]);

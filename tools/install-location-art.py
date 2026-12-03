@@ -44,14 +44,22 @@ def cut_room(job, image, out):
 
 def cut_curios(job, image, out):
     width, height = image.size
-    if min(width, height) < 900:
+    output = job['output']
+    single_pair = len(output) == 2
+    # The tool can paint a single closed/open pair across a native landscape sheet.
+    min_height = 720 if single_pair else 900
+    if width < 900 or height < min_height:
         raise ValueError(f'expected a full-size sheet, got {width}×{height}')
     pixels = np.asarray(image)
     alpha = pixels[..., 3] / 255
     if (alpha <= 8 / 255).mean() < .10:
         raise ValueError('sheet needs a clear background')
-    masks = bulk.cellmasks(alpha)
-    output = job['output']
+    if single_pair and width >= height * 1.5:
+        # Treat the entire height as the top row so the divider cannot cut a tall state in half.
+        padded = bulk.cellmasks(np.pad(alpha, ((0, height), (0, 0))))
+        masks = {(0, col): padded[0, col][:height] for col in range(2)}
+    else:
+        masks = bulk.cellmasks(alpha)
     boxes = []
     for row in range(len(output) // 2):
         bounds = []

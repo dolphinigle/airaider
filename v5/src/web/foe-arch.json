@@ -3065,65 +3065,161 @@
     "type": "Skeletons",
     "cm": 172
   },
+  "skeletons--alchemist--boss": {
+    "type": "Skeletons",
+    "cm": 215,
+    "drawnCm": 215,
+    "splash": true
+  },
   "skeletons--animal-master": {
     "type": "Skeletons",
     "cm": 196
+  },
+  "skeletons--animal-master--boss": {
+    "type": "Skeletons",
+    "cm": 232,
+    "drawnCm": 232,
+    "splash": true
   },
   "skeletons--area-damage-wizard": {
     "type": "Skeletons",
     "cm": 180
   },
+  "skeletons--area-damage-wizard--boss": {
+    "type": "Skeletons",
+    "cm": 420,
+    "drawnCm": 263,
+    "splash": true
+  },
   "skeletons--balanced-fighter": {
     "type": "Skeletons",
     "cm": 180
+  },
+  "skeletons--balanced-fighter--boss": {
+    "type": "Skeletons",
+    "cm": 230,
+    "drawnCm": 230,
+    "splash": true
   },
   "skeletons--frontline-mage": {
     "type": "Skeletons",
     "cm": 188
   },
+  "skeletons--frontline-mage--boss": {
+    "type": "Skeletons",
+    "cm": 240,
+    "drawnCm": 240,
+    "splash": true
+  },
   "skeletons--guardian": {
     "type": "Skeletons",
     "cm": 185
+  },
+  "skeletons--guardian--boss": {
+    "type": "Skeletons",
+    "cm": 320,
+    "drawnCm": 255,
+    "splash": true
   },
   "skeletons--heavyweight": {
     "type": "Skeletons",
     "cm": 200
   },
+  "skeletons--heavyweight--boss": {
+    "type": "Skeletons",
+    "cm": 380,
+    "drawnCm": 241,
+    "splash": true
+  },
   "skeletons--hexer": {
     "type": "Skeletons",
     "cm": 185
+  },
+  "skeletons--hexer--boss": {
+    "type": "Skeletons",
+    "cm": 225,
+    "drawnCm": 225,
+    "splash": true
   },
   "skeletons--paladin": {
     "type": "Skeletons",
     "cm": 190
   },
+  "skeletons--paladin--boss": {
+    "type": "Skeletons",
+    "cm": 250,
+    "drawnCm": 250,
+    "splash": true
+  },
   "skeletons--rogue": {
     "type": "Skeletons",
     "cm": 182
+  },
+  "skeletons--rogue--boss": {
+    "type": "Skeletons",
+    "cm": 260,
+    "drawnCm": 191,
+    "splash": true
   },
   "skeletons--shooter": {
     "type": "Skeletons",
     "cm": 178
   },
+  "skeletons--shooter--boss": {
+    "type": "Skeletons",
+    "cm": 225,
+    "drawnCm": 225,
+    "splash": true
+  },
   "skeletons--single-target-wizard": {
     "type": "Skeletons",
     "cm": 190
+  },
+  "skeletons--single-target-wizard--boss": {
+    "type": "Skeletons",
+    "cm": 225,
+    "drawnCm": 225,
+    "splash": true
   },
   "skeletons--sniper": {
     "type": "Skeletons",
     "cm": 182
   },
+  "skeletons--sniper--boss": {
+    "type": "Skeletons",
+    "cm": 250,
+    "drawnCm": 250,
+    "splash": true
+  },
   "skeletons--support-mage": {
     "type": "Skeletons",
     "cm": 182
+  },
+  "skeletons--support-mage--boss": {
+    "type": "Skeletons",
+    "cm": 230,
+    "drawnCm": 230,
+    "splash": true
   },
   "skeletons--thrower": {
     "type": "Skeletons",
     "cm": 184
   },
+  "skeletons--thrower--boss": {
+    "type": "Skeletons",
+    "cm": 260,
+    "drawnCm": 260,
+    "splash": true
+  },
   "skeletons--witch": {
     "type": "Skeletons",
     "cm": 110
+  },
+  "skeletons--witch--boss": {
+    "type": "Skeletons",
+    "cm": 186,
+    "drawnCm": 186,
+    "splash": true
   },
   "slavers--alchemist": {
     "type": "Slavers",
@@ -3430,6 +3526,12 @@
     "cm": 168,
     "drawnCm": 168
   },
+  "southern-isles--animal-master--boss": {
+    "type": "Southern Isles",
+    "cm": 218,
+    "drawnCm": 218,
+    "splash": true
+  },
   "southern-isles--area-damage-wizard": {
     "type": "Southern Isles",
     "cm": 182,
@@ -3490,10 +3592,22 @@
     "cm": 168,
     "drawnCm": 168
   },
+  "southern-isles--hexer--boss": {
+    "type": "Southern Isles",
+    "cm": 206,
+    "drawnCm": 206,
+    "splash": true
+  },
   "southern-isles--paladin": {
     "type": "Southern Isles",
     "cm": 182,
     "drawnCm": 182
+  },
+  "southern-isles--paladin--boss": {
+    "type": "Southern Isles",
+    "cm": 222,
+    "drawnCm": 222,
+    "splash": true
   },
   "southern-isles--rogue": {
     "type": "Southern Isles",
@@ -3544,6 +3658,12 @@
     "cm": 178,
     "drawnCm": 178
   },
+  "southern-isles--support-mage--boss": {
+    "type": "Southern Isles",
+    "cm": 208,
+    "drawnCm": 208,
+    "splash": true
+  },
   "southern-isles--thrower": {
     "type": "Southern Isles",
     "cm": 170,
@@ -3559,6 +3679,12 @@
     "type": "Southern Isles",
     "cm": 170,
     "drawnCm": 170
+  },
+  "southern-isles--witch--boss": {
+    "type": "Southern Isles",
+    "cm": 204,
+    "drawnCm": 204,
+    "splash": true
   },
   "spirits--alchemist": {
     "type": "Spirits",
