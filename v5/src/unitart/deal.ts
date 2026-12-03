@@ -107,6 +107,8 @@ function lab(hx: string): [number, number, number] {
 const dist = (a: number[], b: number[]) => Math.hypot(...a.map((v, i) => v - b[i]!));
 
 /** D-0838: a large-bulge man's outfit has nothing hanging over the front. */
+/** The least Lab distance between two offered colours (point 956; Claude's: about a clearly different hue at the same lightness). */
+const MIN_LAB = 30;
 export const COVER = /\b(apron|tabard|flap|kilt|robes?|skirt|hakama|kimono|sarong|loin flap|faulds|tassets|long tunic)\b/i;
 
 export function dealSuggestions(input: ArtInput, seed: number): Deal {
@@ -123,14 +125,14 @@ export function dealSuggestions(input: ArtInput, seed: number): Deal {
   // nine single named colours, spread in Lab
   const seen = new Set<string>(), pool0: [string, string][] = [];
   for (const row of rows) for (const [n, hx] of row.colors) { const h = hx.toLowerCase(); if (!seen.has(h)) { seen.add(h); pool0.push([n, h]); } }
-  const pool = shuffle(r, pool0), cols: [string, string][] = pool.length ? [pool[0]!] : [];
-  while (cols.length < Math.min(9, pool.length)) {
-    let best: [string, string] | undefined, bestV = -Infinity;
-    for (const c of pool) {
-      const v = cols.includes(c) ? -1 : Math.min(...cols.map(d => dist(lab(c[1]), lab(d[1])))) * (0.75 + 0.5 * float(r));
-      if (v > bestV) { bestV = v; best = c; }
-    }
-    cols.push(best!);
+  // D-1103 point 956 (the designer: "the colors offered to the ai is varied right, not just the same 10 colors over and over"): farthest-first
+  // offered the table's extremes nearly every time (electric violet in 93% of elf women's deals); now the colours are taken in a shuffled
+  // order, each kept only when it stands at least MIN_LAB from those kept, the bar lowered until there are nine: spread apart, every
+  // colour about as likely
+  const pool = shuffle(r, pool0), cols: [string, string][] = [], want = Math.min(9, pool.length);
+  for (let bar = MIN_LAB; cols.length < want; bar *= 0.7) {
+    for (const c of pool) if (cols.length < want && !cols.includes(c) && cols.every(d => dist(lab(c[1]), lab(d[1])) >= bar)) cols.push(c);
+    if (bar < 1) break;
   }
   // gear: the fight style's rows (a non-fighter: its trade's), its own gender's tables, its own table first
   const key = input.battle.length
