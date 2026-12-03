@@ -1383,70 +1383,166 @@
     "type": "Eldritch",
     "cm": 168
   },
+  "eldritch--alchemist--boss": {
+    "type": "Eldritch",
+    "cm": 205,
+    "drawnCm": 205,
+    "splash": true
+  },
   "eldritch--animal-master": {
     "type": "Eldritch",
     "cm": 190
+  },
+  "eldritch--animal-master--boss": {
+    "type": "Eldritch",
+    "cm": 245,
+    "drawnCm": 245,
+    "splash": true
   },
   "eldritch--area-damage-wizard": {
     "type": "Eldritch",
     "cm": 178
   },
+  "eldritch--area-damage-wizard--boss": {
+    "type": "Eldritch",
+    "cm": 440,
+    "drawnCm": 294,
+    "splash": true
+  },
   "eldritch--balanced-fighter": {
     "type": "Eldritch",
     "cm": 182
   },
+  "eldritch--balanced-fighter--boss": {
+    "type": "Eldritch",
+    "cm": 265,
+    "drawnCm": 265,
+    "splash": true
+  },
   "eldritch--frontline-mage": {
     "type": "Eldritch",
     "cm": 198
+  },
+  "eldritch--frontline-mage--boss": {
+    "type": "Eldritch",
+    "cm": 290,
+    "drawnCm": 265,
+    "splash": true
   },
   "eldritch--guardian": {
     "type": "Eldritch",
     "cm": 205,
     "scale": 1.025
   },
+  "eldritch--guardian--boss": {
+    "type": "Eldritch",
+    "cm": 330,
+    "drawnCm": 222,
+    "splash": true
+  },
   "eldritch--heavyweight": {
     "type": "Eldritch",
     "cm": 240,
     "scale": 1.2
   },
+  "eldritch--heavyweight--boss": {
+    "type": "Eldritch",
+    "cm": 300,
+    "drawnCm": 275,
+    "splash": true
+  },
   "eldritch--hexer": {
     "type": "Eldritch",
     "cm": 190
+  },
+  "eldritch--hexer--boss": {
+    "type": "Eldritch",
+    "cm": 220,
+    "drawnCm": 220,
+    "splash": true
   },
   "eldritch--paladin": {
     "type": "Eldritch",
     "cm": 206,
     "scale": 1.03
   },
+  "eldritch--paladin--boss": {
+    "type": "Eldritch",
+    "cm": 250,
+    "drawnCm": 250,
+    "splash": true
+  },
   "eldritch--rogue": {
     "type": "Eldritch",
     "cm": 176
+  },
+  "eldritch--rogue--boss": {
+    "type": "Eldritch",
+    "cm": 225,
+    "drawnCm": 225,
+    "splash": true
   },
   "eldritch--shooter": {
     "type": "Eldritch",
     "cm": 172
   },
+  "eldritch--shooter--boss": {
+    "type": "Eldritch",
+    "cm": 205,
+    "drawnCm": 205,
+    "splash": true
+  },
   "eldritch--single-target-wizard": {
     "type": "Eldritch",
     "cm": 180
+  },
+  "eldritch--single-target-wizard--boss": {
+    "type": "Eldritch",
+    "cm": 260,
+    "drawnCm": 260,
+    "splash": true
   },
   "eldritch--sniper": {
     "type": "Eldritch",
     "cm": 210,
     "scale": 1.05
   },
+  "eldritch--sniper--boss": {
+    "type": "Eldritch",
+    "cm": 245,
+    "drawnCm": 245,
+    "splash": true
+  },
   "eldritch--support-mage": {
     "type": "Eldritch",
     "cm": 172
+  },
+  "eldritch--support-mage--boss": {
+    "type": "Eldritch",
+    "cm": 220,
+    "drawnCm": 220,
+    "splash": true
   },
   "eldritch--thrower": {
     "type": "Eldritch",
     "cm": 208,
     "scale": 1.04
   },
+  "eldritch--thrower--boss": {
+    "type": "Eldritch",
+    "cm": 340,
+    "drawnCm": 264,
+    "splash": true
+  },
   "eldritch--witch": {
     "type": "Eldritch",
     "cm": 176
+  },
+  "eldritch--witch--boss": {
+    "type": "Eldritch",
+    "cm": 270,
+    "drawnCm": 257,
+    "splash": true
   },
   "elven-woods--alchemist": {
     "type": "Elven Woods",
@@ -3820,6 +3916,12 @@
     "type": "Vampires",
     "cm": 168
   },
+  "vampires--alchemist--boss": {
+    "type": "Vampires",
+    "cm": 212,
+    "drawnCm": 212,
+    "splash": true
+  },
   "vampires--animal-master": {
     "type": "Vampires",
     "cm": 170
@@ -3828,26 +3930,62 @@
     "type": "Vampires",
     "cm": 160
   },
+  "vampires--area-damage-wizard--boss": {
+    "type": "Vampires",
+    "cm": 230,
+    "drawnCm": 230,
+    "splash": true
+  },
   "vampires--balanced-fighter": {
     "type": "Vampires",
     "cm": 168
+  },
+  "vampires--balanced-fighter--boss": {
+    "type": "Vampires",
+    "cm": 210,
+    "drawnCm": 210,
+    "splash": true
   },
   "vampires--frontline-mage": {
     "type": "Vampires",
     "cm": 192
   },
+  "vampires--frontline-mage--boss": {
+    "type": "Vampires",
+    "cm": 232,
+    "drawnCm": 232,
+    "splash": true
+  },
   "vampires--guardian": {
     "type": "Vampires",
     "cm": 186
+  },
+  "vampires--guardian--boss": {
+    "type": "Vampires",
+    "cm": 230,
+    "drawnCm": 230,
+    "splash": true
   },
   "vampires--heavyweight": {
     "type": "Vampires",
     "cm": 220,
     "scale": 1.1
   },
+  "vampires--heavyweight--boss": {
+    "type": "Vampires",
+    "cm": 290,
+    "drawnCm": 260,
+    "splash": true
+  },
   "vampires--hexer": {
     "type": "Vampires",
     "cm": 95
+  },
+  "vampires--hexer--boss": {
+    "type": "Vampires",
+    "cm": 210,
+    "drawnCm": 210,
+    "splash": true
   },
   "vampires--paladin": {
     "type": "Vampires",
@@ -3857,17 +3995,41 @@
     "type": "Vampires",
     "cm": 140
   },
+  "vampires--rogue--boss": {
+    "type": "Vampires",
+    "cm": 210,
+    "drawnCm": 210,
+    "splash": true
+  },
   "vampires--shooter": {
     "type": "Vampires",
     "cm": 165
+  },
+  "vampires--shooter--boss": {
+    "type": "Vampires",
+    "cm": 205,
+    "drawnCm": 205,
+    "splash": true
   },
   "vampires--single-target-wizard": {
     "type": "Vampires",
     "cm": 182
   },
+  "vampires--single-target-wizard--boss": {
+    "type": "Vampires",
+    "cm": 212,
+    "drawnCm": 212,
+    "splash": true
+  },
   "vampires--sniper": {
     "type": "Vampires",
     "cm": 174
+  },
+  "vampires--sniper--boss": {
+    "type": "Vampires",
+    "cm": 215,
+    "drawnCm": 215,
+    "splash": true
   },
   "vampires--support-mage": {
     "type": "Vampires",
@@ -3876,6 +4038,12 @@
   "vampires--thrower": {
     "type": "Vampires",
     "cm": 192
+  },
+  "vampires--thrower--boss": {
+    "type": "Vampires",
+    "cm": 270,
+    "drawnCm": 270,
+    "splash": true
   },
   "vampires--witch": {
     "type": "Vampires",

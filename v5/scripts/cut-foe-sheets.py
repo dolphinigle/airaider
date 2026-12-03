@@ -244,14 +244,23 @@ def figure_v76(ua, line, alpha, divider_edges, pixels=None):
                  (right, figure.T[::-1], pixels.transpose(1, 0, 2)[::-1]))
         for divider, side, colors in bands:
             if not divider: continue
-            r, g, b, a = colors[:8].astype(int).transpose(2, 0, 1)
+            r, g, b, a = colors[:21].astype(int).transpose(2, 0, 1)
+            teal = (g - r >= 24) & (b - r >= 12)
             visible = side[:8]
-            trace = visible & (g - r >= 24) & (b - r >= 12)
+            trace = visible & teal[:8]
             mostly_teal = np.count_nonzero(trace) >= .9 * np.count_nonzero(visible)
-            weak_only = not np.any(visible & (a > 75))
-            if ((weak_only or mostly_teal) and not np.any(visible & (a > 140))
+            weak_only = not np.any(visible & (a[:8] > 75))
+            if ((weak_only or mostly_teal) and not np.any(visible & (a[:8] > 140))
                     and np.count_nonzero(trace.any(0)) >= 24):
                 visible[trace] = False
+            # A thicker trace is removable only with a visible gap to the art.
+            fringe = side[:14]
+            trace = fringe & teal[:14]
+            separated = not np.any(side[14:21] & (a[14:21] > 50))
+            if (separated and not np.any(fringe & (a[:14] > 180))
+                    and np.count_nonzero(trace) >= .9 * np.count_nonzero(fringe)
+                    and np.count_nonzero(trace.any(0)) >= 24):
+                fringe[trace] = False
     height, width = figure.shape
     fringe = np.zeros_like(figure)
     if top: fringe[:2] = True
