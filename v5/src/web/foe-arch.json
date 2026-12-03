@@ -43,6 +43,11 @@
     "drawnCm": 240,
     "splash": true
   },
+  "bandits--balanced-fighter--elite": {
+    "type": "Bandits",
+    "cm": 205,
+    "drawnCm": 205
+  },
   "bandits--frontline-mage": {
     "type": "Bandits",
     "cm": 176,
@@ -75,6 +80,11 @@
     "cm": 262,
     "drawnCm": 262,
     "splash": true
+  },
+  "bandits--heavyweight--elite": {
+    "type": "Bandits",
+    "cm": 200,
+    "drawnCm": 200
   },
   "bandits--hexer": {
     "type": "Bandits",
@@ -109,6 +119,11 @@
     "drawnCm": 226,
     "splash": true
   },
+  "bandits--rogue--elite": {
+    "type": "Bandits",
+    "cm": 185,
+    "drawnCm": 185
+  },
   "bandits--shooter": {
     "type": "Bandits",
     "cm": 172,
@@ -119,6 +134,11 @@
     "cm": 225,
     "drawnCm": 225,
     "splash": true
+  },
+  "bandits--shooter--elite": {
+    "type": "Bandits",
+    "cm": 189,
+    "drawnCm": 189
   },
   "bandits--single-target-wizard": {
     "type": "Bandits",
@@ -141,6 +161,11 @@
     "cm": 222,
     "drawnCm": 222,
     "splash": true
+  },
+  "bandits--sniper--elite": {
+    "type": "Bandits",
+    "cm": 196,
+    "drawnCm": 196
   },
   "bandits--support-mage": {
     "type": "Bandits",
@@ -623,6 +648,11 @@
     "drawnCm": 238,
     "splash": true
   },
+  "celestials--alchemist--elite": {
+    "type": "Celestials",
+    "cm": 194,
+    "drawnCm": 194
+  },
   "celestials--animal-master": {
     "type": "Celestials",
     "cm": 192,
@@ -633,6 +663,11 @@
     "cm": 238,
     "drawnCm": 238,
     "splash": true
+  },
+  "celestials--animal-master--elite": {
+    "type": "Celestials",
+    "cm": 211,
+    "drawnCm": 211
   },
   "celestials--area-damage-wizard": {
     "type": "Celestials",
@@ -645,6 +680,11 @@
     "drawnCm": 256,
     "splash": true
   },
+  "celestials--area-damage-wizard--elite": {
+    "type": "Celestials",
+    "cm": 224,
+    "drawnCm": 224
+  },
   "celestials--balanced-fighter": {
     "type": "Celestials",
     "cm": 208,
@@ -655,6 +695,11 @@
     "cm": 245,
     "drawnCm": 245,
     "splash": true
+  },
+  "celestials--balanced-fighter--elite": {
+    "type": "Celestials",
+    "cm": 229,
+    "drawnCm": 229
   },
   "celestials--frontline-mage": {
     "type": "Celestials",
@@ -667,6 +712,11 @@
     "drawnCm": 252,
     "splash": true
   },
+  "celestials--frontline-mage--elite": {
+    "type": "Celestials",
+    "cm": 235,
+    "drawnCm": 235
+  },
   "celestials--guardian": {
     "type": "Celestials",
     "cm": 216,
@@ -677,6 +727,11 @@
     "cm": 330,
     "drawnCm": 278,
     "splash": true
+  },
+  "celestials--guardian--elite": {
+    "type": "Celestials",
+    "cm": 238,
+    "drawnCm": 238
   },
   "celestials--heavyweight": {
     "type": "Celestials",
@@ -689,6 +744,11 @@
     "drawnCm": 253,
     "splash": true
   },
+  "celestials--heavyweight--elite": {
+    "type": "Celestials",
+    "cm": 253,
+    "drawnCm": 253
+  },
   "celestials--hexer": {
     "type": "Celestials",
     "cm": 170,
@@ -699,6 +759,11 @@
     "cm": 300,
     "drawnCm": 278,
     "splash": true
+  },
+  "celestials--hexer--elite": {
+    "type": "Celestials",
+    "cm": 187,
+    "drawnCm": 187
   },
   "celestials--paladin": {
     "type": "Celestials",
@@ -711,6 +776,11 @@
     "drawnCm": 248,
     "splash": true
   },
+  "celestials--paladin--elite": {
+    "type": "Celestials",
+    "cm": 233,
+    "drawnCm": 233
+  },
   "celestials--rogue": {
     "type": "Celestials",
     "cm": 150,
@@ -721,6 +791,11 @@
     "cm": 232,
     "drawnCm": 232,
     "splash": true
+  },
+  "celestials--rogue--elite": {
+    "type": "Celestials",
+    "cm": 165,
+    "drawnCm": 165
   },
   "celestials--shooter": {
     "type": "Celestials",
@@ -733,6 +808,11 @@
     "drawnCm": 232,
     "splash": true
   },
+  "celestials--shooter--elite": {
+    "type": "Celestials",
+    "cm": 105,
+    "drawnCm": 105
+  },
   "celestials--single-target-wizard": {
     "type": "Celestials",
     "cm": 200,
@@ -743,6 +823,11 @@
     "cm": 380,
     "drawnCm": 254,
     "splash": true
+  },
+  "celestials--single-target-wizard--elite": {
+    "type": "Celestials",
+    "cm": 220,
+    "drawnCm": 220
   },
   "celestials--sniper": {
     "type": "Celestials",
@@ -755,6 +840,11 @@
     "drawnCm": 252,
     "splash": true
   },
+  "celestials--sniper--elite": {
+    "type": "Celestials",
+    "cm": 227,
+    "drawnCm": 227
+  },
   "celestials--support-mage": {
     "type": "Celestials",
     "cm": 200,
@@ -765,6 +855,11 @@
     "cm": 240,
     "drawnCm": 240,
     "splash": true
+  },
+  "celestials--support-mage--elite": {
+    "type": "Celestials",
+    "cm": 220,
+    "drawnCm": 220
   },
   "celestials--thrower": {
     "type": "Celestials",
@@ -777,6 +872,11 @@
     "drawnCm": 245,
     "splash": true
   },
+  "celestials--thrower--elite": {
+    "type": "Celestials",
+    "cm": 233,
+    "drawnCm": 233
+  },
   "celestials--witch": {
     "type": "Celestials",
     "cm": 180,
@@ -787,6 +887,11 @@
     "cm": 240,
     "drawnCm": 240,
     "splash": true
+  },
+  "celestials--witch--elite": {
+    "type": "Celestials",
+    "cm": 198,
+    "drawnCm": 198
   },
   "constructs--alchemist": {
     "type": "Constructs",
@@ -799,6 +904,11 @@
     "drawnCm": 240,
     "splash": true
   },
+  "constructs--alchemist--elite": {
+    "type": "Constructs",
+    "cm": 185,
+    "drawnCm": 185
+  },
   "constructs--animal-master": {
     "type": "Constructs",
     "cm": 172,
@@ -809,6 +919,11 @@
     "cm": 205,
     "drawnCm": 205,
     "splash": true
+  },
+  "constructs--animal-master--elite": {
+    "type": "Constructs",
+    "cm": 189,
+    "drawnCm": 189
   },
   "constructs--area-damage-wizard": {
     "type": "Constructs",
@@ -821,6 +936,11 @@
     "drawnCm": 222,
     "splash": true
   },
+  "constructs--area-damage-wizard--elite": {
+    "type": "Constructs",
+    "cm": 132,
+    "drawnCm": 132
+  },
   "constructs--balanced-fighter": {
     "type": "Constructs",
     "cm": 195,
@@ -832,6 +952,11 @@
     "drawnCm": 240,
     "splash": true
   },
+  "constructs--balanced-fighter--elite": {
+    "type": "Constructs",
+    "cm": 215,
+    "drawnCm": 215
+  },
   "constructs--frontline-mage": {
     "type": "Constructs",
     "cm": 200,
@@ -842,6 +967,11 @@
     "cm": 250,
     "drawnCm": 250,
     "splash": true
+  },
+  "constructs--frontline-mage--elite": {
+    "type": "Constructs",
+    "cm": 220,
+    "drawnCm": 220
   },
   "constructs--guardian": {
     "type": "Constructs",
@@ -870,6 +1000,11 @@
     "drawnCm": 226,
     "splash": true
   },
+  "constructs--heavyweight--elite": {
+    "type": "Constructs",
+    "cm": 253,
+    "drawnCm": 243
+  },
   "constructs--hexer": {
     "type": "Constructs",
     "cm": 200,
@@ -880,6 +1015,11 @@
     "cm": 330,
     "drawnCm": 283,
     "splash": true
+  },
+  "constructs--hexer--elite": {
+    "type": "Constructs",
+    "cm": 220,
+    "drawnCm": 220
   },
   "constructs--paladin": {
     "type": "Constructs",
@@ -892,6 +1032,11 @@
     "drawnCm": 244,
     "splash": true
   },
+  "constructs--paladin--elite": {
+    "type": "Constructs",
+    "cm": 226,
+    "drawnCm": 226
+  },
   "constructs--rogue": {
     "type": "Constructs",
     "cm": 180,
@@ -902,6 +1047,11 @@
     "cm": 260,
     "drawnCm": 260,
     "splash": true
+  },
+  "constructs--rogue--elite": {
+    "type": "Constructs",
+    "cm": 198,
+    "drawnCm": 198
   },
   "constructs--shooter": {
     "type": "Constructs",
@@ -914,6 +1064,11 @@
     "drawnCm": 220,
     "splash": true
   },
+  "constructs--shooter--elite": {
+    "type": "Constructs",
+    "cm": 110,
+    "drawnCm": 110
+  },
   "constructs--single-target-wizard": {
     "type": "Constructs",
     "cm": 180,
@@ -924,6 +1079,11 @@
     "cm": 320,
     "drawnCm": 299,
     "splash": true
+  },
+  "constructs--single-target-wizard--elite": {
+    "type": "Constructs",
+    "cm": 198,
+    "drawnCm": 198
   },
   "constructs--sniper": {
     "type": "Constructs",
@@ -936,6 +1096,11 @@
     "drawnCm": 300,
     "splash": true
   },
+  "constructs--sniper--elite": {
+    "type": "Constructs",
+    "cm": 187,
+    "drawnCm": 187
+  },
   "constructs--support-mage": {
     "type": "Constructs",
     "cm": 195,
@@ -946,6 +1111,11 @@
     "cm": 330,
     "drawnCm": 239,
     "splash": true
+  },
+  "constructs--support-mage--elite": {
+    "type": "Constructs",
+    "cm": 215,
+    "drawnCm": 215
   },
   "constructs--thrower": {
     "type": "Constructs",
@@ -958,6 +1128,11 @@
     "drawnCm": 272,
     "splash": true
   },
+  "constructs--thrower--elite": {
+    "type": "Constructs",
+    "cm": 209,
+    "drawnCm": 209
+  },
   "constructs--witch": {
     "type": "Constructs",
     "cm": 190,
@@ -968,6 +1143,11 @@
     "cm": 260,
     "drawnCm": 260,
     "splash": true
+  },
+  "constructs--witch--elite": {
+    "type": "Constructs",
+    "cm": 209,
+    "drawnCm": 209
   },
   "cultists--alchemist": {
     "type": "Cultists",

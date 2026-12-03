@@ -20,11 +20,11 @@ At the first subscription reset, 1,125 of 2,032 enemy sources and 1,363 of 2,380
 
 ## Resumed production
 
-At 2026-12-03 21:49:48 UTC, 4,101 of 4,412 sources had passed. The game registry and runtime paths verify 1,359 new sets (560 boss, 352 normal and 447 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,919/2,032 and LOCATION sources are at 2,182/2,380. 120 new or restored sites have installed cuts, and 340 sites are active. 1118 new sets have ten-frame Luna effects reads. 241 use the game's alpha-based effects fallback.
+At 2026-12-03 22:19:04 UTC, 4,189 of 4,412 sources had passed. The game registry and runtime paths verify 1,395 new sets (560 boss, 352 normal and 483 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,956/2,032 and LOCATION sources are at 2,233/2,380. 123 new or restored sites have installed cuts, and 350 sites are active. 1187 new sets have ten-frame Luna effects reads. 208 use the game's alpha-based effects fallback.
 
-The 1,350-set Luna review passed Elven Woods Paladin and Golems Thrower, including the detached rock in the throw pose. Wolfkin Tribes has eight staged sites. Its Unoccupied Crown room now has real sky alpha and a solid floor after a focused repair.
+Wolfkin Tribes added ten sites. All 350 active PNGs match the native cuts Luna reviewed. The Stirrup Pool repair changed only 30,833 sky alpha samples and preserved every RGB sample, the ropes, the basin details and the full floor. Typecheck, 33 affected tests and the isolated server checks passed.
 
-Finish and review Wolfkin Tribes and Zombies. Continue eligible elites and ten-frame effects reads. Three elite moderation holds remain.
+Finish and review the ten Zombies sites. Continue eligible elite sheets and effects reads. Slimes Rogue, Devils Shooter and Dragons Paladin elite remain on moderation hold.
 
 
 ## Production checks
