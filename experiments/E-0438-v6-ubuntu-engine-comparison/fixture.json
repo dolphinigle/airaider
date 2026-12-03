@@ -1,0 +1,7 @@
+{
+  "width": 1280, "height": 720, "beatSeconds": 1.5,
+  "beats": ["fire slash", "fire axe", "frost shot", "spirit ward", "storm bolt", "heavy chop", "poison hit", "elite aura"],
+  "particles": {"low":128, "medium":256, "high":512},
+  "company": {"week":24, "gold":120, "food":16, "wages":12, "questPay":28, "huntFood":6},
+  "actors": [{"name":"Brann","x":390,"ground":600,"height":330},{"name":"Orc","x":880,"ground":600,"height":380}]
+}

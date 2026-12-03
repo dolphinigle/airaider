@@ -103,9 +103,9 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; font-size: 13.5px
 
 <main>
 <header class="top">
-  <div class="eyebrow">airaider · after prototype v5</div>
+  <div class="eyebrow">airaider · v6 production design</div>
   <h1>Final Game Blueprint</h1>
-  <p class="lede">v5 is the last prototype. This page is the frame the real game is built on: how to build it so it stays easy to change, how a scenario can rewrite the game's rules without new code, and the reminders the designer wants carried over.</p>
+  <p class="lede">v5 is the last prototype. v6 is the Steam game. This page is the frame the real game is built on: how to build it so it stays easy to change, how a scenario can rewrite the game's rules without new code, and the reminders the designer wants carried over.</p>
   <div class="meta">
     <span class="chip">Ruling <b>D-1103 point 334</b></span>
     <span class="chip">Source <b>docs/design/final-game.artifact.html</b></span>
@@ -137,7 +137,7 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; font-size: 13.5px
   <h3>The first step after v5: a vertical slice</h3>
   <p>v5 proves the fun, every system together and much of the presentation. It does not prove the engine, the final art style for non-splash art, this page's architecture in real code, final UI polish, music or performance on integrated graphics. So the real build starts with a vertical slice: a stretch of one scenario's mid game, where most systems run at once (a tier 2 to 3 company with captives, relics, battle items, factions and events in play), in the chosen engine, on the new architecture, at shipping quality. It starts from a prepared mid-game save. The designer, 2026-11-25: "ok sounds good", then "correction tho, vertical slice is usually mid game not early game". It is the first milestone of the real game, not a throwaway.</p>
   <p><b>Its side goal is the Steam page</b> (the designer: "i think a side goal of vertical slice is we want to use it to make the steam page too" / "so we can start gathering wishlists"). The slice supplies the gameplay trailer, at least 5 screenshots at 1920x1080, and the capsule art. With those, the Coming Soon page goes up and wishlists start collecting long before release. The demo for Next Fest builds on the same work later.</p>
-  <p>The v5 code structure does not carry over. The real game is designed from scratch around the preload rule (D-0720), with the parts below built in from the start.</p>
+  <p>v6 is coded from scratch. The real game is designed from scratch around the preload rule (D-0720), with the parts below built in from the start.</p>
 </section>
 
 <section id="goals">
@@ -155,13 +155,14 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; font-size: 13.5px
 
 <section id="arch">
   <h2><span class="n">3</span>The architecture</h2>
-  <p>One line of steps from content to screen. The two shaded steps are where scenarios get their power: the resolver merges a scenario into the base, and the derivation re-balances the result.</p>
+  <p>The resolver applies each scenario to the base pack. The balance checks verify its swaps against the common table derived once from the paper.</p>
+  <p>The <a href="../decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md">v6 production architecture proposal (FT-068)</a> describes where a turn runs, what the Steam game and AI server share, and how player redraws and studio batches use the same recipe.</p>
   <div class="scroll" role="img" aria-label="Pipeline: content packs, resolver, ruleset, balance derivation, simulation core, views">
     <div class="flow">
       <div class="step"><span class="k">Author</span><b>Content packs</b><span>Base pack, the scenario's patch, the difficulty patch, mods. Plain data files.</span></div>
       <div class="step key"><span class="k">Load</span><b>Resolver</b><span>Applies patches in order, checks every schema and every reference, and reports what a patch breaks.</span></div>
       <div class="step"><span class="k">Result</span><b>Ruleset</b><span>The resolved, read-only content of this game: what exists and how it connects.</span></div>
-      <div class="step key"><span class="k">Balance</span><b>Derivation</b><span>The paper: tunables plus the ruleset give every number, with its source. Rule checks run here.</span></div>
+      <div class="step key"><span class="k">Balance</span><b>Derivation</b><span>The paper derives the base table once. Rule checks verify the resolved scenario against it.</span></div>
       <div class="step"><span class="k">Play</span><b>Simulation core</b><span>Systems, state, commands, an event log, named random streams. No screen.</span></div>
       <div class="step"><span class="k">Read</span><b>Views</b><span>GUI, text UI, AI preload jobs, saves, replays, tests.</span></div>
     </div>
@@ -228,7 +229,7 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; font-size: 13.5px
     <li>Low, Medium and High graphics settings that run smoothly on integrated graphics;</li>
     <li>full screen.</li>
   </ul>
-  <p>E-0389's comparison: Godot 4 is the best all-round fit, and PixiJS in Electron the smallest move from v5. Whichever wins, the core above is the same. Its data and rules are engine-free.</p>
+  <p>The <a href="../decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md">v6 architecture proposal</a> recommends one vertical slice, starting in Godot. Test a busy battle and a jobs interaction early. A targeted comparison in PixiJS and React is warranted if either exposes an engine limitation.</p>
 </section>
 
 <section id="scen">
@@ -304,7 +305,7 @@ systems: { captives: on }</pre>
       <tr><td><b>Memories and the chronicle</b></td><td>One system: each merc's memory ledger, readable by the player, never part of Morale, tied to relationships. The company chronicle is the same records. The ledger is cheap; mercs recalling memories in dialogue is the full system, likely after 1.0.</td><td><span class="tag t-final">wanted</span> FT-038</td></tr>
       <tr><td><b>An ending</b></td><td>For now: reach a set Prestige. Later each scenario has its own ending.</td><td><span class="tag t-final">wanted</span> FT-039</td></tr>
       <tr><td>Body type as a trait</td><td>Open question: should the picture's body type become a trait?</td><td><span class="tag t-final">question</span> FT-008</td></tr>
-      <tr><td>Events, relationships, factions</td><td>Built in v5 first (section 1); the real game ports them.</td><td><span class="tag t-v5">v5</span> FT-006, 007, 023, 024</td></tr>
+      <tr><td>Events, relationships, factions</td><td>Designed in v5 and implemented afresh in v6.</td><td><span class="tag t-v5">v5</span> FT-006, 007, 023, 024</td></tr>
       <tr><td colspan="3"><b>Presentation and tech</b></td></tr>
       <tr><td>Engine choice</td><td>The requirements are listed in 3.8.</td><td><span class="tag t-final">after v5</span> FT-031</td></tr>
       <tr><td>Full screen, graphics settings</td><td>Full screen on every screen; Low, Medium and High.</td><td><span class="tag t-final">final game</span> FT-029</td></tr>

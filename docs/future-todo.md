@@ -606,7 +606,7 @@ The designer, verbatim: "note for final version: room images are kinda too simil
 
 ## FT-068 — The real game's architecture: the game, the AI server and the content scripts
 
-**Status:** for the full game, a design task before the real build. **Reported:** 2026-12-03
+**Status:** the [v6 architecture proposal](decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) is ready for review before the vertical slice. **Reported:** 2026-12-03
 
 The designer, verbatim: "need to decide game ARCHITECTURE, in particular, we have ai server, game, and "scripts" like regenerating unit iamges, need to design the structure (probably part of ai server arch? unsure but yea)."
 
@@ -615,13 +615,7 @@ The v5 prototype runs three kinds of code in loose places:
 - **The AI server:** today's prompt proxy (`v5/server`, `src/ai/proxy.ts`), which becomes FT-064's server with the prompt templates, the provider keys and the credit ledger (D-1227, proposed).
 - **The content scripts:** the redraw pipeline (`server/unitart.ts`, `server/unitart/cut.py`), batch art runs, data porting (`scripts/port-data.mjs`), balance tools (`tools/balance`) and experiment scripts.
 
-To decide:
-- where each kind lives;
-- which parts ship to players, and which run only on our machines or the AI server;
-- how the in-game redraw (a player's request) and our own batch runs share one pipeline;
-- how the pieces talk to each other.
-
-The designer's first guess is that the scripts belong to the AI server's architecture; to be settled.
+The proposal places campaign rules in one local library shared by the Steam game and CLI. The AI service and game share versioned messages. Live art workers and studio batches share a private generation package. Balance derivation, content compilation and release packaging run on author machines or in the build.
 
 Builds on FT-064 (our own AI server) and D-1227 (its production design, Cloud Run), and on the monorepo sketch on the AI server page, design/ai-server.artifact.html.
 
