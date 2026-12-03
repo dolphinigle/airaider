@@ -10,11 +10,12 @@
 //     from its source and flying into the bag (the bag bumps, a chime by rarity);
 //   - a battle item taking effect: its icon and name popped big over its carrier (D-1119); each merc's packed item on its card in the strip;
 //   - speed tabs (2× by default, remembered), Pause (or the space bar), Skip (plays none, jumps to the result), Auto or a click before
-//     fights and claims (point 182), Low/Medium/High graphics (point 195), the log (the text UI's lines).
+//     fights and claims (point 182), Low/Medium/High graphics (point 195), the log (the text UI's lines);
+//   - a click on a foe pauses and opens its card (RunFoe.tsx; the designer 2026-12-04): its stats and splash; closing it plays on.
 // No result card after each fight (point 186): the full stats show once, on the reward screen.
 
 import { memo, useEffect, useRef, useState, type CSSProperties } from 'react';
-import type { GameState, Merc, Run as RunT } from '../../engine/types';
+import type { Foe, GameState, Merc, Run as RunT } from '../../engine/types';
 import { BATTLE_ITEM, itemGlyph, typeLabel } from '../../engine/data';
 import { aiRequests, checkPreview, checkStakeText, choices, downCostText, dropWords, nextFight, placeText, restClear } from '../../engine/index';
 import { SKILL_ICON, byId, cap, mercImg, pct } from '../look';
@@ -23,6 +24,7 @@ import { Face } from '../ui';
 import { CountUp, Drawer, Gauge, IconBtn, NodeChip, Ring, Tabs, tip, useUnitCard, type ChipState } from '../kit';
 import { preloadVoices, speak, type VoiceKey } from '../voice';
 import { ModChips, TypeChips } from './parts';
+import { FoeCard, type FoeLive } from './RunFoe';
 import type { ScreenProps } from './props';
 import { SkillIcon } from '../SkillIcon';
 import { StageView, foeSheet, type Quality, type Stage, type StageBeat } from '../stage';
@@ -154,12 +156,15 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
   const [fighting, setFighting] = useState(false);
   const [used, setUsed] = useState<Record<string, boolean>>({}); // D-1119: a once-a-quest item used up as it shows
   const [quality, setQuality] = useState<Quality>(loadGfx);
+  const [foeId, setFoeId] = useState<string | null>(null); // the foe whose card is open (the run holds under it)
+  const foesRef = useRef(new Map<string, Foe>()); // every foe dealt so far, by id (the stage's actor ids)
+  const foeOpen = useRef(false); foeOpen.current = !!foeId;
   const auto = prefs.auto ?? true;
   const stageRef = useRef<Stage | null>(null);
   const rootRef = useRef<HTMLDivElement | null>(null), fxRef = useRef<HTMLDivElement | null>(null), bagRef = useRef<HTMLDivElement | null>(null), goldRef = useRef<HTMLSpanElement | null>(null);
   const words = useRef<Record<string, string>>({});
   const seq = useRef(1);
-  const carded = !!card.openId;
+  const carded = !!card.openId || !!foeId; // a unit's or a foe's card holds the run
   // the play clock: every wait of the overlays runs on it (scaled by the speed, held while paused, at once under Skip)
   const ctl = useRef({ ms: 0, frame: 0, speed: prefs.speed as number, paused: false, all: false, auto, waits: [] as { at: number; ok: () => void }[], gate: null as (() => void) | null, boss: null as (() => void) | null });
   const c0 = ctl.current;
@@ -172,7 +177,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
   useEffect(() => { preloadVoices(squad.map(id => first.current.roster.mercs.find(m => m.id === id))); }, []); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { // the space bar pauses; Enter answers the click before a fight or a claim
     const key = (e: KeyboardEvent): void => {
-      if (e.repeat || (e.target as HTMLElement | null)?.closest('input, textarea, select, [contenteditable]')) return;
+      if (e.repeat || foeOpen.current || (e.target as HTMLElement | null)?.closest('input, textarea, select, [contenteditable]')) return;
       if (e.code === 'Space') { e.preventDefault(); setPaused(p => !p); }
       else if (e.code === 'Enter' && ctl.current.gate) { e.preventDefault(); ctl.current.gate(); }
     };
@@ -364,6 +369,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
         while (aiOn && !c.all && !tk.dead && Date.now() < until && aiRequests(live.current).some(r => r.id === afterId)) await new Promise(ok => setTimeout(ok, 150));
         if (tk.dead) return;
         const foes = nextFight(cur)?.foes ?? null;
+        for (const f of foes ?? []) foesRef.current.set(f.id, f);
         const r = act(ch.cmd);
         if (!r || r.state === cur) break;
         if (st && !c.all) {
@@ -399,8 +405,30 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
   const cutMerc = cut ? mercs.find(m => m.id === cut.actor) : undefined;
   const skip = (): void => { const c = ctl.current; c.all = true; stageRef.current?.skip(); c.gate?.(); c.boss?.(); for (const w of c.waits.splice(0)) w.ok(); setCheck(null); setBoss(null); setCut(null); };
   const style = { ['--spd' as string]: prefs.speed } as CSSProperties;
+  /** the foe on the stage under a page point (its figure's box from its head and ground points), or null */
+  const foeAt = (x: number, y: number): string | null => {
+    const st = stageRef.current; if (!st) return null;
+    const r = st.cv.getBoundingClientRect(), px = x - r.left, py = y - r.top;
+    let best: string | null = null, bd = Infinity;
+    for (const [id, a] of st.actors) {
+      if (a.side !== 'foe' || a.alpha < 0.2 || !foesRef.current.has(id)) continue;
+      const h = st.screenPos(id, 'head'), g = st.screenPos(id, 'ground'); if (!h || !g) continue;
+      const tall = Math.max(40, g.y - h.y), half = Math.max(28, tall * 0.35), cx = (h.x + g.x) / 2;
+      if (py < h.y - tall * 0.25 || py > g.y + 12 || Math.abs(px - cx) > half) continue;
+      if (Math.abs(px - cx) < bd) { bd = Math.abs(px - cx); best = id; }
+    }
+    return best;
+  };
+  const foeLive = (id: string): FoeLive | null => {
+    const a = stageRef.current?.actors.get(id); if (!a?.bars) return null;
+    const status = [a.st.stun && 'Stunned', a.st.weak && 'Weakened', a.st.mark && 'Marked', a.st.dot && 'Taking damage over time', (a.bars.shield ?? 0) >= 1 && `Shield ${Math.round(a.bars.shield!)}`].filter((x): x is string => !!x);
+    return { hp: Math.max(0, a.bars.hp), max: a.bars.max, down: a.dead, status };
+  };
+  const shownFoe = foeId ? foesRef.current.get(foeId) ?? null : null;
   return (
-    <section ref={rootRef} className={`qp${paused || carded ? ' paused' : ''}${fighting ? ' fighting' : ''}`} data-testid="run-stage" style={style}>
+    <section ref={rootRef} className={`qp${paused || carded ? ' paused' : ''}${fighting ? ' fighting' : ''}`} data-testid="run-stage" style={style}
+      onClick={e => { const st = stageRef.current; if (!st || e.target !== st.cv) return; const id = foeAt(e.clientX, e.clientY); if (id) setFoeId(id); }}
+      onMouseMove={e => { const st = stageRef.current; if (st && e.target === st.cv) st.cv.style.cursor = foeAt(e.clientX, e.clientY) ? 'pointer' : ''; }}>
       <StageView className="qp-canvas" quality={quality} onReady={st => { stageRef.current = st; st.speed = ctl.current.speed; (window as unknown as { __stage?: Stage }).__stage = st; /* scripts read it, as on the dev page */ }} onSound={stageSound} onCue={onCue} style={{ width: '100%', height: '100%', aspectRatio: 'auto' }} />
       <div className="qp-top on-dark" data-testid="run-top">
         <span className="qp-title" {...tip(about)}><h2>{q.title}</h2><small>{q.place ? placeText(q) : q.foeType}</small></span>
@@ -456,6 +484,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
       {banner && <div className="qp-banner" role="status">{banner}</div>}
       {(paused || carded) && <div className="qp-paused" aria-live="polite">Paused</div>}
       <div ref={fxRef} className="qp-fx" aria-hidden="true" />
+      {shownFoe && <FoeCard q={q} f={shownFoe} live={foeLive(shownFoe.id)} onClose={() => setFoeId(null)} />}
       <Drawer open={logOpen} onClose={() => setLogOpen(false)} title="Log" icon="📜" testid="run-log">
         <div className="r-log">{log.map(l => <div key={l.key} className={l.cls}>{l.text.replace(/^\d+(\.\d+)?s\s+/, '')}</div>)}</div>
       </Drawer>

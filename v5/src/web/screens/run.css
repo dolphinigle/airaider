@@ -88,6 +88,30 @@
 .qp-btext li b { font: 700 var(--t-md)/1.2 var(--body); color: var(--gold-l); }
 .qp-btext li small { color: var(--dark-muted); font-size: var(--t-xs); }
 
+/* a foe's card (RunFoe.tsx): a click on a foe pauses the run; its picture beside its facts, on the light modal panel */
+.qp-foe { display: grid; grid-template-columns: minmax(160px, 260px) minmax(0, 1fr); gap: var(--s4); align-items: start; }
+.qp-fart { display: grid; place-items: end center; height: 340px; border-radius: var(--r); background: radial-gradient(ellipse at 50% 70%, #4a3a2c, #1c1612 75%); overflow: hidden; }
+.qp-fart.boss { background: radial-gradient(ellipse at 50% 65%, rgba(150,30,30,.85), #160c0a 75%); }
+.qp-fart img { max-width: 100%; max-height: 100%; object-fit: contain; filter: drop-shadow(0 4px 10px rgba(0,0,0,.6)); }
+.qp-ffacts { display: grid; gap: var(--s2); min-width: 0; }
+.qp-fkind { font: 700 var(--t-sm)/1 var(--display); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.qp-fkind.elite { color: #8a5a00; } .qp-fkind.boss { color: var(--bad); }
+.qp-frows { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 12px; margin: 0; align-items: baseline; }
+.qp-frows dt { font: 600 var(--t-xs)/1.3 var(--display); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.qp-frows dd { margin: 0; color: var(--ink); display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.qp-frows dd small { flex-basis: 100%; color: var(--muted); font-size: var(--t-sm); }
+.qp-frows .gi, .qp-frows .gi-emo { width: 20px; height: 20px; }
+.qp-fhp .k-gauge { min-width: 200px; }
+.qp-fweak { color: var(--ok); font-weight: 700; } .qp-fres { color: var(--bad); font-weight: 700; }
+.qp-fjob { margin: 0; font-style: italic; color: var(--muted); font-size: var(--t-sm); }
+.qp-ffacts h3 { margin: 4px 0 4px; font: 700 var(--t-sm)/1.2 var(--display); color: var(--ink); }
+.qp-fmods { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.qp-fmods li { display: grid; grid-template-columns: 24px minmax(0, 1fr); column-gap: 6px; align-items: baseline; }
+.qp-fmods li b { color: var(--ink); }
+.qp-fmods li small { grid-column: 2; color: var(--muted); font-size: var(--t-sm); }
+.qp-fnote { margin: 4px 0 0; color: var(--muted); font-size: var(--t-xs); }
+@media (max-width: 700px) { .qp-foe { grid-template-columns: 1fr; } .qp-fart { height: 220px; } }
+
 /* a big moment's cut-in (point 183, E-0395): about 0.72 s, held 0.48 s */
 .qp-cutin { position: absolute; left: 0; right: 0; top: 22%; height: 24%; z-index: 4; display: flex; align-items: center; gap: 16px; padding-left: 8%; pointer-events: none;
   background: linear-gradient(90deg, rgba(0,0,0,0), rgba(0,0,0,.84) 12%, rgba(0,0,0,.84) 70%, rgba(0,0,0,0)); border-block: 2px solid var(--gold-l);

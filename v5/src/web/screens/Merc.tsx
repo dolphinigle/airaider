@@ -38,8 +38,8 @@ const sign = (x: number): string => (x > 0 ? `+${x}` : x < 0 ? `−${Math.abs(x)
 const round1 = (x: number): number => Math.round(x * 10) / 10;
 /** The Morale (Terror) gauge's display scale: the target tick inside the bar, at 80% when the need is the largest number (as the portrait bars). */
 const gateMax = (need: number | null, a: number, b: number): number => Math.max(1, need ?? 0, a, b) * 1.25;
-/** Ability mods as icons (display only; each mod chip shows its name, its tip what it does: fight/view.ts, D-1149). */
-const MOD_ICON: Record<string, string> = {
+/** Ability mods as icons (display only; each mod chip shows its name, its tip what it does: fight/view.ts, D-1149; the run's foe card too). */
+export const MOD_ICON: Record<string, string> = {
   Potent: '💥', Keen: '✴️', Quick: '⚡', Heavy: '🔨', Guarded: '🛡️', Leeching: '🩸', Poisonous: '🧪', Stunning: '💫', Weakening: '🥀',
   Strengthening: '💪', Berserking: '😤', Executioner: '🪓', 'Slow Start': '⏳', Lumbering: '🐢',
   Strong: '🏋️', Dexterous: '🤹', Clever: '🧠', Charming: '😊', Hardy: '🪨',
