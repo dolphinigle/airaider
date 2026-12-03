@@ -20,11 +20,11 @@ At the first subscription reset, 1,125 of 2,032 enemy sources and 1,363 of 2,380
 
 ## Resumed production
 
-At 2026-12-03 15:11:48 UTC, 2,811 of 4,412 sources had passed. The game registry and runtime paths verify 765 new sets (560 boss, 191 normal and 14 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,328/2,032 and LOCATION sources are at 1,483/2,380. 82 new or restored sites have installed cuts, and 310 sites are active. 183 new sets have ten-frame Luna effects reads. 582 use the game's alpha-based effects fallback.
+At 2026-12-03 15:32:21 UTC, 2,895 of 4,412 sources had passed. The game registry and runtime paths verify 810 new sets (560 boss, 215 normal and 35 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 1,373/2,032 and LOCATION sources are at 1,522/2,380. 84 new or restored sites have installed cuts, and 310 sites are active. 231 new sets have ten-frame Luna effects reads. 579 use the game's alpha-based effects fallback.
 
-The boss gate passed for all 560 sheets, native splashes and game entries before the first elite batch. At 750 installed sets, a suspected clipped elite idle was checked on its untrimmed canvas: nine transparent rows remain below the intact feet. Northern Jarldom added ten locations and ten territories. Nineteen room corrections removed painted sky placeholders or restored a readable walking floor. Luna reviewed the final published cuts. All 350 Northern PNGs decoded, all 310 active sites have territories, and typecheck plus 33 affected game tests passed.
+All 560 boss sets and splashes passed the rank gate. The 800-set review traced suspected Vampire and Slime artifacts to the original weapon, companion or face crops. A separate Slimes Sniper check found two actual four-pixel divider strips. The repaired set passed all nine dividers and ten cells, and all eleven installed WebPs matched staging. The Slimes Rogue elite remains on its provider moderation hold. For rooms with plausible sky openings, the remaining LOCATION lanes request real alpha with the authored prompt unchanged. The opaque mode remains in use for fully enclosed rooms.
 
-Sol is drawing elites, the remaining normal sheets and Orc Horde. Activate the next ten-site founder after its exact game cuts pass Luna.
+Continue the eligible elite and normal rows and Orc Horde. A founder enters the shared release after all ten sites pass the installed-cut review. Preserve the Slimes Rogue elite hold.
 
 ## World map
 
