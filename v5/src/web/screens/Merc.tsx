@@ -529,33 +529,59 @@ export function MercCard({ s, cs, send, act }: ScreenProps) {
  * (unitcard.tsx; D-1103 point 913, the designer: "just use the same exact thing /c ode includes text etc"), with the choices listed
  * where the popup opened: a press the card screen lists (Level up, a star-up) shows there only when it is listed here too.
  */
+/** A titled frame of the card (D-1103 point 943): the game's panel look, its icon and name on a band. */
+function Panel({ icon, title, cls, children }: { icon: ReactNode; title: string; cls: string; children?: ReactNode }) {
+  return <section className={`mc-pan ${cls}`}><h4 className="mc-ph"><span className="mc-pi" aria-hidden="true">{icon}</span>{title}</h4>{children}</section>;
+}
+
+/**
+ * The unit's card (the card screen and the right-click popup alike). D-1103 point 943, the designer: "the merc card thing needs
+ * gamifying, i have to scroll to see their skills not acceptable", "just rmb to make space used well", "relationship its ok to scroll",
+ * "the core info is not": a head band (level, who, power, its own words), then framed panels: Level, stats and relic (with the injuries), Skills,
+ * Fights with (the attack), Story (bio, archetype, lore, look, origin); the Memories button in the head; the Relations under them, the one part
+ * that may scroll. The panels sit three across on a wide card, two on a narrow one (merc.css, a container query).
+ */
 export function MercSheet({ s, cs, send, act, m }: Cs & { act: (cmd: Command) => StepResult | null; m: Merc }) {
   const lv = byId(cs, 'lv'), pb = cs.find(c => c.cmd.t === 'toPens' && c.cmd.unit === m.id);
   return (
       <div className="mcard mc">
         <Art m={m}><ArtPanel s={s} cs={cs} send={send} m={m} /></Art>
-        <div className="mc-sheet">
+        <div className="mc-sheet mc-g">
           <div className="mc-head">
             <span className="mc-lvbadge" {...tip([`Level ${m.level}`, m.thrall ? 'thrall' : 'merc'])}>{m.level}</span>
             <Who s={s} m={m}><SizeChips m={m} send={send} /></Who>
+            <Memories s={s} id={m.id} />
             {!m.thrall && <PowerEmblem s={s} m={m} />}
           </div>
+          <div className="mc-voice">
+            <SpeechBubble m={m} line={mercCardLine(s, m)} testid="merc-say" />
+            <EpithetLine m={m} />
+          </div>
           {pb && <p className="row" data-testid="to-pens"><ChoiceBtn c={pb} send={send} kind="small" title={pb.label}>↩ Back to the pens</ChoiceBtn><span className="note small"> free: keeps its skills and traits, loses its level; frees its cell</span></p>}
-          <SpeechBubble m={m} line={mercCardLine(s, m)} testid="merc-say" />
-          <EpithetLine m={m} />
-          <Bio m={m} />
-          <WhoLines m={m} send={send} />
-          <LookLine m={m} />
-          <p className="note small" data-testid="merc-origin" {...tip(['Origin', 'the faction this unit comes from: flavour'])}>Origin: {originText(s, m)}</p>
-          <LevelBlock s={s} m={m} lv={lv} send={send} />
-          <Vitals m={m} />
-          <Attrs m={m} />
-          <Abilities s={s} m={m} />
-          <Skills s={s} cs={cs} send={send} m={m} />
-          <Traits s={s} m={m} />
-          <Relics s={s} cs={cs} send={send} m={m} act={act} />
+          <div className="mc-panels">
+            <div className="mc-col a">
+            <Panel icon="✦" title="Level, stats and relic" cls="mc-p-stats">
+              <LevelBlock s={s} m={m} lv={lv} send={send} />
+              <Vitals m={m} />
+              <Attrs m={m} />
+              <Traits s={s} m={m} />
+              <Relics s={s} cs={cs} send={send} m={m} act={act} />
+            </Panel>
+            <Panel icon="📜" title="Story" cls="mc-p-story">
+              <Bio m={m} />
+              <WhoLines m={m} send={send} />
+              <LookLine m={m} />
+              <p className="note small" data-testid="merc-origin" {...tip(['Origin', 'the faction this unit comes from: flavour'])}>Origin: {originText(s, m)}</p>
+            </Panel>
+            </div>
+            <div className="mc-col b">
+            <Panel icon="📈" title="Skills" cls="mc-p-skills"><Skills s={s} cs={cs} send={send} m={m} /></Panel>
+            <Panel icon="⚔" title="Fights with" cls="mc-p-fight">
+              <Abilities s={s} m={m} />
+            </Panel>
+            </div>
+          </div>
           <Relations s={s} id={m.id} />
-          <Memories s={s} id={m.id} />
         </div>
       </div>
   );

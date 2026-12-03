@@ -236,8 +236,11 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
   // the life layer (Life.tsx): painted only, on every layer, the Jobs layer's cards in front (point 918); breaks on the Rooms and Jobs layers at the full view
   const worldEl = useRef<HTMLDivElement | null>(null);
   const life = useLife({ s, fr, items, on: painted, breaks: v.layer !== 'build' && !cam.fly && cam.k <= 1.001, root: worldEl });
-  const drag = useRef<{ x: number; y: number; c: Cam; moved: boolean } | null>(null);
+  const drag = useRef<{ x: number; y: number; c: Cam; moved: boolean; mid?: boolean } | null>(null);
   const down = (e: RPointerEvent<HTMLDivElement>): void => {
+    // D-1103 point 944, the designer: "need to be able to drag base by mid click hold so i can use it in like the job layer": the middle
+    // button pans from anywhere on the stage (over a Job card, a seat or a room in Build mode too), and never picks or clicks anything
+    if (e.button === 1 && !(e.target as HTMLElement).closest('.hui')) { e.preventDefault(); drag.current = { x: e.clientX, y: e.clientY, c: cam, moved: false, mid: true }; return; }
     if (e.button !== 0 || (e.target as HTMLElement).closest('.hui, button, .jc-seat')) return; // a seat's face is picked up, not panned
     if (building && bm.down(e)) return; // Build mode: a room, a stair or a decoration drags instead of the view
     drag.current = { x: e.clientX, y: e.clientY, c: cam, moved: false };
@@ -251,7 +254,7 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
     const S = fit * d.c.k || 1;
     setCam(geo.current.held({ k: d.c.k, fx: d.c.fx - dx / S, fy: d.c.fy - dy / S }));
   };
-  const up = (): void => { const d = drag.current; drag.current = null; if (d?.moved) skipClick.current = true; };
+  const up = (): void => { const d = drag.current; drag.current = null; if (d?.moved && !d.mid) skipClick.current = true; }; // a middle press ends with no click
   const skipClick = useRef(false);
   const cellAt = (e: MouseEvent<HTMLDivElement>): { at?: string; it?: Item } => {
     const at = (e.target as HTMLElement).closest('[data-cell]')?.getAttribute('data-cell') ?? undefined;

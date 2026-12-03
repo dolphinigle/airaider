@@ -34,7 +34,10 @@ await page.goto(URL);
 await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), readFileSync(join(DIR, 'starup.json'), 'utf8'));
 await page.reload();
 await page.locator('button:has-text("Continue")').first().click();
-await page.waitForSelector('[data-testid="hold"]');
+await page.waitForSelector('[data-testid="hold"], [data-testid="paper"]'); // a week with no headline opens on its paper (D-1126): put it away
+await page.waitForTimeout(800);
+for (let i = 0; i < 4; i++) { const b = page.locator('.k-modal-layer button:has-text("Begin")'); if (!(await b.count())) break; await b.first().click(); await page.waitForTimeout(400); }
+if (await page.locator('[data-testid="paper"]').count()) { await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('[data-testid="hold"]'); }
 await page.locator('[data-door="roster"]').first().click();
 // D-0542: each Roster tile shows its Morale (Terror) as now → after this week, beside ⚔ Power
 await page.waitForSelector('[data-testid="roster-card"]');
