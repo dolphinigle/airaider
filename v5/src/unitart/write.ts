@@ -4,6 +4,7 @@
 
 import type { Deal } from './deal';
 import type { ArtInput } from './input';
+import { aiSkill } from '../ai/prompts/common';
 
 /** P3's call: gpt-6-luna, reasoning medium, JSON mode (single-shot: an invalid answer ends the run). */
 export const WRITE_CALL = { model: 'gpt-6-luna', reasoning_effort: 'medium', response_format: { type: 'json_object' } } as const;
@@ -48,19 +49,19 @@ interface Parts { he: string; his: string; weapon?: string; noun: string; bodyWe
 function parts(m: ArtInput): Parts {
   const g = m.gender, [he, his] = g === 'man' ? ['he', 'his'] : ['she', 'her'];
   const weapon = m.battle.length ? m.weapon : undefined, style = m.styles[0] ?? '';
-  const fight = weapon ? `${m.battle.join(', ')}; style ${style}; game weapon "${weapon}"` : `no combat skill: ${he} fights with ${his} ${m.workSkills[0]} skill and its tool`;
+  const fight = weapon ? `${m.battle.join(', ')}; style ${style}; game weapon "${weapon}"` : `no combat skill: ${he} fights with ${his} ${aiSkill(m.workSkills[0]!)} skill and its tool`;
   const facts = [
     `Name: ${m.name}. ${capitalize(art(RACE_WORD[m.race] ?? m.race))} ${g}, once ${art(m.background.toLowerCase())}.`,
     `Traits: ${m.traits.join(', ')}.`,
     `Archetypes: ${m.archetypes.join(', ')} (persona "${m.persona}").`,
     `Lore: ${m.bio}` + (m.lore ? ` ${m.lore}` : ''),
     `Fights with: ${fight}.` + (weapon ? ' Where the lore names another weapon, the game weapon is the one drawn.' : ''),
-    `Work skills: ${m.workSkills.join(', ')}.`,
+    `Work skills: ${m.workSkills.map(aiSkill).join(', ')}.`,
   ];
   const fl = furLine(m);
   const dealt = [
     `Body type for the art: ${BODY_GLOSS[m.body] ?? m.body}. Height: ${m.heightCm} cm.` + (fl ? ` Species look: ${fl}.` : ''),
-    `Work trade: ${m.job} (the work pose is this trade's job).`,
+    `Work trade: ${aiSkill(m.job)} (the work pose is this trade's job).`,
   ];
   const bodyWeapon = style === 'Natural weapons' || style === 'Unarmed';
   const noun = bodyWeapon ? `${his} ${weapon}` : weapon ? `the ${weapon}` : `${his} tool`;
@@ -126,7 +127,7 @@ export function renderWrite(m: ArtInput, d: Deal): { system: string; user: strin
   ];
   const gw = weapon
     ? `the full line of what ${he} carries, built around ${his} game weapon "${weapon}": pick a suggestion when it fits that weapon, else write your own around it`
-    : `the ${m.workSkills[0]!.toLowerCase()} tool ${he} carries, since ${he} has no weapon`;
+    : `the ${aiSkill(m.workSkills[0]!).toLowerCase()} tool ${he} carries, since ${he} has no weapon`;
   sug.push(`gear (${gw}):`, ...s.gear.map((x, i) => `  ${i + 1}. ${x.line}`));
   const pz = poseIdeas(d, [...SLOTS, ...MOODS.map(x => `face-${x}`)]);
   const carried = !weapon ? `["<the noun of ${his} tool, e.g. pickaxe>"]` : bodyWeapon ? '[]' : '["<the noun of the weapon carried in every pose, e.g. staff>"]';

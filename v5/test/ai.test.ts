@@ -8,6 +8,7 @@ import { join } from 'node:path';
 import { P, aiRequests, choices, newGame, step } from '../src/engine/index';
 import type { AiRequest, Command, GameState, Ticket } from '../src/engine/types';
 import { aiCommand, aiCommands, aiLog, callGroups, promptFor, settle } from '../src/ai/index';
+import { aiSkill, fromAi } from '../src/ai/prompts/common';
 import { claudeArgs, limiter, parseClaudeOutput } from '../src/ai/claude';
 import { callCodex, codexArgs, parseCodexOutput } from '../src/ai/codex';
 import { PROVIDERS, isProvider } from '../src/ai/providers';
@@ -107,8 +108,17 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     expect(step(s, { t: 'aiText', id: req.id, out: { archetypes: ['nobody'] } }).state.roster.mercs[0]!.archetypes).toEqual([req.archetypes[0]!.name]);
   });
 
+  it('D-1103 point 938: Athletics reaches the model as Physical labor, and a pick of it lands as Athletics', () => {
+    const rec = sampleRequests(5).find(r => r.kind === 'recruit')!;
+    if (rec.kind !== 'recruit') throw new Error('recruit');
+    const p = promptFor({ ...rec, work: { deal: ['Athletics', 'Lore'], n: 1 } });
+    expect(`${p.system}${p.user}${JSON.stringify(p.schema)}`).not.toContain('Athletics');
+    expect(p.user).toContain('Physical labor (hauling');
+    expect(fromAi({ work: ['Physical labor'], bio: 'Physical labor' }, p.schema as Sc)).toMatchObject({ work: ['Athletics'], bio: 'Physical labor' });
+  });
+
   it('a good answer passes every field, for every kind', () => {
-    for (const r of sampleRequests(5)) expect(checkReply(r, fakeOut(schemaOf(r)) as Record<string, unknown>).bad, r.kind).toEqual([]);
+    for (const r of sampleRequests(5)) expect(checkReply(r, fromAi(fakeOut(schemaOf(r)), schemaOf(r)) as Record<string, unknown>).bad, r.kind).toEqual([]); // D-1103 point 938: as aiCommands hands it on (an AI skill name picked back)
   });
 
   it('D-1191: the run\'s two requests and a board\'s cards are one call each; its answer cuts back into each request\'s own, a missing card alone falls back', async () => {
@@ -303,7 +313,7 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
       const p = promptFor(r), keys = Object.keys((p.schema as Sc).properties!);
       expect(keys).toEqual([...(r.elements.length ? ['element'] : []), 'move', ...(r.take ? ['mods'] : []), 'name']);
       expect(p.user).toContain(`They fight as ${b.skill}`);
-      expect(p.user).toContain(`Untrained in fighting, they use their ${bestSkill(m)}`);
+      expect(p.user).toContain(`Untrained in fighting, they use their ${aiSkill(bestSkill(m))}`); // D-1103 point 938: Athletics reads Physical labor
       const move = b.deal!.abilities.find(id => id !== b.ability)!, mods = legal(r.offer, r.take);
       if (!r.take || mods.length < r.take || n++ > 3) continue;
       const out = { ...(r.elements.length ? { element: r.elements.at(-1) } : {}), move: FOE_ABILITIES[move]!.name, mods, name: 'Pick Jab' };

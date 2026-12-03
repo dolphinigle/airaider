@@ -6,7 +6,6 @@ import { newMerc } from '../src/engine/roster';
 import { questRequest, recruitRequest } from '../src/engine/text';
 import { FACTION, envoyName } from '../src/engine/factions';
 import { promptFor } from '../src/ai/index';
-import { runPrompt } from '../src/ai/prompts/run';
 import type { RunReq } from '../src/engine/types';
 
 const out = process.argv[2] ?? '/tmp/name-prompts';
@@ -41,5 +40,5 @@ const run: RunReq = {
   fallback: {},
   after: { facts: ['n1 (final fight, with the boss Bandit Widow): won; nobody went down.'], end: 'The quest was won.', alive: ['m1', 'm2'], talk: { m1: 'the boss going down', m2: 'the gold' } },
 } as RunReq;
-dump('run-after-epithet', runPrompt(run));
+dump('run-after-epithet', promptFor(run));
 console.log('wrote', out);
