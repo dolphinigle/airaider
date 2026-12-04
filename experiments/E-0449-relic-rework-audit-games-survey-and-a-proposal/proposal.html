@@ -116,10 +116,12 @@ th{font-size:15px;color:var(--soft)}
       <h2>The proposal <span class="rec">my pick</span></h2>
       <ol class="tight">
         <li><b>A relic is a named piece with 1-3 lines.</b> Its base ("Smith's Tongs") fixes which lines it can roll, so the name says who it is for.</li>
-        <li><b>Each line is in the merc's own numbers</b>: work at a skill (%), fight damage (%), HP, Morale a week. Each shows its tier, 1 to 5, as pips and its range.</li>
-        <li><b>Rarity is the number of lines; where you hunt sets the tier ceiling.</b> Top tiers drop only on Hard and Nightmare quests; the Reliquary crafts the floor.</li>
+        <li><b>Each line is in a number the game already shows</b>: Effectiveness at a skill's work (points, added like a toggle's), fight damage (%), HP, Morale a week. Each shows its tier, 1 to 5, as pips and its range.</li>
+        <li><b>Rarity is the number of lines; where you hunt sets the tier ceiling.</b> Top tiers drop only on Hard and Nightmare quests.</li>
         <li><b>A line at its top roll is "Perfect"</b>, a gold label, the jackpot.</li>
-        <li><b>Giving it shows the change</b>: "Garlak at the Smithy: 12.6 → 14.9 WP a week".</li>
+        <li><b>Giving it shows the change</b>: "Garlak at the Smithy: 12.6 → 13.6 WP a week".</li>
+        <li><b>The Reliquary is the workshop</b>: it raises a socketed relic's line a tier on a progress bar (tab).</li>
+        <li><b>The endgame chase</b>: Legendary relics hunted by name, each merc's god roll, Exalted lines (tab).</li>
         <li><b>It stays on the merc</b> (scope tab): personal loot, like every chase game.</li>
       </ol>
       <p class="why small soft">Paper: the work line's tiers are sized so the relic a merc typically holds gives the 5 / 20 / 45% the balance already counts on at Lv 11 / 16 / 21. A Perfect roll is the chase above that.</p>
@@ -142,8 +144,9 @@ th{font-size:15px;color:var(--soft)}
     <div class="card">
       <h2>How to read it</h2>
       <ul class="tight">
-        <li><b>The name and its line</b> say who it is for. The base "Tongs" can roll only Smithing work, Melee damage or HP. No hidden wanted Type.</li>
+        <li><b>The name and its line</b> say who it is for. The base "Tongs" can roll only Smithing Effectiveness, Melee damage or HP. No hidden wanted Type.</li>
         <li><b>Stars are its rarity:</b> 1-2★ one line, 3-4★ two, 5★ three.</li>
+        <li><b>"+18 Effectiveness" is points, not a multiplier:</b> it adds to the same pool as the building's tier steps, toggles and gold levels, for this merc's work (Lv 16: 120% → 138%). The paper already counts relics that way (Lv 21: 250% = 30 steps + 135 toggles + 45 relic + 40 gold). So +18 is about +8% output at Lv 16 and less later, and the preview shows the real output. A <b>fight line multiplies</b>: +20% Melee damage is ×1.2.</li>
         <li><b>Each line:</b> the effect in plain words, its size, and its tier as pips with that tier's range. Five pips is the top tier; its top roll is <span class="perfect">Perfect</span>.</li>
         <li><b>The fixed part</b> (Prestige and Morale from its stars) is one quiet line, the same on every relic.</li>
         <li><b>Gone from the card:</b> ⚡ power, Value stars, Element, Style, ½.</li>
@@ -159,7 +162,58 @@ th{font-size:15px;color:var(--soft)}
     <p class="lead">The same Ember-Forged Tongs on three mercs. A line that doesn't apply is shown dimmed, with why (as Nightreign does), so a bad fit is visible, never secretly halved.</p>
     <div class="mercs" id="mercs"></div>
     <div class="prev" id="prev" aria-live="polite"></div>
-    <p class="small soft why">The merc screen keeps the relic as one line inside each number it moves ("Smithing work 12.6 + relic 2.3"), and the Relic menu sorts relics by what they'd give the picked merc, in WP and %.</p>
+    <p class="small soft why">The merc screen keeps the relic as one line inside each number it moves ("Effectiveness 138% = steps 30 + toggles 70 + relic 18 + ..."), and the Relic menu sorts relics by what they'd give the picked merc, in WP and %.</p>
+  </div>
+</section>
+
+<section class="pane" id="p-reliquary">
+  <div class="grid">
+    <div class="card">
+      <h2>The Reliquary becomes the workshop</h2>
+      <p class="lead">Today it rolls one random, worthless relic a week: with readable relics that is a junk feed. Instead its Artisan works on a relic you socket, a steady upgrade under the random ceiling (Diablo 4's masterworking, Hades' keepsakes, Last Epoch's crafting floor).</p>
+      <ul class="tight">
+        <li><b>Socket one relic.</b> Its lowest line is worked on (click another line to switch).</li>
+        <li><b>Each staffed week fills the bar</b> by the Artisan's work × the Reliquary's Effectiveness; a full bar raises the line one tier, rolled inside the new tier's range.</li>
+        <li><b>Melt a spare relic</b> into it: a chunk of the bar by the spare's stars. Duplicates become fuel, never junk.</li>
+        <li><b>The Reliquary's tier caps it:</b> T1 raises to tier 2, T2 to 3, T3 to 4, T4 to 4. <b>Tier 5, Perfect and Exalted only drop.</b></li>
+        <li><b>Its toggles</b> speed the bar (Polishing Balm, Blessed Wash, Curio Cabinets, as today).</li>
+      </ul>
+    </div>
+    <div class="card" style="display:grid;align-content:start;gap:14px">
+      <h3>In the Reliquary</h3>
+      <div class="relic" style="width:100%">
+        <div class="top"><div class="pic"><svg width="58" height="58" viewBox="0 0 60 60" aria-hidden="true"><path d="M12 48 L30 22 L36 26 L18 52 Z" fill="#9aa3ad"/><path d="M48 48 L30 22 L24 26 L42 52 Z" fill="#7d8791"/><circle cx="30" cy="22" r="5" fill="#d1a33a"/></svg></div>
+          <div><div class="name">Ember-Forged Tongs</div><div class="for">Artisan: Myrra (Smithing 13)</div></div></div>
+        <div class="ln"><b>Smithing Effectiveness +18</b><div class="val" style="font-size:17px">tier 3 → 4</div>
+          <div style="grid-column:1/-1;height:16px;border-radius:8px;background:var(--line);overflow:hidden"><div style="width:62%;height:100%;background:var(--green)"></div></div>
+          <div class="small soft" style="grid-column:1/-1">62% · about 4 more weeks · melting a spare 3★ adds 25%</div></div>
+      </div>
+      <p class="small soft">Weeks and chunk sizes illustrative; the paper sets them from the relic supply it already counts.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pane" id="p-chase">
+  <div class="grid">
+    <div class="card">
+      <h2>What makes the endgame hunt</h2>
+      <ol class="tight">
+        <li><b>Legendary relics, hunted by name.</b> Fixed relics with a rule-changing line, each from one known source (a faction's Nightmare boss, a ladder rung, a rare event). A collection with a list of where each drops (PoE uniques, Grim Dawn's monster drops).</li>
+        <li><b>Each merc's god roll.</b> A merc wants its own pair: its job's Effectiveness line and its fighting class's line, on the base that rolls both, both high. With 30-odd mercs in many jobs and classes, the right base at top tiers for each is rare.</li>
+        <li><b>Exalted lines.</b> A tier 6 above the top, its own glow and sound, from Nightmare quests only (Last Epoch's Exalted, Diablo's Greater Affix).</li>
+        <li><b>The workshop</b> raises everything to tier 4 between drops, so a good find is never wasted.</li>
+      </ol>
+      <p class="small soft why">The paper counts only the typical relic (5 / 20 / 45%); Perfect, Exalted and Legendary lines are the upside a hunter earns, as the balance is for a competent player.</p>
+    </div>
+    <div class="card" style="display:grid;place-items:center">
+      <div class="relic" style="border-color:#e07b1a">
+        <div class="top"><div class="pic" style="background:#4a2410"><svg width="58" height="58" viewBox="0 0 60 60" aria-hidden="true"><path d="M30 8 L36 24 L52 24 L39 34 L44 50 L30 40 L16 50 L21 34 L8 24 L24 24 Z" fill="#e6b53a"/></svg></div>
+          <div><div class="name" style="color:#c55f0c">The Ashen Anvil</div><div class="stars">★★★★★</div><div class="for">Legendary · from one faction's Nightmare boss</div></div></div>
+        <div class="ln"><b>Smithing Effectiveness</b><div class="val">+40</div><div class="pips"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><span>fixed</span></div><div></div></div>
+        <div class="ln" style="grid-template-columns:1fr"><b style="font-size:17px">The Smithy uses 20% less input goods while its holder works there.</b></div>
+        <div class="fixed">Every relic: +5 Prestige and +5 Morale a week</div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -193,13 +247,12 @@ th{font-size:15px;color:var(--soft)}
       <ul class="tight">
         <li><b>Six Types and their subtypes</b>, now with a short line pool per base.</li>
         <li><b>Random drops</b> from loot, the ladder and events: the chase.</li>
-        <li><b>The Reliquary</b>: its Artisan crafts a relic leaning to its skill, capped at tier 3 (the floor); tiers 4-5 only drop.</li>
+        <li><b>The Reliquary</b>, as the workshop (its tab): its Artisan raises relic lines instead of crafting a weekly relic.</li>
         <li><b>One relic a unit</b>, Prestige and Morale by its stars, the Museum, Armory and Colosseum reads.</li>
         <li><b>Works from next week</b>, so swapping still costs a week.</li>
       </ul></div>
     <div class="card"><h2>Later, if wanted</h2>
       <ul class="tight">
-        <li><b>Duplicates as fuel</b>: melt a spare relic to raise one line of another a tier (Diablo's masterwork, Destiny's patterns). A progress bar, no pick step.</li>
         <li><b>A relic filter</b> on the shelf by line ("Smithing work"), the fix Nightreign shipped.</li>
       </ul></div>
   </div>
@@ -216,7 +269,7 @@ th{font-size:15px;color:var(--soft)}
 
 <script>
 {
-const tabs=[['proposal','Proposal'],['card','The card'],['give','Giving it'],['scope','Scope'],['gone','What goes'],['ask','Your call']];
+const tabs=[['proposal','Proposal'],['card','The card'],['give','Giving it'],['reliquary','The Reliquary'],['chase','Endgame chase'],['scope','Scope'],['gone','What goes'],['ask','Your call']];
 const T=document.getElementById('tabs');
 T.innerHTML=tabs.map(([id,l])=>`<button role="tab" id="t-${id}" aria-controls="p-${id}" type="button">${l}</button>`).join('');
 function show(id){if(!tabs.some(t=>t[0]===id))id='proposal';for(const [k] of tabs){document.getElementById('p-'+k).classList.toggle('on',k===id);document.getElementById('t-'+k).setAttribute('aria-selected',k===id)}}
@@ -225,14 +278,14 @@ addEventListener('hashchange',()=>show(location.hash.slice(1)));
 show(location.hash.slice(1));
 
 const lines=[
-  {what:'Smithing work',val:'+18%',tier:3,range:'11-20%',perfect:false},
+  {what:'Smithing Effectiveness',val:'+18',tier:3,range:'11-20',perfect:false},
   {what:'Melee damage',val:'+20%',tier:5,range:'18-20%',perfect:true}];
 document.getElementById('lines').innerHTML=lines.map(l=>`<div class="ln"><b>${l.what}</b><div class="val">${l.val}</div><div class="pips">${[1,2,3,4,5].map(i=>`<i class="${i<=l.tier?'f':''}"></i>`).join('')}<span>tier ${l.tier} of 5 · ${l.range}</span></div><div style="text-align:right">${l.perfect?'<span class="perfect">Perfect</span>':''}</div></div>`).join('');
 
 const mercs=[
-  {id:'g',name:'Garlak',job:'Smithy · Smithing 12 · Melee fighter',rows:[['Work at the Smithy','12.6','14.9','+18%',1],['Melee damage','15.0','18.0','+20%',1],['Prestige','','','+4',1],['Morale a week','','','+4',1]]},
-  {id:'a',name:'Awaz',job:'Kitchen · Cooking 11 · Mage',rows:[['Smithing work','','','not her job',0],['Melee damage','','','she fights with magic',0],['Prestige','','','+4',1],['Morale a week','','','+4',1]]},
-  {id:'b',name:'Bruzzog',job:'Work Yard · Athletics 9 · Melee fighter',rows:[['Smithing work','','','not his job',0],['Melee damage','7.0','8.4','+20%',1],['Prestige','','','+4',1],['Morale a week','','','+4',1]]}];
+  {id:'g',name:'Garlak',job:'Smithy · Smithing 12 · Melee fighter',rows:[['Smithing Effectiveness','120%','138%','+18',1],['Garlak\'s output at the Smithy','12.6','13.6','WP a week, +8%',1],['Melee damage','15.0','18.0','+20%',1],['Prestige','','','+4',1],['Morale a week','','','+4',1]]},
+  {id:'a',name:'Awaz',job:'Kitchen · Cooking 11 · Mage',rows:[['Smithing Effectiveness','','','not her job',0],['Melee damage','','','she fights with magic',0],['Prestige','','','+4',1],['Morale a week','','','+4',1]]},
+  {id:'b',name:'Bruzzog',job:'Work Yard · Athletics 9 · Melee fighter',rows:[['Smithing Effectiveness','','','not his job',0],['Melee damage','7.0','8.4','+20%',1],['Prestige','','','+4',1],['Morale a week','','','+4',1]]}];
 const M=document.getElementById('mercs'),P=document.getElementById('prev');
 M.innerHTML=mercs.map(m=>`<button class="merc" type="button" data-id="${m.id}" aria-pressed="false"><span class="face">${m.name[0]}</span><span><b>${m.name}</b><small>${m.job}</small></span></button>`).join('');
 function pick(id){const m=mercs.find(x=>x.id===id);for(const b of M.querySelectorAll('.merc'))b.setAttribute('aria-pressed',b.dataset.id===id);
@@ -249,10 +302,13 @@ document.getElementById('scopes').innerHTML=scopes.map(s=>`<div class="card opt"
 const qs=[
   {k:'1',q:'Where does the buff land?',o:[['A','On the merc','personal chase loot (my pick)'],['B','In the workplace','a socket per building'],['C','Split','merc for fights, building for work']]},
   {k:'2',q:'A relic is a named base with 1-3 rolled lines; the base fixes which lines it can roll. OK?',o:[['A','Yes','name says who it\'s for'],['B','Any line on any base','more random, harder to read']]},
-  {k:'3',q:'Rarity = number of lines; where you hunt sets the top tier (tiers 4-5 drop only on Hard and Nightmare); the Reliquary crafts up to tier 3.',o:[['A','Yes','floor crafted, ceiling hunted'],['B','Reliquary can craft any tier','less chase'],['C','No crafting floor','pure drops']]},
+  {k:'3',q:'Rarity = number of lines; where you hunt sets the top tier (tiers 4-5 drop only on Hard and Nightmare).',o:[['A','Yes',''],['B','No','tell me how']]},
   {k:'4',q:'A line at its top roll is labelled Perfect (the jackpot).',o:[['A','Yes',''],['B','No','']]},
   {k:'5',q:'Cut: the wanted Type and ½, Element and Style, Value stars, ⚡ power, Attribute lines.',o:[['A','Cut all',''],['B','Keep the wanted Type','but shown openly, not halved in secret'],['C','Other','tell me which']]},
-  {k:'6',q:'Later: melt a spare relic to raise another\'s line a tier (duplicates as fuel).',o:[['A','Add to the todo',''],['B','No','']]}];
+  {k:'6',q:'The Reliquary as the workshop: raises a socketed relic\'s line a tier on a progress bar, melted spares as fuel, capped at tier 4; no weekly crafted relic.',o:[['A','Yes','(my pick)'],['B','Workshop, and keep the weekly relic','more fuel'],['C','Keep it as today','']]},
+  {k:'7',q:'A work line is +N Effectiveness points, added like a toggle\'s (the paper\'s way); a fight line multiplies damage.',o:[['A','Yes','(my pick)'],['B','Work lines multiply output too','stronger late, the paper changes']]},
+  {k:'8',q:'Legendary relics: fixed, rule-changing, each from one known source.',o:[['A','Yes','(my pick)'],['B','Later','after the base system plays']]},
+  {k:'9',q:'Exalted lines: a tier 6 from Nightmare quests only.',o:[['A','Yes',''],['B','No','Perfect is the top']]}];
 const pickd={};
 document.getElementById('qs').innerHTML=qs.map(q=>`<div class="q"><h3>${q.k}. ${q.q}</h3><div class="chips" data-k="${q.k}">${q.o.map(([v,l,s])=>`<button class="chip" type="button" data-v="${v}" aria-pressed="false">${v}. ${l}${s?`<small>${s}</small>`:''}</button>`).join('')}</div></div>`).join('');
 const A=document.getElementById('ans');
