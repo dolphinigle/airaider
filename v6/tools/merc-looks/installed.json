@@ -322,6 +322,13 @@
     "cm": 172,
     "source": "E-0354:catkin-woman/crafting"
   },
+  "catkin-woman/crafting-3": {
+    "base": "img/units/shared/catkin-woman/crafting-3",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 172.0,
+    "source": "E-0450:catkin-woman/crafting-3"
+  },
   "catkin-woman/doctor-1": {
     "base": "img/units/catkin-woman/doctor",
     "canvas": "stock",
@@ -1125,6 +1132,13 @@
     "cm": 178,
     "source": "E-0354:easterner-man/cooking"
   },
+  "easterner-man/cooking-3": {
+    "base": "img/units/shared/easterner-man/cooking-3",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 182.0,
+    "source": "E-0450:easterner-man/cooking-3"
+  },
   "easterner-man/crafting-1": {
     "base": "img/units/easterner-man/crafting",
     "canvas": "stock",
@@ -1244,6 +1258,13 @@
     "canvas": "stock",
     "cm": 178,
     "source": "E-0354:easterner-man/mining"
+  },
+  "easterner-man/mining-3": {
+    "base": "img/units/shared/easterner-man/mining-3",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 180.0,
+    "source": "E-0450:easterner-man/mining-3"
   },
   "easterner-man/nature-1": {
     "base": "img/units/easterner-man/nature",
@@ -1684,6 +1705,13 @@
     "canvas": "stock",
     "cm": 184,
     "source": "E-0354:elf-man/artistry"
+  },
+  "elf-man/artistry-4": {
+    "base": "img/units/shared/elf-man/artistry-4",
+    "canvas": "v3",
+    "cm": 194,
+    "drawnCm": 194.0,
+    "source": "E-0450:elf-man/artistry-4"
   },
   "elf-man/athletics-1": {
     "base": "img/units/elf-man/athletics",
@@ -2469,6 +2497,13 @@
     "canvas": "stock",
     "cm": 190,
     "source": "E-0354:northerner-man/survival"
+  },
+  "northerner-man/survival-2": {
+    "base": "img/units/shared/northerner-man/survival-2",
+    "canvas": "v3",
+    "cm": 187,
+    "drawnCm": 187.0,
+    "source": "E-0450:northerner-man/survival-2"
   },
   "northerner-man/tailoring-1": {
     "base": "img/units/northerner-man/tailoring",
@@ -3636,6 +3671,13 @@
     "drawnCm": 167.0,
     "source": "E-0450:southerner-woman/cooking-4"
   },
+  "southerner-woman/cooking-5": {
+    "base": "img/units/shared/southerner-woman/cooking-5",
+    "canvas": "v3",
+    "cm": 165,
+    "drawnCm": 165.0,
+    "source": "E-0450:southerner-woman/cooking-5"
+  },
   "southerner-woman/crafting-1": {
     "base": "img/units/southerner-woman/crafting",
     "canvas": "stock",
@@ -3916,6 +3958,13 @@
     "cm": 186,
     "source": "E-0354:westerner-man/athletics"
   },
+  "westerner-man/athletics-5": {
+    "base": "img/units/shared/westerner-man/athletics-5",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 189.0,
+    "source": "E-0450:westerner-man/athletics-5"
+  },
   "westerner-man/cooking-1": {
     "base": "img/units/westerner-man/cooking",
     "canvas": "stock",
@@ -4169,6 +4218,13 @@
     "canvas": "stock",
     "cm": 168,
     "source": "E-0354:westerner-woman/alchemy"
+  },
+  "westerner-woman/alchemy-2": {
+    "base": "img/units/shared/westerner-woman/alchemy-2",
+    "canvas": "v3",
+    "cm": 171,
+    "drawnCm": 171.0,
+    "source": "E-0450:westerner-woman/alchemy-2"
   },
   "westerner-woman/animal-handling-1": {
     "base": "img/units/westerner-woman/animal-handling",
@@ -4474,6 +4530,13 @@
     "canvas": "stock",
     "cm": 186,
     "source": "E-0354:wolfkin-man/artistry"
+  },
+  "wolfkin-man/artistry-5": {
+    "base": "img/units/shared/wolfkin-man/artistry-5",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 188.0,
+    "source": "E-0450:wolfkin-man/artistry-5"
   },
   "wolfkin-man/athletics-1": {
     "base": "img/units/wolfkin-man/athletics",
