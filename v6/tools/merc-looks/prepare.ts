@@ -2,13 +2,14 @@
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import type { ArtSpec } from '../../../v5/src/unitart/build';
 import { addBulge } from '../../../v5/src/unitart/build';
 import POSES from '../../../v5/src/unitart/data/poses.json';
 import { ARCHETYPES } from '../../../v5/src/engine/roster/archetypes';
 import type { PoseArchetype } from '../../../v5/src/unitart/deal';
 import { artRace } from '../../../v5/src/unitart/input';
-import { offlinePrompts, primaryKit, writePrompts } from './prompts';
+import { CONCISE_SHEET_STYLE, offlinePrompts, primaryKit, writePrompts, type OfflinePromptSpec } from './prompts';
 
 type Concept = {
   name: string;
@@ -31,7 +32,7 @@ type Concept = {
   legacyKey: string | null;
 };
 
-type OfflineSpec = ArtSpec & { _offlinePoseDelivery?: 'webp-q95-v1' };
+type OfflineSpec = OfflinePromptSpec & { _offlinePoseDelivery?: 'webp-q95-v1' };
 
 const PALETTE: [RegExp, string][] = [
   [/cream|white|chalk|ivory|parchment|oat|alabaster|linen|pearl|bone|oyster/i, '#e7dbbd'],
@@ -207,7 +208,19 @@ function specFor(id: string, look: Concept): ArtSpec {
   return spec;
 }
 
-const [, , id, dir] = process.argv;
+const [, , command, argument] = process.argv;
+const preview = command === '--preview-concise';
+const id = preview ? argument : command;
+const experiment = new URL('../../../experiments/E-0450-shared-offline-merc-looks-by-race-gender-skill-and-primary-a/', import.meta.url);
+const dir = preview && id ? fileURLToPath(new URL('raw/concise-sheet-preview/' + id + '/', experiment)) : argument;
+const pilots: string[] = JSON.parse(readFileSync(new URL('concise-sheet-pilots.json', experiment), 'utf8'));
+if (preview) {
+  if (!id || !pilots.includes(id)) throw new Error('Choose a nominated concise preview ID');
+  const active = fileURLToPath(new URL('raw/draws/' + id + '/', experiment));
+  if (['template.png', 'spec.json', 'splash.attempt', 'sheet.attempt'].some(file => existsSync(resolve(active, file)))) {
+    throw new Error('Preserve the existing queued inputs for ' + id);
+  }
+}
 if (id === '--audit') {
   const designs = Object.entries(looks).filter(([, look]) => !look.legacyKey);
   const unique = new Map<string, Set<string>>();
@@ -225,7 +238,7 @@ if (id === '--audit') {
   }
   console.log(JSON.stringify({ specs: designs.length, distinctPoses: Object.fromEntries([...unique].map(([slot, poses]) => [slot, poses.size])) }, null, 2));
 } else {
-  if (!id || !dir) throw new Error('Usage: tsx prepare.ts LOOK_ID WORK_DIR or tsx prepare.ts --audit');
+  if (!id || !dir) throw new Error('Usage: tsx prepare.ts LOOK_ID WORK_DIR, --audit, or --preview-concise LOOK_ID');
   const look = looks[id];
   if (!look) throw new Error(`Unknown look ID: ${id}`);
   const directory = resolve(dir);
@@ -235,6 +248,17 @@ if (id === '--audit') {
   const spec: OfflineSpec = specFor(id, look);
   const delivery = existing ? existing._offlinePoseDelivery : 'webp-q95-v1';
   if (delivery) spec._offlinePoseDelivery = delivery;
+  const prepared = ['template.png', 'spec.json', 'concept.json', 'splash-prompt.txt', 'sheet-prompt.txt']
+    .every(file => existsSync(resolve(directory, file)));
+  if (!preview && pilots.includes(id) && prepared) {
+    console.log('Existing prepared inputs retained for ' + id);
+    process.exit(0);
+  }
+  const hasSource = ['template.png', 'splash.png', 'sheet.png', 'splash.attempt', 'sheet.attempt']
+    .some(file => existsSync(resolve(directory, file)));
+  if (preview || existing?._offlineSheetStyle === CONCISE_SHEET_STYLE || (pilots.includes(id) && !existing && !hasSource)) {
+    spec._offlineSheetStyle = CONCISE_SHEET_STYLE;
+  }
   writePrompts(spec, directory);
   writeFileSync(resolve(directory, 'concept.json'), JSON.stringify({ id, ...look }, null, 2) + '\n');
 }

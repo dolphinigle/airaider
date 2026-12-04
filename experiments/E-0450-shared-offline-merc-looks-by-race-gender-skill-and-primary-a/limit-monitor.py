@@ -30,6 +30,21 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
+def tool_refusals(log):
+    """Ignore the model's narration and accept only lines in CLI tool output."""
+    tool_output = False
+    failures = []
+    for line in log.splitlines():
+        heading = line.strip()
+        if heading in ('exec', 'tool', 'tool output', 'tool result') or heading.startswith('mcp:'):
+            tool_output = True
+        elif heading in ('user', 'codex', 'assistant', 'reasoning', 'tokens used'):
+            tool_output = False
+        elif tool_output and IMAGE_FAILURE.match(re.sub(r'\\+(?=")', '', heading).removeprefix('Output: ')):
+            failures.append(line)
+    return failures
+
+
 def provider_reset(log, observed):
     """Recognise the same structured ImageGen refusal recorded during E-0439."""
     refusals = []
@@ -92,14 +107,14 @@ def evidence(key, floor_ns):
         observed = log.stat().st_mtime
         if not started <= observed <= started + 1200:
             return None
-        retry = provider_reset(text, observed)
+        failures = tool_refusals(text)
+        retry = provider_reset('\n'.join(failures), observed)
         if retry is None:
             return None
         source = {'key': key, 'part': part, 'session': sessions[0], 'retry': retry,
                   'provider_log_sha256': digest(raw), 'attempt': marker.read_text().strip()}
         source['id'] = digest(json.dumps(source, sort_keys=True).encode())
-        source['provider_refusal'] = next(line for line in text.splitlines()
-                                          if IMAGE_FAILURE.search(re.sub(r'\\+(?=")', '', line)))
+        source['provider_refusal'] = failures[0]
         candidates.append(source)
     return candidates[0] if len(candidates) == 1 else None
 
@@ -204,8 +219,13 @@ def supervise(invocation):
     if (RUN / 'pause').exists():
         raise RuntimeError('Production already has an operator hold')
     directory = RUN / 'limit-monitor' / invocation
-    directory.mkdir(parents=True, exist_ok=False)
-    prod.marker(directory / 'cohort.json', cohort)
+    directory.mkdir(parents=True, exist_ok=True)
+    snapshot = directory / 'cohort.json'
+    if snapshot.exists():
+        if prod.read(snapshot) != cohort or any(path.name != snapshot.name for path in directory.iterdir()):
+            raise RuntimeError('The captured invocation already has a continuation record')
+    else:
+        prod.marker(snapshot, cohort)
     print(f'Watching E-0450 invocation {invocation} for {len(keys)} selected looks.', flush=True)
     pending = {}
     attempted = {}
