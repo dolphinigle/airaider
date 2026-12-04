@@ -7,7 +7,7 @@
  * lane: WP; the free lane: weeks), `fill` the meter. The free lane's reward is rolled at its start (`kind`, `star`); the value lane's
  * prize is drawn when it arrives (a loot pull worth `need` WP), hidden until then either way.
  */
-export interface LaneReward { step: number; need: number; fill: number; kind: 'pull' | 'unit' | 'race' | 't5'; star?: number }
+export interface LaneReward { step: number; need: number; fill: number; kind: 'pull' | 'unit' | 'race' | 't5' | 'lift'; star?: number; building?: string } // 'lift': a need building's Lavish servings blueprint (D-1103 point 974)
 /** A lane: the reward in progress and the rewards saved when favour fell below their step (point 382: resumed on a climb back). */
 export interface LaneState { cur: LaneReward | null; saved: LaneReward[] }
 export interface FactionLanes { value: LaneState; free: LaneState }

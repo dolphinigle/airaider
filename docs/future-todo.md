@@ -630,3 +630,9 @@ On Claude's base-flow list (D-1103 point 949): a room built in the hold is not d
 **Status:** final version (v6, the real game). **Reported:** 2026-12-03
 
 The base rotation and terrain music are settled in [D-1233](decisions/D-1233-one-hold-melody-through-four-seasons-and-a-battle-cue-per-lo.md). Later, if resources allow, give individual named sites their own cues. The designer, verbatim: “for now lets do ten terrain types. later if we have rss we can have 360 for each location”.
+
+## FT-071 — Occasional traders instead of an always-open stall
+
+**Status:** idea, to design · **Reported:** 2026-12-04 (D-1103 point 978)
+
+The designer, verbatim, while the Market screen was redone: "also add todo, if we want rimworld system where traders only come occassionally". In RimWorld a trade caravan or ship comes now and then with its own stock and prices, so the player plans around the visit instead of buying whatever, whenever. To design: whether the Market's stall (D-1138: any good of an open family-tier, any amount, every week) gives way to visiting traders or sits beside them; how often they come, what each carries (by family and tier, a limited stock), their prices against the stall's markup (P.quest.goodsMarkup), and how the balance paper counts goods bought then (today the squad's goods are bought back at the markup, E-0445). The redone Market screen (point 978) already lists what you're short of first, so a trader's visit would read the same "Running short" list.

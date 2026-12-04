@@ -2,7 +2,7 @@
 
 import type { Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
-import { P, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardBudget, rewardText, rareDrops, starText, targetingOpen, ticketShown, stallFamilies, stallGoods, stallUnit, placeTier, marketClosed, isHalt, projectDims, placeBonus, holderOf, takeOffPreview, traitWants, homecoming, homeCardText, recapText, squadPower, targetPower, worldView, lockedPlaces, weeksLeft, eliteLine, questRoute, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, BATTLE_ITEM, modChips, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
+import { P, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardBudget, rewardText, rareDrops, starText, targetingOpen, ticketShown, stallFamilies, stallGoods, stallUnit, stockView, placeTier, marketClosed, isHalt, projectDims, placeBonus, holderOf, takeOffPreview, traitWants, homecoming, homeCardText, recapText, squadPower, targetPower, worldView, lockedPlaces, weeksLeft, eliteLine, questRoute, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, BATTLE_ITEM, modChips, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
 import { mercLine, skillXpLines, unitName, type Render } from './common';
 import { foeText, makeFoes, HAZARD_WORD, hazardText, placeText, roomName, atHome, HOME_LINE, HOME_BACK } from '../../engine/index';
 import { threatLine } from '../../engine/events';
@@ -171,6 +171,9 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     // D-1138 (FT-049): the stall sells goods only, in any amount; its families open with the Market (T1 Food and Drink, T1 Materials) and its upgrades
     const out = [b && marketClosed(s) ? 'MARKET CLOSED this week (condition Market Closed): no goods to buy; selling still works.' : b ? `Market stall: goods in any amount at ${P.quest.goodsMarkup.join('/')}x value by tier · w<n> buys one · buy <good> <n> buys any amount` : 'No Market built: selling only.'];
     if (isHalt(s)) out.push(`Winter: food costs x${P.calendar.winterFoodMult} this week (no food is gathered).`);
+    // D-1103 point 978 (the GUI's Running short): the goods this week uses that run out within P.food.lowWeeks, first, with a week's use
+    const short = stockView(s).goods.filter(g => g.low && g.net < -1e-9);
+    if (short.length) out.push(`RUNNING SHORT (out within ${P.food.lowWeeks} weeks): ${short.map(g => { const wk = Math.max(1, Math.ceil(-g.net)), f = stallFamilies(s).find(x => x.goods.includes(g.good)); return `${g.good} have ${Math.round(g.stock * 10) / 10}, use ${Math.round(-g.net * 10) / 10}/wk, ${g.stock <= 1e-9 ? 'OUT' : `${g.weeks} wk left`}${b && f?.open && !marketClosed(s) ? ` (buy ${g.good} ${wk} = a week, ${Math.round(wk * stallUnit(s, g.good))}g)` : f?.label ? ` (not sold yet: ${f.label})` : ''}`; }).join(' · ')}`);
     if (b) {
       const open = stallGoods(s);
       for (const f of stallFamilies(s)) {

@@ -126,7 +126,7 @@ export { TOPICS, reportSections, sectionLines, weekTopics, type ReportSection } 
 export {
   EMBASSY, FACTION, FACTIONS, FACTION_OF_RACE, FAVOUR_KEYS, NO_FACTION, T5_NODE, addFavour, decayAt, deliverReward, factionLines, factionLoot, factionLootRows, factionGoldChance,
   factionView, factionWeek, factionsOpen, favour, favourKey, favourWp, freeLaneRow, hasBlueprint, isFavourKey, nextStep, originOf, originText, questsOpen, raceBlueprint, raceSearched,
-  stepAt, t5Blueprint, valueLaneRow, type FactionDef, type FactionView, type LaneView,
+  stepAt, t5Blueprint, liftBlueprint, valueLaneRow, type FactionDef, type FactionView, type LaneView,
   // D-1124: factions, part 2: faction quests and requests, weird mods, relation events
   broughtBy, dealFactionName, dealLine, dealOdds, dealWeight, dealingFactions, factionOf, factionPeopleLine, factionsInDebt, favourPoints, favourStamp, favourWords, forecastRelations, relationLines, relationOf,
   relationText, relationsOf, rollDeal, rollWeird, runningRelations, shapeName, weirdNeeds, weirdText, WEIRD_ANSWERS,

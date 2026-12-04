@@ -1,20 +1,23 @@
-// Market (D-0300, D-0304, D-0320; D-1122: no Trader, no premium; D-1138: goods only, any amount; ui-language.md): a shop. The head row:
+// Market (D-0300, D-0304, D-0320; D-1122: no Trader, no premium; D-1138: goods only, any amount; ui-language.md): a shop. D-1103 point 978
+// (the designer: "pls improve the market ui" / "also annoying to buy the amount you want"; mock A of the Market mocks): Running short first
+// (the goods this week uses that run out within P.food.lowWeeks, with +1 wk / +4 wk), the stall by family tabs (cards: held, price,
+// − / count / + / +5, +1 wk), an order with its total and Buy all, the bag beside it. The rest of this note is the older layout's:
+// The head row:
 // the Unknowns fan with Pull all (rvall, or the one rv). The stall: one shelf a goods family's tier (base/stall.ts stallFamilies): an open
 // one's goods as NodeCards (icon, unit price, an amount box and the Buy button: the buyGoods command, greyed with buyWhy's reason), a
 // locked one dimmed with the upgrade that opens it. The bag: Tabs of what sells now (relics, thralls and captives, Unknowns),
 // each a tile with its price button (sell<n>); a placed relic shows 📌 and asks to confirm in a Popover. No Market built: a locked
 // shop sign, and the bag still sells. Goods never sell. In winter a ❄ Chip in the head says food costs more (the CLI's winter line).
 
-import { useRef, useState, type ReactNode } from 'react';
+import { useMemo, useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
-import { P, TYPE_GLYPH, buyWhy, choices, isHalt, marketClosed, marketMult, projectDims, holderOf, stallCost, stallFamilies, stallUnit, ticketNo, unitStar, takeOffPreview, starColor } from '../../engine/index';
-import { KIND_ICON, buildingImg, cap, findChoice, goodIcon } from '../look';
+import { P, TYPE_GLYPH, buyWhy, choices, isHalt, marketClosed, marketMult, projectDims, holderOf, stallCost, stallFamilies, stallUnit, stockView, ticketNo, unitStar, takeOffPreview, starColor } from '../../engine/index';
+import { KIND_ICON, buildingImg, cap } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TypeIcon } from '../TypeIcon';
 import { ChoiceBtn } from '../ui';
-import { IconKey, LeanChips, StarRow, TicketStar, starNum } from '../icons';
-import { Badge, Chip, NodeCard, Panel, Popover, PortraitCard, ScreenHead, Slot, Tabs, num, tip, type NodeState, type TipLines } from '../kit';
-import { WorkDoes } from './common';
+import { IconKey, StarRow, TicketStar, starNum } from '../icons';
+import { Badge, Chip, Panel, Popover, PortraitCard, ScreenHead, Tabs, num, tip, type TipLines } from '../kit';
 import { MoreMenu } from './Stock';
 import { Upgrades } from './parts';
 import type { ScreenProps } from './props';
@@ -54,42 +57,99 @@ function Fan({ s, cs, send, act }: Pick<ScreenProps, 's' | 'cs' | 'send' | 'act'
   );
 }
 
-// ------------------------------------------------------------ the stall
+// ------------------------------------------------------------ the stall (D-1103 point 978: mock A, the shopping list)
 
-/** D-1138: one good on the stall: its icon, name, unit price and stock, an amount box and the Buy button (the buyGoods command, any amount). */
-function GoodCard({ s, good, send }: { s: GameState; good: string; send: Send }) {
-  const [n, setN] = useState(5);
-  const qty = Math.max(1, Math.floor(n) || 1), why = buyWhy(s, good, qty), cost = stallCost(s, good, qty), winter = marketMult(s, good);
-  const c: Choice | undefined = why ? undefined : { id: 'buyGoods', label: `Buy ${qty} ${good} for ${cost} gold`, cmd: { t: 'buyGoods', good, qty } };
+/** One good's week as the stock rail reads it (stockView): what is held, what this week's work uses of it, the weeks it lasts. */
+interface Held { stock: number; use: number; weeks: number | null; low: boolean }
+type Order = Record<string, number>;
+const wkOf = (h: Held | undefined): number => Math.max(1, Math.ceil(h?.use ?? 0)); // a week of what is used, in whole units
+function WeekBadge({ h }: { h: Held }) {
+  return h.stock <= 1e-9
+    ? <span className="mk-wk out" data-testid="mk-out">OUT</span>
+    : <span className="mk-wk" data-testid="mk-weeks">{(h.weeks ?? 0) <= 1 ? 'out next week' : `${h.weeks} wk left`}</span>;
+}
+/** The amount picker: − / the count (typed) / + / +5; the count lives in the order. */
+function Amount({ good, n, set }: { good: string; n: number; set: (g: string, n: number) => void }) {
   return (
-    <span className="mk-ware" data-testid="stall-good" data-good={good}>
-      <NodeCard size="sm" state={c ? 'ready' : 'short'} testid="ware-goods"
-        tip={[cap(good), `${num(Math.round(stallUnit(s, good) * 100) / 100)} gold a unit`, `in stock: ${num(Math.round((s.stock[good] ?? 0) * 10) / 10)}`, winter > 1 ? `winter price x${num(winter)}` : null]}
-        icon={<GoodIcon good={good} />}
-        title={<><span className="mk-wname" data-testid="ware-name">{cap(good)}</span><span className="mk-qty">🪙{num(Math.round(stallUnit(s, good) * 100) / 100)}</span></>}
-        effect={<span className="mk-buy">
-          <input type="number" min={1} step={1} value={n} aria-label={`How many ${good}`} data-testid="stall-qty" className="mk-n" onChange={e => setN(Number(e.currentTarget.value))} />
-          <ChoiceBtn c={c} send={send} kind={`small${c ? ' go' : ''}`} why={why ?? 'Not now'}>🪙{cost}</ChoiceBtn>
-        </span>} />
+    <span className="mk-amt">
+      <button type="button" className="btn small" aria-label={`One less ${good}`} disabled={!n} onClick={() => set(good, n - 1)}>−</button>
+      <input type="number" min={0} step={1} value={n || ''} placeholder="0" aria-label={`How many ${good}`} data-testid="stall-qty" className="mk-n"
+        onChange={e => set(good, Math.max(0, Math.floor(Number(e.currentTarget.value) || 0)))} />
+      <button type="button" className="btn small" aria-label={`One more ${good}`} onClick={() => set(good, n + 1)}>+</button>
+      <button type="button" className="btn small" onClick={() => set(good, n + 5)}>+5</button>
     </span>
   );
 }
-
-/** D-1138 (FT-049): the stall, one shelf a family tier: the open ones' goods to buy in any amount, the locked ones dimmed with the upgrade that opens them. */
-function Stall({ s, send }: { s: GameState; send: Send }) {
-  const all = stallFamilies(s), fams = [...all.filter(f => f.open), ...all.filter(f => !f.open)], closed = marketClosed(s); // the open shelves first
+/** D-1138: one good on the stall: its picture, name, what is held (and its weeks if short), its unit price, the amount, and a week of what is used. */
+function GoodCard({ s, good, h, n, set }: { s: GameState; good: string; h?: Held; n: number; set: (g: string, n: number) => void }) {
+  const unit = stallUnit(s, good), winter = marketMult(s, good), wk = h && h.use > 0 ? wkOf(h) : 0;
   return (
-    <Panel testid="market-stall">
-      {fams.map(f => (
-        <div key={`${f.family}${f.tier}`} className={`mk-fam${f.open ? '' : ' locked'}`} data-testid="stall-family" data-open={f.open ? 'yes' : 'no'}>
-          <h3 className="uh" {...tip([`${f.family}, tier ${f.tier}`, f.open ? 'on the stall: buy any amount' : `opens with the upgrade ${f.label} (Research, the Market's tree)`])}>
-            {f.icon} {f.family} T{f.tier}{!f.open && <> <Badge kind="lock" tip={['Locked', `${f.label} on the Market's research tree`]} /> <small>{f.label}</small></>}
-          </h3>
-          {f.open && !closed
-            ? <div className="mk-shelf">{f.goods.map(g => <GoodCard key={g} s={s} good={g} send={send} />)}</div>
-            : <div className="mk-shelf dim">{f.goods.map(g => <span key={g} className="mk-lockgood" {...tip([cap(g), f.open ? 'the Market is closed this week' : `opens with ${f.label}`])}><GoodIcon good={g} /> {cap(g)}</span>)}</div>}
-        </div>
-      ))}
+    <div className={`mk-ware${h?.low ? h.stock <= 1e-9 ? ' out' : ' low' : ''}`} data-testid="stall-good" data-good={good}
+      {...tip([cap(good), `${num(Math.round(unit * 100) / 100)} gold a unit${winter > 1 ? ` (winter x${num(winter)})` : ''}`, `held: ${num(Math.round((h?.stock ?? 0) * 10) / 10)}`, h?.use ? `this week uses ${num(Math.round(h.use * 10) / 10)}` : null])}>
+      <span className="mk-wpic"><GoodIcon good={good} /></span>
+      <span className="mk-wtx"><b className="mk-wname" data-testid="ware-name">{cap(good)}</b>
+        <span className="mk-have">have <b>{num(Math.round((h?.stock ?? 0) * 10) / 10)}</b>{h?.low && <> <WeekBadge h={h} /></>}</span></span>
+      <span className="mk-wbuy"><span className="mk-price">🪙{num(Math.round(unit * 10) / 10)}</span><Amount good={good} n={n} set={set} /></span>
+      {wk > 0 && <button type="button" className="btn small mk-wkbtn" data-testid="mk-week" onClick={() => set(good, n + wk)}>+1 wk ({wk})</button>}
+    </div>
+  );
+}
+/** Running short: the goods this week's work uses that run out within P.food.lowWeeks (or are out), each with its weeks and the week buttons;
+ *  one the stall does not sell yet says which upgrade opens it. */
+function Short({ s, held, order, set, rows }: { s: GameState; held: Map<string, Held>; order: Order; set: (g: string, n: number) => void; rows: string[] }) {
+  if (!rows.length) return null;
+  const fams = stallFamilies(s), built = !!s.base.buildings.Market, closed = marketClosed(s);
+  return (
+    <div className="mk-short" data-testid="mk-short">
+      <h3 className="uh">⚠ Running short <small>run out within {P.food.lowWeeks} weeks · "+1 wk" adds a week of what you use</small></h3>
+      {rows.map(g => {
+        const h = held.get(g)!, f = fams.find(x => x.goods.includes(g)), sold = built && !closed && !!f?.open, wk = wkOf(h);
+        return (
+          <div key={g} className={`mk-srow${h.stock <= 1e-9 ? ' out' : ''}${sold ? '' : ' locked'}`} data-testid="mk-short-row" data-good={g}>
+            <span className="mk-wpic"><GoodIcon good={g} /></span>
+            <span className="mk-stx"><b>{cap(g)}</b><small>have {num(Math.round(h.stock * 10) / 10)} · use {num(Math.round(h.use * 10) / 10)} a week</small></span>
+            <WeekBadge h={h} />
+            {sold
+              ? <span className="mk-sbtns"><button type="button" className="btn small" data-testid="mk-short-1" onClick={() => set(g, (order[g] ?? 0) + wk)}>+1 wk ({wk})</button>
+                  <button type="button" className="btn small" onClick={() => set(g, (order[g] ?? 0) + wk * 4)}>+4 wk ({wk * 4})</button>
+                  <span className="mk-price">🪙{num(Math.round(stallUnit(s, g) * 10) / 10)} each</span></span>
+              : <small className="mk-snot">🔒 {!built ? 'build the Market' : closed ? 'the Market is closed this week' : f?.label ? `not sold yet: ${f.label}` : 'the stall never sells it'}</small>}
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+/** D-1138 (FT-049): the stall by family (tabs), the open tiers' goods as cards, each locked tier one line with the upgrade that opens it. */
+function Stall({ s, held, order, set, fam, setFam }: { s: GameState; held: Map<string, Held>; order: Order; set: (g: string, n: number) => void; fam: string; setFam: (f: string) => void }) {
+  const all = stallFamilies(s), closed = marketClosed(s);
+  const names = [...new Set(all.map(f => f.family))], tiers = all.filter(f => f.family === fam), open = tiers.filter(f => f.open), shut = tiers.filter(f => !f.open);
+  return (
+    <div className="mk-stall" data-testid="market-stall">
+      <Tabs items={names.map(n => { const f = all.find(x => x.family === n)!, any = all.some(x => x.family === n && x.open); return { key: n, icon: f.icon, label: `${n}${any ? '' : ' 🔒'}` }; })} value={fam} onChange={setFam} />
+      {closed && <p className="note bad">🚫 The Market is closed this week: nothing to buy (selling still works).</p>}
+      {open.length > 0 && !closed && <div className="mk-shelf">{open.flatMap(f => f.goods.map(g => <GoodCard key={g} s={s} good={g} h={held.get(g)} n={order[g] ?? 0} set={set} />))}</div>}
+      <div className="mk-locks">
+        {open.map(f => <span key={f.tier} hidden data-testid="stall-family" data-open="yes" />)}
+        {shut.map(f => <span key={f.tier} className="mk-lockline" data-testid="stall-family" data-open="no" {...tip([`${f.family}, tier ${f.tier}`, f.goods.map(cap).join(', '), `opens with ${f.label} (the Market's research)`])}>🔒 T{f.tier} · {f.goods.length} goods{open.length ? '' : <> · <b>{f.label}</b></>}</span>)}
+      </div>
+    </div>
+  );
+}
+/** The order: each good and its gold, the total, the gold after, Buy all (one buyGoods a good, in order). */
+function OrderPanel({ s, order, set, act, clear }: { s: GameState; order: Order; set: (g: string, n: number) => void; act: ScreenProps['act']; clear: () => void }) {
+  const lines = Object.entries(order).filter(([, n]) => n > 0), total = lines.reduce((t, [g, n]) => t + stallCost(s, g, n), 0);
+  const why = lines.map(([g, n]) => buyWhy(s, g, n)).find(Boolean) ?? (total > s.gold ? 'not enough gold' : null);
+  const buy = (): void => { for (const [g, n] of lines) act({ t: 'buyGoods', good: g, qty: n }); clear(); };
+  return (
+    <Panel icon="🧺" title="Your order" testid="mk-order">
+      {lines.length
+        ? <div className="mk-olines">{lines.map(([g, n]) => (
+            <div key={g} className="mk-oline" data-testid="mk-order-line" data-good={g}><span className="mk-wpic sm"><GoodIcon good={g} /></span><span>{cap(g)} × {n}</span>
+              <span className="mk-price">🪙{stallCost(s, g, n)}</span><button type="button" className="btn small" aria-label={`Remove ${g}`} onClick={() => set(g, 0)}>✕</button></div>))}</div>
+        : <p className="st-empty">Press + on a good, or a week button on a short one.</p>}
+      <div className="mk-tot"><span>Total <b data-testid="mk-total">🪙{total}</b></span><span className={total > s.gold ? 'bad' : ''}>Gold after: 🪙{num(Math.round(s.gold - total))}</span></div>
+      <button type="button" className="btn go big" data-testid="mk-buy-all" disabled={!lines.length || !!why} {...tip(why ? ['Buy all', why] : ['Buy all', `${lines.length} good${lines.length === 1 ? '' : 's'} for ${total} gold`], { named: true })} onClick={buy}>Buy all</button>
     </Panel>
   );
 }
@@ -182,20 +242,36 @@ function Bag({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
 export function Market({ s, cs, send, act }: ScreenProps) {
   const b = s.base.buildings.Market;
   const open = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'building' && c.cmd.id === 'Market');
+  const held = useMemo(() => new Map(stockView(s).goods.map(g => [g.good, { stock: g.stock, use: Math.max(0, -g.net), weeks: g.weeks, low: g.low }] as const)), [s]);
+  const short = [...held].filter(([, h]) => h.low && h.use > 0).sort((a, c) => (a[1].stock - c[1].stock) || ((a[1].weeks ?? 0) - (c[1].weeks ?? 0))).map(([g]) => g);
+  const fams = stallFamilies(s), firstShort = fams.find(f => f.open && short.some(g => f.goods.includes(g)))?.family;
+  const [fam, setFam] = useState<string>(firstShort ?? fams.find(f => f.open)?.family ?? fams[0]?.family ?? '');
+  const [order, setOrder] = useState<Order>({});
+  const set = (g: string, n: number): void => setOrder(o => { const x = { ...o }; if (n > 0) x[g] = n; else delete x[g]; return x; });
+  const mk = P.quest.goodsMarkup;
   return (
     <section className="screen mk-screen">
       <ScreenHead title="Market" cs={cs} send={send}
-        right={<><IconKey /><Upgrades s={s} name="Market" cs={cs} send={send} /><MoreMenu cs={cs} send={send} handled={['buyGoods', 'sell', 'reveal']} skip={[...(open ? [open.id] : []), 'research']} testid="market-more" /></>} />
-      <WorkDoes s={s} name="Market" />
-      <div className="mk-head">
+        right={<><span className="coin-chip" data-testid="mk-gold"><Chip icon="🪙" n={Math.round(s.gold)} tone="gold" tip={['Gold']} /></span>
+          <Chip icon="🏷" text={`T1 ×${mk[0]} · T2 ×${mk[1]} · T3 ×${mk[2]} · T4 ×${mk[3]}`} tip={['Stall prices', "a good's value times its tier's markup", 'goods never sell back']} />
+          <IconKey /><Upgrades s={s} name="Market" cs={cs} send={send} /><MoreMenu cs={cs} send={send} handled={['buyGoods', 'sell', 'reveal']} skip={[...(open ? [open.id] : []), 'research']} testid="market-more" /></>} />
+      {(isHalt(s) || marketClosed(s) || s.roster.tickets.length > 0 || s.roster.met.length > 0) && <div className="mk-head">
         <span className="mk-hl">
           {isHalt(s) && <span data-testid="market-winter"><Chip icon="❄️" text={`🍞 ×${num(P.calendar.winterFoodMult)}`} tone="warn" tip={['Winter', `food costs ×${num(P.calendar.winterFoodMult)} this week`, 'no food is gathered']} /></span>}
           {marketClosed(s) && <Chip icon="🚫" text="Closed" tone="bad" tip={['Market Closed', 'a condition this week: no goods to buy; selling still works']} />}
         </span>
         <Fan s={s} cs={cs} send={send} act={act} />
+      </div>}
+      <div className="mk-body">
+        <Panel className="mk-main">
+          <Short s={s} held={held} order={order} set={set} rows={short} />
+          {b ? <Stall s={s} held={held} order={order} set={set} fam={fam} setFam={setFam} /> : <Sign />}
+        </Panel>
+        <div className="mk-side">
+          {b && <OrderPanel s={s} order={order} set={set} act={act} clear={() => setOrder({})} />}
+          <Bag s={s} cs={cs} send={send} />
+        </div>
       </div>
-      {b ? <Stall s={s} send={send} /> : <Sign />}
-      <Bag s={s} cs={cs} send={send} />
     </section>
   );
 }

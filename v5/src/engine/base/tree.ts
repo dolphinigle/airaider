@@ -203,7 +203,9 @@ function buildTree(name: string): NodeDef[] {
   }
   if (isHousing(name)) out.push(...housingNodes()); // D-1136: the Dormitory's rooms, after its need nodes
   // D-0929, D-0931: a need's (dread's) tier-N portions, clicked to unlock: its goods' spending levels go up to tier N (the Needs screen's bars)
-  if (need && needItems(need).some(i => i.goods.length)) for (let t = 2; t <= 4; t++) out.push({ id: LIFT_NODE(t), label: PORTIONS_NAME(t), kind: 'special', tier: t, parent: tierParent(t), max: 1 });
+  // D-1103 point 974 (the designer: the raise "is too OP ... unlocked on tier higher"): level 2 opens at T3, level 3 at T4, level 4 at T4 behind a
+  // faction's blueprint (liftBlueprint), so a tier's own goods come before more of the old ones
+  if (need && needItems(need).some(i => i.goods.length)) for (let t = 2; t <= 4; t++) out.push({ id: LIFT_NODE(t), label: PORTIONS_NAME(t), kind: 'special', tier: Math.min(4, t + 1), parent: tierParent(Math.min(4, t + 1)), max: 1 });
   // D-0790: the decay research, one repeatable node at the building's last tier
   if (name === P.base.decaySlow.building) out.push({ id: DECAY_NODE, label: P.base.decaySlow.label, kind: 'special', tier: 4, parent: 't4', max: P.base.decaySlow.levels, copyTiers: [4] });
   // D-1023: the supplies upgrade of tier 3 / 4 lets the building's switched-on goods be raised to that tier's step (their -/+ bars)
@@ -257,6 +259,8 @@ export const TOGGLE_LIFT = (t: number): string => `special:supplies${t}`;
 export const SUPPLIES_NAME = (t: number): string => `${t >= 4 ? 'Lavish' : 'Fine'} supplies`;
 /** D-0929, D-0931: the node that lets a need's goods be raised to tier t (2-4). */
 export const LIFT_NODE = (t: number): string => `special:portions${t}`;
+/** The spending level a portions node lifts to (its id's digit; its node tier is a tier later, point 974). */
+export const liftLevel = (id: string): number => Number(/^special:portions(\d)$/.exec(id)?.[1] ?? 0);
 /** The portions node's name in both UIs (the wording rules name steps, never "Tier"): Second / Fine / Lavish servings for tier 2 / 3 / 4. */
 export const PORTIONS_NAME = (t: number): string => `${['Second', 'Fine', 'Lavish'][t - 2] ?? 'Lavish'} servings`;
 /** D-1103 point 959 (the designer: "i think should ask player to buy since otherwise its a surprise"): the Dormitory's node that lets the

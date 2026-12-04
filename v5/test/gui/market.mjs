@@ -38,12 +38,20 @@ const open = await page.locator('[data-testid="stall-family"][data-open="yes"]')
 console.log(`families: ${await fams.count()} (${open} open, ${shut} locked); goods cards: ${await page.locator('[data-testid="stall-good"]').count()}`);
 if (!open) fails.push('no open family'); if (!shut) fails.push('no locked family');
 const card = page.locator('[data-testid="stall-good"]').first(), good = await card.getAttribute('data-good');
+// D-1103 point 978: a card adds to the order; Buy all buys it
 await card.locator('[data-testid="stall-qty"]').fill('3');
-const before = await page.locator('body').innerText();
-await card.locator('button').last().click();
+await page.waitForTimeout(200);
+const line = await page.locator(`[data-testid="mk-order-line"][data-good="${good}"]`).innerText().catch(() => '');
+if (!/× 3/.test(line)) fails.push(`the order does not show 3 ${good} (${line})`);
+const goldBefore = Number((await page.locator('[data-testid="mk-gold"]').innerText()).replace(/\D/g, ''));
+await page.locator('[data-testid="mk-buy-all"]').click();
 await page.waitForTimeout(500);
-const after = await page.locator('body').innerText();
-console.log(`bought 3 ${good}: ${/Bought 3/.test(after) || before !== after ? 'the page changed' : 'NO CHANGE'}`);
+const goldAfter = Number((await page.locator('[data-testid="mk-gold"]').innerText()).replace(/\D/g, ''));
+console.log(`bought 3 ${good}: gold ${goldBefore} -> ${goldAfter}`);
+if (!(goldAfter < goldBefore)) fails.push('Buy all spent no gold');
+if (await page.locator('[data-testid="mk-order-line"]').count()) fails.push('the order did not clear after Buy all');
+const short = await page.locator('[data-testid="mk-short-row"]').count();
+console.log(`running short rows: ${short}`);
 const spill = await page.evaluate(() => [...document.querySelectorAll('[data-testid="stall-good"]')].filter(c => { const r = c.getBoundingClientRect(); return [...c.querySelectorAll('button, input')].some(b => b.getBoundingClientRect().right > r.right + 1); }).length);
 if (spill) fails.push(`${spill} goods cards with a box or button past their edge`);
 const over = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);

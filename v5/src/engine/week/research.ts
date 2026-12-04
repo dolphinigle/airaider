@@ -29,7 +29,7 @@ import { lessonFor } from '../base/training';
 import { awayNow, trainerOutput, trainersOf } from '../base/training';
 import { INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, meanTicketStar, reliquaryIr, ticketIr, timesText } from '../roster/index';
 import { stallFamilies } from '../base/stall';
-import { MARKET, STALL_FAMILIES, STALL_NODE, familyGoods } from '../base/tree';
+import { MARKET, STALL_FAMILIES, STALL_NODE, familyGoods, liftLevel } from '../base/tree';
 import { choices, step } from '../index';
 
 const EPS = 1e-9;
@@ -396,7 +396,7 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
       // D-1103 point 959: the own comforts node lets each merc draw its own picks of that tier
       if (/^special:own\d$/.test(n.id)) return { effect: e('special', 'building', 0, ''), line: `each merc may draw its own tier-${n.tier} Quarters picks (on its card) beside the Dormitory's tier-${n.tier} goods, while the stock holds them. ⚠ Very hard to satisfy: each merc's picks are random, so they want different goods and most go without unless you stock many kinds` };
       // D-0929, D-0931: the portions node raises how far each good's spending bar goes on the Needs screen
-      if (NEED_OF[name] && /^special:portions\d$/.test(n.id)) return { effect: e('special', 'building', 0, ''), line: `each ${needName(NEED_OF[name])} good's bar on the Needs screen goes up to tier ${n.tier}: a raised good draws tier ${n.tier}'s portion and gives tier ${n.tier}'s points` };
+      if (NEED_OF[name] && /^special:portions\d$/.test(n.id)) return { effect: e('special', 'building', 0, ''), line: `each ${needName(NEED_OF[name])} good's bar on the Needs screen goes up to tier ${liftLevel(n.id)}: a raised good draws tier ${liftLevel(n.id)}'s portion and gives tier ${liftLevel(n.id)}'s points` };
       // D-1016: the place upgrade opens the worker place; the building already serves with nobody in it
       if (n.id === PLACE_NODE) return { effect: e('place', 'building', 1, 'places'), line: `opens the first worker place (it serves with nobody in it; a worker adds on top)` };
       // D-1023, D-1024: the supplies node raises how far each switched-on good's bar goes on the building's card
