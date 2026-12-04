@@ -63,3 +63,26 @@ Use `archive-curios.py --restore` with the same root and registry to restore reg
 ## Completed room pass
 
 Across the initial and service manifests, all 2,777 converted room paths resolved to their verified WebP files. The completed room pass reclaimed 1,727,811,584 allocated bytes with an empty service error log. Together with the first 1,444 duplicate archive references, this accounts for 3,020,472,320 reclaimed bytes before curio conversions and later historical links. Source PNG masters remain in place. The completed curio pass reclaimed another 784,236,544 allocated bytes across 6,096 verified aliases. Another 811 historical references were verified as hardlinks and reclaimed 221,552,640 bytes. Total reclaimed across these passes is 4,026,261,504 allocated bytes. Current free space also reflects other work on the disk.
+
+## Cold cache and archive follow-up
+
+`dedup-cache.py` starts with one explicitly selected cold cache or archive and checks its single-link images against project donors. A size/metadata index and two byte samples narrow the comparisons. SHA-256 and a full byte comparison precede replacement. The old link helper verifies file identity, ownership, permissions and extended attributes. The target keeps its path and bytes and adopts the donor inode's timestamps. Donor and target must stay immutable afterward. Active game assets and production evidence served only as donors, and only cold single-link copies were replaced.
+
+The follow-up verified 136 replaced paths by installed inode and SHA-256 and released 59,670,528 allocated bytes (0.056 GiB). The Codex cache accounted for 16 paths, cold foe recovery and review archives for 83, and E-0448 registration and review copies for 37. A prior release scan stalled during directory enumeration and was stopped before applying any links there. Smaller cache candidates and old runtime backups yielded no extra matches. Detailed receipts are in `raw/cache-dedup-*/applied.tsv` and `raw/*-dedup.tsv`.
+
+## Cold renderer captures
+
+The E-0438 and E-0440 renderer trials have cold result screenshots and combat-beat stills. The follow-up packs only single-link captures with ordinary ownership and PNG metadata limited to sRGB. It verifies each decoded RGBA byte, embeds the original sRGB chunk in the WebP, and retains the relative PNG path as a symlink to the sibling WebP. The four-capture preflight saved 1,249,785 of 4,748,049 logical bytes (26.3%). Four installed samples separately passed the WebP hash and compatibility-path checks and restored to regular PNGs with identical RGBA and sRGB metadata in scratch. The original PNG encoding can differ on restoration.
+
+The transient `airaider-e0451-renderer-captures.service` records source and packed hashes and reclaimed allocation in `raw/renderer-captures-applied.tsv`. Its global disk snapshots and error log are in the same directory. Neither the signed generation pools nor E-0439's audited multi-link room cuts are eligible.
+
+At handover, 71 captures had released 24,002,560 allocated bytes out of 222 candidate paths. The pass was still running. The shared filesystem had 4,397,895,680 available bytes, including concurrent hardlink recovery.
+
+```sh
+flock raw/room-archive.lock python3 archive-renderer-captures.py --apply
+flock raw/room-archive.lock python3 archive-renderer-captures.py --restore
+```
+
+## Interrupted publication downloads
+
+On December 5 the image publication job repeatedly timed out during an advancing Git fetch. Seven abandoned temporary packs had no open file descriptors and failed their pack trailer checksum. Removing those seven incomplete downloads released 3,157,475,328 allocated bytes. The full upstream commit and its reachable object gap were verified from immutable Git objects already present in the play clone before a successful fetch from origin. Checkpoint fetches now use Git's stalled-transfer timeout so large downloads can finish. The image queue resumed after free space passed 4 GiB.

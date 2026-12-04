@@ -185,7 +185,15 @@ def run(base, native, publish, measured):
                                       'Read the single game artwork and keep measured coordinates in original image pixels.', meta=meta))
     (stage / 'native-landmarks.json').write_text(json.dumps({'answer': landmarks, 'call': meta}, indent=2) + '\n')
     fx = load(base / 'u.fx.json')
-    canvas, registration = align_idle(im, landmarks, report, fx)
+    try:
+        canvas, registration = align_idle(im, landmarks, report, fx)
+    except ValueError as error:
+        (stage / 'repair-result.json').write_text(json.dumps({
+            'look': load(base / 'concept.json')['id'], 'role': ROLE, 'stage': 'calibrated geometry',
+            'approved': False, 'installed': False, 'reason': str(error),
+        }, indent=2) + '\n')
+        print(str(error), file=sys.stderr)
+        return 1
     writer = write_q95_pose if report.get('pose_delivery') == POSE_DELIVERY_Q95 else cut.write_lossless_pose
     writer(canvas, stage / TARGET)
     os.environ['AIRAIDER_VISION'] = 'luna'
