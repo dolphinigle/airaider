@@ -1,0 +1,344 @@
+{
+  "hold": [
+    {
+      "id": "guitar-quartet",
+      "title": "Guitar Quartet w/ Stems",
+      "artist": "Aussens@iter",
+      "license": "CC BY 3.0",
+      "source": "https://ccmixter.org/files/tobias_weber/56145",
+      "download": "https://ccmixter.org/content/tobias_weber/tobias_weber_-_Guitar_Quartet_w_Stems.zip",
+      "seasons": [],
+      "seasonal_mixes": true,
+      "source_sha256": "9ee37655463c3cb88fa3d4d53e3bc74ec4e9780d72a2f3053cd764a418d56c0b"
+    },
+    {
+      "id": "green-leaves",
+      "title": "Green Leaves",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/GreenLeaves.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "340912d7cf910829afaac4e1ea19986796382e90e931b603f9b80d8dbf65f2b8"
+    },
+    {
+      "id": "cool-steel-breeze",
+      "title": "Cool Steel Breeze",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/CoolSteelBreeze.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "b89acc3f4c0860bf97e4f63877aec22936909139a19b8ec5dda3aa9b96d9ab07"
+    },
+    {
+      "id": "outdoors-in-summer",
+      "title": "Outdoors In Summer",
+      "artist": "Shane Ivers",
+      "license": "CC BY 4.0",
+      "source": "https://www.silvermansound.com/free-music/outdoors-in-summer",
+      "download": "https://www.silvermansound.com/wp-content/uploads/outdoors-in-summer.mp3",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "source_sha256": "5195075502797bd340be00b23b9eaacea6a570eaf28154d356a87823ae483cb9"
+    },
+    {
+      "id": "acoustic-shuffle",
+      "title": "Acoustic Shuffle",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/AcousticShuffle.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "23c61c8df9d664f4b2cca2681367ad2f232afd716451e501eaf7d612dd49188f"
+    },
+    {
+      "id": "dellasera",
+      "title": "Dellasera",
+      "artist": "Shane Ivers",
+      "license": "CC BY 4.0",
+      "source": "https://www.silvermansound.com/free-music/dellasera",
+      "download": "https://www.silvermansound.com/wp-content/uploads/dellasera.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "ad7fd4e2801e4639e036c6c8e853590a343c843ab4999c2cb84157f2b4a32bd3"
+    },
+    {
+      "id": "overlander",
+      "title": "Overlander",
+      "artist": "Shane Ivers",
+      "license": "CC BY 4.0",
+      "source": "https://www.silvermansound.com/free-music/overlander",
+      "download": "https://www.silvermansound.com/wp-content/uploads/overlander.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "36547b226d1790a7314f18c4a2ec928fd2875c2708e6060fead14b9093a640fe"
+    },
+    {
+      "id": "autumn-sunset",
+      "title": "Autumn Sunset",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/AutumnSunset.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "d1f25feccd8af5cfe22ca1ed6afa901a5f97cbf976b93fc46096a2bd83315034"
+    },
+    {
+      "id": "tomorrow-s-times",
+      "title": "Tomorrow's Times",
+      "artist": "Shane Ivers",
+      "license": "CC BY 4.0",
+      "source": "https://www.silvermansound.com/free-music/tomorrows-times",
+      "download": "https://www.silvermansound.com/wp-content/uploads/tomorrows-times.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "408515b6484f662701a031323187894edd56128cb81e5375aff43cd078891be1"
+    },
+    {
+      "id": "cold-morning",
+      "title": "Cold Morning",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/ColdMorning.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "7fef315f78a79294be6e2d71fa8135b2d23a1bf5b8f80f5f97debedb72875459"
+    },
+    {
+      "id": "pagan-cross",
+      "title": "Pagan Cross",
+      "artist": "Shane Ivers",
+      "license": "CC BY 4.0",
+      "source": "https://www.silvermansound.com/free-music/pagan-cross",
+      "download": "https://www.silvermansound.com/wp-content/uploads/pagan-cross.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "7ebbd77c122013df3da8afe1a321947d76d1084be1cb86c56c249da1c3339651"
+    },
+    {
+      "id": "folk-bed",
+      "title": "Folk Bed",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/Folk%20Bed.mp3",
+      "seasons": [],
+      "source_sha256": "c33acb3713e6ea33ce15b5d5e4eb29846ac1439e816eea8e5cb6004752edaabd"
+    },
+    {
+      "id": "redwood-trail",
+      "title": "Redwood Trail",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/RedwoodTrail.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "d3e4723cb99d10b25af64a5ec65589d2d21eebe759448f2b766684c33b2e9199"
+    },
+    {
+      "id": "paper-wings",
+      "title": "Paper Wings",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/PaperWings.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "020d986129ae6bac1abc3c240fda777b87f50d5de364e98ebf0625da3bb86173"
+    },
+    {
+      "id": "pennywhistle",
+      "title": "Pennywhistle",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/PennyWhistle.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "0ecc77b026e8f1c21370674abe0d6215dd0e7376c798f2072b9cd7d2d71dcbf0"
+    },
+    {
+      "id": "landrasdream",
+      "title": "Landra’s Dream",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/LandrasDream.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "568b8a5aa95bd8437f3036390aaedb05292757a7b6ae90a28f8324a14055ffc7"
+    },
+    {
+      "id": "open-road",
+      "title": "Open Road",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/OpenRoad.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "0d482dcd7324a211a50b2b262a1ff7ee7d052600350f5f0197cf8e5adad1c6ac"
+    },
+    {
+      "id": "river-meditation",
+      "title": "River Meditation",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/RiverMeditation.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "be32e44bd45025a2e3f1230ae61db628bb0d97ce14cf154e0a3e63b64fb635af"
+    },
+    {
+      "id": "minstrel",
+      "title": "Minstrel",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/folk",
+      "download": "https://audionautix.com/Music/Minstrel.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "6fc1e4244064120966891fcee6d18fee432be520f7c688dddde72c2f1e20f42c"
+    },
+    {
+      "id": "travel-light",
+      "title": "Travel Light",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/TravelLight.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "fcd965bdbca10d6665767d9b4a064df40bd69cb00857eed7a7c3dc6da9b6bae1"
+    }
+  ],
+  "battle": [
+    {
+      "id": "battle-of-the-creek",
+      "title": "Battle of the Creek",
+      "artist": "Alexander Nakarada",
+      "license": "CC BY 4.0",
+      "source": "https://creatorchords.com/music/battle-of-the-creek/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Battle_of_the_Creek.mp3",
+      "location": "waterside",
+      "source_sha256": "db9fcf942b558c338e88397a71a20e7f318fbdfb076c150632c1c67008997ce7"
+    },
+    {
+      "id": "forsaken-sanctum",
+      "title": "Forsaken Sanctum",
+      "artist": "Alexander Nakarada",
+      "license": "CC BY 4.0",
+      "source": "https://creatorchords.com/music/forsaken-sanctum/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Forsaken_Sanctum.mp3",
+      "location": "sanctum",
+      "source_sha256": "bbadaff3634282076db836ebb27a1a33bc4ae059ca65b1267d490d95a97868f5"
+    },
+    {
+      "id": "chased-by-wolves",
+      "title": "Chased by Wolves",
+      "artist": "Alexander Nakarada",
+      "license": "CC BY 4.0",
+      "source": "https://creatorchords.com/music/chased-by-wolves/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Chased_by_Wolves.mp3",
+      "location": "wilderness",
+      "source_sha256": "7cbaa3636925e838fd2e38059af633a63787aabf1eaba969c36b3c340cf991e6"
+    },
+    {
+      "id": "the-cold-battle",
+      "title": "The Cold Battle",
+      "artist": "Alexander Nakarada",
+      "license": "CC BY 4.0",
+      "source": "https://creatorchords.com/music/the-cold-battle/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/The_Cold_Battle.mp3",
+      "location": "mountains-frozen-north",
+      "source_sha256": "5a91ab32b6c3deffecd3f2d3620182a9d2e6b3db53af1db541453ca1a5d5ce4f"
+    },
+    {
+      "id": "dark-hollows",
+      "title": "Dark Hollows",
+      "artist": "Alexander Nakarada",
+      "license": "CC BY 4.0",
+      "source": "https://creatorchords.com/music/dark-hollows/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Dark_Hollows.mp3",
+      "location": "caves-undercity",
+      "source_sha256": "94f8ccc7a2be5bc6030082a0c4c0d5643cb6a9c65ca5b9b57ab48e0456996d89"
+    },
+    {
+      "id": "the-desert",
+      "title": "The Desert",
+      "artist": "Alexander Nakarada",
+      "license": "CC BY 4.0",
+      "source": "https://creatorchords.com/music/the-desert/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/The_Desert.mp3",
+      "location": "wastes",
+      "source_sha256": "888102634229bfb7afa7feaed636161d338d32e332e80b45fa8e1981a73fa600"
+    },
+    {
+      "id": "battle-loop",
+      "title": "Battle Loop",
+      "artist": "Alexander Nakarada",
+      "license": "CC BY 4.0",
+      "source": "https://creatorchords.com/music/battle-loop/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Battle_Loop.mp3",
+      "location": "ruins",
+      "source_sha256": "1cd64552e48074ec675b716050db751ab14aa4151251bec9e009696065c0dd5d"
+    },
+    {
+      "id": "chase",
+      "title": "Chase",
+      "artist": "Alexander Nakarada",
+      "license": "CC BY 4.0",
+      "source": "https://creatorchords.com/music/chase/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Chase.mp3",
+      "location": "settlement",
+      "source_sha256": "a9d7b61ed602ab1569d109b95aa40dea6a316fc8c8c6dea856c7a313ca886a31"
+    },
+    {
+      "id": "enemy-at-the-gates",
+      "title": "Enemy at the Gates",
+      "artist": "Alexander Nakarada",
+      "license": "CC BY 4.0",
+      "source": "https://creatorchords.com/music/enemy-at-the-gates/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Enemy_at_the_Gates.mp3",
+      "location": "stronghold",
+      "source_sha256": "6ccd50889e690e2bf3283f7d69d85915774581b8f8aa70ee2f5d99204f1aabb4"
+    },
+    {
+      "id": "devil-s-hymn",
+      "title": "Devil's Hymn",
+      "artist": "Alexander Nakarada",
+      "license": "CC BY 4.0",
+      "source": "https://creatorchords.com/music/devils-hymn/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Devils_Hymn.mp3",
+      "location": "otherworld",
+      "source_sha256": "ef67d2e583d4f179aeac1789fd4c72fc23de7e2dfda32bd6aa8d6453252aa6b2"
+    }
+  ]
+}
