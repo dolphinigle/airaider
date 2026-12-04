@@ -33,7 +33,7 @@ ENV = {key: value for key, value in os.environ.items()
                       'OPENAI_API_KEY', 'CODEX_API_KEY', 'OPENAI_BASE_URL'}}
 ENV['GIT_TERMINAL_PROMPT'] = '0'
 sys.path.insert(0, str(TOOL_DIR))
-from install import CANONICAL, completed_height_read, digest, validate
+from install import CANONICAL, completed_height_read, delivery_drawn_cm, digest, validate
 from reconcile_lowered_work import qualify
 
 
@@ -85,7 +85,7 @@ def publication_evidence(key):
         allowed = set('idle idle-b walk walk-b work work-b rest rest-b leisure serious hurt celebrate windup attack'.split())
         if (approved.get('look') != key or not isinstance(roles, list) or not roles
             or len(roles) != len(set(roles)) or not set(roles) <= allowed
-            or not re.fullmatch(r'[a-z0-9-]+', patch_id)):
+            or not re.fullmatch(r'[a-z0-9+-]+', patch_id)):
             raise ValueError(f'{key}: invalid repair approval address or roles')
         repair = base / 'repair' / patch_id
         directory = repair / 'assembled'
@@ -98,7 +98,8 @@ def publication_evidence(key):
         proof = report['repair']
         if marker == generic_marker:
             plan_path = Path(proof['plan']).resolve(strict=True)
-            if not plan_path.is_relative_to(RUN.parent / 'repair-triage/plans'):
+            if (plan_path != repair / 'triage-plan.json'
+                and not plan_path.is_relative_to(RUN.parent / 'repair-triage/plans')):
                 raise ValueError(f'{key}: invalid repair plan address')
             plan = read(plan_path)
             review_path = Path(plan['baseline']['review_source']).resolve(strict=True)
@@ -157,6 +158,35 @@ def publication_evidence(key):
     return base, read(base / 'report.json'), read(base / 'review.json')
 
 
+def verify_soft_edge_replay(key, directory, report):
+    proof = report.get('soft_edge_replay')
+    proof_file = directory / 'soft-edge-proof.json'
+    if proof is None and not proof_file.is_file():
+        return
+    if proof != read(proof_file) or proof.get('look') != key or proof.get('all_native_ink_preserved') is not True:
+        raise ValueError(f'{key}: soft-edge proof does not match the accepted report')
+    archived = directory / 'soft-edge-original/report.json'
+    expected_assessment = RUN.parent / 'repair-triage/assessments' / key / 'baseline.json'
+    if (not archived.resolve(strict=True).is_relative_to(directory.resolve(strict=True))
+        or Path(proof['baseline_path']).resolve(strict=True) != expected_assessment.resolve(strict=True)
+        or digest(archived) != proof['archived_report_sha256'] or digest(expected_assessment) != proof['baseline_sha256']
+        or {name: digest(directory / name) for name in ('sheet.png', 'splash.png')} != proof['source_png_sha256']):
+        raise ValueError(f'{key}: soft-edge source, archived hold or assessment changed')
+    contacts = proof['contacts']
+    original_flags = read(archived)['checks']['flags']
+    roles = original_flags[0].removeprefix('Some frames touch their edge: ').split(', ') if len(original_flags) == 1 else []
+    if (not original_flags or not original_flags[0].startswith('Some frames touch their edge: ')
+        or original_flags != proof['accepted_original_flags'] or not 1 <= len(roles) <= 3 or set(roles) != set(contacts)
+        or proof['rule'] != {'maximum_alpha': 64, 'maximum_contact_pixels_per_role': 8}):
+        raise ValueError(f'{key}: unexpected original soft-edge flags or roles')
+    for role, sides in contacts.items():
+        if (not sides or not set(sides) <= {'top', 'left', 'right'} or role not in report['checks']['frames']
+            or not all(type(info['count']) is int and 0 < info['count'] <= 8
+                       and type(info['maximum_alpha']) is int and 40 < info['maximum_alpha'] <= 64 for info in sides.values())
+            or sum(info['count'] for info in sides.values()) > 8):
+            raise ValueError(f'{key}: {role} no longer qualifies for the soft-edge proof')
+
+
 def verified_assets(key, row, looks):
     if not re.fullmatch(r'[a-z]+-(?:man|woman)/[a-z0-9-]+', key) or key not in looks or looks[key]['legacyKey']:
         raise ValueError(f'{key}: expected a known fresh offline look on origin/main')
@@ -165,6 +195,7 @@ def verified_assets(key, row, looks):
         raise ValueError(f'{key}: unexpected generated asset address or source')
     directory, report, review = publication_evidence(key)
     spec = read(directory / 'spec.json')
+    verify_soft_edge_replay(key, directory, report)
     if read(directory / 'concept.json').get('id') != key:
         raise ValueError(f'{key}: review provenance identifies a different look')
     if not report['checks']['ok'] or not completed_height_read(report['read']):
@@ -175,7 +206,7 @@ def verified_assets(key, row, looks):
     if (not isinstance(cm, (int, float)) or not isinstance(drawn, (int, float))
         or not math.isfinite(cm) or not math.isfinite(drawn) or not 0 < drawn <= cm
         or cm != spec['height_cm'] or cm != report['height_cm']
-        or drawn != report['canvas_fit']['drawn_cm']
+        or drawn != delivery_drawn_cm(report, spec)
         or spec.get('_offlinePoseDelivery') != report.get('pose_delivery')):
         raise ValueError(f'{key}: registry and approved spec, fitted height or pose delivery disagree')
     prefix = CANONICAL / key
@@ -281,6 +312,13 @@ def validate_records(work):
     run('node', 'tools/rec.mjs', 'check', cwd=work)
 
 
+def validate_clean_record_base(work):
+    validate_records(work)
+    changed = git('status', '--porcelain', '--untracked-files=no', cwd=work)
+    if changed:
+        raise ValueError('Fetched origin/main has tracked record drift before publication:\n' + changed)
+
+
 def publish(snapshot, skip):
     previous = None
     for _ in range(4):
@@ -296,10 +334,11 @@ def publish(snapshot, skip):
         for key, row in new.items():
             verified_assets(key, row, looks)
         with isolated_worktree(tip) as work:
+            validate_clean_record_base(work)
             (work / REGISTRY).write_text(json.dumps({**remote, **new}, indent=2, sort_keys=True) + '\n')
-            validate_records(work)
-            if git('diff', '--name-only', cwd=work).splitlines() != [REGISTRY]:
-                raise ValueError('Checkpoint would change files outside the installed look registry')
+            changes = git('diff', '--name-only', cwd=work).splitlines()
+            if changes != [REGISTRY]:
+                raise ValueError(f'Unexpected tracked changes after staging the registry: {changes}')
             git('add', '--', REGISTRY, cwd=work)
             if git('diff', '--cached', '--name-only', cwd=work).splitlines() != [REGISTRY]:
                 raise ValueError('Checkpoint index contains unexpected files')
@@ -351,6 +390,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument('--dry-run', action='store_true')
+    mode.add_argument('--publish', action='store_true', help='Publish one verified registry snapshot and exit')
     mode.add_argument('--watch', metavar='INVOCATION_ID')
     parser.add_argument('--check-worktree', action='store_true', help='Exercise record checks with a clean detached tree in dry-run mode')
     parser.add_argument('--verify', action='append', default=[], metavar='LOOK_ID',
@@ -381,11 +421,11 @@ def main():
                        for key in selected}
             if args.check_worktree:
                 with isolated_worktree(tip) as work:
-                    validate_records(work)
-                    if git('status', '--porcelain', cwd=work):
-                        raise ValueError('Index refresh found uncommitted changes on origin/main')
+                    validate_clean_record_base(work)
             print(json.dumps({'mode': 'dry-run', 'worktree_checked': args.check_worktree, 'origin_main': tip, 'checked': checked,
                               'pending': sorted(set(pending) - set(args.skip))}, indent=2))
+        elif args.publish:
+            publish(read(REPO / REGISTRY), set(args.skip))
         else:
             watch(args.watch, set(args.skip), args.period, args.interval, args.batch)
 
