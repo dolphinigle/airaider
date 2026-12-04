@@ -37,8 +37,8 @@ from install import CANONICAL, completed_height_read, delivery_drawn_cm, digest,
 from reconcile_lowered_work import qualify
 
 
-def run(*args, cwd=REPO, check=True, input=None):
-    result = subprocess.run(args, cwd=cwd, env=ENV, text=True, capture_output=True, input=input, timeout=300)
+def run(*args, cwd=REPO, check=True, input=None, timeout=300):
+    result = subprocess.run(args, cwd=cwd, env=ENV, text=True, capture_output=True, input=input, timeout=timeout)
     if check and result.returncode:
         raise RuntimeError(f'{args[0]} {args[1]} failed: {result.stderr.strip() or result.stdout.strip()}')
     return result
@@ -66,7 +66,10 @@ def additions(local, remote):
 
 
 def remote_tip(ref=REMOTE_REF):
-    git('fetch', '--no-tags', '--no-write-fetch-head', 'origin', f'refs/heads/main:{ref}')
+    # A large asset pack can take longer than five minutes of continuous transfer.
+    # Let Git abort a stalled connection and clean up its own temporary pack.
+    run('git', '-c', 'http.lowSpeedLimit=1024', '-c', 'http.lowSpeedTime=300',
+        'fetch', '--no-tags', '--no-write-fetch-head', 'origin', f'refs/heads/main:{ref}', timeout=None)
     return git('rev-parse', '--verify', f'{ref}^{{commit}}')
 
 

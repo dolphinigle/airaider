@@ -79,6 +79,9 @@ def assemble(work, scope):
     if not result.is_file():
         raise RuntimeError(f'{work.name}: registration, effects or provider step needs attention')
     final = FINDER.read(result)
+    if status.returncode and final.get('stage') == 'calibrated geometry' and final.get('approved') is False:
+        print(f'{final["look"]}: held at calibrated geometry ({final["reason"]})', flush=True)
+        return
     if status.returncode:
         review = scope / 'assembled/review.json'
         if final.get('stage') != 'delivered review' or not review.is_file():
