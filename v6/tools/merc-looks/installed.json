@@ -1637,6 +1637,13 @@
     "cm": 163,
     "source": "E-0354:easterner-woman/lore"
   },
+  "easterner-woman/lore-2": {
+    "base": "img/units/shared/easterner-woman/lore-2",
+    "canvas": "v3",
+    "cm": 163,
+    "drawnCm": 163.0,
+    "source": "E-0450:easterner-woman/lore-2"
+  },
   "easterner-woman/magic-1": {
     "base": "img/units/easterner-woman/fire-magic",
     "canvas": "stock",
@@ -3452,6 +3459,13 @@
     "cm": 171,
     "source": "E-0354:orc-woman/animal-handling"
   },
+  "orc-woman/animal-handling-3": {
+    "base": "img/units/shared/orc-woman/animal-handling-3",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 177.0,
+    "source": "E-0450:orc-woman/animal-handling-3"
+  },
   "orc-woman/artistry-1": {
     "base": "img/units/orc-woman/artistry",
     "canvas": "stock",
@@ -5255,6 +5269,13 @@
     "canvas": "stock",
     "cm": 190,
     "source": "E-0354:wolfkin-man/negotiation"
+  },
+  "wolfkin-man/negotiation-2": {
+    "base": "img/units/shared/wolfkin-man/negotiation-2",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 188.84497283950242,
+    "source": "E-0450:wolfkin-man/negotiation-2"
   },
   "wolfkin-man/negotiation-5": {
     "base": "img/units/shared/wolfkin-man/negotiation-5",
