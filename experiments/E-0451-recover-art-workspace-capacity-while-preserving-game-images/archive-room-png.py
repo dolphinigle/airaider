@@ -6,6 +6,7 @@ import importlib.util
 import io
 import json
 import os
+import signal
 from pathlib import Path
 import stat
 import struct
@@ -63,18 +64,20 @@ def png_chunks(source):
 
 def archive(path, encoded, original_info):
     destination = path.with_suffix('.webp')
-    if os.path.lexists(destination):
-        raise ValueError('WebP destination already exists')
+    published = os.path.lexists(destination)
+    if published and (destination.is_symlink() or not destination.is_file() or destination.read_bytes() != encoded):
+        raise ValueError('Existing WebP differs from verified encoding')
     with TemporaryDirectory(dir=path.parent) as folder:
         staged_webp = Path(folder, 'image.webp')
-        with staged_webp.open('wb') as stream:
-            stream.write(encoded)
-            stream.flush()
-            os.fsync(stream.fileno())
-        if staged_webp.read_bytes() != encoded:
-            raise ValueError('Stored WebP bytes differ from verified encoding')
-        os.chmod(staged_webp, stat.S_IMODE(original_info.st_mode))
-        os.utime(staged_webp, ns=(original_info.st_atime_ns, original_info.st_mtime_ns))
+        if not published:
+            with staged_webp.open('wb') as stream:
+                stream.write(encoded)
+                stream.flush()
+                os.fsync(stream.fileno())
+            if staged_webp.read_bytes() != encoded:
+                raise ValueError('Stored WebP bytes differ from verified encoding')
+            os.chmod(staged_webp, stat.S_IMODE(original_info.st_mode))
+            os.utime(staged_webp, ns=(original_info.st_atime_ns, original_info.st_mtime_ns))
         if path.lstat() != original_info:
             # Reading can update access time.
             current = path.lstat()
@@ -84,7 +87,8 @@ def archive(path, encoded, original_info):
                 raise ValueError('PNG changed while encoding')
         staged_alias = Path(folder, 'legacy.png')
         staged_alias.symlink_to(destination.name)
-        os.link(staged_webp, destination)
+        if not published:
+            os.link(staged_webp, destination)
         directory_fd = os.open(path.parent, os.O_RDONLY | os.O_DIRECTORY)
         try:
             os.fsync(directory_fd)
@@ -152,7 +156,18 @@ def main():
         parser.error('--apply and --restore require the managed --root and --registry')
     paths = candidates(args.root, args.registry) if args.root else args.inputs
     count = saved = 0
+    stopping = False
+
+    def stop_after_current_room(_signal, _frame):
+        nonlocal stopping
+        stopping = True
+
+    if args.apply or args.restore:
+        signal.signal(signal.SIGTERM, stop_after_current_room)
+        signal.signal(signal.SIGINT, stop_after_current_room)
     for path in paths:
+        if stopping:
+            break
         if args.restore:
             restore(path)
             continue
@@ -163,7 +178,6 @@ def main():
             or original.st_uid != os.getuid()
             or original.st_gid != os.getgid()
             or os.listxattr(path)
-            or os.path.lexists(path.with_suffix('.webp'))
         ):
             continue
         start = time.monotonic()

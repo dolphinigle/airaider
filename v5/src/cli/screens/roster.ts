@@ -10,6 +10,7 @@ import {
   quartersText, roomEffectText, fighterView, abilityLine, hungerStatus, moraleArrowText, moraleSources, type MoraleRow, rareTicket, heldRelicLine, holderOf, relicMenuState, whoText, starUpLines, metWeeksLeft,
   healFeeText, injuryFee, injuryLabel, injuryTenths, worstInjury, ticketFrom, starRarity, xpBoostText, artKey, artTable,
 } from '../../engine/index';
+import { localSetBase } from '../shared-art';
 import { gateText, mercLine, r1, unitRef, type Render } from './common';
 import { lessonBlock } from './base';
 import { memoryLines } from './chronicle';
@@ -93,12 +94,12 @@ function artLines(s: GameState, m: Merc): string[] {
   const l = m.look?.look, a = m.artSet, ref = unitRef(s, m), out: string[] = [];
   if (l) out.push(`  Look: ${l.look}; wears ${l.clothes}; carries ${l.gear}; colours ${l.colours.map(c => c.name).join(', ')}`);
   if (a) out.push(`  Art: own art ${a.base} (drawn at ${a.drawnCm} cm, shown at ${m.heightCm ?? a.drawnCm} cm; drawn in week ${a.week})`);
-  else { const k = artKey(m); out.push(`  Art: ${k ? `shared set ${k}` : 'none (initials)'}`); }
+  else { const k = localSetBase(m)?.replace('img/units/', '') ?? artKey(m); out.push(`  Art: ${k ? `shared set ${k}` : 'none (initials)'}`); }
   if (a?.checks.flags.length) out.push(`  Checks: ${a.checks.flags.join('; ')}`);
   if (m.artNew) out.push(`  New art waiting: ${m.artNew.art.base}${m.artNew.art.checks.flags.length ? ` (checks: ${m.artNew.art.checks.flags.join('; ')})` : ''}. Keep it with \`art ${ref} new\`, or \`art ${ref} old\``);
   const redraw = a && m.look?.spec
     ? ` · Redraw: \`regen ${ref} look\` (look and splash, about 1 minute, about $0.02) or \`regen ${ref} sprites\` (poses and sprites, about 2 minutes, about $0.04)`
-    : ` · Redraw: \`regen ${ref} look\` ${artKey(m) ? '(look and splash, the shared sprites stay, about 1 minute, about $0.02)' : '(look, splash and sprites, about 2 minutes, about $0.06)'}${artKey(m) ? ` or \`regen ${ref} sprites\` (poses and sprites on the shared look, about 2 minutes, about $0.04)` : ''}`; // points 923, 927
+    : ` · Redraw: \`regen ${ref} look\` ${localSetBase(m) ? '(look and splash, the shared sprites stay, about 1 minute, about $0.02)' : '(look, splash and sprites, about 2 minutes, about $0.06)'}${localSetBase(m) ? ` or \`regen ${ref} sprites\` (poses and sprites on the shared look, about 2 minutes, about $0.04)` : ''}`; // points 923, 927
   out.push(`  Change: \`edit ${ref} name|height|archetype|lore <text>\` (no AI)${m.thrall || m.captive ? '' : redraw}`);
   return out;
 }

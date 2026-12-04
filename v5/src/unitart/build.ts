@@ -13,7 +13,7 @@ export type Mood = (typeof MOODS)[number];
 export type PoseAB = { pose: string; a: string; b: string };
 /** E-0206 SPEC_FIELDS (prompt-final.mjs), with the writer-only _sheet and _kit (never sent to the model). */
 export type ArtSpec = {
-  _sheet: { body: string; bulge: 'large' | 'none'; body_hair: 'no'; look_family: string };
+  _sheet: { body: string; bulge: 'large' | 'none'; body_hair: 'no' | 'light' | 'standard'; look_family: string };
   name: string; race: string; gender: string; skill: string; furry: boolean | 'scales';
   body: string; face: string; details: string; clothes: string; gear: string; colors: [string, string][];
   persona: string; personality: string; expression: string; height_cm: number; posture?: 'kneeling' | 'crouching' | 'sitting';

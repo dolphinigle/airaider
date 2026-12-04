@@ -1,10 +1,20 @@
-import { defineConfig } from 'vite';
+import { existsSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { defineConfig, searchForWorkspaceRoot } from 'vite';
 import react from '@vitejs/plugin-react';
+import catalog from '../v6/tools/merc-looks/installed.json';
+
+const sharedLooks = Object.values(catalog as Record<string, { base: string; canvas: string }>)
+  .filter(({ base, canvas }) => canvas === 'v3' &&
+    existsSync(fileURLToPath(new URL(`./public/${base}.spec.json`, import.meta.url))) &&
+    existsSync(fileURLToPath(new URL(`./public/${base}-idle.webp`, import.meta.url))))
+  .map(({ base }) => base);
 
 // v5 ports: GUI 5175, AI proxy 3212 (v4 keeps 5174 / 3211; ad-hoc test servers use 5199).
 export default defineConfig({
   root: '.',
   plugins: [react()],
-  server: { port: 5175, strictPort: true, proxy: { '/ai/': `http://127.0.0.1:${process.env.AI_PROXY_PORT ?? 3212}` } }, // '/ai/', not '/ai', or page modules named ai-* go to the proxy
+  define: { __AIRAIDER_MERC_LOOKS__: JSON.stringify(sharedLooks) },
+  server: { fs: { allow: [searchForWorkspaceRoot(process.cwd()), fileURLToPath(new URL('../v6/tools/merc-looks', import.meta.url))] }, port: 5175, strictPort: true, proxy: { '/ai/': `http://127.0.0.1:${process.env.AI_PROXY_PORT ?? 3212}` } }, // '/ai/', not '/ai', or page modules named ai-* go to the proxy
   build: { outDir: 'dist', emptyOutDir: true },
 });

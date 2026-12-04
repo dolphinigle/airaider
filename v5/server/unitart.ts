@@ -28,6 +28,7 @@ import { build, buildPoses, type ArtSpec } from '../src/unitart/build';
 import { checkSpec } from '../src/unitart/check';
 import { dealSuggestions } from '../src/unitart/deal';
 import type { ArtInput } from '../src/unitart/input';
+import type { InstalledLook } from '../src/unitart/shared';
 import { SHEET_SIZE, SHEET_TEMPLATE, SPLASH_SIZE, sheetPrompt, splashPrompt } from '../src/unitart/prompts';
 import { BULGE, renderPoses, renderWrite, WRITE_CALL } from '../src/unitart/write';
 
@@ -39,7 +40,7 @@ export const TEMPLATE = resolve(HERE, 'unitart', SHEET_TEMPLATE);
 export const SET_SPECS = resolve(HERE, '../../experiments/E-0354-unit-art-table-v4-the-four-human-races-replace-the-human-row/specs');
 const SET_REF_PY = resolve(HERE, 'unitart/setref.py'), UNITS = resolve(HERE, '../public/img/units');
 /** A shared set's base as the GUI names it (web/look.ts artBase): img/units/<race>-<gender>/<key>. */
-export const SET_BASE = /^img\/units\/([a-z]+-(?:man|woman))\/([a-z0-9-]+)$/;
+export const SET_BASE = /^img\/units\/(shared\/)?([a-z]+-(?:man|woman))\/([a-z0-9-]+)$/;
 /** Where the run folders go: $UNIT_ART_DIR, else v5/public/img/gen (gitignored; a link to the assets folder on the designer's machine). */
 export const artDir = (): string => process.env.UNIT_ART_DIR ?? resolve(HERE, '../public/img/gen');
 /** D-1103 point 915: the whole redraw, or one of its two parts (each button's). */
@@ -125,11 +126,24 @@ export function partFor(want: RegenPart | undefined, current: RegenOpts['current
   if (want === 'sprites') return 'sprites';
   return want === 'look' && (current?.art || (set && setSprites(set))) ? 'look' : 'full';
 }
+function installedLookByBase(base: string): InstalledLook | undefined {
+  const registry = resolve(HERE, '../../v6/tools/merc-looks/installed.json');
+  if (!existsSync(registry)) return undefined;
+  const catalog = JSON.parse(readFileSync(registry, 'utf8')) as Record<string, InstalledLook>;
+  return Object.values(catalog).find(look => look.base === base);
+}
+function sharedPath(base: string): string | undefined {
+  const m = SET_BASE.exec(base);
+  if (!m || (m[1] && !installedLookByBase(base))) return undefined;
+  return `${m[1] ?? ''}${m[2]}/${m[3]}`;
+}
 /** Point 927: a shared set's sprite files and drawn height, when it is the v3 set (the redraw's canvas and scale) with every frame; else null. */
 const V3_CM = (): Record<string, { cm: number }> => (JSON.parse(readFileSync(resolve(HERE, '../src/web/unit-art.json'), 'utf8')) as { v3?: Record<string, { cm: number }> }).v3 ?? {};
 export function setSprites(base: string): { prefix: string; cm: number } | null {
-  const m = SET_BASE.exec(base), key = m ? `${m[1]}/${m[2]}` : '', cm = key ? V3_CM()[key]?.cm : undefined, prefix = join(UNITS, key);
-  return m && cm && FRAMES.every(n => existsSync(`${prefix}-${n}.webp`)) ? { prefix, cm } : null;
+  const key = sharedPath(base);
+  const cm = key?.startsWith('shared/') ? installedLookByBase(base)?.cm : key ? V3_CM()[key]?.cm : undefined;
+  const prefix = join(UNITS, key ?? '');
+  return key && cm && FRAMES.every(n => existsSync(`${prefix}-${n}.webp`)) ? { prefix, cm } : null;
 }
 /** Point 927: the set's frames and effects into the run folder as a kept redraw's sprites. */
 function copySetSprites(prefix: string, run: string): void {
@@ -154,13 +168,18 @@ function copyRun(from: string, to: string, files: string[]): void {
  * read it as they read a kept redraw's. Throws (before any paid call) when the set or its pictures are not there.
  */
 export function setLook(base: string, specs = SET_SPECS): UnitLook {
-  const m = SET_BASE.exec(base), file = m ? join(specs, `${m[1]}.json`) : '';
-  if (!m || !existsSync(file)) throw new Error(`No spec for the shared art ${base}`);
-  const e = (JSON.parse(readFileSync(file, 'utf8')) as Record<string, any>)[m[2]!];
-  if (!e?.poses || !existsSync(join(UNITS, `${m[1]}/${m[2]}-splash.webp`))) throw new Error(`No spec or pictures for the shared art ${base}`);
-  const sh = e._sheet ?? {}, family = [sh.archetype_family, sh.twist].filter(Boolean).join(': ');
+  const key = sharedPath(base);
+  if (!key) throw new Error(`No spec for the shared art ${base}`);
+  const generated = key.startsWith('shared/');
+  const [bucket, row] = key.split('/');
+  const file = generated ? join(UNITS, `${key}.spec.json`) : join(specs, `${bucket}.json`);
+  if (!existsSync(file)) throw new Error(`No spec for the shared art ${base}`);
+  const data = JSON.parse(readFileSync(file, 'utf8')) as Record<string, any>;
+  const e = generated ? data : data[row!];
+  if (!e?.poses || !existsSync(join(UNITS, `${key}-splash.webp`))) throw new Error(`No spec or pictures for the shared art ${base}`);
+  const sh = e._sheet ?? {}, family = sh.look_family || [sh.archetype_family, sh.twist].filter(Boolean).join(': ');
   const spec = {
-    ...e, _sheet: { body: String(sh.body ?? ''), bulge: e.gender === 'man' && String(e.clothes).includes(BULGE) ? 'large' : 'none', body_hair: 'no', look_family: family },
+    ...e, _sheet: generated ? sh : { body: String(sh.body ?? ''), bulge: e.gender === 'man' && String(e.clothes).includes(BULGE) ? 'large' : 'none', body_hair: 'no', look_family: family },
     _kit: Array.isArray(e._kit) ? e._kit : [],
   };
   for (const k of ['transform', '_beast', '_trial', '_companion', '_flushed']) delete spec[k];
@@ -170,7 +189,9 @@ export function setLook(base: string, specs = SET_SPECS): UnitLook {
 }
 /** Point 923: the set's splash and faces into the run folder as a kept redraw's (the webps), with the composed reference splash.png. */
 function setSplash(base: string, run: string): void {
-  const m = SET_BASE.exec(base)!, prefix = join(UNITS, `${m[1]}/${m[2]}`);
+  const key = sharedPath(base);
+  if (!key) throw new Error(`No pictures for the shared art ${base}`);
+  const prefix = join(UNITS, key);
   for (const n of ['splash', 'face', 'face-happy', 'face-serious', 'face-shocked']) copyFileSync(`${prefix}-${n}.webp`, join(run, `u-${n}.webp`));
   const r = spawnSync('python3', [SET_REF_PY, prefix, join(run, 'splash.png')], { encoding: 'utf8', timeout: 60_000 });
   if (r.status !== 0 || !existsSync(join(run, 'splash.png'))) throw new Error(`The shared art's reference could not be made: ${(r.stderr ?? '').trim().split('\n').pop() || `exit ${r.status}`}`);

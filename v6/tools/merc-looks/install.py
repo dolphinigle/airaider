@@ -1,0 +1,175 @@
+"""Verify a complete look before advertising it to the offline catalog."""
+import argparse
+import errno
+import fcntl
+import hashlib
+import os
+import json
+from pathlib import Path
+import re
+import shutil
+import tempfile
+
+from PIL import Image
+
+HERE = Path(__file__).resolve().parent
+REPO = HERE.parents[2]
+PUBLIC = REPO / 'v5/public'
+REGISTRY = HERE / 'installed.json'
+CANONICAL = Path.home() / 'airaider-assets/v6/merc-looks'
+KEY = re.compile(r'[a-z]+-(?:man|woman)/[a-z0-9-]+')
+SPRITES = ('idle', 'idle-b', 'walk', 'walk-b', 'rest', 'rest-b', 'work', 'work-b',
+           'leisure', 'serious', 'celebrate', 'hurt', 'windup', 'attack')
+PORTRAITS = ('splash', 'face', 'face-happy', 'face-serious', 'face-shocked')
+FX_ROLES = {'idle', 'idle-b', 'walk', 'walk-b', 'work', 'work-b', 'windup', 'attack', 'hurt', 'celebrate'}
+
+
+def load(path):
+    return json.loads(path.read_text())
+
+
+def validate(prefix, *, pixels=True):
+    files = []
+    dimensions = {}
+    for role in (*SPRITES, *PORTRAITS):
+        image = Path(f'{prefix}-{role}.webp')
+        with Image.open(image) as decoded:
+            expected = (1280 if role == 'attack' else 640, 512)
+            if role in SPRITES and decoded.size != expected:
+                raise ValueError(f'{image}: expected {expected}, found {decoded.size}')
+            if decoded.format != 'WEBP' or 'A' not in decoded.getbands():
+                raise ValueError(f'{image}: expected an alpha WebP')
+            if pixels and decoded.getchannel('A').getextrema() != (0, 255):
+                raise ValueError(f'{image}: missing transparent or opaque pixels')
+            dimensions[role] = list(decoded.size)
+        files.append(image)
+    file = Path(f'{prefix}.fx.json')
+    frames = load(file)['frames']
+    if not FX_ROLES <= frames.keys() or any(f.get('size') != dimensions.get(role) for role, f in frames.items()):
+        raise ValueError(f'{file}: incomplete or mismatched effects read')
+    return [*files, file]
+
+
+def replace_json(path, content):
+    with tempfile.NamedTemporaryFile(dir=path.parent, mode='w', delete=False) as out:
+        json.dump(content, out, indent=2, sort_keys=True)
+        out.write('\n')
+        temp = Path(out.name)
+    temp.chmod(0o664)
+    temp.replace(path)
+
+
+def stock(looks, public):
+    heights = load(REPO / 'v5/src/web/unit-art.json')['v3']
+    entries, skipped = {}, {}
+    for look_id, look in looks.items():
+        key = look.get('legacyKey')
+        if not key:
+            continue
+        assert KEY.fullmatch(key)
+        base = f'img/units/{key}'
+        try:
+            validate(public / base, pixels=False)
+            cm = heights[key]['cm']
+        except (OSError, ValueError, KeyError) as error:
+            skipped[look_id] = str(error)
+            continue
+        entries[look_id] = {'base': base, 'cm': cm, 'canvas': 'stock', 'source': f'E-0354:{key}'}
+    return entries, skipped
+
+
+def digest(path):
+    sha = hashlib.sha256()
+    with path.open('rb') as artifact:
+        for block in iter(lambda: artifact.read(1024 * 1024), b''):
+            sha.update(block)
+    return sha.hexdigest()
+
+
+def canonical_link(public):
+    link = public / 'img/units/shared'
+    CANONICAL.mkdir(parents=True, exist_ok=True)
+    if not link.exists() and not link.is_symlink():
+        link.parent.mkdir(parents=True, exist_ok=True)
+        link.symlink_to(CANONICAL, target_is_directory=True)
+    if link.resolve() != CANONICAL.resolve():
+        raise ValueError(f'{link} must point to {CANONICAL}')
+
+
+def generated(look_id, directory, public):
+    if not KEY.fullmatch(look_id):
+        raise ValueError(f'Invalid look ID: {look_id}')
+    report = load(directory / 'report.json')
+    review = load(directory / 'review.json')
+    if not report['checks']['ok'] or report['read'].get('source') != 'luna':
+        raise ValueError('Native canvas checks or Luna height check failed')
+    if review.get('ok') is not True or review.get('model') != 'gpt-6-luna':
+        raise ValueError('Game-size Luna review did not pass')
+    spec = load(directory / 'spec.json')
+    if report['height_cm'] != spec['height_cm']:
+        raise ValueError('Spec height changed since cutting')
+    if load(directory / 'concept.json')['id'] != look_id:
+        raise ValueError('Work directory was prepared for a different look')
+    parts = validate(directory / 'u')
+    reviewed = review.get('sha256', {})
+    if any(digest(source) != reviewed.get(source.name) for source in parts if source.suffix == '.webp'):
+        raise ValueError('The reviewed sprite or portrait bytes changed')
+    if public == PUBLIC:
+        canonical_link(public)
+    base = f'img/units/shared/{look_id}'
+    target = public / base
+    target.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=target.parent, prefix='.install-') as staging:
+        for source in [*parts, directory / 'spec.json']:
+            suffix = '.spec.json' if source.name == 'spec.json' else source.name[1:]
+            name = target.name + suffix
+            staged = Path(staging) / name
+            installed = target.parent / name
+            if installed.exists():
+                if digest(installed) != digest(source):
+                    raise FileExistsError(f'{installed} has different bytes')
+                continue
+            if source.suffix == '.json':
+                shutil.copyfile(source, staged)
+                continue
+            try:
+                os.link(source, staged)
+            except OSError as error:
+                if error.errno != errno.EXDEV:
+                    raise
+                shutil.copyfile(source, staged)
+        for staged in Path(staging).iterdir():
+            staged.replace(target.parent / staged.name)
+    return {'base': base, 'cm': spec['height_cm'], 'canvas': 'v3', 'source': f'E-0450:{directory.name}'}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--public', type=Path, default=PUBLIC)
+    parser.add_argument('--registry', type=Path, default=REGISTRY)
+    action = parser.add_mutually_exclusive_group(required=True)
+    action.add_argument('--check-stock', action='store_true')
+    action.add_argument('--install-stock', action='store_true')
+    action.add_argument('--install-look', nargs=2, metavar=('LOOK_ID', 'WORK_DIR'))
+    args = parser.parse_args()
+    looks = load(HERE / 'looks.json')
+    if not args.install_look:
+        entries, skipped = stock(looks, args.public)
+        print(json.dumps({'verified': len(entries), 'skipped': skipped}, indent=2))
+        if args.check_stock:
+            return
+    with open(Path(tempfile.gettempdir()) / 'airaider-merc-looks.lock', 'w') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        installed = load(args.registry) if args.registry.exists() else {}
+        if args.install_look:
+            look_id, directory = args.install_look
+            if look_id not in looks or look_id in installed:
+                raise ValueError(f'Unknown or occupied look ID: {look_id}')
+            entries = {look_id: generated(look_id, Path(directory), args.public)}
+        for look_id, entry in entries.items():
+            installed.setdefault(look_id, entry)
+        replace_json(args.registry, installed)
+
+
+if __name__ == '__main__':
+    main()

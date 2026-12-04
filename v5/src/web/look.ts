@@ -6,6 +6,8 @@ import type { Choice, Command, Foe, GameState, Merc } from '../engine/types';
 import { BATTLE_GLYPH, SKILL_GLYPH, TYPE_GLYPH, artKey, goodGlyph, manpowerWarn } from '../engine/index';
 import { STAND_IN } from '../engine/data';
 import UNIT_ART from './unit-art.json';
+import { installedLook, installedLookByBase, type ArtUnit } from '../unitart/shared';
+export type { ArtUnit } from '../unitart/shared';
 import FOE_ART_JSON from './foe-art.json';
 import FOES_JSON from '../engine/data/foes.json';
 
@@ -43,7 +45,6 @@ const V2 = new Set<string>((UNIT_ART as { v2?: string[] }).v2 ?? []);
 const V3 = ((UNIT_ART as { v3?: Record<string, { cm: number; posture?: string }> }).v3 ?? {});
 const hasArt = (k: string): boolean => k in V3 || V2.has(k);
 /** What the art lookups read of a unit: its art key's facts, and its own drawn set and height (D-1215, D-1211). */
-export type ArtUnit = Pick<Merc, 'skills' | 'traits'> & Partial<Pick<Merc, 'artSet' | 'heightCm' | 'art' | 'battle' | 'thrall' | 'captive'>>;
 const shownKey = (m: ArtUnit | undefined): string | null => {
   const k = m ? artKey(m) : null;
   if (!k || !ART_STANDIN || hasArt(k)) return k;
@@ -54,11 +55,13 @@ const shownKey = (m: ArtUnit | undefined): string | null => {
  * engine's artKey (race, gender, top skill); null keeps the silhouette and initials. */
 export const artBase = (m: ArtUnit | undefined): string | null => {
   if (m?.artSet) return m.artSet.base;
+  const shared = installedLook(m);
+  if (shared) return shared.base;
   const k = shownKey(m);
   return k ? `img/units/${k}` : null;
 };
 /** Whether a unit's art has the frames and four faces (its own set, or v2 / v3 shared art). */
-const framed = (m: ArtUnit | undefined): boolean => { if (m?.artSet) return true; const k = shownKey(m); return !!k && hasArt(k); };
+const framed = (m: ArtUnit | undefined): boolean => { if (m?.artSet || installedLook(m)) return true; const k = shownKey(m); return !!k && hasArt(k); };
 /** A merc's or thrall's picture for a pose (artBase); null keeps the silhouette and initials. */
 export const mercImg = (m: ArtUnit | undefined, pose: Pose | 'face' | 'splash'): string | null => {
   const b = artBase(m);
@@ -71,7 +74,7 @@ export const V3_K = (417 * 220) / (192 * 501);
  * 341); 'v3 wide' the same for the 1280-wide attack (styles.css). Empty for older art. */
 export const frameClass = (src: string | null | undefined): string => {
   const m = src?.match(FRAME_FILE);
-  return !m || (m[1] !== undefined && !(m[1] in V3)) ? '' : m[2] === 'attack' ? 'v3 wide' : 'v3';
+  return !m || (m[1] !== undefined && !(m[1] in V3) && installedLookByBase(`img/units/${m[1]}`)?.canvas !== 'v3') ? '' : m[2] === 'attack' ? 'v3 wide' : 'v3';
 };
 /** A shared sheet's frame (its key in group 1) or a regenerated set's (D-1215: 'img/gen/<run>/u-<frame>.webp', the v3 canvas; no group 1). */
 const FRAME_FILE = /^img\/(?:units\/(.+)|gen\/[^/]+\/u)-(idle-b|idle|leisure|rest-b|rest|serious|hurt|celebrate|work-b|work|walk-b|walk|windup|attack)\.webp$/;
@@ -100,7 +103,7 @@ export const mercPlay = (m: ArtUnit | undefined, act: Act): { src: string[]; ms:
   return { src: p.f.map(f => `${b}-${f}.webp`), ms: p.ms, loop: p.loop };
 };
 /** Whether a unit shows v3 art (the battle sprite then stands at V3_K): a regenerated set is drawn on the v3 canvas too. */
-export const isV3 = (m: ArtUnit | undefined): boolean => { if (m?.artSet) return true; const k = shownKey(m); return !!k && k in V3; };
+export const isV3 = (m: ArtUnit | undefined): boolean => { if (m?.artSet) return true; const shared = installedLook(m); const k = shownKey(m); return !!shared || (!!k && k in V3); };
 /** A unit's face for a moment (D-0565: neutral the base card; happy a quest success or level-up; serious a boss or lost Morale;
  * shocked a failed check or botched job). Art without the four faces shows its one face. */
 export const mercFace = (m: ArtUnit | undefined, mood: Mood = 'neutral'): string | null => {
@@ -171,6 +174,8 @@ export const BATTLE_CM = 192; // the stage's sprite height (--sh) is a unit this
 /** The height a unit's pictures are drawn at: its own set's (D-1215), else the shared v3 sheet's, else its race's usual height. */
 export const sheetCm = (m: ArtUnit | undefined): number => {
   if (m?.artSet) return m.artSet.drawnCm;
+  const shared = installedLook(m);
+  if (shared) return shared.cm;
   const k = shownKey(m);
   if (k && V3[k]) return V3[k]!.cm;
   const [race, gender] = (m && artKey(m)?.split('/')[0]?.split('-')) ?? [];

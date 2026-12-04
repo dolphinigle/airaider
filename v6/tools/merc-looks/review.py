@@ -1,0 +1,63 @@
+"""Read the exact cut merc assets at game size using Luna medium."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import sys
+
+from PIL import Image, ImageDraw
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'tools'))
+from art_vision import MODEL, read_luna
+
+
+def portraits(directory):
+    roles = ['splash', 'face', 'face-happy', 'face-serious', 'face-shocked']
+    board = Image.new('RGB', (4 * 160, 4 * 150), '#666666')
+    label = ImageDraw.Draw(board)
+    for i, role in enumerate(roles):
+        with Image.open(directory / f'u-{role}.webp') as image:
+            image = image.convert('RGBA')
+            image.thumbnail((450, 585) if i == 0 else (140, 127), Image.LANCZOS)
+            x, y = (0, 0) if i == 0 else (480, 150 * (i - 1))
+            label.text((x, y), role, fill='white')
+            board.paste(image, (x, y + 15), image)
+    path = directory / 'portraits.jpg'
+    board.save(path, quality=95)
+    return path
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('directory', type=Path)
+    args = parser.parse_args()
+    d = args.directory
+    if not json.loads((d / 'report.json').read_text())['checks']['ok']:
+        parser.error('Run the native cutter and fix any issues before visual review.')
+    spec = json.loads((d / 'spec.json').read_text())
+    fields = ('identity', 'silhouette', 'ink', 'clean', 'idle', 'walk', 'work', 'rest', 'attack', 'faces', 'outfit')
+    prompt = f"""Review {spec['name']}, an adult {spec['race']} {spec['gender']}.
+Expected body: {spec['body']}. Outfit: {spec['clothes']}. Gear: {spec['gear']}.
+Image 1 is the game-size sprite strip, in order idle A/B, walk A/B, work A/B,
+rest A/B, wind-up/attack, hurt, victory, serious, leisure. Image 2 has the splash and four faces.
+Answer with JSON only, each field true or false, plus one short string notes:
+identity (same face, hairstyle, skin/fur and gear), silhouette (expected build and role clear),
+ink (strong dark traced outline), clean (no leftover separator, second figure or edge clip),
+idle, walk, work, rest and attack (each pair shows distinct readable motion with consistent identity),
+faces (four distinct full heads matching the splash), outfit (whole opaque layers outside hurt,
+coherent design and SFW coverage throughout). Mark an uncertain field false and explain in notes."""
+    meta = {}
+    out = d / 'review.json'
+    out.unlink(missing_ok=True)
+    result = read_luna([d / 'game-strip.jpg', portraits(d)], prompt,
+                       'Inspect actual game art. Return only the requested JSON.', meta=meta)
+    (d / 'review-answer.txt').write_text(result + '\n')
+    review = json.loads(result.strip().removeprefix('```json').removesuffix('```').strip())
+    ok = all(review.get(field) is True for field in fields)
+    hashes = {image.name: hashlib.sha256(image.read_bytes()).hexdigest() for image in sorted(d.glob('u-*.webp'))}
+    out.write_text(json.dumps({**review, 'ok': ok, 'model': MODEL, 'sha256': hashes, 'call': meta}, indent=2) + '\n')
+    return 0 if ok else 1
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

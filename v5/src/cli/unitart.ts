@@ -4,7 +4,8 @@
 
 import { step } from '../engine/index';
 import type { Command, GameState, Merc } from '../engine/types';
-import { artInput, canPose, setBaseOf } from '../unitart/input';
+import { artInput } from '../unitart/input';
+import { localSetBase } from './shared-art';
 import type { RegenOpts, RegenPart, RegenResult } from '../../server/unitart';
 import type { ArtInput } from '../unitart/input';
 import { eventLine, renderScreen, textChoices } from './screen';
@@ -84,8 +85,8 @@ export async function regenCmd(s: GameState, args: string[], out: Out, tools: ()
   const ref = unitRef(s, m);
   if (!(PARTS as readonly string[]).includes(part)) { out(`! regen ${ref} look|sprites: look redraws the look, splash and faces (keeping the sprites); sprites redraws the poses and sprites (keeping the look and splash).`); return s; }
   if (m.artNew) { out(`! New art already waits for ${m.name}: \`art ${ref} new\` or \`art ${ref} old\` first.`); return s; }
-  const keeps = (!!m.artSet && !!m.look?.spec) || !!setBaseOf(m), set = setBaseOf(m); // point 923: a merc on the shared set art poses the set's look
-  if (part === 'sprites' && !canPose(m)) { out(`! ${m.name} has no drawn look to pose yet: \`regen ${ref} look\` first (it keeps the sprites).`); return s; }
+  const set = localSetBase(m), keeps = (!!m.artSet && !!m.look?.spec) || !!set; // point 923: a merc on the shared set art poses the set's look
+  if (part === 'sprites' && !keeps) { out(`! ${m.name} has no drawn look to pose yet: \`regen ${ref} look\` first (it keeps the sprites).`); return s; }
   const t = await tools();
   if (t.missing.length || !t.key) { out(`Art drawing is off: ${t.missing.join(', ') || 'no OpenAI key'}.`); return s; }
   out(part === 'sprites' ? `Redrawing ${m.name}'s poses and sprites (the look and splash stay): about 2 minutes, about $0.04`

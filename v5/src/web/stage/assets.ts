@@ -6,6 +6,7 @@ import FOE_ART from '../foe-art.json';
 import FOE_ARCH from '../foe-arch.json';
 import type { SheetRef } from './actor';
 import { artBase, foeSheetSlug, shownCm, type ArtUnit } from '../look';
+import { installedLook } from '../../unitart/shared';
 import { STAND_IN } from '../../engine/data';
 
 export const roomSrc = (loc: Pick<Location, 'dir'>, slug: string, base = ''): string => `${base}loc/${loc.dir}/cut/room-${slug}.png`;
@@ -26,7 +27,9 @@ export const mercSheet = (key: string, base = ''): SheetRef => ({ base: `${base}
  * its own height (shownCm). */
 export const mercSheetOf = (m: ArtUnit): SheetRef | null => {
   const base = artBase(m);
-  return base ? { base, kind: 'merc', cm: shownCm(m), material: 'flesh', ...(m.artSet ? { drawnCm: m.artSet.drawnCm } : {}) } : null;
+  const shared = installedLook(m);
+  const drawnCm = m.artSet?.drawnCm ?? (shared?.canvas === 'v3' ? shared.cm : undefined);
+  return base ? { base, kind: 'merc', cm: shownCm(m), material: 'flesh', ...(drawnCm !== undefined ? { drawnCm } : {}) } : null;
 };
 /** A foe type's sheet (foe-art.json; E-0388's type sheets): `img/units/foes/type/<slug>-<pose>.webp` and `<slug>.fx.json`; a type with no
  *  sheet of its own shows its stand-in's (D-1218, look.ts foeSheetSlug). */

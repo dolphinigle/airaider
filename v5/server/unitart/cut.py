@@ -311,7 +311,7 @@ def splash_flags(splash):
     return flags
 
 
-def main():
+def main(sheet_rgba=None):
     args = sys.argv[1:]
     if len(args) < 2: print(__doc__); sys.exit(2)
     rundir, cm = args[0], float(args[1]); no_ai, no_fx = '--no-ai' in args, '--no-fx' in args
@@ -346,7 +346,8 @@ def main():
 
     step(1, 'Cutting')
     splash = splash_gaps(np.asarray(Image.open(sp_path).convert('RGBA')), rundir) if part == 'all' else None
-    im = np.asarray(Image.open(sh_path).convert('RGBA')); H, W = im.shape[:2]
+    im = np.asarray(Image.open(sh_path).convert('RGBA')) if sheet_rgba is None else sheet_rgba
+    H, W = im.shape[:2]
     cells, rows, lines, d_h, bcy = cells_of(im)
     if len(cells) != len(NAMES): print(f'{len(cells)} cells found, {len(NAMES)} expected', file=sys.stderr); sys.exit(4)
     frames, figs = {}, {}; _, LN, AL = masks(im)
