@@ -216,9 +216,9 @@ td.num{text-align:right;white-space:nowrap}
     <div class="card">
       <h2>Rolling a relic</h2>
       <ol class="steps">
-        <li><div><b>Star</b> <span class="you">yours</span><br>as a merc's (the ticket's star). Sets how many mod slots and the cap on the mods' stars.</div></li>
+        <li><div><b>Star</b> <span class="you">yours</span><br>as a merc's (the ticket's star). Sets the odds of how many slots start filled, and the cap on the mods' stars.</div></li>
         <li><div><b>Value</b> <span class="you">yours</span><br>from where it dropped: the loot budget of that quest. Shown as Value stars and its sell price.</div></li>
-        <li><div><b>How many mods</b> <span class="you">yours</span>: at most three, rolled by star, never a sure thing. Odds <span class="mine">mine</span> (one / two / three): 1★ 80 / 17 / 3 · 2★ 60 / 33 / 7 · 3★ 35 / 50 / 15 · 4★ 20 / 50 / 30 · 5★ 10 / 40 / 50.</div></li>
+        <li><div><b>Slots and mods</b> <span class="you">yours</span>: every relic has three slots. The star rolls how many start filled, one to three, never a sure thing (odds by half star in D-1236; 1★ one or two). Empty slots stay open, and an exalt orb can always fill one.</div></li>
         <li><div><b>Rarity</b> <span class="you">yours</span><br>the relic's rarity word is its rarest entry's (set once the entries are drawn).</div></li>
         <li><div><b>Which entries</b> <span class="you">yours</span><br>each a (mod, star) pair drawn whole, among those the Value allows and at or under the relic's star, by the entry's rarity; never the same mod twice.</div></li>
         <li><div><b>Over the cap</b> <span class="you">yours</span><br>about 1 draw in 100 takes an entry one star over the relic's star.</div></li>
@@ -232,7 +232,7 @@ td.num{text-align:right;white-space:nowrap}
             <div class="meta"><span>Star <span class="st">★★★★<span class="off">★</span></span></span><span>Value <span class="st">★★<span class="off">★★★</span></span> · sells 190</span></div></div>
         </div>
         <div id="cardmods"></div>
-        <div class="slot">Empty slot: a 4★ relic holds up to 3 mods</div>
+        <div class="slot">Empty slot: open to an exalt orb</div>
       </div>
       <p class="small soft" style="max-width:400px">Each mod: what it does in plain words, its size, its stars against the relic's cap (dim stars are the room left), its scope tag. Picking a merc shows the exact change on that merc, as round 1.</p>
     </div>
@@ -249,6 +249,9 @@ td.num{text-align:right;white-space:nowrap}
       <li><b>Where they come from</b> <span class="you">yours</span>: the loot table, the Prestige ladder and events, each at the drop's rarity. Commons early, high stars late. No spill drawback.</li>
       <li><b>No Value-raising currency:</b> Value stays where it dropped (Path of Exile never raises item level), so the hunt keeps mattering.</li>
     </ul>
+    <h3 style="margin-top:16px">Their rarities <span class="mine">mine</span></h3>
+    <p class="small soft">The loot table's rule for ticket rows: a star sits on the rarity ladder one tier a half star from Common, plus a shift. The reroll orb takes the recruit ticket's shift (half a tier), so low ones are common early. The exalt orb is very rare <span class="you">yours</span>: two tiers, so a 5★ exalt is the ladder's top, Mythic++. For comparison, a relic ticket shifts by one tier. Both orbs drop once the Reliquary stands <span class="mine">mine</span>.</p>
+    <div style="overflow-x:auto"><table><thead><tr><th>Orb star</th><th>Reroll orb</th><th>Relic ticket (today)</th><th>Exalt orb</th></tr></thead><tbody><tr><td><span class="st">1★</span></td><td>Common+</td><td>Uncommon</td><td>Rare</td></tr><tr><td><span class="st">1½★</span></td><td>Uncommon</td><td>Uncommon+</td><td>Rare+</td></tr><tr><td><span class="st">2★</span></td><td>Uncommon+</td><td>Rare</td><td>Epic</td></tr><tr><td><span class="st">2½★</span></td><td>Rare</td><td>Rare+</td><td>Epic+</td></tr><tr><td><span class="st">3★</span></td><td>Rare+</td><td>Epic</td><td>Legendary</td></tr><tr><td><span class="st">3½★</span></td><td>Epic</td><td>Epic+</td><td>Legendary+</td></tr><tr><td><span class="st">4★</span></td><td>Epic+</td><td>Legendary</td><td>Mythic</td></tr><tr><td><span class="st">4½★</span></td><td>Legendary</td><td>Legendary+</td><td>Mythic+</td></tr><tr><td><span class="st">5★</span></td><td>Legendary+</td><td>Mythic</td><td>Mythic++</td></tr></tbody></table></div>
   </div>
 </section>
 
@@ -288,7 +291,7 @@ td.num{text-align:right;white-space:nowrap}
 <section class="pane" id="p-ask">
   <div class="card">
     <h2>Your call</h2>
-    <p class="lead">Round 6: one question on the sizes. Round 5: my six mod ideas, dropped ("i think your suggestions are not great. ignore").</p>
+    <p class="lead">Round 6: the sizes and the orbs' rarities. Every relic has three slots; the roll only fills some (your rule). Round 5: my six mod ideas, dropped ("i think your suggestions are not great. ignore").</p>
     <div id="qs"></div>
     <div class="out"><code id="ans">Pick your answers above.</code><button class="go" id="copy" type="button">Copy</button></div>
   </div>
@@ -316,11 +319,12 @@ document.getElementById('tray').innerHTML=cur.map(([n,c,t])=>`<div class="tok"><
 
 const qs=[
 {k:1,q:'The building mod\'s size',p:'It counts at one building only, so it is narrower than the skill mod.',o:[['a','Half a level a star (5★ +2.5)','my pick: worth holding over the skill mod; the ideal relic comes to about 110'],['b','A third, like the skill mod (5★ +1.7)','simplest, one number for all; the ideal comes to about 95; the skill mod always beats it']]},
+{k:2,q:'The orbs\' rarities (Currencies tab)',o:[['a','Reroll: star + half a tier (1★ Common+ to 5★ Legendary+); exalt: star + two tiers (1★ Rare to 5★ Mythic++)','my pick'],['b','The exalt one tier less rare (1★ Uncommon+ to 5★ Mythic+)','']]},
 ];
 const pickd={};
 document.getElementById('qs').innerHTML=qs.map(q=>`<div class="q"><h3>${q.k}. ${q.q}</h3>${q.p?`<p>${q.p}</p>`:''}<div class="chips" data-k="${q.k}">${q.o.map(([v,l,s])=>`<button class="chip" type="button" data-v="${v}" aria-pressed="false">${v}. ${l}${s?`<small>${s}</small>`:''}</button>`).join('')}</div></div>`).join('');
 const A=document.getElementById('ans');
-document.getElementById('qs').addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;const g=c.parentElement;pickd[g.dataset.k]=c.dataset.v;for(const x of g.children)x.setAttribute('aria-pressed',x===c);A.textContent='Relics r6: '+qs.map(q=>q.k+(pickd[q.k]||'?')).join(' ')});
+document.getElementById('qs').addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;const g=c.parentElement;pickd[g.dataset.k]=c.dataset.v;for(const x of g.children)x.setAttribute('aria-pressed',x===c);A.textContent='Relics r7: '+qs.map(q=>q.k+(pickd[q.k]||'?')).join(' ')});
 document.getElementById('copy').addEventListener('click',async()=>{const b=document.getElementById('copy');try{await navigator.clipboard.writeText(A.textContent);b.textContent='Copied'}catch(e){b.textContent='Select the line and copy'}});
 }
 </script>
