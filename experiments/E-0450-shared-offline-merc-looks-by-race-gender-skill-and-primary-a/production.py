@@ -27,6 +27,7 @@ PREPARED = ('spec.json', 'concept.json', 'splash-prompt.txt', 'sheet-prompt.txt'
 RESERVE = 2 * 1024**3
 PAIR_BUDGET = 8 * 1024**2
 STOP = Event()
+STOP_REQUESTED = Event()
 PROVIDER_LIMIT = re.compile(
     r'usage limit|rate limit|usage_limit|rate_limit|quota exceeded|credits exhausted|too many requests',
     re.IGNORECASE,
@@ -52,6 +53,11 @@ def pause(reason, key=None):
     STOP.set()
     if not (RUN / 'pause').exists():
         marker(RUN / 'pause', {'reason': reason, 'look': key})
+
+
+def request_stop(_signal, _frame):
+    STOP_REQUESTED.set()
+    STOP.set()
 
 
 def sources(work):
@@ -203,8 +209,8 @@ def main():
                               reserve_bytes=RESERVE)))
         return 0
 
-    signal.signal(signal.SIGTERM, lambda *_: STOP.set())
-    signal.signal(signal.SIGINT, lambda *_: STOP.set())
+    signal.signal(signal.SIGTERM, request_stop)
+    signal.signal(signal.SIGINT, request_stop)
     random.Random(450).shuffle(outstanding)
     selected = list(dict.fromkeys(args.look)) or outstanding[:args.limit]
     if any(key not in fresh for key in selected):
@@ -230,7 +236,8 @@ def main():
                 outcomes[key] = outcome
                 if outcome != 'paused':
                     print(key, outcome, flush=True)
-        marker(RUN / 'last-cohort.json', {'selected': selected, 'outcomes': outcomes, 'free_bytes': free_space()})
+        marker(RUN / 'last-cohort.json', {'selected': selected, 'outcomes': outcomes,
+                                          'free_bytes': free_space(), 'stop_requested': STOP_REQUESTED.is_set()})
         (RUN / 'active-cohort.json').unlink(missing_ok=True)
         return 75 if STOP.is_set() else 0
 
