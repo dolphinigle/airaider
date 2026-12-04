@@ -27,7 +27,7 @@ function offerBody(s: GameState, o: Offer, n: number): string[] {
   }
   if (o.kind === 'relic') { // D-1137: a faction's relic request (a trade event's)
     const fits = o.status === 'open' ? relicOfferMatches(s, o) : [];
-    return [`${head}: ${o.text}${state}`, ...(o.status === 'open' ? [`       ${fits.length ? `fills it: ${fits.map(x => `${x.name} (worth ${thingPrice(x)} gold${x.holder ? ', held' : ''})`).join(', ')} (cr${n}r<relic> sells)` : `no relic held has Style: ${o.style}`}`] : [])];
+    return [`${head}: ${o.text}${state}`, ...(o.status === 'open' ? [`       ${fits.length ? `fills it: ${fits.map(x => `${x.name} (worth ${thingPrice(x)} gold${x.holder ? ', held' : ''})`).join(', ')} (cr${n}r<relic> sells)` : `no ${o.relicType} relic held`}`] : [])];
   }
   {
     const who = s.roster.mercs.find(m => m.id === o.unit);

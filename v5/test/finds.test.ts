@@ -88,7 +88,7 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
   it('small rungs (a consumable each, D-0976) between prizes; the prizes cycle relic, captive, recruit at 3★ and rise by ½★ a round, capped; D-1027, D-1178: the later relic prizes are relic Unknowns; D-1028: the first captive prize is a recruit', () => {
     const L = P.prestige.ladder;
     expect(rung(0)).toMatchObject({ kind: 'recruit', star: P.prestige.ladder.firstStar, prize: true }); // 4★ since D-1103 point 327;
-    expect([1, 2, 3, 4, 5, 6, 7, 8].map(k => rung(k).kind)).toEqual(['item', 'item', 'item', 'relic', 'item', 'gold', 'item', 'recruit']); // D-1139: the reward table re-placed (R87), rung 6 pays gold
+    expect([1, 2, 3, 4, 5, 6, 7, 8].map(k => rung(k).kind)).toEqual(['item', 'item', 'item', 'relic', 'item', 'item', 'item', 'recruit']); // D-1139: the reward table re-placed (R87); D-1237: rung 6's gold is a reroll orb
     const all = Array.from({ length: 80 }, (_, k) => rung(k)).filter(r => r.prize && r.index > 0);
     // D-1099 point 25: past the first two unit tickets (D-1028) a recruit prize is a lootbox (P.prestige.ladder.prizeBoxes: a week of progress where it lands)
     expect(all.slice(0, 9).map(r => r.kind)).toEqual(['relic', 'recruit', 'box', 'relicUnknown', 'captive', 'box', 'relicUnknown', 'captive', 'box']);
@@ -115,16 +115,16 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     expect(rungFor(s, 2).item).toEqual(rungFor(t, 2).item); // the rung's own stream: the same consumable whatever the base
   });
 
-  it('a relic prize is a finished relic in a Type a merc holding none wants (D-1179), with its find moment; a ticket prize comes from "prestige" at the prize star', () => {
+  it('a relic prize is a finished relic (D-1237: its mods rolled), with its find moment; a ticket prize comes from "prestige" at the prize star', () => {
     const s = newGame({ seed: 3 }), ev: GameEvent[] = [];
     s.base.prestige.rungs = 4; s.base.prestige.held = rungAt(4);
-    const relics = s.roster.relics.length, asks = s.roster.mercs.map(m => m.relicType); // D-1022 point 5, D-1179: it comes in a Type a merc holding none wants
+    const relics = s.roster.relics.length;
     const lines = claimRungs(s, ev);
     expect(lines[0]).toMatch(/^Prestige \d+ reached: a 3★ relic \(see Stock\): /);
     expect(s.roster.relics).toHaveLength(relics + 1);
     const x = s.roster.relics.at(-1)!;
     expect(x.star).toBe(3);
-    expect(asks).toContain(x.type);
+    expect(x.mods.length).toBeGreaterThan(0);
     expect(finds(ev)).toEqual([expect.objectContaining({ at: 'prize', kind: 'relic', ref: x.id, headline: 'A Prestige prize: a 3★ relic!' })]);
     expect(findView(s, finds(ev)[0]!)?.where).toMatch(/Stock/);
     const t = newGame({ seed: 3 }), ev2: GameEvent[] = [];

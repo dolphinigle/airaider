@@ -11,8 +11,8 @@ import { P } from '../params';
 import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
 import { err, findMerc, idNum, tally } from '../util';
 import { power, restOfRun } from '../fight';
-import { dealtStar, downText, captiveMarketTicket, reliquaryLookFor, reliquaryTicket, lookFor, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, prepareUnit, sellables, sellThing } from '../roster';
-import { CAPTIVE_MARKET, RELIQUARY, awayCost, buildingOutput, buyGoods, buyWhy, resting, stallCost, stallGoods, stallUnit } from '../base';
+import { dealtStar, downText, captiveMarketTicket, lookFor, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, prepareUnit, sellables, sellThing } from '../roster';
+import { CAPTIVE_MARKET, awayCost, buildingOutput, buyGoods, buyWhy, resting, stallCost, stallGoods, stallUnit } from '../base';
 import { starText } from '../text';
 import { isLoaned } from '../contracts/read';
 import { TARGET_KINDS, checkStakeText, makeBoard, questGold, rewardText, targetingOpen } from './board';
@@ -225,13 +225,5 @@ export function nextWeekQuest(s: GameState, ev: GameEvent[]): void {
     tally(s, 'unknown');
     const seek = lookFor(s, CAPTIVE_MARKET);
     ev.push({ t: 'info', text: `The ${CAPTIVE_MARKET}${seek ? ` (looking for ${seek})` : ''}: ${ticketShown(ct)}.` });
-  }
-  // D-1179: a staffed Reliquary (output last week) gives a relic ticket, free and at the lowest Value, as the Inn does (its Effectiveness the ticket's rarity)
-  const rt = reliquaryTicket(s);
-  if (rt) {
-    s.roster.tickets.push(rt);
-    tally(s, 'unknown');
-    const seek = reliquaryLookFor(s);
-    ev.push({ t: 'info', text: `The ${RELIQUARY}${seek ? ` (looking for ${seek})` : ''}: ${ticketShown(rt)}.` });
   }
 }

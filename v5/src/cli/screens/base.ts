@@ -7,7 +7,7 @@ import { payWords } from '../../engine/contracts';
 import { BATTLE_ITEMS, BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUILDING, NEEDS, decorName, needName } from '../../engine/data';
 import {
   P, SHORTAGE_RULE, slotOf, TORTURE, controlView, defianceOf, limitLines, manpowerView, manpowerWords, mpText, prestigeBar, placeTier, placeName, placeShut, accessLock, accessView, hasAccess, needNotes, shortAfterWork, rationItems, activeNodes, activeTier, buildCost, buildable, nodeRecipes, recipeText, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing,
-  relicSummary, servedItems, shortOf, effLevelText, treeOf, heldRelicLine, holderOf, relicMenuState, RELIQUARY, noticeLines, craftLines,
+  relicLine, reliquaryE, servedItems, shortOf, effLevelText, treeOf, heldRelicLine, holderOf, relicMenuState, RELIQUARY,
   unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   OFFICE, officeLines, PIT, penCap, pitXp, skillCapWhy, teacherSkill, trainerPlaces, trainerPlacesLocked, traineeOf, lessonScreen,
   choices, buildingTree, canOpen, cellKey, floorName, holdOrder, openPrice, tileView, tileWaste, healFeeText, injuryLabel, worstInjury,
@@ -38,7 +38,7 @@ const singleJob = (b: BuildingState): boolean => (JOBS[b.name]?.length ?? 0) ===
  * D-0320; the work it adds a week, jobOutput; the attribute math as a tail when the level it works at differs, D-0325); away marked.
  */
 function workerText(s: GameState, b: BuildingState, k: number, id: string, gone: Set<string>): string {
-  const m = unit(s, id), off = gone.has(id) ? ' (away)' : '', job = JOBS[b.name]![k]!, def = m && job.bestSkill ? workJob(s, b.name, job, m) : job; // D-1181: the Artisan at its own skill
+  const m = unit(s, id), off = gone.has(id) ? ' (away)' : '', job = JOBS[b.name]![k]!, def = m ? workJob(s, b.name, job, m) : job; // a Trainer at the skill it teaches
   if (m && def.kind === 'patient') return `${m.name} · ${m.injuries.length ? `${injuryLabel(worstInjury(m)!)}, ${healFeeText(s, m)}` : 'healed'}${off}`; // D-0662: the fee in the open
   if (!m || !def.skill) return `${m?.name ?? id}${off}`;
   const lv = r1(trainedLevel(m, def.skill)), eff = r1(effLevel(m, def.skill));
@@ -216,7 +216,7 @@ const BUILDING: Render = s => {
   // the projected work if the best free workers were added (the GUI's assign picker shows the same before and after)
   const adds = cs.filter(c => c.cmd.t === 'assign' && c.cmd.building === b.name && c.cmd.job === (JOBS[b.name]!.findIndex(j => j.kind === 'worker'))).slice(0, 3).map(c => ({ c, p: c.preview as { wp?: number; from?: number; to?: number } }));
   for (const j of JOBS[b.name]!) if (whoRefusedText(s, j)) out.push(`  ${j.name}: ${whoRefusedText(s, j)}`); // D-0842: whom the Job's assign list leaves out, and why
-  const wj = JOBS[b.name]!.find(j => j.kind === 'worker'), lvOf = (id: string): string => { const m = unit(s, id), k = m && wj ? (wj.bestSkill ? workJob(s, b.name, wj, m) : wj).skill : null; return m && k ? ` at ${k} Lv ${r1(effLevel(m, k))}` : ''; }; // D-1181: the Artisan at its own skill
+  const wj = JOBS[b.name]!.find(j => j.kind === 'worker'), lvOf = (id: string): string => { const m = unit(s, id), k = m && wj ? workJob(s, b.name, wj, m).skill : null; return m && k ? ` at ${k} Lv ${r1(effLevel(m, k))}` : ''; };
   if (adds.length && adds[0]!.p.to != null) out.push(`  A free worker adds: ${adds.map(({ c, p }) => `${unitName(s, (c.cmd as { unit: string }).unit)} +${r1(p.wp ?? 0)} WP a week${lvOf((c.cmd as { unit: string }).unit)} (the building's work ${r1(p.from ?? 0)} → ${r1(p.to ?? 0)}) [${c.id}]`).join(' · ')}`);
   if (!b.jobs.length) out.push('  No Job: it runs on its effectiveness alone.');
   out.push(...placeBuyLines(s, b.name, cs));
@@ -240,9 +240,7 @@ const BUILDING: Render = s => {
   const workers = b.jobs.flatMap(j => j.workers).map(id => [...s.roster.mercs, ...s.roster.thralls].find(u => u.id === id)).filter(u => !!u);
   if (workers.length && relicMenuState(s).open) out.push(`  Relics (read only; show relics): ${workers.map(u => `${u.name}: ${heldRelicLine(s, u)}`).join(' | ')}`);
   if (b.name === RELIQUARY) {
-    const hint = [['relicNotice', 'tn<n> names one of the crafting skill\'s Types (its subtype lean narrows to it), tnx stops; sn<n> names a skill, snx stops'], ['relicMaterial', 'rmt<n> sacrifices a stock relic as the material, rmtx empties the slot']].filter(([t]) => cs.some(c => c.cmd.t === t)).map(([, h]) => h);
-    if (hint.length) out.push(`  Notices and material: ${hint.join(' · ')}`);
-    out.push(...craftLines(s).map(l => `  ${l}`), ...noticeLines(s).map(l => `  ${l}`), `  ${relicMenuState(s).state} (show relics)`); // D-1181: the Artisan, the next relic's leans, the material
+    out.push(`  Held relics' mods ×${Math.round(reliquaryE(s) * 100) / 100}. ${relicMenuState(s).state} (show relics: orbs and the hunt)`); // D-1236: staffless
   }
   if (b.rooms.length) out.push(`  ${b.name === 'Dormitory' ? 'Beds' : 'Cells'}: ${b.rooms.length} (see ${b.name === 'Dormitory' ? 'dorm' : 'cells'})`);
   if (b.name === 'Inn' || b.name === CAPTIVE_MARKET) { // D-0669, D-0690, D-0939, D-1068: the bought notices (what each looks for is in the work lines above)
@@ -409,7 +407,7 @@ const STOCK: Render = s => {
   if (!lines.length) out.push('  (no goods)');
   // D-1179: read only; every relic action is on the Relic menu (show relics) once the Reliquary stands
   out.push(`Relics (${relicMenuState(s).open ? 'give them on the Relic menu: show relics' : relicMenuState(s).state}):`);
-  for (const r of s.roster.relics) out.push(`  ${r.name} ${r.star}★ (${relicSummary(r)}): ${r.holder ? `held by ${holderOf(s, r)?.name ?? '?'}` : 'in the stock'}`);
+  for (const r of s.roster.relics) out.push(`  ${r.name} ${relicLine(r)}: ${r.holder ? `held by ${holderOf(s, r)?.name ?? '?'}` : 'in the stock'}`);
   return out;
 };
 

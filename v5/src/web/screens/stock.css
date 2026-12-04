@@ -67,6 +67,8 @@
 .st-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--s3); align-items: start; }
 .st-card { position: relative; display: grid; gap: var(--s2); padding: var(--s3); min-width: 0; background: var(--card); border: 1px solid var(--edge); border-radius: var(--r); box-shadow: var(--sh1); }
 .st-card.loose { border: 2px solid var(--gold); animation: k-glow 1.6s ease-in-out infinite; }
+.st-card.st-relic { border: 2.5px solid var(--rc, var(--edge)); background: linear-gradient(180deg, color-mix(in srgb, var(--rc, var(--edge)) 10%, var(--card)), var(--card) 55%); } /* D-1237: rarity as colour */
+.st-card.st-relic .rm-slots { flex: 1; }
 .st-top { display: flex; align-items: center; gap: var(--s3); min-width: 0; }
 .st-pic { position: relative; display: grid; place-items: center; flex: none; width: var(--pic-sm); height: var(--pic-sm); border-radius: var(--r); background: var(--sunk); border: 1px solid var(--edge); }
 .st-picic { font-size: var(--i-xl); line-height: 1; font-family: "Game Emoji", var(--body); }

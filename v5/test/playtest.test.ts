@@ -143,8 +143,8 @@ describe('E-0039 playtest r4 fixes', () => {
     let s = planBase(4);
     s.base.buildings.Reliquary = makeBuilding('Reliquary');
     const [a, b] = s.roster.mercs;
-    const mk = (id: string, type: string) => ({ id, name: `Relic ${id}`, type, star: 1, value: 0, qualities: [], holder: null, text: '' });
-    s.roster.relics.push(mk('r501', a!.relicType) as never, mk('r502', b!.relicType) as never);
+    const mk = (id: string, type: string) => ({ id, name: `Relic ${id}`, type, star: 1, value: 0, mods: [], holder: null, text: '' });
+    s.roster.relics.push(mk('r501', 'Baubles') as never, mk('r502', 'Artwork') as never);
     const pick = (st: GameState, id: string): GameState => step(st, choices(st).find(c => c.id === id)!.cmd).state;
     s = pick(s, 'relics'); // the base's Relics door
     s = pick(s, `rpu${a!.id.slice(1)}`);

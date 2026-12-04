@@ -15,8 +15,8 @@ import { P, levelRow, workW } from '../params';
 import { chance, float, int, pick, seedRng, shuffle, weighted, type RngState } from '../rng';
 import {
   ABILITY_MODS, ALL_SKILLS, BATTLE_ITEMS, ATTRS, BACKGROUNDS, BACKGROUND_STYLES, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, ELEMENTS, FIGHT_STYLES, GENDERS, styleFits, GOODS, JOBS, LEDGER,
-  ELEMENT_STYLE, MAGIC_OTHER_STYLES, MAGIC_TYPES, MARKS, MOODS, PASSIVE_MODS, PERSONALITY_PAIRS, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
-  ATTR_NAME, CLASS_ABILITIES, FOE_ABILITIES, SKILL_ATTR, WORK_SKILLS, isBattleSkill, isWorkSkill, raceLabel, typeLabel, type Attr, type BattleSkill, type DamageType, type Race, type RelicType, type SkillName,
+  ELEMENT_STYLE, MAGIC_OTHER_STYLES, MAGIC_TYPES, MARKS, MOODS, PASSIVE_MODS, PERSONALITY_PAIRS, RACE_ATTRS, RACE_STYLES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
+  ATTR_NAME, CLASS_ABILITIES, FOE_ABILITIES, SKILL_ATTR, WORK_SKILLS, isBattleSkill, isWorkSkill, raceLabel, typeLabel, type Attr, type BattleSkill, type DamageType, type Race, type SkillName,
   type WorkSkill, quartersPool,
 } from '../data';
 import type {
@@ -24,11 +24,11 @@ import type {
 } from '../types';
 import { allUnits, clamp, err, findUnit, hash, idNum, newId, round1, signedTenths, tally, tenths } from '../util';
 import { modFits } from '../fight/abilities';
-import { drawKind, marketPrice, newRelic, qualityText, relicLine } from './relics';
-import { outsideValue, valueBonus, valueStar } from './value';
+import { drawKind, marketPrice, newRelic, relicLine } from './relics';
+import { outsideValue, valueStar } from './value';
 import { backstoryLine, recruitRequest, starText, ticketLine, ticketPrefix } from '../text';
 import { dealName } from '../names';
-import { STRENGTH_WORD, pickRace, dealRelicLeans, dealUnitLeans, leanResultsText, minStar, promiseLean, rollCurve, rollLeans, starWorth, ticketFlavor, ticketShown, ticketValue, unitTicketStar } from './tickets';
+import { STRENGTH_WORD, pickRace, dealUnitLeans, leanResultsText, minStar, promiseLean, rollCurve, rollLeans, starWorth, ticketFlavor, ticketShown, ticketValue, unitTicketStar } from './tickets';
 
 export * from './relics';
 export * from './captives';
@@ -41,10 +41,8 @@ export * from './pull';
 export * from './starup';
 export * from './archetypes';
 export * from './value';
-export * from './artisan';
 export * from './body';
 import { ART_RACE, applyArtDrawn, applyArtKeep, applyBodyDeal, applyEdit } from './body';
-import { artisanOf, artisanSkill, craftLeans, craftSkill, leanKind, madeText, materialOf, noticeOn, reliquaryMaterial, shrinkValue, subtypesText, craftOptions, ticketMade } from './artisan';
 import { fallbackPersona, unitArchetypes } from './archetypes';
 import { applyStarUp, starUpChoices } from './starup';
 import { pushFind, rareReveal } from './finds';
@@ -55,7 +53,7 @@ import { applyToPens, toPensChoices } from './convert';
 import { rollOrientation } from '../relations';
 import { PENS, captivePrice, freePens, penCap as penCapOf, pensFull, pensOpen } from './captives';
 import { FACTION } from '../data/factions';
-import { CAPTIVE_MARKET, EXACT_NODE, KIN_NODE, RELIQUARY, SHARP_NODE, SKILL_NOTICE, TYPE_NOTICE, NEED_OF, activeNodes, activeSlots, buildingEff, buildingWp, buildingOutput, evictUnit, dropLessons, freeRooms, goodValue, houseUnit, joinBlock, manpowerWarn, needItems, ownGoods, placeTier, stallGold } from '../base';
+import { CAPTIVE_MARKET, EXACT_NODE, KIN_NODE, SHARP_NODE, NEED_OF, activeNodes, activeSlots, buildingEff, buildingWp, buildingOutput, evictUnit, dropLessons, freeRooms, goodValue, houseUnit, joinBlock, manpowerWarn, needItems, ownGoods, placeTier, stallGold } from '../base';
 
 export function newRoster(): RosterState {
   return { mercs: [], thralls: [], pens: [], tickets: [], met: [], relics: [], fallen: [] };
@@ -65,7 +63,7 @@ export function newRoster(): RosterState {
 
 /**
  * D-0457: an attribute as it reads now, in whole tenths (a 10 is 100): rolled + race and trait shifts + injuries (D-0298, D-0305)
- * + its room's (cell's) relic's Attribute quality (D-1022), every part stored in tenths. `relic: false` leaves the relic out (the card's
+ * + its held relic's attribute mod (D-1022, D-1237), every part stored in tenths. `relic: false` leaves the relic out (the card's
  * "CON 11.3 (11.8 with the relic)").
  */
 export function attrTenths(m: Merc, a: Attr, relic = true): number {
@@ -113,8 +111,8 @@ export function trainedLevel(m: Merc, skill: SkillName): number {
 }
 
 /**
- * Effective skill level = the trained level after its caps (D-0298), plus its room's (cell's) relic's Skill quality on a skill the
- * unit holds (D-1022, was the equipped relic's; after the caps). 0 if not held.
+ * Effective skill level = the trained level after its caps (D-0298), plus its held relic's skill mod on a skill the unit holds
+ * (D-1022, D-1237; after the caps). 0 if not held.
  */
 export function skillLevel(m: Merc, skill: SkillName): number {
   const t = trainedLevel(m, skill);
@@ -166,7 +164,7 @@ export const workingLevel = (m: Merc): number => Math.min(m.level, supported(m))
 
 /** HP from the working level (D-0390) and CON (R91: P.fight.wpHp × base WP at it; CON +1% a point from 10). */
 export function maxHp(m: Merc): number {
-  return Math.round(P.fight.wpHp * workW(workingLevel(m)) * (1 + P.fight.attrHp * attrFrom10(m, 'CON'))); // E-0387 section 1 (R91): 50 × base WP
+  return Math.round(P.fight.wpHp * workW(workingLevel(m)) * (1 + P.fight.attrHp * attrFrom10(m, 'CON')) * (1 + (m.worn?.hp ?? 0))); // E-0387 section 1 (R91): 50 × base WP; D-1237: × its relic's HP mod
 }
 
 /** D-1103 points 904, 907, 911: the player's own merc (the AVATAR trait, the founder): no wage, +2 Morale (P.morale.traitMorale), never dismissed, never leaves over Food or Drink. */
@@ -520,75 +518,6 @@ function rollTraits(r: RngState, race: Race, gender: string, background: string,
   return traits;
 }
 
-/** D-1179 (D-1103 point 700: "Each merc wants a Type"): the relic Type a unit wants, dealt from `r` when it is made (P.slots.wantTypes: a
- *  merc one of the six, a thrall, or a captive made as one, Metalwork, Clothing or Furniture). */
-export const dealRelicType = (r: RngState, kind: keyof typeof P.slots.wantTypes): RelicType => pick(r, P.slots.wantTypes[kind] as readonly RelicType[]);
-/** D-1179 (D-1103 point 704): the share of its effect a relic gives a unit: 1 of the Type it wants, P.slots.wrongType (half) of another. */
-export const typeFit = (u: Pick<Merc, 'relicType'>, r: Pick<Relic, 'type'>): number => (r.type === u.relicType ? 1 : P.slots.wrongType);
-
-/**
- * D-1022 (was the equipped relic's, D-0431), D-0457, D-1179: what the relic a unit holds adds to its unit, in whole tenths: each Skill quality
- * raises that skill's working level P.slots.skillPerStarTenths a star (Combat: every non-magic battle skill; Magic: the five Magic
- * skills), each Attribute quality that attribute P.slots.attrPerStarTenths a star; no cap (D-1022).
- * Element and Style qualities add nothing here. A half star (1½★) rounds to the nearest tenth.
- */
-/** The star table's share at a star (P.base.relicModByStar, linear between whole stars; under 1★ a part of it). */
-const relicShare = (star: number): number => {
-  const t = P.base.relicModByStar, x = Math.max(0, star), i = Math.min(t.length - 2, Math.max(0, Math.floor(x) - 1));
-  return x <= 1 ? t[0]! * x : t[i]! + (t[i + 1]! - t[i]!) * (x - (i + 1));
-};
-/** D-1046, D-1048: a held relic's working levels for one WORK Skill quality of `star` on a merc at `level`: its building relic's Effectiveness at
- *  that star x the merc's base WP, in tenths. D-1059: a working level is P.base.wpPerLevel WP; D-1061: the working levels are then multiplied by
- *  the building's Effectiveness, so ÷ (1 + the row's target Effectiveness at the merc's level) makes its WP the building relic's at the same star. */
-export const roomSkillTenths = (star: number, level: number): number => {
-  const pct = relicShare(star), e = P.contracts.effTarget, L = Math.max(1, level), j = e.findIndex(([l]) => l >= L);
-  const E = j < 0 ? e.at(-1)![1] : j === 0 ? e[0]![1] : e[j - 1]![1] + ((e[j]![1] - e[j - 1]![1]) * (L - e[j - 1]![0])) / (e[j]![0] - e[j - 1]![0]);
-  return Math.round((10 * pct * (1 + P.base.wpPerLevel * (L - 1))) / (P.base.wpPerLevel * (1 + E)));
-};
-/** D-1062: a held relic's working levels for a Combat or Magic quality: no building Effectiveness multiplies a fight, so the star's share is
- *  read on the fight's own scale, the level table the combat-odds targets are tuned on (P.fight.table: a battle skill's working level
- *  multiplies its base damage by mercDps(L + 1) / mercDps(L), 1.2): +share of the merc's damage = ln(1 + share) / ln(that ratio) levels. */
-export const roomCombatTenths = (star: number, level: number): number => {
-  const t = P.fight.table, i = Math.min(t.length - 2, Math.max(0, Math.floor(level) - 1)), g = t[i + 1]!.mercDps / t[i]!.mercDps;
-  return Math.round((10 * Math.log(1 + relicShare(star))) / Math.log(g));
-};
-export function roomEffect(relic: Relic, level = 1, fit = 1): WornEffect {
-  // relics.md section 4 (D-1178): each quality at its own stars, the whole x Value's small bonus (D-1096 point 14); D-1179: x its Type fit
-  // (`fit`: 1, or P.slots.wrongType for a relic of another Type than its unit wants)
-  const out: WornEffect = { relic: relic.id, skills: {}, attrs: {} }, k = P.slots, vb = valueBonus(relic) * fit;
-  for (const q of relic.qualities) {
-    const star = q.star;
-    if (q.group === 'Attribute' && (ATTRS as readonly string[]).includes(q.value)) {
-      const a = q.value as Attr;
-      out.attrs[a] = (out.attrs[a] ?? 0) + Math.round(star * k.attrPerStarTenths * vb);
-    }
-    if (q.group !== 'Skill') continue;
-    const skills: readonly SkillName[] = q.value === 'Combat' ? BATTLE_SKILLS.filter(b => !isMagic(b)) : q.value === 'Magic' ? BATTLE_SKILLS.filter(isMagic)
-      : isWorkSkill(q.value) ? [q.value] : [];
-    // E-0387 section 1: a Combat or Magic quality is the held relic's Effectiveness on its classes' fight damage (its star's share, × Value's
-    // bonus), no longer working levels (the level table's 1.2 a level is gone from the fight); a work skill's stays levels (D-1062: ÷ (1 + E))
-    if (!isWorkSkill(q.value)) { const share = relicShare(star) * vb; for (const sk of skills) (out.fight ??= {})[sk as BattleSkill] = (out.fight?.[sk as BattleSkill] ?? 0) + share; continue; }
-    const tenths = Math.round(roomSkillTenths(star, level) * vb);
-    for (const sk of skills) out.skills[sk] = (out.skills[sk] ?? 0) + tenths;
-  }
-  return out;
-}
-const isMagic = (b: string): boolean => b === 'Magic' || b === 'Spirit'; // D-0561 item 12: the Magic umbrella covers Magic and Spirit
-/** D-1022, D-1179: a relic's skill and attribute effect as a short line ("+0.8 Doctor, +1.0 STR"; "no Skill or Attribute quality"); with `m`,
- *  on that unit: a skill it does not hold is marked, and a relic of another Type than it wants is at half (typeFit). */
-export function roomEffectText(relic: Relic, m?: Merc): string {
-  const fit = m ? typeFit(m, relic) : 1;
-  const e = roomEffect(relic, m?.level ?? 1, fit), q = relic.qualities.filter(x => x.group === 'Skill' && (x.value === 'Combat' || x.value === 'Magic')), vb = valueBonus(relic) * fit;
-  const umbrella = new Set(q.map(x => x.value));
-  const skills = Object.entries(e.skills).filter(([sk]) => !(umbrella.has('Combat') && isBattleSkill(sk) && !isMagic(sk)) && !(umbrella.has('Magic') && isMagic(sk)));
-  const parts = [
-    ...skills.map(([sk, v]) => `+${tenths(v!)} ${sk}${m && !m.skills[sk as SkillName] ? ' (not held)' : ''}`),
-    ...q.map(x => `+${Math.round(relicShare(x.star) * vb * 1000) / 10}% ${x.value === 'Combat' ? 'Melee and Ranged' : 'Magic and Spirit'} damage`),
-    ...Object.entries(e.attrs).map(([a, v]) => `+${tenths(v!)} ${a}`),
-  ];
-  return parts.join(', ') || 'no Skill or Attribute quality';
-}
-
 /**
  * D-0298, D-0457: one attribute in whole tenths. The whole value comes from D-0298's bell curve (P.roster.attrOdds, in tenths) and
  * is spread evenly over its tenths (P.roster.attrSpread: a draw of 10 is 95 to 104), clamped to P.roster.attrRange (50 to 150).
@@ -650,14 +579,12 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   const body = hit.filter(l => l.group === 'Trait' && l.kind === 'body').map(l => l.name);
   // the draws keep their order: abilities, then traits (D-1179: no room wants)
   const combat = rollCombat(r, skills, battle, background, race), battleStates = combat.battle, traits = rollTraits(r, race, gender, background, body, opts.favour?.traits);
-  // D-1179: the relic Type it wants, dealt last so the earlier draws keep their order
-  const relicType = dealRelicType(r, held ? 'thrall' : 'merc');
 
   const dealt = dealName(s, id, race, gender); // D-1186: the engine deals the name (its own seeded stream, no s.rng draw)
   const m: Merc = {
     id, name: dealt.name, strand: dealt.strand, thrall: !!opts.thrall, ...(opts.captive ? { captive: true } : {}), level: 1, hp: 0, attrs, skills, // D-1087 point 4, D-1096 point 48: every unit starts at Lv 1, every skill at Lv 1
     battle: battleStates, traits: [...traits, ...combat.styles], injuries: [],
-    morale: 0, needs: {}, moraleLevel: 1, relicType, persona: '', backstory: backstoryLine(s, id, background, race, held),
+    morale: 0, needs: {}, moraleLevel: 1, persona: '', backstory: backstoryLine(s, id, background, race, held),
     joined: s.week, ticket: opts.ticket ?? null, dropLevel: opts.dropLevel ?? 1,
     orientation: rollOrientation(s.seed, id), // D-1123 (point 436): hashed at the real-life rates, so no s.rng draw moves
     quarters: dealQuarters(s.seed, id), // D-1136: its own Quarters goods, hashed
@@ -723,14 +650,14 @@ export function starters(s: GameState): Merc[] {
 /**
  * Make an Unknown (D-0304, D-0466): a kind, its quality (the star the board, Inn, Market, drop or rung rolled: the lean budget),
  * a level, its leans dealt from s.rng, and its fallback flavor line (text's ticketLine, from the leans). A unit ticket's star is
- * computed from its leans (a label only); a relic ticket's is the quality itself (inherent, its leans' budget). `leans`: given ones
+ * computed from its leans (a label only); a relic ticket's is the quality itself (D-1237: no leans, its star and Value only). `leans`: given ones
  * on top of the dealt (a Prestige prize's promise); `deal` false: none dealt (a drop shrunk to fit its budget). The quest module calls it for drops, the Inn and the Market; whoever puts it
  * into s.roster.tickets counts tally 'unknown' (a node's or a ware's ticket is not gained until banked or bought).
  */
 const isBattleLean = (l: Lean): boolean => l.group === 'Skill' && isBattleSkill(l.name);
 export function newTicket(s: GameState, kind: TicketKind, quality: number, level: number, from: Ticket['from'], given: readonly Lean[] = [], deal: boolean | readonly Lean[] = true): Ticket {
   // `deal` an array: the leans already dealt (the Inn's Wanted notice reads them first, innTicket)
-  const dealt = Array.isArray(deal) ? deal : !deal ? [] : kind === 'relic' ? dealRelicLeans(s.rng, quality) : dealUnitLeans(s.rng, quality);
+  const dealt = Array.isArray(deal) ? deal : !deal || kind === 'relic' ? [] : dealUnitLeans(s.rng, quality); // D-1237: a relic ticket has no leans
   // D-1068: the Kin notice's race and gender leans, given (they win a clash with a dealt one); none when nothing is ticked or out of its scope
   if (kind !== 'relic') given = [...given, ...kinLeans(s, kind, from).filter(l => !given.some(g => g.kind === l.kind))];
   // a given lean (a premium's or prize's promise) wins a clash; a dealt combat-skill lean past the one a unit fights with
@@ -951,64 +878,6 @@ export function captiveMarketTicket(s: GameState): Ticket | null {
   const star = drawTicketStar(s, 'captive', ticketIr(s, CAPTIVE_MARKET));
   return newTicket(s, 'captive', star, 1, 'captiveMarket', [...(star >= 1.5 ? [promiseLean(s.rng, star)] : []), ...seekLeans(s, CAPTIVE_MARKET)], false);
 }
-// ------------------------------------------------------------ the Reliquary's relic ticket and notices (D-1179)
-
-/** D-1179 (D-1103 point 706): the Reliquary's Type notice (T1) and Skill notice (T2) are bought and running (Prestige not dark). */
-export const typeNoticeOpen = (s: GameState): boolean => runs(s, RELIQUARY, TYPE_NOTICE);
-export const skillNoticeOpen = (s: GameState): boolean => runs(s, RELIQUARY, SKILL_NOTICE);
-/** The Type the Type notice names this week, null while off. */
-export const noticeType = (s: GameState): RelicType | null => (typeNoticeOpen(s) ? s.base.buildings[RELIQUARY]!.seekType ?? null : null);
-/** The Skill quality the Skill notice names this week, null while off. */
-export const noticeSkill = (s: GameState): string | null => (skillNoticeOpen(s) ? s.base.buildings[RELIQUARY]!.seek ?? null : null);
-/** D-1179: the notices' own leans on the Reliquary's relic Unknowns, free, Likely (80%): the Skill notice's Skill lean (a relic ticket's
- *  Skill lean has no star). D-1182 (D-1103 point 724): the Type notice has no lean of its own: it narrows the crafter's subtype lean to
- *  one of its skill's Types (artisan.ts craftLeans). */
-export function noticeLeans(s: GameState): Lean[] {
-  const k = noticeSkill(s), strength = P.relic.noticeStrength;
-  return k ? [{ group: 'Skill', name: k, strength }] : [];
-}
-/** D-1179: what the Reliquary looks for, in words ("Metalwork, Doctor"; '' for nothing): the week's report line. */
-export const reliquaryLookFor = (s: GameState): string => [noticeType(s), noticeSkill(s)].filter(Boolean).join(', ');
-/** D-1179: one line a bought notice, what it names and its lean's odds (both UIs' Reliquary lines). */
-export function noticeLines(s: GameState): string[] {
-  const out: string[] = [], odds = timesText(P.relic.noticeStrength), t = noticeType(s), k = noticeSkill(s);
-  if (typeNoticeOpen(s)) { // D-1182 (point 724): one of the crafting skill's Types; it narrows the skill's subtype lean
-    const sk = craftSkill(s), on = noticeOn(s, sk), opts = sk ? craftOptions(sk, on.named) : [];
-    out.push(on.named ? `Type notice: looking for ${t}. Each relic it brings is ${subtypesText(opts)} (a ${t}) ${odds}, free.`
-      : on.lapsed ? `Type notice: ${t}: not this crafter's (${sk} leans ${subtypesText(opts)}); the skill's own leans apply.`
-        : t ? `Type notice: ${t}: no crafter this week; it names one of the crafting skill's Types.` : `Type notice: no Type named. Name one of the crafting skill's Types and each relic it brings leans to that Type's pieces ${odds}, free.`);
-  }
-  if (skillNoticeOpen(s)) out.push(k ? `Skill notice: looking for ${k}. Each relic it brings has the ${k} Skill quality ${odds}, free.` : `Skill notice: no skill named. Name one and each relic it brings has it as its Skill quality ${odds}, free.`);
-  return out;
-}
-/**
- * D-1179 (D-1103 point 702, the designer: "a free, but MINIMAL VALUE relic ticket each week. so its not a reliable way to farm gold. the
- * eff/toggles should ahve same effect as inn"): a staffed Reliquary's relic ticket: its star from the loot odds at its Effectiveness on the
- * loot table's relic row (the Inn's rule, ticketIr), its leans dealt as a loot relic ticket's, and its value 0 (the lowest band: 0 Value
- * stars). D-1181 (points 716-718): its Artisan crafts it: the notices' leans, then the crafter's (its skill's Skill quality and one of
- * its Types, Likely), each winning over a dealt lean of its kind; the material (the Reliquary's tier 2) gives its value in place of the
- * lowest and is consumed. D-1182 (points 719, 721): its value shrinks 5% or 10% half the time (rolled now); the ticket keeps the material
- * (its qualities and Type, which may carry at the reveal; its Type not while the Type notice names one). Its text is the facts (who crafted it, from
- * what): the engine writes no lore. null when it gives none (the material then stays).
- */
-/** The Reliquary's increased rarity (D-1103 point 754's halving reverted by point 767: Value's +20% a star keeps the best relics on quests). */
-export const reliquaryIr = (s: GameState): number => ticketIr(s, RELIQUARY);
-export function reliquaryTicket(s: GameState): Ticket | null {
-  if (buildingOutput(s, RELIQUARY) <= 0) return null;
-  const star = drawTicketStar(s, 'relic', reliquaryIr(s)), notices = noticeLeans(s), m = artisanOf(s), k = m ? artisanSkill(s, m) : null;
-  const strong = [...notices, ...(k ? craftLeans(s.rng, k, notices, noticeOn(s, k).named) : [])]; // D-1182: the subtype lean (the Type notice narrows it)
-  const dealt = dealRelicLeans(s.rng, star).filter(l => !strong.some(g => leanKind(g) === leanKind(l)));
-  const mat = reliquaryMaterial(s);
-  const t = newTicket(s, 'relic', star, 1, 'reliquary', strong, dealt), v = mat ? shrinkValue(s.rng, mat.value) : { value: 0, shrink: 0 };
-  t.value = v.value;
-  if (m && k) {
-    t.made = ticketMade(m, k, mat ? materialOf(mat) : null, v.shrink);
-    t.text = `${ticketPrefix(t)}: crafted by ${m.name}${mat ? ` from the ${mat.name}` : ''}`; // facts only (D-1103 point 718: the lore is the AI's)
-  }
-  if (mat) { s.roster.relics = s.roster.relics.filter(r => r.id !== mat.id); delete s.base.buildings[RELIQUARY]!.material; }
-  return t;
-}
-
 /** A star row's mean quality star (rowStar's draw read as its expectation, no rng): the Research screen's Inn and Market key number. */
 export function rowMeanStar(steps: number, rows: number[][] = P.quest.innRows): number {
   const row = starRow(steps, rows);
@@ -1070,11 +939,11 @@ function reveal(s: GameState, t: Ticket, ev: GameEvent[], no: number): void {
     star = unitStar(m);
     result = `${m.name} ${starText(star)}: ${unitSummary(m)} · leans ${leanResultsText(m.leans)}`;
   } else {
-    const g = newRelic(s, t.star, t.value ?? outsideValue(t.level), t.made ? '' : t.text, t.leans ?? [], [], t.made); // D-1181: a crafted relic's lore is the AI's alone
+    const g = newRelic(s, t.star, t.value ?? outsideValue(t.level), t.text); // D-1237: a relic ticket carries its star and Value only
     g.found = { week: s.week };
     tally(s, 'identify');
     star = g.star;
-    result = `${g.name} ${starText(star)} (${relicLine(g)})${g.made ? ` · ${madeText(g)}` : ''}`; // D-1182: what carried from the material
+    result = `${g.name} ${relicLine(g)}`;
   }
   const ref = t.kind === 'relic' ? ro.relics.at(-1)!.id : ro.met.at(-1)!.id;
   ev.push({ t: 'reveal', ticket: t.id, kind: t.kind, result, text: `${t.kind === 'recruit' || t.kind === 'captive' ? 'Met' : 'Identified'} ${ticketShown(t)} → ${result}`, no, star: t.star, level: t.level, leans: t.leans ?? [], ref });
@@ -1139,8 +1008,7 @@ export const unitSummary = (m: Merc): string => {
   const top = Object.entries(m.skills).filter(([, v]) => v!.star > 1).sort((a, b) => b[1]!.star - a[1]!.star).map(([k, v]) => `${k} ${starText(v!.star)}`);
   return `${m.thrall ? 'thrall' : m.captive ? 'captive' : 'recruit'}; ${abilityText(m)}; ${top.join(', ') || 'no starred skill'}; ${attrsText(m)}`;
 };
-export const relicSummary = (x: Relic): string =>
-  `${x.type}${x.subtype ? ` (${x.subtype})` : ''}, Value ${starText(valueStar(x.value))}${x.qualities.map(q => `, ${qualityText(q)}`).join('')}${x.made ? `; ${madeText(x)}` : ''}`; // D-1181: its crafter and material, as data
+export const relicSummary = (x: Relic): string => `${x.type}${x.subtype ? ` (${x.subtype})` : ''}, ${relicLine(x)}`; // D-1237: its star, Value and mods
 
 // ------------------------------------------------------------ skill XP (D-1094 point 33: the level follows the top skill)
 

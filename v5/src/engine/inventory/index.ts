@@ -11,10 +11,10 @@
 import { P } from '../params';
 import { chance, pick, seedRng, weighted, type RngState } from '../rng';
 import {
-  ALL_SKILLS, ATTRS, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, FOUND_GROUPS, GENDERS, QUALITY_VALUES, RACES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, SPECIFIC_SKILLS, WORK_SKILLS,
+  ALL_SKILLS, ATTRS, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, GENDERS, RACES, RELIC_TYPES, SKILL_MIN_STAR, SPECIFIC_SKILLS, WORK_SKILLS,
   isBattleSkill, raceLabel, type Attr, type BattleSkill, type SkillName,
 } from '../data';
-import type { Choice, GameEvent, GameState, InventoryCommand, InventoryState, Item, ItemTarget, Lean, Merc, Stack, Strength, Ticket } from '../types';
+import type { Choice, GameEvent, GameState, InventoryCommand, InventoryState, Item, ItemTarget, Lean, Merc, Relic, Stack, Strength, Ticket } from '../types';
 import { err, hash, idNum, signedTenths, tally, tenths } from '../util';
 import {
   STAR_NUM, STRENGTH_WORD, injuryFee, injuryLabel, injuryTenths, attackOf, attrTenths, bestSkill, curveText, fightingSkill, gainSkillXp, improvisedAttack, leanText, maxHp, minStar, pickRace,
@@ -23,6 +23,8 @@ import {
 import { abilitiesRequest, ticketLine } from '../text';
 import { RARITY, RARITY_COLOR, itemEntries, itemStars, itemTierOf, itemValue } from '../loot/table';
 import { combineChoices, applyCombine } from './combine';
+import { exaltRelic, huntHit, huntPossible, modsLine, orbBlock, rerollRelic } from '../roster/relics';
+import { RELIQUARY } from '../base/tree';
 
 export { combineView, combineWeek, combinatorOpen, combineCost, COMBINE_NODE } from './combine';
 export type { CombineView } from './combine';
@@ -48,6 +50,8 @@ const FAMILIES: Family[] = [
   { kind: 'heal' },
   { kind: 'rerollAttack' },
   { kind: 'annul' },
+  { kind: 'reroll' }, // D-1237: the relic orbs
+  { kind: 'exalt' },
 ];
 const familyOf = (it: Item): Family | undefined => FAMILIES.find(f => f.kind === it.kind && f.form === it.form);
 
@@ -70,6 +74,8 @@ export function itemName(it: Item): string {
     case 'heal': return `Healing potion${st(it.star)}`;
     case 'rerollAttack': return 'Reroll an attack';
     case 'annul': return 'Annul a skill';
+    case 'reroll': return `Reroll orb${st(it.star)}`; // D-1237 (names open)
+    case 'exalt': return `Exalt orb${st(it.star)}`;
   }
 }
 /** Its name with its rarity word and its gold value, as the ladder, the quest card and the notices name it: "Raise Cooking 3★ (Epic, 1100 gold)". */
@@ -91,6 +97,8 @@ export function itemText(it: Item): string {
     case 'heal': return `heals one injury you pick, whole, of ${STAR_NUM(x)} or less`; // D-1112
     case 'rerollAttack': return 'redoes an attack: a new move, mods at the skill\'s star odds and a new name';
     case 'annul': return 'removes a random starred skill (never a common one)';
+    case 'reroll': return `rerolls every mod of a relic up to ${STAR_NUM(x)}`; // D-1237
+    case 'exalt': return `adds a mod to an empty slot of a relic up to ${STAR_NUM(x)}`;
   }
 }
 
@@ -284,6 +292,9 @@ export function itemTargets(s: GameState, key: string): UseTarget[] {
         row({ unit: m.id }, whoOf(m), `${whoOf(m)}: ${b.name} (${b.skill}${m.battle.length ? '' : ', improvised'})`, { ok: true, why: null, odds: `a new move of three dealt, ${modOddsText(star)} (its ${STAR_NUM(star)} odds), a new name` });
       }
       break;
+    case 'reroll': case 'exalt': // D-1237: every relic, held or loose
+      for (const rl of s.roster.relics) { const why = orbBlock(it.kind, x, rl); row({ relic: rl.id }, rl.name, `${rl.name} ${STAR_NUM(rl.star)}`, why ? { ok: false, why, odds: '' } : { ok: true, why: null, odds: it.kind === 'reroll' ? `${rl.mods.length} new mod${rl.mods.length === 1 ? '' : 's'}` : `+1 mod (${rl.mods.length + 1}/${P.relic.slots})` }); }
+      break;
     case 'annul':
       for (const m of units(s, false)) {
         const ks = starred(m);
@@ -336,6 +347,11 @@ const newStar = (r: RngState, k: SkillName, x: number): number => Math.max(rollC
 function applyUse(s: GameState, it: Stack, tg: ItemTarget, r: RngState, ev: GameEvent[]): string {
   const m = tg.unit ? unitOf(s, tg.unit) : undefined, x = it.star ?? 1;
   switch (it.kind) {
+    case 'reroll': case 'exalt': { // D-1237
+      const rl = s.roster.relics.find(x => x.id === tg.relic)!, before = modsLine(rl);
+      if (it.kind === 'reroll') rerollRelic(r, rl); else exaltRelic(r, rl);
+      return `${rl.name}: ${before} → ${modsLine(rl)}`;
+    }
     case 'raise': {
       const k = it.form === 'best' ? attackSkill(m!)! : tg.skill ?? pick(r, held(m!));
       const sk = m!.skills[k]!, from = sk.star;
@@ -422,16 +438,20 @@ export function inventoryChoices(s: GameState): Choice[] {
   return out;
 }
 
-const sameTarget = (a: ItemTarget, b: ItemTarget): boolean => a.unit === b.unit && a.skill === b.skill && a.injury === b.injury && a.ticket === b.ticket;
+const sameTarget = (a: ItemTarget, b: ItemTarget): boolean => a.unit === b.unit && a.skill === b.skill && a.injury === b.injury && a.ticket === b.ticket && a.relic === b.relic;
+/** D-1237: the orbs are used on the Relic menu once the Reliquary stands; every other consumable needs the Warehouse's Inventory. */
+export const isOrb = (it: Pick<Item, 'kind'>): it is Item & { kind: 'reroll' | 'exalt' } => it.kind === 'reroll' || it.kind === 'exalt';
+const usable = (s: GameState, it: Item): boolean => (isOrb(it) ? !!s.base.buildings[RELIQUARY] : inventoryOpen(s));
 
 export function applyInventoryCommand(s: GameState, cmd: InventoryCommand, ev: GameEvent[]): void {
   if (cmd.t === 'combine') return applyCombine(s, cmd, ev);
   if (cmd.t === 'sellItem') return sellItem(s, cmd.key, ev);
+  if (cmd.t === 'hunt') return huntRelic(s, cmd.relic, cmd.mod, cmd.star, ev);
   if (s.phase !== 'plan') return err(ev, 'Consumables are used while planning.');
-  if (!inventoryOpen(s)) return err(ev, 'Build a Warehouse to open the Inventory.');
   const it = stackOf(s, cmd.key);
   if (!it) return err(ev, 'No such consumable held.');
-  const tg: ItemTarget = { ...(cmd.unit ? { unit: cmd.unit } : {}), ...(cmd.skill ? { skill: cmd.skill } : {}), ...(cmd.injury != null ? { injury: cmd.injury } : {}), ...(cmd.ticket ? { ticket: cmd.ticket } : {}) };
+  if (!usable(s, it)) return err(ev, isOrb(it) ? `Build the ${RELIQUARY} to use orbs.` : 'Build a Warehouse to open the Inventory.');
+  const tg: ItemTarget = { ...(cmd.unit ? { unit: cmd.unit } : {}), ...(cmd.skill ? { skill: cmd.skill } : {}), ...(cmd.injury != null ? { injury: cmd.injury } : {}), ...(cmd.ticket ? { ticket: cmd.ticket } : {}), ...(cmd.relic ? { relic: cmd.relic } : {}) };
   const row = itemTargets(s, cmd.key).find(t => sameTarget(t.target, tg));
   if (!row?.ok) return err(ev, `Can't use ${itemName(it)} there${row?.why ? `: ${row.why}` : ''}.`);
   const v = inv(s), r = seedRng(hash(`${s.seed}:use:${v.uses}`)); // the use's own dice: a reload gives the same result
@@ -444,6 +464,32 @@ export function applyInventoryCommand(s: GameState, cmd: InventoryCommand, ev: G
   const name = itemName(it);
   ev.push({ t: 'used', key: cmd.key, item: name, target: row.who, change, text: `Used ${name} on ${row.who}: ${change}.` });
   if (!stackOf(s, cmd.key) && s.screen.name === 'inventory') delete s.screen.id; // the last of a stack: back to the list
+}
+
+/** D-1237 (Claude's reading of the hunt): the Reliquary spends reroll orbs on a relic until it holds the skill mod at `star` or more: the
+ *  lowest-star orbs that reach the relic first, each with its own dice; it stops at the hit, when no orb is left, or after P.relic.huntMax. */
+export function huntOrbs(s: GameState, x: Relic): Stack[] {
+  return (s.inv?.stacks ?? []).filter(k => k.n > 0 && k.kind === 'reroll' && !orbBlock('reroll', k.star ?? 1, x)).sort((a, b) => (a.star ?? 1) - (b.star ?? 1));
+}
+function huntRelic(s: GameState, relic: string, mod: string, star: number, ev: GameEvent[]): void {
+  if (s.phase !== 'plan') return err(ev, 'Hunt while planning.');
+  if (!s.base.buildings[RELIQUARY]) return err(ev, `Build the ${RELIQUARY} to hunt.`);
+  const x = s.roster.relics.find(r => r.id === relic);
+  if (!x) return err(ev, 'No such relic.');
+  if (!huntPossible(x, mod, star)) return err(ev, `${x.name} can't roll that.`);
+  if (huntHit(x, mod, star)) return err(ev, `${x.name} has it already.`);
+  const v = inv(s);
+  let spent = 0;
+  while (spent < P.relic.huntMax && !huntHit(x, mod, star)) {
+    const k = huntOrbs(s, x)[0];
+    if (!k) break;
+    const r = seedRng(hash(`${s.seed}:use:${v.uses}`));
+    v.uses++; v.used = (v.used ?? 0) + 1; k.n--; spent++;
+    rerollRelic(r, x);
+  }
+  v.stacks = v.stacks.filter(k => k.n > 0);
+  const hit = huntHit(x, mod, star), text = `${hit ? 'Hunted' : 'Hunt failed'}: ${spent} reroll orb${spent === 1 ? '' : 's'}. ${x.name}: ${modsLine(x)}.`;
+  ev.push({ t: 'hunted', relic: x.id, mod, spent, hit, text });
 }
 
 /** D-1103 point 315: sell one of a stack for half its gold value, while planning (the use's rules: the Inventory open, the stack held). */

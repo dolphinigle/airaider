@@ -278,6 +278,7 @@
 .mc-pan .mc-attrs { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--s1); }
 .mc-pan .mc-relics { gap: var(--s2); }
 .mc-pan .ur-line { flex: 1 1 14ch; }
+.mc-pan .ur .rm-slots { flex-basis: 100%; } /* D-1237: the held relic's mod chips under its slot */
 .mc-p-story .mc-bio { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 .mc-head > .chr-membtn { flex: none; margin: 0; }
 .mc-head > .mc-emblem { margin-left: 0; flex: none; }

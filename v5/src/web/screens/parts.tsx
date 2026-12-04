@@ -3,11 +3,13 @@
 // the engine's read helpers.
 
 import { useState, type ReactNode } from 'react';
-import type { BuildingState, Choice, Command, GameState, Lean, Merc, Quality, Quest, Relic, StepResult } from '../../engine/types';
+import type { BuildingState, Choice, Command, GameState, Lean, Merc, Quest, Relic, StepResult } from '../../engine/types';
 import { TypeIcon } from '../TypeIcon';
 import { typeLabel } from '../../engine/data';
 import { P, choices, holdOrder, modChips, ATTR_GLYPH, canHoldRelic, heldRelicLine, holderOf, relicFor, relicMenuOpen, relicOf, traitGlyph, traitWants, placeBuys, placeBuyName, buildingTree, type GoodLine, type LevelGate } from '../../engine/index';
-import { QualityStar, StarRow, ValueChip, starNum, tipProps } from '../icons';
+import { StarRow, starNum, tipProps } from '../icons';
+import { ModSlots, RelicArt, RelicFace, RelicMini } from '../RelicBits';
+import { reliquaryE } from '../../engine/roster/relics';
 import { MOD_ICON, TYPE_ICON, buildingImg, findChoice, goodIcon, hireWarning, r1 } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { ChoiceBtn, type Send } from '../ui';
@@ -173,24 +175,23 @@ export function walkToRelics(cs: Choice[], act: (cmd: Command) => StepResult | n
 }
 
 /**
- * D-1179: the relic a unit holds, read only (building, room and cell screens, the unit card): its Type picture and stars, its name and
- * one key number (power), "Wrong Type: half effect" and "works from week N" in the open; empty, the Type it wants faint. With `act`, a
- * Relic menu button that opens the menu on this unit (once the Reliquary stands). `compact`: the picture and badges only, the line in
- * the tip and the label.
+ * D-1179, D-1237: the relic a unit holds, read only (building, room and cell screens, the unit card): its picture in its rarity ring,
+ * star symbols and its mod chips (lit where they land on this unit, dimmed where not), "works from week N" in the open; empty, an empty
+ * socket. With `act`, a Relic menu button that opens the menu on this unit (once the Reliquary stands). `compact`: the ring and its stars
+ * only, the line in the tip and the label.
  */
 export function UnitRelic({ s, u, cs, act, compact }: { s: GameState; u: Merc; cs?: Choice[]; act?: (cmd: Command) => StepResult | null; compact?: boolean }) {
   const r = relicOf(s, u.id), f = r ? relicFor(s, u, r) : null, line = heldRelicLine(s, u);
   const go = act && cs && relicMenuOpen(s) && canHoldRelic(s, u.id) ? () => walkToRelics(cs, act, u.id) : undefined;
-  const lines = [r ? `${r.name}` : 'No relic', line, `wants ${u.relicType}`, go ? 'Tap for the Relic menu' : null];
+  const lines = [r ? `${r.name}` : 'No relic', line, go ? 'Tap for the Relic menu' : null];
   return (
     <span className="ur" data-testid="unit-relic">
       {r
-        ? <Slot state="filled" size="sm" label={line} tip={lines} onClick={go}><span className="rs-in"><TypeIcon type={r.type} className="rs-ic" /><StarRow n={r.star} size="xs" tip={false} /></span></Slot>
-        : <Slot state="ghost" size="sm" icon={<TypeIcon type={u.relicType} className="k-slot-pic" />} label={line} tip={lines} onClick={go} />}
-      {f && <span className="ur-pow" {...tip(['Power', `${f.power}`, 'the stars that land on this unit'])}>⚡{f.power}</span>}
-      {f?.wrong && <span className="ur-wrong">Wrong Type: half effect</span>}
+        ? <Slot state="filled" size="sm" label={line} tip={lines} onClick={go}><span className="rs-in"><RelicArt r={r} className="sm" /><StarRow n={r.star} size="xs" tip={false} /></span></Slot>
+        : <Slot state="ghost" size="sm" icon="🏺" label={line} tip={lines} onClick={go} />}
+      {r && f && !compact && <ModSlots mods={r.mods} e={reliquaryE(s)} lands={f.lands} small />}
       {f?.works && <span className="ur-works">works from week {f.works}</span>}
-      {!compact && <span className="ur-line note small">{r ? f!.effect : line}</span>}
+      {!r && !compact && <span className="ur-line note small">{line}</span>}
       {go && !compact && <button type="button" className="btn small" data-testid="unit-relic-menu" onClick={go}>🏺 Relic menu ▸</button>}
     </span>
   );
@@ -208,28 +209,18 @@ export const relicWhere = (s: GameState, r: Relic): string => (r.holder ? `held 
 
 // ------------------------------------------------------------ relics (D-1178, D-1179)
 
-/** A quality as a chip: "Style: Tribal ★★★"; lit when it lands on a unit. */
-export function QChip({ q, hit }: { q: Quality; hit?: boolean }) {
-  return <QualityStar group={q.group} value={q.value} star={q.star} hit={hit} />;
+/** A relic inline (Unknowns, Stock's placed list): its picture in its rarity ring, its stars, its Value as coins, its mod chips. */
+export function RelicChips({ r, s }: { r: Relic; s?: GameState }) {
+  return <RelicMini r={r} e={s ? reliquaryE(s) : 1} />;
 }
-/** A relic inline (Unknowns, Stock's placed list): its star as a star row, its Value and its qualities as quality stars. */
-export function RelicChips({ r }: { r: Relic }) {
-  return (
-    <span className="chips">
-      <StarRow n={r.star} tip={[`Star ${starNum(r.star)}`, 'its rarity']} focus />
-      <ValueChip value={r.value} />
-      {r.qualities.map((q, i) => <QChip key={i} q={q} />)}
-    </span>
-  );
-}
-/** A relic's card (a find's reveal, Stock): Type and subtype, star, Value, qualities. */
+/** A relic's card (a find's reveal, Stock): its face (picture in its rarity ring, name, stars, coins, slots), where it is, its line. */
 export function RelicCard({ r, s, children }: { r: Relic; s: GameState; children?: ReactNode }) {
   return (
     <div className="relcard">
-      <div className="row spread"><span><b><TypeIcon type={r.type} /> {r.name}</b> <span className="note">· {r.type}{r.subtype ? ` (${r.subtype})` : ''}</span> <ValueChip value={r.value} /></span><span className="chip">{relicWhere(s, r)}</span></div>
-      <div className="row">Star <StarRow n={r.star} size="lg" tip={[`Star ${starNum(r.star)}`, 'its rarity']} focus /></div>
-      <div className="qchips">{r.qualities.map((q, i) => <QChip key={i} q={q} />)}</div>
-      {r.text && <span className="note small flav">{r.text}</span>}
+      <RelicFace r={r} e={reliquaryE(s)}>
+        <span className="chip">{relicWhere(s, r)}</span>
+        {r.text && <span className="note small flav">{r.text}</span>}
+      </RelicFace>
       {children}
     </div>
   );

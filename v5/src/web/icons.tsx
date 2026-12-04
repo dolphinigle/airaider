@@ -10,7 +10,7 @@ import type { Lean, LeanResult, Merc, Strength } from '../engine/types';
 import { SKILL_ATTR, type JobDef, type SkillName } from '../engine/data';
 import type { IconShape } from '../engine/index';
 import {
-  P, skillAttrText, traitKindLabel, BASE_GLYPH, ICON_SETS, NO_LEANS_GLYPH, STRENGTHS, WHO_GLYPH, jobWho, leanIcon, leanShape, leanTip, qualityGlyph, raceLabel, skillGlyph, strengthText, ticketFlavor, traitGlyph, unitIcons, starColor, VALUE_GLYPH, valueStar,
+  P, skillAttrText, traitKindLabel, BASE_GLYPH, ICON_SETS, NO_LEANS_GLYPH, STRENGTHS, WHO_GLYPH, jobWho, leanIcon, leanShape, leanTip, raceLabel, skillGlyph, strengthText, ticketFlavor, traitGlyph, unitIcons, starColor, valueStar,
 } from '../engine/index';
 import { tip } from './kit/tip';
 import { Modal } from './kit/frames';
@@ -19,9 +19,12 @@ import { TypeIcon } from './TypeIcon';
 import { SkillIcon } from './SkillIcon';
 import { SET_KIND, TraitArt } from './TraitArt';
 import './icons.css';
+import './relicbits.css'; // ValueChip's coins
 
-/** A star as words, for tooltips only: "4½★". */
-export const starNum = (n: number): string => `${Math.floor(n + 1e-9) || ''}${n - Math.floor(n + 1e-9) > 0.25 ? '½' : ''}★`;
+/** A star for tooltips, as symbols (the designer, D-1103 point 994: "instead of 4* just have four <> symbols"): "★★★★½". */
+export const starNum = (n: number): string => `${'★'.repeat(Math.floor(n + 1e-9))}${n - Math.floor(n + 1e-9) > 0.25 ? '½' : ''}`;
+/** An engine line's stars ("Reroll orb 3★", "up to 4½★") as symbols. */
+export const starSyms = (text: string): string => text.replace(/(\d)(½)?★/g, (_, d: string, h?: string) => starNum(Number(d) + (h ? 0.5 : 0)));
 /** A star's tier, 1 to 5 (the colour band of icons.css's .t1 to .t5): the star rows and the PortraitCard frame. Display only. */
 export const tierOf = (n: number): number => (n >= 5 - 1e-9 ? 5 : n >= 4 - 1e-9 ? 4 : n >= 3 - 1e-9 ? 3 : n >= 2 - 1e-9 ? 2 : 1);
 
@@ -84,20 +87,12 @@ export function SkillStar({ name, star, battle, lean, level }: { name: string; s
 /** A trait as an icon (race, gender, body, mark, personality, mood): the name and kind in the tooltip. */
 export const TraitIcon = ({ kind, name, lean, extra }: { kind: string; name: string; lean?: boolean; extra?: string }) =>
   <Icon shape="trait" glyph={<TraitArt kind={kind} name={name} />} lean={lean} tip={[kind === 'race' ? raceLabel(name) : name.charAt(0).toUpperCase() + name.slice(1), `${traitKindLabel(kind)}${lean ? ', from a lean on the Unknown' : ''}`, extra ?? '']} />;
-/** A relic quality as an icon with its star row (D-1178: it works at its own stars). */
-export function QualityStar({ group, value, star, lean, hit }: { group: string; value: string; star: number; lean?: boolean; hit?: boolean }) {
+/** D-1096, D-1237 (relics.md section 1): a relic's Value as coins, one a Value star, and the gold, written (RelicBits' Coins). */
+export function ValueChip({ value }: { value: number; size?: StarSize }) {
+  const st = Math.max(1, valueStar(value)), whole = Math.floor(st + 1e-9), half = st - whole > 0.25;
   return (
-    <span className={`sk${hit ? ' qhit' : ''}`} {...tipProps([`${group}: ${value} ${starNum(star)}`, lean ? 'from a lean on the Unknown' : '', hit ? 'it works on this unit' : ''])}>
-      <Icon shape={group === 'Skill' ? 'skill' : 'quality'} glyph={qualityIcon(group, value, qualityGlyph(group, value))} lean={lean} /><StarRow n={star} size="xs" tip={false} />
-    </span>
-  );
-}
-/** D-1096 (relics.md section 1): the Value quality as a chip: the coin glyph, its stars and the gold, written. */
-export function ValueChip({ value, size = 'xs' }: { value: number; size?: StarSize }) {
-  const st = valueStar(value);
-  return (
-    <span className="sk qval" {...tipProps([`Value ${starNum(st)}: ${Math.round(value)} gold`, 'its price is its star\'s base price + this', `its effect +${Math.round(P.relic.valueBonus * 100)}% a Value star`])}>
-      <Icon shape="quality" glyph={VALUE_GLYPH} /><StarRow n={st} size={size} tip={false} /><span className="qgold">{Math.round(value)}</span>
+    <span className="sk qval rv" {...tipProps([`Value ${starNum(st)}: ${Math.round(value)} gold`, 'its price, and the mod types it can roll'])}>
+      <span className="rv-coins" aria-hidden="true">{Array.from({ length: whole }, (_, i) => <span key={i} className="rv-c">🪙</span>)}{half && <span className="rv-c half">🪙</span>}</span><span className="qgold">{Math.round(value)}</span>
     </span>
   );
 }
@@ -123,9 +118,9 @@ export function LeanChip({ l, noLand, extra }: { l: Lean | LeanResult; noLand?: 
 export function LeanChips({ leans }: { leans: readonly (Lean | LeanResult)[] }) {
   return <span className="chips">{leans.length ? leans.map((l, i) => <LeanChip key={i} l={l} />) : <span className="ln" {...tipProps(['No leans', 'everything rolls free'])}><Icon shape="none" glyph={NO_LEANS_GLYPH} /></span>}</span>;
 }
-/** A relic ticket's star chip: its rarity, the relic's star (relics.md section 1). */
+/** A relic ticket's star chip: the relic's star (relics.md section 1). */
 export const BaseStar = ({ n }: { n: number }) =>
-  <span className="ln base" {...tipProps([`Star ${starNum(n)}: its rarity`, 'the relic\'s star'])}><Icon shape="base" glyph={BASE_GLYPH} /><StarRow n={n} size="xs" tip={false} /></span>;
+  <span className="ln base" {...tipProps([`Star ${starNum(n)}`, 'the relic\'s star'])}><Icon shape="base" glyph={BASE_GLYPH} /><StarRow n={n} size="xs" tip={false} /></span>;
 /** A ticket's star: a relic ticket's real star, a unit ticket's label computed from its leans. */
 export function TicketStar({ kind, star, size = 'sm' }: { kind: string; star: number; size?: StarSize }) {
   return kind === 'relic' ? <StarRow n={star} size={size} tip={[`Star ${starNum(star)}`, 'its rarity']} focus />
@@ -136,11 +131,11 @@ export const Flavor = ({ t }: { t: { text: string } }) => <p className="tflav">{
 /** An Unknown's place number (the engine's ticketNo), the "#n" the pull cards' "Ticket #n" points at; nothing for a ticket not on the list. */
 const TicketNo = ({ no }: { no?: number }) => (no ? <span className="tnum">#{no}</span> : null);
 /** A ticket as every list shows it: its place number (an Unknown), kind icon, its star, its lean chips (a relic ticket's star chip first), the flavor line. */
-export function TicketLine({ t, kindIcon, after, no }: { t: { kind: string; star: number; text: string; leans?: Lean[] }; kindIcon: string; after?: ReactNode; no?: number }) {
+export function TicketLine({ t, kindIcon, after, no }: { t: { kind: string; star: number; text: string; leans?: Lean[]; value?: number }; kindIcon: string; after?: ReactNode; no?: number }) {
   return (
     <div className="tline">
       <div className="row"><TicketNo no={no} /><span aria-hidden="true">{kindIcon}</span>{t.kind !== 'relic' && <TicketStar kind={t.kind} star={t.star} />}{after}</div>
-      <div className="chips">{t.kind === 'relic' && <BaseStar n={t.star} />}<LeanChips leans={t.leans ?? []} /></div>
+      <div className="chips">{t.kind === 'relic' ? <><BaseStar n={t.star} />{t.value != null && <ValueChip value={t.value} />}</> : <LeanChips leans={t.leans ?? []} />}</div>{/* D-1238: a relic Unknown carries only its star and its Value */}
       <Flavor t={t} />
     </div>
   );
@@ -164,7 +159,7 @@ export function WhoIcons({ m }: { m: Merc }) {
 }
 /** A ticket in one inline run (a line of other things, the Run's banked line): kind icon, its star, its lean chips; no flavor. */
 export const TicketChips = ({ t, kindIcon, no }: { t: { kind: string; star: number; leans?: Lean[] }; kindIcon: string; no?: number }) => (
-  <span className="chips"><TicketNo no={no} /><span aria-hidden="true">{kindIcon}</span>{t.kind === 'relic' ? <BaseStar n={t.star} /> : <TicketStar kind={t.kind} star={t.star} size="xs" />}<LeanChips leans={t.leans ?? []} /></span>
+  <span className="chips"><TicketNo no={no} /><span aria-hidden="true">{kindIcon}</span>{t.kind === 'relic' ? <BaseStar n={t.star} /> : <><TicketStar kind={t.kind} star={t.star} size="xs" /><LeanChips leans={t.leans ?? []} /></>}</span>
 );
 
 // ------------------------------------------------------------ the tooltip layer: instant on hover and focus, long-press on touch
@@ -232,7 +227,6 @@ export function IconKey({ dark }: { dark?: boolean }) {
             {it(<Icon shape="skill" glyph={<SkillIcon skill="Doctor" />} />, 'Skill')}
             {it(<Icon shape="battle" glyph={<SkillIcon skill="Melee" />} />, 'Battle skill')}
             {it(<Icon shape="trait" glyph={<TraitArt kind="body" name="Strong" />} />, 'Trait')}
-            {it(<Icon shape="quality" glyph={qualityGlyph('Element', 'Fire')} />, 'Found quality')}
             {it(<Icon shape="type" glyph={<TypeIcon type="Metalwork" />} />, 'Relic Type')}
             {it(<Icon shape="base" glyph={BASE_GLYPH} />, 'A relic Unknown\'s star (the relic\'s)')}
           </div></section>

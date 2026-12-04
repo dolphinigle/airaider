@@ -32,7 +32,7 @@ import {
   baseLevel, lessonFor, lessonStatus, lessonsOf, skillCap, starCap, studentsOf, teachable, trainersOf, traineeOf, teacherSkill, awayIds, OBEDIENCE,
   BROKER, askedLevel, openRequests, requestMatches, requestNear, requestPay, sliderTop, captivePrice,
   thingPrice,
-  rungsPaid, unitStar, unitWorth, RELIQUARY, relicHolders, relicMenuOpen, relicOf, relicPower, skillNoticeOpen, typeNoticeOpen, artisanSkill, craftSkill, craftTypes, materialOpen, reliquaryMaterial,
+  rungsPaid, unitStar, unitWorth, RELIQUARY, relicHolders, relicMenuOpen, relicOf, relicPower, relicModFits, orbBlock, isOrb,
   PIT, bestBase, pensOpen,
   FOOD_GOODS, isHalt, marketMult, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
@@ -83,7 +83,6 @@ export const HABITS = {
   keepRelics: 2,          // D-1179: relics kept in the stock past what the units without one would take; the rest sell
   reliquaryWant: 80,      // D-1179: the Reliquary's research and build once a relic or a relic Unknown is owned (it opens the Relic menu), else reliquaryIdle
   reliquaryIdle: 30,
-  artisanSlot: 60,        // D-1179, D-1181: its one Artisan (a free lowest-Value relic Unknown a week, any unit), as the Trafficker (slaverSlot)
   warehouseWant: 60,      // D-0976: the Warehouse's research while consumables wait in the Inventory (else warehouseIdle): it opens them
   warehouseIdle: 25,
   warehouseStep: 45,      // D-0968: the Warehouse's tier-2 step (◆3 and 150 gold) brings the plain decay rates back from x1.15: a sensible early buy
@@ -1217,7 +1216,6 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
   // recruits are the main gacha (D-0291); with rooms full and every built Job covered, it only fishes for upgrades
   if (b === CAPTIVE_MARKET) return !copy && (wantsCaptive(s) || (!!s.base.buildings[BROKER] && freePens(s) > 0 && !HABITS.ignoreOptional)) ? HABITS.slaverSlot : 0; // D-1095: a Trafficker (a free captive a week) while another captive is wanted: a thrall, or the Broker's Hall's stock
   if (b === 'Inn') return fighterShort(s) ? 97 : freeRooms(s) > 0 || x.jobGap ? 88 : 50;
-  if (b === RELIQUARY) return copy ? 0 : HABITS.artisanSlot; // D-1179, D-1181: one Artisan, a free relic Unknown a week
   if (b === EMBASSY) return copy ? 0 : HABITS.embassySlot; // D-1122: one Envoy (the Market's Trader is gone, D-1103 point 356)
   if (b === PIT && !copy && x.convert) return HABITS.convertSlot; // D-1188: a conversion runs or is wanted soon (the old Warden place's rank)
   if (b === PIT) return s.roster.pens.length && !HABITS.ignoreOptional ? (openRequests(s).length ? HABITS.pitHallSlot : HABITS.pitSlot) : 20; // D-0428: the Trainer's WP are the captives' lessons; D-1094 point 32 (3): with requests open a Trainer earns as a quest does
@@ -1355,7 +1353,7 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
       }
       if (!free.length) { if (sl.prio >= HABITS.wantedSlot && elig[i]!.length) waiting++; return; }
       // never read the Jobs as they stand: the wanted Jobs must not change as the player moves units toward them
-      const lvl = (u: Merc): number => (j.bestSkill ? effLevel(u, artisanSkill(s, u)) : j.skill ? effLevel(u, j.skill as never) : 0); // D-0325: the level the Job works at; D-0802: the Forger at the ordered Type's skill; D-1181: the Artisan at its own
+      const lvl = (u: Merc): number => (j.skill ? effLevel(u, j.skill as never) : 0); // D-0325: the level the Job works at
       // best skill first; thralls take shared Jobs first, freeing mercs
       free.sort((a, b) => lvl(b) - lvl(a) || (a.thrall ? -1 : 1) - (b.thrall ? -1 : 1));
       out.set(free[0]!.id, key);
@@ -1884,30 +1882,8 @@ function seekWanted(s: GameState): string | null {
 function seekAct(s: GameState): Act | null {
   const b = s.base.buildings.Inn;
   const inn = b && innSeekOpen(s) && (b.seek ?? null) !== seekWanted(s) ? listed(s, { screen: 'building', id: 'Inn' }, { t: 'innSeek', skill: seekWanted(s) }) : null;
-  return inn ?? noticeAct(s);
+  return inn;
 }
-/**
- * D-1179: the Reliquary's notices: the Type notice names the Type the most units holding none (or one off their Type) want; the Skill
- * notice the Job skill most staffed units work at (a Skill quality on it lands on them). Set only when it changes.
- */
-function noticeAct(s: GameState): Act | null {
-  const b = s.base.buildings[RELIQUARY];
-  if (!b) return null;
-  const top = (xs: string[]): string | null => { const n = new Map<string, number>(); for (const x of xs) n.set(x, (n.get(x) ?? 0) + 1); return [...n].sort((a, c) => c[1] - a[1] || a[0].localeCompare(c[0]))[0]?.[0] ?? null; };
-  const at: Target = { screen: 'building', id: RELIQUARY };
-  if (typeNoticeOpen(s)) { // D-1182 (point 724): among the crafting skill's Types only
-    const k = craftSkill(s), ts: string[] = k ? craftTypes(k) : [];
-    const want = top(relicHolders(s).filter(u => relicOf(s, u.id)?.type !== u.relicType).map(u => u.relicType).filter(t => ts.includes(t)));
-    if (want && (b.seekType ?? null) !== want) { const a = listed(s, at, { t: 'relicNotice', notice: 'type', value: want }); if (a) return a; }
-  }
-  if (skillNoticeOpen(s)) {
-    const jobs = Object.values(s.base.buildings).flatMap(x => x.jobs.flatMap((j, k) => j.workers.map(() => JOBS[x.name]?.[k]?.skill ?? ''))).filter(k => k && !isBattleSkill(k));
-    const want = top(jobs);
-    if (want && (b.seek ?? null) !== want) { const a = listed(s, at, { t: 'relicNotice', notice: 'skill', value: want }); if (a) return a; }
-  }
-  return null;
-}
-
 // ------------------------------------------------------------ production tiles (D-0549): focus a building on what is short
 
 /**
@@ -2018,33 +1994,48 @@ function targetsAct(s: GameState): Act | null {
 
 /**
  * D-1179 (the Relic menu): give each unit its best relic from the stock, the best pair first (the power a relic would give it, relicPower:
- * the stars that land on it, x Value's bonus, half off its wanted Type, so the right Type wins a tie); a unit holding none first, then a
- * swap only when the stock relic's power beats its own by HABITS.swapGain (a swap costs a week). Only stock relics move (never one off
- * another unit), so swaps cannot loop.
+ * D-1237, the stars of the mods that fit it); a unit holding none first, then a swap only when the stock relic's power beats its own by
+ * HABITS.swapGain (a swap costs a week). Only stock relics move (never one off another unit), so swaps cannot loop. Then the orbs (orbAct).
  */
 function relicAct(s: GameState): Act | null {
   if (!relicMenuOpen(s)) return null;
   const stock = s.roster.relics.filter(r => !r.holder && !(s.inv?.combine ?? []).includes(r.id));
-  if (!stock.length) return null;
+  if (!stock.length) return orbAct(s);
   let best: { u: Merc; r: Relic; gain: number; fresh: boolean } | null = null;
   for (const u of relicHolders(s)) {
     const own = relicOf(s, u.id), now = own ? relicPower(u, own) : 0, fresh = !own;
     for (const r of stock) {
-      const gain = relicPower(u, r) - now + (r.type === u.relicType ? 0.05 : 0); // the right Type wins a tie
+      const gain = relicPower(u, r) - now;
       if (own && gain < HABITS.swapGain) continue;
       if (!best || (fresh && !best.fresh) || (fresh === best.fresh && gain > best.gain)) best = { u, r, gain, fresh };
     }
   }
-  return best ? listed(s, { screen: 'relics', id: best.u.id }, { t: 'giveRelic', relic: best.r.id, unit: best.u.id }) : materialAct(s);
+  return best ? listed(s, { screen: 'relics', id: best.u.id }, { t: 'giveRelic', relic: best.r.id, unit: best.u.id }) : orbAct(s);
 }
 /**
- * D-1181 (D-1103 point 717): with the material slot open and empty, sacrifice the stock relic of most value that no unit would take (one
- * sellAct would sell anyway), when its value beats the lowest (0). Its value then lands on the crafted relic instead of the Market's half.
+ * D-1237: spend the orbs simply, on the Relic menu (a picked relic's ro<k> choice), each relic at most once a week an orb kind: an exalt on
+ * the held relic with an empty slot whose holder gains most (Claude's reading: the highest-star relic, as its star caps the new mod's; a merc
+ * before a thrall),
+ * a reroll on a held relic none of whose mods fit its holder (relicPower 0). The lowest-star orb that works on it.
  */
-function materialAct(s: GameState): Act | null {
-  if (!materialOpen(s) || reliquaryMaterial(s)) return null;
-  const pick = s.roster.relics.filter(r => !r.holder && r.value > 0 && !(s.inv?.combine ?? []).includes(r.id) && !relicWanted(s, r)).sort((a, b) => b.value - a.value)[0];
-  return pick ? listed(s, { screen: 'building', id: RELIQUARY }, { t: 'relicMaterial', relic: pick.id }) : null;
+const ORBED = new Set<string>();
+function orbAct(s: GameState): Act | null {
+  if (!relicMenuOpen(s) || s.phase !== 'plan') return null;
+  const stacks = (s.inv?.stacks ?? []).filter(k => k.n > 0 && isOrb(k)).sort((a, b) => (a.star ?? 1) - (b.star ?? 1));
+  if (!stacks.length) return null;
+  const held = relicHolders(s).map(u => ({ u, r: relicOf(s, u.id) })).filter((x): x is { u: Merc; r: Relic } => !!x.r);
+  const done = (r: Relic, kind: string): string => `${s.seed}:${s.week}:${r.id}:${kind}`;
+  const use = (kind: 'reroll' | 'exalt', xs: { u: Merc; r: Relic }[]): Act | null => {
+    for (const { r } of xs) {
+      if (ORBED.has(done(r, kind))) continue;
+      const k = stacks.find(x => x.kind === kind && !orbBlock(kind, x.star ?? 1, r));
+      const a = k ? listed(s, { screen: 'relics', id: r.id }, { t: 'useItem', key: itemKey(k), relic: r.id }) : null;
+      if (a) { ORBED.add(done(r, kind)); return a; }
+    }
+    return null;
+  };
+  return use('exalt', held.filter(x => x.r.mods.length < P.relic.slots).sort((a, b) => b.r.star - a.r.star || Number(!!a.u.thrall) - Number(!!b.u.thrall)))
+    ?? use('reroll', held.filter(x => x.r.mods.length && !x.r.mods.some(m => relicModFits(x.u, m))));
 }
 /** D-1179: a stock relic some unit would take (it holds none, or the relic beats its own by HABITS.swapGain); the rest sell or combine. */
 const relicWanted = (s: GameState, r: Relic): boolean => relicHolders(s).some(u => { const own = relicOf(s, u.id); return !own || relicPower(u, r) >= relicPower(u, own) + HABITS.swapGain; });
@@ -2063,8 +2054,7 @@ function sellAct(s: GameState): Act | null {
   }
   // D-0968: not one on the combinator, the cheapest first
   // D-1179: before the Relic menu opens, the stock keeps a relic for each merc (they wait for the Reliquary); after, the ones a unit would take and keepRelics spares
-  const mat = reliquaryMaterial(s)?.id; // D-1181: the Reliquary's material waits for End week
-  const loose = ro.relics.filter(r => !r.holder && r.id !== mat && !(s.inv?.combine ?? []).includes(r.id)).sort((a, b) => thingPrice(a) - thingPrice(b));
+  const loose = ro.relics.filter(r => !r.holder && !(s.inv?.combine ?? []).includes(r.id)).sort((a, b) => thingPrice(a) - thingPrice(b));
   const keep = relicMenuOpen(s) ? HABITS.keepRelics + loose.filter(r => relicWanted(s, r)).length : Math.max(HABITS.keepRelics, ro.mercs.length);
   if (loose.length > keep) { const c = cs.find(x => x.cmd.t === 'sell' && x.cmd.id === loose[0]!.id); if (c) return { at, cmd: c.cmd }; }
   return null;
@@ -2302,7 +2292,7 @@ function warehouseNodeScore(s: GameState, kind: string, n: { id?: string }, cost
 }
 /** D-0968: two loose relics no unit takes (the ones the player would sell). */
 // D-1179: the stock relics no unit would take (relicWanted); none before the Relic menu opens (they wait for it)
-const unplaceable = (s: GameState): Relic[] => (relicMenuOpen(s) ? s.roster.relics.filter(r => !r.holder && r.id !== reliquaryMaterial(s)?.id && !relicWanted(s, r)) : []); // D-1181: never the Reliquary's material
+const unplaceable = (s: GameState): Relic[] => (relicMenuOpen(s) ? s.roster.relics.filter(r => !r.holder && !relicWanted(s, r)) : []);
 const combineWanted = (s: GameState): boolean => !HABITS.ignoreOptional && unplaceable(s).length >= 2;
 /** D-0968: put the two best unplaceable loose relics on the combinator when the gold covers it with two reserves left. */
 function combineAct(s: GameState): Act | null {

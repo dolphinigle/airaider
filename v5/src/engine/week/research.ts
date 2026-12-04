@@ -17,7 +17,7 @@ import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, jobWho, materialUnits, prestigeCovers, prestigeFree, shortOf } from '../base/rules';
 import { ROOM_NODE, boostId, boostView, buildGate, buildId, buildPrice, buyId, goldLevelId, goldLevelView, firstPrestigeText, libraryOpen, nodeState, researchId, roomBuyText, topUpFor } from '../base/actions';
 import { topUpGoodsText, type TopUpGood } from '../base/stall';
-import { AUTO_NODE, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, bedWord, housingCapAt, hasPlaceNode, NEED_OF, RELIQUARY, SKILL_NOTICE, TYPE_NOTICE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
+import { AUTO_NODE, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, bedWord, housingCapAt, hasPlaceNode, NEED_OF, RELIQUARY, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
 import { isConsumed } from '../base/week';
 import { goodsMult } from '../base/wp';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, toggleCostText, type Raise } from '../base/wp';
@@ -27,7 +27,7 @@ import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, pres
 import { OFFICE, officeText } from '../contracts/index';
 import { lessonFor } from '../base/training';
 import { awayNow, trainerOutput, trainersOf } from '../base/training';
-import { INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, meanTicketStar, reliquaryIr, ticketIr, timesText } from '../roster/index';
+import { INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, meanTicketStar, reliquaryE, ticketIr, timesText } from '../roster/index';
 import { stallFamilies } from '../base/stall';
 import { MARKET, STALL_FAMILIES, STALL_NODE, familyGoods, liftLevel } from '../base/tree';
 import { choices, step } from '../index';
@@ -78,7 +78,7 @@ export interface KeyInfo { kind: KeyKind; label: string; icon: string; unit: str
 const SERVICE_KEY: Record<string, Omit<KeyInfo, 'kind'>> = {
   'War Room': { label: 'quest pay', icon: '🪙', unit: '% more' }, // D-1019: its Effectiveness raises the reward budget
   Inn: { label: 'recruit ★', icon: '⭐', unit: 'on average' },
-  Reliquary: { label: 'relic ★', icon: '⭐', unit: 'on average' }, // D-1179: its relic ticket's mean star
+  Reliquary: { label: 'relic mods', icon: '🏺', unit: '% stronger' }, // D-1236: its Effectiveness multiplies every held relic's mods
   Market: { label: 'goods', icon: '🛒', unit: 'kinds on the stall' }, // D-1138: the stall sells goods only
   'Training Ground': { label: 'XP', icon: '✦', unit: 'a student a week' },
   'Training Pit': { label: 'XP', icon: '✦', unit: 'a captive a week' },
@@ -103,7 +103,7 @@ function serviceValue(s: GameState, name: string): number {
     case 'War Room': return Math.round(buildingEff(p, 'War Room') * 100);
     case 'Inn': return r1(meanTicketStar('recruit', ticketIr(p, 'Inn'))); // D-1099 point 5: the ticket's mean star at its Effectiveness
     case 'Captive Market': return r1(meanTicketStar('captive', ticketIr(p, 'Captive Market')));
-    case RELIQUARY: return r1(meanTicketStar('relic', reliquaryIr(p))); // D-1179: its relic ticket's mean star; D-1103 point 754: its work at half
+    case RELIQUARY: return Math.round((reliquaryE(p) - 1) * 100); // D-1236: staffless; its Effectiveness (1 + a tier step's) on every held relic's mods
     case 'Market': return stallFamilies(p).filter(f => f.open).reduce((a, f) => a + f.goods.length, 0); // D-1138: the goods kinds the stall sells
     case 'Training Ground': {
       const away = new Set(awayNow(s)), ts = trainersOf(s).filter(m => !away.has(m.id));
@@ -387,11 +387,6 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
           : at === 0 ? `tick genders, and a race once its faction sends its search blueprint: a ${noun} leans to one ${timesText('likely')}, on its own ${noun}s or every ${noun} Unknown; free, no Prestige`
           : `the Kin leans can be ${KIN_STRENGTHS.slice(0, at + 1).map(([, k]) => `${Math.round(P.tickets.strength[k] * 100)}%`).join(' or ')}; no Prestige`;
         return { effect: e('special', 'building', 0, ''), line };
-      }
-      // D-1179: the Reliquary's Type and Skill notices, a free Likely lean on its own relic Unknowns
-      if (name === RELIQUARY && (n.id === TYPE_NOTICE || n.id === SKILL_NOTICE)) {
-        const odds = timesText(P.relic.noticeStrength);
-        return { effect: e('special', 'building', 0, ''), line: n.id === TYPE_NOTICE ? `name one of the crafting skill's Types: each relic it brings leans to that Type's pieces ${odds}, free` : `name a skill: each relic it brings has it as its Skill quality ${odds}, free` };
       }
       // D-1103 point 959: the own comforts node lets each merc draw its own picks of that tier
       if (/^special:own\d$/.test(n.id)) return { effect: e('special', 'building', 0, ''), line: `each merc may draw its own tier-${n.tier} Quarters picks (on its card) beside the Dormitory's tier-${n.tier} goods, while the stock holds them. ⚠ Very hard to satisfy: each merc's picks are random, so they want different goods and most go without unless you stock many kinds` };

@@ -4,12 +4,6 @@ Open designer feedback from the current v5 playtest. Keep this list curated as m
 
 ## Open
 
-### BT-025 — The relic share assumes a typical relic, not the ideal one (D-1103 point 987)
-
-The designer: "so for example the \"ideal\" relic for worker is their skill, the building slot, and the correct attribute, which is very rare. pls add note that balancer, whend esigning the fraction of effectivenss from relic in the core table, should NOT assume optimoal relic, because likely wont have. so i think the core balancing table have to decrease the fraction, iirc right now is 5, 25, 45? probably change to 5, 15, 30. a fully optimal relic is like 80% or something? have to be mathed later."
-
-Settled by D-1237 (points 990, 992): R72's relic share (today 5 / 20 / 45% at Lv 11 / 16 / 21, also R93's combat factor) becomes 5 / 15 / 30%, an average over every merc (the designer: "its \"5\" is because it AVERAGES, and initially starting out you likely wont have many relics and most mercs are relicless"), read from D-1237's mods: the held skill mod, best of 3 fitting relics from hard quests, comes to 17 / 20 / 26 (E-0449 sim/map.mjs); the ideal relic about 130. Derive the mods' sizes, rarities and Value gates so the typical relic meets the share; the other sources of R17's split take up the difference only by a derivation, never a patch.
-
 ### BT-024 — The Dormitory's three Own comforts buys (D-1103 point 959)
 
 The designer: "i think should ask player to buy since otherwise its a surprise", "yes do that". The mercs' own Quarters picks (tiers 2-4) now open with a Dormitory buy a tier, Own / Fine own / Lavish own comforts, priced as the servings node of the tier (gold and goods, no Prestige; 125 / 487 / 3641 g today). Three more buys in the Dormitory's tree: put them on the paper's upgrade count, and check the extras' draw against the tier's Quarters budget once a merc's picks are bought (the designer: "its VERY hard to satisfy that need ... because its random").

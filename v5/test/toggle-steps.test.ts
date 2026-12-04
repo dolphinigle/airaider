@@ -56,19 +56,19 @@ describe('tier steps: +10% each, T2 to T4, each bought in the tier before (D-107
 });
 
 describe('a toggle\'s steps (D-1023) and its draw on the base work (D-1024)', () => {
-  it('a step is a tier: net 25 / 35 / 45% (D-1103 point 711: unchanged by D-1179), shown at twice that; a toggle starts at its own tier\'s step', () => {
+  it('a step is a tier: net 25 / 37.5 / 50% (D-1238; was 25 / 35 / 45), shown at twice that; a toggle starts at its own tier\'s step', () => {
     expect([2, 3, 4].map(toggleNet)).toEqual(P.base.toggleNet);
-    expect(P.base.toggleNet.map(x => Math.round(x * 1000) / 10)).toEqual([25, 35, 45]); // D-1103 point 711
-    expect([2, 3, 4].map(t => Math.round(toggleShown(t) * 100))).toEqual([50, 70, 90]);
+    expect(P.base.toggleNet.map(x => Math.round(x * 1000) / 10)).toEqual([25, 37.5, 50]); // D-1103 point 711; D-1238: the relics' cut moved into the toggles
+    expect([2, 3, 4].map(t => Math.round(toggleShown(t) * 100))).toEqual([50, 75, 100]);
     expect(toggleText({ consumes: ['water'] }, 2)).toBe('+50% effectiveness, costs water worth 25% of its work before effectiveness'); // D-1103 point 711
     const s = rich();
     buy(s, 'Farm', 't2', 't3', 't4', 'toggle:Fertilizing', 'toggle:Straw Hats', 'toggle:Steel Ploughs');
     const b = s.base.buildings.Farm!, act = activeNodes(s, b), node = (id: string) => treeOf('Farm').find(n => n.id === id)!;
     expect(toggleCap(act)).toBe(0);
     expect(['toggle:Fertilizing', 'toggle:Straw Hats', 'toggle:Steel Ploughs'].map(id => toggleLevel(b, node(id), act))).toEqual([2, 3, 4]);
-    // each running at its own tier's step: 50 + 70 + 90 shown (D-1103 point 711), on top of the three steps
+    // each running at its own tier's step: 50 + 75 + 100 shown (D-1238) (D-1103 point 711), on top of the three steps
     for (const g of ['fertilizer', 'hats', 'steel tools']) s.stock[g] = 1e4; // D-1136: the Farm's toggles are the page's (Fertilizing, Straw Hats, Steel Ploughs)
-    expect(E(s, 'Farm')).toBeCloseTo(1 + 0.3 + 0.5 + 0.7 + 0.9);
+    expect(E(s, 'Farm')).toBeCloseTo(1 + 0.3 + 0.5 + 0.75 + 1);
   });
   it('the supplies upgrade of a tier unlocks that step on every switched-on good of the building; − and + move a step; past the cap is refused', () => {
     const s = rich();
@@ -114,7 +114,7 @@ describe('a toggle\'s steps (D-1023) and its draw on the base work (D-1024)', ()
     buy(s, 'Farm', 't3', 't4');
     expect(E(s, 'Farm')).toBeCloseTo(1 + 0.3 + 2 * P.base.toggleNet[0]!);
     expect(week(s).base.flows.fertilizer!.drawn).toBeCloseTo((P.base.toggleNet[0]! * W) / goodValue('fertilizer'));
-    // the next step draws 40% of W and shows +80% (D-1179: was 35 / 70)
+    // the next step draws 37.5% of W and shows +75% (D-1238: was 35 / 70)
     buy(s, 'Farm', TOGGLE_LIFT(3));
     run(s, { t: 'toggleLevel', building: 'Farm', toggle: 'toggle:Fertilizing', level: 3 });
     expect(week(s).base.flows.fertilizer!.drawn).toBeCloseTo((P.base.toggleNet[1]! * W) / goodValue('fertilizer'));

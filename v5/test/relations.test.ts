@@ -170,11 +170,12 @@ describe('D-1123 kin: a fixed 8% on a hire or a captive, one family tree', () =>
     expect(hits).toEqual([
       // D-1185: the same five units roll kin; their dealt names and genders moved (seed 7's board draws no Resist star)
       // D-1179: two anchor on Sela Thorne, now of the founder's race (newMerc draws no room wants); D-1136: newGame no longer draws the starting buildings' slot Types from s.rng
-      'h23 Ulrika Flintshank: grandmother of Garlak Flintshank / grandson of Ulrika Flintshank',
-      'h35 Oldriska Coalripper: sister of Bruzzog Coalripper / brother of Oldriska Coalripper',
-      'h37 Marjana Flintshank: sister of Garlak Flintshank / brother of Marjana Flintshank',
-      'h44 Nella Flintshank: aunt of Garlak Flintshank / nephew of Nella Flintshank',
-      'h56 Noomi Coalripper: cousin of Bruzzog Coalripper / cousin of Noomi Coalripper', // D-1186: the same five, the engine's names (the test sets each newcomer's race and strand to the founder's after its name was dealt)
+      // D-1237: the same five; their names moved and all five anchor on Garlak Flintshank (newMerc deals no wanted Type)
+      'h23 Weny Flintshank: grandmother of Garlak Flintshank / grandson of Weny Flintshank',
+      'h35 Mililani Flintshank: sister of Garlak Flintshank / brother of Mililani Flintshank',
+      'h37 Lokelani Flintshank: sister of Garlak Flintshank / brother of Lokelani Flintshank',
+      'h44 Poniyem Flintshank: aunt of Garlak Flintshank / nephew of Poniyem Flintshank',
+      'h56 Pupin Flintshank: cousin of Garlak Flintshank / cousin of Pupin Flintshank', // D-1186: the same five, the engine's names (the test sets each newcomer's race and strand to the founder's after its name was dealt)
     ]);
   });
 
@@ -206,13 +207,13 @@ describe('D-1123 kin: a fixed 8% on a hire or a captive, one family tree', () =>
     t.roster.pens.push(c);
     relationsStep(s, t, [{ t: 'hire', unit: 'h37', text: '' }, { t: 'keep', unit: 'h56', text: '' }]);
     expect(t.relations!.notices.map(n => `${n.kind} ${n.star} ${n.class}: ${n.text}`)).toEqual([
-      'kinFound 2 notice: Marjana Flintshank turned out to be kin of Garlak Flintshank (sister).', // D-1186: the engine's names // D-1185: the dealt names moved (no Resist star drawn); D-1179, D-1136 before it
-      'kinChains 3 news: Heilrat Flintshank was taken captive, kin of Marjana Flintshank (cousin).', // the anchor drawn from the mercs of its race, the new sister among them
+      'kinFound 2 notice: Lokelani Flintshank turned out to be kin of Garlak Flintshank (sister).', // D-1237: the names moved (no wanted Type drawn); D-1186: the engine's names // D-1185: the dealt names moved (no Resist star drawn); D-1179, D-1136 before it
+      'kinChains 3 news: Oska Flintshank was taken captive, kin of Lokelani Flintshank (cousin).', // the anchor drawn from the mercs of its race, the new sister among them
     ]);
     expect(t.chronicle!.slice(-2).map(e => memoryText(t, e))).toEqual(t.relations!.notices.map(n => n.text));
     relationsWeek(t, [], []);
     expect(t.roster.mercs[0]!.moodlets).toEqual([{ kind: 'kinChains', points: -5, week: 1, weeks: 0 }]);
-    expect(nextStatus(fixedOpinion(t, t.roster.mercs[0]!, u), 0)).toBe(0); // D-1185: now a sister, still no tie (the dealt traits moved); D-1179: a brother at +20 kin less his manner traits (was a sister, a Friend)
+    expect(nextStatus(fixedOpinion(t, t.roster.mercs[0]!, u), 0)).toBe(1); // D-1237: the dealt traits moved again: a sister and a tie; D-1185: now a sister, still no tie (the dealt traits moved); D-1179: a brother at +20 kin less his manner traits (was a sister, a Friend)
   });
 });
 

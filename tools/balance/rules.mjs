@@ -68,11 +68,11 @@ export function checkRules(D, C, ops) {
   for (const [L, e] of Object.entries(EF)) if (!near(EFF(+L), e)) bad('R16', `Lv ${L}: target Effectiveness ${EFF(+L)}, the designer's ${e}`, 'EFF');
   T.TIER_PEAK.forEach((L, i) => { const want = D.eff.tierStep * Math.min(i + 1, 3); if (!near(lerp(T.STEPS, L), want)) bad('R17', `Lv ${L}: tier steps ${lerp(T.STEPS, L)}, the steps bought by the peak give ${want}`, 'STEPS'); });
   // the designer's split (D-1103 point 711: the relics' share is the unit's relic, which carries it whole; the toggles unchanged)
-  const SRC = { 11: [0.2, 0.25, 0.05, 0], 16: [0.3, 0.7, 0.2, 0], 21: [0.3, 1.35, 0.45, 0.4] };
+  const SRC = { 11: [0.2, 0.25, 0.05, 0], 16: [0.3, 0.75, 0.15, 0], 21: [0.3, 1.5, 0.3, 0.4] }; // D-1238: the relics 5 / 15 / 30 (D-1237), the toggles take the cut
   for (const [L, v] of Object.entries(SRC)) if ([T.STEPS, T.TOGGLES, T.RELICS, T.GOLD_LEVELS].some((x, i) => !near(lerp(x, +L), v[i], 1e-9))) bad('R17', `Lv ${L}: the split is not the designer's ${v.join(' / ')}`, 'STEPS, TOGGLES, RELICS, GOLD_LEVELS');
-  for (const L of [11, 16, 21]) if (!near(lerp(T.RELICS, L) + (lerp(T.TOGGLES, L) - lerp({ 1: 0, 6: 0, 11: 0.25, 16: 0.7, 21: 1.35 }, L)), lerp(T.RELIC_SHARE, L), 1e-9)) bad('R72', `Lv ${L}: the unit's relic does not carry the designer's relic share`, 'RELICS, TOGGLES, RELIC_SHARE');
+  for (const L of [11, 16, 21]) if (!near(lerp(T.RELICS, L), lerp(T.RELIC_SHARE, L), 1e-9)) bad('R72', `Lv ${L}: the held relic does not carry the relics' share (D-1237)`, 'RELICS, RELIC_SHARE');
   // R18: toggles
-  if (!eqJ(T.TOGGLE_NET, [0.25, 0.35, 0.45]) || T.TOGGLE_SHOWN !== 2) bad('R18', 'a toggle step is not net 25 / 35 / 45%, shown twice', 'TOGGLE_NET, TOGGLE_SHOWN');
+  if (!eqJ(T.TOGGLE_NET, [0.25, 0.375, 0.5]) || T.TOGGLE_SHOWN !== 2) bad('R18', 'a toggle step is not net 25 / 37.5 / 50%, shown twice (D-1238)', 'TOGGLE_NET, TOGGLE_SHOWN');
   // R19 (D-1103 point 591, the designer: "it is okay forlower tier goods to fill higher tier ones"; the DEFAULT toggles ruled, point 596):
   // a toggle draws a good of its own tier or lower
   for (const t of D.eff.toggles) if (t.goodTier != null && t.goodTier > t.tier) bad('R19', `${t.building}'s ${t.name} (T${t.tier}) draws ${t.good}, a tier-${t.goodTier} good`, 'the toggle\'s good');

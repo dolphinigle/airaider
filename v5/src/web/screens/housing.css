@@ -23,16 +23,10 @@
 /* the socket takes the tile's top-left corner: the face's top-right holds the ⤒ badge (kit .k-corner), its bottom-left the Lv */
 .hs-relic { position: absolute; left: var(--s1); top: var(--s1); z-index: 1; }
 .hs-relic .k-slot.sm { --pcs: var(--pic-xs); }
-/* a placed relic keeps the xs size: the Type icon over tiny stars, the fit as a corner badge (✓, else the 🎯 score; the full fit is
-   in the socket's tip), the × to the socket's right inside the tile */
+/* a placed relic keeps the xs size: its picture in its rarity ring over tiny stars (D-1237: the mods are in the socket's tip) */
 .hs-relic .rs-in { width: var(--pic-xs); height: var(--pic-xs); gap: 1px; border-width: 1px; overflow: visible; }
-.hs-relic .rs-ic { font-size: var(--i-sm); }
+.hs-relic .rs-in .rr.sm { width: 24px; height: 24px; border-width: 2px; }
 .hs-relic .rs-in .sr { --sz: 6px; }
-.hs-relic .rs-fitbox { position: absolute; right: -6px; bottom: -6px; pointer-events: none; }
-.hs-relic .rs-fit, .hs-relic .rs-score > span, .hs-relic .rs-fitbox:has(.rs-ok) .rs-score { display: none; }
-.hs-relic .rs-score { padding: 0 3px; border-radius: var(--r-pill); background: var(--card); border: 1px solid var(--edge); font-size: var(--t-xs); line-height: 14px; }
-.hs-relic .rs-ok { width: 16px; height: 16px; font-size: var(--t-xs); }
-.hs-relic .rsock .rs-x { top: 4px; left: calc(var(--pic-xs) + 8px); }
 .hs-add { align-content: center; gap: var(--s2); background: var(--panel); border-style: dashed; box-shadow: none; }
 .hs-plus { font: 700 var(--t-lg) var(--display); color: var(--gold); }
 .hs-add .k-cost { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s1); }

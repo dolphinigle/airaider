@@ -11,10 +11,11 @@
 
 import { useMemo, useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
-import { P, TYPE_GLYPH, buyWhy, choices, isHalt, marketClosed, marketMult, projectDims, holderOf, stallCost, stallFamilies, stallUnit, stockView, ticketNo, unitStar, takeOffPreview, starColor } from '../../engine/index';
+import { P, buyWhy, choices, isHalt, marketClosed, marketMult, projectDims, holderOf, stallCost, stallFamilies, stallUnit, stockView, ticketNo, unitStar, takeOffPreview, starColor } from '../../engine/index';
 import { KIND_ICON, buildingImg, cap } from '../look';
 import { GoodIcon } from '../GoodIcon';
-import { TypeIcon } from '../TypeIcon';
+import { RelicArt } from '../RelicBits';
+import { modsLine } from '../../engine/roster/relics';
 import { ChoiceBtn } from '../ui';
 import { IconKey, StarRow, TicketStar, starNum } from '../icons';
 import { Badge, Chip, Panel, Popover, PortraitCard, ScreenHead, Tabs, num, tip, type TipLines } from '../kit';
@@ -198,8 +199,8 @@ function BagItem({ s, c, send }: { s: GameState; c: Choice; send: Send }) {
     const r = ro.relics.find(x => x.id === cmd.id);
     if (r) {
       placed = r.holder ? `held by ${holderOf(s, r)?.name ?? '?'}` : undefined; // D-1179: a held relic comes off its unit
-      lines = [r.name, `${TYPE_GLYPH[r.type] ?? ''} ${r.type}`, `Value ${r.value} gold · star ${starNum(r.star)}`, placed];
-      pic = <><span className="mk-ipic"><TypeIcon type={r.type} className="st-picic" />
+      lines = [r.name, `star ${starNum(r.star)} · Value ${r.value} gold`, modsLine(r), placed];
+      pic = <><span className="mk-ipic"><RelicArt r={r} className="sm" />
         {placed && <span className="mk-ipin"><Badge kind="pin" tip={['Held', placed]} /></span>}</span><StarRow n={r.star} size="xs" tip={false} /></>;
     }
   } else if (cmd.kind === 'thrall' || cmd.kind === 'captive') {

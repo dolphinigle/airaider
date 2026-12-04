@@ -5,12 +5,12 @@
 
 import { P } from '../params';
 import { needsMult } from '../difficulty'; // FT-036 (D-1103 point 971)
-import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, GENDERS, RACES, raceLabel, JOBS, NEEDS, RELIC_SKILLS, RELIC_TYPES, RESEARCH, RESEARCH_NODES, parentsMet, type RelicType } from '../data';
-import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Wp } from '../types';
+import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, GENDERS, RACES, raceLabel, JOBS, NEEDS, RESEARCH, RESEARCH_NODES, parentsMet, type SkillName } from '../data';
+import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Relic, Wp } from '../types';
 import { seedRng } from '../rng';
-import { INN_SEEK_NODE, KIN_BUILDINGS, injuryLabel, worstInjury, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, PIT, effLevel, effLevelText, minStar, timesText, marketPrice, materialOpen, relicForLine, relicFor, relicsFor, reliquaryMaterial, skillNoticeOpen, typeNoticeOpen, sellables, valueText, craftSkill, craftTypes, craftOptions, subtypesText } from '../roster';
+import { INN_SEEK_NODE, KIN_BUILDINGS, injuryLabel, worstInjury, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, PIT, effLevel, effLevelText, minStar, timesText, marketPrice, relicForLine, relicFor, relicsFor, sellables, valueText, huntHit, huntPossible, modsLine, orbBlock, relicLine, reliquaryE } from '../roster';
 import { allUnits, err, findUnit, hash, hashPick, idNum, info, round1, tally } from '../util';
-import { themeRequest } from '../text';
+import { starText, themeRequest } from '../text';
 import { needFree } from '../events/read';
 import { awayIds, loanedOut } from '../contracts/read';
 import {
@@ -18,6 +18,7 @@ import {
   workJob, workerMods, workerW,
 } from './rules';
 import { bark } from '../quest/dialogue';
+import { huntOrbs, isOrb, itemKey, itemName } from '../inventory';
 import { AUTO_NODE, BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, bedWord, isHousing, isPrestigeBuilding, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, lessonsFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, accessView, goodAccess, holdNobody, setGoodAccess, goodLevel, hasAccess, healFeeText, levelCap, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
@@ -525,22 +526,6 @@ function buildingChoices(s: GameState, b: BuildingState): Choice[] {
     if (b.seek) out.push({ id: 'skx', label: `Stop looking for ${b.seek}`, group: 'seek', cmd: { t: 'innSeek', skill: null, ...on } });
     ALL_SKILLS.forEach((k, i) => { if (k !== b.seek) out.push({ id: `sk${i + 1}`, label: `Look for ${k} ${noun}s (a ${noun} has ${k} ${odds}, free)`, group: 'seek', cmd: { t: 'innSeek', skill: k, ...on } }); });
   }
-  // D-1179: the Reliquary's Type notice (tn<n>, by RELIC_TYPES; tnx off) and Skill notice (sn<n>, by RELIC_SKILLS; snx off), once bought.
-  // D-1182 (D-1103 point 724, the designer: "(i.e., betwen literature or art)"): the Type notice names one of the Types the crafting
-  // skill's subtypes cover, and only when they cover two or more (a one-Type skill has nothing to pick)
-  if (b.name === RELIQUARY) {
-    const odds = timesText(P.relic.noticeStrength);
-    if (typeNoticeOpen(s)) {
-      const k = craftSkill(s), ts = k ? craftTypes(k) : [];
-      if (b.seekType) out.push({ id: 'tnx', label: `Stop looking for ${b.seekType}`, group: 'seek', cmd: { t: 'relicNotice', notice: 'type', value: null } });
-      if (k && ts.length > 1) RELIC_TYPES.forEach((t, i) => { if (t !== b.seekType && ts.includes(t)) out.push({ id: `tn${i + 1}`, label: `Look for ${t} relics (a relic it brings is ${subtypesText(craftOptions(k, t))} ${odds}, free)`, group: 'seek', cmd: { t: 'relicNotice', notice: 'type', value: t } }); });
-    }
-    if (skillNoticeOpen(s)) {
-      if (b.seek) out.push({ id: 'snx', label: `Stop looking for ${b.seek}`, group: 'seek', cmd: { t: 'relicNotice', notice: 'skill', value: null } });
-      RELIC_SKILLS.forEach((k, i) => { if (k !== b.seek) out.push({ id: `sn${i + 1}`, label: `Look for ${k} relics (a relic it brings has the ${k} Skill quality ${odds}, free)`, group: 'seek', cmd: { t: 'relicNotice', notice: 'skill', value: k } }); });
-    }
-    out.push(...materialChoices(s));
-  }
   // D-1068: the Kin notice, once bought: tick or untick each race (rc<n>, by RACES) and gender (gd<n>, by GENDERS); its scope (ksa: every
   // Unknown of its kind, kso: its own only); with the Sharp and Exact notices its strength (kst<n>, n its place in kinStrengths)
   if (kinOpen(s, b.name)) {
@@ -583,32 +568,19 @@ const dimText = (d: { label: string; eff: number }[]): string => (d.length ? ` (
  * number>: the menu reopens on it, its stock sorted by the effect each relic would give it), take a held relic off (rtk<relic's
  * number>), sell a relic (rsl<relic's number>, the Market's price; a held one comes off) and reveal a relic Unknown (rid<ticket's number>).
  * With a unit picked: give it each relic it does not hold (rgv<relic's number>: from the stock, or moved off another unit; its own goes
- * back to the stock), best first, and take its own off. A relic given works from next week (D-1103 point 701). Ids stay stable as the
- * lists change (E-0039 playtest r4).
+ * back to the stock), best first, and take its own off. A relic given works from next week (D-1103 point 701). D-1237: pick a relic
+ * (rpr<relic's number>) for its orb uses and hunts (relicOrbChoices). Ids stay stable as the lists change (E-0039 playtest r4).
  */
-/**
- * D-1181 (D-1103 point 717): the Reliquary's material slot, from its tier 2: put a stock relic in it (rmt<n>, by the relic's number; a held
- * one is taken off first) or empty it (rmtx). Its value goes into the next crafted relic at End week, and it is gone. The Reliquary's
- * card and the Relic menu list them both.
- */
-export function materialChoices(s: GameState): Choice[] {
-  const b = s.base.buildings[RELIQUARY];
-  if (!b || !materialOpen(s)) return [];
-  const cur = reliquaryMaterial(s), out: Choice[] = [];
-  if (cur) out.push({ id: 'rmtx', label: `Take ${cur.name} out of the material slot (it stays in the stock)`, group: 'relic', cmd: { t: 'relicMaterial', relic: null } });
-  for (const r of s.roster.relics.filter(x => !x.holder && x.id !== cur?.id)) {
-    out.push({ id: `rmt${idNum(r.id)}`, label: `Sacrifice ${r.name} ${r.star}★ as the material (${valueText(r)}: the next crafted relic takes it; it is gone at End week if the Artisan works)`, group: 'relic', cmd: { t: 'relicMaterial', relic: r.id } });
-  }
-  return out;
-}
-
 export function relicChoices(s: GameState): Choice[] {
   if (!relicMenuOpen(s)) return [];
-  const out: Choice[] = [], unit = s.screen.name === 'relics' && s.screen.id ? relicHolders(s).find(u => u.id === s.screen.id) : undefined;
+  const id = s.screen.name === 'relics' ? s.screen.id : undefined;
+  const out: Choice[] = [], unit = id ? relicHolders(s).find(u => u.id === id) : undefined, picked = id ? s.roster.relics.find(r => r.id === id) : undefined;
   const takeOff = (relic: string, name: string, who: string): Choice => {
     const p = takeOffPreview(s, relic);
     return { id: `rtk${idNum(relic)}`, label: `Take ${name} off ${who} (back to the stock; it stops at once)${dimText(p.dims)}`, group: 'relic', cmd: { t: 'takeRelic', relic }, preview: p };
   };
+  const pickRelic = (r: { id: string; name: string }): Choice => ({ id: `rpr${idNum(r.id)}`, label: `Pick ${r.name} (orbs, hunt)`, group: 'open', cmd: { t: 'open', screen: 'relics', id: r.id } });
+  if (picked) return [...relicOrbChoices(s, picked), { id: 'rpux', label: 'Back to every unit', group: 'open', cmd: { t: 'open', screen: 'relics' } }];
   if (unit) {
     for (const f of relicsFor(s, unit)) {
       const p = projectDims(withHolder(s, f.relic.id, unit.id), 0), own = relicOf(s, unit.id);
@@ -616,22 +588,43 @@ export function relicChoices(s: GameState): Choice[] {
       out.push({ id: `rgv${idNum(f.relic.id)}`, label: `Give ${unit.name} ${relicForLine(f)}${from}${swap}; works from week ${s.week + 1}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'giveRelic', relic: f.relic.id, unit: unit.id }, preview: { ...p, gain: f.power } });
     }
     const own = relicOf(s, unit.id);
-    if (own) out.push(takeOff(own.id, own.name, unit.name));
+    if (own) out.push(takeOff(own.id, own.name, unit.name), pickRelic(own));
     out.push({ id: 'rpux', label: 'Back to every unit', group: 'open', cmd: { t: 'open', screen: 'relics' } });
     return out;
   }
   for (const u of relicHolders(s)) {
     const own = relicOf(s, u.id);
-    out.push({ id: `rpu${idNum(u.id)}`, label: `Pick ${u.name} (${u.thrall ? 'thrall' : 'merc'}, wants ${u.relicType}; ${own ? `holds ${own.name}` : 'holds no relic'})`, group: 'open', cmd: { t: 'open', screen: 'relics', id: u.id } });
+    out.push({ id: `rpu${idNum(u.id)}`, label: `Pick ${u.name} (${u.thrall ? 'thrall' : 'merc'}; ${own ? `holds ${own.name}` : 'holds no relic'})`, group: 'open', cmd: { t: 'open', screen: 'relics', id: u.id } });
     if (own) out.push(takeOff(own.id, own.name, u.name));
   }
+  for (const r of s.roster.relics) out.push(pickRelic(r));
   const price = new Map(sellables(s).filter(x => x.kind === 'relic').map(x => [x.id, x.price]));
-  for (const r of s.roster.relics) out.push({ id: `rsl${idNum(r.id)}`, label: `Sell ${r.name} ${r.star}★ for ${price.get(r.id) ?? marketPrice(r)} gold${r.holder ? ` (held by ${holderOf(s, r)?.name ?? '?'}: it comes off)` : ''}`, group: 'relic', cmd: { t: 'sell', kind: 'relic', id: r.id }, preview: { gold: price.get(r.id) ?? marketPrice(r) } });
+  for (const r of s.roster.relics) out.push({ id: `rsl${idNum(r.id)}`, label: `Sell ${r.name} ${relicLine(r)} for ${price.get(r.id) ?? marketPrice(r)} gold${r.holder ? ` (held by ${holderOf(s, r)?.name ?? '?'}: it comes off)` : ''}`, group: 'relic', cmd: { t: 'sell', kind: 'relic', id: r.id }, preview: { gold: price.get(r.id) ?? marketPrice(r) } });
   for (const t of s.roster.tickets.filter(x => x.kind === 'relic')) out.push({ id: `rid${idNum(t.id)}`, label: `Reveal ${t.text}`, group: 'relic', cmd: { t: 'reveal', ticket: t.id } });
-  // D-1103 point 733: the material slot is picked on the Reliquary only (base choices), not here
   return out;
 }
 
+/**
+ * D-1237 (text-UI parity with the GUI's orb bench): a picked relic's orb uses and hunts, while planning. Each held reroll or exalt stack
+ * that can work on it (ro<k>, k its place in the stacks: a `useItem` with the relic), and the Reliquary's hunt (rh<n>, n the skill's place
+ * in ALL_SKILLS) for each skill its holder holds (a loose relic: every skill), at the relic's own star, where the mod can land.
+ */
+export function relicOrbChoices(s: GameState, r: Relic): Choice[] {
+  if (s.phase !== 'plan') return [];
+  const out: Choice[] = [], stacks = s.inv?.stacks ?? [];
+  stacks.forEach((k, i) => {
+    if (k.n <= 0 || !isOrb(k) || orbBlock(k.kind, k.star ?? 1, r)) return;
+    out.push({ id: `ro${i + 1}`, label: `Use ${itemName(k)} on ${r.name} (×${k.n} held): ${k.kind === 'reroll' ? 'every mod rerolls' : 'a mod fills an empty slot'} · now ${modsLine(r, reliquaryE(s))}`, group: 'use', cmd: { t: 'useItem', key: itemKey(k), relic: r.id } });
+  });
+  const holder = holderOf(s, r), star = Math.floor(r.star * 2) / 2, held = huntOrbs(s, r).reduce((a, k) => a + k.n, 0);
+  const skills = holder ? ALL_SKILLS.filter(k => holder.skills[k]) : ALL_SKILLS;
+  if (held) skills.forEach(k => {
+    const mod = `skill:${k}`;
+    if (!huntPossible(r, mod, star) || huntHit(r, mod, star)) return;
+    out.push({ id: `rh${ALL_SKILLS.indexOf(k as SkillName) + 1}`, label: `Hunt ${k} ≥${starText(star)} (${held} reroll orb${held === 1 ? '' : 's'} held)`, group: 'use', cmd: { t: 'hunt', relic: r.id, mod, star } });
+  });
+  return out;
+}
 
 /** D-0931: what a good draws and gives at a spending level, for both UIs: "0.03 fish a merc-week for 3 points". */
 export const levelText = (need: string, good: string, level: number, s?: Pick<GameState, 'difficulty'>): string => {
@@ -990,12 +983,9 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (r.holder === u.id) return err(ev, `${u.name} already holds ${r.name}.`);
       const cur = relicOf(s, u.id), was = holderOf(s, r);
       if (cur) { cur.holder = null; delete cur.given; }
-      const rq = s.base.buildings[RELIQUARY];
-      if (rq?.material === r.id) delete rq.material; // D-1181: a relic given leaves the material slot
       if (!r.holder) tally(s, 'place'); // moving a held relic is not progress (D-0292: no reward for rotating)
       r.holder = u.id; r.given = s.week;
-      const fit = r.type === u.relicType ? '' : ` Wrong Type (${u.name} wants ${u.relicType}): half effect.`;
-      info(ev, `${u.name} holds ${r.name}${was ? ` (from ${was.name})` : ''}${cur ? `; ${cur.name} goes back to the stock` : ''}. It works from week ${s.week + 1}.${fit}`);
+      info(ev, `${u.name} holds ${r.name}${was ? ` (from ${was.name})` : ''}${cur ? `; ${cur.name} goes back to the stock` : ''}. It works from week ${s.week + 1}.`);
       return u.thrall ? undefined : bark(s, u, 'gift', ev); // D-0626: given a relic
     }
     case 'takeRelic': {
@@ -1003,28 +993,6 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (!r?.holder) return err(ev, 'Nobody holds that relic.');
       r.holder = null; delete r.given;
       return info(ev, `${r.name} taken off${u ? ` ${u.name}` : ''}, back to the stock.`);
-    }
-    case 'relicNotice': { // D-1179: the Reliquary's Type and Skill notices
-      const b = s.base.buildings[RELIQUARY], open = cmd.notice === 'type' ? typeNoticeOpen(s) : skillNoticeOpen(s);
-      if (!b || !open) return err(ev, `The ${RELIQUARY} has no ${cmd.notice === 'type' ? 'Type' : 'Skill'} notice.`);
-      const list: readonly string[] = cmd.notice === 'type' ? RELIC_TYPES : RELIC_SKILLS;
-      if (cmd.value !== null && !list.includes(cmd.value)) return err(ev, `No ${cmd.notice === 'type' ? 'Type' : 'Skill quality'} ${cmd.value}.`);
-      const k = craftSkill(s); // D-1182 (point 724): the Type notice names one of the crafting skill's Types
-      if (cmd.notice === 'type' && cmd.value !== null && (!k || !craftTypes(k).includes(cmd.value as RelicType))) return err(ev, k ? `${k} crafts no ${cmd.value} (it leans ${subtypesText(craftOptions(k, null))}).` : `No crafter this week: staff the Artisan to name one of its skill's Types.`);
-      if (cmd.notice === 'type') { if (cmd.value) b.seekType = cmd.value as RelicType; else delete b.seekType; }
-      else if (cmd.value) b.seek = cmd.value; else delete b.seek;
-      const odds = timesText(P.relic.noticeStrength);
-      return info(ev, cmd.value ? `${RELIQUARY}: looking for ${cmd.value} relics (${odds}).` : `${RELIQUARY}: the ${cmd.notice === 'type' ? 'Type' : 'Skill'} notice names nothing.`);
-    }
-    case 'relicMaterial': { // D-1181 (D-1103 point 717): the material slot, from the Reliquary's tier 2
-      const b = s.base.buildings[RELIQUARY];
-      if (!b || !materialOpen(s)) return err(ev, `The ${RELIQUARY}'s material slot opens at its tier ${P.relic.materialTier}.`);
-      if (cmd.relic === null) { delete b.material; return info(ev, `${RELIQUARY}: the material slot is empty.`); }
-      const r = s.roster.relics.find(x => x.id === cmd.relic);
-      if (!r) return err(ev, 'No such relic.');
-      if (r.holder) return err(ev, `${holderOf(s, r)?.name ?? 'A unit'} holds ${r.name}: take it off first.`);
-      b.material = r.id;
-      return info(ev, `${RELIQUARY}: ${r.name} is the material (${valueText(r)}). At End week, if the Artisan works, the crafted relic takes its value and ${r.name} is gone.`);
     }
     case 'theme': {
       // D-0303, D-0308: only the Job's title, flavor and wanted traits change (the AI fills them, stage 6);

@@ -10,12 +10,13 @@ import { useEffect, useState } from 'react';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import { ABILITY_WORDS, ATTRS } from '../../engine/data';
 import {
-  attrTenths, attrsText, bestSkill, freePens, freeRooms, housingFull, joinBlock, manpowerFits, manpowerView, manpowerWarn, nextManpowerText, penCap, pensFull, pullKindName, rareTicket, tenths, ticketFlavor, ticketValue, ticketCarryText,
+  attrTenths, attrsText, bestSkill, freePens, freeRooms, housingFull, joinBlock, manpowerFits, manpowerView, manpowerWarn, nextManpowerText, penCap, pensFull, pullKindName, rareTicket, tenths, ticketFlavor, ticketValue,
   attackOf, fighterView, greetingOf, improvisedText, styleText, ticketFrom, unitStar, wage, metLastWeek, metWeeksLeft, starColor,
 } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, classIcon, byId, findChoice } from '../look';
 import { ChoiceBtn, SpeechBubble, Splash } from '../ui';
-import { Icon, IconKey, LeanChips, StarRow, TicketStar, UnitIcons, starNum } from '../icons';
+import { Icon, IconKey, LeanChips, StarRow, TicketStar, UnitIcons, ValueChip, starNum } from '../icons';
+import { RelicArt } from '../RelicBits';
 import { NamedTraits } from './common';
 import { AbilityNums } from './Merc';
 import { Badge, Chip, Drawer, IconBtn, ScreenHead, tip } from '../kit';
@@ -24,7 +25,6 @@ import { AttrIcon } from '../AttrIcon';
 import type { ScreenProps } from './props';
 import './unknowns.css';
 import { SkillIcon } from '../SkillIcon';
-import { TypeIcon } from '../TypeIcon';
 
 const price = (c?: Choice): string => String(c?.preview?.price ?? '');
 
@@ -37,9 +37,8 @@ function ShelfTicket({ t, no, rv, sell, rare, send }: { t: Ticket; no: number; r
       {rare && <span className="un-rare"><Badge kind="new" tip={['Rare find']} /></span>}
       <span className="un-kind" role="img" aria-label={pullKindName(t.kind)} {...tip(lines)}>{KIND_ICON[t.kind] ?? '❔'}</span>
       <TicketStar kind={t.kind} star={t.star} size="md" />
-      <LeanChips leans={t.leans ?? []} />
+      {t.kind === 'relic' ? t.value != null && <ValueChip value={t.value} /> : <LeanChips leans={t.leans ?? []} />}{/* D-1238: a relic Unknown carries only its star and its Value */}
       <span className="un-from" data-testid="ticket-from">Lv {t.level} · from {ticketFrom(t)}</span>
-      {t.made?.material && <span className="un-carry" data-testid="ticket-carry">♻️ {ticketCarryText(t)}</span>}{/* D-1182: what may carry from the material */}
       <span className="un-tfoot">
         <span data-testid={rv?.id ?? 'open-none'}><ChoiceBtn c={rv} send={send} kind="small go" why="Not now">Open</ChoiceBtn></span>
         {sell && <span className="un-sell" data-testid={sell.id}><IconBtn icon="💰" size="sm" c={sell} send={send} tip={[`Sell for 💰 ${price(sell)}`, 'its floor value']} /></span>}
@@ -120,7 +119,7 @@ function SellRow({ s, c, send }: { s: GameState; c: Choice; send: ScreenProps['s
   const r = ro.relics.find(x => x.id === cmd.id), t = ro.tickets.find(x => x.id === cmd.id);
   const name = m?.name ?? r?.name ?? (t ? pullKindName(t.kind) : c.label);
   const star = m ? unitStar(m) : r?.star ?? t?.star;
-  const icon = m ? (m.thrall ? '⛓' : '🔒') : r ? <TypeIcon type={r.type} /> : t ? KIND_ICON[t.kind] ?? '❔' : '💰';
+  const icon = m ? (m.thrall ? '⛓' : '🔒') : r ? <RelicArt r={r} className="sm" /> : t ? KIND_ICON[t.kind] ?? '❔' : '💰';
   return (
     <div className="un-srow" data-testid={c.id}>
       <span className="un-sic" aria-hidden="true">{icon}</span>

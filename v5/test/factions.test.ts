@@ -78,7 +78,7 @@ describe('the Embassy (D-1103 points 351-355, 364, 379)', () => {
     const r = step(s, { t: 'endWeek' });
     const made = r.state.report!.made[favourKey('woods')] ?? 0, w = r.state.base.wp[EMBASSY]!;
     expect(made).toBeCloseTo(2 * w.tiles!.used * w.eff, 9); // 2 favour a WP on the tile (this worker's 0.93 WP, Effectiveness 1 at tier 1)
-    expect(made).toBeCloseTo(1.8, 7); // D-1179: seed 7's third merc moved with the RNG stream (was 1.8637425)
+    expect(made).toBeCloseTo(2, 7); // D-1237: the RNG stream moved again (no wanted Type), was 1.8; D-1179: seed 7's third merc moved with the RNG stream (was 1.8637425)
     expect(favour(r.state, 'woods')).toBeCloseTo(made, 9); // under 10: no decay
     expect(r.state.report!.net?.[favourKey('woods')]).toBeUndefined(); // not a goods line
   });
@@ -112,8 +112,7 @@ describe('the value lane (points 375, 381-382, 427)', () => {
     const gifts = lines.filter(l => l.includes('sends a gift'));
     expect(gifts).toEqual([
       // D-1136: the seed's draws moved with the goods rework (the goods pool and the faction goods by goodsFrom)
-      'week 8: Elven Woods sends a gift (favour 40): 230 vegetables (Common) + 2 gold.', // D-1103 points 972/977: the goods' values and the loot weights re-derived, so the pulls moved (was 678 gold, then Ranged XP 2★ + 94 gold); D-1212: the RNG stream moved (two fewer body axes), so the pulls moved (was Lore XP 2★ + 69 gold, then 46 pottery + 3 gold); D-1185: the board draws no Resist star, so the pulls moved (was 678 gold, then Ranged XP 2★ + 94 gold); D-1179: the weights refitted moved the pulls (was Lore XP 2★ + 97 gold, then 46 pottery + 3 gold); point 399: its own Skill XP at Uncommon; D-1139: the Skill XP scale fell (3.24), so more of the pull is gold (was 147)
-      'week 16: Elven Woods sends a gift (favour 40): Healing potion 3½★ (Rare) + 219 gold.',
+      'week 8: Elven Woods sends a gift (favour 40): 238 juice (Common) + 3 gold.', // D-1237: the RNG stream moved (no wanted Type, no relic leans), was 230 vegetables + 2 gold, then a Healing potion 3½★ + 219 gold at week 16; D-1103 points 972/977: the goods' values and the loot weights re-derived, so the pulls moved (was 678 gold, then Ranged XP 2★ + 94 gold); D-1212: the RNG stream moved (two fewer body axes), so the pulls moved (was Lore XP 2★ + 69 gold, then 46 pottery + 3 gold); D-1185: the board draws no Resist star, so the pulls moved (was 678 gold, then Ranged XP 2★ + 94 gold); D-1179: the weights refitted moved the pulls (was Lore XP 2★ + 97 gold, then 46 pottery + 3 gold); point 399: its own Skill XP at Uncommon; D-1139: the Skill XP scale fell (3.24), so more of the pull is gold (was 147)
     ]);
     const v = s.factions!.lanes.woods!.value.cur!;
     expect(v.step).toBe(40);
@@ -132,8 +131,8 @@ describe('the free lane (points 383, 399, 428-430)', () => {
     for (let w = 1; w <= 40; w++) lines.push(...week(s, 'woods', 0.8).map(l => `week ${w}: ${l}`)); // favour held at 20
     expect(lines).toEqual([
       'week 12: Elven Woods sends the Elf search blueprint: the Elf search is a free upgrade on the Factions screen; then the Inn\'s and the Captive Market\'s Kin notices can tick Elf.',
-      'week 23: Elven Woods sends a 2½★ elf recruit Unknown (favour 20): it waits on Unknowns.', // 10½ weeks after the blueprint
-      'week 33: Elven Woods sends a 2½★ elf recruit Unknown (favour 20): it waits on Unknowns.', // the ½ week left over carried
+      'week 29: Elven Woods sends a 3★ elf recruit Unknown (favour 20): it waits on Unknowns.', // D-1237: the RNG stream moved; the one-in-4 better half star (3★ in 16½ weeks after the blueprint; was 2½★ at weeks 23 and 33)
+      'week 39: Elven Woods sends a 2½★ elf recruit Unknown (favour 20): it waits on Unknowns.', // 10 weeks on: the ½ week left over carried
     ]);
     const t = s.roster.tickets.at(-1)!;
     expect(t.star).toBe(2.5); // the usual star at 20

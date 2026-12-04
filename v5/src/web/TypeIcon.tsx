@@ -1,5 +1,4 @@
-// The relic Type icon the GUI draws (D-0589, D-1179: a unit wants exactly one Type, "so that we can put an IMAGE there (eg furniture image)
-// thats clearly indicate what it should be"): the Type's transparent PNG (public/img/relics, E-0214), sized to the text around it like
+// The relic Type icon the GUI draws (D-0589; D-1236: a relic's Type and subtype are flavour, its picture): the Type's transparent PNG (public/img/relics, E-0214), sized to the text around it like
 // SkillIcon; no Type (or an unknown one) draws the plain relic picture. The emoji (TYPE_GLYPH, 🏺) while the file is missing. Tooltips
 // and the text UI keep the emoji. Given a `subtype` (a relic itself, E-0417), it draws the subtype's picture first, then the Type's.
 

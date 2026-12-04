@@ -32,5 +32,3 @@ export const outsideValue = (level: number): number => Math.round(easyReward(lev
  */
 export const thingPrice = (x: { star: number; value: number }): number => Math.round(unitTicketValue(x.star) + x.value);
 
-/** relics.md section 4 (D-1096 points 12, 14): Value's small bonus on a relic's effect: x (1 + P.relic.valueBonus a Value star), x1.15 at 5★. */
-export const valueBonus = (x: { value: number }): number => 1 + P.relic.valueBonus * valueStar(x.value);

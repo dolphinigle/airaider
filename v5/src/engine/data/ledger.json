@@ -3510,24 +3510,6 @@
    "good": "feast"
   },
   {
-   "building": "Reliquary",
-   "tier": 2,
-   "label": "Polishing Balm",
-   "good": "salve"
-  },
-  {
-   "building": "Reliquary",
-   "tier": 3,
-   "label": "Blessed Wash",
-   "good": "holy water"
-  },
-  {
-   "building": "Reliquary",
-   "tier": 4,
-   "label": "Curio Cabinets",
-   "good": "luxury furniture"
-  },
-  {
    "building": "Training Ground",
    "tier": 2,
    "label": "Sparring",
@@ -6921,57 +6903,15 @@
    "category": "Quest and other",
    "name": "Reliquary",
    "status": "settled",
-   "jobs": [
-    {
-     "name": "Artisan",
-     "skill": "the worker's best skill, or the one the Skill notice names",
-     "slots": 1,
-     "note": ""
-    }
-   ],
+   "jobs": [],
    "base": {
     "goods": [],
-    "text": "a relic Unknown each staffed week, crafted by its Artisan; opens the Relic menu"
+    "text": "staffless; opens the Relic menu; its Effectiveness multiplies every held relic's mods"
    },
    "opens": null,
-   "upgrades": [
-    {
-     "kind": "special",
-     "name": "Type notice",
-     "tier": 1
-    },
-    {
-     "kind": "toggle",
-     "name": "Polishing Balm",
-     "tier": 2,
-     "consumes": [
-      "salve"
-     ]
-    },
-    {
-     "kind": "special",
-     "name": "Skill notice",
-     "tier": 2
-    },
-    {
-     "kind": "toggle",
-     "name": "Blessed Wash",
-     "tier": 3,
-     "consumes": [
-      "holy water"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Curio Cabinets",
-     "tier": 4,
-     "consumes": [
-      "luxury furniture"
-     ]
-    }
-   ],
+   "upgrades": [],
    "prestigeBonus": "",
-   "note": "The Inn for relics: its Artisan, any unit, crafts one relic Unknown a week, free, at the lowest Value; it works at its best skill (or the Skill notice's) and the relic leans to that skill and its Types. From tier 2 a stock relic can be sacrificed as its material: the crafted relic takes its value. Its Effectiveness raises the ticket's rarity, never its value. Building it opens the Relic menu, where every unit is given its one relic; thralls hold one from its tier 2."
+   "note": "staffless like the Warehouse: building it opens the Relic menu, its Effectiveness (1 + 10% a tier step) multiplies every held relic's mods; the orbs drop once it stands. Was the Inn for relics."
   },
   {
    "category": "Quest and other",

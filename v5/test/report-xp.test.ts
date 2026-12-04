@@ -125,6 +125,7 @@ describe('the week\'s notes (D-0600, D-0607)', () => {
     for (const m of s.roster.mercs) for (const v of Object.values(m.skills)) v!.xp = 0; // every bar empty: nobody held
     resolveWeek(s, [], []);
     for (const x of s.report!.morale) x.before = x.after; // no Morale swing, so no level lost to Morale (D-1101 point 4) in this fixture
+    for (const x of Object.values(s.report!.xp ?? {})) delete x.leveled; // no level-up note in this fixture (D-1237: the RNG stream moved; a week's XP levelled one merc)
     const squad = s.roster.mercs.slice(0, 2).map(m => m.id);
     const ticket = { id: 'tq', kind: 'recruit' as const, star: 3, level: 3, leans: [], text: 'Stranger (recruit) ★★★: a drifter', from: 'quest' as const, week: s.week };
     s.quest.run = { squad, result: 'win', quest: { title: 'Rats at the Ford', nodes: [] }, injuries: {}, banked: { gold, goods: {}, tickets: [ticket] }, paid: gold } as unknown as typeof s.quest.run;

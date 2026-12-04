@@ -462,10 +462,9 @@ export const CAPTIVE_MARKET = 'Captive Market';
  *  gender leans (T2), then the 95% (T3) and 99% (T4) strengths. No Prestige; goods and gold at their tier's price. */
 export const KIN_NODE = 'special:Kin notice', SHARP_NODE = 'special:Sharp notice', EXACT_NODE = 'special:Exact notice';
 export const KIN_NODES: readonly string[] = [KIN_NODE, SHARP_NODE, EXACT_NODE];
-/** D-1179: the Reliquary, the Inn for relics (its Artisan crafts one lowest-Value relic Unknown a week, D-1181; building it opens the Relic menu). */
+/** D-1179, D-1236: the Reliquary, staffless as the Warehouse: building it opens the Relic menu and the orbs; its Effectiveness multiplies
+ *  every held relic's mods (roster reliquaryE). */
 export const RELIQUARY = 'Reliquary';
-/** D-1179 (D-1103 point 706): the Reliquary's notices: the Type notice (T1) and the Skill notice (T2), each a free Likely lean on its own relic Unknowns. */
-export const TYPE_NOTICE = 'special:Type notice', SKILL_NOTICE = 'special:Skill notice';
 /** D-0549: the one Auto tiles research: a paid (gold only) Research node, open once any production building reaches tier 2. */
 export const AUTO_NODE = 'Auto tiles';
 export const autoNodeCost = (): Cost => ({ prestige: 0, gold: P.base.tile.autoGold, wp: 0, materials: [], seed: null, tier: 2 });

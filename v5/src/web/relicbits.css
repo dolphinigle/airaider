@@ -1,0 +1,83 @@
+/* D-1237, D-1238 (RelicBits.tsx): a relic's pieces. Rarity is colour (--rc from tokens.css .rc-*), never a word; stars are symbols;
+   the Value is coins. No rotated text; every number on the surface. */
+
+/* a chip, a ring and a face are light surfaces wherever they sit (a dark reveal card too): their own ink */
+.rm, .rr, .rface { --ink: #23201b; --muted: #4f493f; --sunk: #e4ddd0; }
+/* a mod chip: icon, number, what it acts on, its stars; edged in its entry's rarity colour */
+.rm { --rc: var(--rar-grey); display: inline-flex; align-items: center; gap: 4px; min-height: 30px; padding: 2px 7px 2px 3px; border-radius: var(--r);
+  border: 2px solid var(--rc); background: color-mix(in srgb, var(--rc) 10%, var(--panel)); color: var(--ink); font: 600 13px/1.1 var(--body);
+  white-space: nowrap; transition: opacity var(--m-fast), filter var(--m-fast), box-shadow var(--m-fast); }
+.rm.rg-warm { box-shadow: 0 0 6px 0 color-mix(in srgb, var(--rc) 45%, transparent); }
+.rm.rg-hot { box-shadow: 0 0 9px 1px color-mix(in srgb, var(--rc) 65%, transparent); }
+.rm.rc-inverse { background: var(--ink); color: var(--panel); border-color: var(--ink); }
+.rm-ic { display: inline-grid; place-items: center; width: 22px; height: 22px; flex: none; border-radius: 6px; background: var(--panel); }
+.rm-ic .gi, .rm-ic .gi-emo { width: 20px; height: 20px; font-size: 16px; line-height: 20px; text-align: center; }
+.rm-n { font: 800 14px/1 var(--body); }
+.rm-what { font-size: 13px; font-weight: 600; color: var(--ink); overflow: hidden; text-overflow: ellipsis; max-width: 12ch; }
+.rm.rc-inverse .rm-what { color: inherit; opacity: .85; }
+.rm .sr { margin-left: auto; }
+.rm.fit { border-width: 2.5px; background: color-mix(in srgb, var(--ok-soft) 70%, var(--panel)); box-shadow: 0 0 0 2px color-mix(in srgb, var(--ok) 45%, transparent); }
+.rm.fit::after { content: '✓'; margin-left: 2px; font: 800 14px/1 var(--body); color: var(--ok); }
+.rm.miss { opacity: .45; filter: grayscale(.7); }
+.rm.sm { min-height: 24px; gap: 2px; padding: 1px 4px 1px 2px; border-width: 1.5px; font-size: 13px; }
+.rm.sm .rm-ic { width: 18px; height: 18px; }
+.rm.sm .rm-ic .gi, .rm.sm .rm-ic .gi-emo { width: 16px; height: 16px; font-size: 13px; line-height: 16px; }
+.rm.sm .rm-n { font-size: 13px; }
+.rm.sm .sr { display: none; }
+.rm.sm.fit::after { font-size: 13px; }
+/* an empty slot: a socket */
+.rm.rm-none { --rc: var(--hair); justify-content: center; min-width: 44px; border: 2px dashed var(--edge); background: var(--sunk); }
+.rm.rm-none.sm { min-width: 26px; border-width: 1.5px; }
+.rm-hole { width: 12px; height: 12px; border-radius: 50%; background: radial-gradient(circle at 40% 35%, var(--hair), var(--edge)); box-shadow: inset 0 1px 2px rgba(0,0,0,.35); }
+.rm.sm .rm-hole { width: 9px; height: 9px; }
+.rm-thrifty { position: relative; display: inline-grid; place-items: center; }
+.rm-thrifty i { position: absolute; right: -5px; bottom: -5px; font: 900 13px/1 var(--body); font-style: normal; color: var(--ok); text-shadow: 0 0 2px #fff, 0 0 2px #fff; }
+
+/* the slots: a column on a tile, a row in small */
+.rm-slots { display: flex; flex-direction: column; align-items: stretch; gap: 4px; }
+.rm-slots.sm, .rm-slots.row { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 3px; }
+.rm-slots.row { justify-content: center; gap: 5px; }
+.rm-slots.spin .rm { animation: rm-in .55s var(--ease) both; }
+@keyframes rm-in {
+  0% { opacity: 0; transform: translateY(14px) scale(.6); filter: blur(3px) brightness(2); }
+  55% { opacity: 1; transform: translateY(-3px) scale(1.12); filter: blur(0) brightness(1.6); box-shadow: 0 0 14px 4px color-mix(in srgb, var(--rc) 70%, transparent); }
+  100% { opacity: 1; transform: none; filter: none; }
+}
+
+/* the Value as coins */
+.rv { display: inline-flex; align-items: center; gap: 3px; }
+.rv-coins { display: inline-flex; font: 14px/1 "Game Emoji", sans-serif; }
+.rv-c + .rv-c { margin-left: -5px; }
+.rv-c.half { font-size: 10px; align-self: flex-end; }
+.rv-g { font: 700 13px/1 var(--mono); color: #5e4612; }
+
+/* a relic's picture in its rarity ring */
+.rr { --rc: var(--rar-grey); position: relative; display: inline-grid; place-items: center; flex: none; width: 64px; height: 64px; border-radius: 50%;
+  border: 3px solid var(--rc); background: radial-gradient(circle at 50% 40%, var(--panel) 50%, color-mix(in srgb, var(--rc) 22%, var(--card))); }
+.rr.rg-warm { box-shadow: 0 0 10px 1px color-mix(in srgb, var(--rc) 50%, transparent); }
+.rr.rg-hot { box-shadow: 0 0 16px 3px color-mix(in srgb, var(--rc) 70%, transparent); animation: rr-glow 2.4s ease-in-out infinite; }
+@keyframes rr-glow { 50% { box-shadow: 0 0 22px 6px color-mix(in srgb, var(--rc) 80%, transparent); } }
+.rr .rr-pic { width: 78%; height: 78%; object-fit: contain; font-size: 30px; }
+.rr.sm { width: 38px; height: 38px; border-width: 2.5px; }
+.rr.sm .rr-pic { font-size: 18px; }
+.rr.lg { width: 80px; height: 80px; border-width: 3.5px; }
+.rr.lg .rr-pic { font-size: 40px; }
+.rr.rc-inverse { border-color: var(--ink); }
+
+/* a relic in a row */
+.rmini { display: inline-flex; align-items: center; gap: 6px; min-width: 0; }
+.rmini-col { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.rmini-top { display: inline-flex; align-items: center; gap: 6px; }
+
+/* a relic's big face (reveal, Stock) */
+.rface { --rc: var(--rar-grey); display: flex; flex-direction: column; gap: 6px; padding: 8px 10px; border-radius: var(--r-lg); border: 2.5px solid var(--rc);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--rc) 12%, var(--panel)), var(--panel) 55%); color: var(--ink); }
+.rface.rg-warm { box-shadow: 0 0 12px 1px color-mix(in srgb, var(--rc) 40%, transparent); }
+.rface.rg-hot { box-shadow: 0 0 18px 3px color-mix(in srgb, var(--rc) 60%, transparent); }
+.rface-top { display: flex; align-items: center; gap: 10px; }
+.rface-id { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.rface-name { font-size: 15px; line-height: 1.15; overflow-wrap: anywhere; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rm-slots.spin .rm, .rr.rg-hot { animation: none; }
+}

@@ -56,9 +56,9 @@ describe('D-0603, D-1126: the milestones', () => {
     for (let i = 0; i < 4; i++) { nextWeek(s); expect(keysIn(s)).toEqual([]); }
   });
 
-  it('the Embassy: +10 favour with the faction of the race most of the mercs are (seed 8: two northerners and a westerner: the Northern Jarldom)', () => {
-    const s = newGame({ seed: 8 }); // D-1179: the RNG stream moved (no room wants); was seed 3's two easterners
-    expect(s.roster.mercs.map(m => m.traits.find(t => t.kind === 'race')!.name).sort()).toEqual(['northerner', 'northerner', 'westerner']);
+  it('the Embassy: +10 favour with the faction of the race most of the mercs are (seed 8: two northerners and an orc: the Northern Jarldom)', () => {
+    const s = newGame({ seed: 8 }); // D-1237: the RNG stream moved (no wanted Type; was a westerner); D-1179: was seed 3's two easterners
+    expect(s.roster.mercs.map(m => m.traits.find(t => t.kind === 'race')!.name).sort()).toEqual(['northerner', 'northerner', 'orc']);
     s.week = 12;
     s.base.buildings.Embassy = makeBuilding('Embassy');
     nextWeek(s);

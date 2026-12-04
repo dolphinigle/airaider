@@ -10,8 +10,8 @@
 import { P } from '../params';
 import { chance, pick, weighted, type RngState } from '../rng';
 import {
-  BATTLE_SKILLS, BODY_AXES, FOUND_GROUPS, GENDERS, QUALITY_VALUES, RACES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, STRENGTH_GLYPH, TYPE_GLYPH, WORK_SKILLS, raceLabel, type Race,
-  qualityGlyph, skillGlyph, traitGlyph, type IconShape, type SkillName, SKILL_ATTR, ATTR_NAME,
+  BATTLE_SKILLS, BODY_AXES, GENDERS, RACES, SKILL_MIN_STAR, STRENGTH_GLYPH, WORK_SKILLS, raceLabel, type Race,
+  skillGlyph, traitGlyph, type IconShape, type SkillName, SKILL_ATTR, ATTR_NAME,
 } from '../data';
 import type { Lean, LeanResult, Strength, Ticket, TicketKind } from '../types';
 import { tenths } from '../util';
@@ -59,9 +59,6 @@ export const minStar = (skill: SkillName): number => Math.max(1.5, SKILL_MIN_STA
 type Budget = (typeof P.tickets.unitBudget)[number];
 /** D-0466 item 7: a unit ticket's budget row from its quality star (1★: a plain ticket, none); one row a whole star from 1½★. */
 const unitRow = (quality: number): Budget | null => (quality < 1.5 ? null : P.tickets.unitBudget[Math.min(P.tickets.unitBudget.length, Math.floor(quality)) - 1] ?? null);
-/** D-0466 item 4: a relic ticket's budget row from its inherent star's whole part. */
-const relicRow = (star: number): Budget => P.tickets.relicBudget[Math.max(1, Math.min(P.tickets.relicBudget.length, Math.floor(star))) - 1]!;
-
 const rollStrength = (r: RngState, row: Budget): Strength => weighted(r, DEALT, k => row.strength[DEALT.indexOf(k)] ?? 0);
 /** A lean's star in its row's range, weight P.tickets.leanStarDecay^steps from the range's low end. */
 function leanStar(r: RngState, row: Budget): number {
@@ -70,10 +67,10 @@ function leanStar(r: RngState, row: Budget): number {
   return weighted(r, stars, x => Math.pow(P.tickets.leanStarDecay, (x - lo) / 0.5));
 }
 /** The leans in the order the chips show them: starred skills first (highest star first), then found qualities, then the rest. */
-const ORDER: Record<string, number> = { Skill: 0, Element: 1, Style: 1, Attribute: 1, Trait: 2 };
+const ORDER: Record<string, number> = { Skill: 0, Trait: 2 };
 export const sortLeans = (ls: Lean[]): Lean[] =>
   ls.map((l, i) => ({ l, i })).sort((a, b) => (ORDER[a.l.group]! - ORDER[b.l.group]!) || (a.l.group === 'Skill' && b.l.group === 'Skill' ? (b.l.star ?? 0) - (a.l.star ?? 0) : 0)
-    || (a.l.kind === 'Type' ? 0 : 1) - (b.l.kind === 'Type' ? 0 : 1) || a.i - b.i).map(x => x.l);
+    || a.i - b.i).map(x => x.l);
 
 /** D-0818 item 4: a race by P.roster.raceWeight (one draw, as the even pick was): the roll, a race lean, a Captive buyer's race ask. */
 export const pickRace = (r: RngState): Race => weighted(r, RACES, x => P.roster.raceWeight[x] ?? 0);
@@ -105,34 +102,6 @@ export function dealUnitLeans(r: RngState, quality: number): Lean[] {
     } else {
       kinds.add(kind);
       out.push({ group: 'Trait', kind, name: kind === 'race' ? pickRace(r) : pick(r, GENDERS), strength });
-    }
-  }
-  return sortLeans(out);
-}
-
-/**
- * D-0466 items 4, 5, D-1178: a relic ticket's leans from its inherent star (the budget): Type leans (Trait, kind Type), found-quality leans
- * (Element, Style, Attribute, starred; one per group) and Skill leans (no star).
- */
-export function dealRelicLeans(r: RngState, star: number): Lean[] {
-  const row = relicRow(star), t = P.tickets, n = weighted(r, row.count, x => x[1])[0], out: Lean[] = [], used = new Set<string>();
-  const count = (f: (l: Lean) => boolean): number => out.filter(f).length;
-  for (let guard = 0; out.length < n && guard < 60; guard++) {
-    const strength = rollStrength(r, row), g = weighted(r, ['Type', 'quality', 'Skill'] as const, k => t.relicGroups[k] ?? 0);
-    if (g === 'Type' && count(l => l.kind === 'Type') < t.relicPerGroup) {
-      const name = pick(r, RELIC_TYPES.filter(x => !used.has(x)));
-      used.add(name);
-      out.push({ group: 'Trait', kind: 'Type', name, strength });
-    } else if (g === 'quality' && count(l => l.star != null) < t.relicPerGroup) {
-      const left = FOUND_GROUPS.filter(x => !used.has(x));
-      if (!left.length) continue;
-      const group = pick(r, left);
-      used.add(group);
-      out.push({ group, name: pick(r, QUALITY_VALUES[group]), star: leanStar(r, row), strength });
-    } else if (g === 'Skill' && count(l => l.group === 'Skill') < t.relicPerGroup) {
-      const name = pick(r, RELIC_SKILLS.filter(x => !used.has(x)));
-      used.add(name);
-      out.push({ group: 'Skill', name, strength });
     }
   }
   return sortLeans(out);
@@ -182,31 +151,26 @@ export const plainTicketValue = (kind: TicketKind, level: number): number => tic
 // ------------------------------------------------------------ words for the screens (both UIs read these; D-0467)
 
 export const STAR_NUM = (n: number): string => `${Math.floor(n)}${n % 1 ? '½' : ''}★`;
-/** A lean's name as a chip reads: "4★ Doctoring", "wolfkin", "Type Tool", "Style Tribal 2★". */
+/** A lean's name as a chip reads: "4★ Doctoring", "wolfkin". */
 export function leanName(l: Lean): string {
   if (l.group === 'Skill') return l.star != null ? `${STAR_NUM(l.star)} ${l.name}` : `Skill ${l.name}`;
-  if (l.group === 'Trait') return l.kind === 'Type' ? (l.subtype ? `${l.subtype} (${l.name})` : `Type ${l.name}`) : l.kind === 'race' ? raceLabel(l.name) : l.name;
-  return `${l.group} ${l.name}${l.star != null ? ` ${STAR_NUM(l.star)}` : ''}`;
+  return l.kind === 'race' ? raceLabel(l.name) : l.name;
 }
 /** A lean's name with a capital, as a tooltip names it: "Doctor", "Wolfkin", "Man", "Tool", "Tribal". */
 export const leanLabel = (l: Pick<Lean, 'name' | 'kind'>): string => (l.kind === 'race' ? raceLabel(l.name) : l.name.charAt(0).toUpperCase() + l.name.slice(1));
 /** X2 (E-0127, the one icon registry): a lean's glyph. */
 export function leanIcon(l: Pick<Lean, 'group' | 'name' | 'kind'>): string {
-  if (l.group === 'Skill') return skillGlyph(l.name);
-  if (l.group === 'Trait') return l.kind === 'Type' ? TYPE_GLYPH[l.name] ?? '❔' : traitGlyph(l.kind ?? 'body', l.name);
-  return qualityGlyph(l.group, l.name);
+  return l.group === 'Skill' ? skillGlyph(l.name) : traitGlyph(l.kind ?? 'body', l.name);
 }
-/** A lean's icon tile shape (the GUI's group border): skill, battle, trait, found quality, relic Type. */
+/** A lean's icon tile shape (the GUI's group border): skill, battle, trait. */
 export function leanShape(l: Pick<Lean, 'group' | 'name' | 'kind'>): IconShape {
   if (l.group === 'Skill') return (BATTLE_SKILLS as readonly string[]).includes(l.name) ? 'battle' : 'skill';
-  if (l.group === 'Trait') return l.kind === 'Type' ? 'type' : 'trait';
-  return 'quality';
+  return 'trait';
 }
-/** A lean's group as a tooltip names it: "Skill", "Battle skill", "Race", "Gender", "Body trait", "Relic Type", "Skill leaning (no star)", "Element". */
+/** A lean's group as a tooltip names it: "Skill", "Battle skill", "Race", "Gender", "Body trait", "Skill leaning (no star)". */
 export function leanGroupLabel(l: Pick<Lean, 'group' | 'name' | 'kind' | 'star'>): string {
   if (l.group === 'Skill') return l.star == null ? 'Skill leaning (no star)' : (BATTLE_SKILLS as readonly string[]).includes(l.name) ? 'Battle skill' : 'Skill';
-  if (l.group === 'Trait') return l.kind === 'Type' ? 'Relic Type' : l.kind === 'race' ? 'Race' : l.kind === 'gender' ? 'Gender' : 'Body trait';
-  return l.group;
+  return l.kind === 'race' ? 'Race' : l.kind === 'gender' ? 'Gender' : 'Body trait';
 }
 /** A strength's words with its chance: "Probably (75%)" (the badge's tooltip, the key). */
 export const strengthText = (k: Strength): string => `${STRENGTH_WORD[k]} (${Math.round((P.tickets.strength[k] ?? 0) * 100)}%)`;
@@ -239,7 +203,7 @@ export const leanResultsText = (ls: readonly LeanResult[] | undefined): string =
   ls?.length ? ls.map(l => leanResultText(l)).join(' · ') : 'no leans';
 /** A ticket for every list: its line and its leans as data ("Stranger (recruit) ★★: a drifter [● Guaranteed 2★ Doctor 🩺]"). */
 /** Where an Unknown came from, in words for both UIs ("from the Inn"). */
-export const TICKET_FROM: Record<Ticket['from'], string> = { inn: 'the Inn', quest: 'a quest', market: 'the Market', start: 'the start', prestige: 'a Prestige prize', captiveMarket: 'the Captive Market', contract: 'a request', faction: 'a faction', reliquary: 'the Reliquary' }; // D-1122: a faction's free-lane unit or value-lane pull
+export const TICKET_FROM: Record<Ticket['from'], string> = { inn: 'the Inn', quest: 'a quest', market: 'the Market', start: 'the start', prestige: 'a Prestige prize', captiveMarket: 'the Captive Market', contract: 'a request', faction: 'a faction' }; // D-1122: a faction's free-lane unit or value-lane pull
 export const ticketFrom = (t: Pick<Ticket, 'from'>): string => TICKET_FROM[t.from] ?? t.from;
 export const ticketShown = (t: Pick<Ticket, 'text' | 'leans'> & Partial<Pick<Ticket, 'kind' | 'value'>>): string =>
   `${t.text}${t.kind === 'relic' && t.value != null ? ` (Value ${STAR_NUM(valueStar(t.value))}, ${t.value} gold)` : ''} [${leansText(t.leans)}]`; // relics.md section 1: a relic's Value shows on its ticket

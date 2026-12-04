@@ -12,7 +12,7 @@ import { fightMerc } from '../src/engine/fight';
 import { seedRng } from '../src/engine/rng';
 import { canWork, consumeNeeds, makeBuilding, runHomeWork } from '../src/engine/base';
 import {
-  INJURY_KINDS, BACKGROUND_STYLES, BATTLE_SKILLS, COMMON_SKILLS, ELEMENT_STYLE, FIGHT_STYLES, JOBS, MAGIC_OTHER_STYLES, CLASS_ABILITIES, PERSONALITY_PAIRS, RELIC_SKILLS, SKILL_ATTR, SKILL_MIN_STAR, SPECIFIC_SKILLS, TRAIT_ATTRS, isBattleSkill, isWorkSkill, type SkillName,
+  INJURY_KINDS, BACKGROUND_STYLES, BATTLE_SKILLS, COMMON_SKILLS, ELEMENT_STYLE, FIGHT_STYLES, JOBS, MAGIC_OTHER_STYLES, CLASS_ABILITIES, PERSONALITY_PAIRS, SKILL_ATTR, SKILL_MIN_STAR, SPECIFIC_SKILLS, TRAIT_ATTRS, isBattleSkill, isWorkSkill, type SkillName,
 } from '../src/engine/data';
 import type { Command, GameEvent, GameState, Merc, Relic, Run } from '../src/engine/types';
 
@@ -301,7 +301,7 @@ describe('mercs.md checklist: injuries, dismissal, thralls', () => {
 });
 
 describe('mercs.md checklist: relics', () => {
-  const relic = (o: Partial<Relic> = {}): Relic => ({ id: 'r900', name: 'Old Chair', type: 'Furniture', star: 2, value: 0, qualities: [], holder: null, text: 'x', ...o });
+  const relic = (o: Partial<Relic> = {}): Relic => ({ id: 'r900', name: 'Old Chair', type: 'Furniture', star: 2, value: 0, mods: [], holder: null, text: 'x', ...o });
   it('M26: the level star cap (D-1179: no slot score; a held relic\'s effect is test/reliquary.test.ts)', () => {
     expect(levelStarCap(12)).toBe(3);
     expect(levelStarCap(5)).toBe(1);

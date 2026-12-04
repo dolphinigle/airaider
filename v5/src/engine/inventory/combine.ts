@@ -2,16 +2,16 @@
 // A tier-3 Warehouse upgrade with two places of its own. The player puts two loose relics on them; as
 // the week resolves (step 3c) they combine into one new relic and both are used up, for gold in proportion to the
 // two relics' average sale value. At most one a week. The new relic takes the Type of one of the two at random, its value rolled
-// between the two relics' values (D-1097 point 7; uniform, Claude's), 2-4 qualities from the two relics' pool (D-1178: no traits,
-// no Craftsmanship). Its dice are its own stream (the seed and the week), so the foresee copy and the real week combine the same
+// between the two relics' values (D-1097 point 7; uniform, Claude's), the higher star of the two, and (D-1237) its mods drawn from the
+// two relics' mods: no mod twice (the higher star kept), as many as its star's count roll (roster rollCount), 1 to P.relic.slots. Its dice are its own stream (the seed and the week), so the foresee copy and the real week combine the same
 // relic; its AI name is asked at the End week click (preload.md).
 
 import { P } from '../params';
 import { int, pick, seedRng, shuffle } from '../rng';
-import type { Choice, GameEvent, GameState, InventoryCommand, Quality, Relic } from '../types';
+import type { Choice, GameEvent, GameState, InventoryCommand, Relic, RelicMod } from '../types';
 import { err, hash, idNum, newId, tally } from '../util';
 import { activeNodes } from '../base/rules';
-import { marketPrice, valueText } from '../roster';
+import { marketPrice, modsLine, rollCount, valueText } from '../roster';
 import { relicName, relicRequest, relicSubtype } from '../text';
 
 /** D-0968: the combinator's node in the Warehouse's tree (its ledger card's tier-3 special). */
@@ -66,14 +66,13 @@ export function combineWeek(s: GameState, ev: GameEvent[]): string[] {
   const type = pick(r, [a.type, b.type]);
   // D-1097 point 7 ("the new relic's value is rolled from the two relics' values"): uniform between the two (Claude's)
   const vlo = Math.min(a.value, b.value), vhi = Math.max(a.value, b.value), value = Math.round(vlo + (vhi - vlo) * int(r, 0, 100) / 100);
-  // the qualities' pool: both relics' (one of each group and value, the higher star kept), 2 to 4 of them drawn
-  const pool = new Map<string, Quality>();
-  for (const q of [...a.qualities, ...b.qualities]) { const k = `${q.group}:${q.value}`, was = pool.get(k); if (!was || q.star > was.star) pool.set(k, { ...q }); }
-  const [qlo, qhi] = P.inventory.combineQualities;
-  const qualities = shuffle(r, [...pool.values()]).slice(0, Math.min(pool.size, int(r, qlo, qhi)));
-  const id = newId(s, 'r'), lead = qualities.find(q => q.group === 'Style')?.value ?? qualities.find(q => q.group === 'Element')?.value ?? null;
+  // D-1237: the mods' pool, both relics' (one of each mod, the higher star kept); the new relic's star rolls how many (1 to the slots)
+  const star = Math.max(a.star, b.star), pool = new Map<string, RelicMod>();
+  for (const m of [...a.mods, ...b.mods]) { const was = pool.get(m.mod); if (!was || m.star > was.star) pool.set(m.mod, { ...m }); }
+  const mods = shuffle(r, [...pool.values()]).slice(0, Math.max(1, Math.min(pool.size, P.relic.slots, rollCount(r, star))));
+  const id = newId(s, 'r');
   const relic: Relic = {
-    id, name: relicName(s, id, type, lead), type, subtype: relicSubtype(s, id, type), star: Math.floor((a.star + b.star)) / 2, value, qualities, holder: null,
+    id, name: relicName(s, id, type), type, subtype: relicSubtype(s, id, type), star, value, mods, holder: null,
     text: `Combined from ${a.name} and ${b.name}.`, found: { week: s.week },
   };
   const ahead = v.combineAhead;
@@ -89,7 +88,7 @@ export function combineWeek(s: GameState, ev: GameEvent[]): string[] {
   s.gold -= cost;
   v.combine = [];
   tally(s, 'combine');
-  const text = `The Warehouse combined ${a.name} and ${b.name} into ${relic.name}, a ${type} (${cost} gold): ${valueText(relic)}, ${qualities.length} qualit${qualities.length === 1 ? 'y' : 'ies'}.`;
+  const text = `The Warehouse combined ${a.name} and ${b.name} into ${relic.name}, a ${type} (${cost} gold): ${valueText(relic)}, ${modsLine(relic)}.`;
   ev.push({ t: 'combined', relic: relic.id, from: [a.id, b.id], gold: cost, text });
   return [text];
 }

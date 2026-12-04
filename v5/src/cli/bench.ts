@@ -287,9 +287,8 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       if (t.kind === 'captive') { if (finds.pensWeek != null) finds.captivesAfterPens++; else finds.captivesBefore++; }
       finds.leans.tickets++; finds.leans.leans += t.leans?.length ?? 0;
     }
-    // D-0466: each lean rolled at a reveal (a met Stranger's; a relic's starred ones), by strength
-    const rolled = [...r.state.roster.met.filter(m => !metSeen.has(m.id)).flatMap(m => { metSeen.add(m.id); return m.leans ?? []; }),
-      ...r.state.roster.relics.filter(g => !metSeen.has(g.id)).flatMap(g => { metSeen.add(g.id); return (g.leans ?? []).filter(l => l.star != null && l.group !== 'Skill'); })];
+    // D-0466: each lean rolled at a reveal (a met Stranger's), by strength (D-1237: a relic has no leans)
+    const rolled = r.state.roster.met.filter(m => !metSeen.has(m.id)).flatMap(m => { metSeen.add(m.id); return m.leans ?? []; });
     for (const l of rolled) { const x = (finds.leans.rolls[l.strength] ??= { n: 0, hit: 0 }); x.n++; if (l.hit) x.hit++; }
     for (const e of r.events) if (e.t === 'hire') { const m = r.state.roster.mercs.find(x => x.id === e.unit); if (m) finds.leans.hired.push(unitStar(m)); }
     for (const e of r.events) if (e.t === 'find') { const k = `${e.at} ${e.kind}`; finds.events[k] = (finds.events[k] ?? 0) + 1; }

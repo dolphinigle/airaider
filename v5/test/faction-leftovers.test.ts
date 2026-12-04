@@ -20,7 +20,7 @@ function withEvent(kind: 'trade' | 'intelligence', seed = 5): GameState {
   s.factions.relations = [{ id: 'rel1', a: 'woods', b: 'horde', kind, stance: 'alliance', announced: 3, starts: 7, ends: 16 }];
   return s;
 }
-const relic = (id: string, style: string): Relic => ({ id, name: `Relic ${id}`, type: 'Metalwork' as Relic['type'], star: 2, value: 10, qualities: [{ group: 'Style', value: style, star: 2 }], holder: null, text: '' });
+const relic = (id: string, type: Relic['type']): Relic => ({ id, name: `Relic ${id}`, type, star: 2, value: 10, mods: [], holder: null, text: '' });
 /** Deal `weeks` boards on fixed dice; the event's offers of `kind`. */
 function dealt<T>(s: GameState, kind: string, weeks: number): T[] {
   const out: T[] = [];
@@ -29,17 +29,15 @@ function dealt<T>(s: GameState, kind: string, weeks: number): T[] {
 }
 
 describe('D-1137: a relation event deals one-off relic requests and captive sales', () => {
-  it('a trade event deals relic requests while a relic with a Style is held, leaning the faction\'s Style x5', () => {
+  it('a trade event deals relic requests while a relic is held, asking one of the held relics\' Types (D-1237: Style is cut)', () => {
     const s = withEvent('trade');
-    expect(dealt(s, 'relic', 20)).toEqual([]); // no styled relic held: Supply only, as before
-    s.roster.relics.push(relic('r1', 'Elven'), relic('r2', 'Martial'), relic('r3', 'Rustic'));
+    expect(dealt(s, 'relic', 20)).toEqual([]); // no relic held: Supply only, as before
+    s.roster.relics.push(relic('r1', 'Metalwork'), relic('r2', 'Artwork'), relic('r3', 'Clothing'));
     const got = dealt<RelicOffer>(s, 'relic', 200);
     expect(got.length).toBeGreaterThan(10);
     expect(got.every(o => o.faction && ['woods', 'horde'].includes(o.faction.id) && o.faction.event === 'rel1' && o.pay)).toBe(true);
-    // the faction's own Style (woods Elven, horde Martial) at x5 against the third: 5 / 7 of a side's asks
-    const own = got.filter(o => FACTION[o.faction!.id]!.styles.includes(o.style)).length;
-    expect(own / got.length).toBeGreaterThan(0.55);
-    expect(got[0]!.text).toMatch(/wants a relic with Style: \w+, for good: the relic's worth in gold/);
+    expect(new Set(got.map(o => o.relicType))).toEqual(new Set(['Metalwork', 'Artwork', 'Clothing']));
+    expect(got[0]!.text).toMatch(/wants an? \w+ relic, for good: the relic's worth in gold/);
   });
   it('an intelligence event deals captive sales while a captive sits in the pens (at any office tier), and the sale pays the captive\'s worth plus the pull', () => {
     const s = withEvent('intelligence');
@@ -65,7 +63,7 @@ describe('D-1137: a relation event deals one-off relic requests and captive sale
   });
   it('a relic request sells the relic for its price plus the pull', () => {
     const s = withEvent('trade');
-    s.roster.relics.push(relic('r1', 'Elven'));
+    s.roster.relics.push(relic('r1', 'Artwork'));
     const o = dealt<RelicOffer>(s, 'relic', 60)[0]!;
     s.contracts.offers = [o];
     s.phase = 'plan'; s.screen = { name: 'contracts' };

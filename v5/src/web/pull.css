@@ -102,3 +102,11 @@
   .summary { justify-content: center; }
   .pc-cta { margin: 0 auto; }
 }
+
+/* D-1237: a revealed relic: its picture in its rarity ring, coins, and its three slots (chips light on the dark card) */
+.pc-relic { justify-self: center; }
+.pc-mods { display: flex; justify-content: center; }
+.pface .rv { justify-content: center; }
+.pface .rv-g { color: var(--gold-l); }
+/* the ticket's small star row on the dark card: lightened so it reads on dark brown */
+.pface .pc-top .sr svg { fill: color-mix(in srgb, var(--rc, var(--sc)) 45%, #fff); stroke: #fff; stroke-width: .8; }

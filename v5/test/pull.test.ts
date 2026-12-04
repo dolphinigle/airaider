@@ -41,7 +41,6 @@ describe('X2: lean words for both UIs (D-0467: the facts beside the flavor)', ()
     expect(leanTip(l)).toEqual(['Skill: Doctor, 4★ or better', 'based on INT (Intelligence)', 'Probably (75%)']); // D-1102 point 3: a skill lean names its attribute
     expect(leanTip({ ...l, hit: true, got: 4.5 })[3]).toBe('Hit: landed 4½★, above the floor');
     expect(leanTip({ ...l, hit: false })[3]).toBe('Missed');
-    expect(leanTip({ group: 'Trait', kind: 'Type', name: 'Metalwork', strength: 'guaranteed', hit: true })[0]).toBe('Relic Type: Metalwork'); // D-1178: the six Types
   });
   it('the flavor line is the words after the kind and star prefix', () => {
     expect(ticketFlavor({ text: 'Stranger (recruit) ★★: a drifter' })).toBe('a drifter');
@@ -109,7 +108,7 @@ describe('X2: the pull result reads the engine\'s reveal (the state is already u
     expect(cards.find(c => c.no === sm.relic!.bestNo)!.kind).toBe('relic');
     const at3 = (xs: number[]): number => xs.filter(x => x >= 3).length;
     expect(sm.unit!.high[0]).toBe(at3(units.flatMap(c => c.skills.map(k => k.star))));
-    expect(sm.relic!.high[0]).toBe(at3(mats.flatMap(c => [...c.qualities.map(q => q.star), c.got])));
+    expect(sm.relic!.high[0]).toBe(at3(mats.flatMap(c => [...c.mods.map(q => q.star), c.got])));
     const line = summaryLine(sm);
     expect(line).toContain(`best unit star ${starText(sm.unit!.best)} (Unknown #${sm.unit!.bestNo})`);
     expect(line).toContain(`best relic star ${starText(sm.relic!.best)} (Unknown #${sm.relic!.bestNo})`);
@@ -132,11 +131,12 @@ describe('X2: the pull result reads the engine\'s reveal (the state is already u
     if (floor?.k === 'floor') expect(floor.p).toBeCloseTo(floor.dist.find(([x]) => x === floor.got)![1]);
     expect(pullOrRevealText([c!])[0]).toBe('=== REVEAL ===');
   });
-  it('D-1178: a relic\'s card shows its star (the ticket\'s), its Type and subtype, its qualities', () => {
+  it('D-1178, D-1237: a relic\'s card shows its star (the ticket\'s), its Type and subtype, its mods', () => {
     const s = setup();
     const r = step(s, { t: 'reveal', ticket: s.roster.tickets[3]!.id });
     const [c] = pullCards(r.state, r.events), x = r.state.roster.relics.at(-1)!;
-    expect(c!).toMatchObject({ kind: 'relic', got: c!.star, up: false, type: `${x.type} (${x.subtype})`, value: x.value });
+    expect(c!).toMatchObject({ kind: 'relic', got: c!.star, up: false, type: `${x.type} (${x.subtype})`, value: x.value, promised: [] });
+    expect(c!.mods.map(m => [m.mod, m.star])).toEqual(x.mods.map(m => [m.mod, m.star]));
     expect(revealSteps(c!).filter(y => y.k === 'ladder')).toEqual([]);
   });
   it('several reveals print as the result screen in words (the CLI), each card with its ticket number', () => {

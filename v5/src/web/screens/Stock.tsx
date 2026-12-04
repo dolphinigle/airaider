@@ -1,7 +1,7 @@
 // Stock (D-0308, D-0320; ui-language.md): the warehouse in two Tabs. Goods (D-0740, the goods breakdown): a card per good with its
 // icon, name and stock (the key number), every line of its week in the open (green made, red used: who and how, D-0637), what went
 // without for want of it, and the net a week with how long the stock lasts; running out or short first, then the goods moving, then
-// the idle stock folded under one "Nothing made or used". Relics: inventory cards (the Type, the star, quality icon chips, a footer
+// the idle stock folded under one "Nothing made or used". Relics: inventory cards (the picture in its rarity ring, star symbols, coins, the mod chips, a footer
 // of who holds it), read only (D-1179: every relic action is on the Relic menu; a loose relic links there once the Reliquary stands,
 // else says what opens it). The left bar's Goods rows open it lit on a good (`focusStock`, D-0484). Numbers are the engine's:
 // goodsBreakdown, previewWeek, relicFor.
@@ -9,13 +9,14 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Relic } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
-import { TYPE_GLYPH, flowFig, goodsBreakdown, holderOf, previewWeek, relicFor, relicMenuOpen, relicMenuState, type GoodsCard } from '../../engine/index';
+import { flowFig, goodsBreakdown, holderOf, previewWeek, relicFor, relicMenuOpen, relicMenuState, type GoodsCard } from '../../engine/index';
 import { buildingImg, cap, goodIcon } from '../look';
 import { GoodIcon } from '../GoodIcon';
-import { TypeIcon } from '../TypeIcon';
-import { StarRow, ValueChip, starNum } from '../icons';
+import { StarRow, starNum } from '../icons';
+import { Coins, ModSlots, RelicArt, relicRc } from '../RelicBits';
+import { reliquaryE } from '../../engine/roster/relics';
 import { Chip, CountUp, IconBtn, Popover, PortraitCard, ScreenHead, Tabs, num, tip, type TipLines } from '../kit';
-import { QChip, Rest, walkToRelics } from './parts';
+import { Rest, walkToRelics } from './parts';
 import type { ScreenProps } from './props';
 import './stock.css';
 
@@ -90,36 +91,23 @@ function Goods({ s, focus }: { s: GameState; focus: string | null }) {
 
 // ------------------------------------------------------------ Relics
 
-/** The big picture of a relic: its Type picture (D-0589). */
-function ItemPic({ icon, lines }: { icon: ReactNode; lines: TipLines }) {
-  return (
-    <span className="st-pic" role="img" {...tip(lines)}>
-      {typeof icon === 'string' ? <span className="st-picic" aria-hidden="true">{icon}</span> : icon}
-    </span>
-  );
-}
-
-
 function RelicItem({ s, r, toMenu }: { s: GameState; r: Relic; toMenu?: () => void }) {
   const u = holderOf(s, r), f = u ? relicFor(s, u, r) : null;
   return (
-    <article className={`st-card${r.holder ? '' : ' loose'}`} data-testid="relic-card">
+    <article className={`st-card st-relic ${relicRc(r)}${r.holder ? '' : ' loose'}`} data-testid="relic-card">
       <div className="st-top">
-        <ItemPic icon={<TypeIcon type={r.type} className="st-picic" />} lines={[r.name, `${TYPE_GLYPH[r.type] ?? ''} ${r.type}${r.subtype ? ` (${r.subtype})` : ''}`, `Star ${starNum(r.star)}: its rarity`, r.text]} />
+        <RelicArt r={r} />
         <div className="st-id">
           <span className="st-name">{r.name}</span>
-          <StarRow n={r.star} size="md" tip={[`Star ${starNum(r.star)}`, 'its rarity']} focus />
+          <StarRow n={r.star} size="md" tip={[`Star ${starNum(r.star)}`]} focus />
+          <Coins value={r.value} />
         </div>
       </div>
-      {r.qualities.length > 0 && <div className="st-chips">
-        <ValueChip value={r.value} />
-        {r.qualities.map((q, i) => <QChip key={i} q={q} />)}
-      </div>}
+      <div className="st-chips"><ModSlots mods={r.mods} e={reliquaryE(s)} lands={f ? f.lands : null} /></div>
       <footer className="st-foot">
         {u && f
           ? <span className="st-where" data-testid="relic-where"><PortraitCard m={u} size="xs" level={false} name={false} tip={[]} /><span className="st-fname">{u.name}</span>
-            <Chip size="sm" icon="⚡" n={f.power} tip={['Power', `${f.power}`, f.effect]} />
-            {f.wrong && <span className="st-wrong">Wrong Type: half effect</span>}{f.works && <span className="st-works">works from week {f.works}</span>}</span>
+            {f.works && <span className="st-works">works from week {f.works}</span>}</span>
           : toMenu ? <button type="button" className="btn small go" data-testid="relic-to-menu" onClick={toMenu}>🏺 Give it on the Relic menu ▸</button>
             : <span className="st-nofit note small" data-testid="relic-nofit">{relicMenuState(s).state}</span>}
       </footer>

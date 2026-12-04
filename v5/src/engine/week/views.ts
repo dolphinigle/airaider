@@ -10,7 +10,7 @@ import { stallFamilies } from '../base/stall';
 import { holdOrder, boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungReward, rungsPaid, relicMorale, RELIQUARY, graceLine, graceView, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialUnits, placeTier, prestigeCovers } from '../base/rules';
 import { OWN_NODE, goodValue, inputUnits, isPrestigeBuilding, needItems } from '../base/tree';
-import { buildingTicketOdds, ticketIr, moraleNeed, overLost, innLookFor, looksLines, noticeLines, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
+import { buildingTicketOdds, ticketIr, moraleNeed, overLost, innLookFor, looksLines, reliquaryE, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { payRule } from '../contracts';
@@ -209,7 +209,7 @@ export function moraleSources(s: GameState, m: Merc): MoraleSources {
   for (const t of parts.traits) rows.push({ kind: 'trait', label: t.name, icon: traitGlyph(m.traits.find(x => x.name === t.name)?.kind ?? 'personality', t.name), value: t.v, tip: [`trait: ${t.v > 0 ? '+' : ''}${n1(t.v)} ${terror ? 'Terror' : 'Morale'}`] });
   // D-1123: each Morale moodlet (its points this week, faded, and the weeks it has left)
   for (const x of parts.moodlets) rows.push({ kind: 'moodlet', label: x.label, icon: x.morale > 0 ? '☺' : '☹', value: x.morale, tip: [`moodlet: ${P.moodlets.kinds[x.kind]?.morale != null ? `a fixed ${x.morale > 0 ? '+' : ''}${x.morale} Morale at every level` : `${x.points > 0 ? '+' : ''}${n1(x.points)} points (1% of the level's Morale each)`}${x.left == null ? ', while it lasts' : `, ${x.left} week${x.left === 1 ? '' : 's'} left, fading`}`] });
-  if (Math.abs(parts.relic) >= 0.005) rows.push({ kind: 'relic', label: 'Relic', icon: RUNG_GLYPH.relic!, value: parts.relic, tip: ['the relic it holds (its star; half off the Type it wants)'] });
+  if (Math.abs(parts.relic) >= 0.005) rows.push({ kind: 'relic', label: 'Relic', icon: RUNG_GLYPH.relic!, value: parts.relic, tip: ['the Morale mod of the relic it holds'] });
   // D-1063: the Control shortfall cuts every thrall's Terror to Control / Defiance
   if (terror && parts.control <= -0.005) rows.push({ kind: 'penalty', label: controlView(s).text, icon: '🔗', value: parts.control, tip: ['Control short: more Thrall masters at the Torture Chamber (or its Effectiveness) bring it back'] });
   // The designer, 2026-11-15: "change \"no food\" to \"no mess hall\" or osmething, its misleading": the penalty row names its cause
@@ -509,6 +509,7 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
   }
   if (name === P.inventory.building) { icon = '📦'; value = last = Math.round(warehouseE(s) * 100) / 100; } // D-0968: its key number is its effectiveness on decay (no work)
   if (name === P.items.building) { icon = '🛡️'; value = last = Math.round(arsenalE(s) * 100) / 100; } // D-0978: its key number is its effectiveness on the items' goods (no work)
+  if (name === RELIQUARY) { icon = '🏺'; value = last = Math.round(reliquaryE(s) * 100) / 100; } // D-1236: staffless; its key number is its Effectiveness on held relics' mods
   const idle = jobs.length > 0 && working === 0;
   const short = serves === false ? need : null;
   const blocked = kind === 'goods' ? blockedGoods(p.projected, name) : [];
@@ -526,7 +527,7 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
     ...(ran < 1 - EPS ? [`efficiency ${Math.round(ran * 100)}%`] : []),
     ...(short ? [`${short} not served this week`] : []),
   ];
-  return { name, kind, icon, ...(good ? { good } : {}), value, last, wp, base: w.base, effMult: w.eff, parts: w.parts, ...(why ? { goodsWhy: why } : {}), workText: kind === 'housing' || name === P.inventory.building || name === P.items.building ? '' : workText(w), lastWp, goods, need, serves, workers, slots, away, idle, short, blocked, ...(ran < 1 - EPS ? { eff: ran } : {}), tip };
+  return { name, kind, icon, ...(good ? { good } : {}), value, last, wp, base: w.base, effMult: w.eff, parts: w.parts, ...(why ? { goodsWhy: why } : {}), workText: kind === 'housing' || name === P.inventory.building || name === P.items.building || name === RELIQUARY ? '' : workText(w), lastWp, goods, need, serves, workers, slots, away, idle, short, blocked, ...(ran < 1 - EPS ? { eff: ran } : {}), tip };
 }
 
 /**
@@ -698,15 +699,18 @@ export function workDoes(s: GameState, name: string): string[] | null {
       `A quest pays for its squad's work at the quest's level × (1 + the War Room's Effectiveness), and for the items a fitting pack takes. Now: +${pc0(buildingEff(s, name))} next week's quests.`,
     ];
   }
-  if (name === 'Inn' || name === CAPTIVE_MARKET || name === RELIQUARY) { // D-1095, D-1099 points 13 to 15: a free ticket a staffed week; its staff's work x its Effectiveness raises the ticket's rarity; D-1179: the Reliquary's relic ticket
-    const kind = name === 'Inn' ? 'recruit' : name === RELIQUARY ? 'relic' : 'captive', ir = ticketIr(projectedState(s), name) /* D-1175: this week's plan, not last week's resolved work */, star = (k: number): string => `${Math.floor(k)}${k % 1 ? '½' : ''}★`;
+  if (name === RELIQUARY) return [ // D-1236, D-1237: staffless, as the Warehouse
+    `No job. Built, it opens the Relic menu and the orbs. Its Effectiveness multiplies every held relic's mods: now ×${Math.round(reliquaryE(s) * 100) / 100} (+${Math.round(P.base.tierStepMod * 100)}% a tier step).`,
+    `The hunt: pick a relic and a skill mod; it spends reroll orbs on that relic until the mod lands at the relic's star or more.`,
+  ];
+  if (name === 'Inn' || name === CAPTIVE_MARKET) { // D-1095, D-1099 points 13 to 15: a free ticket a staffed week; its staff's work x its Effectiveness raises the ticket's rarity
+    const kind = name === 'Inn' ? 'recruit' : 'captive', ir = ticketIr(projectedState(s), name) /* D-1175: this week's plan, not last week's resolved work */, star = (k: number): string => `${Math.floor(k)}${k % 1 ? '½' : ''}★`;
     const pcx = (x: number): string => `${x >= 0.01 ? Math.round(x * 1000) / 10 : Math.round(x * 10000) / 100}%`;
     return [
       name === 'Inn' ? 'One recruit Unknown comes each week the Inn is staffed, free. Its staff\'s work times its Effectiveness raises the rarity, so the star, never the count.'
-        : name === RELIQUARY ? `Its Artisan crafts one relic Unknown each week it works, free, at the lowest Value (0 Value stars: no way to farm gold) unless a sacrificed material gives its value. The Artisan's work times the Effectiveness raises the rarity, never the count or the value. Built, it opens the Relic menu.`
         : `One captive Unknown comes each week the ${CAPTIVE_MARKET} is staffed (once the pens stand), free. Its staff's work times its Effectiveness raises the rarity, never the count. Built, captives sell here for half their worth.`,
       `Rarity +${pc0(ir)} this week, from its staff as planned (Effectiveness +${pc0(buildingEff(projectedState(s), name))}): ${buildingTicketOdds(kind, ir).filter(([, p]) => p >= 0.0001).map(([st, p]) => `${star(st)} ${pcx(p)}`).join(' · ')}.`,
-      ...(name === RELIQUARY ? noticeLines(s) : looksLines(s, name)),
+      ...looksLines(s, name),
     ];
   }
   if (name !== 'Market') return null;

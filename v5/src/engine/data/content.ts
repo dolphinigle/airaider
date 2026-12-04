@@ -246,16 +246,8 @@ export const RELIC_TYPES = ['Furniture', 'Clothing', 'Metalwork', 'Baubles', 'Li
 export type RelicType = (typeof RELIC_TYPES)[number];
 export const STYLES = ['Elven', 'Tribal', 'Arabesque', 'Ancient', 'Martial', 'Rustic', 'Medieval', 'Japanese', 'Tropical', 'Classical', 'Gothic'] as const;
 export const ELEMENTS = ['Fire', 'Frost', 'Lightning', 'Spirit', 'Dark', 'Physical'] as const; // D-0635: the damage types' player names (were Ice, Thunder, Holy; same slots)
-/** D-0299: the Skill quality group: the 17 non-battle skills plus the Combat and Magic umbrellas (D-0561 item 12: Combat covers Melee and Ranged, Magic covers Magic and Spirit). */
-export const RELIC_SKILLS: readonly string[] = [...WORK_SKILLS, 'Combat', 'Magic'];
-/** D-0427: Attribute is a quality group (STR DEX INT CHA CON, with stars), found on a relic like Element and Style. */
-export type QualityGroup = 'Skill' | 'Element' | 'Style' | 'Attribute';
-/** D-0427, D-1178: the groups a relic's found qualities come from (its one Skill quality is rolled apart). */
-export const FOUND_GROUPS = ['Element', 'Style', 'Attribute'] as const;
-/** Each quality group's values (D-0299, D-0427). */
-export const QUALITY_VALUES: Record<QualityGroup, readonly string[]> = { Skill: RELIC_SKILLS, Element: ELEMENTS, Style: STYLES, Attribute: ATTRS };
 /** D-1178 (D-1103 points 696-698, the designer's subtypes): flavour only, as a merc's combat style; the AI writing a relic picks one,
- *  with the AI off the engine deals one (hashed). A unit's wanted Type reads the Type (D-1179); only the Artisan's lean reads a subtype (D-1182). */
+ *  with the AI off the engine deals one (hashed). D-1236: the Type and subtype are flavour only (the picture, the AI's pick). */
 export const RELIC_SUBTYPES: Record<RelicType, readonly string[]> = { // D-1183 (D-1103 point 727): the designer's final table
   Furniture: ['Chair', 'Table', 'Storage', 'Bed', 'Lighting'],
   Clothing: ['Cape', 'Hat', 'Boots', 'Gloves', 'Clothes', 'Accessory'],
@@ -264,25 +256,6 @@ export const RELIC_SUBTYPES: Record<RelicType, readonly string[]> = { // D-1183 
   Literature: ['Scroll', 'Map', 'Book', 'Journal', 'Recipes'],
   Artwork: ['Painting', 'Statue', 'Tapestry', 'Instruments', 'Trophy'],
 };
-/** D-1183 (D-1103 points 725-727, the designer's final table; was D-1182's, and D-1181's SKILL_TYPE_LEANS before): the subtypes a skill
- *  MAKES, which an Artisan at that skill leans its relic to at Likely (one picked at random); the subtype decides the Type (each subtype
- *  belongs to one Type, SUBTYPE_TYPE); every skill covers three Types or more. The Reliquary's Type notice narrows the pick to the
- *  subtypes of one of these Types (point 724). */
-export const SKILL_SUBTYPE_LEANS: Record<SkillName, readonly string[]> = {
-  Melee: ['Melee Weapon', 'Journal', 'Curio'], Ranged: ['Firearm', 'Ranged Weapon', 'Trophy', 'Cape'],
-  Smithing: ['Melee Weapon', 'Firearm', 'Armour', 'Tool', 'Restraints', 'Statue', 'Boots', 'Gloves'],
-  Intimidation: ['Restraints', 'Accessory', 'Table'], Mining: ['Material', 'Tool', 'Storage'], Cooking: ['Tableware', 'Ingredient', 'Recipes'],
-  Alchemy: ['Lighting', 'Potion', 'Material', 'Recipes'], Doctor: ['Tool', 'Potion', 'Journal', 'Book'], Nature: ['Hat', 'Ingredient', 'Tapestry'],
-  Magic: ['Lighting', 'Book', 'Scroll', 'Clothes', 'Hat', 'Accessory'], Spirit: ['Accessory', 'Curio', 'Statue'],
-  Lore: ['Book', 'Journal', 'Scroll', 'Painting', 'Curio'],
-  Crafting: ['Tool', 'Tableware', 'Contraption', 'Ranged Weapon', 'Chair', 'Table', 'Storage', 'Bed', 'Instruments'],
-  Tailoring: ['Cape', 'Hat', 'Clothes', 'Gloves', 'Boots', 'Tapestry', 'Bed'], Artistry: ['Painting', 'Statue', 'Instruments', 'Book', 'Accessory'],
-  'Animal Handling': ['Restraints', 'Ingredient', 'Accessory'], Survival: ['Contraption', 'Ingredient', 'Material', 'Trophy'],
-  Athletics: ['Material', 'Melee Weapon', 'Chair'], Leadership: ['Map', 'Tapestry', 'Accessory'],
-  Negotiation: ['Valuables', 'Curio', 'Journal', 'Scroll', 'Painting'], Roguery: ['Contraption', 'Map', 'Valuables', 'Curio'],
-};
-/** D-1182: the Type each subtype belongs to (RELIC_SUBTYPES read the other way). */
-export const SUBTYPE_TYPE: Record<string, RelicType> = Object.fromEntries((Object.entries(RELIC_SUBTYPES) as [RelicType, readonly string[]][]).flatMap(([t, xs]) => xs.map(x => [x, t])));
 // ------------------------------------------------------------ needs and dreads (base.md)
 
 /** D-1103 points 531-542, 594 (D-1136): Quarters, the seventh need, what a merc keeps in its room (the Dormitory's): no ration, no unmet penalty. */

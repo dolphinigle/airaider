@@ -5,7 +5,7 @@
 import { P, workW } from '../params';
 import { COMMON_SKILLS, JOBS, tierMaterials, type JobDef, type SkillName } from '../data';
 import type { BuildingState, GameState, Merc, Relic } from '../types';
-import { artisanSkill, effLevel, roomEffect, hasTrait, maxHp, teacherSkill, typeFit } from '../roster';
+import { effLevel, hasTrait, maxHp, relicEffect, reliquaryE, teacherSkill } from '../roster';
 import { allUnits } from '../util';
 import { T5_NODE } from '../factions/keys';
 import { tieWork } from '../relations';
@@ -148,9 +148,9 @@ export const relicWorks = (s: GameState, r: Relic): boolean => !!r.holder && s.w
 export const relicsInUse = (s: GameState): Relic[] => s.roster.relics.filter(r => relicWorks(s, r));
 
 /**
- * D-1022, D-1179: keep each unit's `worn` (its relic's skill and attribute effect, roster roomEffect, x its Type fit) in step with
+ * D-1022, D-1179, D-1237: keep each unit's `worn` (its relic's mods, roster relicEffect, x the Reliquary's Effectiveness) in step with
  * Relic.holder and the week: step() calls it after every command. A relic whose holder left (or can no longer hold one) goes back to
- * the stock (D-1179: "A unit that leaves drops its relic back into stock"). Its HP moves by the max HP's change (a CON quality), so a
+ * the stock (D-1179: "A unit that leaves drops its relic back into stock"). Its HP moves by the max HP's change (a Hardy or HP mod), so a
  * merc at max stays at max and none is left above it (D-0432).
  */
 export function syncWorn(s: GameState): void {
@@ -160,7 +160,7 @@ export function syncWorn(s: GameState): void {
   for (const r of relicsInUse(s)) by.set(r.holder!, r);
   for (const m of [...s.roster.mercs, ...s.roster.thralls, ...s.roster.met]) {
     const r = by.get(m.id), before = maxHp(m);
-    if (r) m.worn = roomEffect(r, m.level, typeFit(m, r));
+    if (r) m.worn = relicEffect(r, m, reliquaryE(s)); // D-1237: its mods x the Reliquary's Effectiveness
     else if (m.worn) delete m.worn;
     // D-0432: HP follows a CON change by the max's change (D-0305: max between quests stays max), never above the max nor below 1
     const d = maxHp(m) - before;
@@ -194,10 +194,9 @@ export function buildingModParts(s: GameState, b: BuildingState, act: Record<str
 /** The mods' sum, left to right (the order the parts list them). */
 export const sumMods = (parts: { value: number }[]): number => parts.reduce((a, p) => a + p.value, 0);
 
-/** The Job as this worker works it: the Job itself, but the Reliquary's Artisan its own best skill (D-1181), and a Trainer at the Training Ground or the Training Pit the skill its lesson teaches with (D-1094 point 32:
+/** The Job as this worker works it: the Job itself, but a Trainer at the Training Ground or the Training Pit the skill its lesson teaches with (D-1094 point 32:
  *  "each Trainer works at the skill it teaches"; Obedience on Intimidation); a Trainer with no lesson its Job's skill. */
 export const workJob = (s: GameState, building: string, j: JobDef, m: Merc): JobDef => {
-  if (j.bestSkill) return { ...j, skill: artisanSkill(s, m) }; // D-1181 (D-1103 point 716): the Artisan at its best skill, or the Skill notice's
   if ((building === 'Training Ground' || building === 'Training Pit') && j.kind === 'worker') {
     const l = (s.base.lessons ?? []).find(x => x.building === building && x.trainer === m.id);
     if (l) return { ...j, skill: teacherSkill(l.skill) };
@@ -218,6 +217,7 @@ export function workerW(m: Merc, j: JobDef): number {
 export function workerMods(m: Merc, _j: JobDef, b: BuildingState, s?: GameState): number {
   let mod = (hasTrait(m, 'Diligent') ? P.base.diligentMod : 0) + (hasTrait(m, 'Lazy') ? P.base.lazyMod : 0);
   if (b.theme?.traits.some(t => hasTrait(m, t))) mod += P.base.wantedTraitMod;
+  mod += m.worn?.work?.[b.name] ?? 0; // D-1237: a building mod, +6% a star on the unit's own work there
   return mod + tieWork(s, m.id, b); // D-1123 (point 442): a friend at work there +1%, a rival +3%, for those two only
 }
 

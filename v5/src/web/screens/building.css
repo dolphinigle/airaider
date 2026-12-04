@@ -44,24 +44,12 @@
 .bs-tstep .nd-level { margin: 0; flex-wrap: nowrap; }
 .bs-tpct { padding: 0 6px; height: 24px; line-height: 24px; font-size: 13px; font-weight: 700; }
 
-/* the relic socket (parts.tsx RelicSocket) */
+/* the relic socket (parts.tsx UnitRelic) */
 .rsock { position: relative; display: inline-flex; align-items: center; gap: var(--s2); }
 .rsock .k-slot.sm { --pcs: var(--pic-sm); } /* a relic socket is a picture, not a face (D-0637 grew the faces only) */
 .rs-in { display: grid; justify-items: center; gap: 2px; width: var(--pic-sm); height: var(--pic-sm); place-content: center; border-radius: var(--r);
   border: 2px solid var(--edge); background: var(--card); box-sizing: border-box; }
-.rs-ic, .rs-pic { font-size: var(--i-lg); line-height: 1; font-family: "Game Emoji", var(--body); }
-.rs-pic { font-size: var(--i-md); }
-.rs-ok { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: var(--r-pill); background: var(--ok-soft); color: var(--ok); font: 700 var(--t-sm) var(--body); border: 1px solid var(--ok); }
-.rs-fit { display: inline-flex; width: 56px; }
-.rs-fitbox { display: inline-flex; align-items: center; gap: var(--s1); }
-.rs-score { display: inline-flex; align-items: center; gap: 2px; font: 700 var(--t-sm) var(--mono); }
-.rs-score > span { font-family: "Game Emoji", var(--body); }
-.rs-picks { display: grid; gap: var(--s1); }
-.rs-pick { display: flex; align-items: center; gap: var(--s2); width: 100%; min-height: 40px; padding: var(--s1) var(--s2); text-align: left; border: 1px solid var(--hair);
-  border-radius: var(--r); background: var(--card); color: var(--ink); font: inherit; cursor: pointer; }
-.rs-pick:hover { border-color: var(--gold); }
-.rs-pname { font: 600 var(--t-sm) var(--body); }
-.rs-eff { font-size: var(--t-xs); color: var(--muted); }
+.rs-in .rr.sm { width: 40px; height: 40px; } /* D-1237: the held relic in its rarity ring (parts.tsx UnitRelic) */
 
 /* the × on a worker, a seat, a socket or a target: shown on hover, focus or after a tap (the slot's .open) */
 .jb-x, .rs-x, .bs-x { display: inline-grid; place-items: center; width: 24px; height: 24px; padding: 0; border-radius: var(--r-pill); border: 1px solid var(--edge);
@@ -165,12 +153,6 @@
 .bs-seeknow.off { color: var(--muted); }
 .bs-seekodds { font: 600 var(--t-sm) var(--body); color: var(--muted); }
 .bs-seekbtns { margin-left: auto; display: inline-flex; gap: var(--s1); }
-.bs-craft { margin: 0 0 var(--s1); } /* D-1181: the Reliquary's craft */
-.bs-carry { margin: 0 0 var(--s1); font-size: 13px; padding: 4px 8px; border-radius: var(--r-sm); border: 1px dashed var(--brass); background: var(--brass-soft); color: var(--ink); } /* D-1182: what may carry from the material */
-.bs-artisan { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s1); --face-size: 36px; }
-.bs-oneof { display: inline-flex; align-items: center; gap: 4px; padding: 0 6px; border: 1px dashed var(--line, #8886); border-radius: 8px; }
-.bs-sub { display: inline-flex; align-items: center; gap: 3px; } /* D-1182: one subtype the crafter leans to */
-[data-testid="craft-subtypes"] .bs-oneof { flex-wrap: wrap; max-width: 100%; box-sizing: border-box; }
 /* the Patient picker: the injury and its treatment fee, written before the pick */
 .jb-pinj { flex-basis: 100%; font: 600 var(--t-sm) var(--body); color: var(--ink); }
 /* D-0978: the Arsenal's unlocked items */

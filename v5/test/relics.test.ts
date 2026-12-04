@@ -1,16 +1,16 @@
-// D-1178 (docs/design/relics.md): relics drop finished. A relic Unknown reveals a relic at once: one of the six Types (its Type lean,
-// else random), a subtype of that Type, 1-2 found qualities and one Skill quality, its ticket's star and whole value; no Craftsmanship, no
-// traits. Relic Unknowns drop from week 1 (no Forge); Value's bonus; the price. (Was forge.test.ts: the Forge, Materials, Craftsmanship and
+// D-1178 (docs/design/relics.md): relics drop finished. A relic Unknown reveals a relic at once: one of the six Types (random), a subtype
+// of that Type, its rolled mods (D-1237; test/relic-mods.test.ts), its ticket's star and whole value. Relic Unknowns drop from week 1 (no
+// Forge); the price. (Was forge.test.ts: the Forge, Materials, Craftsmanship and
 // traits are gone.) D-1179: no slot asks a Type and no slot score (a unit holds its relic: test/reliquary.test.ts).
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import { makeBuilding } from '../src/engine/base';
 import { makeBoard } from '../src/engine/quest';
 import {
-  dealRelicLeans, drawKind, marketPrice, newRelic, newTicket, outsideValue, sellables, thingPrice, ticketKinds, ticketValue, valueBonus, valueRow, valueStar,
+  drawKind, marketPrice, newRelic, newTicket, outsideValue, sellables, thingPrice, ticketKinds, ticketValue, valueRow, valueStar,
 } from '../src/engine/roster';
-import { FOUND_GROUPS, RELIC_SKILLS, RELIC_SUBTYPES, RELIC_TYPES } from '../src/engine/data';
-import type { GameEvent, GameState, Lean } from '../src/engine/types';
+import { RELIC_MOD, RELIC_SUBTYPES, RELIC_TYPES } from '../src/engine/data';
+import type { GameEvent, GameState } from '../src/engine/types';
 import { easyReward, unitTicketValue } from '../src/engine/loot';
 import { questDrops } from '../src/engine/quest/board';
 import { relicPrompt } from '../src/ai/prompts/relic';
@@ -21,40 +21,23 @@ function send(s: GameState, cmd: Parameters<typeof step>[1]): { s: GameState; ev
   return { s: r.state, ev: r.events };
 }
 
-describe('D-1178: a relic ticket reveals into a finished relic', () => {
+describe('D-1178, D-1237: a relic ticket reveals into a finished relic', () => {
   const s0 = newGame({ seed: 3 });
-  const rs = Array.from({ length: 300 }, (_, i) => { const star = 1 + (i % 9) * 0.5; return newRelic(s0, star, 10 * i, 'x', dealRelicLeans(s0.rng, star)); });
-  it('one of the six Types, a subtype of that Type, 1-2 found qualities and one Skill quality; its star and value are the ticket\'s; no Craftsmanship or traits', () => {
+  const rs = Array.from({ length: 300 }, (_, i) => newRelic(s0, 1 + (i % 9) * 0.5, 10 * i, 'x'));
+  it('one of the six Types, a subtype of that Type, 1-3 rolled mods (none twice); its star and value are the ticket\'s; no leans, qualities or traits', () => {
     expect([...RELIC_TYPES]).toEqual(['Furniture', 'Clothing', 'Metalwork', 'Baubles', 'Literature', 'Artwork']);
-    const types = new Set<string>(), groups = new Set<string>();
+    const types = new Set<string>();
     rs.forEach((r, i) => {
       expect(RELIC_TYPES as readonly string[]).toContain(r.type); types.add(r.type);
       expect(RELIC_SUBTYPES[r.type]).toContain(r.subtype);
-      const found = r.qualities.filter(q => q.group !== 'Skill'), skill = r.qualities.filter(q => q.group === 'Skill');
-      expect(found.length).toBeGreaterThanOrEqual(1); expect(found.length).toBeLessThanOrEqual(2);
-      expect(skill).toHaveLength(1);
-      expect(RELIC_SKILLS).toContain(skill[0]!.value);
-      expect(new Set(found.map(q => q.group)).size).toBe(found.length);
-      for (const q of found) { expect(FOUND_GROUPS as readonly string[]).toContain(q.group); groups.add(q.group); }
+      expect(r.mods.length).toBeGreaterThanOrEqual(1); expect(r.mods.length).toBeLessThanOrEqual(P.relic.slots);
+      expect(new Set(r.mods.map(m => m.mod)).size).toBe(r.mods.length);
+      for (const m of r.mods) expect(RELIC_MOD[m.mod]).toBeDefined();
       expect(r.star).toBe(1 + (i % 9) * 0.5);
-      expect(r.value).toBe(10 * i); // D-1178: the ticket's whole value (no pick cut, no forge upgrades)
-      expect('craftsmanship' in r).toBe(false);
-      expect('traits' in r).toBe(false);
-      // a Type lean that applied names its Type; a Skill lean that applied names its Skill quality
-      const tl = (r.leans ?? []).filter(l => l.kind === 'Type' && l.hit);
-      if (tl.length) expect(tl.map(l => l.name)).toContain(r.type);
-      const sk = (r.leans ?? []).find(l => l.group === 'Skill' && l.hit);
-      if (sk) expect(skill[0]!.value).toBe(sk.name);
+      expect(r.value).toBe(10 * i); // D-1178: the ticket's whole value
+      for (const k of ['craftsmanship', 'traits', 'qualities', 'leans', 'made']) expect(k in r).toBe(false);
     });
-    expect([...types].sort()).toEqual([...RELIC_TYPES].sort()); // with no Type lean, random of the six
-    expect([...groups].sort()).toEqual(['Attribute', 'Element', 'Style']);
-  });
-  it('a Guaranteed Type lean names the Type', () => {
-    const s = newGame({ seed: 4 });
-    for (const type of RELIC_TYPES) {
-      const leans: Lean[] = [{ group: 'Trait', kind: 'Type', name: type, strength: 'guaranteed' }];
-      expect(newRelic(s, 2, 50, 'x', leans).type).toBe(type);
-    }
+    expect([...types].sort()).toEqual([...RELIC_TYPES].sort()); // random of the six
   });
   it('the reveal on Unknowns makes the relic, loose in the stock, with the ticket\'s line, star and value', () => {
     const s = newGame({ seed: 2 });
@@ -110,10 +93,5 @@ describe('relics.md: value and price', () => {
     expect(ticketValue(t)).toBe(unitTicketValue(2) + 200);
     s.roster.tickets.push(t);
     expect(sellables(s).find(x => x.id === t.id)!.price).toBe(Math.round(ticketValue(t) * P.captives.marketCut));
-  });
-  it('Value\'s bonus: the effect x (1 + 20% a Value star), x2 at 5★ (D-1103 point 766; 0 Value stars: none)', () => {
-    expect(valueBonus({ value: 1 })).toBeCloseTo(1 + P.relic.valueBonus);
-    expect(valueBonus({ value: 0 })).toBeCloseTo(1);
-    expect(valueBonus({ value: valueRow(5) })).toBeCloseTo(2);
   });
 });

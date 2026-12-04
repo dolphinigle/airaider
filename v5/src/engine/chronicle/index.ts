@@ -77,7 +77,7 @@ export const MEMORY_KINDS: Record<string, MemoryKind> = {
 };
 
 /** D-1103 point 753: the building whose workers bring a find from each source (the memory's who). */
-const FIND_BUILDING: Partial<Record<string, string>> = { inn: 'Inn', reliquary: 'Reliquary', captiveMarket: 'Captive Market' };
+const FIND_BUILDING: Partial<Record<string, string>> = { inn: 'Inn', captiveMarket: 'Captive Market' };
 
 // ------------------------------------------------------------ writing
 
@@ -163,7 +163,7 @@ export function chronicleStep(input: GameState, s: GameState, ev: GameEvent[]): 
       case 'find': {
         if (e.at === 'reveal') break; // a met recruit or captive is its joined or captured entry; identifying a relic is its own find moment, not a chronicle entry
         const fromRun = !!run?.result && run.banked.tickets.some(t => t.id === e.ref);
-        // D-1103 point 753: a find a building brought names who worked it (the Inn's Recruiter, the Reliquary's Artisan), so the memory
+        // D-1103 point 753: a find a building brought names who worked it (the Inn's Recruiter), so the memory
         // says who; only a find nobody brought (a Prestige prize, an event) is the whole company's
         const t = s.roster.tickets.find(x => x.id === e.ref), b = t ? FIND_BUILDING[t.from] : undefined;
         const by = !fromRun && b ? [...new Set(s.base.buildings[b]?.jobs.flatMap(j => j.workers) ?? [])] : [];

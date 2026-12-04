@@ -6,7 +6,7 @@ import { describe, expect, it } from 'vitest';
 import { bedsInfirmary, openBeds } from './unlock-helpers';
 import { P, choices, newGame, step } from '../src/engine';
 import {
-  dealRelicLeans, dealUnitLeans, leanText, levelStarCap, newRelic, newMerc, newTicket, rollCurve, rollLeans, starCurve,
+  dealUnitLeans, leanText, levelStarCap, newRelic, newMerc, newTicket, rollCurve, rollLeans, starCurve,
   ticketValue, unitStar, unitTicketStar,
 } from '../src/engine/roster';
 import { claimRungs, makeBuilding, rungAt, rungFor } from '../src/engine/base';
@@ -98,7 +98,7 @@ describe('D-0466 item 4: the ticket star, the budget and the value', () => {
     for (let i = 0; i < 100; i++) {
       const t = newTicket(s, 'relic', 3, 8, 'quest');
       expect(t.star).toBe(3);
-      for (const l of t.leans) if (l.star != null) expect(l.star).toBeLessThanOrEqual(5); // relics.md section 1: no level cap
+      expect(t.leans).toEqual([]); // D-1237: a relic ticket carries its star and Value only
       const u = newTicket(s, 'recruit', 3, 1, 'inn');
       expect(u.star).toBe(unitTicketStar(u.leans));
       expect(u.leans.filter(l => l.group === 'Skill' && ['Melee', 'Ranged', 'Magic', 'Spirit'].includes(l.name)).length).toBeLessThanOrEqual(1); // D-0556: one combat skill
@@ -108,10 +108,10 @@ describe('D-0466 item 4: the ticket star, the budget and the value', () => {
 });
 
 describe('D-0466: every ticket\'s leans appear in the reveal as given (engine first, D-0467)', () => {
-  it('recruits, captives and relics: the met unit and the relic carry the ticket\'s leans in order with their rolls; the event names each', () => {
+  it('recruits and captives: the met unit carries the ticket\'s leans in order with their rolls; the event names each (D-1237: a relic has none)', () => {
     let s = plan(newGame({ seed: 12 }), 'unknowns');
     const ts = [newTicket(s, 'recruit', 4, 1, 'inn'), newTicket(s, 'captive', 3.5, 3, 'quest'), newTicket(s, 'recruit', 5, 1, 'market'), newTicket(s, 'relic', 4, 12, 'quest')];
-    for (const t of ts) expect(t.leans.length).toBeGreaterThan(0);
+    for (const t of ts.slice(0, 3)) expect(t.leans.length).toBeGreaterThan(0);
     s.roster.tickets.push(...ts);
     const r = step(s, { t: 'reveal', ticket: 'all' });
     s = r.state;
@@ -125,7 +125,7 @@ describe('D-0466: every ticket\'s leans appear in the reveal as given (engine fi
       for (const l of m.leans!) if (l.hit && l.group === 'Skill') expect(m.skills[l.name as SkillName]!.star).toBeGreaterThanOrEqual(l.star!);
     }
     const g = s.roster.relics[0]!;
-    expect(g.leans!.map(({ hit: _h, got: _g, ...l }) => l)).toEqual(ts[3]!.leans);
+    expect('leans' in g).toBe(false);
     expect(g.star).toBe(ts[3]!.star); // D-1178: the relic's star is its ticket's
   });
   it('the CLI lists every Unknown\'s leans with their strengths next to the flavor line, and the met Stranger\'s leans with their rolls', () => {
@@ -203,35 +203,13 @@ describe('D-0464 item 2: a unit\'s star is a readout of its skills, never an inp
   });
 });
 
-describe('D-0466 items 5, 8, D-1178: relic tickets', () => {
-  it('a Type lean that applies names the relic\'s Type; one that misses leaves it random', () => {
-    const s = newGame({ seed: 17 });
-    for (let i = 0; i < 100; i++) {
-      const x = newRelic(s, 3, 500, 'x', [{ group: 'Trait', kind: 'Type', name: 'Metalwork', strength: 'probably' }]);
-      if (x.leans![0]!.hit) expect(x.type).toBe('Metalwork');
-      expect(x.value).toBe(500); // D-1178: the ticket's whole value
-    }
-  });
-  it('a found-quality lean that applies is a found quality at its floor or above (no level cap); the relic\'s star is its ticket\'s (no ladder)', () => {
+describe('D-1237: relic tickets', () => {
+  it('a relic\'s star and value are its ticket\'s; no leans', () => {
     const s = newGame({ seed: 18 });
-    for (let i = 0; i < 300; i++) {
-      const g = newRelic(s, 2, 20, 'x', [{ group: 'Element', name: 'Fire', star: 3, strength: 'guaranteed' }, { group: 'Trait', kind: 'Type', name: 'Metalwork', strength: 'maybe' }]);
-      expect(g.qualities.find(q => q.group === 'Element')!.value).toBe('Fire');
-      expect(g.qualities.find(q => q.group === 'Element')!.star).toBeGreaterThanOrEqual(3);
-      expect(g.leans![1]).toMatchObject({ name: 'Metalwork', strength: 'maybe' }); // a Type lean: kept with its roll
-      expect(g.star).toBe(2);
-    }
-    const low = newRelic(s, 2, 3, 'x', [{ group: 'Style', name: 'Tribal', star: 4, strength: 'guaranteed' }]);
-    expect(low.qualities.find(q => q.group === 'Style')!.star).toBeGreaterThanOrEqual(4);
-  });
-  it('a relic ticket\'s leans come from its inherent star\'s budget: at most two of each group', () => {
-    const r = seedRng(19);
-    for (let i = 0; i < 300; i++) {
-      const ls = dealRelicLeans(r, 1 + (i % 9) * 0.5);
-      expect(ls.filter(l => l.kind === 'Type').length).toBeLessThanOrEqual(2);
-      expect(ls.filter(l => l.group === 'Skill').length).toBeLessThanOrEqual(2);
-      expect(ls.filter(l => l.star != null).length).toBeLessThanOrEqual(2);
-      for (const l of ls.filter(x => x.group === 'Skill')) expect(l.star).toBeUndefined();
+    for (let i = 0; i < 50; i++) {
+      const g = newRelic(s, 2, 20, 'x');
+      expect([g.star, g.value]).toEqual([2, 20]);
+      expect(newTicket(s, 'relic', 2, 5, 'quest').leans).toEqual([]);
     }
   });
 });

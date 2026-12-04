@@ -16,11 +16,10 @@
 
 import { P } from '../params';
 import type { Choice, Convert, GameEvent, GameState, Lesson, Merc, WorkLine } from '../types';
-import { err, findUnit, hash, idNum, round1, tally } from '../util';
-import { seedRng } from '../rng';
+import { err, findUnit, idNum, round1, tally } from '../util';
 import { starText } from '../text';
 import { dropLessons, evictUnit, freeCells, freeRooms, houseUnit, lessonsOf, manpowerWarn, trainerOutput, trainersOf } from '../base';
-import { OBEDIENCE, baseLevel, dealRelicType, maxHp, topLevel, unitStar } from './index';
+import { OBEDIENCE, baseLevel, maxHp, topLevel, unitStar } from './index';
 import { PIT, findCaptive, freePens } from './captives';
 
 const EPS = 1e-9;
@@ -131,7 +130,6 @@ function convert(s: GameState, c: Merc, l: Lesson, ev: GameEvent[]): string {
   if (thrall) for (const x of lessonsOf(s).filter(x => x.student === c.id)) { delete x.convert; delete x.progress; delete x.weeks; }
   else { delete c.obedience; dropLessons(s, c.id); }
   Object.assign(c, { thrall, level: topLevel(c), morale: 0, needs: {}, moraleLevel: 1, joined: s.week });
-  if (!thrall) c.relicType = dealRelicType(seedRng(hash(`${s.seed}:winOver:${c.id}`)), 'merc'); // D-1179: a merc's wanted relic Type (a captive was made with a thrall's); hashed, no s.rng draw
   c.hp = maxHp(c);
   (thrall ? ro.thralls : ro.mercs).push(c);
   houseUnit(s, c.id, thrall);

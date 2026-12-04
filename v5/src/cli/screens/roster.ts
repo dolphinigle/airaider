@@ -3,11 +3,11 @@
 import { displayedEpithet, earnedEpithets } from '../../engine/names/epithets';
 import type { GameState, Merc } from '../../engine/types';
 import { ALL_SKILLS, ATTRS, isBattleSkill, traitKindLabel, type SkillName } from '../../engine/data';
-import { originText, ticketCarryText } from '../../engine/index';
+import { originText } from '../../engine/index';
 import {
   P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, freePens, controlView, defianceOf, joinBlock, manpowerWarn, pensFull, pensLines,
-  relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, skillXpNeed, captivePrice, marketSale, captiveWants, brokerLines, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
-  quartersText, roomEffectText, fighterView, abilityLine, hungerStatus, moraleArrowText, moraleSources, type MoraleRow, rareTicket, heldRelicLine, holderOf, relicMenuState, whoText, starUpLines, metWeeksLeft,
+  relicLine, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, skillXpNeed, captivePrice, marketSale, captiveWants, brokerLines, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
+  quartersText, fighterView, abilityLine, hungerStatus, moraleArrowText, moraleSources, type MoraleRow, rareTicket, heldRelicLine, holderOf, relicMenuState, whoText, starUpLines, metWeeksLeft,
   healFeeText, injuryFee, injuryLabel, injuryTenths, worstInjury, ticketFrom, starRarity, xpBoostText, artKey, artTable,
 } from '../../engine/index';
 import { localSetBase } from '../shared-art';
@@ -153,9 +153,9 @@ function captiveCard(s: GameState, c: Merc): string[] {
   ];
 }
 
-/** D-1179: the unit card's relic, read only: the Type it wants and the relic it holds with what it gives (the Relic menu gives it). */
+/** D-1179: the unit card's relic, read only: the relic it holds with what it gives (the Relic menu gives it). */
 function slotLines(s: GameState, m: Merc): string[] {
-  const out = [`  Relic (wants ${m.relicType}; another Type works at half${relicMenuState(s).open ? '; the Relic menu gives it: show relics' : ''}): ${heldRelicLine(s, m)}`];
+  const out = [`  Relic${relicMenuState(s).open ? ' (show relics gives one)' : ''}: ${heldRelicLine(s, m)}`];
   if (quartersText(s, m)) out.push(`  Quarters, its own room goods: ${quartersText(s, m)}`); // D-1136 (D-1103 points 538-540)
   return out;
 }
@@ -176,10 +176,10 @@ export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>
   unknowns: s => {
     const ro = s.roster, out: string[] = [];
     // D-0466, D-0467: each Unknown's leans as data beside its flavor line; a unit ticket's star is computed from them, a relic ticket's is inherent
-    out.push(`Unknowns (${ro.tickets.length}):`, ...ro.tickets.map((t, i) => `  ${i + 1}. ${t.text} (${starRarity(t.star)}) · Lv ${t.level} · from ${ticketFrom(t)}${rareTicket(t) ? ' · RARE FIND' : ''} · ${ticketValue(t)}g\n     leans: ${leansText(t.leans)}${t.kind === 'relic' ? ` · a relic of ${starText(t.star)} (its Type lean names its Type)` : ''}${t.made?.material ? ` · ${ticketCarryText(t)}` : ''}`)); // D-0426 item 4
+    out.push(`Unknowns (${ro.tickets.length}):`, ...ro.tickets.map((t, i) => `  ${i + 1}. ${t.text} (${starRarity(t.star)}) · Lv ${t.level} · from ${ticketFrom(t)}${rareTicket(t) ? ' · RARE FIND' : ''} · ${ticketValue(t)}g\n     leans: ${leansText(t.leans)}`)); // D-0426 item 4
     if (ro.tickets.length) out.push(`  (how sure a lean is: ${STRENGTHS.map(k => `${STRENGTH_GLYPH[k]} ${strengthText(k)}`).join(' · ')}; a starred lean that applies is a floor: its star rolls from it up)`); // X2: the GUI's Icon key, in words
     out.push(...metLines(s));
-    if (ro.relics.length) out.push('Relics:', ...ro.relics.map(x => `  ${x.name} ${starText(x.star)} (${relicSummary(x)})${x.holder ? ` · held by ${holderOf(s, x)?.name ?? '?'}` : ''}`));
+    if (ro.relics.length) out.push('Relics:', ...ro.relics.map(x => `  ${x.name} ${relicLine(x)}${x.holder ? ` · held by ${holderOf(s, x)?.name ?? '?'}` : ''}`));
     const sell = sellables(s);
     if (sell.length) out.push(`Sells for: ${sell.map(x => `${x.name} ${x.price}g`).join(' · ')}`);
     return out;

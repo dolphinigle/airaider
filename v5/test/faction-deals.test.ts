@@ -232,8 +232,10 @@ describe('the board and the office (D-1103 points 397-402)', () => {
     // D-1179: the relic weight 1.33 → 0.181 (one relic a merc, less the Reliquary's), the other weights refitted: the kinds moved again
     // D-1103 points 710-711 (the Reliquary outside R63, the relic weight 0.181 → 0.335; the toggles back): the kinds moved again
     // D-1103 point 977 (P.loot.ticketWeights refitted on the paper: recruit 0.189 → 0.41, relic 0.335 → 0.977; the goods' values re-derived): the kinds moved again
-    expect(kinds).toEqual({ box: 18, favour: 42, goods: 61, heal: 1, 'raise:specific': 10, 'raise:volatile': 1, recruit: 24, relic: 26,
-      'skillXp:generic': 15, 'skillXp:random': 58, 'skillXp:specific': 27 });
+    // D-1237: a relic ticket deals no leans (no s.rng draws), so the kinds moved again
+    // D-1238: the ticket weights refitted with the orb rows (0.462 / 0.262 / 1.24 / 0.412), so the dealt counts moved
+    expect(kinds).toEqual({ box: 18, favour: 38, goods: 56, 'raise:best': 1, 'raise:specific': 9, 'raise:volatile': 1, recruit: 21, relic: 40,
+      'skillXp:generic': 14, 'skillXp:random': 66, 'skillXp:specific': 33 });
   });
   it('a won faction quest pays its free favour; a lost one pays none', () => {
     const s = withFavour({ woods: 40 }), q = makeBoard(s)[0]!;

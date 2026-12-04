@@ -7,9 +7,9 @@ import { P, choices, newGame } from '../src/engine';
 import { DREADS, JOBS, NEED_BUILDING, RESEARCH_NODES, needName } from '../src/engine/data';
 import {
   TORTURE, buildingWp, consumeNeeds, controlNow, controlShare, controlView, controlWarning, defianceOf, defianceSum, houseUnit, itemPoints, itemWp,
-  makeBuilding, needItems, nodeCost, noFed, relicMorale, runHomeWork, servicePoints, setMorale, treeOf,
+  makeBuilding, needItems, nodeCost, noFed, relicMorale, runHomeWork, servicePoints, setMorale, syncWorn, treeOf,
 } from '../src/engine/base';
-import { hungerWeek, newMerc, penCap, pensOpen, valueBonus } from '../src/engine/roster';
+import { hungerWeek, newMerc, penCap, pensOpen, reliquaryE } from '../src/engine/roster';
 import type { GameEvent, GameState, Merc, Relic } from '../src/engine/types';
 
 function game(seed = 3): GameState {
@@ -172,12 +172,13 @@ describe('D-1063, D-1064: three thrall needs from goods only', () => {
 });
 
 describe('D-1063, D-1179: a thrall\'s relic mirrors a merc\'s, Terror for Morale', () => {
-  it('its star x cellRelicPerPoint x Value\'s bonus, once it works (the Reliquary at tier 2)', () => {
+  it('its Morale mod\'s star x cellRelicPerPoint x the Reliquary\'s Effectiveness, once it works (the Reliquary at tier 2)', () => {
     const s = game(), [t] = thralls(s, 1);
     s.base.buildings.Reliquary = makeBuilding('Reliquary');
     s.base.buildings.Reliquary.tier = 2; s.base.buildings.Reliquary.nodes.t2 = 1;
-    const r: Relic = { id: 'r1', name: 'Old Chain', type: t!.relicType, star: 2, value: 0, qualities: [], holder: t!.id, given: 0, text: '' };
+    const r: Relic = { id: 'r1', name: 'Old Chain', type: 'Metalwork', star: 2, value: 0, mods: [{ mod: 'morale', star: 2 }], holder: t!.id, given: 0, text: '' };
     s.roster.relics.push(r);
-    expect(relicMorale(s, t!)).toBeCloseTo(r.star * P.morale.cellRelicPerPoint * valueBonus(r)); // Value's bonus (relics.md section 4)
+    syncWorn(s);
+    expect(relicMorale(s, t!)).toBeCloseTo(2 * P.morale.cellRelicPerPoint * reliquaryE(s)); // D-1237
   });
 });

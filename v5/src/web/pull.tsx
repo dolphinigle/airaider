@@ -7,16 +7,17 @@
 //   'Meet them ▸' / 'Later' (both close it, as Keep did; Meet them also brings the met Strangers into view). prefers-reduced-motion:
 //   every card at once.
 // - one ticket: the careful reveal on one big card: each lean chip stamps ✓ or ✗ (its odds in the tip), a floor climbs a star row
-//   to where it landed ('▲ above the floor!'), free rolls and traits pop onto the card, a relic's qualities and Type; Next,
+//   to where it landed ('▲ above the floor!'), free rolls and traits pop onto the card, a relic's mods (D-1237); Next,
 //   Auto, Skip. Each step's words are its pip's tip (the CLI prints them).
 
 import { createContext, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import type { GameEvent, GameState, LeanResult, Relic } from '../engine/types';
 import type { PullCard, RevealStep } from '../engine/index';
 import { BASE_GLYPH, leanIcon, leanShape, leanTip, pullCards, pullKindName, pullMetNote, pullOrder, pullRarity, pullSummary, revealSteps } from '../engine/index';
-import { HitMark, Icon, IconKey, LeanChip, LeanChips, QualityStar, SkillStar, StarRow, TicketStar, TraitIcon, starNum, tipProps } from './icons';
+import { HitMark, Icon, IconKey, LeanChip, LeanChips, SkillStar, StarRow, TicketStar, TraitIcon, starNum, tipProps } from './icons';
 import { KIND_ICON } from './look';
 import { qualityIcon } from './AttrIcon';
+import { Coins, ModSlots, RelicArt } from './RelicBits';
 import './pull.css';
 
 const reduced = (): boolean => { try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch { return false; } };
@@ -43,7 +44,7 @@ function Back({ c, hide }: { c: PullCard; hide?: boolean }) {
       <span className="pc-no corner">#{c.no}</span>
       <span className="pc-kind" role="img" aria-label={pullKindName(c.kind)} {...tipProps([pullKindName(c.kind), `Lv ${c.level}`])}>{KIND_ICON[c.kind] ?? '❔'}</span>
       <TicketStar kind={c.kind} star={c.star} size="md" />
-      <LeanChips leans={c.promised.map(bare)} />
+      {c.kind !== 'relic' && <LeanChips leans={c.promised.map(bare)} />}
       <span className="pc-shine" aria-hidden="true" />
     </div>
   );
@@ -51,14 +52,24 @@ function Back({ c, hide }: { c: PullCard; hide?: boolean }) {
 
 /** D-1103 point 734: the revealed relic as it stands now, so its lore shows here too (the AI writes it after the reveal; the card fills in). */
 const RelicNow = createContext<(ref: string) => Relic | undefined>(() => undefined);
-/** A relic's lore (the AI's) and its crafter, under its qualities; nothing until the lore is written (none with the AI off). */
+/** A relic's lore (the AI's), under its mods; nothing until the lore is written (none with the AI off). */
 function Lore({ c }: { c: PullCard }) {
   const r = useContext(RelicNow)(c.ref);
   if (!r || !r.text) return null;
-  return <p className="pc-lore" data-testid="pull-lore">{r.text}{r.made ? <span className="pc-by"> · made by {r.made.name}</span> : null}</p>;
+  return <p className="pc-lore" data-testid="pull-lore">{r.text}</p>;
 }
 
-/** What came out: a unit's star (display only), name, skills and who they are; a relic's star, name, Type and qualities. */
+/** D-1237: a revealed relic's three slots (its mods at the Reliquary's Effectiveness as the engine wrote them, the empty ones as sockets), chips edged in their rarity colour. */
+function PullMods({ c }: { c: PullCard }) {
+  return <div className="pc-mods"><ModSlots mods={c.mods.map(m => ({ mod: m.mod, star: m.star }))} row /></div>;
+}
+/** The revealed relic's picture in its rarity ring (read live: the AI may pick its subtype after the reveal). */
+function RelicNowArt({ c }: { c: PullCard }) {
+  const r = useContext(RelicNow)(c.ref);
+  return r ? <RelicArt r={r} className="lg pc-relic" /> : null;
+}
+
+/** What came out: a unit's star (display only), name, skills and who they are; a relic's star, picture, name, Value and mods (D-1237). */
 function Got({ c }: { c: PullCard }) {
   if (!c.found) return <p className="pc-gone" {...tipProps([c.result])}>{c.name || '…'}</p>;
   if (c.kind === 'relic') return (
@@ -66,9 +77,10 @@ function Got({ c }: { c: PullCard }) {
       <div className="gstar">
         <StarRow n={c.got} size="lg" tip={[`Star ${starNum(c.got)}`, 'its rarity']} focus />
       </div>
-      <div className="gname">{BASE_GLYPH} {c.name}</div>
-      {c.type && <div className="note small">{c.type}</div>}
-      <div className="sks">{c.qualities.map((q, i) => <QualityStar key={i} group={q.group} value={q.value} star={q.star} lean={q.lean} />)}</div>
+      <RelicNowArt c={c} />
+      <div className="gname">{c.name}</div>
+      {c.value != null && <Coins value={c.value} />}
+      <PullMods c={c} />
       <Lore c={c} />
     </>
   );
@@ -229,7 +241,7 @@ function CarefulCard({ c, steps, n }: { c: PullCard; steps: RevealStep[]; n: num
               {at == null ? <LeanChip l={bare(l)} /> : <LeanChip l={l} noLand={!floors.has(l.name)} extra={`${pc(at)} to apply`} />}
             </span>;
           })}
-          {!c.promised.length && <LeanChips leans={[]} />}
+          {!c.promised.length && !mat && <LeanChips leans={[]} />}
         </div>
         {cur?.k === 'floor' && <Climb key={n} x={cur} />}
         <Divider />
@@ -237,10 +249,12 @@ function CarefulCard({ c, steps, n }: { c: PullCard; steps: RevealStep[]; n: num
           {star != null ? <StarRow n={star} size="lg" tip={[mat ? `Star ${starNum(star)}` : `Unit star ${starNum(star)}`]} focus /> : <span className="cc-hold" aria-hidden="true">?</span>}
           {mat && ladder?.climbed && <span className="upb pop" {...tipProps(['Surprise upward', `the ladder climbed to ${starNum(ladder.star + 0.5)}`])}>⤴</span>}
         </div>
-        {final && <div className="gname pop">{mat ? `${BASE_GLYPH} ` : ''}{c.name}</div>}
+        {final && mat && <div className="pop"><RelicNowArt c={c} /></div>}
+        {final && <div className="gname pop">{c.name}</div>}
+        {final && mat && c.value != null && <div className="pop"><Coins value={c.value} /></div>}
         {!mat && skills.length > 0 && <div className="sks">{skills.map(k => <span key={k.name} className="pop"><SkillStar name={k.name} star={k.star} battle={k.battle} lean={k.lean} /></span>)}</div>}
         {!mat && (who || final) && c.traits.length > 0 && <div className="sks">{c.traits.map(t => <span key={t.name} className="pop"><TraitIcon kind={t.kind} name={t.name} lean={t.lean} /></span>)}</div>}
-        {mat && (free || final) && c.qualities.length > 0 && <div className="sks">{c.qualities.map((q, i) => <span key={i} className="pop"><QualityStar group={q.group} value={q.value} star={q.star} lean={q.lean} /></span>)}</div>}
+        {mat && (free || final) && <div className="pop"><PullMods c={c} /></div>}
         {mat && final && <Lore c={c} />}
       </div>
     </div>

@@ -1,41 +1,33 @@
-// engine/roster/relics: relics drop finished (D-1178; docs/design/relics.md). A relic Unknown reveals a relic at once: its star (rarity)
-// and value come from its ticket, its Type from its Type lean (else random of the six), its subtype from the AI's pick (else dealt), its
-// qualities from the ticket's roll (the one ticket formula). No Forge, no Craftsmanship, no traits. Numbers: P.relic.
+// engine/roster/relics: relics roll mods (D-1236, D-1237; D-1103 points 985-994; docs/design/relics.md). A relic Unknown reveals a relic
+// at once: its star and Value come from its ticket, its mods are rolled (how many by its star, which by its Value's mod types, how rare by
+// its star), its Type is random of the six and its subtype the AI's pick (else dealt): both flavour. Two orbs work on relics: a reroll
+// redraws every mod, an exalt fills an empty slot; the Reliquary hunts a skill mod with reroll orbs. Numbers: P.relic.
 //
-// Hook contract as in index.ts: commands get the state step() cloned; randomness only from s.rng.
+// Hook contract as in index.ts: commands get the state step() cloned; randomness only from s.rng (an orb's use: its own dice).
 
 import { P } from '../params';
-import { int, pick, weighted, type RngState } from '../rng';
-import { FOUND_GROUPS, QUALITY_VALUES, RELIC_SKILLS, RELIC_TYPES, isBattleSkill, type QualityGroup, type RelicType } from '../data';
-import type { GameState, Lean, LeanResult, Merc, Quality, Relic, RelicMade, TicketKind } from '../types';
+import { float, pick, weighted, type RngState } from '../rng';
+import { HALF_STARS, RELIC_MOD, RELIC_MODS, RELIC_TYPES, isWorkSkill, type RelicModDef } from '../data';
+import type { GameState, Merc, Relic, RelicMod, TicketKind, WornEffect } from '../types';
 import { newId } from '../util';
 import { relicName, relicRequest, relicSubtype, starText, ticketLine } from '../text';
-import { dealRelicLeans, leanChance, rollCurve, rollLeans } from './tickets';
-import { RELIQUARY, holderOf, relicHolders, relicOf, relicWorks, thrallRelicsOpen, worksFrom } from '../base';
+import { RELIQUARY, activeNodes, activeTier, holderOf, jobsOf, relicHolders, relicOf, relicWorks, worksFrom } from '../base';
 import { pensOpen } from './captives';
-import { outsideValue, thingPrice, valueBonus, valueStar } from './value';
-import { roomEffectText, typeFit } from './index';
-import { carryOver, madeText } from './artisan';
+import { outsideValue, thingPrice, valueStar } from './value';
+import { RARITY, boxIr, tierOdds } from '../loot/table';
 
-/**
- * D-1179 (D-1103 point 703): where relics go, in plain words for both UIs: the Relic menu once the Reliquary stands (thralls from its
- * tier 2), else what opens it.
- */
+/** D-1179 (D-1103 point 703): where relics go, in plain words for both UIs: the Relic menu once the Reliquary stands (thralls from its
+ *  tier 2), else what opens it. */
 export function relicMenuState(s: GameState): { open: boolean; thralls: boolean; state: string } {
   const b = s.base.buildings[RELIQUARY], t = P.slots.thrallTier;
-  if (!b) return { open: false, thralls: false, state: `Build the ${RELIQUARY} to open the Relic menu: there every merc is given one relic (thralls from its tier ${t}). Until then relics wait in the stock or sell at the Market.` };
-  const thralls = thrallRelicsOpen(s);
-  return { open: true, thralls, state: `The Relic menu is open: every merc holds one relic${thralls ? ', and every thrall' : `; thralls from the ${RELIQUARY}'s tier ${t}`}.` };
+  if (!b) return { open: false, thralls: false, state: `Build the ${RELIQUARY} to give relics. Until then they wait or sell.` };
+  const thralls = b.tier >= t;
+  return { open: true, thralls, state: thralls ? 'Every merc and thrall holds one relic.' : `Every merc holds one relic; thralls from the ${RELIQUARY}'s tier ${t}.` };
 }
 
-/**
- * The Unknown kinds that can be dealt now (quest drops, a free Unknown): recruit and relic always (D-1178: a relic from week 1), a captive
- * only once the pens stand (D-0428: the Captive Yard).
- */
+/** The Unknown kinds that can be dealt now: recruit and relic always (D-1178), a captive once the pens stand (D-0428). */
 export const ticketKinds = (s: GameState): TicketKind[] => (['recruit', 'captive', 'relic'] as TicketKind[]).filter(k => k !== 'captive' || pensOpen(s));
-/** A dealt kind's weight (P.quest.unknownKinds), 0 for a kind not dealt now. */
-// D-1061: once the pens stand a captive is the recruit's alternative: recruits and captives share the recruit's weight (people do not double,
-// the relics keep their share)
+/** A dealt kind's weight (P.quest.unknownKinds), 0 for a kind not dealt now. D-1061: once the pens stand recruits and captives share the recruit's weight. */
 export const kindWeight = (s: GameState, k: TicketKind): number => {
   const ks = ticketKinds(s), w = P.quest.unknownKinds;
   if (!ks.includes(k)) return 0;
@@ -45,140 +37,190 @@ export const kindWeight = (s: GameState, k: TicketKind): number => {
 /** One Unknown kind drawn by the weights of the kinds dealt now. */
 export const drawKind = (s: GameState): TicketKind => weighted(s.rng, ticketKinds(s), k => kindWeight(s, k));
 
-// ------------------------------------------------------------ the roll (relics.md section 1)
+// ------------------------------------------------------------ the pool and the roll (D-1237, D-1103 point 994)
 
-function pickSome<T>(r: RngState, xs: readonly T[], n: number): T[] {
-  const pool = xs.slice(), out: T[] = [];
-  while (out.length < n && pool.length) out.push(pool.splice(int(r, 0, pool.length - 1), 1)[0]!);
+/** A half star, clamped to 1-5. */
+const half = (x: number): number => Math.max(1, Math.min(5, Math.round(x * 2) / 2));
+/** An entry's rarity tier: 2 x (star - 1) + its kind's shift (D-1237: Common at 1★, one tier a half star). */
+export const entryTier = (def: Pick<RelicModDef, 'kind'>, star: number): number => 2 * (star - 1) + (P.relic.shift[def.kind] ?? 0);
+/** D-1237: does the mod have an entry at this star (Damage and HP from 3★; never past Mythic++)? */
+export const hasEntry = (def: RelicModDef, star: number): boolean => star >= (P.relic.minStar[def.kind] ?? 1) && entryTier(def, star) <= RARITY.length - 1;
+/** D-1103 point 994: the Value star a mod kind opens at. */
+export const modGate = (def: Pick<RelicModDef, 'kind'>): number => P.relic.valueGate[def.kind] ?? 1;
+/** Can a relic of this value roll this mod (its Value opens the mod's type)? A value under the 1★ row counts as 1★. */
+export const modOpen = (def: RelicModDef, value: number): boolean => Math.max(1, valueStar(value)) >= modGate(def);
+/** A mod on a relic, its rarity tier. */
+export const modTier = (m: RelicMod): number => { const d = RELIC_MOD[m.mod]; return d ? entryTier(d, m.star) : 0; };
+/** D-1236: the relic's rarity: its rarest mod's tier (-1: no mod). */
+export const relicTier = (r: Pick<Relic, 'mods'>): number => Math.max(-1, ...r.mods.map(modTier));
+
+/**
+ * D-1237, D-1103 point 994: one entry drawn for a relic of `star` and `value`, never a mod it holds: among the entries its Value's mod types
+ * allow, at or under its star (P.relic.overCap of draws: over it, up to a star more), each weighted by its tier's odds in a lootbox of the
+ * relic's star (loot tierOdds(boxCap, boxIr(star))). Null: nothing left to draw.
+ */
+export function drawMod(r: RngState, star: number, value: number, held: readonly string[] = [], minStar = 1, only?: (d: RelicModDef) => boolean): RelicMod | null {
+  const odds = tierOdds(P.loot.boxCap, boxIr(star)), over = float(r) < P.relic.overCap;
+  const pool = (hi: (x: number) => boolean): RelicMod[] => RELIC_MODS.filter(d => !held.includes(d.id) && modOpen(d, value) && (!only || only(d)))
+    .flatMap(d => HALF_STARS.filter(x => x >= minStar && hasEntry(d, x) && hi(x)).map(x => ({ mod: d.id, star: x })));
+  let c = over ? pool(x => x > star && x <= star + 1) : [];
+  if (!c.length) c = pool(x => x <= star);
+  if (!c.length) return null;
+  return weighted(r, c, e => odds[modTier(e)] ?? 0);
+}
+/** D-1236: how many slots a relic's star fills, by P.relic.count (one / two / three, %). */
+export function rollCount(r: RngState, star: number): number {
+  const o = P.relic.count[half(star)] ?? [100], x = float(r) * o.reduce((a, b) => a + b, 0);
+  let acc = 0;
+  for (let i = 0; i < o.length; i++) { acc += o[i]!; if (x < acc) return i + 1; }
+  return 1;
+}
+/** `n` mods drawn for a relic, never the same mod twice. */
+export function rollMods(r: RngState, star: number, value: number, n: number): RelicMod[] {
+  const out: RelicMod[] = [];
+  for (let i = 0; i < n; i++) { const m = drawMod(r, star, value, out.map(x => x.mod)); if (!m) break; out.push(m); }
   return out;
 }
 
 /**
- * The found qualities (D-0427, D-0466 items 3, 6): 1–2 from Element, Style and Attribute, one per group; each found-quality lean
- * that applied is one of them, its star on the one curve from 1★ with the stars below the lean removed (a floor); the rest roll
- * free on the one curve (D-0464).
+ * D-1236: a relic, made at the reveal of a relic Unknown (its star, value and line): its mods rolled, its Type random of the six, its
+ * subtype dealt (the AI's relic call may name it and pick another) and loose in the stock.
  */
-export function rollFound(r: RngState, leans: readonly LeanResult[] = []): Quality[] {
-  const f = P.relic, hit = leans.filter(l => l.hit && l.star != null && l.group !== 'Skill' && l.group !== 'Trait');
-  const n = Math.max(hit.length, weighted(r, f.foundCount.map((_, i) => i + 1), k => f.foundCount[k - 1]!));
-  const out: Quality[] = hit.map(l => ({ group: l.group as QualityGroup, value: l.name, star: rollCurve(r, l.star!, 5, 1) }));
-  const free = (FOUND_GROUPS as readonly QualityGroup[]).filter(g => !out.some(q => q.group === g));
-  for (const group of pickSome(r, free, n - out.length)) out.push({ group, value: pick(r, QUALITY_VALUES[group]), star: rollCurve(r, 1, 5, 1) });
-  return out;
-}
-
-/**
- * relics.md section 1 (D-1096 points 47, 54; D-1178): a relic ticket's roll at its reveal, the one ticket formula (a recruit's): every lean
- * rolls at its strength first, then the Type (its strongest Type lean that applied names it, else random of the six: Claude's reading of
- * "a ticket's Type lean names its Type"), the found qualities (a starred lean that applied a floor), then its one Skill quality (a Skill
- * lean that applied names it, else a random one; its star on the one curve from 1★). Its star is the ticket's (its rarity).
- */
-export function rollRelic(r: RngState, star: number, leans: readonly Lean[]): Pick<Relic, 'star' | 'type' | 'subtype' | 'qualities' | 'leans'> {
-  const rolled = rollLeans(r, leans);
-  const lean = rolled.filter(l => l.kind === 'Type' && l.hit).sort((a, b) => leanChance(b) - leanChance(a))[0], leaned = lean?.name as RelicType | undefined;
-  const type = leaned && RELIC_TYPES.includes(leaned) ? leaned : pick(r, RELIC_TYPES);
-  const subtype = leaned === type ? lean?.subtype : undefined; // D-1182 (point 723): a crafted relic's subtype lean names its subtype
-  const qualities = rollFound(r, rolled), skill = rolled.find(l => l.group === 'Skill' && l.hit)?.name ?? pick(r, RELIC_SKILLS);
-  qualities.push({ group: 'Skill', value: skill, star: rollCurve(r, 1, 5, 1) });
-  const got = (l: LeanResult): LeanResult => { const q = qualities.find(x => x.group === l.group && x.value === l.name); return l.kind !== 'Type' && q ? { ...l, got: q.star } : l; };
-  return { star, type, ...(subtype ? { subtype } : {}), qualities, leans: rolled.map(got) };
-}
-
-/**
- * D-1178: a relic, made at the reveal of a relic Unknown (its star, value, line and leans): rolled, named (its Style, else Element, and its
- * dealt subtype; the AI's relic call may name it and pick another subtype) and loose in the stock. `prefer`: the Types a prize must be
- * dealt from (D-1179: the Types the units without a relic want): its own Type when it is one of them, else the first.
- */
-export function newRelic(s: GameState, star: number, value: number, text: string, leans: readonly Lean[] = [], prefer: readonly RelicType[] = [], made?: RelicMade): Relic {
-  const id = newId(s, 'r'), base = rollRelic(s.rng, star, leans);
-  // D-1182 (D-1103 points 719, 721): a crafted relic's material may carry a quality over (s.rng, after the roll)
-  const { carried, ...rolled } = made?.material ? carryOver(s.rng, base, made.material) : { ...base, carried: undefined };
-  const type = prefer.length && !prefer.includes(rolled.type) ? prefer[0]! : rolled.type;
-  const lead = rolled.qualities.find(q => q.group === 'Style')?.value ?? rolled.qualities.find(q => q.group === 'Element')?.value ?? null;
-  // D-1178: the AI's relic call may pick another (text/ai.ts applyRelic); D-1182 (point 723): a crafted relic's leaned subtype is fixed
-  const subtype = (type === rolled.type ? rolled.subtype : undefined) ?? relicSubtype(s, id, type);
-  // D-1181 `made`: a Reliquary relic's crafter and material (its text then '': the AI's relic call writes its lore, none with the AI off);
-  // D-1182: what carried from the material, stored
-  const mine = made ? { ...made, ...(carried ? { carried: { ...made.carried, ...carried } } : {}) } : undefined;
-  const relic: Relic = { id, name: relicName(s, id, type, lead, subtype), ...rolled, type, subtype, value: Math.round(value), holder: null, text, ...(mine ? { made: mine } : {}) };
+export function newRelic(s: GameState, star: number, value: number, text: string): Relic {
+  const id = newId(s, 'r'), mods = rollMods(s.rng, star, value, rollCount(s.rng, star)), type = pick(s.rng, RELIC_TYPES);
+  const subtype = relicSubtype(s, id, type);
+  const relic: Relic = { id, name: relicName(s, id, type, subtype), type, subtype, star, value: Math.round(value), mods, holder: null, text };
   s.roster.relics.push(relic);
   relicRequest(s, relic);
   return relic;
 }
 
-/** A relic ticket's Type leans (the Types it leans to). */
-export const typeLeans = (x: Pick<Relic, 'leans'>): LeanResult[] => (x.leans ?? []).filter(l => l.group === 'Trait' && l.kind === 'Type');
-
-/** A quality as the screens write it: "Style: Tribal 4★". */
-export const qualityText = (q: Quality): string => `${q.group}: ${q.value} ${starText(q.star)}`;
-/** The Value quality in words: "Value 3★ (412 gold)". */
-export const valueText = (x: { value: number }): string => `Value ${starText(valueStar(x.value))} (${Math.round(x.value)} gold)`;
-
-/**
- * D-0426 item 4, D-1027 (prestige.md "The ladder"): the first relic prize, finished: a relic at `star` (leans dealt as a relic ticket's,
- * its value an outside ticket's at `level`, Claude's). D-1179: its Type is one a merc holding no relic wants (else any merc's), so it can
- * be given at once (D-0426 item 5); `prefer` when given.
- */
-export function prizeRelic(s: GameState, star: number, level: number, prefer?: readonly RelicType[]): Relic {
-  const leans = dealRelicLeans(s.rng, star), free = s.roster.mercs.filter(m => !relicOf(s, m.id));
-  const asks = prefer?.length ? [...prefer] : (free.length ? free : s.roster.mercs).map(m => m.relicType);
-  return newRelic(s, star, outsideValue(level), ticketLine(s, { id: `p${s.nextId}`, kind: 'relic', star, leans }), leans, asks);
+/** D-0426 item 4, D-1027: a Prestige prize relic, finished: a relic at `star`, its value an outside ticket's at `level`. */
+export function prizeRelic(s: GameState, star: number, level: number): Relic {
+  return newRelic(s, star, outsideValue(level), ticketLine(s, { id: `p${s.nextId}`, kind: 'relic', star, leans: [] }));
 }
 
-/** A relic in one line for the screens: its Type and subtype, Value and qualities. */
-export const relicLine = (r: Relic): string =>
-  `${r.type}${r.subtype ? ` (${r.subtype})` : ''}, ${valueText(r)}; ${r.qualities.map(qualityText).join(', ')}`;
+// ------------------------------------------------------------ what a relic does (D-1237)
 
-/** relics.md section 5 (D-1096 points 10, 29): what the Market pays for a relic: its price (star line + value) x P.captives.marketCut. */
+/** D-1236: the Reliquary's Effectiveness, which multiplies every held relic's mods: 1 + a tier step's (the Warehouse's rule, D-0968); 1 without one. */
+export function reliquaryE(s: GameState): number {
+  const b = s.base.buildings[RELIQUARY];
+  return b ? 1 + P.base.tierStepMod * (activeTier(activeNodes(s, b)) - 1) : 1;
+}
+/** The building a unit can work a building mod's Job at (it holds the Job's skill, a common one, or the Job takes anyone). */
+const canWorkAt = (u: Merc, building: string): boolean => jobsOf(building).some(j => j.kind === 'worker' && (!j.skill || isWorkSkill(j.skill) && (!!u.skills[j.skill as keyof Merc['skills']] || j.skill === 'Nature' || j.skill === 'Athletics')));
+/** D-1237: does a mod act on this unit ("(1) it does nothing" when not): a skill it holds, any attribute, a building whose Job it can work,
+ *  Damage and HP on a merc, Morale and Thrifty always. */
+export function modFits(u: Merc, m: RelicMod): boolean {
+  const d = RELIC_MOD[m.mod];
+  if (!d) return false;
+  switch (d.kind) {
+    case 'skill': return !!u.skills[d.skill!];
+    case 'building': return canWorkAt(u, d.building!);
+    case 'damage': case 'hp': return !u.thrall;
+    default: return true;
+  }
+}
+/** D-1237: a relic's effect on a unit, every mod at its size x the Reliquary's Effectiveness `e` (a mod that does not fit adds nothing). */
+export function relicEffect(r: Pick<Relic, 'id' | 'mods'>, u: Merc, e = 1): WornEffect {
+  const out: WornEffect = { relic: r.id, skills: {}, attrs: {} }, z = P.relic.size;
+  for (const m of r.mods) {
+    const d = RELIC_MOD[m.mod];
+    if (!d || !modFits(u, m)) continue;
+    const x = m.star * e;
+    switch (d.kind) {
+      case 'skill': out.skills[d.skill!] = (out.skills[d.skill!] ?? 0) + Math.round(x * z.skillTenths); break;
+      case 'attr': out.attrs[d.attr!] = (out.attrs[d.attr!] ?? 0) + Math.round(x * z.attrTenths); break;
+      case 'building': (out.work ??= {})[d.building!] = (out.work?.[d.building!] ?? 0) + x * z.building; break;
+      case 'damage': out.damage = (out.damage ?? 0) + x * z.damage; break;
+      case 'hp': out.hp = (out.hp ?? 0) + x * z.hp; break;
+      case 'morale': out.morale = (out.morale ?? 0) + x * (u.thrall ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint); break;
+      case 'thrifty': out.thrifty = Math.min(0.9, (out.thrifty ?? 0) + x * z.thrifty); break;
+    }
+  }
+  return out;
+}
+
+const n1 = (x: number): string => String(Math.round(x * 10) / 10);
+const pc = (x: number): string => `${Math.round(x * 100)}%`;
+/** A mod in the fewest words, at the Reliquary's Effectiveness `e`: "+1.5 Melee", "+1 STR", "+18% Smithy", "+12% damage", "+5.3 Morale", "−18% goods". */
+export function modText(m: RelicMod, e = 1): string {
+  const d = RELIC_MOD[m.mod], x = m.star * e, z = P.relic.size;
+  if (!d) return m.mod;
+  switch (d.kind) {
+    case 'skill': return `+${n1((x * z.skillTenths) / 10)} ${d.skill}`;
+    case 'attr': return `+${n1((x * z.attrTenths) / 10)} ${d.attr}`;
+    case 'building': return `+${pc(x * z.building)} ${d.building}`;
+    case 'damage': return `+${pc(x * z.damage)} damage`;
+    case 'hp': return `+${pc(x * z.hp)} HP`;
+    case 'morale': return `+${n1(x * P.morale.roomRelicPerPoint)} Morale`;
+    case 'thrifty': return `−${pc(x * z.thrifty)} goods`;
+  }
+}
+/** A relic's mods in one line (the text UI), empty slots as "·": "+1.5 Melee, +18% Smithy, ·". */
+export const modsLine = (r: Pick<Relic, 'mods'>, e = 1): string => [...r.mods.map(m => `${modText(m, e)} ${starText(m.star)}`), ...Array(Math.max(0, P.relic.slots - r.mods.length)).fill('·')].join(', ');
+/** The rarity word of a tier ('' under 0). */
+export const tierWord = (t: number): string => (t < 0 ? '' : RARITY[Math.min(RARITY.length - 1, t)]!);
+
+/** A relic in one line for the screens: its star, Value and mods. */
+export const relicLine = (r: Relic, e = 1): string => `${starText(r.star)} · Value ${starText(Math.max(1, valueStar(r.value)))} · ${modsLine(r, e)}`;
+/** D-1096: the Value star in words: "Value 3★ (412 gold)". */
+export const valueText = (x: { value: number }): string => `Value ${starText(Math.max(1, valueStar(x.value)))} (${Math.round(x.value)} gold)`;
+/** relics.md (D-1096 points 10, 29): what the Market pays for a relic: its price (star line + value) x P.captives.marketCut. */
 export const marketPrice = (x: { star: number; value: number }): number => Math.round(thingPrice(x) * P.captives.marketCut);
 
-// ------------------------------------------------------------ the Relic menu (D-1179; relics.md section 4)
+// ------------------------------------------------------------ the Relic menu (D-1179; D-1237)
 
-/**
- * D-1179: what a relic gives a unit, for the Relic menu and both UIs: its Type fit (1, or half off the Type it wants), the effect line
- * (its skill, attribute and fight qualities at the unit's level, then its Morale or Terror, all x the fit), and one key number, its
- * power: the stars that land on the unit (a Skill quality on a skill or class it holds, an Attribute quality, and the relic's own star
- * for Morale), x Value's small bonus and the fit (Claude's: the sort key the menu and the auto-player rank by).
- */
-export interface RelicFor { relic: Relic; fit: number; wrong: boolean; power: number; effect: string; morale: number; holder: Merc | undefined; works: number | null; lands: boolean[] }
-const isMagicClass = (k: string): boolean => k === 'Magic' || k === 'Spirit';
-/** Does a Skill quality land on the unit (a work skill it holds, or Combat / Magic with a battle skill of that umbrella)? */
-const qualityLands = (u: Merc, v: string): boolean => {
-  if (v === 'Combat') return Object.keys(u.skills).some(k => isBattleSkill(k) && !isMagicClass(k));
-  if (v === 'Magic') return Object.keys(u.skills).some(k => isBattleSkill(k) && isMagicClass(k));
-  return !!u.skills[v as keyof Merc['skills']];
-};
-/** The Morale (a thrall's Terror) a relic would add to a unit (base week's relicMorale, before the next-week rule). */
-export const relicMoraleFor = (u: Merc, r: Relic): number => r.star * (u.thrall ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint) * valueBonus(r) * typeFit(u, r);
-/** The key number: the stars that land on the unit x Value's bonus x the Type fit, to one decimal. */
-export function relicPower(u: Merc, r: Relic): number {
-  const stars = r.qualities.reduce((a, q) => a + (q.group === 'Attribute' || (q.group === 'Skill' && qualityLands(u, q.value)) ? q.star : 0), 0) + r.star;
-  return Math.round(stars * valueBonus(r) * typeFit(u, r) * 10) / 10;
-}
+/** What a relic gives a unit, for the Relic menu and both UIs: which mods fit (`lands`), the sort key (`power`: the stars that fit, Claude's)
+ *  and the effect line at the Reliquary's Effectiveness. */
+export interface RelicFor { relic: Relic; power: number; effect: string; holder: Merc | undefined; works: number | null; lands: boolean[] }
+/** The sort key: the stars of the mods that fit the unit (a building mod's only where it can work). */
+export const relicPower = (u: Merc, r: Pick<Relic, 'mods'>): number => r.mods.reduce((a, m) => a + (modFits(u, m) ? m.star : 0), 0);
 export function relicFor(s: GameState, u: Merc, r: Relic): RelicFor {
-  const fit = typeFit(u, r), morale = relicMoraleFor(u, r), fx = roomEffectText(r, u);
-  const effect = [fx === 'no Skill or Attribute quality' ? '' : fx, `+${Math.round(morale * 10) / 10} ${u.thrall ? 'Terror' : 'Morale'}`].filter(Boolean).join(', ');
+  const e = reliquaryE(s), lands = r.mods.map(m => modFits(u, m));
   const works = r.holder && !relicWorks(s, r) && holderOf(s, r) ? worksFrom(r) : null;
-  // which qualities count on this unit (an Attribute always; a Skill on a skill or class it holds), for the menu's highlights
-  const lands = r.qualities.map(q => q.group === 'Attribute' || (q.group === 'Skill' && qualityLands(u, q.value)));
-  return { relic: r, fit, wrong: fit < 1, power: relicPower(u, r), effect, morale, holder: holderOf(s, r), works, lands };
+  return { relic: r, power: relicPower(u, r), effect: r.mods.filter((_, i) => lands[i]).map(m => modText(m, e)).join(', '), holder: holderOf(s, r), works, lands };
 }
-/** D-1179 (D-1103 point 703): "Picking a unit sorts the stock by the effect each relic would give it": every relic it does not hold, the
- *  best power first (the stock's before another's held one at a tie). */
+/** D-1179 (D-1103 point 703): picking a unit sorts every relic it does not hold by what it would give it, the stock's first at a tie. */
 export function relicsFor(s: GameState, u: Merc): RelicFor[] {
   return s.roster.relics.filter(r => r.holder !== u.id).map(r => relicFor(s, u, r)).sort((a, b) => b.power - a.power || (a.holder ? 1 : 0) - (b.holder ? 1 : 0));
 }
-/** D-1179 (point 704): the wrong-Type line, plain ("Wrong Type: half effect"), '' for a relic of the Type the unit wants. */
-export const wrongTypeText = (f: Pick<RelicFor, 'wrong'>): string => (f.wrong ? `Wrong Type: half effect` : '');
 /** D-1179 (point 701): "works from week N" for a relic given this week ('' once it works). */
 export const worksText = (f: Pick<RelicFor, 'works'>): string => (f.works ? `works from week ${f.works}` : '');
-/** One line a relic on a unit, both UIs' text: "Iron Gibbet 3★ Metalwork (Restraints): +0.8 Doctor, +4.7 Morale · power 7.5 · Wrong Type: half effect · works from week 12". */
-export const relicForLine = (f: RelicFor): string =>
-  [`${f.relic.name} ${starText(f.relic.star)} ${f.relic.type}${f.relic.subtype ? ` (${f.relic.subtype})` : ''}: ${f.effect}`, `power ${f.power}`, wrongTypeText(f), worksText(f), madeText(f.relic)].filter(Boolean).join(' · '); // D-1181: "Made by" as data
-/** The unit's relic, read only, for the building, room and cell screens and the unit card: its line, or that it holds none (and why). */
+/** One line a relic on a unit, both UIs' text: "Iron Gibbet 3★: +1.5 Melee, +18% Smithy · works from week 12". */
+export const relicForLine = (f: RelicFor): string => [`${f.relic.name} ${starText(f.relic.star)}: ${f.effect || 'nothing fits'}`, worksText(f)].filter(Boolean).join(' · ');
+/** The unit's relic, read only, for the building, room and cell screens and the unit card. */
 export function heldRelicLine(s: GameState, u: Merc): string {
   const r = relicOf(s, u.id);
   if (r) return relicForLine(relicFor(s, u, r));
-  if (!relicHolders(s).some(x => x.id === u.id)) return u.thrall && s.base.buildings[RELIQUARY] ? `No relic: thralls hold one from the ${RELIQUARY}'s tier ${P.slots.thrallTier}.` : `No relic: build the ${RELIQUARY} to give relics.`;
-  return `No relic: give one on the Relic menu (wants ${u.relicType}).`;
+  if (!relicHolders(s).some(x => x.id === u.id)) return u.thrall && s.base.buildings[RELIQUARY] ? `No relic: thralls from the ${RELIQUARY}'s tier ${P.slots.thrallTier}.` : `No relic: build the ${RELIQUARY}.`;
+  return 'No relic.';
 }
+
+// ------------------------------------------------------------ the orbs and the hunt (D-1237)
+
+/** Why an orb of `star` cannot work on a relic now, or null: from 2★, on relics up to its star; an exalt needs an empty slot, a reroll a mod. */
+export function orbBlock(kind: 'reroll' | 'exalt', star: number, r: Pick<Relic, 'star' | 'mods'>): string | null {
+  if (star < P.relic.orbFrom) return `from ${starText(P.relic.orbFrom)}`;
+  if (r.star > star + 1e-9) return `relic over ${starText(star)}`;
+  if (kind === 'exalt' && r.mods.length >= P.relic.slots) return 'no empty slot';
+  if (kind === 'reroll' && !r.mods.length) return 'no mod';
+  return null;
+}
+/** D-1237: a reroll orb redraws every mod of a relic, keeping how many it holds. */
+export function rerollRelic(r: RngState, x: Relic): void {
+  x.mods = rollMods(r, x.star, x.value, x.mods.length);
+}
+/** D-1237: an exalt orb fills one empty slot with a drawn mod (none it holds). */
+export function exaltRelic(r: RngState, x: Relic): RelicMod | null {
+  const m = drawMod(r, x.star, x.value, x.mods.map(y => y.mod));
+  if (m) x.mods.push(m);
+  return m;
+}
+/** D-1237 (Claude's reading of the hunt): can the hunted mod land on this relic at all (its Value opens skill mods, an entry at the star or above under its star cap)? */
+export const huntPossible = (x: Pick<Relic, 'star' | 'value'>, mod: string, minStar: number): boolean => {
+  const d = RELIC_MOD[mod];
+  return !!d && d.kind === 'skill' && modOpen(d, x.value) && HALF_STARS.some(st => st >= minStar && st <= x.star + 1 && hasEntry(d, st));
+};
+/** Does the relic hold the hunted mod at `minStar` or more? */
+export const huntHit = (x: Pick<Relic, 'mods'>, mod: string, minStar: number): boolean => x.mods.some(m => m.mod === mod && m.star >= minStar);

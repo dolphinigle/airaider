@@ -13,7 +13,7 @@ import { P } from '../params';
 import { float, pick, weighted, type RngState } from '../rng';
 import { GOODS } from '../data';
 import type { Drop, GameEvent, GameState, Item, Lean, Lootbox, Ticket } from '../types';
-import { goodValue } from '../base/tree';
+import { RELIQUARY, goodValue } from '../base/tree';
 import { pensOpen } from '../roster/captives';
 import { promiseLean } from '../roster/tickets';
 import { valueStar } from '../roster/value';
@@ -56,6 +56,7 @@ export function drawTier(r: RngState, cap: number, ir: number): number {
 function unlocked(s: GameState, row: LootRow, o: LootOption, level: number): boolean {
   if (row.unlock === 'goods') return o.thing !== 'goods' || o.goodsTier <= levelTier(level) + 1;
   if (row.unlock === 'prison') return pensOpen(s);
+  if (row.unlock === 'reliquary') return !!s.base.buildings[RELIQUARY]; // D-1237: the orbs drop once the Reliquary stands
   return true;
 }
 /** A good's home value in gold (D-0302). */

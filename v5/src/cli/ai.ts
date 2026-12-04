@@ -77,9 +77,7 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   recruitRequest(x, m, false); // the reveal's own hook (roster's reveal calls it the same way)
   if (m.battle[0]) abilitiesRequest(x, m, m.battle[0]);
   // D-1178: a relic revealed from its Unknown (the reveal's own hook, roster's newRelic: rolled, then its relic call)
-  newRelic(x, 2, 100, 'Unidentified relic ★★: a bundle of oily hides', [
-    { group: 'Element', name: 'Fire', star: 1.5, strength: 'guaranteed' }, { group: 'Trait', kind: 'Type', name: 'Metalwork', strength: 'guaranteed' }, { group: 'Skill', name: 'Mining', strength: 'guaranteed' },
-  ]);
+  newRelic(x, 2, 100, 'Unidentified relic ★★: a bundle of oily hides');
   x.ai.requests.forEach(r => out.set(sampleKey(r), r));
   // D-0428: a captive ticket's Stranger, met (the reveal's hook, as for a recruit); its Persona and Bio stay neutral (D-0340)
   const y = clone(s), c = newMerc(y, { captive: true, leans: [{ group: 'Skill', name: 'Roguery', star: 2, strength: 'guaranteed' }], dropLevel: 4, ticket: 'Stranger (captive) ★★: a chained smuggler from the river docks' });

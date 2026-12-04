@@ -14,11 +14,12 @@ export const T = {
   STEPS: { 1: 0, 6: 0.1, 11: 0.2, 16: 0.3, 21: 0.3 },        // tier steps, +10% each, T2-T4
   // D-1179 (Claude's pick, D-1103 point 706): the building half of the relics' share (2.5 / 10 / 22.5% at Lv 11 / 16 / 21, "one in the
   // building, one in the merc") moved into the toggles (no building holds a relic), so the targets hold: one at 27.5, two at 40, three at 52.5
-  TOGGLES: { 1: 0, 6: 0, 11: 0.25, 16: 0.7, 21: 1.35 },      // toggles, NET (one at 25, two at 35, three at 45; D-1023, D-1024; D-1103 point 711: unchanged by D-1179)
-  RELICS: { 1: 0, 6: 0, 11: 0.05, 16: 0.2, 21: 0.45 },       // D-1179, D-1103 point 711: the relic the unit holds carries the designer's whole share (was building + room)
-  RELIC_SHARE: { 1: 0, 6: 0, 11: 0.05, 16: 0.2, 21: 0.45 },  // the designer's relics' share (D-1046: building + merc): the anchors' star table reads it (R72)
+  TOGGLES: { 1: 0, 6: 0, 11: 0.25, 16: 0.75, 21: 1.5 },      // toggles, NET (one at 25, two at 37.5, three at 50; D-1023, D-1024; D-1238: the relics' cut 5 / 15 points at Lv 16 / 21 moved here, so EFF holds; was two at 35, three at 45)
+  RELICS: { 1: 0, 6: 0, 11: 0.05, 16: 0.15, 21: 0.3 },       // D-1237 (BT-025): a typical held relic's mods, an average over every merc, never the ideal relic (was 5 / 20 / 45)
+  RELIC_SHARE: { 1: 0, 6: 0, 11: 0.05, 16: 0.15, 21: 0.3 },  // D-1237 (the designer: "probably change to 5, 15, 30"; "lower the end game relic eff target to 30"): the relics' share (R72)
   GOLD_LEVELS: { 1: 0, 16: 0, 21: 0.4 },                     // gold levels, T4 only, four at +10% (D-1100 point 17, Claude's: the 10 points the tier steps no longer give; E-0383 moved 0.3 -> 0.4)
-  TOGGLE_NET: [0.25, 0.35, 0.45],                            // a toggle's net by its step (its own tier, +1, +2); it shows TOGGLE_SHOWN x the net (D-1103 point 711: unchanged by D-1179)
+  TOGGLE_NET: [0.25, 0.375, 0.5],  // D-1238: was [0.25, 0.35, 0.45]; the relics' cut moved into the toggles (EFF holds)
+                             // a toggle's net by its step (its own tier, +1, +2); it shows TOGGLE_SHOWN x the net (D-1103 point 711: unchanged by D-1179)
   TOGGLE_SHOWN: 2,
   GOLD_LEVEL_PCT: 0.1, GOLD_LEVEL_GROWTH: 1.5,               // D-1023; "increase exponentially"
   // D-1167 (D-1103 point 671, the designer: "change skill requirement for T2 goods to be 3, for T3 goods to be 6, and for T4 goods to be 10"):

@@ -5,17 +5,19 @@
 // misses, what came out), the summary strip, the flip order, and a single ticket's careful steps. Pure reads; no rng.
 
 import { P } from '../params';
-import { ALL_SKILLS, BASE_GLYPH, isBattleSkill, qualityGlyph, raceLabel, skillGlyph, traitGlyph, type SkillName } from '../data';
+import { ALL_SKILLS, BASE_GLYPH, isBattleSkill, raceLabel, skillGlyph, traitGlyph, type SkillName } from '../data';
 import type { GameEvent, GameState, LeanResult, Merc, TicketKind } from '../types';
 import { starText } from '../text';
 import { leanChance, leanChipText, leanIcon, leanResultText, minStar, starCurve, strengthText } from './tickets';
 import { unitStar } from './index';
 import { valueStar } from './value';
+import { modText } from './relics';
 
 type RevealEvent = Extract<GameEvent, { t: 'reveal' }>;
 
 export interface PullSkill { name: SkillName; star: number; battle: boolean; lean: boolean; icon: string }
-export interface PullQuality { group: string; value: string; star: number; lean: boolean; icon: string }
+/** D-1237: a relic's rolled mod on its card: the mod's id, its star and its words ("+1.5 Melee"). */
+export interface PullMod { mod: string; star: number; text: string }
 export interface PullTrait { kind: string; name: string; lean: boolean; icon: string }
 /** One result card (both UIs): the ticket it came from and what came out. */
 export interface PullCard {
@@ -30,13 +32,13 @@ export interface PullCard {
   type: string | null;      // D-1178: a relic's Type (and subtype after it); null for a unit
   skills: PullSkill[];      // a unit's starred skills, best first (the common 1★ skills left out)
   traits: PullTrait[];      // a unit's race, gender, body traits and marks
-  qualities: PullQuality[]; // a relic's qualities
+  mods: PullMod[];          // D-1237: a relic's mods
   result: string;           // the engine's line for the reveal
   found: boolean;           // the met Stranger or relic is still there to read (false: gone since; the card keeps the line)
 }
 /** One kind's side of the summary: its best star and the ticket it came from, its high stars counted at 3★+, 4★+, 5★. */
 export interface PullBest { best: number; bestNo: number; high: [number, number, number] }
-/** The summary strip: the units' side (best unit star, skills) and the relics' side (best star, qualities and stars),
+/** The summary strip: the units' side (best unit star, skills) and the relics' side (best star, mods' stars),
  * each null when the pull holds none of that kind, so a mixed pull labels each fact by its own kind (D-0467). */
 export interface PullSummary { count: number; unit: PullBest | null; relic: PullBest | null; hit: number; miss: number; up: number; ups: number }
 
@@ -49,14 +51,13 @@ export function pullCards(s: GameState, events: readonly GameEvent[]): PullCard[
 }
 
 function cardOf(s: GameState, e: RevealEvent): PullCard {
-  const base = { no: e.no, ticket: e.ticket, kind: e.kind, level: e.level, star: e.star, ref: e.ref, result: e.result, up: false, value: null, type: null, skills: [], traits: [], qualities: [] };
+  const base = { no: e.no, ticket: e.ticket, kind: e.kind, level: e.level, star: e.star, ref: e.ref, result: e.result, up: false, value: null, type: null, skills: [], traits: [], mods: [] };
   if (e.kind === 'relic') {
     const g = s.roster.relics.find(x => x.id === e.ref);
     if (!g) return { ...base, promised: e.leans.map(l => ({ ...l, hit: true })), name: e.result.split(' (')[0] ?? '', got: e.star, found: false };
-    const lean = (group: string, value: string): boolean => (g.leans ?? []).some(l => l.hit && l.kind !== 'Type' && l.group === group && l.name === value);
     return {
-      ...base, promised: g.leans ?? [], name: g.name, got: g.star, value: g.value, type: `${g.type}${g.subtype ? ` (${g.subtype})` : ''}`, found: true,
-      qualities: g.qualities.map(q => ({ group: q.group, value: q.value, star: q.star, lean: lean(q.group, q.value), icon: qualityGlyph(q.group, q.value) })),
+      ...base, promised: [], name: g.name, got: g.star, value: g.value, type: `${g.type}${g.subtype ? ` (${g.subtype})` : ''}`, found: true,
+      mods: g.mods.map(m => ({ mod: m.mod, star: m.star, text: modText(m) })),
     };
   }
   const m = findUnit(s, e.ref);
@@ -92,7 +93,7 @@ function bestOf(cards: readonly PullCard[], stars: (c: PullCard) => number[]): P
   return { best, bestNo, high };
 }
 
-/** The summary strip: the units' best star and skills, the relics' best star and their qualities and stars (each kind
+/** The summary strip: the units' best star and skills, the relics' best star and their mods' stars (each kind
  * on its own side), leans hit and missed, ladder climbs. */
 export function pullSummary(cards: readonly PullCard[]): PullSummary {
   const mats = cards.filter(c => c.kind === 'relic'), units = cards.filter(c => c.kind !== 'relic');
@@ -101,7 +102,7 @@ export function pullSummary(cards: readonly PullCard[]): PullSummary {
   return {
     count: cards.length,
     unit: bestOf(units, c => c.skills.map(k => k.star)),
-    relic: bestOf(mats, c => [...c.qualities.map(q => q.star), c.got]),
+    relic: bestOf(mats, c => [...c.mods.map(q => q.star), c.got]),
     hit, miss, up: mats.filter(c => c.up).length, ups: mats.length,
   };
 }
@@ -131,7 +132,7 @@ export function cardLines(c: PullCard): string[] {
   if (!c.found) return [...out, `  got: ${c.result}`];
   if (c.kind === 'relic') {
     out.push(`  got: ${BASE_GLYPH} ${c.name} ${starText(c.got)}${c.type ? ` · ${c.type}` : ''}${c.value != null ? ` · Value ${starText(valueStar(c.value))} (${c.value} gold)` : ''}`,
-      `       ${c.qualities.map(q => `${q.icon} ${q.group} ${q.value} ${starText(q.star)}${q.lean ? ' (lean)' : ''}`).join(' · ')}`);
+      `       ${c.mods.map(q => `${q.text} ${starText(q.star)}`).join(' · ') || 'no mod'}`);
   } else {
     out.push(`  got: ${c.name} ${starText(c.got)} (its best skill star, display only)`,
       `       ${c.skills.map(k => `${k.icon} ${k.name} ${starText(k.star)}${k.lean ? ' (lean)' : ''}`).join(' · ')}`,
@@ -144,7 +145,7 @@ export function cardLines(c: PullCard): string[] {
 export function summaryLine(sm: PullSummary): string {
   const side = (b: PullBest, label: string, what: string): string =>
     `best ${label} ${starText(b.best)} (Unknown #${b.bestNo}) · ${what} at 3★+ ${b.high[0]}, 4★+ ${b.high[1]}, 5★ ${b.high[2]}`;
-  const sides = [sm.unit && side(sm.unit, 'unit star', 'skills'), sm.relic && side(sm.relic, 'relic star', 'relic qualities and stars')].filter(Boolean);
+  const sides = [sm.unit && side(sm.unit, 'unit star', 'skills'), sm.relic && side(sm.relic, 'relic star', 'relic mods')].filter(Boolean);
   return `Pull x${sm.count}: ${sides.join(' · ')} · leans hit ${sm.hit}, missed ${sm.miss}${sm.ups ? ` · climbed above the base star ${sm.up} of ${sm.ups}` : ''}`;
 }
 
@@ -160,7 +161,7 @@ export type RevealStep =
   | { k: 'start'; text: string }
   | { k: 'lean'; lean: LeanResult; chance: number; text: string }
   | { k: 'floor'; lean: LeanResult; floor: number; dist: [number, number][]; got: number; p: number; text: string }
-  | { k: 'free'; skills: PullSkill[]; qualities: PullQuality[]; text: string }
+  | { k: 'free'; skills: PullSkill[]; mods: PullMod[]; text: string }
   | { k: 'who'; traits: PullTrait[]; text: string }
   | { k: 'ladder'; star: number; stop: number; climbed: boolean; text: string }
   | { k: 'card'; text: string };
@@ -169,7 +170,7 @@ const pc = (p: number): string => `${Math.round(p * 1000) / 10}%`;
 
 /**
  * The careful reveal's steps, from the card: each lean's strength (applied or not), where each applied starred lean landed on
- * its floor's curve (the odds and the chance of the star it got), the free rolls, who they are (a relic: its other qualities), then the card. The engine has already rolled everything: the steps only retell it.
+ * its floor's curve (the odds and the chance of the star it got), the free rolls, who they are (a relic: its mods), then the card. The engine has already rolled everything: the steps only retell it.
  */
 export function revealSteps(c: PullCard): RevealStep[] {
   const out: RevealStep[] = [{ k: 'start', text: `Unknown #${c.no} · ${KIND_NAME[c.kind]} · ${ticketStarText(c)}: ${c.promised.length ? `${c.promised.length} lean${c.promised.length === 1 ? '' : 's'}; first, each lean rolls its strength.` : 'no leans: everything rolls free.'}` }];
@@ -185,11 +186,10 @@ export function revealSteps(c: PullCard): RevealStep[] {
     out.push({ k: 'floor', lean: l, floor, dist, got: l.got, p, text: `${leanIcon(l)} ${l.name}: floor ${starText(floor)}, rolls from ${dist.map(([x, q]) => `${starText(x)} ${pc(q)}`).join(', ')} → lands ${starText(l.got)} (${pc(p)})${l.got > floor ? ', above the floor!' : ''}` });
   }
   if (relic) {
-    const free = c.qualities.filter(q => !q.lean);
-    out.push({ k: 'free', skills: [], qualities: free, text: `Other qualities: ${free.length ? free.map(q => `${q.icon} ${q.group} ${q.value} ${starText(q.star)}`).join(' · ') : 'none (the leans filled them)'}${c.type ? ` · Type ${c.type}` : ''}${c.value != null ? ` · Value ${starText(valueStar(c.value))} (${c.value} gold, from where it dropped)` : ''}` });
+    out.push({ k: 'free', skills: [], mods: c.mods, text: `Mods: ${c.mods.map(q => `${q.text} ${starText(q.star)}`).join(' · ') || 'none'}${c.type ? ` · ${c.type}` : ''}${c.value != null ? ` · Value ${starText(valueStar(c.value))} (${c.value} gold)` : ''}` });
   } else {
     const free = c.skills.filter(k => !k.lean);
-    out.push({ k: 'free', skills: free, qualities: [], text: `Free rolls: ${free.length ? free.map(k => `${k.icon} ${k.name} ${starText(k.star)}`).join(' · ') : 'none (the leans took every slot)'}` });
+    out.push({ k: 'free', skills: free, mods: [], text: `Free rolls: ${free.length ? free.map(k => `${k.icon} ${k.name} ${starText(k.star)}`).join(' · ') : 'none (the leans took every slot)'}` });
     out.push({ k: 'who', traits: c.traits, text: `Who they are: ${traitsText(c.traits)}` });
   }
   out.push({ k: 'card', text: cardLines(c).join('\n') });

@@ -83,7 +83,7 @@ function plain(m: Merc, skills: Record<string, number> = {}): Merc {
 
 const build = (s: GameState, b: string): void => { run(s, { t: 'build', building: b }); }; // D-1192: its research's Prestige and its build in one purchase
 const relic = (id: string, star: number, extra: Partial<Relic> = {}): Relic => ({
-  id, name: `Relic ${id}`, type: 'Artwork', star, value: 0, qualities: [], holder: null, text: '', ...extra,
+  id, name: `Relic ${id}`, type: 'Artwork', star, value: 0, mods: [], holder: null, text: '', ...extra,
 });
 
 describe('buildings and the card (base.md B1–B8, B33)', () => {

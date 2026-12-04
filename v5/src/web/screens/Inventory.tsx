@@ -1,11 +1,13 @@
 // D-0970, D-0976: the Inventory, a plain screen (the layout is not a design question now). The list: one tile a stack (a placeholder
 // icon by kind, the name, the star, the count, the rarity word on its colour chip, D-0974, D-0975), rarest first (inventoryView).
 // A tile opens its stack (the listed iv choice): its line and every target, the valid ones as buttons with the odds in words, the
-// others dimmed with the reason written out (itemTargets). A target asks to confirm, then sends its listed iu choice; the use's
+// others dimmed with the reason written out (itemTargets). D-1238: an orb says it is used on the Relic menu (a button there). A target asks to confirm, then sends its listed iu choice; the use's
 // change shows in the reveal popup (the 'used' event). Reads engine helpers and listed choices only.
 
 import { useState } from 'react';
-import { inventoryLine, inventoryOpen, inventoryView, itemSellGold, itemTargets, stackOf, type InvRow } from '../../engine/index';
+import { inventoryLine, inventoryOpen, inventoryView, itemSellGold, itemTargets, relicMenuOpen, stackOf, type InvRow } from '../../engine/index';
+import { isOrb } from '../../engine/inventory';
+import { walkToRelics } from './parts';
 import type { Choice, GameEvent, ItemKind } from '../../engine/types';
 import { ScreenHead } from './common';
 import { RewardPopup } from '../RewardPopup';
@@ -14,7 +16,7 @@ import './inventory.css';
 
 /** Placeholder icons by kind (D-0970: images come later, once the full list exists). */
 export const ITEM_ICON: Record<ItemKind, string> = {
-  raise: '⭐', addSkill: '📗', skillXp: '📘', attrTrade: '⚖️', heal: '🧪', rerollAttack: '🎲', annul: '✂️',
+  raise: '⭐', addSkill: '📗', skillXp: '📘', attrTrade: '⚖️', heal: '🧪', rerollAttack: '🎲', annul: '✂️', reroll: '🔄', exalt: '✨', // reroll, exalt: D-1237's relic orbs
 };
 
 /** The rarity word on its colour chip (the GUI's 13 tokens, inventory.css). */
@@ -28,7 +30,7 @@ function Tile({ r, c, open, send }: { r: InvRow; c?: Choice; open: boolean; send
       <span className="inv-ic" aria-hidden="true">{ITEM_ICON[r.item.kind] ?? '❔'}</span>
       <span className="inv-name">{r.name}</span>
       <span className="inv-meta"><RarityChip word={r.word} color={r.color} /><span className="inv-gold" data-testid="inv-gold">🪙 {r.gold}</span><b className="inv-n">×{r.n}</b></span>
-      <span className="inv-tg">{r.targets ? `${r.targets} target${r.targets === 1 ? '' : 's'}` : 'no valid target now'}</span>
+      <span className="inv-tg">{isOrb(r.item) ? '🏺 used on the Relic menu' : r.targets ? `${r.targets} target${r.targets === 1 ? '' : 's'}` : 'no valid target now'}</span>
     </button>
   );
 }
@@ -45,7 +47,7 @@ export function Inventory({ s, cs, send, act, toast }: ScreenProps) {
   const rows = inventoryView(s), key = s.screen.id, it = key ? stackOf(s, key) : undefined, row = rows.find(r => r.key === key);
   const opener = (r: InvRow): Choice | undefined => cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'inventory' && c.cmd.id === r.key);
   const list = cs.find(c => c.id === 'ivl'), sell = cs.find(c => c.id === 'ivs'); // D-1103 point 315: sell one for half its value
-  const ts = it ? itemTargets(s, key!) : [];
+  const ts = it && !isOrb(it) ? itemTargets(s, key!) : [];
   const useOf = (k: number): Choice | undefined => cs.find(c => c.id === `iu${k + 1}`);
   const confirm = (): void => {
     const c = ask;
@@ -75,6 +77,7 @@ export function Inventory({ s, cs, send, act, toast }: ScreenProps) {
             {sell && <button type="button" className="btn small" data-testid="inv-sell" onClick={() => { const r = act(sell.cmd); if (r) toast(r.events); }}>Sell one · 🪙 {itemSellGold(it)}</button>}
             {list && <button type="button" className="btn small" onClick={() => send(list)}>All consumables</button>}
           </div>
+          {isOrb(it) ? <p className="note inv-orb" data-testid="inv-orb-note">🏺 Orbs are used on the Relic menu: drag one onto a relic there.{relicMenuOpen(s) && <> <button type="button" className="btn small go" data-testid="inv-to-relics" onClick={() => walkToRelics(cs, act)}>🏺 Relic menu ▸</button></>}</p> : <>
           <h4 className="uh">Pick a target</h4>
           <ul className="inv-targets">
             {ts.map((t, k) => {
@@ -86,7 +89,7 @@ export function Inventory({ s, cs, send, act, toast }: ScreenProps) {
                 <li key={k} className="inv-target off" data-testid="inv-target-off"><b>{t.label}</b><span className="inv-why">{t.why ?? 'not now'}</span></li>
               );
             })}
-          </ul>
+          </ul></>}
           {ask && (
             <div className="inv-confirm" data-testid="inv-confirm" role="dialog" aria-label="Confirm">
               <p>{ask.label}</p>

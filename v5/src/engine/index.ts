@@ -27,15 +27,16 @@ export { FOOD_GOODS, calendarView, dateShort, dateText, haltsGood, isHalt, marke
 export type { CalendarView } from './calendar';
 // read helpers for the UIs (they never compute rules themselves)
 export {
-  abilityLevel, abilityText, artKey, attrEffects, attrsText, attrTenths, attrFrom10, attrText, attrBonus, rollAttr, effLevel, effLevelText, roomEffect, roomEffectText, levelWhy, wornBonus, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillAttrText, skillLevel, starCap,
-  prizeRelic, qualityText, relicLine, valueText, marketPrice, ticketKinds,
-  // D-1179 (roster/relics.ts, roster/index.ts): the Relic menu's reads, the Reliquary's ticket and notices, a unit's wanted Type
-  heldRelicLine, relicFor, relicForLine, relicMenuState, relicMoraleFor, relicPower, relicsFor, worksText, wrongTypeText, typeFit, dealRelicType,
-  noticeLeans, noticeLines, noticeSkill, noticeType, reliquaryLookFor, reliquaryTicket, skillNoticeOpen, typeNoticeOpen,
-  // D-1181 (roster/artisan.ts): the Artisan, its skill, the material slot and the next relic's leans
-  artisanOf, artisanSkill, carriedText, carryText, ticketCarryText, craftLines, craftPlan, craftTypes, craftSubtypes, craftSkill, craftOptions, noticeOn, subtypesText, subtypeLeanText, leanedSubtype, craftWhy, madeText, materialOpen, reliquaryMaterial, skillQuality, type CraftPlan,
-  // D-1096, D-1178 (roster/value.ts, relics.md): the Value star, the price, Value's bonus
-  outsideValue, thingPrice, valueBonus, valueRow, valueStar,
+  abilityLevel, abilityText, artKey, attrEffects, attrsText, attrTenths, attrFrom10, attrText, attrBonus, rollAttr, effLevel, effLevelText, levelWhy, wornBonus, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillAttrText, skillLevel, starCap,
+  prizeRelic, relicLine, valueText, marketPrice, ticketKinds,
+  // D-1179 (roster/relics.ts): the Relic menu's reads
+  heldRelicLine, relicFor, relicForLine, relicMenuState, relicPower, relicsFor, worksText,
+  // D-1236, D-1237 (roster/relics.ts): the mods (the roll, the effect and its words), the relic's rarity, the Reliquary's Effectiveness, the orbs and the hunt.
+  // modFits and modText are the fight's names too: exported here as relicModFits and relicModText
+  drawMod, entryTier, hasEntry, modGate, modOpen, modTier, modsLine, relicEffect, relicTier, reliquaryE, rollCount, rollMods, tierWord,
+  modFits as relicModFits, modText as relicModText, orbBlock, rerollRelic, exaltRelic, huntPossible, huntHit,
+  // D-1096, D-1178 (roster/value.ts, relics.md): the Value star, the price
+  outsideValue, thingPrice, valueRow, valueStar,
   hungerStatus, leavingMercs, streakOf,
   findHeadline, findView, rareDrops, rareReveal, rareTicket,
   PIT, PENS, YARD, bestBase, captivePrice, captiveSkillsText, captiveStatus, captivesHeld, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pensWaiting, skillsXp, starWorthGold, marketSale, thrallPrice,
@@ -48,7 +49,7 @@ export {
   // X2 (E-0127): the icon registry's lean reads (data/icons.ts holds the glyphs), tooltips, the flavor line; the pull result and careful reveal (roster/pull.ts)
   leanChipText, leanGroupLabel, leanIcon, leanLabel, leanShape, leanTip, strengthText, ticketFlavor,
   cardLines, pullCards, pullKindName, pullMetNote, pullOrRevealText, pullOrder, pullRarity, pullSummary, pullText, revealSteps, revealText, summaryLine, ticketNo, ticketStarText, traitsText, unitIcons, whoText,
-  typeLeans, unitStar, unitTicketStar, unitWorth,
+  unitStar, unitTicketStar, unitWorth,
   // D-0474 (roster/starup.ts): Skill Star-up's rows, cost and words for both UIs
   starUpCost, starUpId, starUpLabel, starUpLines, starUpOpen, starUpRows, starUpTier,
   metLastWeek, metWeeksLeft, // D-0605
@@ -62,7 +63,7 @@ export { bedWord } from './base'; // D-1103 point 936: the build menu's "Another
 export type { LessonStatus } from './base';
 export type { StarUpRow } from './roster';
 export type { RelicFor } from './roster/relics'; // D-1179: the Relic menu's read of a relic on a unit
-export type { FindView, PullCard, PullSkill, PullQuality, PullTrait, PullSummary, PullBest, RevealStep } from './roster';
+export type { FindView, PullCard, PullSkill, PullMod, PullTrait, PullSummary, PullBest, RevealStep } from './roster';
 // X2: the one icon registry (glyph data; the GUI draws tiles, the CLI prints glyphs beside the words)
 export { GOOD_GLYPH, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, WHO_GLYPH, goodGlyph, needName, BATTLE_ITEM, BATTLE_ITEMS, ELITE_MODS, ELITE_TEXT, type BattleItemDef, type EliteMod } from './data';
 export { ATTR_GLYPH, BASE_GLYPH, BATTLE_GLYPH, ELEMENT_GLYPH, GENDER_GLYPH, ICON_SETS, NO_LEANS_GLYPH, RACE_GLYPH, SKILL_GLYPH, STRENGTH_GLYPH, STYLE_GLYPH, TRAIT_GLYPH, TRAIT_KIND_GLYPH, TYPE_GLYPH, VALUE_GLYPH, qualityGlyph, raceLabel, skillGlyph, traitGlyph, traitKindLabel } from './data';
@@ -72,7 +73,7 @@ export { graceLine, graceShort, graceView } from './base'; // D-1103 point 612: 
 export { limitAfter, manpowerWords, nextRung, rung, rungAt, rungFor, rungReward, rungManpower, rungsPaid, standingAt, standingOf } from './base';
 export { DECAY_NODE, warehouseE, decayFactor, decayLevels, decayRate, decayText, goldDecay, goodDecay } from './base'; // D-0790
 export { CAPTIVE_MARKET, KIN_NODE, SHARP_NODE, EXACT_NODE, KIN_NODES } from './base'; // D-1068
-export { RELIQUARY, TYPE_NOTICE, SKILL_NOTICE, canHoldRelic, holderOf, relicChoices, relicHolders, relicMenuOpen, relicMorale, relicOf, relicsInUse, relicWorks, takeOffPreview, thrallRelicsOpen, worksFrom } from './base'; // D-1179
+export { RELIQUARY, canHoldRelic, holderOf, relicChoices, relicHolders, relicMenuOpen, relicMorale, relicOf, relicsInUse, relicWorks, takeOffPreview, thrallRelicsOpen, worksFrom } from './base'; // D-1179
 export { MARKET, STALL_FAMILIES, STALL_NODE, STALL_START, buyGoods, buyTopUp, stallTopUp, topUpGoodsText, type StallTopUp, type TopUpGood, buyWhy, familyGoods, familyOpen, goodFamily, onStall, stallCost, stallFamilies, stallFree, stallGoods, stallLabel, stallSelling, stallUnit, type StallFamilyView } from './base'; // D-1138
 export type { Rung, RungView } from './base';
 export { TORTURE, controlNow, controlShare, controlView, controlWarning, defianceOf, defianceSum, weekControlShare, joinBlock, limitLines, levelsLost, levelsLostAt, manpowerFits, manpowerOver, manpowerWarn, overLine, overWarning, syncOver, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, nextManpower, nextManpowerText, type ManpowerNext } from './base'; // D-0813, D-0815, D-0812 point 3
@@ -110,7 +111,7 @@ export {
 } from './week/research';
 export type { Branch, BuildCard, BuildSector, BuyPreview, Goal, KeyInfo, KeyKind, Lane, NodeTopUp, REffect, RNode, RRow, RState, RTree, UpkeepRow } from './week/research';
 // D-0968, D-0970 to D-0976 (engine/inventory): the consumables, the Inventory's rows and targets, the Warehouse's combinator
-export { COMBINE_NODE, RARITY, RARITY_COLOR, combineCost, combineView, combinatorOpen, drawItem, giftItem, inventoryLine, inventoryOpen, inventoryView, itemKey, itemLabel, itemName, itemTargets, itemText, itemTier, itemGold, itemSellGold, rarityColor, rarityWord,  stackOf, starColor, starRarity, starTier, unitOf, xpOf, withSkill } from './inventory';
+export { COMBINE_NODE, RARITY, RARITY_COLOR, combineCost, combineView, combinatorOpen, drawItem, giftItem, inventoryLine, inventoryOpen, inventoryView, itemKey, itemLabel, itemName, itemTargets, itemText, huntOrbs, isOrb, itemTier, itemGold, itemSellGold, rarityColor, rarityWord,  stackOf, starColor, starRarity, starTier, unitOf, xpOf, withSkill } from './inventory';
 export { RARITY as LOOT_RARITY, boxIr, boxText, difficultyOdds, drawTier, dropLabel, easyReward, itemLevel, itemValue, lootTable, revealStars, tierOdds, unitTicketValue, wordOdds, type LootOption, type LootRow, type LootPull } from './loot';
 export type { CombineView, InvRow, UseTarget } from './inventory';
 export { OFFICE, awayIds, boardSize, closedReason, goldValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, officeLines, officeText, officeTier, officePay, effTarget, payRule, supplyUnit, saleMatches, relicOfferMatches, salePay, saleAskText, eventKinds } from './contracts';
@@ -145,17 +146,17 @@ export type { EndWeekGood, EndWeekLane, EndWeekSummary } from './week/summary';
 const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 'contracts' | 'inventory' | 'factions'> = {
   open: 'week', back: 'week', endWeek: 'week', continue: 'week', difficulty: 'week',
   build: 'base', buy: 'base', buyAndUpgrade: 'base', boost: 'base', goldLevel: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', toggleLevel: 'base', level: 'base', innSeek: 'base', kinTick: 'base', kinScope: 'base', kinStrength: 'base', paint: 'base', buyTile: 'base', tileMode: 'base', assign: 'base', unassign: 'base',
-  lesson: 'base', endLesson: 'base', access: 'base', accessMode: 'base', accessRecruits: 'base', giveRelic: 'base', takeRelic: 'base', relicNotice: 'base', relicMaterial: 'base', theme: 'base', makeUntil: 'base', openSlot: 'base', move: 'base', stair: 'base', decor: 'base',
+  lesson: 'base', endLesson: 'base', access: 'base', accessMode: 'base', accessRecruits: 'base', giveRelic: 'base', takeRelic: 'base', theme: 'base', makeUntil: 'base', openSlot: 'base', move: 'base', stair: 'base', decor: 'base',
   dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', toPens: 'roster', starUp: 'roster', edit: 'roster', epithet: 'roster', artDrawn: 'roster', artKeep: 'roster',
   selectQuest: 'quest', squad: 'quest', packItem: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest',
   target: 'quest', buyGoods: 'quest', sell: 'quest',
   aiText: 'text',
   offer: 'contracts', declineOffer: 'contracts', cancelLoan: 'contracts', brokerFill: 'contracts', brokerReroll: 'contracts', brokerLevel: 'contracts', brokerLean: 'contracts',
-  useItem: 'inventory', combine: 'inventory', sellItem: 'inventory',
+  useItem: 'inventory', combine: 'inventory', sellItem: 'inventory', hunt: 'inventory',
   raceSearch: 'factions',
 };
 /** Commands that carry free text or come from the AI: never listed in choices(); their module checks them (v4's rename / aiText). */
-const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil', 'move', 'stair', 'decor', 'paint', 'buyGoods', 'edit', 'epithet', 'artDrawn']); // free text (D-1216's edits); the regenerate's art (D-1215); D-0324's make-until target, D-1200's room move, stair slide and decoration spot and D-0549's tile paint take any number (any slot, any spot, any tile, any good)
+const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil', 'move', 'stair', 'decor', 'paint', 'buyGoods', 'edit', 'epithet', 'artDrawn', 'hunt']); // hunt: D-1237, any skill mod at any star (the handler checks it; the Relic menu lists the relic's own star) // free text (D-1216's edits); the regenerate's art (D-1215); D-0324's make-until target, D-1200's room move, stair slide and decoration spot and D-0549's tile paint take any number (any slot, any spot, any tile, any good)
 
 /** loop.md "The opening" (D-0298, D-0307, D-0309): the starting base, 3 starters (2 fighters), gold and goods, the first board. */
 export function newGame(opts: NewGameOpts): GameState {

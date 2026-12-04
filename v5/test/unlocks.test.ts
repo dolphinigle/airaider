@@ -60,6 +60,6 @@ describe('D-1022 point 5: the first relic prize opens no slot', () => {
     const ev: GameEvent[] = [];
     claimRungs(s, ev);
     const relic = s.roster.relics.at(-1)!;
-    expect(s.roster.mercs.map(m => m.relicType)).toContain(relic.type);
+    expect(relic.mods.length).toBeGreaterThan(0); // D-1237: a finished relic, its mods rolled
   });
 });

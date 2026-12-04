@@ -361,7 +361,7 @@ describe('D-0625, D-0626: a merc\'s lines for a job, a quest and a gift', () => 
     expect(said(r.events).map(e => [e.unit, e.on])).toEqual([[m.id, 'quest']]);
     s = openRooms(newGame({ seed: 9 }));
     const u = s.roster.mercs[0]!;
-    s.roster.relics.push({ id: 'r841', name: 'Relic r841', type: u.relicType, star: 2, value: 0, qualities: [], holder: null, text: '' });
+    s.roster.relics.push({ id: 'r841', name: 'Relic r841', type: 'Baubles', star: 2, value: 0, mods: [], holder: null, text: '' });
     s.screen = { name: 'relics', id: u.id, from: 'base' }; // D-1179: given on the Relic menu
     r = step(s, { t: 'giveRelic', relic: 'r841', unit: u.id });
     expect(said(r.events).map(e => [e.unit, e.on])).toEqual([[u.id, 'gift']]);

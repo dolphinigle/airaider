@@ -20,19 +20,18 @@ import { makeFoes } from '../fight';
 import { hazardOf, questDrops, roomName, weatherWord } from '../quest/board';
 import { seedRng } from '../rng';
 import {
-  ALL_SKILLS, BATTLE_SKILLS, BODY_AXES, BUILDINGS, ABILITY_WORDS, RELIC_SUBTYPES, CLASS_RULE, ELEMENT_STYLE, FOE_ABILITIES, isBattleSkill, isPassive, COMMON_SKILLS, JOBS, MARKS, MOODS, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES, raceForAi, typeLabel, LEDGER, quartersPool,
+  ALL_SKILLS, BATTLE_SKILLS, BODY_AXES, BUILDINGS, ABILITY_WORDS, RELIC_SUBTYPES, CLASS_RULE, ELEMENT_STYLE, FOE_ABILITIES, isBattleSkill, isPassive, COMMON_SKILLS, JOBS, MARKS, MOODS, PERSONALITY_PAIRS, RACE_STYLES, ATTR_NAME, RELIC_MOD, STYLES, raceForAi, typeLabel, LEDGER, quartersPool,
   type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
-  AbilityMod, AiRequest, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, Run, Ticket,
+  AbilityMod, AiRequest, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, RelicMod, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, hash, hashPick, voiceExamples } from '../util';
-import { avatarTitle, isAvatar, attackOf, bestSkill, leanedSubtype, handStars, improvisedAttack, rollCombat, styleOf, unitArchetypes } from '../roster';
+import { avatarTitle, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, rollCombat, styleOf, unitArchetypes } from '../roster';
 import { ATOMS, GOALS, QUIRKS, hashDeal } from './atoms';
 import { blurb, tiesAmong } from '../relations';
 import { bossWord, questPlace, ticketPrefix } from './index';
 import { FACTION } from '../data/factions';
-import { memoriesOf, memoryText } from '../chronicle';
 import { envoyTitle } from '../factions/deals';
 import { displayedEpithet, earnedEpithets, nameEpithet } from '../names/epithets';
 import { factionPerson } from '../names';
@@ -97,9 +96,9 @@ export function questRequest(s: GameState, q: Quest): void {
     },
   });
 }
-/** D-0466, D-0467: a ticket's Guaranteed leans in words for the model (no stars: it never sees a number): "Doctor", "wolfkin", "Tool", "fire". */
+/** D-0466, D-0467: a ticket's Guaranteed skill leans in words for the model (no stars: it never sees a number): "Doctor". */
 const leanWords = (ls: readonly Lean[] | undefined): string[] =>
-  (ls ?? []).filter(l => l.strength === 'guaranteed' && l.group !== 'Trait').map(l => (l.group === 'Skill' ? l.name : qualityWords({ group: l.group, value: l.name })));
+  (ls ?? []).filter(l => l.strength === 'guaranteed' && l.group === 'Skill').map(l => l.name);
 /** X2 (the zero-context prompt check: a race read as a skill): the Guaranteed Trait leans apart, what the find is ("wolfkin", "woman", "tool"). */
 const isWords = (ls: readonly Lean[] | undefined): string[] =>
   (ls ?? []).filter(l => l.strength === 'guaranteed' && l.group === 'Trait').map(l => (l.kind === 'race' ? raceForAi(l.name) : l.name.toLowerCase())); // D-0821: a human race's mask
@@ -234,41 +233,35 @@ export function abilitiesRequest(s: GameState, m: Merc, b: BattleSkillState, wee
   });
 }
 
-/** a quality in words for the model: "holy power", "the Tribal look", "toughness", "help with Mining" (no stars: the model never sees a number) */
-const ATTR_WORD: Record<string, string> = { STR: 'strength', DEX: 'deftness', INT: 'wits', CHA: 'charm', CON: 'toughness' };
 /** D-1103 point 761 (the designer: "relic lore text should be informed of its quality(ies) if any"; "eg exceptional dark style, etc, to
- *  guide it"): a quality's star as a grade word before it, no number (Claude's words, by whole star: 1 faint, 2 fine, 3 strong, 4
+ *  guide it"): a mod's star as a grade word before it, no number (Claude's words, by whole star: 1 faint, 2 fine, 3 strong, 4
  *  exceptional, 5 legendary). */
 const GRADE = ['faint', 'faint', 'fine', 'strong', 'exceptional', 'legendary'];
-const gradeOf = (star?: number): string => (star == null ? '' : `${GRADE[Math.max(1, Math.min(5, Math.floor(star)))]} `);
-const qualityWords = (q: { group: string; value: string; star?: number }): string => {
-  const g = gradeOf(q.star);
-  return q.group === 'Style' ? `${g ? `a ${g}` : 'the '}${q.value} look` : q.group === 'Element' ? `${g}${q.value.toLowerCase()} power` : q.group === 'Attribute' ? `${g}${ATTR_WORD[q.value] ?? q.value}` : `${g}help with ${q.value}`;
+const gradeOf = (star: number): string => `${GRADE[Math.max(1, Math.min(5, Math.floor(star)))]} `;
+/** D-1237: a mod in plain words for the model: "strong help with Mining", "fine Strength", "faint help at the Smithy", "strong damage",
+ *  "fine HP", "faint morale", "faint thrift" (no numbers: the model never sees one). */
+const modWords = (m: RelicMod): string => {
+  const d = RELIC_MOD[m.mod], g = gradeOf(m.star);
+  if (!d) return `${g}${m.mod}`;
+  switch (d.kind) {
+    case 'skill': return `${g}help with ${d.skill}`;
+    case 'attr': return `${g}${ATTR_NAME[d.attr!]}`;
+    case 'building': return `${g}help at the ${d.building}`;
+    case 'thrifty': return `${g}thrift`;
+    default: return `${g}${d.kind === 'hp' ? 'HP' : d.kind}`;
+  }
 };
 
 /**
  * D-1178: a relic just revealed from its Unknown (roster's reveal; a prize, the Warehouse's combine): the model picks its subtype from its
  * Type's list (flavour, as a merc's combat style), names it and writes its flavor line. Every other pick is the engine's. `found` the
- * Unknown's own words (or what it was made from).
+ * Unknown's own words (or what it was made from). D-1237: told its mods in plain words.
  */
 export function relicRequest(s: GameState, x: Relic, found = foundWords(x.text)): void {
-  const made = x.made, memory = made ? crafterMemory(s, made.by, x.id) : '', fixed = leanedSubtype(x), c = made?.carried;
-  // D-1182 (point 723): a subtype the crafter's lean fixed is the call's one kind; what carried from the material, in words
-  const carried = c?.quality ? [qualityWords(c.quality)] : [];
   put(s, {
-    id: `relic:${x.id}`, kind: 'relic', ref: x.id, week: s.week, found: made ? '' : found, type: x.type.toLowerCase(), kinds: (fixed ? [fixed] : RELIC_SUBTYPES[x.type] ?? []).map(k => k.toLowerCase()),
-    qualities: x.qualities.map(qualityWords), fallback: { kind: (x.subtype ?? '').toLowerCase(), name: x.name, line: x.text },
-    // D-1181 (D-1103 points 716-718): a crafted relic's maker, one of its memories and its material; its line is the piece's art text
-    ...(made ? { maker: made.name, ...(memory ? { memory } : {}), ...(made.material ? { material: { name: made.material.name, type: made.material.type.toLowerCase(), ...(carried.length ? { carried } : {}) } } : {}) } : {}),
+    id: `relic:${x.id}`, kind: 'relic', ref: x.id, week: s.week, found, type: x.type.toLowerCase(), kinds: (RELIC_SUBTYPES[x.type] ?? []).map(k => k.toLowerCase()),
+    mods: x.mods.map(modWords), fallback: { kind: (x.subtype ?? '').toLowerCase(), name: x.name, line: x.text },
   });
-}
-/** D-1181 (point 716: "it can reference a memory for fun related to the crafter"): one of the crafter's memories, picked by the relic's
- *  hash from its rarest few (MEMORY_POOL, Claude's), in words with no number; '' with none. */
-const MEMORY_POOL = 5;
-function crafterMemory(s: GameState, id: string, relic: string): string {
-  // D-1103 point 753: only memories that name the crafter (who or with), never a whole-company entry that names nobody
-  const ms = [...memoriesOf(s, id)].filter(e => e.people.some(p => p.id === id)).sort((a, b) => b.rarity - a.rarity || b.week - a.week).slice(0, MEMORY_POOL);
-  return ms.length ? memoryText(s, hashPick(`${s.seed}:${relic}:memory`, ms)).replace(/[★½\d]/g, '').replace(/\s+/g, ' ').replace(/\s+([.,;:)])/g, '$1').replace(/\(\s*\)/g, '').trim() : '';
 }
 
 /** D-0303, D-0308: the player themed a building (base's theme command). The deals sit on the theme. */
@@ -509,7 +502,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       break;
     }
     case 'relic': {
-      f('name', nameOf(out.name, 36, 3)); f('line', line(out.line, req.maker ? 260 : 150, { min: 8 })); // D-1181: a crafted relic's art text runs two sentences
+      f('name', nameOf(out.name, 36, 3)); f('line', line(out.line, 150, { min: 8 }));
       break;
     }
     case 'report':

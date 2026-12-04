@@ -359,6 +359,6 @@ const RAID_PAPER: string[] = [
 ];
 const COMPANY_NOTICES: string[] = [
   "co.skill_star notice 2 p2: Garlak Flintshank's Nature reached 2★.",
-  'co.joined notice 2.5 p2: Awaz Matini joined the company: a 2½★ recruit.', // D-1179: seed 7's second merc moved (was Xiu Li, 2★)
+  'co.joined notice 3 p2: Awaz Matini joined the company: a 3★ recruit.', // D-1237: the RNG stream moved (newMerc deals no wanted Type; was 2½★); D-1179 before it (was Xiu Li, 2★)
 ];
-const COMPANY_PAPER: string[] = ["★★ Garlak Flintshank's Nature reached 2★.", '★★½ Awaz Matini joined the company: a 2½★ recruit.']; // D-1179: was Xiu Li, 2★
+const COMPANY_PAPER: string[] = ["★★ Garlak Flintshank's Nature reached 2★.", '★★★ Awaz Matini joined the company: a 3★ recruit.']; // D-1237: was 2½★; D-1179: was Xiu Li, 2★

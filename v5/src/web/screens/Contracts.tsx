@@ -8,12 +8,13 @@
 // sells) or could train toward it, ↻ rerolls. Every number is the engine's (the stamped terms, officePay, loanCandidates, requestMatches,
 // requestNear, requestPay, the choices' previews); every press a listed choice.
 
-import { OFFICE, BROKER, P, askedLevel, baseLevel, boardSize, brokerTargeting, closedReason, officeLines, loanCandidates, officePay, payRule, requestMatches, requestMult, requestNear, requestPay, requestWeeksLeft, sliderTop, openRequests, traitGlyph, dropLabel, dropWords, brokerEff, qualityGlyph, valueStar, dealFactionName, favourWords, saleMatches, relicOfferMatches, captivePrice, thingPrice } from '../../engine/index';
+import { OFFICE, BROKER, P, askedLevel, baseLevel, boardSize, brokerTargeting, closedReason, officeLines, loanCandidates, officePay, payRule, requestMatches, requestMult, requestNear, requestPay, requestWeeksLeft, sliderTop, openRequests, traitGlyph, dropLabel, dropWords, brokerEff, valueStar, dealFactionName, favourWords, saleMatches, relicOfferMatches, captivePrice, thingPrice } from '../../engine/index';
 import { raceWord, type SkillName } from '../../engine/data';
 import type { BrokerRequest, Choice, GameState, Offer } from '../../engine/types';
 import { SKILL_ICON, r1 } from '../look';
 import { GoodIcon } from '../GoodIcon';
-import { StarRow, ValueChip } from '../icons';
+import { StarRow } from '../icons';
+import { Coins, RelicArt } from '../RelicBits';
 import { ChoiceBtn } from '../ui';
 import { Badge, Chip, Gauge, IconBtn, NodeCard, Pips, PortraitCard, ScreenHead, Slot, tip, type NodeState } from '../kit';
 import { WorkDoes } from './common';
@@ -29,7 +30,7 @@ const KIND: Record<Offer['kind'], { icon: string; name: string; rule: string }> 
   supply: { icon: '📦', name: 'Supply', rule: 'Deliver the stock: paid on the spot.' },
   loan: { icon: '🧑‍🔧', name: 'Merc loan', rule: 'A merc with the BASE skill level goes for the whole week (their home Job idles); the fee and the XP come at End week.' },
   captive: { icon: '⛓', name: 'Captive sale', rule: 'A faction buys a captive with the skill level and the trait, for good: its worth in gold and the loot, paid on the spot.' }, // D-1137
-  relic: { icon: '🏺', name: 'Relic request', rule: 'A faction buys a relic with the Style, for good: its worth in gold and the loot, paid on the spot (a placed one leaves its slot).' }, // D-1137
+  relic: { icon: '🏺', name: 'Relic request', rule: 'A faction buys a relic of a Type, for good: its worth in gold and the loot, paid on the spot (a placed one leaves its slot).' }, // D-1137
 };
 const gold = (n: number, tipLines?: string[]) => <Chip size="sm" icon="🪙" n={n} tone="gold" tip={tipLines ?? ['Pays', `${n} gold`]} />;
 /** D-1097 point 14: a request's pay: half its price in gold, the other half its loot (each thing with its rarity word in the tip). */
@@ -86,18 +87,18 @@ function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
     if (open) fill = fits.length
       ? <span className="ct-fill">{fits.map(({ m, c }) => <PortraitCard key={m.id} m={m} size="sm" name={false} stars c={c} send={send} testid="sale-pick" tip={[m.name, `worth ${captivePrice(m)} gold`, 'Tap to sell for good']} />)}</span>
       : <Slot state="ghost" size="sm" icon="⛓" label="No captive fills it" tip={['No captive fills it', `${o.skill} ${o.level} and the trait`]} />;
-  } else if (o.kind === 'relic') { // D-1137: the relics with the Style (a tap sells)
+  } else if (o.kind === 'relic') { // D-1137: the relics of the Type (a tap sells)
     const fits = relicOfferMatches(s, o).map(x => ({ x, c: pick('relic', x.id) })).filter(y => y.c);
     ready = fits.length > 0;
-    want = <Chip size="md" icon={qualityGlyph('Style', o.style)} text={o.style} tip={[`Style: ${o.style}`, 'any Type, any Value']} />;
+    want = <Chip size="md" icon={<TypeIcon type={o.relicType} />} text={o.relicType} tip={[`A relic of the Type ${o.relicType}`, 'any star, any Value, any mods']} />;
     get = pays(o);
     if (open) fill = fits.length
       ? <span className="ct-fill">{fits.map(({ x, c }) => (
         <button key={x.id} type="button" className="ct-tile" data-testid="sale-relic" {...tip([x.name, `worth ${thingPrice(x)} gold`, x.holder ? 'it comes off its unit' : null, 'Tap to sell for good'], { named: true })} onClick={() => send(c!)}>
-          <TypeIcon type={x.type} className="ct-tic" /><ValueChip value={x.value} /><b>Sell: {thingPrice(x)}🪙</b>
+          <RelicArt r={x} className="sm" /><StarRow n={x.star} size="xs" tip={false} /><Coins value={x.value} /><b>Sell: {thingPrice(x)}🪙</b>
           {x.holder && <span className="k-corner"><Badge kind="pin" tip={['Held', 'it comes off its unit']} /></span>}
         </button>))}</span>
-      : <Slot state="ghost" size="sm" icon="🏺" label="No relic fills it" tip={['No relic fills it', `Style: ${o.style}`]} />;
+      : <Slot state="ghost" size="sm" icon="🏺" label="No relic fills it" tip={['No relic fills it', `Type: ${o.relicType}`]} />;
   }
   const state: NodeState = o.status === 'done' ? 'owned' : o.status === 'declined' ? 'short' : o.status === 'accepted' ? 'current' : ready ? 'ready' : 'short';
   const kindIcon = <span className="ct-kind" tabIndex={0} {...tip([k.name, k.rule])}>{k.icon}<span className="ct-q" aria-hidden="true">?</span></span>;

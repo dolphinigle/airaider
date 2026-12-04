@@ -2,6 +2,7 @@
 // (D-1178: no relic buyer or relic request); and the Broker's Hall's captive requests (D-1094 points 25 to 35; design/captives.md section 4). State is plain JSON: the offers with their terms stamped when the board was dealt (terms never reset on acceptance,
 // reassignment or reload), and a small tally of the week's takings for the history line.
 
+import type { RelicType } from '../data/content';
 import type { Drop } from './quest';
 import type { DealFaction } from './factions';
 
@@ -35,8 +36,9 @@ export interface LoanOffer extends OfferBase { kind: 'loan'; skill: string; leve
  * as a pull from the faction's table, stamped when dealt). One-off: it stands one week like any offer.
  */
 export interface CaptiveOffer extends OfferBase { kind: 'captive'; skill: string; level: number; trait: { kind: 'race' | 'background' | 'trait'; value: string; of: string } } // of: the trait's kind on a unit (its picture)
-/** D-1137: a faction's relic request (a trade event's, D-1103 point 391): any relic with the Style quality `style`, sold for good at its price plus `pay`. */
-export interface RelicOffer extends OfferBase { kind: 'relic'; style: string }
+/** D-1137: a faction's relic request (a trade event's, D-1103 point 391): any relic of the Type `relicType` (D-1237: Style is cut; the Type
+ *  is the relic's flavour left to ask by), sold for good at its price plus `pay`. */
+export interface RelicOffer extends OfferBase { kind: 'relic'; relicType: RelicType }
 export type Offer = SupplyOffer | LoanOffer | CaptiveOffer | RelicOffer;
 
 export interface ContractsState {

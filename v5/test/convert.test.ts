@@ -136,7 +136,7 @@ describe('D-1188: win over as a merc', () => {
     expect(m).toMatchObject({ thrall: false });
     expect(m.captive).toBeUndefined();
     expect(m.obedience).toBeUndefined();
-    expect(P.slots.wantTypes.merc).toContain(m.relicType);
+    expect('relicType' in m).toBe(false); // D-1237: no wanted Type
     expect(s.base.buildings.Dormitory!.rooms.some(r => r.occupant === m.id)).toBe(true);
     expect(lessonsOf(s).some(l => l.student === m.id)).toBe(false);
     expect(s.tally.winOver).toBe(1);
@@ -191,7 +191,7 @@ describe('D-0857 point 1: a thrall back to the pens', () => {
     s.roster.thralls.push(t);
     const q = s.base.buildings[QUARTERS]!;
     q.rooms[0]!.occupant = t.id;
-    s.roster.relics.push({ id: 'r1', name: 'Old Chain', type: 'Metalwork', star: 2, value: 0, qualities: [], holder: t.id, given: 0, text: '' });
+    s.roster.relics.push({ id: 'r1', name: 'Old Chain', type: 'Metalwork', star: 2, value: 0, mods: [], holder: t.id, given: 0, text: '' });
     const skills = clone(t.skills), traits = clone(t.traits);
     const card = on(s, 'merc', t.id), b = pick(card, x => x.cmd.t === 'toPens');
     expect(b.id).toBe(`pb${idNum(t.id)}`);

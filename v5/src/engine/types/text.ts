@@ -86,7 +86,7 @@ export interface AbilitiesReq extends ReqBase {
 /** D-1178: a relic just revealed: `found` its Unknown's words, `kinds` its Type's subtypes, the model picks one as `kind` (the fallback's
  *  `kind` the hashed one), names it and writes a flavor line. The engine made every other pick. */
 // D-1181: a Reliquary relic's crafter (maker), one of its memories in words and the relic sacrificed as its material (its name and Type)
-export interface RelicReq extends ReqBase { kind: 'relic'; found: string; type: string; kinds: string[]; qualities: string[]; maker?: string; memory?: string; material?: { name: string; type: string; carried?: string[] } } // D-1182: carried, the quality that came over from the material, in words
+export interface RelicReq extends ReqBase { kind: 'relic'; found: string; type: string; kinds: string[]; mods: string[] } // D-1237: mods, the relic's mods in plain words
 
 /** A building theme (D-0303, D-0308): the Job's title and flavor, 0–2 wanted traits (D-1179: no relic slot's Style). */
 export interface ThemeReq extends ReqBase {

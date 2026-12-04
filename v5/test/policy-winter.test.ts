@@ -96,8 +96,9 @@ describe('W1 review: a maker held back by the leave makers\' gold does not hold 
   // for the Farm's and the water yield's gold, so neither was bought (seeds 4 and 7: the Hunter's Lodge for herbs at 60 gold, after
   // the Library). One rule (keepsGold) now says what can be bought now for both.
   // D-1179: seed 4's starters moved with the RNG stream (no room wants) and one now holds Survival, so its Lodge is staffable and bought at
-  // once (a sensible buy, outside this case); seed 8 has no Survival starter, as seed 4 had
-  for (const seed of [8, 7]) {
+  // once (a sensible buy, outside this case); seed 8 has no Survival starter, as seed 4 had. D-1237: seed 7's starters moved again (newMerc
+  // deals no wanted Type) and one holds Survival now: seed 2 (no Survival starter) stands in for it
+  for (const seed of [8, 2]) {
     it(`seed ${seed}: with the Hunter's Lodge researched and the leave makers' gold not spare, the herbs are bought and the Lodge waits`, () => {
       let s = newGame({ seed });
       s.screen = { name: 'base' }; s.base.research.push("Hunter's Lodge"); s.stock.wood = 10; s.stock.herbs = 0; s.gold = 2 * P.base.cost.half![0]![1] - 2; // the Farm's and the water yield's gold and the herbs' (E-0376: priced from the table); D-1165: at the half-tier T1 price, 4 under the old 2 x price + 2, so the leave makers' gold stays not spare whatever the T1 price

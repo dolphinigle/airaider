@@ -6,7 +6,7 @@ import { P } from '../params';
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, LEAVE_NEEDS, NEED_BUILDING, NEEDS, needName, type LeaveNeed } from '../data';
 import type { AccessMode, BuildingState, FlowLine, GoodAccess, GameEvent, GameState, Merc, PrestigeDetail, TilePlan, WorkLine, Wp } from '../types';
 import { allUnits, round1 } from '../util';
-import { injuryFee, injuryLabel, overLost, supported, typeFit, valueBonus, worstInjury } from '../roster';
+import { injuryFee, injuryLabel, overLost, supported, worstInjury } from '../roster';
 import { drainMult, needFree, outputMult } from '../events/read';
 import { needsMult } from '../difficulty'; // FT-036 (D-1103 point 971): the setting scales what a basket draws
 import { loanedOut } from '../contracts/read';
@@ -512,7 +512,8 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
 function draws(b: Basket): Record<string, number> {
   if (b.free) return {}; // D-0406: met free, nothing drawn
   const out: Record<string, number> = {};
-  for (const i of b.items) if (i.good) add(out, i.good, b.mult * (b.ration ? rationDraw(i.good, b.need) : itemDrawShare(b.need, i.good, i.tier, i.own))); // D-1045: a ration draws the tier-1 item it stands in for, at the unit's level; an item its spending level's WP
+  const thrift = 1 - (b.unit.worn?.thrifty ?? 0); // D-1237: a Thrifty mod, fewer of its own goods drawn (the same items, the same Morale)
+  for (const i of b.items) if (i.good) add(out, i.good, thrift * b.mult * (b.ration ? rationDraw(i.good, b.need) : itemDrawShare(b.need, i.good, i.tier, i.own))); // D-1045: a ration draws the tier-1 item it stands in for, at the unit's level; an item its spending level's WP
   return out;
 }
 
@@ -640,13 +641,9 @@ export function moraleLevelFor(morale: number, table: number[] = P.morale.forLev
   return lv;
 }
 
-/** D-1179 (balance.md; mercs.md "What the score does"): the relic a unit holds adds its star x the per-point rate to its Morale (a thrall's
- *  Terror, D-1063: P.morale.cellRelicPerPoint), x Value's small bonus (D-1096 point 14) and x its Type fit (half off its Type), once it works.
- *  Claude's reading: the star (its rarity) stands for the old slot score, as the paper's anchors read it (a 3★ relic, 3). */
-export function relicMorale(s: GameState, u: Merc): number {
-  const r = relicOf(s, u.id);
-  if (!r || !relicWorks(s, r)) return 0;
-  return r.star * (u.thrall ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint) * valueBonus(r) * typeFit(u, r);
+/** D-1237: the Morale (a thrall's Terror) the relic a unit holds adds, its Morale mod (worn: x the Reliquary's Effectiveness), once it works. */
+export function relicMorale(_s: GameState, u: Merc): number {
+  return u.worn?.morale ?? 0;
 }
 
 /**

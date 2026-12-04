@@ -228,7 +228,11 @@ describe('the combinator (D-0968, D-0972)', () => {
     expect([a.type, b.type]).toContain(n.type);
     // D-1097 point 7: the new relic's value is rolled between the two relics' values (Claude's: uniform)
     expect(n.value).toBeGreaterThanOrEqual(Math.min(a.value, b.value)); expect(n.value).toBeLessThanOrEqual(Math.max(a.value, b.value));
-    expect(n.qualities.length).toBeGreaterThanOrEqual(2); expect(n.qualities.length).toBeLessThanOrEqual(4);
+    // D-1237: the higher star of the two; 1 to the slots of the two relics' mods, none twice
+    expect(n.star).toBe(Math.max(a.star, b.star));
+    expect(n.mods.length).toBeGreaterThanOrEqual(1); expect(n.mods.length).toBeLessThanOrEqual(P.relic.slots);
+    expect(new Set(n.mods.map(m => m.mod)).size).toBe(n.mods.length);
+    for (const m of n.mods) expect([...a.mods, ...b.mods].map(x => x.mod)).toContain(m.mod);
     expect('traits' in n || 'craftsmanship' in n).toBe(false); // D-1178: no traits, no Craftsmanship
     expect(combineWeek(t, ev)).toEqual([]);
   });

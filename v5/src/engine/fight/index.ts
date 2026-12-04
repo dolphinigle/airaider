@@ -48,7 +48,7 @@ export function fightMerc(_s: GameState, m: Merc, hp: number): FightMerc {
   const has = (n: string): boolean => b.mods.some(x => x.mod === n);
   const tall = hasTrait(m, 'Tall'), short = hasTrait(m, 'Short');
   const skill = improvised ? bestSkill(m) : b.skill, level = abilityLevel(m, skill);
-  const relic = m.worn?.fight?.[b.skill] ?? 0; // E-0387 section 1, D-1179: its held relic's Effectiveness, if it works today
+  const relic = m.worn?.damage ?? 0; // D-1237: its held relic's Damage mod, if it works today
   const dps = F.wpDps * workW(level) * (1 + (tall ? T.tallDamage : 0) + (short ? T.shortDamage : 0)) * (1 + relic) * (improvised ? F.improvised : 1);
   const cd = abilityCd(b.ability);
   return {

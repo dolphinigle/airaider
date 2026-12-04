@@ -55,8 +55,8 @@
 .tc-kw { display: none; } /* the wordy part: shown from the 112 px photo up */
 .tc-lv.at { color: #ffd76a; } /* at the level its Morale supports: it cannot level until Morale rises */
 /* the level, always at the photo's top right */
-.tc-lv { position: absolute; right: 3px; top: 2px; font: 800 var(--t-sm)/1.1 var(--body); color: #fff; pointer-events: none;
-  text-shadow: var(--outline); }
+.tc-lv { position: absolute; right: 5px; top: 5px; padding: 1px 5px; border-radius: var(--r-pill); background: rgb(0 0 0 / .62); font: 800 var(--t-sm)/1.1 var(--body); color: #fff; pointer-events: none;
+  text-shadow: var(--outline); } /* an inset pill: it stays inside the photo's frame */
 .tc-key.idle { color: #ffd76a; }
 
 /* the week's warning chips and End week, in the top bar (shell.tsx TopBar `week`) */

@@ -11,7 +11,7 @@ import { P } from '../params';
 import type { GameEvent, GameState, RungPaid } from '../types';
 import { newTicket, pensOpen, prepareUnit, prizeRelic, promiseLean, pushFind, starNum, ticketShown } from '../roster';
 import { hash, tally } from '../util';
-import { giveItem, inventoryOpen, itemLabel, withSkill } from '../inventory';
+import { giveItem, inventoryOpen, isOrb, itemLabel, withSkill } from '../inventory';
 import { parseItem } from '../loot/table';
 import { seedRng } from '../rng';
 import type { Item } from '../types';
@@ -67,8 +67,8 @@ export function rung(k: number): Rung {
   if (k === 0) return { index, at, kind: 'recruit', amount: 1, star: L.firstStar, prize: true, text: ticketText('recruit', L.firstStar) };
   const slot = L.cycle[(k - 1) % L.cycle.length]!;
   if (slot === 'item') {
-    // D-1103 point 333: the rung's fixed reward (P.prestige.ladder.rewards); past the table the last gold rung's gold
-    const t = L.rewards, x = t.find(r => r[0] === k)?.[1] ?? (k > (t.at(-1)?.[0] ?? 0) ? t.filter(r => r[1].startsWith('gold:')).at(-1)?.[1] : undefined) ?? 'gold:0';
+    // D-1103 point 333: the rung's fixed reward (P.prestige.ladder.rewards); past the table the last gold rung's (D-1237: reroll orb's)
+    const t = L.rewards, x = t.find(r => r[0] === k)?.[1] ?? (k > (t.at(-1)?.[0] ?? 0) ? t.filter(r => r[1].startsWith('gold:') || r[1].startsWith('item:reroll')).at(-1)?.[1] : undefined) ?? 'gold:0';
     const item = parseItem(x);
     if (!item) { const g = Number(x.split(':')[1]) || 0; return { index, at, kind: 'gold', amount: g, star: 0, prize: false, text: `${g} gold` }; }
     return { index, at, kind: 'item', amount: 1, star: 0, prize: false, item, text: item.kind === 'skillXp' && item.form === 'specific' ? 'a named skill\'s XP' : itemLabel(item) };
@@ -107,7 +107,7 @@ export function rungFor(s: GameState, k: number): Rung {
   if (r.kind === 'captive' && !pensOpen(s)) return { ...r, kind: 'recruit', text: ticketText('recruit', r.star), note: 'a captive one once the pens stand' };
   if (r.kind === 'item') {
     const item = withRungSkill(s, k, r.item!); // D-1103 point 333: a specific Skill XP item's skill from the rung's own stream
-    return { ...r, item, text: itemLabel(item), ...(inventoryOpen(s) ? {} : { note: 'kept until you build a Warehouse' }) };
+    return { ...r, item, text: itemLabel(item), ...((isOrb(item) ? s.base.buildings[RELIQUARY] : inventoryOpen(s)) ? {} : { note: isOrb(item) ? `kept until you build the ${RELIQUARY}` : 'kept until you build a Warehouse' }) };
   }
   return r;
 }
@@ -219,10 +219,11 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
       paid.detail = 'added to your gold';
     } else if (r.kind === 'item') {
       giveItem(s, r.item!);
-      where = inventoryOpen(s) ? ' (see Inventory)' : ' (kept until you build a Warehouse)';
-      paid.detail = inventoryOpen(s) ? 'use it from the Inventory' : 'kept until you build a Warehouse';
+      const orb = isOrb(r.item!), open = orb ? !!s.base.buildings[RELIQUARY] : inventoryOpen(s); // D-1237: an orb is used on the Relic menu
+      where = open ? (orb ? ' (see Relics)' : ' (see Inventory)') : orb ? ` (kept until you build the ${RELIQUARY})` : ' (kept until you build a Warehouse)';
+      paid.detail = open ? (orb ? 'use it on the Relic menu' : 'use it from the Inventory') : orb ? `kept until you build the ${RELIQUARY}` : 'kept until you build a Warehouse';
     } else if (r.kind === 'relic') {
-      // D-1022 point 5, D-1179: the first relic prize is dealt a Type a merc holding no relic wants, so it has a unit to go to
+      // D-1027, D-1237: a relic prize is a finished relic at the prize star, its mods rolled
       const x = prizeRelic(s, r.star, medianLevel(s));
       const go = s.base.buildings[RELIQUARY] ? 'give it on the Relic menu' : `it waits in the stock until the ${RELIQUARY} opens the Relic menu`;
       where = ` (see Stock): ${x.name}, a ${x.type}`;

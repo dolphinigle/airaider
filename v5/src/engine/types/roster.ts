@@ -1,7 +1,7 @@
 // The roster's state: mercs and thralls (one shape; D-0428: the shipped captive renamed), Unknowns (tickets), revealed Strangers waiting and
 // relics (D-1178: a relic drops finished). Rules: docs/design/mercs.md; tickets: quests.md; relics: relics.md.
 
-import type { AbilityModName, Attr, BattleSkill, DamageType, InjuryKind, QualityGroup, RelicType, SkillName, TraitKind, WorkSkill } from '../data/content';
+import type { AbilityModName, Attr, BattleSkill, DamageType, InjuryKind, RelicType, SkillName, TraitKind, WorkSkill } from '../data/content';
 import type { BarkOn, SkillXpWhy } from './core';
 import type { GoneCard } from './chronicle';
 import type { Moodlet, Orientation } from './relations';
@@ -76,7 +76,6 @@ export interface Merc {
   unmet?: string[];        // D-0546: the basic needs last week left unmet (P.morale.unmetPenalty's keys; consumeNeeds sets it, setMorale reads it); mercs only
   moraleLevel: number;     // the highest level that score supports: caps every trained skill (D-0298)
   over?: number;           // D-0840: the levels the company's manpower overage takes off what that score supports (a derived read of the roster and the limit kept by base's syncOver after every step; absent within the limit; never on a captive)
-  relicType: RelicType;    // D-1179: the relic Type it wants, dealt when made (a merc one of the six, a thrall Metalwork, Clothing or Furniture); another Type works at half
   worn?: WornEffect | null; // D-1022, D-1179: what the relic it holds adds to its skills and attributes (x 0.5 off its Type), a derived read of Relic.holder kept by base's syncWorn after every step
   speech?: string;         // D-0358: optional phrasing habit; empty means ordinary speech
   speechExamples?: string[]; // D-0361: two distinct short remarks
@@ -128,13 +127,12 @@ export interface UnitLook {
 }
 
 /**
- * D-1022 (was the equipped relic's, D-0431): the effect of a unit's room (cell) relic on it: a Skill quality raises that skill's
- * working level, an Attribute quality that attribute (P.slots, no cap). D-1179: derived from the relic the unit holds once it works,
- * x its Type fit; never edited by hand (Relic.holder stays the one record of who holds a relic).
+ * D-1237: what the relic a unit holds does to it, derived from its mods x the Reliquary's Effectiveness once it works (base syncWorn); never
+ * edited by hand (Relic.holder stays the one record of who holds a relic). `skills` and `attrs` in whole tenths (D-0457: +0.5 is 5),
+ * `work` a building's share on the unit's own work there (+0.06 a star), `damage` and `hp` shares, `morale` points (a thrall's Terror),
+ * `thrifty` the share of its goods it no longer draws.
  */
-/** D-0457: the effect, every value in whole tenths (a skill's level +0.4 is 4, an attribute's +0.5 is 5). */
-/** A held relic's effect: work skills in tenths of a level, attributes in tenths; `fight` a Combat or Magic quality's Effectiveness on that class's fight damage (E-0387). */
-export interface WornEffect { relic: string; skills: Partial<Record<SkillName, number>>; attrs: Partial<Record<Attr, number>>; fight?: Partial<Record<BattleSkill, number>> }
+export interface WornEffect { relic: string; skills: Partial<Record<SkillName, number>>; attrs: Partial<Record<Attr, number>>; work?: Record<string, number>; damage?: number; hp?: number; morale?: number; thrifty?: number }
 
 /** D-0298 steps 3–6, D-0299: the reveal's rolls and deals, kept so the AI's picks rebuild the skills without the game's rng. */
 export interface MercDeal {
@@ -154,10 +152,10 @@ export type FindAt = 'drop' | 'reveal' | 'prize';
 /** D-0466 item 2: how sure a lean is (P.tickets.strength: Guaranteed 100%, Near sure 99%, Very likely 95%, Likely 80%, Probably 75%,
  *  Maybe 40%). D-0946, D-1068: Likely, Very likely and Near sure are given only (the Kin notices' 80 / 95 / 99%), never dealt. */
 export type Strength = 'guaranteed' | 'nearSure' | 'veryLikely' | 'likely' | 'probably' | 'maybe';
-/** D-0466 item 1: a lean's group: Skill (a unit's with a star; a relic ticket's without), Trait (any non-skill: race, gender, body, a relic ticket's Type), and a relic ticket's found qualities (starred). */
-export type LeanGroup = 'Skill' | 'Trait' | 'Element' | 'Style' | 'Attribute';
+/** D-0466 item 1: a lean's group: Skill (with a star) and Trait (any non-skill: race, gender, body). D-1237: a relic ticket has no leans. */
+export type LeanGroup = 'Skill' | 'Trait';
 /** D-0466: one lean, shown as data (D-0467): (group, name, optional star, strength). `kind` names a Trait lean's kind. */
-export interface Lean { group: LeanGroup; name: string; star?: Star; strength: Strength; kind?: 'race' | 'gender' | 'body' | 'Type'; subtype?: string } // subtype: D-1182, a crafted relic's Type lean names one subtype of its Type
+export interface Lean { group: LeanGroup; name: string; star?: Star; strength: Strength; kind?: 'race' | 'gender' | 'body' }
 /** A unit's lean after its reveal (D-0466 item 3): `hit` its strength roll; `got` the star a skill lean's skill landed on (absent: not held). */
 export interface LeanResult extends Lean { hit: boolean; got?: Star }
 
@@ -173,31 +171,19 @@ export interface Ticket {
   level: number;
   leans: Lean[];           // D-0466: rolled first; the reveal keeps them (a floor for a starred lean that applies)
   text: string;            // the kind and star prefix and the flavor line (the AI's or the templates'); never a fact the leans lack (D-0467)
-  from: 'inn' | 'quest' | 'market' | 'start' | 'prestige' | 'captiveMarket' | 'contract' | 'faction' | 'reliquary'; // captiveMarket: D-1068's candidate // contract: a request's loot (D-1097 point 14) // reliquary: D-1179
+  from: 'inn' | 'quest' | 'market' | 'start' | 'prestige' | 'captiveMarket' | 'contract' | 'faction'; // captiveMarket: D-1068's candidate // contract: a request's loot (D-1097 point 14)
   week: number;
   value?: number;          // D-1098 point 24: a relic ticket from loot carries the budget it took as its value (relics.md: its Value quality)
   faction?: string;        // D-1137: a faction reward's unit ticket (a lane's gift, a faction pull): its unit leans the faction's traits and backgrounds
-  made?: RelicMade;        // D-1181: a Reliquary relic ticket's crafter (the Artisan who worked that week), the skill it crafted at and its material
 }
 
-/** D-1181 (D-1103 points 716-718): who crafted a Reliquary relic, at which skill, and the relic sacrificed as its material (facts, shown as data).
- *  D-1182 (points 719, 721): `carried`, what came over from the material: the share its value shrank by (dealt with the ticket), and at
- *  the reveal the quality that carried. */
-export interface RelicMade { by: string; name: string; skill?: string; material?: RelicMaterial; carried?: RelicCarried }
-/** D-1182: the material as its crafted relic's ticket keeps it (it is consumed when the ticket is dealt): name, Type, value, qualities. */
-export interface RelicMaterial { name: string; type: RelicType; value?: number; qualities?: Quality[] }
-/** D-1182: what carried from the material: `shrink` the share its value lost (0.05, 0.1; absent: whole), `quality` the quality that came
- *  over (at its star on the new relic). */
-export interface RelicCarried { shrink?: number; quality?: Quality }
-
-/** A quality on a relic: "Group: Value" with stars (D-0299, D-0427). */
-export interface Quality { group: QualityGroup; value: string; star: Star }
+/** D-1237: one rolled mod on a relic: the mod (data RELIC_MOD's id) at its star (half stars). */
+export interface RelicMod { mod: string; star: Star }
 
 /**
- * D-0299, D-1096, D-1178 (relics.md): a relic drops finished from its ticket. Its star is its rarity (the ticket's); its value comes from
- * the ticket (the loot budget it took); its Type from its Type lean (else random of the six), its subtype the AI's pick (else dealt), flavour
- * only; its qualities from the ticket's roll (the one ticket formula: the leans first at their strengths, a starred lean a floor on the one
- * curve, the rest free): 1-2 found qualities (Element, Style, Attribute) and one Skill quality. No level, no Craftsmanship, no traits.
+ * D-1236, D-1237 (relics.md): a relic drops finished from its Unknown: its star (power: how many slots start filled, the cap on its mods'
+ * stars and their rarity) and its Value (where it dropped: its price, and the mod types it can roll) come from the ticket; its mods are
+ * rolled. Its rarity is its rarest mod's. Its Type and subtype are flavour (its picture; the AI writing it picks the subtype).
  */
 export interface Relic {
   id: string;
@@ -205,15 +191,13 @@ export interface Relic {
   type: RelicType;
   /** D-1178 (D-1103 points 696-698): its subtype, flavour only (RELIC_SUBTYPES[type]): the AI writing it picks one, else hashed. */
   subtype?: string;
-  star: Star;              // its rarity (the ticket's star): its base price and the Prestige it gives placed
-  value: number;           // its intrinsic value (the ticket's, whole, D-1178): its price and its Value quality
-  qualities: Quality[];    // 1-2 found (Element, Style, Attribute, at most one a group) + one Skill quality; each works at its own stars
-  leans?: LeanResult[];    // D-0466: its ticket's leans as given, with their rolls (absent: a relic made with no ticket)
+  star: Star;              // its star (the ticket's)
+  value: number;           // its intrinsic value (the ticket's, whole): its price and its Value star (the mod types it opens)
+  mods: RelicMod[];        // D-1237: filled slots (P.relic.slots at most), each at its own star; the rest are empty, open to an exalt orb
   holder: string | null;   // D-1179: the unit holding it (null: in the stock): the ONE source of truth for who holds a relic (base's relicOf reads it)
   given?: number;          // D-1179: the week it was given; it works from the next week's start (base's relicWorks)
-  text: string;            // its ticket's line (D-0304: the reveal never contradicts it), or the AI's flavor line
+  text: string;            // its ticket's line, or the AI's flavor line
   found?: { week: number }; // D-0630: the week it was found (the report's rare-relic note); absent for a prize
-  made?: RelicMade;        // D-1181: crafted at the Reliquary: "Made by <name>" and "Material: <relic>" (its text is the AI's alone: none with the AI off)
 }
 
 export interface RosterState {

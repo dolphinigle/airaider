@@ -93,22 +93,26 @@ export const P = {
     // at Lv 1, 6, 11, 16 (the key table's tier rows) and, at 5★, a whole nightmare quest's gold (its gold half) at Lv 21. A relic's Value
     // star is the highest whose row its value reaches (1★ at least). Written by tools/balance-apply.mjs from the paper's quest() (writes.mjs)
     valueRows: [22, 166, 387, 804, 8792] as number[], // D-1096 point 51, D-1099 points 9 and 26, E-0383 (R75, Claude's reading): a Value star's row: the easy quest's whole reward at Lv 1 / 6 / 11 / 16, and 5★ a full nightmare reward at Lv 21, its whole budget (the paper's quest()); was [22, 166, 387, 804, 8014]
-    foundCount: [50, 50],    // relics.md section 1 (E-0103 mock): a relic's found qualities (Element, Style, Attribute), 1 / 2 (weights; at least its applied quality leans); stars on the one curve from 1★ (D-0464), plus one Skill quality
-    valueBonus: 0.2,         // relics.md section 4 (D-1096 point 14; linear, Claude's): a relic's effect x (1 + this a Value star); D-1103 point 766 (was 0.03, x1.15 at 5★): +20% a star, x2 at 5★
-    noticeStrength: 'likely' as 'likely', // D-1179 (D-1103 point 706): the Reliquary's Type and Skill notices lean its relic Unknowns at Likely (80%), free
-    craftStrength: 'likely' as 'likely',  // D-1181 (D-1103 point 716): the Artisan's skill leans its relic's Skill quality and (D-1182, point 723) one of the skill's subtypes (data SKILL_SUBTYPE_LEANS) at the notice's strength
-    materialTier: 2,                      // D-1181 (D-1103 point 717, the designer: "ok starting from T2"): the Reliquary's material slot opens at its tier 2
-    // D-1182 (D-1103 points 719, 721; design numbers, not balance): the material's carry-over rolls when the Artisan crafts with it (they
-    // replace point 718's two Slight leans). Point 721, the designer: "value: it should not ALWAYS. it should SHRINK a bit, e.g., 50%
-    // chance the value shrinks by 5 or 10%."; then Claude's "one quality 25% (whole or -1/2 star, even odds)" (point 719: "it should have
-    // a CHANCE to transfer another aspect of the relic, e.g., one of its skill stars, etc, with randomization"). Its Type's 20% went with
-    // point 724: every crafting skill leans a subtype, which decides the Type.
-    carry: {
-      shrink: 0.5,                 // the chance the material's value shrinks as it carries (else it carries whole)
-      shrinkBy: [0.05, 0.1] as number[], // how much it shrinks, one of these at even odds
-      quality: 0.25,               // the chance one of its qualities (Skill, Attribute, Element, Style; one picked at random) carries over
-      wholeStar: 0.5,              // a carried quality's star comes over whole at this chance, else 1/2 star lower (never under 1 star)
-    },
+    // D-1237 (D-1103 points 986-994; relics.md): the rolled mods. A relic has three slots; its star rolls how many start filled (D-1236's
+    // odds, one / two / three in %, by half star); the entries are drawn as a lootbox's contents at the relic's star (loot tierOdds(boxCap,
+    // boxIr(star)), D-1103 point 994: "value locks MOD TYPES only, not mod rarity"); the relic's star caps its entries' stars, `overCap` of
+    // draws a star over; never the same mod twice
+    slots: 3,
+    count: { 1: [85, 15, 0], 1.5: [72, 25, 3], 2: [60, 33, 7], 2.5: [47, 42, 11], 3: [35, 50, 15], 3.5: [27, 50, 23], 4: [20, 50, 30], 4.5: [15, 45, 40], 5: [10, 40, 50] } as Record<number, number[]>,
+    overCap: 0.01,
+    // an entry's rarity tier: 2 x (star - 1) + its kind's shift (D-1237: Common at 1★, a tier a half star; Damage and HP a word higher, Thrifty two)
+    shift: { damage: 2, hp: 2, thrifty: 4 } as Record<string, number>,
+    minStar: { damage: 3, hp: 3 } as Record<string, number>, // D-1237: "make these mods rare and only starting from 3*"
+    // D-1103 points 994-996 (the designer: "ok i think gates should be: 1* skills. 2* buildings. 3* attributes. 4* the rest including
+    // morale"): the Value star a mod kind opens at
+    valueGate: { skill: 1, building: 2, attr: 3, morale: 4, damage: 4, hp: 4, thrifty: 4 } as Record<string, number>,
+    // D-1237's sizes a star (the designer's): skill +0.5 level, attribute +0.5 point (in tenths), a building +6% on the unit's own work
+    // there, Damage and HP +4%; D-1238: Thrifty -6% of the unit's goods drawn (the building mod's size, Claude's); Morale reads
+    // P.morale.roomRelicPerPoint (a thrall's Terror cellRelicPerPoint). Every size x the Reliquary's Effectiveness (D-1236)
+    size: { skillTenths: 5, attrTenths: 5, building: 0.06, damage: 0.04, hp: 0.04, thrifty: 0.06 },
+    // D-1237: the orbs work from 2★ on relics up to their star; a reroll redraws every mod (keeps the count), an exalt fills an empty slot
+    orbFrom: 2,
+    huntMax: 500,            // D-1237 (Claude's): the Reliquary's hunt stops after this many reroll orbs without the mod (never spends more than held)
   },
 
   // ------------------------------------------------------------ captives in the pens, thralls and mercs made in the Training Pit (D-0428, D-0857, D-1188; design/mercs.md "Captives", training.md; every number a placeholder for the balancer, BT-011)
@@ -283,7 +287,7 @@ export const P = {
     // +10%; one step a tier, raised with the -/+ bar once the building's supplies upgrade of that tier is bought, tree.ts TOGGLE_LIFT).
     // It SHOWS and adds toggleShown x its net (+50 / 70 / 90%) and draws goods worth its net x the building's base WP a week
     // (wp.ts toggleUnits), so it pays 2x its input (D-0302). Was toggleMod 0.25 and toggleInputShare 0.5 on WP x efficiency
-    toggleNet: [0.25, 0.35, 0.45], // balance-numbers.md "effectiveness": a toggle's net by its step's tier (D-1023, D-1024); was [0.275, 0.4, 0.525]
+    toggleNet: [0.25, 0.375, 0.5], // balance-numbers.md "effectiveness": a toggle's net by its step's tier (D-1023, D-1024); was [0.25, 0.35, 0.45] (D-1238: the relics' cut moved into the toggles)
     toggleShown: 2,
     // D-1026 (Claude's reading): the Contracts Office's W for its toggles' draw, its side income a week at 0 Effectiveness, by its tier
     // T1-T4. From the key table (balance-numbers.md): the side incomes at the tier's middle level (Lv 3 / 9 / 14 / 19: 2.1 / 8.3 /
@@ -380,7 +384,6 @@ export const P = {
     // past the top tier's 48 beds x2 a slot (D-0809 point 3, gone)); a slot's materials keep cost.room's share of its price. Point 937, the
     // designer: "second dormitory upgrade should be discounted by 50%. so 50 gold and 2.5 wood": the second slot bought 50 (was 100)
     housing: { beds: 4, band: 3, gold: [12, 50, 200, 400, 800, 1600, 10000, 20000] },
-    relicModByStar: [0.028, 0.063, 0.111, 0.174, 0.25], // balance-numbers.md "effectiveness": a relic's share by star (1 to 5★), on the unit holding it (D-1179: no building holds one): the quadratic through the anchors' relics' share / relics (D-1046); was [0.047, 0.101, 0.179, 0.279, 0.402]
   },
 
   // ------------------------------------------------------------ the hold (D-1200, D-1206; base/hold.ts)
@@ -415,8 +418,8 @@ export const P = {
     // week leaves unmet: Food when it gives no Food Morale (D-0307, D-0456 item 2: the ration alone included, as before), the others
     // when the merc got none of their goods (a ration drawn counts as met, D-0451). Medicine is not listed (no penalty).
     unmetPenalty: { Food: 3.79, Drink: 3.79, Hygiene: 1.9, Clothing: 1.9 } as Record<string, number>, // balance-numbers.md "misc": UNMET_ITEMS of a tier-1 item's Morale (D-0546); was { Food: 4.05, Drink: 4.05, Hygiene: 2.02, Clothing: 2.02 }
-    cellRelicPerPoint: 0.77, // balance-numbers.md "misc": 5% of Lv 16's Terror for its 3★ anchor relic, a thrall's held relic (D-1062, D-1179); was 1.24
-    roomRelicPerPoint: 0.98, // balance-numbers.md "misc": 5% of Lv 16's Morale for its 3★ anchor relic, a merc's held relic (its star, D-1179); was 1
+    cellRelicPerPoint: 1.35, // balance-numbers.md "misc": 5% of Lv 16's Terror for its 3★ anchor relic: the Morale mod a star on a thrall, as Terror (D-1238); was 0.77
+    roomRelicPerPoint: 1.75, // balance-numbers.md "misc": 5% of Lv 16's Morale for its 3★ anchor relic: the Morale mod a star (D-1238: reuses the held relic's Morale rule, D-1179); was 0.98
     // balance.md: Morale needed to reach level L (index L). Every need through T1/2/3/4 ≈ Lv 9/14/18/20 (D-0300). Terror uses it too.
     // E-0039 r3: Lv 10–13 smoothed (12/18/25/34 → 8/14/21/31): the first tier-2 items now lift a level, where 5 → 12 was a
     // cliff the top fighter sat at for weeks (playtest 2); the anchors (Lv 9 / 14 / 18 / 20, D-0300) stay
@@ -528,51 +531,50 @@ export const P = {
       // copies at or after their own level, 18 potions (two of each star from the level the weekly quest first deals it), the rest Skill
       // XP, Skill XP, gold (the XP forms in turn, each its star nearest the rung's value; gold the value: 0.876% of the company's week x
       // WP_TO_GOLD, at least 20). Past the table a consumable rung pays the last gold rung's gold.
+      // D-1237 (the designer: "make prestige gives out free reroll/exalts at certain leadders, replacing some of the current not exciting
+      // rewards"; Claude's pick, taken with "feels good"): every gold rung became an orb, every fifth an exalt, each at the star of the
+      // ladder's last "raise your best skill" rung before it (2★ before rung 30)
       rewards: [
-        [1, 'item:heal:1'], [2, 'item:skillXp:specific:1'], [3, 'item:skillXp:random:1'], [5, 'item:heal:1'], [6, 'gold:20'], [7, 'item:skillXp:generic:1'],
-        [9, 'item:heal:1.5'], [10, 'item:heal:1.5'], [11, 'item:skillXp:specific:1'], [13, 'item:raise:generic:2'], [14, 'item:heal:2'], [15, 'gold:20'],
-        [17, 'item:heal:2'], [18, 'item:skillXp:random:1'], [19, 'item:skillXp:generic:1'], [21, 'item:heal:2.5'], [22, 'gold:20'], [23, 'item:skillXp:specific:1'],
-        [25, 'item:skillXp:random:1'], [26, 'gold:20'], [27, 'item:skillXp:generic:1'], [29, 'item:skillXp:specific:1'], [30, 'item:raise:best:2.5'], [31, 'gold:20'],
-        [33, 'item:skillXp:random:1'], [34, 'item:skillXp:generic:1'], [35, 'gold:20'], [37, 'item:heal:2.5'], [38, 'item:raise:generic:2.5'], [39, 'item:skillXp:specific:1'],
-        [41, 'item:skillXp:random:1'], [42, 'gold:20'], [43, 'item:skillXp:generic:1'], [45, 'item:skillXp:specific:1'], [46, 'gold:20'], [47, 'item:raise:best:3'],
-        [49, 'item:attrTrade'], [50, 'item:skillXp:random:1'], [51, 'item:skillXp:generic:1'], [53, 'gold:20'], [54, 'item:skillXp:specific:1'], [55, 'item:skillXp:random:1'],
-        [57, 'item:raise:generic:3'], [58, 'item:rerollAttack'], [59, 'item:heal:3'], [61, 'gold:20'], [62, 'item:skillXp:generic:1'], [63, 'item:skillXp:specific:1'],
-        [65, 'item:heal:3'], [66, 'gold:20'], [67, 'item:skillXp:random:1'], [69, 'item:skillXp:generic:1'], [70, 'gold:20'], [71, 'item:raise:best:3.5'],
-        [73, 'item:heal:3.5'], [74, 'item:skillXp:specific:1'], [75, 'item:skillXp:random:1'], [77, 'gold:22'], [78, 'item:skillXp:generic:1'], [79, 'item:skillXp:specific:1'],
-        [81, 'gold:22'], [82, 'item:skillXp:random:1'], [83, 'item:skillXp:generic:1'], [85, 'gold:22'], [86, 'item:raise:generic:3.5'], [87, 'item:attrTrade'],
-        [89, 'item:skillXp:specific:1'], [90, 'item:skillXp:random:1'], [91, 'gold:28'], [93, 'item:skillXp:generic:1'], [94, 'item:skillXp:specific:1'], [95, 'gold:28'],
-        [97, 'item:skillXp:random:1'], [98, 'item:skillXp:generic:1'], [99, 'item:heal:3.5'], [101, 'item:raise:best:4'], [102, 'item:rerollAttack'], [103, 'gold:34'],
-        [105, 'item:skillXp:specific:1'], [106, 'item:skillXp:random:1'], [107, 'gold:34'], [109, 'item:skillXp:generic:1'], [110, 'item:skillXp:specific:1'], [111, 'gold:34'],
-        [113, 'item:skillXp:random:1'], [114, 'item:skillXp:generic:1'], [115, 'gold:34'], [117, 'item:raise:generic:4'], [118, 'item:annul'], [119, 'item:addSkill:craft:1'],
-        [121, 'item:skillXp:specific:1'], [122, 'item:skillXp:random:1'], [123, 'gold:42'], [125, 'item:skillXp:generic:1'], [126, 'item:skillXp:specific:1'], [127, 'gold:42'],
+        [1, 'item:heal:1'], [2, 'item:skillXp:specific:1'], [3, 'item:skillXp:random:1'], [5, 'item:heal:1'], [6, 'item:reroll:2'], [7, 'item:skillXp:generic:1'],
+        [9, 'item:heal:1.5'], [10, 'item:heal:1.5'], [11, 'item:skillXp:specific:1'], [13, 'item:raise:generic:2'], [14, 'item:heal:2'], [15, 'item:reroll:2'],
+        [17, 'item:heal:2'], [18, 'item:skillXp:random:1'], [19, 'item:skillXp:generic:1'], [21, 'item:heal:2.5'], [22, 'item:reroll:2'], [23, 'item:skillXp:specific:1'],
+        [25, 'item:skillXp:random:1'], [26, 'item:reroll:2'], [27, 'item:skillXp:generic:1'], [29, 'item:skillXp:specific:1'], [30, 'item:raise:best:2.5'], [31, 'item:exalt:2.5'],
+        [33, 'item:skillXp:random:1'], [34, 'item:skillXp:generic:1'], [35, 'item:reroll:2.5'], [37, 'item:heal:2.5'], [38, 'item:raise:generic:2.5'], [39, 'item:skillXp:specific:1'],
+        [41, 'item:skillXp:random:1'], [42, 'item:reroll:2.5'], [43, 'item:skillXp:generic:1'], [45, 'item:skillXp:specific:1'], [46, 'item:reroll:2.5'], [47, 'item:raise:best:3'],
+        [49, 'item:attrTrade'], [50, 'item:skillXp:random:1'], [51, 'item:skillXp:generic:1'], [53, 'item:reroll:3'], [54, 'item:skillXp:specific:1'], [55, 'item:skillXp:random:1'],
+        [57, 'item:raise:generic:3'], [58, 'item:rerollAttack'], [59, 'item:heal:3'], [61, 'item:exalt:3'], [62, 'item:skillXp:generic:1'], [63, 'item:skillXp:specific:1'],
+        [65, 'item:heal:3'], [66, 'item:reroll:3'], [67, 'item:skillXp:random:1'], [69, 'item:skillXp:generic:1'], [70, 'item:reroll:3'], [71, 'item:raise:best:3.5'],
+        [73, 'item:heal:3.5'], [74, 'item:skillXp:specific:1'], [75, 'item:skillXp:random:1'], [77, 'item:reroll:3.5'], [78, 'item:skillXp:generic:1'], [79, 'item:skillXp:specific:1'],
+        [81, 'item:reroll:3.5'], [82, 'item:skillXp:random:1'], [83, 'item:skillXp:generic:1'], [85, 'item:exalt:3.5'], [86, 'item:raise:generic:3.5'], [87, 'item:attrTrade'],
+        [89, 'item:skillXp:specific:1'], [90, 'item:skillXp:random:1'], [91, 'item:reroll:3.5'], [93, 'item:skillXp:generic:1'], [94, 'item:skillXp:specific:1'], [95, 'item:reroll:3.5'],
+        [97, 'item:skillXp:random:1'], [98, 'item:skillXp:generic:1'], [99, 'item:heal:3.5'], [101, 'item:raise:best:4'], [102, 'item:rerollAttack'], [103, 'item:reroll:4'],
+        [105, 'item:skillXp:specific:1'], [106, 'item:skillXp:random:1'], [107, 'item:reroll:4'], [109, 'item:skillXp:generic:1'], [110, 'item:skillXp:specific:1'], [111, 'item:exalt:4'],
+        [113, 'item:skillXp:random:1'], [114, 'item:skillXp:generic:1'], [115, 'item:reroll:4'], [117, 'item:raise:generic:4'], [118, 'item:annul'], [119, 'item:addSkill:craft:1'],
+        [121, 'item:skillXp:specific:1'], [122, 'item:skillXp:random:1'], [123, 'item:reroll:4'], [125, 'item:skillXp:generic:1'], [126, 'item:skillXp:specific:1'], [127, 'item:reroll:4'],
         [129, 'item:skillXp:random:1'], [130, 'item:skillXp:generic:1'], [131, 'item:raise:best:4.5'], [133, 'item:addSkill:martial:1'], [134, 'item:heal:4'], [135, 'item:heal:4'],
-        [137, 'item:heal:4.5'], [138, 'gold:51'], [139, 'item:skillXp:specific:1'], [141, 'item:skillXp:random:1'], [142, 'gold:51'], [143, 'item:skillXp:generic:1'],
-        [145, 'item:skillXp:specific:1'], [146, 'gold:51'], [147, 'item:skillXp:random:1'], [149, 'item:skillXp:generic:1'], [150, 'gold:51'], [151, 'item:skillXp:specific:1'],
-        [153, 'item:skillXp:random:1'], [154, 'gold:51'], [155, 'item:skillXp:generic:1'], [157, 'item:skillXp:specific:1'], [158, 'gold:51'], [159, 'item:skillXp:random:1'],
-        [161, 'item:skillXp:generic:1'], [162, 'gold:51'], [163, 'item:skillXp:specific:1'], [165, 'item:skillXp:random:1'], [166, 'gold:51'], [167, 'item:skillXp:generic:1'],
-        [169, 'item:raise:generic:4.5'], [170, 'item:attrTrade'], [171, 'item:skillXp:specific:1'], [173, 'gold:62'], [174, 'item:skillXp:random:1'], [175, 'item:skillXp:generic:1'],
-        [177, 'gold:62'], [178, 'item:skillXp:specific:1'], [179, 'item:skillXp:random:1'], [181, 'gold:62'], [182, 'item:skillXp:generic:1'], [183, 'item:skillXp:specific:1'],
-        [185, 'gold:62'], [186, 'item:skillXp:random:1'], [187, 'item:skillXp:generic:1'], [189, 'item:heal:4.5'], [190, 'gold:62'], [191, 'item:skillXp:specific:1'],
-        [193, 'item:skillXp:random:1'], [194, 'gold:62'], [195, 'item:skillXp:generic:1'], [197, 'item:skillXp:specific:1'], [198, 'gold:62'], [199, 'item:skillXp:random:1'],
-        [201, 'item:skillXp:generic:1'], [202, 'gold:62'], [203, 'item:skillXp:specific:1'], [205, 'item:skillXp:random:1'], [206, 'item:raise:best:5'], [207, 'item:rerollAttack'],
-        [209, 'item:addSkill:craft:3'], [210, 'gold:74'], [211, 'item:skillXp:generic:1'], [213, 'item:skillXp:specific:1'], [214, 'gold:74'], [215, 'item:skillXp:random:1'],
-        [217, 'item:skillXp:generic:1'], [218, 'gold:74'], [219, 'item:skillXp:specific:1'], [221, 'item:skillXp:random:1'], [222, 'gold:74'], [223, 'item:skillXp:generic:1'],
-        [225, 'item:skillXp:specific:1'], [226, 'gold:74'], [227, 'item:skillXp:random:1'], [229, 'item:skillXp:generic:1'], [230, 'gold:74'], [231, 'item:skillXp:specific:1'],
-        [233, 'item:skillXp:random:1'], [234, 'gold:74'], [235, 'item:skillXp:generic:1'], [237, 'item:skillXp:specific:1'], [238, 'gold:74'], [239, 'item:skillXp:random:1'],
-        [241, 'item:skillXp:generic:1'], [242, 'gold:74'], [243, 'item:raise:generic:5'], [245, 'item:addSkill:martial:3'], [246, 'item:annul'], [247, 'item:heal:5'],
-        [249, 'item:skillXp:specific:1'], [250, 'item:skillXp:random:1'], [251, 'gold:89'], [253, 'item:skillXp:generic:1'], [254, 'item:skillXp:specific:1'], [255, 'gold:89'],
-        [257, 'item:skillXp:random:1'], [258, 'item:skillXp:generic:1'], [259, 'gold:89'], [261, 'item:skillXp:specific:1'], [262, 'item:skillXp:random:1'], [263, 'gold:89'],
-        [265, 'item:skillXp:generic:1'], [266, 'item:skillXp:specific:1'], [267, 'gold:89'], [269, 'item:skillXp:random:1'], [270, 'item:skillXp:generic:1'], [271, 'gold:89'],
-        [273, 'item:skillXp:specific:1'], [274, 'item:skillXp:random:1'], [275, 'gold:89'], [277, 'item:skillXp:generic:1'], [278, 'item:skillXp:specific:1'], [279, 'gold:89'],
-        [281, 'item:skillXp:random:1'], [282, 'item:skillXp:generic:1'], [283, 'item:heal:5'], [285, 'gold:89'], [286, 'item:skillXp:specific:1'], [287, 'item:skillXp:random:1'],
-        [289, 'gold:89'], [290, 'item:skillXp:generic:1'], [291, 'item:skillXp:specific:1'], [293, 'gold:89'], [294, 'item:skillXp:random:1'], [295, 'item:skillXp:generic:1'],
-        [297, 'gold:89'], [298, 'item:skillXp:specific:1'], [299, 'item:skillXp:random:1'], [301, 'gold:89'], [302, 'item:skillXp:generic:1'], [303, 'item:skillXp:specific:1'],
-        [305, 'gold:89'], [306, 'item:skillXp:random:1'], [307, 'item:skillXp:generic:1'], [309, 'gold:89'], [310, 'item:skillXp:specific:1'], [311, 'item:skillXp:random:1'],
-        [313, 'gold:89'], [314, 'item:skillXp:generic:1'], [315, 'item:skillXp:specific:1'], [317, 'gold:89'], // D-1161: E-0406 rewards.mts re-run on the merged paper (rung 317 at Lv 20: 89 gold, was 106; the Lv 20 potion on rung 283, was 282)
-        // D-1160 (D-1103 point 647): the rung the Broker's Hall's move to T2 adds at the top, by E-0406's rule (after a gold rung a Skill XP, the forms
-        // in turn: random; its star the nearest to the rung's value, 106 gold at Lv 21: 1★ at 38; still 1★ on the re-run, D-1161). D-1165 (D-1103
-        // point 669): the half boundary by purchase length keeps the paper's game at Lv 21 by week 955, so the ladder keeps its 319 rungs
-        [318, 'item:skillXp:random:1'],
+        [137, 'item:heal:4.5'], [138, 'item:reroll:4.5'], [139, 'item:skillXp:specific:1'], [141, 'item:skillXp:random:1'], [142, 'item:exalt:4.5'], [143, 'item:skillXp:generic:1'],
+        [145, 'item:skillXp:specific:1'], [146, 'item:reroll:4.5'], [147, 'item:skillXp:random:1'], [149, 'item:skillXp:generic:1'], [150, 'item:reroll:4.5'], [151, 'item:skillXp:specific:1'],
+        [153, 'item:skillXp:random:1'], [154, 'item:reroll:4.5'], [155, 'item:skillXp:generic:1'], [157, 'item:skillXp:specific:1'], [158, 'item:reroll:4.5'], [159, 'item:skillXp:random:1'],
+        [161, 'item:skillXp:generic:1'], [162, 'item:exalt:4.5'], [163, 'item:skillXp:specific:1'], [165, 'item:skillXp:random:1'], [166, 'item:reroll:4.5'], [167, 'item:skillXp:generic:1'],
+        [169, 'item:raise:generic:4.5'], [170, 'item:attrTrade'], [171, 'item:skillXp:specific:1'], [173, 'item:reroll:4.5'], [174, 'item:skillXp:random:1'], [175, 'item:skillXp:generic:1'],
+        [177, 'item:reroll:4.5'], [178, 'item:skillXp:specific:1'], [179, 'item:skillXp:random:1'], [181, 'item:reroll:4.5'], [182, 'item:skillXp:generic:1'], [183, 'item:skillXp:specific:1'],
+        [185, 'item:exalt:4.5'], [186, 'item:skillXp:random:1'], [187, 'item:skillXp:generic:1'], [189, 'item:heal:4.5'], [190, 'item:reroll:4.5'], [191, 'item:skillXp:specific:1'],
+        [193, 'item:skillXp:random:1'], [194, 'item:reroll:4.5'], [195, 'item:skillXp:generic:1'], [197, 'item:skillXp:specific:1'], [198, 'item:reroll:4.5'], [199, 'item:skillXp:random:1'],
+        [201, 'item:skillXp:generic:1'], [202, 'item:reroll:4.5'], [203, 'item:skillXp:specific:1'], [205, 'item:skillXp:random:1'], [206, 'item:raise:best:5'], [207, 'item:rerollAttack'],
+        [209, 'item:addSkill:craft:3'], [210, 'item:exalt:5'], [211, 'item:skillXp:generic:1'], [213, 'item:skillXp:specific:1'], [214, 'item:reroll:5'], [215, 'item:skillXp:random:1'],
+        [217, 'item:skillXp:generic:1'], [218, 'item:reroll:5'], [219, 'item:skillXp:specific:1'], [221, 'item:skillXp:random:1'], [222, 'item:reroll:5'], [223, 'item:skillXp:generic:1'],
+        [225, 'item:skillXp:specific:1'], [226, 'item:reroll:5'], [227, 'item:skillXp:random:1'], [229, 'item:skillXp:generic:1'], [230, 'item:exalt:5'], [231, 'item:skillXp:specific:1'],
+        [233, 'item:skillXp:random:1'], [234, 'item:reroll:5'], [235, 'item:skillXp:generic:1'], [237, 'item:skillXp:specific:1'], [238, 'item:reroll:5'], [239, 'item:skillXp:random:1'],
+        [241, 'item:skillXp:generic:1'], [242, 'item:reroll:5'], [243, 'item:raise:generic:5'], [245, 'item:addSkill:martial:3'], [246, 'item:annul'], [247, 'item:heal:5'],
+        [249, 'item:skillXp:specific:1'], [250, 'item:skillXp:random:1'], [251, 'item:reroll:5'], [253, 'item:skillXp:generic:1'], [254, 'item:skillXp:specific:1'], [255, 'item:exalt:5'],
+        [257, 'item:skillXp:random:1'], [258, 'item:skillXp:generic:1'], [259, 'item:reroll:5'], [261, 'item:skillXp:specific:1'], [262, 'item:skillXp:random:1'], [263, 'item:reroll:5'],
+        [265, 'item:skillXp:generic:1'], [266, 'item:skillXp:specific:1'], [267, 'item:reroll:5'], [269, 'item:skillXp:random:1'], [270, 'item:skillXp:generic:1'], [271, 'item:reroll:5'],
+        [273, 'item:skillXp:specific:1'], [274, 'item:skillXp:random:1'], [275, 'item:exalt:5'], [277, 'item:skillXp:generic:1'], [278, 'item:skillXp:specific:1'], [279, 'item:reroll:5'],
+        [281, 'item:skillXp:random:1'], [282, 'item:skillXp:generic:1'], [283, 'item:heal:5'], [285, 'item:reroll:5'], [286, 'item:skillXp:specific:1'], [287, 'item:skillXp:random:1'],
+        [289, 'item:reroll:5'], [290, 'item:skillXp:generic:1'], [291, 'item:skillXp:specific:1'], [293, 'item:reroll:5'], [294, 'item:skillXp:random:1'], [295, 'item:skillXp:generic:1'],
+        [297, 'item:exalt:5'], [298, 'item:skillXp:specific:1'], [299, 'item:skillXp:random:1'], [301, 'item:reroll:5'], [302, 'item:skillXp:generic:1'], [303, 'item:skillXp:specific:1'],
+        [305, 'item:reroll:5'], [306, 'item:skillXp:random:1'], [307, 'item:skillXp:generic:1'], [309, 'item:reroll:5'], [310, 'item:skillXp:specific:1'], [311, 'item:skillXp:random:1'],
+        [313, 'item:reroll:5'], [314, 'item:skillXp:generic:1'], [315, 'item:skillXp:specific:1'], [317, 'item:exalt:5'], [318, 'item:skillXp:random:1'],
       ] as [number, string][],
       prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's or a relic ticket's); +½★ each full round of the prizes, up to 4★
     },
@@ -682,22 +684,12 @@ export const P = {
 
   // ------------------------------------------------------------ a unit's one relic (D-1179; D-1022: the effect on the unit)
   slots: {
-    // D-1179 (D-1103 point 700: "Each merc wants a Type"): the Type a unit wants, dealt from its kind's list from s.rng when it is made:
-    // a merc one of the six, a thrall Metalwork, Clothing or Furniture (D-1178's cell list)
-    wantTypes: {
-      merc: ['Furniture', 'Clothing', 'Metalwork', 'Baubles', 'Literature', 'Artwork'],
-      thrall: ['Metalwork', 'Clothing', 'Furniture'],
-    } as Record<'merc' | 'thrall', readonly string[]>,
-    // D-1022 (was the equipped relic's, D-0431): a held relic's Attribute quality raises that attribute on its unit by this a star (its Skill
-    // quality a skill's working level, roster roomSkillTenths). No cap (D-1022). D-0457: whole tenths (attribute +0.5 a star)
-    attrPerStarTenths: 5,
-    // D-1179 (D-1103 point 704: "it should fit with 50% penalty cleary shown yea"): a relic of another Type than its unit wants works at this share
-    wrongType: 0.5,
     // D-1179 (Claude's pick, D-1103 point 706): thralls hold relics from the Reliquary's tier 2 (mercs from its build)
     thrallTier: 2,
   },
 
-  // ------------------------------------------------------------ tickets: one system for Strangers, captives and relics (D-0466, D-0464, D-0467; roster/tickets.ts)
+
+  // ------------------------------------------------------------ tickets: one system for Strangers, captives and relics (D-0466, D-0464, D-0467; roster/tickets.ts; D-1237: a relic ticket has no leans)
   // Every number a placeholder for the balancer (D-0321); the budgets, groups and star ranges are the E-0127 mock's (the designer played
   // it: "ok its good. go and implement").
   tickets: {
@@ -714,20 +706,10 @@ export const P = {
       { count: [[1, 20], [2, 50], [3, 30]], strength: [4, 4, 2], star: [3, 4.5] },
       { count: [[2, 45], [3, 40], [4, 15]], strength: [5, 3, 2], star: [3.5, 5] },
     ] as { count: [number, number][]; strength: [number, number, number]; star: [number, number] }[],
-    // D-0466 item 4 (E-0127 mock tiers), D-1178: a relic ticket's lean budget by its inherent star's tier (whole star, 1 to 5)
-    relicBudget: [
-      { count: [[0, 40], [1, 45], [2, 15]], strength: [1, 3, 6], star: [1.5, 2.5] },
-      { count: [[1, 50], [2, 40], [3, 10]], strength: [2, 4, 4], star: [1.5, 3] },
-      { count: [[1, 30], [2, 45], [3, 25]], strength: [3, 4, 3], star: [2, 3.5] },
-      { count: [[2, 45], [3, 40], [4, 15]], strength: [4, 4, 2], star: [2.5, 4.5] },
-      { count: [[2, 25], [3, 45], [4, 30]], strength: [5, 3, 2], star: [3, 5] },
-    ] as { count: [number, number][]; strength: [number, number, number]; star: [number, number] }[],
     leanStarDecay: 0.6,      // E-0127 mock: a lean's star in its tier's range, weight 0.6^steps from the range's low end
     skillShare: 0.62,        // E-0127 mock: a unit lean is a Skill lean this often, else a Trait lean
     battleShare: 0.35,       // E-0127 mock: a Skill lean is a battle skill this often (D-0585: at most two combat-skill leans: a merc holds 0, 1 or 2)
     traitKinds: { race: 4, gender: 3, body: 3 } as Record<'race' | 'gender' | 'body', number>, // E-0127 mock: a Trait lean's kind (a body lean never on the Looks axis: Claude's reading)
-    relicGroups: { Type: 35, quality: 40, Skill: 25 } as Record<'Type' | 'quality' | 'Skill', number>, // E-0127 mock: a relic ticket lean's group
-    relicPerGroup: 2,        // E-0127 mock: at most two Type leans, two found-quality leans (one per group), two Skill leans
     extraLean: 0.5,          // D-0466 item 4: a unit ticket's computed star: the best starred lean's 1 + (★ − 1) × its chance, + ½★ per further Guaranteed or Probably lean, cap 5★
     // D-0466 item 4 (Claude's reading): a ticket's value = R(base★, L) + R(1★, L) × Σ chance × worth; a starred lean's worth is R(★)/R(1★) − 1,
     // an unstarred lean's this (the E-0127 mock's trait lean was half its base). base★: a relic ticket's inherent star, a unit's 1★
@@ -1075,9 +1057,10 @@ innRows: [
     leeway: [0.8, 1] as [number, number],   // R95 (D-1103 point 82): easy's budget × uniform(leeway)
     questRoll: [0.95, 1.05] as [number, number], // R96 (point 83): the quest's ±5% roll on its foes and its reward (quest/board.ts fillRewards, D-1103 point 628)
     // R93: the balanced merc's combat Effectiveness E(d, L) = (1 + relic) × (1 + modWorth × mods) × pack − 1, relic and mods linear between
-    // the jump levels (principle 12), clamped at the ends: the room relic 0 / 0 / 2.5 / 10 / 22.5%, the ability mods 0.5 / 0.95 / 1.95 / 3.41 / 4.1
+    // the jump levels (principle 12), clamped at the ends: the held relic 0 / 0 / 5 / 15 / 30% (D-1237, D-1238: R72's share, BT-025; was the
+    // room half 2.5 / 10 / 22.5), the ability mods 0.5 / 0.95 / 1.95 / 3.41 / 4.1
     eLevels: [1, 6, 11, 16, 21] as number[],
-    relic: [0, 0, 0.025, 0.1, 0.225] as number[],
+    relic: [0, 0, 0.05, 0.15, 0.3] as number[],
     mods: [0.5, 0.95, 1.95, 3.41, 4.1] as number[],
     modWorth: 0.1,           // D-0294, point 106: an ability mod is worth +10% (also a foe's ability mod on its damage weight, point 135)
     // R93: the balanced pack by difficulty, from the item worths (D-1103 point 321: T1-T2 +15%, T3 +25%, T4 +35%; the designer: the foes grow
@@ -1147,7 +1130,7 @@ innRows: [
     // D-1098 point 37, D-1099 points 9 and 11: the ticket rows' weights, fitted on paper to the counts a game the key table needs (recruits:
     // the manpower rows less the ladder's; captives: half of that, the designer's "captive tickets per game to be half of mercs for now";
     // relics: the relic slots the Effectiveness split fills). Written by tools/balance-apply.mjs; a row's own `weight` stands where absent
-    ticketWeights: { recruit: 0.41, captive: 0.216, relic: 0.977, box: 0.353 } as Record<string, number>, // balance-numbers.md "loot": D-1098 point 37, D-1099 points 9 and 11: each ticket row's weight fitted so loot deals the tickets a game the rows need: recruits = the Lv 21 manpower less the starters less the ladder's recruits; captives = half the recruits loot deals; relics (D-1179) = one relic a merc at each anchor's star from T1, less the ladder's relic Unknowns, each tier (the Reliquary's outside, as the Inn's: D-1103 point 710); the box row's so no difficulty deals a box in more than 10% of its quests at any level (R61, D-1100 point 14)
+    ticketWeights: { recruit: 0.462, captive: 0.262, relic: 1.24, box: 0.412 } as Record<string, number>, // D-1238: refitted after the orb rows (they weigh the relic row's) and the relic-ticket curve; was { recruit: 0.41, captive: 0.216, relic: 0.977, box: 0.353 } // balance-numbers.md "loot": D-1098 point 37, D-1099 points 9 and 11: each ticket row's weight fitted so loot deals the tickets a game the rows need: recruits = the Lv 21 manpower less the starters less the ladder's recruits; captives = half the recruits loot deals; relics (D-1179) = one relic a merc at each anchor's star from T1, less the ladder's relic Unknowns, each tier (the Reliquary's outside, as the Inn's: D-1103 point 710); the box row's so no difficulty deals a box in more than 10% of its quests at any level (R61, D-1100 point 14)
     // D-1097 points 8, 15: the easy quest's whole reward (gold) at each level, Lv 1 to 21: an item's value is this at its level. Written by
     // tools/balance-apply.mjs from the paper's quest('easy', L) (2 mercs to Lv 11, 3 from Lv 12, at the threat a level below, x 1.75 x 10 gold a WP)
     easyReward: [22, 32, 88, 113, 139, 166, 203, 244, 288, 336, 387, 458, 536, 619, 709, 804, 952, 1111, 1281, 1463, 1655] as number[], // D-1097 points 8, 15: the easy quest's whole reward (gold) at each level, Lv 1 to 21: an item's value is this at its level (the paper's quest('easy', L))
@@ -1166,6 +1149,8 @@ innRows: [
       'addSkill:volatile': { 1: 16, 2: 17, 3: 18, 4: 20, 5: 21 },
       // D-1097 point 20: the items whose power does not scale: one fixed star, its level on the tier rows (1★ Lv 1, 2★ 6, 3★ 11, 4★ 16, 5★ 21)
       attrTrade: { 3: 11 }, rerollAttack: { 3: 11 }, annul: { 4: 16 },
+      // D-1237: the orbs' power does not scale either: their star's level on the tier rows, a half star the rounded mean (as above)
+      reroll: { 2: 6, 2.5: 9, 3: 11, 3.5: 14, 4: 16, 4.5: 19, 5: 21 }, exalt: { 2: 6, 2.5: 9, 3: 11, 3.5: 14, 4: 16, 4.5: 19, 5: 21 },
     } as Record<string, Record<number, number>>,
     // D-1098 points 27 to 38, D-1099 point 7: THE loot table, one row a loot type. `cells`: what the row gives at each rarity tier (0 Common ..
     // 12 Mythic++), its options equally likely (point 29): 'gold'; 'goods:T' (whole units of one good of tier T, point 16); 'recruit:★',
@@ -1178,7 +1163,14 @@ innRows: [
       { row: 'goods', price: 0.8, weight: 1, unlock: 'goods', cells: { 0: ['goods:1'], 1: ['goods:2'], 2: ['goods:3'], 3: ['goods:4'] } },
       { row: 'recruit', price: 1, weight: 0.5, unlock: 'always', cells: { 1: ['recruit:1'], 2: ['recruit:1.5'], 3: ['recruit:2'], 4: ['recruit:2.5'], 5: ['recruit:3'], 6: ['recruit:3.5'], 7: ['recruit:4'], 8: ['recruit:4.5'], 9: ['recruit:5'] } },
       { row: 'captive', price: 1, weight: 0.3, unlock: 'prison', cells: { 2: ['captive:1'], 3: ['captive:1.5'], 4: ['captive:2'], 5: ['captive:2.5'], 6: ['captive:3'], 7: ['captive:3.5'], 8: ['captive:4'], 9: ['captive:4.5'], 10: ['captive:5'] } },
-      { row: 'relic', price: 1, weight: 0.2, unlock: 'always', cells: { 2: ['relic:1'], 3: ['relic:1.5'], 4: ['relic:2'], 5: ['relic:2.5'], 6: ['relic:3'], 7: ['relic:3.5'], 8: ['relic:4'], 9: ['relic:4.5'], 10: ['relic:5'] } },
+      // D-1237 (the designer: "5* relic remains at legendary. but 4* can drop to rare+"; the rest Claude's fill, a tier holding two stars
+      // splits evenly): 1★ and 1½★ Uncommon, 2★ and 2½★ Uncommon+, 3★ and 3½★ Rare, 4★ Rare+, 4½★ Epic and Epic+, 5★ Legendary and above
+      { row: 'relic', price: 1, weight: 0.2, unlock: 'always', cells: { 2: ['relic:1', 'relic:1.5'], 3: ['relic:2', 'relic:2.5'], 4: ['relic:3', 'relic:3.5'], 5: ['relic:4'], 6: ['relic:4.5'], 7: ['relic:4.5'], 8: ['relic:5'], 9: ['relic:5'], 10: ['relic:5'], 11: ['relic:5'], 12: ['relic:5'] } },
+      // D-1237: the orbs, from 2★, once the Reliquary stands: a reroll at the relic ticket's rarity of its star ("5* reroll is roughly
+      // equivalent to a 5* relic rarity"), an exalt four tiers (two words) above its star's own (2★ Epic to 5★ Mythic++). Their weight is
+      // the relic row's (Claude's reading of the same sentence); the exalt is rarer by its cells
+      { row: 'reroll', price: 1, weight: 0.2, unlock: 'reliquary', cells: { 3: ['item:reroll:2', 'item:reroll:2.5'], 4: ['item:reroll:3', 'item:reroll:3.5'], 5: ['item:reroll:4'], 6: ['item:reroll:4.5'], 7: ['item:reroll:4.5'], 8: ['item:reroll:5'], 9: ['item:reroll:5'], 10: ['item:reroll:5'], 11: ['item:reroll:5'], 12: ['item:reroll:5'] } },
+      { row: 'exalt', price: 1, weight: 0.2, unlock: 'reliquary', cells: { 6: ['item:exalt:2'], 7: ['item:exalt:2.5'], 8: ['item:exalt:3'], 9: ['item:exalt:3.5'], 10: ['item:exalt:4'], 11: ['item:exalt:4.5'], 12: ['item:exalt:5'] } },
       // D-1122 (D-1103 points 397, 399, 427): the specific Skill XP and the specific raise left this table: only a faction deals them
       // (P.factions.lootRows, at the cells they held here); was 3: random + specific, 4: specific + generic
       { row: 'skillXp', price: 1, weight: 1, unlock: 'always', cells: { 2: ['item:skillXp:random'], 3: ['item:skillXp:random'], 4: ['item:skillXp:generic'], 5: ['item:skillXp:generic'] } },
@@ -1201,7 +1193,7 @@ innRows: [
       { row: 'rerollAttack', price: 1, weight: 1, unlock: 'always', cells: { 6: ['item:rerollAttack'], 7: ['item:rerollAttack'] } },
       { row: 'annul', price: 1, weight: 1, unlock: 'always', cells: { 6: ['item:annul'], 7: ['item:annul'] } },
       { row: 'box', price: 0.9, weight: 1, unlock: 'always', cells: { 1: ['box:1'], 2: ['box:1.5'], 3: ['box:2'], 4: ['box:2.5'], 5: ['box:3'], 6: ['box:3.5'], 7: ['box:4'], 8: ['box:4.5'], 9: ['box:5'] } },
-    ] as { row: string; price: number; weight: number; unlock: 'always' | 'goods' | 'prison'; cells: Record<number, string[]> }[],
+    ] as { row: string; price: number; weight: number; unlock: 'always' | 'goods' | 'prison' | 'reliquary'; cells: Record<number, string[]> }[],
   },
 
   // ------------------------------------------------------------ factions, part 1: the favour economy (D-1122; docs/design/factions.artifact.html "The math")
@@ -1251,7 +1243,7 @@ innRows: [
     lootRows: [
       { row: 'itsRaise', price: 1, weight: 5, unlock: 'always', cells: { 4: ['item:raise:specific:2.5'], 5: ['item:raise:specific:3'], 6: ['item:raise:specific:3.5'], 7: ['item:raise:specific:4'], 8: ['item:raise:specific:4.5'], 9: ['item:raise:specific:5'] } },
       { row: 'itsXp', price: 1, weight: 5, unlock: 'always', cells: { 2: ['item:skillXp:specific'] } },
-    ] as { row: string; price: number; weight: number; unlock: 'always' | 'goods' | 'prison'; cells: Record<number, string[]> }[],
+    ] as { row: string; price: number; weight: number; unlock: 'always' | 'goods' | 'prison' | 'reliquary'; cells: Record<number, string[]> }[],
   },
 
   // ------------------------------------------------------------ factions, part 2: faction quests and requests, weird mods, relation events (D-1124;
@@ -1302,7 +1294,6 @@ innRows: [
     volatileUp: 0.5,         // D-0973: the volatile raise's chance of +1/2 star (else -1/2 star, never below the skill's minimum)
     attrLean: 2,             // the artifact (D-0966): the attribute trade's lean: the raised attribute weighted (16 - value)^attrLean, the lowered (value - 4)^attrLean, so it usually evens the unit out
     combineGold: 0.5,        // D-0972: the combine's gold = this x the two relics' average sale value (Claude's number)
-    combineQualities: [2, 4] as [number, number], // D-0968 (approved): the new relic's qualities, 2 to 4 drawn from the two relics' pool
     sellShare: 0.5,          // D-1103 point 315 (the designer: "add the ability to sell warehouse items for ... 50%" of its price): a consumable sells for this x its gold value
   },
 

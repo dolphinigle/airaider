@@ -68,18 +68,10 @@ const BODY_FLAVOR: Record<string, string> = {
   Strong: 'lifts the bench to sweep under it', Weak: 'thin wrists', Tough: 'shrugs off the cold', Frail: 'a cough in the cold', Nimble: 'never spills a drop', Clumsy: 'already knocked over a stool',
   Clever: 'answers before the question ends', Dim: 'a slow, friendly stare', Tall: 'ducks under every beam', Short: 'feet that do not reach the floor',
 };
-// D-1178: the six Types
-const TYPE_FLAVOR: Record<string, string> = {
-  Furniture: 'cut for a joiner', Clothing: 'cut to be worn', Metalwork: 'heavy, cold and hammered', Baubles: 'small things that clink when shaken',
-  Literature: 'pages bound in old leather', Artwork: 'made to catch the light',
-};
-const ELEMENT_FLAVOR: Record<string, string> = { Fire: 'warm to the touch', Frost: 'cold as a winter well', Lightning: 'it crackles faintly', Spirit: 'it hums like a bell', Dark: 'it swallows the lamplight', Physical: 'dense and unyielding' };
-const ATTR_FLAVOR: Record<string, string> = { STR: 'a weight that steadies the arm', DEX: 'light and quick in the hand', INT: 'patterns that pull at the mind', CHA: 'it catches every glance', CON: 'hard as old roots' };
 /** Every lean's template flavor by the lean's name (a test checks no line names another trait, skill, race, gender or quality). */
-export const LEAN_FLAVOR: Record<string, string>[] = [SKILL_FLAVOR, RACE_FLAVOR, BODY_FLAVOR, TYPE_FLAVOR, ELEMENT_FLAVOR, ATTR_FLAVOR];
+export const LEAN_FLAVOR: Record<string, string>[] = [SKILL_FLAVOR, RACE_FLAVOR, BODY_FLAVOR];
 const leanFlavor = (l: Lean): string | undefined =>
-  l.group === 'Skill' ? (l.star != null ? SKILL_FLAVOR[l.name] : `${/^[aeiou]/i.test(l.name) ? 'an' : 'a'} ${l.name.toLowerCase()} hand would want it`) : l.group === 'Trait' ? (l.kind === 'Type' ? TYPE_FLAVOR[l.name] : l.kind === 'race' ? RACE_FLAVOR[l.name] : BODY_FLAVOR[l.name])
-    : l.group === 'Element' ? ELEMENT_FLAVOR[l.name] : l.group === 'Attribute' ? ATTR_FLAVOR[l.name] : `worked in the ${l.name} manner`;
+  l.group === 'Skill' ? (l.star != null ? SKILL_FLAVOR[l.name] : `${/^[aeiou]/i.test(l.name) ? 'an' : 'a'} ${l.name.toLowerCase()} hand would want it`) : (l.kind === 'race' ? RACE_FLAVOR[l.name] : BODY_FLAVOR[l.name]);
 
 /**
  * A ticket's fallback line (D-0304: the game says what the unknown is; never "ticket"): its prefix, then flavor from its leans
@@ -111,8 +103,8 @@ export function backstoryLine(s: GameState, id: string, background: string, race
 const RELIC_ADJ = ['Old', 'Worn', 'Fine', 'Carved', 'Gilded', 'Plain', 'Painted', 'Heavy'];
 /** D-1178: a relic's subtype with the AI off, hashed from its id: one of its Type's subtypes (RELIC_SUBTYPES). */
 export const relicSubtype = (s: GameState, id: string, type: string): string => hashPick(`${s.seed}:${id}:n`, RELIC_SUBTYPES[type as RelicType] ?? [type]);
-/** A relic's fallback name (D-0427): its Style (else Element, else a plain adjective) and its subtype (the subtypes are the nouns). */
-export function relicName(s: GameState, id: string, type: string, lead: string | null, subtype = relicSubtype(s, id, type)): string {
-  return `${lead ?? hashPick(`${s.seed}:${id}:a`, RELIC_ADJ)} ${subtype}`;
+/** A relic's fallback name (D-0427): a plain adjective and its subtype (the subtypes are the nouns; D-1237: no Style or Element to lead). */
+export function relicName(s: GameState, id: string, type: string, subtype = relicSubtype(s, id, type)): string {
+  return `${hashPick(`${s.seed}:${id}:a`, RELIC_ADJ)} ${subtype}`;
 }
 
