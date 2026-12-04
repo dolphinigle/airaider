@@ -37,10 +37,10 @@ describe('the hold (D-1200)', () => {
     expect(holdOrder(s)).toEqual(['Dormitory', 'Work Yard', 'War Room']);
   });
 
-  it('opens above on a building or a higher room only, floor -1 anywhere, deeper under or beside a dug slot; never out of bounds', () => {
+  it('opens above on any open slot (a building, an empty room, a ground lot: D-1103 point 1001), floor -1 anywhere, deeper under or beside a dug slot; never out of bounds', () => {
     const s = rich();
     expect(canOpen(s, { col: 0, floor: 1 })).toBe(true); // on the Dormitory
-    expect(canOpen(s, { col: 4, floor: 1 })).toBe(false); // an open ground lot is no footing
+    expect(canOpen(s, { col: 4, floor: 1 })).toBe(true); // D-1103 point 1001: an open ground lot holds a room above it
     expect(canOpen(s, { col: 0, floor: 2 })).toBe(false); // nothing on floor +1 yet
     open(s, 0, 1);
     expect(canOpen(s, { col: 0, floor: 2 })).toBe(true); // an open frame holds a frame above it

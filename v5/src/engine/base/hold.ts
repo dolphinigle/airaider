@@ -26,12 +26,12 @@ export const slotOf = (s: GameState, name: string): Cell[] =>
   Object.entries(s.base.hold.slots).filter(([, v]) => v === name).map(([k]) => parseCell(k)).sort(order);
 
 /** D-1200: can this slot be opened now? In bounds and still earth or air; above ground it stands on a building, a foundation or a
- *  higher room (an open ground lot is no footing); floor -1 is dug from the ground; deeper, it is dug under or beside a dug slot.
+ *  higher room, or an open empty room (a ground lot too: D-1103 point 1001); floor -1 is dug from the ground; deeper, it is dug under or beside a dug slot.
  *  Support is read only here: moving a room later never brings anything down. */
 export function canOpen(s: GameState, c: Cell): boolean {
   const at = (col: number, floor: number): string | undefined => s.base.hold.slots[cellKey({ col, floor })];
   if (!inBounds(c) || at(c.col, c.floor) !== undefined) return false;
-  if (c.floor > 0) { const below = at(c.col, c.floor - 1); return c.floor === 1 ? !!below : below !== undefined; }
+  if (c.floor > 0) return at(c.col, c.floor - 1) !== undefined; // D-1103 point 1001: an open empty room, a ground lot too, holds a room above it
   if (c.floor === -1) return true;
   return at(c.col, c.floor + 1) !== undefined || at(c.col - 1, c.floor) !== undefined || at(c.col + 1, c.floor) !== undefined;
 }

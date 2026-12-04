@@ -68,7 +68,7 @@ const marks = await page.evaluate(() => ({ dig: [...document.querySelectorAll('[
 console.log('  open on offer', JSON.stringify(marks.dig), 'build here', marks.here.join(' '));
 check(marks.dig.some(([c, t]) => c === '0,-1' && /dig · 20 g/.test(t)) && marks.dig.some(([c, t]) => c === '0,1' && /frame · 20 g/.test(t)) && marks.dig.some(([c, t]) => c === '1,-2' && /dig · 40 g/.test(t)),
   'the slots to open show ⛏ dig / 🪵 frame with their price (20 g a floor away from the ground)');
-check(!marks.dig.some(([c]) => c === '4,1'), 'no foundation over an open ground lot');
+check(marks.dig.some(([c]) => c === '4,1'), 'a frame on offer over an open ground lot (D-1103 point 1001)');
 check(marks.here.includes('2,-1') && marks.here.includes('4,0'), '"+ Build here" on each open slot');
 check(marks.chest.join(',') === '1,2,3', `the chest holds the three decorations (${marks.chest.join(',')})`);
 check(marks.page[0] <= marks.page[1], `no sideways page scroll (${marks.page[0]} <= ${marks.page[1]})`);
