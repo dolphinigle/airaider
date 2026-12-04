@@ -11,6 +11,13 @@
     "cm": 192,
     "source": "E-0354:catkin-man/animal-handling"
   },
+  "catkin-man/animal-handling-3": {
+    "base": "img/units/shared/catkin-man/animal-handling-3",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 184.15108987306462,
+    "source": "E-0450:catkin-man/animal-handling-3"
+  },
   "catkin-man/artistry-1": {
     "base": "img/units/catkin-man/artistry",
     "canvas": "stock",
@@ -150,6 +157,13 @@
     "cm": 193,
     "source": "E-0354:catkin-man/mining"
   },
+  "catkin-man/mining-4": {
+    "base": "img/units/shared/catkin-man/mining-4",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 190.0,
+    "source": "E-0450:catkin-man/mining-4"
+  },
   "catkin-man/nature-1": {
     "base": "img/units/catkin-man/nature",
     "canvas": "stock",
@@ -199,6 +213,13 @@
     "cm": 181,
     "source": "E-0354:catkin-man/unorthodox-ranged"
   },
+  "catkin-man/ranged-6": {
+    "base": "img/units/shared/catkin-man/ranged-6",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 190.0,
+    "source": "E-0450:catkin-man/ranged-6"
+  },
   "catkin-man/roguery-1": {
     "base": "img/units/catkin-man/roguery",
     "canvas": "stock",
@@ -210,6 +231,13 @@
     "canvas": "stock",
     "cm": 192,
     "source": "E-0354:catkin-man/smithing"
+  },
+  "catkin-man/smithing-4": {
+    "base": "img/units/shared/catkin-man/smithing-4",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 170.9475541721684,
+    "source": "E-0450:catkin-man/smithing-4"
   },
   "catkin-man/spirit-1": {
     "base": "img/units/catkin-man/fae",
@@ -1157,6 +1185,13 @@
     "cm": 176,
     "source": "E-0354:easterner-man/alchemy"
   },
+  "easterner-man/alchemy-4": {
+    "base": "img/units/shared/easterner-man/alchemy-4",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 174.62496058513364,
+    "source": "E-0450:easterner-man/alchemy-4"
+  },
   "easterner-man/animal-handling-1": {
     "base": "img/units/easterner-man/animal-handling",
     "canvas": "stock",
@@ -2036,6 +2071,13 @@
     "cm": 177,
     "source": "E-0354:elf-woman/alchemy"
   },
+  "elf-woman/alchemy-3": {
+    "base": "img/units/shared/elf-woman/alchemy-3",
+    "canvas": "v3",
+    "cm": 163,
+    "drawnCm": 163.0,
+    "source": "E-0450:elf-woman/alchemy-3"
+  },
   "elf-woman/animal-handling-1": {
     "base": "img/units/elf-woman/animal-handling",
     "canvas": "stock",
@@ -2612,6 +2654,13 @@
     "canvas": "stock",
     "cm": 172,
     "source": "E-0354:northerner-woman/artistry"
+  },
+  "northerner-woman/artistry-4": {
+    "base": "img/units/shared/northerner-woman/artistry-4",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 176.0,
+    "source": "E-0450:northerner-woman/artistry-4"
   },
   "northerner-woman/athletics-1": {
     "base": "img/units/northerner-woman/athletics",
@@ -3610,6 +3659,13 @@
     "cm": 185,
     "source": "E-0354:southerner-man/mining"
   },
+  "southerner-man/mining-2": {
+    "base": "img/units/shared/southerner-man/mining-2",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 172.60948205639647,
+    "source": "E-0450:southerner-man/mining-2"
+  },
   "southerner-man/nature-1": {
     "base": "img/units/southerner-man/nature",
     "canvas": "stock",
@@ -4401,6 +4457,13 @@
     "drawnCm": 168.0,
     "source": "E-0450:westerner-woman/intimidation-3"
   },
+  "westerner-woman/intimidation-5": {
+    "base": "img/units/shared/westerner-woman/intimidation-5",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 168.0,
+    "source": "E-0450:westerner-woman/intimidation-5"
+  },
   "westerner-woman/leadership-1": {
     "base": "img/units/westerner-woman/leadership",
     "canvas": "stock",
@@ -4795,6 +4858,13 @@
     "canvas": "stock",
     "cm": 193,
     "source": "E-0354:wolfkin-man/mining"
+  },
+  "wolfkin-man/mining-3": {
+    "base": "img/units/shared/wolfkin-man/mining-3",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 181.50645308656527,
+    "source": "E-0450:wolfkin-man/mining-3"
   },
   "wolfkin-man/nature-1": {
     "base": "img/units/wolfkin-man/nature",
