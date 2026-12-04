@@ -93,7 +93,7 @@ def render_pose(image, scale, foot, ground, size):
 def recover_patch(base, native, manifest, publish, measured=None):
     require(native.name == 'replacement.png' and native.parent.parent == base / 'repair' and
             manifest.resolve() == native.parent / 'patch.json' and
-            re.fullmatch(r'[a-z0-9-]+', native.parent.name), 'Use repair/<patch-id>/replacement.png and patch.json')
+            re.fullmatch(r'[a-z0-9+-]+', native.parent.name), 'Use repair/<patch-id>/replacement.png and patch.json')
     with (native.parent / 'assembly.lock').open('a') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         return assemble(base, native, manifest, publish, measured)
@@ -102,13 +102,21 @@ def recover_patch(base, native, manifest, publish, measured=None):
 def assemble(base, native, manifest, publish, measured):
     patch = load(manifest)
     plan_path = Path(patch['plan']).resolve(strict=True)
-    require(plan_path.is_relative_to(base.parent.parent.parent / 'repair-triage/plans'), 'Use a recorded repair-triage plan')
+    triage_root = base.parent.parent.parent / 'repair-triage/plans'
+    frozen = native.parent / 'triage-plan.json'
+    require(plan_path == frozen or plan_path.is_relative_to(triage_root), 'Use a recorded repair-triage plan')
     plan = load(plan_path)
     key = load(base / 'concept.json')['id']
+    if plan_path == frozen:
+        require(plan == load(triage_root / f'{key}.json'), 'Frozen triage plan does not match its recorded source')
     roles = list(patch['roles'])
     require(roles and plan.get('status') == 'ready' and plan.get('look') == key and
             set(plan['roles']) == set(roles) and Path(plan['baseline']['path']).resolve(strict=True) == base,
             'Patch roles and candidate must match the approved plan')
+    role_evidence = plan.get('evidence', {}).get('roles', {})
+    require(all(role_evidence.get(role, {}).get('status') == ('repair' if role in roles else 'pass')
+                for role in cut.NAMES), 'Every retained pose must pass the approved triage and only selected poses can need repair')
+    require(load(Path(plan['baseline']['review_source']))['faces'] is True, 'The retained portrait review did not pass')
     report, assets, hashes = base_evidence(base, roles, plan)
     image, alpha = source_image(native)
     cells = patch_cells(image, patch['roles'])

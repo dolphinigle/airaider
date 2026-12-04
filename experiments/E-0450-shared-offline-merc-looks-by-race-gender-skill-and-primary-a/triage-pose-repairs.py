@@ -1,11 +1,14 @@
 """Plan isolated first-attempt pose repairs from archived exports. No image edits."""
 import argparse
+from collections import Counter
 import hashlib
 import json
 from pathlib import Path
 import re
+import subprocess
 import sys
 from tempfile import NamedTemporaryFile
+from time import sleep
 
 import numpy as np
 from PIL import Image
@@ -158,6 +161,11 @@ Return JSON only: {{"portraits":"pass|repair|uncertain", "identity":"pass|repair
 def plan(work, key, installed, assess=False):
     if key in installed or any((work / 'repair').glob('*/attempt')):
         return {'look': key, 'status': 'skip', 'reason': 'already installed or an edit already reserved'}
+    replay_review_path = TRIAGE / 'replay' / key / 'review.json'
+    replay_review = read(replay_review_path, {})
+    if replay_review.get('ok') is False:
+        return {'look': key, 'status': 'hold', 'reason': 'Final delivered review after deterministic replay did not pass',
+                'review_source': str(replay_review_path), 'review_note': replay_review.get('notes', '')}
     result = read(work / 'result.json')
     report = read(work / 'report.json', {})
     review = read(work / 'review.json', {})
@@ -230,16 +238,58 @@ def plan(work, key, installed, assess=False):
             'evidence': {'tool': expected_tool(spec), 'original_note': note, 'roles': verdicts, 'contacts': metrics}}
 
 
+def read_only_watch(limit):
+    command = ['systemctl', '--user', 'show', 'airaider-e0450-production.service', '-p', 'InvocationID', '--value']
+    invocation = subprocess.check_output(command, text=True).strip()
+    if not invocation:
+        raise ValueError('No active E-0450 production invocation to follow')
+    cache = {}
+    while True:
+        installed = read(TOOLS / 'installed.json')
+        counts = Counter()
+        lanes = {'ready': [], 'baseline-needed': [], 'deterministic-replay': []}
+        for result in sorted(RUN.glob('*/*/result.json'), key=lambda path: path.stat().st_mtime, reverse=True):
+            work = result.parent
+            key = work.relative_to(RUN).as_posix()
+            sources = [result, work / 'review.json', work / 'report.json',
+                       TRIAGE / 'assessments' / key / 'baseline.json',
+                       TRIAGE / 'replay' / key / 'review.json']
+            stamp = (key in installed, any((work / 'repair').glob('*/attempt')),
+                     *(path.stat().st_mtime_ns if path.exists() else 0 for path in sources))
+            if key in cache and cache[key][0] == stamp:
+                row = cache[key][1]
+            else:
+                try:
+                    row = plan(work, key, installed)
+                except (OSError, TypeError, KeyError, ValueError) as error:
+                    row = {'look': key, 'status': 'hold', 'reason': str(error)}
+                cache[key] = (stamp, row)
+            status = row['status']
+            counts[status] += 1
+            if status in lanes and len(lanes[status]) < limit:
+                lanes[status].append(row)
+        atomic(TRIAGE / 'watch-snapshot.json',
+               {'production_invocation': invocation, 'counts': dict(counts), 'candidates': lanes})
+        if subprocess.check_output(command, text=True).strip() != invocation:
+            return
+        sleep(60)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--look', action='append', default=[])
     parser.add_argument('--assess', action='store_true', help='Read only these explicit baseline exports once with Luna medium')
     parser.add_argument('--write', action='store_true', help='Archive ready plans; existing plans are immutable')
+    parser.add_argument('--watch', action='store_true', help='Follow one active production invocation without assessments, edits or plan release')
     parser.add_argument('--ready-only', action='store_true', help='List only evidence-backed candidates')
     parser.add_argument('--limit', type=int, help='Maximum number of returned records')
     args = parser.parse_args()
     if args.limit is not None and args.limit < 1:
         parser.error('--limit must be positive')
+    if args.watch:
+        if args.assess or args.write or args.look or args.ready_only:
+            parser.error('--watch is a read-only production scan')
+        return read_only_watch(args.limit or 12)
     if args.assess and not args.look:
         parser.error('--assess requires explicit --look IDs')
     installed = read(TOOLS / 'installed.json')
