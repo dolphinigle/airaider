@@ -11,6 +11,7 @@ import { seedRng } from '../src/engine/rng';
 import { fightLine, fightMerc } from '../src/engine/fight';
 import { attackOf, bestSkill } from '../src/engine/roster';
 import { makeBoard } from '../src/engine/quest/board';
+import { questPlace } from '../src/engine/text';
 import { dealBoard, OFFICE } from '../src/engine/contracts';
 import { factionLoot } from '../src/engine/factions';
 import { ENEMY_TYPE, ENEMY_TYPES } from '../src/engine/data';
@@ -193,11 +194,11 @@ describe('the board and the office (D-1103 points 397-402)', () => {
       // D-1219: the enemy deal's weights (the 36 types) moved the foes; D-1185: the board draws no Resist star, so the cards and envoys moved; D-1179: the paper's weights moved the dice (was Cato, Malia);
       // D-1178: the relic row deals from week 1, so the pulls' dice and the envoys moved
       { d: 'easy', f: 'empire', favour: { empire: 1.3 }, foot: 'Brought by Wushan, court scribe of Eastern Empire', weird: { kind: 'race', race: 'easterner' },
-        hook: 'To the honoured captain, greetings. Her Radiance wonders, humbly, whether you might look into the plants near the holy lake.' },
+        hook: `To the honoured captain, greetings. Her Radiance wonders, humbly, whether you might look into the plants near ${questPlace(s, f[0]!)}.` },
       { d: 'easy', f: 'isles', favour: { isles: 0.4 }, foot: 'Brought by Atmojo, trade captain of Southern Isles', weird: null,
-        hook: 'Ahoy, friend! There be ensorcelled thralls at the open churchyard, and the Prince wants ’em gone. What say ye?' },
+        hook: `Ahoy, friend! There be ensorcelled thralls at ${questPlace(s, f[1]!)}, and the Prince wants ’em gone. What say ye?` },
       { d: 'easy', f: 'horde', favour: { horde: 1.3 }, foot: 'Brought by Gulvluz, slave trader of Orc Horde', weird: { kind: 'skill', skill: 'Lore' },
-        hook: 'Oi! Warchief got a job. Mermen at the deep. Go smash ’em.' },
+        hook: `Oi! Warchief got a job. Mermen at ${questPlace(s, f[2]!)}. Go smash ’em.` },
     ]); // Lv 1 easy cards: tiny budgets, so tenths of a point (10%; 30% with a weird mod)
   });
   it("D-1219: a military conflict's quest is fought against the other side's own forces (its faction type); elsewhere a faction type is dealt at a tenth of an ordinary type's weight, never on its own faction's card", () => {

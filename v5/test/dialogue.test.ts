@@ -453,12 +453,21 @@ describe('D-1156 (D-1103 point 640): a merc\'s check comment follows its odds', 
 
   it('the AI-off before line of a check picks its wording by the band (the request\'s fallback, the merc who faces it)', () => {
     const seen = new Set<string>();
-    for (let seed = 1; seed <= 12; seed++) {
-      const { s, q } = planned(seed), req = departed(s).before;
+    for (const level of [0, 1, 4]) {
+      const { s, q } = planned(1);
+      for (const merc of s.roster.mercs.filter(m => s.quest.plan.squad.includes(m.id))) {
+        merc.moraleLevel = 4;
+        for (const node of q.nodes) {
+          if (node.kind !== 'check') continue;
+          if (level) merc.skills[node.skill] = { star: 2, level, xp: 0 };
+          else delete merc.skills[node.skill];
+        }
+      }
+      const req = departed(s).before;
       for (const [i, n] of q.nodes.entries()) {
         if (n.kind !== 'check' || !req.speaking.includes(i)) continue;
         const band = checkOdds(s, { quest: q, squad: s.quest.plan.squad, items: s.quest.plan.items }, n.skill), text = (req.fallback as Record<string, { before: { text: string }[] }>)[`n${i + 1}`]!.before[0]!.text;
-        expect(lineOf(band, n.place, text), `seed ${seed}: ${band}: ${text}`).toBe(true);
+        expect(lineOf(band, n.place, text), `skill level ${level}: ${band}: ${text}`).toBe(true);
         seen.add(band);
       }
     }
