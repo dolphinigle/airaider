@@ -98,6 +98,24 @@ def canonical_link(public):
         raise ValueError(f'{link} must point to {CANONICAL}')
 
 
+def delivery_drawn_cm(report, spec):
+    """Read the fitted height, including unchanged reports from the old float formula."""
+    fit = report.get('canvas_fit', {})
+    drawn_cm = fit.get('drawn_cm')
+    cm = spec['height_cm']
+    if not isinstance(drawn_cm, (int, float)) or not math.isfinite(drawn_cm) or drawn_cm <= 0:
+        raise ValueError('Missing or invalid fitted canvas height')
+    if drawn_cm <= cm:
+        return drawn_cm
+    scale = fit.get('scale')
+    # The old multiplication order could round cm*s/s one ULP upward when
+    # fitting left the scale unchanged. Keep the original checked receipt.
+    if (fit.get('fitted') is False and isinstance(scale, (int, float)) and math.isfinite(scale)
+        and scale > 0 and scale == fit.get('requested_scale') and drawn_cm - cm <= math.ulp(cm)):
+        return cm
+    raise ValueError('Missing or invalid fitted canvas height')
+
+
 def generated(look_id, directory, public):
     if not KEY.fullmatch(look_id):
         raise ValueError(f'Invalid look ID: {look_id}')
@@ -111,9 +129,7 @@ def generated(look_id, directory, public):
     spec = load(directory / 'spec.json')
     if spec.get('_offlinePoseDelivery') != report.get('pose_delivery'):
         raise ValueError('Pose delivery version changed since cutting')
-    drawn_cm = report.get('canvas_fit', {}).get('drawn_cm')
-    if not isinstance(drawn_cm, (int, float)) or not math.isfinite(drawn_cm) or not 0 < drawn_cm <= spec['height_cm']:
-        raise ValueError('Missing or invalid fitted canvas height')
+    drawn_cm = delivery_drawn_cm(report, spec)
     if report['height_cm'] != spec['height_cm']:
         raise ValueError('Spec height changed since cutting')
     if load(directory / 'concept.json')['id'] != look_id:

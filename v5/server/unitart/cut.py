@@ -412,7 +412,7 @@ def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=False, a
                     (GROUND - 5) / max(1, g - ys.min()))
     if fit_canvas:
         report['canvas_fit'] = {'requested_scale': requested_scale, 'scale': s,
-                                'drawn_cm': cm * s / requested_scale, 'fitted': bool(s < requested_scale)}
+                                'drawn_cm': cm * (s / requested_scale), 'fitted': bool(s < requested_scale)}
     for n, (c, f) in figs.items():
         g, ax = placement[n]
         c = c.copy(); c[..., 3] = np.where(f, c[..., 3], 0)
