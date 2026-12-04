@@ -1094,5 +1094,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1237](D-1237-relic-mods-sizes-and-rarities-58-merc-mods-nine-half-star-en.md) | Relic mods, sizes and rarities: 58 merc mods, nine half-star entries each, drawn as a lootbox's contents by Value; relic tickets 4★ Rare+ and 5★ Legendary; reroll and exalt orbs from 2★; the Reliquary hunts a skill mod | accepted, amended by D-1238 | designer | 2026-12-04 |
 | [D-1238](D-1238-relic-build-value-gates-mod-types-and-the-relic-s-star-sets-.md) | "Relic build: Value gates mod types and the relic's star sets their rarity; the toggles take the relics' cut; the build's readings" | proposed | designer | 2026-12-04 |
 | [D-1239](D-1239-keep-the-terrain-music-playing-for-the-whole-watched-quest-i.md) | Keep the terrain music playing for the whole watched quest in v5 | accepted, amended by D-1240 | designer | 2026-12-04 |
-| [D-1240](D-1240-fifty-base-pieces-per-season-and-mapped-adaptive-quest-music.md) | Fifty base pieces per season and mapped adaptive quest music | accepted | designer | 2026-12-04 |
+| [D-1240](D-1240-fifty-base-pieces-per-season-and-mapped-adaptive-quest-music.md) | Fifty base pieces per season and mapped adaptive quest music | accepted, amended by D-1241 | designer | 2026-12-04 |
+| [D-1241](D-1241-quest-exploration-and-combat-use-distinct-tracks-with-indepe.md) | Quest exploration and combat use distinct tracks with independent resume positions | accepted | designer | 2026-12-04 |
 <!-- index:end -->

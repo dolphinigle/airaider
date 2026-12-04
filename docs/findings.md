@@ -214,6 +214,7 @@ Rules:
 - **Readable chase loot keeps its randomness in which effects roll and how big, never in hidden layers.** Three surveys (about 60 games): few lines, each in a number the game shows with its tier, one jackpot label; the designer settled relics as Path of Exile (mod, star) entries with their own rarity (D-1236) (E-0449)
 - **A composer-authored exploration and combat pair can switch on one bar clock.** Both states played from the same running timeline in Chromium, and the audition reel met the existing music level. (E-0452)
 - **One continuous melodic bus survives both combat transitions sample-for-sample.** E-0452 sounded like two tracks to the designer; E-0453 adds other parts over the playing strings and awaits a listen. (E-0453)
+- **Independent quest-track positions survive a crossfade.** The second encounter in the demo resumes combat at 8.1 seconds; both inactive clocks froze, including after a quick reversal. (E-0454)
 
 ## Doesn't work
 

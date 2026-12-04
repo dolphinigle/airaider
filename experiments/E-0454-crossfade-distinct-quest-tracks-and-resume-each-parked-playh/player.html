@@ -1,0 +1,94 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quest music · fade and resume · Airaider</title>
+<style>
+:root{color-scheme:dark;font:17px/1.5 "DM Sans",system-ui,sans-serif;color:#f3ead9;background:#202923}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px}
+main{width:min(100%,620px);padding:clamp(20px,5vw,46px);border:1px solid #526050;border-radius:10px;background:#27332b}
+h1{font:normal clamp(30px,6vw,48px)/1.05 Georgia,serif;margin:0 0 14px}p{margin:0 0 18px;color:#d0d9cb}
+button{font:inherit;cursor:pointer;border:1px solid #798a75;border-radius:5px;padding:10px 18px;color:inherit;background:transparent}
+button:disabled{cursor:default;opacity:.65}button[aria-pressed=true]{background:#d4ae78;color:#211e17;border-color:#d4ae78}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.status{font-variant-numeric:tabular-nums;min-height:26px}
+footer{border-top:1px solid #586957;padding-top:15px;font-size:14px}a{color:#ecd8ac}
+output{font-variant-numeric:tabular-nums;color:#ecd8ac}</style><main><h1>Quest music · fade and resume</h1><p>Enter battle, return to exploration, then enter battle again. Each track keeps its place.</p>
+<button id="play">Play demo</button>
+<div class="controls" role="group" aria-label="Quest state"><button id="exploration" aria-pressed="true" disabled>Exploration</button><button id="battle" aria-pressed="false" disabled>Battle</button></div>
+<p><span>Exploration <output id="pos0">0:00.0</output></span>　<span>Battle <output id="pos1">0:00.0</output></span></p>
+<p id="status" class="status" role="status">Ready to play</p>
+<footer><i>Adaptive Game Music Demo</i> by Juhani Junkala (SubspaceAudio). Excerpts from the composer’s exploration and battle recordings.
+<a href="https://opengameart.org/content/interactive-jrpg-music-in-fmod-studio" target="_blank" rel="noreferrer">Original release</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noreferrer">CC0 1.0</a></footer></main>
+<script>
+const recordings = __RECORDINGS__;
+const fade = 1.1, level = 0.26;
+const buttons = ['exploration','battle'].map(id=>document.getElementById(id));
+const positions = ['pos0','pos1'].map(id=>document.getElementById(id));
+const play = document.getElementById('play'), statusLine = document.getElementById('status');
+let context, buffers, score, frame;
+
+function createScore(ctx, decoded) {
+  const channels = decoded.map(buffer => ({
+    buffer, length: Math.round(buffer.duration), source:null, gain:null,
+    offset:0, start:0, stop:0, rampStart:0, low:0, high:0
+  }));
+  let selected = -1;
+  function position(ch,t) {
+    return (ch.offset + Math.max(0,Math.min(t,ch.stop)-ch.start)) % ch.length;
+  }
+  function volume(ch,t) {
+    const f = Math.min(1,Math.max(0,(t-ch.rampStart)/fade));
+    return ch.low+(ch.high-ch.low)*f;
+  }
+  function select(index,t=ctx.currentTime) {
+    if(index===selected) return;
+    if(selected>=0) {
+      const out=channels[selected], v=volume(out,t);
+      out.gain.gain.cancelScheduledValues(t);
+      out.gain.gain.linearRampToValueAtTime(v,t);
+      out.gain.gain.setValueAtTime(v,t);
+      out.gain.gain.linearRampToValueAtTime(0,t+fade);
+      out.stop=t+fade;
+      out.source.stop(out.stop);
+      Object.assign(out,{rampStart:t,low:v,high:0});
+    }
+    const ch=channels[index], offset=position(ch,t), v=volume(ch,t);
+    // A quick reversal during fade-out inherits both the exact sample position and level.
+    if(ch.source && t<ch.stop) ch.source.stop(t);
+    const source=ctx.createBufferSource(), gain=ctx.createGain();
+    source.buffer=ch.buffer; source.loop=true; source.loopEnd=ch.length;
+    gain.gain.setValueAtTime(v,t); gain.gain.linearRampToValueAtTime(level,t+fade);
+    source.connect(gain).connect(ctx.destination);
+    source.onended=()=>{source.disconnect();gain.disconnect();};
+    source.start(t,offset);
+    Object.assign(ch,{source,gain,offset,start:t,stop:Infinity,rampStart:t,low:v,high:level});
+    selected=index;
+  }
+  return {select, positions:t=>channels.map(ch=>position(ch,t)), stop:()=>{
+    for(const ch of channels) if(ch.source && ctx.currentTime<ch.stop) ch.source.stop();
+  }};
+}
+function display(index) {
+  buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(index===i)));
+  statusLine.textContent=buttons[index].textContent;
+}
+function tick() {
+  score.positions(context.currentTime).forEach((t,i)=>{
+    positions[i].textContent=Math.floor(t/60)+':'+(t%60).toFixed(1).padStart(4,'0');
+  });
+  frame=requestAnimationFrame(tick);
+}
+buttons.forEach((button,i)=>button.onclick=()=>{score.select(i);display(i);});
+play.onclick=async()=>{
+  if(score) {
+    cancelAnimationFrame(frame); score.stop(); score=null;
+    display(0);statusLine.textContent='Stopped'; positions.forEach(el=>el.textContent='0:00.0');
+    buttons.forEach(b=>b.disabled=true); play.textContent='Play demo'; return;
+  }
+  play.disabled=true;
+  try {
+    context??=new AudioContext();await context.resume();
+    buffers??=await Promise.all(recordings.map(s=>context.decodeAudioData(Uint8Array.from(atob(s),c=>c.charCodeAt(0)).buffer)));
+    score=createScore(context,buffers);score.select(0);display(0);tick();
+    buttons.forEach(b=>b.disabled=false);play.textContent='Stop';
+  } catch(e) { statusLine.textContent='Audio could not start. '+e.message; }
+  finally {play.disabled=false;}
+};
+</script></html>
