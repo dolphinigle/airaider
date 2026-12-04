@@ -341,6 +341,13 @@
     "cm": 168,
     "source": "E-0354:catkin-woman/intimidation"
   },
+  "catkin-woman/intimidation-5": {
+    "base": "img/units/shared/catkin-woman/intimidation-5",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 168.0,
+    "source": "E-0450:catkin-woman/intimidation-5"
+  },
   "catkin-woman/leadership-1": {
     "base": "img/units/catkin-woman/leadership",
     "canvas": "stock",
@@ -449,6 +456,13 @@
     "cm": 165,
     "source": "E-0354:catkin-woman/nature"
   },
+  "catkin-woman/nature-2": {
+    "base": "img/units/shared/catkin-woman/nature-2",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 166.0,
+    "source": "E-0450:catkin-woman/nature-2"
+  },
   "catkin-woman/negotiation-1": {
     "base": "img/units/catkin-woman/negotiation",
     "canvas": "stock",
@@ -545,6 +559,13 @@
     "cm": 166,
     "source": "E-0354:catkin-woman/survival"
   },
+  "catkin-woman/survival-2": {
+    "base": "img/units/shared/catkin-woman/survival-2",
+    "canvas": "v3",
+    "cm": 164,
+    "drawnCm": 164.0,
+    "source": "E-0450:catkin-woman/survival-2"
+  },
   "catkin-woman/survival-3": {
     "base": "img/units/shared/catkin-woman/survival-3",
     "canvas": "v3",
@@ -564,11 +585,25 @@
     "cm": 190,
     "source": "E-0354:dragonkin-man/alchemy"
   },
+  "dragonkin-man/alchemy-4": {
+    "base": "img/units/shared/dragonkin-man/alchemy-4",
+    "canvas": "v3",
+    "cm": 192,
+    "drawnCm": 192.0,
+    "source": "E-0450:dragonkin-man/alchemy-4"
+  },
   "dragonkin-man/animal-handling-1": {
     "base": "img/units/dragonkin-man/animal-handling",
     "canvas": "stock",
     "cm": 199,
     "source": "E-0354:dragonkin-man/animal-handling"
+  },
+  "dragonkin-man/animal-handling-4": {
+    "base": "img/units/shared/dragonkin-man/animal-handling-4",
+    "canvas": "v3",
+    "cm": 194,
+    "drawnCm": 186.68823807641883,
+    "source": "E-0450:dragonkin-man/animal-handling-4"
   },
   "dragonkin-man/artistry-1": {
     "base": "img/units/dragonkin-man/artistry",
@@ -587,6 +622,13 @@
     "canvas": "stock",
     "cm": 192,
     "source": "E-0354:dragonkin-man/cooking"
+  },
+  "dragonkin-man/cooking-4": {
+    "base": "img/units/shared/dragonkin-man/cooking-4",
+    "canvas": "v3",
+    "cm": 194,
+    "drawnCm": 194.0,
+    "source": "E-0450:dragonkin-man/cooking-4"
   },
   "dragonkin-man/crafting-1": {
     "base": "img/units/dragonkin-man/crafting",
@@ -1096,6 +1138,13 @@
     "cm": 173,
     "source": "E-0354:dragonkin-woman/survival"
   },
+  "dragonkin-woman/survival-4": {
+    "base": "img/units/shared/dragonkin-woman/survival-4",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 172.0,
+    "source": "E-0450:dragonkin-woman/survival-4"
+  },
   "dragonkin-woman/tailoring-1": {
     "base": "img/units/dragonkin-woman/tailoring",
     "canvas": "stock",
@@ -1113,6 +1162,13 @@
     "canvas": "stock",
     "cm": 176,
     "source": "E-0354:easterner-man/animal-handling"
+  },
+  "easterner-man/animal-handling-3": {
+    "base": "img/units/shared/easterner-man/animal-handling-3",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 180.0,
+    "source": "E-0450:easterner-man/animal-handling-3"
   },
   "easterner-man/artistry-1": {
     "base": "img/units/easterner-man/artistry",
@@ -1277,6 +1333,13 @@
     "canvas": "stock",
     "cm": 176,
     "source": "E-0354:easterner-man/negotiation"
+  },
+  "easterner-man/negotiation-2": {
+    "base": "img/units/shared/easterner-man/negotiation-2",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 179.0,
+    "source": "E-0450:easterner-man/negotiation-2"
   },
   "easterner-man/ranged-1": {
     "base": "img/units/easterner-man/bow",
@@ -1537,6 +1600,13 @@
     "canvas": "stock",
     "cm": 168,
     "source": "E-0354:easterner-woman/mining"
+  },
+  "easterner-woman/mining-5": {
+    "base": "img/units/shared/easterner-woman/mining-5",
+    "canvas": "v3",
+    "cm": 163,
+    "drawnCm": 163.0,
+    "source": "E-0450:easterner-woman/mining-5"
   },
   "easterner-woman/nature-1": {
     "base": "img/units/easterner-woman/nature",
@@ -2518,6 +2588,13 @@
     "drawnCm": 176.16448787392707,
     "source": "E-0450:northerner-man/tailoring-3"
   },
+  "northerner-man/tailoring-5": {
+    "base": "img/units/shared/northerner-man/tailoring-5",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 169.19267017811012,
+    "source": "E-0450:northerner-man/tailoring-5"
+  },
   "northerner-woman/alchemy-1": {
     "base": "img/units/northerner-woman/alchemy",
     "canvas": "stock",
@@ -2806,6 +2883,13 @@
     "canvas": "stock",
     "cm": 185,
     "source": "E-0354:orc-man/athletics"
+  },
+  "orc-man/athletics-3": {
+    "base": "img/units/shared/orc-man/athletics-3",
+    "canvas": "v3",
+    "cm": 196,
+    "drawnCm": 196.0,
+    "source": "E-0450:orc-man/athletics-3"
   },
   "orc-man/athletics-4": {
     "base": "img/units/shared/orc-man/athletics-4",
@@ -3294,6 +3378,13 @@
     "cm": 177,
     "source": "E-0354:orc-woman/smithing"
   },
+  "orc-woman/smithing-4": {
+    "base": "img/units/shared/orc-woman/smithing-4",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 179.0,
+    "source": "E-0450:orc-woman/smithing-4"
+  },
   "orc-woman/spirit-1": {
     "base": "img/units/orc-woman/fae",
     "canvas": "stock",
@@ -3690,6 +3781,13 @@
     "cm": 165,
     "source": "E-0354:southerner-woman/doctor"
   },
+  "southerner-woman/doctor-5": {
+    "base": "img/units/shared/southerner-woman/doctor-5",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 172.0,
+    "source": "E-0450:southerner-woman/doctor-5"
+  },
   "southerner-woman/intimidation-1": {
     "base": "img/units/southerner-woman/intimidation",
     "canvas": "stock",
@@ -3721,6 +3819,13 @@
     "canvas": "stock",
     "cm": 164,
     "source": "E-0354:southerner-woman/lore"
+  },
+  "southerner-woman/lore-2": {
+    "base": "img/units/shared/southerner-woman/lore-2",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 170.0,
+    "source": "E-0450:southerner-woman/lore-2"
   },
   "southerner-woman/lore-4": {
     "base": "img/units/shared/southerner-woman/lore-4",
@@ -4104,6 +4209,13 @@
     "cm": 180,
     "source": "E-0354:westerner-man/nature"
   },
+  "westerner-man/nature-2": {
+    "base": "img/units/shared/westerner-man/nature-2",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 183.0,
+    "source": "E-0450:westerner-man/nature-2"
+  },
   "westerner-man/negotiation-1": {
     "base": "img/units/westerner-man/negotiation",
     "canvas": "stock",
@@ -4256,6 +4368,13 @@
     "canvas": "stock",
     "cm": 170,
     "source": "E-0354:westerner-woman/cooking"
+  },
+  "westerner-woman/cooking-4": {
+    "base": "img/units/shared/westerner-woman/cooking-4",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 168.0,
+    "source": "E-0450:westerner-woman/cooking-4"
   },
   "westerner-woman/crafting-1": {
     "base": "img/units/westerner-woman/crafting",
@@ -4451,6 +4570,13 @@
     "canvas": "stock",
     "cm": 175,
     "source": "E-0354:westerner-woman/smithing"
+  },
+  "westerner-woman/smithing-4": {
+    "base": "img/units/shared/westerner-woman/smithing-4",
+    "canvas": "v3",
+    "cm": 171,
+    "drawnCm": 171.0,
+    "source": "E-0450:westerner-woman/smithing-4"
   },
   "westerner-woman/spirit-1": {
     "base": "img/units/westerner-woman/fae",
@@ -4804,6 +4930,13 @@
     "cm": 166,
     "source": "E-0354:wolfkin-woman/animal-handling"
   },
+  "wolfkin-woman/animal-handling-4": {
+    "base": "img/units/shared/wolfkin-woman/animal-handling-4",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 169.0,
+    "source": "E-0450:wolfkin-woman/animal-handling-4"
+  },
   "wolfkin-woman/artistry-1": {
     "base": "img/units/wolfkin-woman/artistry",
     "canvas": "stock",
@@ -5009,6 +5142,13 @@
     "canvas": "stock",
     "cm": 164,
     "source": "E-0354:wolfkin-woman/smithing"
+  },
+  "wolfkin-woman/smithing-5": {
+    "base": "img/units/shared/wolfkin-woman/smithing-5",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 168.0,
+    "source": "E-0450:wolfkin-woman/smithing-5"
   },
   "wolfkin-woman/spirit-1": {
     "base": "img/units/wolfkin-woman/fae",
