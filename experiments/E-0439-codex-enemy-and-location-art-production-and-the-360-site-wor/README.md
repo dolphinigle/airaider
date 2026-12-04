@@ -2,10 +2,10 @@
 id: E-0439
 title: Codex enemy and location art production and the 360-site world map
 date: 2026-12-03
-status: running
+status: done
 type: lab
 question: Do the approved enemy, location and map concepts stay distinct and readable in their actual game assets?
-verdict:
+verdict: 4,409 approved sources, 360 active sites and 3 elite sheets on provider moderation hold.
 decisions: [D-1231]
 commit: 523b5130a
 ---
@@ -20,11 +20,11 @@ At the first subscription reset, 1,125 of 2,032 enemy sources and 1,363 of 2,380
 
 ## Resumed production
 
-At 2026-12-04 00:00:14 UTC, 4,409 of 4,412 sources had passed. The game registry and runtime paths verify 1,469 new sets (560 boss, 352 normal and 557 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 2,029/2,032 and LOCATION sources are at 2,380/2,380. 132 new or restored sites have installed cuts, and 360 sites are active. 1408 new sets have ten-frame Luna effects reads. 61 use the game's alpha-based effects fallback.
+At 2026-12-04 00:25:19 UTC, 4,409 of 4,412 sources had passed. The game registry and runtime paths verify 1,469 new sets (560 boss, 352 normal and 557 elite), in addition to the 208 preserved normals. 560 boss splashes are on disk. Enemy sources are at 2,029/2,032 and LOCATION sources are at 2,380/2,380. 132 new or restored sites have installed cuts, and 360 sites are active. 1,469 new sets have ten-frame Luna effects reads.
 
-Zombies added the last ten sites with 350 runtime PNGs identical to the Luna-reviewed cuts. All 2,380 location source PNGs, 4,632 cuts and 132 job sets verified. The final port and the staged native JPEG passed the runtime map-coordinate and byte checks. Two test fixtures now exercise explicit dialogue odds and the place dealt by the expanded map. Typecheck passed. The full game suite passed 1,391 tests and skipped 63.
+The final checkpoint verified 16,719 new enemy WebPs, 2,288 preserved enemy WebPs and 13,506 runtime location PNGs in the canonical store. All 1,469 new enemy sets have ten-frame Luna effects reads. The staged 3072×2048 map is installed byte for byte. Typecheck and the full game suite passed with 1,391 tests passing and 63 skipped. This service made zero paid image calls.
 
-Complete the remaining ten-frame effects reads and publish the shared files. Keep the three elite provider moderation holds.
+Slimes Rogue, Devils Shooter and Dragons Paladin retain their matching normal sheets in battle. Their three elite sources remain on provider moderation hold. All eligible queues are empty.
 
 
 ## Production checks
@@ -34,6 +34,8 @@ Complete the remaining ten-frame effects reads and publish the shared files. Kee
 - Native-scale checks caught detached divider strips in the Slimes Sniper elite and a hammer-centered Ghosts Heavyweight elite portrait. The corrected cuts passed Luna. The Insects Balanced Fighter elite idle retained nine clear rows beneath both feet in its native canvas. A tight contact-sheet thumbnail had hidden the margin.
 - Enemy installs, location publication and shared-store snapshots use the same lock. Complete founders publish with the runtime port. All four local clones resolved the sampled boss splash and Northern room to the same canonical files. Linking 2,733 byte-identical historical source copies recovered 6.58 GiB.
 - Orc Horde, Southern Isles, Western Kingdom, Wolfkin Tribes and Zombies each added ten sites after grouped Luna review. The Wolfkin and Zombies checkpoints also verified every one of their 350 runtime PNGs against the native cuts used for review. The Stirrup Pool and Draw Handles Yard window cuts preserved every original RGB sample and the full walking floor. All 132 new or restored site cut sets passed.
+- Every installed boss splash retained its source dimensions and matched its PNG alpha pixel for pixel. Across 560 WebPs, the largest mean channel difference in premultiplied RGB was 4.63 levels or less on a 255-point scale.
+- The subscription Luna effects pass supplied all ten frames for each of the 1,469 installed sets. The existing checker logged 31,658 landmark, item and movement diagnostics across those frames. It used its silhouette fallback for 1,991 of 109,787 body landmarks. Each sidecar retains its per-frame diagnostics.
 - At the final enemy count, the battle renderer selected 560 native boss splashes, 557 elite sheets and all 560 normal sheets. Slimes Rogue, Devils Shooter and Dragons Paladin each use their own normal sheet while their elite source is on provider moderation hold.
 
 ## World map
