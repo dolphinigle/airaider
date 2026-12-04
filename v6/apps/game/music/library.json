@@ -2914,23 +2914,23 @@
       "id": "caves-undercity-02",
       "terrain": "caves-undercity",
       "exploration": {
-        "id": "quest-red-mystery",
-        "title": "Red Mystery",
-        "artist": "Alexander Nakarada",
+        "id": "quest-darkling",
+        "title": "Darkling",
+        "artist": "Kevin MacLeod (incompetech.com)",
         "license": "CC BY 4.0",
-        "source": "https://creatorchords.com/music/red-mystery/",
-        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Red_Mystery.mp3",
-        "source_sha256": "9750775296e606ce6b3c6076f34f22a41633825ef9c37cbfc4b9f76fa2e97a7e"
+        "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700050",
+        "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkling.mp3",
+        "source_sha256": "71fcef204297b7cdbfd85b287687ab32cba65f08dd4d2f66299a041f370ac945"
       },
       "battle": {
-        "id": "quest-suspensify",
-        "title": "Suspensify",
-        "artist": "Alexander Nakarada",
+        "id": "quest-unholy-knight",
+        "title": "Unholy Knight",
+        "artist": "Kevin MacLeod (incompetech.com)",
         "license": "CC BY 4.0",
-        "source": "https://creatorchords.com/music/suspensify/",
-        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Suspensify.mp3",
-        "entry_seconds": 0.0,
-        "source_sha256": "95fca9a5d464a902a11a1c1782301558a0e1d9afcc7e588a285400990ee48858"
+        "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700052",
+        "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Unholy%20Knight.mp3",
+        "entry_seconds": 27.43,
+        "source_sha256": "f78d4a61bcbbcc36cbe32ce7ba6127a0e89e06f6c1d65cc8086480cd2f273d14"
       }
     },
     {
