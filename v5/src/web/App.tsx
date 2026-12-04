@@ -6,6 +6,8 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { speak } from './voice';
 import { redrawGame } from './redraw';
 import { sfx } from './sound';
+import { setHoldMusic } from './audio/music';
+import { seasonAt } from '../engine/calendar';
 import { aiRequests, choices, eventBanner, newGame, prepPending, reportPending, step } from '../engine/index';
 import type { Choice, Command, GameDifficulty, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
 import { createGuiAi } from '../ai/browser';
@@ -204,6 +206,10 @@ export function App() {
   // while the run plays back, the top bar shows the week as it stood at departure: the engine resolves the week with the last
   // node, so the live state's gold, Morale and level cap would show the outcome before the fight on screen has played
   const runBar = useRef<GameState | null>(null);
+
+  const homeSeason = game && hash !== '#kit' && game.phase !== 'run' && !runHold ? seasonAt(game, game.week).name.toLowerCase() : null;
+  useEffect(() => { setHoldMusic(homeSeason); }, [homeSeason]);
+  useEffect(() => () => setHoldMusic(null), []);
 
   if (hash === '#kit') return <div className="app"><Gallery /><TipLayer /></div>;
   if (!game) return <><StartScreen prefs={prefs} setPrefs={setPrefs} onBegin={begin} onResume={resume} ai={ai} /><TipLayer /></>;

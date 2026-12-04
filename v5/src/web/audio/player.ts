@@ -1,7 +1,7 @@
 // The one audio player (D-1118): Web Audio, the picked takes of E-0405. Buffers load lazily and stay cached (one-shots, 1.5 MB in
 // all, warm after the first gesture; loop beds are dropped again once stopped, a few kept). One-shots play at a random pitch and
 // volume inside their event's range; loops play gapless (the files loop clean) with short fades in and out, and muffle (lowpass and
-// less gain) under a roof. Buses: effects, ambience (beds, weather, fire), music (none yet), under a master and a soft compressor.
+// less gain) under a roof. Buses: effects, ambience (beds, weather, fire), streamed music, under a master and a soft compressor.
 // The browser's autoplay rule: nothing exists before the first gesture (unlock); loops asked for before it start on it.
 import { busOf, fileOf, isLoop, loopParams, shotParams, sliderGain, SOUND_BASE, SOUNDS, type Bus, type CueLike } from './table';
 

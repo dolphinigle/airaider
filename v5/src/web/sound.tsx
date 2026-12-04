@@ -8,6 +8,7 @@
 // Mute and the levels are a per-browser convenience in localStorage. Cosmetic only: nothing here reads or changes game state.
 import { useEffect, useSyncExternalStore } from 'react';
 import { audioState, output, play, probe, setLevels, unlock } from './audio/player';
+import { library, unlockMusic } from './audio/music';
 import { eventsOf, type SfxOpts, type SoundEvent, type Sfx as OldSfx } from './audio/table';
 import { setStagePlayer } from './quest/sound';
 import { onPresentSound } from './present/sound';
@@ -128,7 +129,7 @@ export function installSound(): void {
   setStagePlayer(play);
   onPresentSound(play); // the board's posters, briefing, send-off and the homecoming (D-1117), their stages' cues too
   (window as unknown as { __audio?: unknown }).__audio = { state: audioState, probe }; // for scripts (test/gui/sound.mjs)
-  const start = (): void => unlock();
+  const start = (): void => { unlock(); unlockMusic(); };
   document.addEventListener('pointerdown', start, true);
   document.addEventListener('keydown', start, true);
   document.addEventListener('pointerdown', e => { // a press on a disabled button: refused
@@ -136,7 +137,7 @@ export function installSound(): void {
     if (el && ((el as HTMLButtonElement).disabled || el.getAttribute('aria-disabled') === 'true')) sfx('deny');
   }, true);
   document.addEventListener('click', e => {
-    unlock();
+    start();
     const el = (e.target as Element | null)?.closest?.(PRESS) as HTMLElement | null;
     if (!el || (el as HTMLButtonElement).disabled) return;
     const want = el.dataset.sfx;
@@ -172,7 +173,7 @@ export function SoundControl() {
   const p = useSoundPrefs();
   const off = p.muted || p.volume <= 0;
   return (
-    <span className={`snd ${off ? 'off' : ''}`}>
+    <div className={`snd ${off ? 'off' : ''}`}>
       <span className="snd-top">
         <button type="button" className="btn small" data-sfx="" aria-pressed={off} aria-label={off ? 'Sound off: turn on' : 'Sound on: mute'} data-testid="sound-mute"
           data-tip={off ? 'Sound off\nPress to turn on' : 'Sound on\nPress to mute'}
@@ -187,7 +188,15 @@ export function SoundControl() {
       <Level icon="🔊" name="Volume" value={p.volume} set={v => setSoundPrefs({ volume: v, muted: false })} done={() => sfx('click')} />
       <Level icon="⚔" name="Effects" value={p.effects} set={v => setSoundPrefs({ effects: v })} done={() => sfx('click')} />
       <Level icon="🌧" name="Ambience" value={p.ambience} set={v => setSoundPrefs({ ambience: v })} />
-      <Level icon="🎵" name="Music" value={p.music} set={v => setSoundPrefs({ music: v })} off tipText={'Music\nNo music in the game yet'} />
-    </span>
+      <Level icon="🎵" name="Music" value={p.music} set={v => setSoundPrefs({ music: v })} />
+      <details><summary>Music credits</summary>
+        <small>Recordings level-adjusted and encoded for the game. The home theme uses four seasonal stem mixes.</small>
+        <ul>{[...library.hold, ...library.battle].map(t => <li key={t.id}>
+          <a href={t.source} target="_blank" rel="noreferrer">{t.title}</a> — {t.artist} · <a
+            href={t.license === 'CC0 1.0' ? 'https://creativecommons.org/publicdomain/zero/1.0/' : 'https://creativecommons.org/licenses/by/' + t.license.split(' ').at(-1) + '/'}
+            target="_blank" rel="noreferrer">{t.license}</a>
+        </li>)}</ul>
+      </details>
+    </div>
   );
 }

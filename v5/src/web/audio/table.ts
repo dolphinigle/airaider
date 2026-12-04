@@ -20,7 +20,7 @@ export function fileOf(name: string): string | null {
   return SOUNDS[name]?.file ?? null;
 }
 export const isLoop = (name: string): boolean => name.startsWith('amb:') || name.startsWith('wx:') || !!SOUNDS[name]?.loop;
-/** Beds, weather and the event loops (fire) are ambience; every one-shot is an effect. Music has no files yet. */
+/** Beds, weather and the event loops (fire) are ambience; every one-shot is an effect. The soundtrack streams separately. */
 export const busOf = (name: string): Bus => (isLoop(name) ? 'ambience' : 'effects');
 
 /** A value inside a [low, high] range at `r` in 0-1 (Math.random in play, fixed in tests). */
