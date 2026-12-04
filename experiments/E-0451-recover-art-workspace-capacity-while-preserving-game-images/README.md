@@ -59,3 +59,7 @@ OPENBLAS_NUM_THREADS=1 flock raw/room-archive.lock python3 archive-curios.py \
 ```
 
 Use `archive-curios.py --restore` with the same root and registry to restore regular PNG files. E-0398 also checks for a compatibility alias before writing any of these cuts during a recut.
+
+## Completed room pass
+
+Across the initial and service manifests, all 2,777 converted room paths resolved to their verified WebP files. The completed room pass reclaimed 1,727,811,584 allocated bytes with an empty service error log. Together with the first 1,444 duplicate archive references, this accounts for 3,020,472,320 reclaimed bytes before curio conversions and later historical links. Source PNG masters remain in place. The separate curio pass is active.
