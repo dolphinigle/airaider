@@ -43,3 +43,11 @@ On identical native sources and alpha-based height scaling, the stock cutter mis
 The subscription tool can supply the character art. Three of three first attempts tripped the strict layout checks, and weak motion survived correct cuts. Before producing the catalog, test dimension-aware cuts on more sheets and direct the paired poses toward clearly different actions visible at battle size. This trial establishes feasibility and identifies repair work; three mercs cannot estimate the eventual acceptance rate.
 
 [ChatGPT trial gallery](https://chatgpt.com/space/page_e8c9fc42d1d081918a9cceb1d2629d19). Native source PNGs, per-run prompts, cutter reports and Luna reads live under `raw/a`, `raw/b` and `raw/c`; the controlled cutter comparison is under `raw/registration`.
+
+## Storage estimate
+
+The installed 810 merc sets contain 15,390 WebPs weighing 718,658,280 bytes (0.719 GB decimal), excluding thralls, enemies and effect metadata. The proposed catalog is 59.5 times as many sets, or 915,705 WebPs. At today's average bytes per set it would weigh 42.76 GB.
+
+For a trial-based estimate, sum the 14 actual pose exports per merc (2,609,746, 2,054,096 and 1,358,280 bytes for A, B and C) and take their mean. Add 905,276 bytes per set for the splash and four faces, measured only on C, the sole fresh portrait. Multiplying by 48,195 gives **140.38 GB** with the lossless trial exporter. Re-encoding the same exports in memory at original dimensions with Pillow WebP quality 88, method 4, produced pose totals of 953,978, 750,586 and 487,808 bytes, with 252,872 bytes for C's portraits. The same calculation gives **47.41 GB** (35.70–58.16 GB when using the smallest and largest sample pose totals). This is an image payload estimate. The packaged Steam download and visual quality of the re-encode were not measured.
+
+Separately, keeping one native PNG per accepted sheet plus one splash-with-faces PNG per set would take an estimated 223.19 GB on the art workstation, extrapolating from three native sheets and one new splash. Rerolls and intermediates add to the working archive.
