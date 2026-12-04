@@ -35,6 +35,13 @@
     "cm": 185,
     "source": "E-0354:catkin-man/doctor"
   },
+  "catkin-man/doctor-4": {
+    "base": "img/units/shared/catkin-man/doctor-4",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 188.0,
+    "source": "E-0450:catkin-man/doctor-4"
+  },
   "catkin-man/intimidation-1": {
     "base": "img/units/catkin-man/intimidation",
     "canvas": "stock",
@@ -276,6 +283,13 @@
     "canvas": "stock",
     "cm": 162,
     "source": "E-0354:catkin-woman/animal-handling"
+  },
+  "catkin-woman/animal-handling-4": {
+    "base": "img/units/shared/catkin-woman/animal-handling-4",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 169.0,
+    "source": "E-0450:catkin-woman/animal-handling-4"
   },
   "catkin-woman/artistry-1": {
     "base": "img/units/catkin-woman/artistry",
@@ -572,6 +586,13 @@
     "canvas": "stock",
     "cm": 194,
     "source": "E-0354:dragonkin-man/crafting"
+  },
+  "dragonkin-man/crafting-4": {
+    "base": "img/units/shared/dragonkin-man/crafting-4",
+    "canvas": "v3",
+    "cm": 192,
+    "drawnCm": 192.0,
+    "source": "E-0450:dragonkin-man/crafting-4"
   },
   "dragonkin-man/doctor-1": {
     "base": "img/units/dragonkin-man/doctor",
@@ -1356,6 +1377,13 @@
     "canvas": "stock",
     "cm": 166,
     "source": "E-0354:easterner-woman/artistry"
+  },
+  "easterner-woman/artistry-2": {
+    "base": "img/units/shared/easterner-woman/artistry-2",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 168.0,
+    "source": "E-0450:easterner-woman/artistry-2"
   },
   "easterner-woman/athletics-1": {
     "base": "img/units/easterner-woman/athletics",
@@ -2479,6 +2507,13 @@
     "cm": 177,
     "source": "E-0354:northerner-woman/athletics"
   },
+  "northerner-woman/athletics-2": {
+    "base": "img/units/shared/northerner-woman/athletics-2",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 177.0,
+    "source": "E-0450:northerner-woman/athletics-2"
+  },
   "northerner-woman/cooking-1": {
     "base": "img/units/northerner-woman/cooking",
     "canvas": "stock",
@@ -3047,6 +3082,13 @@
     "cm": 186,
     "source": "E-0354:orc-woman/intimidation"
   },
+  "orc-woman/intimidation-4": {
+    "base": "img/units/shared/orc-woman/intimidation-4",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 168.0,
+    "source": "E-0450:orc-woman/intimidation-4"
+  },
   "orc-woman/leadership-1": {
     "base": "img/units/orc-woman/leadership",
     "canvas": "stock",
@@ -3490,6 +3532,13 @@
     "cm": 176,
     "source": "E-0354:southerner-man/roguery"
   },
+  "southerner-man/roguery-5": {
+    "base": "img/units/shared/southerner-man/roguery-5",
+    "canvas": "v3",
+    "cm": 187,
+    "drawnCm": 187.0,
+    "source": "E-0450:southerner-man/roguery-5"
+  },
   "southerner-man/smithing-1": {
     "base": "img/units/southerner-man/smithing",
     "canvas": "stock",
@@ -3605,6 +3654,13 @@
     "cm": 175,
     "source": "E-0354:southerner-woman/intimidation"
   },
+  "southerner-woman/intimidation-5": {
+    "base": "img/units/shared/southerner-woman/intimidation-5",
+    "canvas": "v3",
+    "cm": 162,
+    "drawnCm": 162.0,
+    "source": "E-0450:southerner-woman/intimidation-5"
+  },
   "southerner-woman/leadership-1": {
     "base": "img/units/southerner-woman/leadership",
     "canvas": "stock",
@@ -3623,6 +3679,13 @@
     "canvas": "stock",
     "cm": 164,
     "source": "E-0354:southerner-woman/lore"
+  },
+  "southerner-woman/lore-4": {
+    "base": "img/units/shared/southerner-woman/lore-4",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 168.0,
+    "source": "E-0450:southerner-woman/lore-4"
   },
   "southerner-woman/magic-1": {
     "base": "img/units/southerner-woman/fire-magic",
@@ -4174,6 +4237,13 @@
     "canvas": "stock",
     "cm": 162,
     "source": "E-0354:westerner-woman/lore"
+  },
+  "westerner-woman/lore-2": {
+    "base": "img/units/shared/westerner-woman/lore-2",
+    "canvas": "v3",
+    "cm": 165,
+    "drawnCm": 165.0,
+    "source": "E-0450:westerner-woman/lore-2"
   },
   "westerner-woman/magic-1": {
     "base": "img/units/westerner-woman/fire-magic",
