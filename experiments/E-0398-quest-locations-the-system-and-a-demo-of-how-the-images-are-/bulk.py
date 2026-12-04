@@ -85,7 +85,10 @@ def cut(t):
             if f.startswith('room-') and f.endswith('.png') and f not in report['rooms']:
                 im = Image.open(os.path.join(raw, f)).convert('RGBA'); al = np.asarray(im)[..., 3] / 255.0
                 k, al = (im, al) if al.min() < 0.08 else key(im)  # drawn on real transparency (D-1103 point 283) keeps its alpha; an older one keys the magenta
-                k.save(os.path.join(C, f))
+                destination = os.path.join(C, f)
+                if os.path.islink(destination):
+                    raise ValueError(f'Restore the E-0451 room archive before recutting {destination}')
+                k.save(destination)
                 a = al < 0.5; h = a.shape[0]
                 # the sky share, and how much of the walking band (the bottom quarter) keyed out: it must be ~0
                 report['rooms'][f] = {'sky_share': round(float(a.mean()), 3), 'ground_keyed': round(float(a[int(h * 0.78):].mean()), 3)}

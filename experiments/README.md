@@ -329,5 +329,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0448](E-0448-offline-merc-sprite-trial-with-codex-subscription-image-gene/) | Offline merc sprite trial with Codex subscription image generation | lab | done | Yes for drawing consistent characters. All three first-pass sheets failed the strict layout check, and idle or work animation was weak. Hold bulk production. | 2026-12-04 |
 | [E-0449](E-0449-relic-rework-audit-games-survey-and-a-proposal/) | relic rework: audit, games survey and a proposal | research | running |  | 2026-12-04 |
 | [E-0450](E-0450-shared-offline-merc-looks-by-race-gender-skill-and-primary-a/) | Shared offline merc looks by race gender skill and primary archetype | lab | running |  | 2026-12-04 |
-| [E-0451](E-0451-recover-art-workspace-capacity-while-preserving-game-images/) | Recover art workspace capacity while preserving game images | sim | planned |  | 2026-12-04 |
+| [E-0451](E-0451-recover-art-workspace-capacity-while-preserving-game-images/) | Recover art workspace capacity while preserving game images | lab | running |  | 2026-12-04 |
 <!-- index:end -->
