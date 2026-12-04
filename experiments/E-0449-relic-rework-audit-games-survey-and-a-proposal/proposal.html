@@ -7,11 +7,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Spectral+SC:wght@600;700&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE: a designer's proposal from the company's own quartermaster: plain, sure, game-flavoured, every number labelled.
-   IDEA: the page behaves like the game's Relic menu and a ledger page: parchment cards on a dark hall wall.
-   PICTURE: a real relic card drawn large, and the same card dropped on three mercs with their numbers moving.
+/* VOICE: the company quartermaster's proposal: plain, sure, game-flavoured, every number labelled as illustrative or real.
+   IDEA: the page behaves like the game's own Relic bench: parchment cards on a dark hall wall, currencies as tokens.
+   PICTURE: a relic card with its mods, stars against the relic's star, and a currency tray dropping onto it.
    COLOUR and TYPE: the game's parchment #f4e7c9, ink #2a1c08, gold #d1a33a, green #2f7d3e, red #b3261e; Spectral SC titles, Source Sans 3 body.
-   LAYOUT: a tab row (Proposal, The card, Giving it, Scope, What goes, Your call); each tab one screen of cards. */
+   LAYOUT: a tab row, one screen of cards a tab, questions with answer chips and a Copy line on the last tab. */
 :root{color-scheme:light dark;--wall:light-dark(#3b2a18,#1a120a);--paper:light-dark(#f4e7c9,#2c2114);--paper2:light-dark(#fff7e4,#3a2c1b);--ink:light-dark(#2a1c08,#f1e2c2);--soft:light-dark(#6b5536,#c9b48e);--gold:#d1a33a;--green:light-dark(#2f7d3e,#6cc480);--red:light-dark(#b3261e,#ff8a7a);--line:light-dark(rgba(42,28,8,.18),rgba(241,226,194,.18))}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -21,59 +21,48 @@ h1{font-size:clamp(32px,4.4vw,48px);color:#f6ead0}
 h2{font-size:28px;margin-bottom:10px}
 h3{font-size:20px;margin-bottom:6px}
 .head{padding:28px max(5vw,16px) 8px;color:#f1e2c2}
-.head p{max-width:70ch;margin:8px 0 0;color:#e6d3ad;font-size:17px}
+.head p{max-width:72ch;margin:8px 0 0;color:#e6d3ad;font-size:17px}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;padding:14px max(5vw,16px);position:sticky;top:0;z-index:5;background:var(--wall)}
-.tabs button{font:700 16px 'Source Sans 3',sans-serif;min-height:44px;padding:0 18px;border-radius:12px;border:2px solid rgba(241,226,194,.35);background:transparent;color:#f1e2c2;cursor:pointer}
+.tabs button{font:700 16px 'Source Sans 3',sans-serif;min-height:44px;padding:0 16px;border-radius:12px;border:2px solid rgba(241,226,194,.35);background:transparent;color:#f1e2c2;cursor:pointer}
 .tabs button[aria-selected=true]{background:#f4e7c9;color:#2a1c08;border-color:#f4e7c9}
-.tabs button:focus-visible,.chip:focus-visible,.merc:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .pane{display:none;padding:8px max(5vw,16px) 48px;max-width:1300px}
 .pane.on{display:block}
 .card{background:var(--paper);border-radius:16px;padding:20px 22px;box-shadow:0 10px 28px rgba(0,0,0,.35)}
-.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
-.lead{font-size:18px;max-width:75ch}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.lead{font-size:18px;max-width:75ch;margin:0 0 10px}
 .soft{color:var(--soft)}.small{font-size:14px}
-ul.tight{margin:6px 0 0;padding-left:20px}ul.tight li{margin:3px 0}
-.rec{display:inline-block;font-weight:800;font-size:14px;padding:2px 10px;border-radius:99px;background:var(--green);color:#fff;vertical-align:middle;margin-left:6px}
-.why{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
-/* the relic card */
-.relic{width:min(100%,380px);background:var(--paper2);border:3px solid var(--gold);border-radius:18px;padding:16px;box-shadow:0 8px 0 rgba(0,0,0,.18)}
-.relic .top{display:flex;gap:14px;align-items:center}
-.pic{width:84px;height:84px;flex:none;border-radius:14px;background:#3a2a18;display:grid;place-items:center}
-.relic .name{font-family:'Spectral SC',serif;font-size:23px;font-weight:700;line-height:1.05}
-.stars{color:var(--gold);font-size:20px;letter-spacing:2px}
-.for{font-size:15px;color:var(--soft)}
-.ln{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:9px 0;border-top:1px solid var(--line)}
-.ln b{font-size:19px}
-.ln .val{font-weight:800;font-size:22px;text-align:right;white-space:nowrap}
-.pips{display:flex;gap:3px;align-items:center}
-.pips i{width:20px;height:9px;border-radius:3px;background:var(--line)}
-.pips i.f{background:var(--gold)}
-.pips span{font-size:14px;color:var(--soft);margin-left:6px}
-.perfect{color:#fff;background:linear-gradient(90deg,#b07a10,#e6b53a);border-radius:8px;padding:0 8px;font-size:14px;font-weight:800}
-.fixed{font-size:15px;color:var(--soft);padding-top:8px;border-top:1px solid var(--line)}
-/* giving it */
-.mercs{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
-.merc{display:flex;gap:10px;align-items:center;min-height:64px;padding:8px 14px 8px 8px;border-radius:14px;border:3px solid transparent;background:var(--paper2);cursor:pointer;font:inherit;color:inherit;text-align:left}
-.merc[aria-pressed=true]{border-color:var(--green)}
-.face{width:48px;height:48px;border-radius:12px;background:#3a2a18;color:#f4e7c9;display:grid;place-items:center;font:700 22px 'Spectral SC',serif;flex:none}
-.merc small{display:block;color:var(--soft);font-size:14px}
-.prev{display:grid;gap:10px}
-.row{display:grid;grid-template-columns:minmax(0,1.4fr) auto auto auto;gap:4px 14px;align-items:baseline;padding:10px 14px;border-radius:12px;background:var(--paper2)}
-.row .what{font-weight:700}
-.row .n{font-size:22px;font-weight:800;text-align:right;white-space:nowrap}
-.up{color:var(--green)}.dim{opacity:.55}
-.arrow{color:var(--soft)}
-/* scope */
-.opt h3 .tag{font:800 14px 'Source Sans 3',sans-serif;color:var(--soft);display:block;margin-top:4px}
-.pro,.con{margin:6px 0 0;padding-left:20px}
-.pro li::marker{content:"+  ";color:var(--green);font-weight:800}
-.con li::marker{content:"−  ";color:var(--red);font-weight:800}
+ul.tight,ol.tight{margin:6px 0 0;padding-left:22px}.tight li{margin:4px 0}
+.you{display:inline-block;font:800 14px 'Source Sans 3',sans-serif;padding:2px 10px;border-radius:99px;background:#2a1c08;color:#f4e7c9;vertical-align:middle}
+.mine{display:inline-block;font:800 14px 'Source Sans 3',sans-serif;padding:2px 10px;border-radius:99px;background:var(--gold);color:#2a1c08;vertical-align:middle}
+.st{color:var(--gold);letter-spacing:1px;white-space:nowrap}
+.st .off{color:var(--line)}
 table{border-collapse:collapse;width:100%;font-size:16px}
-th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
 th{font-size:15px;color:var(--soft)}
-/* questions */
-.q{margin-bottom:16px}
-.q p{margin:4px 0 10px;max-width:75ch}
+td.num{text-align:right;white-space:nowrap}
+.fam{font-family:'Spectral SC',serif;font-weight:700;font-size:17px;background:var(--paper2)}
+.scope{font-size:13px;font-weight:800;padding:1px 8px;border-radius:99px;white-space:nowrap}
+.s-m{background:light-dark(#e3eef9,#1e3550)}.s-w{background:light-dark(#e3f1e2,#21402a)}.s-c{background:light-dark(#f6e3c4,#4a3414)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;background:var(--paper2);border-radius:12px;padding:12px}
+.steps li::before{content:counter(s);width:44px;height:44px;border-radius:50%;background:#2a1c08;color:#f4e7c9;display:grid;place-items:center;font:700 22px 'Spectral SC',serif}
+.relic{width:min(100%,400px);background:var(--paper2);border:3px solid var(--gold);border-radius:18px;padding:16px;box-shadow:0 8px 0 rgba(0,0,0,.18)}
+.relic .top{display:flex;gap:14px;align-items:center}
+.pic{width:80px;height:80px;flex:none;border-radius:14px;background:#3a2a18;display:grid;place-items:center}
+.relic .name{font-family:'Spectral SC',serif;font-size:23px;font-weight:700;line-height:1.05}
+.meta{display:flex;gap:14px;flex-wrap:wrap;font-size:15px;margin-top:4px}
+.mod{display:grid;grid-template-columns:1fr auto;gap:0 10px;padding:9px 0;border-top:1px solid var(--line);align-items:baseline}
+.mod b{font-size:18px}.mod .v{font-weight:800;font-size:21px;white-space:nowrap}
+.mod .sub{grid-column:1/-1;font-size:14px;color:var(--soft)}
+.slot{padding:9px 0;border-top:1px dashed var(--line);color:var(--soft);font-size:15px}
+.tray{display:flex;flex-wrap:wrap;gap:12px}
+.tok{display:flex;gap:10px;align-items:center;background:var(--paper2);border-radius:14px;padding:10px 14px 10px 10px;border:2px solid var(--line);flex:1 1 260px}
+.coin{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;flex:none;box-shadow:inset 0 -4px 0 rgba(0,0,0,.25)}
+.tok b{display:block}.tok small{color:var(--soft);font-size:14px}
+.drop{margin-top:14px;padding:14px;border-radius:12px;border:2px dashed var(--green);background:light-dark(#eef6ec,#1d3324)}
+.q{margin-bottom:18px}
+.q p{margin:2px 0 8px;max-width:78ch;color:var(--soft)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{font:700 16px 'Source Sans 3',sans-serif;min-height:44px;padding:6px 16px;border-radius:12px;border:2px solid var(--line);background:var(--paper2);color:var(--ink);cursor:pointer;text-align:left}
 .chip[aria-pressed=true]{border-color:var(--green);background:light-dark(#e3f1e2,#21402a)}
@@ -81,187 +70,140 @@ th{font-size:15px;color:var(--soft)}
 .out{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
 .out code{background:var(--paper2);padding:10px 14px;border-radius:10px;font-size:16px;flex:1 1 260px}
 .go{font:800 16px 'Source Sans 3',sans-serif;min-height:44px;padding:0 22px;border-radius:12px;border:0;background:var(--green);color:#fff;cursor:pointer}
-@media(max-width:600px){.row{grid-template-columns:1fr auto}.row .arrow,.row .was{display:none}table{font-size:14px}}
+@media(max-width:600px){table{font-size:14px}th,td{padding:6px}}
 </style>
 </head>
 <body>
 <header class="head">
-  <h1>Relics, reworked: random, but readable</h1>
-  <p>The proposal from E-0449: today's audit, three surveys of 60-odd games, and what I'd build. Your questions are on the last tab; pick your answers there and copy them back to me.</p>
+  <h1>Relics, round 3: Path of Exile mods</h1>
+  <p>Your design, with my fill-ins for the parts you left open. <span class="you">yours</span> marks your rules, <span class="mine">mine</span> my proposals. Numbers are illustrative until the paper sets them. Questions on the last tab: pick, Copy, paste back.</p>
 </header>
 <nav class="tabs" role="tablist" id="tabs"></nav>
 
-<section class="pane" id="p-proposal">
+<section class="pane" id="p-design">
   <div class="grid">
     <div class="card">
-      <h2>What's wrong today</h2>
+      <h2>The system <span class="you">yours</span></h2>
       <ul class="tight">
-        <li><b>14 random layers on one relic.</b> Type, subtype, 1-2 found qualities with stars, a Skill quality with its own star, rarity, Value stars, the holder's hidden wanted Type.</li>
-        <li><b>The work boost barely exists.</b> The Skill quality's star rolls from 1★ whatever the rarity (3★+ only 2.5% of the time) and hits the skill the merc works only 1 time in 19. A random relic adds about 0.2% work; the paper counts on 5 / 20 / 45%.</li>
-        <li><b>The screen can't say what it does.</b> "+0.2 Smithing, +0.9 STR, +3.5 Morale · ⚡6.6". ⚡ adds stars worth different things, so it mostly tracks rarity. Element and Style do nothing and nothing says so.</li>
+        <li><b>No fixed relics, ever.</b> Every effect is a rolled <b>mod</b>.</li>
+        <li><b>A relic has a base Value and a base star.</b> Star is power, rarity is how seldom a thing rolls: two different things, as everywhere in the game.</li>
+        <li><b>Value</b> is what it sells for and the prerequisite for rarer mods: the higher the Value, the more mods can roll (Path of Exile's item level). It comes from where it dropped.</li>
+        <li><b>The star</b> rolls as a merc's does. A high-star relic early is fine: its Value is low, so its mods are plain.</li>
+        <li><b>The relic's star soft-caps each mod's stars.</b></li>
+        <li><b>Each mod has its own rarity</b> (its weight, Common to Mythic), a Value gate, and a lowest star. A very strong mod: high Value only, a small weight, and only high stars, so only a high-star relic can hold it.</li>
+        <li><b>Currencies</b> work on relics (reroll, add a mod ...). A currency's star is the highest relic star it can be used on.</li>
+        <li><b>Currencies have rarities</b>, so common ones come early; not endgame-only, no spill drawback (your ruling, replacing D-0152 and D-0154 for relics).</li>
+        <li><b>The Reliquary loses its job</b> (you: "maybe just remove the job?"): what it does instead is its own tab.</li>
+        <li><b>The item menu is redesigned</b> so applying a currency is easy and gamified.</li>
       </ul>
     </div>
     <div class="card">
-      <h2>What the games teach</h2>
+      <h2>The open parts <span class="mine">mine</span></h2>
       <ul class="tight">
-        <li><b>Random which-item and how-big, never what-kind.</b> PoE uniques, Last Epoch, Darkest Dungeon trinkets, Hades: the effect is fixed, the size rolls.</li>
-        <li><b>Few, flat, big lines.</b> Diablo 4 cut items to 2-3 lines in Season 4: "dropped items are now simpler to evaluate".</li>
-        <li><b>Each number against its ceiling.</b> Last Epoch's one tier scale for every line; PoE2 players asked for "T6 of T13".</li>
-        <li><b>One jackpot label.</b> Diablo's Greater Affix and Primal, Last Epoch's Exalted.</li>
-        <li><b>The number in the unit the game already uses</b>, shown as before → after on the one who holds it. No surveyed game leads with a power sum.</li>
-        <li><b>Steer by where you hunt, not by a menu.</b> No chase game needs a pick-1-of-3.</li>
+        <li><b>Mods:</b> about 16 kinds in four families, each with a Value gate; the work and fight ones come per skill or class (Mods tab).</li>
+        <li><b>How many:</b> by the relic's star, at most 3 (Rolling tab).</li>
+        <li><b>Scope answers itself by Value:</b> merc mods are common, workplace mods mid, company mods rare.</li>
+        <li><b>The currencies:</b> your two (reroll all, add one), and two more to say yes or no to (Currencies tab).</li>
+        <li><b>The full mod pool</b> gets its own page once the system is settled (your call).</li>
+        <li><b>Readable, as before:</b> each mod one line in a number the game shows, its stars against the cap, the exact change on the merc picked. The wanted Type and ½, Element and Style, Value stars as a second row and ⚡ go.</li>
       </ul>
-    </div>
-    <div class="card">
-      <h2>The proposal <span class="rec">my pick</span></h2>
-      <ol class="tight">
-        <li><b>A relic is a named piece with 1-3 lines.</b> Its base ("Smith's Tongs") fixes which lines it can roll, so the name says who it is for.</li>
-        <li><b>Each line is in a number the game already shows</b>: Effectiveness at a skill's work (points, added like a toggle's), fight damage (%), HP, Morale a week. Each shows its tier, 1 to 5, as pips and its range.</li>
-        <li><b>Rarity is the number of lines; where you hunt sets the tier ceiling.</b> Top tiers drop only on Hard and Nightmare quests.</li>
-        <li><b>A line at its top roll is "Perfect"</b>, a gold label, the jackpot.</li>
-        <li><b>Giving it shows the change</b>: "Garlak at the Smithy: 12.6 → 13.6 WP a week".</li>
-        <li><b>The Reliquary is the workshop</b>: it raises a socketed relic's line a tier on a progress bar (tab).</li>
-        <li><b>The endgame chase</b>: Legendary relics hunted by name, each merc's god roll, Exalted lines (tab).</li>
-        <li><b>It stays on the merc</b> (scope tab): personal loot, like every chase game.</li>
-      </ol>
-      <p class="why small soft">Paper: the work line's tiers are sized so the relic a merc typically holds gives the 5 / 20 / 45% the balance already counts on at Lv 11 / 16 / 21. A Perfect roll is the chase above that.</p>
     </div>
   </div>
 </section>
 
-<section class="pane" id="p-card">
-  <div class="grid">
-    <div class="card" style="display:grid;place-items:center">
-      <div class="relic" aria-label="A sample relic card">
-        <div class="top">
-          <div class="pic"><svg width="58" height="58" viewBox="0 0 60 60" aria-hidden="true"><path d="M12 48 L30 22 L36 26 L18 52 Z" fill="#9aa3ad"/><path d="M48 48 L30 22 L24 26 L42 52 Z" fill="#7d8791"/><circle cx="30" cy="22" r="5" fill="#d1a33a"/><path d="M26 10 h8 v10 h-8z" fill="#6b4a2a"/></svg></div>
-          <div><div class="name">Ember-Forged Tongs</div><div class="stars">★★★★☆</div><div class="for">Metalwork · Tool · for a smith who fights</div></div>
-        </div>
-        <div id="lines"></div>
-        <div class="fixed">Every relic: <b>+4 Prestige</b> and <b>+4 Morale a week</b> (its stars)</div>
-      </div>
-    </div>
-    <div class="card">
-      <h2>How to read it</h2>
-      <ul class="tight">
-        <li><b>The name and its line</b> say who it is for. The base "Tongs" can roll only Smithing Effectiveness, Melee damage or HP. No hidden wanted Type.</li>
-        <li><b>Stars are its rarity:</b> 1-2★ one line, 3-4★ two, 5★ three.</li>
-        <li><b>"+18 Effectiveness" is points, not a multiplier:</b> it adds to the same pool as the building's tier steps, toggles and gold levels, for this merc's work (Lv 16: 120% → 138%). The paper already counts relics that way (Lv 21: 250% = 30 steps + 135 toggles + 45 relic + 40 gold). So +18 is about +8% output at Lv 16 and less later, and the preview shows the real output. A <b>fight line multiplies</b>: +20% Melee damage is ×1.2.</li>
-        <li><b>Each line:</b> the effect in plain words, its size, and its tier as pips with that tier's range. Five pips is the top tier; its top roll is <span class="perfect">Perfect</span>.</li>
-        <li><b>The fixed part</b> (Prestige and Morale from its stars) is one quiet line, the same on every relic.</li>
-        <li><b>Gone from the card:</b> ⚡ power, Value stars, Element, Style, ½.</li>
-      </ul>
-      <p class="small soft why">Sizes on this page are illustrative; the paper sets the tier ranges from the 5 / 20 / 45% anchors.</p>
-    </div>
-  </div>
-</section>
-
-<section class="pane" id="p-give">
+<section class="pane" id="p-mods">
   <div class="card">
-    <h2>Giving it: pick a merc, see exactly what moves</h2>
-    <p class="lead">The same Ember-Forged Tongs on three mercs. A line that doesn't apply is shown dimmed, with why (as Nightreign does), so a bad fit is visible, never secretly halved.</p>
-    <div class="mercs" id="mercs"></div>
-    <div class="prev" id="prev" aria-live="polite"></div>
-    <p class="small soft why">The merc screen keeps the relic as one line inside each number it moves ("Effectiveness 138% = steps 30 + toggles 70 + relic 18 + ..."), and the Relic menu sorts relics by what they'd give the picked merc, in WP and %.</p>
+    <h2>The mod pool <span class="mine">mine</span></h2>
+    <p class="lead"><b>A sketch only:</b> the full pool gets its own page after the system. A mod can roll once the relic's Value reaches its gate. Each mod has its own rarity (how seldom it rolls) and a lowest star: a very strong mod needs high Value, a relic of at least its lowest star, and luck. Sizes are at 1★ / 3★ / 5★.</p>
+    <div style="overflow-x:auto"><table>
+      <thead><tr><th>Mod</th><th>Lands on</th><th>Value needed</th><th class="num">1★ / 3★ / 5★</th><th>Rarity (weight)</th><th>Lowest star</th></tr></thead>
+      <tbody id="modrows"></tbody>
+    </table></div>
+    <p class="small soft" style="margin-top:10px">About 16 kinds; with the 17 work skills, 4 fighting classes and the elements, about 40 mods. A Value star is today's gold band (22 / 166 / 387 / 804 / 8792 gold). Effectiveness is points added like a toggle's (the paper's relic share, R17); a fight % multiplies.</p>
   </div>
 </section>
 
-<section class="pane" id="p-reliquary">
+<section class="pane" id="p-roll">
   <div class="grid">
     <div class="card">
-      <h2>The Reliquary becomes the workshop</h2>
-      <p class="lead">Today it rolls one random, worthless relic a week: with readable relics that is a junk feed. Instead its Artisan works on a relic you socket, a steady upgrade under the random ceiling (Diablo 4's masterworking, Hades' keepsakes, Last Epoch's crafting floor).</p>
+      <h2>Rolling a relic</h2>
+      <ol class="steps">
+        <li><div><b>Star</b> <span class="you">yours</span><br>as a merc's (the ticket's star). Sets how many mod slots and the cap on the mods' stars.</div></li>
+        <li><div><b>Value</b> <span class="you">yours</span><br>from where it dropped: the loot budget of that quest. Shown as Value stars and its sell price.</div></li>
+        <li><div><b>How many mods</b> <span class="mine">mine</span><br>1★ one · 2★ one or two · 3★ two · 4★ two or three · 5★ three. At most three, so a relic reads at a glance (Diablo 4 cut to 2-3 lines for that).</div></li>
+        <li><div><b>Which mods</b> <span class="you">yours</span><br>drawn from those the Value allows and whose lowest star the relic's star reaches, by each mod's rarity (its weight), no mod twice.</div></li>
+        <li><div><b>Each mod's star</b> <span class="you">yours</span><br>on the merc star curve, from the mod's lowest star up to the relic's star. "Soft": a star-raising currency lifts the cap later <span class="mine">mine</span>.</div></li>
+      </ol>
+    </div>
+    <div class="card" style="display:grid;place-items:center;align-content:start;gap:12px">
+      <div class="relic">
+        <div class="top">
+          <div class="pic"><svg width="56" height="56" viewBox="0 0 60 60" aria-hidden="true"><path d="M12 48 L30 22 L36 26 L18 52 Z" fill="#9aa3ad"/><path d="M48 48 L30 22 L24 26 L42 52 Z" fill="#7d8791"/><circle cx="30" cy="22" r="5" fill="#d1a33a"/><path d="M26 10 h8 v10 h-8z" fill="#6b4a2a"/></svg></div>
+          <div><div class="name">Soot-Black Tongs</div>
+            <div class="meta"><span>Star <span class="st">★★★★<span class="off">★</span></span></span><span>Value <span class="st">★★<span class="off">★★★</span></span> · sells 190</span></div></div>
+        </div>
+        <div id="cardmods"></div>
+        <div class="slot">Empty slot: a 4★ relic holds up to 3 mods</div>
+      </div>
+      <p class="small soft" style="max-width:400px">Each mod: what it does in plain words, its size, its stars against the relic's cap (dim stars are the room left), its scope tag. Picking a merc shows the exact change on that merc, as round 1.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pane" id="p-cur">
+  <div class="card">
+    <h2>Currencies <span class="mine">mine</span>, the idea <span class="you">yours</span></h2>
+    <p class="lead">Each currency has a star: it works on relics of that star or lower. Your two are the core; the other two are asks. Working names, ours, not Path of Exile's.</p>
+    <div class="tray" id="tray"></div>
+    <ul class="tight" style="margin-top:14px">
+      <li><b>Every currency acts broadly</b> (all mods, or a new one at random), never on one chosen mod: your D-0154 "no crafting bench" rule, so nothing locks a good mod and polishes the rest.</li>
+      <li><b>Where they come from:</b> quest loot, the ladder, events, and melting spare relics at the Reliquary. Their star follows where you hunt: commons early, high stars late. No spill drawback.</li>
+      <li><b>No Value-raising currency:</b> Value stays where it dropped (Path of Exile never raises item level), so the hunt keeps mattering.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="pane" id="p-rel">
+  <div class="grid">
+    <div class="card">
+      <h2>The Reliquary, no job <span class="mine">my pick</span></h2>
+      <ol class="tight">
+        <li><b>The bench.</b> Building it opens the relic menu: give relics, and drag a currency onto a relic with what it will do and the odds shown first.</li>
+        <li><b>Melting.</b> Drop a spare relic in: it becomes a currency of that relic's star, the kind at random (Tumbling Die more often than Gilded Thread). Every junk relic has a use beside selling; the shelf never clogs.</li>
+        <li><b>Better finds.</b> Its upgrades (tier steps, toggles, gold levels) raise the increased rarity of the relics and currencies your quests drop, so they come at higher stars, as the Inn's does for a recruit. Your "increase rarity of the place", with no weekly faucet.</li>
+      </ol>
+      <p class="small soft" style="margin-top:10px">No worker, so it never competes for hands; its toggles' goods still draw from the stock (Polishing Balm, Blessed Wash, Curio Cabinets).</p>
+      <h3 style="margin-top:16px">Other ways</h3>
       <ul class="tight">
-        <li><b>Socket one relic.</b> Its lowest line is worked on (click another line to switch).</li>
-        <li><b>Each staffed week fills the bar</b> by the Artisan's work × the Reliquary's Effectiveness; a full bar raises the line one tier, rolled inside the new tier's range.</li>
-        <li><b>Melt a spare relic</b> into it: a chunk of the bar by the spare's stars. Duplicates become fuel, never junk.</li>
-        <li><b>The Reliquary's tier caps it:</b> T1 raises to tier 2, T2 to 3, T3 to 4, T4 to 4. <b>Tier 5, Perfect and Exalted only drop.</b></li>
-        <li><b>Its toggles</b> speed the bar (Polishing Balm, Blessed Wash, Curio Cabinets, as today).</li>
+        <li><b>Bench and better finds, no melting:</b> spares only sell.</li>
+        <li><b>No building:</b> the bench opens from the start; nothing raises the relics' finds.</li>
       </ul>
     </div>
-    <div class="card" style="display:grid;align-content:start;gap:14px">
-      <h3>In the Reliquary</h3>
-      <div class="relic" style="width:100%">
-        <div class="top"><div class="pic"><svg width="58" height="58" viewBox="0 0 60 60" aria-hidden="true"><path d="M12 48 L30 22 L36 26 L18 52 Z" fill="#9aa3ad"/><path d="M48 48 L30 22 L24 26 L42 52 Z" fill="#7d8791"/><circle cx="30" cy="22" r="5" fill="#d1a33a"/></svg></div>
-          <div><div class="name">Ember-Forged Tongs</div><div class="for">Artisan: Myrra (Smithing 13)</div></div></div>
-        <div class="ln"><b>Smithing Effectiveness +18</b><div class="val" style="font-size:17px">tier 3 → 4</div>
-          <div style="grid-column:1/-1;height:16px;border-radius:8px;background:var(--line);overflow:hidden"><div style="width:62%;height:100%;background:var(--green)"></div></div>
-          <div class="small soft" style="grid-column:1/-1">62% · about 4 more weeks · melting a spare 3★ adds 25%</div></div>
-      </div>
-      <p class="small soft">Weeks and chunk sizes illustrative; the paper sets them from the relic supply it already counts.</p>
-    </div>
-  </div>
-</section>
-
-<section class="pane" id="p-chase">
-  <div class="grid">
     <div class="card">
-      <h2>What makes the endgame hunt</h2>
-      <ol class="tight">
-        <li><b>Legendary relics, hunted by name.</b> Fixed relics with a rule-changing line, each from one known source (a faction's Nightmare boss, a ladder rung, a rare event). A collection with a list of where each drops (PoE uniques, Grim Dawn's monster drops).</li>
-        <li><b>Each merc's god roll.</b> A merc wants its own pair: its job's Effectiveness line and its fighting class's line, on the base that rolls both, both high. With 30-odd mercs in many jobs and classes, the right base at top tiers for each is rare.</li>
-        <li><b>Exalted lines.</b> A tier 6 above the top, its own glow and sound, from Nightmare quests only (Last Epoch's Exalted, Diablo's Greater Affix).</li>
-        <li><b>The workshop</b> raises everything to tier 4 between drops, so a good find is never wasted.</li>
-      </ol>
-      <p class="small soft why">The paper counts only the typical relic (5 / 20 / 45%); Perfect, Exalted and Legendary lines are the upside a hunter earns, as the balance is for a competent player.</p>
-    </div>
-    <div class="card" style="display:grid;place-items:center">
-      <div class="relic" style="border-color:#e07b1a">
-        <div class="top"><div class="pic" style="background:#4a2410"><svg width="58" height="58" viewBox="0 0 60 60" aria-hidden="true"><path d="M30 8 L36 24 L52 24 L39 34 L44 50 L30 40 L16 50 L21 34 L8 24 L24 24 Z" fill="#e6b53a"/></svg></div>
-          <div><div class="name" style="color:#c55f0c">The Ashen Anvil</div><div class="stars">★★★★★</div><div class="for">Legendary · from one faction's Nightmare boss</div></div></div>
-        <div class="ln"><b>Smithing Effectiveness</b><div class="val">+40</div><div class="pips"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><span>fixed</span></div><div></div></div>
-        <div class="ln" style="grid-template-columns:1fr"><b style="font-size:17px">The Smithy uses 20% less input goods while its holder works there.</b></div>
-        <div class="fixed">Every relic: +5 Prestige and +5 Morale a week</div>
-      </div>
+      <h3>The bench</h3>
+      <div class="drop" style="margin-top:4px"><b>Tumbling Die ★★★★ on Soot-Black Tongs ★★★★</b><br>Rerolls both mods from the 14 its Value ★★ allows; stars up to ★★★★. Keeps star and Value.<br><span class="small soft">The chance of a Smithing mod is 24%, of any work mod 71%.</span></div>
+      <div class="drop" style="border-color:var(--gold);background:light-dark(#fbf1dc,#3a2c1b)"><b>Melt: Cracked Lantern ★★</b><br>becomes a 2★ currency: Tumbling Die 70% · Gilded Thread 30%</div>
+      <div class="drop" style="border-style:solid;border-color:var(--line);background:var(--paper2)"><b>The Reliquary's finds</b><br>Relics and currencies from quests: increased rarity +18% (tier steps 10, toggles 8)</div>
     </div>
   </div>
 </section>
 
-<section class="pane" id="p-scope">
-  <h2 style="color:#f6ead0">Where does the buff land?</h2>
-  <div class="grid" id="scopes"></div>
-  <div class="card" style="margin-top:18px">
-    <h3>The trade-off in one table</h3>
-    <div style="overflow-x:auto"><table>
-      <thead><tr><th>Scope</th><th>Clear?</th><th>Reassigning when mercs move</th><th>Fits chase loot?</th><th>Games</th></tr></thead>
-      <tbody>
-        <tr><td><b>Merc</b></td><td>Yes, if every line is the merc's own number</td><td>None: it moves with the merc</td><td>Yes: every surveyed chase game</td><td>PoE, Last Epoch, Diablo, Darkest Dungeon, Nightreign, XCOM</td></tr>
-        <tr><td><b>Workplace</b></td><td>Clearest: the building's number moves</td><td>None: it stays put</td><td>Weaker: loot for buildings, not heroes</td><td>Anno 1800, Factorio, Songs of Syx, CK3 court</td></tr>
-        <tr><td><b>Global</b></td><td>Clear, but small and unnoticed</td><td>None, and no decision either</td><td>No: never random chase loot</td><td>Stellaris relics, Against the Storm</td></tr>
-      </tbody>
-    </table></div>
-  </div>
-</section>
-
-<section class="pane" id="p-gone">
-  <div class="grid">
-    <div class="card"><h2>Cut</h2>
-      <ul class="tight">
-        <li><b>The holder's wanted Type and "½ effect".</b> No surveyed game secretly halves an item for a hidden preference.</li>
-        <li><b>Element and Style qualities</b>: they do nothing on the unit.</li>
-        <li><b>Value stars</b> as a second star row: a relic's price follows its stars and tiers.</li>
-        <li><b>⚡ power</b>: replaced by the exact change on the picked merc.</li>
-        <li><b>Attribute lines</b> (+0.5 STR a star): folded into work or damage lines.</li>
-      </ul></div>
-    <div class="card"><h2>Kept</h2>
-      <ul class="tight">
-        <li><b>Six Types and their subtypes</b>, now with a short line pool per base.</li>
-        <li><b>Random drops</b> from loot, the ladder and events: the chase.</li>
-        <li><b>The Reliquary</b>, as the workshop (its tab): its Artisan raises relic lines instead of crafting a weekly relic.</li>
-        <li><b>One relic a unit</b>, Prestige and Morale by its stars, the Museum, Armory and Colosseum reads.</li>
-        <li><b>Works from next week</b>, so swapping still costs a week.</li>
-      </ul></div>
-    <div class="card"><h2>Later, if wanted</h2>
-      <ul class="tight">
-        <li><b>A relic filter</b> on the shelf by line ("Smithing work"), the fix Nightreign shipped.</li>
-      </ul></div>
+<section class="pane" id="p-old">
+  <div class="card">
+    <h2>Earlier rounds</h2>
+    <ul class="tight">
+      <li><b>Audit (E-0449):</b> 14 random layers; a random relic adds about 0.2% work, against the paper's 5 / 20 / 45%; ⚡ sums unlike stars; Element and Style do nothing.</li>
+      <li><b>Round 1:</b> named bases with 1-3 lines, tiers as pips, a Perfect label, on the merc. Your "choice not great" ruled out pick-1-of-3.</li>
+      <li><b>Round 2:</b> the Reliquary as a workshop, Effectiveness points, fixed Legendary relics, Exalted lines. Your verdict: "thats even worse ... we dont want FIXED relics ever".</li>
+      <li><b>Kept from them:</b> a work mod is Effectiveness points (the paper's way), a fight mod multiplies; the exact change on the merc when you give it; the cut list.</li>
+    </ul>
   </div>
 </section>
 
 <section class="pane" id="p-ask">
   <div class="card">
     <h2>Your call</h2>
-    <p class="lead">Pick an answer for each, then Copy and paste the line back to me. My pick is first in each row.</p>
+    <p class="lead">Pick one each, then Copy and paste the line to me. My pick is first.</p>
     <div id="qs"></div>
     <div class="out"><code id="ans">Pick your answers above.</code><button class="go" id="copy" type="button">Copy</button></div>
   </div>
@@ -269,52 +211,41 @@ th{font-size:15px;color:var(--soft)}
 
 <script>
 {
-const tabs=[['proposal','Proposal'],['card','The card'],['give','Giving it'],['reliquary','The Reliquary'],['chase','Endgame chase'],['scope','Scope'],['gone','What goes'],['ask','Your call']];
+const tabs=[['design','Your design'],['mods','Mods'],['roll','Rolling'],['cur','Currencies'],['rel','The Reliquary'],['old','Earlier rounds'],['ask','Your call']];
 const T=document.getElementById('tabs');
 T.innerHTML=tabs.map(([id,l])=>`<button role="tab" id="t-${id}" aria-controls="p-${id}" type="button">${l}</button>`).join('');
-function show(id){if(!tabs.some(t=>t[0]===id))id='proposal';for(const [k] of tabs){document.getElementById('p-'+k).classList.toggle('on',k===id);document.getElementById('t-'+k).setAttribute('aria-selected',k===id)}}
+function show(id){if(!tabs.some(t=>t[0]===id))id='design';for(const [k] of tabs){document.getElementById('p-'+k).classList.toggle('on',k===id);document.getElementById('t-'+k).setAttribute('aria-selected',k===id)}}
 T.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const id=b.id.slice(2);history.replaceState(null,'','#'+id);show(id)});
 addEventListener('hashchange',()=>show(location.hash.slice(1)));
 show(location.hash.slice(1));
 
-const lines=[
-  {what:'Smithing Effectiveness',val:'+18',tier:3,range:'11-20',perfect:false},
-  {what:'Melee damage',val:'+20%',tier:5,range:'18-20%',perfect:true}];
-document.getElementById('lines').innerHTML=lines.map(l=>`<div class="ln"><b>${l.what}</b><div class="val">${l.val}</div><div class="pips">${[1,2,3,4,5].map(i=>`<i class="${i<=l.tier?'f':''}"></i>`).join('')}<span>tier ${l.tier} of 5 · ${l.range}</span></div><div style="text-align:right">${l.perfect?'<span class="perfect">Perfect</span>':''}</div></div>`).join('');
+const S={m:['s-m','Merc'],w:['s-w','Workplace'],c:['s-c','Company']};
+const mods=[
+  ['Work',[['Effectiveness at one work skill (Smithing, Cooking ... 17)','m',0,'+3 / +11 / +25','Common'],['Morale a week','m',0,'+1 / +3 / +5','Common'],['Prestige','c',0,'+1 / +3 / +5','Common'],['Effectiveness at every work skill','m',3,'+1 / +4 / +9','Rare']]],
+  ['Fight',[['Damage for one fighting class (Melee, Ranged, Magic, Spirit)','m',1,'+3% / +11% / +25%','Common'],['Max HP','m',1,'+4% / +12% / +25%','Common'],['Injury chance on quests','m',2,'−5% / −15% / −30%','Uncommon'],['Damage of one element','m',3,'+5% / +15% / +30%','Uncommon']]],
+  ['Growth',[['XP from work and quests','m',1,'+5% / +15% / +30%','Common'],['One quest check skill','m',2,'+1 / +2 / +4','Uncommon'],['One need draws fewer goods for the holder','m',2,'−10% / −25% / −50%','Uncommon']]],
+  ['Reach',[['Every worker in the holder\'s building: Effectiveness','w',3,'+1 / +4 / +8','Rare',3],['The holder\'s building uses fewer input goods','w',4,'−3% / −8% / −15%','Rare',3],['Every building\'s Prestige','c',4,'+2% / +5% / +10%','Epic',4],['Every merc: Morale a week','c',5,'+0.5 / +1 / +2','Mythic',4],['The whole squad: damage while the holder quests','c',5,'+2% / +5% / +10%','Epic',4]]]];
+document.getElementById('modrows').innerHTML=mods.map(([f,rows])=>`<tr><td class="fam" colspan="6">${f}</td></tr>`+rows.map(([n,s,v,z,w,mn=1])=>`<tr><td>${n}</td><td><span class="scope ${S[s][0]}">${S[s][1]}</span></td><td><span class="st">${v?'★'.repeat(v):'any'}</span></td><td class="num">${z}</td><td>${w}</td><td><span class="st">${mn>1?'★'.repeat(mn)+'+':'any'}</span></td></tr>`).join('')).join('');
 
-const mercs=[
-  {id:'g',name:'Garlak',job:'Smithy · Smithing 12 · Melee fighter',rows:[['Smithing Effectiveness','120%','138%','+18',1],['Garlak\'s output at the Smithy','12.6','13.6','WP a week, +8%',1],['Melee damage','15.0','18.0','+20%',1],['Prestige','','','+4',1],['Morale a week','','','+4',1]]},
-  {id:'a',name:'Awaz',job:'Kitchen · Cooking 11 · Mage',rows:[['Smithing Effectiveness','','','not her job',0],['Melee damage','','','she fights with magic',0],['Prestige','','','+4',1],['Morale a week','','','+4',1]]},
-  {id:'b',name:'Bruzzog',job:'Work Yard · Athletics 9 · Melee fighter',rows:[['Smithing Effectiveness','','','not his job',0],['Melee damage','7.0','8.4','+20%',1],['Prestige','','','+4',1],['Morale a week','','','+4',1]]}];
-const M=document.getElementById('mercs'),P=document.getElementById('prev');
-M.innerHTML=mercs.map(m=>`<button class="merc" type="button" data-id="${m.id}" aria-pressed="false"><span class="face">${m.name[0]}</span><span><b>${m.name}</b><small>${m.job}</small></span></button>`).join('');
-function pick(id){const m=mercs.find(x=>x.id===id);for(const b of M.querySelectorAll('.merc'))b.setAttribute('aria-pressed',b.dataset.id===id);
-  P.innerHTML=m.rows.map(([w,a,b,d,on])=>`<div class="row ${on?'':'dim'}"><span class="what">${w}</span><span class="was n">${a}</span><span class="arrow">${a?'→':''}</span><span class="n ${on?'up':''}">${b?b+' ':''}<small style="font-size:15px">${d}</small></span></div>`).join('')}
-M.addEventListener('click',e=>{const b=e.target.closest('.merc');if(b)pick(b.dataset.id)});
-pick('g');
+const cm=[['Smithing Effectiveness','+11',3,'m','work at the Smithy, the Arsenal'],['Melee damage','+6%',2,'m','this merc\'s Melee hits']];
+document.getElementById('cardmods').innerHTML=cm.map(([n,v,st,s,sub])=>`<div class="mod"><b>${n}</b><span class="v">${v}</span><span class="sub"><span class="st">${'★'.repeat(st)}<span class="off">${'★'.repeat(4-st)}</span></span> of the 4★ cap · <span class="scope ${S[s][0]}">${S[s][1]}</span> · ${sub}</span></div>`).join('');
 
-const scopes=[
-  {t:'A · On the merc',tag:'my pick: personal chase loot, lines in the merc\'s own numbers',pro:['Every chase-loot game puts it on the hero; mercs are grown, never replaced','Moves with the merc: no reassigning when it changes job','Work, fight and Morale lines can share one item'],con:['A work line only pays where that skill is worked: shown dimmed elsewhere','Fight lines matter only for the squad']},
-  {t:'B · In the workplace',tag:'a socket in each building, lines in the building\'s numbers',pro:['Clearest: the building\'s output moves, one number','Never reassigned when workers move','Fits the worker-per-building balance'],con:['Loot for buildings, not heroes: a weaker chase','Fights need a second item','You moved relics off buildings in D-1179 (point 711)']},
-  {t:'C · Split in two',tag:'a relic on the merc for fights and Morale, a fitting in the building for work',pro:['Each item has one scope, as Monster Train and Into the Breach do','Work boosts stay put, heroes still loot'],con:['Two systems, two shelves: against KISS','Twice the items to read']}];
-document.getElementById('scopes').innerHTML=scopes.map(s=>`<div class="card opt"><h3>${s.t}<span class="tag">${s.tag}</span></h3><ul class="pro">${s.pro.map(x=>`<li>${x}</li>`).join('')}</ul><ul class="con">${s.con.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+const cur=[['Tumbling Die','#7a5cc0','Yours (the chaos orb): rerolls every mod, same count, star and Value'],['Gilded Thread','#c8952b','Yours (the exalted orb): adds one random mod to a free slot'],['Whetstone','#5f7f8f','Ask: rerolls every mod\'s stars, under the cap'],['Star Ember','#c4462a','Ask: raises the relic one star (up to its own star): a higher cap, maybe a new slot']];
+document.getElementById('tray').innerHTML=cur.map(([n,c,t])=>`<div class="tok"><div class="coin" style="background:${c}"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="rgba(255,255,255,.85)"/></svg></div><div><b>${n} <span class="st">1★ to 5★</span></b><small>${t}</small></div></div>`).join('');
 
 const qs=[
-  {k:'1',q:'Where does the buff land?',o:[['A','On the merc','personal chase loot (my pick)'],['B','In the workplace','a socket per building'],['C','Split','merc for fights, building for work']]},
-  {k:'2',q:'A relic is a named base with 1-3 rolled lines; the base fixes which lines it can roll. OK?',o:[['A','Yes','name says who it\'s for'],['B','Any line on any base','more random, harder to read']]},
-  {k:'3',q:'Rarity = number of lines; where you hunt sets the top tier (tiers 4-5 drop only on Hard and Nightmare).',o:[['A','Yes',''],['B','No','tell me how']]},
-  {k:'4',q:'A line at its top roll is labelled Perfect (the jackpot).',o:[['A','Yes',''],['B','No','']]},
-  {k:'5',q:'Cut: the wanted Type and ½, Element and Style, Value stars, ⚡ power, Attribute lines.',o:[['A','Cut all',''],['B','Keep the wanted Type','but shown openly, not halved in secret'],['C','Other','tell me which']]},
-  {k:'6',q:'The Reliquary as the workshop: raises a socketed relic\'s line a tier on a progress bar, melted spares as fuel, capped at tier 4; no weekly crafted relic.',o:[['A','Yes','(my pick)'],['B','Workshop, and keep the weekly relic','more fuel'],['C','Keep it as today','']]},
-  {k:'7',q:'A work line is +N Effectiveness points, added like a toggle\'s (the paper\'s way); a fight line multiplies damage.',o:[['A','Yes','(my pick)'],['B','Work lines multiply output too','stronger late, the paper changes']]},
-  {k:'8',q:'Legendary relics: fixed, rule-changing, each from one known source.',o:[['A','Yes','(my pick)'],['B','Later','after the base system plays']]},
-  {k:'9',q:'Exalted lines: a tier 6 from Nightmare quests only.',o:[['A','Yes',''],['B','No','Perfect is the top']]}];
+  {k:'1',q:'How many mods a relic has',p:'By the relic\'s star: 1★ one, 2★ one or two, 3★ two, 4★ two or three, 5★ three.',o:[['A','By the star, max 3','(my pick)'],['B','By Value','more Value, more mods'],['C','Up to 6, as Path of Exile','harder to read']]},
+  {k:'2',q:'Scope by Value',p:'Merc mods common, workplace mods mid (Value 3-4), company mods rare (Value 4-5).',o:[['A','Yes','(my pick)'],['B','Merc mods only','']]},
+  {k:'3',q:'The Type (Metalwork, Clothing ...)',p:'Today each relic has a Type and subtype for its picture.',o:[['A','Picture only','one layer fewer (my pick)'],['B','Type leans the mods','Metalwork rolls more work and fight']]},
+  {k:'4',q:'What makes the star cap "soft"',p:'',o:[['A','Only a star-raising currency lifts it','(my pick)'],['B','A small chance to roll one star over','']]},
+  {k:'5',q:'The currencies',p:'Yours: Tumbling Die (reroll all) and Gilded Thread (add one).',o:[['A','Just the two','(my pick: simplest)'],['B','+ Whetstone','reroll every mod\'s stars'],['C','+ Star Ember','raise the rarity'],['D','All four','']]},
+  {k:'6',q:'The Reliquary',p:'The Reliquary tab.',o:[['A','No job: bench + melting + better finds','(my pick)'],['B','Bench + better finds, no melting',''],['C','No building','']]},
+  {k:'7',q:'The cut list',p:'The wanted Type and ½, Element and Style qualities, Value stars as a second row, ⚡ power, Attribute qualities.',o:[['A','Cut all',''],['B','Keep some','tell me which']]}];
 const pickd={};
-document.getElementById('qs').innerHTML=qs.map(q=>`<div class="q"><h3>${q.k}. ${q.q}</h3><div class="chips" data-k="${q.k}">${q.o.map(([v,l,s])=>`<button class="chip" type="button" data-v="${v}" aria-pressed="false">${v}. ${l}${s?`<small>${s}</small>`:''}</button>`).join('')}</div></div>`).join('');
+document.getElementById('qs').innerHTML=qs.map(q=>`<div class="q"><h3>${q.k}. ${q.q}</h3>${q.p?`<p>${q.p}</p>`:''}<div class="chips" data-k="${q.k}">${q.o.map(([v,l,s])=>`<button class="chip" type="button" data-v="${v}" aria-pressed="false">${v}. ${l}${s?`<small>${s}</small>`:''}</button>`).join('')}</div></div>`).join('');
 const A=document.getElementById('ans');
-document.getElementById('qs').addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;const g=c.parentElement;pickd[g.dataset.k]=c.dataset.v;for(const x of g.children)x.setAttribute('aria-pressed',x===c);
-  A.textContent='Relics: '+qs.map(q=>q.k+(pickd[q.k]||'?')).join(' ')});
-document.getElementById('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(A.textContent);document.getElementById('copy').textContent='Copied'}catch(e){document.getElementById('copy').textContent='Select the line and copy'}});
+document.getElementById('qs').addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;const g=c.parentElement;pickd[g.dataset.k]=c.dataset.v;for(const x of g.children)x.setAttribute('aria-pressed',x===c);A.textContent='Relics r3: '+qs.map(q=>q.k+(pickd[q.k]||'?')).join(' ')});
+document.getElementById('copy').addEventListener('click',async()=>{const b=document.getElementById('copy');try{await navigator.clipboard.writeText(A.textContent);b.textContent='Copied'}catch(e){b.textContent='Select the line and copy'}});
 }
 </script>
 </body>
