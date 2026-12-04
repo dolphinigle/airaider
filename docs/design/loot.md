@@ -31,7 +31,7 @@ Each row is one self-contained loot type (no gold row: gold is its own tier, D-1
 
 | Row | Rarities (what the cell gives) | Amount | Price x | Weight | Drops from (D-1099 point 7) |
 |---|---|---|---|---|---|
-| Goods | Common T1, Common+ T2, Uncommon T3, Uncommon+ T4 (point 16) | all the budget left, whole units of one good; ends | 0.8 | 1 | tier T once the source's level is in tier T - 1 (D-1100 point 21) |
+| Goods | cells at Common, Common+, Uncommon, Uncommon+ (point 16); the good is of the source level's tier (Lv 1-6 T1, 7-11 T2, 12-16 T3, 17+ T4), a tier lower when none fits the budget left (D-1103 point 1000) | all the budget left, whole units of one good; ends | 0.8 | 1 | the Uncommon and Uncommon+ cells once the source's level is in tier 2 and 3 (D-1100 point 21) |
 | Recruit ticket | its star + half a tier: 1★ Common+ to 5★ Legendary+ (point 22) | one ticket, value by star | 1.0 | 0.5 (point 38) | always |
 | Captive ticket | its star + a tier: 1★ Uncommon to 5★ Mythic | one ticket, value by star | 1.0 | 0.3 | the Prison stands |
 | Relic ticket (D-1178; was the Material ticket) | its star + a tier (point 24) | all the budget left is its value; ends | 1.0 | 0.2 | always (D-1178: from week 1) |

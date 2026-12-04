@@ -721,7 +721,7 @@ No building holds a relic (D-1179); since D-1103 point 711 the relic the unit ho
 - **Check:** `R1`.
 - **Status:** holds.
 
-**R84. A pull deals goods of tier T once the source's level is in tier T − 1:** T2 goods from Lv 1, T3 from Lv 7, T4 from Lv 12, read from the source's level (a quest's card, a request's, a box's source; the ladder's box at the company's median level). Replaces D-1099 point 7's "once the base's top building tier is T − 1" for goods.
+**R84. A pull deals goods of tier T once the source's level is in tier T − 1:** T2 goods from Lv 1, T3 from Lv 7, T4 from Lv 12, read from the source's level (a quest's card, a request's, a box's source; the ladder's box at the company's median level). Replaces D-1099 point 7's "once the base's top building tier is T − 1" for goods. **D-1103 point 1000:** the good itself is now the source level's tier (a tier lower when none fits the budget left), whatever cell drew it; the gate above still sets which cells can draw, so how often goods drop and their worth are unchanged.
 - Designer: "(2) no should wait." (D-1100 point 21, on tier-3 goods from loot at Lv 2).
 - **Reads:** every level (the loot model's unlocks, `lootUnlocks`; the engine's `loot/index.ts` `unlocked`, by `levelTier(opts.level)`).
 - **Check:** `R84` (the paper's goods tiers = the level's tier + 1).

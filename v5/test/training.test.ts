@@ -309,7 +309,7 @@ describe('D-0405: screens and saves', () => {
 
 describe('D-0405: the auto-player teaches', () => {
   it('staffs the Trainer slot, gives free places a lesson, stops a finished one, and the students learn', () => {
-    const { s: s0, student } = ground(2); // D-1179: the starters moved with the RNG stream (no room wants): seed 2 (seed 5's lesson no longer starts in 24 weeks); D-1080 re-dealt the skills: seed 5 again (seed 6's trainer no longer teaches in 24 weeks; D-0556 had moved it off 5)
+    const { s: s0, student } = ground(4); // D-1103 point 1000: a pull's goods at the source's tier moved the stream: seed 4 (seed 2 no longer teaches in 24 weeks); D-1179: the starters moved with the RNG stream (no room wants): seed 2 (seed 5's lesson no longer starts in 24 weeks); D-1080 re-dealt the skills: seed 5 again (seed 6's trainer no longer teaches in 24 weeks; D-0556 had moved it off 5)
     let s = s0;
     s.base.buildings[TRAINING]!.jobs[0]!.workers = [];
     s.quest.board = []; // D-1199: week 1's quest settled (none), as the base screen stood before the hold opened the week

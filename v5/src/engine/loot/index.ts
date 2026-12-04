@@ -64,13 +64,20 @@ const unitGold = (good: string): number => goodValue(good) * P.base.wpToGold;
 /** D-1124: a favour point's worth in gold (P.factions.favourWp at the peg, 5 gold). */
 const favourGold = (): number => P.factions.favourWp * P.base.wpToGold;
 const goodsOf = (tier: number): string[] => Object.values(GOODS).filter(g => g.tier === tier).map(g => g.name);
+/** D-1103 point 1000 (the designer: "quests should award goods relevant to theri tiers"): a pull's goods are its source level's tier
+ *  (levelTier: Lv 1-6 T1, 7-11 T2, 12-16 T3, 17+ T4), or the highest tier under it with a good the budget left buys; the drawn rarity no
+ *  longer picks the goods tier (the goods row's cells and its gate stay, so how often goods drop and what they are worth are unchanged). */
+function goodsAt(level: number, price: number, left: number): string[] {
+  for (let t = levelTier(level); t >= 1; t--) { const g = goodsOf(t).filter(x => unitGold(x) * price <= left); if (g.length) return g; }
+  return [];
+}
 
 /** The cost of an option against the budget left, or null when it does not fit: a fixed value x the row's price; a row that takes all, 0. */
-function fit(o: LootOption, price: number, left: number): number | null {
+function fit(o: LootOption, price: number, left: number, level: number): number | null {
   switch (o.thing) {
     case 'gold': case 'relic': case 'box': return left >= 1 ? 0 : null;
     case 'favour': return left >= favourGold() * price ? 0 : null;
-    case 'goods': return goodsOf(o.goodsTier).some(g => unitGold(g) * price <= left) ? 0 : null;
+    case 'goods': return goodsAt(level, price, left).length ? 0 : null;
     case 'recruit': case 'captive': { const c = unitTicketValue(o.star) * price; return c <= left ? c : null; }
     case 'item': {
       if (!o.budgetStar) { const c = itemValue(o.item) * price; return c <= left ? c : null; }
@@ -97,7 +104,7 @@ function make(s: GameState, row: LootRow, o: LootOption, tier: number, left: num
   switch (o.thing) {
     case 'gold': return { drop: null, took: 0, ends: true };
     case 'goods': {
-      const fits = goodsOf(o.goodsTier).filter(g => unitGold(g) * price <= left);
+      const fits = goodsAt(opts.level, price, left);
       const good = opts.goods?.length ? weighted(r, fits, g => (opts.goods!.includes(g) ? P.factions.leanWeight : 1)) : pick(r, fits); // D-1122: a faction's goods weigh 5
       const per = unitGold(good) * price, qty = Math.floor(left / per);
       return { drop: { kind: 'goods', good, qty, value: Math.round(qty * per), tier }, took: qty * per, ends: true };
@@ -148,7 +155,7 @@ export function loot(s: GameState, budget: number, opts: LootOpts): LootPull {
     for (; tier >= 0; tier--) {
       cands = rows.flatMap(row => {
         if (opts.inBox && row.row === 'box') return []; // D-1099 point 20: a box's contents can be gold; never a box inside a box
-        const xs = (row.cells[tier] ?? []).filter(o => unlocked(s, row, o, opts.level) && fit(o, row.price, left) != null);
+        const xs = (row.cells[tier] ?? []).filter(o => unlocked(s, row, o, opts.level) && fit(o, row.price, left, opts.level) != null);
         return xs.length ? [{ row, opts: xs }] : [];
       });
       // D-1100 point 28 (Claude's): a rarity whose only fitting thing is a lootbox rolls down too, so a box is never forced
