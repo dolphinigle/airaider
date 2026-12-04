@@ -642,3 +642,9 @@ The designer, verbatim, while the Market screen was redone: "also add todo, if w
 **Status:** final version (v6, the real game), for the release or after · **Reported:** 2026-12-04 (D-1103 point 981)
 
 The designer, verbatim, moving the top consumption raise out of T4: "make it a T5 unlockable (for when we do T5 later, which is a todo for release or after, pls add to the v6 todolist)". Today T5 is only each building's one T5 upgrade (+10% Effectiveness, D-1122) and a need building's Lavish servings (its goods raised to tier 4's portion, point 981), both behind the building's T5 blueprint from a faction's top favour step, and no faction yet gives a need building's blueprint. To design for v6: what T5 is as a tier (its levels, goods, needs, quests and prices on the balance table), which faction gives which T5 blueprint, the need buildings' blueprints included, and whether T5 has its own consumption raises.
+
+## FT-073 — Workplace and company relic mods
+
+**Status:** shelved · **Reported:** 2026-12-04 (D-1103 point 985, D-1236)
+
+The relic rework (D-1236) asked whether rare, high-Value (mod, star) entries could reach past their merc: a workplace mod ("every worker in the holder's building: +N Effectiveness", "the holder's building uses fewer input goods") or a company mod ("every merc: +N Morale a week", "every building's Prestige"). The designer, verbatim: "workplace/company mods shelved for now. lets just make merc mods only." The sketch with sizes and gates is on E-0449's page (round 3, the Mods tab, https://claude.ai/artifact/3pejfaxe19Bw3bVnDf8gok). To design if revived: which entries, their Value gates and rarities, and how the paper counts a mod that boosts other units.

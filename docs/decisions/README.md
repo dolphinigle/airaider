@@ -1090,5 +1090,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1233](D-1233-one-hold-melody-through-four-seasons-and-a-battle-cue-per-lo.md) | One hold melody through four seasons and a battle cue per location type | accepted | designer | 2026-12-04 |
 | [D-1234](D-1234-play-the-shared-soundtrack-in-v5-for-the-hold-and-watched-fi.md) | Play the shared soundtrack in v5 for the hold and watched fights | accepted | designer | 2026-12-04 |
 | [D-1235](D-1235-share-five-to-seven-offline-merc-looks-per-race-gender-and-t.md) | Share five to seven offline merc looks per race, gender and top skill | accepted | designer | 2026-12-04 |
-| [D-1236](D-1236-relics-roll-path-of-exile-mods-a-base-star-and-value-mods-wi.md) | Relics roll Path of Exile mods: a base star and Value, mods with their own rarity, two currencies; the Reliquary removed | accepted | designer | 2026-12-04 |
+| [D-1236](D-1236-relics-roll-path-of-exile-mods-a-base-star-and-value-mods-wi.md) | Relics roll Path of Exile mods: a base star and Value, mods with their own rarity, two currencies; the Reliquary loses its job | accepted | designer | 2026-12-04 |
 <!-- index:end -->

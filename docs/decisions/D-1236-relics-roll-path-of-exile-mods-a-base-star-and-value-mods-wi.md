@@ -1,6 +1,6 @@
 ---
 id: D-1236
-title: Relics roll Path of Exile mods: a base star and Value, mods with their own rarity, two currencies; the Reliquary removed
+title: Relics roll Path of Exile mods: a base star and Value, mods with their own rarity, two currencies; the Reliquary loses its job
 status: accepted
 date: 2026-12-04
 decided-by: designer
@@ -26,16 +26,20 @@ The designer's rulings (D-1103 point 985; the page https://claude.ai/artifact/3p
 - **The relic's rarity is its rarest mod's:** "relic rarity follows from the highest rarity of its mods". So a relic shows a star (power), a Value and a rarity word (its rarest mod).
 - **How many mods:** "mod count at most 3, the count is a roll based on star."
 - **The relic's star caps its entries' stars**, a soft cap: "just make it possible to still roll higher but the chance is like 1/100 ed or something."
+- **The count odds, no sure thing:** "i dislike the word always for (1). just make it more likely or something." Every star can roll one to three mods; a higher star makes more mods likelier.
+- **Merc mods only:** "workplace/company mods shelved for now. lets just make merc mods only." (FT-073)
+- **The cut list waits for the design's end:** "list later after we finishe design."
+- **Currencies drop from the loot table, the Prestige ladder and events:** "currency drop from loot table." / "and also from prestige and events sure."
 - **The Type is flavour only:** "type is flavor only yea."
 - **Two currencies**, each with a star, the highest relic star it can be used on: "we can now add "chaos orb" and "exalted orb" etc that works on relics (the currencies haev star, which affects the HIGHEST RARITy of relic it can be used on)" / "just two currinesi for now": one rerolls every mod, one adds a mod. They have rarities, so common ones come early: "rerolls are no longer endgame since they have rarities. you can get common ones early on. no longer spill drawback, since its just chaos orb and exalted orb now" (for relics this replaces D-0152's and D-0154's endgame gate, broad-only and spill rules).
 - **Spare relics sell or get rerolled:** "melting bad, i think spare relic just sell / reroll."
-- **The Reliquary is removed:** "remove reliquary", with no good effect for it found ("relic building effectiveness effect still no good suggestion"; the Inn's rarity raises only its own recruits, so a "better finds" Reliquary did not fit).
+- **The Reliquary stays as a staffless building:** first "remove reliquary" (no job, no good effect found: "relic building effectiveness effect still no good suggestion"; the Inn's rarity raises only its own recruits, so a "better finds" Reliquary did not fit), then "we still want reliquary building, just not hte job. take a look at wearheouse. just need to figure out what effectivenss does here." Like the Warehouse (D-0968: staffless, building it opens the Inventory, E = 1 + 10% a tier step): what its Effectiveness does is open.
 - **The item menu is redesigned and gamified** to apply currencies easily.
 
-Open: the mod pool (its own page once the system is settled: "we have to create an artifact for this but later after we finish the system"), the count odds by star, each mod's sizes, Value gates and rarity, whether workplace and company mods exist (scope by Value), the cut list (wanted Type and ½, Element and Style, ⚡, Attribute qualities), where the relic menu lives with no Reliquary, the currencies' sources and names, and the paper's relic share read from the new mods.
+Open: what the Reliquary's Effectiveness does; the mod pool (its own page once the system is settled: "we have to create an artifact for this but later after we finish the system"), the count odds by star, each mod's sizes, Value gates and rarity, the cut list (wanted Type and ½, Element and Style, ⚡, Attribute qualities), the currencies' names, and the paper's relic share read from the new mods.
 
 ## Consequences
 
-- relics.md is rewritten when it is built; the Reliquary (D-1179's building, D-1181's Artisan, D-1182's material and notices) goes, with its three toggles' goods (salve, holy water, luxury furniture) out of R10's places.
+- relics.md is rewritten when it is built; the Reliquary keeps its building and loses its Artisan (D-1181) and the weekly crafted relic, the material and the notices (D-1182).
 - The paper (R17, R72, R93) reads the relic's share from the typical relic's mods at the tier peaks, so engine and paper agree for the first time.
 - Rerolling is the endgame chase's lever; the currencies' drop rows enter the loot table.
