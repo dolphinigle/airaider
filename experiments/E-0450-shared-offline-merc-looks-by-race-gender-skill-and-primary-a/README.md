@@ -77,3 +77,11 @@ The catkin Seed archivist (Nature, look 2) is the first fresh set installed. All
 ## Full catalog run
 
 The first ten looks produced 20 native subscription images. Four complete sets passed and were installed. Six were held for motion, a cropped pose, or other visible defects. On December 4 at 18:49 Jakarta time the remaining 1,251 fresh looks were submitted to the resumable subscription queue. Up to three Sol workers draw the source art. Luna medium reviews the actual delivery frames. Run `python3 production.py` for installed counts, native sources drawn, remaining first attempts, active holds and free space. The service name is `airaider-e0450-production.service`.
+
+## Incremental publication
+
+A full-queue launch through `launch-production.sh` automatically starts an isolated publication monitor for that systemd invocation. A known full restart attaches a new monitor automatically. An explicit recovery cohort does not start one. Use `launch-production.sh --checkpoint --limit N` to opt an explicitly sized continuation into publication, or run `launch-checkpoint.sh` against the healthy full service already running.
+
+The monitor collects newly installed E-0450 rows and commits up to the current verified snapshot at 10 pending looks or 30 minutes, then flushes published rows when its named production invocation ends. Each checkpoint revalidates the canonical artwork, effects and spec against the approved render. It preserves all rows on `origin/main` and stops on unequal data for a shared look ID. It commits only `v6/tools/merc-looks/installed.json` in a private sparse detached worktree, runs the records index and check, and pushes an ordinary fast-forward. A concurrent advancing main is fetched and retried. The play clone can receive the checkpoint through its normal update and shared asset store.
+
+Run `python3 checkpoint.py --dry-run --check-worktree` to exercise verification and the sparse records check without pushing. Add `--verify LOOK_ID` to audit a row already on main. This left the initial four verified fresh rows untouched on main, with 21 canonical files per look. A fifth completed during the dry-run and was identified as pending. The checkout projected 58.9 MB of tracked files and maintained the 2 GiB safety reserve. The monitor appends operational output to `raw/draws/checkpoint.log`.

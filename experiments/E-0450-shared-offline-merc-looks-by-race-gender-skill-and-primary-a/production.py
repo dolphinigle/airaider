@@ -117,8 +117,11 @@ def run_look(key, workers):
             if any(work.glob('*.attempt')) or any((work / part).exists() for part in ('sheet.png', 'splash.png')):
                 return hold(key, work, 'prepare', 1, 'prepared inputs incomplete after drawing started', halt=True)
             phases.append(('prepare', [REPO / 'v5/node_modules/.bin/tsx', TOOLS / 'prepare.ts', key, work]))
+        operator = HERE / 'draw-pair.sh'
+        # Bash parses a pathname incrementally. Pass a complete snapshot so
+        # changes to the producer script cannot alter an in-flight draw.
         phases.extend([
-            ('draw', [HERE / 'draw-pair.sh', work]),
+            ('draw', ['bash', '-c', operator.read_text(), operator, work]),
             ('cut', [PYTHON, TOOLS / 'cut.py', work]),
             ('height-and-fx', [PYTHON, TOOLS / 'cut.py', work, '--vision']),
             ('review', [PYTHON, TOOLS / 'review.py', work]),

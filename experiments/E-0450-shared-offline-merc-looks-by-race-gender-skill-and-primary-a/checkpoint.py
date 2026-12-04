@@ -1,0 +1,312 @@
+"""Publish verified E-0450 registry additions from an isolated detached worktree."""
+import argparse
+from contextlib import contextmanager
+import fcntl
+import json
+import math
+import os
+import posixpath
+from pathlib import Path
+import re
+import signal
+import shutil
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
+from threading import Event
+from time import monotonic
+from urllib.parse import unquote
+
+
+HERE = Path(__file__).resolve().parent
+REPO = HERE.parents[1]
+TOOL_DIR = REPO / 'v6/tools/merc-looks'
+REGISTRY = 'v6/tools/merc-looks/installed.json'
+LOOKS = 'v6/tools/merc-looks/looks.json'
+RUN = (HERE / 'raw/draws').resolve()
+PRIVATE = Path.home() / 'airaider-data/e0450-checkpoints'
+REMOTE_REF = 'refs/airaider-checkpoint/e0450-origin-main'
+UNIT = 'airaider-e0450-production.service'
+STOP = Event()
+ENV = {key: value for key, value in os.environ.items()
+       if key not in {'GIT_DIR', 'GIT_WORK_TREE', 'GIT_INDEX_FILE', 'GIT_COMMON_DIR',
+                      'OPENAI_API_KEY', 'CODEX_API_KEY', 'OPENAI_BASE_URL'}}
+ENV['GIT_TERMINAL_PROMPT'] = '0'
+sys.path.insert(0, str(TOOL_DIR))
+from install import CANONICAL, completed_height_read, digest, validate
+
+
+def run(*args, cwd=REPO, check=True, input=None):
+    result = subprocess.run(args, cwd=cwd, env=ENV, text=True, capture_output=True, input=input, timeout=300)
+    if check and result.returncode:
+        raise RuntimeError(f'{args[0]} {args[1]} failed: {result.stderr.strip() or result.stdout.strip()}')
+    return result
+
+
+def git(*args, cwd=REPO):
+    return run('git', *args, cwd=cwd).stdout.strip()
+
+
+def read(path):
+    return json.loads(path.read_text())
+
+
+def row_data(value):
+    return json.dumps(value, sort_keys=True, separators=(',', ':'), allow_nan=False)
+
+
+def additions(local, remote):
+    overlap = set(local) & set(remote)
+    different = sorted(key for key in overlap if row_data(local[key]) != row_data(remote[key]))
+    if different:
+        raise ValueError('Local and origin/main disagree on existing registry keys: ' + ', '.join(different))
+    return {key: value for key, value in local.items() if key not in remote
+            and value.get('source', '').startswith('E-0450:')}
+
+
+def remote_tip():
+    git('fetch', '--no-tags', '--no-write-fetch-head', 'origin', f'refs/heads/main:{REMOTE_REF}')
+    return git('rev-parse', '--verify', f'{REMOTE_REF}^{{commit}}')
+
+
+def remote_registry(tip):
+    return json.loads(git('show', f'{tip}:{REGISTRY}'))
+
+
+def verified_assets(key, row, looks):
+    if not re.fullmatch(r'[a-z]+-(?:man|woman)/[a-z0-9-]+', key) or key not in looks or looks[key]['legacyKey']:
+        raise ValueError(f'{key}: expected a known fresh offline look on origin/main')
+    expected = {'source': f'E-0450:{key}', 'canvas': 'v3', 'base': f'img/units/shared/{key}'}
+    if any(row.get(name) != value for name, value in expected.items()):
+        raise ValueError(f'{key}: unexpected generated asset address or source')
+    directory = RUN / key
+    spec = read(directory / 'spec.json')
+    report = read(directory / 'report.json')
+    review = read(directory / 'review.json')
+    if read(directory / 'concept.json').get('id') != key:
+        raise ValueError(f'{key}: review provenance identifies a different look')
+    if not report['checks']['ok'] or not completed_height_read(report['read']):
+        raise ValueError(f'{key}: required native cut and Luna height checks did not pass')
+    if review.get('ok') is not True or review.get('model') != 'gpt-6-luna':
+        raise ValueError(f'{key}: no approved Luna visual review')
+    cm, drawn = row['cm'], row['drawnCm']
+    if (not isinstance(cm, (int, float)) or not isinstance(drawn, (int, float))
+        or not math.isfinite(cm) or not math.isfinite(drawn) or not 0 < drawn <= cm
+        or cm != spec['height_cm'] or cm != report['height_cm']
+        or drawn != report['canvas_fit']['drawn_cm']
+        or spec.get('_offlinePoseDelivery') != report.get('pose_delivery')):
+        raise ValueError(f'{key}: registry and approved spec, fitted height or pose delivery disagree')
+    prefix = CANONICAL / key
+    if not prefix.parent.resolve(strict=True).is_relative_to(CANONICAL.resolve(strict=True)):
+        raise ValueError(f'{key}: canonical asset directory points outside the shared store')
+    assets = [*validate(prefix), Path(str(prefix) + '.spec.json')]
+    for asset in assets:
+        if asset.is_symlink():
+            raise ValueError(f'{key}: expected a regular immutable canonical asset: {asset.name}')
+        suffix = asset.name[len(prefix.name):]
+        if asset.suffix == '.webp':
+            expected_digest = review['sha256'].get('u' + suffix)
+        else:
+            expected_digest = digest(directory / ('spec.json' if suffix == '.spec.json' else 'u.fx.json'))
+        if expected_digest != digest(asset):
+            raise ValueError(f'{key}: canonical {asset.name} differs from reviewed work')
+    return len(assets)
+
+
+def markdown_at(tip, paths):
+    # One cat-file process reads all Markdown so a sparse check can include real
+    # link targets without checking out any unrelated game assets.
+    requests = ''.join(f'{tip}:{path}\n' for path in paths).encode()
+    batch = subprocess.run(['git', 'cat-file', '--batch'], cwd=REPO, env=ENV, check=True,
+                           input=requests, capture_output=True, timeout=120).stdout
+    offset = 0
+    for path in paths:
+        end = batch.index(b'\n', offset)
+        _, kind, size = batch[offset:end].split()
+        if kind != b'blob':
+            raise ValueError(f'Tracked Markdown is not a blob: {path}')
+        start = end + 1
+        offset = start + int(size) + 1
+        yield path, batch[start:offset - 1].decode(errors='replace')
+
+
+def sparse_paths(tip):
+    # Record checks read all Markdown and test its repo-relative links. Include
+    # those real payloads plus the record system, never placeholder files.
+    listing = run('git', 'ls-tree', '-r', '-l', '-z', tip).stdout
+    inventory = {}
+    for row in listing.split('\0'):
+        if not row:
+            continue
+        info, path = row.split('\t', 1)
+        size = info.rsplit(None, 1)[-1]
+        inventory[path] = int(size) if size.isdigit() else 0
+    root_files = {REGISTRY, 'README.md', '.gitignore', 'tools/rec.mjs',
+                  'tools/githooks/pre-commit', 'v5/src/engine/params.ts'}
+    included = root_files | {path for path in inventory if path.startswith('docs/')}
+    markdown = sorted(path for path in inventory if path.endswith('.md')
+                      and not path.startswith(('docs/archive/', '.claude/worktrees/')))
+    included.update(markdown)
+    descendants = {}
+    for path in inventory:
+        folder = posixpath.dirname(path)
+        while folder:
+            choice = descendants.get(folder)
+            if choice is None or inventory[path] < inventory[choice]:
+                descendants[folder] = path
+            folder = posixpath.dirname(folder)
+    for source, text in markdown_at(tip, markdown):
+        text = re.sub(r'```[\s\S]*?```', '', text)
+        text = re.sub(r'`[^`\n]*`', '', text)
+        for target in re.findall(r'\]\(([^)\s]+)\)', text):
+            if re.match(r'^(?:[a-z]+:|#)', target):
+                continue
+            path = posixpath.normpath(posixpath.join(posixpath.dirname(source), unquote(target.split('#')[0])))
+            if path in inventory:
+                included.add(path)
+            elif path in descendants:
+                included.add(descendants[path])
+    selected = sorted(included & inventory.keys())
+    projected = sum(inventory[path] for path in selected)
+    if shutil.disk_usage(PRIVATE).free < 2 * 1024**3 + 2 * projected:
+        raise ValueError(f'Checkpoint would use the production disk reserve ({projected} tracked bytes)')
+    # Non-cone patterns match individual repository-root paths.
+    escaped = [re.sub(r'([\\!?*\[\]])', r'\\\1', path) for path in selected]
+    return ''.join('/' + path + '\n' for path in escaped), projected
+
+
+@contextmanager
+def isolated_worktree(tip):
+    paths, projected = sparse_paths(tip)
+    print(f'Checking records in isolated worktree ({projected} tracked bytes).', file=sys.stderr, flush=True)
+    with TemporaryDirectory(dir=PRIVATE, prefix='publish-') as temp:
+        worktree = Path(temp) / 'tree'
+        git('worktree', 'add', '--detach', '--no-checkout', str(worktree), tip)
+        try:
+            run('git', 'sparse-checkout', 'set', '--no-cone', '--stdin', cwd=worktree, input=paths)
+            git('read-tree', '-mu', 'HEAD', cwd=worktree)
+            if git('status', '--porcelain', cwd=worktree):
+                raise ValueError('The private detached worktree must start clean')
+            yield worktree
+        finally:
+            # Any modifications belong to this one-use detached worktree only.
+            git('worktree', 'remove', '--force', str(worktree))
+
+
+def validate_records(work):
+    run('node', 'tools/rec.mjs', 'links', cwd=work)
+    run('node', 'tools/rec.mjs', 'index', cwd=work)
+    run('node', 'tools/rec.mjs', 'check', cwd=work)
+
+
+def publish(snapshot, skip):
+    previous = None
+    for _ in range(4):
+        tip = remote_tip()
+        if previous is not None:
+            if tip == previous or run('git', 'merge-base', '--is-ancestor', previous, tip, check=False).returncode:
+                raise RuntimeError('Push rejected and origin/main did not advance linearly')
+        remote = remote_registry(tip)
+        new = {key: row for key, row in additions(snapshot, remote).items() if key not in skip}
+        if not new:
+            return tip, []
+        looks = json.loads(git('show', f'{tip}:{LOOKS}'))
+        for key, row in new.items():
+            verified_assets(key, row, looks)
+        with isolated_worktree(tip) as work:
+            (work / REGISTRY).write_text(json.dumps({**remote, **new}, indent=2, sort_keys=True) + '\n')
+            validate_records(work)
+            if git('diff', '--name-only', cwd=work).splitlines() != [REGISTRY]:
+                raise ValueError('Checkpoint would change files outside the installed look registry')
+            git('add', '--', REGISTRY, cwd=work)
+            if git('diff', '--cached', '--name-only', cwd=work).splitlines() != [REGISTRY]:
+                raise ValueError('Checkpoint index contains unexpected files')
+            git('commit', '-m', f'v5: publish {len(new)} verified E-0450 merc looks', cwd=work)
+            commit = git('rev-parse', 'HEAD', cwd=work)
+            if git('rev-parse', 'HEAD^', cwd=work) != tip:
+                raise ValueError('Checkpoint parent differs from the fetched origin/main tip')
+            pushed = run('git', 'push', 'origin', 'HEAD:refs/heads/main', cwd=work, check=False)
+            if pushed.returncode == 0:
+                print(json.dumps({'published': list(new), 'commit': commit, 'parent': tip}), flush=True)
+                return commit, list(new)
+            if not re.search(r'non-fast-forward|fetch first|stale info|cannot lock ref', pushed.stderr, re.I):
+                raise RuntimeError(f'Checkpoint push failed: {pushed.stderr.strip()}')
+            print('origin/main advanced. Revalidating the registry against its new tip.', flush=True)
+            previous = tip
+    raise RuntimeError('origin/main advanced through all four checkpoint attempts')
+
+
+def production_state():
+    status = run('systemctl', '--user', 'show', UNIT, '-p', 'ActiveState', '-p', 'InvocationID')
+    return dict(line.split('=', 1) for line in status.stdout.splitlines() if '=' in line)
+
+
+def watch(invocation, skip, period, interval, batch):
+    signal.signal(signal.SIGTERM, lambda *_: STOP.set())
+    signal.signal(signal.SIGINT, lambda *_: STOP.set())
+    cache = remote_registry(remote_tip())
+    last_flush = monotonic()
+    print(json.dumps({'watching': UNIT, 'invocation': invocation, 'skip': sorted(skip)}), flush=True)
+    while True:
+        state = production_state()
+        running = (state.get('ActiveState') in {'active', 'activating', 'deactivating'}
+                   and state.get('InvocationID') == invocation)
+        snapshot = read(REPO / REGISTRY)
+        waiting = set(additions(snapshot, cache)) - skip
+        finishing = STOP.is_set() or not running
+        elapsed = monotonic() - last_flush
+        if waiting and (len(waiting) >= batch or elapsed >= period or finishing):
+            tip, _ = publish(snapshot, skip)
+            cache = remote_registry(tip)
+            last_flush = monotonic()
+        if finishing:
+            print('E-0450 production invocation ended. Final checkpoint scan complete.', flush=True)
+            return
+        STOP.wait(interval)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument('--dry-run', action='store_true')
+    mode.add_argument('--watch', metavar='INVOCATION_ID')
+    parser.add_argument('--check-worktree', action='store_true', help='Exercise record checks with a clean detached tree in dry-run mode')
+    parser.add_argument('--verify', action='append', default=[], metavar='LOOK_ID',
+                        help='Validate these local published rows even if already present on origin/main')
+    parser.add_argument('--skip', action='append', default=[], metavar='LOOK_ID',
+                        help='Leave these known rows to the current coordinator checkpoint')
+    parser.add_argument('--batch', type=int, default=10)
+    parser.add_argument('--period', type=float, default=1800, help='Maximum seconds between pending checkpoints')
+    parser.add_argument('--interval', type=float, default=30, help='Seconds between local registry scans')
+    args = parser.parse_args()
+    if args.batch < 1 or args.period <= 0 or args.interval <= 0:
+        parser.error('Batch, period and interval must be positive.')
+    if args.check_worktree and not args.dry_run:
+        parser.error('--check-worktree is a dry-run option.')
+    if args.watch and not re.fullmatch(r'[0-9a-f]{32}', args.watch):
+        parser.error('Provide the systemd E-0450 production invocation ID.')
+    PRIVATE.mkdir(parents=True, exist_ok=True)
+    with (PRIVATE / 'watch.lock').open('a') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        if args.dry_run:
+            tip = remote_tip()
+            snap = read(REPO / REGISTRY)
+            remote = remote_registry(tip)
+            looks = json.loads(git('show', f'{tip}:{LOOKS}'))
+            pending = additions(snap, remote)
+            selected = dict.fromkeys([*pending, *args.verify])
+            checked = {key: {'files': verified_assets(key, snap[key], looks), 'on_main': key in remote}
+                       for key in selected}
+            if args.check_worktree:
+                with isolated_worktree(tip) as work:
+                    validate_records(work)
+                    if git('status', '--porcelain', cwd=work):
+                        raise ValueError('Index refresh found uncommitted changes on origin/main')
+            print(json.dumps({'mode': 'dry-run', 'worktree_checked': args.check_worktree, 'origin_main': tip, 'checked': checked,
+                              'pending': sorted(set(pending) - set(args.skip))}, indent=2))
+        else:
+            watch(args.watch, set(args.skip), args.period, args.interval, args.batch)
+
+
+if __name__ == '__main__':
+    main()
