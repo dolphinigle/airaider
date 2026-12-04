@@ -16,7 +16,7 @@ const base: ArtInput = {
 const seeds = Array.from({ length: 40 }, (_, i) => 1000 + i * 7919);
 
 describe('dealSuggestions', () => {
-  it('D-1103 point 1004: three written looks from the table rows of the merc\'s own fur, its body type first', () => {
+  it('D-1103 point 1008: three written looks from the table rows of the merc\'s own fur, its body type first', () => {
     const POOLS = JSON.parse(readFileSync(new URL('../../src/unitart/data/pools.json', import.meta.url), 'utf8')) as Record<string, { face: string; furry: string; body: string }[]>;
     const furOf = (t: string, face: string) => POOLS[t]!.find(x => x.face === face)!;
     for (const [race, fur, table, n0] of [['wolfkin', 'furry', 'wolfkin-man', 3], ['catfolk', 'ears', 'catkin-man', 2]] as const) {

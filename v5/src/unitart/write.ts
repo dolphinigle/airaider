@@ -140,7 +140,7 @@ export function renderWrite(m: ArtInput, d: Deal): { system: string; user: strin
     ? `the full line of what ${he} carries, built around ${his} game weapon "${weapon}": pick a suggestion when it fits that weapon, else write your own around it`
     : `the ${aiSkill(m.workSkills[0]!).toLowerCase()} tool ${he} carries, since ${he} has no weapon`;
   sug.push(`gear (${gw}):`, ...s.gear.map((x, i) => `  ${i + 1}. ${x.line}`));
-  // D-1103 point 1004: the art table's written looks for this race and fur, for the "body" and "face" fields
+  // D-1103 point 1008: the art table's written looks for this race and fur, for the "body" and "face" fields
   if (s.appearance?.length) sug.push(`appearance (adapt one for "body" and "face": keep its ${m.fur === 'furry' ? 'fur colours and markings' : m.fur === 'scales' ? 'scale colours' : 'skin colour'}, hair and eyes; give the build the dealt body type):`,
     ...s.appearance.map((x, i) => `  ${i + 1}. body: ${x.body} | face: ${x.face}`));
   const pz = poseIdeas(d, [...SLOTS, ...MOODS.map(x => `face-${x}`)]), idea = !!s.appearance?.length;
