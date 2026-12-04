@@ -2902,6 +2902,13 @@
     "cm": 173,
     "source": "E-0354:orc-woman/crafting"
   },
+  "orc-woman/crafting-2": {
+    "base": "img/units/shared/orc-woman/crafting-2",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 174.0,
+    "source": "E-0450:orc-woman/crafting-2"
+  },
   "orc-woman/doctor-1": {
     "base": "img/units/orc-woman/doctor",
     "canvas": "stock",
@@ -3027,6 +3034,13 @@
     "canvas": "stock",
     "cm": 177,
     "source": "E-0354:orc-woman/negotiation"
+  },
+  "orc-woman/negotiation-2": {
+    "base": "img/units/shared/orc-woman/negotiation-2",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 184.0,
+    "source": "E-0450:orc-woman/negotiation-2"
   },
   "orc-woman/ranged-1": {
     "base": "img/units/orc-woman/bow",
@@ -3803,6 +3817,13 @@
     "canvas": "stock",
     "cm": 183,
     "source": "E-0354:westerner-man/mining"
+  },
+  "westerner-man/mining-5": {
+    "base": "img/units/shared/westerner-man/mining-5",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 182.0,
+    "source": "E-0450:westerner-man/mining-5"
   },
   "westerner-man/nature-1": {
     "base": "img/units/westerner-man/nature",
