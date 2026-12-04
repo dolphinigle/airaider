@@ -206,6 +206,7 @@ Rules:
 - **Check the final pixels where a native control layer sits over rendered art.** In the dense hold the web input and bounds checks passed while the canvas covered the room labels; an explicit layer order restored them. (E-0440)
 - **Drawing a good's recipes side by side on one sheet, each panel naming its own input or animal, keeps every pair visibly distinct (36 of 36).** The designer asked for a picture per recipe (E-0441)
 - **Quest LOCATIONs with a sky opening need real alpha in the Codex image tool.** All five Orc Horde rooms checked after an opaque-mode draw had painted checkerboards. With the same authored prompt and transparency enabled, Braided Rivet Hut had 27.53% clear sky and a fully opaque walking floor. Check the cut over the game sky, including caves that open to daylight. (E-0439)
+- **One composer offers free battle candidates for all ten terrains with credit.** Four arrangements of the same CC0 score can be auditioned before committing to the hold melody. (E-0443)
 
 ## Doesn't work
 
