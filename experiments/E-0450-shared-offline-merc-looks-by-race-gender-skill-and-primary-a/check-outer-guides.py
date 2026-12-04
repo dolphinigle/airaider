@@ -59,6 +59,36 @@ def synthetic():
             'opaque_gear_and_nearby_fringe_preserved': True}
 
 
+def inset():
+    template, _ = cut.source_image(HERE / 't-v76-idle.png')
+    for edge, orient in (
+        ('top', lambda im: im), ('bottom', lambda im: im[::-1]),
+        ('left', lambda im: im.transpose(1, 0, 2)), ('right', lambda im: im.transpose(1, 0, 2)[::-1]),
+    ):
+        source = template.copy()
+        side = orient(source)
+        side[:12] = 0
+        side[2:6] = (15, 228, 236, 246)
+        side[1] = (34, 133, 145, 85)
+        side[6] = (34, 133, 145, 128)
+        side[6, 50:64] = (15, 220, 228, 168)
+        side[5:16, 211:221] = (30, 218, 231, 255)
+        cleaned, report = cut.clean_outer_guides(source)
+        assert report['inset_guide_pixels'][edge] > 0
+        assert not orient(cleaned)[1:7, 30:40, 3].any()
+        assert not orient(cleaned)[6, 50:64, 3].any()
+        assert np.array_equal(orient(cleaned)[5:16, 211:221], side[5:16, 211:221])
+        compare(source, cleaned)
+    # Cyan gear that does not run nearly the whole length is foreground.
+    close = template.copy()
+    close[-10:] = 0
+    close[-6:-2, 200:350] = (28, 214, 227, 255)
+    cleaned, report = cut.clean_outer_guides(close)
+    assert 'bottom' not in report['inset_guide_pixels']
+    assert np.array_equal(cleaned[-10:], close[-10:])
+    return {'all_four_inset_orientations': True, 'opaque_and_short_gear_preserved': True}
+
+
 def main():
     original = HERE / 'raw/draws/southerner-man/lore-2/sheet.png'
     source, _ = cut.source_image(original)
@@ -77,8 +107,9 @@ def main():
         original, _ = cut.source_image(prior / f'raw/{name}/sheet.png')
         cleaned, report = cut.clean_outer_guides(original)
         count = compare(original, cleaned)
+        assert not report['inset_guide_pixels']
         e0448[name] = {'removed': count, 'partial_fragment_pixels': report['thin_fragment_pixels']}
-    print(json.dumps({'lore': proof, 'e0448': e0448, 'synthetic': synthetic()}, indent=2))
+    print(json.dumps({'lore': proof, 'e0448': e0448, 'synthetic': synthetic(), 'inset': inset()}, indent=2))
 
 
 if __name__ == '__main__':

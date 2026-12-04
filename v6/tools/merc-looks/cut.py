@@ -137,6 +137,29 @@ def thin_outer_fragments(core, trace, opacity):
     return erase
 
 
+def thin_inset_guide(core, trace, opacity):
+    """A nearly full-width thin cyan rule just inside a clear outer edge."""
+    erase = np.zeros_like(core)
+    depths = np.flatnonzero(core[:9].mean(1) >= .96)
+    if not len(depths):
+        return erase
+    start, end = map(int, (depths[0], depths[-1]))
+    if not (1 <= start <= 3 and 1 <= len(depths) <= 4 and end - start + 1 == len(depths)):
+        return erase
+    if (np.mean(opacity[0] <= 20) < .95
+        or np.mean(opacity[:start] >= 160) > .02
+        or core[start:end + 1].all(0).mean() < .92
+        or core[end + 1:end + 3].mean() > .45):
+        return erase
+    erase[start:end + 1] = core[start:end + 1] & trace[start:end + 1]
+    erase[start - 1] = trace[start - 1] & (opacity[start - 1] < 160)
+    # The inboard antialias may be darker or more opaque at a divider join.
+    # Require core-cyan color for that single slightly more opaque row.
+    erase[end + 1] = trace[end + 1] & ((opacity[end + 1] < 160) |
+                                       (core[end + 1] & (opacity[end + 1] < 180)))
+    return erase
+
+
 def clean_outer_guides(im):
     cyan, line, _ = cut.masks(im)
     original = cut.border(cyan)
@@ -154,6 +177,7 @@ def clean_outer_guides(im):
     remove = np.zeros_like(cyan)
     marked = {}
     fragments = {}
+    inset = {}
     def oriented(arr):
         return (arr, arr[::-1], arr.T, arr.T[::-1])
 
@@ -189,7 +213,14 @@ def clean_outer_guides(im):
     for edge, core, trace, opacity, erased in zip(
         original, oriented(cyan), oriented(guide_trace), oriented(im[..., 3]), oriented(remove),
     ):
-        if edge in marked or original[edge] <= cut.BORDER_PCT:
+        if edge in marked:
+            continue
+        inset_here = thin_inset_guide(core, trace, opacity)
+        if inset_here.any():
+            erased |= inset_here
+            inset[edge] = int(inset_here.sum())
+            continue
+        if original[edge] <= cut.BORDER_PCT:
             continue
         fragments_here = thin_outer_fragments(core, trace, opacity)
         if fragments_here.any():
@@ -205,7 +236,8 @@ def clean_outer_guides(im):
     cleaned = im.copy()
     cleaned[..., 3][remove] = 0
     return cleaned, {'original_border_cyan_pct': original, 'candidate_edges_depth_px': marked,
-                     'thin_fragment_pixels': fragments, 'removed_pixels': int(remove.sum()), 'protected_pixels': int(protected.sum())}
+                     'thin_fragment_pixels': fragments, 'inset_guide_pixels': inset,
+                     'removed_pixels': int(remove.sum()), 'protected_pixels': int(protected.sum())}
 
 
 
@@ -214,7 +246,10 @@ def clean_outer_guides(im):
 LOWER_BODY = re.compile(
     r"\b(?:sit(?:s|ting)?|seated|kneel(?:s|ing)?|knelt|crouch(?:es|ed|ing)?|squat(?:s|ted|ting)?|"
     r"cross-legged|(?:down|drops|lands|kneels) on (?:one|both) knees?|"
-    r"lying (?:down|on)|lies (?:down|on))\b|^\s*on (?:one|both) knees?\b", re.IGNORECASE)
+    r"lying (?:down|on)|lies (?:down|on)|"
+    r"(?:deep|low) (?:brace|stance) with (?:bent knees|(?:both )?knees (?:deeply )?bent)|"
+    r"(?:stand(?:s|ing)?|brac(?:e[sd]?|ing)|settles?) low (?:over|on) (?:one|a single) heel)"
+    r"\b|^\s*on (?:one|both) knees?\b", re.IGNORECASE)
 
 
 def standing_roles(spec):
