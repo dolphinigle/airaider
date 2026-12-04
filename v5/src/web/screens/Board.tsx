@@ -12,23 +12,23 @@
 
 import { useCallback, useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode, type Ref, type RefObject } from 'react';
 import type { Choice, Difficulty, Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
-import { JOBS } from '../../engine/data';
+import { JOBS, typeLabel } from '../../engine/data';
 import { FACTION } from '../../engine/data/factions';
 import {
   foeText, makeFoes,
-  NEED_GLYPH, awayCost, checkPreview, checkStakeText, questDrops, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, matchups, maxHp, nextSquadStep, power, questGold,
+  NEED_GLYPH, awayCost, checkPreview, checkStakeText, questDrops, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, matchups, modShort, modText, traitWants, maxHp, nextSquadStep, power, questGold,
   attackOf, placeBonus, placeRule, shownSquad, hazardOf, targetingOpen, ticketShown, worldView, lockedPlaces, weeksLeft, P, type LockedPlace,
   BATTLE_ITEM, eliteLine, itemLabel, itemOptions, itemSlots, itemText, arsenalOpen, packOf, RARITY_COLOR, LOOT_RARITY, dropLabel, dropWords, type ItemOption,
   dealtStar, downCostText, downText, injuryLabel, injuryStarText, baseCell, questRoute, wonPlaces, atHome, HOME_LINE,
 } from '../../engine/index';
 import { answersWeird, broughtBy, factionOf, favourWords, weirdMerc, weirdNeeds, weirdText } from '../../engine/index'; // D-1124
 import { dueText, threatLine } from '../../engine/events'; // D-1127
-import { KIND_ICON, PROPS, byId, findChoice, foeTypeImg, pct, subtypeImg, typeImg } from '../look';
+import { KIND_ICON, MOD_ICON, TYPE_ICON, PROPS, byId, findChoice, foeTypeImg, pct, subtypeImg, typeImg } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { StarRow } from '../icons';
 import { Chip, Popover, PortraitCard, ScreenHead, Slot, num, tip } from '../kit';
 import { LibraryGuide } from './common';
-import { ModChips, Rest, TypeChips } from './parts';
+import { Rest } from './parts';
 import type { ScreenProps } from './props';
 import { useTrayDrag } from '../tray/drag';
 import './board.css';
@@ -43,14 +43,15 @@ const DIFF_NAME: Record<Difficulty, string> = { easy: 'Easy', medium: 'Medium', 
 /** D-0804, D-0828: a standing nightmare's clock and its one try, written on the card (not hover-only). */
 const weeksText = (s: GameState, q: Quest): string => { if (q.threat) return dueText(s, q); const n = weeksLeft(s, q) ?? 0; return n <= 1 ? 'last week' : `${n} weeks left`; }; // D-1143: a threat card counts as the paper does
 /** D-1146: where a card's quest is, in words (no hover-only facts): its number (the same on its map pin), the place, the way from the base. */
-function PlaceLine({ s, q, n, short }: { s: GameState; q: Quest; n: number; short?: boolean }) {
+/** `bare` (the poster at rest, D-1103 point 969): the title already names the place, so only the pin and the way there; the name in the tip. */
+function PlaceLine({ s, q, n, short, bare }: { s: GameState; q: Quest; n: number; short?: boolean; bare?: boolean }) {
   const r = questRoute(s, q);
   // D-1103 point 887: a raid on the fort is fought at home: no pin, no route; the card says so (the text board's map line)
   if (!r && atHome(q)) return <span className={`qb-where home${short ? ' short' : ''}`} data-testid="card-place" data-n={n} {...tip(['At home', HOME_LINE])}>
     <b className="qb-pinno" aria-hidden="true">🏠</b><span><b>The fort is attacked</b>{short ? null : <> · fought in the hold</>}</span></span>;
   if (!r) return null;
-  return <span className={`qb-where${short ? ' short' : ''}`} data-testid="card-place" data-n={n}>
-    <b className="qb-pinno" aria-label={`pin ${n}`}>{n}</b><span><b>{r.place.name}</b> · {r.where}</span></span>;
+  return <span className={`qb-where${short ? ' short' : ''}`} data-testid="card-place" data-n={n} {...(bare ? tip([r.place.name, r.where]) : {})}>
+    <b className="qb-pinno" aria-label={`pin ${n}`}>{n}</b><span>{bare ? r.where.replace(' of the base,', ',').replace(/^./, c => c.toUpperCase()) : <><b>{r.place.name}</b> · {r.where}</>}</span></span>;
 }
 /** D-0804: a place the War Room's upgrades open, while it is not on the board: the upgrade that opens it, written. */
 /** D-1150: `tiny` (beside the picked quest, where the board must fit the window) keeps the upgrade's name in a line; its full line shows
@@ -144,6 +145,35 @@ function Flags({ s, q }: { s: GameState; q: Quest }) {
     q.stands != null && !q.threat ? <Flag key="n" tone="dark" testid="stays" tipLines={['Stays on the board', `up to ${P.quest.nightmareWeeks} weeks: ${weeksText(s, q)}`, 'One try: a new one the week after a squad is sent, won or lost']}>{weeksText(s, q)} · one try</Flag> : null,
   ].filter(Boolean);
   return out.length ? <span className="qb-flags">{out}</span> : null;
+}
+
+/**
+ * D-1103 point 969 (the designer, 2026-12-04: "the new quest page should have the mods shown too? in particular what is weakness/resists
+ * are?"): the foes' element weakness, their resist and the battle mods as worded chips on the poster, never icon-only. Full (the picked
+ * poster): each with its rule in words and the squad's faces it helps (green ring) or hurts (red ring), from matchups.
+ */
+function FoeTraits({ s, q, sq, full }: { s: GameState; q: Quest; sq?: string[]; full?: boolean }) {
+  const T = (x: Quest['weak']): string => typeLabel(x);
+  const items: { key: string; tone: 'ok' | 'bad' | 'mod'; icon: ReactNode; lab?: string; name: string; short: string; rule: string; mod?: string }[] = [
+    ...(q.weak ? [{ key: `Weak to ${T(q.weak)}`, tone: 'ok' as const, icon: TYPE_ICON[q.weak], lab: 'Weak to', name: T(q.weak), short: `×${P.fight.typeWeak} damage`, rule: `${T(q.weak)} hits deal x${P.fight.typeWeak}` }] : []),
+    ...(q.resist ? [{ key: `Resists ${T(q.resist)}`, tone: 'bad' as const, icon: TYPE_ICON[q.resist], lab: 'Resists', name: T(q.resist), short: `×${P.fight.typeResist} damage`, rule: `${T(q.resist)} hits deal x${P.fight.typeResist}`, mod: 'Resist' }] : []),
+    ...q.mods.map(m => ({ key: m, tone: 'mod' as const, icon: MOD_ICON[m] ?? '❔', name: m, short: modShort(m), rule: modText(m, q), mod: m })),
+  ];
+  if (!items.length) return null;
+  const wants = traitWants(q), squad = full ? (sq ?? []).map(id => mercOf(s, id)).filter((m): m is Merc => !!m).map(m => ({ m, ch: matchups(fightMerc(s, m, m.hp), q) })) : [];
+  return <span className={`qb-foes${full ? ' full' : ''}`} data-testid="foe-traits">
+    {items.map(it => {
+      const who = squad.flatMap(({ m, ch }) => ch.filter(c => c.trait === it.key).map(c => ({ m, good: c.good, why: c.why })));
+      const want = wants.find(w => w.trait === it.key)?.wants;
+      return <span key={it.key} className={`qb-ftrait ${it.tone}`} data-testid={it.mod ? 'mod-chip' : 'foe-weak'} {...(it.mod ? { 'data-mod': it.mod } : {})}
+        {...tip([it.lab ? `${it.lab} ${it.name}` : it.name, it.rule, want && want !== it.rule ? want : null].filter((x): x is string => !!x), { named: true })}>
+        {it.lab && !full && <small className="qb-flab">{it.tone === 'ok' ? '▲' : '▼'} {it.lab}</small>}
+        <span className="qb-fname"><span className="qb-fic" aria-hidden="true">{it.icon}</span><b>{full && it.lab ? `${it.lab} ${it.name}` : it.name}</b>
+          {full && <span className="qb-frule">{it.short}</span>}</span>
+        {who.length > 0 && <span className="qb-fwho">{who.map(w => <span key={w.m.id} className={`qb-fface ${w.good ? 'ok' : 'bad'}`} {...tip([w.m.name, w.why])}><PortraitCard m={w.m} size="xs" name={false} level={false} /></span>)}</span>}
+      </span>;
+    })}
+  </span>;
 }
 
 /** The gold and the drops as pictures, and a faction's favour. */
@@ -245,7 +275,8 @@ function Poster({ s, q, n, picked, c, send, wide, brief, hot, mine, onOpen }: { 
       {fac && fd && <span className="qb-fac" data-testid="faction-foot" {...tip([broughtBy(fd), `free favour on a win: ${favourWords(fd)}`])}><b data-testid="faction-name">{fac.name}</b> · {broughtBy(fd).replace(/^brought by /i, 'brought by ')}</span>}
       <span className="qb-hook">{q.hook}</span>
       {q.threat && <span className="qb-elite">{threatLine(s, q)}</span>}
-      <span className="qb-chips"><TypeChips q={q} />{q.mods.length > 0 && <ModChips q={q} />}
+      <FoeTraits s={s} q={q} sq={sq} full />
+      <span className="qb-chips">
         {q.conds?.length ? <span className="qb-conds" data-testid="card-conds" {...tip([q.conds.join(', '), q.foeMult ? `foes ×${q.foeMult}` : null, q.rewardMult ? `rewards ×${q.rewardMult}` : null, q.goldMult ? `gold ×${q.goldMult}` : null].filter((x): x is string => !!x))}>{q.conds.join(', ')}</span> : null}</span>
     </span>
     <Route s={s} q={q} sq={sq} />
@@ -254,8 +285,9 @@ function Poster({ s, q, n, picked, c, send, wide, brief, hot, mine, onOpen }: { 
     {art}
     <span className="qb-text">
       <span className="qb-title">{q.title}</span>
-      <PlaceLine s={s} q={q} n={n} />
+      <PlaceLine s={s} q={q} n={n} bare />
       {fac && <span className="qb-fac" data-testid="faction-name"><b>{fac.name}</b></span>}
+      <FoeTraits s={s} q={q} />
     </span>
     <span className="qb-odds">
       <span data-testid="win" className={`qb-win ${v.tone}`}><Seal win={est.win} tipLines={[`Win ${pct(est.win)}`, who ? `with ${who}` : null,

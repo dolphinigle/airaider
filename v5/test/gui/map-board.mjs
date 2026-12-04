@@ -70,7 +70,7 @@ const sameSet = (a, b) => a.length === b.length && [...a].sort().join() === [...
   const { ctx, page } = await open(1366, 768);
   const n = await numbers(page), L = await layout(page);
   check(n.cards.length >= 3 && sameSet(n.cards, n.pins), `one pin a card, matched by number (cards ${n.cards.join(',')} · pins ${n.pins.join(',')})`);
-  check(n.words.every(w => /leagues|beside the base/.test(w) && /of the base|beside/.test(w)), `each card names its place, direction and distance (${n.words[0]})`);
+  check(n.words.every(w => /leagues|beside the base/.test(w) && /north|south|east|west|beside/i.test(w)), `each card names its direction and distance (${n.words[0]}; point 969: the title names the place)`);
   check(n.leaders === n.cards.length, `a leader line a card (${n.leaders})`);
   check(n.sideways <= 0, `no sideways scroll (${n.sideways})`);
   check(n.scroll <= 0, `1366x768: the board fits the window, no page scrolling (${n.scroll})`);

@@ -437,8 +437,8 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 .qb-art > .qb-ribbon { bottom: auto; top: 40px; }
 @media (min-width: 1101px) and (max-height: 900px) { .qb-world.list .qb-art > .qb-seats { padding: 2px 7px 2px 3px; } .qb-world.list .qb-mroute { margin: 6px 10px 0; } }
 @media (min-width: 1101px) and (max-height: 900px) {
-  .qb-world.list .qb-art { height: 84px; }
-  .qb-world.list .qb-seal { width: 52px; height: 52px; }
+  .qb-world.list .qb-art { height: 74px; }
+  .qb-world.list .qb-seal { width: 46px; height: 46px; }
   .qb-world.list .qb-seal-in b { font-size: 1rem; }
   .qb-world.list .qb-odds { margin-top: 4px; }
   .qb-world.list .qb-reward { margin: 4px 10px 6px; padding-top: 4px; }
@@ -447,3 +447,25 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 /* a check's stop reads apart from a fight's: the skill's picture on parchment, not a foe on dark */
 .qb-mstop.check .qb-mpic, .qb-stop.check .qb-spic { background: #fff7e4; border-color: #8a7250; }
 .qb-mstop.check.gate .qb-mpic, .qb-stop.check.gate .qb-spic { border-color: var(--bad); }
+
+/* D-1103 point 969: the foes' weakness, resist and battle mods as worded chips (never icon-only). At rest: a small tile each ("▲ Weak to"
+   over the element), side by side; picked: one line each, its bite in a few words and the squad's faces it helps (green) or hurts (red). */
+.qb-foes { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 2px; }
+.qb-ftrait { display: inline-flex; flex-direction: column; justify-content: center; padding: 1px 7px; border-radius: 8px; border: 1.5px solid #b9a27a;
+  background: #fff7e4; font: 700 var(--t-xs)/1.2 var(--body); color: #2a1c08; white-space: nowrap; min-width: 0; }
+.qb-ftrait.ok { border-color: #2f7d3e; background: #e4f2de; color: #1d4f27; }
+.qb-ftrait.bad { border-color: #b3261e; background: #f8e1dc; color: #7a1712; }
+.qb-flab { font: 800 10px/1.1 var(--body); text-transform: uppercase; letter-spacing: .03em; }
+.qb-fname { display: inline-flex; align-items: center; gap: 4px; }
+.qb-fic { font-size: 1.1em; line-height: 1; }
+.qb-foes.full { gap: 5px; margin-top: 4px; }
+.qb-foes.full .qb-ftrait { flex-direction: row; align-items: center; gap: 6px; padding: 2px 4px 2px 8px; white-space: normal; }
+.qb-foes.full .qb-fname { flex-wrap: wrap; column-gap: 5px; row-gap: 0; }
+.qb-foes.full .qb-fic { font-size: 1.25em; }
+.qb-frule { font: 600 var(--t-xs)/1.2 var(--body); opacity: .85; }
+.qb-fwho { display: flex; gap: 2px; flex: none; }
+.qb-fface { display: inline-flex; border-radius: 7px; padding: 1.5px; }
+.qb-fface.ok { background: #2f7d3e; }
+.qb-fface.bad { background: #b3261e; }
+.qb-fface .k-pc { --pcs: 24px; }
+@media (min-width: 1101px) and (max-height: 900px) { .qb-world.list .qb-foes { margin-top: 0; } }

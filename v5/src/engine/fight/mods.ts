@@ -28,6 +28,22 @@ export function modText(mod: string, q?: Card): string {
   }
 }
 
+/** D-1103 point 969: a counter mod's bite in a few words, for the picked poster's chip (modText the full line in its tip). */
+export function modShort(mod: string): string {
+  const C = P.fight.counter;
+  switch (mod) {
+    case 'Regenerating': return 'foes heal over time';
+    case 'Vampiric': return 'foes heal as they hit';
+    case 'Thorns': return `melee & ranged hits hurt the hitter`;
+    case 'Mirrored': return `magic & spirit hits hurt the caster`;
+    case 'Ethereal': return `melee & ranged deal ×${C.ethereal}`;
+    case 'Ambush': return 'the squad starts slow';
+    case 'Fire-touched': case 'Frost-touched': case 'Storm-touched': return `foes hit ×${C.touched}`;
+    case 'Iron-skinned': case 'Hex-skinned': case 'Radiant-skinned': return 'tough until a bomb';
+    default: return '';
+  }
+}
+
 /** R99: a card's counter mods as chips for both UIs, in card order: the mod (no star: R99) and its bite in words. */
 export interface ModChip { mod: string; text: string }
 export const modChips = (q: Pick<Quest, 'mods' | 'difficulty' | 'level'>): ModChip[] => q.mods.map(m => ({ mod: m, text: modText(m, q) }));

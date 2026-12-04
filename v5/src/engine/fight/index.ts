@@ -16,7 +16,7 @@ import { abilityCd, abilityOf, MERC_USER, partsOf, ruleOf } from './abilities';
 import { balancedMerc, dealLine, defaultFoeName, effectiveness } from './foes';
 export { balancedMerc, dealLine, defaultFoeName, effectiveness, fightSlots, foeAbility, foeParts, foeRule, foeText, starF, FOE_RULES } from './foes';
 export { last as edgeLast, state as edgeState } from './edge';
-export { modChips, modText, type ModChip } from './mods';
+export { modChips, modShort, modText, type ModChip } from './mods';
 
 import { runFight } from './sim';
 import { tieDamage } from '../relations';
