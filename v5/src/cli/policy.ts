@@ -34,7 +34,7 @@ import {
   thingPrice,
   rungsPaid, unitStar, unitWorth, RELIQUARY, relicHolders, relicMenuOpen, relicOf, relicPower, relicModFits, orbBlock, isOrb,
   PIT, bestBase, pensOpen,
-  FOOD_GOODS, isHalt, marketMult, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
+  FOOD_GOODS, isHalt, marketMult, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, rationUnlocked, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
   healFee, dealtStar, injuryFee, itemGold, innSeekOpen, INN_SEEK_NODE, PLACE_NODE, placeShut, manpowerLimit, manpowerTake, manpowerUsed, TORTURE,
   supported, xpBar, defianceOf, defianceSum, mastersAtWork, convertForecast, convertLesson, convertTrainer, manpowerOver,
@@ -355,7 +355,10 @@ const DRAWS = new WeakMap<GameState, Map<string, { need: string; draw: number }>
  * E-0353 (E-0351 points 2, 3): the items a basic need draws this week as the engine's baskets set them: the served items while its
  * building serves (needServing), else the tier-1 ration (a building built but dark draws only that, not its served items).
  */
-const drawnItems = (s: GameState, need: string): ReturnType<typeof needItems> => (needServing(s, need) ? servedItems(s, need) : needItems(need).filter(i => i.tier === 1));
+function drawnItems(s: GameState, need: string): ReturnType<typeof needItems> {
+  if (!rationUnlocked(s, need)) return [];
+  return needServing(s, need) ? servedItems(s, need) : needItems(need).filter(i => i.tier === 1);
+}
 function rationDraws(s: GameState): Map<string, { need: string; draw: number }> {
   return memo(DRAWS, s, () => {
     const out = new Map<string, { need: string; draw: number }>();
@@ -380,6 +383,7 @@ function rationDraws(s: GameState): Map<string, { need: string; draw: number }> 
     // E-0362 (D-0903): the thralls draw their dreads' tier-1 basics too (wood, water, vegetables, herbs, linen), each item its X
     // (D-0927); counted here, a player keeps the wood its thralls haul (wood ran out 13-14 weeks a game in E-0361)
     if (s.roster.thralls.length && HABITS.thrallRation) for (const need of DREADS) {
+      if (!rationUnlocked(s, need)) continue;
       const items = needItems(need).filter(i => i.tier === 1 && i.goods.length);
       for (const i of items) {
         const g = i.goods[0]!, cur = out.get(g) ?? { need, draw: 0 };
@@ -464,7 +468,7 @@ function rationMakers(s: GameState): Map<string, string> {
         for (const x of src.recipes[0] ?? []) add(x, need, depth + 1);
       }
     };
-    for (const need of BASIC_NEEDS) if (need !== 'Food' && HABITS.rationPush[need]) add(RATION_GOOD[need]!, need, 0);
+    for (const need of BASIC_NEEDS) if (need !== 'Food' && rationUnlocked(s, need) && HABITS.rationPush[need]) add(RATION_GOOD[need]!, need, 0);
     // a Drink ration maker that also makes other goods (the Work Yard: water and wood, which the builds and the Hygiene ration take)
     // wants a second hand: its first Job's slot copy, while it has one slot
     for (const b of Object.values(s.base.buildings)) {

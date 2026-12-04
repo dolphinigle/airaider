@@ -261,7 +261,7 @@ export const RELIC_SUBTYPES: Record<RelicType, readonly string[]> = { // D-1183 
 /** D-1103 points 531-542, 594 (D-1136): Quarters, the seventh need, what a merc keeps in its room (the Dormitory's): no ration, no unmet penalty. */
 export const NEEDS = ['Food', 'Drink', 'Hygiene', 'Clothing', 'Medicine', 'Entertainment', 'Quarters'] as const;
 export type Need = (typeof NEEDS)[number];
-/** D-0450, D-0451: the five basic needs, always on: every merc draws a weekly ration of each from the stock with no building, and keeps at least one good of each on (Entertainment is exempt). */
+/** D-0450, D-0451: the five basic needs: every merc keeps at least one good on for each active weekly ration (Entertainment is exempt). */
 export const BASIC_NEEDS = ['Food', 'Drink', 'Hygiene', 'Clothing', 'Medicine'] as const;
 /** D-0426, D-0449: the needs a merc leaves over (the same Hungry / Thirsty ladder). */
 export const LEAVE_NEEDS = ['Food', 'Drink'] as const;

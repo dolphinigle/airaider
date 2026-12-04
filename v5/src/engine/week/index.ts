@@ -18,7 +18,7 @@ import { needItems } from '../base/tree';
 import { unmetShown } from './unmet';
 export { unmetShown } from './unmet';
 import type { SkillName } from '../data/content';
-import { RATION_GOOD, madeAt, stockGroupOf, stockSummary, usedAt } from '../stock';
+import { RATION_GOOD, rationUnlocked, madeAt, stockGroupOf, stockSummary, usedAt } from '../stock';
 import { needFree } from '../events/read';
 import { difficultyChoices, needsMult, setDifficulty } from '../difficulty';
 import { calendarView, type CalendarView } from '../calendar';
@@ -525,7 +525,8 @@ export function needNotes(s: GameState, need: string, unmet: string[] = []): str
   const bname = NEED_BUILDING[need as keyof typeof NEED_BUILDING], b = s.base.buildings[bname];
   const serves = !!b && b.eff > 0; // D-0495: built and lit; staffed or not
   const out: string[] = [], g = RATION_GOOD[need];
-  if (g && !serves) {
+  if (!rationUnlocked(s, need)) out.push(`Weekly rations start when the ${bname} is built.`);
+  else if (g && !serves) {
     const have = s.stock[g] ?? 0;
     out.push(`RATION ONLY: each merc draws ${Math.round(rationDraw(g) * needsMult(s) * 1000) / 1000} ${g} a week (stock ${Math.round(have * 10) / 10}${have > 1e-9 ? '' : ': OUT, nothing drawn'}), no Morale until the ${bname} is built`);
   } else if (need === 'Entertainment' && !serves) out.push('no ration (Entertainment only through the Common Room; may be fully off)');
@@ -549,11 +550,11 @@ export function rationView(s: GameState, expected: WeekPreview | null = previewW
   // need has its row, Entertainment and Quarters too: its served goods once its building stands, else its tier-1 goods
   // (shown once its building stands or it is in stock or moving; red only once served, as point 758's unmet needs)
   return NEEDS.flatMap(need => {
-    const basic = (BASIC_NEEDS as readonly string[]).includes(need), served = basic || !!s.base.buildings[NEED_BUILDING[need]];
+    const basic = (BASIC_NEEDS as readonly string[]).includes(need), served = (basic && rationUnlocked(s, need)) || !!s.base.buildings[NEED_BUILDING[need]];
     const items = served ? rationItems(s, need) : needItems(need).filter(i => i.tier === 1);
     const goods = [...new Set(items.flatMap(i => i.goods))].filter(g => isConsumed(g) || !basic);
     const stock = goods.reduce((a, g) => a + (s.stock[g] ?? 0), 0), change = goods.reduce((a, g) => a + (net.get(g) ?? 0), 0);
-    if (!served && stock <= 1e-9 && Math.abs(change) <= 1e-9) return [];
+    if (!basic && !served && stock <= 1e-9 && Math.abs(change) <= 1e-9) return [];
     const weeks = lastsWeeks(stock, change), out = served && stock <= 1e-9;
     return [{ need, goods, stock, change, weeks, low: served && isLow(stock, weeks), out, note: null }];
   });

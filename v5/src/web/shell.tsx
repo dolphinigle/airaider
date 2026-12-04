@@ -210,7 +210,7 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, o
       <MoraleBlock s={s} live={live} mean={b.morale} levelCap={b.levelCap} capOf={b.levelCapOf} lv={lv} onMorale={onMorale} />
       <ManpowerBlock s={s} onManpower={onManpower} />
       {b.terror != null && <Chip icon="⛓" n={b.terror} tone="terror" tip={['Terror', "the thralls' mean"]} />}
-      <NowPlaying compact />
+      <NowPlaying location="bar" />
       <span className="tb-end">
         {aiBusy > 0 && ai.mode !== 'off' && <span className="sh-busy" {...tip(['AI writing', `${aiBusy} waiting`])}>✍<span className="ai-dots" /></span>}
         {week /* D-0700: the week's warning chips and End week (the designer: "the END WEEK should be at the TOP BAR") */}

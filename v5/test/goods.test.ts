@@ -96,7 +96,7 @@ describe('D-0894: a tile\'s unit work is the frame less its own recipe\'s inputs
 });
 
 describe('D-0903, D-1064: thralls draw their needs\' tier-1 basics', () => {
-  it('with no Thrall Mess, Discipline Yard or Captive Yard a thrall draws vegetables, water, wood, flax, herbs and rags as a ration, no Terror', () => {
+  it('with no Thrall Mess, Discipline Yard or Captive Yard a thrall draws vegetables, water, wood and flax, with Wellbeing held until the Captive Yard', () => {
     const s = newGame({ seed: 1 });
     const m = s.roster.mercs.pop()!;
     m.thrall = true;
@@ -105,7 +105,7 @@ describe('D-0903, D-1064: thralls draw their needs\' tier-1 basics', () => {
     s.stock = { water: 10, vegetables: 10, herbs: 10, rags: 10, wood: 10, flax: 10 }; // D-1136: Wellbeing's T1 is herbs and rags
     consumeNeeds(s, []);
     const lines = (s.base.flowLines ?? []).filter(l => l.how.includes('thrall'));
-    expect(new Set(lines.map(l => l.good))).toEqual(new Set(['water', 'vegetables', 'herbs', 'rags', 'wood', 'flax']));
+    expect(new Set(lines.map(l => l.good))).toEqual(new Set(['water', 'vegetables', 'wood', 'flax']));
     expect(lines.every(l => l.who === 'Ration')).toBe(true);
     expect(m.needs).toEqual({});
   });

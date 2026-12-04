@@ -61,14 +61,15 @@ describe('D-0452: the starting stock', () => {
 });
 
 describe('D-0449, D-0451: rations with no building, no Morale before it', () => {
-  it('with no need building each merc draws its tier-1 X of every basic ration good; nothing scores Morale; Food\'s zero penalty stays', () => {
+  it('with no need building each merc draws its tier-1 X of the opening rations; nothing scores Morale; Food\'s zero penalty stays', () => {
     const s = newGame({ seed: 2 }), ev: GameEvent[] = [];
+    s.stock.herbs = s.stock.linen = 10;
     const before = { ...s.stock }, n = s.roster.mercs.length, fed = noFed();
     s.base.flows = {};
     consumeNeeds(s, ev, fed);
     for (const need of BASIC_NEEDS) {
       const g = RATION_GOOD[need]!, eats = n; // D-1212: no trait changes a draw (Fat and Skinny are gone)
-      expect(before[g]! - s.stock[g]!).toBeCloseTo((before[g] ?? 0) > 0 ? eats * rationDraw(g) : 0, 6); // D-0791, D-0927: a tier-1 good's X at its value
+      expect(before[g]! - s.stock[g]!).toBeCloseTo(need === 'Medicine' || need === 'Clothing' ? 0 : eats * rationDraw(g), 6); // D-0791, D-0927: a tier-1 good's X at its value
     }
     expect(s.roster.mercs.every(m => Object.keys(m.needs).filter(k => k !== 'Quarters').length === 0)).toBe(true); // a ration gives no Morale (D-0449 item 3); D-1136: the starting Dormitory serves Quarters (0 with no hides)
     expect(s.roster.mercs.every(m => fed.Food[m.id] === 1 && fed.Drink[m.id] === 1)).toBe(true); // but the mercs are fed and watered
@@ -76,6 +77,20 @@ describe('D-0449, D-0451: rations with no building, no Morale before it', () => 
     const m = s.roster.mercs[0]!, traits = traitMoraleOf(m);
     expect(m.morale).toBeCloseTo(traits - unmetPenaltyOf('Clothing', m.level), 6); // D-1103 point 497: a ration drawn meets Food too (no Morale, no penalty); D-1046: no linen, Clothing unmet
     expect(m.unmet).toEqual(['Clothing']); // D-0546 rule 2 for every need (point 497): a ration drawn meets Food, Drink and Hygiene; Clothing has no linen (D-1046)
+  });
+  it.each(['Laundry', 'Infirmary', 'Captive Yard'])('only %s starts its own weekly ration', room => {
+    const s = newGame({ seed: 2 });
+    const thrall = s.roster.mercs.pop()!;
+    thrall.thrall = true;
+    s.roster.thralls.push(thrall);
+    Object.assign(s.stock, { herbs: 100, linen: 100, rags: 100 });
+    consumeNeeds(s, []);
+    expect([s.stock.herbs, s.stock.linen, s.stock.rags]).toEqual([100, 100, 100]);
+    s.base.buildings[room] = makeBuilding(room);
+    consumeNeeds(s, []);
+    expect(s.stock.herbs! < 100).toBe(room === 'Infirmary' || room === 'Captive Yard');
+    expect(s.stock.linen! < 100).toBe(room === 'Laundry');
+    expect(s.stock.rags! < 100).toBe(room === 'Captive Yard');
   });
   it('a need with none of its goods in stock draws nothing and leaves the merc short; no stock goes negative', () => {
     const s = newGame({ seed: 2 }), fed = noFed();
@@ -127,12 +142,12 @@ describe('D-0449, D-0451: rations with no building, no Morale before it', () => 
     m.thrall = true; s.roster.thralls.push(m);
     for (const g of Object.values(RATION_GOOD)) s.stock[g] = 100;
     const before = { ...s.stock }, q = 1; // D-0927: each dread item its own X, whatever sits beside it (wood no longer halves for water)
-    const thrall: Record<string, number> = { water: q, vegetables: q, herbs: q, linen: 0, wood: q }; // D-1136: Wellbeing's T1 is herbs and rags (DEFAULT), no linen
+    const thrall: Record<string, number> = { water: q, vegetables: q, herbs: 0, linen: 0, wood: q }; // D-1136: Wellbeing's T1 is herbs and rags (DEFAULT), no linen
     consumeNeeds(s, []);
     for (const need of BASIC_NEEDS.filter(n => n !== 'Food')) {
       const g = RATION_GOOD[need]!;
       const dread = ({ water: 'ThrallFood', vegetables: 'ThrallFood', wood: 'Discipline', herbs: 'Wellbeing', linen: 'Wellbeing' } as Record<string, string>)[g]!;
-      expect(before[g]! - s.stock[g]!, g).toBeCloseTo(s.roster.mercs.length * rationDraw(g) + thrall[g]! * rationDraw(g, dread), 6); // a thrall's ration its tier-1 dread item (E-0378)
+      expect(before[g]! - s.stock[g]!, g).toBeCloseTo((need === 'Medicine' || need === 'Clothing' ? 0 : s.roster.mercs.length * rationDraw(g)) + thrall[g]! * rationDraw(g, dread), 6); // a thrall's ration its tier-1 dread item (E-0378)
     }
     expect(m.needs).toEqual({});
   });
@@ -314,7 +329,7 @@ describe('D-0451, D-0452: the stock view (the resource panel, the Stock screens,
     expect(row).toMatchObject({ goods: ['herbs'], stock: 3, out: false, note: null });
     delete s.stock.herbs; // herbs out: the row is out (D-1047: no herbs-heal mechanic)
     row = rationView(s, null).find(r => r.need === 'Medicine')!;
-    expect(row).toMatchObject({ goods: ['herbs'], stock: 0, low: true, out: true, note: null });
+    expect(row).toMatchObject({ goods: ['herbs'], stock: 0, low: false, out: false, note: null });
   });
 });
 

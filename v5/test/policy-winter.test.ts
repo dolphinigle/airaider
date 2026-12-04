@@ -101,6 +101,7 @@ describe('W1 review: a maker held back by the leave makers\' gold does not hold 
   for (const seed of [8, 2]) {
     it(`seed ${seed}: with the Hunter's Lodge researched and the leave makers' gold not spare, the herbs are bought and the Lodge waits`, () => {
       let s = newGame({ seed });
+      s.base.buildings.Infirmary = makeBuilding('Infirmary');
       s.screen = { name: 'base' }; s.base.research.push("Hunter's Lodge"); s.stock.wood = 10; s.stock.herbs = 0; s.gold = 2 * P.base.cost.half![0]![1] - 2; // the Farm's and the water yield's gold and the herbs' (E-0376: priced from the table); D-1165: at the half-tier T1 price, 4 under the old 2 x price + 2, so the leave makers' gold stays not spare whatever the T1 price
       s.base.buildings.Market = makeBuilding('Market'); // D-1138: herbs (T1 Food and Drink) come with the Market; was a herbs ware at 2 gold
       s.gold += stallCost(s, 'herbs', stallLot(s)) - 2; // the herbs lot's real price in place of the old ware's 2
@@ -148,8 +149,8 @@ describe('D-0458 review, D-0546: the Hygiene and Clothing rations are bought, bu
     }
     return false;
   };
-  it('no Laundry: linen out leaves Clothing unmet, −1 Morale a merc (D-0546), so the stall\'s linen is bought', () => {
-    expect(buysLinen(false)).toBe(true);
+  it('linen has no weekly ration to buy before the Laundry', () => {
+    expect(buysLinen(false)).toBe(false);
   });
   it('the Laundry built: linen out costs Clothing Morale, so the stall\'s linen is bought', () => {
     expect(buysLinen(true)).toBe(true);

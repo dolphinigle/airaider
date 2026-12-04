@@ -8,6 +8,7 @@
 .qp-top { position: absolute; left: 0; right: 0; top: 0; display: flex; align-items: center; gap: var(--s3); flex-wrap: wrap; padding: 8px 14px;
   background: linear-gradient(rgba(14,11,8,.88), rgba(14,11,8,.62) 75%, rgba(14,11,8,0)); }
 .qp-title { display: grid; min-width: 0; max-width: 26vw; }
+.qp-track { color: var(--dark-ink); font-size: var(--t-sm); overflow-wrap: anywhere; user-select: text; }
 .qp-title h2 { margin: 0; font: 700 var(--t-lg)/1.1 var(--display); color: var(--dark-ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .qp-title small { color: var(--dark-muted); font-size: var(--t-xs); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .qp-path { display: flex; align-items: flex-end; gap: 6px; flex: 1 1 auto; justify-content: center; min-width: 0; }

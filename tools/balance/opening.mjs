@@ -157,7 +157,16 @@ function simulate1(x) {
     const Lc = squad.length ? Math.max(1, Math.round(sum(squad.map(m => m.sk.battle.lv)) / squad.length)) : 0;
     const squadWp = squad.length * W(Lc);
     const merced = mercs.length, drawn = {};
-    for (const n of Object.keys(needGood)) { const g = needGood[n]; if ((g !== 'herbs' && g !== 'linen') || (st[g] ?? 0) > 1e-9 || goodsOf('Hunter\'s Lodge').includes(g) && standing.has("Hunter's Lodge") || g === 'linen' && standing.has('Tailor') && yields.has('flax')) drawn[g] = merced * X1; }
+    for (const [n, g] of Object.entries(needGood)) {
+      if (g === 'herbs' || g === 'linen') {
+        if (!standing.has(needBuilding[n])) continue;
+        const canSupply = (st[g] ?? 0) > 1e-9 || (g === 'herbs'
+          ? standing.has("Hunter's Lodge") && goodsOf("Hunter's Lodge").includes(g)
+          : standing.has('Tailor') && yields.has('flax'));
+        if (!canSupply) continue;
+      }
+      drawn[g] = merced * X1;
+    }
     const fore = haltAhead(w), halt = isHalt(w), made = {};
     const canMake = (b, g) => standing.has(b) && goodsOf(b).includes(g) && !(halt && haltB.has(b) && FOOD.has(g));
     const buyWp = half ? treePer15 * ((1 - s1) * priceT15[0] + s1 * stepPrice[0]) : treePer * priceT1[0], buyMix = half ? mixT15 : mixT1; // D-1165: the week's half's purchases' goods

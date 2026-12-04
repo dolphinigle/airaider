@@ -11,7 +11,7 @@ import { drainMult, needFree, outputMult } from '../events/read';
 import { needsMult } from '../difficulty'; // FT-036 (D-1103 point 971): the setting scales what a basket draws
 import { loanedOut } from '../contracts/read';
 import { haltsGood } from '../calendar';
-import { RATION_GOOD } from '../stock';
+import { RATION_GOOD, rationUnlocked } from '../stock';
 import {
   activeNodes, activeSlots, applyEff, holderOf, jobsOf, prestigeInUse, relicHolders, relicOf, relicsInUse, relicWorks, nodeEffs, workJob,
 } from './rules';
@@ -380,12 +380,11 @@ const isBasic = (need: string): boolean => (BASIC_NEEDS as readonly string[]).in
 export const isConsumed = (good: string): boolean => !P.base.durableGoods.includes(good);
 /**
  * D-0450, D-0451 (Claude's reading): the items whose goods a need's access tab lists: its core building's served items once it
- * is built; before that, a basic need's tier-1 item (data RATION_GOOD: vegetables, water, wood, linen, herbs), which its
- * ration draws with no building; Entertainment none.
+ * is built. Before that, Food, Drink and Hygiene list their tier-1 rations.
  */
 export function rationItems(s: GameState, need: string): NeedItem[] {
   if (s.base.buildings[NEED_BUILDING[need as keyof typeof NEED_BUILDING]]) return servedItems(s, need);
-  return isBasic(need) ? needItems(need).filter(i => i.tier === 1) : [];
+  return isBasic(need) && rationUnlocked(s, need) ? needItems(need).filter(i => i.tier === 1) : [];
 }
 /**
  * D-0450: why a merc's good cannot be switched off (null: it can): it is the last consumed good the merc has ticked among one of
@@ -399,6 +398,7 @@ export function accessLock(s: GameState, unit: string, good: string): string | n
   if (!m || !hasAccess(s, unit, good)) return null;
   const off = s.base.noAccess[unit] ?? [];
   for (const need of BASIC_NEEDS) {
+    if (!rationUnlocked(s, need)) continue;
     const goods = rationGoods(s, need);
     if ((goods.includes(good) || RATION_GOOD[need] === good) && !goods.some(g => g !== good && !off.includes(g))) return `${good} is ${m.name}'s last ${need} good: a basic need stays on`;
   }
@@ -415,7 +415,7 @@ export function hasAccess(s: GameState, unit: string, good: string): boolean {
   const off = s.base.noAccess[unit] ?? [];
   if (!off.includes(good)) return true;
   if (!s.roster.mercs.some(m => m.id === unit)) return false;
-  return BASIC_NEEDS.some(need => RATION_GOOD[need] === good && !rationGoods(s, need).some(g => !off.includes(g)));
+  return BASIC_NEEDS.some(need => RATION_GOOD[need] === good && rationUnlocked(s, need) && !rationGoods(s, need).some(g => !off.includes(g)));
 }
 
 /** D-1189: a good's who-draws-it key: the mercs' and the thralls' ticks are separate (the same good can be in both sides' tabs). */
@@ -469,16 +469,17 @@ interface Basket { unit: Merc; need: string; items: { tier: number; own: number;
 
 /**
  * Each unit's baskets this week (D-0927: every item draws its own tier's X; was the split basket, D-0302); every item's cover starts whole (consumeNeeds shares a short
- * good out). D-0451: a merc's basic need whose building is not serving still draws its ration, the tier-1 good whatever the
+ * good out). A merc's unlocked basic need whose building is not serving still draws its ration, the tier-1 good whatever the
  * access ticks (the floor keeps it on, D-0450), and gives no Morale; Entertainment only through its building. D-0903: a thrall
- * draws its three needs' tier-1 goods (D-1064: Food's vegetables and water, Discipline's wood and flax, Wellbeing's herbs and linen)
- * the same way, always on: through the building's tier-1 items when it serves, else as a ration with no Terror. An unmet thrall
+ * draws its three needs' tier-1 goods (D-1064: Food's vegetables and water, Discipline's wood and flax, Wellbeing's herbs and rags after the Captive Yard)
+ * the same way: through the building's tier-1 items when it serves, else as a ration with no Terror. An unmet thrall
  * need only lowers Terror: thralls never leave (D-1064 point 5; hunger.ts counts mercs only).
  */
 function baskets(s: GameState, serving: (s: GameState, need: string) => boolean = needServing): Basket[] {
   const out: Basket[] = [];
   for (const u of allUnits(s)) {
     for (const need of u.thrall ? DREADS : NEEDS) {
+      if (!rationUnlocked(s, need)) continue;
       const nb = s.base.buildings[NEED_BUILDING[need]];
       // D-0406 Need Met Free: the built need is met this week with every owned item ON and nothing drawn from the stock
       const free = needFree(s, need) && !!nb && nb.eff > 0; // D-1126 (point 478): the thralls' three needs have their met-free events too (their keys are their own)

@@ -9,10 +9,14 @@ export const FOOD_GOODS: ReadonlySet<string> = new Set(['vegetables', 'grain', '
 export const MEDICINE_GOODS: readonly string[] = [...new Set(LEDGER.needs.Medicine!.flatMap(r => r.goods))];
 /** D-0451: is every Medicine good out of stock? (the shortage: no HP heals this week) */
 export const medicineOut = (s: Pick<GameState, 'stock'>): boolean => MEDICINE_GOODS.every(g => !((s.stock[g] ?? 0) > 1e-9));
-/** D-0451, D-0452: each basic need's tier-1 ration good (the ledger's tier-1 item: vegetables, water, wood, linen, herbs), drawn with no building. */
+/** D-0451, D-0452: each basic need's tier-1 ration good (the ledger's tier-1 item: vegetables, water, wood, linen, herbs). */
 export const RATION_GOOD: Readonly<Record<string, string>> = Object.fromEntries(
   BASIC_NEEDS.map(n => [n, LEDGER.needs[n]!.find(r => r.tier === 1)!.goods[0]!]),
 );
+/** Clothing, Medicine and thrall Wellbeing start drawing rations when their respective rooms are built. */
+export function rationUnlocked(s: Pick<GameState, 'base'>, need: string): boolean {
+  return !['Clothing', 'Medicine', 'Wellbeing'].includes(need) || !!s.base.buildings[NEED_BUILDING[need as keyof typeof NEED_BUILDING]];
+}
 const groupOf = (good: string): string => FOOD_GOODS.has(good) ? 'Food'
   : good.endsWith(' essence') ? 'Essences' : GOODS[good]?.sources[0]?.building ?? 'Other';
 const ORDER = ['Food', ...LEDGER.buildings.filter(b => ['Gatherers', 'Workshops'].includes(b.category)).map(b => b.name), 'Essences', 'Other'];
@@ -27,7 +31,7 @@ export function usedAt(s: Pick<GameState, 'base'>, g: string): string {
     Object.values(GOODS).some(x => x.sources.some(src => src.building === b && src.recipes.some(r => r.includes(g))))
     || !!BUILDINGS[b]?.upgrades.some(u => u.kind === 'toggle' && u.consumes.includes(g))
     || Object.entries(NEED_BUILDING).some(([n, nb]) => nb === b && (LEDGER.needs[n] ?? LEDGER.dreads[n] ?? []).some(i => i.goods.includes(g)));
-  const rations = Object.entries(RATION_GOOD).filter(([, x]) => x === g).map(([n]) => `${n} ration`);
+  const rations = Object.entries(RATION_GOOD).filter(([need, x]) => x === g && rationUnlocked(s, need)).map(([n]) => `${n} ration`);
   return [...rations, ...Object.keys(s.base.buildings).filter(uses)].join(', ');
 }
 /** The display group a good sums into (the top bar's groups). */

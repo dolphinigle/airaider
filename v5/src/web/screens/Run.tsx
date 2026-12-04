@@ -30,6 +30,7 @@ import type { ScreenProps } from './props';
 import { SkillIcon } from '../SkillIcon';
 import { StageView, foeSheet, type Quality, type Stage, type StageBeat } from '../stage';
 import { chimeOf, newMemo, nodeHour, nodeRoom, planNode, questAssets, type BossView, type CheckView, type LootFrom, type LootPiece, type QItem, type UiStep, pieceHtml } from '../quest/beats';
+import { NowPlaying } from '../sound';
 import { stageSound } from '../quest/sound';
 import { GFX, loadGfx } from '../stage/quality';
 import './run.css';
@@ -433,7 +434,11 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
       onMouseMove={e => { const st = stageRef.current; if (st && e.target === st.cv) st.cv.style.cursor = foeAt(e.clientX, e.clientY) ? 'pointer' : ''; }}>
       <StageView className="qp-canvas" quality={quality} onReady={st => { stageRef.current = st; st.speed = ctl.current.speed; (window as unknown as { __stage?: Stage }).__stage = st; /* scripts read it, as on the dev page */ }} onSound={stageSound} onCue={onCue} style={{ width: '100%', height: '100%', aspectRatio: 'auto' }} />
       <div className="qp-top on-dark" data-testid="run-top">
-        <span className="qp-title" {...tip(about)}><h2>{q.title}</h2><small>{q.place ? placeText(q) : q.foeType}</small></span>
+        <div className="qp-title">
+          <h2 {...tip(about)}>{q.title}</h2>
+          <small {...tip(about)}>{q.place ? placeText(q) : q.foeType}</small>
+          <NowPlaying location="quest" />
+        </div>
         <PathBar s={view} run={run} at={nodeNow} ended={ended} lost={bag.lost.length > 0} />
         <span className="qp-ctl">
           {(q.weak || q.resist || q.mods.length > 0) && <span className="qp-traits" data-testid="run-traits"><TypeChips q={q} /><ModChips q={q} /></span>}

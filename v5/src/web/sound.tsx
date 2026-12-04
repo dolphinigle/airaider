@@ -169,12 +169,12 @@ function Level({ icon, name, value, set, done, off, tipText }: { icon: string; n
   );
 }
 
-export function NowPlaying({ compact = false }: { compact?: boolean }) {
+export function NowPlaying({ location = 'settings' }: { location?: 'settings' | 'bar' | 'quest' }) {
   const track = useSyncExternalStore(subscribeRecording, currentRecording);
   if (!track) return null;
   const name = `${track.title} — ${track.artist}`;
-  return <span className={compact ? 'tb-track' : 'snd-track'} title={name}>
-    {compact ? <span aria-label="Now playing">♫ </span> : 'Now playing · '}{name}
+  return <span className={location === 'settings' ? 'snd-track' : location === 'bar' ? 'tb-track' : 'qp-track'} title={name}>
+    {location === 'settings' ? 'Now playing · ' : <span aria-label="Now playing">♫ </span>}{name}
   </span>;
 }
 

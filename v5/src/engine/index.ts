@@ -22,7 +22,7 @@ export * from './types';
 export { DIFFICULTIES, difficultyLine, difficultyName, difficultyOf, lowerDifficulties, needsMult } from './difficulty'; // FT-036 (D-1103 point 971)
 export { P, levelRow, levelValue, workW } from './params';
 export { clone, moraleArrow, moraleArrowText, signedTenths, tenths, voiceExamples, type ArrowParts } from './util';
-export { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockSummary, usedAt } from './stock';
+export { MEDICINE_GOODS, RATION_GOOD, rationUnlocked, madeAt, medicineOut, stockSummary, usedAt } from './stock';
 export { FOOD_GOODS, calendarView, dateShort, dateText, haltsGood, isHalt, marketMult, nextHalt, seasonAt, seasonKey, seasonLabel, yearOf, yearWeek } from './calendar';
 export type { CalendarView } from './calendar';
 // read helpers for the UIs (they never compute rules themselves)

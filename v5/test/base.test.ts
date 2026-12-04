@@ -429,13 +429,13 @@ describe('Morale and Terror (B21–B26)', () => {
     s.stock.hides = 0; // rich()'s hides (the Halls T2 step's, D-1103 points 619, 622) would serve Quarters: Food alone here
     week(s);
     const f = itemPoints('Food', 1) + servicePoints(s, 'Mess Hall');
-    for (const m of ms) expect(m.morale).toBeCloseTo(f);
+    for (const m of ms) expect(m.morale).toBeCloseTo(f - unmetPenaltyOf('Clothing', m.level));
     run(s, { t: 'unassign', unit: ms[0]!.id });
     week(s);
-    for (const m of ms) expect(m.morale).toBeCloseTo(itemPoints('Food', 1)); // unstaffed: the goods alone (D-0490, D-0492), no service points
+    for (const m of ms) expect(m.morale).toBeCloseTo(itemPoints('Food', 1) - unmetPenaltyOf('Clothing', m.level)); // unstaffed: the goods alone (D-0490, D-0492), no service points
     expect(s.stock.vegetables).toBeCloseTo(100 - 2 * ms.length * itemDrawShare('Food', 'vegetables', 1));
     s.stock.vegetables = 0; week(s);
-    for (const m of ms) expect(m.morale).toBe(-unmetPenaltyOf('Food', m.level)); // no Food at all: the penalty (D-0546: the other needs still met)
+    for (const m of ms) expect(m.morale).toBeCloseTo(-unmetPenaltyOf('Food', m.level) - unmetPenaltyOf('Clothing', m.level)); // neither Food nor Clothing served
   });
   it('B23, D-0927: each item draws its own tier\'s X whatever else is on; a new good raises Morale and adds only its own draw', () => {
     const { s, ms } = fed();
