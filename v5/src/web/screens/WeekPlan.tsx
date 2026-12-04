@@ -37,7 +37,7 @@ function head(w: PlanWarning): { icon: string; title: string; tone: 'bad' | 'war
     case 'thirsty': return { icon: '🥤', title: 'Thirsty', tone: 'warn' };
     case 'control': return { icon: '🔗', title: `Control ${w.n ?? 0}/${w.of ?? 0}`, tone: 'warn' };
     case 'forecast': return { icon: '❄️', title: w.n ? `${w.n} wk` : 'Winter', tone: 'warn' };
-    case 'idle': return { icon: '💤', title: `${w.units?.length ?? 0} idle`, tone: 'warn' };
+    case 'idle': return { icon: '💤', title: `${w.units?.length ?? 0} idle`, tone: 'bad' }; // D-1103 point 999: red
     case 'unstaffed': return { icon: need, title: `${w.building} empty`, tone: 'bad' };
     case 'short': return { icon: '📦', title: w.goods?.length ? `${w.goods.length} short` : 'unmet', tone: 'warn' };
     case 'lesson': return { icon: '🎓', title: 'Paused', tone: 'warn' };
@@ -47,7 +47,7 @@ function head(w: PlanWarning): { icon: string; title: string; tone: 'bad' | 'war
     case 'prestige': return { icon: '◆', title: `${w.dims?.length ?? 0} dim`, tone: 'warn' };
     case 'manpower': return { icon: '👥', title: `Over by ${mpText(w.n ?? 0)}: everyone −${w.of ?? 0} Lv`, tone: 'bad' };
     case 'ward': return { icon: '⛓', title: 'No room', tone: 'warn' }; // D-0857: a converted captive waits for a cell or room
-    case 'tiles': return { icon: '⚒️', title: '+ Tile', tone: 'warn' }; // D-1154: work past the tiles
+    case 'tiles': return { icon: '⚒️', title: '+ Tile', tone: 'bad' }; // D-1103 point 999: red // D-1154: work past the tiles
   }
 }
 

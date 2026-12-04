@@ -56,3 +56,11 @@
 .ew-noquest > b { font-size: var(--t-md); }
 .ew-noquest > .note { color: var(--ink); }
 .ew-noquest > .btn { margin-left: auto; }
+/* D-1103 point 999: idle units and wasted work are as loud as the missing quest; the sign pulses */
+.ew-louds { display: grid; gap: var(--s2); }
+.ew-loud .ew-faces { display: flex; gap: var(--s1); }
+.ew-loud > .note { font: 600 var(--t-md) var(--body); color: var(--ink); }
+.ew-loud > .btn { background: var(--bad); border-color: var(--bad); color: #fff; } /* red, never the End week button's gold */
+.ew-loud-ic { font-size: 22px; animation: ew-pulse 1.1s ease-in-out infinite; }
+@keyframes ew-pulse { 50% { transform: scale(1.25); } }
+@media (prefers-reduced-motion: reduce) { .ew-loud-ic { animation: none; } }

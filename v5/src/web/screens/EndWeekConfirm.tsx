@@ -3,8 +3,8 @@
 // read of the engine's endWeekSummary (weekPlan, previewWeek, stockView); Confirm (Enter) ends the week, Back (Esc, outside) closes.
 
 import { useEffect } from 'react';
-import { RESOURCE_GLYPH, buildingKey, endWeekSummary, type EndWeekGood } from '../../engine/index';
-import type { Merc } from '../../engine/types';
+import { RESOURCE_GLYPH, buildingKey, endWeekSummary, type EndWeekGood, type PlanWarning } from '../../engine/index';
+import type { Choice, Merc } from '../../engine/types';
 import { cap, unitById } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { Chip, Modal, num, tip } from '../kit';
@@ -33,8 +33,28 @@ function GoodRow({ g }: { g: EndWeekGood }) {
   );
 }
 
+/** D-1103 point 999 (the designer: "tile missing warning at end week should be scarier / more obvious", "same with idle mercs"): idle units
+ *  and work no tile takes are loud red banners at the top, as the missing quest (point 945), with the way to fix it. */
+const LOUD = new Set<PlanWarning['kind']>(['idle', 'tiles']);
+function LoudWarn({ x, s, cs, send, onClose }: { x: PlanWarning; onClose: () => void } & Pick<ScreenProps, 's' | 'cs' | 'send'>) {
+  const fix: Choice | undefined = x.fix && cs.find(c => c.cmd.t === 'open' && c.cmd.screen === x.fix!.screen && (x.fix!.id == null || ('id' in c.cmd && c.cmd.id === x.fix!.id)));
+  const units = (x.units ?? []).map(id => unitById(s, id)).filter((m): m is Merc => !!m);
+  const idle = x.kind === 'idle';
+  return (
+    <div className="ew-noquest ew-loud" data-testid={`ew-loud-${x.kind}`} role="alert">
+      <span className="ew-loud-ic" aria-hidden="true">⚠️</span>
+      <b>{idle ? `${units.length} idle` : 'Work wasted'}</b>
+      <span className="note">{idle ? 'no Job: they make nothing this week' : 'no tile takes it'}</span>
+      {idle && <span className="ew-faces">{units.map(m => <span key={m.id} className="ew-face"><Face m={m} size="xs" /><span className="ew-fname">{m.name.split(' ')[0]}</span></span>)}</span>}
+      {!idle && (x.wastes ?? []).map(w => <span key={w.building} className="wp-goodrow" data-testid="ew-loud-tile-row"><span className="wp-good" aria-hidden="true">⚒️</span><span className="wp-gname">{w.building}</span><b className="wp-gnum bad">{num(w.unused)} WP lost</b></span>)}
+      {fix && <button type="button" className="btn go" data-testid={`ew-fix-${x.kind}`} onClick={() => { onClose(); send(fix); }}>{idle ? '💼 Give Jobs ▸' : '⚒️ Buy a tile ▸'}</button>}
+    </div>
+  );
+}
+
 export function EndWeekConfirm({ s, cs, send, act, onConfirm, onClose }: Pick<ScreenProps, 's' | 'cs' | 'send' | 'act'> & { onConfirm: () => void; onClose: () => void }) {
   const w = endWeekSummary(s), gold = w.gold;
+  const loud = w.warnings.filter(x => LOUD.has(x.kind)), quiet = w.warnings.filter(x => !LOUD.has(x.kind));
   // Enter confirms (a focused button keeps its own Enter: Back on Back)
   useEffect(() => {
     const key = (e: KeyboardEvent): void => { if (e.key === 'Enter' && !(e.target instanceof HTMLButtonElement)) { e.preventDefault(); onConfirm(); } };
@@ -75,6 +95,7 @@ export function EndWeekConfirm({ s, cs, send, act, onConfirm, onClose }: Pick<Sc
               </div>
             : <p className="ew-none">⚔️ No quest this week</p>}
         </section>
+        {loud.length > 0 && <section className="ew-sec ew-louds" data-testid="ew-louds">{loud.map((x, i) => <LoudWarn key={i} x={x} s={s} cs={cs} send={send} onClose={onClose} />)}</section>}
         <section className="ew-sec" data-testid="ew-lanes">
           <div className="ew-lanes">
             {w.lanes.map(l => (
@@ -91,8 +112,8 @@ export function EndWeekConfirm({ s, cs, send, act, onConfirm, onClose }: Pick<Sc
               </div>
             ))}
           </div>
-          {w.warnings.length > 0 && <div className="wp-alerts ew-alerts" data-testid="ew-alerts">
-            {w.warnings.map((x, i) => <Alert key={i} w={x} fix={undefined} s={s} cs={cs} act={act} send={send} calendar={w.calendar} open />)}
+          {quiet.length > 0 && <div className="wp-alerts ew-alerts" data-testid="ew-alerts">
+            {quiet.map((x, i) => <Alert key={i} w={x} fix={undefined} s={s} cs={cs} act={act} send={send} calendar={w.calendar} open />)}
           </div>}
         </section>
         <section className="ew-sec" data-testid="ew-gold">
