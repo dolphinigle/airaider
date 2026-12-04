@@ -140,7 +140,10 @@ export function renderWrite(m: ArtInput, d: Deal): { system: string; user: strin
     ? `the full line of what ${he} carries, built around ${his} game weapon "${weapon}": pick a suggestion when it fits that weapon, else write your own around it`
     : `the ${aiSkill(m.workSkills[0]!).toLowerCase()} tool ${he} carries, since ${he} has no weapon`;
   sug.push(`gear (${gw}):`, ...s.gear.map((x, i) => `  ${i + 1}. ${x.line}`));
-  const pz = poseIdeas(d, [...SLOTS, ...MOODS.map(x => `face-${x}`)]);
+  // D-1103 point 1004: the art table's written looks for this race and fur, for the "body" and "face" fields
+  if (s.appearance?.length) sug.push(`appearance (adapt one for "body" and "face": keep its ${m.fur === 'furry' ? 'fur colours and markings' : m.fur === 'scales' ? 'scale colours' : 'skin colour'}, hair and eyes; give the build the dealt body type):`,
+    ...s.appearance.map((x, i) => `  ${i + 1}. body: ${x.body} | face: ${x.face}`));
+  const pz = poseIdeas(d, [...SLOTS, ...MOODS.map(x => `face-${x}`)]), idea = !!s.appearance?.length;
   const carried = !weapon ? `["<the noun of ${his} tool, e.g. pickaxe>"]` : companion ? '["<the noun of the companion creature, named in every pose, e.g. wolf>"]' : bodyWeapon ? '[]' : '["<the noun of the weapon carried in every pose, e.g. staff>"]';
   const shape = ['{',
     ' "look": <number> or "<your own: a family label, a colon, one line about them, 10-25 words>",',
@@ -149,8 +152,8 @@ export function renderWrite(m: ArtInput, d: Deal): { system: string; user: strin
     ' "gear": <number> or "<your own line, 5-15 words>",',
     ` "carried": ${carried},`,
     ' "name": "<the art label: race and fighting role in three or four words, e.g. Southerner brass stargazer; not the merc\'s own name>",',
-    ' "body": "<the build, 12-25 words, adult>",',
-    ' "face": "<hair or fur, skin, eyes and the features that make the face theirs, 20-35 words>",',
+    ` "body": "<the build, 12-25 words, adult${idea ? `; the dealt body type's build, with the ${m.fur === 'furry' ? 'fur and tail' : m.fur === 'scales' ? 'scales and tail' : 'skin'} colours of the appearance idea you adapt` : ''}>",`,
+    ` "face": "<hair or fur, skin, eyes and the features that make the face theirs, 20-35 words${idea ? ', from the same appearance idea' : ''}>",`,
     ' "details": "<one or two small marks or trinkets on the body, e.g. a scar, an earring; 5-12 words>",',
     ' "expression": "<the look on the face in the splash, 5-10 words>",',
     ' "posture": "" for a standing, leaping or lunging splash, or "kneeling", "crouching" or "sitting" for a low one,',

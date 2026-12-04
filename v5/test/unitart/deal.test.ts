@@ -1,4 +1,5 @@
 // D-1209 (docs/design/unit-art.md section 4 step 1): the regenerate's suggestion deal, deal.py's rules on v5's rng.
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { newGame } from '../../src/engine';
 import { newMerc } from '../../src/engine/roster';
@@ -15,6 +16,23 @@ const base: ArtInput = {
 const seeds = Array.from({ length: 40 }, (_, i) => 1000 + i * 7919);
 
 describe('dealSuggestions', () => {
+  it('D-1103 point 1004: three written looks from the table rows of the merc\'s own fur, its body type first', () => {
+    const POOLS = JSON.parse(readFileSync(new URL('../../src/unitart/data/pools.json', import.meta.url), 'utf8')) as Record<string, { face: string; furry: string; body: string }[]>;
+    const furOf = (t: string, face: string) => POOLS[t]!.find(x => x.face === face)!;
+    for (const [race, fur, table, n0] of [['wolfkin', 'furry', 'wolfkin-man', 3], ['catfolk', 'ears', 'catkin-man', 2]] as const) {
+      const w: ArtInput = { ...base, race, fur, body: 'bara' };
+      let same = 0, n = 0;
+      for (const seed of seeds) {
+        const ap = dealSuggestions(w, seed).suggest.appearance;
+        expect(ap).toHaveLength(n0); // catkin men: two ears rows in the table
+        expect(new Set(ap.map(x => x.face)).size).toBe(n0);
+        for (const x of ap) { const row = furOf(table, x.face); expect(row.furry).toBe(fur); expect(x.body.length).toBeGreaterThan(20); n++; if (row.body === w.body) same++; }
+      }
+      if (fur === 'furry') expect(same / n).toBe(1); // the table has three or more of its body type: only those
+    }
+    const human = dealSuggestions(base, 3).suggest.appearance; // an orc: the skin rows
+    expect(human.every(x => furOf('orc-man', x.face).furry === 'none')).toBe(true);
+  });
   it('is fixed per seed and changes with it', () => {
     expect(dealSuggestions(base, 5)).toEqual(dealSuggestions(base, 5));
     expect(dealSuggestions(base, 5)).not.toEqual(dealSuggestions(base, 6));

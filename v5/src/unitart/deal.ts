@@ -11,6 +11,7 @@ import { artRace, type ArtInput } from './input';
 export interface PoolRow {
   key: string; name: string; body: string; height_cm: number; furry: string; bulge?: string; archetype_family: string; twist: string;
   clothing: string; clothing_family: string; clothing_subtype: string; dress?: string; colors: [string, string][]; gear: string;
+  body_text?: string; face?: string; // D-1103 point 1004: the row's written look (its spec's body and face)
 }
 export interface PoseArchetype { id: string; name: string; line: string; temperaments: string[]; kits?: string[] }
 export interface PoseIdea { id: string; name: string; line: string }
@@ -23,6 +24,7 @@ export interface Deal {
     clothes: { family: string; subtype: string; line: string; dress?: string }[];
     colours: { name: string; hex: string }[];
     gear: { line: string; from: string }[];
+    appearance: { body: string; face: string; from: string }[]; // D-1103 point 1004
   };
   poses: Record<string, PoseIdea[]>;
 }
@@ -141,6 +143,13 @@ export function dealSuggestions(input: ArtInput, seed: number): Deal {
   const all = Object.entries(TABLES).flatMap(([t, rs]) => rs.filter(x => x.key === key).map(x => ({ ...x, _t: t })));
   const mine = all.filter(x => x._t.endsWith(`-${g}`)), gp = mine.length ? mine : all;
   const gear = spread(r, gp, 4, x => (x._t === table ? 3 : 1) * (x._t.endsWith(`-${g}`) ? 1.5 : 1), (a, b) => (a.gear === b.gear ? 2 : 0));
+  // D-1103 point 1004 (the designer: "for generation you are missing the body description? eg the one from the table? for example, for
+  // wolfkin what fur color etc?"): three written looks (body and face: fur or skin colour, markings, hair, eyes) from the table rows of the
+  // merc's own fur (furry, ears, scales; dragonkin without scales have horns), its body type first, spread apart
+  const fur = input.fur ?? (input.race === 'dragonkin' ? 'horns' : input.race === 'wolfkin' || input.race === 'catfolk' ? 'ears' : 'none');
+  const furRows = rows.filter(x => x.body_text && x.face && x.furry === fur); // never another fur's rows (fewer ideas, or none, instead)
+  const sameBody = furRows.filter(x => x.body === input.body), apool = sameBody.length >= 3 ? sameBody : furRows; // the build matches when it can
+  const appearance = spread(r, apool, 3, x => (x.body === input.body ? 3 : 1), (a, b) => (a.face === b.face ? 2 : 0));
   // three pose archetypes a slot: the merc's temperaments first (spread apart), then neutral ones, then the rest; kit-filtered
   const poses: Record<string, PoseIdea[]> = {};
   for (const [slot, lst] of Object.entries(PA)) {
@@ -165,6 +174,7 @@ export function dealSuggestions(input: ArtInput, seed: number): Deal {
       clothes: clothes.map(x => ({ family: x.clothing_family, subtype: x.clothing_subtype, line: x.clothing, ...(x.dress ? { dress: x.dress } : {}) })),
       colours: cols.map(([name, hex]) => ({ name, hex })),
       gear: gear.map(x => ({ line: x.gear, from: x.name })),
+      appearance: appearance.map(x => ({ body: x.body_text!, face: x.face!, from: x.name })),
     },
     poses,
   };

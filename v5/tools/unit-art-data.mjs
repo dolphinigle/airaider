@@ -25,7 +25,12 @@ for (const race of RACES) for (const gender of ['man', 'woman']) {
   const body = Object.fromEntries(Object.entries(quotas[key].body).filter(([, n]) => n > 0));
   const heights = rows.map(r => [r.height_cm, r.body]), cm = heights.map(h => h[0]).sort((a, b) => a - b);
   if (rows.length !== 45 || cm.some(x => !Number.isInteger(x))) throw new Error(`${key}: expected 45 rows with whole cm`);
-  pools[key] = rows.map(r => Object.fromEntries(POOL_FIELDS.filter(f => r[f] !== undefined && r[f] !== '').map(f => [f, r[f]])));
+  // D-1103 point 1004: each row's written look from its spec (the body text and the face: fur or skin, markings, hair, eyes), as the
+  // writer's appearance ideas
+  const specs = JSON.parse(readFileSync(`${SRC}specs/${key}.json`, 'utf8'));
+  pools[key] = rows.map(r => ({ ...Object.fromEntries(POOL_FIELDS.filter(f => r[f] !== undefined && r[f] !== '').map(f => [f, r[f]])),
+    ...(specs[r.key]?.body ? { body_text: specs[r.key].body } : {}), ...(specs[r.key]?.face ? { face: specs[r.key].face } : {}) }));
+  if (pools[key].some(x => !x.body_text || !x.face)) throw new Error(`${key}: a row without its spec's body or face`);
   out[key] = {
     body, heights, shortCm: cm[FIFTH - 1], tallCm: cm[cm.length - FIFTH], minCm: cm[0], maxCm: cm.at(-1),
     furry: Math.round((rows.filter(r => r.furry === 'furry').length / rows.length) * 1000) / 1000, hunks: body.hunk ?? 0,
