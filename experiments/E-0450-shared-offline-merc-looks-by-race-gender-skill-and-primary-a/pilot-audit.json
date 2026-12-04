@@ -1,0 +1,106 @@
+{
+  "wolfkin-man/ranged-6": {
+    "sourceSheet": "raw/draws/wolfkin-man/ranged-6/sheet.png",
+    "normalization": {
+      "original_sha256": "2983b5904a5a3f3f5a62531ec3e7cc0705165f70bdb7bb981fae08c8e9cdfeb4",
+      "alpha_pixels_cleared": 744,
+      "windup_guide_columns": [
+        566,
+        567
+      ]
+    },
+    "native": {
+      "checks": true,
+      "frames": 14,
+      "scale": 1.3441
+    },
+    "lunaCalibration": {
+      "skull": 75.0,
+      "feet": 350.0,
+      "scale": 1.5982,
+      "clipped": [
+        "idle",
+        "idle-b",
+        "leisure",
+        "serious",
+        "hurt",
+        "celebrate",
+        "work",
+        "work-b",
+        "walk",
+        "walk-b",
+        "attack"
+      ],
+      "flags": [
+        "Cut off at the frame edge in the game: idle, idle-b, leisure, serious, hurt, celebrate, work, work-b, walk, walk-b, attack",
+        "Image check (splash): not faces square: The portraits are wider than they are tall.",
+        "Image check (splash): not splash clear of edges: The splash figure touches the bottom edge.",
+        "Image check (sheet): not everything inside its cell: The figures stay clear of the lines except the bottom-right attack frame, whose effect reaches the right image edge.",
+        "Image check (sheet): not feet on the ground: Some seated frames do not have feet resting on the cell bottom, and several standing figures float above it.",
+        "Image check (sheet): not one size throughout: The standing figures vary in height across frames.",
+        "Image check (sheet): not nothing cut off: Several frames are cropped at the top, including the heads and ears."
+      ]
+    },
+    "lunaNativeGameReview": {
+      "identity": true,
+      "silhouette": true,
+      "ink": true,
+      "clean": true,
+      "idle": true,
+      "walk": true,
+      "work": true,
+      "rest": true,
+      "attack": true,
+      "faces": true,
+      "outfit": false,
+      "notes": "Outfit coverage is SFW, but the specified shallow shot pouch and flat clay shot are not clearly visible.",
+      "ok": false,
+      "model": "gpt-6-luna"
+    },
+    "installed": false
+  },
+  "easterner-woman/tailoring-2": {
+    "sourceSheet": "raw/draws/easterner-woman/tailoring-2/sheet.png",
+    "normalization": {
+      "original_sha256": "fc80cdac91131bb23086c48123210ac344cab360f955aa4d1615e38eb6a35c8e",
+      "alpha_pixels_cleared": 879156,
+      "matte_to_zero": 20,
+      "guide_mask": "pilot-tailor-guide-mask.png",
+      "guide_pixels_cleared": 13163
+    },
+    "native": {
+      "checks": true,
+      "frames": 14,
+      "scale": 1.0739
+    },
+    "lunaCalibration": {
+      "skull": 25.0,
+      "feet": 350.0,
+      "scale": 1.1632,
+      "clipped": [],
+      "flags": [
+        "Image check (splash): not faces square: Each portrait is noticeably wider than it is tall.",
+        "Image check (sheet): not everything inside its cell: The final attack frame in the bottom-right cell has its pink effect touching the right edge of the cell.",
+        "Image check (sheet): not feet on the ground: Several figures float above the cell bottom, including the book-reading and crouching frames.",
+        "Image check (sheet): not one size throughout: The standing frames vary in height, with some noticeably smaller than others."
+      ]
+    },
+    "lunaNativeGameReview": {
+      "identity": true,
+      "silhouette": true,
+      "ink": true,
+      "clean": true,
+      "idle": false,
+      "walk": true,
+      "work": true,
+      "rest": true,
+      "attack": true,
+      "faces": true,
+      "outfit": false,
+      "notes": "Idle A/B appear nearly identical; expected smoked-cherry tool and fitting finishes are not clearly visible, and hurt shows exposed midriff.",
+      "ok": false,
+      "model": "gpt-6-luna"
+    },
+    "installed": false
+  }
+}
