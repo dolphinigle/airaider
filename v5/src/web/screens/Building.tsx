@@ -115,8 +115,10 @@ function KeyNumber({ s, name, cs }: { s: GameState; name: string; cs: Choice[] }
 /** The building's toggles as icon switches (the tree's toggle nodes; a good it uses is its icon). D-1023, D-1024: an output toggle has
  *  its step bar beside it, the Needs screen's − and + (needs.css .nd-level): each step shows the Effectiveness it adds (twice its net)
  *  and draws goods worth its net of the base work; a step past the cap is locked behind the building's supplies upgrade. */
-function Toggles({ s, name, cs, send }: { s: GameState; name: string; cs: Choice[]; send: Send }) {
-  const ts = cs.filter(c => c.cmd.t === 'toggle'), b = s.base.buildings[name];
+function Toggles({ s, name, cs, send, items }: { s: GameState; name: string; cs: Choice[]; send: Send; items?: boolean }) {
+  // D-1103 point 1014 (the designer: "thrall item toggles arent really toggles, they should be in the same \"needs\" category"): a need's items
+  // (merc and thrall needs alike) are their own row, "Serves", apart from the output toggles
+  const ts = cs.filter(c => c.cmd.t === 'toggle' && !!treeOf(name).find(x => x.id === (c.cmd as { toggle: string }).toggle)?.item === !!items), b = s.base.buildings[name];
   if (!ts.length || !b) return null;
   const act = activeNodes(s, b), cap = toggleCap(act), work = toggleWork(s, name);
   return <span className="bs-toggles">{ts.map(c => {
@@ -395,7 +397,9 @@ export function Building({ s, cs, send, act, aiOn }: ScreenProps) {
         <span className="bs-art bs-room" {...tip([name, b.theme?.title ?? null, def.base.text && !/^(Unlocks around tier|Keep from tier)/.test(def.base.text) ? def.base.text : null])}>{/* point 918: the room as the hold draws it */}{slotOf(s, name)[0] ? <RoomView s={s} name={name} /> : <Art name={name} tier={b.tier} />}</span>
         <Panel className="bs-headline">
           {name === P.inventory.building ? <Warehouse s={s} cs={cs} send={send} /> : name === P.items.building ? <Arsenal s={s} /> : name === RELIQUARY ? <ReliquaryKey s={s} /> : <KeyNumber s={s} name={name} cs={cs} />}{/* D-0968: no Job, no work: its decay and combinator are its key */}
-          {cs.some(c => c.cmd.t === 'toggle') && <div className="bs-mods"><Toggles s={s} name={name} cs={cs} send={send} /></div>}
+          {cs.some(c => c.cmd.t === 'toggle') && <div className="bs-mods">
+            {(() => { const need = treeOf(name).find(n => n.item)?.item; return need ? <span className="bs-serves" data-testid="building-serves"><b {...tip(['Serves', `the ${needName(need)} need: the items it hands out (the Needs screen sets them too)`])}>🧺 {needName(need)}</b><Toggles s={s} name={name} cs={cs} send={send} items /></span> : null; })()}
+            <Toggles s={s} name={name} cs={cs} send={send} /></div>}
         </Panel>
       </div>
       {name === P.items.building && <ArsenalItems s={s} />}

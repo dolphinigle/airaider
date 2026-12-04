@@ -5,7 +5,8 @@
 // D-0492 (docs/design/wp-model.md): when the work-point refactor lands, only buildingKey changes.
 
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, ReportSkillXp, SkillXpWhy, TileRow, WpPart } from '../types';
-import { P } from '../params';
+import { P, rowPay, stepTarget } from '../params';
+import { worldLevel, worldSquad } from '../quest/board';
 import { stallFamilies } from '../base/stall';
 import { holdOrder, boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungReward, rungsPaid, relicMorale, RELIQUARY, graceLine, graceView, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialUnits, placeTier, prestigeCovers } from '../base/rules';
@@ -13,7 +14,7 @@ import { OWN_NODE, goodValue, inputUnits, isPrestigeBuilding, needItems } from '
 import { buildingTicketOdds, ticketIr, moraleNeed, overLost, innLookFor, looksLines, reliquaryE, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
-import { payRule } from '../contracts';
+import { askedLevel, payRule } from '../contracts';
 import { arsenalE } from '../quest/items';
 import { needFree } from '../events/read';
 import { AUTO_NEXT, autoOn, boostMods, keysCheapFirst, lastGood, recipesAt, skipWords, tileGate, tileGood, tileLabel, tilePrice, tileRecipe, tileYield } from '../base/tiles';
@@ -690,13 +691,16 @@ export function workDoes(s: GameState, name: string): string[] | null {
     ];
   }
   if (name === "Broker's Hall") return [ // D-1094 point 25
-    "Buyers ask for trained captives. A request pays the captive's full price plus a bonus: the asked training x the request's multiplier x (1 + the Hall's Effectiveness), half in gold, half in loot.",
-    `Set the asked level on the requests screen (up to your best merc's level). Now: +${pc0(buildingEff(s, name))} on every new request.`,
+    "Buyers ask for trained captives. A request pays the captive's full price plus a bonus: the asked training x the request's multiplier, at the asked level's pay, half in gold, half in loot.",
+    // D-1103 point 1014: rowPay, no toggles
+    `Set the asked level on the requests screen (up to your best merc's level). Its Effectiveness +${pc0(buildingEff(s, name))} against the +${pc0(stepTarget(askedLevel(s)))} its tier steps should give at Lv ${askedLevel(s)}: ×${(rowPay(askedLevel(s), buildingEff(s, name)) / rowPay(askedLevel(s), stepTarget(askedLevel(s)))).toFixed(2)} on every new request.`,
   ];
   if (name === 'War Room') {
     return [ // D-1019
       "The War Room's Effectiveness raises what every quest pays, never how many are offered.",
-      `A quest pays for its squad's work at the quest's level × (1 + the War Room's Effectiveness), and for the items a fitting pack takes. Now: +${pc0(buildingEff(s, name))} next week's quests.`,
+      // D-1103 point 1014: rowPay: the level's Effectiveness, x the War Room's own over the tier steps the level expects
+      (() => { const L = worldLevel(s, worldSquad(s)), e = buildingEff(s, name), t = stepTarget(L);
+        return `A quest pays for its squad's work at the quest's level, and for the items a fitting pack takes, scaled by the War Room against the tier steps that level expects. Now at Threat Lv ${L}: its +${pc0(e)} against +${pc0(t)}, ×${(rowPay(L, e) / rowPay(L, t)).toFixed(2)} on next week's quests.`; })(),
     ];
   }
   if (name === RELIQUARY) return [ // D-1236, D-1237: staffless, as the Warehouse

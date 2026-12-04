@@ -2,6 +2,7 @@
 // two Trainers on one trainee, the captive price, the Broker's Hall's requests, and the Inn's and the Captive Market's tickets by rarity.
 import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, step } from '../src/engine';
+import { rowPay } from '../src/engine/params';
 import { buildingEff, buildingWp, makeBuilding, runHomeWork } from '../src/engine/base';
 import { BROKER, askLevels, askWeeks, askXpOf, askedLevel, brokerDiffs, dealBroker, lowerLevel, requestBudget, requestMatches, requestPay, sliderTop } from '../src/engine/contracts';
 import { OBEDIENCE, PIT, buildingTicketOdds, ticketIr, captivePrice, gainSkillXp, marketSale, meanTicketStar, newMerc, skillXpNeed, skillXpTo, unitStar, weeklyXp } from '../src/engine/roster';
@@ -115,7 +116,7 @@ describe('the Broker\'s Hall (D-1094 points 25 to 35; captives.md section 4)', (
       expect(r.asks[0]!.level).toBe(11);
       expect(r.asks[0]!.skill).not.toBe('Intimidation');
       expect(r.askXp).toBe(480); // Obedience to 11 and the skill to 11: 240 + 240
-      expect(r.budget).toBe(Math.round(480 * 1.75 * P.broker.scale[0]! * (1 + buildingEff(s, BROKER)))); // D-1173: the route's factor (no Hard Requests yet: T2's)
+      expect(r.budget).toBe(Math.round(480 * 1.75 * P.broker.scale[0]! * rowPay(11, buildingEff(s, BROKER)))); // D-1173: the route's factor (no Hard Requests yet: T2's); D-1103 point 1014: rowPay at the asked level
       expect(r.weeks).toBeCloseTo(3); // w(11) = 3 a lesson, two side by side from Lv 11
       expect(r.until).toBe(s.week + Math.ceil(3 * 1.75) - 1);
       expect(r.pay.gold + r.pay.drops.reduce((a, d) => a + d.value, 0)).toBeGreaterThan(0);

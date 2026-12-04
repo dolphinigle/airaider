@@ -18,7 +18,7 @@ import { clone } from '../src/engine/util';
 import { applyEff, buildingMods, entryEffs, shortOf } from '../src/engine/base/rules';
 import { toggleShown } from '../src/engine/base/wp';
 import { housingCapAt, inputUnits, itemDrawShare as itemDrawAt100, itemPoints, rationDraw as rationAt100, stallGold } from '../src/engine/base/tree';
-import { P as PH } from '../src/engine/params';
+import { P as PH, rowPay } from '../src/engine/params';
 // D-1103 point 975: a new game is Hard, whose needs draw P.difficulty.needs.hard of the rule's goods (the rule itself is the 100% the paper counts)
 const itemDrawShare = (...a: Parameters<typeof itemDrawAt100>): number => itemDrawAt100(...a) * PH.difficulty.needs.hard!;
 const rationDraw = (...a: Parameters<typeof rationAt100>): number => rationAt100(...a) * PH.difficulty.needs.hard!;
@@ -183,15 +183,15 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(s.base.buildings['Common Room']!.jobs[0]!.slots).toBe(2);
     expect(refused(s, { t: 'buy', building: 'Common Room', node: 'slot0' })).toBe(true);
   });
-  it('D-1019: a War Room tier step raises the quest budget through its Effectiveness (a merc\'s WP on a quest = BASE WP at its level x (1 + it))', () => {
+  it('D-1019, D-1103 point 1014: a War Room tier step raises the quest budget (a merc\'s WP on a quest = BASE WP at its level x rowPay: the row\'s Effectiveness target x (1 + the War Room\'s) / (1 + the row\'s tier steps))', () => {
     const s = rich();
-    expect(questWp(s, 5)).toBeCloseTo(P.base.wpBase + P.quest.wpPerLevel * 4);
+    expect(questWp(s, 5)).toBeCloseTo((P.base.wpBase + P.quest.wpPerLevel * 4) * rowPay(5, 0));
     const before = questBudget(s, 2, 'easy', questWp(s, 5));
     run(s, { t: 'buy', building: 'War Room', node: 't2' });
     week(s);
     const eff = buildingOutput(s, 'War Room') - 1;
     expect(eff).toBeGreaterThan(0);
-    expect(questWp(s, 5)).toBeCloseTo((P.base.wpBase + P.quest.wpPerLevel * 4) * (1 + eff));
+    expect(questWp(s, 5)).toBeCloseTo((P.base.wpBase + P.quest.wpPerLevel * 4) * rowPay(5, eff));
     expect(questBudget(s, 2, 'easy', questWp(s, 5))).toBeGreaterThan(before);
   });
   it('B7, B8: a Job building without a worker makes nothing; the War Room, Dormitory and Yard run without one', () => {

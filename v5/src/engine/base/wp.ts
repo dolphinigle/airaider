@@ -69,19 +69,6 @@ function projectedRun(s: GameState, b: BuildingState, act: Record<string, number
     .reduce((a, t) => a + (ne[t.id] ?? 1) * toggleShown(toggleLevel(b, t, act)), 0);
 }
 
-/** D-1105 (quest/board.ts MEDIUM_NODE; base cannot import quest): the War Room's upgrade that deals medium cards, a squad of three. */
-const MEDIUM = 'special:Medium quests';
-const WAR_ROOM = 'War Room', OFFICE = 'Contracts Office', BROKER = "Broker's Hall"; // D-1094 point 35: the Hall has no Job, its toggles on P.base.brokerW
-/** D-1026, D-1040: the War Room's W, its squad's base WP: the base work (workW at its level) of each of the company's best mercs by
- *  level, as many as its weekly squad holds (two; three once Medium quests deals cards of three, D-1105). */
-export function squadW(s: GameState, act: Record<string, number>): number {
-  return s.roster.mercs.map(m => m.level).sort((a, b) => b - a).slice(0, act[MEDIUM] ? 3 : 2).reduce((a, l) => a + workW(l), 0);
-}
-/** D-1026: the W of the two buildings whose toggles are not charged on their workers' work: the War Room's squad's base WP, the
- *  Contracts Office's side income at 0 Effectiveness by its tier (P.base.officeW); null for every other building. */
-const ownW = (s: GameState, name: string, act: Record<string, number>): number | null =>
-  (name === WAR_ROOM ? squadW(s, act) : name === OFFICE ? P.base.officeW[activeTier(act) - 1] ?? 0 : name === BROKER ? P.base.brokerW[activeTier(act) - 1] ?? 0 : null);
-
 /** The factor on a production building's goods (never on its work output): the week's Output event (D-0406) x the base's biome on
  *  the five gatherers (D-1125, world/map.ts biomeMult). The tile plan, the week's tiles and the Building card's tiles read it. */
 export const goodsMult = (s: GameState, name: string): number => outputMult(s, name) * biomeMult(s, name);
@@ -96,14 +83,13 @@ function tilePlan(s: GameState, b: BuildingState, st: Staff, E: number): TilePla
 /**
  * D-0800 (E-0352 point 6), D-1024: the base work W a building's output toggles are charged on, so a toggle adds its shown share of the
  * work it is paid on and returns P.base.toggleShown for its input at any tile count: a production building's the work its tiles take
- * (its tile plan with no toggle running), any other building's the workers' work (a Prestige building's included); D-1026: the War
- * Room's and the Contracts Office's their own W (ownW).
+ * (its tile plan with no toggle running), any other building's the workers' work (a Prestige building's included). D-1103 point 1014: only
+ * buildings with workers have toggles (the War Room's, the Contracts Office's and the Broker's Hall's are gone, with their own W).
  */
 export function toggleWork(s: GameState, name: string, o: Pick<WpOpts, 'ctx' | 'act' | 'staff'> = {}): number {
   const b = s.base.buildings[name];
   if (!b) return 0;
-  const act = o.act ?? activeNodes(s, b), own = ownW(s, name, act);
-  if (own != null) return own;
+  const act = o.act ?? activeNodes(s, b);
   const st = o.staff ?? staffOf(s, b, o.ctx ?? wpCtx(s), act);
   if (!isProduction(name) || !hasWorkerJob(name) || st.raw <= 0) return st.raw;
   return tilePlan(s, b, st, 1 + sumMods(buildingModParts(s, b, act, 0))).used;
@@ -130,7 +116,7 @@ export function buildingWp(s: GameState, name: string, o: WpOpts = {}): Wp {
   const tiled = isProduction(name) && hasJob;
   // D-0800: the toggles the stock covers on the work they are charged on (toggleWork); the plan with none running is that work
   const plan0 = tiled && st.raw > 0 && o.run == null && outputToggles(s, b, act).length ? tilePlan(s, b, st, 1 + sumMods(buildingModParts(s, b, act, 0))) : undefined;
-  const run = o.run ?? projectedRun(s, b, act, plan0 ? plan0.used : ownW(s, name, act) ?? st.raw);
+  const run = o.run ?? projectedRun(s, b, act, plan0 ? plan0.used : st.raw);
   const mods = buildingModParts(s, b, act, run);
   const E = 1 + sumMods(mods);
   // D-0549: a production building's Base WP is the work its tiles take (the plan runs before the sum: min(the workers' work, the workable tiles))

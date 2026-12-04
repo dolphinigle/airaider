@@ -430,7 +430,7 @@ No building holds a relic (D-1179); since D-1103 point 711 the relic the unit ho
 
 ### 3.6 Quests and progress
 
-**R42. The quest budget = (mercs × the merc WP at the threat's level + the balanced pack's items ÷ the Arsenal's Effectiveness) × the difficulty's multiplier;** the merc WP's Effectiveness is the War Room's. The balanced pack is one item a merc of the difficulty's squad of 3 (R9): medium three T1, hard two T1 + one T3, nightmare one T1/T2 + one T3 + one T4; easy carries none. The last column is the share of the difficulty's quests winnable with the balanced pack: that share is won for sure, the rest cannot be won; no in-fight luck is budgeted. The one quest table:
+**R42. The quest budget = (mercs × the merc WP at the threat's level + the balanced pack's items ÷ the Arsenal's Effectiveness) × the difficulty's multiplier;** the merc WP's Effectiveness is the row's target, x the War Room's own over the row's tier steps (D-1103 point 1014: `rowPay`; the War Room has no toggles, so on schedule it pays the row's). The balanced pack is one item a merc of the difficulty's squad of 3 (R9): medium three T1, hard two T1 + one T3, nightmare one T1/T2 + one T3 + one T4; easy carries none. The last column is the share of the difficulty's quests winnable with the balanced pack: that share is won for sure, the rest cannot be won; no in-fight luck is budgeted. The one quest table:
 
 | Quest | Multiplier | Balanced pack | Quests winnable with it |
 |---|---|---|---|
@@ -522,7 +522,7 @@ No building holds a relic (D-1179); since D-1103 point 711 the relic the unit ho
 - **Check:** `R52` (no purchase counted before its building's tier).
 - **Status:** holds.
 
-**R53. The War Room's Effectiveness raises the quest budget; the Contracts Office's raises the side incomes** (each offer's S × (1 + the office's E) ÷ (1 + the row's target)); its prices come from the peg. Quest stars are retired.
+**R53. The War Room's Effectiveness raises the quest budget; the Contracts Office's raises the side incomes; the Broker's Hall's its requests** (each pays at the row's Effectiveness target × (1 + the building's E) ÷ (1 + the row's tier steps, `STEPS`): D-1103 point 1014, `rowPay`; none of the three has workers or toggles, so its E is its tier steps and T5, and on schedule it pays the table's); its prices come from the peg. Quest stars are retired.
 - Designer: "same with contract office, effectiveness should incraese reward budget too." / "i think we can retier starred quests?" (D-1019); "this "peg" number ... should be how you derive what is the multiplier for good request prices, mercenary borrowing prices, etc." (2026-11-18).
 - **Reads:** Lv 3 / 9 / 14 / 19; the office block.
 - **Check:** `R53` (an offer's S = the side incomes / the tier's offers).
@@ -1704,12 +1704,6 @@ R18, R19.
 | Captive Market | Clean Smocks | T2 | basic clothes (T2) | 5 | 1.01 | 2.12 | 3.63 |
 | Captive Market | Washed for Sale | T3 | soap (T3) | 7.5 | - | 0.99 | 1.69 |
 | Captive Market | Dressed for Sale | T4 | fine clothes (T4) | 10 | - | - | 0.82 |
-| Broker's Hall | Pipe Smoke | T2 | pipeweed (T2) | 5 | 1.01 | 2.12 | 3.63 |
-| Broker's Hall | Resin Hookahs | T3 | sweet resin (T3) | 7.5 | - | 0.99 | 1.69 |
-| Broker's Hall | Fine Liqueur | T4 | liqueur (T4) | 10 | - | - | 0.82 |
-| War Room | Maps | T2 | parchment (T1) | 15 | 9.89 | 20.77 | 35.60 |
-| War Room | War Table | T3 | figurines (T3) | 22.5 | - | 2.96 | 5.07 |
-| War Room | Field Surgeons | T4 | medicines (T4) | 30 | - | - | 2.45 |
 | Inn | Free Grog | T2 | grog (T2) | 5 | 1.01 | 2.12 | 3.63 |
 | Inn | Ale | T3 | beer (T3) | 7.5 | - | 0.99 | 1.69 |
 | Inn | Feast | T4 | feast (T4) | 10 | - | - | 0.82 |
@@ -1722,9 +1716,6 @@ R18, R19.
 | Training Pit | Leashes | T2 | rope (T1) | 5 | 3.30 | 6.92 | 11.87 |
 | Training Pit | Weapons Drill | T3 | armaments (T3) | 7.5 | - | 1.57 | 2.69 |
 | Training Pit | Opium Haze | T4 | opium (T4) | 10 | - | - | 0.82 |
-| Contracts Office | Ink and Seals | T2 | ink (T2) | 6.9 | 1.39 | 3.70 | 10.64 |
-| Contracts Office | Wine | T3 | wine (T3) | 13.1 | - | 1.72 | 4.95 |
-| Contracts Office | Tea | T4 | tea (T4) | 29.3 | - | - | 6.77 |
 | Embassy | Sealed Letters | T2 | ink (T2) | 5 | 1.01 | 2.12 | 3.63 |
 | Embassy | Diplomatic Wine | T3 | wine (T3) | 7.5 | - | 0.99 | 1.69 |
 | Embassy | Gifts of State | T4 | jewelry (T4) | 10 | - | - | 0.82 |
@@ -1988,7 +1979,7 @@ Only what no ruling settles yet (E-0383's fix pass):
 17. **"Mostly scary" late** (D-1126's open question 1; R110, R111): the scheme's gates are all in weeks 10-35 and its weights symmetric by star, so from week 35 the pool never changes: good events outnumber the bad 2 : 1 at every tier and a 3★ or bigger bad one comes about once in 20 weeks (mostly the escape). No existing formula ramps it; a week or tier ramp (the scariness curve by tier, the good side's weight falling, or the good side a step under the bad per star as D-1126 had) is a design call.
 18. *(settled: the Windfall Cart's size was a bug, D-1103 point 505; D-1131: 1-2 × a merc's WP as the table reads it, base WP × (1 + the row's Effectiveness) at the board's world level, R111)*
 19. **A danger on a quest of 2-3 fights** (R117, E-0410): the stronger normal fights wear the squad more and the wear reaches the boss (R101's S ÷ S′), so Blood Moon is × 1.57 the threat on 2 fights (a merc falls before the boss on 3: past the closed form), a regional danger × 1.34 / 1.49, Dread Fog × 2 on 2 (a merc falls on 3), against the pay's × 1.4 / 1.25 / 2: the "same share" holds on one fight only. Pay by the card's fights (rewards = the threat − 1: +57%, +34% / +49%), keep the shown +40% / +25% (simple to read, a little short), or put the danger on the boss's fight only?
-20. **The War Room's toggles in the quest budget** (R42, R1, E-0410): the engine's budget reads the War Room's Effectiveness with its toggles at their shown size, twice their net (base/wp.ts), and charges their goods on the squad's base WP, while the paper budgets at the row's net Effectiveness and its Morale goods leave the War Room's toggle goods out (nightmare at Lv 19: the engine's budget +81.8 WP, +16%; the uncharged goods 32.7 WP a week). Change the engine (the budget at the net) or the paper (the shown size with its goods charged)?
+20. *(settled: D-1103 point 1014: the War Room, the Contracts Office and the Broker's Hall have no toggles; each pays at the row's Effectiveness target x its own over the row's tier steps, as the paper always budgeted)*
 
 21. **T1 now lasts 39.5 weeks** (R50, D-1139): every production building opens at T1 (D-1103 points 526, 547), so T1's tree holds 98 purchases (their research and Build, their T1 yields, every building's T2 step bought in T1; was about 50), and at 2 a week with `BOUGHT` 0.8 Lv 4-6 take 10.8 weeks each (was 5.6; Lv 1-3 stay the designer's 1 / 2 / 4). Derived, and game length is not a target (D-1032). The one number that could move it is `BOUGHT` (Claude's 0.8, the share of a tier's purchases a company buys by its peak, one number for every tier): a company may not open every workshop in T1. **Lean: keep** (derived; the pressure stays, gold has a use at every level).
 22. **The thralls' Terror per good at 2 / 4 / 4 / 4 options** (D-1103 points 606, 608): Claude's lean taken so the pass was not blocked: the mercs' formula unchanged (R38), so a dread item draws Y 0.202 / 0.661 / 1.420 / 2.938 WP and a thrall's upkeep stays the peg's (R37): no number moved. **Lean: keep.**

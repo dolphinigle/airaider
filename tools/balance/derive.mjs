@@ -1230,7 +1230,7 @@ function deriveOnce(C) {
   D.supplyMult = T.GOODS_MARKUP.map(m => (1 + m) / 2); // D-1085: halfway between a good's value and its stall price, by the good's tier
   D.office = D.mid.map((r, i) => {
     const S = r.side / T.OFFERS[i], bundle = S / (D.supplyMult[i] - 1); // a good of the office's own tier
-    return { tier: i + 1, L: r.L, side: r.side, offers: T.OFFERS[i], S, supplyWp: [r1(bundle * (1 - T.SUPPLY_SPREAD)), r1(bundle * (1 + T.SUPPLY_SPREAD))], loanFeeMult: r2((r.p + S) / r.base), buyerMult: r2(1 + S / D.priceWp[i]), targetEff: r3(r.eff), officeW: r1(r.side / (1 + r.eff)) };
+    return { tier: i + 1, L: r.L, side: r.side, offers: T.OFFERS[i], S, supplyWp: [r1(bundle * (1 - T.SUPPLY_SPREAD)), r1(bundle * (1 + T.SUPPLY_SPREAD))], loanFeeMult: r2((r.p + S) / r.base), buyerMult: r2(1 + S / D.priceWp[i]), targetEff: r3(r.eff) }; // D-1103 point 1014: no officeW (the office has no toggles)
   });
 
   // S an offer at every level (the engine reads it at the board's threat level, D-1035): the peg on the weekly quest's surplus, whether or not
@@ -1238,6 +1238,7 @@ function deriveOnce(C) {
   D.surplusWp = rows.map(r => r1((T.SIDE_PEG * Math.max(0, r.wq.expected)) / T.OFFERS[r.tier - 1]));
   for (const r of rows) if (r.side > Math.max(0, r.wq.expected) + 1e-9) bad('R46', `Lv ${r.L}: side incomes ${r2(r.side)} WP over the quest's spendable surplus ${r2(r.wq.expected)}`, 'SIDE_PEG');
   D.effTarget = Object.keys(T.EFF).map(Number).sort((a, b) => a - b).map(L => [L, T.EFF[L]]);
+  D.stepTarget = Object.keys(T.STEPS).map(Number).sort((a, b) => a - b).map(L => [L, T.STEPS[L]]); // D-1103 point 1014
 
   // ---------------------------------------------------------- 12. Effectiveness sources
   const ef = (D.eff = { tierStep: T.STEPS[6], toggleNet: T.TOGGLE_NET, toggleShown: T.TOGGLE_SHOWN, goldLevelPct: T.GOLD_LEVEL_PCT });
@@ -1268,7 +1269,7 @@ function deriveOnce(C) {
   // every output toggle in the tree: what one worker's building draws a week at each step, at that step's tier's middle level. A step is
   // a tier (T2 / T3 / T4: net 25 / 35 / 45%); a toggle starts at its own tier's step and is raised a tier with the building's supplies upgrade
   ef.toggles = C.buildings.flatMap(b => b.nodes.filter(n => n.kind === 'toggle' && !n.item).map(n => {
-    const W = L => (b.name === 'Contracts Office' ? D.office[tierOf(L) - 1].officeW : b.name === 'War Room' ? rowSquad(L) * BASE(L) : BASE(L)), g = n.consumes[0];
+    const W = L => BASE(L), g = n.consumes[0]; // D-1103 point 1014: only buildings with workers have toggles (one worker's base work)
     return { building: b.name, name: n.label, tier: n.tier, good: g, goodTier: goods[g]?.tier, W: W(T.TIER_MID[n.tier - 1]), units: [2, 3, 4].map(step => (step >= n.tier ? r2((T.TOGGLE_NET[step - 2] * W(T.TIER_MID[step - 1])) / val(g)) : null)) };
   }));
   for (const t of ef.toggles) for (const u of t.units.filter(x => x != null)) if (!(u >= T.TOGGLE_MIN && u <= 60)) bad('R18', `${t.building}'s ${t.name} draws ${u} ${t.good} a week on one worker`, `${t.good}'s unit (R79)`); // every step (D-1103 point 977: was the first step's only)
@@ -1414,12 +1415,9 @@ function deriveOnce(C) {
     // the held at its level's reach, so it pays the week that level is reached (at least 1: the first Prestige made, so the 1★ box is won in play, not at setup)
     const at = Math.max(1, Math.floor(pr.held[L - 1] + 1e-9));
     return { after, at, star, worth: Math.round(row(L).progress * T.WP_TO_GOLD), L, week: wk }; }); // D-1099 point 23: a week of progress where it lands
-  // the Broker's Hall (captives.md section 4): a request's budget = the ask's training WP x the multiplier x (1 + the Hall's E); its bonus over
-  // the captive's full price (mult - 1) x the ask's WP a week of its Trainers' work; its toggles' W (P.base.brokerW, the office's rule: the
-  // building's own pay at 0 Effectiveness) = easy's (mult - 1) x the Pit's Trainers' base WP a week at the tier's middle level (one Trainer,
-  // two from tier 3: the second Trainer place, captives.md section 3)
-  lo.broker = [1, 2, 3, 4].map(t => { const L = T.TIER_MID[t - 1], tr = t >= 3 ? 2 : 1, m = C.P.broker?.mult ?? { easy: 1.75, medium: 2, hard: 3, nightmare: 4 };
-    return { t, L, trainers: tr, W: r1((m.easy - 1) * tr * BASE(L)), perWpEasy: m.easy - 1, perWpQuest: (T.QUEST.easy.mult - 1) }; });
+  // the Broker's Hall (captives.md section 4): a request's budget = the ask's training WP x the multiplier x (1 + the row's E: the engine's
+  // rowPay, the Hall upgraded on schedule); its bonus over the captive's full price (mult - 1) x the ask's WP a week of its Trainers' work
+  // D-1103 point 1014: the Hall has no toggles, so no W of its own (was lo.broker, its toggles' W by tier)
   // the captive request's budget (captives.md section 4, D-1096 section 30): an easy ask of two lessons to L (Obedience and one skill), each
   // XP(L) = w(L) x 10 x (WP(L) - WP(1)) (the skill XP table, w(L) 2 / 3 / 4 weeks at Lv 1 / 11 / 21), so its training WP = 2 XP(L) / 10 at
   // 10 XP a WP; budget = that x 1.75 x (1 + the Hall's E, the row's target); the bonus over the captive's price (mult - 1) x the ask;

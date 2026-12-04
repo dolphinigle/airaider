@@ -3456,42 +3456,6 @@
    "good": "fine clothes"
   },
   {
-   "building": "Broker's Hall",
-   "tier": 2,
-   "label": "Pipe Smoke",
-   "good": "pipeweed"
-  },
-  {
-   "building": "Broker's Hall",
-   "tier": 3,
-   "label": "Resin Hookahs",
-   "good": "sweet resin"
-  },
-  {
-   "building": "Broker's Hall",
-   "tier": 4,
-   "label": "Fine Liqueur",
-   "good": "liqueur"
-  },
-  {
-   "building": "War Room",
-   "tier": 2,
-   "label": "Maps",
-   "good": "parchment"
-  },
-  {
-   "building": "War Room",
-   "tier": 3,
-   "label": "War Table",
-   "good": "figurines"
-  },
-  {
-   "building": "War Room",
-   "tier": 4,
-   "label": "Field Surgeons",
-   "good": "medicines"
-  },
-  {
    "building": "Inn",
    "tier": 2,
    "label": "Free Grog",
@@ -3544,24 +3508,6 @@
    "tier": 4,
    "label": "Opium Haze",
    "good": "opium"
-  },
-  {
-   "building": "Contracts Office",
-   "tier": 2,
-   "label": "Ink and Seals",
-   "good": "ink"
-  },
-  {
-   "building": "Contracts Office",
-   "tier": 3,
-   "label": "Wine",
-   "good": "wine"
-  },
-  {
-   "building": "Contracts Office",
-   "tier": 4,
-   "label": "Tea",
-   "good": "tea"
   },
   {
    "building": "Embassy",
@@ -6642,38 +6588,14 @@
      "tier": 1
     },
     {
-     "kind": "toggle",
-     "name": "Pipe Smoke",
-     "tier": 2,
-     "consumes": [
-      "pipeweed"
-     ]
-    },
-    {
      "kind": "special",
      "name": "Reward targeting",
      "tier": 2
     },
     {
-     "kind": "toggle",
-     "name": "Resin Hookahs",
-     "tier": 3,
-     "consumes": [
-      "sweet resin"
-     ]
-    },
-    {
      "kind": "special",
      "name": "Hard Requests",
      "tier": 3
-    },
-    {
-     "kind": "toggle",
-     "name": "Fine Liqueur",
-     "tier": 4,
-     "consumes": [
-      "liqueur"
-     ]
     },
     {
      "kind": "special",
@@ -6696,14 +6618,6 @@
    "opens": null,
    "upgrades": [
     {
-     "kind": "toggle",
-     "name": "Maps",
-     "tier": 2,
-     "consumes": [
-      "parchment"
-     ]
-    },
-    {
      "kind": "special",
      "name": "Medium quests",
      "tier": 2
@@ -6714,25 +6628,9 @@
      "tier": 2
     },
     {
-     "kind": "toggle",
-     "name": "War Table",
-     "tier": 3,
-     "consumes": [
-      "figurines"
-     ]
-    },
-    {
      "kind": "special",
      "name": "Hard quests",
      "tier": 3
-    },
-    {
-     "kind": "toggle",
-     "name": "Field Surgeons",
-     "tier": 4,
-     "consumes": [
-      "medicines"
-     ]
     },
     {
      "kind": "special",
@@ -7029,32 +6927,7 @@
     "text": "a board of offers a week"
    },
    "opens": null,
-   "upgrades": [
-    {
-     "kind": "toggle",
-     "name": "Ink and Seals",
-     "tier": 2,
-     "consumes": [
-      "ink"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Wine",
-     "tier": 3,
-     "consumes": [
-      "wine"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Tea",
-     "tier": 4,
-     "consumes": [
-      "tea"
-     ]
-    }
-   ],
+   "upgrades": [],
    "prestigeBonus": "",
    "note": "Supply and Merc loan offers (no relic offers); each tier step adds offers, dearer goods and the other kinds. No Job; its Effectiveness raises what the offers pay."
   },

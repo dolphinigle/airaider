@@ -10,7 +10,7 @@
 // target (officePay). Thrall loans, prisoner orders and competitions stay cut (D-0428). Choice ids: ca<n> accept a Supply, cl<n>m<merc>
 // loan merc m, cx<n> cancel a loan, cd<n> decline (n = the offer's place on the board).
 
-import { P, workW } from '../params';
+import { P, stepTarget, workW } from '../params';
 import { GOODS, type SkillName } from '../data';
 import type { CaptiveOffer, Choice, ContractsCommand, ContractsState, GameEvent, GameState, LoanOffer, Merc, Offer, OfferKind, Relic, RelicOffer, SupplyOffer } from '../types';
 import { chance, int, pick, weighted } from '../rng';
@@ -42,28 +42,24 @@ export const clientOf = (s: GameState, id: string): string => hashPick(`${s.seed
 // ------------------------------------------------------------ reads
 
 /** A [level, value] table read at a level, linear between its rows (the first and last hold beyond them). */
-function rowAt(rows: [number, number][], level: number): number {
-  for (let i = 0; i < rows.length - 1; i++) { const [a, x] = rows[i]!, [b, y] = rows[i + 1]!; if (level <= b) return level <= a ? x : x + ((y - x) * (level - a)) / (b - a); }
-  return rows[rows.length - 1]![1];
-}
-/** D-1019: the key table's target Effectiveness at a level (P.contracts.effTarget; 0.5 = +50%). */
-export const effTarget = (level: number): number => rowAt(P.contracts.effTarget, level);
+export { effTarget, stepTarget } from '../params';
 /**
  * D-1019 (balance-numbers.md, the office table): what an offer pays over what it takes, now. `level`: the board's threat level (the
  * quest board's world level: the side incomes are pegged to the weekly quest's surplus, D-1035); `eff` the office's Effectiveness and
- * `target` the level's (0.5 = +50%); `wp` = P.contracts.surplusWp at the level x (1 + eff) / (1 + target), so an office at its target
+ * `target` the tier steps the level's row expects (D-1103 point 1014: no toggles); `wp` = P.contracts.surplusWp at the level x (1 + eff) / (1 + target), so an office at its target
  * pays the table's S; `gold` that at the peg. Stamped into each offer's price when it is dealt.
  */
 export interface OfficePay { level: number; eff: number; target: number; wp: number; gold: number }
 export function officePay(s: GameState): OfficePay {
-  const c = P.contracts, level = worldLevel(s, worldSquad(s)), eff = buildingEff(s, OFFICE), target = effTarget(level);
+  // D-1103 point 1014: the target is the row's tier steps (the office has no toggles): the surplus is the table's at its Effectiveness row
+  const c = P.contracts, level = worldLevel(s, worldSquad(s)), eff = buildingEff(s, OFFICE), target = stepTarget(level);
   const wp = (c.surplusWp[Math.min(c.surplusWp.length, Math.max(1, level)) - 1] ?? 0) * (1 + eff) / (1 + target);
   return { level, eff, target, wp, gold: Math.round(wp * P.base.wpToGold) };
 }
 /** The pay rule in words, for the screens' tips. */
 export function payRule(s: GameState): string {
   const p = officePay(s), pc = (x: number): string => `${Math.round(x * 100)}%`;
-  return `Every offer pays what it takes + ${p.gold} gold: the surplus at Threat Lv ${p.level} × (1 + the office's Effectiveness ${pc(p.eff)}) ÷ (1 + the level's target ${pc(p.target)})`;
+  return `Every offer pays what it takes + ${p.gold} gold: the surplus at Threat Lv ${p.level} × (1 + the office's Effectiveness ${pc(p.eff)}) ÷ (1 + the tier steps expected ${pc(p.target)})`;
 }
 /** D-0644: the office's row of P.contracts.byTier at a tier (1-4). */
 export const officeRow = (tier: number) => P.contracts.byTier[Math.max(1, Math.min(P.contracts.byTier.length, tier)) - 1]!;

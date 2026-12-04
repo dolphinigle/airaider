@@ -14,7 +14,7 @@ const pct = (x: number): string => `${Math.round(x * 100)}%`;
 
 export function ToggleCard({ s, cs, send, name }: { s: GameState; cs: Choice[]; send: Send; name: string }) {
   const b = s.base.buildings[name]!, act = activeNodes(s, b), k = buildingKey(s, name), work = toggleWork(s, name);
-  const ts = treeOf(name).filter(n => n.kind === 'toggle' && act[n.id]);
+  const ts = treeOf(name).filter(n => n.kind === 'toggle' && !n.item && act[n.id]); // D-1103 point 1014: a need's items are not toggles (the Needs screen's)
   const idle = k.idle && work <= 0;
   return (
     <div className={`htg-card${ts.length ? '' : ' none'}`} data-testid="toggle-card" data-building={name}>

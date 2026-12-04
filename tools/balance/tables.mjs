@@ -43,7 +43,7 @@ export const BLOCKS = {
     md(['Inn / Captive Market at Lv', 'One worker\'s base WP', 'Effectiveness (whole, toggles on, as shown)', 'Ticket IR = k x WP x E'], lo.innIr.map(x => [x.L, f(x.b), pct(x.E), pct(x.ir)])),
     '',
     `k = ${lo.ticketIrPerWp} (INN_IR_TOP ${T.INN_IR_TOP} / (base WP x E, its toggles on at what they show) at Lv ${T.MAX_LEVEL}). `+
-    `The Broker's Hall's toggles' W by tier: ${lo.broker.map(b => b.W).join(' / ')} WP; a reroll ${lo.reroll} gold.`].join('\n'); },
+    `A reroll ${lo.reroll} gold.`].join('\n'); },
 
   // D-1165: a price a half-tier, at its middle row (TIER_START / TIER_MID / TIER_PEAK), goods included; a worker slot keeps its tier's
   // price (Lv 3 / 9 / 14 / 19) and a tier step its peak row's
@@ -52,8 +52,8 @@ export const BLOCKS = {
       return [`T${1 + h / 2}`, D.halfLevels[h].map(x => f(x, 2)).join(' to '), f(L, 2), f(at(r => r.progress)), f(T.PURCHASES[t - 1], 2), f(D.halfWp[h]), D.halfGold[h], f(D.cost.half[h][0]), D.cost.half[h][1], D.cost.materials[h].map(l => `${l.line}: ${l.mats.map(m => `${f(m.units, 2)} ${m.good}`).join(' + ')}`).join('; '), D.countHalf[h].all, f(D.treePerHalf[h], 2), D.prestige.purchase[t - 1]]; })),
     '', `D-1103 point 669: a half lasts as long as its purchases take: TX ends where the tier's TX purchases run out at its rate (${(D.halfUsed ?? D.halfB).tiers.map(x => `T${x.t} at week ${f(x.week)}, Lv ${f(x.level, 2)}: ${pct(x.share)} of its ${f(x.weeks)} weeks`).join('; ')}); each half is priced at its middle week, a fractional row read between its two rows (the paper's lerp). A worker slot keeps its tier's one price (D-1066: its own ladder), the key table's at the tier's middle row: ${D.mid.map((r, i) => `T${i + 1} Lv ${r.L} ${f(r.price)} WP (${f(D.cost.row[i][0])} WP + ${D.cost.row[i][1]} gold)`).join('; ')}; it pays its tier's TX materials. A tier step its peak row's (D-1103 point 620): ${D.stepLevels.map((L, i) => `T${i + 1} -> T${i + 2} Lv ${L} ${f(D.cost.tierStep[i][0])} WP + ${D.cost.tierStep[i][1]} gold`).join('; ')}.`].join('\n'),
 
-  office: D => md(['Office tier', 'Priced at Lv', 'Side incomes a week (WP)', 'Offers a week', 'Surplus an offer, S (WP)', 'Supply bundle (WP), paid 1.5x', 'Loan fee (x the merc\'s base work)', 'Relic / Captive buyer (x the floor)', 'The row\'s Effectiveness', 'Its W for toggles (side income at 0%)'],
-    D.office.map(o => [`T${o.tier}`, o.L, f(o.side), o.offers, f(o.S), `${o.supplyWp[0]}-${o.supplyWp[1]}`, o.tier < 2 ? '-' : `${o.loanFeeMult}x`, o.tier < 2 ? '-' : `${o.buyerMult}x`, pct(o.targetEff), o.officeW])),
+  office: D => md(['Office tier', 'Priced at Lv', 'Side incomes a week (WP)', 'Offers a week', 'Surplus an offer, S (WP)', 'Supply bundle (WP), paid 1.5x', 'Loan fee (x the merc\'s base work)', 'Relic / Captive buyer (x the floor)', 'The row\'s Effectiveness'],
+    D.office.map(o => [`T${o.tier}`, o.L, f(o.side), o.offers, f(o.S), `${o.supplyWp[0]}-${o.supplyWp[1]}`, o.tier < 2 ? '-' : `${o.loanFeeMult}x`, o.tier < 2 ? '-' : `${o.buyerMult}x`, pct(o.targetEff)])),
 
   units: D => md(['Lv', 'Merc WP', 'Morale share', '**Morale a merc (WP a week)**', 'shown', 'Manpower', '**Prestige held (company WP)**', 'shown', 'Prestige a merc (WP)'],
     [1, ...T.TIER_PEAK].map(L => { const r = D.rows[L - 1]; return [L, f(r.p, 2), pct(r.share), `**${f(r.moraleMerc, 1)}**`, Math.round(r.moraleMerc * T.POINTS_PER_WP), r.m, `**${f(r.prestige, 1)}**`, Math.round(r.prestige * T.POINTS_PER_WP), f(r.prestige / r.m, 1)]; })),

@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, questBudget, questWp, step, wage, workW } from '../src/engine';
+import { rowPay } from '../src/engine/params';
 import { balancedMerc, edgeLast, makeFoes } from '../src/engine/fight';
 import { stepHp } from '../src/engine/fight/steps';
 import { sameCmd } from '../src/engine/util';
@@ -152,7 +153,8 @@ describe('params follow docs/design/balance.md', () => {
     expect([1, 9, 14, 20].map(level => wage({ ...m, level }))).toEqual([2, 11, 20, 33]); // balance.md: 2 × W × (1 + 0.06(L − 1)) (D-0526)
   });
   it('D-1019: quest budgets follow (mercs x merc WP + the balanced pack / the Arsenal\'s E) x the multiplier, at the peg', () => {
-    const s = newGame({ seed: 1 }), q = P.quest, wp = (L: number): number => P.base.wpBase + q.wpPerLevel * (L - 1); // no War Room Effectiveness, no Arsenal
+    // D-1103 point 1014: the row's Effectiveness target x the War Room's own (0 at T1) over the row's tier steps; no Arsenal
+    const s = newGame({ seed: 1 }), q = P.quest, wp = (L: number): number => (P.base.wpBase + q.wpPerLevel * (L - 1)) * rowPay(L, 0);
     expect(questWp(s, 6)).toBeCloseTo(wp(6));
     expect(questBudget(s, 1, 'easy', questWp(s, 1))).toBe(Math.round(wp(1) * q.mult.easy! * P.base.wpToGold)); // easy: no pack
     expect(questBudget(s, 3, 'medium', questWp(s, 6))).toBe(Math.round((3 * wp(6) + 3 * q.itemWp[0]! * wp(6)) * q.mult.medium! * P.base.wpToGold)); // D-1104, D-1105: a squad of 3, one T1 a merc

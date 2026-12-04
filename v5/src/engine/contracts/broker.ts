@@ -16,7 +16,7 @@
 // Choice ids (the 'contracts' screen, the one requests screen, D-1096 point 19): hf<n>u<captive id number> fill request n, hr<n> reroll,
 // hl<L> set the slider, ht<kind> tick a reward lean. Draws from s.rng only when it deals (the week's own stream, week/dealWeek).
 
-import { P } from '../params';
+import { P, rowPay } from '../params';
 import { ALL_SKILLS, COMMON_SKILLS, GENDERS, raceWord, type SkillName } from '../data';
 import type { BrokerAsk, BrokerRequest, BrokerState, CaptiveRequest, Choice, ContractsCommand, GameEvent, GameState, Merc, RequestDifficulty } from '../types';
 import { chance, pick, shuffle } from '../rng';
@@ -82,8 +82,9 @@ export function askWeeks(L: number, levels: readonly number[]): number {
 export const brokerScale = (s: GameState): number => (P.broker.scale ?? [])[runs(s, BROKER_NIGHTMARE) ? 2 : runs(s, BROKER_HARD) ? 1 : 0] ?? 1;
 /** A difficulty's multiplier as it pays now: P.broker.mult x the route's factor (D-1173). */
 export const requestMult = (s: GameState, d: RequestDifficulty): number => (P.broker.mult[d] ?? 1) * brokerScale(s);
-/** D-1094 point 25: a request's budget in gold: the ask's XP x the difficulty's multiplier (D-1173: x the route's factor) x (1 + the Hall's Effectiveness). */
-export const requestBudget = (s: GameState, d: RequestDifficulty, askXp: number): number => Math.round(askXp * requestMult(s, d) * (1 + buildingEff(s, BROKER)));
+/** D-1094 point 25: a request's budget in gold: the ask's XP x the difficulty's multiplier (D-1173: x the route's factor) x the Hall's pay factor
+ *  at the asked level (D-1103 point 1014: rowPay, the row's Effectiveness target x the Hall's own over the tier steps; was x (1 + its Effectiveness)). */
+export const requestBudget = (s: GameState, d: RequestDifficulty, askXp: number, level = askedLevel(s)): number => Math.round(askXp * requestMult(s, d) * rowPay(level, buildingEff(s, BROKER)));
 
 /** Does a captive hold a request's trait? */
 const holdsTrait = (c: Merc, t: CaptiveRequest['trait']): boolean => !t || c.traits.some(x => x.name === t.value && (t.kind === 'trait' || x.kind === t.kind));
@@ -143,7 +144,7 @@ function dealTrait(s: GameState, d: RequestDifficulty): CaptiveRequest['trait'] 
 export function dealRequest(s: GameState, d: RequestDifficulty): CaptiveRequest {
   const L = askedLevel(s), levels = askLevels(d, L), skills = shuffle(s.rng, askable(s, d)).slice(0, levels.length);
   const asks: BrokerAsk[] = skills.map((skill, i) => ({ skill, level: levels[i]! }));
-  const trait = dealTrait(s, d), askXp = askXpOf(L, asks.map(a => a.level)), budget = requestBudget(s, d, askXp);
+  const trait = dealTrait(s, d), askXp = askXpOf(L, asks.map(a => a.level)), budget = requestBudget(s, d, askXp, L);
   const weeks = askWeeks(L, asks.map(a => a.level)), until = s.week + Math.max(1, Math.ceil(weeks * P.broker.leeway - 1e-9)) - 1;
   const half = Math.round(budget * goldShare(d)), odds = difficultyOdds(d); // D-1100: its difficulty's gold share, the rest loot
   const pull = loot(s, budget - half, { odds, gold: goldChance(d), level: L, from: 'contract', lean: brokerTargeting(s) ? s.broker?.lean ?? [] : [] });
@@ -191,7 +192,7 @@ export function brokerChoices(s: GameState): Choice[] {
   }
   for (let L = P.broker.minLevel; L <= sliderTop(s); L++) {
     if (L === askedLevel(s)) continue;
-    const easy = askXpOf(L, askLevels('easy', L)), budget = requestBudget(s, 'easy', easy);
+    const easy = askXpOf(L, askLevels('easy', L)), budget = requestBudget(s, 'easy', easy, L);
     out.push({ id: `hl${L}`, group: 'broker', cmd: { t: 'brokerLevel', level: L }, label: `Ask for Lv ${L} captives in new requests (an easy one pays about ${budget} gold and the captive's worth)`, preview: { level: L, budget } });
   }
   if (brokerTargeting(s)) for (const k of TARGET_KINDS) out.push({ id: `ht${k}`, group: 'broker', cmd: { t: 'brokerLean', kind: k }, label: `${b.lean.includes(k) ? 'Stop leaning' : 'Lean'} new requests' loot toward ${k}`, preview: { on: !b.lean.includes(k) } });

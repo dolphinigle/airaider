@@ -3,9 +3,10 @@
 // Contracts Office's toggles (D-1026), and the buildings that have none.
 import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, step, workW } from '../src/engine';
-import { SUPPLIES_NAME, TOGGLE_LIFT, applyBaseCommand, buildingWp, goodValue, runHomeWork, squadW, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, toggleUnits, toggleWork, treeOf, nodeCost } from '../src/engine/base';
+import { SUPPLIES_NAME, TOGGLE_LIFT, applyBaseCommand, buildingWp, goodValue, hasWorkerJob, runHomeWork, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, toggleUnits, toggleWork, treeOf, nodeCost } from '../src/engine/base';
 import { activeNodes } from '../src/engine/base/rules';
-import { BUILDINGS } from '../src/engine/data';
+import { BUILDINGS, BUILDING_NAMES } from '../src/engine/data';
+import { effTarget, rowPay, stepTarget } from '../src/engine/params';
 import { clone } from '../src/engine/util';
 import { autoPick } from '../src/cli/policy';
 import type { BaseCommand, GameEvent, GameState } from '../src/engine/types';
@@ -135,52 +136,26 @@ describe('a toggle\'s steps (D-1023) and its draw on the base work (D-1024)', ()
   });
 });
 
-describe('D-1026: the War Room and the Contracts Office get a toggle a tier; other buildings\' toggles', () => {
+describe('D-1026, D-1103 point 1014: toggles are on buildings with workers only', () => {
   const outs = (name: string): [string, number, string[]][] => treeOf(name).filter(n => n.kind === 'toggle' && !n.item).map(n => [n.label, n.tier, n.consumes ?? []]);
-  it('the six toggles, each drawing a good of its own tier', () => {
-    // D-1136: DEFAULT.toggles
-    expect(outs('War Room')).toEqual([['Maps', 2, ['parchment']], ['War Table', 3, ['figurines']], ['Field Surgeons', 4, ['medicines']]]);
-    expect(outs('Contracts Office')).toEqual([['Ink and Seals', 2, ['ink']], ['Wine', 3, ['wine']], ['Tea', 4, ['tea']]]);
-  });
   it('Morale and Captive buildings (the Torture Chamber and the Captive Market aside), the Arsenal, the Forge and the Warehouse have no output toggle; every production building has some, from tier 2', () => {
     // D-1103 point 982 (the designer: "isnt it a need building now?"): the Dormitory's candles, books and mail are Quarters need items, no output toggle
     expect(outs('Dormitory')).toEqual([]);
     expect(treeOf('Dormitory').filter(n => n.kind === 'toggle' && n.item).map(n => [n.label, n.tier])).toEqual(expect.arrayContaining([['Candlelit rooms', 2], ['Bookshelves', 3], ['Armour stands', 4]]));
     for (const [name, def] of Object.entries(BUILDINGS)) {
       if (name === 'Dormitory') continue; // checked above (point 982)
-      if (name === 'Torture Chamber' || name === 'Captive Market' || name === "Broker's Hall") { expect(outs(name).map(x => x[1]), name).toEqual([2, 3, 4]); continue; } // D-1094 point 35: the Hall's oil, spirits, fragrance // D-1064: Rawhide Whips, Chains, Binding Rites; D-1068: as the Inn's, Rope Lines, Cage Wagons, Binding Sigils (dark essence, the designer)
+      if (name === 'Torture Chamber' || name === 'Captive Market') { expect(outs(name).map(x => x[1]), name).toEqual([2, 3, 4]); continue; } // D-1094 point 35: the Hall's oil, spirits, fragrance // D-1064: Rawhide Whips, Chains, Binding Rites; D-1068: as the Inn's, Rope Lines, Cage Wagons, Binding Sigils (dark essence, the designer)
       if (def.category === 'Morale' || def.category === 'Captives' || ['Arsenal', 'Forge', 'Warehouse'].includes(name)) expect(outs(name), name).toEqual([]);
       if (def.category === 'Gatherers' || def.category === 'Workshops') { expect(outs(name).length, name).toBeGreaterThan(0); expect(Math.min(...outs(name).map(x => x[1])), name).toBeGreaterThanOrEqual(2); }
     }
   });
-  it('the War Room\'s W is its squad\'s base WP: its toggle counts in its Effectiveness and draws on it, with nobody working there', () => {
-    const s = rich();
-    const lv = s.roster.mercs.map(m => m.level).sort((a, b) => b - a);
-    expect(squadW(s, {})).toBeCloseTo(workW(lv[0]!) + workW(lv[1]!));
-    expect(squadW(s, { 'special:Medium quests': 1 })).toBeCloseTo(workW(lv[0]!) + workW(lv[1]!) + workW(lv[2]!));
-    buy(s, 'War Room', 't2', 'toggle:Maps');
-    const W = toggleWork(s, 'War Room');
-    expect(W).toBeCloseTo(squadW(s, activeNodes(s, s.base.buildings['War Room']!)));
-    s.stock.parchment = 0;
-    expect(E(s, 'War Room')).toBeCloseTo(1.1); // not covered: it does not run
-    s.stock.parchment = 100;
-    expect(E(s, 'War Room')).toBeCloseTo(1.1 + 2 * P.base.toggleNet[0]!); // net 25%
-    runHomeWork(s, [], []);
-    expect(s.base.flows.parchment!.drawn).toBeCloseTo((P.base.toggleNet[0]! * W) / goodValue('parchment'));
-    expect(s.base.output['War Room']).toBeCloseTo(1.1 + 2 * P.base.toggleNet[0]!);
-  });
-  it('the Contracts Office\'s W is its side income at 0 Effectiveness by its tier (P.base.officeW)', () => {
-    const s = rich();
-    run(s, { t: 'build', building: 'Contracts Office' });
-    expect(toggleWork(s, 'Contracts Office')).toBe(P.base.officeW[0]);
-    buy(s, 'Contracts Office', 't2', 'toggle:Ink and Seals');
-    expect(toggleWork(s, 'Contracts Office')).toBe(P.base.officeW[1]);
-    s.stock.ink = 100;
-    const before = E(s, 'Contracts Office');
-    s.base.buildings['Contracts Office']!.toggles['toggle:Ink and Seals'] = false;
-    expect(before - E(s, 'Contracts Office')).toBeCloseTo(2 * P.base.toggleNet[0]!);
-    s.base.buildings['Contracts Office']!.toggles['toggle:Ink and Seals'] = true;
-    runHomeWork(s, [], []);
-    expect(s.base.flows.ink!.drawn).toBeCloseTo((P.base.toggleNet[0]! * P.base.officeW[1]!) / goodValue('ink'));
+  it('D-1103 point 1014: only buildings with workers have output toggles; the War Room, the Contracts Office and the Broker\'s Hall pay at the row', () => {
+    for (const name of BUILDING_NAMES) if (!hasWorkerJob(name)) expect(treeOf(name).filter(n => n.kind === 'toggle' && !n.item).map(n => n.label), name).toEqual([]);
+    for (const name of ['War Room', 'Contracts Office', "Broker's Hall"]) expect(treeOf(name).some(n => n.id === TOGGLE_LIFT(3) || n.id === TOGGLE_LIFT(4)), name).toBe(false);
+    // a building upgraded on schedule (its Effectiveness the row's tier steps) pays the row's Effectiveness target; one behind a little less
+    for (const L of [1, 6, 11, 16, 21]) {
+      expect(rowPay(L, stepTarget(L))).toBeCloseTo(1 + effTarget(L), 9);
+      expect(rowPay(L, 0)).toBeCloseTo((1 + effTarget(L)) / (1 + stepTarget(L)), 9);
+    }
   });
 });

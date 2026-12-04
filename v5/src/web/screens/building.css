@@ -164,3 +164,6 @@
 /* D-1103 point 318: a buy's recipe materials (common.tsx RecipeNote), on the card under its line */
 .recipe-note { display: block; font-size: var(--t-xs); color: var(--ink); line-height: 1.35; overflow-wrap: anywhere; }
 .recipe-note .rn-good { white-space: nowrap; }
+/* D-1103 point 1014: a need's items, apart from the output toggles */
+.bs-serves { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+.bs-serves > b { font: 700 var(--t-sm)/1.2 var(--body); white-space: nowrap; }

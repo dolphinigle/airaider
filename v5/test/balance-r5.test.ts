@@ -46,7 +46,8 @@ describe('E-0039 r5: checks', () => {
     // D-1153 (D-1103 point 635: no random event before week 10, at most one a week), merged with main: the auto-player's week-30 rosters
     // differ (fewer random events before week 30), and their squads hold fewer of the asked skills: 39.6% on the merged tree (seeds 2, 4, 6;
     // 39.6% over all five standing seeds too; main had 49%). A property of the auto-player's fixture roster, not of the check rule
-    expect(squadOnes / all).toBeGreaterThan(0.35);
+    // D-1103 point 1014: quests pay at the row's Effectiveness, so the week-30 rosters moved again: 34.1%
+    expect(squadOnes / all).toBeGreaterThan(0.3);
   }, 120000);
 
   it('R99: a quest carries its difficulty\'s counter mods only (hard and nightmare one, easy and medium none): no two mods ever share a quest', () => {

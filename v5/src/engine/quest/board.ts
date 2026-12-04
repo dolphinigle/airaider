@@ -2,7 +2,7 @@
 // targeting. Design: docs/design/quests.md ("The board", "The quest card", "The value budget", "The War Room", Open details);
 // numbers: balance.md "Quests".
 
-import { P, levelValue } from '../params';
+import { P, levelValue, rowPay } from '../params';
 import { chance, float, int, pick, shuffle, weighted } from '../rng';
 import { BATTLE_MODS, DAMAGE_TYPES, ELITE_MODS, ENEMY_TYPE, ENEMY_TYPES, LOCATIONS, LOCATION_TYPES, LOCATION_TYPE_NAMES, WEATHER_LABEL, elementType, locationOf, type BattleMod, type Curio, type DamageType, type HazardKind, type HoldKind, type Location, locationAt, locationFoe, locationsFor, factionFoeType, type EnemyType, type SkillName } from '../data';
 import type { CheckPrize, Difficulty, Drop, GameState, Merc, Quest, QuestNode, QuestPlace, QuestThreat, Run, TargetKind } from '../types';
@@ -92,7 +92,7 @@ export function nextSquadStep(s: GameState): SquadStep | null {
  * D-1019: a merc's WP on a quest of `level`: BASE WP at that level (P.base.wpBase + P.quest.wpPerLevel a level above 1) × (1 + the
  * War Room's Effectiveness: the War Room is the squad's building). A company that neglects the War Room earns quests at base WP.
  */
-export const questWp = (s: GameState, level: number): number => (P.base.wpBase + P.quest.wpPerLevel * (level - 1)) * (1 + buildingEff(s, 'War Room'));
+export const questWp = (s: GameState, level: number): number => (P.base.wpBase + P.quest.wpPerLevel * (level - 1)) * rowPay(level, buildingEff(s, 'War Room')); // D-1103 point 1014: the row's Effectiveness target x the War Room's own over the tier steps (no toggles)
 /** D-1019: the difficulty's balanced pack in merc WP (P.quest.pack's tiers at P.quest.itemWp), before the Arsenal's discount: one item
  *  a merc of its squad (D-1104; D-1105: medium three T1). */
 export const packWp = (difficulty: Difficulty): number =>

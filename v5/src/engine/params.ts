@@ -66,6 +66,7 @@ export const P = {
     surplusWp: [0.3, 0.5, 1.4, 1.8, 2.2, 2.6, 3.3, 3.9, 4.6, 5.4, 6.2, 6.3, 7.3, 8.4, 9.5, 10.8, 12.9, 15.2, 17.5, 19.9, 22.6] as number[], // balance-numbers.md "office": S an offer by the board's level: SIDE_PEG x the weekly quest's whole surplus over its 1x part / the tier's offers (D-1058)
     // D-1019: the office's Effectiveness scales S: x (1 + its Effectiveness) / (1 + the level's target). The target is the key table's
     // Effectiveness row, [level, target], linear between (balance-numbers.md "Root targets": 0 / 0 / 10 / 50 / 120 / 250% at Lv 1 / 2 / 6 / 11 / 16 / 21)
+    stepTarget: [[1, 0], [6, 0.1], [11, 0.2], [16, 0.3], [21, 0.3]] as [number, number][], // D-1103 point 1014: balance.md's STEPS row, the tier steps a building has by the row (a toggle-less, worker-less building's whole Effectiveness)
     effTarget: [[1, 0], [2, 0], [6, 0.1], [11, 0.5], [16, 1.2], [21, 2.5]] as [number, number][], // balance-numbers.md "key-table": the Effectiveness row; was [[1, 0], [2, 0], [6, 0.1], [11, 0.5], [16, 1.2], [21, 2.4]]
     // Supply (D-0405, D-1025 point 3): pays supplyMult x the good's value, under every tier's Market price; its bundle is worth S / (supplyMult - 1) WP, so its surplus is S
     supplyMult: [1.25, 1.5, 2, 2.5] as number[], // balance-numbers.md "office": a Supply pays halfway between a good's value and its stall price, (1 + the goods markup) / 2 by the good's tier (D-1085); was [1.5]
@@ -289,13 +290,8 @@ export const P = {
     // (wp.ts toggleUnits), so it pays 2x its input (D-0302). Was toggleMod 0.25 and toggleInputShare 0.5 on WP x efficiency
     toggleNet: [0.25, 0.375, 0.5], // balance-numbers.md "effectiveness": a toggle's net by its step's tier (D-1023, D-1024); was [0.25, 0.35, 0.45] (D-1238: the relics' cut moved into the toggles)
     toggleShown: 2,
-    // D-1026 (Claude's reading): the Contracts Office's W for its toggles' draw, its side income a week at 0 Effectiveness, by its tier
-    // T1-T4. From the key table (balance-numbers.md): the side incomes at the tier's middle level (Lv 3 / 9 / 14 / 19: 2.1 / 8.3 /
-    // 35.2 / 103.2 WP) / (1 + that row's Effectiveness). The balancer's to re-derive. The War Room's W is its squad's base WP (wp.ts squadW)
-    officeW: [1.3, 6.9, 13.1, 29.3], // balance-numbers.md "office": the office's side income at 0 Effectiveness by its tier (its toggles' W, D-1026); was [1.3, 7, 13.2, 29.7]
-    // D-1026 (Claude's reading for the Broker's Hall, D-1094 point 35: no Job, as the War Room): the W its toggles are charged on, by its tier.
-    // PLACEHOLDER: derived by agent 4 (paper) from the key table (the requests' training WP a week at the tier's middle level); the office's numbers until then
-    brokerW: [1.5, 3.8, 11.3, 15] as number[], // balance-numbers.md "loot": the Broker's Hall's toggles' W by tier (the office's rule: the building's own pay at 0 Effectiveness): easy's (mult - 1) x the Pit's Trainers' base WP at the tier's middle level (one Trainer, two from tier 3); was [3.7, 10.5, 28.9, 50.3]
+    // D-1103 point 1014: the War Room, the Contracts Office and the Broker's Hall have no toggles (only buildings with workers do), so no W
+    // of their own (was officeW, brokerW, the War Room's squad's base WP); their pay reads rowPay (params rowPay)
     // D-1022, balance-numbers.md "Every source of Effectiveness" (the designer: "it should scale not linearly with the stars", "15% cap
     // for relic is kidan low."): a building relic adds relicModByStar by its slot score (D-1046), no cap. Placeholders for the
     // balancer, who sizes both to the building relic's share of the split (2.3 / 15 / 38% at Lv 11 / 16 / 21): here 5 points give 38%
@@ -333,8 +329,8 @@ export const P = {
       pct: 0.1, // balance-numbers.md "effectiveness": a gold level (D-1023); was +5%, D-0549): a good's tiles (production) or the building's mods (rules.ts buildingMods)
       baseGold: 2530, // balance-numbers.md "effectiveness": the first gold level costs one T4 purchase; was 4940
       growth: 1.5, // balance-numbers.md "effectiveness": each next gold level
-      prestige: 21, // balance-numbers.md "effectiveness": off production a gold level holds the T4 Prestige price; was 22
-      prestigeStep: 11, // balance-numbers.md "effectiveness": each next half of it more; was 12
+      prestige: 23, // balance-numbers.md "effectiveness": off production a gold level holds the T4 Prestige price; was 21 (D-1103 point 1014: 15 fewer upgrades, the toggles and their supplies steps)
+      prestigeStep: 12, // balance-numbers.md "effectiveness": each next half of it more; was 11 (D-1103 point 1014)
       prestigeCap: 5,        // a Prestige building's levels are capped at this many a named step it stands at (Build counts as the first; the 2026-11-09 brief's settled lean)
     },
     // D-0549: every gatherer and workshop has tiles the workers' Base WP fills (tiles.ts); placeholders for the balancer
@@ -1130,7 +1126,7 @@ innRows: [
     // D-1098 point 37, D-1099 points 9 and 11: the ticket rows' weights, fitted on paper to the counts a game the key table needs (recruits:
     // the manpower rows less the ladder's; captives: half of that, the designer's "captive tickets per game to be half of mercs for now";
     // relics: the relic slots the Effectiveness split fills). Written by tools/balance-apply.mjs; a row's own `weight` stands where absent
-    ticketWeights: { recruit: 0.462, captive: 0.262, relic: 1.24, box: 0.412 } as Record<string, number>, // D-1238: refitted after the orb rows (they weigh the relic row's) and the relic-ticket curve; was { recruit: 0.41, captive: 0.216, relic: 0.977, box: 0.353 } // balance-numbers.md "loot": D-1098 point 37, D-1099 points 9 and 11: each ticket row's weight fitted so loot deals the tickets a game the rows need: recruits = the Lv 21 manpower less the starters less the ladder's recruits; captives = half the recruits loot deals; relics (D-1179) = one relic a merc at each anchor's star from T1, less the ladder's relic Unknowns, each tier (the Reliquary's outside, as the Inn's: D-1103 point 710); the box row's so no difficulty deals a box in more than 10% of its quests at any level (R61, D-1100 point 14)
+    ticketWeights: { recruit: 0.509, captive: 0.297, relic: 1.37, box: 0.448 } as Record<string, number>, // D-1103 point 1014: refitted (15 fewer upgrades, a shorter paper game; was 0.462 / 0.262 / 1.24 / 0.412); D-1238: refitted after the orb rows (they weigh the relic row's) and the relic-ticket curve; was { recruit: 0.41, captive: 0.216, relic: 0.977, box: 0.353 } // balance-numbers.md "loot": D-1098 point 37, D-1099 points 9 and 11: each ticket row's weight fitted so loot deals the tickets a game the rows need: recruits = the Lv 21 manpower less the starters less the ladder's recruits; captives = half the recruits loot deals; relics (D-1179) = one relic a merc at each anchor's star from T1, less the ladder's relic Unknowns, each tier (the Reliquary's outside, as the Inn's: D-1103 point 710); the box row's so no difficulty deals a box in more than 10% of its quests at any level (R61, D-1100 point 14)
     // D-1097 points 8, 15: the easy quest's whole reward (gold) at each level, Lv 1 to 21: an item's value is this at its level. Written by
     // tools/balance-apply.mjs from the paper's quest('easy', L) (2 mercs to Lv 11, 3 from Lv 12, at the threat a level below, x 1.75 x 10 gold a WP)
     easyReward: [22, 32, 88, 113, 139, 166, 203, 244, 288, 336, 387, 458, 536, 619, 709, 804, 952, 1111, 1281, 1463, 1655] as number[], // D-1097 points 8, 15: the easy quest's whole reward (gold) at each level, Lv 1 to 21: an item's value is this at its level (the paper's quest('easy', L))
@@ -1364,6 +1360,20 @@ export type Params = typeof P;
 
 /** D-0302 / balance.md: worker output W at a skill level (decimal levels read unrounded, D-0298). */
 export const workW = (skill: number): number => P.base.wpBase + P.base.wpPerLevel * (skill - 1);
+/** A key-table row read at a level (linear between its rows). */
+export function rowAt(rows: readonly [number, number][], level: number): number {
+  for (let i = 0; i < rows.length - 1; i++) { const [a, x] = rows[i]!, [b, y] = rows[i + 1]!; if (level <= b) return level <= a ? x : x + ((y - x) * (level - a)) / (b - a); }
+  return rows[rows.length - 1]![1];
+}
+/** D-1019: the key table's target Effectiveness at a level (P.contracts.effTarget; 0.5 = +50%). */
+export const effTarget = (level: number): number => rowAt(P.contracts.effTarget, level);
+/** D-1103 point 1014: the tier steps a building has by a level's row (P.contracts.stepTarget): the whole Effectiveness the War Room, the
+ *  Contracts Office and the Broker's Hall should have there, with no workers and no toggles. */
+export const stepTarget = (level: number): number => rowAt(P.contracts.stepTarget, level);
+/** D-1103 point 1014 (the designer: "remove them and rebalance them as if the toggles do not exist"): what a worker-less building's pay is
+ *  multiplied by: the row's Effectiveness target (the paper's pay), x its own Effectiveness over the tier steps the row expects (the Contracts
+ *  Office's rule, R53), so a building upgraded on schedule pays the paper's and one behind a little less. `eff` its Effectiveness (0.3 = +30%). */
+export const rowPay = (level: number, eff: number): number => (1 + effTarget(level)) * (1 + eff) / (1 + stepTarget(level));
 
 /** The fight/HP table row for a whole level (clamped to the table; a decimal level rounds down to its row). */
 export const levelRow = (level: number) => P.fight.table[Math.min(P.fight.table.length, Math.max(1, Math.floor(level))) - 1]!;

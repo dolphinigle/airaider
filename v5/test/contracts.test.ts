@@ -46,8 +46,8 @@ describe('D-0405, D-0409: the office and the research gate', () => {
   it('the card: no Job (D-1096 point 38), no special upgrades (D-0644: the tier steps grow the board), a Quest-tab research root, built at tier 1', () => {
     expect(BUILDINGS[OFFICE]).toBeDefined();
     expect(JOBS[OFFICE]).toEqual([]);
-    expect(treeOf(OFFICE).filter(n => n.kind === 'special').map(n => n.label)).toEqual(['Fine supplies', 'Lavish supplies', 'T5 upgrade']); // D-1026: its toggles' step upgrades (D-1079: no tier-1 step); D-1122: every building's T5 upgrade
-    expect(treeOf(OFFICE).filter(n => n.kind === 'toggle').map(n => n.label)).toEqual(['Ink and Seals', 'Wine', 'Tea']); // D-1026; D-1136: DEFAULT.toggles
+    expect(treeOf(OFFICE).filter(n => n.kind === 'special').map(n => n.label)).toEqual(['T5 upgrade']); // D-1103 point 1014: no toggles, so no supplies steps // D-1026: its toggles' step upgrades (D-1079: no tier-1 step); D-1122: every building's T5 upgrade
+    expect(treeOf(OFFICE).filter(n => n.kind === 'toggle').map(n => n.label)).toEqual([]); // D-1103 point 1014: only buildings with workers have toggles (was Ink and Seals, Wine, Tea)
     expect(buildCost(OFFICE).gold).toBe(P.base.cost.half![0]![1]); // D-1165: a build is TX, here T1
     const node = RESEARCH_NODES[OFFICE]!;
     expect(node.section).toBe('Quest');
@@ -189,7 +189,7 @@ describe('D-0405: the weekly board', () => {
 
   it('D-1019: the pay rule is in words', () => {
     const { s } = office();
-    expect(payRule(s)).toBe(`Every offer pays what it takes + ${officePay(s).gold} gold: the surplus at Threat Lv ${officePay(s).level} × (1 + the office's Effectiveness ${Math.round(officePay(s).eff * 100)}%) ÷ (1 + the level's target ${Math.round(effTarget(officePay(s).level) * 100)}%)`);
+    expect(payRule(s)).toBe(`Every offer pays what it takes + ${officePay(s).gold} gold: the surplus at Threat Lv ${officePay(s).level} × (1 + the office's Effectiveness ${Math.round(officePay(s).eff * 100)}%) ÷ (1 + the tier steps expected ${Math.round(officePay(s).target * 100)}%)`); // D-1103 point 1014
   });
 
   it('a Supply pays above the good\'s value and below the Market\'s price, for every good (D-1025: the stall\'s markup by tier)', () => {
