@@ -32,10 +32,13 @@ def digest(path):
 def load_catalog():
     catalog = json.loads(CATALOG.read_text())
     tracks = catalog["hold"] + catalog["battle"]
-    for key in ("id", "download"):
+    for key in ("id", "download", "source_sha256"):
         if len({t[key] for t in tracks}) != len(tracks):
             raise ValueError(f"Duplicate {key}")
-    if len({(t["artist"].casefold(), t["title"].casefold()) for t in catalog["hold"]}) < 20:
+    works = {(t["artist"].casefold(), t["title"].casefold()) for t in tracks}
+    if len(works) != len(tracks):
+        raise ValueError("A composition appears more than once")
+    if len(catalog["hold"]) < 20:
         raise ValueError("The base needs at least twenty distinct works")
     for t in tracks:
         if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", t["id"]):
@@ -115,7 +118,8 @@ def master(track, cache):
     AUDIO.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=AUDIO) as tmp:
         temp = Path(tmp)
-        for season, output in outputs(track):
+        destinations = outputs(track)
+        for season, output in destinations:
             original = quartet_source(source, season, temp) if season else source
             loudness, peak, _ = levels(original)
             target = -21 if season == "winter" else -19
@@ -128,7 +132,8 @@ def master(track, cache):
                     "-metadata", f"artist={track['artist']}", "-metadata", f"license={track['license']}",
                     str(pending)])
             check_master(pending, season)
-            pending.replace(output)
+        for _, output in destinations:
+            (temp / output.name).replace(output)
             print(output.name, flush=True)
 
 
@@ -141,15 +146,21 @@ def check_master(path, season):
 
 
 def check(catalog):
-    valid = {t["slug"] for t in json.loads((ROOT / "docs/design/location-coverage.json").read_text())["locationTypes"]}
+    roster = json.loads((ROOT / "docs/design/location-coverage.json").read_text())
+    terrains = {t["slug"] for t in roster["locationTypes"]}
+    sites = {t["id"] for t in roster["locations"]}
     mapped = [t["location"] for t in catalog["battle"]]
-    if len(mapped) != len(set(mapped)) or set(mapped) != valid:
-        raise ValueError(f"Combat location coverage differs: {mapped} vs {sorted(valid)}")
+    if len(mapped) != len(set(mapped)) or not terrains.issubset(mapped) or set(mapped) - terrains - sites:
+        raise ValueError(f"Check missing, repeated or unknown combat locations: {mapped}")
     expected = set()
     for track in catalog["hold"] + catalog["battle"]:
         for season, path in outputs(track):
+            if path.name in expected:
+                raise ValueError(f"Two entries share {path.name}")
             expected.add(path.name)
             loudness, peak, duration = check_master(path, season)
+            if not 0 <= track.get("entry_seconds", 0) < duration - 1:
+                raise ValueError(f"Entry point outside {path.name}")
             print(f"{path.name}: {duration:.2f}s, {loudness:.1f} LUFS, {peak:.1f} dBTP")
     if expected != {p.name for p in AUDIO.glob("*.ogg")}:
         raise ValueError("Unexpected music files")
