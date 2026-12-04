@@ -2,11 +2,11 @@
 id: E-0449
 title: relic rework: audit, games survey and a proposal
 date: 2026-12-04
-status: running
+status: done
 type: research
 question: How should relics work so a player knows what a relic does on the merc it goes to, with less RNG, and what should a relic be for?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: Relics stay random chase loot but roll Path of Exile mods, (mod, star) entries with their own rarity, gated by Value and capped by the relic's star; two currencies; the Reliquary goes (D-1236)
+decisions: [D-1236]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -31,7 +31,7 @@ Four Opus agents and one Haiku (2026-12-04), commit ebd92164c: an audit of today
 
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+Readable random loot, not less random loot: the designer kept the chase ("rng is desired") and settled the Path of Exile model over three rounds (D-1236): a relic has a base star and a Value; each (mod, star) is one pool entry with its own rarity, gated by Value; at most 3 mods by star; the relic's rarity is its rarest entry's; two currencies with stars; spares sell or get rerolled; the Reliquary is removed. Turned down: pick-1-of-3 ("choice not great"), fixed or Legendary relics ("we dont want FIXED relics ever"), melting and a better-finds Reliquary. Open: the count odds, scope (workplace and company mods), the cut list, the relic menu's home, currency drops, then the mod pool's own page.
 
 ## Next
 
