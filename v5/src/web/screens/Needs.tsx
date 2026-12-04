@@ -180,11 +180,11 @@ function LevelBar({ s, need, good, cs, send }: { s: GameState; need: string; goo
   const steps = [1, 2, 3, 4].filter(t => t >= own);
   const why = cap <= own ? `buy the ${NEED_BUILDING[need as keyof typeof NEED_BUILDING]}'s ${PORTIONS_NAME(own + 1)} to raise it` : null;
   return (
-    <div className="nd-level" data-testid={`level-${good}`} {...tip([`${good}: tier ${l}`, levelText(need, good, l), up ? `+ ${levelText(need, good, l + 1)}` : why, down ? `− back to tier ${l - 1}` : null])}>
+    <div className="nd-level" data-testid={`level-${good}`} {...tip([`${good}: tier ${l}`, levelText(need, good, l, s), up ? `+ ${levelText(need, good, l + 1, s)}` : why, down ? `− back to tier ${l - 1}` : null])}>
       <button type="button" className="nd-lv-btn" disabled={!down} aria-label={`lower ${good}`} onClick={down ? () => send(down) : undefined}>−</button>
       {steps.map(t => <span key={t} className={`nd-lv-step${t <= l ? ' on' : t <= cap ? ' open' : ' locked'}`}>{t}</span>)}
       <button type="button" className="nd-lv-btn" disabled={!up} aria-label={`raise ${good}`} onClick={up ? () => send(up) : undefined}>+</button>
-      <span className="nd-lv-text">tier {l}: {levelText(need, good, l)}</span>
+      <span className="nd-lv-text">tier {l}: {levelText(need, good, l, s)}</span>
     </div>
   );
 }

@@ -333,7 +333,7 @@ The designer, verbatim: "pls put a todo: add a more common item that raises a me
 
 ## FT-036 — Difficulty settings for release
 
-**Status:** designed (point 906), for the release · **Reported:** 2026-11-25
+**Status:** built in v5 (D-1103 point 971: picked at a new company, lowered from the settings; loop.md "The opening") · **Reported:** 2026-11-25
 
 The designer, verbatim: "add todo for release: difficulty settings: game is balanced on this difficulty (HARD). on lower: increase manpower, reduce overall goods usage." So the balance as it stands is the game's Hard setting; lower settings ease it with two levers: a higher manpower limit (more mercs, P.base's manpower rows) and less goods used overall (the Morale baskets, upkeep and build costs scaled down). To design then: the settings' names and count, each one's two numbers, whether quest difficulty or rewards move too, and that the bench and the paper keep Hard as the reference.
 

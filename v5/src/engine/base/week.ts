@@ -8,6 +8,7 @@ import type { AccessMode, BuildingState, FlowLine, GoodAccess, GameEvent, GameSt
 import { allUnits, round1 } from '../util';
 import { injuryFee, injuryLabel, overLost, supported, typeFit, valueBonus, worstInjury } from '../roster';
 import { drainMult, needFree, outputMult } from '../events/read';
+import { needsMult } from '../difficulty'; // FT-036 (D-1103 point 971): the setting scales what a basket draws
 import { loanedOut } from '../contracts/read';
 import { haltsGood } from '../calendar';
 import { RATION_GOOD } from '../stock';
@@ -501,7 +502,7 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
           for (const g of u.quarters?.[i.tier] ?? []) if (hasAccess(s, u.id, g) && (free || (s.stock[g] ?? 0) > EPS))
             items.push({ tier: goodLevel(s, need, g, i.tier), own: i.tier, good: g, cover: 1, eff: ne[i.node!] ?? 1 });
       } else for (const i of needItems(need).filter(x => x.tier === 1 && x.goods.length)) items.push({ tier: 1, own: 1, good: i.goods[0]!, cover: 1, eff: 1 });
-      out.push({ unit: u, need, items, mult: drainMult(s, need), ...(free ? { free } : {}), ...(served ? {} : { ration: true }) }); // D-0406: Need Drain draws ×2
+      out.push({ unit: u, need, items, mult: drainMult(s, need) * needsMult(s), ...(free ? { free } : {}), ...(served ? {} : { ration: true }) }); // D-0406: Need Drain draws ×2
     }
   }
   return out;

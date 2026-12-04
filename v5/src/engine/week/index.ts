@@ -20,6 +20,7 @@ export { unmetShown } from './unmet';
 import type { SkillName } from '../data/content';
 import { RATION_GOOD, madeAt, stockGroupOf, stockSummary, usedAt } from '../stock';
 import { needFree } from '../events/read';
+import { difficultyChoices, needsMult, setDifficulty } from '../difficulty';
 import { calendarView, type CalendarView } from '../calendar';
 import { bankRun, nextWeekQuest, planUpkeep, startRun } from '../quest';
 import { reportRequest } from '../text';
@@ -188,6 +189,7 @@ export function weekChoices(s: GameState): Choice[] {
     if (sc !== 'prestige') out.push({ id: 'prestige', label: 'Prestige sources', group: 'open', cmd: { t: 'open', screen: 'prestige' } });
     if (sc === 'base') {
       out.push(endChoice(s));
+      out.push(...difficultyChoices(s)); // FT-036 (D-1103 point 971): lower the setting, never raise it
       out.push({ id: 'board', label: s.quest.plan.quest ? 'The quest board (change the plan)' : 'The quest board (pick this week\'s quest)', group: 'open', cmd: { t: 'open', screen: 'board' } });
       for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Prison']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office'] || s.base.buildings[BROKER]) && (name !== 'pens' || pensOpen(s)) && (name !== 'inventory' || inventoryOpen(s)) && (name !== 'relics' || relicMenuOpen(s)) && (name !== 'factions' || factionsOpen(s))) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
       holdOrder(s).map(n => s.base.buildings[n]!).forEach((b, i) => out.push({ id: `b${i + 1}`, label: `Open ${b.name}`, group: 'open', cmd: { t: 'open', screen: 'building', id: b.name } }));
@@ -236,6 +238,7 @@ export function applyWeekCommand(s: GameState, cmd: WeekCommand, ev: GameEvent[]
     }
     case 'back': s.screen = { name: mainScreen(s) }; return;
     case 'endWeek': endWeek(s, ev); return;
+    case 'difficulty': if (s.phase === 'plan') setDifficulty(s, cmd.to, ev); return; // FT-036 (D-1103 point 971)
     case 'continue':
       if (s.phase === 'reward') { s.phase = 'report'; s.screen = { name: 'report' }; }
       else if (s.phase === 'report') startNextWeek(s, ev);
@@ -524,7 +527,7 @@ export function needNotes(s: GameState, need: string, unmet: string[] = []): str
   const out: string[] = [], g = RATION_GOOD[need];
   if (g && !serves) {
     const have = s.stock[g] ?? 0;
-    out.push(`RATION ONLY: each merc draws ${Math.round(rationDraw(g) * 1000) / 1000} ${g} a week (stock ${Math.round(have * 10) / 10}${have > 1e-9 ? '' : ': OUT, nothing drawn'}), no Morale until the ${bname} is built`);
+    out.push(`RATION ONLY: each merc draws ${Math.round(rationDraw(g) * needsMult(s) * 1000) / 1000} ${g} a week (stock ${Math.round(have * 10) / 10}${have > 1e-9 ? '' : ': OUT, nothing drawn'}), no Morale until the ${bname} is built`);
   } else if (need === 'Entertainment' && !serves) out.push('no ration (Entertainment only through the Common Room; may be fully off)');
   if (need === 'Food' || need === 'Drink') out.push(`${P.food.leaveAt} short weeks in a row and a merc leaves`);
   if (unmet.length) out.push(`UNMET this week (${need === 'Food' ? 'no Food Morale' : 'none of its goods'}): −${P.morale.unmetPenalty[need] ?? 0} Morale each for ${unmet.length > 3 ? `${unmet.length} mercs` : unmet.join(', ')}`);

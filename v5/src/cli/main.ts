@@ -4,9 +4,9 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { P, choices, inventoryView, newGame, pullCards, pullOrRevealText, stallGoods, step } from '../engine/index';
+import { DIFFICULTIES, P, choices, difficultyLine, difficultyOf, inventoryView, newGame, pullCards, pullOrRevealText, stallGoods, step } from '../engine/index';
 import { BUILDING_NAMES } from '../engine/data';
-import type { Choice, Command, GameEvent, GameState } from '../engine/types';
+import type { Choice, Command, GameDifficulty, GameEvent, GameState } from '../engine/types';
 import { autoPick, setIgnoreOptional } from './policy';
 import { applySets, bench } from './bench';
 import { baselineBench } from './bench-cache';
@@ -20,7 +20,7 @@ import type { AiOptions } from '../ai/index';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const DEFAULT_SAVE = resolve(ROOT, 'saves/cli.json');
-const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
+const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--save path]      start a seeded game (FT-036: Hard the default; Normal and Easy draw 75% / 50% of the needs' goods)
        cli show [screen] [--json]            the open screen, or open a screen by name (jobs, needs …); --json: the whole state
        cli show ladder                       the Prestige ladder: rungs paid, Prestige held, the rungs ahead and the manpower each adds
        cli show research <building> · cli show research look <id>   a building's own upgrade screen (built or not: its build first), one node in full; the build menu is on the Base screen (show base)
@@ -127,9 +127,11 @@ async function main(): Promise<void> {
   let s: GameState;
   switch (cmd) {
     case 'new':
-      s = await settled(newGame({ seed: Number(flags.seed ?? 1) }));
+      { const d = String(flags.difficulty ?? 'hard') as GameDifficulty;
+        if (!DIFFICULTIES.includes(d)) throw new Error(`--difficulty is one of ${DIFFICULTIES.join(', ')}`);
+        s = await settled(newGame({ seed: Number(flags.seed ?? 1), difficulty: d })); }
       save(path, s);
-      console.log(`seed ${s.seed}`);
+      console.log(`seed ${s.seed} · ${difficultyLine(difficultyOf(s))}`);
       console.log(renderScreen(s, textChoices(s)));
       return;
     case 'show': {

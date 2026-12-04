@@ -4,6 +4,7 @@
 // tn sn rmt dis en (ARCHITECTURE.md "Choice ids"). Design: base.md, prestige.md, ui-ai.md "Screens".
 
 import { P } from '../params';
+import { needsMult } from '../difficulty'; // FT-036 (D-1103 point 971)
 import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, GENDERS, RACES, raceLabel, JOBS, NEEDS, RELIC_SKILLS, RELIC_TYPES, RESEARCH, RESEARCH_NODES, parentsMet, type RelicType } from '../data';
 import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Wp } from '../types';
 import { seedRng } from '../rng';
@@ -633,9 +634,9 @@ export function relicChoices(s: GameState): Choice[] {
 
 
 /** D-0931: what a good draws and gives at a spending level, for both UIs: "0.03 fish a merc-week for 3 points". */
-export const levelText = (need: string, good: string, level: number): string => {
+export const levelText = (need: string, good: string, level: number, s?: Pick<GameState, 'difficulty'>): string => {
   const own = needItems(need).find(i => i.goods.includes(good))?.tier ?? level;
-  return `${figText(itemDrawShare(need, good, level, own))} ${good} a ${isDread(need) ? 'thrall' : 'merc'}-week for ${figText(itemPoints(need, level, own))} points`;
+  return `${figText(itemDrawShare(need, good, level, own) * (s ? needsMult(s) : 1))} ${good} a ${isDread(need) ? 'thrall' : 'merc'}-week for ${figText(itemPoints(need, level, own))} points`;
 };
 
 /**
@@ -668,7 +669,7 @@ function needsChoices(s: GameState, tab: string | undefined): Choice[] {
   for (const i of servedItems(s, tab)) for (const g of i.goods) {
     if (cap <= i.tier) continue;
     const l = goodLevel(s, tab, g, i.tier);
-    if (l < cap) lv.push({ id: '', label: `Raise ${g} (${needName(tab)}) to tier ${l + 1}: ${levelText(tab, g, l + 1)} (now ${levelText(tab, g, l)})`, group: 'level', cmd: { t: 'level', need: tab, good: g, level: l + 1 } });
+    if (l < cap) lv.push({ id: '', label: `Raise ${g} (${needName(tab)}) to tier ${l + 1}: ${levelText(tab, g, l + 1, s)} (now ${levelText(tab, g, l, s)})`, group: 'level', cmd: { t: 'level', need: tab, good: g, level: l + 1 } });
     if (l > i.tier) lvd.push({ id: '', label: `Lower ${g} (${needName(tab)}) to tier ${l - 1}`, group: 'level', cmd: { t: 'level', need: tab, good: g, level: l - 1 } });
   }
   return [...out, ...numbered(ae, 'ae'), ...numbered(an, 'an'), ...numbered(ac, 'ac'), ...numbered(ar, 'ar'), ...numbered(acc, 'acc'), ...numbered(lv, 'lvu'), ...numbered(lvd, 'lvd')];
@@ -944,7 +945,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (cmd.level < it.tier || cmd.level > Math.max(it.tier, cap)) return err(ev, `${cmd.good} can go from tier ${it.tier} to ${Math.max(it.tier, cap)} (${cap < 4 ? `buy the ${NEED_BUILDING[cmd.need as keyof typeof NEED_BUILDING]}'s ${PORTIONS_NAME(Math.max(it.tier, cap) + 1)} for more` : 'the top'}).`);
       const key = `${cmd.need}|${cmd.good}`, levels = (s.base.levels ??= {});
       if (cmd.level === it.tier) delete levels[key]; else levels[key] = cmd.level;
-      return info(ev, `${cmd.need}: ${cmd.good} now tier ${cmd.level}: ${levelText(cmd.need, cmd.good, cmd.level)}.`);
+      return info(ev, `${cmd.need}: ${cmd.good} now tier ${cmd.level}: ${levelText(cmd.need, cmd.good, cmd.level, s)}.`);
     }
     case 'access': {
       const locked = cmd.on ? null : accessLock(s, cmd.unit, cmd.good); // D-0450: the last good of a basic need stays on

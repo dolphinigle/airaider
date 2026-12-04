@@ -55,6 +55,7 @@ export interface GameState {
   events: EventsState;     // D-0406: this week's events and the recent ones (the director, engine/events)
   contracts: ContractsState; // D-0405: the Contracts Office board (engine/contracts)
   broker?: BrokerState;    // D-1094 point 25: the Broker's Hall's requests and its slider (engine/contracts/broker); absent until it is built
+  difficulty?: GameDifficulty; // FT-036 (D-1103 point 971): absent = Hard
   calendar: CalendarState; // D-0426: the year's seasons (engine/calendar.ts)
   report: WeekReport | null; // the last resolved week, shown on the Base report
   history: WeekLog[];      // one line per resolved week: the bench's progress metrics (D-0321)
@@ -93,7 +94,10 @@ export interface PrepWeek {
   ev: GameEvent[];         // the start's events, replayed on adopting
 }
 
-export interface NewGameOpts { seed: number }
+/** FT-036, D-1103 points 906 and 971: the game's difficulty setting. Hard is the balance (the default); Normal and Easy scale only the
+ *  goods the needs draw (Morale's and Terror's consumption, P.difficulty.needs). It can be lowered mid-game, never raised. */
+export type GameDifficulty = 'hard' | 'normal' | 'easy';
+export interface NewGameOpts { seed: number; difficulty?: GameDifficulty }
 
 /** D-0426: the calendar. `startAt`: the week of the year that game week 1 falls on (stamped from P.calendar at a new game, so a save keeps its seasons). */
 export interface CalendarState { startAt: number }
@@ -105,7 +109,8 @@ export type WeekCommand =
   | { t: 'open'; screen: ScreenName; id?: string } // open a screen (base screens from the base; roster and merc also from the board)
   | { t: 'back' }                                  // back to the phase's main screen (board or base)
   | { t: 'endWeek' }                               // D-0320: the base grid's End week
-  | { t: 'continue' };                             // reward → report → next week's board
+  | { t: 'continue' }                              // reward → report → next week's board
+  | { t: 'difficulty'; to: GameDifficulty };       // FT-036 (D-1103 point 971): lower the difficulty setting (never raise it)
 
 /** Every player action, tagged by `t`. index.ts routes each tag to its module (ROUTE). */
 export type Command = WeekCommand | BaseCommand | RosterCommand | QuestCommand | TextCommand | ContractsCommand | InventoryCommand | FactionsCommand;

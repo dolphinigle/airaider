@@ -188,3 +188,20 @@ button.rp-good { font: inherit; cursor: pointer; }
 /* the coming winter's first week carries a ❄ (an icon, drawn by CSS so the bar's text stays its numbers) */
 .tb-pip.flag::after { content: '❄'; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font: var(--t-xs)/1 "Game Emoji", var(--body); color: var(--dark-muted); }
 .tb-cal.near .tb-pip.flag::after { color: var(--dark); }
+
+/* FT-036 (D-1103 point 971): the difficulty cards (the start's pick, the settings' Difficulty) */
+.diffrow { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); margin: var(--s1) 0; }
+.diffrow.diffpick { justify-content: center; gap: var(--s3); flex-wrap: nowrap; }
+.diffcard { display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 150px; padding: var(--s2) var(--s3); border-radius: var(--r-lg);
+  border: 2px solid var(--edge); background: var(--card); color: var(--ink); font: inherit; text-align: center; cursor: default; }
+button.diffcard { cursor: pointer; }
+button.diffcard:hover { border-color: var(--gold, #d1a33a); }
+.diffcard.picked { border-color: var(--gold, #d1a33a); box-shadow: 0 0 0 3px rgba(209, 163, 58, .35); }
+.diffrow.diffpick .diffcard { min-width: 190px; padding: var(--s3); }
+.dc-skulls { font-size: 1.3rem; letter-spacing: 2px; line-height: 1; padding: 4px 10px; border-radius: 999px; background: #2a1c08; } /* pale skulls read on a dark pill (Haiku: faint on the card) */
+.diffrow.swap { flex-wrap: nowrap; justify-content: center; }
+.dc-arrow { font: 800 1.6rem/1 var(--body); color: var(--muted); }
+.dc-name { font: 800 var(--t-lg) var(--display, var(--body)); }
+.dc-line { font: 600 var(--t-sm)/1.3 var(--body); color: var(--muted); max-width: 190px; }
+.diffcard.hard .dc-name { color: var(--bad); }
+.diffcard.easy .dc-name { color: var(--ok); }

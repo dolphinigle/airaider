@@ -7,7 +7,7 @@ import { speak } from './voice';
 import { redrawGame } from './redraw';
 import { sfx } from './sound';
 import { aiRequests, choices, eventBanner, newGame, prepPending, reportPending, step } from '../engine/index';
-import type { Choice, Command, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
+import type { Choice, Command, GameDifficulty, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
 import { createGuiAi } from '../ai/browser';
 import { ResourcePanel, TopBar, StartScreen, stepToasts } from './shell';
 import { ToastLayer } from './kit';
@@ -56,7 +56,7 @@ import { clearRaised, noteRaised } from './raised';
 export const SAVE = 'airaider.v5.save';
 const PREFS = 'airaider.v5.prefs';
 // speed: the quest player's, 2× by default (D-1116); auto: the quest plays on its own, else a click before each fight and claim (D-1103 point 182)
-export interface Prefs { seed: number; speed: 1 | 2 | 4; auto?: boolean; hold?: Partial<HoldView> } // hold: the hold's view switches (layer, art, foreground, labels)
+export interface Prefs { seed: number; difficulty?: GameDifficulty; speed: 1 | 2 | 4; auto?: boolean; hold?: Partial<HoldView> } // hold: the hold's view switches (layer, art, foreground, labels)
 const DEFAULT_PREFS: Prefs = { seed: 7, speed: 2, auto: true };
 /** D-0721: leaving the report waits at most this long for the prepared week's quest cards; then the board opens with what landed, its facts
  *  frozen. D-1191: the board is one call, longer than one card's, asked at the End week click */
@@ -192,7 +192,7 @@ export function App() {
     const g = gameRef.current, door = g && g.phase === 'plan' ? choices(g).find(c => c.cmd.t === 'open' && c.cmd.screen === 'paper') : undefined;
     if (door) sendNow(door);
   }, [introKey, sendNow]);
-  const begin = (seed: number): void => { clearRaised(); setRunHold(false); setGame(newGame({ seed })); setPrefs(p => ({ ...p, seed })); };
+  const begin = (seed: number, difficulty: GameDifficulty = 'hard'): void => { clearRaised(); setRunHold(false); setGame(newGame({ seed, difficulty })); setPrefs(p => ({ ...p, seed, difficulty })); }; // FT-036 (D-1103 point 971)
   const resume = (g: GameState): void => { clearRaised(); setRunHold(false); setGame(g); };
 
   const quietRef = useRef(false);
@@ -224,7 +224,7 @@ export function App() {
     <UnitCardHost s={showRun ? runBar.current ?? game : game} act={act} send={send}>
     <TrayDragProvider s={game} act={act} toast={toast}>
     <div className="app">
-      <TopBar week={trayOn && endC ? <EndGroup s={game} end={endC} send={send} wait={aiWait} /> : undefined} s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} onPrestige={!showRun && prestige ? () => send(prestige) : undefined}
+      <TopBar week={trayOn && endC ? <EndGroup s={game} end={endC} send={send} wait={aiWait} /> : undefined} s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} lower={cs.filter(c => c.cmd.t === 'difficulty')} send={send} onPrestige={!showRun && prestige ? () => send(prestige) : undefined}
         onManpower={!showRun && (prestige || game.screen.name === 'prestige') ? () => { askLadder(); if (prestige) send(prestige); } : undefined}
         onMorale={!showRun && toNeeds ? () => { for (const c of needsPath(gameRef.current ?? game) ?? []) act(c.cmd); } : undefined} />
       <main className={`stagewrap${showRun ? '' : ' withres'}${trayOn ? ' withtray' : ''}${!showRun && (game.screen.name === 'base' || game.screen.name === 'jobs') ? ' wide' : ''}`}>

@@ -450,6 +450,13 @@ export const P = {
   },
 
   // ------------------------------------------------------------ D-0426 item 2: the calendar (base.md "Calendar"; every number a placeholder for the balancer)
+  difficulty: {
+    // FT-036, D-1103 point 906 (the designer: "difficulty: just have three, four is too much. each step should lower Morale cost only i think.
+    // so for exmaple, Hard (default) is 100%, Normal is 75%, Easy is 50%?" / "morale and terror consumption* basically difficultya ffect needs
+    // only" / "difficulty can be LOWERED but not INCREASED"); point 971 built it: the goods a need basket draws × this, the points unchanged
+    needs: { hard: 1, normal: 0.75, easy: 0.5 } as Record<string, number>,
+    order: ['hard', 'normal', 'easy'] as string[], // hardest first: a setting can move only right
+  },
   calendar: {
     yearWeeks: 12,           // D-0426 (Claude's proposal): a 12-week year
     startAt: 2,              // D-0426: game week 1 is the year's week 2, so the first winter is weeks 9 to 11 ("around weeks 9 to 11"); stamped into s.calendar at a new game

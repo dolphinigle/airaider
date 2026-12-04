@@ -4,8 +4,8 @@
 // and the Goods, D-0483 and D-0484), the start screen, a rare find's card and the toasts made from the events' typed fields.
 
 import { Fragment, useEffect, useRef, useState, type Dispatch, type ReactNode, type SetStateAction } from 'react';
-import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_GLYPH, P, choices, findView, nextThreat, goodsView, levelGate, levelSummary, mainScreen, manpowerView, manpowerWords, mpText, nextManpowerText, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
+import type { Choice, GameDifficulty, GameEvent, GameState } from '../engine/types';
+import { DIFFICULTIES, NEED_GLYPH, P, choices, difficultyName, difficultyOf, lowerDifficulties, findView, nextThreat, goodsView, levelGate, levelSummary, mainScreen, manpowerView, manpowerWords, mpText, nextManpowerText, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
 import { loadSave, type Prefs } from './App';
 import { SoundControl } from './sound';
@@ -17,7 +17,7 @@ import type { ScreenProps } from './screens/props';
 import { LeanChips, TicketLine, UnitIcons } from './icons';
 import { Stars } from './ui';
 import { AiLog } from './ai-log';
-import { Badge, Chip, CountUp, Drawer, Gauge, IconBtn, MoraleArrow, Panel, PortraitCard, num, pushToast, signed, tip, useNarrow, type Tone } from './kit';
+import { Badge, Chip, CountUp, Drawer, Gauge, IconBtn, Modal, MoraleArrow, Panel, PortraitCard, num, pushToast, signed, tip, useNarrow, type Tone } from './kit';
 import './shell.css';
 
 // ------------------------------------------------------------ the AI writer (v4's menu, D-0211, D-0275, D-0322), inside a drawer
@@ -187,7 +187,7 @@ function ManpowerBlock({ s, onManpower }: { s: GameState; onManpower?: () => voi
     : <div className={`tb-block tb-man${v.lost ? ' over' : ''}`} data-testid="manpower" tabIndex={0} {...tip(lines)}>{body}</div>;
 }
 
-export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, onManpower, week }: { s: GameState; ai: GuiAi; aiBusy: number; onTitle: () => void; onLoad: (g: GameState) => void; onPrestige?: () => void; onMorale?: () => void; onManpower?: () => void; week?: ReactNode }) {
+export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, onManpower, week, lower, send }: { s: GameState; ai: GuiAi; aiBusy: number; onTitle: () => void; onLoad: (g: GameState) => void; lower?: Choice[]; send?: (c: Choice) => void; onPrestige?: () => void; onMorale?: () => void; onManpower?: () => void; week?: ReactNode }) {
   const b = topBar(s), pb = prestigeBar(s), lv = levelSummary(s), live = s.phase === 'plan' || s.phase === 'run';
   const [menu, setMenu] = useState(false);
   // the sticky resource rail sits just under the bar (E-0123)
@@ -218,6 +218,7 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, o
       <Drawer open={menu} onClose={close} title="Settings" icon="⚙" testid="settings">
         <AiMenu ai={ai} busy={ai.mode !== 'off' ? aiBusy : 0} />
         <Panel icon="🔊" title="Sound"><SoundControl /></Panel>
+        <DifficultyPanel s={s} lower={lower ?? []} send={c => { close(); send?.(c); }} />
         <Panel icon="💾" title="Game" right={<span className="sh-note" {...tip(['Seed', 'saved after every step'])}>🌱 {s.seed}</span>}>
           <span className="row">
             <button type="button" className="btn small" onClick={() => exportSave(s)}>💾 Export save</button>
@@ -392,12 +393,47 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
   );
 }
 
+// ------------------------------------------------------------ FT-036 (D-1103 points 906, 971): the difficulty setting
+
+const DIFF_SKULLS: Record<GameDifficulty, number> = { hard: 3, normal: 2, easy: 1 };
+/** A setting as a pickable card: its skulls, its name and what it changes; the picked one ringed. */
+function DiffCard({ d, picked, onPick, testid }: { d: GameDifficulty; picked?: boolean; onPick?: () => void; testid?: string }) {
+  const body = <>
+    <span className="dc-skulls" aria-hidden="true">{'💀'.repeat(DIFF_SKULLS[d])}</span>
+    <b className="dc-name">{difficultyName(d)}</b>
+    <span className="dc-line">{d === 'hard' ? 'The game as balanced' : `The needs use ${Math.round((P.difficulty.needs[d] ?? 1) * 100)}% of their goods`}</span>
+  </>;
+  return onPick
+    ? <button type="button" className={`diffcard ${d}${picked ? ' picked' : ''}`} data-testid={testid} data-diff={d} aria-pressed={picked} onClick={onPick}>{body}</button>
+    : <span className={`diffcard ${d} picked`} data-testid={testid} data-diff={d}>{body}</span>;
+}
+/** The settings drawer's Difficulty: the game's setting, and the lower ones to move to (never back up). */
+function DifficultyPanel({ s, lower, send }: { s: GameState; lower: Choice[]; send: (c: Choice) => void }) {
+  const [ask, setAsk] = useState<Choice | null>(null), now = difficultyOf(s), down = lowerDifficulties(s);
+  const to = (c: Choice): GameDifficulty => (c.cmd as { to: GameDifficulty }).to;
+  return <Panel icon="💀" title="Difficulty">
+    <span className="diffrow" data-testid="difficulty-now"><DiffCard d={now} testid="diff-now" /></span>
+    {lower.length > 0
+      ? <span className="diffrow">{lower.map(c => <button key={c.id} type="button" className="btn small" data-testid={`diff-lower-${to(c)}`} onClick={() => setAsk(c)}>Lower to {difficultyName(to(c))}</button>)}</span>
+      : <p className="note">{down.length ? 'Lower it from the hold, while planning the week.' : 'Already the easiest.'}</p>}
+    <p className="note">Easier settings only change how many goods the needs use. The difficulty can be lowered, never raised.</p>
+    <Modal open={!!ask} onClose={() => setAsk(null)} title="Lower the difficulty?" icon="💀" testid="diff-confirm">
+      {ask && <>
+        <span className="diffrow swap"><DiffCard d={now} /><span className="dc-arrow" aria-hidden="true">→</span><DiffCard d={to(ask)} /></span>
+        <p className="note bad">This can never be raised again in this game.</p>
+        <span className="row"><button type="button" className="btn" onClick={() => setAsk(null)}>Back</button>
+          <button type="button" className="btn go" data-testid="diff-confirm-go" onClick={() => { const c = ask; setAsk(null); send(c); }}>Lower to {difficultyName(to(ask))}</button></span>
+      </>}
+    </Modal>
+  </Panel>;
+}
+
 // ------------------------------------------------------------ the start screen
 
-export function StartScreen({ prefs, setPrefs, onBegin, onResume, ai }: { prefs: Prefs; setPrefs: Dispatch<SetStateAction<Prefs>>; onBegin: (seed: number) => void; onResume: (g: GameState) => void; ai: GuiAi }) {
+export function StartScreen({ prefs, setPrefs, onBegin, onResume, ai }: { prefs: Prefs; setPrefs: Dispatch<SetStateAction<Prefs>>; onBegin: (seed: number, difficulty: GameDifficulty) => void; onResume: (g: GameState) => void; ai: GuiAi }) {
   const saved = loadSave(), ok = saved?.v === 5 ? saved : null;
   const [msg, setMsg] = useState(''); // an imported file that is not a save
-  const [opts, setOpts] = useState(false);
+  const [opts, setOpts] = useState(false), [pick, setPick] = useState(false), [diff, setDiff] = useState<GameDifficulty>(prefs.difficulty ?? 'hard');
   const top = ok ? [...ok.roster.mercs].sort((a, b) => b.level - a.level || unitStar(b) - unitStar(a)).slice(0, 3) : [];
   return (
     <div className="start">
@@ -415,11 +451,17 @@ export function StartScreen({ prefs, setPrefs, onBegin, onResume, ai }: { prefs:
           </Panel>
         )}
         <span className="row center">
-          <button type="button" className={`btn big ${ok ? '' : 'go'}`} data-testid="new-game" onClick={() => onBegin(prefs.seed)}>New company</button>
+          <button type="button" className={`btn big ${ok ? '' : 'go'}`} data-testid="new-game" onClick={() => setPick(true)}>New company</button>
           <button type="button" className="btn big" data-testid="options-btn" onClick={() => setOpts(true)}>⚙ Options</button>
         </span>
         {msg && <p className="note bad">{msg}</p>}
       </div>
+      {/* FT-036 (D-1103 point 971): a new company picks its difficulty first */}
+      <Modal open={pick} onClose={() => setPick(false)} title="Choose the difficulty" icon="💀" wide testid="diff-pick">
+        <span className="diffrow diffpick">{DIFFICULTIES.map(d => <DiffCard key={d} d={d} picked={d === diff} onPick={() => setDiff(d)} testid={`diff-${d}`} />)}</span>
+        <p className="note">Easier settings only change how many goods the needs use: Morale and Terror still count the same. You can lower it later, never raise it.</p>
+        <span className="row center"><button type="button" className="btn go big" data-testid="diff-begin" onClick={() => { setPick(false); onBegin(prefs.seed, diff); }}>Begin on {difficultyName(diff)}</button></span>
+      </Modal>
       <Drawer open={opts} onClose={() => setOpts(false)} title="Options" icon="⚙" testid="options">
         <Panel icon="🌱" title="Seed">
           <span className="row">

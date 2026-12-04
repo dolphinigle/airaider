@@ -19,6 +19,7 @@ import { newRelations, relationsStep, seedPairs } from './relations';
 import { settleBase } from './world/map';
 
 export * from './types';
+export { DIFFICULTIES, difficultyLine, difficultyName, difficultyOf, lowerDifficulties, needsMult } from './difficulty'; // FT-036 (D-1103 point 971)
 export { P, levelRow, levelValue, workW } from './params';
 export { clone, moraleArrow, moraleArrowText, signedTenths, tenths, voiceExamples, type ArrowParts } from './util';
 export { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockSummary, usedAt } from './stock';
@@ -142,7 +143,7 @@ export type { EndWeekGood, EndWeekLane, EndWeekSummary } from './week/summary';
 
 /** Which module applies each command tag. Exhaustive: a new tag fails typecheck until it is routed. */
 const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 'contracts' | 'inventory' | 'factions'> = {
-  open: 'week', back: 'week', endWeek: 'week', continue: 'week',
+  open: 'week', back: 'week', endWeek: 'week', continue: 'week', difficulty: 'week',
   build: 'base', buy: 'base', buyAndUpgrade: 'base', boost: 'base', goldLevel: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', toggleLevel: 'base', level: 'base', innSeek: 'base', kinTick: 'base', kinScope: 'base', kinStrength: 'base', paint: 'base', buyTile: 'base', tileMode: 'base', assign: 'base', unassign: 'base',
   lesson: 'base', endLesson: 'base', access: 'base', accessMode: 'base', accessRecruits: 'base', giveRelic: 'base', takeRelic: 'base', relicNotice: 'base', relicMaterial: 'base', theme: 'base', makeUntil: 'base', openSlot: 'base', move: 'base', stair: 'base', decor: 'base',
   dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', toPens: 'roster', starUp: 'roster', edit: 'roster', epithet: 'roster', artDrawn: 'roster', artKeep: 'roster',
@@ -162,6 +163,7 @@ export function newGame(opts: NewGameOpts): GameState {
     v: 5, seed: opts.seed, rng: seedRng(opts.seed), week: 1, phase: 'plan', screen: { name: 'base' }, // D-1199: the hold is the main screen; the quest board is one door away
     gold: P.start.gold, stock: { ...P.start.stock }, base: newBase(), roster: newRoster(), quest: newQuestState(), ai: { requests: [] }, events: { active: [], past: [], keysDone: [] }, contracts: newContracts(), calendar: { startAt: P.calendar.startAt }, inv: newInventory(),
     report: null, history: [], tally: {}, nextId: 1,
+    ...(opts.difficulty && opts.difficulty !== 'hard' ? { difficulty: opts.difficulty } : {}), // FT-036 (D-1103 point 971)
     map: settleBase(opts.seed), // D-1125: the base's random spot on the world map (hashed from the seed, no s.rng draw)
   };
   s.roster.mercs = starters(s);

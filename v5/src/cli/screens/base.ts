@@ -364,7 +364,7 @@ const NEEDS_SCREEN: Render = s => {
   if (tab && s.base.buildings[NEED_BUILDING[tab as keyof typeof NEED_BUILDING]]) {
     const cap = levelCap(s, tab), rows = servedItems(s, tab).flatMap(i => i.goods.map(g => {
       const l = goodLevel(s, tab, g, i.tier), bar = [1, 2, 3, 4].map(t => (t < i.tier ? ' ' : t <= l ? '#' : t <= cap ? '+' : '.')).join('');
-      return `  ${g} [${bar}] tier ${l}: ${levelText(tab, g, l)}`;
+      return `  ${g} [${bar}] tier ${l}: ${levelText(tab, g, l, s)}`;
     }));
     if (rows.length) out.push(`Spending levels (raise with lvu<n>, lower with lvd<n>; ${cap > 1 ? `up to tier ${cap}` : `buy ${PORTIONS_NAME(2)} to raise`}):`, ...rows);
   }
