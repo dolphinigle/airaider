@@ -9,7 +9,7 @@
 <style>
 /* VOICE: the company quartermaster's proposal: plain, sure, game-flavoured, every number labelled as illustrative or real.
    IDEA: the page behaves like the game's own Relic bench: parchment cards on a dark hall wall, currencies as tokens.
-   PICTURE: a relic card with its mods, stars against the rarity cap, and a currency tray dropping onto it.
+   PICTURE: a relic card with its mods, stars against the relic's star, and a currency tray dropping onto it.
    COLOUR and TYPE: the game's parchment #f4e7c9, ink #2a1c08, gold #d1a33a, green #2f7d3e, red #b3261e; Spectral SC titles, Source Sans 3 body.
    LAYOUT: a tab row, one screen of cards a tab, questions with answer chips and a Copy line on the last tab. */
 :root{color-scheme:light dark;--wall:light-dark(#3b2a18,#1a120a);--paper:light-dark(#f4e7c9,#2c2114);--paper2:light-dark(#fff7e4,#3a2c1b);--ink:light-dark(#2a1c08,#f1e2c2);--soft:light-dark(#6b5536,#c9b48e);--gold:#d1a33a;--green:light-dark(#2f7d3e,#6cc480);--red:light-dark(#b3261e,#ff8a7a);--line:light-dark(rgba(42,28,8,.18),rgba(241,226,194,.18))}
@@ -86,11 +86,12 @@ td.num{text-align:right;white-space:nowrap}
       <h2>The system <span class="you">yours</span></h2>
       <ul class="tight">
         <li><b>No fixed relics, ever.</b> Every effect is a rolled <b>mod</b>.</li>
-        <li><b>A relic has a base Value and a base Rarity.</b></li>
+        <li><b>A relic has a base Value and a base star.</b> Star is power, rarity is how seldom a thing rolls: two different things, as everywhere in the game.</li>
         <li><b>Value</b> is what it sells for and the prerequisite for rarer mods: the higher the Value, the more mods can roll (Path of Exile's item level). It comes from where it dropped.</li>
-        <li><b>Rarity</b> reuses the merc rarity system. A high-rarity relic early is fine: its Value is low, so its mods are plain.</li>
-        <li><b>Rarity soft-caps each mod's stars.</b> Each mod's star rolls, limited by the relic's rarity.</li>
-        <li><b>Currencies</b> work on relics (reroll, add a mod ...). A currency's star is the highest relic rarity it can be used on.</li>
+        <li><b>The star</b> rolls as a merc's does. A high-star relic early is fine: its Value is low, so its mods are plain.</li>
+        <li><b>The relic's star soft-caps each mod's stars.</b></li>
+        <li><b>Each mod has its own rarity</b> (its weight, Common to Mythic), a Value gate, and a lowest star. A very strong mod: high Value only, a small weight, and only high stars, so only a high-star relic can hold it.</li>
+        <li><b>Currencies</b> work on relics (reroll, add a mod ...). A currency's star is the highest relic star it can be used on.</li>
         <li><b>Currencies have rarities</b>, so common ones come early; not endgame-only, no spill drawback (your ruling, replacing D-0152 and D-0154 for relics).</li>
         <li><b>The Reliquary loses its job</b> (you: "maybe just remove the job?"): what it does instead is its own tab.</li>
         <li><b>The item menu is redesigned</b> so applying a currency is easy and gamified.</li>
@@ -100,7 +101,7 @@ td.num{text-align:right;white-space:nowrap}
       <h2>The open parts <span class="mine">mine</span></h2>
       <ul class="tight">
         <li><b>Mods:</b> about 16 kinds in four families, each with a Value gate; the work and fight ones come per skill or class (Mods tab).</li>
-        <li><b>How many:</b> by rarity, at most 3 (Rolling tab).</li>
+        <li><b>How many:</b> by the relic's star, at most 3 (Rolling tab).</li>
         <li><b>Scope answers itself by Value:</b> merc mods are common, workplace mods mid, company mods rare.</li>
         <li><b>The currencies:</b> your two (reroll all, add one), and two more to say yes or no to (Currencies tab).</li>
         <li><b>The full mod pool</b> gets its own page once the system is settled (your call).</li>
@@ -113,9 +114,9 @@ td.num{text-align:right;white-space:nowrap}
 <section class="pane" id="p-mods">
   <div class="card">
     <h2>The mod pool <span class="mine">mine</span></h2>
-    <p class="lead"><b>A sketch only:</b> the full pool gets its own page after the system. A mod can roll once the relic's Value reaches its gate. Rarer mods carry a lower weight, so even a high-Value relic mostly rolls the plain ones. Sizes are at 1★ / 3★ / 5★.</p>
+    <p class="lead"><b>A sketch only:</b> the full pool gets its own page after the system. A mod can roll once the relic's Value reaches its gate. Each mod has its own rarity (how seldom it rolls) and a lowest star: a very strong mod needs high Value, a relic of at least its lowest star, and luck. Sizes are at 1★ / 3★ / 5★.</p>
     <div style="overflow-x:auto"><table>
-      <thead><tr><th>Mod</th><th>Lands on</th><th>Value needed</th><th class="num">1★ / 3★ / 5★</th><th>Weight</th></tr></thead>
+      <thead><tr><th>Mod</th><th>Lands on</th><th>Value needed</th><th class="num">1★ / 3★ / 5★</th><th>Rarity (weight)</th><th>Lowest star</th></tr></thead>
       <tbody id="modrows"></tbody>
     </table></div>
     <p class="small soft" style="margin-top:10px">About 16 kinds; with the 17 work skills, 4 fighting classes and the elements, about 40 mods. A Value star is today's gold band (22 / 166 / 387 / 804 / 8792 gold). Effectiveness is points added like a toggle's (the paper's relic share, R17); a fight % multiplies.</p>
@@ -127,11 +128,11 @@ td.num{text-align:right;white-space:nowrap}
     <div class="card">
       <h2>Rolling a relic</h2>
       <ol class="steps">
-        <li><div><b>Rarity</b> <span class="you">yours</span><br>on the merc rarity odds (the ticket's star). Sets how many mod slots and the star cap.</div></li>
+        <li><div><b>Star</b> <span class="you">yours</span><br>as a merc's (the ticket's star). Sets how many mod slots and the cap on the mods' stars.</div></li>
         <li><div><b>Value</b> <span class="you">yours</span><br>from where it dropped: the loot budget of that quest. Shown as Value stars and its sell price.</div></li>
         <li><div><b>How many mods</b> <span class="mine">mine</span><br>1★ one · 2★ one or two · 3★ two · 4★ two or three · 5★ three. At most three, so a relic reads at a glance (Diablo 4 cut to 2-3 lines for that).</div></li>
-        <li><div><b>Which mods</b> <span class="you">yours</span><br>drawn from those the Value allows, by weight, no mod twice.</div></li>
-        <li><div><b>Each mod's star</b> <span class="you">yours</span><br>on the merc star curve, never over the rarity. "Soft": a rarity currency raises the cap later <span class="mine">mine</span>.</div></li>
+        <li><div><b>Which mods</b> <span class="you">yours</span><br>drawn from those the Value allows and whose lowest star the relic's star reaches, by each mod's rarity (its weight), no mod twice.</div></li>
+        <li><div><b>Each mod's star</b> <span class="you">yours</span><br>on the merc star curve, from the mod's lowest star up to the relic's star. "Soft": a star-raising currency lifts the cap later <span class="mine">mine</span>.</div></li>
       </ol>
     </div>
     <div class="card" style="display:grid;place-items:center;align-content:start;gap:12px">
@@ -139,7 +140,7 @@ td.num{text-align:right;white-space:nowrap}
         <div class="top">
           <div class="pic"><svg width="56" height="56" viewBox="0 0 60 60" aria-hidden="true"><path d="M12 48 L30 22 L36 26 L18 52 Z" fill="#9aa3ad"/><path d="M48 48 L30 22 L24 26 L42 52 Z" fill="#7d8791"/><circle cx="30" cy="22" r="5" fill="#d1a33a"/><path d="M26 10 h8 v10 h-8z" fill="#6b4a2a"/></svg></div>
           <div><div class="name">Soot-Black Tongs</div>
-            <div class="meta"><span>Rarity <span class="st">★★★★<span class="off">★</span></span></span><span>Value <span class="st">★★<span class="off">★★★</span></span> · sells 190</span></div></div>
+            <div class="meta"><span>Star <span class="st">★★★★<span class="off">★</span></span></span><span>Value <span class="st">★★<span class="off">★★★</span></span> · sells 190</span></div></div>
         </div>
         <div id="cardmods"></div>
         <div class="slot">Empty slot: a 4★ relic holds up to 3 mods</div>
@@ -152,7 +153,7 @@ td.num{text-align:right;white-space:nowrap}
 <section class="pane" id="p-cur">
   <div class="card">
     <h2>Currencies <span class="mine">mine</span>, the idea <span class="you">yours</span></h2>
-    <p class="lead">Each currency has a star: it works on relics of that rarity or lower. Your two are the core; the other two are asks. Working names, ours, not Path of Exile's.</p>
+    <p class="lead">Each currency has a star: it works on relics of that star or lower. Your two are the core; the other two are asks. Working names, ours, not Path of Exile's.</p>
     <div class="tray" id="tray"></div>
     <ul class="tight" style="margin-top:14px">
       <li><b>Every currency acts broadly</b> (all mods, or a new one at random), never on one chosen mod: your D-0154 "no crafting bench" rule, so nothing locks a good mod and polishes the rest.</li>
@@ -168,21 +169,21 @@ td.num{text-align:right;white-space:nowrap}
       <h2>The Reliquary, no job <span class="mine">my pick</span></h2>
       <ol class="tight">
         <li><b>The bench.</b> Building it opens the relic menu: give relics, and drag a currency onto a relic with what it will do and the odds shown first.</li>
-        <li><b>Melting.</b> Drop a spare relic in: it becomes a currency of that relic's rarity, the kind at random (Tumbling Die more often than Gilded Thread). Every junk relic has a use beside selling; the shelf never clogs.</li>
-        <li><b>Better finds.</b> Its upgrades (tier steps, toggles, gold levels) raise the rarity of the relics and currencies your quests drop, "+N% relic rarity", as the Inn's rarity raises a recruit's star. Your "increase rarity of the place", with no weekly faucet.</li>
+        <li><b>Melting.</b> Drop a spare relic in: it becomes a currency of that relic's star, the kind at random (Tumbling Die more often than Gilded Thread). Every junk relic has a use beside selling; the shelf never clogs.</li>
+        <li><b>Better finds.</b> Its upgrades (tier steps, toggles, gold levels) raise the increased rarity of the relics and currencies your quests drop, so they come at higher stars, as the Inn's does for a recruit. Your "increase rarity of the place", with no weekly faucet.</li>
       </ol>
       <p class="small soft" style="margin-top:10px">No worker, so it never competes for hands; its toggles' goods still draw from the stock (Polishing Balm, Blessed Wash, Curio Cabinets).</p>
       <h3 style="margin-top:16px">Other ways</h3>
       <ul class="tight">
         <li><b>Bench and better finds, no melting:</b> spares only sell.</li>
-        <li><b>No building:</b> the bench opens from the start; nothing raises relic rarity.</li>
+        <li><b>No building:</b> the bench opens from the start; nothing raises the relics' finds.</li>
       </ul>
     </div>
     <div class="card">
       <h3>The bench</h3>
-      <div class="drop" style="margin-top:4px"><b>Tumbling Die ★★★★ on Soot-Black Tongs ★★★★</b><br>Rerolls both mods from the 14 its Value ★★ allows; stars up to ★★★★. Keeps rarity and Value.<br><span class="small soft">The chance of a Smithing mod is 24%, of any work mod 71%.</span></div>
+      <div class="drop" style="margin-top:4px"><b>Tumbling Die ★★★★ on Soot-Black Tongs ★★★★</b><br>Rerolls both mods from the 14 its Value ★★ allows; stars up to ★★★★. Keeps star and Value.<br><span class="small soft">The chance of a Smithing mod is 24%, of any work mod 71%.</span></div>
       <div class="drop" style="border-color:var(--gold);background:light-dark(#fbf1dc,#3a2c1b)"><b>Melt: Cracked Lantern ★★</b><br>becomes a 2★ currency: Tumbling Die 70% · Gilded Thread 30%</div>
-      <div class="drop" style="border-style:solid;border-color:var(--line);background:var(--paper2)"><b>The Reliquary's finds</b><br>Relics and currencies from quests: rarity +18% (tier steps 10, toggles 8)</div>
+      <div class="drop" style="border-style:solid;border-color:var(--line);background:var(--paper2)"><b>The Reliquary's finds</b><br>Relics and currencies from quests: increased rarity +18% (tier steps 10, toggles 8)</div>
     </div>
   </div>
 </section>
@@ -220,23 +221,23 @@ show(location.hash.slice(1));
 
 const S={m:['s-m','Merc'],w:['s-w','Workplace'],c:['s-c','Company']};
 const mods=[
-  ['Work',[['Effectiveness at one work skill (Smithing, Cooking ... 17)','m',0,'+3 / +11 / +25','common'],['Morale a week','m',0,'+1 / +3 / +5','common'],['Prestige','c',0,'+1 / +3 / +5','common'],['Effectiveness at every work skill','m',3,'+1 / +4 / +9','rare']]],
-  ['Fight',[['Damage for one fighting class (Melee, Ranged, Magic, Spirit)','m',1,'+3% / +11% / +25%','common'],['Max HP','m',1,'+4% / +12% / +25%','common'],['Injury chance on quests','m',2,'−5% / −15% / −30%','uncommon'],['Damage of one element','m',3,'+5% / +15% / +30%','uncommon']]],
-  ['Growth',[['XP from work and quests','m',1,'+5% / +15% / +30%','common'],['One quest check skill','m',2,'+1 / +2 / +4','uncommon'],['One need draws fewer goods for the holder','m',2,'−10% / −25% / −50%','uncommon']]],
-  ['Reach',[['Every worker in the holder\'s building: Effectiveness','w',3,'+1 / +4 / +8','rare'],['The holder\'s building uses fewer input goods','w',4,'−3% / −8% / −15%','rare'],['Every building\'s Prestige','c',4,'+2% / +5% / +10%','very rare'],['Every merc: Morale a week','c',5,'+0.5 / +1 / +2','very rare'],['The whole squad: damage while the holder quests','c',5,'+2% / +5% / +10%','very rare']]]];
-document.getElementById('modrows').innerHTML=mods.map(([f,rows])=>`<tr><td class="fam" colspan="5">${f}</td></tr>`+rows.map(([n,s,v,z,w])=>`<tr><td>${n}</td><td><span class="scope ${S[s][0]}">${S[s][1]}</span></td><td><span class="st">${v?'★'.repeat(v):'any'}</span></td><td class="num">${z}</td><td>${w}</td></tr>`).join('')).join('');
+  ['Work',[['Effectiveness at one work skill (Smithing, Cooking ... 17)','m',0,'+3 / +11 / +25','Common'],['Morale a week','m',0,'+1 / +3 / +5','Common'],['Prestige','c',0,'+1 / +3 / +5','Common'],['Effectiveness at every work skill','m',3,'+1 / +4 / +9','Rare']]],
+  ['Fight',[['Damage for one fighting class (Melee, Ranged, Magic, Spirit)','m',1,'+3% / +11% / +25%','Common'],['Max HP','m',1,'+4% / +12% / +25%','Common'],['Injury chance on quests','m',2,'−5% / −15% / −30%','Uncommon'],['Damage of one element','m',3,'+5% / +15% / +30%','Uncommon']]],
+  ['Growth',[['XP from work and quests','m',1,'+5% / +15% / +30%','Common'],['One quest check skill','m',2,'+1 / +2 / +4','Uncommon'],['One need draws fewer goods for the holder','m',2,'−10% / −25% / −50%','Uncommon']]],
+  ['Reach',[['Every worker in the holder\'s building: Effectiveness','w',3,'+1 / +4 / +8','Rare',3],['The holder\'s building uses fewer input goods','w',4,'−3% / −8% / −15%','Rare',3],['Every building\'s Prestige','c',4,'+2% / +5% / +10%','Epic',4],['Every merc: Morale a week','c',5,'+0.5 / +1 / +2','Mythic',4],['The whole squad: damage while the holder quests','c',5,'+2% / +5% / +10%','Epic',4]]]];
+document.getElementById('modrows').innerHTML=mods.map(([f,rows])=>`<tr><td class="fam" colspan="6">${f}</td></tr>`+rows.map(([n,s,v,z,w,mn=1])=>`<tr><td>${n}</td><td><span class="scope ${S[s][0]}">${S[s][1]}</span></td><td><span class="st">${v?'★'.repeat(v):'any'}</span></td><td class="num">${z}</td><td>${w}</td><td><span class="st">${mn>1?'★'.repeat(mn)+'+':'any'}</span></td></tr>`).join('')).join('');
 
 const cm=[['Smithing Effectiveness','+11',3,'m','work at the Smithy, the Arsenal'],['Melee damage','+6%',2,'m','this merc\'s Melee hits']];
 document.getElementById('cardmods').innerHTML=cm.map(([n,v,st,s,sub])=>`<div class="mod"><b>${n}</b><span class="v">${v}</span><span class="sub"><span class="st">${'★'.repeat(st)}<span class="off">${'★'.repeat(4-st)}</span></span> of the 4★ cap · <span class="scope ${S[s][0]}">${S[s][1]}</span> · ${sub}</span></div>`).join('');
 
-const cur=[['Tumbling Die','#7a5cc0','Yours (the chaos orb): rerolls every mod, same count, rarity and Value'],['Gilded Thread','#c8952b','Yours (the exalted orb): adds one random mod to a free slot'],['Whetstone','#5f7f8f','Ask: rerolls every mod\'s stars, under the cap'],['Star Ember','#c4462a','Ask: raises the rarity one star (up to its own star): a higher cap, maybe a new slot']];
+const cur=[['Tumbling Die','#7a5cc0','Yours (the chaos orb): rerolls every mod, same count, star and Value'],['Gilded Thread','#c8952b','Yours (the exalted orb): adds one random mod to a free slot'],['Whetstone','#5f7f8f','Ask: rerolls every mod\'s stars, under the cap'],['Star Ember','#c4462a','Ask: raises the relic one star (up to its own star): a higher cap, maybe a new slot']];
 document.getElementById('tray').innerHTML=cur.map(([n,c,t])=>`<div class="tok"><div class="coin" style="background:${c}"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="rgba(255,255,255,.85)"/></svg></div><div><b>${n} <span class="st">1★ to 5★</span></b><small>${t}</small></div></div>`).join('');
 
 const qs=[
-  {k:'1',q:'How many mods a relic has',p:'By rarity: 1★ one, 2★ one or two, 3★ two, 4★ two or three, 5★ three.',o:[['A','By rarity, max 3','(my pick)'],['B','By Value','more Value, more mods'],['C','Up to 6, as Path of Exile','harder to read']]},
+  {k:'1',q:'How many mods a relic has',p:'By the relic\'s star: 1★ one, 2★ one or two, 3★ two, 4★ two or three, 5★ three.',o:[['A','By the star, max 3','(my pick)'],['B','By Value','more Value, more mods'],['C','Up to 6, as Path of Exile','harder to read']]},
   {k:'2',q:'Scope by Value',p:'Merc mods common, workplace mods mid (Value 3-4), company mods rare (Value 4-5).',o:[['A','Yes','(my pick)'],['B','Merc mods only','']]},
   {k:'3',q:'The Type (Metalwork, Clothing ...)',p:'Today each relic has a Type and subtype for its picture.',o:[['A','Picture only','one layer fewer (my pick)'],['B','Type leans the mods','Metalwork rolls more work and fight']]},
-  {k:'4',q:'What makes the star cap "soft"',p:'',o:[['A','Only a rarity-raising currency lifts it','(my pick)'],['B','A small chance to roll one star over','']]},
+  {k:'4',q:'What makes the star cap "soft"',p:'',o:[['A','Only a star-raising currency lifts it','(my pick)'],['B','A small chance to roll one star over','']]},
   {k:'5',q:'The currencies',p:'Yours: Tumbling Die (reroll all) and Gilded Thread (add one).',o:[['A','Just the two','(my pick: simplest)'],['B','+ Whetstone','reroll every mod\'s stars'],['C','+ Star Ember','raise the rarity'],['D','All four','']]},
   {k:'6',q:'The Reliquary',p:'The Reliquary tab.',o:[['A','No job: bench + melting + better finds','(my pick)'],['B','Bench + better finds, no melting',''],['C','No building','']]},
   {k:'7',q:'The cut list',p:'The wanted Type and ½, Element and Style qualities, Value stars as a second row, ⚡ power, Attribute qualities.',o:[['A','Cut all',''],['B','Keep some','tell me which']]}];
