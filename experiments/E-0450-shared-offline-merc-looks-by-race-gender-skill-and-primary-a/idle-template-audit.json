@@ -1,0 +1,57 @@
+{
+  "source_sha256": "b54524b2a485a2d0b52e0176f4b8b3393e3817ceb852fb92c8a80c8d1105dbf8",
+  "source_idle": {
+    "alpha_pixels_different": 1218,
+    "opaque_silhouette_union": 4982,
+    "opaque_silhouette_xor": 603,
+    "silhouette_delta_percent": 12.1,
+    "top_y": [
+      39,
+      38
+    ],
+    "ground_y": [
+      165,
+      165
+    ],
+    "boot_x": [
+      [
+        35.0,
+        83.0
+      ],
+      [
+        38.5,
+        83.0
+      ]
+    ]
+  },
+  "offline_idle": {
+    "alpha_pixels_different": 1955,
+    "opaque_silhouette_union": 5617,
+    "opaque_silhouette_xor": 1256,
+    "silhouette_delta_percent": 22.36,
+    "top_y": [
+      39,
+      39
+    ],
+    "ground_y": [
+      165,
+      165
+    ],
+    "boot_x": [
+      [
+        37.5,
+        84.0
+      ],
+      [
+        37.5,
+        83.0
+      ]
+    ]
+  },
+  "unchanged_separator_pixels": 9318,
+  "pixels_changed_outside_idle": 0,
+  "low_donor": "E-0211 unarmed sheet A index 9, v76 work B",
+  "raised_donor": "E-0211 unarmed sheet A index 2, v76 leisure",
+  "template_bytes": 227518,
+  "template_sha256": "42c8c02cc7979d223bf1ca362634f0d33e42df9d5bce321705177e97fc697fda"
+}

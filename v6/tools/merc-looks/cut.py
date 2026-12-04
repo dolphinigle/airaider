@@ -7,6 +7,7 @@ from pathlib import Path
 import sys
 
 import numpy as np
+from height import completed_height_read
 from PIL import Image, ImageDraw
 
 REPO = Path(__file__).resolve().parents[3]
@@ -214,11 +215,8 @@ def main():
         print('\n'.join(report['checks']['flags']), file=sys.stderr)
         return 1
     if args.vision:
-        if report['read'].get('source') != 'luna' or not (directory / 'u.fx.json').is_file():
+        if not completed_height_read(report['read']) or not (directory / 'u.fx.json').is_file():
             print('Luna height or effects checks need review.', file=sys.stderr)
-            return 1
-        if any('answer' not in check or check.get('unparsed') for check in report['haiku'].values()):
-            print('Luna image checks need review.', file=sys.stderr)
             return 1
     return 0
 

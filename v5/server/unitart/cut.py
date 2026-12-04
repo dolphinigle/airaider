@@ -422,23 +422,22 @@ def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=False, a
     if clip: flags.append('Cut off at the frame edge in the game: ' + ', '.join(clip))
 
     step(5, 'Checking the images')
-    frs = []
-    for n in NAMES:
-        if n not in canv: continue
-        a = np.asarray(canv[n])[..., 3] > 20; xs = np.where(a.any(0))[0]
-        fim = canv[n].crop((max(0, xs.min() - 12), 0, min(canv[n].width, xs.max() + 13), CH)); frs.append(fim.resize((round(fim.width * 0.75), round(CH * 0.75)), Image.LANCZOS))
-    strip = Image.new('RGBA', (sum(f.width for f in frs) + 16 * (len(frs) - 1), round(CH * 0.75))); x = 0
-    for f in frs: strip.paste(f, (x, 0)); x += f.width + 16
-    hk = {**({'splash': ask_checks([(on_grey(Image.open(sp_path)), 'image/png')], SPLASH_Q, no_ai)} if part == 'all' else {}),
-          'sheet': ask_checks([(on_grey(Image.open(sh_path)), 'image/png'), (on_grey(strip), 'image/png')], SHEET_Q, no_ai)}
-    raw_image_flags = []
-    for k, v in hk.items():
-        for x in v.get('no', []):
-            flag = f'Image check ({k}): not {x["label"]}' + (f': {x["why"]}' if x['why'] else '')
-            raw_only = k == 'splash' or x['label'] not in ('standing frames equal', 'nothing cut off')
-            (raw_image_flags if advisory_raw and raw_only else flags).append(flag)
     if advisory_raw:
-        report['raw_image_flags'] = raw_image_flags
+        # Offline review.py reads the exact delivered sprite and portrait exports.
+        hk = {'offline': {'skipped': True}}
+    else:
+        frs = []
+        for n in NAMES:
+            if n not in canv: continue
+            a = np.asarray(canv[n])[..., 3] > 20; xs = np.where(a.any(0))[0]
+            fim = canv[n].crop((max(0, xs.min() - 12), 0, min(canv[n].width, xs.max() + 13), CH)); frs.append(fim.resize((round(fim.width * 0.75), round(CH * 0.75)), Image.LANCZOS))
+        strip = Image.new('RGBA', (sum(f.width for f in frs) + 16 * (len(frs) - 1), round(CH * 0.75))); x = 0
+        for f in frs: strip.paste(f, (x, 0)); x += f.width + 16
+        hk = {**({'splash': ask_checks([(on_grey(Image.open(sp_path)), 'image/png')], SPLASH_Q, no_ai)} if part == 'all' else {}),
+              'sheet': ask_checks([(on_grey(Image.open(sh_path)), 'image/png'), (on_grey(strip), 'image/png')], SHEET_Q, no_ai)}
+        for k, v in hk.items():
+            for x in v.get('no', []):
+                flags.append(f'Image check ({k}): not {x["label"]}' + (f': {x["why"]}' if x['why'] else ''))
     report['haiku'] = hk
 
     step(6, 'Reading effects')

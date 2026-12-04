@@ -45,3 +45,30 @@ Two pilot intermediates measured 9.66 and 11.12 MB before final install. The dra
 In the first four source pairs, the wolfkin and Easterner proved the guides could be separated from the painted character. On the wolfkin a skull-to-foot read produced a scale of 1.5982 and clipped 11 frames. A common fitting scale of 1.4212 kept all frames intact. Its 171.624 cm drawn height and 193 cm authored height let the renderer restore the intended size. The cutter verifies contacts against actual opaque pixels and preserves the native PNGs. The [first comparison](pilot-game-size-comparison.jpg) and [first audit](pilot-audit.json) record the initial cuts. The [second comparison](pilot-second-game-size-comparison.jpg) and [second audit](pilot-followup-audit.json) cover the dragonkin commander and orc quarry worker.
 
 Combat and work actions generally read at battle size. Three of four initial sheets had too little motion between the idle frames. The revised offline brief gives the same character planted feet in both frames, with the gear low and the shoulders relaxed in A, then a raised forearm, raised gear and a taller chest in B. The skill's main tool should read in its active poses. The review keeps the original coverage rule for the hurt outfit. Small fittings and material finishes can disappear at battle size. The revised dragonkin and orc sample sheet prompts are 1,406 and 1,370 words. The first six-look cohort drawn with the revision runs on the subscription.
+
+## Offline idle template
+
+The shipped v76 idle pair differs at 1,218 of 20,750 registered alpha pixels. At opacity above 128 the silhouettes differ at 603 of 4,982 occupied pixels (12.10%). The E-0211 generator’s identical-stand-in shortcut applies when calibration supplies A0. The committed calibration supplies A7, so the shipped pair remains similar rather than identical.
+
+The [offline variant](t-v76-idle.png) puts the approved E-0211 low-handed work B stand-in and raised-nearer-arm leisure stand-in in the two idle cells. Both come from their calibrated E-0429 v76 exports. The ready pose’s boots are brought into registration with a smooth horizontal adjustment below the waist. The two figures share y39–165 head-to-ground bounds and their boot centers agree to within one pixel. Their silhouette delta is 22.36%. All 9,318 separator pixels and every pixel outside the idle cells are identical to shipped v76. A Luna medium read of the [exact comparison](idle-template-comparison.jpg) and variant confirmed a clear arm change, adult proportions, grounded feet, clean assembly and room for gear.
+
+Run `python3 build-idle-template.py` in this folder to reproduce the PNG and [pixel audit](idle-template-audit.json). Fresh offline preparation hardlinks this 227,518-byte input when the files share a filesystem. Existing prepared cohorts retain their own template. No character art has been drawn on the variant yet.
+
+## Delivery WebP trial
+
+The four existing pilot pairs supplied 56 full-resolution game poses. The preview left native PNGs, existing game assets and lossless pilot outputs in place. It compared Pillow/libwebp 1.2.2 at Q88, v5's stock Q90 setting and Q95, all at method 4 and the original dimensions. All three settings preserved every decoded alpha value. Average chroma and outline errors below are per-frame means on a 0–255 scale. Outline pixels are nearly opaque dark pixels within two pixels of the silhouette.
+
+| Delivery poses | Four-pilot bytes | Space saved | Mean premultiplied chroma error | Mean dark-outline luma error |
+| --- | ---: | ---: | ---: | ---: |
+| Current lossless | 8,085,182 | 0% | 0 | 0 |
+| Q88 | 2,868,400 | 64.5% | 2.34 | 2.22 |
+| Q90 stock setting | 3,023,050 | 62.6% | 2.23 | 1.97 |
+| Q95 | 3,628,316 | 55.1% | 1.94 | 1.26 |
+
+The attached blind Luna medium read rated all 16 A/B comparisons ties with no material difference, split evenly between gameplay scale and unscaled native-detail crops. The samples used the same pose for Q88 and Q95 within each look. Q95 remains the candidate for a delivery-only option, pending designer review. Its lower measured ink and color drift costs about 0.24 GB over Q88 across the 1,261-look queue. The sample establishes what Luna could distinguish on four existing looks.
+
+The four looks use 19.14 MB of native masters, 4.33 MB of retained full-quality portraits, 2.28 MB of QA and prepared inputs, and 8.09 MB of lossless poses. Count native/cache hardlinks and the future work/install hardlinks once. At 1,261 looks this gives **10.67 GB** of payload at lossless, **9.26 GB** at Q95, or **9.02 GB** at Q88. The Q95 difference is **1.41 GB**. These projections retain the PNG masters and exclude retries, exploratory pilot copies, working reserve and any retained second copy of the lossless poses. The same four baseline worksets used **34.08 MB allocated**.
+
+Reproduce the measurements with `benchmark-delivery-sprites.py --output raw/delivery-compression` from this experiment directory. The boards, blinded Luna response and post-read assignment key are in that output directory. The opt-in `pack-delivery-sprites.py <lossless-look-directory> <new-delivery-directory> --quality 95` stages only the 14 generated poses and verifies decoded alpha. Final review and delivery hashes must use the actual packed bytes if this option is adopted. The production runner and defaults still use lossless.
+
+The catkin Seed archivist (Nature, look 2) is the first fresh set installed. All 14 delivered poses, four faces and splash passed the measured cut and in-game-size Luna check. All 21 asset URLs including the spec and FX file served the published bytes from the play folder. [Pose strip](raw/draws/catkin-man/nature-2/game-strip.jpg) · [Portraits](raw/draws/catkin-man/nature-2/portraits.jpg). Wolfkin's focused side-by-side review found the sling work motion readable but the idle weak. The first dragonkin intimidation sheet also stayed on idle hold.

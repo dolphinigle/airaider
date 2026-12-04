@@ -11,6 +11,7 @@ import re
 import shutil
 import tempfile
 
+from height import completed_height_read
 from PIL import Image
 
 HERE = Path(__file__).resolve().parent
@@ -102,9 +103,10 @@ def generated(look_id, directory, public):
         raise ValueError(f'Invalid look ID: {look_id}')
     report = load(directory / 'report.json')
     review = load(directory / 'review.json')
-    if not report['checks']['ok'] or report['read'].get('source') != 'luna':
+    if not report['checks']['ok'] or not completed_height_read(report['read']):
         raise ValueError('Native canvas checks or Luna height check failed')
-    if review.get('ok') is not True or review.get('model') != 'gpt-6-luna':
+    if (review.get('ok') is not True or review.get('model') != 'gpt-6-luna'
+        or review.get('body_scale') is not True or review.get('grounded') is not True):
         raise ValueError('Game-size Luna review did not pass')
     spec = load(directory / 'spec.json')
     drawn_cm = report.get('canvas_fit', {}).get('drawn_cm')
