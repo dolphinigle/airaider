@@ -212,6 +212,7 @@ Rules:
 - **Unit size is free and changes no worker count; what spreads work over the buildings is each recipe's split between input value and the maker's work.** A quarter-set input split (work moved downstream, hidden by bigger product units) plus consumption-sized need goods put every production building at 0.45-1.35 workers at Lv 21, the Tailor 2 (E-0447)
 - **Full-resolution WebP Q95 preserved every alpha pixel across 56 merc poses and reduced the lossless pose bytes by 55.1%.** Luna found all 16 blinded comparisons visually tied at native or game size. (E-0450)
 - **Readable chase loot keeps its randomness in which effects roll and how big, never in hidden layers.** Three surveys (about 60 games): few lines, each in a number the game shows with its tier, one jackpot label; the designer settled relics as Path of Exile (mod, star) entries with their own rarity (D-1236) (E-0449)
+- **A composer-authored exploration and combat pair can switch on one bar clock.** Both states played from the same running timeline in Chromium, and the audition reel met the existing music level. (E-0452)
 
 ## Doesn't work
 
