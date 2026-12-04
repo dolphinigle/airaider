@@ -1192,6 +1192,13 @@
     "drawnCm": 174.62496058513364,
     "source": "E-0450:easterner-man/alchemy-4"
   },
+  "easterner-man/alchemy-5": {
+    "base": "img/units/shared/easterner-man/alchemy-5",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 177.0,
+    "source": "E-0450:easterner-man/alchemy-5"
+  },
   "easterner-man/animal-handling-1": {
     "base": "img/units/easterner-man/animal-handling",
     "canvas": "stock",
@@ -2132,6 +2139,13 @@
     "canvas": "stock",
     "cm": 173,
     "source": "E-0354:elf-woman/leadership"
+  },
+  "elf-woman/leadership-4": {
+    "base": "img/units/shared/elf-woman/leadership-4",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 174.0,
+    "source": "E-0450:elf-woman/leadership-4"
   },
   "elf-woman/lore-1": {
     "base": "img/units/elf-woman/lore",
@@ -3225,6 +3239,13 @@
     "cm": 179,
     "source": "E-0354:orc-woman/cooking"
   },
+  "orc-woman/cooking-4": {
+    "base": "img/units/shared/orc-woman/cooking-4",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 178.0,
+    "source": "E-0450:orc-woman/cooking-4"
+  },
   "orc-woman/crafting-1": {
     "base": "img/units/orc-woman/crafting",
     "canvas": "stock",
@@ -3500,6 +3521,13 @@
     "cm": 182,
     "source": "E-0354:southerner-man/animal-handling"
   },
+  "southerner-man/animal-handling-5": {
+    "base": "img/units/shared/southerner-man/animal-handling-5",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 180.0,
+    "source": "E-0450:southerner-man/animal-handling-5"
+  },
   "southerner-man/artistry-1": {
     "base": "img/units/southerner-man/artistry",
     "canvas": "stock",
@@ -3548,6 +3576,13 @@
     "canvas": "stock",
     "cm": 188,
     "source": "E-0354:southerner-man/leadership"
+  },
+  "southerner-man/leadership-4": {
+    "base": "img/units/shared/southerner-man/leadership-4",
+    "canvas": "v3",
+    "cm": 181,
+    "drawnCm": 181.0,
+    "source": "E-0450:southerner-man/leadership-4"
   },
   "southerner-man/lore-1": {
     "base": "img/units/southerner-man/lore",
@@ -4375,6 +4410,13 @@
     "cm": 183,
     "source": "E-0354:westerner-man/survival"
   },
+  "westerner-man/survival-4": {
+    "base": "img/units/shared/westerner-man/survival-4",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 183.0,
+    "source": "E-0450:westerner-man/survival-4"
+  },
   "westerner-man/tailoring-1": {
     "base": "img/units/westerner-man/tailoring",
     "canvas": "stock",
@@ -4393,6 +4435,13 @@
     "cm": 171,
     "drawnCm": 171.0,
     "source": "E-0450:westerner-woman/alchemy-2"
+  },
+  "westerner-woman/alchemy-5": {
+    "base": "img/units/shared/westerner-woman/alchemy-5",
+    "canvas": "v3",
+    "cm": 167,
+    "drawnCm": 167.0,
+    "source": "E-0450:westerner-woman/alchemy-5"
   },
   "westerner-woman/animal-handling-1": {
     "base": "img/units/westerner-woman/animal-handling",
@@ -4689,6 +4738,13 @@
     "cm": 170,
     "source": "E-0354:westerner-woman/survival"
   },
+  "westerner-woman/survival-5": {
+    "base": "img/units/shared/westerner-woman/survival-5",
+    "canvas": "v3",
+    "cm": 164,
+    "drawnCm": 164.0,
+    "source": "E-0450:westerner-woman/survival-5"
+  },
   "westerner-woman/tailoring-1": {
     "base": "img/units/westerner-woman/tailoring",
     "canvas": "stock",
@@ -4768,6 +4824,13 @@
     "canvas": "stock",
     "cm": 188,
     "source": "E-0354:wolfkin-man/lore"
+  },
+  "wolfkin-man/lore-3": {
+    "base": "img/units/shared/wolfkin-man/lore-3",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 182.0,
+    "source": "E-0450:wolfkin-man/lore-3"
   },
   "wolfkin-man/magic-1": {
     "base": "img/units/wolfkin-man/fire-magic",
@@ -5170,6 +5233,13 @@
     "canvas": "stock",
     "cm": 160,
     "source": "E-0354:wolfkin-woman/negotiation"
+  },
+  "wolfkin-woman/negotiation-3": {
+    "base": "img/units/shared/wolfkin-woman/negotiation-3",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 166.0,
+    "source": "E-0450:wolfkin-woman/negotiation-3"
   },
   "wolfkin-woman/ranged-1": {
     "base": "img/units/wolfkin-woman/bow",
