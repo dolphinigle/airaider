@@ -102,19 +102,19 @@ def ask(img, roles, hint=''):
     import base64
     # the hint is what the game already knows of the set at import (its archetype or fight style, E-0399): it steers the shapes
     prompt = PROMPT.format(n=len(roles), names=', '.join(roles), types=', '.join(f'{k} ({v})' for k, v in TYPES.items()), hint=f'What this character is: {hint}\n\n' if hint else '')
-    msg = {'type': 'user', 'message': {'role': 'user', 'content': [
-        {'type': 'image', 'source': {'type': 'base64', 'media_type': 'image/jpeg', 'data': base64.b64encode(open(img, 'rb').read()).decode()}},
-        {'type': 'text', 'text': prompt}]}}
-    work = tempfile.mkdtemp(prefix='fx-read-')
     for attempt in range(2):
         try:
             if use_luna():
                 reply = read_luna([img], prompt, 'You locate points on game character sprites and answer with JSON only.')
                 return json.loads(re.search(r'\{[\s\S]*\}', reply).group(0)), 0
-            out = subprocess.run(['claude', '-p', '--model', 'haiku', '--input-format', 'stream-json', '--output-format', 'stream-json', '--verbose', '--tools', '',
-                                  '--strict-mcp-config', '--disable-slash-commands', '--no-session-persistence', '--system-prompt',
-                                  'You locate points on game character sprites and answer with JSON only.'],
-                                 input=json.dumps(msg) + '\n', capture_output=True, text=True, cwd=work, timeout=240).stdout
+            msg = {'type': 'user', 'message': {'role': 'user', 'content': [
+                {'type': 'image', 'source': {'type': 'base64', 'media_type': 'image/jpeg', 'data': base64.b64encode(open(img, 'rb').read()).decode()}},
+                {'type': 'text', 'text': prompt}]}}
+            with tempfile.TemporaryDirectory(prefix='fx-read-') as work:
+                out = subprocess.run(['claude', '-p', '--model', 'haiku', '--input-format', 'stream-json', '--output-format', 'stream-json', '--verbose', '--tools', '',
+                                      '--strict-mcp-config', '--disable-slash-commands', '--no-session-persistence', '--system-prompt',
+                                      'You locate points on game character sprites and answer with JSON only.'],
+                                     input=json.dumps(msg) + '\n', capture_output=True, text=True, cwd=work, timeout=240).stdout
             res = [json.loads(l) for l in out.strip().split('\n') if l.strip()]
             res = [o for o in res if o.get('type') == 'result'][-1]
             m = re.search(r'\{[\s\S]*\}', str(res['result']))
@@ -392,8 +392,11 @@ def run(spec, outdir):
     name, layout, groups, hint = frame_paths(spec)
     frames, flags, cost, fails = {}, [], 0.0, 0
     for g in groups:
-        tmp = os.path.join(tempfile.mkdtemp(prefix='fx-m-'), 'm.jpg'); montage(g, tmp)
-        ans, c = ask(tmp, [r for r, _ in g], hint); cost += c or 0
+        with tempfile.TemporaryDirectory(prefix='fx-m-') as folder:
+            tmp = os.path.join(folder, 'm.jpg')
+            montage(g, tmp)
+            ans, c = ask(tmp, [role for role, _ in g], hint)
+        cost += c or 0
         if 'error' in ans: fails += 1; flags.append(f'read failed: {ans["error"]}'); continue
         cells = {c.get('cell'): c for c in ans.get('cells', [])}
         for r, p in g:
