@@ -42,3 +42,5 @@ A T2 player who quests every week and buys the missing goods spends about 80% of
 ## Verdict
 
 The numbers are right by the rules as written: the paper is consistent, and the game charges what it says. Two things make T2/T3 tight, both by design: no goods slack from Lv 7, and the squad's goods bought back at the tier's markup, a cost the table leaves out by D-1103 point 614. That second one is large enough that, on paper, questing every week and buying the goods at the Market makes no progress at T3. Whether that is right is the designer's call; it went to balance.md section 6 as question 42.
+
+**The designer's answer (2026-12-04):** "ok i think its fine. difficlty settings should fix that i think." Kept as the Hard game's squeeze; the lower settings (FT-036, point 906: each step lowers the Morale cost) ease it. Question 42 is settled.
