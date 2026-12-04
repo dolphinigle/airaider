@@ -28,3 +28,9 @@ By default, fresh game assets live in `~/airaider-assets/v6/merc-looks`. The pub
 The motion precheck compares game-size A/B frames at common ground with a one-pixel horizontal torso adjustment. It records silhouette and visible painted change. Only pairs under both near-duplicate bounds are held mechanically. Larger differences can come from cloth or texture, so the delivered review still checks purposeful movement in each pair.
 
 For a completed look held by the former upright check on an authored lowered work pose, run `python3 v6/tools/merc-looks/reconcile_lowered_work.py DRAW_DIR` to list eligible matches. Add `--install` to publish the exact reviewed files. The script checks the original source checkpoint, recorded visual verdict and asset hashes. It leaves first-attempt reports, assets and result markers in place and writes a separate reconciliation record.
+
+## Repair only approved poses
+
+For one idle-B repair, put the provider PNG at `repair/idle-b/replacement.png` inside the original look directory and run `python3 v6/tools/merc-looks/repair.py LOOK_DIR NATIVE_PNG --install`. The repair keeps the calibrated idle-A ground and scale, updates idle B and its effects only, and runs a fresh delivered review before publication.
+
+For a compact multi-pose patch, place the one provider PNG at `repair/<patch-id>/replacement.png` with `patch.json` beside it, and add `--patch PATCH_JSON` to that command. The manifest names the recorded triage plan and maps approved roles to non-overlapping native pixel boxes in left, top, right, bottom order with exclusive right and bottom. Keep transparent space between poses. The assembler verifies the original plan hashes and complete set, uses a common scale registered to the retained pose geometry, and refreshes only the repaired FX frames and dependent arcs. A failed review holds the assembled patch. The first-attempt source, reports, and unaffected exports are retained.

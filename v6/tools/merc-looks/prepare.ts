@@ -32,7 +32,7 @@ type Concept = {
   legacyKey: string | null;
 };
 
-type OfflineSpec = OfflinePromptSpec & { _offlinePoseDelivery?: 'webp-q95-v1' };
+type OfflineSpec = OfflinePromptSpec & { _offlinePoseDelivery?: 'webp-q95-v1'; _offlineSheetCohort?: string };
 
 const PALETTE: [RegExp, string][] = [
   [/cream|white|chalk|ivory|parchment|oat|alabaster|linen|pearl|bone|oyster/i, '#e7dbbd'],
@@ -214,6 +214,10 @@ const id = preview ? argument : command;
 const experiment = new URL('../../../experiments/E-0450-shared-offline-merc-looks-by-race-gender-skill-and-primary-a/', import.meta.url);
 const dir = preview && id ? fileURLToPath(new URL('raw/concise-sheet-preview/' + id + '/', experiment)) : argument;
 const pilots: string[] = JSON.parse(readFileSync(new URL('concise-sheet-pilots.json', experiment), 'utf8'));
+const blockPath = fileURLToPath(new URL('concise-sheet-block40.json', experiment));
+const block: { cohort: string; looks: { look: string; arm: 'concise' | 'standard' }[] } | undefined =
+  existsSync(blockPath) ? JSON.parse(readFileSync(blockPath, 'utf8')) : undefined;
+const allocation = block?.looks.find(row => row.look === id);
 if (preview) {
   if (!id || !pilots.includes(id)) throw new Error('Choose a nominated concise preview ID');
   const active = fileURLToPath(new URL('raw/draws/' + id + '/', experiment));
@@ -250,13 +254,17 @@ if (id === '--audit') {
   if (delivery) spec._offlinePoseDelivery = delivery;
   const prepared = ['template.png', 'spec.json', 'concept.json', 'splash-prompt.txt', 'sheet-prompt.txt']
     .every(file => existsSync(resolve(directory, file)));
-  if (!preview && pilots.includes(id) && prepared) {
+  if (!preview && (pilots.includes(id) || allocation) && prepared) {
     console.log('Existing prepared inputs retained for ' + id);
     process.exit(0);
   }
   const hasSource = ['template.png', 'splash.png', 'sheet.png', 'splash.attempt', 'sheet.attempt']
     .some(file => existsSync(resolve(directory, file)));
-  if (preview || existing?._offlineSheetStyle === CONCISE_SHEET_STYLE || (pilots.includes(id) && !existing && !hasSource)) {
+  const fresh = !existing && !hasSource;
+  if (existing?._offlineSheetCohort) spec._offlineSheetCohort = existing._offlineSheetCohort;
+  if (fresh && allocation && block) spec._offlineSheetCohort = block.cohort;
+  if (preview || existing?._offlineSheetStyle === CONCISE_SHEET_STYLE ||
+      (fresh && (pilots.includes(id) || allocation?.arm === 'concise'))) {
     spec._offlineSheetStyle = CONCISE_SHEET_STYLE;
   }
   writePrompts(spec, directory);

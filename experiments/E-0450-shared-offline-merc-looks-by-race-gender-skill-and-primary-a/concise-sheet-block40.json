@@ -1,0 +1,806 @@
+{
+  "cohort": "e0450-tool-matched-40-v1",
+  "selection_sha256": "9079745d69e4af4a8de2c33f362467ce49e33d8fa5509bc7aadbd3d39f2670c0",
+  "looks": [
+    {
+      "look": "catkin-woman/athletics-2",
+      "position": 40,
+      "skill": "Athletics",
+      "role": "Balance instructor",
+      "kit_family": "reach-tool",
+      "pair": 1,
+      "match": "same-skill-role",
+      "arm": "concise"
+    },
+    {
+      "look": "southerner-woman/lore-5",
+      "position": 41,
+      "skill": "Lore",
+      "role": "Calendar reader",
+      "kit_family": "work-object",
+      "pair": 2,
+      "match": "same-skill-role",
+      "arm": "standard"
+    },
+    {
+      "look": "easterner-man/lore-5",
+      "position": 42,
+      "skill": "Lore",
+      "role": "Calendar reader",
+      "kit_family": "work-object",
+      "pair": 2,
+      "match": "same-skill-role",
+      "arm": "concise"
+    },
+    {
+      "look": "southerner-woman/leadership-2",
+      "position": 43,
+      "skill": "Leadership",
+      "role": "Quartermaster captain",
+      "kit_family": "work-object",
+      "pair": 3,
+      "match": "same-skill",
+      "arm": "concise"
+    },
+    {
+      "look": "dragonkin-man/doctor-2",
+      "position": 44,
+      "skill": "Doctor",
+      "role": "Splint fitter",
+      "kit_family": "other-held",
+      "pair": 4,
+      "match": "same-skill-role",
+      "arm": "standard"
+    },
+    {
+      "look": "westerner-man/doctor-5",
+      "position": 45,
+      "skill": "Doctor",
+      "role": "Night physician",
+      "kit_family": "precision-hand-tool",
+      "pair": 5,
+      "match": "same-skill-role",
+      "arm": "concise"
+    },
+    {
+      "look": "dragonkin-woman/athletics-5",
+      "position": 46,
+      "skill": "Athletics",
+      "role": "Bridge porter",
+      "kit_family": "other-held",
+      "pair": 6,
+      "match": "same-skill",
+      "arm": "standard"
+    },
+    {
+      "look": "easterner-man/smithing-5",
+      "position": 47,
+      "skill": "Smithing",
+      "role": "Plate repairer",
+      "kit_family": "reach-tool",
+      "pair": 7,
+      "match": "same-skill-role",
+      "arm": "concise"
+    },
+    {
+      "look": "southerner-man/doctor-2",
+      "position": 48,
+      "skill": "Doctor",
+      "role": "Splint fitter",
+      "kit_family": "other-held",
+      "pair": 4,
+      "match": "same-skill-role",
+      "arm": "concise"
+    },
+    {
+      "look": "westerner-woman/mining-5",
+      "position": 49,
+      "skill": "Mining",
+      "role": "Salt cutter",
+      "kit_family": "other-held",
+      "pair": 8,
+      "match": "same-tool-family",
+      "arm": "standard"
+    },
+    {
+      "look": "orc-woman/lore-5",
+      "position": 50,
+      "skill": "Lore",
+      "role": "Calendar reader",
+      "kit_family": "work-object",
+      "pair": 9,
+      "match": "same-skill-role",
+      "arm": "concise"
+    },
+    {
+      "look": "dragonkin-woman/lore-4",
+      "position": 51,
+      "skill": "Lore",
+      "role": "Story collector",
+      "kit_family": "other-held",
+      "pair": 10,
+      "match": "same-skill-role",
+      "arm": "standard"
+    },
+    {
+      "look": "southerner-man/athletics-3",
+      "position": 52,
+      "skill": "Athletics",
+      "role": "Stone-lift champion",
+      "kit_family": "other-held",
+      "pair": 6,
+      "match": "same-skill",
+      "arm": "concise"
+    },
+    {
+      "look": "northerner-man/negotiation-3",
+      "position": 53,
+      "skill": "Negotiation",
+      "role": "Road-toll negotiator",
+      "kit_family": "reach-tool",
+      "pair": 11,
+      "match": "same-skill-role",
+      "arm": "concise"
+    },
+    {
+      "look": "elf-man/alchemy-4",
+      "position": 54,
+      "skill": "Alchemy",
+      "role": "Pigment brewer",
+      "kit_family": "container",
+      "pair": 12,
+      "match": "same-skill",
+      "arm": "standard"
+    },
+    {
+      "look": "wolfkin-woman/ranged-6",
+      "position": 55,
+      "skill": "Ranged",
+      "role": "Wharf sling runner",
+      "kit_family": "combat-ranged",
+      "pair": 13,
+      "match": "queue-neighbors",
+      "arm": "concise"
+    },
+    {
+      "look": "northerner-woman/survival-3",
+      "position": 56,
+      "skill": "Survival",
+      "role": "Storm shelter builder",
+      "kit_family": "reach-tool",
+      "pair": 14,
+      "match": "same-skill",
+      "arm": "standard"
+    },
+    {
+      "look": "elf-man/survival-5",
+      "position": 57,
+      "skill": "Survival",
+      "role": "Camp water keeper",
+      "kit_family": "container",
+      "pair": 14,
+      "match": "same-skill",
+      "arm": "concise"
+    },
+    {
+      "look": "easterner-woman/smithing-3",
+      "position": 58,
+      "skill": "Smithing",
+      "role": "Anvil striker",
+      "kit_family": "reach-tool",
+      "pair": 15,
+      "match": "same-skill",
+      "arm": "concise"
+    },
+    {
+      "look": "wolfkin-man/artistry-4",
+      "position": 59,
+      "skill": "Artistry",
+      "role": "Stone engraver",
+      "kit_family": "reach-tool",
+      "pair": 16,
+      "match": "same-skill-role",
+      "arm": "standard"
+    },
+    {
+      "look": "southerner-woman/survival-4",
+      "position": 60,
+      "skill": "Survival",
+      "role": "Trail marker",
+      "kit_family": "work-object",
+      "pair": 17,
+      "match": "same-skill",
+      "arm": "concise"
+    },
+    {
+      "look": "orc-man/negotiation-2",
+      "position": 61,
+      "skill": "Negotiation",
+      "role": "Weigh-house broker",
+      "kit_family": "other-held",
+      "pair": 18,
+      "match": "same-skill",
+      "arm": "standard"
+    },
+    {
+      "look": "elf-woman/artistry-5",
+      "position": 62,
+      "skill": "Artistry",
+      "role": "Mural mixer",
+      "kit_family": "container",
+      "pair": 19,
+      "match": "same-skill",
+      "arm": "concise"
+    },
+    {
+      "look": "southerner-woman/nature-2",
+      "position": 63,
+      "skill": "Nature",
+      "role": "Seed archivist",
+      "kit_family": "container",
+      "pair": 20,
+      "match": "same-skill-role",
+      "arm": "standard"
+    },
+    {
+      "look": "elf-woman/mining-3",
+      "position": 64,
+      "skill": "Mining",
+      "role": "Quarry splitter",
+      "kit_family": "reach-tool",
+      "pair": 21,
+      "match": "same-skill-role",
+      "arm": "concise"
+    },
+    {
+      "look": "catkin-man/tailoring-2",
+      "position": 65,
+      "skill": "Tailoring",
+      "role": "Pattern drafter",
+      "kit_family": "precision-hand-tool",
+      "pair": 22,
+      "match": "same-skill",
+      "arm": "standard"
+    },
+    {
+      "look": "northerner-man/smithing-4",
+      "position": 66,
+      "skill": "Smithing",
+      "role": "Plate repairer",
+      "kit_family": "reach-tool",
+      "pair": 7,
+      "match": "same-skill-role",
+      "arm": "standard"
+    },
+    {
+      "look": "elf-woman/lore-5",
+      "position": 67,
+      "skill": "Lore",
+      "role": "Calendar reader",
+      "kit_family": "work-object",
+      "pair": 9,
+      "match": "same-skill-role",
+      "arm": "standard"
+    },
+    {
+      "look": "easterner-woman/alchemy-5",
+      "position": 68,
+      "skill": "Alchemy",
+      "role": "Salve maker",
+      "kit_family": "container",
+      "pair": 12,
+      "match": "same-skill",
+      "arm": "concise"
+    },
+    {
+      "look": "wolfkin-man/cooking-2",
+      "position": 69,
+      "skill": "Cooking",
+      "role": "Sugar worker",
+      "kit_family": "precision-hand-tool",
+      "pair": 23,
+      "match": "same-skill-role",
+      "arm": "concise"
+    },
+    {
+      "look": "easterner-man/athletics-4",
+      "position": 70,
+      "skill": "Athletics",
+      "role": "Ring tumbler",
+      "kit_family": "other-held",
+      "pair": 24,
+      "match": "same-skill",
+      "arm": "standard"
+    },
+    {
+      "look": "southerner-man/cooking-2",
+      "position": 71,
+      "skill": "Cooking",
+      "role": "Sugar worker",
+      "kit_family": "precision-hand-tool",
+      "pair": 23,
+      "match": "same-skill-role",
+      "arm": "standard"
+    },
+    {
+      "look": "southerner-man/artistry-3",
+      "position": 72,
+      "skill": "Artistry",
+      "role": "Bell dancer",
+      "kit_family": "other-held",
+      "pair": 19,
+      "match": "same-skill",
+      "arm": "standard"
+    },
+    {
+      "look": "northerner-man/intimidation-4",
+      "position": 73,
+      "skill": "Intimidation",
+      "role": "Gatekeeper",
+      "kit_family": "other-held",
+      "pair": 25,
+      "match": "same-skill",
+      "arm": "concise"
+    },
+    {
+      "look": "elf-man/crafting-4",
+      "position": 74,
+      "skill": "Crafting",
+      "role": "Glass bead worker",
+      "kit_family": "container",
+      "pair": 26,
+      "match": "same-skill-role",
+      "arm": "standard"
+    },
+    {
+      "look": "westerner-woman/animal-handling-3",
+      "position": 75,
+      "skill": "Animal Handling",
+      "role": "Corral worker",
+      "kit_family": "reach-tool",
+      "pair": 27,
+      "match": "same-skill",
+      "arm": "concise"
+    },
+    {
+      "look": "easterner-woman/negotiation-3",
+      "position": 76,
+      "skill": "Negotiation",
+      "role": "Road-toll negotiator",
+      "kit_family": "reach-tool",
+      "pair": 11,
+      "match": "same-skill-role",
+      "arm": "standard"
+    },
+    {
+      "look": "wolfkin-woman/nature-5",
+      "position": 77,
+      "skill": "Nature",
+      "role": "Bog gardener",
+      "kit_family": "reach-tool",
+      "pair": 28,
+      "match": "same-tool-family",
+      "arm": "standard"
+    },
+    {
+      "look": "westerner-woman/doctor-2",
+      "position": 78,
+      "skill": "Doctor",
+      "role": "Field stretcher medic",
+      "kit_family": "other-held",
+      "pair": 29,
+      "match": "same-skill-role",
+      "arm": "concise"
+    },
+    {
+      "look": "catkin-man/lore-5",
+      "position": 79,
+      "skill": "Lore",
+      "role": "Calendar reader",
+      "kit_family": "work-object",
+      "pair": 30,
+      "match": "same-skill",
+      "arm": "standard"
+    },
+    {
+      "look": "westerner-man/roguery-4",
+      "position": 80,
+      "skill": "Roguery",
+      "role": "False-bottom finder",
+      "kit_family": "other-held",
+      "pair": 31,
+      "match": "same-skill",
+      "arm": "concise"
+    },
+    {
+      "look": "wolfkin-woman/leadership-5",
+      "position": 81,
+      "skill": "Leadership",
+      "role": "Caravan captain",
+      "kit_family": "other-held",
+      "pair": 3,
+      "match": "same-skill",
+      "arm": "standard"
+    },
+    {
+      "look": "northerner-man/smithing-3",
+      "position": 82,
+      "skill": "Smithing",
+      "role": "Bronze caster",
+      "kit_family": "container",
+      "pair": 15,
+      "match": "same-skill",
+      "arm": "standard"
+    },
+    {
+      "look": "catkin-woman/lore-2",
+      "position": 83,
+      "skill": "Lore",
+      "role": "Map conservator",
+      "kit_family": "precision-hand-tool",
+      "pair": 30,
+      "match": "same-skill",
+      "arm": "concise"
+    },
+    {
+      "look": "westerner-man/crafting-3",
+      "position": 84,
+      "skill": "Crafting",
+      "role": "Glass bead worker",
+      "kit_family": "container",
+      "pair": 26,
+      "match": "same-skill-role",
+      "arm": "concise"
+    },
+    {
+      "look": "easterner-woman/negotiation-4",
+      "position": 85,
+      "skill": "Negotiation",
+      "role": "Fairground dealmaker",
+      "kit_family": "other-held",
+      "pair": 18,
+      "match": "same-skill",
+      "arm": "concise"
+    },
+    {
+      "look": "dragonkin-woman/crafting-4",
+      "position": 86,
+      "skill": "Crafting",
+      "role": "Glass bead worker",
+      "kit_family": "container",
+      "pair": 32,
+      "match": "same-skill-role",
+      "arm": "standard"
+    },
+    {
+      "look": "northerner-man/crafting-4",
+      "position": 87,
+      "skill": "Crafting",
+      "role": "Glass bead worker",
+      "kit_family": "container",
+      "pair": 32,
+      "match": "same-skill-role",
+      "arm": "concise"
+    },
+    {
+      "look": "easterner-woman/athletics-2",
+      "position": 88,
+      "skill": "Athletics",
+      "role": "Balance instructor",
+      "kit_family": "reach-tool",
+      "pair": 1,
+      "match": "same-skill-role",
+      "arm": "standard"
+    },
+    {
+      "look": "elf-man/crafting-5",
+      "position": 89,
+      "skill": "Crafting",
+      "role": "Rigging splicer",
+      "kit_family": "reach-tool",
+      "pair": 33,
+      "match": "same-skill-role",
+      "arm": "concise"
+    },
+    {
+      "look": "easterner-woman/lore-4",
+      "position": 90,
+      "skill": "Lore",
+      "role": "Archive keeper",
+      "kit_family": "work-object",
+      "pair": 13,
+      "match": "queue-neighbors",
+      "arm": "standard"
+    },
+    {
+      "look": "westerner-man/tailoring-3",
+      "position": 91,
+      "skill": "Tailoring",
+      "role": "Sail mender",
+      "kit_family": "other-held",
+      "pair": 22,
+      "match": "same-skill",
+      "arm": "concise"
+    },
+    {
+      "look": "easterner-woman/lore-3",
+      "position": 92,
+      "skill": "Lore",
+      "role": "Ruins decipherer",
+      "kit_family": "work-object",
+      "pair": 34,
+      "match": "same-skill-role",
+      "arm": "standard"
+    },
+    {
+      "look": "catkin-woman/animal-handling-4",
+      "position": 93,
+      "skill": "Animal Handling",
+      "role": "Kennel keeper",
+      "kit_family": "container",
+      "pair": 27,
+      "match": "same-skill",
+      "arm": "standard"
+    },
+    {
+      "look": "catkin-woman/smithing-2",
+      "position": 94,
+      "skill": "Smithing",
+      "role": "Fine tool forger",
+      "kit_family": "reach-tool",
+      "pair": 28,
+      "match": "same-tool-family",
+      "arm": "concise"
+    },
+    {
+      "look": "catkin-woman/mining-3",
+      "position": 95,
+      "skill": "Mining",
+      "role": "Quarry splitter",
+      "kit_family": "reach-tool",
+      "pair": 21,
+      "match": "same-skill-role",
+      "arm": "standard"
+    },
+    {
+      "look": "southerner-man/roguery-5",
+      "position": 96,
+      "skill": "Roguery",
+      "role": "Canal smuggler",
+      "kit_family": "work-object",
+      "pair": 31,
+      "match": "same-skill",
+      "arm": "standard"
+    },
+    {
+      "look": "southerner-woman/lore-4",
+      "position": 97,
+      "skill": "Lore",
+      "role": "Story collector",
+      "kit_family": "other-held",
+      "pair": 10,
+      "match": "same-skill-role",
+      "arm": "concise"
+    },
+    {
+      "look": "southerner-woman/animal-handling-5",
+      "position": 98,
+      "skill": "Animal Handling",
+      "role": "Pack saddle fitter",
+      "kit_family": "other-held",
+      "pair": 8,
+      "match": "same-tool-family",
+      "arm": "concise"
+    },
+    {
+      "look": "dragonkin-man/crafting-4",
+      "position": 99,
+      "skill": "Crafting",
+      "role": "Rigging splicer",
+      "kit_family": "reach-tool",
+      "pair": 33,
+      "match": "same-skill-role",
+      "arm": "standard"
+    },
+    {
+      "look": "southerner-woman/intimidation-5",
+      "position": 100,
+      "skill": "Intimidation",
+      "role": "Barracks watch",
+      "kit_family": "other-held",
+      "pair": 25,
+      "match": "same-skill",
+      "arm": "standard"
+    },
+    {
+      "look": "dragonkin-man/doctor-4",
+      "position": 101,
+      "skill": "Doctor",
+      "role": "Market apothecary",
+      "kit_family": "other-held",
+      "pair": 35,
+      "match": "queue-neighbors",
+      "arm": "concise"
+    },
+    {
+      "look": "dragonkin-man/leadership-4",
+      "position": 102,
+      "skill": "Leadership",
+      "role": "Parade marshal",
+      "kit_family": "reach-tool",
+      "pair": 36,
+      "match": "same-tool-family",
+      "arm": "standard"
+    },
+    {
+      "look": "northerner-woman/doctor-3",
+      "position": 103,
+      "skill": "Doctor",
+      "role": "Field stretcher medic",
+      "kit_family": "other-held",
+      "pair": 29,
+      "match": "same-skill-role",
+      "arm": "standard"
+    },
+    {
+      "look": "northerner-woman/athletics-2",
+      "position": 104,
+      "skill": "Athletics",
+      "role": "Balance instructor",
+      "kit_family": "reach-tool",
+      "pair": 24,
+      "match": "same-skill",
+      "arm": "concise"
+    },
+    {
+      "look": "westerner-man/mining-2",
+      "position": 105,
+      "skill": "Mining",
+      "role": "Assay sampler",
+      "kit_family": "precision-hand-tool",
+      "pair": 37,
+      "match": "same-skill-role",
+      "arm": "concise"
+    },
+    {
+      "look": "orc-woman/intimidation-4",
+      "position": 106,
+      "skill": "Intimidation",
+      "role": "Procession herald",
+      "kit_family": "other-held",
+      "pair": 38,
+      "match": "same-skill",
+      "arm": "standard"
+    },
+    {
+      "look": "easterner-woman/artistry-2",
+      "position": 107,
+      "skill": "Artistry",
+      "role": "Miniature painter",
+      "kit_family": "precision-hand-tool",
+      "pair": 39,
+      "match": "same-skill",
+      "arm": "concise"
+    },
+    {
+      "look": "wolfkin-woman/alchemy-4",
+      "position": 108,
+      "skill": "Alchemy",
+      "role": "Vapour trapper",
+      "kit_family": "container",
+      "pair": 35,
+      "match": "queue-neighbors",
+      "arm": "standard"
+    },
+    {
+      "look": "catkin-man/doctor-4",
+      "position": 109,
+      "skill": "Doctor",
+      "role": "Night physician",
+      "kit_family": "precision-hand-tool",
+      "pair": 5,
+      "match": "same-skill-role",
+      "arm": "standard"
+    },
+    {
+      "look": "dragonkin-man/mining-2",
+      "position": 110,
+      "skill": "Mining",
+      "role": "Assay sampler",
+      "kit_family": "precision-hand-tool",
+      "pair": 37,
+      "match": "same-skill-role",
+      "arm": "standard"
+    },
+    {
+      "look": "westerner-woman/lore-2",
+      "position": 111,
+      "skill": "Lore",
+      "role": "Ruins decipherer",
+      "kit_family": "work-object",
+      "pair": 34,
+      "match": "same-skill-role",
+      "arm": "concise"
+    },
+    {
+      "look": "southerner-man/survival-2",
+      "position": 112,
+      "skill": "Survival",
+      "role": "Watershed scout",
+      "kit_family": "container",
+      "pair": 17,
+      "match": "same-skill",
+      "arm": "standard"
+    },
+    {
+      "look": "dragonkin-man/roguery-4",
+      "position": 113,
+      "skill": "Roguery",
+      "role": "Street conjurer",
+      "kit_family": "other-held",
+      "pair": 40,
+      "match": "same-skill",
+      "arm": "standard"
+    },
+    {
+      "look": "dragonkin-woman/artistry-3",
+      "position": 114,
+      "skill": "Artistry",
+      "role": "Festival puppeteer",
+      "kit_family": "other-held",
+      "pair": 39,
+      "match": "same-skill",
+      "arm": "standard"
+    },
+    {
+      "look": "dragonkin-woman/nature-2",
+      "position": 115,
+      "skill": "Nature",
+      "role": "Seed archivist",
+      "kit_family": "container",
+      "pair": 20,
+      "match": "same-skill-role",
+      "arm": "concise"
+    },
+    {
+      "look": "westerner-man/athletics-5",
+      "position": 116,
+      "skill": "Athletics",
+      "role": "Stair runner",
+      "kit_family": "reach-tool",
+      "pair": 36,
+      "match": "same-tool-family",
+      "arm": "concise"
+    },
+    {
+      "look": "elf-man/artistry-4",
+      "position": 117,
+      "skill": "Artistry",
+      "role": "Stone engraver",
+      "kit_family": "reach-tool",
+      "pair": 16,
+      "match": "same-skill-role",
+      "arm": "concise"
+    },
+    {
+      "look": "southerner-woman/intimidation-2",
+      "position": 118,
+      "skill": "Intimidation",
+      "role": "Pit marshal",
+      "kit_family": "reach-tool",
+      "pair": 38,
+      "match": "same-skill",
+      "arm": "concise"
+    },
+    {
+      "look": "catkin-woman/roguery-2",
+      "position": 119,
+      "skill": "Roguery",
+      "role": "Lock listener",
+      "kit_family": "other-held",
+      "pair": 40,
+      "match": "same-skill",
+      "arm": "concise"
+    }
+  ]
+}

@@ -34,6 +34,7 @@ ENV = {key: value for key, value in os.environ.items()
 ENV['GIT_TERMINAL_PROMPT'] = '0'
 sys.path.insert(0, str(TOOL_DIR))
 from install import CANONICAL, completed_height_read, digest, validate
+from reconcile_lowered_work import qualify
 
 
 def run(*args, cwd=REPO, check=True, input=None):
@@ -64,13 +65,96 @@ def additions(local, remote):
             and value.get('source', '').startswith('E-0450:')}
 
 
-def remote_tip():
-    git('fetch', '--no-tags', '--no-write-fetch-head', 'origin', f'refs/heads/main:{REMOTE_REF}')
-    return git('rev-parse', '--verify', f'{REMOTE_REF}^{{commit}}')
+def remote_tip(ref=REMOTE_REF):
+    git('fetch', '--no-tags', '--no-write-fetch-head', 'origin', f'refs/heads/main:{ref}')
+    return git('rev-parse', '--verify', f'{ref}^{{commit}}')
 
 
 def remote_registry(tip):
     return json.loads(git('show', f'{tip}:{REGISTRY}'))
+
+
+def publication_evidence(key):
+    base = RUN / key
+    generic_marker = base / 'repair/approved.json'
+    marker = generic_marker if generic_marker.is_file() else base / 'repair/idle-b/approved.json'
+    if marker.is_file():
+        approved = read(marker)
+        roles = approved.get('approved_roles')
+        patch_id = approved.get('patch_id', 'idle-b')
+        allowed = set('idle idle-b walk walk-b work work-b rest rest-b leisure serious hurt celebrate windup attack'.split())
+        if (approved.get('look') != key or not isinstance(roles, list) or not roles
+            or len(roles) != len(set(roles)) or not set(roles) <= allowed
+            or not re.fullmatch(r'[a-z0-9-]+', patch_id)):
+            raise ValueError(f'{key}: invalid repair approval address or roles')
+        repair = base / 'repair' / patch_id
+        directory = repair / 'assembled'
+        if not directory.resolve(strict=True).is_relative_to(base.resolve(strict=True)):
+            raise ValueError(f'{key}: repair evidence lies outside the original look')
+        for file, proof_key in [('report.json', 'report_sha256'), ('review.json', 'review_sha256'), ('u.fx.json', 'effect_sha256')]:
+            if digest(directory / file) != approved.get(proof_key):
+                raise ValueError(f'{key}: repaired {file} changed after approval')
+        report, review = (read(directory / name) for name in ('report.json', 'review.json'))
+        proof = report['repair']
+        if marker == generic_marker:
+            plan_path = Path(proof['plan']).resolve(strict=True)
+            if not plan_path.is_relative_to(RUN.parent / 'repair-triage/plans'):
+                raise ValueError(f'{key}: invalid repair plan address')
+            plan = read(plan_path)
+            review_path = Path(plan['baseline']['review_source']).resolve(strict=True)
+            if (plan.get('look') != key or set(plan['roles']) != set(roles)
+                or not review_path.is_relative_to(RUN.parent) or digest(plan_path) != proof['plan_sha256']
+                or digest(repair / 'patch.json') != proof['manifest_sha256']):
+                raise ValueError(f'{key}: patched roles or baseline evidence changed since approval')
+        else:
+            review_path = base / 'review.json'
+        original = read(review_path)['sha256']
+        replacements = {f'u-{role}.webp' for role in roles}
+        unchanged = {name: sha for name, sha in original.items() if name not in replacements}
+        if (set(proof.get('roles', [proof.get('role')])) != set(roles) or proof.get('retained_sha256') != unchanged
+            or len(original) != 19 or set(original) != set(review['sha256'])
+            or {name: sha for name, sha in review['sha256'].items() if name not in replacements} != unchanged
+            or any(review['sha256'][name] == original[name] for name in replacements)
+            or digest(repair / 'replacement.png') != proof['native_sha256']
+            or digest(directory / 'spec.json') != digest(base / 'spec.json')
+            or any(digest(base / name) != sha for name, sha in original.items())):
+            raise ValueError(f'{key}: repaired publication does not preserve the baseline exports')
+        old_fx, new_fx = (read(folder / 'u.fx.json') for folder in (base, directory))
+        others = lambda sidecar: {name: frame for name, frame in sidecar['frames'].items() if name not in roles}
+        endpoints = {b for a, b in [('windup', 'attack'), ('work', 'work-b')] if {a, b}.intersection(roles)}
+        kept_arcs = lambda sidecar: {name: arc for name, arc in sidecar['arcs'].items() if name.split(':')[0] not in endpoints}
+        effect_proof = new_fx.get('repair', {})
+        role_hashes = effect_proof.get('hashes', {'idle-b': effect_proof.get('sha256')})
+        if (others(old_fx) != others(new_fx) or kept_arcs(old_fx) != kept_arcs(new_fx)
+            or role_hashes != {role: review['sha256'][f'u-{role}.webp'] for role in roles}):
+            raise ValueError(f'{key}: repaired effects do not match unchanged roles and exact replacements')
+        return directory, report, review
+    reconciliation = base / 'authored-stance-reconciliation.json'
+    if reconciliation.is_file():
+        ledger = read(reconciliation)
+        report, review, _, proof = qualify(base, read(base / 'report.json'))
+        if ledger.get('look') != key or ledger.get('stage') != 'installed' or any(ledger.get(k) != v for k, v in proof.items()):
+            raise ValueError(f'{key}: reconciled publication no longer matches its first-attempt evidence')
+        return base, report, review
+    # The first independently reviewed stance recovery predates the reusable
+    # ledger. Its saved evidence lives at this single known experiment path.
+    if key == 'orc-man/athletics-4':
+        directory = RUN.parent / 'anatomy-scale/real-orc-athletics'
+        if not directory.resolve(strict=True).is_relative_to(RUN.parent.resolve(strict=True)):
+            raise ValueError(f'{key}: first recovery evidence points outside E-0450')
+        report, review = (read(directory / name) for name in ('report.json', 'review.json'))
+        proof = report['authored_stance_reclassification']
+        previous = directory / 'before-authored-stance-correction'
+        if (proof['prior_report'] != 'before-authored-stance-correction/report.json'
+            or proof['prior_review'] != 'before-authored-stance-correction/review.json'
+            or read(previous / 'review.json')['sha256'] != review['sha256']
+            or digest(directory / 'spec.json') != digest(base / 'spec.json')
+            or digest(directory / 'sheet.png') != digest(base / 'sheet.png')
+            or digest(directory / 'splash.png') != digest(base / 'splash.png')
+            or {p.name: digest(p) for p in validate(directory / 'u')} != proof['unchanged_exports_sha256']):
+            raise ValueError(f'{key}: first recovery no longer matches its saved evidence')
+        return directory, report, review
+    return base, read(base / 'report.json'), read(base / 'review.json')
 
 
 def verified_assets(key, row, looks):
@@ -79,10 +163,8 @@ def verified_assets(key, row, looks):
     expected = {'source': f'E-0450:{key}', 'canvas': 'v3', 'base': f'img/units/shared/{key}'}
     if any(row.get(name) != value for name, value in expected.items()):
         raise ValueError(f'{key}: unexpected generated asset address or source')
-    directory = RUN / key
+    directory, report, review = publication_evidence(key)
     spec = read(directory / 'spec.json')
-    report = read(directory / 'report.json')
-    review = read(directory / 'review.json')
     if read(directory / 'concept.json').get('id') != key:
         raise ValueError(f'{key}: review provenance identifies a different look')
     if not report['checks']['ok'] or not completed_height_read(report['read']):
@@ -286,10 +368,10 @@ def main():
     if args.watch and not re.fullmatch(r'[0-9a-f]{32}', args.watch):
         parser.error('Provide the systemd E-0450 production invocation ID.')
     PRIVATE.mkdir(parents=True, exist_ok=True)
-    with (PRIVATE / 'watch.lock').open('a') as lock:
+    with (PRIVATE / ('dry-run.lock' if args.dry_run else 'watch.lock')).open('a') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
         if args.dry_run:
-            tip = remote_tip()
+            tip = remote_tip(REMOTE_REF + '-dry-run')
             snap = read(REPO / REGISTRY)
             remote = remote_registry(tip)
             looks = json.loads(git('show', f'{tip}:{LOOKS}'))
