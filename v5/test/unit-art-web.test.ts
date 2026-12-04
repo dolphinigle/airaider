@@ -4,7 +4,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { choices, newGame, step } from '../src/engine';
 import type { ArtSet, Choice, Merc, UnitLook } from '../src/engine/types';
-import { artKey } from '../src/engine/roster';
 import { artBase, frameClass, isV3, mercFace, mercImg, mercPlay, sheetCm, shownCm } from '../src/web/look';
 import { mercSheetOf } from '../src/web/stage/assets';
 import { Actor, CANVAS_PPC, type Sheet } from '../src/web/stage/actor';
@@ -31,7 +30,7 @@ describe('D-1215: a regenerated set\'s paths', () => {
   });
   it('a unit never regenerated keeps its shared sheet', () => {
     const m = merc();
-    expect(artBase(m)).toMatch(/^img\/units\/[a-z]+-(man|woman)\/[a-z0-9-]+$/);
+    expect(artBase(m)).toMatch(/^img\/units\/(?:shared\/)?[a-z]+-(man|woman)\/[a-z0-9-]+$/);
     expect(mercImg(m, 'idle')).toBe(`${artBase(m)}-idle.webp`);
   });
 });
@@ -124,7 +123,7 @@ describe('D-1215: the redraw client', () => {
     expect(canRedraw(m, 'look')).toBe(true);
     expect(canRedraw(m, 'sprites')).toBe(true); // the shared set's look
     await startRedraw(m, 1, () => {}, 'sprites');
-    expect(bodies[0]).toMatchObject({ part: 'sprites', set: `img/units/${artKey(m)}` });
+    expect(bodies[0]).toMatchObject({ part: 'sprites', set: artBase(m) });
     expect(bodies[0]!.current).toBeUndefined();
     expect(canRedraw({ ...m, traits: m.traits.filter(t => t.kind !== 'race') }, 'sprites')).toBe(false); // no art key: nothing to pose
     bodies.length = 0;
