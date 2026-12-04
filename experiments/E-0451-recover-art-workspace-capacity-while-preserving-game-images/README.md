@@ -86,3 +86,5 @@ flock raw/room-archive.lock python3 archive-renderer-captures.py --restore
 ## Interrupted publication downloads
 
 On December 5 the image publication job repeatedly timed out during an advancing Git fetch. Seven abandoned temporary packs had no open file descriptors and failed their pack trailer checksum. Removing those seven incomplete downloads released 3,157,475,328 allocated bytes. The full upstream commit and its reachable object gap were verified from immutable Git objects already present in the play clone before a successful fetch from origin. Checkpoint fetches now use Git's stalled-transfer timeout so large downloads can finish. The image queue resumed after free space passed 4 GiB.
+
+The renderer pass finished with 214 archived PNG captures. Their compressed files occupy 254,783,530 logical bytes, down from 322,870,966. The change freed 68,694,016 allocated bytes. A final pass verified all 214 legacy paths, file sizes and stored WebP SHA-256 hashes; the service error log was empty. Including 59,670,528 bytes from identical image files and the seven interrupted publication downloads, this December 5 recovery reclaimed 3,285,839,872 allocated bytes.
