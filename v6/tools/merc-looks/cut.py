@@ -3,10 +3,12 @@ import argparse
 import importlib.util
 import json
 import os
+import re
 from pathlib import Path
 import sys
 
 import numpy as np
+from delivery import POSE_DELIVERY_Q95, write_q95_pose
 from height import completed_height_read
 from PIL import Image, ImageDraw
 
@@ -156,6 +158,28 @@ def clean_outer_guides(im):
 
 
 
+# Only explicit lowering of the whole body qualifies. Bent knees, a knee
+# lifted in a stride and kit held low don't change a standing pose's scale.
+LOWER_BODY = re.compile(
+    r"\b(?:sit(?:s|ting)?|seated|kneel(?:s|ing)?|knelt|crouch(?:es|ed|ing)?|squat(?:s|ted|ting)?|"
+    r"cross-legged|(?:down|drops|lands|kneels) on (?:one|both) knees?|"
+    r"lying (?:down|on)|lies (?:down|on))\b|^\s*on (?:one|both) knees?\b", re.IGNORECASE)
+
+
+def standing_roles(spec):
+    poses = spec.get('poses', {})
+    work = poses.get('work', {})
+    shared_work = work.get('pose', '')
+    authored = {
+        'leisure': poses.get('leisure', ''),
+        'serious': poses.get('serious', ''),
+        'celebrate': poses.get('victory', ''),
+        'work': f"{shared_work} {work.get('a', '')}",
+        'work-b': f"{shared_work} {work.get('b', '')}",
+    }
+    return [role for role in cut.STAND if not LOWER_BODY.search(authored.get(role, ''))]
+
+
 def game_strip(directory):
     order = ['idle', 'idle-b', 'walk', 'walk-b', 'work', 'work-b', 'rest', 'rest-b',
              'windup', 'attack', 'hurt', 'celebrate', 'serious', 'leisure']
@@ -186,6 +210,9 @@ def main():
     report_path = directory / 'report.json'
     report_path.unlink(missing_ok=True)
     spec = json.loads((directory / 'spec.json').read_text())
+    pose_delivery = spec.get('_offlinePoseDelivery')
+    if pose_delivery not in (None, POSE_DELIVERY_Q95):
+        parser.error(f'Unknown offline pose delivery version: {pose_delivery}')
     try:
         splash, splash_alpha = source_image(directory / 'splash.png')
         sheet, sheet_alpha = source_image(directory / 'sheet.png')
@@ -204,12 +231,18 @@ def main():
     for name in ('splash', *cut.FACES, *cut.NAMES):
         (directory / f'u-{name}.webp').unlink(missing_ok=True)
     (directory / 'u.fx.json').unlink(missing_ok=True)
-    cut.main(sheet_rgba=cleaned_sheet, splash_rgba=splash, frame_fits=frame_fits, fit_canvas=True, advisory_raw=True)
+    writer = write_q95_pose if pose_delivery == POSE_DELIVERY_Q95 else cut.write_lossless_pose
+    standing = standing_roles(spec)
+    cut.main(sheet_rgba=cleaned_sheet, splash_rgba=splash, frame_fits=frame_fits, fit_canvas=True,
+             advisory_raw=True, pose_writer=writer, standing_roles=standing)
     game_strip(directory)
     report = json.loads(report_path.read_text())
+    if pose_delivery:
+        report['pose_delivery'] = pose_delivery
     report['alpha'] = {'splash': splash_alpha, 'sheet': sheet_alpha}
     report['outer_guides'] = repair
     report['inner_guide_fringe_pixels'] = inner_fringe
+    report['standing_roles'] = standing
     report_path.write_text(json.dumps(report, indent=2) + '\n')
     if not report['checks']['ok']:
         print('\n'.join(report['checks']['flags']), file=sys.stderr)

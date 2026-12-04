@@ -311,7 +311,12 @@ def splash_flags(splash):
     return flags
 
 
-def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=False, advisory_raw=False):
+def write_lossless_pose(image, filename):
+    image.save(filename, 'WEBP', lossless=True, exact=True)
+
+
+def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=False, advisory_raw=False,
+         pose_writer=write_lossless_pose, standing_roles=STAND):
     args = sys.argv[1:]
     if len(args) < 2: print(__doc__); sys.exit(2)
     rundir, cm = args[0], float(args[1]); no_ai, no_fx = '--no-ai' in args, '--no-fx' in args
@@ -364,7 +369,7 @@ def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=False, a
 
     step(2, 'Checking')
     fi = frames['idle']
-    stand = {n: round(100 * frames[n]['alpha_height_px'] / fi['alpha_height_px'], 1) for n in STAND if n in figs}
+    stand = {n: round(100 * frames[n]['alpha_height_px'] / fi['alpha_height_px'], 1) for n in standing_roles if n in figs}
     checks = {**({'splash': splash} if splash else {}), 'size': [W, H], 'row_heights': [y1 - y0 for y0, y1 in rows], 'lines': lines, 'cells_found': len(cells),
               'stray': {'row_lines_drawn': [list(map(int, b)) for b in d_h]}, 'border_cyan_pct': bcy, 'frames': frames,
               'frames_pass': sum(1 for v in frames.values() if v['pass']), 'standing_vs_idle_pct': stand}
@@ -413,7 +418,7 @@ def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=False, a
         c = c.copy(); c[..., 3] = np.where(f, c[..., 3], 0)
         img = Image.fromarray(c, 'RGBA'); img = img.resize((max(1, round(img.width * s)), max(1, round(img.height * s))), Image.LANCZOS)
         cv = Image.new('RGBA', (2 * CW if n == 'attack' else CW, CH)); cv.paste(img, (round(CW / 2 - ax * s), round(GROUND - g * s)))
-        cv.save(os.path.join(rundir, f'u-{n}.webp'), 'WEBP', lossless=True, exact=True); canv[n] = cv
+        pose_writer(cv, os.path.join(rundir, f'u-{n}.webp')); canv[n] = cv
         ce = edges(np.asarray(cv)[..., 3] > 40); frames[n]['canvas_edges_px'] = ce
         if any(v > TOUCH_PX for v in ce.values()): clip.append(n)
     for n, (w, h) in [(n, (2 * CW if n == 'attack' else CW, CH)) for n in NAMES if n not in canv] + [(k, (256, 256)) for k in FACES] + [('splash', (256, 256))]:

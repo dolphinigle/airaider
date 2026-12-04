@@ -1,6 +1,6 @@
 // Turn one catalog concept into the actual offline art brief and production template.
 import { createHash } from 'node:crypto';
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import type { ArtSpec } from '../../../v5/src/unitart/build';
 import { addBulge } from '../../../v5/src/unitart/build';
@@ -30,6 +30,8 @@ type Concept = {
   bodyHair: 'no' | 'light' | 'standard' | null;
   legacyKey: string | null;
 };
+
+type OfflineSpec = ArtSpec & { _offlinePoseDelivery?: 'webp-q95-v1' };
 
 const PALETTE: [RegExp, string][] = [
   [/cream|white|chalk|ivory|parchment|oat|alabaster|linen|pearl|bone|oyster/i, '#e7dbbd'],
@@ -228,6 +230,11 @@ if (id === '--audit') {
   if (!look) throw new Error(`Unknown look ID: ${id}`);
   const directory = resolve(dir);
   mkdirSync(directory, { recursive: true });
-  writePrompts(specFor(id, look), directory);
+  const filename = resolve(directory, 'spec.json');
+  const existing = existsSync(filename) ? JSON.parse(readFileSync(filename, 'utf8')) as OfflineSpec : undefined;
+  const spec: OfflineSpec = specFor(id, look);
+  const delivery = existing ? existing._offlinePoseDelivery : 'webp-q95-v1';
+  if (delivery) spec._offlinePoseDelivery = delivery;
+  writePrompts(spec, directory);
   writeFileSync(resolve(directory, 'concept.json'), JSON.stringify({ id, ...look }, null, 2) + '\n');
 }

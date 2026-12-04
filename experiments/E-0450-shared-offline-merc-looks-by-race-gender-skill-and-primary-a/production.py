@@ -25,7 +25,7 @@ ENV.update(OPENBLAS_NUM_THREADS='1', OMP_NUM_THREADS='1')
 PYTHON = os.environ.get('PYTHON', 'python3')
 PREPARED = ('spec.json', 'concept.json', 'splash-prompt.txt', 'sheet-prompt.txt', 'template.png')
 RESERVE = 2 * 1024**3
-PAIR_BUDGET = 12 * 1024**2
+PAIR_BUDGET = 8 * 1024**2
 STOP = Event()
 PROVIDER_LIMIT = re.compile(
     r'usage limit|rate limit|usage_limit|rate_limit|quota exceeded|credits exhausted|too many requests',
@@ -156,7 +156,8 @@ def run_look(key, workers):
                     if report.get('checks', {}).get('flags'):
                         return hold(key, work, name, code, 'art checks rejected the cut')
                 if name == 'cut' and code in (1, 2, 4) and any(message in output for message in (
-                        'interior separators', 'Separators outside expected slots', 'needs transparent',
+                        'interior separators', 'Separators outside expected slots', 'needs a transparent canvas',
+                        'needs an alpha channel',
                         'the idle cell is empty', 'cells found,')):
                     return hold(key, work, name, code, 'native art layout needs review')
                 if name == 'review' and (work / 'review.json').is_file():
@@ -175,8 +176,8 @@ def main():
     parser.add_argument('--limit', type=int, help='Process at most this many looks from the current queue')
     parser.add_argument('--workers', type=int, default=2)
     args = parser.parse_args()
-    if args.workers not in (1, 2) or (args.limit is not None and args.limit < 1) or (args.look and args.limit):
-        parser.error('Choose one or two workers and either an explicit cohort or a positive queue limit.')
+    if args.workers not in (1, 2, 3) or (args.limit is not None and args.limit < 1) or (args.look and args.limit):
+        parser.error('Choose one to three workers and either an explicit cohort or a positive queue limit.')
 
     RUN.mkdir(exist_ok=True, parents=True)
     looks = read(TOOLS / 'looks.json')
@@ -208,8 +209,8 @@ def main():
         canonical = next(path for path in (CANONICAL, *CANONICAL.parents) if path.is_dir())
         if RUN.stat().st_dev != canonical.stat().st_dev:
             parser.exit(75, 'The run and installed art must share a filesystem for the cohort budget.\n')
-        if free_space() < RESERVE + PAIR_BUDGET * pending:
-            parser.exit(75, f'This cohort needs space for {pending} looks plus the working reserve.\n')
+        if pending and free_space() < RESERVE + PAIR_BUDGET * min(pending, args.workers):
+            parser.exit(75, 'This cohort needs space for its active workers plus the working reserve.\n')
         outcomes = {}
         with ThreadPoolExecutor(max_workers=args.workers) as executor:
             for key, outcome in executor.map(lambda key: run_look(key, args.workers), selected):

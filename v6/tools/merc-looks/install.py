@@ -109,6 +109,8 @@ def generated(look_id, directory, public):
         or review.get('body_scale') is not True or review.get('grounded') is not True):
         raise ValueError('Game-size Luna review did not pass')
     spec = load(directory / 'spec.json')
+    if spec.get('_offlinePoseDelivery') != report.get('pose_delivery'):
+        raise ValueError('Pose delivery version changed since cutting')
     drawn_cm = report.get('canvas_fit', {}).get('drawn_cm')
     if not isinstance(drawn_cm, (int, float)) or not math.isfinite(drawn_cm) or not 0 < drawn_cm <= spec['height_cm']:
         raise ValueError('Missing or invalid fitted canvas height')
