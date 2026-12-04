@@ -50,3 +50,5 @@ One recipe yield of 4 gets every production building to one worker at T4, with t
 5. Should the quest buildings' toggle goods be counted in the table?
 
 Nothing is applied until the designer answers.
+
+**The designer's answers so far (2026-12-04):** the Morale WP required is unchanged (asked and confirmed: only the workers move). The 5% chain bonus: "actually with this change i think you can ditch the 5%" (D-1103 point 972), so `PRODUCTION_BONUS` goes to 0 with the yields.
