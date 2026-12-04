@@ -258,6 +258,13 @@
     "cm": 177,
     "source": "E-0354:catkin-man/tailoring"
   },
+  "catkin-man/tailoring-2": {
+    "base": "img/units/shared/catkin-man/tailoring-2",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 171.41282643025937,
+    "source": "E-0450:catkin-man/tailoring-2"
+  },
   "catkin-woman/alchemy-1": {
     "base": "img/units/catkin-woman/alchemy",
     "canvas": "stock",
@@ -1501,6 +1508,20 @@
     "cm": 167,
     "source": "E-0354:easterner-woman/negotiation"
   },
+  "easterner-woman/negotiation-3": {
+    "base": "img/units/shared/easterner-woman/negotiation-3",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 168.0,
+    "source": "E-0450:easterner-woman/negotiation-3"
+  },
+  "easterner-woman/negotiation-4": {
+    "base": "img/units/shared/easterner-woman/negotiation-4",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 170.0,
+    "source": "E-0450:easterner-woman/negotiation-4"
+  },
   "easterner-woman/ranged-1": {
     "base": "img/units/easterner-woman/bow",
     "canvas": "stock",
@@ -1549,6 +1570,13 @@
     "cm": 168,
     "drawnCm": 168.0,
     "source": "E-0450:easterner-woman/smithing-2"
+  },
+  "easterner-woman/smithing-3": {
+    "base": "img/units/shared/easterner-woman/smithing-3",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 168.0,
+    "source": "E-0450:easterner-woman/smithing-3"
   },
   "easterner-woman/smithing-4": {
     "base": "img/units/shared/easterner-woman/smithing-4",
@@ -1863,6 +1891,13 @@
     "cm": 173,
     "source": "E-0354:elf-man/survival"
   },
+  "elf-man/survival-5": {
+    "base": "img/units/shared/elf-man/survival-5",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 182.0,
+    "source": "E-0450:elf-man/survival-5"
+  },
   "elf-man/tailoring-1": {
     "base": "img/units/elf-man/tailoring",
     "canvas": "stock",
@@ -1886,6 +1921,13 @@
     "canvas": "stock",
     "cm": 170,
     "source": "E-0354:elf-woman/artistry"
+  },
+  "elf-woman/artistry-5": {
+    "base": "img/units/shared/elf-woman/artistry-5",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 168.0,
+    "source": "E-0450:elf-woman/artistry-5"
   },
   "elf-woman/athletics-1": {
     "base": "img/units/elf-woman/athletics",
@@ -1928,6 +1970,13 @@
     "canvas": "stock",
     "cm": 173,
     "source": "E-0354:elf-woman/lore"
+  },
+  "elf-woman/lore-5": {
+    "base": "img/units/shared/elf-woman/lore-5",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 170.0,
+    "source": "E-0450:elf-woman/lore-5"
   },
   "elf-woman/magic-1": {
     "base": "img/units/elf-woman/fire-magic",
@@ -2832,6 +2881,13 @@
     "canvas": "stock",
     "cm": 192,
     "source": "E-0354:orc-man/negotiation"
+  },
+  "orc-man/negotiation-2": {
+    "base": "img/units/shared/orc-man/negotiation-2",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 193.0,
+    "source": "E-0450:orc-man/negotiation-2"
   },
   "orc-man/ranged-1": {
     "base": "img/units/orc-man/bow",
@@ -3978,6 +4034,13 @@
     "cm": 180,
     "source": "E-0354:westerner-man/roguery"
   },
+  "westerner-man/roguery-4": {
+    "base": "img/units/shared/westerner-man/roguery-4",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 180.0,
+    "source": "E-0450:westerner-man/roguery-4"
+  },
   "westerner-man/smithing-1": {
     "base": "img/units/westerner-man/smithing",
     "canvas": "stock",
@@ -4649,6 +4712,13 @@
     "canvas": "stock",
     "cm": 168,
     "source": "E-0354:wolfkin-woman/leadership"
+  },
+  "wolfkin-woman/leadership-5": {
+    "base": "img/units/shared/wolfkin-woman/leadership-5",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 170.0,
+    "source": "E-0450:wolfkin-woman/leadership-5"
   },
   "wolfkin-woman/lore-1": {
     "base": "img/units/wolfkin-woman/lore",
