@@ -95,6 +95,8 @@ def hold(key, work, stage, code, reason, halt=False):
 
 
 def run_look(key, workers):
+    if STOP.is_set() or (RUN / 'pause').exists():
+        return key, 'paused'
     work = RUN / key
     work.mkdir(exist_ok=True, parents=True)
     with (work / 'process.lock').open('a') as lock:
@@ -185,10 +187,17 @@ def main():
     installed = read(TOOLS / 'installed.json')
     outstanding = [key for key in fresh if key not in installed and not (RUN / key / 'result.json').exists()]
     if not args.look and args.limit is None:
-        print(json.dumps(dict(planned=len(looks), installed=len(installed), fresh=len(fresh),
-                              attempted_holds=len(fresh) - sum(key in installed for key in fresh) - len(outstanding),
-                              unattempted=len(outstanding), paused=(RUN / 'pause').exists(), free_bytes=free_space(),
-                              pair_budget_bytes=PAIR_BUDGET, reserve_bytes=RESERVE)))
+        ready = sum(key in installed for key in fresh)
+        splashes = sum((RUN / key / 'splash.png').is_file() for key in fresh)
+        sheets = sum((RUN / key / 'sheet.png').is_file() for key in fresh)
+        print(json.dumps(dict(planned=len(looks), installed=len(installed),
+                              stock_installed=len(installed) - ready, fresh_installed=ready,
+                              planned_fresh=len(fresh), sources_drawn=splashes + sheets,
+                              source_draws_remaining=2 * len(fresh) - splashes - sheets,
+                              attempted_holds=len(fresh) - ready - len(outstanding),
+                              queue_remaining=len(outstanding), paused=(RUN / 'pause').exists(),
+                              free_bytes=free_space(), pair_budget_bytes=PAIR_BUDGET,
+                              reserve_bytes=RESERVE)))
         return 0
 
     signal.signal(signal.SIGTERM, lambda *_: STOP.set())
@@ -211,12 +220,15 @@ def main():
             parser.exit(75, 'The run and installed art must share a filesystem for the cohort budget.\n')
         if pending and free_space() < RESERVE + PAIR_BUDGET * min(pending, args.workers):
             parser.exit(75, 'This cohort needs space for its active workers plus the working reserve.\n')
+        marker(RUN / 'active-cohort.json', {'selected': selected, 'workers': args.workers})
         outcomes = {}
         with ThreadPoolExecutor(max_workers=args.workers) as executor:
             for key, outcome in executor.map(lambda key: run_look(key, args.workers), selected):
                 outcomes[key] = outcome
-                print(key, outcome, flush=True)
+                if outcome != 'paused':
+                    print(key, outcome, flush=True)
         marker(RUN / 'last-cohort.json', {'selected': selected, 'outcomes': outcomes, 'free_bytes': free_space()})
+        (RUN / 'active-cohort.json').unlink(missing_ok=True)
         return 75 if STOP.is_set() else 0
 
 
