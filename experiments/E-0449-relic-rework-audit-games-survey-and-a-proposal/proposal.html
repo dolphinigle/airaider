@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relics, Reworked</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral+SC:wght@600;700&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a designer's proposal from the company's own quartermaster: plain, sure, game-flavoured, every number labelled.
+   IDEA: the page behaves like the game's Relic menu and a ledger page: parchment cards on a dark hall wall.
+   PICTURE: a real relic card drawn large, and the same card dropped on three mercs with their numbers moving.
+   COLOUR and TYPE: the game's parchment #f4e7c9, ink #2a1c08, gold #d1a33a, green #2f7d3e, red #b3261e; Spectral SC titles, Source Sans 3 body.
+   LAYOUT: a tab row (Proposal, The card, Giving it, Scope, What goes, Your call); each tab one screen of cards. */
+:root{color-scheme:light dark;--wall:light-dark(#3b2a18,#1a120a);--paper:light-dark(#f4e7c9,#2c2114);--paper2:light-dark(#fff7e4,#3a2c1b);--ink:light-dark(#2a1c08,#f1e2c2);--soft:light-dark(#6b5536,#c9b48e);--gold:#d1a33a;--green:light-dark(#2f7d3e,#6cc480);--red:light-dark(#b3261e,#ff8a7a);--line:light-dark(rgba(42,28,8,.18),rgba(241,226,194,.18))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--wall);color:var(--ink);font:16px/1.55 'Source Sans 3',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Spectral SC',Georgia,serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.4vw,48px);color:#f6ead0}
+h2{font-size:28px;margin-bottom:10px}
+h3{font-size:20px;margin-bottom:6px}
+.head{padding:28px max(5vw,16px) 8px;color:#f1e2c2}
+.head p{max-width:70ch;margin:8px 0 0;color:#e6d3ad;font-size:17px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;padding:14px max(5vw,16px);position:sticky;top:0;z-index:5;background:var(--wall)}
+.tabs button{font:700 16px 'Source Sans 3',sans-serif;min-height:44px;padding:0 18px;border-radius:12px;border:2px solid rgba(241,226,194,.35);background:transparent;color:#f1e2c2;cursor:pointer}
+.tabs button[aria-selected=true]{background:#f4e7c9;color:#2a1c08;border-color:#f4e7c9}
+.tabs button:focus-visible,.chip:focus-visible,.merc:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.pane{display:none;padding:8px max(5vw,16px) 48px;max-width:1300px}
+.pane.on{display:block}
+.card{background:var(--paper);border-radius:16px;padding:20px 22px;box-shadow:0 10px 28px rgba(0,0,0,.35)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
+.lead{font-size:18px;max-width:75ch}
+.soft{color:var(--soft)}.small{font-size:14px}
+ul.tight{margin:6px 0 0;padding-left:20px}ul.tight li{margin:3px 0}
+.rec{display:inline-block;font-weight:800;font-size:14px;padding:2px 10px;border-radius:99px;background:var(--green);color:#fff;vertical-align:middle;margin-left:6px}
+.why{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
+/* the relic card */
+.relic{width:min(100%,380px);background:var(--paper2);border:3px solid var(--gold);border-radius:18px;padding:16px;box-shadow:0 8px 0 rgba(0,0,0,.18)}
+.relic .top{display:flex;gap:14px;align-items:center}
+.pic{width:84px;height:84px;flex:none;border-radius:14px;background:#3a2a18;display:grid;place-items:center}
+.relic .name{font-family:'Spectral SC',serif;font-size:23px;font-weight:700;line-height:1.05}
+.stars{color:var(--gold);font-size:20px;letter-spacing:2px}
+.for{font-size:15px;color:var(--soft)}
+.ln{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:9px 0;border-top:1px solid var(--line)}
+.ln b{font-size:19px}
+.ln .val{font-weight:800;font-size:22px;text-align:right;white-space:nowrap}
+.pips{display:flex;gap:3px;align-items:center}
+.pips i{width:20px;height:9px;border-radius:3px;background:var(--line)}
+.pips i.f{background:var(--gold)}
+.pips span{font-size:14px;color:var(--soft);margin-left:6px}
+.perfect{color:#fff;background:linear-gradient(90deg,#b07a10,#e6b53a);border-radius:8px;padding:0 8px;font-size:14px;font-weight:800}
+.fixed{font-size:15px;color:var(--soft);padding-top:8px;border-top:1px solid var(--line)}
+/* giving it */
+.mercs{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
+.merc{display:flex;gap:10px;align-items:center;min-height:64px;padding:8px 14px 8px 8px;border-radius:14px;border:3px solid transparent;background:var(--paper2);cursor:pointer;font:inherit;color:inherit;text-align:left}
+.merc[aria-pressed=true]{border-color:var(--green)}
+.face{width:48px;height:48px;border-radius:12px;background:#3a2a18;color:#f4e7c9;display:grid;place-items:center;font:700 22px 'Spectral SC',serif;flex:none}
+.merc small{display:block;color:var(--soft);font-size:14px}
+.prev{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(0,1.4fr) auto auto auto;gap:4px 14px;align-items:baseline;padding:10px 14px;border-radius:12px;background:var(--paper2)}
+.row .what{font-weight:700}
+.row .n{font-size:22px;font-weight:800;text-align:right;white-space:nowrap}
+.up{color:var(--green)}.dim{opacity:.55}
+.arrow{color:var(--soft)}
+/* scope */
+.opt h3 .tag{font:800 14px 'Source Sans 3',sans-serif;color:var(--soft);display:block;margin-top:4px}
+.pro,.con{margin:6px 0 0;padding-left:20px}
+.pro li::marker{content:"+  ";color:var(--green);font-weight:800}
+.con li::marker{content:"−  ";color:var(--red);font-weight:800}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:15px;color:var(--soft)}
+/* questions */
+.q{margin-bottom:16px}
+.q p{margin:4px 0 10px;max-width:75ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:700 16px 'Source Sans 3',sans-serif;min-height:44px;padding:6px 16px;border-radius:12px;border:2px solid var(--line);background:var(--paper2);color:var(--ink);cursor:pointer;text-align:left}
+.chip[aria-pressed=true]{border-color:var(--green);background:light-dark(#e3f1e2,#21402a)}
+.chip small{display:block;font-weight:400;font-size:14px;color:var(--soft)}
+.out{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+.out code{background:var(--paper2);padding:10px 14px;border-radius:10px;font-size:16px;flex:1 1 260px}
+.go{font:800 16px 'Source Sans 3',sans-serif;min-height:44px;padding:0 22px;border-radius:12px;border:0;background:var(--green);color:#fff;cursor:pointer}
+@media(max-width:600px){.row{grid-template-columns:1fr auto}.row .arrow,.row .was{display:none}table{font-size:14px}}
+</style>
+</head>
+<body>
+<header class="head">
+  <h1>Relics, reworked: random, but readable</h1>
+  <p>The proposal from E-0449: today's audit, three surveys of 60-odd games, and what I'd build. Your questions are on the last tab; pick your answers there and copy them back to me.</p>
+</header>
+<nav class="tabs" role="tablist" id="tabs"></nav>
+
+<section class="pane" id="p-proposal">
+  <div class="grid">
+    <div class="card">
+      <h2>What's wrong today</h2>
+      <ul class="tight">
+        <li><b>14 random layers on one relic.</b> Type, subtype, 1-2 found qualities with stars, a Skill quality with its own star, rarity, Value stars, the holder's hidden wanted Type.</li>
+        <li><b>The work boost barely exists.</b> The Skill quality's star rolls from 1★ whatever the rarity (3★+ only 2.5% of the time) and hits the skill the merc works only 1 time in 19. A random relic adds about 0.2% work; the paper counts on 5 / 20 / 45%.</li>
+        <li><b>The screen can't say what it does.</b> "+0.2 Smithing, +0.9 STR, +3.5 Morale · ⚡6.6". ⚡ adds stars worth different things, so it mostly tracks rarity. Element and Style do nothing and nothing says so.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>What the games teach</h2>
+      <ul class="tight">
+        <li><b>Random which-item and how-big, never what-kind.</b> PoE uniques, Last Epoch, Darkest Dungeon trinkets, Hades: the effect is fixed, the size rolls.</li>
+        <li><b>Few, flat, big lines.</b> Diablo 4 cut items to 2-3 lines in Season 4: "dropped items are now simpler to evaluate".</li>
+        <li><b>Each number against its ceiling.</b> Last Epoch's one tier scale for every line; PoE2 players asked for "T6 of T13".</li>
+        <li><b>One jackpot label.</b> Diablo's Greater Affix and Primal, Last Epoch's Exalted.</li>
+        <li><b>The number in the unit the game already uses</b>, shown as before → after on the one who holds it. No surveyed game leads with a power sum.</li>
+        <li><b>Steer by where you hunt, not by a menu.</b> No chase game needs a pick-1-of-3.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>The proposal <span class="rec">my pick</span></h2>
+      <ol class="tight">
+        <li><b>A relic is a named piece with 1-3 lines.</b> Its base ("Smith's Tongs") fixes which lines it can roll, so the name says who it is for.</li>
+        <li><b>Each line is in the merc's own numbers</b>: work at a skill (%), fight damage (%), HP, Morale a week. Each shows its tier, 1 to 5, as pips and its range.</li>
+        <li><b>Rarity is the number of lines; where you hunt sets the tier ceiling.</b> Top tiers drop only on Hard and Nightmare quests; the Reliquary crafts the floor.</li>
+        <li><b>A line at its top roll is "Perfect"</b>, a gold label, the jackpot.</li>
+        <li><b>Giving it shows the change</b>: "Garlak at the Smithy: 12.6 → 14.9 WP a week".</li>
+        <li><b>It stays on the merc</b> (scope tab): personal loot, like every chase game.</li>
+      </ol>
+      <p class="why small soft">Paper: the work line's tiers are sized so the relic a merc typically holds gives the 5 / 20 / 45% the balance already counts on at Lv 11 / 16 / 21. A Perfect roll is the chase above that.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pane" id="p-card">
+  <div class="grid">
+    <div class="card" style="display:grid;place-items:center">
+      <div class="relic" aria-label="A sample relic card">
+        <div class="top">
+          <div class="pic"><svg width="58" height="58" viewBox="0 0 60 60" aria-hidden="true"><path d="M12 48 L30 22 L36 26 L18 52 Z" fill="#9aa3ad"/><path d="M48 48 L30 22 L24 26 L42 52 Z" fill="#7d8791"/><circle cx="30" cy="22" r="5" fill="#d1a33a"/><path d="M26 10 h8 v10 h-8z" fill="#6b4a2a"/></svg></div>
+          <div><div class="name">Ember-Forged Tongs</div><div class="stars">★★★★☆</div><div class="for">Metalwork · Tool · for a smith who fights</div></div>
+        </div>
+        <div id="lines"></div>
+        <div class="fixed">Every relic: <b>+4 Prestige</b> and <b>+4 Morale a week</b> (its stars)</div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>How to read it</h2>
+      <ul class="tight">
+        <li><b>The name and its line</b> say who it is for. The base "Tongs" can roll only Smithing work, Melee damage or HP. No hidden wanted Type.</li>
+        <li><b>Stars are its rarity:</b> 1-2★ one line, 3-4★ two, 5★ three.</li>
+        <li><b>Each line:</b> the effect in plain words, its size, and its tier as pips with that tier's range. Five pips is the top tier; its top roll is <span class="perfect">Perfect</span>.</li>
+        <li><b>The fixed part</b> (Prestige and Morale from its stars) is one quiet line, the same on every relic.</li>
+        <li><b>Gone from the card:</b> ⚡ power, Value stars, Element, Style, ½.</li>
+      </ul>
+      <p class="small soft why">Sizes on this page are illustrative; the paper sets the tier ranges from the 5 / 20 / 45% anchors.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pane" id="p-give">
+  <div class="card">
+    <h2>Giving it: pick a merc, see exactly what moves</h2>
+    <p class="lead">The same Ember-Forged Tongs on three mercs. A line that doesn't apply is shown dimmed, with why (as Nightreign does), so a bad fit is visible, never secretly halved.</p>
+    <div class="mercs" id="mercs"></div>
+    <div class="prev" id="prev" aria-live="polite"></div>
+    <p class="small soft why">The merc screen keeps the relic as one line inside each number it moves ("Smithing work 12.6 + relic 2.3"), and the Relic menu sorts relics by what they'd give the picked merc, in WP and %.</p>
+  </div>
+</section>
+
+<section class="pane" id="p-scope">
+  <h2 style="color:#f6ead0">Where does the buff land?</h2>
+  <div class="grid" id="scopes"></div>
+  <div class="card" style="margin-top:18px">
+    <h3>The trade-off in one table</h3>
+    <div style="overflow-x:auto"><table>
+      <thead><tr><th>Scope</th><th>Clear?</th><th>Reassigning when mercs move</th><th>Fits chase loot?</th><th>Games</th></tr></thead>
+      <tbody>
+        <tr><td><b>Merc</b></td><td>Yes, if every line is the merc's own number</td><td>None: it moves with the merc</td><td>Yes: every surveyed chase game</td><td>PoE, Last Epoch, Diablo, Darkest Dungeon, Nightreign, XCOM</td></tr>
+        <tr><td><b>Workplace</b></td><td>Clearest: the building's number moves</td><td>None: it stays put</td><td>Weaker: loot for buildings, not heroes</td><td>Anno 1800, Factorio, Songs of Syx, CK3 court</td></tr>
+        <tr><td><b>Global</b></td><td>Clear, but small and unnoticed</td><td>None, and no decision either</td><td>No: never random chase loot</td><td>Stellaris relics, Against the Storm</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="pane" id="p-gone">
+  <div class="grid">
+    <div class="card"><h2>Cut</h2>
+      <ul class="tight">
+        <li><b>The holder's wanted Type and "½ effect".</b> No surveyed game secretly halves an item for a hidden preference.</li>
+        <li><b>Element and Style qualities</b>: they do nothing on the unit.</li>
+        <li><b>Value stars</b> as a second star row: a relic's price follows its stars and tiers.</li>
+        <li><b>⚡ power</b>: replaced by the exact change on the picked merc.</li>
+        <li><b>Attribute lines</b> (+0.5 STR a star): folded into work or damage lines.</li>
+      </ul></div>
+    <div class="card"><h2>Kept</h2>
+      <ul class="tight">
+        <li><b>Six Types and their subtypes</b>, now with a short line pool per base.</li>
+        <li><b>Random drops</b> from loot, the ladder and events: the chase.</li>
+        <li><b>The Reliquary</b>: its Artisan crafts a relic leaning to its skill, capped at tier 3 (the floor); tiers 4-5 only drop.</li>
+        <li><b>One relic a unit</b>, Prestige and Morale by its stars, the Museum, Armory and Colosseum reads.</li>
+        <li><b>Works from next week</b>, so swapping still costs a week.</li>
+      </ul></div>
+    <div class="card"><h2>Later, if wanted</h2>
+      <ul class="tight">
+        <li><b>Duplicates as fuel</b>: melt a spare relic to raise one line of another a tier (Diablo's masterwork, Destiny's patterns). A progress bar, no pick step.</li>
+        <li><b>A relic filter</b> on the shelf by line ("Smithing work"), the fix Nightreign shipped.</li>
+      </ul></div>
+  </div>
+</section>
+
+<section class="pane" id="p-ask">
+  <div class="card">
+    <h2>Your call</h2>
+    <p class="lead">Pick an answer for each, then Copy and paste the line back to me. My pick is first in each row.</p>
+    <div id="qs"></div>
+    <div class="out"><code id="ans">Pick your answers above.</code><button class="go" id="copy" type="button">Copy</button></div>
+  </div>
+</section>
+
+<script>
+{
+const tabs=[['proposal','Proposal'],['card','The card'],['give','Giving it'],['scope','Scope'],['gone','What goes'],['ask','Your call']];
+const T=document.getElementById('tabs');
+T.innerHTML=tabs.map(([id,l])=>`<button role="tab" id="t-${id}" aria-controls="p-${id}" type="button">${l}</button>`).join('');
+function show(id){if(!tabs.some(t=>t[0]===id))id='proposal';for(const [k] of tabs){document.getElementById('p-'+k).classList.toggle('on',k===id);document.getElementById('t-'+k).setAttribute('aria-selected',k===id)}}
+T.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const id=b.id.slice(2);history.replaceState(null,'','#'+id);show(id)});
+addEventListener('hashchange',()=>show(location.hash.slice(1)));
+show(location.hash.slice(1));
+
+const lines=[
+  {what:'Smithing work',val:'+18%',tier:3,range:'11-20%',perfect:false},
+  {what:'Melee damage',val:'+20%',tier:5,range:'18-20%',perfect:true}];
+document.getElementById('lines').innerHTML=lines.map(l=>`<div class="ln"><b>${l.what}</b><div class="val">${l.val}</div><div class="pips">${[1,2,3,4,5].map(i=>`<i class="${i<=l.tier?'f':''}"></i>`).join('')}<span>tier ${l.tier} of 5 · ${l.range}</span></div><div style="text-align:right">${l.perfect?'<span class="perfect">Perfect</span>':''}</div></div>`).join('');
+
+const mercs=[
+  {id:'g',name:'Garlak',job:'Smithy · Smithing 12 · Melee fighter',rows:[['Work at the Smithy','12.6','14.9','+18%',1],['Melee damage','15.0','18.0','+20%',1],['Prestige','','','+4',1],['Morale a week','','','+4',1]]},
+  {id:'a',name:'Awaz',job:'Kitchen · Cooking 11 · Mage',rows:[['Smithing work','','','not her job',0],['Melee damage','','','she fights with magic',0],['Prestige','','','+4',1],['Morale a week','','','+4',1]]},
+  {id:'b',name:'Bruzzog',job:'Work Yard · Athletics 9 · Melee fighter',rows:[['Smithing work','','','not his job',0],['Melee damage','7.0','8.4','+20%',1],['Prestige','','','+4',1],['Morale a week','','','+4',1]]}];
+const M=document.getElementById('mercs'),P=document.getElementById('prev');
+M.innerHTML=mercs.map(m=>`<button class="merc" type="button" data-id="${m.id}" aria-pressed="false"><span class="face">${m.name[0]}</span><span><b>${m.name}</b><small>${m.job}</small></span></button>`).join('');
+function pick(id){const m=mercs.find(x=>x.id===id);for(const b of M.querySelectorAll('.merc'))b.setAttribute('aria-pressed',b.dataset.id===id);
+  P.innerHTML=m.rows.map(([w,a,b,d,on])=>`<div class="row ${on?'':'dim'}"><span class="what">${w}</span><span class="was n">${a}</span><span class="arrow">${a?'→':''}</span><span class="n ${on?'up':''}">${b?b+' ':''}<small style="font-size:15px">${d}</small></span></div>`).join('')}
+M.addEventListener('click',e=>{const b=e.target.closest('.merc');if(b)pick(b.dataset.id)});
+pick('g');
+
+const scopes=[
+  {t:'A · On the merc',tag:'my pick: personal chase loot, lines in the merc\'s own numbers',pro:['Every chase-loot game puts it on the hero; mercs are grown, never replaced','Moves with the merc: no reassigning when it changes job','Work, fight and Morale lines can share one item'],con:['A work line only pays where that skill is worked: shown dimmed elsewhere','Fight lines matter only for the squad']},
+  {t:'B · In the workplace',tag:'a socket in each building, lines in the building\'s numbers',pro:['Clearest: the building\'s output moves, one number','Never reassigned when workers move','Fits the worker-per-building balance'],con:['Loot for buildings, not heroes: a weaker chase','Fights need a second item','You moved relics off buildings in D-1179 (point 711)']},
+  {t:'C · Split in two',tag:'a relic on the merc for fights and Morale, a fitting in the building for work',pro:['Each item has one scope, as Monster Train and Into the Breach do','Work boosts stay put, heroes still loot'],con:['Two systems, two shelves: against KISS','Twice the items to read']}];
+document.getElementById('scopes').innerHTML=scopes.map(s=>`<div class="card opt"><h3>${s.t}<span class="tag">${s.tag}</span></h3><ul class="pro">${s.pro.map(x=>`<li>${x}</li>`).join('')}</ul><ul class="con">${s.con.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+const qs=[
+  {k:'1',q:'Where does the buff land?',o:[['A','On the merc','personal chase loot (my pick)'],['B','In the workplace','a socket per building'],['C','Split','merc for fights, building for work']]},
+  {k:'2',q:'A relic is a named base with 1-3 rolled lines; the base fixes which lines it can roll. OK?',o:[['A','Yes','name says who it\'s for'],['B','Any line on any base','more random, harder to read']]},
+  {k:'3',q:'Rarity = number of lines; where you hunt sets the top tier (tiers 4-5 drop only on Hard and Nightmare); the Reliquary crafts up to tier 3.',o:[['A','Yes','floor crafted, ceiling hunted'],['B','Reliquary can craft any tier','less chase'],['C','No crafting floor','pure drops']]},
+  {k:'4',q:'A line at its top roll is labelled Perfect (the jackpot).',o:[['A','Yes',''],['B','No','']]},
+  {k:'5',q:'Cut: the wanted Type and ½, Element and Style, Value stars, ⚡ power, Attribute lines.',o:[['A','Cut all',''],['B','Keep the wanted Type','but shown openly, not halved in secret'],['C','Other','tell me which']]},
+  {k:'6',q:'Later: melt a spare relic to raise another\'s line a tier (duplicates as fuel).',o:[['A','Add to the todo',''],['B','No','']]}];
+const pickd={};
+document.getElementById('qs').innerHTML=qs.map(q=>`<div class="q"><h3>${q.k}. ${q.q}</h3><div class="chips" data-k="${q.k}">${q.o.map(([v,l,s])=>`<button class="chip" type="button" data-v="${v}" aria-pressed="false">${v}. ${l}${s?`<small>${s}</small>`:''}</button>`).join('')}</div></div>`).join('');
+const A=document.getElementById('ans');
+document.getElementById('qs').addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;const g=c.parentElement;pickd[g.dataset.k]=c.dataset.v;for(const x of g.children)x.setAttribute('aria-pressed',x===c);
+  A.textContent='Relics: '+qs.map(q=>q.k+(pickd[q.k]||'?')).join(' ')});
+document.getElementById('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(A.textContent);document.getElementById('copy').textContent='Copied'}catch(e){document.getElementById('copy').textContent='Select the line and copy'}});
+}
+</script>
+</body>
+</html>

@@ -20,11 +20,14 @@ What would change our minds: if the games survey shows that players like layered
 
 ## Setup
 
-Three Opus agents (2026-12-04), commit ebd92164c: an audit of today's relic rules and Relic menu (code and screenshots; the screenshots read by Haiku only), and two games surveys (roguelike and tactics item systems; management and squad games). Notes in `notes/`; the games list in `docs/reference/relic-and-trinket-games.md`.
+Four Opus agents and one Haiku (2026-12-04), commit ebd92164c: an audit of today's relic rules and Relic menu (code and screenshots; the screenshots read by Haiku only), and three games surveys (A roguelike and tactics item systems; B management and squad games; E chase loot with readable random rolls, added on the designer's "rng is desired"); D is Haiku's read of the screenshots. Notes in `notes/`; the games list in `docs/reference/relic-and-trinket-games.md`.
 
 ## Result
 
-The numbers and the key observations. Paste the best samples here, or keep them in `samples/`. Bulk output stays in `raw/` (gitignored).
+- **Audit (notes/C-audit.md):** 14 random layers. The Skill quality's star rolls from 1★ whatever the rarity (mean 1.33★, 3★+ 2.5%) and matches the worked skill 1 time in 19, so a random relic adds about 0.2% work and a fully targeted Reliquary relic 4-7%, against the paper's 5 / 20 / 45% (R17, R72). The screen's ⚡ power sums unlike stars; Element and Style do nothing; tiles show no effect with no unit picked.
+- **Haiku's read (notes/D-haiku-read.md):** Morale and skill lines readable; ⚡, three value numbers, ½ and the stars unexplained; cards cut at the bottom at 1366x768.
+- **Surveys (notes/A, B, E; about 60 games):** random which-item and how-big, never what-kind; 2-3 flat lines; each line against its ceiling (tiers); one jackpot label; the number in the unit the game uses, as before → after; steer by where you hunt; every chase-loot game puts the item on the character; workplace items are the clearest but are not chase loot; global items are never random loot; no game halves an item for a hidden preference.
+- **Proposal** (proposal.html, published https://claude.ai/artifact/3pejfaxe19Bw3bVnDf8gok): a named base with 1-3 rolled lines in the merc's own numbers, tiers 1-5 shown as pips and range, rarity = line count, hunt sets the ceiling, the Reliquary crafts to tier 3, Perfect as the jackpot, the exact change shown on giving; on the merc (scope A); cut the wanted Type, Element, Style, Value stars, ⚡ and Attribute lines. Six questions to the designer on the page.
 
 ## Verdict
 
