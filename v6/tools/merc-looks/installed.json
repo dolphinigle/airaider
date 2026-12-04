@@ -1976,6 +1976,13 @@
     "cm": 170,
     "source": "E-0354:elf-woman/nature"
   },
+  "elf-woman/nature-5": {
+    "base": "img/units/shared/elf-woman/nature-5",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 178.0,
+    "source": "E-0450:elf-woman/nature-5"
+  },
   "elf-woman/negotiation-1": {
     "base": "img/units/elf-woman/negotiation",
     "canvas": "stock",
@@ -2335,6 +2342,13 @@
     "canvas": "stock",
     "cm": 186,
     "source": "E-0354:northerner-man/tailoring"
+  },
+  "northerner-man/tailoring-3": {
+    "base": "img/units/shared/northerner-man/tailoring-3",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 176.16448787392707,
+    "source": "E-0450:northerner-man/tailoring-3"
   },
   "northerner-woman/alchemy-1": {
     "base": "img/units/northerner-woman/alchemy",
@@ -3169,6 +3183,13 @@
     "canvas": "stock",
     "cm": 178,
     "source": "E-0354:southerner-man/lore"
+  },
+  "southerner-man/lore-2": {
+    "base": "img/units/shared/southerner-man/lore-2",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 183.0,
+    "source": "E-0450:southerner-man/lore-2"
   },
   "southerner-man/magic-1": {
     "base": "img/units/southerner-man/fire-magic",

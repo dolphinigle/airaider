@@ -18,8 +18,19 @@ cut = importlib.util.module_from_spec(cutter)
 cutter.loader.exec_module(cut)
 
 
-def separators(projection, expected, extent):
-    interior = [band for band in cut.bands(np.flatnonzero(projection > .5))
+def separators(projection, guide_only, expected, extent, evidence):
+    # A one-pixel gap in a narrow guide is harmless only when every
+    # pixel between the outside edges is guide pigment or transparent.
+    bands = []
+    for lo, hi in cut.bands(np.flatnonzero(projection > .5)):
+        if bands and lo - bands[-1][1] == 2 and hi - bands[-1][0] + 1 <= .015 * extent:
+            previous = bands[-1]
+            if guide_only[previous[0]:hi + 1].all():
+                evidence.append({'bands_px': [list(previous), [lo, hi]], 'merged_px': [previous[0], hi]})
+                bands[-1] = (previous[0], hi)
+                continue
+        bands.append((lo, hi))
+    interior = [band for band in bands
                 if band[0] > .02 * extent and band[1] < .98 * extent]
     if len(interior) != len(expected):
         raise ValueError(f'Expected {len(expected)} interior separators, found {interior}')
@@ -32,15 +43,23 @@ def separators(projection, expected, extent):
 def registered_cells(im):
     height, width = im.shape[:2]
     cyan, _, _ = cut.masks(im)
-    horizontal = separators(cyan.mean(1), [1 / 3, 2 / 3], height)
+    red, green, blue, opacity = np.moveaxis(im.astype(np.int16), -1, 0)
+    fringe = (opacity <= 64) & (green >= 100) & (blue >= 100) & (green - red > 15) & (blue - red > 10)
+    guide_only = (opacity <= 40) | guide_tone(im) | fringe
+    horizontal_merges = []
+    horizontal = separators(cyan.mean(1), guide_only.all(1), [1 / 3, 2 / 3], height, horizontal_merges)
     rows = [(0, horizontal[0][0]), (horizontal[0][1] + 1, horizontal[1][0]),
             (horizontal[1][1] + 1, height)]
-    lines = {'horizontal': [{'drawn_px': list(band)} for band in horizontal], 'vertical': []}
+    lines = {'horizontal': [{'drawn_px': list(band)} for band in horizontal], 'vertical': [],
+             'guide_only_merges': {'horizontal': horizontal_merges, 'vertical': []}}
     cells = []
     for row_index, (top, bottom) in enumerate(rows):
         inset = max(3, round(.04 * (bottom - top)))
         expected = [i / 5 for i in range(1, 4 if row_index == 2 else 5)]
-        vertical = separators(cyan[top + inset:bottom - inset].mean(0), expected, width)
+        vertical_merges = []
+        vertical = separators(cyan[top + inset:bottom - inset].mean(0),
+                              guide_only[top:bottom].all(0), expected, width, vertical_merges)
+        lines['guide_only_merges']['vertical'].append(vertical_merges)
         lines['vertical'].append([list(band) for band in vertical])
         bounds = [0] + [x for left, right in vertical for x in (left, right + 1)] + [width]
         cells.extend((left, top, right, bottom) for left, right in zip(bounds[::2], bounds[1::2]))
@@ -100,6 +119,23 @@ def frame_fits(figure, rgba):
     return not (usable[0].any() or usable[:, 0].any() or usable[:, -1].any())
 
 
+def thin_outer_fragments(core, trace, opacity):
+    """Long translucent runs anchored to the outermost pixel, with no cyan body inside."""
+    minimum_run = max(20, round(.02 * core.shape[1]))
+    edge = core[0] & (opacity[0] < 128)
+    runs = [(lo, hi) for lo, hi in cut.bands(np.flatnonzero(edge))
+            if hi - lo + 1 >= minimum_run and core[2:5, lo:hi + 1].any(0).mean() <= .12]
+    erase = np.zeros_like(core)
+    # A single short stroke could instead be the edge of a painted effect.
+    if len(runs) == 1 and runs[0][1] - runs[0][0] + 1 < .45 * core.shape[1]:
+        return erase
+    for lo, hi in runs:
+        # Two-pixel fringe only. The softer inside pixel must touch the
+        # verified run, and this rule never deletes an opaque guide-colored item.
+        erase[:2, lo:hi + 1] = (trace & (opacity < 128))[:2, lo:hi + 1]
+    return erase
+
+
 def clean_outer_guides(im):
     cyan, line, _ = cut.masks(im)
     original = cut.border(cyan)
@@ -116,10 +152,14 @@ def clean_outer_guides(im):
 
     remove = np.zeros_like(cyan)
     marked = {}
+    fragments = {}
     def oriented(arr):
         return (arr, arr[::-1], arr.T, arr.T[::-1])
 
-    for edge, core, fringe, trace, erased in zip(original, oriented(cyan), oriented(line | (guide_trace & (im[..., 3] <= 160))), oriented(guide_trace), oriented(remove)):
+    for edge, core, fringe, trace, erased in zip(
+        original, oriented(cyan), oriented(line | (guide_trace & (im[..., 3] <= 160))),
+        oriented(guide_trace), oriented(remove),
+    ):
         if original[edge] <= cut.BORDER_PCT:
             continue
         depths = np.flatnonzero(core[:6].mean(1) >= .2)
@@ -145,6 +185,16 @@ def clean_outer_guides(im):
         erased[:extent, lo:hi + 1] |= fringe[:extent, lo:hi + 1]
         marked[edge] = extent
 
+    for edge, core, trace, opacity, erased in zip(
+        original, oriented(cyan), oriented(guide_trace), oriented(im[..., 3]), oriented(remove),
+    ):
+        if edge in marked or original[edge] <= cut.BORDER_PCT:
+            continue
+        fragments_here = thin_outer_fragments(core, trace, opacity)
+        if fragments_here.any():
+            erased |= fragments_here
+            fragments[edge] = int(fragments_here.sum())
+
     # Protect every short section that approaches opaque artwork, even
     # when the separator still spans the rest of that same outer edge.
     keep = (im[..., 3] >= 160) & ~remove & ~intersections
@@ -154,7 +204,7 @@ def clean_outer_guides(im):
     cleaned = im.copy()
     cleaned[..., 3][remove] = 0
     return cleaned, {'original_border_cyan_pct': original, 'candidate_edges_depth_px': marked,
-                     'removed_pixels': int(remove.sum()), 'protected_pixels': int(protected.sum())}
+                     'thin_fragment_pixels': fragments, 'removed_pixels': int(remove.sum()), 'protected_pixels': int(protected.sum())}
 
 
 
