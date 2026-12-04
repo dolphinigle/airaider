@@ -84,41 +84,60 @@ td.num{text-align:right;white-space:nowrap}
 <body>
 <header class="head">
   <h1>Relics: Path of Exile mods (settled)</h1>
-  <p>Round 4: <b>the mod list</b>, concept only: which mods exist and what each does. Sizes, rarities and Value gates come after, from the paper. <span class="you">yours</span> marks your rules, <span class="mine">mine</span> my proposals. Five questions on the last tab: pick, Copy, paste back.</p>
+  <p>Round 4: <b>the mod list</b>, concept only: which mods exist and what each does. Sizes, rarities and Value gates come after, from the paper. <span class="you">yours</span> marks your rules, <span class="mine">mine</span> my proposals. Six keep / drop chips on the last tab: pick, Copy, paste back.</p>
 </header>
 <nav class="tabs" role="tablist" id="tabs"></nav>
 
 <section class="pane" id="p-list">
   <div class="card">
-    <h2>The mod list, first pass <span class="mine">mine</span></h2>
+    <h2>The mod list, round 5</h2>
     <p class="lead">Your four groups: one mod a skill, one an attribute, one a production building, and the combat mods. Every mod works on <b>the merc the relic is assigned to</b>.</p>
     <p class="lead" style="margin-bottom:2px"><b>Every mod has an entry at each half star</b> <span class="you">yours</span>: nine entries, each with its own rarity and Value gate.</p>
     <div class="ladder" aria-label="the nine entries of one mod"><span>1★</span><span>1½★</span><span>2★</span><span>2½★</span><span>3★</span><span>3½★</span><span>4★</span><span>4½★</span><span>5★</span></div>
     <p class="small soft">What each step adds, each entry's rarity and its Value gate are left out on purpose: I derive them on paper once this list settles.</p>
-    <nav class="toc"><a href="#m-skill">Skills · 21</a><a href="#m-attr">Attributes · 5</a><a href="#m-bld">Production buildings · 16</a><a href="#m-cbt">Combat · 16</a></nav>
+    <nav class="toc"><a href="#m-skill">Skills · 21</a><a href="#m-attr">Attributes · 5</a><a href="#m-bld">Production buildings · 16</a><a href="#m-cbt">Combat · 2</a><a href="#m-oth">Other · 8</a></nav>
     <div class="sec" id="m-skill">
       <h3>Skills: one mod a skill (21)</h3>
-      <p class="small soft">Raises the merc's level in that skill, so it counts everywhere the skill is read: its jobs, quest checks, and for a combat skill the fight. Question 1 asks what it does on a merc without the skill.</p>
+      <p class="small soft">Raises the merc's level in that skill, so it counts everywhere the skill is read: its jobs, quest checks, and for a combat skill the fight. On a merc without the skill it does nothing <span class="you">yours</span>; the relic menu marks which mercs each mod fits.</p>
       <div style="overflow-x:auto"><table class="mods4"><thead><tr><th>Mod</th><th>Based on</th><th>In a fight</th><th>Jobs it works</th></tr></thead><tbody><tr><td>Melee</td><td>STR</td><td>Its Melee hits, if Melee is its class</td><td>Colosseum</td></tr><tr><td>Ranged</td><td>DEX</td><td>Its Ranged shots, if Ranged is its class</td><td>none</td></tr><tr><td>Magic</td><td>INT</td><td>Its spells, if Magic is its class</td><td>Laboratory</td></tr><tr><td>Spirit</td><td>CHA</td><td>Its Spirit hits and its help to allies, if Spirit is its class</td><td>Shrine</td></tr><tr><td>Nature</td><td>INT</td><td><span class="soft">no fight use</span></td><td>Farm, Garden</td></tr><tr><td>Athletics</td><td>CON</td><td><span class="soft">no fight use</span></td><td>Work Yard, Dormitory</td></tr><tr><td>Cooking</td><td>CON</td><td><span class="soft">no fight use</span></td><td>Kitchen, Mess Hall</td></tr><tr><td>Crafting</td><td>DEX</td><td><span class="soft">no fight use</span></td><td>Workshop</td></tr><tr><td>Tailoring</td><td>DEX</td><td><span class="soft">no fight use</span></td><td>Tailor, Laundry</td></tr><tr><td>Mining</td><td>STR</td><td><span class="soft">no fight use</span></td><td>Mine</td></tr><tr><td>Artistry</td><td>CHA</td><td><span class="soft">no fight use</span></td><td>Atelier, Museum, Common Room</td></tr><tr><td>Negotiation</td><td>CHA</td><td><span class="soft">no fight use</span></td><td>Embassy</td></tr><tr><td>Leadership</td><td>CHA</td><td><span class="soft">no fight use</span></td><td>Inn, Training Ground, Guild Hall, Captive Market</td></tr><tr><td>Intimidation</td><td>STR</td><td><span class="soft">no fight use</span></td><td>Training Pit, Torture Chamber</td></tr><tr><td>Lore</td><td>INT</td><td><span class="soft">no fight use</span></td><td>Scriptorium, Library, Tavern</td></tr><tr><td>Smithing</td><td>STR</td><td><span class="soft">no fight use</span></td><td>Smithy, Armory</td></tr><tr><td>Roguery</td><td>DEX</td><td><span class="soft">no fight use</span></td><td>Brewery, Salon</td></tr><tr><td>Animal Handling</td><td>CHA</td><td><span class="soft">no fight use</span></td><td>Pasture, Zoo</td></tr><tr><td>Doctor</td><td>INT</td><td><span class="soft">no fight use</span></td><td>Apothecary, Bathhouse, Infirmary</td></tr><tr><td>Alchemy</td><td>INT</td><td><span class="soft">no fight use</span></td><td>Alchemy Lab</td></tr><tr><td>Survival</td><td>DEX</td><td><span class="soft">no fight use</span></td><td>Hunter's Lodge</td></tr></tbody></table></div>
     </div>
     <div class="sec" id="m-attr">
       <h3>Attributes: one mod an attribute (5)</h3>
-      <p class="small soft">Raises the attribute, which lifts every skill based on it, plus the attribute's own effect. These are the fight's passive mods (Strong, Dexterous, Clever, Charming, Hardy), so one mod system covers both.</p>
+      <p class="small soft">Raises the attribute, which lifts every skill based on it, plus the attribute's own effect. Named after the fight's passive mods (Strong, Dexterous, Clever, Charming, Hardy).</p>
       <div style="overflow-x:auto"><table class="mods4"><thead><tr><th>Mod</th><th>Raises</th><th>Skills it lifts</th><th>Its own effect</th></tr></thead><tbody><tr><td>Strong</td><td>STR</td><td>Melee, Mining, Intimidation, Smithing</td><td>nothing else</td></tr><tr><td>Dexterous</td><td>DEX</td><td>Ranged, Crafting, Tailoring, Survival, Roguery</td><td>nothing else</td></tr><tr><td>Clever</td><td>INT</td><td>Magic, Nature, Lore, Doctor, Alchemy</td><td>every work skill a little</td></tr><tr><td>Charming</td><td>CHA</td><td>Spirit, Artistry, Negotiation, Leadership, Animal Handling</td><td>quest gold</td></tr><tr><td>Hardy</td><td>CON</td><td>Athletics, Cooking</td><td>max HP</td></tr></tbody></table></div>
     </div>
     <div class="sec" id="m-bld">
       <h3>Production buildings: one mod a building (16)</h3>
-      <p class="small soft">The merc's work counts for more at that building, and only there: narrower than the skill mod (one building, no quest checks). The gatherers and the workshops. Question 5 asks whether it raises this merc's work or the whole building's.</p>
+      <p class="small soft">The merc's work counts for more at that building, and only there: narrower than the skill mod (one building, no quest checks). The gatherers and the workshops. It raises this merc's own work only <span class="you">yours</span>.</p>
       <div style="overflow-x:auto"><table class="mods4"><thead><tr><th>Mod</th><th>Its job's skill</th><th>What it makes</th></tr></thead><tbody><tr><td>Farm</td><td>Nature</td><td>vegetables, grain, flax, fruit, flowers, smokeleaf</td></tr><tr><td>Pasture</td><td>Animal Handling</td><td>eggs, milk, meat, wool, honey</td></tr><tr><td>Hunter's Lodge</td><td>Survival</td><td>hides, herbs, fish, mushrooms</td></tr><tr><td>Work Yard</td><td>Athletics</td><td>wood, water, sand, clay, bricks</td></tr><tr><td>Mine</td><td>Mining</td><td>stone, ore, salt, coal, gems</td></tr><tr><td>Workshop</td><td>Crafting</td><td>planks, rope, pottery, furniture</td></tr><tr><td>Tailor</td><td>Tailoring</td><td>linen, leather, clothes, boots</td></tr><tr><td>Smithy</td><td>Smithing</td><td>iron, tools, armaments, steel, mail</td></tr><tr><td>Alchemy Lab</td><td>Alchemy</td><td>oil, lye, soap, poison, fragrance</td></tr><tr><td>Apothecary</td><td>Doctor</td><td>bandages, salve, potions, medicines</td></tr><tr><td>Kitchen</td><td>Cooking</td><td>gruel, soup, bread, meals, feasts</td></tr><tr><td>Brewery</td><td>Roguery</td><td>juice, grog, beer, wine, liqueur</td></tr><tr><td>Shrine</td><td>Spirit</td><td>charms, candles, incense, holy water</td></tr><tr><td>Laboratory</td><td>Magic</td><td>scrolls, glassware, bombs, essences</td></tr><tr><td>Scriptorium</td><td>Lore</td><td>parchment, ink, books</td></tr><tr><td>Atelier</td><td>Artistry</td><td>games, rugs, art, dye, jewelry</td></tr></tbody></table></div>
     </div>
     <div class="sec" id="m-cbt">
-      <h3>Combat (16)</h3>
-      <p class="small soft">Eleven are the fight's own ability mods, which foes and mercs already share; a relic adds one to the merc's attack. Five are new and merc-only. Left out: Element (on the cut list), dodge (fights have none) and the drawback mods (Heavy, Slow Start, Lumbering).</p>
-      <div style="overflow-x:auto"><table class="mods4"><thead><tr><th>Mod</th><th>From</th><th>What it does</th></tr></thead><tbody><tr><td>Potent</td><td><span class="kind">the fight's own</span></td><td>Its ability works stronger: bigger hits, and a healer's bigger heals and wards.</td></tr><tr><td>Quick</td><td><span class="kind">the fight's own</span></td><td>It acts more often (a shorter attack bar).</td></tr><tr><td>Keen</td><td><span class="kind">the fight's own</span></td><td>More of its hits are crits.</td></tr><tr><td>Guarded</td><td><span class="kind">the fight's own</span></td><td>Each use blocks part of the next hit it takes.</td></tr><tr><td>Leeching</td><td><span class="kind">the fight's own</span></td><td>Each use heals itself a little.</td></tr><tr><td>Poisonous</td><td><span class="kind">the fight's own</span></td><td>Its hits poison: damage over a few seconds.</td></tr><tr><td>Stunning</td><td><span class="kind">the fight's own</span></td><td>Its hits can stun the foe (single-target abilities).</td></tr><tr><td>Weakening</td><td><span class="kind">the fight's own</span></td><td>Its hits make the foe hit softer for a while.</td></tr><tr><td>Strengthening</td><td><span class="kind">the fight's own</span></td><td>Each use makes another ally hit harder for a while.</td></tr><tr><td>Berserking</td><td><span class="kind">the fight's own</span></td><td>It hits harder the more hurt it is.</td></tr><tr><td>Executioner</td><td><span class="kind">the fight's own</span></td><td>It hits harder on hurt foes.</td></tr><tr><td>Tough</td><td><span class="kind new">new, mine</span></td><td>More max HP.</td></tr><tr><td>Second Wind</td><td><span class="kind new">new, mine</span></td><td>Heals more in the patch-up after each won fight.</td></tr><tr><td>Ready</td><td><span class="kind new">new, mine</span></td><td>Its first action of a fight comes sooner.</td></tr><tr><td>Steadfast</td><td><span class="kind new">new, mine</span></td><td>A down leaves a lighter injury.</td></tr><tr><td>Bane of (an enemy type)</td><td><span class="kind new">new, mine</span></td><td>More damage against one enemy type (Undead, Beast, Construct, Eldritch, Humanoid). Question 4.</td></tr></tbody></table></div>
+      <h3>Combat (2) <span class="you">yours</span></h3>
+      <p class="small soft">Relic-only mods, separate from the fight's ability mods.</p>
+      <div style="overflow-x:auto"><table class="mods4"><thead><tr><th>Mod</th><th>What it does</th></tr></thead><tbody>
+      <tr><td>Damage</td><td>The merc's ability works stronger: bigger hits (a healer's heals and wards grow with them).</td></tr>
+      <tr><td>HP</td><td>More max HP.</td></tr>
+      </tbody></table></div>
     </div>
+
+    <div class="sec" id="m-oth">
+      <h3>Other merc mods</h3>
+      <p class="small soft">Your two, plus my ideas with keep / drop chips on the last tab. Each acts on the holder only.</p>
+      <div style="overflow-x:auto"><table class="mods4"><thead><tr><th>Mod</th><th>From</th><th>What it does</th></tr></thead><tbody>
+      <tr><td>Morale</td><td><span class="you">yours</span></td><td>Raises the merc's Morale.</td></tr>
+      <tr><td>Thrifty</td><td><span class="you">yours</span></td><td>The merc uses fewer goods for its needs. A very rare mod.</td></tr>
+      <tr><td>Quick learner</td><td><span class="mine">mine</span></td><td>More XP for every skill.</td></tr>
+      <tr><td>Fast healer</td><td><span class="mine">mine</span></td><td>Its injuries heal sooner.</td></tr>
+      <tr><td>Steadfast</td><td><span class="mine">mine</span></td><td>A down leaves a lighter injury.</td></tr>
+      <tr><td>Lucky</td><td><span class="mine">mine</span></td><td>Better loot from the quests it goes on.</td></tr>
+      <tr><td>Sharp</td><td><span class="mine">mine</span></td><td>Better at every quest check it makes, whatever the skill.</td></tr>
+      <tr><td>Well-liked</td><td><span class="mine">mine</span></td><td>Its relationships grow faster.</td></tr>
+      </tbody></table></div>
+    </div>
+
     <div class="sec">
-      <h3>For a later round</h3>
-      <p class="small soft">Other merc mods from round 3's sketch, not in this pass: XP, Morale, a need's draw, Prestige, quest gold, injury healing. Add them when you want them.</p>
+      <h3>The ideal relic is rare <span class="you">yours</span></h3>
+      <p class="small soft">A worker's ideal relic is its skill, its building and the right attribute: three mods that all fit, which is very rare. The paper's relic share assumes a typical relic, not that one: your target 5 / 15 / 30% at Lv 11 / 16 / 21 (today 5 / 20 / 45%), and a fully optimal relic about 80%. I derive both later.</p>
     </div>
   </div>
 </section>
@@ -246,7 +265,7 @@ td.num{text-align:right;white-space:nowrap}
 <section class="pane" id="p-ask">
   <div class="card">
     <h2>Your call</h2>
-    <p class="lead">Round 4: the mod list. The system is settled as D-1236.</p>
+    <p class="lead">Round 5: keep or drop my six mod ideas, and add any of yours. Round 4's answers: a misfit does nothing; combat mods are relic-only, Damage and HP; Bane dropped; a building mod is the merc's own work.</p>
     <div id="qs"></div>
     <div class="out"><code id="ans">Pick your answers above.</code><button class="go" id="copy" type="button">Copy</button></div>
   </div>
@@ -273,16 +292,17 @@ const cur=[['Tumbling Die','#7a5cc0','Yours (the chaos orb): rerolls every mod, 
 document.getElementById('tray').innerHTML=cur.map(([n,c,t])=>`<div class="tok"><div class="coin" style="background:${c}"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="rgba(255,255,255,.85)"/></svg></div><div><b>${n} <span class="st">1★ to 5★</span></b><small>${t}</small></div></div>`).join('');
 
 const qs=[
-{k:1,q:'A mod that does not fit its merc',p:'A Smithing mod on a merc without Smithing, Stunning on an area attack, the Farm mod on a merc who works at the Mine.',o:[['a','It does nothing; the relic menu marks which mercs each mod fits','my pick: the player hunts relics for their mercs, like gear for a build'],['b','A skill mod teaches the skill while the relic is held','other misfits still do nothing']]},
-{k:2,q:'Where the combat mods come from',o:[['a','The fight\'s own ability mods, plus a few merc-only ones','my pick: one system with foes, which the fight already plays'],['b','A separate list for relics only','']]},
-{k:3,q:'The same mod on the attack and on the relic (Keen on both)',o:[['a','They add up','my pick: stacking is the chase'],['b','Only the stronger counts','']]},
-{k:4,q:'Bane: more damage against one enemy type',p:'The fight deleted Slayer for foes; on a relic it gives the chase a target.',o:[['a','Keep it','my pick'],['b','Drop it','']]},
-{k:5,q:'What a production-building mod raises',o:[['a','This merc\'s own work at that building','my pick: a merc mod, as you ruled'],['b','The whole building\'s output while this merc works there','close to the shelved workplace mods (FT-073)']]},
+{k:1,q:'Quick learner: more XP for every skill',o:[['a','Keep',''],['b','Drop','']]},
+{k:2,q:'Fast healer: its injuries heal sooner',o:[['a','Keep',''],['b','Drop','']]},
+{k:3,q:'Steadfast: a down leaves a lighter injury',o:[['a','Keep',''],['b','Drop','']]},
+{k:4,q:'Lucky: better loot from its quests',o:[['a','Keep',''],['b','Drop','']]},
+{k:5,q:'Sharp: better at every quest check',o:[['a','Keep',''],['b','Drop','']]},
+{k:6,q:'Well-liked: its relationships grow faster',o:[['a','Keep',''],['b','Drop','']]},
 ];
 const pickd={};
 document.getElementById('qs').innerHTML=qs.map(q=>`<div class="q"><h3>${q.k}. ${q.q}</h3>${q.p?`<p>${q.p}</p>`:''}<div class="chips" data-k="${q.k}">${q.o.map(([v,l,s])=>`<button class="chip" type="button" data-v="${v}" aria-pressed="false">${v}. ${l}${s?`<small>${s}</small>`:''}</button>`).join('')}</div></div>`).join('');
 const A=document.getElementById('ans');
-document.getElementById('qs').addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;const g=c.parentElement;pickd[g.dataset.k]=c.dataset.v;for(const x of g.children)x.setAttribute('aria-pressed',x===c);A.textContent='Relics r4: '+qs.map(q=>q.k+(pickd[q.k]||'?')).join(' ')});
+document.getElementById('qs').addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;const g=c.parentElement;pickd[g.dataset.k]=c.dataset.v;for(const x of g.children)x.setAttribute('aria-pressed',x===c);A.textContent='Relics r5: '+qs.map(q=>q.k+(pickd[q.k]||'?')).join(' ')});
 document.getElementById('copy').addEventListener('click',async()=>{const b=document.getElementById('copy');try{await navigator.clipboard.writeText(A.textContent);b.textContent='Copied'}catch(e){b.textContent='Select the line and copy'}});
 }
 </script>
