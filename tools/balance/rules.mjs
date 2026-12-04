@@ -264,12 +264,12 @@ export function checkRules(D, C, ops) {
   // R119 (D-1103 point 612): the grace pool is the designer's 3 weeks, one back every 12
   if (C.P.prestige.grace?.weeks !== 3 || C.P.prestige.grace?.refillWeeks !== 12) bad('R119', `the grace pool is ${JSON.stringify(C.P.prestige.grace)}, the designer's 3 weeks, one back every 12`, 'P.prestige.grace (the designer\'s)');
   // R120 (D-1158, D-1103 point 644: "we still want training grounds etc to be useful, so dont overdo it"): a week of Job XP at its most
-  // boosted (P.roster.xpHeadroom.max x the bar over the key table's weeks at the skill's level) stays under a week of a lesson by a Trainer
+  // boosted (P.roster.xpHeadroom.max x the bar over the key table's weeks at the skill's level) is at most a week of a lesson by a Trainer (D-1103 point 1013: x3, Lv 1 ties)
   // one level up (P.training.xpPerWp x its WP), at every level; x1 with the cap one level up (the table's weeks hold there)
   { const X = C.P.roster.xpHeadroom, need = L => C.skillXpNeed[L - 1], wk = C.P.roster.levelWeeks, wp = C.P.roster.mercWp;
     if (!X || !(X.max >= 1) || !(X.perLevel >= 0)) bad('R120', `P.roster.xpHeadroom is ${JSON.stringify(X)}`, 'P.roster.xpHeadroom (Claude\'s)');
     else for (let L = 1; L < T.MAX_LEVEL; L++) { const work = X.max * need(L) / (wk[L] ?? 1), lesson = C.P.training.xpPerWp * (wp[L + 1] ?? Infinity);
-      if (!(work < lesson)) { bad('R120', `Lv ${L}: a boosted week of work gives ${r2(work)} XP, a lesson by a Lv ${L + 1} Trainer ${r2(lesson)}`, 'P.roster.xpHeadroom.max (Claude\'s)'); break; } } }
+      if (!(work <= lesson + 1e-9)) { bad('R120', `Lv ${L}: a boosted week of work gives ${r2(work)} XP, a lesson by a Lv ${L + 1} Trainer ${r2(lesson)}`, 'P.roster.xpHeadroom.max (the designer\'s x3)'); break; } } }
   // R77: the manpower limit 5 -> 8 by Lv 4
   // D-1144 (D-1103 point 611: "first one from 8 -> 9, susequent ones just +1 to everything"): 9 by Lv 4, then the row + 1
   // D-1161 (D-1103 point 648: "actually lets just use 10 for good number."; "the above table should finish as 36."): 10 by Lv 4, then the

@@ -629,7 +629,7 @@ export const P = {
     // up fast"): Job and quest XP x1 at h <= 1, x (1 + perLevel x (h - 1)) above, at most max, h = the skill's level cap (min of Morale's and
     // its star's soft cap) less its level. CLAUDE'S numbers, flagged, not derived: max 2.5 keeps a boosted week of work under a week of a
     // lesson by a Trainer one level up at every level (Lv 1: 12.5 against 15 XP; Lv 2: 8.8 against 20.5; Lv 4+: a fifth or less)
-    xpHeadroom: { perLevel: 0.5, max: 2.5 },
+    xpHeadroom: { perLevel: 1, max: 3 }, // D-1103 point 1013 (the designer: "ok so just switch 0.5 per level to 1.0 per level with a x3 cap"): x2 two levels under, x3 from three (was 0.5, x2.5)
     starCap: { perStar: 4, plus: 1, floor: 5 }, // D-0298: 4 levels a star plus 1, floor 5 (5★ none)
     // D-0457: every attribute (rolled, race and trait shifts, injuries, the relic's) is stored in whole tenths (a 10 is 100); formulas
     // read (tenths - 100) / 10 transiently (roster attrFrom10). attrOdds: D-0298's (v4's) bell curve over the whole values, in tenths
