@@ -45,6 +45,7 @@ try {
   if (await begin.count()) await begin.first().click();
   await page.locator('[data-testid="settings-btn"] button').click();
   const slider = page.getByRole('slider', { name: 'Music', exact: true });
+  assert.equal(await page.locator('.snd-track').getAttribute('title'), await page.locator('.tb-track').getAttribute('title'));
   await slider.focus();
   await page.keyboard.press('Home');
   assert.equal(await slider.inputValue(), '0');
@@ -77,14 +78,17 @@ try {
   await page.getByTestId('ew-confirm').click();
   await page.getByTestId('run-stage').waitFor();
   const explore = await playing([pair.exploration.id]);
+  assert.equal(await page.locator('.tb-track').getAttribute('title'), `${pair.exploration.title} — ${pair.exploration.artist}`);
   assert.equal(await page.locator('.qp.fighting').count(), 0);
   await page.getByTestId('run-speed').getByText('4×').click();
   await page.locator('.qp.fighting').waitFor({ timeout: 90000 });
   const battle = await playing([pair.battle.id]);
+  assert.equal(await page.locator('.tb-track').getAttribute('title'), `${pair.battle.title} — ${pair.battle.artist}`);
   await parked(explore);
   const savedExplore = await cursor(explore);
   await page.getByTestId('run-check').waitFor({ timeout: 90000 });
   assert.equal(await playing([pair.exploration.id]), explore);
+  assert.equal(await page.locator('.tb-track').getAttribute('title'), `${pair.exploration.title} — ${pair.exploration.artist}`);
   await parked(battle);
   assert(await cursor(explore) > savedExplore + 0.5);
   const savedBattle = await cursor(battle);

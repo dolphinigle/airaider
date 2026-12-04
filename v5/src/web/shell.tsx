@@ -8,7 +8,7 @@ import type { Choice, GameDifficulty, GameEvent, GameState } from '../engine/typ
 import { DIFFICULTIES, NEED_GLYPH, P, choices, difficultyName, difficultyOf, lowerDifficulties, findView, nextThreat, goodsView, levelGate, levelSummary, mainScreen, manpowerView, manpowerWords, mpText, nextManpowerText, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
 import { loadSave, type Prefs } from './App';
-import { SoundControl } from './sound';
+import { NowPlaying, SoundControl } from './sound';
 import { KIND_ICON, byId, cap, goodIcon, r1, unitById } from './look';
 import { GoodIcon } from './GoodIcon';
 import { RelicCard } from './screens/parts';
@@ -210,6 +210,7 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, o
       <MoraleBlock s={s} live={live} mean={b.morale} levelCap={b.levelCap} capOf={b.levelCapOf} lv={lv} onMorale={onMorale} />
       <ManpowerBlock s={s} onManpower={onManpower} />
       {b.terror != null && <Chip icon="⛓" n={b.terror} tone="terror" tip={['Terror', "the thralls' mean"]} />}
+      <NowPlaying compact />
       <span className="tb-end">
         {aiBusy > 0 && ai.mode !== 'off' && <span className="sh-busy" {...tip(['AI writing', `${aiBusy} waiting`])}>✍<span className="ai-dots" /></span>}
         {week /* D-0700: the week's warning chips and End week (the designer: "the END WEEK should be at the TOP BAR") */}

@@ -8,7 +8,7 @@
 // Mute and the levels are a per-browser convenience in localStorage. Cosmetic only: nothing here reads or changes game state.
 import { useEffect, useSyncExternalStore } from 'react';
 import { audioState, output, play, probe, setLevels, unlock } from './audio/player';
-import { library, unlockMusic } from './audio/music';
+import { currentRecording, subscribeRecording, library, unlockMusic } from './audio/music';
 import { eventsOf, type SfxOpts, type SoundEvent, type Sfx as OldSfx } from './audio/table';
 import { setStagePlayer } from './quest/sound';
 import { onPresentSound } from './present/sound';
@@ -169,6 +169,15 @@ function Level({ icon, name, value, set, done, off, tipText }: { icon: string; n
   );
 }
 
+export function NowPlaying({ compact = false }: { compact?: boolean }) {
+  const track = useSyncExternalStore(subscribeRecording, currentRecording);
+  if (!track) return null;
+  const name = `${track.title} — ${track.artist}`;
+  return <span className={compact ? 'tb-track' : 'snd-track'} title={name}>
+    {compact ? <span aria-label="Now playing">♫ </span> : 'Now playing · '}{name}
+  </span>;
+}
+
 export function SoundControl() {
   const p = useSoundPrefs();
   const off = p.muted || p.volume <= 0;
@@ -189,6 +198,7 @@ export function SoundControl() {
       <Level icon="⚔" name="Effects" value={p.effects} set={v => setSoundPrefs({ effects: v })} done={() => sfx('click')} />
       <Level icon="🌧" name="Ambience" value={p.ambience} set={v => setSoundPrefs({ ambience: v })} />
       <Level icon="🎵" name="Music" value={p.music} set={v => setSoundPrefs({ music: v })} />
+      <NowPlaying />
       <details><summary>Music credits</summary>
         <small>Recordings level-adjusted and encoded for the game. The spring Guitar Quartet recording uses a game-specific stem balance.</small>
         <ul>{[...library.hold, ...library.quest.flatMap(pair => [pair.exploration, pair.battle])].map(t => <li key={t.id}>

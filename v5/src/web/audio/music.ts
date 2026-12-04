@@ -17,6 +17,7 @@ const pairs = new Map(library.quest.map(pair => [pair.id, pair]));
 const FADE = 1.1; // seconds, as in the approved listening demo
 
 interface Voice {
+  track: Recording;
   media: HTMLAudioElement; gain: GainNode; source: MediaElementAudioSourceNode;
   from: number; to: number; at: number; park?: ReturnType<typeof setTimeout>;
 }
@@ -24,6 +25,19 @@ const bags = new Map<string, Recording[]>(), lastHold = new Map<string, string>(
 let season: string | null = null, place: string | null = null, combat = false;
 let active: Voice | null = null, voices = new Map<string, Voice>();
 let gap: ReturnType<typeof setTimeout> | undefined;
+
+let playing: Recording | null = null;
+const listeners = new Set<() => void>();
+export const currentRecording = () => playing;
+export function subscribeRecording(listener: () => void) {
+  listeners.add(listener);
+  return () => { listeners.delete(listener); };
+}
+function announce(recording: Recording | null) {
+  if (playing === recording) return;
+  playing = recording;
+  for (const listener of listeners) listener();
+}
 
 function nextHold(inSeason: string) {
   let bag = bags.get(inSeason);
@@ -73,6 +87,7 @@ function clearScene() {
   gap = undefined;
   for (const v of voices.values()) retire(v);
   voices = new Map();
+  announce(null);
   active = null;
   combat = false;
 }
@@ -81,6 +96,7 @@ function clearScene() {
 // until its partner starts, then park it only after both sides have crossed.
 function beginFade(incoming: Voice) {
   if (active !== incoming) return;
+  announce(incoming.track);
   if (incoming.to !== 1) ramp(incoming, 1);
   for (const other of voices.values()) {
     if (other === incoming || other.media.paused) continue;
@@ -109,7 +125,7 @@ function sync() {
     const source = bus.ctx.createMediaElementSource(media), gain = bus.ctx.createGain();
     source.connect(gain).connect(bus.out);
     gain.gain.value = 0;
-    const created: Voice = { media, gain, source, at: bus.ctx.currentTime, from: 0, to: 0 };
+    const created: Voice = { track, media, gain, source, at: bus.ctx.currentTime, from: 0, to: 0 };
     v = created;
     voices.set(track.id, created);
     media.onplaying = () => beginFade(created);
@@ -118,6 +134,7 @@ function sync() {
       voices.delete(track.id);
       retire(created);
       active = null;
+      announce(null);
       gap = setTimeout(() => { gap = undefined; sync(); }, delay);
     };
     media.onended = () => after(12000 + Math.random() * 16000);
