@@ -10,7 +10,8 @@ import sys
 
 from PIL import Image, ImageDraw
 
-from cut import game_strip
+from cut import cut, game_strip
+from scale_review import LANDMARK_REQUEST, decision, eligible, ruler_board
 from motion import duplicates, sample
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'tools'))
@@ -87,7 +88,8 @@ def main():
     audit = legacy_scale_recheck(d, report, hashes) if args.recheck_legacy_scale else None
     if audit:
         cuts_ok = True
-    if not cuts_ok and not args.diagnostic:
+    scale_cases = eligible(report['checks'], cut.STAND_BAND) if not args.diagnostic and not audit else {}
+    if not cuts_ok and not scale_cases and not args.diagnostic:
         parser.error('Run the native cutter and fix any issues before visual review.')
     spec = json.loads((d / 'spec.json').read_text())
     fields = ('identity', 'silhouette', 'ink', 'clean', 'idle', 'walk', 'work', 'rest', 'attack', 'faces', 'kit', 'outfit', 'body_scale', 'grounded')
@@ -119,13 +121,18 @@ hips/groin stay safely covered in every frame)."""
     meta = {}
     out = d / 'review.json'
     game_strip(d)
-    result = read_luna([d / 'game-strip.jpg', portraits(d)], prompt,
+    images = [d / 'game-strip.jpg', portraits(d)]
+    if scale_cases:
+        images.append(ruler_board(d, scale_cases))
+        prompt += '\n' + LANDMARK_REQUEST
+    result = read_luna(images, prompt,
                        'Inspect actual game art. Return only the requested JSON.', meta=meta)
     answer = (d / audit['prior_evidence'] if audit else d) / ('recheck-answer.txt' if audit else 'review-answer.txt')
     answer.write_text(result + '\n')
     review = json.loads(result.strip().removeprefix('```json').removesuffix('```').strip())
     visual_ok = all(review.get(field) is True for field in fields)
-    ok = visual_ok and not near_duplicates and cuts_ok and not args.diagnostic
+    scale = decision(review, scale_cases, cut.STAND_BAND) if scale_cases else None
+    ok = visual_ok and not near_duplicates and (cuts_ok or bool(scale and scale['accepted'])) and not args.diagnostic
     if hashes != hashes_in(d):
         raise RuntimeError('The WebPs changed during visual review')
     if audit:
@@ -145,6 +152,17 @@ hips/groin stay safely covered in every frame)."""
         else:
             # Preserve the original evidence and store this real result in the audit subdirectory.
             out = d / audit['prior_evidence'] / 'review-result.json'
+    if scale:
+        scale['raw_standing_percent'] = scale_cases
+        scale['raw_flags'] = report['checks']['flags']
+        scale['delivery_sha256'] = hashes
+        report['standing_scale_resolution'] = scale
+        if ok:
+            report['checks']['flags'] = []
+            report['checks']['ok'] = True
+        updated = report_path.with_suffix('.updated')
+        updated.write_text(json.dumps(report, indent=2) + '\n')
+        updated.replace(report_path)
     out.write_text(json.dumps({**review, 'ok': ok, 'visual_ok': visual_ok, 'model': MODEL, 'sha256': hashes, 'motion': motion, 'near_duplicates': near_duplicates, 'call': meta}, indent=2) + '\n')
     return 0 if ok else 1
 

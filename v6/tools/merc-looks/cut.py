@@ -8,6 +8,7 @@ from pathlib import Path
 import sys
 
 import numpy as np
+from scale_review import eligible
 from delivery import POSE_DELIVERY_Q95, write_q95_pose
 from height import completed_height_read
 from PIL import Image, ImageDraw
@@ -295,8 +296,10 @@ def main():
     report['standing_roles'] = standing
     report_path.write_text(json.dumps(report, indent=2) + '\n')
     if not report['checks']['ok']:
-        print('\n'.join(report['checks']['flags']), file=sys.stderr)
-        return 1
+        if not eligible(report['checks'], cut.STAND_BAND):
+            print('\n'.join(report['checks']['flags']), file=sys.stderr)
+            return 1
+        print('Standing scale is pending exact-crop landmark review.', file=sys.stderr)
     if args.vision:
         if not completed_height_read(report['read']) or not (directory / 'u.fx.json').is_file():
             print('Luna height or effects checks need review.', file=sys.stderr)
