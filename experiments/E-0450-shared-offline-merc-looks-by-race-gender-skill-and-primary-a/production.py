@@ -203,6 +203,8 @@ def main():
                         for path in RUN.glob('*/*/repair/*/replacement.png')}
         repaired = {path.parents[2].relative_to(RUN).as_posix()
                     for path in RUN.glob('*/*/repair/*/approved.json')}
+        repaired.update(path.parents[1].relative_to(RUN).as_posix()
+                        for path in RUN.glob('*/*/repair/approved.json'))
         print(json.dumps(dict(planned=len(looks), installed=len(installed),
                               stock_installed=len(installed) - ready, fresh_installed=ready,
                               planned_fresh=len(fresh), sources_drawn=splashes + sheets,
