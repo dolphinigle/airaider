@@ -3,9 +3,9 @@
 // E-0354's art tables, as data (data/art-deal.json, built by tools/unit-art-data.mjs).
 
 import ART from '../data/art-deal.json';
-import { SIZE_TRAITS, type Race } from '../data/content';
+import { BACKGROUNDS, SIZE_TRAITS, type Race } from '../data/content';
 import { chance, pick, seedRng, weighted } from '../rng';
-import type { ArtSet, GameEvent, Merc, Trait, UnitLook } from '../types';
+import type { ArtSet, EditField, GameEvent, Merc, Trait, UnitLook } from '../types';
 import { err, hash, info } from '../util';
 import { ARCHETYPES, archetypeName } from './archetypes';
 
@@ -72,7 +72,10 @@ function setSize(m: Merc): void {
 export const NAME_MAX = 24;
 export const LORE_MAX = 300;
 /** D-1216: a player edit, stored as typed (no AI call; the persona and the bio are never rewritten). */
-export function applyEdit(m: Merc, field: 'name' | 'height' | 'archetype' | 'lore' | 'title', value: string, ev: GameEvent[]): void {
+/** D-1103 point 1002: the Body types a unit may take, its race and gender's art table's (the dealt ones), as trait names. */
+export const bodyTypesFor = (m: Pick<Merc, 'traits'>): string[] => Object.keys(artTable(traitOf(m, 'race'), traitOf(m, 'gender'))?.body ?? {}).map(bodyTypeName);
+export const SHOWN_MAX = 40;
+export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEvent[]): void {
   const v = value.trim();
   switch (field) {
     case 'title': // D-1103 point 914: the avatar's alone
@@ -104,6 +107,26 @@ export function applyEdit(m: Merc, field: 'name' | 'height' | 'archetype' | 'lor
     case 'lore':
       if (v) m.lore = v.slice(0, LORE_MAX); else delete m.lore;
       return info(ev, v ? `${m.name}'s lore saved.` : `${m.name}'s lore cleared.`);
+    case 'body': { // D-1103 point 1002: one of the race and gender's body types; the next redraw draws it
+      const list = bodyTypesFor(m), name = list.find(b => b.toLowerCase() === v.toLowerCase());
+      if (!name) return err(ev, list.length ? `Body type is one of ${list.join(', ')}.` : 'This unit has no body types to pick from.');
+      m.body = name.toLowerCase();
+      m.traits = [...m.traits.filter(t => t.kind !== 'build'), { kind: 'build', name }];
+      return info(ev, `${m.name}'s body type: ${name}.`);
+    }
+    case 'background': { // D-1103 point 1002: another of the backgrounds (it skewed the skill deal at recruit; nothing is re-dealt); its old shown-as goes
+      const name = Object.keys(BACKGROUNDS).find(b => b.toLowerCase() === v.toLowerCase()), t = m.traits.find(x => x.kind === 'background');
+      if (!name) return err(ev, `Background is one of ${Object.keys(BACKGROUNDS).join(', ')}.`);
+      if (t) { t.name = name; delete t.skin; } else m.traits.push({ kind: 'background', name });
+      return info(ev, `${m.name}'s background: ${name}.`);
+    }
+    case 'backgroundShown': case 'styleShown': { // D-1103 point 1002: what the trait is shown as (the AI's reskin, D-0298, D-0584); empty: its own name
+      const kind = field === 'styleShown' ? 'style' : 'background', t = m.traits.find(x => x.kind === kind);
+      if (!t) return err(ev, `${m.name} has no ${kind}.`);
+      if (v.length > SHOWN_MAX) return err(ev, `Shown as is at most ${SHOWN_MAX} letters.`);
+      if (v && v.toLowerCase() !== t.name.toLowerCase()) t.skin = v; else delete t.skin;
+      return info(ev, `${m.name}'s ${t.name} is shown as ${t.skin ?? t.name}.`);
+    }
     default: return err(ev, 'No such field.');
   }
 }

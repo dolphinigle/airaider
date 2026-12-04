@@ -238,7 +238,7 @@ describe('rare personal epithets', () => {
     expect(promptFor(request).user).toContain('Doctor');
     const original = s;
     s = step(s, { t: 'aiText', id: request.id, out: { title: 'Sailstitch' } }).state;
-    expect(withEpithet(s.roster.mercs[0]!)).toBe(`${m.name} Sailstitch`);
+    expect(withEpithet(s.roster.mercs[0]!)).toBe(m.name.replace(/^(\S+)/, '$1 "Sailstitch"')); // D-1103 point 1003: First "Epithet" Last
     expect(original.chronicle?.find(e => e.kind === 'epithet')?.about?.name).toBeUndefined();
     expect(s.report?.topics?.company?.[0]?.text).toContain('Sailstitch');
     s.week++;

@@ -19,7 +19,9 @@ export function displayedEpithet(m: Merc): EarnedEpithet | undefined {
 
 export function withEpithet(m: Merc): string {
   const word = displayedEpithet(m)?.word;
-  return word ? `${m.name} ${word}` : m.name;
+  if (!word) return m.name;
+  const i = m.name.indexOf(' '); // D-1103 point 1003 (the designer: 'Blidger "Rownapelt" Stonehand'): the epithet in quotes after the first name
+  return i < 0 ? `${m.name} "${word}"` : `${m.name.slice(0, i)} "${word}"${m.name.slice(i)}`;
 }
 
 /** Capture the first skill at the instant it levels, including when the award must wait. */

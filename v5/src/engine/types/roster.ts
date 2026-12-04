@@ -16,6 +16,8 @@ export interface SkillState {
   xp: number;              // progress toward the next trained level (fractional skill growth)
 }
 
+/** D-1216, D-1103 point 1002: what a player edit may change (body: the Body type; background: which one; backgroundShown, styleShown: what that trait is shown as). */
+export type EditField = 'name' | 'height' | 'archetype' | 'lore' | 'title' | 'body' | 'background' | 'backgroundShown' | 'styleShown';
 /** skin: the AI's reskin (a background, D-0298; the fighting style's exact weapon or school, D-0584). skill: a style trait's class (D-0585). */
 export interface Trait { kind: TraitKind; name: string; skin?: string; skill?: BattleSkill }
 
@@ -222,7 +224,7 @@ export type RosterCommand =
   | { t: 'pass'; unit: string }                     // let a met Stranger go
   | { t: 'starUp'; unit: string; skill: SkillName } // D-0308, D-0468, D-0474: raise one held skill of a merc or thrall ½★ for gold and goods (the Library first)
   // D-1216: the player's edits, stored as typed, no AI call (free text: outside choices, like theme); any unit on the roster or in the pens
-  | { t: 'edit'; merc: string; field: 'name' | 'height' | 'archetype' | 'lore' | 'title'; value: string }
+  | { t: 'edit'; merc: string; field: EditField; value: string }
   | { t: 'epithet'; merc: string; milestone: string; name?: string } // omit name to display this earned title
   | { t: 'artDrawn'; merc: string; look: UnitLook; art: ArtSet } // D-1215: a regenerate's result (the server's, async like aiText): waits as artNew
   | { t: 'artKeep'; merc: string; keep: 'new' | 'old' };          // the player's pick while artNew waits (Claude's proposal, unit-art.md section 3)

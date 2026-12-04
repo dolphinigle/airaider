@@ -4,7 +4,8 @@ import { describe, expect, it } from 'vitest';
 import { choices, newGame, step } from '../src/engine';
 import { artTable, dealBody, newMerc, sizeTrait } from '../src/engine/roster';
 import { seedRng } from '../src/engine/rng';
-import type { ArtSet, GameState, Merc, UnitLook } from '../src/engine/types';
+import type { ArtSet, EditField, GameState, Merc, UnitLook } from '../src/engine/types';
+import { bodyTypesFor } from '../src/engine/roster';
 
 const deals = (race: string, gender: string, n = 4000) => Array.from({ length: n }, (_, i) => dealBody(42, `m${i}`, race, gender)!);
 const traitOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind === kind)?.name ?? '';
@@ -76,7 +77,7 @@ describe('D-1212: Body type, Tall and Short; Fat and Skinny gone', () => {
 });
 
 describe('D-1216: edits are stored as typed, no AI call', () => {
-  const edit = (s: GameState, merc: string, field: 'name' | 'height' | 'archetype' | 'lore', value: string) => step(s, { t: 'edit', merc, field, value });
+  const edit = (s: GameState, merc: string, field: EditField, value: string) => step(s, { t: 'edit', merc, field, value });
   it('name: trimmed, 1 to 24 letters', () => {
     const s = newGame({ seed: 9 }), m = s.roster.mercs[0]!;
     expect(edit(s, m.id, 'name', '  Brakka Stone ').state.roster.mercs[0]!.name).toBe('Brakka Stone');
@@ -110,6 +111,26 @@ describe('D-1216: edits are stored as typed, no AI call', () => {
     const a = edit(s, m.id, 'lore', `  ${'a'.repeat(400)} `).state;
     expect(a.roster.mercs[0]!.lore).toBe('a'.repeat(300));
     expect(edit(a, m.id, 'lore', '').state.roster.mercs[0]!.lore).toBeUndefined();
+  });
+  it('D-1103 point 1002: body type from its race and gender\'s list; the trait and the stored body follow', () => {
+    const s = newGame({ seed: 9 }), m = s.roster.mercs[0]!, list = bodyTypesFor(m), other = list.find(b => b !== traitOf(m, 'build'))!;
+    expect(list.length).toBeGreaterThan(1);
+    const after = edit(s, m.id, 'body', other.toLowerCase()).state.roster.mercs[0]!;
+    expect(after.traits.filter(t => t.kind === 'build').map(t => t.name)).toEqual([other]);
+    expect(after.body).toBe(other.toLowerCase());
+    expect(edit(s, m.id, 'body', 'Blob').events.some(e => e.t === 'error')).toBe(true);
+  });
+  it('D-1103 point 1002: background from the list (its old shown-as goes); its shown-as and the style\'s set and clear', () => {
+    const s = newGame({ seed: 9 }), i = s.roster.mercs.findIndex(x => x.traits.some(t => t.kind === 'style'))!, m = s.roster.mercs[i]!;
+    let a = edit(s, m.id, 'backgroundShown', 'Jester').state;
+    expect(a.roster.mercs[i]!.traits.find(t => t.kind === 'background')!.skin).toBe('Jester');
+    a = edit(a, m.id, 'background', 'sailor').state;
+    expect(a.roster.mercs[i]!.traits.find(t => t.kind === 'background')).toEqual({ kind: 'background', name: 'Sailor' });
+    expect(edit(a, m.id, 'background', 'Astronaut').events.some(e => e.t === 'error')).toBe(true);
+    a = edit(a, m.id, 'styleShown', 'twin hooked swords').state;
+    expect(a.roster.mercs[i]!.traits.find(t => t.kind === 'style')!.skin).toBe('twin hooked swords');
+    expect(edit(a, m.id, 'styleShown', '').state.roster.mercs[i]!.traits.find(t => t.kind === 'style')!.skin).toBeUndefined();
+    expect(edit(a, m.id, 'styleShown', 'x'.repeat(41)).events.some(e => e.t === 'error')).toBe(true);
   });
 });
 

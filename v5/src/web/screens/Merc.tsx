@@ -94,7 +94,9 @@ function Who({ s, m, children }: { s: GameState; m: Merc; children?: ReactNode }
     ? <Chip key={t.name} size="sm" icon={<TraitArt kind={t.kind} name={t.name} />} text={raceLabel(t.name)} tip={[raceLabel(t.name), 'Race', traitLines(m, t, mor).join(' · ')]} />
     : t.kind === 'build' // D-1212: the Body type in words (it carries no stat)
       ? <Chip key={t.name} size="sm" icon={<TraitArt kind={t.kind} name={t.name} />} text={`Body type: ${t.name}`} tip={['Body type', t.name, 'how they are drawn; no effect on skills']} />
-      : <TraitIcon key={t.name} kind={t.kind} name={t.name} extra={traitLines(m, t, mor).join(' · ')} />)}{children}</span>;
+      : t.kind === 'background' // D-1103 point 1002 (the designer: "background with 'shown as' should have it in the icon"): its icon and the name it is shown as
+        ? <Chip key={t.name} size="sm" icon={<TraitArt kind={t.kind} name={t.name} />} text={t.skin ?? t.name} tip={[t.skin ?? t.name, t.skin ? `Background: ${t.name}` : 'Background', traitLines(m, t, mor).filter(x => !x.startsWith('shown as')).join(' · ')]} />
+        : <TraitIcon key={t.name} kind={t.kind} name={t.name} extra={traitLines(m, t, mor).join(' · ')} />)}{children}</span>;
 }
 
 function PowerEmblem({ s, m }: { s: GameState; m: Merc }) {

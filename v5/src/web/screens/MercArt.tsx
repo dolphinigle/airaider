@@ -4,8 +4,9 @@
 // their progress and the new art waiting beside the old (Keep new / Keep old). Only the redraw buttons call the AI (web/redraw.ts).
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import type { Choice, EarnedEpithet, GameState, Merc } from '../../engine/types';
-import { P, ARCHETYPES, LORE_MAX, NAME_MAX, archetypeName, artTable } from '../../engine/index';
+import type { Choice, EarnedEpithet, EditField, GameState, Merc } from '../../engine/types';
+import { P, ARCHETYPES, LORE_MAX, NAME_MAX, SHOWN_MAX, archetypeName, artTable, bodyTypesFor } from '../../engine/index';
+import { BACKGROUNDS } from '../../engine/data';
 import { artBase, mercImg } from '../look';
 import { ChoiceBtn, Sprite, type Send } from '../ui';
 import { Chip, Gauge, IconBtn, portal, tip, useOverlay } from '../kit';
@@ -13,7 +14,11 @@ import { SkillIcon } from '../SkillIcon';
 import { bindRedraw, canRedraw, startRedraw, useArtReady, useRedraw } from '../redraw';
 import { setBaseOf } from '../../unitart/input';
 
-type Field = 'name' | 'height' | 'archetype' | 'lore' | 'title';
+type Field = EditField;
+const skinOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind === kind)?.skin ?? '';
+/** D-1103 point 1002: the pickers' lists (body type: its race and gender's; background: all). */
+const PICKS: Partial<Record<string, (m: Merc) => string[]>> = { body: bodyTypesFor, background: () => Object.keys(BACKGROUNDS).sort() };
+const SHOWN: Partial<Record<string, string>> = { backgroundShown: 'background', styleShown: 'style' };
 const traitOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind === kind)?.name ?? '';
 const cap = (x: string): string => x.charAt(0).toUpperCase() + x.slice(1);
 /** The archetypes a unit may take (its gender's or any), as the unit names them (the gendered word where there is one). */
@@ -28,6 +33,9 @@ function current(m: Merc, field: Field): string {
   if (field === 'height') return m.heightCm != null ? String(m.heightCm) : '';
   if (field === 'lore') return m.lore ?? '';
   if (field === 'title') return m.title ?? '';
+  if (field === 'body') return traitOf(m, 'build');
+  if (field === 'background') return traitOf(m, 'background');
+  if (field === 'backgroundShown' || field === 'styleShown') return skinOf(m, SHOWN[field]!);
   return (m.archetypes ?? []).map(a => archetypeName(a) ?? '').filter(Boolean).join(', ');
 }
 
@@ -39,7 +47,7 @@ export function Edit({ m, field, send, what, children, epithet }: { m: Merc; sen
   const [open, setOpen] = useState(false), [v, setV] = useState('');
   const t = field === 'height' ? artTable(traitOf(m, 'race'), traitOf(m, 'gender')) : undefined;
   const start = (): void => { setV(field === 'epithet' ? epithet.word : current(m, field)); setOpen(true); };
-  const ok = field === 'lore' || (field === 'archetype' ? !!v.split(',')[0]?.trim() : !!v.trim()); // an empty lore clears it
+  const ok = field === 'lore' || !!SHOWN[field] || (field === 'archetype' ? !!v.split(',')[0]?.trim() : !!v.trim()); // an empty lore clears it
   const save = (): void => {
     if (!ok) return;
     send({ id: 'edit', label: `Change ${what}`, cmd: field === 'epithet' ? { t: 'epithet', merc: m.id, milestone: epithet.id, name: v } : { t: 'edit', merc: m.id, field, value: v } });
@@ -59,10 +67,15 @@ export function Edit({ m, field, send, what, children, epithet }: { m: Merc; sen
         <option value="">No second</option>{list.filter(x => x.name !== a).map(x => <option key={x.name} value={x.name}>{x.shown}</option>)}
       </select>
     </>;
+  } else if (PICKS[field]) {
+    const list = PICKS[field]!(m);
+    input = <select className="txt" aria-label={cap(what)} value={v} autoFocus onKeyDown={keys} onChange={e => setV(e.target.value)}>
+      {!list.includes(v) && <option value="">Pick one</option>}{list.map(x => <option key={x} value={x}>{x}</option>)}
+    </select>;
   } else {
     input = <input className="txt" autoFocus aria-label={cap(what)} value={v} onKeyDown={keys} onChange={e => setV(e.target.value)}
-      {...(field === 'height' ? { type: 'number', min: t?.minCm, max: t?.maxCm, step: 1 } : { maxLength: field === 'epithet' ? P.epithets.titleChars : field === 'name' ? NAME_MAX : LORE_MAX })}
-      placeholder={field === 'lore' ? 'a line of your own about them' : undefined} />;
+      {...(field === 'height' ? { type: 'number', min: t?.minCm, max: t?.maxCm, step: 1 } : { maxLength: field === 'epithet' ? P.epithets.titleChars : field === 'name' ? NAME_MAX : SHOWN[field] ? SHOWN_MAX : LORE_MAX })}
+      placeholder={field === 'lore' ? 'a line of your own about them' : SHOWN[field] ? traitOf(m, SHOWN[field]!) : undefined} />;
   }
   return (
     <span className="mc-ed open" data-testid={`editing-${field}`}>
@@ -86,11 +99,20 @@ export function SizeChips({ m, send }: { m: Merc; send?: Send }) {
 /** The archetype line and the lore line under the bio, each with its pencil (the bio itself is never rewritten, D-1216). */
 export function WhoLines({ m, send }: { m: Merc; send: Send }) {
   const arch = (m.archetypes ?? []).map(cap).join(', ');
+  const bg = m.traits.find(t => t.kind === 'background'), st = m.traits.find(t => t.kind === 'style');
   return <>
     {m.traits.some(t => t.kind === 'avatar') && <p className="mc-line" data-testid="merc-title"><span aria-hidden="true">👑</span> <Edit m={m} field="title" send={send} what="title">
       <span {...tip(['Title', 'your avatar: what the company calls you'])}>Title: {m.title || 'none'}</span></Edit></p>}
     <p className="mc-line" data-testid="merc-archetype"><span aria-hidden="true">🎭</span> <Edit m={m} field="archetype" send={send} what="archetype">
       <span {...tip(['Archetype', 'steers how the next redraw dresses and poses them'])}>Archetype: {arch || 'none'}</span></Edit></p>
+    {/* D-1103 point 1002: the body type, the background and what it is shown as, the style's shown-as: each with its pencil */}
+    {m.traits.some(t => t.kind === 'build') && <p className="mc-line" data-testid="merc-body"><span aria-hidden="true">🧍</span> <Edit m={m} field="body" send={send} what="body type">
+      <span {...tip(['Body type', 'how they are drawn: the next redraw draws it; no effect on skills'])}>Body type: {traitOf(m, 'build')}</span></Edit></p>}
+    {bg && <p className="mc-line" data-testid="merc-background"><span aria-hidden="true">🧳</span> <Edit m={m} field="background" send={send} what="background">
+      <span {...tip(['Background', 'skewed their skills when recruited; changing it re-deals nothing'])}>Background: {bg.name}</span></Edit>
+      {' '}<Edit m={m} field="backgroundShown" send={send} what="what the background is shown as"><span className="note">shown as {bg.skin ?? bg.name}</span></Edit></p>}
+    {st && <p className="mc-line" data-testid="merc-style"><span aria-hidden="true">⚔️</span> Style: {st.name}
+      {' '}<Edit m={m} field="styleShown" send={send} what="what the style is shown as"><span className="note">shown as {st.skin ?? st.name}</span></Edit></p>}
     <p className="mc-line" data-testid="merc-lore"><span aria-hidden="true">📜</span> <Edit m={m} field="lore" send={send} what="lore">
       {m.lore ? <span className="mc-lore">Lore: {m.lore}</span> : <span className="note">Add your own lore</span>}</Edit></p>
   </>;
