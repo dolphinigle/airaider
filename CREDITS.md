@@ -9,6 +9,8 @@ Music by Aussens@iter from ccMixter, Jason Shaw from Audionautix, Shane Ivers fr
 
 The E-0452 quest listening demo uses Juhani Junkala (SubspaceAudio), *Adaptive Game Music Demo*. The browser audition excerpts and encodes the exploration and battle recordings and schedules the changes in level. [Composer’s release](https://opengameart.org/content/interactive-jrpg-music-in-fmod-studio) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
+The E-0453 listening demo uses *Enter the Tomb* by Imperial Dawn Audio, from the *Lurking Layers* pack. Airaider grouped and encoded the original stems and mixed the combat layers over the continuing exploration melody. [Composer’s release](https://imperial-dawn-audio.itch.io/lurking-layers) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+
 ## Character names (D-1186; E-0418, `experiments/E-0418-character-names-engine-given-survey-and-proposal/names-spec.md` section 6)
 
 - Name data from Wikidata (CC0; no attribution required, credited anyway) and Wiktionary (CC BY-SA 4.0; only the lists of page
