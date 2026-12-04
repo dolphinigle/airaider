@@ -8,7 +8,7 @@ The build handover for v5's regenerate button (D-1215) and the spec the real gam
 
 - **v5:** a unit's image can be regenerated in the game: splash, faces and sprites together, then its particles (D-1103 point 792). Art already in the game stays until a unit is regenerated (FT-063); a unit never regenerated keeps today's shared sheet by race, gender and top skill (`artKey`).
 - **v5 also builds** the edits that feed it (point 792): the player can change a unit's name, height, archetype and lore. The deal at recruit (section 2) and the trait change (D-1212) come with it.
-- **The real game:** the same instructions make the offline merc images ahead of time (Batch API, D-0581; Haiku reads, D-1208) and finish the enemy images, first the bosses that have none (section 8).
+- **Offline mercs (D-1235):** the primary personality archetype selects a shared look for the merc’s race, gender and highest-star skill. There are five looks for each work skill and seven for each battle skill. Each has a splash, four expressions and 14 sprite poses. E-0450 derives the catalog from E-0354. Codex draws new art on the subscription and uses Luna for visual checks (D-1231).
 
 ## 2. What a merc stores, and when it is filled
 
