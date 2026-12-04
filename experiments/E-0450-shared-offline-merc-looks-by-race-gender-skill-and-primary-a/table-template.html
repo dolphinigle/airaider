@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Airaider merc looks</title>
+<style>
+  :root { color-scheme: light; --paper: #f7f3e8; --panel: #fffdf5; --ink: #241d1a; --muted: #5f5148; --rule: #cbba9e; --accent: #813424; font: 16px/1.5 system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); }
+  main { max-width: 112rem; margin: auto; padding: clamp(1rem, 3vw, 3rem); }
+  h1, h2, h3 { margin: 0; font-family: Georgia, serif; line-height: 1.15; }
+  h1 { font-size: clamp(2.35rem, 5vw, 4.5rem); }
+  h2 { font-size: 1.65rem; }
+  h3 { font-size: 1.1rem; }
+  a { color: var(--accent); }
+  p { margin: .5rem 0; }
+  .muted, small { color: var(--muted); }
+  .filters { display: flex; flex-wrap: wrap; align-items: end; gap: 1rem; margin: 1.5rem 0 1rem; }
+  label { display: grid; gap: .2rem; font-weight: 650; }
+  select, input { font: inherit; background: var(--panel); color: var(--ink); padding: .6rem; border: 1px solid var(--rule); border-radius: .2rem; }
+  select:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid #a14d37; outline-offset: 2px; }
+  .summary { display: flex; flex-wrap: wrap; gap: 1rem; align-items: baseline; justify-content: space-between; margin: .5rem 0; }
+  .table-wrap { overflow-x: auto; border: 1px solid var(--rule); }
+  table { border-collapse: collapse; min-width: 66rem; width: 100%; background: var(--panel); }
+  th, td { text-align: left; vertical-align: top; padding: .85rem; border-bottom: 1px solid var(--rule); }
+  tbody tr:nth-child(even) { background: #f3ecdf; }
+  thead { background: #423029; color: #fffdf5; }
+  .look { width: 18%; } .body { width: 18%; } .outfit { width: 26%; } .kit { width: 20%; } .casts { width: 18%; }
+  .color { display: inline-block; width: .75rem; height: .75rem; border: 1px solid #382f2c; border-radius: .12rem; margin-right: .22rem; }
+  summary { cursor: pointer; color: var(--accent); }
+  .detail { margin-top: 1.25rem; }
+  .detail p { max-width: 75rem; }
+  .sources { margin-top: 2rem; }
+  .source-label { display: block; margin-top: .3rem; font-weight: 650; }
+  .archetypes { margin: .35rem 0 0; padding-left: 1rem; max-height: 17rem; overflow: auto; }
+</style>
+<main>
+  <h1>Merc looks</h1>
+  <p id="total" class="muted"></p>
+  <div class="filters">
+    <label>Race <select id="race"></select></label>
+    <label>Gender <select id="gender"><option value="man">Man</option><option value="woman">Woman</option></select></label>
+    <label>Top skill <select id="skill"></select></label>
+    <label>Primary archetype <input id="archetype" list="archetypes" type="search" autocomplete="off" placeholder="All archetypes"><datalist id="archetypes"></datalist></label>
+  </div>
+  <div class="summary"><h2 id="heading"></h2><span class="muted" id="status" aria-live="polite"></span></div>
+  <div class="table-wrap" tabindex="0" aria-label="Merc look table">
+    <table>
+      <thead><tr><th class="look" scope="col">Look</th><th class="body" scope="col">Appearance and build</th><th class="outfit" scope="col">Outfit and palette</th><th class="kit" scope="col">Kit and pose</th><th class="casts" scope="col">Primary archetypes</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <details class="detail">
+    <summary>Race and gender quota audit</summary>
+    <div id="quota"></div>
+  </details>
+  <details class="detail">
+    <summary>How the archetype selects a look</summary>
+    <p>The v5 catalog supplies the canonical primaries. The original archetype family, personality, character twist and expression inform the match. Exact archetype names and established aliases take precedence. Other primaries rank the looks by related temperament, traits in common and contradictory traits. A look with no natural first pick receives a close representative from another look’s roster.</p>
+    <p>Look entries labeled “Legacy identity” retain their source kit, appearance, outfit and pose. Counts of complete stock refer to the 19 exported image files found locally for each identity. New concepts specify a look and action for art direction.</p>
+  </details>
+  <p class="sources muted">Sources: E-0354’s <a id="legacy" href="#">source table and pose specs</a> and <a href="https://claude.ai/artifact/G4WCwqbr6bKfcifjbQmb3B">first sample gallery</a>, <a href="https://claude.ai/artifact/YJNtDe6jDYoex5T3Gjy9rP">later sample gallery</a>, and E-0208’s <a href="https://claude.ai/artifact/Xu2KaR1HK1KxgUnsjvCwEs">first table review</a> and <a href="https://claude.ai/artifact/5QZxedoXwV5zCT3rWi5xei">Unit Art Roster</a>.</p>
+</main>
+<script>
+const { looks, mapping, audit } = /* TABLE DATA */;
+const byId = id => document.getElementById(id);
+const element = (tag, content, css) => {
+  const el = document.createElement(tag);
+  if (content) el.textContent = content;
+  if (css) el.className = css;
+  return el;
+};
+const number = n => n.toLocaleString('en-US');
+const race = byId('race');
+const gender = byId('gender');
+const skill = byId('skill');
+const search = byId('archetype');
+const readState = () => {
+  const params = new URLSearchParams(location.hash.slice(1));
+  if ([...race.options].some(o => o.value === params.get('race'))) race.value = params.get('race');
+  if ([...gender.options].some(o => o.value === params.get('gender'))) gender.value = params.get('gender');
+  if ([...skill.options].some(o => o.value === params.get('skill'))) skill.value = params.get('skill');
+  search.value = params.get('archetype') ?? '';
+};
+const writeState = () => {
+  const params = new URLSearchParams({ race: race.value, gender: gender.value, skill: skill.value });
+  if (search.value.trim()) params.set('archetype', search.value.trim());
+  history.replaceState(null, '', '#' + params.toString());
+};
+Object.entries(audit.buckets).filter(([, value]) => value.gender === 'man').forEach(([key, value]) => {
+  race.add(new Option(value.race, key.slice(0, -4)));
+});
+const defaults = Object.entries(mapping[Object.keys(mapping)[0]]);
+const makeOption = ([key, aliases]) => new Option(looks[Object.values(aliases)[0]].skill, key);
+const battle = element('optgroup');
+battle.label = 'Battle';
+battle.append(...defaults.slice(0, 4).map(makeOption));
+const work = element('optgroup');
+work.label = 'Work';
+work.append(...defaults.slice(4).map(makeOption));
+skill.append(battle, work);
+skill.value = 'cooking';
+byId('total').textContent = `${number(audit.looks)} shared looks · ${number(audit.mappings)} eligible primary keys · ${number(audit.reused)} legacy identities · ${number(audit.drafts)} new concepts`;
+
+function drawQuota(bucket) {
+  const quota = byId('quota');
+  quota.replaceChildren();
+  const counts = record => Object.entries(record).map(([key, n]) => `${key} ${n}`).join(' · ');
+  quota.append(element('p', `${number(bucket.keys)} mapped keys. ${bucket.looks} looks, ${bucket.completeStock} with complete stock exports.`));
+  quota.append(element('p', `Body types — ${counts(bucket.bodyQuota)}`));
+  quota.append(element('p', `Clothing families — ${counts(bucket.clothingQuota)}`));
+  if (JSON.stringify(bucket.bodyTarget) !== JSON.stringify(bucket.bodyQuota)) quota.append(element('p', `Nominal body targets — ${counts(bucket.bodyTarget)}`));
+  if (JSON.stringify(bucket.clothingTarget) !== JSON.stringify(bucket.clothingQuota)) quota.append(element('p', `Nominal clothing targets — ${counts(bucket.clothingTarget)}`));
+  if (bucket.largeGoal) quota.append(element('p', `D-0838 large shares — ${bucket.largeGoal.hunk} hunk · ${bucket.largeGoal.heavy} bara, musclegut and bear combined. All other men use none.`));
+  if (Object.keys(bucket.heritageQuota).length) quota.append(element('p', `Heritage — ${counts(bucket.heritageQuota)}. Own dress ${bucket.ownDress}/${bucket.looks}.`));
+  if (bucket.bodyHair) quota.append(element('p', `Northern men's body hair — ${counts(bucket.bodyHair)}`));
+  if (bucket.excludedStock.length) quota.append(element('p', `Older ears-only male catkin identities omitted — ${bucket.excludedStock.join(', ')}.`));
+}
+
+function draw() {
+  const table = race.value + '-' + gender.value;
+  const bucket = audit.buckets[table];
+  const aliases = mapping[table][skill.value];
+  const names = Object.keys(aliases).sort((a,b) => a.localeCompare(b));
+  byId('archetypes').replaceChildren(...names.map(name => element('option', name)));
+  const query = search.value.trim().toLowerCase();
+  const matched = names.includes(query) ? [query] : names.filter(name => name.includes(query));
+  const allIds = [...new Set(Object.values(aliases))].sort((a,b) => looks[a].slot - looks[b].slot);
+  const ids = query ? allIds.filter(id => matched.some(name => aliases[name] === id)) : allIds;
+  const title = skill.options[skill.selectedIndex].text;
+  byId('heading').textContent = `${bucket.race} · ${gender.options[gender.selectedIndex].text} · ${title}`;
+  byId('status').textContent = query
+    ? `${matched.length} matching archetype${matched.length === 1 ? '' : 's'} · ${ids.length} of ${allIds.length} looks`
+    : `${ids.length} looks · ${names.length} eligible archetypes`;
+  byId('rows').replaceChildren(...ids.map(id => {
+    const look = looks[id];
+    const row = element('tr');
+    const name = element('th');
+    name.scope = 'row';
+    name.append(element('h3', look.name), element('small', id), element('span', look.legacyKey ? 'Legacy identity' : 'New concept', 'source-label'));
+    if (look.legacyKey) {
+      const link = element('a', look.legacyKey);
+      link.href = '../../v5/public/img/units/' + look.legacyKey + '-splash.webp';
+      name.append(link);
+    }
+    const figure = element('td');
+    figure.append(element('strong', `${look.body} · ${look.heightCm} cm`), element('p', look.bodyDescription),
+      element('p', look.appearance), element('small', look.raceDepiction));
+    if (look.bulge) figure.append(element('p', 'D-0838 bulge: ' + look.bulge, 'muted'));
+    const sources = element('details');
+    sources.append(element('summary','Source references'), element('p', look.legacySource ?? look.appearanceSource));
+    if (look.heightSource) sources.append(element('p', look.heightSource));
+    figure.append(sources);
+    const outfit = element('td');
+    outfit.append(element('strong', look.clothingFamily), element('p', look.clothes));
+    const palette = element('p');
+    if (Array.isArray(look.palette)) for (const item of look.palette) {
+      const span = element('span', '', 'color');
+      span.style.backgroundColor = item.hex;
+      span.title = item.hex;
+      palette.append(span, document.createTextNode(item.name + ' '));
+    } else palette.textContent = look.palette;
+    outfit.append(palette, element('small', look.coverage));
+    const kit = element('td');
+    kit.append(element('p', look.kit), element('p', look.action), element('small', look.face));
+    if (look.sourcePersonality) {
+      const persona = element('details');
+      persona.append(element('summary', look.legacyFamily), element('p', look.sourcePersonality), element('p', look.sourceTwist));
+      kit.append(persona);
+    }
+    const cast = element('td');
+    const details = element('details');
+    if (query) details.open = true;
+    details.append(element('summary', `${look.group} · ${look.archetypeCount} archetypes`));
+    const list = element('ul', '', 'archetypes');
+    for (const persona of names.filter(a => aliases[a] === id)) {
+      const item = element('li');
+      item.append(element(query && matched.includes(persona) ? 'strong' : 'span', persona));
+      list.append(item);
+    }
+    details.append(list);
+    cast.append(details);
+    row.append(name, figure, outfit, kit, cast);
+    return row;
+  }));
+  drawQuota(bucket);
+  byId('legacy').href = '../../experiments/' + LEGACY_DIR + '/table/' + table + '.json';
+  writeState();
+}
+const LEGACY_DIR = 'E-0354-unit-art-table-v4-the-four-human-races-replace-the-human-row';
+race.addEventListener('change', draw);
+gender.addEventListener('change', draw);
+skill.addEventListener('change', draw);
+search.addEventListener('input', draw);
+window.addEventListener('hashchange', () => { readState(); draw(); });
+readState();
+draw();
+</script>
+</html>

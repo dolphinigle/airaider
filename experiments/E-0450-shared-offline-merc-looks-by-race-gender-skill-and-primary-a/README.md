@@ -13,3 +13,15 @@ commit: 8bbea0d37
 ## Setup
 
 Recover the E-0354 art table, group the E-0448 census by primary persona, and check coverage and variety. Fit five looks to each work skill and seven to each battle skill. Match approved legacy art where it genuinely fits. Recover space first (E-0451), then test paired movement, alpha and sheet registration before a full run. Generation uses the Codex subscription, with Luna at medium effort for vision reads.
+
+## Art direction
+
+The designer: “rmb the core concepts, make the characters hot and attractive yea?” and “and the experiment about bulge/boobs etc dont forget”. Use the E-0048 body census, E-0041 pose lessons and the E-0354 race-specific body and clothing quotas. Bust silhouettes follow each adult woman's body family. D-0837 and D-0838 govern men's fitted garments, smooth covered fullness and the splash-only wording. Preserve the protected wolfkin greatsword reference. In the hurt pose, keep the bust and hips covered. Check the actual game-size figures, including faces, fur, clothes and tool silhouettes.
+
+The Claude **Unit Art Roster** is listed in `docs/README.md`. Its original Mercs tab is reproducible locally with `python3 experiments/E-0359-*/roster.py <output.html>` and the URL fragment `#mercs`. Verified the rebuilt page rendered all 18 race/gender tables, with 45 rows apiece. The original remote URL is https://claude.ai/artifact/5QZxedoXwV5zCT3rWi5xei.
+
+## Concept coverage
+
+[Open the searchable design table](table.html). Each row shows the shared look, its assigned primary personalities, clothing family, stature, colors, equipment and pose direction. The 378 race/gender/skill groups use all 2,034 looks and cover all 48,195 eligible primary personas. Of these looks, 773 point to complete sets from the existing 810; 1,261 require fresh artwork, or 2,522 first-attempt subscription draws. The original wolfkin greatsword stays in its slot.
+
+Rebuild with `v5/node_modules/.bin/tsx experiments/E-0450-shared-offline-merc-looks-by-race-gender-skill-and-primary-a/build-table.ts`. The browser table, portable mapping and [audit](audit.json) come from that build. All 18 clothing distributions match their scaled E-0354 quotas. The orc-man table uses the original one-row tolerance for four body counts to retain installed designs. After a cold Luna read found unlikely stock assignments, the matcher uses the original family, temperament, twist and expression. In the orc melee bucket the warmaul warlady now serves the sadist and the shield-maiden the consummate professional.

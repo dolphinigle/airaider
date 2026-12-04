@@ -1,0 +1,1085 @@
+{
+  "sourceRows": 810,
+  "looks": 2034,
+  "mappings": 48195,
+  "reused": 773,
+  "completeStock": 773,
+  "drafts": 1261,
+  "buckets": {
+    "northerner-man": {
+      "race": "Northern human",
+      "gender": "man",
+      "looks": 113,
+      "keys": 2667,
+      "stock": 43,
+      "completeStock": 43,
+      "bodyTarget": {
+        "hunk": 28,
+        "bara": 43,
+        "musclegut": 18,
+        "bear": 15,
+        "lean": 2,
+        "mature": 7,
+        "slender": 0
+      },
+      "bodyQuota": {
+        "hunk": 28,
+        "bara": 43,
+        "musclegut": 18,
+        "bear": 15,
+        "lean": 2,
+        "mature": 7,
+        "slender": 0
+      },
+      "clothingTarget": {
+        "military": 8,
+        "revealing": 28,
+        "skimpy": 13,
+        "non-revealing, body-hugging": 15,
+        "armored": 15,
+        "skintight": 7,
+        "non-revealing, plain": 18,
+        "uniform, plain": 5,
+        "uniform, body-hugging": 2,
+        "costume": 2
+      },
+      "clothingQuota": {
+        "military": 8,
+        "revealing": 28,
+        "skimpy": 13,
+        "non-revealing, body-hugging": 15,
+        "armored": 15,
+        "skintight": 7,
+        "non-revealing, plain": 18,
+        "uniform, plain": 5,
+        "uniform, body-hugging": 2,
+        "costume": 2
+      },
+      "largeGoal": {
+        "hunk": 5,
+        "heavy": 25
+      },
+      "heritageQuota": {
+        "nordic": 58,
+        "slavic": 55
+      },
+      "ownDress": 62,
+      "bodyHair": {
+        "standard": 28,
+        "no": 58,
+        "light": 27
+      },
+      "excludedStock": [],
+      "smallestGroup": 2,
+      "largestGroup": 42,
+      "rebalanced": 0,
+      "weakestRebalanced": null
+    },
+    "northerner-woman": {
+      "race": "Northern human",
+      "gender": "woman",
+      "looks": 113,
+      "keys": 2688,
+      "stock": 43,
+      "completeStock": 43,
+      "bodyTarget": {
+        "curvy": 40,
+        "slender": 23,
+        "voluptuous": 33,
+        "athletic": 15,
+        "thick": 2
+      },
+      "bodyQuota": {
+        "curvy": 40,
+        "slender": 23,
+        "voluptuous": 33,
+        "athletic": 15,
+        "thick": 2
+      },
+      "clothingTarget": {
+        "military": 10,
+        "revealing": 30,
+        "skintight": 20,
+        "skimpy": 13,
+        "uniform, plain": 8,
+        "uniform, body-hugging": 7,
+        "non-revealing, body-hugging": 10,
+        "armored": 13,
+        "non-revealing, plain": 2,
+        "costume": 0
+      },
+      "clothingQuota": {
+        "military": 10,
+        "revealing": 30,
+        "skintight": 20,
+        "skimpy": 13,
+        "uniform, plain": 8,
+        "uniform, body-hugging": 7,
+        "non-revealing, body-hugging": 10,
+        "armored": 13,
+        "non-revealing, plain": 2,
+        "costume": 0
+      },
+      "largeGoal": null,
+      "heritageQuota": {
+        "slavic": 55,
+        "nordic": 58
+      },
+      "ownDress": 62,
+      "excludedStock": [],
+      "smallestGroup": 4,
+      "largestGroup": 45,
+      "rebalanced": 0,
+      "weakestRebalanced": null
+    },
+    "westerner-man": {
+      "race": "Western human",
+      "gender": "man",
+      "looks": 113,
+      "keys": 2667,
+      "stock": 43,
+      "completeStock": 43,
+      "bodyTarget": {
+        "hunk": 35,
+        "bara": 35,
+        "musclegut": 15,
+        "bear": 13,
+        "lean": 5,
+        "mature": 8,
+        "slender": 2
+      },
+      "bodyQuota": {
+        "hunk": 35,
+        "bara": 35,
+        "musclegut": 15,
+        "bear": 13,
+        "lean": 5,
+        "mature": 8,
+        "slender": 2
+      },
+      "clothingTarget": {
+        "military": 10,
+        "revealing": 20,
+        "skimpy": 13,
+        "non-revealing, body-hugging": 18,
+        "armored": 20,
+        "skintight": 13,
+        "non-revealing, plain": 10,
+        "uniform, plain": 5,
+        "uniform, body-hugging": 2,
+        "costume": 2
+      },
+      "clothingQuota": {
+        "military": 10,
+        "revealing": 20,
+        "skimpy": 13,
+        "non-revealing, body-hugging": 18,
+        "armored": 20,
+        "skintight": 13,
+        "non-revealing, plain": 10,
+        "uniform, plain": 5,
+        "uniform, body-hugging": 2,
+        "costume": 2
+      },
+      "largeGoal": {
+        "hunk": 5,
+        "heavy": 21
+      },
+      "heritageQuota": {
+        "european": 78,
+        "roman": 35
+      },
+      "ownDress": 62,
+      "excludedStock": [],
+      "smallestGroup": 1,
+      "largestGroup": 46,
+      "rebalanced": 0,
+      "weakestRebalanced": null
+    },
+    "westerner-woman": {
+      "race": "Western human",
+      "gender": "woman",
+      "looks": 113,
+      "keys": 2688,
+      "stock": 43,
+      "completeStock": 43,
+      "bodyTarget": {
+        "curvy": 43,
+        "slender": 33,
+        "voluptuous": 28,
+        "athletic": 7,
+        "thick": 2
+      },
+      "bodyQuota": {
+        "curvy": 43,
+        "slender": 33,
+        "voluptuous": 28,
+        "athletic": 7,
+        "thick": 2
+      },
+      "clothingTarget": {
+        "military": 8,
+        "revealing": 28,
+        "skintight": 25,
+        "skimpy": 13,
+        "uniform, plain": 10,
+        "uniform, body-hugging": 10,
+        "non-revealing, body-hugging": 7,
+        "armored": 10,
+        "non-revealing, plain": 2,
+        "costume": 0
+      },
+      "clothingQuota": {
+        "military": 8,
+        "revealing": 28,
+        "skintight": 25,
+        "skimpy": 13,
+        "uniform, plain": 10,
+        "uniform, body-hugging": 10,
+        "non-revealing, body-hugging": 7,
+        "armored": 10,
+        "non-revealing, plain": 2,
+        "costume": 0
+      },
+      "largeGoal": null,
+      "heritageQuota": {
+        "european": 75,
+        "roman": 38
+      },
+      "ownDress": 62,
+      "excludedStock": [],
+      "smallestGroup": 1,
+      "largestGroup": 46,
+      "rebalanced": 0,
+      "weakestRebalanced": null
+    },
+    "easterner-man": {
+      "race": "Eastern human",
+      "gender": "man",
+      "looks": 113,
+      "keys": 2667,
+      "stock": 43,
+      "completeStock": 43,
+      "bodyTarget": {
+        "hunk": 48,
+        "bara": 30,
+        "musclegut": 8,
+        "bear": 2,
+        "lean": 13,
+        "mature": 5,
+        "slender": 7
+      },
+      "bodyQuota": {
+        "hunk": 48,
+        "bara": 30,
+        "musclegut": 8,
+        "bear": 2,
+        "lean": 13,
+        "mature": 5,
+        "slender": 7
+      },
+      "clothingTarget": {
+        "military": 7,
+        "revealing": 25,
+        "skimpy": 18,
+        "non-revealing, body-hugging": 18,
+        "armored": 13,
+        "skintight": 10,
+        "non-revealing, plain": 13,
+        "uniform, plain": 5,
+        "uniform, body-hugging": 2,
+        "costume": 2
+      },
+      "clothingQuota": {
+        "military": 7,
+        "revealing": 25,
+        "skimpy": 18,
+        "non-revealing, body-hugging": 18,
+        "armored": 13,
+        "skintight": 10,
+        "non-revealing, plain": 13,
+        "uniform, plain": 5,
+        "uniform, body-hugging": 2,
+        "costume": 2
+      },
+      "largeGoal": {
+        "hunk": 5,
+        "heavy": 13
+      },
+      "heritageQuota": {
+        "japanese": 38,
+        "chinese": 38,
+        "korean": 37
+      },
+      "ownDress": 62,
+      "excludedStock": [],
+      "smallestGroup": 1,
+      "largestGroup": 44,
+      "rebalanced": 0,
+      "weakestRebalanced": null
+    },
+    "easterner-woman": {
+      "race": "Eastern human",
+      "gender": "woman",
+      "looks": 113,
+      "keys": 2688,
+      "stock": 43,
+      "completeStock": 43,
+      "bodyTarget": {
+        "curvy": 40,
+        "slender": 40,
+        "voluptuous": 20,
+        "athletic": 10,
+        "thick": 3
+      },
+      "bodyQuota": {
+        "curvy": 40,
+        "slender": 40,
+        "voluptuous": 20,
+        "athletic": 10,
+        "thick": 3
+      },
+      "clothingTarget": {
+        "military": 8,
+        "revealing": 28,
+        "skintight": 28,
+        "skimpy": 15,
+        "uniform, plain": 10,
+        "uniform, body-hugging": 7,
+        "non-revealing, body-hugging": 10,
+        "armored": 7,
+        "non-revealing, plain": 0,
+        "costume": 0
+      },
+      "clothingQuota": {
+        "military": 8,
+        "revealing": 28,
+        "skintight": 28,
+        "skimpy": 15,
+        "uniform, plain": 10,
+        "uniform, body-hugging": 7,
+        "non-revealing, body-hugging": 10,
+        "armored": 7,
+        "non-revealing, plain": 0,
+        "costume": 0
+      },
+      "largeGoal": null,
+      "heritageQuota": {
+        "japanese": 38,
+        "chinese": 38,
+        "korean": 37
+      },
+      "ownDress": 62,
+      "excludedStock": [],
+      "smallestGroup": 3,
+      "largestGroup": 43,
+      "rebalanced": 0,
+      "weakestRebalanced": null
+    },
+    "southerner-man": {
+      "race": "Southern human",
+      "gender": "man",
+      "looks": 113,
+      "keys": 2667,
+      "stock": 43,
+      "completeStock": 43,
+      "bodyTarget": {
+        "hunk": 40,
+        "bara": 35,
+        "musclegut": 15,
+        "bear": 8,
+        "lean": 8,
+        "mature": 5,
+        "slender": 2
+      },
+      "bodyQuota": {
+        "hunk": 40,
+        "bara": 35,
+        "musclegut": 15,
+        "bear": 8,
+        "lean": 8,
+        "mature": 5,
+        "slender": 2
+      },
+      "clothingTarget": {
+        "military": 5,
+        "revealing": 28,
+        "skimpy": 33,
+        "non-revealing, body-hugging": 13,
+        "armored": 8,
+        "skintight": 7,
+        "non-revealing, plain": 13,
+        "uniform, plain": 2,
+        "uniform, body-hugging": 2,
+        "costume": 2
+      },
+      "clothingQuota": {
+        "military": 5,
+        "revealing": 28,
+        "skimpy": 33,
+        "non-revealing, body-hugging": 13,
+        "armored": 8,
+        "skintight": 7,
+        "non-revealing, plain": 13,
+        "uniform, plain": 2,
+        "uniform, body-hugging": 2,
+        "costume": 2
+      },
+      "largeGoal": {
+        "hunk": 5,
+        "heavy": 19
+      },
+      "heritageQuota": {
+        "beach": 23,
+        "indian": 23,
+        "tribal": 23,
+        "desert": 22,
+        "mediterranean": 22
+      },
+      "ownDress": 62,
+      "excludedStock": [],
+      "smallestGroup": 1,
+      "largestGroup": 41,
+      "rebalanced": 1,
+      "weakestRebalanced": 3
+    },
+    "southerner-woman": {
+      "race": "Southern human",
+      "gender": "woman",
+      "looks": 113,
+      "keys": 2688,
+      "stock": 43,
+      "completeStock": 43,
+      "bodyTarget": {
+        "curvy": 48,
+        "slender": 23,
+        "voluptuous": 25,
+        "athletic": 15,
+        "thick": 2
+      },
+      "bodyQuota": {
+        "curvy": 48,
+        "slender": 23,
+        "voluptuous": 25,
+        "athletic": 15,
+        "thick": 2
+      },
+      "clothingTarget": {
+        "military": 5,
+        "revealing": 35,
+        "skintight": 18,
+        "skimpy": 30,
+        "uniform, plain": 5,
+        "uniform, body-hugging": 5,
+        "non-revealing, body-hugging": 8,
+        "armored": 5,
+        "non-revealing, plain": 2,
+        "costume": 0
+      },
+      "clothingQuota": {
+        "military": 5,
+        "revealing": 35,
+        "skintight": 18,
+        "skimpy": 30,
+        "uniform, plain": 5,
+        "uniform, body-hugging": 5,
+        "non-revealing, body-hugging": 8,
+        "armored": 5,
+        "non-revealing, plain": 2,
+        "costume": 0
+      },
+      "largeGoal": null,
+      "heritageQuota": {
+        "beach": 23,
+        "desert": 23,
+        "tribal": 23,
+        "indian": 22,
+        "mediterranean": 22
+      },
+      "ownDress": 62,
+      "excludedStock": [],
+      "smallestGroup": 2,
+      "largestGroup": 42,
+      "rebalanced": 0,
+      "weakestRebalanced": null
+    },
+    "wolfkin-man": {
+      "race": "Wolfkin",
+      "gender": "man",
+      "looks": 113,
+      "keys": 2667,
+      "stock": 43,
+      "completeStock": 43,
+      "bodyTarget": {
+        "hunk": 35,
+        "bara": 45,
+        "musclegut": 18,
+        "bear": 10,
+        "lean": 0,
+        "mature": 0,
+        "slender": 5
+      },
+      "bodyQuota": {
+        "hunk": 35,
+        "bara": 45,
+        "musclegut": 18,
+        "bear": 10,
+        "lean": 0,
+        "mature": 0,
+        "slender": 5
+      },
+      "clothingTarget": {
+        "military": 5,
+        "revealing": 25,
+        "skimpy": 20,
+        "non-revealing, body-hugging": 18,
+        "armored": 15,
+        "skintight": 13,
+        "non-revealing, plain": 13,
+        "uniform, plain": 2,
+        "uniform, body-hugging": 2,
+        "costume": 0
+      },
+      "clothingQuota": {
+        "military": 5,
+        "revealing": 25,
+        "skimpy": 20,
+        "non-revealing, body-hugging": 18,
+        "armored": 15,
+        "skintight": 13,
+        "non-revealing, plain": 13,
+        "uniform, plain": 2,
+        "uniform, body-hugging": 2,
+        "costume": 0
+      },
+      "largeGoal": {
+        "hunk": 5,
+        "heavy": 24
+      },
+      "heritageQuota": {},
+      "ownDress": 70,
+      "excludedStock": [],
+      "smallestGroup": 1,
+      "largestGroup": 44,
+      "rebalanced": 1,
+      "weakestRebalanced": 40
+    },
+    "wolfkin-woman": {
+      "race": "Wolfkin",
+      "gender": "woman",
+      "looks": 113,
+      "keys": 2688,
+      "stock": 43,
+      "completeStock": 43,
+      "bodyTarget": {
+        "curvy": 43,
+        "slender": 33,
+        "voluptuous": 25,
+        "athletic": 10,
+        "thick": 2
+      },
+      "bodyQuota": {
+        "curvy": 43,
+        "slender": 33,
+        "voluptuous": 25,
+        "athletic": 10,
+        "thick": 2
+      },
+      "clothingTarget": {
+        "military": 8,
+        "revealing": 28,
+        "skintight": 25,
+        "skimpy": 18,
+        "uniform, plain": 10,
+        "uniform, body-hugging": 8,
+        "non-revealing, body-hugging": 7,
+        "armored": 7,
+        "non-revealing, plain": 2,
+        "costume": 0
+      },
+      "clothingQuota": {
+        "military": 8,
+        "revealing": 28,
+        "skintight": 25,
+        "skimpy": 18,
+        "uniform, plain": 10,
+        "uniform, body-hugging": 8,
+        "non-revealing, body-hugging": 7,
+        "armored": 7,
+        "non-revealing, plain": 2,
+        "costume": 0
+      },
+      "largeGoal": null,
+      "heritageQuota": {},
+      "ownDress": 70,
+      "excludedStock": [],
+      "smallestGroup": 5,
+      "largestGroup": 42,
+      "rebalanced": 0,
+      "weakestRebalanced": null
+    },
+    "catkin-man": {
+      "race": "Catfolk",
+      "gender": "man",
+      "looks": 113,
+      "keys": 2667,
+      "stock": 42,
+      "completeStock": 42,
+      "bodyTarget": {
+        "hunk": 43,
+        "bara": 33,
+        "musclegut": 18,
+        "bear": 10,
+        "lean": 7,
+        "mature": 0,
+        "slender": 2
+      },
+      "bodyQuota": {
+        "hunk": 43,
+        "bara": 33,
+        "musclegut": 18,
+        "bear": 10,
+        "lean": 7,
+        "mature": 0,
+        "slender": 2
+      },
+      "clothingTarget": {
+        "military": 5,
+        "revealing": 25,
+        "skimpy": 20,
+        "non-revealing, body-hugging": 18,
+        "armored": 15,
+        "skintight": 13,
+        "non-revealing, plain": 13,
+        "uniform, plain": 2,
+        "uniform, body-hugging": 2,
+        "costume": 0
+      },
+      "clothingQuota": {
+        "military": 5,
+        "revealing": 25,
+        "skimpy": 20,
+        "non-revealing, body-hugging": 18,
+        "armored": 15,
+        "skintight": 13,
+        "non-revealing, plain": 13,
+        "uniform, plain": 2,
+        "uniform, body-hugging": 2,
+        "costume": 0
+      },
+      "largeGoal": {
+        "hunk": 5,
+        "heavy": 20
+      },
+      "heritageQuota": {},
+      "ownDress": 71,
+      "excludedStock": [
+        "two-handed-heavy",
+        "crafting"
+      ],
+      "smallestGroup": 2,
+      "largestGroup": 47,
+      "rebalanced": 0,
+      "weakestRebalanced": null
+    },
+    "catkin-woman": {
+      "race": "Catfolk",
+      "gender": "woman",
+      "looks": 113,
+      "keys": 2688,
+      "stock": 43,
+      "completeStock": 43,
+      "bodyTarget": {
+        "curvy": 40,
+        "slender": 35,
+        "voluptuous": 25,
+        "athletic": 10,
+        "thick": 3
+      },
+      "bodyQuota": {
+        "curvy": 40,
+        "slender": 35,
+        "voluptuous": 25,
+        "athletic": 10,
+        "thick": 3
+      },
+      "clothingTarget": {
+        "military": 5,
+        "revealing": 28,
+        "skintight": 25,
+        "skimpy": 18,
+        "uniform, plain": 13,
+        "uniform, body-hugging": 8,
+        "non-revealing, body-hugging": 7,
+        "armored": 7,
+        "non-revealing, plain": 2,
+        "costume": 0
+      },
+      "clothingQuota": {
+        "military": 5,
+        "revealing": 28,
+        "skintight": 25,
+        "skimpy": 18,
+        "uniform, plain": 13,
+        "uniform, body-hugging": 8,
+        "non-revealing, body-hugging": 7,
+        "armored": 7,
+        "non-revealing, plain": 2,
+        "costume": 0
+      },
+      "largeGoal": null,
+      "heritageQuota": {},
+      "ownDress": 70,
+      "excludedStock": [],
+      "smallestGroup": 3,
+      "largestGroup": 44,
+      "rebalanced": 0,
+      "weakestRebalanced": null
+    },
+    "elf-man": {
+      "race": "Elf",
+      "gender": "man",
+      "looks": 113,
+      "keys": 2667,
+      "stock": 43,
+      "completeStock": 43,
+      "bodyTarget": {
+        "hunk": 53,
+        "bara": 15,
+        "musclegut": 8,
+        "bear": 2,
+        "lean": 10,
+        "mature": 10,
+        "slender": 15
+      },
+      "bodyQuota": {
+        "hunk": 53,
+        "bara": 15,
+        "musclegut": 8,
+        "bear": 2,
+        "lean": 10,
+        "mature": 10,
+        "slender": 15
+      },
+      "clothingTarget": {
+        "military": 5,
+        "revealing": 25,
+        "skimpy": 20,
+        "non-revealing, body-hugging": 18,
+        "armored": 15,
+        "skintight": 13,
+        "non-revealing, plain": 13,
+        "uniform, plain": 2,
+        "uniform, body-hugging": 2,
+        "costume": 0
+      },
+      "clothingQuota": {
+        "military": 5,
+        "revealing": 25,
+        "skimpy": 20,
+        "non-revealing, body-hugging": 18,
+        "armored": 15,
+        "skintight": 13,
+        "non-revealing, plain": 13,
+        "uniform, plain": 2,
+        "uniform, body-hugging": 2,
+        "costume": 0
+      },
+      "largeGoal": {
+        "hunk": 5,
+        "heavy": 8
+      },
+      "heritageQuota": {},
+      "ownDress": 70,
+      "excludedStock": [],
+      "smallestGroup": 1,
+      "largestGroup": 43,
+      "rebalanced": 0,
+      "weakestRebalanced": null
+    },
+    "elf-woman": {
+      "race": "Elf",
+      "gender": "woman",
+      "looks": 113,
+      "keys": 2688,
+      "stock": 43,
+      "completeStock": 43,
+      "bodyTarget": {
+        "curvy": 40,
+        "slender": 43,
+        "voluptuous": 20,
+        "athletic": 10,
+        "thick": 0
+      },
+      "bodyQuota": {
+        "curvy": 40,
+        "slender": 43,
+        "voluptuous": 20,
+        "athletic": 10,
+        "thick": 0
+      },
+      "clothingTarget": {
+        "military": 5,
+        "revealing": 25,
+        "skintight": 25,
+        "skimpy": 18,
+        "uniform, plain": 13,
+        "uniform, body-hugging": 8,
+        "non-revealing, body-hugging": 8,
+        "armored": 7,
+        "non-revealing, plain": 2,
+        "costume": 2
+      },
+      "clothingQuota": {
+        "military": 5,
+        "revealing": 25,
+        "skintight": 25,
+        "skimpy": 18,
+        "uniform, plain": 13,
+        "uniform, body-hugging": 8,
+        "non-revealing, body-hugging": 8,
+        "armored": 7,
+        "non-revealing, plain": 2,
+        "costume": 2
+      },
+      "largeGoal": null,
+      "heritageQuota": {},
+      "ownDress": 70,
+      "excludedStock": [],
+      "smallestGroup": 2,
+      "largestGroup": 40,
+      "rebalanced": 0,
+      "weakestRebalanced": null
+    },
+    "dragonkin-man": {
+      "race": "Dragonkin",
+      "gender": "man",
+      "looks": 113,
+      "keys": 2667,
+      "stock": 43,
+      "completeStock": 43,
+      "bodyTarget": {
+        "hunk": 43,
+        "bara": 40,
+        "musclegut": 18,
+        "bear": 10,
+        "lean": 2,
+        "mature": 0,
+        "slender": 0
+      },
+      "bodyQuota": {
+        "hunk": 43,
+        "bara": 40,
+        "musclegut": 18,
+        "bear": 10,
+        "lean": 2,
+        "mature": 0,
+        "slender": 0
+      },
+      "clothingTarget": {
+        "military": 5,
+        "revealing": 25,
+        "skimpy": 20,
+        "non-revealing, body-hugging": 18,
+        "armored": 15,
+        "skintight": 13,
+        "non-revealing, plain": 13,
+        "uniform, plain": 2,
+        "uniform, body-hugging": 2,
+        "costume": 0
+      },
+      "clothingQuota": {
+        "military": 5,
+        "revealing": 25,
+        "skimpy": 20,
+        "non-revealing, body-hugging": 18,
+        "armored": 15,
+        "skintight": 13,
+        "non-revealing, plain": 13,
+        "uniform, plain": 2,
+        "uniform, body-hugging": 2,
+        "costume": 0
+      },
+      "largeGoal": {
+        "hunk": 5,
+        "heavy": 23
+      },
+      "heritageQuota": {},
+      "ownDress": 70,
+      "excludedStock": [],
+      "smallestGroup": 4,
+      "largestGroup": 42,
+      "rebalanced": 0,
+      "weakestRebalanced": null
+    },
+    "dragonkin-woman": {
+      "race": "Dragonkin",
+      "gender": "woman",
+      "looks": 113,
+      "keys": 2688,
+      "stock": 43,
+      "completeStock": 43,
+      "bodyTarget": {
+        "curvy": 43,
+        "slender": 25,
+        "voluptuous": 35,
+        "athletic": 10,
+        "thick": 0
+      },
+      "bodyQuota": {
+        "curvy": 43,
+        "slender": 25,
+        "voluptuous": 35,
+        "athletic": 10,
+        "thick": 0
+      },
+      "clothingTarget": {
+        "military": 5,
+        "revealing": 28,
+        "skintight": 25,
+        "skimpy": 18,
+        "uniform, plain": 13,
+        "uniform, body-hugging": 8,
+        "non-revealing, body-hugging": 7,
+        "armored": 7,
+        "non-revealing, plain": 2,
+        "costume": 0
+      },
+      "clothingQuota": {
+        "military": 5,
+        "revealing": 28,
+        "skintight": 25,
+        "skimpy": 18,
+        "uniform, plain": 13,
+        "uniform, body-hugging": 8,
+        "non-revealing, body-hugging": 7,
+        "armored": 7,
+        "non-revealing, plain": 2,
+        "costume": 0
+      },
+      "largeGoal": null,
+      "heritageQuota": {},
+      "ownDress": 70,
+      "excludedStock": [],
+      "smallestGroup": 1,
+      "largestGroup": 44,
+      "rebalanced": 1,
+      "weakestRebalanced": 8
+    },
+    "orc-man": {
+      "race": "Orc",
+      "gender": "man",
+      "looks": 113,
+      "keys": 2667,
+      "stock": 43,
+      "completeStock": 43,
+      "bodyTarget": {
+        "hunk": 35,
+        "bara": 40,
+        "musclegut": 20,
+        "bear": 10,
+        "lean": 0,
+        "mature": 8,
+        "slender": 0
+      },
+      "bodyQuota": {
+        "hunk": 34,
+        "bara": 39,
+        "musclegut": 20,
+        "bear": 10,
+        "lean": 1,
+        "mature": 8,
+        "slender": 1
+      },
+      "clothingTarget": {
+        "military": 5,
+        "revealing": 25,
+        "skimpy": 20,
+        "non-revealing, body-hugging": 18,
+        "armored": 15,
+        "skintight": 13,
+        "non-revealing, plain": 13,
+        "uniform, plain": 2,
+        "uniform, body-hugging": 2,
+        "costume": 0
+      },
+      "clothingQuota": {
+        "military": 5,
+        "revealing": 25,
+        "skimpy": 20,
+        "non-revealing, body-hugging": 18,
+        "armored": 15,
+        "skintight": 13,
+        "non-revealing, plain": 13,
+        "uniform, plain": 2,
+        "uniform, body-hugging": 2,
+        "costume": 0
+      },
+      "largeGoal": {
+        "hunk": 5,
+        "heavy": 23
+      },
+      "heritageQuota": {},
+      "ownDress": 70,
+      "excludedStock": [],
+      "smallestGroup": 1,
+      "largestGroup": 41,
+      "rebalanced": 1,
+      "weakestRebalanced": 3
+    },
+    "orc-woman": {
+      "race": "Orc",
+      "gender": "woman",
+      "looks": 113,
+      "keys": 2688,
+      "stock": 43,
+      "completeStock": 43,
+      "bodyTarget": {
+        "curvy": 43,
+        "slender": 25,
+        "voluptuous": 25,
+        "athletic": 13,
+        "thick": 7
+      },
+      "bodyQuota": {
+        "curvy": 43,
+        "slender": 25,
+        "voluptuous": 25,
+        "athletic": 13,
+        "thick": 7
+      },
+      "clothingTarget": {
+        "military": 5,
+        "revealing": 28,
+        "skintight": 25,
+        "skimpy": 18,
+        "uniform, plain": 13,
+        "uniform, body-hugging": 8,
+        "non-revealing, body-hugging": 7,
+        "armored": 7,
+        "non-revealing, plain": 2,
+        "costume": 0
+      },
+      "clothingQuota": {
+        "military": 5,
+        "revealing": 28,
+        "skintight": 25,
+        "skimpy": 18,
+        "uniform, plain": 13,
+        "uniform, body-hugging": 8,
+        "non-revealing, body-hugging": 7,
+        "armored": 7,
+        "non-revealing, plain": 2,
+        "costume": 0
+      },
+      "largeGoal": null,
+      "heritageQuota": {},
+      "ownDress": 70,
+      "excludedStock": [],
+      "smallestGroup": 7,
+      "largestGroup": 44,
+      "rebalanced": 0,
+      "weakestRebalanced": null
+    }
+  }
+}
