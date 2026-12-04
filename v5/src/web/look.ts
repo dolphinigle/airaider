@@ -175,14 +175,14 @@ export const BATTLE_CM = 192; // the stage's sprite height (--sh) is a unit this
 export const sheetCm = (m: ArtUnit | undefined): number => {
   if (m?.artSet) return m.artSet.drawnCm;
   const shared = installedLook(m);
-  if (shared) return shared.cm;
+  if (shared) return shared.drawnCm ?? shared.cm;
   const k = shownKey(m);
   if (k && V3[k]) return V3[k]!.cm;
   const [race, gender] = (m && artKey(m)?.split('/')[0]?.split('-')) ?? [];
   return HEIGHTS[race ?? '']?.[gender === 'woman' ? 1 : 0] ?? BATTLE_CM;
 };
 /** The height a unit is shown at: its own (D-1211; an edit rescales at once, no redraw), else the height its art is drawn at. */
-export const shownCm = (m: ArtUnit | undefined): number => m?.heightCm ?? sheetCm(m);
+export const shownCm = (m: ArtUnit | undefined): number => m?.heightCm ?? installedLook(m)?.cm ?? sheetCm(m);
 /** A skill's transparent icon (public/img/skills, E-0212; spaces as hyphens); the SkillIcon component falls back to the emoji. */
 export const skillImg = (skill: string): string => `img/skills/${skill.toLowerCase().replace(/ /g, '-')}.png`;
 /** A relic Type's transparent icon (public/img/relics, E-0214, D-0589); no Type or an unknown one: the plain relic. TypeIcon falls back to the emoji. */

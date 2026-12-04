@@ -151,8 +151,14 @@ def run_look(key, workers):
                     return hold(key, work, name, code, reason, halt=True)
                 if PROVIDER_LIMIT.search(output):
                     return hold(key, work, name, code, 'provider usage limit', halt=True)
-                if name == 'cut' and (work / 'report.json').is_file():
-                    return hold(key, work, name, code, 'native art checks rejected the source')
+                if name in ('cut', 'height-and-fx') and (work / 'report.json').is_file():
+                    report = read(work / 'report.json')
+                    if report.get('checks', {}).get('flags'):
+                        return hold(key, work, name, code, 'art checks rejected the cut')
+                if name == 'cut' and code in (1, 2, 4) and any(message in output for message in (
+                        'interior separators', 'Separators outside expected slots', 'needs transparent',
+                        'the idle cell is empty', 'cells found,')):
+                    return hold(key, work, name, code, 'native art layout needs review')
                 if name == 'review' and (work / 'review.json').is_file():
                     return hold(key, work, name, code, 'visual review rejected the cut')
                 return hold(key, work, name, code, 'required production step failed', halt=True)

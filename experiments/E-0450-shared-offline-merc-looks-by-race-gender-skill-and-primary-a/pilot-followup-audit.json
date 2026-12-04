@@ -1,0 +1,104 @@
+{
+  "dragonkin-man/leadership-3": {
+    "sourceSha256": {
+      "splash": "b707b53566f46440b07e7ed3a437fed88d172bc951242f96616ae587ead607ed",
+      "sheet": "71a9cd27ea49d43e3bf9b581b869cece415b3027e277d816f010a47e23d9ebf8"
+    },
+    "native": {
+      "ok": true,
+      "frames_pass": 14,
+      "scale": 1.3986,
+      "standing_vs_idle_pct": {
+        "idle-b": 101.0,
+        "leisure": 99.0,
+        "serious": 101.9,
+        "celebrate": 100.3,
+        "work": 101.6,
+        "work-b": 102.6,
+        "walk": 109.6,
+        "walk-b": 109.9
+      },
+      "flags": []
+    },
+    "calibrated": {
+      "ok": false,
+      "frames_pass": 14,
+      "scale": 1.3986,
+      "standing_vs_idle_pct": {
+        "idle-b": 101.0,
+        "leisure": 99.0,
+        "serious": 101.9,
+        "celebrate": 100.3,
+        "work": 101.6,
+        "work-b": 102.6,
+        "walk": 109.6,
+        "walk-b": 109.9
+      },
+      "flags": [
+        "Image check (sheet): not standing frames equal: The standing frames in the strip are not all the same height."
+      ]
+    },
+    "gameSizeReview": {
+      "identity": true,
+      "silhouette": true,
+      "ink": true,
+      "clean": true,
+      "idle": false,
+      "walk": true,
+      "work": true,
+      "rest": true,
+      "attack": true,
+      "faces": true,
+      "kit": false,
+      "outfit": false,
+      "notes": "Idle pair is too similar; baton is not clear in active frames; front vest and breeches do not match the requested outfit.",
+      "ok": false,
+      "visual_ok": false
+    },
+    "installed": false
+  },
+  "orc-woman/mining-3": {
+    "sourceSha256": {
+      "splash": "59f3c29adeee0a41d1574a59f7b9745e0817cad06c384a18d76e7e54b6abfe60",
+      "sheet": "ecd9cc103e6e5e4ed69e684dde922f4ed1aee89ee2ad7e8026a411484db07620"
+    },
+    "native": {
+      "ok": false,
+      "frames_pass": 13,
+      "scale": 1.2341,
+      "standing_vs_idle_pct": {
+        "idle-b": 101.5,
+        "leisure": 100.9,
+        "serious": 100.9,
+        "celebrate": 102.7,
+        "work": 98.5,
+        "work-b": 101.5,
+        "walk": 101.8,
+        "walk-b": 104.2
+      },
+      "flags": [
+        "Some frames touch their edge: walk",
+        "A cyan line runs along an outer edge of the sheet: bottom 14.9%"
+      ]
+    },
+    "calibrated": null,
+    "gameSizeReview": {
+      "identity": true,
+      "silhouette": true,
+      "ink": true,
+      "clean": true,
+      "idle": false,
+      "walk": true,
+      "work": true,
+      "rest": true,
+      "attack": true,
+      "faces": true,
+      "kit": true,
+      "outfit": true,
+      "notes": "Idle A/B silhouettes appear nearly identical.",
+      "ok": false,
+      "visual_ok": false
+    },
+    "installed": false
+  }
+}

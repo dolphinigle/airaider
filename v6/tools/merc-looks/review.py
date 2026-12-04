@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import re
 import sys
 
 from PIL import Image, ImageDraw
@@ -30,22 +31,27 @@ def portraits(directory):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('directory', type=Path)
+    parser.add_argument('--diagnostic', action='store_true', help='Review flagged exports without approving installation')
     args = parser.parse_args()
     d = args.directory
-    if not json.loads((d / 'report.json').read_text())['checks']['ok']:
+    cuts_ok = json.loads((d / 'report.json').read_text())['checks']['ok']
+    if not cuts_ok and not args.diagnostic:
         parser.error('Run the native cutter and fix any issues before visual review.')
     spec = json.loads((d / 'spec.json').read_text())
-    fields = ('identity', 'silhouette', 'ink', 'clean', 'idle', 'walk', 'work', 'rest', 'attack', 'faces', 'outfit')
+    fields = ('identity', 'silhouette', 'ink', 'clean', 'idle', 'walk', 'work', 'rest', 'attack', 'faces', 'kit', 'outfit')
+    main_kit = re.split(r' (?:and|with) ', spec['gear'].split('. Finish the carried tools', 1)[0], maxsplit=1)[0]
     prompt = f"""Review {spec['name']}, an adult {spec['race']} {spec['gender']}.
-Expected body: {spec['body']}. Outfit: {spec['clothes']}. Gear: {spec['gear']}.
-Image 1 is the game-size sprite strip, in order idle A/B, walk A/B, work A/B,
+Expected body: {spec['body']}. Outfit: {spec['clothes']}. Main kit: {main_kit}.
+Image 1 is the exact game-size sprite strip, in order idle A/B, walk A/B, work A/B,
 rest A/B, wind-up/attack, hurt, victory, serious, leisure. Image 2 has the splash and four faces.
-Answer with JSON only, each field true or false, plus one short string notes:
-identity (same face, hairstyle, skin/fur and gear), silhouette (expected build and role clear),
-ink (strong dark traced outline), clean (no leftover separator, second figure or edge clip),
-idle, walk, work, rest and attack (each pair shows distinct readable motion with consistent identity),
-faces (four distinct full heads matching the splash), outfit (whole opaque layers outside hurt,
-coherent design and SFW coverage throughout). Mark an uncertain field false and explain in notes."""
+Return JSON only, each field true or false, plus one short notes string naming any visible defect:
+identity (same face, hair and skin/fur), silhouette (build and role read), ink (dark traced outline),
+clean (no visible guide residue, second figure or clipped art), idle (clearly different grounded
+arm and torso silhouettes), walk, work, rest and attack (each pair shows distinct readable motion),
+faces (four distinct full heads matching the splash), kit (main tool reads in the active frames;
+small attachments, finish and secondary supplies may be indistinct at game size),
+outfit (coherent opaque outfit, intact outside hurt; tears may expose midriff, but bust on women and
+hips/groin stay safely covered in every frame)."""
     meta = {}
     out = d / 'review.json'
     out.unlink(missing_ok=True)
@@ -53,9 +59,10 @@ coherent design and SFW coverage throughout). Mark an uncertain field false and 
                        'Inspect actual game art. Return only the requested JSON.', meta=meta)
     (d / 'review-answer.txt').write_text(result + '\n')
     review = json.loads(result.strip().removeprefix('```json').removesuffix('```').strip())
-    ok = all(review.get(field) is True for field in fields)
+    visual_ok = all(review.get(field) is True for field in fields)
+    ok = visual_ok and cuts_ok and not args.diagnostic
     hashes = {image.name: hashlib.sha256(image.read_bytes()).hexdigest() for image in sorted(d.glob('u-*.webp'))}
-    out.write_text(json.dumps({**review, 'ok': ok, 'model': MODEL, 'sha256': hashes, 'call': meta}, indent=2) + '\n')
+    out.write_text(json.dumps({**review, 'ok': ok, 'visual_ok': visual_ok, 'model': MODEL, 'sha256': hashes, 'call': meta}, indent=2) + '\n')
     return 0 if ok else 1
 
 

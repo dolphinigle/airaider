@@ -5,13 +5,21 @@ import { fileURLToPath } from 'node:url';
 import type { ArtSpec } from '../../../v5/src/unitart/build';
 import { SHEET_TEMPLATE, sheetPrompt, splashPrompt } from '../../../v5/src/unitart/prompts';
 
+export const kitDescription = (gear: string): string => gear.split(/\. Finish the carried tools/u, 1)[0]!;
+export const primaryKit = (gear: string): string => kitDescription(gear).split(/ (?:and|with) /u, 1)[0]!.replace(/^(?:a|an|the) /u, '');
+
 export function offlinePrompts(spec: ArtSpec): { splash: string; sheet: string } {
   return {
     splash: splashPrompt(spec),
-    sheet: sheetPrompt(spec)
-      .replace('rough layout guide', 'exact layout guide')
+    sheet: sheetPrompt({ ...spec, gear: kitDescription(spec.gear) })
+      .replace('a rough layout guide', 'an exact layout guide')
       .replace('the same stance breathing in: the chest heaved up, the shoulders raised, the hair, clothes and gear shifted with the breath, a clearly visible change from idle A, like a classic tactics-RPG battle sprite',
-        'same foot placement, chest lifted high, shoulders pulled back, with a visible change in arm and gear silhouette from idle A'),
+        'a ready stance on the same planted feet: straighten the chest, lift and bend the near forearm toward the shoulder, and angle the familiar gear up within the cell')
+      .replace('the weapon carried as in idle', 'carrying the same kit low')
+      .replace('the weapon carried the same way', 'keeping the same low carry')
+      .replace(' The walk alternates step, passing, step, passing, so its two frames have clearly different leg outlines.', '')
+      .replace('The wind-up and the attack show at most a short burst just leaving the hand or weapon, well inside the cell, like the wide cell\'s stand-in burst; the game adds the big effects later.',
+        'Any attack effect is a short burst at the hand or tool, entirely within the cell.'),
   };
 }
 

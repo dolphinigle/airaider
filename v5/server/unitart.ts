@@ -141,7 +141,8 @@ function sharedPath(base: string): string | undefined {
 const V3_CM = (): Record<string, { cm: number }> => (JSON.parse(readFileSync(resolve(HERE, '../src/web/unit-art.json'), 'utf8')) as { v3?: Record<string, { cm: number }> }).v3 ?? {};
 export function setSprites(base: string): { prefix: string; cm: number } | null {
   const key = sharedPath(base);
-  const cm = key?.startsWith('shared/') ? installedLookByBase(base)?.cm : key ? V3_CM()[key]?.cm : undefined;
+  const shared = key?.startsWith('shared/') ? installedLookByBase(base) : undefined;
+  const cm = shared ? shared.drawnCm ?? shared.cm : key ? V3_CM()[key]?.cm : undefined;
   const prefix = join(UNITS, key ?? '');
   return key && cm && FRAMES.every(n => existsSync(`${prefix}-${n}.webp`)) ? { prefix, cm } : null;
 }

@@ -3,6 +3,7 @@ import argparse
 import errno
 import fcntl
 import hashlib
+import math
 import os
 import json
 from pathlib import Path
@@ -106,6 +107,9 @@ def generated(look_id, directory, public):
     if review.get('ok') is not True or review.get('model') != 'gpt-6-luna':
         raise ValueError('Game-size Luna review did not pass')
     spec = load(directory / 'spec.json')
+    drawn_cm = report.get('canvas_fit', {}).get('drawn_cm')
+    if not isinstance(drawn_cm, (int, float)) or not math.isfinite(drawn_cm) or not 0 < drawn_cm <= spec['height_cm']:
+        raise ValueError('Missing or invalid fitted canvas height')
     if report['height_cm'] != spec['height_cm']:
         raise ValueError('Spec height changed since cutting')
     if load(directory / 'concept.json')['id'] != look_id:
@@ -140,7 +144,7 @@ def generated(look_id, directory, public):
                 shutil.copyfile(source, staged)
         for staged in Path(staging).iterdir():
             staged.replace(target.parent / staged.name)
-    return {'base': base, 'cm': spec['height_cm'], 'canvas': 'v3', 'source': f'E-0450:{directory.name}'}
+    return {'base': base, 'cm': spec['height_cm'], 'drawnCm': drawn_cm, 'canvas': 'v3', 'source': f'E-0450:{look_id}'}
 
 
 def main():

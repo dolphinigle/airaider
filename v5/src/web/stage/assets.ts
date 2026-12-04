@@ -28,7 +28,7 @@ export const mercSheet = (key: string, base = ''): SheetRef => ({ base: `${base}
 export const mercSheetOf = (m: ArtUnit): SheetRef | null => {
   const base = artBase(m);
   const shared = installedLook(m);
-  const drawnCm = m.artSet?.drawnCm ?? (shared?.canvas === 'v3' ? shared.cm : undefined);
+  const drawnCm = m.artSet?.drawnCm ?? (shared?.canvas === 'v3' ? shared.drawnCm ?? shared.cm : undefined);
   return base ? { base, kind: 'merc', cm: shownCm(m), material: 'flesh', ...(drawnCm !== undefined ? { drawnCm } : {}) } : null;
 };
 /** A foe type's sheet (foe-art.json; E-0388's type sheets): `img/units/foes/type/<slug>-<pose>.webp` and `<slug>.fx.json`; a type with no

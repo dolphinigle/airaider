@@ -8,7 +8,7 @@ import POSES from '../../../v5/src/unitart/data/poses.json';
 import { ARCHETYPES } from '../../../v5/src/engine/roster/archetypes';
 import type { PoseArchetype } from '../../../v5/src/unitart/deal';
 import { artRace } from '../../../v5/src/unitart/input';
-import { offlinePrompts, writePrompts } from './prompts';
+import { offlinePrompts, primaryKit, writePrompts } from './prompts';
 
 type Concept = {
   name: string;
@@ -54,7 +54,6 @@ const TEMPERAMENTS: Record<string, string[]> = {
 };
 const ROSTER = POSES as unknown as Record<string, PoseArchetype[]>;
 const STANCES: Record<string, readonly string[]> = {
-  idle: ['tool-and-object', 'hand-on-hip', 'bored-slouch', 'upright-at-side', 'hugged-before-chest', 'low-point-ready'],
   hurt: ['forearm-over-face', 'hugged-to-chest', 'twisted-aside', 'cold-wince', 'flailing-stumble'],
   victory: ['fist-pump-cheer', 'admire-the-work', 'curtsy-or-bow', 'ta-da-flourish', 'relieved-exhale'],
   serious: ['arms-folded-stare', 'tool-raised-guard', 'halt-palm', 'upright-guard-by-face'],
@@ -155,9 +154,10 @@ export function artSpec(look: Concept, archetypes: string[]): ArtSpec {
   const line = (slot: string): string => useKit(poses[slot]!.line, ranged, slot === 'leisure' || slot === 'rest');
   const [restPose, restA, restB] = line('rest').split(/ A: | \/ B: /);
   if (!restPose || !restA || !restB) throw new Error(`Invalid rest pair: ${poses.rest!.id}`);
+  const mainTool = primaryKit(look.kit);
   const work = ranged
     ? { trade: 'Crafting', pose: 'stands with gear held at waist height', a: sling ? 'pulls the sling cord taut between hands' : 'draws the string back with bent elbows', b: sling ? 'raises one clay shot and cups it deep in the sling' : 'places a bright quarrel in the track with the free hand extended' }
-    : { trade: look.skill, pose: 'stays planted with the task and tools in plain view', a: WORK_START[look.skill]!, b: look.action };
+    : { trade: look.skill, pose: `stays planted with the ${mainTool} in clear view`, a: WORK_START[look.skill]!, b: look.action };
   if (!work.a) throw new Error(`Missing trade motion: ${look.skill}`);
   const temperament = TEMPERAMENTS[look.group] ?? [];
   const primary = ARCHETYPES.find(a => archetypes.includes(a.name) && temperament.includes(a.temperament))?.name ?? archetypes[0] ?? '';
@@ -178,7 +178,7 @@ export function artSpec(look: Concept, archetypes: string[]): ArtSpec {
     },
     poses: {
       splash: look.action,
-      idle: line('idle'),
+      idle: `a relaxed, confident stance with shoulders lowered, the near forearm down by the hip and the ${mainTool} held low`,
       ...combat(look),
       hurt: line('hurt').split(';')[0]!,
       victory: line('victory'),

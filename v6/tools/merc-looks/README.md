@@ -19,7 +19,7 @@ python3 v6/tools/merc-looks/review.py WORK_DIR
 python3 v6/tools/merc-looks/install.py --install-look LOOK_ID WORK_DIR
 ```
 
-The native cut checks the cyan separators, frame boundaries, scale and true alpha. The second run calibrates height and effects with Luna medium using the Codex subscription. The game-size review checks the actual sprites, A/B movement, splash, faces and traceable outfit. Publication checks reviewed asset hashes and effect-sidecar sizes, then updates the registry after all assets are present. Any partial file installation can be retried with identical bytes.
+The native cut checks the cyan separators, frame boundaries, scale and alpha. It preserves the input PNGs and records any removed near-transparent canvas or guide pixels. A wide or tall pose can reduce the common canvas scale for all sprites. The registry stores the effective canvas height as `drawnCm` and the authored height as `cm` so the game can compensate. The second run calibrates height and effects with Luna medium using the Codex subscription. Raw layout diagnostics remain in the report. Whole silhouettes and standing scale are still required on the cut strip. The game-size review checks the actual sprites, A/B movement, splash, faces and traceable outfit. Publication checks reviewed asset hashes and effect-sidecar sizes, then updates the registry after all assets are present. Any partial file installation can be retried with identical bytes.
 
 The existing stock files stay at their existing paths. `install.py --check-stock` verifies the mapped source exports and effects sidecars. `--install-stock` also registers every passing stock row.
 

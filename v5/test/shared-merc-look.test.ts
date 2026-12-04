@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import type { ArtUnit } from '../src/unitart/shared';
 import { installedLook, sharedLookId } from '../src/unitart/shared';
-import { artBase, frameClass, mercFace, mercPlay, sheetCm } from '../src/web/look';
+import { artBase, frameClass, mercFace, mercPlay, sheetCm, shownCm } from '../src/web/look';
 import { mercSheetOf } from '../src/web/stage/assets';
 
 vi.mock('../../v6/tools/merc-looks/installed.json', () => ({
@@ -9,6 +9,7 @@ vi.mock('../../v6/tools/merc-looks/installed.json', () => ({
     'wolfkin-man/ranged-6': {
       base: 'img/units/shared/wolfkin-man/ranged-6',
       cm: 192,
+      drawnCm: 165,
       canvas: 'v3',
       source: 'E-0450:test',
     },
@@ -30,8 +31,9 @@ describe('an installed shared merc look', () => {
     expect(mercFace(unit, 'happy')).toBe(`${SHARED}-face-happy.webp`);
     expect(mercPlay(unit, 'walk')?.src).toEqual([`${SHARED}-walk.webp`, `${SHARED}-walk-b.webp`]);
     expect(frameClass(`${SHARED}-attack.webp`)).toBe('v3 wide');
-    expect(sheetCm(unit)).toBe(192);
-    expect(mercSheetOf(unit)).toMatchObject({ base: SHARED, cm: 200, drawnCm: 192 });
+    expect(sheetCm(unit)).toBe(165);
+    expect(shownCm({ ...unit, heightCm: undefined })).toBe(192);
+    expect(mercSheetOf(unit)).toMatchObject({ base: SHARED, cm: 200, drawnCm: 165 });
   });
   it('keeps the old path when the primary has no installed look', () => {
     const other = { ...unit, archetypes: ['gentle giant', 'trickster'] };

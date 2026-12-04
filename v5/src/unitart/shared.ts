@@ -11,6 +11,7 @@ export type ArtUnit = Pick<Merc, 'skills' | 'traits'> &
 export interface InstalledLook {
   base: string;
   cm: number;
+  drawnCm?: number;
   source: string;
   canvas: 'stock' | 'v3';
 }

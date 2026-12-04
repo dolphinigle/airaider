@@ -311,7 +311,7 @@ def splash_flags(splash):
     return flags
 
 
-def main(sheet_rgba=None):
+def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=False, advisory_raw=False):
     args = sys.argv[1:]
     if len(args) < 2: print(__doc__); sys.exit(2)
     rundir, cm = args[0], float(args[1]); no_ai, no_fx = '--no-ai' in args, '--no-fx' in args
@@ -345,7 +345,10 @@ def main(sheet_rgba=None):
         return
 
     step(1, 'Cutting')
-    splash = splash_gaps(np.asarray(Image.open(sp_path).convert('RGBA')), rundir) if part == 'all' else None
+    splash = None
+    if part == 'all':
+        splash_source = np.asarray(Image.open(sp_path).convert('RGBA')) if splash_rgba is None else splash_rgba
+        splash = splash_gaps(splash_source, rundir)
     im = np.asarray(Image.open(sh_path).convert('RGBA')) if sheet_rgba is None else sheet_rgba
     H, W = im.shape[:2]
     cells, rows, lines, d_h, bcy = cells_of(im)
@@ -355,7 +358,7 @@ def main(sheet_rgba=None):
         c = im[y0:y1, x0:x1]; f = figure(LN[y0:y1, x0:x1], AL[y0:y1, x0:x1]); ys, xs = np.where(f)
         if not len(ys): frames[n] = {'cell': [int(x0), int(y0), int(x1), int(y1)], 'empty': True, 'pass': False}; continue
         e = edges(f); figs[n] = (c, f)
-        frames[n] = {'cell': [int(x0), int(y0), int(x1), int(y1)], 'edges_px': e, 'pass': ok(e), 'feet_gap_px': int(c.shape[0] - 1 - ys.max()),
+        frames[n] = {'cell': [int(x0), int(y0), int(x1), int(y1)], 'edges_px': e, 'pass': ok(e) if frame_fits is None else frame_fits(f, c), 'feet_gap_px': int(c.shape[0] - 1 - ys.max()),
                      'alpha_top': int(ys.min()), 'alpha_bottom': int(ys.max()), 'alpha_height_px': int(ys.max() - ys.min() + 1)}
     if 'idle' not in figs: print('the idle cell is empty', file=sys.stderr); sys.exit(4)
 
@@ -383,13 +386,31 @@ def main(sheet_rgba=None):
     if ppc <= 0: print('the height read gave no scale', file=sys.stderr); sys.exit(5)
 
     step(4, 'Scaling the frames')
-    s = PPC_CANVAS / ppc; clip = []; canv = {}
-    for n in NAMES:
-        if n not in figs: continue
-        c, f = figs[n]; c = c.copy(); c[..., 3] = np.where(f, c[..., 3], 0); ys, xs = np.where(f); g = int(ys.max()); fh = g - int(ys.min())
+    requested_scale = PPC_CANVAS / ppc
+    s = requested_scale
+    clip, canv, placement = [], {}, {}
+    for n, (c, f) in figs.items():
+        ys, xs = np.where(f)
+        g = int(ys.max())
+        fh = g - int(ys.min())
         bandm = f[max(0, int(g - 0.85 * fh)):max(1, int(g - 0.55 * fh))]
         if n == 'attack': bandm = bandm[:, :bandm.shape[1] // 2]
-        bx = np.where(bandm)[1]; ax = float(np.median(bx)) if len(bx) else c.shape[1] / 2
+        bx = np.where(bandm)[1]
+        ax = float(np.median(bx)) if len(bx) else c.shape[1] / 2
+        placement[n] = (g, ax)
+        if fit_canvas:
+            # Preserve the idle origin and ground exactly, using the largest
+            # common scale that avoids a clipped silhouette in any frame.
+            width = 2 * CW if n == 'attack' else CW
+            s = min(s, (CW / 2 - 5) / max(1, ax - xs.min()),
+                    (width - CW / 2 - 5) / max(1, xs.max() - ax + 1),
+                    (GROUND - 5) / max(1, g - ys.min()))
+    if fit_canvas:
+        report['canvas_fit'] = {'requested_scale': requested_scale, 'scale': s,
+                                'drawn_cm': cm * s / requested_scale, 'fitted': bool(s < requested_scale)}
+    for n, (c, f) in figs.items():
+        g, ax = placement[n]
+        c = c.copy(); c[..., 3] = np.where(f, c[..., 3], 0)
         img = Image.fromarray(c, 'RGBA'); img = img.resize((max(1, round(img.width * s)), max(1, round(img.height * s))), Image.LANCZOS)
         cv = Image.new('RGBA', (2 * CW if n == 'attack' else CW, CH)); cv.paste(img, (round(CW / 2 - ax * s), round(GROUND - g * s)))
         cv.save(os.path.join(rundir, f'u-{n}.webp'), 'WEBP', lossless=True, exact=True); canv[n] = cv
@@ -410,8 +431,14 @@ def main(sheet_rgba=None):
     for f in frs: strip.paste(f, (x, 0)); x += f.width + 16
     hk = {**({'splash': ask_checks([(on_grey(Image.open(sp_path)), 'image/png')], SPLASH_Q, no_ai)} if part == 'all' else {}),
           'sheet': ask_checks([(on_grey(Image.open(sh_path)), 'image/png'), (on_grey(strip), 'image/png')], SHEET_Q, no_ai)}
+    raw_image_flags = []
     for k, v in hk.items():
-        for x in v.get('no', []): flags.append(f'Image check ({k}): not {x["label"]}' + (f': {x["why"]}' if x['why'] else ''))
+        for x in v.get('no', []):
+            flag = f'Image check ({k}): not {x["label"]}' + (f': {x["why"]}' if x['why'] else '')
+            raw_only = k == 'splash' or x['label'] not in ('standing frames equal', 'nothing cut off')
+            (raw_image_flags if advisory_raw and raw_only else flags).append(flag)
+    if advisory_raw:
+        report['raw_image_flags'] = raw_image_flags
     report['haiku'] = hk
 
     step(6, 'Reading effects')

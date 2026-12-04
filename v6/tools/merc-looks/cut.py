@@ -44,8 +44,61 @@ def registered_cells(im):
     return cells, rows, lines, horizontal, cut.border(cyan)
 
 
+def source_image(path):
+    with Image.open(path) as source:
+        if 'A' not in source.getbands():
+            raise ValueError(f'{path.name} needs an alpha channel')
+        im = np.asarray(source.convert('RGBA')).copy()
+    alpha = im[..., 3]
+    transparent = alpha <= 20
+    if float(transparent.mean()) < .1 or not np.any(alpha >= 250):
+        raise ValueError(f'{path.name} needs a transparent canvas and opaque art')
+    report = {'source_alpha': [int(alpha.min()), int(alpha.max())],
+              'transparent_percent': round(float(transparent.mean()) * 100, 2),
+              'low_alpha_pixels_cleared': int((transparent & (alpha != 0)).sum())}
+    alpha[transparent] = 0
+    return im, report
+
+
+def guide_tone(im, chroma=25):
+    red, green, blue, opacity = np.moveaxis(im.astype(np.int16), -1, 0)
+    return (green - red > chroma) & (blue - red > chroma) & (opacity > 40)
+
+
+def clean_inner_fringe(im):
+    cyan, _, _ = cut.masks(im)
+    _, rows, lines, _, _ = registered_cells(im)
+    core = np.zeros_like(cyan)
+    for guide in lines['horizontal']:
+        lo, hi = guide['drawn_px']
+        core[lo:hi + 1] = True
+    for (top, bottom), guides in zip(rows, lines['vertical']):
+        for lo, hi in guides:
+            core[top:bottom, lo:hi + 1] = True
+    # The registered intervals establish the geometry. Only lightly painted
+    # guide-colored pixels immediately beside them can be guide fringe.
+    guide = core & cyan
+    fringe = guide_tone(im, chroma=18) & (im[..., 3] <= 160) & ~core & cut.grow(guide, 4)
+    # Opaque artwork and its neighboring pixels win over a possible guide.
+    opacity = im[..., 3]
+    art = (opacity >= 160) & ~(core & guide_tone(im))
+    remove = fringe & ~cut.grow(art, 2)
+    clean = im.copy()
+    clean[..., 3][remove] = 0
+    return clean, int(remove.sum())
+
+
+def frame_fits(figure, rgba):
+    # One fully clear outer pixel is a real gap. The legacy two-pixel
+    # margin flags art that is intact in the second pixel.
+    # An opaque cyan item can match the legacy guide mask. Keep its
+    # boundary contact visible to this check even if that mask hides it.
+    usable = figure | (rgba[..., 3] >= 160)
+    return not (usable[0].any() or usable[:, 0].any() or usable[:, -1].any())
+
+
 def clean_outer_guides(im):
-    cyan, line, alpha = cut.masks(im)
+    cyan, line, _ = cut.masks(im)
     original = cut.border(cyan)
     _, rows, lines, _, _ = registered_cells(im)
     intersections = np.zeros_like(cyan)
@@ -56,15 +109,14 @@ def clean_outer_guides(im):
         for lo, hi in guides:
             intersections[top:bottom, max(0, lo - 3):hi + 4] |= line[top:bottom, max(0, lo - 3):hi + 4]
 
-    red, green, blue, opacity = np.moveaxis(im.astype(np.int16), -1, 0)
-    guide_trace = (green - red > 25) & (blue - red > 25) & (opacity > 40)
+    guide_trace = guide_tone(im)
 
     remove = np.zeros_like(cyan)
     marked = {}
     def oriented(arr):
         return (arr, arr[::-1], arr.T, arr.T[::-1])
 
-    for edge, core, fringe, trace, erased in zip(original, oriented(cyan), oriented(line), oriented(guide_trace), oriented(remove)):
+    for edge, core, fringe, trace, erased in zip(original, oriented(cyan), oriented(line | (guide_trace & (im[..., 3] <= 160))), oriented(guide_trace), oriented(remove)):
         if original[edge] <= cut.BORDER_PCT:
             continue
         depths = np.flatnonzero(core[:6].mean(1) >= .2)
@@ -92,7 +144,7 @@ def clean_outer_guides(im):
 
     # Protect every short section that approaches opaque artwork, even
     # when the separator still spans the rest of that same outer edge.
-    keep = alpha & ~remove & ~intersections
+    keep = (im[..., 3] >= 160) & ~remove & ~intersections
     near_art = cut.grow(cut.grow(keep, 3), 1)
     protected = remove & near_art
     remove &= ~near_art
@@ -133,27 +185,30 @@ def main():
     report_path = directory / 'report.json'
     report_path.unlink(missing_ok=True)
     spec = json.loads((directory / 'spec.json').read_text())
-    for part in ('splash', 'sheet'):
-        with Image.open(directory / f'{part}.png') as source:
-            if 'A' not in source.getbands() or source.getchannel('A').getextrema() != (0, 255):
-                parser.error(f'{part}.png needs real transparent and opaque pixels')
+    try:
+        splash, splash_alpha = source_image(directory / 'splash.png')
+        sheet, sheet_alpha = source_image(directory / 'sheet.png')
+    except ValueError as error:
+        parser.error(str(error))
     os.environ.pop('UNITART_READ', None)
     os.environ['AIRAIDER_VISION'] = 'luna'
     sys.argv[:] = [str(cutter.origin), str(directory), str(spec['height_cm'])]
     if not args.vision:
         sys.argv.append('--no-ai')
     cut.cells_of = registered_cells
-    with Image.open(directory / 'sheet.png') as source:
-        cleaned_sheet, repair = clean_outer_guides(np.asarray(source.convert('RGBA')))
+    cleaned_sheet, repair = clean_outer_guides(sheet)
+    cleaned_sheet, inner_fringe = clean_inner_fringe(cleaned_sheet)
     # The final files may be hard-linked into the shared store. Replace the
     # work copies so a repeat cut never changes an installed inode.
     for name in ('splash', *cut.FACES, *cut.NAMES):
         (directory / f'u-{name}.webp').unlink(missing_ok=True)
     (directory / 'u.fx.json').unlink(missing_ok=True)
-    cut.main(sheet_rgba=cleaned_sheet)
+    cut.main(sheet_rgba=cleaned_sheet, splash_rgba=splash, frame_fits=frame_fits, fit_canvas=True, advisory_raw=True)
     game_strip(directory)
     report = json.loads(report_path.read_text())
+    report['alpha'] = {'splash': splash_alpha, 'sheet': sheet_alpha}
     report['outer_guides'] = repair
+    report['inner_guide_fringe_pixels'] = inner_fringe
     report_path.write_text(json.dumps(report, indent=2) + '\n')
     if not report['checks']['ok']:
         print('\n'.join(report['checks']['flags']), file=sys.stderr)
