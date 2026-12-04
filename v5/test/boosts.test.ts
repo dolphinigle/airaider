@@ -3,7 +3,7 @@
 // D-0455: the slot of an unlimited Job costs no Prestige. The text UI's Research outline and its views, the outline's read helpers (D-0462).
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { P, boostCost, boostMods, boostPct, boostGoods, boostTotals, boostView, choices, foldText, newGame, nodeCost, prestigeInUse, researchOutline, step, treeOf, treeView } from '../src/engine';
-import { applyBaseCommand, isPlaceNode, runHomeWork } from '../src/engine/base';
+import { applyBaseCommand, isPlaceNode, runHomeWork, unitWork } from '../src/engine/base';
 import { activeNodes, applyEff, buildingMods } from '../src/engine/base/rules';
 import { BUILDINGS, GOODS } from '../src/engine/data';
 import type { BaseCommand, Choice, GameEvent, GameState } from '../src/engine/types';
@@ -143,7 +143,7 @@ describe('D-1018 (amends D-0453, D-0549): a production good\'s gold levels, +10%
     const c = allBuys(s).find(x => x.cmd.t === 'boost' && (x.cmd as { good: string }).good === 'wood')!;
     expect(c.id).toMatch(/^bo\d+g1$/);
     expect(c.preview).toMatchObject({ gold: boostCost('wood', 0).gold, prestige: 0, copies: 0, factor: 0, next: boostPct(1) });
-    const gain = (units * P.base.goldBranch.pct) / E * 1 * P.base.wpToGold; // wood's own work is 1 WP a unit
+    const gain = (units * P.base.goldBranch.pct) / E * unitWork('wood') * P.base.wpToGold; // wood's own work a unit (D-1103 point 977: a T1 unit, no longer 1 WP)
     expect(c.preview!.payback).toBeCloseTo(boostCost('wood', 0).gold / gain, 0);
   });
 

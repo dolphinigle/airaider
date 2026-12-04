@@ -7,7 +7,7 @@ import { P, calendarView, choices, isHalt, nextHalt, newGame, step, topBar, week
 import { makeBuilding, runHomeWork } from '../src/engine/base';
 import { applyRosterCommand, hungerStatus, hungerWeek, isAvatar, leavingMercs, rosterChoices, wage } from '../src/engine/roster';
 import { traitMoraleOf } from '../src/engine/base/week';
-import { stallCost } from '../src/engine/base';
+import { stallCost, stallUnit } from '../src/engine/base';
 import type { FedShares } from '../src/engine/base';
 import { fit } from '../src/engine/events/director';
 import { EVENT_BY_ID } from '../src/engine/events/data';
@@ -81,7 +81,10 @@ describe('D-0426: the calendar', () => {
     const s = newGame({ seed: 2 });
     s.base.buildings.Market = makeBuilding('Market');
     const price = (week: number, good: string): number => stallCost({ ...JSON.parse(JSON.stringify(s)), week }, good, 5); // D-1138: any amount; five units
-    expect(price(9, 'vegetables')).toBe(Math.round(price(8, 'vegetables') * P.calendar.winterFoodMult));
+    const unit = (week: number, good: string): number => stallUnit({ ...JSON.parse(JSON.stringify(s)), week }, good);
+    expect(unit(9, 'vegetables')).toBeCloseTo(unit(8, 'vegetables') * P.calendar.winterFoodMult, 9);
+    // the price rounds once, on the winter unit (D-1103 point 977: five 0.379 WP units no longer price to a whole gold, so doubling the rounded price is off by one)
+    expect(price(9, 'vegetables')).toBe(Math.round(5 * unit(8, 'vegetables') * P.calendar.winterFoodMult));
     expect(price(9, 'wood')).toBe(price(8, 'wood'));
   });
   it('events: in winter no output event lands on a halt building (no double halt); elsewhere and in autumn it may', () => {

@@ -174,7 +174,7 @@ export function dealNow(s: GameState, d: EventDef, finds: Ticket[]): string | un
       const own = [...ownGoods(s)], good = own.length ? pick(s.rng, own) : 'wood';
       const share = E.windfallMercs[0]! + (E.windfallMercs[1]! - E.windfallMercs[0]!) * float(s.rng);
       const level = worldLevel(s, worldSquad(s)), wp = share * workW(level) * (1 + effTarget(level));
-      const qty = Math.max(1, Math.round(wp / Math.max(0.5, goodValue(good))));
+      const qty = Math.max(1, Math.round(wp / (goodValue(good) || 1))); // D-1103 point 977: no floor on a unit's WP (a T1 unit is 0.379 WP now)
       s.stock[good] = (s.stock[good] ?? 0) + qty;
       return `${qty} ${good} added to the stock.`;
     }

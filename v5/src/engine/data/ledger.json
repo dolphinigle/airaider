@@ -556,26 +556,6 @@
    ]
   },
   {
-   "name": "bombs",
-   "tier": 3,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Workshop",
-     "gathered": false,
-     "recipes": [
-      [
-       "pottery",
-       "coal",
-       "fertilizer"
-      ]
-     ],
-     "note": "black powder in a clay pot, its saltpetre from manure beds: fireworks, blasting and battle bombs",
-     "flagged": false
-    }
-   ]
-  },
-  {
    "name": "luxury furniture",
    "tier": 4,
    "raw": false,
@@ -633,7 +613,7 @@
   },
   {
    "name": "leather",
-   "tier": 2,
+   "tier": 1,
    "raw": false,
    "sources": [
     {
@@ -644,7 +624,7 @@
        "hides"
       ]
      ],
-     "note": "tanned hides",
+     "note": "tanned hides: T1",
      "flagged": false
     }
    ]
@@ -705,24 +685,6 @@
       ]
      ],
      "note": "straw or felt",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "name": "rugs",
-   "tier": 2,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Tailor",
-     "gathered": false,
-     "recipes": [
-      [
-       "wool"
-      ]
-     ],
-     "note": "woven",
      "flagged": false
     }
    ]
@@ -948,26 +910,6 @@
    ]
   },
   {
-   "name": "glassware",
-   "tier": 3,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Smithy",
-     "gathered": false,
-     "recipes": [
-      [
-       "sand",
-       "lye",
-       "coal"
-      ]
-     ],
-     "note": "sand and ash in the furnace: the fine vessel; a T3 building material",
-     "flagged": false
-    }
-   ]
-  },
-  {
    "name": "steel",
    "tier": 3,
    "raw": false,
@@ -1046,25 +988,6 @@
    ]
   },
   {
-   "name": "jewelry",
-   "tier": 4,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Smithy",
-     "gathered": false,
-     "recipes": [
-      [
-       "gems",
-       "steel"
-      ]
-     ],
-     "note": "gems set in polished steel",
-     "flagged": false
-    }
-   ]
-  },
-  {
    "name": "oil",
    "tier": 1,
    "raw": false,
@@ -1125,29 +1048,6 @@
    ]
   },
   {
-   "name": "dye",
-   "tier": 3,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Alchemy Lab",
-     "gathered": false,
-     "recipes": [
-      [
-       "flowers",
-       "lye"
-      ],
-      [
-       "mushrooms",
-       "lye"
-      ]
-     ],
-     "note": "lye fixes the colour (was salt)",
-     "flagged": false
-    }
-   ]
-  },
-  {
    "name": "poison",
    "tier": 3,
    "raw": false,
@@ -1196,7 +1096,7 @@
    "raw": false,
    "sources": [
     {
-     "building": "Alchemy Lab",
+     "building": "Apothecary",
      "gathered": false,
      "recipes": [
       [
@@ -1206,7 +1106,7 @@
        "salve"
       ]
      ],
-     "note": "a rich cream: milk and honey in salve and oil, no still",
+     "note": "a rich cream: milk and honey in salve and oil, no still (moved from the Alchemy Lab)",
      "flagged": false
     }
    ]
@@ -1885,6 +1785,46 @@
    ]
   },
   {
+   "name": "glassware",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Laboratory",
+     "gathered": false,
+     "recipes": [
+      [
+       "sand",
+       "lye",
+       "coal"
+      ]
+     ],
+     "note": "sand and ash in the furnace: the fine vessel; a T3 building material (moved from the Smithy)",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "bombs",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Laboratory",
+     "gathered": false,
+     "recipes": [
+      [
+       "pottery",
+       "coal",
+       "fertilizer"
+      ]
+     ],
+     "note": "black powder in a clay pot, its saltpetre from manure beds: fireworks, blasting and battle bombs (moved from the Workshop)",
+     "flagged": false
+    }
+   ]
+  },
+  {
    "name": "magic scrolls",
    "tier": 3,
    "raw": false,
@@ -2044,6 +1984,48 @@
    ]
   },
   {
+   "name": "jewelry",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Atelier",
+     "gathered": false,
+     "recipes": [
+      [
+       "gems",
+       "steel"
+      ]
+     ],
+     "note": "gems set in polished steel (moved from the Smithy)",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "dye",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Atelier",
+     "gathered": false,
+     "recipes": [
+      [
+       "flowers",
+       "lye"
+      ],
+      [
+       "mushrooms",
+       "lye"
+      ]
+     ],
+     "note": "lye fixes the colour (was salt) (moved from the Alchemy Lab)",
+     "flagged": false
+    }
+   ]
+  },
+  {
    "name": "games",
    "tier": 1,
    "raw": false,
@@ -2058,6 +2040,24 @@
       ]
      ],
      "note": "cards, dice and boards",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "rugs",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Atelier",
+     "gathered": false,
+     "recipes": [
+      [
+       "wool"
+      ]
+     ],
+     "note": "woven wall and floor rugs: decor, from the Tailor",
      "flagged": false
     }
    ]
@@ -2423,9 +2423,9 @@
    },
    {
     "tier": 4,
-    "label": "Mail",
+    "label": "Jewelry",
     "goods": [
-     "mail"
+     "jewelry"
     ]
    }
   ],
@@ -2907,7 +2907,7 @@
   ]
  },
  "quarters": {
-  "picks": 2,
+  "picks": 1,
   "pools": {
    "2": [
     "rugs",
@@ -3400,6 +3400,24 @@
    "tier": 4,
    "label": "Lapis Blue",
    "good": "gems"
+  },
+  {
+   "building": "Dormitory",
+   "tier": 2,
+   "label": "Candlelit Rooms",
+   "good": "candles"
+  },
+  {
+   "building": "Dormitory",
+   "tier": 3,
+   "label": "Bookshelves",
+   "good": "books"
+  },
+  {
+   "building": "Dormitory",
+   "tier": 4,
+   "label": "Armour Stands",
+   "good": "mail"
   },
   {
    "building": "Torture Chamber",
@@ -4558,12 +4576,6 @@
      "good": "cushions"
     },
     {
-     "kind": "yield",
-     "name": "bombs",
-     "tier": 3,
-     "good": "bombs"
-    },
-    {
      "kind": "toggle",
      "name": "Iron Tools",
      "tier": 3,
@@ -4618,7 +4630,7 @@
     {
      "kind": "yield",
      "name": "leather",
-     "tier": 2,
+     "tier": 1,
      "good": "leather"
     },
     {
@@ -4638,12 +4650,6 @@
      "name": "hats",
      "tier": 2,
      "good": "hats"
-    },
-    {
-     "kind": "yield",
-     "name": "rugs",
-     "tier": 2,
-     "good": "rugs"
     },
     {
      "kind": "toggle",
@@ -4763,12 +4769,6 @@
     },
     {
      "kind": "yield",
-     "name": "glassware",
-     "tier": 3,
-     "good": "glassware"
-    },
-    {
-     "kind": "yield",
      "name": "steel",
      "tier": 3,
      "good": "steel"
@@ -4798,12 +4798,6 @@
      "name": "machinery",
      "tier": 4,
      "good": "machinery"
-    },
-    {
-     "kind": "yield",
-     "name": "jewelry",
-     "tier": 4,
-     "good": "jewelry"
     },
     {
      "kind": "toggle",
@@ -4859,12 +4853,6 @@
     },
     {
      "kind": "yield",
-     "name": "dye",
-     "tier": 3,
-     "good": "dye"
-    },
-    {
-     "kind": "yield",
      "name": "poison",
      "tier": 3,
      "good": "poison"
@@ -4882,12 +4870,6 @@
      "name": "fragrance",
      "tier": 4,
      "good": "fragrance"
-    },
-    {
-     "kind": "yield",
-     "name": "lotions",
-     "tier": 4,
-     "good": "lotions"
     },
     {
      "kind": "toggle",
@@ -4960,6 +4942,12 @@
      "consumes": [
       "moonshine"
      ]
+    },
+    {
+     "kind": "yield",
+     "name": "lotions",
+     "tier": 4,
+     "good": "lotions"
     },
     {
      "kind": "yield",
@@ -5282,6 +5270,18 @@
    "opens": 3,
    "upgrades": [
     {
+     "kind": "yield",
+     "name": "glassware",
+     "tier": 3,
+     "good": "glassware"
+    },
+    {
+     "kind": "yield",
+     "name": "bombs",
+     "tier": 3,
+     "good": "bombs"
+    },
+    {
      "kind": "toggle",
      "name": "Reagents",
      "tier": 3,
@@ -5407,6 +5407,12 @@
    "upgrades": [
     {
      "kind": "yield",
+     "name": "rugs",
+     "tier": 2,
+     "good": "rugs"
+    },
+    {
+     "kind": "yield",
      "name": "instruments",
      "tier": 2,
      "good": "instruments"
@@ -5427,6 +5433,12 @@
     },
     {
      "kind": "yield",
+     "name": "dye",
+     "tier": 3,
+     "good": "dye"
+    },
+    {
+     "kind": "yield",
      "name": "figurines",
      "tier": 3,
      "good": "figurines"
@@ -5438,6 +5450,12 @@
      "consumes": [
       "dye"
      ]
+    },
+    {
+     "kind": "yield",
+     "name": "jewelry",
+     "tier": 4,
+     "good": "jewelry"
     },
     {
      "kind": "yield",
@@ -5831,10 +5849,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Mail",
+     "name": "Jewelry",
      "tier": 4,
      "consumes": [
-      "mail"
+      "jewelry"
      ]
     }
    ],
@@ -6078,6 +6096,14 @@
      ]
     },
     {
+     "kind": "toggle",
+     "name": "Candlelit Rooms",
+     "tier": 2,
+     "consumes": [
+      "candles"
+     ]
+    },
+    {
      "kind": "special",
      "name": "Rooms up to 15",
      "tier": 2
@@ -6088,6 +6114,14 @@
      "tier": 3,
      "consumes": [
       "cushions"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Bookshelves",
+     "tier": 3,
+     "consumes": [
+      "books"
      ]
     },
     {
@@ -6104,13 +6138,21 @@
      ]
     },
     {
+     "kind": "toggle",
+     "name": "Armour Stands",
+     "tier": 4,
+     "consumes": [
+      "mail"
+     ]
+    },
+    {
      "kind": "special",
      "name": "Rooms up to 25",
      "tier": 4
     }
    ],
    "prestigeBonus": "",
-   "note": "Serves Quarters: a need building with Effectiveness and tier steps, its rooms kept (no room relics; a merc holds its relic itself). Each room adds 1 to the fort's max mercs and holds no Prestige. At T2-T4 each merc also wants 2 goods of its own, picked once by the game's AI from that tier's pool (the Chains tab), optional extras."
+   "note": "Serves Quarters: a need building with Effectiveness and tier steps, its rooms kept (no room relics; a merc holds its relic itself). Each room adds 1 to the fort's max mercs and holds no Prestige. At T2-T4 each merc also wants 1 good of its own (2 until), picked once by the game's AI from that tier's pool (the Chains tab), optional extras."
   },
   {
    "category": "Captives",

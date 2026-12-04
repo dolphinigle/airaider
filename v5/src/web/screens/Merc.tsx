@@ -337,7 +337,7 @@ function Traits({ s, m }: { s: GameState; m: Merc }) {
 }
 
 function Relics({ s, cs, m, act }: Cs & { m: Merc; act: (cmd: Command) => StepResult | null }) {
-  const qs = quartersPicks(s, m); // D-1136 (D-1103 points 538-540): its own Quarters goods, two a tier, optional extras
+  const qs = quartersPicks(s, m); // D-1136 (D-1103 points 538-540, 982): its own Quarters goods, one a tier, optional extras
   return (
     <div className="mc-relics">
       <span className="mc-rel" {...tip(['Relic', `raises ${m.thrall ? 'Terror' : 'Morale'}`, `its Skill and Attribute qualities work on ${m.name}`, `wants ${m.relicType}; another Type works at half`])}><span className="mc-gl" aria-hidden="true">🏺</span><UnitRelic s={s} u={m} cs={cs} act={act} /></span>

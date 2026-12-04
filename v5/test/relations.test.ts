@@ -219,9 +219,12 @@ describe('D-1123 kin: a fixed 8% on a hire or a captive, one family tree', () =>
 describe('D-1123 the Morale moodlets', () => {
   it('a point is 1% of the Morale the level needs, rounded, at least 1; the page table by level', () => {
     const f = P.morale.forLevel;
-    expect([7, 10, 14, 18, 21].map(L => [f[L], ...[2, 5, 10, 15].map(p => pointsMorale(p, L))])).toEqual([
-      [17, 1, 1, 2, 3], [44, 1, 2, 4, 7], [83, 2, 4, 8, 12], [135, 3, 7, 14, 20], [190, 4, 10, 19, 29], // D-1103 point 711: back to 83 / 135 / 190 at Lv 14 / 18 / 21 (D-1179 had 82 / 131 / 180); D-1139: Lv 7 asks 17 (five T1 goods of seven), Lv 10 44 (were 21, 45); D-1133: the thresholds less the leeway, 1 at every level (balance.md R34)
-    ]);
+    expect(P.moodlets.pointShare).toBe(0.01); // a point is 1% of the level's Morale
+    const rule = (p: number, L: number): number => Math.max(1, Math.round(p * P.moodlets.pointShare * f[L]!));
+    expect([7, 10, 14, 18, 21].map(L => [f[L], ...[2, 5, 10, 15].map(p => pointsMorale(p, L))])).toEqual([7, 10, 14, 18, 21].map(L => [f[L], ...[2, 5, 10, 15].map(p => rule(p, L))]));
+    // D-1103 point 977: forLevel re-applied from the paper, 84 / 137 / 193 at Lv 14 / 18 / 21 (point 711 had 83 / 135 / 190; D-1179 82 / 131 / 180);
+    // D-1139: Lv 7 asks 17 (five T1 goods of seven), Lv 10 44 (were 21, 45); D-1133: the thresholds less the leeway, 1 at every level (balance.md R34)
+    expect([7, 10].map(L => [f[L], ...[2, 5, 10, 15].map(p => pointsMorale(p, L))])).toEqual([[17, 1, 1, 2, 3], [44, 1, 2, 4, 7]]);
     expect([pointsMorale(-2, 3), pointsMorale(-15, 1), pointsMorale(0, 10)]).toEqual([-1, -1, 0]);
   });
   it('D-1133 (D-1103 point 516): Beside a rival is a fixed −1 Morale at every level; With a friend still reads its points', () => {

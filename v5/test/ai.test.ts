@@ -16,7 +16,7 @@ import type { AiPrompt, Transport } from '../src/ai/types';
 import { sampleKey, sampleRequests } from '../src/cli/ai';
 import { autoPick } from '../src/cli/policy';
 import { abilitiesRequest, checkReply } from '../src/engine/text';
-import { ELEMENT_STYLE, FOE_ABILITIES, isPassive, quartersPool, typeLabel } from '../src/engine/data';
+import { ELEMENT_STYLE, FOE_ABILITIES, LEDGER, isPassive, quartersPool, typeLabel } from '../src/engine/data';
 /** a legal mod pick from an offer: the plain mods first, then one passive and one Element (D-0294, D-1109) */
 const legal = (offer: string[], take: number): string[] => [...offer.filter(o => !o.startsWith('to ') && !isPassive(o)), ...offer.filter(isPassive).slice(0, 1), ...offer.filter(o => o.startsWith('to ')).slice(0, 1)].slice(0, take);
 import { bestSkill, newMerc, prepareUnit, rollBattleSkill, styleOf, styleTrait } from '../src/engine/roster';
@@ -205,26 +205,24 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     }
   });
 
-  it('D-1145: a merc\'s Quarters goods ride its recruit call: the prompt offers each tier\'s pool, two picks a tier land; a bad slot takes the seeded deal', () => {
+  it('D-1145: a merc\'s Quarters goods ride its recruit call: the prompt offers each tier\'s pool, one pick a tier lands (D-1103 point 982, was two); a bad slot takes the seeded deal', () => {
+    expect(LEDGER.quarters.picks).toBe(1); // D-1103 point 982: one own pick a tier (was 2, point 540)
     const s = newGame({ seed: 6 }), m = s.roster.mercs[1]!, dealt = clone(m.quarters!);
     const req = aiRequests(s).find(r => r.kind === 'recruit' && r.ref === m.id)!;
     if (req.kind !== 'recruit' || !req.quarters) throw new Error('no Quarters on the recruit call');
     const p = promptFor(req), sc = (p.schema as Sc).properties!.quarters!;
     for (const [t, key] of [[2, 'simple'], [3, 'fine'], [4, 'rich']] as const) {
       expect(p.user).toContain(`- ${key}: ${quartersPool(t).join(', ')}`);
-      expect(sc.properties![key]).toMatchObject({ type: 'array', minItems: 2, maxItems: 2, items: { enum: quartersPool(t) } });
+      expect(sc.properties![key]).toMatchObject({ type: 'array', minItems: 1, maxItems: 1, items: { enum: quartersPool(t) } });
+      expect(dealt[t]).toHaveLength(1);
     }
     const land = (quarters: unknown): Record<string, string[]> => { const r = step(s, { t: 'aiText', id: req.id, out: { quarters } }); expect(r.state.rng).toEqual(s.rng); return r.state.roster.mercs[1]!.quarters!; };
-    // a good answer lands as given (case and spaces forgiven)
-    expect(land({ simple: ['mead', 'Pipeweed '], fine: ['cages', 'poison'], rich: ['opium', 'beasts'] })).toEqual({ 2: ['mead', 'pipeweed'], 3: ['cages', 'poison'], 4: ['opium', 'beasts'] });
-    // a repeat, an off-pool good, a missing tier: that slot alone takes the seeded deal's next good not taken
-    const pick = (t: number, not: string[]): string => dealt[t]!.find(g => !not.includes(g))!;
-    const fine = quartersPool(3).find(g => !dealt[3]!.includes(g))!;
-    const got = land({ simple: ['mead', 'mead'], fine: ['dragons', fine] });
-    expect(got).toEqual({ 2: ['mead', pick(2, ['mead'])], 3: [pick(3, [fine]), fine], 4: dealt[4] });
-    expect(checkReply(req, { quarters: { simple: ['mead', 'mead'], fine: ['dragons', fine] } }).bad).toEqual(expect.arrayContaining(['quarters.simple.2', 'quarters.fine.1', 'quarters.rich.1', 'quarters.rich.2']));
-    // the seed's own goods picked out of order still give two different goods
-    expect(land({ simple: ['wine', dealt[2]![0]] })[2]).toEqual([dealt[2]![1], dealt[2]![0]]);
+    // a good answer lands as given (case and spaces forgiven); a pick past the one asked is not taken
+    expect(land({ simple: ['Pipeweed ', 'mead'], fine: ['cages'], rich: ['opium'] })).toEqual({ 2: ['pipeweed'], 3: ['cages'], 4: ['opium'] });
+    // an off-pool good, a missing tier: that slot alone takes the seeded deal's good
+    expect(land({ simple: ['dragons'], fine: ['cages'] })).toEqual({ 2: dealt[2], 3: ['cages'], 4: dealt[4] });
+    expect(checkReply(req, { quarters: { simple: ['dragons'], fine: ['cages'] } }).bad).toEqual(expect.arrayContaining(['quarters.simple.1', 'quarters.rich.1']));
+    expect(checkReply(req, { quarters: { simple: ['dragons'], fine: ['cages'] } }).bad).not.toContain('quarters.fine.1');
     // no answer: the seeded deal stands (the AI-off path)
     expect(land(undefined)).toEqual(dealt);
     // a captive's call asks none (its room is a cell): it keeps the seeded deal

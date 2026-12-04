@@ -37,12 +37,14 @@ export function specificShare(P) {
 // a run is a pure function of its inputs; the derivation's outer fixed point calls it once a pass, so its runs are cached by their inputs
 const CACHE = new Map();
 export function simulate(x) {
-  const key = JSON.stringify([x.forLevel, x.rungs, x.priceT1, x.priceT15, x.treePer, x.treePer15, x.pools, x.mixT15, x.t1Bound, x.X1, x.stock0, x.gold0, x.bio, x.endWeek, x.lowUntil, x.bonusK, x.stepT1, x.stepPrice, x.mixT1, x.atOdds, x.wagePerW, x.roomCaps, x.manpowerBase, Array.from({ length: 8 }, (_, i) => [x.row(i + 1).m, x.row(i + 1).side, x.weeksAt(i + 1)])]);
+  const key = JSON.stringify([x.linen, x.forLevel, x.rungs, x.priceT1, x.priceT15, x.treePer, x.treePer15, x.pools, x.mixT15, x.t1Bound, x.X1, x.stock0, x.gold0, x.bio, x.endWeek, x.lowUntil, x.bonusK, x.stepT1, x.stepPrice, x.mixT1, x.atOdds, x.wagePerW, x.roomCaps, x.manpowerBase, Array.from({ length: 8 }, (_, i) => [x.row(i + 1).m, x.row(i + 1).side, x.weeksAt(i + 1)])]);
   if (!CACHE.has(key)) { if (CACHE.size > 5000) CACHE.clear(); CACHE.set(key, simulate1(x)); }
   return structuredClone(CACHE.get(key));
 }
 function simulate1(x) {
-  const { stepT1 = { share: 0, mix: {} }, stepPrice, mixT1 = {}, mixT15 = mixT1, priceT15 = priceT1, treePer15 = treePer, t1Bound = T.TIER_MID[0] + 1, pools = [Infinity, Infinity], bonusKG = 102, C, row, X1, forLevel, rungs, manpowerBase, priceT1, placeT1, weeksAt, treePer, val, needGood, needBuilding, matsAt, bonusK, wagePerW, roomCaps, stock0 = {}, gold0 = 0, bio = {}, endWeek, lowUntil = endWeek, atOdds = false } = x; // atOdds: the reward check at the engine's odds (R101 books it passed: "luck thing should not be budgeted"), shown apart // lowUntil: the opening holds T1's lows (the T2 walkthrough takes the rest)
+  // linen (R80, D-1103 point 977): a Tailor hand's WP makes perHand WP of linen (its value over its work a unit), which draws flax WP at
+  // flax of each linen WP (its inputs' share); was a 1.05 WP hand and a flax a 2.1 WP linen (D-1055)
+  const { linen = { perHand: 2.1, flax: 1 / 2.1 }, stepT1 = { share: 0, mix: {} }, stepPrice, mixT1 = {}, mixT15 = mixT1, priceT15 = priceT1, treePer15 = treePer, t1Bound = T.TIER_MID[0] + 1, pools = [Infinity, Infinity], bonusKG = 102, C, row, X1, forLevel, rungs, manpowerBase, priceT1, placeT1, weeksAt, treePer, val, needGood, needBuilding, matsAt, bonusK, wagePerW, roomCaps, stock0 = {}, gold0 = 0, bio = {}, endWeek, lowUntil = endWeek, atOdds = false } = x; // atOdds: the reward check at the engine's odds (R101 books it passed: "luck thing should not be budgeted"), shown apart // lowUntil: the opening holds T1's lows (the T2 walkthrough takes the rest)
   const P = C.P, W = L => 1 + T.INCREMENT * (Math.max(1, L) - 1);
   const cal = P.calendar, isHalt = w => { let y = ((((w - 1 + cal.startAt - 1) % cal.yearWeeks) + cal.yearWeeks) % cal.yearWeeks) + 1; for (const s of cal.seasons) { if (y <= s.weeks) return s.halt; y -= s.weeks; } return false; };
   const haltAhead = w => { if (isHalt(w)) return 0; for (let d = 1; d <= cal.forecastWeeks; d++) if (isHalt(w + d)) { let n = 0; while (isHalt(w + d + n)) n++; return n; } return 0; };
@@ -159,19 +161,19 @@ function simulate1(x) {
     const fore = haltAhead(w), halt = isHalt(w), made = {};
     const canMake = (b, g) => standing.has(b) && goodsOf(b).includes(g) && !(halt && haltB.has(b) && FOOD.has(g));
     const buyWp = half ? treePer15 * ((1 - s1) * priceT15[0] + s1 * stepPrice[0]) : treePer * priceT1[0], buyMix = half ? mixT15 : mixT1; // D-1165: the week's half's purchases' goods
-    const net = g => (drawn[g] ?? 0) + (g === 'flax' && standing.has('Tailor') ? (drawn.linen ?? 0) / 2.1 : 0) + (HOME.has(g) ? buyWp * (buyMix[g] ?? 0) : 0);
+    const net = g => (drawn[g] ?? 0) + (g === 'flax' && standing.has('Tailor') ? (drawn.linen ?? 0) * linen.flax : 0) + (HOME.has(g) ? buyWp * (buyMix[g] ?? 0) : 0);
     // the hands follow the draw (the old level ledger's rule, "in proportion to its draw", D-1050), a good the coming winter stops by its
     // forecast weeks more (R104: stocked on the forecast, spread over the forecast's weeks); a good with no opening stock (herbs, linen) first
     const want = g => net(g) * (1 + (FOOD.has(g) && fore ? fore / cal.forecastWeeks : 0));
-    const add = (g, wp, b) => { made[g] = (made[g] ?? 0) + wp * (g === 'linen' ? 1 + T.PRODUCTION_BONUS : 1) * (bio[b] ?? 1); };
-    const give = (wp, pairs) => { let left = wp; for (const [b, g] of pairs.filter(([, g]) => g === 'herbs' || g === 'linen')) { const x = Math.min(left, Math.max(0, want(g) - (made[g] ?? 0))); add(g, x, b); left -= x; }
+    const add = (g, wp, b) => { made[g] = (made[g] ?? 0) + wp * (g === 'linen' ? linen.perHand : 1) * (bio[b] ?? 1); };
+    const give = (wp, pairs) => { let left = wp; for (const [b, g] of pairs.filter(([, g]) => g === 'herbs' || g === 'linen')) { const rate = (g === 'linen' ? linen.perHand : 1) * (bio[b] ?? 1), x = Math.min(left, Math.max(0, want(g) - (made[g] ?? 0)) / rate); add(g, x, b); left -= x; } // the hands the shortfall needs at the good's rate (E-0447 audit: was the shortfall's WP)
       // the rest by the weeks of draw each good holds (a sensible player staffs what runs short; the old weekly ledger's rule, D-1054),
       // a good the coming winter stops counting its halt weeks fewer (R104)
       const rest = pairs.filter(([, g]) => g !== 'herbs' && g !== 'linen' && net(g) > 0), score = g => ((st[g] ?? 0) + (made[g] ?? 0) - (FOOD.has(g) ? fore * net(g) : 0)) / net(g);
       for (let k = 0; k < Math.round(left * 20) && rest.length; k++) { const p = rest.reduce((a, c) => (score(c[1]) < score(a[1]) ? c : a)); add(p[1], 0.05, p[0]); } };
     for (const [b, wp] of Object.entries(work)) { const gs = goodsOf(b).filter(g => canMake(b, g)); if (gs.length) give(wp, gs.map(g => [b, g])); }
     give(squadWp, ['Work Yard', 'Farm', "Hunter's Lodge", 'Tailor'].flatMap(b => goodsOf(b).filter(g => canMake(b, g)).map(g => [b, g])));
-    if (made.linen) { made.linen = Math.min(made.linen, Math.max(0, (st.flax ?? 0) + (made.flax ?? 0)) * 2.1); made.flax = (made.flax ?? 0) - made.linen / 2.1; } // a linen takes a flax (1 of its 2.1)
+    if (made.linen) { made.linen = Math.min(made.linen, Math.max(0, (st.flax ?? 0) + (made.flax ?? 0)) / linen.flax); made.flax = (made.flax ?? 0) - made.linen * linen.flax; } // a linen takes its inputs' share in flax (R80)
     for (const g of ['herbs', 'linen']) if (drawn[g] != null) drawn[g] = Math.min(drawn[g], Math.max(0, (st[g] ?? 0) + (made[g] ?? 0))); // no opening stock: drawn as made
     // D-1103 points 623 and 625 (the designer: "we have gold to "cushion" them right???" / "can you just write for v5 balancing starting rss
     // just do that heuristic?"): the starting goods last until the Market stands; from then a good that would run under 0 is bought at the

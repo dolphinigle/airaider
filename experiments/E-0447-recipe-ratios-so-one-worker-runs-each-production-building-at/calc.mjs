@@ -7,9 +7,13 @@
 import { writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { C, D, T, book, workers, outsideToggles, chainWork, srcOf, PROD, CAPTIVE, G, tierOf, ANCHORS } from './model.mjs';
+import { round2 } from './round2.mjs';
+import { moved } from './model.mjs';
+import { C, D, T, book as bookNow, workers, outsideToggles, chainWork, srcOf, PROD, CAPTIVE, G, tierOf, ANCHORS } from './model.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
+// round 1 is kept as published: rugs at the Tailor (the ledger has since moved them to the Atelier, D-1103)
+const book = (y, ...a) => moved(bookNow(y, ...a), { rugs: 'Tailor' });
 const K = 4;                       // the proposal: every made recipe turns one set of inputs into K units (Claude's pick, to confirm)
 const GATH = ['Farm', 'Pasture', "Hunter's Lodge", 'Work Yard', 'Mine'];
 const sum = xs => xs.reduce((a, x) => a + x, 0);
@@ -126,9 +130,11 @@ const lows = order.filter(b => byB(t21, b).workers < 0.6).map(b => `${b} ${f(byB
 const pTight = [...PROD].filter(b => b !== 'Tailor' && byB(p21, b).workers > 1.25).map(b => `${b} ${f(byB(p21, b).workers, 2)}`).join(', ');
 const pLow = [...PROD].filter(b => byB(p21, b).workers < 0.75).map(b => `${b} ${f(byB(p21, b).workers, 2)}`).join(', ');
 
+const R2 = round2();
+writeFileSync(join(here, 'data2.json'), JSON.stringify(R2.data, null, 1));
 const html = `<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Recipe ratios: one worker per production building at T4</title>
+<title>Recipe ratios: one worker per building</title>
 <style>
 :root { --paper:#f6f0e1; --panel:#fffaf0; --ink:#2b2418; --muted:#6b5f4a; --rule:#d9cdb3; --accent:#8a4b12; --hot:#b3261e; --warm:#9a6a00; --cold:#2f5f8a; }
 * { box-sizing: border-box; }
@@ -158,7 +164,8 @@ ol li, ul li { margin:4px 0; }
 <p class="sub">A paper proposal (no game run, no bench). Read from the repo's balance paper (<code>tools/balance</code>) and the engine's goods data on ${new Date().toISOString().slice(0, 10)}. Numbers re-run with <code>node calc.mjs</code>.</p>
 <div class="tabs" id="tabs"></div>
 
-<section class="tab" data-name="Summary">
+${R2.html}
+<section class="tab" data-name="Round 1">
 <h2>The answer</h2>
 <p><b>Yes, it works, and one number does most of it.</b> At the T4 peak (Lv 21, 250% Effectiveness, every toggle on) the goods the table asks for need <b>${f(t21.total, 1)} workers</b> today, for <b>16</b> goods buildings. So the total already fits "about one worker per building". What does not fit is how the work is spread.</p>
 <div class="box"><b>Today at T4:</b> ${esc(worst)} workers, while ${esc(lows)}. The five gatherers carry ${Math.round(data.gath.today[2] * 100)}% of all the work with 5 of the 16 buildings.</div>

@@ -49,18 +49,19 @@ const fight = (o: Partial<FightInput>): FightInput => ({ level: 5, mercs: [plain
 
 describe('D-0989, D-0992, D-0993: the new goods and the goods page changes', () => {
   // D-1136: rewritten to the real game's goods (the Production Chains page's PLAN, D-1103 points 563-589): the v5 recipes are gone
-  it('bombs (Workshop, pottery + coal + fertilizer), poison (the Alchemy Lab; flowers or mushrooms + moonshine), magic scrolls (Laboratory, parchment + ink + potion) are tier-3 goods with values', () => {
-    expect(GOODS.bombs).toMatchObject({ tier: 3, sources: [{ building: 'Workshop', recipes: [['pottery', 'coal', 'fertilizer']] }] });
+  it('bombs (the Laboratory since D-1103 point 977, pottery + coal + fertilizer), poison (the Alchemy Lab; flowers or mushrooms + moonshine), magic scrolls (Laboratory, parchment + ink + potion) are tier-3 goods with values', () => {
+    expect(GOODS.bombs).toMatchObject({ tier: 3, sources: [{ building: 'Laboratory', recipes: [['pottery', 'coal', 'fertilizer']] }] }); // D-1103 point 977: moved from the Workshop
     expect(GOODS.poison).toMatchObject({ tier: 3, sources: [{ building: 'Alchemy Lab', recipes: [['flowers', 'moonshine'], ['mushrooms', 'moonshine']] }] });
     expect(GOODS['magic scrolls']).toMatchObject({ tier: 3, sources: [{ building: 'Laboratory', recipes: [['parchment', 'ink', 'potion']] }] });
     // more than a gathered unit at its standard unit (value a unit / unit size): its inputs and work (data/balance.json; E-0376 shrank the units)
     for (const g of ['bombs', 'poison', 'magic scrolls']) expect(goodValue(g) / (balanceJson.goods as Record<string, { size: number }>)[g]!.size).toBeGreaterThan(1);
   });
-  it('the Laboratory comes at tier 3 and starts with magic scrolls; the essences and strong fertilizer stay tier-4 recipes; its toggles Reagents, Spellbooks, Focus Crystals', () => {
+  it('the Laboratory comes at tier 3 and starts with magic scrolls; glassware and bombs are its tier-3 recipes (D-1103 point 977), the essences stay tier-4 recipes; its toggles Reagents, Spellbooks, Focus Crystals', () => {
     const lab = BUILDINGS.Laboratory!;
     expect(buildTier('Laboratory')).toBe(3);
     expect(lab.base.goods).toEqual(['magic scrolls']);
-    expect(lab.upgrades.filter(u => u.kind === 'yield').every(u => u.tier === 4)).toBe(true);
+    // D-1103 point 977: glassware (from the Smithy) and bombs (from the Workshop) moved in as tier-3 recipes; the essences stay tier 4
+    expect(lab.upgrades.filter(u => u.kind === 'yield').map(u => [u.good, u.tier])).toEqual([['glassware', 3], ['bombs', 3], ['lightning essence', 4], ['frost essence', 4], ['fire essence', 4], ['dark essence', 4]]);
     expect(lab.upgrades.filter(u => u.kind === 'toggle').map(u => [u.name, u.tier, u.kind === 'toggle' ? u.consumes : []])).toEqual([['Reagents', 3, ['potion']], ['Focus Gems', 4, ['gems']]]); // D-1136: DEFAULT.toggles
   });
   it('the Mine has Blasting (bombs, T3) in place of Iron Tools; the Torture Chamber has Venom (poison) in place of Practice weapons in Discipline tier 3', () => {

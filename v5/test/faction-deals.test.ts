@@ -231,8 +231,9 @@ describe('the board and the office (D-1103 points 397-402)', () => {
     // D-1178: the relic row deals from week 1 (no Forge gate), so relic tickets join the 400 pulls and the kinds moved
     // D-1179: the relic weight 1.33 → 0.181 (one relic a merc, less the Reliquary's), the other weights refitted: the kinds moved again
     // D-1103 points 710-711 (the Reliquary outside R63, the relic weight 0.181 → 0.335; the toggles back): the kinds moved again
-    expect(kinds).toEqual({ attrTrade: 1, box: 15, favour: 44, goods: 69, heal: 4, 'raise:best': 1, 'raise:specific': 10, 'raise:volatile': 1, recruit: 16, relic: 8,
-      'skillXp:generic': 16, 'skillXp:random': 82, 'skillXp:specific': 33 });
+    // D-1103 point 977 (P.loot.ticketWeights refitted on the paper: recruit 0.189 → 0.41, relic 0.335 → 0.977; the goods' values re-derived): the kinds moved again
+    expect(kinds).toEqual({ box: 18, favour: 42, goods: 61, heal: 1, 'raise:specific': 10, 'raise:volatile': 1, recruit: 24, relic: 26,
+      'skillXp:generic': 15, 'skillXp:random': 58, 'skillXp:specific': 27 });
   });
   it('a won faction quest pays its free favour; a lost one pays none', () => {
     const s = withFavour({ woods: 40 }), q = makeBoard(s)[0]!;
@@ -260,10 +261,12 @@ describe('the board and the office (D-1103 points 397-402)', () => {
       for (const o of s.contracts.offers) if (o.faction) got.push({ kind: o.kind, f: o.faction.id, text: o.text, favour: o.faction.favour });
     }
     expect(got).toEqual([
-      { f: 'isles', favour: { isles: 0.1 }, kind: 'supply', text: 'Atmojo, trade captain of Southern Isles, wants 1 wood for 13 gold.' },
+      // D-1103 point 977: a T1 unit is 0.379 WP (was 1), so the bundle is 3 wood for about the same WP
+      { f: 'isles', favour: { isles: 0.1 }, kind: 'supply', text: 'Atmojo, trade captain of Southern Isles, wants 3 wood for 14 gold.' },
       // D-1136: the base's own goods (ownGoods) hold every line's build materials now, so the Supplies' goods moved
-      { f: 'empire', favour: { empire: 0.1 }, kind: 'supply', text: 'Wushan, court scribe of Eastern Empire, wants 1 stone for 13 gold.' },
-      { f: 'empire', favour: { empire: 0.2 }, kind: 'supply', text: 'Wushan, court scribe of Eastern Empire, wants 1 iron for 34 gold + 1 Eastern Empire favour.' /* D-1103 points 710-711: the seeded name moved */ }, // D-1179: the envoy's name moved (was Bo) // D-1139: S an offer re-derived (contracts.surplusWp), its favour 0.2; D-1178: the envoy's name moved with the dice
+      { f: 'empire', favour: { empire: 0.1 }, kind: 'supply', text: 'Wushan, court scribe of Eastern Empire, wants 3 stone for 14 gold.' },
+      // D-1103 point 977: iron's unit is 0.916 WP (was 3.15), so one iron (the floor) pays 11 gold, its surplus under a tenth of a favour point
+      { f: 'empire', favour: { empire: 0 }, kind: 'supply', text: 'Wushan, court scribe of Eastern Empire, wants 1 iron for 11 gold.' /* D-1103 points 710-711: the seeded name moved */ }, // D-1179: the envoy's name moved (was Bo) // D-1139: S an offer re-derived (contracts.surplusWp), its favour 0.2; D-1178: the envoy's name moved with the dice
     ]); // a tier-1 office at threat Lv 1: one Supply a week, S about 3 gold (paid in gold: under a favour point)
   });
 });

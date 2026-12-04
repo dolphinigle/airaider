@@ -98,7 +98,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(job('Infirmary', 1).kind).toBe('patient');
     expect([job('Laboratory').name, job('Laboratory').skill]).toEqual(['Mage', 'Magic']); // D-0574: the one Magic building
     expect([job('Shrine').name, job('Shrine').skill]).toEqual(['Priest', 'Spirit']);
-    expect(BUILDINGS.Laboratory!.upgrades.filter(u => u.kind === 'yield').map(u => u.good)).toEqual(['lightning essence', 'frost essence', 'fire essence', 'dark essence']); // D-0992: magic scrolls first, every essence a tier-4 recipe; D-1103 point 583: strong fertilizer removed
+    expect(BUILDINGS.Laboratory!.upgrades.filter(u => u.kind === 'yield').map(u => u.good)).toEqual(['glassware', 'bombs', 'lightning essence', 'frost essence', 'fire essence', 'dark essence']); // D-0992: magic scrolls first, every essence a tier-4 recipe; D-1103 point 583: strong fertilizer removed; point 977: glassware and bombs moved in
     for (const b of ['Icehouse', 'Pyre', 'Ritual Site']) expect(BUILDINGS[b], b).toBeUndefined();
     for (const b of ['War Room', 'Prison', 'Thrall Mess', 'Discipline Yard', "Broker's Hall", 'Contracts Office', 'Market']) expect(JOBS[b]).toEqual([]); // D-1094 point 35, D-1096 point 38: no Job; D-1122 (D-1103 point 356): the Market's Trader is gone
     expect([job('Embassy').name, job('Embassy').skill, job('Embassy').max]).toEqual(['Envoy', 'Negotiation', null]); // D-1122: Negotiation's Job, capped at half the factions in its tree
@@ -116,7 +116,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(s.base.research).toContain('Mess Hall');
     expect(s.gold).toBe(gold - buildCost('Mess Hall').gold);
     expect(buildCost('Mess Hall').materials).toEqual(['wood']); // D-1165: a build is a T1 purchase, the Halls line's T1 row wood alone
-    expect(s.stock.wood).toBeCloseTo(wood - buildCost('Mess Hall').wp);
+    expect(s.stock.wood).toBeCloseTo(wood - buildCost('Mess Hall').wp / goodValue('wood')); // D-1103 point 977: the WP in wood's units (a unit is no longer 1 WP)
     expect(prestigeInUse(s)).toBe(inUse + researchCost(s, 'Mess Hall')); // held by its entry, as the research's was
     const g2 = s.gold;
     s.stock.flax = 10; // its seed (D-0305)
@@ -349,7 +349,7 @@ describe('work and production (B9–B14, B28)', () => {
     s.gold = 0; // no grain and no gold for it
     expect(refused(s, { t: 'buy', building: 'Farm', node: 'yield:grain' })).toBe(true);
     s.gold = g0;
-    s.stock.grain = 3;
+    s.stock.grain = P.base.seedUnits; // D-1103 point 977: the seed is 8 units now (was 3)
     run(s, { t: 'buy', building: 'Farm', node: 'yield:grain' });
     expect(s.stock.grain).toBe(0);
     expect(g0 - s.gold).toBe(grain.gold);
@@ -362,7 +362,7 @@ describe('work and production (B9–B14, B28)', () => {
     expect(refused(t, { t: 'buy', building: 'Farm', node: 'yield:grain' })).toBe(true);
     expect(t.gold).toBe(before);
     expect(t.stock.grain).toBe(1);
-    expect(shortOf(t, grain)).toEqual(['2 grain (the seed)']);
+    expect(shortOf(t, grain)).toEqual([`${P.base.seedUnits - 1} grain (the seed)`]); // D-1103 point 977: seedUnits 8 (was 3)
   });
   it('D-0644: a new game at zero water can buy the water yield with what it starts with', () => {
     const s = newGame({ seed: 3 });
@@ -933,10 +933,11 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
 });
 
 describe('goods (B19, B20, B31)', () => {
-  it('balance-numbers.md "goods": a gathered unit is its work; a made good is (its inputs + its work) x 1.05', () => {
-    expect(goodValue('vegetables')).toBe(1); // gathered from nothing
-    const size = (g: string): number => (balanceJson.goods as Record<string, { size: number }>)[g]!.size; // E-0380: linen's standard unit is derived (0.5 now)
-    expect(goodValue('linen') / size('linen')).toBeCloseTo((goodValue('flax') / size('flax') + 1) * 1.05); // flax -> linen: 2.1 a whole unit
+  it('balance-numbers.md "goods": a gathered unit is its work; a made good is its inputs + its work (D-1103 point 972: no 5% chain bonus)', () => {
+    expect(balanceJson.productionBonus).toBe(0); // D-1103 point 972: "you can ditch the 5%"
+    expect(goodValue('vegetables')).toBeCloseTo(unitWork('vegetables', []), 3); // gathered from nothing
+    expect(goodValue('vegetables')).toBe(P.morale.levelWp[0]); // D-1103 points 974, 977: a T1 need good's unit is a merc-week of the T1 item (was 1 WP)
+    expect(goodValue('linen')).toBeCloseTo(inputUnits('linen', ['flax'], 'flax') * goodValue('flax') + unitWork('linen', ['flax']), 2); // flax -> linen
     expect(goodValue('feast')).toBeGreaterThan(goodValue('vegetables'));
   });
   it('B19: goods never sell for gold; the Market prices a goods ware at the markup', () => {
@@ -957,10 +958,10 @@ describe('goods (B19, B20, B31)', () => {
 });
 
 describe('D-0800: one value for every price, the cheapest recipe, toggles charged on the work used', () => {
-  // every recipe of a good turns its inputs and its work into the same value: (inputs at their units + work) x 1.05 = the good's value
+  // every recipe of a good turns its inputs and its work into the same value: inputs at their units + work = the good's value (D-1103 point 972: the x 1.05 gone)
   const recipeAt = (g: string, r: string[]): number => r.reduce((a, x) => a + goodValue(x) * inputUnits(g, r, x), 0) + unitWork(g, r);
   it('balance-numbers.md "goods": every recipe of a good is equally effective', () => {
-    for (const g of Object.keys(GOODS)) for (const src of GOODS[g]!.sources) for (const r of src.recipes) expect(recipeAt(g, r) * 1.05, `${g} <- ${r.join('+')}`).toBeCloseTo(goodValue(g), 1);
+    for (const g of Object.keys(GOODS)) for (const src of GOODS[g]!.sources) for (const r of src.recipes) expect(recipeAt(g, r) * (1 + balanceJson.productionBonus), `${g} <- ${r.join('+')}`).toBeCloseTo(goodValue(g), 1);
   });
   it('the Market prices every goods ware at the markup over its value, so the stall never sells at or below the making cost', () => {
     const s = rich();

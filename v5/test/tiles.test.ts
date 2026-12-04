@@ -138,12 +138,14 @@ describe('D-0549: prices, paint and buyTile', () => {
 
 describe('D-0549: the Auto planner (lowest stock first until the target)', () => {
   it('paints each tile the work reaches with the good lowest in stock, counting what the tiles before it make', () => {
-    const s = game({ wood: 3, water: 1 }), b = s.base.buildings['Work Yard']!;
+    // stocks in tiles' worth: a full tile makes tileYield units (D-1103 point 977: 2.64 units of a 0.379 WP gathered good; was 1 at 1 WP)
+    const tw = tileYield('wood', 1), tr = tileYield('water', 1);
+    const s = game({ wood: 3 * tw, water: 1 * tr }), b = s.base.buildings['Work Yard']!;
     b.nodes['yield:water'] = 1;
     b.tiles = ['wood', 'wood', 'wood', 'wood', 'wood'];
-    b.targets = { water: 2.5 };
+    b.targets = { water: 2.5 * tr };
     const { tiles, reach } = autoPaint(s, b, { workers: W(3.5), eff: 1 });
-    // water 1 < wood 3: water (to 2); water 2 < 3: water (to 2.5, its target, half a tile); then wood
+    // water 1 < wood 3 (in tiles): water (to 2); water 2 < 3: water (to 2.5, its target, half a tile); then wood
     expect(tiles).toEqual(['water', 'water', 'wood', 'wood', 'wood']);
     expect(reach).toBe(4);
     expect(autoPaint(s, b, { workers: W(3.5), eff: 1, goods: ['wood'] }).tiles).toEqual(['wood', 'wood', 'wood', 'wood', 'wood']);

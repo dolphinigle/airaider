@@ -93,7 +93,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // D-1178: a captive's Resistance (D-1188: won over in the Training Pit's Obedience lesson, was the Warden's) keeps the old Forge need table's own written method (1★ a skill-3 worker in a bare building, 5★ a
   // skill-15 one with every step and upgrade); its inputs were the Forge's mods, frozen here as numbers when the Forge was removed
   OLD_FORGE_MODS: { tierStep: 0.05, upgrade: 0.25 },
-  OLD_MORALE_POINTS: { traits: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 } }, // D-1178: the Blessed relic trait is gone                                         // the display scale: 1 WP = 10 Morale = 10 Terror = 10 Prestige = 10 gold
+  OLD_MORALE_POINTS: { traits: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2, Avatar: 2 } }, // D-1178: the Blessed relic trait is gone; D-1103 point 911: the avatar's +2 (it was only in params.ts, so the E-0447 re-apply dropped it)                                         // the display scale: 1 WP = 10 Morale = 10 Terror = 10 Prestige = 10 gold
   // RATION_WP (a token 0.025 WP) was a tunable: deleted, D-1045. The designer: "ration use is incredibly low? i thought the balancer says
   // we do soemthing like: 1.0 WP spent on consumption for merc, dividied by T1 needs shouldnt it be 0.2 per goods?" A tier-1 item (and the
   // ration that stands in for it) draws a merc's WP over the tier-1 basic needs, capped at the T1 peak's item: 0.2 at Lv 1, the peak's
@@ -128,20 +128,31 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   UNMET_ITEMS: { Food: 1, Drink: 1, Hygiene: 0.5, Clothing: 0.5 }, // an unmet basic need costs this many tier-1 items' Morale (D-0546 kept its 2 : 1)
   ROOM_RELIC_SHARE: 0.05,                                    // an expected room relic gives this share of the Morale its level needs, at the tier the slots open (as the split's 5% at Lv 11)
 
-  // ---- goods (designer: 1 wood = 1 WP; "(inputs + work) x (1 + bonus)"; every recipe equally effective)
-  PRODUCTION_BONUS: 0.05,
-  RAW_VALUE: { gems: 4 },  // the designer (D-1046): "maybe id change gems base value to 4 (so that when mining it just produces less per tile)"                                             // a raw good's base value in WP where it is not 1 (none needed: no indicator asked for one)
-  // The linen rule (designer: a draw far off means the unit is too big; "make a unit smaller: its makers yield more units a WP, recipes
-  // ask more units"): a consumed need good's unit is halved until one merc-week of its own tier's item draws more than DRAW_MIN units.
-  // Durables (bowls, tools) and build materials keep the natural unit: they are worn, not eaten, and build prices stay readable.
-  // moved, pass 1: 0.5 -> 0.1. A tier's kind budget is split over 23 to 58 options, so one item draws about 0.2 WP a merc-week; at 0.5
-  // ("about one a merc-week") a feast became 1/64 of a standard one, its recipe 0.016 honey, and a T4 battle item 490 spirit essence.
-  // At 0.1 the units are 1, 1/2, 1/4 or 1/8, a merc draws 0.1 to 0.2 a week (the company of 15 to 33 a few units) and an item 15 to 60.
+  // ---- goods (designer: "(inputs + work) x (1 + bonus)"; every recipe equally effective; R79, R80)
+  // D-1103 point 972, the designer: "actually with this change i think you can ditch the 5%": a good's value is exactly the WP that makes
+  // it (was 0.05, "eg 5%/10%")
+  PRODUCTION_BONUS: 0,
+  // D-1103 points 972, 973, 977 (E-0447): the recipe split. A recipe takes a set of its inputs (one standard unit each) per RECIPE_YIELD
+  // standard units made at 1 WP of work a unit, i.e. a quarter set of inputs per WP of the maker's work. The designer: "i think "n" is
+  // correct, but it should instead be things like 0.25 wood -> 1 clothes instead of 1 wood -> 4 clothes" (written per unit made, R79's
+  // consumption unit). 4: E-0447's best whole number (every production building about one worker at Lv 21, the Tailor two); Claude's,
+  // the designer's "go ahead and implement eveyrthing" (point 977)
+  RECIPE_YIELD: 4,
+  RAW_VALUE: { gems: 4 },  // the designer (D-1046): "maybe id change gems base value to 4 (so that when mining it just produces less per tile)"; gems are made since D-1139, so no gathered good reads it
+  // R79's check (the consumption unit, D-1103 points 974, 977, replaced the linen rule's halving): a merc-week of a need good's item draws
+  // over DRAW_MIN units (pass 1's 0.1; today every merc item draws a unit or more and a thrall's half a unit)
   DRAW_MIN: 0.1,
-  // a toggle's good: its unit is halved until one worker's toggle at its tier's middle level draws TOGGLE_MIN units (the toggle table's lower
-  // bound, Claude's: the same check flags a toggle under 0.2 or over 60 units a week; D-1055, was a hidden constant in derive.mjs)
+  // R18's lower bound: one worker's toggle at its tier's middle level draws at least TOGGLE_MIN units (Claude's, D-1055; the upper 60 is the
+  // same check's); was also the toggle goods' halving bound (D-1051), gone with the linen rule (point 977)
   TOGGLE_MIN: 0.2,
-  SIZE_OVERRIDE: {},                                         // a good's unit size set by hand (none)
+  // R124, the designer's law (D-1103 point 980): "morale should still take the same amt of WP to fulfill": the item sizes (morale.levelWp)
+  // as the law found them (HEAD's derivation when the law was given, 2026-12-04); R124 checks the derivation still gives them
+  LAW1_LEVEL_WP: [0.379, 1.239, 2.664, 5.513],
+  // R125, the designer's law (D-1103 point 980): "we want roughly even workers at the production buildings at T4": the band each production
+  // building's places at Lv 21 sit in (Claude's, to confirm); the Tailor two (point 976), the Scriptorium its accepted 0.4 (point 977)
+  LAW2_BAND: { each: [0.6, 1.45], Tailor: [1.6, 2.4], Scriptorium: [0.35, 1.45] },
+  // D-1103 point 977: a seeded yield upgrade costs its good's SEED_WP (D-0305, D-0308's 3 units of a 1 WP gathered good) in units: 8 at X1
+  SEED_WP: 3,
 
   // ---- quests (designer's one quest table)
   // pack: the balanced pack's item tiers, one item a merc of the difficulty's squad (D-1104: medium one T1 a merc; D-1105: medium's squad
@@ -157,7 +168,10 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   ITEM_WP: [1 / 3, 1 / 3, 1.3, 4.2],                         // a battle item's budget in merc WP by its tier, before the Arsenal's discount
 
   // ---- time and progress (designer)
-  PURCHASES: [2, 1.5, 1, 0.5],                               // purchases a week by tier (D-1103 point 673's 2 / 2 / 1.5 / 1 withdrawn by point 675: the reward check was the issue)
+  // purchases a week by tier. D-1103 point 979, the designer: "pls fix T2, T3, and T4 so ithe bought per week is roughlY: T1 is perfect at 2.
+  // T2 should be increased to 2 (its a bit too slow). T3 increased to 1.5, T4 to 1. so weeks in tier goal is roguhly, 50, then 60, then 100,
+  // then 300-400 (this is the "endgame")" (was 2 / 1.5 / 1 / 0.5; point 673's 2 / 2 / 1.5 / 1 had been withdrawn by point 675)
+  PURCHASES: [2, 2, 1.5, 1],
   SIDE_PEG: 0.5,                                             // side incomes = this x the weekly quest's whole surplus over its 1x part (D-1058); the designer: "for now peg side income to be half or a third of quest surplus", "side income should NEVER exceed quest surplus"
   PROGRESS_SHARE: 0.25,                                      // a check target only
   BOUGHT: 0.8,                                               // the share of a tier's purchases bought by its peak (Claude's)
@@ -219,7 +233,8 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // ---- the opening
   START_BUILDINGS: ['Dormitory', 'Work Yard', 'War Room'], STARTERS: 3,
   // D-1100 point 5, the designer: "wood is particularly important because it gates buildings, so you have to have a decent supply at first. i
-  // suggest starting with 10 wood as starting point.": the starting wood is the larger of this and the derived lowest point (R26)
+  // suggest starting with 10 wood as starting point.": the starting wood is the larger of this and the derived lowest point (R26). In WP
+  // since D-1103 point 977 (10 wood at 1 WP a wood; a wood is X1 now, so the floor is 10 / X1 units)
   START_WOOD: 10,
   // ---- the events (D-1129, balance.md R112, R113): the designer's paces, verbatim in D-1103 point 487: "(3) 1 every 24 weeks, can be less
   // -- it should "share" pool with the other events." (the escape attempt) and "on average maybe one raid every 18 weeks" (a faction in debt)

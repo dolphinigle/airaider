@@ -1,6 +1,6 @@
 // Bugs found by playing the text UI (E-0039 playtest rounds): one test per fix.
 import { forCmd, forPick, toBoard } from './board';
-import { itemDrawShare } from '../src/engine/base/tree';
+import { goodValue, itemDrawShare } from '../src/engine/base/tree';
 import { describe, expect, it } from 'vitest';
 import { hardGame, openBeds, roomyHold } from './unlock-helpers';
 import { choices, dealtStar, injuryStarText, newGame, step } from '../src/engine';
@@ -39,13 +39,14 @@ describe('E-0039 playtest r2 fixes', () => {
     expect(shortOf(s, c)).toContain('3 water (the seed)');
     expect(short).toContain('have 1');
     s.stock.water = 3;
-    s.stock.wood = 10;
+    s.stock.wood = c.wp / goodValue('wood'); // D-1103 point 977: wood's units for the cost's WP (a unit is 0.379 WP now; was 10 at 1 WP)
     const ok = costText(c, s);
     expect(ok).toContain('water 3 (the seed, in stock)'); // D-0491: game words, the good first ("seed 3 water" read as weird)
-    expect(ok).toContain('wood 4'); // one material in its units, not "4 WP of wood"
+    const r1 = (x: number): number => Math.round(x * 10) / 10;
+    expect(ok).toContain(`wood ${r1(c.wp / goodValue('wood'))}`); // one material in its units, not "4 WP of wood" (D-1103 point 977: 10.6 units, was 4 at 1 WP)
     expect(ok).not.toContain('have');
     expect(costText(c)).toContain('water 3 (the seed)'); // without the state
-    expect(costText({ ...c, materials: ['iron', 'clay'] })).toContain('iron 0.6 · clay 2'); // D-1136: several, each required: each its share in its units
+    expect(costText({ ...c, materials: ['iron', 'clay'] })).toContain(`iron ${r1(c.wp / 2 / goodValue('iron'))} · clay ${r1(c.wp / 2 / goodValue('clay'))}`); // D-1136: several, each required: each its share in its units (D-1103 point 977: the units re-sized)
   });
 
   it('a build choice names its one price, its Prestige included (D-1192: no research step of its own)', () => {
@@ -347,7 +348,7 @@ describe('E-0042 playtest round 6 fixes', () => {
     expect(end().label).toMatch(/vegetables [\d.]+ of [\d.]+/);
     // no cascade: with Meat served and meat short, vegetables still draw only their own X (D-0927: each item its own; meat out moves nothing)
     s.base.flows = {};
-    s.stock.planks = 100; s.stock.furniture = 100; s.stock.hides = 1; // D-1103 points 619, 622: the Mess Hall's T2 step pays wood + hides (the Halls line); planks and furniture for the toggle
+    s.stock.planks = 100; s.stock.furniture = 100; s.stock.hides = 1 / goodValue('hides'); // 1 WP of hides (D-1103 point 977: a unit is 0.379 WP now); D-1103 points 619, 622: the Mess Hall's T2 step pays wood + hides (the Halls line); planks and furniture for the toggle
     run(s, [{ t: 'buy', building: 'Mess Hall', node: 't2' }, { t: 'buy', building: 'Mess Hall', node: 'toggle:Meat' }]); // D-1136: meat, a Food T2 good (was fruit)
     s.stock.hides = 0; // the step's hides only: no Quarters served here
     const need = s.roster.mercs.length * itemDrawShare('Food', 'vegetables', 1);

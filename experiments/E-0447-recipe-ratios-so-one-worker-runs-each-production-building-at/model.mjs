@@ -18,11 +18,11 @@ export const G = Object.fromEntries(C.goods.map(g => [g.name, g]));
 export const tierOf = L => (L <= 6 ? 1 : L <= 11 ? 2 : L <= 16 ? 3 : 4);
 export const toggles = name => C.buildings.find(b => b.name === name).nodes.filter(n => n.kind === 'toggle' && !n.item && n.consumes?.[0]);
 
-/** A recipe book in STANDARD units: for each good, its value a standard unit and each source recipe's yield (outputs a set of
- *  inputs, one standard unit of each input in the set) and own work a standard unit. `yieldOf(good, recipe, inputsValue)` gives a
- *  recipe's yield (today 1). R80: a made good's value = (its dearest recipe's inputs a unit + 1 work) x (1 + bonus); every other
- *  recipe makes the same value with more work (work = value / (1 + bonus) - inputs a unit). */
-export function book(yieldOf = () => 1) {
+/** A recipe book. Each good: its value a unit and, per source recipe, `inputs` (units of each input a unit made) and `work` (WP of
+ *  the maker's work a unit). `book(yieldOf, bonus)` builds it in STANDARD units (round 1): a recipe turns one standard unit of each
+ *  input into `yieldOf(...)` units (today 1); R80: a made good's value = (its dearest recipe's inputs a unit + 1 work) x (1 + bonus);
+ *  every other recipe makes the same value with more work (work = value / (1 + bonus) - inputs a unit). */
+export function book(yieldOf = () => 1, bonus = BONUS) {
   const v = {}, walking = new Set();
   const recsOf = g => (G[g]?.sources ?? []).flatMap(s => s.recipes.filter(r => r.length).map(r => ({ building: s.building, recipe: r })));
   const val = g => {
@@ -30,7 +30,7 @@ export function book(yieldOf = () => 1) {
     if (walking.has(g)) return 1;
     walking.add(g);
     const rs = recsOf(g);
-    const x = rs.length ? (Math.max(...rs.map(r => { const I = sum(r.recipe.map(val)); return I / yieldOf(g, r.recipe, I, r.building); })) + 1) * (1 + BONUS) : (T.RAW_VALUE[g] ?? 1);
+    const x = rs.length ? (Math.max(...rs.map(r => { const I = sum(r.recipe.map(val)); return I / yieldOf(g, r.recipe, I, r.building); })) + 1) * (1 + bonus) : (T.RAW_VALUE[g] ?? 1);
     walking.delete(g);
     return (v[g] = x);
   };
@@ -38,24 +38,57 @@ export function book(yieldOf = () => 1) {
   for (const g of C.goods) {
     const V = val(g.name), sources = [];
     for (const s of g.sources) for (const r of (s.recipes.length ? s.recipes : [[]])) {
-      if (!r.length) { sources.push({ building: s.building, recipe: [], yield: 1, inPerUnit: 0, work: V }); continue; }
+      if (!r.length) { sources.push({ building: s.building, recipe: [], yield: 1, inPerUnit: 0, inputs: {}, work: V }); continue; }
       const I = sum(r.map(val)), y = yieldOf(g.name, r, I, s.building);
-      sources.push({ building: s.building, recipe: r, yield: y, inPerUnit: I / y, work: V / (1 + BONUS) - I / y });
+      sources.push({ building: s.building, recipe: r, yield: y, inPerUnit: I / y, inputs: Object.fromEntries(r.map(x => [x, 1 / y])), work: V / (1 + bonus) - I / y });
+    }
+    out[g.name] = { name: g.name, tier: g.tier, value: V, sources };
+  }
+  return out;
+}
+/** The same book with each good's unit made `size(g)` standard units: a unit's inputs and work scale with its size and the
+ *  inputs' own sizes (q' = q x s_g / s_i, w' = w x s_g, V' = V x s_g). The WP shares of every step are untouched. */
+export function rescale(B, size) {
+  const out = {};
+  for (const [g, x] of Object.entries(B)) { const s = size(g);
+    out[g] = { ...x, value: x.value * s, size: s, sources: x.sources.map(src => ({ ...src, inputs: Object.fromEntries(Object.entries(src.inputs).map(([i, q]) => [i, (q * s) / size(i)])), work: src.work * s })) }; }
+  return out;
+}
+/** A book written per unit by a rule: `rule(good)` gives { work, sets } a unit (sets: units of each input a unit takes), value =
+ *  inputs + work (no bonus) at the dearest recipe; a cheaper recipe of the same good takes more work (R80). */
+export function bookPerUnit(rule) {
+  const v = {}, walking = new Set();
+  const recsOf = g => (G[g]?.sources ?? []).flatMap(s => s.recipes.filter(r => r.length).map(r => ({ building: s.building, recipe: r })));
+  const val = g => {
+    if (v[g] != null) return v[g];
+    if (walking.has(g)) return 1;
+    walking.add(g);
+    const rs = recsOf(g), ru = rule(g);
+    const x = rs.length ? Math.max(...rs.map(r => ru.sets * sum(r.recipe.map(val)))) + ru.work : (T.RAW_VALUE[g] ?? 1);
+    walking.delete(g);
+    return (v[g] = x);
+  };
+  const out = {};
+  for (const g of C.goods) {
+    const V = val(g.name), ru = rule(g.name), sources = [];
+    for (const s of g.sources) for (const r of (s.recipes.length ? s.recipes : [[]])) {
+      if (!r.length) { sources.push({ building: s.building, recipe: [], inputs: {}, work: V }); continue; }
+      sources.push({ building: s.building, recipe: r, inputs: Object.fromEntries(r.map(x => [x, ru.sets])), work: V - ru.sets * sum(r.map(val)) });
     }
     out[g.name] = { name: g.name, tier: g.tier, value: V, sources };
   }
   return out;
 }
 
-/** Spread `units` (standard units) of good g down its chain: the first source, its first recipe with inputs (as derive.mjs's
- *  places do), adding each building's work. */
+/** Spread `units` of good g down its chain: the first source, its first recipe with inputs (as derive.mjs's places do), adding
+ *  each building's work; an input's units are the recipe's inputs a unit times the units made. */
 export const srcOf = (B, g) => { const gd = B[g], first = gd.sources[0].building; return gd.sources.find(s => s.building === first && s.recipe.length) ?? gd.sources[0]; };
 function spreadInto(B, at, g, units, depth = 0, split = null) {
   const gd = B[g]; if (!gd || depth > 10) return;
   const src = srcOf(B, g);
   at[src.building] = (at[src.building] ?? 0) + units * src.work;
   if (split) { const k = depth ? 'input' : 'final'; split[k][src.building] = (split[k][src.building] ?? 0) + units * src.work; }
-  for (const i of src.recipe) spreadInto(B, at, i, units / src.yield, depth + 1, split);
+  for (const i of src.recipe) spreadInto(B, at, i, units * src.inputs[i], depth + 1, split);
 }
 /** The work at each building (WP) to make `wp` WP of good g (split: the work on the final good vs on its inputs, by building). */
 export function chainWork(B, g, wp, split = null) { const at = {}; spreadInto(B, at, g, wp / B[g].value, 0, split); return at; }
@@ -109,4 +142,30 @@ export function outsideToggles(L) {
     const act = toggles(b.name).filter(n => n.tier <= t);
     return { building: b.name, W, wp: act.length * net * W, goods: act.map(n => n.consumes[0]) };
   });
+}
+
+/** A book whose value a unit is fixed by a rule (`valueOf(good)`: option D, a made good's value by its tier), each recipe taking
+ *  `frac` of its input set a unit; the maker's work is the rest (value - inputs a unit), so a cheaper recipe takes more work (R80). */
+export function bookFixed(valueOf, frac) {
+  const made = g => G[g].sources.some(s => s.recipes.some(r => r.length));
+  const V = g => (made(g) ? valueOf(g) : (T.RAW_VALUE[g] ?? 1));
+  const out = {};
+  for (const g of C.goods) {
+    const v = V(g.name), sources = [];
+    for (const s of g.sources) for (const r of (s.recipes.length ? s.recipes : [[]])) {
+      if (!r.length) { sources.push({ building: s.building, recipe: [], inputs: {}, work: v }); continue; }
+      sources.push({ building: s.building, recipe: r, inputs: Object.fromEntries(r.map(x => [x, frac])), work: v - frac * r.reduce((a, x) => a + V(x), 0) });
+    }
+    out[g.name] = { name: g.name, tier: g.tier, value: v, sources };
+  }
+  return out;
+}
+
+/** A book with goods moved to another building (`moves`: { good: building }): every source of the good at its first building
+ *  is made at the new one instead (same recipe, same shares). */
+export function moved(B, moves) {
+  const out = {};
+  for (const [g, x] of Object.entries(B)) { const to = moves[g]; if (!to) { out[g] = x; continue; }
+    const from = x.sources[0].building; out[g] = { ...x, sources: x.sources.map(s => (s.building === from ? { ...s, building: to } : s)) }; }
+  return out;
 }

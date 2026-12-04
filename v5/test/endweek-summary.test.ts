@@ -3,13 +3,13 @@
 import { describe, expect, it } from 'vitest';
 import { bedsInfirmary, openBeds } from './unlock-helpers';
 import { P, endWeekSummary, healFee, newGame, previewWeek, weekPlan, type GameState } from '../src/engine';
-import { makeBuilding } from '../src/engine/base';
+import { goodValue, makeBuilding } from '../src/engine/base';
 import { endWeekText } from '../src/cli/screens/contracts';
 
 function fixture(): GameState {
   const s = newGame({ seed: 179772 });
   s.screen = { name: 'base' };
-  s.stock = { wood: 10, vegetables: 10 };
+  s.stock = { wood: 10 / goodValue('wood'), vegetables: 10 / goodValue('vegetables') }; // 10 WP each (D-1103 point 977: a T1 unit is 0.379 WP now, was 1)
   ['Work Yard', 'Workshop'].forEach((name, i) => {
     const b = s.base.buildings[name] ??= makeBuilding(name), m = s.roster.mercs[i]!;
     b.jobs[0]!.workers = [m.id];

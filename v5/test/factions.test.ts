@@ -112,15 +112,16 @@ describe('the value lane (points 375, 381-382, 427)', () => {
     const gifts = lines.filter(l => l.includes('sends a gift'));
     expect(gifts).toEqual([
       // D-1136: the seed's draws moved with the goods rework (the goods pool and the faction goods by goodsFrom)
-      'week 8: Elven Woods sends a gift (favour 40): 678 gold.', // D-1212: the RNG stream moved (two fewer body axes), so the pulls moved (was Lore XP 2★ + 69 gold, then 46 pottery + 3 gold); D-1185: the board draws no Resist star, so the pulls moved (was 678 gold, then Ranged XP 2★ + 94 gold); D-1179: the weights refitted moved the pulls (was Lore XP 2★ + 97 gold, then 46 pottery + 3 gold); point 399: its own Skill XP at Uncommon; D-1139: the Skill XP scale fell (3.24), so more of the pull is gold (was 147)
-      'week 16: Elven Woods sends a gift (favour 40): Ranged XP 2★ (Uncommon) + 94 gold.',
+      'week 8: Elven Woods sends a gift (favour 40): 230 vegetables (Common) + 2 gold.', // D-1103 points 972/977: the goods' values and the loot weights re-derived, so the pulls moved (was 678 gold, then Ranged XP 2★ + 94 gold); D-1212: the RNG stream moved (two fewer body axes), so the pulls moved (was Lore XP 2★ + 69 gold, then 46 pottery + 3 gold); D-1185: the board draws no Resist star, so the pulls moved (was 678 gold, then Ranged XP 2★ + 94 gold); D-1179: the weights refitted moved the pulls (was Lore XP 2★ + 97 gold, then 46 pottery + 3 gold); point 399: its own Skill XP at Uncommon; D-1139: the Skill XP scale fell (3.24), so more of the pull is gold (was 147)
+      'week 16: Elven Woods sends a gift (favour 40): Healing potion 3½★ (Rare) + 219 gold.',
     ]);
     const v = s.factions!.lanes.woods!.value.cur!;
     expect(v.step).toBe(40);
     expect(v.need).toBeGreaterThanOrEqual(72 * 0.9); // D-1132: 8 weeks of the row's Merc WP at Lv 11, 9 (D-1128 had 60)
     expect(v.need).toBeLessThanOrEqual(72 * 1.1);
-    // the free lane ran beside it (40 is past 20): the race blueprint at week 12, then the better half star, 3★ in 16½ weeks
-    expect(s.factions!.lanes.woods!.free.cur).toEqual({ step: 20, need: 16.5, fill: 4, kind: 'unit', star: 3 });
+    // the free lane ran beside it (40 is past 20): the race blueprint at week 12, then the step's own star, 2½★ in 10½ weeks (D-1103 points
+    // 972/977: the re-derived goods' values moved the seed's draws, so the one-in-4 better half star (3★ in 16½ weeks) is not rolled here)
+    expect(s.factions!.lanes.woods!.free.cur).toEqual({ step: 20, need: 10.5, fill: 4, kind: 'unit', star: 2.5 });
   });
 });
 

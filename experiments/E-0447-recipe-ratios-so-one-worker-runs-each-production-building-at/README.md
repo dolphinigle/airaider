@@ -5,7 +5,7 @@ date: 2026-12-04
 status: done
 type: research
 question: Can recipe ratios be set so that at T4 (max Effectiveness, every toggle on) each production building needs one worker, two at most, and everything fits?
-verdict: Yes on paper. One number does it: every recipe makes 4 units from one set of inputs at 1 WP of work a unit. Lv 21 then needs 0.37-1.36 workers a building, with the Tailor at 1.98 (17 staffed, down from 20). Proposed; waiting on the designer.
+verdict: Applied (round 2): need goods sized by consumption, other goods by their chain's window, a quarter-set input split, no chain bonus, the servings a tier later and Lavish at T5; at Lv 21 every production building sits 0.45-1.35 workers and the Tailor about 2; two fresh audits, both laws checked in the paper.
 decisions: []
 commit: 8b42b3f00
 ---
@@ -52,3 +52,31 @@ One recipe yield of 4 gets every production building to one worker at T4, with t
 Nothing is applied until the designer answers.
 
 **The designer's answers so far (2026-12-04):** the Morale WP required is unchanged (asked and confirmed: only the workers move). The 5% chain bonus: "actually with this change i think you can ditch the 5%" (D-1103 point 972), so `PRODUCTION_BONUS` goes to 0 with the yields.
+
+## Round 2 (applied, D-1103 points 972-982)
+
+The designer's rulings, in order:
+- The 5% chain bonus is gone (972).
+- Leather is T1 and recipes are re-proposed for believability (973).
+- Units are sized by consumption, the servings lifts open a tier later and Morale is re-derived on that (974).
+- Hard draws 95% (975).
+- Rugs move to the Atelier (976).
+- Claude's picks (977).
+- Purchases are 2 / 2 / 1.5 / 1 a week; the resulting 49 / 76 / 134 / 209 weeks were accepted (979).
+- "1/4 input to work split is NOT a law". The laws are: "(1) morale should still take the same amt of WP to fulfill, (2) we want roughly even workers at the production buildings at T4". The work moves downstream, hidden by bigger product units (980).
+- Lavish servings is a T5 upgrade (981).
+- One own Quarters pick a tier. The Dormitory gets toggles: candles, books, mail. Clothing's T4 item is jewelry, and jewelry moves to the Atelier (982).
+
+Paper: tools/balance with R79, R80 and R123-R125. Two zero-context audits found the R10 worker-places gaps:
+- the Prestige toggles' goods;
+- R123's mix;
+- the production buildings' own toggle goods.
+
+All three were fixed in the formula. Applied with `balance-apply --except=start.` to a fixed point. The temporary opening stock was converted to the new units at the same WP (34 vegetables, 24 water, 32 wood, 8 clay).
+
+**Lv 21 workers per building:** Tailor 2.05; Atelier 1.35; Work Yard 1.31; Smithy 1.30; Pasture 1.28; Mine 1.19; Workshop 1.13; Kitchen 1.09; Brewery 1.07; Apothecary 1.04; Farm 1.02; Laboratory 0.96; Alchemy Lab 0.93; Shrine 0.92; Hunter's Lodge 0.91; Scriptorium 0.45. These are worked out by `calc.mjs`/`model.mjs` here, and the paper's own count is in balance.md R125.
+
+**Checks:**
+- The paper's `--check`: only R38 and R87 (both from before) and the parked start.* are left.
+- The unit suite passes (1,396).
+- The browser checks pass: difficulty, market, map-board, pay.

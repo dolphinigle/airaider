@@ -209,6 +209,7 @@ Rules:
 - **One composer offers free battle candidates for all ten terrains with credit.** Four arrangements of the same CC0 score can be auditioned before committing to the hold melody. (E-0443)
 - **Separately recorded guitar performances allow four seasonal mixes of one theme.** Twelve distinct tracks provide 33 minutes for the hold before seasonal variants or ambient gaps. (E-0444)
 - **The production music library plays offline from an exported Godot package.** Twenty distinct base works, including the four-mix quartet counted once, and ten terrain recordings passed full-file level and playback checks. (E-0446)
+- **Unit size is free and changes no worker count; what spreads work over the buildings is each recipe's split between input value and the maker's work.** A quarter-set input split (work moved downstream, hidden by bigger product units) plus consumption-sized need goods put every production building at 0.45-1.35 workers at Lv 21, the Tailor 2 (E-0447)
 
 ## Doesn't work
 

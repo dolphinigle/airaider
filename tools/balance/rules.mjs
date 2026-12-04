@@ -9,7 +9,7 @@ const LEVELS = Array.from({ length: T.MAX_LEVEL }, (_, i) => i + 1);
 const tierOf = L => T.TIER_START.filter(s => L >= s).length;
 const near = (a, b, tol = 1e-6) => Math.abs(a - b) <= tol * Math.max(1, Math.abs(a), Math.abs(b));
 const eqJ = (a, b) => JSON.stringify(a) === JSON.stringify(b);
-const r2 = x => Math.round(x * 100) / 100;
+const r2 = x => Math.round(x * 100) / 100, r3 = x => Math.round(x * 1000) / 1000;
 
 export function checkRules(D, C, ops) {
   const bad = (key, text, fix) => D.indicators.push({ key, text, fix });
@@ -18,9 +18,9 @@ export function checkRules(D, C, ops) {
   // R1, R3, R83: production (every merc's WP, the squad's included, the Morale staff at E - toggles) = Morale + Prestige + decay + surplus,
   // each WP once; past T1 the Morale goods are the producers' and the squad's WP less the Prestige toggles' goods
   for (const r of D.rows) {
-    const made = (r.m - r.mStaff) * r.p + r.mStaff * r.base * (1 + r.eff - r.tog), parts = r.morale + r.prestige + r.decay + (r.surplus ?? 0);
+    const made = (r.m - r.mStaff) * r.p + r.mStaff * r.base * (1 + r.eff - r.tog) + r.dStaff * r.base * r.tog, parts = r.morale + r.prestige + r.decay + (r.surplus ?? 0);
     if (!near(made, parts, 1e-6)) bad('R1', `Lv ${r.L}: Morale ${r2(r.morale)} + Prestige ${r2(r.prestige)} + decay ${r2(r.decay)} + surplus ${r2(r.surplus ?? 0)} = ${r2(parts)} WP, not the production ${r2(made)} ((manpower ${r.m} - Morale staff ${r.mStaff}) x ${r2(r.p)} + the Morale staff at E - toggles)`, 'keyRow');
-    if (!near(r.mGoodsRow, (r.producers + r.squad) * r.p - r.pGoods)) bad('R1', `Lv ${r.L}: the Morale goods ${r2(r.mGoodsRow)} leave the squad's WP out`, 'keyRow');
+    if (!near(r.mGoodsRow, (r.producers + r.squad) * r.p - r.pGoods - r.dGoods)) bad('R1', `Lv ${r.L}: the Morale goods ${r2(r.mGoodsRow)} leave the squad's WP out`, 'keyRow');
     if (!near(r.gap, r.L === 1 ? 0 : P(r.L) - P(r.L - 1))) bad('R3', `Lv ${r.L}: progression a merc ${r2(r.gap)} is not P(L) - P(L - 1)`, 'keyRow');
     // R4: the shares divide by production and sum to 100%, decay its own column
     const sh = [r.morale, r.prestige, r.decay, r.surplus ?? 0].map(x => x / made);
@@ -31,7 +31,7 @@ export function checkRules(D, C, ops) {
     if (!near(r.prestigeMade, r.pStaff * r.p + r.pStaff * r.base * r.tog) || !near(r.staffMerc * r.m, r.mStaffWp)) bad('R6', `Lv ${r.L}: Prestige or the Morale staff are not counted per company`, 'keyRow');
     if (r.tier > 1 && !near(r.morale + r.prestige + r.decay, made)) bad('R7', `Lv ${r.L}: Morale is not the rest after Prestige and decay`, 'keyRow');
     // R12: the Morale buildings run at the row less the toggles
-    if (!near(r.mEff, r.eff - r.tog) || !near(r.mStaffWp, r.mStaff * r.base * (1 + r.mEff))) bad('R12', `Lv ${r.L}: the Morale buildings do not run at E - toggles`, 'keyRow');
+    if (!near(r.mEff, r.eff - r.tog) || !near(r.mStaffWp, r.mStaff * r.base * (1 + r.mEff) + 2 * r.dStaff * r.base * r.tog)) bad('R12', `Lv ${r.L}: the Morale buildings do not run at E - toggles`, 'keyRow');
     // R2: a merc's WP
     if (!near(r.p, (1 + 0.5 * (r.L - 1)) * (1 + EFF(r.L))) || !near(W('roster.mercWp')?.[r.L] ?? r.p, r2(r.p), 1e-2)) bad('R2', `Lv ${r.L}: the merc WP ${r2(r.p)} is not (1 + 0.5 (L - 1)) x (1 + E)`, 'INCREMENT');
   }
@@ -47,8 +47,11 @@ export function checkRules(D, C, ops) {
   for (const L of LEVELS) for (const d of Object.keys(T.QUEST)) { const want = d === 'easy' ? (row(L).m >= T.SQUAD_MANPOWER ? 2 : 1) : 3;
     if (T.SQUAD(d, L) !== want) { bad('R9', `Lv ${L}: ${d}'s squad ${T.SQUAD(d, L)}, the ruling's ${want}`, 'SQUAD'); break; } }
   for (const r of D.rows) if (r.squad !== T.SQUAD(r.wq.d, r.L)) bad('R9', `Lv ${r.L}: the row's squad ${r.squad}, its weekly ${r.wq.d} quest's ${T.SQUAD(r.wq.d, r.L)}`, 'keyRow');
-  // R10: the worker places read the Morale goods with the squad's WP in (T1: the walkthrough's draw)
-  T.TIER_PEAK.forEach((L, i) => { if (!near(D.placesGoods[i], row(L).tier === 1 ? row(L).morale : (row(L).producers + row(L).squad) * row(L).p - row(L).pGoods)) bad('R10', `Lv ${L}: the places read ${r2(D.placesGoods[i])} WP of Morale goods`, 'derive.mjs places'); });
+  // R10: the worker places read the goods the producers and the squad make, (producers + squad) x merc WP: the Morale goods and the Prestige
+  // toggles' goods (R1; T1: the walkthrough's draw)
+  // and the places sum to the producers + squad (the production buildings' own toggles in, solved as a fixed point; E-0447 audit 2)
+  T.TIER_PEAK.forEach((L, i) => { const n = Object.values(D.placesAt[i]).reduce((a, x) => a + x, 0); if (row(L).tier > 1 && Math.abs(n - (row(L).producers + row(L).squad)) > 0.1) bad('R10', `Lv ${L}: the places sum to ${r2(n)}, not the producers + squad ${r2(row(L).producers + row(L).squad)}`, 'derive.mjs places'); });
+  T.TIER_PEAK.forEach((L, i) => { if (!near(D.placesGoods[i], row(L).tier === 1 ? row(L).morale + row(L).pGoods + row(L).dGoods : (row(L).producers + row(L).squad) * row(L).p)) bad('R10', `Lv ${L}: the places read ${r2(D.placesGoods[i])} WP of goods`, 'derive.mjs places'); });
   // R11: the staff rows
   for (const L of LEVELS) if (L <= 7 && row(L).mStaff !== 0) bad('R11', `Lv ${L}: ${row(L).mStaff} Morale staff before the bought place`, 'MORALE_STAFF');
   for (const [L, n] of [[11, 2], [16, 5], [21, 7]]) if (row(L).mStaff !== n) bad('R11', `Lv ${L}: Morale staff ${row(L).mStaff}, not ${n}`, 'MORALE_STAFF');
@@ -88,7 +91,7 @@ export function checkRules(D, C, ops) {
   if (D.start.stock.herbs || D.start.stock.linen) bad('R25', 'the opening holds herbs or linen', 'OPENING_OUT');
   for (const r of D.rows) if (r.stallGoods > 1e-9 && r.L < T.WALK_MARKET) bad('R25', `Lv ${r.L}: goods bought at the stall before the Market stands (Lv ${T.WALK_MARKET})`, 'WALK_MARKET');
   // R26: starting wood
-  if (D.start.stock.wood + 1e-9 < Math.max(T.START_WOOD, Math.ceil((D.start.derivedWood / (D.goods.wood?.value ?? 1)) * 100 - 1e-9) / 100) || (D.start.stock.wood > T.START_WOOD + 1e-9 && D.start.stock.wood > D.start.lows.wood + 1e-9 && !D.start.raised?.wood) || W('start.stock')?.wood !== D.start.stock.wood) bad('R26', `starting wood ${W('start.stock')?.wood}, the rule's max(${T.START_WOOD}, the derived)`, 'START_WOOD');
+  if (D.start.stock.wood + 1e-9 < Math.max(D.startWood, Math.ceil((D.start.derivedWood / (D.goods.wood?.value ?? 1)) * 100 - 1e-9) / 100) || (D.start.stock.wood > D.startWood + 1e-9 && D.start.stock.wood > D.start.lows.wood + 1e-9 && !D.start.raised?.wood) || W('start.stock')?.wood !== D.start.stock.wood) bad('R26', `starting wood ${W('start.stock')?.wood}, the rule's max(${D.startWood} (START_WOOD ${T.START_WOOD} WP), the derived)`, 'START_WOOD');
   // R27: the no-linen path is computed on the walkthrough (its viability by another way is the player's: shown, not checked)
   for (const w of D.walk) if (!Number.isFinite(w.noLinen)) bad('R27', `Lv ${w.L}: the no-linen column is not computed`, 'derive.mjs walk');
   // R28: Lv 1-3 weeks
@@ -166,7 +169,7 @@ export function checkRules(D, C, ops) {
   // R48: the progress grows (R35); its share of the company's week may dip inside a tier (D-1100 point 22: the Contracts Office, relic
   // forging and captive selling are progress "slots" too): shown in the Core Balancing Table, not an indicator
   // R49: purchases a week and one price a tier, goods inside
-  if (!eqJ(T.PURCHASES, [2, 1.5, 1, 0.5])) bad('R49', 'PURCHASES moved', 'PURCHASES');
+  if (!eqJ(T.PURCHASES, [2, 2, 1.5, 1])) bad('R49', 'PURCHASES moved', 'PURCHASES'); // the designer's, D-1103 point 979 (was 2 / 1.5 / 1 / 0.5)
   D.cost.row.forEach(([g, gold], i) => { if (Math.abs(g * T.WP_TO_GOLD + gold - D.priceGold[i]) > 6) bad('R49', `T${i + 1}: goods ${g} WP + ${gold} gold is not the price ${D.priceGold[i]}`, 'derive.mjs prices'); });
   // R122 (D-1165, D-1103 points 661-669): the half-tiers. A half lasts as long as its purchases take (point 669): TX ends at the week where
   // the tier's TX purchases run out at their rate, the tier's weeks x tx / (tx + tx5); each half is priced at its middle week's row (row L
@@ -333,6 +336,25 @@ export function checkRules(D, C, ops) {
     for (const a of F.atRow) if (a.perWeek + 1e-9 < a.freeUpkeep) bad('R107', `Lv ${a.L}: one faction's deals pay ${r2(a.perWeek)} WP of favour a week, under the free lane's ${r2(a.freeUpkeep)}`, 'P.factionDeals'); }
   // R108 (D-1103 point 368, D-1128): the T5 upgrade is postgame, outside the table: no purchase counts it, and the split has no T5 source
   if (D.buys.some(b => /T5/.test(b.what))) bad('R108', 'a T5 upgrade is counted as a purchase', 'derive.mjs the purchases');
+  // R124, the designer's law (D-1103 point 980): "morale should still take the same amt of WP to fulfill". (a) The item sizes are the law's
+  // (LAW1_LEVEL_WP, HEAD's when it was given) and come from the rows alone (R30, R31); (b) every need and dread item draws its size in WP
+  // whatever its good's unit; (c) a row's Morale WP moves only by the Dormitory toggles' share (point 982): less their Morale (their goods,
+  // dGoods) it is the producers' and the squad's goods less the Prestige toggles', plus the Morale staff at E - toggles, less decay's half
+  { const X = W('morale.levelWp') ?? D.morale.inc, Yd = W('morale.dreadLevelWp') ?? D.thralls.inc, wv = g => Math.round(D.goods[g].value * 1000) / 1000;
+    mo.inc.forEach((x, i) => { if (Math.abs(Math.round(x * 1000) / 1000 - T.LAW1_LEVEL_WP[i]) > 1e-9 || !near(x, mo.inc[0] * P(T.TIER_MID[i]) / P(T.TIER_MID[0]))) bad('R124', `X${i + 1} ${r3(x)}, the law's ${T.LAW1_LEVEL_WP[i]}`, 'R30, R31 (the law: LAW1_LEVEL_WP)'); });
+    for (const [tab, sizes] of [[C.needs, X], [C.dreads, Yd]]) for (const it of Object.values(tab).flat()) for (const g of it.goods) {
+      const units = sizes[it.tier - 1] / wv(g); if (Math.abs(units * wv(g) - sizes[it.tier - 1]) > 1e-9) bad('R124', `${it.label}: draws ${r3(units * wv(g))} WP, not its size ${sizes[it.tier - 1]}`, 'the unit rule (R79)'); }
+    for (const r of D.rows.filter(x => x.tier > 1)) { const without = (r.producers + r.squad) * r.p - r.pGoods + r.mStaff * r.base * (1 + r.eff - r.tog) - r.dM;
+      if (!near(r.morale - r.dGoods, without)) bad('R124', `Lv ${r.L}: the Morale ${r2(r.morale)} moves by more than the Dormitory toggles' ${r2(r.dGoods)}`, 'keyRow'); } }
+  // R125, the designer's law (D-1103 point 980): "we want roughly even workers at the production buildings at T4": at the Lv 21 row every
+  // production building's places (R10) sit inside LAW2_BAND.each, the Tailor inside LAW2_BAND.Tailor (the band Claude's, to confirm)
+  { const at = D.placesAt[3], prod = C.buildings.filter(b => b.production && C.goods.some(g => g.sources.some(x => x.building === b.name))).map(b => b.name);
+    for (const b of prod) { const x = at[b] ?? 0, [lo, hi] = T.LAW2_BAND[b] ?? T.LAW2_BAND.each; if (x < lo - 1e-9 || x > hi + 1e-9) bad('R125', `Lv ${T.MAX_LEVEL}: ${b} needs ${r2(x)} workers, outside ${lo}-${hi}`, 'the recipes (R80) or the goods\' homes'); } }
+  // R123 (D-1103 points 974, 977, 981): a need's (and a dread's) servings open a tier after their level: Second (level 2) at T3, Fine (3) at
+  // T4; Lavish (4) is a T5 upgrade (the T5 slot, T4.5, behind the building's T5 blueprint, FT-072), outside the table: no purchase counts it
+  for (const b of C.buildings) for (const n of b.nodes.filter(x => /^special:portions\d$/.test(x.id))) { const lv = Number(n.id.slice(-1));
+    if (lv >= 4) { if (D.buys.some(x => x.building === b.name && x.what === n.label)) bad('R123', `${b.name}: ${n.label} is counted as a purchase (a T5 upgrade, point 981)`, 'derive.mjs the purchases'); if (n.half != null && n.half !== 7) bad('R123', `${b.name}: ${n.label} at half ${n.half}, not the T5 slot (T4.5)`, 'base/tree.ts nodeHalf'); }
+    else if (n.tier !== lv + 1) bad('R123', `${b.name}: ${n.label} (level ${lv}) at T${n.tier}, the rule's T${lv + 1}`, 'base/tree.ts servings'); }
   for (const L of LEVELS) if (lootUnlocks(L).goodsMax !== Math.min(4, tierOf(L) + 1)) bad('R84', `Lv ${L}: a pull deals goods to tier ${lootUnlocks(L).goodsMax}, the rule's ${Math.min(4, tierOf(L) + 1)}`, 'lootUnlocks');
   // ---- the events (D-1129)
   const X = D.events, EP = C.P.events, close = (a, b, tol) => Math.abs(a - b) <= tol * Math.max(1e-9, Math.abs(b));

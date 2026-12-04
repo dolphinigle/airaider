@@ -112,7 +112,8 @@ for (const [k, tiers] of Object.entries(P.DEFAULT.needs)) {
   else needs[k] = needRows(tiers);
 }
 // Quarters' pools (points 538-540, 594-595): each merc's own 2 goods a tier at T2-T4, picked from the tier's fixed pool
-const quarters = { picks: 2, pools: Object.fromEntries(Object.entries(P.DEFAULT.luxPool).map(([t, gs]) => [t, gs])) };
+const quarters = { picks: 1, // D-1103 point 982: one own pick a tier (was 2)
+  pools: Object.fromEntries(Object.entries(P.DEFAULT.luxPool).map(([t, gs]) => [t, gs])) };
 const toggles = P.DEFAULT.toggles.map(([building, tier, label, good]) => ({ building, tier, label, good }));
 
 // the need buildings (the page's NEED_OF): their T1 goods come with Build, every later need good is a toggle at its tier
