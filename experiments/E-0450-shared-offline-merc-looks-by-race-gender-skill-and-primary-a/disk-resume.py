@@ -142,6 +142,8 @@ def follow(plan, invocation, started, folder):
         raise ValueError('Active queue did not match the archived pending order')
     failures = []
     for name, script, options in (
+        ('idle-repair', 'follow-idle-repairs.py', (invocation,)),
+        ('prompt-observer', 'observe-production-prompts.py', (invocation,)),
         ('repair-triage-watch', 'triage-pose-repairs.py', ('--watch', '--limit', '12')),
         ('concise-block40-watch', 'allocate-concise-block.py', ('--watch',)),
     ):

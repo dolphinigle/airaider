@@ -68,7 +68,7 @@ Across the initial and service manifests, all 2,777 converted room paths resolve
 
 `dedup-cache.py` starts with one explicitly selected cold cache or archive and checks its single-link images against project donors. A size/metadata index and two byte samples narrow the comparisons. SHA-256 and a full byte comparison precede replacement. The old link helper verifies file identity, ownership, permissions and extended attributes. The target keeps its path and bytes and adopts the donor inode's timestamps. Donor and target must stay immutable afterward. Active game assets and production evidence served only as donors, and only cold single-link copies were replaced.
 
-The follow-up verified 60 replaced paths by installed inode and SHA-256 and released 49,410,048 allocated bytes (0.046 GiB). The Codex cache accounted for 16 paths, the cold foe recovery archive for seven, and E-0448 registration and review copies for 37. Smaller cache candidates and old runtime backups yielded no extra matches. Detailed receipts are in `raw/cache-dedup-*/applied.tsv` and `raw/*-dedup.tsv`.
+The follow-up verified 136 replaced paths by installed inode and SHA-256 and released 59,670,528 allocated bytes (0.056 GiB). The Codex cache accounted for 16 paths, cold foe recovery and review archives for 83, and E-0448 registration and review copies for 37. A prior release scan stalled during directory enumeration and was stopped before applying any links there. Smaller cache candidates and old runtime backups yielded no extra matches. Detailed receipts are in `raw/cache-dedup-*/applied.tsv` and `raw/*-dedup.tsv`.
 
 ## Cold renderer captures
 
