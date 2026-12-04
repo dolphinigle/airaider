@@ -26,7 +26,7 @@ import { LIFT_NODE, PORTIONS_NAME, PRISON, buildTier as nodeBuildTier, isDread, 
 import { NEED_BUILDING, needName } from '../data';
 import { buildingWp, staffOf, workerWp, wpCtx } from './wp';
 import { AUTO_NEXT, autoNodeReady, autoOn, boostMods, lastGood, skipWords, startTiles, tileGood, tileKeys, tileLabel, tilePrice, tileRecipe } from './tiles';
-import { T5_NODE, hasBlueprint, liftBlueprint, raceSearched, t5Blueprint } from '../factions/keys';
+import { T5_NODE, hasBlueprint, raceSearched, t5Blueprint } from '../factions/keys';
 import { FACTION_OF_RACE } from '../data/factions';
 import { buyTopUp, stallTopUp, topUpGoodsText, type StallTopUp } from './stall';
 import { OPEN_SLOT, canOpen, cellKey, firstSlotFor, frontier, holdOrder, moveWhy, openPrice, parseCell, placeWhy, stairClamp, walkSpan, type Cell } from './hold';
@@ -101,8 +101,7 @@ export function nodeState(s: GameState, b: BuildingState, n: NodeDef, act = acti
   else if (n.kind === 'slot' && JOBS[b.name]?.[n.job!]?.kind === 'worker' && hasPlaceNode(b.name) && !act[PLACE_NODE]) blocked = `needs ${placeName(b.name)}`; // D-1016: a second place after the first
   else if (needTier(n, copies) > activeTier(act)) blocked = `opens at T${needTier(n, copies)}`;
   else if (n.kind === 'room' && !firstSlotFor(s, b.name)) blocked = OPEN_SLOT; // D-1200: another room takes an open slot of the hold
-  else if (n.id === LIFT_NODE(4) && !hasBlueprint(s, liftBlueprint(b.name))) blocked = `needs the ${b.name}'s ${PORTIONS_NAME(4)} blueprint (a faction's gift at its top favour step)`; // D-1103 point 974
-  else if (n.id === T5_NODE && !hasBlueprint(s, t5Blueprint(b.name))) blocked = `needs the ${b.name} T5 blueprint (a faction's gift at favour 1000)`; // D-1122 (D-1103 points 368, 409)
+  else if ((n.id === T5_NODE || n.id === LIFT_NODE(4)) && !hasBlueprint(s, t5Blueprint(b.name))) blocked = `needs the ${b.name} T5 blueprint (a faction's gift at favour 1000)`; // D-1103 point 981: Lavish servings is T5 too // D-1122 (D-1103 points 368, 409)
   else if (!libraryOpen(s)) blocked = firstPrestigeText; // D-0307, D-1136: Prestige opens with any Prestige building
   else { const sh = shortOf(s, cost); if (sh.length) blocked = `short of ${sh.join(', ')}`; return { copies, cost, blocked, gate }; }
   gate = blocked;

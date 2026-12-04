@@ -203,9 +203,9 @@ function buildTree(name: string): NodeDef[] {
   }
   if (isHousing(name)) out.push(...housingNodes()); // D-1136: the Dormitory's rooms, after its need nodes
   // D-0929, D-0931: a need's (dread's) tier-N portions, clicked to unlock: its goods' spending levels go up to tier N (the Needs screen's bars)
-  // D-1103 point 974 (the designer: the raise "is too OP ... unlocked on tier higher"): level 2 opens at T3, level 3 at T4, level 4 at T4 behind a
-  // faction's blueprint (liftBlueprint), so a tier's own goods come before more of the old ones
-  if (need && needItems(need).some(i => i.goods.length)) for (let t = 2; t <= 4; t++) out.push({ id: LIFT_NODE(t), label: PORTIONS_NAME(t), kind: 'special', tier: Math.min(4, t + 1), parent: tierParent(Math.min(4, t + 1)), max: 1 });
+  // D-1103 points 974, 981 (the designer: the raise "is too OP ... unlocked on tier higher"; level 4 "make it a T5 unlockable"): level 2 opens at
+  // T3, level 3 at T4, so a tier's own goods come before more of the old ones; level 4 (Lavish servings) is the building's T5-slot upgrade, below
+  if (need && needItems(need).some(i => i.goods.length)) for (let t = 2; t <= 3; t++) out.push({ id: LIFT_NODE(t), label: PORTIONS_NAME(t), kind: 'special', tier: t + 1, parent: tierParent(t + 1), max: 1 });
   // D-0790: the decay research, one repeatable node at the building's last tier
   if (name === P.base.decaySlow.building) out.push({ id: DECAY_NODE, label: P.base.decaySlow.label, kind: 'special', tier: 4, parent: 't4', max: P.base.decaySlow.levels, copyTiers: [4] });
   // D-1023: the supplies upgrade of tier 3 / 4 lets the building's switched-on goods be raised to that tier's step (their -/+ bars)
@@ -217,6 +217,11 @@ function buildTree(name: string): NodeDef[] {
   // the tier-1 step (balance-numbers.md "The target split over the sources": a step a tier, T1 to T4): a named tier-1 upgrade, last so the other nodes keep their places
   // D-1122 (D-1103 point 368): every building's one T5 upgrade, +P.factions.t5Mod Effectiveness, bought at tier 4 once its blueprint is owned; last, so every other node keeps its place
   out.push({ id: T5_NODE, label: 'T5 upgrade', kind: 'special', tier: 4, parent: 't4', max: 1 });
+  // D-1103 point 981 (the designer: "do add the T5 upgrade option that increases consumption of goods to T4 level for T3 or less needs, for that
+  // building (each building has a separate upgradd)" / "nah just put it in T5. we dont have a faction giving T5 morale building yet its fine"):
+  // a need building's Lavish servings, a T5 upgrade behind the building's T5 blueprint like its T5 upgrade, lets its goods rise to tier 4's
+  // portion; outside the balance table like the T5 upgrade
+  if (need && needItems(need).some(i => i.goods.length)) out.push({ id: LIFT_NODE(4), label: `${PORTIONS_NAME(4)} (T5)`, kind: 'special', tier: 4, parent: 't4', max: 1 });
   // D-1103 point 959: Quarters' own comforts, one a tier, after everything so every other node keeps its place
   if (need === 'Quarters') for (let t = 2; t <= 4; t++) out.push({ id: OWN_NODE(t), label: OWN_NAME(t), kind: 'special', tier: t, parent: tierParent(t), max: 1 });
   return out;
@@ -313,7 +318,7 @@ export function nodeHalf(building: string, n: NodeDef, copies = 0): number | nul
   // with its build, before the T2 content they open (D-1103 point 664: "anything a TX upgrade needs ... is TX or earlier")
   const open = buildHalf(building);
   if (n.kind === 'tier') return Math.max(open, tierHalf(n.tier - 1, true));
-  if (n.id === T5_NODE) return Math.max(open, tierHalf(4, true));
+  if (n.id === T5_NODE || n.id === LIFT_NODE(4)) return Math.max(open, tierHalf(4, true)); // point 981: Lavish servings sits in the T5 slot
   // D-1167 (D-1103 point 672, the designer: "is manure cart T2.5? i thought it should be T2 because production building?"): a production
   // building's toggles are TX with its yields (only its Effectiveness and tier step, and the one-offs, stay TX.5)
   const prodToggle = n.kind === 'toggle' && ['Gatherers', 'Workshops'].includes(BUILDINGS[building]?.category ?? '');

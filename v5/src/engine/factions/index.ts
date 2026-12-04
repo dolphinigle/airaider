@@ -18,8 +18,8 @@ import { newTicket, prepareUnit } from '../roster';
 import { promiseLean } from '../roster/tickets';
 import { pensOpen } from '../roster/captives';
 import { ticketLine } from '../text';
-import { CAPTIVE_MARKET, PORTIONS_NAME } from '../base/tree';
-import { EMBASSY, favourKey, factionsOpen, hasBlueprint, liftBlueprint, raceBlueprint, raceSearched, t5Blueprint } from './keys';
+import { CAPTIVE_MARKET } from '../base/tree';
+import { EMBASSY, favourKey, factionsOpen, hasBlueprint, raceBlueprint, raceSearched, t5Blueprint } from './keys';
 import { forecastRelations, relationText, runningRelations } from './relations';
 import { postEvent } from '../events/post';
 import { POSTS } from '../events/data';
@@ -114,9 +114,6 @@ function startFree(s: GameState, f: FactionDef, step: number): LaneReward {
   const r = s.rng, F = P.factions, top = F.free.at(-1)!.step;
   if (!hasBlueprint(s, raceBlueprint(f.race)) && chance(r, F.blueprintChance)) return { step, need: F.freeWeeks.blueprint, fill: 0, kind: 'race' };
   if (step >= top && !hasBlueprint(s, t5Blueprint(f.t5)) && chance(r, F.blueprintChance)) return { step, need: F.freeWeeks.blueprint, fill: 0, kind: 't5' };
-  // D-1103 point 974: after its T5 blueprint, the top step gives its need buildings' Lavish servings blueprints, one at a time
-  const lift = f.lift.find(b => !hasBlueprint(s, liftBlueprint(b)));
-  if (step >= top && lift && chance(r, F.blueprintChance)) return { step, need: F.freeWeeks.blueprint, fill: 0, kind: 'lift', building: lift };
   const better = chance(r, F.betterChance), star = F.free.find(v => v.step === step)!.star + (better ? 0.5 : 0);
   return { step, need: better ? F.freeWeeks.better : F.freeWeeks.usual, fill: 0, kind: 'unit', star };
 }
@@ -221,9 +218,6 @@ export function deliverReward(s: GameState, f: FactionDef, r: LaneReward, ev: Ga
   } else if (r.kind === 'race' && !hasBlueprint(s, raceBlueprint(f.race))) {
     st.blueprints.push(raceBlueprint(f.race));
     text = `${f.name} sends the ${race} search blueprint: the ${race} search is a free upgrade on the Factions screen; then the Inn's and the ${CAPTIVE_MARKET}'s Kin notices can tick ${race}.`;
-  } else if (r.kind === 'lift' && r.building && !hasBlueprint(s, liftBlueprint(r.building))) {
-    st.blueprints.push(liftBlueprint(r.building));
-    text = `${f.name} sends the ${r.building}'s ${PORTIONS_NAME(4)} blueprint: its goods can be raised to tier 4's portion, bought at tier 4.`;
   } else if (r.kind === 't5' && !hasBlueprint(s, t5Blueprint(f.t5))) {
     st.blueprints.push(t5Blueprint(f.t5));
     text = `${f.name} sends the ${f.t5} T5 blueprint: its T5 upgrade (+${Math.round(P.factions.t5Mod * 100)}% Effectiveness) can be bought at tier 4.`;
@@ -298,7 +292,7 @@ export function factionLines(s: GameState): string[] {
       `${i + 1}. ${f.name} [banner ${f.banner.join(' / ')}: ${f.mark}] · ${raceLabel(f.race)} · favour ${r1(v.favour)}${v.debt ? ' (DEBT)' : ''}${dealWeight(s, f.id) ? ` · deal weight ${dealWeight(s, f.id)}` : ''} (worth ${r1(v.worthWp)} WP) · step ${v.step || 'none'}${v.next ? `, next ${v.next}` : ''} · decay −${r1(v.decay)} a week${v.questsOpen ? ' · quests open' : ''} · ${v.tiles} Embassy tile${v.tiles === 1 ? '' : 's'}${v.target != null ? `, until ${v.target}` : ''}`,
       `     ${meter(v.value, 'Value lane')} · ${meter(v.free, 'Free lane')}`,
       `     ${factionPeopleLine(s, f)}. ${f.home}. ${f.story}`,
-      `     Leans: ${f.lean ?? 'no loot lean'}; its skills ${f.skills.join(', ')}; T5 blueprint: ${f.t5}${hasBlueprint(s, t5Blueprint(f.t5)) ? ' (OWNED)' : ''}; Lavish servings blueprints: ${f.lift.map(b => `${b}${hasBlueprint(s, liftBlueprint(b)) ? ' (OWNED)' : ''}`).join(', ')}; ${raceLabel(f.race)} search blueprint${hasBlueprint(s, raceBlueprint(f.race)) ? raceSearched(s, f.race) ? ' (owned, search bought)' : ' (OWNED: buy the free search)' : ' (not yet)'}`,
+      `     Leans: ${f.lean ?? 'no loot lean'}; its skills ${f.skills.join(', ')}; T5 blueprint: ${f.t5}${hasBlueprint(s, t5Blueprint(f.t5)) ? ' (OWNED)' : ''}; ${raceLabel(f.race)} search blueprint${hasBlueprint(s, raceBlueprint(f.race)) ? raceSearched(s, f.race) ? ' (owned, search bought)' : ' (OWNED: buy the free search)' : ' (not yet)'}`,
     );
   });
   return out;

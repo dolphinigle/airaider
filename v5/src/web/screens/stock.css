@@ -223,3 +223,13 @@
 .mk-srow .mk-wpic { width: 28px; height: 28px; }
 .mk-srow .mk-wpic .gi { width: 26px; height: 26px; }
 .mk-srow { grid-template-columns: 28px minmax(0, 1fr) auto auto; }
+
+/* point 978, Haiku's read: the count box never squeezes; the tabs wrap instead of clipping */
+.mk-amt .mk-n { flex: none; width: 2.8em; min-width: 2.8em; }
+.mk-stall .k-tabs, .mk-side .k-tabs { flex-wrap: wrap; }
+.mk-wpic { cursor: help; }
+
+.mk-wnl { display: flex; align-items: center; gap: 4px; min-width: 0; }
+.mk-wnl .mk-wk { flex: none; }
+.mk-stall .k-tabs { flex-wrap: nowrap; overflow-x: auto; }
+.mk-stall .k-tabs > * { padding: 4px 9px; font-size: var(--t-sm); white-space: nowrap; }

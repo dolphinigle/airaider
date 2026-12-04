@@ -636,3 +636,9 @@ The base rotation and terrain music are settled in [D-1233](decisions/D-1233-one
 **Status:** idea, to design · **Reported:** 2026-12-04 (D-1103 point 978)
 
 The designer, verbatim, while the Market screen was redone: "also add todo, if we want rimworld system where traders only come occassionally". In RimWorld a trade caravan or ship comes now and then with its own stock and prices, so the player plans around the visit instead of buying whatever, whenever. To design: whether the Market's stall (D-1138: any good of an open family-tier, any amount, every week) gives way to visiting traders or sits beside them; how often they come, what each carries (by family and tier, a limited stock), their prices against the stall's markup (P.quest.goodsMarkup), and how the balance paper counts goods bought then (today the squad's goods are bought back at the markup, E-0445). The redone Market screen (point 978) already lists what you're short of first, so a trader's visit would read the same "Running short" list.
+
+## FT-072 — T5: the tier after T4
+
+**Status:** final version (v6, the real game), for the release or after · **Reported:** 2026-12-04 (D-1103 point 981)
+
+The designer, verbatim, moving the top consumption raise out of T4: "make it a T5 unlockable (for when we do T5 later, which is a todo for release or after, pls add to the v6 todolist)". Today T5 is only each building's one T5 upgrade (+10% Effectiveness, D-1122) and a need building's Lavish servings (its goods raised to tier 4's portion, point 981), both behind the building's T5 blueprint from a faction's top favour step, and no faction yet gives a need building's blueprint. To design for v6: what T5 is as a tier (its levels, goods, needs, quests and prices on the balance table), which faction gives which T5 blueprint, the need buildings' blueprints included, and whether T5 has its own consumption raises.

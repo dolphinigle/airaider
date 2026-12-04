@@ -23,8 +23,6 @@ export const T5_NODE = 'special:T5';
 /** Blueprint keys (point 385: a race's search; point 368: a building's T5 upgrade). */
 export const raceBlueprint = (race: string): string => `race:${race}`;
 export const t5Blueprint = (building: string): string => `t5:${building}`;
-/** D-1103 point 974: a need building's Lavish servings (its goods' spending level 4), bought at T4 behind its blueprint. */
-export const liftBlueprint = (building: string): string => `lift:${building}`;
 export const hasBlueprint = (s: GameState, key: string): boolean => !!s.factions?.blueprints.includes(key);
 /** Point 385: a race the Kin notices may tick: its free search upgrade clicked (it needs the race's blueprint). */
 export const raceSearched = (s: GameState, race: string): boolean => !!s.factions?.searches.includes(race);

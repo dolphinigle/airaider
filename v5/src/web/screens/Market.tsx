@@ -84,13 +84,12 @@ function Amount({ good, n, set }: { good: string; n: number; set: (g: string, n:
 function GoodCard({ s, good, h, n, set }: { s: GameState; good: string; h?: Held; n: number; set: (g: string, n: number) => void }) {
   const unit = stallUnit(s, good), winter = marketMult(s, good), wk = h && h.use > 0 ? wkOf(h) : 0;
   return (
-    <div className={`mk-ware${h?.low ? h.stock <= 1e-9 ? ' out' : ' low' : ''}`} data-testid="stall-good" data-good={good}
-      {...tip([cap(good), `${num(Math.round(unit * 100) / 100)} gold a unit${winter > 1 ? ` (winter x${num(winter)})` : ''}`, `held: ${num(Math.round((h?.stock ?? 0) * 10) / 10)}`, h?.use ? `this week uses ${num(Math.round(h.use * 10) / 10)}` : null])}>
-      <span className="mk-wpic"><GoodIcon good={good} /></span>
-      <span className="mk-wtx"><b className="mk-wname" data-testid="ware-name">{cap(good)}</b>
-        <span className="mk-have">have <b>{num(Math.round((h?.stock ?? 0) * 10) / 10)}</b>{h?.low && <> <WeekBadge h={h} /></>}</span></span>
-      <span className="mk-wbuy"><span className="mk-price">🪙{num(Math.round(unit * 10) / 10)}</span><Amount good={good} n={n} set={set} /></span>
-      {wk > 0 && <button type="button" className="btn small mk-wkbtn" data-testid="mk-week" onClick={() => set(good, n + wk)}>+1 wk ({wk})</button>}
+    <div className={`mk-ware${h?.low ? h.stock <= 1e-9 ? ' out' : ' low' : ''}`} data-testid="stall-good" data-good={good}>
+      <span className="mk-wpic" {...tip([cap(good), `${num(Math.round(unit * 100) / 100)} gold a unit${winter > 1 ? ` (winter x${num(winter)})` : ''}`, `held: ${num(Math.round((h?.stock ?? 0) * 10) / 10)}`, h?.use ? `this week uses ${num(Math.round(h.use * 10) / 10)}` : null])}><GoodIcon good={good} /></span>
+      <span className="mk-wtx"><span className="mk-wnl"><b className="mk-wname" data-testid="ware-name">{cap(good)}</b>{h?.low && <WeekBadge h={h} />}</span>
+        <span className="mk-have">have <b>{num(Math.round((h?.stock ?? 0) * 10) / 10)}</b> · <span className="mk-price">🪙{num(Math.round(unit * 10) / 10)}</span></span></span>
+      <span className="mk-wbuy"><Amount good={good} n={n} set={set} /></span>
+      {wk > 0 && <button type="button" className="btn small mk-wkbtn" data-testid="mk-week" {...tip(['A week of what you use', `${wk} ${good} for ${stallCost(s, good, wk)} gold`])} onClick={() => set(good, n + wk)}>+1 wk</button>}
     </div>
   );
 }
@@ -110,9 +109,8 @@ function Short({ s, held, order, set, rows }: { s: GameState; held: Map<string, 
             <span className="mk-stx"><b>{cap(g)}</b><small>have {num(Math.round(h.stock * 10) / 10)} · use {num(Math.round(h.use * 10) / 10)} a week</small></span>
             <WeekBadge h={h} />
             {sold
-              ? <span className="mk-sbtns"><button type="button" className="btn small" data-testid="mk-short-1" onClick={() => set(g, (order[g] ?? 0) + wk)}>+1 wk ({wk})</button>
-                  <button type="button" className="btn small" onClick={() => set(g, (order[g] ?? 0) + wk * 4)}>+4 wk ({wk * 4})</button>
-                  <span className="mk-price">🪙{num(Math.round(stallUnit(s, g) * 10) / 10)} each</span></span>
+              ? <span className="mk-sbtns"><button type="button" className="btn small" data-testid="mk-short-1" onClick={() => set(g, (order[g] ?? 0) + wk)}>+1 wk: {wk} · 🪙{stallCost(s, g, wk)}</button>
+                  <button type="button" className="btn small" onClick={() => set(g, (order[g] ?? 0) + wk * 4)}>+4 wk: {wk * 4} · 🪙{stallCost(s, g, wk * 4)}</button></span>
               : <small className="mk-snot">🔒 {!built ? 'build the Market' : closed ? 'the Market is closed this week' : f?.label ? `not sold yet: ${f.label}` : 'the stall never sells it'}</small>}
           </div>
         );
