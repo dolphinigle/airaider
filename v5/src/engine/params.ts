@@ -446,7 +446,7 @@ export const P = {
     fedShare: 0.2, // balance-numbers.md "misc": fed = 1 / the basic needs (data BASIC_NEEDS, five) of the Food (Drink) item (one basic need of the Lv 1 row's five); was 0.53
     leaveAt: 3,              // D-0426, D-0449: 1st short week a Hungry (Thirsty) thought, the week before this one a warning ("will leave next week"), this many short weeks in a row of either need the merc leaves
     leavePerWeek: 1,         // D-0426 (Claude's reading): at most this many leave in one week: the longest streak first, ties the lowest level (the rest stay warned)
-    lowWeeks: 2,             // D-0451, D-0452 (T2 reading, the resource panel): a ration or stock group that this week's change empties in this many weeks or fewer shows as running out (red in the GUI, LOW in the text UI)
+    lowWeeks: 3,             // D-1103 point 970 (the designer: "end of week screen should also highlgith goods running out in 3 weeks"; was 2); D-0451, D-0452 (T2 reading, the resource panel): a ration or stock group that this week's change empties in this many weeks or fewer shows as running out (red in the GUI, LOW in the text UI)
   },
 
   // ------------------------------------------------------------ D-0426 item 2: the calendar (base.md "Calendar"; every number a placeholder for the balancer)
