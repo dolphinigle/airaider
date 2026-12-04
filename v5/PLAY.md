@@ -43,4 +43,4 @@ The rules are the same in every mode. **🧾** beside the dropdown opens the AI 
 
 Anything is useful: what felt slow, too easy or too hard, a confusing screen, a number that felt wrong, art that looks off. The text UI (`npm run -s cli -- …`) plays the same game, if you'd rather report a seed and a week.
 
-The browser game plays the seasonal home theme after you start or continue. Fights use the music of their terrain. Open **Settings → Sound → Music** to adjust the soundtrack or read its credits.
+The browser game plays the seasonal home theme after you start or continue. A quest plays its terrain’s music from departure through travel, checks and fights. Open **Settings → Sound → Music** to adjust the soundtrack or read its credits.

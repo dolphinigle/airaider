@@ -17,7 +17,7 @@
 import { memo, useEffect, useRef, useState, type CSSProperties } from 'react';
 import type { Foe, GameState, Merc, Run as RunT } from '../../engine/types';
 import { BATTLE_ITEM, itemGlyph, typeLabel } from '../../engine/data';
-import { aiRequests, atHome, questLocation, checkPreview, checkStakeText, choices, downCostText, dropWords, nextFight, placeText, restClear } from '../../engine/index';
+import { aiRequests, checkPreview, checkStakeText, choices, downCostText, dropWords, nextFight, placeText, restClear } from '../../engine/index';
 import { SKILL_ICON, byId, cap, mercImg, pct } from '../look';
 import { GoodOr } from '../GoodIcon';
 import { Face } from '../ui';
@@ -29,7 +29,6 @@ import type { ScreenProps } from './props';
 import { SkillIcon } from '../SkillIcon';
 import { StageView, foeSheet, type Quality, type Stage, type StageBeat } from '../stage';
 import { chimeOf, newMemo, nodeHour, nodeRoom, planNode, questAssets, type BossView, type CheckView, type LootFrom, type LootPiece, type QItem, type UiStep, pieceHtml } from '../quest/beats';
-import { setFightMusic } from '../audio/music';
 import { stageSound } from '../quest/sound';
 import { GFX, loadGfx } from '../stage/quality';
 import './run.css';
@@ -155,8 +154,6 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
   const [gate, setGate] = useState<string | null>(null);
   const [banner, setBanner] = useState('');
   const [fighting, setFighting] = useState(false);
-  const fightPlace = fighting && !ended && run0 ? (atHome(run0.quest) ? 'stronghold' : questLocation(run0.quest).dir) : null;
-  useEffect(() => { setFightMusic(fightPlace); return () => setFightMusic(null); }, [fightPlace]);
   const [used, setUsed] = useState<Record<string, boolean>>({}); // D-1119: a once-a-quest item used up as it shows
   const [quality, setQuality] = useState<Quality>(loadGfx);
   const [foeId, setFoeId] = useState<string | null>(null); // the foe whose card is open (the run holds under it)

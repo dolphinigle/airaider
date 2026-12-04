@@ -1088,9 +1088,10 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1231](D-1231-codex-owns-game-art-and-uses-luna-for-vision-normal-elite-an.md) | Codex owns game art and uses Luna for vision across all enemy ranks | accepted | designer | 2026-12-03 |
 | [D-1232](D-1232-godot-4-net-is-the-confirmed-engine-for-the-v6-steam-client.md) | Godot 4 .NET is the confirmed engine for the v6 Steam client | accepted | designer | 2026-12-03 |
 | [D-1233](D-1233-one-hold-melody-through-four-seasons-and-a-battle-cue-per-lo.md) | One hold melody through four seasons and a battle cue per location type | accepted | designer | 2026-12-04 |
-| [D-1234](D-1234-play-the-shared-soundtrack-in-v5-for-the-hold-and-watched-fi.md) | Play the shared soundtrack in v5 for the hold and watched fights | accepted | designer | 2026-12-04 |
+| [D-1234](D-1234-play-the-shared-soundtrack-in-v5-for-the-hold-and-watched-fi.md) | Play the shared soundtrack in v5 for the hold and watched fights | accepted, amended by D-1239 | designer | 2026-12-04 |
 | [D-1235](D-1235-share-five-to-seven-offline-merc-looks-per-race-gender-and-t.md) | Share five to seven offline merc looks per race, gender and top skill | accepted | designer | 2026-12-04 |
 | [D-1236](D-1236-relics-roll-path-of-exile-mods-a-base-star-and-value-mods-wi.md) | Relics roll Path of Exile mods: a base star and Value, mods with their own rarity, two currencies; the Reliquary loses its job | accepted, amended by D-1237, D-1238 | designer | 2026-12-04 |
 | [D-1237](D-1237-relic-mods-sizes-and-rarities-58-merc-mods-nine-half-star-en.md) | Relic mods, sizes and rarities: 58 merc mods, nine half-star entries each, drawn as a lootbox's contents by Value; relic tickets 4★ Rare+ and 5★ Legendary; reroll and exalt orbs from 2★; the Reliquary hunts a skill mod | accepted, amended by D-1238 | designer | 2026-12-04 |
 | [D-1238](D-1238-relic-build-value-gates-mod-types-and-the-relic-s-star-sets-.md) | "Relic build: Value gates mod types and the relic's star sets their rarity; the toggles take the relics' cut; the build's readings" | proposed | designer | 2026-12-04 |
+| [D-1239](D-1239-keep-the-terrain-music-playing-for-the-whole-watched-quest-i.md) | Keep the terrain music playing for the whole watched quest in v5 | accepted | designer | 2026-12-04 |
 <!-- index:end -->

@@ -6,9 +6,9 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { speak } from './voice';
 import { redrawGame } from './redraw';
 import { sfx } from './sound';
-import { setHoldMusic } from './audio/music';
+import { setGameMusic } from './audio/music';
 import { seasonAt } from '../engine/calendar';
-import { aiRequests, choices, eventBanner, newGame, prepPending, reportPending, step } from '../engine/index';
+import { aiRequests, atHome, questLocation, choices, eventBanner, newGame, prepPending, reportPending, step } from '../engine/index';
 import type { Choice, Command, GameDifficulty, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
 import { createGuiAi } from '../ai/browser';
 import { ResourcePanel, TopBar, StartScreen, stepToasts } from './shell';
@@ -207,9 +207,14 @@ export function App() {
   // node, so the live state's gold, Morale and level cap would show the outcome before the fight on screen has played
   const runBar = useRef<GameState | null>(null);
 
-  const homeSeason = game && hash !== '#kit' && game.phase !== 'run' && !runHold ? seasonAt(game, game.week).name.toLowerCase() : null;
-  useEffect(() => { setHoldMusic(homeSeason); }, [homeSeason]);
-  useEffect(() => () => setHoldMusic(null), []);
+  const showRun = !!game && (game.phase === 'run' || runHold);
+  if (!showRun) runBar.current = null;
+  else if (!runBar.current) runBar.current = game;
+  const quest = hash === '#kit' ? null : runBar.current?.quest.run?.quest;
+  const questPlace = quest ? (atHome(quest) ? 'stronghold' : questLocation(quest).dir) : null;
+  const homeSeason = game && hash !== '#kit' && !showRun ? seasonAt(game, game.week).name.toLowerCase() : null;
+  useEffect(() => { setGameMusic(homeSeason, questPlace); }, [homeSeason, questPlace]);
+  useEffect(() => () => setGameMusic(null, null), []);
 
   if (hash === '#kit') return <div className="app"><Gallery /><TipLayer /></div>;
   if (!game) return <><StartScreen prefs={prefs} setPrefs={setPrefs} onBegin={begin} onResume={resume} ai={ai} /><TipLayer /></>;
@@ -219,13 +224,10 @@ export function App() {
   // the Morale button: offered where a door or a way back is listed; the path itself is found on the press (it steps copies)
   const toNeeds = game.phase === 'plan' && game.screen.name !== 'needs' && cs.some(c => c.cmd.t === 'back' || (c.cmd.t === 'open' && c.cmd.screen === 'needs'));
   const props: ScreenProps = { s: game, cs, send, act, toast, prefs, setPrefs, aiOn: ai.mode !== 'off', aiWait, prepping: ai.enabled && ai.mode !== 'off' ? prepPending(game) > 0 : null, reportWriting: ai.enabled && ai.mode !== 'off' ? reportPending(game) > 0 : null };
-  const showRun = game.phase === 'run' || runHold;
   const trayOn = !showRun && game.phase === 'plan', endC = cs.find(c => c.id === 'end');
   const weekOpen = !showRun && !pull && game.phase === 'plan';
   quietRef.current = weekOpen && introDone !== introKey && !eventBanner(game).length; // D-1126: no headline: the paper opens by itself
   const View = SCREENS[game.screen.name];
-  if (!showRun) runBar.current = null;
-  else if (!runBar.current) runBar.current = game;
   return (
     <UnitCardHost s={showRun ? runBar.current ?? game : game} act={act} send={send}>
     <TrayDragProvider s={game} act={act} toast={toast}>

@@ -78,8 +78,11 @@ function sync() {
   if (!active && timer === undefined) playScene();
 }
 
-export function setHoldMusic(value: string | null) { season = value; sync(); }
-export function setFightMusic(value: string | null) { location = value; sync(); }
+export function setGameMusic(homeSeason: string | null, questPlace: string | null) {
+  season = homeSeason;
+  location = questPlace;
+  sync();
+}
 export function unlockMusic() {
   if (active?.media.paused && !active.media.ended) void active.media.play().catch(() => {});
   else sync();
