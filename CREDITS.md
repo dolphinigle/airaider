@@ -3,6 +3,10 @@
 Attribution the game owes for third-party material, with the licence notices those licences ask to ship with it. Each section says
 which decision brought the material in. For the real game's credits screen and licence file; v5 ships the same data.
 
+## v6 soundtrack
+
+Music by Aussens@iter from ccMixter, Jason Shaw from Audionautix, Shane Ivers from Silverman Sound and Alexander Nakarada from CreatorChords. See the [per-track titles, credits, licenses and sources](v6/apps/game/music/library.json). The home theme uses four new balances of the original guitar performances. All masters were adjusted in level and encoded in Ogg Vorbis. The desktop credits are available from the music director’s `credits()` method. [Decision D-1233](docs/decisions/D-1233-one-hold-melody-through-four-seasons-and-a-battle-cue-per-lo.md) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 ## Character names (D-1186; E-0418, `experiments/E-0418-character-names-engine-given-survey-and-proposal/names-spec.md` section 6)
 
 - Name data from Wikidata (CC0; no attribution required, credited anyway) and Wiktionary (CC BY-SA 4.0; only the lists of page

@@ -1087,5 +1087,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1230](D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) | v6 production architecture and the Ubuntu renderer choice | accepted | codex | 2026-12-03 |
 | [D-1231](D-1231-codex-owns-game-art-and-uses-luna-for-vision-normal-elite-an.md) | Codex owns game art and uses Luna for vision across all enemy ranks | accepted | designer | 2026-12-03 |
 | [D-1232](D-1232-godot-4-net-is-the-confirmed-engine-for-the-v6-steam-client.md) | Godot 4 .NET is the confirmed engine for the v6 Steam client | accepted | designer | 2026-12-03 |
-| [D-1233](D-1233-one-hold-melody-through-four-seasons-and-a-battle-cue-per-lo.md) | One hold melody through four seasons and a battle cue per location type | proposed | designer | 2026-12-04 |
+| [D-1233](D-1233-one-hold-melody-through-four-seasons-and-a-battle-cue-per-lo.md) | One hold melody through four seasons and a battle cue per location type | accepted | designer | 2026-12-04 |
 <!-- index:end -->

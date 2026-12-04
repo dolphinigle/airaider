@@ -208,6 +208,7 @@ Rules:
 - **Quest LOCATIONs with a sky opening need real alpha in the Codex image tool.** All five Orc Horde rooms checked after an opaque-mode draw had painted checkerboards. With the same authored prompt and transparency enabled, Braided Rivet Hut had 27.53% clear sky and a fully opaque walking floor. Check the cut over the game sky, including caves that open to daylight. (E-0439)
 - **One composer offers free battle candidates for all ten terrains with credit.** Four arrangements of the same CC0 score can be auditioned before committing to the hold melody. (E-0443)
 - **Separately recorded guitar performances allow four seasonal mixes of one theme.** Twelve distinct tracks provide 33 minutes for the hold before seasonal variants or ambient gaps. (E-0444)
+- **The production music library plays offline from an exported Godot package.** Twenty distinct base works, including the four-mix quartet counted once, and ten terrain recordings passed full-file level and playback checks. (E-0446)
 
 ## Doesn't work
 

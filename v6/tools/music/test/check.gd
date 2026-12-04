@@ -54,12 +54,24 @@ func run() -> void:
     director.enter_battle("waterside/bandits")
     var key := "waterside/bandits" if director._battle.has("waterside/bandits") else "waterside"
     check(director._current_id == director._battle[key].id, "Named site routing failed")
+    var capture := AudioEffectCapture.new()
+    capture.buffer_length = 1.5
+    AudioServer.add_bus_effect(AudioServer.get_bus_index("Music"), capture)
     director.enter_hold("autumn")
     director.leave_music()
     director.enter_battle(all.battle[0].location)
     await get_tree().create_timer(0.85).timeout
     check(director._players[director._active].playing, "Stale fade stopped the new track")
     check(not director._players[1 - director._active].playing, "Old music continued after fade")
+    # Sample the track at steady gain after the crossfade and command queue have drained.
+    capture.clear_buffer()
+    await get_tree().create_timer(1.0).timeout
+    var frames := capture.get_buffer(capture.get_frames_available())
+    var peak := 0.0
+    for frame in frames:
+        peak = maxf(peak, maxf(absf(frame.x), absf(frame.y)))
+    check(peak > 0.001 and peak < 1.0, "Expected audible unclipped Music bus signal")
+    print("Music bus capture: %d frames, peak %.4f" % [frames.size(), peak])
     director.leave_music()
     await get_tree().create_timer(0.85).timeout
     check(not director._players[0].playing and not director._players[1].playing, "Exit left audio playing")

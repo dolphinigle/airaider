@@ -629,4 +629,4 @@ On Claude's base-flow list (D-1103 point 949): a room built in the hold is not d
 
 **Status:** final version (v6, the real game). **Reported:** 2026-12-03
 
-Seasonal hold music and location battle cues are proposed in [D-1233](decisions/D-1233-one-hold-melody-through-four-seasons-and-a-battle-cue-per-lo.md). Sources, previews and costs are in [E-0442](../experiments/E-0442-sourcing-the-seasonal-hold-theme-and-location-battle-music-f/README.md). Track selection and budget await the designer’s listen. The designer, verbatim: "pls add a note for final version to figure out music."
+The base rotation and terrain music are settled in [D-1233](decisions/D-1233-one-hold-melody-through-four-seasons-and-a-battle-cue-per-lo.md). Later, if resources allow, give individual named sites their own cues. The designer, verbatim: “for now lets do ten terrain types. later if we have rss we can have 360 for each location”.

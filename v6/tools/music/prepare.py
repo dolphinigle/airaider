@@ -77,12 +77,14 @@ def get_source(track, cache):
 
 
 def ffmpeg(args):
-    return subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-nostats", "-y", *args],
+    return subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-nostats", "-xerror", "-y", *args],
                           check=True, capture_output=True, text=True).stderr
 
 
-def levels(path):
+def levels(path, verify_format=False):
     log = ffmpeg(["-i", str(path), "-af", "ebur128=peak=true:framelog=verbose", "-f", "null", "-"])
+    if verify_format and "Audio: vorbis, 48000 Hz, stereo" not in log.split("Stream mapping:", 1)[0]:
+        raise ValueError(f"Expected 48 kHz stereo Vorbis: {path}")
     summary = log.rsplit("Summary:", 1)[-1]
     loudness = float(re.search(r"I:\s+(\S+) LUFS", summary)[1])
     peak = float(re.search(r"Peak:\s+(\S+) dBFS", summary)[1])
@@ -138,7 +140,7 @@ def master(track, cache):
 
 
 def check_master(path, season):
-    loudness, peak, duration = levels(path)
+    loudness, peak, duration = levels(path, verify_format=True)
     target = -21 if season == "winter" else -19
     if not all(map(math.isfinite, (loudness, peak, duration))) or abs(loudness - target) > 3 or peak > -0.9 or duration < 30:
         raise ValueError(f"{path.name}: {duration:.2f}s, {loudness} LUFS, {peak} dBTP")
