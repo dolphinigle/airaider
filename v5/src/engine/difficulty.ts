@@ -1,4 +1,4 @@
-// engine/difficulty: the game's difficulty setting (FT-036; D-1103 points 906 and 971). Hard is the balance and the default; Normal and
+// engine/difficulty: the game's difficulty setting (FT-036; D-1103 points 906 and 971). Hard is the default, at 95% (point 975: the paper counts 100%); Normal and
 // Easy draw fewer goods for the needs (Morale's and Terror's consumption, P.difficulty.needs), the points a need gives unchanged.
 // Picked at a new game; lowered mid-game by the `difficulty` command, never raised.
 
@@ -13,7 +13,7 @@ export const difficultyName = (d: GameDifficulty): string => d.charAt(0).toUpper
 /** A setting in words, for both UIs: "Normal: the needs use 75% of the goods". */
 export const difficultyLine = (d: GameDifficulty): string => {
   const m = P.difficulty.needs[d] ?? 1;
-  return m >= 1 ? `${difficultyName(d)}: the game as balanced, the needs use all their goods` : `${difficultyName(d)}: the needs use ${Math.round(m * 100)}% of their goods`;
+  return `${difficultyName(d)}: the needs use ${Math.round(m * 100)}% of their goods`;
 };
 /** The settings below the game's own: the only ones it can move to. */
 export const lowerDifficulties = (s: Pick<GameState, 'difficulty'>): GameDifficulty[] => DIFFICULTIES.slice(DIFFICULTIES.indexOf(difficultyOf(s)) + 1);

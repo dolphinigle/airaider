@@ -17,7 +17,11 @@ import { healFee } from '../src/engine/base/week';
 import { clone } from '../src/engine/util';
 import { applyEff, buildingMods, entryEffs, shortOf } from '../src/engine/base/rules';
 import { toggleShown } from '../src/engine/base/wp';
-import { housingCapAt, inputUnits, itemDrawShare, itemPoints, rationDraw, stallGold } from '../src/engine/base/tree';
+import { housingCapAt, inputUnits, itemDrawShare as itemDrawAt100, itemPoints, rationDraw as rationAt100, stallGold } from '../src/engine/base/tree';
+import { P as PH } from '../src/engine/params';
+// D-1103 point 975: a new game is Hard, whose needs draw P.difficulty.needs.hard of the rule's goods (the rule itself is the 100% the paper counts)
+const itemDrawShare = (...a: Parameters<typeof itemDrawAt100>): number => itemDrawAt100(...a) * PH.difficulty.needs.hard!;
+const rationDraw = (...a: Parameters<typeof rationAt100>): number => rationAt100(...a) * PH.difficulty.needs.hard!;
 import { servicePoints } from '../src/engine/base/wp';
 import { questBudget, questWp } from '../src/engine/quest/board';
 import type { BaseCommand, GameEvent, GameState, Merc, Relic } from '../src/engine/types';

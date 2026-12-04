@@ -454,7 +454,8 @@ export const P = {
     // FT-036, D-1103 point 906 (the designer: "difficulty: just have three, four is too much. each step should lower Morale cost only i think.
     // so for exmaple, Hard (default) is 100%, Normal is 75%, Easy is 50%?" / "morale and terror consumption* basically difficultya ffect needs
     // only" / "difficulty can be LOWERED but not INCREASED"); point 971 built it: the goods a need basket draws × this, the points unchanged
-    needs: { hard: 1, normal: 0.75, easy: 0.5 } as Record<string, number>,
+    // point 975 (the designer: "for difficulties: easy is 50%, normal is 75, hard is 95%"): Hard draws 95%; the paper stays at 100%
+    needs: { hard: 0.95, normal: 0.75, easy: 0.5 } as Record<string, number>,
     order: ['hard', 'normal', 'easy'] as string[], // hardest first: a setting can move only right
   },
   calendar: {

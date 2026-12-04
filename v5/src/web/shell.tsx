@@ -401,7 +401,7 @@ function DiffCard({ d, picked, onPick, testid }: { d: GameDifficulty; picked?: b
   const body = <>
     <span className="dc-skulls" aria-hidden="true">{'💀'.repeat(DIFF_SKULLS[d])}</span>
     <b className="dc-name">{difficultyName(d)}</b>
-    <span className="dc-line">{d === 'hard' ? 'The game as balanced' : `The needs use ${Math.round((P.difficulty.needs[d] ?? 1) * 100)}% of their goods`}</span>
+    <span className="dc-line">The needs use {Math.round((P.difficulty.needs[d] ?? 1) * 100)}% of their goods</span>
   </>;
   return onPick
     ? <button type="button" className={`diffcard ${d}${picked ? ' picked' : ''}`} data-testid={testid} data-diff={d} aria-pressed={picked} onClick={onPick}>{body}</button>

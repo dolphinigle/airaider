@@ -6,7 +6,9 @@ import { traitMoraleOf } from '../src/engine/base/week';
 import { unmetPenaltyOf } from '../src/engine/base/week';
 import { describe, expect, it } from 'vitest';
 import { P, RATION_GOOD, choices, estimateQuest, goodsView, hasAccess, medicineOut, moraleSources, needNotes, newGame, previewWeek, rationView, step, stockView, unmetMercs, weekPlan } from '../src/engine';
-import { accessLock, applyBaseCommand, consumeNeeds, rationDraw, makeBuilding, needItems, noFed, setMorale, treeOf } from '../src/engine/base';
+import { accessLock, applyBaseCommand, consumeNeeds, rationDraw as rationAt100, makeBuilding, needItems, noFed, setMorale, treeOf } from '../src/engine/base';
+// D-1103 point 975: a new game is Hard, whose needs draw P.difficulty.needs.hard of the rule's goods
+const rationDraw = (...a: Parameters<typeof rationAt100>): number => rationAt100(...a) * P.difficulty.needs.hard!;
 import { MEDICINE_GOODS } from '../src/engine/stock';
 import { startHp } from '../src/engine/fight';
 import { homeComing, maxHp, newWeekRoster } from '../src/engine/roster';

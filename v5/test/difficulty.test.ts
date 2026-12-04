@@ -10,12 +10,13 @@ describe('difficulty setting', () => {
     expect(newGame({ seed: 3 }).difficulty).toBeUndefined();
     expect(newGame({ seed: 3, difficulty: 'easy' }).difficulty).toBe('easy');
   });
-  it('the needs draw P.difficulty.needs of their goods: Normal 75%, Easy 50%', () => {
+  it('the needs draw P.difficulty.needs of their goods: Hard 95%, Normal 75%, Easy 50%', () => {
+    expect(P.difficulty.needs).toEqual({ hard: 0.95, normal: 0.75, easy: 0.5 });
     for (const good of ['water', 'vegetables']) {
       const hard = used('hard', good);
       expect(hard).toBeGreaterThan(0);
-      expect(used('normal', good)).toBeCloseTo(hard * P.difficulty.needs.normal!, 6);
-      expect(used('easy', good)).toBeCloseTo(hard * P.difficulty.needs.easy!, 6);
+      expect(used('normal', good)).toBeCloseTo(hard * P.difficulty.needs.normal! / P.difficulty.needs.hard!, 6);
+      expect(used('easy', good)).toBeCloseTo(hard * P.difficulty.needs.easy! / P.difficulty.needs.hard!, 6);
     }
   });
   it('the Morale a week gives is the same on every setting', () => {

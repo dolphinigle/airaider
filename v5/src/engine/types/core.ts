@@ -94,7 +94,7 @@ export interface PrepWeek {
   ev: GameEvent[];         // the start's events, replayed on adopting
 }
 
-/** FT-036, D-1103 points 906 and 971: the game's difficulty setting. Hard is the balance (the default); Normal and Easy scale only the
+/** FT-036, D-1103 points 906 and 971: the game's difficulty setting. Hard (the default) draws 95% (point 975), Normal and Easy less; they scale only the
  *  goods the needs draw (Morale's and Terror's consumption, P.difficulty.needs). It can be lowered mid-game, never raised. */
 export type GameDifficulty = 'hard' | 'normal' | 'easy';
 export interface NewGameOpts { seed: number; difficulty?: GameDifficulty }
