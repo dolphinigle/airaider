@@ -6,6 +6,7 @@ import math
 from pathlib import Path
 import re
 import shutil
+import statistics
 import subprocess
 import tempfile
 import urllib.request
@@ -16,6 +17,8 @@ MUSIC = ROOT / "v6/apps/game/music"
 AUDIO = MUSIC / "audio"
 CATALOG = MUSIC / "library.json"
 CACHE = Path.home() / "airaider-assets/v6/music-sources"
+BATTLE_LUFS = -14
+BACKGROUND_LUFS = -19
 SEASONS = ("spring", "summer", "autumn", "winter")
 STEMS = ("Acoustic_Guitar_Left", "Acoustic_Guitar_Right", "Lead_Guitar_A", "Lead_Guitar_B")
 # Original performances in the same order as STEMS. See E-0444 for the approved excerpt.
@@ -138,19 +141,30 @@ def quartet_source(archive, temp):
     return master
 
 
-def master(track, cache):
+def master(track, cache, *, battle=False):
     source = get_source(track, cache)
     AUDIO.mkdir(parents=True, exist_ok=True)
     output = AUDIO / (track["id"] + ".ogg")
     with tempfile.TemporaryDirectory(dir=AUDIO) as tmp:
         temp = Path(tmp)
         original = quartet_source(source, temp) if track.get("stem_mix") else source
-        loudness, peak, _ = levels(original)
-        # Preserve dynamics, limiting only when transient peaks prevent a level within tolerance.
-        gain = min(-19 - loudness, -2 - peak)
-        adjustment = f"volume={gain:.4f}dB"
-        if loudness + gain < -21.7:
-            adjustment = f"volume={-19 - loudness:.4f}dB,alimiter=limit=0.794328:level=0:latency=1"
+        target = BATTLE_LUFS if battle else BACKGROUND_LUFS
+        if battle:
+            # Two-pass R128 retains linear gain when the peaks and range permit it.
+            # Wider battle recordings need a tighter range to carry under repeated hits.
+            preset = f"loudnorm=I={target}:LRA=7:TP=-2"
+            report = ffmpeg(["-i", str(original), "-af", preset + ":print_format=json", "-f", "null", "-"])
+            stats = json.loads(report[report.rindex("{"):report.rindex("}") + 1])
+            adjustment = (preset + f":measured_I={stats['input_i']}:measured_TP={stats['input_tp']}"
+                          f":measured_LRA={stats['input_lra']}:measured_thresh={stats['input_thresh']}"
+                          f":offset={stats['target_offset']}")
+        else:
+            loudness, peak, _ = levels(original)
+            # Preserve dynamics, limiting only when transient peaks prevent a level within tolerance.
+            gain = min(target - loudness, -2 - peak)
+            adjustment = f"volume={gain:.4f}dB"
+            if loudness + gain < target - 2.7:
+                adjustment = f"volume={target - loudness:.4f}dB,alimiter=limit=0.794328:level=0:latency=1"
         pending = temp / output.name
         for attempt in range(2):
             ffmpeg(["-i", str(original), "-map", "0:a:0", "-map_metadata", "-1",
@@ -163,22 +177,34 @@ def master(track, cache):
                 # Vorbis reconstruction can overshoot the source peak. Correct from the original.
                 adjustment += f",volume={-1.6 - measured[1]:.4f}dB"
                 continue
-            validate_master(pending, measured)
+            validate_master(pending, measured, target)
             break
         pending.replace(output)
         print(output.name, flush=True)
 
 
-def validate_master(path, measured):
+def validate_master(path, measured, target):
     loudness, peak, duration = measured
-    target = -19
     if not all(map(math.isfinite, (loudness, peak, duration))) or abs(loudness - target) > 3 or peak > -0.9 or duration < 30:
         raise ValueError(f"{path.name}: {duration:.2f}s, {loudness} LUFS, {peak} dBTP")
     return loudness, peak, duration
 
 
-def check_master(path, _season=None):
-    return validate_master(path, levels(path, verify_format=True))
+def check_master(path, target=BACKGROUND_LUFS):
+    return validate_master(path, levels(path, verify_format=True), target)
+
+
+def check_battle_entry(path, entry):
+    # A fight often ends before the quiet introduction of an otherwise loud track.
+    log = ffmpeg(["-ss", str(entry), "-i", str(path), "-t", "15", "-af", "ebur128", "-f", "null", "-"])
+    windows = [float(s) for s in re.findall(r"\bt:\s*[\d.]+\s+TARGET:.*?\bS:\s*(\S+)", log)]
+    full = windows[29:]  # first complete three-second short-term loudness window
+    if len(full) < 120:
+        raise ValueError(f"{path.name}: entry at {entry}s needs 15 seconds of music")
+    sustained = statistics.median(full)
+    if full[0] < -19 or sustained < -18:
+        raise ValueError(f"{path.name}: quiet battle entry at {entry}s "
+                         f"(first 3s {full[0]:.1f}, median {sustained:.1f} LUFS)")
 
 
 def release_credits(catalog):
@@ -205,11 +231,14 @@ def check(catalog):
     actual = {p.name for p in AUDIO.glob("*.ogg")}
     if expected != actual:
         raise ValueError(f"Packaged files differ from catalog: {actual ^ expected}")
+    battles = {pair["battle"]["id"] for pair in catalog["quest"]}
     for track in tracks:
         path = AUDIO / (track["id"] + ".ogg")
-        loudness, peak, duration = check_master(path)
+        loudness, peak, duration = check_master(path, BATTLE_LUFS if track["id"] in battles else BACKGROUND_LUFS)
         if not 0 <= track.get("entry_seconds", 0) < duration - 1:
             raise ValueError(f"Entry point outside {path.name}")
+        if track["id"] in battles:
+            check_battle_entry(path, track.get("entry_seconds", 0))
         print(f"{path.name}: {duration:.2f}s, {loudness:.1f} LUFS, {peak:.1f} dBTP", flush=True)
 
 
@@ -231,5 +260,6 @@ if __name__ == "__main__":
             print(f"{site}\t{pair['exploration']['title']}\t{pair['battle']['title']}")
     else:
         tracks = {t["id"]: t for t in all_tracks(library)}
+        battles = {pair["battle"]["id"] for pair in library["quest"]}
         for track_id in args.ids or tracks:
-            master(tracks[track_id], args.cache)
+            master(tracks[track_id], args.cache, battle=track_id in battles)

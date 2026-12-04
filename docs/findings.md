@@ -216,6 +216,7 @@ Rules:
 - **One continuous melodic bus survives both combat transitions sample-for-sample.** E-0452 sounded like two tracks to the designer; E-0453 adds other parts over the playing strings and awaits a listen. (E-0453)
 - **Independent quest-track positions survive a crossfade.** The second encounter in the demo resumes combat at 8.1 seconds; both inactive clocks froze, including after a quick reversal. (E-0454)
 - **A watched quest can keep independent exploration and combat positions.** Fade after the incoming recording starts, pause the outgoing recording after the ramp, and resume the same audio player on the next encounter. (E-0455)
+- **Measure combat music at its actual cue and at the game output.** The full-file master passed while Combat One sat 14 dB below a repeated-hit mix; battle mastering recovered about 7 dB at the same slider settings. (E-0456)
 
 ## Doesn't work
 
