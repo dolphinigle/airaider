@@ -215,6 +215,7 @@ Rules:
 - **A composer-authored exploration and combat pair can switch on one bar clock.** Both states played from the same running timeline in Chromium, and the audition reel met the existing music level. (E-0452)
 - **One continuous melodic bus survives both combat transitions sample-for-sample.** E-0452 sounded like two tracks to the designer; E-0453 adds other parts over the playing strings and awaits a listen. (E-0453)
 - **Independent quest-track positions survive a crossfade.** The second encounter in the demo resumes combat at 8.1 seconds; both inactive clocks froze, including after a quick reversal. (E-0454)
+- **A watched quest can keep independent exploration and combat positions.** Fade after the incoming recording starts, pause the outgoing recording after the ramp, and resume the same audio player on the next encounter. (E-0455)
 
 ## Doesn't work
 

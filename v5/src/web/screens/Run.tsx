@@ -14,6 +14,7 @@
 //   - a click on a foe pauses and opens its card (RunFoe.tsx; the designer 2026-12-04): its stats and splash; closing it plays on.
 // No result card after each fight (point 186): the full stats show once, on the reward screen.
 
+import { setQuestCombat } from '../audio/music';
 import { memo, useEffect, useRef, useState, type CSSProperties } from 'react';
 import type { Foe, GameState, Merc, Run as RunT } from '../../engine/types';
 import { BATTLE_ITEM, itemGlyph, typeLabel } from '../../engine/data';
@@ -154,6 +155,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
   const [gate, setGate] = useState<string | null>(null);
   const [banner, setBanner] = useState('');
   const [fighting, setFighting] = useState(false);
+  useEffect(() => { setQuestCombat(fighting); }, [fighting]);
   const [used, setUsed] = useState<Record<string, boolean>>({}); // D-1119: a once-a-quest item used up as it shows
   const [quality, setQuality] = useState<Quality>(loadGfx);
   const [foeId, setFoeId] = useState<string | null>(null); // the foe whose card is open (the run holds under it)

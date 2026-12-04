@@ -30,7 +30,7 @@ name="Music test"
 platform="Linux"
 runnable=true
 export_filter="all_resources"
-include_filter="*.json"
+include_filter="*.json,*.txt"
 exclude_filter=""
 [preset.0.options]
 binary_format/architecture="x86_64"

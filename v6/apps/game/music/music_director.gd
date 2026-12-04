@@ -1,42 +1,51 @@
 extends Node
-## Add one instance to the desktop shell, above scenes that change during play.
-## Call enter_hold on home, enter_battle on combat, and leave_music on exit.
+## Keep one director above game scenes. enter_quest starts the site's exploration
+## music. set_combat follows the fight the player sees, including its end.
 
 const LIBRARY = preload("res://music/library.json")
 const SEASONS = ["spring", "summer", "autumn", "winter"]
 const MUSIC_BUS = &"Music"
-const TRANSITION := 0.65
+const TRANSITION := 1.1
 
-var _rng := RandomNumberGenerator.new()
-var _hold: Array
-var _battle := {}
-var _remaining: Array = []
-var _season := "spring"
-var _mode := ""
-var _last_hold := ""
-var _current_id := ""
-var _current_battle := ""
-var _players: Array[AudioStreamPlayer] = []
-var _active := 0
-var _fade: Tween
+class Voice extends AudioStreamPlayer:
+    var fade: Tween
+
+    func fade_to(level: float) -> void:
+        if fade:
+            fade.kill()
+        fade = create_tween()
+        fade.tween_property(self, "volume_linear", level, TRANSITION)
+
+    func park() -> void:
+        fade_to(0.0)
+        fade.tween_callback(set.bind("stream_paused", true))
+
+    func retire() -> void:
+        if not playing or stream_paused:
+            queue_free()
+            return
+        fade_to(0.0)
+        fade.tween_callback(queue_free)
+
+
+var _pairs := {}
+var _bags := {}
+var _last_hold := {}
+var _season := ""
+var _place := ""
+var _pair := {}
+var _active: Voice
+var _voices := {}
 var _gap := Timer.new()
 
 
 func _ready() -> void:
-    _rng.randomize()
-    _hold = LIBRARY.data.hold
-    for track in LIBRARY.data.battle:
-        _battle[track.location] = track
+    for pair in LIBRARY.data.quest:
+        _pairs[pair.id] = pair
     if AudioServer.get_bus_index(MUSIC_BUS) < 0:
         AudioServer.add_bus()
         AudioServer.set_bus_name(AudioServer.bus_count - 1, MUSIC_BUS)
         AudioServer.set_bus_volume_db(AudioServer.bus_count - 1, -6.0)
-    for i in 2:
-        var player := AudioStreamPlayer.new()
-        player.bus = MUSIC_BUS
-        add_child(player)
-        player.finished.connect(_on_finished.bind(i))
-        _players.append(player)
     _gap.one_shot = true
     add_child(_gap)
     _gap.timeout.connect(_play_hold)
@@ -46,116 +55,119 @@ func enter_hold(season: String) -> void:
     if season not in SEASONS:
         push_error("Unknown music season: " + season)
         return
-    _season = season
-    if _mode == "hold":
+    if not _season.is_empty():
+        _season = season
         return
-    _mode = "hold"
-    _current_battle = ""
+    leave_music()
+    _season = season
     _play_hold()
 
 
+func _next_hold() -> Dictionary:
+    var bag: Array = _bags.get(_season, [])
+    if bag.is_empty():
+        for track in LIBRARY.data.hold:
+            if _season in track.seasons:
+                bag.append(track)
+        bag.shuffle()
+        if bag.size() > 1 and bag.back().id == _last_hold.get(_season, ""):
+            var first: Dictionary = bag.front()
+            bag[0] = bag.back()
+            bag[-1] = first
+        _bags[_season] = bag
+    var next: Dictionary = bag.pop_back()
+    _last_hold[_season] = next.id
+    return next
+
+
 func _play_hold() -> void:
-    if _mode != "hold":
+    if _season.is_empty():
         return
-    if _remaining.is_empty():
-        _remaining = _hold.duplicate()
-    var weights := PackedFloat32Array()
-    for track in _remaining:
-        var weight := 2.0 if _season in track.seasons else 1.0
-        if _last_hold == track.id and _remaining.size() > 1:
-            weight = 0.0
-        weights.append(weight)
-    var index := _rng.rand_weighted(weights)
-    # The first entrance introduces the home theme. Subsequent entrances use the bag.
-    if _last_hold.is_empty():
-        for i in _remaining.size():
-            if _remaining[i].get("seasonal_mixes", false):
-                index = i
-                break
-    var next: Dictionary = _remaining[index]
-    var file_id := str(next.id)
-    if next.get("seasonal_mixes", false):
-        file_id += "-" + _season
-    if _play(file_id):
-        _remaining.remove_at(index)
-        _last_hold = next.id
+    _play(_next_hold(), false)
+
+
+func enter_quest(location: String, in_combat := false) -> void:
+    if _place != location or _pair.is_empty():
+        leave_music()
+        var routes: Dictionary = LIBRARY.data.routes
+        var id: String = routes.get(location, routes.get(location.get_slice("/", 0), ""))
+        if not _pairs.has(id):
+            push_error("Unknown quest music location: " + location)
+            return
+        _place = location
+        _pair = _pairs[id]
+    set_combat(in_combat)
+
+
+func set_combat(on: bool) -> void:
+    if not _pair.is_empty():
+        _play(_pair.battle if on else _pair.exploration, true)
 
 
 func enter_battle(location: String) -> void:
-    var key := location if _battle.has(location) else location.get_slice("/", 0)
-    if not _battle.has(key):
-        leave_music()
-        push_error("Unknown battle music location: " + location)
-        return
-    if _mode == "battle" and _current_battle == key:
-        return
-    _gap.stop()
-    var track: Dictionary = _battle[key]
-    if _play(track.id, float(track.entry_seconds)):
-        _mode = "battle"
-        _current_battle = key
+    enter_quest(location, true)
 
 
 func leave_music() -> void:
-    _mode = ""
-    _current_battle = ""
-    _current_id = ""
     _gap.stop()
-    if _fade:
-        _fade.kill()
-    _fade = create_tween().set_parallel(true)
-    for player in _players:
-        _fade.tween_property(player, "volume_linear", 0.0, TRANSITION)
-    _fade.chain().tween_callback(_stop_all)
+    _season = ""
+    _place = ""
+    _pair = {}
+    _active = null
+    for voice in _voices.values():
+        voice.retire()
+    _voices.clear()
 
 
-func _stop_all() -> void:
-    for player in _players:
-        player.stop()
-
-
-func _play(file_id: String, start := 0.0) -> bool:
-    var path := "res://music/audio/%s.ogg" % file_id
-    var stream := load(path) as AudioStreamOggVorbis
-    if stream == null:
-        push_error("Missing packaged music: " + path)
-        return false
-    if _fade:
-        _fade.kill()
-    var outgoing := _players[_active]
-    _active = 1 - _active
-    var incoming := _players[_active]
-    incoming.stop()
-    incoming.stream = stream
-    incoming.volume_linear = 0.0
-    incoming.play(start)
-    _current_id = file_id
-    _fade = create_tween().set_parallel(true)
-    _fade.tween_property(incoming, "volume_linear", 1.0, TRANSITION)
-    _fade.tween_property(outgoing, "volume_linear", 0.0, TRANSITION)
-    _fade.chain().tween_callback(outgoing.stop)
-    return true
-
-
-func _on_finished(index: int) -> void:
-    if index != _active:
+func _play(track: Dictionary, looped: bool) -> void:
+    var voice: Voice = _voices.get(track.id)
+    if voice != null and voice == _active:
         return
-    if _mode == "hold":
-        _gap.start(_rng.randf_range(12.0, 28.0))
-    elif _mode == "battle":
-        var track: Dictionary = _battle[_current_battle]
-        _play(track.id, float(track.entry_seconds))
+    if voice == null:
+        var path := "res://music/audio/%s.ogg" % track.id
+        var stream := load(path) as AudioStreamOggVorbis
+        if stream == null:
+            push_error("Missing packaged music: " + path)
+            return
+        voice = Voice.new()
+        stream.loop = looped
+        voice.stream = stream
+        voice.bus = MUSIC_BUS
+        voice.volume_linear = 0.0
+        add_child(voice)
+        _voices[track.id] = voice
+        if not looped:
+            voice.finished.connect(_hold_finished.bind(voice, track.id))
+        voice.play(float(track.get("entry_seconds", 0.0)))
+    else:
+        voice.stream_paused = false
+    if _active:
+        _active.park()
+    _active = voice
+    voice.fade_to(1.0)
+
+
+func _hold_finished(voice: Voice, id: String) -> void:
+    if voice == _active:
+        _voices.erase(id)
+        _active = null
+        voice.queue_free()
+        _gap.start(randf_range(12.0, 28.0))
 
 
 func credits() -> String:
-    var lines := PackedStringArray()
-    for track in _hold + LIBRARY.data.battle:
-        var changes := "Level adjustment and encoding."
-        if track.get("seasonal_mixes", false):
-            changes = "Four seasonal stem mixes, level adjustment and encoding."
-        var license_url := "https://creativecommons.org/licenses/by/" + str(track.license).get_slice(" ", 2) + "/"
+    var tracks: Array = LIBRARY.data.hold.duplicate()
+    for pair in LIBRARY.data.quest:
+        tracks.append_array([pair.exploration, pair.battle])
+    var lines := PackedStringArray(["The spring Guitar Quartet recording uses a game-specific stem balance."])
+    for track in tracks:
+        var license_url := "https://creativecommons.org/licenses/by/%s/" % str(track.license).get_slice(" ", 2)
         if track.license == "CC0 1.0":
             license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
-        lines.append("%s — %s. %s %s\n%s · %s" % [
-            track.title, track.artist, track.license, changes, track.source, license_url])
+        var publisher: Dictionary = LIBRARY.data.credits.get(track.artist, {})
+        var credit := "" if publisher.is_empty() else "\n%s · %s" % [publisher.label, publisher.url]
+        if track.has("credit_note"):
+            credit += "\n" + str(track.credit_note)
+        lines.append("%s — %s. %s. Level adjustment and encoding.\n%s · %s%s" % [
+            track.title, track.artist, track.license, track.source, license_url, credit])
     return "\n\n".join(lines)

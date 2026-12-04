@@ -1,4 +1,26 @@
 {
+  "credits": {
+    "Aussens@iter": {
+      "label": "ccMixter",
+      "url": "https://ccmixter.org/people/tobias_weber"
+    },
+    "Jason Shaw": {
+      "label": "Music by Audionautix.com",
+      "url": "https://audionautix.com/"
+    },
+    "Shane Ivers": {
+      "label": "Silverman Sound",
+      "url": "https://www.silvermansound.com/"
+    },
+    "Kevin MacLeod (incompetech.com)": {
+      "label": "incompetech.com",
+      "url": "https://incompetech.com/"
+    },
+    "Alexander Nakarada": {
+      "label": "CreatorChords",
+      "url": "https://creatorchords.com/"
+    }
+  },
   "hold": [
     {
       "id": "guitar-quartet",
@@ -7,9 +29,11 @@
       "license": "CC BY 3.0",
       "source": "https://ccmixter.org/files/tobias_weber/56145",
       "download": "https://ccmixter.org/content/tobias_weber/tobias_weber_-_Guitar_Quartet_w_Stems.zip",
-      "seasons": [],
-      "seasonal_mixes": true,
-      "source_sha256": "9ee37655463c3cb88fa3d4d53e3bc74ec4e9780d72a2f3053cd764a418d56c0b"
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "9ee37655463c3cb88fa3d4d53e3bc74ec4e9780d72a2f3053cd764a418d56c0b",
+      "stem_mix": "spring"
     },
     {
       "id": "green-leaves",
@@ -43,7 +67,6 @@
       "source": "https://www.silvermansound.com/free-music/outdoors-in-summer",
       "download": "https://www.silvermansound.com/wp-content/uploads/outdoors-in-summer.mp3",
       "seasons": [
-        "spring",
         "summer"
       ],
       "source_sha256": "5195075502797bd340be00b23b9eaacea6a570eaf28154d356a87823ae483cb9"
@@ -139,7 +162,9 @@
       "license": "CC BY 4.0",
       "source": "https://audionautix.com/free-music/acoustic",
       "download": "https://audionautix.com/Music/Folk%20Bed.mp3",
-      "seasons": [],
+      "seasons": [
+        "spring"
+      ],
       "source_sha256": "c33acb3713e6ea33ce15b5d5e4eb29846ac1439e816eea8e5cb6004752edaabd"
     },
     {
@@ -237,118 +262,3692 @@
         "spring"
       ],
       "source_sha256": "fcd965bdbca10d6665767d9b4a064df40bd69cb00857eed7a7c3dc6da9b6bae1"
+    },
+    {
+      "id": "morning",
+      "title": "Morning",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2300003",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Morning.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "25a18be2e8b47ee75c336d9e27ac709bf71f0409806d696ab49ea2bddc113d80"
+    },
+    {
+      "id": "thatched-villagers",
+      "title": "Thatched Villagers",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100720",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Thatched%20Villagers.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "148094b997a55e6ff8506d063720bc852830d9761f6c9c1d6ab7aea284754ca0"
+    },
+    {
+      "id": "village-consort",
+      "title": "Village Consort",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700007",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Village%20Consort.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "53861c78cb4c788f83b563d47fb4fa73bf4c66a8786d61215750738d856a8fd2"
+    },
+    {
+      "id": "achaidh-cheide",
+      "title": "Achaidh Cheide",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100340",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Achaidh%20Cheide.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "414f949be0390135d637791a278350a5e1149456633e03faa8cc6b2249743c32"
+    },
+    {
+      "id": "on-my-way",
+      "title": "On My Way",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600062",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/On%20My%20Way.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "4e5c1789ecd9ee44fa05fb81f38bf7e240b5b86b3647fd46557497d192eca259"
+    },
+    {
+      "id": "clear-waters",
+      "title": "Clear Waters",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100290",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clear%20Waters.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "a9b4a309aa57ae3084535a79a20a783290ad293836623a3c3c0c3b48775be0ff"
+    },
+    {
+      "id": "fireflies-and-stardust",
+      "title": "Fireflies and Stardust",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600061",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fireflies%20and%20Stardust.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "28d557e8d15ed9e39d55bebb1b9e3b2c40d1d3dc94f0ccec71618a194e64f7dc"
+    },
+    {
+      "id": "fiddles-mcginty",
+      "title": "Fiddles McGinty",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400051",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fiddles%20McGinty.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "d495bc3428d9458d499a32ea1e5938c7db57a86c759409e22f83f9db965c0e94"
+    },
+    {
+      "id": "galway",
+      "title": "Galway",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700016",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Galway.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "c9297696fd870634c066ac0c6866b9fb5bfef05e878e9be9f0cc47b2f4b1f83d"
+    },
+    {
+      "id": "folk-round",
+      "title": "Folk Round",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100357",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Folk%20Round.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "b4e6aa7d67bb05a269b6f916662355358b6e849d29b81f5185f211a31fdb8051"
+    },
+    {
+      "id": "the-britons",
+      "title": "The Britons",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2600004",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Britons.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "00e766ef7a2635b1e7c116bfff794cb3485c17730ec26c114a9b3fb21d7a837d"
+    },
+    {
+      "id": "kings-of-tara",
+      "title": "Kings of Tara",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500071",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Kings%20of%20Tara.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "c949779e8022532fb61c8b81293f8ba75800d8c1f5f96caab2caa2654ab92582"
+    },
+    {
+      "id": "midnight-tale",
+      "title": "Midnight Tale",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900004",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Midnight%20Tale.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "c2862369ae8ed2ae36468bf87f5a77bfa56b9944fd8ebd9703e99a8bc7a6e863"
+    },
+    {
+      "id": "moorland",
+      "title": "Moorland",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200106",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Moorland.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "753b027e66385be415d4e399cb038aeb887675eb92003f5779d03b266db89d87"
+    },
+    {
+      "id": "heavy-heart",
+      "title": "Heavy Heart",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600002",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heavy%20Heart.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "9df6b71e50acc477b37fff31463816cc67f5234a3fdcdc5d02101f33c38b458d"
+    },
+    {
+      "id": "suonatore-di-liuto",
+      "title": "Suonatore di Liuto",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400023",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Suonatore%20di%20Liuto.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "4818a52a5605300abed84bae967fb8e25af7eabd6f5b3c56cc7e1cfebfa96b44"
+    },
+    {
+      "id": "skye-cuillin",
+      "title": "Skye Cuillin",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100346",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Skye%20Cuillin.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "9edd236cfe08d0a339f2e6e096689d2940ae633a05855dd106cc2eba295dd367"
+    },
+    {
+      "id": "industrious-ferret",
+      "title": "Industrious Ferret",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700067",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Industrious%20Ferret.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "6b9b9977d195b08b643fd42ad6166ccce92d31de5362e1a579a6106384ab00f9"
+    },
+    {
+      "id": "night-vigil",
+      "title": "Night Vigil",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900047",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Night%20Vigil.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "315009fda5154a093570b9f49c1d98202ab5ba4906078713380d130710ada442"
+    },
+    {
+      "id": "evening-fall-harp",
+      "title": "Evening Fall (Harp)",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100236",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Evening%20Fall%20-%20Harp.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "7899334b322d0b651801c3f2f0c70adb4704871863ca6fa2de1f0d84f593ee65"
+    },
+    {
+      "id": "the-other-side-of-the-door",
+      "title": "The Other Side of the Door",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100744",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Other%20Side%20of%20the%20Door.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "83b7771150c98ce895ac5dde478017c275be0cd8ed33017e0409e1418a82fcc1"
+    },
+    {
+      "id": "americana",
+      "title": "Americana",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200092",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Americana.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "664880bb7368b8b85e362a5dae28338de4e4741205991a0817ceeaabe7366153"
+    },
+    {
+      "id": "leaving-home",
+      "title": "Leaving Home",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900002",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Leaving%20Home.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "974dfdf897d6eb781091a784f946825ccf4181c5354c2ee84b235dfab7e9f0af"
+    },
+    {
+      "id": "ranz-des-vaches",
+      "title": "Ranz des Vaches",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100676",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ranz%20des%20Vaches.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "f0516f87f8419c934ef72ed28d2872a4db7028213de5b6a1a185a80fec1a9407",
+      "credit_note": "Music from Gioachino Rossini’s William Tell overture, arranged by Kevin MacLeod."
+    },
+    {
+      "id": "second-nature",
+      "title": "Second Nature",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/SecondNature.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "98595e54ceb21667ec535c897c8715c4d9baaad8407caf0804e35f1925fe32b1"
+    },
+    {
+      "id": "one-fine-day",
+      "title": "One Fine Day",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/OneFineDay.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "b463c9c420f0d12eba79382f8d2ce592b09a191c6b231a03e082198d9fb58eb9"
+    },
+    {
+      "id": "walk-in-the-park-full",
+      "title": "Walk In The Park Full",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/WalkInTheParkFull.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "0eb518d46895b64df9f86b128738760c124fbd51c4770ade9bae2f2ca438ad6f"
+    },
+    {
+      "id": "running-waters-full-track",
+      "title": "Running Waters (full Track)",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/RunningWatersFull.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "91f5bd3de032f82be1ffbd2a4fea9bcb8003565f807b4b0497b633b25ff9e760"
+    },
+    {
+      "id": "serenity",
+      "title": "Serenity",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/Serenity.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "f755b5df1ae6a29b4fa652e66b54fce910987756bb0d54d4b6e3fa5ba308e38f"
+    },
+    {
+      "id": "happy-strummin",
+      "title": "Happy Strummin'",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/HappyStrummin.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "9908d6800268033018b2b8fc9853c4bb23ffda858187db0e776969c1e9e4d93a"
+    },
+    {
+      "id": "acoustic-guitar-1",
+      "title": "Acoustic Guitar #1",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/AcousticGuitar1.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "1e2aaf14b6f90ce86062750c4bfc4d10d3c09e01a2e3ba96b244a3f950af9a8b",
+      "credit_note": "Additional original recording credit: audionautix.com / atmosphor.com."
+    },
+    {
+      "id": "solo-acoustic-3",
+      "title": "Solo Acoustic #3",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/SoloAcoustic3.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "ba6f3e1c034dc6816061494071d09ce734c4674a59929e3765d83d7a849b5cbd"
+    },
+    {
+      "id": "thingamajig",
+      "title": "Thingamajig",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/folk",
+      "download": "https://audionautix.com/Music/Thingamajig.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "bcec8345aeac9e6236c40a046f466c0ca1d823f2eb26dc752fbf0c2515bc2358"
+    },
+    {
+      "id": "words",
+      "title": "Words",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/Words.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "363353fbbd60ec0d70c6bb19c2bb5c951be7c29c7acc42ba3dff0d0872861e2c"
+    },
+    {
+      "id": "12-mornings",
+      "title": "12 Mornings",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/easy-listening",
+      "download": "https://audionautix.com/Music/12Mornings.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "6f5b011c6ba61c25209397914ac4d956d425bdb82803bd17428ffb2e629cdbc4"
+    },
+    {
+      "id": "in-the-field",
+      "title": "In The Field",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/easy-listening",
+      "download": "https://audionautix.com/Music/RP-InTheField.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "1148236e9644ecc3f5c5851992ae776eb01f6b15e03c1519528de24484b0a14a"
+    },
+    {
+      "id": "bird-in-hand",
+      "title": "Bird In Hand",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/easy-listening",
+      "download": "https://audionautix.com/Music/BirdInHand.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "eef5ccfc9af3d437d899c38e62b7b08d96a3cc0655999bf289a8ca2735599644"
+    },
+    {
+      "id": "acoustic-meditation",
+      "title": "Acoustic Meditation",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/folk",
+      "download": "https://audionautix.com/Music/AcousticMeditation2.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "b3fa77b55a11054fe9a4de1651453044c61f32e2ed519b534c7513988332da1f"
+    },
+    {
+      "id": "nice-and-easy",
+      "title": "Nice And Easy",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/country",
+      "download": "https://audionautix.com/Music/NiceAndEasy.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "5b1bdc51bedc01c310a333fe09e89daa8afb41838c6e871c055db1aac7d68cdf"
+    },
+    {
+      "id": "boxcar-rag",
+      "title": "Boxcar Rag",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/country",
+      "download": "https://audionautix.com/Music/BoxcarRag.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "4cfa01ab9263b506a2a0efe654462ae950b9ebec92db24e1aaf843dae4a99935"
+    },
+    {
+      "id": "back-to-the-woods",
+      "title": "Back To The Woods",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/country",
+      "download": "https://audionautix.com/Music/BackToTheWood.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "463421904250b758e472768a907704490cb45ac3a3f6a844c60e3af8d157cdf5"
+    },
+    {
+      "id": "hoedown",
+      "title": "Hoedown",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/country",
+      "download": "https://audionautix.com/Music/Hoedown.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "5de4a12c0ee11665c9b37725254a67eac0f43eabfc972640f95ee4910ad08d8b"
+    },
+    {
+      "id": "dirt-road-traveler",
+      "title": "Dirt Road Traveler",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/country",
+      "download": "https://audionautix.com/Music/DirtRoadTraveler.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "e9ebd067890e3ea4ca45c45687013cdf727c4261e483526bc943260dc04d986a"
+    },
+    {
+      "id": "greek-dance",
+      "title": "Greek Dance",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/ethnic",
+      "download": "https://audionautix.com/Music/GreekDance.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "6d54ab308b3038e9cc48aa2ed4efdfefc8210b190f7533382d098df6b3764c94"
+    },
+    {
+      "id": "mountain-sun",
+      "title": "Mountain Sun",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/country",
+      "download": "https://audionautix.com/Music/MountainSun.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "95adbf14561b2e8fe47e85cc41be88b34831a9848d192f8f0d9943dc039d3f3c"
+    },
+    {
+      "id": "jenny-s-theme",
+      "title": "Jenny's Theme",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/country",
+      "download": "https://audionautix.com/Music/JennysTheme.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "5bb3c1f3d3d202a298216234f26c69e9b305e66405d6589b8a27a7c11b007032"
+    },
+    {
+      "id": "tennessee-hayride",
+      "title": "Tennessee Hayride",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/country",
+      "download": "https://audionautix.com/Music/TennesseeHayride.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "9ffd45a7852c4f409167f32e5f3d41e5e9424e5a1cf0ab96659042e345d8ddf1"
+    },
+    {
+      "id": "hillbilly-music-bed",
+      "title": "Hillbilly Music Bed",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/bluegrass",
+      "download": "https://audionautix.com/Music/HillbillyBed.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "9316aa7cac3887781da254af1b6efb03da7c6983f68e52f793caf1fcb2020aaa"
+    },
+    {
+      "id": "spanish-summer",
+      "title": "Spanish Summer",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/easy-listening",
+      "download": "https://audionautix.com/Music/SpanishSummer.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "0247a78b3a34879f521567a7372edb0e512a1ea3a86ce5c4103353eb1931555b"
+    },
+    {
+      "id": "lazy-day",
+      "title": "Lazy Day",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/easy-listening",
+      "download": "https://audionautix.com/Music/LazyDay.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "9dd7d07928d3fad8e986f23437f94c51e0918daf8f47ec771b9fd9ec2c6f7128"
+    },
+    {
+      "id": "south-of-the-border",
+      "title": "South Of The Border",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/folk",
+      "download": "https://audionautix.com/Music/SouthOfTheBorder.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "0f8ae7d30c08891e3e12dbb88b7e4cf8121270cfbe766d474af9482218b782af"
+    },
+    {
+      "id": "sailer-s-lament",
+      "title": "Sailer's Lament",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/folk",
+      "download": "https://audionautix.com/Music/SailorsLament.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "8d093c9b7b440ef9ca3480743f52724b1b26fe97ebd9c2ba78bde784da028d00"
+    },
+    {
+      "id": "solo-acoustic-5",
+      "title": "Solo Acoustic #5",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/acoustic",
+      "download": "https://audionautix.com/Music/SoloAcoustic5.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "e6611ad84d851ec87dcea24e7883f3385668f0dc2f5bf2aa25535343430e99c1"
+    },
+    {
+      "id": "crying-in-my-beer",
+      "title": "Crying In My Beer",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/country",
+      "download": "https://audionautix.com/Music/CryinInMyBeer.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "e2ca6eb01ab2370934cb98016adceba52dda19a567e2a964cbf0953f22e742c3"
+    },
+    {
+      "id": "pioneers",
+      "title": "Pioneers",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/easy-listening",
+      "download": "https://audionautix.com/Music/Pioneers.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "28b551438773c1a388b511e7e750dc3c52e857392cdb5b5adff9a1617158cb77"
+    },
+    {
+      "id": "redwood-highway",
+      "title": "Redwood Highway",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/easy-listening",
+      "download": "https://audionautix.com/Music/RedwoodHighway.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "0b903e1fe9e65efab6672edd6be56ce738f588eeab6a7cbfdb7d22a7dfb9c642"
+    },
+    {
+      "id": "hope-against-hope",
+      "title": "Hope Against Hope",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/easy-listening",
+      "download": "https://audionautix.com/Music/HopeAgainstHope.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "f4e7a5f4601de492904253a8d6a7a9b1b2e0716b8cbd15bcd3de898a486c9bd3"
+    },
+    {
+      "id": "emily-walks-away",
+      "title": "Emily Walks Away",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/easy-listening",
+      "download": "https://audionautix.com/Music/EmilyWalksAway.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "a2fc4bd3b99249aa04f72d66731458b252329368794caff4e3b1da319a60f91a"
+    },
+    {
+      "id": "renaissance",
+      "title": "Renaissance",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/folk",
+      "download": "https://audionautix.com/Music/Renaissance.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "d6803685b4056816cc1bb846dd56913952f43df200210fe93e4eee48f3369cdf"
+    },
+    {
+      "id": "clouds",
+      "title": "Clouds",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/easy-listening",
+      "download": "https://audionautix.com/Music/Clouds.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "2a790c01005d8636c64f69bcb5b15ecba40623b7ed49aaa43204034af851cbfa"
+    },
+    {
+      "id": "triangle",
+      "title": "Triangle",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/easy-listening",
+      "download": "https://audionautix.com/Music/Triangle.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "33c322692869168bcebc3eae1fe8e855187036be55f6d4fdeb03f901f6b5c937"
+    },
+    {
+      "id": "namaste",
+      "title": "Namaste",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/meditative",
+      "download": "https://audionautix.com/Music/Namaste.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "f93cabd0a0322d624d83285cec767e86d1371bef5f663d1874ad37c6324d2e11"
+    },
+    {
+      "id": "bride-s-ballad",
+      "title": "Bride's Ballad",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/ballad",
+      "download": "https://audionautix.com/Music/BridesBallad.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "3d1bb6818b7a7ac365b3ad02283b100a30f241c689074e984c0d8b2e9f7f52bd"
+    },
+    {
+      "id": "go-not-gently",
+      "title": "Go Not Gently",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/easy-listening",
+      "download": "https://audionautix.com/Music/GoNotGently.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "1249094aeef855e12598647c5f97e2e303a97a89d2c3740f8e086a967de56645"
+    },
+    {
+      "id": "dama-may",
+      "title": "Dama-May",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200086",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dama-May.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "09b18ab3d51417b9f733f69952f3dca45285f0d10bbd63bf6e60b1ad5916460c"
+    },
+    {
+      "id": "brightly-fancy",
+      "title": "Brightly Fancy",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100883",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Brightly%20Fancy.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "227c42fdd3a9553b3b678f5a27f25ada4783b73d0be5cdbeb6755ef04b247d14"
+    },
+    {
+      "id": "court-of-the-queen",
+      "title": "Court of the Queen",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100728",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Court%20of%20the%20Queen.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "ff1d075bcd1c79205f529aea0b6280335ee11e7f8628aac2068492708a59cf4c"
+    },
+    {
+      "id": "guzheng-city",
+      "title": "Guzheng City",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2100001",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Guzheng%20City.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "7d117a43cad22ff05b32340f2bd331368c48342f503eab85b1e5c403043d4be6"
+    },
+    {
+      "id": "hidden-wonders",
+      "title": "Hidden Wonders",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700006",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hidden%20Wonders.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "e70bdc46c8e72dc48cf88debb8a4b2b219824f2bc0314246790a1ad08d85879f"
+    },
+    {
+      "id": "teller-of-the-tales",
+      "title": "Teller of the Tales",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400020",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Teller%20of%20the%20Tales.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "320b37a09fc37ec5962c975563541bee9bcbf1208b0181789248780286f4c1d4"
+    },
+    {
+      "id": "miri-s-magic-dance",
+      "title": "Miri's Magic Dance",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100157",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Miris%20Magic%20Dance.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "913442955316f8b833aaf07c1870fae587d9bf0b667253c29d7d70b39d34d9c2"
+    },
+    {
+      "id": "duet-musette",
+      "title": "Duet Musette",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100250",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Duet%20Musette.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "7a5e9a1e285c506f649ff926d4b5778ecf53afb108b0f6f407127d804afab647"
+    },
+    {
+      "id": "wholesome",
+      "title": "Wholesome",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900022",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wholesome.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "9eadc79a1a2cb68cd63be1432ebf8f8ae3387cb9d2e85f9b8dbc74ba5a96b231"
+    },
+    {
+      "id": "ascending-the-vale",
+      "title": "Ascending the Vale",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600064",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ascending%20the%20Vale.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "a0ab3aae9a942d797c381df8d914dfef453e7e455c1c6333d1916d59ba005353"
+    },
+    {
+      "id": "magic-forest",
+      "title": "Magic Forest",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600044",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Magic%20Forest.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "0e8f92a3dfb5e71398502478d6d3be14b705b0dfc0afabccf5831bc741592f55"
+    },
+    {
+      "id": "enchanted-valley",
+      "title": "Enchanted Valley",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200093",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Enchanted%20Valley.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "a8db733238ff78fb6a38f1ec802d52efe4cfb7487d4c5a63e50479a8df81eaf9"
+    },
+    {
+      "id": "spring-thaw",
+      "title": "Spring Thaw",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100652",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Spring%20Thaw.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "aa5e9825628f2f6f4dd306609109aee3adb6a35849c6ab2b9ce5830c38c3663f"
+    },
+    {
+      "id": "willow-and-the-light",
+      "title": "Willow and the Light",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100591",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Willow%20and%20the%20Light.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "4916ba695c95e49e46e1c8e7bfeef402aac552554fc584fbb1a826e038e1e524"
+    },
+    {
+      "id": "arcadia",
+      "title": "Arcadia",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100326",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Arcadia.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "56050eaa1caa52ba40b1da97eb914683cea8b5d6cc6088f2ddb0e84fee77c93a"
+    },
+    {
+      "id": "fairytale-waltz",
+      "title": "Fairytale Waltz",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100232",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fairytale%20Waltz.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "d92096ef844e9e25d1d3d796f2f4c6b21d2e684af15c9d959699b17d3c96e834"
+    },
+    {
+      "id": "angel-share",
+      "title": "Angel Share",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700021",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Angel%20Share.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "280cb6b9c2a802291dae277e506e98ec10aef206a2bca588a14a0d2886f803bc"
+    },
+    {
+      "id": "fresh-air",
+      "title": "Fresh Air",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500084",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fresh%20Air.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "528a53352595d5d37bc1eb4e738df66f0c390f833d5fd3de08ba0ab5fe317522"
+    },
+    {
+      "id": "bicycle",
+      "title": "Bicycle",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100870",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bicycle.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "ce282acb37bb38a314dd869ee3b8088d4edca5b1ec098086efc6b461324b983b"
+    },
+    {
+      "id": "enchanted-journey",
+      "title": "Enchanted Journey",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100799",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Enchanted%20Journey.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "9ada17171c3f3b4034ca390e3bd01bd9af0bb8625659a8e5f1fbbb8756c7f750"
+    },
+    {
+      "id": "the-forest-and-the-trees",
+      "title": "The Forest and the Trees",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100766",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Forest%20and%20the%20Trees.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "63d952caead40f792b1a4afdab023b049bef80075659580d1029ad46823c60fc"
+    },
+    {
+      "id": "cattails",
+      "title": "Cattails",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100743",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cattails.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "38719e899341a2e5f687d2de99b7059510b6468b9096ae70aba0a4cc0d9ebe87"
+    },
+    {
+      "id": "feather-waltz",
+      "title": "Feather Waltz",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100658",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Feather%20Waltz.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "ba1b9e25664f87a7bddb6036bc4046cf5364a65239ebb70b8eb96f17949ee216"
+    },
+    {
+      "id": "village-dawn",
+      "title": "Village Dawn",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100025",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Village%20Dawn.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "1c0ac8593613f78ac75a47b585d06166d86287db627ec8c15b3652e334ef0102"
+    },
+    {
+      "id": "minstrel-guild",
+      "title": "Minstrel Guild",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200098",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Minstrel%20Guild.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "0e44ecffff5baff646b8ab3ae1a9588dd7d7230454b77c96393dce7eff4a643d"
+    },
+    {
+      "id": "silver-flame",
+      "title": "Silver Flame",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700058",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Silver%20Flame.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "efb5dcb03ab755667307aaf9ac9180c09e9a5de9baf1725fba6256eb9617a231"
+    },
+    {
+      "id": "cherry-blossom",
+      "title": "Cherry Blossom",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100382",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cherry%20Blossom.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "d35265b4e1d2cb016e5c42c013e1c30c29227175253bc33e637ca83960e9f107"
+    },
+    {
+      "id": "danse-morialta",
+      "title": "Danse Morialta",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200026",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Danse%20Morialta.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "8f49ab8553a58269332201269db43ee46c09a49dac348a72fa8cc7834b32424e"
+    },
+    {
+      "id": "river-valley-breakdown",
+      "title": "River Valley Breakdown",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300032",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/River%20Valley%20Breakdown.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "deba6055f648dd050853c13b8e5ee20ac8ab6c9c96fbd9df9ad10d20f6d737c7"
+    },
+    {
+      "id": "bama-country",
+      "title": "Bama Country",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100359",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bama%20Country.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "aa9336421148cf25707da80431cb371e5e020ebe5a00dde151977d94839f5bde"
+    },
+    {
+      "id": "still-pickin",
+      "title": "Still Pickin",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900033",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Still%20Pickin.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "12e9061971fb64798468d54c27b3a0b762bda15a8898b8b5b7ee9efa706f5db3"
+    },
+    {
+      "id": "club-seamus",
+      "title": "Club Seamus",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1800012",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Club%20Seamus.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "1244d89dba7c7a40527ed7f5c29136e1e42283442a2924e2bdf63106c2f06586"
+    },
+    {
+      "id": "lord-of-the-land",
+      "title": "Lord of the Land",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400022",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lord%20of%20the%20Land.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "47ce185fdc1f2e5514566307d652d6cb62a06bed47ea730e28214d3cedc2f948"
+    },
+    {
+      "id": "master-of-the-feast",
+      "title": "Master of the Feast",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400019",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Master%20of%20the%20Feast.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "7d8c1e5ebfd4c842718fa7c6bd81e8804cd0e743fe1496936f526dd514e65409"
+    },
+    {
+      "id": "bushwick-tarantella",
+      "title": "Bushwick Tarantella",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300002",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bushwick%20Tarantella.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "9e64103ba5d6de264f83f416e2fce4a56d01ee00f1b9c1b39d7b94e9a7ed7e4b"
+    },
+    {
+      "id": "angevin",
+      "title": "Angevin",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200110",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Angevin.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "425f5febc62aee69761f16eae09158c35fd922a72c0fe8165af51c3a1f8818bf"
+    },
+    {
+      "id": "old-road",
+      "title": "Old Road",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100725",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Old%20Road.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "692047950e642f30a040098aed551eee53a12dd96ec51a7b38e31d72dd2068b4"
+    },
+    {
+      "id": "chanter",
+      "title": "Chanter",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100571",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Chanter.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "f95e20ef1d2752e6bc2eb9d3fab5cde59444a7c0c3a9f2ff7172eca10c7d1b2c"
+    },
+    {
+      "id": "celtic-impulse",
+      "title": "Celtic Impulse",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100297",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Celtic%20Impulse.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "25db9b02ceb9875234f323cc89d38dcdbff2f0bb232d1dd0f662aa9ca5eddd8f"
+    },
+    {
+      "id": "perigrine-grandeur",
+      "title": "Perigrine Grandeur",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100114",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Perigrine%20Grandeur.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "6cf1f6e80dbb8c4958e1594d7a4da46a9173c1a64f478ca97d22e08628bfa3d3"
+    },
+    {
+      "id": "midsummer-sky",
+      "title": "Midsummer Sky",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100158",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Midsummer%20Sky.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "eae0a17f266f109ad051b4ab783ab94961beb4f679e462722f02bba6cc519879"
+    },
+    {
+      "id": "summer-day",
+      "title": "Summer Day",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200083",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Summer%20Day.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "a4b62ce9ea564f511b0f06ea21098907463d1ce6b5a2afe076ae0b2cd328b030"
+    },
+    {
+      "id": "porch-swing-days-slower",
+      "title": "Porch Swing Days - slower",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100715",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Porch%20Swing%20Days%20-%20slower.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "f1d2c17ccbbee215561d5930343d8211f0bc34d2d8eee7125214cd2b028963ba"
+    },
+    {
+      "id": "sardana",
+      "title": "Sardana",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400055",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sardana.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "2de923a476a69bb95e48d107ee1f389b0c5ebe870355ebed5f203f4a0da1020a"
+    },
+    {
+      "id": "pennsylvania-rose",
+      "title": "Pennsylvania Rose",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100116",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Pennsylvania%20Rose.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "f70f4c1d1f6ca1e764fc4d97609682282775556f893f5229c0f03b931dac0204"
+    },
+    {
+      "id": "devonshire-waltz-moderato",
+      "title": "Devonshire Waltz Moderato",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2100016",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Devonshire%20Waltz%20Moderato.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "b33dd8253d5825b9df5964651800930d34f889d248540b59fd09ae865d8ea3e8"
+    },
+    {
+      "id": "eastminster",
+      "title": "Eastminster",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100719",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Eastminster.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "ef63babef67f8a86c112d76d931ff1ac7428661a59f8c2b4cc103a47c3716499"
+    },
+    {
+      "id": "birch-run",
+      "title": "Birch Run",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100600",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Birch%20Run.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "2e0f5f2185fbc73b481aa6acf9e0ef109279c36764261eba969caed09d58f1cd"
+    },
+    {
+      "id": "montauk-point",
+      "title": "Montauk Point",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400013",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Montauk%20Point.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "bba425149807011f6a9cfd1db38bb06cab3d0e82e8a1d9ecaf280f71e5fc2b1b"
+    },
+    {
+      "id": "hidden-past",
+      "title": "Hidden Past",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600030",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hidden%20Past.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "ffe6e898e8744d759f7f1cfebb401287b8aeb8686aa9a757de680f8012f02e24"
+    },
+    {
+      "id": "drankin-song",
+      "title": "Drankin Song",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500021",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Drankin%20Song.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "2de1f0e417049b6fc46e3c7bd3e4cf20de5383a059e90a0756053b4fc3338d3a"
+    },
+    {
+      "id": "sunset-at-glengorm",
+      "title": "Sunset at Glengorm",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100651",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sunset%20at%20Glengorm.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "87c252988b18c88f4755ecc031c823d5f9c1fad5dc1e9006b9744c388cfa9f42"
+    },
+    {
+      "id": "gypsy-shoegazer-no-voices",
+      "title": "Gypsy Shoegazer No Voices",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200074",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gypsy%20Shoegazer%20No%20Voices.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "5f9cdc85b7f130b126671169136dd74f2d574a2709ecf8182e3c24d1746f0b2c"
+    },
+    {
+      "id": "music-to-delight",
+      "title": "Music to Delight",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200023",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Music%20to%20Delight.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "f2c84f9d36840a86acf52a5f9be5dbdcef1d0bf77bf4620cf5a298bd5371f33d"
+    },
+    {
+      "id": "ishikari-lore",
+      "title": "Ishikari Lore",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100192",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ishikari%20Lore.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "2ae7e32d371f839c507f44397473942a9fbaffcea4c1ac1f94331fdf70a2b581"
+    },
+    {
+      "id": "silver-blue-light",
+      "title": "Silver Blue Light",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100718",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Silver%20Blue%20Light.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "255ba4e6c87d53bc7910acb11a5ddc6f8e3183c39ed8bb460e79ab50a24beb26"
+    },
+    {
+      "id": "journey-to-ascend",
+      "title": "Journey To Ascend",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2200001",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Journey%20To%20Ascend.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "a889390acd76f310beec7ed952886012baca24478c15de63cbe2027d50217799"
+    },
+    {
+      "id": "nightdreams",
+      "title": "Nightdreams",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700054",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Nightdreams.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "728939b60b59e21698f7b02be90f75b0b1fbce7eff3fb6fef67651ea3f7bc34f"
+    },
+    {
+      "id": "spirit-of-the-girl",
+      "title": "Spirit of the Girl",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700057",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Spirit%20of%20the%20Girl.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "c8cd388d857c3d7bbf9c79eb9a6a50349d2019e037a74b07fc7b441aecf1024e"
+    },
+    {
+      "id": "senbazuru",
+      "title": "Senbazuru",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100821",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Senbazuru.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "354a4ed1a0f908a916096bdf59e61532437c2e6ab8df543ef7d8feb27dd2d4e7"
+    },
+    {
+      "id": "eastern-thought",
+      "title": "Eastern Thought",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100682",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Eastern%20Thought.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "5daab860de26f2c47701958a21dcbe6c6283a7955863e72fe9ca5a536d6d552d"
+    },
+    {
+      "id": "black-bird",
+      "title": "Black Bird",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100599",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Black%20Bird.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "ed8b0a3629239d4b144367dc782249cfbb703200250e0ca33b6309b00ef337f0"
+    },
+    {
+      "id": "living-voyage",
+      "title": "Living Voyage",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100594",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Living%20Voyage.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "d54a931079aadf2abaa3032c3c6d92e7f94e78824f82757dfb8e7deec9763c9e"
+    },
+    {
+      "id": "errigal",
+      "title": "Errigal",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100239",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Errigal.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "cb5add4ac79e6b1acc4ca8747abffe176121f0d1655d2321ade5524b54961678"
+    },
+    {
+      "id": "morgana-rides",
+      "title": "Morgana Rides",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1800010",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Morgana%20Rides.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "88c482f0433da8eea78ca831cf62369b573c09b620ceb1cb48bff40a6f6d275f"
+    },
+    {
+      "id": "bittersweet",
+      "title": "Bittersweet",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700004",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bittersweet.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "3e12763e7e1955e6017ae7195df2ab7bd5a4faca9a4147eeb81d28d7aa94e5d1"
+    },
+    {
+      "id": "myst-on-the-moor",
+      "title": "Myst on the Moor",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600007",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Myst%20on%20the%20Moor.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "7f99264bf77e3746f7d63c99e63db77e06aac0a47b37b7a0f053df84e2bb8ac7"
+    },
+    {
+      "id": "water-lily",
+      "title": "Water Lily",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400035",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Water%20Lily.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "b8c4f3b03a50af34c01a3f3b986a3d411f56a6c0c9a5b00807ccb5d83c74e8c6"
+    },
+    {
+      "id": "long-road-ahead",
+      "title": "Long Road Ahead",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100588",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Road%20Ahead.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "91997574f6b18918a6e93e543c42b047ae7179d2643b2a4d706e5338ad75eef7"
+    },
+    {
+      "id": "lone-harvest",
+      "title": "Lone Harvest",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100409",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lone%20Harvest.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "3c38c8bf8c055f4cf6cc7c997cfb38acf3d8eade1d8257d0b247ba4ea2976953"
+    },
+    {
+      "id": "lasting-hope",
+      "title": "Lasting Hope",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100178",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lasting%20Hope.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "baf3af8010570060927286de4e0b969c25f34e3444574812d36eedc57eb0f862"
+    },
+    {
+      "id": "pippin-the-hunchback",
+      "title": "Pippin the Hunchback",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400005",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Pippin%20the%20Hunchback.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "9cec8fe9f934f2e50f8137484e2456691e26fee31815ff851df8a9660f94f539"
+    },
+    {
+      "id": "autumn-day",
+      "title": "Autumn Day",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100765",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Autumn%20Day.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "74b766d726f2292cb229b2961ea914c320285af382aaeb001579298384d7ae01"
+    },
+    {
+      "id": "windswept",
+      "title": "Windswept",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100757",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Windswept.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "0d7445201046bf536e9982c56a8b068d3c4bda18d01817edc6610b4a6a46e706"
+    },
+    {
+      "id": "when-the-wind-blows",
+      "title": "When The Wind Blows",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100717",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/When%20The%20Wind%20Blows.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "b131f7aabeb1799c6f1926aee4f52f38dba6a64453f50832ef2207870a7a5f6f"
+    },
+    {
+      "id": "on-the-passing-of-time",
+      "title": "On the Passing of Time",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100520",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/On%20the%20Passing%20of%20Time.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "fbe37e23c09588c36271c554f6fa2c7c11bd0a65fc2f6e6ea4de2642da022440"
+    },
+    {
+      "id": "memory-lane",
+      "title": "Memory Lane",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100485",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Memory%20Lane.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "cab5d485de17e61b5b78dfa06a739b20a0d5edc61c9f78df5a239d0988c49138"
+    },
+    {
+      "id": "sovereign-quarter",
+      "title": "Sovereign Quarter",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100454",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sovereign%20Quarter.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "d540076ae6e3aa9e74f40801c1adf9b081e423de9330ec3f8876d06f84820039"
+    },
+    {
+      "id": "earnest",
+      "title": "Earnest",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100248",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Earnest.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "59cd159755bf20a798a9284b8106d9d62d9cbca166dbef2431d705f1539d36ee"
+    },
+    {
+      "id": "reaching-out",
+      "title": "Reaching Out",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100099",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Reaching%20Out.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "e50473053c957639a62f5c4ebcfae928deaa8e266d9c93a1e2cd25c8cd3b31fe"
+    },
+    {
+      "id": "sapphire-isle",
+      "title": "Sapphire Isle",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100087",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sapphire%20Isle.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "bfd591ef7f89e0101675e3766fccacb1bc326eecc94d89dce914bf9a9cb577cb"
+    },
+    {
+      "id": "string-impromptu-number-1",
+      "title": "String Impromptu Number 1",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300004",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/String%20Impromptu%20Number%201.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "ef3867bf115a62f54fff88bdcc59d22e44197e5acc505174b04e6087964dda9b"
+    },
+    {
+      "id": "on-the-shore",
+      "title": "On the Shore",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200016",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/On%20the%20Shore.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "b34b9e6b013162cec2ad40f09cea83c6301f4acb016e716910a29b3fdae0a42b"
+    },
+    {
+      "id": "the-snow-queen",
+      "title": "The Snow Queen",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100872",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Snow%20Queen.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "398cce8918f0951874cbee2cba0fffb2e818169b2fd6a903b2cfa893d3f3ed6a"
+    },
+    {
+      "id": "the-parting",
+      "title": "The Parting",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100638",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Parting.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "90c533e134fbe9582b3f4d1ebe5e6734f30e2dfba3e96ba4eeab9bd8fbd8000a"
+    },
+    {
+      "id": "shores-of-avalon",
+      "title": "Shores of Avalon",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100633",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Shores%20of%20Avalon.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "7b64a71c4a03992baff41becd57dd6790566a79373a6fba7534201fdd42c74c4"
+    },
+    {
+      "id": "private-reflection",
+      "title": "Private Reflection",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100587",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Private%20Reflection.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "fc8aa81f59749ee96ea096fadb104ff74fdc18b35e2790f543bfa82f0e0cee02"
+    },
+    {
+      "id": "frost-waltz",
+      "title": "Frost Waltz",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100516",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Frost%20Waltz.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "560f932189551c8a009a671da25d8b51cf2067df85fcac35731ea6ac0c7d6cd3"
+    },
+    {
+      "id": "air-prelude",
+      "title": "Air Prelude",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100337",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Air%20Prelude.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "e62da99f2d05622d950a65b2582dc2314d230da1e8024f15c7fc45a0af842f2b"
+    },
+    {
+      "id": "serene",
+      "title": "Serene",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100082",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Serene.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "cda04d0989c9d5eff1704d8c9f8361b1559c21e4f4ecd7c1515a13778c2d4e36"
+    },
+    {
+      "id": "trio-for-piano-cello-and-clarinet",
+      "title": "Trio for Piano, Cello, and Clarinet",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100033",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Trio%20for%20Piano%2C%20Cello%2C%20and%20Clarinet.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "9fed5efd8b4aa7dcebafe5a35ab11e9830ad1f4bce120daaa362154c45fadd02"
+    },
+    {
+      "id": "dreams-become-real",
+      "title": "Dreams Become Real",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500027",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dreams%20Become%20Real.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "a8ea5df5f969ed8d898af7fe07eb4712233f03e9d83f7ebcc88d1c851f3171b0"
+    },
+    {
+      "id": "brittle-rille",
+      "title": "Brittle Rille",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200047",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Brittle%20Rille.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "f7f3edc48893ea364473410164403cd1350e50164a4d71a1d8fe52c9f498bb50"
+    },
+    {
+      "id": "isolated",
+      "title": "Isolated",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100792",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Isolated.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "e9fd0ea8bf305cfc03bccea597e0e7153d4c0bd5c065ed69d8d25b18f1db8510"
+    },
+    {
+      "id": "awaiting-return",
+      "title": "Awaiting Return",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100318",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Awaiting%20Return.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "8395e0215b8fc392cf5a402d46e779e88ea271b7027973152c6a9d44285370b9"
+    },
+    {
+      "id": "luminous-rain",
+      "title": "Luminous Rain",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100169",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Luminous%20Rain.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "73825cc2c4aba34e200e99a6a737ab792f683bbd875f643ca5b00016349a0a24"
+    },
+    {
+      "id": "reminiscing",
+      "title": "Reminiscing",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100097",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Reminiscing.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "1fc9291cc604c3d3faef4cd830ca3cb802640c8f7b51d92b760d7a89b93f464a"
+    },
+    {
+      "id": "moonstone",
+      "title": "Moonstone",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100145",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Moonstone.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "8252be99a8e57b8ccf3187f77dada5143735378cc3f1ac84555457a5a0a585bd"
+    },
+    {
+      "id": "winter-chimes",
+      "title": "Winter Chimes",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100009",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Winter%20Chimes.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "6da723be4bd74022156915a53c95536e87f75ccde375578871496588c414dc4a"
+    },
+    {
+      "id": "darkest-child",
+      "title": "Darkest Child",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100783",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkest%20Child.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "7591bd67ba227c2a3ffd97a6751c66e0b56d543ba91a6a2699a765191c880518"
+    },
+    {
+      "id": "blue-feather",
+      "title": "Blue Feather",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100524",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Blue%20Feather.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "b41b5bdd74d03e41a0632b4af2c982398f4c0fc17d8e6d1c3ba2a33b2188cb3f"
+    },
+    {
+      "id": "virtutes-instrumenti",
+      "title": "Virtutes Instrumenti",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100801",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Virtutes%20Instrumenti.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "46e4569b5f515917e5a879f52f1db1a83b5ea912d26f0b67f7779027a39ce670"
+    },
+    {
+      "id": "mourning-song",
+      "title": "Mourning Song",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100431",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mourning%20Song.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "65e1f442f589c09d51e399b36d01ce80dcd46a9ffb3c5d3875845746cf31e128"
+    },
+    {
+      "id": "simple-duet",
+      "title": "Simple Duet",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100074",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Simple%20Duet.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "58aae7996c4f651d69edfdee3e8ec8722ddab023c52ff767143de609600736dd"
+    },
+    {
+      "id": "lotus",
+      "title": "Lotus",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900019",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lotus.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "7e4b1082894152588912177cba33ac99dd6f79b9473fbc4873a67210f1c7da11"
+    },
+    {
+      "id": "ripples",
+      "title": "Ripples",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100691",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ripples.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "a2a2c0df863955d4ae4801aae7cf51c716e255aadfd7e87419228c5c5182c87c"
+    },
+    {
+      "id": "himalayan-atmosphere",
+      "title": "Himalayan Atmosphere",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100204",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Himalayan%20Atmosphere.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "84aaaa61119066c3dba3d6881df3671910e30cb4aabe0b47a6cefde33f5eb14b"
+    },
+    {
+      "id": "at-rest",
+      "title": "At Rest",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100748",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/At%20Rest.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "ec30f84d2acd6ddaefbb16246b050ba89e26e7396a2d48d7e0d0eccaff51f141"
+    },
+    {
+      "id": "lost-frontier",
+      "title": "Lost Frontier",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300039",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lost%20Frontier.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "aa26ceb895a64387c5ba8565c4a23045caf10725c1dacb7a17b5d3d28240991c"
+    },
+    {
+      "id": "clean-soul",
+      "title": "Clean Soul",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300033",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clean%20Soul.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "458868c225cf8f6dbaf17300aa2e0839386991be8581d0218554699297d7581c"
+    },
+    {
+      "id": "soporific",
+      "title": "Soporific",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100582",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Soporific.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "2e1a387e5733c8aecbe2616c9d991dfafd9bba6bdf29d87d40ae5ffa4504e738"
+    },
+    {
+      "id": "thinking-of-you",
+      "title": "Thinking of You",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100637",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Thinking%20of%20You.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "11229fe56a1cdb9e47696164f4386e5c09fb4a67e961a065e19ac6af830ba52e"
+    },
+    {
+      "id": "heartwarming",
+      "title": "Heartwarming",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100207",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heartwarming.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "a621a943ab940567f4136060e0f1f0637038b8a03c10ff8926f956e1b2ef34e7"
+    },
+    {
+      "id": "love-song",
+      "title": "Love Song",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100170",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Love%20Song.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "854bfe64ee5f79bb7b9264617880089dfca52178d9ce9cf89794cee1d4f87100"
+    },
+    {
+      "id": "daybreak",
+      "title": "Daybreak",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100266",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Daybreak.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "712cdffccb219039679ee04ddbec35bc50c616443a5b5129d46d6ac9be6f98e0"
+    },
+    {
+      "id": "parting-of-the-ways-part-1",
+      "title": "Parting of the Ways - Part 1",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100119",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Parting%20of%20the%20Ways%20-%20Part%201.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "341154e739fccde6d2a12d84db1c952f71fcfa9c41ccd59719c164b65224896e"
     }
   ],
-  "battle": [
+  "quest": [
     {
-      "id": "battle-of-the-creek",
-      "title": "Battle of the Creek",
-      "artist": "Alexander Nakarada",
-      "license": "CC BY 4.0",
-      "source": "https://creatorchords.com/music/battle-of-the-creek/",
-      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Battle_of_the_Creek.mp3",
-      "location": "waterside",
-      "source_sha256": "db9fcf942b558c338e88397a71a20e7f318fbdfb076c150632c1c67008997ce7",
-      "entry_seconds": 0.0
+      "id": "waterside-01",
+      "terrain": "waterside",
+      "exploration": {
+        "id": "quest-stillwater",
+        "title": "Stillwater",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/stillwater/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Stillwater.mp3",
+        "source_sha256": "d65cfbe211f5e6af2b4f2b9d4d5871bb29fff183e8953c78f4c7a89cc11327bf"
+      },
+      "battle": {
+        "id": "battle-of-the-creek",
+        "title": "Battle of the Creek",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/battle-of-the-creek/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Battle_of_the_Creek.mp3",
+        "source_sha256": "db9fcf942b558c338e88397a71a20e7f318fbdfb076c150632c1c67008997ce7",
+        "entry_seconds": 0.0
+      }
     },
     {
-      "id": "forsaken-sanctum",
-      "title": "Forsaken Sanctum",
-      "artist": "Alexander Nakarada",
-      "license": "CC BY 4.0",
-      "source": "https://creatorchords.com/music/forsaken-sanctum/",
-      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Forsaken_Sanctum.mp3",
-      "location": "sanctum",
-      "source_sha256": "bbadaff3634282076db836ebb27a1a33bc4ae059ca65b1267d490d95a97868f5",
-      "entry_seconds": 0.0
+      "id": "waterside-02",
+      "terrain": "waterside",
+      "exploration": {
+        "id": "quest-looking-for-treasure",
+        "title": "Looking For Treasure",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/looking-for-treasure/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Looking_For_Treasure.mp3",
+        "source_sha256": "d22ac3fc6bfddd96a6010d47300ea9eeba5ec818f68301762d7d730c479114c4"
+      },
+      "battle": {
+        "id": "quest-battle-of-skull-island",
+        "title": "Battle of Skull Island",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/battle-of-skull-island/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Battle_of_Skull_Island.mp3",
+        "entry_seconds": 10.2,
+        "source_sha256": "7859e3c2ff1a5e4438c997b8179fbb422e63d57432c206803e9e7e0e7b3e4383"
+      }
     },
     {
-      "id": "chased-by-wolves",
-      "title": "Chased by Wolves",
-      "artist": "Alexander Nakarada",
-      "license": "CC BY 4.0",
-      "source": "https://creatorchords.com/music/chased-by-wolves/",
-      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Chased_by_Wolves.mp3",
-      "location": "wilderness",
-      "source_sha256": "7cbaa3636925e838fd2e38059af633a63787aabf1eaba969c36b3c340cf991e6",
-      "entry_seconds": 0.0
+      "id": "waterside-03",
+      "terrain": "waterside",
+      "exploration": {
+        "id": "quest-setting-sail",
+        "title": "Setting Sail",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/setting-sail/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Setting_Sail.mp3",
+        "source_sha256": "e496000eaa81a0a8eaeb8ae7fe5c441cf6b3a8610678600069f8e50bf9231e9c"
+      },
+      "battle": {
+        "id": "quest-seven-seas",
+        "title": "Seven Seas",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/seven-seas/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Seven_Seas.mp3",
+        "entry_seconds": 8.2,
+        "source_sha256": "a36e575236b9755f56f8126ee446d5ce1d27d7665bf1305dad41768b194c872c"
+      }
     },
     {
-      "id": "the-cold-battle",
-      "title": "The Cold Battle",
-      "artist": "Alexander Nakarada",
-      "license": "CC BY 4.0",
-      "source": "https://creatorchords.com/music/the-cold-battle/",
-      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/The_Cold_Battle.mp3",
-      "location": "mountains-frozen-north",
-      "source_sha256": "5a91ab32b6c3deffecd3f2d3620182a9d2e6b3db53af1db541453ca1a5d5ce4f",
-      "entry_seconds": 4.0
+      "id": "waterside-04",
+      "terrain": "waterside",
+      "exploration": {
+        "id": "quest-meet-the-capm",
+        "title": "Meet The Cap'm",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/meet-the-capm/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Meet_The_Capm.mp3",
+        "source_sha256": "59bbeff0de1a28289e6a9bc1d7f2d279fd75d0d0090045fb2725259f90843c3e"
+      },
+      "battle": {
+        "id": "quest-spacebuckler",
+        "title": "Spacebuckler",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/spacebuckler/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Spacebuckler.mp3",
+        "entry_seconds": 0.0,
+        "source_sha256": "2f8821bba3b44ca45b1684213aaeaee90243811379d889897852404f6a7b08f1"
+      }
     },
     {
-      "id": "dark-hollows",
-      "title": "Dark Hollows",
-      "artist": "Alexander Nakarada",
-      "license": "CC BY 4.0",
-      "source": "https://creatorchords.com/music/dark-hollows/",
-      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Dark_Hollows.mp3",
-      "location": "caves-undercity",
-      "source_sha256": "94f8ccc7a2be5bc6030082a0c4c0d5643cb6a9c65ca5b9b57ab48e0456996d89",
-      "entry_seconds": 2.9
+      "id": "waterside-05",
+      "terrain": "waterside",
+      "exploration": {
+        "id": "quest-land-ho",
+        "title": "Land Ho",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/land-ho/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Land_Ho.mp3",
+        "source_sha256": "f7d4c0ecaafd5328a59599710e2f572f12c53142133036b77af1116f13ac538d"
+      },
+      "battle": {
+        "id": "quest-i-see-shore",
+        "title": "I See Shore",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/i-see-shore/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/I_See_Shore.mp3",
+        "entry_seconds": 2.3,
+        "source_sha256": "3505d61256d3fbd8588d297fd671ff1fea42c77a7ee07767edbc6e7b09766d1b"
+      }
     },
     {
-      "id": "the-desert",
-      "title": "The Desert",
-      "artist": "Alexander Nakarada",
-      "license": "CC BY 4.0",
-      "source": "https://creatorchords.com/music/the-desert/",
-      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/The_Desert.mp3",
-      "location": "wastes",
-      "source_sha256": "888102634229bfb7afa7feaed636161d338d32e332e80b45fa8e1981a73fa600",
-      "entry_seconds": 0.0
+      "id": "sanctum-01",
+      "terrain": "sanctum",
+      "exploration": {
+        "id": "quest-voice-of-an-angel-one",
+        "title": "Voice of an Angel One",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/voice-of-an-angel-one/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Voice_of_an_Angel_One.mp3",
+        "source_sha256": "375e36a3e8f08b8debbf2f72e96a53f22e36826a7808539258073e4b4aebe1b5"
+      },
+      "battle": {
+        "id": "forsaken-sanctum",
+        "title": "Forsaken Sanctum",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/forsaken-sanctum/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Forsaken_Sanctum.mp3",
+        "source_sha256": "bbadaff3634282076db836ebb27a1a33bc4ae059ca65b1267d490d95a97868f5",
+        "entry_seconds": 0.0
+      }
     },
     {
-      "id": "battle-loop",
-      "title": "Battle Loop",
-      "artist": "Alexander Nakarada",
-      "license": "CC BY 4.0",
-      "source": "https://creatorchords.com/music/battle-loop/",
-      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Battle_Loop.mp3",
-      "location": "ruins",
-      "source_sha256": "1cd64552e48074ec675b716050db751ab14aa4151251bec9e009696065c0dd5d",
-      "entry_seconds": 0.0
+      "id": "sanctum-02",
+      "terrain": "sanctum",
+      "exploration": {
+        "id": "quest-hymn-to-the-gods",
+        "title": "Hymn to the Gods",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/hymn-to-the-gods/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Hymn_to_the_Gods.mp3",
+        "source_sha256": "777000dccee0ada6a473f5e9ea90f71ae2edb1a9285f31db054f83373f549883"
+      },
+      "battle": {
+        "id": "quest-bloodlust",
+        "title": "Bloodlust",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/bloodlust/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Bloodlust.mp3",
+        "entry_seconds": 9.7,
+        "source_sha256": "d9c855848b8df66fc61173f6266721defb1a0b9ff12a69b9d0766d5ff1210ba7"
+      }
     },
     {
-      "id": "chase",
-      "title": "Chase",
-      "artist": "Alexander Nakarada",
-      "license": "CC BY 4.0",
-      "source": "https://creatorchords.com/music/chase/",
-      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Chase.mp3",
-      "location": "settlement",
-      "source_sha256": "a9d7b61ed602ab1569d109b95aa40dea6a316fc8c8c6dea856c7a313ca886a31",
-      "entry_seconds": 3.8
+      "id": "sanctum-03",
+      "terrain": "sanctum",
+      "exploration": {
+        "id": "quest-evig-fred-eternal-peace-instrumental",
+        "title": "Evig Fred (Eternal Peace) [Instrumental]",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/evig-fred-eternal-peace-instrumental/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Evig_Fred_instrumental.mp3",
+        "source_sha256": "236a7cf354720a5e42fbb216e56bf33abf3dfc47c1760936ace62adf6620e412"
+      },
+      "battle": {
+        "id": "quest-riders-of-ragnarok",
+        "title": "Riders of Ragnarok",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/riders-of-ragnarok/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Riders_of_Ragnarok.mp3",
+        "entry_seconds": 0.0,
+        "source_sha256": "ae35364f5d45c09543c8be316d0390e41a86597206becdbec69e68640809394e"
+      }
     },
     {
-      "id": "enemy-at-the-gates",
-      "title": "Enemy at the Gates",
-      "artist": "Alexander Nakarada",
-      "license": "CC BY 4.0",
-      "source": "https://creatorchords.com/music/enemy-at-the-gates/",
-      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Enemy_at_the_Gates.mp3",
-      "location": "stronghold",
-      "source_sha256": "6ccd50889e690e2bf3283f7d69d85915774581b8f8aa70ee2f5d99204f1aabb4",
-      "entry_seconds": 0.0
+      "id": "sanctum-04",
+      "terrain": "sanctum",
+      "exploration": {
+        "id": "quest-elysium",
+        "title": "Elysium",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/elysium/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Elysium.mp3",
+        "source_sha256": "bf3ae50c42e5fbb8bb34af1fb6ccc93946fb89dd78fb2f636d0544c513bc13af"
+      },
+      "battle": {
+        "id": "quest-lights-templar",
+        "title": "Light's Templar",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/lights-templar/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Lights_Templar.mp3",
+        "entry_seconds": 1.1,
+        "source_sha256": "a85a6d05de11cd675109a36d4324d53959fc476960bbb9f8f178496f27433522"
+      }
     },
     {
-      "id": "devil-s-hymn",
-      "title": "Devil's Hymn",
-      "artist": "Alexander Nakarada",
-      "license": "CC BY 4.0",
-      "source": "https://creatorchords.com/music/devils-hymn/",
-      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Devils_Hymn.mp3",
-      "location": "otherworld",
-      "source_sha256": "ef67d2e583d4f179aeac1789fd4c72fc23de7e2dfda32bd6aa8d6453252aa6b2",
-      "entry_seconds": 14.2
+      "id": "sanctum-05",
+      "terrain": "sanctum",
+      "exploration": {
+        "id": "quest-odins-blessin",
+        "title": "Odin's Blessing",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/odins-blessin/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Odins_Blessing.mp3",
+        "source_sha256": "b0ce82cd7df4e03ea057eb0485540be422f532d3307dd29ccb7c7de1ec4471e0"
+      },
+      "battle": {
+        "id": "quest-prepare-for-war",
+        "title": "Prepare for War",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/prepare-for-war/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Prepare_for_War.mp3",
+        "entry_seconds": 5.7,
+        "source_sha256": "47a102b6259b94a5a470018e2b0bb49aff49b7a9a46df32de66be55ea24c8ed4"
+      }
+    },
+    {
+      "id": "wilderness-01",
+      "terrain": "wilderness",
+      "exploration": {
+        "id": "quest-forest-walk",
+        "title": "Forest Walk",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/forest-walk/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Forest_Walk.mp3",
+        "source_sha256": "ea9680b918cba52adc53fcdb92dcfded0bb5d28a3ff01da14518b0713a369b88"
+      },
+      "battle": {
+        "id": "chased-by-wolves",
+        "title": "Chased by Wolves",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/chased-by-wolves/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Chased_by_Wolves.mp3",
+        "source_sha256": "7cbaa3636925e838fd2e38059af633a63787aabf1eaba969c36b3c340cf991e6",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "wilderness-02",
+      "terrain": "wilderness",
+      "exploration": {
+        "id": "quest-enchanted-forest",
+        "title": "Enchanted Forest",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/enchanted-forest/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Enchanted_Forest.mp3",
+        "source_sha256": "a7165b51b56c12936815e8de3f13ab67cfbf3f8d8c8c84e4f5b950414c82e856"
+      },
+      "battle": {
+        "id": "quest-spirit-of-the-wild",
+        "title": "Spirit of the Wild",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/spirit-of-the-wild/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Spirit_of_the_WIld.mp3",
+        "entry_seconds": 10.2,
+        "source_sha256": "725089472ad324dbda1434d85c1d9fe01e4362011fa97c4de061c433a841566d"
+      }
+    },
+    {
+      "id": "wilderness-03",
+      "terrain": "wilderness",
+      "exploration": {
+        "id": "quest-children-of-the-forest",
+        "title": "Children of the Forest",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/children-of-the-forest/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Children_of_the_Forest.mp3",
+        "source_sha256": "d85b41e6ffd4a8d005455b76f23efd2a274fedbcff75c7a02546382783bccbb7"
+      },
+      "battle": {
+        "id": "quest-celtic-whispers",
+        "title": "Celtic Whispers",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/celtic-whispers/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Celtic_Whispers.mp3",
+        "entry_seconds": 1.2,
+        "source_sha256": "c417da17a01252bebcbe1d8d9a95addfb998bc8989fe9544f8413fba2aab8622"
+      }
+    },
+    {
+      "id": "wilderness-04",
+      "terrain": "wilderness",
+      "exploration": {
+        "id": "quest-woods-of-imagination",
+        "title": "Woods of Imagination",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/woods-of-imagination/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Woods_of_Imagination.mp3",
+        "source_sha256": "904f01ed13a39deaee271e26cda29578503da29a1e3ca49e74d1776825e461c0"
+      },
+      "battle": {
+        "id": "quest-kalevala",
+        "title": "Kalevala",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/kalevala/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Kalevala.mp3",
+        "entry_seconds": 1.3,
+        "source_sha256": "e6af47cdbccb17d83221254dfe74fd6aa0ae7461521373ec9808bc5d3842f6a0"
+      }
+    },
+    {
+      "id": "wilderness-05",
+      "terrain": "wilderness",
+      "exploration": {
+        "id": "quest-spirits-of-the-greenwood",
+        "title": "Spirits of the Greenwood",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/spirits-of-the-greenwood/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Spirits_of_the_Greenwood.mp3",
+        "source_sha256": "1bbfed63fda6f546be693d0e66c297921396c9e294fef4cb471a4ad236453f90"
+      },
+      "battle": {
+        "id": "quest-into-battle",
+        "title": "Into Battle",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/into-battle/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Into_Battle.mp3",
+        "entry_seconds": 1.0,
+        "source_sha256": "42affa867c50d6f2032636ef2a57405820f0da8399b5d6e978436b80c8882753"
+      }
+    },
+    {
+      "id": "mountains-frozen-north-01",
+      "terrain": "mountains-frozen-north",
+      "exploration": {
+        "id": "quest-cold-journey",
+        "title": "Cold Journey",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/cold-journey/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Cold_Journey.mp3",
+        "source_sha256": "c996c7aed6842bc25938a7ac8fed5a8698d72db99e7a293552943122b3fed77e"
+      },
+      "battle": {
+        "id": "the-cold-battle",
+        "title": "The Cold Battle",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/the-cold-battle/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/The_Cold_Battle.mp3",
+        "source_sha256": "5a91ab32b6c3deffecd3f2d3620182a9d2e6b3db53af1db541453ca1a5d5ce4f",
+        "entry_seconds": 4.0
+      }
+    },
+    {
+      "id": "mountains-frozen-north-02",
+      "terrain": "mountains-frozen-north",
+      "exploration": {
+        "id": "quest-frost",
+        "title": "Frost",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/frost/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Frost.mp3",
+        "source_sha256": "1751fb00bd3eff6b5dd7643365e456442d6b65a2c73b0637eb93eb656ca6a417"
+      },
+      "battle": {
+        "id": "quest-frozen-horde",
+        "title": "Frozen Horde",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/frozen-horde/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Frozen_Horde.mp3",
+        "entry_seconds": 3.7,
+        "source_sha256": "d99ccc828953ee2f104949372a319ca0d081328957e5b62e5516e36169e4317f"
+      }
+    },
+    {
+      "id": "mountains-frozen-north-03",
+      "terrain": "mountains-frozen-north",
+      "exploration": {
+        "id": "quest-frozen-mountains",
+        "title": "Frozen Mountains",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/frozen-mountains/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Frozen_Mountains.mp3",
+        "source_sha256": "b1825a7e83a2a9012b461a1d5bb333757eae7b024b05ef95aedb255ae341ba0e"
+      },
+      "battle": {
+        "id": "quest-glittertind",
+        "title": "Glittertind",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/glittertind/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Glittertind.mp3",
+        "entry_seconds": 0.0,
+        "source_sha256": "3e30cf30b2e64f2024aaecd031c3a67c01bd0d47f89de45b20d2ddb3dfde13fc"
+      }
+    },
+    {
+      "id": "mountains-frozen-north-04",
+      "terrain": "mountains-frozen-north",
+      "exploration": {
+        "id": "quest-fjeld",
+        "title": "Fjeld",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/fjeld/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Fjeld.mp3",
+        "source_sha256": "d27a5a8fe8ec921f305145171a04817dc41083e813fd8cc1126cbc1c85e1f8b6"
+      },
+      "battle": {
+        "id": "quest-traversing-the-white-peaks",
+        "title": "Traversing the White Peaks",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/traversing-the-white-peaks/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Traversing_the_White_Peaks.mp3",
+        "entry_seconds": 0.0,
+        "source_sha256": "440758f8843c75423377bb7d714b1261d7ec7807d5e24de591805ebb78dff191"
+      }
+    },
+    {
+      "id": "mountains-frozen-north-05",
+      "terrain": "mountains-frozen-north",
+      "exploration": {
+        "id": "quest-vetur-frosti",
+        "title": "Vetur Frosti",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/vetur-frosti/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Vetur_Frosti.mp3",
+        "source_sha256": "e9c89551d2a8c0aab2746d95cd7cc113831def5d61e78784a2e2df7530e1cc66"
+      },
+      "battle": {
+        "id": "quest-waltz-of-the-northern-light",
+        "title": "Waltz of the Northern Light",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/waltz-of-the-northern-light/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Waltz_of_the_Northern_Lights.wav",
+        "entry_seconds": 3.0,
+        "source_sha256": "71f158453ae340906539481b6c68633f577fe364ae0dcb8c735192264efcfdbe"
+      }
+    },
+    {
+      "id": "caves-undercity-01",
+      "terrain": "caves-undercity",
+      "exploration": {
+        "id": "quest-blue-hour",
+        "title": "Blue Hour",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/blue-hour/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Blue_Hour.mp3",
+        "source_sha256": "70f5324d69314d79842c678de30859bf23d8d004dccc34fe1cb18538f5780c8d"
+      },
+      "battle": {
+        "id": "dark-hollows",
+        "title": "Dark Hollows",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/dark-hollows/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Dark_Hollows.mp3",
+        "source_sha256": "94f8ccc7a2be5bc6030082a0c4c0d5643cb6a9c65ca5b9b57ab48e0456996d89",
+        "entry_seconds": 2.9
+      }
+    },
+    {
+      "id": "caves-undercity-02",
+      "terrain": "caves-undercity",
+      "exploration": {
+        "id": "quest-red-mystery",
+        "title": "Red Mystery",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/red-mystery/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Red_Mystery.mp3",
+        "source_sha256": "9750775296e606ce6b3c6076f34f22a41633825ef9c37cbfc4b9f76fa2e97a7e"
+      },
+      "battle": {
+        "id": "quest-suspensify",
+        "title": "Suspensify",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/suspensify/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Suspensify.mp3",
+        "entry_seconds": 0.0,
+        "source_sha256": "95fca9a5d464a902a11a1c1782301558a0e1d9afcc7e588a285400990ee48858"
+      }
+    },
+    {
+      "id": "caves-undercity-03",
+      "terrain": "caves-undercity",
+      "exploration": {
+        "id": "quest-passage-of-time",
+        "title": "Passage of Time",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/passage-of-time/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Passage_of_Time.mp3",
+        "source_sha256": "6a1e88310f2dec917d4adfe45f0a8b5245038cc8245424e65285628f1eafd596"
+      },
+      "battle": {
+        "id": "quest-mega-boss-fight",
+        "title": "Mega Boss Fight",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/mega-boss-fight/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Mega_Boss_Fight.mp3",
+        "entry_seconds": 0.0,
+        "source_sha256": "4527d5623a25129ad0d9f34b98620b96f39b8e4f44af284f8d5c0478da9adbb2"
+      }
+    },
+    {
+      "id": "caves-undercity-04",
+      "terrain": "caves-undercity",
+      "exploration": {
+        "id": "quest-daudir",
+        "title": "Daudir",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/daudir/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Daudir.mp3",
+        "source_sha256": "932c142c1a051afc6b84f08134783a99d9534944df74cf2b6d441713b4a4a455"
+      },
+      "battle": {
+        "id": "quest-army-of-the-scourge",
+        "title": "Army of the Scourge",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/army-of-the-scourge/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Army_of_the_Scourge.mp3",
+        "entry_seconds": 0.0,
+        "source_sha256": "0f6d70846ec039c6841c3ac6069638bdefb1aab1344468c92bccb8064aebfec8"
+      }
+    },
+    {
+      "id": "caves-undercity-05",
+      "terrain": "caves-undercity",
+      "exploration": {
+        "id": "quest-haven",
+        "title": "Haven",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/haven/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Haven.mp3",
+        "source_sha256": "49ef5faa0e317538666de46bd341815e3f2673955592470a4413f151c80bbeab"
+      },
+      "battle": {
+        "id": "quest-mega-heavy-suspense",
+        "title": "Mega Heavy Suspense",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/mega-heavy-suspense/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Mega_Heavy_Suspense.mp3",
+        "entry_seconds": 15.4,
+        "source_sha256": "aa4b9e709ced476839cae43a167485bbf28f43e3af313820f2f39bd99020cd9a"
+      }
+    },
+    {
+      "id": "wastes-01",
+      "terrain": "wastes",
+      "exploration": {
+        "id": "quest-nomadic-sunset",
+        "title": "Nomadic Sunset",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/nomadic-sunset/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Nomadic_Sunset.mp3",
+        "source_sha256": "e7833e1f20d87291665d881ac5109b36b7adcb96a3372abb3f7bb3e1c78711fd"
+      },
+      "battle": {
+        "id": "the-desert",
+        "title": "The Desert",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/the-desert/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/The_Desert.mp3",
+        "source_sha256": "888102634229bfb7afa7feaed636161d338d32e332e80b45fa8e1981a73fa600",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "wastes-02",
+      "terrain": "wastes",
+      "exploration": {
+        "id": "quest-tranquil-fields-eastern-loop-ready",
+        "title": "Tranquil Fields (Eastern - Loop Ready)",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/tranquil-fields-eastern-loop-ready/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Tranquil_Fields_Eastern_-_Loop_Ready.mp3",
+        "source_sha256": "6544c90f083f5a2d2b8b247a99db99d7c1ad206698116328c25b6bafd224bf1a"
+      },
+      "battle": {
+        "id": "quest-sandstorm",
+        "title": "Sandstorm",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/sandstorm/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Sandstorm.mp3",
+        "entry_seconds": 7.9,
+        "source_sha256": "f5467395bac12ecb72f13468ee2e36f8684b53113762e6a42308d20f4855bb10"
+      }
+    },
+    {
+      "id": "wastes-03",
+      "terrain": "wastes",
+      "exploration": {
+        "id": "quest-nomadic-dawn",
+        "title": "Nomadic Dawn",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/nomadic-dawn/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Nomadic_Dawn.mp3",
+        "source_sha256": "43bf8feb2b2e3a28604f312384eb800b10389c28100ec6bff62b74a2d923f279"
+      },
+      "battle": {
+        "id": "quest-the-enemy",
+        "title": "The Enemy",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/the-enemy/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/The_Enemy.mp3",
+        "entry_seconds": 2.5,
+        "source_sha256": "b188cf1fac8a237a5d23f9efacd15f28dfe08ce95d9485dab0f80f029192c61e"
+      }
+    },
+    {
+      "id": "wastes-04",
+      "terrain": "wastes",
+      "exploration": {
+        "id": "quest-nowhere-land",
+        "title": "Nowhere Land",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/nowhere-land/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Nowhere_Land.mp3",
+        "source_sha256": "528b651e394077142c48220c6f133a4c1dcf0efbd0d4a2ab8423e1124ebc9485"
+      },
+      "battle": {
+        "id": "quest-combat-one",
+        "title": "Combat One",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/combat-one/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Combat_One.mp3",
+        "entry_seconds": 7.4,
+        "source_sha256": "26305560f4fb7f1c50aef8da2fcbdfdb21d1bbb834747f37a78a2ad595a1515a"
+      }
+    },
+    {
+      "id": "wastes-05",
+      "terrain": "wastes",
+      "exploration": {
+        "id": "quest-traveler",
+        "title": "Traveler",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/traveler/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Traveler.mp3",
+        "source_sha256": "aa5f776b5a7551dda32dc0f7ee5f54a220ed5fb8b15aa7c8f192f05f667eafed"
+      },
+      "battle": {
+        "id": "quest-find-them",
+        "title": "Find Them",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/find-them/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Find_Them.mp3",
+        "entry_seconds": 13.1,
+        "source_sha256": "5bd740cc8a2d1fe306f3fe71e1a59ce207e5351bd069a7c006455f73b10913e4"
+      }
+    },
+    {
+      "id": "ruins-01",
+      "terrain": "ruins",
+      "exploration": {
+        "id": "quest-loss",
+        "title": "Loss",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/loss/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Loss.mp3",
+        "source_sha256": "74445d97b1279bf506c6f369652a500a458d81baf33626239cdc589ec326f557"
+      },
+      "battle": {
+        "id": "battle-loop",
+        "title": "Battle Loop",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/battle-loop/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Battle_Loop.mp3",
+        "source_sha256": "1cd64552e48074ec675b716050db751ab14aa4151251bec9e009696065c0dd5d",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "ruins-02",
+      "terrain": "ruins",
+      "exploration": {
+        "id": "quest-medieval-suspense",
+        "title": "Medieval Suspense",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/medieval-suspense/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Medieval_Suspense.mp3",
+        "source_sha256": "afddbc30753f4d22f64b254cf703d71605e8264c689b161c977cd07705a7d0f8"
+      },
+      "battle": {
+        "id": "quest-battlefield",
+        "title": "Battlefield",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/battlefield/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Battlefield.mp3",
+        "entry_seconds": 8.5,
+        "source_sha256": "890769b717fe8472ad431fb6cb45d7e41c3f1a496df8b1e06520698807689ae0"
+      }
+    },
+    {
+      "id": "ruins-03",
+      "terrain": "ruins",
+      "exploration": {
+        "id": "quest-wild-west-vikings",
+        "title": "Wild West Vikings",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/wild-west-vikings/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Wild_West_Vikings.mp3",
+        "source_sha256": "105b7aaf1abbeb77395a77e23f3504850cd289c555c855106e3717c10d17c15e"
+      },
+      "battle": {
+        "id": "quest-army-of-the-dead",
+        "title": "Army of the Dead",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/army-of-the-dead/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Army_of_the_Dead.mp3",
+        "entry_seconds": 4.1,
+        "source_sha256": "9eccf3f159d7855f89651dcf085e3a0dcf350b00ff7d0c80e040ae701cd8a5e8"
+      }
+    },
+    {
+      "id": "ruins-04",
+      "terrain": "ruins",
+      "exploration": {
+        "id": "quest-novus-initium",
+        "title": "Novus Initium",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/novus-initium/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Novus_Initium.mp3",
+        "source_sha256": "cfe7a8ac9ce5e3b31517a3fbeb6b7d7f48a03b8fa4b879ec7b04ef8049eda314"
+      },
+      "battle": {
+        "id": "quest-near-end-action",
+        "title": "Near End Action",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/near-end-action/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Near_End_Action.mp3",
+        "entry_seconds": 4.9,
+        "source_sha256": "c561caad1edace090fdf9a188d8baeffc6821871ee899aba9cc2ee2bbf2d28de"
+      }
+    },
+    {
+      "id": "ruins-05",
+      "terrain": "ruins",
+      "exploration": {
+        "id": "quest-grundar",
+        "title": "Grundar",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/grundar/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Grundar.mp3",
+        "source_sha256": "744528362ef975367fdc25611c4ce5883278eb0dee9bce94bbcacb246b96abb0"
+      },
+      "battle": {
+        "id": "quest-dragonsong",
+        "title": "Dragonsong",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/dragonsong/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Dragonsong.mp3",
+        "entry_seconds": 15.4,
+        "source_sha256": "e63dd625b0877616b48eaeee0a45a3d72cc154c82c0d92a01134e9aee93f6b25"
+      }
+    },
+    {
+      "id": "settlement-01",
+      "terrain": "settlement",
+      "exploration": {
+        "id": "quest-village-ambiance",
+        "title": "Village Ambiance",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/village-ambiance/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Village_Ambiance.mp3",
+        "source_sha256": "1762033026c06782e40a32a463529838717723c0aa8c23981401eb7744e009bb"
+      },
+      "battle": {
+        "id": "chase",
+        "title": "Chase",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/chase/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Chase.mp3",
+        "source_sha256": "a9d7b61ed602ab1569d109b95aa40dea6a316fc8c8c6dea856c7a313ca886a31",
+        "entry_seconds": 3.8
+      }
+    },
+    {
+      "id": "settlement-02",
+      "terrain": "settlement",
+      "exploration": {
+        "id": "quest-blacksmith",
+        "title": "Blacksmith",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/blacksmith/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Blacksmith.mp3",
+        "source_sha256": "ceffbe415946eeb8defe953827e91ebebd2b084b8346c9866d7a519616f015de"
+      },
+      "battle": {
+        "id": "quest-behind-the-sword",
+        "title": "Behind the Sword",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/behind-the-sword/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Behind_the_Sword.mp3",
+        "entry_seconds": 10.5,
+        "source_sha256": "cee0435ab9e66d234f2ef87207071c29ff55c31ce3756034a48e5937c04577c0"
+      }
+    },
+    {
+      "id": "settlement-03",
+      "terrain": "settlement",
+      "exploration": {
+        "id": "quest-one-bard-band",
+        "title": "One Bard Band",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/one-bard-band/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/One_Bard_Band.mp3",
+        "source_sha256": "6f88ba13d4d060bf7b0c0e79be9b293c1e0efd5fe19387a28055ce682712efe1"
+      },
+      "battle": {
+        "id": "quest-chivalry-fair",
+        "title": "Chivalry Fair",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/chivalry-fair/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Chivalry_Fair.mp3",
+        "entry_seconds": 0.0,
+        "source_sha256": "90abaaeb1c7535f82699065656251cb82cf2cb8c7d924576858816e0eb4fe3c3"
+      }
+    },
+    {
+      "id": "settlement-04",
+      "terrain": "settlement",
+      "exploration": {
+        "id": "quest-medieval-chateau",
+        "title": "Medieval Chateau",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/medieval-chateau/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Medieval_Chateau.mp3",
+        "source_sha256": "7dbddc2484a3e6af7dcc86802259136d041d47b8c8bf9acaaceff4b7e034aee6"
+      },
+      "battle": {
+        "id": "quest-staccato-giganto",
+        "title": "Staccato Giganto",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/staccato-giganto/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Staccato_Giganto.mp3",
+        "entry_seconds": 7.9,
+        "source_sha256": "6394ff2866d1d392e64c9b0d12d35edb69a94c64e56832be094803988dee0c21"
+      }
+    },
+    {
+      "id": "settlement-05",
+      "terrain": "settlement",
+      "exploration": {
+        "id": "quest-the-messenger",
+        "title": "The Messenger",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/the-messenger/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/The_Messenger.mp3",
+        "source_sha256": "a6526ed0c171224d940df405437929303f944342fb3da31829dcfb1d74bc130b"
+      },
+      "battle": {
+        "id": "quest-unsafe-roads",
+        "title": "Unsafe Roads",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/unsafe-roads/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Unsafe_Roads.mp3",
+        "entry_seconds": 15.3,
+        "source_sha256": "680d905d4c4b40f1a7c391c3883d9e8b17ab295de83443f695509a7c5bc620f6"
+      }
+    },
+    {
+      "id": "stronghold-01",
+      "terrain": "stronghold",
+      "exploration": {
+        "id": "quest-planning",
+        "title": "Planning",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/planning/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Planning.mp3",
+        "source_sha256": "5fd9cfcaafde14ac8b98582a2f78fae1114d50e1db0eeb1fd9a10d569f47ffc6"
+      },
+      "battle": {
+        "id": "enemy-at-the-gates",
+        "title": "Enemy at the Gates",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/enemy-at-the-gates/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Enemy_at_the_Gates.mp3",
+        "source_sha256": "6ccd50889e690e2bf3283f7d69d85915774581b8f8aa70ee2f5d99204f1aabb4",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "stronghold-02",
+      "terrain": "stronghold",
+      "exploration": {
+        "id": "quest-borgar",
+        "title": "Borgar",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/borgar/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Borgar.mp3",
+        "source_sha256": "d74c069d6ac9cba02b343178b21555861ea57cb8dbba2c0121b7c9c64e7bdf8d"
+      },
+      "battle": {
+        "id": "quest-the-legion",
+        "title": "The Legion",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/the-legion/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/The_Legion.mp3",
+        "entry_seconds": 1.4,
+        "source_sha256": "208da89fe555b2e721147d90abb9f2f8647053bfc0c6588ef46656befb796ee5"
+      }
+    },
+    {
+      "id": "stronghold-03",
+      "terrain": "stronghold",
+      "exploration": {
+        "id": "quest-brothers-in-arms",
+        "title": "Brothers in Arms",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/brothers-in-arms/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Brothers_in_Arms.mp3",
+        "source_sha256": "82f540a2e74413d7c15bae0a26a696b8db0357662fba29315c81f3e0c5162a95"
+      },
+      "battle": {
+        "id": "quest-the-great-battle",
+        "title": "The Great Battle",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/the-great-battle/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/The_Great_Battle.mp3",
+        "entry_seconds": 1.1,
+        "source_sha256": "af922d27d0e96240a91def62bb04fb0d71b7ee755caa9bb0b4c7a121ada9929e"
+      }
+    },
+    {
+      "id": "stronghold-04",
+      "terrain": "stronghold",
+      "exploration": {
+        "id": "quest-norur",
+        "title": "Norður",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/norur/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Nordur.mp3",
+        "source_sha256": "b2f4d8146981801081eb5ef425ac197638c22e6c34b817902edbfef7c79cd01e"
+      },
+      "battle": {
+        "id": "quest-raise-your-shields",
+        "title": "Raise Your Shields",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/raise-your-shields/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Raise_Your_Shields.mp3",
+        "entry_seconds": 1.9,
+        "source_sha256": "2f9dbd90392e3a178f589dd05af7976e6daa864ca2e16bfd00ff7305d183a5d8"
+      }
+    },
+    {
+      "id": "stronghold-05",
+      "terrain": "stronghold",
+      "exploration": {
+        "id": "quest-vopna",
+        "title": "Vopna",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/vopna/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Vopna.mp3",
+        "source_sha256": "6554620e4aeb3061b6236f40a638bbc6cce3bea0a0154d449e0ec65995594269"
+      },
+      "battle": {
+        "id": "quest-off-to-war",
+        "title": "Off To War",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/off-to-war/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Off_To_War.mp3",
+        "entry_seconds": 0.0,
+        "source_sha256": "5417dacc1db07d0173538a87c53dcc33b2a429529db7c6766a48636a7224d570"
+      }
+    },
+    {
+      "id": "otherworld-01",
+      "terrain": "otherworld",
+      "exploration": {
+        "id": "quest-etherealism",
+        "title": "Etherealism",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/etherealism/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Etherealism.mp3",
+        "source_sha256": "7d69eeef6d0367bd66d1d6acd3596ebbc091a411d56bc5581248e8832e78b249"
+      },
+      "battle": {
+        "id": "devil-s-hymn",
+        "title": "Devil's Hymn",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/devils-hymn/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Devils_Hymn.mp3",
+        "source_sha256": "ef67d2e583d4f179aeac1789fd4c72fc23de7e2dfda32bd6aa8d6453252aa6b2",
+        "entry_seconds": 14.2
+      }
+    },
+    {
+      "id": "otherworld-02",
+      "terrain": "otherworld",
+      "exploration": {
+        "id": "quest-wonderland",
+        "title": "Wonderland",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/wonderland/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Wonderland.mp3",
+        "source_sha256": "98b707526d09a06c51c04a5c7b3c02d01a1af5f096ae4e8446266a80d9de4e5e"
+      },
+      "battle": {
+        "id": "quest-vortex-of-souls",
+        "title": "Vortex of Souls",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/vortex-of-souls/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Vortex_of_Souls.mp3",
+        "entry_seconds": 0.0,
+        "source_sha256": "dbf2409a7a13e0feb6ec69cba771a756e20eb5300e07a197536f2eff28211e63"
+      }
+    },
+    {
+      "id": "otherworld-03",
+      "terrain": "otherworld",
+      "exploration": {
+        "id": "quest-dream-of-a-dream",
+        "title": "Dream of a Dream",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/dream-of-a-dream/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Dream_of_a_Dream.mp3",
+        "source_sha256": "ac3bc1376e49ea9800cebc5111f8e5f19cab8f301d3bdb4c1a0bbbdfd6381ceb"
+      },
+      "battle": {
+        "id": "quest-neverwhere",
+        "title": "Neverwhere",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/neverwhere/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Neverwhere_-_320bit.mp3",
+        "entry_seconds": 19.0,
+        "source_sha256": "e0d16d856a75ddc2d81e48d52bcf7c20944eaa40e5dfd1d2cfbb2062a14b6b38"
+      }
+    },
+    {
+      "id": "otherworld-04",
+      "terrain": "otherworld",
+      "exploration": {
+        "id": "quest-afterlife",
+        "title": "Afterlife",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/afterlife/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Afterlife.mp3",
+        "source_sha256": "bd2a1d2cc8f75fc571635257aee95cb3ac341367d90579c954c45162001cbc11"
+      },
+      "battle": {
+        "id": "quest-helheim",
+        "title": "Helheim",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/helheim/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Helheim.mp3",
+        "entry_seconds": 0.0,
+        "source_sha256": "1c9c03fca902645934e5e5ec487b910c5b46d9137de9eac12e081f8ee7abd22d"
+      }
+    },
+    {
+      "id": "otherworld-05",
+      "terrain": "otherworld",
+      "exploration": {
+        "id": "quest-fantasy-soundscape",
+        "title": "Fantasy Soundscape",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/fantasy-soundscape/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Fantasy_Soundscape.mp3",
+        "source_sha256": "85aefdd647c4194edf14e1ed53f7cadf8c673d3985a9fe1b393fc99514c878c3"
+      },
+      "battle": {
+        "id": "quest-shadowreign",
+        "title": "Shadowreign",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/shadowreign/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Shadowreign.mp3",
+        "entry_seconds": 0.0,
+        "source_sha256": "3b17ee0eaea57abebf674c8c2840efb828be8d8fbbb19f26b6f277638e9a00c0"
+      }
     }
-  ]
+  ],
+  "routes": {
+    "wilderness": "wilderness-01",
+    "mountains-frozen-north": "mountains-frozen-north-01",
+    "caves-undercity": "caves-undercity-01",
+    "waterside": "waterside-01",
+    "wastes": "wastes-01",
+    "ruins": "ruins-01",
+    "settlement": "settlement-01",
+    "stronghold": "stronghold-01",
+    "sanctum": "sanctum-01",
+    "otherworld": "otherworld-01",
+    "wilderness/bandits": "wilderness-01",
+    "wilderness/beasts": "wilderness-01",
+    "wilderness/catfolk-bazaar": "wilderness-03",
+    "wilderness/celestials": "wilderness-02",
+    "wilderness/constructs": "wilderness-04",
+    "wilderness/cultists": "wilderness-05",
+    "wilderness/demons": "wilderness-05",
+    "wilderness/devils": "wilderness-05",
+    "wilderness/dragon-throne": "wilderness-05",
+    "wilderness/dragons": "wilderness-05",
+    "wilderness/eastern-empire": "wilderness-04",
+    "wilderness/eldritch": "wilderness-02",
+    "wilderness/elven-woods": "wilderness-02",
+    "wilderness/ensorcelled-thralls": "wilderness-05",
+    "wilderness/gargoyles": "wilderness-04",
+    "wilderness/ghosts": "wilderness-02",
+    "wilderness/golems": "wilderness-04",
+    "wilderness/greenskins": "wilderness-01",
+    "wilderness/inquisitors": "wilderness-04",
+    "wilderness/insects": "wilderness-01",
+    "wilderness/mermen": "wilderness-02",
+    "wilderness/northern-jarldom": "wilderness-03",
+    "wilderness/orc-horde": "wilderness-05",
+    "wilderness/plants": "wilderness-02",
+    "wilderness/skeletons": "wilderness-05",
+    "wilderness/slavers": "wilderness-01",
+    "wilderness/slimes": "wilderness-02",
+    "wilderness/soldiers": "wilderness-03",
+    "wilderness/southern-isles": "wilderness-03",
+    "wilderness/spirits": "wilderness-02",
+    "wilderness/tribesmen": "wilderness-03",
+    "wilderness/unknown": "wilderness-01",
+    "wilderness/vampires": "wilderness-05",
+    "wilderness/western-kingdom": "wilderness-04",
+    "wilderness/wolfkin-tribes": "wilderness-01",
+    "wilderness/zombies": "wilderness-05",
+    "mountains-frozen-north/bandits": "mountains-frozen-north-01",
+    "mountains-frozen-north/beasts": "mountains-frozen-north-02",
+    "mountains-frozen-north/catfolk-bazaar": "mountains-frozen-north-01",
+    "mountains-frozen-north/celestials": "mountains-frozen-north-04",
+    "mountains-frozen-north/constructs": "mountains-frozen-north-03",
+    "mountains-frozen-north/cultists": "mountains-frozen-north-02",
+    "mountains-frozen-north/demons": "mountains-frozen-north-02",
+    "mountains-frozen-north/devils": "mountains-frozen-north-04",
+    "mountains-frozen-north/dragon-throne": "mountains-frozen-north-03",
+    "mountains-frozen-north/dragons": "mountains-frozen-north-03",
+    "mountains-frozen-north/eastern-empire": "mountains-frozen-north-04",
+    "mountains-frozen-north/eldritch": "mountains-frozen-north-05",
+    "mountains-frozen-north/elven-woods": "mountains-frozen-north-05",
+    "mountains-frozen-north/ensorcelled-thralls": "mountains-frozen-north-02",
+    "mountains-frozen-north/gargoyles": "mountains-frozen-north-03",
+    "mountains-frozen-north/ghosts": "mountains-frozen-north-05",
+    "mountains-frozen-north/golems": "mountains-frozen-north-03",
+    "mountains-frozen-north/greenskins": "mountains-frozen-north-02",
+    "mountains-frozen-north/inquisitors": "mountains-frozen-north-04",
+    "mountains-frozen-north/insects": "mountains-frozen-north-01",
+    "mountains-frozen-north/mermen": "mountains-frozen-north-04",
+    "mountains-frozen-north/northern-jarldom": "mountains-frozen-north-04",
+    "mountains-frozen-north/orc-horde": "mountains-frozen-north-02",
+    "mountains-frozen-north/plants": "mountains-frozen-north-03",
+    "mountains-frozen-north/skeletons": "mountains-frozen-north-05",
+    "mountains-frozen-north/slavers": "mountains-frozen-north-01",
+    "mountains-frozen-north/slimes": "mountains-frozen-north-05",
+    "mountains-frozen-north/soldiers": "mountains-frozen-north-04",
+    "mountains-frozen-north/southern-isles": "mountains-frozen-north-01",
+    "mountains-frozen-north/spirits": "mountains-frozen-north-05",
+    "mountains-frozen-north/tribesmen": "mountains-frozen-north-04",
+    "mountains-frozen-north/unknown": "mountains-frozen-north-01",
+    "mountains-frozen-north/vampires": "mountains-frozen-north-05",
+    "mountains-frozen-north/western-kingdom": "mountains-frozen-north-04",
+    "mountains-frozen-north/wolfkin-tribes": "mountains-frozen-north-02",
+    "mountains-frozen-north/zombies": "mountains-frozen-north-02",
+    "caves-undercity/bandits": "caves-undercity-01",
+    "caves-undercity/beasts": "caves-undercity-01",
+    "caves-undercity/catfolk-bazaar": "caves-undercity-03",
+    "caves-undercity/celestials": "caves-undercity-04",
+    "caves-undercity/constructs": "caves-undercity-03",
+    "caves-undercity/cultists": "caves-undercity-02",
+    "caves-undercity/demons": "caves-undercity-04",
+    "caves-undercity/devils": "caves-undercity-05",
+    "caves-undercity/dragon-throne": "caves-undercity-03",
+    "caves-undercity/dragons": "caves-undercity-03",
+    "caves-undercity/eastern-empire": "caves-undercity-03",
+    "caves-undercity/eldritch": "caves-undercity-02",
+    "caves-undercity/elven-woods": "caves-undercity-05",
+    "caves-undercity/ensorcelled-thralls": "caves-undercity-02",
+    "caves-undercity/gargoyles": "caves-undercity-03",
+    "caves-undercity/ghosts": "caves-undercity-04",
+    "caves-undercity/golems": "caves-undercity-03",
+    "caves-undercity/greenskins": "caves-undercity-01",
+    "caves-undercity/inquisitors": "caves-undercity-02",
+    "caves-undercity/insects": "caves-undercity-03",
+    "caves-undercity/mermen": "caves-undercity-05",
+    "caves-undercity/northern-jarldom": "caves-undercity-04",
+    "caves-undercity/orc-horde": "caves-undercity-03",
+    "caves-undercity/plants": "caves-undercity-05",
+    "caves-undercity/skeletons": "caves-undercity-04",
+    "caves-undercity/slavers": "caves-undercity-02",
+    "caves-undercity/slimes": "caves-undercity-03",
+    "caves-undercity/soldiers": "caves-undercity-03",
+    "caves-undercity/southern-isles": "caves-undercity-05",
+    "caves-undercity/spirits": "caves-undercity-05",
+    "caves-undercity/tribesmen": "caves-undercity-01",
+    "caves-undercity/unknown": "caves-undercity-01",
+    "caves-undercity/vampires": "caves-undercity-02",
+    "caves-undercity/western-kingdom": "caves-undercity-03",
+    "caves-undercity/wolfkin-tribes": "caves-undercity-01",
+    "caves-undercity/zombies": "caves-undercity-04",
+    "waterside/bandits": "waterside-02",
+    "waterside/beasts": "waterside-01",
+    "waterside/catfolk-bazaar": "waterside-02",
+    "waterside/celestials": "waterside-01",
+    "waterside/constructs": "waterside-03",
+    "waterside/cultists": "waterside-02",
+    "waterside/demons": "waterside-04",
+    "waterside/devils": "waterside-02",
+    "waterside/dragon-throne": "waterside-03",
+    "waterside/dragons": "waterside-03",
+    "waterside/eastern-empire": "waterside-03",
+    "waterside/eldritch": "waterside-04",
+    "waterside/elven-woods": "waterside-05",
+    "waterside/ensorcelled-thralls": "waterside-04",
+    "waterside/gargoyles": "waterside-01",
+    "waterside/ghosts": "waterside-04",
+    "waterside/golems": "waterside-01",
+    "waterside/greenskins": "waterside-04",
+    "waterside/inquisitors": "waterside-03",
+    "waterside/insects": "waterside-01",
+    "waterside/mermen": "waterside-03",
+    "waterside/northern-jarldom": "waterside-05",
+    "waterside/orc-horde": "waterside-04",
+    "waterside/plants": "waterside-01",
+    "waterside/skeletons": "waterside-04",
+    "waterside/slavers": "waterside-04",
+    "waterside/slimes": "waterside-01",
+    "waterside/soldiers": "waterside-03",
+    "waterside/southern-isles": "waterside-05",
+    "waterside/spirits": "waterside-01",
+    "waterside/tribesmen": "waterside-01",
+    "waterside/unknown": "waterside-01",
+    "waterside/vampires": "waterside-02",
+    "waterside/western-kingdom": "waterside-03",
+    "waterside/wolfkin-tribes": "waterside-05",
+    "waterside/zombies": "waterside-04",
+    "wastes/bandits": "wastes-02",
+    "wastes/beasts": "wastes-05",
+    "wastes/catfolk-bazaar": "wastes-05",
+    "wastes/celestials": "wastes-04",
+    "wastes/constructs": "wastes-01",
+    "wastes/cultists": "wastes-04",
+    "wastes/demons": "wastes-04",
+    "wastes/devils": "wastes-03",
+    "wastes/dragon-throne": "wastes-04",
+    "wastes/dragons": "wastes-04",
+    "wastes/eastern-empire": "wastes-02",
+    "wastes/eldritch": "wastes-04",
+    "wastes/elven-woods": "wastes-05",
+    "wastes/ensorcelled-thralls": "wastes-03",
+    "wastes/gargoyles": "wastes-01",
+    "wastes/ghosts": "wastes-03",
+    "wastes/golems": "wastes-03",
+    "wastes/greenskins": "wastes-02",
+    "wastes/inquisitors": "wastes-03",
+    "wastes/insects": "wastes-04",
+    "wastes/mermen": "wastes-05",
+    "wastes/northern-jarldom": "wastes-03",
+    "wastes/orc-horde": "wastes-02",
+    "wastes/plants": "wastes-05",
+    "wastes/skeletons": "wastes-04",
+    "wastes/slavers": "wastes-02",
+    "wastes/slimes": "wastes-04",
+    "wastes/soldiers": "wastes-03",
+    "wastes/southern-isles": "wastes-05",
+    "wastes/spirits": "wastes-05",
+    "wastes/tribesmen": "wastes-03",
+    "wastes/unknown": "wastes-01",
+    "wastes/vampires": "wastes-04",
+    "wastes/western-kingdom": "wastes-03",
+    "wastes/wolfkin-tribes": "wastes-03",
+    "wastes/zombies": "wastes-04",
+    "ruins/bandits": "ruins-01",
+    "ruins/beasts": "ruins-03",
+    "ruins/catfolk-bazaar": "ruins-03",
+    "ruins/celestials": "ruins-02",
+    "ruins/constructs": "ruins-04",
+    "ruins/cultists": "ruins-01",
+    "ruins/demons": "ruins-02",
+    "ruins/devils": "ruins-02",
+    "ruins/dragon-throne": "ruins-05",
+    "ruins/dragons": "ruins-05",
+    "ruins/eastern-empire": "ruins-02",
+    "ruins/eldritch": "ruins-04",
+    "ruins/elven-woods": "ruins-01",
+    "ruins/ensorcelled-thralls": "ruins-04",
+    "ruins/gargoyles": "ruins-05",
+    "ruins/ghosts": "ruins-01",
+    "ruins/golems": "ruins-04",
+    "ruins/greenskins": "ruins-04",
+    "ruins/inquisitors": "ruins-02",
+    "ruins/insects": "ruins-04",
+    "ruins/mermen": "ruins-01",
+    "ruins/northern-jarldom": "ruins-03",
+    "ruins/orc-horde": "ruins-04",
+    "ruins/plants": "ruins-01",
+    "ruins/skeletons": "ruins-03",
+    "ruins/slavers": "ruins-04",
+    "ruins/slimes": "ruins-01",
+    "ruins/soldiers": "ruins-02",
+    "ruins/southern-isles": "ruins-01",
+    "ruins/spirits": "ruins-01",
+    "ruins/tribesmen": "ruins-01",
+    "ruins/unknown": "ruins-01",
+    "ruins/vampires": "ruins-02",
+    "ruins/western-kingdom": "ruins-02",
+    "ruins/wolfkin-tribes": "ruins-05",
+    "ruins/zombies": "ruins-03",
+    "settlement/bandits": "settlement-05",
+    "settlement/beasts": "settlement-05",
+    "settlement/catfolk-bazaar": "settlement-03",
+    "settlement/celestials": "settlement-04",
+    "settlement/constructs": "settlement-02",
+    "settlement/cultists": "settlement-05",
+    "settlement/demons": "settlement-05",
+    "settlement/devils": "settlement-04",
+    "settlement/dragon-throne": "settlement-04",
+    "settlement/dragons": "settlement-04",
+    "settlement/eastern-empire": "settlement-04",
+    "settlement/eldritch": "settlement-05",
+    "settlement/elven-woods": "settlement-03",
+    "settlement/ensorcelled-thralls": "settlement-05",
+    "settlement/gargoyles": "settlement-02",
+    "settlement/ghosts": "settlement-04",
+    "settlement/golems": "settlement-02",
+    "settlement/greenskins": "settlement-02",
+    "settlement/inquisitors": "settlement-02",
+    "settlement/insects": "settlement-05",
+    "settlement/mermen": "settlement-03",
+    "settlement/northern-jarldom": "settlement-03",
+    "settlement/orc-horde": "settlement-02",
+    "settlement/plants": "settlement-03",
+    "settlement/skeletons": "settlement-02",
+    "settlement/slavers": "settlement-05",
+    "settlement/slimes": "settlement-05",
+    "settlement/soldiers": "settlement-02",
+    "settlement/southern-isles": "settlement-03",
+    "settlement/spirits": "settlement-03",
+    "settlement/tribesmen": "settlement-03",
+    "settlement/unknown": "settlement-01",
+    "settlement/vampires": "settlement-04",
+    "settlement/western-kingdom": "settlement-04",
+    "settlement/wolfkin-tribes": "settlement-03",
+    "settlement/zombies": "settlement-01",
+    "stronghold/bandits": "stronghold-01",
+    "stronghold/beasts": "stronghold-01",
+    "stronghold/catfolk-bazaar": "stronghold-05",
+    "stronghold/celestials": "stronghold-04",
+    "stronghold/constructs": "stronghold-02",
+    "stronghold/cultists": "stronghold-01",
+    "stronghold/demons": "stronghold-03",
+    "stronghold/devils": "stronghold-05",
+    "stronghold/dragon-throne": "stronghold-03",
+    "stronghold/dragons": "stronghold-03",
+    "stronghold/eastern-empire": "stronghold-02",
+    "stronghold/eldritch": "stronghold-01",
+    "stronghold/elven-woods": "stronghold-04",
+    "stronghold/ensorcelled-thralls": "stronghold-02",
+    "stronghold/gargoyles": "stronghold-01",
+    "stronghold/ghosts": "stronghold-01",
+    "stronghold/golems": "stronghold-02",
+    "stronghold/greenskins": "stronghold-03",
+    "stronghold/inquisitors": "stronghold-02",
+    "stronghold/insects": "stronghold-02",
+    "stronghold/mermen": "stronghold-01",
+    "stronghold/northern-jarldom": "stronghold-04",
+    "stronghold/orc-horde": "stronghold-03",
+    "stronghold/plants": "stronghold-01",
+    "stronghold/skeletons": "stronghold-02",
+    "stronghold/slavers": "stronghold-01",
+    "stronghold/slimes": "stronghold-01",
+    "stronghold/soldiers": "stronghold-03",
+    "stronghold/southern-isles": "stronghold-05",
+    "stronghold/spirits": "stronghold-01",
+    "stronghold/tribesmen": "stronghold-04",
+    "stronghold/unknown": "stronghold-01",
+    "stronghold/vampires": "stronghold-01",
+    "stronghold/western-kingdom": "stronghold-03",
+    "stronghold/wolfkin-tribes": "stronghold-04",
+    "stronghold/zombies": "stronghold-02",
+    "sanctum/bandits": "sanctum-05",
+    "sanctum/beasts": "sanctum-01",
+    "sanctum/catfolk-bazaar": "sanctum-05",
+    "sanctum/celestials": "sanctum-04",
+    "sanctum/constructs": "sanctum-02",
+    "sanctum/cultists": "sanctum-02",
+    "sanctum/demons": "sanctum-02",
+    "sanctum/devils": "sanctum-01",
+    "sanctum/dragon-throne": "sanctum-02",
+    "sanctum/dragons": "sanctum-02",
+    "sanctum/eastern-empire": "sanctum-04",
+    "sanctum/eldritch": "sanctum-01",
+    "sanctum/elven-woods": "sanctum-04",
+    "sanctum/ensorcelled-thralls": "sanctum-02",
+    "sanctum/gargoyles": "sanctum-04",
+    "sanctum/ghosts": "sanctum-03",
+    "sanctum/golems": "sanctum-02",
+    "sanctum/greenskins": "sanctum-05",
+    "sanctum/inquisitors": "sanctum-04",
+    "sanctum/insects": "sanctum-01",
+    "sanctum/mermen": "sanctum-04",
+    "sanctum/northern-jarldom": "sanctum-05",
+    "sanctum/orc-horde": "sanctum-05",
+    "sanctum/plants": "sanctum-03",
+    "sanctum/skeletons": "sanctum-03",
+    "sanctum/slavers": "sanctum-05",
+    "sanctum/slimes": "sanctum-01",
+    "sanctum/soldiers": "sanctum-04",
+    "sanctum/southern-isles": "sanctum-05",
+    "sanctum/spirits": "sanctum-03",
+    "sanctum/tribesmen": "sanctum-05",
+    "sanctum/unknown": "sanctum-01",
+    "sanctum/vampires": "sanctum-02",
+    "sanctum/western-kingdom": "sanctum-04",
+    "sanctum/wolfkin-tribes": "sanctum-05",
+    "sanctum/zombies": "sanctum-03",
+    "otherworld/bandits": "otherworld-03",
+    "otherworld/beasts": "otherworld-02",
+    "otherworld/catfolk-bazaar": "otherworld-03",
+    "otherworld/celestials": "otherworld-03",
+    "otherworld/constructs": "otherworld-02",
+    "otherworld/cultists": "otherworld-01",
+    "otherworld/demons": "otherworld-05",
+    "otherworld/devils": "otherworld-01",
+    "otherworld/dragon-throne": "otherworld-05",
+    "otherworld/dragons": "otherworld-05",
+    "otherworld/eastern-empire": "otherworld-03",
+    "otherworld/eldritch": "otherworld-02",
+    "otherworld/elven-woods": "otherworld-03",
+    "otherworld/ensorcelled-thralls": "otherworld-02",
+    "otherworld/gargoyles": "otherworld-05",
+    "otherworld/ghosts": "otherworld-04",
+    "otherworld/golems": "otherworld-02",
+    "otherworld/greenskins": "otherworld-05",
+    "otherworld/inquisitors": "otherworld-01",
+    "otherworld/insects": "otherworld-02",
+    "otherworld/mermen": "otherworld-03",
+    "otherworld/northern-jarldom": "otherworld-04",
+    "otherworld/orc-horde": "otherworld-05",
+    "otherworld/plants": "otherworld-03",
+    "otherworld/skeletons": "otherworld-04",
+    "otherworld/slavers": "otherworld-01",
+    "otherworld/slimes": "otherworld-02",
+    "otherworld/soldiers": "otherworld-05",
+    "otherworld/southern-isles": "otherworld-03",
+    "otherworld/spirits": "otherworld-04",
+    "otherworld/tribesmen": "otherworld-03",
+    "otherworld/unknown": "otherworld-01",
+    "otherworld/vampires": "otherworld-01",
+    "otherworld/western-kingdom": "otherworld-03",
+    "otherworld/wolfkin-tribes": "otherworld-04",
+    "otherworld/zombies": "otherworld-04"
+  }
 }

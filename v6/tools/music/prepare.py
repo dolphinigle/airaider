@@ -19,44 +19,75 @@ CACHE = Path.home() / "airaider-assets/v6/music-sources"
 SEASONS = ("spring", "summer", "autumn", "winter")
 STEMS = ("Acoustic_Guitar_Left", "Acoustic_Guitar_Right", "Lead_Guitar_A", "Lead_Guitar_B")
 # Original performances in the same order as STEMS. See E-0444 for the approved excerpt.
-QUARTET = {
-    "spring": (1, .52, .46, 0), "summer": (.97, .95, .77, .71),
-    "autumn": (.52, .94, .25, .87), "winter": (.82, 0, .43, 0),
-}
+QUARTET_SPRING = (1, .52, .46, 0)
 
 
 def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def load_catalog():
-    catalog = json.loads(CATALOG.read_text())
-    tracks = catalog["hold"] + catalog["battle"]
+def all_tracks(catalog):
+    yield from catalog["hold"]
+    for pair in catalog["quest"]:
+        yield pair["exploration"]
+        yield pair["battle"]
+
+
+def validate_catalog(catalog):
+    tracks = list(all_tracks(catalog))
     for key in ("id", "download", "source_sha256"):
         if len({t[key] for t in tracks}) != len(tracks):
-            raise ValueError(f"Duplicate {key}")
+            raise ValueError(f"Duplicate recording {key}")
+    for artist in {track["artist"] for track in tracks}:
+        credit = catalog["credits"][artist]
+        if not credit["label"] or not credit["url"].startswith("https://"):
+            raise ValueError(f"Missing publisher attribution for {artist}")
     works = {(t["artist"].casefold(), t["title"].casefold()) for t in tracks}
     if len(works) != len(tracks):
         raise ValueError("A composition appears more than once")
-    if len(catalog["hold"]) < 20:
-        raise ValueError("The base needs at least twenty distinct works")
     for t in tracks:
         if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", t["id"]):
             raise ValueError(f"Invalid track ID {t['id']}")
-        if not all(t.get(k) for k in ("artist", "title", "source", "download", "license")):
+        if not all(t.get(k) for k in ("artist", "title")) or not all(
+            t[k].startswith("https://") for k in ("source", "download")
+        ) or not re.fullmatch(r"[a-f0-9]{64}", t["source_sha256"]):
             raise ValueError(f"Missing provenance for {t['id']}")
         if t["license"] not in ("CC BY 3.0", "CC BY 4.0", "CC0 1.0"):
             raise ValueError(f"Add terms and credit handling for {t['license']}")
-        if set(t.get("seasons", [])) - set(SEASONS):
-            raise ValueError(f"Unknown season in {t['id']}")
-        if t.get("seasonal_mixes") and t["id"] != "guitar-quartet":
-            raise ValueError("A new seasonal work needs its own stem recipe")
+        if "stem_mix" in t and (t["id"], t["stem_mix"]) != ("guitar-quartet", "spring"):
+            raise ValueError("A new stem mix needs its own recipe")
+    counts = {s: 0 for s in SEASONS}
+    for t in catalog["hold"]:
+        season, = t["seasons"]
+        counts[season] += 1
+    if min(counts.values()) < 50:
+        raise ValueError(f"Seasonal coverage: {counts}")
+    roster = json.loads((ROOT / "docs/design/location-coverage.json").read_text())
+    terrains = {t["slug"] for t in roster["locationTypes"]}
+    sites = {t["id"] for t in roster["locations"]}
+    game = json.loads((ROOT / "v5/src/engine/data/locations.json").read_text())
+    sites.update(t["dir"] for t in game["locations"])
+    routes = catalog["routes"]
+    if set(routes) != sites | terrains:
+        raise ValueError(f"Unmatched location keys: {set(routes) ^ (sites | terrains)}")
+    pairs = {p["id"]: p["terrain"] for p in catalog["quest"]}
+    if len(pairs) != len(catalog["quest"]) or len(pairs) < 50:
+        raise ValueError("Expected 50 or more uniquely identified pairs")
+    if {routes[s] for s in sites} != set(pairs):
+        raise ValueError("Every quest pair must be assigned to a named site")
+    for site, pair_id in routes.items():
+        if site.split("/")[0] != pairs[pair_id]:
+            raise ValueError(f"Wrong terrain: {site} -> {pair_id}")
     return catalog
+
+
+def load_catalog():
+    return validate_catalog(json.loads(CATALOG.read_text()))
 
 
 def get_source(track, cache):
     cache.mkdir(parents=True, exist_ok=True)
-    ext = ".zip" if track.get("seasonal_mixes") else ".mp3"
+    ext = ".zip" if track.get("stem_mix") else ".mp3"
     path = cache / (track["id"] + ext)
     if not path.is_file():
         request = urllib.request.Request(track["download"], headers={
@@ -92,7 +123,7 @@ def levels(path, verify_format=False):
     return loudness, peak, int(h) * 3600 + int(m) * 60 + float(s)
 
 
-def quartet_source(archive, season, temp):
+def quartet_source(archive, temp):
     args = []
     with zipfile.ZipFile(archive) as z:
         for name in STEMS:
@@ -100,84 +131,105 @@ def quartet_source(archive, season, temp):
             if not stem.exists():
                 stem.write_bytes(z.read(stem.name))
             args.extend(["-i", str(stem)])
-    weights = " ".join(str(x) for x in QUARTET[season])
+    weights = " ".join(str(x) for x in QUARTET_SPRING)
     mix = f"amix=inputs=4:normalize=0:weights='{weights}'"
-    if season == "winter":
-        mix += ",pan=stereo|c0=0.675*c0+0.325*c1|c1=0.325*c0+0.675*c1"
     master = temp / "quartet.wav"
     ffmpeg([*args, "-filter_complex", mix, "-c:a", "pcm_f32le", str(master)])
     return master
 
 
-def outputs(track):
-    if track.get("seasonal_mixes"):
-        return [(s, AUDIO / f"{track['id']}-{s}.ogg") for s in SEASONS]
-    return [(None, AUDIO / (track["id"] + ".ogg"))]
-
-
 def master(track, cache):
     source = get_source(track, cache)
     AUDIO.mkdir(parents=True, exist_ok=True)
+    output = AUDIO / (track["id"] + ".ogg")
     with tempfile.TemporaryDirectory(dir=AUDIO) as tmp:
         temp = Path(tmp)
-        destinations = outputs(track)
-        for season, output in destinations:
-            original = quartet_source(source, season, temp) if season else source
-            loudness, peak, _ = levels(original)
-            target = -21 if season == "winter" else -19
-            # Retain existing dynamics. Reserve headroom before lossy encoding.
-            gain = min(target - loudness, -2.0 - peak)
-            pending = temp / output.name
+        original = quartet_source(source, temp) if track.get("stem_mix") else source
+        loudness, peak, _ = levels(original)
+        # Preserve dynamics, limiting only when transient peaks prevent a level within tolerance.
+        gain = min(-19 - loudness, -2 - peak)
+        adjustment = f"volume={gain:.4f}dB"
+        if loudness + gain < -21.7:
+            adjustment = f"volume={-19 - loudness:.4f}dB,alimiter=limit=0.794328:level=0:latency=1"
+        pending = temp / output.name
+        for attempt in range(2):
             ffmpeg(["-i", str(original), "-map", "0:a:0", "-map_metadata", "-1",
-                    "-af", f"volume={gain:.4f}dB", "-ar", "48000", "-ac", "2",
+                    "-af", adjustment, "-ar", "48000", "-ac", "2",
                     "-c:a", "libvorbis", "-q:a", "5.5", "-metadata", f"title={track['title']}",
                     "-metadata", f"artist={track['artist']}", "-metadata", f"license={track['license']}",
                     str(pending)])
-            check_master(pending, season)
-        for _, output in destinations:
-            (temp / output.name).replace(output)
-            print(output.name, flush=True)
+            measured = levels(pending, verify_format=True)
+            if attempt == 0 and measured[1] > -0.9:
+                # Vorbis reconstruction can overshoot the source peak. Correct from the original.
+                adjustment += f",volume={-1.6 - measured[1]:.4f}dB"
+                continue
+            validate_master(pending, measured)
+            break
+        pending.replace(output)
+        print(output.name, flush=True)
 
 
-def check_master(path, season):
-    loudness, peak, duration = levels(path, verify_format=True)
-    target = -21 if season == "winter" else -19
+def validate_master(path, measured):
+    loudness, peak, duration = measured
+    target = -19
     if not all(map(math.isfinite, (loudness, peak, duration))) or abs(loudness - target) > 3 or peak > -0.9 or duration < 30:
         raise ValueError(f"{path.name}: {duration:.2f}s, {loudness} LUFS, {peak} dBTP")
     return loudness, peak, duration
 
 
+def check_master(path, _season=None):
+    return validate_master(path, levels(path, verify_format=True))
+
+
+def release_credits(catalog):
+    lines = ["Airaider soundtrack", "",
+             "Airaider adjusted the recording levels and encoded the music in Ogg Vorbis.",
+             "The spring Guitar Quartet also rebalances the original guitar stems.", ""]
+    for t in sorted(all_tracks(catalog), key=lambda t: (t["artist"], t["title"])):
+        publisher = catalog["credits"][t["artist"]]
+        license_url = ("https://creativecommons.org/publicdomain/zero/1.0/" if t["license"] == "CC0 1.0"
+                       else "https://creativecommons.org/licenses/by/" + t["license"].split()[-1] + "/")
+        lines.extend([f"Music: {t['title']} by {t['artist']}", f"{publisher['label']} — {publisher['url']}",
+                      f"Licensed under {t['license']} — {license_url}", t["source"]])
+        if t.get("credit_note"):
+            lines.append(t["credit_note"])
+        lines.append("")
+    return "\n".join(lines)
+
+
 def check(catalog):
-    roster = json.loads((ROOT / "docs/design/location-coverage.json").read_text())
-    terrains = {t["slug"] for t in roster["locationTypes"]}
-    sites = {t["id"] for t in roster["locations"]}
-    mapped = [t["location"] for t in catalog["battle"]]
-    if len(mapped) != len(set(mapped)) or not terrains.issubset(mapped) or set(mapped) - terrains - sites:
-        raise ValueError(f"Check missing, repeated or unknown combat locations: {mapped}")
-    expected = set()
-    for track in catalog["hold"] + catalog["battle"]:
-        for season, path in outputs(track):
-            if path.name in expected:
-                raise ValueError(f"Two entries share {path.name}")
-            expected.add(path.name)
-            loudness, peak, duration = check_master(path, season)
-            if not 0 <= track.get("entry_seconds", 0) < duration - 1:
-                raise ValueError(f"Entry point outside {path.name}")
-            print(f"{path.name}: {duration:.2f}s, {loudness:.1f} LUFS, {peak:.1f} dBTP")
-    if expected != {p.name for p in AUDIO.glob("*.ogg")}:
-        raise ValueError("Unexpected music files")
+    if (MUSIC / "CREDITS.txt").read_text() != release_credits(catalog):
+        raise ValueError("Regenerate CREDITS.txt with the credits command")
+    tracks = list(all_tracks(catalog))
+    expected = {track["id"] + ".ogg" for track in tracks}
+    actual = {p.name for p in AUDIO.glob("*.ogg")}
+    if expected != actual:
+        raise ValueError(f"Packaged files differ from catalog: {actual ^ expected}")
+    for track in tracks:
+        path = AUDIO / (track["id"] + ".ogg")
+        loudness, peak, duration = check_master(path)
+        if not 0 <= track.get("entry_seconds", 0) < duration - 1:
+            raise ValueError(f"Entry point outside {path.name}")
+        print(f"{path.name}: {duration:.2f}s, {loudness:.1f} LUFS, {peak:.1f} dBTP", flush=True)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=("master", "check"))
+    parser.add_argument("action", choices=("master", "check", "routes", "credits"))
     parser.add_argument("ids", nargs="*")
     parser.add_argument("--cache", type=Path, default=CACHE)
     args = parser.parse_args()
     library = load_catalog()
     if args.action == "check":
         check(library)
+    elif args.action == "credits":
+        print(release_credits(library), end="")
+    elif args.action == "routes":
+        pairs = {p["id"]: p for p in library["quest"]}
+        for site in args.ids or sorted(library["routes"]):
+            pair = pairs[library["routes"][site]]
+            print(f"{site}\t{pair['exploration']['title']}\t{pair['battle']['title']}")
     else:
-        tracks = {t["id"]: t for t in library["hold"] + library["battle"]}
+        tracks = {t["id"]: t for t in all_tracks(library)}
         for track_id in args.ids or tracks:
             master(tracks[track_id], args.cache)

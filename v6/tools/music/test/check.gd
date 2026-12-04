@@ -16,54 +16,90 @@ func _ready() -> void:
 
 func run() -> void:
     var all: Dictionary = director.LIBRARY.data
-    check(all.hold.size() >= 20, "At least 20 distinct hold works")
+    var credits: String = director.credits()
+    check(FileAccess.file_exists("res://music/CREDITS.txt"), "Missing packaged soundtrack credits")
+    var printed := FileAccess.get_file_as_string("res://music/CREDITS.txt")
+    check(credits.contains("spring Guitar Quartet"), "Missing spring stem mix alteration notice")
+    for publisher in all.credits.values():
+        check(credits.contains(publisher.label) and credits.contains(publisher.url), "Missing publisher credit")
     for season in director.SEASONS:
-        director._last_hold = ""
-        director._remaining.clear()
-        director.leave_music()
-        director.enter_hold(season)
-        check(director._current_id == "guitar-quartet-" + season, "Missing seasonal entrance")
         var heard := {}
-        for i in all.hold.size():
-            if i:
-                director._play_hold()
-            check(not heard.has(director._last_hold), "Repeated a hold track within a cycle")
-            check(director._players[director._active].playing, "Silent hold stream")
-            heard[director._last_hold] = true
-        var previous: String = director._last_hold
-        director._play_hold()
-        check(director._last_hold != previous, "Repeated at cycle boundary")
-        var active: int = director._active
         director.enter_hold(season)
-        check(active == director._active, "Room switch restarted music")
-    director._on_finished(director._active)
-    check(not director._gap.is_stopped(), "Missing ambience interval")
-    var names := {}
-    for track in all.battle:
-        director.enter_battle(track.location)
-        check(director._current_id == track.id, "Wrong battle recording: " + str(track.location))
-        check(director._players[director._active].playing, "Silent battle stream")
-        check(director._gap.is_stopped(), "A queued hold cue survived combat")
-        var player: int = director._active
-        director.enter_battle(track.location)
-        check(player == director._active, "Repeated fight event restarted music")
-        check(not names.has(track.id), "A battle cue is shared")
-        names[track.id] = true
-        director._on_finished(player)
-        check(director._current_id == track.id and player != director._active, "Long fight lost its cue")
-    director.enter_battle("waterside/bandits")
-    var key := "waterside/bandits" if director._battle.has("waterside/bandits") else "waterside"
-    check(director._current_id == director._battle[key].id, "Named site routing failed")
+        var first = director._active
+        var id: String = director._last_hold[season]
+        for track in all.hold:
+            if season in track.seasons:
+                if not heard.is_empty():
+                    id = director._next_hold().id
+                check(not heard.has(id), "Repeat within " + season)
+                heard[id] = true
+        for track in all.hold:
+            if season in track.seasons:
+                check(heard.has(track.id), "Wrong seasonal pool: " + track.id)
+        if heard.size() > 1:
+            check(director._next_hold().id != id, "Repeat at bag boundary")
+        director.enter_hold("winter" if season != "winter" else "spring")
+        check(director._active == first and first.playing, "Season change interrupted playback")
+        first.seek(first.stream.get_length() - 0.08)
+        await get_tree().create_timer(0.45).timeout
+        check(not director._gap.is_stopped(), "No ambience interval after natural EOF")
+        director.leave_music()
+        check(director._gap.is_stopped(), "Ambient timer survived exit")
+
+    var works: Array = all.hold.duplicate()
+    for pair in all.quest:
+        works.append_array([pair.exploration, pair.battle])
+    for track in works:
+        check(ResourceLoader.exists("res://music/audio/%s.ogg" % track.id), "Unpackaged: " + track.id)
+        if track.has("credit_note"):
+            check(credits.contains(track.credit_note), "Missing work-specific credit: " + track.title)
+        check(credits.contains(track.title) and credits.contains(track.source) and printed.contains(track.title), "Missing credit: " + track.title)
+
+    var site: String = ""
+    for key in all.routes:
+        if "/" in key:
+            site = key
+            break
+    check(not site.is_empty(), "No named sites")
+    director.enter_quest(site)
+    var pair: Dictionary = director._pairs[all.routes[site]]
+    var explore = director._voices[pair.exploration.id]
+    director.enter_quest(site)
+    check(director._active == explore and explore.playing, "Wrong site exploration")
     var capture := AudioEffectCapture.new()
     capture.buffer_length = 1.5
     AudioServer.add_bus_effect(AudioServer.get_bus_index("Music"), capture)
-    director.enter_hold("autumn")
+    await get_tree().create_timer(1.3).timeout
+    director.set_combat(true)
+    var battle = director._voices[pair.battle.id]
+    await get_tree().create_timer(0.25).timeout
+    check(explore.volume_linear > 0 and battle.volume_linear > 0, "No audible overlap")
+    director.set_combat(false)
+    await get_tree().create_timer(1.35).timeout
+    var parked: float = battle.get_playback_position()
+    check(battle.stream_paused and explore.playing and not explore.stream_paused, "Quick reversal lost a cue")
+    await get_tree().create_timer(0.35).timeout
+    check(absf(battle.get_playback_position() - parked) < 0.05, "Inaudible battle cursor advanced")
+    director.enter_battle(site)
+    director.set_combat(true)
+    await get_tree().create_timer(1.35).timeout
+    check(battle.get_playback_position() > parked + 0.9, "Second battle restarted")
+    check(explore.stream_paused and battle.playing, "Outgoing exploration still playing")
+    var saved: float = explore.get_playback_position()
+    director.set_combat(false)
+    await get_tree().create_timer(1.35).timeout
+    check(explore.get_playback_position() > saved + 0.9, "Exploration restarted")
+    explore.seek(explore.stream.get_length() - 0.08)
+    await get_tree().create_timer(0.45).timeout
+    check(explore.playing and explore.get_playback_position() < 2.0, "Quest track did not loop")
+    var terrain: String = site.get_slice("/", 0)
+    director.enter_quest(terrain + "/future-site")
+    check(director._pair.id == all.routes[terrain], "Future site missed its terrain fallback")
     director.leave_music()
-    director.enter_battle(all.battle[0].location)
-    await get_tree().create_timer(0.85).timeout
-    check(director._players[director._active].playing, "Stale fade stopped the new track")
-    check(not director._players[1 - director._active].playing, "Old music continued after fade")
-    # Sample the track at steady gain after the crossfade and command queue have drained.
+    director.enter_battle("stronghold")
+    check(director._pair.id == all.routes.stronghold and director._voices.size() == 1, "Hold raid missed its battle entrance")
+    await get_tree().create_timer(1.4).timeout
+    check(director._active.playing and not director._active.stream_paused, "Stale fade stopped new playback")
     capture.clear_buffer()
     await get_tree().create_timer(1.0).timeout
     var frames := capture.get_buffer(capture.get_frames_available())
@@ -73,10 +109,8 @@ func run() -> void:
     check(peak > 0.001 and peak < 1.0, "Expected audible unclipped Music bus signal")
     print("Music bus capture: %d frames, peak %.4f" % [frames.size(), peak])
     director.leave_music()
-    await get_tree().create_timer(0.85).timeout
-    check(not director._players[0].playing and not director._players[1].playing, "Exit left audio playing")
-    for track in all.hold + all.battle:
-        check(director.credits().contains(track.title), "Missing credit: " + str(track.title))
-    print("Music playback check: %d hold tracks, %d battle tracks, %d errors" % [
-        all.hold.size(), all.battle.size(), errors])
+    await get_tree().create_timer(1.4).timeout
+    check(director.get_child_count() == 1, "Exit retained audio players")
+    print("Music playback check: %d hold tracks, %d quest pairs, %d errors" % [
+        all.hold.size(), all.quest.size(), errors])
     get_tree().quit(1 if errors else 0)
