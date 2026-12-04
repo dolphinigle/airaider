@@ -185,6 +185,26 @@ export function relicFor(s: GameState, u: Merc, r: Relic): RelicFor {
 export function relicsFor(s: GameState, u: Merc): RelicFor[] {
   return s.roster.relics.filter(r => r.holder !== u.id).map(r => relicFor(s, u, r)).sort((a, b) => b.power - a.power || (a.holder ? 1 : 0) - (b.holder ? 1 : 0));
 }
+/** D-1103 point 1009 (the Relic menu's ✨ Best fit, the RimWorld and SWGOH-optimizer way): the moves that raise the company's relic power,
+ *  greedy: again and again the loose relic and the unit (not in `skip`, not moved yet) with the largest gain in relicPower over what it
+ *  holds, at least half a star; the relic it gives up goes back to the loose ones, so chains form. Pure: reads s, changes nothing. */
+export interface FitMove { relic: Relic; unit: Merc; gain: number; from: Relic | null }
+export function bestFit(s: GameState, skip: readonly string[] = []): FitMove[] {
+  const units = relicHolders(s).filter(u => !skip.includes(u.id)), hold = new Map<string, Relic | null>(units.map(u => [u.id, relicOf(s, u.id) ?? null]));
+  const loose = new Set(s.roster.relics.filter(r => !r.holder)), moved = new Set<string>(), out: FitMove[] = [];
+  for (;;) {
+    let best: FitMove | null = null;
+    for (const r of loose) for (const u of units) {
+      if (moved.has(u.id)) continue;
+      const cur = hold.get(u.id) ?? null, gain = relicPower(u, r) - (cur ? relicPower(u, cur) : 0);
+      if (gain >= 0.5 && (!best || gain > best.gain || (gain === best.gain && r.star > best.relic.star))) best = { relic: r, unit: u, gain, from: cur };
+    }
+    if (!best) return out;
+    out.push(best); moved.add(best.unit.id); loose.delete(best.relic); hold.set(best.unit.id, best.relic);
+    if (best.from) loose.add(best.from);
+  }
+}
+
 /** D-1179 (point 701): "works from week N" for a relic given this week ('' once it works). */
 export const worksText = (f: Pick<RelicFor, 'works'>): string => (f.works ? `works from week ${f.works}` : '');
 /** One line a relic on a unit, both UIs' text: "Iron Gibbet 3★: +1.5 Melee, +18% Smithy · works from week 12". */

@@ -8,7 +8,7 @@ import { needsMult } from '../difficulty'; // FT-036 (D-1103 point 971)
 import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, GENDERS, RACES, raceLabel, JOBS, NEEDS, RESEARCH, RESEARCH_NODES, parentsMet, type SkillName } from '../data';
 import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Relic, Wp } from '../types';
 import { seedRng } from '../rng';
-import { INN_SEEK_NODE, KIN_BUILDINGS, injuryLabel, worstInjury, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, PIT, effLevel, effLevelText, minStar, timesText, marketPrice, relicForLine, relicFor, relicsFor, sellables, valueText, huntHit, huntPossible, modsLine, orbBlock, relicLine, reliquaryE } from '../roster';
+import { INN_SEEK_NODE, KIN_BUILDINGS, injuryLabel, worstInjury, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, PIT, effLevel, effLevelText, minStar, timesText, marketPrice, relicForLine, relicFor, relicsFor, bestFit, sellables, valueText, huntHit, huntPossible, modsLine, orbBlock, relicLine, reliquaryE } from '../roster';
 import { allUnits, err, findUnit, hash, hashPick, idNum, info, round1, tally } from '../util';
 import { starText, themeRequest } from '../text';
 import { needFree } from '../events/read';
@@ -598,6 +598,9 @@ export function relicChoices(s: GameState): Choice[] {
     if (own) out.push(takeOff(own.id, own.name, u.name));
   }
   for (const r of s.roster.relics) out.push(pickRelic(r));
+  // D-1103 point 1009: Best fit, every move at once (the GUI's ✨ list; its pins skip units, the text UI's moves every unit)
+  const fit = bestFit(s);
+  if (fit.length) out.push({ id: 'rbf', label: `Best fit: ${fit.length} move${fit.length === 1 ? '' : 's'} (${fit.map(m => `${m.unit.name} ← ${m.relic.name} ${starText(m.relic.star)}, +${round1(m.gain)}`).join('; ')})`, group: 'relic', cmd: { t: 'bestFit' } });
   const price = new Map(sellables(s).filter(x => x.kind === 'relic').map(x => [x.id, x.price]));
   for (const r of s.roster.relics) out.push({ id: `rsl${idNum(r.id)}`, label: `Sell ${r.name} ${relicLine(r)} for ${price.get(r.id) ?? marketPrice(r)} gold${r.holder ? ` (held by ${holderOf(s, r)?.name ?? '?'}: it comes off)` : ''}`, group: 'relic', cmd: { t: 'sell', kind: 'relic', id: r.id }, preview: { gold: price.get(r.id) ?? marketPrice(r) } });
   for (const t of s.roster.tickets.filter(x => x.kind === 'relic')) out.push({ id: `rid${idNum(t.id)}`, label: `Reveal ${t.text}`, group: 'relic', cmd: { t: 'reveal', ticket: t.id } });
@@ -976,8 +979,17 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       setGoodAccess(s, th, cmd.good, { mode: 'custom', recruits: cmd.on });
       return info(ev, `${cmd.good}: new recruits ${cmd.on ? 'get it' : 'go without it'}.`);
     }
+    case 'bestFit': { // D-1103 point 1009: every Best fit move at once, as giveRelic gives them
+      if (s.phase !== 'plan' || !relicMenuOpen(s)) return err(ev, 'Not now.');
+      const moves = bestFit(s, cmd.skip ?? []);
+      if (!moves.length) return info(ev, 'Every unit already holds its best fit.');
+      for (const m of moves) applyBaseCommand(s, { t: 'giveRelic', relic: m.relic.id, unit: m.unit.id }, ev);
+      return;
+    }
     case 'giveRelic': { // D-1179: the Relic menu; the unit's own relic back to the stock; a relic another holds moves; it works from next week
+      // D-1103 point 1009: sent straight from the GUI's ranked list (outside the listed choices), so it checks the phase itself
       const r = s.roster.relics.find(x => x.id === cmd.relic), u = allUnits(s).find(x => x.id === cmd.unit);
+      if (s.phase !== 'plan') return err(ev, 'Relics are given while planning.');
       if (!relicMenuOpen(s)) return err(ev, `Build the ${RELIQUARY} to give relics.`);
       if (!r || !u || !canHoldRelic(s, u.id)) return err(ev, u?.thrall ? `Thralls hold a relic from the ${RELIQUARY}'s tier ${P.slots.thrallTier}.` : 'That unit cannot hold a relic.');
       if (r.holder === u.id) return err(ev, `${u.name} already holds ${r.name}.`);

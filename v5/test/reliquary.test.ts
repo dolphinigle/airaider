@@ -5,9 +5,9 @@
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import { RELIQUARY, canHoldRelic, makeBuilding, relicMorale, relicOf, relicWorks, syncWorn, treeOf } from '../src/engine/base';
-import { attrTenths, newMerc, relicFor, relicPower, relicsFor, reliquaryE, skillLevel } from '../src/engine/roster';
+import { attrTenths, bestFit, newMerc, relicFor, relicPower, relicsFor, reliquaryE, skillLevel } from '../src/engine/roster';
 import { BUILDINGS, JOBS, RESEARCH_NODES } from '../src/engine/data';
-import type { GameEvent, GameState, Relic } from '../src/engine/types';
+import type { GameEvent, GameState, Merc, Relic } from '../src/engine/types';
 import { HABITS, autoPick } from '../src/cli/policy';
 import { buildingModParts } from '../src/engine/base/rules';
 
@@ -126,6 +126,37 @@ describe('D-1179: the Relic menu and the one relic a unit holds', () => {
     s = send(s, { t: 'giveRelic', relic: 'r931', unit: m.id }).s;
     expect(relicOf(s, m.id)?.id).toBe('r931');
     expect(s.roster.relics.find(r => r.id === 'r930')!.holder).toBeNull();
+  });
+
+  it('D-1103 point 1009: Best fit gives each loose relic where it gains most (the gain over what the unit holds), skips pinned units; listed as rbf', () => {
+    let s = withReliquary(3);
+    const [a, b, c] = s.roster.mercs as [Merc, Merc, Merc], mod = (star: number) => ({ mod: 'morale', star });
+    s.roster.relics.push(relic('r940', { mods: [mod(4)] }), relic('r941', { mods: [mod(2)], holder: a.id, given: 1 }), relic('r943', { mods: [mod(1)] }));
+    // r940 (4): b, holding nothing, gains 4 (a only 2); then r943 (1): c gains 1 (a would lose 1)
+    expect(bestFit(s).map(m => [m.relic.id, m.unit.id, m.gain])).toEqual([['r940', b.id, 4], ['r943', c.id, 1]]);
+    expect(bestFit(s, [b.id]).map(m => [m.relic.id, m.unit.id])).toEqual([['r940', c.id]]); // b pinned: c takes r940; r943 would cost a
+    const rbf = choices(s).find(x => x.id === 'rbf')!;
+    expect(rbf.label).toMatch(/Best fit: 2 moves/);
+    s = send(s, rbf.cmd).s;
+    expect([relicOf(s, a.id)?.id, relicOf(s, b.id)?.id, relicOf(s, c.id)?.id]).toEqual(['r941', 'r940', 'r943']);
+    expect(bestFit(s)).toEqual([]);
+    expect(choices(s).some(x => x.id === 'rbf')).toBe(false);
+    // pinned: the GUI sends skip
+    let t = withReliquary(3);
+    t.roster.relics.push(relic('r942', { mods: [mod(3)] }));
+    t = send(t, { t: 'bestFit', skip: [t.roster.mercs[0]!.id] }).s;
+    expect(relicOf(t, t.roster.mercs[0]!.id)).toBeUndefined();
+  });
+
+  it('D-1103 point 1009: giveRelic is taken from any screen while planning (the GUI\'s Who gains), refused outside it', () => {
+    const s = withReliquary(3), m = s.roster.mercs[1]!;
+    s.roster.relics.push(relic('r950', { mods: [{ mod: 'morale', star: 2 }] }));
+    s.screen = { name: 'base' };
+    const r = step(s, { t: 'giveRelic', relic: 'r950', unit: m.id });
+    expect(r.events.filter(e => e.t === 'error')).toEqual([]);
+    expect(relicOf(r.state, m.id)?.id).toBe('r950');
+    const q = { ...s, phase: 'run' as const };
+    expect(step(q, { t: 'giveRelic', relic: 'r950', unit: m.id }).events.some(e => e.t === 'error')).toBe(true);
   });
 
   it('a picked relic offers each orb stack that works on it and a hunt for its holder\'s skills (text-UI parity)', () => {

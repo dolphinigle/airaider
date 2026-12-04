@@ -92,10 +92,18 @@ check(n5b !== n5, `the orb was spent (${n5} → ${n5b})`);
 console.log(`     mods ${before} → ${after}`);
 await page.waitForTimeout(1200);
 
-// the hunt on the first stock relic with an empty slot
+// D-1103 point 1009: a pressed relic opens its card and Who gains: every unit it helps, ranked, the rest counted
 const hrel = page.locator('[data-testid="relic-stock"] [data-testid="relic-offer"]').nth(1);
 await hrel.locator('.rl-thead').click();
+await page.waitForSelector('[data-testid="relic-card"]');
+const gains = page.locator('[data-testid="relic-gain"]');
+check(await gains.count() > 0 && await gains.locator('[data-testid="relic-gain-n"]').count() === await gains.count(), `Who gains ranks ${await gains.count()} units, each with its gain`);
+check(/Who gains\s+\d+/.test(await page.locator('[data-testid="relic-gains-head"]').innerText()), 'the head counts them');
+check(await page.locator('[data-testid="relic-gains"] [data-testid="relic-mod"][data-fit="true"]').count() > 0, 'the mods that work for each are lit');
+await shot('05b-who-gains');
+await page.locator('[data-testid="relic-hunt-open"]').click();
 await page.waitForSelector('[data-testid="relic-hunt"]');
+check(await page.locator('[data-testid="relic-gains"]').count() === 0, 'the hunt takes the list\'s place while it is open');
 check(await page.locator('[data-testid="hunt-skill"]').count() >= 20, 'the hunt offers every skill');
 await page.locator('[data-testid="hunt-skill"]:not(.shut)').first().click();
 await page.locator('[data-testid="hunt-star"]:not([disabled])').first().click();
@@ -109,13 +117,23 @@ if (await go.isEnabled()) {
   await shot('07-hunt-result');
 } else check(false, `hunt disabled: ${await page.locator('[data-testid="hunt-why"]').innerText().catch(() => '?')}`);
 
-// drag a stock relic onto the third unit's socket (a swap)
+// Give from Who gains: the relic moves to the top unit, its row says so
 await page.waitForTimeout(1200);
+await page.locator('[data-testid="relic-hunt-open"]').click(); // the hunt closed: Who gains again
+await page.waitForSelector('[data-testid="relic-gains"]');
+const giveRow = gains.filter({ has: page.locator('[data-testid="relic-give"]') }).first(), giveTo = await giveRow.getAttribute('data-u');
+await giveRow.locator('[data-testid="relic-give"]').click();
+await page.waitForTimeout(300);
+check(/holds it/.test(await page.locator(`[data-testid="relic-gain"][data-u="${giveTo}"]`).innerText()), 'Give from Who gains: the row now holds it');
+await page.locator('[data-testid="relic-card"] button[aria-label="Close"]').click();
+await page.waitForSelector('[data-testid="relic-units"]');
+
+// drag a stock relic onto the third unit's row in the company list (a swap)
 const tile = page.locator('[data-testid="relic-stock"] [data-testid="relic-offer"]').first(), relic = await tile.getAttribute('data-relic');
-const slot = page.locator('[data-testid="relic-unit-slot"]').nth(2);
-await slot.scrollIntoViewIfNeeded(); // the hunt may have scrolled the company out of view
+const uid = await page.locator('[data-testid="relic-unit-slot"]').nth(2).getAttribute('data-u');
+const slot = page.locator(`[data-testid="relic-unit-slot"][data-u="${uid}"]`);
 await drag(tile.locator('.rl-thead'), slot.locator('[data-testid="relic-socket"]'), async () => {
-  check(await page.locator('[data-testid="relic-drop-delta"]').count() >= 3, 'mid-drag: every socket writes how many mods land');
+  check(await page.locator('.rl2.dragging').count() === 1, 'mid-drag: the screen is in drag mode');
   await shot('08-relic-dragging');
 });
 await page.waitForTimeout(300);
@@ -124,6 +142,21 @@ check(held, 'after the drop the socket holds it, ⏳ next week');
 if (!held) console.log('     toasts:', (await page.locator('[data-testid="toasts"]').allInnerTexts()).join(' / ').replace(/\s+/g, ' '));
 check(await page.locator(`[data-testid="relic-stock"] [data-relic="${relic}"]`).count() === 0, 'the given relic left the stock');
 await shot('09-dropped');
+
+// D-1103 point 1009: Best fit: the moves listed, a pin keeps one unit out, Accept gives the rest
+await page.locator('[data-testid="relic-bestfit-open"]').click();
+await page.waitForSelector('[data-testid="relic-bestfit"]');
+const moves = await page.locator('[data-testid="relic-bestfit-move"]').count();
+check(moves > 0, `Best fit lists ${moves} moves`);
+await page.locator('[data-testid="relic-pin"]').first().click();
+await page.waitForTimeout(150);
+check(await page.locator('[data-testid="relic-pins"]').count() === 1, 'a pin is listed under the moves');
+await shot('09b-best-fit');
+await page.locator('[data-testid="relic-bestfit-go"]').click();
+await page.waitForTimeout(400);
+check(await page.locator('[data-testid="relic-bestfit"]').count() === 0, 'Accept closes it');
+const left = await page.locator('[data-testid="relic-bestfit-open"]').innerText();
+check(!/·\s*\d/.test(left) || /· 1$/.test(left.trim()), `after Accept only the pinned move is left (${left.trim()})`);
 
 // reveal the relic Unknown: the careful card ends on the relic's ring, coins and slots
 await page.locator('[data-testid="relic-ticket"] button:has-text("Reveal")').click();

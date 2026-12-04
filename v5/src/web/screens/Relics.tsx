@@ -16,14 +16,14 @@ import { useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointer
 import type { Command, GameEvent, GameState, Merc, Relic, RelicMod, Ticket } from '../../engine/types';
 import { ALL_SKILLS, HALF_STARS, type SkillName } from '../../engine/data';
 import { choices, relicHolders, relicOf, thrallRelicsOpen } from '../../engine/index';
-import { huntHit, huntPossible, relicTier, relicFor, relicMenuState, relicsFor, reliquaryE, type RelicFor } from '../../engine/roster/relics';
+import { bestFit, huntHit, huntPossible, modFits, relicPower, relicTier, relicFor, relicMenuState, relicsFor, reliquaryE, type RelicFor } from '../../engine/roster/relics';
 import { huntOrbs, inventoryView, isOrb, itemTargets, type InvRow, type UseTarget } from '../../engine/inventory';
 import { TypeIcon } from '../TypeIcon';
 import { SkillIcon } from '../SkillIcon';
 import { StarRow, starNum, starSyms } from '../icons';
 import { ChoiceBtn, Face } from '../ui';
 import { byId } from '../look';
-import { Chip, PortraitCard, ScreenHead, tip } from '../kit';
+import { Chip, Modal, PortraitCard, ScreenHead, tip } from '../kit';
 import { Coins, ModSlots, RelicArt, glowClass, relicRc } from '../RelicBits';
 import { unitOf } from './parts';
 import { sfx } from '../sound';
@@ -72,30 +72,79 @@ function Slots({ r, e, lands, spin, small }: { r: Relic; e: number; lands?: read
   );
 }
 
-/** One unit: its portrait (a press picks it), name, and its relic socket (a drop for a relic tile; its relic a drop for an orb). */
-function UnitSocket({ s, u, e, picked, drag, orbOn, spin, pop, onPick, onRelic }: {
-  s: GameState; u: Merc; e: number; picked: boolean; drag: Relic | null; orbOn: OrbOn; spin: Spin | null; pop: boolean; onPick: () => void; onRelic: (id: string) => void;
-}) {
-  const r = relicOf(s, u.id), f = r ? relicFor(s, u, r) : null;
-  const d = drag && drag.holder !== u.id ? relicFor(s, u, drag) : null, gain = landCount(d);
-  const cls = ['rl-u', picked && 'on', d && (gain > 0 ? 'drop-fit' : 'drop-none'), pop && 'pop'].filter(Boolean).join(' ');
+/** D-1103 point 1009: the fit dots, one a mod: filled where it works for the unit. */
+const Dots = ({ f, n }: { f: RelicFor; n: number }) => {
+  const k = landCount(f);
+  return <span className="rl-dots" aria-label={`${k} of ${n} mods work`}>{'●'.repeat(k)}<i>{'●'.repeat(Math.max(0, n - k))}</i></span>;
+};
+/** The gain badge: the relic's power on the unit over what it holds now (relicPower: the stars of the mods that work). */
+const Gain = ({ g, holds }: { g: number; holds?: boolean }) =>
+  <b className={`rl-gain${holds ? ' holds' : g > 0 ? ' up' : g < 0 ? ' dn' : ''}`} data-testid="relic-gain-n">{holds ? '✓' : `${g > 0 ? '+' : ''}${Math.round(g * 10) / 10}`}</b>;
+
+/**
+ * D-1103 point 1009, Who gains: one unit the picked relic helps (any of its mods works for it): its face, name, fit dots, the gain over
+ * what it holds now, Give or Swap, and the relic's mods lit where they work for it (dimmed where they do nothing), with what it holds now.
+ * A drop for a dragged relic too.
+ */
+function GainRow({ s, u, r, e, pop, onGive }: { s: GameState; u: Merc; r: Relic; e: number; pop: boolean; onGive: () => void }) {
+  const f = relicFor(s, u, r), cur = relicOf(s, u.id), holds = r.holder === u.id;
+  const g = relicPower(u, r) - (cur ? relicPower(u, cur) : 0);
   return (
-    <div className={cls} data-testid="relic-unit-slot" data-rdrop="unit" data-u={u.id}>
-      <button type="button" className="rl-ubtn" data-testid="relic-unit" onClick={onPick} aria-pressed={picked} {...tip([u.name, picked ? 'press again for every unit' : 'press to sort every relic for this unit'])}>
-        <PortraitCard m={u} size="sm" level={false} name={false} tip={[]} />
-        <b className="rl-uname">{u.name}</b>
-      </button>
-      {r && f
-        ? <button type="button" className={`rl-sock ${relicRc(r)}${orbOn ? (orbOn.ok ? ' orb-ok' : ' orb-no') : ''}`} data-testid="relic-socket" data-odrop="relic" data-relic={r.id}
-          onClick={() => onRelic(r.id)} {...tip([r.name, f.effect || 'nothing on it lands on this unit'])}>
-          <span className="rl-socktop"><RelicArt r={r} className="sm" /><StarRow n={r.star} size="xs" tip={false} /></span>
-          <Slots r={r} e={e} lands={f.lands} spin={spin} small />
-          {f.works && <span className="rl-wait" data-testid="relic-works">⏳ wk {f.works}</span>}
-          {orbOn && !orbOn.ok && <span className="rl-orbwhy sm" data-testid="relic-orb-why">{orbOn.why}</span>}
-        </button>
-        : <div className="rl-sock none" data-testid="relic-socket"><span className="rl-sockhole" aria-hidden="true" /><span className="rl-sockempty">empty</span></div>}
-      {d && <span className={`rl-delta${gain > 0 ? ' up' : ''}`} data-testid="relic-drop-delta">✓ {gain}/{drag!.mods.length}</span>}
+    <div className={`rl-g${holds ? ' holds' : ''}${pop ? ' pop' : ''}`} data-testid="relic-gain" data-rdrop="unit" data-u={u.id}>
+      <PortraitCard m={u} size="xs" level={false} name={false} tip={[u.name]} />
+      <span className="rl-gwho"><b>{u.name}</b><Dots f={f} n={r.mods.length} /></span>
+      <Gain g={g} holds={holds} />
+      {holds ? <span className="rl-gnote">holds it</span> : <button type="button" className="btn small go" data-testid="relic-give" onClick={onGive}>{cur ? 'Swap' : 'Give'}</button>}
+      <span className="rl-gline"><ModSlots mods={r.mods} e={e} lands={f.lands} small row />
+        {cur && !holds && <span className="rl-gnow" {...tip(['Holds now', cur.name])}>now <RelicArt r={cur} className="sm" /><StarRow n={cur.star} size="xs" tip={false} /></span>}</span>
     </div>
+  );
+}
+
+/** D-1103 point 1009: a unit in the company list (no relic picked): its face, name and the relic it holds (its mods lit where they work), or an
+ *  empty socket; a press picks it (the shelf sorts for it). A drop for a dragged relic. */
+function CompanyRow({ s, u, e, picked, pop, works, onPick, children }: { s: GameState; u: Merc; e: number; picked: boolean; pop: boolean; works: number | null; onPick: () => void; children?: ReactNode }) {
+  const r = relicOf(s, u.id), f = r ? relicFor(s, u, r) : null;
+  return (
+    <div className={`rl-c${picked ? ' on' : ''}${pop ? ' pop' : ''}${r ? '' : ' empty'}`} data-testid="relic-unit-slot" data-rdrop="unit" data-u={u.id}>
+      <button type="button" className="rl-cbtn" data-testid="relic-unit" aria-pressed={picked} onClick={onPick} {...tip([u.name, picked ? 'press again for every unit' : 'sort the relics for this unit'])}>
+        <PortraitCard m={u} size="xs" level={false} name={false} tip={[]} /><b className="rl-cname">{u.name}</b>
+      </button>
+      {r && f ? <span className={`rl-csock ${relicRc(r)}`} data-testid="relic-socket" data-relic={r.id} {...tip([r.name, f.effect || 'nothing on it works for this unit'])}>
+        <RelicArt r={r} className="sm" /><StarRow n={r.star} size="xs" tip={false} /><ModSlots mods={r.mods} e={e} lands={f.lands} small row />
+        {works && <span className="rl-wait" data-testid="relic-works">⏳ wk {works}</span>}
+      </span> : <span className="rl-csock none" data-testid="relic-socket"><span className="rl-sockhole" aria-hidden="true" />empty</span>}
+      {children}
+    </div>
+  );
+}
+
+/** D-1103 point 1009: the picked relic's card: its face in full, who holds it, Sell and Take off, every orb that works on it (a press uses it,
+ *  or drag one on), and the hunt. A drop for a dragged orb. */
+function RelicCard({ s, r, e, orbs, orbTargets, spin, hunting, sell, take, send, onOrb, onHunt, onClose }: {
+  s: GameState; r: Relic; e: number; orbs: InvRow[]; orbTargets: (key: string) => UseTarget | undefined; spin: Spin | null; hunting: boolean;
+  sell?: Choice; take?: Choice; send: Send; onOrb: (key: string) => void; onHunt: () => void; onClose: () => void;
+}) {
+  const holder = r.holder ? unitOf(s, r.holder) : undefined, price = (sell?.preview as { gold?: number } | undefined)?.gold;
+  const usable = orbs.filter(o => orbTargets(o.key)?.ok);
+  return (
+    <section className={`rl-card ${relicRc(r)}${glowClass(relicTier(r))}${spin?.relic === r.id ? ' spun' : ''}`} data-testid="relic-card" data-odrop="relic" data-relic={r.id}>
+      <div className="rl-cardtop">
+        <RelicArt r={r} className="rl-tart" />
+        <div className="rl-tinfo"><b className="rl-name">{r.name}</b><StarRow n={r.star} size="md" tip={[starNum(r.star)]} /><Coins value={r.value} /></div>
+        <button type="button" className="rl-x dark" aria-label="Close" onClick={onClose}>✕</button>
+      </div>
+      <Slots r={r} e={e} spin={spin} />
+      {holder && <p className="rl-heldby" data-testid="relic-heldby"><Face m={holder} />{holder.name}</p>}
+      <div className="rl-cardbtns">
+        {usable.map(o => <button key={o.key} type="button" className="rl-orb sm" data-testid="relic-card-orb" onClick={() => onOrb(o.key)} {...tip([starSyms(o.name), starSyms(o.text)])}>
+          <OrbBall row={o} /><StarRow n={o.star ?? 1} size="xs" tip={false} /><b className="rl-orbn">×{o.n}</b></button>)}
+        <button type="button" className={`btn small${hunting ? ' on' : ''}`} data-testid="relic-hunt-open" onClick={onHunt}>🎯 Hunt</button>
+        <span className="rl-sp" />
+        {take && <ChoiceBtn c={take} send={send} kind="small">Take off</ChoiceBtn>}
+        {sell && <ChoiceBtn c={sell} send={send} kind="small">Sell 🪙{price ?? ''}</ChoiceBtn>}
+      </div>
+    </section>
   );
 }
 
@@ -214,14 +263,37 @@ function HuntPanel({ s, r, e, unit, listed, res, onHunt, onClose }: {
   );
 }
 
+/** D-1103 point 1009: the Best fit list: every move (a face, ← the relic, its mods lit, the gain), a 📌 a unit to keep it out; Accept sends them. */
+function BestFit({ s, e, pins, onPin, onAccept, onClose }: { s: GameState; e: number; pins: string[]; onPin: (u: string) => void; onAccept: () => void; onClose: () => void }) {
+  const moves = bestFit(s, pins), pinned = pins.map(id => unitOf(s, id)).filter((u): u is Merc => !!u);
+  return (
+    <Modal open onClose={onClose} title="Best fit" icon="✨" testid="relic-bestfit">
+      <div className="rl-bf">
+        <div className="rl-bfl">{moves.length ? moves.map(m => (
+          <div key={m.unit.id} className="rl-bfm" data-testid="relic-bestfit-move">
+            <PortraitCard m={m.unit} size="xs" level={false} name={false} tip={[m.unit.name]} />
+            <b className="rl-bfn">{m.unit.name}</b>
+            <span className="rl-bfr">← <RelicArt r={m.relic} className="sm" /><StarRow n={m.relic.star} size="xs" tip={false} /><ModSlots mods={m.relic.mods} e={e} lands={m.relic.mods.map(x => modFits(m.unit, x))} small row /></span>
+            <Gain g={m.gain} />
+            <button type="button" className="rl-pin" data-testid="relic-pin" aria-label={`Keep ${m.unit.name} out`} onClick={() => onPin(m.unit.id)} {...tip(['Pin', `keep ${m.unit.name}'s relic as it is`])}>📌</button>
+          </div>
+        )) : <p className="note">Every unit holds its best fit.</p>}</div>
+        {pinned.length > 0 && <p className="rl-bfpins" data-testid="relic-pins">📌 {pinned.map(u => <button key={u.id} type="button" className="rl-fchip" onClick={() => onPin(u.id)}>{u.name} ✕</button>)}</p>}
+        <div className="rl-bfbtns"><button type="button" className="btn go" data-testid="relic-bestfit-go" disabled={!moves.length} onClick={onAccept}>✨ Accept {moves.length}</button><button type="button" className="btn" onClick={onClose}>Close</button></div>
+      </div>
+    </Modal>
+  );
+}
+
 export function Relics({ s, cs, send, act, toast }: ScreenProps) {
   const st = relicMenuState(s), units = relicHolders(s), picked = units.find(u => u.id === s.screen.id) ?? null, e = reliquaryE(s);
   const held = s.roster.relics.filter(r => r.holder).length;
-  const [sort, setSort] = useState<Sort>('best');
+  const [sort, setSort] = useState<Sort>('best'), [show, setShow] = useState<'loose' | 'all'>('loose');
   const [drag, setDrag] = useState<Drag | null>(null), [pop, setPop] = useState<{ unit: string; n: number } | null>(null);
-  const [armed, setArmed] = useState<string | null>(null), [sel, setSel] = useState<string | null>(null);
+  const [armed, setArmed] = useState<string | null>(null), [sel, setSel] = useState<string | null>(null), [hunting, setHunting] = useState(false);
   const [spin, setSpin] = useState<Spin | null>(null), [hunted, setHunted] = useState<Hunted | null>(null);
-  // the text UI's relic pick (rpr: the screen opened on a relic) opens its hunt here
+  const [fitOpen, setFitOpen] = useState(false), [pins, setPins] = useState<string[]>([]);
+  // the text UI's relic pick (rpr: the screen opened on a relic) picks it here
   const relicScreen = s.screen.id && s.roster.relics.some(r => r.id === s.screen.id) ? s.screen.id : null;
   useEffect(() => { if (relicScreen) setSel(relicScreen); }, [relicScreen]);
   const ghost = useRef<HTMLDivElement | null>(null), pos = useRef({ x: 0, y: 0 }), live = useRef(s); live.current = s;
@@ -250,23 +322,27 @@ export function Relics({ s, cs, send, act, toast }: ScreenProps) {
     }
     return out;
   };
-  const back = (): void => { walk(['rpux']); if (picked) walk([`rpu${idn(picked.id)}`]); };
-  /** Give a relic to a unit: its rgv on the picked unit; another unit: pick it, give, and back to where the screen was. */
+  /** A command straight in (giveRelic, bestFit and hunt are taken on any screen; the engine checks them): its errors toasted. */
+  const direct = (cmd: Command): GameEvent[] | null => {
+    const r = act(cmd), bad = r?.events.filter(x => x.t === 'error') ?? [];
+    if (!r || bad.length) { toast(bad.length ? bad : [{ t: 'error', text: 'Not now.' }]); sfx('deny'); return null; }
+    live.current = r.state;
+    return r.events;
+  };
+  /** D-1103 point 1009: give a relic to any unit at once (giveRelic, outside the listed choices). */
   const giveTo = (relic: string, unit: string): void => {
-    const g = live.current, r = g.roster.relics.find(x => x.id === relic);
+    const r = live.current.roster.relics.find(x => x.id === relic);
     if (!r || r.holder === unit) return;
-    let ev: GameEvent[] | null;
-    if (picked?.id === unit) ev = walk([`rgv${idn(relic)}`]);
-    else { ev = walk([...(picked ? ['rpux'] : []), `rpu${idn(unit)}`, `rgv${idn(relic)}`]); back(); }
-    if (ev) { sfx('drop'); toast(ev); setPop({ unit, n: Date.now() }); } else toast([{ t: 'error', text: 'That relic cannot be given now.' }]);
+    const ev = direct({ t: 'giveRelic', relic, unit });
+    if (ev) { sfx('drop'); toast(ev); setPop({ unit, n: Date.now() }); }
   };
   const pick = (u: Merc): void => {
+    setSel(null);
     const c = picked?.id === u.id ? byId(cs, 'rpux') : num(cs, 'rpu', u.id);
     if (c) { send(c); return; }
     walk(['rpux', `rpu${idn(u.id)}`]);
   };
-  /** On the relic's own pick screen (rpr: its orb uses and hunts are listed there), send the listed choice `find` picks, then walk back to
-   *  where the screen was (every unit, or the picked unit). */
+  /** On the relic's own pick screen (rpr: its orb uses are listed there), send the listed choice `find` picks, then walk back. */
   const viaRelic = (relic: string, find: (c: Choice) => boolean): GameEvent[] | null => {
     const there = live.current.screen.id === relic;
     if (!there && !walk([...(live.current.screen.id ? ['rpux'] : []), `rpr${idn(relic)}`])) return null;
@@ -287,22 +363,24 @@ export function Relics({ s, cs, send, act, toast }: ScreenProps) {
     if (!ev) return;
     sfx('buff'); setSpin({ relic, old: old.map(m => ({ ...m })), n: Date.now() });
   };
-  /** The hunt (its listed rh choice): the result revealed, the slots spin. */
+  /** The hunt: the result revealed, the slots spin. */
   const hunt = (relic: string, cmd: Command): void => {
     const old = live.current.roster.relics.find(x => x.id === relic)?.mods ?? [];
-    // the hunt command is taken on any screen (the engine checks it itself), so any skill and lowest star go straight in
-    const r = act(cmd), bad = r?.events.filter(x => x.t === 'error') ?? [];
-    if (!r || bad.length) { toast(bad.length ? bad : [{ t: 'error', text: 'Not now.' }]); sfx('deny'); return; }
-    live.current = r.state;
-    const h = r.events.find((x): x is Hunted => x.t === 'hunted');
+    const ev = direct(cmd);
+    const h = ev?.find((x): x is Hunted => x.t === 'hunted');
     if (!h) return;
     setHunted(h); sfx(h.hit ? 'loot-rare' : 'failure');
     if (h.spent) setSpin({ relic, old: old.map(m => ({ ...m })), n: Date.now() });
   };
-  /** A press on a relic: with an orb armed, use it there; else pick it for the hunt (press again to let go). */
+  /** A press on a relic: with an orb armed, use it there; else pick it (its card and who gains; press again to let go). */
   const pressRelic = (id: string): void => {
     if (armed) { useOrb(armed, id); return; }
+    setHunting(false);
     setSel(x => (x === id ? null : id));
+  };
+  const acceptFit = (): void => {
+    const ev = direct({ t: 'bestFit', skip: pins });
+    if (ev) { sfx('loot-rare'); toast(ev); setFitOpen(false); }
   };
 
   /** A pointer drag (a press moved past 6 px; a release over a drop target drops); a plain press is left to the click. */
@@ -337,76 +415,99 @@ export function Relics({ s, cs, send, act, toast }: ScreenProps) {
 
   const dragRelic = drag?.kind === 'relic' ? s.roster.relics.find(r => r.id === drag.id) ?? null : null;
   const dragOrb = drag?.kind === 'orb' ? orbs.find(o => o.key === drag.key) ?? null : null;
-  const own = picked ? relicOf(s, picked.id) : undefined, ownF = picked && own ? relicFor(s, picked, own) : null;
-  // the shelf: with a unit picked every relic it does not hold (the engine's order: most of its stars landing first), else the stock
+  // the shelf: with a unit picked every relic it does not hold, best for it first (relicsFor); else the loose ones (or all)
   const shelf = useMemo(() => {
-    const rows = picked ? relicsFor(s, picked).map(f => ({ r: f.relic, f })) : s.roster.relics.filter(r => !r.holder).map(r => ({ r, f: null as RelicFor | null }));
+    const rows = picked ? relicsFor(s, picked).map(f => ({ r: f.relic, f })) : s.roster.relics.filter(r => show === 'all' || !r.holder).map(r => ({ r, f: null as RelicFor | null }));
     if (sort === 'star' || (!picked && sort === 'best')) rows.sort((a, b) => b.r.star - a.r.star || b.r.value - a.r.value);
     else if (sort === 'value') rows.sort((a, b) => b.r.value - a.r.value || b.r.star - a.r.star);
     return rows;
-  }, [s, picked, sort]);
+  }, [s, picked, sort, show]);
   const selRelic = sel ? s.roster.relics.find(r => r.id === sel) ?? null : null;
-  // the hunts the engine lists on the pressed relic's pick screen (rpr: its orb uses and hunts), read without going there
   const huntListed = useMemo(() => (selRelic ? (s.screen.id === selRelic.id ? cs : choices({ ...s, screen: { name: 'relics', id: selRelic.id } })).filter(c => c.cmd.t === 'hunt' && c.cmd.relic === selRelic.id) : []), [s, cs, selRelic]);
+  const cardOrbTargets = useMemo(() => {
+    const m = new Map<string, UseTarget>();
+    if (selRelic) for (const o of orbs) { const t = itemTargets(s, o.key).find(x => x.target.relic === selRelic.id); if (t) m.set(o.key, t); }
+    return m;
+  }, [s, orbs, selRelic]);
+  // D-1103 point 1009, Who gains: every unit the picked relic helps, by the gain over what it holds (its holder first)
+  const gains = useMemo(() => {
+    if (!selRelic) return { rows: [] as Merc[], none: 0 };
+    const g = (u: Merc): number => { const cur = relicOf(s, u.id); return relicPower(u, selRelic) - (cur ? relicPower(u, cur) : 0); };
+    const fit = units.filter(u => selRelic.mods.some(m => modFits(u, m)));
+    fit.sort((a, b) => (b.id === selRelic.holder ? 1 : 0) - (a.id === selRelic.holder ? 1 : 0) || g(b) - g(a) || relicPower(b, selRelic) - relicPower(a, selRelic));
+    return { rows: fit, none: units.length - fit.length };
+  }, [s, units, selRelic]);
+  // the company (no relic picked): empty sockets first, then the relics that work least for their holder
+  const company = useMemo(() => {
+    const k = (u: Merc): number => { const r = relicOf(s, u.id); return r ? (r.mods.length ? landCount(relicFor(s, u, r)) / r.mods.length : 0) : -1; };
+    return [...units].sort((a, b) => k(a) - k(b));
+  }, [s, units]);
+  const fits = useMemo(() => bestFit(s, pins).length, [s, pins]);
   const tickets = s.roster.tickets.filter(t => t.kind === 'relic');
+  const loose = s.roster.relics.filter(r => !r.holder).length;
 
   return (
-    <section className={`screen rl-screen${drag ? ' dragging' : ''}${orbKey ? ' orbing' : ''}`} data-testid="relics-screen">
+    <section className={`screen rl-screen rl2${drag ? ' dragging' : ''}${orbKey ? ' orbing' : ''}`} data-testid="relics-screen">
       <ScreenHead title="Relics" icon="🏺" cs={cs} send={send} right={<span className="rl-headchips">
         <Chip icon="🏺" n={`${held}/${units.length}`} text="held" tip={['Relics held', `${held} of ${units.length} units hold one`]} />
         {st.open && <Chip icon="✨" n={`×${e.toFixed(2)}`} text="mods" tip={['The Reliquary\'s Effectiveness', `every held relic's mods ×${e.toFixed(2)}`]} />}
+        {st.open && <button type="button" className="btn small go" data-testid="relic-bestfit-open" disabled={!fits} onClick={() => setFitOpen(true)} {...tip(['Best fit', fits ? `${fits} moves that raise what the relics do` : 'every unit holds its best fit'])}>✨ Best fit{fits ? ` · ${fits}` : ''}</button>}
       </span>} />
       {!st.open && <p className="note" data-testid="relic-menu-state">{st.state}</p>}
-      {st.open && <>
-        <div className="rl-main">
-          <div className="rl-shelfcol">
-            <div className="rl-company" data-testid="relic-units">
-              {units.map(u => {
-                const r = relicOf(s, u.id);
-                return <UnitSocket key={u.id} s={s} u={u} e={e} picked={u.id === picked?.id} drag={dragRelic} orbOn={r ? orbOn(r.id) : null} spin={spin} pop={pop?.unit === u.id} onPick={() => pick(u)} onRelic={pressRelic} />;
+      {st.open && <div className="rl2-main">
+        <section className="rl2-col rl2-shelf" data-testid="relic-shelfcol">
+          <div className="rl2-bar">
+            {picked ? <span className="rl2-for" data-testid="relic-picked"><Face m={picked} /><b>{picked.name}</b><button type="button" className="rl-x dark" aria-label="Every unit" onClick={() => pick(picked)}>✕</button></span>
+              : <span className="rl-sort" role="group" aria-label="Show">
+                <button type="button" className={`rl-fchip${show === 'loose' ? ' on' : ''}`} data-testid="relic-show-loose" onClick={() => setShow('loose')}>Loose {loose}</button>
+                <button type="button" className={`rl-fchip${show === 'all' ? ' on' : ''}`} data-testid="relic-show-all" onClick={() => setShow('all')}>All {s.roster.relics.length}</button>
+              </span>}
+            <span className="rl-sort" role="group" aria-label="Sort">
+              {picked && <button type="button" className={`rl-fchip${sort === 'best' ? ' on' : ''}`} data-testid="relic-sort-best" onClick={() => setSort('best')}>✓ Best</button>}
+              <button type="button" className={`rl-fchip${sort === 'star' || (!picked && sort === 'best') ? ' on' : ''}`} data-testid="relic-sort-star" onClick={() => setSort('star')}>★</button>
+              <button type="button" className={`rl-fchip${sort === 'value' ? ' on' : ''}`} data-testid="relic-sort-value" onClick={() => setSort('value')}>🪙</button>
+            </span>
+          </div>
+          <OrbTray rows={orbs} armed={armed} onArm={k => { setArmed(a => (a === k ? null : k)); sfx('arm'); }} grab={grabOrb} />
+          {armed && <span className="rl-armed" data-testid="relic-armed">{orbs.find(o => o.key === armed) && <OrbBall row={orbs.find(o => o.key === armed)!} />} press a relic <button type="button" className="btn small" onClick={() => setArmed(null)}>✕</button></span>}
+          <div className="rl-shelf rl2-scroll" data-testid={picked ? 'relic-offers' : 'relic-stock'}>
+            {shelf.map(({ r, f }) => {
+              const give = picked ? num(cs, 'rgv', r.id) : undefined;
+              return (
+                <RelicTile key={r.id} s={s} r={r} e={e} f={f} sel={sel === r.id} orbOn={orbOn(r.id)} spin={spin} dragging={drag?.kind === 'relic' && drag.id === r.id}
+                  grab={grabRelic(r.id)} onPress={() => pressRelic(r.id)}>
+                  {give && <ChoiceBtn c={give} send={send} kind="small go" why="Not listed now">{relicOf(s, picked!.id) ? 'Swap in' : 'Give'}</ChoiceBtn>}
+                </RelicTile>
+              );
+            })}
+            {!picked && tickets.map(t => <UnknownTile key={t.id} t={t} c={num(cs, 'rid', t.id)} send={send} />)}
+            {!shelf.length && !(!picked && tickets.length) && <p className="note">{picked ? 'No other relic yet.' : 'Every relic is held.'}</p>}
+          </div>
+        </section>
+        <section className="rl2-col rl2-side" data-testid="relic-side">
+          {selRelic ? <>
+            <RelicCard s={s} r={selRelic} e={e} orbs={orbs} orbTargets={k => cardOrbTargets.get(k)} spin={spin} hunting={hunting}
+              sell={num(cs, 'rsl', selRelic.id)} take={selRelic.holder ? num(cs, 'rtk', selRelic.id) : undefined} send={send}
+              onOrb={k => useOrb(k, selRelic.id)} onHunt={() => setHunting(h => !h)} onClose={() => { setSel(null); setHunting(false); }} />
+            {hunting ? <HuntPanel key={selRelic.id} s={s} r={selRelic} e={e} unit={picked} listed={huntListed} res={hunted} onHunt={c => hunt(selRelic.id, c.cmd)} onClose={() => setHunting(false)} /> : <>
+            <h4 className="rl2-h" data-testid="relic-gains-head">Who gains <span className="rl2-n">{gains.rows.length}</span>{gains.none > 0 && <span className="rl2-none" data-testid="relic-gains-none">· {gains.none} nothing</span>}</h4>
+            <div className="rl2-scroll" data-testid="relic-gains">
+              {gains.rows.map(u => <GainRow key={u.id} s={s} u={u} r={selRelic} e={e} pop={pop?.unit === u.id} onGive={() => giveTo(selRelic.id, u.id)} />)}
+              {!gains.rows.length && <p className="note">Nothing on it works for anyone now.</p>}
+            </div></>}
+          </> : <>
+            <h4 className="rl2-h">Company <span className="rl2-n">{held}/{units.length}</span><span className="rl2-none">· press a relic: who gains</span></h4>
+            <div className="rl2-scroll rl2-company" data-testid="relic-units">
+              {company.map(u => {
+                const r = relicOf(s, u.id), f = r ? relicFor(s, u, r) : null;
+                return <CompanyRow key={u.id} s={s} u={u} e={e} picked={u.id === picked?.id} pop={pop?.unit === u.id} works={f?.works ?? null} onPick={() => pick(u)} />;
               })}
               {!thrallRelicsOpen(s) && s.roster.thralls.length > 0 && <p className="note rl-thrallnote">⛓ Thralls hold relics from the Reliquary&apos;s tier 2.</p>}
             </div>
-
-            {picked ? <div className="rl-picked" data-testid="relic-picked">
-              <Face m={picked} />
-              <span className="rl-pickedtx"><b>{picked.name}</b> {own ? <>· now <RelicArt r={own} className="sm" /> ✓{landCount(ownF)}</> : '· no relic'} · given now: ⏳ wk {s.week + 1}</span>
-              <span className="rl-pickedbtns">
-                {own && <ChoiceBtn c={num(cs, 'rtk', own.id)} send={send} kind="small" why="Not listed now">Take off</ChoiceBtn>}
-                <ChoiceBtn c={byId(cs, 'rpux')} send={send} kind="small">Every unit</ChoiceBtn>
-              </span>
-            </div> : relicScreen ? <div className="rl-picked" data-testid="relic-picked-relic"><span className="rl-pickedtx">🎯 Orbs and the hunt for one relic</span><span className="rl-pickedbtns"><ChoiceBtn c={byId(cs, 'rpux')} send={send} kind="small">Every unit</ChoiceBtn></span></div> : <p className="note rl-hint">Drag a relic onto a socket to give it · press a unit to sort for it · press a relic to hunt.</p>}
-            <div className="rl-bar">
-              <span className="rl-sort" role="group" aria-label="Sort">
-                {picked && <button type="button" className={`rl-fchip${sort === 'best' ? ' on' : ''}`} data-testid="relic-sort-best" onClick={() => setSort('best')}>✓ Best for {picked.name.split(' ')[0]}</button>}
-                <button type="button" className={`rl-fchip${sort === 'star' || (!picked && sort === 'best') ? ' on' : ''}`} data-testid="relic-sort-star" onClick={() => setSort('star')}>★</button>
-                <button type="button" className={`rl-fchip${sort === 'value' ? ' on' : ''}`} data-testid="relic-sort-value" onClick={() => setSort('value')}>🪙</button>
-              </span>
-              {armed && <span className="rl-armed" data-testid="relic-armed">{orbs.find(o => o.key === armed) && <OrbBall row={orbs.find(o => o.key === armed)!} />} press a relic <button type="button" className="btn small" onClick={() => setArmed(null)}>✕</button></span>}
-            </div>
-            <div className="rl-shelf" data-testid={picked ? 'relic-offers' : 'relic-stock'}>
-              {shelf.map(({ r, f }) => {
-                const sell = num(cs, 'rsl', r.id), give = picked ? num(cs, 'rgv', r.id) : undefined;
-                const price = (sell?.preview as { gold?: number } | undefined)?.gold;
-                return (
-                  <RelicTile key={r.id} s={s} r={r} e={e} f={f} sel={sel === r.id} orbOn={orbOn(r.id)} spin={spin} dragging={drag?.kind === 'relic' && drag.id === r.id}
-                    grab={grabRelic(r.id)} onPress={() => pressRelic(r.id)}>
-                    {give && <ChoiceBtn c={give} send={send} kind="small go" why="Not listed now">{own ? 'Swap in' : 'Give'}</ChoiceBtn>}
-                    {!picked && <ChoiceBtn c={sell} send={send} kind="small" why="Not listed now">Sell 🪙{price ?? ''}</ChoiceBtn>}
-                  </RelicTile>
-                );
-              })}
-              {!picked && tickets.map(t => <UnknownTile key={t.id} t={t} c={num(cs, 'rid', t.id)} send={send} />)}{/* the relic Unknowns close the shelf */}
-              {!shelf.length && !(!picked && tickets.length) && <p className="note">{picked ? 'No other relic: quests and the ladder bring relic Unknowns.' : 'Every relic is held.'}</p>}
-            </div>
-          </div>
-          <aside className="rl-side">
-            <OrbTray rows={orbs} armed={armed} onArm={k => { setArmed(a => (a === k ? null : k)); sfx('arm'); }} grab={grabOrb} />
-            {selRelic ? <HuntPanel key={selRelic.id} s={s} r={selRelic} e={e} unit={picked} listed={huntListed} res={hunted} onHunt={c => hunt(selRelic.id, c.cmd)} onClose={() => setSel(null)} />
-              : <section className="rl-panel rl-hunt idle" data-testid="relic-hunt-idle"><h4 className="rl-ph"><span aria-hidden="true">🎯</span> Hunt</h4><p className="note">Press a relic to hunt a skill mod on it with reroll orbs.</p></section>}
-          </aside>
-        </div>
-      </>}
+          </>}
+        </section>
+      </div>}
+      {fitOpen && <BestFit s={s} e={e} pins={pins} onPin={u => setPins(p => (p.includes(u) ? p.filter(x => x !== u) : [...p, u]))} onAccept={acceptFit} onClose={() => setFitOpen(false)} />}
       {dragRelic && <div className="dragghost rl-ghost" ref={ghost} style={{ transform: `translate(${pos.current.x}px, ${pos.current.y}px)` }} aria-hidden><RelicArt r={dragRelic} className="lg" /></div>}
       {dragOrb && <div className="dragghost rl-ghost orb" ref={ghost} style={{ transform: `translate(${pos.current.x}px, ${pos.current.y}px)` }} aria-hidden><OrbBall row={dragOrb} big /></div>}
     </section>

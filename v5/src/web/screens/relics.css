@@ -182,3 +182,76 @@
 .ur-line { flex-basis: 100%; }
 .bs-wrelics { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; margin-top: 6px; }
 .bs-wrelic { display: inline-flex; gap: 4px; align-items: center; }
+
+/* D-1103 point 1009 (the designer: "the relic menu is not very good pls improve it. in particular once you have 30+ mercs"): one screen,
+   no page scroll. Left, the shelf (its filters, the orbs, the relic tiles, scrolling inside); right, the company list or, a relic picked,
+   its card (orbs, hunt, sell) and Who gains: every unit it helps, ranked by the gain over what it holds. Best fit in the head. */
+.rl2-main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 12px; height: calc(100vh - var(--res-top, 64px) - 96px); min-height: 460px; margin-top: 6px; }
+.rl2-col { display: flex; flex-direction: column; gap: 8px; min-height: 0; }
+.rl2-scroll { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 2px 4px 8px 2px; }
+.rl2 .rl-shelf { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); align-content: start; }
+.rl2-bar { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; justify-content: space-between; }
+.rl2-for { display: inline-flex; align-items: center; gap: 6px; font-size: 15px; --face-size: 28px; }
+.rl-x.dark { border-color: var(--hair); color: var(--ink); }
+.rl2-h { display: flex; align-items: baseline; gap: 6px; margin: 2px 0 0; font: 700 17px/1.2 var(--display); flex: none; }
+.rl2-n { font: 800 15px/1 var(--body); }
+.rl2-none { font: 600 14px/1 var(--body); color: var(--muted); }
+.rl2 .rl-orbs { flex: none; gap: 4px; }
+.rl2.dragging [data-rdrop]:hover { outline: 3px solid var(--rl-fit); outline-offset: 1px; }
+/* Who gains */
+.rl-g { display: grid; grid-template-columns: auto minmax(110px, 160px) minmax(0, 1fr) auto auto; gap: 4px 10px; align-items: center; margin-bottom: 4px; padding: 4px 8px;
+  border-radius: var(--r); border: 1.5px solid var(--hair); background: var(--panel); }
+.rl-g.holds { border-color: var(--ink); background: var(--card); }
+.rl-g.pop, .rl-c.pop { animation: rl-pop .8s ease-out; }
+.rl-gwho { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.rl-gwho b { font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rl-gline { grid-column: 3; grid-row: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+.rl-gnow { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; color: var(--muted); }
+.rl-gnote { font-size: 13px; color: var(--muted); }
+.rl-gain { min-width: 44px; padding: 3px 9px; border-radius: var(--r-pill); text-align: center; font: 800 16px/1.1 var(--body); background: var(--sunk); color: var(--ink); border: 1.5px solid var(--hair); }
+.rl-gain.up { background: var(--rl-fit, var(--ok)); border-color: var(--rl-fit, var(--ok)); color: #fff; } /* the Best fit popup sits outside .rl-screen */
+.rl-gain.dn { background: var(--rl-no, var(--bad)); border-color: var(--rl-no, var(--bad)); color: #fff; }
+.rl-gain.holds { background: var(--ink); border-color: var(--ink); color: var(--panel); }
+.rl-dots { font-size: 13px; letter-spacing: 2px; color: var(--rl-fit, var(--ok)); }
+.rl-dots i { font-style: normal; color: var(--hair); }
+/* the company list */
+.rl2-company { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 6px; align-content: start; }
+.rl-c { position: relative; display: flex; align-items: center; gap: 8px; padding: 4px 8px 4px 4px; border-radius: var(--r); border: 1.5px solid var(--hair); background: var(--panel); }
+.rl-c.on { border-color: var(--ink); box-shadow: 0 0 0 3px var(--focus); }
+.rl-c.empty { background: color-mix(in srgb, var(--brass-soft) 60%, var(--panel)); }
+.rl-cbtn { flex: 0 0 150px; min-width: 0; display: flex; align-items: center; gap: 6px; padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+.rl-cname { font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rl-csock { --rc: var(--rar-grey); position: relative; flex: 1; min-width: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px; padding: 3px 6px;
+  border-radius: var(--r-sm); border: 2px solid var(--rc); background: color-mix(in srgb, var(--rc) 9%, var(--sunk)); }
+.rl-csock.none { --rc: var(--hair); border-style: dashed; color: var(--muted); font-size: 13px; }
+.rl-c .rl-wait { top: -9px; bottom: auto; left: auto; right: 6px; transform: none; font-size: 12px; }
+/* the picked relic's card */
+.rl-card { --rc: var(--rar-grey); flex: none; display: grid; gap: 6px; padding: 8px 10px; border-radius: var(--r-lg); border: 3px solid var(--rc);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--rc) 14%, var(--panel)), var(--panel) 60%); color: var(--ink); }
+.rl-card.rg-warm { box-shadow: 0 0 12px 1px color-mix(in srgb, var(--rc) 40%, transparent); }
+.rl-card.rg-hot { box-shadow: 0 0 18px 3px color-mix(in srgb, var(--rc) 60%, transparent); }
+.rl-card.rc-inverse { --rc: var(--ink); }
+.rl-card.spun { animation: rl-shake .45s ease-out; }
+.rl-cardtop { display: flex; align-items: center; gap: 10px; }
+.rl-cardbtns { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.rl-sp { flex: 1; }
+.rl-orb.sm { min-width: 54px; padding: 4px; }
+.rl-orb.sm .rl-ball { width: 30px; height: 30px; }
+.rl2-side .rl-hunt { flex: none; }
+/* Best fit */
+.rl-bf { display: grid; gap: 4px; min-width: min(640px, 86vw); }
+.rl-bfl { max-height: calc(100vh - 280px); overflow-y: auto; overscroll-behavior: contain; }
+.rl-bfm { display: grid; grid-template-columns: auto auto minmax(0, 1fr) auto auto; gap: 8px; align-items: center; padding: 4px 6px; border-bottom: 1px solid var(--hair); }
+.rl-bfn { white-space: nowrap; }
+.rl-bfr { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.rl-pin { width: 34px; height: 34px; border-radius: var(--r-pill); border: 1.5px solid var(--hair); background: var(--panel); cursor: pointer; }
+.rl-bfpins { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 6px 0 0; }
+.rl-bfbtns { display: flex; justify-content: flex-end; gap: 8px; margin-top: 8px; }
+@media (max-width: 1200px) {
+  .rl-g { grid-template-columns: auto minmax(0, 1fr) auto auto; }
+  .rl-gline { grid-column: 2 / -1; grid-row: 2; }
+}
+@media (max-width: 900px) {
+  .rl2-main { grid-template-columns: 1fr; height: auto; }
+  .rl2-scroll { max-height: 60vh; }
+}
