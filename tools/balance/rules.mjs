@@ -117,7 +117,10 @@ export function checkRules(D, C, ops) {
   // 540: optional extras) are not among the options the thresholds read (Quarters' items are its fixed goods, one a tier)
   { const ask = Math.ceil((mo.forLevel[T.TIER_START[1]] - 1e-9) / (T.POINTS_PER_WP * mo.inc[0])), opts = mo.options[0].goods;
     if (ask !== 5 || opts !== Object.keys(C.needs).length) bad('R36', `T1: the Lv ${T.TIER_START[1]} threshold asks ${ask} T1 goods of ${opts}, the designer's 5 of 7`, 'WALK_ORDER');
-    const q = C.needs.Quarters ?? []; if ([1, 2, 3, 4].some(t => q.filter(i => i.tier === t).length !== 1)) bad('R36', `Quarters has ${q.length} items, not one fixed good a tier (its picks would enter the options)`, 'the content (ledger needs.Quarters)'); }
+    // D-1103 point 982 (the designer: "isnt it a need building now?"): Quarters' fixed goods are one at T1 and two at T2-T4 (candles, books
+    // and mail beside the furniture), need items like every need's; a merc's own pick is never one of them, so the picks stay outside
+    const q = C.needs.Quarters ?? [], pool = new Set(Object.values(C.quarters?.pools ?? {}).flat());
+    if ([1, 2, 3, 4].some(t => q.filter(i => i.tier === t).length !== (t === 1 ? 1 : 2)) || q.some(i => i.goods.some(g => pool.has(g)))) bad('R36', `Quarters has ${q.length} items, not its fixed goods (1 at T1, 2 a tier after, none from the picks' pools)`, 'the content (ledger needs.Quarters)'); }
   // R37 (also derive.mjs): the thrall's U has the squad's goods in
   for (const r of D.rows) if (!near(th.U[r.L - 1], r.goodsMerc + r.staffMerc)) bad('R37', `Lv ${r.L}: a thrall's U is not the merc's Morale goods and service`, 'derive.mjs thralls');
   if (T.THRALL_UPKEEP_SHARE !== 0.75 || T.THRALLS_PER_MASTER !== 4) bad('R37', 'the peg is not 3/4 and 1 : 4', 'THRALL_UPKEEP_SHARE');

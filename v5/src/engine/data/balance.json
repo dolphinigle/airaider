@@ -1899,7 +1899,7 @@
      ],
      "inputs": {
       "poison": 0.3518,
-      "books": 0.616,
+      "books": 0.4261,
       "opium": 0.2155
      },
      "work": 2.2524
@@ -1951,8 +1951,8 @@
    ]
   },
   "books": {
-   "value": 1.843,
-   "size": 0.9141956492248061,
+   "value": 2.664,
+   "size": 1.3215627906976743,
    "sources": [
     {
      "building": "Scriptorium",
@@ -1962,11 +1962,11 @@
       "leather"
      ],
      "inputs": {
-      "parchment": 0.7534,
-      "ink": 0.2881,
-      "leather": 0.7534
+      "parchment": 1,
+      "ink": 0.4165,
+      "leather": 1
      },
-     "work": 0.9142
+     "work": 1.3891
     }
    ]
   },

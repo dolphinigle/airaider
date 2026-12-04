@@ -2589,6 +2589,13 @@
     ]
    },
    {
+    "tier": 2,
+    "label": "Candlelit rooms",
+    "goods": [
+     "candles"
+    ]
+   },
+   {
     "tier": 3,
     "label": "Cushions",
     "goods": [
@@ -2596,10 +2603,24 @@
     ]
    },
    {
+    "tier": 3,
+    "label": "Bookshelves",
+    "goods": [
+     "books"
+    ]
+   },
+   {
     "tier": 4,
     "label": "Luxury furniture",
     "goods": [
      "luxury furniture"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Armour stands",
+    "goods": [
+     "mail"
     ]
    }
   ]
@@ -2911,7 +2932,6 @@
   "pools": {
    "2": [
     "rugs",
-    "candles",
     "wool",
     "linen",
     "pottery",
@@ -2959,7 +2979,6 @@
     "gems",
     "fine clothes",
     "fine boots",
-    "mail",
     "fragrance",
     "lotions",
     "liqueur",
@@ -2969,7 +2988,6 @@
     "beasts",
     "steel tools",
     "medicines",
-    "books",
     "magic scrolls"
    ]
   }
@@ -3400,24 +3418,6 @@
    "tier": 4,
    "label": "Lapis Blue",
    "good": "gems"
-  },
-  {
-   "building": "Dormitory",
-   "tier": 2,
-   "label": "Candlelit Rooms",
-   "good": "candles"
-  },
-  {
-   "building": "Dormitory",
-   "tier": 3,
-   "label": "Bookshelves",
-   "good": "books"
-  },
-  {
-   "building": "Dormitory",
-   "tier": 4,
-   "label": "Armour Stands",
-   "good": "mail"
   },
   {
    "building": "Torture Chamber",
@@ -6097,7 +6097,7 @@
     },
     {
      "kind": "toggle",
-     "name": "Candlelit Rooms",
+     "name": "Candlelit rooms",
      "tier": 2,
      "consumes": [
       "candles"
@@ -6139,7 +6139,7 @@
     },
     {
      "kind": "toggle",
-     "name": "Armour Stands",
+     "name": "Armour stands",
      "tier": 4,
      "consumes": [
       "mail"

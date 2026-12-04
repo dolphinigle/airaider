@@ -142,9 +142,10 @@ describe('D-1026: the War Room and the Contracts Office get a toggle a tier; oth
     expect(outs('War Room')).toEqual([['Maps', 2, ['parchment']], ['War Table', 3, ['figurines']], ['Field Surgeons', 4, ['medicines']]]);
     expect(outs('Contracts Office')).toEqual([['Ink and Seals', 2, ['ink']], ['Wine', 3, ['wine']], ['Tea', 4, ['tea']]]);
   });
-  it('Morale and Captive buildings (the Torture Chamber, the Captive Market and the Dormitory aside), the Arsenal, the Forge and the Warehouse have no output toggle; every production building has some, from tier 2', () => {
-    // D-1103 point 982 (balance.md R12): the Dormitory's toggles a tier, Candlelit Rooms, Bookshelves, Armour Stands
-    expect(outs('Dormitory')).toEqual([['Candlelit Rooms', 2, ['candles']], ['Bookshelves', 3, ['books']], ['Armour Stands', 4, ['mail']]]);
+  it('Morale and Captive buildings (the Torture Chamber and the Captive Market aside), the Arsenal, the Forge and the Warehouse have no output toggle; every production building has some, from tier 2', () => {
+    // D-1103 point 982 (the designer: "isnt it a need building now?"): the Dormitory's candles, books and mail are Quarters need items, no output toggle
+    expect(outs('Dormitory')).toEqual([]);
+    expect(treeOf('Dormitory').filter(n => n.kind === 'toggle' && n.item).map(n => [n.label, n.tier])).toEqual(expect.arrayContaining([['Candlelit rooms', 2], ['Bookshelves', 3], ['Armour stands', 4]]));
     for (const [name, def] of Object.entries(BUILDINGS)) {
       if (name === 'Dormitory') continue; // checked above (point 982)
       if (name === 'Torture Chamber' || name === 'Captive Market' || name === "Broker's Hall") { expect(outs(name).map(x => x[1]), name).toEqual([2, 3, 4]); continue; } // D-1094 point 35: the Hall's oil, spirits, fragrance // D-1064: Rawhide Whips, Chains, Binding Rites; D-1068: as the Inn's, Rope Lines, Cage Wagons, Binding Sigils (dark essence, the designer)
