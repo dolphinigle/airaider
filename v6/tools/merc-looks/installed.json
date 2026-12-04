@@ -672,6 +672,13 @@
     "cm": 198,
     "source": "E-0354:dragonkin-man/nature"
   },
+  "dragonkin-man/nature-2": {
+    "base": "img/units/shared/dragonkin-man/nature-2",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 190.0,
+    "source": "E-0450:dragonkin-man/nature-2"
+  },
   "dragonkin-man/negotiation-1": {
     "base": "img/units/dragonkin-man/negotiation",
     "canvas": "stock",
@@ -1452,6 +1459,13 @@
     "canvas": "stock",
     "cm": 160,
     "source": "E-0354:easterner-woman/nature"
+  },
+  "easterner-woman/nature-3": {
+    "base": "img/units/shared/easterner-woman/nature-3",
+    "canvas": "v3",
+    "cm": 164,
+    "drawnCm": 164.0,
+    "source": "E-0450:easterner-woman/nature-3"
   },
   "easterner-woman/negotiation-1": {
     "base": "img/units/easterner-woman/negotiation",
@@ -3212,6 +3226,13 @@
     "drawnCm": 183.0,
     "source": "E-0450:southerner-man/lore-2"
   },
+  "southerner-man/lore-5": {
+    "base": "img/units/shared/southerner-man/lore-5",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 182.0,
+    "source": "E-0450:southerner-man/lore-5"
+  },
   "southerner-man/magic-1": {
     "base": "img/units/southerner-man/fire-magic",
     "canvas": "stock",
@@ -3964,6 +3985,13 @@
     "cm": 172,
     "source": "E-0354:westerner-woman/athletics"
   },
+  "westerner-woman/athletics-4": {
+    "base": "img/units/shared/westerner-woman/athletics-4",
+    "canvas": "v3",
+    "cm": 164,
+    "drawnCm": 164.0,
+    "source": "E-0450:westerner-woman/athletics-4"
+  },
   "westerner-woman/cooking-1": {
     "base": "img/units/westerner-woman/cooking",
     "canvas": "stock",
@@ -4209,6 +4237,13 @@
     "canvas": "stock",
     "cm": 182,
     "source": "E-0354:wolfkin-man/animal-handling"
+  },
+  "wolfkin-man/animal-handling-2": {
+    "base": "img/units/shared/wolfkin-man/animal-handling-2",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 190.0,
+    "source": "E-0450:wolfkin-man/animal-handling-2"
   },
   "wolfkin-man/artistry-1": {
     "base": "img/units/wolfkin-man/artistry",

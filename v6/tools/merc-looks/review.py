@@ -18,6 +18,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'tools'))
 from art_vision import MODEL, read_luna
 
 
+REVIEW_FIELDS = ('identity', 'silhouette', 'ink', 'clean', 'idle', 'walk', 'work', 'rest', 'attack', 'faces', 'kit', 'outfit', 'body_scale', 'grounded')
+
+
 def portraits(directory):
     roles = ['splash', 'face', 'face-happy', 'face-serious', 'face-shocked']
     board = Image.new('RGB', (4 * 160, 4 * 150), '#666666')
@@ -92,7 +95,6 @@ def main():
     if not cuts_ok and not scale_cases and not args.diagnostic:
         parser.error('Run the native cutter and fix any issues before visual review.')
     spec = json.loads((d / 'spec.json').read_text())
-    fields = ('identity', 'silhouette', 'ink', 'clean', 'idle', 'walk', 'work', 'rest', 'attack', 'faces', 'kit', 'outfit', 'body_scale', 'grounded')
     main_kit = re.split(r' (?:and|with) ', spec['gear'].split('. Finish the carried tools', 1)[0], maxsplit=1)[0]
     prompt = f"""Review {spec['name']}, an adult {spec['race']} {spec['gender']}.
 Expected body: {spec['body']}. Outfit: {spec['clothes']}. Main kit: {main_kit}.
@@ -130,7 +132,7 @@ hips/groin stay safely covered in every frame)."""
     answer = (d / audit['prior_evidence'] if audit else d) / ('recheck-answer.txt' if audit else 'review-answer.txt')
     answer.write_text(result + '\n')
     review = json.loads(result.strip().removeprefix('```json').removesuffix('```').strip())
-    visual_ok = all(review.get(field) is True for field in fields)
+    visual_ok = all(review.get(field) is True for field in REVIEW_FIELDS)
     scale = decision(review, scale_cases, cut.STAND_BAND) if scale_cases else None
     ok = visual_ok and not near_duplicates and (cuts_ok or bool(scale and scale['accepted'])) and not args.diagnostic
     if hashes != hashes_in(d):
