@@ -660,6 +660,13 @@
     "cm": 185,
     "source": "E-0354:dragonkin-man/artistry"
   },
+  "dragonkin-man/artistry-2": {
+    "base": "img/units/shared/dragonkin-man/artistry-2",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 174.2441643299396,
+    "source": "E-0450:dragonkin-man/artistry-2"
+  },
   "dragonkin-man/athletics-1": {
     "base": "img/units/dragonkin-man/athletics",
     "canvas": "stock",
@@ -722,6 +729,13 @@
     "cm": 184,
     "drawnCm": 177.73556143910852,
     "source": "E-0450:dragonkin-man/lore-3"
+  },
+  "dragonkin-man/lore-5": {
+    "base": "img/units/shared/dragonkin-man/lore-5",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 165.1001012784435,
+    "source": "E-0450:dragonkin-man/lore-5"
   },
   "dragonkin-man/magic-1": {
     "base": "img/units/dragonkin-man/fire-magic",
@@ -970,6 +984,13 @@
     "canvas": "stock",
     "cm": 175,
     "source": "E-0354:dragonkin-woman/crafting"
+  },
+  "dragonkin-woman/crafting-5": {
+    "base": "img/units/shared/dragonkin-woman/crafting-5",
+    "canvas": "v3",
+    "cm": 173,
+    "drawnCm": 173.0,
+    "source": "E-0450:dragonkin-woman/crafting-5"
   },
   "dragonkin-woman/doctor-1": {
     "base": "img/units/dragonkin-woman/doctor",
@@ -1903,6 +1924,13 @@
     "cm": 186,
     "source": "E-0354:elf-man/leadership"
   },
+  "elf-man/leadership-2": {
+    "base": "img/units/shared/elf-man/leadership-2",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 185.0,
+    "source": "E-0450:elf-man/leadership-2"
+  },
   "elf-man/lore-1": {
     "base": "img/units/elf-man/lore",
     "canvas": "stock",
@@ -2306,6 +2334,13 @@
     "cm": 167,
     "source": "E-0354:elf-woman/mining"
   },
+  "elf-woman/mining-4": {
+    "base": "img/units/shared/elf-woman/mining-4",
+    "canvas": "v3",
+    "cm": 173,
+    "drawnCm": 173.0,
+    "source": "E-0450:elf-woman/mining-4"
+  },
   "elf-woman/nature-1": {
     "base": "img/units/elf-woman/nature",
     "canvas": "stock",
@@ -2458,6 +2493,13 @@
     "cm": 183,
     "source": "E-0354:northerner-man/cooking"
   },
+  "northerner-man/cooking-5": {
+    "base": "img/units/shared/northerner-man/cooking-5",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 173.61074804449967,
+    "source": "E-0450:northerner-man/cooking-5"
+  },
   "northerner-man/crafting-1": {
     "base": "img/units/northerner-man/crafting",
     "canvas": "stock",
@@ -2596,6 +2638,13 @@
     "canvas": "stock",
     "cm": 182,
     "source": "E-0354:northerner-man/negotiation"
+  },
+  "northerner-man/negotiation-2": {
+    "base": "img/units/shared/northerner-man/negotiation-2",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 177.5900783991839,
+    "source": "E-0450:northerner-man/negotiation-2"
   },
   "northerner-man/ranged-1": {
     "base": "img/units/northerner-man/bow",
@@ -2952,6 +3001,13 @@
     "canvas": "stock",
     "cm": 172,
     "source": "E-0354:northerner-woman/smithing"
+  },
+  "northerner-woman/smithing-5": {
+    "base": "img/units/shared/northerner-woman/smithing-5",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 169.0,
+    "source": "E-0450:northerner-woman/smithing-5"
   },
   "northerner-woman/spirit-1": {
     "base": "img/units/northerner-woman/fae",
@@ -4586,6 +4642,13 @@
     "drawnCm": 168.0,
     "source": "E-0450:westerner-woman/cooking-4"
   },
+  "westerner-woman/cooking-5": {
+    "base": "img/units/shared/westerner-woman/cooking-5",
+    "canvas": "v3",
+    "cm": 164,
+    "drawnCm": 164.0,
+    "source": "E-0450:westerner-woman/cooking-5"
+  },
   "westerner-woman/crafting-1": {
     "base": "img/units/westerner-woman/crafting",
     "canvas": "stock",
@@ -4893,6 +4956,13 @@
     "canvas": "stock",
     "cm": 187,
     "source": "E-0354:wolfkin-man/athletics"
+  },
+  "wolfkin-man/athletics-3": {
+    "base": "img/units/shared/wolfkin-man/athletics-3",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 184.05766057284293,
+    "source": "E-0450:wolfkin-man/athletics-3"
   },
   "wolfkin-man/cooking-1": {
     "base": "img/units/wolfkin-man/cooking",
