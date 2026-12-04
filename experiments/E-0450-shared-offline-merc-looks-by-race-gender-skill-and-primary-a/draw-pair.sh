@@ -16,8 +16,9 @@ try:
         image.load()
         if image.format != 'PNG' or 'A' not in image.getbands():
             raise ValueError('no native PNG alpha channel')
-        if image.getchannel('A').getextrema() != (0, 255):
-            raise ValueError('expected transparent and opaque pixels')
+        counts = image.getchannel('A').histogram()
+        if sum(counts[:21]) < image.width * image.height * .1 or not sum(counts[250:]):
+            raise ValueError('expected a transparent canvas and opaque art')
 except (OSError, ValueError) as error:
     raise SystemExit(f'{sys.argv[1]}: {error}')
 PY

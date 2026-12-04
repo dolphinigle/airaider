@@ -1494,6 +1494,13 @@
     "cm": 166,
     "source": "E-0354:easterner-woman/smithing"
   },
+  "easterner-woman/smithing-2": {
+    "base": "img/units/shared/easterner-woman/smithing-2",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 168.0,
+    "source": "E-0450:easterner-woman/smithing-2"
+  },
   "easterner-woman/spirit-1": {
     "base": "img/units/easterner-woman/fae",
     "canvas": "stock",
@@ -3515,6 +3522,13 @@
     "canvas": "stock",
     "cm": 170,
     "source": "E-0354:southerner-woman/negotiation"
+  },
+  "southerner-woman/negotiation-2": {
+    "base": "img/units/shared/southerner-woman/negotiation-2",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 168.0,
+    "source": "E-0450:southerner-woman/negotiation-2"
   },
   "southerner-woman/ranged-1": {
     "base": "img/units/southerner-woman/bow",
