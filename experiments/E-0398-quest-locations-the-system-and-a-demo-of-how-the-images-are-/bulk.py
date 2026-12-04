@@ -77,7 +77,10 @@ def cut(t):
                     a2 = arr.copy(); a2[..., 3] = np.where(m, a2[..., 3], 0)
                     fn = f'curio-{slug(name)}-{st}.png'
                     o = k * (W // 2)
-                    Image.fromarray(a2, 'RGBA').crop((x0 + o, y0, x1 + o, y1)).save(os.path.join(C, fn))  # PIL pads outside the sheet
+                    destination = os.path.join(C, fn)
+                    if os.path.islink(destination):
+                        raise ValueError(f'Restore the E-0451 curio archive before recutting {destination}')
+                    Image.fromarray(a2, 'RGBA').crop((x0 + o, y0, x1 + o, y1)).save(destination)  # PIL pads outside the sheet
                     touch = bool(b) and (b[0] < 3 or b[1] < 3 or b[2] > W - 4 or b[3] > H - 4)  # only the sheet's outer edge cuts a prop now
                     out[st] = {'file': fn, 'empty': b is None, 'touches_edge': touch}
                 report['curios'][name] = out

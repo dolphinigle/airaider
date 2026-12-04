@@ -17,10 +17,12 @@ try {
   await page.goto(new URL('/room-probe.html', origin).href, { waitUntil: 'domcontentloaded', timeout: 60000 });
   const dir = process.argv[3] ?? 'ruins/bandits';
   const slug = process.argv[4] ?? 'rooftop-lookout';
-  const result = await page.evaluate(async ({ dir, slug }) => {
-    const { roomSrc } = await import('/src/web/stage/assets.ts');
+  const state = process.argv[5];
+  const result = await page.evaluate(async ({ dir, slug, state }) => {
+    const { curioSrc, roomSrc } = await import('/src/web/stage/assets.ts');
     const { loadImage } = await import('/src/web/stage/room.ts');
-    const oldPath = roomSrc({ dir }, slug).replace(/\.webp$/, '.png');
+    const originalUrl = state ? curioSrc({ dir }, slug, state) : roomSrc({ dir }, slug);
+    const oldPath = originalUrl.replace(/\.webp$/, '.png');
     const types = [];
     const render = async (path, background) => {
       const response = await fetch(path);
@@ -62,7 +64,7 @@ try {
     const black = diff(await render(modernPath, '#000000'), await render(originalPath, '#000000'));
     const white = diff(await render(modernPath, '#ffffff'), await render(originalPath, '#ffffff'));
     return { alias: diff(legacy, modern), png: diff(modern, original), black, white, types };
-  }, { dir, slug });
+  }, { dir, slug, state });
   console.log(JSON.stringify(result));
   assert.equal(result.alias.max, 0);
   assert.equal(result.png.alpha, 0);

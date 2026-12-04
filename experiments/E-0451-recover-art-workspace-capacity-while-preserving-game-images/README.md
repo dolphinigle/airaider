@@ -43,3 +43,19 @@ The local manifests, measured cut sizes, scratch Chromium output and `df` snapsh
 At handover, 145 logged room derivatives had been converted and their installed paths, recorded sizes and source files checked. They released 92,450,816 bytes for a combined 1,385,111,552 bytes of measured allocation reclaimed. `df -B1 /home` showed 10,239,000,576 available bytes, up from 9,392,087,040 at session start while other work used the shared disk. Approximately 2,630 preflight room candidates remained to inspect.
 
 The transient user service `airaider-e0451-rooms.service` continues the one-room-at-a-time pass outside the chat. The initial room manifest is `raw/rooms-applied.tsv`. The service appends to `raw/rooms-service.tsv` and records errors in `raw/rooms-service-errors.log`. To check whether it is still running, use `systemctl --user status airaider-e0451-rooms.service`. The compressor skips already installed aliases and will resume from the next eligible PNG when rerun with `--apply`. A prior output file is accepted only if its bytes match the newly verified WebP.
+
+## Additional headroom
+
+The installed hold is 167 MB and already stores its rooms as WebP. The older curio store has 6,096 single-link derived PNGs occupying 4,130,459,648 bytes. These cuts still have original E-0398 sheets and cut masks. Eight sample cuts reconstructed to the exact existing RGBA before encoding. Lossless WebP reduced them from 6,677,909 to 5,415,666 bytes, or 18.9%. That implies about 0.78 GB across the eligible store before per-file skips. Both open and closed states of the rocking horse passed Vite and Chromium through the previous PNG URL and the correctly typed WebP URL. Alpha and opaque pixels match the PNG. Black and white composites differ by at most 1 in an individual color channel. The installed two-state pilot cleared 303,104 allocated bytes. Signed sheet files, masks and particles stayed at their existing paths.
+
+The historical size index found 70 remaining groups in the seven named cold native-art experiments with about 298 MB of possible single-link matches. This upper bound groups by file size and metadata. `link-historical-art.py` verifies full byte equality and extended attributes before replacing any archived duplicate. Signed content remains byte-exact. The eight sampled newer E-0439 rooms encode down by 17.9% in total and reconstruct the original PNG byte for byte. The potential pool has 1,538 three-link room cuts and occupies 4.35 GB. Their reviewed and shipped paths share those inodes and exact-PNG audits depend on them, so this follow-up leaves that pool in place.
+
+The transient `airaider-e0451-extra-headroom.service` waits on the existing room archive lock, then runs the indexed historical passes and curio compressor sequentially. Their logs are `raw/historical-headroom-links.tsv` and `raw/curio-service.tsv`. The first and last global disk snapshots are `raw/headroom-before.txt` and `raw/headroom-after.txt`. The curio pass resumes by skipping previously converted aliases. To run the same commands under the lock after interruption:
+
+```sh
+flock raw/room-archive.lock python3 link-historical-art.py --apply raw/headroom-art-size-index.json
+OPENBLAS_NUM_THREADS=1 flock raw/room-archive.lock python3 archive-curios.py \
+  --root ~/airaider-assets/locations --registry ../../v5/src/engine/data/locations.json --apply
+```
+
+Use `archive-curios.py --restore` with the same root and registry to restore regular PNG files. E-0398 also checks for a compatibility alias before writing any of these cuts during a recut.
