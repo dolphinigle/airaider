@@ -150,7 +150,7 @@ select{font:600 16px 'Source Sans 3',sans-serif;min-height:44px;padding:4px 10px
   <div class="grid" style="margin-top:18px">
     <div class="card">
       <h2>Orbs <span class="you">yours</span>, rarities <span class="mine">mine</span></h2>
-      <p class="small soft">Both start at 2★. The reroll orb takes a relic ticket's rarity at the same star (star + a tier). The exalt orb is two tiers rarer than its star. An orb works on relics up to its star.</p>
+      <p class="small soft"><b>Relic tickets, your new curve</b> <span class="you">yours</span>: 4★ Rare+, 5★ Legendary; below that one tier a whole star from Uncommon (mine), half stars sharing their whole star's tier, 4½★ Epic. A relic's star no longer climbs with the quest's level; its Value does (your D-1236 rule: a high star early is fine, its Value is low). Orbs start at 2★: the reroll orb takes the relic ticket's rarity at its star, the exalt orb two tiers rarer than its star. An orb works on relics up to its star.</p>
       <table id="tOrb"></table>
     </div>
     <div class="card">
@@ -161,13 +161,19 @@ select{font:600 16px 'Source Sans 3',sans-serif;min-height:44px;padding:4px 10px
   </div>
   <div class="card" style="margin-top:18px">
     <h2>Against your targets</h2>
-    <p class="small soft">A worker holds the best of about 3 relics with a skill mod that fits it. Held Effectiveness points (after the Reliquary's ×1.2 / 1.3 / 1.3); one skill level is worth 12 / 12 / 14 points at Lv 11 / 16 / 21.</p>
+    <p class="small soft">Hard quests' relics under your new curve, against today's (both the same at every level):</p>
+    <table><thead><tr><th>Hard quest relic</th><th class="num">1–1½★</th><th class="num">2–3½★</th><th class="num">4–4½★</th><th class="num">5★</th></tr></thead><tbody>
+      <tr><td>Today (star + a tier)</td><td class="num">46%</td><td class="num">52%</td><td class="num">1.4%</td><td class="num">0</td></tr>
+      <tr><td><b>Your curve</b></td><td class="num"><b>26%</b></td><td class="num"><b>47%</b></td><td class="num"><b>25%</b></td><td class="num"><b>1.5%</b></td></tr>
+      <tr><td>Your curve, nightmare</td><td class="num">23%</td><td class="num">42%</td><td class="num">30%</td><td class="num">4.4%</td></tr>
+    </tbody></table>
+    <p class="small soft" style="margin-top:10px">A worker holds the best of about 3 relics with a fitting skill mod; held Effectiveness points (after the Reliquary's ×1.2 / 1.3 / 1.3):</p>
     <table><thead><tr><th></th><th class="num">Lv 11</th><th class="num">Lv 16</th><th class="num">Lv 21</th></tr></thead><tbody>
       <tr><td>Target (yours, an average over every merc)</td><td class="num">5</td><td class="num">15</td><td class="num">40</td></tr>
-      <tr><td>Relics at R72's anchor stars (1★ / 3★ / 5★)</td><td class="num">7</td><td class="num">21</td><td class="num">35</td></tr>
-      <tr><td><b>Relics as quests drop them</b> (hard quests)</td><td class="num"><b>13</b></td><td class="num"><b>15</b></td><td class="num"><b>17</b></td></tr>
+      <tr><td>Today's curve, hard quests</td><td class="num">13</td><td class="num">15</td><td class="num">17</td></tr>
+      <tr><td><b>Your curve, hard quests</b></td><td class="num"><b>17</b></td><td class="num"><b>20</b></td><td class="num"><b>26</b></td></tr>
     </tbody></table>
-    <p class="small soft"><b>The gap:</b> a quest relic's star comes from the difficulty's rarity odds alone, not the level, so quests drop mostly 1★ to 2½★ relics at every level (hard: 1★ 26%, 1½★ 20%, 2★ 28%, 2½★ 18%, 3★ and up 9%). The relic's star caps its mods, so late relics stay small. Higher stars come only from lootboxes and the Prestige ladder's prizes. It is the same in today's game. The paper has to put the anchor stars somewhere, or a quest relic's star rises with the level. Question 2.</p>
+    <p class="small soft">Lv 21 lands at 26 against 40 (closer to 30). Lv 11 sits over 5, which your average covers (most mercs hold no relic then); a Value 2★ relic at Lv 11 still caps its mods at 3½★.</p>
   </div>
 </section>
 
@@ -355,7 +361,7 @@ select{font:600 16px 'Source Sans 3',sans-serif;min-height:44px;padding:4px 10px
 <section class="pane" id="p-ask">
   <div class="card">
     <h2>Your call</h2>
-    <p class="lead">Round 8: the simulator rolls from a quest; the Reliquary hunts a skill mod. Two questions below.</p>
+    <p class="lead">Round 9: your relic-ticket curve (4★ Rare+, 5★ Legendary) is in the simulator. Two questions below.</p>
     <div id="qs"></div>
     <div class="out"><code id="ans">Pick your answers above.</code><button class="go" id="copy" type="button">Copy</button></div>
   </div>
@@ -383,12 +389,12 @@ document.getElementById('tray').innerHTML=cur.map(([n,c,t])=>`<div class="tok"><
 
 const qs=[
 {k:1,q:'The Prestige ladder\'s free orbs',p:'Today 65 small gold rungs (20 to 89 gold).',o:[['a','Every small gold rung an orb, every fifth an exalt (52 rerolls, 13 exalts a game)','my pick'],['b','Every other gold rung an orb (about 26 rerolls, 6 exalts), the rest stay gold','']]},
-{k:2,q:'Quest relics stay low-star at every level (Rarities tab, the gap)',p:'A quest relic\'s star comes from the difficulty\'s rarity odds only, so late relics are as small as early ones.',o:[['a','A quest relic\'s star rises with the quest\'s level','my pick: late quests drop late relics, as recruits feel; the paper then meets 5 / 15 / 40'],['b','Keep it; high stars come from lootboxes, the ladder and events','the paper moves the share onto those sources']]},
+{k:2,q:'The end-game relic target, with your curve giving about 26',o:[['a','30 (5 / 15 / 30)','my pick: your curve lands there'],['b','Keep 40, and I raise the mod sizes to meet it','']]},
 ];
 const pickd={};
 document.getElementById('qs').innerHTML=qs.map(q=>`<div class="q"><h3>${q.k}. ${q.q}</h3>${q.p?`<p>${q.p}</p>`:''}<div class="chips" data-k="${q.k}">${q.o.map(([v,l,s])=>`<button class="chip" type="button" data-v="${v}" aria-pressed="false">${v}. ${l}${s?`<small>${s}</small>`:''}</button>`).join('')}</div></div>`).join('');
 const A=document.getElementById('ans');
-document.getElementById('qs').addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;const g=c.parentElement;pickd[g.dataset.k]=c.dataset.v;for(const x of g.children)x.setAttribute('aria-pressed',x===c);A.textContent='Relics r9: '+qs.map(q=>q.k+(pickd[q.k]||'?')).join(' ')});
+document.getElementById('qs').addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;const g=c.parentElement;pickd[g.dataset.k]=c.dataset.v;for(const x of g.children)x.setAttribute('aria-pressed',x===c);A.textContent='Relics r10: '+qs.map(q=>q.k+(pickd[q.k]||'?')).join(' ')});
 document.getElementById('copy').addEventListener('click',async()=>{const b=document.getElementById('copy');try{await navigator.clipboard.writeText(A.textContent);b.textContent='Copied'}catch(e){b.textContent='Select the line and copy'}});
 }
 </script>
@@ -443,8 +449,9 @@ function chips(id,opts,cur,set){el(id).innerHTML=opts.map(([v,l])=>`<button clas
  el(id).onclick=e=>{const b=e.target.closest('.chip');if(!b)return;set(b.dataset.v);for(const x of el(id).children)x.setAttribute('aria-pressed',x===b)}}
 chips('qD',[['easy','Easy'],['medium','Medium'],['hard','Hard'],['nightmare','Nightmare']],QD,v=>{QD=v});
 el('qL').oninput=()=>{QL=+el('qL').value;el('qLv').textContent='Lv '+QL};
+const TSTARS={2:[1,1.5],3:[2,2.5],4:[3,3.5],5:[4],6:[4.5],7:[4.5],8:[5],9:[5],10:[5],11:[5],12:[5]};
 function questRelic(){const t=wordTiers(DODDS[QD]);const ts=[];for(let k=2;k<13;k++)if(t[k])ts.push(k);const k=pick(ts,x=>t[x]);
- const S=Math.min(5,k/2),value=BUDGET[QD][QL-1],V=vStar(value);return {S,V,value,mods:rollMods(S,V,rollCount(S))}}
+ const ss=TSTARS[k],S=ss[Math.floor(rnd()*ss.length)],value=BUDGET[QD][QL-1],V=vStar(value);return {S,V,value,mods:rollMods(S,V,rollCount(S))}}
 function draw(){const c=el('card');
  if(!relic){c.innerHTML=`<div class="name">No relic yet</div><p class="small soft">Pick a quest, then open a relic.</p>`}
  else{const top=Math.max(...relic.mods.map(e=>e.t));
@@ -479,7 +486,8 @@ el('bHunt').onclick=()=>{if(!relic||relic.S<2)return;const m=MODS[+el('hMod').va
 el('tEnt').innerHTML='<thead><tr><th>Mod</th>'+STARS.map(s=>`<th>${sstr(s)}</th>`).join('')+'</tr></thead><tbody>'+
  [['Skill, attribute, building, Morale',0,1],['Damage, HP',2,3],['Thrifty',4,1]].map(([n,sh,mn])=>`<tr><td>${n}</td>`+STARS.map(s=>`<td>${s<mn?'<span class="soft">none</span>':chip(2*(s-1)+sh)}</td>`).join('')+'</tr>').join('')+'</tbody>';
 el('tVal').innerHTML='<thead><tr><th>Value</th><th>Rarest mod it allows</th><th class="num">Increased rarity</th></tr></thead><tbody>'+[1,2,3,4,5].map(v=>`<tr><td>${v}★</td><td>${chip(CAP[v-1])}</td><td class="num">×${(1+boxIr(v)).toFixed(1)}</td></tr>`).join('')+'</tbody>';
-el('tOrb').innerHTML='<thead><tr><th>Orb star</th><th>Reroll orb</th><th>Exalt orb</th></tr></thead><tbody>'+STARS.filter(s=>s>=2).map(s=>{const b=2*(s-1);return `<tr><td>${sstr(s)}</td><td>${chip(b+2)}</td><td>${chip(Math.min(12,b+4))}</td></tr>`}).join('')+'</tbody>';
+const RT={1:2,1.5:2,2:3,2.5:3,3:4,3.5:4,4:5,4.5:6,5:8};
+el('tOrb').innerHTML='<thead><tr><th>Star</th><th>Relic ticket</th><th>Reroll orb</th><th>Exalt orb</th></tr></thead><tbody>'+STARS.map(s=>{const b=2*(s-1);return `<tr><td>${sstr(s)}</td><td>${chip(RT[s])}</td><td>${s>=2?chip(RT[s]):'<span class="soft">none</span>'}</td><td>${s>=2?chip(Math.min(12,b+4)):'<span class="soft">none</span>'}</td></tr>`}).join('')+'</tbody>';
 const LAD=[[6,"reroll",2],[15,"reroll",2],[22,"reroll",2],[26,"reroll",2],[31,"exalt",2.5],[35,"reroll",2.5],[42,"reroll",2.5],[46,"reroll",2.5],[53,"reroll",3],[61,"exalt",3],[66,"reroll",3],[70,"reroll",3],[77,"reroll",3.5],[81,"reroll",3.5],[85,"exalt",3.5],[91,"reroll",3.5],[95,"reroll",3.5],[103,"reroll",4],[107,"reroll",4],[111,"exalt",4],[115,"reroll",4],[123,"reroll",4],[127,"reroll",4],[138,"reroll",4.5],[142,"exalt",4.5],[146,"reroll",4.5],[150,"reroll",4.5],[154,"reroll",4.5],[158,"reroll",4.5],[162,"exalt",4.5],[166,"reroll",4.5],[173,"reroll",4.5],[177,"reroll",4.5],[181,"reroll",4.5],[185,"exalt",4.5],[190,"reroll",4.5],[194,"reroll",4.5],[198,"reroll",4.5],[202,"reroll",4.5],[210,"exalt",5],[214,"reroll",5],[218,"reroll",5],[222,"reroll",5],[226,"reroll",5],[230,"exalt",5],[234,"reroll",5],[238,"reroll",5],[242,"reroll",5],[251,"reroll",5],[255,"exalt",5],[259,"reroll",5],[263,"reroll",5],[267,"reroll",5],[271,"reroll",5],[275,"exalt",5],[279,"reroll",5],[285,"reroll",5],[289,"reroll",5],[293,"reroll",5],[297,"exalt",5],[301,"reroll",5],[305,"reroll",5],[309,"reroll",5],[313,"reroll",5],[317,"exalt",5]];const lt={};for(const [,k,s] of LAD){const key=s+'|'+k;lt[key]=(lt[key]||0)+1}
 el('tLad').innerHTML='<thead><tr><th>Orb star</th><th class="num">Rerolls</th><th class="num">Exalts</th><th>From rung</th></tr></thead><tbody>'+[2,2.5,3,3.5,4,4.5,5].map(s=>`<tr><td>${sstr(s)}</td><td class="num">${lt[s+'|reroll']||0}</td><td class="num">${lt[s+'|exalt']||0}</td><td>${LAD.find(x=>x[2]===s)[0]}</td></tr>`).join('')+`<tr><td><b>All</b></td><td class="num"><b>${LAD.filter(x=>x[1]==='reroll').length}</b></td><td class="num"><b>${LAD.filter(x=>x[1]==='exalt').length}</b></td><td></td></tr></tbody>`;
 draw();
