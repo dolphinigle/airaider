@@ -14,7 +14,8 @@ import { edgeState, power } from '../fight';
 import { dealLine, fightSlots } from '../fight/foes';
 import { abilityLevel } from '../roster';
 import { activeNodes, buildingEff, holdOrder, manpowerUsed, mpText, rungsPaid, treeOf } from '../base';
-import { questSky, questStamp } from '../events/read';
+import { conditionRegions, questRegion, questSky, questStamp } from '../events/read';
+import { regionOfBiome } from '../events/data';
 import { difficultyOdds, dropWords, loot } from '../loot';
 import { goldChance, goldShare, levelTier } from '../loot/table';
 import { checkChance } from './run';
@@ -180,6 +181,30 @@ function dealPlace(s: GameState, id: string, foe: string, used: Set<string> = ne
   if (loc) used.add(loc.dir);
   const kinds = LOCATION_TYPES[locationType]?.weather ?? ['clear'];
   return { locationType, location: loc?.name ?? '', dir: loc?.dir ?? '', weather: hashPick(`${s.seed}:${id}:weather`, kinds), hour: hash(`${s.seed}:${id}:hour`) % 24 };
+}
+
+/**
+ * D-1103 point 1012 (the designer: "events like sandstorm that cause a region reward to increase should guarantee a quest is from that
+ * region"): each region a quest condition names this week (its danger or its boon) has a card of the week there. With none, the first of
+ * this week's new cards whose enemy type can be fought at a free LOCATION of the region moves there (never the only card of another such
+ * region); the LOCATION by a hash of the card (no rng draw), its weather re-dealt from the new type's kinds, its hour kept.
+ */
+function regionCards(s: GameState, fresh: Quest[], all: Quest[], used: Set<string>): void {
+  const regions = conditionRegions(s);
+  const sole = (q: Quest, r: string): boolean => questRegion(q) === r && all.filter(x => questRegion(x) === r).length === 1;
+  for (const reg of regions) {
+    if (all.some(q => q.place && questRegion(q) === reg)) continue;
+    for (const q of fresh) {
+      if (!q.place || regions.some(r => r !== reg && sole(q, r))) continue;
+      const enemy = locationFoe(q.foeType);
+      const hosts = LOCATION_TYPE_NAMES.flatMap(t => locationsFor(t, enemy)).filter(l => !used.has(l.dir) && regionOfBiome(l.biome) === reg);
+      if (!hosts.length) continue;
+      const l = hosts[hash(`${s.seed}:${q.id}:region:${reg}`) % hosts.length]!;
+      used.delete(q.place.dir); used.add(l.dir);
+      q.place = { ...q.place, locationType: l.type, location: l.name, dir: l.dir, weather: hashPick(`${s.seed}:${q.id}:weather`, LOCATION_TYPES[l.type]?.weather ?? ['clear']) };
+      break;
+    }
+  }
 }
 
 /** D-1103 point 216 (R101, D-1114): a hazard's kind, dealt before its curio: a Gate on hard and nightmare at P.quest.checkFailChance, a Wound
@@ -509,6 +534,7 @@ export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
   if (fresh) fresh.stands = s.week + P.quest.nightmareWeeks - 1;
   const made = fresh ? [...weekly, fresh] : weekly;
   const tilt = targetingOpen(s) ? s.quest.target.kinds : [];
+  regionCards(s, made, [...made, ...(standing ? [standing] : []), ...threats], used); // D-1103 point 1012: before the conditions stamp the cards
   // D-0406, D-1126: the quest conditions (all quests', and the card's region's by its LOCATION's biome), stamped on each card before its
   // rewards are filled, so the odds, the foes, the loot budget and the gold all read the same
   for (const q of made) Object.assign(q, questStamp(s, q));

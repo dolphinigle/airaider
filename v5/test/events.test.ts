@@ -8,7 +8,7 @@ import { autoPick } from '../src/cli/policy';
 import { goodValue, makeBuilding, runHomeWork, consumeNeeds, setMorale } from '../src/engine/base';
 import {
   CONDITIONS, EVENTS, EVENT_BY_ID, aheadLine, calendarLines, conditionLines, conditions, dealNow, drawEvents, fit, outputMult, outputWhy, paperLines, paperView, pickEvent,
-  postEvent, questStamp, spawnCondition, startHpShare, yearView,
+  REGIONS, postEvent, questRegion, questStamp, spawnCondition, startHpShare, yearView,
 } from '../src/engine/events';
 import { makeBoard } from '../src/engine/quest';
 import { worldLevel, worldSquad } from '../src/engine/quest/board';
@@ -324,6 +324,13 @@ describe('D-1126: the quest conditions (all quests, and a region\'s by biome gro
     force(s, 'danger.moon', 'region.north.bad');
     expect(questStamp(s, card('tundra'))).toEqual({ foeMult: 1.65, rewardMult: 1.65, conds: ['Blood Moon', 'Blizzard'] });
     expect(questStamp(s, card('marsh'))).toEqual({ foeMult: 1.4, rewardMult: 1.4, conds: ['Blood Moon'] });
+  });
+  it('D-1103 point 1012: a regional danger or boon puts a card of the week in its region (every region, 40 seeds; was 40% of boards)', () => {
+    for (const r of REGIONS) for (const kind of ['bad', 'good']) for (let seed = 1; seed <= 40; seed++) {
+      const b = makeBoard(force(newGame({ seed }), `region.${r.id}.${kind}`));
+      expect(b.some(q => questRegion(q) === r.id), `${r.id} ${kind} seed ${seed}`).toBe(true);
+      expect(new Set(b.map(q => q.place.dir)).size).toBe(b.length); // still no two cards at one LOCATION (point 338)
+    }
   });
   it('on the board: every card of the region carries it (foes +25%, a bigger reward), every other card none', () => {
     let seen = 0;

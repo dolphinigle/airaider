@@ -19,6 +19,7 @@ Independent good and bad one-week conditions shown at the start of the week befo
 | Free Stuff (good) | Wandering Sellsword: a free recruit of a random star (needs a free room; Inn odds). Windfall Cart: a free goods bundle. Found Cache: a free Unknown |
 | Quest Danger (bad) | Foul Weather: foes +25%. Blood Moon: foes +40% and one extra foe a fight. Dread Fog: the squad starts at half HP. All end with the week |
 | Quest Boon (good) | Favourable Omens: quest gold +25%. Hero's Welcome: foes −15% |
+| Regional danger / boon (D-1126) | One region's quests (a biome group: Blizzard, Rockfall Season, Overgrowth, Sandstorm, Floods, Bandit Summer): foes and rewards +25%; its boon (Thaw Roads … Harvest Fair): gold +25%. The week's board always has a card in that region (D-1103 point 1012) |
 | Market and Inn | Washed-Out Road (bad): Market stock halves, no premium tickets, selling works. Travelling Merchant (good): a one-week stall. Mercenary Caravan (good): +1 recruit ticket. Quiet Road (bad): none. (The Visiting Surgeon, Infirmary healing ×2, went with the heal work it doubled: D-0671, D-0672.) |
 
 ## Names: production buildings

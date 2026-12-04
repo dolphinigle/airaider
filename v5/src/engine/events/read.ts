@@ -104,6 +104,8 @@ export function questRegion(q: Pick<Quest, 'place'>): string | undefined {
   const l = q.place?.dir ? (locationAt(q.place.dir) as (Location & { biome?: string }) | undefined) : undefined;
   return regionOfBiome(l?.biome);
 }
+/** D-1103 point 1012: the regions a quest condition names this week (a region's danger or boon), each once. */
+export const conditionRegions = (s: GameState): string[] => [...new Set(of(s, 'quest').flatMap(c => (c.effect.region ? [c.effect.region] : [])))];
 /** The quest conditions on one quest: every all-quests one, and its region's. */
 export const questConds = (s: GameState, q: Pick<Quest, 'place'>): (ConditionView & { effect: Extract<CondEffect, { kind: 'quest' }> })[] => {
   const r = questRegion(q);
