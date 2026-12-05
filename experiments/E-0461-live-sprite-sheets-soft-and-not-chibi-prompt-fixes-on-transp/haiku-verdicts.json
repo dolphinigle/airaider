@@ -1,0 +1,436 @@
+{
+ "round1": {
+  "g11": {
+   "sharp": [
+    "R",
+    "Q",
+    "P"
+   ],
+   "sharp_why": "R has the crispest horn and eye edges, Q is close behind, and P's face is the softest of the three.",
+   "chibi": [
+    "P",
+    "Q",
+    "R"
+   ],
+   "chibi_why": "P has the largest head relative to its body, Q is slightly less compact, and R has the longest, most heroic body.",
+   "deformed": [
+    "P",
+    "Q",
+    "R"
+   ],
+   "deformed_why": "P's face reads as the most normal and on-model, Q is close, and R's snout and mouth look the most off."
+  },
+  "g12": {
+   "sharp": [
+    "Q",
+    "R",
+    "P"
+   ],
+   "sharp_why": "Q has the cleanest horn and eye lines, R is close, and P is slightly softer around the brow and muzzle.",
+   "chibi": [
+    "P",
+    "Q",
+    "R"
+   ],
+   "chibi_why": "P has the largest head relative to its body, Q is somewhat leaner, and R is the tallest, most stretched figure.",
+   "deformed": [
+    "Q",
+    "P",
+    "R"
+   ],
+   "deformed_why": "Q's face is the most even and on-model, P has a slightly odd brow and mouth, and R's stubby snout and smirk look the most malformed."
+  },
+  "g21": {
+   "sharp": [
+    "P",
+    "R",
+    "Q"
+   ],
+   "sharp_why": "P has the cleanest hard outlines and clear eyes; R is close but its fur and eye edges are a little softer; Q is the mushiest, with muddy eye and muzzle detail.",
+   "chibi": [
+    "Q",
+    "P",
+    "R"
+   ],
+   "chibi_why": "Near tie on the 1:1 idle images, with heads about a fifth of body height in all three; Q looks marginally the most compact, and R the most stretched, but this is low confidence.",
+   "deformed": [
+    "P",
+    "Q",
+    "R"
+   ],
+   "deformed_why": "P has a normal wolf muzzle, eyes and mouth, symmetric and on-model; Q has narrow, sleepy eyes that are slightly off; R has uneven, slanted eyes and a less coherent face."
+  },
+  "g22": {
+   "sharp": [
+    "P",
+    "R",
+    "Q"
+   ],
+   "sharp_why": "P has crisp lines and defined eyes; R is nearly as crisp with clear features; Q is the softest and blurriest, with muddy eye and muzzle edges.",
+   "chibi": [
+    "P",
+    "R",
+    "Q"
+   ],
+   "chibi_why": "Near tie on the idle images, all three with heads about a fifth of body height; P reads as the most compact, Q the tallest-looking, but this is low confidence.",
+   "deformed": [
+    "P",
+    "Q",
+    "R"
+   ],
+   "deformed_why": "P has a clean, symmetric wolf face with normal eyes, nose and mouth; Q is slightly asymmetric and soft around the eyes; R has the most off-model eyes and muzzle."
+  },
+  "g31": {
+   "sharp": [
+    "P",
+    "R",
+    "Q"
+   ],
+   "sharp_why": "P has the cleanest edges and clearest eyes; R is still readable with defined eyes and brows; Q is the softest, with the least crisp eye and feature detail.",
+   "chibi": [
+    "R",
+    "Q",
+    "P"
+   ],
+   "chibi_why": "R has the largest head against the shortest, most compact body; Q is close behind; P is the tallest and most proportioned of the three.",
+   "deformed": [
+    "P",
+    "R",
+    "Q"
+   ],
+   "deformed_why": "P's face reads as normal and on-model; R is mostly clean with a slightly wide mouth; Q's eyes and features look smaller and less consistent, so it reads as the most malformed."
+  },
+  "g32": {
+   "sharp": [
+    "P",
+    "R",
+    "Q"
+   ],
+   "sharp_why": "P and R both have crisp lines and clear eyes, with P marginally cleaner; Q is the softest, with blurrier eyes and hair edges.",
+   "chibi": [
+    "P",
+    "R",
+    "Q"
+   ],
+   "chibi_why": "P has the most compact body with a large head; R is similar but slightly taller; Q has the longest legs and the smallest head-to-body ratio.",
+   "deformed": [
+    "P",
+    "R",
+    "Q"
+   ],
+   "deformed_why": "P and R both look normal and symmetric; Q has a less consistent eye and mouth shape, so it looks the most malformed."
+  },
+  "o1": {
+   "sharper": "Q",
+   "sharp_why": "Q has bold, hard outlines on the hair, bow, quiver and boots, while P's idle is smoother and more painterly with softer edges.",
+   "cleaner_face": "P",
+   "face_why": "P's face has a coherent hair mass with readable eye and nose shapes, while Q's face has scattered spiky hair edges that look messier."
+  },
+  "o2": {
+   "sharper": "Q",
+   "sharp_why": "Q's face and idle both have crisp, defined linework on the hair, sword and costume, while P is softer with less edge definition.",
+   "cleaner_face": "Q",
+   "face_why": "Q's eyes, nose and mouth are clearly defined, while P's face is softer and less distinct under the hat."
+  },
+  "o3": {
+   "sharper": "P",
+   "sharp_why": "P's idle has crisp armour and tail detail with clear edges, while Q's face and idle are blurrier with smudged fur and hair.",
+   "cleaner_face": "P",
+   "face_why": "P's muzzle, eye and ear are crisp and well formed, while Q's muzzle and eye area look smudged."
+  }
+ },
+ "round2": {
+  "g11": {
+   "sharp": [
+    "Q",
+    "P",
+    "R"
+   ],
+   "sharp_why": "Q and P both have crisp outlines and clear eyes, with Q slightly tighter; R's muzzle and eye edges look softest.",
+   "chibi": [
+    "R",
+    "P",
+    "Q"
+   ],
+   "chibi_why": "Low confidence: the three figures are nearly the same height, and R's head reads a touch larger against its narrower body.",
+   "deformed": [
+    "Q",
+    "P",
+    "R"
+   ],
+   "deformed_why": "Q's face is on-model with a clear brow and muzzle; P is close; R's brow and muzzle look slightly off and blurred."
+  },
+  "g21": {
+   "sharp": [
+    "P",
+    "R",
+    "Q"
+   ],
+   "sharp_why": "P's eyes and muzzle have the cleanest edges; R is close; Q looks the softest and most smudged.",
+   "chibi": [
+    "R",
+    "Q",
+    "P"
+   ],
+   "chibi_why": "Low confidence: the head-to-body ratios look very similar across the three idle images.",
+   "deformed": [
+    "R",
+    "P",
+    "Q"
+   ],
+   "deformed_why": "R's eyes and nose read as normal wolf features; P is fine; Q's muzzle and eyes look blurred and a little uneven."
+  },
+  "g31": {
+   "sharp": [
+    "Q",
+    "P",
+    "R"
+   ],
+   "sharp_why": "Q has the most defined eyes, brows and bandana edges; P is close; R looks softer around the mouth and eyes.",
+   "chibi": [
+    "Q",
+    "P",
+    "R"
+   ],
+   "chibi_why": "Low confidence: the heads are close in relative size, with Q's head looking slightly larger against its body.",
+   "deformed": [
+    "P",
+    "Q",
+    "R"
+   ],
+   "deformed_why": "P's face is the most on-model with normal eyes and mouth; Q's eyes sit a bit wide; R's mouth and eyes look the least resolved."
+  },
+  "g12": {
+   "sharp": [
+    "Q",
+    "P",
+    "R"
+   ],
+   "sharp_why": "Q has the hardest outlines and the clearest eye and brow; P is close behind; R looks slightly softer around the horns and eye.",
+   "chibi": [
+    "P",
+    "Q",
+    "R"
+   ],
+   "chibi_why": "P's head reads largest against the body in the idle; Q and R are close to it, so this ranking is low confidence.",
+   "deformed": [
+    "Q",
+    "P",
+    "R"
+   ],
+   "deformed_why": "Q's snout, eye and mouth read as a clean, on-model dragon face; P is also clean; R's muzzle and brow look slightly off."
+  },
+  "g22": {
+   "sharp": [
+    "R",
+    "Q",
+    "P"
+   ],
+   "sharp_why": "R has the most defined fur and eye edges; Q is close; P looks a touch blurrier in the muzzle and fur.",
+   "chibi": [
+    "P",
+    "Q",
+    "R"
+   ],
+   "chibi_why": "P has the largest head relative to the body in the idle; Q is similar and R's head reads a little smaller, so the gaps are small.",
+   "deformed": [
+    "Q",
+    "P",
+    "R"
+   ],
+   "deformed_why": "Q's muzzle, nose and eyes are normal and on-model; P is acceptable; R's wide muzzle and scar-like mark on the face look the least natural."
+  },
+  "g32": {
+   "sharp": [
+    "P",
+    "Q",
+    "R"
+   ],
+   "sharp_why": "P has the clearest eyes, brows and hair edges; Q is nearly as crisp; R is slightly softer in the face and hair.",
+   "chibi": [
+    "Q",
+    "R",
+    "P"
+   ],
+   "chibi_why": "Q has the stubbiest body under a large head in the idle; R is next; P has the most adult proportions.",
+   "deformed": [
+    "P",
+    "Q",
+    "R"
+   ],
+   "deformed_why": "P has a clean, symmetrical face with normal eyes, nose and mouth; Q is also clean; R's hair and face look slightly asymmetric."
+  }
+ },
+ "round3": {
+  "g11": {
+   "sharp": [
+    "R",
+    "P",
+    "Q"
+   ],
+   "sharp_why": "R has the cleanest lines and the most defined eyes; P is close behind, and Q is the softest with blurred features.",
+   "chibi": [
+    "P",
+    "R",
+    "Q"
+   ],
+   "chibi_why": "P has the largest head relative to its body; R is slightly smaller and Q has the most stretched, least chibi proportions.",
+   "deformed": [
+    "P",
+    "R",
+    "Q"
+   ],
+   "deformed_why": "P's face is the most normal and on-model; R has a scar and a slightly off eye shape, and Q's squinted eye and muzzle look the least natural."
+  },
+  "g21": {
+   "sharp": [
+    "P",
+    "R",
+    "Q"
+   ],
+   "sharp_why": "P has the crispest outlines and clear eyes; R is a little softer, and Q is the blurriest.",
+   "chibi": [
+    "Q",
+    "R",
+    "P"
+   ],
+   "chibi_why": "Q and R have slightly larger heads relative to the body than P, which has the most realistic proportions.",
+   "deformed": [
+    "Q",
+    "P",
+    "R"
+   ],
+   "deformed_why": "Q's face is clean and on-model with normal eyes and mouth; P is fine apart from a cheek scar, and R has the most off-looking eyes and expression."
+  },
+  "g31": {
+   "sharp": [
+    "Q",
+    "P",
+    "R"
+   ],
+   "sharp_why": "Q has the clearest, most defined face; P is slightly softer, and R is the blurriest.",
+   "chibi": [
+    "P",
+    "Q",
+    "R"
+   ],
+   "chibi_why": "P has the biggest head relative to the figure, while R's head is the smallest in proportion.",
+   "deformed": [
+    "Q",
+    "P",
+    "R"
+   ],
+   "deformed_why": "Q and P have normal, on-model faces; R's eyes and mouth look the least natural."
+  },
+  "g12": {
+   "sharp": [
+    "P",
+    "R",
+    "Q"
+   ],
+   "sharp_why": "P's horns and eye are the clearest, R is close with a clean snout outline, and Q's face is the softest with less defined edges.",
+   "chibi": [
+    "R",
+    "P",
+    "Q"
+   ],
+   "chibi_why": "R has the largest head relative to its body, P is a bit smaller, and Q has the most realistic proportions.",
+   "deformed": [
+    "P",
+    "R",
+    "Q"
+   ],
+   "deformed_why": "P's eye, nose and mouth read as normal and on-model, R's snout is slightly broad, and Q's eye and snout look the most off."
+  },
+  "g22": {
+   "sharp": [
+    "P",
+    "R",
+    "Q"
+   ],
+   "sharp_why": "P and R both have crisp fur edges and defined eyes, while Q looks softer with blurrier eye and muzzle edges.",
+   "chibi": [
+    "R",
+    "P",
+    "Q"
+   ],
+   "chibi_why": "R's head looks slightly bigger against the body, P is close, and Q's head reads smallest on its frame.",
+   "deformed": [
+    "R",
+    "P",
+    "Q"
+   ],
+   "deformed_why": "R's face is the cleanest and on-model, P is fine with a normal mouth, and Q's eyes and muzzle look the most off."
+  },
+  "g32": {
+   "sharp": [
+    "P",
+    "Q",
+    "R"
+   ],
+   "sharp_why": "P shows the sharpest curls and eye detail, Q is clean with firm edges, and R's face is the softest.",
+   "chibi": [
+    "P",
+    "Q",
+    "R"
+   ],
+   "chibi_why": "P has the largest head relative to the body, Q is next, and R has the most slender proportions.",
+   "deformed": [
+    "P",
+    "Q",
+    "R"
+   ],
+   "deformed_why": "P's face reads as clean and normal, Q is also fine, and R's eye looks a little off."
+  }
+ },
+ "a_vs_d": {
+  "d1a": {
+   "sharper": "P",
+   "sharp_why": "P's idle has crisper outlines and gold trim detail, while Q's idle looks softer with a purple glow on the horns.",
+   "cleaner_face": "P",
+   "face_why": "P's face has clean horns and eyes, while Q's face has a purple blotch over the horn area.",
+   "chibi": "Q",
+   "chibi_why": "Q's head reads slightly larger against its body, though the difference is small and low confidence."
+  },
+  "d1b": {
+   "sharper": "Q",
+   "sharp_why": "Q's bighorn idle has cleaner, more defined edges and detail than P's softer sword-carrying idle.",
+   "cleaner_face": "Q",
+   "face_why": "Q's yellow-eyed face has clearer features, while P's face has a purple horn tint and softer edges.",
+   "chibi": "P",
+   "chibi_why": "P's head looks a little bigger relative to its body, a low-confidence call."
+  },
+  "d2a": {
+   "sharper": "P",
+   "sharp_why": "P's idle has crisper chainmail and crossbow edges, while Q's is slightly softer.",
+   "cleaner_face": "P",
+   "face_why": "P's face has cleaner eyes and muzzle lines, while Q's face is a little rougher.",
+   "chibi": "Q",
+   "chibi_why": "Q's head looks marginally larger for the body, a low-confidence difference."
+  },
+  "d2b": {
+   "sharper": "Q",
+   "sharp_why": "Q's idle shows slightly sharper detail in the straps and boots, though the difference is small.",
+   "cleaner_face": "Q",
+   "face_why": "Q's face has more defined eyes and a cleaner muzzle, while P's is softer.",
+   "chibi": "P",
+   "chibi_why": "P's head appears somewhat larger against its shoulders, low confidence."
+  },
+  "d3a": {
+   "sharper": "P",
+   "sharp_why": "P's idle has crisper outlines on the axe, vest and boots, while Q's is slightly blurrier.",
+   "cleaner_face": "P",
+   "face_why": "P's face has clearer eyes and hair shapes, while Q's face is a bit less defined.",
+   "chibi": "Q",
+   "chibi_why": "Q's head reads a bit bigger relative to the body, low confidence."
+  },
+  "d3b": {
+   "sharper": "P",
+   "sharp_why": "P's idle has slightly cleaner edges on the outfit and hair, though the difference is small.",
+   "cleaner_face": "Q",
+   "face_why": "Q's face has crisp eyes and a clean smile, while P's is marginally softer.",
+   "chibi": "P",
+   "chibi_why": "P's head appears a little larger relative to its body, low confidence."
+  }
+ }
+}
