@@ -125,3 +125,5 @@ It is not a prompting issue, at least not with the four prompt differences found
 ## Next
 
 If the designer wants the crisp look with real alpha in the game: a small trial of opaque output on a flat key colour (magenta or a green the palettes never use), keyed in `cut.py` with despill and the E-0437 alpha hardening, on these 3 mercs. A blind Haiku check against A then confirms or kills it.
+
+**Artifact for the designer:** https://claude.ai/artifact/1rQw2qMKZG5eoLmPHWqqXM (the three contact sheets, LIVE | A | B | C | D, with the numbers).
