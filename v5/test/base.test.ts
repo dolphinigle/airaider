@@ -10,7 +10,7 @@ import {
   activeNodes, applyBaseCommand, baseChoices, buildCost, buildingOutput, consumeNeeds, freeRooms, goodValue, moraleLevelFor, needItems, nodeCost,
   noFed, prestigeFree, prestigeInUse, projectDims, recountPrestige, researchCost, runHomeWork, setMorale, toggleUnits, toggleWork, treeOf, unitWork,
 } from '../src/engine/base';
-import { BUILDINGS, GOODS, JOBS, LEDGER, RESEARCH } from '../src/engine/data';
+import { BUILDINGS, GOODS, JOBS, LEDGER, RESEARCH, RESEARCH_NODES } from '../src/engine/data';
 import { injuryFee, newInjury, sellables } from '../src/engine/roster';
 import { stallCost, stallGoods, stallUnit } from '../src/engine/base';
 import { healFee } from '../src/engine/base/week';
@@ -81,7 +81,8 @@ function plain(m: Merc, skills: Record<string, number> = {}): Merc {
   return m;
 }
 
-const build = (s: GameState, b: string): void => { run(s, { t: 'build', building: b }); }; // D-1192: its research's Prestige and its build in one purchase
+// D-1192: its research's Prestige and its build in one purchase; D-1103 point 1029: its research parents researched first (the Laundry, Infirmary and Common Room stand behind the three mandatory needs)
+const build = (s: GameState, b: string): void => { for (const p of RESEARCH_NODES[b]?.parents ?? []) if (!s.base.research.includes(p)) s.base.research.push(p); run(s, { t: 'build', building: b }); };
 const relic = (id: string, star: number, extra: Partial<Relic> = {}): Relic => ({
   id, name: `Relic ${id}`, type: 'Artwork', star, value: 0, mods: [], holder: null, text: '', ...extra,
 });
@@ -757,7 +758,8 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
   });
   it('P15, P17: research edges match the section table', () => {
     const parent = (id: string) => RESEARCH.sections.flatMap(s => s.nodes).find(n => n.id === id)!.parents;
-    for (const n of ['Mess Hall', 'Tavern', 'Bathhouse', 'Laundry', 'Infirmary', 'Common Room']) expect(parent(n)).toEqual(['Dormitory']);
+    for (const n of ['Mess Hall', 'Tavern', 'Bathhouse']) expect(parent(n)).toEqual(['Dormitory']);
+    for (const n of ['Laundry', 'Infirmary', 'Common Room']) expect([...parent(n)].sort()).toEqual(['Bathhouse', 'Mess Hall', 'Tavern']); // D-1103 point 1029: behind the three mandatory needs, all of them
     expect(parent('Shrine')).toEqual(['Kitchen']);
     expect(parent('Laboratory')).toEqual(['Smithy']);
     expect(parent('Training Pit')).toEqual(['Prison']);

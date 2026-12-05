@@ -3,7 +3,7 @@
  "sections": [
   {
    "name": "Morale",
-   "note": "The Dormitory comes first; it opens all six needs, equal like the Prestige buildings: any order, each costing more than the last, whichever it is. Researching a need unlocks its core building. Unrelated to Production: a need's goods may come from a building you haven't researched yet.",
+   "note": "The Dormitory comes first; it opens the three mandatory needs (Mess Hall, Tavern, Bathhouse), and the other three need all of those; each costs more than the last, whichever it is. Researching a need unlocks its core building. Unrelated to Production: a need's goods may come from a building you haven't researched yet.",
    "ramp": true,
    "nodes": [
     {
@@ -39,7 +39,9 @@
     {
      "id": "Laundry",
      "parents": [
-      "Dormitory"
+      "Bathhouse",
+      "Mess Hall",
+      "Tavern"
      ],
      "subtitle": "Clothing · linen",
      "start": false
@@ -47,7 +49,9 @@
     {
      "id": "Infirmary",
      "parents": [
-      "Dormitory"
+      "Mess Hall",
+      "Tavern",
+      "Bathhouse"
      ],
      "subtitle": "Medicine · herbs · Patients",
      "start": false
@@ -55,7 +59,9 @@
     {
      "id": "Common Room",
      "parents": [
-      "Dormitory"
+      "Tavern",
+      "Mess Hall",
+      "Bathhouse"
      ],
      "subtitle": "Entertainment · smokeleaf",
      "start": false

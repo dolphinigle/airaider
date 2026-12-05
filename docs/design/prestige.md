@@ -73,14 +73,14 @@ Click Prestige in the top bar during planning, or open Prestige from Base. The m
 
 | Section | Tree |
 |---|---|
-| Morale | Dormitory ✓ → Mess Hall, Tavern, Bathhouse, Laundry, Infirmary, Common Room (the six needs, in any order) |
+| Morale | Dormitory ✓ → Mess Hall, Tavern, Bathhouse (the three mandatory needs, any order) → Laundry, Infirmary, Common Room (each needs all three; D-1103 point 1029) |
 | Captives | Prison (thrall cells, the pens) → Torture Chamber (Control) → Captive Yard (Wellbeing); Thrall Mess, Discipline Yard, Training Pit under the Prison (D-0428, D-1063) |
 | Production | Farm ✓ → Tailor, Kitchen (→ Shrine), Pasture, Alchemy Lab (D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory) |
 | Production | Work Yard ✓ → Hunter's Lodge, Smithy (→ Laboratory), Workshop, Mine |
 | Prestige | Library (unlocked, built first) → Garden, Guild Hall, Museum, Armory, Salon, Zoo, Colosseum |
 | Quest | War Room ✓ → Market; Inn ✓ → Training Ground |
 
-- **Morale: the six needs are equal roots under the Dormitory.** Researching a need unlocks its core building; a need gives no Morale until then, though the rations of the five needs but Entertainment are drawn from stock from week 1 (D-0300, D-0307, D-0449, D-0451, built). Food alone gives negative Morale at zero, so the Mess Hall is the natural first research: [base.md](base.md) (D-0307).
+- **Morale: the three mandatory needs come first.** Mess Hall, Tavern and Bathhouse are roots under the Dormitory; the Laundry, Infirmary and Common Room stand behind them, each needing all three (D-1103 point 1029, the designer: "for morale the other buildings are \"behind\" the core three buildings: mess hall, tavern, and bath house (they are the mandatory needs)"; was six equal roots). Researching a need unlocks its core building; a need gives no Morale until then, though the rations of the five needs but Entertainment are drawn from stock from week 1 (D-0300, D-0307, D-0449, D-0451, built). Food alone gives negative Morale at zero, so the Mess Hall is the natural first research: [base.md](base.md) (D-0307).
 - **Morale and Prestige sections ramp:** their nodes are peers, and each one costs more than the last one bought, whichever it is (D-0307).
 - **Production follows first use:** a building follows the one that makes its first input, and costs more the later the tier its goods are first used (D-0300, D-0307).
 - **Costs grow no faster than the base's Prestige can** (a linear ramp, never exponential) (D-0292, findings E-0013).

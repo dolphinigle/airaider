@@ -319,6 +319,7 @@ describe('E-0042 playtest round 6 fixes', () => {
     s.gold = 1e4; s.stock.wood = 100;
     const top = [...s.roster.mercs].sort((a, b) => b.hp - a.hp)[0]!;
     top.injuries.push('Black Eye' as never);
+    s.base.research.push('Mess Hall', 'Tavern', 'Bathhouse'); // D-1103 point 1029: the Infirmary stands behind the three mandatory needs
     run(s, [{ t: 'build', building: 'Library' }, { t: 'build', building: 'Infirmary' }]);
     openBeds(s.base.buildings.Infirmary!); // D-0799: the beds are an upgrade
     run(s, [{ t: 'assign', unit: top.id, building: 'Infirmary', job: 1 }]);

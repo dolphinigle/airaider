@@ -64,13 +64,13 @@ describe('D-0426 item 4: drops are gated by the feature and rare', () => {
     expect(Math.abs(captives / all - w.captive! / (w.recruit! + w.captive! + w.relic!))).toBeLessThan(0.15);
   });
 
-  it('the War Room never targets a relic (a rare find): no tick choice', () => {
+  it('D-1103 point 1024: the War Room targets relics too (was never, a rare find)', () => {
     const s = plan(newGame({ seed: 2 }), 'building');
     s.screen.id = 'War Room';
     s.base.buildings['War Room']!.tier = 2;
     const labels = choices(s).filter(c => c.cmd.t === 'target').map(c => (c.cmd as { kind: string }).kind);
     expect(labels).toContain('recruit');
-    expect(labels).not.toContain('relic');
+    expect(labels).toContain('relic');
   });
 });
 
