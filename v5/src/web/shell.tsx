@@ -297,9 +297,12 @@ function Row({ press, className, testid, lines, children }: { press?: (() => voi
 }
 /** This week's change as an arrow and its number (▲1.3, ▼0.5); nothing when flat. */
 const Change = ({ c }: { c: number }) => (Math.abs(c) < 0.05 ? null : <span className={`rp-d ${c > 0 ? 'up' : 'down'}`}>{signed(c)}</span>);
-/** D-1103 point 1065 (the designer: "instead of 1w, just mark those that are SHORTAGE" / "OUT and SHORTAGE are different"): OUT when
- *  none is held, SHORTAGE when some is held but not enough for this week; nothing otherwise (the weeks left stay in the tip). */
-const Mark = ({ out, short }: { out: boolean; short: boolean }) => (out ? <span className="rp-out" data-testid="rp-out">OUT</span> : short ? <span className="rp-out rp-short" data-testid="rp-short">SHORTAGE</span> : null);
+/** D-1103 point 1065 (the designer: "instead of 1w, just mark those that are SHORTAGE" / "OUT and SHORTAGE are different"; then "too
+ *  distracting as big texts. just use icons/symbols that you can hvoer"): ⛔ out (none held), ⚠ shortage (some held, not enough for this
+ *  week), each named in its own tip; nothing otherwise (the weeks left stay in the row's tip). */
+const Mark = ({ out, short }: { out: boolean; short: boolean }) => (out
+  ? <span className="rp-mark out" data-testid="rp-out" role="img" aria-label="Out" {...tip(['Out', 'none in stock'])}>⛔</span>
+  : short ? <span className="rp-mark short" data-testid="rp-short" role="img" aria-label="Shortage" {...tip(['Shortage', 'some in stock, not enough for this week'])}>⚠</span> : null);
 const weekLine = (plan: boolean, c: number, w: number | null): (string | false)[] => [plan && `this week ${Math.abs(c) < 0.05 ? '0' : signed(c)}`, w != null && `lasts ${w} wk`];
 
 /**
