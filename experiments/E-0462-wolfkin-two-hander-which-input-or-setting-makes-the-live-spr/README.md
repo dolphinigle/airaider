@@ -451,3 +451,106 @@ The designer (2026-12-05): "(1) try instructing the model to not DRAW any effect
 - Prompts: `prompt-noeffects-wolfkin.txt`, `prompt-noeffects-woman.txt`.
 - Scripts: `nfprompt.py`, `nf.mts`, `nfmeasure.py`, `nfart.py`, `nfblind.py`, `nfpink2.py`, `nfmanifest.py`.
 - Outputs: `raw/noeffects/<V>-<n>/sheet.png` (+ `sheet-keyed.png`, `prompt.txt`), cut figures `raw/noeffects/cut/`.
+
+## Follow-up: enclosed magenta pockets
+
+The designer (2026-12-05): "the 2nd wolfkin wone has a smudge of magenta in the center. is that removable?" / "actually yea even the girl has it." Cause, by code: `key_magenta2` clears only magenta connected to the cell border (plus bright pockets whose median distance from the key is under 60). Small background pockets walled in by the figure (between an arm and the body, inside a grip, between the legs) are drawn darker or blended with the outline and keep their magenta (WN-2: 84 px at x674-679 y277-300, mean 170,13,147; 50 px at x701-705 y491-506, 180,7,99; 36 px at x1218-1223 y536-543). No image calls in this follow-up.
+
+**The key (`key_magenta3.py`, `key(rgb) -> (rgba, info, masks)`, the same signature as key_magenta2).** It runs key_magenta2 first and keeps its result, px for px, everywhere except within 8 px of a cleared pocket. Added step 2c, before the rim un-mix:
+- **Magenta hue:** min(R, B) >= 30 (any brightness above ink), hue 285-330 deg. Strict: G < 0.3 min(R, B). Loose: G < 0.6 min(R, B) (a pocket drawn lighter, such as XN-1's orchid pocket at 229,86,227). Purple below 285 deg and rose above 330 deg stay figure colours.
+- **Pockets:** the 8-connected regions of loose px on the figure, outside key_magenta2's 2 px outer rim, that hold at least one strict px (hysteresis).
+- **Cleared core:** the strict px that are at least half key (t = P.K/|K|^2 >= 0.5), plus every pocket px 2+ px from any clean figure px.
+- **Rim:** the pocket's other px and the 2 px round the core get key_magenta2's un-mix, glow un-mix and despills. One guard applies near pockets only: a rim px is un-mixed only if it lies on the key-to-outline line (residual within |C-K|/4). A light fur or skin px next to a pocket keeps its alpha, and the despill greys any tint.
+- **Not keyed:** a region over 400 px (a painted patch) and any region within 12 px of one (a fragment of the same patch). Both are listed in `info['skipped']`.
+- **Copying it:** key_magenta3 imports `key_magenta2` (key, is_mag, cyan_of, measure_mask; cells_of uses `lines.py`'s lines_arr). Copy all three, or inline key_magenta2.key. `key()` itself needs only numpy and scipy.
+- Two versions were dropped on the way:
+  - The first had no hysteresis: it left the light orchid pocket, and clearing every px with t >= 0.5 ate light plum.
+  - The second restricted the despills near pockets: fringe rose to 2-25 and pale to 32-293.
+
+**Results** (`k3measure.py` -> `raw/pockets/measures.json`). Magenta-ish: alpha > 0, G < 0.3 min(R,B), |R-B| < 0.5 max(R,B); bright: min(R,B) > 70, dark: 30-70. Px within 4 px of a cyan line are left out.
+
+| sheet | pockets keyed (px cleared) | magenta-ish k2 -> k3 (bright / dark) | on idle+hurt+attack k3 (bright / dark) | fringe / pale k3 | interior k2 -> k3 | opaque px removed vs k2 (in magenta regions / beyond) | flagged |
+|---|---|---|---|---|---|---|---|
+| WN-1 | 14 (123) | 71 / 70 -> 0 / 0 | 0 / 0 | 0 / 0 | 109 -> 12 | 124 (123 / 1) | 5 |
+| WN-2 | 21 (273) | 186 / 181 -> 0 / 2 | 0 / 2 | 0 / 0 | 282 -> 13 | 277 (266 / 11) | 7 |
+| XN-1 | 77 (477) | 128 / 203 -> 2 / 13 | 0 / 0 | 0 / 0 | 349 -> 99 | 382 (374 / 8) | 1 |
+| XN-2 | 90 (579) | 183 / 283 -> 0 / 28 | 0 / 6 | 0 / 0 | 368 -> 144 | 423 (396 / 27) | 4 |
+| WK-1 | 36 (353) | 164 / 82 -> 0 / 7 | 0 / 4 | 0 / 0 | 324 -> 0 | 307 (303 / 4) | 18 |
+| WK-2 | 20 (196) | 124 / 75 -> 3 / 2 | 0 / 1 | 0 / 0 | 322 -> 16 | 250 (238 / 12) | 8 |
+| WM-1 | 14 (58) | 51 / 58 -> 0 / 1 | 0 / 1 | 0 / 0 | 83 -> 3 | 65 (62 / 3) | 4 |
+| WM-2 | 8 (55) | 54 / 52 -> 2 / 5 | 1 / 3 | 0 / 0 | 119 -> 15 | 64 (63 / 1) | 3 |
+| WP-1 | 33 (395) | 244 / 169 -> 0 / 5 | 0 / 3 | 0 / 0 | 470 -> 21 | 385 (364 / 21) | 6 |
+| WP-2 | 37 (383) | 176 / 90 -> 2 / 7 | 2 / 3 | 0 / 0 | 290 -> 12 | 276 (272 / 4) | 10 |
+| XM-1 | 73 (605) | 189 / 259 -> 4 / 13 | 0 / 0 | 0 / 0 | 303 -> 11 | 516 (506 / 10) | 2 |
+| XM-2 | 69 (606) | 311 / 254 -> 1 / 11 | 1 / 2 | 0 / 0 | 606 -> 38 | 575 (547 / 28) | 5 |
+| XP-1 | 32 (107) | 16 / 64 -> 1 / 10 | 0 / 1 | 0 / 0 | 81 -> 55 | 90 (85 / 5) | 0 |
+| XP-2 | 50 (369) | 161 / 189 -> 2 / 11 | 0 / 4 | 0 / 0 | 319 -> 48 | 305 (296 / 9) | 1 |
+| PH-1 | 9 (49) | 30 / 17 -> 0 / 0 | 0 / 0 | 0 / 0 | 42 -> 1 | 42 (39 / 3) | 1 |
+
+- **The three named WN-2 pockets:** magenta-ish px 119 / 66 / 34 -> 0 / 0 / 0. Each is now a hole (71 / 37 / 22 px at alpha 0) with a soft ink rim (104 / 71 / 40 px at partial alpha).
+- **Bright magenta-ish px left:** 0 on all four no-effects sheets except XN-1 (2), and 0-4 on the magenta round. Every one is hue 330-333 (raspberry, e.g. 230,32,124 or 187,17,96) or 282-283 (purple). Both lie just outside the key's band on purpose: rose and purple are kept. On the cut frames that the game uses: 0-2.
+- **Dark left (min(R,B) 30-70):** 0-28. In XN-2 they are deep wine shading, 67,5,34 style, hue 330-335, 4-23 px inside the figure: the woman's own dark red cloth.
+- **Fringe 0 and pale 0** in all 15 sheets. Outline unchanged (0.94-1.00).
+- **Interior** (is_mag at alpha 255) drops 81-606 to 0-144. What is left is mostly desaturated mauve shading (median about 93,49,78; G too high to be a blend).
+- **Opaque px removed beyond the magenta regions:** 1-28 per sheet, against 42-575 removed inside them. These are rim px un-mixed to the outline at alpha under 128.
+- **Head sharpness of the re-cut frames:** unchanged (WN-2 idle 7884, k2 7885).
+- **Regions over 150 px:** one, WP-1 at x312 y582 (173 px). There are 75 regions with ringDark < 0.5, mostly in the magenta round's attack bursts (WK-1 18, WP-2 10).
+
+**Legit colours** (`k3legit.py` -> `raw/pockets/legit.json`; no merc so far wears pink or purple). Every red figure px of XN-1 and WN-2 (hue 345-15, saturation > 0.45) was hue-rotated. Lost = px opaque under key_magenta2 and not under key_magenta3. Greyed = px kept whose colour key_magenta3 moves by more than 40 beyond key_magenta2.
+
+| recolour | lost XN-1 / WN-2 | greyed XN-1 / WN-2 | key_magenta2's own greying at the outer edge (vs the drawn colour) |
+|---|---|---|---|
+| as drawn (red) | 0 / 0 | 7 / 25 | 1062 / 701 |
+| crimson 348 | 0 / 0 | 65 / 83 | |
+| rose 335 | 0 / 1 | 131 / 184 | 9265 / 5194 |
+| purple 280 | 1 / 5 | 228 / 356 | 13250 / 7757 |
+| violet 270 | 0 / 1 | 153 / 130 | |
+| plum (300, sat x0.45) | 0 / 19 | 125 / 234 | 6531 / 5411 |
+| pastel pink (340, sat x0.45) | 0 / 0 | 9 / 38 | |
+| light hot pink (330, sat x0.6) | 0 / 0 | 135 / 158 | 4458 / 3615 |
+| hot pink 330, full sat | 1482 / 868 | 7977 / 6598 | |
+| deep pink 320 | 2928 / 4892 | 6043 / 5121 | |
+| magenta 300 | 3887 / 6215 | 5981 / 6200 | |
+
+- **What the pocket rule keeps:** crimson, rose, purple, violet, plum, pastel and light hot pink cloth keep their pixels (at most 19 lost). Fully saturated pink and magenta at 300-330 deg (the colours the prompt bans) lose 0.9-6.2k px of about 70k.
+- **Greying round the pockets:** 65-356 px per sheet. This is key_magenta2's own despill reaching the new holes, unchanged.
+- **The bigger finding is key_magenta2's outer edge:** its 6 px is_mag despill and 3 px pale despill grey a rose, purple, plum or pink garment's edge band, 3.6k-13k px of about 70k. That cost exists before this follow-up. It matters for the first pink or purple merc and is not fixed here.
+
+**Haiku blind** (`k3blind.py`; 635 tiles in 159 images of 4: key_magenta2 and key_magenta3 crops at 4x round every pocket with 4+ cleared px, shuffled, plus 29 punched-hole positive controls; and the flagged regions on the raw sheet, background or character). Results go to `raw/pockets/blind-verdicts.json`, `blind-tally.json` and `flag-verdicts.json`.
+- **Pocket tiles, read once.** The tallies below count tiles Haiku called "smudge" (any magenta, pink or purple smudge or ring) and tiles it called "punched" (something looks cut away), out of n.
+  - No-effects sheets (98 locations): key_magenta2 smudge 54, punched 27; key_magenta3 smudge 20, punched 14.
+  - Magenta round (205 locations): key_magenta2 smudge 139, punched 89; key_magenta3 smudge 38, punched 49.
+  - The punched-hole controls were called punched in 27 of 29.
+- **Pairs (303 locations):**
+  - Haiku called a key_magenta3 tile smudged where its key_magenta2 tile was not in 21. By code those tiles hold 0 bright magenta-ish px. Several notes name pink on red cloth or a lavender glow line from the magenta round's effects.
+  - It called a key_magenta3 tile punched where key_magenta2 was not in 25 ("grey hole inside dark mass", "notch in dark outline"). That is the pocket now showing grey through, which is the intended gap. A few of these notes name a straight cut edge.
+  - Haiku reads key_magenta2's pockets as a smudge at 55-68% and key_magenta3's at 19-20%. Its "punched" read halves with key_magenta3 (no-effects 28% -> 14%), so the cleared pockets mostly read as natural gaps.
+- **Flagged regions** (75: the WP-1 region over 150 px and every region whose clean ring is under half dark ink; raw crop plus the region painted green, "background or character?", `raw/pockets/flag-verdicts.json`): background 51, character 24.
+  - The "character" ones are all small, 1-67 px ("pink inner ear or mouth-edge shading", "pink-red skin on the finger", "dark outline edge").
+  - 8 of them are on the no-effects sheets.
+  - They are candidates for a few px of drawn pink shading lost. Only their cores (strict magenta px at least half key) were cleared.
+
+**Verdict.**
+- **key_magenta3 removes the enclosed pockets:** bright magenta-ish px on the figure go from 16-311 to 0-4 per sheet (0 on the cut frames of three of the four no-effects runs). Fringe and pale stay 0. Away from the pockets the output is key_magenta2's, px for px.
+- **Legit cloth:** crimson, rose, purple, violet, plum and pastel pink keep their pixels. Saturated 300-330 deg pink and magenta, which the prompt bans, do not.
+- **Ready for cut.py as the magenta key, with one open point:** key_magenta2's own outer-edge despill, which greys pink and purple garment edges.
+- Lesson for docs/findings.md: a magenta key must also clear background walled in by the figure, and the model draws those pockets darker or lighter than the key, so they are found by hue (with hysteresis from a strict seed), not by distance from the key colour (E-0462 follow-up).
+
+**Files:**
+- Scripts: `key_magenta3.py`, `k3measure.py`, `k3legit.py`, `k3blind.py`, `k3art.py`, `k3manifest.py`.
+- Keyed sheets: `raw/<noeffects|magenta>/<id>/sheet-keyed-k3.png` (+ `-lines`). Cut frames: `raw/<set>/cut-k3/<id>/`.
+- Measures and reads: `raw/pockets/` (measures, legit recolours, Haiku images and verdicts).
+- `art/noeffects/face-nf-<id>-k3.png`, `strip-nf-<id>-k3.png`; records `nf-<id>-k3` (key "magenta3") in `art/noeffects/manifest.json`.
+
+## Live port (D-1245, 2026-12-05)
+
+The no-effects prompt, the opaque sheet call on `t-K-mag.png` (live `server/unitart/t-v76-mag.png`) and the key (`key_magenta2` + `key_magenta3` as `server/unitart/magenta_key.py`, `key_sheet`) went into the live redraw. The live key equals `sheet-keyed-k3.png` pixel for pixel on WN-1, WN-2, XN-1, XN-2 off the cyan lines (5-6 s a sheet).
+
+**One real redraw** (`live-redraw.mts Magic <dir>`, seed 2's first Magic merc, Morvexa Azurevein, a dragonkin woman with a dark orb; look seed 7; output `raw/live/m1-mxanchoo/`): the writer, the splash (transparent), the sheet (opaque), cut.py with its Haiku reads, 169 s, about $0.07.
+- No effect on the wind-up or the attack (Haiku on the keyed sheet on grey and a 2x crop); no pink fringe seen; outlines all round, the hair and tail edges thinner.
+- By code: 7 magenta-ish px on the keyed sheet (none within 2 px of an edge), 17 over every cut frame.
+- Head sharpness 3095 (hardEdge 0.225) against four transparent live sheets in the play folder, 1295 / 2126 / 1821 / 3715 (different characters, one sample: E-0462's own rounds are the evidence).
+- **Found and fixed:** the key turned each cyan line's soft edge into faint (alpha ~40) figure-coloured px beside it, which cut.py's line mask no longer saw: 2 px ghost strips on the frames that touch a line, and three "touch their edge" flags. `key_sheet` now clears every px under alpha 200 within 3 px of a line; the re-cut kept one such flag (idle-b).
+- **Found, older than the port:** every pose line fell back to the dealt ideas, as the writer named the gear "the dark orb" and the spec check wants "the black-water orb"; and one dealt attack idea still said "a small gleam at its tip" (removed, with a "gleaming" work frame). The check's gear-name rule goes to the v6 prompt pass (point 1058).
+- The image checks flagged the bottom row smaller and floating; older live sheets carry the same kinds of flags (44 reports in the play folder: 16 standing-size, 11 edge, 10 inside-cell, 5 one-size), so one sample does not tell.
+

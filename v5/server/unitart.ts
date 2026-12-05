@@ -1,6 +1,6 @@
 // D-1215 (docs/design/unit-art.md sections 4-6): one in-game unit art regenerate, end to end, Node only (the proxy server and the CLI).
 //   1 the suggestion deal, 2 the look write (gpt-6-luna medium, JSON mode; build, then the spec check's fallbacks), 3 the splash and faces
-//   (images/generations), 4 the sprite sheet (images/edits on t-v76.png with the splash), 5-10 cut.py (the cut, code checks, the Haiku
+//   (images/generations), 4 the sprite sheet (images/edits on t-v76-mag.png with the splash, opaque on magenta, keyed by cut.py), 5-10 cut.py (the cut, code checks, the Haiku
 //   height read, the frames on the game canvas, one Haiku check read per image, tools/fx-read.py), 11 saving.
 // Single-shot: no re-rolls, no retries (an invalid look answer or a failed image call ends the run with a plain error; nothing is kept).
 // Each run writes a new folder <dir>/<mercId>-<base36 time>/ (served as img/gen/<run>/): the 19 webps, u.fx.json, the raw splash.png and
@@ -336,7 +336,7 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
     }
     if (!keepsSprites) {
       step('Drawing the sprite sheet');
-      await image('sheet', 'The sprite sheet', pSheet, SHEET_SIZE, () => editImage(o.key, pSheet, [readFileSync(TEMPLATE), splash], SHEET_SIZE, f), 'sheet.png');
+      await image('sheet', 'The sprite sheet', pSheet, SHEET_SIZE, () => editImage(o.key, pSheet, [readFileSync(TEMPLATE), splash], SHEET_SIZE, f, undefined, 'opaque'), 'sheet.png');
     }
 
     const report = await runCut(run, input, o, step, part === 'full' ? 'all' : keepsSprites ? 'splash' : 'sheet');

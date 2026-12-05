@@ -331,8 +331,8 @@
   },
   {
    "id": "glow-over-palm",
-   "name": "focus in hand, magic over the palm",
-   "line": "feet apart, the focus upright in one hand, a small glow of magic floating over the other palm at chest height, eyes to the right",
+   "name": "focus in hand, the free palm raised",
+   "line": "feet apart, the focus upright in one hand, the other palm open and raised at chest height, eyes to the right",
    "temperaments": [
     "Serene",
     "Cold",
@@ -668,8 +668,8 @@
   },
   {
    "id": "focus-gathering",
-   "name": "focus up, power swelling at its tip",
-   "line": "feet set apart, the focus held up before the chest in both hands, the magic gathering into a swelling ball at its tip, eyes right",
+   "name": "focus raised before the chest, aimed",
+   "line": "feet set apart, the focus held up before the chest in both hands, its tip aimed right, eyes right",
    "temperaments": [
     "Serene",
     "Shy",
@@ -685,8 +685,8 @@
   },
   {
    "id": "palm-drawn-back",
-   "name": "spell forming over a drawn-back palm",
-   "line": "feet apart, the focus in one hand, the other hand drawn back beside the ear with a spell forming over the palm, eyes narrowed right",
+   "name": "a palm drawn back beside the ear",
+   "line": "feet apart, the focus in one hand, the other hand drawn back beside the ear with the palm open, eyes narrowed right",
    "temperaments": [
     "Menacing",
     "Schemer",
@@ -785,7 +785,7 @@
   {
    "id": "level-sweep",
    "name": "level sweep at full reach",
-   "line": "a level sweep to the right on a bent front leg, the weapon swung at full reach, a short bright arc at the blade, jaw set",
+   "line": "a level sweep to the right on a bent front leg, the weapon swung at full reach, jaw set",
    "temperaments": [
     "Serene",
     "Unruffled",
@@ -804,7 +804,7 @@
   {
    "id": "long-lunge-thrust",
    "name": "long lunge, thrust out level",
-   "line": "a long lunge to the right, back leg straight, the weapon thrust out level at full reach, a small gleam at its tip, eyes hard",
+   "line": "a long lunge to the right, back leg straight, the weapon thrust out level at full reach, eyes hard",
    "temperaments": [
     "Captured noble",
     "Charmer",
@@ -826,7 +826,7 @@
   {
    "id": "ground-smash",
    "name": "brought down two-handed into the ground",
-   "line": "stepping in from the left, the weapon brought down two-handed at full reach, a small burst where it strikes the ground, roaring",
+   "line": "stepping in from the left, the weapon brought down two-handed at full reach, its head striking the ground, roaring",
    "temperaments": [
     "Defiant",
     "Menacing",
@@ -845,7 +845,7 @@
   {
    "id": "rising-cut",
    "name": "rising cut on a forward step",
-   "line": "a rising cut to the right on a forward step, the weapon swept up from the hip to head height, a short curved trail at the blade",
+   "line": "a rising cut to the right on a forward step, the weapon swept up from the hip to head height",
    "temperaments": [
     "Cold",
     "Schemer",
@@ -864,7 +864,7 @@
   {
    "id": "twin-blade-whirl",
    "name": "whirling step, both blades out",
-   "line": "a whirling step to the right, both blades sweeping out at full reach one above the other, a short arc at each blade",
+   "line": "a whirling step to the right, both blades sweeping out at full reach one above the other",
    "temperaments": [
     "Charmer",
     "Dramatic",
@@ -880,7 +880,7 @@
   {
    "id": "low-claw-pounce",
    "name": "low pounce, claws raking",
-   "line": "a long low pounce to the right, the body stretched above the ground, both clawed hands raking forward at full reach, short claw trails at the fingertips",
+   "line": "a long low pounce to the right, the body stretched above the ground, both clawed hands raking forward at full reach, the claws spread",
    "temperaments": [
     "Menacing",
     "Obsessive",
@@ -964,8 +964,8 @@
   },
   {
    "id": "gun-blast",
-   "name": "fired with flash and smoke",
-   "line": "braced on the left with the feet wide, the gun fired level to the right, a small muzzle flash and a puff of smoke at the barrel",
+   "name": "fired level, braced for the recoil",
+   "line": "braced on the left with the feet wide, the gun fired level to the right, the arms jolted by the recoil",
    "temperaments": [
     "Defiant",
     "Unruffled",
@@ -998,8 +998,8 @@
   },
   {
    "id": "spell-stream",
-   "name": "focus thrust out, a stream of magic",
-   "line": "standing on the left, feet apart, the focus thrust out to the right, a short burst of the element just leaving its tip",
+   "name": "focus thrust out at full reach",
+   "line": "standing on the left, feet apart, the focus thrust out to the right at full reach, the free hand flung back",
    "temperaments": [
     "Menacing",
     "Serene",
@@ -1034,7 +1034,7 @@
   {
    "id": "lash-crack",
    "name": "lash or rope cracked out level",
-   "line": "feet set apart on the left, the whip, chain or rope flung out level to the right, a small burst where its end snaps",
+   "line": "feet set apart on the left, the whip, chain or rope flung out level to the right, its end snapping taut at full reach",
    "temperaments": [
     "Shy",
     "Menacing",
@@ -1256,8 +1256,8 @@
   },
   {
    "id": "magic-scatters",
-   "name": "focus raised, its magic scattering",
-   "line": "pushed back onto one heel, the focus raised before the face, its magic scattering, wincing; his robe rips open, her hem tears below the knee",
+   "name": "focus raised to shield the face",
+   "line": "pushed back onto one heel, the focus raised before the face, wincing; his robe rips open, her hem tears below the knee",
    "temperaments": [
     "Serene",
     "Shy",
@@ -1472,8 +1472,8 @@
   },
   {
    "id": "ta-da-flourish",
-   "name": "showman's ta-da with sparks",
-   "line": "feet apart, the free hand flung out at chest height in a showman's ta-da, sparks popping round, the weapon in the other hand, a huge grin",
+   "name": "showman's ta-da",
+   "line": "feet apart, the free hand flung out at chest height in a showman's ta-da, the weapon in the other hand, a huge grin",
    "temperaments": [
     "Dramatic",
     "Cheerful survivor",
@@ -1681,8 +1681,8 @@
   },
   {
    "id": "magic-flares",
-   "name": "focus up, the magic flaring hard",
-   "line": "feet planted, the focus held up before the chest, its magic flaring hard and creeping out from the feet, eyes glowing, staring right",
+   "name": "focus up before the chest, staring hard",
+   "line": "feet planted, the focus held up before the chest in both hands, staring right, unblinking",
    "temperaments": [
     "Serene",
     "Devoted",
@@ -1871,8 +1871,8 @@
   },
   {
    "id": "long-pipe",
-   "name": "a smoke ring from a long pipe",
-   "line": "Sitting with one knee up, one long-stemmed pipe at the lips, a slow smoke ring drifting up, the weapon leaning upright against the shoulder, eyes half-lidded.",
+   "name": "a long pipe at the lips",
+   "line": "Sitting with one knee up, one long-stemmed pipe at the lips, the weapon leaning upright against the shoulder, eyes half-lidded.",
    "temperaments": [
     "Unruffled",
     "Cold",
@@ -2087,7 +2087,7 @@
   {
    "id": "cross-legged-sip",
    "name": "a small cup, sitting cross-legged",
-   "line": "Sitting cross-legged, one small cup held in both hands at the chest, steam curling up, the weapon leaning upright against the shoulder. A: a small sip, eyes closed / B: the cup lowered, a contented sigh",
+   "line": "Sitting cross-legged, one small cup held in both hands at the chest, the weapon leaning upright against the shoulder. A: a small sip, eyes closed / B: the cup lowered, a contented sigh",
    "temperaments": [
     "Captured noble",
     "Unruffled",
@@ -2268,7 +2268,7 @@
    {
     "id": "flask-over-a-candle",
     "name": "a flask heated over a candle",
-    "line": "Standing, feet apart, one small flask held over the candle in the other hand, the weapon slung on the back, squinting at the bubbles. A: the flask over the candle, bubbling / B: the flask lifted to eye level, the candle below, steam puffing",
+    "line": "Standing, feet apart, one small flask held over the candle in the other hand, the weapon slung on the back, squinting at the bubbles. A: the flask over the candle, bubbling / B: the flask lifted to eye level, the candle below",
     "temperaments": [
      "Captured noble",
      "Obsessive",
@@ -2529,7 +2529,7 @@
    {
     "id": "stirring-the-pot",
     "name": "stirring a pot with a ladle",
-    "line": "Standing, feet apart over one small pot at the boots, stirring it with a long ladle, the weapon slung on the back, sniffing the steam. A: the ladle pushed round the pot / B: the ladle lifted to the lips, a taste",
+    "line": "Standing, feet apart over one small pot at the boots, stirring it with a long ladle, the weapon slung on the back, sniffing it. A: the ladle pushed round the pot / B: the ladle lifted to the lips, a taste",
     "temperaments": [
      "Docile",
      "Unruffled",
@@ -2708,7 +2708,7 @@
    {
     "id": "wringing-a-towel",
     "name": "wringing a bath towel",
-    "line": "Kneeling upright on both knees, wringing one towel over a small wooden bucket, the weapon slung on the back, cheeks pink from the steam. A: the towel twisted over the bucket / B: the towel shaken out, water dripping into the bucket",
+    "line": "Kneeling upright on both knees, wringing one towel over a small wooden bucket, the weapon slung on the back, cheeks pink. A: the towel twisted over the bucket / B: the towel shaken out, water dripping into the bucket",
     "temperaments": [
      "Unruffled",
      "Charmer",
@@ -2720,7 +2720,7 @@
    {
     "id": "heating-a-blade",
     "name": "heating a small blade clean",
-    "line": "Standing, feet apart, one small knife's blade held in the flame of a candle in the other hand, the weapon slung on the back. A: the knife's blade in the candle flame / B: the knife lifted, the blade glowing, the candle steady",
+    "line": "Standing, feet apart, one small knife's blade held in the flame of a candle in the other hand, the weapon slung on the back. A: the knife's blade in the candle flame / B: the knife lifted, the blade red-hot, the candle steady",
     "temperaments": [
      "Menacing",
      "Cold",
@@ -2733,7 +2733,7 @@
    {
     "id": "shaking-a-tonic",
     "name": "shaking a tonic bottle",
-    "line": "Standing, feet apart, one small bottle of tonic shaken beside the ear, the weapon slung on the back, listening. A: the bottle shaken hard by the ear / B: the bottle held still, peering at its glow",
+    "line": "Standing, feet apart, one small bottle of tonic shaken beside the ear, the weapon slung on the back, listening. A: the bottle shaken hard by the ear / B: the bottle held still, peering into it",
     "temperaments": [
      "Cheerful survivor",
      "Fearful",
@@ -2744,7 +2744,7 @@
    {
     "id": "warming-a-poultice",
     "name": "warming a cloth poultice",
-    "line": "Kneeling on one knee, one folded cloth poultice held between both palms at chest height, the weapon slung on the back, eyes closed. A: the poultice pressed between the palms / B: the palms opened, steam rising off the poultice",
+    "line": "Kneeling on one knee, one folded cloth poultice held between both palms at chest height, the weapon slung on the back, eyes closed. A: the poultice pressed between the palms / B: the palms opened",
     "temperaments": [
      "Serene",
      "Devoted",
@@ -2964,7 +2964,7 @@
    {
     "id": "pick-into-a-rock",
     "name": "swinging the pickaxe into a rock",
-    "line": "Standing, feet apart over one small rock, the pickaxe in both hands, the weapon slung on the back, jaw set. A: the pickaxe drawn back to shoulder height over the rock / B: the pickaxe struck into the rock, chips flying",
+    "line": "Standing, feet apart over one small rock, the pickaxe in both hands, the weapon slung on the back, jaw set. A: the pickaxe drawn back to shoulder height over the rock / B: the pickaxe struck into the rock",
     "temperaments": [
      "Defiant",
      "Enduring",
@@ -3011,7 +3011,7 @@
    {
     "id": "washing-ore",
     "name": "washing ore in a bucket",
-    "line": "Kneeling on one knee beside one small bucket of water, washing one lump of ore in both hands, the weapon slung on the back, calm. A: the ore dipped into the bucket / B: the ore lifted out of the bucket, dripping, glinting",
+    "line": "Kneeling on one knee beside one small bucket of water, washing one lump of ore in both hands, the weapon slung on the back, calm. A: the ore dipped into the bucket / B: the ore lifted out of the bucket, dripping",
     "temperaments": [
      "Serene",
      "Resigned",
@@ -3235,7 +3235,7 @@
    {
     "id": "hammer-on-the-anvil",
     "name": "hammering a bar on the anvil",
-    "line": "Standing, feet apart over one small anvil, the tongs holding a glowing bar on it, the hammer in hand, the weapon slung on the back. A: the hammer drawn up to head height over the anvil / B: the hammer struck down on the glowing bar, sparks flying",
+    "line": "Standing, feet apart over one small anvil, the tongs holding a red-hot bar on it, the hammer in hand, the weapon slung on the back. A: the hammer drawn up to head height over the anvil / B: the hammer struck down on the red-hot bar",
     "temperaments": [
      "Enduring",
      "Defiant",
@@ -3247,7 +3247,7 @@
    {
     "id": "quenching-a-blade",
     "name": "quenching a glowing blade",
-    "line": "Standing, feet apart over one small bucket of water, the tongs holding a glowing blade, the weapon slung on the back, a cool stare. A: the glowing blade held over the bucket / B: the blade plunged into the bucket, steam bursting up",
+    "line": "Standing, feet apart over one small bucket of water, the tongs holding a red-hot blade, the weapon slung on the back, a cool stare. A: the red-hot blade held over the bucket / B: the blade plunged into the bucket",
     "temperaments": [
      "Cold",
      "Serene",
@@ -3283,7 +3283,7 @@
    {
     "id": "oiling-a-spearhead",
     "name": "oiling a spearhead for the rack",
-    "line": "Standing, feet apart, one company spearhead laid across the forearm, rubbing it with an oiled rag, the weapon slung on the back, unhurried. A: the rag pressed to the spearhead / B: the rag drawn off, the spearhead gleaming",
+    "line": "Standing, feet apart, one company spearhead laid across the forearm, rubbing it with an oiled rag, the weapon slung on the back, unhurried. A: the rag pressed to the spearhead / B: the rag drawn off, the spearhead polished",
     "temperaments": [
      "Unruffled",
      "Captured noble",

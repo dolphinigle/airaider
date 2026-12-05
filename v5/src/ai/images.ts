@@ -68,10 +68,11 @@ export function generateImage(key: string, prompt: string, f: Fetch = fetch, siz
   })));
 }
 
-/** images/edits: the input pngs in order (the template first, then the look reference), one transparent png at quality medium. */
-export function editImage(key: string, prompt: string, images: Buffer[], size: string, f: Fetch = fetch, timeoutMs = 180_000) {
+/** images/edits: the input pngs in order (the template first, then the look reference), one png at quality medium. The sprite sheet
+ *  asks for 'opaque' (D-1103 point 1057, E-0462: transparent output makes the sheet's sprites soft; it is drawn on magenta and keyed). */
+export function editImage(key: string, prompt: string, images: Buffer[], size: string, f: Fetch = fetch, timeoutMs = 180_000, background: 'transparent' | 'opaque' = 'transparent') {
   const fd = new FormData();
-  for (const [k, v] of Object.entries({ model: IMAGE_MODEL, prompt, size, quality: IMAGE_QUALITY, background: 'transparent', output_format: 'png' })) fd.append(k, v);
+  for (const [k, v] of Object.entries({ model: IMAGE_MODEL, prompt, size, quality: IMAGE_QUALITY, background, output_format: 'png' })) fd.append(k, v);
   images.forEach((b, i) => fd.append('image[]', new Blob([new Uint8Array(b)], { type: 'image/png' }), `image${i + 1}.png`));
   return timed(timeoutMs, async signal => imageReply(await f(`${IMAGES_URL}/edits`, { method: 'POST', signal, headers: { authorization: `Bearer ${key}` }, body: fd })));
 }

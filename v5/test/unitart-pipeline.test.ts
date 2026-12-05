@@ -117,6 +117,9 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
     expect(steps.map(s => s[2])).toEqual(['Choosing ideas', 'Writing the look', 'Drawing splash and faces', 'Drawing the sprite sheet',
       'Cutting', 'Checking', 'Reading height', 'Scaling the frames', 'Checking the images', 'Reading effects', 'Saving']);
     expect(asked.map(a => a.url.split('/').pop())).toEqual(['completions', 'generations', 'edits']);
+    // D-1103 point 1057: the splash stays transparent, the sheet is drawn opaque on the magenta template
+    expect(JSON.parse(asked[1]!.body as string).background).toBe('transparent');
+    expect((asked[2]!.body as FormData).get('background')).toBe('opaque');
     const chat = JSON.parse(asked[0]!.body as string);
     expect(chat).toMatchObject({ model: 'gpt-6-luna', reasoning_effort: 'medium', response_format: { type: 'json_object' } });
 
@@ -350,4 +353,23 @@ describe('D-1103 point 915: cut.py\'s Haiku calls in the AI log (a stub cut: no 
     expect(logged[5]!.error).toBe('timeout');
     expect(logged[6]).toMatchObject({ cost: 'subscription', listUsd: 0.004, ms: 9000, raw: '{"ok":true,"flags":[]}' });
   });
+});
+
+// D-1245 (E-0462): the live sheet comes back opaque on magenta; cut.py keys it (magenta_key.py) before the cut, the cyan lines kept for
+// the cell finder. Here E-0429's transparent Firoz sheet is laid flat on #FF00FF (a stand-in for the model's opaque draw).
+describe.skipIf(!RAW || !py)('D-1245: cut.py keys an opaque magenta sheet', () => {
+  it('cuts all 14 frames from it, writes sheet-keyed.png and the key in the report', () => {
+    const run = mkdtempSync(join(tmpdir(), 'unitart-mag-')); tmp.push(run);
+    const flat = spawnSync('python3', ['-c', `import sys; from PIL import Image
+im = Image.open(sys.argv[1]).convert('RGBA'); bg = Image.new('RGBA', im.size, (255, 0, 255, 255)); bg.alpha_composite(im); bg.convert('RGB').save(sys.argv[2])`,
+      resolve(RAW!, 'art/firoz-v76-sheet.png'), join(run, 'sheet.png')]);
+    expect(flat.status).toBe(0);
+    writeFileSync(join(run, 'splash.png'), readFileSync(resolve(RAW!, 'sep/firoz-v76.png')));
+    const p = spawnSync('python3', [resolve('server/unitart/cut.py'), run, '177', '--no-ai', '--no-fx'], { encoding: 'utf8', env: { ...process.env, UNITART_READ: FIXTURE }, timeout: 120_000 });
+    expect(p.status, p.stderr).toBe(0);
+    const files = readdirSync(run), report = JSON.parse(readFileSync(join(run, 'report.json'), 'utf8'));
+    for (const n of SHEET_FILES.filter(f => f.startsWith('u-') && f.endsWith('.webp'))) expect(files).toContain(n);
+    expect(files).toContain('sheet-keyed.png');
+    expect(report.key.K[0]).toBeGreaterThan(240); expect(report.key.bgShare).toBeGreaterThan(0.3);
+  }, 150_000);
 });

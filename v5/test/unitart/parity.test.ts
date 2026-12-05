@@ -27,6 +27,15 @@ const raw = (p: string) => readFileSync(resolve(RAW!, p), 'utf8');
  *  is still E-0429's word for word. */
 const noInk = (p: string): string => p.split('\n').filter(l => !l.startsWith('Ink and paint: ')).join('\n');
 const pre919 = (p: string): string => noInk(p.replace(', a rough layout guide', '')).split('\n').filter(l => !l.startsWith('Sharpness: ')).join('\n');
+/** D-1103 point 1057 (E-0462, magenta, no effects drawn): the sheet's four changed phrases back to E-0429's, its Effects line dropped,
+ *  its magenta Background line back to the transparent one. */
+const PRE1057: [string, string][] = [
+  ['keeping its thin cyan separator lines exactly where they are. Each', 'keeping its thin cyan separator lines exactly where they are and the cells\' backgrounds transparent. Each'],
+  ['how far the attack reaches (its burst shape only marks that reach): replace it with the character in that cell\'s pose, and leave no stand-in and no burst.', 'how far the attack\'s burst reaches: replace it with the character in that cell\'s pose, and leave no stand-in.'],
+  ['The wind-up and the attack are shown by the pose and the weapon alone, well inside the cell.', 'The wind-up and the attack show at most a short burst just leaving the hand or weapon, well inside the cell, like the wide cell\'s stand-in burst; the game adds the big effects later.'],
+];
+const pre1057 = (p: string): string => PRE1057.reduce((s, [now, then]) => { expect(s).toContain(now); return s.replace(now, then); }, p).split('\n')
+  .filter(l => !l.startsWith('Effects: ')).map(l => l.startsWith('Background: ') ? 'Background: transparent in every cell; the image holds only the cyan separator lines, the figures, their tools and small effects.' : l).join('\n');
 
 describe.skipIf(!RAW)('E-0429 v76 prompts, word for word', () => {
   if (!RAW) console.warn('parity skipped: E-0429 raw/ (the rendered v76 prompts) is not in this checkout or ../airaider');
@@ -36,7 +45,7 @@ describe.skipIf(!RAW)('E-0429 v76 prompts, word for word', () => {
       expect(noInk(splashPrompt({ ...sp0, faces: tidy(sp0).faces }))).toBe(raw(`sep/${m}-v76-prompt.txt`));
     });
     it(`${m}: the sheet prompt`, () => {
-      expect(pre919(sheetPrompt(v76spec(drawn(m), m)))).toBe(raw(`art/${m}-v76-sheet-prompt.txt`));
+      expect(pre919(pre1057(sheetPrompt(v76spec(drawn(m), m))))).toBe(raw(`art/${m}-v76-sheet-prompt.txt`));
     });
   }
 });

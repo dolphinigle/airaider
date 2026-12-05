@@ -808,5 +808,405 @@
    "red": 0.2323
   },
   "note": "Haiku effect drawn (wind-up, attack; 2 reads each): 0 yes of 4. Haiku pink edge (tiles: idle head top, idle left, hurt right, attack tip): read 1 yes [3] (Tile 3 shows a faint lavender tint in the light cloth inside the figure, while the outer edges of all four tiles look clean; this is a low-confidence read at this zoom.); read 2 yes [3] (Tile 3 shows a faint lavender tint on the pale cloth along the left and lower edges, while tiles 1, 2 and 4 look clean.)"
+ },
+ {
+  "id": "nf-WN-1-k3",
+  "label": "Magenta + black outline, no effects drawn: wolfkin two-hander, t-v76 layout with magenta cells #1, keyed with key_magenta3 (enclosed pockets cleared)",
+  "factors": {
+   "P": "nobg+magenta-outline+noeffects",
+   "T": "K",
+   "B": "op",
+   "char": "wolfkin"
+  },
+  "sample": 1,
+  "face": "face-nf-WN-1-k3.png",
+  "strip": "strip-nf-WN-1-k3.png",
+  "headSharp": 5737,
+  "hardEdge": 0.495,
+  "headRatio": 0.23,
+  "cost": 0.03768,
+  "frames": {
+   "idle": {
+    "headSharp": 5785,
+    "hardEdge": 0.505,
+    "figSharp": 4068
+   },
+   "hurt": {
+    "headSharp": 5917,
+    "hardEdge": 0.506,
+    "figSharp": 5302
+   },
+   "attack": {
+    "headSharp": 5509,
+    "hardEdge": 0.475,
+    "figSharp": 3422
+   }
+  },
+  "key": "magenta3",
+  "palette": {
+   "pink": 0.0026,
+   "purple": 0.0001,
+   "blue": 0.0038,
+   "red": 0.1739
+  },
+  "note": "key_magenta3: 14 pockets keyed (123 px cleared); magenta-ish px left 71 -> 0 (dark 70 -> 0); fringe 0, pale 0; opaque px removed vs key_magenta2 124 (1 beyond the magenta regions). Haiku blind pocket tiles (smudge / punched of n): key_magenta2 5/5 of 5, key_magenta3 2/3 of 5. Flagged regions read by Haiku: 5, background 3.",
+  "keyStats": {
+   "k2": {
+    "magLeft": 71,
+    "magLeftDark": 70,
+    "fringe": 0,
+    "paleFringe": 0,
+    "interior": 109,
+    "outline": 0.997,
+    "figPx": 585017
+   },
+   "k3": {
+    "magLeft": 0,
+    "magLeftDark": 0,
+    "fringe": 0,
+    "paleFringe": 0,
+    "interior": 12,
+    "outline": 0.997,
+    "figPx": 584891,
+    "outlineMin": 0.97,
+    "framesWithFringe": 0
+   },
+   "regions": 14,
+   "core": 123,
+   "removed": 124,
+   "removedInPocket": 123,
+   "removedBeyond": 1,
+   "framesMagLeft": {
+    "idle": [
+     0,
+     0
+    ],
+    "hurt": [
+     0,
+     0
+    ],
+    "attack": [
+     0,
+     0
+    ]
+   }
+  },
+  "pockets": {
+   "k2": {
+    "n": 5,
+    "smudge": 5,
+    "punched": 5
+   },
+   "k3": {
+    "n": 5,
+    "smudge": 2,
+    "punched": 3
+   },
+   "control-punched": {
+    "n": 2,
+    "smudge": 0,
+    "punched": 2
+   }
+  }
+ },
+ {
+  "id": "nf-WN-2-k3",
+  "label": "Magenta + black outline, no effects drawn: wolfkin two-hander, t-v76 layout with magenta cells #2, keyed with key_magenta3 (enclosed pockets cleared)",
+  "factors": {
+   "P": "nobg+magenta-outline+noeffects",
+   "T": "K",
+   "B": "op",
+   "char": "wolfkin"
+  },
+  "sample": 2,
+  "face": "face-nf-WN-2-k3.png",
+  "strip": "strip-nf-WN-2-k3.png",
+  "headSharp": 6991,
+  "hardEdge": 0.47,
+  "headRatio": 0.212,
+  "cost": 0.03768,
+  "frames": {
+   "idle": {
+    "headSharp": 7884,
+    "hardEdge": 0.507,
+    "figSharp": 4871
+   },
+   "hurt": {
+    "headSharp": 6377,
+    "hardEdge": 0.439,
+    "figSharp": 6747
+   },
+   "attack": {
+    "headSharp": 6712,
+    "hardEdge": 0.463,
+    "figSharp": 4080
+   }
+  },
+  "key": "magenta3",
+  "palette": {
+   "pink": 0.0054,
+   "purple": 0.0001,
+   "blue": 0.0082,
+   "red": 0.1865
+  },
+  "note": "key_magenta3: 21 pockets keyed (273 px cleared); magenta-ish px left 186 -> 0 (dark 181 -> 2); fringe 0, pale 0; opaque px removed vs key_magenta2 277 (11 beyond the magenta regions). Haiku blind pocket tiles (smudge / punched of n): key_magenta2 8/7 of 12, key_magenta3 0/1 of 12. Flagged regions read by Haiku: 7, background 4.",
+  "keyStats": {
+   "k2": {
+    "magLeft": 186,
+    "magLeftDark": 181,
+    "fringe": 0,
+    "paleFringe": 0,
+    "interior": 282,
+    "outline": 1.0,
+    "figPx": 598008
+   },
+   "k3": {
+    "magLeft": 0,
+    "magLeftDark": 2,
+    "fringe": 0,
+    "paleFringe": 0,
+    "interior": 13,
+    "outline": 1.0,
+    "figPx": 597731,
+    "outlineMin": 0.998,
+    "framesWithFringe": 0
+   },
+   "regions": 21,
+   "core": 273,
+   "removed": 277,
+   "removedInPocket": 266,
+   "removedBeyond": 11,
+   "framesMagLeft": {
+    "idle": [
+     0,
+     0
+    ],
+    "hurt": [
+     0,
+     2
+    ],
+    "attack": [
+     0,
+     0
+    ]
+   }
+  },
+  "pockets": {
+   "k3": {
+    "n": 12,
+    "smudge": 0,
+    "punched": 1
+   },
+   "k2": {
+    "n": 12,
+    "smudge": 8,
+    "punched": 7
+   },
+   "control-punched": {
+    "n": 2,
+    "smudge": 0,
+    "punched": 2
+   }
+  }
+ },
+ {
+  "id": "nf-XN-1-k3",
+  "label": "Magenta + black outline, no effects drawn: southerner woman m17, t-v76 layout with magenta cells #1, keyed with key_magenta3 (enclosed pockets cleared)",
+  "factors": {
+   "P": "nobg+magenta-outline+noeffects",
+   "T": "K",
+   "B": "op",
+   "char": "m17"
+  },
+  "sample": 1,
+  "face": "face-nf-XN-1-k3.png",
+  "strip": "strip-nf-XN-1-k3.png",
+  "headSharp": 4687,
+  "hardEdge": 0.336,
+  "headRatio": 0.245,
+  "cost": 0.03623,
+  "frames": {
+   "idle": {
+    "headSharp": 5024,
+    "hardEdge": 0.381,
+    "figSharp": 4199
+   },
+   "hurt": {
+    "headSharp": 4598,
+    "hardEdge": 0.328,
+    "figSharp": 4781
+   },
+   "attack": {
+    "headSharp": 4440,
+    "hardEdge": 0.299,
+    "figSharp": 3529
+   }
+  },
+  "key": "magenta3",
+  "palette": {
+   "pink": 0.0064,
+   "purple": 0.0007,
+   "blue": 0.0128,
+   "red": 0.206
+  },
+  "note": "key_magenta3: 77 pockets keyed (477 px cleared); magenta-ish px left 128 -> 2 (dark 203 -> 13); fringe 0, pale 0; opaque px removed vs key_magenta2 382 (8 beyond the magenta regions). Haiku blind pocket tiles (smudge / punched of n): key_magenta2 21/7 of 39, key_magenta3 13/2 of 39. Flagged regions read by Haiku: 1, background 1.",
+  "keyStats": {
+   "k2": {
+    "magLeft": 128,
+    "magLeftDark": 203,
+    "fringe": 0,
+    "paleFringe": 0,
+    "interior": 349,
+    "outline": 1.0,
+    "figPx": 439121
+   },
+   "k3": {
+    "magLeft": 2,
+    "magLeftDark": 13,
+    "fringe": 0,
+    "paleFringe": 0,
+    "interior": 99,
+    "outline": 1.0,
+    "figPx": 438741,
+    "outlineMin": 0.999,
+    "framesWithFringe": 0
+   },
+   "regions": 77,
+   "core": 477,
+   "removed": 382,
+   "removedInPocket": 374,
+   "removedBeyond": 8,
+   "framesMagLeft": {
+    "idle": [
+     0,
+     0
+    ],
+    "hurt": [
+     0,
+     0
+    ],
+    "attack": [
+     0,
+     0
+    ]
+   }
+  },
+  "pockets": {
+   "k3": {
+    "n": 39,
+    "smudge": 13,
+    "punched": 2
+   },
+   "k2": {
+    "n": 39,
+    "smudge": 21,
+    "punched": 7
+   },
+   "control-punched": {
+    "n": 2,
+    "smudge": 0,
+    "punched": 2
+   }
+  }
+ },
+ {
+  "id": "nf-XN-2-k3",
+  "label": "Magenta + black outline, no effects drawn: southerner woman m17, t-v76 layout with magenta cells #2, keyed with key_magenta3 (enclosed pockets cleared)",
+  "factors": {
+   "P": "nobg+magenta-outline+noeffects",
+   "T": "K",
+   "B": "op",
+   "char": "m17"
+  },
+  "sample": 2,
+  "face": "face-nf-XN-2-k3.png",
+  "strip": "strip-nf-XN-2-k3.png",
+  "headSharp": 3915,
+  "hardEdge": 0.298,
+  "headRatio": 0.235,
+  "cost": 0.03623,
+  "frames": {
+   "idle": {
+    "headSharp": 3906,
+    "hardEdge": 0.327,
+    "figSharp": 3725
+   },
+   "hurt": {
+    "headSharp": 4259,
+    "hardEdge": 0.309,
+    "figSharp": 4880
+   },
+   "attack": {
+    "headSharp": 3580,
+    "hardEdge": 0.257,
+    "figSharp": 3188
+   }
+  },
+  "key": "magenta3",
+  "palette": {
+   "pink": 0.0101,
+   "purple": 0.0009,
+   "blue": 0.0122,
+   "red": 0.2323
+  },
+  "note": "key_magenta3: 90 pockets keyed (579 px cleared); magenta-ish px left 183 -> 0 (dark 283 -> 28); fringe 0, pale 0; opaque px removed vs key_magenta2 423 (27 beyond the magenta regions). Haiku blind pocket tiles (smudge / punched of n): key_magenta2 20/8 of 42, key_magenta3 5/8 of 42. Flagged regions read by Haiku: 4, background 1.",
+  "keyStats": {
+   "k2": {
+    "magLeft": 183,
+    "magLeftDark": 283,
+    "fringe": 0,
+    "paleFringe": 0,
+    "interior": 368,
+    "outline": 1.0,
+    "figPx": 457410
+   },
+   "k3": {
+    "magLeft": 0,
+    "magLeftDark": 28,
+    "fringe": 0,
+    "paleFringe": 0,
+    "interior": 144,
+    "outline": 1.0,
+    "figPx": 456992,
+    "outlineMin": 1.0,
+    "framesWithFringe": 0
+   },
+   "regions": 90,
+   "core": 579,
+   "removed": 423,
+   "removedInPocket": 396,
+   "removedBeyond": 27,
+   "framesMagLeft": {
+    "idle": [
+     0,
+     3
+    ],
+    "hurt": [
+     0,
+     2
+    ],
+    "attack": [
+     0,
+     1
+    ]
+   }
+  },
+  "pockets": {
+   "k2": {
+    "n": 42,
+    "smudge": 20,
+    "punched": 8
+   },
+   "k3": {
+    "n": 42,
+    "smudge": 5,
+    "punched": 8
+   },
+   "control-punched": {
+    "n": 2,
+    "smudge": 1,
+    "punched": 2
+   }
+  }
  }
 ]

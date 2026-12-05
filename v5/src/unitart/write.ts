@@ -97,7 +97,7 @@ function poseRules(m: ArtInput, p: Parts, full: boolean): string[] {
     : bodyWeapon
     ? `Show ${noun} in every pose, bared, curled or flexed: they are part of ${his} body.`
     : `Name ${noun} and its place in every pose: in hand, at the hip, slung on the back, or leaning upright against the body.` + (weapon ? '' : ` ${capitalize(his)} tool is both ${his} weapon and ${his} work tool.`);
-  const narrow = 'Every other box except the attack is narrow, taller than wide: long weapons stand upright close to the body, and hands, weapons and effects stay at head height or lower.';
+  const narrow = 'Every other box except the attack is narrow, taller than wide: long weapons stand upright close to the body, and hands and weapons stay at head height or lower.';
   return [
     `Each pose line is 15 to 30 words and says the stance with the feet, where each hand is, where ${noun} ${bodyWeapon ? 'are' : 'is'}, and the look on the face.`,
     companion
@@ -108,7 +108,7 @@ function poseRules(m: ArtInput, p: Parts, full: boolean): string[] {
     place,
     `The same outfit in every pose. Only hurt changes it, and the hurt line says what tears: ${hurt}.`,
     ...(full ? ['splash: a big dynamic full-body pose, moving across or to the side, the face to the viewer, no scenery.'] : []),
-    'attack and windup are one pair: choose the attack first (the body on the left, the strike or shot reaching right; any spell or weapon effect only a short burst just leaving the hand or weapon, as the game adds the big effects), then a windup in the same stance with the weapon or spell drawn back upright or across the body.',
+    'attack and windup are one pair: choose the attack first (the body on the left, the strike or shot reaching right, shown by the pose and the weapon alone: the game draws every spell and effect), then a windup in the same stance with the weapon or casting hand drawn back upright or across the body.',
     'rest: a compact sitting, kneeling, leaning or standing rest about as wide as standing; frame A and frame B are one small change each (a sip, then a sigh). In a skirt: seiza or legs folded to one side.',
     'work: the trade\'s real job with one tool and at most one small object; frame A and frame B are the two ends of one motion, each naming the tool and the object.',
     'For rest and work, "line" holds the pose, and the two frames go in "a" and "b".',

@@ -355,6 +355,11 @@ def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=False, a
         splash_source = np.asarray(Image.open(sp_path).convert('RGBA')) if splash_rgba is None else splash_rgba
         splash = splash_gaps(splash_source, rundir)
     im = np.asarray(Image.open(sh_path).convert('RGBA')) if sheet_rgba is None else sheet_rgba
+    sheet_seen = sh_path
+    if sheet_rgba is None and int(im[..., 3].min()) == 255:  # D-1245: an opaque sheet drawn on magenta is keyed first (art drawn before has alpha)
+        sys.path.insert(0, HERE); from magenta_key import key_sheet
+        im, report['key'] = key_sheet(im[..., :3])
+        sheet_seen = os.path.join(rundir, 'sheet-keyed.png'); Image.fromarray(im, 'RGBA').save(sheet_seen)
     H, W = im.shape[:2]
     cells, rows, lines, d_h, bcy = cells_of(im)
     if len(cells) != len(NAMES): print(f'{len(cells)} cells found, {len(NAMES)} expected', file=sys.stderr); sys.exit(4)
@@ -439,7 +444,7 @@ def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=False, a
         strip = Image.new('RGBA', (sum(f.width for f in frs) + 16 * (len(frs) - 1), round(CH * 0.75))); x = 0
         for f in frs: strip.paste(f, (x, 0)); x += f.width + 16
         hk = {**({'splash': ask_checks([(on_grey(Image.open(sp_path)), 'image/png')], SPLASH_Q, no_ai)} if part == 'all' else {}),
-              'sheet': ask_checks([(on_grey(Image.open(sh_path)), 'image/png'), (on_grey(strip), 'image/png')], SHEET_Q, no_ai)}
+              'sheet': ask_checks([(on_grey(Image.open(sheet_seen)), 'image/png'), (on_grey(strip), 'image/png')], SHEET_Q, no_ai)}
         for k, v in hk.items():
             for x in v.get('no', []):
                 flags.append(f'Image check ({k}): not {x["label"]}' + (f': {x["why"]}' if x['why'] else ''))
