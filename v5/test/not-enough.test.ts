@@ -50,3 +50,24 @@ describe('not enough this week (D-1103 point 1018)', () => {
     for (const x of stockView(rich, ok).goods) if ((rich.stock[x.good] ?? 0) >= 500) expect(x.notEnough).toBe(false);
   });
 });
+
+describe('D-1103 point 1049: the Market\'s "+1 wk" reads what the week would take with enough in stock', () => {
+  it('a short good\'s week is its demand, not the little the stock let it use; buying it covers the week', async () => {
+    const { weekNeed } = await import('../src/engine/week/index');
+    const s = fixture(), yard = s.base.buildings['Work Yard']!;
+    delete s.base.buildings.Workshop;
+    yard.jobs[0]!.workers = [];
+    s.stock.wood = 0.6; // under the week's Hygiene, nobody making it
+    const e = previewWeek(s), used = e.goods.find(g => g.good === 'wood')!.used, need = weekNeed(s, e).wood!;
+    expect(e.notEnough).toContain('wood');
+    expect(used).toBeLessThanOrEqual(0.6 + 1e-9);   // the projection stops at the stock
+    expect(need).toBeGreaterThan(used + 0.05);       // the week wants more than that
+    s.stock.wood += Math.ceil(need);                  // the "+1 wk" buy
+    expect(previewWeek(s).notEnough).not.toContain('wood');
+    // a good with plenty: its week is the preview's net loss, as before
+    const rich = fixture();
+    for (const g of Object.keys(rich.stock)) rich.stock[g] = 500;
+    const er = previewWeek(rich), nr = weekNeed(rich, er);
+    for (const x of er.goods) expect(nr[x.good]).toBeCloseTo(Math.max(0, -x.net));
+  });
+});

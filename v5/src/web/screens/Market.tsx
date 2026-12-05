@@ -11,7 +11,7 @@
 
 import { useMemo, useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
-import { P, buyWhy, choices, isHalt, marketClosed, marketMult, projectDims, holderOf, stallCost, stallFamilies, stallUnit, stockView, ticketNo, unitStar, takeOffPreview, starColor } from '../../engine/index';
+import { P, buyWhy, choices, isHalt, marketClosed, marketMult, projectDims, holderOf, stallCost, stallFamilies, stallUnit, stockView, previewWeek, weekNeed, ticketNo, unitStar, takeOffPreview, starColor } from '../../engine/index';
 import { KIND_ICON, buildingImg, cap } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { RelicArt } from '../RelicBits';
@@ -241,7 +241,8 @@ function Bag({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
 export function Market({ s, cs, send, act }: ScreenProps) {
   const b = s.base.buildings.Market;
   const open = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'building' && c.cmd.id === 'Market');
-  const held = useMemo(() => new Map(stockView(s).goods.map(g => [g.good, { stock: g.stock, use: Math.max(0, -g.net), weeks: g.weeks, low: g.low }] as const)), [s]);
+  // D-1103 point 1049: a week's use is what the week would take with enough in stock (weekNeed), not what the short stock let it take
+  const held = useMemo(() => { const e = previewWeek(s), need = weekNeed(s, e); return new Map(stockView(s, e).goods.map(g => [g.good, { stock: g.stock, use: need[g.good] ?? Math.max(0, -g.net), weeks: g.weeks, low: g.low || (e.notEnough ?? []).includes(g.good) }] as const)); }, [s]);
   const short = [...held].filter(([, h]) => h.low && h.use > 0).sort((a, c) => (a[1].stock - c[1].stock) || ((a[1].weeks ?? 0) - (c[1].weeks ?? 0))).map(([g]) => g);
   const fams = stallFamilies(s), firstShort = fams.find(f => f.open && short.some(g => f.goods.includes(g)))?.family;
   const [fam, setFam] = useState<string>(firstShort ?? fams.find(f => f.open)?.family ?? fams[0]?.family ?? '');

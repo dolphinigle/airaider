@@ -578,6 +578,23 @@ export interface StockGroupView { name: string; total: number; change: number; w
  * and the top bar's groups (stockSummary's) with their totals and expected change. The GUI's resource panel, the Stock screens and
  * the text UI's header read it; `rationView` is its five-ration part.
  */
+/**
+ * D-1103 point 1049 (the designer: "the buy +1 wk thing in market is really hlepful, but its very inaccurate?"): what a week costs each
+ * good, net, with enough of it in stock: the week's demand less what it makes, its decay added (the Market's "+1 wk"). The projection's own
+ * `used` stops at the stock held, so a short good read as its use only what was left (2 held, 10 wanted: "+1 wk" bought 2); here the
+ * goods the week runs short of (notEnough) are topped up on one more projected copy and their `used` read there. Other goods: the preview's.
+ */
+export function weekNeed(s: GameState, expected: WeekPreview = previewWeek(s)): Record<string, number> {
+  const short = expected.notEnough ?? [], by = new Map(expected.goods.map(x => [x.good, x])), out: Record<string, number> = {};
+  for (const x of expected.goods) out[x.good] = Math.max(0, -x.net);
+  if (!short.length) return out;
+  const c = clone({ ...s, history: [] });
+  for (const g of short) c.stock[g] = (c.stock[g] ?? 0) + 1e4;
+  const flows = projectHome(c).projected.base.flows;
+  for (const g of short) { const x = by.get(g); out[g] = Math.max(out[g] ?? 0, (flows[g]?.used ?? 0) - (x?.made ?? 0) + (x?.decayed ?? 0)); }
+  return out;
+}
+
 export function stockView(s: GameState, expected: WeekPreview | null = previewWeek(s)): { goods: GoodLine[]; groups: StockGroupView[] } {
   const f = new Map((expected?.goods ?? []).map(g => [g.good, g])), ne = new Set(expected?.notEnough ?? []); // D-1103 point 1018
   const goods = [...new Set([...Object.keys(s.stock), ...f.keys(), ...ne])].filter(g => !isFavourKey(g) && ((s.stock[g] ?? 0) > 0.05 || f.has(g) || ne.has(g))) // D-1122: favour shows on Factions
