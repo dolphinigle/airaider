@@ -31,6 +31,13 @@
     "cm": 183,
     "source": "E-0354:catkin-man/artistry"
   },
+  "catkin-man/artistry-2": {
+    "base": "img/units/shared/catkin-man/artistry-2",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 180.0,
+    "source": "E-0450:catkin-man/artistry-2"
+  },
   "catkin-man/artistry-3": {
     "base": "img/units/shared/catkin-man/artistry-3",
     "canvas": "v3",
@@ -43,6 +50,13 @@
     "canvas": "stock",
     "cm": 183,
     "source": "E-0354:catkin-man/athletics"
+  },
+  "catkin-man/athletics-3": {
+    "base": "img/units/shared/catkin-man/athletics-3",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 166.11889637371644,
+    "source": "E-0450:catkin-man/athletics-3"
   },
   "catkin-man/cooking-1": {
     "base": "img/units/catkin-man/cooking",
@@ -1840,6 +1854,13 @@
     "canvas": "stock",
     "cm": 167,
     "source": "E-0354:easterner-woman/leadership"
+  },
+  "easterner-woman/leadership-4": {
+    "base": "img/units/shared/easterner-woman/leadership-4",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 166.0,
+    "source": "E-0450:easterner-woman/leadership-4"
   },
   "easterner-woman/leadership-5": {
     "base": "img/units/shared/easterner-woman/leadership-5",
