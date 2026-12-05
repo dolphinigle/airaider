@@ -100,3 +100,48 @@ The reference is the in-game shared art `v5/public/img/units/wolfkin-man/two-han
 If the designer picks opaque: one small trial of the live prompt with its Background line naming a flat key colour, B opaque, keyed in `cut.py` with despill, on the three E-0461 mercs plus this wolfkin. If the designer picks quality high: 2-3 live sheets at high, transparent and opaque, to see whether high also lifts the transparent mode.
 
 **Artifact for the designer:** https://claude.ai/artifact/1rQw2qMKZG5eoLmPHWqqXM#wolfkin (the references and all 36 faces and strips).
+
+## Follow-up: very sharp templates
+
+The designer (2026-12-05), after the result above: "for transparent: can you try giving them a VERY SHARP template? is the template lburry? can you check?" Today's live call (live prompt, transparent splash `s-tr.png`, `background: 'transparent'`, gpt-image-2.5-sunburst medium, png, 1280x1008), only the template (the first input image) varied, two samples each (`sharp.mts`, cost in `cost-sharp.jsonl`):
+- **K** control: `t-v76.png` (640x504) as live, `prompt-live.txt`.
+- **L** clean line art: 1280x1008, t-v76's cyan lines scaled 2x nearest (exact); each stand-in redrawn by `sharptpl.py`: posterised to t-v76's own 7 tones (the near-black texture specks folded into the nearest fill), each tone map and the silhouette upscaled 8x (Lanczos, a small Gaussian, argmax / threshold), a near-black outline by distance (3.5 px outer, 1.5 px between tones), box-downsampled 4x. Flat fills, 1 px anti-aliased hard edges, no texture or jaggies.
+- **M** sharp exemplar: the same lines; each stand-in replaced by the matching in-game frame (`two-handed-heavy-<frame>.webp`, the prompt's cell order), Lanczos-scaled at one scale for all (0.555, the idle stand-in's height over the idle frame's; the stand-ins' own heights differ by pose, and a per-cell fit would shrink the rest cells 20%), feet on the stand-in's bottom, centred on it.
+- L and M use `prompt-full.txt`: the first line's "at half size, a rough layout guide: scale it up to fill the image and draw the sprites into it" became "at full size, a rough layout guide: draw the sprites into it at the same size"; nothing else changed.
+
+**The templates are not blurry** (`raw/sharp/templates.json`, over the 14 stand-ins at each template's own scale; Haiku: all three "crisp", 8/10, `raw/sharp/tplcheck.json`):
+
+| template | Laplacian var | hard edge | partial-alpha px per edge px | note |
+|---|---|---|---|---|
+| K t-v76 (640x504) | 18778 | 0.452 | 0.88 | hard 1 px edges; the high variance is its jaggy texture specks |
+| L line art (1280x1008) | 6357 | **0.544** | 0.86 | the hardest: flat fills, only clean ink lines vary |
+| M in-game frames (1280x1008) | 6012 | 0.373 | 2.01 | the softest edges: the in-game cut's ~2 px feathered alpha |
+| (K scaled 2x bicubic, not sent) | 1485 | 0.353 | 2.80 | what t-v76 becomes if the API upscales it smoothly |
+
+**Outputs** (`raw/sharp/measures.json`; measure.py as above; head ratio by `headread.py`):
+
+| template | head sharp #1 / #2 | mean | hard edge | head ratio | cost |
+|---|---|---|---|---|---|
+| K t-v76 (control) | 3339 / 3296 | 3318 | 0.355 | 0.21 / 0.22 | $0.0372 each |
+| L clean line art | 3295 / 3140 | 3218 | 0.361 | 0.21 / 0.21 | $0.0408 each |
+| M in-game exemplar | 4143 / 4266 | **4205** | **0.429** | 0.24 / 0.23 | $0.0408 each |
+| earlier, transparent output (18) | 2215-3928 | 2950 | 0.350 | | |
+| earlier, opaque output (18) | 4779-8929 | 6667 | 0.459 | | |
+| wolf4 (in-game source, quality high) | | 8576 | 0.507 | 0.22 | |
+
+- K reproduces the earlier live cell (3343). **L changes nothing** (-3%, inside the ~15% noise).
+- **M lifts the heads 27% and hard edges 0.355 -> 0.43**: both samples above every earlier transparent output, but below every opaque one; it closes about a quarter of the gap to the opaque mean (and about 70% of the hard-edge gap). Not a size effect: M's figures are 8% smaller (255-259 px vs 272-286), worth about +4% by the earlier transparent outputs' size slope.
+- M redraws rather than copies: its idle alpha overlaps the exemplar's at IoU 0.89-0.91, luminance r 0.6 (K and L outputs vs M's frames: IoU 0.73-0.76, r 0.2); the far cells follow it less (rest, walk, windup r 0.1-0.2). The model traces the exemplar's drawing and some of its detail survives; the template's edge sharpness itself does not carry over (M's edges were the softest input).
+- 4 calls at full-size templates cost $0.0408 (4520 input tokens vs 4076).
+
+**Haiku blind** (`sharpblind.py`, `sharprank.py`; `raw/sharp/blind-key.json`, `blind-verdicts.json`, `rank-places.json`; R = wolf4's face):
+- Pairs, each shown in both orders: L vs K: K sharper, cleaner lines and closer to R in 4 of 4 (both orders, both samples). M vs K: M in 1 of 4 (M-1 split by order; K-2 beat M-2 both ways). M vs the sharpest opaque cell: 2 of 4, every pair split by order. Haiku picked Y in 9 of 12: mostly position bias.
+- Six shuffled rankings of the 8 faces (mean place of 8, sharp): M-2 2.7, K-2 3.0, M-1 4.0, earlier live #1 4.7, K-1 5.0, the opaque anchor 5.3, L-1 5.5, L-2 5.8. Haiku did not place the opaque anchor (2.4x the code sharpness) above the transparent faces, so at this zoom it does not resolve these steps; its one consistent read is L slightly softer than K.
+
+**Verdict.**
+- The template was not blurry: t-v76 has hard 1 px edges (its jaggies are texture, not blur), and a perfectly clean, hard-edged line-art template (L) changes nothing.
+- Only a template that already shows the finished character (M) lifts transparent output, by about a quarter of the way to opaque: the model copies some detail of a detailed drawing, not the sharpness of a sharp one. The live pipeline has no such drawing for a new character; and it stays well under opaque.
+- The cause stays the transparent output mode (above). The levers remain opaque on a key colour plus `cut.py` keying, or quality high.
+- Lesson for docs/findings.md: a sharper template does not sharpen gpt-image's transparent output (clean line art: +0%); only a template holding the finished character's own art helps (+27%, still under opaque), so the softness is the transparent mode, not the template (E-0462 follow-up).
+
+**Cost:** 6 calls, **$0.238** (`cost-sharp.jsonl`). Haiku free. **Files:** `art/sharp/manifest.json` (14 records: the three templates, wolf4, two earlier transparent and two opaque anchors, then the six outputs), `art/sharp/face-*.png` (384x384), `strip-*.png`, `template-<T>.png` (each template on grey), `tface-<T>.png` (its idle stand-in head at 4x); scripts `standins.py`, `sharptpl.py`, `tplcheck.py`, `sharp.mts`, `sharpmeasure.py`, `sharpart.py`, `sharpblind.py`, `sharprank.py`, `sharpmanifest.py`; inputs in `raw/sharp/inputs/`, outputs in `raw/sharp/<T>-<n>/`.

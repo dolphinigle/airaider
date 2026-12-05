@@ -318,6 +318,7 @@ Rules:
 - **A room prompt saying the walking ground fills the bottom quarter still gets a thin top surface with its front face below it.** In 1,086 of 2,778 E-0398 rooms (39%) the stage's walking line (0.865) falls on a cliff face, wall, pier front or rubble, so units float. The fix says the ground runs on toward the viewer past the bottom edge, everything else behind it, restated after the room's own look. A one-question Haiku read of the lower strip with the line drawn catches the flaw (23 of 24 agreed with Claude); colour and edge band numbers do not. (E-0425)
 - **gpt-image's transparent background mode draws about 2x softer than the same prompt drawn opaque (fine detail inside the figure, faces included); prompt wording (a head-size anchor, no 'rough'/'soft' words, the chibi line last, a trimmed sharpness line) and a full-size layout template change neither sharpness nor head size** (E-0461)
 - **gpt-image's transparent output mode, not the prompt, template or splash, makes the live sprites soft (2-3x less head detail than the same call opaque); the magenta-era sheets were crisp because the API then returned them opaque despite background: transparent, and the in-game wolfkin two-hander bar is a quality-high one-off** (E-0462)
+- **A sharper layout template does not sharpen gpt-image's transparent output (clean line art +0%); only a template holding the character's own finished art helps (+27%, still under opaque), so the blur comes from the transparent mode, not the template** (E-0462)
 
 ## Open
 

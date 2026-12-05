@@ -1,0 +1,428 @@
+[
+ {
+  "id": "template-K",
+  "label": "Template K: t-v76.png as live (640x504, half size)",
+  "factors": {
+   "T": "K"
+  },
+  "sample": null,
+  "face": "tface-K.png",
+  "strip": "template-K.png",
+  "headSharp": null,
+  "hardEdge": 0.452,
+  "headRatio": null,
+  "cost": 0,
+  "frames": null,
+  "note": "the input itself, measured over its 14 stand-ins at its own scale: Laplacian variance 18778, hard edge 0.452, partial-alpha px per silhouette edge px 0.88; face = the idle stand-in head at 4x"
+ },
+ {
+  "id": "template-L",
+  "label": "Template L: clean line-art template (1280x1008, t-v76 stand-ins redrawn: flat fills, bold near-black outline)",
+  "factors": {
+   "T": "L"
+  },
+  "sample": null,
+  "face": "tface-L.png",
+  "strip": "template-L.png",
+  "headSharp": null,
+  "hardEdge": 0.544,
+  "headRatio": null,
+  "cost": 0,
+  "frames": null,
+  "note": "the input itself, measured over its 14 stand-ins at its own scale: Laplacian variance 6356, hard edge 0.544, partial-alpha px per silhouette edge px 0.86; face = the idle stand-in head at 4x"
+ },
+ {
+  "id": "template-M",
+  "label": "Template M: sharp-exemplar template (1280x1008, each stand-in replaced by the in-game wolfkin two-hander frame)",
+  "factors": {
+   "T": "M"
+  },
+  "sample": null,
+  "face": "tface-M.png",
+  "strip": "template-M.png",
+  "headSharp": null,
+  "hardEdge": 0.373,
+  "headRatio": null,
+  "cost": 0,
+  "frames": null,
+  "note": "the input itself, measured over its 14 stand-ins at its own scale: Laplacian variance 6012, hard edge 0.373, partial-alpha px per silhouette edge px 2.01; face = the idle stand-in head at 4x"
+ },
+ {
+  "id": "ref-wolf4",
+  "label": "Old sheet: E-0213 run wolf4, the in-game source (R in the blind)",
+  "factors": null,
+  "sample": null,
+  "face": "face-ref-wolf4.png",
+  "strip": "strip-ref-wolf4.png",
+  "headSharp": 8576,
+  "hardEdge": 0.507,
+  "headRatio": 0.223,
+  "cost": 0,
+  "frames": {
+   "idle": {
+    "headSharp": 8632,
+    "hardEdge": 0.524,
+    "figSharp": 5829
+   },
+   "hurt": {
+    "headSharp": 8606,
+    "hardEdge": 0.497,
+    "figSharp": 6257
+   },
+   "attack": {
+    "headSharp": 8489,
+    "hardEdge": 0.5,
+    "figSharp": 4974
+   }
+  },
+  "note": "quality HIGH, returned opaque RGB on magenta (2026-11-14)"
+ },
+ {
+  "id": "P_live-T_tr-S_tr-B_tr-1",
+  "label": "Earlier: today's live call (live prompt, t-v76, transparent splash, transparent output) #1",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr"
+  },
+  "sample": 1,
+  "face": "face-P_live-T_tr-S_tr-B_tr-1.png",
+  "strip": "strip-P_live-T_tr-S_tr-B_tr-1.png",
+  "headSharp": 3928,
+  "hardEdge": 0.391,
+  "headRatio": 0.259,
+  "cost": 0.03723,
+  "frames": {
+   "idle": {
+    "headSharp": 3327,
+    "hardEdge": 0.379,
+    "figSharp": 2331
+   },
+   "hurt": {
+    "headSharp": 4144,
+    "hardEdge": 0.371,
+    "figSharp": 2570
+   },
+   "attack": {
+    "headSharp": 4311,
+    "hardEdge": 0.423,
+    "figSharp": 1607
+   }
+  },
+  "note": "Haiku blind mean place of 8 over six rankings: sharp 4.7, lines 4.3, closer to wolf4 5.0"
+ },
+ {
+  "id": "P_live-T_tr-S_tr-B_tr-2",
+  "label": "Earlier: today's live call #2",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr"
+  },
+  "sample": 2,
+  "face": "face-P_live-T_tr-S_tr-B_tr-2.png",
+  "strip": "strip-P_live-T_tr-S_tr-B_tr-2.png",
+  "headSharp": 2899,
+  "hardEdge": 0.339,
+  "headRatio": 0.22,
+  "cost": 0.03723,
+  "frames": {
+   "idle": {
+    "headSharp": 2755,
+    "hardEdge": 0.335,
+    "figSharp": 2026
+   },
+   "hurt": {
+    "headSharp": 2168,
+    "hardEdge": 0.273,
+    "figSharp": 2457
+   },
+   "attack": {
+    "headSharp": 3774,
+    "hardEdge": 0.41,
+    "figSharp": 2047
+   }
+  }
+ },
+ {
+  "id": "P_old-T_tr-S_tr-B_op-1",
+  "label": "Earlier: old prompt, t-v76, transparent splash, OPAQUE output #1 (the sharpest clean-keyed opaque cell)",
+  "factors": {
+   "P": "old",
+   "T": "tr",
+   "S": "tr",
+   "B": "op"
+  },
+  "sample": 1,
+  "face": "face-P_old-T_tr-S_tr-B_op-1.png",
+  "strip": "strip-P_old-T_tr-S_tr-B_op-1.png",
+  "headSharp": 7855,
+  "hardEdge": 0.478,
+  "headRatio": 0.154,
+  "cost": 0.03604,
+  "frames": {
+   "idle": {
+    "headSharp": 9648,
+    "hardEdge": 0.517,
+    "figSharp": 4825
+   },
+   "hurt": {
+    "headSharp": 5815,
+    "hardEdge": 0.42,
+    "figSharp": 5404
+   },
+   "attack": {
+    "headSharp": 8103,
+    "hardEdge": 0.496,
+    "figSharp": 4377
+   }
+  },
+  "note": "Haiku blind mean place of 8 over six rankings: sharp 5.3, lines 5.2, closer to wolf4 4.0"
+ },
+ {
+  "id": "P_old-T_tr-S_tr-B_op-2",
+  "label": "Earlier: the same OPAQUE cell #2",
+  "factors": {
+   "P": "old",
+   "T": "tr",
+   "S": "tr",
+   "B": "op"
+  },
+  "sample": 2,
+  "face": "face-P_old-T_tr-S_tr-B_op-2.png",
+  "strip": "strip-P_old-T_tr-S_tr-B_op-2.png",
+  "headSharp": 8929,
+  "hardEdge": 0.501,
+  "headRatio": 0.229,
+  "cost": 0.03604,
+  "frames": {
+   "idle": {
+    "headSharp": 8545,
+    "hardEdge": 0.532,
+    "figSharp": 5741
+   },
+   "hurt": {
+    "headSharp": 11182,
+    "hardEdge": 0.472,
+    "figSharp": 6017
+   },
+   "attack": {
+    "headSharp": 7059,
+    "hardEdge": 0.5,
+    "figSharp": 4657
+   }
+  }
+ },
+ {
+  "id": "sharp-K-1",
+  "label": "Template K (t-v76.png as live), live prompt, transparent splash, transparent output #1",
+  "factors": {
+   "P": "live",
+   "T": "K",
+   "S": "tr",
+   "B": "tr"
+  },
+  "sample": 1,
+  "face": "face-sharp-K-1.png",
+  "strip": "strip-sharp-K-1.png",
+  "headSharp": 3339,
+  "hardEdge": 0.357,
+  "headRatio": 0.21,
+  "cost": 0.03723,
+  "frames": {
+   "idle": {
+    "headSharp": 3637,
+    "hardEdge": 0.388,
+    "figSharp": 2718
+   },
+   "hurt": {
+    "headSharp": 2972,
+    "hardEdge": 0.328,
+    "figSharp": 3058
+   },
+   "attack": {
+    "headSharp": 3410,
+    "hardEdge": 0.356,
+    "figSharp": 2123
+   }
+  },
+  "note": "Haiku blind mean place of 8 over six rankings: sharp 5.0, lines 5.3, closer to wolf4 5.3"
+ },
+ {
+  "id": "sharp-K-2",
+  "label": "Template K (t-v76.png as live), live prompt, transparent splash, transparent output #2",
+  "factors": {
+   "P": "live",
+   "T": "K",
+   "S": "tr",
+   "B": "tr"
+  },
+  "sample": 2,
+  "face": "face-sharp-K-2.png",
+  "strip": "strip-sharp-K-2.png",
+  "headSharp": 3296,
+  "hardEdge": 0.353,
+  "headRatio": 0.221,
+  "cost": 0.03723,
+  "frames": {
+   "idle": {
+    "headSharp": 3147,
+    "hardEdge": 0.346,
+    "figSharp": 2323
+   },
+   "hurt": {
+    "headSharp": 3869,
+    "hardEdge": 0.386,
+    "figSharp": 2855
+   },
+   "attack": {
+    "headSharp": 2874,
+    "hardEdge": 0.327,
+    "figSharp": 2325
+   }
+  },
+  "note": "Haiku blind mean place of 8 over six rankings: sharp 3.0, lines 3.2, closer to wolf4 2.8"
+ },
+ {
+  "id": "sharp-L-1",
+  "label": "Template L (clean line-art template), live prompt (first line: full size), transparent splash, transparent output #1",
+  "factors": {
+   "P": "live-fullsize",
+   "T": "L",
+   "S": "tr",
+   "B": "tr"
+  },
+  "sample": 1,
+  "face": "face-sharp-L-1.png",
+  "strip": "strip-sharp-L-1.png",
+  "headSharp": 3295,
+  "hardEdge": 0.373,
+  "headRatio": 0.213,
+  "cost": 0.04079,
+  "frames": {
+   "idle": {
+    "headSharp": 3333,
+    "hardEdge": 0.382,
+    "figSharp": 2045
+   },
+   "hurt": {
+    "headSharp": 2555,
+    "hardEdge": 0.334,
+    "figSharp": 2533
+   },
+   "attack": {
+    "headSharp": 3996,
+    "hardEdge": 0.404,
+    "figSharp": 1994
+   }
+  },
+  "note": "Haiku blind mean place of 8 over six rankings: sharp 5.5, lines 5.2, closer to wolf4 5.5"
+ },
+ {
+  "id": "sharp-L-2",
+  "label": "Template L (clean line-art template), live prompt (first line: full size), transparent splash, transparent output #2",
+  "factors": {
+   "P": "live-fullsize",
+   "T": "L",
+   "S": "tr",
+   "B": "tr"
+  },
+  "sample": 2,
+  "face": "face-sharp-L-2.png",
+  "strip": "strip-sharp-L-2.png",
+  "headSharp": 3140,
+  "hardEdge": 0.349,
+  "headRatio": 0.214,
+  "cost": 0.04079,
+  "frames": {
+   "idle": {
+    "headSharp": 3416,
+    "hardEdge": 0.368,
+    "figSharp": 2411
+   },
+   "hurt": {
+    "headSharp": 2447,
+    "hardEdge": 0.323,
+    "figSharp": 3104
+   },
+   "attack": {
+    "headSharp": 3556,
+    "hardEdge": 0.356,
+    "figSharp": 1941
+   }
+  },
+  "note": "Haiku blind mean place of 8 over six rankings: sharp 5.8, lines 6.0, closer to wolf4 6.2"
+ },
+ {
+  "id": "sharp-M-1",
+  "label": "Template M (sharp-exemplar template), live prompt (first line: full size), transparent splash, transparent output #1",
+  "factors": {
+   "P": "live-fullsize",
+   "T": "M",
+   "S": "tr",
+   "B": "tr"
+  },
+  "sample": 1,
+  "face": "face-sharp-M-1.png",
+  "strip": "strip-sharp-M-1.png",
+  "headSharp": 4143,
+  "hardEdge": 0.423,
+  "headRatio": 0.243,
+  "cost": 0.04079,
+  "frames": {
+   "idle": {
+    "headSharp": 3957,
+    "hardEdge": 0.448,
+    "figSharp": 3478
+   },
+   "hurt": {
+    "headSharp": 4383,
+    "hardEdge": 0.379,
+    "figSharp": 3415
+   },
+   "attack": {
+    "headSharp": 4088,
+    "hardEdge": 0.441,
+    "figSharp": 2643
+   }
+  },
+  "note": "Haiku blind mean place of 8 over six rankings: sharp 4.0, lines 4.3, closer to wolf4 4.3"
+ },
+ {
+  "id": "sharp-M-2",
+  "label": "Template M (sharp-exemplar template), live prompt (first line: full size), transparent splash, transparent output #2",
+  "factors": {
+   "P": "live-fullsize",
+   "T": "M",
+   "S": "tr",
+   "B": "tr"
+  },
+  "sample": 2,
+  "face": "face-sharp-M-2.png",
+  "strip": "strip-sharp-M-2.png",
+  "headSharp": 4266,
+  "hardEdge": 0.434,
+  "headRatio": 0.232,
+  "cost": 0.04079,
+  "frames": {
+   "idle": {
+    "headSharp": 4516,
+    "hardEdge": 0.45,
+    "figSharp": 3731
+   },
+   "hurt": {
+    "headSharp": 4402,
+    "hardEdge": 0.41,
+    "figSharp": 3705
+   },
+   "attack": {
+    "headSharp": 3881,
+    "hardEdge": 0.441,
+    "figSharp": 2720
+   }
+  },
+  "note": "Haiku blind mean place of 8 over six rankings: sharp 2.7, lines 2.5, closer to wolf4 2.8"
+ }
+]
