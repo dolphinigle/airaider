@@ -89,7 +89,9 @@ export interface JobDef { name: string; skill: SkillName | null; max: number | n
 
 /** D-0866: the Jobs every unit they admit may take, its skill held or not (one without it works at the unskilled floor): the
  *  Colosseum's Gladiator, the first Job on a battle skill (Melee), which every thrall may work. */
-const ANY_HAND_JOBS = new Set(['Colosseum/Gladiator']);
+// D-1103 point 1054 (the designer: "i tried using training ground. when i click trainer it only offers leadership mer?"): the Training Ground's
+// Trainer teaches on the skill it teaches (teacherSkill), so any merc may take the seat; its card's Leadership is only the seat's own skill
+const ANY_HAND_JOBS = new Set(['Colosseum/Gladiator', 'Training Ground/Trainer']);
 /** base.md table: the Jobs that take mercs only where the ledger card does not say it: the Torture Chamber's Thrall master (D-0428);
  *  D-0845: the Recruiter, the Trader, the Broker, the Steward and both Trainers; D-1068: the Captive Market's Trafficker. */
 const MERC_ONLY_JOBS = new Set(['Captive Market/Trafficker', 'Torture Chamber/Thrall master', 'Inn/Recruiter', 'Embassy/Envoy', 'Contracts Office/Broker', 'Guild Hall/Steward', 'Training Ground/Trainer', 'Training Pit/Trainer']);

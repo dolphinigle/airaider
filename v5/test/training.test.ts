@@ -381,3 +381,23 @@ describe('D-0405: a lesson and the home Job it idles', () => {
   });
 });
 
+
+describe('D-1103 point 1054: any merc may be the Training Ground\'s Trainer', () => {
+  it('a merc without Leadership takes the seat and teaches the skills it is better at', async () => {
+    const { newGame, choices } = await import('../src/engine');
+    const { makeBuilding, applyBaseCommand, canWork } = await import('../src/engine/base');
+    const { JOBS } = await import('../src/engine/data');
+    const s = newGame({ seed: 3 }); s.phase = 'plan';
+    s.base.buildings['Training Ground'] = makeBuilding('Training Ground');
+    const [t, st] = s.roster.mercs;
+    delete (t!.skills as Record<string, unknown>).Leadership;
+    t!.skills.Mining = { star: 2, level: 7, xp: 0 };
+    st!.skills.Mining = { star: 2, level: 2, xp: 0 };
+    expect(canWork(t!, JOBS['Training Ground']![0]!)).toBe(true);
+    const ev: { t: string }[] = [];
+    applyBaseCommand(s, { t: 'assign', building: 'Training Ground', job: 0, unit: t!.id }, ev as never);
+    expect(ev.some(e => e.t === 'error')).toBe(false);
+    s.screen = { name: 'training', id: st!.id } as typeof s.screen;
+    expect(choices(s).some(c => c.cmd.t === 'lesson' && (c.cmd as { skill: string }).skill === 'Mining')).toBe(true);
+  });
+});
