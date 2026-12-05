@@ -1614,6 +1614,13 @@
     "drawnCm": 179.0,
     "source": "E-0450:easterner-man/negotiation-2"
   },
+  "easterner-man/negotiation-4": {
+    "base": "img/units/shared/easterner-man/negotiation-4",
+    "canvas": "v3",
+    "cm": 181,
+    "drawnCm": 176.77108347859178,
+    "source": "E-0450:easterner-man/negotiation-4"
+  },
   "easterner-man/ranged-1": {
     "base": "img/units/easterner-man/bow",
     "canvas": "stock",
@@ -1794,6 +1801,13 @@
     "canvas": "stock",
     "cm": 164,
     "source": "E-0354:easterner-woman/crafting"
+  },
+  "easterner-woman/crafting-4": {
+    "base": "img/units/shared/easterner-woman/crafting-4",
+    "canvas": "v3",
+    "cm": 161,
+    "drawnCm": 161.0,
+    "source": "E-0450:easterner-woman/crafting-4"
   },
   "easterner-woman/doctor-1": {
     "base": "img/units/easterner-woman/doctor",
@@ -3237,6 +3251,13 @@
     "canvas": "stock",
     "cm": 174,
     "source": "E-0354:northerner-woman/intimidation"
+  },
+  "northerner-woman/intimidation-3": {
+    "base": "img/units/shared/northerner-woman/intimidation-3",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 177.0,
+    "source": "E-0450:northerner-woman/intimidation-3"
   },
   "northerner-woman/intimidation-4": {
     "base": "img/units/shared/northerner-woman/intimidation-4",
