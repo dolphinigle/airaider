@@ -1445,6 +1445,13 @@
     "cm": 181,
     "source": "E-0354:easterner-man/doctor"
   },
+  "easterner-man/doctor-4": {
+    "base": "img/units/shared/easterner-man/doctor-4",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 185.0,
+    "source": "E-0450:easterner-man/doctor-4"
+  },
   "easterner-man/intimidation-1": {
     "base": "img/units/easterner-man/intimidation",
     "canvas": "stock",
@@ -1470,6 +1477,13 @@
     "canvas": "stock",
     "cm": 182,
     "source": "E-0354:easterner-man/leadership"
+  },
+  "easterner-man/leadership-2": {
+    "base": "img/units/shared/easterner-man/leadership-2",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 180.0,
+    "source": "E-0450:easterner-man/leadership-2"
   },
   "easterner-man/lore-1": {
     "base": "img/units/easterner-man/lore",
@@ -1573,6 +1587,13 @@
     "cm": 180,
     "drawnCm": 180.0,
     "source": "E-0450:easterner-man/mining-3"
+  },
+  "easterner-man/mining-5": {
+    "base": "img/units/shared/easterner-man/mining-5",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 180.0,
+    "source": "E-0450:easterner-man/mining-5"
   },
   "easterner-man/nature-1": {
     "base": "img/units/easterner-man/nature",
@@ -1805,6 +1826,13 @@
     "canvas": "stock",
     "cm": 167,
     "source": "E-0354:easterner-woman/leadership"
+  },
+  "easterner-woman/leadership-5": {
+    "base": "img/units/shared/easterner-woman/leadership-5",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 166.0,
+    "source": "E-0450:easterner-woman/leadership-5"
   },
   "easterner-woman/lore-1": {
     "base": "img/units/easterner-woman/lore",
