@@ -8,6 +8,9 @@ import type { ArtSet, GameState, Merc, UnitLook } from '../src/engine/types';
 import { artCmd, editCmd, regenCmd, unitArg, type ArtTools } from '../src/cli/unitart';
 import type { RegenOpts } from '../server/unitart';
 import { renderScreen, textChoices } from '../src/cli/screen';
+import { artInput } from '../src/unitart/input';
+import { renderWrite } from '../src/unitart/write';
+import { dealSuggestions } from '../src/unitart/deal';
 
 const traitOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind === kind)?.name ?? '';
 const run = <T>(f: (out: (l: string) => void) => T): { r: T; text: string } => { const lines: string[] = []; const r = f(l => lines.push(l)); return { r, text: lines.join('\n') }; };
@@ -134,15 +137,31 @@ describe('D-1215: cli regen and art new|old', () => {
     expect(k.text).toMatch(/ {2}Art: shared set /);
     expect(run(out => artCmd(s, ['m1', 'new'], out)).text).toContain('! No new art waits');
   });
-  it('is refused for a thrall; is off without its tools; a failed run keeps nothing', async () => {
+  it('runs for a thrall (D-1103 point 1055), drawn in the thrall look; is refused for a captive; is off without its tools; a failed run keeps nothing', async () => {
     const s = newGame({ seed: 7 });
     const th = newMerc(s, { rng: seedRng(99), id: 'm901', thrall: true });
     s.roster.thralls.push(th);
     expect(unitArg(s, 'th1')).toBe(th);
-    let o = await runAsync(out => regenCmd(s, ['th1', 'look'], out, stub()));
-    expect(o.text).toContain(`! ${th.name} is a thrall: only a merc's art can be redrawn`);
-    expect(o.r).toBe(s);
-    expect(card({ ...s, screen: { name: 'merc', id: th.id, from: 'roster' } })).not.toContain('regen th1');
+    expect(card({ ...s, screen: { name: 'merc', id: th.id, from: 'roster' } })).toContain('regen th1');
+    const opts: RegenOpts[] = [];
+    let o = await runAsync(out => regenCmd(s, ['th1', 'look'], out, stub([], opts)));
+    expect(o.text).not.toContain('only a merc');
+    const inputs = artInput(th);
+    expect(inputs.thrall).toBe(true);
+    expect(inputs.weapon).toBeUndefined();
+    const d = dealSuggestions(inputs, 5), w = renderWrite(inputs, d);
+    // D-1103 point 1081: the trade's tool kit and gear, the undyed colours, a restraint weight; the thrall look in the writer
+    expect(d.kit).toBe('tool');
+    expect(d.restraint).toMatch(/^(none|light|middle|heavy)$/);
+    expect(d.suggest.colours.map(c => c.name)).toContain('sackcloth');
+    expect(w.user).toMatch(/^Design the art of this thrall\./m);
+    expect(w.user).toMatch(/^A thrall: a captive kept to work/m);
+    expect(w.user).toMatch(/^Restraints, (none|light|middle|heavy)/m);
+    expect(w.user).not.toMatch(/^clothes \(the outfit, top to boots\):/m);
+    expect(w.user).not.toMatch(/\bmerc\b(?!'s|s\b)/);
+    const cap = newMerc(s, { rng: seedRng(98), id: 'cap902', captive: true }); s.roster.pens.push(cap);
+    o = await runAsync(out => regenCmd(s, [cap.id, 'look'], out, stub()));
+    expect(o.text).toContain(`! ${cap.name} is a captive`);
     o = await runAsync(out => regenCmd(s, ['m1', 'look'], out, async () => ({ key: null, missing: ['no OpenAI key', 'no claude CLI'], regenerate: async () => { throw new Error('not called'); } })));
     expect(o.text).toBe('Art drawing is off: no OpenAI key, no claude CLI.');
     o = await runAsync(out => regenCmd(s, ['m1', 'look'], out, async () => ({ key: 'k', missing: [], regenerate: async () => { throw new Error('The splash and faces could not be drawn (500)'); } })));

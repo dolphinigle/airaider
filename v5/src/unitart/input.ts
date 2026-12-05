@@ -29,6 +29,7 @@ export interface ArtInput {
   bulge: boolean;
   fur?: Fur;
   job: string;             // the work pose's trade
+  thrall?: true;           // D-1103 point 1055: a thrall: drawn in D-0861's thrall look (rags, a keepsake, a job piece, restraints), with its work tool
 }
 
 /** D-1103 point 923: the shared set a merc with no art of its own shows (img/units/<race>-<gender>/<key>, as the GUI's artBase names it),
@@ -60,12 +61,13 @@ export function artInput(m: Merc): ArtInput {
   return {
     id: m.id, name: m.name, race, gender,
     background: bg?.skin ?? bg?.name ?? '',
-    ...(fight && styles[0] ? { weapon: styles[0].skin ?? styles[0].name.toLowerCase() } : {}),
+    ...(fight && styles[0] && !m.thrall ? { weapon: styles[0].skin ?? styles[0].name.toLowerCase() } : {}), // a thrall carries its work tool (point 1055)
     styles: styles.map(t => t.name), battle,
     traits: [...of('personality'), ...of('body'), ...of('build'), ...of('mark')].map(t => t.name),
     personality: of('personality').map(t => t.name),
     archetypes: m.archetypes ?? [], persona: m.persona ?? '', bio: m.backstory,
     ...(m.lore ? { lore: m.lore } : {}),
+    ...(m.thrall ? { thrall: true as const } : {}),
     ...(m.lookEdits ? { edits: { ...m.lookEdits } } : {}),
     workSkills: [job, ...held],
     body: m.body ?? dealt?.body ?? '', heightCm: m.heightCm ?? dealt?.heightCm ?? 170,

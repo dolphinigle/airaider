@@ -73,7 +73,7 @@ const READ_SOURCE: Record<string, string> = { luna: 'Luna read the height', haik
 const PARTS = ['look', 'sprites', 'splash'] as const; // splash: D-1103 point 1044
 
 /**
- * `regen <unit> look|sprites`: redraw a merc's art (not a thrall's or a captive's: their art is fixed, D-0911), D-1103 point 915's two
+ * `regen <unit> look|sprites|splash`: redraw a merc's or a thrall's art (D-1103 point 1055; a captive's is fixed, D-0911), D-1103 point 915's two
  * buttons. look: a new look, splash and faces, the current sprites kept (a merc on shared art keeps the set's, point 927); sprites: new
  * poses and sprites on the current look and splash (a kept look, or the shared set's, point 923). The steps print as they run; the new art then waits beside the
  * old (artDrawn, the week it was drawn) until `art <unit> new|old`. A failed run keeps nothing.
@@ -81,7 +81,7 @@ const PARTS = ['look', 'sprites', 'splash'] as const; // splash: D-1103 point 10
 export async function regenCmd(s: GameState, args: string[], out: Out, tools: () => Promise<ArtTools> = liveArtTools): Promise<GameState> {
   const [who = '', part = ''] = args, m = unitArg(s, who);
   if (!m) { out(NOT_FOUND(who)); return s; }
-  if (m.thrall || m.captive) { out(`! ${m.name} is a ${m.thrall ? 'thrall' : 'captive'}: only a merc's art can be redrawn (thralls and captives keep their art).`); return s; }
+  if (m.captive) { out(`! ${m.name} is a captive: a merc's or a thrall's art can be redrawn (a captive keeps its art).`); return s; } // D-1103 point 1055
   const ref = unitRef(s, m);
   if (!(PARTS as readonly string[]).includes(part)) { out(`! regen ${ref} look|sprites|splash: look redraws the look, splash and faces (keeping the sprites); sprites redraws the poses and sprites (keeping the look and splash); splash redraws the splash and faces from the written look as it reads now, your edits included (keeping the look and sprites).`); return s; }
   if (m.artNew) { out(`! New art already waits for ${m.name}: \`art ${ref} new\` or \`art ${ref} old\` first.`); return s; }

@@ -27,6 +27,7 @@ export interface Deal {
     appearance: { body: string; face: string; from: string }[]; // D-1103 point 1008
   };
   poses: Record<string, PoseIdea[]>;
+  restraint?: Restraint;   // a thrall's (D-1103 point 1081): its restraints' weight, dealt by its temperament's shares (D-0863, D-0864)
 }
 
 const TABLES = POOLS as unknown as Record<string, PoolRow[]>;
@@ -70,8 +71,8 @@ const UNORTHODOX: Record<string, [kit: string, key: string]> = {
 export const workKey = (trade: string): string => (trade === 'Animal Handling' ? 'Animal handling' : trade);
 
 export const temperaments = (input: Pick<ArtInput, 'archetypes'>): string[] => [...new Set(input.archetypes.map(a => TEMP[a] ?? 'any'))].sort();
-export function kitOf(input: Pick<ArtInput, 'battle' | 'styles'>): string {
-  if (!input.battle.length) return 'tool';
+export function kitOf(input: Pick<ArtInput, 'battle' | 'styles' | 'thrall'>): string {
+  if (!input.battle.length || input.thrall) return 'tool'; // D-1103 point 1081: a thrall carries its trade's tool
   const s = input.styles[0] ?? '';
   if (s === 'Unorthodox') return UNORTHODOX[input.battle[0]!]?.[0] ?? 'melee';
   return KIT[s] ?? 'melee';
@@ -111,6 +112,22 @@ const dist = (a: number[], b: number[]) => Math.hypot(...a.map((v, i) => v - b[i
 /** D-0838: a large-bulge man's outfit has nothing hanging over the front. */
 /** The least Lab distance between two offered colours (point 956; Claude's: about a clearly different hue at the same lightness). */
 const MIN_LAB = 30;
+
+/** D-0861 (the designer: "colours yea we can make rags etc have slight variations"; "shared accent bad"): a thrall's undyed palette. */
+export const THRALL_COLOURS = [
+  { name: 'linen', hex: '#d8ccb0' }, { name: 'sackcloth', hex: '#b39d78' }, { name: 'ash grey', hex: '#8b8782' }, { name: 'dirt brown', hex: '#6b4e36' },
+  { name: 'faded rust', hex: '#9a5c40' }, { name: 'bone', hex: '#e4dac4' }, { name: 'undyed wool', hex: '#cbbd9c' }, { name: 'moss drab', hex: '#6d6a4c' }, { name: 'soot', hex: '#3d3a37' },
+];
+export type Restraint = 'none' | 'light' | 'middle' | 'heavy';
+/** D-0863 with D-0864's four rows: each temperament's shares (none, light, middle, heavy, in %); Menacing takes Dangerous's (D-0865's name). */
+const RESTRAINT_SHARES: Record<string, [number, number, number, number]> = {
+  Defiant: [0, 10, 40, 50], Dangerous: [0, 0, 30, 70], Menacing: [0, 0, 30, 70], Shy: [50, 40, 10, 0], Devoted: [60, 30, 10, 0], Docile: [60, 30, 10, 0],
+  Obsessive: [60, 30, 10, 0], 'Captured noble': [20, 50, 30, 0], Unruffled: [20, 30, 40, 10], 'Cheerful survivor': [60, 30, 10, 0], Charmer: [40, 50, 10, 0],
+  Schemer: [10, 30, 50, 10], Enduring: [20, 50, 20, 10], Resigned: [20, 30, 40, 10], 'Earnest worker': [70, 30, 0, 0], Serene: [60, 30, 10, 0],
+  Dramatic: [20, 50, 20, 10], Cold: [20, 50, 30, 0], Fearful: [20, 50, 30, 0], Resentful: [0, 10, 40, 50], Masochistic: [0, 20, 40, 40],
+};
+/** A thrall's temperament: its first archetype's (D-0861: from the merc's archetype). */
+export const thrallTemperament = (input: Pick<ArtInput, 'archetypes'>): string => TEMP[input.archetypes[0] ?? ''] ?? '';
 export const COVER = /\b(apron|tabard|flap|kilt|robes?|skirt|hakama|kimono|sarong|loin flap|faulds|tassets|long tunic)\b/i;
 
 export function dealSuggestions(input: ArtInput, seed: number): Deal {
@@ -137,7 +154,7 @@ export function dealSuggestions(input: ArtInput, seed: number): Deal {
     if (bar < 1) break;
   }
   // gear: the fight style's rows (a non-fighter: its trade's), its own gender's tables, its own table first
-  const key = input.battle.length
+  const key = input.battle.length && !input.thrall // D-1103 point 1081: a thrall's gear is its trade's tool
     ? STYLE_KEY[input.styles[0] ?? ''] ?? `unorthodox-${UNORTHODOX[input.battle[0]!]?.[1] ?? 'melee'}`
     : input.job.toLowerCase().replace(/ /g, '-');
   const all = Object.entries(TABLES).flatMap(([t, rs]) => rs.filter(x => x.key === key).map(x => ({ ...x, _t: t })));
@@ -167,15 +184,18 @@ export function dealSuggestions(input: ArtInput, seed: number): Deal {
     }
     poses[slot] = pick.map(a => ({ id: a.id, name: a.name, line: a.line }));
   }
+  // D-1103 point 1081: a thrall's restraint weight, drawn last so every other draw stays as a merc's
+  const shares = RESTRAINT_SHARES[thrallTemperament(input)] ?? RESTRAINT_SHARES.Enduring!, weights: Restraint[] = ['none', 'light', 'middle', 'heavy'];
+  const restraint = input.thrall ? weights[Math.max(0, wpick(r, weights, shares))]! : undefined;
   return {
     seed, temperaments: T, kit: K,
     suggest: {
       look: looks.map(x => ({ family: x.archetype_family, twist: x.twist, from: x.name })),
       clothes: clothes.map(x => ({ family: x.clothing_family, subtype: x.clothing_subtype, line: x.clothing, ...(x.dress ? { dress: x.dress } : {}) })),
-      colours: cols.map(([name, hex]) => ({ name, hex })),
+      colours: input.thrall ? THRALL_COLOURS : cols.map(([name, hex]) => ({ name, hex })),
       gear: gear.map(x => ({ line: x.gear, from: x.name })),
       appearance: appearance.map(x => ({ body: x.body_text!, face: x.face!, from: x.name })),
     },
-    poses,
+    poses, ...(restraint ? { restraint } : {}),
   };
 }

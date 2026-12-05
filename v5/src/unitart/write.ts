@@ -2,7 +2,7 @@
 // facts, its dealt body, height and trade, the numbered suggestions and pose ideas, the pose rules and the answer's shape. The
 // constants are write.py's, word for word; the Traits line is the merc's own traits (D-1212: Body type, Tall and Short among them).
 
-import type { Deal } from './deal';
+import { thrallTemperament, type Deal } from './deal';
 import type { ArtInput } from './input';
 import { aiSkill } from '../ai/prompts/common';
 
@@ -51,7 +51,8 @@ function parts(m: ArtInput): Parts {
   const weapon = m.battle.length ? m.weapon : undefined, style = m.styles[0] ?? '';
   // D-1103 point 939: an Animal companion's skin is the creature that fights beside them, never a weapon in the hands
   const companion = !!weapon && style === 'Animal companion';
-  const fight = !weapon ? `no combat skill: ${he} fights with ${his} ${aiSkill(m.workSkills[0]!)} skill and its tool`
+  const fight = m.thrall ? `${his} ${aiSkill(m.workSkills[0]!).toLowerCase()} tool (a thrall carries no other weapon)` // D-1103 point 1055
+    : !weapon ? `no combat skill: ${he} fights with ${his} ${aiSkill(m.workSkills[0]!)} skill and its tool`
     : companion ? `${m.battle.join(', ')}; style Animal companion; game companion "${weapon}": the animal or spirit creature this names, fighting beside ${him}`
       : `${m.battle.join(', ')}; style ${style}; game weapon "${weapon}"`;
   const facts = [
@@ -89,7 +90,7 @@ function poseIdeas(d: Deal, slots: readonly string[]): string[] {
 /** The pose rules; `full` adds the splash and faces rules (the look write), else the sheet's poses only (the pose write). */
 function poseRules(m: ArtInput, p: Parts, full: boolean): string[] {
   const { he, his, weapon, noun, bodyWeapon, companion } = p;
-  const hurt = m.gender === 'man'
+  const hurt = m.thrall ? thrallHurt(m) : m.gender === 'man'
     ? 'his top bursts open on the chest' + (m.fur === 'furry' ? ' (fur under it)' : m.fur === 'scales' ? ' (scales under it)' : '') + ' (if he is bare-chested, his straps and cords tear instead), tears on sleeves and trouser legs; the lower garment stays on and whole'
     : 'tears on her sleeves, outer layer (coat, cloak, sash) and stockings or trouser legs below the knee; her top and skirt stay whole';
   const place = companion
@@ -98,6 +99,9 @@ function poseRules(m: ArtInput, p: Parts, full: boolean): string[] {
     ? `Show ${noun} in every pose, bared, curled or flexed: they are part of ${his} body.`
     : `Name ${noun} and its place in every pose: in hand, at the hip, slung on the back, or leaning upright against the body.` + (weapon ? '' : ` ${capitalize(his)} tool is both ${his} weapon and ${his} work tool.`);
   const narrow = 'Every other box except the attack is narrow, taller than wide: long weapons stand upright close to the body, and hands and weapons stay at head height or lower.';
+  const adult = full
+    ? 'A grown adult, sexy and hot, still safe for work: the look, the outfit and every pose show off their body and their confidence, like popular game character art. Props carry no readable writing. A tongue out in one pose at most.'
+    : 'A grown adult, sexy and hot, still safe for work: every pose shows off their body and their confidence, like popular game character art. Props carry no readable writing. A tongue out in one pose at most.';
   return [
     `Each pose line is 15 to 30 words and says the stance with the feet, where each hand is, where ${noun} ${bodyWeapon ? 'are' : 'is'}, and the look on the face.`,
     companion
@@ -114,15 +118,48 @@ function poseRules(m: ArtInput, p: Parts, full: boolean): string[] {
     'For rest and work, "line" holds the pose, and the two frames go in "a" and "b".',
     'leisure: one held moment from what they probably like, going by their lore and traits, with the count of what they hold ("one cup").',
     ...(full ? ['faces: one short expression each (8 to 16 words), in their own manner.'] : []),
-    full
-      ? 'A grown adult, sexy and hot, still safe for work: the look, the outfit and every pose show off their body and their confidence, like popular game character art. Props carry no readable writing. A tongue out in one pose at most.'
-      : 'A grown adult, sexy and hot, still safe for work: every pose shows off their body and their confidence, like popular game character art. Props carry no readable writing. A tongue out in one pose at most.',
+    m.thrall ? adult.replace('their body and their confidence', 'their body, held in check, in their temperament') : adult, // D-1103 point 1081
   ];
 }
 
-const P = (k: string, extra = '') => `  "${k}": {"from": <idea number> or "own", "line": "<your pose for this merc, adapted from the idea, 15-30 words>"${extra}}`;
+const P = (k: string, extra = '', who = 'merc') => `  "${k}": {"from": <idea number> or "own", "line": "<your pose for this ${who}, adapted from the idea, 15-30 words>"${extra}}`;
 const AB = ', "a": "<frame A, 3-10 words>", "b": "<frame B, 3-10 words>"';
-const poseShape = (slots: readonly string[]): string[] => [...slots.filter(k => k !== 'rest' && k !== 'work').map(k => P(k) + ','), P('rest', AB) + ',', P('work', AB)];
+const poseShape = (slots: readonly string[], who = 'merc'): string[] => [...slots.filter(k => k !== 'rest' && k !== 'work').map(k => P(k, '', who) + ','), P('rest', AB, who) + ',', P('work', AB, who)];
+
+/** D-0863, D-0913: the restraints of each weight (a thrall's deal draws the weight by its temperament). */
+const RESTRAINTS: Record<string, (man: boolean) => string> = {
+  none: () => 'none: the rags alone',
+  light: () => 'light: a collar or a pair of cuffs, of rough iron or hide, no chain',
+  middle: () => 'middle: a collar and two manacles, of rough iron or hide',
+  heavy: man => `heavy: an iron collar with a broken chain hanging from it, heavy iron manacles${man ? ', and an iron-chain or rawhide harness crossing the chest' : ''}`,
+};
+/** D-1103 point 1081: a thrall's hurt keeps the merc rule's safe-for-work lines, on its rags. */
+const thrallHurt = (m: ArtInput): string => m.gender === 'man'
+  ? 'his rags rip further at the edges, and any top bursts open on the chest; the lower garment stays on and whole'
+  : 'her rags rip further at the edges, away from the bust and hips, which stay covered';
+/**
+ * D-1103 points 1055, 1081 (the designer: "you cant regenerate thrall images/poses/etc? they should be the same. thralls only not
+ * captive"): a thrall's redraw keeps D-0861's look: prisoner rags shaped by background and trade, a job piece, a keepsake, undyed tones
+ * (THRALL_COLOURS), restraints by the dealt weight (D-0863), the temperament in the poses, props only in the sprite poses. `look`: the
+ * look write's lines; `poses`: the lines the pose write keeps (the look is drawn already).
+ */
+function thrallLines(m: ArtInput, d: Deal, worn?: string): { look: string[]; poses: string[]; bound: boolean } {
+  // the pose write: the weight its drawn clothes show (a new deal's draw is not the look's)
+  const man = m.gender === 'man', his = man ? 'his' : 'her', t = thrallTemperament(m), w = worn === undefined ? d.restraint ?? 'light' : /\b(collar|cuffs?|manacles?|chains?|rope|harness)\b/i.test(worn) ? 'light' : 'none';
+  const trade = aiSkill(m.job).toLowerCase();
+  const tops = man ? `${m.bulge ? '' : 'a sleeveless tunic, '}a torn shirt, a bare chest, bandages` : 'a sleeveless tunic, a torn shirt, bandages, sackcloth';
+  const temper = `A thrall: a captive kept to work, drawn like a RimWorld or Kenshi prisoner worker. Temperament: ${t || 'their own'}${t === 'Masochistic' ? ' (glad of the hard work and proud of the collar)' : ''}, shown in the poses and faces.`;
+  const prop = w === 'none' ? [] : ['Only the rest pose may chain the collar or a cuff to a ring in the floor.'];
+  return {
+    look: [
+      temper,
+      `Clothes: worn prisoner rags, a little rugged, sexy where it suits, e.g. ${tops}; below, ${man && m.bulge ? 'a loincloth or long pants' : 'a loincloth, shorts or long pants'}; with one small piece of ${his} ${trade} work kit worn on the body and one small keepsake from ${his} old life.`,
+      `Restraints, ${RESTRAINTS[w]!(man)}.` + (w === 'none' ? '' : ' Hide is tan or brown rawhide, stitched and tied with cord. A collar sits loose and low on the collarbones. Each cuff is on its own, so the hands work and fight freely. Name the restraints in the clothes: they are worn in the splash and in every box.'),
+      ...prop,
+    ],
+    poses: [temper, ...prop], bound: w !== 'none',
+  };
+}
 
 /** The writer's user message (SYSTEM is the system message). */
 export function renderWrite(m: ArtInput, d: Deal): { system: string; user: string } {
@@ -130,45 +167,54 @@ export function renderWrite(m: ArtInput, d: Deal): { system: string; user: strin
   const dealt = [...p.dealt];
   if (PEOPLE[m.race]) dealt.push(`People: the "face" field opens with one of ${PEOPLE[m.race]}, followed by a colon, and names the skin colour; the "body" field names the skin colour too.`);
   if (g === 'man' && m.bulge) dealt.push('Lower garment: fitted trousers, breeches or a loincloth with nothing hanging over the front.');
+  const th = m.thrall ? thrallLines(m, d) : null, who = th ? 'thrall' : 'merc'; // D-1103 points 1055, 1081 (D-0861's look)
+  if (th) dealt.push(...th.look);
   const sug = [
-    'look (a character concept the art plays up: a short family label, a colon, one line about them):', ...s.look.map((x, i) => `  ${i + 1}. ${x.family}: ${x.twist}`),
-    'clothes (the outfit, top to boots):', ...s.clothes.map((x, i) => `  ${i + 1}. ${x.line}`),
-    'colours (choose three, main colour first; add your own "name #hex" where it fits better):', '  ' + s.colours.map((c, i) => `${i + 1}. ${c.name} ${c.hex}`).join('; '),
+    ...(th ? [] : ['look (a character concept the art plays up: a short family label, a colon, one line about them):', ...s.look.map((x, i) => `  ${i + 1}. ${x.family}: ${x.twist}`)]), // a thrall's is its own
+    ...(th ? [] : ['clothes (the outfit, top to boots):', ...s.clothes.map((x, i) => `  ${i + 1}. ${x.line}`)]), // a thrall's clothes are its rags (thrallLines)
+    th ? 'colours (choose three, main colour first; one may be the keepsake\'s old colour, as your own "name #hex"):'
+      : 'colours (choose three, main colour first; add your own "name #hex" where it fits better):', '  ' + s.colours.map((c, i) => `${i + 1}. ${c.name} ${c.hex}`).join('; '),
   ];
   const gw = companion
     ? `the full line of what ${he} carries and ${his} companion, the creature "${weapon}" names, at ${his} side: pick a suggestion when its companion fits, else write your own with this companion`
     : weapon
     ? `the full line of what ${he} carries, built around ${his} game weapon "${weapon}": pick a suggestion when it fits that weapon, else write your own around it`
-    : `the ${aiSkill(m.workSkills[0]!).toLowerCase()} tool ${he} carries, since ${he} has no weapon`;
+    : th ? `the ${aiSkill(m.workSkills[0]!).toLowerCase()} work tool ${he} carries: pick one that is a work tool, or write your own` // D-1103 point 1081
+      : `the ${aiSkill(m.workSkills[0]!).toLowerCase()} tool ${he} carries, since ${he} has no weapon`;
   sug.push(`gear (${gw}):`, ...s.gear.map((x, i) => `  ${i + 1}. ${x.line}`));
   // D-1103 point 1008: the art table's written looks for this race and fur, for the "body" and "face" fields
-  if (s.appearance?.length) sug.push(`appearance (adapt one for "body" and "face": keep its ${m.fur === 'furry' ? 'fur colours and markings' : m.fur === 'scales' ? 'scale colours' : 'skin colour'}, hair and eyes; give the build the dealt body type):`,
+  const keep = m.fur === 'furry' ? 'fur colours and markings' : m.fur === 'scales' ? 'scale colours' : 'skin colour';
+  if (s.appearance?.length) sug.push(th ? `appearance (adapt one for "body" and "face": take its ${keep}, hair, eyes and face shape, without its clothes, jewellery and makeup; give the build the dealt body type):`
+    : `appearance (adapt one for "body" and "face": keep its ${keep}, hair and eyes; give the build the dealt body type):`,
     ...s.appearance.map((x, i) => `  ${i + 1}. body: ${x.body} | face: ${x.face}`));
   const pz = poseIdeas(d, [...SLOTS, ...MOODS.map(x => `face-${x}`)]), idea = !!s.appearance?.length;
   const carried = !weapon ? `["<the noun of ${his} tool, e.g. pickaxe>"]` : companion ? '["<the noun of the companion creature, named in every pose, e.g. wolf>"]' : bodyWeapon ? '[]' : '["<the noun of the weapon carried in every pose, e.g. staff>"]';
   const shape = ['{',
-    ' "look": <number> or "<your own: a family label, a colon, one line about them, 10-25 words>",',
-    ' "clothes": <number> or "<your own outfit, top to boots, 25-45 words>",',
+    th ? ' "look": "<your own: their archetype, a colon, one line about them as a thrall, 10-25 words>",' : ' "look": <number> or "<your own: a family label, a colon, one line about them, 10-25 words>",',
+    th ? ` "clothes": "<your own: ${th.bound ? 'the rags, the job piece, the keepsake and the restraints' : 'the rags, the job piece and the keepsake'}, 25-55 words>",` : ' "clothes": <number> or "<your own outfit, top to boots, 25-45 words>",',
     ' "colours": [<first>, <second>, <third>]   (each a number or your own "name #hex"),',
     ' "gear": <number> or "<your own line, 5-15 words>",',
     ` "carried": ${carried},`,
-    ' "name": "<the art label: race and fighting role in three or four words, e.g. Southerner brass stargazer; not the merc\'s own name>",',
+    th ? ' "name": "<the art label: race, the word thrall and what they work at, in three or four words, e.g. Elf thrall herb-gatherer; not the thrall\'s own name>",'
+      : ' "name": "<the art label: race and fighting role in three or four words, e.g. Southerner brass stargazer; not the merc\'s own name>",',
     ` "body": "<the build, 12-25 words, adult${idea ? `; the dealt body type's build, with the ${m.fur === 'furry' ? 'fur and tail' : m.fur === 'scales' ? 'scales and tail' : 'skin'} colours of the appearance idea you adapt` : ''}>",`,
     ` "face": "<hair or fur, skin, eyes and the features that make the face theirs, 20-35 words${idea ? ', from the same appearance idea' : ''}>",`,
     ' "details": "<one or two small marks or trinkets on the body, e.g. a scar, an earring; 5-12 words>",',
     ' "expression": "<the look on the face in the splash, 5-10 words>",',
     ' "posture": "" for a standing, leaping or lunging splash, or "kneeling", "crouching" or "sitting" for a low one,',
-    ' "poses": {', ...poseShape(SLOTS), ' },',
+    ' "poses": {', ...poseShape(SLOTS, who), ' },',
     ' "faces": {', ...MOODS.map(k => `  "${k}": {"from": <idea number> or "own", "line": "<8-16 words>"}` + (k !== 'shocked' ? ',' : '')), ' }', '}'].join('\n');
   const user = [
-    'Design the art of this mercenary. The game already decided who they are. You decide how they look and pose, by their traits, archetypes, lore and fighting.',
-    'For look, clothes, colours and gear: pick a suggestion by its number, or write your own text when your own fits this merc better. For each pose: build it on one of its ideas (say which number in "from") and adapt the words to this merc, or write your own ("from": "own").',
-    '', 'THE MERC', ...p.facts,
+    `Design the art of this ${th ? 'thrall' : 'mercenary'}. The game already decided who they are. You decide how they look and pose, by their traits, archetypes, lore and fighting.`,
+    th ? 'For colours and gear: pick a suggestion by its number, or write your own text when your own fits this thrall better; the look and clothes are your own text. For each pose: build it on one of its ideas (say which number in "from") and adapt the words to this thrall, or write your own ("from": "own").'
+      : 'For look, clothes, colours and gear: pick a suggestion by its number, or write your own text when your own fits this merc better. For each pose: build it on one of its ideas (say which number in "from") and adapt the words to this merc, or write your own ("from": "own").',
+    '', th ? 'THE THRALL' : 'THE MERC', ...p.facts,
     '', 'DEALT BY THE GAME (use as given)', ...dealt,
     '', 'SUGGESTIONS', ...sug,
     '', 'POSE IDEAS', ...pz,
     '', 'HOW TO WRITE THE POSES', ...poseRules(m, p, true).map(r => `- ${r}`),
-    '', 'ANSWER with JSON in this shape. Replace each <...> with your answer. A pick is a bare number without quotes; your own text goes in quotes. Example values: "look": 3; "look": "brawler: one line about them"; "colours": [3, 7, "sea teal #2a8f88"]; "from": 2; "from": "own".', shape,
+    '', th ? 'ANSWER with JSON in this shape. Replace each <...> with your answer. A pick is a bare number without quotes; your own text goes in quotes. Example values: "gear": 2; "colours": [3, 7, "faded blue #5a6e8a"]; "from": 2; "from": "own".'
+      : 'ANSWER with JSON in this shape. Replace each <...> with your answer. A pick is a bare number without quotes; your own text goes in quotes. Example values: "look": 3; "look": "brawler: one line about them"; "colours": [3, 7, "sea teal #2a8f88"]; "from": 2; "from": "own".', shape,
   ].join('\n');
   return { system: SYSTEM, user };
 }
@@ -180,13 +226,13 @@ export const SHEET_SLOTS = SLOTS.filter(k => k !== 'splash');
  * look, clothes, gear and body as given), asked for the sheet's pose lines only (no splash, no faces). Same model and call.
  */
 export function renderPoses(m: ArtInput, d: Deal, look: { look: string; clothes: string; gear: string; body: string }): { system: string; user: string } {
-  const p = parts(m);
-  const shape = ['{', ' "poses": {', ...poseShape(SHEET_SLOTS), ' }', '}'].join('\n');
+  const p = parts(m), th = m.thrall ? thrallLines(m, d, look.clothes) : null, who = th ? 'thrall' : 'merc'; // D-1103 point 1081
+  const shape = ['{', ' "poses": {', ...poseShape(SHEET_SLOTS, who), ' }', '}'].join('\n');
   const user = [
-    'Pose the sprites of this mercenary. The game already decided who they are, and their look is already drawn. You decide how they pose, by their traits, archetypes, lore and fighting.',
-    'For each pose: build it on one of its ideas (say which number in "from") and adapt the words to this merc, or write your own ("from": "own").',
-    '', 'THE MERC', ...p.facts,
-    '', 'DEALT BY THE GAME (use as given)', ...p.dealt,
+    `Pose the sprites of this ${th ? 'thrall' : 'mercenary'}. The game already decided who they are, and their look is already drawn. You decide how they pose, by their traits, archetypes, lore and fighting.`,
+    `For each pose: build it on one of its ideas (say which number in "from") and adapt the words to this ${who}, or write your own ("from": "own").`,
+    '', th ? 'THE THRALL' : 'THE MERC', ...p.facts,
+    '', 'DEALT BY THE GAME (use as given)', ...p.dealt, ...(th?.poses ?? []),
     '', 'THE LOOK (already drawn: every pose wears it as given)', `Look: ${look.look}`, `Body: ${look.body}`, `Clothes: ${look.clothes}`, `Gear: ${look.gear}`,
     '', 'POSE IDEAS', ...poseIdeas(d, SHEET_SLOTS),
     '', 'HOW TO WRITE THE POSES', ...poseRules(m, p, false).map(r => `- ${r}`),

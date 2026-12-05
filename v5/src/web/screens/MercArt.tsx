@@ -198,12 +198,12 @@ function ArtZoom({ m, newM, at, setAt, onClose }: { m: Merc; newM: Merc; at: str
 }
 
 /**
- * The art column's own-look part: the unit's idle figure at its shown height (a height edit resizes it at once); for a merc (not a
- * thrall or captive, D-0911), the two redraw buttons with their progress; and new art waiting: the old and new splash side by side, the new figure
+ * The art column's own-look part: the unit's idle figure at its shown height (a height edit resizes it at once); for a merc or a thrall
+ * (D-1103 point 1055; not a captive, D-0911), the redraw buttons with their progress; and new art waiting: the old and new splash side by side, the new figure
  * beside the old, the check line, Keep new / Keep old (the listed artKeep choices).
  */
 export function ArtPanel({ s, cs, send, m }: { s: GameState; cs: Choice[]; send: Send; m: Merc }) {
-  const job = useRedraw(m.id), ready = useArtReady(), can = !m.thrall && !m.captive, pose = canRedraw(m, 'sprites'), keeps = (!!m.artSet && !!m.look?.spec) || !!setBaseOf(m); // point 927: the look part keeps the set's sprites too
+  const job = useRedraw(m.id), ready = useArtReady(), can = !m.captive, /* D-1103 point 1055: a thrall redraws as a merc does; a captive keeps its art */ pose = canRedraw(m, 'sprites'), keeps = (!!m.artSet && !!m.look?.spec) || !!setBaseOf(m); // point 927: the look part keeps the set's sprites too
   useEffect(() => bindRedraw(m.id, s.week, send));
   const nw = m.artNew, newM: Merc | undefined = nw ? { ...m, artSet: nw.art } : undefined;
   const [zoom, setZoom] = useState<string | null>(null);
