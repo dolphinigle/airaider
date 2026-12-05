@@ -10,7 +10,7 @@ import { seedRng } from '../src/engine/rng';
 import type { AbilityMod, FightEvent, FightInput, FightMerc, Foe, GameState, Merc } from '../src/engine/types';
 
 const PLACE = { ...P.fight.place };
-beforeAll(() => { P.fight.place.Melee = 0; P.fight.place.Ranged = 0; }); // the card leaves the place bonus out (it moves with the line)
+beforeAll(() => { P.fight.place.Melee = [0]; P.fight.place.Ranged = [0]; }); // the card leaves the place bonus out (it moves with the line)
 afterAll(() => { Object.assign(P.fight.place, PLACE); });
 
 function gameMerc(s: GameState, cls: BattleSkill, ability: string, level: number, mods: AbilityMod[]): Merc {

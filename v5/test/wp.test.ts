@@ -125,7 +125,7 @@ describe('a Prestige building holds work and Prestige only through its workers (
     expect(buildingKey(s, 'Library').kind).toBe('prestige');
     expect(s.base.prestige.sources.Library ?? 0).toBe(0);
   });
-  it('Prestige-short dimming still scales it: a research entry at half efficiency halves the work', () => {
+  it('an entry\'s efficiency still scales it (half efficiency halves the work); a Prestige shortfall never dims it (D-1103 point 1037)', () => {
     const s = base();
     build(s, 'Garden');
     run(s, { t: 'assign', unit: worker(s, 'Nature', 5).id, building: 'Garden', job: 0 });
@@ -135,12 +135,13 @@ describe('a Prestige building holds work and Prestige only through its workers (
     const dim = buildingWp(s, 'Garden');
     expect(dim.wp).toBeCloseTo(full.wp / 2);
     expect(dim.parts.at(-1)).toMatchObject({ label: 'Prestige short', kind: 'eff', value: 0.5 });
-    // and a shortfall recount does it from the in-use list
+    // D-1103 point 1037: but a shortfall recount never dims a Prestige building (it costs nothing while short); the others dim
     const s2 = base();
     build(s2, 'Garden');
     s2.base.prestige.held = 0;
     applyEff(s2);
-    expect(buildingWp(s2, 'Garden').eff).toBeLessThan(1);
+    expect(buildingWp(s2, 'Garden').eff).toBe(1);
+    expect(s2.base.prestige.entries.filter(e => e.building !== 'Garden' && e.cost > 0).every(e => e.eff < 1)).toBe(true);
   });
   it('a worker counts the same at a one-place and a two-place building (D-0665): no division by places', () => {
     const s = base();

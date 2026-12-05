@@ -97,6 +97,22 @@ describe('D-1072 the Reward comment talks about one thing the run did, dealt per
   });
 });
 
+describe('D-1103 point 1038: a worn item (Padded jack, Whetstone) pays off in any fight', () => {
+  it('a merc with the Padded jack or Whetstone through a fight never says it carried it for nothing', () => {
+    let good = 0;
+    for (let seed = 1; seed <= 12; seed++) for (const item of ['jack', 'whetstone'] as const) {
+      const s = depart(seed, 0, 3, 0), run = s.quest.run!;
+      run.items = Object.fromEntries(run.squad.map(id => [id, item]));
+      const fought = (run.foreseen?.nodes ?? []).some(n => n.kind === 'fight'), talk = endTalk(s, run);
+      for (const t of Object.values(talk)) {
+        if (fought) expect(t.topic).not.toBe('itemIdle');
+        if (t.topic === 'itemGood') good++;
+      }
+    }
+    expect(good).toBeGreaterThan(0);
+  });
+});
+
 describe('D-1075 the intro and the boss on the way home', () => {
   it('the first node opens with the squad\'s words on the quest (stock: two mercs; the plan-time call\'s once it lands); later nodes have none', () => {
     const s = depart(3, 0, 3), run = s.quest.run!, ev: GameEvent[] = [];

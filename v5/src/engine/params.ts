@@ -959,10 +959,11 @@ innRows: [
     typeResist: 0.5,         // D-1185 (D-1103 point 746: "just make resistance = halve damage"): Resist is a flat x0.5, no star (was x0.7 to x0.01 by its star, D-1000); no Immune
     // E-0387: the foe table's scales, the foe timers and the boss's shares are gone (fight/foes.ts derives every foe)
     attrHp: 0.01,            // D-0298 sketch: CON 1% HP a point from 10 (D-0556 item 5: STR's fight-wide damage and DEX's cooldown bonus are cut)
-    // D-0583 (designer): the place passive by class: the hit × (1 + this) while the merc is the first living one (the front, the one the
-    // foes hit; a merc alone is at the front), × (1 − this) behind it; Melee +10% at the front, Ranged +10% behind. D-1109: the class rows'
+    // D-0583 (designer): the place passive by class and position among the living mercs (1 the front, the one the foes hit; a merc alone
+    // is at the front): the hit × (1 + this). Melee +10% at the front, −10% behind; Ranged −10% at the front, nothing at position 2, +10% at
+    // position 3 (D-1103 point 1035: "ranged merc damage bonus should only be in position 3, not 2 and 3"). D-1109: the class rows'
     // other numbers (cd, pct, tough, all; the moves' rows) are gone with the 18 moves: a merc fights with an ability (R102, P.foes.abilityMods)
-    place: { Melee: 0.1, Ranged: -0.1 } as Record<string, number>,
+    place: { Melee: [0.1, -0.1, -0.1], Ranged: [-0.1, 0, 0.1] } as Record<string, number[]>,
     nominalPct: 200,         // D-0556 item 9, D-0561 item 10: Power counts an attack at 200%/s (an improvised one at half: its hit is)
     // D-0631 (designer: "half effectiveness (eg half dmage, half healing, etc)"): a merc with no combat skill fights with an ability
     // dealt from a class's own pool, everything it does × this: its damage a second (so its hits, heals, blocks and DoTs) and, in the sim,

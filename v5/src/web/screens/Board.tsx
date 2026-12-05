@@ -410,7 +410,7 @@ function SquadSlot({ s, q, i, cs, send, goes }: { s: GameState; q: Quest; i: num
   const d = useTrayDrag(), id = s.quest.plan.squad[i], m = id ? mercOf(s, id) : undefined;
   const at = { squad: i, unit: id }, mine = !!id && d.hold?.unit === id, st = mine ? null : d.state(at);
   const x = m && findChoice(cs, 'squad', c => c.unit === m.id && c.op === 'remove'), up = m && findChoice(cs, 'squad', c => c.unit === m.id && c.op === 'up');
-  const place = m ? Math.round(placeBonus(m, i === 0) * 100) : 0; // D-0583: the class's place passive in this slot
+  const place = m ? Math.round(placeBonus(m, i) * 100) : 0; // D-0583: the class's place passive in this slot
   const skills = [...new Set(q.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : [])))];
   const where = i === 0 ? 'front: takes the hits' : `slot ${i + 1}`;
   const click = (): void => { if (d.hold) { if (mine) d.put(); else d.drop(at); } else if (x) send(x); };
@@ -424,7 +424,7 @@ function SquadSlot({ s, q, i, cs, send, goes }: { s: GameState; q: Quest; i: num
         : <Slot state="empty" size="md" drop={at} label={`Empty: ${where}`} tip={['Empty', 'click a card in the tray, or drag one here']} testid="squad-slot"
           lit={st?.lit} dim={st?.dim} over={st?.over} onClick={click} />}
       {m && place ? <span className="qb-place" data-testid="squad-place"><Chip size="sm" icon="⚔" delta={place}
-        tip={['Place', `${place > 0 ? '+' : '−'}${Math.abs(place)}% damage ${i === 0 ? 'at the front' : 'behind'}`, `${attackOf(m)!.skill}: ${placeRule(attackOf(m)!.skill)}`]} /></span> : null}
+        tip={['Place', `${place > 0 ? '+' : '−'}${Math.abs(place)}% damage ${i === 0 ? 'at the front' : `at position ${i + 1}`}`, `${attackOf(m)!.skill}: ${placeRule(attackOf(m)!.skill)}`]} /></span> : null}
       {up && <button type="button" className="qb-up" data-testid="squad-up" onClick={() => send(up)} {...tip(['Forward', up.label], { named: true })}>↑</button>}
       <span className="qb-sname">{m ? m.name.split(' ')[0] : i === 0 ? 'Front' : `Slot ${i + 1}`}</span>
       {m && <ItemPicker s={s} q={q} id={m.id} cs={cs} send={send} />}

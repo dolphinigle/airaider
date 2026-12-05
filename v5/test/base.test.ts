@@ -701,6 +701,14 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(entryEffs([e(10), e(30)], 34)).toEqual([1, 0.8]);
     expect(entryEffs([e(10), e(30)], 5)).toEqual([0.5, 0]);
   });
+  it('D-1103 point 1037: short, a Prestige building\'s entries cost nothing and never dim; the rest carries the shortfall', () => {
+    const e = (cost: number, building = '') => ({ id: '', kind: 'upgrade' as const, building, node: null, label: '', cost, disabled: false, eff: 1, week: 1 });
+    // a Library entry newest: it would have dimmed first; now it runs at full and the shortfall counts without it
+    expect(entryEffs([e(10), e(30), e(20, 'Library')], 34)).toEqual([1, 0.8, 1]); // 40 that can dim, 6 short: the Library's 20 counts for nothing
+    expect(entryEffs([e(10), e(30), e(20, 'Library')], 45)).toEqual([1, 1, 1]);   // 60 in use over 45 held, but the 40 that can dim fit
+    expect(entryEffs([e(20, 'Museum'), e(10), e(30)], 5)).toEqual([1, 0.5, 0]);
+    expect(entryEffs([e(10), e(20, 'Library')], 50)).toEqual([1, 1]);            // within: as before
+  });
   it('P10, P11, P12: Disable frees Prestige and darkens the subtree, no refund; Enable re-holds it as the newest', () => {
     const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 3 });
     run(s, { t: 'assign', unit: m.id, building: 'Farm', job: 0 });

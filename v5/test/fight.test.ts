@@ -16,7 +16,7 @@ import type { AbilityMod, FightEvent, FightHit, FightInput, FightMerc, Foe, Game
 // the mechanics tests read exact foe hits: the foes' form roll (E-0043 r8b) is off here, and tested on its own below
 // and so is D-0583's place passive (a merc alone fights at the front), tested on its own below
 const FORM = P.fight.formSpread, PLACE = { ...P.fight.place };
-const placeOff = () => { P.fight.place.Melee = 0; P.fight.place.Ranged = 0; };
+const placeOff = () => { P.fight.place.Melee = [0]; P.fight.place.Ranged = [0]; };
 const placeOn = () => { Object.assign(P.fight.place, PLACE); };
 beforeAll(() => { P.fight.formSpread = 0; placeOff(); });
 afterAll(() => { P.fight.formSpread = FORM; placeOn(); });
@@ -114,13 +114,16 @@ describe('D-0583: the class passives by place in the squad', () => {
   afterAll(placeOff);
   const each = (ev: FightEvent[], unit: string) => acts(ev, unit).filter(a => a.kind === 'attack').map(a => ({ at: a.at, amount: a.hits[0]!.amount }));
 
-  it('Melee +10% at the front and −10% behind, Ranged the opposite; Magic and Spirit none', () => {
-    expect(['Melee', 'Ranged', 'Magic', 'Spirit'].map(c => P.fight.place[c] ?? 0)).toEqual([0.1, -0.1, 0, 0]);
+  it('Melee +10% at the front and −10% behind; Ranged −10% at the front, nothing at position 2, +10% at position 3 (D-1103 point 1035); Magic and Spirit none', () => {
+    expect(['Melee', 'Ranged', 'Magic', 'Spirit'].map(c => P.fight.place[c] ?? [])).toEqual([[0.1, -0.1, -0.1], [-0.1, 0, 0.1], [], []]); // D-1103 point 1035: Ranged's +10% at position 3 only
     const mel = fm('m', 'cleave'), rng = fm('r', 'attack', { cls: 'Ranged' });
     const ev = (ms: FightMerc[]) => run(fin(ms, [foe('x', 1e7, 0.01)], { upTo: 6 })).events;
     const melFront = ev([mel, rng]), rngFront = ev([rng, mel]);
     expect(each(melFront, 'm')[0]!.amount).toBeCloseTo(frontHit(mel) * 1.1, 1);
-    expect(each(melFront, 'r')[0]!.amount).toBeCloseTo(frontHit(rng) * 1.1, 1);
+    expect(each(melFront, 'r')[0]!.amount).toBeCloseTo(frontHit(rng), 1); // position 2: none
+    const third = ev([mel, fm('m2', 'cleave'), rng]);
+    expect(each(third, 'r')[0]!.amount).toBeCloseTo(frontHit(rng) * 1.1, 1); // position 3: +10%
+    expect(each(third, 'm2')[0]!.amount).toBeCloseTo(frontHit(mel) * 0.9, 1);
     expect(each(rngFront, 'r')[0]!.amount).toBeCloseTo(frontHit(rng) * 0.9, 1);
     expect(each(rngFront, 'm')[0]!.amount).toBeCloseTo(frontHit(mel) * 0.9, 1);
     const mag = fm('g', 'area', { cls: 'Magic' }), spi = fm('s', 'heal', { cls: 'Spirit' });

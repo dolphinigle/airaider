@@ -873,9 +873,9 @@ export function bestSquad(s: GameState, q: GameState['quest']['board'][number], 
     const ids = [...c.map(m => m.id), ...fill].slice(0, q.size);
     if (ids.length < q.size) continue;
     const byHp = ids.map(id => s.roster.mercs.find(m => m.id === id)!).sort((a, b) => b.hp - a.hp);
-    // D-0583: the place passive: also the order with the front-strong (Melee) first and the behind-strong (Ranged) last, HP order
+    // D-0583: the place passive: also the order with the front-strong (Melee) first and the back-strong (Ranged) last, HP order
     // kept within each; the quick estimate (which counts the passive) keeps the better of the two
-    const byPlace = [...byHp].sort((a, b) => placeBonus(b, true) - placeBonus(a, true));
+    const byPlace = [...byHp].sort((a, b) => placeBonus(b, 0) - placeBonus(a, 0));
     const orders = byPlace.every((m, i) => m === byHp[i]) ? [byHp] : [byHp, byPlace];
     quick.push(orders.map(o => o.map(m => m.id)).map(squad => value(squad, quickQuest(s, q, squad))).sort((a, b) => b.v - a.v)[0]!);
   }

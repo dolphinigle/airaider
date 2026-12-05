@@ -13,6 +13,10 @@ import type { Difficulty, FightEvent, FightHelp, FightHit, FightInput, FightMerc
 import { abilityOf, MERC_USER, partsOf, ruleOf, type FoeRule } from './abilities';
 import { effectiveness } from './foes';
 
+/** D-0583 (D-1103 point 1035): a class's place passive at position `pos` (0 the front, among the living mercs; past the table, its last). */
+export const placeAt = (cls: string, pos: number): number => { const t = P.fight.place[cls]; return t?.length ? t[Math.min(pos, t.length - 1)] ?? 0 : 0; };
+
+
 const EPS = 1e-6;
 
 /** A mark on a unit until a time: Weak (deals less), Marked (takes more), Strength (deals more). */
@@ -321,7 +325,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
     u.uses++;
     if (has('Slow Start')) { const k = Math.min(AM['Slow Start']!.max!, AM['Slow Start']!.step! * u.uses); mult *= 1 + k; quiet || own0.push(`Slow Start +${pc(k)}`); }
     if (has('Lumbering')) { const L = AM.Lumbering!, k = Math.max(L.min!, L.start! + L.step! * (u.uses - 1)); mult *= 1 + k; quiet || own0.push(`Lumbering +${pc(k)}`); }
-    if (merc) { const pl = P.fight.place[(u as MercRt).m.cls] ?? 0; if (pl) mult *= 1 + (mercs.find(up) === u ? pl : -pl); } // D-0583, read at each use
+    if (merc) { const pl = placeAt((u as MercRt).m.cls, mercs.filter(up).indexOf(u as MercRt)); if (pl) mult *= 1 + pl; } // D-0583 (D-1103 point 1035): by its place among the living, read at each use
     const crit = chance(rng, u.crit);
     if (crit) mult *= F.critMult;
     if (merc) tags.push(...own0);

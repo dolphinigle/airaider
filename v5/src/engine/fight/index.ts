@@ -18,9 +18,9 @@ export { balancedMerc, dealLine, defaultFoeName, effectiveness, fightSlots, foeA
 export { last as edgeLast, state as edgeState } from './edge';
 export { modChips, modShort, modText, type ModChip } from './mods';
 
-import { runFight } from './sim';
+import { placeAt, runFight } from './sim';
 import { tieDamage } from '../relations';
-export { runFight } from './sim';
+export { placeAt, runFight } from './sim';
 export { abilityCd, abilityOf, MERC_USER, modFits, partsOf, ruleOf } from './abilities';
 export { matchups, traitWants, type Matchup } from './matchup';
 import { abilityView, type AbilityView } from './view';
@@ -129,14 +129,16 @@ export function fightInput(q: Quest, mercs: FightMerc[], foes: Foe[], items?: Re
 }
 
 /** D-0583: a merc's damage change at a place in the squad (the front or behind), as a signed share: Melee +0.1 at the front. */
-export function placeBonus(m: Merc, front: boolean): number {
-  const b = attackOf(m), f = b ? P.fight.place[b.skill] ?? 0 : 0;
-  return front ? f : -f;
+export function placeBonus(m: Merc, pos: number): number {
+  const b = attackOf(m);
+  return b ? placeAt(b.skill, pos) : 0;
 }
-/** D-0583: the place passive in plain words for the class rule line ('' for a class without one). */
+/** D-0583: the place passive in plain words for the class rule line ('' for a class without one): "+10% damage at position 3, −10% at the front". */
 export function placeRule(cls: BattleSkill): string {
-  const f = P.fight.place[cls] ?? 0, a = Math.round(Math.abs(f) * 100);
-  return !f ? '' : `${f > 0 ? '+' : '−'}${a}% damage at the front, ${f > 0 ? '−' : '+'}${a}% behind`;
+  const t = P.fight.place[cls] ?? [], pc = (x: number): string => `${x > 0 ? '+' : '−'}${Math.round(Math.abs(x) * 100)}%`;
+  const at = (i: number): string => (i === 0 ? 'at the front' : `at position ${i + 1}`);
+  if (t.length === 3 && t[1] === t[2] && t[1]) return `${pc(t[0]!)} damage at the front, ${pc(t[1]!)} behind`;
+  return t.map((x, i) => (x ? `${pc(x)} damage ${at(i)}` : '')).filter(Boolean).join(', ');
 }
 
 /**
@@ -287,17 +289,17 @@ export function estimateFight(input: FightInput): FightEstimate {
   const dpsAt = (seconds: number, who?: Set<FightMerc>, alive = avgAlive): number => all.reduce((sum, x) => {
     const { m, R, p0, p1, has } = x;
     if (who && !who.has(m)) return sum;
-    const lead = who ? mercs.find(y => who.has(y)) : mercs[0]; // D-0583: the front of those still standing
+    const pos = (who ? mercs.filter(y => who.has(y)) : mercs).indexOf(m); // D-0583: its place among those still standing
     let mult = (1 + m.crit * (F.critMult - 1)) * ramp(x, seconds) * (R.scale ? 1 + x.scale / 2 : 1);
     if (has('Berserking')) mult *= 1 + AM.Berserking!.scale! / 2;
     if (has('Executioner')) mult *= 1 + AM.Executioner!.scale! / 2;
     const reach = p0 * (R.reach === 'all' ? alive : R.reach === 'two' ? Math.min(2, alive) : 1) + (R.reach === 'cleave' ? p1 * Math.min(1, alive - 1) : 0);
     const dot = (R.fx === 'dot' ? p1 : 0) + (has('Poisonous') ? AM.Poisonous!.dot! * reach : 0);
-    const spikes = R.fx === 'spikes' && m === lead ? p1 : 0; // struck about once a cooldown in front
+    const spikes = R.fx === 'spikes' && pos === 0 ? p1 : 0; // struck about once a cooldown in front
     const slow = 1 - (1 - F.ambushSpeed) * Math.min(1, ambush / Math.max(1, seconds)); // D-1001: Ambush's half speed at the start
     const ether = mods.has('Ethereal') && (m.cls === 'Melee' || m.cls === 'Ranged') ? C.ethereal : 1;
-    const pl = P.fight.place[m.cls] ?? 0;
-    const rate = (m.hit / m.cooldown) * (1 + rallyOf(x)) * (1 + strOf(x)) * mult * typeMult(m.type) * slow * ether * skin * (1 + (pl ? (m === lead ? pl : -pl) : 0));
+    const pl = placeAt(m.cls, pos);
+    const rate = (m.hit / m.cooldown) * (1 + rallyOf(x)) * (1 + strOf(x)) * mult * typeMult(m.type) * slow * ether * skin * (1 + pl);
     return sum + clad * rate * (reach + dot + spikes);
   }, 0) + (bomb ? clad * I.bombShare * squadDps * I.bombSkin * typeMult(bomb.type!) * alive : 0); // R99: the bomb on every foe, its broken skin × 2
   // R99: Regenerating: a hurt foe heals regen × the squad's mean merc damage a second; the hurt ones are the front foe plus those the reach

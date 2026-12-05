@@ -9,7 +9,7 @@ import { effLevel, hasTrait, maxHp, relicEffect, reliquaryE, teacherSkill } from
 import { allUnits } from '../util';
 import { T5_NODE } from '../factions/keys';
 import { tieWork } from '../relations';
-import { BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, baseSlots, copyTier, goodValue, hasEff, isHousing, treeOf, type Cost } from './tree';
+import { BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, baseSlots, copyTier, goodValue, hasEff, isHousing, isPrestigeBuilding, treeOf, type Cost } from './tree';
 
 // ------------------------------------------------------------ the base's own goods (E-0039 round 2)
 
@@ -32,16 +32,24 @@ export const prestigeFree = (s: GameState): number => s.base.prestige.held - pre
  *  covers a cost; a cost of 0 is always covered, even with Prestige held under the in-use list (free below 0). */
 export const prestigeCovers = (cost: number, free: number): boolean => cost <= 1e-9 || cost <= free + 1e-9;
 
+/** D-1103 point 1037: a Prestige building's entry (its research, upgrades, gold levels) costs nothing while the company is Prestige-short. */
+const shielded = (e: GameState['base']['prestige']['entries'][number]): boolean => isPrestigeBuilding(e.building);
+/** The Prestige the entries that can dim hold: in use, less the Prestige buildings' entries (they never dim, point 1037). */
+export const prestigeDimmable = (s: GameState): number => s.base.prestige.entries.reduce((a, e) => a + (e.disabled || shielded(e) ? 0 : e.cost), 0);
+
 /**
  * Each entry's efficiency from the shortfall (held below in use), newest first: D-0292 "6 short on a 30 entry leaves 80%";
  * a bigger shortfall takes it to 0% and carries the rest to the one before (D-0308). A disabled entry runs at 0% (D-0307).
+ * D-1103 point 1037 (the designer: "when prestige is negative, do NOT disable prestige buildings. instead, make all prestige buildings
+ * cost zero prestige"): while short, a Prestige building's entries cost 0 and run at full; the shortfall is the rest's over held.
  */
 export function entryEffs(entries: GameState['base']['prestige']['entries'], held: number): number[] {
-  let short = entries.reduce((a, e) => a + (e.disabled ? 0 : e.cost), 0) - held;
+  let short = entries.reduce((a, e) => a + (e.disabled || shielded(e) ? 0 : e.cost), 0) - held;
   const out = entries.map(() => 1);
   for (let i = entries.length - 1; i >= 0; i--) {
     const e = entries[i]!;
     if (e.disabled) { out[i] = 0; continue; }
+    if (shielded(e)) continue;
     if (short > 0) { out[i] = Math.max(0, 1 - short / e.cost); short -= e.cost; }
   }
   return out;

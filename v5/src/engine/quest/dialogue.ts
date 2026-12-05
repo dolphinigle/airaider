@@ -197,7 +197,10 @@ export function endTalk(s: GameState, run: Run): Record<string, EndTalk> {
     const id = run.items?.[u], d = id ? BATTLE_ITEM[id] : undefined;
     if (!d) return null;
     const a = answers(s, run.quest, d, u);
-    return { name: d.name, good: !!run.spent?.[u] || nodes.some(n => n.items?.some(x => x.unit === u)) || a.counters.length + a.helps.length > 0 };
+    // D-1103 point 1038 (the designer: "merc keep saying padded jack does nothing"): an always-on item pays off by being worn through a
+    // fight (the Whetstone's damage, the Padded jack's HP), the Bandages by a heal between two fights; it is never "spent" nor used at a node
+    const worn = (d.effect === 'whetstone' || d.effect === 'jack') ? fights.length > 0 : d.effect === 'bandages' ? fights.length > 1 : false;
+    return { name: d.name, good: worn || !!run.spent?.[u] || nodes.some(n => n.items?.some(x => x.unit === u)) || a.counters.length + a.helps.length > 0 };
   };
   const end: EndTopic = result === 'win' ? (hurt.length ? 'costly' : 'win') : result === 'retreat' ? 'retreat' : 'fail';
   const how: Record<string, string> = { win: 'how the quest went', costly: 'winning at a cost', fail: 'how the quest went wrong', retreat: 'pulling back alive' };

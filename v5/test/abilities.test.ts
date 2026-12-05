@@ -12,7 +12,7 @@ import { seedRng } from '../src/engine/rng';
 import type { AbilityMod, FightEvent, FightHit, FightInput, FightMerc, Foe, GameState } from '../src/engine/types';
 
 const PLACE = { ...P.fight.place }, FORM = P.fight.formSpread;
-beforeAll(() => { P.fight.place.Melee = 0; P.fight.place.Ranged = 0; P.fight.formSpread = 0; });
+beforeAll(() => { P.fight.place.Melee = [0]; P.fight.place.Ranged = [0]; P.fight.formSpread = 0; });
 afterAll(() => { Object.assign(P.fight.place, PLACE); P.fight.formSpread = FORM; });
 
 const AM = P.foes.abilityMods;
