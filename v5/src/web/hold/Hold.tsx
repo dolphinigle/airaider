@@ -39,7 +39,7 @@ const VIEW: HoldView = { layer: 'rooms', art: 'painted', fg: 'full', labels: 'al
 
 /** The doors with no room of their own (ui-language.md: names in the tips). */
 const DOORS: [string, string, string][] = [
-  ['board', 'Quests', '⚔️'], ['weekplan', 'Week plan', '📋'], ['jobs', 'Jobs', '🧰'], ['roster', 'Roster', '👥'], ['unknowns', 'Unknowns', '❔'], ['inventory', 'Inventory', '🎒'], ['relics', 'Relics', '🏺'], ['needs', 'Needs', '🍲'], ['stock', 'Stock', '📦'], ['prestige', 'Prestige', '◆'], ['map', 'World map', '🗺️'], ['paper', 'News: the week\'s paper', '📰'], // D-1103 point 936: the paper reread from the hold
+  ['board', 'Quests', '⚔️'], ['weekplan', 'Week plan', '📋'], ['jobs', 'Jobs', '🧰'], ['roster', 'Roster', '👥'], ['unknowns', 'Unknowns', '❔'], ['inventory', 'Inventory', '🎒'], ['relics', 'Relics', '🏺'], ['needs', 'Morale', '🙂'], ['terror', 'Terror', '⛓'], ['stock', 'Stock', '📦'], ['prestige', 'Prestige', '◆'], ['map', 'World map', '🗺️'], ['paper', 'News: the week\'s paper', '📰'], // D-1103 point 936: the paper reread from the hold
 ];
 /** A building that owns a screen opens it (the base screen's listed open choice); its card is the second door. */
 const SCREEN_OF: Record<string, string> = {

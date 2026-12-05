@@ -33,7 +33,7 @@ import { MercCard } from './screens/Merc';
 import { Chronicle } from './screens/Chronicle';
 import { CalendarScreen, Conditions, Paper } from './screens/Paper';
 import { Unknowns } from './screens/Unknowns';
-import { Needs } from './screens/Needs';
+import { Needs, Terror } from './screens/Needs';
 import { Stock } from './screens/Stock';
 import { Market } from './screens/Market';
 import { Research } from './screens/Research';
@@ -77,7 +77,7 @@ export function loadSave(): GameState | null {
 /** The GUI's screen per engine screen (the run is drawn apart: it plays its events out). Stub covers any screen without its own file. */
 const SCREENS: Partial<Record<ScreenName, (p: ScreenProps) => JSX.Element>> = {
   board: Board, base: Hold, reward: Reward, report: Report,
-  jobs: Jobs, building: Building, dorm: Housing, cells: Housing, roster: Roster, merc: MercCard, unknowns: Unknowns, needs: Needs, stock: Stock, market: Market, research: Research, prestige: Prestige, training: Training, contracts: Contracts, weekplan: WeekPlan, pens: Pens, chronicle: Chronicle, inventory: Inventory, relics: Relics, factions: Factions, map: WorldMap, paper: Paper, conditions: Conditions, calendar: CalendarScreen,
+  jobs: Jobs, building: Building, dorm: Housing, cells: Housing, roster: Roster, merc: MercCard, unknowns: Unknowns, needs: Needs, terror: Terror, stock: Stock, market: Market, research: Research, prestige: Prestige, training: Training, contracts: Contracts, weekplan: WeekPlan, pens: Pens, chronicle: Chronicle, inventory: Inventory, relics: Relics, factions: Factions, map: WorldMap, paper: Paper, conditions: Conditions, calendar: CalendarScreen,
 };
 
 /** The page's hash: `#kit` opens the kit gallery (ui-language.md section 3) in place of the game. */
@@ -87,13 +87,14 @@ function useHash(): string {
   return h;
 }
 
-/** D-0591: the top bar's Morale opens the Needs screen. Its door is listed on the base screen; from another plan screen the path
- * walks back first, through listed choices only (tried on the pure step, so a path that does not reach the door is not taken). */
-function needsPath(s: GameState): Choice[] | null {
-  const door = (cs: Choice[]): Choice | undefined => cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'needs' && !c.cmd.id);
+/** D-0591: the top bar's Morale opens the Morale screen ('needs'), its Terror the Terror screen (D-1103 point 1082). The door is listed
+ * on the base screen; from another plan screen the path walks back first, through listed choices only (tried on the pure step, so a
+ * path that does not reach the door is not taken). */
+function topPath(s: GameState, screen: 'needs' | 'terror'): Choice[] | null {
+  const door = (cs: Choice[]): Choice | undefined => cs.find(c => c.cmd.t === 'open' && c.cmd.screen === screen && !c.cmd.id);
   const path: Choice[] = [];
   for (let g = s, hop = 0; hop < 3; hop++) {
-    if (g.phase !== 'plan' || g.screen.name === 'needs') return null;
+    if (g.phase !== 'plan' || g.screen.name === screen) return null;
     const cs = choices(g), d = door(cs);
     if (d) return [...path, d];
     const back = cs.find(c => c.cmd.t === 'back');
@@ -228,7 +229,8 @@ export function App() {
   const cs = choices(game);
   const prestige = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'prestige');
   // the Morale button: offered where a door or a way back is listed; the path itself is found on the press (it steps copies)
-  const toNeeds = game.phase === 'plan' && game.screen.name !== 'needs' && cs.some(c => c.cmd.t === 'back' || (c.cmd.t === 'open' && c.cmd.screen === 'needs'));
+  const toScreen = (screen: 'needs' | 'terror'): boolean => game.phase === 'plan' && game.screen.name !== screen && cs.some(c => c.cmd.t === 'back' || (c.cmd.t === 'open' && c.cmd.screen === screen));
+  const toNeeds = toScreen('needs'), toTerror = toScreen('terror');
   const props: ScreenProps = { s: game, cs, send, act, toast, prefs, setPrefs, aiOn: ai.mode !== 'off', aiWait, prepping: ai.enabled && ai.mode !== 'off' ? prepPending(game) > 0 : null, reportWriting: ai.enabled && ai.mode !== 'off' ? reportPending(game) > 0 : null };
   const trayOn = !showRun && game.phase === 'plan', endC = cs.find(c => c.id === 'end');
   const weekOpen = !showRun && !pull && game.phase === 'plan';
@@ -241,7 +243,8 @@ export function App() {
       <TopBar week={trayOn && endC ? <EndGroup s={game} end={endC} send={send} wait={aiWait} /> : undefined} s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} lower={cs.filter(c => c.cmd.t === 'difficulty')} send={send} onPrestige={!showRun && prestige ? () => send(prestige) : undefined}
         onManpower={!showRun && (prestige || game.screen.name === 'prestige') ? () => { askLadder(); if (prestige) send(prestige); } : undefined}
         onPens={!showRun && game.phase === 'plan' && game.screen.name !== 'pens' ? () => act({ t: 'open', screen: 'pens' }) : undefined}
-        onMorale={!showRun && toNeeds ? () => { for (const c of needsPath(gameRef.current ?? game) ?? []) act(c.cmd); } : undefined} />
+        onMorale={!showRun && toNeeds ? () => { for (const c of topPath(gameRef.current ?? game, 'needs') ?? []) act(c.cmd); } : undefined}
+        onTerror={!showRun && toTerror ? () => { for (const c of topPath(gameRef.current ?? game, 'terror') ?? []) act(c.cmd); } : undefined} />
       <main className={`stagewrap${showRun ? '' : ' withres'}${trayOn ? ' withtray' : ''}${!showRun && (game.screen.name === 'base' || game.screen.name === 'jobs') ? ' wide' : ''}`}>
         {/* D-0451, D-0452 (E-0123): the resource rail; hidden while the run plays, so the battle takes the full width */}
         {!showRun && <ResourcePanel s={game} cs={cs} act={act} send={send} />}

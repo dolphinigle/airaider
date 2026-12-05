@@ -24,7 +24,7 @@ import type { MapState } from './world';
  */
 export type ScreenName =
   | 'board' | 'base' | 'run' | 'reward' | 'report'
-  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige' | 'training' | 'contracts' | 'weekplan' | 'pens' | 'inventory' | 'relics' // D-1179: the Relic menu (id: the picked unit)
+  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'terror' | 'stock' | 'market' | 'research' | 'prestige' | 'training' | 'contracts' | 'weekplan' | 'pens' | 'inventory' | 'relics' // D-1179: the Relic menu (id: the picked unit)
   | 'chronicle' | 'factions' | 'map' // D-1125: the world map (a picture; the text UI lists this week's places); D-1122: the factions' favour; D-1121: the company's chronicle and the memorial of everyone gone
   | 'paper' | 'conditions' | 'calendar'; // D-1126: the week's paper, the Conditions panel, the calendar view
 /** `id`: the open building's name (building), the merc's or thrall's id (merc), the research tab or building tree (research). `pens` (D-0428): the captives in the Captive Yard. */

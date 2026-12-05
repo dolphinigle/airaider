@@ -333,8 +333,10 @@ function shortWarning(s: GameState): string | null {
   return short.length ? `Warning: short this week: ${short.join(', ')}; ${SHORTAGE_RULE} (Needs).` : null;
 }
 
-const NEEDS_SCREEN: Render = s => {
-  const tab = s.screen.id, out: string[] = [], unmet = unmetMercs(s);
+/** The Morale screen (the mercs' needs) and, D-1103 point 1082, the Terror screen (the thralls' dreads, Control): the same lines for each. */
+const needsScreen = (who: 'mercs' | 'thralls'): Render => s => {
+  const dreadTab = !!s.screen.id && (DREADS as readonly string[]).includes(s.screen.id);
+  const tab = s.screen.id && dreadTab === (who === 'thralls') ? s.screen.id : undefined, out: string[] = [], unmet = unmetMercs(s);
   const line = (need: string): string => {
     const bname = Object.keys(NEED_OF).find(b => NEED_OF[b] === need)!, b = s.base.buildings[bname];
     // this week: served at End week once built and lit, staffed or not (D-0495; a worker adds service points)
@@ -353,9 +355,10 @@ const NEEDS_SCREEN: Render = s => {
     const b = moraleBreakdown(s, who), sg = (x: number): string => (Math.abs(x) < 0.05 ? '0' : `${x < 0 ? '−' : '+'}${r1(Math.abs(x))}`);
     return b.n ? `${b.stat} ${moraleArrowText(b.now, b.after)}: ${b.rows.map(r => `${r.label} ${sg(r.value)}`).join(', ')}` : null;
   };
-  for (const x of [bd('mercs'), bd('thralls')]) if (x) out.push(x);
-  out.push('Needs (mercs):', ...NEEDS.map(n => '  ' + line(n)));
-  if (s.roster.thralls.length || s.base.buildings['Prison']) out.push('Needs (thralls):', ...DREADS.map(n => '  ' + line(n)), `  ${controlView(s).text}`); // D-1063
+  const head = bd(who);
+  if (head) out.push(head);
+  if (who === 'mercs') out.push('Needs (mercs):', ...NEEDS.map(n => '  ' + line(n)));
+  else out.push('Dreads (thralls):', ...DREADS.map(n => '  ' + line(n)), `  ${controlView(s).text}`); // D-1063
   const warn = shortWarning(s);
   if (warn) out.push(warn);
   // D-0931: each served good's spending level, a bar from its own tier to 4 (# set, + open to raise, . locked until a portions node)
@@ -366,7 +369,7 @@ const NEEDS_SCREEN: Render = s => {
     }));
     if (rows.length) out.push(`Spending levels (raise with lvu<n>, lower with lvd<n>; ${cap > 1 ? `up to tier ${cap}` : `buy ${PORTIONS_NAME(2)} to raise`}):`, ...rows);
   }
-  const units = tab ? ((DREADS as readonly string[]).includes(tab) ? s.roster.thralls : s.roster.mercs) : [...s.roster.mercs, ...s.roster.thralls];
+  const units = who === 'thralls' ? s.roster.thralls : s.roster.mercs;
   // D-1189 (D-1103 point 773): each good's who-draws-it mode (everyone ae<n> / nobody an<n> / custom ac<n>; new recruits ar<n> under custom)
   if (tab) {
     const rows = [...new Set(rationItems(s, tab).flatMap(i => i.goods))].map(g => {
@@ -376,7 +379,7 @@ const NEEDS_SCREEN: Render = s => {
     });
     if (rows.length) out.push('Who draws each good (everyone / nobody / custom; under custom, what new recruits get):', ...rows);
   }
-  out.push(tab ? `${(DREADS as readonly string[]).includes(tab) ? "Thralls' " : ''}${needName(tab)} tab (access per unit; [#] the last good of a basic need: always on):` : 'Scores last week (Morale / what the next level needs):');
+  out.push(tab ? `${who === 'thralls' ? "Thralls' " : ''}${needName(tab)} tab (access per unit; [#] the last good of a basic need: always on):` : `Scores last week (${who === 'thralls' ? 'Terror' : 'Morale'} / what the next level needs):`);
   for (const m of units) {
     const gate = gateText(s, m); // the designer, 2026-11-09: the Morale the next level needs and this week's projection
     // E-0039 playtest: the parts that are not needs, so the scores add up to the Morale (traits; room relic and the unmet needs' penalties, D-0546)
@@ -451,5 +454,5 @@ const PRESTIGE: Render = (s, view) => {
 
 export const BASE_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   base: BASE, jobs: JOBS_BOARD, training: TRAINING_SCREEN, building: BUILDING, dorm: housing('Dormitory'), cells: housing('Prison'),
-  needs: NEEDS_SCREEN, stock: STOCK, research: RESEARCH_SCREEN, prestige: PRESTIGE, inventory: INVENTORY, relics: RELICS,
+  needs: needsScreen('mercs'), terror: needsScreen('thralls'), stock: STOCK, research: RESEARCH_SCREEN, prestige: PRESTIGE, inventory: INVENTORY, relics: RELICS,
 };

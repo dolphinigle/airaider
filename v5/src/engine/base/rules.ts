@@ -136,6 +136,8 @@ export const activeSlots = (act: Record<string, number>, job: number, building: 
 
 // ------------------------------------------------------------ the relic each unit holds (D-1179; relics.md)
 
+/** D-1103 point 1082: the Terror screen (the thralls' breakdown and dreads) is listed once the company holds a thrall or the Prison stands. */
+export const terrorOpen = (s: GameState): boolean => s.roster.thralls.length > 0 || !!s.base.buildings['Prison'];
 /** D-1179 (D-1103 point 703): building the Reliquary opens the Relic menu; before it a relic waits in the stock or sells. */
 export const relicMenuOpen = (s: GameState): boolean => !!s.base.buildings[RELIQUARY];
 /** D-1179 (Claude's pick, D-1103 point 706): thralls hold a relic from the Reliquary's tier 2 (P.slots.thrallTier); mercs from its build. */

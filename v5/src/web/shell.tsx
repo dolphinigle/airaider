@@ -1,5 +1,5 @@
 // The app frame (ui-language.md sections 3, 6 and 8; the designer: "the prestige/morale thing is very unclear"): the top bar as a
-// game resource bar (the calendar medallion, gold, Prestige free on its gauge to the next rung, Morale with "▲N can level", Terror,
+// game resource bar (the calendar medallion, gold, Prestige free on its gauge to the next rung, Morale with "▲N can level", Terror (its own block, D-1103 point 1082),
 // and one ⚙ that opens the settings drawer: the AI writer (D-0322), the AI log, sound and the saves), the resource rail (the rations
 // and the Goods, D-0483 and D-0484), the start screen, a rare find's card and the toasts made from the events' typed fields.
 
@@ -146,7 +146,7 @@ function MoraleBlock({ s, live, mean, levelCap, capOf, lv, onMorale }: { s: Game
   const needs = ms.map(m => levelGate(s, m).need ?? 0);
   const max = Math.max(1, mean, proj, ...needs) * 1.1;
   const name = (id: string): string => unitById(s, id)?.name ?? id;
-  const ready = lv.ready.length;
+  const ready = lv.ready.length; // D-1103 point 1082: the mercs' only (the TerrorBlock counts the thralls)
   const lvTip = [
     `${ready} can level up`,
     ...lv.ready.map(id => `⤒ ${name(id)}`),
@@ -165,6 +165,32 @@ function MoraleBlock({ s, live, mean, levelCap, capOf, lv, onMorale }: { s: Game
   return onMorale
     ? <button type="button" className="tb-block tb-mor" data-testid="morale" onClick={onMorale} {...tip(lines)}>{body}</button>
     : <div className="tb-block tb-mor" data-testid="morale" tabIndex={0} {...tip(lines)}>{body}</div>;
+}
+
+/** D-1103 point 1082 (the designer: "morale and terror sould be ... displayed at the top separtely"): the thralls' mean Terror with this
+ *  week's projection, as MoraleBlock: its gauge's tick the highest Terror a thrall's next level needs, "▲N can level" for the thralls;
+ *  shown once the company holds a thrall; a press opens the Terror screen. */
+function TerrorBlock({ s, live, lv, onTerror }: { s: GameState; live: boolean; lv: LevelSummary; onTerror?: () => void }) {
+  const ts = s.roster.thralls, pm: Record<string, number> = live ? previewMorale(s) : {};
+  const avg = (xs: number[]): number => Math.round(xs.reduce((a, b) => a + b, 0) / xs.length * 10) / 10;
+  const mean = avg(ts.map(m => m.morale)), proj = avg(ts.map(m => pm[m.id] ?? m.morale));
+  const needs = ts.map(m => levelGate(s, m).need ?? 0), top = Math.max(0, ...needs);
+  const max = Math.max(1, mean, proj, top) * 1.1;
+  const name = (id: string): string => unitById(s, id)?.name ?? id;
+  const ready = lv.ready.length;
+  const lvTip = [`${ready} can level up`, ...lv.ready.map(id => `⤒ ${name(id)}`), ...lv.blocked.map(b => `${name(b.id)}: ⛓ ${num(b.morale)} → needs ${num(b.need)}`)];
+  const lines = ['Terror', "the thralls' mean", live && `after this week ${num(mean)} → ${num(proj)}`, top > 0 ? `the highest next level needs ${num(top)}` : null,
+    ...lv.blocked.map(b => `${name(b.id)}: ⛓ ${num(b.morale)} → needs ${num(b.need)}`), onTerror && 'Press: where it comes from'];
+  const body = <>
+    <span className="tb-pnum">
+      <span className="tb-mval"><span className="tb-ic" aria-hidden="true">⛓</span><b className="tb-mid">{live ? <MoraleArrow now={mean} after={proj} /> : num(mean)}</b></span>
+      {ready > 0 && <span className="tb-lvl" data-testid="terror-can-level" tabIndex={onTerror ? undefined : 0} {...tip(lvTip)}><span className="tb-lg-wide">▲</span><span className="tb-lg-phone" aria-hidden="true">⤒</span>{ready}<span className="tb-word tb-lw"> can level</span></span>}
+    </span>
+    <Gauge size="sm" tone="terror" onDark value={mean} max={max} ghost={live ? proj : undefined} />
+  </>;
+  return onTerror
+    ? <button type="button" className="tb-block tb-mor tb-ter" data-testid="terror" onClick={onTerror} {...tip(lines)}>{body}</button>
+    : <div className="tb-block tb-mor tb-ter" data-testid="terror" tabIndex={0} {...tip(lines)}>{body}</div>;
 }
 
 /** D-0813, D-0815: manpower used against the overall limit (mercs + 0.5 a thrall, D-0843), the two numbers on the bar with the breakdown
@@ -203,8 +229,11 @@ function CaptivesChip({ s, onPens }: { s: GameState; onPens?: () => void }) {
   return <span data-testid="captives-chip"><Chip icon="⛓" n={`${n}/${cap}`} text="captives" short={n > cap} tip={lines} onClick={onPens} /></span>;
 }
 
-export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, onManpower, onPens, week, lower, send }: { s: GameState; ai: GuiAi; aiBusy: number; onTitle: () => void; onLoad: (g: GameState) => void; lower?: Choice[]; send?: (c: Choice) => void; onPrestige?: () => void; onMorale?: () => void; onManpower?: () => void; onPens?: () => void; week?: ReactNode }) {
-  const b = topBar(s), pb = prestigeBar(s), lv = levelSummary(s), live = s.phase === 'plan' || s.phase === 'run';
+export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, onTerror, onManpower, onPens, week, lower, send }: { s: GameState; ai: GuiAi; aiBusy: number; onTitle: () => void; onLoad: (g: GameState) => void; lower?: Choice[]; send?: (c: Choice) => void; onPrestige?: () => void; onMorale?: () => void; onTerror?: () => void; onManpower?: () => void; onPens?: () => void; week?: ReactNode }) {
+  const b = topBar(s), pb = prestigeBar(s), all = levelSummary(s), live = s.phase === 'plan' || s.phase === 'run';
+  // D-1103 point 1082: the level counts split, the mercs' on Morale, the thralls' on Terror
+  const thrall = new Set(s.roster.thralls.map(m => m.id)), part = (on: boolean): LevelSummary => ({ ready: all.ready.filter(id => thrall.has(id) === on), blocked: all.blocked.filter(x => thrall.has(x.id) === on) });
+  const lv = part(false), tlv = part(true);
   const [menu, setMenu] = useState(false);
   // the sticky resource rail sits just under the bar (E-0123)
   const bar = useRef<HTMLElement | null>(null);
@@ -219,13 +248,13 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, o
   }, []);
   const close = (): void => setMenu(false);
   return (
-    <header className="gamebar on-dark" ref={bar} data-testid="topbar">
+    <header className={`gamebar on-dark${s.roster.thralls.length ? ' crowded' : ''}`} ref={bar} data-testid="topbar">
       <Calendar week={b.week} c={b.calendar} threat={nextThreat(s)} />{/* D-1126 (point 469): the date and the next threat */}
       <Chip icon="🪙" n={b.gold} tone="gold" short={b.gold < 0} tip={['Gold', b.gold < 0 ? 'In debt: wages were paid into debt' : null]} />
       <PrestigeBlock pb={pb} live={live} onPrestige={onPrestige} />
       <MoraleBlock s={s} live={live} mean={b.morale} levelCap={b.levelCap} capOf={b.levelCapOf} lv={lv} onMorale={onMorale} />
       <ManpowerBlock s={s} onManpower={onManpower} />
-      {b.terror != null && <Chip icon="⛓" n={b.terror} tone="terror" tip={['Terror', "the thralls' mean"]} />}
+      {s.roster.thralls.length > 0 && <TerrorBlock s={s} live={live} lv={tlv} onTerror={onTerror} />}
       {s.roster.thralls.length > 0 && <ControlChip s={s} />}
       {(s.base.buildings[PENS] || (s.roster.pens?.length ?? 0) > 0) && <CaptivesChip s={s} onPens={onPens} />}
       <NowPlaying location="bar" />

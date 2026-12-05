@@ -1738,7 +1738,7 @@ function levelAct(s: GameState): Act | null {
     const walled = units.some(m => m.level < P.roster.maxLevel && xpBar(m).blocked);
     for (const i of servedItems(s, need)) for (const g of i.goods) {
       const l = goodLevel(s, need, g, i.tier), have = (s.stock[g] ?? 0) + (s.base.flows[g]?.made ?? 0), n = units.length;
-      const at = { screen: 'needs' as const, id: need };
+      const at = { screen: isDread(need) ? 'terror' as const : 'needs' as const, id: need }; // D-1103 point 1082: a dread's tab is on the Terror screen
       if (l > i.tier && have < HABITS.levelLow * n * itemDrawShare(need, g, l, i.tier)) { const a = listed(s, at, { t: 'level', need, good: g, level: l - 1 }); if (a) return a; }
       if (walled && l < levelCap(s, need) && have >= HABITS.levelWeeks * n * itemDrawShare(need, g, l + 1, i.tier)) { const a = listed(s, at, { t: 'level', need, good: g, level: l + 1 }); if (a) return a; }
     }

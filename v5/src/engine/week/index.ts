@@ -11,7 +11,7 @@
 import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportSkillXp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { weekNotes } from './notes';
 import { weekTopics } from './topics';
-import { TRAINING, holdOrder, relicMenuOpen, consumeNeeds, taughtStudents, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
+import { TRAINING, holdOrder, relicMenuOpen, terrorOpen, consumeNeeds, taughtStudents, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
 import { PENS, PIT, supported, convertWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, skillBar, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, NEEDS, type LeaveNeed } from '../data';
 import { needItems } from '../base/tree';
@@ -168,9 +168,9 @@ export function prestigeBreakdown(s: GameState) {
 }
 
 /** Screens that open from the base grid (D-0320). 'building' and 'merc' take an id. */
-const BASE_SCREENS: ScreenName[] = ['weekplan', 'jobs', 'training', 'contracts', 'dorm', 'cells', 'pens', 'roster', 'unknowns', 'inventory', 'relics', 'needs', 'stock', 'market', 'chronicle', 'factions', 'map', 'paper', 'conditions', 'calendar']; // D-1121: the chronicle; D-1122: the factions; D-1125: the world map; D-1126: the paper, the conditions, the calendar
+const BASE_SCREENS: ScreenName[] = ['weekplan', 'jobs', 'training', 'contracts', 'dorm', 'cells', 'pens', 'roster', 'unknowns', 'inventory', 'relics', 'needs', 'terror', 'stock', 'market', 'chronicle', 'factions', 'map', 'paper', 'conditions', 'calendar']; // D-1121: the chronicle; D-1122: the factions; D-1125: the world map; D-1126: the paper, the conditions, the calendar
 const LABEL: Partial<Record<ScreenName, string>> = {
-  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', dorm: 'Dormitory', cells: 'Prison', pens: 'Pens (Prison)', roster: 'Roster', unknowns: 'Unknowns', inventory: 'Inventory (consumables)', relics: 'Relics (give each unit its relic)', needs: 'Needs', stock: 'Stock', market: 'Market', chronicle: 'Chronicle (the company\'s story and the memorial)', factions: 'Factions (favour)', map: 'World map (this week\'s quests, the faction homes, the base\'s biome)',
+  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', dorm: 'Dormitory', cells: 'Prison', pens: 'Pens (Prison)', roster: 'Roster', unknowns: 'Unknowns', inventory: 'Inventory (consumables)', relics: 'Relics (give each unit its relic)', needs: 'Morale (the mercs\' needs)', terror: 'Terror (the thralls\' dreads)', stock: 'Stock', market: 'Market', chronicle: 'Chronicle (the company\'s story and the memorial)', factions: 'Factions (favour)', map: 'World map (this week\'s quests, the faction homes, the base\'s biome)',
   paper: "The week's paper (headlines, this week, coming up, abroad, the company)", conditions: 'Conditions (the buffs and debuffs in force)', calendar: 'Calendar (the year)',
 };
 
@@ -196,7 +196,7 @@ export function weekChoices(s: GameState): Choice[] {
       out.push(endChoice(s));
       out.push(...difficultyChoices(s)); // FT-036 (D-1103 point 971): lower the setting, never raise it
       out.push({ id: 'board', label: s.quest.plan.quest ? 'The quest board (change the plan)' : 'The quest board (pick this week\'s quest)', group: 'open', cmd: { t: 'open', screen: 'board' } });
-      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Prison']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office'] || s.base.buildings[BROKER]) && (name !== 'pens' || pensOpen(s)) && (name !== 'inventory' || inventoryOpen(s)) && (name !== 'relics' || relicMenuOpen(s)) && (name !== 'factions' || factionsOpen(s))) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
+      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Prison']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office'] || s.base.buildings[BROKER]) && (name !== 'pens' || pensOpen(s)) && (name !== 'inventory' || inventoryOpen(s)) && (name !== 'relics' || relicMenuOpen(s)) && (name !== 'factions' || factionsOpen(s)) && (name !== 'terror' || terrorOpen(s))) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
       holdOrder(s).map(n => s.base.buildings[n]!).forEach((b, i) => out.push({ id: `b${i + 1}`, label: `Open ${b.name}`, group: 'open', cmd: { t: 'open', screen: 'building', id: b.name } }));
     }
     if (sc === 'board' || sc === 'roster') s.roster.mercs.forEach((m, i) => out.push({ id: `m${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));

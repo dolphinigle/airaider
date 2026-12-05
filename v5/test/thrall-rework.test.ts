@@ -4,13 +4,14 @@
 // master's service), each item one whole draw at its spending level; the cell relic mirrors the room relic; thralls never leave.
 import { describe, expect, it } from 'vitest';
 import { P, choices, newGame } from '../src/engine';
-import { DREADS, JOBS, NEED_BUILDING, RESEARCH_NODES, needName } from '../src/engine/data';
+import { DREADS, JOBS, NEEDS, NEED_BUILDING, RESEARCH_NODES, needName } from '../src/engine/data';
 import {
   TORTURE, buildingWp, consumeNeeds, controlNow, controlShare, controlView, controlWarning, defianceOf, defianceSum, houseUnit, itemPoints, itemWp,
   makeBuilding, needItems, nodeCost, noFed, relicMorale, runHomeWork, servicePoints, setMorale, syncWorn, treeOf,
 } from '../src/engine/base';
 import { hungerWeek, newMerc, penCap, pensOpen, reliquaryE } from '../src/engine/roster';
 import type { GameEvent, GameState, Merc, Relic } from '../src/engine/types';
+import { renderScreen } from '../src/cli/screen';
 
 function game(seed = 3): GameState {
   const s = newGame({ seed });
@@ -180,5 +181,40 @@ describe('D-1063, D-1179: a thrall\'s relic mirrors a merc\'s, Terror for Morale
     s.roster.relics.push(r);
     syncWorn(s);
     expect(relicMorale(s, t!)).toBeCloseTo(2 * P.morale.cellRelicPerPoint * reliquaryE(s)); // D-1237
+  });
+});
+
+describe('D-1103 point 1082: Morale and Terror are separate screens', () => {
+  const tabs = (s: GameState, name: 'needs' | 'terror', id?: string): { screen: string; id: string }[] =>
+    choices({ ...s, screen: { name, ...(id ? { id } : {}), from: 'base' } }).flatMap(c => (c.cmd.t === 'open' && (c.cmd.screen === 'needs' || c.cmd.screen === 'terror') ? [{ screen: c.cmd.screen, id: c.cmd.id ?? '' }] : []));
+  const doors = (s: GameState): string[] => choices(s).flatMap(c => (c.cmd.t === 'open' && !c.cmd.id ? [c.cmd.screen] : []));
+  it('the Terror door is listed only once a thrall is held (or the Prison stands); Morale always', () => {
+    const s = game();
+    expect(doors(s)).toContain('needs');
+    expect(doors(s)).not.toContain('terror');
+    thralls(s, 2);
+    expect(doors(s)).toEqual(expect.arrayContaining(['needs', 'terror']));
+  });
+  it("'needs' lists only the needs' tabs, 'terror' only the dreads' tabs; each tab's access choices are its own units'", () => {
+    const s = game(), ts = thralls(s, 2);
+    expect(new Set(tabs(s, 'needs').map(x => `${x.screen}:${x.id}`))).toEqual(new Set(NEEDS.map(n => `needs:${n}`)));
+    expect(new Set(tabs(s, 'terror').map(x => `${x.screen}:${x.id}`))).toEqual(new Set(DREADS.map(n => `terror:${n}`)));
+    const dread = DREADS[0];
+    const units = choices({ ...s, screen: { name: 'terror', id: dread, from: 'base' } }).flatMap(c => (c.cmd.t === 'access' ? [c.cmd.unit] : []));
+    expect(units.every(u => ts.some(t => t.id === u))).toBe(true);
+    // a dread's id on the Morale screen opens no tab there (no access choices)
+    expect(choices({ ...s, screen: { name: 'needs', id: dread, from: 'base' } }).some(c => c.cmd.t === 'access' || c.cmd.t === 'accessMode')).toBe(false);
+    const ids = choices({ ...s, screen: { name: 'terror', id: dread, from: 'base' } }).map(c => c.id);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+  it('the text UI: Morale shows the needs, Terror the dreads and Control', () => {
+    const s = game(); thralls(s, 2);
+    const m = { ...s, screen: { name: 'needs' as const, from: 'base' as const } }, t = { ...s, screen: { name: 'terror' as const, from: 'base' as const } };
+    const mt = renderScreen(m, choices(m)), tt = renderScreen(t, choices(t));
+    expect(mt).toContain('Needs (mercs):');
+    expect(mt).not.toContain('Dreads (thralls):');
+    expect(tt).toContain('Dreads (thralls):');
+    expect(tt).toContain(controlView(s).text);
+    expect(tt).not.toContain('Needs (mercs):');
   });
 });

@@ -73,7 +73,7 @@ export { graceLine, graceShort, graceView } from './base'; // D-1103 point 612: 
 export { limitAfter, manpowerWords, nextRung, rung, rungAt, rungFor, rungReward, rungManpower, rungsPaid, standingAt, standingOf } from './base';
 export { DECAY_NODE, warehouseE, decayFactor, decayLevels, decayRate, decayText, goldDecay, goodDecay } from './base'; // D-0790
 export { CAPTIVE_MARKET, KIN_NODE, SHARP_NODE, EXACT_NODE, KIN_NODES } from './base'; // D-1068
-export { RELIQUARY, canHoldRelic, holderOf, relicChoices, relicHolders, relicMenuOpen, relicMorale, relicOf, relicsInUse, relicWorks, takeOffPreview, thrallRelicsOpen, worksFrom } from './base'; // D-1179
+export { RELIQUARY, canHoldRelic, holderOf, relicChoices, relicHolders, relicMenuOpen, terrorOpen, relicMorale, relicOf, relicsInUse, relicWorks, takeOffPreview, thrallRelicsOpen, worksFrom } from './base'; // D-1179
 export { MARKET, STALL_FAMILIES, STALL_NODE, STALL_START, buyGoods, buyTopUp, stallTopUp, topUpGoodsText, type StallTopUp, type TopUpGood, buyWhy, familyGoods, familyOpen, goodFamily, onStall, stallCost, stallFamilies, stallFree, stallGoods, stallLabel, stallSelling, stallUnit, type StallFamilyView } from './base'; // D-1138
 export type { Rung, RungView } from './base';
 export { TORTURE, controlNow, controlShare, controlView, controlWarning, defianceOf, defianceSum, weekControlShare, joinBlock, limitLines, manpowerFits, manpowerOver, manpowerWarn, overWarning, syncIdle, workBlock, workFits, workingIds, workingManpower, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, nextManpower, nextManpowerText, type ManpowerNext } from './base'; // D-0813, D-0815, D-0812 point 3

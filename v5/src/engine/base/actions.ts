@@ -315,7 +315,8 @@ export function baseChoices(s: GameState): Choice[] {
     case 'training': return s.base.buildings[TRAINING] && !s.screen.id ? [...trainingChoices(s), ...assignFor(s, s.base.buildings[TRAINING]!, allUnits(s)), ...unassignFor(s, [s.base.buildings[TRAINING]!])] : trainingChoices(s);
     // D-1179 (D-1103 point 703): every relic action happens on the Relic menu, once the Reliquary stands
     case 'relics': return relicChoices(s);
-    case 'needs': return needsChoices(s, sc.id);
+    case 'needs': return needsChoices(s, sc.id, 'needs');
+    case 'terror': return needsChoices(s, sc.id, 'terror'); // D-1103 point 1082: the thralls' dreads on their own screen
     default: return [];
   }
 }
@@ -637,14 +638,15 @@ export const levelText = (need: string, good: string, level: number, s?: Pick<Ga
 };
 
 /**
- * The Needs screen: one tab per need and dread (acc<Need>); inside a tab, a checkbox per unit per good (acc<n>, D-0300): the
+ * The Morale screen ('needs', the mercs' needs) and the Terror screen ('terror', the thralls' dreads; D-1103 point 1082): one tab per
+ * need (dread) of its own screen (acc<Need>); inside a tab, a checkbox per unit per good (acc<n>, D-0300): the
  * served goods, or before the building a basic need's ration good (rationItems, D-0451). D-0450: a merc's last good of a basic
  * need has no untick choice (as a blocked node has no buy, the UIs grey it with accessLock's reason) and the command is refused.
  */
-function needsChoices(s: GameState, tab: string | undefined): Choice[] {
-  const out: Choice[] = [...NEEDS, ...(s.base.buildings['Prison'] ? DREADS : [])].filter(n => n !== tab).map(n => ({ id: `acc${n}`, label: `${(DREADS as readonly string[]).includes(n) ? `Thralls' ${needName(n)}` : n} tab`, group: 'open', cmd: { t: 'open', screen: 'needs', id: n } as const }));
-  if (!tab) return out;
-  const dread = (DREADS as readonly string[]).includes(tab);
+function needsChoices(s: GameState, tab: string | undefined, screen: 'needs' | 'terror'): Choice[] {
+  const dread = screen === 'terror';
+  const out: Choice[] = (dread ? DREADS : NEEDS).filter(n => n !== tab).map(n => ({ id: `acc${n}`, label: `${dread ? `Thralls' ${needName(n)}` : n} tab`, group: 'open', cmd: { t: 'open', screen, id: n } as const }));
+  if (!tab || (DREADS as readonly string[]).includes(tab) !== dread) return out; // a tab of the other screen: no tab here
   const goods = [...new Set(rationItems(s, tab).flatMap(i => i.goods))];
   const units = dread ? s.roster.thralls : s.roster.mercs, acc: Choice[] = [];
   // D-1189 (D-1103 point 773): each good's Everyone / Nobody / Custom (ae<n>, an<n>, ac<n>), and under Custom what new recruits get (ar<n>)

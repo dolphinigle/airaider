@@ -37,7 +37,7 @@ A wide window titled "Which building do you want to build?", fitting one view (D
 
 ## A building's own screen (one board, one view)
 
-Opened from the build menu, the building's card (🌳 Upgrades), a Base tile's ▲N, the Dormitory's and Prison's grids and the Needs screen's need drawer. Top to bottom:
+Opened from the build menu, the building's card (🌳 Upgrades), a Base tile's ▲N, the Dormitory's and Prison's grids and the Morale and Terror screens' need drawers. Top to bottom:
 
 1. **The head:** the building's name, the Prestige free, the ◆ held here (its drawer holds Switch off and on, D-0307's Disable), and ⋯ to its card.
 2. **The hero:** the picture at its current step, the step's name and four pips (never "Tier"), the role line, who works it ("Server: Cooking" with who-can icons), the Dormitory's and Prison's limits, and the **one key number** on a gauge (D-0492: a need a merc, goods a week, the ◆ it holds, rooms or cells, a Quests building's own unit), with the picked buy's after as a hollow ghost and "<step>: full" under it.

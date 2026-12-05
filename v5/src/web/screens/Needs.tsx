@@ -1,4 +1,4 @@
-// Needs (D-0291, D-0299, D-0300, D-0320, D-0450; ui-language.md sections 5 and 6; the designer's "morale esp need to show the
+// The Morale and Terror screens (D-1103 point 1082; before: one Needs screen; D-0291, D-0299, D-0300, D-0320, D-0450; ui-language.md sections 5 and 6; the designer's "morale esp need to show the
 // desired morale for next level up"): a row of need dials (this week's projected score with now → after, the core building's picture under it, a red ring
 // when not served), a need's Drawer of who draws which good (D-1189: the engine's everyone / nobody / custom per good, new recruits under custom), and the
 // level-up strip: each merc's Morale gauge with the next level's tick (levelGate), the next two levels' needs as chips (D-1189) and this week's projection as its ghost.
@@ -30,11 +30,11 @@ const unitsOf = (s: GameState, need: string): Merc[] => (isDread(need) ? s.roste
 const signedN = (x: number): string => (Math.abs(x) < 0.05 ? '0' : `${x < 0 ? '−' : '+'}${num(Math.abs(x))}`);
 
 /** The base's mean Morale (Terror) now → after this week, "=" a tile a source (moraleBreakdown), the tiles adding up to the after. */
-function Breakdown({ b, small }: { b: MoraleBreakdown; small?: boolean }) {
+function Breakdown({ b }: { b: MoraleBreakdown }) {
   const who = b.stat === 'Terror' ? 'thralls' : 'mercs', icon = b.stat === 'Terror' ? '⛓' : '🙂';
   const keyTip = [b.stat, `the ${who}' mean`, `now ${num(b.now)} → ${num(b.after)} after this week`, 'the tiles add up to the after'];
   return (
-    <div className={`mb-line${small ? ' small' : ''}`} data-testid={`breakdown-${who}`}>
+    <div className="mb-line" data-testid={`breakdown-${who}`}>
       <span className="mb-key" tabIndex={0} {...tip(keyTip)}><span className="mb-ic" aria-hidden="true">{icon}</span><MoraleArrow now={b.now} after={b.after} /></span>
       <span className="mb-eq" aria-hidden="true">=</span>
       <span className="mb-tiles">
@@ -293,37 +293,41 @@ function Thralls({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'send'>) {
   );
 }
 
-// ------------------------------------------------------------ the screen
+// ------------------------------------------------------------ the screens
 
-export function Needs({ s, cs, send, act, toast }: ScreenProps) {
-  const tab = s.screen.id, ms = s.roster.mercs;
-  const list = [...NEEDS, ...(s.roster.thralls.length || s.base.buildings['Prison'] ? DREADS : [])]; // the thralls' needs once the Prison stands, as the text UI and the engine's tabs
+/** D-1103 point 1082 (the designer: "morale and terror sould be separate screens"): Morale ('needs': the mercs' breakdown, their need
+ *  dials and level gates) and Terror ('terror': the thralls' breakdown, their dread dials, faces and Control) share the parts above. */
+function NeedsScreen({ s, cs, send, act, toast, who }: ScreenProps & { who: 'mercs' | 'thralls' }) {
+  const tab = s.screen.id, thralls = who === 'thralls', screen = thralls ? 'terror' : 'needs';
+  const units = thralls ? s.roster.thralls : s.roster.mercs, list: readonly string[] = thralls ? DREADS : NEEDS;
   const [shut, setShut] = useState<string | null>(null);
   useEffect(() => { setShut(null); }, [tab]);
   const openNeed = (n: string) => {
     if (n === tab) { setShut(null); return; }
-    const c = findChoice(cs, 'open', x => x.screen === 'needs' && x.id === n);
+    const c = findChoice(cs, 'open', x => x.screen === screen && x.id === n);
     if (c) send(c);
   };
-  const gates = ms.map(m => ({ m, g: levelGate(s, m) })).sort(order);
+  const gates = thralls ? [] : s.roster.mercs.map(m => ({ m, g: levelGate(s, m) })).sort(order);
   return (
-    <section className="screen needs-screen">
-      <ScreenHead title="Needs" icon="🙂" cs={cs} send={send} />
-      {(ms.length > 0 || s.roster.thralls.length > 0) && (
-        <Panel className="mb-head" testid="morale-breakdown">
-          {ms.length > 0 && <Breakdown b={moraleBreakdown(s)} />}
-          {s.roster.thralls.length > 0 && <Breakdown b={moraleBreakdown(s, 'thralls')} small />}
-        </Panel>
-      )}
+    <section className={`screen needs-screen ${thralls ? 'terror-screen' : 'morale-screen'}`}>
+      <ScreenHead title={thralls ? 'Terror' : 'Morale'} icon={thralls ? '⛓' : '🙂'} cs={cs} send={send} />
+      {units.length > 0 && <Panel className="mb-head" testid="morale-breakdown"><Breakdown b={moraleBreakdown(s, who)} /></Panel>}
       <Panel className="nd-row" testid="need-dials">
         {list.map(n => <NeedDial key={n} s={s} need={n} selected={n === tab} onOpen={() => openNeed(n)} />)}
       </Panel>
-      <div className="lv-grid" data-testid="level-strip">
-        {gates.map(({ m, g }) => <MercGate key={m.id} s={s} m={m} g={g} cs={cs} send={send} act={act} />)}
-      </div>
-      <Thralls s={s} cs={cs} send={send} />
-      {tab && shut !== tab && <NeedDrawer s={s} need={tab} onClose={() => setShut(tab)} cs={cs} act={act} toast={toast} send={send} />}
+      {thralls
+        ? <Thralls s={s} cs={cs} send={send} />
+        : <div className="lv-grid" data-testid="level-strip">
+            {gates.map(({ m, g }) => <MercGate key={m.id} s={s} m={m} g={g} cs={cs} send={send} act={act} />)}
+          </div>}
+      {thralls && !units.length && <p className="note" data-testid="no-thralls">⛓ No thralls yet.</p>}
+      {tab && list.includes(tab) && shut !== tab && <NeedDrawer s={s} need={tab} onClose={() => setShut(tab)} cs={cs} act={act} toast={toast} send={send} />}
       <Rest cs={cs} send={send} handled={['open', 'access', 'accessMode', 'accessRecruits']} />
     </section>
   );
 }
+
+/** The Morale screen: the mercs' needs. */
+export const Needs = (p: ScreenProps) => <NeedsScreen {...p} who="mercs" />;
+/** The Terror screen: the thralls' dreads and Control. */
+export const Terror = (p: ScreenProps) => <NeedsScreen {...p} who="thralls" />;

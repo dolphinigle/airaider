@@ -1,6 +1,6 @@
 // GUI check, every screen (stage 7, part 2): loads a mid-game save (the auto-player's, made with the CLI) and visits every
 // screen of docs/ui-mock.html: the base screens (Job board, Building cards, Dormitory, Prison, Roster, Merc card,
-// Unknowns, Needs and a need's tab, Stock's tabs, Market, Research's outline, a building and its card), then one week (board, run, reward, report).
+// Unknowns, Morale (the Needs) and a need's tab, Stock's tabs, Market, Research's outline, a building and its card), then one week (board, run, reward, report).
 // Screenshots go to --out (default test/screens/, gitignored), named NN-screen.png; one phone-width pass at the end. The save the CLI
 // makes goes to --save (default <out>/gui-mid-<seed>-<weeks>.json), never saves/, and is reused when it already exists.
 //   npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/screens.mjs [--url http://localhost:$AIRAIDER_TEST_PORT] [--seed 7] [--weeks 40] [--out DIR] [--save PATH]
@@ -43,7 +43,7 @@ let n = 0;
 const shot = async (name, full = true) => { const f = join(OUT, `s${String(++n).padStart(2, '0')}-${name}.png`); await page.screenshot({ path: f, fullPage: full }); console.log(f); };
 const click = (sel, opts) => page.locator(sel).first().click(opts);
 const back = async () => { await click('.shead button:has-text("←")'); await page.waitForSelector('[data-testid="hold"]'); };
-const DOOR = { 'Job board': 'jobs', Dormitory: 'dorm', 'Prison': 'cells', Pens: 'pens', Roster: 'roster', Unknowns: 'unknowns', Needs: 'needs', Stock: 'stock', Market: 'market' };
+const DOOR = { 'Job board': 'jobs', Dormitory: 'dorm', 'Prison': 'cells', Pens: 'pens', Roster: 'roster', Unknowns: 'unknowns', Morale: 'needs', Terror: 'terror', Stock: 'stock', Market: 'market' };
 const fails = [];
 const check = (ok, what) => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${what}`); if (!ok) fails.push(what); };
 const POP = '[data-testid="unit-popup"]';
@@ -99,7 +99,7 @@ await door('Roster', '[data-testid="roster-cards"]');
 const thTab = page.locator('[role="tab"]:has-text("Thralls")'), cap = page.locator('[data-testid="roster-card"] .k-pc.press').first();
 if (await thTab.count()) { await thTab.click(); await cap.click(); await click(`${POP} [data-testid="inspect-open"]`); await page.waitForSelector('.mcard'); await shot('merc-thrall'); await click('.shead button:has-text("←")'); await page.waitForSelector('[data-testid="hold"]'); } else await back();
 await door('Unknowns', 'h2:has-text("Unknowns")'); await shot('unknowns'); await back();
-await door('Needs', 'h2:has-text("Needs")'); await shot('needs');
+await door('Morale', 'h2:has-text("Morale")'); await shot('needs');
 await click('[data-testid="need-Food"]'); await page.waitForSelector('[data-testid="need-drawer"]'); await shot('needs-tab'); await page.keyboard.press('Escape'); await back(); // a need's dial opens its Drawer
 await door('Stock', 'h2:has-text("Stock")'); await shot('stock');
 await click('[role="tab"]:has-text("Relics")'); await shot('stock-relics');
