@@ -50,6 +50,13 @@
     "cm": 192,
     "source": "E-0354:catkin-man/cooking"
   },
+  "catkin-man/cooking-4": {
+    "base": "img/units/shared/catkin-man/cooking-4",
+    "canvas": "v3",
+    "cm": 194,
+    "drawnCm": 190.72582186110475,
+    "source": "E-0450:catkin-man/cooking-4"
+  },
   "catkin-man/doctor-1": {
     "base": "img/units/catkin-man/doctor",
     "canvas": "stock",
@@ -409,6 +416,13 @@
     "canvas": "stock",
     "cm": 169,
     "source": "E-0354:catkin-woman/leadership"
+  },
+  "catkin-woman/leadership-5": {
+    "base": "img/units/shared/catkin-woman/leadership-5",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 168.0,
+    "source": "E-0450:catkin-woman/leadership-5"
   },
   "catkin-woman/lore-1": {
     "base": "img/units/catkin-woman/lore",
@@ -1860,6 +1874,13 @@
     "cm": 163,
     "source": "E-0354:easterner-woman/unorthodox-ranged"
   },
+  "easterner-woman/ranged-6": {
+    "base": "img/units/shared/easterner-woman/ranged-6",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 166.0,
+    "source": "E-0450:easterner-woman/ranged-6"
+  },
   "easterner-woman/roguery-1": {
     "base": "img/units/easterner-woman/roguery",
     "canvas": "stock",
@@ -3000,6 +3021,13 @@
     "cm": 174,
     "source": "E-0354:northerner-woman/intimidation"
   },
+  "northerner-woman/intimidation-4": {
+    "base": "img/units/shared/northerner-woman/intimidation-4",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 175.0,
+    "source": "E-0450:northerner-woman/intimidation-4"
+  },
   "northerner-woman/leadership-1": {
     "base": "img/units/northerner-woman/leadership",
     "canvas": "stock",
@@ -3715,6 +3743,13 @@
     "cm": 168,
     "source": "E-0354:orc-woman/nature"
   },
+  "orc-woman/nature-2": {
+    "base": "img/units/shared/orc-woman/nature-2",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 174.0,
+    "source": "E-0450:orc-woman/nature-2"
+  },
   "orc-woman/negotiation-1": {
     "base": "img/units/orc-woman/negotiation",
     "canvas": "stock",
@@ -4384,6 +4419,13 @@
     "drawnCm": 168.0,
     "source": "E-0450:southerner-woman/negotiation-2"
   },
+  "southerner-woman/negotiation-4": {
+    "base": "img/units/shared/southerner-woman/negotiation-4",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 175.0,
+    "source": "E-0450:southerner-woman/negotiation-4"
+  },
   "southerner-woman/ranged-1": {
     "base": "img/units/southerner-woman/bow",
     "canvas": "stock",
@@ -4650,6 +4692,13 @@
     "canvas": "stock",
     "cm": 183,
     "source": "E-0354:westerner-man/mining"
+  },
+  "westerner-man/mining-4": {
+    "base": "img/units/shared/westerner-man/mining-4",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 185.0,
+    "source": "E-0450:westerner-man/mining-4"
   },
   "westerner-man/mining-5": {
     "base": "img/units/shared/westerner-man/mining-5",
@@ -5190,6 +5239,13 @@
     "drawnCm": 190.0,
     "source": "E-0450:wolfkin-man/animal-handling-2"
   },
+  "wolfkin-man/animal-handling-4": {
+    "base": "img/units/shared/wolfkin-man/animal-handling-4",
+    "canvas": "v3",
+    "cm": 194,
+    "drawnCm": 194.0,
+    "source": "E-0450:wolfkin-man/animal-handling-4"
+  },
   "wolfkin-man/artistry-1": {
     "base": "img/units/wolfkin-man/artistry",
     "canvas": "stock",
@@ -5518,6 +5574,13 @@
     "drawnCm": 169.0,
     "source": "E-0450:wolfkin-woman/animal-handling-4"
   },
+  "wolfkin-woman/animal-handling-5": {
+    "base": "img/units/shared/wolfkin-woman/animal-handling-5",
+    "canvas": "v3",
+    "cm": 171,
+    "drawnCm": 171.0,
+    "source": "E-0450:wolfkin-woman/animal-handling-5"
+  },
   "wolfkin-woman/artistry-1": {
     "base": "img/units/wolfkin-woman/artistry",
     "canvas": "stock",
@@ -5745,6 +5808,13 @@
     "canvas": "stock",
     "cm": 168,
     "source": "E-0354:wolfkin-woman/roguery"
+  },
+  "wolfkin-woman/roguery-4": {
+    "base": "img/units/shared/wolfkin-woman/roguery-4",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 166.0,
+    "source": "E-0450:wolfkin-woman/roguery-4"
   },
   "wolfkin-woman/roguery-5": {
     "base": "img/units/shared/wolfkin-woman/roguery-5",
