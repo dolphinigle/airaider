@@ -42,7 +42,7 @@ export * from './starup';
 export * from './archetypes';
 export * from './value';
 export * from './body';
-import { ART_RACE, applyArtDrawn, applyArtKeep, applyBodyDeal, applyEdit } from './body';
+import { ART_RACE, applyArtDrawn, applyArtKeep, applyBodyDeal, applyEdit, applyLookWritten } from './body';
 import { fallbackPersona, unitArchetypes } from './archetypes';
 import { applyStarUp, starUpChoices } from './starup';
 import { pushFind, rareReveal } from './finds';
@@ -1277,6 +1277,7 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
     case 'edit': { const m = rosterUnit(s, cmd.merc); return m ? applyEdit(m, cmd.field, cmd.value, ev) : err(ev, 'No such unit.'); }
     case 'artDrawn': return applyArtDrawn(rosterUnit(s, cmd.merc), cmd.look, cmd.art, ev);
     case 'artKeep': return applyArtKeep(rosterUnit(s, cmd.merc), cmd.keep, ev);
+    case 'lookWritten': return applyLookWritten(rosterUnit(s, cmd.merc), cmd.edits, ev); // D-1103 point 1083
     default: err(ev, `roster: unknown command`);
   }
 }

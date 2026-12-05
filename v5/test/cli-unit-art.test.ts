@@ -77,7 +77,7 @@ describe('D-1215: cli regen and art new|old', () => {
     const m = s.roster.mercs[0]!, calls: unknown[] = [];
     const before = card({ ...s, screen: { name: 'merc', id: m.id, from: 'roster' } });
     expect(before).toMatch(/ {2}Art: shared set \S+/);
-    expect(before).toContain('Redraw: `regen m1 look` (look and splash, the shared sprites stay, about 1 minute, about $0.02), `regen m1 sprites` (poses and sprites on the shared look, about 2 minutes, about $0.04) or `regen m1 splash` (the splash from the written look, edits included, about 1 minute, about $0.02)'); // D-1103 point 1044
+    expect(before).toContain('Redraw: `regen m1 look` (look and splash, the shared sprites stay, about 1 minute, about $0.02), `regen m1 lookonly` (a new look into the lines above, no picture, about $0.002), `regen m1 sprites` (poses and sprites on the shared look, about 2 minutes, about $0.04) or `regen m1 splash` (the splash from the written look, edits included, about 1 minute, about $0.02)'); // D-1103 point 1044
     const opts: RegenOpts[] = [];
     const o = await runAsync(out => regenCmd(s, ['m1', 'look'], out, stub(calls, opts))); s = o.r;
     expect(calls).toHaveLength(1);
@@ -104,7 +104,7 @@ describe('D-1215: cli regen and art new|old', () => {
     expect(k.text).toContain('  Checks: walk touches its left edge');
     expect(k.text).toContain('  Look: road-worn duelist; wears a red sash coat; carries a curved sabre; colours oxblood, brass, ash grey');
     expect(k.text).not.toContain('New art waiting');
-    expect(k.text).toContain('Redraw: `regen m1 look` (look and splash, about 1 minute, about $0.02), `regen m1 sprites` (poses and sprites, about 2 minutes, about $0.04) or `regen m1 splash` (the splash from the written look, edits included, about 1 minute, about $0.02)'); // D-1103 point 1044
+    expect(k.text).toContain('Redraw: `regen m1 look` (look and splash, about 1 minute, about $0.02), `regen m1 lookonly` (a new look into the lines above, no picture, about $0.002), `regen m1 sprites` (poses and sprites, about 2 minutes, about $0.04) or `regen m1 splash` (the splash from the written look, edits included, about 1 minute, about $0.02)'); // D-1103 point 1044
   });
   it('D-1103 point 915: the two parts: sprites on a kept look or the shared set (point 923); both pass the kept art and look; a part is required', async () => {
     let s = newGame({ seed: 7 });
@@ -114,7 +114,7 @@ describe('D-1215: cli regen and art new|old', () => {
     expect(setOpts[0]).toMatchObject({ part: 'sprites', set: `img/units/${artKey(s.roster.mercs[0]!)}` });
     expect(setOpts[0]!.current).toBeUndefined();
     o = await runAsync(out => regenCmd(s, ['m1'], out, stub()));
-    expect(o.text).toContain('! regen m1 look|sprites|splash: look redraws the look, splash and faces (keeping the sprites); sprites redraws the poses and sprites');
+    expect(o.text).toContain('! regen m1 look|lookonly|sprites|splash: look redraws the look, splash and faces (keeping the sprites); lookonly writes a new look into the card\'s look lines, no picture (edit any line, then splash draws it); sprites redraws the poses and sprites');
     s = (await runAsync(out => regenCmd(s, ['m1', 'look'], out, stub()))).r;
     s = run(out => artCmd(s, ['m1', 'new'], out)).r;
     const opts: RegenOpts[] = [];

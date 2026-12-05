@@ -31,9 +31,11 @@ const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--save
        cli curve --seeds N --weeks N [--every 2] [--from S] [--set k=v]   the board's odds by week, squad size and difficulty (the fighter curve)
        cli theme <building> <text...>        theme a building (free text; the AI writes the rest)
        cli epithet <unit> <number> [new name...]   display an earned epithet, or rename it
-       cli edit <unit> name|height|archetype|lore <text...>   change a unit's name, height (cm), archetype (one or two, comma-separated) or lore (empty clears it); no AI call
-       cli regen <unit> look|sprites         redraw a merc's art (needs the OpenAI key, python3 and the claude CLI): look = a new look, splash and faces, the sprites kept
-                                             (about 1 minute, $0.02; the first redraw draws the sprites too, about $0.06); sprites = new poses and sprites on the same look and splash (about 2 minutes, $0.04)
+       cli edit <unit> name|height|archetype|lore|look<Line> <text...>   change a unit's name, height (cm), archetype (one or two, comma-separated), lore (empty clears it)
+                                             or a line of its written look (lookName, lookBody, lookClothes, lookPose, lookHappy, ...: the card lists them; empty undoes); no AI call
+       cli regen <unit> look|lookonly|sprites|splash   redraw a merc's art (needs the OpenAI key, python3 and the claude CLI): look = a new look, splash and faces, the sprites kept
+                                             (about 1 minute, $0.02; the first redraw draws the sprites too, about $0.06); lookonly = a new written look into the card's look lines, no picture
+                                             (about $0.002); sprites = new poses and sprites on the same look and splash (about 2 minutes, $0.04); splash = the splash and faces from the written look, edits included
        cli art <unit> new|old                keep the redrawn art or the old art (a unit: its roster number m1, a thrall's th1, a captive's id, or its name)
        cli target <building> <good> <n|off>  make a good until n in stock (quote a building name with spaces)
        cli buy <good|w<n>> <n>               buy n units of a good on the Market's stall (any amount)

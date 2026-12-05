@@ -5,7 +5,7 @@
 import ART from '../data/art-deal.json';
 import { BACKGROUNDS, SIZE_TRAITS, type Race } from '../data/content';
 import { chance, pick, seedRng, weighted } from '../rng';
-import type { ArtSet, EditField, GameEvent, Merc, Trait, UnitLook } from '../types';
+import type { ArtSet, EditField, GameEvent, LookEdits, LookField, LookKey, Merc, Trait, UnitLook } from '../types';
 import { err, hash, info } from '../util';
 import { ARCHETYPES, archetypeName } from './archetypes';
 
@@ -71,6 +71,8 @@ function setSize(m: Merc): void {
 
 export const NAME_MAX = 24;
 export const LORE_MAX = 300;
+/** D-1103 point 1083: a written-look line's length (an outfit line with its fixed bulge phrase runs long). */
+export const LOOK_MAX = 600;
 /** D-1216: a player edit, stored as typed (no AI call; the persona and the bio are never rewritten). */
 /** D-1103 point 1002: the Body types a unit may take, its race and gender's art table's (the dealt ones), as trait names. */
 export const bodyTypesFor = (m: Pick<Merc, 'traits'>): string[] => Object.keys(artTable(traitOf(m, 'race'), traitOf(m, 'gender'))?.body ?? {}).map(bodyTypeName);
@@ -111,11 +113,12 @@ export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEven
       if (!v) return err(ev, 'A bio needs some words.');
       m.backstory = v.slice(0, LORE_MAX);
       return info(ev, `${m.name}'s bio saved.`);
-    case 'lookBody': case 'lookFace': case 'lookDetails': { // D-1103 point 1044: the written look, rewritten; empty: back to the drawn one
-      const k = field === 'lookBody' ? 'body' : field === 'lookFace' ? 'face' : 'details', e = { ...(m.lookEdits ?? {}) };
-      if (v) e[k] = v.slice(0, LORE_MAX); else delete e[k];
+    case 'lookName': case 'lookBody': case 'lookFace': case 'lookExpression': case 'lookPersonality': case 'lookDetails': case 'lookClothes': case 'lookGear':
+    case 'lookColours': case 'lookPose': case 'lookNeutral': case 'lookHappy': case 'lookSerious': case 'lookShocked': { // D-1103 points 1044, 1083: the written look, rewritten; empty: back to the drawn one
+      const k = LOOK_KEY[field], e = { ...(m.lookEdits ?? {}) };
+      if (v) e[k] = v.slice(0, LOOK_MAX); else delete e[k];
       if (Object.keys(e).length) m.lookEdits = e; else delete m.lookEdits;
-      return info(ev, v ? `${m.name}'s ${k} for the art saved: the next splash or sprites redraw draws it.` : `${m.name}'s ${k} for the art is back to the drawn one.`);
+      return info(ev, v ? `${m.name}'s ${LOOK_WORD[k]} for the art saved: the next splash or sprites redraw draws it.` : `${m.name}'s ${LOOK_WORD[k]} for the art is back to the drawn one.`);
     }
     case 'body': { // D-1103 point 1002: one of the race and gender's body types; the next redraw draws it
       const list = bodyTypesFor(m), name = list.find(b => b.toLowerCase() === v.toLowerCase());
@@ -139,6 +142,21 @@ export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEven
     }
     default: return err(ev, 'No such field.');
   }
+}
+
+/** D-1103 point 1083: each look field's key in Merc.lookEdits, and how an event names it. */
+const LOOK_KEY: Record<LookField, LookKey> = { lookName: 'name', lookBody: 'body', lookFace: 'face', lookExpression: 'expression', lookPersonality: 'personality', lookDetails: 'details',
+  lookClothes: 'clothes', lookGear: 'gear', lookColours: 'colours', lookPose: 'pose', lookNeutral: 'neutral', lookHappy: 'happy', lookSerious: 'serious', lookShocked: 'shocked' };
+const LOOK_WORD: Record<LookKey, string> = { name: 'concept', body: 'body', face: 'face', expression: 'expression', personality: 'personality', details: 'details',
+  clothes: 'clothes', gear: 'gear', colours: 'colours', pose: 'splash pose', neutral: 'calm face', happy: 'happy face', serious: 'serious face', shocked: 'shocked face' };
+/** D-1103 point 1083: a Look only write lands as the unit's look edits, every line (the art and the kept look stay); Splash draws from them. */
+export function applyLookWritten(m: Merc | undefined, edits: LookEdits, ev: GameEvent[]): void {
+  if (!m) return info(ev, 'The unit is gone; its new look is not kept.');
+  const e: LookEdits = {};
+  for (const k of Object.keys(LOOK_WORD) as LookKey[]) { const v = edits[k]; if (typeof v === 'string' && v.trim()) e[k] = v.trim().slice(0, LOOK_MAX); }
+  if (!Object.keys(e).length) return err(ev, 'The new look came back empty.');
+  m.lookEdits = e;
+  info(ev, `${m.name}'s new look is written: edit any line, then redraw the splash to draw it.`);
 }
 
 /** D-1215: a finished regenerate waits beside the old art; the player keeps one (Claude's proposal, unit-art.md section 3). */

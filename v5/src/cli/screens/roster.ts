@@ -12,6 +12,7 @@ import {
 } from '../../engine/index';
 import { localSetBase } from '../shared-art';
 import { setWrittenLook } from '../../../server/unitart';
+import { LOOK_ROWS, lookText } from '../../unitart/edits';
 import { gateText, mercLine, r1, unitRef, type Render } from './common';
 import { lessonBlock } from './base';
 import { memoryLines } from './chronicle';
@@ -92,12 +93,13 @@ const whoLines = (m: Merc): string[] => [`  Archetype: ${(m.archetypes ?? []).ma
 /** D-1211, D-1215: the look the last kept redraw wrote, the art shown (the shared set or its own), the checks, new art waiting, the commands. */
 function artLines(s: GameState, m: Merc): string[] {
   const l = m.look?.look, a = m.artSet, ref = unitRef(s, m), out: string[] = [];
-  // D-1103 point 1044: the written look its art was drawn from (its own kept spec, else the shared art's), the player's edits over it
-  const sp = a ? m.look?.spec as { body?: string; face?: string; details?: string } | undefined : undefined, set = !a && !m.thrall && !m.captive ? localSetBase(m) : null;
-  const drawn = sp?.body ? sp : set ? setWrittenLook(set) : null;
-  for (const [label, k] of [['Body', 'body'], ['Face', 'face'], ['Details', 'details']] as const) {
-    const text = m.lookEdits?.[k] ?? drawn?.[k];
-    if (text) out.push(`  ${label}: ${text}${m.lookEdits?.[k] != null ? ' (edited: the next splash redraw draws it)' : ''}`);
+  // D-1103 points 1044, 1083: the written look its art was drawn from (its own kept spec, else the shared art's), every line the splash
+  // reads, the player's edits over it
+  const own = a && m.look?.spec ? lookText(m.look.spec) : null, set = !a && !m.thrall && !m.captive ? localSetBase(m) : null;
+  const drawn = own?.body ? own : set ? setWrittenLook(set) : null;
+  for (const r of LOOK_ROWS) {
+    const text = m.lookEdits?.[r.key] ?? drawn?.[r.key];
+    if (text) out.push(`  ${r.label}: ${text}${m.lookEdits?.[r.key] != null ? ' (edited: the next splash redraw draws it)' : ''}`);
   }
   if (l) out.push(`  Look: ${l.look}; wears ${l.clothes}; carries ${l.gear}; colours ${l.colours.map(c => c.name).join(', ')}`);
   if (a) out.push(`  Art: own art ${a.base} (drawn at ${a.drawnCm} cm, shown at ${m.heightCm ?? a.drawnCm} cm; drawn in week ${a.week})`);
@@ -105,9 +107,9 @@ function artLines(s: GameState, m: Merc): string[] {
   if (a?.checks.flags.length) out.push(`  Checks: ${a.checks.flags.join('; ')}`);
   if (m.artNew) out.push(`  New art waiting: ${m.artNew.art.base}${m.artNew.art.checks.flags.length ? ` (checks: ${m.artNew.art.checks.flags.join('; ')})` : ''}. Keep it with \`art ${ref} new\`, or \`art ${ref} old\``);
   const redraw = a && m.look?.spec
-    ? ` · Redraw: \`regen ${ref} look\` (look and splash, about 1 minute, about $0.02), \`regen ${ref} sprites\` (poses and sprites, about 2 minutes, about $0.04) or \`regen ${ref} splash\` (the splash from the written look, edits included, about 1 minute, about $0.02)`
-    : ` · Redraw: \`regen ${ref} look\` ${localSetBase(m) ? '(look and splash, the shared sprites stay, about 1 minute, about $0.02)' : '(look, splash and sprites, about 2 minutes, about $0.06)'}${localSetBase(m) ? `, \`regen ${ref} sprites\` (poses and sprites on the shared look, about 2 minutes, about $0.04) or \`regen ${ref} splash\` (the splash from the written look, edits included, about 1 minute, about $0.02)` : ''}`; // points 923, 927, 1044
-  out.push(`  Change: \`edit ${ref} name|height|archetype|bio|lore|lookBody|lookFace|lookDetails <text>\` (no AI; lore: the image generation instructions; look*: the written look's lines, empty to undo)${m.captive ? '' : redraw}`);
+    ? ` · Redraw: \`regen ${ref} look\` (look and splash, about 1 minute, about $0.02), \`regen ${ref} lookonly\` (a new look into the lines above, no picture, about $0.002), \`regen ${ref} sprites\` (poses and sprites, about 2 minutes, about $0.04) or \`regen ${ref} splash\` (the splash from the written look, edits included, about 1 minute, about $0.02)`
+    : ` · Redraw: \`regen ${ref} look\` ${localSetBase(m) ? '(look and splash, the shared sprites stay, about 1 minute, about $0.02)' : '(look, splash and sprites, about 2 minutes, about $0.06)'}${localSetBase(m) ? `, \`regen ${ref} lookonly\` (a new look into the lines above, no picture, about $0.002), \`regen ${ref} sprites\` (poses and sprites on the shared look, about 2 minutes, about $0.04) or \`regen ${ref} splash\` (the splash from the written look, edits included, about 1 minute, about $0.02)` : ''}`; // points 923, 927, 1044
+  out.push(`  Change: \`edit ${ref} name|height|archetype|bio|lore|${LOOK_ROWS.map(r => r.field).join('|')} <text>\` (no AI; lore: the image generation instructions; look*: the written look's lines above, empty to undo; lookColours: names, comma-separated)${m.captive ? '' : redraw}`);
   return out;
 }
 

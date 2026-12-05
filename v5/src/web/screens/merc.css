@@ -223,6 +223,19 @@
 .mc-swatches { display: inline-flex; flex-wrap: wrap; gap: var(--s1); }
 .mc-sw { display: inline-flex; align-items: center; gap: 4px; padding: 1px var(--s2) 1px 2px; border: 1px solid var(--edge); border-radius: var(--r-pill); background: var(--card); font-size: var(--t-xs); }
 .mc-sw i { width: 14px; height: 14px; border-radius: 50%; border: 1px solid var(--edge); }
+/* D-1103 point 1083: Edit the look, a fold with every line the splash is drawn from (label, text and pencil, one row each) */
+.mc-lookedit { flex: 1 1 100%; border: 1px solid var(--edge); border-radius: var(--r-sm); background: var(--card); padding: var(--s1) var(--s2); }
+.mc-lookedit > summary { cursor: pointer; font-weight: 700; }
+.mc-lookedit > summary .note { font-weight: 400; margin-left: var(--s1); }
+.mc-lookrows { display: grid; grid-template-columns: max-content 1fr; gap: var(--s1) var(--s2); margin: var(--s1) 0 0; }
+.mc-lookrow { display: contents; }
+.mc-lookrow dt { font-weight: 700; color: var(--ink); }
+.mc-lookrow dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.mc-lookrow [data-testid="look-edited"] { color: var(--ink); font-weight: 600; }
+.mc-lookrow .mc-ed { display: flex; flex-wrap: nowrap; align-items: flex-start; }
+.mc-lookrow .mc-ed > span:first-child { flex: 1; min-width: 0; }
+.mc-lookrow .mc-ed.open { display: flex; gap: var(--s1); align-items: center; }
+.mc-lookrow .mc-ed.open input { flex: 1; min-width: 0; }
 .mc-redraw { display: grid; gap: var(--s2); padding: var(--s2); background: var(--card); border: 1px solid var(--edge); border-radius: var(--r-lg); }
 .mc-figs { --sh: 150px; display: flex; align-items: flex-end; justify-content: center; gap: var(--s4); }
 .mc-fig { margin: 0; display: grid; justify-items: center; gap: 2px; font: 600 var(--t-xs) var(--body); color: var(--muted); }

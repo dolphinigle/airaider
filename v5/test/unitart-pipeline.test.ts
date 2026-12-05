@@ -12,6 +12,7 @@ import { PassThrough } from 'node:stream';
 import { getJob, isSplashFlag, partFor, pruneJobs, regenerate, setLook, setSprites, setWrittenLook, SHEET_FILES, SPLASH_FILES, startJob, STEP_LABELS, STEPS, type RegenResult } from '../server/unitart';
 import type { AiCallRecord } from '../src/ai/types';
 import type { ArtSpec } from '../src/unitart/build';
+import { LOOK_ROWS, lookText } from '../src/unitart/edits';
 import { e0429Input, json, RAW } from './unitart/helpers';
 
 const KEY = 'sk-testkey-not-real-0123456789';
@@ -125,7 +126,7 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
 
     const run = join(dir, r.run.split('/').pop()!);
     expect(r.run.split('/').pop()).toMatch(/^firoz-[0-9a-z]+$/);
-    expect(r.art).toMatchObject({ base: `img/gen/${r.run.split('/').pop()}/u`, drawnCm: 177, week: 0 });
+    expect(r.art!).toMatchObject({ base: `img/gen/${r.run.split('/').pop()}/u`, drawnCm: 177, week: 0 });
     expect(r.look.seed).toBe(42);
     const files = readdirSync(run);
     for (const n of [...FRAMES, 'splash', ...FACES]) expect(files).toContain(`u-${n}.webp`);
@@ -147,13 +148,13 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
     expect(rep.checks.frames.idle.alpha_bottom).toBe(ref.frames.idle.alpha_bottom);
     expect(rep.checks.splash.faces_split.how).toBe('empty-row gaps');
     expect(rep.checks.cells_found).toBe(14);
-    expect(rep.checks.flags).toEqual(r.art.checks.flags);
-    expect(r.art.checks.ok).toBe(rep.checks.flags.length === 0);
+    expect(rep.checks.flags).toEqual(r.art!.checks.flags);
+    expect(r.art!.checks.ok).toBe(rep.checks.flags.length === 0);
 
     const log = JSON.parse(readFileSync(join(run, 'run.json'), 'utf8'));
     expect(log.calls.map((c: { step: string }) => c.step)).toEqual(['look', 'splash', 'sheet']);
     expect(log.openaiUsd).toBeCloseTo(textUsd(4200, 2400) + 2 * imageUsd(usage), 5);
-    expect(r.art.costUsd).toBe(log.openaiUsd);
+    expect(r.art!.costUsd).toBe(log.openaiUsd);
     for (const x of files) if (/\.(json|txt)$/.test(x)) expect(readFileSync(join(run, x), 'utf8')).not.toContain('sk-');
     expect(existsSync(join(run, 'u.fx.json'))).toBe(false); // --no-fx
 
@@ -177,7 +178,7 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
     const old = join(dir, full!.run.split('/').pop()!);
     const { f, asked } = stubFetch(answer(), ...images());
     const steps: string[] = [], logged: AiCallRecord[] = [];
-    const flagged = { ...full!.art, checks: { ok: false, flags: ['Some frames touch their edge: walk', 'The splash touches its edge or the line'] } };
+    const flagged = { ...full!.art!, checks: { ok: false, flags: ['Some frames touch their edge: walk', 'The splash touches its edge or the line'] } };
     const r = await regenerate(input, { key: KEY, dir, fetch: f, seed: 43, part: 'look', current: { art: flagged, look: full!.look }, onStep: (_n, _of, l) => steps.push(l), log: x => logged.push(x), ...cut });
     expect(r.part).toBe('look');
     expect(steps).toEqual(STEP_LABELS.look);
@@ -186,11 +187,11 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
     const run = join(dir, r.run.split('/').pop()!), files = readdirSync(run);
     expect(files.filter(x => x.endsWith('.webp'))).toHaveLength(19);
     for (const x of SHEET_FILES) if (existsSync(join(old, x))) expect(readFileSync(join(run, x)).equals(readFileSync(join(old, x)))).toBe(true);
-    expect(r.art.drawnCm).toBe(full!.art.drawnCm);
-    expect(r.art.base).toBe(`img/gen/${r.run.split('/').pop()}/u`);
+    expect(r.art!.drawnCm).toBe(full!.art!.drawnCm);
+    expect(r.art!.base).toBe(`img/gen/${r.run.split('/').pop()}/u`);
     // the sheet's flag is kept from the current set, the splash's comes from this run's cut
-    expect(r.art.checks.flags).toContain('Some frames touch their edge: walk');
-    expect(r.art.checks.flags.filter(isSplashFlag)).toEqual(JSON.parse(readFileSync(join(run, 'report.json'), 'utf8')).checks.flags);
+    expect(r.art!.checks.flags).toContain('Some frames touch their edge: walk');
+    expect(r.art!.checks.flags.filter(isSplashFlag)).toEqual(JSON.parse(readFileSync(join(run, 'report.json'), 'utf8')).checks.flags);
     expect(JSON.parse(readFileSync(join(run, 'run.json'), 'utf8'))).toMatchObject({ part: 'look', ok: true });
     expect(readFileSync(join(run, 'prompts.txt'), 'utf8')).not.toContain('== sheet');
   }, 180_000);
@@ -200,7 +201,7 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
     const old = join(dir, full!.run.split('/').pop()!);
     const { f, asked } = stubFetch(answer(), ...images());
     const steps: string[] = [], logged: AiCallRecord[] = [];
-    const r = await regenerate(input, { key: KEY, dir, fetch: f, seed: 44, part: 'sprites', current: { art: full!.art, look: full!.look }, onStep: (_n, _of, l) => steps.push(l), log: x => logged.push(x), ...cut });
+    const r = await regenerate(input, { key: KEY, dir, fetch: f, seed: 44, part: 'sprites', current: { art: full!.art!, look: full!.look }, onStep: (_n, _of, l) => steps.push(l), log: x => logged.push(x), ...cut });
     expect(r.part).toBe('sprites');
     expect(steps).toEqual(STEP_LABELS.sprites);
     expect(asked.map(a => a.url.split('/').pop())).toEqual(['completions', 'edits']);
@@ -218,7 +219,7 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
     expect(now.poses.splash).toBe(was.poses.splash);
     expect(now.faces).toEqual(was.faces);
     expect(now.clothes).toBe(was.clothes);
-    expect(r.art.drawnCm).toBe(input.heightCm);
+    expect(r.art!.drawnCm).toBe(input.heightCm);
     expect(JSON.parse(readFileSync(join(run, 'report.json'), 'utf8')).part).toBe('sheet');
   }, 180_000);
 
@@ -244,7 +245,7 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
     const now = r.look.spec as unknown as ArtSpec;
     expect(r.look.look).toEqual(look.look);
     expect(now.poses.splash).toBe((look.spec as unknown as ArtSpec).poses.splash);
-    expect(r.art.drawnCm).toBe(input.heightCm);
+    expect(r.art!.drawnCm).toBe(input.heightCm);
     expect(JSON.parse(readFileSync(join(run, 'run.json'), 'utf8'))).toMatchObject({ part: 'sprites', ok: true, kept: SET });
     await expect(regenerate(input, { key: KEY, dir, fetch: f, part: 'sprites', set: 'img/units/catkin-man/no-such-key' })).rejects.toThrow(/^No spec or pictures for the shared art/);
   }, 180_000);
@@ -261,7 +262,7 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
     for (const n of ['idle', 'idle-b', 'walk', 'attack', 'hurt']) expect(readFileSync(join(run, `u-${n}.webp`)).equals(readFileSync(join(units, `alchemy-${n}.webp`)))).toBe(true);
     expect(readFileSync(join(run, 'u-splash.webp')).equals(readFileSync(join(units, 'alchemy-splash.webp')))).toBe(false);
     expect(readdirSync(run).filter(x => x.endsWith('.webp'))).toHaveLength(19);
-    expect(r.art.drawnCm).toBe(setSprites(SET)!.cm);
+    expect(r.art!.drawnCm).toBe(setSprites(SET)!.cm);
     expect(partFor('look', undefined, 'img/units/catkin-man/no-such-key')).toBe('full');
   }, 180_000);
 
@@ -270,7 +271,7 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
     const old = join(dir, full!.run.split('/').pop()!);
     const { f, asked } = stubFetch(answer(), ...images());
     const steps: string[] = [], edited = { ...input, edits: { face: 'silver fur with a black mask, amber eyes' } };
-    const r = await regenerate(edited, { key: KEY, dir, fetch: f, seed: 47, part: 'splash', current: { art: full!.art, look: full!.look }, onStep: (_n, _of, l) => steps.push(l), ...cut });
+    const r = await regenerate(edited, { key: KEY, dir, fetch: f, seed: 47, part: 'splash', current: { art: full!.art!, look: full!.look }, onStep: (_n, _of, l) => steps.push(l), ...cut });
     expect(r.part).toBe('splash');
     expect(steps).toEqual(STEP_LABELS.splash);
     expect(asked.map(a => a.url.split('/').pop())).toEqual(['generations']); // no writer call
@@ -278,7 +279,7 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
     const run = join(dir, r.run.split('/').pop()!);
     expect(readFileSync(join(run, 'prompts.txt'), 'utf8')).toContain('silver fur with a black mask, amber eyes');
     for (const x of SHEET_FILES) if (existsSync(join(old, x))) expect(readFileSync(join(run, x)).equals(readFileSync(join(old, x)))).toBe(true);
-    expect(r.art.drawnCm).toBe(full!.art.drawnCm);
+    expect(r.art!.drawnCm).toBe(full!.art!.drawnCm);
     // the shared art: the set's spec is the kept look, its sprites stay
     const SET = 'img/units/easterner-woman/alchemy', shared = stubFetch(answer(), ...images());
     const s2 = await regenerate(input, { key: KEY, dir, fetch: shared.f, seed: 48, part: 'splash', set: SET, ...cut });
@@ -290,10 +291,32 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
     expect(none.asked).toEqual([]);
   }, 180_000);
 
+  it('D-1103 point 1083: Look only: one writer call, no image, the whole look as edits; then Splash on the shared art draws from the edited look', async () => {
+    const SET = 'img/units/easterner-woman/alchemy', one = stubFetch(answer(), ...images()), steps: string[] = [];
+    const w = await regenerate(input, { key: KEY, dir, fetch: one.f, seed: 49, part: 'lookonly', set: SET, onStep: (_n, _of, l) => steps.push(l), ...cut });
+    expect(one.asked.map(a => a.url.split('/').pop())).toEqual(['completions']); // the writer alone
+    expect(steps).toEqual(STEP_LABELS.lookonly);
+    expect(w.part).toBe('lookonly');
+    expect(w.art).toBeUndefined();
+    expect(Object.keys(w.edits!).sort()).toEqual(LOOK_ROWS.map(r => r.key).sort()); // every line the splash reads
+    expect(w.edits).toEqual(lookText(w.look.spec));
+    expect(readdirSync(join(dir, w.run.split('/').pop()!)).sort()).toEqual(['answer.json', 'look.json', 'prompts.txt', 'run.json']);
+    // the player edits two lines; Splash draws the written look with them, every line of it (not the set's)
+    const edits = { ...w.edits, clothes: 'a plain green wool tunic, brown trousers, soft boots', colours: 'moss green, walnut and cream' };
+    const two = stubFetch(answer(), ...images());
+    const r = await regenerate({ ...input, edits }, { key: KEY, dir, fetch: two.f, seed: 50, part: 'splash', set: SET, ...cut });
+    expect(two.asked.map(a => a.url.split('/').pop())).toEqual(['generations']);
+    const sent = JSON.parse(String(two.asked[0]!.body)) as { prompt: string };
+    for (const k of ['body', 'face', 'expression', 'details', 'clothes', 'gear', 'colours', 'pose', 'neutral', 'happy', 'serious', 'shocked'] as const) expect(sent.prompt, k).toContain(edits[k]);
+    expect(sent.prompt).toContain(`an attractive ${edits.name!.toLowerCase()}`);
+    expect(lookText(r.look.spec)).toMatchObject({ clothes: edits.clothes, colours: edits.colours, pose: edits.pose });
+    expect(r.art!.drawnCm).toBe(setSprites(SET)!.cm); // the set's sprites stay
+  }, 180_000);
+
   it('poses and sprites without a kept look is refused before any call; a failed image call is logged as a fallback', async () => {
     const { f, asked } = stubFetch(answer(), ...images());
     await expect(regenerate(input, { key: KEY, dir, fetch: f, part: 'sprites' })).rejects.toThrow(/^Redraw the look and splash first/);
-    await expect(regenerate(input, { key: KEY, dir, fetch: f, part: 'look', current: { art: { ...full!.art, base: 'img/gen/gone-1/u' } } })).rejects.toThrow(/^The current art's folder is missing/);
+    await expect(regenerate(input, { key: KEY, dir, fetch: f, part: 'look', current: { art: { ...full!.art!, base: 'img/gen/gone-1/u' } } })).rejects.toThrow(/^The current art's folder is missing/);
     expect(asked).toEqual([]);
     const logged: AiCallRecord[] = [];
     const bad = (async (url: string | URL | Request, init?: RequestInit) => (String(url).endsWith('/images/generations') ? reply({ error: { message: 'billing' } }, 400) : f(url, init))) as Fetch;

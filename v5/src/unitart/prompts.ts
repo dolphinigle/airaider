@@ -4,6 +4,7 @@
 
 import type { ArtSpec } from './build';
 import { aiSkill } from '../ai/prompts/common';
+import { colourText as colorText, DEFAULT_FACES } from './edits';
 
 /** Call 1: images/generations, no template. */
 export const SPLASH_SIZE = '1024x1024';
@@ -12,13 +13,8 @@ export const SHEET_SIZE = '1280x1008';
 /** t-v76.png with its clear px made flat magenta (#FF00FF; E-0462 t-K-mag.png): the sheet is drawn opaque on magenta (D-1103 point 1057). */
 export const SHEET_TEMPLATE = 't-v76-mag.png';
 
-/** prompt-final DEFAULT_FACES: a face the writer left out or that failed the check. */
-export const DEFAULT_FACES = {
-  neutral: 'a calm, relaxed resting face, the mouth closed',
-  happy: 'a confident, self-assured grin, the chin up',
-  serious: 'a hard stare, the brows lowered, the jaw set',
-  shocked: 'eyes wide, the mouth open in a gasp, a big sweat drop on the brow, a flush across the cheeks',
-};
+/** prompt-final DEFAULT_FACES: a face the writer left out or that failed the check (D-1103 point 1083: in edits.ts, the card shows them). */
+export { DEFAULT_FACES };
 /** prompt-final WINDUP: the wind-up line when the written one failed the check. */
 export const WINDUP = 'the moment before the attack in box 14, the weapon or arm drawn back';
 
@@ -57,7 +53,6 @@ const layers = (sp: ArtSpec): string => {
 const kemono = (sp: ArtSpec) => (sp.furry ? ' with kemono (furry) heroes' : '');
 const ANTHRO: Record<string, string> = { wolfkin: 'anthro wolf', catkin: 'anthro cat' };
 const PERSONA_TEXT: Record<string, string> = { 'bishop cynic': 'bad-boy cynic', lecher: 'charming flirt' };
-const colorText = (cs: ArtSpec['colors']) => cs.map(c => (Array.isArray(c) ? c[0] : c)).join(', ').replace(/, ([^,]*)$/, ' and $1');
 const HUMAN_RACES = ['northerner', 'westerner', 'easterner', 'southerner'];
 // a human race says its people in the subject, from the face line's opener ("a Persian face: ..." -> ", a Persian man,")
 const people = (sp: ArtSpec) => { const m = HUMAN_RACES.includes(sp.race) && /^(an? [^:,;]+?) face\b/i.exec(sp.face ?? ''); return m ? `, ${m[1]} ${sp.gender},` : ''; };

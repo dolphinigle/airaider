@@ -9,6 +9,8 @@
 // D-1103 point 915: the redraw comes in two parts besides the whole (part 'full', the first redraw of a merc on shared art):
 //   'look'    the look write and the splash with faces; the merc's current sprite files are copied into the new run folder, so the new
 //             set is whole (its sprites still show the poses they were drawn with until 'sprites' runs)
+//   'lookonly' D-1103 point 1083: the look write alone, no image (about $0.002): its whole look comes back as the unit's look edits
+//             (edits.ts lookText), the art stays; 'splash' then draws from them
 //   'sprites' the pose write on the merc's current look (write.ts renderPoses), then the sheet drawn from its current splash.png and cut;
 //             the current splash and faces are copied in. Point 923: a merc still on the shared set art (no art of its own) runs it too,
 //             on the set's own spec (E-0354's tables) and a reference composed from the set's cut splash and faces (unitart/setref.py)
@@ -19,7 +21,7 @@ import { spawn as nodeSpawn, spawnSync } from 'node:child_process';
 import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import type { ArtSet, UnitLook } from '../src/engine/types';
+import type { ArtSet, LookEdits, UnitLook } from '../src/engine/types';
 import type { AiCallRecord } from '../src/ai/types';
 import { IMAGE_MODEL } from '../src/ai/images';
 import { callOpenaiJson, editImage, generateImage, type Fetch } from '../src/ai/images';
@@ -29,7 +31,8 @@ import { checkSpec } from '../src/unitart/check';
 import { dealSuggestions } from '../src/unitart/deal';
 import type { ArtInput } from '../src/unitart/input';
 import type { InstalledLook } from '../src/unitart/shared';
-import { SHEET_SIZE, SHEET_TEMPLATE, SPLASH_SIZE, sheetPrompt, splashPrompt } from '../src/unitart/prompts';
+import { noBulge, SHEET_SIZE, SHEET_TEMPLATE, SPLASH_SIZE, sheetPrompt, splashPrompt } from '../src/unitart/prompts';
+import { applyLookEdits, lookText } from '../src/unitart/edits';
 import { BULGE, renderPoses, renderWrite, WRITE_CALL } from '../src/unitart/write';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -44,12 +47,13 @@ export const SET_BASE = /^img\/units\/(shared\/)?([a-z]+-(?:man|woman))\/([a-z0-
 /** Where the run folders go: $UNIT_ART_DIR, else v5/public/img/gen (gitignored; a link to the assets folder on the designer's machine). */
 export const artDir = (): string => process.env.UNIT_ART_DIR ?? resolve(HERE, '../public/img/gen');
 /** D-1103 point 915: the whole redraw, or one of its two parts (each button's). */
-export type RegenPart = 'full' | 'look' | 'sprites' | 'splash'; // 'splash': D-1103 point 1044, the splash and faces from the kept written look (the player's edits on it), no writer; the sprites stay
+export type RegenPart = 'full' | 'look' | 'lookonly' | 'sprites' | 'splash'; // 'splash': D-1103 point 1044, the splash and faces from the kept written look (the player's edits on it), no writer; the sprites stay; 'lookonly': point 1083, the writer alone
 const CUT_ALL = ['Cutting', 'Checking', 'Reading height', 'Scaling the frames', 'Checking the images', 'Reading effects'];
 /** Each part's step labels, in order (cut.py's are relayed from its STEP lines). */
 export const STEP_LABELS: Record<RegenPart, string[]> = {
   full: ['Choosing ideas', 'Writing the look', 'Drawing splash and faces', 'Drawing the sprite sheet', ...CUT_ALL, 'Saving'],
   look: ['Choosing ideas', 'Writing the look', 'Drawing splash and faces', 'Cutting', 'Checking', 'Checking the images', 'Keeping the sprites', 'Saving'],
+  lookonly: ['Choosing ideas', 'Writing the look', 'Saving'],
   sprites: ['Choosing ideas', 'Writing the poses', 'Drawing the sprite sheet', ...CUT_ALL, 'Saving'],
   splash: ['Choosing ideas', 'Reading the look', 'Drawing splash and faces', 'Cutting', 'Checking', 'Checking the images', 'Keeping the sprites', 'Saving'],
 };
@@ -116,7 +120,8 @@ function runCut(run: string, input: ArtInput, o: RegenOpts, step: (label: string
 const queue = limiter(1);
 
 /** One regenerate (queued: one at a time per server). Throws a plain error when a call fails; the run folder then stays unused. */
-export interface RegenResult { look: UnitLook; art: ArtSet; run: string; part: RegenPart; readSource?: string } // cut.py's height read: haiku, luna or alpha
+// readSource: cut.py's height read (haiku, luna or alpha); 'lookonly' (point 1083) gives no art, only the look and its lines as edits
+export interface RegenResult { look: UnitLook; art?: ArtSet; edits?: LookEdits; run: string; part: RegenPart; readSource?: string }
 export function regenerate(input: ArtInput, o: RegenOpts): Promise<RegenResult> {
   return queue(() => regenerateNow(input, o));
 }
@@ -126,6 +131,7 @@ export function regenerate(input: ArtInput, o: RegenOpts): Promise<RegenResult> 
 export function partFor(want: RegenPart | undefined, current: RegenOpts['current'], set?: string): RegenPart {
   if (want === 'sprites') return 'sprites';
   if (want === 'splash') return 'splash'; // point 1044: needs a kept look and sprites, checked in the run
+  if (want === 'lookonly') return 'lookonly'; // point 1083: the writer alone, nothing kept or drawn
   return want === 'look' && (current?.art || (set && setSprites(set))) ? 'look' : 'full';
 }
 function installedLookByBase(base: string): InstalledLook | undefined {
@@ -200,16 +206,21 @@ function setSplash(base: string, run: string): void {
   if (r.status !== 0 || !existsSync(join(run, 'splash.png'))) throw new Error(`The shared art's reference could not be made: ${(r.stderr ?? '').trim().split('\n').pop() || `exit ${r.status}`}`);
 }
 
-/** D-1103 point 1044: the kept look with the player's rewrite of its written look (body, face, details) over its spec; unchanged without edits. */
+/** D-1103 points 1044, 1083: the kept look with the player's rewrite of its written look (every line the splash reads) over its spec,
+ *  the stored clothes, gear and colours too (the pose writer reads those); unchanged without edits. */
 export function withEdits(look: UnitLook, edits: ArtInput['edits']): UnitLook {
-  const e = Object.fromEntries(Object.entries(edits ?? {}).filter(([, v]) => typeof v === 'string' && v.trim()));
-  return Object.keys(e).length ? { ...look, spec: { ...look.spec, ...e } } : look;
+  const spec = applyLookEdits(look.spec as Partial<ArtSpec>, edits) as Record<string, unknown>;
+  if (spec === look.spec) return look;
+  const e = edits!, l = look.look, sp = spec as Partial<ArtSpec>;
+  return { ...look, spec, look: { ...l,
+    ...(e.clothes?.trim() ? { clothes: noBulge(sp.clothes!) } : {}), ...(e.gear?.trim() ? { gear: sp.gear! } : {}),
+    ...(e.colours?.trim() ? { colours: (sp.colors ?? []).map(([name, hex]) => ({ name, hex, source: l.colours.find(c => c.name.toLowerCase() === name.toLowerCase())?.source ?? 'own' })) } : {}) } };
 }
-/** D-1103 point 1044: the written look a merc's shared art was drawn from (its spec's body, face and details), for the card. */
-export function setWrittenLook(base: string): { body: string; face: string; details?: string } | null {
+/** D-1103 points 1044, 1083: the written look a merc's shared art was drawn from (every line the splash reads), for the card. */
+export function setWrittenLook(base: string): LookEdits | null {
   try {
-    const sp = setLook(base).spec as Record<string, unknown>;
-    return typeof sp.body === 'string' && typeof sp.face === 'string' ? { body: sp.body, face: sp.face, ...(typeof sp.details === 'string' && sp.details ? { details: sp.details } : {}) } : null;
+    const w = lookText(setLook(base).spec);
+    return w.body && w.face ? w : null;
   } catch { return null; }
 }
 
@@ -222,7 +233,7 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
   const cur = cur0?.look ? { ...cur0, look: withEdits(cur0.look, input.edits) } : cur0, curSpec = cur?.look?.spec as unknown as ArtSpec | undefined; // point 1044: the player's edits on the kept look
   if (part === 'sprites' && (!(cur?.art || fromSet) || !cur?.look || !curSpec?.poses)) throw new Error('Redraw the look and splash first: there is no drawn look to pose');
   if (part === 'splash' && (!cur?.look || !curSpec?.body || !(cur.art || setSp))) throw new Error('Redraw the look and splash first: there is no written look to draw again');
-  const from = part === 'full' || fromSet ? '' : currentRun(dir, cur!.art!, keepsSprites ? 'u-idle.webp' : 'splash.png');
+  const from = part === 'full' || part === 'lookonly' || fromSet ? '' : currentRun(dir, cur!.art!, keepsSprites ? 'u-idle.webp' : 'splash.png');
   try { mkdirSync(dir, { recursive: true }); } catch { /* a link to a folder that is there */ }
   const name = `${input.id.replace(/[^A-Za-z0-9_-]/g, '')}-${Date.now().toString(36)}`, run = join(dir, name);
   mkdirSync(run, { recursive: true });
@@ -304,9 +315,10 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
 
     step(STEP_LABELS[part][1]!);
     if (part === 'splash') { // point 1044: no writer: the kept spec (with the player's edits) draws the splash and faces again
-      const checked = checkSpec(curSpec!, deal);
-      look = { ...cur!.look!, spec: checked.spec as unknown as Record<string, unknown> };
-      pSplash = splashPrompt(checked.spec);
+      // point 1083: the player's lines stand as typed (the check's fallbacks and tidy never rewrite an edited line)
+      const checked = checkSpec(curSpec!, deal), drawn = applyLookEdits(checked.spec, input.edits);
+      look = { ...cur!.look!, spec: drawn as unknown as Record<string, unknown> };
+      pSplash = splashPrompt(drawn);
       prompts = `== splash (the kept look${input.edits ? ', the player\'s edits on it' : ''})\n${pSplash}\n`;
       save(run, 'look.json', { look, check: checked.check, deal });
     } else if (part === 'sprites') {
@@ -322,11 +334,17 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
       const w = renderWrite(input, deal);
       const b = build(input, deal, await write('look', w, 'The look writer')), checked = checkSpec(b.spec, deal);
       look = { ...b.look, spec: checked.spec as unknown as Record<string, unknown> };
-      pSplash = splashPrompt(checked.spec); pSheet = part === 'full' ? sheetPrompt(checked.spec) : '';
-      prompts = `== look (system)\n${w.system}\n\n== look (user)\n${w.user}\n\n== splash\n${pSplash}\n` + (pSheet ? `\n== sheet\n${pSheet}\n` : '');
+      pSplash = part === 'lookonly' ? '' : splashPrompt(checked.spec); pSheet = part === 'full' ? sheetPrompt(checked.spec) : '';
+      prompts = `== look (system)\n${w.system}\n\n== look (user)\n${w.user}\n` + (pSplash ? `\n== splash\n${pSplash}\n` : '') + (pSheet ? `\n== sheet\n${pSheet}\n` : '');
       save(run, 'look.json', { look, check: checked.check, deal });
     }
     save(run, 'prompts.txt', prompts);
+    if (part === 'lookonly') { // point 1083: no image: the whole look comes back as the unit's look edits
+      step('Saving');
+      const edits = lookText(look.spec);
+      runLog({ ok: true, edits });
+      return { look, edits, run, part };
+    }
 
     let splash: Buffer;
     if (part === 'sprites') { if (fromSet) setSplash(fromSet, run); else copyRun(from, run, SPLASH_FILES); splash = readFileSync(join(run, 'splash.png')); }
@@ -363,18 +381,18 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
 }
 
 // ── jobs, for the /ai/art routes: start returns an id, the page polls it ──
-export interface ArtJob { id: string; step: number; of: number; label: string; done: boolean; error?: string; result?: { look: UnitLook; art: ArtSet }; at: number }
+export interface ArtJob { id: string; step: number; of: number; label: string; done: boolean; error?: string; result?: { look: UnitLook; art?: ArtSet; edits?: LookEdits }; at: number }
 const JOBS = new Map<string, ArtJob>();
 const HOUR = 3_600_000;
 let jobNo = 0;
 
 /** Starts a job running `go` (a regenerate) and returns its id at once. */
-export function startJob(go: (onStep: (n: number, of: number, label: string) => void) => Promise<{ look: UnitLook; art: ArtSet }>, now = Date.now(), of = STEPS): string {
+export function startJob(go: (onStep: (n: number, of: number, label: string) => void) => Promise<{ look: UnitLook; art?: ArtSet; edits?: LookEdits }>, now = Date.now(), of = STEPS): string {
   pruneJobs(now);
   const id = `${now.toString(36)}-${++jobNo}`, job: ArtJob = { id, step: 0, of, label: 'Waiting', done: false, at: now };
   JOBS.set(id, job);
   go((n, of, label) => { job.step = n; job.of = of; job.label = label; })
-    .then(r => { job.result = { look: r.look, art: r.art }; job.done = true; job.label = 'Done'; })
+    .then(r => { job.result = { look: r.look, ...(r.art ? { art: r.art } : {}), ...(r.edits ? { edits: r.edits } : {}) }; job.done = true; job.label = 'Done'; })
     .catch(e => { job.error = mask(e instanceof Error ? e.message : String(e)); job.done = true; });
   return id;
 }

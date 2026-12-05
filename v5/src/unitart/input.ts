@@ -4,7 +4,7 @@
 import { COMMON_SKILLS, isBattleSkill, isWorkSkill, type WorkSkill } from '../engine/data/content';
 import { artKey, bestSkill, dealBody } from '../engine/roster';
 import { installedLook } from './shared';
-import type { Merc } from '../engine/types';
+import type { LookEdits, Merc } from '../engine/types';
 
 export type Fur = 'furry' | 'ears' | 'scales';
 export interface ArtInput {
@@ -22,7 +22,7 @@ export interface ArtInput {
   persona: string;
   bio: string;             // the backstory, never rewritten (D-1216)
   lore?: string;           // the player's own line (D-1216)
-  edits?: { body?: string; face?: string; details?: string }; // D-1103 point 1044: the player's rewrite of the written look (a splash or sprites redraw draws it)
+  edits?: LookEdits;       // D-1103 points 1044, 1083: the player's rewrite of the written look, every line the splash reads (a splash or sprites redraw draws it)
   workSkills: string[];    // the trade (job) first, then its other work skills by star
   body: string;            // the dealt art body (hunk, curvy, ...)
   heightCm: number;

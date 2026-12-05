@@ -1,10 +1,11 @@
 // D-1215, D-1216 (docs/design/unit-art.md sections 2-3): the text UI's side of the unit art: `edit` (name, height, archetype, lore:
-// stored as typed, no AI call), `regen <unit> look|sprites` (one redraw in process, the same regenerate the proxy server runs, its steps printed) and
+// stored as typed, no AI call), `regen <unit> look|lookonly|sprites|splash` (one redraw in process, the same regenerate the proxy server runs, its steps printed) and
 // `art <unit> new|old` (the merc card's listed Keep new / Keep old). Text parity with the GUI's merc card (web/screens/MercArt.tsx).
 
 import { step } from '../engine/index';
 import type { Command, GameState, Merc } from '../engine/types';
 import { artInput } from '../unitart/input';
+import { LOOK_ROWS } from '../unitart/edits';
 import { localSetBase } from './shared-art';
 import type { RegenOpts, RegenPart, RegenResult } from '../../server/unitart';
 import type { ArtInput } from '../unitart/input';
@@ -14,7 +15,7 @@ import { unitRef } from './screens/common';
 
 export type Out = (line: string) => void;
 type Field = Extract<Command, { t: 'edit' }>['field'];
-const FIELDS: readonly Field[] = ['name', 'height', 'archetype', 'lore', 'title', 'body', 'background', 'backgroundShown', 'styleShown', 'lookBody', 'lookFace', 'lookDetails', 'bio']; // D-1103 point 1002: body type, and what the background and style are shown as
+const FIELDS: readonly Field[] = ['name', 'height', 'archetype', 'lore', 'title', 'body', 'background', 'backgroundShown', 'styleShown', ...LOOK_ROWS.map(r => r.field), 'bio']; // D-1103 point 1002: body type, and what the background and style are shown as; points 1044, 1083: every written-look line
 
 /** A unit named on the command line: its roster number (`m1`, or `1`), a thrall's (`th1`), a captive's id, or its name. */
 export function unitArg(s: GameState, key: string): Merc | undefined {
@@ -39,7 +40,7 @@ const show = (s: GameState, out: Out): void => out(renderScreen(s, textChoices(s
 export function editCmd(s: GameState, args: string[], out: Out): GameState {
   const [who = '', field = '', ...words] = args, m = unitArg(s, who);
   if (!m) { out(NOT_FOUND(who)); return s; }
-  if (!(FIELDS as readonly string[]).includes(field)) { out('! edit <unit> name|height|archetype|lore|title|body|background|backgroundShown|styleShown|lookBody|lookFace|lookDetails|bio <text...> (an archetype takes one or two, comma-separated; an empty lore clears it; body: one of its body types; background: one of the backgrounds; backgroundShown, styleShown: what it is shown as, empty for its own name)'); return s; }
+  if (!(FIELDS as readonly string[]).includes(field)) { out(`! edit <unit> name|height|archetype|lore|title|body|background|backgroundShown|styleShown|bio|${LOOK_ROWS.map(r => r.field).join('|')} <text...> (an archetype takes one or two, comma-separated; an empty lore clears it; body: one of its body types; background: one of the backgrounds; backgroundShown, styleShown: what it is shown as, empty for its own name; look*: a line of the written look the splash is drawn from, empty to undo; lookColours: names, comma-separated)`); return s; }
   const r = step(s, { t: 'edit', merc: m.id, field: field as Field, value: words.join(' ') });
   for (const e of r.events) out(eventLine(e));
   s = onCard(r.state, m);
@@ -70,12 +71,13 @@ export async function liveArtTools(): Promise<ArtTools> {
 }
 
 const READ_SOURCE: Record<string, string> = { luna: 'Luna read the height', haiku: 'Haiku read the height', alpha: 'the height came from the figure’s outline' };
-const PARTS = ['look', 'sprites', 'splash'] as const; // splash: D-1103 point 1044
+const PARTS = ['look', 'lookonly', 'sprites', 'splash'] as const; // splash: D-1103 point 1044; lookonly: point 1083
 
 /**
- * `regen <unit> look|sprites|splash`: redraw a merc's or a thrall's art (D-1103 point 1055; a captive's is fixed, D-0911), D-1103 point 915's two
+ * `regen <unit> look|lookonly|sprites|splash`: redraw a merc's or a thrall's art (D-1103 point 1055; a captive's is fixed, D-0911), D-1103 point 915's two
  * buttons. look: a new look, splash and faces, the current sprites kept (a merc on shared art keeps the set's, point 927); sprites: new
- * poses and sprites on the current look and splash (a kept look, or the shared set's, point 923). The steps print as they run; the new art then waits beside the
+ * poses and sprites on the current look and splash (a kept look, or the shared set's, point 923); lookonly (point 1083): the look writer
+ * alone, no image, its whole look into the unit's look edits (the card lists them; `edit` any, then `regen <unit> splash`). The steps print as they run; the new art then waits beside the
  * old (artDrawn, the week it was drawn) until `art <unit> new|old`. A failed run keeps nothing.
  */
 export async function regenCmd(s: GameState, args: string[], out: Out, tools: () => Promise<ArtTools> = liveArtTools): Promise<GameState> {
@@ -83,13 +85,14 @@ export async function regenCmd(s: GameState, args: string[], out: Out, tools: ()
   if (!m) { out(NOT_FOUND(who)); return s; }
   if (m.captive) { out(`! ${m.name} is a captive: a merc's or a thrall's art can be redrawn (a captive keeps its art).`); return s; } // D-1103 point 1055
   const ref = unitRef(s, m);
-  if (!(PARTS as readonly string[]).includes(part)) { out(`! regen ${ref} look|sprites|splash: look redraws the look, splash and faces (keeping the sprites); sprites redraws the poses and sprites (keeping the look and splash); splash redraws the splash and faces from the written look as it reads now, your edits included (keeping the look and sprites).`); return s; }
+  if (!(PARTS as readonly string[]).includes(part)) { out(`! regen ${ref} look|lookonly|sprites|splash: look redraws the look, splash and faces (keeping the sprites); lookonly writes a new look into the card's look lines, no picture (edit any line, then splash draws it); sprites redraws the poses and sprites (keeping the look and splash); splash redraws the splash and faces from the written look as it reads now, your edits included (keeping the look and sprites).`); return s; }
   if (m.artNew) { out(`! New art already waits for ${m.name}: \`art ${ref} new\` or \`art ${ref} old\` first.`); return s; }
   const set = localSetBase(m), keeps = (!!m.artSet && !!m.look?.spec) || !!set; // point 923: a merc on the shared set art poses the set's look
-  if ((part === 'sprites' || part === 'splash') && !keeps) { out(`! ${m.name} has no drawn look to ${part === 'splash' ? 'draw again' : 'pose'} yet: \`regen ${ref} look\` first (it keeps the sprites).`); return s; }
+  if ((part === 'sprites' || part === 'splash' || part === 'lookonly') && !keeps) { out(`! ${m.name} has no drawn look to ${part === 'sprites' ? 'pose' : 'draw again'} yet: \`regen ${ref} look\` first (it keeps the sprites).`); return s; }
   const t = await tools();
   if (t.missing.length || !t.key) { out(`Art drawing is off: ${t.missing.join(', ') || 'no OpenAI key'}.`); return s; }
-  out(part === 'splash' ? `Redrawing ${m.name}'s splash and faces from the written look${m.lookEdits ? ' (your edits on it)' : ''} (the look and sprites stay): about 1 minute, about $0.02`
+  out(part === 'lookonly' ? `Writing a new look for ${m.name} (no picture; the art stays): a few seconds, about $0.002`
+    : part === 'splash' ? `Redrawing ${m.name}'s splash and faces from the written look${m.lookEdits ? ' (your edits on it)' : ''} (the look and sprites stay): about 1 minute, about $0.02`
     : part === 'sprites' ? `Redrawing ${m.name}'s poses and sprites (the look and splash stay): about 2 minutes, about $0.04`
     : keeps ? `Redrawing ${m.name}'s look and splash (the sprites stay): about 1 minute, about $0.02`
       : `Redrawing ${m.name}: a new look, splash and sprites: about 2 minutes, about $0.06`);
@@ -99,6 +102,14 @@ export async function regenCmd(s: GameState, args: string[], out: Out, tools: ()
       onStep: (n, of, label) => out(`[${n}/${of}] ${label}`) });
   } catch (e) {
     out(`! The redraw failed: ${(e instanceof Error ? e.message : String(e)).replace(/[.\s]+$/, '')}. Nothing was kept; you can try again.`);
+    return s;
+  }
+  if (!r.art) { // point 1083: Look only: its lines become the unit's look edits
+    const res = step(s, { t: 'lookWritten', merc: m.id, edits: r.edits ?? {} });
+    for (const e of res.events) out(eventLine(e));
+    s = onCard(res.state, m);
+    show(s, out);
+    out(`Type \`edit ${ref} lookClothes <text>\` (or any look line) to change it, then \`regen ${ref} splash\` to draw it.`);
     return s;
   }
   const res = step(s, { t: 'artDrawn', merc: m.id, look: r.look, art: { ...r.art, week: s.week } });
