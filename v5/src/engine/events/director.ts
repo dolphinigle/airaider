@@ -59,7 +59,12 @@ export function fit(s: GameState, d: EventDef, week = s.week): number {
   if (d.thralls && !s.roster.thralls.length) return 0;
   // D-1127 (point 487): the escape only while captives or thralls are held, one escape card at a time; (point 494) a mood event needs
   // mercs to feel it, and its season (Warm Spell not in winter, Blossom Week in spring)
-  if (d.key === 'escape') return (s.roster.pens?.length ?? 0) + s.roster.thralls.length > 0 && !s.quest.board.some(q => q.threat?.kind === 'escape') ? 1 : 0;
+  if (d.key === 'escape') {
+    // D-1103 point 1089: at most one escape in P.threats.escapeGap weeks (from the last one dealt)
+    const last = Math.max(-Infinity, ...(s.events.log ?? []).filter(x => x.id === d.id).map(x => x.week));
+    if (week - last < P.threats.escapeGap) return 0;
+    return (s.roster.pens?.length ?? 0) + s.roster.thralls.length > 0 && !s.quest.board.some(q => q.threat?.kind === 'escape') ? 1 : 0;
+  }
   if (d.mood) { const se = seasonAt(s, week).name; return !s.roster.mercs.length || (d.mood.season === 'spring' && se !== 'Spring') || (d.mood.season === 'notWinter' && se === 'Winter') ? 0 : 1; }
   if (e) switch (e.kind) {
     // D-0426: in a halt week (winter) the calendar already stops a halt building's food: no output event lands on it (no double halt, no wasted Bumper Harvest)

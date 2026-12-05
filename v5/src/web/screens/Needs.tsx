@@ -231,12 +231,13 @@ function MercGate({ s, m, g, cs, send, act }: { s: GameState; m: Merc; g: LevelG
   // no End week has scored it yet: no scores and no Morale since it joined (a merc kept on the Reward joined last week's number)
   const scored = !(m.joined >= s.week - 1 && m.morale === 0 && !Object.keys(m.needs).length);
   const mp = moraleParts(s, m), own = mp.own, sg = (x: number): string => `${x > 0 ? '+' : '−'}${num(Math.abs(x))}`;
-  const ownTip = ['Own Morale', 'after this week',
+  const stat = g.stat; // D-1103 point 1087: a thrall's row reads Terror
+  const ownTip = [`Own ${stat}`, 'after this week',
     ...mp.traits.map(t => `${t.name} ${sg(t.v)}`), Math.abs(mp.relic) >= 0.05 ? `relic ${sg(mp.relic)}` : null,
     ...mp.unmet.map(x => `no ${x.need} ${sg(x.v)}`)]; // D-0546
   const lv = undefined, open = findChoice(cs, 'open', c => c.screen === 'merc' && c.id === m.id);
   const gateTip = [
-    'Morale', `now ${num(g.morale)} → ${num(g.projected)} after this week`,
+    stat, `now ${num(g.morale)} → ${num(g.projected)} after this week`,
     ...(g.ahead.length ? g.ahead.map(a => `Lv ${a.level} needs ${a.need != null ? num(a.need) : 'out of reach'}`) : ['top level']),
     g.blockedBy === 'xp' && g.xp.need != null ? `XP ${num(g.xp.xp)} of ${num(g.xp.need)}` : null,
   ];
@@ -245,7 +246,7 @@ function MercGate({ s, m, g, cs, send, act }: { s: GameState; m: Merc; g: LevelG
       <PortraitCard m={m} size="sm" c={open} send={send} />
       <div className="lv-body">
         <span className="lv-gbtn" data-testid="lv-research">{/* D-1192: no global Research screen to open; each need's building is one click away in its drawer */}
-          <Gauge size="md" tone="morale" value={g.morale} max={gateMax(g)} ghost={g.projected}
+          <Gauge size="md" tone={m.thrall ? 'terror' : 'morale'} value={g.morale} max={gateMax(g)} ghost={g.projected}
             target={g.need != null ? { at: g.need, icon: num(g.need) } : undefined} tip={gateTip} />
         </span>
         <div className="lv-nums">
@@ -254,9 +255,9 @@ function MercGate({ s, m, g, cs, send, act }: { s: GameState; m: Merc; g: LevelG
           <AheadChips g={g} />
           {g.ready
             ? (lv ? <button type="button" className="lv-go" onClick={() => send(lv)} {...tip(['Level up', `to Lv ${g.level + 1}`], { named: true })}><Badge kind="level" /> can level</button>
-              : <button type="button" className="lv-go" data-testid="lv-open" onClick={() => (open ? send(open) : openMerc(m.id, cs, act))} {...tip(['Level up', 'open the merc card'], { named: true })}><Badge kind="level" /> can level</button>)
+              : <button type="button" className="lv-go" data-testid="lv-open" onClick={() => (open ? send(open) : openMerc(m.id, cs, act))} {...tip(['Level up', `open the ${m.thrall ? 'thrall' : 'merc'} card`], { named: true })}><Badge kind="level" /> can level</button>)
             : g.blockedBy === 'morale' && g.need != null
-              ? <Chip size="sm" icon="🔒" n={`${num(g.morale)}/${num(g.need)}`} short tip={['Morale short', g.xp.why ? gameWords(g.xp.why) : `Lv ${g.level + 1} needs ${num(g.need)}`]} />
+              ? <Chip size="sm" icon="🔒" n={`${num(g.morale)}/${num(g.need)}`} short tip={[`${stat} short`, g.xp.why ? gameWords(g.xp.why) : `Lv ${g.level + 1} needs ${num(g.need)}`]} />
               : null}
         </div>
       </div>
@@ -307,7 +308,7 @@ function NeedsScreen({ s, cs, send, act, toast, who }: ScreenProps & { who: 'mer
     const c = findChoice(cs, 'open', x => x.screen === screen && x.id === n);
     if (c) send(c);
   };
-  const gates = thralls ? [] : s.roster.mercs.map(m => ({ m, g: levelGate(s, m) })).sort(order);
+  const gates = units.map(m => ({ m, g: levelGate(s, m) })).sort(order); // D-1103 point 1087: Terror is per thrall, a row each as the mercs'
   return (
     <section className={`screen needs-screen ${thralls ? 'terror-screen' : 'morale-screen'}`}>
       <ScreenHead title={thralls ? 'Terror' : 'Morale'} icon={thralls ? '⛓' : '🙂'} cs={cs} send={send} />
@@ -315,11 +316,10 @@ function NeedsScreen({ s, cs, send, act, toast, who }: ScreenProps & { who: 'mer
       <Panel className="nd-row" testid="need-dials">
         {list.map(n => <NeedDial key={n} s={s} need={n} selected={n === tab} onOpen={() => openNeed(n)} />)}
       </Panel>
-      {thralls
-        ? <Thralls s={s} cs={cs} send={send} />
-        : <div className="lv-grid" data-testid="level-strip">
-            {gates.map(({ m, g }) => <MercGate key={m.id} s={s} m={m} g={g} cs={cs} send={send} act={act} />)}
-          </div>}
+      {thralls && units.length > 0 && (() => { const h = controlView(s); return <p className={h.share < 1 ? 'warnline' : 'note'} data-testid="thrall-control" {...tip(['Control', 'the Torture Chamber\'s Thrall masters\' work against the thralls\' Defiance (it grows with their level)', 'short, every thrall\'s Terror falls in proportion'])}>🔗 {h.text}</p>; })()}
+      <div className="lv-grid" data-testid="level-strip">
+        {gates.map(({ m, g }) => <MercGate key={m.id} s={s} m={m} g={g} cs={cs} send={send} act={act} />)}
+      </div>
       {thralls && !units.length && <p className="note" data-testid="no-thralls">⛓ No thralls yet.</p>}
       {tab && list.includes(tab) && shut !== tab && <NeedDrawer s={s} need={tab} onClose={() => setShut(tab)} cs={cs} act={act} toast={toast} send={send} />}
       <Rest cs={cs} send={send} handled={['open', 'access', 'accessMode', 'accessRecruits']} />

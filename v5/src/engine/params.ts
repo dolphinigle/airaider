@@ -242,6 +242,7 @@ export const P = {
     // R113; was 1 / 18, a debtor every 21 weeks)
     debtChance: 1 / 15,
     escapeWeeks: 3,          // point 487: the escape attempt's card is due in 2-3 weeks (Claude's pick 3)
+    escapeGap: 36,           // D-1103 point 1089 (the designer: "prisoner escape attempt should be rarer, at most once per 36 weeks"): no escape drawn within this many weeks of the last
     // the escape's weight is P.events.weights.bad.escape (the director's pool, point 487)
   },
   // D-1127 (point 492): merc moments. A pair moment is D-1123's interaction (relations); one a week is the paper's moment of the week.

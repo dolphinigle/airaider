@@ -181,6 +181,17 @@ describe('D-1127 threats: the escape attempt (points 482, 487)', () => {
   });
 });
 
+describe('D-1103 point 1089: at most one escape in 36 weeks', () => {
+  it('the escape cannot be drawn within P.threats.escapeGap weeks of the last one', () => {
+    const s = newGame({ seed: 4 }), d = EVENT_BY_ID[ESCAPE]!;
+    s.roster.pens = [{ ...s.roster.mercs[2]!, id: 'c9', captive: true } as Merc];
+    expect(P.threats.escapeGap).toBe(36);
+    s.week = 50; s.events.log = [{ id: ESCAPE, week: 20, paper: 20, poster: 'director', class: 'headline', star: 3, title: d.title, line: '', good: false, start: true }];
+    expect(fit(s, d)).toBe(0);        // 30 weeks since
+    s.week = 56; expect(fit(s, d)).toBe(1); // 36 weeks since
+  });
+});
+
 describe('D-1103 point 1080: an escaping captive is locked', () => {
   it('while its escape card is up: no choice names it, a command naming it is refused, and its lessons are dropped', () => {
     const s = newGame({ seed: 4 });

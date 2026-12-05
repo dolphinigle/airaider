@@ -29,6 +29,27 @@ import { err, findUnit, idNum, info, round1 } from '../util';
 import { loanedOut } from '../contracts/read';
 import { activeNodes, activeSlots, jobsOf } from './rules';
 import { workerWp } from './wp';
+import { previewMorale } from '../week/views';
+
+/**
+ * D-1103 point 1088 (the designer: "training grounds training should use the target's next week's morale cap, if any"): a lesson reads the
+ * trainee's cap at its Morale (Terror) after this week, as the week sets it (resolveWeek step 5) before it pays the lesson's XP (step 7);
+ * the current one only inside that projection itself (no recursion) or when no projection can be made.
+ */
+let projecting = false;
+const nextMoraleOf = new WeakMap<GameState, Record<string, number>>();
+function nextMorale(s: GameState): Record<string, number> | null {
+  if (projecting) return null;
+  let m = nextMoraleOf.get(s);
+  if (!m) { projecting = true; try { m = previewMorale(s); } catch { m = {}; } finally { projecting = false; } nextMoraleOf.set(s, m); }
+  return m;
+}
+/** resolveWeek's first step: next week's Morale read once from the plan, before the week changes the state it reads (point 1088). */
+export function seedNextMorale(s: GameState): void { nextMoraleOf.delete(s); nextMorale(s); }
+/** The trainee as next week's Morale finds it (its own object when none is projected). */
+const atNextWeek = (s: GameState, m: Merc): Merc => { const nm = nextMorale(s)?.[m.id]; return nm == null || nm === m.morale ? m : { ...m, morale: nm }; };
+/** A lesson's cap: the trainee's skill cap at next week's Morale (Terror). */
+export const lessonCap = (s: GameState, m: Merc, skill: string): number => Math.max(skillCap(m, skill), skillCap(atNextWeek(s, m), skill)); // the higher of now and next week (Claude's: a rise lifts a lesson at once; a fall never blocks one the week would still pay)
 
 export const TRAINING = 'Training Ground';
 const PIT = 'Training Pit'; // roster's PIT (a local copy: roster imports base, so its const is not ready when this module loads)
@@ -140,14 +161,14 @@ export function lessonStatus(s: GameState, l: Lesson, away: string[] = awayNow(s
   const level = student ? baseLevel(student, l.skill) : 0, trainerLevel = trainer ? baseLevel(trainer, tk) : 0;
   const goal = Math.min(l.target, trainerLevel);
   const b = s.base.buildings[l.building], wp = b && trainer ? trainerOutput(s, trainer, l.skill, l.building) : 0, xpWeek = P.training.xpPerWp * wp;
-  const reach = student ? Math.min(goal, Math.max(level, skillCap(student, l.skill))) : goal;
+  const reach = student ? Math.min(goal, Math.max(level, lessonCap(s, student, l.skill))) : goal;
   const pause = (reason: string): LessonStatus => ({ teaching: false, reason, level, trainerLevel, goal, reach, wp, xpWeek, weeks: null });
   if (!student || !skillStateOf(student, l.skill)) return pause('the trainee no longer holds the skill');
   const why = seatReason(s, l, student, trainer, away);
   if (why || !trainer) return pause(why);
   if (level >= l.target) return pause(`target reached (Lv ${l.target}): stop it or set a higher target`);
   if (trainerLevel <= level) return pause(`Trainer too low: ${trainer.name} has ${tk} ${trainerLevel || 'none'}, ${student.name} is at ${level}`);
-  if (level >= skillCap(student, l.skill)) return pause(`skill capped at Lv ${skillCap(student, l.skill)} (${skillCapWhy(student, l.skill)})`);
+  if (level >= lessonCap(s, student, l.skill)) return pause(`skill capped at Lv ${lessonCap(s, student, l.skill)} (${skillCapWhy(atNextWeek(s, student), l.skill)} after this week, now ${skillCapWhy(student, l.skill)})`);
   return { teaching: true, reason: '', level, trainerLevel, goal, reach, wp, xpWeek, weeks: withWeeks ? lessonWeeks(student, l.skill, reach, xpWeek) : null };
 }
 
@@ -178,7 +199,7 @@ export function lessonLine(s: GameState, l: Lesson): string {
     return st.teaching ? `${head} · ${convertProgress(s, l).text}` : `${head} · PAUSED: ${st.reason}`;
   }
   const head = `${student?.name ?? l.student}: ${l.skill} Lv ${st.level} → ${l.target} from ${trainer?.name ?? l.trainer}`, idle = idlesText(s, l.student);
-  return st.teaching ? `${head} · +${round1(st.xpWeek)} XP a week${idle ? ` · ${idle}` : ''}${st.goal < l.target ? ` (stops at Lv ${st.goal}, the Trainer's level)` : ''} · ${weeksText(st.weeks)} to Lv ${st.reach}${student ? capNote(student, st.goal, l.skill) : ''}`
+  return st.teaching ? `${head} · +${round1(st.xpWeek)} XP a week${idle ? ` · ${idle}` : ''}${st.goal < l.target ? ` (stops at Lv ${st.goal}, the Trainer's level)` : ''} · ${weeksText(st.weeks)} to Lv ${st.reach}${student ? capNote(atNextWeek(s, student), st.goal, l.skill) : ''}`
     : `${head} · PAUSED: ${st.reason}`;
 }
 
@@ -242,8 +263,8 @@ export function teachable(student: Merc, trainer: Merc, building: string = TRAIN
 /** The lesson a pick would make, previewed: the weekly XP and the weeks to its goal, by the same rules the week plays. */
 function previewOf(s: GameState, building: string, student: Merc, trainer: Merc, skill: string, target: number): Record<string, unknown> {
   const wp = trainerOutput(s, trainer, skill, building), xpWeek = P.training.xpPerWp * wp, goal = Math.min(target, baseLevel(trainer, teacherSkill(skill)));
-  const reach = Math.min(goal, Math.max(baseLevel(student, skill), skillCap(student, skill)));
-  return { building, skill, from: baseLevel(student, skill), target, goal, reach, trainer: trainer.id, wp: round1(wp), xpWeek: round1(xpWeek), weeks: lessonWeeks(student, skill, reach, xpWeek), cap: capNote(student, goal, skill).trim(), idles: idlesText(s, student.id) };
+  const reach = Math.min(goal, Math.max(baseLevel(student, skill), lessonCap(s, student, skill)));
+  return { building, skill, from: baseLevel(student, skill), target, goal, reach, trainer: trainer.id, wp: round1(wp), xpWeek: round1(xpWeek), weeks: lessonWeeks(student, skill, reach, xpWeek), cap: capNote(atNextWeek(s, student), goal, skill).trim(), idles: idlesText(s, student.id) };
 }
 
 const TICK: Record<Convert, string> = { thrall: 'th', merc: 'wo' };

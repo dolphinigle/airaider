@@ -12,6 +12,7 @@ import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportSkil
 import { weekNotes } from './notes';
 import { weekTopics } from './topics';
 import { TRAINING, holdOrder, relicMenuOpen, terrorOpen, consumeNeeds, taughtStudents, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
+import { seedNextMorale } from '../base/training';
 import { PENS, PIT, supported, convertWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, skillBar, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, NEEDS, type LeaveNeed } from '../data';
 import { needItems } from '../base/tree';
@@ -314,6 +315,7 @@ export function settle(s: GameState, ev: GameEvent[]): void {
  */
 export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void {
   const ev0 = ev.length, gold0 = s.gold, stock0 = { ...s.stock }, morale0 = new Map([...s.roster.mercs, ...s.roster.thralls].map(m => [m.id, m.morale]));
+  seedNextMorale(s);                              // 0. D-1103 point 1088: the lessons read next week's Morale cap, projected from the plan before anything changes
   if (away.length && s.quest.run?.result) bankRun(s, ev); // 1. the quest's rewards banked (D-0305)
   const homeLines = homeComing(s, away, ev);      // 2. HP full, injuries stay (D-0305; D-1047: no Medicine draw)
   const gone = [...away, ...loanedOut(s).filter(u => !away.includes(u))]; // the squad and the mercs on loan (D-0405): their Job slots idle
