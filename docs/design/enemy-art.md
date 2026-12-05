@@ -2,6 +2,8 @@
 
 The build handover for the enemy images on the v76 setup (D-1222). It covers what is drawn, how one sheet is drawn, cut, read and checked, how it reaches the game, and what the engine still needs for the 36 types (D-1218). The other session starts here. The merc side of the same setup is [unit-art.md](unit-art.md). Its section 8 names enemies as later work; this page is that work, for the normal enemies.
 
+**Every new sheet uses the magenta system (D-1103 point 1077, D-1245):** the designer: "if we are making sprites we want to use that system." A sheet is drawn opaque (`background: 'opaque'`) on the layout template with its clear cells flat #FF00FF, with the merc sheet prompt's `INK_SHEET`, Effects and magenta Background lines (`v5/src/unitart/prompts.ts`; no drawn effect, a near-black outline round every figure, no magenta or hot pink on the character), and keyed by `v5/server/unitart/magenta_key.py` (`key_sheet`) before the cut. The transparent-output steps below are how the existing sheets were drawn; enemy splashes stay transparent. Read AGENTS.md's rule before any sprite run.
+
 **Status (2026-12-02).**
 - **Tested:** E-0431 ran three rounds of four sheets on the template. The setup below is the one that passed: round 3 drew 40 of 40 frames clear, with no painted effects and every corpse inside its cell.
 - **Done (E-0433, D-1223):** the 208 normal sheets of the 13 new types drawn on Batch ($3.13, no refusals), cut on the v76 layout (canvases 960 / 1,600, body on x 480) and wired into `foe-arch.json`; the engine's 36 types built. Open: section 7.
