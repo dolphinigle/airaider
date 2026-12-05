@@ -254,6 +254,13 @@
     "cm": 183,
     "source": "E-0354:catkin-man/roguery"
   },
+  "catkin-man/roguery-4": {
+    "base": "img/units/shared/catkin-man/roguery-4",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 183.0,
+    "source": "E-0450:catkin-man/roguery-4"
+  },
   "catkin-man/smithing-1": {
     "base": "img/units/catkin-man/smithing",
     "canvas": "stock",
@@ -737,6 +744,13 @@
     "drawnCm": 174.2441643299396,
     "source": "E-0450:dragonkin-man/artistry-2"
   },
+  "dragonkin-man/artistry-5": {
+    "base": "img/units/shared/dragonkin-man/artistry-5",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 190.0,
+    "source": "E-0450:dragonkin-man/artistry-5"
+  },
   "dragonkin-man/athletics-1": {
     "base": "img/units/dragonkin-man/athletics",
     "canvas": "stock",
@@ -1087,6 +1101,13 @@
     "canvas": "stock",
     "cm": 177,
     "source": "E-0354:dragonkin-woman/intimidation"
+  },
+  "dragonkin-woman/intimidation-2": {
+    "base": "img/units/shared/dragonkin-woman/intimidation-2",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 175.9372467053114,
+    "source": "E-0450:dragonkin-woman/intimidation-2"
   },
   "dragonkin-woman/intimidation-4": {
     "base": "img/units/shared/dragonkin-woman/intimidation-4",
@@ -2458,6 +2479,13 @@
     "cm": 173,
     "source": "E-0354:elf-woman/crafting"
   },
+  "elf-woman/crafting-4": {
+    "base": "img/units/shared/elf-woman/crafting-4",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 172.0,
+    "source": "E-0450:elf-woman/crafting-4"
+  },
   "elf-woman/doctor-1": {
     "base": "img/units/elf-woman/doctor",
     "canvas": "stock",
@@ -3432,6 +3460,13 @@
     "cm": 199,
     "source": "E-0354:orc-man/animal-handling"
   },
+  "orc-man/animal-handling-2": {
+    "base": "img/units/shared/orc-man/animal-handling-2",
+    "canvas": "v3",
+    "cm": 192,
+    "drawnCm": 160.98089614131152,
+    "source": "E-0450:orc-man/animal-handling-2"
+  },
   "orc-man/artistry-1": {
     "base": "img/units/orc-man/artistry",
     "canvas": "stock",
@@ -3645,6 +3680,13 @@
     "canvas": "stock",
     "cm": 186,
     "source": "E-0354:orc-man/roguery"
+  },
+  "orc-man/roguery-3": {
+    "base": "img/units/shared/orc-man/roguery-3",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 188.0,
+    "source": "E-0450:orc-man/roguery-3"
   },
   "orc-man/smithing-1": {
     "base": "img/units/orc-man/smithing",
@@ -4806,6 +4848,13 @@
     "cm": 188,
     "source": "E-0354:westerner-man/lore"
   },
+  "westerner-man/lore-4": {
+    "base": "img/units/shared/westerner-man/lore-4",
+    "canvas": "v3",
+    "cm": 181,
+    "drawnCm": 181.0,
+    "source": "E-0450:westerner-man/lore-4"
+  },
   "westerner-man/magic-1": {
     "base": "img/units/westerner-man/fire-magic",
     "canvas": "stock",
@@ -5098,6 +5147,13 @@
     "canvas": "stock",
     "cm": 166,
     "source": "E-0354:westerner-woman/artistry"
+  },
+  "westerner-woman/artistry-3": {
+    "base": "img/units/shared/westerner-woman/artistry-3",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 169.0,
+    "source": "E-0450:westerner-woman/artistry-3"
   },
   "westerner-woman/athletics-1": {
     "base": "img/units/westerner-woman/athletics",
