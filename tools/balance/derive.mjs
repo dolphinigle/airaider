@@ -21,6 +21,25 @@ const LEVELS = Array.from({ length: T.MAX_LEVEL }, (_, i) => i + 1);
 // the peak (4-6, 10-11, 15-16, 20-21), and each half is priced at its own middle: the mean of its first and last level (Lv 2, 5, 8, 10.5,
 // 13, 15.5, 18, 20.5; TIER_START / TIER_MID / TIER_PEAK, no tunable of its own). Point 669 replaced that boundary with the derived one
 // (halfModel, below); the middle levels price only the derivation's first pass
+/**
+ * D-1103 point 1052 (the designer: "smooth out the manpower ladder in prestige. specifically, some tiers now give +2 manpower. all should
+ * give +1, if it used to give +2, just space it out instead"): every rung adds at most 1 manpower. A rung's extra goes to the nearest
+ * earlier rungs that add none (the limit stays at or over the key table's row), and only what finds no earlier room (the first rungs)
+ * goes to the next rungs that add none. Rungs: [Prestige held, manpower added]; the prices never move, and the manpower in all is kept.
+ */
+export function spaceManpower(rungs) {
+  const out = rungs.map(([at, m]) => [at, m]), EPS = 1e-9;
+  for (let k = 0; k < out.length; k++) {
+    let extra = out[k][1] - 1;
+    if (extra <= EPS) continue;
+    out[k][1] = 1;
+    for (let j = k - 1; j >= 0 && extra > EPS; j--) if (out[j][1] <= EPS) { const g = Math.min(1, extra); out[j][1] = g; extra -= g; }
+    for (let j = k + 1; j < out.length && extra > EPS; j++) if (out[j][1] <= EPS) { const g = Math.min(1, extra); out[j][1] = g; extra -= g; }
+    if (extra > EPS) out[k][1] += extra; // no room anywhere: kept on the rung (never lost)
+  }
+  return out;
+}
+
 export const HALVES = 8;
 export const halfName = h => `T${1 + h / 2}`;
 export const halfTier = h => Math.floor(h / 2) + 1;
@@ -863,6 +882,7 @@ function deriveOnce(C) {
       pr.rungs.push([at, add]); step = at - lastAt; lastAt = at; lastM += add; });
     if (cap - lastM > 0.005) { pr.rungs.push([lastAt + step, cap - lastM]); lastAt += step; }
     pr.rungs.push([lastAt + step, 0]);
+    pr.rungs = spaceManpower(pr.rungs); // D-1103 point 1052: +1 a rung at most, the rest spaced out
     // the walkthrough's manpower limit at each level's reach (the rungs paid by then), against the row
     pr.limitAt = LEVELS.map(L => limM(1) + sum(pr.rungs.filter((r, k) => (pr.rungPay[k] ?? Infinity) <= D.reach[L - 1] + 1e-9).map(r => r[1])));
     pr.limitAt.forEach((x, i) => { if (x + 1e-9 < rows[i].m) bad('R41', `Lv ${i + 1}: the rungs paid by its reach give ${x} manpower, the row ${rows[i].m}`, 'RUNG_WEEKS'); });

@@ -11,6 +11,9 @@ const pay = (s: GameState): string[] => claimRungs(s, [] as GameEvent[]);
 /** The first rung at or past k that adds manpower (the table, read directly). */
 const firstManpower = (k: number): number => { while (rungManpower(k) <= 0) k++; return k; };
 
+/** The first rung k >= 1 whose next rung adds no manpower (D-1103 point 1052 spaced the first rungs' manpower: +1 each). */
+const K = (() => { let k = 1; while (rungManpower(k + 1) !== 0 && k < 40) k++; return k; })();
+
 describe('ladderView: every rung paid, Prestige held, the rungs ahead', () => {
   it('a new game: nothing paid, the first rung next, the rungs ahead to at least LADDER_AHEAD past it, the summary line', () => {
     const s = newGame({ seed: 1 }), v = ladderView(s);
@@ -83,13 +86,13 @@ describe('ladderView: every rung paid, Prestige held, the rungs ahead', () => {
 describe('new manpower named wherever manpower shows', () => {
   it('manpowerView.next is the next rung that adds manpower (not merely the next rung); limitLines and the text header name it', () => {
     const s = newGame({ seed: 1 });
-    s.base.prestige.held = rungAt(1);
-    pay(s);                                             // rung 2 next: it adds none
-    expect(rungManpower(2)).toBe(0);
+    s.base.prestige.held = rungAt(K);
+    pay(s);                                             // rung K + 1 next: it adds none (D-1103 point 1052: the first rungs add +1 each)
+    expect(rungManpower(K + 1)).toBe(0);
     const n = manpowerView(s).next!;
-    expect(n.index).toBe(firstManpower(2));
-    expect(n.rungs).toBe(firstManpower(2) - 1);
-    expect(n.left).toBe(rungAt(n.index) - rungAt(1));
+    expect(n.index).toBe(firstManpower(K + 1));
+    expect(n.rungs).toBe(firstManpower(K + 1) - K);
+    expect(n.left).toBe(rungAt(n.index) - rungAt(K));
     const text = nextManpowerText(n);
     expect(text).toBe(`next +${n.adds} at ◆${n.at} (limit → ${n.limit})`);
     expect(limitLines(s)[2]).toContain(`; ${text}`);
@@ -105,7 +108,7 @@ describe('text UI: `show ladder` and the Prestige screen', () => {
   it('lists the rungs paid (✓, week), held, the next (▶) and the ones ahead, the manpower badges and the standings', () => {
     const s = newGame({ seed: 1 });
     s.week = 7;
-    s.base.prestige.held = rungAt(1);
+    s.base.prestige.held = rungAt(K);
     pay(s);
     s.screen = { name: 'prestige' } as GameState['screen'];
     const v = ladderView(s), out = renderScreen(s, [], ['ladder']), mp = v.manpower!;
@@ -113,8 +116,8 @@ describe('text UI: `show ladder` and the Prestige screen', () => {
     expect(out).toContain(v.summary);
     expect(out).toContain(`👥 New manpower at ◆${mp.at}: +${mp.adds}, limit ${v.limit} → ${mp.limit}`);
     expect(out).toContain(`    ✓ ◆${rungAt(0)} 🎁 ${v.rows[0]!.reward} · 👥 +${rungManpower(0)} → limit ${v.rows[0]!.limit} · paid week 7`);
-    expect(out).toContain(`  ● ◆${rungAt(1)} held now · 🏅 ${v.standing}`);
-    expect(out).toContain(`    ▶ ◆${rungAt(2)} ${v.rows[2]!.reward} · ${rungAt(2) - rungAt(1)} to go`);
+    expect(out).toContain(`  ● ◆${rungAt(K)} held now · 🏅 ${v.standing}`);
+    expect(out).toContain(`    ▶ ◆${rungAt(K + 1)} ${v.rows[K + 1]!.reward} · ${rungAt(K + 1) - rungAt(K)} to go`);
     expect(out).toContain(`    · ◆${mp.at} ${v.rows[mp.index]!.prize ? '🎁 ' : ''}${v.rows[mp.index]!.reward} · 👥 +${mp.adds} → limit ${mp.limit} · ${mp.left} to go`);
     for (const r of v.rows.filter(x => x.standing)) expect(out).toContain(`  🏅 ${r.standing}`);
     expect(out).not.toContain('Prestige sources');      // `show ladder` prints the ladder alone
