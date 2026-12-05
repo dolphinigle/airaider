@@ -55,10 +55,11 @@ export const longQuest = (d: Difficulty): boolean => d === 'hard' || d === 'nigh
 /** D-0804: a standing nightmare's weeks left on the board, this one counted (1 = its last week); null for a weekly card. */
 export const weeksLeft = (s: GameState, q: Quest): number | null => (q.stands == null ? null : Math.max(0, q.stands - s.week + 1));
 /**
- * The War Room's targetable reward kinds (D-0305). D-0426 item 4 (Claude's reading): a relic is a rare find, never ordered, so
- * it is not a target; it drops only from the plain kind roll (D-1178: the relic ticket, was the Material's).
+ * The War Room's targetable reward kinds (D-0305): each leans its own loot row. D-1103 point 1024 (the designer: "pls make so war room
+ * targeting can also target relics" / "and captives"): relics too (was left out as a rare find, D-0426 item 4), and captives listed
+ * before the pens stand (they drop once the pens do, D-0428).
  */
-export const TARGET_KINDS: TargetKind[] = ['gold', 'recruit', 'captive', 'goods'];
+export const TARGET_KINDS: TargetKind[] = ['gold', 'recruit', 'captive', 'relic', 'goods'];
 
 /**
  * The easy squad's size, 1 → 2 (D-0293), never above the roster. D-1103 point 925 (the designer: "switch to 2 mercs should only happen once

@@ -200,9 +200,9 @@ export interface MercTally { dealt: number; taken: number; healed: number; kills
 /** D-0599: a merc's Reward-screen comment (flavor only, D-0467): `end` for the ending foreseen. */
 export interface RewardComment { end?: string; face?: string } // face: D-1159, the AI's pick with its end line (the homecoming card's face)
 
-/** D-0305: War Room reward targeting (T2); a standing setting read when the week ends. D-0426 item 4: never a relic (a rare find).
+/** D-0305: War Room reward targeting (T2); a standing setting read when the week ends. D-1103 point 1024: relics too (was never, D-0426 item 4).
  *  D-1099 point 6: a ticked kind is a lean: it multiplies its loot row's weight by P.loot.leanMult (D-1099 point 17; the Super lean P.loot.superLeanMult) (the wanted good is gone). */
-export type TargetKind = 'gold' | 'recruit' | 'captive' | 'goods';
+export type TargetKind = 'gold' | 'recruit' | 'captive' | 'relic' | 'goods';
 export interface WarRoomTarget { kinds: TargetKind[] }
 
 /**

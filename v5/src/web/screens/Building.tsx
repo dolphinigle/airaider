@@ -146,7 +146,7 @@ function Toggles({ s, name, cs, send, items }: { s: GameState; name: string; cs:
 function HuntFor({ cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
   const kinds = cs.filter(c => c.cmd.t === 'target');
   if (!kinds.length) return null;
-  const KICON: Record<string, string> = { gold: RESOURCE_GLYPH.gold, recruit: KIND_ICON.recruit!, captive: KIND_ICON.captive!, goods: '📦' };
+  const KICON: Record<string, string> = { gold: RESOURCE_GLYPH.gold, recruit: KIND_ICON.recruit!, captive: KIND_ICON.captive!, relic: KIND_ICON.relic!, goods: '📦' };
   return (
     <Panel title="Hunt for" icon="🎯" testid="hunt-for">
       <span className="bs-toggles">{kinds.map(c => {

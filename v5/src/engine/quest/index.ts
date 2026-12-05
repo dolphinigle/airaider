@@ -87,7 +87,7 @@ const autoOrder = (s: GameState, ms: GameState['roster']['mercs']) => {
   const rest = (id: string): number => (resting(s, id) ? 1 : 0);
   return [...ms].sort((a, b) => rest(a.id) - rest(b.id) || power(s, b) - power(s, a) || a.injuries.length - b.injuries.length);
 };
-const KIND_LABEL: Record<string, string> = { gold: 'gold', recruit: 'recruit Strangers', captive: 'captive Strangers', goods: 'goods' };
+const KIND_LABEL: Record<string, string> = { gold: 'gold', recruit: 'recruit Strangers', captive: 'captive Strangers', relic: 'relics', goods: 'goods' };
 
 /** Choices on the board (pick, squad, skip), the run (go, go all; D-0730: no Retreat), the Market, Unknowns (sell) and the War Room card (target). */
 export function questChoices(s: GameState): Choice[] {
@@ -144,9 +144,8 @@ export function questChoices(s: GameState): Choice[] {
     const t = q.target;
     let n = 0;
     for (const k of TARGET_KINDS) {
-      if (k === 'captive' && !pensOpen(s)) continue;   // D-0428: no captive drops before the pens stand
-      const on = t.kinds.includes(k);
-      out.push({ id: `tg${++n}`, label: `${on ? 'Untick' : 'Tick'} ${KIND_LABEL[k]} for next week's board: more of them in the loot (now ${on ? 'on' : 'off'})`, group: 'target', cmd: { t: 'target', kind: k, on: !on } });
+      const on = t.kinds.includes(k), later = k === 'captive' && !pensOpen(s); // D-1103 point 1024: listed before the pens (D-0428: none drop until they stand)
+      out.push({ id: `tg${++n}`, label: `${on ? 'Untick' : 'Tick'} ${KIND_LABEL[k]} for next week's board: more of them in the loot${later ? ' once the pens stand' : ''} (now ${on ? 'on' : 'off'})`, group: 'target', cmd: { t: 'target', kind: k, on: !on } });
     }
   }
   return out;

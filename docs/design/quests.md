@@ -53,7 +53,7 @@ The card shows, before the pick (D-0305, D-0310):
   - **Nightmare Quests**, tier 4 (D-1006; was tier 3), at the tier-4 upgrade price (6 Prestige held, 600 gold, tier-4 goods): a standing nightmare quest (The board, above), and a medium card becomes a second hard (one easy, one medium, two hard, one nightmare). The nightmare's numbers: `enemyBudget.nightmare` 3.3 (hard 2.75), `budgetDifficulty.nightmare` 11 (hard 7.5; the same budget formula, so it is the richest card: 1.47 times the hard quest's pay at the same level, size and star), three fights and one check, three drops and two battle mods, the Long quest matchup as the hard quest's (D-1000: no Immune roll; Resist's top stars stand in), quest XP 100 a goer (hard 68). Starting numbers, the balancer's.
   - An upgrade is open while it is bought and running (D-0801 item 3): a dimmed Hard Quests takes the hard quest off the next board.
 - **Reward targeting (War Room T2)** (D-0300, D-0305, D-1099 point 6):
-  - The player ticks reward kinds (gold, recruit, captive once the Prison stands, goods).
+  - The player ticks reward kinds: gold, recruit, captive, relic, goods (D-1103 point 1024: relics too; captives listed before the Prison stands, dropping once it does).
   - **Targeting applies only to next week's board** (D-0305).
   - **A ticked kind is a lean: it adds weight to its row of the loot table** on every newly dealt quest's pull ([loot.md](loot.md); `P.loot.leanWeight`), never the exact thing or its roll (D-0289, D-0305). The wanted good and the guaranteed wanted drop are gone (D-1099 point 6).
 - **Current targeting has no person gender/trait/skill filter.** D-0389 accepts War Room-unlocked costly ticket leanings so a player can pursue a request candidate; that capability is not implemented.

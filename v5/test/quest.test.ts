@@ -220,8 +220,8 @@ describe('the War Room (quests.md "The War Room")', () => {
     expect(ids(s).filter(i => i.startsWith('tg'))).toEqual([]);
     s.quest.target = { kinds: ['captive'] };
     expect(makeBoard(clone(s)).some(q => q.targeted)).toBe(false);
-    expect(ids(t2(s)).filter(i => i.startsWith('tg')).length).toBe(3); // gold, recruit, goods (+ captive once the pens stand, D-0428)
-    expect(ids(t2(pens(s))).filter(i => i.startsWith('tg')).length).toBe(4);
+    expect(ids(t2(s)).filter(i => i.startsWith('tg')).length).toBe(5); // D-1103 point 1024: gold, recruit, captive (listed before the pens), relic, goods
+    expect(ids(t2(pens(s))).filter(i => i.startsWith('tg')).length).toBe(5);
   });
 
   it('8. a ticked kind multiplies its loot row\'s weight (P.loot.leanMult, D-1099 point 17): more of it, never the exact item or its roll', () => {
@@ -235,6 +235,14 @@ describe('the War Room (quests.md "The War Room")', () => {
     expect(new Set(tilted.map(t => t.star)).size).toBeGreaterThan(1); // the star is still rolled
     expect(new Set(tilted.map(t => t.text)).size).toBeGreaterThan(1);
     P.loot.ticketWeights = tw;
+  });
+
+  it('D-1103 point 1024: a ticked relic kind leans the relic row: more relic tickets', () => {
+    const s = t2(newGame({ seed: 14 }));
+    levelUp(s, 10);
+    const relics = (bs: Quest[][]) => bs.flat().flatMap(q => questDrops(q).filter(d => d.kind === 'ticket' && d.ticket.kind === 'relic'));
+    const plain = relics(boards(s, 60)), tilted = relics(boards(s, 60, x => { x.quest.target = { kinds: ['relic'] }; }));
+    expect(tilted.length).toBeGreaterThan(plain.length);
   });
 
   it('9. the War Room\'s Effectiveness never changes the quest count (D-0804: its two upgrades do); it raises every budget by its share (D-1019)', () => {
