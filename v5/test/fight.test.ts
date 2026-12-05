@@ -114,8 +114,8 @@ describe('D-0583: the class passives by place in the squad', () => {
   afterAll(placeOff);
   const each = (ev: FightEvent[], unit: string) => acts(ev, unit).filter(a => a.kind === 'attack').map(a => ({ at: a.at, amount: a.hits[0]!.amount }));
 
-  it('Melee +10% at the front and −10% behind; Ranged −10% at the front, nothing at position 2, +10% at position 3 (D-1103 point 1035); Magic and Spirit none', () => {
-    expect(['Melee', 'Ranged', 'Magic', 'Spirit'].map(c => P.fight.place[c] ?? [])).toEqual([[0.1, -0.1, -0.1], [-0.1, 0, 0.1], [], []]); // D-1103 point 1035: Ranged's +10% at position 3 only
+  it('Melee +10% at the front, nothing at position 2, −10% at position 3; Ranged the opposite (D-1103 points 1035, 1042); Magic and Spirit none', () => {
+    expect(['Melee', 'Ranged', 'Magic', 'Spirit'].map(c => P.fight.place[c] ?? [])).toEqual([[0.1, 0, -0.1], [-0.1, 0, 0.1], [], []]); // D-1103 points 1035, 1042: each class's bonus at one end, its penalty at the other
     const mel = fm('m', 'cleave'), rng = fm('r', 'attack', { cls: 'Ranged' });
     const ev = (ms: FightMerc[]) => run(fin(ms, [foe('x', 1e7, 0.01)], { upTo: 6 })).events;
     const melFront = ev([mel, rng]), rngFront = ev([rng, mel]);
@@ -123,9 +123,10 @@ describe('D-0583: the class passives by place in the squad', () => {
     expect(each(melFront, 'r')[0]!.amount).toBeCloseTo(frontHit(rng), 1); // position 2: none
     const third = ev([mel, fm('m2', 'cleave'), rng]);
     expect(each(third, 'r')[0]!.amount).toBeCloseTo(frontHit(rng) * 1.1, 1); // position 3: +10%
-    expect(each(third, 'm2')[0]!.amount).toBeCloseTo(frontHit(mel) * 0.9, 1);
+    expect(each(third, 'm2')[0]!.amount).toBeCloseTo(frontHit(mel), 1); // Melee at position 2: none
+    expect(each(ev([rng, fm('r2', 'attack', { cls: 'Ranged' }), mel]), 'm')[0]!.amount).toBeCloseTo(frontHit(mel) * 0.9, 1); // Melee at position 3: −10%
     expect(each(rngFront, 'r')[0]!.amount).toBeCloseTo(frontHit(rng) * 0.9, 1);
-    expect(each(rngFront, 'm')[0]!.amount).toBeCloseTo(frontHit(mel) * 0.9, 1);
+    expect(each(rngFront, 'm')[0]!.amount).toBeCloseTo(frontHit(mel), 1); // Melee at position 2: none
     const mag = fm('g', 'area', { cls: 'Magic' }), spi = fm('s', 'heal', { cls: 'Spirit' });
     for (const [m, ev2] of [[mag, ev([mel, mag])], [spi, ev([mel, spi])], [mag, ev([mag, mel])]] as const) expect(each(ev2, m.id)[0]!.amount, m.id).toBeCloseTo(frontHit(m), 1);
   });
@@ -143,7 +144,7 @@ describe('D-0583: the class passives by place in the squad', () => {
     const before = each(r.events, 'b').filter(x => x.at < down), after = each(r.events, 'b').filter(x => x.at > down);
     expect(before.length).toBeGreaterThan(0);
     expect(after.length).toBeGreaterThan(0);
-    for (const x of before) expect(x.amount).toBeCloseTo(b.hit * 0.9, 1);
+    for (const x of before) expect(x.amount).toBeCloseTo(b.hit, 1); // Melee at position 2: none (D-1103 point 1042)
     for (const x of after) expect(x.amount).toBeCloseTo(b.hit * 1.1, 1);
   });
 

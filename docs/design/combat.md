@@ -33,7 +33,7 @@ A merc has 0, 1 or 2 combat skills. **Its ability is built on its main skill** (
 
 | Class | Attribute | Its rule (both UIs; the fight call reads its first clause) | Place in the squad (D-0583) | Its pool (point 166) |
 |---|---|---|---|---|
-| Melee | STR | close combat; Thorns reflects it (Ethereal halves it) | +10% damage at the front, −10% behind | 13: Shield Wall, Guard, Spikes, Brace, Heavy Attack, Slow Cleave, Stun, Quick Attack, DoT, Berserk, Execute, Attack, Cleave |
+| Melee | STR | close combat; Thorns reflects it (Ethereal halves it) | +10% damage at the front, none at position 2, −10% at position 3 (D-1103 point 1042; was −10% behind) | 13: Shield Wall, Guard, Spikes, Brace, Heavy Attack, Slow Cleave, Stun, Quick Attack, DoT, Berserk, Execute, Attack, Cleave |
 | Ranged | DEX | shots from range; Thorns reflects it (D-1001; Ethereal halves it) | −10% damage at the front, none at position 2, +10% at position 3 (D-1103 point 1035; was +10% behind) | 9: Heavy Attack, Stun, Double Attack, Execute, Quick Attack, DoT, Attack, Weaken, Pure DoT |
 | Magic | INT | elemental spells (its element the AI's pick of two dealt, D-0562); Mirrored reflects them | none | 11: Area Weaken, Area Stun, Area Attack, Slow Area Attack, Cleave, DoT, Heavy Attack, Stun, Weaken, Slow Pure DoT, Attack |
 | Spirit | CHA | Spirit damage (D-0633); its help never reaches another Spirit merc (D-0556 item 11b); Mirrored reflects it | none | 14: Rally, Ward, Heal, DoT, Area Attack, Slow Pure DoT, Area DoT, Shield Wall, Self Heal, Inspire, Quick Attack, Cleave, Stun, Weaken |
