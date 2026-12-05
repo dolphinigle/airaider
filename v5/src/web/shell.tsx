@@ -297,8 +297,9 @@ function Row({ press, className, testid, lines, children }: { press?: (() => voi
 }
 /** This week's change as an arrow and its number (▲1.3, ▼0.5); nothing when flat. */
 const Change = ({ c }: { c: number }) => (Math.abs(c) < 0.05 ? null : <span className={`rp-d ${c > 0 ? 'up' : 'down'}`}>{signed(c)}</span>);
-/** The weeks a stock lasts, only when low (red). */
-const Weeks = ({ w, low, compact }: { w: number | null; low: boolean; compact?: boolean }) => (low && w != null ? <span className="rp-wk">{w}{compact ? 'w' : ' wk'}</span> : null);
+/** D-1103 point 1065 (the designer: "instead of 1w, just mark those that are SHORTAGE" / "OUT and SHORTAGE are different"): OUT when
+ *  none is held, SHORTAGE when some is held but not enough for this week; nothing otherwise (the weeks left stay in the tip). */
+const Mark = ({ out, short }: { out: boolean; short: boolean }) => (out ? <span className="rp-out" data-testid="rp-out">OUT</span> : short ? <span className="rp-out rp-short" data-testid="rp-short">SHORTAGE</span> : null);
 const weekLine = (plan: boolean, c: number, w: number | null): (string | false)[] => [plan && `this week ${Math.abs(c) < 0.05 ? '0' : signed(c)}`, w != null && `lasts ${w} wk`];
 
 /**
@@ -332,7 +333,7 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
     return (
       <Row key={good} press={toStock ? () => toStock(good) : null} className={`rp-row rp-sub-row${low ? ' low' : ''}${ne ? ' ne' : ''}`} testid={`rgood-${good}`}
         lines={[cap(good), ne && 'not enough this week', `${r1(stock)} in stock`, ...(x ? weekLine(plan, x.net, x.weeks) : []), x && `from ${x.madeAt}`, toStock && 'Press for the Stock']}>
-        <span className="rp-ic" aria-hidden="true"><GoodIcon good={good} /></span><b className="rp-n">{r1(stock)}</b>{plan && x && <Change c={x.net} />}{x && <Weeks w={x.weeks} low={x.low} />}
+        <span className="rp-ic" aria-hidden="true"><GoodIcon good={good} /></span><b className="rp-n">{r1(stock)}</b>{plan && x && <Change c={x.net} />}<Mark out={low && stock <= 1e-9} short={ne && stock > 1e-9} />
       </Row>
     );
   };
@@ -343,7 +344,7 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
     const row = (
       <Row press={toStock && g ? () => toStock(g) : null} className={`rp-row rp-ration${r.low ? ' low' : ''}${r.notEnough ? ' ne' : ''}`} testid={`ration-${r.need}`} lines={lines}>
         <span className="rp-ic" aria-hidden="true">{one ? <GoodIcon good={g!} /> : NEED_GLYPH[r.need] ?? goodIcon('')}</span><b className="rp-n">{r1(r.stock)}</b>
-        {plan && <Change c={r.change} />}<Weeks w={r.weeks} low={r.low} compact={!narrow && one} />{r.out && <span className="rp-out">OUT</span>}
+        {plan && <Change c={r.change} />}<Mark out={r.out} short={r.notEnough && r.stock > 1e-9} />
       </Row>
     );
     if (narrow || r.goods.length <= 1) return <Fragment key={r.need}>{row}</Fragment>; // A single good is already the stock button. The narrow strip has no nested rows.
@@ -362,7 +363,7 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
   const goodChip = (x: GoodLine) => (
     <Row key={x.good} press={toStock ? () => toStock(x.good) : null} className={`rp-good k-chip sm t-plain${x.low ? ' low' : ''}${x.notEnough ? ' short' : ''}`} testid={`good-${x.good}`}
       lines={[cap(x.good), x.notEnough && 'not enough this week', `${r1(x.stock)} in stock`, ...weekLine(plan, x.net, x.weeks), `from ${x.madeAt}`, x.low && (x.stock <= 1e-9 ? 'out' : 'running out'), toStock && 'Press for the Stock']}>
-      <span className="k-ic" aria-hidden="true"><GoodIcon good={x.good} /></span><span className="k-n">{r1(x.stock)}</span>{plan && <Change c={x.net} />}<Weeks w={x.weeks} low={x.low} />
+      <span className="k-ic" aria-hidden="true"><GoodIcon good={x.good} /></span><span className="k-n">{r1(x.stock)}</span>{plan && <Change c={x.net} />}<Mark out={x.low && x.stock <= 1e-9} short={x.notEnough && x.stock > 1e-9} />
     </Row>
   );
   const head = (
@@ -381,7 +382,7 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
             <button type="button" className={`rp-row rp-ghead${g.low ? ' low' : ''}${g.notEnough ? ' ne' : ''}`} aria-expanded={isOpen} onClick={() => setGroup(g.name, !isOpen, alarm)}
               {...tip([g.name, g.notEnough && 'not enough this week', `${g.goods.length} good${g.goods.length === 1 ? '' : 's'}`, g.rations.length > 0 && `${g.rations.map(cap).join(', ')} in the rations`, ...weekLine(plan, g.change, g.weeks)], { named: true })}>
               <span className="rp-name"><span className="rp-arrow" aria-hidden="true">{isOpen ? '▾' : '▸'}</span>{g.name}</span>
-              <b className="rp-n">{r1(g.total)}</b>{plan && <Change c={g.change} />}<Weeks w={g.weeks} low={g.low} />
+              <b className="rp-n">{r1(g.total)}</b>{plan && <Change c={g.change} />}<Mark out={g.low && g.total <= 1e-9} short={g.notEnough && g.total > 1e-9} />
             </button>
             {isOpen && <div className="rp-list">{g.goods.map(goodChip)}</div>}
           </div>
@@ -408,7 +409,7 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
           {view.goods.map(x => (
             <div key={x.good} className={`rp-trow${x.low ? ' low' : ''}${x.notEnough ? ' ne' : ''}`}>
               <span className="rp-tname"><span aria-hidden="true"><GoodIcon good={x.good} /></span> {cap(x.good)}</span>
-              <b className="rp-n">{r1(x.stock)}</b>{plan && <Change c={x.net} />}<Weeks w={x.weeks} low={x.low} />
+              <b className="rp-n">{r1(x.stock)}</b>{plan && <Change c={x.net} />}<Mark out={x.low && x.stock <= 1e-9} short={x.notEnough && x.stock > 1e-9} />
               <span className="rp-more">{plan ? `made ${r1(x.made)} · used ${r1(x.used)} · after ${r1(x.after)} · ` : ''}{x.madeAt}</span>
             </div>
           ))}

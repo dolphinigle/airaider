@@ -106,6 +106,7 @@ button.tb-block:hover { background: var(--dark-2); }
 .rp-d.down { color: var(--bad); }
 .rp-wk { font: 700 var(--t-xs) var(--mono); color: var(--bad); white-space: nowrap; }
 .rp-out { font: 700 var(--t-xs) var(--body); color: var(--panel); background: var(--bad); border-radius: var(--r-sm); padding: 0 var(--s1); }
+.rp-short { background: #a85a00; } /* D-1103 point 1065: SHORTAGE (some held, not enough this week), apart from OUT's red */
 .rp-row.low .rp-n, .rp-row.low .rp-name { color: var(--bad); }
 /* D-1103 point 1018: not enough this week (the preview's shortages and skipped recipe inputs): filled red; red text alone is running out within weeks */
 .rp-row.ne, .rp-trow.ne { background: var(--bad-soft); box-shadow: inset 3px 0 0 var(--bad); }

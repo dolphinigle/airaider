@@ -898,7 +898,7 @@ export const P = {
     // then the skill by this lean): a check takes a skill the board's own squad (the strongest of the card's size) answers, at random among
     // them, else one someone on the roster answers (bring a specialist), else any of the node's (playtest 4: ~3 in 4 checks asked a skill
     // nobody in a 2–3 fighter squad held, 5–15% losses); a "fails quest" gate only on a check that squad passes this often
-    checkSquadMin: 0.5,      //   E-0039 r7: a skill the squad (or the roster) "answers" is one it passes at least this often (at 0.3 half the checks read 20–50%)
+    checkSquadMin: 0.25,     //   D-1103 point 1064 (the designer: "lower that to 20% or 25%, pls compute what thje correct number is"): a skill the squad (or the roster) "answers" is one it passes at least this often; 25% is a skill at exactly a third of the quest level (pass = checkAt + checkSlope x (r - 1), r = 1 + (0.25 - 0.85) / 0.9 = 1/3), so held side skills come up; was 0.5 (E-0039 r7: at 0.3 half the checks read 20–50%)
     gateMinChance: 0.5,      //   a check is a gate (fail ends the quest) only if the board's squad passes it at least this often
                              //   (r7: was 0.3; gates at 48% ended 3 hards in playtest 5, the only hard losses once squad 3 came)
     unknownPairDeal: 3,      // combat.md: an Unknown family deals about 3 Weak/Resist pairs or none

@@ -61,13 +61,16 @@ function Fan({ s, cs, send, act }: Pick<ScreenProps, 's' | 'cs' | 'send' | 'act'
 // ------------------------------------------------------------ the stall (D-1103 point 978: mock A, the shopping list)
 
 /** One good's week as the stock rail reads it (stockView): what is held, what this week's work uses of it, the weeks it lasts. */
-interface Held { stock: number; use: number; weeks: number | null; low: boolean }
+interface Held { stock: number; use: number; weeks: number | null; low: boolean; ne: boolean } // ne: not enough for this week (D-1103 point 1065)
 type Order = Record<string, number>;
 const wkOf = (h: Held | undefined): number => Math.max(1, Math.ceil(h?.use ?? 0)); // a week of what is used, in whole units
+/** D-1103 point 1065 ("OUT and SHORTAGE are different"): what a week needs past the stock, in whole units (0: covered). */
+const shortOf = (h: Held | undefined): number => (h ? Math.max(0, Math.ceil(h.use - h.stock - 1e-9)) : 0);
 function WeekBadge({ h }: { h: Held }) {
   return h.stock <= 1e-9
     ? <span className="mk-wk out" data-testid="mk-out">OUT</span>
-    : <span className="mk-wk" data-testid="mk-weeks">{(h.weeks ?? 0) <= 1 ? 'out next week' : `${h.weeks} wk left`}</span>;
+    : h.ne ? <span className="mk-wk" data-testid="mk-shortage">SHORTAGE</span>
+    : h.weeks != null ? <span className="mk-wk calm" data-testid="mk-weeks">{h.weeks} wk left</span> : null;
 }
 /** The amount picker: − / the count (typed) / + / +5; the count lives in the order. */
 function Amount({ good, n, set }: { good: string; n: number; set: (g: string, n: number) => void }) {
@@ -101,16 +104,18 @@ function Short({ s, held, order, set, rows }: { s: GameState; held: Map<string, 
   const fams = stallFamilies(s), built = !!s.base.buildings.Market, closed = marketClosed(s);
   return (
     <div className="mk-short" data-testid="mk-short">
-      <h3 className="uh">⚠ Running short <small>run out within {P.food.lowWeeks} weeks · "+1 wk" adds a week of what you use</small></h3>
+      <h3 className="uh">⚠ Running short <small>run out within {P.food.lowWeeks} weeks · "Cover" buys what this week lacks, "+1 wk" a week of what you use</small></h3>
       {rows.map(g => {
-        const h = held.get(g)!, f = fams.find(x => x.goods.includes(g)), sold = built && !closed && !!f?.open, wk = wkOf(h);
+        const h = held.get(g)!, f = fams.find(x => x.goods.includes(g)), sold = built && !closed && !!f?.open, wk = wkOf(h), cover = shortOf(h);
         return (
           <div key={g} className={`mk-srow${h.stock <= 1e-9 ? ' out' : ''}${sold ? '' : ' locked'}`} data-testid="mk-short-row" data-good={g}>
             <span className="mk-wpic"><GoodIcon good={g} /></span>
             <span className="mk-stx"><b>{cap(g)}</b><small>have {num(Math.round(h.stock * 10) / 10)} · use {num(Math.round(h.use * 10) / 10)} a week</small></span>
             <WeekBadge h={h} />
             {sold
-              ? <span className="mk-sbtns"><button type="button" className="btn small" data-testid="mk-short-1" onClick={() => set(g, (order[g] ?? 0) + wk)}>+1 wk: {wk} · 🪙{stallCost(s, g, wk)}</button>
+              ? <span className="mk-sbtns">{cover > 0 // D-1103 point 1065: "the amount purchased at running short in market should buy to COVER SHORTAGE"
+                  ? <button type="button" className="btn small" data-testid="mk-cover" onClick={() => set(g, Math.max(order[g] ?? 0, cover))}>Cover: {cover} · 🪙{stallCost(s, g, cover)}</button>
+                  : <button type="button" className="btn small" data-testid="mk-short-1" onClick={() => set(g, (order[g] ?? 0) + wk)}>+1 wk: {wk} · 🪙{stallCost(s, g, wk)}</button>}
                   <button type="button" className="btn small" onClick={() => set(g, (order[g] ?? 0) + wk * 4)}>+4 wk: {wk * 4} · 🪙{stallCost(s, g, wk * 4)}</button></span>
               : <small className="mk-snot">🔒 {!built ? 'build the Market' : closed ? 'the Market is closed this week' : f?.label ? `not sold yet: ${f.label}` : 'the stall never sells it'}</small>}
           </div>
@@ -242,7 +247,7 @@ export function Market({ s, cs, send, act }: ScreenProps) {
   const b = s.base.buildings.Market;
   const open = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'building' && c.cmd.id === 'Market');
   // D-1103 point 1049: a week's use is what the week would take with enough in stock (weekNeed), not what the short stock let it take
-  const held = useMemo(() => { const e = previewWeek(s), need = weekNeed(s, e); return new Map(stockView(s, e).goods.map(g => [g.good, { stock: g.stock, use: need[g.good] ?? Math.max(0, -g.net), weeks: g.weeks, low: g.low || (e.notEnough ?? []).includes(g.good) }] as const)); }, [s]);
+  const held = useMemo(() => { const e = previewWeek(s), need = weekNeed(s, e); return new Map(stockView(s, e).goods.map(g => [g.good, { stock: g.stock, use: need[g.good] ?? Math.max(0, -g.net), weeks: g.weeks, low: g.low || (e.notEnough ?? []).includes(g.good), ne: (e.notEnough ?? []).includes(g.good) }] as const)); }, [s]);
   const short = [...held].filter(([, h]) => h.low && h.use > 0).sort((a, c) => (a[1].stock - c[1].stock) || ((a[1].weeks ?? 0) - (c[1].weeks ?? 0))).map(([g]) => g);
   const fams = stallFamilies(s), firstShort = fams.find(f => f.open && short.some(g => f.goods.includes(g)))?.family;
   const [fam, setFam] = useState<string>(firstShort ?? fams.find(f => f.open)?.family ?? fams[0]?.family ?? '');

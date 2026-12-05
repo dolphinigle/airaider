@@ -175,7 +175,8 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     if (isHalt(s)) out.push(`Winter: food costs x${P.calendar.winterFoodMult} this week (no food is gathered).`);
     // D-1103 point 978 (the GUI's Running short): the goods this week uses that run out within P.food.lowWeeks, first, with a week's use
     const short = stockView(s).goods.filter(g => g.low && g.net < -1e-9);
-    if (short.length) out.push(`RUNNING SHORT (out within ${P.food.lowWeeks} weeks): ${short.map(g => { const wk = Math.max(1, Math.ceil(-g.net)), f = stallFamilies(s).find(x => x.goods.includes(g.good)); return `${g.good} have ${Math.round(g.stock * 10) / 10}, use ${Math.round(-g.net * 10) / 10}/wk, ${g.stock <= 1e-9 ? 'OUT' : `${g.weeks} wk left`}${b && f?.open && !marketClosed(s) ? ` (buy ${g.good} ${wk} = a week, ${Math.round(wk * stallUnit(s, g.good))}g)` : f?.label ? ` (not sold yet: ${f.label})` : ''}`; }).join(' · ')}`);
+    if (short.length) out.push(`RUNNING SHORT (out within ${P.food.lowWeeks} weeks): ${short.map(g => { const wk = Math.max(1, Math.ceil(-g.net)), f = stallFamilies(s).find(x => x.goods.includes(g.good)); const cover = Math.max(0, Math.ceil(g.used - g.stock - 1e-9)), n = cover || wk; // D-1103 point 1065: OUT / SHORTAGE apart; buy to cover the shortage
+      return `${g.good} have ${Math.round(g.stock * 10) / 10}, use ${Math.round(-g.net * 10) / 10}/wk, ${g.stock <= 1e-9 ? 'OUT' : g.notEnough ? 'SHORTAGE' : `${g.weeks} wk left`}${b && f?.open && !marketClosed(s) ? ` (buy ${g.good} ${n} = ${cover ? 'covers this week' : 'a week'}, ${Math.round(n * stallUnit(s, g.good))}g)` : f?.label ? ` (not sold yet: ${f.label})` : ''}`; }).join(' · ')}`);
     if (b) {
       const open = stallGoods(s);
       for (const f of stallFamilies(s)) {
