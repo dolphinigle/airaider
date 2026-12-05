@@ -337,4 +337,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0456](E-0456-audibility-of-the-quest-battle-music-in-the-live-mix/) | Audibility of the quest battle music in the live mix | lab | done | Combat One gained 6.9 dB at default settings. All 50 battle entrances passed after mastering and 25 new entry points. | 2026-12-05 |
 | [E-0457](E-0457-audition-melodic-jrpg-battle-themes-for-quest-fights/) | Audition melodic JRPG battle themes for quest fights | lab | done | The designer approved all three openings for regular fights. | 2026-12-05 |
 | [E-0458](E-0458-fit-tier-2-stock-and-weekly-shortages-in-the-hold-resource-r/) | Fit Tier 2 stock and weekly shortages in the hold resource rail | playtest | done | All six named shortages and all 22 distinct rows fit at 1280 × 720. | 2026-12-05 |
+| [E-0459](E-0459-curate-melodic-hold-and-exploration-music-against-the-sparse/) | Curate melodic hold and exploration music against the sparse cues | playtest | done | Replaced 37 base recordings and 20 exploration themes. The named alternatives play at the existing game levels. | 2026-12-05 |
 <!-- index:end -->
