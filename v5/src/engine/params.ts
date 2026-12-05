@@ -1307,7 +1307,7 @@ innRows: [
     whetstone: 0.15,         //   +15% damage all quest (was 10%, 25% before)
     jack: 0.15,              //   +15% max HP all quest (was 10%, 25% before)
     map: 0.5,                // D-1103 point 1071 (the designer: "map effect should be +50% instead of +15% chance. it doesnt work like the others"): its carrier's check chance × (1 + this), at most the clamp's top; was +15% on the level (point 321), +30% on the odds before (D-0982)
-    draughtBelow: 0.5, draughtHeal: 0.15, // R93: once a quest, below 50% HP, heals 15% of max HP (was 10%, point 321)
+    draughtBelow: 0.5, draughtHeal: 0.3, // R93: once a quest, below 50% HP, heals this share of max HP; D-1103 point 1074 (the designer: "healing draught should heal 30% instead"): 30% (was 15%, point 321; 10% before)
     saltsHp: 0.15,           // R93: once a quest, at 0 HP it stands up at 15% HP and takes no injury (was 10%, point 321)
     // R99 (Enemy Mods sections 3-5): the counters, squad-wide, all quest, carrier down or not, only on a quest with their mod.
     //   t3Gain: a T3 counter disables its mod and the squad deals this much more to the foes with it (point 122: "t3 20%")
