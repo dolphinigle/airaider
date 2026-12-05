@@ -127,6 +127,11 @@ func run() -> void:
     check(director._active == winter, "Reward or hold restarted the seasonal track")
     director.enter_victory("quest-two", "spring")
     check(director._active.stream != first_arrangement, "Consecutive wins repeated a variation")
+    var early_fanfare = director._active
+    director.enter_hold("spring")
+    check(director._voices.get(director._last_hold.spring) == director._active, "Leaving rewards did not start spring music")
+    await get_tree().create_timer(1.4).timeout
+    check(not is_instance_valid(early_fanfare), "Leaving rewards kept the fanfare playing")
     director.leave_music()
     await get_tree().create_timer(1.4).timeout
     check(director.get_child_count() == 1, "Exit retained audio players")

@@ -9,6 +9,7 @@ const TRANSITION := 1.1
 
 class Voice extends AudioStreamPlayer:
     var fade: Tween
+    var victory := false
 
     func fade_to(level: float) -> void:
         if fade:
@@ -57,7 +58,7 @@ func enter_hold(season: String) -> void:
     if season not in SEASONS:
         push_error("Unknown music season: " + season)
         return
-    if not _season.is_empty():
+    if not _season.is_empty() and not (_active and _active.victory):
         _season = season
         return
     leave_music()
@@ -148,6 +149,7 @@ func _play(track: Dictionary, looped: bool, victory := false) -> void:
             push_error("Missing packaged music: " + path)
             return
         voice = Voice.new()
+        voice.victory = victory
         stream.loop = looped
         voice.stream = stream
         voice.bus = MUSIC_BUS
@@ -155,7 +157,7 @@ func _play(track: Dictionary, looped: bool, victory := false) -> void:
         add_child(voice)
         _voices[track.id] = voice
         if not looped:
-            voice.finished.connect(_music_finished.bind(voice, track.id, victory))
+            voice.finished.connect(_music_finished.bind(voice, track.id))
         voice.play(float(track.get("entry_seconds", 0.0)))
     else:
         voice.stream_paused = false
@@ -168,12 +170,12 @@ func _play(track: Dictionary, looped: bool, victory := false) -> void:
         voice.volume_linear = 1.0
 
 
-func _music_finished(voice: Voice, id: String, victory: bool) -> void:
+func _music_finished(voice: Voice, id: String) -> void:
     if voice == _active:
         _voices.erase(id)
         _active = null
         voice.queue_free()
-        if victory:
+        if voice.victory:
             _play_hold()
         else:
             _gap.start(randf_range(12.0, 28.0))

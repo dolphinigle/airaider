@@ -120,11 +120,17 @@ try {
     assert(await cursor(rewardMusic) >= beforeReward, 'Reward screen restarted the fanfare');
   }
   assert.equal(await page.evaluate(ids => window.music.filter(m => ids.some(id => m.currentSrc.includes(id))).length, fanfares), 1);
-  await page.evaluate(i => { const audio = window.music[i]; audio.currentTime = audio.duration - 0.4; }, rewardMusic);
-  const baseMusic = await playing(spring);
-  assert(await page.locator('.rw-banner.win').isVisible(), 'Seasonal music must return while reading rewards');
-  await page.locator('.rw button:has-text("Continue")').click();
-  assert.equal(await playing(spring), baseMusic, 'Continue restarted the seasonal track');
+  if (process.argv.includes('--skip-boss')) {
+    await page.locator('.rw button:has-text("Continue")').click();
+    await parked(rewardMusic);
+    await playing(spring);
+  } else {
+    await page.evaluate(i => { const audio = window.music[i]; audio.currentTime = audio.duration - 0.4; }, rewardMusic);
+    const baseMusic = await playing(spring);
+    assert(await page.locator('.rw-banner.win').isVisible(), 'Seasonal music must return while reading rewards');
+    await page.locator('.rw button:has-text("Continue")').click();
+    assert.equal(await playing(spring), baseMusic, 'Continue restarted the seasonal track');
+  }
   await parked(battle);
   await parked(explore);
   await page.locator('[data-testid="settings-btn"] button').click();

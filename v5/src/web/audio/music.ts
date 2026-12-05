@@ -165,7 +165,7 @@ function sync() {
 }
 
 export function setGameMusic(homeSeason: string | null, questPlace: string | null, opensInCombat = false) {
-  if (place !== questPlace || (!!season !== !!homeSeason)) {
+  if (victoryCue || place !== questPlace || (!!season !== !!homeSeason)) {
     clearScene();
     combat = !!questPlace && opensInCombat;
   }
