@@ -56,6 +56,7 @@ export interface WeekPreview {
   unmet: Record<string, string[]>; // D-0546: each basic need this week leaves unmet, and the mercs (names) it leaves unmet
   grace: string | null;    // D-1103 point 612: the week's grace line as projected ("Prestige short: grace 2 of 3 weeks left ..."); null: not short
   shortages?: string[];    // D-1143: the goods the week's baskets run out of, each unit getting part of its share (the week's work counted first)
+  notEnough?: string[];    // D-1103 point 1018: every good this week has not enough of: the needs' and toggles' shortages and the inputs a recipe tile skipped for
 }
 
 /** D-1103 point 770 (the designer: "the "end week?" notice for short should take into acc if its generated no?"): the needs' goods
@@ -79,7 +80,7 @@ export function unmetText(unmet: Record<string, string[]>): string | null {
 
 /** The projected copy previewWeek reads (and week/views.ts, which adds setMorale on it): `away` the squad when the plan is full;
  *  `ranEff` each building's efficiency as this week's work runs (after liftDims, before the recount resets it). */
-export interface HomeProjection { projected: GameState; away: string[]; fed: FedShares; wages: number; treatment: number; treatShort: string[]; ranEff: Record<string, number>; decay: { goods: Record<string, number>; gold: number }; shortages: string[] }
+export interface HomeProjection { projected: GameState; away: string[]; fed: FedShares; wages: number; treatment: number; treatShort: string[]; ranEff: Record<string, number>; decay: { goods: Record<string, number>; gold: number }; shortages: string[]; notEnough: string[] }
 /** D-0350: resolve deterministic home work/upkeep on a copy (homeComing, liftDims, home work, the Prestige recount, consumption,
  *  wages); quest rewards and casualties remain unknown. The state passed in is never changed and no s.rng draw reaches it. */
 export function projectHome(s: GameState): HomeProjection {
@@ -103,14 +104,18 @@ export function projectHome(s: GameState): HomeProjection {
   const decay = decayWeek(projected); // D-0790: as the week resolves (step 7e); quest pay unknown, so the gold's is on the gold before the quest
   const treatShort = ev.flatMap(e => (e.t === 'injury' && e.short != null ? [e.text] : []));
   const shortages = ev.flatMap(e => (e.t === 'shortage' ? [e.good] : [])); // D-1143: the goods this week's needs actually run out of (after the week's work)
-  return { projected, away, fed, wages, treatment, treatShort, ranEff, decay, shortages };
+  // D-1103 point 1018 (the designer: "the goods indicator on the left should indicate the ones that are NOT ENOUGH this week"): the
+  // shortages (a toggle's joined by '/'), every input a recipe tile skipped for (base.starved) and every good the week uses up (a recipe that ran part-way)
+  const usedUp = Object.entries(projected.base.flows).flatMap(([g, f]) => (f.used > 1e-9 && (projected.stock[g] ?? 0) <= 1e-6 ? [g] : []));
+  const notEnough = [...new Set([...shortages.flatMap(g => g.split('/')), ...Object.values(projected.base.starved ?? {}).flatMap(by => Object.values(by).flat()), ...usedUp])];
+  return { projected, away, fed, wages, treatment, treatShort, ranEff, decay, shortages, notEnough };
 }
 
 /** D-0350: resolve deterministic home work/upkeep on a copy; quest rewards and casualties remain unknown. */
 export function previewWeek(s: GameState): WeekPreview {
-  const { projected, fed, wages, treatment, treatShort, decay, shortages } = projectHome(s);
+  const { projected, fed, wages, treatment, treatShort, decay, shortages, notEnough } = projectHome(s);
   return {
-    fed, wages, treatment, treatShort, shortages, grace: graceLine(projected), unmet: unmetByNeed(projected), gold: { before: s.gold, after: projected.gold, change: projected.gold - s.gold },
+    fed, wages, treatment, treatShort, shortages, notEnough, grace: graceLine(projected), unmet: unmetByNeed(projected), gold: { before: s.gold, after: projected.gold, change: projected.gold - s.gold },
     prestige: { before: s.base.prestige.held, held: projected.base.prestige.held, change: projected.base.prestige.held - s.base.prestige.held, inUse: prestigeInUse(projected), sources: projected.base.prestige.sources, details: projected.base.prestige.sourceDetails ?? {}, dims: projected.base.prestige.entries.filter(e => !e.disabled && e.eff < 1 - 1e-9).map(e => ({ label: e.label, eff: e.eff })) },
     // D-0790: a good's net carries its decay (`decayed`); a good that only decays is listed too
     goods: [...new Set([...Object.keys(projected.base.flows).filter(g => projected.base.flows[g]!.made > 1e-9 || projected.base.flows[g]!.used > 1e-9), ...Object.keys(decay.goods)])].sort((a, b) => a.localeCompare(b)).map(good => {
@@ -535,7 +540,7 @@ export function needNotes(s: GameState, need: string, unmet: string[] = []): str
   return out;
 }
 
-export interface RationView { need: string; goods: string[]; stock: number; change: number; weeks: number | null; low: boolean; out: boolean; note: string | null }
+export interface RationView { need: string; goods: string[]; stock: number; change: number; weeks: number | null; low: boolean; notEnough: boolean; out: boolean; note: string | null }
 /**
  * D-0451, D-0452: the five basic rations (D-1103 point 759: and Entertainment and Quarters), the text UI's and the GUI's resource view: each basic need's consumed tab goods
  * (base's rationItems: its ration good before the building, the served goods after), their stock now, the expected change this
@@ -546,6 +551,7 @@ export interface RationView { need: string; goods: string[]; stock: number; chan
  */
 export function rationView(s: GameState, expected: WeekPreview | null = previewWeek(s)): RationView[] {
   const net = new Map((expected?.goods ?? []).map(g => [g.good, g.net])); // null: the stock alone (outside planning)
+  const ne = new Set(expected?.notEnough ?? []); // D-1103 point 1018: a ration not enough this week (any of its goods)
   // D-1103 point 759 (the designer: "some needs good are not shown at the top left goods banner? for xample Hides and Smokeleaf?"): every
   // need has its row, Entertainment and Quarters too: its served goods once its building stands, else its tier-1 goods
   // (shown once its building stands or it is in stock or moving; red only once served, as point 758's unmet needs)
@@ -556,7 +562,7 @@ export function rationView(s: GameState, expected: WeekPreview | null = previewW
     const stock = goods.reduce((a, g) => a + (s.stock[g] ?? 0), 0), change = goods.reduce((a, g) => a + (net.get(g) ?? 0), 0);
     if (!basic && !served && stock <= 1e-9 && Math.abs(change) <= 1e-9) return [];
     const weeks = lastsWeeks(stock, change), out = served && stock <= 1e-9;
-    return [{ need, goods, stock, change, weeks, low: served && isLow(stock, weeks), out, note: null }];
+    return [{ need, goods, stock, change, weeks, low: served && isLow(stock, weeks), notEnough: goods.some(g => ne.has(g)), out, note: null }];
   });
 }
 /** Whole weeks a stock lasts at a falling weekly change (null: not falling). */
@@ -564,7 +570,7 @@ const lastsWeeks = (stock: number, change: number): number | null => (change < -
 /** D-0451, D-0452: out, or emptied within P.food.lowWeeks at this week's change (the GUI's red, the text UI's LOW). */
 const isLow = (stock: number, weeks: number | null): boolean => stock <= 1e-9 || (weeks != null && weeks <= P.food.lowWeeks);
 
-export interface GoodLine { good: string; tier: number; stock: number; made: number; used: number; net: number; after: number; weeks: number | null; low: boolean; madeAt: string; usedAt: string }
+export interface GoodLine { good: string; tier: number; stock: number; made: number; used: number; net: number; after: number; weeks: number | null; low: boolean; notEnough: boolean; madeAt: string; usedAt: string }
 export interface StockGroupView { name: string; total: number; change: number; weeks: number | null; low: boolean; goods: GoodLine[] }
 /**
  * D-0348, D-0451, D-0452: the stock as both UIs show it: every good in stock or in this week's forecast (previewWeek: made, used, net,
@@ -573,12 +579,12 @@ export interface StockGroupView { name: string; total: number; change: number; w
  * the text UI's header read it; `rationView` is its five-ration part.
  */
 export function stockView(s: GameState, expected: WeekPreview | null = previewWeek(s)): { goods: GoodLine[]; groups: StockGroupView[] } {
-  const f = new Map((expected?.goods ?? []).map(g => [g.good, g]));
-  const goods = [...new Set([...Object.keys(s.stock), ...f.keys()])].filter(g => !isFavourKey(g) && ((s.stock[g] ?? 0) > 0.05 || f.has(g))) // D-1122: favour shows on Factions
+  const f = new Map((expected?.goods ?? []).map(g => [g.good, g])), ne = new Set(expected?.notEnough ?? []); // D-1103 point 1018
+  const goods = [...new Set([...Object.keys(s.stock), ...f.keys(), ...ne])].filter(g => !isFavourKey(g) && ((s.stock[g] ?? 0) > 0.05 || f.has(g) || ne.has(g))) // D-1122: favour shows on Factions
     .sort((a, b) => (GOODS[a]?.tier ?? 9) - (GOODS[b]?.tier ?? 9) || a.localeCompare(b))
     .map((good): GoodLine => {
       const x = f.get(good), stock = s.stock[good] ?? 0, net = x?.net ?? 0, weeks = lastsWeeks(stock, net);
-      return { good, tier: GOODS[good]?.tier ?? 0, stock, made: x?.made ?? 0, used: x?.used ?? 0, net, after: x?.after ?? stock, weeks, low: (x?.used ?? 0) > 0 && isLow(stock, weeks), madeAt: madeAt(good), usedAt: usedAt(s, good) };
+      return { good, tier: GOODS[good]?.tier ?? 0, stock, made: x?.made ?? 0, used: x?.used ?? 0, net, after: x?.after ?? stock, weeks, low: (x?.used ?? 0) > 0 && isLow(stock, weeks), notEnough: ne.has(good), madeAt: madeAt(good), usedAt: usedAt(s, good) };
     });
   const groups = stockSummary(s).map((g): StockGroupView => {
     const change = g.goods.reduce((a, x) => a + (f.get(x.name)?.net ?? 0), 0), weeks = lastsWeeks(g.total, change);
@@ -587,7 +593,7 @@ export function stockView(s: GameState, expected: WeekPreview | null = previewWe
   return { goods, groups };
 }
 
-export interface GoodsGroupView { name: string; total: number; change: number; weeks: number | null; low: boolean; goods: GoodLine[]; rations: string[] }
+export interface GoodsGroupView { name: string; total: number; change: number; weeks: number | null; low: boolean; notEnough: boolean; goods: GoodLine[]; rations: string[] }
 /**
  * D-0484 (D-0483): the Goods, the stock beyond the five rations (the GUI's left bar under the Rations, the text UI's Goods header line):
  * stockView's groups less the goods a ration row holds (rationView's, shown once, there), a good no group holds under Other. Each
@@ -604,7 +610,7 @@ export function goodsView(s: GameState, expected: WeekPreview | null = previewWe
     const rows = xs.filter(x => !inRations.has(x.good)), ws = rows.flatMap(x => (x.weeks == null ? [] : [x.weeks]));
     return rows.length ? [{
       name, total: rows.reduce((a, x) => a + x.stock, 0), change: rows.reduce((a, x) => a + x.net, 0), weeks: ws.length ? Math.min(...ws) : null,
-      low: rows.some(x => x.low), goods: rows, rations: xs.filter(x => inRations.has(x.good)).map(x => x.good),
+      low: rows.some(x => x.low), notEnough: rows.some(x => x.notEnough), goods: rows, rations: xs.filter(x => inRations.has(x.good)).map(x => x.good),
     }] : [];
   });
 }

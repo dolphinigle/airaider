@@ -310,30 +310,30 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
   const line = new Map(view.goods.map(x => [x.good, x]));
   // A drawn good as a row under its ration: icon, stock, this week's change, the weeks left only when low; its name is in the tip (D-0560).
   const goodRow = (good: string) => {
-    const x = line.get(good), stock = x?.stock ?? s.stock[good] ?? 0, low = !!x?.low || stock <= 1e-9;
+    const x = line.get(good), stock = x?.stock ?? s.stock[good] ?? 0, low = !!x?.low || stock <= 1e-9, ne = !!x?.notEnough;
     return (
-      <Row key={good} press={toStock ? () => toStock(good) : null} className={`rp-row rp-sub-row${low ? ' low' : ''}`} testid={`rgood-${good}`}
-        lines={[cap(good), `${r1(stock)} in stock`, ...(x ? weekLine(plan, x.net, x.weeks) : []), x && `from ${x.madeAt}`, toStock && 'Press for the Stock']}>
+      <Row key={good} press={toStock ? () => toStock(good) : null} className={`rp-row rp-sub-row${low ? ' low' : ''}${ne ? ' ne' : ''}`} testid={`rgood-${good}`}
+        lines={[cap(good), ne && 'not enough this week', `${r1(stock)} in stock`, ...(x ? weekLine(plan, x.net, x.weeks) : []), x && `from ${x.madeAt}`, toStock && 'Press for the Stock']}>
         <span className="rp-ic" aria-hidden="true"><GoodIcon good={good} /></span><b className="rp-n">{r1(stock)}</b>{plan && x && <Change c={x.net} />}{x && <Weeks w={x.weeks} low={x.low} />}
       </Row>
     );
   };
   const rationRows = rations.map(r => {
     const g = r.goods[0], name = label(r.need, r.goods), one = r.goods.length === 1; // a ration of several goods shows its need's glyph
-    const lines = [name, `${r1(r.stock)} in stock`, ...weekLine(plan, r.change, r.weeks), r.goods.length > 1 && r.goods.map(cap).join(', '),
+    const lines = [name, r.notEnough && 'not enough this week', `${r1(r.stock)} in stock`, ...weekLine(plan, r.change, r.weeks), r.goods.length > 1 && r.goods.map(cap).join(', '),
       'each merc draws a ration a week', r.need === 'Medicine' && (r.out ? 'every Medicine good is out: the wounded stay wounded' : 'heals the wounded'), r.note, toStock && g && 'Press for the Stock'];
     const row = (
-      <Row press={toStock && g ? () => toStock(g) : null} className={`rp-row rp-ration${r.low ? ' low' : ''}`} testid={`ration-${r.need}`} lines={lines}>
+      <Row press={toStock && g ? () => toStock(g) : null} className={`rp-row rp-ration${r.low ? ' low' : ''}${r.notEnough ? ' ne' : ''}`} testid={`ration-${r.need}`} lines={lines}>
         <span className="rp-ic" aria-hidden="true">{one ? <GoodIcon good={g!} /> : NEED_GLYPH[r.need] ?? goodIcon('')}</span><b className="rp-n">{r1(r.stock)}</b>
         {plan && <Change c={r.change} />}<Weeks w={r.weeks} low={r.low} />{r.out && <span className="rp-out">OUT</span>}
       </Row>
     );
     if (narrow || !r.goods.length) return <Fragment key={r.need}>{row}</Fragment>; // the strip is one line; its goods are in the 📦 drawer
-    const key = `ration-${r.need}`, pick = picked[key], isOpen = pick && pick.short === r.low ? pick.open : r.low; // opens by itself while short (as the Goods groups do)
+    const key = `ration-${r.need}`, pick = picked[key], alarm = r.low || r.notEnough, isOpen = pick && pick.short === alarm ? pick.open : alarm; // opens by itself while short (as the Goods groups do)
     return (
       <div key={r.need} className={`rp-rgroup${isOpen ? ' open' : ''}`} data-testid={`rgroup-${r.need}`}>
         {row}
-        <button type="button" className="rp-rtoggle" aria-expanded={isOpen} data-testid={`rtoggle-${r.need}`} onClick={() => setGroup(key, !isOpen, r.low)}
+        <button type="button" className="rp-rtoggle" aria-expanded={isOpen} data-testid={`rtoggle-${r.need}`} onClick={() => setGroup(key, !isOpen, alarm)}
           {...tip([`${name}: ${r.goods.map(cap).join(', ')}`, isOpen ? 'Press to close' : 'Press to see each good'])}>
           <span aria-hidden="true">{isOpen ? '▾' : '▸'}</span>
         </button>
@@ -342,8 +342,8 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
     );
   });
   const goodChip = (x: GoodLine) => (
-    <Row key={x.good} press={toStock ? () => toStock(x.good) : null} className={`rp-good k-chip sm t-plain${x.low ? ' low short' : ''}`} testid={`good-${x.good}`}
-      lines={[cap(x.good), `${r1(x.stock)} in stock`, ...weekLine(plan, x.net, x.weeks), `from ${x.madeAt}`, x.low && (x.stock <= 1e-9 ? 'out' : 'running out'), toStock && 'Press for the Stock']}>
+    <Row key={x.good} press={toStock ? () => toStock(x.good) : null} className={`rp-good k-chip sm t-plain${x.low ? ' low' : ''}${x.notEnough ? ' short' : ''}`} testid={`good-${x.good}`}
+      lines={[cap(x.good), x.notEnough && 'not enough this week', `${r1(x.stock)} in stock`, ...weekLine(plan, x.net, x.weeks), `from ${x.madeAt}`, x.low && (x.stock <= 1e-9 ? 'out' : 'running out'), toStock && 'Press for the Stock']}>
       <span className="k-ic" aria-hidden="true"><GoodIcon good={x.good} /></span><span className="k-n">{r1(x.stock)}</span>{plan && <Change c={x.net} />}<Weeks w={x.weeks} low={x.low} />
     </Row>
   );
@@ -352,11 +352,11 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
       <div className="rp-sub"><span aria-hidden="true">📦</span> Goods</div>
       {groups.length === 0 && <div className="rp-note">📦 Nothing beyond the rations yet</div>}
       {groups.map(g => {
-        const pick = picked[g.name], isOpen = pick && pick.short === g.low ? pick.open : g.low;
+        const pick = picked[g.name], alarm = g.low || g.notEnough, isOpen = pick && pick.short === alarm ? pick.open : alarm;
         return (
           <div key={g.name} className={`rp-group${isOpen ? ' open' : ''}`} data-testid={`group-${g.name}`}>
-            <button type="button" className={`rp-row rp-ghead${g.low ? ' low' : ''}`} aria-expanded={isOpen} onClick={() => setGroup(g.name, !isOpen, g.low)}
-              {...tip([g.name, `${g.goods.length} good${g.goods.length === 1 ? '' : 's'}`, g.rations.length > 0 && `${g.rations.map(cap).join(', ')} in the rations`, ...weekLine(plan, g.change, g.weeks)], { named: true })}>
+            <button type="button" className={`rp-row rp-ghead${g.low ? ' low' : ''}${g.notEnough ? ' ne' : ''}`} aria-expanded={isOpen} onClick={() => setGroup(g.name, !isOpen, alarm)}
+              {...tip([g.name, g.notEnough && 'not enough this week', `${g.goods.length} good${g.goods.length === 1 ? '' : 's'}`, g.rations.length > 0 && `${g.rations.map(cap).join(', ')} in the rations`, ...weekLine(plan, g.change, g.weeks)], { named: true })}>
               <span className="rp-name"><span className="rp-arrow" aria-hidden="true">{isOpen ? '▾' : '▸'}</span>{g.name}</span>
               <b className="rp-n">{r1(g.total)}</b>{plan && <Change c={g.change} />}<Weeks w={g.weeks} low={g.low} />
             </button>
@@ -382,7 +382,7 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
       <Drawer open={table} onClose={() => setTable(false)} title="Every good" icon="📋" testid="goods-table">
         <div className="rp-table">
           {view.goods.map(x => (
-            <div key={x.good} className={`rp-trow${x.low ? ' low' : ''}`}>
+            <div key={x.good} className={`rp-trow${x.low ? ' low' : ''}${x.notEnough ? ' ne' : ''}`}>
               <span className="rp-tname"><span aria-hidden="true"><GoodIcon good={x.good} /></span> {cap(x.good)}</span>
               <b className="rp-n">{r1(x.stock)}</b>{plan && <Change c={x.net} />}<Weeks w={x.weeks} low={x.low} />
               <span className="rp-more">{plan ? `made ${r1(x.made)} · used ${r1(x.used)} · after ${r1(x.after)} · ` : ''}{x.madeAt}</span>

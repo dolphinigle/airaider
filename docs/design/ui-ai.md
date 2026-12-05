@@ -199,7 +199,7 @@ None.
 1. Every rule and number lives in the engine; the GUI and the text UI render state and choices only (D-0201, D-0322).
 2. Every GUI action has a text-UI choice that does the same thing through the same engine command (D-0201, D-0320).
 3. The GUI has the 15 screens of D-0320, and the weekly path runs Quest board → Base grid (End week) → Quest run → Reward → Base report → Quest board (D-0320).
-4. The top bar shows Week, Gold, Prestige, Morale and Terror (with thralls) on every screen, and the level cap (the CLI's header; the GUI's `⤒N can level` badge and its tip, proposed in D-0493) (D-0320), plus summed goods categories in GUI and CLI (D-0348; in the GUI the resource panel beside the screen, D-0458).
+4. The top bar shows Week, Gold, Prestige, Morale and Terror (with thralls) on every screen, and the level cap (the CLI's header; the GUI's `⤒N can level` badge and its tip, proposed in D-0493) (D-0320), plus summed goods categories in GUI and CLI (D-0348; in the GUI the resource panel beside the screen, D-0458); a good the week has not enough of, a need's shortage or a recipe input that runs out or is skipped, fills its row red, SHORT in the CLI, while red text alone is running out within `P.food.lowWeeks` weeks, D-1103 point 1018).
 5. The quest run shows the squad on the left, foes or check props entering from the right, the walk pose while travelling and the celebrate pose after a win or passed check (D-0319, D-0320).
 6. The quest run never waits for a click and plays to its end (D-0305, D-0320, D-0730).
 7. The Job board lists each Job's slots with menus sorted by the Job's skill level and shows no stars (D-0320).

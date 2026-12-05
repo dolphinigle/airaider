@@ -41,7 +41,7 @@ export function header(s: GameState): string {
  */
 function rationLine(s: GameState): string {
   const plan = s.phase === 'plan', rs = rationView(s, plan ? undefined : null);
-  return `Rations: ${rs.map(r => `${r.need} ${r1(r.stock)} ${r.goods.join('/')}${plan ? ` (${sign(r.change)} this week${r.weeks != null ? `, ~${r.weeks} wk` : ''})` : ''}${r.out ? ' OUT' : r.low && (plan || r.stock <= 1e-9) ? ' LOW' : ''}${r.note ? ` (${r.note})` : ''}`).join(' · ')}`;
+  return `Rations: ${rs.map(r => `${r.need} ${r1(r.stock)} ${r.goods.join('/')}${plan ? ` (${sign(r.change)} this week${r.weeks != null ? `, ~${r.weeks} wk` : ''})` : ''}${r.out ? ' OUT' : plan && r.notEnough ? ' SHORT' : r.low && (plan || r.stock <= 1e-9) ? ' LOW' : ''}${r.note ? ` (${r.note})` : ''}`).join(' · ')}`;
 }
 const sign = (n: number): string => `${n > 1e-9 ? '+' : n < -1e-9 ? '-' : ''}${r1(Math.abs(n))}`; // the magnitude rounded, as the GUI's
 /**
@@ -50,7 +50,7 @@ const sign = (n: number): string => `${n > 1e-9 ? '+' : n < -1e-9 ? '-' : ''}${r
  */
 function goodsLine(s: GameState): string {
   const plan = s.phase === 'plan', groups = goodsView(s, plan ? undefined : null);
-  return `Goods: ${groups.map(g => `${g.name} ${r1(g.total)}${plan && (Math.abs(g.change) > 0.05 || g.low) ? ` (${sign(g.change)}${g.weeks != null ? `, ~${g.weeks} wk` : ''}${g.low ? ' LOW' : ''})` : ''}`).join(' · ') || 'nothing beyond the rations yet'}`;
+  return `Goods: ${groups.map(g => `${g.name} ${r1(g.total)}${plan && (Math.abs(g.change) > 0.05 || g.low || g.notEnough) ? ` (${sign(g.change)}${g.weeks != null ? `, ~${g.weeks} wk` : ''}${g.notEnough ? ' SHORT' : g.low ? ' LOW' : ''})` : ''}`).join(' · ') || 'nothing beyond the rations yet'}`;
 }
 
 /** What a Job that makes no goods did this week, for the report (E-0039 playtest: "→ nothing" hid service and Prestige). */
