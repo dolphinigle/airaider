@@ -9,7 +9,7 @@ import { P, ARCHETYPES, LORE_MAX, NAME_MAX, SHOWN_MAX, archetypeName, artTable, 
 import { BACKGROUNDS } from '../../engine/data';
 import { artBase, mercImg } from '../look';
 import { ChoiceBtn, Sprite, type Send } from '../ui';
-import { Chip, Gauge, IconBtn, portal, tip, useOverlay } from '../kit';
+import { Chip, Gauge, IconBtn, Modal, portal, tip, useOverlay } from '../kit';
 import { SkillIcon } from '../SkillIcon';
 import { bindRedraw, canRedraw, startRedraw, useArtReady, useRedraw } from '../redraw';
 import { setBaseOf } from '../../unitart/input';
@@ -57,7 +57,8 @@ export function Edit({ m, field, send, what, children, epithet, initial }: { m: 
     send({ id: 'edit', label: `Change ${what}`, cmd: field === 'epithet' ? { t: 'epithet', merc: m.id, milestone: epithet.id, name: v } : { t: 'edit', merc: m.id, field, value: v } });
     setOpen(false);
   };
-  const keys = (e: React.KeyboardEvent): void => { if (e.key === 'Enter') { e.preventDefault(); save(); } else if (e.key === 'Escape') setOpen(false); };
+  const long = LOOK_FIELD.has(field) || field === 'lore' || field === 'bio'; // the long text fields (point 1090)
+  const keys = (e: React.KeyboardEvent): void => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); save(); } else if (e.key === 'Escape') setOpen(false); };
   if (!open) return <span className="mc-ed">{children}<span data-testid={`edit-${field}`}><IconBtn icon="✏️" size="sm" tip={[`Change ${what}`, 'no AI: stored as you type it']} onClick={start} /></span></span>;
   let input: ReactNode;
   if (field === 'archetype') {
@@ -76,13 +77,29 @@ export function Edit({ m, field, send, what, children, epithet, initial }: { m: 
     input = <select className="txt" aria-label={cap(what)} value={v} autoFocus onKeyDown={keys} onChange={e => setV(e.target.value)}>
       {!list.includes(v) && <option value="">Pick one</option>}{list.map(x => <option key={x} value={x}>{x}</option>)}
     </select>;
+  } else if (long) { // D-1103 point 1090 (the designer: "pls fix the textboxes when i edit the look, theyre really small"): a full-width box that grows with the text
+    input = <textarea className="txt mc-edbox" autoFocus aria-label={cap(what)} value={v} onKeyDown={keys} onChange={e => setV(e.target.value)}
+      rows={Math.min(14, Math.max(5, Math.ceil(v.length / 80) + 2))} maxLength={LOOK_FIELD.has(field) ? LOOK_MAX : LORE_MAX}
+      placeholder={field === 'lore' ? 'what the next redraw should show, e.g. a scar over one eye, red hair' : LOOK_FIELD.has(field) ? 'empty: back to the drawn text' : undefined} />;
   } else {
     input = <input className="txt" autoFocus aria-label={cap(what)} value={v} onKeyDown={keys} onChange={e => setV(e.target.value)}
       {...(field === 'height' ? { type: 'number', min: t?.minCm, max: t?.maxCm, step: 1 } : { maxLength: field === 'epithet' ? P.epithets.titleChars : field === 'name' ? NAME_MAX : SHOWN[field] ? SHOWN_MAX : LOOK_FIELD.has(field) ? LOOK_MAX : LORE_MAX })}
-      placeholder={field === 'lore' ? 'what the next redraw should show, e.g. a scar over one eye, red hair' : LOOK_FIELD.has(field) ? 'empty: back to the drawn text' : SHOWN[field] ? traitOf(m, SHOWN[field]!) : undefined} />;
+      placeholder={String(field) === 'lore' ? 'what the next redraw should show, e.g. a scar over one eye, red hair' : LOOK_FIELD.has(field) ? 'empty: back to the drawn text' : SHOWN[field] ? traitOf(m, SHOWN[field]!) : undefined} />;
   }
+  if (long) return ( // point 1090: the long fields edit in a window with room to read and write (the card's column is narrow)
+    <span className="mc-ed">{children}
+      <Modal open onClose={() => setOpen(false)} title={`Change ${what}`} icon="✏️" wide testid={`editing-${field}`}>
+        <div className="mc-edwin">
+          {input}
+          <span className="mc-edacts"><small className="note">Enter saves · Shift+Enter a new line · Esc cancels</small>
+            <button type="button" className="btn small" onClick={() => setOpen(false)}>✕ Cancel</button>
+            <button type="button" className="btn small go" data-testid="edit-save" disabled={!ok} onClick={save}>✓ Save</button></span>
+        </div>
+      </Modal>
+    </span>
+  );
   return (
-    <span className="mc-ed open" data-testid={`editing-${field}`}>
+    <span className={`mc-ed open${long ? ' long' : ''}`} data-testid={`editing-${field}`}>
       {input}{field === 'height' && <small className="note">{t ? `cm (${t.minCm} to ${t.maxCm})` : 'cm'}</small>}
       <IconBtn icon="✓" size="sm" kind="go" tip={['Save']} onClick={ok ? save : undefined} why="Type something first" />
       <IconBtn icon="✕" size="sm" tip={['Cancel']} onClick={() => setOpen(false)} />
