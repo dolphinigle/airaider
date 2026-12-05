@@ -1,0 +1,812 @@
+[
+ {
+  "id": "ref-wolf4",
+  "label": "Old sheet: E-0213 run wolf4, the in-game source",
+  "factors": null,
+  "sample": null,
+  "face": "face-ref-wolf4.png",
+  "strip": "strip-ref-wolf4.png",
+  "headSharp": 8576,
+  "hardEdge": 0.507,
+  "headRatio": 0.223,
+  "cost": 0,
+  "frames": {
+   "idle": {
+    "headSharp": 8632,
+    "hardEdge": 0.524,
+    "figSharp": 5829
+   },
+   "hurt": {
+    "headSharp": 8606,
+    "hardEdge": 0.497,
+    "figSharp": 6257
+   },
+   "attack": {
+    "headSharp": 8489,
+    "hardEdge": 0.5,
+    "figSharp": 4974
+   }
+  },
+  "note": "Anchor. quality HIGH (1510 output tokens), old prompt, magenta template and splash, transparent requested but returned opaque RGB on magenta (2026-11-14)"
+ },
+ {
+  "id": "sharp-K-1",
+  "label": "Template K (t-v76.png as live), live prompt, transparent splash, transparent output #1",
+  "factors": {
+   "P": "live",
+   "T": "K",
+   "S": "tr",
+   "B": "tr"
+  },
+  "sample": 1,
+  "face": "face-sharp-K-1.png",
+  "strip": "strip-sharp-K-1.png",
+  "headSharp": 3339,
+  "hardEdge": 0.357,
+  "headRatio": 0.21,
+  "cost": 0.03723,
+  "frames": {
+   "idle": {
+    "headSharp": 3637,
+    "hardEdge": 0.388,
+    "figSharp": 2718
+   },
+   "hurt": {
+    "headSharp": 2972,
+    "hardEdge": 0.328,
+    "figSharp": 3058
+   },
+   "attack": {
+    "headSharp": 3410,
+    "hardEdge": 0.356,
+    "figSharp": 2123
+   }
+  },
+  "note": "Anchor. Haiku blind mean place of 8 over six rankings: sharp 5.0, lines 5.3, closer to wolf4 5.3"
+ },
+ {
+  "id": "sharp-K-2",
+  "label": "Template K (t-v76.png as live), live prompt, transparent splash, transparent output #2",
+  "factors": {
+   "P": "live",
+   "T": "K",
+   "S": "tr",
+   "B": "tr"
+  },
+  "sample": 2,
+  "face": "face-sharp-K-2.png",
+  "strip": "strip-sharp-K-2.png",
+  "headSharp": 3296,
+  "hardEdge": 0.353,
+  "headRatio": 0.221,
+  "cost": 0.03723,
+  "frames": {
+   "idle": {
+    "headSharp": 3147,
+    "hardEdge": 0.346,
+    "figSharp": 2323
+   },
+   "hurt": {
+    "headSharp": 3869,
+    "hardEdge": 0.386,
+    "figSharp": 2855
+   },
+   "attack": {
+    "headSharp": 2874,
+    "hardEdge": 0.327,
+    "figSharp": 2325
+   }
+  },
+  "note": "Anchor. Haiku blind mean place of 8 over six rankings: sharp 3.0, lines 3.2, closer to wolf4 2.8"
+ },
+ {
+  "id": "mag-m17-A1",
+  "label": "Anchor: southerner woman m17, E-0461 A1: today's live prompt, transparent output",
+  "factors": {
+   "P": "live",
+   "T": "K",
+   "B": "tr"
+  },
+  "sample": 1,
+  "face": "face-mag-m17-A1.png",
+  "strip": "strip-mag-m17-A1.png",
+  "headSharp": 2146,
+  "hardEdge": 0.252,
+  "headRatio": 0.25,
+  "cost": 0,
+  "frames": {
+   "idle": {
+    "headSharp": 2348,
+    "hardEdge": 0.274,
+    "figSharp": 1764
+   },
+   "hurt": {
+    "headSharp": 2127,
+    "hardEdge": 0.258,
+    "figSharp": 2005
+   },
+   "attack": {
+    "headSharp": 1963,
+    "hardEdge": 0.223,
+    "figSharp": 1403
+   }
+  },
+  "edges": "edges-mag-m17-A1.png",
+  "note": "Anchor (last round). Haiku pink edge (final key, tiles: idle head top, idle left, hurt right, attack tip): yes [1, 4] (Tile 4 shows a clear lavender/purple halo along the blade's outer edge, and tile 1 has a faint pinkish tint along the top hair edge.) Haiku identity: woman (high), leak none; woman (high), leak none"
+ },
+ {
+  "id": "mag-m17-A2",
+  "label": "Anchor: southerner woman m17, E-0461 A2: today's live prompt, transparent output",
+  "factors": {
+   "P": "live",
+   "T": "K",
+   "B": "tr"
+  },
+  "sample": 2,
+  "face": "face-mag-m17-A2.png",
+  "strip": "strip-mag-m17-A2.png",
+  "headSharp": 2199,
+  "hardEdge": 0.244,
+  "headRatio": 0.272,
+  "cost": 0,
+  "frames": {
+   "idle": {
+    "headSharp": 2370,
+    "hardEdge": 0.283,
+    "figSharp": 1960
+   },
+   "hurt": {
+    "headSharp": 2376,
+    "hardEdge": 0.242,
+    "figSharp": 2090
+   },
+   "attack": {
+    "headSharp": 1850,
+    "hardEdge": 0.207,
+    "figSharp": 1478
+   }
+  },
+  "edges": "edges-mag-m17-A2.png",
+  "note": "Anchor (last round). Haiku pink edge (final key, tiles: idle head top, idle left, hurt right, attack tip): yes [4] (Tile 4 shows a lavender-purple glow that reaches the grey edge at top right and also spreads across the figure, while tiles 1-3 show only black, cream, skin and dark outline colours.)"
+ },
+ {
+  "id": "mag-WK-1",
+  "label": "Magenta + black outline: wolfkin two-hander, t-v76 layout with magenta cells (control) #1",
+  "factors": {
+   "P": "nobg+magenta-outline",
+   "T": "K",
+   "B": "op",
+   "char": "wolfkin"
+  },
+  "sample": 1,
+  "face": "face-mag-WK-1.png",
+  "strip": "strip-mag-WK-1.png",
+  "headSharp": 5266,
+  "hardEdge": 0.443,
+  "headRatio": 0.21,
+  "cost": 0.0374,
+  "frames": {
+   "idle": {
+    "headSharp": 5822,
+    "hardEdge": 0.472,
+    "figSharp": 4058
+   },
+   "hurt": {
+    "headSharp": 5587,
+    "hardEdge": 0.434,
+    "figSharp": 4940
+   },
+   "attack": {
+    "headSharp": 4389,
+    "hardEdge": 0.422,
+    "figSharp": 3298
+   }
+  },
+  "key": {
+   "rawFringe": 14555,
+   "fringe": 0,
+   "paleFringe": 0,
+   "framesWithFringe": 0,
+   "outline": 0.951,
+   "outlineMin": 0.68,
+   "interior": 324,
+   "interiorShare": 0.00054
+  },
+  "edges": "edges-mag-WK-1.png",
+  "note": "Anchor (last round). Haiku pink edge (final key, tiles: idle head top, idle left, hurt right, attack tip): yes [4] (Tile 4 shows a salmon-pink rim along the outer edge of the yellow starburst where it meets the grey, while tiles 1-3 have only dark outlines.) Haiku identity: wolfkin (high), leak none; wolfkin (high), leak none",
+  "fx": {
+   "windup": [
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The image shows only the character, its clothing, and the sword it holds, with no glow, trail, sparks, or other effects."
+    },
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The only elements are the character, its clothing, and the sword it holds, with no glow, sparks, aura, or motion marks on the plain grey background."
+    }
+   ],
+   "attack": [
+    {
+     "effect": "yes",
+     "what": "glowing burst at the sword tip, white slash arc/swoosh trails behind the blade, pink energy sparks",
+     "note": "The sword tip has a bright flash and the blade is followed by curved motion streaks."
+    },
+    {
+     "effect": "yes",
+     "what": "glowing burst/flare at sword tip, white slash arc and swoosh lines trailing behind the blade, pink sparkle accents near the blade",
+     "note": "The sword tip has a bright flare with curved motion streaks behind the blade, which are drawn effects separate from the character and weapon."
+    }
+   ]
+  },
+  "palette": {
+   "pink": 0.0043,
+   "purple": 0.0001,
+   "blue": 0.0023,
+   "red": 0.196
+  }
+ },
+ {
+  "id": "mag-WK-2",
+  "label": "Magenta + black outline: wolfkin two-hander, t-v76 layout with magenta cells (control) #2",
+  "factors": {
+   "P": "nobg+magenta-outline",
+   "T": "K",
+   "B": "op",
+   "char": "wolfkin"
+  },
+  "sample": 2,
+  "face": "face-mag-WK-2.png",
+  "strip": "strip-mag-WK-2.png",
+  "headSharp": 5364,
+  "hardEdge": 0.456,
+  "headRatio": 0.221,
+  "cost": 0.0374,
+  "frames": {
+   "idle": {
+    "headSharp": 5808,
+    "hardEdge": 0.472,
+    "figSharp": 4075
+   },
+   "hurt": {
+    "headSharp": 5480,
+    "hardEdge": 0.454,
+    "figSharp": 4315
+   },
+   "attack": {
+    "headSharp": 4804,
+    "hardEdge": 0.443,
+    "figSharp": 3632
+   }
+  },
+  "key": {
+   "rawFringe": 14774,
+   "fringe": 0,
+   "paleFringe": 0,
+   "framesWithFringe": 0,
+   "outline": 0.942,
+   "outlineMin": 0.633,
+   "interior": 322,
+   "interiorShare": 0.00053
+  },
+  "edges": "edges-mag-WK-2.png",
+  "note": "Anchor (last round). Haiku pink edge (final key, tiles: idle head top, idle left, hurt right, attack tip): yes [2, 3] (Tiles 2 and 3 have pinkish-red and light pink tones in their interiors that look like natural shading, while the edges show only the dark outline with no magenta fringe.) Haiku identity: wolfkin (high), leak none; wolfkin (high), leak none",
+  "fx": {
+   "windup": [
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The image shows only the character, its clothing, and the sword it holds, with no glow, aura, sparks, motion lines, or other effects."
+    },
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The image shows only the character, its clothing, and the large sword it holds, with no glow, aura, sparks, motion lines, or other effects drawn around them."
+    }
+   ],
+   "attack": [
+    {
+     "effect": "yes",
+     "what": "glowing starburst at the sword tip, motion streaks and slash-arc trail behind the blade, small pink sparkles near the cape",
+     "note": "The sword tip has a bright burst and the blade is drawn with speed lines and a trailing swoosh."
+    },
+    {
+     "effect": "yes",
+     "what": "slash arc or swoosh, motion or speed lines, a glowing burst/flare at the sword tip",
+     "note": "Streaks of red-tinted motion lines trail behind the sword's tip and a bright orange-yellow flash of energy bursts at its point."
+    }
+   ]
+  },
+  "palette": {
+   "pink": 0.0055,
+   "purple": 0.0001,
+   "blue": 0.0037,
+   "red": 0.2244
+  }
+ },
+ {
+  "id": "mag-XP-1",
+  "label": "Magenta + black outline: southerner woman m17, template P (the neutral placeholder) #1",
+  "factors": {
+   "P": "nobg+magenta-outline",
+   "T": "P",
+   "B": "op",
+   "char": "m17"
+  },
+  "sample": 1,
+  "face": "face-mag-XP-1.png",
+  "strip": "strip-mag-XP-1.png",
+  "headSharp": 3702,
+  "hardEdge": 0.312,
+  "headRatio": 0.257,
+  "cost": 0.03956,
+  "frames": {
+   "idle": {
+    "headSharp": 4008,
+    "hardEdge": 0.344,
+    "figSharp": 4001
+   },
+   "hurt": {
+    "headSharp": 3381,
+    "hardEdge": 0.317,
+    "figSharp": 4627
+   },
+   "attack": {
+    "headSharp": 3716,
+    "hardEdge": 0.276,
+    "figSharp": 3734
+   }
+  },
+  "key": {
+   "rawFringe": 11804,
+   "fringe": 0,
+   "paleFringe": 0,
+   "framesWithFringe": 0,
+   "outline": 0.989,
+   "outlineMin": 0.902,
+   "interior": 81,
+   "interiorShare": 0.00022
+  },
+  "edges": "edges-mag-XP-1.png",
+  "note": "Anchor (last round). Haiku pink edge (final key, tiles: idle head top, idle left, hurt right, attack tip): no [] (The edges are dark outlines or grey background with no visible magenta, pink, or purple fringe; tile 4's red flame edge reads as crimson-orange rather than pink.) Haiku identity: woman (high), leak none; woman (high), leak none",
+  "fx": {
+   "windup": [
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The sprite shows only the character, her clothing, and the curved weapon she holds, with no glow, slash arc, speed lines, sparks, or other effects visible against the plain grey background."
+    },
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The only elements are the character, its clothing, and the sickle-like weapon on a plain grey background, with no glow, arc, speed lines, or particles."
+    }
+   ],
+   "attack": [
+    {
+     "effect": "yes",
+     "what": "bright white-red impact burst/flash at the blade tip, thin slash arc or motion streaks around the blade",
+     "note": "The glowing burst at the weapon's tip and the thin streaks near the blade are drawn effects separate from the character and weapon."
+    },
+    {
+     "effect": "yes",
+     "what": "bright flash/burst at the blade tip, orange-white sparks, and thin motion streaks near the weapon",
+     "note": "The weapon's blade has a glowing impact burst with sparks and faint swoosh lines around it."
+    }
+   ]
+  },
+  "palette": {
+   "pink": 0.0056,
+   "purple": 0.0004,
+   "blue": 0.0142,
+   "red": 0.2155
+  }
+ },
+ {
+  "id": "mag-XP-2",
+  "label": "Magenta + black outline: southerner woman m17, template P (the neutral placeholder) #2",
+  "factors": {
+   "P": "nobg+magenta-outline",
+   "T": "P",
+   "B": "op",
+   "char": "m17"
+  },
+  "sample": 2,
+  "face": "face-mag-XP-2.png",
+  "strip": "strip-mag-XP-2.png",
+  "headSharp": 3653,
+  "hardEdge": 0.344,
+  "headRatio": 0.247,
+  "cost": 0.03956,
+  "frames": {
+   "idle": {
+    "headSharp": 3182,
+    "hardEdge": 0.332,
+    "figSharp": 2770
+   },
+   "hurt": {
+    "headSharp": 3724,
+    "hardEdge": 0.341,
+    "figSharp": 3369
+   },
+   "attack": {
+    "headSharp": 4052,
+    "hardEdge": 0.358,
+    "figSharp": 2586
+   }
+  },
+  "key": {
+   "rawFringe": 12288,
+   "fringe": 0,
+   "paleFringe": 0,
+   "framesWithFringe": 0,
+   "outline": 0.982,
+   "outlineMin": 0.845,
+   "interior": 319,
+   "interiorShare": 0.00084
+  },
+  "edges": "edges-mag-XP-2.png",
+  "note": "Anchor (last round). Haiku pink edge (final key, tiles: idle head top, idle left, hurt right, attack tip): yes [4] (Tile 4 has pinkish-red streaks running through the figure's interior, not along its outer edge; tiles 1-3 show only dark outlines and skin or cloth tones.) Haiku identity: woman (high), leak none; woman (high), leak none",
+  "fx": {
+   "windup": [
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The image shows only the character, its clothing, and the axe on a plain grey background, with no glow, slash arc, speed lines, or other effects."
+    },
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The sprite shows only the character, its clothing, and the axe on a plain grey background, with no glow, slash arc, speed lines, or other effects."
+    }
+   ],
+   "attack": [
+    {
+     "effect": "yes",
+     "what": "red-orange glow and slash arc/swoosh at the weapon blade tip",
+     "note": "A fiery red-orange glow and curved slash streak appear around the blade's edge, beyond the weapon itself."
+    },
+    {
+     "effect": "yes",
+     "what": "red-orange glow with slash arc streaks at the weapon blade tip",
+     "note": "The blade has a fiery red-orange glow and curved streaks that read as a slash or swoosh trail."
+    }
+   ]
+  },
+  "palette": {
+   "pink": 0.008,
+   "purple": 0.0006,
+   "blue": 0.0169,
+   "red": 0.1878
+  }
+ },
+ {
+  "id": "nf-WN-1",
+  "label": "Magenta + black outline, no effects drawn: wolfkin two-hander, t-v76 layout with magenta cells #1",
+  "factors": {
+   "P": "nobg+magenta-outline+noeffects",
+   "T": "K",
+   "B": "op",
+   "char": "wolfkin"
+  },
+  "sample": 1,
+  "face": "face-nf-WN-1.png",
+  "strip": "strip-nf-WN-1.png",
+  "headSharp": 5739,
+  "hardEdge": 0.496,
+  "headRatio": 0.23,
+  "cost": 0.03768,
+  "frames": {
+   "idle": {
+    "headSharp": 5787,
+    "hardEdge": 0.506,
+    "figSharp": 4074
+   },
+   "hurt": {
+    "headSharp": 5918,
+    "hardEdge": 0.507,
+    "figSharp": 5308
+   },
+   "attack": {
+    "headSharp": 5512,
+    "hardEdge": 0.475,
+    "figSharp": 3424
+   }
+  },
+  "key": {
+   "rawFringe": 11949,
+   "fringe": 0,
+   "paleFringe": 0,
+   "framesWithFringe": 0,
+   "outline": 0.997,
+   "outlineMin": 0.971,
+   "interior": 109,
+   "interiorShare": 0.00019
+  },
+  "keyCells": {
+   "windup": 1.0,
+   "attack": 1.0
+  },
+  "edges": "edges-nf-WN-1.png",
+  "fx": {
+   "windup": [
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The image shows only the character, its clothing, and the sword on a plain grey background, with no glow, aura, sparks, speed lines, or other effects."
+    },
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The image shows only the character, its clothing, and the sword it holds, with no glow, aura, sparks, speed lines, or other effects drawn around them."
+    }
+   ],
+   "attack": [
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The character, cape, armor, and sword are drawn on the grey background with no glow, slash arc, sparks, speed lines, or other effects visible."
+    },
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The image shows only the character, its clothing, and the sword on a plain grey background, with no glow, slash arc, sparks, or other effects."
+    }
+   ]
+  },
+  "palette": {
+   "pink": 0.0026,
+   "purple": 0.0001,
+   "blue": 0.0038,
+   "red": 0.1739
+  },
+  "note": "Haiku effect drawn (wind-up, attack; 2 reads each): 0 yes of 4. Haiku pink edge (tiles: idle head top, idle left, hurt right, attack tip): read 1 no [] (The edges show only dark outlines and the sprites' own red, cream, and silver colours, with no visible pink, magenta, or purple fringe.); read 2 no [] (The edges show dark outlines against the grey, with no magenta, purple or pink rim, halo, fringe or specks visible on any tile.)"
+ },
+ {
+  "id": "nf-WN-2",
+  "label": "Magenta + black outline, no effects drawn: wolfkin two-hander, t-v76 layout with magenta cells #2",
+  "factors": {
+   "P": "nobg+magenta-outline+noeffects",
+   "T": "K",
+   "B": "op",
+   "char": "wolfkin"
+  },
+  "sample": 2,
+  "face": "face-nf-WN-2.png",
+  "strip": "strip-nf-WN-2.png",
+  "headSharp": 7102,
+  "hardEdge": 0.471,
+  "headRatio": 0.212,
+  "cost": 0.03768,
+  "frames": {
+   "idle": {
+    "headSharp": 7885,
+    "hardEdge": 0.508,
+    "figSharp": 4876
+   },
+   "hurt": {
+    "headSharp": 6710,
+    "hardEdge": 0.442,
+    "figSharp": 6763
+   },
+   "attack": {
+    "headSharp": 6712,
+    "hardEdge": 0.463,
+    "figSharp": 4081
+   }
+  },
+  "key": {
+   "rawFringe": 11401,
+   "fringe": 0,
+   "paleFringe": 0,
+   "framesWithFringe": 0,
+   "outline": 1.0,
+   "outlineMin": 0.999,
+   "interior": 282,
+   "interiorShare": 0.00047
+  },
+  "keyCells": {
+   "windup": 1.0,
+   "attack": 0.999
+  },
+  "edges": "edges-nf-WN-2.png",
+  "fx": {
+   "windup": [
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The image shows only the wolf character, its clothing, boots, and the sword it holds, with no glow, aura, sparks, slash arcs, speed lines, or other effects visible."
+    },
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The image shows only the character, its clothing, and the sword it holds, with no glow, aura, sparks, speed lines, or other effects drawn around them."
+    }
+   ],
+   "attack": [
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The only elements are the character, its clothing, and the sword on a plain grey background, with no glow, trail, sparks, or speed lines."
+    },
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The only visible content is the character, its clothing, and the sword, with no glow, aura, slash arc, speed lines, sparks, or other effects."
+    }
+   ]
+  },
+  "palette": {
+   "pink": 0.0054,
+   "purple": 0.0001,
+   "blue": 0.0082,
+   "red": 0.1865
+  },
+  "note": "Haiku effect drawn (wind-up, attack; 2 reads each): 0 yes of 4. Haiku pink edge (tiles: idle head top, idle left, hurt right, attack tip): read 1 no [] (The edges show dark outlines against the grey, with only cream, grey and red colours on the figures and no magenta, pink or purple fringe or specks.); read 2 no [] (The edges show dark outlines and cream, grey, or red sprite colours, with no magenta, purple, or pink fringe visible.)"
+ },
+ {
+  "id": "nf-XN-1",
+  "label": "Magenta + black outline, no effects drawn: southerner woman m17, t-v76 layout with magenta cells #1",
+  "factors": {
+   "P": "nobg+magenta-outline+noeffects",
+   "T": "K",
+   "B": "op",
+   "char": "m17"
+  },
+  "sample": 1,
+  "face": "face-nf-XN-1.png",
+  "strip": "strip-nf-XN-1.png",
+  "headSharp": 4677,
+  "hardEdge": 0.335,
+  "headRatio": 0.245,
+  "cost": 0.03623,
+  "frames": {
+   "idle": {
+    "headSharp": 5021,
+    "hardEdge": 0.381,
+    "figSharp": 4202
+   },
+   "hurt": {
+    "headSharp": 4557,
+    "hardEdge": 0.325,
+    "figSharp": 4778
+   },
+   "attack": {
+    "headSharp": 4453,
+    "hardEdge": 0.299,
+    "figSharp": 3531
+   }
+  },
+  "key": {
+   "rawFringe": 15646,
+   "fringe": 0,
+   "paleFringe": 0,
+   "framesWithFringe": 0,
+   "outline": 1.0,
+   "outlineMin": 0.999,
+   "interior": 349,
+   "interiorShare": 0.00079
+  },
+  "keyCells": {
+   "windup": 1.0,
+   "attack": 1.0
+  },
+  "edges": "edges-nf-XN-1.png",
+  "fx": {
+   "windup": [
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The only elements are the character, her clothing, and the bladed polearm she holds, with no glow, slash arc, speed lines, or other effects."
+    },
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The image shows only the character, her clothing, and her weapon on a plain grey background, with no glow, slash arc, speed lines, or other effects."
+    }
+   ],
+   "attack": [
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The character, clothing, and sickle-like weapon are the only elements drawn; there are no glows, slash arcs, speed lines, sparks, or other effects."
+    },
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The only elements are the character, its clothing, and the sickle-like weapon it holds, with no glow, slash arc, speed lines, or other effects."
+    }
+   ]
+  },
+  "palette": {
+   "pink": 0.0064,
+   "purple": 0.0007,
+   "blue": 0.0128,
+   "red": 0.206
+  },
+  "note": "Haiku effect drawn (wind-up, attack; 2 reads each): 0 yes of 4. Haiku pink edge (tiles: idle head top, idle left, hurt right, attack tip): read 1 no [] (No magenta, pink, or purple fringe or specks are visible along the outer edges of any tile; the reddish tones in tiles 1 and 2 look like clothing colour rather than background bleed.); read 2 yes [1] (Tile 1 shows a faint reddish-pink band along the upper-left edge of the black hair where it meets the grey; tiles 2\u20134 look clean.)"
+ },
+ {
+  "id": "nf-XN-2",
+  "label": "Magenta + black outline, no effects drawn: southerner woman m17, t-v76 layout with magenta cells #2",
+  "factors": {
+   "P": "nobg+magenta-outline+noeffects",
+   "T": "K",
+   "B": "op",
+   "char": "m17"
+  },
+  "sample": 2,
+  "face": "face-nf-XN-2.png",
+  "strip": "strip-nf-XN-2.png",
+  "headSharp": 3922,
+  "hardEdge": 0.298,
+  "headRatio": 0.235,
+  "cost": 0.03623,
+  "frames": {
+   "idle": {
+    "headSharp": 3926,
+    "hardEdge": 0.327,
+    "figSharp": 3766
+   },
+   "hurt": {
+    "headSharp": 4256,
+    "hardEdge": 0.309,
+    "figSharp": 4908
+   },
+   "attack": {
+    "headSharp": 3584,
+    "hardEdge": 0.258,
+    "figSharp": 3196
+   }
+  },
+  "key": {
+   "rawFringe": 14892,
+   "fringe": 0,
+   "paleFringe": 0,
+   "framesWithFringe": 0,
+   "outline": 1.0,
+   "outlineMin": 1.0,
+   "interior": 368,
+   "interiorShare": 0.0008
+  },
+  "keyCells": {
+   "windup": 1.0,
+   "attack": 1.0
+  },
+  "edges": "edges-nf-XN-2.png",
+  "fx": {
+   "windup": [
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The image shows only the character, its clothing, and the axe on a plain grey background, with no glow, slash arc, speed lines, or other effects."
+    },
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The only elements are the character, its clothing, and the axe on a plain grey background, with no glow, slash arc, speed lines, or other effects."
+    }
+   ],
+   "attack": [
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The only extra marks are tiny blue specks at the top edge, outside the character; there is no slash arc, glow, speed lines, or trail behind the sickle."
+    },
+    {
+     "effect": "no",
+     "what": "none",
+     "note": "The only elements are the character, its clothing, and the sickle-like weapon; there is no arc, speed lines, glow, or other effect."
+    }
+   ]
+  },
+  "palette": {
+   "pink": 0.0101,
+   "purple": 0.0009,
+   "blue": 0.0122,
+   "red": 0.2323
+  },
+  "note": "Haiku effect drawn (wind-up, attack; 2 reads each): 0 yes of 4. Haiku pink edge (tiles: idle head top, idle left, hurt right, attack tip): read 1 yes [3] (Tile 3 shows a faint lavender tint in the light cloth inside the figure, while the outer edges of all four tiles look clean; this is a low-confidence read at this zoom.); read 2 yes [3] (Tile 3 shows a faint lavender tint on the pale cloth along the left and lower edges, while tiles 1, 2 and 4 look clean.)"
+ }
+]

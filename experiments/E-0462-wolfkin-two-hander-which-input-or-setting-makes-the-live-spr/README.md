@@ -394,3 +394,60 @@ The designer (2026-12-05): "ok i think in that case, i made up my mind. lets' ke
 - The reusable placeholder: `art/magenta/placeholder/<frame>.png` (14 keyed frames), `t-P.png` (clear, 1280x1008) and `t-P-mag.png` (the magenta template as sent). The frames and t-P.png were recut with the final key; t-P-mag.png is the first key's, as sent: same px at alpha >= 128.
 - Scripts: `magprompt.py`, `magtpl.py`, `mag.mts`, `key_magenta2.py`, `magmeasure.py`, `magart.py`, `phcheck.py`, `magblind.py`, `magpink.py`, `magmanifest.py`.
 - Outputs: `raw/magenta/<V>-<n>/sheet.png` (+ `sheet-keyed.png`, `prompt.txt`); inputs in `raw/magenta/inputs/`, prompts in `raw/magenta/prompts/`.
+
+## Follow-up: magenta, no effects drawn
+
+The designer (2026-12-05): "(1) try instructing the model to not DRAW any effects (on sprites) (splash still use transparency so its fine) -- effects will be done by particles anyways. go ahead and lets get the prompt decent first. getting there." Last round's one defect was the attack's glow: the model drew it with no black outline, and a faint pink rim survived on it in 4 of 10 sheets.
+
+**Setup** (`nf.mts`, cost in `cost-noeffects.jsonl`): as WK in the magenta follow-up. Every call: images/edits, gpt-image-2.5-sunburst, medium, 1280x1008, `background: 'opaque'`, inputs [`t-K-mag.png` (t-v76 with magenta cells), the merc's transparent splash]. 2 samples each: WN the wolfkin (`s-tr.png`), XN the southerner woman m17 (her own RGBA `splash.png`; last round she ran only on templates M and P).
+- **Prompts** (`nfprompt.py` -> `prompt-noeffects-wolfkin.txt`, `prompt-noeffects-woman.txt`, also `raw/noeffects/prompts/`): the wolfkin from last round's `W-half`; the woman from her live "== sheet" prompt with prompt-nobg's five removals and the half-size first line. Every edit is asserted to hit. The changes, word for word:
+  1. First line: "in the wide cell, how far the attack's burst reaches: replace it with the character in that cell's pose, and leave no stand-in." -> "in the wide cell, how far the attack reaches (its burst shape only marks that reach): replace it with the character in that cell's pose, and leave no stand-in and no burst."
+  2. Pose ideas: wolfkin "laughing, a bright arc ending inside the cell," -> "laughing, the greatsword's tip ending inside the cell,"; woman "at full reach, a brief blade glint, jaw set." -> "at full reach, jaw set."
+  3. The A/B line: "The wind-up and the attack show at most a short burst just leaving the hand or weapon, well inside the cell, like the wide cell's stand-in burst; the game adds the big effects later." -> "The wind-up and the attack are shown by the pose and the weapon alone, well inside the cell."
+  4. A new line before the Background line: "Effects: every cell shows only the character and what it holds. Draw no spell, magic, glow, aura, burst, slash trail, motion line, impact flash, sparks, smoke, projectile trail or any other effect anywhere; attacks are shown by the pose and the weapon alone, and the game adds every effect later."
+  5. The Background line, still last: "every figure, with everything it holds and every effect, is enclosed by ..." loses "and every effect"; its end "and no magenta, pink or purple appears anywhere on the character, its clothes, items or effects." becomes "; the character, its clothes and items use no magenta (#FF00FF) and no near-magenta hot pink."
+  - A search of both prompts for burst, spell, effect, glow, magic, flash, spark, trail, aura, arc, glint, bright, shine, smoke, light finds only the new Effects line, the first line's "its burst shape only marks that reach ... no burst", "bright blue eyes", "glossy highlight" (shading) and the wolfkin hurt cell's "any garment over his chest bursts and rips open" (clothes, kept). Neither live prompt had "spell forming" or "small effects" wording.
+  - The template's wide-cell stand-in still shows a burst shape (t-v76 unchanged).
+- **Measures** (`nfmeasure.py` -> `raw/noeffects/measures.json`): `key_magenta2.py` unchanged (fringe, pale, outline per cell, interior), measure.py's head sharpness and hard edge on the keyed sheet, head ratio `headread.py` -> `raw/noeffects/headreads.jsonl`. Palette: the share of opaque figure px by hue band (saturation > 0.25, value > 0.2; pink 300-345, purple 255-300, blue 200-255, red 345-15) on the outputs, last round's WK/XP/XM, the woman's transparent A1/A2 and both splashes.
+- **Haiku blind** (`nfblind.py`, `nfpink2.py`; shuffled ids in `raw/noeffects/blind*/`; `blind-key.json`, `blind-verdicts.json`, `blind-tally.json`, `pink2-*`): (a) the wind-up and attack cells whole on grey, two reads each, "is any visual effect drawn besides the character, its clothes and what it holds?", with last round's WK-1, WK-2, XP-1, XP-2 cells (which asked for a burst) as positive controls; (b) the four 4x edge crops per sheet (magblind.py's ASK_PINK), two reads, with WN-1 and XN-1 hard-keyed (no un-mix or despill) as positive controls.
+
+**Results:**
+
+| sheet | head sharp (idle / hurt / attack) | mean | hard edge | head ratio | rawFringe | fringe / pale | outline all / min / wind-up / attack | interior px | cost |
+|---|---|---|---|---|---|---|---|---|---|
+| WN-1 wolfkin | 5787 / 5918 / 5512 | 5739 | 0.496 | 0.23 | 11.9k | 0 / 0 | 0.997 / 0.971 / 1.00 / 1.00 | 109 | $0.0377 |
+| WN-2 wolfkin | 7885 / 6710 / 6712 | 7102 | 0.471 | 0.21 | 11.4k | 0 / 0 | 1.000 / 0.999 / 1.00 / 0.999 | 282 | $0.0377 |
+| XN-1 woman | 5021 / 4557 / 4453 | 4677 | 0.335 | 0.25 | 15.6k | 0 / 0 | 1.000 / 0.999 / 1.00 / 1.00 | 349 | $0.0362 |
+| XN-2 woman | 3926 / 4256 / 3584 | 3922 | 0.298 | 0.24 | 14.9k | 0 / 0 | 1.000 / 1.000 / 1.00 / 1.00 | 368 | $0.0362 |
+| last round WK-1/2 (wolfkin, t-v76) | | 5266 / 5364 | 0.443 / 0.456 | 0.21 / 0.22 | 14.6k / 14.8k | 0 / 0 | 0.95 / 0.63-0.68 / 0.99-1.00 / 0.63-0.68 | 324 / 322 | |
+| last round XP-1/2 (woman, template P) | | 3702 / 3653 | 0.312 / 0.344 | 0.26 / 0.25 | 11.8k / 12.3k | 0 / 0 | 0.98-0.99 / 0.85-0.90 / 0.99-1.00 / 0.85-0.90 | 81 / 319 | |
+| woman E-0461 D1 (t-v76 magenta, old line) | | 4221 | 0.291 | 0.28 | 14.8k | 0 / 0 | 0.98 / 0.83 / 1.00 / 0.83 | 338 | |
+| woman E-0461 A1/A2 (transparent live) | | 2146 / 2199 | 0.252 / 0.244 | 0.25 / 0.27 | | | | | |
+| wolfkin sharp-K-1/2 (transparent live) | | 3339 / 3296 | 0.357 / 0.353 | 0.21 / 0.22 | | | | | |
+
+- **No effects drawn.** Haiku: no effect on any wind-up or attack cell, 16 of 16 reads ("only the character, its clothing, and the sword"). The positive controls: every last-round attack cell called an effect in 8 of 8 reads (glowing burst at the tip, slash arc, sparks; "pink energy sparks" on WK-1); their wind-up cells "no" in 8 of 8.
+- **The black outline now goes all round every cell, the attack included:** wind-up and attack 1.00 (last round's attack 0.63-0.90, where the burst had no ink), every cell 0.97-1.00. The defect was the effect, and with no effect there is nothing un-inked.
+- **Fringe 0 and pale 0** in all four sheets. Haiku on the edge crops: WN-1, WN-2 clean in both reads. XN-1 one "yes" in two (a "faint reddish-pink band along the hair edge", tile 1). XN-2 "yes, tile 3" in both reads ("a faint lavender tint on the pale cloth", "low confidence"). By code those tiles' edge px are the black outline (median 1,0,0; the alpha-blended px are 1-5 grey), with no magenta-hued px; the only rose or mauve px are 6 inside XN-2's tile 3 (239,140,169-style: drawn rose shading on skin) and 2 in XN-1's (178,150,161: greyish mauve). The positive controls were called pink on all 4 tiles in both reads.
+- **Sharpness held or rose.** Wolfkin 5739 / 7102 (mean 6421) against last round's 5266 / 5364, hard edge 0.47-0.50 against 0.44-0.46. The woman 4677 / 3922 (mean 4300) against 3653-3702 on template P and her older t-v76 magenta D1's 4221; hard edge 0.30-0.34 (P 0.31-0.34). Against today's transparent: the wolfkin 1.9x (3300), the woman 2.0x (2173). With two samples and ~15% noise only WN-2 is clearly above last round. Head ratio unchanged (wolfkin 0.21-0.23, woman 0.24-0.25).
+- **Interior magenta** 109-368 px a sheet (0.02-0.08% of figure px), the same order as last round (81-606). It is mostly dark plum (median about 90-140, 15, 75-105): ink-and-magenta blend in tiny enclosed gaps (between strands, fingers, a hand and its tool) that the key's pocket rule (median distance under 60) leaves; one light pocket (218,89,205) in XN-1's work-b cell. No large magenta streak like last round's XM-2 hair.
+- **Palette unchanged.** Pink / purple / blue / red shares: WN 0.3-0.5% / 0.01% / 0.4-0.8% / 17-19% vs WK 0.4-0.6% / 0.01% / 0.2-0.4% / 20-22%; XN 0.6-1.0% / 0.07-0.09% / 1.2-1.3% / 21-23% vs XP 0.6-0.8% / 0.04-0.06% / 1.4-1.7% / 19-22%. Neither merc's look has pink or purple clothes (the splashes: wolfkin pink 1.3% (nose, tongue, inner ears), purple 0.2%; the woman pink 0.2%, purple 0.02%; her indigo waistcoat is too dark to count), so the narrowed ban ("pinks and purples allowed") is not yet tested on a pink or purple outfit.
+
+**Verdict.**
+- **The no-effects lines work:** no effect in any wind-up or attack cell (16 of 16 reads, controls 8 of 8 caught), the outline now closes round every cell (1.00 on the attack, was 0.63-0.90), fringe 0 and pale 0 by code, and the figure edges are pure near-black ink. The one defect of last round is gone with the effect that caused it.
+- Sharpness is at least last round's: wolfkin 5739-7102, woman 3922-4677, about 2x today's transparent.
+- **Still open in the prompt:**
+  - A merc whose outfit is pink or purple, to show the narrowed ban keeps it (and that the key's pale-spill despill, which greys R-and-B-over-G px within 3 px of the edge, does not eat a pink garment's edge; the outline should shield it).
+  - A ranged or magic merc (a staff or bow whose attack the pose ideas describe as a spell or a shot): "Draw no spell ... projectile trail" has been tested only on two melee weapons.
+  - The template's wide-cell stand-in still has a burst shape; it caused no burst here, but a burst-free stand-in would remove the mixed signal.
+  - Interior: the dark plum pockets are a key matter, not a prompt one. With magenta itself now banned on the character, the key could despill every magenta-hued px sheet-wide (not tested).
+  - The AGENTS.md conflicts and the zero-context prompt read (D-1214) from the last follow-up stand.
+- Lesson for docs/findings.md: telling gpt-image-2.5 to draw no effects (a standalone Effects line, the attack "shown by the pose and the weapon alone", effect words cut from the pose ideas and the stand-in's burst called a reach marker) leaves no effect on the attack cells, and the near-black outline then closes round every cell, so the magenta key leaves no pink rim anywhere (E-0462 follow-up).
+
+**Cost:** 4 calls, **$0.1478** (`cost-noeffects.jsonl`): WN $0.0377 each, XN $0.0362 each. Haiku free.
+
+**Files:**
+- `art/noeffects/manifest.json`: 13 records in art/manifest.json's format plus `key`, `keyCells`, `edges`, `fx`, `palette`; anchors wolf4, sharp-K-1/2, the woman's A1/A2, last round's WK-1/2 and XP-1/2, then the four outputs, Haiku verdicts in `note`.
+- `art/noeffects/face-nf-*.png`, `strip-nf-*.png`, `edges-nf-*.png`, `edges-hard-nf-*.png` (positive controls), `fx-*-windup.png`, `fx-*-attack.png` (incl. last round's controls `fx-mag-*`).
+- Prompts: `prompt-noeffects-wolfkin.txt`, `prompt-noeffects-woman.txt`.
+- Scripts: `nfprompt.py`, `nf.mts`, `nfmeasure.py`, `nfart.py`, `nfblind.py`, `nfpink2.py`, `nfmanifest.py`.
+- Outputs: `raw/noeffects/<V>-<n>/sheet.png` (+ `sheet-keyed.png`, `prompt.txt`), cut figures `raw/noeffects/cut/`.
