@@ -54,6 +54,7 @@ export type UiStep =
   | { t: 'cutin'; actor: string; move: string; el: string }          // a big moment's fast cut-in (point 183)
   | { t: 'sound'; name: SoundName; volume?: number }
   | { t: 'fight'; on: boolean }                                      // a fight opens or closes
+  | { t: 'victory' }
   | { t: 'end'; result: string };                                    // the quest is over
 export type QItem = { stage: StageBeat } | { ui: UiStep };
 
@@ -274,6 +275,9 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
   const squadIds = new Set(run.squad), isMerc = (id: string): boolean => squadIds.has(id);
   if (!node) { for (const e of events) if ('text' in e) log(e.text); return { items, words }; }
   U({ t: 'at', node: idx });
+  const finalWin = node.kind === 'fight' && !q.nodes.slice(idx + 1).some(n => n.kind === 'fight') &&
+    events.some(e => e.t === 'fightEnd' && e.outcome === 'win');
+  const lastDown = finalWin ? [...events].reverse().find(e => e.t === 'down' && e.side === 'foe') : undefined;
   // D-1119: a battle item taking effect shows on its carrier: the stage's look, its icon and name popped big, its sound, a log line
   const pack = run.items ?? {}, nameOf = (id: string): string => mercOf(before, id)?.name ?? id;
   const showItem = (actor: string, id: string, look: ItemLook, note: string, line: string, el?: string): void => {
@@ -452,6 +456,7 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
       }
       case 'hurt': S({ t: 'status', actor: e.unit, set: {}, hp: round(e.hp) }); if (shown(e.amount)) U({ t: 'pop', actor: e.unit, text: `−${shown(e.amount)}`, tone: 'bad' }); log(e.text); break;
       case 'down': {
+        if (e === lastDown) U({ t: 'victory' });
         if (!fight.dead.has(e.unit)) {
           fight.dead.add(e.unit);
           S({ t: 'status', actor: e.unit, set: { dot: null, stun: false, weak: false, mark: false }, hp: 0, dead: true });
@@ -463,6 +468,7 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
       case 'clock': { const f = memo.foes.find(id => !fight.dead.has(id)); if (f) U({ t: 'pop', actor: f, text: 'Enraged', tone: 'word' }); log(e.text, 'bad'); break; }
       case 'fightEnd': {
         const won = e.outcome === 'win';
+        if (finalWin && !lastDown) U({ t: 'victory' });
         for (const [k] of until) { const [unit, st] = k.split('|') as [string, string]; if (!fight.dead.has(unit)) S({ t: 'status', actor: unit, set: st === 'dot' ? { dot: null } : { [st]: false } }); }
         until.clear();
         if (memo.buff) { for (const id of run.squad) S({ t: 'status', actor: id, set: { aura: null, weak: false } }); memo.buff = false; }

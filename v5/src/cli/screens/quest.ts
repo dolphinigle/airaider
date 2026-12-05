@@ -135,6 +135,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     if (!run) return ['(no run)'];
     const line = run.quest.nodes.map((n, i) => `${i === run.at ? '▶' : i < run.at ? '✓' : ' '}${n.kind === 'fight' ? (n.boss ? 'BOSS' : 'F') : n.kind === 'treasure' ? 'TREASURE' : `C:${n.skill}${n.prize ? '*' : ''}`}`).join(' ');
     return [
+      ...(run.fightsWon > 0 && !run.quest.nodes.slice(run.at).some(n => n.kind === 'fight') && !run.result ? ['♫ Victory fanfare'] : []),
       tallyLine(run), // D-1002: the rewards gained so far, first and loud, after every step
       `${run.quest.title} · ${run.quest.difficulty} Lv ${run.quest.level} · ${line}`,
       // D-1114: the place, and the room the next node plays in; a Strengthen's or Weaken's damage factor waiting for the next fight
@@ -152,6 +153,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     const goods = Object.entries(run.banked.goods).map(([g, n]) => `${n} ${g}`).join(', ');
     return [
       `${run.quest.title}: ${run.result?.toUpperCase()} · ${run.paid ?? run.banked.gold} gold paid (${run.banked.gold} banked${run.payout && run.payout.omens !== 1 ? ` × ${run.payout.omens} omens` : ''}${run.payout ? ` × ${run.payout.cha.toFixed(2)} CHA and traits` : ''}) · ${goods || 'no goods'} · ${run.banked.tickets.length} Unknowns${(run.banked.items ?? []).map(x => ` · ${itemLabel(x)}`).join('')}`,
+      ...(run.result === 'win' ? ['♫ Victory fanfare'] : []),
       ...(run.favour ?? []).map(l => `Favour: ${l}`), // D-1174: a won faction quest's free favour, as paid
       ...(questRoute(s, run.quest) ? [`Back from ${questRoute(s, run.quest)!.line}`] : atHome(run.quest) ? [HOME_BACK] : []), // D-1146: the walk home, in words (D-1103 point 887: none from a raid at home)
       ...checksLine(s),

@@ -3,12 +3,13 @@ import catalog from '../../../../v6/apps/game/music/library.json';
 import { output } from './player';
 
 interface Recording {
-  id: string; title: string; artist: string; license: string; source: string; entry_seconds?: number; credit_note?: string;
+  id: string; title: string; artist: string; license: string; source: string; entry_seconds?: number; loop_start_seconds?: number; credit_note?: string;
 }
 interface Pair { id: string; terrain: string; exploration: Recording; battle: Recording }
 interface Catalog {
   credits: Record<string, { label: string; url: string }>;
   hold: (Recording & { seasons: string[] })[];
+  victory: Recording[];
   quest: Pair[];
   routes: Record<string, string>;
 }
@@ -26,6 +27,8 @@ let season: string | null = null, place: string | null = null, combat = false;
 let active: Voice | null = null, voices = new Map<string, Voice>();
 let gap: ReturnType<typeof setTimeout> | undefined;
 
+let victoryKey: string | null = null;
+let lastVictory = -1;
 let playing: Recording | null = null;
 const listeners = new Set<() => void>();
 export const currentRecording = () => playing;
@@ -90,6 +93,7 @@ function clearScene() {
   announce(null);
   active = null;
   combat = false;
+  victoryKey = null;
 }
 
 // Local media can still take a moment to buffer. Keep the outgoing cue audible
@@ -111,7 +115,9 @@ function sync() {
   const bus = output('music');
   if (!bus) return;
   let track: Recording | undefined;
-  if (place) {
+  if (victoryKey !== null) {
+    track = library.victory[lastVictory];
+  } else if (place) {
     const id = library.routes[place] ?? library.routes[place.split('/')[0]!];
     track = id ? pairs.get(id)?.[combat ? 'battle' : 'exploration'] : undefined;
   } else if (season && !active) {
@@ -124,8 +130,9 @@ function sync() {
     const media = new Audio();
     const source = bus.ctx.createMediaElementSource(media), gain = bus.ctx.createGain();
     source.connect(gain).connect(bus.out);
-    gain.gain.value = 0;
-    const created: Voice = { track, media, gain, source, at: bus.ctx.currentTime, from: 0, to: 0 };
+    const attack = victoryKey !== null ? 1 : 0;
+    gain.gain.value = attack;
+    const created: Voice = { track, media, gain, source, at: bus.ctx.currentTime, from: attack, to: attack };
     v = created;
     voices.set(track.id, created);
     media.onplaying = () => beginFade(created);
@@ -137,7 +144,12 @@ function sync() {
       announce(null);
       gap = setTimeout(() => { gap = undefined; sync(); }, delay);
     };
-    media.onended = () => after(12000 + Math.random() * 16000);
+    media.onended = () => {
+      if (active === created && track.loop_start_seconds !== undefined) {
+        media.currentTime = track.loop_start_seconds;
+        void media.play().catch(() => {});
+      } else after(12000 + Math.random() * 16000);
+    };
     media.onerror = () => after(15000);
     media.loop = !!place;
     media.src = new URL(`../../../../v6/apps/game/music/audio/${track.id}.ogg`, import.meta.url).href;
@@ -151,12 +163,24 @@ function sync() {
 }
 
 export function setGameMusic(homeSeason: string | null, questPlace: string | null, opensInCombat = false) {
-  if (place !== questPlace || (!!season !== !!homeSeason)) {
+  if (victoryKey !== null || place !== questPlace || (!!season !== !!homeSeason)) {
     clearScene();
     combat = !!questPlace && opensInCombat;
   }
   season = homeSeason;
   place = questPlace;
+  sync();
+}
+
+// Playback and the reward screen share the quest ID, including across the treasure room.
+export function setVictoryMusic(questId: string) {
+  if (victoryKey !== questId) {
+    clearScene();
+    place = season = null;
+    victoryKey = questId;
+    const count = library.victory.length;
+    lastVictory = lastVictory < 0 ? Math.floor(Math.random() * count) : (lastVictory + 1) % count;
+  }
   sync();
 }
 

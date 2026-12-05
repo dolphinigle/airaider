@@ -201,7 +201,7 @@ export function SoundControl() {
       <NowPlaying />
       <details><summary>Music credits</summary>
         <small>Recordings level-adjusted and encoded for the game. The spring Guitar Quartet recording uses a game-specific stem balance.</small>
-        <ul>{[...library.hold, ...library.quest.flatMap(pair => [pair.exploration, pair.battle])].map(t => <li key={t.id}>
+        <ul>{[...library.hold, ...library.victory, ...library.quest.flatMap(pair => [pair.exploration, pair.battle])].map(t => <li key={t.id}>
           <a href={t.source} target="_blank" rel="noreferrer">{t.title}</a> — {t.artist}{library.credits[t.artist] && <> · <a href={library.credits[t.artist]!.url}
             target="_blank" rel="noreferrer">{library.credits[t.artist]!.label}</a></>} · <a
             href={t.license === 'CC0 1.0' ? 'https://creativecommons.org/publicdomain/zero/1.0/' : 'https://creativecommons.org/licenses/by/' + t.license.split(' ').at(-1) + '/'}

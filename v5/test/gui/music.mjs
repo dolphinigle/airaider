@@ -6,9 +6,14 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
 const [url, save] = process.argv.slice(2);
-const json = readFileSync(save, 'utf8'), fixture = JSON.parse(json);
+const fixture = JSON.parse(readFileSync(save, 'utf8'));
 const lib = JSON.parse(readFileSync(new URL('../../../v6/apps/game/music/library.json', import.meta.url)));
 const quest = fixture.quest.board.find(q => q.id === fixture.quest.plan.quest);
+// Keep the visual sequence while guaranteeing this audio fixture reaches a victory.
+for (const node of quest.nodes) {
+  if (node.kind === 'fight') for (const foe of node.line) { foe.hp = foe.maxHp = 1; foe.hit = 1; }
+}
+const json = JSON.stringify(fixture);
 const place = quest.place.dir;
 const pair = lib.quest.find(p => p.id === (lib.routes[place] ?? lib.routes[place.split('/')[0]]));
 const browser = await chromium.launch({ executablePath: process.env.PW_CHROME });
@@ -54,14 +59,14 @@ try {
   assert.equal(await page.getByTestId('sound-mute').getAttribute('aria-pressed'), 'true');
   await page.getByTestId('sound-mute').click();
   await page.getByText('Music credits', { exact: true }).click();
-  assert.equal(await page.locator('.snd details li').count(), lib.hold.length + 2 * lib.quest.length);
+  assert.equal(await page.locator('.snd details li').count(), lib.hold.length + lib.victory.length + 2 * lib.quest.length);
   assert.match(await page.locator('.snd details small').innerText(), /spring Guitar Quartet/);
   for (const credit of Object.values(lib.credits)) {
     const link = page.locator('.snd details').getByRole('link', { name: credit.label, exact: true }).first();
     assert.equal(await link.getAttribute('href'), credit.url);
   }
   const printed = await page.locator('.snd details').innerText();
-  for (const t of [...lib.hold, ...lib.quest.flatMap(p => [p.exploration, p.battle])]) {
+  for (const t of [...lib.hold, ...lib.victory, ...lib.quest.flatMap(p => [p.exploration, p.battle])]) {
     if (t.credit_note) assert(printed.includes(t.credit_note));
   }
   await page.keyboard.press('Escape');
@@ -98,7 +103,24 @@ try {
   assert(await cursor(battle) > savedBattle + 0.5);
   await page.locator('.qp.fighting').waitFor({ timeout: 90000 });
   console.log('Battle music led the first room and resumed before boss attacks at %ss', savedBattle.toFixed(2));
-  await page.getByTestId('run-skip').click();
+  const fanfares = lib.victory.map(t => t.id);
+  let fanfare, beforeReward;
+  if (process.argv.includes('--skip-boss')) {
+    await page.getByTestId('run-skip').click();
+  } else {
+    await page.waitForFunction(ids => window.music.some(m => !m.paused && ids.some(id => m.currentSrc.includes(id))), fanfares, { timeout: 120000 });
+    fanfare = await playing(fanfares);
+    assert(await page.getByTestId('run-stage').isVisible(), 'Fanfare must start on the final fight');
+    beforeReward = await cursor(fanfare);
+  }
+  await page.locator('.rw-banner.win').waitFor({ timeout: 60000 });
+  const rewardMusic = await playing(fanfares);
+  if (fanfare !== undefined) {
+    assert.equal(rewardMusic, fanfare);
+    assert(await cursor(rewardMusic) >= beforeReward, 'Reward screen restarted the fanfare');
+  }
+  assert.equal(await page.evaluate(ids => window.music.filter(m => ids.some(id => m.currentSrc.includes(id))).length, fanfares), 1);
+  await page.locator('.rw button:has-text("Continue")').click();
   await playing(spring);
   await parked(battle);
   await parked(explore);
@@ -106,7 +128,7 @@ try {
   await page.getByRole('button', { name: /Title screen/ }).click();
   await page.waitForFunction(() => window.music.every(m => m.paused && !m.hasAttribute('src')));
   assert.deepEqual(errors, []);
-  console.log('Passed seasonal hold, settings, credits, named quest, two fights, skip, return and title exit.');
+  console.log('Passed seasonal hold, credits, two fights, victory, return and title exit.');
 } finally {
   await browser.close();
 }

@@ -6,7 +6,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { speak } from './voice';
 import { redrawGame } from './redraw';
 import { sfx } from './sound';
-import { setGameMusic } from './audio/music';
+import { setGameMusic, setVictoryMusic } from './audio/music';
 import { seasonAt } from '../engine/calendar';
 import { aiRequests, atHome, questLocation, choices, eventBanner, newGame, prepPending, reportPending, step } from '../engine/index';
 import type { Choice, Command, GameDifficulty, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
@@ -215,7 +215,11 @@ export function App() {
   const opensInCombat = !!openingRun && !openingRun.result && quest?.nodes[openingRun.at]?.kind === 'fight';
   const questPlace = quest ? (atHome(quest) ? 'stronghold' : questLocation(quest).dir) : null;
   const homeSeason = game && hash !== '#kit' && !showRun ? seasonAt(game, game.week).name.toLowerCase() : null;
-  useEffect(() => { setGameMusic(homeSeason, questPlace, opensInCombat); }, [homeSeason, questPlace, opensInCombat]);
+  const win = !showRun && hash !== '#kit' && game?.screen.name === 'reward' && game.quest.run?.result === 'win' ? game.quest.run.quest.id : null;
+  useEffect(() => {
+    if (win) setVictoryMusic(win);
+    else setGameMusic(homeSeason, questPlace, opensInCombat);
+  }, [homeSeason, questPlace, opensInCombat, win]);
   useEffect(() => () => setGameMusic(null, null), []);
 
   if (hash === '#kit') return <div className="app"><Gallery /><TipLayer /></div>;

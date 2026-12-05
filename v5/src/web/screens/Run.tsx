@@ -14,7 +14,7 @@
 //   - a click on a foe pauses and opens its card (RunFoe.tsx; the designer 2026-12-04): its stats and splash; closing it plays on.
 // No result card after each fight (point 186): the full stats show once, on the reward screen.
 
-import { setQuestCombat } from '../audio/music';
+import { setQuestCombat, setVictoryMusic } from '../audio/music';
 import { memo, useEffect, useRef, useState, type CSSProperties } from 'react';
 import type { Foe, GameState, Merc, Run as RunT } from '../../engine/types';
 import { BATTLE_ITEM, itemGlyph, typeLabel } from '../../engine/data';
@@ -336,6 +336,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
         case 'cutin': { const key = seq.current++; setCut({ actor: u.actor, move: u.move, el: u.el, key }); stageSound({ name: 'cutin', kind: 'once' }); await sleep(CUTIN_MS); setCut(x => (x?.key === key ? null : x)); break; }
         case 'sound': stageSound({ name: u.name, kind: 'once', ...(u.volume != null ? { volume: u.volume } : {}) }); break;
         case 'fight': setFighting(u.on); break;
+        case 'victory': if (run0) setVictoryMusic(run0.quest.id); break;
         case 'end': setBanner(u.result === 'win' ? 'Quest complete' : u.result === 'retreat' ? 'The squad pulls back' : u.result === 'wipe' ? 'Wiped out' : 'Quest failed'); break;
       }
     };
@@ -389,6 +390,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
       }
       if (tk.dead) return;
       const done = cur.quest.run;
+      if (done?.result === 'win') setVictoryMusic(done.quest.id);
       if (done) setBag(b => ({ ...b, gold: Math.max(b.gold, done.banked.gold) }));
       setCheck(null); setBoss(null); setCut(null); setGate(null);
       setEnded(true);
@@ -408,7 +410,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
   const top = Math.max(1, ...Object.values(meter));
   const about = [q.title, `${cap(q.difficulty)} · level ${q.level} · ${q.foeType}`, q.place ? placeText(q) : null, q.weak ? `weak to ${typeLabel(q.weak)}, resists ${typeLabel(q.resist)}` : null];
   const cutMerc = cut ? mercs.find(m => m.id === cut.actor) : undefined;
-  const skip = (): void => { const c = ctl.current; c.all = true; setQuestCombat(false); setFighting(false); stageRef.current?.skip(); c.gate?.(); c.boss?.(); for (const w of c.waits.splice(0)) w.ok(); setCheck(null); setBoss(null); setCut(null); };
+  const skip = (): void => { const c = ctl.current; c.all = true; setFighting(false); stageRef.current?.skip(); c.gate?.(); c.boss?.(); for (const w of c.waits.splice(0)) w.ok(); setCheck(null); setBoss(null); setCut(null); };
   const style = { ['--spd' as string]: prefs.speed } as CSSProperties;
   /** the foe on the stage under a page point (its figure's box from its head and ground points), or null */
   const foeAt = (x: number, y: number): string | null => {

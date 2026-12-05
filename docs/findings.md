@@ -220,6 +220,7 @@ Rules:
 - **All three melodic JRPG references suit ordinary quest fights.** The designer approved the orchestral loop, the guitar-led theme and the villain theme at matched volume. (E-0457)
 - **The T2 desktop resource rail can name all urgent goods in its existing width.** Paired single-good rations and a shortcut on each shortage fit the complete fixture at 1280 × 720. (E-0458)
 - **Quiet hold music can carry a working pulse, and exploration calls for a lead melody.** The designer rejected sparse solo notes at home, sad autumn scoring, and the Novus Initium exploration cue. (E-0459)
+- **A short fanfare can carry through a variable-length reward sequence.** The watched quest kept the same media element into rewards; a refrain starts after the opening for longer stays. (E-0460)
 
 ## Doesn't work
 

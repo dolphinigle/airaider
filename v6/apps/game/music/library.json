@@ -1142,16 +1142,16 @@
       "source_sha256": "913442955316f8b833aaf07c1870fae587d9bf0b667253c29d7d70b39d34d9c2"
     },
     {
-      "id": "duet-musette",
-      "title": "Duet Musette",
+      "id": "carefree",
+      "title": "Carefree",
       "artist": "Kevin MacLeod (incompetech.com)",
       "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100250",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Duet%20Musette.mp3",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3",
       "seasons": [
         "spring"
       ],
-      "source_sha256": "7a5e9a1e285c506f649ff926d4b5778ecf53afb108b0f6f407127d804afab647"
+      "source_sha256": "8433b770a630d9b1594fd484442c677907ece899a4d149954cd2e74fd733e311"
     },
     {
       "id": "wholesome",
@@ -3977,5 +3977,33 @@
     "otherworld/western-kingdom": "otherworld-03",
     "otherworld/wolfkin-tribes": "otherworld-04",
     "otherworld/zombies": "otherworld-04"
-  }
+  },
+  "victory": [
+    {
+      "id": "victory-result-celtic-a",
+      "title": "Result Celtic A",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "source": "https://peritune.com/blog/2021/03/18/result_celtic/",
+      "download": "https://peritune.com/music/PerituneMaterial_Result_Celtic.zip",
+      "archive_member": "PerituneMaterial_J_Result_Celtic_A.ogg",
+      "source_sha256": "5555222a9dcc4f66ead28fe85edb2f950b59d7f5d879990290ef0dcea6729a00",
+      "loop_start_seconds": 5.3378,
+      "clip_seconds": 33.78225,
+      "credit_note": "Edited to the opening fanfare and one repeating refrain."
+    },
+    {
+      "id": "victory-result-celtic-b",
+      "title": "Result Celtic B",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "source": "https://peritune.com/blog/2021/03/18/result_celtic/",
+      "download": "https://peritune.com/music/PerituneMaterial_Result_Celtic.zip",
+      "archive_member": "PerituneMaterial_J_Result_Celtic_B.ogg",
+      "source_sha256": "5555222a9dcc4f66ead28fe85edb2f950b59d7f5d879990290ef0dcea6729a00",
+      "loop_start_seconds": 4.5556,
+      "clip_seconds": 29.3298,
+      "credit_note": "Edited to the opening fanfare and one repeating refrain."
+    }
+  ]
 }

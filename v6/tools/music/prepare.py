@@ -32,6 +32,7 @@ def digest(path):
 
 def all_tracks(catalog):
     yield from catalog["hold"]
+    yield from catalog["victory"]
     for pair in catalog["quest"]:
         yield pair["exploration"]
         yield pair["battle"]
@@ -39,8 +40,10 @@ def all_tracks(catalog):
 
 def validate_catalog(catalog):
     tracks = list(all_tracks(catalog))
-    for key in ("id", "download", "source_sha256"):
-        if len({t[key] for t in tracks}) != len(tracks):
+    if len({t["id"] for t in tracks}) != len(tracks):
+        raise ValueError("Duplicate recording id")
+    for key in ("download", "source_sha256"):
+        if len({(t[key], t.get("archive_member")) for t in tracks}) != len(tracks):
             raise ValueError(f"Duplicate recording {key}")
     for artist in {track["artist"] for track in tracks}:
         credit = catalog["credits"][artist]
@@ -60,6 +63,11 @@ def validate_catalog(catalog):
             raise ValueError(f"Add terms and credit handling for {t['license']}")
         if "stem_mix" in t and (t["id"], t["stem_mix"]) != ("guitar-quartet", "spring"):
             raise ValueError("A new stem mix needs its own recipe")
+    if not catalog["victory"]:
+        raise ValueError("Missing victory music")
+    for cue in catalog["victory"]:
+        if not 0 < cue["loop_start_seconds"] < cue["clip_seconds"]:
+            raise ValueError(f"Invalid victory refrain for {cue['id']}")
     counts = {s: 0 for s in SEASONS}
     for t in catalog["hold"]:
         season, = t["seasons"]
@@ -154,10 +162,10 @@ def master(track, cache, *, battle=False):
             original = quartet_source(source, temp)
         elif "archive_member" in track:
             with zipfile.ZipFile(source) as archive:
-                original = temp / "recording.mp3"
+                original = temp / ("recording" + Path(track["archive_member"]).suffix)
                 with archive.open(track["archive_member"]) as src, original.open("wb") as dst:
                     shutil.copyfileobj(src, dst)
-        target = BATTLE_LUFS if battle else BACKGROUND_LUFS
+        target = target_loudness(track, battle)
         if battle:
             # Two-pass R128 retains linear gain when the peaks and range permit it.
             # Wider battle recordings need a tighter range to carry under repeated hits.
@@ -174,9 +182,13 @@ def master(track, cache, *, battle=False):
             adjustment = f"volume={gain:.4f}dB"
             if loudness + gain < target - 2.7:
                 adjustment = f"volume={target - loudness:.4f}dB,alimiter=limit=0.794328:level=0:latency=1"
+        trim = ["-t", str(track["clip_seconds"])] if "clip_seconds" in track else []
+        if trim:
+            # The publisher’s Vorbis pages carry nonmonotonic timestamps. Count decoded samples.
+            adjustment += ",asetpts=N/SR/TB"
         pending = temp / output.name
         for attempt in range(2):
-            ffmpeg(["-i", str(original), "-map", "0:a:0", "-map_metadata", "-1",
+            ffmpeg(["-i", str(original), *trim, "-map", "0:a:0", "-map_metadata", "-1",
                     "-af", adjustment, "-ar", "48000", "-ac", "2",
                     "-c:a", "libvorbis", "-q:a", "5.5", "-metadata", f"title={track['title']}",
                     "-metadata", f"artist={track['artist']}", "-metadata", f"license={track['license']}",
@@ -186,21 +198,28 @@ def master(track, cache, *, battle=False):
                 # Vorbis reconstruction can overshoot the source peak. Correct from the original.
                 adjustment += f",volume={-1.6 - measured[1]:.4f}dB"
                 continue
-            validate_master(pending, measured, target)
+            validate_master(pending, measured, target, track.get("clip_seconds"))
             break
         pending.replace(output)
         print(output.name, flush=True)
 
 
-def validate_master(path, measured, target):
+def target_loudness(track, battle):
+    if "loop_start_seconds" in track:
+        return -16
+    return BATTLE_LUFS if battle else BACKGROUND_LUFS
+
+
+def validate_master(path, measured, target, clip_seconds=None):
     loudness, peak, duration = measured
-    if not all(map(math.isfinite, (loudness, peak, duration))) or abs(loudness - target) > 3 or peak > -0.9 or duration < 30:
+    duration_ok = duration >= 30 if clip_seconds is None else abs(duration - clip_seconds) <= 0.03
+    if not all(map(math.isfinite, (loudness, peak, duration))) or abs(loudness - target) > 3 or peak > -0.9 or not duration_ok:
         raise ValueError(f"{path.name}: {duration:.2f}s, {loudness} LUFS, {peak} dBTP")
     return loudness, peak, duration
 
 
-def check_master(path, target=BACKGROUND_LUFS):
-    return validate_master(path, levels(path, verify_format=True), target)
+def check_master(path, target=BACKGROUND_LUFS, clip_seconds=None):
+    return validate_master(path, levels(path, verify_format=True), target, clip_seconds)
 
 
 def check_battle_entry(path, entry):
@@ -243,7 +262,7 @@ def check(catalog):
     battles = {pair["battle"]["id"] for pair in catalog["quest"]}
     for track in tracks:
         path = AUDIO / (track["id"] + ".ogg")
-        loudness, peak, duration = check_master(path, BATTLE_LUFS if track["id"] in battles else BACKGROUND_LUFS)
+        loudness, peak, duration = check_master(path, target_loudness(track, track["id"] in battles), track.get("clip_seconds"))
         if not 0 <= track.get("entry_seconds", 0) < duration - 1:
             raise ValueError(f"Entry point outside {path.name}")
         if track["id"] in battles:

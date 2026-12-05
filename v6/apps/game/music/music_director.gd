@@ -33,6 +33,8 @@ var _bags := {}
 var _last_hold := {}
 var _season := ""
 var _place := ""
+var _victory_key := ""
+var _last_victory := -1
 var _pair := {}
 var _active: Voice
 var _voices := {}
@@ -108,10 +110,21 @@ func enter_battle(location: String) -> void:
     enter_quest(location, true)
 
 
+func enter_victory(quest_id: String) -> void:
+    if _victory_key == quest_id:
+        return
+    leave_music()
+    _victory_key = quest_id
+    var cues: Array = LIBRARY.data.victory
+    _last_victory = randi_range(0, cues.size() - 1) if _last_victory < 0 else (_last_victory + 1) % cues.size()
+    _play(cues[_last_victory], true)
+
+
 func leave_music() -> void:
     _gap.stop()
     _season = ""
     _place = ""
+    _victory_key = ""
     _pair = {}
     _active = null
     for voice in _voices.values():
@@ -131,6 +144,7 @@ func _play(track: Dictionary, looped: bool) -> void:
             return
         voice = Voice.new()
         stream.loop = looped
+        stream.loop_offset = float(track.get("loop_start_seconds", 0))
         voice.stream = stream
         voice.bus = MUSIC_BUS
         voice.volume_linear = 0.0
@@ -144,7 +158,10 @@ func _play(track: Dictionary, looped: bool) -> void:
     if _active:
         _active.park()
     _active = voice
-    voice.fade_to(1.0)
+    if _victory_key.is_empty():
+        voice.fade_to(1.0)
+    else:
+        voice.volume_linear = 1.0
 
 
 func _hold_finished(voice: Voice, id: String) -> void:
@@ -157,6 +174,7 @@ func _hold_finished(voice: Voice, id: String) -> void:
 
 func credits() -> String:
     var tracks: Array = LIBRARY.data.hold.duplicate()
+    tracks.append_array(LIBRARY.data.victory)
     for pair in LIBRARY.data.quest:
         tracks.append_array([pair.exploration, pair.battle])
     var lines := PackedStringArray(["The spring Guitar Quartet recording uses a game-specific stem balance."])
