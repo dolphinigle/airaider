@@ -109,16 +109,24 @@ func run() -> void:
         peak = maxf(peak, maxf(absf(frame.x), absf(frame.y)))
     check(peak > 0.001 and peak < 1.0, "Expected audible unclipped Music bus signal")
     print("Music bus capture: %d frames, peak %.4f" % [frames.size(), peak])
-    director.enter_victory("quest-one")
+    director.enter_victory("quest-one", "winter")
     var fanfare = director._active
     await get_tree().create_timer(0.3).timeout
     var cursor: float = fanfare.get_playback_position()
     director.set_combat(false)
-    director.enter_victory("quest-one")
+    director.enter_victory("quest-one", "winter")
     check(director._active == fanfare and fanfare.get_playback_position() >= cursor, "Reward restarted victory")
-    check(fanfare.stream.loop and fanfare.stream.loop_offset > 0, "Victory must loop past the fanfare")
-    director.enter_victory("quest-two")
-    check(director._active.stream != fanfare.stream, "Consecutive wins repeated a variation")
+    var first_arrangement = fanfare.stream
+    check(not first_arrangement.loop, "Victory must play once")
+    fanfare.seek(first_arrangement.get_length() - 0.2)
+    await get_tree().create_timer(1.0).timeout
+    var winter = director._active
+    check(director._last_hold.winter in director._voices and winter.stream != first_arrangement, "Seasonal hold did not follow victory")
+    director.enter_victory("quest-one", "winter")
+    director.enter_hold("winter")
+    check(director._active == winter, "Reward or hold restarted the seasonal track")
+    director.enter_victory("quest-two", "spring")
+    check(director._active.stream != first_arrangement, "Consecutive wins repeated a variation")
     director.leave_music()
     await get_tree().create_timer(1.4).timeout
     check(director.get_child_count() == 1, "Exit retained audio players")

@@ -14,6 +14,7 @@
 //   - a click on a foe pauses and opens its card (RunFoe.tsx; the designer 2026-12-04): its stats and splash; closing it plays on.
 // No result card after each fight (point 186): the full stats show once, on the reward screen.
 
+import { seasonAt } from '../../engine/calendar';
 import { setQuestCombat, setVictoryMusic } from '../audio/music';
 import { memo, useEffect, useRef, useState, type CSSProperties } from 'react';
 import type { Foe, GameState, Merc, Run as RunT } from '../../engine/types';
@@ -336,7 +337,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
         case 'cutin': { const key = seq.current++; setCut({ actor: u.actor, move: u.move, el: u.el, key }); stageSound({ name: 'cutin', kind: 'once' }); await sleep(CUTIN_MS); setCut(x => (x?.key === key ? null : x)); break; }
         case 'sound': stageSound({ name: u.name, kind: 'once', ...(u.volume != null ? { volume: u.volume } : {}) }); break;
         case 'fight': setFighting(u.on); break;
-        case 'victory': if (run0) setVictoryMusic(run0.quest.id); break;
+        case 'victory': if (run0) setVictoryMusic(run0.quest.id, seasonAt(live.current, live.current.week).name.toLowerCase()); break;
         case 'end': setBanner(u.result === 'win' ? 'Quest complete' : u.result === 'retreat' ? 'The squad pulls back' : u.result === 'wipe' ? 'Wiped out' : 'Quest failed'); break;
       }
     };
@@ -390,7 +391,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
       }
       if (tk.dead) return;
       const done = cur.quest.run;
-      if (done?.result === 'win') setVictoryMusic(done.quest.id);
+      if (done?.result === 'win') setVictoryMusic(done.quest.id, seasonAt(cur, cur.week).name.toLowerCase());
       if (done) setBag(b => ({ ...b, gold: Math.max(b.gold, done.banked.gold) }));
       setCheck(null); setBoss(null); setCut(null); setGate(null);
       setEnded(true);

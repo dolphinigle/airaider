@@ -110,14 +110,19 @@ func enter_battle(location: String) -> void:
     enter_quest(location, true)
 
 
-func enter_victory(quest_id: String) -> void:
+func enter_victory(quest_id: String, season: String) -> void:
+    if season not in SEASONS:
+        push_error("Unknown victory season: " + season)
+        return
     if _victory_key == quest_id:
+        _season = season
         return
     leave_music()
     _victory_key = quest_id
+    _season = season
     var cues: Array = LIBRARY.data.victory
     _last_victory = randi_range(0, cues.size() - 1) if _last_victory < 0 else (_last_victory + 1) % cues.size()
-    _play(cues[_last_victory], true)
+    _play(cues[_last_victory], false, true)
 
 
 func leave_music() -> void:
@@ -132,7 +137,7 @@ func leave_music() -> void:
     _voices.clear()
 
 
-func _play(track: Dictionary, looped: bool) -> void:
+func _play(track: Dictionary, looped: bool, victory := false) -> void:
     var voice: Voice = _voices.get(track.id)
     if voice != null and voice == _active:
         return
@@ -144,32 +149,34 @@ func _play(track: Dictionary, looped: bool) -> void:
             return
         voice = Voice.new()
         stream.loop = looped
-        stream.loop_offset = float(track.get("loop_start_seconds", 0))
         voice.stream = stream
         voice.bus = MUSIC_BUS
         voice.volume_linear = 0.0
         add_child(voice)
         _voices[track.id] = voice
         if not looped:
-            voice.finished.connect(_hold_finished.bind(voice, track.id))
+            voice.finished.connect(_music_finished.bind(voice, track.id, victory))
         voice.play(float(track.get("entry_seconds", 0.0)))
     else:
         voice.stream_paused = false
     if _active:
         _active.park()
     _active = voice
-    if _victory_key.is_empty():
+    if not victory:
         voice.fade_to(1.0)
     else:
         voice.volume_linear = 1.0
 
 
-func _hold_finished(voice: Voice, id: String) -> void:
+func _music_finished(voice: Voice, id: String, victory: bool) -> void:
     if voice == _active:
         _voices.erase(id)
         _active = null
         voice.queue_free()
-        _gap.start(randf_range(12.0, 28.0))
+        if victory:
+            _play_hold()
+        else:
+            _gap.start(randf_range(12.0, 28.0))
 
 
 func credits() -> String:

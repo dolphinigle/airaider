@@ -217,7 +217,7 @@ export function App() {
   const homeSeason = game && hash !== '#kit' && !showRun ? seasonAt(game, game.week).name.toLowerCase() : null;
   const win = !showRun && hash !== '#kit' && game?.screen.name === 'reward' && game.quest.run?.result === 'win' ? game.quest.run.quest.id : null;
   useEffect(() => {
-    if (win) setVictoryMusic(win);
+    if (win && homeSeason) setVictoryMusic(win, homeSeason);
     else setGameMusic(homeSeason, questPlace, opensInCombat);
   }, [homeSeason, questPlace, opensInCombat, win]);
   useEffect(() => () => setGameMusic(null, null), []);
