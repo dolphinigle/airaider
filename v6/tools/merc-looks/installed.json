@@ -2473,6 +2473,13 @@
     "drawnCm": 185.0,
     "source": "E-0450:elf-man/negotiation-4"
   },
+  "elf-man/negotiation-5": {
+    "base": "img/units/shared/elf-man/negotiation-5",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 180.0,
+    "source": "E-0450:elf-man/negotiation-5"
+  },
   "elf-man/ranged-1": {
     "base": "img/units/elf-man/bow",
     "canvas": "stock",
@@ -5199,6 +5206,13 @@
     "drawnCm": 181.0,
     "source": "E-0450:westerner-man/leadership-2"
   },
+  "westerner-man/leadership-3": {
+    "base": "img/units/shared/westerner-man/leadership-3",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 183.0,
+    "source": "E-0450:westerner-man/leadership-3"
+  },
   "westerner-man/lore-1": {
     "base": "img/units/westerner-man/lore",
     "canvas": "stock",
@@ -5864,6 +5878,13 @@
     "cm": 171,
     "source": "E-0354:westerner-woman/tailoring"
   },
+  "westerner-woman/tailoring-2": {
+    "base": "img/units/shared/westerner-woman/tailoring-2",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 170.0,
+    "source": "E-0450:westerner-woman/tailoring-2"
+  },
   "westerner-woman/tailoring-3": {
     "base": "img/units/shared/westerner-woman/tailoring-3",
     "canvas": "v3",
@@ -5883,6 +5904,13 @@
     "canvas": "stock",
     "cm": 188,
     "source": "E-0354:wolfkin-man/alchemy"
+  },
+  "wolfkin-man/alchemy-3": {
+    "base": "img/units/shared/wolfkin-man/alchemy-3",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 164.72952822282912,
+    "source": "E-0450:wolfkin-man/alchemy-3"
   },
   "wolfkin-man/animal-handling-1": {
     "base": "img/units/wolfkin-man/animal-handling",
