@@ -59,7 +59,7 @@ function gameMerc(s: GameState, cls: BattleSkill | null, ability: string | null,
     const b = rollBattleSkill(seedRng(1), cls, 2);
     m.battle = [{ ...b, ability: ability ?? b.ability, name: FOE_ABILITIES[ability ?? b.ability]!.name, mods }];
     delete m.improvised;
-  } else m.improvised = { ...improvisedAttack(s.seed, m)!, mods }; // D-0631: dealt from the skills set here (Mining 2★: STR, Melee)
+  } else { m.main = 'Mining'; m.improvised = { ...improvisedAttack(s.seed, m)!, mods }; } // D-0631: dealt from the skills set here (Mining 2★: STR, Melee); D-1103 point 1019: its main skill
   m.moraleLevel = level;
   m.hp = maxHp(m);
   return m;

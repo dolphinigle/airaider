@@ -114,13 +114,13 @@ describe('mercs.md checklist: rolling a merc', () => {
       expect((v!.star * 2) % 1).toBe(0);
     }
   });
-  it('M10 (D-0561 item 3, D-0585): 0, 1 or 2 combat skills, the higher star fights (only it has a state), the class even; its ability from the class\'s merc pool; the founder holds exactly one, never Spirit', () => {
+  it('M10 (D-0561 item 3, D-0585; D-1103 point 1019): 0, 1 or 2 combat skills, only a combat main skill fights (only it has a state), the class even; its ability from the class\'s merc pool; the founder holds exactly one, never Spirit', () => {
     const counts = [0, 0, 0], cls: Record<string, number> = {};
     for (const m of ms) {
       const held = BATTLE_SKILLS.filter(k => m.skills[k]);
       counts[held.length]!++;
-      expect(m.battle.length).toBe(held.length ? 1 : 0);
-      for (const k of held) expect(m.skills[k]!.star).toBeLessThanOrEqual(m.skills[m.battle[0]!.skill]!.star); // the higher star fights
+      expect(m.battle.map(b => b.skill)).toEqual(held.includes(m.main as never) ? [m.main] : []); // D-1103 point 1019: the main skill fights
+      for (const k of held) if (m.battle[0]) expect(m.skills[k]!.star).toBeLessThanOrEqual(m.skills[m.battle[0].skill]!.star); // the main is the highest star
       for (const b of m.battle) {
         expect(CLASS_ABILITIES[b.skill]).toContain(b.ability); // R102: its class's merc pool (D-1103 point 166)
         expect(b.deal!.abilities).toHaveLength(P.roster.moveDeal);
@@ -167,7 +167,7 @@ describe('mercs.md checklist: rolling a merc', () => {
   it('D-0584, D-0585: one style trait per combat skill, tied to its class, the fighting one first; never the same name twice; the second has no skin', () => {
     let two = 0;
     for (const m of ms) {
-      const held = BATTLE_SKILLS.filter(k => m.skills[k]), styles = m.traits.filter(t => t.kind === 'style');
+      const held = m.battle.length ? BATTLE_SKILLS.filter(k => m.skills[k]) : [], styles = m.traits.filter(t => t.kind === 'style'); // D-1103 point 1019: none unless a combat main skill fights
       expect(styles.map(t => t.skill).sort()).toEqual([...held].sort());
       for (const t of styles) expect(FIGHT_STYLES[t.skill!]).toContain(t.name);
       expect(new Set(styles.map(t => t.name)).size).toBe(styles.length);

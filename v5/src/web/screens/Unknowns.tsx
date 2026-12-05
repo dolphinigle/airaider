@@ -10,7 +10,7 @@ import { useEffect, useState } from 'react';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import { ABILITY_WORDS, ATTRS } from '../../engine/data';
 import {
-  attrTenths, attrsText, bestSkill, freePens, freeRooms, housingFull, joinBlock, manpowerFits, manpowerView, manpowerWarn, nextManpowerText, penCap, pensFull, pullKindName, rareTicket, tenths, ticketFlavor, ticketValue,
+  attrTenths, attrsText, improvisedSkill, freePens, freeRooms, housingFull, joinBlock, manpowerFits, manpowerView, manpowerWarn, nextManpowerText, penCap, pensFull, pullKindName, rareTicket, tenths, ticketFlavor, ticketValue,
   attackOf, fighterView, greetingOf, improvisedText, styleText, ticketFrom, unitStar, wage, metLastWeek, metWeeksLeft, starColor,
 } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, classIcon, byId, findChoice } from '../look';
@@ -62,7 +62,7 @@ function Abilities({ s, m }: { s: GameState; m: Merc }) {
   return (
     <span className="un-abils">
       <span className="un-abl" aria-hidden="true">⚔</span>
-      {b && <Icon shape="battle" glyph={<SkillIcon skill={imp ? bestSkill(m) : b.skill} />} tip={[`${b.skill}: ${b.name}`, ABILITY_WORDS[b.ability] ?? '', imp ? `Improvised with ${bestSkill(m)}: ${improvisedText()}` : styleText(m)]} />}
+      {b && <Icon shape="battle" glyph={<SkillIcon skill={imp ? improvisedSkill(m) : b.skill} />} tip={[`${b.skill}: ${b.name}`, ABILITY_WORDS[b.ability] ?? '', imp ? `Improvised with ${improvisedSkill(m)}: ${improvisedText()}` : styleText(m)]} />}
       {b && <span className="un-anums"><b className="un-aname">{b.name}</b><AbilityNums a={f.ab} /></span>}{/* D-1149: its hit, damage a second, type and mods */}
     </span>
   );

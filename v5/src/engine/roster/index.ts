@@ -457,8 +457,9 @@ function secondStyle(r: RngState, skill: BattleSkill, race: string, background: 
  * D-0584, D-0585: a merc's combat from its combat skills (roll order): the fighting skill's state (kept from `prev` where it is
  * the same class) and one style trait per combat skill, the fighting one's first (kept from `prev` where its class is kept).
  */
-export function rollCombat(r: RngState, skills: Merc['skills'], order: readonly BattleSkill[], background: string, race: string, prev?: Pick<Merc, 'battle' | 'traits'>): { battle: BattleSkillState[]; styles: Trait[] } {
-  const fight = fightingSkill(skills, order), second = order.find(k => k !== fight);
+export function rollCombat(r: RngState, skills: Merc['skills'], order: readonly BattleSkill[], background: string, race: string, prev?: Pick<Merc, 'battle' | 'traits'>, main?: SkillName | null): { battle: BattleSkillState[]; styles: Trait[] } {
+  // D-1103 point 1019: with a main skill given, only a combat main skill fights (a work main skill's merc fights improvised with it)
+  const fight = main === undefined ? fightingSkill(skills, order) : main && isBattleSkill(main) && order.includes(main) ? main : undefined, second = order.find(k => k !== fight);
   if (!fight) return { battle: [], styles: [] };
   const b = prev?.battle.find(x => x.skill === fight) ?? rollBattleSkill(r, fight, skills[fight]!.star, background, race);
   const old = (k: BattleSkill): Trait | undefined => prev?.traits.find(t => t.kind === 'style' && t.skill === k);
@@ -476,15 +477,23 @@ export const improvisedClass = (skill: SkillName): BattleSkill => BATTLE_SKILLS.
  * mods by the star of the skill it uses, two elements for Magic) from its best skill's class, on a local rng (the game's seed and
  * the merc's id: never s.rng); no style (its art and look stay its work skill's). Absent on a fighter.
  */
-export function improvisedAttack(seed: number, m: Pick<Merc, 'id' | 'skills' | 'battle'>): BattleSkillState | undefined {
+export function improvisedAttack(seed: number, m: Pick<Merc, 'id' | 'skills' | 'battle' | 'main'>): BattleSkillState | undefined {
   if (m.battle.length) return undefined;
-  const sk = bestSkill(m), b = rollBattleSkill(seedRng(hash(`${seed}:${m.id}:improvised`)), improvisedClass(sk), m.skills[sk]?.star ?? 1);
+  const sk = improvisedSkill(m), b = rollBattleSkill(seedRng(hash(`${seed}:${m.id}:improvised`)), improvisedClass(sk), m.skills[sk]?.star ?? 1);
   return { ...b, deal: { ...b.deal!, styles: [] } };
 }
 /** D-0631: the attack a merc fights with: its combat skill's, else its improvised one. */
 export const attackOf = (m: Pick<Merc, 'battle' | 'improvised'>): BattleSkillState | undefined => m.battle[0] ?? m.improvised;
 /** A merc's fighting style in words, "Polearm (halberd)" ('' without one). */
 export const styleText = (m: Pick<Merc, 'traits'>): string => { const t = styleOf(m); return t ? `${t.name}${t.skin ? ` (${t.skin})` : ''}` : ''; };
+
+/** D-1103 point 1019 (the designer: "merc ability is based off their MAIN skill (the skill their image is based on)"): the main skill, fixed
+ *  once its picks land (`main`); before it is set, the skill its art would show (its highest star, topSkill). */
+export const mainSkill = (m: Pick<Merc, 'skills' | 'main'>): SkillName | null => (m.main && m.skills[m.main] ? m.main : topSkill(m, ART_PENDING));
+/** D-1103 point 1019: the work skill an improvised attack is built on: the main skill (a work one), else the best work skill (bestSkill). */
+export const improvisedSkill = (m: Pick<Merc, 'skills' | 'main'>): WorkSkill => { const k = mainSkill(m); return k && isWorkSkill(k) ? k : bestSkill(m); };
+/** D-1103 point 1019: the skill a merc's attack is built on: its combat main skill, else the work skill its improvised attack uses. */
+export const attackSkill = (m: Pick<Merc, 'skills' | 'main' | 'battle'>): SkillName => m.battle[0]?.skill ?? improvisedSkill(m);
 
 /**
  * D-0556 item 1 (D-0331's rule): the skill a merc with no combat skill fights with: its highest-star non-combat skill, ties to
@@ -578,11 +587,12 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   picked.forEach((b, i) => { skills[b] = { star: pStars[i]!, level: 1, xp: 0 }; });
   const body = hit.filter(l => l.group === 'Trait' && l.kind === 'body').map(l => l.name);
   // the draws keep their order: abilities, then traits (D-1179: no room wants)
-  const combat = rollCombat(r, skills, battle, background, race), battleStates = combat.battle, traits = rollTraits(r, race, gender, background, body, opts.favour?.traits);
+  const main = topSkill({ skills }, ART_PENDING); // D-1103 point 1019: the main skill, the art's (the AI's picks may move it before they land)
+  const combat = rollCombat(r, skills, battle, background, race, undefined, main), battleStates = combat.battle, traits = rollTraits(r, race, gender, background, body, opts.favour?.traits);
 
   const dealt = dealName(s, id, race, gender); // D-1186: the engine deals the name (its own seeded stream, no s.rng draw)
   const m: Merc = {
-    id, name: dealt.name, strand: dealt.strand, thrall: !!opts.thrall, ...(opts.captive ? { captive: true } : {}), level: 1, hp: 0, attrs, skills, // D-1087 point 4, D-1096 point 48: every unit starts at Lv 1, every skill at Lv 1
+    id, name: dealt.name, strand: dealt.strand, thrall: !!opts.thrall, ...(opts.captive ? { captive: true } : {}), level: 1, hp: 0, attrs, skills, ...(main ? { main } : {}), // D-1087 point 4, D-1096 point 48: every unit starts at Lv 1, every skill at Lv 1
     battle: battleStates, traits: [...traits, ...combat.styles], injuries: [],
     morale: 0, needs: {}, moraleLevel: 1, persona: '', backstory: backstoryLine(s, id, background, race, held),
     joined: s.week, ticket: opts.ticket ?? null, dropLevel: opts.dropLevel ?? 1,
@@ -983,9 +993,9 @@ const slug = (x: string): string => x.toLowerCase().replace(/[^a-z0-9]+/g, '-').
 /** D-0327: the fixed-set sheet a merc or thrall shows, "<race>-<gender>/<skill slug>" ("orc-woman/two-handed"), from its top skill
  * that has art (ART_PENDING left out); a combat skill's by its style trait (D-0561 item 13, D-0584); null while its race, gender or skills are
  * not known (the GUI keeps the silhouette). */
-export function artKey(m: Pick<Merc, 'skills' | 'traits'> & { battle?: Merc['battle'], art?: string, thrall?: boolean, captive?: boolean }): string | null {
+export function artKey(m: Pick<Merc, 'skills' | 'traits'> & { battle?: Merc['battle'], art?: string, thrall?: boolean, captive?: boolean, main?: SkillName }): string | null {
   if (m.art) return m.art; // D-0911: a held unit's art is fixed when it is made
-  const race = ART_RACE[m.traits.find(t => t.kind === 'race')?.name as Race], gender = m.traits.find(t => t.kind === 'gender')?.name, top = topSkill(m, ART_PENDING);
+  const race = ART_RACE[m.traits.find(t => t.kind === 'race')?.name as Race], gender = m.traits.find(t => t.kind === 'gender')?.name, top = mainSkill(m); // D-1103 point 1019
   if (!race || !gender || !top) return null;
   // D-0861: a captive or thrall shows the thrall set, one sheet per race, gender and top skill, a combat skill by its class only
   if (m.thrall || m.captive) return `${race}-${gender}/thrall-${isBattleSkill(top) ? (m.battle?.[0]?.skill ?? top).toLowerCase() : slug(top)}`;
@@ -999,7 +1009,7 @@ export function artKey(m: Pick<Merc, 'skills' | 'traits'> & { battle?: Merc['bat
 /** A unit's attack in words: "Bone Splitter (Melee, Cleave)"; D-0631: an improvised one "Pick Jab (Melee, Cleave; improvised, Mining, −50%)". */
 export function abilityText(m: Merc): string {
   const b = attackOf(m);
-  return !b ? 'no attack' : `${b.name} (${b.skill}, ${FOE_ABILITIES[b.ability]?.name ?? b.ability}${m.battle.length ? '' : `; improvised, ${bestSkill(m)}, −${Math.round((1 - P.fight.improvised) * 100)}%`})`;
+  return !b ? 'no attack' : `${b.name} (${b.skill}, ${FOE_ABILITIES[b.ability]?.name ?? b.ability}${m.battle.length ? '' : `; improvised, ${improvisedSkill(m)}, −${Math.round((1 - P.fight.improvised) * 100)}%`})`;
 }
 /** A unit's attributes in words: D-0325, an attribute scales every skill it pairs with (±5% a point from 10, D-0346), so the keep /
  * hire choice shows them (E-0039 playtest r5); D-0457: one decimal. */

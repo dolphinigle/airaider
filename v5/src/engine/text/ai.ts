@@ -27,7 +27,7 @@ import type {
   AbilityMod, AiRequest, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, RelicMod, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, hash, hashPick, voiceExamples } from '../util';
-import { avatarTitle, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, rollCombat, styleOf, unitArchetypes } from '../roster';
+import { ART_PENDING, avatarTitle, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, styleOf, topSkill, unitArchetypes } from '../roster';
 import { ATOMS, GOALS, QUIRKS, hashDeal } from './atoms';
 import { blurb, tiesAmong } from '../relations';
 import { bossWord, questPlace, ticketPrefix } from './index';
@@ -225,7 +225,7 @@ export function abilitiesRequest(s: GameState, m: Merc, b: BattleSkillState, wee
   const st = styleOf(m), improvised = !m.battle.length;
   put(s, {
     id: `abilities:${m.id}:${b.skill}`, kind: 'abilities', ref: m.id, week, skill: b.skill, name: m.name, who: abilitiesWho(m), // D-0721 `week`: a prepared recruit's second call lives as long as its first
-    ...(improvised ? { uses: bestSkill(m) } : {}),
+    ...(improvised ? { uses: improvisedSkill(m) } : {}),
     rule: ruleWords(CLASS_RULE[b.skill].split(';')[0]!), elements: (b.deal.elements ?? []).map(typeLabel), // the class rule's first clause (its counter-mod notes are the UIs')
     deal: b.deal.abilities.map(id => ({ name: FOE_ABILITIES[id]?.name ?? id, text: ABILITY_WORDS[id] ?? '' })), // R102: the generic name and its rule in plain words
     offer: b.deal.offer.map(modLabel), take: b.deal.take, styles: b.deal.styles,
@@ -663,7 +663,9 @@ function repick(s: GameState, m: Merc, work: SkillName[], battle: BattleSkill[])
   battle.forEach((b, i) => { m.skills[b] = { star: bs[i]!, level: 1, xp: 0 }; });
   // D-0466, D-0472 item 3: a lean's battle skill stays, state and all; D-0585: the higher star fights, each combat skill keeps a style trait
   const leanB = BATTLE_SKILLS.filter(k => m.skills[k] && !battle.includes(k));
-  const c = rollCombat(r, m.skills, [...leanB, ...battle], background, m.traits.find(t => t.kind === 'race')?.name ?? '', m);
+  m.main = topSkill(m, ART_PENDING) ?? undefined; // D-1103 point 1019: the main skill moves with the picks until they land, then stays
+  if (!m.main) delete m.main;
+  const c = rollCombat(r, m.skills, [...leanB, ...battle], background, m.traits.find(t => t.kind === 'race')?.name ?? '', m, m.main ?? null);
   m.battle = c.battle;
   m.traits = [...m.traits.filter(t => t.kind !== 'style'), ...c.styles];
   d.picked = { work: [...work], battle: [...battle] };

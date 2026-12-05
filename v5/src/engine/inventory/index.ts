@@ -17,7 +17,7 @@ import {
 import type { Choice, GameEvent, GameState, InventoryCommand, InventoryState, Item, ItemTarget, Lean, Merc, Relic, Stack, Strength, Ticket } from '../types';
 import { err, hash, idNum, signedTenths, tally, tenths } from '../util';
 import {
-  STAR_NUM, STRENGTH_WORD, injuryFee, injuryLabel, injuryTenths, attackOf, attrTenths, bestSkill, curveText, fightingSkill, gainSkillXp, improvisedAttack, leanText, maxHp, minStar, pickRace,
+  STAR_NUM, STRENGTH_WORD, injuryFee, injuryLabel, injuryTenths, attackOf, attackSkill, attrTenths, bestSkill, curveText, fightingSkill, mainSkill, gainSkillXp, improvisedAttack, leanText, maxHp, minStar, pickRace,
   rollBattleSkill, rollCurve, sortLeans, styleTrait, ticketShown, unitTicketStar, xpBar, syncLevel,
 } from '../roster';
 import { abilitiesRequest, ticketLine } from '../text';
@@ -66,7 +66,7 @@ const st = (x: number | undefined): string => (x == null ? '' : ` ${STAR_NUM(x)}
 /** A consumable's name: "Raise Cooking 3★", "Healing potion 3½★". Never "ticket" (the player-facing word is Unknown). */
 export function itemName(it: Item): string {
   switch (it.kind) {
-    case 'raise': return it.form === 'generic' ? `Raise any skill${st(it.star)}` : it.form === 'best' ? `Raise attack skill${st(it.star)}`
+    case 'raise': return it.form === 'generic' ? `Raise any skill${st(it.star)}` : it.form === 'best' ? `Raise main skill${st(it.star)}`
       : it.form === 'volatile' ? `Volatile raise${it.skill ? ` ${it.skill}` : ', any skill'}${st(it.star)}` : `Raise ${it.skill}${st(it.star)}`;
     case 'addSkill': return it.form === 'volatile' ? `Volatile Add a skill${st(it.star)}` : `Add a ${it.form} skill${st(it.star)}`;
     case 'skillXp': return it.form === 'specific' ? `${it.skill} XP${st(it.star)}` : it.form === 'random' ? `Random skill XP${st(it.star)}` : `Skill XP, any skill${st(it.star)}`;
@@ -85,12 +85,12 @@ export function itemText(it: Item): string {
   const x = it.star ?? 1, xp = xpOf(it);
   switch (it.kind) {
     case 'raise': {
-      if (it.form === 'best') return `+½★ to the skill the unit's attack is based on, up to ${STAR_NUM(x)}; level and XP kept`; // D-1120, D-1103 point 432
+      if (it.form === 'best') return `+½★ to the unit's main skill, up to ${STAR_NUM(x)}; level and XP kept`; // D-1120, D-1103 points 432, 1019
       const on = it.skill ?? 'a skill you pick';
       return it.form === 'volatile' ? `${on}: 50% +½★ (up to ${STAR_NUM(x)}), 50% −½★ (never below its minimum)` : `${on}: +½★, up to ${STAR_NUM(x)}; level and XP kept`;
     }
     case 'addSkill': return it.form === 'craft' ? `adds a random specific skill (fewer than ${P.inventory.craftMax} held), ${STAR_NUM(Math.max(1.5, x))} or better, at level 1`
-      : it.form === 'martial' ? `adds a random combat class to a unit with none, ${STAR_NUM(Math.max(1.5, x))} or better: it fights with it`
+      : it.form === 'martial' ? `adds a random combat skill to a unit with none, ${STAR_NUM(Math.max(1.5, x))} or better (it fights only with its main skill)`
       : `adds a random skill, ${STAR_NUM(Math.max(1.5, x))} or better, and removes a random other starred skill`;
     case 'skillXp': return `${xp} XP into ${it.form === 'specific' ? it.skill : it.form === 'random' ? 'a random held skill' : 'a skill you pick'} (past its star cap the XP is cut steeply); captives too`;
     case 'attrTrade': return '+1 to one attribute, −1 to another, leaning to even the unit out';
@@ -180,7 +180,8 @@ const floorStar = (k: SkillName): number => (isCommon(k) ? 1 : minStar(k));
 const held = (m: Merc): SkillName[] => ALL_SKILLS.filter(k => m.skills[k]);
 const starred = (m: Merc): SkillName[] => held(m).filter(k => !isCommon(k));
 /** D-1120, D-1103 point 432: the skill the unit's attack is based on: its fighting combat skill, else its improvised attack's skill (its best work skill, D-0631). */
-const attackSkill = (m: Merc): SkillName | undefined => { const f = m.battle[0]?.skill; return f && m.skills[f] ? f : held(m).length ? bestSkill(m) : undefined; };
+/** D-1103 point 1019: the main skill is fixed: Annul and Volatile Add never take it. */
+const removable = (m: Merc): SkillName[] => { const k = mainSkill(m); return starred(m).filter(z => z !== k); };
 const specificHeld = (m: Merc): number => SPECIFIC_SKILLS.filter(k => m.skills[k]).length;
 const whoOf = (m: Merc): string => `${m.name}${m.captive ? ' (captive)' : m.thrall ? ' (thrall)' : ''}`;
 const pct = (p: number): string => `${Math.round(p * 100)}%`;
@@ -233,10 +234,10 @@ export function itemTargets(s: GameState, key: string): UseTarget[] {
     case 'raise': {
       for (const m of units(s, false)) {
         if (it.skill) { row({ unit: m.id, skill: it.skill }, whoOf(m), `${whoOf(m)}: ${it.skill}`, raiseRow(m, it.skill, it)); continue; }
-        if (it.form === 'best') { // D-1120, point 432: the skill its attack is based on is the one target; at or above the item's star, dimmed
-          const k = attackSkill(m);
+        if (it.form === 'best') { // D-1120, points 432, 1019: the main skill is the one target; at or above the item's star, dimmed
+          const k = mainSkill(m);
           if (!k) row({ unit: m.id }, whoOf(m), whoOf(m), { ok: false, why: 'no skill', odds: '' });
-          else if (m.skills[k]!.star >= (it.star ?? 5)) row({ unit: m.id }, whoOf(m), `${whoOf(m)}: ${k}`, { ok: false, why: `attack skill ${k} already ${STAR_NUM(m.skills[k]!.star)}`, odds: '' });
+          else if (m.skills[k]!.star >= (it.star ?? 5)) row({ unit: m.id }, whoOf(m), `${whoOf(m)}: ${k}`, { ok: false, why: `main skill ${k} already ${STAR_NUM(m.skills[k]!.star)}`, odds: '' });
           else row({ unit: m.id, skill: k }, whoOf(m), `${whoOf(m)}: ${k}`, raiseRow(m, k, it));
           continue;
         }
@@ -252,9 +253,10 @@ export function itemTargets(s: GameState, key: string): UseTarget[] {
           add(specificHeld(m) >= P.inventory.craftMax ? { ok: false, why: `holds ${specificHeld(m)} specific skills (fewer than ${P.inventory.craftMax} only)`, odds: '' }
             : !left.length ? { ok: false, why: 'holds every specific skill', odds: '' } : { ok: true, why: null, odds: `one of ${left.length} specific skills it lacks, at random; star ${floor}` });
         } else if (it.form === 'martial') {
-          add(m.battle.length ? { ok: false, why: `already fights with ${m.battle[0]!.skill}`, odds: '' } : { ok: true, why: null, odds: `a random combat class (${BATTLE_SKILLS.join(', ')}: even odds); star ${floor}` });
+          const has = BATTLE_SKILLS.find(k => m.skills[k]); // D-1103 point 1019: a plain add (combat skills serve production too)
+          add(has ? { ok: false, why: `already holds ${has}`, odds: '' } : { ok: true, why: null, odds: `a random combat skill (${BATTLE_SKILLS.join(', ')}: even odds); star ${floor}` });
         } else {
-          const can = addable(m), lose = starred(m);
+          const can = addable(m), lose = removable(m);
           add(!can.length ? { ok: false, why: 'no skill left to add', odds: '' } : { ok: true, why: null, odds: `adds one of ${can.length} at random (star ${floor}); removes one of ${lose.length ? lose.join(', ') : 'none (no starred skill)'} at random` });
         }
       }
@@ -297,15 +299,15 @@ export function itemTargets(s: GameState, key: string): UseTarget[] {
       break;
     case 'annul':
       for (const m of units(s, false)) {
-        const ks = starred(m);
-        row({ unit: m.id }, whoOf(m), whoOf(m), ks.length ? { ok: true, why: null, odds: `removes one of ${ks.join(', ')} at random (${pct(1 / ks.length)} each)${m.battle.length ? `; if ${m.battle[0]!.skill} goes, the class falls back` : ''}` } : { ok: false, why: 'no starred skill', odds: '' });
+        const ks = removable(m); // D-1103 point 1019: never the main skill
+        row({ unit: m.id }, whoOf(m), whoOf(m), ks.length ? { ok: true, why: null, odds: `removes one of ${ks.join(', ')} at random (${pct(1 / ks.length)} each); never the main skill` } : { ok: false, why: 'no starred skill but the main one', odds: '' });
       }
       break;
   }
   return out;
 }
 /** The star an attack's mods roll at: its combat skill's, an improvised attack's its skill's (D-0631). */
-const attackStar = (m: Merc): number => (m.battle.length ? m.skills[m.battle[0]!.skill]?.star ?? 1 : m.skills[bestSkill(m)]?.star ?? 1);
+const attackStar = (m: Merc): number => m.skills[attackSkill(m)]?.star ?? 1;
 /** Volatile Add's pool: a starred skill it lacks (a combat one only while it holds fewer than two, D-0585). */
 const addable = (m: Merc): SkillName[] => [...(BATTLE_SKILLS.filter(k => m.skills[k]).length < 2 ? BATTLE_SKILLS : []), ...SPECIFIC_SKILLS].filter(k => !m.skills[k]);
 
@@ -315,16 +317,16 @@ const bgOf = (m: Merc): string => m.traits.find(t => t.kind === 'background')?.n
 const raceOf = (m: Merc): string => m.traits.find(t => t.kind === 'race')?.name ?? '';
 
 /**
- * After a skill is added or removed (Add a skill, Annul): the fighting skill still held keeps its attack; one gone gives the class to
- * the other combat skill (its new attack dealt, the AI's picks open) or, with none, the improvised attack returns (the artifact,
- * approved). A style trait follows its combat skill (D-0585), the fighting one's first.
+ * After a skill is added or removed (Add a skill, Annul): the fighting skill still held keeps its attack. D-1103 point 1019: only a
+ * combat main skill fights (the main skill is never removed), so a merc whose main skill is a work one keeps its improvised attack
+ * whatever combat skill it learns. A style trait follows its combat skill (D-0585), the fighting one's first.
  */
 function refreshCombat(s: GameState, m: Merc, r: RngState): void {
   const f = m.battle[0];
   if (f && !m.skills[f.skill]) m.battle = [];
   m.traits = m.traits.filter(t => t.kind !== 'style' || !t.skill || !!m.skills[t.skill]);
   if (!m.battle.length) {
-    const cs = BATTLE_SKILLS.filter(k => m.skills[k]), k = fightingSkill(m.skills, cs);
+    const main = mainSkill(m), k = main && isBattleSkill(main) && m.skills[main] ? main : undefined;
     if (k) {
       const b = rollBattleSkill(r, k, m.skills[k]!.star, bgOf(m), raceOf(m));
       b.open = true;
@@ -353,7 +355,7 @@ function applyUse(s: GameState, it: Stack, tg: ItemTarget, r: RngState, ev: Game
       return `${rl.name}: ${before} → ${modsLine(rl)}`;
     }
     case 'raise': {
-      const k = it.form === 'best' ? attackSkill(m!)! : tg.skill ?? pick(r, held(m!));
+      const k = it.form === 'best' ? mainSkill(m!)! : tg.skill ?? pick(r, held(m!)); // D-1103 point 1019: the main skill
       const sk = m!.skills[k]!, from = sk.star;
       if (sk.star >= x) return `${m!.name}'s ${k} is already ${STAR_NUM(sk.star)}: nothing happens`;
       if (it.form === 'volatile' && !chance(r, P.inventory.volatileUp)) {
@@ -369,13 +371,13 @@ function applyUse(s: GameState, it: Stack, tg: ItemTarget, r: RngState, ev: Game
         const k = weighted(r, BATTLE_SKILLS, c => P.roster.classWeight[c] ?? 1) as BattleSkill;
         u.skills[k] = { star: newStar(r, k, x), level: 1, xp: 0 };
         refreshCombat(s, u, r);
-        return `${u.name} learns ${k} at ${STAR_NUM(u.skills[k]!.star)}: it fights with it now (${u.battle[0]?.name ?? k})`;
+        return `${u.name} learns ${k} at ${STAR_NUM(u.skills[k]!.star)}`;
       }
       const pool = it.form === 'craft' ? SPECIFIC_SKILLS.filter(k => !u.skills[k]) : addable(u), k = pick(r, pool as SkillName[]);
       u.skills[k] = { star: newStar(r, k, x), level: 1, xp: 0 };
       let lost = '';
       if (it.form === 'volatile') {
-        const rm = starred(u).filter(z => z !== k);
+        const rm = removable(u).filter(z => z !== k);
         if (rm.length) { const z = pick(r, rm); delete u.skills[z]; lost = `; ${z} is gone`; }
       }
       refreshCombat(s, u, r);
@@ -411,7 +413,7 @@ function applyUse(s: GameState, it: Stack, tg: ItemTarget, r: RngState, ev: Game
       return `${u.name}'s ${was} is redone: ${nb.name}, ${nb.mods.length} mod${nb.mods.length === 1 ? '' : 's'}`;
     }
     case 'annul': {
-      const u = m!, k = pick(r, starred(u));
+      const u = m!, k = pick(r, removable(u));
       delete u.skills[k];
       refreshCombat(s, u, r);
       syncLevel(u, ev); // D-1094 point 33: the level follows the top skill left

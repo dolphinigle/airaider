@@ -59,6 +59,7 @@ export interface Merc {
   /** D-0911: a captive's or thrall's art key, fixed when the unit is made ("<race>-<gender>/thrall-<skill>"); it keeps that image for good,
    *  also when it converts to a merc (the designer: "captives that get CONVERTED to merc doesnt get heir image changes. images are generated once"). */
   art?: string;
+  main?: SkillName;        // D-1103 point 1019: the main skill, the one its art shows (its highest star once its picks land), fixed: its ability is built on it
   captive?: boolean;       // D-0428: a captive, free stock in the pens (or a met captive Stranger waiting): no Job, Terror, wage, needs, level or XP; absent on mercs and thralls
   // D-1096 points 21, 33, 48: a captive's (and a thrall's) Obedience, a captive-only skill trained at the Training Pit on Intimidation: a cap on
   // its other skills' levels, as Terror is a thrall's. Its star is the unit's star when made (Claude's: it trains as far as its best skill). Absent on a merc

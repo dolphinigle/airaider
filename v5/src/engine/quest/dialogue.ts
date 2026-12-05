@@ -4,7 +4,7 @@ import type { BarkOn, EncounterDialogue, GameEvent, GameState, Merc, NodeFacts, 
 import { findMerc, hash, hashPick, voiceExamples } from '../util';
 import { BATTLE_ITEM, type SkillName } from '../data';
 import { answers } from './items';
-import { avatarTitle, bestSkill, isAvatar } from '../roster';
+import { attackSkill, avatarTitle, isAvatar } from '../roster';
 import { injuryWords } from './foresee';
 import { checkChance, checker } from './run';
 
@@ -402,7 +402,7 @@ export function greetingOf(s: Pick<GameState, 'seed'>, m: Merc): string {
   if (held(m)) return '';
   if (m.greeting) return m.greeting;
   const key = `${s.seed}:${m.id}:greeting`, first = m.name.split(' ')[0] ?? m.name, t = tellingOf(m);
-  const skill: SkillName = m.battle[0]?.skill ?? bestSkill(m);
+  const skill: SkillName = attackSkill(m); // D-1103 point 1019
   const open = hashPick(`${key}:open`, OPENER[t === 'plain' ? 'dry' : VOICE[t] ?? 'dry']);
   return `${open.replace('{n}', first)} ${hashPick(`${key}:hook`, HOOK[skill])}`;
 }

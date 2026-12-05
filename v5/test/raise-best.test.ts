@@ -1,5 +1,5 @@
 // D-1120 (FT-035, D-1103 points 320, 432): the attack-skill raise, a fifth form of the Raise item: +½★ to the skill the unit's attack is
-// based on (its fighting combat skill, else its best work skill), up to its star; dimmed when that skill is at or above its star; a tier under the specific raise of its
+// based on (D-1103 point 1019: its main skill, "Raise main skill"), up to its star; dimmed when that skill is at or above its star; a tier under the specific raise of its
 // star; worth a specific raise of its star.
 import { describe, expect, it } from 'vitest';
 import { choices, itemValue, newGame, P, step } from '../src/engine';
@@ -17,15 +17,16 @@ function game(stars: Record<string, number>): { s: GameState; m: Merc } {
   s.screen = { name: 'base' };
   const m = s.roster.mercs[0]!;
   m.skills = Object.fromEntries(Object.entries(stars).map(([k, star]) => [k, { star, level: 5, xp: 7 }])) as Merc['skills'];
+  delete m.main; // D-1103 point 1019: the main skill is the top of these (a test sets its own)
   return { s, m };
 }
 const open = (s: GameState, it: Item): GameState => { giveItem(s, it); return { ...s, screen: { name: 'inventory', id: itemKey(it), from: 'base' } }; };
 const mine = (s: GameState, m: Merc, it: Item) => itemTargets(s, itemKey(it)).filter(t => t.target.unit === m.id);
 
-describe('D-1120, D-1103 point 432: Raise attack skill', () => {
+describe('D-1120, D-1103 points 432, 1019: Raise main skill', () => {
   it('names and text', () => {
-    expect(itemName(best(3))).toBe('Raise attack skill 3★');
-    expect(itemText(best(3))).toBe('+½★ to the skill the unit\'s attack is based on, up to 3★; level and XP kept');
+    expect(itemName(best(3))).toBe('Raise main skill 3★');
+    expect(itemText(best(3))).toBe('+½★ to the unit\'s main skill, up to 3★; level and XP kept');
   });
   it('no combat skill: targets the improvised attack\'s skill (the best work skill), never a weaker one', () => {
     const { s, m } = game({ Cooking: 3, Mining: 2, Nature: 1 }); m.battle = [];
@@ -33,8 +34,8 @@ describe('D-1120, D-1103 point 432: Raise attack skill', () => {
     expect(ts.map(x => [x.target.skill, x.ok])).toEqual([['Cooking', true]]);
     expect(ts[0]!.odds).toBe('Cooking 3★ → 3½★');
   });
-  it('a fighter: targets its fighting combat skill, even under a higher work skill', () => {
-    const { s, m } = game({ Melee: 2, Cooking: 3 }); m.battle = [{ ...(m.battle[0] ?? {}), skill: 'Melee' } as Merc['battle'][number]];
+  it('targets its main skill, even under a higher skill', () => {
+    const { s, m } = game({ Melee: 2, Cooking: 3 }); m.main = 'Melee'; m.battle = [{ ...(m.battle[0] ?? {}), skill: 'Melee' } as Merc['battle'][number]];
     const ts = mine(open(s, best(4)), m, best(4));
     expect(ts.map(x => [x.target.skill, x.ok])).toEqual([['Melee', true]]);
   });
@@ -43,7 +44,7 @@ describe('D-1120, D-1103 point 432: Raise attack skill', () => {
     const t = open(s, best(4)), ts = mine(t, m, best(4));
     expect(ts).toHaveLength(1);
     expect(ts[0]!.ok).toBe(false);
-    expect(ts[0]!.why).toBe('attack skill Cooking already 4★');
+    expect(ts[0]!.why).toBe('main skill Cooking already 4★');
     // a weaker skill is never a target, even below the cap
     expect(ts.some(x => x.target.skill === 'Mining')).toBe(false);
     const u = step(t, { t: 'useItem', key: itemKey(best(4)), unit: m.id, skill: 'Mining' });
@@ -53,7 +54,7 @@ describe('D-1120, D-1103 point 432: Raise attack skill', () => {
     const { s, m } = game({ Cooking: 3.5, Mining: 2 }); m.battle = [];
     const t = open(s, best(4));
     const c = choices(t).find(x => x.cmd.t === 'useItem' && 'unit' in x.cmd && x.cmd.unit === m.id);
-    expect(c?.label).toContain('Use Raise attack skill 4★ on');
+    expect(c?.label).toContain('Use Raise main skill 4★ on');
     const r = step(t, c!.cmd), after = r.state.roster.mercs[0]!.skills.Cooking!;
     expect(r.events.some(e => e.t === 'error')).toBe(false);
     expect(after).toEqual({ star: 4, level: 5, xp: 7 });
@@ -95,7 +96,7 @@ describe('D-1120, D-1103 point 432: Raise attack skill', () => {
   });
   it('the Inventory row (both UIs): its name, rarity and valid targets', () => {
     const { s } = game({ Cooking: 3 }), t = open(s, best(4)), row = inventoryView(t).find(x => x.key === itemKey(best(4)))!;
-    expect(row.name).toBe('Raise attack skill 4★');
+    expect(row.name).toBe('Raise main skill 4★');
     expect(row.word).toBe('Epic+');
     expect(row.targets).toBeGreaterThan(0);
   });

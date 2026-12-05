@@ -29,7 +29,7 @@ Consolidated D-0389: mercs/Thralls keep real level/EXP, effective level = min(re
 
 ## Classes
 
-A merc has 0, 1 or 2 combat skills; only the higher star fights (a tie: the first rolled), and it is the merc's class (D-0556 item 1, D-0585). A second combat skill has no place in a fight, the estimate or the matchups; it counts outside fights like any skill ([mercs.md](mercs.md)). Its level is the skill's effective level × its attribute factor ([mercs.md](mercs.md)). **A merc fights with one ability, from the one ability set foes use** (R102, D-1103 points 165-166; the build D-1109): its damage a second is R94's (wpDps × base WP × traits × relic), its hit that × the ability's cooldown, and the ability's parts take their shares of it.
+A merc has 0, 1 or 2 combat skills. **Its ability is built on its main skill** (D-1103 point 1019): the skill its art shows, its highest star once its picks land, then fixed (marked MAIN on its card; no item removes it). A combat main skill fights and is the merc's class (D-0556 item 1); a work main skill fights improvised with it at half effectiveness (D-0631), even when the merc holds a combat skill. A combat skill that is not the main one has no place in a fight, the estimate or the matchups; it counts outside fights like any skill ([mercs.md](mercs.md)). Its level is the skill's effective level × its attribute factor ([mercs.md](mercs.md)). **A merc fights with one ability, from the one ability set foes use** (R102, D-1103 points 165-166; the build D-1109): its damage a second is R94's (wpDps × base WP × traits × relic), its hit that × the ability's cooldown, and the ability's parts take their shares of it.
 
 | Class | Attribute | Its rule (both UIs; the fight call reads its first clause) | Place in the squad (D-0583) | Its pool (point 166) |
 |---|---|---|---|---|
@@ -187,7 +187,7 @@ None.
 6. Melee has no class Tough (D-1103 point 22; Guarded Strike takes 40% less); Ranged is never dodged and never touches; Magic hits every foe with its element, the AI's pick of two dealt (D-0562); Spirit's hit is Spirit (D-0633) and its help rides on it, never reaching a Spirit merc (D-0556).
 7. The abilities are the Foe Archetypes page's, one set for foes and mercs, played through one `use` (R102, D-1109).
 8. Mods: at most 5, at most one conversion, never to the attack's own type; no Leech; D-0561 item 4's exclusions hold (D-0294, D-0556).
-9. A merc has 0, 1 or 2 combat skills and only the higher star fights; a merc with none improvises with its best skill: an ability from its class pool at half effectiveness (D-0556 item 1, D-0585, D-0631).
+9. A merc has 0, 1 or 2 combat skills; only a combat main skill fights; a merc whose main skill is a work one improvises with it: an ability from its class pool at half effectiveness (D-0556 item 1, D-0585, D-0631, D-1103 point 1019).
 10. The clock starts at 30 s (40 s with a boss) with an event, and grows every foe hit 9% a second past it (D-0575); a fight at 240 s is lost (D-0561 item 6).
 11. A sure hit is never cut by Evasive; Evasive cuts the next hit on a foe by 75% and renews every 4 s (D-0295).
 12. Foes never dodge; a merc's dodge is rolled per hit it takes (D-0293, D-0315).

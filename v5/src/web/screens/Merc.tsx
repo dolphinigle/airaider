@@ -10,7 +10,7 @@ import { displayedEpithet, earnedEpithets, withEpithet } from '../../engine/name
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, Command, GameState, Merc, StepResult } from '../../engine/types';
 import { ATTRS, ATTR_NAME, JOBS, raceLabel, traitGlyph, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
-import { originText } from '../../engine/index';
+import { mainSkill, originText } from '../../engine/index';
 import {
   controlView, defianceOf,
   P, awayIds, jobOf, TYPE_GLYPH, quartersPicks, abilityLevel, attrEffects, attrTenths, attrText, captivePrice, marketSale, captiveWants, lessonsFor, lessonStatus, skillXpNeed, costView, effLevel, fightMerc,
@@ -284,7 +284,8 @@ function StarUp({ s, r, c, send }: { s: GameState; r: StarUpRow; c?: Choice; sen
 }
 
 function Skills({ s, cs, send, m, max }: Cs & { m: Merc; max?: number }) {
-  const keys = (Object.keys(m.skills) as SkillName[]).sort((a, b) => Number(isBattleSkill(b)) - Number(isBattleSkill(a)) || m.skills[b]!.star - m.skills[a]!.star || m.skills[b]!.level - m.skills[a]!.level).slice(0, max);
+  const main = mainSkill(m); // D-1103 point 1019: the main skill first, marked
+  const keys = (Object.keys(m.skills) as SkillName[]).sort((a, b) => Number(b === main) - Number(a === main) || Number(isBattleSkill(b)) - Number(isBattleSkill(a)) || m.skills[b]!.star - m.skills[a]!.star || m.skills[b]!.level - m.skills[a]!.level).slice(0, max);
   const rows = new Map(starUpRows(s, m).map(r => [r.skill, r]));
   const open = starUpOpen(s);
   const [lit, setLit] = useState<SkillName | null>(null); // a tap on a touch screen lights the skill's attribute until the next tap
@@ -300,14 +301,16 @@ function Skills({ s, cs, send, m, max }: Cs & { m: Merc; max?: number }) {
         sb.need != null ? `XP ${r1(sb.xp)} / ${sb.need}` : 'top level',
         xpBoostText(m, k) || null, // D-1158
         sb.frozen ? 'XP stops: above what Morale supports' : sb.full ? 'bar full: held for the next level' : null,
-        idle ? 'Combat skill: does not fight (the higher star fights); counts for Jobs and checks' : isBattleSkill(k) ? 'Battle skill' : null,
+        k === main ? 'Main skill: its ability is built on it; fixed' : null,
+        idle ? 'Combat skill: does not fight (only the main skill fights); counts for Jobs and checks' : isBattleSkill(k) ? 'Battle skill' : null,
       ];
       return (
-        <div key={k} className={`mc-skill${isBattleSkill(k) ? ' battle' : ''}${idle ? ' idle' : ''}${lit === k ? ' lit' : ''}`} data-attr={a} data-skill={k}>
+        <div key={k} className={`mc-skill${isBattleSkill(k) ? ' battle' : ''}${idle ? ' idle' : ''}${k === main ? ' main' : ''}${lit === k ? ' lit' : ''}`} data-attr={a} data-skill={k}>
           <span className="mc-sk" tabIndex={0} {...tip(lines)} onPointerUp={e => { if (e.pointerType !== 'mouse') setLit(l => (l === k ? null : k)); }}>
             <span className="mc-sic" aria-hidden="true"><SkillIcon skill={k} /></span>
             <small className="mc-sattr" data-attr={a} aria-hidden="true">{a}</small>
             <StarRow n={v.star} size="xs" tip={false} />
+            {k === main && <small className="mc-main" data-testid="main-skill">MAIN</small>}
             {idle && <small className="mc-nofight">no fight</small>}
             <span className="mc-sbars">
               <Gauge tone="plain" value={v.level} max={v.star >= 5 ? Math.max(v.level, 1) : Math.max(cap, v.level)} label={t < v.level ? `${t}/${v.level}` : `${v.level}`} />

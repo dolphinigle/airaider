@@ -10,7 +10,7 @@ import { withEpithet } from '../../engine/names/epithets';
 import { useState } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
 import { ABILITY_WORDS, JOBS, isWorkSkill } from '../../engine/data';
-import { P, awayIds, bestSkill, fighterView, controlView, hungerStatus, improvisedText, injuryLabel, jobOf, levelGate, maxHp, power, skillAttrText, styleText, trainedLevel, unitStar, xpBar } from '../../engine/index';
+import { P, awayIds, improvisedSkill, fighterView, controlView, hungerStatus, improvisedText, injuryLabel, jobOf, levelGate, maxHp, power, skillAttrText, styleText, trainedLevel, unitStar, xpBar } from '../../engine/index';
 import { SKILL_ICON, classIcon, buildingImg, findChoice, initials } from '../look';
 import { SkillStars } from '../icons';
 import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, Tabs, num, tip, type BadgeSpec } from '../kit';
@@ -55,8 +55,8 @@ function Peek({ s, m }: { s: GameState; m: Merc }) {
     <span className="ro-peek" aria-hidden="true">
       <span className="ro-prow">
         {m.battle.map(b => <Chip key={b.skill} size="sm" icon={<SkillIcon skill={b.skill} />} n={trainedLevel(m, b.skill)} tip={[`${b.skill}: ${b.name}`, `${m.skills[b.skill]?.star ?? 0}★ · ${ABILITY_WORDS[b.ability] ?? ''}`, nums, ...mods, skillAttrText(b.skill), styleText(m)]} />)}
-        {!m.battle.length && m.improvised && <Chip size="sm" icon={<SkillIcon skill={bestSkill(m)} />} n={trainedLevel(m, bestSkill(m))} text="improvised"
-          tip={[`${m.improvised.skill}: ${m.improvised.name}`, `${ABILITY_WORDS[m.improvised.ability] ?? ''}`, nums, ...mods, `Improvised with ${bestSkill(m)}: ${improvisedText()}`]} />}
+        {!m.battle.length && m.improvised && <Chip size="sm" icon={<SkillIcon skill={improvisedSkill(m)} />} n={trainedLevel(m, improvisedSkill(m))} text="improvised"
+          tip={[`${m.improvised.skill}: ${m.improvised.name}`, `${ABILITY_WORDS[m.improvised.ability] ?? ''}`, nums, ...mods, `Improvised with ${improvisedSkill(m)}: ${improvisedText()}`]} />}
       </span>
       <span className="ro-prow">
         {bestWork(m).map(k => {

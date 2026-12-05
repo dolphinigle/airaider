@@ -132,6 +132,9 @@
 .mc-skill.battle { border-left-color: var(--bad); }
 .mc-skill.battle.idle { border-left-style: dashed; }
 .mc-nofight { flex: none; font-size: var(--t-xs); color: var(--muted); white-space: nowrap; }
+/* D-1103 point 1019: the main skill (its ability is built on it, fixed) */
+.mc-main { flex: none; font: 800 var(--t-xs) var(--body); color: var(--panel); background: var(--gold); border-radius: var(--r-sm); padding: 0 var(--s1); white-space: nowrap; }
+.mc-skill.main { box-shadow: inset 3px 0 0 var(--gold); }
 .mc-sk { flex: 1; display: flex; align-items: center; gap: var(--s2); min-width: 0; }
 .mc-sattr { flex: none; width: 3ch; text-align: center; }
 .mc-skill.lit .mc-sk, .mc-sk:focus-visible { background: color-mix(in srgb, var(--ac) 10%, transparent); border-radius: var(--r-sm); }

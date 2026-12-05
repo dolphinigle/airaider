@@ -10,7 +10,7 @@ import { P, workW } from '../params';
 import { seedRng, type RngState } from '../rng';
 import { ABILITY_WORDS, BATTLE_ITEM, CLASS_RULE, PASSIVE_MODS, isPassive, SKINNED, TOUCHED, typeLabel, type BattleItemDef, type BattleMod, type BattleSkill, type DamageType, type SkillName } from '../data';
 import type { FightEstimate, FightInput, FightMerc, Foe, GameState, Merc, Quest, QuestEstimate, Sims, WeirdMod } from '../types';
-import { abilityLevel, attackOf, bestSkill, dealtStar, hasTrait, injuryFee, injuryStarText, maxHp, styleOf, workingLevel } from '../roster';
+import { abilityLevel, attackOf, attackSkill, dealtStar, improvisedSkill, hasTrait, injuryFee, injuryStarText, maxHp, styleOf, workingLevel } from '../roster';
 import { startHpShare } from '../events/read';
 import { abilityCd, abilityOf, MERC_USER, partsOf, ruleOf } from './abilities';
 import { balancedMerc, dealLine, defaultFoeName, effectiveness } from './foes';
@@ -47,7 +47,8 @@ export function fightMerc(_s: GameState, m: Merc, hp: number): FightMerc {
   const F = P.fight, T = F.traits, AM = P.foes.abilityMods, b = attackOf(m)!, improvised = !m.battle.length;
   const has = (n: string): boolean => b.mods.some(x => x.mod === n);
   const tall = hasTrait(m, 'Tall'), short = hasTrait(m, 'Short');
-  const skill = improvised ? bestSkill(m) : b.skill, level = abilityLevel(m, skill);
+  const skill = improvised ? improvisedSkill(m) : b.skill, // D-1103 point 1019: its main skill's
+    level = abilityLevel(m, skill);
   const relic = m.worn?.damage ?? 0; // D-1237: its held relic's Damage mod, if it works today
   const dps = F.wpDps * workW(level) * (1 + (tall ? T.tallDamage : 0) + (short ? T.shortDamage : 0)) * (1 + relic) * (improvised ? F.improvised : 1);
   const cd = abilityCd(b.ability);
@@ -103,7 +104,7 @@ export function fightLine(s: GameState, ms: Merc[], hp: Record<string, number>, 
  * ability is BASED on athletics"; "the 4x damage is only for the athletic merc"). A race mod: it is of the race.
  */
 export const answersWeird = (m: Merc, w: WeirdMod): boolean =>
-  w.kind === 'skill' ? (m.battle.length ? attackOf(m)!.skill : bestSkill(m)) === w.skill : m.traits.some(t => t.kind === 'race' && t.name === w.race);
+  w.kind === 'skill' ? attackSkill(m) === w.skill : m.traits.some(t => t.kind === 'race' && t.name === w.race);
 /**
  * D-1124 (D-1103 points 402-407, 962): a merc's fight entry on a faction quest with a weird mod: the squad deals x P.factionDeals.weirdSquad
  * (40% less); a merc that answers it (its ability is built on the skill, or it is of the race) hits x weirdAnswer on top (x2.4 net).

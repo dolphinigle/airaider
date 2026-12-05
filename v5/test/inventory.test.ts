@@ -150,9 +150,11 @@ describe('each consumable (D-0972, D-0973, the artifact)', () => {
     const t = warehouse(); const w = merc(t, 1);
     w.battle = []; for (const k of ['Melee', 'Ranged', 'Magic', 'Spirit'] as const) delete w.skills[k];
     const r = use(t, { kind: 'addSkill', form: 'martial', star: 2 }, x => x.target.unit === w.id), after = merc(r.s, 1);
-    expect(after.battle).toHaveLength(1);
-    expect(after.skills[after.battle[0]!.skill]!.star).toBeGreaterThanOrEqual(2);
-    expect(after.improvised).toBeUndefined();
+    // D-1103 point 1019: a plain add: its main skill (a work one) still sets its attack, improvised
+    const k = (['Melee', 'Ranged', 'Magic', 'Spirit'] as const).find(x => after.skills[x])!;
+    expect(after.skills[k]!.star).toBeGreaterThanOrEqual(2);
+    expect(after.battle).toHaveLength(0);
+    expect(after.improvised).toBeDefined();
     expect(merc(warehouse(), 0).id).toBe(m.id);
   });
   it('volatile Add removes another starred skill; Annul removes one and the class falls back', () => {

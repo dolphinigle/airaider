@@ -46,7 +46,7 @@ describe('D-1103 point 333: the ladder\'s reward table', () => {
     expect(s.inv!.stacks.some(st => st.kind === 'reroll' && st.star === parseItem(x)!.star)).toBe(true);
     const [kr, xr] = table.find(([, x]) => x.startsWith('item:raise:best'))!;
     expect(rungFor(s, kr).item).toEqual(parseItem(xr));
-    expect(rungFor(s, kr).text).toContain('Raise attack skill');
+    expect(rungFor(s, kr).text).toContain('Raise main skill');
   });
   it('the 2★ generic raise (the ladder\'s only) reads a tier under the 2½★\'s', () => {
     const t25 = itemTierOf({ kind: 'raise', form: 'generic', star: 2.5 }), t2 = itemTierOf({ kind: 'raise', form: 'generic', star: 2 });
