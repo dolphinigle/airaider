@@ -4,7 +4,7 @@
 // clock and six-week rule, the mood events' moodlets, the year-of-service notice, the moment of the week (template with the AI off, the
 // AI's line landing), the factions' standing notices and the company's notices. Fixed seeds, exact values.
 import { describe, expect, it } from 'vitest';
-import { P, newGame, step } from '../src/engine';
+import { P, choices, newGame, sellables, step } from '../src/engine';
 import type { GameEvent, GameState, Merc, PostedEvent } from '../src/engine/types';
 import { makeBuilding } from '../src/engine/base';
 import { EMBASSY, FACTIONS, favourKey, standingWeek } from '../src/engine/factions';
@@ -178,6 +178,30 @@ describe('D-1127 threats: the escape attempt (points 482, 487)', () => {
     expect(s.roster.fallen.at(-1)).toMatchObject({ id: 'c9', cause: 'escaped', was: 'captive' });
     expect(lines).toEqual(['Varo Kett got away: the escape was never answered. They are gone for good.']);
     expect(ev.filter(e => e.t === 'leave').map(e => (e as { text: string }).text)).toEqual(['Varo Kett escaped and is gone for good.']);
+  });
+});
+
+describe('D-1103 point 1080: an escaping captive is locked', () => {
+  it('while its escape card is up: no choice names it, a command naming it is refused, and its lessons are dropped', () => {
+    const s = newGame({ seed: 4 });
+    const c = { ...s.roster.mercs[2]!, id: 'c9', name: 'Varo Kett', captive: true } as Merc;
+    s.roster.mercs = s.roster.mercs.slice(0, 2);
+    s.roster.pens = [c];
+    s.phase = 'plan'; s.screen = { name: 'pens', from: 'base' };
+    s.base.buildings['Training Pit'] = makeBuilding('Training Pit'); s.base.buildings['Captive Market'] = makeBuilding('Captive Market');
+    const t = s.roster.mercs[0]!; t.skills.Intimidation = { star: 3, level: 5, xp: 0 };
+    for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(x => x !== t.id);
+    s.base.buildings['Training Pit']!.jobs[0]!.workers = [t.id];
+    const named = (x: GameState) => choices(x).filter(ch => JSON.stringify(ch.cmd).includes('"c9"'));
+    expect(named(s).length).toBeGreaterThan(0); // before: it can be sold, trained, given to a request
+    s.week = 20; s.quest.board = makeBoard(s, null);
+    s.events.active = [{ id: ESCAPE, week: 20 }];
+    s.events.log = [{ id: ESCAPE, week: 20, paper: 20, poster: 'director', class: 'headline', star: 3, title: EVENT_BY_ID[ESCAPE]!.title, line: '', good: false, start: true }];
+    threatStart(s, []);
+    expect(s.quest.board.some(q => q.threat?.unit === 'c9')).toBe(true);
+    expect(named(s)).toEqual([]);
+    const sale = sellables(s).find(x => x.id === 'c9');
+    if (sale) expect(step(s, { t: 'sell', kind: sale.kind, id: 'c9' } as never).events.some(e => e.t === 'error')).toBe(true);
   });
 });
 

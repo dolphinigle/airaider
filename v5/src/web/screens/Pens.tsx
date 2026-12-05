@@ -70,7 +70,7 @@ function CaptiveCard({ s, cs, send, c }: Cs & { c: Merc }) {
   const open = cs.find(x => x.cmd.t === 'open' && x.cmd.screen === 'merc' && x.cmd.id === c.id);
   const skills = ALL_SKILLS.filter(k => c.skills[k]).sort((a, b) => c.skills[b]!.star - c.skills[a]!.star || c.skills[b]!.level - c.skills[a]!.level);
   const who = c.traits.filter(t => WHO.includes(t.kind)), traits = c.traits.filter(t => !WHO.includes(t.kind));
-  const price = captivePrice(c), sale = marketSale(c);
+  const price = captivePrice(c), sale = marketSale(c), run = s.quest.board.find(q => q.threat?.kind === 'escape' && q.threat.unit === c.id);
   return (
     <div className="pn-card" data-testid="captive">
       <span className="pn-face">
@@ -81,11 +81,15 @@ function CaptiveCard({ s, cs, send, c }: Cs & { c: Merc }) {
         <span className="pn-skills"><ObedienceTile s={s} c={c} />{skills.map(k => <SkillTile key={k} s={s} c={c} k={k} />)}</span>
         {traits.length > 0 && <span className="pn-traits">{traits.map((t, i) => <span key={i} className="pn-ti" {...tip([t.name, t.kind])}><TraitArt kind={t.kind} name={t.name} /></span>)}</span>}
         <span className="pn-worth"><Chip size="sm" icon="💰" n={price} tone="gold" tip={['Worth', `${price} gold: its star and the XP its skills hold`, 'a Broker\'s Hall request pays all of it and a bonus']} /></span>
-        <p className={note ? 'warnline' : 'note'} data-testid="captive-convert">⛓ {note || captiveConvertHint(s, c)}</p>
-        <span className="pn-acts">
-          <ChoiceBtn c={sell} send={send} kind="small" title={sell?.label}>🪙{sale} Sell</ChoiceBtn>
-          {!note && <ConvertButtons s={s} cs={cs} send={send} c={c} />}
-        </span>
+        {run // D-1103 point 1080: on the run, nothing can be done with it until its escape card is won
+          ? <p className="warnline" data-testid="captive-escaping">🏃 On the run: win "{run.title}" on the board to catch {c.name}; left or lost, {c.name} is gone for good.</p>
+          : <>
+            <p className={note ? 'warnline' : 'note'} data-testid="captive-convert">⛓ {note || captiveConvertHint(s, c)}</p>
+            <span className="pn-acts">
+              <ChoiceBtn c={sell} send={send} kind="small" title={sell?.label}>🪙{sale} Sell</ChoiceBtn>
+              {!note && <ConvertButtons s={s} cs={cs} send={send} c={c} />}
+            </span>
+          </>}
       </div>
     </div>
   );

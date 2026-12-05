@@ -70,6 +70,8 @@ export function captiveSkillsText(c: Merc): string {
 
 /** D-0428 (ui-ai.md Pens: "opens its card"): a captive card's status line, both UIs: in the pens, its price, its Obedience. */
 export function captiveStatus(s: GameState, c: Merc): string {
+  const run = s.quest.board.find(q => q.threat?.kind === 'escape' && q.threat.unit === c.id); // D-1103 point 1080: locked while on the run
+  if (run) return `Captive ${starText(unitStar(c))} · ON THE RUN: broke out and hiding; nothing can be done with ${c.name} until the escape card "${run.title}" is won (left or lost, ${c.name} is gone for good).`;
   return `Captive ${starText(unitStar(c))} in the pens (${PENS}) · Lv ${c.level} · Obedience ${c.obedience?.level ?? 1} · worth ${captivePrice(c)}g (the Captive Market pays ${marketSale(c)}g) · train it at the ${PIT}, fill a Broker's Hall request or sell it. ${captiveConvertNote(s, c) ? `${captiveConvertNote(s, c)}.` : captiveConvertHint(s, c)}`;
 }
 

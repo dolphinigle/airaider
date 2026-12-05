@@ -1306,6 +1306,13 @@ export function removeUnit(s: GameState, id: string, cause: 'dismissed' | 'hunge
  * D-1127 (D-1103 point 482): a captive or thrall whose escape attempt was not stopped is gone for good (the one event that can cost a
  * unit): out of the pens (its lessons with it) or out of its Job and room; its card kept. False when it is no longer held.
  */
+/** D-1103 point 1080: a captive or thrall breaks out (its escape card dealt): it leaves its lessons, its Job and the squad at once; while
+ *  the card is up no choice or command touches it (engine index escapingIds); caught, it is back as it was, with no work set. */
+export function breakOut(s: GameState, id: string): void {
+  dropLessons(s, id);
+  for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(x => x !== id);
+  s.quest.plan.squad = s.quest.plan.squad.filter(x => x !== id);
+}
 export function escapeUnit(s: GameState, id: string, ev: GameEvent[]): boolean {
   const ro = s.roster, c = ro.pens.find(x => x.id === id), th = ro.thralls.find(x => x.id === id), m = c ?? th;
   if (!m) return false;

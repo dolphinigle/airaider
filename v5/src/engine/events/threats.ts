@@ -18,7 +18,7 @@ import { raceWord } from '../data';
 import { FACTIONS, factionsInDebt, favour, originOf } from '../factions';
 import { runningRelations, shapeName } from '../factions/relations';
 import { makeThreatQuest, questDir, questLocation, questValue } from '../quest/board';
-import { escapeUnit } from '../roster';
+import { breakOut, escapeUnit } from '../roster';
 import { dropMoodlet, giveMoodlet } from '../relations/moodlets';
 import { familyOf, genderOf, kinName, kinTie, raceOf } from '../relations/kin';
 import { isCouple, pairOf } from '../relations';
@@ -85,7 +85,7 @@ export function threatStart(s: GameState, ev: GameEvent[]): void {
     if (!s.quest.board.some(q => q.threat?.kind === 'debt' && q.threat.faction === f.id) && chance(s.rng, T.debtChance)) specs.push({ kind: 'debt', due: due(T.raidWeeks), faction: f.id });
   }
   const escaped = st.active.some(a => a.id === ESCAPE), held = [...(s.roster.pens ?? []), ...s.roster.thralls];
-  if (escaped && held.length) { const u = pick(s.rng, held); specs.push({ kind: 'escape', due: due(T.escapeWeeks), unit: u.id, name: u.name }); }
+  if (escaped && held.length) { const u = pick(s.rng, held); specs.push({ kind: 'escape', due: due(T.escapeWeeks), unit: u.id, name: u.name }); breakOut(s, u.id); } // point 1080
   for (const t of specs) {
     const q = makeThreatQuest(s, t);
     Object.assign(q, threatText(s, q));

@@ -179,10 +179,19 @@ export function newGame(opts: NewGameOpts): GameState {
   return s;
 }
 
+/** D-1103 point 1080 (the designer: "when a captive is doing escape attempt they should not be sellable or otherwise interactable"): the
+ *  captives and thralls whose escape card is on the board. */
+export const escapingIds = (s: GameState): Set<string> =>
+  new Set(s.quest.board.flatMap(q => (q.threat?.kind === 'escape' && q.threat.unit ? [q.threat.unit] : [])));
+/** Does a command name one of `ids` (any of its string values, or a string in an array value)? */
+const namesAny = (cmd: Command, ids: Set<string>): boolean =>
+  ids.size > 0 && Object.values(cmd as Record<string, unknown>).some(v => (typeof v === 'string' && ids.has(v)) || (Array.isArray(v) && v.some(x => typeof x === 'string' && ids.has(x))));
+
 /** Never mutates its input: clones, applies, returns. An illegal command → an error event and the state unchanged.
  *  `listed`: choices(input), when the caller has just listed them (the bench), so the check does not list them a second time. */
 export function step(input: GameState, cmd: Command, listed?: Choice[]): StepResult {
-  const key = cmdKey(cmd);
+  const key = cmdKey(cmd), away = escapingIds(input);
+  if (namesAny(cmd, away)) return { state: input, events: [{ t: 'error', text: 'That unit has broken out: catch it first (the escape card on the board).' }] }; // point 1080
   if (!OUTSIDE_CHOICES.has(cmd.t) && !(listed ?? choices(input)).some(c => c.cmd.t === cmd.t && cmdKey(c.cmd) === key)) {
     return { state: input, events: [{ t: 'error', text: `Illegal command: ${JSON.stringify(cmd)}` }] };
   }
@@ -220,5 +229,6 @@ export function step(input: GameState, cmd: Command, listed?: Choice[]): StepRes
 
 /** Every legal command right now: the open screen's system choices first, navigation last. */
 export function choices(s: GameState): Choice[] {
-  return [...questChoices(s), ...baseChoices(s), ...rosterChoices(s), ...contractsChoices(s), ...brokerChoices(s), ...inventoryChoices(s), ...factionsChoices(s), ...weekChoices(s)]; // ids are unique across modules (test/engine.test.ts)
+  const away = escapingIds(s); // point 1080: nothing touches a unit on the run
+  return [...questChoices(s), ...baseChoices(s), ...rosterChoices(s), ...contractsChoices(s), ...brokerChoices(s), ...inventoryChoices(s), ...factionsChoices(s), ...weekChoices(s)].filter(c => !namesAny(c.cmd, away)); // ids are unique across modules (test/engine.test.ts)
 }
