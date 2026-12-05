@@ -8,6 +8,7 @@ import type { BuildingState, FlowLine, GameEvent, GameState, Merc, ReportSkillXp
 import { P, rowPay, stepTarget } from '../params';
 import { worldLevel, worldSquad } from '../quest/board';
 import { stallFamilies } from '../base/stall';
+import { setMoraleProjector } from '../base/training';
 import { holdOrder, boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungReward, rungsPaid, relicMorale, RELIQUARY, graceLine, graceView, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialUnits, placeTier, prestigeCovers } from '../base/rules';
 import { OWN_NODE, goodValue, inputUnits, isPrestigeBuilding, needItems } from '../base/tree';
@@ -87,6 +88,7 @@ export function assignEffect(s: GameState, unit: string, building: string, job: 
 export function previewMorale(s: GameState): Record<string, number> {
   return projectWeek(s).morale;
 }
+setMoraleProjector(previewMorale); // D-1103 point 1088: the lessons read next week's Morale through it (base/training)
 
 export interface LevelGate {
   level: number;

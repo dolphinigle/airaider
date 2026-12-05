@@ -29,7 +29,6 @@ import { err, findUnit, idNum, info, round1 } from '../util';
 import { loanedOut } from '../contracts/read';
 import { activeNodes, activeSlots, jobsOf } from './rules';
 import { workerWp } from './wp';
-import { previewMorale } from '../week/views';
 
 /**
  * D-1103 point 1088 (the designer: "training grounds training should use the target's next week's morale cap, if any"): a lesson reads the
@@ -37,11 +36,14 @@ import { previewMorale } from '../week/views';
  * the current one only inside that projection itself (no recursion) or when no projection can be made.
  */
 let projecting = false;
+/** week/views registers previewMorale here (a direct import would make a module cycle: week imports base). */
+let project: ((s: GameState) => Record<string, number>) | null = null;
+export const setMoraleProjector = (f: (s: GameState) => Record<string, number>): void => { project = f; };
 const nextMoraleOf = new WeakMap<GameState, Record<string, number>>();
 function nextMorale(s: GameState): Record<string, number> | null {
-  if (projecting) return null;
+  if (projecting || !project) return null;
   let m = nextMoraleOf.get(s);
-  if (!m) { projecting = true; try { m = previewMorale(s); } catch { m = {}; } finally { projecting = false; } nextMoraleOf.set(s, m); }
+  if (!m) { projecting = true; try { m = project(s); } catch { m = {}; } finally { projecting = false; } nextMoraleOf.set(s, m); }
   return m;
 }
 /** resolveWeek's first step: next week's Morale read once from the plan, before the week changes the state it reads (point 1088). */
