@@ -680,8 +680,8 @@ export function workDoes(s: GameState, name: string): string[] | null {
   // The designer, 2026-11-15: "buildings like market, training grounds, contract office should explain what WP does" (D-0664)
   const pc0 = (x: number): string => `${Math.round(x * 100)}%`;
   if (name === 'Training Ground' || name === 'Training Pit') return [ // D-1094 points 30, 32, 36a; D-1096 points 22, 40 (captives.md section 3)
-    `One trainee at a time${name === 'Training Pit' ? ' (a captive or a thrall)' : ' (a merc)'}; a second Trainer place opens at tier 3. A Trainer works at the skill it teaches${name === 'Training Pit' ? ' (Obedience on Intimidation)' : ''}, and its work becomes ${P.training.xpPerWp} skill XP a week for every point, up to its own level in that skill.`,
-    ...(name === 'Training Pit' ? [`Obedience caps a captive's other skills: train it first. This week's lessons: ${pitXp(s)} skill XP.`] : ['More work teaches faster; two Trainers on one trainee add their XP.']),
+    `One trainee at a time${name === 'Training Pit' ? ' (a captive or a thrall)' : ' (a merc)'}; a second Trainer place opens at tier 3. A Trainer works at the skill it teaches${name === 'Training Pit' ? ' (a captive\'s Obedience on Intimidation)' : ''}, and its work becomes ${P.training.xpPerWp} skill XP a week for every point, up to its own level in that skill.`,
+    ...(name === 'Training Pit' ? [`Every captive request asks Obedience at its level (a thrall has none). It also makes a captive a thrall (a Trainer with any Intimidation, 1 week) or wins it over as a merc (any Trainer, more weeks). This week's lessons: ${pitXp(s)} skill XP.`] : ['More work teaches faster; two Trainers on one trainee add their XP.']),
   ];
   if (name === 'Contracts Office') {
     return [ // D-1019, D-1035; D-1096 point 38: no Job

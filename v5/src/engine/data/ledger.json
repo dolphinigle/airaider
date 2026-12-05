@@ -6503,7 +6503,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "The thralls' Wellbeing, served with nobody in it. A captive becomes a thrall or a merc in the Training Pit's Obedience lesson (the Warden, its Captive place and the Interrogation Room went with that)."
+   "note": "The thralls' Wellbeing, served with nobody in it. A captive becomes a thrall or a merc in its own Training Pit lesson (the Warden, its Captive place and the Interrogation Room went with that)."
   },
   {
    "category": "Captives",
@@ -6864,7 +6864,7 @@
    "jobs": [
     {
      "name": "Trainer",
-     "skill": "Intimidation; works at the skill it teaches (Obedience on Intimidation); mercs only",
+     "skill": "Intimidation; works at the skill it teaches (a captive's Obedience on Intimidation); any merc; mercs only",
      "slots": 2,
      "note": "slot 2 at T3"
     }
@@ -6901,7 +6901,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "Captives and thralls never learn Intimidation. A captive's Obedience lesson can also make it a thrall (that lesson week) or win it over as a merc (1 + slope x (1 - the Trainer's work / its Resistance) weeks), with no upgrade."
+   "note": "Captives and thralls never learn Intimidation here; a thrall has no Obedience. A captive's conversion is a lesson of its own: make a thrall (a Trainer with any Intimidation, works it; 1 week) or win it over as a merc (the Trainer's best work skill; 1 + slope x (1 - that work / its Resistance) weeks), with no upgrade."
   },
   {
    "category": "Quest and other",

@@ -1,5 +1,5 @@
 // Writes a game with the Prison (the pens, D-1063) holding three captives, the Training Pit with a Trainer at work, Captive
-// Quarters with a free cell (D-1188: a captive becomes a thrall or a merc in the Pit's Obedience lesson), the Broker's Hall with a request a captive fills now (D-1094), a met captive Stranger
+// Quarters with a free cell (D-1244: a captive becomes a thrall or a merc in its own Pit lesson), the Broker's Hall with a request a captive fills now (D-1094), a met captive Stranger
 // and gold, for test/gui/pens.mjs and CLI checks (D-0428): `npx tsx test/gui/pens-save.ts <path>`.
 import { writeFileSync } from 'node:fs';
 import { newGame } from '../../src/engine';
@@ -21,7 +21,7 @@ s.base.output[PIT] = 2;
 if (!s.base.buildings['Prison']) s.base.buildings['Prison'] = makeBuilding('Prison');
 s.base.buildings[BROKER] = makeBuilding(BROKER);
 for (const [star, level] of [[1, 3], [2, 4], [3, 6]] as const) s.roster.pens.push(newMerc(s, { captive: true, leans: (star > 1 ? [{ group: 'Skill' as const, name: 'Smithing', star, strength: 'guaranteed' as const }] : []), dropLevel: level }));
-// as if trained at the Pit already: a skill above BASE 1 (and the Obedience that lets it), so a request on it can be filled now
+// as if trained at the Pit already: a skill above BASE 1 (and the Obedience every request asks at its level, D-1244), so a request on it can be filled now
 const [, two, three] = s.roster.pens as [Merc, Merc, Merc];
 two.skills.Nature = { ...two.skills.Nature!, level: 2, xp: 0 };
 three.skills.Mining = { ...three.skills.Mining!, level: 3, xp: 0 }; three.obedience = { ...three.obedience!, level: 3 };

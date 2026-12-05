@@ -54,7 +54,7 @@ describe('D-1063: the buildings', () => {
     expect(needName('ThrallFood')).toBe('Food');
     expect(JOBS['Thrall Mess']).toEqual([]);
     expect(JOBS['Discipline Yard']).toEqual([]);
-    expect(JOBS['Captive Yard']).toEqual([]); // D-1188: the Warden went to the Training Pit's Obedience lesson
+    expect(JOBS['Captive Yard']).toEqual([]); // D-1188, D-1244: the Warden went to the Training Pit's conversion lesson
   });
   it('research: Prison, then the Torture Chamber, then the Captive Yard; the Mess, the Discipline Yard and the Pit under the Prison', () => {
     expect(RESEARCH_NODES.Prison!.parents).toEqual([]);

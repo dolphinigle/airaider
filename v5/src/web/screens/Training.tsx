@@ -5,16 +5,16 @@
 // × stops it (tx / px), a 🎯 Stepper walks the listed retargets. A Trainer with no lesson is a dashed + that opens the lesson picker on
 // the trainee (or picks a trainee first: the tn / pn choices). The empty trainee seat opens the student picker; the picker (the engine's
 // picker screen, s.screen.id) shows the trainee's skills as tiles, the teachable ones lit, a target Stepper over the listed choices with
-// their XP a week and weeks, one Teach. D-1188 (D-1103 point 775): at the Pit a captive's Obedience lesson carries two ticks, "make a
-// thrall" (1 week) and "win over as a merc" (its weeks), in the picker and on the running lesson's card (pc…th / wo / no), with the
-// conversion's progress. A second Trainer place not bought yet is a locked silhouette linking to Research. Every number is
+// their XP a week and weeks, one Teach. D-1244 (D-1103 point 1056; was D-1188's ticks on the Obedience lesson): at the Pit a captive's
+// picker also offers its conversion with that Trainer, "⛓ Make a thrall · 1 wk" and "🤝 Win over · N wk" (pp…th / wo), a lesson of its
+// own: its card shows the skill the Trainer works, the weeks left and the progress. A second Trainer place not bought yet is a locked silhouette linking to Research. Every number is
 // the engine's (lessonStatus, the choices' previews, trainersOf, trainerPlaces); every press a listed choice. The CLI prints the same
 // bench (`show training`, `show pens`).
 
 import { useEffect, useState } from 'react';
 import { ALL_SKILLS, JOBS, type SkillName } from '../../engine/data';
 import {
-  OBEDIENCE, assignEffect, awayIds, convertProgress, baseLevel, lessonLine, lessonScreen, lessonStatus, lessonsOf, paceRule, skillAttrText, skillBar, teacherSkill, traineeOf, trainerPlaces, trainerPlacesLocked, trainersOf, weeksText,
+  CONVERT_ING, OBEDIENCE, assignEffect, awayIds, convertProgress, baseLevel, lessonLine, lessonScreen, lessonStatus, lessonsOf, paceRule, skillAttrText, skillBar, teacherSkill, traineeOf, trainerPlaces, trainerPlacesLocked, trainersOf, weeksText,
 } from '../../engine/index';
 import type { Choice, Convert, GameState, Lesson, Merc } from '../../engine/types';
 import { buildingImg, byId, findChoice } from '../look';
@@ -37,36 +37,52 @@ const unitAt = (s: GameState, id: string): Merc | undefined => [...s.roster.merc
 const wk = (w: number | null): string => (w == null ? '∞' : `${weeksText(w).replace(/ weeks?$/, '')} wk`);
 type LessonPv = { building: string; skill: string; from: number; target: number; goal: number; reach: number; trainer: string; wp: number; xpWeek: number; weeks: number | null; cap: string; idles: string; convert?: Convert; convertWeeks?: number | null };
 const pvOf = (c: Choice): LessonPv => c.preview as LessonPv;
-/** D-1188: a lesson choice that also converts the captive (make a thrall / win over). */
+/** D-1244: a conversion lesson choice (make a thrall / win over). */
 const convOf = (c: Choice): Convert | undefined => (c.cmd.t === 'lesson' ? c.cmd.convert : undefined);
-const CONV_FACE: Record<Convert, string> = { thrall: '⛓ make a thrall', merc: '🤝 win over as a merc' };
+const CONV_FACE: Record<Convert, string> = { thrall: '⛓ Make a thrall', merc: '🤝 Win over' };
+const CONV_ICON: Record<Convert, string> = { thrall: '⛓', merc: '🤝' };
 const convWeeks = (c: Choice): string => (convOf(c) === 'thrall' ? '1 wk' : `${pvOf(c).convertWeeks ?? '?'} wk`);
-/** D-1188: the two ticks, each a toggle button (a listed choice, or the picker's local pick); the ticked one shows ✓. */
-function Ticks({ on, opts, onPick }: { on: Convert | undefined; opts: Choice[]; onPick: (c: Choice | null, to: Convert) => void }) {
-  return (
-    <span className="tg-live" data-testid="convert-ticks">{(['thrall', 'merc'] as const).map(to => {
-      const c = opts.find(x => convOf(x) === to);
-      if (!c && on !== to) return null;
-      return <button key={to} type="button" className={`btn small${on === to ? ' go' : ''}`} aria-pressed={on === to} data-testid={`tick-${to}`} {...tip([c?.label ?? `ticked: ${CONV_FACE[to]}`], { named: true })}
-        onClick={() => onPick(c ?? null, to)}>{on === to ? '☑' : '☐'} {CONV_FACE[to]}{c ? ` · ${convWeeks(c)}` : ''}</button>;
-    })}</span>
-  );
-}
 /** A lesson's icon: the skill's, or Obedience's chain. */
 const LessonIcon = ({ skill }: { skill: string }) => (skill === OBEDIENCE ? <span className="gi-emo" aria-hidden="true">⛓</span> : <SkillIcon skill={skill} />);
-/** The trainee's skills a picker shows: Obedience first at the Pit, then its skills. */
-const skillsOf = (m: Merc, building: string): string[] => [...(building !== TRAINING && m.obedience ? [OBEDIENCE] : []), ...(Object.keys(m.skills) as SkillName[]).sort((a, b) => ALL_SKILLS.indexOf(a) - ALL_SKILLS.indexOf(b))];
+/** The trainee's skills a picker shows: a captive's Obedience first at the Pit (D-1244: never a thrall's), then its skills. */
+const skillsOf = (m: Merc, building: string): string[] => [...(building !== TRAINING && m.captive && m.obedience ? [OBEDIENCE] : []), ...(Object.keys(m.skills) as SkillName[]).sort((a, b) => ALL_SKILLS.indexOf(a) - ALL_SKILLS.indexOf(b))];
+
+/** D-1244: a running conversion lesson: make a thrall / win over, the skill its Trainer works, the weeks done of the total, × stops it. */
+function ConvertCard({ s, cs, send, l }: Cs & { l: Lesson }) {
+  const to = l.convert!, st = lessonStatus(s, l), p = convertProgress(s, l), lines = [lessonLine(s, l).replace(/^[^:]+: /, '')];
+  const stop = findChoice(cs, 'endLesson', c => c.trainer === l.trainer && c.building === l.building);
+  return (
+    <span className={`tg-seat${st.teaching ? '' : ' paused'}`} data-testid="seat">
+      <Slot state="filled" size="md" label={CONVERT_ING[to]} tip={lines}>
+        <span className="tg-sbody" data-testid="seat-convert">
+          <span className="tg-sface">
+            <span className="tg-tic tg-big" aria-hidden="true">{CONV_ICON[to]}</span>
+            {!st.teaching && <span className="tg-pause"><Badge kind="warn" tip={['Paused', st.reason]} /></span>}
+          </span>
+          <Gauge size="sm" tone="xp" value={p.full ? Math.max(1, p.total) : p.done} max={Math.max(1, p.total)} label={p.full ? 'done' : `${p.done}/${p.total} wk`}
+            tip={[CONVERT_ING[to], p.text, `works ${l.skill}`]} />
+          <span className="note small">{to === 'thrall' ? 'make a thrall' : 'win over'}</span>
+          <span className="tg-live">
+            <Chip size="sm" icon={<SkillIcon skill={l.skill} />} n={num(st.wp)} text="work" tip={['The Trainer works', `${l.skill}: ${num(st.wp)} work a week${to === 'merc' ? ' against the captive\'s Resistance' : ''}`]} />
+            <Chip size="sm" icon="⏳" n={p.full ? '✓' : wk(st.weeks)} tip={['Weeks left', p.text]} />
+          </span>
+        </span>
+      </Slot>
+      {stop && <button type="button" className="tg-x" aria-label={`Stop ${CONVERT_ING[to]}`} {...tip([stop.label], { named: true })} onClick={() => send(stop)}>×</button>}
+    </span>
+  );
+}
 
 /** One Trainer's lesson: its skill icon, the level-to-target gauge, the XP a week and weeks; paused greys it; × stops; 🎯 retargets. */
 function LessonCard({ s, cs, send, l }: Cs & { l: Lesson }) {
   const student = unitAt(s, l.student), x = letter(l.building);
   if (!student) return null;
+  if (l.convert) return <ConvertCard s={s} cs={cs} send={send} l={l} />;
   const st = lessonStatus(s, l), sb = skillBar(student, l.skill), frac = sb.need ? Math.min(0.99, sb.xp / sb.need) : 0;
   const stop = findChoice(cs, 'endLesson', c => c.trainer === l.trainer && c.building === l.building);
   const tts = cs.filter(c => c.id.startsWith(`${x}t`) && c.cmd.t === 'lesson' && c.cmd.trainer === l.trainer).sort((a, b) => pvOf(a).target - pvOf(b).target);
   const minusC = tts.filter(c => pvOf(c).target < l.target).pop(), plusC = tts.find(c => pvOf(c).target > l.target);
   const stopAt = st.reach < l.target ? st.reach : l.target, lines = [lessonLine(s, l).replace(/^[^:]+: /, '')];
-  const ticks = cs.filter(c => new RegExp(`^pc${l.trainer.replace(/^\D+/, '')}(th|wo|no)$`).test(c.id)), untick = ticks.find(c => c.id.endsWith('no'));
   return (
     <span className={`tg-seat${st.teaching ? '' : ' paused'}`} data-testid="seat">
       <Slot state="filled" size="md" label={`${l.skill}`} tip={lines}>
@@ -85,10 +101,6 @@ function LessonCard({ s, cs, send, l }: Cs & { l: Lesson }) {
       </Slot>
       {tts.length > 0 && <span className="tg-tstep" data-testid="seat-target"><Stepper value={`🎯${l.target}`} minusC={minusC} plusC={plusC} send={send} tip={['Target level', `${l.skill} Lv ${st.level} → ${l.target}`]} /></span>}
       {stop && <button type="button" className="tg-x" aria-label={`Stop the ${l.skill} lesson`} {...tip([stop.label], { named: true })} onClick={() => send(stop)}>×</button>}
-      {(l.convert || ticks.length > 0) && <span className="tg-conv" data-testid="seat-convert">
-        <Ticks on={l.convert} opts={ticks.filter(c => c !== untick)} onPick={(c, to) => { const x = to === l.convert ? untick : c; if (x) send(x); }} />
-        {l.convert && <span className="note small">{convertProgress(s, l).text}</span>}
-      </span>}
     </span>
   );
 }
@@ -111,11 +123,9 @@ function LessonPicker({ s, cs, send, building, picked, trainer }: Cs & { buildin
   const tids = [...new Set(every.map(c => pvOf(c).trainer))];
   const [tr, setTr] = useState<string | undefined>(() => (trainer && tids.includes(trainer) ? trainer : tids[0]));
   const opts = tr ? all.filter(c => pvOf(c).trainer === tr) : all, convs = every.filter(c => !!convOf(c) && (!tr || pvOf(c).trainer === tr));
-  const [conv, setConv] = useState<Convert | undefined>(undefined);
   const bySkill = new Map<string, Choice[]>();
   for (const c of opts) { const p = pvOf(c), list = bySkill.get(p.skill) ?? []; list.push(c); bySkill.set(p.skill, list); }
   for (const list of bySkill.values()) list.sort((a, b) => pvOf(a).target - pvOf(b).target);
-  if (convs.length && !bySkill.has(OBEDIENCE)) bySkill.set(OBEDIENCE, []); // D-1188: Obedience held where it is, for a conversion alone
   const skills = skillsOf(picked, building).sort((a, b) => Number(bySkill.has(b)) - Number(bySkill.has(a)));
   const first = skills.find(k => bySkill.has(k)) ?? null;
   const [want, setSkill] = useState<string | null>(first);
@@ -123,10 +133,7 @@ function LessonPicker({ s, cs, send, building, picked, trainer }: Cs & { buildin
   const skill = want && bySkill.has(want) ? want : first;
   const list = skill ? bySkill.get(skill) ?? [] : [];
   const plain = list.find(c => c.id === pick) ?? list[list.length - 1];
-  // D-1188: on Obedience the ticks pick the same lesson's converting twin (same target; held where it is when no plain one)
-  const convHere = skill === OBEDIENCE ? convs.filter(c => (plain ? pvOf(c).target === pvOf(plain).target : true)) : [];
-  const twin = conv ? convHere.find(c => convOf(c) === conv) : undefined;
-  const chosen = twin ?? plain, shown = chosen ?? convHere[0];
+  const chosen = plain, shown = chosen;
   const i = plain ? list.indexOf(plain) : -1, pv = shown ? pvOf(shown) : null, t = tr ? unitAt(s, tr) : undefined;
   const why = (k: string): string => (t ? `${t.name}: ${teacherSkill(k)} ${baseLevel(t, teacherSkill(k)) || 'none'}, not above Lv ${baseLevel(picked, k)}` : 'No Trainer knows it better');
   const row = tids.map(id => unitAt(s, id)).filter((m): m is Merc => !!m);
@@ -142,7 +149,7 @@ function LessonPicker({ s, cs, send, building, picked, trainer }: Cs & { buildin
         const lit = bySkill.has(k), on = k === skill;
         return (
           <button key={k} type="button" className={`tg-tile${on ? ' on' : ''}${lit ? '' : ' off'}`} aria-pressed={on} aria-disabled={!lit} data-testid="skill-tile"
-            {...tip([k, `Lv ${baseLevel(picked, k)}${k === OBEDIENCE ? ' · caps every other skill' : ` · ${skillAttrText(k as SkillName)}`}`, lit ? (bySkill.get(k)!.length ? `teachable up to Lv ${Math.max(...bySkill.get(k)!.map(c => pvOf(c).target))}` : 'held where it is: tick make a thrall or win over') : why(k)], { named: true })}
+            {...tip([k, `Lv ${baseLevel(picked, k)}${k === OBEDIENCE ? ' · every captive request asks it' : ` · ${skillAttrText(k as SkillName)}`}`, lit ? `teachable up to Lv ${Math.max(...bySkill.get(k)!.map(c => pvOf(c).target))}` : why(k)], { named: true })}
             onClick={() => { if (lit) { setSkill(k); setPick(null); } }}>
             <span className="tg-tic" aria-hidden="true"><LessonIcon skill={k} /></span>
             <b className="tg-tlv">{baseLevel(picked, k)}</b>
@@ -154,8 +161,7 @@ function LessonPicker({ s, cs, send, building, picked, trainer }: Cs & { buildin
         <div className="tg-plan">
           <span className="tg-target">
             <span className="tg-tfrom" aria-hidden="true"><LessonIcon skill={pv.skill} /> {pv.from} →</span>
-            {list.length ? <Stepper value={pv.target} minusC={list[i - 1]} plusC={list[i + 1]} send={c => setPick(c.id)} tip={['Target level', `from Lv ${pv.from}`, `up to Lv ${pvOf(list[list.length - 1]!).target}, the Trainer's own level`]} />
-              : <span className="note small">held at Lv {pv.from}</span>}
+            <Stepper value={pv.target} minusC={list[i - 1]} plusC={list[i + 1]} send={c => setPick(c.id)} tip={['Target level', `from Lv ${pv.from}`, `up to Lv ${pvOf(list[list.length - 1]!).target}, the Trainer's own level`]} />
           </span>
           <span className="tg-live">
             {t && row.length < 2 && <PortraitCard m={t} size="xs" tip={[t.name, 'teaches it']} />}
@@ -164,10 +170,12 @@ function LessonPicker({ s, cs, send, building, picked, trainer }: Cs & { buildin
             {pv.cap && <Chip size="sm" icon="⚠" tone="warn" tip={['Capped', pv.cap]} />}
             {pv.idles && <Chip size="sm" icon="💤" tone="warn" tip={['Home Job idles', pv.idles]} />}
           </span>
-          {convHere.length > 0 && <Ticks on={conv} opts={convHere} onPick={(_, to) => setConv(conv === to ? undefined : to)} />}
-          <ChoiceBtn c={chosen} send={send} kind="go" title={chosen?.label} why="tick make a thrall or win over: Obedience can rise no further">Teach</ChoiceBtn>
+          <ChoiceBtn c={chosen} send={send} kind="go" title={chosen?.label}>Teach</ChoiceBtn>
         </div>
       ) : <p className="tg-none">🔒 Nothing to teach</p>}
+      {convs.length > 0 && <div className="tg-conv" data-testid="convert-picks">{convs.map(c => (
+        <ChoiceBtn key={c.id} c={c} send={send} kind="small" title={c.label}>{CONV_FACE[convOf(c)!]} · {convWeeks(c)}</ChoiceBtn>
+      ))}</div>}
     </div>
   );
 }
@@ -236,7 +244,7 @@ export function LessonBench({ s, cs, send, act, building }: Pick<ScreenProps, 's
         <div className="tg-seats">
           {trainers.map(t => {
             const l = lessonsOf(s, building).find(y => y.trainer === t.id), un = findChoice(cs, 'unassign', c => c.unit === t.id), isAway = away.has(t.id);
-            const sk = l ? teacherSkill(l.skill) : jsk;
+            const sk = l ? (l.convert ? l.skill as SkillName : teacherSkill(l.skill)) : jsk; // D-1244: a conversion's Trainer works l.skill
             return (
               <span key={t.id} className="tg-trainer" data-testid="trainer">
                 {(l || baseLevel(t, sk) > 0) && <Chip size="sm" icon={<SkillIcon skill={sk} />} n={`Lv ${baseLevel(t, sk)}`} tip={[`${sk} ${baseLevel(t, sk)}`, "teaches up to the Trainer's own level in it"]} />}

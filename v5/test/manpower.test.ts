@@ -128,7 +128,7 @@ describe('D-0839: the overall limit blocks nothing; rooms and cells still do', (
     mercs(s, 6);                                  // 9 of 8
     expect(manpowerWarn(s, 'merc')).toMatch(/^Still over the manpower limit with this hire \(10 of 8; a merc takes 1\): everyone's Morale will support 12 levels fewer \(6 now\)\. Back within: the Prestige rung at ◆\d+ raises the limit to 10, or dismiss a merc \(its card\)\.$/);
   });
-  it('D-1188: making a thrall over the limit is listed with its warning (the Pit\'s Obedience lesson, both UIs) and converts; nothing blocks it', () => {
+  it('D-1188: making a thrall over the limit is listed with its warning (the Pit\'s conversion lesson, both UIs) and converts; nothing blocks it', () => {
     let s = on(game(), 'pens');
     s.base.buildings[QUARTERS] = makeBuilding(QUARTERS);
     const y = makeBuilding(PIT); s.base.buildings[PIT] = y;

@@ -454,7 +454,7 @@ export function placeBuyName(building: string, id: string): string {
 /** D-1016, D-0780: the building's worker place is shut: a Morale building before its place upgrade is bought, the Market below its Trader tier. */
 export const placeShut = (b: { name: string; tier: number; nodes: Record<string, number> }): boolean =>
   hasPlaceNode(b.name) ? !b.nodes[PLACE_NODE] : b.tier < (P.base.placeTier[b.name] ?? 1);
-/** D-1063: the Captive Yard (Wellbeing; its pens moved to the Prison; D-1188: its Warden and Interrogation Room went to the Training Pit's Obedience lesson). */
+/** D-1063: the Captive Yard (Wellbeing; its pens moved to the Prison; D-1188, D-1244: its Warden and Interrogation Room went to the Training Pit's conversion). */
 export const YARD_NAME = 'Captive Yard';
 /** D-1068: the Captive Market, the Inn for captives (a Trafficker deals one captive for sale a week; it opens selling captives and the Captive buyers). */
 export const CAPTIVE_MARKET = 'Captive Market';

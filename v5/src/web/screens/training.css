@@ -141,5 +141,5 @@
 .tg-trainee { display: inline-grid; justify-items: center; gap: var(--s1); padding-right: var(--s3); border-right: 1px solid var(--hair); }
 .tg-trainer { align-content: start; }
 .tg-tic.tg-big { display: grid; place-items: center; width: var(--face-sm, 48px); height: var(--face-sm, 48px); font-size: var(--i-lg, 28px); line-height: 1; }
-/* D-1188: a captive Obedience lesson's ticks (make a thrall / win over) and its progress, under the seat */
+/* D-1244: a captive's conversion picks (make a thrall / win over) under the lesson picker */
 .tg-conv { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s1); max-width: 260px; }

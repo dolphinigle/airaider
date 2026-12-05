@@ -49,6 +49,7 @@ function effectChip(s: GameState, w: WorkLine): { key: string; icon: ReactNode; 
   if (w.note === 'patient') return { key: 'patient', icon: '🛌', tip: ['Patients', 'resting in the Infirmary (healing)'] };
   if (w.note === 'lesson') return { key: `lesson-${w.skill}`, icon: w.skill ? <SkillIcon skill={w.skill} /> : '🎓', tip: ['Lesson', `learns ${w.skill}`] }; // D-0405
   if (w.note === 'trainee') return { key: 'trainee', icon: '🎓', tip: ['Trainees', 'training'] };
+  if (w.note === 'convert') return { key: 'convert', icon: '⛓', tip: ['Conversion', 'being made a thrall or won over'] }; // D-1244
   if (w.building === 'Training Ground') return { key: 'teach', icon: '🎓', tip: ['Training Ground', 'teaches its students'] };
   const need = NEED_OF[w.building];
   if (need) return { key: 'need', icon: '✓', text: `${need} served`, tone: 'ok', tip: [w.building, `serves ${need}`] };
@@ -140,7 +141,7 @@ function sceneOf1(s: GameState, m: Merc, ready: Set<string>): Scene | null {
   if (m.joined === r.week) return { kind: 'joined', unit: u, act: 'walk', text: 'joined this week' };
   if (x?.did === 'quest') return { kind: 'quest', unit: u, act: r.quest?.outcome === 'win' ? 'celebrate' : 'hurt', text: r.quest ? `${OUTCOME[r.quest.outcome] ?? r.quest.outcome}: ${r.quest.title}` : 'on the quest' };
   if (w?.note === 'patient') { const n = m.injuries.length; return { kind: 'heal', unit: u, act: 'rest', building: w.building, text: `healing in the ${w.building}${n ? ` · ${n} ${n > 1 ? 'injuries' : 'injury'} left` : ''}` }; }
-  if (w && (w.note === 'lesson' || w.note === 'trainee')) return { kind: 'train', unit: u, act: 'serious', building: w.building, text: w.skill ? `learns ${w.skill}` : `trains at the ${w.building}` };
+  if (w && (w.note === 'lesson' || w.note === 'trainee' || w.note === 'convert')) return { kind: 'train', unit: u, act: 'serious', building: w.building, text: w.skill ? `learns ${w.skill}` : `trains at the ${w.building}` };
   if (w && !w.note && !positive(w.made).length && NEED_OF[w.building]) return { kind: 'serve', unit: u, act: 'work', building: w.building, text: `serves ${NEED_OF[w.building]} at the ${w.building}` };
   if (w && !w.note && positive(w.made).length) return { kind: 'work', unit: u, act: 'work', building: w.building, text: `at the ${w.building}`, made: positive(w.made) };
   if (w && !w.note) return { kind: 'work', unit: u, act: 'work', building: w.building, text: `works at the ${w.building}` }; // a Job that makes no goods (Prestige, a service)

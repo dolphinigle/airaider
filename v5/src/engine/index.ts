@@ -41,8 +41,8 @@ export {
   findHeadline, findView, rareDrops, rareReveal, rareTicket,
   PIT, PENS, YARD, bestBase, captivePrice, captiveSkillsText, captiveStatus, captivesHeld, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pensWaiting, skillsXp, starWorthGold, marketSale, thrallPrice,
   // D-1094, D-1096 (captives.md sections 1, 2): the skill XP table, the level as the top skill, Obedience
-  OBEDIENCE, heldXp, lessonWeeksAt, mercWpAt, obedienceCap, organicXp, questWeeks, skillStateOf, skillXpNeed, skillXpTo, syncLevel, teacherSkill, topLevel, topSkillOf, type TrainSkill,
-  // D-1188 (roster/convert.ts): a captive made a thrall or won over into a merc in the Training Pit's Obedience lesson; a thrall back to the pens
+  OBEDIENCE, heldXp, lessonWeeksAt, mercWpAt, obedienceOf, organicXp, questWeeks, skillStateOf, skillXpNeed, skillXpTo, syncLevel, teacherSkill, convertSkill, topLevel, topSkillOf, type TrainSkill,
+  // D-1188, D-1244 (roster/convert.ts): a captive made a thrall or won over into a merc in its own Training Pit lesson; a thrall back to the pens
   CONVERTS, CONVERT_ING, CONVERT_INTO, CONVERT_WORD, captiveConvertHint, captiveConvertNote, convertForecast, convertLesson, convertProgress, convertShort, convertText, convertTrainer, convertWarning, convertWeeks, convertWeeksLeft, resistance, type ConvertForecast,
   // D-0466, D-0464 (roster/tickets.ts): leans, strengths, the curve and floor, the computed ticket star, words for the chips; the unit star readout
   STRENGTHS, STRENGTH_WORD, curveText, leanChance, leanName, leanResultText, leanResultsText, leanText, leansText, plainTicketValue, starCurve, ticketShown,
@@ -116,7 +116,7 @@ export { RARITY as LOOT_RARITY, boxIr, boxText, difficultyOdds, drawTier, dropLa
 export type { CombineView, InvRow, UseTarget } from './inventory';
 export { OFFICE, awayIds, boardSize, closedReason, goldValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, officeLines, officeText, officeTier, officePay, effTarget, payRule, supplyUnit, saleMatches, relicOfferMatches, salePay, saleAskText, eventKinds } from './contracts';
 // D-1094 points 25 to 35: the Broker's Hall (engine/contracts/broker)
-export { BROKER, BROKER_HARD, BROKER_MEDIUM, BROKER_NIGHTMARE, BROKER_TARGET, brokerEff, brokerScale, requestMult, requestAskText, askLevels, askWeeks, askXpOf, askedLevel, brokerDiffs, brokerLines, brokerOpen, brokerTargeting, captiveWants, lowerLevel, openRequests, requestBudget, requestMatches, requestNear, requestPay, requestPayWords, requestWeeksLeft, sliderTop } from './contracts';
+export { BROKER, BROKER_HARD, BROKER_MEDIUM, BROKER_NIGHTMARE, BROKER_TARGET, brokerEff, brokerScale, requestMult, requestAskText, askLevels, askWeeks, askXpOf, askedLevel, brokerDiffs, brokerLines, brokerOpen, brokerTargeting, captiveWants, lowerLevel, openRequests, requestBudget, requestMatches, requestNear, requestPay, requestShort, requestPayWords, requestWeeksLeft, sliderTop } from './contracts';
 export { EVENTS, KEY_EVENTS, aheadLine, aheadView, bannerLines, calendarLines, conditionLines, conditions, drainMult, effectText, eventBanner, marketClosed, momentChange, needFree, nextThreat, outputMult, outputWhy, paperLines, paperView, yearView } from './events';
 export type { AheadCell, CalendarCell, ComingKind, ConditionView, EventBanner, EventChip, EventDef, MomentChange, PaperView } from './events';
 export { aiRequests, auditAi, checkReply, modLabel, starText } from './text';

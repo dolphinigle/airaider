@@ -8,7 +8,7 @@
 // sells) or could train toward it, ↻ rerolls. Every number is the engine's (the stamped terms, officePay, loanCandidates, requestMatches,
 // requestNear, requestPay, the choices' previews); every press a listed choice.
 
-import { OFFICE, BROKER, P, askedLevel, baseLevel, boardSize, brokerTargeting, closedReason, officeLines, loanCandidates, officePay, payRule, requestMatches, requestMult, requestNear, requestPay, requestWeeksLeft, sliderTop, openRequests, traitGlyph, dropLabel, dropWords, brokerEff, valueStar, dealFactionName, favourWords, saleMatches, relicOfferMatches, captivePrice, thingPrice } from '../../engine/index';
+import { OFFICE, BROKER, P, askedLevel, baseLevel, boardSize, brokerTargeting, closedReason, officeLines, loanCandidates, officePay, payRule, requestMatches, requestMult, requestNear, requestPay, requestShort, requestWeeksLeft, sliderTop, openRequests, traitGlyph, dropLabel, dropWords, brokerEff, valueStar, dealFactionName, favourWords, saleMatches, relicOfferMatches, captivePrice, thingPrice } from '../../engine/index';
 import { raceWord, type SkillName } from '../../engine/data';
 import type { BrokerRequest, Choice, GameState, Offer } from '../../engine/types';
 import { SKILL_ICON, r1 } from '../look';
@@ -81,12 +81,12 @@ function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
   else if (o.kind === 'captive') { // D-1137: the captives in the pens that fill it (a tap sells)
     const fits = saleMatches(s, o).map(m => ({ m, c: pick('unit', m.id) })).filter(x => x.c);
     ready = fits.length > 0;
-    want = <><Chip size="md" icon={<SkillIcon skill={o.skill} />} n={`Lv ${o.level}`} tip={[o.skill, `BASE level ${o.level} or better`]} />
+    want = <><ObedienceAsk level={o.level} /><Chip size="md" icon={<SkillIcon skill={o.skill} />} n={`Lv ${o.level}`} tip={[o.skill, `BASE level ${o.level} or better`]} />
       <span className="ct-tic" {...tip([o.trait.kind === 'race' ? raceWord(o.trait.value) : o.trait.value, o.trait.kind])}><TraitArt kind={o.trait.of} name={o.trait.value} /></span></>;
     get = pays(o);
     if (open) fill = fits.length
       ? <span className="ct-fill">{fits.map(({ m, c }) => <PortraitCard key={m.id} m={m} size="sm" name={false} stars c={c} send={send} testid="sale-pick" tip={[m.name, `worth ${captivePrice(m)} gold`, 'Tap to sell for good']} />)}</span>
-      : <Slot state="ghost" size="sm" icon="⛓" label="No captive fills it" tip={['No captive fills it', `${o.skill} ${o.level} and the trait`]} />;
+      : <Slot state="ghost" size="sm" icon="⛓" label="No captive fills it" tip={['No captive fills it', `Obedience ${o.level}, ${o.skill} ${o.level} and the trait`]} />;
   } else if (o.kind === 'relic') { // D-1137: the relics of the Type (a tap sells)
     const fits = relicOfferMatches(s, o).map(x => ({ x, c: pick('relic', x.id) })).filter(y => y.c);
     ready = fits.length > 0;
@@ -133,11 +133,14 @@ function Head({ s }: { s: GameState }) {
 }
 
 const DIFF_ICON: Record<string, string> = { easy: '🟢', medium: '🟡', hard: '🔴', nightmare: '💀' };
+/** D-1244: every captive request asks Obedience at its level (the chain and the level, first among the asks). */
+const ObedienceAsk = ({ level }: { level: number }) => <Chip size="md" icon="⛓" n={`Lv ${level}`} tip={['Obedience', `level ${level} or better: every captive request asks it`, 'trained at the Training Pit by a Trainer on Intimidation']} />;
+
 /** One captive request as a card: difficulty, asks, trait, pay, weeks left, who fills it (tap sells) or could train toward it, ↻ reroll. */
 function RequestCard({ s, cs, send, r, n }: Cs & { r: BrokerRequest; n: number }) {
   const fill = requestMatches(s, r).map(m => ({ m, c: cs.find(c => c.id === `hf${n}u${m.id.replace(/^\D+/, '')}`) })).filter(x => x.c), near = requestNear(s, r);
   const reroll = cs.find(c => c.id === `hr${n}`), weeks = requestWeeksLeft(s, r);
-  const want = <>{r.asks.map(a => <Chip key={a.skill} size="md" icon={<SkillIcon skill={a.skill} />} n={`Lv ${a.level}`} tip={[a.skill, `level ${a.level} or better`]} />)}
+  const want = <><ObedienceAsk level={r.level} />{r.asks.map(a => <Chip key={a.skill} size="md" icon={<SkillIcon skill={a.skill} />} n={`Lv ${a.level}`} tip={[a.skill, `level ${a.level} or better`]} />)}
     {r.trait && <span className="ct-tic" {...tip([r.trait.kind === 'race' ? raceWord(r.trait.value) : r.trait.value, r.trait.kind])}><TraitArt kind={r.trait.kind} name={r.trait.value} /></span>}</>;
   const get = <>{gold(r.pay.gold, ['Pays', `${r.pay.gold} gold now`, `and loot worth about ${r.budget - r.pay.gold} gold`, `the ask: ${r.budget} gold (x${Math.round(requestMult(s, r.difficulty) * 100) / 100})`])}
     {r.pay.drops.map((d, i) => <Chip key={i} size="sm" icon={d.kind === 'goods' ? <GoodIcon good={d.good} /> : d.kind === 'box' ? '🎁' : d.kind === 'item' ? '🧪' : '🎴'} text={dropWords(d)} tip={['Loot', dropLabel(d)]} />)}
@@ -153,8 +156,8 @@ function RequestCard({ s, cs, send, r, n }: Cs & { r: BrokerRequest; n: number }
           <span className="ct-act"><span className="ct-fill">
             {fill.map(({ m, c }) => { const p = requestPay(r, m); return <PortraitCard key={m.id} m={m} size="sm" name={false} stars c={c} send={send} testid="request-fill"
               tip={[m.name, `${p.total} gold in all (${r.pay.gold} + loot + ${p.rest} for its worth over the ask)`, 'Tap to sell for good']} />; })}
-            {!fill.length && <Slot state="ghost" size="sm" icon="⛓" label="No captive fills it" tip={['No captive fills it', 'train one at the Training Pit: Obedience first']} />}
-            {!fill.length && near.map(m => <span key={m.id} className="ct-fc"><PortraitCard m={m} size="xs" dim tip={[m.name, `train it at the Training Pit by week ${r.until}`]} /><span className="ct-fmark" aria-hidden="true">🎯</span></span>)}
+            {!fill.length && <Slot state="ghost" size="sm" icon="⛓" label="No captive fills it" tip={['No captive fills it', `train one at the Training Pit: Obedience ${r.level} and the asked skills`]} />}
+            {!fill.length && near.map(m => <span key={m.id} className="ct-fc"><PortraitCard m={m} size="xs" dim tip={[m.name, `train ${requestShort(r, m).join(', ')} at the Training Pit by week ${r.until}`]} /><span className="ct-fmark" aria-hidden="true">🎯</span></span>)}
           </span></span>
         </span>} />
       {reroll && <span className="ct-x"><IconBtn icon="↻" size="sm" tip={['Reroll', reroll.label]} c={reroll} send={send} /></span>}

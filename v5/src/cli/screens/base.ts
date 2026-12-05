@@ -273,19 +273,19 @@ export function lessonBlock(s: GameState, building: string): string[] {
   const cur = traineeOf(s, building), curName = cur ? [...s.roster.mercs, ...s.roster.thralls, ...(s.roster.pens ?? [])].find(m => m.id === cur)?.name : null;
   const out = [`${building} ${pips(b.tier)}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''} · Trainer places ${trainers.length}/${places}${locked ? ` (a second opens with the tier-3 upgrade)` : ''} · one trainee: ${curName ?? 'none'} · each Trainer works at the skill it teaches${building === PIT ? ' (Obedience on Intimidation)' : ''}, ${P.training.xpPerWp} skill XP a week per point of its work, up to its own level`];
   if (picked) {
-    const have = [...(picked.obedience ? [`Obedience ${picked.obedience.level}`] : []), ...Object.keys(picked.skills).map(k => `${k} ${baseLevel(picked, k)}`)].join(', ');
-    out.push(`Pick a lesson for ${picked.name} (Lv ${picked.level}; ${have}; capped by ${skillCapWhy(picked)}): each option is a Trainer, a skill it knows better, and a target up to the Trainer's own level.`);
+    const have = [...(picked.captive && picked.obedience ? [`Obedience ${picked.obedience.level}`] : []), ...Object.keys(picked.skills).map(k => `${k} ${baseLevel(picked, k)}`)].join(', ');
+    out.push(`Pick a lesson for ${picked.name} (Lv ${picked.level}; ${have}; capped by ${skillCapWhy(picked)}): each option is a Trainer, a skill it knows better, and a target up to the Trainer's own level${picked.captive ? '; or its conversion with a Trainer (pp…th make a thrall, pp…wo win over)' : ''}.`);
     for (const l of lessonsOf(s, building).filter(x => x.student === picked.id)) out.push(`  now: ${lessonLine(s, l)}`);
     return out;
   }
   if (!trainers.length) out.push(`No Trainer: assign a merc to the ${building}'s Trainer Job (Job board or the building card).`);
   for (const t of trainers) {
     const l = lessonsOf(s, building).find(x => x.trainer === t.id);
-    out.push(`Trainer ${t.name}${s.quest.plan.squad.includes(t.id) ? ' (on the quest plan)' : ''}: ${l ? lessonLine(s, l) : 'no lesson'}${l ? ` (${teacherSkill(l.skill)} ${effLevelText(t, teacherSkill(l.skill))}, ${r1(trainerOutput(s, t, l.skill, building))} work)` : ''}`);
+    out.push(`Trainer ${t.name}${s.quest.plan.squad.includes(t.id) ? ' (on the quest plan)' : ''}: ${l ? lessonLine(s, l) : 'no lesson'}${l && !l.convert ? ` (${teacherSkill(l.skill)} ${effLevelText(t, teacherSkill(l.skill))}, ${r1(trainerOutput(s, t, l.skill, building))} work)` : ''}`);
   }
   for (const l of lessonsOf(s, building).filter(l => !trainers.some(t => t.id === l.trainer))) out.push(`  Unattached: ${lessonLine(s, l)}`);
-  // D-1188 (D-1103 point 775): the conversion, said plainly where the lessons are set
-  if (building === PIT) out.push(`Make a captive a thrall or a merc here: its Obedience lesson can also make it a thrall (when the lesson week runs, 1 week) or win it over as a merc (1 + ${P.captives.slope} x (1 - the Trainer's work / its Resistance) weeks; under ${Math.round(P.captives.minShare * 100)}% refused). Tick it on the lesson (pc<n>th / wo, pc<n>no unticks) or start it from a captive (pp…th / wo).`);
+  // D-1188 (D-1103 point 775), D-1244: the conversion, said plainly where the lessons are set
+  if (building === PIT) out.push(`Make a captive a thrall or a merc here, a lesson of its own: make a thrall with a Trainer holding Intimidation (any level; it works Intimidation; 1 week, into a free cell), or win it over as a merc with any Trainer, working its best work skill (1 + ${P.captives.slope} x (1 - that work / its Resistance) weeks; under ${Math.round(P.captives.minShare * 100)}% refused; into a free Dormitory bed). Start it from a captive (pp<captive>t<trainer>th / wo); px<trainer> stops it (its progress is lost).`);
   const free = studentsOf(s, building).filter(m => trainers.some(t => t.id !== m.id && teachable(m, t, building).length));
   if (free.length) out.push(`Could learn now: ${free.map(m => m.name).join(', ')}${cur ? ' (a new trainee replaces the current one)' : ''}`);
   // what a Trainer assign costs before it is pressed: the Job it leaves and the projected Prestige (the GUI's trainer picker shows the same)

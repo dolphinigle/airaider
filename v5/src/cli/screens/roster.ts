@@ -41,7 +41,7 @@ export function metLines(s: GameState): string[] {
 const skillRow = (m: Merc, k: SkillName): string => {
   const v = m.skills[k]!, t = trainedLevel(m, k);
   const sb = skillBar(m, k);
-  const capped = t < v.level ? ` (${m.obedience && m.obedience.level <= t ? 'Obedience' : m.thrall ? 'Terror' : 'Morale'} cap ${t})` : '';
+  const capped = t < v.level ? ` (${m.thrall ? 'Terror' : 'Morale'} cap ${t})` : '';
   // D-0325, D-0332, D-0334: every skill shows its attribute beside its name ("Animal Handling (CHA)", the GUI's coloured CHA) and the
   // level it works at ("works at 6 with CON 12", INT's 1% on a non-battle skill); a battle skill's is the level its ability fights at (floored at 1)
   const eff = isBattleSkill(k) && k === m.battle[0]?.skill ? abilityLevel(m, k) : effLevel(m, k), at = r1(eff) !== r1(t) ? ` (works at ${r1(eff)} with ${levelWhy(m, k)})` : '';
@@ -151,7 +151,7 @@ function captiveCard(s: GameState, c: Merc): string[] {
     `  ${c.backstory}`,
     ...whoLines(c),
     ...(c.persona ? [`  ${c.persona}`] : []),
-    `  Obedience L${c.obedience?.level ?? 1} xp ${r1(c.obedience?.xp ?? 0)}/${skillXpNeed(c.obedience?.level ?? 1)} (caps every other skill; trained at the Training Pit by a Trainer on Intimidation)`,
+    `  Obedience L${c.obedience?.level ?? 1} xp ${r1(c.obedience?.xp ?? 0)}/${skillXpNeed(c.obedience?.level ?? 1)} (every captive request asks it at the request's level; trained at the Training Pit by a Trainer on Intimidation)`,
     `  Skills (BASE levels): ${ALL_SKILLS.filter(k => c.skills[k]).map(row).join(' · ')}`,
     ...captiveWants(s, c).map(w => `  Broker's Hall: ${w}`),
     `  Traits: ${c.traits.map(t => `${t.name} (${traitKindLabel(t.kind).toLowerCase()}${t.skin ? `, shown as ${t.skin}` : ''})`).join(', ')}`,

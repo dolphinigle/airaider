@@ -1,10 +1,10 @@
 // engine/roster/captives: captives, free stock in the pens, and their way to a thrall or a merc (D-0428, D-0857; design/captives.md,
 // mercs.md "Captives and thralls", base.md "Housing"). A captive is a merc-shaped unit with `captive: true` in `roster.pens`: no Job,
-// Morale, wage or needs, and it costs nothing. Its level is its top skill (D-1094 point 33); its Obedience (D-1096) caps its other
-// skills. The pens belong to the Prison (D-1063): P.captives.pens when built, + P.captives.pensPerTier a Prison tier. Captive tickets
+// Morale, wage or needs, and it costs nothing. Its level is its top skill (D-1094 point 33); its Obedience (D-1096) is what every captive
+// request asks at its level (D-1244: it caps no skill). The pens belong to the Prison (D-1063): P.captives.pens when built, + P.captives.pensPerTier a Prison tier. Captive tickets
 // are dealt only once the pens stand. A captive learns at the Training Pit (base/training.ts, the one lesson rule), sells at the
 // Captive Market at half its price (D-1094 point 13), fills a Broker's Hall request (contracts/broker.ts), or becomes a thrall or a
-// merc in the Training Pit's Obedience lesson (convert.ts, D-1188). A thrall's way back is convert.ts's `pb`; selling is the
+// merc in its own Training Pit lesson (convert.ts, D-1244). A thrall's way back is convert.ts's `pb`; selling is the
 // quest module's `sell<id number>`. Hook contract as in index.ts: commands get the state step() cloned; nothing here draws from s.rng.
 
 import { P } from '../params';
@@ -44,8 +44,8 @@ export function pensFull(s: GameState): string {
 
 /** D-1094 point 32 (4): a star's worth, the token line 10 + 22.5 x (star - 1) gold (1★ 10, 5★ 100; P.loot.ticketValue). */
 export const starWorthGold = (star: number): number => unitTicketValue(star);
-/** The XP a unit's skills hold, Obedience's included (Claude's: it is training the budget pays), at 1 gold an XP. */
-export const skillsXp = (c: Pick<Merc, 'skills' | 'obedience'>): number => Object.values(c.skills).reduce((a, k) => a + heldXp(k), 0) + heldXp(c.obedience);
+/** The XP a unit's skills hold, a captive's Obedience included (Claude's: it is training the budget pays; D-1244: a thrall has none), at 1 gold an XP. */
+export const skillsXp = (c: Pick<Merc, 'skills' | 'obedience' | 'captive'>): number => Object.values(c.skills).reduce((a, k) => a + heldXp(k), 0) + (c.captive ? heldXp(c.obedience) : 0);
 /** D-1094 points 11, 32 (4): a captive's (and a thrall's) full price: its star's worth + the XP its skills hold. A fresh one is its star's worth. */
 export const captivePrice = (c: Merc): number => Math.round(starWorthGold(unitStar(c)) + skillsXp(c));
 /** D-1094 point 11: its top skill level (every skill, battle ones included); the screens' readout. */
@@ -70,7 +70,7 @@ export function pensWaiting(s: GameState): string {
 /** D-0438: the Roster's line on the captives held ('' when none), both UIs. */
 export function captivesHeld(s: GameState): string {
   const n = s.roster.pens?.length ?? 0;
-  return n ? `${n} captive${n === 1 ? '' : 's'} in the pens (they never work; train, sell, or make them thralls or mercs in the Training Pit's Obedience lesson, on Pens). Thralls are the cells' workers.` : '';
+  return n ? `${n} captive${n === 1 ? '' : 's'} in the pens (they never work; train, sell, or make them thralls or mercs at the Training Pit, on Pens). Thralls are the cells' workers.` : '';
 }
 
 /**
@@ -82,7 +82,7 @@ export function pensLines(s: GameState): string[] {
   const ro = s.roster;
   if (!pensOpen(s)) return [`No pens: build the ${PENS} (research it in the Captives tree). Captive Unknowns are found only once the pens stand.`];
   const out = [
-    `Pens ${ro.pens.length}/${penCap(s)} (${PENS} T${s.base.buildings[PENS]!.tier}; +${P.captives.pensPerTier} a tier). Captives cost nothing and never work; train them at the ${PIT} (Obedience first: it caps every other skill), fill a Broker's Hall request, sell at the Captive Market for half their worth, or make one a thrall (1 week) or win it over as a merc in the ${PIT}'s Obedience lesson (tick it on the lesson).`,
+    `Pens ${ro.pens.length}/${penCap(s)} (${PENS} T${s.base.buildings[PENS]!.tier}; +${P.captives.pensPerTier} a tier). Captives cost nothing and never work; train them at the ${PIT} (every request asks Obedience at its level), fill a Broker's Hall request, sell at the Captive Market for half their worth, or at the ${PIT} make one a thrall (1 week, a Trainer with any Intimidation) or win it over as a merc (more weeks, any Trainer).`,
   ];
   const waiting = pensWaiting(s);
   if (waiting) out.push(waiting, ...(freePens(s) <= 0 ? [pensFull(s)] : []));
@@ -94,6 +94,6 @@ export function pensLines(s: GameState): string[] {
       `     ${captiveConvertNote(s, c) || captiveConvertHint(s, c)}`);
   });
   // D-0857 point 1: the thralls can go back to the pens (pb<n>), free
-  if (ro.thralls.length) out.push(`Thralls (${ro.thralls.length}): send one back to the pens for free with a free pen (keeps its skills, traits and Obedience; frees its cell): ${ro.thralls.map(t => `${t.name} Lv ${t.level} [pb${idNum(t.id)}]`).join(', ')}`);
+  if (ro.thralls.length) out.push(`Thralls (${ro.thralls.length}): send one back to the pens for free with a free pen (keeps its skills and traits, Obedience from Lv 1; frees its cell): ${ro.thralls.map(t => `${t.name} Lv ${t.level} [pb${idNum(t.id)}]`).join(', ')}`);
   return out;
 }

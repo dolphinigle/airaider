@@ -69,7 +69,7 @@ describe('one trainee, two Trainers (D-1096 point 40)', () => {
     weeklyXp(s, lines, false, []);
     expect(c.obedience!.xp + skillXpTo(c.obedience!.level)).toBeGreaterThan(before.ob);
     expect(c.skills.Cooking!.xp + skillXpTo(c.skills.Cooking!.level)).toBeGreaterThan(before.ck);
-    expect(c.skills.Cooking!.level).toBeLessThanOrEqual(c.obedience!.level); // Obedience caps the other skills
+    // D-1244: Obedience caps no skill (it is every captive request's ask)
   });
 
   it('a lesson for a second trainee replaces the first one\'s (one trainee at a time)', () => {

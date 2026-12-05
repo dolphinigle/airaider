@@ -28,7 +28,7 @@ The economy gets a third way to earn beside quests and the Contracts Office: cat
 - **Every merc and captive starts at Lv 1, every skill at Lv 1** (D-1087 point 4; D-1096 §48, the designer: "to make training rooms valuable"). A fresh captive never arrives with a skill above Lv 1.
 - **A unit's level is its highest skill level** (§33, the designer: "unit level is basically max of its skills. it levels up when a skill it has reaches a level no other skill has"). Its XP bar shows that top skill's XP. Obedience is a cap, not counted (Claude's).
 - **Morale caps it** (Terror for a thrall): a skill can't pass the level Morale supports, so neither can the level (§33).
-- **Obedience caps a captive and a thrall too** (D-1096 §21, §48): a captive-only skill, starting at Lv 1, a cap like Terror on the highest level a skill can reach and on its effective level. A thrall keeps it beside Terror; a captive won over into a merc drops it (D-1096 §33).
+- **Obedience** (D-1096 §21; [D-1244](../decisions/D-1244-thralls-lose-obedience-a-captive-s-conversion-is-its-own-training-pit-lesson.md)): a captive-only skill, starting at Lv 1, trained at the Pit on Intimidation. It caps no skill (the designer: "instead of obedience capping skills, just make every captive request require a certain level of obedience"): every captive request asks it at the request's level (section 4). A captive made a thrall or won over into a merc drops it; a thrall has none (the designer: "when captive is turned into a thrall, obedience stop mattering, terror and control now is the way for them to level").
 - **Character XP goes** (§33): the level XP table, work XP, quest XP, the Pit's Trainee XP. The Tome goes (D-1097).
 - **The Level lesson goes** (§32 (1), §33; D-1093 superseded). Training a skill above the rest is how a unit levels fast.
 - **Organic skill XP depends on the level** (§30): a week of a Job fills the bar of the skill's own level / the key table's weeks at that level (D-1158: was the merc's level), x1 with the skill's level cap one level up and faster further under it (balance.md R120). A working merc whose cap is one level up reaches each level when the table says; the weeks at each level stay their own tunable.
@@ -41,19 +41,20 @@ The economy gets a third way to earn beside quests and the Contracts Office: cat
 One formula for mercs, captives and thralls (§32 (1)). Both buildings work the same (D-1096 §40):
 
 - **A lesson is one Trainer and one trainee to start.** An upgrade opens a **second Trainer place on the same trainee** (Claude's: with tier 3, where w(L) doubles). The two Trainers teach the same skill or different ones and their results add: an Intimidation Trainer and a Nature Trainer raise Obedience and Nature together.
-- **Each Trainer works at the skill it teaches, at 10 XP a WP of its output** (§32), and its XP stops at **its own level in that skill** (§32 (2); D-1096 §22). The trainee's caps hold as well: Morale or Terror, Obedience, and its star (full speed to 4 levels a star plus 1, slowed past).
-- **Obedience is trained at the Training Pit by a merc Trainer on Intimidation,** capped by its Intimidation (D-1096 §22). It is retrained later like any skill: a thrall at Obedience 3 goes to 4 once its Trainer reaches Intimidation 4, raising its cap (D-1096 §24).
-- **Captives and thralls never train Intimidation;** no captive or thrall request or Job asks for it (D-1096 §22).
+- **Each Trainer works at the skill it teaches, at 10 XP a WP of its output** (§32), and its XP stops at **its own level in that skill** (§32 (2); D-1096 §22). The trainee's caps hold as well: Morale or Terror, and its star (full speed to 4 levels a star plus 1, slowed past). Obedience caps nothing (D-1244).
+- **A captive's Obedience is trained at the Training Pit by a merc Trainer on Intimidation,** held to its Intimidation (D-1096 §22), and retrained later like any skill (D-1096 §24). A thrall has none (D-1244).
+- **Either building's Trainer seat takes any merc** (D-1103 point 1054; the Pit's D-1244): it teaches the trainee's held skills it is better at.
+- **Captives and thralls never train Intimidation at the Pit;** no captive or thrall request or Job asks for it (D-1096 §22; D-1244, the designer: "aptive intimidation cannot be trained, same as thralls"). A skill XP item still raises it ("skil xp items*").
 
 | | Training Ground | Training Pit |
 |---|---|---|
 | Trainee | a merc | a captive or a thrall (§32 (8 to 10)) |
 | Trainers | one **Trainer**, a second at an upgrade | the same |
-| Typical lesson | any skill | Obedience (Intimidation) and the asked skill |
+| Typical lesson | any skill | a captive: Obedience (Intimidation) and the asked skill; a thrall: its held skills; a captive's conversion |
 | Toggles | Manuals (parchment), Armed Drills (practice weapons), Steel Drills: kept | Ring Ropes (rope), Cage Fights (cages), Beast Bouts (beasts): kept |
 
-- Trained skills carry when a captive is made a thrall or won over into a merc (§32 (8)); Obedience stays on a thrall and goes on a merc.
-- **The Obedience lesson also converts** (D-1188, D-1103 points 775, 776): ticked on a captive's Obedience lesson, **make a thrall** (when the lesson week runs, 1 week) or **win over as a merc** (1 + 6.25 × (1 − the Trainer's work ÷ the captive's Resistance) weeks, the old Warden formula). No upgrade opens it. Detail: [mercs.md](mercs.md) "Captives and thralls".
+- Trained skills carry when a captive is made a thrall or won over into a merc (§32 (8)); Obedience goes with either (D-1244).
+- **A captive's conversion is a Pit lesson of its own** (D-1244; D-1188 had it as a tick on the Obedience lesson): **make a thrall** (a Trainer holding Intimidation at any level works it; 1 week) or **win over as a merc** (1 + 6.25 × (1 − the Trainer's work on its best work skill ÷ the captive's Resistance) weeks, the old Warden formula). While it runs it is the captive's one Pit lesson. No upgrade opens it. Detail: [mercs.md](mercs.md) "Captives and thralls".
 - The pillar's size is the Pit's Trainers a week. On the key table it folds into the squad column: up to 3 units on gold-gaining work, on a quest, a lesson or more, each paying about the same per WP (§36a).
 
 ## 4. The Broker's Hall (captive requests)
@@ -70,6 +71,7 @@ One formula for mercs, captives and thralls (§32 (1)). Both buildings work the 
   - Hard: + one trait, drawn from a captive in the pens.
   - Nightmare: + a third skill (L, L, 2/3 L), its trait drawn freely.
   - One trait at most per request (§28). Never Intimidation (D-1096 §22).
+  - **Every request asks Obedience at its level L** (D-1244, the designer: "just make every captive request require a certain level of obedience"). A captive below it does not fill the request: it is listed as near, with what it lacks ("Obedience 1 → 3"), and both UIs show the ⛓ Obedience ask first. A faction's captive sale (D-1137) asks it at its level too (Claude's: dealt at a level the picked captive's Obedience reaches, as its skill). The Captive Market asks none.
   - Easy and medium ask skills a captive in the pens holds (Nature and Athletics always count); hard and nightmare any of the 18 others.
 - **Multipliers** (§31): easy 1.75, medium 2, hard 3, nightmare 4x.
 - **The budget** (§25; D-1096 §30): the ask's training WP x the multiplier x (1 + the Hall's Effectiveness). The ask's training WP counts its Obedience lesson to L and its skill lessons (XP / r each), so a two-lesson ask is about twice one lesson's work (the old x 2 for the Overseer and the Tutor now comes from the work). The asked part of the captive is paid at the budget and the rest at its full price, so the bonus over the full price is (multiplier - 1) x the ask's value (§19, §25).

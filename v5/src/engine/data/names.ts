@@ -140,7 +140,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     },
   },
   'Training Pit': {
-    icon: '🥊', gold: 'Longer Lessons', role: 'Trainers teach one captive or thrall: Obedience on Intimidation, or a skill it holds.', build: 'Dig a sandy pit.',
+    icon: '🥊', gold: 'Longer Lessons', role: 'Trainers teach one captive or thrall a skill it holds (a captive Obedience, on Intimidation), or make a captive a thrall or a merc.', build: 'Dig a sandy pit.',
     steps: [s('Sparring Pit', 'Ropes round the edge, sand in the pit.'), s('Cage Arena', 'Bars all round and a crowd above.'), s('Beast Pit', 'Something with teeth waits behind the gate.')],
     items: { Ropes: 'Ring Ropes', 'Cage Fights': 'Cage Fights', 'Beast Bouts': 'Beast Bouts' },
   },

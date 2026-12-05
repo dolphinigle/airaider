@@ -17,7 +17,7 @@ import { chance, int, pick, weighted } from '../rng';
 import { err, findMerc, hashPick, idNum, newId, round1, tally } from '../util';
 import { activeNodes, activeTier, workBlock, workFits, buildingEff, dropLessons, goodValue, holderOf, homeJobsOf, lessonsOf, ownGoods, resting, unlockedGoods } from '../base';
 import { worldLevel, worldSquad } from '../quest/board';
-import { baseLevel, captivePrice, gainSkillXp, goneCard, organicXp, pensOpen, thingPrice } from '../roster';
+import { baseLevel, captivePrice, gainSkillXp, goneCard, obedienceOf, organicXp, pensOpen, thingPrice } from '../roster';
 import { OFFICE, loansOf, offerById } from './read';
 import { difficultyOdds, dropWords, goldChance, grantDrops, loot } from '../loot';
 import { goldShare } from '../loot/table';
@@ -155,28 +155,29 @@ const saleCaptives = (s: GameState): Merc[] => (pensOpen(s) ? s.roster.pens ?? [
 export const eventKinds = (s: GameState): OfferKind[] => [...(saleCaptives(s).length ? ['captive' as const] : []), ...(s.roster.relics.length ? ['relic' as const] : [])];
 /** A captive holds a sale's trait (its kind and name; a trait ask matches any of the plain trait kinds). */
 const holdsAsk = (c: Merc, t: CaptiveOffer['trait']): boolean => c.traits.some(x => x.name === t.value && ASK_KIND[x.kind] === t.kind);
-/** The captives that fill a captive sale now: the skill at its level or more (BASE), the trait, not locked. */
-export const saleMatches = (s: GameState, o: CaptiveOffer): Merc[] => saleCaptives(s).filter(c => baseLevel(c, o.skill as SkillName) >= o.level && holdsAsk(c, o.trait));
+/** The captives that fill a captive sale now: the skill at its level or more (BASE), Obedience at its level too (D-1244: every captive
+ *  request asks it), the trait. */
+export const saleMatches = (s: GameState, o: CaptiveOffer): Merc[] => saleCaptives(s).filter(c => baseLevel(c, o.skill as SkillName) >= o.level && obedienceOf(c) >= o.level && holdsAsk(c, o.trait));
 /** The relics that fill a relic request now: any Value, of its Type. */
 export const relicOfferMatches = (s: GameState, o: RelicOffer): Relic[] => s.roster.relics.filter(x => x.type === o.relicType);
 /** What a captive sale or relic request pays for one thing: the thing's price in gold (what it takes) + the stamped surplus pull. */
 export const salePay = (o: CaptiveOffer | RelicOffer, price: number): { gold: number; total: number } => ({ gold: price + (o.pay?.gold ?? 0), total: price + (o.pay?.gold ?? 0) });
 const traitAskWords = (t: CaptiveOffer['trait']): string => (t.kind === 'race' ? `${/^[aeiou]/i.test(raceWord(t.value)) ? 'an' : 'a'} ${raceWord(t.value)}` : t.kind === 'background' ? `a former ${t.value}` : `one who is ${t.value}`);
-/** The sale's ask in words: "Nature 3, an elf". */
-export const saleAskText = (o: CaptiveOffer): string => `${o.skill} ${o.level}, ${traitAskWords(o.trait)}`;
+/** The sale's ask in words: "Obedience 3, Nature 3, an elf" (D-1244: Obedience at its level). */
+export const saleAskText = (o: CaptiveOffer): string => `Obedience ${o.level}, ${o.skill} ${o.level}, ${traitAskWords(o.trait)}`;
 /** The surplus pull's words (its gold and drops), "" when it is nothing. */
 const pullWords = (o: Offer): string => (o.pay ? [...(o.pay.gold ? [`${o.pay.gold} gold`] : []), ...o.pay.drops.map(dropWords)].join(' + ') : '');
 
 /**
  * D-1137 (D-1103 point 390: intelligence "buying captives"): a faction's captive sale, dealt as a loan is (D-1124's machinery): a captive
  * from the pens picked at random, the ask's skill among its skills and its trait among its race, traits and background, each leaning the
- * faction's favoured rows x P.factionDeals.lean (its skills; its race, traits and backgrounds), the level from Lv 1 to its BASE level (so
- * that captive fills it). Pays the captive's price in gold at the sale (what it takes) + the surplus S as a pull from the faction's table.
+ * faction's favoured rows x P.factionDeals.lean (its skills; its race, traits and backgrounds), the level from Lv 1 to its BASE level and its
+ * Obedience (D-1244: the sale asks Obedience at its level too; so that captive fills it, the one-week offer being no time to train). Pays the captive's price in gold at the sale (what it takes) + the surplus S as a pull from the faction's table.
  */
 function dealCaptiveSale(s: GameState, pay: OfficePay, dealt: DealPick): CaptiveOffer {
   const id = newId(s, 'o'), f = dealt.faction, c = pick(s.rng, saleCaptives(s));
   const skill = leanPick(s.rng, (Object.keys(c.skills) as SkillName[]).filter(k => k !== 'Intimidation'), f.skills); // never Intimidation, as the Broker's (D-1096 point 22)
-  const level = int(s.rng, 1, Math.max(1, baseLevel(c, skill)));
+  const level = int(s.rng, 1, Math.max(1, Math.min(baseLevel(c, skill), obedienceOf(c))));
   const asks = c.traits.filter(x => ASK_KIND[x.kind]), t = leanPick(s.rng, asks.map(x => x.name), [f.race, ...f.traits, ...f.backgrounds]);
   const o: CaptiveOffer = { id, kind: 'captive', status: 'open', client: clientOf(s, id), skill, level, trait: { kind: ASK_KIND[asks.find(x => x.name === t)!.kind]!, value: t, of: asks.find(x => x.name === t)!.kind }, text: '' };
   o.faction = stampDeal(s, dealt, id, pay.gold, false);

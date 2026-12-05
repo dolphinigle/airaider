@@ -37,7 +37,7 @@ import {
   FOOD_GOODS, isHalt, marketMult, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, rationUnlocked, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
   healFee, dealtStar, injuryFee, itemGold, innSeekOpen, INN_SEEK_NODE, PLACE_NODE, placeShut, manpowerLimit, manpowerTake, manpowerUsed, TORTURE,
-  supported, xpBar, defianceOf, defianceSum, mastersAtWork, convertForecast, convertLesson, convertTrainer, manpowerOver,
+  supported, xpBar, defianceOf, defianceSum, mastersAtWork, convertForecast, convertLesson, convertSkill, convertTrainer, manpowerOver,
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, BUILDING_NAMES, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, tierMaterials, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
@@ -1504,7 +1504,7 @@ function sellCaptive(s: GameState, c: Merc): Act | null {
 
 /**
  * D-1094, D-1096 (captives.md section 3): what the Training Pit's one trainee should learn: the captive nearest an open request (the
- * best-paying first), else the best captive; its wants are Obedience up to the highest asked level (it caps every other skill), then
+ * best-paying first), else the best captive; its wants are Obedience up to the highest asked level (D-1244: every request asks it), then
  * each asked skill short of its level; with no request, Obedience then its best-star skill below the star cap. Each want: [skill, target].
  */
 function pitPlan(s: GameState): { id: string; wants: [string, number][] } | null {
@@ -1544,7 +1544,7 @@ function pitAct(s: GameState): Act | null {
     if (taught.has(k) && cur === plan.id) continue;
     const c = s.roster.pens.find(x => x.id === plan.id)!, top = Math.min(target, baseLevel(t, teacherSkill(k)));
     if (top <= baseLevel(c, k)) continue;
-    // a lesson the stop rule above would end at once (its skill capped by Obedience, ...) is never started: it looped start / stop
+    // a lesson the stop rule above would end at once (its skill capped, ...) is never started: it looped start / stop
     if (deadLesson(lessonStatus(s, { building: PIT, student: plan.id, trainer: t.id, skill: k as never, target: top }).reason)) continue;
     const a = listed(s, { screen: 'pens', id: plan.id }, { t: 'lesson', building: PIT, student: plan.id, trainer: t.id, skill: k, target: top });
     if (a) return a;
@@ -1554,7 +1554,7 @@ function pitAct(s: GameState): Act | null {
 
 /**
  * The Broker's Hall (D-1094 points 25 to 35), a sensible player: sell a captive that fills a request (it always pays more than its full
- * price, double the Market's); set the asked level to what its Trainers can teach (its best Intimidation, the Obedience cap, up to the
+ * price, double the Market's); set the asked level to what its Trainers can teach (its best Intimidation, the Obedience asked, up to the
  * slider's top); reroll a request no captive in the pens could ever fill (none holds its skills), while the gold past the reserve pays.
  */
 function brokerAct(s: GameState): Act | null {
@@ -1643,11 +1643,17 @@ function convertPick(s: GameState, m: Merc | undefined): { captive: Merc; order:
   }
   return best;
 }
-/** D-1188: the hand the Pit's Trainer place would take for a conversion (home, not needed on the quest, not on a lesson), best at Intimidation. */
+/** D-1188, D-1244: the hand the Pit's Trainer place would take for a conversion (home, not needed on the quest, not on a lesson): best at
+ *  Intimidation (it makes thralls and wins over); with none, to win over only, the best at its best work skill. */
 function convertHand(s: GameState): Merc | undefined {
-  if (!convertOrders(s).length) return undefined;
+  const orders = convertOrders(s);
+  if (!orders.length) return undefined;
   const need = squadNeeds(s), away = new Set([...awayIds(s), ...loanedOut(s)]);
-  return s.roster.mercs.filter(m => !need.has(m.id) && !away.has(m.id) && !lessonFor(s, m.id) && baseLevel(m, 'Intimidation') > 0).sort((a, b) => baseLevel(b, 'Intimidation') - baseLevel(a, 'Intimidation') || a.id.localeCompare(b.id))[0];
+  const home = s.roster.mercs.filter(m => !need.has(m.id) && !away.has(m.id) && !lessonFor(s, m.id));
+  const intim = home.filter(m => baseLevel(m, 'Intimidation') > 0).sort((a, b) => baseLevel(b, 'Intimidation') - baseLevel(a, 'Intimidation') || a.id.localeCompare(b.id))[0];
+  if (intim || !orders.includes('merc')) return intim;
+  const best = (m: Merc): number => baseLevel(m, convertSkill(m, 'merc') ?? 'Nature');
+  return home.sort((a, b) => best(b) - best(a) || a.id.localeCompare(b.id))[0];
 }
 /** D-1188: the Pit's first Trainer place is staffed for a conversion: the Pit stands, none runs, and the best hand would convert a captive
  *  within HABITS.convertWeeks. Its reads call the staffing (the masters), so a staffing inside them leaves the place out. */
@@ -1683,11 +1689,11 @@ function pensAct(s: GameState): Act | null {
   if (!pens.length) return null;
   const weak = pens.find(c => unitStar(c) < HABITS.keepCaptiveStar && !wanted.has(c.id));
   if (weak) { const a = sellCaptive(s, weak); if (a) return a; }
-  // D-1188: the Pit's best Intimidation Trainer (the staffing put there) converts the best captive it would convert soon
-  const m = convertTrainer(s);
+  // D-1188, D-1244: the Pit's best Intimidation Trainer (the staffing put there; else its best hand, to win over) converts the best captive it would convert soon
+  const m = convertTrainer(s, 'thrall') ?? convertTrainer(s, 'merc');
   if (!convertingTrainer(s) && m && !awayIds(s).includes(m.id) && !squadNeeds(s).has(m.id)) { // never a fighter the quest needs
-    const p = convertPick(s, m), lv = p ? baseLevel(p.captive, OBEDIENCE) : 0, tl = baseLevel(m, 'Intimidation');
-    const a = p && listed(s, at, { t: 'lesson', building: PIT, student: p.captive.id, trainer: m.id, skill: OBEDIENCE, target: Math.max(lv, tl), convert: p.order });
+    const p = convertPick(s, m), skill = p ? convertForecast(s, p.captive, m, p.order).skill : '';
+    const a = p && listed(s, at, { t: 'lesson', building: PIT, student: p.captive.id, trainer: m.id, skill, target: 0, convert: p.order });
     if (a) return a;
   }
   return pitAct(s);

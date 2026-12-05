@@ -142,19 +142,18 @@ describe('the Training Pit (D-1096 points 21 to 24, 40; captives.md section 3)',
     expect(lessonStatus(x, x.base.lessons![0]!).reason).toMatch(/^target reached|^Trainer too low/);
   });
 
-  it('Obedience caps a captive\'s other skills: a lesson past it pauses and says why', () => {
+  it('D-1244: Obedience caps no skill: a captive at Obedience 1 learns Cooking past it', () => {
     const s = yard(), t = pit(s), c = pen(s, 2);
     t.skills.Cooking = { star: 3, level: 5, xp: 0 };
     c.skills.Cooking = { star: 3, level: 1, xp: 0 };
     s.base.lessons = [{ building: PIT, student: c.id, trainer: t.id, skill: 'Cooking', target: 5 }];
-    expect(skillCap(c, 'Cooking')).toBe(1);
-    expect(lessonStatus(s, s.base.lessons[0]!)).toMatchObject({ teaching: false });
-    expect(lessonStatus(s, s.base.lessons[0]!).reason).toMatch(/Obedience 1 holds it/);
-    c.obedience!.level = 3;
+    expect(c.obedience!.level).toBe(1);
+    expect(skillCap(c, 'Cooking')).toBe(P.roster.maxLevel);
     expect(lessonStatus(s, s.base.lessons[0]!).teaching).toBe(true);
-    const r = week(s).s.roster.pens[0]!;
-    expect(r.skills.Cooking!.level).toBeLessThanOrEqual(3);
-    expect(r.skills.Cooking!.level).toBeGreaterThan(1);
+    let x = s;
+    for (let w = 0; w < 4; w++) x = week(x).s;
+    expect(x.roster.pens[0]!.skills.Cooking!.level).toBeGreaterThan(1);
+    expect(x.roster.pens[0]!.obedience!.level).toBe(1);
   });
 
   it('captives and thralls never learn Intimidation; a lesson pauses with no Trainer at work', () => {
@@ -208,7 +207,7 @@ describe('D-0428: the text UI', () => {
     const ids = choices(s).map(x => x.id);
     expect(new Set(ids).size).toBe(ids.length);
     for (const p of ['pn', 'sell']) expect(ids.some(i => i.startsWith(p))).toBe(true);
-    expect(ids).toContain(`pp${idNum(c.id)}t${idNum(s.roster.mercs[0]!.id)}k0l4th`); // D-1188: the conversion is a Pit lesson, no upgrade
+    expect(ids).toContain(`pp${idNum(c.id)}t${idNum(s.roster.mercs[0]!.id)}th`); // D-1244: the conversion is a Pit lesson of its own, no upgrade
     expect(text0(s)).toMatch(/Make a captive a thrall or a merc here/);
     const text = renderScreen(s, choices(s));
     expect(text).toMatch(/Pens 1\/4/);
@@ -223,7 +222,7 @@ describe('D-0428: the text UI', () => {
     s.base.buildings[BROKER] = makeBuilding(BROKER);
     s.gold = 200;
     const a = pen(s, 2), b = pen(s, 2), others = [pen(s), pen(s)];
-    a.skills.Cooking = { star: 2, level: 3, xp: 0 };
+    a.skills.Cooking = { star: 2, level: 3, xp: 0 }; a.obedience = { ...a.obedience!, level: 3 }; // D-1244: every request asks Obedience at its level
     b.skills.Cooking = { star: 2, level: 1, xp: 0 };
     for (const c of others) delete c.skills.Cooking;
     const r: CaptiveRequest = { id: 'br952', kind: 'captive', status: 'open', difficulty: 'easy', level: 3, asks: [{ skill: 'Cooking', level: 3 }], trait: null, askXp: 2 * skillXpTo(3), budget: 40, weeks: 2, until: s.week + 3, pay: { gold: 20, drops: [] }, client: 'a spice merchant', text: 'a spice merchant wants a cook.' };

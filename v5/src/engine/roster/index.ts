@@ -104,10 +104,10 @@ export function starCap(star: number): number {
   return star >= 5 ? P.roster.maxLevel : Math.max(c.floor, Math.round(c.perStar * star + c.plus));
 }
 
-/** The trained part after its caps: Morale's (Terror's) level (D-0298) and, on a captive or a thrall, its Obedience (D-1096 point 48: a cap on the effective level too). */
+/** The trained part after its caps: Morale's (Terror's) level (D-0298); a captive has none (it never works; D-1244: Obedience caps no skill). */
 export function trainedLevel(m: Merc, skill: SkillName): number {
   const sk = m.skills[skill];
-  return sk ? Math.min(sk.level, m.captive ? obedienceCap(m) : Math.min(supported(m), obedienceCap(m))) : 0;
+  return sk ? (m.captive ? sk.level : Math.min(sk.level, supported(m))) : 0;
 }
 
 /**
@@ -207,16 +207,27 @@ export function supportLevel(m: Merc): number {
 
 // ------------------------------------------------------------ the skill XP table and the unit's level (D-1094, D-1096; captives.md sections 1, 2)
 
-/** D-1096 point 21: the captive-only skill, trained at the Training Pit by a Trainer on Intimidation (Lesson.skill names it). */
+/** D-1096 point 21: the captive-only skill, trained at the Training Pit by a Trainer on Intimidation (Lesson.skill names it). D-1244: it caps
+ *  no skill; every captive request asks it at the request's level (contracts/broker.ts, the faction sale), and a thrall has none. */
 export const OBEDIENCE = 'Obedience';
 export type TrainSkill = SkillName | typeof OBEDIENCE;
 /** D-1096 point 22: the skill a Trainer works and is capped at when it teaches `skill`: Intimidation for Obedience, else the skill itself. */
 export const teacherSkill = (skill: string): SkillName => (skill === OBEDIENCE ? 'Intimidation' : skill as SkillName);
-/** A unit's state in a trained skill: its skill, or its Obedience. */
-export const skillStateOf = (m: Pick<Merc, 'skills' | 'obedience'>, skill: string): Merc['skills'][SkillName] =>
-  (skill === OBEDIENCE ? m.obedience : m.skills[skill as SkillName]);
-/** D-1096 point 48: Obedience's cap on a captive's or a thrall's other skills (Infinity on a merc). */
-export const obedienceCap = (m: Pick<Merc, 'obedience'>): number => m.obedience?.level ?? Infinity;
+/**
+ * D-1244 (D-1103 point 1056): the skill a Pit Trainer works converting a captive: Intimidation to make a thrall (held at any level; null
+ * without it), its best work skill to win one over (the highest BASE level; WORK_SKILLS order on a tie, Claude's). It gains its Job XP there.
+ */
+export function convertSkill(t: Pick<Merc, 'skills'>, to: 'thrall' | 'merc'): SkillName | null {
+  if (to === 'thrall') return t.skills.Intimidation ? 'Intimidation' : null;
+  let best: SkillName | null = null;
+  for (const k of WORK_SKILLS) { const lv = t.skills[k]?.level ?? 0; if (lv > 0 && (!best || lv > t.skills[best]!.level)) best = k; }
+  return best;
+}
+/** A unit's state in a trained skill: its skill, or a captive's Obedience (D-1244: a thrall has none; an old save's leftover is ignored). */
+export const skillStateOf = (m: Pick<Merc, 'skills' | 'obedience' | 'captive'>, skill: string): Merc['skills'][SkillName] =>
+  (skill === OBEDIENCE ? (m.captive ? m.obedience : undefined) : m.skills[skill as SkillName]);
+/** D-1244: a captive's Obedience level (0 for a thrall or a merc): what a captive request asks at its level. */
+export const obedienceOf = (m: Pick<Merc, 'obedience' | 'captive'>): number => (m.captive ? m.obedience?.level ?? 0 : 0);
 
 /** D-1096 points 42, 43: a lesson's weeks w(L) (P.training.lessonWeeks): 1 + (L - 1) / 20 below Lv 11, then 3 + (L - 11) / 10. */
 export function lessonWeeksAt(level: number): number {
@@ -245,7 +256,7 @@ export function organicXp(level: number): number {
 /** D-1094 point 36c: a quest's skill XP in weeks of organic XP: its multiplier over the easy one's (today's per-difficulty share of the bar). */
 export const questWeeks = (difficulty: string): number => (P.quest.mult[difficulty] ?? P.quest.mult.easy!) / P.quest.mult.easy!;
 
-/** D-1094 point 33: a unit's level is its highest skill level (Obedience is a cap, not counted); Lv 1 with none. */
+/** D-1094 point 33: a unit's level is its highest skill level (Obedience not counted); Lv 1 with none. */
 export const topLevel = (m: Pick<Merc, 'skills'>): number => Math.max(1, ...Object.values(m.skills).map(k => k?.level ?? 1));
 /** The skill that sets the level (the highest, then the fullest bar; ties by ALL_SKILLS order): its bar is the unit's XP bar. */
 export function topSkillOf(m: Pick<Merc, 'skills'>): SkillName | null {
@@ -284,20 +295,18 @@ export function xpBar(m: Merc): XpBar {
   const full = !maxed && sk.xp >= need - 1e-9, frozen = !maxed && sk.level > top;
   const blocked = !maxed && (frozen || (full && sk.level >= top));
   const stat = m.thrall ? 'Terror' : 'Morale';
-  const capped = obedienceCap(m) <= sk.level && obedienceCap(m) <= support;
   const why = frozen ? `XP stops: ${stat} ${round1(m.morale)} supports Lv ${support}, below Lv ${sk.level}`
-    : blocked ? (capped ? `bar full and held: Obedience ${obedienceCap(m)} holds the skills at Lv ${obedienceCap(m)}` : `bar full and held: Lv ${sk.level + 1} needs ${stat} ${needMorale ?? '-'}, has ${round1(m.morale)}`)
+    : blocked ? `bar full and held: Lv ${sk.level + 1} needs ${stat} ${needMorale ?? '-'}, has ${round1(m.morale)}`
     : '';
   return { xp: sk.xp, need: maxed ? null : need, full, frozen, blocked, support, needMorale, why };
 }
 /**
- * D-0390, D-1094 point 33, D-1096 point 48: a skill's top level now: what Morale (Terror) supports and, on a captive or a thrall, its
- * Obedience. A captive has no Morale (only Obedience); Obedience itself is held only by its Trainer's Intimidation (the lesson's cap).
+ * D-0390, D-1094 point 33: a skill's top level now: what Morale (Terror) supports. A captive has no Morale and no cap (D-1244: its
+ * Obedience caps nothing); its lessons are held by the Trainer's level and its star's soft cap slows it.
  */
 const skillTop = (m: Merc, skill?: string): number => {
   const max = P.roster.maxLevel;
-  if (skill === OBEDIENCE) return max;
-  return m.captive ? Math.min(max, obedienceCap(m)) : Math.min(max, supportLevel(m), obedienceCap(m));
+  return skill === OBEDIENCE || m.captive ? max : Math.min(max, supportLevel(m));
 };
 /**
  * D-0390: a skill's bar for the screens: held (full, waiting) or stopped (earned above support), with its level, the XP it holds
@@ -612,7 +621,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
       picked: { work: work.slice(wild ? 1 : 0), battle: [...picked] },
     },
   };
-  if (opts.captive) m.obedience = { star: unitStar(m), level: 1, xp: 0 }; // D-1096 points 21, 48: a captive's Obedience starts at Lv 1 (Claude's: at the unit's star)
+  if (opts.captive) m.obedience = { star: unitStar(m), level: 1, xp: 0 }; // D-1096 point 21: a captive's Obedience starts at Lv 1 (Claude's: at the unit's star); D-1244: a request asks it
   const imp = improvisedAttack(s.seed, m); // D-0631: no combat skill: an improvised attack (hashed, no s.rng draw)
   if (imp) m.improvised = imp;
   // D-0619: the Persona with the AI off (and when the reply's is rejected): the first dealt archetype, hashed (no s.rng draw)
@@ -1028,7 +1037,7 @@ export const relicSummary = (x: Relic): string => `${x.type}${x.subtype ? ` (${x
 // ------------------------------------------------------------ skill XP (D-1094 point 33: the level follows the top skill)
 
 /**
- * D-0390: a skill whose bar waited on support levels once Morale (Terror, Obedience) has caught up; a skill at its top keeps one
+ * D-0390: a skill whose bar waited on support levels once Morale (Terror) has caught up; a skill at its top keeps one
  * level's XP. Then the unit's level follows its top skill (syncLevel).
  */
 export function settleSkills(m: Merc, ev: GameEvent[]): void {
@@ -1051,7 +1060,7 @@ export function settleSkills(m: Merc, ev: GameEvent[]): void {
 const skillRate = (star: number, lv: number): number => { const cuts = P.roster.pastCapXp, past = lv - starCap(star); return past >= 0 ? cuts[Math.min(past, cuts.length - 1)]! : 1; };
 
 /**
- * D-1158 (D-1103 point 644): a skill's level cap now: the lower of what Morale (Terror, Obedience) lets it reach (skillTop) and its star's
+ * D-1158 (D-1103 point 644): a skill's level cap now: the lower of what Morale (Terror) lets it reach (skillTop) and its star's
  * soft cap (starCap; 5★ none). The designer: "also i said morale cap, should have been skill elve cap (the minimum b/w morale cap and soft cap)".
  */
 export const skillLevelCap = (m: Merc, skill: string): number => { const sk = skillStateOf(m, skill); return sk ? Math.min(skillTop(m, skill), starCap(sk.star)) : 0; };
@@ -1073,12 +1082,12 @@ export function xpBoostText(m: Merc, skill: string | null = topSkillOf(m)): stri
 
 /** D-0405: a skill's BASE level, the permanent XP-earned level before attributes and caps (training goals and teaching read this). 0 if not held. */
 export const baseLevel = (m: Merc, skill: string): number => skillStateOf(m, skill)?.level ?? 0;
-/** D-0390, D-1096 point 48: the highest level a skill can be trained to now (what Morale or Terror supports, and Obedience), and why. */
+/** D-0390: the highest level a skill can be trained to now (what Morale or Terror supports; a captive: the top level), and why. */
 export const skillCap = (m: Merc, skill?: string): number => skillTop(m, skill);
 export function skillCapWhy(m: Merc, skill?: string): string {
   const top = skillTop(m, skill), stat = m.thrall ? 'Terror' : 'Morale';
   if (top >= P.roster.maxLevel) return `Lv ${P.roster.maxLevel} is the most`;
-  return obedienceCap(m) <= top ? `Obedience ${obedienceCap(m)} holds it` : `${stat} ${round1(m.morale)} supports Lv ${top}`;
+  return `${stat} ${round1(m.morale)} supports Lv ${top}`;
 }
 /** D-0405: the raw XP (before the star-cap cut) that takes a skill from where it stands to `goal`; 0 if it is there. */
 export function skillXpToReach(m: Merc, skill: string, goal: number): number {
@@ -1110,8 +1119,8 @@ export function lessonWeeks(m: Merc, skill: string, goal: number, xpPerWeek: num
 /**
  * Skill XP (D-0298, D-0308). Past the star cap it falls steeply: ×0.2 toward the first level past it, ×0.02 the next, then ×0.002
  * (D-0298 sketch), so a skill gets one, rarely two, levels past its star. D-0390: the bar holds one level's worth at the skill's top
- * and takes no more; a skill above what Morale (Terror, Obedience) supports gains nothing until support catches up. D-1094 point 33:
- * a skill that passes every other raises the unit's level (syncLevel). `skill` may be OBEDIENCE (a captive's or a thrall's).
+ * and takes no more; a skill above what Morale (Terror) supports gains nothing until support catches up. D-1094 point 33:
+ * a skill that passes every other raises the unit's level (syncLevel). `skill` may be OBEDIENCE (a captive's, D-1244).
  */
 export function gainSkillXp(m: Merc, skill: string, amount: number, ev: GameEvent[], why?: SkillXpWhy, boosted = false): void {
   const sk = skillStateOf(m, skill);
@@ -1126,7 +1135,7 @@ export function gainSkillXp(m: Merc, skill: string, amount: number, ev: GameEven
     ev.push({ t: 'skillXp', unit: m.id, skill, gained: got, level: sk.level, xp: sk.xp, need, ...(why ? { why } : {}), ...(slowed ? { slowed } : {}), ...(stop ? { stop } : {}),
       text: `${m.name}'s ${skill} ${got > 0 ? `+${round1(got)} XP` : 'no XP'} (${bar})${fast > 1 && got > 0 ? `, x${round1(fast)} under its cap` : ''}${slowed ? ', slowed past its ★ cap' : ''}${stop ? `: ${stop}` : ''}.` });
   };
-  const stopWhy = (): string => (top >= max ? `Lv ${max} is the most` : obedienceCap(m) <= top && skill !== OBEDIENCE ? `Obedience ${obedienceCap(m)} holds it` : `${m.thrall ? 'Terror' : 'Morale'} supports Lv ${top}`);
+  const stopWhy = (): string => (top >= max ? `Lv ${max} is the most` : `${m.thrall ? 'Terror' : 'Morale'} supports Lv ${top}`);
   if (sk.level >= max) return say(`Lv ${max} is the most`);
   if (sk.level > top) return say(stopWhy()); // D-0390: earned above support: no XP accrues
   // D-1158: a Job's or a quest's XP (`boosted`) goes at boostAt(the level cap - the level) on each level it fills, so a carry slows as it
@@ -1336,7 +1345,7 @@ export function payWages(s: GameState, ev: GameEvent[]): number {
  *   (`w.target`, already held to the Trainer's level); the trainee may be a captive in the pens.
  * - Quest: each surviving goer questWeeks(difficulty) weeks of organic XP x the share of the line passed (all on a win), split evenly over
  *   the skills it used (fights and checks; Claude's: one that used none puts it on its attack's skill).
- * D-0390: the bar holds one full bar and takes no more; a skill above what Morale (Terror, Obedience) supports gains nothing.
+ * D-0390: the bar holds one full bar and takes no more; a skill above what Morale (Terror) supports gains nothing.
  * D-1158 (D-1103 point 644): Work and quest XP are read at the SKILL's own level (its bar over the key table's weeks there; was the
  * unit's level, so a low skill on a high merc crawled: the designer's Lv 1 Cooking at +0.4) and go at boostAt(its level cap - its level),
  * x1 with the cap one level up, faster below; lessons keep their
@@ -1347,6 +1356,7 @@ export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: 
   for (const w of work) {
     const m = unitOf(w.unit);
     if (!m) continue;
+    if (w.note === 'convert') continue; // D-1244: a captive in its conversion learns nothing (its Trainer's line carries the Job XP)
     if (w.note === 'lesson') {
       if (w.skill && skillStateOf(m, w.skill)) gainSkillXp(m, w.skill, Math.min(P.training.xpPerWp * w.wp, skillXpToReach(m, w.skill, w.target ?? P.roster.maxLevel)), ev, m.captive || m.thrall ? 'pit' : 'lesson');
       continue;

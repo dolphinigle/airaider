@@ -440,7 +440,7 @@ function CaptiveCard({ s, cs, send, m }: Cs & { m: Merc }) {
           <div className="mc-head">
             <Who s={s} m={m}><SizeChips m={m} send={send} /></Who>
             <span className="mc-emblem gold" data-testid="captive-price" {...tip(['💰 Worth', `${captivePrice(m)} gold: its star and the XP its skills hold`, `the Captive Market pays half: ${marketSale(m)}`])}><span className="mc-eic" aria-hidden="true">💰</span><b className="mc-en">{captivePrice(m)}</b></span>
-            <span className="mc-emblem" data-testid="captive-obedience" {...tip(['⛓ Obedience', `Lv ${ob.level}: no other skill rises above it`, `XP ${num(Math.round(ob.xp))} / ${num(skillXpNeed(ob.level))}`, 'Trained at the Training Pit by a Trainer on Intimidation'])}><span className="mc-eic" aria-hidden="true">⛓</span><b className="mc-en">{ob.level}</b></span>
+            <span className="mc-emblem" data-testid="captive-obedience" {...tip(['⛓ Obedience', `Lv ${ob.level}: every captive request asks it at the request's level`, `XP ${num(Math.round(ob.xp))} / ${num(skillXpNeed(ob.level))}`, 'Trained at the Training Pit by a Trainer on Intimidation'])}><span className="mc-eic" aria-hidden="true">⛓</span><b className="mc-en">{ob.level}</b></span>
             <span data-testid="captive-lesson">
               <Slot state={ls.length ? 'filled' : 'empty'} size="sm" icon="🎓" label="Lesson" onClick={pens ? () => send(pens) : undefined}
                 tip={['Lesson', st.length ? st.map(x => `${x.l.skill} → ${x.l.target}${x.st.teaching ? `: +${num(Math.round(x.st.xpWeek))} XP a week` : `: paused, ${x.st.reason}`}`).join(' · ') : 'none', 'Tap to open the Pens']}>

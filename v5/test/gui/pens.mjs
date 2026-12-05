@@ -1,6 +1,6 @@
 // GUI check, the Pens (D-0428): loads a save with the Prison's pens (D-1063) holding three captives, the Training Pit with a Trainer,
 // a free cell, the Contracts Office with a Captive buyer a captive fills, and a captive Stranger met (made with
-// `npx tsx test/gui/pens-save.ts <path>`). Drives the Pens screen (a lesson, a sale, D-1188: Make a thrall on a captive card starts its converting Obedience lesson, a captive's card and back), the buyer
+// `npx tsx test/gui/pens-save.ts <path>`). Drives the Pens screen (a lesson, a sale, D-1244: Make a thrall on a captive card starts its conversion lesson, a captive's card and back), the buyer
 // on the Contracts screen, the keep on Unknowns, the Yard's and the Pit's cards, then phone width; screenshots to --out (default test/screens/).
 //   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/pens.mjs --save <path> [--out <dir>] [--url http://localhost:$AIRAIDER_TEST_PORT/]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a step that did not happen.
@@ -63,13 +63,13 @@ await page.waitForFunction(k => JSON.parse(localStorage.getItem('airaider.v5.sav
 st = await state();
 check(st.gold > gold0 && st.roster.pens.length === pens0 - 1, 'a captive sold from the Pens');
 
-// D-1188: Make a thrall on the first remaining captive (the weeks on the button) starts its Obedience lesson at the Pit with the tick
+// D-1244: Make a thrall on the first remaining captive (the weeks on the button) starts its conversion lesson at the Pit
 const mk = page.locator('[data-testid="captive"] button:has-text("Make a thrall")').first();
 check(await mk.isEnabled(), 'Make a thrall is listed with its weeks');
 await mk.click();
 await page.waitForFunction(() => (JSON.parse(localStorage.getItem('airaider.v5.save')).base.lessons ?? []).some(l => l.convert === 'thrall'));
 await page.waitForSelector('[data-testid="seat-convert"]');
-check((await page.locator('[data-testid="seat-convert"]').first().textContent()).includes('make a thrall'), 'the lesson card shows the tick');
+check((await page.locator('[data-testid="seat-convert"]').first().textContent()).includes('make a thrall'), 'the conversion lesson\'s card says make a thrall');
 await shot('pens-convert');
 
 // the captive's card and its way back to the Pens

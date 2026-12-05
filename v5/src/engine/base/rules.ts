@@ -5,7 +5,7 @@
 import { P, workW } from '../params';
 import { COMMON_SKILLS, JOBS, tierMaterials, type JobDef, type SkillName } from '../data';
 import type { BuildingState, GameState, Merc, Relic } from '../types';
-import { effLevel, hasTrait, maxHp, relicEffect, reliquaryE, teacherSkill } from '../roster';
+import { convertSkill, effLevel, hasTrait, maxHp, relicEffect, reliquaryE, teacherSkill } from '../roster';
 import { allUnits } from '../util';
 import { T5_NODE } from '../factions/keys';
 import { tieWork } from '../relations';
@@ -203,11 +203,12 @@ export function buildingModParts(s: GameState, b: BuildingState, act: Record<str
 export const sumMods = (parts: { value: number }[]): number => parts.reduce((a, p) => a + p.value, 0);
 
 /** The Job as this worker works it: the Job itself, but a Trainer at the Training Ground or the Training Pit the skill its lesson teaches with (D-1094 point 32:
- *  "each Trainer works at the skill it teaches"; Obedience on Intimidation); a Trainer with no lesson its Job's skill. */
+ *  "each Trainer works at the skill it teaches"; Obedience on Intimidation; D-1244: a conversion on Intimidation to make a thrall, on its best
+ *  work skill to win one over, so its Job XP goes there); a Trainer with no lesson its Job's skill. */
 export const workJob = (s: GameState, building: string, j: JobDef, m: Merc): JobDef => {
   if ((building === 'Training Ground' || building === 'Training Pit') && j.kind === 'worker') {
     const l = (s.base.lessons ?? []).find(x => x.building === building && x.trainer === m.id);
-    if (l) return { ...j, skill: teacherSkill(l.skill) };
+    if (l) return { ...j, skill: l.convert ? convertSkill(m, l.convert) ?? j.skill : teacherSkill(l.skill) };
   }
   return j;
 };

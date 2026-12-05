@@ -4,7 +4,8 @@
 // - The board: two requests at the start; the Hall's ladder (Medium Requests T1, a request more at T2, Hard Requests T3, Nightmare Requests
 //   T4) changes the mix as the War Room's does (brokerDiffs). Captive requests are dealt only while the pens stand.
 // - A request (easy one skill at L; medium + a second at about 2/3 L; hard + one trait; nightmare + a third skill: L, L, 2/3 L) asks a
-//   captive holding each skill at its level. Never Intimidation (D-1096 point 22). Easy and medium ask skills a captive in the pens holds
+//   captive holding each skill at its level and, every request, Obedience at L (D-1244: Obedience caps no skill, it is the requests' ask).
+//   Never Intimidation (D-1096 point 22). Easy and medium ask skills a captive in the pens holds
 //   (Nature and Athletics always); hard and nightmare any skill. Hard's trait is drawn from a captive in the pens, nightmare's freely.
 // - Its budget = the ask's training XP (Obedience to L and each asked skill, 1 gold an XP) x the difficulty's multiplier x (1 + the Hall's
 //   Effectiveness). It pays the captive's full price plus the bonus: the asked part at the budget, the rest of the captive at its price.
@@ -23,7 +24,7 @@ import { chance, pick, shuffle } from '../rng';
 import { err, idNum, newId, tally } from '../util';
 import { activeNodes, buildingEff } from '../base';
 import { TARGET_KINDS } from '../quest/board';
-import { OBEDIENCE, baseLevel, captivePrice, goneCard, lessonWeeksAt, pensOpen, pickRace, skillXpTo } from '../roster';
+import { OBEDIENCE, baseLevel, captivePrice, goneCard, lessonWeeksAt, obedienceOf, pensOpen, pickRace, skillXpTo } from '../roster';
 import { difficultyOdds, dropWords, goldChance, grantDrops, loot } from '../loot';
 import { goldShare } from '../loot/table';
 import { clientOf } from './index';
@@ -88,12 +89,18 @@ export const requestBudget = (s: GameState, d: RequestDifficulty, askXp: number,
 
 /** Does a captive hold a request's trait? */
 const holdsTrait = (c: Merc, t: CaptiveRequest['trait']): boolean => !t || c.traits.some(x => x.name === t.value && (t.kind === 'trait' || x.kind === t.kind));
-/** The captives in the pens that fill a request now: every asked skill at its level, the trait. */
-export const requestMatches = (s: GameState, r: BrokerRequest): Merc[] =>
-  (s.roster.pens ?? []).filter(c => holdsTrait(c, r.trait) && r.asks.every(a => baseLevel(c, a.skill) >= a.level));
-/** The captives that hold every asked skill and the trait but sit below a level: trained at the Pit, they fill it. */
+/** D-1244 (D-1103 point 1056): what a captive still lacks for a request, in words ([] when it fills it): Obedience at the request's level
+ *  (every captive request asks it: "just make every captive request require a certain level of obedience"), each asked skill at its level, the trait. */
+export function requestShort(r: BrokerRequest, c: Merc): string[] {
+  return [...(obedienceOf(c) < r.level ? [`Obedience ${obedienceOf(c)} → ${r.level}`] : []),
+    ...r.asks.filter(a => baseLevel(c, a.skill) < a.level).map(a => `${a.skill} ${baseLevel(c, a.skill)} → ${a.level}`),
+    ...(holdsTrait(c, r.trait) ? [] : [`not ${traitWords(r.trait!)}`])];
+}
+/** The captives in the pens that fill a request now: Obedience at its level (D-1244), every asked skill at its level, the trait. */
+export const requestMatches = (s: GameState, r: BrokerRequest): Merc[] => (s.roster.pens ?? []).filter(c => !requestShort(r, c).length);
+/** The captives that hold every asked skill and the trait but sit below a level (Obedience's included): trained at the Pit, they fill it. */
 export const requestNear = (s: GameState, r: BrokerRequest): Merc[] =>
-  (s.roster.pens ?? []).filter(c => holdsTrait(c, r.trait) && r.asks.every(a => baseLevel(c, a.skill) > 0) && r.asks.some(a => baseLevel(c, a.skill) < a.level));
+  (s.roster.pens ?? []).filter(c => holdsTrait(c, r.trait) && r.asks.every(a => baseLevel(c, a.skill) > 0) && requestShort(r, c).length > 0);
 /** What a captive's sale to a request pays: the stamped budget (its gold and loot) and the rest of the captive at its price, in gold. */
 export function requestPay(r: BrokerRequest, c: Merc): { gold: number; rest: number; total: number } {
   const rest = Math.max(0, captivePrice(c) - r.askXp);
@@ -103,8 +110,8 @@ export function requestPay(r: BrokerRequest, c: Merc): { gold: number; rest: num
 export const requestPayWords = (r: BrokerRequest): string => [`${r.pay.gold} gold`, ...r.pay.drops.map(dropWords)].join(' + ');
 /** The weeks a request has left (this week counted). */
 export const requestWeeksLeft = (s: GameState, r: BrokerRequest): number => Math.max(0, r.until - s.week + 1);
-/** The ask in words: "Nature 6, Cooking 4, a wolfkin". */
-export const requestAskText = (r: BrokerRequest): string => [...r.asks.map(a => `${a.skill} ${a.level}`), ...(r.trait ? [traitWords(r.trait)] : [])].join(', ');
+/** The ask in words: "Obedience 6, Nature 6, Cooking 4, a wolfkin" (D-1244: every request asks Obedience at its level). */
+export const requestAskText = (r: BrokerRequest): string => [`${OBEDIENCE} ${r.level}`, ...r.asks.map(a => `${a.skill} ${a.level}`), ...(r.trait ? [traitWords(r.trait)] : [])].join(', ');
 const traitWords = (t: NonNullable<CaptiveRequest['trait']>): string => (t.kind === 'gender' ? `a ${t.value}` : t.kind === 'race' ? `${/^[aeiou]/i.test(raceWord(t.value)) ? 'an' : 'a'} ${raceWord(t.value)}` : `one who is ${t.value}`);
 
 /** What the open requests want of one captive (its card and the pens, both UIs): the request it fills, or what to train for one. */
@@ -112,9 +119,7 @@ export function captiveWants(s: GameState, c: Merc): string[] {
   return openRequests(s).flatMap(({ r, n }) => {
     if (requestMatches(s, r).some(x => x.id === c.id)) return [`fills request ${n} (${r.client}, ${requestPay(r, c).total} gold)`];
     if (!requestNear(s, r).some(x => x.id === c.id)) return [];
-    const short = r.asks.filter(a => baseLevel(c, a.skill) < a.level).map(a => `${a.skill} ${baseLevel(c, a.skill)} → ${a.level}`);
-    const ob = baseLevel(c, OBEDIENCE) < r.level ? [`Obedience ${baseLevel(c, OBEDIENCE)} → ${r.level}`] : [];
-    return [`train ${[...ob, ...short].join(', ')} by week ${r.until} for request ${n} (${r.budget} gold and more)`];
+    return [`train ${requestShort(r, c).join(', ')} by week ${r.until} for request ${n} (${r.budget} gold and more)`];
   });
 }
 
@@ -214,7 +219,9 @@ export function applyBrokerCommand(s: GameState, cmd: Extract<ContractsCommand, 
     return;
   }
   const c = (s.roster.pens ?? []).find(x => x.id === cmd.unit);
-  if (!c || !requestMatches(s, r).some(x => x.id === c.id)) return err(ev, 'That captive does not fill the request.');
+  if (!c) return err(ev, 'No such captive in the pens.');
+  const miss = requestShort(r, c);
+  if (miss.length) return err(ev, `${c.name} does not fill the request yet: ${miss.join(', ')}.`); // D-1244: Obedience at the request's level first
   const p = requestPay(r, c);
   s.roster.fallen.push(goneCard(s, c, 'sold')); // D-1121: a captive sold keeps its card
   s.roster.pens = s.roster.pens.filter(x => x.id !== c.id);

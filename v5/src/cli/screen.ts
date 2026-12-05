@@ -3,7 +3,7 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, decayText, itemMoment, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, injuryLabel, worstInjury, isHalt, isPlaceNode, levelSummary, graceView, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, previewWeek, rationView, sectionLines, topBar, xpPct } from '../engine/index';
+import { NEED_OF, P, controlView, decayText, itemMoment, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, injuryLabel, worstInjury, isHalt, isPlaceNode, levelSummary, graceView, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, previewWeek, rationView, sectionLines, topBar, xpPct } from '../engine/index';
 import { BATTLE_ITEMS, BUILDINGS, JOBS } from '../engine/data';
 import { HOME_BACK, atHome, calendarLines, conditionLines, factionLines, mapLines, nextThreat, paperLines, questRoute } from '../engine/index';
 /** D-1146: where the week's squad went (the report's quest line; the run stays on the state until next week's board). */
@@ -33,7 +33,7 @@ export function header(s: GameState): string {
   const forecast = plan ? previewWeek(s) : null;
   const short = forecast?.notEnough?.length ? `Short this week: ${forecast.notEnough.join(', ')}\n` : '';
   const threat = nextThreat(s); // D-1126 (point 469): the date and the next threat on the top bar
-  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres} · ${grace.text}${grace.on ? ' (on grace this week)' : ''}; ${goal} · ${mp.cost ? `👥 ${mpText(mp.used)} / ${mpText(mp.limit)} manpower: ${mp.cost} (OVER the limit; ${mp.breakdown})` : `${mp.text} (${mp.breakdown})${mp.full ? ' at the limit' : ''}`}${mp.next ? `, ${nextManpowerText(mp.next)}` : ''} · Morale ${r1(b.morale)} · ${lv} can level${b.terror == null ? '' : ` · Terror ${r1(b.terror)}`} · Level cap Lv ${b.levelCap} ${b.levelCapOf.length ? `for ${b.levelCapOf.join(', ')} (the lowest, by Morale)` : '(every merc)'}\n${b.calendar.short} (${b.calendar.label})${threat ? ` · next threat: ${threat}` : ''}${b.calendar.forecast ? ` · ${b.calendar.halt ? 'NOW' : 'FORECAST'}: ${b.calendar.forecast}` : ''}\n${short}${rationLine(s, forecast)}\n${goodsLine(s, forecast)}`;
+  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres} · ${grace.text}${grace.on ? ' (on grace this week)' : ''}; ${goal} · ${mp.cost ? `👥 ${mpText(mp.used)} / ${mpText(mp.limit)} manpower: ${mp.cost} (OVER the limit; ${mp.breakdown})` : `${mp.text} (${mp.breakdown})${mp.full ? ' at the limit' : ''}`}${mp.next ? `, ${nextManpowerText(mp.next)}` : ''} · Morale ${r1(b.morale)} · ${lv} can level${b.terror == null ? '' : ` · Terror ${r1(b.terror)}`}${s.roster.thralls.length ? ` · 🔗 ${controlView(s).text}${controlView(s).share < 1 - 1e-9 ? ' (SHORT)' : ''}` : ''} · Level cap Lv ${b.levelCap} ${b.levelCapOf.length ? `for ${b.levelCapOf.join(', ')} (the lowest, by Morale)` : '(every merc)'}\n${b.calendar.short} (${b.calendar.label})${threat ? ` · next threat: ${threat}` : ''}${b.calendar.forecast ? ` · ${b.calendar.halt ? 'NOW' : 'FORECAST'}: ${b.calendar.forecast}` : ''}\n${short}${rationLine(s, forecast)}\n${goodsLine(s, forecast)}`;
 }
 
 /**
@@ -64,6 +64,7 @@ function effectOf(s: GameState, building: string, w?: { unit: string; note?: str
   }
   // E-0043 playtest r9: a Trainee's line read "trains the Trainees" (the Trainer's words); the GUI says "training" (text parity)
   if (w?.note === 'lesson') return `learns ${w.skill} (its XP shows in the week's XP lines)`; // D-0405
+  if (w?.note === 'convert') return 'is being made a thrall or won over (the Training Pit)'; // D-1244
   if (w?.note === 'trainee') return 'training (its XP shows in the week\'s XP lines)';
   if (NEED_OF[building]) return `serves ${NEED_OF[building]}`;
   if (isHalt(s) && P.calendar.haltBuildings.includes(building)) return 'gathers no food in winter (its other ticked goods go on)';

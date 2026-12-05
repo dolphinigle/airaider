@@ -110,7 +110,7 @@ The card shows, before the pick (D-0305, D-0310):
   2. The engine deals about 2 × the remaining count from the kind's pool, plain random, filtered by its rules; binary traits are dealt with a hidden rarity weight.
   3. **One AI call** reads the ticket's text and seed nouns, picks from the deals and names the thing. Without the AI, the engine's deal stands.
 - **What each kind rolls:** mercs and captives, Materials: [mercs.md](mercs.md). What a Material becomes: Materials, below.
-- **After the reveal** (D-0300, D-0304): a recruit is hired (needs a free Dormitory room) or passed; a captive is kept (needs a free pen), sold or passed, and can later be made a thrall or won over into a merc in the Training Pit's Obedience lesson ([mercs.md](mercs.md), D-0428, D-1188); a material becomes an identified Material.
+- **After the reveal** (D-0300, D-0304): a recruit is hired (needs a free Dormitory room) or passed; a captive is kept (needs a free pen), sold or passed, and can later be made a thrall or won over into a merc in its Training Pit conversion lesson ([mercs.md](mercs.md), D-0428, D-1188, D-1244); a material becomes an identified Material.
 
 ### Rare finds (D-0426 item 4)
 

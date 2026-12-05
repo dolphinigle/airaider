@@ -3,10 +3,10 @@
 // waiting; the rules sit in the ⓘ tip on the title. The Training Pit's lesson bench (Training.tsx LessonBench: its one trainee and its
 // Trainers). The Broker's Hall's open requests as small cards: the asked skills and levels, the trait, the budget, the captives that fill
 // it (a face with ✓) or could train toward it, the weeks left as Pips; a tap walks to the requests screen. One card per captive: a big
-// portrait (opens its card), stars, race and gender, Obedience (⛓, its cap) and the skills as icon tiles with stars and level (lit while
-// taught), traits as icons, its worth; Sell at the Market's half; D-1188 (D-1103 point 775): the plain how-to line (or its conversion's
-// progress) and Make a thrall / Win over buttons with the weeks on them: each starts the captive's Obedience lesson at the Training Pit with
-// the tick (the engine's pp…th / wo choices), or says why not. The thralls can go back to the pens (pb). Every number is the
+// portrait (opens its card), stars, race and gender, Obedience (⛓, every request's ask, D-1244) and the skills as icon tiles with stars and level (lit while
+// taught), traits as icons, its worth; Sell at the Market's half; D-1188 (D-1103 point 775), D-1244: the plain how-to line (or its
+// conversion's progress) and Make a thrall / Win over buttons with the weeks on them: each starts the captive's conversion lesson at the
+// Training Pit with the best Trainer for it (the engine's pp…th / wo choices), or says why not. The thralls can go back to the pens (pb). Every number is the
 // engine's (captivePrice, marketSale, pitXp, penCap, freePens, freeCells, openRequests, requestMatches, requestNear, convertForecast,
 // skillBar); every press a listed choice or a walk through listed ones. The CLI prints the same screen from `pensLines` (text parity).
 
@@ -33,7 +33,7 @@ const QUARTERS = 'Prison';
 const WHO = ['race', 'gender'];
 /** One skill as an icon tile: its icon, stars and level; the name, cap and XP in the tip; lit while a Pit lesson teaches it. */
 function SkillTile({ s, c, k }: { s: GameState; c: Merc; k: SkillName }) {
-  const v = c.skills[k]!, sb = skillBar(c, k), on = lessonsFor(s, c.id).some(l => l.skill === k);
+  const v = c.skills[k]!, sb = skillBar(c, k), on = lessonsFor(s, c.id).some(l => l.skill === k && !l.convert);
   return (
     <span className={`pn-sk${on ? ' on' : ''}`} {...tip([k, `Lv ${v.level}`, `cap ${v.star >= 5 ? 'none' : starCap(v.star)}`, sb.need != null ? `XP ${Math.round(sb.xp)} / ${sb.need}` : 'top level', on ? 'in the Pit lesson' : null])}>
       <span className="pn-sic" aria-hidden="true"><SkillIcon skill={k} /></span>
@@ -42,24 +42,24 @@ function SkillTile({ s, c, k }: { s: GameState; c: Merc; k: SkillName }) {
     </span>
   );
 }
-/** D-1096 point 21: Obedience as the first tile, the chain: its level caps every other skill. */
+/** D-1096 point 21: Obedience as the first tile, the chain (D-1244: it caps no skill; every captive request asks it at its level). */
 function ObedienceTile({ s, c }: { s: GameState; c: Merc }) {
   const ob = c.obedience ?? { level: 1, xp: 0, star: 1 }, on = lessonsFor(s, c.id).some(l => l.skill === 'Obedience');
   return (
-    <span className={`pn-sk pn-ob${on ? ' on' : ''}`} data-testid="obedience" {...tip(['Obedience', `Lv ${ob.level}: no other skill rises above it`, `XP ${Math.round(ob.xp)} / ${skillXpNeed(ob.level)}`, 'Trained at the Training Pit by a Trainer on Intimidation'])}>
+    <span className={`pn-sk pn-ob${on ? ' on' : ''}`} data-testid="obedience" {...tip(['Obedience', `Lv ${ob.level}: every captive request asks it at the request's level`, `XP ${Math.round(ob.xp)} / ${skillXpNeed(ob.level)}`, 'Trained at the Training Pit by a Trainer on Intimidation'])}>
       <span className="pn-sic" aria-hidden="true">⛓</span>
       <b className="pn-slv">{ob.level}</b>
     </span>
   );
 }
 
-/** D-1188: the captive card's Make a thrall / Win over buttons: each starts its Obedience lesson at the Pit with the tick, weeks on it (or why not). */
+/** D-1188, D-1244: the captive card's Make a thrall / Win over buttons: each starts its conversion lesson at the Pit with the best Trainer for it, weeks on it (or why not). */
 function ConvertButtons({ s, cs, send, c }: Cs & { c: Merc }) {
-  const t = convertTrainer(s);
   const btn = (to: Convert) => {
+    const t = convertTrainer(s, to, c.id);
     const ch = cs.find((x): x is Choice => x.cmd.t === 'lesson' && x.cmd.student === c.id && x.cmd.convert === to);
     const f = t ? convertForecast(s, c, t, to) : null;
-    const why = !s.base.buildings[PIT] ? `build the ${PIT}` : !t ? `put a Trainer with Intimidation in the ${PIT}` : f?.refused || undefined;
+    const why = !s.base.buildings[PIT] ? `build the ${PIT}` : !t ? (to === 'thrall' ? `put a Trainer with Intimidation (any level) in the ${PIT}` : `put a Trainer in the ${PIT}`) : f?.refused || undefined;
     return <ChoiceBtn key={to} c={ch} send={send} kind="small" title={ch?.label} why={why}>{to === 'thrall' ? '⛓ Make a thrall' : '🤝 Win over'}{ch && f ? ` · ${to === 'thrall' ? '1 wk' : `${f.left} wk`}` : ''}</ChoiceBtn>;
   };
   return <>{btn('thrall')}{btn('merc')}</>;
@@ -107,7 +107,7 @@ function Request({ s, r, go }: { s: GameState; r: BrokerRequest; go?: () => void
 }
 
 export function Pens({ s, cs, send, act }: ScreenProps) {
-  const rules = ['Pens', 'Captives never work, quest or draw a wage.', `Train them at the ${PIT}: Obedience first, it caps every other skill. Its Obedience lesson can also make a captive a thrall (1 week) or win it over as a merc (more weeks): tick it on the lesson. Sell to a Broker's Hall request (its full worth and a bonus) or at the Captive Market for half.`, 'A thrall can come back to the pens for free.'];
+  const rules = ['Pens', 'Captives never work, quest or draw a wage.', `Train them at the ${PIT}: every Broker's Hall request asks Obedience at its level, and its skills. The ${PIT} also makes a captive a thrall (1 week, a Trainer with any Intimidation) or wins it over as a merc (more weeks, any Trainer). Sell to a Broker's Hall request (its full worth and a bonus) or at the Captive Market for half.`, 'A thrall can come back to the pens for free.'];
   const title = <>Pens <span className="pn-info" tabIndex={0} {...tip(rules)}>ⓘ</span></>;
   if (!pensOpen(s)) return <section className="screen pn" data-testid="pens"><ScreenHead title={title} cs={cs} send={send} /><p className="note" {...tip([pensLines(s)[0]])}>🔒 Build the {PENS}</p></section>;
   const ro = s.roster, pit = s.base.buildings[PIT], xp = pitXp(s);
@@ -121,7 +121,7 @@ export function Pens({ s, cs, send, act }: ScreenProps) {
         <Pips n={ro.pens.length} max={penCap(s)} tone={freePens(s) <= 0 ? 'warn' : 'plain'} tip={['Pens', `${ro.pens.length} of ${penCap(s)} held`, `${freePens(s)} free`, `the ${PENS}'s next step adds more`]} />
         {pit
           ? <Chip icon="🎯" n={`+${xp}`} text="✦" tone={xp > 0 ? 'xp' : 'warn'} tip={[PIT, `${xp} skill XP this week from its lessons`, xp <= 0 ? 'no lesson teaching this week' : null]} />
-          : <Chip icon="🎯" n="🔒" tip={[PIT, 'not built', 'build it to train captives\' skills']} onClick={researchPit} />}
+          : <Chip icon="🎯" n="🔒" tip={[PIT, 'not built', 'build it to train captives\' and thralls\' skills']} onClick={researchPit} />}
         <Chip icon="⛓" n={cells == null ? '🔒' : cells} text={cells == null ? undefined : 'free'} short={cells != null && cells <= 0} tip={['Free cells', cells == null ? 'no Prison' : `${cells} free in the Prison`, 'a broken captive takes one']} />
         {strangers > 0 && <Chip icon="❔" n={strangers} tone={freePens(s) <= 0 ? 'warn' : 'plain'} tip={['Captive Strangers', waiting, freePens(s) <= 0 ? pensFull(s) : null]}
           onClick={() => walkTo(cs, act, now => byId(now, 'unknowns'))} />}

@@ -5,7 +5,7 @@
 
 import { Fragment, useEffect, useRef, useState, type Dispatch, type ReactNode, type SetStateAction } from 'react';
 import type { Choice, GameDifficulty, GameEvent, GameState } from '../engine/types';
-import { DIFFICULTIES, NEED_GLYPH, P, choices, difficultyName, difficultyOf, lowerDifficulties, findView, nextThreat, goodsView, levelGate, levelSummary, mainScreen, manpowerView, manpowerWords, mpText, nextManpowerText, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
+import { DIFFICULTIES, NEED_GLYPH, P, choices, controlView, figText, difficultyName, difficultyOf, lowerDifficulties, findView, nextThreat, goodsView, levelGate, levelSummary, mainScreen, manpowerView, manpowerWords, mpText, nextManpowerText, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
 import { loadSave, type Prefs } from './App';
 import { NowPlaying, SoundControl } from './sound';
@@ -188,6 +188,14 @@ function ManpowerBlock({ s, onManpower }: { s: GameState; onManpower?: () => voi
     : <div className={`tb-block tb-man${v.cost ? ' over' : ''}`} data-testid="manpower" tabIndex={0} {...tip(lines)}>{body}</div>;
 }
 
+/** D-1244 (D-1103 point 1056: "pls display control at the top bar once you start having thralls"): Control against the thralls' Defiance
+ *  (D-1063), shown once the company holds a thrall; red when Control is short (every thrall's Terror falls in proportion). */
+function ControlChip({ s }: { s: GameState }) {
+  const c = controlView(s), short = c.share < 1 - 1e-9;
+  return <span data-testid="control"><Chip icon="🔗" n={`${figText(c.control)} / ${figText(c.defiance)}`} tone="terror" short={short}
+    tip={['Control / Defiance', c.text, `the ${c.masters} Thrall master${c.masters === 1 ? '' : 's'} at the Torture Chamber against the ${c.thralls} thrall${c.thralls === 1 ? '\'s' : 's\''} Defiance (it grows with their level)`, short ? "short: every thrall's Terror falls in proportion" : 'held: the thralls\' Terror counts in full']} /></span>;
+}
+
 export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, onManpower, week, lower, send }: { s: GameState; ai: GuiAi; aiBusy: number; onTitle: () => void; onLoad: (g: GameState) => void; lower?: Choice[]; send?: (c: Choice) => void; onPrestige?: () => void; onMorale?: () => void; onManpower?: () => void; week?: ReactNode }) {
   const b = topBar(s), pb = prestigeBar(s), lv = levelSummary(s), live = s.phase === 'plan' || s.phase === 'run';
   const [menu, setMenu] = useState(false);
@@ -211,6 +219,7 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, o
       <MoraleBlock s={s} live={live} mean={b.morale} levelCap={b.levelCap} capOf={b.levelCapOf} lv={lv} onMorale={onMorale} />
       <ManpowerBlock s={s} onManpower={onManpower} />
       {b.terror != null && <Chip icon="⛓" n={b.terror} tone="terror" tip={['Terror', "the thralls' mean"]} />}
+      {s.roster.thralls.length > 0 && <ControlChip s={s} />}
       <NowPlaying location="bar" />
       <span className="tb-end">
         {aiBusy > 0 && ai.mode !== 'off' && <span className="sh-busy" {...tip(['AI writing', `${aiBusy} waiting`])}>✍<span className="ai-dots" /></span>}

@@ -98,10 +98,10 @@ export interface PrestigeGrace {
 /** D-1094 point 36a, D-1096 point 40 (captives.md section 3): one Trainer's lesson at the Training Ground (a merc trainee) or the Training Pit (a
  *  captive or a thrall): the skill it teaches (OBEDIENCE on Intimidation at the Pit) up to `target`, held to the Trainer's own level. A building
  *  has one trainee: every lesson of it names the same student; a second Trainer (the tier-3 "Trainer slot") adds its own lesson. */
-/** D-1188 (D-1103 points 775, 776): what a captive's Obedience lesson at the Training Pit also makes of it: a thrall (when the lesson week
+/** D-1244 (D-1103 point 1056; D-1188 had it ride on the Obedience lesson): what a captive's conversion lesson at the Training Pit makes of it: a thrall (when the lesson week
  *  runs) or a merc (won over after 1 + slope x (1 - the Trainer's work / its Resistance) weeks). */
 export type Convert = 'thrall' | 'merc';
-/** A lesson; D-1188: a captive's Obedience lesson may carry a conversion (`convert`), its progress (0 to 1; it converts at 1) and the weeks worked. */
+/** A lesson; D-1244: a conversion lesson (`convert`; `skill` the Trainer works, `target` 0) with its progress (0 to 1; it converts at 1) and the weeks worked. */
 export interface Lesson { building: string; student: string; trainer: string; skill: string; target: number; convert?: Convert; progress?: number; weeks?: number }
 
 /** One line of a building's work-point sum, for the tooltips (D-0492, engine/base/wp.ts): a worker's work or a standing value (kind 'base'), a
@@ -207,7 +207,7 @@ export type BaseCommand =
   | { t: 'decor'; n: number; at: { floor: number; x: number } | null } // D-1195, D-1200: place a decoration from the chest, move it, or put it away (null); outside choices
   | { t: 'assign'; unit: string; building: string; job: number }   // Job board (D-0320); job = index into JOBS[building]
   | { t: 'unassign'; unit: string }
-  | { t: 'lesson'; building: string; student: string; trainer: string; skill: string; target: number; convert?: Convert } // D-1188: `convert` on a captive's Obedience lesson at the Pit; D-1096 point 40: set (or replace) a Trainer's lesson to the building's one trainee
+  | { t: 'lesson'; building: string; student: string; trainer: string; skill: string; target: number; convert?: Convert } // D-1244: `convert` a captive's conversion lesson at the Pit (skill: the Trainer's, target 0); D-1096 point 40: set (or replace) a Trainer's lesson to the building's one trainee
   | { t: 'endLesson'; building: string; trainer: string }         // stop a Trainer's lesson
   | { t: 'access'; unit: string; good: string; on: boolean }       // Needs: a checkbox per merc per good (D-0300)
   | { t: 'accessMode'; need: string; good: string; mode: AccessMode } // D-1189: a good's Everyone / Nobody / Custom on a need's tab

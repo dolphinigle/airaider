@@ -131,12 +131,12 @@ export const P = {
     // D-1063: a thrall's Defiance by its EARNED level (index L; 0 unused): the key table's Merc WP, base x (1 + the row's Effectiveness).
     // Placeholder (base 1 + 0.5 (L - 1), E linear on 1:0 2:0 6:0.1 11:0.5 16:1.2 21:2.5); the balance pass writes it (tools/balance-apply.mjs)
     defiance: [0, 1, 1.5, 2.05, 2.63, 3.22, 3.85, 4.72, 5.67, 6.7, 7.81, 9, 10.66, 12.46, 14.4, 16.48, 18.7, 22.14, 25.84, 29.8, 34.02, 38.5], // balance-numbers.md "morale": a thrall's Defiance by its earned level = the key table's Merc WP, base x (1 + the row's Effectiveness) (D-1063; index 0 unused)
-    // D-1188 (D-1103 points 775, 776; was the Captive Yard's Warden, D-0857): a captive's Obedience lesson at the Training Pit makes it a thrall
+    // D-1188, D-1244 (D-1103 points 775, 776, 1056; was the Captive Yard's Warden, D-0857): a captive's conversion lesson at the Training Pit makes it a thrall
     // (that lesson week) or wins it over into a merc over the weeks below; no gold fee, no upgrade. Winning over needs its Resistance: this
     // table by the captive's unit star (a half star midway; the old Forge need table, kept when the Forge went, D-1178) x winOverMult
     resistance: [2, 3.3, 5.5, 9.2, 15.2], // balance-numbers.md "misc": 1★ a skill-3 worker in a bare building, 5★ a skill-15 one with every step and upgrade, at base WP 1 + INCREMENT x (skill - 1) (the old Forge need table)
     winOverMult: 1.5,        // D-0857 point 3: winning over needs this x the Resistance (loyalty is harder to win than obedience)
-    slope: 6.25,             // D-0902 (was 11.25, D-0857 point 4): weeks = 1 + slope x (1 - share), share = the Trainer's work teaching Obedience / Resistance x winOverMult, at most 1 (100%: 1 week; 20%: 6)
+    slope: 6.25,             // D-0902 (was 11.25, D-0857 point 4): weeks = 1 + slope x (1 - share), share = the Trainer's work on its best work skill (D-1244) / Resistance x winOverMult, at most 1 (100%: 1 week; 20%: 6)
     minShare: 0.2,           // D-0857 point 4: under this share winning over is refused ("too strong for this Trainer: needs work N")
   },
 

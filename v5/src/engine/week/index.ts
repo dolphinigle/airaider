@@ -321,7 +321,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const work: WorkLine[] = runHomeWork(s, away, ev, away.length ? s.quest.run?.upkeep : undefined); // 3. home work; D-0993: the pack's upkeep drawn first (D-0302, D-0320; runHomeWork adds the loans itself)
   const ev3c = ev.length, combineLines = combineWeek(s, ev); // 3c'. D-0968: the Warehouse's combinator (its own dice stream)
   const combined = ev.slice(ev3c).find((e): e is Extract<GameEvent, { t: 'combined' }> => e.t === 'combined');
-  const wardLines = convertWeek(s, work, ev);     // 3d. D-1188: a captive's Obedience lesson that converts it; at full progress it becomes a thrall or a merc in a free cell or room
+  const wardLines = convertWeek(s, work, ev);     // 3d. D-1244: a captive's conversion lesson; at full progress it becomes a thrall or a merc in a free cell or room
   recountPrestige(s, ev, true);                   // 3b. Prestige held from what ran (prestige.md Open details); D-1103 point 612: the week's one grace read
   const fed = noFed();
   const used = consumeNeeds(s, ev, fed);          // 4. need and dread baskets; the five basic rations always (D-0300, D-0302, D-0451)
@@ -384,7 +384,7 @@ function reportXp(s: GameState, away: string[], work: WorkLine[], xp0: Map<strin
   const run = away.length ? s.quest.run : null, loans = loanedOut(s), out: Record<string, ReportXp> = {};
   for (const m of allUnits(s)) {
     const bar = xpBar(m), before = xp0.get(m.id) ?? bar.xp, w = work.find(x => x.unit === m.id), lv = leveled[m.id];
-    const did: ReportDid = away.includes(m.id) ? 'quest' : loans.includes(m.id) ? 'loan' : !w ? 'idle' : w.note === 'lesson' ? 'lesson' : w.note === 'patient' ? 'patient' : 'work';
+    const did: ReportDid = away.includes(m.id) ? 'quest' : loans.includes(m.id) ? 'loan' : !w ? 'idle' : w.note === 'lesson' || w.note === 'convert' ? 'lesson' : w.note === 'patient' ? 'patient' : 'work';
     const at = did === 'lesson' ? w?.skill : did === 'work' || did === 'patient' ? w?.building : did === 'quest' ? run?.quest.title : undefined;
     out[m.id] = { got: Math.round(got.get(m.id) ?? 0), before, after: bar.xp, need: bar.need, did, ...(at ? { at } : {}), ...(lv ? { leveled: lv } : {}) };
   }

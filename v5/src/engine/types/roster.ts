@@ -12,7 +12,7 @@ export type Star = number;
 /** A skill on a merc. Effective level = the trained level after its caps, × its attribute factor (D-0298, D-0325; D-0427 removed the worn kit's mods). */
 export interface SkillState {
   star: Star;              // 1★ for an unstarred common skill; a starred skill is 1½★+ (D-0298)
-  level: number;           // trained level, whole; capped by Morale (Terror) and Obedience, past the star cap only slowly (D-0298, D-1094 point 33)
+  level: number;           // trained level, whole; capped by Morale (Terror), past the star cap only slowly (D-0298, D-1094 point 33)
   xp: number;              // progress toward the next trained level (fractional skill growth)
 }
 
@@ -63,8 +63,9 @@ export interface Merc {
   art?: string;
   main?: SkillName;        // D-1103 point 1019: the main skill, the one its art shows (its highest star once its picks land), fixed: its ability is built on it
   captive?: boolean;       // D-0428: a captive, free stock in the pens (or a met captive Stranger waiting): no Job, Terror, wage, needs, level or XP; absent on mercs and thralls
-  // D-1096 points 21, 33, 48: a captive's (and a thrall's) Obedience, a captive-only skill trained at the Training Pit on Intimidation: a cap on
-  // its other skills' levels, as Terror is a thrall's. Its star is the unit's star when made (Claude's: it trains as far as its best skill). Absent on a merc
+  // D-1096 point 21: a captive's Obedience, a captive-only skill trained at the Training Pit on Intimidation. D-1244: it caps no skill; every
+  // captive request asks it at its level. Its star is the unit's star when made (Claude's: it trains as far as its best skill). A thrall has
+  // none (made a thrall, the captive drops it; back in the pens it starts again at Lv 1). Absent on a merc
   obedience?: SkillState;
   // D-0464 item 2: no stored star. A unit's star is its best skill star, a derived readout for display and flavor only (roster's unitStar)
   level: number;           // D-1094 point 33: its highest skill level (Obedience not counted), kept by roster's syncLevel; 1-21
@@ -245,7 +246,7 @@ export type RosterEvent =
   // name and AI flavor line as they stand now; `detail` what it was when found (the line to show once it is gone)
   | { t: 'find'; at: FindAt; kind: FindKind; star: number; ref: string; headline: string; detail: string; text: string }
   | { t: 'hire' | 'keep' | 'pass' | 'dismiss' | 'death' | 'leave' | 'toPens'; unit: string; text: string } // D-0426: 'leave', a merc gone over Food; D-0857: 'toPens' a thrall sent back
-  | { t: 'enthrall' | 'winOver'; unit: string; text: string; by?: string } // D-1188: a captive made a thrall or won over into a merc in the Training Pit's Obedience lesson; `by` its Trainer
+  | { t: 'enthrall' | 'winOver'; unit: string; text: string; by?: string } // D-1188, D-1244: a captive made a thrall or won over into a merc in its Training Pit conversion; `by` its Trainer
   | { t: 'injury'; unit: string; injury: string; healed?: boolean; fee?: number; short?: number; text: string } // D-0662: a heal's treatment fee; `short`: ready to heal, the fee unpaid (healed false)
   | { t: 'wage'; amount: number; gold: number; text: string }
   | { t: 'skillUp'; unit: string; skill: string; level: number; text: string }

@@ -1,5 +1,5 @@
 // D-0428 stage S5: the auto-player with the pens (a simple sensible player: keeps captives while a pen is free (D-0448), fills a Broker's Hall request
-// (D-1094), trains toward a request at the Training Pit (Obedience first), breaks a captive into a thrall when a cell is free) and its BT-011
+// (D-1094), trains toward a request at the Training Pit (Obedience first: every request asks it, D-1244), breaks a captive into a thrall when a cell is free) and its BT-011
 // switch HABITS.ignoreOptional (never the pens). The pens also open from the Captive Yard's card and a captive's
 // card (both UIs), and a captive's reveal makes the recruit AI call.
 import { afterEach, describe, expect, it } from 'vitest';
@@ -92,7 +92,7 @@ describe('D-0428 S5: the auto-player with the pens', () => {
     expect(r.s.broker!.taken.captive).toBe(1);
   });
 
-  it('trains a captive toward a request at the Training Pit: Obedience first (it caps the asked skill)', () => {
+  it('trains a captive toward a request at the Training Pit: Obedience first (every request asks it at its level, D-1244)', () => {
     const { s, caps } = pensBase([2, 3], 14); // D-0556 re-rolled the starters: on seed 11 the Trainer is the one hand home and goes to the Work Yard
     pit(s);
     buyer(s, 'Nature', 3); // Nature: a common skill every captive holds
