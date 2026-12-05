@@ -1,0 +1,96 @@
+{
+ "pairs": {
+  "p00": {
+   "X": "P_live-T_mag-S_tr-B_tr-2",
+   "Y": "P_live-T_mag-S_tr-B_op-2"
+  },
+  "p01": {
+   "X": "P_old-T_tr-S_tr-B_op-1",
+   "Y": "P_old-T_tr-S_tr-B_tr-1"
+  },
+  "p02": {
+   "X": "P_live-T_mag-S_mag-B_op-1",
+   "Y": "P_live-T_mag-S_mag-B_tr-1"
+  },
+  "p03": {
+   "X": "P_old-T_mag-S_tr-B_tr-1",
+   "Y": "P_old-T_mag-S_tr-B_op-1"
+  },
+  "p04": {
+   "X": "P_old-T_mag-S_mag-B_tr-2",
+   "Y": "P_old-T_mag-S_mag-B_op-2"
+  },
+  "p05": {
+   "X": "P_live-T_tr-S_tr-B_op-1",
+   "Y": "P_live-T_tr-S_tr-B_tr-1"
+  },
+  "p06": {
+   "X": "P_live-T_tr-S_mag-B_op-2",
+   "Y": "P_live-T_tr-S_mag-B_tr-2"
+  },
+  "p07": {
+   "X": "P_old-T_mag-S_mag-B_op-3",
+   "Y": "P_old-T_mag-S_mag-B_tr-3"
+  },
+  "p08": {
+   "X": "P_old-T_tr-S_tr-B_tr-2",
+   "Y": "P_old-T_tr-S_tr-B_op-2"
+  },
+  "p09": {
+   "X": "P_old-T_mag-S_tr-B_op-2",
+   "Y": "P_old-T_mag-S_tr-B_tr-2"
+  },
+  "p10": {
+   "X": "P_live-T_mag-S_mag-B_op-2",
+   "Y": "P_live-T_mag-S_mag-B_tr-2"
+  },
+  "p11": {
+   "X": "P_old-T_tr-S_mag-B_tr-1",
+   "Y": "P_old-T_tr-S_mag-B_op-1"
+  },
+  "p12": {
+   "X": "P_old-T_mag-S_mag-B_op-1",
+   "Y": "P_old-T_mag-S_mag-B_tr-1"
+  },
+  "p13": {
+   "X": "P_live-T_mag-S_tr-B_op-1",
+   "Y": "P_live-T_mag-S_tr-B_tr-1"
+  },
+  "p14": {
+   "X": "P_live-T_tr-S_mag-B_tr-1",
+   "Y": "P_live-T_tr-S_mag-B_op-1"
+  },
+  "p15": {
+   "X": "P_live-T_tr-S_tr-B_tr-2",
+   "Y": "P_live-T_tr-S_tr-B_op-2"
+  },
+  "p16": {
+   "X": "P_live-T_tr-S_tr-B_tr-3",
+   "Y": "P_live-T_tr-S_tr-B_op-3"
+  },
+  "p17": {
+   "X": "P_old-T_tr-S_mag-B_op-2",
+   "Y": "P_old-T_tr-S_mag-B_tr-2"
+  }
+ },
+ "rank-a": {
+  "C": "P_old-T_mag-S_tr-B_tr-1",
+  "D": "P_old-T_mag-S_mag-B_tr-1",
+  "F": "P_old-T_tr-S_mag-B_tr-1",
+  "H": "P_live-T_tr-S_mag-B_tr-1",
+  "J": "P_live-T_mag-S_tr-B_tr-1",
+  "K": "P_live-T_mag-S_mag-B_tr-1",
+  "M": "P_old-T_tr-S_tr-B_tr-1",
+  "N": "P_live-T_tr-S_tr-B_tr-1"
+ },
+ "rank-b": {
+  "C": "P_live-T_tr-S_tr-B_op-1",
+  "D": "P_live-T_mag-S_mag-B_op-1",
+  "F": "P_old-T_tr-S_mag-B_op-1",
+  "H": "P_live-T_mag-S_tr-B_op-1",
+  "J": "P_old-T_tr-S_tr-B_op-1",
+  "K": "P_live-T_tr-S_mag-B_op-1",
+  "M": "P_old-T_mag-S_tr-B_op-1",
+  "N": "P_old-T_mag-S_mag-B_op-1"
+ }
+}

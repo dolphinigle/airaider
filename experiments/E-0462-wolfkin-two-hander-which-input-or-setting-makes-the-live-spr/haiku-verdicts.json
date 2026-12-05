@@ -1,0 +1,280 @@
+{
+ "round2": {
+  "pairs": {
+   "p00": {
+    "sharper": "X",
+    "lines": "X",
+    "closer": "X",
+    "note": "X crisp with clean dark outlines; Y soft, blurred, painterly edges"
+   },
+   "p01": {
+    "sharper": "X",
+    "lines": "X",
+    "closer": "X",
+    "note": "Y is blocky with holes and a broken face; X crisp and intact"
+   },
+   "p02": {
+    "sharper": "X",
+    "lines": "X",
+    "closer": "X",
+    "note": "Both crisp; X has firmer hair and outline edges, matching R"
+   },
+   "p03": {
+    "sharper": "Y",
+    "lines": "Y",
+    "closer": "Y",
+    "note": "X soft with fuzzy purple halo and smudged ear; Y crisp"
+   },
+   "p04": {
+    "sharper": "X",
+    "lines": "X",
+    "closer": "X",
+    "note": "X clean defined muzzle and outlines; Y hair edges grainy and softer"
+   },
+   "p05": {
+    "sharper": "X",
+    "lines": "X",
+    "closer": "X",
+    "note": "Y smudged with soft purple halo and blurry edges; X crisp, matches R"
+   },
+   "p06": {
+    "sharper": "Y",
+    "lines": "Y",
+    "closer": "Y",
+    "note": "X is soft and painterly; Y has a defined dark ear outline."
+   },
+   "p07": {
+    "sharper": "X",
+    "lines": "X",
+    "closer": "X",
+    "note": "X has crisp purple-edged outline like R; Y is soft with yellow markers."
+   },
+   "p08": {
+    "sharper": "Y",
+    "lines": "Y",
+    "closer": "X",
+    "note": "Y has hard purple outline; X is soft, matching R's softness."
+   },
+   "p09": {
+    "sharper": "X",
+    "lines": "X",
+    "closer": "X",
+    "note": "X has crisp purple-edged outline close to R; Y is halo-blurred and spiky."
+   },
+   "p10": {
+    "sharper": "Y",
+    "lines": "Y",
+    "closer": "Y",
+    "note": "Y has crisp grey fur with thin dark lines; X is soft and spiky."
+   },
+   "p11": {
+    "sharper": "Y",
+    "lines": "Y",
+    "closer": "Y",
+    "note": "Y has crisp purple-edged outline like R; X is soft with halo edge."
+   },
+   "p12": {
+    "sharper": "X",
+    "lines": "X",
+    "closer": "X",
+    "note": "X has crisp magenta outline and defined fur; Y is blurry and painterly."
+   },
+   "p13": {
+    "sharper": "Y",
+    "lines": "Y",
+    "closer": "Y",
+    "note": "Y has hard dark outlines; X is mottled and soft-edged."
+   },
+   "p14": {
+    "sharper": "X",
+    "lines": "X",
+    "closer": "X",
+    "note": "Both soft; X has slightly cleaner edges and face detail. Low confidence."
+   },
+   "p15": {
+    "sharper": "Y",
+    "lines": "Y",
+    "closer": "Y",
+    "note": "Both soft; Y has more defined outline than the blurred X."
+   },
+   "p16": {
+    "sharper": "X",
+    "lines": "X",
+    "closer": "X",
+    "note": "Both crisp; X has the clean magenta outline closer to R."
+   },
+   "p17": {
+    "sharper": "X",
+    "lines": "X",
+    "closer": "X",
+    "note": "X has crisp hard outline; Y has soft painterly edges and purple halo."
+   }
+  },
+  "rank-a": {
+   "sharp": [
+    "H",
+    "C",
+    "N",
+    "J",
+    "D",
+    "F",
+    "K",
+    "M"
+   ],
+   "lines": [
+    "D",
+    "H",
+    "J",
+    "F",
+    "C",
+    "N",
+    "K",
+    "M"
+   ],
+   "closer": [
+    "C",
+    "D",
+    "J",
+    "H",
+    "N",
+    "F",
+    "K",
+    "M"
+   ],
+   "spread": "large",
+   "flags": "No head is cropped. Stray yellow or orange marks sit above the head in C, D and R.",
+   "note": "H and C are crispest. D and F have clearer outlines. M and K are softest. Ranking is by eye and approximate."
+  },
+  "rank-b": {
+   "sharp": [
+    "N",
+    "M",
+    "F",
+    "J",
+    "K",
+    "C",
+    "H",
+    "D"
+   ],
+   "lines": [
+    "F",
+    "N",
+    "M",
+    "J",
+    "K",
+    "C",
+    "H",
+    "D"
+   ],
+   "closer": [
+    "M",
+    "N",
+    "F",
+    "J",
+    "K",
+    "C",
+    "H",
+    "D"
+   ],
+   "spread": "large",
+   "flags": "D has a cut-out hole in the muzzle and stray fragments; no image crops the head.",
+   "note": "N, M, F, J keep crisp purple outlines like R. K and C are softer. H is speckled and fuzzy. D is smudged with holes."
+  }
+ },
+ "key": {
+  "pairs": {
+   "p00": {
+    "X": "P_live-T_mag-S_tr-B_tr-2",
+    "Y": "P_live-T_mag-S_tr-B_op-2"
+   },
+   "p01": {
+    "X": "P_old-T_tr-S_tr-B_op-1",
+    "Y": "P_old-T_tr-S_tr-B_tr-1"
+   },
+   "p02": {
+    "X": "P_live-T_mag-S_mag-B_op-1",
+    "Y": "P_live-T_mag-S_mag-B_tr-1"
+   },
+   "p03": {
+    "X": "P_old-T_mag-S_tr-B_tr-1",
+    "Y": "P_old-T_mag-S_tr-B_op-1"
+   },
+   "p04": {
+    "X": "P_old-T_mag-S_mag-B_tr-2",
+    "Y": "P_old-T_mag-S_mag-B_op-2"
+   },
+   "p05": {
+    "X": "P_live-T_tr-S_tr-B_op-1",
+    "Y": "P_live-T_tr-S_tr-B_tr-1"
+   },
+   "p06": {
+    "X": "P_live-T_tr-S_mag-B_op-2",
+    "Y": "P_live-T_tr-S_mag-B_tr-2"
+   },
+   "p07": {
+    "X": "P_old-T_mag-S_mag-B_op-3",
+    "Y": "P_old-T_mag-S_mag-B_tr-3"
+   },
+   "p08": {
+    "X": "P_old-T_tr-S_tr-B_tr-2",
+    "Y": "P_old-T_tr-S_tr-B_op-2"
+   },
+   "p09": {
+    "X": "P_old-T_mag-S_tr-B_op-2",
+    "Y": "P_old-T_mag-S_tr-B_tr-2"
+   },
+   "p10": {
+    "X": "P_live-T_mag-S_mag-B_op-2",
+    "Y": "P_live-T_mag-S_mag-B_tr-2"
+   },
+   "p11": {
+    "X": "P_old-T_tr-S_mag-B_tr-1",
+    "Y": "P_old-T_tr-S_mag-B_op-1"
+   },
+   "p12": {
+    "X": "P_old-T_mag-S_mag-B_op-1",
+    "Y": "P_old-T_mag-S_mag-B_tr-1"
+   },
+   "p13": {
+    "X": "P_live-T_mag-S_tr-B_op-1",
+    "Y": "P_live-T_mag-S_tr-B_tr-1"
+   },
+   "p14": {
+    "X": "P_live-T_tr-S_mag-B_tr-1",
+    "Y": "P_live-T_tr-S_mag-B_op-1"
+   },
+   "p15": {
+    "X": "P_live-T_tr-S_tr-B_tr-2",
+    "Y": "P_live-T_tr-S_tr-B_op-2"
+   },
+   "p16": {
+    "X": "P_live-T_tr-S_tr-B_tr-3",
+    "Y": "P_live-T_tr-S_tr-B_op-3"
+   },
+   "p17": {
+    "X": "P_old-T_tr-S_mag-B_op-2",
+    "Y": "P_old-T_tr-S_mag-B_tr-2"
+   }
+  },
+  "rank-a": {
+   "C": "P_old-T_mag-S_tr-B_tr-1",
+   "D": "P_old-T_mag-S_mag-B_tr-1",
+   "F": "P_old-T_tr-S_mag-B_tr-1",
+   "H": "P_live-T_tr-S_mag-B_tr-1",
+   "J": "P_live-T_mag-S_tr-B_tr-1",
+   "K": "P_live-T_mag-S_mag-B_tr-1",
+   "M": "P_old-T_tr-S_tr-B_tr-1",
+   "N": "P_live-T_tr-S_tr-B_tr-1"
+  },
+  "rank-b": {
+   "C": "P_live-T_tr-S_tr-B_op-1",
+   "D": "P_live-T_mag-S_mag-B_op-1",
+   "F": "P_old-T_tr-S_mag-B_op-1",
+   "H": "P_live-T_mag-S_tr-B_op-1",
+   "J": "P_old-T_tr-S_tr-B_op-1",
+   "K": "P_live-T_tr-S_mag-B_op-1",
+   "M": "P_old-T_mag-S_tr-B_op-1",
+   "N": "P_old-T_mag-S_mag-B_op-1"
+  }
+ }
+}
