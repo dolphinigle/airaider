@@ -30,6 +30,10 @@ def load(path):
     return json.loads(path.read_text())
 
 
+class CutoutAlphaError(ValueError):
+    """A delivered cutout fails the required transparent/opaque alpha range."""
+
+
 def validate(prefix, *, pixels=True):
     files = []
     dimensions = {}
@@ -42,7 +46,7 @@ def validate(prefix, *, pixels=True):
             if decoded.format != 'WEBP' or 'A' not in decoded.getbands():
                 raise ValueError(f'{image}: expected an alpha WebP')
             if pixels and decoded.getchannel('A').getextrema() != (0, 255):
-                raise ValueError(f'{image}: missing transparent or opaque pixels')
+                raise CutoutAlphaError(f'{image}: missing transparent or opaque pixels')
             dimensions[role] = list(decoded.size)
         files.append(image)
     file = Path(f'{prefix}.fx.json')
@@ -189,7 +193,10 @@ def main():
             look_id, directory = args.install_look
             if look_id not in looks or look_id in installed:
                 raise ValueError(f'Unknown or occupied look ID: {look_id}')
-            entries = {look_id: generated(look_id, Path(directory), args.public)}
+            try:
+                entries = {look_id: generated(look_id, Path(directory), args.public)}
+            except CutoutAlphaError as error:
+                parser.exit(os.EX_DATAERR, f'{error}\n')
         for look_id, entry in entries.items():
             installed.setdefault(look_id, entry)
         replace_json(args.registry, installed)

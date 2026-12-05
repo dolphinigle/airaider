@@ -160,6 +160,8 @@ def run_look(key, workers):
                         return hold(key, work, name, code, 'source alpha or moderation hold')
                     reason = 'provider usage or worker lock hold' if code == 75 else 'draw outcome needs recovery'
                     return hold(key, work, name, code, reason, halt=True)
+                if name == 'publish' and code == os.EX_DATAERR:
+                    return hold(key, work, name, code, 'delivered cutout alpha needs review')
                 if PROVIDER_LIMIT.search(output):
                     return hold(key, work, name, code, 'provider usage limit', halt=True)
                 if name in ('cut', 'height-and-fx') and (work / 'report.json').is_file():
