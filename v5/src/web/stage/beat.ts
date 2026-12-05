@@ -36,7 +36,7 @@ export interface AttackSpec {
   ability?: string; // shown over the attacker on use (point 165)
   key?: string | number; // the caller's id for this action, handed back on its hit and kill cues (D-1116)
 }
-export interface BeatHost extends World { stop: number; shakeA: number; push: { x: number; y: number; a: number; a0: number } | null; whiteA: number; slow: number; sound(n: SoundName, volume?: number): void; cue(name: string, data: any): void }
+export interface BeatHost extends World { stop: number; shakeA: number; push: { x: number; y: number; a: number; a0: number } | null; whiteA: number; slow: number; finish?(target: string, actor: string): void; sound(n: SoundName, volume?: number): void; cue(name: string, data: any): void }
 
 const itemEnd = (it: FxItem | null | undefined): number[] | undefined => (it ? it[END[it.shape]!] : undefined);
 
@@ -199,6 +199,7 @@ export class FightBeat {
         sc.fx.decal(u.x, sc.gy, u.figH() * 0.45, pool, 0.75, 600); // the fallen stay where they fell; the walk clears them
         sc.sound(u.side === 'squad' ? 'merc-downed' : u.boss ? 'boss-death' : 'kill');
         if (p.tier === 'big') sc.slow = 0.5; // slow motion on the kill (point 183)
+        if (u.boss && u.side !== 'squad') sc.finish?.(u.id, A.id); // D-1103 point 1046: the boss's fall is the fight's big moment
         sc.cue('kill', { target: u.id, actor: p.A.id, key: p.cfg.key });
         return;
       }

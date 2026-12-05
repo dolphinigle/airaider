@@ -17,6 +17,8 @@ import { ambOf, wxOf, stepSound, type SoundCue, type SoundHook, type SoundName }
 
 /** E-0399's world scale: px per cm in world px (a 180 cm unit is 153 world px tall); the stage maps world px onto the room's px by Z. */
 const PXCM = 0.85, Z = UNIT_H / (180 * PXCM), WW = W / Z, GY = FOOT / Z;
+/** D-1103 point 1046: the boss finisher's timing in real seconds: the freeze frame, the slow motion after it, the whole. */
+const FIN = { freeze: 1.1, slow: 1.4, total: 2.9 };
 const SQUAD_X = (i: number): number => WW * (0.37 - i * 0.11), FOE_X = (i: number): number => WW * (0.62 + i * 0.13);
 
 export interface ActorSpec { id: string; side: 'squad' | 'foe'; sheet: SheetRef; slot?: number; at?: number; facing?: 1 | -1; hp?: number; max?: number; boss?: boolean; status?: Partial<Status> }
@@ -58,6 +60,21 @@ export class Stage implements BeatHost {
   quality: Quality; q: QualitySpec; fx: FX; gy = GY;
   // the camera and the clock (BeatHost)
   clock = 0; clockTo = 0; stop = 0; shakeA = 0; push: BeatHost['push'] = null; whiteA = 0; slow = 0; speed = 1; paused = false;
+  /** D-1103 point 1046 (the designer: "when you kill the boss should be animated more dramatically" / "eh big freeze frame, darken the
+   *  background, add outer border, etc"): the boss finisher's clock in real seconds (null: none). */
+  private fin: { t: number } | null = null;
+  /** The boss finisher: a long freeze frame with a white flash and a shake, then slow motion; the background darkens behind the units, a
+   *  gold border frames the screen and the banner reads BOSS DEFEATED, all fading out at its end. */
+  finish(_target: string, _actor: string): void {
+    this.fin = { t: 0 };
+    this.stop = Math.max(this.stop, FIN.freeze * 1000); this.slow = Math.max(this.slow, FIN.freeze + FIN.slow);
+    this.whiteA = Math.max(this.whiteA, 0.75); this.shakeA = Math.max(this.shakeA, 14);
+  }
+  /** The finisher's strength now, 0 to 1: up fast, held, down over its last half second. */
+  private finA(): number {
+    const f = this.fin; if (!f) return 0;
+    return clamp(f.t / 0.12, 0, 1) * clamp((FIN.total - f.t) / 0.5, 0, 1);
+  }
   hud: boolean;
   /** measuring only: read a pixel after each draw, so the frame time includes the canvas's rasterizing (off in play) */
   flush = false;
@@ -354,6 +371,7 @@ export class Stage implements BeatHost {
     const tele = this.beat && !this.beat.done && this.beat.t < this.beat.p.T ? Math.max(1, this.beat.p.T / 90) : Infinity;
     const dt = dtReal * Math.min(this.speed, tele) * (this.slow > 0 ? 0.35 : 1); this.t += dt;
     if (this.slow > 0) this.slow = Math.max(0, this.slow - dtReal);
+    if (this.fin) { this.fin.t += dtReal; if (this.fin.t >= FIN.total) this.fin = null; } // real time: it plays through the freeze
     this.shakeA = Math.max(0, this.shakeA - dtReal * this.shakeA * 6); this.whiteA = Math.max(0, this.whiteA - dtReal * 10);
     if (this.hourTo) { const h = this.hourTo; h.t += dt * 1000; const k = easeIO(clamp(h.t / h.ms, 0, 1)); this.hour = lerp(h.from, h.to, k); if (k >= 1) this.hourTo = null; }
     if (this.roomOld) { this.roomOld.a -= dtReal / 0.35; if (this.roomOld.a <= 0) this.roomOld = null; }
@@ -388,6 +406,8 @@ export class Stage implements BeatHost {
     // 4. the curio, its aura and its particles
     this.curio?.draw(c, env, q);
     for (const cu of this.extras.values()) cu.draw(c, env, q);
+    // D-1103 point 1046: the boss finisher darkens the background behind the units
+    const fa = this.finA(); if (fa > 0) { c.fillStyle = `rgba(6,4,10,${0.68 * fa})`; c.fillRect(0, 0, W, H); }
     // 5. the world: decals, shadows, rings, the units, the effects
     c.setTransform(s * Z, 0, 0, s * Z, this.ox, this.oy);
     if (this.push && this.push.a > 0.001) { const p = this.push; c.translate(p.x, p.y); c.scale(1 + p.a, 1 + p.a); c.translate(-p.x, -p.y); }
@@ -410,8 +430,26 @@ export class Stage implements BeatHost {
     c.setTransform(s * Z, 0, 0, s * Z, this.ox, this.oy);
     if (this.hud) for (const u of units) u.drawHud(c, this.clock);
     this.fx.drawTexts(c);
+    if (fa > 0) { logical(); this.drawFinish(c, fa); }
     c.restore();
     if (this.whiteA > 0) { c.setTransform(1, 0, 0, 1, 0, 0); c.globalCompositeOperation = 'lighter'; c.globalAlpha = this.whiteA; c.fillStyle = '#ffffff'; c.fillRect(0, 0, this.cv.width, this.cv.height); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over'; }
+  }
+  /** The finisher's frame: a gold border with a red glow inside it, corner marks, and the banner popping in. */
+  private drawFinish(c: CanvasRenderingContext2D, a: number): void {
+    const t = this.fin?.t ?? 0, bw = 14, pop = 1 + 0.35 * Math.max(0, 1 - t / 0.25);
+    c.save(); c.globalAlpha = a;
+    const g = c.createRadialGradient(W / 2, H / 2, Math.min(W, H) * 0.35, W / 2, H / 2, Math.max(W, H) * 0.75);
+    g.addColorStop(0, 'rgba(120,10,10,0)'); g.addColorStop(1, 'rgba(150,12,12,0.55)');
+    c.fillStyle = g; c.fillRect(0, 0, W, H);
+    c.lineWidth = bw; c.strokeStyle = '#e8b64a'; c.strokeRect(bw / 2, bw / 2, W - bw, H - bw);
+    c.lineWidth = 3; c.strokeStyle = '#2a1406'; c.strokeRect(bw + 2, bw + 2, W - 2 * bw - 4, H - 2 * bw - 4);
+    c.fillStyle = '#e8b64a'; const k = 46;
+    for (const [x, y, sx, sy] of [[0, 0, 1, 1], [W, 0, -1, 1], [0, H, 1, -1], [W, H, -1, -1]] as const) { c.beginPath(); c.moveTo(x, y); c.lineTo(x + sx * k * 2, y); c.lineTo(x, y + sy * k * 2); c.closePath(); c.fill(); }
+    c.translate(W / 2, H * 0.2); c.scale(pop, pop);
+    c.font = '800 64px "Barlow Condensed", "Arial Narrow", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+    c.lineWidth = 10; c.strokeStyle = 'rgba(0,0,0,.9)'; c.strokeText('BOSS DEFEATED', 0, 0);
+    c.fillStyle = '#ffd45a'; c.fillText('BOSS DEFEATED', 0, 0);
+    c.restore();
   }
   private castA = 0;
   private drawCastShadows(c: CanvasRenderingContext2D, units: Actor[], cover: string): void {
