@@ -121,6 +121,19 @@ describe('D-1009: charms, the Shrine at tier 3, Talismans, Salt Lick', () => {
     expect(canPack(s, q, m.id, vigil)).toMatchObject({ ok: true });
     expect(Object.keys(canPack(s, q, m.id, vigil).cost)).toEqual(['charms']);
   });
+  it('D-1103 point 1072: one Map a quest; a second merc cannot pack one while another carries it', () => {
+    const { s, q } = picked();
+    arsenal(s, 2, ['Map']);
+    const [a, b] = s.roster.mercs.filter(x => s.quest.plan.squad.includes(x.id));
+    const map = BATTLE_ITEM.map!;
+    for (const g of map.goods) s.stock[g] = 99;
+    expect(canPack(s, q, a!.id, map, {}).ok).toBe(true);
+    if (!b) return; // a one-merc squad: nothing to stack
+    const two = canPack(s, q, b.id, map, { [a!.id]: 'map' });
+    expect(two.ok).toBe(false);
+    expect(two.why).toContain('one Map a quest');
+    expect(canPack(s, q, a!.id, map, { [a!.id]: 'map' }).ok).toBe(true); // its own Map, re-checked
+  });
 });
 
 describe('D-0978: the Arsenal', () => {

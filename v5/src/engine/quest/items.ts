@@ -72,6 +72,9 @@ export function canPack(s: GameState, q: Quest, unit: string, d: BattleItemDef, 
   if (!itemSlots(q)) return { ok: false, why: 'this quest carries no items', cost };
   if (!unlockedItems(s).includes(d)) return { ok: false, why: arsenalOpen(s) ? `unlock it at the Arsenal (${d.unlock})` : 'build the Arsenal', cost };
   if (!m || !canCarry(m, d)) return { ok: false, why: `${d.who} mercs only`, cost };
+  // D-1103 point 1072 (the designer: "map should not stack btw, only one map can be brought per quest")
+  const mapBy = d.effect === 'map' ? Object.entries(items).find(([u, id]) => u !== unit && BATTLE_ITEM[id]?.effect === 'map')?.[0] : undefined;
+  if (mapBy) return { ok: false, why: `one Map a quest: ${findMerc(s, mapBy)?.name ?? 'another merc'} carries it`, cost };
   const others = packCost(s, q, Object.fromEntries(Object.entries(items).filter(([u]) => u !== unit)));
   const short = Object.entries(cost).filter(([g, n]) => (s.stock[g] ?? 0) - (others[g] ?? 0) < n - EPS);
   if (short.length) return { ok: false, why: short.map(([g, n]) => `needs ${n} ${g}, you have ${Math.round(Math.max(0, (s.stock[g] ?? 0) - (others[g] ?? 0)) * 10) / 10}${madeAt(g) ? ` (from ${madeAt(g)})` : ''}`).join('; '), cost };
