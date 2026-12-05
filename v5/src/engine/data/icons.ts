@@ -73,6 +73,18 @@ export const goodGlyph = (good: string): string => GOOD_GLYPH[good] ?? '📦';
 export const NEED_GLYPH: Record<string, string> = { Food: '🍲', Drink: '🍺', Hygiene: '🛁', Clothing: '🧥', Medicine: '💊', Entertainment: '🎻', Quarters: '🛏️', ThrallFood: '🥣', Discipline: '⛓️', Wellbeing: '🩹' };
 /** The resources (ui-language.md "Resource hues"), a building's work, housing's rooms and cells, and the Prestige ladder's prizes. */
 export const RESOURCE_GLYPH = { gold: '🪙', prestige: '◆', morale: '🙂', terror: '⛓', xp: '✦', work: '⚒️', room: '🛏️', cell: '⛓️', materials: '🧱' } as const;
+/** D-1103 point 1050 (the designer: "each building should have an ICON. its placed in front of the, seg [garden] in layers etc"): one glyph
+ *  a building, before its name on the hold's layers, the job cards, the building card and the text UI. */
+export const BUILDING_GLYPH: Record<string, string> = {
+  Library: '📚', Colosseum: '🏟️', Salon: '🎭', Armory: '🗡️', Museum: '🏛️', Garden: '🌷', Zoo: '🦁', 'Guild Hall': '🏰',
+  Farm: '🌾', Pasture: '🐄', "Hunter's Lodge": '🏹', 'Work Yard': '🪵', Mine: '⛏️',
+  Workshop: '🔧', Tailor: '🧵', Smithy: '⚒️', 'Alchemy Lab': '⚗️', Apothecary: '🌿', Kitchen: '🍳', Brewery: '🍺', Shrine: '⛩️', Laboratory: '🔬', Scriptorium: '📜', Atelier: '🎨',
+  'Mess Hall': '🍽️', Tavern: '🍻', Bathhouse: '🛁', Laundry: '🧺', Infirmary: '🏥', 'Common Room': '🛋️', Dormitory: '🏘️',
+  Prison: '🚪', 'Torture Chamber': '🗜️', 'Thrall Mess': '🥣', 'Discipline Yard': '🪢', 'Captive Yard': '🔒', 'Captive Market': '🏷️', "Broker's Hall": '💼',
+  'War Room': '🧭', Arsenal: '🛡️', Inn: '🏨', Reliquary: '🏺', 'Training Ground': '🎯', 'Training Pit': '🥊', Market: '🛒', 'Contracts Office': '📋', Warehouse: '📦', Embassy: '🏳️',
+};
+/** A building's glyph ('' for one with none). */
+export const buildingGlyph = (name: string): string => BUILDING_GLYPH[name] ?? '';
 export const RUNG_GLYPH: Record<string, string> = { recruit: '🧑', captive: '⛓️', relic: '🏺', relicUnknown: '🏺', gold: '🪙', item: '🧪', box: '🎁' }; // D-0976: a consumable rung
 /**
  * D-1119: a battle item's glyph (data/battleItems ids): the quest player's item pop and squad strip, the text UI's item lines. The T1 and

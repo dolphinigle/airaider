@@ -28,9 +28,12 @@ export function groupOf(name: string, k: BuildingKey): Group {
 
 /** The card's one number (E-0427 v4: work, a need, Prestige or rooms): its text, label (the tip's words), icon (the card shows it after the
  *  number, D-1103 point 1027: "just put it when yo hover over it"), and whether it is a red one. */
-export function keyNumber(k: BuildingKey): { n: string; label: string; icon: string; bad: boolean; zero: boolean } {
+export function keyNumber(k: BuildingKey): { n: string; label: string; icon: string; bad: boolean; zero: boolean; none?: boolean } {
   const f1 = (x: number): string => (Math.round(x * 10) / 10).toFixed(1), G = RESOURCE_GLYPH;
-  if (k.kind === 'housing') return { n: `${k.value}/${k.slots}`, label: k.icon === '⛓️' ? 'cells' : 'rooms', icon: k.icon === '⛓️' ? G.cell : G.room, bad: false, zero: !k.value };
+  // D-1103 point 1050 (the designer: "arsenal has work there, which is a bug?" / "same withw arehouse"): a building with no worker Job shows
+  // no work: the Warehouse, Arsenal and Reliquary their Effectiveness (×E, the engine's value), the rest nothing
+  if (k.staffless) return k.icon !== G.work ? { n: `×${k.value.toFixed(2)}`, label: 'Effectiveness', icon: '✨', bad: false, zero: false } : { n: '', label: '', icon: '', bad: false, zero: true, none: true };
+  if (k.kind === 'housing') return { n: `${k.value}/${k.cap ?? k.slots}`, label: k.icon === '⛓️' ? 'cells' : 'rooms', icon: k.icon === '⛓️' ? G.cell : G.room, bad: false, zero: !k.value };
   if (k.kind === 'need') return { n: f1(k.wp), label: k.serves ? `${k.need ?? 'need'} served` : `${k.need ?? 'need'} not served`, icon: G.morale, bad: !k.serves, zero: !k.wp };
   if (k.kind === 'prestige') return { n: f1(k.value), label: '◆ Prestige', icon: G.prestige, bad: false, zero: !k.value };
   return { n: f1(k.wp), label: 'work', icon: '🔨', bad: false, zero: !k.wp };

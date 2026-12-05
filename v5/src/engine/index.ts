@@ -65,7 +65,7 @@ export type { StarUpRow } from './roster';
 export type { RelicFor } from './roster/relics'; // D-1179: the Relic menu's read of a relic on a unit
 export type { FindView, PullCard, PullSkill, PullMod, PullTrait, PullSummary, PullBest, RevealStep } from './roster';
 // X2: the one icon registry (glyph data; the GUI draws tiles, the CLI prints glyphs beside the words)
-export { GOOD_GLYPH, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, WHO_GLYPH, goodGlyph, needName, BATTLE_ITEM, BATTLE_ITEMS, ELITE_MODS, ELITE_TEXT, type BattleItemDef, type EliteMod } from './data';
+export { BUILDING_GLYPH, buildingGlyph, GOOD_GLYPH, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, WHO_GLYPH, goodGlyph, needName, BATTLE_ITEM, BATTLE_ITEMS, ELITE_MODS, ELITE_TEXT, type BattleItemDef, type EliteMod } from './data';
 export { ATTR_GLYPH, BASE_GLYPH, BATTLE_GLYPH, ELEMENT_GLYPH, GENDER_GLYPH, ICON_SETS, NO_LEANS_GLYPH, RACE_GLYPH, SKILL_GLYPH, STRENGTH_GLYPH, STYLE_GLYPH, TRAIT_GLYPH, TRAIT_KIND_GLYPH, TYPE_GLYPH, VALUE_GLYPH, qualityGlyph, raceLabel, skillGlyph, traitGlyph, traitKindLabel } from './data';
 export type { IconShape } from './data';
 export { HAZARD_FAMILY, HAZARD_KINDS, HAZARD_WORD, LOCATIONS, LOCATION_TYPES, PRIZE_HOLDS, WEATHER_LABEL, locationOf, type Curio, type HazardKind, type Location, type LocationType, type PrizeHold, type Room, type RoomCover, type RoomHost } from './data';

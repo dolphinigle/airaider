@@ -7,9 +7,10 @@
 import type { CSSProperties, MouseEvent } from 'react';
 import type { BuildingState, GameState } from '../../engine/types';
 import { JOBS } from '../../engine/data';
+import { BuildingIcon } from '../BuildingIcon';
 import { awayIds, slotOf, tileWaste } from '../../engine/index';
 import { mercFace, unitById } from '../look';
-import { GoodIcon, GoodOr } from '../GoodIcon';
+import { GoodIcon } from '../GoodIcon';
 import { SkillIcon } from '../SkillIcon';
 import { tip } from '../kit';
 import { useTrayDrag } from '../tray/drag';
@@ -47,18 +48,18 @@ export function JobCard({ s, b, fit, best, look, guard }: {
     if (d.hold) { if (target) d.drop(target); else d.put(); return; } // point 932: a card that takes nobody puts the merc down
     pickBuilding(b.name);
   };
-  const goods = k.kind === 'goods' ? k.goods.slice(0, 3).map(g => <GoodIcon key={g.good} good={g.good} />) : k.good || k.icon ? [<GoodOr key="g" good={k.good} icon={k.icon} />] : [];
+  const goods = k.kind === 'goods' ? k.goods.slice(0, 3).map(g => <GoodIcon key={g.good} good={g.good} />) : []; // D-1103 point 1050: the key's icon stands before its number (it was repeated here)
   const style: CSSProperties | undefined = look === 'board' ? { backgroundImage: `var(--jc-wash), ${cardArt(s, b)}` } : undefined;
   return (
     <div className={cls} style={style} data-testid="job-tile" data-building={b.name} {...dropAttrs(target)} onClick={press}
       {...tip([`${b.name} ${ROMAN[b.tier]}`, `${key.n} ${key.label}`, seats.length ? null : 'No places yet: its upgrades open them', held ? (fit ? `${held.name}: +${f1(fit.gain)} work${fit.swap ? `, in place of ${unitById(s, fit.swap)?.name ?? ''}` : ''}` : `${held.name} cannot work here`) : 'click: its page on the right'])}>
-      <div className="jc-top"><b className={`jc-name${b.name.length > 12 ? ' long' : ''}`}>{b.name}</b><span className="jc-tier">{ROMAN[b.tier]}</span>
+      <div className="jc-top"><b className={`jc-name${b.name.length > 12 ? ' long' : ''}`}><BuildingIcon name={b.name} tier={b.tier} />{b.name}</b><span className="jc-tier">{ROMAN[b.tier]}</span>
         {waste && <span className="jc-tile" data-testid="job-tile-need" {...tip(['Needs a tile', waste.text, 'click: its page, where tiles are bought'])}>+ Tile <small>{waste.unused} WP</small></span>}</div>
       <div className="jc-key">
         {skill && <span className="jc-sk"><SkillIcon skill={skill} /></span>}
         <span className="jc-kn">
-          {/* D-1103 point 1027: the number with its icon after it; the words are in the card's tip */}
-          <span className="jc-nl"><b className={`jc-num${key.bad ? ' bad' : key.zero ? ' zero' : ''}`} data-testid="job-num">{key.n}</b>{!(fit?.to != null && held) && <i className="jc-ic" aria-label={key.label}>{key.icon}</i>}</span>
+          {/* D-1103 point 1050: the icon before the number (was after it, point 1027); the words are in the card's tip; no number at a building with no work */}
+          {!key.none && <span className="jc-nl">{!(fit?.to != null && held) && <i className="jc-ic" aria-label={key.label}>{key.icon}</i>}<b className={`jc-num${key.bad ? ' bad' : key.zero ? ' zero' : ''}`} data-testid="job-num">{key.n}</b></span>}
           {fit?.to != null && held && <i className="jc-to" data-testid="job-to">→ {f1(fit.to)}</i>}
         </span>
         {!held && goods.length > 0 && <span className="jc-goods">{goods}</span>}

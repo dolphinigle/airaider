@@ -10,6 +10,7 @@ import { useRef, useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
 import type { BuildingKey } from '../../engine/index';
 import { BUILDINGS, raceLabel } from '../../engine/data';
+import { BuildingIcon } from '../BuildingIcon';
 import { OFFICE, P, PIT, PENS, RESOURCE_GLYPH, TORTURE, controlView, needName, officeLines, assignAdd, figText, workNote, buildingKey, goodGlyph, penCap, pitXp, lessonsOf, lessonStatus, lessonLine, buildingTree, skillGlyph, treeOf, prestigeFormula, workDoes, leanIcon, gendersWord, looksLines, ticketShown, CAPTIVE_MARKET, timesText, RELIQUARY, relicMenuOpen
 } from '../../engine/index';
 
@@ -82,8 +83,8 @@ function KeyNumber({ s, name, cs }: { s: GameState; name: string; cs: Choice[] }
   const big = k.kind === 'need'
     ? <span className={`bs-big${k.serves ? '' : ' short'}`}><span className="bs-ic" aria-hidden="true">{k.serves ? k.icon : '❗'}</span><span className="bs-word">{k.serves ? `serves ${needName(k.need ?? '')}` : `${needName(k.need ?? '')} not served`}</span></span>
     : k.kind === 'housing'
-      ? <span className="bs-big"><span className="bs-ic" aria-hidden="true">{k.icon}</span><span className="bs-n">{k.value}/{k.slots}</span></span>
-      : <span className="bs-big"><span className="bs-ic" aria-hidden="true">{k.kind === 'goods' && k.goods[0] ? <GoodIcon good={k.goods[0].good} /> : k.icon}</span><span className="bs-n">{k.kind === 'goods' ? '+' : ''}<CountUp n={k.value} /></span>{k.kind !== 'prestige' && <span className="bs-unit">/ wk</span>}
+      ? <span className="bs-big"><span className="bs-ic" aria-hidden="true">{k.icon}</span><span className="bs-n">{k.value}/{k.cap ?? k.slots}</span></span>
+      : <span className="bs-big"><span className="bs-ic" aria-hidden="true">{k.kind === 'goods' && k.goods[0] ? <GoodIcon good={k.goods[0].good} /> : k.icon}</span><span className="bs-n">{k.kind === 'goods' ? '+' : k.staffless ? '×' : ''}<CountUp n={k.value} /></span>{k.kind !== 'prestige' && <span className="bs-unit">/ wk</span>}
         {Math.abs(k.value - k.last) > 0.05 && <span className={`bs-d ${k.value > k.last ? 'up' : 'down'}`} {...tip(['Against last week', `${num(k.last)} → ${num(k.value)}`])}>{signed(k.value - k.last)}</span>}</span>;
   const [value, last] = k.kind === 'need' ? [k.wp, k.lastWp] : [k.value, k.last];
   const tone = k.kind === 'prestige' ? 'prestige' : k.kind === 'need' ? 'morale' : 'ok';
@@ -95,16 +96,16 @@ function KeyNumber({ s, name, cs }: { s: GameState; name: string; cs: Choice[] }
         {k.blocked.length > 0 && <span data-testid="key-blocked"><Badge kind="warn" tip={['Out of inputs', ...k.blocked.map(blockedLine)]} /></span>}
       </div>
       {k.kind === 'housing'
-        ? <Gauge size="lg" tone="morale" value={k.value} max={Math.max(1, k.slots)} tip={k.tip} />
+        ? <Gauge size="lg" tone="morale" value={k.value} max={Math.max(1, k.cap ?? k.slots)} tip={k.tip} />
         : <Gauge size="lg" tone={tone} value={last} ghost={value} max={keyMax(value, last)} tip={k.tip} />}
-      {k.kind !== 'housing' && k.kind !== 'none' && (
+      {k.kind !== 'housing' && k.kind !== 'none' && !k.staffless && ( // D-1103 point 1050: no work line where nobody works
         <div className="bs-work" data-testid="work-line" {...tip(['Work a week', k.workText, ...k.parts.slice(0, 6).map(p => `${p.kind === 'base' ? (p.value < 0 ? '−' + figText(-p.value) : '+' + figText(p.value)) : p.label === 'Prestige short' ? '×' + p.value.toFixed(2) : '+' + Math.round(p.value * 100) + '%'} ${p.label} (${p.source})`)])}>
           <span aria-hidden="true">{RESOURCE_GLYPH.work}</span><b>{figText(k.wp)}</b><span className="bs-wsplit">base {figText(k.base)} × {k.effMult.toFixed(2)}</span>
           {Math.abs(k.wp - k.lastWp) > 0.005 && <span className={`bs-d ${k.wp > k.lastWp ? 'up' : 'down'}`} {...tip(['Against last week', `${figText(k.lastWp)} → ${figText(k.wp)}`])}>{k.wp > k.lastWp ? '+' : '−'}{figText(Math.abs(k.wp - k.lastWp))}</span>}
         </div>
       )}
       {note && <p className="bs-note" data-testid="work-note">{note}</p>}
-      {k.kind !== 'housing' && k.kind !== 'none' && <AddsUp s={s} name={name} k={k} />}
+      {k.kind !== 'housing' && k.kind !== 'none' && !k.staffless && <AddsUp s={s} name={name} k={k} />}
       {k.kind === 'goods' && k.goods.length > 1 && (
         <div className="bs-goods">{k.goods.map(g => <Chip key={g.good} size="sm" icon={<GoodIcon good={g.good} />} n={g.units} tip={[g.good, `this week ${num(g.units)}`, `last week ${num(g.last)}`]} />)}</div>
       )}
@@ -391,7 +392,7 @@ export function Building({ s, cs, send, act, aiOn }: ScreenProps) {
   if (!b || !def) return <section className="screen"><ScreenHead title={name || 'Building'} cs={cs} send={send} /><p className="note">Not built.</p></section>;
   return (
     <section className="screen bsheet" data-testid="building-card">
-      <ScreenHead title={<span className="bs-title">{name}</span>} cs={cs} send={send}
+      <ScreenHead title={<span className="bs-title"><BuildingIcon name={name} tier={s.base.buildings[name]?.tier} />{name}</span>} cs={cs} send={send}
         right={<><InUse s={s} name={name} cs={cs} send={send} /><Upgrades s={s} name={name} cs={cs} send={send} /><Menu s={s} name={name} cs={cs} send={send} aiOn={aiOn} /></>} />
       <div className="bs-hero">
         <span className="bs-art bs-room" {...tip([name, b.theme?.title ?? null, def.base.text && !/^(Unlocks around tier|Keep from tier)/.test(def.base.text) ? def.base.text : null])}>{/* point 918: the room as the hold draws it */}{slotOf(s, name)[0] ? <RoomView s={s} name={name} /> : <Art name={name} tier={b.tier} />}</span>

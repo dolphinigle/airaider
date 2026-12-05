@@ -4,6 +4,7 @@
 // Effectiveness its step adds; a switched-on toggle the stock can't cover this week is marked short, and a room with nobody at work says
 // its toggles take nothing (point 952: they are charged on its workers' work). The steps stay on the room's card.
 import type { Choice, GameState } from '../../engine/types';
+import { BuildingIcon } from '../BuildingIcon';
 import { activeNodes, buildingKey, costText, nodeCost, toggleLevel, toggleShown, toggleUnits, toggleWork, treeOf } from '../../engine/index';
 import { GoodIcon } from '../GoodIcon';
 import { findChoice } from '../look';
@@ -21,7 +22,7 @@ export function ToggleCard({ s, cs, send, name }: { s: GameState; cs: Choice[]; 
   return (
     <div className={`htg-card${ts.length ? '' : ' none'}`} data-testid="toggle-card" data-building={name}>
       <div className="htg-head">
-        <b>{name}</b>
+        <b><BuildingIcon name={name} tier={s.base.buildings[name]?.tier} />{name}</b>
         <span className="htg-eff" data-testid="toggle-eff" {...tip(['Effectiveness', k.workText || `×${k.effMult.toFixed(2)}`])}>⚡ {pct(k.effMult)}</span>
       </div>
       {ts.length > 0 && <div className="htg-row">{ts.map(n => {

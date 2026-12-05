@@ -7,6 +7,7 @@
 
 import { memo, useEffect, useMemo, useRef, useState, type CSSProperties, type MouseEvent, type PointerEvent as RPointerEvent, type ReactNode } from 'react';
 import type { Choice, GameState } from '../../engine/types';
+import { BuildingIcon } from '../BuildingIcon';
 import { awayIds, baseBiome, baseBiomeLine, buildingKey, buildingTree, cellKey, parseCell, eventBanner, inventoryLine, inventoryOpen, relicMenuOpen, relicMenuState, seasonAt, sectorOf, slotOf, tileWaste, type Cell } from '../../engine/index';
 import { GoodOr } from '../GoodIcon';
 import { byId, findChoice, mercFace, unitById } from '../look';
@@ -58,7 +59,7 @@ const box = (r: Rect): CSSProperties => ({ left: r.x, top: r.y, width: r.w, heig
 function OutputChip({ s, name }: { s: GameState; name: string }) {
   const k = buildingKey(s, name);
   if (k.kind === 'none') return null;
-  const n = k.kind === 'need' ? (k.serves ? '✓' : '❗') : k.kind === 'housing' ? `${k.value}/${k.slots}` : num(k.value);
+  const n = k.kind === 'need' ? (k.serves ? '✓' : '❗') : k.kind === 'housing' ? `${k.value}/${k.cap ?? k.slots}` : num(k.value);
   return <Chip size="sm" icon={<GoodOr good={k.good} icon={k.icon} />} n={n} short={k.kind === 'need' && !k.serves} tone={k.kind === 'prestige' ? 'prestige' : 'plain'} tip={k.tip} />;
 }
 
@@ -130,7 +131,7 @@ function RoomLabel({ s, cs, send, it, chibi, fx }: Pick<ScreenProps, 's' | 'cs' 
     return <div className="hlab chibi" data-building={name} data-cell={`${it.col},${it.floor}`} style={style}>
       {fx && <RaiseOverlay fx={fx} />}
       <span className="hcb">
-        <span className="hplate"><b className="tn">{ROMAN[tier]}</b><span>{name}</span></span>
+        <span className="hplate"><b className="tn">{ROMAN[tier]}</b><span><BuildingIcon name={name} tier={tier} />{name}</span></span>
         <span className="hix"><OutputChip s={s} name={name} /></span>
         {faces.length > 0 && <span className="hix htok">{faces.map(m => { const f = mercFace(m); return <span key={m.id} className={`tok${away.has(m.id) ? ' away' : ''}${m.thrall ? ' thrall' : ''}`} {...tip([m.name])}>{f ? <img src={f} alt="" /> : m.name.charAt(0)}</span>; })}</span>}
         {marks}
@@ -139,7 +140,7 @@ function RoomLabel({ s, cs, send, it, chibi, fx }: Pick<ScreenProps, 's' | 'cs' 
   }
   return <div className="hlab" data-building={name} data-cell={`${it.col},${it.floor}`} style={style}>
     {fx && <RaiseOverlay fx={fx} />}
-    <span className="hplate"><b className="tn">{ROMAN[tier]}</b><span>{name}</span></span>
+    <span className="hplate"><b className="tn">{ROMAN[tier]}</b><span><BuildingIcon name={name} tier={tier} />{name}</span></span>
     {marks}
     <span className="hix hix-bl"><OutputChip s={s} name={name} /></span>
   </div>;

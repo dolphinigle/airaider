@@ -7,6 +7,7 @@ import type { MouseEvent } from 'react';
 import type { GameState, Merc } from '../../engine/types';
 import type { SkillName } from '../../engine/data/content';
 import { JOBS } from '../../engine/data';
+import { BuildingIcon } from '../BuildingIcon';
 import { choices, jobOf, starCap, supported, trainedLevel } from '../../engine/index';
 import { mercFace, unitById } from '../look';
 import { SkillIcon } from '../SkillIcon';
@@ -75,7 +76,7 @@ export function JobsSide({ s }: { s: GameState }) {
   const fits = [...best.values()].filter(x => !here.some(h => h.unit!.id === x.unit)).sort((a, z) => z.wp - a.wp);
   return (
     <div className="jside" data-testid="jobs-side" data-building={b.name} onClick={stop}>
-      <header className="js-hd"><b>{b.name}</b><span className="jc-tier">{ROMAN[b.tier]}</span>
+      <header className="js-hd"><b><BuildingIcon name={b.name} tier={b.tier} />{b.name}</b><span className="jc-tier">{ROMAN[b.tier]}</span>
         <button type="button" className="js-x" data-testid="jobs-back" onClick={() => clearPick()}>← Company</button></header>
       <div className="js-det">
         <div className="js-dh"><span className="js-pic big" style={{ backgroundImage: cardArt(s, b) }} /><div>

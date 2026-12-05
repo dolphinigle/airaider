@@ -508,3 +508,12 @@ button.k-slot:not(.s-filled):hover .k-slot-ic.plus { color: var(--gold); }
   .k-gal-pair { grid-template-columns: minmax(0, 1fr); }
 }
 :is(.on-dark, .k-dark) .k-ibtn.k-danger { background: var(--dark-2); border-color: var(--hp-foe-l); color: var(--hp-foe-l); box-shadow: 0 2px 0 var(--dark); }
+
+/* D-1103 point 1050: a building's icon on a badge in its tier's colour (BuildingIcon); the star rows' tier colours */
+.bic { display: inline-grid; place-items: center; flex: none; width: max(1.5em, 22px); height: max(1.5em, 22px); margin-right: .35em; border-radius: .35em; vertical-align: -.25em;
+  background: var(--tier); box-shadow: inset 0 0 0 1.5px var(--tier-d), 0 1px 2px rgba(0,0,0,.35); font: 400 max(.9em, 14px)/1 "Game Emoji", var(--body); font-style: normal; text-shadow: none; }
+.bic.t1 { --tier: #b5916b; --tier-d: #6e5232; }
+.bic.t2 { --tier: #40b865; --tier-d: #1d6b36; }
+.bic.t3 { --tier: #3f90ea; --tier-d: #1a4f8f; }
+.bic.t4 { --tier: #a660f2; --tier-d: #5a2a99; }
+.bic.t5 { --tier: #ffc531; --tier-d: #9a6400; }

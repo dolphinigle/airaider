@@ -309,6 +309,8 @@ export interface BuildingKey {
   effMult: number;
   parts: WpPart[];            // ... and the lines that make them up, base first, for the tooltip
   workText: string;           // "work 2.8: base 2.4 x effectiveness 1.15" (housing: ''), the same words in the tile's tip, the card and the text UI
+  cap?: number;               // housing: its beds (cells); slots is the Maid's places (D-1136)
+  staffless: boolean;         // D-1103 point 1050: no worker Job: no work to show (the Warehouse, Arsenal and Reliquary show their Effectiveness, value, as ×E)
   goodsWhy?: string;          // D-1125: a gatherer the base's biome touches: "×1.10 goods: the base's biome, Forest (Hunter's Lodge +10%)" (the tip, the card, the text card)
   lastWp: number;             // last week's (buildingOutput)
   goods: { good: string; icon: string; units: number; last: number }[]; // a goods building's goods this week, most first (ticked goods it makes none of: 0)
@@ -474,7 +476,7 @@ export const tileWastes = (s: GameState): TileWaste[] =>
 /** A building's key number for its tile and card: this week's projected output in its own unit, with last week's in the tip. */
 export function buildingKey(s: GameState, name: string): BuildingKey {
   const b = s.base.buildings[name];
-  if (!b) return { name, kind: 'none', icon: '', value: 0, last: 0, wp: 0, base: 0, effMult: 0, parts: [], workText: '', lastWp: 0, goods: [], need: null, serves: null, workers: [], slots: 0, away: [], idle: false, short: null, blocked: [], tip: [name] };
+  if (!b) return { name, kind: 'none', icon: '', staffless: false, value: 0, last: 0, wp: 0, base: 0, effMult: 0, parts: [], workText: '', lastWp: 0, goods: [], need: null, serves: null, workers: [], slots: 0, away: [], idle: false, short: null, blocked: [], tip: [name] };
   const p = projectWeek(s), pb = p.projected.base;
   const need = NEED_OF[name] ?? null;
   const kind: BuildingKind = isHousing(name) ? 'housing' : isProduction(name) ? 'goods' : isPrestigeBuilding(name) ? 'prestige' : need ? 'need' : 'service';
@@ -525,7 +527,7 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
     ...(ran < 1 - EPS ? [`efficiency ${Math.round(ran * 100)}%`] : []),
     ...(short ? [`${short} not served this week`] : []),
   ];
-  return { name, kind, icon, ...(good ? { good } : {}), value, last, wp, base: w.base, effMult: w.eff, parts: w.parts, ...(why ? { goodsWhy: why } : {}), workText: kind === 'housing' || name === P.inventory.building || name === P.items.building || name === RELIQUARY ? '' : workText(w), lastWp, goods, need, serves, workers, slots, away, idle, short, blocked, ...(ran < 1 - EPS ? { eff: ran } : {}), tip };
+  return { name, kind, icon, staffless: wi < 0 && !isHousing(name), ...(isHousing(name) ? { cap: b.rooms.length } : {}), ...(good ? { good } : {}), value, last, wp, base: w.base, effMult: w.eff, parts: w.parts, ...(why ? { goodsWhy: why } : {}), workText: kind === 'housing' || (wi < 0 && !isHousing(name)) ? '' : workText(w), /* D-1103 point 1050: no work words where nobody works */ lastWp, goods, need, serves, workers, slots, away, idle, short, blocked, ...(ran < 1 - EPS ? { eff: ran } : {}), tip };
 }
 
 /**
