@@ -17,7 +17,7 @@ export interface SkillState {
 }
 
 /** D-1216, D-1103 point 1002: what a player edit may change (body: the Body type; background: which one; backgroundShown, styleShown: what that trait is shown as). */
-export type EditField = 'name' | 'height' | 'archetype' | 'lore' | 'title' | 'body' | 'background' | 'backgroundShown' | 'styleShown' | LookField;
+export type EditField = 'name' | 'height' | 'archetype' | 'lore' | 'title' | 'body' | 'background' | 'backgroundShown' | 'styleShown' | 'bio' | LookField; // bio: D-1103 point 1047
 /** D-1103 point 1044: the written look's three lines the player may rewrite (Merc.lookEdits). */
 export type LookField = 'lookBody' | 'lookFace' | 'lookDetails';
 /** skin: the AI's reskin (a background, D-0298; the fighting style's exact weapon or school, D-0584). skill: a style trait's class (D-0585). */

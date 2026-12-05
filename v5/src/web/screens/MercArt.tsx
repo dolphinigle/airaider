@@ -34,6 +34,7 @@ function current(m: Merc, field: Field): string {
   if (field === 'name') return m.name;
   if (field === 'height') return m.heightCm != null ? String(m.heightCm) : '';
   if (field === 'lore') return m.lore ?? '';
+  if (field === 'bio') return m.backstory ?? '';
   if (field === 'title') return m.title ?? '';
   if (field === 'body') return traitOf(m, 'build');
   if (field === 'background') return traitOf(m, 'background');

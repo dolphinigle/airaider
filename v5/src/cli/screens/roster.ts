@@ -107,7 +107,7 @@ function artLines(s: GameState, m: Merc): string[] {
   const redraw = a && m.look?.spec
     ? ` · Redraw: \`regen ${ref} look\` (look and splash, about 1 minute, about $0.02), \`regen ${ref} sprites\` (poses and sprites, about 2 minutes, about $0.04) or \`regen ${ref} splash\` (the splash from the written look, edits included, about 1 minute, about $0.02)`
     : ` · Redraw: \`regen ${ref} look\` ${localSetBase(m) ? '(look and splash, the shared sprites stay, about 1 minute, about $0.02)' : '(look, splash and sprites, about 2 minutes, about $0.06)'}${localSetBase(m) ? `, \`regen ${ref} sprites\` (poses and sprites on the shared look, about 2 minutes, about $0.04) or \`regen ${ref} splash\` (the splash from the written look, edits included, about 1 minute, about $0.02)` : ''}`; // points 923, 927, 1044
-  out.push(`  Change: \`edit ${ref} name|height|archetype|lore|lookBody|lookFace|lookDetails <text>\` (no AI; lore: the image generation instructions; look*: the written look's lines, empty to undo)${m.thrall || m.captive ? '' : redraw}`);
+  out.push(`  Change: \`edit ${ref} name|height|archetype|bio|lore|lookBody|lookFace|lookDetails <text>\` (no AI; lore: the image generation instructions; look*: the written look's lines, empty to undo)${m.thrall || m.captive ? '' : redraw}`);
   return out;
 }
 

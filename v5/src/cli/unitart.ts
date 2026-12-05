@@ -14,7 +14,7 @@ import { unitRef } from './screens/common';
 
 export type Out = (line: string) => void;
 type Field = Extract<Command, { t: 'edit' }>['field'];
-const FIELDS: readonly Field[] = ['name', 'height', 'archetype', 'lore', 'title', 'body', 'background', 'backgroundShown', 'styleShown', 'lookBody', 'lookFace', 'lookDetails']; // D-1103 point 1002: body type, and what the background and style are shown as
+const FIELDS: readonly Field[] = ['name', 'height', 'archetype', 'lore', 'title', 'body', 'background', 'backgroundShown', 'styleShown', 'lookBody', 'lookFace', 'lookDetails', 'bio']; // D-1103 point 1002: body type, and what the background and style are shown as
 
 /** A unit named on the command line: its roster number (`m1`, or `1`), a thrall's (`th1`), a captive's id, or its name. */
 export function unitArg(s: GameState, key: string): Merc | undefined {
@@ -39,7 +39,7 @@ const show = (s: GameState, out: Out): void => out(renderScreen(s, textChoices(s
 export function editCmd(s: GameState, args: string[], out: Out): GameState {
   const [who = '', field = '', ...words] = args, m = unitArg(s, who);
   if (!m) { out(NOT_FOUND(who)); return s; }
-  if (!(FIELDS as readonly string[]).includes(field)) { out('! edit <unit> name|height|archetype|lore|title|body|background|backgroundShown|styleShown|lookBody|lookFace|lookDetails <text...> (an archetype takes one or two, comma-separated; an empty lore clears it; body: one of its body types; background: one of the backgrounds; backgroundShown, styleShown: what it is shown as, empty for its own name)'); return s; }
+  if (!(FIELDS as readonly string[]).includes(field)) { out('! edit <unit> name|height|archetype|lore|title|body|background|backgroundShown|styleShown|lookBody|lookFace|lookDetails|bio <text...> (an archetype takes one or two, comma-separated; an empty lore clears it; body: one of its body types; background: one of the backgrounds; backgroundShown, styleShown: what it is shown as, empty for its own name)'); return s; }
   const r = step(s, { t: 'edit', merc: m.id, field: field as Field, value: words.join(' ') });
   for (const e of r.events) out(eventLine(e));
   s = onCard(r.state, m);

@@ -123,10 +123,12 @@ function EpithetLine({ m, send }: { m: Merc; send: Send }) {
 
 /** D-0344 and ui-language.md 4 (AI lines): the Bio, then the Persona, as one italic muted line cut to one line; the tip holds the
  * whole Bio and Persona. Nothing when the unit has none (older saves). D-0598: the merc's own words are the card's speech bubble. */
-function Bio({ m }: { m: Merc }) {
+function Bio({ m, send }: { m: Merc; send?: Send }) {
   const line = [m.backstory, m.persona && !/[.!?]$/.test(m.persona) ? `${m.persona}.` : m.persona].filter(Boolean).join(' '); // D-0619: the Persona is a phrase, a full stop joins it
   if (!line) return null;
-  return <p className="mc-bio" data-testid="merc-bio" {...tip([m.backstory, m.persona])}>{line}</p>;
+  // D-1103 point 1047: the bio takes a pencil like the other lines (the persona stays the recruit call's)
+  const edit = !!send && !m.captive && !m.thrall;
+  return <p className="mc-bio" data-testid="merc-bio" {...tip([m.backstory, m.persona])}>{edit ? <Edit m={m} field="bio" send={send!} what="bio" initial={m.backstory}>{line}</Edit> : line}</p>;
 }
 
 // ------------------------------------------------------------ the level block
@@ -451,7 +453,7 @@ function CaptiveCard({ s, cs, send, m }: Cs & { m: Merc }) {
           <p className={captiveConvertNote(s, m) ? 'warnline' : 'note'} data-testid="captive-convert">⛓ {captiveConvertNote(s, m) || captiveConvertHint(s, m)}</p>
           <SpeechBubble m={m} line={mercCardLine(s, m)} testid="merc-say" />
           <EpithetLine m={m} send={send} />
-          <Bio m={m} />
+          <Bio m={m} send={send} />
           <WhoLines m={m} send={send} />
           <LookLine m={m} send={send} />
           <Attrs m={m} />
@@ -583,7 +585,7 @@ export function MercSheet({ s, cs, send, act, m }: Cs & { act: (cmd: Command) =>
               <Relics s={s} cs={cs} send={send} m={m} act={act} />
             </Panel>
             <Panel icon="📜" title="Story" cls="mc-p-story">
-              <Bio m={m} />
+              <Bio m={m} send={send} />
               <WhoLines m={m} send={send} />
               <LookLine m={m} send={send} />
               <p className="note small" data-testid="merc-origin" {...tip(['Origin', 'the faction this unit comes from: flavour'])}>Origin: {originText(s, m)}</p>

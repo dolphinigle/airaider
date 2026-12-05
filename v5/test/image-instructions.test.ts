@@ -37,3 +37,16 @@ describe('D-1103 point 1044: the written look on the card, editable; a splash re
     expect(card(s)).toContain('  Body: a lean build');
   });
 });
+
+describe('D-1103 point 1047: the bio is editable', () => {
+  it('an edit rewrites the bio (no AI), the card and the art input read it; an empty one is refused', () => {
+    let s = newGame({ seed: 3 });
+    const ref = s.roster.mercs[0]!.id;
+    s = step(s, { t: 'edit', merc: ref, field: 'bio', value: 'A ferryman who rowed smugglers across the bay.' }).state;
+    expect(s.roster.mercs[0]!.backstory).toBe('A ferryman who rowed smugglers across the bay.');
+    expect(artInput(s.roster.mercs[0]!).bio).toBe('A ferryman who rowed smugglers across the bay.');
+    const r = step(s, { t: 'edit', merc: ref, field: 'bio', value: '' });
+    expect(r.events.some(e => e.t === 'error')).toBe(true);
+    expect(r.state.roster.mercs[0]!.backstory).toBe('A ferryman who rowed smugglers across the bay.');
+  });
+});

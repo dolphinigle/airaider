@@ -107,6 +107,10 @@ export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEven
     case 'lore':
       if (v) m.lore = v.slice(0, LORE_MAX); else delete m.lore;
       return info(ev, v ? `${m.name}'s image generation instructions saved.` : `${m.name}'s image generation instructions cleared.`); // D-1103 point 1039
+    case 'bio': // D-1103 point 1047 (the designer: "allow players to change the background too", the bio line): stored as typed, no AI call; the next redraw's writer reads it
+      if (!v) return err(ev, 'A bio needs some words.');
+      m.backstory = v.slice(0, LORE_MAX);
+      return info(ev, `${m.name}'s bio saved.`);
     case 'lookBody': case 'lookFace': case 'lookDetails': { // D-1103 point 1044: the written look, rewritten; empty: back to the drawn one
       const k = field === 'lookBody' ? 'body' : field === 'lookFace' ? 'face' : 'details', e = { ...(m.lookEdits ?? {}) };
       if (v) e[k] = v.slice(0, LORE_MAX); else delete e[k];
