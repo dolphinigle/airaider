@@ -51,20 +51,20 @@ export function JobCard({ s, b, fit, best, look, guard }: {
   const style: CSSProperties | undefined = look === 'board' ? { backgroundImage: `var(--jc-wash), ${cardArt(s, b)}` } : undefined;
   return (
     <div className={cls} style={style} data-testid="job-tile" data-building={b.name} {...dropAttrs(target)} onClick={press}
-      {...tip([`${b.name} ${ROMAN[b.tier]}`, `${key.n} ${key.label}`, held ? (fit ? `${held.name}: +${f1(fit.gain)} work${fit.swap ? `, in place of ${unitById(s, fit.swap)?.name ?? ''}` : ''}` : `${held.name} cannot work here`) : 'click: its page on the right'])}>
+      {...tip([`${b.name} ${ROMAN[b.tier]}`, `${key.n} ${key.label}`, seats.length ? null : 'No places yet: its upgrades open them', held ? (fit ? `${held.name}: +${f1(fit.gain)} work${fit.swap ? `, in place of ${unitById(s, fit.swap)?.name ?? ''}` : ''}` : `${held.name} cannot work here`) : 'click: its page on the right'])}>
       <div className="jc-top"><b className={`jc-name${b.name.length > 12 ? ' long' : ''}`}>{b.name}</b><span className="jc-tier">{ROMAN[b.tier]}</span>
         {waste && <span className="jc-tile" data-testid="job-tile-need" {...tip(['Needs a tile', waste.text, 'click: its page, where tiles are bought'])}>+ Tile <small>{waste.unused} WP</small></span>}</div>
       <div className="jc-key">
         {skill && <span className="jc-sk"><SkillIcon skill={skill} /></span>}
         <span className="jc-kn">
-          <b className={`jc-num${key.bad ? ' bad' : key.zero ? ' zero' : ''}`} data-testid="job-num">{key.n}</b>
-          {fit?.to != null && held ? <i className="jc-to" data-testid="job-to">→ {f1(fit.to)}</i> : <i>{key.label}</i>}
+          {/* D-1103 point 1027: the number with its icon after it; the words are in the card's tip */}
+          <span className="jc-nl"><b className={`jc-num${key.bad ? ' bad' : key.zero ? ' zero' : ''}`} data-testid="job-num">{key.n}</b>{!(fit?.to != null && held) && <i className="jc-ic" aria-label={key.label}>{key.icon}</i>}</span>
+          {fit?.to != null && held && <i className="jc-to" data-testid="job-to">→ {f1(fit.to)}</i>}
         </span>
         {!held && goods.length > 0 && <span className="jc-goods">{goods}</span>}
       </div>
       {why && !why.ok && <div className="jc-why" data-testid="job-why">{why.why}</div>}
       <div className="jc-seats" style={{ ['--seats' as string]: Math.max(1, seats.length) }}>
-        {seats.length === 0 && <span className="jc-none" data-testid="job-none">No places yet: its upgrades open them</span>}
         {seats.map((seat, i) => {
           const m = seat.unit, st = d.state(seat.at), ghost = !!held && !!fit && dropKey(fit.at) === dropKey(seat.at), gone = !!m && away.has(m.id);
           const face = (u: typeof m) => { const f = u ? mercFace(u) : null; return f ? <img src={f} alt="" draggable={false} /> : <span className="jc-ini">{u?.name.charAt(0)}</span>; };

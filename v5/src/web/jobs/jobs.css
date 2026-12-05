@@ -23,6 +23,8 @@
 .jc-num.bad { align-self: flex-start; padding: 2px 6px; border-radius: 6px; background: #c0392b; color: #fff; text-shadow: none; }
 .jc-kn i { font: 700 var(--labf, 14px)/1.1 var(--body); font-style: normal; color: #f0e6cf; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-shadow: var(--outline); }
 .jc-kn i.jc-to { color: #8fe0a6; font: 700 15px/1.1 var(--mono); }
+.jc-nl { display: flex; align-items: center; gap: 4px; min-width: 0; }
+.jc-kn i.jc-ic { flex: none; font: 400 calc(var(--numf, 24px) * .8)/1 var(--body); overflow: visible; color: #ffd76a; } /* ◆ in gold: a text glyph reads on pale walls; the emoji icons keep their own colours */
 .jc-goods { display: flex; gap: 2px; margin-left: auto; flex: 0 1 auto; min-width: 0; overflow: hidden; }
 .jc-goods > * { flex: none; display: grid; place-items: center; width: var(--good, 26px); height: var(--good, 26px); border-radius: 6px; background: rgba(251,250,247,.92); font-size: calc(var(--good, 26px) * .7); color: var(--ink); }
 .jc-goods > img { padding: 1px; box-sizing: border-box; object-fit: contain; }
@@ -130,5 +132,4 @@ main.stagewrap.wide:has(> .trayp.jobs) .jb-board { padding-right: calc(400px + 2
 .js-gain { flex: none; display: flex; flex-direction: column; align-items: flex-end; width: 54px; font: 700 20px/1 var(--mono); color: var(--ok); }
 .js-gain small { margin-top: 2px; font: 600 12.5px var(--body); color: var(--muted); }
 .js-rest { padding: 6px 4px; font: 600 15px var(--body); color: var(--ink); }
-.jc-none { padding: 3px 7px; border-radius: 6px; background: rgba(18,13,9,.9); color: #fff; font: 700 var(--labf, 14px)/1.2 var(--body); }
 main.stagewrap.wide:has(> .trayp.jobs) .tray-strip { right: calc(var(--s3) + 400px + var(--s2)); } /* the hint beside the wider panel, not over its head */
