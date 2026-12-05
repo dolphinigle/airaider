@@ -178,6 +178,13 @@
     "cm": 193,
     "source": "E-0354:catkin-man/mining"
   },
+  "catkin-man/mining-3": {
+    "base": "img/units/shared/catkin-man/mining-3",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 177.0,
+    "source": "E-0450:catkin-man/mining-3"
+  },
   "catkin-man/mining-4": {
     "base": "img/units/shared/catkin-man/mining-4",
     "canvas": "v3",
@@ -320,6 +327,13 @@
     "cm": 183,
     "drawnCm": 171.41282643025937,
     "source": "E-0450:catkin-man/tailoring-2"
+  },
+  "catkin-man/tailoring-4": {
+    "base": "img/units/shared/catkin-man/tailoring-4",
+    "canvas": "v3",
+    "cm": 194,
+    "drawnCm": 188.0694733672175,
+    "source": "E-0450:catkin-man/tailoring-4"
   },
   "catkin-man/tailoring-5": {
     "base": "img/units/shared/catkin-man/tailoring-5",
@@ -1695,6 +1709,13 @@
     "cm": 165,
     "source": "E-0354:easterner-woman/intimidation"
   },
+  "easterner-woman/intimidation-4": {
+    "base": "img/units/shared/easterner-woman/intimidation-4",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 166.0,
+    "source": "E-0450:easterner-woman/intimidation-4"
+  },
   "easterner-woman/leadership-1": {
     "base": "img/units/easterner-woman/leadership",
     "canvas": "stock",
@@ -1803,6 +1824,13 @@
     "canvas": "stock",
     "cm": 168,
     "source": "E-0354:easterner-woman/mining"
+  },
+  "easterner-woman/mining-4": {
+    "base": "img/units/shared/easterner-woman/mining-4",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 167.7696018467985,
+    "source": "E-0450:easterner-woman/mining-4"
   },
   "easterner-woman/mining-5": {
     "base": "img/units/shared/easterner-woman/mining-5",
@@ -2031,6 +2059,13 @@
     "canvas": "stock",
     "cm": 192,
     "source": "E-0354:elf-man/crafting"
+  },
+  "elf-man/crafting-3": {
+    "base": "img/units/shared/elf-man/crafting-3",
+    "canvas": "v3",
+    "cm": 187,
+    "drawnCm": 187.0,
+    "source": "E-0450:elf-man/crafting-3"
   },
   "elf-man/doctor-1": {
     "base": "img/units/elf-man/doctor",
@@ -3205,6 +3240,13 @@
     "cm": 172,
     "source": "E-0354:northerner-woman/smithing"
   },
+  "northerner-woman/smithing-3": {
+    "base": "img/units/shared/northerner-woman/smithing-3",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 177.0,
+    "source": "E-0450:northerner-woman/smithing-3"
+  },
   "northerner-woman/smithing-5": {
     "base": "img/units/shared/northerner-woman/smithing-5",
     "canvas": "v3",
@@ -3936,6 +3978,13 @@
     "canvas": "stock",
     "cm": 186,
     "source": "E-0354:southerner-man/crafting"
+  },
+  "southerner-man/crafting-5": {
+    "base": "img/units/shared/southerner-man/crafting-5",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 180.0,
+    "source": "E-0450:southerner-man/crafting-5"
   },
   "southerner-man/doctor-1": {
     "base": "img/units/southerner-man/doctor",
@@ -4902,6 +4951,13 @@
     "drawnCm": 164.0,
     "source": "E-0450:westerner-woman/athletics-4"
   },
+  "westerner-woman/athletics-5": {
+    "base": "img/units/shared/westerner-woman/athletics-5",
+    "canvas": "v3",
+    "cm": 167,
+    "drawnCm": 167.0,
+    "source": "E-0450:westerner-woman/athletics-5"
+  },
   "westerner-woman/cooking-1": {
     "base": "img/units/westerner-woman/cooking",
     "canvas": "stock",
@@ -5265,6 +5321,13 @@
     "cm": 187,
     "source": "E-0354:wolfkin-man/athletics"
   },
+  "wolfkin-man/athletics-2": {
+    "base": "img/units/shared/wolfkin-man/athletics-2",
+    "canvas": "v3",
+    "cm": 192,
+    "drawnCm": 192.0,
+    "source": "E-0450:wolfkin-man/athletics-2"
+  },
   "wolfkin-man/athletics-3": {
     "base": "img/units/shared/wolfkin-man/athletics-3",
     "canvas": "v3",
@@ -5586,6 +5649,13 @@
     "canvas": "stock",
     "cm": 164,
     "source": "E-0354:wolfkin-woman/artistry"
+  },
+  "wolfkin-woman/artistry-5": {
+    "base": "img/units/shared/wolfkin-woman/artistry-5",
+    "canvas": "v3",
+    "cm": 165,
+    "drawnCm": 165.0,
+    "source": "E-0450:wolfkin-woman/artistry-5"
   },
   "wolfkin-woman/athletics-1": {
     "base": "img/units/wolfkin-woman/athletics",
