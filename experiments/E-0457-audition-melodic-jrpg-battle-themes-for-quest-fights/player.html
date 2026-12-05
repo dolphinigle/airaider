@@ -1,0 +1,45 @@
+<div id="battle-audition-CLIP" class="viz-row">
+  <button type="button" class="btn btn-primary" aria-label="Play TITLE">Play excerpt</button>
+  <span class="tabular-nums" aria-hidden="true">0:00 / 0:20</span>
+  <output aria-live="polite"></output>
+</div>
+<script>
+(() => {
+  const root = document.getElementById('battle-audition-CLIP');
+  const button = root.querySelector('button');
+  const timer = root.querySelector('span');
+  const status = root.querySelector('output');
+  let context, buffer, source, started;
+  function tick() {
+    if (!source) return;
+    timer.textContent = '0:' + String(Math.min(20, Math.floor(context.currentTime - started))).padStart(2, '0') + ' / 0:20';
+    requestAnimationFrame(tick);
+  }
+  button.onclick = async () => {
+    if (source) { source.stop(); return; }
+    button.disabled = true;
+    try {
+      context ??= new AudioContext();
+      await context.resume();
+      buffer ??= await context.decodeAudioData(Uint8Array.from(atob('AUDIO_BYTES'), c => c.charCodeAt(0)).buffer);
+      source = context.createBufferSource();
+      source.buffer = buffer;
+      source.connect(context.destination);
+      source.onended = () => {
+        source.disconnect(); source = null;
+        button.textContent = 'Replay excerpt';
+        button.setAttribute('aria-label', 'Replay TITLE');
+        timer.textContent = '0:00 / 0:20';
+      };
+      started = context.currentTime;
+      source.start();
+      button.textContent = 'Stop';
+      button.setAttribute('aria-label', 'Stop TITLE');
+      status.textContent = '';
+      tick();
+    } catch {
+      status.textContent = 'Playback unavailable. Use the full recording link.';
+    } finally { button.disabled = false; }
+  };
+})();
+</script>
