@@ -855,11 +855,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     const [a, b] = s.roster.mercs;
     s.roster.relics.push(relic('r1', 3));
     run(s, { t: 'giveRelic', relic: 'r1', unit: a!.id });
-    week(s); // D-1179: given this week, it works from the next
-    const h1 = raw(s);
-    expect(h1).toBe(h0);
-    s.week++; // the next week (this file's week() reads the rules, it does not turn the week)
-    week(s);
+    week(s); // D-1103 point 1033: given, it works at once
     expect(raw(s)).toBe(h0 + 3 * P.prestige.perRelicStar);
     run(s, { t: 'giveRelic', relic: 'r1', unit: b!.id });
     expect(s.tally.place).toBe(1);

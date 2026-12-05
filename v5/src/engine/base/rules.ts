@@ -140,8 +140,8 @@ export const canHoldRelic = (s: GameState, unit: string): boolean => relicHolder
 export const relicOf = (s: GameState, unit: string): Relic | undefined => s.roster.relics.find(r => r.holder === unit);
 /** The unit holding a relic, if any. */
 export const holderOf = (s: GameState, r: Pick<Relic, 'holder'>): Merc | undefined => (r.holder ? allUnits(s).find(u => u.id === r.holder) : undefined);
-/** D-1179 (D-1103 point 701): a relic given works from the next week's start: the week after the one it was given in. */
-export const worksFrom = (r: Pick<Relic, 'given'>): number => (r.given ?? 0) + 1;
+/** D-1103 point 1033 (was point 701's next week): a relic given works at once, from the week it was given in. */
+export const worksFrom = (r: Pick<Relic, 'given'>): number => r.given ?? 0;
 /** Does a held relic work this week (its holder can hold it and the week it was given is past)? */
 export const relicWorks = (s: GameState, r: Relic): boolean => !!r.holder && s.week >= worksFrom(r) && canHoldRelic(s, r.holder);
 /** The relics that work now (they count for Prestige, the Museum and the unit's effect and Morale). */

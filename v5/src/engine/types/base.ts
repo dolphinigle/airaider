@@ -213,7 +213,7 @@ export type BaseCommand =
   | { t: 'accessMode'; need: string; good: string; mode: AccessMode } // D-1189: a good's Everyone / Nobody / Custom on a need's tab
   | { t: 'accessRecruits'; need: string; good: string; on: boolean } // D-1189: under Custom, whether units joining later get the good
   | { t: 'bestFit'; skip?: string[] }                              // D-1103 point 1009: the Relic menu's Best fit moves at once (skip: pinned units)
-  | { t: 'giveRelic'; relic: string; unit: string }               // D-1179: the Relic menu: give a unit a relic (its own back to the stock; a relic another holds moves); it works from next week
+  | { t: 'giveRelic'; relic: string; unit: string }               // D-1179: the Relic menu: give a unit a relic (its own back to the stock; a relic another holds moves); it works at once (D-1103 point 1033)
   | { t: 'takeRelic'; relic: string }                              // D-1179: take a held relic off, back to the stock (it stops at once)
   | { t: 'theme'; building: string; text: string };                // free text, AI only; outside choices() (ui-ai.md Open details)
 

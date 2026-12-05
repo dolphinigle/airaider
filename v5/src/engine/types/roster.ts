@@ -197,7 +197,7 @@ export interface Relic {
   value: number;           // its intrinsic value (the ticket's, whole): its price and its Value star (the mod types it opens)
   mods: RelicMod[];        // D-1237: filled slots (P.relic.slots at most), each at its own star; the rest are empty, open to an exalt orb
   holder: string | null;   // D-1179: the unit holding it (null: in the stock): the ONE source of truth for who holds a relic (base's relicOf reads it)
-  given?: number;          // D-1179: the week it was given; it works from the next week's start (base's relicWorks)
+  given?: number;          // D-1179: the week it was given; it works at once (D-1103 point 1033, base's relicWorks)
   text: string;            // its ticket's line, or the AI's flavor line
   found?: { week: number }; // D-0630: the week it was found (the report's rare-relic note); absent for a prize
 }

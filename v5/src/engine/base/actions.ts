@@ -569,7 +569,7 @@ const dimText = (d: { label: string; eff: number }[]): string => (d.length ? ` (
  * number>: the menu reopens on it, its stock sorted by the effect each relic would give it), take a held relic off (rtk<relic's
  * number>), sell a relic (rsl<relic's number>, the Market's price; a held one comes off) and reveal a relic Unknown (rid<ticket's number>).
  * With a unit picked: give it each relic it does not hold (rgv<relic's number>: from the stock, or moved off another unit; its own goes
- * back to the stock), best first, and take its own off. A relic given works from next week (D-1103 point 701). D-1237: pick a relic
+ * back to the stock), best first, and take its own off. A relic given works at once (D-1103 point 1033; was next week, point 701). D-1237: pick a relic
  * (rpr<relic's number>) for its orb uses and hunts (relicOrbChoices). Ids stay stable as the lists change (E-0039 playtest r4).
  */
 export function relicChoices(s: GameState): Choice[] {
@@ -586,7 +586,7 @@ export function relicChoices(s: GameState): Choice[] {
     for (const f of relicsFor(s, unit)) {
       const p = projectDims(withHolder(s, f.relic.id, unit.id), 0), own = relicOf(s, unit.id);
       const from = f.holder ? ` (off ${f.holder.name})` : '', swap = own ? `; ${own.name} goes back to the stock` : '';
-      out.push({ id: `rgv${idNum(f.relic.id)}`, label: `Give ${unit.name} ${relicForLine(f)}${from}${swap}; works from week ${s.week + 1}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'giveRelic', relic: f.relic.id, unit: unit.id }, preview: { ...p, gain: f.power } });
+      out.push({ id: `rgv${idNum(f.relic.id)}`, label: `Give ${unit.name} ${relicForLine(f)}${from}${swap}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'giveRelic', relic: f.relic.id, unit: unit.id }, preview: { ...p, gain: f.power } });
     }
     const own = relicOf(s, unit.id);
     if (own) out.push(takeOff(own.id, own.name, unit.name), pickRelic(own));
@@ -988,7 +988,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       for (const m of moves) applyBaseCommand(s, { t: 'giveRelic', relic: m.relic.id, unit: m.unit.id }, ev);
       return;
     }
-    case 'giveRelic': { // D-1179: the Relic menu; the unit's own relic back to the stock; a relic another holds moves; it works from next week
+    case 'giveRelic': { // D-1179: the Relic menu; the unit's own relic back to the stock; a relic another holds moves; it works at once (point 1033)
       // D-1103 point 1009: sent straight from the GUI's ranked list (outside the listed choices), so it checks the phase itself
       const r = s.roster.relics.find(x => x.id === cmd.relic), u = allUnits(s).find(x => x.id === cmd.unit);
       if (s.phase !== 'plan') return err(ev, 'Relics are given while planning.');
@@ -999,7 +999,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (cur) { cur.holder = null; delete cur.given; }
       if (!r.holder) tally(s, 'place'); // moving a held relic is not progress (D-0292: no reward for rotating)
       r.holder = u.id; r.given = s.week;
-      info(ev, `${u.name} holds ${r.name}${was ? ` (from ${was.name})` : ''}${cur ? `; ${cur.name} goes back to the stock` : ''}. It works from week ${s.week + 1}.`);
+      info(ev, `${u.name} holds ${r.name}${was ? ` (from ${was.name})` : ''}${cur ? `; ${cur.name} goes back to the stock` : ''}. It works at once.`); // D-1103 point 1033
       return u.thrall ? undefined : bark(s, u, 'gift', ev); // D-0626: given a relic
     }
     case 'takeRelic': {

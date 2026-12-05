@@ -76,7 +76,7 @@ describe('D-1179: the Relic menu and the one relic a unit holds', () => {
     expect(send(s, { t: 'giveRelic', relic: 'r900', unit: t.id }).s.roster.relics[0]!.holder).toBe(t.id);
   });
 
-  it('a relic given works from the next week (its mods, Morale); taking it off stops it at once', () => {
+  it('a relic given works at once (its mods, Morale; D-1103 point 1033); taking it off stops it at once', () => {
     let s = withReliquary(9);
     const m = s.roster.mercs[0]!;
     m.skills.Cooking = { star: 2, level: 3, xp: 0 };
@@ -84,16 +84,11 @@ describe('D-1179: the Relic menu and the one relic a unit holds', () => {
     const lv = skillLevel(m, 'Cooking'), dex = attrTenths(m, 'DEX');
     s.screen = { name: 'relics', id: m.id, from: 'base' };
     const give = choices(s).find(c => c.cmd.t === 'giveRelic' && c.cmd.relic === 'r910')!;
-    expect(give.label).toMatch(new RegExp(`works from week ${s.week + 1}`));
+    expect(give.label).not.toMatch(/works from week/);
     s = send(s, give.cmd).s;
     const r = s.roster.relics[0]!;
     expect([r.holder, r.given]).toEqual([m.id, s.week]);
-    expect(relicWorks(s, r)).toBe(false);
-    expect(s.roster.mercs[0]!.worn).toBeUndefined();
-    expect(relicMorale(s, s.roster.mercs[0]!)).toBe(0);
-    expect(relicFor(s, m, r).works).toBe(s.week + 1);
-    s = { ...s, week: s.week + 1 };
-    syncWorn(s);
+    expect(relicFor(s, m, r).works).toBeNull();
     const n = s.roster.mercs[0]!;
     expect(relicWorks(s, r)).toBe(true);
     expect(n.worn?.relic).toBe('r910');

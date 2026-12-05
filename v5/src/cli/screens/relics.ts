@@ -30,7 +30,7 @@ export const RELICS: Render = s => {
     return [
       `Relics for ${unit.name} (${unit.thrall ? 'thrall' : 'merc'})`,
       `  Holds: ${own ? relicForLine(relicFor(s, unit, own)) : 'nothing'}`,
-      list.length ? '  Give it one (best first; a relic given works from next week, rgv<n>):' : '  No other relic owned.',
+      list.length ? '  Give it one (best first; a relic given works at once, rgv<n>):' : '  No other relic owned.',
       ...list.map((f, i) => `   ${String(i + 1).padStart(2)}. ${relicForLine(f)}${f.holder ? ` · held by ${f.holder.name}` : ''}`),
     ];
   }
