@@ -14,7 +14,7 @@ import type { Command, Difficulty, GameState, Merc, TallyKey, WeekLog } from '..
 import { BASIC_NEEDS, BUILDINGS, DREADS, JOBS, NEEDS } from '../engine/data';
 import { NEED_OF, goodLevel, workerWp } from '../engine/base';
 import { goodValue, isDread, isProduction, itemDrawShare, itemPoints, rationDraw, needItems } from '../engine/base/tree';
-import { controlShare, defianceSum, freeCells, freeRooms, levelsLost, manpowerFits, manpowerLimit, manpowerUsed, moraleNeed, supported } from '../engine/index'; // D-0813: the manpower table
+import { controlShare, defianceSum, freeCells, freeRooms, manpowerOver, manpowerFits, manpowerLimit, manpowerUsed, moraleNeed, supported } from '../engine/index'; // D-0813: the manpower table
 import { squadLevel } from '../engine/quest/board';
 import { writeFileSync } from 'node:fs';
 import { fork } from 'node:child_process';
@@ -489,8 +489,8 @@ function unitsTable(runs: SeedRun[]): string {
   return lines.join('\n');
 }
 
-/** D-0813, D-0815, D-0812 point 3: one week's manpower: used and the limit; full (no merc fits under it); D-0840: the levels the
- *  overage takes off (0 within the limit); blocked (E-0355: a met recruit waits while no merc fits: the limit no longer blocks a hire,
+/** D-0813, D-0815, D-0812 point 3: one week's manpower: used and the limit; full (no merc fits under it); D-1103 point 1031: the
+ *  points over, who must idle (0 within the limit); blocked (E-0355: a met recruit waits while no merc fits: the limit no longer blocks a hire,
  *  D-0839, but the auto-player holds to it); rooms full (no free room though the limit would let one more merc in); the Thrall masters
  *  Control they gave last week, the thralls' Defiance and the share of their Terror held (D-1063). */
 interface ManSeen { used: number; limit: number; full: boolean; lost: number; blocked: boolean; roomsFull: boolean; cellsFull: boolean; masters: number; thralls: number; share: number }
@@ -499,7 +499,7 @@ function manSeen(s: GameState): ManSeen {
   const blocked = full && s.roster.met.some(m => !m.captive), roomsFull = !full && freeRooms(s) <= 0;
   // E-0357 (D-0854): the cells full with a captive waiting in the pens while the limit would take one more thrall
   const cellsFull = !!s.base.buildings['Prison'] && manpowerFits(s, 'thrall') && freeCells(s) <= 0 && s.roster.pens.length > 0;
-  return { used: manpowerUsed(s), limit: manpowerLimit(s), full, lost: levelsLost(s), blocked, roomsFull, cellsFull, masters, thralls, share: controlShare(s.base.control ?? 0, defianceSum(s)) };
+  return { used: manpowerUsed(s), limit: manpowerLimit(s), full, lost: manpowerOver(s), blocked, roomsFull, cellsFull, masters, thralls, share: controlShare(s.base.control ?? 0, defianceSum(s)) };
 }
 /** The manpower table: each seed at weeks 20 / 60 / 120 / 240 (used / limit, masters / thralls, handled share), weeks at the limit,
  *  D-0840: weeks over it and the most points over. */

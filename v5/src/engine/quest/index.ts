@@ -12,7 +12,7 @@ import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../
 import { err, findMerc, idNum, tally } from '../util';
 import { power, restOfRun } from '../fight';
 import { dealtStar, downText, captiveMarketTicket, lookFor, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, prepareUnit, sellables, sellThing } from '../roster';
-import { CAPTIVE_MARKET, awayCost, buildingOutput, buyGoods, buyWhy, resting, stallCost, stallGoods, stallUnit } from '../base';
+import { CAPTIVE_MARKET, awayCost, buildingOutput, buyGoods, buyWhy, resting, stallCost, stallGoods, stallUnit, workBlock, workFits } from '../base';
 import { starText } from '../text';
 import { isLoaned } from '../contracts/read';
 import { TARGET_KINDS, checkStakeText, makeBoard, questGold, rewardText, targetingOpen } from './board';
@@ -115,7 +115,7 @@ export function questChoices(s: GameState): Choice[] {
         if (at >= 0) {
           out.push({ id: `x${n}`, label: `Remove ${m.name}`, group: 'squad', cmd: { t: 'squad', unit: m.id, op: 'remove' } });
           if (at > 0) out.push({ id: `u${n}`, label: `Move ${m.name} up to slot ${at}`, group: 'squad', cmd: { t: 'squad', unit: m.id, op: 'up' } });
-        } else if (plan.squad.length < sel.size) {
+        } else if (plan.squad.length < sel.size && workFits(s, m)) { // D-1103 point 1031: only the manpower limit's worth works
           out.push({ id: `a${n}`, label: `Add ${m.name} (Power ${power(s, m)}, HP ${m.hp}/${maxHp(m)}, injuries ${m.injuries.length}/${P.roster.maxInjuries}; a down: ${downText(m, dealtStar(sel))})`, group: 'squad', cmd: { t: 'squad', unit: m.id, op: 'add' }, preview: { power: power(s, m), injuries: m.injuries.length, hp: m.hp, maxHp: maxHp(m) } });
         }
       }
@@ -163,7 +163,7 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
     }
     case 'squad': {
       const at = plan.squad.indexOf(cmd.unit);
-      if (cmd.op === 'add' && at < 0) { plan.squad.push(cmd.unit); bark(s, findMerc(s, cmd.unit), 'quest', ev); } // D-0625; its item slot starts empty (the designer 2026-11-20)
+      if (cmd.op === 'add' && at < 0) { const m = findMerc(s, cmd.unit); if (m && !workFits(s, m)) return err(ev, workBlock(s, m)); plan.squad.push(cmd.unit); bark(s, m, 'quest', ev); } // point 1031 // D-0625; its item slot starts empty (the designer 2026-11-20)
       if (cmd.op === 'remove' && at >= 0) { plan.squad.splice(at, 1); trimPack(s); }
       if (cmd.op === 'up' && at > 0) [plan.squad[at - 1], plan.squad[at]] = [plan.squad[at]!, plan.squad[at - 1]!];
       return;
@@ -171,7 +171,7 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
     case 'fillSquad': {
       const size = q.board.find(x => x.id === plan.quest)?.size ?? 0;
       const free = autoOrder(s, goers(s).filter(m => !plan.squad.includes(m.id))); // as the board's odds pick (shownSquad)
-      while (plan.squad.length < size && free.length) plan.squad.push(free.shift()!.id); // item slots start empty
+      while (plan.squad.length < size && free.length) { const m = free.shift()!; if (workFits(s, m)) plan.squad.push(m.id); } // item slots start empty; point 1031: within the manpower limit
       return;
     }
     case 'packItem': applyPack(s, cmd.unit, cmd.item, ev); return;

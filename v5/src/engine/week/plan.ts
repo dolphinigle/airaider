@@ -16,7 +16,7 @@ import { P } from '../params';
 import { convertWarning, maxHp } from '../roster';
 import { calendarView } from '../calendar';
 import { allUnits, findUnit } from '../util';
-import { TORTURE, controlView, controlWarning, levelsLost, manpowerOver, overWarning } from '../base/manpower';
+import { TORTURE, controlView, controlWarning, manpowerLimit, manpowerOver, overWarning } from '../base/manpower';
 
 export type PlanKind = 'quest' | 'loan' | 'teach' | 'study' | 'work' | 'rest' | 'idle';
 /** `building`/`job`: where a unit works or rests (its home Job), for the GUI's building badge (the same as `what` says). */
@@ -81,9 +81,9 @@ export function weekPlan(s: GameState): WeekPlan {
   // D-1063: the thralls' Defiance over Control this week as planned (too few Thrall masters home): every thrall's Terror falls to the share
   const underHeld = controlWarning(s);
   if (underHeld) { const v = controlView(s); warnings.push({ text: underHeld, fix: { screen: 'building', id: TORTURE, label: `Open ${TORTURE}` }, kind: 'control', building: TORTURE, n: Math.round(v.control * 10) / 10, of: Math.round(v.defiance * 10) / 10 }); }
-  // D-0840: over the manpower limit: every unit supports fewer levels while it lasts (n: points over, of: the levels lost)
+  // D-1103 point 1031: over the manpower limit: only the limit's worth works (n: points over, of: the limit)
   const over = overWarning(s);
-  if (over) warnings.push({ text: over, fix: { screen: 'prestige', label: 'Prestige' }, kind: 'manpower', n: manpowerOver(s), of: levelsLost(s) });
+  if (over) warnings.push({ text: over, fix: { screen: 'prestige', label: 'Prestige' }, kind: 'manpower', n: manpowerOver(s), of: manpowerLimit(s) });
   const cal = calendarView(s);
   if (cal.forecast) warnings.push({ text: cal.forecast, fix: { screen: 'stock', label: 'Stock' }, kind: 'forecast', n: cal.next?.inWeeks ?? 0 });
   const idleIds = idleUnits(s), idle = idleIds.map(id => findUnit(s, id)?.name ?? id);

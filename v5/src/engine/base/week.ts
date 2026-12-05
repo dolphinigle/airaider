@@ -6,7 +6,7 @@ import { P } from '../params';
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, LEAVE_NEEDS, NEED_BUILDING, NEEDS, needName, type LeaveNeed } from '../data';
 import type { AccessMode, BuildingState, FlowLine, GoodAccess, GameEvent, GameState, Merc, PrestigeDetail, TilePlan, WorkLine, Wp } from '../types';
 import { allUnits, round1 } from '../util';
-import { injuryFee, injuryLabel, overLost, supported, worstInjury } from '../roster';
+import { injuryFee, injuryLabel, supported, worstInjury } from '../roster';
 import { drainMult, needFree, outputMult } from '../events/read';
 import { needsMult } from '../difficulty'; // FT-036 (D-1103 point 971): the setting scales what a basket draws
 import { loanedOut } from '../contracts/read';
@@ -20,7 +20,7 @@ import { PIT } from '../roster';
 import { buildingWp, outputToggles, servicePoints, staffOf, staffTerror, toggleLevel, toggleShown, toggleUnits, toggleWork, wpCtx } from './wp';
 import { unlockedGoods } from './tiles';
 import { claimRungs, manpowerAt, rungsPaid, rungsReached } from './ladder';
-import { TORTURE, mpText, syncOver, weekControlShare } from './manpower';
+import { TORTURE, mpText, syncIdle, weekControlShare } from './manpower';
 import { moodletMorale } from '../relations/moodlets';
 import { LIFT_NODE, NEED_OF, OWN_NODE, PRISON, WORK_ORDER, goodValue, inputUnits, isDread, itemDrawShare, itemPoints, rationDraw, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
 export { needItems };
@@ -666,7 +666,7 @@ export const traitMoraleOf = (m: { traits: { name: string }[]; level: number }):
 /** An unmet basic need's Morale (D-0546: P.morale.unmetPenalty); `level` unused (one fixed size, D-1045). */
 export const unmetPenaltyOf = (need: string, _level?: number): number => P.morale.unmetPenalty[need] ?? 0;
 export function setMorale(s: GameState, ev: GameEvent[]): void {
-  syncOver(s); // D-0840: the week's leavers and rungs paid move the overage before the levels are read
+  syncIdle(s); // D-1103 point 1031: the week's rungs lost keep the work within the manpower limit
   const held = weekControlShare(s); // D-1063: the thralls' Terror at Control / their summed Defiance (at most 1)
   for (const m of allUnits(s)) {
     let v = Object.values(m.needs).reduce((a, b) => a + b, 0) + relicMorale(s, m);
@@ -678,8 +678,8 @@ export function setMorale(s: GameState, ev: GameEvent[]): void {
     m.morale = Math.round(v * 100) / 100;
     const before = m.moraleLevel;
     m.moraleLevel = moraleLevelFor(m.morale, m.thrall ? P.morale.terrorForLevel ?? P.morale.forLevel : P.morale.forLevel); // D-1060: Terror's own table
-    const lv = supported(m), was = supported(m, before), lost = overLost(m); // D-0840: the level it supports after the manpower overage
-    ev.push({ t: 'morale', unit: m.id, morale: m.morale, level: lv, text: `${m.name}: ${m.thrall ? 'Terror' : 'Morale'} ${round1(m.morale)}${m.thrall && held < 1 - EPS ? ` (at ${Math.round(held * 100)}%: Control short of the thralls' Defiance)` : ''} (supports Lv ${lv}${lost ? `, ${lost} fewer: over the manpower limit` : ''}${lv !== was ? `, was ${was}` : ''}).` });
+    const lv = supported(m), was = supported(m, before);
+    ev.push({ t: 'morale', unit: m.id, morale: m.morale, level: lv, text: `${m.name}: ${m.thrall ? 'Terror' : 'Morale'} ${round1(m.morale)}${m.thrall && held < 1 - EPS ? ` (at ${Math.round(held * 100)}%: Control short of the thralls' Defiance)` : ''} (supports Lv ${lv}${lv !== was ? `, was ${was}` : ''}).` });
   }
 }
 

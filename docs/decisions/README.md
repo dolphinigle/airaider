@@ -716,7 +716,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0837](D-0837-unit-art-the-bulge-has-two-settings-none-or-large-very-large.md) | Unit art: the bulge has two settings, none or large; very large is dropped | superseded → D-0838 | designer | 2026-11-16 |
 | [D-0838](D-0838-unit-art-a-third-of-the-bara-musclegut-and-bear-men-carry-th.md) | unit art: a third of the bara, musclegut and bear men carry the large bulge, not half | accepted | designer | 2026-11-16 |
 | [D-0839](D-0839-the-manpower-limit-is-a-soft-cap-with-a-heavy-penalty.md) | The manpower limit is a soft cap, as in Stellaris; going over it carries a heavy penalty | accepted, amended by D-1074 | designer | 2026-11-16 |
-| [D-0840](D-0840-over-the-manpower-limit-morale-supports-fewer-levels.md) | Over the manpower limit, everyone's Morale (Terror) supports fewer levels; not a Prestige penalty | accepted | claude | 2026-11-16 |
+| [D-0840](D-0840-over-the-manpower-limit-morale-supports-fewer-levels.md) | Over the manpower limit, everyone's Morale (Terror) supports fewer levels; not a Prestige penalty | superseded → D-1242 | claude | 2026-11-16 |
 | [D-0841](D-0841-one-thrall-master-and-four-thralls-count-as-four-mercs.md) | One Thrall master and four thralls count as four mercs of manpower; the thrall's 0.75 already gives that | superseded → D-0843 | designer | 2026-11-16 |
 | [D-0842](D-0842-every-job-is-labelled-with-who-can-take-it.md) | Every Job is labelled with who can take it: mercs or thralls, mercs only, thralls only | accepted, amended by D-0844 | designer | 2026-11-16 |
 | [D-0843](D-0843-a-thrall-counts-half-a-merc-of-manpower.md) | A thrall counts half a merc of manpower: one Thrall master and four thralls take three mercs' worth | accepted | designer | 2026-11-16 |
@@ -724,7 +724,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0845](D-0845-the-recruiter-trader-broker-steward-and-trainers-are-mercs-only.md) | The Recruiter, the Trader, the Broker, the Steward and the Trainers are mercs only | accepted, amended by D-1096 | designer | 2026-11-16 |
 | [D-0846](D-0846-balance-pass-e-0355-habits-materials-hard-gold-levels.md) | "Balance pass E-0355: the auto-player's habits for the Torture Chamber, the masters and the Forge; Materials 20, hard 2.8, gold-level growth 1.15" | accepted | claude | 2026-11-16 |
 | [D-0847](D-0847-the-manpower-limit-is-8-and-0-4-a-prestige-rung.md) | The manpower limit is 8 + 0.4 a Prestige rung | accepted | claude | 2026-11-16 |
-| [D-0848](D-0848-over-the-limit-costs-6-levels-a-point-as-built.md) | Over the manpower limit costs 6 supported levels a point; how the soft cap is built | accepted | claude | 2026-11-16 |
+| [D-0848](D-0848-over-the-limit-costs-6-levels-a-point-as-built.md) | Over the manpower limit costs 6 supported levels a point; how the soft cap is built | superseded → D-1242 | claude | 2026-11-16 |
 | [D-0849](D-0849-decay-raised-perishable-5-gold-2-goods-half-a-percent.md) | Decay raised to 5% a week for perishables, 2% for gold, 0.5% for other goods | superseded → D-0850 | designer | 2026-11-16 |
 | [D-0850](D-0850-decay-3-perishable-2-gold-half-a-percent-goods.md) | Decay at 3% a week for perishables, 2% for gold, 0.5% for other goods | accepted | designer | 2026-11-16 |
 | [D-0851](D-0851-thrall-cells-scale-like-the-dorms.md) | Thrall cells scale like the merc dorms: 4 at build, then 8 / 12 / 15 / 17 | superseded → D-0852 | designer | 2026-11-16 |
@@ -1096,4 +1096,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1239](D-1239-keep-the-terrain-music-playing-for-the-whole-watched-quest-i.md) | Keep the terrain music playing for the whole watched quest in v5 | accepted, amended by D-1240 | designer | 2026-12-04 |
 | [D-1240](D-1240-fifty-base-pieces-per-season-and-mapped-adaptive-quest-music.md) | Fifty base pieces per season and mapped adaptive quest music | accepted, amended by D-1241 | designer | 2026-12-04 |
 | [D-1241](D-1241-quest-exploration-and-combat-use-distinct-tracks-with-indepe.md) | Quest exploration and combat use distinct tracks with independent resume positions | accepted | designer | 2026-12-04 |
+| [D-1242](D-1242-over-the-manpower-limit-only-the-limit-s-worth-of-units-work.md) | Over the manpower limit only the limit's worth of units works, the rest idle | accepted | designer | 2026-12-05 |
 <!-- index:end -->

@@ -15,7 +15,7 @@ import { GOODS, type SkillName } from '../data';
 import type { CaptiveOffer, Choice, ContractsCommand, ContractsState, GameEvent, GameState, LoanOffer, Merc, Offer, OfferKind, Relic, RelicOffer, SupplyOffer } from '../types';
 import { chance, int, pick, weighted } from '../rng';
 import { err, findMerc, hashPick, idNum, newId, round1, tally } from '../util';
-import { activeNodes, activeTier, buildingEff, dropLessons, goodValue, holderOf, homeJobsOf, lessonsOf, ownGoods, resting, unlockedGoods } from '../base';
+import { activeNodes, activeTier, workBlock, workFits, buildingEff, dropLessons, goodValue, holderOf, homeJobsOf, lessonsOf, ownGoods, resting, unlockedGoods } from '../base';
 import { worldLevel, worldSquad } from '../quest/board';
 import { baseLevel, captivePrice, gainSkillXp, goneCard, organicXp, pensOpen, thingPrice } from '../roster';
 import { OFFICE, loansOf, offerById } from './read';
@@ -105,7 +105,7 @@ export const supplyUnit = (g: string): number => goldValue(g) * supplyMultOf(g);
 /** The mercs who can take a loan now: BASE skill at the ask or better, at home (not in the planned squad, not on another loan, not resting as a Patient). */
 export function loanCandidates(s: GameState, o: LoanOffer): Merc[] {
   const taken = new Set(loansOf(s).filter(x => x.id !== o.id).map(x => x.unit));
-  return s.roster.mercs.filter(m => baseLevel(m, o.skill as SkillName) >= o.level && !s.quest.plan.squad.includes(m.id) && !taken.has(m.id) && !resting(s, m.id)); // D-0859's lock went with the Warden (D-1188); a locked Warden stays home
+  return s.roster.mercs.filter(m => baseLevel(m, o.skill as SkillName) >= o.level && !s.quest.plan.squad.includes(m.id) && !taken.has(m.id) && !resting(s, m.id) && workFits(s, m)); // D-0859's lock went with the Warden (D-1188); a locked Warden stays home
 }
 
 
@@ -367,6 +367,7 @@ export function applyContractsCommand(s: GameState, cmd: ContractsCommand, ev: G
   if (o.kind === 'captive' || o.kind === 'relic') return sellToOffer(s, o, cmd, ev);
   if (o.kind === 'loan') {
     const m = findMerc(s, cmd.unit ?? '');
+    if (m && !workFits(s, m)) return err(ev, workBlock(s, m)); // D-1103 point 1031: only the manpower limit's worth works
     if (!m || !loanCandidates(s, o).some(x => x.id === m.id)) return err(ev, 'That merc cannot take this loan.');
     o.status = 'accepted';
     o.unit = m.id;

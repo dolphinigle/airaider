@@ -197,7 +197,6 @@ export function applyToPens(s: GameState, cmd: { t: 'toPens'; unit: string }, ev
   ro.thralls = ro.thralls.filter(x => x.id !== t.id);
   Object.assign(t, { thrall: false, captive: true, morale: 0, needs: {}, moraleLevel: 1, joined: s.week });
   t.obedience ??= { star: unitStar(t), level: 1, xp: 0 };
-  delete t.over;
   t.hp = maxHp(t);
   ro.pens.push(t);
   tally(s, 'toPens');

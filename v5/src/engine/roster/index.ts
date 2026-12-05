@@ -181,15 +181,13 @@ export function wage(m: Merc): number {
 }
 
 /**
- * D-0390, D-0840: THE level a unit's Morale (a thrall's Terror) supports now: what its score supports (`own`: the stored
- * moraleLevel, or the score's own level), less the levels the manpower overage takes (m.over, kept by base's syncOver), floor Lv 1.
+ * D-0390: THE level a unit's Morale (a thrall's Terror) supports now: what its score supports (`own`: the stored moraleLevel, or the
+ * score's own level), floor Lv 1 (D-1103 point 1031: the manpower overage no longer takes levels; it idles units instead).
  * Every reader of "the level Morale supports" (the skill cap, the working level, the XP bar, the screens) goes through here.
  */
-export const supported = (m: Merc, own: number = m.moraleLevel): number => Math.max(1, own - overLost(m));
-/** D-0840: the levels the manpower overage takes off this unit now (0 within the limit; a captive none). */
-export const overLost = (m: Merc): number => (m.captive ? 0 : (m.over ?? 0));
-/** D-0298, D-0840: the Morale (Terror) Lv `level` needs now: the table's figure, as many levels up as the overage takes (Infinity past the table). */
-export const moraleNeed = (m: Merc, level: number): number => levelTable(m)[level + overLost(m)] ?? Infinity;
+export const supported = (m: Merc, own: number = m.moraleLevel): number => Math.max(1, own);
+/** D-0298: the Morale (Terror) Lv `level` needs now: the table's figure (Infinity past the table). */
+export const moraleNeed = (m: Merc, level: number): number => levelTable(m)[level] ?? Infinity;
 /** D-1060: a thrall's Terror reads its own table (derived from a thrall's upkeep, as Morale's is from a merc's); a merc's Morale P.morale.forLevel. */
 export const levelTable = (m: Pick<Merc, 'thrall'>): number[] => (m.thrall ? P.morale.terrorForLevel ?? P.morale.forLevel : P.morale.forLevel);
 /** D-0390: the highest level a unit's Morale (a thrall's Terror) supports now, from its score, through `supported`. */
@@ -278,10 +276,10 @@ export function xpBar(m: Merc): XpBar {
   const needMorale = maxed ? null : (Number.isFinite(moraleNeed(m, sk.level + 1)) ? moraleNeed(m, sk.level + 1) : null);
   const full = !maxed && sk.xp >= need - 1e-9, frozen = !maxed && sk.level > top;
   const blocked = !maxed && (frozen || (full && sk.level >= top));
-  const stat = m.thrall ? 'Terror' : 'Morale', lost = overLost(m), over = lost ? ` (${lost} fewer: over the manpower limit)` : ''; // D-0840
+  const stat = m.thrall ? 'Terror' : 'Morale';
   const capped = obedienceCap(m) <= sk.level && obedienceCap(m) <= support;
-  const why = frozen ? `XP stops: ${stat} ${round1(m.morale)} supports Lv ${support}${over}, below Lv ${sk.level}`
-    : blocked ? (capped ? `bar full and held: Obedience ${obedienceCap(m)} holds the skills at Lv ${obedienceCap(m)}` : needMorale == null ? `bar full and held: no ${stat} reaches Lv ${sk.level + 1} while over the manpower limit` : `bar full and held: Lv ${sk.level + 1} needs ${stat} ${needMorale}${lost ? ' while over the manpower limit' : ''}, has ${round1(m.morale)}`)
+  const why = frozen ? `XP stops: ${stat} ${round1(m.morale)} supports Lv ${support}, below Lv ${sk.level}`
+    : blocked ? (capped ? `bar full and held: Obedience ${obedienceCap(m)} holds the skills at Lv ${obedienceCap(m)}` : `bar full and held: Lv ${sk.level + 1} needs ${stat} ${needMorale ?? '-'}, has ${round1(m.morale)}`)
     : '';
   return { xp: sk.xp, need: maxed ? null : need, full, frozen, blocked, support, needMorale, why };
 }

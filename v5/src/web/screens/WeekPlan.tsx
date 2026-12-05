@@ -45,7 +45,7 @@ function head(w: PlanWarning): { icon: string; title: string; tone: 'bad' | 'war
     case 'squad': return { icon: '⚔️', title: `${w.n ?? 0}/${w.of ?? 0}`, tone: 'bad' };
     case 'offers': return { icon: '📜', title: `${w.n ?? 0} expire`, tone: 'warn' };
     case 'prestige': return { icon: '◆', title: `${w.dims?.length ?? 0} dim`, tone: 'warn' };
-    case 'manpower': return { icon: '👥', title: `Over by ${mpText(w.n ?? 0)}: everyone −${w.of ?? 0} Lv`, tone: 'bad' };
+    case 'manpower': return { icon: '👥', title: `${mpText(w.n ?? 0)} must idle`, tone: 'bad' };
     case 'ward': return { icon: '⛓', title: 'No room', tone: 'warn' }; // D-0857: a converted captive waits for a cell or room
     case 'tiles': return { icon: '⚒️', title: '+ Tile', tone: 'bad' }; // D-1103 point 999: red // D-1154: work past the tiles
   }

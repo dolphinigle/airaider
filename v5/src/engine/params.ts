@@ -584,10 +584,8 @@ export const P = {
     // D-0813, D-0815: the overall manpower limit (mercs + base.thrallHousing x thralls) = base + the manpower of every ladder rung paid
     // (ladder.rungs; never falls). `base` is the limit before any rung, the balancer's with the rungs (the key table's Lv 1 manpower is 3;
     // 8 is D-0847's, E-0355: rooms pace the opening, the limit the mid-game).
-    // D-0839, D-0840: a soft cap: while over it, every merc's Morale and every thrall's Terror supports ceil(points over x overLevels) levels fewer (floor Lv 1).
-    // overLevels 6 (E-0356: on this tree, at 5 a company kept one point over was not the worse game on every golden seed by week 60; at 8 it
-    // sat at work Lv 1; at 6 it is worse on every seed, quest gold 6% to 41% lower, no wipe)
-    manpower: { base: 5, overLevels: 6 },
+    // D-0839: a soft cap, no join blocked; D-1103 point 1031: over it only the limit's worth of units works (a seat, the squad, a loan), the rest idle
+    manpower: { base: 5 },
     // the designer's, D-1103 point 612: "not having enough prestige causing manpower issues have a grace period. the grace period is 3
     // weeks, and 1 week of grace period is refilled every 12 weeks to prevent abuse." and "actually its for prestige overall, not just
     // pretigse -> manpower". A week the company is Prestige-short (in use over held, or held under a paid manpower rung) spends one

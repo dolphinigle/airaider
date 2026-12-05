@@ -6,7 +6,7 @@ import { seedRng } from './rng';
 import type { Choice, Command, CommandTag, GameEvent, GameState, NewGameOpts, StepResult } from './types';
 import { clone, cmdKey, err } from './util';
 import { applyWeekCommand, settle, weekChoices } from './week';
-import { applyBaseCommand, baseChoices, hasEff, houseUnit, isHousing, newBase, recountPrestige, syncOver, syncWorn } from './base';
+import { applyBaseCommand, baseChoices, hasEff, houseUnit, isHousing, newBase, recountPrestige, syncIdle, syncWorn } from './base';
 import { applyRosterCommand, newRoster, rosterChoices, starters } from './roster';
 import { applyQuestCommand, latchSquad, makeBoard, newQuestState, questChoices } from './quest';
 import { BROKER, OFFICE, applyContractsCommand, brokerChoices, contractsChoices, dealBoard, dealBroker, newContracts } from './contracts';
@@ -56,7 +56,7 @@ export {
   INJURY_STARS, dealtStar, downCostText, downText, injuryCap, injuryFee, injuryLabel, injuryStarText, injuryTenths, worstInjury, // D-1112 (roster/injury.ts)
   INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, captiveMarketOpen, captiveMarketTicket, buildingTicketOdds, meanTicketStar, ticketIr, gendersWord, innLookFor, innLooks, innSeek, innSeekOpen, innLeans, kinLeans, kinOf, kinOpen, kinStrength, kinStrengths, kinWords, lookFor, looksLines, seekLeans, seekOf, seekOpen, timesText, // D-0669, D-0690, D-0939: the Inn's notices
   ARCHETYPES, archetypeName, artTable, LORE_MAX, NAME_MAX, SHOWN_MAX, bodyTypesFor, // D-1216, D-1103 point 1002: the player's edits (roster/body.ts, roster/archetypes.ts)
-  attackOf, attackSkill, bestSkill, improvisedAttack, improvisedClass, improvisedSkill, mainSkill, styleOf, styleText, ticketValue, topSkill, trainedLevel, baseLevel, lessonWeeks, skillCap, skillCapWhy, skillXpToReach, unitSummary, wage, ticketFrom, workingLevel, xpBar, skillBar, xpBoostText, skillXpBoost, skillHeadroom, skillLevelCap, boostAt, supportLevel, supported, moraleNeed, overLost,
+  attackOf, attackSkill, bestSkill, improvisedAttack, improvisedClass, improvisedSkill, mainSkill, styleOf, styleText, ticketValue, topSkill, trainedLevel, baseLevel, lessonWeeks, skillCap, skillCapWhy, skillXpToReach, unitSummary, wage, ticketFrom, workingLevel, xpBar, skillBar, xpBoostText, skillXpBoost, skillHeadroom, skillLevelCap, boostAt, supportLevel, supported, moraleNeed,
 } from './roster';
 export { LESSON_BUILDINGS, TRAINING, activeLessons, capNote, isTrainer, learnable, lessonFor, lessonLine, lessonNote, lessonScreen, lessonStatus, lessonsFor, lessonsOf, paceRule, studentsOf, teachable, trainerAt, trainerOutput, trainerPlaces, trainerPlacesLocked, trainersOf, traineeOf, weeksText } from './base';
 export { bedWord } from './base'; // D-1103 point 936: the build menu's "Another Dormitory (+4 beds)"
@@ -76,7 +76,7 @@ export { CAPTIVE_MARKET, KIN_NODE, SHARP_NODE, EXACT_NODE, KIN_NODES } from './b
 export { RELIQUARY, canHoldRelic, holderOf, relicChoices, relicHolders, relicMenuOpen, relicMorale, relicOf, relicsInUse, relicWorks, takeOffPreview, thrallRelicsOpen, worksFrom } from './base'; // D-1179
 export { MARKET, STALL_FAMILIES, STALL_NODE, STALL_START, buyGoods, buyTopUp, stallTopUp, topUpGoodsText, type StallTopUp, type TopUpGood, buyWhy, familyGoods, familyOpen, goodFamily, onStall, stallCost, stallFamilies, stallFree, stallGoods, stallLabel, stallSelling, stallUnit, type StallFamilyView } from './base'; // D-1138
 export type { Rung, RungView } from './base';
-export { TORTURE, controlNow, controlShare, controlView, controlWarning, defianceOf, defianceSum, weekControlShare, joinBlock, limitLines, levelsLost, levelsLostAt, manpowerFits, manpowerOver, manpowerWarn, overLine, overWarning, syncOver, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, nextManpower, nextManpowerText, type ManpowerNext } from './base'; // D-0813, D-0815, D-0812 point 3
+export { TORTURE, controlNow, controlShare, controlView, controlWarning, defianceOf, defianceSum, weekControlShare, joinBlock, limitLines, manpowerFits, manpowerOver, manpowerWarn, overWarning, syncIdle, workBlock, workFits, workingIds, workingManpower, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, nextManpower, nextManpowerText, type ManpowerNext } from './base'; // D-0813, D-0815, D-0812 point 3
 export type { ControlView, ManKind, ManpowerView } from './base';
 export type { JobWho, AccessView } from './base';
 export { OPEN_SLOT, canOpen, cellKey, firstSlotFor, floorName, frontier, holdOrder, moveWhy, openPrice, parseCell, placeWhy, slotOf, span, stairClamp, walkSpan, type Cell } from './base'; // D-1200: the hold
@@ -189,7 +189,7 @@ export function step(input: GameState, cmd: Command, listed?: Choice[]): StepRes
   // history lines are never changed once written, so they are shared, not copied (the save grows by one line a week)
   // D-1121: the chronicle's entries likewise (written once, never changed)
   const s: GameState = { ...clone({ ...input, history: [], chronicle: [] }), history: input.history.slice(), chronicle: (input.chronicle ?? []).slice() }, ev: GameEvent[] = [];
-  syncOver(s); // D-0840: a state made or loaded outside step carries the overage it has now
+  syncIdle(s); // D-1103 point 1031: a state made or loaded outside step keeps its work within the manpower limit
   switch (ROUTE[cmd.t]) {
     case 'week': applyWeekCommand(s, cmd as Extract<Command, { t: 'open' | 'back' | 'endWeek' | 'continue' }>, ev); break;
     case 'base':
@@ -207,10 +207,10 @@ export function step(input: GameState, cmd: Command, listed?: Choice[]): StepRes
   }
   if (ev.some(e => e.t === 'error')) return { state: input, events: ev }; // a module refused: nothing changes
   syncWorn(s); // D-1022, D-1179: a held relic's effect on its unit follows Relic.holder and the week (given, taken off, sold, its unit gone)
-  syncOver(s); // D-0840: the manpower overage's lost levels follow the roster and the limit at once (a hire, a dismissal, a rung paid)
+  syncIdle(s); // point 1031: the work stays within the manpower limit at once (a rung lost, a captive at work made a thrall)
   settle(s, ev);
   syncWorn(s);
-  syncOver(s);
+  syncIdle(s);
   latchSquad(s); // D-1103 point 925: the easy squad's switch to 2 stays on once the manpower in use has reached its line
   relationsStep(input, s, ev); // D-1123: newcomers roll kin and take their first standings; a unit gone gives its leaving moodlets
   chronicleStep(input, s, ev); // D-1121: the step's memories, from its events and what changed on the units

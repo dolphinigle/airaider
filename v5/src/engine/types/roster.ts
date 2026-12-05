@@ -78,7 +78,6 @@ export interface Merc {
   needs: Record<string, number>; // last week's score per need (per dread for a thrall): the Needs screen
   unmet?: string[];        // D-0546: the basic needs last week left unmet (P.morale.unmetPenalty's keys; consumeNeeds sets it, setMorale reads it); mercs only
   moraleLevel: number;     // the highest level that score supports: caps every trained skill (D-0298)
-  over?: number;           // D-0840: the levels the company's manpower overage takes off what that score supports (a derived read of the roster and the limit kept by base's syncOver after every step; absent within the limit; never on a captive)
   worn?: WornEffect | null; // D-1022, D-1179: what the relic it holds adds to its skills and attributes (x 0.5 off its Type), a derived read of Relic.holder kept by base's syncWorn after every step
   speech?: string;         // D-0358: optional phrasing habit; empty means ordinary speech
   speechExamples?: string[]; // D-0361: two distinct short remarks

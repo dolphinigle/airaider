@@ -13,7 +13,7 @@ import type { SkillName } from '../src/engine/data';
 function merc(level: number, support: number, star = 5, top = level): { s: GameState; m: Merc } {
   const s = newGame({ seed: 3 }), m = s.roster.mercs[0]!;
   m.skills = { Mining: { star, level, xp: 0 }, ...(top > level ? { Lore: { star: 5, level: top, xp: 0 } } : {}) };
-  m.level = Math.max(level, top); m.over = 0;
+  m.level = Math.max(level, top);
   m.morale = P.morale.forLevel[support]!; m.moraleLevel = support;
   return { s, m };
 }

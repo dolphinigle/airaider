@@ -1,10 +1,10 @@
 // engine/base/manpower: the three limits on the company's size (D-0813) and the Thrall masters' Control (D-1063).
 // 1. Mercs: the Dormitory's rooms. 2. Thralls: the Prison's cells. 3. Overall manpower: mercs + P.base.thrallHousing x thralls
 // against P.prestige.manpower.base + the manpower of the Prestige ladder's rungs paid (D-0815, ladder's manpowerAt; rungs are paid once, so it never falls).
-// Captives in the pens count for none. Rooms and cells block a join; the overall limit is a soft cap (D-0839, D-0840): nothing is
-// blocked, but while the company is over it every merc's Morale and every thrall's Terror supports ceil(points over x
-// P.prestige.manpower.overLevels) levels fewer, floor Lv 1, from the moment it goes over to the moment it is back within (syncOver
-// keeps it on the units after every step; roster's `supported` takes it off).
+// Captives in the pens count for none. Rooms and cells block a join; the overall limit blocks none (D-0839), it caps the work
+// (D-1103 point 1031, amends D-0840): the units at work (a worker seat, the quest squad, a loan) take at most the limit, the rest idle.
+// A Patient bed, a trainee place and a lesson are not work. Over the limit, a seat, a squad place or a loan past it is refused
+// (workBlock), and syncIdle unseats the newest joiners if the limit falls under the work.
 // D-1063: Control (the Torture Chamber's Thrall masters' work x P.captives.controlPerWp) against the thralls' summed Defiance (by earned
 // level); short, every thrall's Terror x Control / Defiance.
 
@@ -13,6 +13,8 @@ import type { GameState, Merc } from '../types';
 import { manpowerAt, rungAt, rungManpower, rungsHeld, rungsPaid } from './ladder';
 import { buildingWp, figText, staffOf, wpCtx } from './wp';
 import { awayIds } from '../contracts/read';
+import { findUnit } from '../util';
+import { jobsOf } from './rules';
 import { housingFull } from './actions';
 import { PRISON, bedWord, housingCapAt, treeOf } from './tree';
 
@@ -29,21 +31,41 @@ export const manpowerUsed = (s: GameState): number => s.roster.mercs.length + P.
 /** Does one more merc (thrall) fit under the overall limit? (Nothing is blocked by it, D-0839: the warning and the auto-player read this.) */
 export const manpowerFits = (s: GameState, kind: ManKind): boolean => manpowerUsed(s) + manpowerTake(kind) <= manpowerLimit(s) + EPS;
 
-/** D-0840: the levels lost at `used` against `limit`: ceil(points over x overLevels), 0 within (used and limit are in halves and
- *  quarters, exact in binary; the EPS guards a rounding from a future share). */
-export function levelsLostAt(used: number, limit: number): number {
-  const over = used - limit;
-  return over > EPS ? Math.ceil(over * P.prestige.manpower.overLevels - EPS) : 0;
-}
 /** D-0840: manpower points over the limit now (0 within it). */
 export const manpowerOver = (s: GameState): number => Math.max(0, manpowerUsed(s) - manpowerLimit(s));
-/** D-0840: the levels every merc's Morale (thrall's Terror) supports fewer now. */
-export const levelsLost = (s: GameState): number => levelsLostAt(manpowerUsed(s), manpowerLimit(s));
-/** D-0840: keep the penalty on the units (Merc.over), after every step as syncWorn does: mercs and thralls, never captives. */
-export function syncOver(s: GameState): void {
-  const lost = levelsLost(s);
-  for (const m of [...s.roster.mercs, ...s.roster.thralls]) { if (lost && !m.captive) m.over = lost; else delete m.over; }
-  for (const m of [...(s.roster.pens ?? []), ...s.roster.met]) delete m.over;
+/** What a unit takes of the limit: a merc 1, a thrall thrallHousing, a captive none. */
+const takeOf = (m: Merc): number => (m.captive ? 0 : manpowerTake(m.thrall ? 'thrall' : 'merc'));
+/** Point 1031: the units at work now: a worker seat (a Patient bed and a trainee place are not work), the quest squad, a loan. */
+export function workingIds(s: GameState): Set<string> {
+  const ids = new Set<string>(awayIds(s));
+  for (const b of Object.values(s.base.buildings)) b.jobs.forEach((j, k) => { if (jobsOf(b.name)[k]?.kind === 'worker') for (const w of j.workers) ids.add(w); });
+  return ids;
+}
+/** Point 1031: the manpower at work (`except`: leave one unit out, as when it moves from one Job to another). */
+export function workingManpower(s: GameState, except?: string): number {
+  let n = 0;
+  for (const id of workingIds(s)) { const m = id === except ? undefined : findUnit(s, id); if (m) n += takeOf(m); }
+  return n;
+}
+/** Point 1031: may `m` start work (a seat, the squad, a loan) under the limit? A unit already at work always may. */
+export const workFits = (s: GameState, m: Merc): boolean => workingIds(s).has(m.id) || workingManpower(s, m.id) + takeOf(m) <= manpowerLimit(s) + EPS;
+/** Point 1031: why `m` cannot start work, both UIs; '' when it can. */
+export function workBlock(s: GameState, m: Merc): string {
+  if (workFits(s, m)) return '';
+  const r = manpowerRung(s, undefined, workingManpower(s) + takeOf(m));
+  return `Manpower full: ${mpText(workingManpower(s))} of ${mpText(manpowerLimit(s))} at work, so ${m.name} idles. Take someone off work first, or reach ◆${r.at} (limit → ${mpText(r.limit)}).`;
+}
+/** Point 1031: keep the work within the limit after every step: if it is over (the limit fell, a captive at work became a thrall), the
+ *  newest joiners leave their seats first. The squad and the loans are left alone (their commands check the limit). */
+export function syncIdle(s: GameState): void {
+  const limit = manpowerLimit(s) + EPS;
+  if (workingManpower(s) <= limit) return;
+  const units = [...s.roster.mercs, ...s.roster.thralls].reverse(), away = new Set(awayIds(s));
+  for (const m of units) {
+    if (workingManpower(s) <= limit) return;
+    if (away.has(m.id)) continue;
+    for (const b of Object.values(s.base.buildings)) b.jobs.forEach((j, k) => { if (jobsOf(b.name)[k]?.kind === 'worker') j.workers = j.workers.filter(w => w !== m.id); });
+  }
 }
 
 /** The first rung not yet paid whose payment brings `need` manpower within the limit (no need: the next rung): its Prestige level,
@@ -75,8 +97,6 @@ function wayBack(s: GameState, need: number, kind: 'merc' | 'both'): string {
   const or = kind === 'merc' ? 'or dismiss a merc (its card)' : 'or dismiss a merc (its card), sell a thrall (Market) or send a thrall back to the pens (Pens)'; // D-0857: the third way back
   return `${raise}, ${or}`;
 }
-/** D-0840: whose levels fall, in words: mercs' Morale, and thralls' Terror once there are any (or one joins). */
-const whose = (s: GameState, thrall = false): string => (thrall || s.roster.thralls.length ? "everyone's Morale and Terror" : "everyone's Morale");
 
 /**
  * D-0839, D-0840: the warning both UIs show BEFORE a hire (an upgrade to a thrall, any join) that would put or keep the company over
@@ -84,40 +104,35 @@ const whose = (s: GameState, thrall = false): string => (thrall || s.roster.thra
  */
 export function manpowerWarn(s: GameState, kind: ManKind): string {
   if (manpowerFits(s, kind)) return '';
-  const used = manpowerUsed(s), limit = manpowerLimit(s), after = used + manpowerTake(kind), lost = levelsLostAt(after, limit), now = levelsLostAt(used, limit);
+  const used = manpowerUsed(s), limit = manpowerLimit(s), after = used + manpowerTake(kind), now = used > limit + EPS;
   const take = kind === 'merc' ? 'a merc takes 1' : `a thrall takes ${mpText(P.base.thrallHousing)}`, what = kind === 'merc' ? 'this hire' : 'this thrall';
-  const cost = `${whose(s, kind === 'thrall')} will support ${lost} level${lost === 1 ? '' : 's'} fewer${now ? ` (${now} now)` : ''}`;
+  const cost = `only ${mpText(limit)} manpower can work, ${mpText(after - limit)} must idle`; // point 1031 (was D-0840's lost levels)
   // E-0357 (D-0848): a thrall's warning names both ways back (mercs may be what put the company over; was "or sell a thrall" alone)
   return `${now ? 'Still over' : 'Over'} the manpower limit with ${what} (${mpText(after)} of ${mpText(limit)}; ${take}): ${cost}. Back within: ${wayBack(s, after, kind === 'merc' ? 'merc' : 'both')}.`;
 }
-/** D-0840: the line in every merc's Morale (thrall's Terror) list while over; '' within the limit. */
-export function overLine(s: GameState): string {
-  const lost = levelsLost(s);
-  return lost ? `Over the manpower limit by ${mpText(manpowerOver(s))}: supports ${lost} level${lost === 1 ? '' : 's'} fewer` : '';
-}
-/** D-0840: End week's warning while over; '' within the limit. */
+/** Point 1031: End week's warning while over; '' within the limit. */
 export function overWarning(s: GameState): string {
-  const lost = levelsLost(s);
-  if (!lost) return '';
-  return `Over the manpower limit (${mpText(manpowerUsed(s))} of ${mpText(manpowerLimit(s))}): ${whose(s)} supports ${lost} level${lost === 1 ? '' : 's'} fewer while it lasts. Back within: ${wayBack(s, manpowerUsed(s), s.roster.thralls.length ? 'both' : 'merc')}.`;
+  const over = manpowerOver(s);
+  if (over <= EPS) return '';
+  return `Over the manpower limit (${mpText(manpowerUsed(s))} of ${mpText(manpowerLimit(s))}): only ${mpText(manpowerLimit(s))} can work, ${mpText(over)} must idle. Back within: ${wayBack(s, manpowerUsed(s), s.roster.thralls.length ? 'both' : 'merc')}.`;
 }
 
 export interface ManpowerView {
   used: number; limit: number; mercs: number; thralls: number; share: number;
   full: boolean;           // no merc fits without going over
   over: number;            // D-0840: points over the limit (0 within)
-  lost: number;            // D-0840: the levels everyone's Morale (Terror) supports fewer (0 within)
-  cost: string;            // D-0840: "everyone −3 levels" while over, else ''
+  working: number;         // point 1031: the manpower at work (seats, the squad, loans)
+  cost: string;            // point 1031: "2 must idle" while over, else ''
   next: ManpowerNext | null; // the next rung that adds manpower (most add none) and the limit after it; null when none is left
-  text: string;            // "Manpower 13.5 / 15.5", and while over ": everyone −3 levels"
+  text: string;            // "Manpower 13.5 / 15.5", and while over ": 2 must idle"
   breakdown: string;       // "mercs 10, thralls 3 x 0.5"
 }
 /** The top bar's figures, both UIs. */
 export function manpowerView(s: GameState): ManpowerView {
   const used = manpowerUsed(s), limit = manpowerLimit(s), mercs = s.roster.mercs.length, thralls = s.roster.thralls.length, share = P.base.thrallHousing;
-  const lost = levelsLostAt(used, limit), cost = lost ? `everyone −${lost} level${lost === 1 ? '' : 's'}` : '';
+  const over = Math.max(0, used - limit), cost = over > EPS ? `${mpText(over)} must idle` : '';
   return {
-    used, limit, mercs, thralls, share, full: !manpowerFits(s, 'merc'), over: Math.max(0, used - limit), lost, cost, next: nextManpower(s),
+    used, limit, mercs, thralls, share, full: !manpowerFits(s, 'merc'), over, working: workingManpower(s), cost, next: nextManpower(s),
     text: `Manpower ${mpText(used)} / ${mpText(limit)}${cost ? `: ${cost}` : ''}`, breakdown: `mercs ${mercs}, thralls ${thralls} x ${mpText(share)}`,
   };
 }

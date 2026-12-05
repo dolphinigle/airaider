@@ -214,7 +214,7 @@ describe('week/views: costs, the level gate, the Pit', () => {
       expect(g.need).toBe(xpBar(m).needMorale);
     }
     const m = s.roster.mercs[0]!, k = topSkillOf(m)!, sk = m.skills[k]!, need = P.morale.forLevel[sk.level + 1]!;
-    m.level = sk.level; delete m.over;
+    m.level = sk.level;
     sk.xp = skillXpNeed(sk.level);
     m.morale = need - 0.01;
     expect(levelGate(s, m)).toMatchObject({ need, ready: false, xpFull: true, blockedBy: 'morale' });
