@@ -20,7 +20,6 @@ import { buildingImg } from '../look';
 import { cardTarget, keyNumber, keyOf, seatsOf, type Fit } from './model';
 import { pickBuilding, useJobsPick } from './pick';
 
-const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI'];
 const f1 = (x: number): string => (Math.round(x * 10) / 10).toFixed(1);
 const dropAttrs = (at: JobAt | null) => (at ? { 'data-drop': 'job', 'data-b': at.building, 'data-k': at.job, 'data-u': at.unit ?? '' } : {});
 
@@ -52,8 +51,8 @@ export function JobCard({ s, b, fit, best, look, guard }: {
   const style: CSSProperties | undefined = look === 'board' ? { backgroundImage: `var(--jc-wash), ${cardArt(s, b)}` } : undefined;
   return (
     <div className={cls} style={style} data-testid="job-tile" data-building={b.name} {...dropAttrs(target)} onClick={press}
-      {...tip([`${b.name} ${ROMAN[b.tier]}`, `${key.n} ${key.label}`, seats.length ? null : 'No places yet: its upgrades open them', held ? (fit ? `${held.name}: +${f1(fit.gain)} work${fit.swap ? `, in place of ${unitById(s, fit.swap)?.name ?? ''}` : ''}` : `${held.name} cannot work here`) : 'click: its page on the right'])}>
-      <div className="jc-top"><b className={`jc-name${b.name.length > 12 ? ' long' : ''}`}><BuildingIcon name={b.name} tier={b.tier} />{b.name}</b><span className="jc-tier">{ROMAN[b.tier]}</span>
+      {...tip([`${b.name}, tier ${b.tier}`, `${key.n} ${key.label}`, seats.length ? null : 'No places yet: its upgrades open them', held ? (fit ? `${held.name}: +${f1(fit.gain)} work${fit.swap ? `, in place of ${unitById(s, fit.swap)?.name ?? ''}` : ''}` : `${held.name} cannot work here`) : 'click: its page on the right'])}>
+      <div className="jc-top"><b className={`jc-name${b.name.length > 12 ? ' long' : ''}`}><BuildingIcon name={b.name} tier={b.tier} />{b.name}</b>
         {waste && <span className="jc-tile" data-testid="job-tile-need" {...tip(['Needs a tile', waste.text, 'click: its page, where tiles are bought'])}>+ Tile <small>{waste.unused} WP</small></span>}</div>
       <div className="jc-key">
         {skill && <span className="jc-sk"><SkillIcon skill={skill} /></span>}

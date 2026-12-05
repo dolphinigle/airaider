@@ -19,7 +19,6 @@ import { fitsOf, keyNumber, keyOf, seatsOf } from './model';
 import { cardArt } from './JobCard';
 import { clearPick, useJobsPick } from './pick';
 
-const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI'];
 const f1 = (x: number): string => (Math.round(x * 10) / 10).toFixed(1);
 const Face = ({ m }: { m: Merc }) => { const f = mercFace(m); return f ? <img className="js-face" src={f} alt="" draggable={false} /> : <span className="js-face js-ini">{m.name.charAt(0)}</span>; };
 const where = (s: GameState, m: Merc): string => { const j = jobOf(s, m.id); return j ? `${j.building}${(JOBS[j.building]?.length ?? 0) > 1 ? ` · ${JOBS[j.building]![j.job]?.name ?? ''}` : ''}` : 'Idle'; };
@@ -55,7 +54,7 @@ export function JobsSide({ s }: { s: GameState }) {
         {fits.length ? fits.slice(0, 12).map(f => { const b = s.base.buildings[f.building]!, sw = f.swap ? unitById(s, f.swap) : undefined; return (
           <button key={f.building} type="button" className="js-row fit" data-testid="jobs-fit" data-building={f.building} onClick={() => d.place(held.id, f.at)}
             {...tip([`${f.building}: +${f1(f.gain)} work`, sw ? `${sw.name} leaves this place${f.note ? `: ${f.note}` : ''}` : null])}>
-            <span className="js-pic" style={{ backgroundImage: cardArt(s, b) }} /><span className="js-un"><b>{f.building} <span className="jc-tier">{ROMAN[b.tier]}</span></b>
+            <span className="js-pic" style={{ backgroundImage: cardArt(s, b) }} /><span className="js-un"><b><BuildingIcon name={f.building} tier={b.tier} />{f.building}</b>
               <i>{sw ? `swaps with ${sw.name}` : `${seatsOf(s, b).filter(x => x.unit).length} of ${seatsOf(s, b).length} places`}</i></span>
             <span className="js-gain">+{f1(f.gain)}<small>work</small></span></button>); })
           : <div className="js-rest">No place wants {held.name} now.</div>}
@@ -76,7 +75,7 @@ export function JobsSide({ s }: { s: GameState }) {
   const fits = [...best.values()].filter(x => !here.some(h => h.unit!.id === x.unit)).sort((a, z) => z.wp - a.wp);
   return (
     <div className="jside" data-testid="jobs-side" data-building={b.name} onClick={stop}>
-      <header className="js-hd"><b><BuildingIcon name={b.name} tier={b.tier} />{b.name}</b><span className="jc-tier">{ROMAN[b.tier]}</span>
+      <header className="js-hd"><b><BuildingIcon name={b.name} tier={b.tier} />{b.name}</b>
         <button type="button" className="js-x" data-testid="jobs-back" onClick={() => clearPick()}>← Company</button></header>
       <div className="js-det">
         <div className="js-dh"><span className="js-pic big" style={{ backgroundImage: cardArt(s, b) }} /><div>

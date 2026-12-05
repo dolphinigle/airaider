@@ -45,7 +45,6 @@ const DOORS: [string, string, string][] = [
 const SCREEN_OF: Record<string, string> = {
   Market: 'market', Dormitory: 'dorm', Prison: 'cells', 'Training Ground': 'training', 'Contracts Office': 'contracts', "Broker's Hall": 'contracts', 'Training Pit': 'pens',
 };
-const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI'];
 const OPEN_NAME = (floor: number): string => (floor > 0 ? 'Foundation' : floor === 0 ? 'Open lot' : 'Dug room');
 const KMIN = 0.5, KMAX = 4.5; // the zoom's limits (k 1 is the fit; point 913: zoom out to see under the floating panels)
 
@@ -131,7 +130,7 @@ function RoomLabel({ s, cs, send, it, chibi, fx }: Pick<ScreenProps, 's' | 'cs' 
     return <div className="hlab chibi" data-building={name} data-cell={`${it.col},${it.floor}`} style={style}>
       {fx && <RaiseOverlay fx={fx} />}
       <span className="hcb">
-        <span className="hplate"><b className="tn">{ROMAN[tier]}</b><span><BuildingIcon name={name} tier={tier} />{name}</span></span>
+        <span className="hplate"><span><BuildingIcon name={name} tier={tier} />{name}</span></span>
         <span className="hix"><OutputChip s={s} name={name} /></span>
         {faces.length > 0 && <span className="hix htok">{faces.map(m => { const f = mercFace(m); return <span key={m.id} className={`tok${away.has(m.id) ? ' away' : ''}${m.thrall ? ' thrall' : ''}`} {...tip([m.name])}>{f ? <img src={f} alt="" /> : m.name.charAt(0)}</span>; })}</span>}
         {marks}
@@ -140,7 +139,7 @@ function RoomLabel({ s, cs, send, it, chibi, fx }: Pick<ScreenProps, 's' | 'cs' 
   }
   return <div className="hlab" data-building={name} data-cell={`${it.col},${it.floor}`} style={style}>
     {fx && <RaiseOverlay fx={fx} />}
-    <span className="hplate"><b className="tn">{ROMAN[tier]}</b><span><BuildingIcon name={name} tier={tier} />{name}</span></span>
+    <span className="hplate"><span><BuildingIcon name={name} tier={tier} />{name}</span></span>
     {marks}
     <span className="hix hix-bl"><OutputChip s={s} name={name} /></span>
   </div>;
