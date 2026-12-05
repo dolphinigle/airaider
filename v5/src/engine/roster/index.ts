@@ -159,6 +159,13 @@ export function effLevelText(m: Merc, skill: SkillName): string {
   return eff !== lv ? `Lv ${lv} (works at Lv ${eff} with ${levelWhy(m, skill)})` : `Lv ${lv}`;
 }
 
+/** D-1103 point 1034: a skill's level as base + bonus, both UIs ("4 + 1.5"): base the trained level (after Morale), bonus what the
+ *  attributes (over or under 10) and the relic add (`eff` − base; `eff`: the level it works at, an ability's level for a fighting skill). */
+export function skillSplit(m: Merc, skill: SkillName, eff: number = effLevel(m, skill)): { base: number; bonus: number; text: string } {
+  const base = m.captive ? (m.skills[skill]?.level ?? 0) : trainedLevel(m, skill), bonus = round1(eff - base);
+  return { base, bonus, text: `${round1(base)}${Math.abs(bonus) >= 0.05 ? ` ${bonus > 0 ? '+' : '−'} ${round1(Math.abs(bonus))}` : ''}` };
+}
+
 /** D-0390: the level a unit works and fights at: its real level, held down to what Morale (Terror) supports (the real level and the wage stay). */
 export const workingLevel = (m: Merc): number => Math.min(m.level, supported(m));
 

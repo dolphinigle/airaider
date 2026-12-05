@@ -4,7 +4,7 @@
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
-import { choices, newGame, skillAttrText } from '../src/engine';
+import { choices, newGame, skillAttrText, skillSplit } from '../src/engine';
 import { SKILL_ATTR, type SkillName } from '../src/engine/data';
 import { renderScreen } from '../src/cli/screen';
 import { MercInspect } from '../src/web/screens/Merc';
@@ -26,6 +26,25 @@ describe('a skill names the attribute it is based on', () => {
       expect(a).toBe(SKILL_ATTR[k as SkillName]);
       expect(html).toContain(skillAttrText(k as SkillName));
     }
+  });
+
+  it('D-1103 point 1034: the level reads base + bonus, the bonus explicit (attributes, relic), both UIs', () => {
+    const s = newGame({ seed: 3 }), m = s.roster.mercs[0]!, k = Object.keys(m.skills)[0] as SkillName, a = SKILL_ATTR[k];
+    m.traits = []; // the race and traits move attributes too
+    for (const x of ['STR', 'DEX', 'CON', 'INT', 'CHA'] as const) m.attrs[x] = 100; // tenths
+    expect(skillSplit(m, k).bonus).toBe(0);
+    expect(skillSplit(m, k).text).toBe(String(skillSplit(m, k).base));
+    m.attrs[a] = 160; // 16: 6 over 10, +5% a point
+    const sp = skillSplit(m, k);
+    expect(sp.bonus).toBeGreaterThan(0);
+    expect(sp.text).toBe(`${sp.base} + ${sp.bonus}`);
+    m.attrs[a] = 40;
+    expect(skillSplit(m, k).text).toMatch(new RegExp(`^${skillSplit(m, k).base} − [\\d.]+$`));
+    m.attrs[a] = 160;
+    const html = renderToStaticMarkup(createElement(MercInspect, { s, m }));
+    expect(html).toContain(`<b>${sp.base}</b><span class="mc-sbonus">+ ${sp.bonus}</span>`);
+    const s2 = clone(s); s2.screen = { name: 'merc', id: m.id, from: 'base' } as typeof s2.screen;
+    expect(renderScreen(s2, choices(s2))).toContain(`Lv ${m.skills[k]!.level} = ${sp.text}`);
   });
 
   it('text UI: the merc card lists each skill as "Skill (ATTR)"', () => {

@@ -14,7 +14,7 @@ import { mainSkill, originText } from '../../engine/index';
 import {
   controlView, defianceOf,
   P, awayIds, jobOf, TYPE_GLYPH, quartersPicks, abilityLevel, attrEffects, attrTenths, attrText, captivePrice, marketSale, captiveWants, lessonsFor, lessonStatus, skillXpNeed, costView, effLevel, fightMerc,
-  findCaptive, hungerStatus, levelGate, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillAttrText, skillBar, starCap, starUpOpen, starUpRows,
+  findCaptive, hungerStatus, levelGate, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillAttrText, skillBar, skillSplit, starCap, starUpOpen, starUpRows,
   tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, improvisedText, healFee, healFeeText, injuryFee, injuryLabel, injuryStarText, injuryTenths, worstInjury, type StarUpRow,
   captiveConvertHint, captiveConvertNote, xpBoostText, type AbilityView,
 } from '../../engine/index';
@@ -291,9 +291,10 @@ function Skills({ s, cs, send, m, max }: Cs & { m: Merc; max?: number }) {
       const v = m.skills[k]!, sb = skillBar(m, k), t = m.captive ? v.level : trainedLevel(m, k), cap = starCap(v.star);
       const idle = isBattleSkill(k) && k !== m.battle[0]?.skill; // D-0585: a second combat skill counts outside a fight only
       const eff = isBattleSkill(k) && !idle ? abilityLevel(m, k) : effLevel(m, k), r = rows.get(k), a = skillAttr(k);
+      const sp = skillSplit(m, k, m.captive ? t : eff); // D-1103 point 1034: "4 + 1.5", the bonus explicit
       const lines = [
         `${k} Lv ${v.level}${t < v.level ? ` (Morale holds it at ${t})` : ''}`,
-        `${ATTR_ICON[a]} ${skillAttrText(k)}${!m.captive && r1(eff) !== r1(t) ? `: works at ${r1(eff)} with ${levelWhy(m, k)}` : ''}`,
+        `${ATTR_ICON[a]} ${skillAttrText(k)}${sp.bonus ? `: ${sp.text} (${levelWhy(m, k)})` : ''}`,
         `cap ${v.star >= 5 ? 'none' : cap}`,
         sb.need != null ? `XP ${r1(sb.xp)} / ${sb.need}` : 'top level',
         xpBoostText(m, k) || null, // D-1158
@@ -305,13 +306,17 @@ function Skills({ s, cs, send, m, max }: Cs & { m: Merc; max?: number }) {
         <div key={k} className={`mc-skill${isBattleSkill(k) ? ' battle' : ''}${idle ? ' idle' : ''}${k === main ? ' main' : ''}${lit === k ? ' lit' : ''}`} data-attr={a} data-skill={k}>
           <span className="mc-sk" tabIndex={0} {...tip(lines)} onPointerUp={e => { if (e.pointerType !== 'mouse') setLit(l => (l === k ? null : k)); }}>
             <span className="mc-sic" aria-hidden="true"><SkillIcon skill={k} /></span>
-            <small className="mc-sattr" data-attr={a} aria-hidden="true">{a}</small>
-            <StarRow n={v.star} size="xs" tip={false} />
-            {k === main && <small className="mc-main" data-testid="main-skill">MAIN</small>}
-            {idle && <small className="mc-nofight">no fight</small>}
-            <span className="mc-sbars">
-              <Gauge tone="plain" value={v.level} max={v.star >= 5 ? Math.max(v.level, 1) : Math.max(cap, v.level)} label={t < v.level ? `${t}/${v.level}` : `${v.level}`} />
+            <span className="mc-sbody">
+              <span className="mc-sline">
+                <span className="mc-sname">{k}</span>
+                <StarRow n={v.star} size="xs" tip={false} />
+                {k === main && <small className="mc-main" data-testid="main-skill">MAIN</small>}
+                {idle && <small className="mc-nofight">no fight</small>}
+              </span>
               <span className="mc-xpline"><Gauge tone="xp" size="sm" value={sb.need == null ? 0 : sb.xp} max={sb.need ?? 1} /></span>
+            </span>
+            <span className={`mc-slv${t < v.level ? ' held' : ''}`} data-testid="skill-level">
+              <b>{r1(sp.base)}</b><span className={`mc-sbonus${sp.bonus < 0 ? ' neg' : ''}`}>{sp.bonus !== 0 ? `${sp.bonus > 0 ? '+' : '−'} ${r1(Math.abs(sp.bonus))}` : ''}</span>
             </span>
           </span>
           {!m.captive && (r ? <StarUp s={s} r={r} c={byId(cs, r.id)} send={send} /> : open ? <span className="mc-su" /> : null)}
