@@ -85,83 +85,57 @@ button.tb-block:hover { background: var(--dark-2); }
 .seed { width: 120px; font: 500 var(--t-md) var(--mono); padding: var(--s1) var(--s2); border: 1px solid var(--edge); border-radius: var(--r); background: var(--panel); color: var(--ink); }
 
 /* ---------------------------------------------------------------- the resource rail (D-0451, D-0452, D-0483, D-0484): a column left of the screen */
-.respanel { position: sticky; top: var(--res-top, 64px); width: 210px; overflow-x: hidden; max-height: calc(100vh - var(--res-top, 64px) - var(--s3) - var(--k-dock-h, 0px)); overflow-y: auto;
+.respanel { position: sticky; top: var(--res-top, 64px); width: 214px; overflow-x: hidden; max-height: calc(100vh - var(--res-top, 64px) - var(--s3) - var(--k-dock-h, 0px)); overflow-y: auto;
   background: var(--panel); border: 1px solid var(--edge); border-radius: var(--r); box-shadow: var(--sh1); font-size: var(--t-sm); color: var(--ink); padding: var(--s1) 0; }
-.rp-rows { display: grid; }
-.rp-row { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: var(--s1) var(--s2); align-items: center; padding: 2px var(--s3); min-height: 28px; }
-.rp-ration { grid-template-columns: var(--i-lg) auto minmax(0, 1fr) auto auto; }
-.rp-ic { font-family: "Game Emoji", var(--body); font-size: var(--i-md); line-height: 1; }
+/* D-1103 point 1072 ("VERY MESSY esp when lots of shorategs"): one column, one line a row; every row the same fixed columns (icon, name,
+   stock, change, ⛔/⚠) and a 16 px end cell (a ration's ▸), so the numbers, arrows and marks line up down the whole panel. The state is the
+   number's colour and the mark (out red, short amber); no tinted rows. A nested row only indents its icon: its columns stay put. */
+.rp-rows, .rp-rlist, .rp-list { display: grid; }
+.rp-line { display: grid; grid-template-columns: minmax(0, 1fr) 16px; align-items: center; }
+.rp-row { display: grid; grid-template-columns: 18px minmax(0, 1fr) 32px 36px 12px; column-gap: 3px; align-items: center; min-height: 22px; padding: 1px 2px 1px 6px; box-sizing: border-box; width: 100%; }
+.rp-item { padding-left: 16px; grid-template-columns: 16px minmax(0, 1fr) 32px 36px 12px; min-height: 20px; }
+.rp-ic { font-family: "Game Emoji", var(--body); font-size: 16px; line-height: 1; text-align: center; }
+.rp-item .rp-ic { font-size: 14px; }
 .rp-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
-.rp-n { font: 700 var(--t-sm) var(--mono); font-variant-numeric: tabular-nums; text-align: right; }
-.rp-ration .rp-n { text-align: left; }
-.rp-rgroup { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
-.rp-rgroup > .rp-rlist { grid-column: 1 / -1; }
-.rp-rtoggle { width: 28px; min-height: 28px; border: 0; background: none; color: var(--gold); font: inherit; cursor: pointer; }
-.rp-rtoggle:hover, .rp-rtoggle:focus-visible { background: var(--brass-soft); }
-.rp-rlist { display: grid; padding: 0 0 var(--s1) var(--s2); background: var(--brass-soft); }
-.rp-sub-row { grid-template-columns: var(--i-md) auto minmax(0, 1fr) auto; gap: var(--s1) var(--s2); padding-inline: var(--s2); font-size: var(--t-sm); } /* icon, stock, change: the name is in the tip (D-0560) */
-.rp-sub-row .rp-n { text-align: left; }
-.rp-d { font: 600 var(--t-xs) var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rp-item .rp-name { color: var(--ink); font-size: var(--t-xs); }
+.rp-ghead .rp-name, .rp-item .rp-name { font-size: var(--t-xs); }
+.rp-n { font: 700 var(--t-sm) var(--mono); font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.rp-d { font: 600 var(--t-xs) var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; }
 .rp-d.up { color: var(--ok); }
 .rp-d.down { color: var(--bad); }
-.rp-wk { font: 700 var(--t-xs) var(--mono); color: var(--bad); white-space: nowrap; }
-.rp-out { font: 700 var(--t-xs) var(--body); color: var(--panel); background: var(--bad); border-radius: var(--r-sm); padding: 0 var(--s1); }
-.rp-mark { font-size: var(--t-xs); line-height: 1; flex: none; cursor: help; } /* D-1103 point 1065: ⛔ out, ⚠ shortage, named in the tip */
-.rp-mark.short { color: #d08a1a; }
-.rp-row.low .rp-n, .rp-row.low .rp-name { color: var(--bad); }
-/* D-1103 point 1018: not enough this week (the preview's shortages and skipped recipe inputs): filled red; red text alone is running out within weeks */
-.rp-row.ne, .rp-trow.ne { background: var(--bad-soft); box-shadow: inset 3px 0 0 var(--bad); }
-.rp-row.ne .rp-n, .rp-row.ne .rp-name, .rp-trow.ne .rp-tname, .rp-trow.ne .rp-n { color: var(--bad); font-weight: 800; }
-.rp-goods button.rp-row, .rp-rows button.rp-row { width: 100%; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
-button.rp-good { font: inherit; cursor: pointer; }
+.rp-mark { font-size: 11px; line-height: 1; text-align: center; cursor: help; }
+.rp-mark:empty { cursor: default; }
+.rp-mark.short { color: var(--warn); }
+.rp-end { width: 16px; }
+.rp-row.out .rp-n, .rp-row.out .rp-name, .rp-trow.out .rp-tname, .rp-trow.out .rp-n { color: var(--bad); }
+.rp-row.short .rp-n, .rp-row.short .rp-name, .rp-trow.short .rp-tname, .rp-trow.short .rp-n { color: var(--warn); }
+.rp-row.out { box-shadow: inset 2px 0 0 var(--bad); }
+.rp-row.short { box-shadow: inset 2px 0 0 var(--warn); } /* a thin edge so a short row stands out in the list, no fill */
+.rp-goods button.rp-row, .rp-rows button.rp-row, .rp-list button.rp-row, .rp-rlist button.rp-row { border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
 :is(.rp-goods, .rp-rows) button.rp-row:hover, :is(.rp-goods, .rp-rows) button.rp-row:focus-visible { background: var(--brass-soft); }
 :is(.respanel, .rp-goods) button:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
+.rp-rtoggle { width: 16px; min-height: 22px; padding: 0; border: 0; background: none; color: var(--gold); font: inherit; cursor: pointer; }
+.rp-rtoggle:hover, .rp-rtoggle:focus-visible { background: var(--brass-soft); }
+.rp-rgroup.open > .rp-rlist, .rp-group.open > .rp-list { border-left: 2px solid var(--hair); margin-left: 12px; }
+.rp-rgroup.open > .rp-rlist .rp-item, .rp-group.open > .rp-list .rp-item { padding-left: 4px; }
 
-.rp-head { display: inline-flex; align-items: center; gap: var(--s1); min-height: 28px; padding: 0 var(--s2); border: 1px solid var(--edge); border-radius: var(--r-pill);
-  background: var(--card); color: var(--ink); cursor: pointer; font: 700 var(--t-sm) var(--body); margin: var(--s1) 0; }
+.rp-head { display: inline-flex; align-items: center; gap: var(--s1); min-height: 22px; padding: 0 var(--s2); border: 1px solid var(--edge); border-radius: var(--r-pill);
+  background: var(--card); color: var(--ink); cursor: pointer; font: 700 var(--t-sm) var(--body); margin: 1px 0; }
 .rp-head:hover { border-color: var(--gold); }
 .rp-chev { color: var(--gold); }
-.rp-goods { padding-top: var(--s1); }
-.rp-sub { font: 600 var(--t-sm) var(--body); color: var(--muted); padding: 2px var(--s3); }
+.rp-goods { padding-top: 2px; }
+.rp-sub { display: flex; align-items: center; justify-content: space-between; font: 600 var(--t-sm) var(--body); color: var(--ink); padding: 1px 6px; border-top: 1px solid var(--hair); margin-top: 2px; }
 .rp-ghead { font-weight: 600; }
-.rp-arrow { display: inline-block; width: 1.1em; color: var(--gold); }
-.rp-list { display: flex; flex-wrap: wrap; gap: var(--s1); padding: var(--s1) var(--s3) var(--s2) var(--s5); }
-.rp-good.k-chip { background: var(--card); }
-.rp-good.low { border-color: var(--bad); }
-.rp-good.k-chip.short { background: var(--bad-soft); border-color: var(--bad); }
-.rp-good .rp-d, .rp-good .rp-wk { margin-left: 2px; }
+.rp-arrow { color: var(--gold); font-size: 12px; }
 .rp-note { padding: 2px var(--s3); font-size: var(--t-xs); color: var(--muted); }
-/* Keep the hold footprint and the phone strip. Use the desktop rail for stock and forecast rows. */
-.respanel:not(.strip) .rp-rows { display: flex; flex-wrap: wrap; }
-.respanel:not(.strip) .rp-rgroup { width: 100%; }
-.respanel:not(.strip) .rp-rows > .rp-ration { display: flex; flex: 1 1 50%; min-width: 0; flex-wrap: wrap; align-content: center; gap: 0 2px; padding-inline: 3px; box-sizing: border-box; }
-.respanel:not(.strip) .rp-rows > .rp-ration .rp-wk { margin-left: auto; }
-.respanel:not(.strip) .rp-row { min-height: 21px; padding: 1px 5px; column-gap: 3px; }
-.respanel:not(.strip) .rp-ic { font-size: 16px; }
-.respanel:not(.strip) .rp-rtoggle { width: 22px; min-height: 22px; padding: 0; }
-.respanel:not(.strip) .rp-ration { grid-template-columns: 22px auto minmax(0, 1fr) auto auto; }
-.respanel:not(.strip) .rp-ghead { grid-template-columns: minmax(0, 1fr) auto auto auto; }
-.respanel:not(.strip) .rp-list { gap: 2px; padding: 1px 4px 2px 9px; }
-.respanel:not(.strip) .rp-rlist { padding: 0 0 1px 8px; }
-.respanel:not(.strip) .rp-sub { display: flex; align-items: center; justify-content: space-between; padding: 0 6px; border-top: 1px solid var(--hair); }
-.respanel:not(.strip) .rp-head { min-height: 22px; margin: 1px 0; }
-.respanel:not(.strip) .rp-goods { padding-top: 1px; }
-:is(.rp-goods, .rp-rows) button.rp-row.ne { background: var(--bad-soft); }
-.rp-shortages { padding: 2px 6px 5px; border-bottom: 1px solid var(--hair); }
-.rp-shortages strong { color: var(--bad); font-size: var(--t-xs); }
-.rp-shortages > div { display: flex; flex-wrap: wrap; gap: 2px 4px; }
-.rp-short-good { color: var(--bad); background: var(--bad-soft); border: 0; border-radius: var(--r-sm); padding: 2px 4px; font: 600 var(--t-xs) var(--body); }
-button.rp-short-good { cursor: pointer; }
+
 /* the per-good table in its drawer: stacked rows, never a wide table */
 .rp-table { display: grid; gap: 2px; }
-.rp-trow { display: grid; grid-template-columns: minmax(0, 1fr) auto auto auto; gap: 0 var(--s2); align-items: baseline; padding: var(--s1) 0; border-bottom: 1px solid var(--hair); }
-.rp-trow.low .rp-tname, .rp-trow.low .rp-n { color: var(--bad); }
+.rp-trow { display: grid; grid-template-columns: minmax(0, 1fr) auto 40px 14px; gap: 0 var(--s2); align-items: baseline; padding: var(--s1) 0; border-bottom: 1px solid var(--hair); }
 .rp-tname { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .rp-more { grid-column: 1 / -1; font-size: var(--t-xs); color: var(--muted); overflow-wrap: anywhere; line-height: 1.3; }
 .k-drawer .rp-goods { padding: 0; }
 .k-drawer .rp-sub { display: none; } /* the drawer's title says Goods */
-.k-drawer .rp-row { padding-inline: 0; }
-.k-drawer .rp-list { padding-left: var(--s4); }
 
 /* ---------------------------------------------------------------- a rare find's card (D-0426 item 4): above the screen, never over a button */
 .sh-flav { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -203,8 +177,10 @@ button.rp-short-good { cursor: pointer; }
   .stagewrap.withres, .stagewrap.withres.withtray { grid-template-columns: minmax(0, 1fr); gap: var(--s2); }
   .respanel.strip { position: static; width: auto; max-height: none; overflow: visible; padding: 0; }
   .rp-strip { display: flex; align-items: center; gap: var(--s1); padding: 2px var(--s1); }
-  .respanel.strip .rp-rows { display: flex; align-items: center; gap: var(--s1); overflow-x: auto; flex: 1 1 auto; min-width: 0; scrollbar-width: thin; }
-  .respanel.strip .rp-ration { display: inline-flex; gap: 2px; flex: none; padding: 0 var(--s1); min-height: 40px; width: auto; }
+  .respanel.strip .rp-rows { display: flex; align-items: center; gap: var(--s1); overflow-x: auto; flex: 1 1 auto; min-width: 0; scrollbar-width: thin;
+    mask-image: linear-gradient(to right, #000 calc(100% - 18px), transparent); padding-right: 14px; } /* the strip fades at its right end: more rations scroll in */
+  .respanel.strip .rp-ration { display: inline-flex; align-items: center; gap: 2px; flex: none; padding: 0 var(--s1); min-height: 40px; width: auto; }
+  .respanel.strip .rp-ration .rp-name, .respanel.strip .rp-ration .rp-d:empty, .respanel.strip .rp-ration .rp-mark:empty { display: none; } /* the strip: icon, stock, change, mark */
   .respanel.strip .rp-ic { font-size: var(--i-sm); }
   .respanel.strip .rp-head { flex: none; min-height: 36px; margin: 0; }
   .respanel.strip [data-testid="goods-btn"] { flex: none; }

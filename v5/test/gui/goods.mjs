@@ -2,7 +2,7 @@
 // expand", "goods i meant"): loads the saves `npx tsx test/gui/goods-save.ts <dir>` writes. Under the Rations, the Goods groups
 // (goodsView's: the stock beyond the rations) are headers with an arrow, collapsed by default; one opens to its goods (count, this week's net, weeks left), a ration's
 // good is never listed twice, the open state survives a reload, Enter on a focused header toggles it, a good opens the Stock screen lit
-// on that good (from the base, from a sub-screen, on the Stock itself), a short good's group opens by itself, the board's rows are
+// on that good (from the base, from a sub-screen, on the Stock itself), a short good shows under its closed group (D-1103 point 1072), the board's rows are
 // plain, then phone width (420 px, no page-wide scroll). The panel's width never changes on a press (the designer: "it shouldnt change
 // width"): asserted after every press, and the head's details show on a second line, no wide table.
 //   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/goods.mjs --dir <dir> --short <good> [--out <dir>] [--url http://localhost:$AIRAIDER_TEST_PORT/]
@@ -39,15 +39,26 @@ const load = async (file, wait = '[data-testid="hold"]') => {
   await page.evaluate(s => { localStorage.setItem('airaider.v5.save', s); localStorage.removeItem('airaider.v5.goodsgroups'); localStorage.removeItem('airaider.v5.respanel'); }, readFileSync(join(DIR, file), 'utf8'));
   await page.reload();
   await click('button:has-text("Continue")');
-  await page.waitForSelector(wait);
+  await settle(wait);
 };
+// after Continue: the week's paper put away (it opens by itself, D-1126) and any popup the week opens with closed (a find, an event)
+async function settle(wait = '[data-testid="hold"]') {
+  await page.waitForTimeout(400);
+  for (let i = 0; i < 6; i++) {
+    if (await page.locator('.k-modal-layer').count()) await page.locator('.k-modal-layer button:has-text("×")').first().click(); // the week's opening card
+    else if (await page.locator('[data-testid="paper"]').count()) await click('.shead button:has-text("←")'); // the week's paper
+    else break;
+    await page.waitForTimeout(300);
+  }
+  await page.waitForSelector(wait);
+}
 const heads = () => page.locator('[data-testid="goods"] .rp-ghead[aria-expanded]');
 const goodsOf = g => page.locator(`[data-testid="group-${g}"] .rp-good`);
 const width = async () => { const b = await page.locator('[data-testid="respanel"]').boundingBox(), c = await page.locator('.stagecol').boundingBox(); return `${Math.round(b.width)}/${Math.round(c.x)}`; };
 // the designer: "when i click any of the food it becomes really wide. it shouldnt change width": the panel's width and the screen's
 // left edge must be the same before and after every press
 const sameWidth = async (w0, what) => { await page.waitForTimeout(120); const w1 = await width(); check(w0 === w1, `${what}: the panel keeps its width (panel/stage x ${w0} → ${w1})`); };
-const groupName = async h => (await h.locator('xpath=..').getAttribute('data-testid')).replace(/^group-/, '');
+const groupName = async h => (await h.locator('xpath=ancestor::div[starts-with(@data-testid,"group-")][1]').getAttribute('data-testid')).replace(/^group-/, '');
 
 // 1. the base at week 31: the Goods under the Rations, each group collapsed, a header with its total
 await load('goods-base.json');
@@ -70,7 +81,7 @@ const first = await rows.first().innerText();
 check(/\d/.test(first), `a good row shows its count (${first.replace(/\s+/g, ' ')})`);
 check(/[−+▲▼]\d|\b0\b/.test(`${first} ${await rows.first().getAttribute('data-tip')}`), "a good row shows this week's net"); // ▲/▼ on the chip, 0 in its tip
 const rationGoods = await page.evaluate(() => [...document.querySelectorAll('[data-testid^="ration-"]')].map(e => e.getAttribute('title') ?? ''));
-check(rationGoods.length === 5, 'the five ration rows are still there');
+check(rationGoods.length >= 5, `the ration rows are still there (${rationGoods.length}: every need's, D-1103 point 759)`);
 for (const g of ['water', 'vegetables', 'linen']) check((await page.locator(`[data-testid="good-${g}"]`).count()) === 0, `${g} (a ration row's good) is not listed again under Goods`);
 await shot('base-group-open', false);
 // every group open: the panel stays narrow and scrolls inside itself
@@ -96,12 +107,12 @@ await shot('base-all-open-full');
 // 3. remembered: a reload keeps the open and closed groups
 await page.reload();
 await click('button:has-text("Continue")');
-await page.waitForSelector('[data-testid="hold"]');
+await settle();
 check((await page.locator(`[data-testid="group-${target}"] .rp-ghead[aria-expanded="true"]`).count()) === 1, 'after a reload the opened group is still open (localStorage)');
 for (let i = 0; i < nHeads; i++) { const h = heads().nth(i); if ((await h.getAttribute('aria-expanded')) === 'true') await h.click(); }
 await page.reload();
 await click('button:has-text("Continue")');
-await page.waitForSelector('[data-testid="hold"]');
+await settle();
 check((await page.locator('[data-testid="goods"] .rp-ghead[aria-expanded="true"]').count()) === 0, 'closed again, they stay closed after a reload');
 
 // 4. the keyboard: Enter on a focused header opens it
@@ -144,26 +155,23 @@ await click(`[data-testid="good-${good}"]`);
 await page.waitForSelector('[data-testid="stock-good"].lit');
 check((await page.locator(`[data-testid="stock-good"].lit[data-good="${good}"]`).count()) === 1, 'from the Roster, a good opens the Stock on it');
 
-// 6. a short good: its group opens by itself, the row in red (6b: and a stored pick does not hide it)
+// 6. D-1103 point 1072: a short good shows under its closed group's header without a press (only the out or short goods, not the whole
+// group), its row and the header marked; pressing the header opens the whole group, and the pick is kept after a reload
 await load('goods-short.json');
 if (SHORT) {
   const row = page.locator(`[data-testid="good-${SHORT}"]`);
   check((await row.count()) === 1 && (await row.evaluate(e => e.classList.contains('low'))), `the short good (${SHORT}) shows without a press, marked low`);
-  await shot('short-open', false);
-  // 6b. a stored pick does not hide a short: a group the player closed while calm opens by itself once a good in it runs short, and a
-  // short group the player closes keeps a red header (the pick is stamped with the short state it was made in; nothing cleared here)
   const sg = (await row.locator('xpath=ancestor::div[starts-with(@data-testid,"group-")][1]').getAttribute('data-testid')).replace(/^group-/, '');
-  await page.evaluate(g => localStorage.setItem('airaider.v5.goodsgroups', JSON.stringify({ [g]: { open: false, short: false } })), sg);
-  await page.reload();
-  await click('button:has-text("Continue")');
-  await page.waitForSelector('[data-testid="goods"]');
-  check((await page.locator(`[data-testid="good-${SHORT}"]`).count()) === 1, `closed while calm, the ${sg} group opens by itself for the short ${SHORT}`);
-  await click(`[data-testid="group-${sg}"] .rp-ghead`);
-  await page.reload();
-  await click('button:has-text("Continue")');
-  await page.waitForSelector('[data-testid="goods"]');
   const sh = page.locator(`[data-testid="group-${sg}"] .rp-ghead`);
-  check((await sh.getAttribute('aria-expanded')) === 'false' && (await sh.evaluate(e => e.classList.contains('low'))), `closed while short, the ${sg} group stays closed after a reload with its header red`);
+  check((await sh.getAttribute('aria-expanded')) === 'false' && (await sh.evaluate(e => e.classList.contains('low'))) && (await page.locator(`[data-testid="group-${sg}"] .rp-good`).count()) === 1,
+    `the closed ${sg} group shows only its short good, its header marked`);
+  await shot('short-open', false);
+  await click(`[data-testid="group-${sg}"] .rp-ghead`);
+  check((await sh.getAttribute('aria-expanded')) === 'true', `pressed, the ${sg} group opens to all its goods`);
+  await page.reload();
+  await click('button:has-text("Continue")');
+  await settle('[data-testid="goods"]');
+  check((await page.locator(`[data-testid="group-${sg}"] .rp-ghead`).getAttribute('aria-expanded')) === 'true', `the opened ${sg} group stays open after a reload`);
 } else check(false, 'no --short good passed (goods-save.ts prints it)');
 
 // 7. the board: the rows are plain (the Stock is not a step away), and it still renders
@@ -171,7 +179,7 @@ await load('goods-base.json');
 await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('airaider.v5.save')); s.screen = { name: 'board' }; localStorage.setItem('airaider.v5.save', JSON.stringify(s)); });
 await page.reload();
 await click('button:has-text("Continue")');
-await page.waitForSelector('[data-testid="goods"]');
+await settle('[data-testid="goods"]');
 await click(`[data-testid="group-${target}"] .rp-ghead`);
 check((await page.locator('[data-testid="goods"] button.rp-good').count()) === 0 && (await page.locator('[data-testid="goods"] .rp-good').count()) > 0, 'on the board the goods show as plain rows');
 await shot('board', false);

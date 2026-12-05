@@ -295,23 +295,29 @@ function Row({ press, className, testid, lines, children }: { press?: (() => voi
     ? <button type="button" className={className} data-testid={testid} onClick={press} {...tip(lines)}>{children}</button>
     : <div className={className} data-testid={testid} tabIndex={0} {...tip(lines)}>{children}</div>;
 }
-/** This week's change as an arrow and its number (▲1.3, ▼0.5); nothing when flat. */
-const Change = ({ c }: { c: number }) => (Math.abs(c) < 0.05 ? null : <span className={`rp-d ${c > 0 ? 'up' : 'down'}`}>{signed(c)}</span>);
+/** This week's change in its own fixed column (▲1.3, ▼0.5); an empty cell when flat, so every row's columns line up (D-1103 point 1072). */
+const Change = ({ c }: { c: number }) => (Math.abs(c) < 0.05 ? <span className="rp-d" aria-hidden="true" /> : <span className={`rp-d ${c > 0 ? 'up' : 'down'}`}>{signed(c)}</span>);
 /** D-1103 point 1065 (the designer: "instead of 1w, just mark those that are SHORTAGE" / "OUT and SHORTAGE are different"; then "too
  *  distracting as big texts. just use icons/symbols that you can hvoer"): ⛔ out (none held), ⚠ shortage (some held, not enough for this
- *  week), each named in its own tip; nothing otherwise (the weeks left stay in the row's tip). */
-const Mark = ({ out, short }: { out: boolean; short: boolean }) => (out
-  ? <span className="rp-mark out" data-testid="rp-out" role="img" aria-label="Out" {...tip(['Out', 'none in stock'])}>⛔</span>
-  : short ? <span className="rp-mark short" data-testid="rp-short" role="img" aria-label="Shortage" {...tip(['Shortage', 'some in stock, not enough for this week'])}>⚠</span> : null);
+ *  week), each named in its own tip; an empty cell otherwise (the weeks left stay in the row's tip). */
+const Mark = ({ out, short, what }: { out: boolean; short: boolean; what?: string }) => (out
+  ? <span className="rp-mark out" data-testid="rp-out" role="img" aria-label="Out" {...tip(['Out', what ?? 'none in stock'])}>⛔</span>
+  : short ? <span className="rp-mark short" data-testid="rp-short" role="img" aria-label="Shortage" {...tip(['Shortage', what ?? 'some in stock, not enough for this week'])}>⚠</span>
+  : <span className="rp-mark" aria-hidden="true" />);
 const weekLine = (plan: boolean, c: number, w: number | null): (string | false)[] => [plan && `this week ${Math.abs(c) < 0.05 ? '0' : signed(c)}`, w != null && `lasts ${w} wk`];
+/** A row's state class: out (none held, red), short (some held, not enough this week, amber); low and ne stay for the reads and tests. */
+const stateCls = (out: boolean, short: boolean, low: boolean, ne: boolean): string => `${out ? ' out' : short ? ' short' : ''}${low ? ' low' : ''}${ne ? ' ne' : ''}`;
 
 /**
  * The RimWorld-style resource list (E-0123), always visible while planning: the five basic rations (rationView: icon, stock, this week's
  * change, the weeks left only when low, OUT only for a real shortage), the ▸ that opens every good's made, used, after and where it is
  * made in a drawer, then the Goods: goodsView's groups, each a header with its own goods' total and change and an arrow that opens it
- * in place to its goods as icon chips. A group opens by itself while one of its goods is short, its header red even when closed; a
- * group the player opened or closed stays so (localStorage) until its short state changes (D-0484). A row opens the Stock screen on its
- * good. One fixed width whatever is open. Under 700px it is one ration strip above the screen, the Goods behind 📦 in a drawer.
+ * in place to its goods. D-1103 point 1072 (the designer: "its VERY MESSY esp when lots of shorategs are going on" / "pls fix it
+ * properly"): one column, one line a row, every row the same fixed columns (icon, name, stock, change, ⛔/⚠, the ration's ▸), the state
+ * by the number's colour and the mark, no tinted rows and no separate "Short this week" list; a closed group or ration shows only its
+ * out or short goods under its header (D-0484's "a short good shows without a press", without spilling the whole list); a group the
+ * player opened stays open (localStorage). A row opens the Stock screen on its good. One fixed width whatever is open. Under 700px it is
+ * one ration strip above the screen, the Goods behind 📦 in a drawer.
  * The text UI prints the same reads: the header's Rations and Goods lines, the Stock screen's goods by group.
  */
 export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[]; act?: ScreenProps['act']; send?: ScreenProps['send'] }) {
@@ -330,45 +336,47 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
   });
 
   const line = new Map(view.goods.map(x => [x.good, x]));
-  // A drawn good as a row under its ration: icon, stock, this week's change, the weeks left only when low; its name is in the tip (D-0560).
-  const goodRow = (good: string) => {
-    const x = line.get(good), stock = x?.stock ?? s.stock[good] ?? 0, low = !!x?.low || stock <= 1e-9, ne = !!x?.notEnough;
+  // A good as a line: icon, name, stock, this week's change, ⛔/⚠, under its ration or its group.
+  const goodLine = (good: string, kind: 'ration' | 'group') => {
+    const x = line.get(good), stock = x?.stock ?? s.stock[good] ?? 0, low = !!x?.low || stock <= 1e-9, ne = !!x?.notEnough, out = low && stock <= 1e-9, short = ne && stock > 1e-9;
     return (
-      <Row key={good} press={toStock ? () => toStock(good) : null} className={`rp-row rp-sub-row${low ? ' low' : ''}${ne ? ' ne' : ''}`} testid={`rgood-${good}`}
-        lines={[cap(good), ne && 'not enough this week', `${r1(stock)} in stock`, ...(x ? weekLine(plan, x.net, x.weeks) : []), x && `from ${x.madeAt}`, toStock && 'Press for the Stock']}>
-        <span className="rp-ic" aria-hidden="true"><GoodIcon good={good} /></span><b className="rp-n">{r1(stock)}</b>{plan && x && <Change c={x.net} />}<Mark out={low && stock <= 1e-9} short={ne && stock > 1e-9} />
-      </Row>
+      <div key={good} className="rp-line">
+        <Row press={toStock ? () => toStock(good) : null} className={`rp-row rp-item ${kind === 'ration' ? 'rp-sub-row' : 'rp-good'}${stateCls(out, short, low, ne)}`} testid={kind === 'ration' ? `rgood-${good}` : `good-${good}`}
+          lines={[cap(good), ne && 'not enough this week', `${r1(stock)} in stock`, ...(x ? weekLine(plan, x.net, x.weeks) : []), x && `from ${x.madeAt}`, toStock && 'Press for the Stock']}>
+          <span className="rp-ic" aria-hidden="true"><GoodIcon good={good} /></span><span className="rp-name">{cap(good)}</span>
+          <b className="rp-n">{r1(stock)}</b>{plan && x ? <Change c={x.net} /> : <span className="rp-d" />}<Mark out={out} short={short} />
+        </Row>
+        <span className="rp-end" />
+      </div>
     );
   };
+  const alarmOf = (good: string): boolean => { const x = line.get(good), st = x?.stock ?? s.stock[good] ?? 0; return !!x?.notEnough || (!!x?.low && st <= 1e-9); };
   const rationRows = rations.map(r => {
     const g = r.goods[0], name = label(r.need, r.goods), one = r.goods.length === 1; // a ration of several goods shows its need's glyph
+    const out = r.out, short = !r.out && r.notEnough && r.stock > 1e-9;
     const lines = [name, r.notEnough && 'not enough this week', `${r1(r.stock)} in stock`, ...weekLine(plan, r.change, r.weeks), r.goods.length > 1 && r.goods.map(cap).join(', '),
       'each merc draws a ration a week', r.need === 'Medicine' && (r.out ? 'every Medicine good is out: the wounded stay wounded' : 'heals the wounded'), r.note, toStock && g && 'Press for the Stock'];
     const row = (
-      <Row press={toStock && g ? () => toStock(g) : null} className={`rp-row rp-ration${r.low ? ' low' : ''}${r.notEnough ? ' ne' : ''}`} testid={`ration-${r.need}`} lines={lines}>
-        <span className="rp-ic" aria-hidden="true">{one ? <GoodIcon good={g!} /> : NEED_GLYPH[r.need] ?? goodIcon('')}</span><b className="rp-n">{r1(r.stock)}</b>
-        {plan && <Change c={r.change} />}<Mark out={r.out} short={r.notEnough && r.stock > 1e-9} />
+      <Row press={toStock && g ? () => toStock(g) : null} className={`rp-row rp-ration${stateCls(out, short, r.low, r.notEnough)}`} testid={`ration-${r.need}`} lines={lines}>
+        <span className="rp-ic" aria-hidden="true">{one ? <GoodIcon good={g!} /> : NEED_GLYPH[r.need] ?? goodIcon('')}</span><span className="rp-name">{name}</span><b className="rp-n">{r1(r.stock)}</b>
+        {plan ? <Change c={r.change} /> : <span className="rp-d" />}<Mark out={out} short={short} />
       </Row>
     );
-    if (narrow || r.goods.length <= 1) return <Fragment key={r.need}>{row}</Fragment>; // A single good is already the stock button. The narrow strip has no nested rows.
-    const key = `ration-${r.need}`, pick = picked[key], alarm = r.low || r.notEnough, isOpen = pick && pick.short === alarm ? pick.open : alarm; // opens by itself while short (as the Goods groups do)
+    if (narrow) return <Fragment key={r.need}>{row}</Fragment>; // the narrow strip has no nested rows
+    if (r.goods.length <= 1) return <div key={r.need} className="rp-line">{row}<span className="rp-end" /></div>; // a single good is already the stock button
+    const key = `ration-${r.need}`, isOpen = !!picked[key]?.open, alarm = r.goods.filter(alarmOf); // closed: only its out or short goods show
     return (
       <div key={r.need} className={`rp-rgroup${isOpen ? ' open' : ''}`} data-testid={`rgroup-${r.need}`}>
-        {row}
-        <button type="button" className="rp-rtoggle" aria-expanded={isOpen} data-testid={`rtoggle-${r.need}`} onClick={() => setGroup(key, !isOpen, alarm)}
-          {...tip([`${name}: ${r.goods.map(cap).join(', ')}`, isOpen ? 'Press to close' : 'Press to see each good'])}>
-          <span aria-hidden="true">{isOpen ? '▾' : '▸'}</span>
-        </button>
-        {isOpen && <div className="rp-rlist">{r.goods.map(goodRow)}</div>}
+        <div className="rp-line">{row}
+          <button type="button" className="rp-rtoggle rp-end" aria-expanded={isOpen} data-testid={`rtoggle-${r.need}`} onClick={() => setGroup(key, !isOpen, alarm.length > 0)}
+            {...tip([`${name}: ${r.goods.map(cap).join(', ')}`, isOpen ? 'Press to close' : 'Press to see each good'])}>
+            <span aria-hidden="true">{isOpen ? '▾' : '▸'}</span>
+          </button>
+        </div>
+        {(isOpen || alarm.length > 0) && <div className="rp-rlist">{(isOpen ? r.goods : alarm).map(gd => goodLine(gd, 'ration'))}</div>}
       </div>
     );
   });
-  const goodChip = (x: GoodLine) => (
-    <Row key={x.good} press={toStock ? () => toStock(x.good) : null} className={`rp-good k-chip sm t-plain${x.low ? ' low' : ''}${x.notEnough ? ' short' : ''}`} testid={`good-${x.good}`}
-      lines={[cap(x.good), x.notEnough && 'not enough this week', `${r1(x.stock)} in stock`, ...weekLine(plan, x.net, x.weeks), `from ${x.madeAt}`, x.low && (x.stock <= 1e-9 ? 'out' : 'running out'), toStock && 'Press for the Stock']}>
-      <span className="k-ic" aria-hidden="true"><GoodIcon good={x.good} /></span><span className="k-n">{r1(x.stock)}</span>{plan && <Change c={x.net} />}<Mark out={x.low && x.stock <= 1e-9} short={x.notEnough && x.stock > 1e-9} />
-    </Row>
-  );
   const head = (
     <button type="button" className="rp-head" aria-expanded={table} onClick={() => setTable(true)} {...tip(['Every good', 'made, used, after this week and where it is made'])}>
       <span aria-hidden="true">📋</span><span className="rp-chev" aria-hidden="true">▸</span>
@@ -379,15 +387,20 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
       <div className="rp-sub"><span>📦 Goods</span>{!narrow && head}</div>
       {groups.length === 0 && <div className="rp-note">📦 Nothing beyond the rations yet</div>}
       {groups.map(g => {
-        const pick = picked[g.name], alarm = g.low || g.notEnough, isOpen = pick && pick.short === alarm ? pick.open : alarm;
+        const outs = g.goods.filter(x => x.low && x.stock <= 1e-9), shorts = g.goods.filter(x => x.notEnough && x.stock > 1e-9);
+        const alarm = g.goods.filter(x => alarmOf(x.good)), isOpen = !!picked[g.name]?.open, shown = isOpen ? g.goods : alarm;
+        const markWhat = [...outs.map(x => `${cap(x.good)}: out`), ...shorts.map(x => `${cap(x.good)}: not enough this week`)].join(' · ');
         return (
           <div key={g.name} className={`rp-group${isOpen ? ' open' : ''}`} data-testid={`group-${g.name}`}>
-            <button type="button" className={`rp-row rp-ghead${g.low ? ' low' : ''}${g.notEnough ? ' ne' : ''}`} aria-expanded={isOpen} onClick={() => setGroup(g.name, !isOpen, alarm)}
-              {...tip([g.name, g.notEnough && 'not enough this week', `${g.goods.length} good${g.goods.length === 1 ? '' : 's'}`, g.rations.length > 0 && `${g.rations.map(cap).join(', ')} in the rations`, ...weekLine(plan, g.change, g.weeks)], { named: true })}>
-              <span className="rp-name"><span className="rp-arrow" aria-hidden="true">{isOpen ? '▾' : '▸'}</span>{g.name}</span>
-              <b className="rp-n">{r1(g.total)}</b>{plan && <Change c={g.change} />}<Mark out={g.low && g.total <= 1e-9} short={g.notEnough && g.total > 1e-9} />
-            </button>
-            {isOpen && <div className="rp-list">{g.goods.map(goodChip)}</div>}
+            <div className="rp-line">
+              <button type="button" className={`rp-row rp-ghead${stateCls(outs.length > 0, outs.length === 0 && shorts.length > 0, g.low, g.notEnough)}`} aria-expanded={isOpen} onClick={() => setGroup(g.name, !isOpen, alarm.length > 0)}
+                {...tip([g.name, g.notEnough && 'not enough this week', `${g.goods.length} good${g.goods.length === 1 ? '' : 's'}`, g.rations.length > 0 && `${g.rations.map(cap).join(', ')} in the rations`, ...weekLine(plan, g.change, g.weeks), markWhat || null], { named: true })}>
+                <span className="rp-ic rp-arrow" aria-hidden="true">{isOpen ? '▾' : '▸'}</span><span className="rp-name">{g.name}</span>
+                <b className="rp-n">{r1(g.total)}</b>{plan ? <Change c={g.change} /> : <span className="rp-d" />}<Mark out={outs.length > 0} short={shorts.length > 0} what={markWhat || undefined} />
+              </button>
+              <span className="rp-end" />
+            </div>
+            {shown.length > 0 && <div className="rp-list">{shown.map(x => goodLine(x.good, 'group'))}</div>}
           </div>
         );
       })}
@@ -395,13 +408,6 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
   );
   return (
     <aside className={`respanel${narrow ? ' strip' : ''}`} aria-label="Resources" data-testid="respanel">
-      {!narrow && !!expected?.notEnough?.length && <section className="rp-shortages" aria-label="Short this week">
-        <strong>Short this week</strong>
-        <div>{expected.notEnough.map(good => (
-          <Row key={good} press={toStock ? () => toStock(good) : null} className="rp-short-good" testid={`short-${good}`}
-            lines={[cap(good), 'Not enough this week', toStock && 'Press for the Stock']}>{cap(good)}</Row>
-        ))}</div>
-      </section>}
       {narrow
         ? <div className="rp-strip"><div className="rp-rows">{rationRows}</div>{head}<span data-testid="goods-btn"><IconBtn icon="📦" size="sm" tip={['Goods', 'the stock beyond the rations']} onClick={() => setGoodsOpen(true)} /></span></div>
         : <div className="rp-rows">{rationRows}</div>}
@@ -410,7 +416,7 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
       <Drawer open={table} onClose={() => setTable(false)} title="Every good" icon="📋" testid="goods-table">
         <div className="rp-table">
           {view.goods.map(x => (
-            <div key={x.good} className={`rp-trow${x.low ? ' low' : ''}${x.notEnough ? ' ne' : ''}`}>
+            <div key={x.good} className={`rp-trow${stateCls(x.low && x.stock <= 1e-9, x.notEnough && x.stock > 1e-9, x.low, x.notEnough)}`}>
               <span className="rp-tname"><span aria-hidden="true"><GoodIcon good={x.good} /></span> {cap(x.good)}</span>
               <b className="rp-n">{r1(x.stock)}</b>{plan && <Change c={x.net} />}<Mark out={x.low && x.stock <= 1e-9} short={x.notEnough && x.stock > 1e-9} />
               <span className="rp-more">{plan ? `made ${r1(x.made)} · used ${r1(x.used)} · after ${r1(x.after)} · ` : ''}{x.madeAt}</span>
