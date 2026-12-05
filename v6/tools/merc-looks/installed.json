@@ -739,6 +739,13 @@
     "drawnCm": 192.0,
     "source": "E-0450:dragonkin-man/alchemy-4"
   },
+  "dragonkin-man/alchemy-5": {
+    "base": "img/units/shared/dragonkin-man/alchemy-5",
+    "canvas": "v3",
+    "cm": 194,
+    "drawnCm": 182.0371971593155,
+    "source": "E-0450:dragonkin-man/alchemy-5"
+  },
   "dragonkin-man/animal-handling-1": {
     "base": "img/units/dragonkin-man/animal-handling",
     "canvas": "stock",
@@ -815,6 +822,13 @@
     "canvas": "stock",
     "cm": 191,
     "source": "E-0354:dragonkin-man/intimidation"
+  },
+  "dragonkin-man/intimidation-2": {
+    "base": "img/units/shared/dragonkin-man/intimidation-2",
+    "canvas": "v3",
+    "cm": 192,
+    "drawnCm": 192.0,
+    "source": "E-0450:dragonkin-man/intimidation-2"
   },
   "dragonkin-man/leadership-1": {
     "base": "img/units/dragonkin-man/leadership",
@@ -1473,6 +1487,13 @@
     "cm": 181,
     "source": "E-0354:easterner-man/doctor"
   },
+  "easterner-man/doctor-3": {
+    "base": "img/units/shared/easterner-man/doctor-3",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 175.0,
+    "source": "E-0450:easterner-man/doctor-3"
+  },
   "easterner-man/doctor-4": {
     "base": "img/units/shared/easterner-man/doctor-4",
     "canvas": "v3",
@@ -1704,6 +1725,13 @@
     "canvas": "stock",
     "cm": 177,
     "source": "E-0354:easterner-man/smithing"
+  },
+  "easterner-man/smithing-2": {
+    "base": "img/units/shared/easterner-man/smithing-2",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 179.0,
+    "source": "E-0450:easterner-man/smithing-2"
   },
   "easterner-man/spirit-1": {
     "base": "img/units/easterner-man/fae",
@@ -3684,6 +3712,13 @@
     "cm": 182,
     "source": "E-0354:orc-man/leadership"
   },
+  "orc-man/leadership-2": {
+    "base": "img/units/shared/orc-man/leadership-2",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 183.61753974259605,
+    "source": "E-0450:orc-man/leadership-2"
+  },
   "orc-man/lore-1": {
     "base": "img/units/orc-man/lore",
     "canvas": "stock",
@@ -3916,6 +3951,13 @@
     "canvas": "stock",
     "cm": 193,
     "source": "E-0354:orc-man/survival"
+  },
+  "orc-man/survival-3": {
+    "base": "img/units/shared/orc-man/survival-3",
+    "canvas": "v3",
+    "cm": 199,
+    "drawnCm": 199.0,
+    "source": "E-0450:orc-man/survival-3"
   },
   "orc-man/tailoring-1": {
     "base": "img/units/orc-man/tailoring",
@@ -4263,6 +4305,13 @@
     "canvas": "stock",
     "cm": 179,
     "source": "E-0354:southerner-man/alchemy"
+  },
+  "southerner-man/alchemy-3": {
+    "base": "img/units/shared/southerner-man/alchemy-3",
+    "canvas": "v3",
+    "cm": 187,
+    "drawnCm": 187.0,
+    "source": "E-0450:southerner-man/alchemy-3"
   },
   "southerner-man/animal-handling-1": {
     "base": "img/units/southerner-man/animal-handling",
@@ -5456,6 +5505,13 @@
     "drawnCm": 165.0,
     "source": "E-0450:westerner-woman/lore-2"
   },
+  "westerner-woman/lore-4": {
+    "base": "img/units/shared/westerner-woman/lore-4",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 174.0,
+    "source": "E-0450:westerner-woman/lore-4"
+  },
   "westerner-woman/magic-1": {
     "base": "img/units/westerner-woman/fire-magic",
     "canvas": "stock",
@@ -5812,6 +5868,13 @@
     "drawnCm": 182.0,
     "source": "E-0450:wolfkin-man/lore-3"
   },
+  "wolfkin-man/lore-5": {
+    "base": "img/units/shared/wolfkin-man/lore-5",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 186.0,
+    "source": "E-0450:wolfkin-man/lore-5"
+  },
   "wolfkin-man/magic-1": {
     "base": "img/units/wolfkin-man/fire-magic",
     "canvas": "stock",
@@ -5941,6 +6004,13 @@
     "cm": 193,
     "drawnCm": 188.84497283950242,
     "source": "E-0450:wolfkin-man/negotiation-2"
+  },
+  "wolfkin-man/negotiation-4": {
+    "base": "img/units/shared/wolfkin-man/negotiation-4",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 187.75965690364322,
+    "source": "E-0450:wolfkin-man/negotiation-4"
   },
   "wolfkin-man/negotiation-5": {
     "base": "img/units/shared/wolfkin-man/negotiation-5",
