@@ -145,3 +145,45 @@ The designer (2026-12-05), after the result above: "for transparent: can you try
 - Lesson for docs/findings.md: a sharper template does not sharpen gpt-image's transparent output (clean line art: +0%); only a template holding the finished character's own art helps (+27%, still under opaque), so the softness is the transparent mode, not the template (E-0462 follow-up).
 
 **Cost:** 6 calls, **$0.238** (`cost-sharp.jsonl`). Haiku free. **Files:** `art/sharp/manifest.json` (14 records: the three templates, wolf4, two earlier transparent and two opaque anchors, then the six outputs), `art/sharp/face-*.png` (384x384), `strip-*.png`, `template-<T>.png` (each template on grey), `tface-<T>.png` (its idle stand-in head at 4x); scripts `standins.py`, `sharptpl.py`, `tplcheck.py`, `sharp.mts`, `sharpmeasure.py`, `sharpart.py`, `sharpblind.py`, `sharprank.py`, `sharpmanifest.py`; inputs in `raw/sharp/inputs/`, outputs in `raw/sharp/<T>-<n>/`.
+
+## Follow-up: no background words in the prompt
+
+The designer (2026-12-05): "so basically i think you shouldnt say alpha channel, and instead add a flag as parameter". Hypothesis: the prompt's own words about transparency and the background make transparent output soft; the API flag alone should carry it.
+
+**Setup** (`nobg.mts`, cost in `cost-nobg.jsonl`). Today's live call as in cell K (`raw/inputs/t-v76.png`, splash `raw/inputs/s-tr.png`, gpt-image-2.5-sunburst medium, png, 1280x1008), the prompt `prompt-nobg.txt`: `prompt-live.txt` with these phrases removed (every other word unchanged; the cyan separator lines instruction stays, in the first line and in Layout):
+1. First line: "keeping its thin cyan separator lines exactly where they are ~~and the cells' backgrounds transparent~~."
+2. Ink and paint: ", drawn exactly as on a cel over a plain flat backdrop:" became ":".
+3. Ink and paint: "flat, fully opaque color fills" became "flat color fills".
+4. Ink and paint: "; the figure ends at that outline in a hard, clean cut-out edge." removed (the sentence ends after "a glossy highlight.").
+5. The whole last line: "Background: transparent in every cell; the image holds only the cyan separator lines, the figures, their tools and small effects."
+
+Kept: "Outside the hurt cell, every layer the outfit names is drawn in full and opaque." (the clothes-coverage rule, not the image's transparency). No word "transparent", "alpha", "backdrop", "background" or "cut-out" is left.
+- **N**: flag `background: 'transparent'`, 2 samples. **N-op**: flag `'opaque'`, 1 sample.
+- Measures as above (`nobgmeasure.py` -> `raw/nobg/measures.json`, cut figures in `raw/nobg/cut/`; head ratio `headread.py` -> `raw/nobg/headreads.jsonl`, N-1 read three times, two reads past 0.45 dropped). N-op came back RGB on black, which `measure.py`'s checker and flat keys flood into the near-black ink; `nobgkey.py` keys it first (every channel <= 6, connected to the border or a cyan line; hard key; 45% of the sheet) and `measure.py` reads the result's alpha. The threshold barely moves it: <= 12 gives 8235, <= 6 gives 8564 (<= 2 misses the backdrop's dark fringe).
+
+**Outputs** (head sharp = the mean of idle, hurt and attack):
+
+| run | flag | alpha | head sharp #1 / #2 | mean | hard edge | head ratio | cost |
+|---|---|---|---|---|---|---|---|
+| **N** no background words | transparent | real: RGBA, 30-35% px fully clear, same alpha histogram as the earlier transparent sheets | 3349 / 3270 | **3310** | 0.351 | 0.23 / 0.20 | $0.0369 each |
+| **N-op** no background words | opaque | none: RGB, a plain black (0,0,0) backdrop in every cell, no checkerboard | 8564 | **8564** | **0.558** | 0.24 | $0.0369 |
+| earlier: live prompt, same inputs (3 samples) | transparent | real | 3928 / 2899 / 3202 | 3343 | 0.371 | 0.22-0.26 | |
+| earlier: sharp follow-up control K (2) | transparent | real | 3339 / 3296 | 3318 | 0.355 | 0.21 / 0.22 | |
+| earlier: all transparent outputs (18) | transparent | | 2215-3928 | 2950 | 0.350 | | |
+| earlier: live prompt, same inputs, opaque (3) | opaque | drawn checkerboard | | 7040 | | | |
+| earlier: all opaque outputs (18) | opaque | | 4779-8929 | 6667 | 0.459 | | |
+| wolf4 (in-game source, quality high) | | | | 8576 | 0.507 | 0.22 | |
+
+- **N changes nothing**: 3310 vs 3333 for the five earlier transparent samples of the same call (-1%, inside the ~15% noise); hard edge 0.351 vs 0.36. The alpha is real and the figures the same size (262-290 px) and head ratio.
+- **N-op paints a plain black backdrop**, not the checkerboard the live prompt drew opaque in all its outputs: with no background words the model picks black. Its heads are among the sharpest outputs of the experiment (8564, the earlier opaque range's top; the hardest edges of any output, 0.558, above wolf4's 0.507), one sample. Black is a poor key colour for this art: the near-black ink outline meets it with no colour step, so a live key would need a coloured backdrop named in the prompt (E-0461's D) or a dark-tolerant key.
+
+**Haiku blind** (`nobgblind.py`; `raw/nobg/blind-key.json`, `blind-verdicts.json`, `rank-places.json`; R = wolf4's face; faces `art/nobg/face-*.png`):
+- Pairs, each shown in both orders: N vs K: K sharper, cleaner lines, closer to R in 4 of 4. N vs the opaque anchor: the anchor in 4 of 4. N vs the earlier live transparent call: split 1-1 in each pair, both times the second-shown (Y) face won: position bias. Haiku picked Y in 8 of 12.
+- Six shuffled rankings of eight faces (mean place, sharp): the opaque anchor 3.2; N-2, N-op, K-2 4.0; N-1 4.2; K-1 4.3; the earlier live #1 and #2 6.2. N sits with K; as in the sharp follow-up, Haiku at this zoom does not separate the 2.5x steps reliably (N-op, 2.6x N's code sharpness, ties N), so the code measure carries the verdict.
+
+**Verdict.**
+- **Removing the background words does not lift transparent output** (3310 vs 3333). The flag alone gives the same real alpha and the same soft heads: the softness is the transparent mode, not the prompt's wording. The designer's cleanup is still worth making (shorter prompt, same result, and the flag carries transparency on its own), but it is not the sharpness fix.
+- With no background words, the opaque flag paints flat black instead of a fake checkerboard, and draws at full opaque sharpness (8564). So the prompt's "transparent" words were what made opaque sheets paint a checkerboard; for the opaque-and-key route the prompt should name a key colour (black is unkeyable against the ink).
+- Lesson for docs/findings.md: the prompt's background / transparency words do not cause gpt-image's soft transparent output (removed, heads -1%); the `background: transparent` flag alone gives the same real alpha and the same softness; with no such words the opaque flag paints plain black, not a checkerboard (E-0462 follow-up).
+
+**Cost:** 3 calls, **$0.111** (`cost-nobg.jsonl`; $0.0369 each, 4015 input tokens). Haiku free. **Files:** `art/nobg/manifest.json` (10 records: wolf4, the earlier live transparent call #1-2, K-1, K-2, the opaque anchor #1-2, then N-1, N-2, N-op), `art/nobg/face-*.png` (384x384), `strip-*.png`; scripts `nobg.mts`, `nobgkey.py`, `nobgmeasure.py`, `nobgart.py`, `nobgblind.py`, `nobgmanifest.py`; prompt `prompt-nobg.txt`; outputs `raw/nobg/<N|Nop>-<n>/sheet.png` (N-op also `sheet-keyed.png`).

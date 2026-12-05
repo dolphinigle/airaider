@@ -1,0 +1,346 @@
+[
+ {
+  "id": "ref-wolf4",
+  "label": "Old sheet: E-0213 run wolf4, the in-game source (R in the blind)",
+  "factors": null,
+  "sample": null,
+  "face": "face-ref-wolf4.png",
+  "strip": "strip-ref-wolf4.png",
+  "headSharp": 8576,
+  "hardEdge": 0.507,
+  "headRatio": 0.223,
+  "cost": 0,
+  "frames": {
+   "idle": {
+    "headSharp": 8632,
+    "hardEdge": 0.524,
+    "figSharp": 5829
+   },
+   "hurt": {
+    "headSharp": 8606,
+    "hardEdge": 0.497,
+    "figSharp": 6257
+   },
+   "attack": {
+    "headSharp": 8489,
+    "hardEdge": 0.5,
+    "figSharp": 4974
+   }
+  },
+  "note": "quality HIGH, returned opaque RGB on magenta (2026-11-14)"
+ },
+ {
+  "id": "P_live-T_tr-S_tr-B_tr-1",
+  "label": "Earlier: today's live prompt (with its background words), t-v76, transparent splash, transparent output #1",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr"
+  },
+  "sample": 1,
+  "face": "face-P_live-T_tr-S_tr-B_tr-1.png",
+  "strip": "strip-P_live-T_tr-S_tr-B_tr-1.png",
+  "headSharp": 3928,
+  "hardEdge": 0.391,
+  "headRatio": 0.259,
+  "cost": 0.03723,
+  "frames": {
+   "idle": {
+    "headSharp": 3327,
+    "hardEdge": 0.379,
+    "figSharp": 2331
+   },
+   "hurt": {
+    "headSharp": 4144,
+    "hardEdge": 0.371,
+    "figSharp": 2570
+   },
+   "attack": {
+    "headSharp": 4311,
+    "hardEdge": 0.423,
+    "figSharp": 1607
+   }
+  },
+  "note": "Haiku blind mean place of 8 over six rankings: sharp 6.2, lines 6.5, closer to wolf4 6.3"
+ },
+ {
+  "id": "P_live-T_tr-S_tr-B_tr-2",
+  "label": "Earlier: the same live call #2",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr"
+  },
+  "sample": 2,
+  "face": "face-P_live-T_tr-S_tr-B_tr-2.png",
+  "strip": "strip-P_live-T_tr-S_tr-B_tr-2.png",
+  "headSharp": 2899,
+  "hardEdge": 0.339,
+  "headRatio": 0.22,
+  "cost": 0.03723,
+  "frames": {
+   "idle": {
+    "headSharp": 2755,
+    "hardEdge": 0.335,
+    "figSharp": 2026
+   },
+   "hurt": {
+    "headSharp": 2168,
+    "hardEdge": 0.273,
+    "figSharp": 2457
+   },
+   "attack": {
+    "headSharp": 3774,
+    "hardEdge": 0.41,
+    "figSharp": 2047
+   }
+  },
+  "note": "Haiku blind mean place of 8 over six rankings: sharp 6.2, lines 5.2, closer to wolf4 5.5"
+ },
+ {
+  "id": "sharp-K-1",
+  "label": "Earlier (sharp-template follow-up): the same live call, control K #1",
+  "factors": {
+   "P": "live",
+   "T": "K",
+   "S": "tr",
+   "B": "tr"
+  },
+  "sample": 1,
+  "face": "face-sharp-K-1.png",
+  "strip": "strip-sharp-K-1.png",
+  "headSharp": 3339,
+  "hardEdge": 0.357,
+  "headRatio": 0.21,
+  "cost": 0.03723,
+  "frames": {
+   "idle": {
+    "headSharp": 3637,
+    "hardEdge": 0.388,
+    "figSharp": 2718
+   },
+   "hurt": {
+    "headSharp": 2972,
+    "hardEdge": 0.328,
+    "figSharp": 3058
+   },
+   "attack": {
+    "headSharp": 3410,
+    "hardEdge": 0.356,
+    "figSharp": 2123
+   }
+  },
+  "note": "Haiku blind mean place of 8 over six rankings: sharp 4.3, lines 4.8, closer to wolf4 4.7"
+ },
+ {
+  "id": "sharp-K-2",
+  "label": "Earlier (sharp-template follow-up): control K #2",
+  "factors": {
+   "P": "live",
+   "T": "K",
+   "S": "tr",
+   "B": "tr"
+  },
+  "sample": 2,
+  "face": "face-sharp-K-2.png",
+  "strip": "strip-sharp-K-2.png",
+  "headSharp": 3296,
+  "hardEdge": 0.353,
+  "headRatio": 0.221,
+  "cost": 0.03723,
+  "frames": {
+   "idle": {
+    "headSharp": 3147,
+    "hardEdge": 0.346,
+    "figSharp": 2323
+   },
+   "hurt": {
+    "headSharp": 3869,
+    "hardEdge": 0.386,
+    "figSharp": 2855
+   },
+   "attack": {
+    "headSharp": 2874,
+    "hardEdge": 0.327,
+    "figSharp": 2325
+   }
+  },
+  "note": "Haiku blind mean place of 8 over six rankings: sharp 4.0, lines 3.5, closer to wolf4 3.7"
+ },
+ {
+  "id": "P_old-T_tr-S_tr-B_op-1",
+  "label": "Earlier: old prompt, t-v76, transparent splash, OPAQUE output #1 (the opaque anchor)",
+  "factors": {
+   "P": "old",
+   "T": "tr",
+   "S": "tr",
+   "B": "op"
+  },
+  "sample": 1,
+  "face": "face-P_old-T_tr-S_tr-B_op-1.png",
+  "strip": "strip-P_old-T_tr-S_tr-B_op-1.png",
+  "headSharp": 7855,
+  "hardEdge": 0.478,
+  "headRatio": 0.154,
+  "cost": 0.03604,
+  "frames": {
+   "idle": {
+    "headSharp": 9648,
+    "hardEdge": 0.517,
+    "figSharp": 4825
+   },
+   "hurt": {
+    "headSharp": 5815,
+    "hardEdge": 0.42,
+    "figSharp": 5404
+   },
+   "attack": {
+    "headSharp": 8103,
+    "hardEdge": 0.496,
+    "figSharp": 4377
+   }
+  },
+  "note": "Haiku blind mean place of 8 over six rankings: sharp 3.2, lines 3.7, closer to wolf4 2.8"
+ },
+ {
+  "id": "P_old-T_tr-S_tr-B_op-2",
+  "label": "Earlier: the opaque anchor #2",
+  "factors": {
+   "P": "old",
+   "T": "tr",
+   "S": "tr",
+   "B": "op"
+  },
+  "sample": 2,
+  "face": "face-P_old-T_tr-S_tr-B_op-2.png",
+  "strip": "strip-P_old-T_tr-S_tr-B_op-2.png",
+  "headSharp": 8929,
+  "hardEdge": 0.501,
+  "headRatio": 0.229,
+  "cost": 0.03604,
+  "frames": {
+   "idle": {
+    "headSharp": 8545,
+    "hardEdge": 0.532,
+    "figSharp": 5741
+   },
+   "hurt": {
+    "headSharp": 11182,
+    "hardEdge": 0.472,
+    "figSharp": 6017
+   },
+   "attack": {
+    "headSharp": 7059,
+    "hardEdge": 0.5,
+    "figSharp": 4657
+   }
+  }
+ },
+ {
+  "id": "nobg-N-1",
+  "label": "N: today's live prompt with every background / transparency / backdrop / cut-out phrase removed, t-v76, transparent splash, transparent output #1",
+  "factors": {
+   "P": "live-nobg",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr"
+  },
+  "sample": 1,
+  "face": "face-nobg-N-1.png",
+  "strip": "strip-nobg-N-1.png",
+  "headSharp": 3349,
+  "hardEdge": 0.372,
+  "headRatio": 0.231,
+  "cost": 0.03692,
+  "frames": {
+   "idle": {
+    "headSharp": 4053,
+    "hardEdge": 0.403,
+    "figSharp": 2597
+   },
+   "hurt": {
+    "headSharp": 3003,
+    "hardEdge": 0.357,
+    "figSharp": 2919
+   },
+   "attack": {
+    "headSharp": 2990,
+    "hardEdge": 0.357,
+    "figSharp": 2569
+   }
+  },
+  "note": "real alpha (RGBA, 30% of px fully clear); Haiku blind mean place of 8 over six rankings: sharp 4.2, lines 4.2, closer to wolf4 4.3"
+ },
+ {
+  "id": "nobg-N-2",
+  "label": "N: today's live prompt with every background / transparency / backdrop / cut-out phrase removed, t-v76, transparent splash, transparent output #2",
+  "factors": {
+   "P": "live-nobg",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr"
+  },
+  "sample": 2,
+  "face": "face-nobg-N-2.png",
+  "strip": "strip-nobg-N-2.png",
+  "headSharp": 3270,
+  "hardEdge": 0.329,
+  "headRatio": 0.199,
+  "cost": 0.03692,
+  "frames": {
+   "idle": {
+    "headSharp": 3594,
+    "hardEdge": 0.371,
+    "figSharp": 2168
+   },
+   "hurt": {
+    "headSharp": 2200,
+    "hardEdge": 0.26,
+    "figSharp": 2484
+   },
+   "attack": {
+    "headSharp": 4014,
+    "hardEdge": 0.355,
+    "figSharp": 2179
+   }
+  },
+  "note": "real alpha (RGBA, 34% of px fully clear); Haiku blind mean place of 8 over six rankings: sharp 4.0, lines 4.0, closer to wolf4 4.0"
+ },
+ {
+  "id": "nobg-Nop-1",
+  "label": "N-op: the same no-background-words prompt, OPAQUE output #1",
+  "factors": {
+   "P": "live-nobg",
+   "T": "tr",
+   "S": "tr",
+   "B": "op"
+  },
+  "sample": 1,
+  "face": "face-nobg-Nop-1.png",
+  "strip": "strip-nobg-Nop-1.png",
+  "headSharp": 8564,
+  "hardEdge": 0.558,
+  "headRatio": 0.243,
+  "cost": 0.03692,
+  "frames": {
+   "idle": {
+    "headSharp": 8742,
+    "hardEdge": 0.554,
+    "figSharp": 5161
+   },
+   "hurt": {
+    "headSharp": 9498,
+    "hardEdge": 0.548,
+    "figSharp": 5347
+   },
+   "attack": {
+    "headSharp": 7453,
+    "hardEdge": 0.572,
+    "figSharp": 4945
+   }
+  },
+  "note": "returned RGB on a plain black (0,0,0) backdrop, no checkerboard; keyed for measuring by nobgkey.py (every channel <= 6, connected to the border or a cyan line); Haiku blind mean place of 8 over six rankings: sharp 4.0, lines 4.2, closer to wolf4 4.7"
+ }
+]

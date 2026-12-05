@@ -319,6 +319,7 @@ Rules:
 - **gpt-image's transparent background mode draws about 2x softer than the same prompt drawn opaque (fine detail inside the figure, faces included); prompt wording (a head-size anchor, no 'rough'/'soft' words, the chibi line last, a trimmed sharpness line) and a full-size layout template change neither sharpness nor head size** (E-0461)
 - **gpt-image's transparent output mode, not the prompt, template or splash, makes the live sprites soft (2-3x less head detail than the same call opaque); the magenta-era sheets were crisp because the API then returned them opaque despite background: transparent, and the in-game wolfkin two-hander bar is a quality-high one-off** (E-0462)
 - **A sharper layout template does not sharpen gpt-image's transparent output (clean line art +0%); only a template holding the character's own finished art helps (+27%, still under opaque), so the blur comes from the transparent mode, not the template** (E-0462)
+- **Removing every background/transparency word from the sheet prompt does not sharpen gpt-image's transparent output (-1%); the flag alone gives the same alpha and softness.** Without those words the opaque flag paints plain black, not a checkerboard (E-0462)
 
 ## Open
 
