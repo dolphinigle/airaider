@@ -150,8 +150,11 @@ function sync() {
   void v.media.play().catch(() => { /* User gesture retries blocked playback. */ });
 }
 
-export function setGameMusic(homeSeason: string | null, questPlace: string | null) {
-  if (place !== questPlace || (!!season !== !!homeSeason)) clearScene();
+export function setGameMusic(homeSeason: string | null, questPlace: string | null, opensInCombat = false) {
+  if (place !== questPlace || (!!season !== !!homeSeason)) {
+    clearScene();
+    combat = !!questPlace && opensInCombat;
+  }
   season = homeSeason;
   place = questPlace;
   sync();

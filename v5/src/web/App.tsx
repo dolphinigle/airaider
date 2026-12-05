@@ -210,10 +210,12 @@ export function App() {
   const showRun = !!game && (game.phase === 'run' || runHold);
   if (!showRun) runBar.current = null;
   else if (!runBar.current) runBar.current = game;
-  const quest = hash === '#kit' ? null : runBar.current?.quest.run?.quest;
+  const openingRun = hash === '#kit' ? null : runBar.current?.quest.run;
+  const quest = openingRun?.quest;
+  const opensInCombat = !!openingRun && !openingRun.result && quest?.nodes[openingRun.at]?.kind === 'fight';
   const questPlace = quest ? (atHome(quest) ? 'stronghold' : questLocation(quest).dir) : null;
   const homeSeason = game && hash !== '#kit' && !showRun ? seasonAt(game, game.week).name.toLowerCase() : null;
-  useEffect(() => { setGameMusic(homeSeason, questPlace); }, [homeSeason, questPlace]);
+  useEffect(() => { setGameMusic(homeSeason, questPlace, opensInCombat); }, [homeSeason, questPlace, opensInCombat]);
   useEffect(() => () => setGameMusic(null, null), []);
 
   if (hash === '#kit') return <div className="app"><Gallery /><TipLayer /></div>;

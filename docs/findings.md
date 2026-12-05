@@ -217,6 +217,7 @@ Rules:
 - **Independent quest-track positions survive a crossfade.** The second encounter in the demo resumes combat at 8.1 seconds; both inactive clocks froze, including after a quick reversal. (E-0454)
 - **A watched quest can keep independent exploration and combat positions.** Fade after the incoming recording starts, pause the outgoing recording after the ramp, and resume the same audio player on the next encounter. (E-0455)
 - **Measure combat music at its actual cue and at the game output.** The full-file master passed while Combat One sat 14 dB below a repeated-hit mix; battle mastering recovered about 7 dB at the same slider settings. (E-0456)
+- **All three melodic JRPG references suit ordinary quest fights.** The designer approved the orchestral loop, the guitar-led theme and the villain theme at matched volume. (E-0457)
 
 ## Doesn't work
 
@@ -368,4 +369,3 @@ Rules:
 - **Codex merc sheets preserve character identity, but first-pass grid cuts and paired animation need work.** All three trial sheets hit layout flags. Reading the drawn separator restored both wolfkin walk heads; similar idle and work poses remained. (E-0448)
 - **Relics give almost none of the Effectiveness the paper counts on.** The paper reads R17/R72's 5 / 20 / 45% at the relic's rarity star; the engine applies a Skill quality whose star rolls from 1★ whatever the rarity and hits the worked skill 1 time in 19, so a random relic adds about 0.2% work. The rework (E-0449) should hand out the paper's share (E-0449)
 - **Quest relics stay low-star at every level; the flatter relic-ticket curve fixes it.** A relic ticket's star comes from the difficulty's rarity odds alone (hard: 1★ to 2½★ 91%; quest loot has no increased rarity), so under D-1236 (the relic's star caps its mods) a held skill mod gave about 13 / 15 / 17 Effectiveness points at Lv 11 / 16 / 21. The designer's flatter curve (D-1103 point 992: 4★ Rare+, 5★ Legendary) gives 17 / 20 / 26, and with the relic's star setting its mods' rarity (point 994, D-1238) about 20 / 21 / 26; increased rarity by level was turned down, since it makes Legendary common (E-0449)
-- **Which melodic battle arrangement fits repeated quest fights? Three equal-loudness openings compare an orchestral encounter, a guitar-led fight and a villain theme.** (E-0457)

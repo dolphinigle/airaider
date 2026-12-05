@@ -26,7 +26,7 @@ try {
       constructor(...args) { super(...args); window.music.push(this); }
     };
   }, json);
-  await page.goto(url);
+  await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 120000 });
   const playing = async ids => {
     const handle = await page.waitForFunction(ids => {
       const v = window.music.find(m => !m.paused && m.currentTime > 0.3 && m.readyState >= 2 &&
@@ -78,27 +78,26 @@ try {
   await page.getByTestId('ew-confirm').click();
   await page.getByTestId('run-stage').waitFor();
   const questTrack = page.getByTestId('run-top').locator('.qp-track');
-  const explore = await playing([pair.exploration.id]);
-  assert(await questTrack.isVisible());
-  assert.equal(await questTrack.getAttribute('title'), `${pair.exploration.title} — ${pair.exploration.artist}`);
-  assert.equal(await page.locator('.qp.fighting').count(), 0);
-  await page.getByTestId('run-speed').getByText('4×').click();
-  await page.locator('.qp.fighting').waitFor({ timeout: 90000 });
+  assert.equal(quest.nodes[0].kind, 'fight');
   const battle = await playing([pair.battle.id]);
+  assert(await questTrack.isVisible());
   assert.equal(await questTrack.getAttribute('title'), `${pair.battle.title} — ${pair.battle.artist}`);
-  await parked(explore);
-  const savedExplore = await cursor(explore);
+  assert.equal(await page.locator('.qp.fighting').count(), 0, 'First room music must enter before attacks');
+  assert(!await page.evaluate(id => window.music.some(m => m.currentSrc.includes(id)), pair.exploration.id));
+  await page.getByTestId('run-speed').getByText('4×').click();
   await page.getByTestId('run-check').waitFor({ timeout: 90000 });
-  assert.equal(await playing([pair.exploration.id]), explore);
+  const explore = await playing([pair.exploration.id]);
   assert.equal(await questTrack.getAttribute('title'), `${pair.exploration.title} — ${pair.exploration.artist}`);
   await parked(battle);
-  assert(await cursor(explore) > savedExplore + 0.5);
   const savedBattle = await cursor(battle);
-  await page.locator('.qp.fighting').waitFor({ timeout: 90000 });
+  await page.getByTestId('run-boss').waitFor({ timeout: 90000 });
   assert.equal(await playing([pair.battle.id]), battle);
+  assert.equal(await questTrack.getAttribute('title'), `${pair.battle.title} — ${pair.battle.artist}`);
+  assert.equal(await page.locator('.qp.fighting').count(), 0, 'Boss intro must already have battle music');
   await parked(explore);
   assert(await cursor(battle) > savedBattle + 0.5);
-  console.log('Resumed exploration at %ss and the second battle at %ss', savedExplore.toFixed(2), savedBattle.toFixed(2));
+  await page.locator('.qp.fighting').waitFor({ timeout: 90000 });
+  console.log('Battle music led the first room and resumed before boss attacks at %ss', savedBattle.toFixed(2));
   await page.getByTestId('run-skip').click();
   await playing(spring);
   await parked(battle);

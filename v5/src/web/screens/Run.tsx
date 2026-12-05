@@ -156,7 +156,6 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
   const [gate, setGate] = useState<string | null>(null);
   const [banner, setBanner] = useState('');
   const [fighting, setFighting] = useState(false);
-  useEffect(() => { setQuestCombat(fighting); }, [fighting]);
   const [used, setUsed] = useState<Record<string, boolean>>({}); // D-1119: a once-a-quest item used up as it shows
   const [quality, setQuality] = useState<Quality>(loadGfx);
   const [foeId, setFoeId] = useState<string | null>(null); // the foe whose card is open (the run holds under it)
@@ -310,7 +309,10 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
     });
     const runUi = async (u: UiStep): Promise<void> => {
       switch (u.t) {
-        case 'at': setNodeNow(u.node); break;
+        case 'at':
+          setQuestCombat(run0?.quest.nodes[u.node]?.kind === 'fight');
+          setNodeNow(u.node);
+          break;
         case 'log': say(u.text, u.cls); break;
         case 'check': if (u.view) { setRoll('wait'); setCheck(u.view); } else { await sleep(700); setCheck(null); } break;
         case 'boss': {
@@ -406,7 +408,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
   const top = Math.max(1, ...Object.values(meter));
   const about = [q.title, `${cap(q.difficulty)} · level ${q.level} · ${q.foeType}`, q.place ? placeText(q) : null, q.weak ? `weak to ${typeLabel(q.weak)}, resists ${typeLabel(q.resist)}` : null];
   const cutMerc = cut ? mercs.find(m => m.id === cut.actor) : undefined;
-  const skip = (): void => { const c = ctl.current; c.all = true; setFighting(false); stageRef.current?.skip(); c.gate?.(); c.boss?.(); for (const w of c.waits.splice(0)) w.ok(); setCheck(null); setBoss(null); setCut(null); };
+  const skip = (): void => { const c = ctl.current; c.all = true; setQuestCombat(false); setFighting(false); stageRef.current?.skip(); c.gate?.(); c.boss?.(); for (const w of c.waits.splice(0)) w.ok(); setCheck(null); setBoss(null); setCut(null); };
   const style = { ['--spd' as string]: prefs.speed } as CSSProperties;
   /** the foe on the stage under a page point (its figure's box from its head and ground points), or null */
   const foeAt = (x: number, y: number): string | null => {

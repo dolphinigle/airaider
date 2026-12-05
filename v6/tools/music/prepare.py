@@ -10,6 +10,7 @@ import statistics
 import subprocess
 import tempfile
 import urllib.request
+from urllib.parse import urlsplit
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -90,7 +91,8 @@ def load_catalog():
 
 def get_source(track, cache):
     cache.mkdir(parents=True, exist_ok=True)
-    ext = ".zip" if track.get("stem_mix") else ".mp3"
+    ext = ".zip" if track.get("stem_mix") or track.get("archive_member") else (
+        ".wav" if urlsplit(track["download"]).path.lower().endswith(".wav") else ".mp3")
     path = cache / (track["id"] + ext)
     if not path.is_file():
         request = urllib.request.Request(track["download"], headers={
@@ -147,7 +149,14 @@ def master(track, cache, *, battle=False):
     output = AUDIO / (track["id"] + ".ogg")
     with tempfile.TemporaryDirectory(dir=AUDIO) as tmp:
         temp = Path(tmp)
-        original = quartet_source(source, temp) if track.get("stem_mix") else source
+        original = source
+        if track.get("stem_mix"):
+            original = quartet_source(source, temp)
+        elif "archive_member" in track:
+            with zipfile.ZipFile(source) as archive:
+                original = temp / "recording.mp3"
+                with archive.open(track["archive_member"]) as src, original.open("wb") as dst:
+                    shutil.copyfileobj(src, dst)
         target = BATTLE_LUFS if battle else BACKGROUND_LUFS
         if battle:
             # Two-pass R128 retains linear gain when the peaks and range permit it.
