@@ -23,20 +23,24 @@ const LEVELS = Array.from({ length: T.MAX_LEVEL }, (_, i) => i + 1);
 // (halfModel, below); the middle levels price only the derivation's first pass
 /**
  * D-1103 point 1052 (the designer: "smooth out the manpower ladder in prestige. specifically, some tiers now give +2 manpower. all should
- * give +1, if it used to give +2, just space it out instead"): every rung adds at most 1 manpower. A rung's extra goes to the nearest
- * earlier rungs that add none (the limit stays at or over the key table's row), and only what finds no earlier room (the first rungs)
- * goes to the next rungs that add none. Rungs: [Prestige held, manpower added]; the prices never move, and the manpower in all is kept.
+ * give +1, if it used to give +2, just space it out instead"); point 1053 ("can you space the +1 manpower more evenly? right now theyre like
+ * <gap> then two +1 consecutive"): every rung adds at most 1 manpower, and a rung that added n spreads its n units evenly over the rungs
+ * since the last unit placed, the last one on its own rung: never later than before (the limit stays at or over the key table's row). Only
+ * where the rungs before are too few (the first rungs) do units run on to the next rungs, one a rung. Rungs: [Prestige held, manpower
+ * added]; the prices never move, and the manpower in all is kept.
  */
 export function spaceManpower(rungs) {
-  const out = rungs.map(([at, m]) => [at, m]), EPS = 1e-9;
-  for (let k = 0; k < out.length; k++) {
-    let extra = out[k][1] - 1;
-    if (extra <= EPS) continue;
-    out[k][1] = 1;
-    for (let j = k - 1; j >= 0 && extra > EPS; j--) if (out[j][1] <= EPS) { const g = Math.min(1, extra); out[j][1] = g; extra -= g; }
-    for (let j = k + 1; j < out.length && extra > EPS; j++) if (out[j][1] <= EPS) { const g = Math.min(1, extra); out[j][1] = g; extra -= g; }
-    if (extra > EPS) out[k][1] += extra; // no room anywhere: kept on the rung (never lost)
-  }
+  const out = rungs.map(([at]) => [at, 0]), EPS = 1e-9;
+  let last = -1; // the rung of the last unit placed
+  rungs.forEach(([, m], k) => {
+    let n = Math.round(m * 1e6) / 1e6;
+    if (n <= EPS) return;
+    const whole = Math.floor(n + EPS), part = n - whole; // a fractional unit (an older table's 0.4 a rung) stays on its rung
+    if (part > EPS) { out[k][1] += part; n = whole; if (!n) return; }
+    const room = k - last;
+    if (room >= n) for (let i = 1; i <= n; i++) { const at = last + Math.round((i * room) / n); out[at][1] += 1; if (i === n) last = at; }
+    else for (let i = 0; i < n; i++) { last += 1; if (last >= out.length) out.push([out.at(-1)[0] + 1, 0]); out[last][1] += 1; }
+  });
   return out;
 }
 
