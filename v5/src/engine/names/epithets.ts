@@ -73,7 +73,8 @@ export function epithetWeek(s: GameState): { naming: EpithetNaming; line: string
   m.epithets = [...earnedEpithets(m), { id: feat.id, why: feat.why, word: '', week: s.week, rarity: feat.rarity }];
   delete m.epithet;
   const memory = remember(s, { kind: 'epithet', people: [{ id: m.id, role: 'who' }], about: { ref: feat.id }, line: feat.why, rarity: feat.rarity });
-  const detail = m.lore?.trim() || m.backstory || m.persona || m.traits.find(t => t.kind === 'background')?.name || '';
+  const detail = m.backstory || // D-1103 point 1039: m.lore is now the image generation instructions, not a story line
+     m.persona || m.traits.find(t => t.kind === 'background')?.name || '';
   const naming = { unit: m.id, milestone: feat.id, name: m.name, feat: feat.feat, detail };
   return { naming, line: memoryText(s, memory) };
 }

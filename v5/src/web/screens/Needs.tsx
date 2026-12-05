@@ -238,7 +238,7 @@ function MercGate({ s, m, g, cs, send, act }: { s: GameState; m: Merc; g: LevelG
   const lv = undefined, open = findChoice(cs, 'open', c => c.screen === 'merc' && c.id === m.id);
   const gateTip = [
     'Morale', `now ${num(g.morale)} → ${num(g.projected)} after this week`,
-    ...(g.ahead.length ? g.ahead.map(a => `Lv ${a.level} needs ${a.need != null ? num(a.need) : 'more than any score while over the manpower limit'}`) : ['top level']),
+    ...(g.ahead.length ? g.ahead.map(a => `Lv ${a.level} needs ${a.need != null ? num(a.need) : 'out of reach'}`) : ['top level']),
     g.blockedBy === 'xp' && g.xp.need != null ? `XP ${num(g.xp.xp)} of ${num(g.xp.need)}` : null,
   ];
   return (

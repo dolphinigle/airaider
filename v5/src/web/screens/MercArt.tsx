@@ -75,7 +75,7 @@ export function Edit({ m, field, send, what, children, epithet }: { m: Merc; sen
   } else {
     input = <input className="txt" autoFocus aria-label={cap(what)} value={v} onKeyDown={keys} onChange={e => setV(e.target.value)}
       {...(field === 'height' ? { type: 'number', min: t?.minCm, max: t?.maxCm, step: 1 } : { maxLength: field === 'epithet' ? P.epithets.titleChars : field === 'name' ? NAME_MAX : SHOWN[field] ? SHOWN_MAX : LORE_MAX })}
-      placeholder={field === 'lore' ? 'a line of your own about them' : SHOWN[field] ? traitOf(m, SHOWN[field]!) : undefined} />;
+      placeholder={field === 'lore' ? 'what the next redraw should show, e.g. a scar over one eye, red hair' : SHOWN[field] ? traitOf(m, SHOWN[field]!) : undefined} />;
   }
   return (
     <span className="mc-ed open" data-testid={`editing-${field}`}>
@@ -113,8 +113,8 @@ export function WhoLines({ m, send }: { m: Merc; send: Send }) {
       {' '}<Edit m={m} field="backgroundShown" send={send} what="what the background is shown as"><span className="note">shown as {bg.skin ?? bg.name}</span></Edit></p>}
     {st && <p className="mc-line" data-testid="merc-style"><span aria-hidden="true">⚔️</span> Style: {st.name}
       {' '}<Edit m={m} field="styleShown" send={send} what="what the style is shown as"><span className="note">shown as {st.skin ?? st.name}</span></Edit></p>}
-    <p className="mc-line" data-testid="merc-lore"><span aria-hidden="true">📜</span> <Edit m={m} field="lore" send={send} what="lore">
-      {m.lore ? <span className="mc-lore">Lore: {m.lore}</span> : <span className="note">Add your own lore</span>}</Edit></p>
+    <p className="mc-line" data-testid="merc-lore"><span aria-hidden="true">🎨</span> <Edit m={m} field="lore" send={send} what="image generation instructions">
+      {m.lore ? <span className="mc-lore">Image generation instructions: {m.lore}</span> : <span className="note">Add image generation instructions</span>}</Edit></p>
   </>;
 }
 

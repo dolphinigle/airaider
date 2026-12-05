@@ -159,7 +159,7 @@ function LevelBlock({ s, m }: { s: GameState; m: Merc; lv?: Choice; send?: Send 
   const parts = moraleParts(s, m), [at, setAt] = useState<HTMLElement | null>(null);
   const short = g.need != null && g.morale < g.need;
   const moraleTip = [
-    g.stat, `now ${num(g.morale)} → ${num(g.projected)} after this week`, ...(g.ahead.length ? g.ahead.map(a => `Lv ${a.level} needs ${a.need != null ? num(a.need) : '(out of reach over the manpower limit)'}`) : ['top level']),
+    g.stat, `now ${num(g.morale)} → ${num(g.projected)} after this week`, ...(g.ahead.length ? g.ahead.map(a => `Lv ${a.level} needs ${a.need != null ? num(a.need) : '(out of reach)'}`) : ['top level']),
     `needs ${num(parts.total - parts.own)}${parts.traits.map(t => ` · ${t.name} ${sign(round1(t.v))}`).join('')}${parts.relic ? ` · relic ${sign(round1(parts.relic))}` : ''}${parts.unmet.map(x => ` · no ${x.need} ${sign(round1(x.v))}`).join('')}${parts.control ? ` · Control short ${sign(round1(parts.control))}` : ''}${parts.moodlets.map(x => ` · ${x.label} ${sign(x.morale)}`).join('')}`,
     terror ? `Defiance ${num(defianceOf(m))} (its level); ${controlView(s).text}` : null, // D-1063
   ];
@@ -350,7 +350,7 @@ function Relics({ s, cs, m, act }: Cs & { m: Merc; act: (cmd: Command) => StepRe
       <span className="mc-rel" {...tip(['Relic', `its mods that fit ${m.name} work on it`, 'the Reliquary\'s Effectiveness multiplies them'])}><span className="mc-gl" aria-hidden="true">🏺</span><UnitRelic s={s} u={m} cs={cs} act={act} /></span>
       {qs.length > 0 && (
         <span className="mc-quarters" data-testid="quarters-picks" {...tip(['Quarters: its own room goods', 'extras beside the Dormitory\'s own goods', 'each served once the Dormitory has its tier\'s goods, while the stock holds it'])}>
-          {[2, 3, 4].map(t => <span key={t} className="mc-qt">T{t} {qs.filter(q => q.tier === t).map(q => <span key={q.good} className={`mc-q${q.open && q.held && q.on ? ' on' : ''}`} {...tip([q.good, !q.on ? 'switched off for this merc' : q.open ? (q.held ? 'served this week' : 'not in stock') : `opens with the Dormitory's tier ${t} goods`])}>{q.icon} {q.good}</span>)}</span>)}
+          {[2, 3, 4].map(t => <span key={t} className="mc-qt">T{t} {qs.filter(q => q.tier === t).map(q => <span key={q.good} className={`mc-q${q.open && q.held && q.on ? ' on' : ''}`} {...tip([q.why ? `${q.good} (${q.why})` : q.good, !q.on ? 'switched off for this merc' : q.open ? (q.held ? 'served this week' : 'not in stock') : `opens with the Dormitory's tier ${t} goods`])}>{q.icon} {q.good}</span>)}</span>)}
         </span>
       )}
     </div>

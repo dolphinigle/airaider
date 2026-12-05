@@ -7,7 +7,7 @@ The build handover for v5's regenerate button (D-1215) and the spec the real gam
 ## 1. Scope (D-1215)
 
 - **v5:** a unit's image can be regenerated in the game: splash, faces and sprites together, then its particles (D-1103 point 792). Art already in the game stays until a unit is regenerated (FT-063); a unit never regenerated keeps today's shared sheet by race, gender and top skill (`artKey`).
-- **v5 also builds** the edits that feed it (point 792): the player can change a unit's name, height, archetype and lore. The deal at recruit (section 2) and the trait change (D-1212) come with it.
+- **v5 also builds** the edits that feed it (point 792): the player can change a unit's name, height, archetype and image generation instructions (D-1103 point 1039: was "lore"; read only by a redraw's look writer, as "The player's image generation instructions (follow them)"). The deal at recruit (section 2) and the trait change (D-1212) come with it.
 - **Offline mercs (D-1235):** the primary personality archetype selects a shared look for the merc’s race, gender and highest-star skill. There are five looks for each work skill and seven for each battle skill. Each has a splash, four expressions and 14 sprite poses. E-0450 derives the catalog from E-0354. Codex draws new art on the subscription and uses Luna for visual checks (D-1231).
 
 ## 2. What a merc stores, and when it is filled

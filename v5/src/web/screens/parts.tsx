@@ -19,7 +19,7 @@ import './base.css';
 import './relics.css'; // D-1179: UnitRelic's badges
 
 /** D-1189 (D-1103 point 774): the Morale (Terror) the next level and the one after need, as chips from levelGate's `ahead` (green once
- *  reached, red when out of reach over the manpower limit): "🙂 42 Lv 6  🙂 55 Lv 7". */
+ *  reached, red when out of reach): "🙂 42 Lv 6  🙂 55 Lv 7". */
 export function AheadChips({ g, size = 'sm' }: { g: LevelGate; size?: 'sm' | 'md' }) {
   if (!g.ahead.length) return null;
   const icon = g.stat === 'Terror' ? '⛓' : '🙂';
@@ -27,7 +27,7 @@ export function AheadChips({ g, size = 'sm' }: { g: LevelGate; size?: 'sm' | 'md
     <span className="k-ahead" data-testid="gate-ahead">
       {g.ahead.filter(a => a.need !== 0).map(a => ( /* a level that needs no Morale (Lv 2) shows no chip */
         <Chip key={a.level} size={size} icon={icon} n={a.need ?? '—'} text={`Lv ${a.level}`} tone={a.need != null && g.morale >= a.need ? 'ok' : 'plain'} short={a.need == null}
-          tip={[`Lv ${a.level}`, a.need != null ? `needs ${g.stat} ${r1(a.need)}` : 'out of reach while over the manpower limit', a.need != null ? (g.morale >= a.need ? 'reached' : `${r1(a.need - g.morale)} to go`) : null]} />
+          tip={[`Lv ${a.level}`, a.need != null ? `needs ${g.stat} ${r1(a.need)}` : 'out of reach', a.need != null ? (g.morale >= a.need ? 'reached' : `${r1(a.need - g.morale)} to go`) : null]} />
       ))}
     </span>
   );

@@ -10,6 +10,16 @@ const good = (): ArtSpec => json<{ spec: ArtSpec }>('looks/firoz.json').spec;
 const KNOWN = ['field', 'splash', 'idle', 'windup', 'attack', 'hurt', 'victory', 'serious', 'leisure', 'rest', 'work', 'face-neutral', 'face-happy', 'face-serious', 'face-shocked'];
 
 describe('specCheck', () => {
+  it('D-1103 point 1040: a line naming the carried item in the singular places it ("a Thrown Axe" for "Thrown Axes"); another item does not', () => {
+    const sp = good(); sp._kit = ['Thrown Axes'];
+    const all = (x: ArtSpec): string[] => specCheck(x).errors.filter(e => /does not place/.test(e.msg)).map(e => e.slot);
+    for (const k of ['idle', 'windup', 'attack', 'hurt', 'victory', 'serious', 'leisure'] as const) (sp.poses as Record<string, unknown>)[k] = `feet apart, he holds a Thrown Axe (${k})`;
+    expect(all(sp)).not.toContain('attack');
+    sp.poses.attack = 'feet apart, he hurls the Thrown Axes to the right';
+    expect(all(sp)).not.toContain('attack');
+    sp.poses.attack = 'feet apart, he swings a hammer to the right';
+    expect(all(sp)).toContain('attack');
+  });
   it('every error names a pose slot, a face or field (E-0429\'s Firoz look as Luna wrote it)', () => {
     const r = specCheck(good());
     for (const e of r.errors) expect(KNOWN).toContain(e.slot);

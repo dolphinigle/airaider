@@ -95,3 +95,12 @@ describe('dealSuggestions', () => {
     }
   });
 });
+
+describe('D-1103 point 1040: a thrown kit is dealt throws', () => {
+  it('no whip or rope crack among the attack ideas of a thrown kit (its first idea is the check\'s fallback)', () => {
+    const poses = POSES as unknown as Record<string, { id: string; line: string; kits?: string[] }[]>;
+    const thrown = poses.attack!.filter(a => (a.kits ?? []).includes('thrown'));
+    expect(thrown.length).toBeGreaterThan(0);
+    for (const a of thrown) expect(a.line, a.id).not.toMatch(/\bwhip\b|\brope\b/);
+  });
+});

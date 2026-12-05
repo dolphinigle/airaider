@@ -85,8 +85,8 @@ function bodyLines(m: Merc): string[] {
   ].filter(Boolean);
   return parts.length ? [`  Body: ${parts.join(' · ')}`] : [];
 }
-/** D-1216: the archetype and the player's own lore (under the bio, which is never rewritten). */
-const whoLines = (m: Merc): string[] => [`  Archetype: ${(m.archetypes ?? []).map(cap).join(', ') || 'none'}`, ...(m.lore ? [`  Lore: ${m.lore}`] : [])];
+/** D-1216: the archetype and the player's image generation instructions (D-1103 point 1039: was "lore"; under the bio, which is never rewritten). */
+const whoLines = (m: Merc): string[] => [`  Archetype: ${(m.archetypes ?? []).map(cap).join(', ') || 'none'}`, ...(m.lore ? [`  Image generation instructions: ${m.lore}`] : [])];
 
 /** D-1211, D-1215: the look the last kept redraw wrote, the art shown (the shared set or its own), the checks, new art waiting, the commands. */
 function artLines(s: GameState, m: Merc): string[] {
@@ -99,7 +99,7 @@ function artLines(s: GameState, m: Merc): string[] {
   const redraw = a && m.look?.spec
     ? ` · Redraw: \`regen ${ref} look\` (look and splash, about 1 minute, about $0.02) or \`regen ${ref} sprites\` (poses and sprites, about 2 minutes, about $0.04)`
     : ` · Redraw: \`regen ${ref} look\` ${localSetBase(m) ? '(look and splash, the shared sprites stay, about 1 minute, about $0.02)' : '(look, splash and sprites, about 2 minutes, about $0.06)'}${localSetBase(m) ? ` or \`regen ${ref} sprites\` (poses and sprites on the shared look, about 2 minutes, about $0.04)` : ''}`; // points 923, 927
-  out.push(`  Change: \`edit ${ref} name|height|archetype|lore <text>\` (no AI)${m.thrall || m.captive ? '' : redraw}`);
+  out.push(`  Change: \`edit ${ref} name|height|archetype|lore <text>\` (no AI; lore: the image generation instructions)${m.thrall || m.captive ? '' : redraw}`);
   return out;
 }
 

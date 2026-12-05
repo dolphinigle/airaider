@@ -38,7 +38,7 @@ describe('D-1216: cli edit (name, height, archetype, lore; no AI)', () => {
     expect(s.screen).toMatchObject({ name: 'merc', id: m.id });
     expect(o.text).toContain('Renamed to Brenna Holt.');
     o = run(out => editCmd(s, ['Brenna Holt', 'lore', 'Lost', 'a', 'bet', 'to', 'a', 'goat.'], out)); s = o.r;
-    expect(o.text).toContain('  Lore: Lost a bet to a goat.');
+    expect(o.text).toContain('  Image generation instructions: Lost a bet to a goat.'); // D-1103 point 1039
     o = run(out => editCmd(s, ['1', 'archetype', 'rogue'], out)); s = o.r;
     expect(s.roster.mercs[0]!.archetypes).toEqual(['rogue']);
     expect(o.text).toContain('  Archetype: Rogue');

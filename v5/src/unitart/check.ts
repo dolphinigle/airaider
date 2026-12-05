@@ -63,7 +63,9 @@ export function specCheck(sp: ArtSpec): SpecCheck {
   for (const k of tongues.slice(1)) err(k, `tongue in ${tongues.length} lines (max one pose)`);
   for (const m of Object.keys(sp.faces ?? {})) if (!(MOODS as readonly string[]).includes(m)) err(`face-${m}`, `faces.${m} is not a mood`);
   const kit = sp._kit ?? [];
-  for (const noun of kit) for (const [k, v] of Object.entries(lines)) if (!new RegExp(`\\b${esc(noun)}`, 'i').test(v ?? '')) err(k, `${k} does not place the ${noun}`);
+  // D-1103 point 1040: the singular names it too ("a Thrown Axe" for the kit's "Thrown Axes"; the writer's throw was failed and replaced)
+  const named = (noun: string, v: string): boolean => [noun, noun.replace(/es$/i, ''), noun.replace(/s$/i, '')].some(n => n.length > 2 && new RegExp(`\\b${esc(n)}\\b`, 'i').test(v));
+  for (const noun of kit) for (const [k, v] of Object.entries(lines)) if (!named(noun, v ?? '')) err(k, `${k} does not place the ${noun}`);
   if (/\bcompanion|familiar|at (his|her) side|on (his|her) (arm|shoulder)\b/i.test(sp.gear ?? '')) warnings.push('gear has a companion but no _companion');
   if (sp.gender === 'man') {
     for (const part of sp.clothes.split(/,|;/)) if (/\b(bulge|full at the front|well filled|filled out)\b/i.test(part) && CLING.test(part)) err('field', `bulge on clinging cloth: "${part.trim()}"`);

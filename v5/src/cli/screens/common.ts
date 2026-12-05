@@ -32,7 +32,7 @@ export const unitName = (s: GameState, id: string): string => [...s.roster.mercs
  */
 export function gateText(s: GameState, m: Merc): string {
   const g = levelGate(s, m);
-  const ahead = g.ahead.map(a => `Lv ${a.level} ${a.need != null ? `needs ${a.need}` : 'out of reach while over the manpower limit'}`);
+  const ahead = g.ahead.map(a => `Lv ${a.level} ${a.need != null ? `needs ${a.need}` : 'out of reach'}`);
   return `${g.stat} ${moraleArrowText(g.morale, g.projected)}${ahead.length ? ahead.map(x => ` · ${x}`).join('') : ' (top level)'}`;
 }
 

@@ -102,6 +102,7 @@ export interface Merc {
   /** D-1103 points 538-540, 594-595 (D-1136): its own Quarters goods, `picks` a tier at T2-T4 from the tier's fixed pool, optional extras
    *  beside the fixed goods; dealt when the unit is made from a hashed stream (the AI-off path; the AI's pick from the bio is not built). */
   quarters?: Record<string, string[]>;
+  quartersWhy?: Record<string, string>; // D-1103 point 1041: the recruit call's few words on each own Quarters good ("carvers for a woodcarving hobby"); flavor only
   // D-1211, D-1216 (design/unit-art.md section 2): the art deal at recruit (roster dealBody, hashed: no s.rng draw), stored; absent on older saves
   body?: string;           // the art table's body word (hunk, bara, curvy, ...): also its Body type trait
   heightCm?: number;       // a height of the table's rows with that body; the player may edit it (clamped to the table's range)

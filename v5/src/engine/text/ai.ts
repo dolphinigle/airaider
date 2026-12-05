@@ -370,6 +370,21 @@ const obj = (x: unknown): Record<string, unknown> => (x && typeof x === 'object'
 
 export interface Checked { ok: Record<string, unknown>; bad: string[] }
 
+/** D-1103 point 1041: a few words on each own Quarters good the model picked (its use, why they want it), by good: kept only for a good
+ *  that stands among the final picks, two to eight words, no digit (D-0278); a fallback good gets none (the card shows the good alone). */
+function quartersUse(picks: unknown, use: unknown, final: Record<string, string[]>): Record<string, string> {
+  const p = obj(picks), u = obj(use), out: Record<string, string> = {};
+  for (const t of QUARTERS_TIERS) {
+    const goods = Array.isArray(p[quartersKey(t)]) ? p[quartersKey(t)] as unknown[] : [], words = Array.isArray(u[quartersKey(t)]) ? u[quartersKey(t)] as unknown[] : [];
+    goods.forEach((g, i) => {
+      const good = typeof g === 'string' ? g.trim().toLowerCase() : '', w = typeof words[i] === 'string' ? (words[i] as string).trim().replace(/[.!]+$/, '') : '';
+      const n = w.split(/\s+/).filter(Boolean).length;
+      if (good && (final[t] ?? []).includes(good) && !out[good] && n >= 2 && n <= 8 && w.length <= 60 && !/\d/.test(w)) out[good] = w;
+    });
+  }
+  return out;
+}
+
 /** D-1145 (D-1103 point 613): a merc's Quarters picks, slot by slot (Merc.quarters' shape, "2"-"4"): a pick on its tier's pool and not
  *  taken already stands (case and spaces forgiven); a missing, repeated or off-pool one takes the seeded deal's next good (the fallback,
  *  roster dealQuarters), and its slot is logged bad ("quarters.simple.2"). */
@@ -462,7 +477,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
     case 'recruit': {
       if (req.work.n) f('work', pickN(out.work, req.work.deal, req.work.n));
       if (req.battle.n) f('battle', pickN(out.battle, req.battle.deal, req.battle.n));
-      if (req.quarters) ok.quarters = quartersPicked(req, out.quarters, bad);
+      if (req.quarters) { ok.quarters = quartersPicked(req, out.quarters, bad); const why = quartersUse(out.quarters, out.quartersUse, ok.quarters as Record<string, string[]>); if (Object.keys(why).length) ok.quartersWhy = why; }
       f('background', nameOf(out.background, 24));
       // D-0619: one or two of the dealt six; the Persona one short line (a closing full stop dropped: it is a phrase)
       f('archetypes', pickN(out.archetypes, req.archetypes.map(a => a.name), 2, 1));
@@ -632,6 +647,8 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
     m.job = bestSkill(m); // D-1211: the work pose's trade follows the picks that landed, then stays fixed
   }
   if (open && ok.quarters && m.quarters && !m.captive && !m.thrall) m.quarters = ok.quarters as Record<string, string[]>; // D-1145: its own Quarters goods (picks: only while not shown)
+  // D-1103 point 1041: the flavor of each own good that stands (the picks may have been kept from before the call)
+  if (ok.quartersWhy && m.quarters && !m.captive && !m.thrall) { const have = new Set(Object.values(m.quarters).flat()), w = Object.fromEntries(Object.entries(ok.quartersWhy as Record<string, string>).filter(([g]) => have.has(g))); if (Object.keys(w).length) m.quartersWhy = w; }
   if (typeof ok.persona === 'string') m.persona = ok.persona;
   if (Array.isArray(ok.archetypes)) m.archetypes = ok.archetypes as string[];
   if (typeof ok.voice === 'string') m.voice = ok.voice; // D-0785

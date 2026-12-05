@@ -99,7 +99,7 @@ export interface LevelGate {
   ready: boolean;            // always false: D-1094 point 33, a unit levels up by itself as its top skill passes the rest (no click)
   blockedBy: 'xp' | 'morale' | null; // what stops it: the top skill's XP bar (not full), else Morale (Terror, Obedience) holds it; null at the top
   /** D-1189 (D-1103 point 774): the Morale (Terror) the next level (+1) and the one after (+2) need, as moraleNeed gives them (need null:
-   *  no score reaches it while over the manpower limit); levels past the top are left out. */
+   *  past the table); levels past the top are left out. */
   ahead: { level: number; need: number | null }[];
 }
 /** A unit's level gate for the Morale gauge's next-level tick and the level-up button's missing piece (ui-language.md section 5). */
@@ -818,19 +818,19 @@ export const QUEST_XP_RULE = 'A quest trains only what it used: each fight, the 
 
 /** One of a merc's own Quarters goods: its tier, whether the Dormitory serves that tier's goods now (its fixed item bought and lit),
  *  whether the stock holds it (an extra is drawn only then) and whether the merc has it ticked. Both UIs' merc cards read it. */
-export interface QuartersPick { tier: number; good: string; icon: string; open: boolean; held: boolean; on: boolean }
+export interface QuartersPick { tier: number; good: string; icon: string; open: boolean; held: boolean; on: boolean; why?: string } // why: D-1103 point 1041's flavor
 export function quartersPicks(s: GameState, m: Merc): QuartersPick[] {
   if (m.thrall || m.captive) return [];
   const d = s.base.buildings.Dormitory, act = d ? activeNodes(s, d) : {};
   const node = (t: number): string | null => needItems('Quarters').find(i => i.tier === t && i.node)?.node ?? null;
   return [2, 3, 4].flatMap(t => (m.quarters?.[t] ?? []).map(good => ({
-    tier: t, good, icon: goodGlyph(good), open: !!node(t) && (act[node(t)!] ?? 0) > 0 && (act[OWN_NODE(t)] ?? 0) > 0, /* D-1103 point 959 */ held: (s.stock[good] ?? 0) > 1e-9, on: hasAccess(s, m.id, good),
+    tier: t, good, icon: goodGlyph(good), open: !!node(t) && (act[node(t)!] ?? 0) > 0 && (act[OWN_NODE(t)] ?? 0) > 0, /* D-1103 point 959 */ held: (s.stock[good] ?? 0) > 1e-9, on: hasAccess(s, m.id, good), ...(m.quartersWhy?.[good] ? { why: m.quartersWhy[good] } : {}),
   })));
 }
 /** The picks in words, both UIs: "T2 rugs, candles · T3 velvet (in stock), cage · T4 ...", with what serves them. */
 export function quartersText(s: GameState, m: Merc): string {
   const ps = quartersPicks(s, m);
   if (!ps.length) return '';
-  const tier = (t: number): string => `T${t} ${ps.filter(p => p.tier === t).map(p => `${p.good}${!p.on ? ' (off)' : p.open && p.held ? ' (served)' : p.held ? ' (in stock)' : ''}`).join(', ')}`;
+  const tier = (t: number): string => `T${t} ${ps.filter(p => p.tier === t).map(p => `${p.good}${p.why ? ` (${p.why})` : ''}${!p.on ? ' (off)' : p.open && p.held ? ' (served)' : p.held ? ' (in stock)' : ''}`).join(', ')}`;
   return `${[2, 3, 4].map(tier).join(' · ')} (extras beside the Dormitory's own goods: each served once the Dormitory has its tier's goods and its own comforts, while the stock holds it)`;
 }

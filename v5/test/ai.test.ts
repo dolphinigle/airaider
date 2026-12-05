@@ -6,6 +6,7 @@ import { existsSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { P, aiRequests, choices, newGame, step } from '../src/engine/index';
+import { renderScreen } from '../src/cli/screen';
 import type { AiRequest, Command, GameState, Ticket } from '../src/engine/types';
 import { aiCommand, aiCommands, aiLog, callGroups, promptFor, settle } from '../src/ai/index';
 import { aiSkill, fromAi } from '../src/ai/prompts/common';
@@ -230,6 +231,24 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     const cr = aiRequests(c).find(r => r.kind === 'recruit' && r.captive);
     expect(cr).toBeTruthy();
     if (cr?.kind === 'recruit') { expect(cr.quarters).toBeUndefined(); expect(promptFor(cr).user).not.toMatch(/^quarters:/m); }
+  });
+  it('D-1103 point 1041: each own Quarters good gets a few words of flavor from the same call, shown beside it in both UIs', () => {
+    const s = newGame({ seed: 6 }), m = s.roster.mercs[1]!;
+    const req = aiRequests(s).find(r => r.kind === 'recruit' && r.ref === m.id)!;
+    if (req.kind !== 'recruit' || !req.quarters) throw new Error('no Quarters on the recruit call');
+    const p = promptFor(req), sc = (p.schema as Sc).properties!.quartersUse!;
+    expect(p.user).toMatch(/^quartersUse: under the same list names, for each good picked in quarters, why they want it/m);
+    for (const key of ['simple', 'fine', 'rich']) expect(sc.properties![key]).toMatchObject({ type: 'array', minItems: 1, maxItems: 1 });
+    const land = (out: Record<string, unknown>) => step(s, { t: 'aiText', id: req.id, out }).state;
+    const a = land({ quarters: { simple: ['pipeweed'], fine: ['cages'], rich: ['opium'] }, quartersUse: { simple: ['a pipe by the fire.'], fine: ['for his pet finches'], rich: ['x'] } });
+    const u = a.roster.mercs[1]!;
+    expect(u.quartersWhy).toEqual({ pipeweed: 'a pipe by the fire', cages: 'for his pet finches' }); // one word is too few: no flavor
+    const shown = { ...a, screen: { name: 'merc', id: u.id, from: 'base' } } as typeof a;
+    expect(renderScreen(shown, choices(shown))).toContain('pipeweed (a pipe by the fire)');
+    // a flavor for an off-pool good, or with a digit, is dropped; no answer: no flavor
+    const b = land({ quarters: { simple: ['dragons'], fine: ['cages'], rich: ['opium'] }, quartersUse: { simple: ['to ride them'], fine: ['for 3 birds'], rich: ['dreams of the east'] } });
+    expect(b.roster.mercs[1]!.quartersWhy).toEqual({ opium: 'dreams of the east' });
+    expect(land({}).roster.mercs[1]!.quartersWhy).toBeUndefined();
   });
 
   it('D-0466, D-0472 item 3: the AI\'s other picks never move a lean\'s battle skill: it keeps its skill and its fighting state', () => {
