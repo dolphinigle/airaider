@@ -1,0 +1,793 @@
+[
+ {
+  "id": "ref-wolf4",
+  "label": "Old sheet: E-0213 run wolf4, the in-game source",
+  "factors": null,
+  "sample": null,
+  "face": "face-ref-wolf4.png",
+  "strip": "strip-ref-wolf4.png",
+  "headSharp": 8576,
+  "hardEdge": 0.507,
+  "headRatio": 0.223,
+  "cost": 0,
+  "frames": {
+   "idle": {
+    "headSharp": 8632,
+    "hardEdge": 0.524,
+    "figSharp": 5829
+   },
+   "hurt": {
+    "headSharp": 8606,
+    "hardEdge": 0.497,
+    "figSharp": 6257
+   },
+   "attack": {
+    "headSharp": 8489,
+    "hardEdge": 0.5,
+    "figSharp": 4974
+   }
+  },
+  "note": "Anchor. quality HIGH (1510 output tokens), old prompt, magenta template and splash, transparent requested but returned opaque RGB on magenta (2026-11-14)"
+ },
+ {
+  "id": "sharp-K-1",
+  "label": "Template K (t-v76.png as live), live prompt, transparent splash, transparent output #1",
+  "factors": {
+   "P": "live",
+   "T": "K",
+   "S": "tr",
+   "B": "tr"
+  },
+  "sample": 1,
+  "face": "face-sharp-K-1.png",
+  "strip": "strip-sharp-K-1.png",
+  "headSharp": 3339,
+  "hardEdge": 0.357,
+  "headRatio": 0.21,
+  "cost": 0.03723,
+  "frames": {
+   "idle": {
+    "headSharp": 3637,
+    "hardEdge": 0.388,
+    "figSharp": 2718
+   },
+   "hurt": {
+    "headSharp": 2972,
+    "hardEdge": 0.328,
+    "figSharp": 3058
+   },
+   "attack": {
+    "headSharp": 3410,
+    "hardEdge": 0.356,
+    "figSharp": 2123
+   }
+  },
+  "note": "Anchor. Haiku blind mean place of 8 over six rankings: sharp 5.0, lines 5.3, closer to wolf4 5.3"
+ },
+ {
+  "id": "sharp-K-2",
+  "label": "Template K (t-v76.png as live), live prompt, transparent splash, transparent output #2",
+  "factors": {
+   "P": "live",
+   "T": "K",
+   "S": "tr",
+   "B": "tr"
+  },
+  "sample": 2,
+  "face": "face-sharp-K-2.png",
+  "strip": "strip-sharp-K-2.png",
+  "headSharp": 3296,
+  "hardEdge": 0.353,
+  "headRatio": 0.221,
+  "cost": 0.03723,
+  "frames": {
+   "idle": {
+    "headSharp": 3147,
+    "hardEdge": 0.346,
+    "figSharp": 2323
+   },
+   "hurt": {
+    "headSharp": 3869,
+    "hardEdge": 0.386,
+    "figSharp": 2855
+   },
+   "attack": {
+    "headSharp": 2874,
+    "hardEdge": 0.327,
+    "figSharp": 2325
+   }
+  },
+  "note": "Anchor. Haiku blind mean place of 8 over six rankings: sharp 3.0, lines 3.2, closer to wolf4 2.8"
+ },
+ {
+  "id": "P_old-T_tr-S_tr-B_op-1",
+  "label": "old prompt, t-v76 transparent template, keyed transparent splash, opaque output #1",
+  "factors": {
+   "P": "old",
+   "T": "tr",
+   "S": "tr",
+   "B": "op"
+  },
+  "sample": 1,
+  "face": "face-P_old-T_tr-S_tr-B_op-1.png",
+  "strip": "strip-P_old-T_tr-S_tr-B_op-1.png",
+  "headSharp": 7855,
+  "hardEdge": 0.478,
+  "headRatio": 0.154,
+  "cost": 0.03604,
+  "frames": {
+   "idle": {
+    "headSharp": 9648,
+    "hardEdge": 0.517,
+    "figSharp": 4825
+   },
+   "hurt": {
+    "headSharp": 5815,
+    "hardEdge": 0.42,
+    "figSharp": 5404
+   },
+   "attack": {
+    "headSharp": 8103,
+    "hardEdge": 0.496,
+    "figSharp": 4377
+   }
+  },
+  "note": "Anchor."
+ },
+ {
+  "id": "nobg-Nop-1",
+  "label": "N-op: the same no-background-words prompt, OPAQUE output #1",
+  "factors": {
+   "P": "live-nobg",
+   "T": "tr",
+   "S": "tr",
+   "B": "op"
+  },
+  "sample": 1,
+  "face": "face-nobg-Nop-1.png",
+  "strip": "strip-nobg-Nop-1.png",
+  "headSharp": 8564,
+  "hardEdge": 0.558,
+  "headRatio": 0.243,
+  "cost": 0.03692,
+  "frames": {
+   "idle": {
+    "headSharp": 8742,
+    "hardEdge": 0.554,
+    "figSharp": 5161
+   },
+   "hurt": {
+    "headSharp": 9498,
+    "hardEdge": 0.548,
+    "figSharp": 5347
+   },
+   "attack": {
+    "headSharp": 7453,
+    "hardEdge": 0.572,
+    "figSharp": 4945
+   }
+  },
+  "note": "Anchor. returned RGB on a plain black (0,0,0) backdrop, no checkerboard; keyed for measuring by nobgkey.py (every channel <= 6, connected to the border or a cyan line); Haiku blind mean place of 8 over six rankings: sharp 4.0, lines 4.2, closer to wolf4 4.7"
+ },
+ {
+  "id": "mag-m17-A1",
+  "label": "Anchor: southerner woman m17, E-0461 A1: today's live prompt, transparent output",
+  "factors": {
+   "P": "live",
+   "T": "K",
+   "B": "tr"
+  },
+  "sample": 1,
+  "face": "face-mag-m17-A1.png",
+  "strip": "strip-mag-m17-A1.png",
+  "headSharp": 2146,
+  "hardEdge": 0.252,
+  "headRatio": 0.25,
+  "cost": 0,
+  "frames": {
+   "idle": {
+    "headSharp": 2348,
+    "hardEdge": 0.274,
+    "figSharp": 1764
+   },
+   "hurt": {
+    "headSharp": 2127,
+    "hardEdge": 0.258,
+    "figSharp": 2005
+   },
+   "attack": {
+    "headSharp": 1963,
+    "hardEdge": 0.223,
+    "figSharp": 1403
+   }
+  },
+  "edges": "edges-mag-m17-A1.png",
+  "note": "Haiku pink edge (final key, tiles: idle head top, idle left, hurt right, attack tip): yes [1, 4] (Tile 4 shows a clear lavender/purple halo along the blade's outer edge, and tile 1 has a faint pinkish tint along the top hair edge.) Haiku identity: woman (high), leak none; woman (high), leak none"
+ },
+ {
+  "id": "mag-m17-A2",
+  "label": "Anchor: southerner woman m17, E-0461 A2: today's live prompt, transparent output",
+  "factors": {
+   "P": "live",
+   "T": "K",
+   "B": "tr"
+  },
+  "sample": 2,
+  "face": "face-mag-m17-A2.png",
+  "strip": "strip-mag-m17-A2.png",
+  "headSharp": 2199,
+  "hardEdge": 0.244,
+  "headRatio": 0.272,
+  "cost": 0,
+  "frames": {
+   "idle": {
+    "headSharp": 2370,
+    "hardEdge": 0.283,
+    "figSharp": 1960
+   },
+   "hurt": {
+    "headSharp": 2376,
+    "hardEdge": 0.242,
+    "figSharp": 2090
+   },
+   "attack": {
+    "headSharp": 1850,
+    "hardEdge": 0.207,
+    "figSharp": 1478
+   }
+  },
+  "edges": "edges-mag-m17-A2.png",
+  "note": "Haiku pink edge (final key, tiles: idle head top, idle left, hurt right, attack tip): yes [4] (Tile 4 shows a lavender-purple glow that reaches the grey edge at top right and also spreads across the figure, while tiles 1-3 show only black, cream, skin and dark outline colours.)"
+ },
+ {
+  "id": "mag-m17-D1",
+  "label": "Anchor: southerner woman m17, E-0461 D1: opaque on magenta, no outline line, keyed by key_magenta2",
+  "factors": {
+   "P": "live-magenta",
+   "T": "K-mag",
+   "B": "op"
+  },
+  "sample": 1,
+  "face": "face-mag-m17-D1.png",
+  "strip": "strip-mag-m17-D1.png",
+  "headSharp": 4221,
+  "hardEdge": 0.291,
+  "headRatio": 0.275,
+  "cost": 0,
+  "frames": {
+   "idle": {
+    "headSharp": 4969,
+    "hardEdge": 0.338,
+    "figSharp": 4331
+   },
+   "hurt": {
+    "headSharp": 4885,
+    "hardEdge": 0.322,
+    "figSharp": 5385
+   },
+   "attack": {
+    "headSharp": 2809,
+    "hardEdge": 0.213,
+    "figSharp": 3676
+   }
+  },
+  "key": {
+   "rawFringe": 14769,
+   "fringe": 0,
+   "paleFringe": 0,
+   "framesWithFringe": 0,
+   "outline": 0.981,
+   "outlineMin": 0.825,
+   "interior": 338,
+   "interiorShare": 0.00079
+  },
+  "edges": "edges-mag-m17-D1.png",
+  "note": "Haiku pink edge (final key, tiles: idle head top, idle left, hurt right, attack tip): yes [4] (Tile 4 shows a jagged pink-magenta fringe along the right edge of the white garment, with a faint pink fleck at the top-left.)"
+ },
+ {
+  "id": "mag-PH-1",
+  "label": "Magenta + black outline: the neutral placeholder itself (template P source), t-v76 layout magenta #1",
+  "factors": {
+   "P": "nobg+magenta-outline",
+   "T": "K",
+   "B": "op",
+   "char": "placeholder"
+  },
+  "sample": 1,
+  "face": "face-mag-PH-1.png",
+  "strip": "strip-mag-PH-1.png",
+  "headSharp": 5636,
+  "hardEdge": 0.439,
+  "headRatio": 0.31,
+  "cost": 0.02464,
+  "frames": {
+   "idle": {
+    "headSharp": 5923,
+    "hardEdge": 0.444,
+    "figSharp": 2958
+   },
+   "hurt": {
+    "headSharp": 5658,
+    "hardEdge": 0.445,
+    "figSharp": 3769
+   },
+   "attack": {
+    "headSharp": 5328,
+    "hardEdge": 0.429,
+    "figSharp": 3068
+   }
+  },
+  "key": {
+   "rawFringe": 9807,
+   "fringe": 0,
+   "paleFringe": 0,
+   "framesWithFringe": 0,
+   "outline": 0.973,
+   "outlineMin": 0.796,
+   "interior": 42,
+   "interiorShare": 0.00013
+  },
+  "edges": "edges-mag-PH-1.png",
+  "note": "Haiku pink edge (final key, tiles: idle head top, idle left, hurt right, attack tip): no [] (The edges of tiles 1-3 are dark or grey with no pink, magenta, or purple fringe, and tile 4's outline is red-orange rather than pink or magenta.)"
+ },
+ {
+  "id": "mag-WK-1",
+  "label": "Magenta + black outline: wolfkin two-hander, t-v76 layout with magenta cells (control) #1",
+  "factors": {
+   "P": "nobg+magenta-outline",
+   "T": "K",
+   "B": "op",
+   "char": "wolfkin"
+  },
+  "sample": 1,
+  "face": "face-mag-WK-1.png",
+  "strip": "strip-mag-WK-1.png",
+  "headSharp": 5266,
+  "hardEdge": 0.443,
+  "headRatio": 0.21,
+  "cost": 0.0374,
+  "frames": {
+   "idle": {
+    "headSharp": 5822,
+    "hardEdge": 0.472,
+    "figSharp": 4058
+   },
+   "hurt": {
+    "headSharp": 5587,
+    "hardEdge": 0.434,
+    "figSharp": 4940
+   },
+   "attack": {
+    "headSharp": 4389,
+    "hardEdge": 0.422,
+    "figSharp": 3298
+   }
+  },
+  "key": {
+   "rawFringe": 14555,
+   "fringe": 0,
+   "paleFringe": 0,
+   "framesWithFringe": 0,
+   "outline": 0.951,
+   "outlineMin": 0.68,
+   "interior": 324,
+   "interiorShare": 0.00054
+  },
+  "edges": "edges-mag-WK-1.png",
+  "note": "Haiku pink edge (final key, tiles: idle head top, idle left, hurt right, attack tip): yes [4] (Tile 4 shows a salmon-pink rim along the outer edge of the yellow starburst where it meets the grey, while tiles 1-3 have only dark outlines.) Haiku identity: wolfkin (high), leak none; wolfkin (high), leak none"
+ },
+ {
+  "id": "mag-WK-2",
+  "label": "Magenta + black outline: wolfkin two-hander, t-v76 layout with magenta cells (control) #2",
+  "factors": {
+   "P": "nobg+magenta-outline",
+   "T": "K",
+   "B": "op",
+   "char": "wolfkin"
+  },
+  "sample": 2,
+  "face": "face-mag-WK-2.png",
+  "strip": "strip-mag-WK-2.png",
+  "headSharp": 5364,
+  "hardEdge": 0.456,
+  "headRatio": 0.221,
+  "cost": 0.0374,
+  "frames": {
+   "idle": {
+    "headSharp": 5808,
+    "hardEdge": 0.472,
+    "figSharp": 4075
+   },
+   "hurt": {
+    "headSharp": 5480,
+    "hardEdge": 0.454,
+    "figSharp": 4315
+   },
+   "attack": {
+    "headSharp": 4804,
+    "hardEdge": 0.443,
+    "figSharp": 3632
+   }
+  },
+  "key": {
+   "rawFringe": 14774,
+   "fringe": 0,
+   "paleFringe": 0,
+   "framesWithFringe": 0,
+   "outline": 0.942,
+   "outlineMin": 0.633,
+   "interior": 322,
+   "interiorShare": 0.00053
+  },
+  "edges": "edges-mag-WK-2.png",
+  "note": "Haiku pink edge (final key, tiles: idle head top, idle left, hurt right, attack tip): yes [2, 3] (Tiles 2 and 3 have pinkish-red and light pink tones in their interiors that look like natural shading, while the edges show only the dark outline with no magenta fringe.) Haiku identity: wolfkin (high), leak none; wolfkin (high), leak none"
+ },
+ {
+  "id": "mag-WM-1",
+  "label": "Magenta + black outline: wolfkin two-hander, template M (the in-game wolfkin frames) #1",
+  "factors": {
+   "P": "nobg+magenta-outline",
+   "T": "M",
+   "B": "op",
+   "char": "wolfkin"
+  },
+  "sample": 1,
+  "face": "face-mag-WM-1.png",
+  "strip": "strip-mag-WM-1.png",
+  "headSharp": 5483,
+  "hardEdge": 0.466,
+  "headRatio": 0.247,
+  "cost": 0.04096,
+  "frames": {
+   "idle": {
+    "headSharp": 5688,
+    "hardEdge": 0.497,
+    "figSharp": 4083
+   },
+   "hurt": {
+    "headSharp": 5520,
+    "hardEdge": 0.411,
+    "figSharp": 4446
+   },
+   "attack": {
+    "headSharp": 5242,
+    "hardEdge": 0.491,
+    "figSharp": 3594
+   }
+  },
+  "key": {
+   "rawFringe": 10331,
+   "fringe": 0,
+   "paleFringe": 0,
+   "framesWithFringe": 0,
+   "outline": 0.954,
+   "outlineMin": 0.721,
+   "interior": 83,
+   "interiorShare": 0.00017
+  },
+  "edges": "edges-mag-WM-1.png",
+  "note": "Haiku pink edge (final key, tiles: idle head top, idle left, hurt right, attack tip): yes [4] (Tile 4 shows a faint pinkish-magenta fringe along the curved right edge where the white and orange shape meets the grey; tiles 1-3 show only dark outlines.) Haiku identity: wolfkin (high), leak none; wolfkin (high), leak none"
+ },
+ {
+  "id": "mag-WM-2",
+  "label": "Magenta + black outline: wolfkin two-hander, template M (the in-game wolfkin frames) #2",
+  "factors": {
+   "P": "nobg+magenta-outline",
+   "T": "M",
+   "B": "op",
+   "char": "wolfkin"
+  },
+  "sample": 2,
+  "face": "face-mag-WM-2.png",
+  "strip": "strip-mag-WM-2.png",
+  "headSharp": 4770,
+  "hardEdge": 0.454,
+  "headRatio": 0.23,
+  "cost": 0.04096,
+  "frames": {
+   "idle": {
+    "headSharp": 5121,
+    "hardEdge": 0.481,
+    "figSharp": 3682
+   },
+   "hurt": {
+    "headSharp": 4099,
+    "hardEdge": 0.392,
+    "figSharp": 3927
+   },
+   "attack": {
+    "headSharp": 5089,
+    "hardEdge": 0.49,
+    "figSharp": 3109
+   }
+  },
+  "key": {
+   "rawFringe": 10915,
+   "fringe": 0,
+   "paleFringe": 0,
+   "framesWithFringe": 0,
+   "outline": 0.957,
+   "outlineMin": 0.711,
+   "interior": 119,
+   "interiorShare": 0.00025
+  },
+  "edges": "edges-mag-WM-2.png",
+  "note": "Haiku pink edge (final key, tiles: idle head top, idle left, hurt right, attack tip): yes [4] (Tile 4 has a pale pink-lavender band between the arrow-shaped figure and the grey background, which looks like magenta fringe; tiles 1 to 3 show only dark outlines and no pink.) Haiku identity: wolfkin (high), leak none; wolfkin (high), leak none"
+ },
+ {
+  "id": "mag-WP-1",
+  "label": "Magenta + black outline: wolfkin two-hander, template P (the neutral placeholder) #1",
+  "factors": {
+   "P": "nobg+magenta-outline",
+   "T": "P",
+   "B": "op",
+   "char": "wolfkin"
+  },
+  "sample": 1,
+  "face": "face-mag-WP-1.png",
+  "strip": "strip-mag-WP-1.png",
+  "headSharp": 5007,
+  "hardEdge": 0.457,
+  "headRatio": 0.231,
+  "cost": 0.04096,
+  "frames": {
+   "idle": {
+    "headSharp": 5745,
+    "hardEdge": 0.468,
+    "figSharp": 3649
+   },
+   "hurt": {
+    "headSharp": 5261,
+    "hardEdge": 0.448,
+    "figSharp": 3832
+   },
+   "attack": {
+    "headSharp": 4016,
+    "hardEdge": 0.455,
+    "figSharp": 3448
+   }
+  },
+  "key": {
+   "rawFringe": 9631,
+   "fringe": 0,
+   "paleFringe": 0,
+   "framesWithFringe": 0,
+   "outline": 0.953,
+   "outlineMin": 0.7,
+   "interior": 470,
+   "interiorShare": 0.00089
+  },
+  "edges": "edges-mag-WP-1.png",
+  "note": "Haiku pink edge (final key, tiles: idle head top, idle left, hurt right, attack tip): no [] (The edges are dark outlines or cream and yellow fur, and tile 4 has a red rim, but no pink, magenta or purple pixels are visible.) Haiku identity: wolfkin (high), leak none; wolfkin (high), leak none"
+ },
+ {
+  "id": "mag-WP-2",
+  "label": "Magenta + black outline: wolfkin two-hander, template P (the neutral placeholder) #2",
+  "factors": {
+   "P": "nobg+magenta-outline",
+   "T": "P",
+   "B": "op",
+   "char": "wolfkin"
+  },
+  "sample": 2,
+  "face": "face-mag-WP-2.png",
+  "strip": "strip-mag-WP-2.png",
+  "headSharp": 5433,
+  "hardEdge": 0.469,
+  "headRatio": 0.208,
+  "cost": 0.04096,
+  "frames": {
+   "idle": {
+    "headSharp": 5444,
+    "hardEdge": 0.471,
+    "figSharp": 3704
+   },
+   "hurt": {
+    "headSharp": 5596,
+    "hardEdge": 0.487,
+    "figSharp": 4291
+   },
+   "attack": {
+    "headSharp": 5258,
+    "hardEdge": 0.449,
+    "figSharp": 3268
+   }
+  },
+  "key": {
+   "rawFringe": 12068,
+   "fringe": 0,
+   "paleFringe": 0,
+   "framesWithFringe": 0,
+   "outline": 0.98,
+   "outlineMin": 0.872,
+   "interior": 290,
+   "interiorShare": 0.00056
+  },
+  "edges": "edges-mag-WP-2.png",
+  "note": "Haiku pink edge (final key, tiles: idle head top, idle left, hurt right, attack tip): no [] (Edges show black outlines and natural colours; tile 4's reddish-crimson border is red rather than magenta or pink.) Haiku identity: placeholder (high), leak none; wolfkin (high), leak none"
+ },
+ {
+  "id": "mag-XM-1",
+  "label": "Magenta + black outline: southerner woman m17, template M (the WOLFKIN frames) #1",
+  "factors": {
+   "P": "nobg+magenta-outline",
+   "T": "M",
+   "B": "op",
+   "char": "m17"
+  },
+  "sample": 1,
+  "face": "face-mag-XM-1.png",
+  "strip": "strip-mag-XM-1.png",
+  "headSharp": 2946,
+  "hardEdge": 0.308,
+  "headRatio": 0.223,
+  "cost": 0.03956,
+  "frames": {
+   "idle": {
+    "headSharp": 3322,
+    "hardEdge": 0.346,
+    "figSharp": 2962
+   },
+   "hurt": {
+    "headSharp": 2928,
+    "hardEdge": 0.305,
+    "figSharp": 3684
+   },
+   "attack": {
+    "headSharp": 2588,
+    "hardEdge": 0.273,
+    "figSharp": 2705
+   }
+  },
+  "key": {
+   "rawFringe": 12052,
+   "fringe": 0,
+   "paleFringe": 0,
+   "framesWithFringe": 0,
+   "outline": 0.98,
+   "outlineMin": 0.808,
+   "interior": 303,
+   "interiorShare": 0.00076
+  },
+  "edges": "edges-mag-XM-1.png",
+  "note": "Haiku pink edge (final key, tiles: idle head top, idle left, hurt right, attack tip): yes [4] (Tile 4's white-pink hair highlights reach the grey boundary on the right, so a faint pink fringe is possible, though much of the tint looks like the sprite's own shading.) Haiku identity: woman (high), leak none; woman (low), leak none"
+ },
+ {
+  "id": "mag-XM-2",
+  "label": "Magenta + black outline: southerner woman m17, template M (the WOLFKIN frames) #2",
+  "factors": {
+   "P": "nobg+magenta-outline",
+   "T": "M",
+   "B": "op",
+   "char": "m17"
+  },
+  "sample": 2,
+  "face": "face-mag-XM-2.png",
+  "strip": "strip-mag-XM-2.png",
+  "headSharp": 3247,
+  "hardEdge": 0.328,
+  "headRatio": 0.222,
+  "cost": 0.03956,
+  "frames": {
+   "idle": {
+    "headSharp": 3663,
+    "hardEdge": 0.37,
+    "figSharp": 2846
+   },
+   "hurt": {
+    "headSharp": 3032,
+    "hardEdge": 0.312,
+    "figSharp": 3764
+   },
+   "attack": {
+    "headSharp": 3046,
+    "hardEdge": 0.303,
+    "figSharp": 2917
+   }
+  },
+  "key": {
+   "rawFringe": 12298,
+   "fringe": 0,
+   "paleFringe": 0,
+   "framesWithFringe": 0,
+   "outline": 0.984,
+   "outlineMin": 0.827,
+   "interior": 606,
+   "interiorShare": 0.00139
+  },
+  "edges": "edges-mag-XM-2.png",
+  "note": "Haiku pink edge (final key, tiles: idle head top, idle left, hurt right, attack tip): yes [4] (Tile 4 has a bright magenta streak along the right side that reaches the grey edge and extends into the figure's light area; tiles 1-3 show no pink.) Haiku identity: woman (high), leak none; woman (high), leak none"
+ },
+ {
+  "id": "mag-XP-1",
+  "label": "Magenta + black outline: southerner woman m17, template P (the neutral placeholder) #1",
+  "factors": {
+   "P": "nobg+magenta-outline",
+   "T": "P",
+   "B": "op",
+   "char": "m17"
+  },
+  "sample": 1,
+  "face": "face-mag-XP-1.png",
+  "strip": "strip-mag-XP-1.png",
+  "headSharp": 3702,
+  "hardEdge": 0.312,
+  "headRatio": 0.257,
+  "cost": 0.03956,
+  "frames": {
+   "idle": {
+    "headSharp": 4008,
+    "hardEdge": 0.344,
+    "figSharp": 4001
+   },
+   "hurt": {
+    "headSharp": 3381,
+    "hardEdge": 0.317,
+    "figSharp": 4627
+   },
+   "attack": {
+    "headSharp": 3716,
+    "hardEdge": 0.276,
+    "figSharp": 3734
+   }
+  },
+  "key": {
+   "rawFringe": 11804,
+   "fringe": 0,
+   "paleFringe": 0,
+   "framesWithFringe": 0,
+   "outline": 0.989,
+   "outlineMin": 0.902,
+   "interior": 81,
+   "interiorShare": 0.00022
+  },
+  "edges": "edges-mag-XP-1.png",
+  "note": "Haiku pink edge (final key, tiles: idle head top, idle left, hurt right, attack tip): no [] (The edges are dark outlines or grey background with no visible magenta, pink, or purple fringe; tile 4's red flame edge reads as crimson-orange rather than pink.) Haiku identity: woman (high), leak none; woman (high), leak none"
+ },
+ {
+  "id": "mag-XP-2",
+  "label": "Magenta + black outline: southerner woman m17, template P (the neutral placeholder) #2",
+  "factors": {
+   "P": "nobg+magenta-outline",
+   "T": "P",
+   "B": "op",
+   "char": "m17"
+  },
+  "sample": 2,
+  "face": "face-mag-XP-2.png",
+  "strip": "strip-mag-XP-2.png",
+  "headSharp": 3653,
+  "hardEdge": 0.344,
+  "headRatio": 0.247,
+  "cost": 0.03956,
+  "frames": {
+   "idle": {
+    "headSharp": 3182,
+    "hardEdge": 0.332,
+    "figSharp": 2770
+   },
+   "hurt": {
+    "headSharp": 3724,
+    "hardEdge": 0.341,
+    "figSharp": 3369
+   },
+   "attack": {
+    "headSharp": 4052,
+    "hardEdge": 0.358,
+    "figSharp": 2586
+   }
+  },
+  "key": {
+   "rawFringe": 12288,
+   "fringe": 0,
+   "paleFringe": 0,
+   "framesWithFringe": 0,
+   "outline": 0.982,
+   "outlineMin": 0.845,
+   "interior": 319,
+   "interiorShare": 0.00084
+  },
+  "edges": "edges-mag-XP-2.png",
+  "note": "Haiku pink edge (final key, tiles: idle head top, idle left, hurt right, attack tip): yes [4] (Tile 4 has pinkish-red streaks running through the figure's interior, not along its outer edge; tiles 1-3 show only dark outlines and skin or cloth tones.) Haiku identity: woman (high), leak none; woman (high), leak none"
+ }
+]

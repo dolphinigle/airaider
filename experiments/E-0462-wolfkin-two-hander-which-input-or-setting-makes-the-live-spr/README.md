@@ -187,3 +187,210 @@ Kept: "Outside the hurt cell, every layer the outfit names is drawn in full and 
 - Lesson for docs/findings.md: the prompt's background / transparency words do not cause gpt-image's soft transparent output (removed, heads -1%); the `background: transparent` flag alone gives the same real alpha and the same softness; with no such words the opaque flag paints plain black, not a checkerboard (E-0462 follow-up).
 
 **Cost:** 3 calls, **$0.111** (`cost-nobg.jsonl`; $0.0369 each, 4015 input tokens). Haiku free. **Files:** `art/nobg/manifest.json` (10 records: wolf4, the earlier live transparent call #1-2, K-1, K-2, the opaque anchor #1-2, then N-1, N-2, N-op), `art/nobg/face-*.png` (384x384), `strip-*.png`; scripts `nobg.mts`, `nobgkey.py`, `nobgmeasure.py`, `nobgart.py`, `nobgblind.py`, `nobgmanifest.py`; prompt `prompt-nobg.txt`; outputs `raw/nobg/<N|Nop>-<n>/sheet.png` (N-op also `sheet-keyed.png`).
+
+## Follow-up: the subscription's image tool and API gpt-image-2
+
+The designer (2026-12-05): "ok can you figure out what model is being used by the free included image generator in my codex sub? the pro one? then test with that generator instead? because afaik that tends to generate sharper image for some reason?" and "we want quality medium at most. remember this is for the LIVE image generation mid game".
+
+**Which model the subscription's tool uses.**
+- Certain (from the client's own request, `RUST_LOG=trace` on codex-cli 0.173.0, `raw/model/sub-{2,3}/trace-images.log`): the built-in `image_gen.imagegen` tool POSTs to `https://chatgpt.com/backend-api/codex/images/edits` with `{"images": [template, splash], "prompt": <the prompt verbatim>, "background": "transparent", "model": "gpt-image-2", "quality": "auto", "size": "auto"}`. The tool's arguments (prompt, `transparent_background`, `referenced_image_paths`, `num_last_images_to_include`, GIF options) have no quality, size or model setting; the client fixes quality and size at `auto`. The reply returns only the image and an `output_hint`; response headers name the limit bucket `imagegen_premium` (plan `prolite`, a 1440-minute window, 0% used after three draws).
+- Certain (C2PA content credentials in each PNG, `caBX` chunk): the subscription's images are signed "ChatGPT", generator version `gpt-image`. API gpt-image-2 images are signed "API", version `gpt-image-2` (today's Gop-1, and all 162 E-0206 round-3 gpt-image-2 files); API gpt-image-2.5 and 2.6 (Sunburst and Flare, E-0206 round 6, and every earlier E-0462 output) are signed "API", version `gpt-image`.
+- Certain: API gpt-image-2 refuses transparency (`400 invalid_value, param background: "Transparent background is not supported for this model."`, `raw/model/G-1/error.json`), while the subscription's `model: gpt-image-2` request returns real alpha.
+- Inferred: the ChatGPT backend does not draw with the API's gpt-image-2, despite the requested id. Its output carries the credential string of the 2.5/2.6 family, not gpt-image-2's, and it does what API gpt-image-2 refuses. Which model it is exactly (2.5, 2.6, or a ChatGPT-only build) and what `quality: auto` resolves to are not visible from the client. The output sizes, 1414x1113 and 1402x1122 (about 1.57 MP, the 1536x1024 pixel count at the input's shape, not multiples of 16), are the backend's own `auto` pick.
+- `/v1/models` on our key lists gpt-image-2, gpt-image-2-2026-04-21, gpt-image-2.5-flare, gpt-image-2.5-sunburst, gpt-image-2.6-flare, gpt-image-2.6-sunburst.
+
+**Setup.**
+- **sub** (`draw-sub.sh <n>`): E-0450 `draw-pair.sh`'s exact codex call (codex exec, gpt-6.2-sol at low effort, ChatGPT login, `--enable code_mode --enable image_generation`, no API key in the env; the worker reads the prompt verbatim, `transparent_background` true, template then splash as `referenced_image_paths`), plus `--json` events and a trace. Inputs are today's live call: `prompt-live.txt` (the 'live, t-v76, transparent splash' cells' text), `raw/inputs/t-v76.png`, `raw/inputs/s-tr.png`. The trace confirms the prompt was sent byte-for-byte. Three samples (the third was drawn to capture the request fields; the second's trace line was cut short), 72-80 s each, $0.
+- **G** (`model.mts G 1`): `editImage` with the model set to `gpt-image-2`, quality medium, 1280x1008, png, background transparent, the same prompt and inputs. Refused, $0. **Gop** (`model.mts Gop 1`): the same, background opaque, 1 sample. The reply echoes `quality: medium, size: 1280x1008, background: opaque`. It painted a near-white drawn checkerboard (tones ~242 and ~254), which `modelkey.py` keys (within 14 of the border median, connected to the border or a cyan line; hard key; no holes in the figures).
+- Measures: `modelmeasure.py` (measure.py unchanged) -> `raw/model/measures.json`. The sub sheets are 1.10x the API width, and Laplacian variance falls with upscaling, so they are measured at their own size and again Lanczos-scaled to 1280 wide (`sheet-1280.png`, the `@1280` rows). Head ratio: `headread.py` on the 1280-wide idle (Gop-1 read three times, two reads past 0.45 dropped, `raw/model/headreads-dropped.jsonl`). Faces and strips: `modelart.py` (sharpart.py's method; sub from the 1280-wide cut).
+
+**Outputs** (head sharp = the mean of idle, hurt and attack):
+
+| run | alpha | head sharp (own size) | at 1280 wide | hard edge | head ratio | cost |
+|---|---|---|---|---|---|---|
+| **sub-1** subscription, transparent | real: RGBA 1414x1113, 21% clear | 5564 | 6211 | 0.458 | 0.24 | $0 |
+| **sub-2** | real: RGBA 1402x1122, 33% clear | 6263 | 6841 | 0.465 | 0.21 | $0 |
+| **sub-3** | real: RGBA 1414x1113, 24% clear | 6049 | 6742 | 0.452 | 0.24 | $0 |
+| sub mean | | **5959** | **6598** | **0.458** | | |
+| G-1 API gpt-image-2, transparent | refused (400) | | | | | $0 |
+| **Gop-1** API gpt-image-2 medium, opaque | none: RGB on a drawn checkerboard, keyed | **10751** | | **0.546** | 0.16 | $0.0709 |
+| earlier: sunburst medium live call, transparent (#1-3, K-1/2, 5 samples) | real | 2899-3928, mean 3333 | | 0.36 | 0.22-0.26 | $0.037 each |
+| earlier: all sunburst transparent outputs (18) | | 2950 | | 0.350 | | |
+| earlier: all sunburst opaque outputs (18) | | 6667 | | 0.459 | | |
+| earlier: N-op, sunburst opaque, no background words | black backdrop | 8564 | | 0.558 | 0.24 | |
+| wolf4 (in-game source, sunburst quality high) | | 8576 | | 0.507 | 0.22 | |
+
+- **The subscription's transparent sheets are about twice as sharp as the API's transparent sheets**: 5564-6263 vs 2899-3928 for the same call through API sunburst (x1.8; x2.0 at the same width). Their hard edges (0.458) match the sunburst opaque mean (0.459). Every sub sample sits above every one of the 18 sunburst transparent outputs, in the sunburst opaque range, at 0.65-0.8 of wolf4. The alpha is real: the same histogram shape as the API's transparent sheets, no wash. The figures are the same size at 1280 wide (259-287 px), with the same head ratio.
+- **API gpt-image-2 cannot draw transparent at all.** Drawn opaque at medium, it gives the sharpest heads of the whole experiment (10751, hard edge 0.546, 1.25x wolf4). But it paints a near-white checkerboard that has to be keyed against white fur, and it costs $0.071, 1.9x sunburst medium (1501 output tokens vs 378-439).
+
+**Haiku blind** (`modelblind.py`; `raw/model/blind-key.json`, `blind-verdicts.json`, `rank-places.json`; R = wolf4's face; faces `art/model/face-*.png`):
+- Pairs, each shown in both orders (16 calls; Haiku picked X 7 of 16, so no position bias this round):
+  - sub vs the sunburst live transparent call of the same sample number: sub sharper 6 of 6, cleaner lines 6 of 6, closer to R 5 of 6 ("crisp, hard black outlines and fine detail, while Y is softer and blurrier").
+  - sub vs the sunburst opaque anchor: sub sharper 4 of 4, lines 4 of 4, closer to R 2 of 4 (the anchor's purple key rim "shares R's outline color").
+  - Gop-1 lost every pair against sub-1 and the live transparent call (0 of 2 each). Against the opaque anchor it was sharper in 1 of 2 and lost lines and closer 2 of 2: "more edge contrast and interior detail, but its outlines are jagged and noisy".
+- Six shuffled rankings of eight faces (mean place, sharp / lines / closer): sub-2 1.5 / 1.7 / 2.2, sub-3 2.7 / 2.5 / 3.0, sub-1 3.0 / 3.2 / 4.2, opaque anchor #1 4.5, #2 5.5, live transparent #1 5.8, #2 6.3, Gop-1 6.7 / 6.3 / 5.3. A subscription face ranked first in all 6 rankings; all three took places 1-3 in 3 of 6.
+- Gop-1: code and Haiku disagree. Its hard-keyed checkerboard edge reads "jagged" on grey, as the checker-keyed opaque crops did in the main round, so its face crop is not a fair read. Its code measure is the more reliable read; the hardest edges of any output.
+
+**Verdict.**
+- **What is certain about the model:** the subscription tool asks the ChatGPT backend for `gpt-image-2`, quality `auto`, size `auto`, background transparent. It has no quality, size or model setting.
+- **What is inferred:** it is not the API's gpt-image-2. API gpt-image-2 refuses transparency and signs its images `gpt-image-2`; the subscription returns real alpha and signs `gpt-image`, as the API's 2.5/2.6 models do. The exact model and the quality `auto` resolves to cannot be seen from the client.
+- **Yes, the subscription draws sharper with transparency**: about 2x the API sunburst medium transparent heads, as sharp as API opaque, with real alpha. The designer's impression holds.
+- **It cannot be the live fix as it stands.**
+  - Its quality is `auto` (unknown, possibly above medium).
+  - It is not an API call the game can make per player.
+  - Its size is the backend's choice.
+- **API gpt-image-2 transparent at medium is not a usable live fix either:** the API refuses `background: transparent` for gpt-image-2. Opaque, it is very sharp but paints a checkerboard to key and costs 1.9x.
+- The live levers stay as before: sunburst medium opaque on a named key colour plus keying in `cut.py`. A cheap next probe is API gpt-image-2.6-sunburst at medium, transparent: it is the other `gpt-image`-signed model, and it may be what the backend uses (2.6's transparency support is unknown; a refused call costs nothing).
+- Lesson for docs/findings.md: the Codex subscription's image tool sends model `gpt-image-2` at quality `auto`, but its images carry the 2.5/2.6 family's credential and come back transparent, which API gpt-image-2 refuses (400). Its transparent sheets draw heads about 2x sharper than API sunburst medium transparent, at the opaque level (E-0462 follow-up).
+
+## Next (model)
+
+One API gpt-image-2.6-sunburst medium sheet, background transparent, on today's live call (the same inputs, ~$0.05 if it is not refused), to see whether the model the subscription likely runs gives the subscription's sharpness through the API at medium.
+
+**Cost:** 2 API calls: G-1 refused ($0), Gop-1 $0.0709 (`cost-model.jsonl`), **$0.071 in all**. 3 subscription draws at $0 (the meter stayed at 0%). Haiku free. **Files:** `art/model/manifest.json` (10 records: wolf4, the sunburst live transparent call #1-3, the opaque anchor #1-2, then model-sub-1..3 and model-Gop-1; sub records add `headSharp1280`, `hardEdge1280`), `art/model/face-*.png` (384x384), `strip-*.png`. Scripts: `draw-sub.sh`, `model.mts`, `modelkey.py`, `modelmeasure.py`, `modelart.py`, `modelblind.py`, `modelmanifest.py`. Outputs: `raw/model/sub-<n>/` (sheet.png, sheet-1280.png, worker.txt, events.jsonl, trace-images.log with cookies and ids scrubbed), `raw/model/G-1/error.json`, `raw/model/Gop-1/` (sheet.png, sheet-keyed.png, reply.json).
+
+## Follow-up: the other 2.5/2.6 models
+
+The designer (2026-12-05): "ok 2.5 has several versions right? sunburst, etc. can you try those". Quality stays medium ("we want quality medium at most ... LIVE image generation mid game").
+
+**Setup** (`models2.mts`, cost in `cost-models2.jsonl`). Today's live call exactly, as in the 'live, t-v76, transparent splash, transparent output' cell: images/edits through `editImage`, `prompt-live.txt`, template `raw/inputs/t-v76.png`, splash `raw/inputs/s-tr.png`, 1280x1008, quality medium, `background: 'transparent'`, png; only the model switched. Two samples each of **F25** gpt-image-2.5-flare, **S26** gpt-image-2.6-sunburst, **F26** gpt-image-2.6-flare. None refused transparency (every reply echoes `background: transparent, quality: medium, size: 1280x1008`), so no opaque fallback was drawn.
+- Measures: `measure.py` unchanged, through `models2measure.py` -> `raw/models2/measures.json`. Three of the six sheets come back with a **veil**: real alpha, but the backdrop is a semi-opaque pale wash instead of clear, and the figure's alpha peaks below 250. `models2key.py` first scales the alpha so the sheet's 99.5th percentile reads 253 (the clean sheets' peak), then hard-keys every px under alpha 240 that connects to the border (the cyan lines kept, so `lines.py` still finds the cells) -> `sheet-keyed.png`. The table uses the keyed sheets; on the three clean sheets keying moves head sharpness by at most 4%. Head sharpness on the keyed cuts barely moves with the solid threshold (alpha 250 / 240 / 225: within 7%). Two 2.6-sunburst sheets broke the layout: S26-2 drew no cyan lines (grid of thirds), S26-1 dropped the row-3 line at x 768, so its attack cell held two figures (grid of thirds; `models2measure.py`).
+- Head ratio: `headread.py` on the keyed idle, one read each (`raw/models2/headreads.jsonl`). C2PA generator: `c2pa.py` (the caBX chunk's claim_generator_info). Faces, strips and whole sheets on grey: `models2art.py` (sharpart.py's head_crop and strip, copied).
+
+**Outputs** (head sharp = the mean of idle, hurt and attack; the control is today's live call on 2.5-sunburst, three samples from the main round):
+
+| model | per call | out tokens | s | alpha | head sharp #1 / #2 | mean | x control | hard edge | head ratio | C2PA |
+|---|---|---|---|---|---|---|---|---|---|---|
+| control: 2.5-sunburst (live) | $0.0372 | 376 | 26-33 | clear (backdrop median 0) | 3928 / 2899 / 3202 | 3343 | 1.00 | 0.371 | 0.22-0.26 | API, gpt-image |
+| **F25** 2.5-flare | **$0.0372** | 376 | 22-24 | clear both (backdrop median 1-2) | 3493 / 3766 | **3630** | 1.09 | 0.381 | 0.18 / 0.18 | API, gpt-image |
+| **S26** 2.6-sunburst | **$0.0632** | 1241 | 34-35 | **veil both**: backdrop median alpha 104 and 24, pale cyan (~210, 230, 230); figure peak 251 | 5344 / 4529 | **4937** | **1.48** | 0.456 | 0.20 / 0.21 | API, gpt-image |
+| **F26** 2.6-flare | **$0.0632** | 1241 | 15-17 | #1 clear; **#2 veil**: backdrop median alpha 185, figure peak 248 | 3490 / 3776 | **3633** | 1.09 | 0.405 | 0.19 / 0.22 | API, **gpt-image-2.6-flare** |
+| subscription (sub-1..3, 1280 wide) | $0 | | 72-80 | clear | 6211 / 6841 / 6742 | 6598 | 1.97 | 0.461 | 0.21-0.24 | ChatGPT, gpt-image |
+| sunburst opaque, all 18 | | | | none | 4779-8929 | 6667 | 1.99 | 0.459 | | |
+| wolf4 (quality high) | | | | | | 8576 | 2.57 | 0.507 | 0.22 | |
+
+- **2.5-flare is 2.5-sunburst**: the same price and token count, the same soft heads (+9%, inside the ~15% noise), clean alpha, a little faster.
+- **2.6-flare is no sharper** (+9%), at 1.7x the price (1241 output tokens at medium against 376); the fastest (15-17 s). One of its two sheets came back veiled at alpha ~185: nearly an opaque pale box behind every figure.
+- **2.6-sunburst is the only one above the noise** (+48%, hard edge 0.456, about the sunburst opaque level), but still 0.75 of the subscription and 0.58 of wolf4. Both its sheets carry the veil (the backdrop at alpha ~24 and ~104 instead of 0), and both broke the cyan layout lines. It costs 1.7x and is the slowest (34-35 s). Unkeyed, the veil makes its numbers unstable (S26-1's attack read 0, then 15140, depending on the cut).
+- None reaches the subscription's transparent sheets (6598 at the same width) or the opaque mode.
+- C2PA: 2.5-flare and 2.6-sunburst sign "API / gpt-image" like 2.5-sunburst; 2.6-flare signs its own id, "API / gpt-image-2.6-flare". So the subscription's "ChatGPT / gpt-image" is 2.5-sunburst, 2.5-flare or 2.6-sunburst, not 2.6-flare. Since none of those reaches its sharpness at medium through the API, its `quality: auto` probably resolves above medium (inferred, not seen).
+
+**Haiku blind** (`models2blind.py`; `raw/models2/blind-key.json`, `blind-verdicts.json`, `rank-places.json`; R = wolf4's face; faces `art/models2/face-*.png`; sharpblind.py's questions):
+- Pairs, each shown in both orders (24 calls; Haiku picked X 10 of 24, no position bias):
+  - new vs the live sunburst control of the same sample number: the new face sharper in 5 of 12 (F25 2 of 4, F26 2 of 4, S26 1 of 4): a coin flip.
+  - new vs the subscription face: sub sharper in 11 of 12, cleaner lines and closer to R in 12 of 12 ("crisp, dark, continuous outlines ... while Y looks softer with blurrier edges"). The one win was S26-1, with "more crisp detail but jagged purple fringing on its edges". S26-2 was called "blockier with jagged, pixelated outlines": the hard veil key's edge, as with the checker-keyed crops in the main round.
+- Six shuffled rankings of eight faces (mean place, sharp): sub-1 1.3 (first in 4 of 6); F25-2 4.2, F25-1 4.3, S26-1 4.5, S26-2 4.8, F26-2 4.8, F26-1 6.0, the live control 6.0. No model separates from the others. One ranking's note says Haiku saw "ten images" for nine. Without that ranking the order barely moves (sub 1.2, the rest 4.0-6.2).
+- **Style** (blind, the 1:1 strips, R = wolf4's strip, the new sheet vs the live control #n; `rank-places.json` 'style'): no obvious painterly, photoreal or chibi shift for any model.
+  - Haiku's one recurring note: the flare sheets have "thinner outlines", "flatter cel shading", "simplified fur" (F25-2, F26-2; "slightly painterly" for F26-1).
+  - S26-1 read "rounder, chunkier proportions with a larger head". The code head ratio says otherwise (0.195 vs the control's 0.22-0.26).
+  - The rest are effect colours (a pink-purple glow vs the control's yellow-white slash): sample variation, not a model trait.
+  - The new sheet's style was judged closer to R's in 4 of 6.
+
+**Verdict.**
+- **No 2.5/2.6 model gives sharp transparent output at medium.**
+  - 2.5-flare and 2.6-flare draw as soft as the live 2.5-sunburst.
+  - 2.6-sunburst draws heads about 1.5x sharper by code. But both its sheets come back with a semi-opaque backdrop veil and broken layout lines, it costs 1.7x, and Haiku does not see it as sharper than the control.
+  - The subscription stays about 2x the control, and no API model choice reproduces it at medium.
+- 2.6 at medium bills 1241 output tokens per sheet, against 376 for 2.5: $0.063 vs $0.037 a sheet.
+- The levers stay as above: opaque on a key colour plus keying in `cut.py`, or quality high (the designer's OK). A probe that would also tell whether the subscription's sharpness is its quality: one 2.5-sunburst sheet at quality high, transparent (about $0.07; needs the designer's OK by the memory rule).
+- Lesson for docs/findings.md: switching the API image model at medium does not fix the soft transparent sprites. 2.5-flare and 2.6-flare draw like 2.5-sunburst. 2.6-sunburst is about 1.5x sharper but returns a semi-opaque backdrop veil and breaks the layout lines, at 1.7x the price. The model choice is not what makes the subscription's transparent sheets sharp (E-0462 follow-up).
+
+**Cost:** 6 calls, **$0.327** (`cost-models2.jsonl`): 2.5-flare $0.0372 each (4076 in, 376 out), 2.6-sunburst and 2.6-flare $0.0632 each (4076 in, 1241 out), priced by images.ts `imageUsd` (E-0206: the same rates for 2.5 and 2.6). Haiku free. **Files:** `art/models2/manifest.json` (14 records: wolf4, the sunburst live transparent control #1-3, the opaque anchor #1, the subscription sub-1..3, then models2-F25-1/2, S26-1/2, F26-1/2; the new records add `model`, `seconds`, `usage`, `c2pa`, `alpha` (veil stats), `headSharpUnkeyed`, `haikuStyle` and `sheet`, the returned sheet on grey with no key, where the veil shows), `art/models2/face-*.png` (384x384), `strip-*.png`, `sheet-models2-*.png`. Scripts: `models2.mts`, `models2key.py`, `c2pa.py`, `models2measure.py`, `models2art.py`, `models2blind.py`, `models2manifest.py`. Outputs: `raw/models2/<V>-<n>/` (sheet.png, sheet-keyed.png, prompt.txt, reply.json), `raw/models2/veil.jsonl`, `raw/models2/c2pa.jsonl`, `raw/models2/cut/`, the draw logs `raw/models2/log-*.txt`.
+
+## Follow-up: magenta with black outlines, template M
+
+The designer (2026-12-05): "ok i think in that case, i made up my mind. lets' keep 2.5 with magenta, but instruct so it has clear black borders, so that the magenta is very very sharp contrast. i DONT WANT ANY MAGENTA COLORED borders in my sprites. pls try" / "and the template M seems best"; quality stays medium. Then: "i suggest you create / use a new placeholder charcter for the tmplate" (template P below, run in place of most of the planned X-M cell).
+
+**Setup** (`mag.mts`, cost in `cost-magenta.jsonl`). Every call: images/edits through `editImage`, gpt-image-2.5-sunburst, quality medium, png, 1280x1008, the form's `background` set to `'opaque'`.
+- **Prompt** (`magprompt.py` -> `raw/magenta/prompts/`): `prompt-nobg.txt` (the no-background-words live prompt) per character, plus this **added last line** (AGENTS.md: a keyed background line goes last), word for word:
+  > Background: every cell's background is one plain, flat, pure magenta (#FF00FF), with nothing else behind the figure; every figure, with everything it holds and every effect, is enclosed by a continuous, bold, solid near-black (#000000 to #1A1A1A) outline that separates it from the magenta all the way round, and no magenta, pink or purple appears anywhere on the character, its clothes, items or effects.
+  - With template M or P the first line has the sharp follow-up's "at full size, a rough layout guide: draw the sprites into it at the same size"; with t-v76 it keeps "at half size ... scale it up". Nothing else changed.
+  - The southerner woman (`m17-mx6cg20h`, E-0461) gets her own live "== sheet" prompt with `prompt-nobg.txt`'s five removals (checked: the same function reproduces `prompt-nobg.txt` from `prompt-live.txt` exactly), the full-size first line and the same last line.
+- **Templates** (`magtpl.py` -> `raw/magenta/inputs/`): every template's clear area made flat #FF00FF: px with alpha >= 128 keep their own colour at full opacity, the rest become magenta (no blend, so the input has no pink rim). `t-K-mag.png` (t-v76, 640x504), `t-M-mag.png` (the sharp follow-up's t-M, 1280x1008), `t-P-mag.png` (below).
+- **Splash:** kept transparent, as the live call sends it (`raw/inputs/s-tr.png`; the woman's own RGBA `splash.png`). The factorial found the splash background moves nothing, and a magenta splash shows the model a character edged against magenta, the look to avoid.
+- **The placeholder (template P):** `PH-1`, one call on `t-K-mag.png` alone (no splash), prompt `raw/magenta/prompts/PH.txt`: a plain neutral adult in flat light grey shirt and trousers, short dark grey hair, empty hands, no race features, in each stand-in's pose (generic pose words, an empty-handed punch with a short burst for the attack), the live Layout, Size, Writing, Style ("mini", about 3.5 heads), Sharpness and Ink lines, the same last line. Keyed by `key_magenta2.py`, cut into 14 frames (`art/magenta/placeholder/<frame>.png`), placed like M (one scale for all from the idle, 0.867; feet on the stand-in's bottom, centred) -> `art/magenta/t-P.png` (clear, for reuse) and `t-P-mag.png` (as sent). Haiku on the sheet (`raw/magenta/phcheck-PH-1.json`): one figure per cell, the same character in all 14, crisp black outlines, empty hands; it flagged magenta specks in four hands (pockets the first key missed, keyed since) and the attack's burst (asked for). No retry was needed.
+- **Cells, 2 samples each:** WK wolfkin on t-v76 magenta (control), WM wolfkin on template M, WP wolfkin on template P, XP the woman on template P, XM the woman on template M (still the wolfkin's frames: the leak test).
+
+**The key (`key_magenta2.py`).**
+1. The key colour: the median of px within 60 of #FF00FF (the model paints about 249,3,250).
+2. Background: px within 110 of it, connected to the image border or a cyan line; plus enclosed key-coloured pockets of 3+ px whose median distance is under 60 (inside a fist, between an arm and the body); the cyan lines.
+3. The 2 px rim is un-mixed: each px is a blend of the outline C (the darkest clean figure px within 3 px) and the key; it takes C's colour at alpha a.
+   3b. A soft glow with no outline (the attack's burst) fades into the key over more px: within 8 px, a magenta-tinted px lying on the key-to-clean-colour line is that clean colour at partial alpha (a colour-difference key); tinted px off the line (a pink tongue) are left alone.
+4. Despill: rim px still magenta-hued take C's colour, else R and B lose their excess over G; the same on every magenta-hued px within 6 px of the final alpha edge (fur gaps under 3 px wide are all blend and never keyed) and on every px within 3 px of it whose R and B exceed G (pale pink from white fur or a glow).
+- Steps 3b and the pale-spill pass were added after the first Haiku read: the task's fringe test (hue 300 +- 25, saturation > 0.35) missed a pale pink rim on the burst that Haiku saw. The `paleFringe` measure (R and B over G by 20+ within 2 px of the edge) was added for it.
+- Measures (code only): `rawFringe` (magenta-hued px within 2 px of the cut before un-mix: what the model drew), `fringe` (the same after), `paleFringe`, `outline` (share of the figure's edge px, not at a cyan line or the image edge, with a px of luminance <= 80 within 2 px inside), `interior` (magenta-hued px at alpha 255 more than 2 px inside).
+- Sharpness as before (`magmeasure.py` -> `raw/magenta/measures.json`): measure.py on the keyed sheet with the cyan lines put back so it finds the cells (`sheet-keyed-lines.png`); head ratio `headread.py` -> `raw/magenta/headreads.jsonl`. The woman's references (no calls): E-0461 A1, A2 (live prompt, transparent) and D1 (opaque on magenta, the old magenta Background line, keyed with this key), copied to `raw/magenta/ref/`.
+
+**Results** (head sharp = the mean of idle, hurt and attack; the two samples, then the mean):
+
+| cell | head sharp | mean | hard edge | head ratio | rawFringe | fringe / pale | outline all / attack cell | interior px | cost |
+|---|---|---|---|---|---|---|---|---|---|
+| WK wolfkin, t-v76 magenta | 5266 / 5364 | 5315 | 0.450 | 0.21 / 0.22 | 14.6k / 14.8k | 0 / 0 | 0.95 / 0.63-0.68 | 324 / 322 | $0.0374 each |
+| WM wolfkin, template M | 5483 / 4770 | 5127 | 0.460 | 0.25 / 0.23 | 10.3k / 10.9k | 0 / 0 | 0.95-0.96 / 0.71-0.72 | 83 / 119 | $0.0410 each |
+| WP wolfkin, template P | 5007 / 5433 | 5220 | 0.463 | 0.23 / 0.21 | 9.6k / 12.1k | 0 / 0 | 0.95-0.98 / 0.70-0.87 | 470 / 290 | $0.0410 each |
+| XM woman, template M (wolfkin frames) | 2946 / 3247 | 3097 | 0.318 | 0.22 / 0.22 | 12.1k / 12.3k | 0 / 0 | 0.98 / 0.81-0.83 | 303 / 606 | $0.0396 each |
+| XP woman, template P | 3702 / 3653 | 3678 | 0.328 | 0.26 / 0.25 | 11.8k / 12.3k | 0 / 0 | 0.98-0.99 / 0.85-0.90 | 81 / 319 | $0.0396 each |
+| PH the placeholder | 5636 | 5636 | 0.439 | 0.31 | 9.8k | 0 / 0 | 0.97 / 0.80 | 42 | $0.0246 |
+| woman, E-0461 A1/A2 (transparent live) | 2146 / 2199 | 2173 | 0.248 | 0.25 / 0.27 | | | | | |
+| woman, E-0461 D1 (magenta, old line) | 4221 | 4221 | 0.291 | 0.28 | 14.8k | 0 / 0 | 0.98 / 0.83 | 338 | |
+| wolfkin, earlier transparent (K control, 5 live samples) | | ~3300 | 0.355 | | | | | | |
+| wolfkin, earlier opaque (18) / N-op on black (1) | 4779-8929 / 8564 | 6667 / 8564 | 0.459 / 0.558 | | | | | | |
+| wolf4 (in-game source, quality high) | | 8576 | 0.507 | 0.22 | | | | | |
+
+- **Sharpness.** Magenta opaque with the outline line lifts the wolfkin 1.6x over transparent (about 5200 vs about 3300; hard edge 0.45-0.46 vs 0.355), into the lower half of the earlier opaque range, about 0.6x wolf4. The woman gains 1.4-1.7x over her own transparent redraws (3097-3678 vs 2173). Her one older magenta sheet (D1, without the outline line) is 4221: the outline line may cost a little detail, but with one sample that is not shown. N-op on black (8564, one sample) stays the sharpest opaque draw.
+- **Template M or P does not sharpen the opaque draw:** the wolfkin K 5315, M 5127, P 5220, all inside the ~15% sample noise. (M lifted only the transparent draw, +27%.) For the woman, P is 19% above M; there is no K control for her in this round.
+- **The model draws the black outline all round the figures:** in every figure cell 0.96-1.00 of edge px have near-black ink within 2 px. **The exception is the attack's burst:** the model gives the glow a red or orange rim or none, not the black outline asked for (attack cells 0.63-0.90).
+- **What the model draws next to the key is a 1 px anti-aliased blend** of the outline into magenta (rawFringe 10-15k px per sheet, 85-96% of it in the first px). The key takes all of it: fringe 0 and pale 0 in all 11 sheets.
+- **Interior magenta** is small (0.02-0.14% of figure px, a few blobs per sheet). It is mostly pink mouths and tongues and pink-tinted light fur, but in XM-2 the model painted a magenta streak in the woman's hair highlight in the attack cell. The prompt's "no magenta, pink or purple" is not always followed.
+- **Head ratio** stays 0.21-0.25 on the wolfkin. On the woman, M gives 0.22 against 0.25-0.26 with P and 0.25-0.28 for her own sheets: M may pull her head toward the wolfkin's size (a 0.03 step, at the edge of Haiku's read noise).
+
+**Haiku blind** (Haiku through `cut.py`'s CLI call; `magblind.py`, `magpink.py`; keys and verdicts in `raw/magenta/blind-key.json`, `blind-verdicts.json`, `blind-tally.json`, `pink2-*`, `pink3-*`; images in `raw/magenta/blind*/`). The sharp and identity reads used the first key's faces and strips. The face interiors and strips barely change with the key; the pink read was redone on each key.
+- **Sharpness, face pairs in both orders:**
+  - Wolfkin magenta vs the earlier transparent control: sharper 6 of 12, cleaner lines 7 of 12.
+  - Wolfkin magenta vs wolf4: sharper 7 of 12, lines 9 of 12 ("darker, more defined outlines").
+  - The woman, magenta vs her transparent redraw: sharper 7 of 8, lines 8 of 8 ("crisp, high-contrast dark outlines" vs "softer and blurrier").
+  - As in the earlier rounds, Haiku at this zoom does not resolve the wolfkin's 1.6x step. It does resolve the woman's.
+- **Pink edge** (four 4x edge crops per sheet on grey: the idle's head top and left side, the hurt's right side, the attack's far tip). The positive controls (the same crops hard-keyed, with no un-mix or despill) were called pink on all 4 tiles in all three reads.
+  - **Round 1** (first key): pink on the attack tip (tile 4) in all 10 outputs, and on a body tile in 3. The final key fixes the body tiles, not the burst.
+  - **Round 3** (final key, `pink3-verdicts.json`):
+    - No pink anywhere: PH-1, WP-1, WP-2, XP-1 (tile 4's rim "reads as red/crimson").
+    - A faint salmon or pale pink-lavender rim on the burst tip only: WK-1, WM-1, WM-2, XM-1 (Haiku: "faint", or "could be a light hair highlight").
+    - Pink inside the figure: XM-2 (the hair streak above), XP-2 ("pink-red streaks in the blade area"), WK-2 ("natural shading").
+    - The never-magenta transparent sheets A1 and A2 were also called pink on tile 4 (a lavender blade glow), so part of this is the drawing's own colour.
+  - Tiles 1-3, the figure's black-outlined edges, are clean in every output after the final key. The burst is the one place a pink rim survives.
+- **Identity** (the output's strip against three references in shuffled order, twice each):
+  - The woman's outputs are her in 8 of 8 reads, M and P alike, with no wolfkin or placeholder trait named ("none" in all 8; one read low confidence).
+  - The wolfkin outputs are the wolfkin in 11 of 12. WP-2 was read once as the placeholder, with no trait listed.
+  - The E-0461 A1 control is the woman in 2 of 2.
+  - At strip zoom, neither the wolfkin template nor the placeholder visibly leaks its look.
+
+**Verdict.**
+- **Magenta opaque with the black outline line works for the figures.**
+  - The model inks every figure all round in near-black.
+  - The magenta key with un-mix and despill leaves no magenta, pink or purple on the figure edges, by code (fringe 0, pale 0 in all 11 sheets) and by Haiku (tiles 1-3 clean).
+  - The heads come out 1.4-1.7x sharper than today's transparent sprites. That is short of the earlier opaque high end and of wolf4.
+- **Not yet clean: the attack's burst.** The model draws the glow with a red or orange rim, or no rim, instead of a black outline. A faint salmon or pale-pink edge survives the key on it in 4 of 10 sheets. The model also sometimes paints magenta on the character (1 of 10: a hair highlight).
+- **Template M is no better than t-v76 on magenta** (5127 vs 5315). It is only usable for the wolfkin itself. P (a neutral placeholder drawn once and keyed) works for any merc, shows no leak and gives the same sharpness as t-v76. **The template is not the lever on magenta: the opaque mode is.** M's "best" look in the sharp follow-up was a transparent-mode effect.
+- **Ready to port? Partly, behind a designer ruling:**
+  - `images.ts` `editImage`: the sheet call needs `background: 'opaque'` (today hard-coded transparent).
+  - `prompts.ts` `sheetPrompt`: drop the five transparency phrases and end with the Background line above.
+  - `cut.py`: key with `key_magenta2.key` before reading alpha (about 3 s per sheet in numpy).
+  - **Conflicts with AGENTS.md:**
+    - The global rule (D-1103 points 281-283: every cut-out asks for transparent output, no magenta anywhere).
+    - The word-for-word INK line rule (point 924), whose "plain flat backdrop", "fully opaque" and "cut-out edge" words this prompt drops.
+    - Both need the designer's decision record before the live port.
+  - **Open first:**
+    - The burst's rim: an effect-specific outline instruction, or keying the attack cell's glow harder.
+    - The prompt now bans magenta, pink and purple on every merc. That is a palette rule for all characters. The despill would also grey a legit pink or purple edge.
+    - A zero-context prompt read (D-1214).
+    - A K control for a non-wolfkin merc, if the template choice matters.
+- Lesson for docs/findings.md: on magenta, gpt-image-2.5 at medium inks every figure in a near-black outline when the last line asks for it, and a magenta key with rim un-mix, glow un-mix and despill leaves no pink on the figures; the heads are 1.4-1.7x sharper than transparent output, the layout template (t-v76, the in-game exemplar M or a neutral placeholder P) changes nothing on magenta, and the attack's glow, which the model does not outline, is where a faint pink rim survives (E-0462 follow-up).
+
+**Cost:** 11 calls, **$0.4215** (`cost-magenta.jsonl`): PH $0.0246 (one input image), WK $0.0374, WM and WP $0.0410 (full-size template), XM and XP $0.0396 each. Haiku free.
+
+**Files:**
+- `art/magenta/manifest.json`: 19 records in art/manifest.json's format plus `key` and `edges`; the anchors wolf4, K-1, K-2, an opaque anchor, N-op and the woman's A1, A2, D1, then PH-1 and the ten outputs, Haiku verdicts in `note`.
+- `art/magenta/face-mag-*.png`, `strip-mag-*.png`, `edges-mag-*.png` and `edges-hard-*.png` (the positive controls).
+- The reusable placeholder: `art/magenta/placeholder/<frame>.png` (14 keyed frames), `t-P.png` (clear, 1280x1008) and `t-P-mag.png` (the magenta template as sent). The frames and t-P.png were recut with the final key; t-P-mag.png is the first key's, as sent: same px at alpha >= 128.
+- Scripts: `magprompt.py`, `magtpl.py`, `mag.mts`, `key_magenta2.py`, `magmeasure.py`, `magart.py`, `phcheck.py`, `magblind.py`, `magpink.py`, `magmanifest.py`.
+- Outputs: `raw/magenta/<V>-<n>/sheet.png` (+ `sheet-keyed.png`, `prompt.txt`); inputs in `raw/magenta/inputs/`, prompts in `raw/magenta/prompts/`.

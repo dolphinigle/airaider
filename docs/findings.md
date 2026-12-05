@@ -221,6 +221,7 @@ Rules:
 - **The T2 desktop resource rail can name all urgent goods in its existing width.** Paired single-good rations and a shortcut on each shortage fit the complete fixture at 1280 × 720. (E-0458)
 - **Quiet hold music can carry a working pulse, and exploration calls for a lead melody.** The designer rejected sparse solo notes at home, sad autumn scoring, and the Novus Initium exploration cue. (E-0459)
 - **A short fanfare can carry through a variable-length reward sequence.** The watched quest kept the same fanfare into rewards. When it finished, the current season’s base track started on the victory screen and continued into the hold. (E-0460, D-1103 point 1030)
+- **On magenta, gpt-image-2.5-sunburst medium inks figures in black when the last line asks, and a key with edge un-blending and despill leaves no pink on them; heads are 1.4-1.7x sharper than transparent output; the template (t-v76, own sprites, a neutral placeholder) changes nothing on magenta and none leaks its look; the unoutlined attack glow keeps a faint pink rim** (E-0462)
 
 ## Doesn't work
 
@@ -320,6 +321,7 @@ Rules:
 - **gpt-image's transparent output mode, not the prompt, template or splash, makes the live sprites soft (2-3x less head detail than the same call opaque); the magenta-era sheets were crisp because the API then returned them opaque despite background: transparent, and the in-game wolfkin two-hander bar is a quality-high one-off** (E-0462)
 - **A sharper layout template does not sharpen gpt-image's transparent output (clean line art +0%); only a template holding the character's own finished art helps (+27%, still under opaque), so the blur comes from the transparent mode, not the template** (E-0462)
 - **Removing every background/transparency word from the sheet prompt does not sharpen gpt-image's transparent output (-1%); the flag alone gives the same alpha and softness.** Without those words the opaque flag paints plain black, not a checkerboard (E-0462)
+- **Switching the image model at medium does not fix soft transparent sprites: 2.5-flare and 2.6-flare draw like 2.5-sunburst; 2.6-sunburst is ~1.5x sharper but returns a hazy background and broken layout lines at 1.7x the price (/bin/bash.063 vs /bin/bash.037 a sheet)** (E-0462)
 
 ## Open
 
@@ -376,3 +378,4 @@ Rules:
 - **Codex merc sheets preserve character identity, but first-pass grid cuts and paired animation need work.** All three trial sheets hit layout flags. Reading the drawn separator restored both wolfkin walk heads; similar idle and work poses remained. (E-0448)
 - **Relics give almost none of the Effectiveness the paper counts on.** The paper reads R17/R72's 5 / 20 / 45% at the relic's rarity star; the engine applies a Skill quality whose star rolls from 1★ whatever the rarity and hits the worked skill 1 time in 19, so a random relic adds about 0.2% work. The rework (E-0449) should hand out the paper's share (E-0449)
 - **Quest relics stay low-star at every level; the flatter relic-ticket curve fixes it.** A relic ticket's star comes from the difficulty's rarity odds alone (hard: 1★ to 2½★ 91%; quest loot has no increased rarity), so under D-1236 (the relic's star caps its mods) a held skill mod gave about 13 / 15 / 17 Effectiveness points at Lv 11 / 16 / 21. The designer's flatter curve (D-1103 point 992: 4★ Rare+, 5★ Legendary) gives 17 / 20 / 26, and with the relic's star setting its mods' rarity (point 994, D-1238) about 20 / 21 / 26; increased rarity by level was turned down, since it makes Legendary common (E-0449)
+- **The Codex subscription's image tool asks for gpt-image-2 at quality auto, but its images carry the 2.5/2.6 models' credential and come back transparent (API gpt-image-2 refuses transparency, 400); its transparent sheets draw heads about 2x sharper than API 2.5-sunburst medium transparent, at the opaque level; its real model and quality are hidden** (E-0462)

@@ -1,0 +1,356 @@
+[
+ {
+  "id": "ref-wolf4",
+  "label": "Old sheet: E-0213 run wolf4, the in-game source (R in the blind)",
+  "factors": null,
+  "sample": null,
+  "face": "face-ref-wolf4.png",
+  "strip": "strip-ref-wolf4.png",
+  "headSharp": 8576,
+  "hardEdge": 0.507,
+  "headRatio": 0.223,
+  "cost": 0,
+  "frames": {
+   "idle": {
+    "headSharp": 8632,
+    "hardEdge": 0.524,
+    "figSharp": 5829
+   },
+   "hurt": {
+    "headSharp": 8606,
+    "hardEdge": 0.497,
+    "figSharp": 6257
+   },
+   "attack": {
+    "headSharp": 8489,
+    "hardEdge": 0.5,
+    "figSharp": 4974
+   }
+  },
+  "note": "gpt-image-2.5-sunburst quality HIGH, returned opaque RGB on magenta (2026-11-14)"
+ },
+ {
+  "id": "P_live-T_tr-S_tr-B_tr-1",
+  "label": "Earlier: API gpt-image-2.5-sunburst medium, today's live prompt, t-v76, transparent splash, transparent output #1 (the live call)",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr"
+  },
+  "sample": 1,
+  "face": "face-P_live-T_tr-S_tr-B_tr-1.png",
+  "strip": "strip-P_live-T_tr-S_tr-B_tr-1.png",
+  "headSharp": 3928,
+  "hardEdge": 0.391,
+  "headRatio": 0.259,
+  "cost": 0.03723,
+  "frames": {
+   "idle": {
+    "headSharp": 3327,
+    "hardEdge": 0.379,
+    "figSharp": 2331
+   },
+   "hurt": {
+    "headSharp": 4144,
+    "hardEdge": 0.371,
+    "figSharp": 2570
+   },
+   "attack": {
+    "headSharp": 4311,
+    "hardEdge": 0.423,
+    "figSharp": 1607
+   }
+  },
+  "note": "Haiku blind mean place of 8 over six rankings: sharp 5.8, lines 5.7, closer to wolf4 5.8"
+ },
+ {
+  "id": "P_live-T_tr-S_tr-B_tr-2",
+  "label": "Earlier: API gpt-image-2.5-sunburst medium, today's live prompt, t-v76, transparent splash, transparent output #2 (the live call)",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr"
+  },
+  "sample": 2,
+  "face": "face-P_live-T_tr-S_tr-B_tr-2.png",
+  "strip": "strip-P_live-T_tr-S_tr-B_tr-2.png",
+  "headSharp": 2899,
+  "hardEdge": 0.339,
+  "headRatio": 0.22,
+  "cost": 0.03723,
+  "frames": {
+   "idle": {
+    "headSharp": 2755,
+    "hardEdge": 0.335,
+    "figSharp": 2026
+   },
+   "hurt": {
+    "headSharp": 2168,
+    "hardEdge": 0.273,
+    "figSharp": 2457
+   },
+   "attack": {
+    "headSharp": 3774,
+    "hardEdge": 0.41,
+    "figSharp": 2047
+   }
+  },
+  "note": "Haiku blind mean place of 8 over six rankings: sharp 6.3, lines 6.2, closer to wolf4 6.5"
+ },
+ {
+  "id": "P_live-T_tr-S_tr-B_tr-3",
+  "label": "Earlier: API gpt-image-2.5-sunburst medium, today's live prompt, t-v76, transparent splash, transparent output #3 (the live call)",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr"
+  },
+  "sample": 3,
+  "face": "face-P_live-T_tr-S_tr-B_tr-3.png",
+  "strip": "strip-P_live-T_tr-S_tr-B_tr-3.png",
+  "headSharp": 3202,
+  "hardEdge": 0.383,
+  "headRatio": 0.217,
+  "cost": 0.03723,
+  "frames": {
+   "idle": {
+    "headSharp": 3005,
+    "hardEdge": 0.365,
+    "figSharp": 1939
+   },
+   "hurt": {
+    "headSharp": 3010,
+    "hardEdge": 0.389,
+    "figSharp": 2388
+   },
+   "attack": {
+    "headSharp": 3593,
+    "hardEdge": 0.396,
+    "figSharp": 1576
+   }
+  }
+ },
+ {
+  "id": "P_old-T_tr-S_tr-B_op-1",
+  "label": "Earlier: API gpt-image-2.5-sunburst medium, old prompt, t-v76, transparent splash, OPAQUE output #1 (the opaque anchor)",
+  "factors": {
+   "P": "old",
+   "T": "tr",
+   "S": "tr",
+   "B": "op"
+  },
+  "sample": 1,
+  "face": "face-P_old-T_tr-S_tr-B_op-1.png",
+  "strip": "strip-P_old-T_tr-S_tr-B_op-1.png",
+  "headSharp": 7855,
+  "hardEdge": 0.478,
+  "headRatio": 0.154,
+  "cost": 0.03604,
+  "frames": {
+   "idle": {
+    "headSharp": 9648,
+    "hardEdge": 0.517,
+    "figSharp": 4825
+   },
+   "hurt": {
+    "headSharp": 5815,
+    "hardEdge": 0.42,
+    "figSharp": 5404
+   },
+   "attack": {
+    "headSharp": 8103,
+    "hardEdge": 0.496,
+    "figSharp": 4377
+   }
+  },
+  "note": "Haiku blind mean place of 8 over six rankings: sharp 4.5, lines 5.0, closer to wolf4 4.2"
+ },
+ {
+  "id": "P_old-T_tr-S_tr-B_op-2",
+  "label": "Earlier: API gpt-image-2.5-sunburst medium, old prompt, t-v76, transparent splash, OPAQUE output #2 (the opaque anchor)",
+  "factors": {
+   "P": "old",
+   "T": "tr",
+   "S": "tr",
+   "B": "op"
+  },
+  "sample": 2,
+  "face": "face-P_old-T_tr-S_tr-B_op-2.png",
+  "strip": "strip-P_old-T_tr-S_tr-B_op-2.png",
+  "headSharp": 8929,
+  "hardEdge": 0.501,
+  "headRatio": 0.229,
+  "cost": 0.03604,
+  "frames": {
+   "idle": {
+    "headSharp": 8545,
+    "hardEdge": 0.532,
+    "figSharp": 5741
+   },
+   "hurt": {
+    "headSharp": 11182,
+    "hardEdge": 0.472,
+    "figSharp": 6017
+   },
+   "attack": {
+    "headSharp": 7059,
+    "hardEdge": 0.5,
+    "figSharp": 4657
+   }
+  },
+  "note": "Haiku blind mean place of 8 over six rankings: sharp 5.5, lines 5.5, closer to wolf4 4.8"
+ },
+ {
+  "id": "model-sub-1",
+  "label": "Subscription: Codex built-in image tool (request model gpt-image-2, quality auto, size auto), today's live prompt, t-v76, transparent splash, transparent_background true #1",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr",
+   "gen": "codex-subscription"
+  },
+  "sample": 1,
+  "face": "face-model-sub-1.png",
+  "strip": "strip-model-sub-1.png",
+  "headSharp": 5564,
+  "hardEdge": 0.458,
+  "headRatio": 0.242,
+  "cost": 0,
+  "frames": {
+   "idle": {
+    "headSharp": 5811,
+    "hardEdge": 0.478,
+    "figSharp": 3616
+   },
+   "hurt": {
+    "headSharp": 5279,
+    "hardEdge": 0.455,
+    "figSharp": 4206
+   },
+   "attack": {
+    "headSharp": 5600,
+    "hardEdge": 0.442,
+    "figSharp": 2977
+   }
+  },
+  "headSharp1280": 6211,
+  "hardEdge1280": 0.465,
+  "note": "real alpha (RGBA 1414x1113, 21% of px fully clear); headSharp at its own size, headSharp1280 after Lanczos to 1280 wide; face and strip from the 1280-wide cut; no $ cost; Haiku blind mean place of 8 over six rankings: sharp 3.0, lines 3.2, closer to wolf4 4.2"
+ },
+ {
+  "id": "model-sub-2",
+  "label": "Subscription: Codex built-in image tool (request model gpt-image-2, quality auto, size auto), today's live prompt, t-v76, transparent splash, transparent_background true #2",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr",
+   "gen": "codex-subscription"
+  },
+  "sample": 2,
+  "face": "face-model-sub-2.png",
+  "strip": "strip-model-sub-2.png",
+  "headSharp": 6263,
+  "hardEdge": 0.465,
+  "headRatio": 0.208,
+  "cost": 0,
+  "frames": {
+   "idle": {
+    "headSharp": 8112,
+    "hardEdge": 0.513,
+    "figSharp": 4051
+   },
+   "hurt": {
+    "headSharp": 5401,
+    "hardEdge": 0.448,
+    "figSharp": 4314
+   },
+   "attack": {
+    "headSharp": 5276,
+    "hardEdge": 0.434,
+    "figSharp": 3441
+   }
+  },
+  "headSharp1280": 6841,
+  "hardEdge1280": 0.473,
+  "note": "real alpha (RGBA 1402x1122, 32% of px fully clear); headSharp at its own size, headSharp1280 after Lanczos to 1280 wide; face and strip from the 1280-wide cut; no $ cost; Haiku blind mean place of 8 over six rankings: sharp 1.5, lines 1.7, closer to wolf4 2.2"
+ },
+ {
+  "id": "model-sub-3",
+  "label": "Subscription: Codex built-in image tool (request model gpt-image-2, quality auto, size auto), today's live prompt, t-v76, transparent splash, transparent_background true #3",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr",
+   "gen": "codex-subscription"
+  },
+  "sample": 3,
+  "face": "face-model-sub-3.png",
+  "strip": "strip-model-sub-3.png",
+  "headSharp": 6049,
+  "hardEdge": 0.452,
+  "headRatio": 0.242,
+  "cost": 0,
+  "frames": {
+   "idle": {
+    "headSharp": 6441,
+    "hardEdge": 0.482,
+    "figSharp": 3958
+   },
+   "hurt": {
+    "headSharp": 6742,
+    "hardEdge": 0.461,
+    "figSharp": 4784
+   },
+   "attack": {
+    "headSharp": 4965,
+    "hardEdge": 0.413,
+    "figSharp": 3462
+   }
+  },
+  "headSharp1280": 6742,
+  "hardEdge1280": 0.471,
+  "note": "real alpha (RGBA 1414x1113, 24% of px fully clear); headSharp at its own size, headSharp1280 after Lanczos to 1280 wide; face and strip from the 1280-wide cut; no $ cost; Haiku blind mean place of 8 over six rankings: sharp 2.7, lines 2.5, closer to wolf4 3.0"
+ },
+ {
+  "id": "model-Gop-1",
+  "label": "API gpt-image-2 medium 1280x1008, today's live prompt, t-v76, transparent splash, OPAQUE output #1 (the API refused background transparent for gpt-image-2)",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "op",
+   "gen": "api-gpt-image-2"
+  },
+  "sample": 1,
+  "face": "face-model-Gop-1.png",
+  "strip": "strip-model-Gop-1.png",
+  "headSharp": 10751,
+  "hardEdge": 0.546,
+  "headRatio": 0.162,
+  "cost": 0.07088,
+  "frames": {
+   "idle": {
+    "headSharp": 11272,
+    "hardEdge": 0.58,
+    "figSharp": 7394
+   },
+   "hurt": {
+    "headSharp": 10579,
+    "hardEdge": 0.54,
+    "figSharp": 8480
+   },
+   "attack": {
+    "headSharp": 10402,
+    "hardEdge": 0.517,
+    "figSharp": 5760
+   }
+  },
+  "note": "returned RGB on a drawn near-white checkerboard (tones ~242 and ~254); keyed for measuring by modelkey.py (within 14 of the border median, connected to the border or a cyan line; hard key); Haiku blind mean place of 8 over six rankings: sharp 6.7, lines 6.3, closer to wolf4 5.3"
+ }
+]

@@ -1,0 +1,814 @@
+[
+ {
+  "id": "ref-wolf4",
+  "label": "Old sheet: E-0213 run wolf4, the in-game source (R in the blind)",
+  "factors": null,
+  "sample": null,
+  "face": "face-ref-wolf4.png",
+  "strip": "strip-ref-wolf4.png",
+  "headSharp": 8576,
+  "hardEdge": 0.507,
+  "headRatio": 0.223,
+  "cost": 0,
+  "frames": {
+   "idle": {
+    "headSharp": 8632,
+    "hardEdge": 0.524,
+    "figSharp": 5829
+   },
+   "hurt": {
+    "headSharp": 8606,
+    "hardEdge": 0.497,
+    "figSharp": 6257
+   },
+   "attack": {
+    "headSharp": 8489,
+    "hardEdge": 0.5,
+    "figSharp": 4974
+   }
+  },
+  "note": "gpt-image-2.5-sunburst quality HIGH, returned opaque RGB on magenta (2026-11-14)"
+ },
+ {
+  "id": "P_live-T_tr-S_tr-B_tr-1",
+  "label": "Control: API gpt-image-2.5-sunburst medium, today's live prompt, t-v76, transparent splash, transparent output #1 (the live call)",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr",
+   "model": "gpt-image-2.5-sunburst"
+  },
+  "sample": 1,
+  "face": "face-P_live-T_tr-S_tr-B_tr-1.png",
+  "strip": "strip-P_live-T_tr-S_tr-B_tr-1.png",
+  "headSharp": 3928,
+  "hardEdge": 0.391,
+  "headRatio": 0.259,
+  "cost": 0.03723,
+  "frames": {
+   "idle": {
+    "headSharp": 3327,
+    "hardEdge": 0.379,
+    "figSharp": 2331
+   },
+   "hurt": {
+    "headSharp": 4144,
+    "hardEdge": 0.371,
+    "figSharp": 2570
+   },
+   "attack": {
+    "headSharp": 4311,
+    "hardEdge": 0.423,
+    "figSharp": 1607
+   }
+  },
+  "note": "Haiku blind mean place of 8 over six rankings: sharp 6.0, lines 6.5, closer to wolf4 6.3"
+ },
+ {
+  "id": "P_live-T_tr-S_tr-B_tr-2",
+  "label": "Control: API gpt-image-2.5-sunburst medium, today's live prompt, t-v76, transparent splash, transparent output #2 (the live call)",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr",
+   "model": "gpt-image-2.5-sunburst"
+  },
+  "sample": 2,
+  "face": "face-P_live-T_tr-S_tr-B_tr-2.png",
+  "strip": "strip-P_live-T_tr-S_tr-B_tr-2.png",
+  "headSharp": 2899,
+  "hardEdge": 0.339,
+  "headRatio": 0.22,
+  "cost": 0.03723,
+  "frames": {
+   "idle": {
+    "headSharp": 2755,
+    "hardEdge": 0.335,
+    "figSharp": 2026
+   },
+   "hurt": {
+    "headSharp": 2168,
+    "hardEdge": 0.273,
+    "figSharp": 2457
+   },
+   "attack": {
+    "headSharp": 3774,
+    "hardEdge": 0.41,
+    "figSharp": 2047
+   }
+  }
+ },
+ {
+  "id": "P_live-T_tr-S_tr-B_tr-3",
+  "label": "Control: API gpt-image-2.5-sunburst medium, today's live prompt, t-v76, transparent splash, transparent output #3 (the live call)",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr",
+   "model": "gpt-image-2.5-sunburst"
+  },
+  "sample": 3,
+  "face": "face-P_live-T_tr-S_tr-B_tr-3.png",
+  "strip": "strip-P_live-T_tr-S_tr-B_tr-3.png",
+  "headSharp": 3202,
+  "hardEdge": 0.383,
+  "headRatio": 0.217,
+  "cost": 0.03723,
+  "frames": {
+   "idle": {
+    "headSharp": 3005,
+    "hardEdge": 0.365,
+    "figSharp": 1939
+   },
+   "hurt": {
+    "headSharp": 3010,
+    "hardEdge": 0.389,
+    "figSharp": 2388
+   },
+   "attack": {
+    "headSharp": 3593,
+    "hardEdge": 0.396,
+    "figSharp": 1576
+   }
+  }
+ },
+ {
+  "id": "P_old-T_tr-S_tr-B_op-1",
+  "label": "Earlier: API gpt-image-2.5-sunburst medium, old prompt, t-v76, transparent splash, OPAQUE output #1 (the opaque anchor)",
+  "factors": {
+   "P": "old",
+   "T": "tr",
+   "S": "tr",
+   "B": "op"
+  },
+  "sample": 1,
+  "face": "face-P_old-T_tr-S_tr-B_op-1.png",
+  "strip": "strip-P_old-T_tr-S_tr-B_op-1.png",
+  "headSharp": 7855,
+  "hardEdge": 0.478,
+  "headRatio": 0.154,
+  "cost": 0.03604,
+  "frames": {
+   "idle": {
+    "headSharp": 9648,
+    "hardEdge": 0.517,
+    "figSharp": 4825
+   },
+   "hurt": {
+    "headSharp": 5815,
+    "hardEdge": 0.42,
+    "figSharp": 5404
+   },
+   "attack": {
+    "headSharp": 8103,
+    "hardEdge": 0.496,
+    "figSharp": 4377
+   }
+  }
+ },
+ {
+  "id": "model-sub-1",
+  "label": "Subscription: Codex built-in image tool (request model gpt-image-2, quality auto, size auto), today's live prompt, t-v76, transparent splash, transparent_background true #1",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr",
+   "gen": "codex-subscription"
+  },
+  "sample": 1,
+  "face": "face-model-sub-1.png",
+  "strip": "strip-model-sub-1.png",
+  "headSharp": 5564,
+  "hardEdge": 0.458,
+  "headRatio": 0.242,
+  "cost": 0,
+  "frames": {
+   "idle": {
+    "headSharp": 5811,
+    "hardEdge": 0.478,
+    "figSharp": 3616
+   },
+   "hurt": {
+    "headSharp": 5279,
+    "hardEdge": 0.455,
+    "figSharp": 4206
+   },
+   "attack": {
+    "headSharp": 5600,
+    "hardEdge": 0.442,
+    "figSharp": 2977
+   }
+  },
+  "headSharp1280": 6211,
+  "hardEdge1280": 0.465,
+  "note": "headSharp at its own size (1402-1414 wide); headSharp1280 after Lanczos to 1280 wide; face and strip from the 1280-wide cut; no $ cost; Haiku blind mean place of 8 over six rankings: sharp 1.3, lines 1.5, closer to wolf4 1.5"
+ },
+ {
+  "id": "model-sub-2",
+  "label": "Subscription: Codex built-in image tool (request model gpt-image-2, quality auto, size auto), today's live prompt, t-v76, transparent splash, transparent_background true #2",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr",
+   "gen": "codex-subscription"
+  },
+  "sample": 2,
+  "face": "face-model-sub-2.png",
+  "strip": "strip-model-sub-2.png",
+  "headSharp": 6263,
+  "hardEdge": 0.465,
+  "headRatio": 0.208,
+  "cost": 0,
+  "frames": {
+   "idle": {
+    "headSharp": 8112,
+    "hardEdge": 0.513,
+    "figSharp": 4051
+   },
+   "hurt": {
+    "headSharp": 5401,
+    "hardEdge": 0.448,
+    "figSharp": 4314
+   },
+   "attack": {
+    "headSharp": 5276,
+    "hardEdge": 0.434,
+    "figSharp": 3441
+   }
+  },
+  "headSharp1280": 6841,
+  "hardEdge1280": 0.473,
+  "note": "headSharp at its own size (1402-1414 wide); headSharp1280 after Lanczos to 1280 wide; face and strip from the 1280-wide cut; no $ cost"
+ },
+ {
+  "id": "model-sub-3",
+  "label": "Subscription: Codex built-in image tool (request model gpt-image-2, quality auto, size auto), today's live prompt, t-v76, transparent splash, transparent_background true #3",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr",
+   "gen": "codex-subscription"
+  },
+  "sample": 3,
+  "face": "face-model-sub-3.png",
+  "strip": "strip-model-sub-3.png",
+  "headSharp": 6049,
+  "hardEdge": 0.452,
+  "headRatio": 0.242,
+  "cost": 0,
+  "frames": {
+   "idle": {
+    "headSharp": 6441,
+    "hardEdge": 0.482,
+    "figSharp": 3958
+   },
+   "hurt": {
+    "headSharp": 6742,
+    "hardEdge": 0.461,
+    "figSharp": 4784
+   },
+   "attack": {
+    "headSharp": 4965,
+    "hardEdge": 0.413,
+    "figSharp": 3462
+   }
+  },
+  "headSharp1280": 6742,
+  "hardEdge1280": 0.471,
+  "note": "headSharp at its own size (1402-1414 wide); headSharp1280 after Lanczos to 1280 wide; face and strip from the 1280-wide cut; no $ cost"
+ },
+ {
+  "id": "models2-F25-1",
+  "label": "API gpt-image-2.5-flare medium 1280x1008, today's live prompt, t-v76, transparent splash, transparent output #1 (the live call, model switched)",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr",
+   "model": "gpt-image-2.5-flare"
+  },
+  "sample": 1,
+  "face": "face-models2-F25-1.png",
+  "strip": "strip-models2-F25-1.png",
+  "headSharp": 3493,
+  "hardEdge": 0.367,
+  "headRatio": 0.18,
+  "cost": 0.03723,
+  "frames": {
+   "idle": {
+    "headSharp": 3562,
+    "hardEdge": 0.399,
+    "figSharp": 2094
+   },
+   "hurt": {
+    "headSharp": 1586,
+    "hardEdge": 0.218,
+    "figSharp": 2271
+   },
+   "attack": {
+    "headSharp": 5333,
+    "hardEdge": 0.483,
+    "figSharp": 2208
+   }
+  },
+  "model": "gpt-image-2.5-flare",
+  "seconds": 22,
+  "usage": {
+   "input_tokens": 4076,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2220
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "image_tokens": 376,
+    "text_tokens": 0
+   },
+   "total_tokens": 4452
+  },
+  "c2pa": {
+   "name": "API",
+   "version": "gpt-image"
+  },
+  "sheet": "sheet-models2-F25-1.png",
+  "alpha": {
+   "clear": true,
+   "backdropAlphaP10_50_90": [
+    0.0,
+    2.0,
+    24.0
+   ],
+   "veilRgb": [
+    98.0,
+    154.0,
+    151.0
+   ],
+   "figureAlphaPeak": 253.0,
+   "rawShares": {
+    "mode": "RGBA",
+    "size": [
+     1280,
+     1008
+    ],
+    "alpha0": 0.071,
+    "alpha1_249": 0.602,
+    "alpha250up": 0.327
+   }
+  },
+  "headSharpUnkeyed": 3365,
+  "haikuStyle": {
+   "new_style": "Digital cel-style sprite with dark outlines, saturated red and grey colours, and a pink-purple energy effect that closely matches R's palette and muscular proportions.",
+   "live_style": "Clean digital cel-style sprite with bold dark outlines and flat-to-soft shading, a slightly warmer, lighter palette, and a cream-gold slash effect, somewhat less detailed than R.",
+   "new_closer_to_R": true,
+   "obvious_difference": "X's effect and palette lean warm cream-gold, while Y's lean pink-purple like R, with Y's colours more saturated.",
+   "new_was": "Y"
+  },
+  "note": "real alpha, backdrop clear (median backdrop alpha 2); measured on the veil-keyed sheet (models2key.py), grid lines; Haiku blind mean place of 8 over six rankings: sharp 4.3, lines 4.3, closer to wolf4 4.3"
+ },
+ {
+  "id": "models2-F25-2",
+  "label": "API gpt-image-2.5-flare medium 1280x1008, today's live prompt, t-v76, transparent splash, transparent output #2 (the live call, model switched)",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr",
+   "model": "gpt-image-2.5-flare"
+  },
+  "sample": 2,
+  "face": "face-models2-F25-2.png",
+  "strip": "strip-models2-F25-2.png",
+  "headSharp": 3766,
+  "hardEdge": 0.394,
+  "headRatio": 0.175,
+  "cost": 0.03723,
+  "frames": {
+   "idle": {
+    "headSharp": 3651,
+    "hardEdge": 0.4,
+    "figSharp": 1994
+   },
+   "hurt": {
+    "headSharp": 3218,
+    "hardEdge": 0.356,
+    "figSharp": 2064
+   },
+   "attack": {
+    "headSharp": 4429,
+    "hardEdge": 0.425,
+    "figSharp": 1728
+   }
+  },
+  "model": "gpt-image-2.5-flare",
+  "seconds": 24.2,
+  "usage": {
+   "input_tokens": 4076,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2220
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "image_tokens": 376,
+    "text_tokens": 0
+   },
+   "total_tokens": 4452
+  },
+  "c2pa": {
+   "name": "API",
+   "version": "gpt-image"
+  },
+  "sheet": "sheet-models2-F25-2.png",
+  "alpha": {
+   "clear": true,
+   "backdropAlphaP10_50_90": [
+    0.0,
+    1.0,
+    14.0
+   ],
+   "veilRgb": [
+    74.0,
+    167.0,
+    166.0
+   ],
+   "figureAlphaPeak": 253.0,
+   "rawShares": {
+    "mode": "RGBA",
+    "size": [
+     1280,
+     1008
+    ],
+    "alpha0": 0.185,
+    "alpha1_249": 0.477,
+    "alpha250up": 0.338
+   }
+  },
+  "headSharpUnkeyed": 3735,
+  "haikuStyle": {
+   "new_style": "Cleaner, flatter cel shading with crisper outlines, simpler fur rendering, and a brighter palette than R.",
+   "live_style": "Painterly cel shading with soft gradients and textured fur, a muted palette, and moderate detail close to R.",
+   "new_closer_to_R": false,
+   "obvious_difference": "X has softer, more textured painterly shading, while Y has flatter cel shading with cleaner outlines and less fur detail.",
+   "new_was": "Y"
+  },
+  "note": "real alpha, backdrop clear (median backdrop alpha 1); measured on the veil-keyed sheet (models2key.py), grid lines; Haiku blind mean place of 8 over six rankings: sharp 4.2, lines 4.8, closer to wolf4 5.0"
+ },
+ {
+  "id": "models2-S26-1",
+  "label": "API gpt-image-2.6-sunburst medium 1280x1008, today's live prompt, t-v76, transparent splash, transparent output #1 (the live call, model switched)",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr",
+   "model": "gpt-image-2.6-sunburst"
+  },
+  "sample": 1,
+  "face": "face-models2-S26-1.png",
+  "strip": "strip-models2-S26-1.png",
+  "headSharp": 5344,
+  "hardEdge": 0.487,
+  "headRatio": 0.195,
+  "cost": 0.06318,
+  "frames": {
+   "idle": {
+    "headSharp": 5332,
+    "hardEdge": 0.516,
+    "figSharp": 2695
+   },
+   "hurt": {
+    "headSharp": 4956,
+    "hardEdge": 0.429,
+    "figSharp": 3384
+   },
+   "attack": {
+    "headSharp": 5744,
+    "hardEdge": 0.515,
+    "figSharp": 2821
+   }
+  },
+  "model": "gpt-image-2.6-sunburst",
+  "seconds": 34.4,
+  "usage": {
+   "input_tokens": 4076,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2220
+   },
+   "output_tokens": 1241,
+   "output_tokens_details": {
+    "image_tokens": 1241,
+    "text_tokens": 0
+   },
+   "total_tokens": 5317
+  },
+  "c2pa": {
+   "name": "API",
+   "version": "gpt-image"
+  },
+  "sheet": "sheet-models2-S26-1.png",
+  "alpha": {
+   "clear": false,
+   "backdropAlphaP10_50_90": [
+    56.0,
+    104.0,
+    203.0
+   ],
+   "veilRgb": [
+    210.0,
+    231.0,
+    231.0
+   ],
+   "figureAlphaPeak": 251.0,
+   "rawShares": {
+    "mode": "RGBA",
+    "size": [
+     1280,
+     1008
+    ],
+    "alpha0": 0.0,
+    "alpha1_249": 0.931,
+    "alpha250up": 0.069
+   }
+  },
+  "headSharpUnkeyed": 8587,
+  "haikuStyle": {
+   "new_style": "Soft-shaded cel rendering with lighter outlines, brighter saturated red and white palette, and rounder, chunkier proportions with a larger head.",
+   "live_style": "Cel-shaded with heavy dark outlines, muted grey-brown palette, grimy damage textures, and a heroic muscular build that is similar to R's proportions.",
+   "new_closer_to_R": true,
+   "obvious_difference": "X has heavy dark outlines and grimy, damaged textures, while Y is cleaner with lighter outlines, brighter colours and rounder proportions.",
+   "new_was": "Y"
+  },
+  "note": "real alpha but a semi-opaque pale backdrop veil: median backdrop alpha 104 (p10-p90 56-203), colour [210.0, 231.0, 231.0]; figure alpha peaks at 251, not 253; measured on the veil-keyed sheet (models2key.py), grid thirds (lines left the attack cell 2 figures wide); Haiku blind mean place of 8 over six rankings: sharp 4.5, lines 3.7, closer to wolf4 3.8"
+ },
+ {
+  "id": "models2-S26-2",
+  "label": "API gpt-image-2.6-sunburst medium 1280x1008, today's live prompt, t-v76, transparent splash, transparent output #2 (the live call, model switched)",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr",
+   "model": "gpt-image-2.6-sunburst"
+  },
+  "sample": 2,
+  "face": "face-models2-S26-2.png",
+  "strip": "strip-models2-S26-2.png",
+  "headSharp": 4529,
+  "hardEdge": 0.425,
+  "headRatio": 0.205,
+  "cost": 0.06318,
+  "frames": {
+   "idle": {
+    "headSharp": 5029,
+    "hardEdge": 0.462,
+    "figSharp": 2479
+   },
+   "hurt": {
+    "headSharp": 4243,
+    "hardEdge": 0.418,
+    "figSharp": 2285
+   },
+   "attack": {
+    "headSharp": 4315,
+    "hardEdge": 0.394,
+    "figSharp": 2128
+   }
+  },
+  "model": "gpt-image-2.6-sunburst",
+  "seconds": 35.1,
+  "usage": {
+   "input_tokens": 4076,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2220
+   },
+   "output_tokens": 1241,
+   "output_tokens_details": {
+    "image_tokens": 1241,
+    "text_tokens": 0
+   },
+   "total_tokens": 5317
+  },
+  "c2pa": {
+   "name": "API",
+   "version": "gpt-image"
+  },
+  "sheet": "sheet-models2-S26-2.png",
+  "alpha": {
+   "clear": false,
+   "backdropAlphaP10_50_90": [
+    10.0,
+    24.0,
+    120.0
+   ],
+   "veilRgb": [
+    170.0,
+    199.0,
+    198.0
+   ],
+   "figureAlphaPeak": 251.0,
+   "rawShares": {
+    "mode": "RGBA",
+    "size": [
+     1280,
+     1008
+    ],
+    "alpha0": 0.0,
+    "alpha1_249": 0.777,
+    "alpha250up": 0.223
+   }
+  },
+  "headSharpUnkeyed": 6265,
+  "haikuStyle": {
+   "new_style": "Crisper cel-shaded render with sharper outlines and higher contrast, closer to R's detail level.",
+   "live_style": "Soft painterly-cel hybrid with fluffier fur, warmer muted tones, and less defined outlines than R.",
+   "new_closer_to_R": true,
+   "obvious_difference": "X has a white-yellow crescent slash effect and softer shading, while Y has a pink-purple glow and crisper outlines.",
+   "new_was": "Y"
+  },
+  "note": "real alpha but a semi-opaque pale backdrop veil: median backdrop alpha 24 (p10-p90 10-120), colour [170.0, 199.0, 198.0]; figure alpha peaks at 251, not 253; measured on the veil-keyed sheet (models2key.py), grid thirds; Haiku blind mean place of 8 over six rankings: sharp 4.8, lines 4.8, closer to wolf4 4.7"
+ },
+ {
+  "id": "models2-F26-1",
+  "label": "API gpt-image-2.6-flare medium 1280x1008, today's live prompt, t-v76, transparent splash, transparent output #1 (the live call, model switched)",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr",
+   "model": "gpt-image-2.6-flare"
+  },
+  "sample": 1,
+  "face": "face-models2-F26-1.png",
+  "strip": "strip-models2-F26-1.png",
+  "headSharp": 3490,
+  "hardEdge": 0.412,
+  "headRatio": 0.186,
+  "cost": 0.06318,
+  "frames": {
+   "idle": {
+    "headSharp": 3776,
+    "hardEdge": 0.444,
+    "figSharp": 2166
+   },
+   "hurt": {
+    "headSharp": 3208,
+    "hardEdge": 0.389,
+    "figSharp": 2161
+   },
+   "attack": {
+    "headSharp": 3485,
+    "hardEdge": 0.404,
+    "figSharp": 1924
+   }
+  },
+  "model": "gpt-image-2.6-flare",
+  "seconds": 15,
+  "usage": {
+   "input_tokens": 4076,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2220
+   },
+   "output_tokens": 1241,
+   "output_tokens_details": {
+    "image_tokens": 1241,
+    "text_tokens": 0
+   },
+   "total_tokens": 5317
+  },
+  "c2pa": {
+   "name": "API",
+   "version": "gpt-image-2.6-flare"
+  },
+  "sheet": "sheet-models2-F26-1.png",
+  "alpha": {
+   "clear": true,
+   "backdropAlphaP10_50_90": [
+    0.0,
+    1.0,
+    54.0
+   ],
+   "veilRgb": [
+    85.0,
+    134.0,
+    133.0
+   ],
+   "figureAlphaPeak": 253.0,
+   "rawShares": {
+    "mode": "RGBA",
+    "size": [
+     1280,
+     1008
+    ],
+    "alpha0": 0.232,
+    "alpha1_249": 0.41,
+    "alpha250up": 0.358
+   }
+  },
+  "headSharpUnkeyed": 3640,
+  "haikuStyle": {
+   "new_style": "Cel-shaded sprite with thinner outlines and softer, slightly painterly shading, closer to R's detail level, with a pink-magenta glow like R's.",
+   "live_style": "Flat cel-shaded sprite with heavy black outlines, saturated red cape and grey fur, and a yellow-white crescent slash, with less detail than R.",
+   "new_closer_to_R": true,
+   "obvious_difference": "X's attack effect is a yellow-white crescent slash, while Y's is a pink-magenta glow like R's.",
+   "new_was": "Y"
+  },
+  "note": "real alpha, backdrop clear (median backdrop alpha 1); measured on the veil-keyed sheet (models2key.py), grid lines; Haiku blind mean place of 8 over six rankings: sharp 6.0, lines 6.0, closer to wolf4 6.0"
+ },
+ {
+  "id": "models2-F26-2",
+  "label": "API gpt-image-2.6-flare medium 1280x1008, today's live prompt, t-v76, transparent splash, transparent output #2 (the live call, model switched)",
+  "factors": {
+   "P": "live",
+   "T": "tr",
+   "S": "tr",
+   "B": "tr",
+   "model": "gpt-image-2.6-flare"
+  },
+  "sample": 2,
+  "face": "face-models2-F26-2.png",
+  "strip": "strip-models2-F26-2.png",
+  "headSharp": 3776,
+  "hardEdge": 0.398,
+  "headRatio": 0.221,
+  "cost": 0.06318,
+  "frames": {
+   "idle": {
+    "headSharp": 4214,
+    "hardEdge": 0.402,
+    "figSharp": 2810
+   },
+   "hurt": {
+    "headSharp": 4278,
+    "hardEdge": 0.406,
+    "figSharp": 3352
+   },
+   "attack": {
+    "headSharp": 2836,
+    "hardEdge": 0.387,
+    "figSharp": 2681
+   }
+  },
+  "model": "gpt-image-2.6-flare",
+  "seconds": 16.8,
+  "usage": {
+   "input_tokens": 4076,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2220
+   },
+   "output_tokens": 1241,
+   "output_tokens_details": {
+    "image_tokens": 1241,
+    "text_tokens": 0
+   },
+   "total_tokens": 5317
+  },
+  "c2pa": {
+   "name": "API",
+   "version": "gpt-image-2.6-flare"
+  },
+  "sheet": "sheet-models2-F26-2.png",
+  "alpha": {
+   "clear": false,
+   "backdropAlphaP10_50_90": [
+    158.0,
+    183.0,
+    218.0
+   ],
+   "veilRgb": [
+    220.0,
+    234.0,
+    234.0
+   ],
+   "figureAlphaPeak": 248.0,
+   "rawShares": {
+    "mode": "RGBA",
+    "size": [
+     1280,
+     1008
+    ],
+    "alpha0": 0.0,
+    "alpha1_249": 1.0,
+    "alpha250up": 0.0
+   }
+  },
+  "headSharpUnkeyed": 5447,
+  "haikuStyle": {
+   "new_style": "Flat cel-shaded sprite with thin clean outlines, simplified fur, and muted palette, a bit less detailed than R.",
+   "live_style": "Painterly, semi-detailed rendering with soft shading, volumetric fur, and bolder dark outlines, closer to R's finish.",
+   "new_closer_to_R": false,
+   "obvious_difference": "Y has bolder outlines and more painterly fur shading, while X is flatter with thinner lines and less detail.",
+   "new_was": "X"
+  },
+  "note": "real alpha but a semi-opaque pale backdrop veil: median backdrop alpha 183 (p10-p90 158-218), colour [220.0, 234.0, 234.0]; figure alpha peaks at 248, not 253; measured on the veil-keyed sheet (models2key.py), grid lines; Haiku blind mean place of 8 over six rankings: sharp 4.8, lines 4.3, closer to wolf4 4.3"
+ }
+]
