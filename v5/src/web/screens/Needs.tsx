@@ -64,7 +64,7 @@ function Thumb({ name, tier, locked }: { name: string; tier: number; locked: boo
 }
 
 /** A score dial in the kit Ring's look: the ring fills with the share of the need's items served, the score at its centre. */
-function ScoreDial({ frac, score, tone }: { frac: number; score: string; tone: string }) {
+function ScoreDial({ frac, tone }: { frac: number; tone: string }) {
   const r = 16, c = 2 * Math.PI * r, v = Math.max(0, Math.min(1, frac));
   return (
     <span className={`k-ring md t-${tone}`} aria-hidden="true">
@@ -74,7 +74,6 @@ function ScoreDial({ frac, score, tone }: { frac: number; score: string; tone: s
           {v > 0 && <circle className="k-rfill" cx="20" cy="20" r={r} strokeDasharray={`${c * v} ${c}`} transform="rotate(-90 20 20)" />}
           <circle className="k-redge" cx="20" cy="20" r={r + 2.5} />
         </svg>
-        <span className="k-pct">{score}</span>
       </span>
     </span>
   );
@@ -82,7 +81,7 @@ function ScoreDial({ frac, score, tone }: { frac: number; score: string; tone: s
 
 function NeedDial({ s, need, selected, onOpen }: { s: GameState; need: string; selected: boolean; onOpen: () => void }) {
   const bname = NEED_BUILDING[need as keyof typeof NEED_BUILDING], b = s.base.buildings[bname], icon = NEED_GLYPH[need] ?? '•';
-  const k = buildingKey(s, bname), sc = needScore(s, need), moved = Math.abs(sc.projected - sc.now) >= 0.05;
+  const k = buildingKey(s, bname), sc = needScore(s, need);
   const free = needFree(s, need), served = b ? servedItems(s, need, free) : [], all = needItems(need), drain = drainMult(s, need);
   const short = !!b && k.serves === false;
   const streak = need === 'Food' || need === 'Drink' ? Math.max(0, ...s.roster.mercs.flatMap(m => hungerStatus(m).filter(h => h.need === need).map(h => h.streak))) : 0;
@@ -101,13 +100,13 @@ function NeedDial({ s, need, selected, onOpen }: { s: GameState; need: string; s
   return (
     <button type="button" className={`ndial${short ? ' short' : ''}${selected ? ' sel' : ''}`} data-testid={`need-${need}`} {...tip(lines)} onClick={onOpen}>
       <span className="nd-ring">
-        <ScoreDial frac={all.length ? served.length / all.length : 0} score={num(sc.projected)} tone={short ? 'bad' : isDread(need) ? 'terror' : 'morale'} />
+        <ScoreDial frac={all.length ? served.length / all.length : 0} tone={short ? 'bad' : isDread(need) ? 'terror' : 'morale'} />
         <span className="nd-icon" aria-hidden="true">{icon}</span>
         {short && <span className="nd-badge"><Badge kind="short" tip={[`${needName(need)} not served`]} /></span>}
         {!short && free && <span className="nd-badge"><Badge kind="new" tip={[`${needName(need)} met free this week`]} /></span>}
         {!short && drain > 1 && !free && <span className="nd-badge"><Badge kind="warn" tip={[`draws ×${num(drain)} this week`]} /></span>}
       </span>
-      {moved && <span className="nd-delta"><Delta from={sc.now} to={sc.projected} /></span>}
+      {/* D-1103 point 1062: no score number or its change on the dial ("confusing and useless"); the tip keeps it */}
       <Thumb name={bname} tier={b?.tier ?? 1} locked={!b} />
       {streak > 0 && <Pips n={streak} max={P.food.leaveAt} tone="bad" tip={[`${need} short ${streak} weeks in a row`, `at ${P.food.leaveAt} a merc leaves`]} />}
     </button>

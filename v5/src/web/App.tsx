@@ -240,6 +240,7 @@ export function App() {
     <div className="app">
       <TopBar week={trayOn && endC ? <EndGroup s={game} end={endC} send={send} wait={aiWait} /> : undefined} s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} lower={cs.filter(c => c.cmd.t === 'difficulty')} send={send} onPrestige={!showRun && prestige ? () => send(prestige) : undefined}
         onManpower={!showRun && (prestige || game.screen.name === 'prestige') ? () => { askLadder(); if (prestige) send(prestige); } : undefined}
+        onPens={!showRun && game.phase === 'plan' && game.screen.name !== 'pens' ? () => act({ t: 'open', screen: 'pens' }) : undefined}
         onMorale={!showRun && toNeeds ? () => { for (const c of needsPath(gameRef.current ?? game) ?? []) act(c.cmd); } : undefined} />
       <main className={`stagewrap${showRun ? '' : ' withres'}${trayOn ? ' withtray' : ''}${!showRun && (game.screen.name === 'base' || game.screen.name === 'jobs') ? ' wide' : ''}`}>
         {/* D-0451, D-0452 (E-0123): the resource rail; hidden while the run plays, so the battle takes the full width */}
