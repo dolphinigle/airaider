@@ -18,7 +18,7 @@ describe('D-1099 round 2', () => {
     }
   });
   it('point 17: a lean triples its row; the War Room\'s tier-4 Super lean makes it 5x', () => {
-    expect(P.loot.leanMult).toBe(4); expect(P.loot.superLeanMult).toBe(5); // D-1103 point 1070
+    expect(P.loot.leanMult).toBe(4); expect(P.loot.superLeanMult).toBe(8); // D-1103 points 1070, 1078
     const node = treeOf('War Room').find(n => n.id === SUPER_LEAN_NODE)!;
     expect(node.tier).toBe(4);
     const s = newGame({ seed: 4 });
@@ -26,7 +26,7 @@ describe('D-1099 round 2', () => {
     const b = s.base.buildings['War Room']!;
     b.tier = 4; for (const n of treeOf('War Room')) if (n.kind === 'tier' || n.id === SUPER_LEAN_NODE) b.nodes[n.id] = 1;
     expect(activeNodes(s, b)[SUPER_LEAN_NODE]).toBeGreaterThan(0);
-    expect(leanMult(s)).toBe(5);
+    expect(leanMult(s)).toBe(8);
   });
   it('point 20: a lootbox\'s contents can be gold (still never a box)', () => {
     const s = newGame({ seed: 12 });

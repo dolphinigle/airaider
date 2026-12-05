@@ -222,7 +222,7 @@ export function checkRules(D, C, ops) {
   // R64 (D-1129): the drops a loss keeps: none (every drop in the chest after the last fight), so the drops' keep is the odds
   for (const r of D.rows) { const q = r.wq; if (Math.abs(q.dropF - q.odds) > 1e-9 && q.loot.goods + q.loot.kind > 1e-12) bad('R64', `Lv ${r.L}: the drops' keep ${r2(q.dropF)} is not the odds ${q.odds}`, 'quest()'); }
   // R65: the leans
-  if (C.P.loot.leanMult !== 4 || C.P.loot.superLeanMult !== 5) bad('R65', 'a lean is not 4 (5)', 'P.loot.leanMult'); // D-1103 point 1070: 4, was 3
+  if (C.P.loot.leanMult !== 4 || C.P.loot.superLeanMult !== 8) bad('R65', 'a lean is not 4 (8)', 'P.loot.leanMult'); // D-1103 points 1070, 1078: 4 and 8, were 3 and 5
   // R66: item levels (D-1097): Raise from Lv 11, Annul and Add a skill at Lv 16, Skill XP from Lv 1; the 1★ Random and Specific Skill XP at half
   { const il = C.P.loot.itemLevel, min = k => Math.min(...Object.entries(il).filter(([f]) => f.startsWith(k)).flatMap(([, r]) => Object.values(r)));
     if (min('raise') !== 11 || min('annul') !== 16 || min('addSkill') !== 16 || min('skillXp') !== 1 || C.P.loot.skillXpOneStar !== 0.5) bad('R66', `item levels: Raise ${min('raise')}, Annul ${min('annul')}, Add ${min('addSkill')}, Skill XP ${min('skillXp')}; 1★ x${C.P.loot.skillXpOneStar}`, 'P.loot.itemLevel'); }

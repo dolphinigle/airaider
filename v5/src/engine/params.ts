@@ -1120,7 +1120,7 @@ innRows: [
     // D-1099 point 6 (the designer: "war room should instead add weight to the chosen row"): the weight a War Room lean adds to its row.
     // D-1099 point 17 (the designer): a War Room lean multiplies its row's weight; the tier-4 Super lean upgrade makes it 5x (the Broker's Hall's lean
     // the same leanMult). D-1103 point 1070 (the designer: "make quest reward leans stronger. right now its 2x right? make it 4x."): 4, was 3
-    leanMult: 4, superLeanMult: 5,
+    leanMult: 4, superLeanMult: 8, // D-1103 point 1078 (the designer: "super lean should be 8x then 16x"): 8, was 5
     // D-1099 point 16 (the designer: easy 70%, medium 60%, hard 50%, nightmare 40% coin): a quest card's gold part, the share of its budget paid
     // in gold before its loot pull (the rest), by the card's tier, so the gold part and the pull's gold land on the share. Written by tools/balance-apply.mjs
     questGold: { easy: 0.7, medium: 0.6, hard: 0.5, nightmare: 0.4 } as Record<string, number>, // D-1100 (D-1099 point 16), the designer's: a reward pays this share of its budget in gold and gives the rest to the loot engine (easy 70%, medium 60%, hard 50%, nightmare 40%; a request easy's); the pull's own gold comes on top

@@ -47,7 +47,7 @@ export function weeklyDiffs(s: GameState): Difficulty[] {
 }
 /** D-0804: a nightmare quest is dealt while the Nightmare quests upgrade is bought and running. */
 export const nightmareOpen = (s: GameState): boolean => warRoomRuns(s, NIGHTMARE_NODE);
-/** D-1099 point 17: the War Room's tier-4 Super lean upgrade: a ticked kind's row weighs P.loot.superLeanMult (5x) instead of P.loot.leanMult (4x, D-1103 point 1070). */
+/** D-1099 point 17: the War Room's tier-4 Super lean upgrade: a ticked kind's row weighs P.loot.superLeanMult (8x, D-1103 point 1078) instead of P.loot.leanMult (4x, D-1103 point 1070). */
 export const SUPER_LEAN_NODE = 'special:Super lean';
 export const leanMult = (s: GameState): number => (warRoomRuns(s, SUPER_LEAN_NODE) ? P.loot.superLeanMult : P.loot.leanMult);
 /** The hard quest's shape (three fights, the Immune roll, the Long quest matchup): the hard and the nightmare (D-0804). */

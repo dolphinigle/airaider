@@ -2475,7 +2475,7 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
   if (b === 'War Room' && kind === 'tier' && (bs.nodes[MEDIUM_NODE] ?? 0) > 0 && !bs.nodes[HARD_NODE] && stepTo <= wrTier(HARD_NODE)) return HABITS.hardWant - 10;
   if (n.id === HARD_NODE) return HABITS.hardWant; // D-0804: the War Room's board upgrades, above its avenue weight (a board card, not a spec)
   if (n.id === NIGHTMARE_NODE) return HABITS.nightmareWant;
-  // D-1099 point 17: the Super lean once a reward kind is ticked (its lean then weighs 5x, not 4x: D-1103 point 1070), under the board's own upgrades
+  // D-1099 point 17: the Super lean once a reward kind is ticked (its lean then weighs 8x, not 4x: D-1103 points 1070, 1078), under the board's own upgrades
   if (n.id === SUPER_LEAN_NODE) return s.quest.target.kinds.length ? HABITS.nightmareWant - 20 : 0;
   // D-0804, D-1006: the War Room's steps to the Nightmare quests upgrade's tier: wanted a little below it once Hard quests stands
   if (b === 'War Room' && kind === 'tier' && stepTo <= wrTier(NIGHTMARE_NODE) && (bs.nodes[HARD_NODE] ?? 0) > 0 && !bs.nodes[NIGHTMARE_NODE]) return HABITS.nightmareWant - 10;
