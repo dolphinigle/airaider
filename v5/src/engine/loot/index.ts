@@ -163,8 +163,10 @@ export function loot(s: GameState, budget: number, opts: LootOpts): LootPull {
       cands = [];
     }
     if (!cands.length) break; // below Common: Gold (nothing fits but a box, or nothing at all): the rest is gold
-    // D-1099 point 22: a leaned row weighs leanMult (super lean 5) plain rows of weight 1, its own (fitted) weight aside
-    const c = weighted(r, cands, x => (opts.lean?.includes(x.row.row) ? opts.leanMult ?? L.leanMult : x.row.weight)), o = pick(r, c.opts);
+    // D-1099 point 22: a leaned row weighs leanMult (super lean 5) plain rows of weight 1, its own (fitted) weight aside; D-1103 point 1073:
+    // a row fitted heavier than one plain row (the relic row, 4.13) weighs leanMult x its own weight, so a lean never lowers a row
+    const lm = opts.leanMult ?? L.leanMult;
+    const c = weighted(r, cands, x => (opts.lean?.includes(x.row.row) ? lm * Math.max(1, x.row.weight) : x.row.weight)), o = pick(r, c.opts);
     const got = make(s, c.row, o, tier, left, opts);
     if (got.drop) { drops.push(got.drop); nonGold++; }
     left -= got.took;

@@ -127,6 +127,9 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // take, not the paper's). Was six with the Common Room's no-good room at Lv 6 (gone with the goods rework, D-1136)
   WALK_ORDER: ['Food', 'Drink', 'Medicine', 'Hygiene', 'Clothing'],
   UNMET_ITEMS: { Food: 1, Drink: 1, Hygiene: 0.5, Clothing: 0.5 }, // an unmet basic need costs this many tier-1 items' Morale (D-0546 kept its 2 : 1)
+  // D-1103 point 1073 (the designer: "im not getting enough relics in my game. pls incrase its chance in the loot table." / "ok up to u"):
+  // the relic tickets loot deals a tier, per merc on the manpower row (R63's target; Claude's pick 1.5, was 1: a spare to choose from)
+  RELICS_PER_MERC: 1.5,
   ROOM_RELIC_SHARE: 0.05,                                    // an expected room relic gives this share of the Morale its level needs, at the tier the slots open (as the split's 5% at Lv 11)
 
   // ---- goods (designer: "(inputs + work) x (1 + bonus)"; every recipe equally effective; R79, R80)

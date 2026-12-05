@@ -1378,7 +1378,7 @@ function deriveOnce(C) {
   //   off the row, as the captive route's Trafficker), its ticket's star by the Inn's rule (R70: IR = k x the row's base WP x its whole
   //   Effectiveness, toggles on) on the loot table's relic row; a ticket fills a unit's refill only at the anchor's star or above (the
   //   anchor's own count reads its star), so its tickets a tier = its weeks there x the odds of that star or above
-  lo.relicsAt = [1, 2, 3, 4].map(t => { const Lp = T.TIER_PEAK[t - 1], a = T.RELIC_ANCHORS[Lp]; return a ? row(Lp).m : 0; });
+  lo.relicsAt = [1, 2, 3, 4].map(t => { const Lp = T.TIER_PEAK[t - 1], a = T.RELIC_ANCHORS[Lp]; return a ? T.RELICS_PER_MERC * row(Lp).m : 0; }); // point 1073
   { const relRow = C.loot.rows.find(r => r.row === 'relic'), cells = relRow ? Object.keys(relRow.cells).map(Number).sort((a, b) => a - b) : [];
     const starAt = t => { if (!cells.length) return 1; const c = t < cells[0] ? cells[0] : t > cells.at(-1) ? cells.at(-1) : cells.filter(x => x <= t).at(-1); const o = relRow.cells[c]?.[0]; return o && o.star != null ? o.star : 1; };
     const mE = L => 1 + EFF(L) + (T.TOGGLE_SHOWN - 1) * lerp(T.TOGGLES, L), k = r3(T.INN_IR_TOP / (BASE(T.MAX_LEVEL) * mE(T.MAX_LEVEL)));
