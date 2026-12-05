@@ -6,7 +6,7 @@ import { BATTLE_ITEM, type SkillName } from '../data';
 import { answers } from './items';
 import { attackSkill, avatarTitle, isAvatar } from '../roster';
 import { injuryWords } from './foresee';
-import { checkChance, checker } from './run';
+import { checkChance, checkItem, checker } from './run';
 
 /** The nodes that may speak: the line before its treasure node (D-1103 point 153: the treasure has no roll and no bubble). */
 export const speakingLength = (q: { nodes: readonly { kind: string }[] }): number => q.nodes.filter(n => n.kind !== 'treasure').length;
@@ -29,7 +29,7 @@ export const oddsWord = (p: number): OddsWord => { const i = P.ai.oddsBands.find
 /** The check's band for the merc who will face it: the squad's best at the skill (run's checker) at the engine's own odds, its packed item counted. */
 export function checkOdds(s: GameState, run: Pick<Run, 'squad' | 'quest' | 'items'>, skill: SkillName): OddsWord {
   const m = checker(run.squad.map(id => findMerc(s, id)).filter((x): x is Merc => !!x), skill);
-  return oddsWord(m ? checkChance(m, skill, run.quest.level, run.items?.[m.id]) : 0);
+  return oddsWord(m ? checkChance(m, skill, run.quest.level, checkItem(run.items, m.id)) : 0);
 }
 /** A check's stock before line when the AI is off, by its band (D-1156): the merc names what they set to (point 312: the check gets a
  *  bit of story), as sure or as worried as the odds. */

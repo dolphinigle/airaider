@@ -1118,7 +1118,7 @@ innRows: [
     // Skill XP item's value (and its XP, which is its value) x this (45 gold, was 90)
     skillXpOneStar: 0.5,
     // D-1099 point 6 (the designer: "war room should instead add weight to the chosen row"): the weight a War Room lean adds to its row.
-    // D-1099 point 17 (the designer): a War Room lean multiplies its row's weight; the tier-4 Super lean upgrade makes it 5x (the Broker's Hall's lean
+    // D-1099 point 17 (the designer): a War Room lean multiplies its row's weight; the tier-4 Super lean upgrade makes it superLeanMult (the Broker's Hall's lean
     // the same leanMult). D-1103 point 1070 (the designer: "make quest reward leans stronger. right now its 2x right? make it 4x."): 4, was 3
     leanMult: 4, superLeanMult: 8, // D-1103 point 1078 (the designer: "super lean should be 8x then 16x"): 8, was 5
     // D-1099 point 16 (the designer: easy 70%, medium 60%, hard 50%, nightmare 40% coin): a quest card's gold part, the share of its budget paid
@@ -1306,7 +1306,7 @@ innRows: [
     bandages: 0.15,          //   +15% of max HP over the quest (was 10%), this ÷ (fights − 1) more at each between-fight heal (on top of P.fight.healAfterFight); was 20% each
     whetstone: 0.15,         //   +15% damage all quest (was 10%, 25% before)
     jack: 0.15,              //   +15% max HP all quest (was 10%, 25% before)
-    map: 0.5,                // D-1103 point 1071 (the designer: "map effect should be +50% instead of +15% chance. it doesnt work like the others"): its carrier's check chance × (1 + this), at most the clamp's top; was +15% on the level (point 321), +30% on the odds before (D-0982)
+    map: 1,                  // D-1103 point 1079 (the designer: "map should be +100% chance for ALL mercs in the team, not just the holder"): every squad check's chance × (1 + this) while a squad merc carries a Map (one a quest, point 1072), at most the clamp's top; was +50% on its carrier's checks (point 1071), +15% on the level (point 321)
     draughtBelow: 0.5, draughtHeal: 0.3, // R93: once a quest, below 50% HP, heals this share of max HP; D-1103 point 1074 (the designer: "healing draught should heal 30% instead"): 30% (was 15%, point 321; 10% before)
     saltsHp: 0.15,           // R93: once a quest, at 0 HP it stands up at 15% HP and takes no injury (was 10%, point 321)
     // R99 (Enemy Mods sections 3-5): the counters, squad-wide, all quest, carrier down or not, only on a quest with their mod.

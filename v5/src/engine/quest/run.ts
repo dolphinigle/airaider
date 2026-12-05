@@ -34,6 +34,9 @@ export function goldMult(mercs: Merc[]): number {
  * quests.md Open details "Check odds" (Claude's reading, E-0039 r6): pass = checkAt + checkSlope × (level ÷ quest level − 1),
  * clamped 1–99% (D-1103 point 790; was 5–95%). The Map: its carrier's level × (1 + P.items.map) (E-0387 build spec section 7: +10%, the T1 / T2 rule).
  */
+/** D-1103 point 1079: the item a check reads for merc `id`: a Map when any squad merc carries one (it helps the whole team), else its own. */
+export const checkItem = (items: Record<string, string> | undefined, id: string): string | undefined =>
+  (Object.values(items ?? {}).some(x => BATTLE_ITEM[x]?.effect === 'map') ? 'map' : items?.[id]);
 export function checkChance(m: Merc, skill: SkillName, questLevel: number, item?: string): number {
   const q = P.quest, map = item && BATTLE_ITEM[item]?.effect === 'map' ? 1 + P.items.map : 1; // D-1103 point 1071: the map lifts the chance, not the level
   return clamp(map * clamp(q.checkAt + q.checkSlope * (effLevel(m, skill) / Math.max(1, questLevel) - 1), q.checkClamp[0]!, q.checkClamp[1]!), q.checkClamp[0]!, q.checkClamp[1]!);
@@ -207,7 +210,7 @@ function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   if (node.kind !== 'check') return;
   const alive = living(s, run), m = checker(alive, node.skill);
   if (!m) { run.result = 'wipe'; return; }
-  const p = checkChance(m, node.skill, q.level, run.items?.[m.id]), passed = chance(s.rng, p);
+  const p = checkChance(m, node.skill, q.level, checkItem(run.items, m.id)), passed = chance(s.rng, p);
   (run.skillUse[m.id] ??= []).push(node.skill); // D-0298: the check's skill gains XP
   const prize = node.prize ? (node.prize.kind === 'gold' ? `${node.prize.amount} gold` : dropText(node.prize.drop)) : undefined;
   const hz = node.prize ? null : hazardOf(node), pc = (x: number): number => Math.round(x * 100);

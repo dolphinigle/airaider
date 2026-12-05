@@ -16,7 +16,7 @@ import { CAPTIVE_MARKET, awayCost, buildingOutput, buyGoods, buyWhy, resting, st
 import { starText } from '../text';
 import { isLoaned } from '../contracts/read';
 import { TARGET_KINDS, checkStakeText, makeBoard, questGold, rewardText, targetingOpen } from './board';
-import { advanceRun, checkChance, checker, goldMult, nodeWords } from './run';
+import { advanceRun, checkChance, checkItem, checker, goldMult, nodeWords } from './run';
 import { bark, sendOffLine } from './dialogue';
 import { applyPack, itemChoices, trimPack } from './items';
 import type { Quest, QuestEstimate } from '../types';
@@ -35,7 +35,7 @@ export function checkPreview(s: GameState, quest: Quest, squad: string[], items 
   return quest.nodes.flatMap(n => {
     if (n.kind !== 'check') return [];
     const m = checker(ms, n.skill);
-    return [{ skill: n.skill, unit: m?.id ?? null, name: m?.name ?? '-', level: m ? effLevelText(m, n.skill) : '0', chance: m ? checkChance(m, n.skill, quest.level, items?.[m.id]) : 0, failsQuest: n.ends, place: n.place, stake: checkStakeText(n), prize: !!n.prize }];
+    return [{ skill: n.skill, unit: m?.id ?? null, name: m?.name ?? '-', level: m ? effLevelText(m, n.skill) : '0', chance: m ? checkChance(m, n.skill, quest.level, checkItem(items, m.id)) : 0, failsQuest: n.ends, place: n.place, stake: checkStakeText(n), prize: !!n.prize }];
   });
 }
 

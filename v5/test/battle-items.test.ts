@@ -14,7 +14,7 @@ import { runFight } from '../src/engine/fight/sim';
 import { fightLine, healShare, questMaxHp, softens } from '../src/engine/fight';
 import { cardSize, makeBoard, weeklyDiffs } from '../src/engine/quest/board';
 import { arsenalE, canPack, itemCost, itemOptions, itemSlots, packCost, unlockedItems } from '../src/engine/quest/items';
-import { checkChance } from '../src/engine/quest/run';
+import { checkChance, checkItem } from '../src/engine/quest/run';
 import { seedRng } from '../src/engine/rng';
 import { openHard, openMedium, openNightmare } from './unlock-helpers';
 
@@ -265,14 +265,17 @@ describe('D-0983, R93: the items in the fight (T1 / T2 at +15% on the carrier si
     expect(healShare('bandages', 1, false)).toBe(P.fight.healAfterFight); // easy's one fight: no heal between
     expect(healShare('whetstone', 3, true)).toBe(P.fight.healAfterFight);
   });
-  it('the Map: its carrier\'s check chance x 1.5, at most the clamp\'s top (D-1103 point 1071; was +15% on the level)', () => {
+  it('the Map: x 2 on every squad check\'s chance while any squad merc carries it, at most the clamp\'s top (D-1103 point 1079)', () => {
     const m = newGame({ seed: 3 }).roster.mercs[0]!, Q = P.quest;
     m.skills.Lore = { star: 2, level: 10, xp: 0 };
     const at = (lv: number): number => Math.min(Q.checkClamp[1]!, Math.max(Q.checkClamp[0]!, Q.checkAt + Q.checkSlope * (lv / 12 - 1)));
     expect(checkChance(m, 'Lore', 12)).toBeCloseTo(at(effLevel(m, 'Lore')), 9);
-    expect(checkChance(m, 'Lore', 12, 'map')).toBeCloseTo(Math.min(Q.checkClamp[1]!, at(effLevel(m, 'Lore')) * 1.5), 9);
-    expect(checkChance(m, 'Lore', 40, 'map')).toBeCloseTo(Math.min(Q.checkClamp[1]!, at(effLevel(m, 'Lore') * 12 / 40) * 1.5), 9);
-    expect(P.items.map).toBe(0.5); // point 1071
+    expect(checkChance(m, 'Lore', 40, 'map')).toBeCloseTo(Math.min(Q.checkClamp[1]!, at(effLevel(m, 'Lore') * 12 / 40) * 2), 9);
+    expect(P.items.map).toBe(1); // point 1079
+    // the whole team: a merc without the Map reads it when another squad merc carries it
+    expect(checkItem({ other: 'map', [m.id]: 'whetstone' }, m.id)).toBe('map');
+    expect(checkItem({ [m.id]: 'whetstone' }, m.id)).toBe('whetstone');
+    expect(checkItem(undefined, m.id)).toBeUndefined();
   });
   it('Smelling salts stand the carrier up once at 10% HP, no injury; the Healing draught heals 10% once below 50%', () => {
     const big = foe('f', { hp: 5000, maxHp: 5000, hit: 60, timer: 1 });
