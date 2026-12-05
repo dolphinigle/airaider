@@ -14,7 +14,7 @@ The economy gets a third way to earn beside quests and the Contracts Office: cat
   - w(L), a lesson's weeks: 1 + (L - 1) / 20 below Lv 11 (1 to 1.5 weeks; one Trainer runs a request's two lessons back to back), then 3 + (L - 11) / 10 from Lv 11 (3 to 4 weeks; two Trainers run them side by side). So an easy request takes 2 weeks at Lv 1, 3 at Lv 11 and 4 at Lv 21, on one straight line ("from 1 to 11 should be smoother", D-1096 §43); a lesson's weeks double at Lv 11, exactly what the second Trainer gives back. Without the second Trainer an easy request at Lv 11 takes 6 weeks.
   - Some values: Lv 6 36 XP, Lv 11 240, Lv 16 620, Lv 21 1,456.
   - Merc lessons use the same table (D-1096 §44).
-- **A captive's price** = its star's worth + the XP its skills hold, Obedience's included (Claude's: it is training WP the budget pays), at 1 gold an XP (§11, §32 (4)).
+- **A captive's price** = its star's worth + the XP its skills hold, Obedience's included (Claude's: it is training WP the budget pays), at 1 gold an XP (§11, §32 (4)). **A skill above its Obedience counts at the Obedience level** (no bar past it; D-1103 point 1061, the designer: "any skill above theoir obedience is lowered to the obedience. the ui should put it there as 3 -2"): both UIs show the counted level and the cut, "3 -2" (Lv 5 at Obedience 3). A thrall holds no Obedience (D-1244), so its price counts every skill as it is.
   - Star worth = 10 + 22.5 x (star - 1) gold: 1★ 10, 5★ 100, linear (the designer: "id put 10 for a one star, and 100 for a five star captive. probably just linear").
   - Judged by its skill levels, never a unit level (§11).
   - A higher star sells for more through its skills: it trains further at full speed (§10).
@@ -54,7 +54,7 @@ One formula for mercs, captives and thralls (§32 (1)). Both buildings work the 
 | Toggles | Manuals (parchment), Armed Drills (practice weapons), Steel Drills: kept | Ring Ropes (rope), Cage Fights (cages), Beast Bouts (beasts): kept |
 
 - Trained skills carry when a captive is made a thrall or won over into a merc (§32 (8)); Obedience goes with either (D-1244).
-- **A captive's conversion is a Pit lesson of its own** (D-1244; D-1188 had it as a tick on the Obedience lesson): **make a thrall** (a Trainer holding Intimidation at any level works it; 1 week) or **win over as a merc** (1 + 6.25 × (1 − the Trainer's work on its best work skill ÷ the captive's Resistance) weeks, the old Warden formula). While it runs it is the captive's one Pit lesson. No upgrade opens it. Detail: [mercs.md](mercs.md) "Captives and thralls".
+- **A captive's conversion is a Pit lesson of its own** (D-1244; D-1188 had it as a tick on the Obedience lesson): **make a thrall** (a Trainer holding Intimidation at any level works it; 1 week) or **win over as a merc** (1 + 6.25 × (1 − the Trainer's Leadership work ÷ the captive's Resistance) weeks, the old Warden formula; D-1103 point 1060). While it runs it is the captive's one Pit lesson. No upgrade opens it. Detail: [mercs.md](mercs.md) "Captives and thralls".
 - The pillar's size is the Pit's Trainers a week. On the key table it folds into the squad column: up to 3 units on gold-gaining work, on a quest, a lesson or more, each paying about the same per WP (§36a).
 
 ## 4. The Broker's Hall (captive requests)

@@ -39,7 +39,7 @@ export {
   outsideValue, thingPrice, valueRow, valueStar,
   hungerStatus, leavingMercs, streakOf,
   findHeadline, findView, rareDrops, rareReveal, rareTicket,
-  PIT, PENS, YARD, bestBase, captivePrice, captiveSkillsText, captiveStatus, captivesHeld, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pensWaiting, skillsXp, starWorthGold, marketSale, thrallPrice,
+  PIT, PENS, YARD, bestBase, captivePrice, captiveSkillsText, worthLevel, worthLevelText, captiveStatus, captivesHeld, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pensWaiting, skillsXp, starWorthGold, marketSale, thrallPrice,
   // D-1094, D-1096 (captives.md sections 1, 2): the skill XP table, the level as the top skill, Obedience
   OBEDIENCE, heldXp, lessonWeeksAt, mercWpAt, obedienceOf, organicXp, questWeeks, skillStateOf, skillXpNeed, skillXpTo, syncLevel, teacherSkill, convertSkill, topLevel, topSkillOf, type TrainSkill,
   // D-1188, D-1244 (roster/convert.ts): a captive made a thrall or won over into a merc in its own Training Pit lesson; a thrall back to the pens

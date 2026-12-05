@@ -14,7 +14,7 @@ import { mainSkill, originText } from '../../engine/index';
 import {
   controlView, defianceOf,
   P, awayIds, jobOf, TYPE_GLYPH, quartersPicks, abilityLevel, attrEffects, attrTenths, attrText, captivePrice, marketSale, captiveWants, lessonsFor, lessonStatus, skillXpNeed, costView, effLevel, fightMerc,
-  findCaptive, hungerStatus, levelGate, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillAttrText, skillBar, skillSplit, starCap, starUpOpen, starUpRows,
+  findCaptive, hungerStatus, levelGate, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillAttrText, skillBar, skillSplit, starCap, worthLevel, starUpOpen, starUpRows,
   tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, improvisedText, healFee, healFeeText, injuryFee, injuryLabel, injuryStarText, injuryTenths, worstInjury, type StarUpRow,
   captiveConvertHint, captiveConvertNote, xpBoostText, type AbilityView,
 } from '../../engine/index';
@@ -293,9 +293,11 @@ function Skills({ s, cs, send, m, max }: Cs & { m: Merc; max?: number }) {
       const v = m.skills[k]!, sb = skillBar(m, k), t = m.captive ? v.level : trainedLevel(m, k), cap = starCap(v.star);
       const idle = isBattleSkill(k) && k !== m.battle[0]?.skill; // D-0585: a second combat skill counts outside a fight only
       const eff = isBattleSkill(k) && !idle ? abilityLevel(m, k) : effLevel(m, k), r = rows.get(k), a = skillAttr(k);
-      const sp = skillSplit(m, k, m.captive ? t : eff); // D-1103 point 1034: "4 + 1.5", the bonus explicit
+      const w = m.captive ? worthLevel(m, k) : { level: v.level, cut: 0 }; // D-1103 point 1061: a captive's worth counts the skill at most at its Obedience, "3 − 2"
+      const sp = w.cut ? { base: w.level, bonus: -w.cut, text: `${w.level} − ${w.cut}` } : skillSplit(m, k, m.captive ? t : eff); // D-1103 point 1034: "4 + 1.5", the bonus explicit
       const lines = [
         `${k} Lv ${v.level}${t < v.level ? ` (Morale holds it at ${t})` : ''}`,
+        w.cut ? `its worth counts Lv ${w.level}: Obedience ${w.level} (−${w.cut})` : null,
         `${ATTR_ICON[a]} ${skillAttrText(k)}${sp.bonus ? `: ${sp.text} (${levelWhy(m, k)})` : ''}`,
         `cap ${v.star >= 5 ? 'none' : cap}`,
         sb.need != null ? `XP ${r1(sb.xp)} / ${sb.need}` : 'top level',

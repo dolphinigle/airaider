@@ -1644,16 +1644,15 @@ function convertPick(s: GameState, m: Merc | undefined): { captive: Merc; order:
   return best;
 }
 /** D-1188, D-1244: the hand the Pit's Trainer place would take for a conversion (home, not needed on the quest, not on a lesson): best at
- *  Intimidation (it makes thralls and wins over); with none, to win over only, the best at its best work skill. */
+ *  Intimidation to make thralls; with none, or to win over only, the best at Leadership (D-1103 point 1060). */
 function convertHand(s: GameState): Merc | undefined {
   const orders = convertOrders(s);
   if (!orders.length) return undefined;
   const need = squadNeeds(s), away = new Set([...awayIds(s), ...loanedOut(s)]);
   const home = s.roster.mercs.filter(m => !need.has(m.id) && !away.has(m.id) && !lessonFor(s, m.id));
   const intim = home.filter(m => baseLevel(m, 'Intimidation') > 0).sort((a, b) => baseLevel(b, 'Intimidation') - baseLevel(a, 'Intimidation') || a.id.localeCompare(b.id))[0];
-  if (intim || !orders.includes('merc')) return intim;
-  const best = (m: Merc): number => baseLevel(m, convertSkill(m, 'merc') ?? 'Nature');
-  return home.sort((a, b) => best(b) - best(a) || a.id.localeCompare(b.id))[0];
+  if (orders.includes('thrall') && intim || !orders.includes('merc')) return intim;
+  return home.filter(m => baseLevel(m, 'Leadership') > 0).sort((a, b) => baseLevel(b, 'Leadership') - baseLevel(a, 'Leadership') || a.id.localeCompare(b.id))[0];
 }
 /** D-1188: the Pit's first Trainer place is staffed for a conversion: the Pit stands, none runs, and the best hand would convert a captive
  *  within HABITS.convertWeeks. Its reads call the staffing (the masters), so a staffing inside them leaves the place out. */

@@ -3,7 +3,7 @@
 // The conversion lesson (base/training: a Lesson with `convert`) puts the captive in the Pit with one Trainer; no upgrade opens it:
 // - make a thrall: the Trainer must hold Intimidation (any level) and works on it that week (its Job XP goes there); the captive becomes
 //   one when the lesson week runs (1 week, the designer's);
-// - win over as a merc: the old Warden formula, weeks = 1 + P.captives.slope x (1 - share), share = the Trainer's work on its best work
+// - win over as a merc: the old Warden formula, weeks = 1 + P.captives.slope x (1 - share), share = the Trainer's Leadership work (D-1103 point 1060; was its best work
 //   skill (roster convertSkill; it works and gains XP there), at the Pit / the captive's Resistance (P.captives.resistance by its unit star,
 //   x P.captives.winOverMult), at most 1; under P.captives.minShare refused.
 // Each week the lesson runs (its Trainer and the captive home), progress += 1 / weeks; at 1 the captive converts into a free cell (a
@@ -48,7 +48,7 @@ export const convertWeeksLeft = (weeks: number, progress: number): number => Mat
 
 export interface ConvertForecast {
   to: Convert;
-  skill: string;                             // the skill the Trainer works on: Intimidation (a thrall), its best work skill (a merc); '' if none
+  skill: string;                             // the skill the Trainer works on: Intimidation (a thrall), Leadership (a merc, point 1060); '' if none
   work: number; need: number; share: number; // the Trainer's work a week on that skill at the Pit, the Resistance (0 for a thrall), work / Resistance
   weeks: number | null;                      // a whole conversion at this pace (null: refused)
   left: number | null;                       // whole weeks left from the progress (null: refused)
@@ -60,7 +60,7 @@ export function convertForecast(s: GameState, c: Merc, t: Merc | undefined, to: 
   const work = t && skill && s.base.buildings[PIT] ? round1(trainerOutput(s, t, skill, PIT)) : 0;
   const no = (refused: string): ConvertForecast => ({ to, skill, work, need: 0, share: 0, weeks: null, left: null, refused });
   if (!t) return no('no Trainer in the Training Pit');
-  if (!skill) return no(to === 'thrall' ? `${t.name} holds no Intimidation (making a thrall needs it, at any level)` : `${t.name} holds no work skill`);
+  if (!skill) return no(to === 'thrall' ? `${t.name} holds no Intimidation (making a thrall needs it, at any level)` : `${t.name} holds no Leadership (winning over needs it)`);
   if (to === 'thrall') return { to, skill, work, need: 0, share: 1, weeks: 1, left: 1, refused: '' };
   const need = resistance(c), share = need > 0 ? work / need : 1, weeks = convertWeeks(share);
   return { to, skill, work, need, share, weeks, left: weeks == null ? null : convertWeeksLeft(weeks, progress), refused: weeks == null ? `too strong for this Trainer: needs work ${round1(need * P.captives.minShare)}` : '' };
@@ -81,11 +81,11 @@ export function convertShort(s: GameState, to: Convert): string {
 export const convertLesson = (s: GameState, id: string): Lesson | undefined => lessonsOf(s, PIT).find(l => l.student === id && !!l.convert);
 /**
  * D-1244: the Pit's best Trainer for a conversion (the quick buttons, the hint, the auto-player), `exclude` left out (the captive itself):
- * to make a thrall, the highest Intimidation (any level makes one; the higher earns no more, Claude's tie-break); to win over, the most work
- * on its best work skill (the fewest weeks). Ties by id.
+ * to make a thrall, the highest Intimidation (any level makes one; the higher earns no more, Claude's tie-break); to win over, the most
+ * Leadership work (the fewest weeks; point 1060). Ties by id.
  */
 export function convertTrainer(s: GameState, to: Convert = 'thrall', exclude?: string): Merc | undefined {
-  const score = (t: Merc): number => (to === 'thrall' ? baseLevel(t, 'Intimidation') : trainerOutput(s, t, convertSkill(t, 'merc') ?? 'Nature', PIT));
+  const score = (t: Merc): number => (to === 'thrall' ? baseLevel(t, 'Intimidation') : trainerOutput(s, t, 'Leadership', PIT));
   return trainersOf(s, PIT).filter(t => t.id !== exclude && convertSkill(t, to)).sort((a, b) => score(b) - score(a) || a.id.localeCompare(b.id))[0];
 }
 

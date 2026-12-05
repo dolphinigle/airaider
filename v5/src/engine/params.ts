@@ -136,7 +136,7 @@ export const P = {
     // table by the captive's unit star (a half star midway; the old Forge need table, kept when the Forge went, D-1178) x winOverMult
     resistance: [2, 3.3, 5.5, 9.2, 15.2], // balance-numbers.md "misc": 1★ a skill-3 worker in a bare building, 5★ a skill-15 one with every step and upgrade, at base WP 1 + INCREMENT x (skill - 1) (the old Forge need table)
     winOverMult: 1.5,        // D-0857 point 3: winning over needs this x the Resistance (loyalty is harder to win than obedience)
-    slope: 6.25,             // D-0902 (was 11.25, D-0857 point 4): weeks = 1 + slope x (1 - share), share = the Trainer's work on its best work skill (D-1244) / Resistance x winOverMult, at most 1 (100%: 1 week; 20%: 6)
+    slope: 6.25,             // D-0902 (was 11.25, D-0857 point 4): weeks = 1 + slope x (1 - share), share = the Trainer's Leadership work (D-1244, D-1103 point 1060) / Resistance x winOverMult, at most 1 (100%: 1 week; 20%: 6)
     minShare: 0.2,           // D-0857 point 4: under this share winning over is refused ("too strong for this Trainer: needs work N")
   },
 
@@ -383,11 +383,11 @@ export const P = {
   },
 
   // ------------------------------------------------------------ the hold (D-1200, D-1206; base/hold.ts)
-  // 5 columns, the ground and 2 floors up, 3 dug down (D-1206: ~30 buildings, six floors); a slot costs step x its floors from the
-  // ground, mirrored up and down (D-1200's sketch table 20 / 40 / 60 g)
+  // 5 columns, the ground and 5 floors up, 5 dug down (D-1103 point 1059; D-1206 had ~30 buildings on six floors); a slot costs
+  // `first` x its floors from the ground, mirrored up and down
   hold: {
-    cols: 5, low: -3, high: 3, // D-1103 point 951: three floors up as down, so the 40 g floor stands both ways (point 928's "and so on"); was high 2
-    first: 10,               // D-1103 point 928: opening a slot on the first floor up or down costs 10 g, each floor further doubles it (10 / 20 / 40)
+    cols: 5, low: -5, high: 5, // D-1103 point 1059 (the designer: "it should be five up five down i think"; there was no room for every building); was -3 / 3 (point 951)
+    first: 10,               // D-1103 point 1059 (the designer: "it should be 10 20 30 40 50 etc. toherwise thrall builds are at disadvatnage"): a slot costs this x its floors from the ground, up or down (was point 928's doubling)
     // D-1103 point 895: the Entrance's art tier (1-6) rises on the Prestige ladder, one tier at each step rung paid. The step points are the
     // Core Balancing Table's (tools/balance, Claude's reading of "use the core balancing table to find the step points"): the rung due when
     // the table reaches T2 (Lv 7, week 48, 113.8 held), T3 (Lv 12, week 154, 549.9), T4 (Lv 17, week 350, 1911.2), T4.5 (Lv 18.97, week 431,

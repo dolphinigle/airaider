@@ -12,7 +12,7 @@
 // - The Trainer's week is teaching; a trainee's home Job idles that week. A lesson that cannot run pauses with a reason and charges nothing.
 // - D-1244 (D-1103 point 1056; was D-1188's tick on the Obedience lesson): a captive's conversion is a Pit lesson of its own (`convert`, no
 //   skill taught): make a thrall (a Trainer holding Intimidation, at any level, works on it; 1 week) or win over as a merc (the Trainer works
-//   on its best work skill; roster/convert.ts: the old Warden formula on that work). While it runs it is the captive's one Pit lesson. No
+//   on Leadership, D-1103 point 1060; roster/convert.ts: the old Warden formula on that work). While it runs it is the captive's one Pit lesson. No
 //   upgrade opens it.
 // Choice ids: on the Training Ground ('training' screen) tn<student> choose, tp<student>t<trainer>k<skill>l<target> pick, tx<trainer> stop,
 // tt<trainer>l<target> retarget, tov back; on the Pens screen (the Pit) the same with a `p` in place of the `t` (pn pp px pt pov).

@@ -1,7 +1,7 @@
 // D-1244 (D-1103 point 1056; was D-1188's ticks on the Obedience lesson): a captive becomes a thrall or a merc in a Training Pit lesson
 // of its own; no upgrade opens it. Make a thrall: a Trainer holding Intimidation (any level, even 1) works on it that week (its Job XP goes
-// there) and the captive becomes a thrall at End week (1 week) into a free cell. Win over: the old Warden formula on the Trainer's work on
-// its best work skill, weeks = 1 + 6.25 x (1 - work / Resistance) (D-0902), Resistance = the old table by star x 1.5, refused under a
+// there) and the captive becomes a thrall at End week (1 week) into a free cell. Win over: the old Warden formula on the Trainer's Leadership work
+// (D-1103 point 1060; was its best work skill), weeks = 1 + 6.25 x (1 - work / Resistance) (D-0902), Resistance = the old table by star x 1.5, refused under a
 // share of 0.2. Converting needs a free cell or room (it waits, End week warns); stopping the lesson loses the progress; the new unit
 // drops its Obedience; a thrall goes back to the pens for free (D-0857 point 1).
 import { describe, expect, it } from 'vitest';
@@ -10,6 +10,7 @@ import { lessonsOf, makeBuilding } from '../src/engine/base';
 import {
   PIT, YARD, captiveConvertHint, captiveStatus, convertForecast, convertSkill, convertWeeks, findCaptive, newMerc, resistance, sellables, unitStar,
 } from '../src/engine/roster';
+import { captiveSkillsText, heldXp, skillsXp, worthLevel, worthLevelText } from '../src/engine';
 import { resolveWeek } from '../src/engine/week';
 import { renderScreen } from '../src/cli/screen';
 import { HABITS, autoPick } from '../src/cli/policy';
@@ -32,6 +33,7 @@ function pit(star = 2, lv = 6, seed = 5): { s: GameState; t: Merc; c: Merc } {
   s.base.buildings[PIT] = makeBuilding(PIT);
   const t = s.roster.mercs[0]!;
   if (lv > 0) t.skills.Intimidation = { star: 3, level: lv, xp: 0 }; else delete t.skills.Intimidation;
+  t.skills.Leadership = { star: 3, level: Math.max(lv, 1), xp: 0 }; // point 1060: win over works Leadership
   t.level = 10; t.morale = 1e9; t.moraleLevel = 10;
   for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(x => x !== t.id);
   s.base.buildings[PIT]!.jobs[0]!.workers = [t.id];
@@ -42,7 +44,7 @@ function pit(star = 2, lv = 6, seed = 5): { s: GameState; t: Merc; c: Merc } {
 }
 const convertOf = (s: GameState, c: Merc, to: 'thrall' | 'merc'): Choice => pick(s, x => x.cmd.t === 'lesson' && x.cmd.student === c.id && x.cmd.convert === to);
 
-describe('D-1244: the formula is the old Warden\'s, on the Trainer\'s best work skill', () => {
+describe('D-1244: the formula is the old Warden\'s, on the Trainer\'s Leadership (point 1060)', () => {
   it('share 1 (or more) takes 1 week; 0.2 takes 6 (D-0902); under 0.2 refused; Resistance the old table by star x 1.5', () => {
     expect(convertWeeks(1)).toBe(1);
     expect(convertWeeks(1.7)).toBe(1);
@@ -54,17 +56,20 @@ describe('D-1244: the formula is the old Warden\'s, on the Trainer\'s best work 
     expect(unitStar(c)).toBe(5);
     expect(resistance(c)).toBeCloseTo(P.captives.resistance[4]! * 1.5, 1);
   });
-  it('winning over works the Trainer\'s highest work skill (not Intimidation): the weeks from that work', () => {
+  it('winning over works the Trainer\'s Leadership (point 1060), never its best work skill: the weeks from that work', () => {
     const { s, t, c } = pit(2, 1);
-    t.skills.Cooking = { star: 4, level: 12, xp: 0 }; // its best work skill by far
-    expect(convertSkill(t, 'merc')).toBe('Cooking');
-    const best = WORK_SKILLS.filter(k => t.skills[k]).sort((a, b) => t.skills[b]!.level - t.skills[a]!.level)[0];
-    expect(best).toBe('Cooking');
+    t.skills.Cooking = { star: 4, level: 15, xp: 0 }; // a far better work skill: not used
+    t.skills.Leadership = { star: 4, level: 12, xp: 0 };
+    expect(convertSkill(t, 'merc')).toBe('Leadership');
     const f = convertForecast(s, c, t, 'merc');
-    expect(f.skill).toBe('Cooking');
+    expect(f.skill).toBe('Leadership');
     expect(f.left).toBe(Math.ceil(convertWeeks(f.work / resistance(c))! - 1e-9));
-    // a weaker best skill means more weeks
-    const weak = clone(t); weak.skills.Cooking = { star: 4, level: 2, xp: 0 };
+    // no Leadership: no win over
+    const none = clone(t); delete none.skills.Leadership;
+    expect(convertSkill(none, 'merc')).toBeNull();
+    expect(convertForecast(s, c, none, 'merc').refused).toMatch(/holds no Leadership/);
+    // a weaker Leadership means more weeks
+    const weak = clone(t); weak.skills.Leadership = { star: 4, level: 2, xp: 0 };
     const g = convertForecast(s, c, weak, 'merc');
     expect(g.work).toBeLessThan(f.work);
     expect(g.weeks ?? 99).toBeGreaterThan(f.weeks!);
@@ -164,8 +169,9 @@ describe('D-1244: plain for a new player (D-1188 point 775), no upgrade (point 7
 });
 
 describe('D-1244: win over as a merc', () => {
-  it('the old formula\'s weeks from the best work skill; a merc in a room, Obedience and Pit lessons dropped', () => {
+  it('the old formula\'s weeks from Leadership; a merc in a room, Obedience and Pit lessons dropped', () => {
     let { s, t, c } = pit(1, 1);
+    t.skills.Leadership = { star: 4, level: 12, xp: 0 }; // high enough that the lesson's XP gives no level mid-way (the forecast is at today's pace)
     s.base.buildings.Dormitory!.rooms.push({ variant: 0, occupant: null }); // a free room for the new merc
     const ch = convertOf(s, c, 'merc');
     expect(ch.id).toBe(`pp${idNum(c.id)}t${idNum(t.id)}wo`);
@@ -257,5 +263,23 @@ describe('D-1244: the auto-player', () => {
     }
     expect(lessonsOf(x, PIT).find(y => y.convert)?.trainer).toBe(l.trainer);
     expect(x.quest.plan.squad).not.toContain(l.trainer);
+  });
+});
+
+describe('D-1103 point 1061: a captive\'s worth counts each skill at most at its Obedience', () => {
+  it('a skill above Obedience counts at the Obedience level (no bar past it), shown "3 -2"; at or under it, as is; a thrall is uncapped', () => {
+    const { c } = pit(2, 1);
+    for (const k of Object.keys(c.skills)) delete (c.skills as any)[k];
+    c.obedience = { star: 1, level: 3, xp: 0 };
+    c.skills.Smithing = { star: 3, level: 5, xp: 7 };
+    c.skills.Cooking = { star: 2, level: 2, xp: 4 };
+    expect(worthLevel(c, 'Smithing')).toEqual({ level: 3, cut: 2 });
+    expect(worthLevelText(c, 'Smithing')).toBe('3 -2');
+    expect(worthLevelText(c, 'Cooking')).toBe('2');
+    expect(skillsXp(c)).toBe(heldXp({ level: 3, xp: 0 }) + heldXp(c.skills.Cooking) + heldXp(c.obedience));
+    expect(captiveSkillsText(c)).toMatch(/Smithing \S+ 3 -2/);
+    const th = { ...c, captive: undefined, thrall: true, obedience: undefined } as any;
+    expect(worthLevel(th, 'Smithing')).toEqual({ level: 5, cut: 0 });
+    expect(skillsXp(th)).toBe(heldXp(c.skills.Smithing) + heldXp(c.skills.Cooking));
   });
 });

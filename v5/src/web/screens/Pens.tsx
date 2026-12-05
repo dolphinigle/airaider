@@ -14,7 +14,7 @@ import type { BrokerRequest, Choice, Convert, GameState, Merc } from '../../engi
 import { ALL_SKILLS, raceLabel, type SkillName } from '../../engine/data';
 import {
   PIT, PENS, captiveConvertHint, captiveConvertNote, convertForecast, convertTrainer, captivePrice, captiveWants, freeCells, freePens, lessonsFor, marketSale, openRequests, penCap, pensFull, pensLines,
-  pensOpen, pensWaiting, pitXp, requestAskText, requestMatches, requestNear, requestWeeksLeft, skillBar, skillXpNeed, starCap, traitGlyph,
+  pensOpen, pensWaiting, pitXp, requestAskText, worthLevel, requestMatches, requestNear, requestWeeksLeft, skillBar, skillXpNeed, starCap, traitGlyph,
 } from '../../engine/index';
 import { byId, findChoice } from '../look';
 import { StarRow } from '../icons';
@@ -33,12 +33,12 @@ const QUARTERS = 'Prison';
 const WHO = ['race', 'gender'];
 /** One skill as an icon tile: its icon, stars and level; the name, cap and XP in the tip; lit while a Pit lesson teaches it. */
 function SkillTile({ s, c, k }: { s: GameState; c: Merc; k: SkillName }) {
-  const v = c.skills[k]!, sb = skillBar(c, k), on = lessonsFor(s, c.id).some(l => l.skill === k && !l.convert);
+  const v = c.skills[k]!, sb = skillBar(c, k), on = lessonsFor(s, c.id).some(l => l.skill === k && !l.convert), w = worthLevel(c, k);
   return (
-    <span className={`pn-sk${on ? ' on' : ''}`} {...tip([k, `Lv ${v.level}`, `cap ${v.star >= 5 ? 'none' : starCap(v.star)}`, sb.need != null ? `XP ${Math.round(sb.xp)} / ${sb.need}` : 'top level', on ? 'in the Pit lesson' : null])}>
+    <span className={`pn-sk${on ? ' on' : ''}`} {...tip([k, `Lv ${v.level}`, w.cut ? `its worth counts Lv ${w.level}: Obedience ${w.level} (-${w.cut})` : null, `cap ${v.star >= 5 ? 'none' : starCap(v.star)}`, sb.need != null ? `XP ${Math.round(sb.xp)} / ${sb.need}` : 'top level', on ? 'in the Pit lesson' : null])}>
       <span className="pn-sic" aria-hidden="true"><SkillIcon skill={k} /></span>
       <StarRow n={v.star} size="xs" tip={false} />
-      <b className="pn-slv">{v.level}</b>
+      <b className="pn-slv">{w.level}{w.cut ? <span className="pn-cut" data-testid="worth-cut"> -{w.cut}</span> : null}</b>
     </span>
   );
 }

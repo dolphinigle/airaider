@@ -215,13 +215,12 @@ export type TrainSkill = SkillName | typeof OBEDIENCE;
 export const teacherSkill = (skill: string): SkillName => (skill === OBEDIENCE ? 'Intimidation' : skill as SkillName);
 /**
  * D-1244 (D-1103 point 1056): the skill a Pit Trainer works converting a captive: Intimidation to make a thrall (held at any level; null
- * without it), its best work skill to win one over (the highest BASE level; WORK_SKILLS order on a tie, Claude's). It gains its Job XP there.
+ * without it), Leadership to win one over (D-1103 point 1060, the designer: "yes win over should use leadership"; null without it; was its
+ * best work skill). It gains its Job XP there.
  */
 export function convertSkill(t: Pick<Merc, 'skills'>, to: 'thrall' | 'merc'): SkillName | null {
-  if (to === 'thrall') return t.skills.Intimidation ? 'Intimidation' : null;
-  let best: SkillName | null = null;
-  for (const k of WORK_SKILLS) { const lv = t.skills[k]?.level ?? 0; if (lv > 0 && (!best || lv > t.skills[best]!.level)) best = k; }
-  return best;
+  const k: SkillName = to === 'thrall' ? 'Intimidation' : 'Leadership';
+  return t.skills[k] ? k : null;
 }
 /** A unit's state in a trained skill: its skill, or a captive's Obedience (D-1244: a thrall has none; an old save's leftover is ignored). */
 export const skillStateOf = (m: Pick<Merc, 'skills' | 'obedience' | 'captive'>, skill: string): Merc['skills'][SkillName] =>

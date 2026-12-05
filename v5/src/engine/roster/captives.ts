@@ -10,6 +10,7 @@
 import { P } from '../params';
 import { ALL_SKILLS } from '../data';
 import type { GameState, Merc } from '../types';
+import type { SkillName } from '../data/content';
 import { idNum, round1 } from '../util';
 import { starText } from '../text';
 import { unitTicketValue } from '../loot/table';
@@ -44,8 +45,18 @@ export function pensFull(s: GameState): string {
 
 /** D-1094 point 32 (4): a star's worth, the token line 10 + 22.5 x (star - 1) gold (1★ 10, 5★ 100; P.loot.ticketValue). */
 export const starWorthGold = (star: number): number => unitTicketValue(star);
-/** The XP a unit's skills hold, a captive's Obedience included (Claude's: it is training the budget pays; D-1244: a thrall has none), at 1 gold an XP. */
-export const skillsXp = (c: Pick<Merc, 'skills' | 'obedience' | 'captive'>): number => Object.values(c.skills).reduce((a, k) => a + heldXp(k), 0) + (c.captive ? heldXp(c.obedience) : 0);
+/** D-1103 point 1061 (the designer: "any skill above theoir obedience is lowered to the obedience"): the level a captive's skill counts at
+ *  for its worth, at most its Obedience level (a thrall or merc: its own level), and the cut (0 when none; "3 -2" in both UIs). */
+export function worthLevel(c: Pick<Merc, 'skills' | 'obedience' | 'captive'>, k: SkillName): { level: number; cut: number } {
+  const lv = c.skills[k]?.level ?? 0, cap = c.captive ? (c.obedience?.level ?? 1) : Infinity, level = Math.min(lv, cap);
+  return { level, cut: lv - level };
+}
+/** The XP a unit's skills hold, a captive's Obedience included (Claude's: it is training the budget pays; D-1244: a thrall has none), at 1 gold an XP.
+ *  A captive's skill above its Obedience counts as that skill at the Obedience level, no bar past it (point 1061). */
+export const skillsXp = (c: Pick<Merc, 'skills' | 'obedience' | 'captive'>): number => (Object.entries(c.skills) as [SkillName, Merc['skills'][SkillName]][])
+  .reduce((a, [k, sk]) => { const w = worthLevel(c, k); return a + heldXp(sk && w.cut ? { level: w.level, xp: 0 } : sk); }, 0) + (c.captive ? heldXp(c.obedience) : 0);
+/** A captive's skill level as both UIs show it: "5", or "3 -2" when its worth counts it at Obedience 3 (point 1061). */
+export const worthLevelText = (c: Merc, k: SkillName): string => { const w = worthLevel(c, k); return w.cut ? `${w.level} -${w.cut}` : String(w.level); };
 /** D-1094 points 11, 32 (4): a captive's (and a thrall's) full price: its star's worth + the XP its skills hold. A fresh one is its star's worth. */
 export const captivePrice = (c: Merc): number => Math.round(starWorthGold(unitStar(c)) + skillsXp(c));
 /** D-1094 point 11: its top skill level (every skill, battle ones included); the screens' readout. */
@@ -54,7 +65,7 @@ export const bestBase = (m: Merc): number => Math.max(1, ...Object.values(m.skil
 /** A captive's skills as one line (BASE levels and bars), Obedience first. */
 export function captiveSkillsText(c: Merc): string {
   const bar = (k: { level: number; xp: number }): string => (k.xp ? ` (${round1(k.xp)}/${Number.isFinite(skillXpNeed(k.level)) ? skillXpNeed(k.level) : '-'} XP)` : '');
-  return [...(c.obedience ? [`${OBEDIENCE} ${c.obedience.level}${bar(c.obedience)}`] : []), ...ALL_SKILLS.filter(k => c.skills[k]).map(k => `${k} ${starText(c.skills[k]!.star)} ${c.skills[k]!.level}${bar(c.skills[k]!)}`)].join(', ');
+  return [...(c.obedience ? [`${OBEDIENCE} ${c.obedience.level}${bar(c.obedience)}`] : []), ...ALL_SKILLS.filter(k => c.skills[k]).map(k => `${k} ${starText(c.skills[k]!.star)} ${worthLevelText(c, k)}${bar(c.skills[k]!)}`)].join(', ');
 }
 
 /** D-0428 (ui-ai.md Pens: "opens its card"): a captive card's status line, both UIs: in the pens, its price, its Obedience. */
