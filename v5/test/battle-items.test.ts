@@ -252,13 +252,14 @@ describe('D-0983, R93: the items in the fight (T1 / T2 at +15% on the carrier si
     expect(healShare('bandages', 1, false)).toBe(P.fight.healAfterFight); // easy's one fight: no heal between
     expect(healShare('whetstone', 3, true)).toBe(P.fight.healAfterFight);
   });
-  it('the Map: its carrier takes the check at effective level × 1.1 (E-0387 build spec section 7, the T1 / T2 +10%; was +30% on the odds)', () => {
+  it('the Map: its carrier\'s check chance x 1.5, at most the clamp\'s top (D-1103 point 1071; was +15% on the level)', () => {
     const m = newGame({ seed: 3 }).roster.mercs[0]!, Q = P.quest;
     m.skills.Lore = { star: 2, level: 10, xp: 0 };
     const at = (lv: number): number => Math.min(Q.checkClamp[1]!, Math.max(Q.checkClamp[0]!, Q.checkAt + Q.checkSlope * (lv / 12 - 1)));
     expect(checkChance(m, 'Lore', 12)).toBeCloseTo(at(effLevel(m, 'Lore')), 9);
-    expect(checkChance(m, 'Lore', 12, 'map')).toBeCloseTo(at(effLevel(m, 'Lore') * (1 + P.items.map)), 9);
-    expect(P.items.map).toBe(0.15); // point 321
+    expect(checkChance(m, 'Lore', 12, 'map')).toBeCloseTo(Math.min(Q.checkClamp[1]!, at(effLevel(m, 'Lore')) * 1.5), 9);
+    expect(checkChance(m, 'Lore', 40, 'map')).toBeCloseTo(Math.min(Q.checkClamp[1]!, at(effLevel(m, 'Lore') * 12 / 40) * 1.5), 9);
+    expect(P.items.map).toBe(0.5); // point 1071
   });
   it('Smelling salts stand the carrier up once at 10% HP, no injury; the Healing draught heals 10% once below 50%', () => {
     const big = foe('f', { hp: 5000, maxHp: 5000, hit: 60, timer: 1 });

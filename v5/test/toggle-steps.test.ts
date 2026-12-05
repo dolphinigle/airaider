@@ -138,13 +138,14 @@ describe('a toggle\'s steps (D-1023) and its draw on the base work (D-1024)', ()
 
 describe('D-1026, D-1103 point 1014: toggles are on buildings with workers only', () => {
   const outs = (name: string): [string, number, string[]][] => treeOf(name).filter(n => n.kind === 'toggle' && !n.item).map(n => [n.label, n.tier, n.consumes ?? []]);
-  it('Morale and Captive buildings (the Torture Chamber and the Captive Market aside), the Arsenal, the Forge and the Warehouse have no output toggle; every production building has some, from tier 2', () => {
+  it('Morale and Captive buildings (the Torture Chamber aside; the Inn and the Captive Market have none, point 1069), the Arsenal, the Forge and the Warehouse have no output toggle; every production building has some, from tier 2', () => {
     // D-1103 point 982 (the designer: "isnt it a need building now?"): the Dormitory's candles, books and mail are Quarters need items, no output toggle
     expect(outs('Dormitory')).toEqual([]);
     expect(treeOf('Dormitory').filter(n => n.kind === 'toggle' && n.item).map(n => [n.label, n.tier])).toEqual(expect.arrayContaining([['Candlelit rooms', 2], ['Bookshelves', 3], ['Armour stands', 4]]));
     for (const [name, def] of Object.entries(BUILDINGS)) {
       if (name === 'Dormitory') continue; // checked above (point 982)
-      if (name === 'Torture Chamber' || name === 'Captive Market') { expect(outs(name).map(x => x[1]), name).toEqual([2, 3, 4]); continue; } // D-1094 point 35: the Hall's oil, spirits, fragrance // D-1064: Rawhide Whips, Chains, Binding Rites; D-1068: as the Inn's, Rope Lines, Cage Wagons, Binding Sigils (dark essence, the designer)
+      if (name === 'Captive Market' || name === 'Inn') { expect(outs(name), name).toEqual([]); continue; } // D-1103 point 1069: no toggles
+      if (name === 'Torture Chamber') { expect(outs(name).map(x => x[1]), name).toEqual([2, 3, 4]); continue; } // D-1094 point 35: the Hall's oil, spirits, fragrance // D-1064: Rawhide Whips, Chains, Binding Rites; D-1068: as the Inn's, Rope Lines, Cage Wagons, Binding Sigils (dark essence, the designer)
       if (def.category === 'Morale' || def.category === 'Captives' || ['Arsenal', 'Forge', 'Warehouse'].includes(name)) expect(outs(name), name).toEqual([]);
       if (def.category === 'Gatherers' || def.category === 'Workshops') { expect(outs(name).length, name).toBeGreaterThan(0); expect(Math.min(...outs(name).map(x => x[1])), name).toBeGreaterThanOrEqual(2); }
     }

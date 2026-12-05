@@ -81,7 +81,7 @@ export const P = {
     mult: { easy: 1.75, medium: 2, hard: 3, nightmare: 4 } as Record<string, number>, // D-1094 point 31: the request multipliers (easy and medium mirror the quests', hard and nightmare higher)
     // D-1173 (D-1103 points 685-686): every request's budget x this, read on the Hall's hardest open difficulty (Medium / Hard / Nightmare
     // Requests, the tiers' tops), so the captive route earns ROUTE_SHARE of the weekly quest's surplus (the paper's walk, balance.md "loot")
-    scale: [2, 0.96, 0.65] as number[], // balance-numbers.md "loot": D-1173, the captive route's factor on every request (by the Hall's hardest open difficulty, T2 / T3 / T4): the route earns ROUTE_SHARE of the weekly quest's surplus (derive.mjs lo.route); was [2.01, 0.96, 0.66]
+    scale: [1.95, 0.86, 0.6] as number[], // balance-numbers.md "loot": D-1173 (re-derived with the Captive Market's toggles gone, D-1103 point 1069; was [2, 0.96, 0.65]), the captive route's factor on every request (by the Hall's hardest open difficulty, T2 / T3 / T4): the route earns ROUTE_SHARE of the weekly quest's surplus (derive.mjs lo.route); was [2.01, 0.96, 0.66]
     secondSkill: 2 / 3,      // Claude's (D-1094 point 28, the designer's "ok that sounds good"): medium's second skill, and nightmare's third, at about 2/3 L (rounded, at least Lv 1)
     leeway: 1.75,            // Claude's (D-1094 point 32 (6): "if table says training is 4.5 weeks, maybe give 8 weeks"): a request stands its training weeks at its row x this, rounded up
     reroll: 10, // balance-numbers.md "loot": a reroll is a formality price: D-1066's tile base, a Lv 1 merc's week (1 base WP x WP_TO_GOLD)
@@ -607,7 +607,7 @@ export const P = {
     // D-1099 points 13 to 15 (the designer: "just smooth it out so the formula is just simple like WP * effectiveness * [fixed number] for the
     // rarity", "lets aim for 300% at 21"): the Inn's and the Captive Market's ticket IR = this x the staff's base WP x the whole
     // Effectiveness (D-1101 point 6: 1 at 100%). Written by tools/balance-apply.mjs: 3 / (the Lv 21 row's base WP x its whole Effectiveness, toggles on)
-    ticketIrPerWp: 0.056, // balance-numbers.md "loot": D-1099 points 13 to 15, D-1100 point 12: k = INN_IR_TOP (the designer's +300% at Lv 21) / (the Lv 21 row's base WP x the building's whole Effectiveness, 1 at 100%, its toggles on at what they show; D-1101 point 6); was 0.054
+    ticketIrPerWp: 0.078, // balance-numbers.md "loot": D-1099 points 13 to 15, D-1100 point 12: k = INN_IR_TOP (the designer's +300% at Lv 21) / (the Lv 21 row's base WP x the building's whole Effectiveness, 1 at 100%; D-1101 point 6; no toggles, D-1103 point 1069); was 0.056 (with toggles)
     mercWp: [0, 1, 1.5, 2.05, 2.63, 3.22, 3.85, 4.72, 5.67, 6.7, 7.81, 9, 10.66, 12.46, 14.4, 16.48, 18.7, 22.14, 25.84, 29.8, 34.02, 38.5] as number[], // balance-numbers.md "key-table": the key table's Merc WP by level, base x (1 + the row's Effectiveness) (D-1094 point 30; index 0 unused)
     // D-1094 point 30 (captives.md section 2, "Organic skill XP"): the key table's weeks at each level (index L; balance-numbers.md "time",
     // the paper's D.weeks): a week of a Job gives its skill the bar at the merc's level / this, so a working merc reaches each level when it
@@ -1118,8 +1118,9 @@ innRows: [
     // Skill XP item's value (and its XP, which is its value) x this (45 gold, was 90)
     skillXpOneStar: 0.5,
     // D-1099 point 6 (the designer: "war room should instead add weight to the chosen row"): the weight a War Room lean adds to its row.
-    // D-1099 point 17 (the designer): a War Room lean triples its row's weight; the tier-4 Super lean upgrade makes it 5x (the Broker's Hall's lean 3x)
-    leanMult: 3, superLeanMult: 5,
+    // D-1099 point 17 (the designer): a War Room lean multiplies its row's weight; the tier-4 Super lean upgrade makes it 5x (the Broker's Hall's lean
+    // the same leanMult). D-1103 point 1070 (the designer: "make quest reward leans stronger. right now its 2x right? make it 4x."): 4, was 3
+    leanMult: 4, superLeanMult: 5,
     // D-1099 point 16 (the designer: easy 70%, medium 60%, hard 50%, nightmare 40% coin): a quest card's gold part, the share of its budget paid
     // in gold before its loot pull (the rest), by the card's tier, so the gold part and the pull's gold land on the share. Written by tools/balance-apply.mjs
     questGold: { easy: 0.7, medium: 0.6, hard: 0.5, nightmare: 0.4 } as Record<string, number>, // D-1100 (D-1099 point 16), the designer's: a reward pays this share of its budget in gold and gives the rest to the loot engine (easy 70%, medium 60%, hard 50%, nightmare 40%; a request easy's); the pull's own gold comes on top
@@ -1305,7 +1306,7 @@ innRows: [
     bandages: 0.15,          //   +15% of max HP over the quest (was 10%), this ÷ (fights − 1) more at each between-fight heal (on top of P.fight.healAfterFight); was 20% each
     whetstone: 0.15,         //   +15% damage all quest (was 10%, 25% before)
     jack: 0.15,              //   +15% max HP all quest (was 10%, 25% before)
-    map: 0.15,               // D-1103 (E-0387 build spec section 7, the T1 / T2 rule, +15% since point 321): its carrier checks at effective level × (1 + this); was +30% on the odds (D-0982)
+    map: 0.5,                // D-1103 point 1071 (the designer: "map effect should be +50% instead of +15% chance. it doesnt work like the others"): its carrier's check chance × (1 + this), at most the clamp's top; was +15% on the level (point 321), +30% on the odds before (D-0982)
     draughtBelow: 0.5, draughtHeal: 0.15, // R93: once a quest, below 50% HP, heals 15% of max HP (was 10%, point 321)
     saltsHp: 0.15,           // R93: once a quest, at 0 HP it stands up at 15% HP and takes no injury (was 10%, point 321)
     // R99 (Enemy Mods sections 3-5): the counters, squad-wide, all quest, carrier down or not, only on a quest with their mod.

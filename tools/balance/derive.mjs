@@ -1459,7 +1459,9 @@ function deriveOnce(C) {
   // (TOGGLE_SHOWN x their net, D-1024; roster ticketIr reads buildingEff), so the Lv 21 row's building runs at EFF + (TOGGLE_SHOWN - 1) x the
   // toggles' net; k gives INN_IR_TOP there (0.26 had assumed no toggles)
   // D-1101 point 6 (the designer: "inn: rarity use the whole eff ofc????"): E is the whole Effectiveness (1 at 100%), not its bonus
-  { const mE = L => 1 + EFF(L) + (T.TOGGLE_SHOWN - 1) * lerp(T.TOGGLES, L);
+  // D-1103 point 1069 (the designer: "inn and captive market: toggles on these buildings doesnt work, remove them"): neither building has
+  // toggles, so its whole Effectiveness is 1 + EFF(L)
+  { const mE = L => 1 + EFF(L);
     lo.ticketIrPerWp = r3(T.INN_IR_TOP / (BASE(T.MAX_LEVEL) * mE(T.MAX_LEVEL)));
     lo.innIr = [1, 6, 11, 16, 21].map(L => ({ L, b: BASE(L), E: mE(L), ir: lo.ticketIrPerWp * BASE(L) * mE(L) })); }
   // D-1173 (D-1103 points 680, 685-686): the captive route, a company that quests not at all, earns ROUTE_SHARE of the weekly quest's surplus

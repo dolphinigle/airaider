@@ -222,7 +222,7 @@ export function checkRules(D, C, ops) {
   // R64 (D-1129): the drops a loss keeps: none (every drop in the chest after the last fight), so the drops' keep is the odds
   for (const r of D.rows) { const q = r.wq; if (Math.abs(q.dropF - q.odds) > 1e-9 && q.loot.goods + q.loot.kind > 1e-12) bad('R64', `Lv ${r.L}: the drops' keep ${r2(q.dropF)} is not the odds ${q.odds}`, 'quest()'); }
   // R65: the leans
-  if (C.P.loot.leanMult !== 3 || C.P.loot.superLeanMult !== 5) bad('R65', 'a lean is not 3 (5)', 'P.loot.leanMult');
+  if (C.P.loot.leanMult !== 4 || C.P.loot.superLeanMult !== 5) bad('R65', 'a lean is not 4 (5)', 'P.loot.leanMult'); // D-1103 point 1070: 4, was 3
   // R66: item levels (D-1097): Raise from Lv 11, Annul and Add a skill at Lv 16, Skill XP from Lv 1; the 1★ Random and Specific Skill XP at half
   { const il = C.P.loot.itemLevel, min = k => Math.min(...Object.entries(il).filter(([f]) => f.startsWith(k)).flatMap(([, r]) => Object.values(r)));
     if (min('raise') !== 11 || min('annul') !== 16 || min('addSkill') !== 16 || min('skillXp') !== 1 || C.P.loot.skillXpOneStar !== 0.5) bad('R66', `item levels: Raise ${min('raise')}, Annul ${min('annul')}, Add ${min('addSkill')}, Skill XP ${min('skillXp')}; 1★ x${C.P.loot.skillXpOneStar}`, 'P.loot.itemLevel'); }
@@ -235,7 +235,7 @@ export function checkRules(D, C, ops) {
   // R67: a ticket's value by star
   if (C.P.loot.ticketValue.base !== 10 || C.P.loot.ticketValue.perStar !== 22.5) bad('R67', 'a ticket is not 10 + 22.5 a star', 'P.loot.ticketValue');
   // R70: the Inn's and the Captive Market's k at their whole Effectiveness
-  { const E = 1 + EFF(T.MAX_LEVEL) + (T.TOGGLE_SHOWN - 1) * lerp(T.TOGGLES, T.MAX_LEVEL) /* D-1101 point 6: the whole E */, ir = W('roster.ticketIrPerWp') * BASE(T.MAX_LEVEL) * E;
+  { const E = 1 + EFF(T.MAX_LEVEL) /* D-1101 point 6: the whole E; D-1103 point 1069: these buildings have no toggles */, ir = W('roster.ticketIrPerWp') * BASE(T.MAX_LEVEL) * E;
     if (Math.abs(ir - T.INN_IR_TOP) > 0.02 * T.INN_IR_TOP) bad('R70', `the Lv 21 Inn gives +${Math.round(ir * 100)}% (k ${W('roster.ticketIrPerWp')} x ${BASE(T.MAX_LEVEL)} x E ${r2(E)}), the designer's +${T.INN_IR_TOP * 100}%`, 'INN_IR_TOP'); }
   // R72 (also derive.mjs): the anchors
   if (!eqJ(T.RELIC_ANCHORS, { 11: { star: 1, n: 1 }, 16: { star: 3, n: 1 }, 21: { star: 5, n: 1 } }) || D.eff.relicsFrom !== 2) bad('R72', 'the relic anchors or the relics\' first tier moved', 'RELIC_ANCHORS');

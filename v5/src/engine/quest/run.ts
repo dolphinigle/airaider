@@ -35,8 +35,8 @@ export function goldMult(mercs: Merc[]): number {
  * clamped 1–99% (D-1103 point 790; was 5–95%). The Map: its carrier's level × (1 + P.items.map) (E-0387 build spec section 7: +10%, the T1 / T2 rule).
  */
 export function checkChance(m: Merc, skill: SkillName, questLevel: number, item?: string): number {
-  const q = P.quest, map = item && BATTLE_ITEM[item]?.effect === 'map' ? 1 + P.items.map : 1;
-  return clamp(q.checkAt + q.checkSlope * ((effLevel(m, skill) * map) / Math.max(1, questLevel) - 1), q.checkClamp[0]!, q.checkClamp[1]!);
+  const q = P.quest, map = item && BATTLE_ITEM[item]?.effect === 'map' ? 1 + P.items.map : 1; // D-1103 point 1071: the map lifts the chance, not the level
+  return clamp(map * clamp(q.checkAt + q.checkSlope * (effLevel(m, skill) / Math.max(1, questLevel) - 1), q.checkClamp[0]!, q.checkClamp[1]!), q.checkClamp[0]!, q.checkClamp[1]!);
 }
 
 /** D-0305, D-0308, D-0324: the engine sends the squad's merc with the highest D-0325 level (the best odds at any quest level), then squad order. */

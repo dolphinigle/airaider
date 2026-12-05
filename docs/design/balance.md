@@ -1701,12 +1701,6 @@ R18, R19.
 | Torture Chamber | Whips | T2 | leather (T1) | 5 | 3.30 | 6.92 | 11.87 |
 | Torture Chamber | Truth Serum | T3 | poison (T3) | 7.5 | - | 0.99 | 1.69 |
 | Torture Chamber | Shock | T4 | lightning essence (T4) | 10 | - | - | 0.82 |
-| Captive Market | Clean Smocks | T2 | basic clothes (T2) | 5 | 1.01 | 2.12 | 3.63 |
-| Captive Market | Washed for Sale | T3 | soap (T3) | 7.5 | - | 0.99 | 1.69 |
-| Captive Market | Dressed for Sale | T4 | fine clothes (T4) | 10 | - | - | 0.82 |
-| Inn | Free Grog | T2 | grog (T2) | 5 | 1.01 | 2.12 | 3.63 |
-| Inn | Ale | T3 | beer (T3) | 7.5 | - | 0.99 | 1.69 |
-| Inn | Feast | T4 | feast (T4) | 10 | - | - | 0.82 |
 | Reliquary | Polishing Balm | T2 | salve (T2) | 5 | 1.01 | 2.12 | 3.63 |
 | Reliquary | Blessed Wash | T3 | holy water (T3) | 7.5 | - | 0.99 | 1.69 |
 | Reliquary | Curio Cabinets | T4 | luxury furniture (T4) | 10 | - | - | 0.82 |

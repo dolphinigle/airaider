@@ -3438,42 +3438,6 @@
    "good": "lightning essence"
   },
   {
-   "building": "Captive Market",
-   "tier": 2,
-   "label": "Clean Smocks",
-   "good": "basic clothes"
-  },
-  {
-   "building": "Captive Market",
-   "tier": 3,
-   "label": "Washed for Sale",
-   "good": "soap"
-  },
-  {
-   "building": "Captive Market",
-   "tier": 4,
-   "label": "Dressed for Sale",
-   "good": "fine clothes"
-  },
-  {
-   "building": "Inn",
-   "tier": 2,
-   "label": "Free Grog",
-   "good": "grog"
-  },
-  {
-   "building": "Inn",
-   "tier": 3,
-   "label": "Ale",
-   "good": "beer"
-  },
-  {
-   "building": "Inn",
-   "tier": 4,
-   "label": "Feast",
-   "good": "feast"
-  },
-  {
    "building": "Training Ground",
    "tier": 2,
    "label": "Sparring",
@@ -6534,33 +6498,9 @@
      "tier": 1
     },
     {
-     "kind": "toggle",
-     "name": "Clean Smocks",
-     "tier": 2,
-     "consumes": [
-      "basic clothes"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Washed for Sale",
-     "tier": 3,
-     "consumes": [
-      "soap"
-     ]
-    },
-    {
      "kind": "special",
      "name": "Sharp notice",
      "tier": 3
-    },
-    {
-     "kind": "toggle",
-     "name": "Dressed for Sale",
-     "tier": 4,
-     "consumes": [
-      "fine clothes"
-     ]
     },
     {
      "kind": "special",
@@ -6760,33 +6700,9 @@
      "tier": 1
     },
     {
-     "kind": "toggle",
-     "name": "Free Grog",
-     "tier": 2,
-     "consumes": [
-      "grog"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Ale",
-     "tier": 3,
-     "consumes": [
-      "beer"
-     ]
-    },
-    {
      "kind": "special",
      "name": "Sharp notice",
      "tier": 3
-    },
-    {
-     "kind": "toggle",
-     "name": "Feast",
-     "tier": 4,
-     "consumes": [
-      "feast"
-     ]
     },
     {
      "kind": "special",
