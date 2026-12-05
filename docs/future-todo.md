@@ -661,3 +661,5 @@ The designer, verbatim: "add a todo for v5 where you need to playtest the quest 
 - **Enemy versions:** check what the art plan says about two versions of each enemy and male and female versions where they fit (the designer's recollection; enemy-art.md has enemy type x archetype x rank, and race and gender in the boss titles), and settle it with the designer before building.
 - **Misgendering:** every enemy line (names, pronouns in the quest text and the fight log, the Reward talk) reads one gender a foe has, the same as its art shows. Find where a foe's gender is dealt and where the text takes its pronoun, and make one source.
 - Measure on many seeds with the text UI and the Claude stand-ins (Haiku or Sonnet), then show the designer samples before and after.
+
+- **Old GUI tests failing on main (moved from now/4.md 2026-12-05):** `screens.mjs`, `starup.mjs`, `factions.mjs` (paper overflow, map painting), `items.mjs` (waits for the squad bar but the week opens on the paper), and past their room clicks `buy-up`, `food`, `pull`, `art-v2`, `popups`, `pens`, `inn`, `drag`; `contracts-save.ts` crashes. `pay.mjs` and `map-board.mjs` pass.
