@@ -506,9 +506,11 @@ The designer, verbatim: "(2) research menu needs to be reworked completely, spec
 
 ## FT-057 — Construction is animated
 
-**Status:** open, the real game (D-1103 point 779); v5: built (D-1190) · **Reported:** 2026-11-30
+**Status:** open, the real game (D-1103 points 779, 1023); v5: built (D-1190) · **Reported:** 2026-11-30
 
 The designer, verbatim: "add todo for real game, construction should be animated (if you can do in v5 too would be nice), .e.g construct then celebrate with sound or somthg" So building (and raising a tier) plays a short construction animation on the base, then a celebration with a sound.
+
+D-1103 point 1023 (2026-12-05), the designer, verbatim: "in v6 make sure to add animation for when you build foundation/dig too". So in v6 the foundation (digging out a room) plays its own construction beat, as a building does.
 
 ## FT-058 — Three AI calls a week: the run, the week's end, the week's start
 
