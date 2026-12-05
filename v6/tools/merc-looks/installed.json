@@ -380,6 +380,13 @@
     "drawnCm": 167.0,
     "source": "E-0450:catkin-woman/athletics-2"
   },
+  "catkin-woman/athletics-3": {
+    "base": "img/units/shared/catkin-woman/athletics-3",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 170.0,
+    "source": "E-0450:catkin-woman/athletics-3"
+  },
   "catkin-woman/cooking-1": {
     "base": "img/units/catkin-woman/cooking",
     "canvas": "stock",
@@ -1311,6 +1318,13 @@
     "cm": 176,
     "source": "E-0354:easterner-man/alchemy"
   },
+  "easterner-man/alchemy-3": {
+    "base": "img/units/shared/easterner-man/alchemy-3",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 180.0,
+    "source": "E-0450:easterner-man/alchemy-3"
+  },
   "easterner-man/alchemy-4": {
     "base": "img/units/shared/easterner-man/alchemy-4",
     "canvas": "v3",
@@ -1387,6 +1401,13 @@
     "canvas": "stock",
     "cm": 180,
     "source": "E-0354:easterner-man/intimidation"
+  },
+  "easterner-man/intimidation-2": {
+    "base": "img/units/shared/easterner-man/intimidation-2",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 170.63845111726374,
+    "source": "E-0450:easterner-man/intimidation-2"
   },
   "easterner-man/intimidation-3": {
     "base": "img/units/shared/easterner-man/intimidation-3",
@@ -1626,6 +1647,13 @@
     "canvas": "stock",
     "cm": 180,
     "source": "E-0354:easterner-man/survival"
+  },
+  "easterner-man/survival-5": {
+    "base": "img/units/shared/easterner-man/survival-5",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 174.0,
+    "source": "E-0450:easterner-man/survival-5"
   },
   "easterner-man/tailoring-1": {
     "base": "img/units/easterner-man/tailoring",
@@ -1941,6 +1969,13 @@
     "cm": 168,
     "drawnCm": 166.2904873956474,
     "source": "E-0450:easterner-woman/smithing-4"
+  },
+  "easterner-woman/smithing-5": {
+    "base": "img/units/shared/easterner-woman/smithing-5",
+    "canvas": "v3",
+    "cm": 167,
+    "drawnCm": 167.0,
+    "source": "E-0450:easterner-woman/smithing-5"
   },
   "easterner-woman/spirit-1": {
     "base": "img/units/easterner-woman/fae",
@@ -2715,6 +2750,13 @@
     "cm": 181,
     "source": "E-0354:northerner-man/doctor"
   },
+  "northerner-man/doctor-5": {
+    "base": "img/units/shared/northerner-man/doctor-5",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 188.30106485117938,
+    "source": "E-0450:northerner-man/doctor-5"
+  },
   "northerner-man/intimidation-1": {
     "base": "img/units/northerner-man/intimidation",
     "canvas": "stock",
@@ -3110,6 +3152,13 @@
     "cm": 170,
     "source": "E-0354:northerner-woman/lore"
   },
+  "northerner-woman/lore-4": {
+    "base": "img/units/shared/northerner-woman/lore-4",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 175.0,
+    "source": "E-0450:northerner-woman/lore-4"
+  },
   "northerner-woman/magic-1": {
     "base": "img/units/northerner-woman/fire-magic",
     "canvas": "stock",
@@ -3416,6 +3465,13 @@
     "canvas": "stock",
     "cm": 186,
     "source": "E-0354:orc-man/lore"
+  },
+  "orc-man/lore-2": {
+    "base": "img/units/shared/orc-man/lore-2",
+    "canvas": "v3",
+    "cm": 196,
+    "drawnCm": 196.0,
+    "source": "E-0450:orc-man/lore-2"
   },
   "orc-man/magic-1": {
     "base": "img/units/orc-man/fire-magic",
@@ -4658,6 +4714,13 @@
     "cm": 186,
     "source": "E-0354:westerner-man/athletics"
   },
+  "westerner-man/athletics-3": {
+    "base": "img/units/shared/westerner-man/athletics-3",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 178.0,
+    "source": "E-0450:westerner-man/athletics-3"
+  },
   "westerner-man/athletics-5": {
     "base": "img/units/shared/westerner-man/athletics-5",
     "canvas": "v3",
@@ -4867,6 +4930,13 @@
     "canvas": "stock",
     "cm": 180,
     "source": "E-0354:westerner-man/unorthodox-ranged"
+  },
+  "westerner-man/ranged-7": {
+    "base": "img/units/shared/westerner-man/ranged-7",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 183.0,
+    "source": "E-0450:westerner-man/ranged-7"
   },
   "westerner-man/roguery-1": {
     "base": "img/units/westerner-man/roguery",
