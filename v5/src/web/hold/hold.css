@@ -238,6 +238,8 @@ main.stagewrap.wide { position: relative; display: block; max-width: none; paddi
 .htg-t.on small { color: #a8f0a8; }
 .htg-t.short .k-toggle { outline: 2px solid #e5534b; }
 .htg-t.short small { color: #ff8a80; }
+.htg-t.locked .k-toggle { opacity: .5; filter: grayscale(1); } /* D-1103 point 1028: not bought yet, shown to plan by */
+.htg-t.locked small { color: #cfc3ab; }
 .htg-note { font-size: 12.5px; color: #f1e6d2; }
 /* point 955: the room plates and the Toggles layer's cards carry the overlay outline too */
 .hplate, .htg-card { text-shadow: var(--outline); }
