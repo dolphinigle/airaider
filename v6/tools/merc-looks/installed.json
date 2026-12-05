@@ -393,6 +393,13 @@
     "cm": 172,
     "source": "E-0354:catkin-woman/cooking"
   },
+  "catkin-woman/cooking-5": {
+    "base": "img/units/shared/catkin-woman/cooking-5",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 172.0,
+    "source": "E-0450:catkin-woman/cooking-5"
+  },
   "catkin-woman/crafting-1": {
     "base": "img/units/catkin-woman/crafting",
     "canvas": "stock",
@@ -437,6 +444,13 @@
     "canvas": "stock",
     "cm": 169,
     "source": "E-0354:catkin-woman/leadership"
+  },
+  "catkin-woman/leadership-4": {
+    "base": "img/units/shared/catkin-woman/leadership-4",
+    "canvas": "v3",
+    "cm": 160,
+    "drawnCm": 160.0,
+    "source": "E-0450:catkin-woman/leadership-4"
   },
   "catkin-woman/leadership-5": {
     "base": "img/units/shared/catkin-woman/leadership-5",
@@ -1081,6 +1095,13 @@
     "drawnCm": 174.0,
     "source": "E-0450:dragonkin-woman/intimidation-4"
   },
+  "dragonkin-woman/intimidation-5": {
+    "base": "img/units/shared/dragonkin-woman/intimidation-5",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 179.0,
+    "source": "E-0450:dragonkin-woman/intimidation-5"
+  },
   "dragonkin-woman/leadership-1": {
     "base": "img/units/dragonkin-woman/leadership",
     "canvas": "stock",
@@ -1195,6 +1216,13 @@
     "canvas": "stock",
     "cm": 173,
     "source": "E-0354:dragonkin-woman/nature"
+  },
+  "dragonkin-woman/nature-5": {
+    "base": "img/units/shared/dragonkin-woman/nature-5",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 175.0,
+    "source": "E-0450:dragonkin-woman/nature-5"
   },
   "dragonkin-woman/negotiation-1": {
     "base": "img/units/dragonkin-woman/negotiation",
@@ -4765,6 +4793,13 @@
     "cm": 180,
     "source": "E-0354:westerner-man/leadership"
   },
+  "westerner-man/leadership-2": {
+    "base": "img/units/shared/westerner-man/leadership-2",
+    "canvas": "v3",
+    "cm": 181,
+    "drawnCm": 181.0,
+    "source": "E-0450:westerner-man/leadership-2"
+  },
   "westerner-man/lore-1": {
     "base": "img/units/westerner-man/lore",
     "canvas": "stock",
@@ -5050,6 +5085,13 @@
     "canvas": "stock",
     "cm": 165,
     "source": "E-0354:westerner-woman/animal-handling"
+  },
+  "westerner-woman/animal-handling-5": {
+    "base": "img/units/shared/westerner-woman/animal-handling-5",
+    "canvas": "v3",
+    "cm": 165,
+    "drawnCm": 165.0,
+    "source": "E-0450:westerner-woman/animal-handling-5"
   },
   "westerner-woman/artistry-1": {
     "base": "img/units/westerner-woman/artistry",
@@ -5402,6 +5444,13 @@
     "drawnCm": 174.0,
     "source": "E-0450:westerner-woman/tailoring-3"
   },
+  "westerner-woman/tailoring-4": {
+    "base": "img/units/shared/westerner-woman/tailoring-4",
+    "canvas": "v3",
+    "cm": 161,
+    "drawnCm": 161.0,
+    "source": "E-0450:westerner-woman/tailoring-4"
+  },
   "wolfkin-man/alchemy-1": {
     "base": "img/units/wolfkin-man/alchemy",
     "canvas": "stock",
@@ -5677,11 +5726,25 @@
     "cm": 186,
     "source": "E-0354:wolfkin-man/roguery"
   },
+  "wolfkin-man/roguery-5": {
+    "base": "img/units/shared/wolfkin-man/roguery-5",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 189.0,
+    "source": "E-0450:wolfkin-man/roguery-5"
+  },
   "wolfkin-man/smithing-1": {
     "base": "img/units/wolfkin-man/smithing",
     "canvas": "stock",
     "cm": 189,
     "source": "E-0354:wolfkin-man/smithing"
+  },
+  "wolfkin-man/smithing-5": {
+    "base": "img/units/shared/wolfkin-man/smithing-5",
+    "canvas": "v3",
+    "cm": 197,
+    "drawnCm": 186.00104250853346,
+    "source": "E-0450:wolfkin-man/smithing-5"
   },
   "wolfkin-man/spirit-1": {
     "base": "img/units/wolfkin-man/fae",
@@ -5839,6 +5902,13 @@
     "canvas": "stock",
     "cm": 168,
     "source": "E-0354:wolfkin-woman/leadership"
+  },
+  "wolfkin-woman/leadership-2": {
+    "base": "img/units/shared/wolfkin-woman/leadership-2",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 168.0,
+    "source": "E-0450:wolfkin-woman/leadership-2"
   },
   "wolfkin-woman/leadership-5": {
     "base": "img/units/shared/wolfkin-woman/leadership-5",
