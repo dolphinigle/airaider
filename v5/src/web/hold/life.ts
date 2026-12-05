@@ -2,24 +2,27 @@
 // idle mercs lounge in a Morale room picked for the week (the Dormitory: the rest pose, elsewhere the leisure pose); the quest squad
 // stands in the War Room under a ⚔. A merc moved to another room walks there along the walking lines (F-32) and the stairs; every
 // 20-40 s one worker walks out for a break (a Morale room) or to admire a Prestige room, and back. The pure parts are here (who stands
-// where, the path, the picks) with the one RAF loop and the End week registry; Life.tsx draws them. Thralls draw no sprite (plan Q8).
+// where, the path, the picks) with the one RAF loop and the End week registry; Life.tsx draws them. D-1103 point 1085: thralls too, as
+// mercs: at their post when working, else resting in a cell (the Prison) or a Terror room picked for the week, their breaks there too.
 
 import { useEffect, useRef } from 'react';
 import type { GameState } from '../../engine/types';
 import { awayIds, slotOf, type Cell } from '../../engine/index';
-import { BUILDINGS } from '../../engine/data';
+import { BUILDINGS, DREADS, NEED_BUILDING } from '../../engine/data';
 
 export type Pt = [number, number];
 export type Pose = 'work' | 'rest' | 'leisure' | 'idle';
 /** One merc drawn in a room: the room's first cell, its pose, and its place among the room's bodies (i of n). */
-export interface Body { id: string; room: string; cell: Cell; pose: Pose; i: number; n: number; away: boolean }
+export interface Body { id: string; room: string; cell: Cell; pose: Pose; i: number; n: number; away: boolean; thrall?: boolean }
 
 export const SPEED = 80;                           // walkers, world units a second
 export const BREAK = { min: 20, max: 40, stay: 4 }; // seconds between breaks, and away on one
 
 const isMorale = (name: string): boolean => BUILDINGS[name]?.category === 'Morale';
 const isPrestige = (name: string): boolean => BUILDINGS[name]?.category === 'Prestige';
-const WAR_ROOM = 'War Room', DORM = 'Dormitory';
+const WAR_ROOM = 'War Room', DORM = 'Dormitory', PRISON = 'Prison';
+/** D-1103 point 1085: a thrall's rooms: its cell (the Prison) and the rooms serving its dreads (the Terror rooms). */
+const isTerror = (name: string): boolean => name === PRISON || (DREADS as readonly string[]).some(d => NEED_BUILDING[d as keyof typeof NEED_BUILDING] === name);
 
 /** A post's x in its room (0..1): one in the middle, more spread over .22-.78. */
 export const postX = (i: number, n: number): number => (n <= 1 ? 0.5 : 0.22 + (0.56 * i) / (n - 1));
@@ -39,7 +42,8 @@ export function lifeOf(s: GameState): Body[] {
   const away = new Set(awayIds(s)), job = new Map<string, string>();
   for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) for (const id of j.workers) if (!job.has(id)) job.set(id, b.name);
   const lounges = Object.keys(s.base.buildings).filter(n => isMorale(n) && built(n)).sort();
-  const at: { id: string; room: string; pose: Pose; away: boolean; rank: number }[] = [];
+  const at: { id: string; room: string; pose: Pose; away: boolean; rank: number; thrall?: boolean }[] = [];
+  const terrorRooms = Object.keys(s.base.buildings).filter(n => isTerror(n) && built(n)).sort();
   for (const m of s.roster.mercs) {
     const w = job.get(m.id);
     if (away.has(m.id)) { if (built(WAR_ROOM)) at.push({ id: m.id, room: WAR_ROOM, pose: 'idle', away: true, rank: 2 }); continue; }
@@ -47,10 +51,17 @@ export function lifeOf(s: GameState): Body[] {
     const room = resting.get(m.id) === s.week && built(DORM) ? DORM : loungeOf(lounges, s.week, m.id);
     if (room) at.push({ id: m.id, room, pose: room === DORM ? 'rest' : 'leisure', away: false, rank: 1 });
   }
+  for (const t of s.roster.thralls) { // point 1085: the same for a thrall; its rest is a cell or a Terror room
+    const w = job.get(t.id);
+    if (away.has(t.id)) { if (built(WAR_ROOM)) at.push({ id: t.id, room: WAR_ROOM, pose: 'idle', away: true, rank: 2, thrall: true }); continue; }
+    if (w && built(w)) { at.push({ id: t.id, room: w, pose: 'work', away: false, rank: 0, thrall: true }); continue; }
+    const room = loungeOf(terrorRooms, s.week, t.id);
+    if (room) at.push({ id: t.id, room, pose: room === PRISON ? 'rest' : 'idle', away: false, rank: 1, thrall: true });
+  }
   const out: Body[] = [];
   for (const room of new Set(at.map(x => x.room))) {
     const here = at.filter(x => x.room === room).sort((a, b) => a.rank - b.rank); // workers first, then the idle, then the squad
-    here.forEach((x, i) => out.push({ id: x.id, room, cell: slotOf(s, room)[0]!, pose: x.pose, i, n: here.length, away: x.away }));
+    here.forEach((x, i) => out.push({ id: x.id, room, cell: slotOf(s, room)[0]!, pose: x.pose, i, n: here.length, away: x.away, ...(x.thrall ? { thrall: true } : {}) }));
   }
   return out;
 }
@@ -91,7 +102,7 @@ export function along(p: Path, d: number): { at: Pt; dir: 1 | -1; stair: number 
 export function pickBreak(bodies: Body[], busy: ReadonlySet<string>, rooms: string[], rnd: () => number): { id: string; to: string } | null {
   const pool = bodies.filter(b => b.pose === 'work' && !b.away && !busy.has(b.id));
   if (!pool.length) return null;
-  const m = pool[Math.floor(rnd() * pool.length)]!, to = rooms.filter(r => r !== m.room && (isMorale(r) || isPrestige(r)));
+  const m = pool[Math.floor(rnd() * pool.length)]!, to = rooms.filter(r => r !== m.room && (m.thrall ? isTerror(r) : isMorale(r) || isPrestige(r))); // point 1085: a thrall's break is a cell or a Terror room
   return to.length ? { id: m.id, to: to[Math.floor(rnd() * to.length)]! } : null;
 }
 

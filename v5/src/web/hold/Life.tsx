@@ -48,7 +48,7 @@ export function useLife({ s, fr, items, on, breaks, root }: { s: GameState; fr: 
   const [brk, setBrk] = useState<Brk | null>(null);
   const live = useRef({ fr, flights, bodies, brk }); live.current = { fr, flights, bodies, brk };
   const walk = (a: Spot, b: Spot): Path | null => pathTo(f => walkLine(live.current.fr, f), live.current.flights, a, b);
-  const mercs = useMemo(() => new Map(s.roster.mercs.map(m => [m.id, m])), [s]);
+  const mercs = useMemo(() => new Map([...s.roster.mercs, ...s.roster.thralls].map(m => [m.id, m])), [s]); // point 1085: thralls drawn too
 
   // a merc whose room changed this week walks from its last spot to its new one
   useEffect(() => {

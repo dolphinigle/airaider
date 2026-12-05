@@ -127,7 +127,7 @@ function Bio({ m, send }: { m: Merc; send?: Send }) {
   const line = [m.backstory, m.persona && !/[.!?]$/.test(m.persona) ? `${m.persona}.` : m.persona].filter(Boolean).join(' '); // D-0619: the Persona is a phrase, a full stop joins it
   if (!line) return null;
   // D-1103 point 1047: the bio takes a pencil like the other lines (the persona stays the recruit call's)
-  const edit = !!send && !m.captive && !m.thrall;
+  const edit = !!send && !m.captive; // D-1103 point 1086: a thrall edits its bio as a merc does
   return <p className="mc-bio" data-testid="merc-bio" {...tip([m.backstory, m.persona])}>{edit ? <Edit m={m} field="bio" send={send!} what="bio" initial={m.backstory}>{line}</Edit> : line}</p>;
 }
 
