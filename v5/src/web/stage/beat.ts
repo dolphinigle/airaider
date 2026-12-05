@@ -36,7 +36,7 @@ export interface AttackSpec {
   ability?: string; // shown over the attacker on use (point 165)
   key?: string | number; // the caller's id for this action, handed back on its hit and kill cues (D-1116)
 }
-export interface BeatHost extends World { stop: number; shakeA: number; push: { x: number; y: number; a: number; a0: number } | null; whiteA: number; slow: number; finish?(target: string, actor: string): void; sound(n: SoundName, volume?: number): void; cue(name: string, data: any): void }
+export interface BeatHost extends World { stop: number; shakeA: number; push: { x: number; y: number; a: number; a0: number } | null; whiteA: number; slow: number; finish?(target: string, actor: string, at?: number[]): void; sound(n: SoundName, volume?: number): void; cue(name: string, data: any): void }
 
 const itemEnd = (it: FxItem | null | undefined): number[] | undefined => (it ? it[END[it.shape]!] : undefined);
 
@@ -142,6 +142,9 @@ export class FightBeat {
     }
     const dir = A.f;
     if (p.n > 1) at(Math.min(...p.tc), () => { this.impact(p.center, null, 1 + 0.45 * (p.n - 1), dir); if (p.kind === 'bomb') sc.sound('bomb'); });
+    // D-1103 point 1048: the boss's killing blow: slow motion from the release into the hit, then the finisher freezes on the impact
+    const bossAt = p.Ts.findIndex((u: Actor, i: number) => u.boss && u.side !== 'squad' && p.cfg.hits[i]?.kill);
+    if (bossAt >= 0) at(p.T, () => { sc.slow = Math.max(sc.slow, (p.tc[bossAt] - p.T) / 350 + 0.05); });
     p.Ts.forEach((u: Actor, i: number) => at(p.tc[i], () => this.hitTarget(u, i, dir)));
     at(p.endHold, () => this.afterHold());
   }
@@ -176,7 +179,8 @@ export class FightBeat {
     if (hit.hp !== undefined && u.bars) u.bars.hp = hit.hp;
     if (out !== 'immune') { sc.sound(out === 'blocked' ? 'hit-metal' : HIT_SOUND[u.S.material] ?? 'hit-flesh'); sc.sound(p.tier === 'big' ? 'hit-big' : p.tier === 'medium' ? 'hit-medium' : 'hit-small', 0.6); }
     if (out === 'crit') sc.sound('crit');
-    if (i === 0) { sc.stop = STOP[p.tier as Tier]; p.A.jolt = Math.max(p.A.jolt, SHAKE[p.tier as Tier]); if (PUSH[p.tier as Tier]) p.A.punch = Math.max(p.A.punch, PUSH[p.tier as Tier]); if (out === 'crit') sc.whiteA = 0.45; } // D-1103 point 316: the attacker and the hit unit punch in size, never the whole world
+    if (hit.kill && u.boss && u.side !== 'squad') sc.finish?.(u.id, p.A.id, h); // point 1048: frozen on the impact: the boss in its hurt pose, the merc mid-attack
+    if (i === 0) { sc.stop = Math.max(sc.stop, STOP[p.tier as Tier]); p.A.jolt = Math.max(p.A.jolt, SHAKE[p.tier as Tier]); if (PUSH[p.tier as Tier]) p.A.punch = Math.max(p.A.punch, PUSH[p.tier as Tier]); if (out === 'crit') sc.whiteA = 0.45; } // D-1103 point 316: the attacker and the hit unit punch in size, never the whole world
     const ap = p.cfg.applies; if (!ap || ap === 'none' || out === 'immune' || out === 'blocked' || hit.kill) return;
     const c = u.P(u.fr('hurt').points.chest, 'hurt'), fh = u.figH();
     if (ap === 'dot') { const [type] = DOT_TYPE[p.el as Element]; if (p.el === 'Physical') fx.debris('flesh', c[0], c[1], 1.4, dir); else fx.burst(p.el, c[0], c[1], 0.45, { unit: u, dir }); if (type === 'embers') for (let k = 0; k < 6; k++) fx.p({ kind: 'glowp', x: c[0] + rnd(-15, 15), y: c[1] + rnd(-20, 20), vx: 0, vy: -50, life: 0.5, color: EL.Fire, size: 10 }); sc.sound('debuff-poison'); }
@@ -199,7 +203,6 @@ export class FightBeat {
         sc.fx.decal(u.x, sc.gy, u.figH() * 0.45, pool, 0.75, 600); // the fallen stay where they fell; the walk clears them
         sc.sound(u.side === 'squad' ? 'merc-downed' : u.boss ? 'boss-death' : 'kill');
         if (p.tier === 'big') sc.slow = 0.5; // slow motion on the kill (point 183)
-        if (u.boss && u.side !== 'squad') sc.finish?.(u.id, A.id); // D-1103 point 1046: the boss's fall is the fight's big moment
         sc.cue('kill', { target: u.id, actor: p.A.id, key: p.cfg.key });
         return;
       }

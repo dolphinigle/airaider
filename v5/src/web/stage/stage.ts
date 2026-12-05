@@ -62,11 +62,12 @@ export class Stage implements BeatHost {
   clock = 0; clockTo = 0; stop = 0; shakeA = 0; push: BeatHost['push'] = null; whiteA = 0; slow = 0; speed = 1; paused = false;
   /** D-1103 point 1046 (the designer: "when you kill the boss should be animated more dramatically" / "eh big freeze frame, darken the
    *  background, add outer border, etc"): the boss finisher's clock in real seconds (null: none). */
-  private fin: { t: number } | null = null;
+  private fin: { t: number; at: number[] | null } | null = null;
   /** The boss finisher: a long freeze frame with a white flash and a shake, then slow motion; the background darkens behind the units, a
    *  gold border frames the screen and the banner reads BOSS DEFEATED, all fading out at its end. */
-  finish(_target: string, _actor: string): void {
-    this.fin = { t: 0 };
+  finish(target: string, _actor: string, at?: number[]): void { // D-1103 point 1048: called on the killing blow's impact, the camera on it
+    this.fin = { t: 0, at: at ?? null };
+    const u = this.actors.get(target); if (u) u.flash = Math.min(u.flash, 0.3); // the hit's white flash would hold through the freeze and wash the boss out
     this.stop = Math.max(this.stop, FIN.freeze * 1000); this.slow = Math.max(this.slow, FIN.freeze + FIN.slow);
     this.whiteA = Math.max(this.whiteA, 0.75); this.shakeA = Math.max(this.shakeA, 14);
   }
@@ -430,9 +431,16 @@ export class Stage implements BeatHost {
     c.setTransform(s * Z, 0, 0, s * Z, this.ox, this.oy);
     if (this.hud) for (const u of units) u.drawHud(c, this.clock);
     this.fx.drawTexts(c);
-    if (fa > 0) { logical(); this.drawFinish(c, fa); }
     c.restore();
+    if (fa > 0) { this.zoomFinish(c, fa); logical(); this.drawFinish(c, fa); }
     if (this.whiteA > 0) { c.setTransform(1, 0, 0, 1, 0, 0); c.globalCompositeOperation = 'lighter'; c.globalAlpha = this.whiteA; c.fillStyle = '#ffffff'; c.fillRect(0, 0, this.cv.width, this.cv.height); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over'; }
+  }
+  /** D-1103 point 1048: the camera pushed in on the impact: the frame drawn so far, cropped around the hit and scaled up (up to 1.22x). */
+  private zoomFinish(c: CanvasRenderingContext2D, a: number): void {
+    const at = this.fin?.at, z = 1 + 0.22 * a; if (!at || z < 1.005) return;
+    const cw = this.cv.width, ch = this.cv.height, k = this.scale * Z, fx = this.ox + at[0]! * k, fy = this.oy + at[1]! * k;
+    const sw = cw / z, sh = ch / z, sx = clamp(fx - sw / 2, 0, cw - sw), sy = clamp(fy - sh / 2, 0, ch - sh);
+    c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = 'copy'; c.drawImage(this.cv, sx, sy, sw, sh, 0, 0, cw, ch); c.restore();
   }
   /** The finisher's frame: a gold border with a red glow inside it, corner marks, and the banner popping in. */
   private drawFinish(c: CanvasRenderingContext2D, a: number): void {
