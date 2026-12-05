@@ -22,6 +22,7 @@ export interface ArtInput {
   persona: string;
   bio: string;             // the backstory, never rewritten (D-1216)
   lore?: string;           // the player's own line (D-1216)
+  edits?: { body?: string; face?: string; details?: string }; // D-1103 point 1044: the player's rewrite of the written look (a splash or sprites redraw draws it)
   workSkills: string[];    // the trade (job) first, then its other work skills by star
   body: string;            // the dealt art body (hunk, curvy, ...)
   heightCm: number;
@@ -65,6 +66,7 @@ export function artInput(m: Merc): ArtInput {
     personality: of('personality').map(t => t.name),
     archetypes: m.archetypes ?? [], persona: m.persona ?? '', bio: m.backstory,
     ...(m.lore ? { lore: m.lore } : {}),
+    ...(m.lookEdits ? { edits: { ...m.lookEdits } } : {}),
     workSkills: [job, ...held],
     body: m.body ?? dealt?.body ?? '', heightCm: m.heightCm ?? dealt?.heightCm ?? 170,
     bulge: dealt ? !!dealt.bulge : !!m.bulge,

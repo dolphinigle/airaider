@@ -14,7 +14,7 @@ import { unitRef } from './screens/common';
 
 export type Out = (line: string) => void;
 type Field = Extract<Command, { t: 'edit' }>['field'];
-const FIELDS: readonly Field[] = ['name', 'height', 'archetype', 'lore', 'title', 'body', 'background', 'backgroundShown', 'styleShown']; // D-1103 point 1002: body type, and what the background and style are shown as
+const FIELDS: readonly Field[] = ['name', 'height', 'archetype', 'lore', 'title', 'body', 'background', 'backgroundShown', 'styleShown', 'lookBody', 'lookFace', 'lookDetails']; // D-1103 point 1002: body type, and what the background and style are shown as
 
 /** A unit named on the command line: its roster number (`m1`, or `1`), a thrall's (`th1`), a captive's id, or its name. */
 export function unitArg(s: GameState, key: string): Merc | undefined {
@@ -39,7 +39,7 @@ const show = (s: GameState, out: Out): void => out(renderScreen(s, textChoices(s
 export function editCmd(s: GameState, args: string[], out: Out): GameState {
   const [who = '', field = '', ...words] = args, m = unitArg(s, who);
   if (!m) { out(NOT_FOUND(who)); return s; }
-  if (!(FIELDS as readonly string[]).includes(field)) { out('! edit <unit> name|height|archetype|lore|title|body|background|backgroundShown|styleShown <text...> (an archetype takes one or two, comma-separated; an empty lore clears it; body: one of its body types; background: one of the backgrounds; backgroundShown, styleShown: what it is shown as, empty for its own name)'); return s; }
+  if (!(FIELDS as readonly string[]).includes(field)) { out('! edit <unit> name|height|archetype|lore|title|body|background|backgroundShown|styleShown|lookBody|lookFace|lookDetails <text...> (an archetype takes one or two, comma-separated; an empty lore clears it; body: one of its body types; background: one of the backgrounds; backgroundShown, styleShown: what it is shown as, empty for its own name)'); return s; }
   const r = step(s, { t: 'edit', merc: m.id, field: field as Field, value: words.join(' ') });
   for (const e of r.events) out(eventLine(e));
   s = onCard(r.state, m);
@@ -70,7 +70,7 @@ export async function liveArtTools(): Promise<ArtTools> {
 }
 
 const READ_SOURCE: Record<string, string> = { luna: 'Luna read the height', haiku: 'Haiku read the height', alpha: 'the height came from the figure’s outline' };
-const PARTS = ['look', 'sprites'] as const;
+const PARTS = ['look', 'sprites', 'splash'] as const; // splash: D-1103 point 1044
 
 /**
  * `regen <unit> look|sprites`: redraw a merc's art (not a thrall's or a captive's: their art is fixed, D-0911), D-1103 point 915's two
@@ -83,13 +83,14 @@ export async function regenCmd(s: GameState, args: string[], out: Out, tools: ()
   if (!m) { out(NOT_FOUND(who)); return s; }
   if (m.thrall || m.captive) { out(`! ${m.name} is a ${m.thrall ? 'thrall' : 'captive'}: only a merc's art can be redrawn (thralls and captives keep their art).`); return s; }
   const ref = unitRef(s, m);
-  if (!(PARTS as readonly string[]).includes(part)) { out(`! regen ${ref} look|sprites: look redraws the look, splash and faces (keeping the sprites); sprites redraws the poses and sprites (keeping the look and splash).`); return s; }
+  if (!(PARTS as readonly string[]).includes(part)) { out(`! regen ${ref} look|sprites|splash: look redraws the look, splash and faces (keeping the sprites); sprites redraws the poses and sprites (keeping the look and splash); splash redraws the splash and faces from the written look as it reads now, your edits included (keeping the look and sprites).`); return s; }
   if (m.artNew) { out(`! New art already waits for ${m.name}: \`art ${ref} new\` or \`art ${ref} old\` first.`); return s; }
   const set = localSetBase(m), keeps = (!!m.artSet && !!m.look?.spec) || !!set; // point 923: a merc on the shared set art poses the set's look
-  if (part === 'sprites' && !keeps) { out(`! ${m.name} has no drawn look to pose yet: \`regen ${ref} look\` first (it keeps the sprites).`); return s; }
+  if ((part === 'sprites' || part === 'splash') && !keeps) { out(`! ${m.name} has no drawn look to ${part === 'splash' ? 'draw again' : 'pose'} yet: \`regen ${ref} look\` first (it keeps the sprites).`); return s; }
   const t = await tools();
   if (t.missing.length || !t.key) { out(`Art drawing is off: ${t.missing.join(', ') || 'no OpenAI key'}.`); return s; }
-  out(part === 'sprites' ? `Redrawing ${m.name}'s poses and sprites (the look and splash stay): about 2 minutes, about $0.04`
+  out(part === 'splash' ? `Redrawing ${m.name}'s splash and faces from the written look${m.lookEdits ? ' (your edits on it)' : ''} (the look and sprites stay): about 1 minute, about $0.02`
+    : part === 'sprites' ? `Redrawing ${m.name}'s poses and sprites (the look and splash stay): about 2 minutes, about $0.04`
     : keeps ? `Redrawing ${m.name}'s look and splash (the sprites stay): about 1 minute, about $0.02`
       : `Redrawing ${m.name}: a new look, splash and sprites: about 2 minutes, about $0.06`);
   let r: RegenResult;
@@ -104,7 +105,7 @@ export async function regenCmd(s: GameState, args: string[], out: Out, tools: ()
   for (const e of res.events) out(eventLine(e));
   s = onCard(res.state, m);
   show(s, out);
-  out(`New art: ${r.art.base} (folder ${r.run}) · cost $${r.art.costUsd.toFixed(3)} · ${r.part === 'look' ? 'the sprites are the current ones' : READ_SOURCE[r.readSource ?? ''] ?? 'no height read reported'}`);
+  out(`New art: ${r.art.base} (folder ${r.run}) · cost $${r.art.costUsd.toFixed(3)} · ${r.part === 'look' || r.part === 'splash' ? 'the sprites are the current ones' : READ_SOURCE[r.readSource ?? ''] ?? 'no height read reported'}`);
   out(r.art.checks.ok ? 'Checks: all passed' : `Checks: ${r.art.checks.flags.join('; ') || 'failed'} (some frames may be cut off; you can redraw again)`);
   out(`Type \`art ${ref} new\` to keep it or \`art ${ref} old\` to keep the old art.`);
   return s;

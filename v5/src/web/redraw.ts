@@ -28,9 +28,9 @@ const fail = (id: string, name: string, text: string): void => {
  * D-1103 point 915: the redraw's two parts. 'look' draws the look and the splash with faces and keeps the current sprites (a merc on
  * shared art keeps the set's, point 927); 'sprites' writes new poses on the current look and draws the sheet from the current splash.
  */
-export type RedrawPart = 'look' | 'sprites';
+export type RedrawPart = 'look' | 'sprites' | 'splash'; // 'splash': D-1103 point 1044, the splash and faces again from the kept written look (the player's edits on it), no writer
 /** Whether a part can run for the merc: 'sprites' needs its own kept look and art, or the shared set it shows (D-1103 point 923). */
-export const canRedraw = (m: Merc, part: RedrawPart): boolean => part === 'look' || canPose(m);
+export const canRedraw = (m: Merc, part: RedrawPart): boolean => part === 'look' || canPose(m); // 'sprites' and 'splash' keep a drawn look
 
 /** Start redrawing a merc (no-op while its redraw runs). `send` and `week` deliver the result; an open card refreshes them (bindRedraw). */
 export async function startRedraw(m: Merc, week: number, send: (c: Choice) => void, part: RedrawPart = 'look', base = '/ai'): Promise<void> {

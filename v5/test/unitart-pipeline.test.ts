@@ -9,7 +9,7 @@ import { afterAll, describe, expect, it } from 'vitest';
 import { editImage, generateImage, imageUsd, textUsd, type Fetch } from '../src/ai/images';
 import { EventEmitter } from 'node:events';
 import { PassThrough } from 'node:stream';
-import { getJob, isSplashFlag, partFor, pruneJobs, regenerate, setLook, setSprites, SHEET_FILES, SPLASH_FILES, startJob, STEP_LABELS, STEPS, type RegenResult } from '../server/unitart';
+import { getJob, isSplashFlag, partFor, pruneJobs, regenerate, setLook, setSprites, setWrittenLook, SHEET_FILES, SPLASH_FILES, startJob, STEP_LABELS, STEPS, type RegenResult } from '../server/unitart';
 import type { AiCallRecord } from '../src/ai/types';
 import type { ArtSpec } from '../src/unitart/build';
 import { e0429Input, json, RAW } from './unitart/helpers';
@@ -260,6 +260,31 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
     expect(readdirSync(run).filter(x => x.endsWith('.webp'))).toHaveLength(19);
     expect(r.art.drawnCm).toBe(setSprites(SET)!.cm);
     expect(partFor('look', undefined, 'img/units/catkin-man/no-such-key')).toBe('full');
+  }, 180_000);
+
+  it('D-1103 point 1044: splash only: no writer, the kept look with the player\'s edits draws the splash; the sprites stay; on the shared art too', async () => {
+    expect(full).toBeDefined();
+    const old = join(dir, full!.run.split('/').pop()!);
+    const { f, asked } = stubFetch(answer(), ...images());
+    const steps: string[] = [], edited = { ...input, edits: { face: 'silver fur with a black mask, amber eyes' } };
+    const r = await regenerate(edited, { key: KEY, dir, fetch: f, seed: 47, part: 'splash', current: { art: full!.art, look: full!.look }, onStep: (_n, _of, l) => steps.push(l), ...cut });
+    expect(r.part).toBe('splash');
+    expect(steps).toEqual(STEP_LABELS.splash);
+    expect(asked.map(a => a.url.split('/').pop())).toEqual(['generations']); // no writer call
+    expect((r.look.spec as { face?: string }).face).toBe('silver fur with a black mask, amber eyes');
+    const run = join(dir, r.run.split('/').pop()!);
+    expect(readFileSync(join(run, 'prompts.txt'), 'utf8')).toContain('silver fur with a black mask, amber eyes');
+    for (const x of SHEET_FILES) if (existsSync(join(old, x))) expect(readFileSync(join(run, x)).equals(readFileSync(join(old, x)))).toBe(true);
+    expect(r.art.drawnCm).toBe(full!.art.drawnCm);
+    // the shared art: the set's spec is the kept look, its sprites stay
+    const SET = 'img/units/easterner-woman/alchemy', shared = stubFetch(answer(), ...images());
+    const s2 = await regenerate(input, { key: KEY, dir, fetch: shared.f, seed: 48, part: 'splash', set: SET, ...cut });
+    expect(shared.asked.map(a => a.url.split('/').pop())).toEqual(['generations']);
+    expect((s2.look.spec as { body?: string }).body).toBe(setWrittenLook(SET)!.body);
+    // no kept look and no set: refused before any call
+    const none = stubFetch(answer(), ...images());
+    await expect(regenerate(input, { key: KEY, dir, fetch: none.f, part: 'splash' })).rejects.toThrow(/^Redraw the look and splash first/);
+    expect(none.asked).toEqual([]);
   }, 180_000);
 
   it('poses and sprites without a kept look is refused before any call; a failed image call is logged as a fallback', async () => {

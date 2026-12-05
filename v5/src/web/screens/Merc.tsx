@@ -453,7 +453,7 @@ function CaptiveCard({ s, cs, send, m }: Cs & { m: Merc }) {
           <EpithetLine m={m} send={send} />
           <Bio m={m} />
           <WhoLines m={m} send={send} />
-          <LookLine m={m} />
+          <LookLine m={m} send={send} />
           <Attrs m={m} />
           <Skills s={s} cs={cs} send={send} m={m} />
           <Traits s={s} m={m} />
@@ -585,7 +585,7 @@ export function MercSheet({ s, cs, send, act, m }: Cs & { act: (cmd: Command) =>
             <Panel icon="📜" title="Story" cls="mc-p-story">
               <Bio m={m} />
               <WhoLines m={m} send={send} />
-              <LookLine m={m} />
+              <LookLine m={m} send={send} />
               <p className="note small" data-testid="merc-origin" {...tip(['Origin', 'the faction this unit comes from: flavour'])}>Origin: {originText(s, m)}</p>
             </Panel>
             </div>

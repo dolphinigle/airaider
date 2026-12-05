@@ -44,13 +44,14 @@ export const SET_BASE = /^img\/units\/(shared\/)?([a-z]+-(?:man|woman))\/([a-z0-
 /** Where the run folders go: $UNIT_ART_DIR, else v5/public/img/gen (gitignored; a link to the assets folder on the designer's machine). */
 export const artDir = (): string => process.env.UNIT_ART_DIR ?? resolve(HERE, '../public/img/gen');
 /** D-1103 point 915: the whole redraw, or one of its two parts (each button's). */
-export type RegenPart = 'full' | 'look' | 'sprites';
+export type RegenPart = 'full' | 'look' | 'sprites' | 'splash'; // 'splash': D-1103 point 1044, the splash and faces from the kept written look (the player's edits on it), no writer; the sprites stay
 const CUT_ALL = ['Cutting', 'Checking', 'Reading height', 'Scaling the frames', 'Checking the images', 'Reading effects'];
 /** Each part's step labels, in order (cut.py's are relayed from its STEP lines). */
 export const STEP_LABELS: Record<RegenPart, string[]> = {
   full: ['Choosing ideas', 'Writing the look', 'Drawing splash and faces', 'Drawing the sprite sheet', ...CUT_ALL, 'Saving'],
   look: ['Choosing ideas', 'Writing the look', 'Drawing splash and faces', 'Cutting', 'Checking', 'Checking the images', 'Keeping the sprites', 'Saving'],
   sprites: ['Choosing ideas', 'Writing the poses', 'Drawing the sprite sheet', ...CUT_ALL, 'Saving'],
+  splash: ['Choosing ideas', 'Reading the look', 'Drawing splash and faces', 'Cutting', 'Checking', 'Checking the images', 'Keeping the sprites', 'Saving'],
 };
 export const STEPS = STEP_LABELS.full.length;
 const FRAMES = ['idle', 'idle-b', 'leisure', 'rest', 'rest-b', 'serious', 'hurt', 'celebrate', 'work', 'work-b', 'walk', 'walk-b', 'windup', 'attack'];
@@ -124,6 +125,7 @@ export function regenerate(input: ArtInput, o: RegenOpts): Promise<RegenResult> 
  *  reuse the stock sprite"); with neither it draws everything. 'sprites' needs a kept look and art, or the set. */
 export function partFor(want: RegenPart | undefined, current: RegenOpts['current'], set?: string): RegenPart {
   if (want === 'sprites') return 'sprites';
+  if (want === 'splash') return 'splash'; // point 1044: needs a kept look and sprites, checked in the run
   return want === 'look' && (current?.art || (set && setSprites(set))) ? 'look' : 'full';
 }
 function installedLookByBase(base: string): InstalledLook | undefined {
@@ -198,13 +200,29 @@ function setSplash(base: string, run: string): void {
   if (r.status !== 0 || !existsSync(join(run, 'splash.png'))) throw new Error(`The shared art's reference could not be made: ${(r.stderr ?? '').trim().split('\n').pop() || `exit ${r.status}`}`);
 }
 
+/** D-1103 point 1044: the kept look with the player's rewrite of its written look (body, face, details) over its spec; unchanged without edits. */
+export function withEdits(look: UnitLook, edits: ArtInput['edits']): UnitLook {
+  const e = Object.fromEntries(Object.entries(edits ?? {}).filter(([, v]) => typeof v === 'string' && v.trim()));
+  return Object.keys(e).length ? { ...look, spec: { ...look.spec, ...e } } : look;
+}
+/** D-1103 point 1044: the written look a merc's shared art was drawn from (its spec's body, face and details), for the card. */
+export function setWrittenLook(base: string): { body: string; face: string; details?: string } | null {
+  try {
+    const sp = setLook(base).spec as Record<string, unknown>;
+    return typeof sp.body === 'string' && typeof sp.face === 'string' ? { body: sp.body, face: sp.face, ...(typeof sp.details === 'string' && sp.details ? { details: sp.details } : {}) } : null;
+  } catch { return null; }
+}
+
 async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult> {
   const f = o.fetch ?? fetch, t0 = Date.now(), dir = o.dir ?? artDir(), part = partFor(o.part, o.current, o.set);
   // point 923: a merc on the shared set art poses the set's look (its spec and pictures), when the GUI names the set; point 927: or keeps its sprites
-  const fromSet = part !== 'full' && !o.current?.art && o.set ? o.set : '', setSp = part === 'look' && fromSet ? setSprites(fromSet) : null;
-  const cur: { art?: ArtSet; look?: UnitLook } | undefined = fromSet && part === 'sprites' ? { look: setLook(fromSet) } : o.current, curSpec = cur?.look?.spec as unknown as ArtSpec | undefined;
+  const keepsSprites = part === 'look' || part === 'splash'; // point 1044: the splash part keeps the sprites as the look part does
+  const fromSet = part !== 'full' && !o.current?.art && o.set ? o.set : '', setSp = keepsSprites && fromSet ? setSprites(fromSet) : null;
+  const cur0: { art?: ArtSet; look?: UnitLook } | undefined = fromSet && (part === 'sprites' || part === 'splash') ? { look: setLook(fromSet) } : o.current;
+  const cur = cur0?.look ? { ...cur0, look: withEdits(cur0.look, input.edits) } : cur0, curSpec = cur?.look?.spec as unknown as ArtSpec | undefined; // point 1044: the player's edits on the kept look
   if (part === 'sprites' && (!(cur?.art || fromSet) || !cur?.look || !curSpec?.poses)) throw new Error('Redraw the look and splash first: there is no drawn look to pose');
-  const from = part === 'full' || fromSet ? '' : currentRun(dir, cur!.art!, part === 'look' ? 'u-idle.webp' : 'splash.png');
+  if (part === 'splash' && (!cur?.look || !curSpec?.body || !(cur.art || setSp))) throw new Error('Redraw the look and splash first: there is no written look to draw again');
+  const from = part === 'full' || fromSet ? '' : currentRun(dir, cur!.art!, keepsSprites ? 'u-idle.webp' : 'splash.png');
   try { mkdirSync(dir, { recursive: true }); } catch { /* a link to a folder that is there */ }
   const name = `${input.id.replace(/[^A-Za-z0-9_-]/g, '')}-${Date.now().toString(36)}`, run = join(dir, name);
   mkdirSync(run, { recursive: true });
@@ -285,7 +303,13 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
     let look: UnitLook, pSplash = '', pSheet = '', prompts = '';
 
     step(STEP_LABELS[part][1]!);
-    if (part === 'sprites') {
+    if (part === 'splash') { // point 1044: no writer: the kept spec (with the player's edits) draws the splash and faces again
+      const checked = checkSpec(curSpec!, deal);
+      look = { ...cur!.look!, spec: checked.spec as unknown as Record<string, unknown> };
+      pSplash = splashPrompt(checked.spec);
+      prompts = `== splash (the kept look${input.edits ? ', the player\'s edits on it' : ''})\n${pSplash}\n`;
+      save(run, 'look.json', { look, check: checked.check, deal });
+    } else if (part === 'sprites') {
       const cl = cur!.look!.look, w = renderPoses(input, deal, { look: cl.look, clothes: cl.clothes, gear: cl.gear, body: curSpec!.body });
       const b = buildPoses(input, deal, await write('poses', w, 'The pose writer'), cur!.look!), checked = checkSpec(b.spec, deal);
       // the splash and faces are drawn already: the check's fallbacks never change them
@@ -310,23 +334,23 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
       step('Drawing splash and faces');
       splash = await image('splash', 'The splash and faces', pSplash, SPLASH_SIZE, () => generateImage(o.key, pSplash, f), 'splash.png');
     }
-    if (part !== 'look') {
+    if (!keepsSprites) {
       step('Drawing the sprite sheet');
       await image('sheet', 'The sprite sheet', pSheet, SHEET_SIZE, () => editImage(o.key, pSheet, [readFileSync(TEMPLATE), splash], SHEET_SIZE, f), 'sheet.png');
     }
 
-    const report = await runCut(run, input, o, step, part === 'full' ? 'all' : part === 'look' ? 'splash' : 'sheet');
+    const report = await runCut(run, input, o, step, part === 'full' ? 'all' : keepsSprites ? 'splash' : 'sheet');
     logReads(report);
-    if (part === 'look') { step('Keeping the sprites'); if (setSp) copySetSprites(setSp.prefix, run); else copyRun(from, run, SHEET_FILES); }
+    if (keepsSprites) { step('Keeping the sprites'); if (setSp) copySetSprites(setSp.prefix, run); else copyRun(from, run, SHEET_FILES); }
 
     step('Saving');
     const usd = +calls.reduce((s, c) => s + c.usd, 0).toFixed(5);
     const mine: string[] = Array.isArray(report.checks?.flags) ? report.checks.flags as string[] : [];
     // a part keeps the other half's flags from the current set
-    const kept = part === 'full' ? [] : (cur?.art?.checks?.flags ?? []).filter(x => (part === 'look' ? !isSplashFlag(x) : isSplashFlag(x)));
+    const kept = part === 'full' ? [] : (cur?.art?.checks?.flags ?? []).filter(x => (keepsSprites ? !isSplashFlag(x) : isSplashFlag(x)));
     const flags = [...mine, ...kept];
     const art: ArtSet = {
-      base: `img/gen/${name}/u`, drawnCm: part === 'look' ? setSp?.cm ?? cur!.art!.drawnCm : input.heightCm, week: 0,
+      base: `img/gen/${name}/u`, drawnCm: keepsSprites ? setSp?.cm ?? cur!.art!.drawnCm : input.heightCm, week: 0,
       checks: { ok: !flags.length, flags }, costUsd: usd,
     };
     runLog({ ok: true, art, readSource: report.read?.source, haikuListUsd: report.cost?.haiku_list_usd ?? 0, ...(from || fromSet ? { kept: from || fromSet } : {}) });

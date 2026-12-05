@@ -650,3 +650,14 @@ The designer, verbatim, moving the top consumption raise out of T4: "make it a T
 **Status:** shelved · **Reported:** 2026-12-04 (D-1103 point 985, D-1236)
 
 The relic rework (D-1236) asked whether rare, high-Value (mod, star) entries could reach past their merc: a workplace mod ("every worker in the holder's building: +N Effectiveness", "the holder's building uses fewer input goods") or a company mod ("every merc: +N Morale a week", "every building's Prestige"). The designer, verbatim: "workplace/company mods shelved for now. lets just make merc mods only." The sketch with sizes and gates is on E-0449's page (round 3, the Mods tab, https://claude.ai/artifact/3pejfaxe19Bw3bVnDf8gok). To design if revived: which entries, their Value gates and rarities, and how the paper counts a mod that boosts other units.
+
+## FT-074 — Playtest the quest writing: sense, and enemy genders
+
+**Status:** v5, to do (a playtest pass) · **Reported:** 2026-12-05 (D-1103 point 1045)
+
+The designer, verbatim: "add a todo for v5 where you need to playtest the quest writings. many makes no sense, e.g., \"talk the purse down\", talking a purse? also we are planning to have two versions of each enemy iirc, and if appropraite, male/female versions. the game still often misgenders enemies."
+
+- **Sense:** read the quest text across full runs (cards, node lines, checks, the way home, the Reward talk), as a player sees it, and list every line that makes no literal sense ("talk the purse down": a purse is not talked to). Fix the class that made it (the prompt, the dealt words, the stock lines), never the one line (principles, not instance patches).
+- **Enemy versions:** check what the art plan says about two versions of each enemy and male and female versions where they fit (the designer's recollection; enemy-art.md has enemy type x archetype x rank, and race and gender in the boss titles), and settle it with the designer before building.
+- **Misgendering:** every enemy line (names, pronouns in the quest text and the fight log, the Reward talk) reads one gender a foe has, the same as its art shows. Find where a foe's gender is dealt and where the text takes its pronoun, and make one source.
+- Measure on many seeds with the text UI and the Claude stand-ins (Haiku or Sonnet), then show the designer samples before and after.

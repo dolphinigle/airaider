@@ -106,7 +106,13 @@ export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEven
     }
     case 'lore':
       if (v) m.lore = v.slice(0, LORE_MAX); else delete m.lore;
-      return info(ev, v ? `${m.name}'s lore saved.` : `${m.name}'s lore cleared.`);
+      return info(ev, v ? `${m.name}'s image generation instructions saved.` : `${m.name}'s image generation instructions cleared.`); // D-1103 point 1039
+    case 'lookBody': case 'lookFace': case 'lookDetails': { // D-1103 point 1044: the written look, rewritten; empty: back to the drawn one
+      const k = field === 'lookBody' ? 'body' : field === 'lookFace' ? 'face' : 'details', e = { ...(m.lookEdits ?? {}) };
+      if (v) e[k] = v.slice(0, LORE_MAX); else delete e[k];
+      if (Object.keys(e).length) m.lookEdits = e; else delete m.lookEdits;
+      return info(ev, v ? `${m.name}'s ${k} for the art saved: the next splash or sprites redraw draws it.` : `${m.name}'s ${k} for the art is back to the drawn one.`);
+    }
     case 'body': { // D-1103 point 1002: one of the race and gender's body types; the next redraw draws it
       const list = bodyTypesFor(m), name = list.find(b => b.toLowerCase() === v.toLowerCase());
       if (!name) return err(ev, list.length ? `Body type is one of ${list.join(', ')}.` : 'This unit has no body types to pick from.');
@@ -139,7 +145,7 @@ export function applyArtDrawn(m: Merc | undefined, look: UnitLook, art: ArtSet, 
 }
 export function applyArtKeep(m: Merc | undefined, keep: 'new' | 'old', ev: GameEvent[]): void {
   if (!m?.artNew) return err(ev, 'No new art waits.');
-  if (keep === 'new') { m.look = m.artNew.look; m.artSet = m.artNew.art; }
+  if (keep === 'new') { m.look = m.artNew.look; m.artSet = m.artNew.art; delete m.lookEdits; } // D-1103 point 1044: the kept look holds the edits now (or a new writer's lines)
   delete m.artNew;
   info(ev, keep === 'new' ? `${m.name} keeps the new art.` : `${m.name} keeps the old art.`);
 }

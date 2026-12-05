@@ -5,10 +5,11 @@
 //   POST /ai/log   an AiCallRecord → appended to saves/ai-calls.jsonl
 //   GET  /ai/log?n=N → the last N records (default 200, at most 1000), newest first (the GUI's AI log)
 //   POST /ai/crash a GUI crash report (error, stack, screen, the saves) → appended to saves/crashes.jsonl, for Claude to read
-//   POST /ai/art/start { input: ArtInput, part?: 'look' | 'sprites', current?: { art, look }, set?: string } → { job }: one unit art regenerate (D-1215,
+//   POST /ai/art/start { input: ArtInput, part?: 'look' | 'sprites' | 'splash', current?: { art, look }, set?: string } → { job }: one unit art regenerate (D-1215,
 //        server/unitart.ts; one at a time, about 3 minutes); part: D-1103 point 915's two buttons (the merc's kept art and look in current;
 //        point 923: set, the shared art a merc with none of its own shows, img/units/<race>-<gender>/<key>, for 'sprites').
 //        Every call it makes lands in the AI log (saves/ai-calls.jsonl, kinds art-*)
+//   GET  /ai/art/look?set=img/units/… → { body, face, details? }: the written look a shared art was drawn from (D-1103 point 1044, the merc card)
 //   GET  /ai/art/job?id=… → { step, of, label, done, error?, result?: { look, art } } (jobs kept an hour; a reload loses the id, not the run)
 //   /ai/ping's `art` is true when the regenerate can run: the OpenAI key, the claude CLI (Haiku reads) and python3 with numpy and PIL
 // Run: npm run ai-proxy (npm run gui starts it beside Vite). Port 3212 (AI_PROXY_PORT to change); v4's 3211 is never touched.
@@ -25,7 +26,7 @@ import { callCodex, codexBin } from '../src/ai/codex';
 import { PROVIDERS, isClaudeProvider, isCodexProvider, isProvider } from '../src/ai/providers';
 import type { AiCallRecord, AiPrompt } from '../src/ai/types';
 import type { ArtInput } from '../src/unitart/input';
-import { artReady, getJob, partFor, regenerate, SET_BASE, startJob, STEP_LABELS, type RegenOpts, type RegenPart } from './unitart';
+import { artReady, getJob, partFor, regenerate, SET_BASE, setWrittenLook, startJob, STEP_LABELS, type RegenOpts, type RegenPart } from './unitart';
 
 const PORT = Number(process.env.AI_PROXY_PORT ?? 3212);
 const key = loadKey(), claude = claudeBin(), codex = codexBin(), art = artReady(key, claude);
@@ -62,6 +63,11 @@ createServer(async (req, res) => {
       if (part != null && !(part in STEP_LABELS)) return send(res, 400, { error: `unknown part ${String(part)}` });
       const cur = current?.art && typeof current.art.base === 'string' ? current : undefined, shared = typeof set === 'string' && SET_BASE.test(set) ? set : undefined;
       return send(res, 200, { job: startJob(onStep => regenerate(input, { key, onStep, log: logToFile, ...(part ? { part } : {}), ...(cur ? { current: cur } : {}), ...(shared ? { set: shared } : {}) }), Date.now(), STEP_LABELS[partFor(part, cur, shared)].length) });
+    }
+    if (req.method === 'GET' && req.url?.split('?')[0] === '/ai/art/look') { // D-1103 point 1044: the written look a shared art was drawn from, for the merc card
+      const set = new URL(req.url, 'http://x').searchParams.get('set') ?? '';
+      const w = SET_BASE.test(set) ? setWrittenLook(set) : null;
+      return w ? send(res, 200, w) : send(res, 404, { error: 'no written look for that art' });
     }
     if (req.method === 'GET' && req.url?.split('?')[0] === '/ai/art/job') {
       const job = getJob(new URL(req.url, 'http://x').searchParams.get('id') ?? '');

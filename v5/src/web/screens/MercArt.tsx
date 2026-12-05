@@ -19,6 +19,8 @@ const skinOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind === 
 /** D-1103 point 1002: the pickers' lists (body type: its race and gender's; background: all). */
 const PICKS: Partial<Record<string, (m: Merc) => string[]>> = { body: bodyTypesFor, background: () => Object.keys(BACKGROUNDS).sort() };
 const SHOWN: Partial<Record<string, string>> = { backgroundShown: 'background', styleShown: 'style' };
+/** D-1103 point 1044: the written look's lines (an empty one goes back to the drawn text). */
+const LOOK_FIELD = new Set<string>(['lookBody', 'lookFace', 'lookDetails']);
 const traitOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind === kind)?.name ?? '';
 const cap = (x: string): string => x.charAt(0).toUpperCase() + x.slice(1);
 /** The archetypes a unit may take (its gender's or any), as the unit names them (the gendered word where there is one). */
@@ -43,11 +45,11 @@ function current(m: Merc, field: Field): string {
  * A pencil beside a fact; pressed, an inline editor in its place: Enter or ✓ sends the edit, Esc or ✕ closes. The height takes a
  * whole cm in the race's range (the engine clamps); the archetype one or two from the list; the lore up to LORE_MAX letters.
  */
-export function Edit({ m, field, send, what, children, epithet }: { m: Merc; send: Send; what: string; children: ReactNode } & ({ field: Field; epithet?: never } | { field: 'epithet'; epithet: EarnedEpithet })) {
+export function Edit({ m, field, send, what, children, epithet, initial }: { m: Merc; send: Send; what: string; children: ReactNode; initial?: string } & ({ field: Field; epithet?: never } | { field: 'epithet'; epithet: EarnedEpithet })) {
   const [open, setOpen] = useState(false), [v, setV] = useState('');
   const t = field === 'height' ? artTable(traitOf(m, 'race'), traitOf(m, 'gender')) : undefined;
-  const start = (): void => { setV(field === 'epithet' ? epithet.word : current(m, field)); setOpen(true); };
-  const ok = field === 'lore' || !!SHOWN[field] || (field === 'archetype' ? !!v.split(',')[0]?.trim() : !!v.trim()); // an empty lore clears it
+  const start = (): void => { setV(field === 'epithet' ? epithet.word : initial ?? current(m, field)); setOpen(true); };
+  const ok = field === 'lore' || LOOK_FIELD.has(field) || !!SHOWN[field] || (field === 'archetype' ? !!v.split(',')[0]?.trim() : !!v.trim()); // an empty lore clears it
   const save = (): void => {
     if (!ok) return;
     send({ id: 'edit', label: `Change ${what}`, cmd: field === 'epithet' ? { t: 'epithet', merc: m.id, milestone: epithet.id, name: v } : { t: 'edit', merc: m.id, field, value: v } });
@@ -75,7 +77,7 @@ export function Edit({ m, field, send, what, children, epithet }: { m: Merc; sen
   } else {
     input = <input className="txt" autoFocus aria-label={cap(what)} value={v} onKeyDown={keys} onChange={e => setV(e.target.value)}
       {...(field === 'height' ? { type: 'number', min: t?.minCm, max: t?.maxCm, step: 1 } : { maxLength: field === 'epithet' ? P.epithets.titleChars : field === 'name' ? NAME_MAX : SHOWN[field] ? SHOWN_MAX : LORE_MAX })}
-      placeholder={field === 'lore' ? 'what the next redraw should show, e.g. a scar over one eye, red hair' : SHOWN[field] ? traitOf(m, SHOWN[field]!) : undefined} />;
+      placeholder={field === 'lore' ? 'what the next redraw should show, e.g. a scar over one eye, red hair' : LOOK_FIELD.has(field) ? 'empty: back to the drawn text' : SHOWN[field] ? traitOf(m, SHOWN[field]!) : undefined} />;
   }
   return (
     <span className="mc-ed open" data-testid={`editing-${field}`}>
@@ -118,16 +120,40 @@ export function WhoLines({ m, send }: { m: Merc; send: Send }) {
   </>;
 }
 
-/** The look the last kept redraw wrote (D-1211): its family, clothes, gear and three colours. Display only. */
-export function LookLine({ m }: { m: Merc }) {
-  const l = m.look?.look;
-  if (!l) return null;
+/** D-1103 point 1044: shared arts' written looks, asked of the art server once a page (null: none, or the server is off). */
+const SET_LOOKS = new Map<string, WrittenLook | null>();
+type WrittenLook = { body: string; face: string; details?: string };
+/** The written look its art was drawn from: its own kept redraw's spec, else its shared art's (the server reads that art's spec). */
+function useDrawnLook(m: Merc): WrittenLook | null {
+  const base = m.artSet || m.thrall || m.captive ? null : setBaseOf(m), [, bump] = useState(0);
+  useEffect(() => {
+    if (!base || SET_LOOKS.has(base)) return;
+    SET_LOOKS.set(base, null);
+    void fetch(`/ai/art/look?set=${encodeURIComponent(base)}`).then(r => (r.ok ? r.json() as Promise<WrittenLook> : null)).catch(() => null)
+      .then(j => { SET_LOOKS.set(base, j); bump(x => x + 1); });
+  }, [base]);
+  const sp = m.artSet ? m.look?.spec as Partial<WrittenLook> | undefined : undefined;
+  if (sp?.body && sp.face) return { body: sp.body, face: sp.face, ...(sp.details ? { details: sp.details } : {}) };
+  return base ? SET_LOOKS.get(base) ?? null : null;
+}
+const LOOK_ROWS: [label: string, key: keyof WrittenLook, field: 'lookBody' | 'lookFace' | 'lookDetails'][] = [['Body', 'body', 'lookBody'], ['Face', 'face', 'lookFace'], ['Details', 'details', 'lookDetails']];
+
+/** The look its art was drawn from: D-1103 point 1044's written look (body: build, fur or skin; face; details), each line the player
+ *  may rewrite (the next splash or sprites redraw draws it); then what the last kept redraw wrote (D-1211): family, clothes, gear, colours. */
+export function LookLine({ m, send }: { m: Merc; send?: Send }) {
+  const l = m.look?.look, drawn = useDrawnLook(m), edits = m.lookEdits ?? {};
+  const rows = LOOK_ROWS.flatMap(([label, k, field]) => { const text = edits[k] ?? drawn?.[k]; return text || (drawn && k !== 'details') ? [{ label, k, field, text: text ?? '', edited: edits[k] != null }] : []; });
+  if (!l && !rows.length) return null;
   return (
     <div className="mc-look" data-testid="merc-look">
-      <span><b>Look</b> {l.look}</span>
+      {rows.map(r => {
+        const body = <span>{r.text}{r.edited && <small className="note" data-testid="look-edited"> (edited: the next splash redraw draws it)</small>}</span>;
+        return <span key={r.k} data-testid={`look-${r.k}`}><b>{r.label}</b> {send ? <Edit m={m} field={r.field} send={send} what={`the art's ${r.k}`} initial={r.text}>{body}</Edit> : body}</span>;
+      })}
+      {l && <><span><b>Look</b> {l.look}</span>
       <span><b>Clothes</b> {l.clothes}</span>
       <span><b>Gear</b> {l.gear}</span>
-      <span className="mc-swatches">{l.colours.map(c => <span key={c.hex} className="mc-sw"><i style={{ background: c.hex }} aria-hidden="true" />{c.name}</span>)}</span>
+      <span className="mc-swatches">{l.colours.map(c => <span key={c.hex} className="mc-sw"><i style={{ background: c.hex }} aria-hidden="true" />{c.name}</span>)}</span></>}
     </div>
   );
 }
@@ -220,9 +246,12 @@ export function ArtPanel({ s, cs, send, m }: { s: GameState; cs: Choice[]; send:
               <button type="button" className="btn small" data-testid="redraw-sprites" disabled={ready !== true || !pose}
                 {...tip(['Redraw poses and sprites', 'new poses on the same look: the sprites are drawn again from the current splash, which stays', 'you pick the old or the new after'])}
                 onClick={() => void startRedraw(m, s.week, send, 'sprites')}>🏃 Redraw poses and sprites</button>
+              <button type="button" className="btn small" data-testid="redraw-splash" disabled={ready !== true || !canRedraw(m, 'splash')}
+                {...tip(['Redraw splash only', 'the splash and faces again from the written look above (Body, Face, Details) as it reads now, your edits included', 'no new look; the sprites stay; you pick the old or the new after'])}
+                onClick={() => void startRedraw(m, s.week, send, 'splash')}>🖼️ Redraw splash only</button>
             </span>
             <small className="note">{ready === false ? 'Art drawing is off: no AI key or tools'
-              : keeps ? 'Look and splash: about 1 minute, about $0.02 · Poses and sprites: about 2 minutes, about $0.04'
+              : keeps ? 'Look and splash: about 1 minute, about $0.02 · Poses and sprites: about 2 minutes, about $0.04 · Splash only: about 1 minute, about $0.02'
                 : 'Look and splash draws the sprites too: about 2 minutes, about $0.06 · Poses and sprites: about 2 minutes, about $0.04'}</small>
           </div>)}
     </div>
