@@ -3,7 +3,7 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, decayText, itemMoment, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, injuryLabel, worstInjury, isHalt, isPlaceNode, levelSummary, graceView, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, rationView, sectionLines, topBar, xpPct } from '../engine/index';
+import { NEED_OF, P, decayText, itemMoment, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, injuryLabel, worstInjury, isHalt, isPlaceNode, levelSummary, graceView, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, previewWeek, rationView, sectionLines, topBar, xpPct } from '../engine/index';
 import { BATTLE_ITEMS, BUILDINGS, JOBS } from '../engine/data';
 import { HOME_BACK, atHome, calendarLines, conditionLines, factionLines, mapLines, nextThreat, paperLines, questRoute } from '../engine/index';
 /** D-1146: where the week's squad went (the report's quest line; the run stays on the state until next week's board). */
@@ -30,8 +30,10 @@ export function header(s: GameState): string {
   const grace = graceView(s); // D-1103 point 612: the Prestige grace pool, beside the Prestige held
   const goal = `next ◆${b.goal.at} (${b.goal.left} to go): ${b.goal.reward}${b.goal.prize ? ' (a prize!)' : ''}, ${manpowerWords(b.goal.manpower)} (to ${mpText(b.goal.limit)})${b.goal.next ? ` · prize at ◆${b.goal.next.at}: ${b.goal.next.reward}` : ''}`;
   const lv = levelSummary(s).ready.length, mp = manpowerView(s); // D-0813, D-0815: manpower used against the limit
+  const forecast = plan ? previewWeek(s) : null;
+  const short = forecast?.notEnough?.length ? `Short this week: ${forecast.notEnough.join(', ')}\n` : '';
   const threat = nextThreat(s); // D-1126 (point 469): the date and the next threat on the top bar
-  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres} · ${grace.text}${grace.on ? ' (on grace this week)' : ''}; ${goal} · ${mp.cost ? `👥 ${mpText(mp.used)} / ${mpText(mp.limit)} manpower: ${mp.cost} (OVER the limit; ${mp.breakdown})` : `${mp.text} (${mp.breakdown})${mp.full ? ' at the limit' : ''}`}${mp.next ? `, ${nextManpowerText(mp.next)}` : ''} · Morale ${r1(b.morale)} · ${lv} can level${b.terror == null ? '' : ` · Terror ${r1(b.terror)}`} · Level cap Lv ${b.levelCap} ${b.levelCapOf.length ? `for ${b.levelCapOf.join(', ')} (the lowest, by Morale)` : '(every merc)'}\n${b.calendar.short} (${b.calendar.label})${threat ? ` · next threat: ${threat}` : ''}${b.calendar.forecast ? ` · ${b.calendar.halt ? 'NOW' : 'FORECAST'}: ${b.calendar.forecast}` : ''}\n${rationLine(s)}\n${goodsLine(s)}`;
+  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres} · ${grace.text}${grace.on ? ' (on grace this week)' : ''}; ${goal} · ${mp.cost ? `👥 ${mpText(mp.used)} / ${mpText(mp.limit)} manpower: ${mp.cost} (OVER the limit; ${mp.breakdown})` : `${mp.text} (${mp.breakdown})${mp.full ? ' at the limit' : ''}`}${mp.next ? `, ${nextManpowerText(mp.next)}` : ''} · Morale ${r1(b.morale)} · ${lv} can level${b.terror == null ? '' : ` · Terror ${r1(b.terror)}`} · Level cap Lv ${b.levelCap} ${b.levelCapOf.length ? `for ${b.levelCapOf.join(', ')} (the lowest, by Morale)` : '(every merc)'}\n${b.calendar.short} (${b.calendar.label})${threat ? ` · next threat: ${threat}` : ''}${b.calendar.forecast ? ` · ${b.calendar.halt ? 'NOW' : 'FORECAST'}: ${b.calendar.forecast}` : ''}\n${short}${rationLine(s, forecast)}\n${goodsLine(s, forecast)}`;
 }
 
 /**
@@ -39,8 +41,8 @@ export function header(s: GameState): string {
  * and, while planning, the change this week expects (previewWeek) and about how many weeks it lasts; OUT when the need is out
  * (Medicine: every Medicine good, so nobody heals) and rationView's note (another Medicine good still heals).
  */
-function rationLine(s: GameState): string {
-  const plan = s.phase === 'plan', rs = rationView(s, plan ? undefined : null);
+function rationLine(s: GameState, forecast: ReturnType<typeof previewWeek> | null): string {
+  const plan = s.phase === 'plan', rs = rationView(s, forecast);
   return `Rations: ${rs.map(r => `${r.need} ${r1(r.stock)} ${r.goods.join('/')}${plan ? ` (${sign(r.change)} this week${r.weeks != null ? `, ~${r.weeks} wk` : ''})` : ''}${r.out ? ' OUT' : plan && r.notEnough ? ' SHORT' : r.low && (plan || r.stock <= 1e-9) ? ' LOW' : ''}${r.note ? ` (${r.note})` : ''}`).join(' · ')}`;
 }
 const sign = (n: number): string => `${n > 1e-9 ? '+' : n < -1e-9 ? '-' : ''}${r1(Math.abs(n))}`; // the magnitude rounded, as the GUI's
@@ -48,8 +50,8 @@ const sign = (n: number): string => `${n > 1e-9 ? '+' : n < -1e-9 ? '-' : ''}${r
  * D-0348, D-0484: the Goods beyond the rations (goodsView, the GUI left bar's group headers): each group's own goods' total and, while
  * planning, this week's expected change, the soonest weeks left and LOW while one of them is short; the ration goods only on the line above.
  */
-function goodsLine(s: GameState): string {
-  const plan = s.phase === 'plan', groups = goodsView(s, plan ? undefined : null);
+function goodsLine(s: GameState, forecast: ReturnType<typeof previewWeek> | null): string {
+  const plan = s.phase === 'plan', groups = goodsView(s, forecast);
   return `Goods: ${groups.map(g => `${g.name} ${r1(g.total)}${plan && (Math.abs(g.change) > 0.05 || g.low || g.notEnough) ? ` (${sign(g.change)}${g.weeks != null ? `, ~${g.weeks} wk` : ''}${g.notEnough ? ' SHORT' : g.low ? ' LOW' : ''})` : ''}`).join(' · ') || 'nothing beyond the rations yet'}`;
 }
 

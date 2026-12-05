@@ -218,6 +218,7 @@ Rules:
 - **A watched quest can keep independent exploration and combat positions.** Fade after the incoming recording starts, pause the outgoing recording after the ramp, and resume the same audio player on the next encounter. (E-0455)
 - **Measure combat music at its actual cue and at the game output.** The full-file master passed while Combat One sat 14 dB below a repeated-hit mix; battle mastering recovered about 7 dB at the same slider settings. (E-0456)
 - **All three melodic JRPG references suit ordinary quest fights.** The designer approved the orchestral loop, the guitar-led theme and the villain theme at matched volume. (E-0457)
+- **The T2 desktop resource rail can name all urgent goods in its existing width.** Paired single-good rations and a shortcut on each shortage fit the complete fixture at 1280 × 720. (E-0458)
 
 ## Doesn't work
 

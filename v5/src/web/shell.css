@@ -114,7 +114,7 @@ button.tb-block:hover { background: var(--dark-2); }
 button.rp-good { font: inherit; cursor: pointer; }
 :is(.rp-goods, .rp-rows) button.rp-row:hover, :is(.rp-goods, .rp-rows) button.rp-row:focus-visible { background: var(--brass-soft); }
 :is(.respanel, .rp-goods) button:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
-.rp-tools { display: flex; justify-content: flex-end; padding: 0 var(--s2); border-bottom: 1px solid var(--hair); }
+
 .rp-head { display: inline-flex; align-items: center; gap: var(--s1); min-height: 28px; padding: 0 var(--s2); border: 1px solid var(--edge); border-radius: var(--r-pill);
   background: var(--card); color: var(--ink); cursor: pointer; font: 700 var(--t-sm) var(--body); margin: var(--s1) 0; }
 .rp-head:hover { border-color: var(--gold); }
@@ -129,6 +129,27 @@ button.rp-good { font: inherit; cursor: pointer; }
 .rp-good.k-chip.short { background: var(--bad-soft); border-color: var(--bad); }
 .rp-good .rp-d, .rp-good .rp-wk { margin-left: 2px; }
 .rp-note { padding: 2px var(--s3); font-size: var(--t-xs); color: var(--muted); }
+/* Keep the hold footprint and the phone strip. Use the desktop rail for stock and forecast rows. */
+.respanel:not(.strip) .rp-rows { display: flex; flex-wrap: wrap; }
+.respanel:not(.strip) .rp-rgroup { width: 100%; }
+.respanel:not(.strip) .rp-rows > .rp-ration { display: flex; flex: 1 1 50%; min-width: 0; flex-wrap: wrap; align-content: center; gap: 0 2px; padding-inline: 3px; box-sizing: border-box; }
+.respanel:not(.strip) .rp-rows > .rp-ration .rp-wk { margin-left: auto; }
+.respanel:not(.strip) .rp-row { min-height: 21px; padding: 1px 5px; column-gap: 3px; }
+.respanel:not(.strip) .rp-ic { font-size: 16px; }
+.respanel:not(.strip) .rp-rtoggle { width: 22px; min-height: 22px; padding: 0; }
+.respanel:not(.strip) .rp-ration { grid-template-columns: 22px auto minmax(0, 1fr) auto auto; }
+.respanel:not(.strip) .rp-ghead { grid-template-columns: minmax(0, 1fr) auto auto auto; }
+.respanel:not(.strip) .rp-list { gap: 2px; padding: 1px 4px 2px 9px; }
+.respanel:not(.strip) .rp-rlist { padding: 0 0 1px 8px; }
+.respanel:not(.strip) .rp-sub { display: flex; align-items: center; justify-content: space-between; padding: 0 6px; border-top: 1px solid var(--hair); }
+.respanel:not(.strip) .rp-head { min-height: 22px; margin: 1px 0; }
+.respanel:not(.strip) .rp-goods { padding-top: 1px; }
+:is(.rp-goods, .rp-rows) button.rp-row.ne { background: var(--bad-soft); }
+.rp-shortages { padding: 2px 6px 5px; border-bottom: 1px solid var(--hair); }
+.rp-shortages strong { color: var(--bad); font-size: var(--t-xs); }
+.rp-shortages > div { display: flex; flex-wrap: wrap; gap: 2px 4px; }
+.rp-short-good { color: var(--bad); background: var(--bad-soft); border: 0; border-radius: var(--r-sm); padding: 2px 4px; font: 600 var(--t-xs) var(--body); }
+button.rp-short-good { cursor: pointer; }
 /* the per-good table in its drawer: stacked rows, never a wide table */
 .rp-table { display: grid; gap: 2px; }
 .rp-trow { display: grid; grid-template-columns: minmax(0, 1fr) auto auto auto; gap: 0 var(--s2); align-items: baseline; padding: var(--s1) 0; border-bottom: 1px solid var(--hair); }
