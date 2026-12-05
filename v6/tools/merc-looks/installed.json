@@ -58,6 +58,13 @@
     "drawnCm": 166.11889637371644,
     "source": "E-0450:catkin-man/athletics-3"
   },
+  "catkin-man/athletics-5": {
+    "base": "img/units/shared/catkin-man/athletics-5",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 181.50179330712032,
+    "source": "E-0450:catkin-man/athletics-5"
+  },
   "catkin-man/cooking-1": {
     "base": "img/units/catkin-man/cooking",
     "canvas": "stock",
@@ -759,6 +766,13 @@
     "drawnCm": 186.68823807641883,
     "source": "E-0450:dragonkin-man/animal-handling-4"
   },
+  "dragonkin-man/animal-handling-5": {
+    "base": "img/units/shared/dragonkin-man/animal-handling-5",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 185.0,
+    "source": "E-0450:dragonkin-man/animal-handling-5"
+  },
   "dragonkin-man/artistry-1": {
     "base": "img/units/dragonkin-man/artistry",
     "canvas": "stock",
@@ -835,6 +849,13 @@
     "canvas": "stock",
     "cm": 199,
     "source": "E-0354:dragonkin-man/leadership"
+  },
+  "dragonkin-man/leadership-2": {
+    "base": "img/units/shared/dragonkin-man/leadership-2",
+    "canvas": "v3",
+    "cm": 191,
+    "drawnCm": 170.64353936404171,
+    "source": "E-0450:dragonkin-man/leadership-2"
   },
   "dragonkin-man/lore-1": {
     "base": "img/units/dragonkin-man/lore",
@@ -1092,6 +1113,13 @@
     "cm": 171,
     "source": "E-0354:dragonkin-woman/athletics"
   },
+  "dragonkin-woman/athletics-2": {
+    "base": "img/units/shared/dragonkin-woman/athletics-2",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 172.0,
+    "source": "E-0450:dragonkin-woman/athletics-2"
+  },
   "dragonkin-woman/athletics-5": {
     "base": "img/units/shared/dragonkin-woman/athletics-5",
     "canvas": "v3",
@@ -1176,6 +1204,13 @@
     "canvas": "stock",
     "cm": 178,
     "source": "E-0354:dragonkin-woman/lore"
+  },
+  "dragonkin-woman/lore-2": {
+    "base": "img/units/shared/dragonkin-woman/lore-2",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 175.0,
+    "source": "E-0450:dragonkin-woman/lore-2"
   },
   "dragonkin-woman/magic-1": {
     "base": "img/units/dragonkin-woman/fire-magic",
@@ -1402,6 +1437,13 @@
     "canvas": "stock",
     "cm": 175,
     "source": "E-0354:dragonkin-woman/tailoring"
+  },
+  "dragonkin-woman/tailoring-4": {
+    "base": "img/units/shared/dragonkin-woman/tailoring-4",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 172.0,
+    "source": "E-0450:dragonkin-woman/tailoring-4"
   },
   "easterner-man/alchemy-1": {
     "base": "img/units/easterner-man/alchemy",
@@ -3366,6 +3408,13 @@
     "cm": 175,
     "source": "E-0354:northerner-woman/crafting"
   },
+  "northerner-woman/crafting-2": {
+    "base": "img/units/shared/northerner-woman/crafting-2",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 180.0,
+    "source": "E-0450:northerner-woman/crafting-2"
+  },
   "northerner-woman/doctor-1": {
     "base": "img/units/northerner-woman/doctor",
     "canvas": "stock",
@@ -4026,6 +4075,13 @@
     "cm": 171,
     "source": "E-0354:orc-woman/animal-handling"
   },
+  "orc-woman/animal-handling-2": {
+    "base": "img/units/shared/orc-woman/animal-handling-2",
+    "canvas": "v3",
+    "cm": 173,
+    "drawnCm": 173.0,
+    "source": "E-0450:orc-woman/animal-handling-2"
+  },
   "orc-woman/animal-handling-3": {
     "base": "img/units/shared/orc-woman/animal-handling-3",
     "canvas": "v3",
@@ -4218,6 +4274,13 @@
     "cm": 174,
     "drawnCm": 174.0,
     "source": "E-0450:orc-woman/nature-2"
+  },
+  "orc-woman/nature-3": {
+    "base": "img/units/shared/orc-woman/nature-3",
+    "canvas": "v3",
+    "cm": 173,
+    "drawnCm": 173.0,
+    "source": "E-0450:orc-woman/nature-3"
   },
   "orc-woman/negotiation-1": {
     "base": "img/units/orc-woman/negotiation",
@@ -4903,6 +4966,13 @@
     "canvas": "stock",
     "cm": 171,
     "source": "E-0354:southerner-woman/mining"
+  },
+  "southerner-woman/mining-3": {
+    "base": "img/units/shared/southerner-woman/mining-3",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 172.0,
+    "source": "E-0450:southerner-woman/mining-3"
   },
   "southerner-woman/nature-1": {
     "base": "img/units/southerner-woman/nature",
