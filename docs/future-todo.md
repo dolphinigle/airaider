@@ -673,4 +673,12 @@ The designer, verbatim: "the goods screen on the left is way too crowded i think
 - **(1) Icons only:** the left goods panel (shell.tsx, redone in point 1076) drops each good's name and shows its icon, the stock and the ⛔/⚠ marks (point 1066); the name moves to the icon's hover and click, and the text UI keeps its names (text-UI parity). Check every good has an icon that reads apart from its neighbours at the panel's size (Haiku on 1:1 crops) before the names go.
 - **(2) Whole numbers in the real game:** no fractional goods anywhere a player reads them (stock 9.2, a ration 0.8, a recipe's 1.5 in). Scale the goods' units by one factor (x5 or x10, picked so the smallest portion and recipe amount land on whole numbers) and round what remains; the paper (tools/balance) works in the new unit so prices, rations and recipes stay in step. To settle for v6: the factor, and where rounding happens (amounts held as integers in the engine, or only rounded for display).
 
+## FT-077 — Enemy skills: several names each, per faction
+
+**Status:** v5 or later, to do · **Reported:** 2026-12-06 (D-1103 point 1099)
+
+The designer, verbatim: "pls add todo: for enemy skills, make several random names for them for each faction. for example, (zombie, cleave) can have three options: Heave, Sweep, etc"
+
+An enemy's attack and ability now show one fixed name per kind (`data/foes.json`: "Cleave", "Slow Cleave"). To do: a short name list for each (faction or enemy type, skill) pair, about three names each (a zombie's Cleave reads "Heave", "Sweep" or similar), one dealt per foe on the quest's seed so a fight shows a mix, and the mechanics unchanged (the kind stays in the tip: "Heave (Cleave)"). Plain, short names that fit the foe (plain-dialogue rule); the lists are data, written once, not AI calls.
+
 - **Old GUI tests failing on main (moved from now/4.md 2026-12-05):** `screens.mjs`, `starup.mjs`, `factions.mjs` (paper overflow, map painting), `items.mjs` (waits for the squad bar but the week opens on the paper), and past their room clicks `buy-up`, `food`, `pull`, `art-v2`, `popups`, `pens`, `inn`, `drag`; `contracts-save.ts` crashes. `pay.mjs` and `map-board.mjs` pass.
