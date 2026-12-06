@@ -709,3 +709,11 @@ The art and personality tables use fandom words a general Steam player won't kno
 The designer, verbatim: "pls also add a todo before v6 to give this game a proper name."
 
 "airaider" is the working name. Before v6 goes public (Steam page, title screen, save folder, window title), settle the real name with the designer: a shortlist with the reasons, checked for clashes on Steam and for trademarks, then rename every player-facing place it shows.
+
+## FT-081 — Lootboxes are called treasure chests in v6
+
+**Status:** v6 · **Reported:** 2026-12-07 (D-1103 point 1151)
+
+The designer, verbatim: "(btw in v6 lootbox should be named to treasure chest)".
+
+Every player-facing "lootbox" (the quest board's drops, the ladder's rungs, a request's pay, the week report) reads "treasure chest" in v6. v5's code and records keep "lootbox".

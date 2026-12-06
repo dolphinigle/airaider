@@ -54,3 +54,20 @@ describe('D-1099 round 2', () => {
     expect(ev.some(e => e.t === 'box')).toBe(true);
   });
 });
+
+describe('D-1103 point 1151: inside a lootbox, a relic or a stretched item comes only from the first draw', () => {
+  it('no box holds a relic or a budget-star Skill XP or potion past its first drop', async () => {
+    const { openBox } = await import('../src/engine/loot');
+    const s = newGame({ seed: 4 });
+    let multi = 0;
+    for (let i = 0; i < 1500; i++) {
+      const b = openBox(s, 4, 900, { level: 15, from: 'prestige' });
+      if (b.contents.length > 1) multi++;
+      for (const d of b.contents.slice(1)) {
+        expect(d.kind === 'ticket' && d.ticket.kind === 'relic').toBe(false);
+        expect(d.kind === 'item' && (d.item.kind === 'skillXp' || d.item.kind === 'heal')).toBe(false);
+      }
+    }
+    expect(multi).toBeGreaterThan(0); // the rule was exercised
+  });
+});

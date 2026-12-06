@@ -147,7 +147,11 @@ function make(s: GameState, row: LootRow, o: LootOption, tier: number, left: num
 /** The pull (design/loot.md "The pull"): fills all of `budget`; the drops in the order drawn and the rest in gold. */
 export function loot(s: GameState, budget: number, opts: LootOpts): LootPull {
   const r = s.rng, L = P.loot, rows = opts.rows ?? lootTable(), drops: Drop[] = [];
-  let left = Math.max(0, budget), gold = 0, nonGold = 0;
+  let left = Math.max(0, budget), gold = 0, nonGold = 0, drawn = 0;
+  // D-1103 point 1151 (the designer: "make it so lootbox can only roll relic for its first reward" / "and same for any "variable value"
+  // (eg skill xp items)"): inside a lootbox a thing whose value stretches to the budget left (a relic Unknown takes all of it; a Skill XP
+  // item or a healing potion takes the highest star that fits) is drawn only by the first draw, while the box still holds its whole worth
+  const stretches = (o: LootOption): boolean => o.thing === 'relic' || (o.thing === 'item' && o.budgetStar);
   while (left >= 1 && nonGold < L.draws) {
     left *= 1 + (float(r) * 2 - 1) * L.variance; // D-1098 point 32: each draw the budget left x the ±10% variance
     // D-1100 point 28: the Gold tier, below Common: with the source's chance the draw is Gold, the budget left in gold, and the pull ends
@@ -156,7 +160,7 @@ export function loot(s: GameState, budget: number, opts: LootOpts): LootPull {
     for (; tier >= 0; tier--) {
       cands = rows.flatMap(row => {
         if (opts.inBox && row.row === 'box') return []; // D-1099 point 20: a box's contents can be gold; never a box inside a box
-        const xs = (row.cells[tier] ?? []).filter(o => unlocked(s, row, o, opts.level) && fit(o, row.price, left, opts.level) != null);
+        const xs = (row.cells[tier] ?? []).filter(o => !(opts.inBox && drawn > 0 && stretches(o)) && unlocked(s, row, o, opts.level) && fit(o, row.price, left, opts.level) != null);
         return xs.length ? [{ row, opts: xs }] : [];
       });
       // D-1100 point 28 (Claude's): a rarity whose only fitting thing is a lootbox rolls down too, so a box is never forced
@@ -169,6 +173,7 @@ export function loot(s: GameState, budget: number, opts: LootOpts): LootPull {
     const lm = opts.leanMult ?? L.leanMult;
     const c = weighted(r, cands, x => (opts.lean?.includes(x.row.row) ? lm * Math.max(1, x.row.weight) : x.row.weight) * (opts.off?.includes(x.row.row) ? L.offMult : 1)), o = pick(r, c.opts); // D-1103 point 1138: Do not drop x 0.2
     const got = make(s, c.row, o, tier, left, opts);
+    drawn++;
     if (got.drop) { drops.push(got.drop); nonGold++; }
     left -= got.took;
     if (got.ends) break; // gold, goods, a relic ticket or a box takes all; goods' part unit is the rest, in gold
