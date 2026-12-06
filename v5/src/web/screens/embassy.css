@@ -1,0 +1,77 @@
+/* The Embassy's page (Mock C, Embassy Floor): the tiles beside a row per faction, then the picked faction's ladder. Embassy.tsx. */
+.em-floor { grid-column: 1 / -1; display: grid; gap: var(--s3); min-width: 0; }
+.em-banner { flex: none; display: block; }
+
+/* the rows beside the tiles */
+.em-rows { flex: 1 1 0; min-width: 0; display: grid; gap: 4px; }
+.em-rhead { display: flex; align-items: baseline; gap: var(--s2); flex-wrap: wrap; }
+.em-rhead b { font: 700 var(--t-lg) var(--display); }
+.em-rhead span { color: var(--muted); font-size: var(--t-sm); }
+.em-row { display: grid; grid-template-columns: 22px minmax(0, 1fr) 62px 118px; grid-template-rows: auto auto; column-gap: var(--s2); row-gap: 2px; align-items: center;
+  text-align: left; font: inherit; color: inherit; background: var(--panel); border: 2px solid var(--edge); border-radius: var(--r); padding: 4px 8px; cursor: pointer; }
+.em-row:hover { border-color: var(--dark); }
+.em-row:focus-visible { outline: 3px solid var(--focus); }
+.em-row.sel { border-color: var(--dark); box-shadow: 0 0 0 3px var(--gold-l); }
+.em-row.debt { background: #fbeeec; border-color: var(--bad); }
+.em-row.out { border-left: 6px solid var(--muted); }
+.em-row > .em-banner { grid-row: 1 / 3; }
+.em-name { display: flex; align-items: baseline; gap: 6px; line-height: 1.15; min-width: 0; white-space: nowrap; overflow: hidden; }
+.em-name b { font: 700 1rem var(--display); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.em-name small { color: var(--muted); font-size: .82rem; font-weight: 600; overflow: hidden; text-overflow: ellipsis; }
+.em-fav { font: 700 1.35rem/1 var(--mono); text-align: right; }
+.em-fav.neg { color: var(--bad); }
+.em-step { display: grid; gap: 1px; }
+.em-ends { display: flex; justify-content: space-between; font: 700 .82rem var(--mono); color: var(--ink); }
+.em-step .k-gauge { --gh: 10px; }
+.em-week { grid-column: 2 / -1; display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--s2); row-gap: 1px; font-size: var(--t-sm); line-height: 1.25; }
+.em-net { font: 700 var(--t-sm) var(--mono); padding: 1px 6px; border-radius: var(--r-sm); white-space: nowrap; }
+.em-net.up { background: var(--ok-soft); color: var(--ok); }
+.em-net.down { background: var(--bad-soft); color: var(--bad); }
+.em-net.flat { background: var(--sunk); color: var(--muted); }
+.em-why { color: var(--ink); }
+.em-status { font-weight: 700; }
+.t-ok { color: var(--ok); } .t-warn { color: var(--warn); } .t-bad { color: var(--bad); } .t-muted { color: var(--muted); }
+
+/* the picked faction's ladder */
+.em-ladder { display: grid; gap: var(--s2); }
+.em-lhead { display: flex; align-items: center; gap: var(--s2); flex-wrap: wrap; }
+.em-lname { display: flex; flex-direction: column; line-height: 1.2; }
+.em-lname b { font: 700 var(--t-lg) var(--display); }
+.em-lname small { color: var(--muted); font-size: var(--t-sm); }
+.em-lrule { margin-left: auto; font-size: var(--t-sm); max-width: 46ch; }
+.em-lrule b { color: var(--ink); }
+.em-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.em-stp { display: flex; flex-direction: column; gap: 3px; padding: 6px 7px; border: 2px solid var(--edge); border-radius: var(--r); background: var(--panel); font-size: .9rem; line-height: 1.3; color: var(--ink); }
+.em-stp ul { margin: 0; padding-left: 13px; }
+.em-stp li { margin: 1px 0; }
+.em-stp-top { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; flex-wrap: wrap; }
+.em-at { font: 700 1.4rem/1.1 var(--mono); }
+.em-tag { font-weight: 700; font-size: .9rem; color: var(--ink); }
+.em-decay { margin-top: auto; padding-top: 3px; border-top: 1px solid var(--hair); font: 700 .9rem var(--body); color: var(--bad); }
+.em-stp.reached { background: #eef4ee; border-color: var(--ok); }
+.em-stp.reached .em-tag { color: var(--ok); }
+.em-stp.here { background: #fbf1cf; border: 3px solid var(--dark); box-shadow: 0 0 0 2px var(--gold-l); }
+.em-stp.here .em-tag { color: var(--ink); }
+.em-stp.next { border-style: dashed; border-color: var(--dark); }
+.em-stp.next .em-tag { color: var(--ink); }
+.em-stp.locked { background: var(--card); }
+.em-stp.locked .em-tag { color: var(--muted); }
+.em-stp.locked .em-at { color: var(--muted); }
+.em-dangers { display: flex; flex-wrap: wrap; gap: 6px; }
+.em-danger { padding: 3px 8px; border-radius: var(--r-sm); background: var(--sunk); border: 1px solid var(--edge); font-size: var(--t-sm); font-weight: 600; }
+.em-danger.bad { background: var(--bad-soft); border-color: var(--bad); color: var(--bad); }
+.em-foot { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s3); font-size: var(--t-sm); line-height: 1.3; }
+.em-lanes, .em-bps { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.em-rules { display: flex; flex-direction: column; gap: 4px; padding: 8px 10px; background: var(--card); border: 1px solid var(--edge); border-left: 4px solid var(--edge); border-radius: var(--r); font-size: var(--t-sm); line-height: 1.3; }
+.em-rules > b { font: 700 1rem var(--display); }
+.em-lane { display: grid; gap: 2px; }
+.em-saved { margin: 0; padding: 3px 6px; border-left: 3px solid var(--prestige); background: var(--card); border-radius: var(--r-sm); }
+.em-target { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.em-rules ul { margin: 0; padding-left: 16px; }
+.em-rules li { margin: 2px 0; }
+@media (max-width: 900px) {
+  .em-floor .tl-row { flex-direction: column; }
+  .em-floor .tl-left { flex: none; width: 100%; }
+  .em-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .em-foot { grid-template-columns: minmax(0, 1fr); }
+}

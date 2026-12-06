@@ -4,7 +4,7 @@
 // (crop cards; tap one for its make-until target). Not-done tiles keep their colour: a border, a badge and a caption bar. Display only:
 // every number is tileView's (engine/week/views.ts); a press sends the free `paint` command, the listed tb choice or `makeUntil`.
 
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
 import { AUTO_NODE, RESOURCE_GLYPH, autoNodeCost, autoNodeReady, autoOn, buildingFlows, previewWeek, stockView, tileView, tileWaste, type TileCell, type TileGood, type TileView } from '../../engine/index';
 import { goodBg, goodImg, mercImg, mercPlay, tileImg } from '../look';
@@ -132,11 +132,23 @@ function BuildingGoods({ s, b, v }: { s: GameState; b: BuildingState; v: TileVie
   );
 }
 
-export function TileGrid({ s, b, cs, send }: { s: GameState; b: BuildingState; cs: Choice[]; send: Send }) {
+/** `cols` fixes the grid's columns, `side` replaces the goods rows beside it and `under` sits below the grid (the Embassy: its favour rows and rules, Embassy.tsx). */
+export function TileGrid({ s, b, cs, send, cols: fixed, side, under }: { s: GameState; b: BuildingState; cs: Choice[]; send: Send; cols?: number; side?: ReactNode; under?: ReactNode }) {
   const v = tileView(s, b.name), [at, setAt] = useState<{ el: HTMLElement; i: number } | null>(null);
   if (!v) return null;
-  const auto = autoOn(s, b), n = v.cells.length, cols = n + 1 > 12 ? 8 : 6, total = Math.ceil((n + 1) / cols) * cols, buy = cs.find(c => c.cmd.t === 'buyTile');
+  const auto = autoOn(s, b), n = v.cells.length, cols = fixed ?? (n + 1 > 12 ? 8 : 6), total = Math.ceil((n + 1) / cols) * cols, buy = cs.find(c => c.cmd.t === 'buyTile');
   const waste = tileWaste(s, b.name); // D-1154: the work past its tiles, said at the tiles' head with the buy next to it
+  const map = (
+    <div className="tl-map" style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))`, maxWidth: `${cols * 118}px` }}>
+      {v.cells.map(c => <Tile key={c.index} s={s} b={b} c={c} v={v} auto={auto} onPick={el => !auto && setAt({ el, i: c.index })} />)}
+      <button type="button" className="tl-land buy" data-testid="tile-buy" disabled={!buy} onClick={() => buy && send(buy)}
+        {...tip(['Buy a tile', `${v.price} gold; it starts as ${v.next ?? 'empty'}`, 'Each tile costs more than the last', buy ? null : `short of gold (have ${s.gold})`])}>
+        <span className="tl-buyplus">+ Tile</span>
+        <Chip size="sm" icon={RESOURCE_GLYPH.gold} n={v.price} short={!buy} />
+      </button>
+      {Array.from({ length: total - n - 1 }, (_, i) => <span key={i} className="tl-land" aria-hidden="true" />)}
+    </div>
+  );
   return (
     <Panel className="tl-panel" testid="tiles" title="Hands on the field" icon="⚒️"
       right={<>
@@ -147,16 +159,8 @@ export function TileGrid({ s, b, cs, send }: { s: GameState; b: BuildingState; c
         <button type="button" className="btn sm" data-testid="tile-need-buy" disabled={!buy} onClick={() => buy && send(buy)}
           {...tip(['Buy a tile', `${v.price} gold; it starts as ${v.next ?? 'empty'}`, buy ? null : `short of gold (have ${s.gold})`])}>+ Tile {v.price} g</button></p>}
       <div className="tl-row">
-      <div className="tl-map" style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))`, maxWidth: `${cols * 118}px` }}>
-        {v.cells.map(c => <Tile key={c.index} s={s} b={b} c={c} v={v} auto={auto} onPick={el => !auto && setAt({ el, i: c.index })} />)}
-        <button type="button" className="tl-land buy" data-testid="tile-buy" disabled={!buy} onClick={() => buy && send(buy)}
-          {...tip(['Buy a tile', `${v.price} gold; it starts as ${v.next ?? 'empty'}`, 'Each tile costs more than the last', buy ? null : `short of gold (have ${s.gold})`])}>
-          <span className="tl-buyplus">+ Tile</span>
-          <Chip size="sm" icon={RESOURCE_GLYPH.gold} n={v.price} short={!buy} />
-        </button>
-        {Array.from({ length: total - n - 1 }, (_, i) => <span key={i} className="tl-land" aria-hidden="true" />)}
-      </div>
-      <BuildingGoods s={s} b={b} v={v} />
+      {under ? <div className="tl-left">{map}{under}</div> : map}
+      {side === undefined ? <BuildingGoods s={s} b={b} v={v} /> : side}
       </div>
       {v.warns.length > 0 && <p className="tl-warn" data-testid="tile-warn">{v.warns.join(' · ')}</p>}
       {at && <Picker b={b} v={v} at={at.el} tile={at.i} onClose={() => setAt(null)} send={send} />}

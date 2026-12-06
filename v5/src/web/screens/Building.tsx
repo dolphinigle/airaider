@@ -11,7 +11,7 @@ import type { BuildingState, Choice, GameState } from '../../engine/types';
 import type { BuildingKey } from '../../engine/index';
 import { BUILDINGS, raceLabel } from '../../engine/data';
 import { BuildingIcon } from '../BuildingIcon';
-import { OFFICE, P, PIT, PENS, RESOURCE_GLYPH, TORTURE, buildingFlows, controlView, needName, officeLines, assignAdd, figText, workNote, buildingKey, goodGlyph, penCap, pitXp, lessonsOf, lessonStatus, lessonLine, buildingTree, skillGlyph, treeOf, prestigeFormula, workDoes, leanIcon, gendersWord, looksLines, ticketShown, CAPTIVE_MARKET, timesText, RELIQUARY, relicMenuOpen
+import { OFFICE, P, PIT, PENS, RESOURCE_GLYPH, TORTURE, buildingFlows, controlView, needName, officeLines, assignAdd, figText, workNote, buildingKey, goodGlyph, penCap, pitXp, lessonsOf, lessonStatus, lessonLine, buildingTree, skillGlyph, treeOf, prestigeFormula, workDoes, leanIcon, gendersWord, looksLines, ticketShown, CAPTIVE_MARKET, timesText, RELIQUARY, relicMenuOpen, EMBASSY
 } from '../../engine/index';
 
 import { KIND_ICON, buildingImg, byId, cap, findChoice } from '../look';
@@ -19,6 +19,7 @@ import { ChoiceBtn } from '../ui';
 import { Badge, Chip, CountUp, Drawer, Gauge, IconBtn, Panel, Pips, Popover, PortraitCard, ScreenHead, Slot, Toggle, num, signed, tip } from '../kit';
 import { JobSlots } from './JobSlots';
 import { CropCards, TileGrid } from './Tiles';
+import { EmbassyFloor } from './Embassy';
 import { GoodIcon } from '../GoodIcon';
 import { PlaceBuys, Rest, UnitRelic, Upgrades, unitOf, walkToRelics } from './parts';
 const walkMenu = (cs: Choice[], act: ScreenProps['act']): void => walkToRelics(cs, act);
@@ -429,8 +430,9 @@ export function Building({ s, cs, send, act, aiOn }: ScreenProps) {
       <div className="bs-body">
         {b.jobs.length > 0 && <Panel className="bs-workers" testid="workers"><JobSlots s={s} b={b} cs={cs} send={send} /><PlaceBuys s={s} name={name} cs={cs} send={send} /></Panel>} {/* point 1113: no relic row (the Relic menu holds them) */}
         {!b.jobs.length && b.rooms.length > 0 && <Panel className="bs-workers" testid="rooms"><PlaceBuys s={s} name={name} cs={cs} send={send} /></Panel>}
-        {b.tiles.length > 0 && <TileGrid s={s} b={b} cs={cs} send={send} />}
-        {b.tiles.length > 0 && <CropCards s={s} b={b} cs={cs} send={send} />}
+        {name === EMBASSY ? <EmbassyFloor s={s} b={b} cs={cs} send={send} /> : <>{/* the Embassy's tiles sit beside its favour rows (Mock C) */}
+          {b.tiles.length > 0 && <TileGrid s={s} b={b} cs={cs} send={send} />}
+          {b.tiles.length > 0 && <CropCards s={s} b={b} cs={cs} send={send} />}</>}
         <HuntFor s={s} cs={cs} send={send} />
         {(name === 'Inn' || name === CAPTIVE_MARKET) && <WantedNotice s={s} name={name} cs={cs} send={send} />}
         {name === RELIQUARY && relicMenuOpen(s) && <Panel className="bs-office" testid="reliquary-menu"><p className="note">🏺 Give, swap, sell, use orbs and hunt mods on the Relic menu.</p><button type="button" className="btn small go" data-testid="reliquary-to-menu" onClick={() => walkMenu(cs, act)}>🏺 Relic menu ▸</button></Panel>}

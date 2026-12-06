@@ -3,7 +3,7 @@
 
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
 import { traitMoraleOf } from '../../engine/base/week';
-import { buildingFlows, buildingFlowsText } from '../../engine/index';
+import { EMBASSY, buildingFlows, buildingFlowsText, embassyLines } from '../../engine/index';
 import { payWords } from '../../engine/contracts';
 import { BATTLE_ITEMS, BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUILDING, NEEDS, decorName, needName } from '../../engine/data';
 import {
@@ -204,6 +204,7 @@ const BUILDING: Render = s => {
     ...(() => { const why = outputWhy(s, b.name), was = s.base.output[b.name] ?? 0; return why ? [`  CONDITIONS on its goods: ${why}${was > 0 ? ` (its goods ${r1(was)} → ${r1(was * outputMult(s, b.name))} at last week's work)` : ''}`] : []; })(), // D-1126: the "why"
     ...(b.name === P.inventory.building ? warehouseLines(s) : []), // D-0968: the Warehouse's decay and combinator
     ...(b.name === P.items.building ? arsenalLines(s) : []), // D-0978: the Arsenal's effectiveness and its items
+    ...(b.name === EMBASSY ? embassyLines(s, buildingFlows(s, EMBASSY)) : []), // the Embassy page (Mock C): favour, the week's net and decay, the ladder, the lanes
     // buildingKey: the key number this week and last, the workers, the efficiency the week runs at (the GUI tile's tip)
     ...(b.jobs.length || k.kind === 'housing' ? [`  ${k.tip.slice(1).filter(l => l !== k.workText).join(' · ')}`] : []),
     ...(() => { const t = buildingFlowsText(buildingFlows(s, b.name)); return t ? [`  ${t}`] : []; })(), // D-1103 point 1113: the goods made and used here this week
