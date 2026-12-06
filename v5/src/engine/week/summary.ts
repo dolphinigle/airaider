@@ -76,3 +76,4 @@ export function endWeekSummary(s: GameState): EndWeekSummary {
     prestige: { before: e.prestige.before, after: e.prestige.held, change: e.prestige.change, dims: e.prestige.dims },
   };
 }
+

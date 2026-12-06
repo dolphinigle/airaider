@@ -188,6 +188,14 @@ export function mercRing(s: GameState): { id: string; unit: string }[] {
   ];
 }
 
+/** D-1103 point 1092: nobody goes on a quest this week: the board has quests and none is picked with a full squad. The base's
+ *  Quests door wears the warn badge, and the text UI's board line says so. */
+export function noQuestThisWeek(s: GameState): boolean {
+  if (!s.quest.board.length) return false;
+  const q = s.quest.board.find(x => x.id === s.quest.plan.quest);
+  return !q || s.quest.plan.squad.length < q.size;
+}
+
 /** Navigation choices for the current screen (ids: end, next, back, the screen names (a building card: research too), b<n> buildings, m<n> mercs, th<n> thralls, cpo<captive id number> a captive's card on the pens; a merc card also mprev and mnext, D-0601). */
 export function weekChoices(s: GameState): Choice[] {
   const out: Choice[] = [], sc = s.screen.name;
@@ -196,7 +204,7 @@ export function weekChoices(s: GameState): Choice[] {
     if (sc === 'base') {
       out.push(endChoice(s));
       out.push(...difficultyChoices(s)); // FT-036 (D-1103 point 971): lower the setting, never raise it
-      out.push({ id: 'board', label: s.quest.plan.quest ? 'The quest board (change the plan)' : 'The quest board (pick this week\'s quest)', group: 'open', cmd: { t: 'open', screen: 'board' } });
+      out.push({ id: 'board', label: !noQuestThisWeek(s) ? 'The quest board (change the plan)' : s.quest.plan.quest ? 'The quest board (⚠ the squad is not full: nobody goes out this week)' : 'The quest board (⚠ pick this week\'s quest: nobody goes out this week)', group: 'open', cmd: { t: 'open', screen: 'board' } });
       for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Prison']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office'] || s.base.buildings[BROKER]) && (name !== 'pens' || pensOpen(s)) && (name !== 'inventory' || inventoryOpen(s)) && (name !== 'relics' || relicMenuOpen(s)) && (name !== 'factions' || factionsOpen(s)) && (name !== 'terror' || terrorOpen(s))) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
       holdOrder(s).map(n => s.base.buildings[n]!).forEach((b, i) => out.push({ id: `b${i + 1}`, label: `Open ${b.name}`, group: 'open', cmd: { t: 'open', screen: 'building', id: b.name } }));
     }
