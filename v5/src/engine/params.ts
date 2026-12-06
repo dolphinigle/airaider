@@ -1263,6 +1263,7 @@ innRows: [
     // D-1103 points 402-404, 407: half of all faction quests carry a weird mod, on any difficulty, on top of every other mod: the squad deals
     // x0.6 (40% less) and a merc with its answer X hits x4 on top (x2.4 net); X one of the 17 non-battle skills or a race (26 versions)
     weirdChance: 0.5,
+    weirdCheckLean: 0.75,    // D-1103 point 1122 (the designer: "quests with the specific skill mod (eg need animal handling) will lean its skill checks twoards that skill (eg 75% chance)"): each check of a quest whose weird mod needs a skill asks that skill with this chance
     weirdSquad: 0.6,
     weirdAnswer: 4,
     // D-1103 point 402: free favour on a win, outside the budget, as a share of the deal's value: a quest 10% of its budget (30% with a

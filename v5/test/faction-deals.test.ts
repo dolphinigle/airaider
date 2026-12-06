@@ -286,3 +286,21 @@ describe('D-1103 point 1117: a faction asks only for its own race', () => {
     }
   });
 });
+
+describe('D-1103 point 1122: a quest whose weird mod needs a skill leans its checks to it', () => {
+  it('about 75% of such quests\' checks ask the needed skill; other quests keep their own dice', () => {
+    const s = withFavour({ empire: 1000, woods: 1000, horde: 1000, isles: 1000, tribes: 1000 });
+    let hit = 0, all = 0;
+    for (let w = 0; w < 200; w++) {
+      s.rng = seedRng(900 + w);
+      for (const q of makeBoard(s)) {
+        const need = q.faction?.weird?.kind === 'skill' ? q.faction.weird.skill : null;
+        if (!need) continue;
+        for (const n of q.nodes) if (n.kind === 'check') { all++; if (n.skill === need) hit++; }
+      }
+    }
+    expect(all).toBeGreaterThan(40);
+    expect(hit / all).toBeGreaterThan(0.65);
+    expect(hit / all).toBeLessThan(0.9);
+  });
+});

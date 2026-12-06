@@ -242,12 +242,18 @@ export function bossShare(q: Pick<Quest, 'size' | 'nodes'>, h: number): number {
  */
 function dealChecks(s: GameState, q: Quest, squad: Merc[], prize: CheckPrize): void {
   const r = s.rng, Q = P.quest, lean = checkLean(s, squad, q.level, factionOf(q.faction)?.skills), loc = questLocation(q), used = new Set<string>();
+  // D-1103 point 1122: a quest whose weird mod needs a skill asks it at each check with P.factionDeals.weirdCheckLean (a curio holding it first)
+  const need = q.faction?.weird?.kind === 'skill' ? q.faction.weird.skill : null;
+  let want: string | null = null;
   const curio = (kind: HoldKind): Curio => {
-    const all = loc.curios.filter(c => c.holds.includes(kind)), fresh = all.filter(c => !used.has(c.slug));
-    const c = lean.place(fresh.length ? fresh : all.length ? all : loc.curios);
+    want = need && float(r) < P.factionDeals.weirdCheckLean ? need : null;
+    const all = loc.curios.filter(c => c.holds.includes(kind)), fresh = all.filter(c => !used.has(c.slug)), pool = fresh.length ? fresh : all.length ? all : loc.curios;
+    const fits = want ? pool.filter(c => c.skills.includes(want as never)) : [];
+    const c = lean.place(fits.length ? fits : pool);
     used.add(c.slug);
     return c;
   };
+  const skillOf = (c: Curio): typeof c.skills[number] => (want ? (want as typeof c.skills[number]) : lean.skill(c.skills));
   const before = (i: number): number[] => q.nodes.flatMap((n, k) => (n.kind === 'fight' && k < i ? [k] : [])); // the fights before node i
   const after = (i: number): number => q.nodes.findIndex((n, k) => k > i && n.kind === 'fight');
   let first = true;
@@ -256,12 +262,12 @@ function dealChecks(s: GameState, q: Quest, squad: Merc[], prize: CheckPrize): v
     if (first) {
       first = false;
       const c = curio(prize.kind === 'gold' ? 'gold' : prizeKind(prize.drop));
-      Object.assign(n, { prize, place: c.name, curio: c.slug, skill: lean.skill(c.skills), ends: false });
+      Object.assign(n, { prize, place: c.name, curio: c.slug, skill: skillOf(c), ends: false });
       return;
     }
     const healable = before(idx).length > 0;
-    let kind = dealHazard(s, q.difficulty, healable, true), c = curio(kind), skill = lean.skill(c.skills);
-    if (kind === 'gate' && lean.best(skill) < Q.gateMinChance) { used.delete(c.slug); kind = dealHazard(s, q.difficulty, healable, false); c = curio(kind); skill = lean.skill(c.skills); }
+    let kind = dealHazard(s, q.difficulty, healable, true), c = curio(kind), skill = skillOf(c);
+    if (kind === 'gate' && lean.best(skill) < Q.gateMinChance) { used.delete(c.slug); kind = dealHazard(s, q.difficulty, healable, false); c = curio(kind); skill = skillOf(c); }
     const base = Q.hazardH[q.difficulty] ?? 0, roll = base ? base + Q.hazardRoll * (2 * float(r) - 1) : 0, next = after(idx), nf = next >= 0 ? q.nodes[next] : undefined;
     const toBoss = (kind === 'strengthen' || kind === 'weaken') && nf?.kind === 'fight' && nf.boss;
     const h = kind === 'gate' || kind === 'wound' ? undefined : Math.round((toBoss ? bossShare(q, roll) : roll) * 1000) / 1000;
