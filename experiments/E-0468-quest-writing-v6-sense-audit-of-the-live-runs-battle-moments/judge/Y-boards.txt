@@ -1,0 +1,414 @@
+===== q1
+IN: Foes: Cultists (robed fanatics: hexes, fire rites, sacrificial knives). Place: the roosted castle. Job: find what went missing. Foe names: two. Its text may mention drums or anvil, as scenery.
+OUT: {"foes": ["Hex Cultist", "Fire Acolyte"], "title": "Roosted Castle Cultists", "hook": "Hex cultists and fire acolytes haunt the roosted castle; find what went missing!"}
+===== q2
+IN: Foes: Golems (clay, flesh and iron golems and the rune-binder who drives them). Place: the quiet mold temple. Job: escort someone through. Foe names: three. Its text may mention copper or moss, as scenery. Finds, in this order: a common relic (an old thing).
+OUT: {"foes": ["Clay Golem", "Iron Golem", "Rune Binder"], "title": "Mold Temple Golems", "hook": "Golems and a rune-binder hold the quiet mold temple; escort someone through!", "drops": ["a linen-wrapped old thing from the offering altar"]}
+===== q3
+IN: Foes: Insects (insects and arachnids: carapace walls, stingers, venom sacs). Place: the wild orchard. Job: rescue someone taken. Foe names: one. Its text may mention pigs or anvil, as scenery.
+OUT: {"foes": ["Stinger Wasp"], "title": "Wild Orchard Wasps", "hook": "Stinger wasps swarm the wild orchard; rescue someone taken from the trees!"}
+===== q4
+IN: Foes: Spirits (nature and ancestor spirits: wisps, totems, spirit animals). Place: the larkward grove. Job: avenge someone. Foe names: three. Its text may mention ice or candles, as scenery.
+OUT: {"foes": ["Wisp", "Totem Warden", "Spirit Stag"], "title": "Spirits of Larkward Grove", "hook": "Wisps, totem wardens and spirit stags haunt the larkward grove; avenge the dead!"}
+===== q5
+IN: Foes: Gargoyles (gargoyles and living statues: stone walls, crushing fists, warding idols). Place: the volcano. Job: take back something stolen. Foe names: three. Boss word: Captain. Its text may mention statues or mushrooms, as scenery. Finds, in this order: a common relic (an old thing).
+OUT: {"foes": ["Gargoyle", "Living Statue", "Warding Idol"], "boss": "Captain Ashgrim", "title": "Gargoyles of the Volcano", "hook": "Gargoyles, living statues and warding idols guard the volcano; retake what was stolen!", "drops": ["a sackcloth-wrapped old thing from the cinder vault"]}
+===== q6
+IN: Foes: Zombies (shambling dead and plague carriers, raised by a corpse-caller). Place: the sunstamp necropolis. Job: escort someone through. Foe names: one. Boss word: Matron. Its text may mention banners or candles, as scenery.
+OUT: {"foes": ["Plague Carrier"], "boss": "Matron Vell", "title": "Zombies of Sunstamp Necropolis", "hook": "Zombies shamble the sunstamp necropolis; escort someone through their ranks!"}
+===== q7
+IN: Foes: Golems (clay, flesh and iron golems and the rune-binder who drives them). Place: the winter heel of thunder. Job: find what went missing. Foe names: six. Boss word: Shepherd. Its text may mention maps or nets, as scenery. Twists to pick one from: Thorns (foes that hurt whoever hits them), Hex-skinned (foes with hexed skin), Frost-touched (foes that hit with frost), Vampiric (foes that drink life). Finds, in this order: a common relic (an old thing).
+OUT: {"mods": ["Frost-touched"], "foes": ["Clay Golem", "Flesh Golem", "Iron Golem", "Rune Binder", "Iron Sentry", "Clay Stalker"], "boss": "Shepherd Grimholt", "title": "Winter Heel Golems", "hook": "Golems stalk the winter heel of thunder; find what went missing!", "drops": ["a fur-wrapped old thing from the drift cairn"]}
+===== q1
+IN: Foes: Slimes (oozes and jellies: engulfing blobs, acid spitters). Place: the sewers. Job: scare them off for good. Foe names: one. Its text may mention statues or copper, as scenery.
+OUT: {"foes": ["Acid Slime"], "title": "Slimes in the Sewers", "hook": "Scare the acid slime off for good in the sewers near copper statues!"}
+===== q2
+IN: Foes: Eldritch (tentacled things from beyond: watching eyes, mind blasts). Place: the black cove. Job: rescue someone taken. Foe names: one. Its text may mention bells or bones, as scenery.
+OUT: {"foes": ["Watching Eye"], "title": "Black Cove Rescue", "hook": "Rescue the captive taken by watching eyes in the black cove, past bones!"}
+===== q3
+IN: Foes: Demons (muscular brutes from below: horned bruisers, hellfire blades). Place: the demon bazaar. Job: scare them off for good. Foe names: one. Its text may mention kettle or salt, as scenery.
+OUT: {"foes": ["Horned Bruiser"], "title": "Demons of the Bazaar", "hook": "Scare horned brutes off for good at the demon bazaar, past kettle stalls!"}
+===== q1
+IN: Foes: Golems (clay, flesh and iron golems and the rune-binder who drives them). Place: the marl kiln wood. Job: rescue someone taken. Foe names: two. Its text may mention mushrooms or chains, as scenery.
+OUT: {"foes": ["Clay Golem", "Iron Golem"], "title": "Marl Kiln Golems", "hook": "Clay and iron golems patrol the marl kiln wood; rescue the taken captive!"}
+===== q2
+IN: Foes: Slavers (slave-takers of every people with nets, clubs and hounds, cruel and heavy with restraints, and the chained warrior thralls they drive into the fight). Place: the counting hulk. Job: clear them out. Foe names: three. Its text may mention ash or rust, as scenery.
+OUT: {"foes": ["Slave-Taker", "Chained Thrall", "Slaver Hound"], "title": "Counting Hulk Slavers", "hook": "Slavers with nets and hounds haunt the counting hulk; clear them out!"}
+===== q3
+IN: Foes: Insects (insects and arachnids: carapace walls, stingers, venom sacs). Place: the frost-bloom slopes. Job: find what went missing. Foe names: one. Its text may mention beehives or copper, as scenery.
+OUT: {"foes": ["Carapace Beetle"], "title": "Insects of Frost-Bloom", "hook": "Venom-stinging insects prowl the frost-bloom slopes; find what went missing!"}
+===== q1
+IN: Foes: Insects (insects and arachnids: carapace walls, stingers, venom sacs). Place: the hive village. Job: take back something stolen. Foe names: one. Its text may mention masks or rust, as scenery.
+OUT: {"title": "Carapace Stingers' Hive", "foes": ["Carapace Stinger"], "hook": "Carapace Stingers robbed the hive village; win back the stolen honey!"}
+===== q2
+IN: Foes: Gargoyles (gargoyles and living statues: stone walls, crushing fists, warding idols). Place: the bell temple. Job: avenge someone. Foe names: two. Its text may mention pigs or bones, as scenery.
+OUT: {"title": "Bell Temple Gargoyles", "foes": ["Stone Warden", "Idol Crusher"], "hook": "Stone Warden, Idol Crusher slew our priest; avenge him in the bell temple!"}
+===== q3
+IN: Foes: Ensorcelled thralls (men and women held by the mind control of their enchanter masters and mistresses, who dress them up and drive them). Place: the desecrated cathedral. Job: scare them off for good. Foe names: two. Its text may mention mirrors or mushrooms, as scenery.
+OUT: {"title": "Thralls of the Cathedral", "foes": ["Veiled Bride", "Gilded Footman"], "hook": "Veiled Bride, Gilded Footman haunt the desecrated cathedral; scare them off for good!"}
+===== q4
+IN: Foes: Unknown (something nobody can name). Place: the abandoned fort. Job: avenge someone. Foe names: one. Its text may mention teeth or banners, as scenery. Pairs: "no weakness, no resistance", "weak to frost, resists fire", "weak to physical, resists frost", "weak to lightning, resists spirit".
+OUT: {"title": "The Nameless Thing", "pair": "weak to frost, resists fire", "foes": ["Nameless Thing"], "hook": "Nameless Thing haunts the abandoned fort; avenge the knight its teeth tore apart!"}
+===== q5
+IN: Foes: Dragons (drakes and wyverns with their kobold broods: fire breath, claws). Place: the hoard cavern. Job: clear them out. Foe names: one. Boss word: Brute. Its text may mention salt or scarecrow, as scenery.
+OUT: {"title": "Ember Drake Hoard", "boss": "Brute Ashmaw", "foes": ["Ember Drake"], "hook": "Ember Drakes and kobold broods nest in the hoard cavern; clear them out!"}
+===== q6
+IN: Foes: Vampires (pale nobles and their thralls: quick claws, blood magic, bats and wolves). Place: the desert caravanserai. Job: hunt down their leader. Foe names: five. Boss word: Fool. Its text may mention ferry or feathers, as scenery.
+OUT: {"title": "Caravanserai Vampire Nobles", "boss": "Fool Vesper", "foes": ["Pale Noble", "Blood Weaver", "Quick Claw", "Dire Wolf", "Night Bat"], "hook": "Pale Nobles, Blood Weavers, Night Bats haunt the desert caravanserai; hunt their leader!"}
+===== q7
+IN: Foes: Unknown (something nobody can name). Place: Footprints in the sand. Job: rescue someone taken. Foe names: five. Boss word: Fool. Its text may mention ledger or reeds, as scenery. Twists to pick one from: Fire-touched (foes that hit with fire), Frost-touched (foes that hit with frost), Iron-skinned (foes with iron skin), Vampiric (foes that drink life). Pairs: "no weakness, no resistance", "weak to fire, resists frost", "weak to lightning, resists frost", "weak to spirit, resists dark".
+OUT: {"title": "Footprints in Sand", "boss": "Fool Drennick", "foes": ["Reed Thing", "Hollow Hand", "Sand Watcher", "Grey Walker", "Nameless Shape"], "mods": ["Iron-skinned"], "pair": "weak to lightning, resists frost", "hook": "Unnamed iron-skinned things left footprints in the sand; rescue the clerk they took!"}
+===== q1
+IN: Foes: Ensorcelled thralls (men and women held by the mind control of their enchanter masters and mistresses, who dress them up and drive them). Place: the petrified realm. Job: hunt down their leader. Foe names: three. Its text may mention drums or ledger, as scenery.
+OUT: {"foes": ["Ensorcelled Thrall", "Drum Bearer", "Painted Puppet"], "title": "Petrified Realm Thralls", "hook": "Ensorcelled thralls march the petrified realm; hunt down their enchanter leader!"}
+===== q2
+IN: Foes: Celestials (a stern heavenly host: halos, spears, wings, choir-callers). Place: the brass hospice. Job: scare them off for good. Foe names: one. Its text may mention mirrors or ferry, as scenery.
+OUT: {"foes": ["Celestial"], "title": "Brass Hospice Celestials", "hook": "Scare off the spear-wielding celestials haunting the brass hospice for good!"}
+===== q3
+IN: Foes: Devils (horned tricksters from below: hellfire, binding contracts, imps). Place: the iron debt stacks. Job: find what went missing. Foe names: one. Its text may mention maps or wheel, as scenery.
+OUT: {"foes": ["Horned Devil"], "title": "Devils in Iron Stacks", "hook": "Horned devils haunt the iron debt stacks; find what went missing!"}
+===== q1
+IN: Foes: Tribesmen (tribal warriors: spears and javelins, shamans, war hounds). Place: the logging camp. Job: clear them out. Foe names: three. Its text may mention rope or beehives, as scenery.
+OUT: {"foes": ["Tribal Spearman", "Tribal Shaman", "War Hound"], "title": "Tribesmen at the Camp", "hook": "Tribesmen with spears and shamans raid the logging camp; clear them out!"}
+===== q2
+IN: Foes: Devils (horned tricksters from below: hellfire, binding contracts, imps). Place: the court of unwritten years. Job: burn their nest. Foe names: one. Its text may mention beehives or rust, as scenery.
+OUT: {"foes": ["Horned Devil"], "title": "Unwritten Court Devils", "hook": "Horned devils nest in the court of unwritten years; go burn their nest!"}
+===== q3
+IN: Foes: Bandits (outlaws of every people: cutthroats, archers, thugs). Place: the buried colossus. Job: escort someone through. Foe names: three. Its text may mention ash or lantern, as scenery.
+OUT: {"foes": ["Cutthroat", "Outlaw Archer", "Hired Thug"], "title": "Bandits in the Colossus", "hook": "Bandits lurk in the ash of the buried colossus; escort a merchant through!"}
+===== q1
+IN: Foes: Devils (horned tricksters from below: hellfire, binding contracts, imps). Place: the iron debt stacks. Job: avenge someone. Foe names: two. Its text may mention chains or anvil, as scenery.
+OUT: {"foes": ["Horned Imp", "Iron Binder"], "title": "Imps of Iron Debt", "hook": "Avenge the miner: hunt horned imps and binders in the iron debt stacks!"}
+===== q2
+IN: Foes: Beasts (wild animals: wolves, bears, boars and their pack leaders). Place: the warrens. Job: clear them out. Foe names: one. Its text may mention ash or honey, as scenery.
+OUT: {"foes": ["Warren Wolf"], "title": "Wolves of the Warrens", "hook": "Clear the warrens of the wolf packs that drag off shepherds' lambs!"}
+===== q3
+IN: Foes: Slimes (oozes and jellies: engulfing blobs, acid spitters). Place: the cinnabar bill kilns. Job: hunt down their leader. Foe names: one. Its text may mention beehives or tar, as scenery.
+OUT: {"foes": ["Acid Spitter"], "title": "Slimes of the Kilns", "hook": "Hunt the slime leader that spits acid in the cinnabar bill kilns!"}
+===== q4
+IN: Foes: Plants (walking thorns and carnivorous blooms: vine walls, spore pods). Place: the stone seed asylum. Job: clear them out. Foe names: one. Its text may mention moss or ledger, as scenery.
+OUT: {"foes": ["Walking Thorn"], "title": "Thorns of the Asylum", "hook": "Clear the walking thorns that choke the moss of the stone seed asylum!"}
+===== q5
+IN: Foes: Eldritch (tentacled things from beyond: watching eyes, mind blasts). Place: the warped forest. Job: hunt down their leader. Foe names: three. Boss word: Shepherd. Its text may mention hooks or rust, as scenery. Finds, in this order: a common relic (an old thing).
+OUT: {"foes": ["Watcher Eye", "Hook Horror", "Mind Lurker"], "boss": "Eye Shepherd", "title": "Warped Forest Eyes", "hook": "Hunt the Eye Shepherd and its watching eyes in the warped forest!", "drops": ["a rag-wrapped old thing from the hollow oak"]}
+===== q6
+IN: Foes: Unknown (something nobody can name). Place: the silent woods. Job: escort someone through. Foe names: three. Boss word: Butcher. Its text may mention scarecrow or tar, as scenery. Pairs: "no weakness, no resistance", "weak to spirit, resists fire", "weak to spirit, resists dark", "weak to frost, resists physical". Finds, in this order: a common recruit.
+OUT: {"pair": "weak to spirit, resists dark", "foes": ["Nameless Shape", "Hollow Thing", "Grey Stalker"], "boss": "Silent Butcher", "title": "Nameless Shapes, Silent Woods", "hook": "Escort the scribe through silent woods past nameless hunting shapes!", "drops": ["a cloaked recruit from the scarecrow's tar pit"]}
+===== q7
+IN: Foes: Soldiers (a drilled company: shield line, crossbows, sergeants, a chaplain). Place: the stone siege nursery. Job: escort someone through. Foe names: five. Boss word: Tyrant. Its text may mention smoke or ferry, as scenery. Twists to pick one from: Regenerating (foes that heal), Frost-touched (foes that hit with frost), Storm-touched (foes that hit with lightning), Hex-skinned (foes with hexed skin). Finds, in this order: a rare relic (an old thing).
+OUT: {"mods": ["Regenerating"], "foes": ["Shield Guard", "Crossbowman", "Sergeant", "Field Chaplain", "Drill Pikeman"], "boss": "Tyrant General", "title": "Soldiers of the Nursery", "hook": "Escort the envoy through smoke past drilled soldiers in the stone siege nursery!", "drops": ["an oiled-cloth old thing from the sunken ferry"]}
+===== q1
+IN: Foes: Constructs (clockwork machines: plated walls, turrets, flamers). Place: the iron snowmelt pit. Job: escort someone through. Foe names: three. Its text may mention salt or copper, as scenery.
+OUT: {"foes": ["Plated Wall", "Brass Turret", "Clockwork Flamer"], "title": "Snowmelt Pit Escort", "hook": "Escort the courier through the iron snowmelt pit, past clockwork turrets and flamers!"}
+===== q2
+IN: Foes: Soldiers (a drilled company: shield line, crossbows, sergeants, a chaplain). Place: the burned town. Job: avenge someone. Foe names: three. Its text may mention maps or rust, as scenery.
+OUT: {"foes": ["Shieldman", "Crossbowman", "Sergeant"], "title": "Burned Town Vengeance", "hook": "Avenge your kin on the crossbows and sergeants of the burned town!"}
+===== q3
+IN: Foes: Eastern Empire (the Empress's guard: drilled spears, physicians, court mages and alchemists). Place: the pavilion of suspended rain. Job: clear them out. Foe names: two. Its text may mention candles or statues, as scenery.
+OUT: {"foes": ["Spear Guard", "Court Mage"], "title": "Suspended Rain Pavilion", "hook": "Clear the Empress's spearmen and court mages from the pavilion of suspended rain!"}
+===== q1
+IN: Foes: Eldritch (tentacled things from beyond: watching eyes, mind blasts). Place: the ember notary. Job: avenge someone. Foe names: one. Its text may mention beehives or eels, as scenery.
+OUT: {"title": "Ember Notary Vengeance", "foes": ["Void Tentacle"], "hook": "Avenge the ember notary, murdered by a mind-blasting Void Tentacle beneath the beehives!"}
+===== q2
+IN: Foes: Spirits (nature and ancestor spirits: wisps, totems, spirit animals). Place: Samara houses. Job: hold the place until dawn. Foe names: two. Its text may mention moss or coffins, as scenery.
+OUT: {"title": "Hold the Samara Houses", "foes": ["Marsh Wisp", "Ancestor Totem"], "hook": "Wisps and totems swarm the Samara houses! Hold the moss-choked yards until dawn!"}
+===== q3
+IN: Foes: Gargoyles (gargoyles and living statues: stone walls, crushing fists, warding idols). Place: the watchtower. Job: hunt down their leader. Foe names: three. Its text may mention maps or bones, as scenery.
+OUT: {"title": "Watchtower Gargoyle Hunt", "foes": ["Stone Warden", "Crushing Fist", "Warding Idol"], "hook": "Hunt the leader of the stone wardens, fists and idols in the watchtower!"}
+===== q1
+IN: Foes: Slavers (slave-takers of every people with nets, clubs and hounds, cruel and heavy with restraints, and the chained warrior thralls they drive into the fight). Place: the galley docks. Job: avenge someone. Foe names: two. Its text may mention lantern or ferry, as scenery. Finds, in this order: a common relic (an old thing).
+OUT: {"title": "Galley Dock Slavers", "foes": ["Slaver", "Chained Thrall"], "hook": "Slavers and chained thralls hold the galley docks; avenge your slain kin!", "drops": ["a sailcloth-wrapped old thing from the rotten galley hold"]}
+===== q2
+IN: Foes: Elven Woods (the Elder's wardens: archers, druids, sages). Place: the milkroot undergarden. Job: scare them off for good. Foe names: one. Its text may mention silk or honey, as scenery.
+OUT: {"title": "Elven Wardens of Milkroot", "foes": ["Elven Warden"], "hook": "Elven wardens guard the milkroot undergarden; scare them off for good!"}
+===== q3
+IN: Foes: Insects (insects and arachnids: carapace walls, stingers, venom sacs). Place: the jungle village. Job: burn their nest. Foe names: two. Its text may mention teeth or crows, as scenery.
+OUT: {"title": "Jungle Village Insect Nest", "foes": ["Carapace Beetle", "Venom Spider"], "hook": "Carapace beetles and venom spiders swarm the jungle village; burn their nest!"}
+===== q4
+IN: Foes: Skeletons (skeleton shields and bone archers, raised by necromancers). Place: the open churchyard. Job: hunt down their leader. Foe names: two. Its text may mention ferry or kettle, as scenery.
+OUT: {"title": "Skeletons in the Churchyard", "foes": ["Bone Shield", "Bone Archer"], "hook": "Bone shields and archers rise across the open churchyard; hunt down their leader!"}
+===== q5
+IN: Foes: Greenskins (orc bruisers, goblin sneaks and archers with their bombs, a goblin shaman, wolf riders). Place: the broken menagerie. Job: clear them out. Foe names: three. Boss word: Queen. Its text may mention wheel or mirrors, as scenery.
+OUT: {"title": "Greenskins in the Menagerie", "foes": ["Orc Bruiser", "Goblin Sneak", "Wolf Rider"], "boss": "Queen Snaggle", "hook": "Orc bruisers and wolf riders hold the broken menagerie; clear them out!"}
+===== q6
+IN: Foes: Gargoyles (gargoyles and living statues: stone walls, crushing fists, warding idols). Place: the quarried bolt. Job: escort someone through. Foe names: four. Boss word: Bishop. Its text may mention statues or drums, as scenery. Finds, in this order: a common relic (an old thing).
+OUT: {"title": "Quarried Bolt Gargoyles", "foes": ["Gargoyle", "Stone Wall", "Crushing Fist", "Warding Idol"], "boss": "Bishop Stonevow", "drops": ["a cloaked old thing from the collapsed quarry shaft"], "hook": "Gargoyles and stone idols block the quarried bolt; escort the refugee through!"}
+===== q7
+IN: Foes: Mermen (sea folk: trident fighters, net throwers, tide callers). Place: the raider beach. Job: burn their nest. Foe names: three. Boss word: Smith. Its text may mention honey or nets, as scenery. Twists to pick one from: Frost-touched (foes that hit with frost), Iron-skinned (foes with iron skin), Fire-touched (foes that hit with fire), Storm-touched (foes that hit with lightning).
+OUT: {"mods": ["Storm-touched"], "title": "Raider Beach Mermen", "foes": ["Trident Fighter", "Net Thrower", "Tide Caller"], "boss": "Brine Smith", "hook": "Mermen with tridents and nets hold the raider beach; burn their nest!"}
+===== q1
+IN: Foes: Tribesmen (tribal warriors: spears and javelins, shamans, war hounds). Place: the split tusk run. Job: clear them out. Foe names: two. Its text may mention copper or smoke, as scenery.
+OUT: {"foes": ["Tribal Spearman", "War Hound"], "title": "Tribesmen at Split Tusk", "hook": "Spearmen and war hounds hold the split tusk run, so clear them out!"}
+===== q2
+IN: Foes: Greenskins (orc bruisers, goblin sneaks and archers with their bombs, a goblin shaman, wolf riders). Place: the warrens. Job: avenge someone. Foe names: two. Its text may mention beehives or drums, as scenery.
+OUT: {"foes": ["Goblin Archer", "Wolf Rider"], "title": "Vengeance in the Warrens", "hook": "Goblin archers and wolf riders haunt the warrens, so avenge our murdered miner!"}
+===== q3
+IN: Foes: Spirits (nature and ancestor spirits: wisps, totems, spirit animals). Place: the pearl horizon stations. Job: hold the place until dawn. Foe names: two. Its text may mention ash or masks, as scenery.
+OUT: {"foes": ["Wisp", "Totem"], "title": "Wisps at Pearl Stations", "hook": "Wisps and totems swarm the pearl horizon stations, so hold until dawn!"}
+===== q1
+IN: Foes: Bandits (outlaws of every people: cutthroats, archers, thugs). Place: the junk town. Job: burn their nest. Foe names: one. Its text may mention goats or masks, as scenery.
+OUT: {"foes": ["Bandit"], "title": "Junk Town Bandits", "hook": "Burn the bandit nest in the junk town before they raid again!"}
+===== q2
+IN: Foes: Ghosts (the restless dead: wraiths, banshees, wailing shades). Place: the barrow woods. Job: take back something stolen. Foe names: one. Its text may mention smoke or mushrooms, as scenery.
+OUT: {"foes": ["Wraith"], "title": "Wraith of Barrow Woods", "hook": "Wrest the stolen crown back from a wraith in the barrow woods!"}
+===== q3
+IN: Foes: Bandits (outlaws of every people: cutthroats, archers, thugs). Place: the thimble tunnels. Job: find what went missing. Foe names: two. Its text may mention ledger or hooks, as scenery.
+OUT: {"foes": ["Cutthroat", "Archer"], "title": "Cutthroats in Thimble Tunnels", "hook": "Cutthroats and archers guard the thimble tunnels, so find what went missing!"}
+===== q1
+IN: Foes: Tribesmen (tribal warriors: spears and javelins, shamans, war hounds). Place: the reed spoor causeway. Job: escort someone through. Foe names: one. Its text may mention salt or rust, as scenery.
+OUT: {"foes": ["Tribal Spearman"], "title": "Reed Causeway Spearmen", "hook": "Spearmen and war hounds hold the reed causeway; escort the salt envoy through!"}
+===== q2
+IN: Foes: Celestials (a stern heavenly host: halos, spears, wings, choir-callers). Place: the brass hospice. Job: avenge someone. Foe names: three. Its text may mention maps or ash, as scenery.
+OUT: {"foes": ["Halo Warden", "Winged Lancer", "Choir Caller"], "title": "Brass Hospice Celestials", "hook": "Halo wardens, lancers and choir callers hold the brass hospice; avenge the fallen!"}
+===== q3
+IN: Foes: Beasts (wild animals: wolves, bears, boars and their pack leaders). Place: the misty lake isle. Job: scare them off for good. Foe names: three. Its text may mention crows or rust, as scenery.
+OUT: {"foes": ["Grey Wolf", "Lake Bear", "Tusk Boar"], "title": "Misty Isle Beasts", "hook": "Wolves, boars, bears haunt the misty lake isle; scare them off for good!"}
+===== q4
+IN: Foes: Beasts (wild animals: wolves, bears, boars and their pack leaders). Place: the abandoned fort. Job: find what went missing. Foe names: three. Its text may mention drums or nets, as scenery.
+OUT: {"foes": ["Pack Wolf", "Ridge Boar", "Night Bear"], "title": "Abandoned Fort Beasts", "hook": "Wolves, boars and bears lair in the abandoned fort; find the missing drums!"}
+===== q5
+IN: Foes: Bandits (outlaws of every people: cutthroats, archers, thugs). Place: the ox ferry buttress. Job: take back something stolen. Foe names: one. Boss word: Matron. Its text may mention banners or kettle, as scenery.
+OUT: {"foes": ["Cutthroat Archer"], "boss": "Matron Hesk", "title": "Ox Ferry Bandits", "hook": "Bandit archers hold the ox ferry buttress; retake the stolen kettle!"}
+===== q6
+IN: Foes: Catfolk Bazaar (the Bazaar Master's knives: quick blades, poisoners, fences). Place: the lantern orchard. Job: burn their nest. Foe names: five. Boss word: Shepherd. Its text may mention ledger or goats, as scenery.
+OUT: {"foes": ["Quick Blade", "Venom Mixer", "Fence Broker", "Sly Knifer", "Ledger Clerk"], "boss": "Shepherd Mireth", "title": "Lantern Orchard Knives", "hook": "Catfolk knives, poisoners and fences hide in the lantern orchard; burn their nest!"}
+===== q7
+IN: Foes: Soldiers (a drilled company: shield line, crossbows, sergeants, a chaplain). Place: the border wall. Job: avenge someone. Foe names: two. Boss word: Prophet. Its text may mention fog or cradle, as scenery. Twists to pick one from: Iron-skinned (foes with iron skin), Thorns (foes that hurt whoever hits them), Hex-skinned (foes with hexed skin), Radiant-skinned (foes with radiant skin).
+OUT: {"mods": ["Iron-skinned"], "foes": ["Shieldwall Sergeant", "Crossbow Man"], "boss": "Prophet Adrasi", "title": "Border Wall Soldiers", "hook": "Shield lines and crossbows hold the fog-wrapped border wall; avenge the scout!"}
+===== q1
+IN: Foes: Demons (muscular brutes from below: horned bruisers, hellfire blades). Place: the possessed town. Job: find what went missing. Foe names: two. Its text may mention maps or reeds, as scenery.
+OUT: {"foes": ["Horned Brute", "Hellfire Blade"], "title": "Possessed Town Demons", "hook": "Horned brutes and hellfire blades haunt the possessed town; find what went missing!"}
+===== q2
+IN: Foes: Bandits (outlaws of every people: cutthroats, archers, thugs). Place: the raiders' oasis. Job: take back something stolen. Foe names: one. Its text may mention banners or candles, as scenery.
+OUT: {"foes": ["Desert Cutthroat"], "title": "Bandit Oasis Raid", "hook": "Desert cutthroats hold the raiders' oasis; take back the stolen banner!"}
+===== q3
+IN: Foes: Inquisitors (zealous witch hunters: holy knights, crossbows, burning blades). Place: the reclaimed temple. Job: find what went missing. Foe names: three. Its text may mention goats or reeds, as scenery.
+OUT: {"foes": ["Holy Knight", "Crossbow Zealot", "Witch Burner"], "title": "Reclaimed Temple Inquisitors", "hook": "Holy knights, crossbow zealots and witch burners guard the temple; find what's missing!"}
+===== q1
+IN: Foes: Insects (insects and arachnids: carapace walls, stingers, venom sacs). Place: the fey garden. Job: take back something stolen. Foe names: two. Its text may mention reeds or scarecrow, as scenery.
+OUT: {"foes": ["Stinger Beetle", "Venom Spider"], "title": "Fey Garden Spiders", "hook": "Venom spiders and stinger beetles hold fey garden's stolen crown; take it back!"}
+===== q2
+IN: Foes: Plants (walking thorns and carnivorous blooms: vine walls, spore pods). Place: the seed aqueduct. Job: rescue someone taken. Foe names: one. Its text may mention honey or coffins, as scenery.
+OUT: {"foes": ["Thorn Walker"], "title": "Seed Aqueduct Thorns", "hook": "Thorn walkers snatched a miner; rescue him from the seed aqueduct!"}
+===== q3
+IN: Foes: Soldiers (a drilled company: shield line, crossbows, sergeants, a chaplain). Place: the outlaw ruins. Job: escort someone through. Foe names: one. Its text may mention kettle or ice, as scenery.
+OUT: {"foes": ["Shield Soldier"], "title": "Outlaw Ruins Escort", "hook": "Shield soldiers and crossbows block the outlaw ruins; escort the envoy through!"}
+===== q1
+IN: Foes: Constructs (clockwork machines: plated walls, turrets, flamers). Place: the sunken receipt hall. Job: hunt down their leader. Foe names: two. Its text may mention ice or masks, as scenery.
+OUT: {"foes": ["Brass Sentry", "Flame Turret"], "title": "Brass Sentries, Sunken Hall", "hook": "Hunt the leader of brass sentries in the sunken receipt hall!"}
+===== q2
+IN: Foes: Ghosts (the restless dead: wraiths, banshees, wailing shades). Place: the quiet village. Job: scare them off for good. Foe names: two. Its text may mention candles or coffins, as scenery.
+OUT: {"foes": ["Night Wraith", "Wailing Banshee"], "title": "Quiet Village Wraiths", "hook": "Wraiths and wailing banshees haunt the quiet village; scare them off for good!"}
+===== q3
+IN: Foes: Tribesmen (tribal warriors: spears and javelins, shamans, war hounds). Place: the war camp in the woods. Job: hunt down their leader. Foe names: three. Its text may mention pigs or cradle, as scenery.
+OUT: {"foes": ["Javelin Runner", "Tribal Shaman", "War Hound"], "title": "Woodland War Camp", "hook": "Hunt the chief of spear tribesmen in their woodland war camp!"}
+===== q4
+IN: Foes: Celestials (a stern heavenly host: halos, spears, wings, choir-callers). Place: the pearl horizon stations. Job: take back something stolen. Foe names: one. Its text may mention wheel or teeth, as scenery. Finds, in this order: a common relic (an old thing).
+OUT: {"foes": ["Halo Spear"], "title": "Halo Spears, Pearl Stations", "hook": "Winged halo spears guard the pearl horizon stations; take back what was stolen!", "drops": ["a cloth-wrapped common relic from the station shrine"]}
+===== q5
+IN: Foes: Insects (insects and arachnids: carapace walls, stingers, venom sacs). Place: the great den. Job: find what went missing. Foe names: four. Boss word: Smith. Its text may mention rust or pigs, as scenery.
+OUT: {"foes": ["Carapace Wall", "Stinger Wasp", "Venom Sac", "Web Spinner"], "boss": "Stinger Smith", "title": "Great Den Stinger Swarm", "hook": "Stinger Smith's insect swarm holds the great den; find what went missing!"}
+===== q6
+IN: Foes: Constructs (clockwork machines: plated walls, turrets, flamers). Place: the carved underhall. Job: scare them off for good. Foe names: three. Boss word: Widow. Its text may mention feathers or crows, as scenery.
+OUT: {"foes": ["Plated Wall", "Brass Turret", "Clockwork Flamer"], "boss": "Widow Gear", "title": "Clockwork Guard, Underhall", "hook": "Widow Gear's clockwork guards hold the carved underhall; scare them off for good!"}
+===== q7
+IN: Foes: Soldiers (a drilled company: shield line, crossbows, sergeants, a chaplain). Place: the garrisoned abbey. Job: scare them off for good. Foe names: seven. Boss word: Queen. Its text may mention scarecrow or fog, as scenery. Twists to pick one from: Fire-touched (foes that hit with fire), Vampiric (foes that drink life), Thorns (foes that hurt whoever hits them), Radiant-skinned (foes with radiant skin).
+OUT: {"mods": ["Fire-touched"], "foes": ["Shield Bearer", "Crossbowman", "Sergeant", "Chaplain", "Pikeman", "Bannerman", "Drummer"], "boss": "Queen Ardis", "title": "Garrisoned Abbey Soldiers", "hook": "Queen Ardis's fire-touched soldiers hold the garrisoned abbey; scare them off for good!"}
+===== q1
+IN: Foes: Zombies (shambling dead and plague carriers, raised by a corpse-caller). Place: the tidewake pontoons. Job: escort someone through. Foe names: one. Its text may mention banners or rust, as scenery.
+OUT: {"foes": ["Plague Zombie"], "title": "Tidewake Pontoon Zombies", "hook": "Corpse-caller's plague zombies swarm the tidewake pontoons; escort a charge through!"}
+===== q2
+IN: Foes: Vampires (pale nobles and their thralls: quick claws, blood magic, bats and wolves). Place: the silent ruins. Job: rescue someone taken. Foe names: two. Its text may mention eels or feathers, as scenery. Finds, in this order: a common relic (an old thing).
+OUT: {"foes": ["Pale Noble", "Vampire Thrall"], "title": "Silent Ruins Vampires", "hook": "Pale nobles and thralls seized a captive from the silent ruins; rescue them!", "drops": ["a linen-wrapped common relic from the toppled chapel"]}
+===== q3
+IN: Foes: Celestials (a stern heavenly host: halos, spears, wings, choir-callers). Place: the fallen firmament. Job: hold the place until dawn. Foe names: two. Its text may mention cradle or fog, as scenery.
+OUT: {"foes": ["Halo Warden", "Choir Caller"], "title": "Fallen Firmament Celestials", "hook": "Celestial spears and choir-callers storm the fallen firmament; hold it till dawn!"}
+===== q1
+IN: Foes: Demons (muscular brutes from below: horned bruisers, hellfire blades). Place: the demon bazaar. Job: hunt down their leader. Foe names: three. Its text may mention chains or coffins, as scenery.
+OUT: {"foes": ["Horned Bruiser", "Hellfire Blader", "Chain Brute"], "title": "Bruisers of the Bazaar", "hook": "Horned bruisers and hellfire blades guard the demon bazaar: hunt down their leader!"}
+===== q2
+IN: Foes: Golems (clay, flesh and iron golems and the rune-binder who drives them). Place: the chalk mold terraces. Job: escort someone through. Foe names: one. Its text may mention masks or smoke, as scenery.
+OUT: {"foes": ["Clay Golem"], "title": "Chalk Mold Golems", "hook": "Escort the scribe through chalk mold terraces where clay golems prowl!"}
+===== q3
+IN: Foes: Zombies (shambling dead and plague carriers, raised by a corpse-caller). Place: the folded shutters. Job: rescue someone taken. Foe names: two. Its text may mention bells or reeds, as scenery.
+OUT: {"foes": ["Shambler", "Plague Carrier"], "title": "Zombies of Folded Shutters", "hook": "Shamblers and plague carriers haunt the folded shutters; rescue the taken daughter!"}
+===== q1
+IN: Foes: Cultists (robed fanatics: hexes, fire rites, sacrificial knives). Place: the quarry. Job: hunt down their leader. Foe names: three. Its text may mention bones or silk, as scenery.
+OUT: {"foes": ["Robed Hexer", "Fire Priest", "Knife Acolyte"], "title": "Quarry Cult Hunt", "hook": "Fire priests and knife acolytes swarm the quarry; hunt down their leader!"}
+===== q2
+IN: Foes: Demons (muscular brutes from below: horned bruisers, hellfire blades). Place: the summit cairn. Job: clear them out. Foe names: two. Its text may mention moss or smoke, as scenery.
+OUT: {"foes": ["Horned Bruiser", "Hellfire Reaver"], "title": "Summit Cairn Demons", "hook": "Horned bruisers and hellfire reavers claw the moss-grown summit cairn; clear them out!"}
+===== q3
+IN: Foes: Slavers (slave-takers of every people with nets, clubs and hounds, cruel and heavy with restraints, and the chained warrior thralls they drive into the fight). Place: the counting hulk. Job: find what went missing. Foe names: three. Its text may mention gallows or moss, as scenery.
+OUT: {"foes": ["Net Snarer", "Club Brute", "Chained Thrall"], "title": "Counting Hulk Slavers", "hook": "Slavers, nets and chained thralls guard the counting hulk; find what went missing!"}
+===== q1
+IN: Foes: Insects (insects and arachnids: carapace walls, stingers, venom sacs). Place: the desert fort. Job: scare them off for good. Foe names: two. Its text may mention banners or crows, as scenery.
+OUT: {"foes": ["Sand Scarab", "Venom Spider"], "title": "Scarabs and Spiders", "hook": "Scarabs and venom spiders swarm the desert fort; scare them off for good!"}
+===== q2
+IN: Foes: Greenskins (orc bruisers, goblin sneaks and archers with their bombs, a goblin shaman, wolf riders). Place: the salting stone warren. Job: avenge someone. Foe names: two. Boss word: Fool. Its text may mention hooks or lantern, as scenery. Finds, in this order: a rare relic (an old thing).
+OUT: {"foes": ["Orc Bruiser", "Goblin Sneak"], "boss": "Fool King Gratch", "title": "Salting Stone Warren", "hook": "Orcs and goblin sneaks hold the salting stone warren; avenge a fallen friend!", "drops": ["a wrapped rare relic from the warren's bone shrine"]}
+===== q3
+IN: Foes: Mermen (sea folk: trident fighters, net throwers, tide callers). Place: the smugglers' caves. Job: escort someone through. Foe names: one. Boss word: Widow. Its text may mention cradle or ash, as scenery.
+OUT: {"foes": ["Net Thrower"], "boss": "Widow Maren", "title": "Smugglers' Cave Mermen", "hook": "Mermen net throwers ambush the smugglers' caves; escort a courier through!"}
+===== q4
+IN: Foes: Gargoyles (gargoyles and living statues: stone walls, crushing fists, warding idols). Place: the ice palace. Job: rescue someone taken. Foe names: four. Boss word: Smith. Its text may mention honey or ash, as scenery. Twists to pick one from: Ethereal (ghostly foes), Hex-skinned (foes with hexed skin), Vampiric (foes that drink life), Radiant-skinned (foes with radiant skin). Finds, in this order: a rare relic (an old thing).
+OUT: {"mods": ["Hex-skinned"], "foes": ["Gargoyle Brute", "Stone Wall", "Warding Idol", "Living Statue"], "boss": "Ice Smith Ulric", "title": "Ice Palace Gargoyles", "hook": "Gargoyle brutes and warding idols guard the ice palace; rescue a captured friend!", "drops": ["a hooded rare relic from the ice palace's throne"]}
+===== q1
+IN: Foes: Unknown (something nobody can name). Place: the empty mine. Job: scare them off for good. Foe names: three. Its text may mention copper or wheel, as scenery. Pairs: "no weakness, no resistance", "weak to dark, resists frost", "weak to lightning, resists dark", "weak to dark, resists lightning".
+OUT: {"pair": "no weakness, no resistance", "foes": ["Hollow Shade", "Pale Shape", "Copper Wraith"], "title": "The Empty Mine", "hook": "Nameless things haunt the empty mine; scare them off for good!"}
+===== q2
+IN: Foes: Dragons (drakes and wyverns with their kobold broods: fire breath, claws). Place: the brazed scute road. Job: rescue someone taken. Foe names: two. Its text may mention pigs or ice, as scenery.
+OUT: {"foes": ["Drake", "Kobold"], "title": "Scute Road Dragons", "hook": "Dragons guard the brazed scute road; rescue the captive they dragged off!"}
+===== q3
+IN: Foes: Orc Horde (the Warchief's warband: bruisers, throwers, slave takers, war drummers). Place: the redslag race ditch. Job: hold the place until dawn. Foe names: two. Its text may mention masks or drums, as scenery.
+OUT: {"foes": ["Orc Bruiser", "War Drummer"], "title": "Redslag Race Ditch", "hook": "The Orc Horde storms the redslag race ditch; hold it till dawn!"}
+===== q1
+IN: Foes: Slavers (slave-takers of every people with nets, clubs and hounds, cruel and heavy with restraints, and the chained warrior thralls they drive into the fight). Place: the frozen quarry. Job: hold the place until dawn. Foe names: three. Its text may mention banners or wine, as scenery.
+OUT: {"title": "Frozen Quarry Slavers", "foes": ["Net Slaver", "Chained Thrall", "Snare Hound"], "hook": "Net slavers and chained thralls storm the frozen quarry; hold it till dawn!"}
+===== q2
+IN: Foes: Golems (clay, flesh and iron golems and the rune-binder who drives them). Place: the iron snowmelt pit. Job: burn their nest. Foe names: three. Boss word: Smith. Its text may mention honey or nets, as scenery.
+OUT: {"title": "Iron Pit Golems", "foes": ["Clay Golem", "Flesh Golem", "Iron Golem"], "boss": "Rune Smith", "hook": "Clay, flesh and iron golems guard the snowmelt pit; burn their nest!"}
+===== q3
+IN: Foes: Slimes (oozes and jellies: engulfing blobs, acid spitters). Place: the strangling jungle. Job: hold the place until dawn. Foe names: four. Boss word: Widow. Its text may mention rope or crows, as scenery.
+OUT: {"title": "Strangling Jungle Slimes", "foes": ["Engulfing Blob", "Acid Spitter", "Jelly Crawler", "Vine Ooze"], "boss": "Slime Widow", "hook": "Engulfing blobs and acid spitters swarm the strangling jungle; hold it till dawn!"}
+===== q4
+IN: Foes: Soldiers (a drilled company: shield line, crossbows, sergeants, a chaplain). Place: the thieves' quarter. Job: avenge someone. Foe names: six. Boss word: Sow. Its text may mention ledger or teeth, as scenery. Twists to pick one from: Iron-skinned (foes with iron skin), Vampiric (foes that drink life), Ethereal (ghostly foes), Thorns (foes that hurt whoever hits them).
+OUT: {"mods": ["Iron-skinned"], "title": "Thieves' Quarter Soldiers", "foes": ["Shieldman", "Crossbowman", "Drill Sergeant", "Field Chaplain", "Pikeman", "Standard Bearer"], "boss": "Sow Marshal", "hook": "Shield line and crossbows march the thieves' quarter; avenge the murdered ledger keeper!"}
+===== q1
+IN: Foes: Insects (insects and arachnids: carapace walls, stingers, venom sacs). Place: the tide pools. Job: hold the place until dawn. Foe names: two. Its text may mention nets or goats, as scenery.
+OUT: {"foes": ["Carapace Beetle", "Venom Scorpion"], "title": "Tide Pool Swarm", "hook": "Beetles and scorpions swarm the tide pools, so hold the place until dawn!"}
+===== q2
+IN: Foes: Golems (clay, flesh and iron golems and the rune-binder who drives them). Place: the chalk mold terraces. Job: hunt down their leader. Foe names: three. Its text may mention ice or kettle, as scenery.
+OUT: {"foes": ["Clay Golem", "Flesh Golem", "Iron Golem"], "title": "Chalk Terrace Golems", "hook": "Clay, flesh and iron golems stalk the chalk terraces; hunt down their leader!"}
+===== q3
+IN: Foes: Inquisitors (zealous witch hunters: holy knights, crossbows, burning blades). Place: the burned city. Job: scare them off for good. Foe names: two. Its text may mention candles or cradle, as scenery.
+OUT: {"foes": ["Holy Knight", "Crossbow Zealot"], "title": "Burned City Inquisitors", "hook": "Zealous inquisitors hunt through the burned city; scare them off for good!"}
+===== q1
+IN: Foes: Greenskins (orc bruisers, goblin sneaks and archers with their bombs, a goblin shaman, wolf riders). Place: the redslag race ditch. Job: rescue someone taken. Foe names: one. Its text may mention bones or bells, as scenery.
+OUT: {"foes": ["Greenskin"], "title": "Greenskins of Redslag Ditch", "hook": "Greenskins hold the redslag race ditch; rescue the captive they dragged off!"}
+===== q2
+IN: Foes: Tribesmen (tribal warriors: spears and javelins, shamans, war hounds). Place: the den ruins. Job: escort someone through. Foe names: one. Its text may mention candles or honey, as scenery. Finds, in this order: a common relic (an old thing).
+OUT: {"foes": ["Tribesman"], "title": "Den Ruins Escort", "hook": "Tribesmen wait in the den ruins; escort the envoy through alive!", "drops": ["a linen-wrapped old thing from the shaman's altar"]}
+===== q3
+IN: Foes: Plants (walking thorns and carnivorous blooms: vine walls, spore pods). Place: the milkroot undergarden. Job: burn their nest. Foe names: three. Its text may mention beehives or bones, as scenery.
+OUT: {"foes": ["Walking Thorn", "Maw Bloom", "Spore Pod"], "title": "Burn the Milkroot Nest", "hook": "Thorns, maw blooms and spore pods choke the milkroot undergarden; burn their nest!"}
+===== q1
+IN: Foes: Constructs (clockwork machines: plated walls, turrets, flamers). Place: the puppet castle. Job: rescue someone taken. Foe names: one. Its text may mention goats or chains, as scenery.
+OUT: {"foes": ["Clockwork Sentry"], "title": "Puppet Castle Rescue", "hook": "Clockwork sentries guard the puppet castle; rescue the captive taken inside!"}
+===== q2
+IN: Foes: Wolfkin Tribes (the Chieftain's hunters: spears, bows, trackers and their hunting hawks). Place: the shoulder-pine runs. Job: hold the place until dawn. Foe names: one. Its text may mention banners or crows, as scenery.
+OUT: {"foes": ["Wolfkin Hunter"], "title": "Shoulder Pine Runs", "hook": "Wolfkin hunters close on the shoulder-pine runs; hold them until dawn!"}
+===== q3
+IN: Foes: Devils (horned tricksters from below: hellfire, binding contracts, imps). Place: the hornbeam surety. Job: rescue someone taken. Foe names: three. Its text may mention hooks or reeds, as scenery.
+OUT: {"foes": ["Hellfire Devil", "Binding Devil", "Imp"], "title": "Hornbeam Surety Rescue", "hook": "Imps, hellfire devils and contract-binders hold the hornbeam surety; free the captive!"}
+===== q1
+IN: Foes: Wolfkin Tribes (the Chieftain's hunters: spears, bows, trackers and their hunting hawks). Place: the noon nose stones. Job: hold the place until dawn. Foe names: one. Its text may mention moss or nets, as scenery.
+OUT: {"foes": ["Wolfkin Hunter"], "title": "Noon Nose Wolfkin Hunters", "hook": "Chieftain's hunters swarm the noon nose stones; hold the place until dawn!"}
+===== q2
+IN: Foes: Unknown (something nobody can name). Place: the empty pass. Job: avenge someone. Foe names: three. Boss word: Smith. Its text may mention ice or reeds, as scenery. Pairs: "no weakness, no resistance", "weak to spirit, resists physical", "weak to spirit, resists physical", "weak to spirit, resists lightning".
+OUT: {"pair": "weak to spirit, resists physical", "foes": ["Nameless Shade", "Pale Drifter", "Grey Stalker"], "boss": "Hollow Smith", "title": "Nameless Things, Empty Pass", "hook": "Nameless shades haunt the empty pass; avenge the fallen traveller!"}
+===== q3
+IN: Foes: Insects (insects and arachnids: carapace walls, stingers, venom sacs). Place: the mushroom wild. Job: hold the place until dawn. Foe names: three. Boss word: Brute. Its text may mention salt or reeds, as scenery. Finds, in this order: a rare relic (an old thing).
+OUT: {"boss": "Brute Queen", "drops": ["a wrapped rare relic from the spore hollow"], "foes": ["Shell Crawler", "Stinger Drone", "Venom Weaver"], "title": "Venom Swarm, Mushroom Wild", "hook": "Shell crawlers and venom weavers swarm the mushroom wild; hold it until dawn!"}
+===== q4
+IN: Foes: Ghosts (the restless dead: wraiths, banshees, wailing shades). Place: the tidewake pontoons. Job: find what went missing. Foe names: three. Boss word: Fool. Its text may mention mushrooms or statues, as scenery. Twists to pick one from: Mirrored (foes that reflect spells), Storm-touched (foes that hit with lightning), Frost-touched (foes that hit with frost), Hex-skinned (foes with hexed skin). Finds, in this order: a rare relic (an old thing).
+OUT: {"mods": ["Hex-skinned"], "boss": "Tidewake Fool", "drops": ["a cloaked rare relic from the rotten cargo hold"], "foes": ["Wailing Shade", "Grave Wraith", "Mourning Banshee"], "title": "Ghosts of Tidewake Pontoons", "hook": "Wailing ghosts haunt the tidewake pontoons; find what went missing!"}
+===== q1
+IN: Foes: Beasts (wild animals: wolves, bears, boars and their pack leaders). Place: the ox ferry buttress. Job: scare them off for good. Foe names: two. Its text may mention kettle or copper, as scenery.
+OUT: {"foes": ["Wolf", "Wild Boar"], "title": "Wolves of the Buttress", "hook": "Scare off the wolf and boar packs haunting the ferry buttress for good!"}
+===== q2
+IN: Foes: Constructs (clockwork machines: plated walls, turrets, flamers). Place: the house of light measures. Job: find what went missing. Foe names: one. Its text may mention drums or mushrooms, as scenery.
+OUT: {"foes": ["Clockwork Turret"], "title": "Turrets of Light Measures", "hook": "Clockwork turrets guard the house of light measures; find what went missing!"}
+===== q3
+IN: Foes: Greenskins (orc bruisers, goblin sneaks and archers with their bombs, a goblin shaman, wolf riders). Place: the netting woods. Job: escort someone through. Foe names: three. Its text may mention reeds or mushrooms, as scenery.
+OUT: {"foes": ["Orc Bruiser", "Goblin Sneak", "Wolf Rider"], "title": "Greenskins in Netting Woods", "hook": "Escort the merchant through the netting woods past bruisers, sneaks and wolf riders!"}
+===== q1
+IN: Foes: Soldiers (a drilled company: shield line, crossbows, sergeants, a chaplain). Place: the emptied village. Job: burn their nest. Foe names: three. Its text may mention ferry or nets, as scenery.
+OUT: {"foes": ["Shieldbearer", "Crossbowman", "Sergeant"], "title": "Emptied Village Soldiers", "hook": "Drilled soldiers hold the emptied village; burn their nest down!"}
+===== q2
+IN: Foes: Wolfkin Tribes (the Chieftain's hunters: spears, bows, trackers and their hunting hawks). Place: the mute echo towers. Job: scare them off for good. Foe names: three. Boss word: Captain. Its text may mention candles or pigs, as scenery.
+OUT: {"foes": ["Wolfkin Spearman", "Wolfkin Archer", "Hunting Hawk"], "boss": "Captain Ravok", "title": "Wolfkin Hunters, Echo Towers", "hook": "Scare off the Wolfkin hunters haunting the mute echo towers for good!"}
+===== q3
+IN: Foes: Celestials (a stern heavenly host: halos, spears, wings, choir-callers). Place: the horizon of wings. Job: avenge someone. Foe names: five. Boss word: Hermit. Its text may mention gallows or ash, as scenery.
+OUT: {"foes": ["Halo Bearer", "Spear Angel", "Winged Guard", "Choir Caller", "Pale Herald"], "boss": "Hermit Veyl", "title": "Wing Horizon Celestials", "hook": "Avenge the slain: stern celestials with spears rule the wing horizon!"}
+===== q4
+IN: Foes: Demons (muscular brutes from below: horned bruisers, hellfire blades). Place: the cursed city. Job: take back something stolen. Foe names: five. Boss word: Glutton. Its text may mention silk or pigs, as scenery. Twists to pick one from: Thorns (foes that hurt whoever hits them), Hex-skinned (foes with hexed skin), Vampiric (foes that drink life), Frost-touched (foes that hit with frost). Finds, in this order: a fine relic (an old thing).
+OUT: {"mods": ["Vampiric"], "foes": ["Horned Bruiser", "Hellfire Blademaster", "Iron Brute", "Cinder Fiend", "Hellspawn Hulk"], "boss": "Glutton Morvak", "drops": ["a silk-wrapped fine relic from the ruined temple"], "title": "Cursed City Demons", "hook": "Horned demons hold the cursed city; take back the stolen relic!"}
+===== q1
+IN: Foes: Demons (muscular brutes from below: horned bruisers, hellfire blades). Place: the masked town. Job: avenge someone. Foe names: three. Its text may mention chains or wine, as scenery.
+OUT: {"foes": ["Horned Bruiser", "Hellfire Reaver", "Chain Fiend"], "title": "Demons of Masked Town", "hook": "Horned demons ravage the masked town; avenge the murdered mayor and his kin!"}
+===== q2
+IN: Foes: Plants (walking thorns and carnivorous blooms: vine walls, spore pods). Place: the fey garden. Job: scare them off for good. Foe names: three. Its text may mention rope or crows, as scenery.
+OUT: {"foes": ["Walking Thorn", "Spore Pod", "Bloom Snapper"], "title": "Fey Garden Thorns", "hook": "Thorny plants choke the fey garden; scare them off for good!"}
+===== q3
+IN: Foes: Beasts (wild animals: wolves, bears, boars and their pack leaders). Place: the mirage weighbacks. Job: burn their nest. Foe names: two. Its text may mention ice or silk, as scenery.
+OUT: {"foes": ["Dust Wolf", "Tusk Boar"], "title": "Mirage Weighback Beasts", "hook": "Beasts den in the mirage weighbacks; burn their nest before the pack wakes!"}
+===== q1
+IN: Foes: Soldiers (a drilled company: shield line, crossbows, sergeants, a chaplain). Place: the royal hawthorn hunt. Job: take back something stolen. Foe names: three. Its text may mention scarecrow or beehives, as scenery.
+OUT: {"foes": ["Shieldman", "Crossbowman", "Sergeant"], "title": "Hawthorn Hunt Soldiers", "hook": "Shieldmen, crossbowmen and sergeants hold the royal hawthorn hunt; reclaim the stolen relic!"}
+===== q2
+IN: Foes: Zombies (shambling dead and plague carriers, raised by a corpse-caller). Place: the wax urn galleries. Job: avenge someone. Foe names: one. Its text may mention coffins or goats, as scenery.
+OUT: {"foes": ["Zombie"], "title": "Wax Gallery Zombies", "hook": "Plague-raised Zombies shuffle through the wax urn galleries; avenge the slain widow!"}
+===== q3
+IN: Foes: Dragons (drakes and wyverns with their kobold broods: fire breath, claws). Place: the brazed scute road. Job: escort someone through. Foe names: one. Its text may mention mirrors or bones, as scenery.
+OUT: {"foes": ["Drake"], "title": "Scute Road Drake", "hook": "Drakes and kobold broods guard the brazed scute road; escort the envoy through!"}
+===== q1
+IN: Foes: Eldritch (tentacled things from beyond: watching eyes, mind blasts). Place: the warped forest. Job: escort someone through. Foe names: one. Its text may mention banners or pigs, as scenery.
+OUT: {"foes": ["Eldritch Watcher"], "title": "Warped Forest Escort", "hook": "Tentacled watchers stalk the warped forest; escort the scholar through alive!"}
+===== q2
+IN: Foes: Beasts (wild animals: wolves, bears, boars and their pack leaders). Place: the silent woods. Job: rescue someone taken. Foe names: three. Boss word: Baron. Its text may mention ice or banners, as scenery.
+OUT: {"foes": ["Dire Wolf", "Grizzly Bear", "Razortusk Boar"], "boss": "Baron Frostmaw", "title": "Silent Woods Rescue", "hook": "Wolves and grizzlies hold the captive deep in the silent woods; rescue them!"}
+===== q3
+IN: Foes: Skeletons (skeleton shields and bone archers, raised by necromancers). Place: the empty abbey. Job: scare them off for good. Foe names: two. Boss word: Tyrant. Its text may mention moss or banners, as scenery.
+OUT: {"foes": ["Bone Shield", "Bone Archer"], "boss": "Tyrant Hollowcrown", "title": "Bones of the Abbey", "hook": "Necromancer-raised bone archers haunt the empty abbey; scare them off for good!"}
+===== q4
+IN: Foes: Ghosts (the restless dead: wraiths, banshees, wailing shades). Place: the windfallen funeral road. Job: avenge someone. Foe names: six. Boss word: Saint. Its text may mention ledger or ash, as scenery. Twists to pick one from: Regenerating (foes that heal), Thorns (foes that hurt whoever hits them), Fire-touched (foes that hit with fire), Vampiric (foes that drink life).
+OUT: {"mods": ["Vampiric"], "foes": ["Wraith", "Banshee", "Wailing Shade", "Pale Mourner", "Grave Widow", "Ash Wisp"], "boss": "Saint Veilmourn", "title": "Funeral Road Vengeance", "hook": "Life-draining ghosts haunt the windfallen funeral road; avenge the slain smith!"}
+===== q1
+IN: Foes: Vampires (pale nobles and their thralls: quick claws, blood magic, bats and wolves). Place: the black woods. Job: hold the place until dawn. Foe names: two. Its text may mention moss or rust, as scenery.
+OUT: {"foes": ["Vampire Thrall", "Blood Bat"], "title": "Vampire Night Watch", "hook": "Vampires and thralls swarm the moss-hung black woods; hold the place until dawn!"}
+===== q2
+IN: Foes: Ensorcelled thralls (men and women held by the mind control of their enchanter masters and mistresses, who dress them up and drive them). Place: the desecrated cathedral. Job: hunt down their leader. Foe names: two. Its text may mention ferry or chains, as scenery.
+OUT: {"foes": ["Puppet Thrall", "Enchanted Servant"], "title": "Cathedral Thrall Hunt", "hook": "Mind-held thralls in rattling chains swarm the desecrated cathedral; hunt down their leader!"}
+===== q3
+IN: Foes: Dragons (drakes and wyverns with their kobold broods: fire breath, claws). Place: the nest cliffs. Job: hold the place until dawn. Foe names: three. Its text may mention ash or salt, as scenery.
+OUT: {"foes": ["Fire Drake", "Wyvern", "Kobold Brood"], "title": "Wyvern Nest Cliffs", "hook": "Drakes and wyverns guard the ash-grey nest cliffs; hold the place until dawn!"}
+===== q1
+IN: Foes: Cultists (robed fanatics: hexes, fire rites, sacrificial knives). Place: the forbidden library. Job: avenge someone. Foe names: two. Its text may mention ferry or anvil, as scenery.
+OUT: {"foes": ["Hex Caller", "Fire Priest"], "title": "Forbidden Library Cult", "hook": "Robed cultists haunt the forbidden library; avenge your slain brother!"}
+===== q2
+IN: Foes: Ghosts (the restless dead: wraiths, banshees, wailing shades). Place: the drowned temple. Job: take back something stolen. Foe names: three. Its text may mention cradle or teeth, as scenery.
+OUT: {"foes": ["Wraith", "Banshee", "Wailing Shade"], "title": "Drowned Temple Ghosts", "hook": "Wraiths, banshees and wailing shades haunt the drowned temple; reclaim the stolen relic!"}
+===== q3
+IN: Foes: Elven Woods (the Elder's wardens: archers, druids, sages). Place: the stone seed asylum. Job: rescue someone taken. Foe names: three. Its text may mention beehives or chains, as scenery.
+OUT: {"foes": ["Warden Archer", "Grove Druid", "Elder Sage"], "title": "Elven Wardens' Asylum", "hook": "Elven archers, druids and sages guard the stone seed asylum; rescue a captive!"}
+===== q1
+IN: Foes: Plants (walking thorns and carnivorous blooms: vine walls, spore pods). Place: the fungal caverns. Job: escort someone through. Foe names: two. Its text may mention statues or ferry, as scenery.
+OUT: {"foes": ["Thorn Walker", "Bloom Maw"], "title": "Thorns and Spore Pods", "hook": "Walking thorns and spore pods choke the fungal caverns, so escort the client through!"}
+===== q2
+IN: Foes: Ensorcelled thralls (men and women held by the mind control of their enchanter masters and mistresses, who dress them up and drive them). Place: the masked town. Job: rescue someone taken. Foe names: three. Boss word: Smith. Its text may mention ice or chains, as scenery.
+OUT: {"foes": ["Gilded Dancer", "Velvet Footman", "Silk Maid"], "boss": "Mask Smith", "title": "Masked Town Rescue", "hook": "Mind-bound dancers and footmen hold the masked town; rescue the stolen captive!"}
+===== q3
+IN: Foes: Vampires (pale nobles and their thralls: quick claws, blood magic, bats and wolves). Place: the mirage road. Job: hold the place until dawn. Foe names: two. Boss word: Glutton. Its text may mention banners or eels, as scenery.
+OUT: {"foes": ["Pale Thrall", "Blood Bat"], "boss": "Glutton Lord", "title": "Mirage Road Vampires", "hook": "Pale nobles and their thralls swarm the mirage road; hold it until dawn!"}
+===== q4
+IN: Foes: Spirits (nature and ancestor spirits: wisps, totems, spirit animals). Place: the frozen fjord. Job: find what went missing. Foe names: five. Boss word: Prophet. Its text may mention eels or honey, as scenery. Twists to pick one from: Radiant-skinned (foes with radiant skin), Fire-touched (foes that hit with fire), Hex-skinned (foes with hexed skin), Frost-touched (foes that hit with frost).
+OUT: {"mods": ["Frost-touched"], "foes": ["Lantern Wisp", "Bark Totem", "Ghost Elk", "Ancestor Shade", "Mist Stag"], "boss": "Frost Prophet", "title": "Missing Fjord Relic", "hook": "Spirits haunt the frozen fjord; find the missing relic before frost claims it!"}
+===== q1
+IN: Foes: Vampires (pale nobles and their thralls: quick claws, blood magic, bats and wolves). Place: the empty chapel. Job: escort someone through. Foe names: one. Its text may mention ash or gallows, as scenery.
+OUT: {"foes": ["Vampire"], "title": "Vampires in the Chapel", "hook": "Pale vampires and their thralls haunt the empty chapel; escort a client through!"}
+===== q2
+IN: Foes: Inquisitors (zealous witch hunters: holy knights, crossbows, burning blades). Place: the chalk sapper courts. Job: rescue someone taken. Foe names: one. Its text may mention hooks or feathers, as scenery.
+OUT: {"foes": ["Inquisitor"], "title": "Inquisitors, Chalk Sapper Courts", "hook": "Inquisitors seized a prisoner in the chalk sapper courts; rescue them before dawn!"}
+===== q3
+IN: Foes: Unknown (something nobody can name). Place: the empty village. Job: hunt down their leader. Foe names: two. Its text may mention eels or maps, as scenery. Pairs: "no weakness, no resistance", "weak to lightning, resists dark", "weak to lightning, resists spirit", "weak to physical, resists frost".
+OUT: {"pair": "weak to lightning, resists spirit", "foes": ["Nameless Shape", "Hollow Thing"], "title": "Nameless Hunt, Empty Village", "hook": "Something nobody can name stalks the empty village; hunt down its leader!"}
+===== q1
+IN: Foes: Vampires (pale nobles and their thralls: quick claws, blood magic, bats and wolves). Place: the black woods. Job: take back something stolen. Foe names: two. Its text may mention copper or moss, as scenery.
+OUT: {"foes": ["Pale Noble", "Blood Thrall"], "title": "Black Woods Vampires", "hook": "Vampire nobles and their thralls hold the black woods; retake the stolen reliquary!"}
+===== q2
+IN: Foes: Mermen (sea folk: trident fighters, net throwers, tide callers). Place: the flooded ruins. Job: hunt down their leader. Foe names: three. Its text may mention lantern or maps, as scenery.
+OUT: {"foes": ["Trident Fighter", "Net Thrower", "Tide Caller"], "title": "Flooded Ruins Mermen", "hook": "Trident fighters, net throwers, tide callers haunt the flooded ruins; hunt their leader!"}
+===== q3
+IN: Foes: Dragons (drakes and wyverns with their kobold broods: fire breath, claws). Place: the green-copper lung. Job: take back something stolen. Foe names: one. Its text may mention anvil or ash, as scenery.
+OUT: {"foes": ["Fire Drake"], "title": "Green-Copper Lung Drake", "hook": "Fire drake and kobold brood guard the green-copper lung; retake the stolen hoard!"}

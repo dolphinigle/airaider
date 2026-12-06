@@ -18,7 +18,8 @@ export type RoomCover = 'outdoor' | 'sheltered' | 'indoor';
 /** A room of a LOCATION (point 221): `hosts` which nodes it can stage, `curioTypes` the curio types that can stand in it, `cover` point 249. */
 export interface Room { name: string; slug: string; hosts: RoomHost[]; curioTypes: string[]; cover: RoomCover }
 /** A curio of a LOCATION (points 221-226, 242): its curio type (a label), what it can hold, its skills (the check lean picks one). */
-export interface Curio { name: string; slug: string; type: string; holds: HoldKind[]; skills: SkillName[]; size: 'small' | 'medium' | 'large'; form: 'object' | 'person' }
+/** `acts` (E-0468, D-1103 point 1158): what a merc does to it with each skill, in words for the quest's AI call ("haggle with the toll keeper"). */
+export interface Curio { name: string; slug: string; type: string; holds: HoldKind[]; skills: SkillName[]; size: 'small' | 'medium' | 'large'; form: 'object' | 'person'; acts?: Partial<Record<SkillName, string>> }
 /** A LOCATION: `enemy` the enemy type it was designed and painted for, `enemies` every enemy type that can be fought there (that one first,
  *  then E-0404's, D-1103 point 339), `dir` its image folder (`<type slug>/<enemy slug>`, its id); `biome` its world-map biome and `mapLook`
  *  its plain look on the map (D-1103 point 459, E-0408; the world map reads them, D-1125). */

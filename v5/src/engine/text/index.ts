@@ -2,11 +2,12 @@
 // Fallback text never draws from the game's rng: it hashes ids and the seed (ui-ai.md: the rng stream is the same with
 // the AI on or off).
 
-import type { GameState, Lean, Quest, Ticket } from '../types';
+import type { Foe, GameState, Lean, Quest, Ticket } from '../types';
 import { hashPick } from '../util';
 import { defaultFoeName } from '../fight/foes';
 import { RELIC_SUBTYPES, raceWord, typeSingular, type RelicType } from '../data';
 import { BOSS_WORDS } from './atoms';
+import { foeLook } from '../data/foeLooks';
 
 export {
   abilitiesRequest, ruleWords, aiRequests, applyAiText, auditAi, checkReply, line, relicRequest, modLabel, NAME, pruneAi,
@@ -30,15 +31,29 @@ export const questPlace = (s: GameState, q: Pick<Quest, 'id'> & Partial<Pick<Que
   q.place?.home ? 'the hold' : q.place?.location ? q.place.location.replace(/^The /, 'the ') : hashPick(`${s.seed}:${q.id}:p`, PLACES); // D-1103 point 887: a raid at home
 
 /** The word the quest's boss name is built on: the card call's dealt word (E-0040: variety), and the fallback's. */
-export const bossWord = (s: GameState, q: Pick<Quest, 'id'>): string => hashPick(`${s.seed}:${q.id}:boss`, BOSS_WORDS);
+/** FT-074 (D-1103 point 1156): the boss word, hashed from the words that fit the boss's art (its gender; a beast or a thing the plain ones) */
+export const bossWord = (s: GameState, q: Pick<Quest, 'id' | 'foeType' | 'nodes'>): string => {
+  const g = bossGender(q), W = BOSS_WORDS;
+  return hashPick(`${s.seed}:${q.id}:boss`, g ? [...W.any, ...W.person, ...W[g]] : W.any);
+};
+/** FT-074: the boss's gender as its art draws it ('' a beast or a thing, or a quest with no boss) */
+export const bossGender = (q: Pick<Quest, 'foeType' | 'nodes'>): '' | 'man' | 'woman' => {
+  const b = q.nodes.flatMap(n => (n.kind === 'fight' ? n.line ?? [] : [])).find(f => f.boss);
+  return (b && foeLook(q.foeType, b.arch, 'boss')?.gender) || '';
+};
 
 /**
  * A quest's fallback foe names and boss name (D-0310: the quest card call names them). E-0387 section 5: every foe but the boss, in line
  * order fight by fight, is named its type's singular + archetype ("Skeleton Guardian"); the card call's names replace them in order. The
  * boss is its type's singular + the card's boss word ("Skeleton Widow"; D-1110).
  */
+/** E-0468 cold read ("Spirit Area Damage Wizard"): a fallback foe name is its art's look, in title case ("Shieldback Beetle"), not its role */
+const artFoeName = (type: string, arch: string | undefined, ver: Foe['ver']): string | undefined => {
+  const w = foeLook(type, arch, ver ?? 'normal')?.what.split(',')[0];
+  return w ? w.replace(/\b[a-z]/g, c => c.toUpperCase()) : undefined;
+};
 export function questFoes(s: GameState, q: Pick<Quest, 'id' | 'foeType' | 'nodes'>): { foeNames: string[]; bossName: string } {
-  const foeNames = q.nodes.flatMap(n => (n.kind === 'fight' ? (n.line ?? []).filter(f => !f.boss).map(f => defaultFoeName(q.foeType, f.arch)) : []));
+  const foeNames = q.nodes.flatMap(n => (n.kind === 'fight' ? (n.line ?? []).filter(f => !f.boss).map(f => artFoeName(q.foeType, f.arch, f.ver) ?? defaultFoeName(q.foeType, f.arch)) : []));
   return { foeNames, bossName: `${typeSingular(q.foeType)} ${bossWord(s, q)}` };
 }
 

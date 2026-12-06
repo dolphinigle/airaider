@@ -25,9 +25,10 @@ const finds = (r: QuestReq): string => r.drops.map(d => {
 function card(r: QuestReq, key: string): { line: string; schema: Schema } {
   const f = r.faction, p: Record<string, Schema> = {};
   const bits = f ? [`This card comes from ${f.name}, led by ${f.leader}: ${f.story.split('. ')[0]!.replace(/\.?$/, '.')} ${f.form} Its hook is the words of ${f.who}, the ${f.envoy}, giving this job, under thirty words, in place of a crier's shout; any leader named is ${f.leader}, anyone else goes by a role. Voice: ${f.voice} The voice in another job: "${f.line}"`] : [];
-  bits.push(`Foes: ${foeWords(r.foeType)}.`, `Place: ${r.place}.`, `Job: ${r.goal}.`, `Foe names: ${num(r.foes)}.`);
-  if (r.boss !== false) bits.push(`Boss word: ${r.bossWord}.`); // E-0387 section 9: easy has no boss
-  bits.push(`Its text may mention ${r.atoms.join(' or ')}, as scenery.`); // E-0421 cold reader: "things found there" beside the finds read as finds
+  // FT-074 (D-1103 point 1156): each named foe as its art draws it, so its name fits what the player sees (and its gender)
+  bits.push(`Foes: ${foeWords(r.foeType)}.`, `Place: ${r.place}.`, `Job: ${r.goal}.`, `Foe names: ${num(r.foes)}${r.foeLooks?.length ? `, one for each of these, in order: ${r.foeLooks.join('; ')}` : ''}.`);
+  if (r.boss !== false) bits.push(`Boss word: ${r.bossWord}${r.bossIs ? `; the boss is ${r.bossIs === 'man' ? 'male' : 'female'}` : ''}.`); // E-0387 section 9: easy has no boss
+  bits.push(`Its text may mention ${r.atoms.join(' or ')}, places there.`); // E-0421 cold reader: "things found there" beside the finds read as finds; E-0468: the quest's own rooms
   if (r.mods.n) { bits.push(`Twists to pick ${num(r.mods.n)} from: ${list(r.mods.deal.map(m => gloss(m, BATTLE_MOD)))}.`); p.mods = arr(strEnum(r.mods.deal), r.mods.n); } // R99: hard and nightmare pick their counter mod
   if (r.pairs) { bits.push(`Pairs: ${list(r.pairs.map(x => `"${x}"`))}.`); p.pair = strEnum(r.pairs); }
   p.foes = arr(str, r.foes);
@@ -49,7 +50,7 @@ export function boardPrompt(rs: readonly QuestReq[]): AiPrompt {
     '',
     ...(any(r => r.mods.n) ? ['mods: the fight twists that fit the card best, as many as it says, from its list.'] : []),
     ...(any(r => r.pairs) ? ['pair: on a card with pairs, what its foes are weak to and resist, one from its pairs.'] : []),
-    'foes: as many different foe names as the card says, the boss apart, singular, one to three words each, as "Bone Hound".',
+    `foes: as many different foe names as the card says, the boss apart, singular, one to three words each, as "Bone Hound"${any(r => r.foeLooks?.length) ? '; where the card says what each foe is, each name fits its own' : ''}.`,
     ...(any(r => r.boss !== false) ? ["boss: on a card with a boss word, the boss's name, one to three words, built on that word."] : []),
     "title: the card's headline, two to four words naming the foes, the place or the prize.",
     `hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job.${any(r => r.faction) ? ' A card from a faction has its own hook rule.' : ''} As: "${CRIER[0]}" or "${CRIER[1]}"`,

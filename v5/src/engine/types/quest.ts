@@ -132,7 +132,15 @@ export interface NodeFacts {
   skill?: string; actor?: string; passed?: boolean; ends?: boolean;
   hazard?: HazardKind; injury?: string; // D-1114: a hazard check's kind; a failed Wound's injury on the actor
   items?: { unit: string; item: string }[];
+  moment?: Moment; // D-1103 point 1155: the fight's one notable moment the lines may speak of (quest/moments.ts)
 }
+/** D-1103 point 1155: a fight's notable moments. felled: one action struck down `n` foes; sweep: one action hit `n` foes; ward: `unit`'s
+ *  ward took a blow meant for `to`; save: `unit` healed `to` about to fall; crit: a perfect blow struck a foe down (`boss` the boss);
+ *  streak: `unit` struck down `n` foes in the fight; dot: a foe `unit` left burning (its `type`) died of it; last: `unit`, badly hurt,
+ *  struck down the last foe; blow: one huge blow nearly felled `unit`, who kept fighting. `move` the merc's ability name; `size` the
+ *  candidate's own size (dealing only). */
+export type MomentKind = 'felled' | 'sweep' | 'ward' | 'save' | 'crit' | 'streak' | 'dot' | 'last' | 'blow';
+export interface Moment { kind: MomentKind; unit: string; to?: string; n?: number; move?: string; boss?: boolean; type?: string; size?: number }
 /** D-0599: the run foreseen at departure (the whole quest played on a copy): each node's facts and how it ends. */
 export interface Foreseen {
   nodes: NodeFacts[];

@@ -1,0 +1,16 @@
+SYSTEM:
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+USER:
+Three quest cards on the company's board, each below with its own foes, place and job. Write each card under its own key; each card stands alone.
+
+foes: as many different foe names as the card says, the boss apart, singular, one to three words each, as "Bone Hound"; where the card says what each foe is, each name fits its own.
+title: the card's headline, two to four words naming the foes, the place or the prize.
+hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job. As: "Bandits infest a deep cave rumoured full of riches!" or "Hunt the wolf that drags off the miller's goats!"
+
+q1: Foes: Soldiers (a drilled company: shield line, crossbows, sergeants, a chaplain). Place: the faceted shield keep. Job: escort someone through. Foe names: two, one for each of these, in order: Halberd sergeant, westerner (a man); Line carbineer, catkin (a woman). Its text may mention graded wall seat or bracket vault, places there.
+q2: Foes: Devils (horned tricksters from below: hellfire, binding contracts, imps). Place: the ember notary. Job: rescue someone taken. Foe names: two, one for each of these, in order: Pit warden devil (a woman); Hellcat keeper devil (a woman). Its text may mention witness niches or witness horn altar, places there.
+q3: Foes: Gargoyles (gargoyles and living statues: stone walls, crushing fists, warding idols). Place: the carved underhall. Job: take back something stolen. Foe names: three, one for each of these, in order: Tomb effigy knight, living statue (a man); Millstone-fist gargoyle; Orb-bearer statue, living statue (a man). Its text may mention throne of the guardians or gallery of empty plinths, places there.
+
+JSON SCHEMA:
+{"type":"object","additionalProperties":false,"required":["q1","q2","q3"],"properties":{"q1":{"type":"object","additionalProperties":false,"required":["foes","title","hook"],"properties":{"foes":{"type":"array","items":{"type":"string"},"minItems":2,"maxItems":2},"title":{"type":"string"},"hook":{"type":"string"}}},"q2":{"type":"object","additionalProperties":false,"required":["foes","title","hook"],"properties":{"foes":{"type":"array","items":{"type":"string"},"minItems":2,"maxItems":2},"title":{"type":"string"},"hook":{"type":"string"}}},"q3":{"type":"object","additionalProperties":false,"required":["foes","title","hook"],"properties":{"foes":{"type":"array","items":{"type":"string"},"minItems":3,"maxItems":3},"title":{"type":"string"},"hook":{"type":"string"}}}}}

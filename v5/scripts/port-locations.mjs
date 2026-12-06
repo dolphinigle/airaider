@@ -107,6 +107,20 @@ for (const [type, legacy] of Object.entries(input)) {
     });
   }
 }
+// E-0468 (D-1103 point 1158; audit class 1, "talk the purse down"): what a merc does to each curio with each of its skills, so the quest's
+// AI call is handed the action ("haggle with the toll keeper"), not a skill name it must fit to a thing (curio-acts/run.mts wrote them)
+const actsExp = readdirSync(join(REPO, 'experiments')).find(d => d.startsWith('E-0468-'));
+const actsFile = actsExp && join(REPO, 'experiments', actsExp, 'curio-acts', 'curio-acts.json');
+if (actsFile && existsSync(actsFile)) {
+  const acts = JSON.parse(readFileSync(actsFile, 'utf8'));
+  let n = 0;
+  for (const l of locations) for (const c of l.curios) {
+    const a = acts[l.dir]?.[c.slug]?.do ?? {};
+    const own = Object.fromEntries(c.skills.filter(k => typeof a[k] === 'string' && a[k].trim()).map(k => [k, a[k].trim()]));
+    if (Object.keys(own).length) { c.acts = own; n += Object.keys(own).length; }
+  }
+  console.log(`curio actions: ${n} of ${locations.reduce((x, l) => x + l.curios.reduce((y, c) => y + c.skills.length, 0), 0)} curio skills`);
+}
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
 const weather = Object.fromEntries(Object.entries(Particles.WEATHER).map(([k, w]) => [k, w.label]));
 const extraSource = activeDrafts.size ? ' + docs/design/location-concepts' : '';

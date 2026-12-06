@@ -29,11 +29,11 @@ const ODDS_LINE = `They sound as sure as their odds: ${ODDS_WORDS.slice(0, -1).j
 /** D-1156 (the designer: "is the skill check failure dialogue not ai generated? it feels a bit samey"): each call is dealt one check
  *  example by hash of the quest, varied in shape, odds and outcome; E-0421: a step's what-lay-ahead, what happened, before and after */
 const CHECK_EX: [desc: string, then: string, before: string, after: string][] = [
-  [`room "Riverbank": Rope ferry (needs Survival) ${STAKE.gate}. Odds: a toss-up`, 'Isolde tried it and pulled it off: the way is open.', 'actor: Strong current. I might make it.', 'Isolde: Made it. Barely.'],
-  [`room "Guard post": Barred door (needs Roguery) ${STAKE.injure}. Odds: unlikely`, 'Lior tried it and failed: the whole squad got hurt, the quest goes on.', 'actor: Nasty lock. Give me a moment.', 'Lior: Sorry. Everyone all right?'],
-  ['room "Chapel": Sealed reliquary (needs Lore) to win a purse of gold there; a fail loses it. Odds: very likely', 'Lior tried it and pulled it off: they won a purse of gold.', 'actor: Old script. I can read this.', 'Lior: Old words, and gold behind them.'],
-  [`room "Cellar": Rotten stair (needs Athletics) ${STAKE.wound}. Odds: a long shot`, 'Isolde tried it and failed: Isolde got hurt (injury: twisted ankle), the quest goes on.', "actor: That stair won't hold me. Here goes.", 'Isolde: Ow! Knew it would give.'],
-  [`room "Old mill": Jammed winch (needs Crafting) ${STAKE.gate}. Odds: likely`, 'Lior tried it and pulled it off: the way is open.', 'actor: Rusted solid. I can free it.', 'Lior: Turned at last. Come on.'],
+  [`room "Riverbank": Rope ferry (needs Survival, to pole across) ${STAKE.gate}. Odds: a toss-up`, 'Isolde tried it and pulled it off: the way is open.', 'actor: Strong current. I might make it.', 'Isolde: Made it. Barely.'],
+  [`room "Guard post": Barred door (needs Roguery, to pick the door's lock) ${STAKE.injure}. Odds: unlikely`, 'Lior tried it and failed: the whole squad got hurt, the quest goes on.', 'actor: Nasty lock. Give me a moment.', 'Lior: Sorry. Everyone all right?'],
+  ['room "Chapel": Sealed reliquary (needs Lore, to read its old script) to win a purse of gold there; a fail loses it. Odds: very likely', 'Lior tried it and pulled it off: they won a purse of gold.', 'actor: Old script. I can read this.', 'Lior: Old words, and gold behind them.'],
+  [`room "Cellar": Rotten stair (needs Athletics, to climb the rotten stair) ${STAKE.wound}. Odds: a long shot`, 'Isolde tried it and failed: Isolde got hurt (injury: twisted ankle), the quest goes on.', "actor: That stair won't hold me. Here goes.", 'Isolde: Ow! Knew it would give.'],
+  [`room "Old mill": Jammed winch (needs Crafting, to free its rusted gears) ${STAKE.gate}. Odds: likely`, 'Lior tried it and pulled it off: the way is open.', 'actor: Rusted solid. I can free it.', 'Lior: Turned at last. Come on.'],
 ];
 
 /** a merc as one plain line: id, name, persona and traits, its ties to the squad as background (D-1123: the blurb, only for family or a status; D-1159: TIES), then how they talk, a dealt quirk (D-0548: the part after the semicolon,
@@ -41,14 +41,15 @@ const CHECK_EX: [desc: string, then: string, before: string, after: string][] = 
 function mercLine(m: RunReq['party'][number]): string {
   const [tone = '', quirk = ''] = m.speech.split(';').map(x => x.trim()), who = [m.persona, m.traits.join(', ')].filter(Boolean).join('; ');
   const says = (m.speechExamples ?? []).map(x => `"${x}"`).join(' ');
-  return `${m.id} ${m.name}${who ? `: ${who}` : ''}.${m.leader ? ` ${m.name.split(' ')[0]} leads the company; others may call ${m.name.split(' ')[0]} ${m.leader} at times.` : ''}${m.epithet ? ` The company calls them ${m.name.split(' ')[0]} ${m.epithet}; another merc may call them that in one bubble, once in the whole reply.` : ''}${m.ties?.length ? ` Background: ${m.ties.join('; ')}.` : ''}${tone ? ` Talks: ${tone}.` : ''}${quirk ? ` Habit, used in just one of their lines: ${quirk}.` : ''}${says ? ` Says things like: ${says}` : ''}`;
+  return `${m.id} ${m.name}${m.gender ? `, a ${m.gender}` : ''}${who ? `: ${who}` : ''}.${m.leader ? ` ${m.name.split(' ')[0]} leads the company; others may call ${m.name.split(' ')[0]} ${m.leader} at times.` : ''}${m.epithet ? ` The company calls them ${m.name.split(' ')[0]} ${m.epithet}; another merc may call them that in one bubble, once in the whole reply.` : ''}${m.ties?.length ? ` Background: ${m.ties.join('; ')}.` : ''}${tone ? ` Talks: ${tone}.` : ''}${quirk ? ` Habit, used in just one of their lines: ${quirk}.` : ''}${says ? ` At the fort says things like: ${says}` : ''}`;
 }
 
-/** D-1114 (D-1103 point 221): a step in words: the room first, then the fight or the curio and what rides on its check; D-1156 (point 640): its odds for whoever tries it */
+/** D-1114 (D-1103 point 221): a step in words: the room first, then the fight or the curio and what rides on its check; D-1156 (point 640): its odds for whoever tries it;
+ *  D-1103 point 1158 (E-0468): what the goer does to it with the skill, from the curio's data (a skill alone gave "talk the purse down") */
 function stepWords(r: RunReq, i: number): string {
   const node = r.nodes[i];
   if (!node) return 'the treasure';
-  return `${node.room ? `room "${node.room}": ` : ''}${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${r.boss}` : `fight with ${(node.foes ?? r.foes).join(', ')}` : `${node.place ? node.place : 'Something'} (needs ${node.skill}) ${node.prize ? `to win ${node.prize} there; a fail loses it` : STAKE[node.hazard ?? (node.endsQuest ? 'gate' : 'injure')] ?? STAKE.injure}${node.odds ? `. Odds: ${node.odds}` : ''}`}`;
+  return `${node.room ? `room "${node.room}": ` : ''}${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${r.boss}${r.bossIs ? ` (${r.bossIs === 'man' ? 'he' : 'she'})` : ''}` : `fight with ${(node.foes ?? r.foes).join(', ')}` : `${node.place ? node.place : 'Something'} (needs ${node.skill}${node.act ? `, to ${node.act}` : ''}) ${node.prize ? `to win ${node.prize} there; a fail loses it` : STAKE[node.hazard ?? (node.endsQuest ? 'gate' : 'injure')] ?? STAKE.injure}${node.odds ? `. Odds: ${node.odds}` : ''}`}`;
 }
 
 /** The one run call: the before lines' request and the after lines' request of one quest, in any order (either alone gets its own half). */
@@ -69,17 +70,17 @@ export function runPrompt(...reqs: RunReq[]): AiPrompt {
   // the examples, from another quest: a fight step, and one check step dealt by hash (D-1156); each shows the halves asked
   const ex = (desc: string, what: string, b: string, af: string): string => `(${desc}${a ? `. Then: ${what.replace(/\.$/, '')}` : ''}):${before ? ` before: ${b}` : ''}${a ? ` after: ${af}` : ''}`;
   const c = CHECK_EX[hash(`${r.ref}:${r.title}:check`) % CHECK_EX.length]!;
-  const fight = solo ? ex('room "Forest track": fight with bandits', 'won; Lior dealt the most damage', 'Lior: Here they come.', 'Lior: That went quick.')
-    : ex('room "Forest track": fight with bandits', 'won; Isolde went down (injury: cracked rib); Lior dealt the most damage', 'Lior: Bandits ahead. Swords out.', "Lior: Isolde! Stay down, I've got this. / Isolde: Just a rib. I'm fine.");
+  const fight = solo ? ex('room "Forest track": fight with bandits', 'won; Lior hit the foes hardest', 'Lior: Here they come.', 'Lior: That went quick.')
+    : ex('room "Forest track": fight with bandits', 'won; Isolde went down (injury: cracked rib); Lior hit the foes hardest', 'Lior: Bandits ahead. Swords out.', "Lior: Isolde! Stay down, I've got this. / Isolde: Just a rib. I'm fine.");
   const system = [
     `Write speech bubbles for mercenaries on a fantasy quest${a ? ' that has just played out' : ''}. ${BUBBLE}`,
     ...(before ? [`intro: ${solo ? 'one bubble' : 'one or two bubbles from different mercs'} as the squad sets out, about the quest itself: the place, the foes or the job.`] : []),
     `Each step below says what lay ahead${a ? ', then what happened there' : ''}.${before ? ` before: one bubble as the squad reaches that step, about what lies just ahead, said by someone who does not know yet how it goes, so it gives no hint of what happens there.${check ? ` For a step that needs a skill, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. ${ODDS_LINE} The odds set how sure they sound; how it goes stays unsaid.` : ''}` : ''}`,
-    ...(a ? [`after: ${solo ? 'one bubble' : 'one or two bubbles from different mercs,'} said right after that step, about what just happened there to the speaker or a squadmate.${solo ? '' : ' The second may answer or agree with the first, by first name.'} A merc who went down still talks, hurt; a merc who died says nothing after that. After a step that needs a skill, whoever tried it says how it went with that thing, given its odds.`] : []),
+    ...(a ? [`after: ${solo ? 'one bubble' : 'one or two bubbles from different mercs,'} said right after that step, about what just happened there to the speaker or a squadmate.${solo ? '' : ' The second may answer or agree with the first, by first name.'} A standout moment is good to remark on. A merc who went down still talks, hurt; a merc who died says nothing after that. After a step that needs a skill, whoever tried it says how it went with that thing, given its odds.`] : []),
     VOICE + (r.party.some(m => m.ties?.length) ? ` ${TIES}` : ''), // D-1159 (D-1103 point 651): the ties sentence, when a merc of the squad has a tie
     ...(a ? ['In reward, give each merc alive at the end one end line: what they say on the way home, about the subject the Home talk lines give that merc.'] : []),
     ['Examples from another quest:', ...(before ? ['intro: Lior: Bandits again? Easy money.'] : []), `n1 ${fight}`, ...(check ? [`n2 ${ex(...c)}`] : []),
-      ...(a ? ['Home talk, Lior: Isolde taking the most hits. Lior: Thanks for standing in front, Isolde.'] : [])].join('\n'),
+      ...(a ? ['Home talk, Lior: Isolde standing in front, taking the blows. Lior: Thanks for that, Isolde.'] : [])].join('\n'),
   ].join('\n\n');
   const user = [
     `Quest: ${r.title}. ${r.hook}`,

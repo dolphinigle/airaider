@@ -6,12 +6,14 @@
 
 import type { CheckPrize, GameState, NodeFacts, Run } from '../types';
 import { itemName } from '../inventory';
+import { factionOfKey } from '../factions/keys';
 import { clone, findMerc } from '../util';
 import { starWord } from '../text';
 import { BATTLE_ITEM, type HazardKind } from '../data';
 import { advanceRun } from './run';
 import { lineGold } from './board';
 import { callName } from './dialogue';
+import { momentWords } from './moments';
 
 const KIND_WORD: Record<string, string> = { recruit: 'recruit', captive: 'captive', relic: 'unidentified relic' };
 
@@ -20,10 +22,10 @@ export function prizeWords(p: CheckPrize): string {
   if (p.kind === 'gold') return 'a purse of gold';
   const d = p.drop;
   switch (d.kind) {
-    case 'goods': return `a haul of ${d.good}`;
+    case 'goods': { const f = factionOfKey(d.good); return f ? `the favour of ${f.name}` : `a haul of ${d.good}`; } // E-0468 audit class 9: never "a haul of Wolfkin Tribes favour"
     case 'ticket': return `${d.ticket.star >= 2 ? `a ${starWord(d.ticket.star)} ` : 'a '}${KIND_WORD[d.ticket.kind] ?? d.ticket.kind}`.replace(/^a (?=[aeiou])/i, 'an ');
     case 'item': return itemName(d.item).replace(/\s*\d*½?★/g, '').trim();
-    case 'box': return `a ${starWord(d.box.star)} loot chest`;
+    case 'box': return d.box.star >= 2 ? `a ${starWord(d.box.star)} loot chest` : 'a loot chest'; // E-0468 cold read: "plain" is the game's word
   }
 }
 
@@ -72,7 +74,7 @@ function itemWords(who: string, id: string): string {
 const HAZARD_PASS: Record<HazardKind, string> = { gate: 'the way is open', wound: 'nobody got hurt', injure: 'nobody got hurt', healing: 'the squad rested and healed there', strengthen: 'the squad goes into the next fight stronger', weaken: 'the squad got through unharmed' };
 const HAZARD_FAIL: Record<HazardKind, string> = { gate: 'the quest is over', wound: 'someone got hurt', injure: 'the whole squad got hurt', healing: 'no rest there', strengthen: 'no edge for the next fight', weaken: 'the squad goes into the next fight weakened' };
 
-/** One node's facts as a data line: "won; Ines went down (a broken arm); Sela dealt the most damage; Yara was left barely standing." */
+/** One node's facts as a data line: "won; Ines went down (a broken arm); Sela hit the foes hardest; Yara was left barely standing." */
 export function factWords(s: GameState, f: NodeFacts, boss: string, prize = 'the prize'): string {
   const n = (id: string): string => first(s, id), items = (f.items ?? []).map(x => itemWords(n(x.unit), x.item));
   if (f.kind === 'check') {
@@ -81,9 +83,11 @@ export function factWords(s: GameState, f: NodeFacts, boss: string, prize = 'the
   const out: string[] = [f.outcome === 'win' ? 'won' : f.outcome === 'wipe' ? 'lost: the whole squad went down' : f.outcome === 'stall' ? 'dragged on too long: the squad pulled back' : 'cut short: the squad pulled back'];
   for (const d of f.down ?? []) out.push(`${n(d.unit)} went down (injury: ${injuryWords(d.injury) || 'hurt'})`);
   if (f.killer) out.push(`${n(f.killer)} landed the killing blow on the boss, ${boss}`);
+  if (f.moment) out.push(`standout moment: ${momentWords(f.moment, n, boss)}`); // D-1103 point 1155 (E-0468 cold read: marked, so it is not one fact among many)
   out.push(...items);
-  if (f.top) out.push(`${n(f.top.unit)} dealt ${f.top.share >= 0.6 ? 'most of the' : 'the most'} damage`);
-  if (f.tank) out.push(`${n(f.tank)} took the most hits`);
+  // E-0468's blind judge: a stat in the facts was said back as one ("Faelira dealt most damage"): what the fight looked like instead
+  if (f.top) out.push(`${n(f.top.unit)} ${f.top.share >= 0.6 ? 'did most of the fighting' : 'hit the foes hardest'}`);
+  if (f.tank) out.push(`${n(f.tank)} stood in front and took the blows`);
   if (f.close) out.push(`${n(f.close.unit)} ${leftWords(f.close.share)}`);
   if (f.flawless) out.push('nobody got badly hurt');
   if (f.slow) out.push('a long, slow fight');
@@ -101,5 +105,7 @@ export function endWords(s: GameState, run: Run): string {
   const downs = f.nodes.flatMap(x => x.down ?? []);
   const hurt = [...new Set(downs.map(d => d.unit))].map(u => `${n(u)} (injury: ${downs.filter(d => d.unit === u).map(d => injuryWords(d.injury)).join(', ')})`);
   const gold = f.gold === 'full' ? 'the full purse' : f.gold === 'part' ? 'part of the purse' : 'no gold';
-  return [`End: ${how}`, ...(hurt.length ? [`came home hurt: ${hurt.join(', ')}`] : []), `brought home ${gold}${f.finds.length ? ` and ${f.finds.join(', ')}` : ''}`].join('; ') + '.';
+  // E-0468 audit class 9: a find twice is said once with its count ("two recruits", never "a recruit, a recruit")
+  const finds = [...new Set(f.finds)].map(x => { const k = f.finds.filter(y => y === x).length; return k < 2 ? x : `${['', '', 'two', 'three', 'four'][k] ?? 'several'} ${x.replace(/^an? /, '')}s`; });
+  return [`End: ${how}`, ...(hurt.length ? [`came home hurt: ${hurt.join(', ')}`] : []), `brought home ${gold}${finds.length ? ` and ${finds.join(', ')}` : ''}`].join('; ') + '.';
 }

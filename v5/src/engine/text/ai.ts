@@ -17,20 +17,21 @@ import { P } from '../params';
 import { checkOdds, endTalk, ensureDialogue, greetingOf, greetingUtterance, shortUtterance, speaksAfter } from '../quest/dialogue';
 import { endWords, factWords, prizeWords } from '../quest/foresee';
 import { makeFoes } from '../fight';
-import { hazardOf, questDrops, roomName, weatherWord } from '../quest/board';
+import { atHome, hazardOf, questDrops, questLocation, roomName, weatherWord } from '../quest/board';
+import { foeLook } from '../data/foeLooks';
 import { seedRng } from '../rng';
 import {
   ALL_SKILLS, BATTLE_SKILLS, BODY_AXES, BUILDINGS, ABILITY_WORDS, RELIC_SUBTYPES, CLASS_RULE, ELEMENT_STYLE, FOE_ABILITIES, isBattleSkill, isPassive, COMMON_SKILLS, JOBS, MARKS, MOODS, PERSONALITY_PAIRS, RACE_STYLES, ATTR_NAME, RELIC_MOD, STYLES, raceForAi, typeLabel, LEDGER, quartersPool,
   type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
-  AbilityMod, AiRequest, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, RelicMod, Run, Ticket,
+  AbilityMod, AiRequest, Foe, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, RelicMod, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, findUnit, hash, hashPick, voiceExamples } from '../util';
 import { ART_PENDING, avatarTitle, dispositionOf, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, styleOf, topSkill, unitArchetypes } from '../roster';
 import { ATOMS, GOALS, QUIRKS, hashDeal } from './atoms';
 import { blurb, tiesAmong } from '../relations';
-import { bossWord, questPlace, ticketPrefix } from './index';
+import { bossGender, bossWord, questPlace, ticketPrefix } from './index';
 import { FACTION } from '../data/factions';
 import { envoyTitle } from '../factions/deals';
 import { displayedEpithet, earnedEpithets, nameEpithet } from '../names/epithets';
@@ -65,7 +66,29 @@ const traitOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind ===
 // ------------------------------------------------------------ deals the engine adds by hash (never the rng)
 
 /** E-0387: a fight's own foes by name, the boss left out (the boss line names it), each name once. */
-const fightFoes = (q: Quest, i: number): string[] => [...new Set(makeFoes(q, i).filter(f => !f.boss).map(f => f.name.replace(/ \d+$/, '')))];
+const fightFoes = (q: Quest, i: number): string[] => [...new Set(makeFoes(q, i).filter(f => !f.boss).map(f => foeIs(q, f, f.name.replace(/ \d+$/, '').replace(/^Elite /, ''))))];
+/** FT-074 (D-1103 point 1156): a foe's name with its gender as its art draws it ("Merman Netter (a woman)"); a beast or a thing the name alone.
+ *  E-0468 audit class 5: the rank word "Elite" stays the UI's (the prompt never shows it, so no merc says it). */
+const foeIs = (q: Pick<Quest, 'foeType'>, f: Pick<Foe, 'arch' | 'ver' | 'boss'>, name: string): string => {
+  const g = foeLook(q.foeType, f.arch, f.boss ? 'boss' : f.ver ?? 'normal')?.gender;
+  return g ? `${name} (${g === 'man' ? 'he' : 'she'})` : name; // E-0468 cold read: "(a woman)" on a plant boss read as a human woman
+};
+/** FT-074: each named foe of a card as its art draws it, in name order (makeFoes gives foe j the j-th name): what it is, then its gender */
+const foeLooks = (q: Quest): string[] => q.nodes.flatMap(n => (n.kind === 'fight' ? (n.line ?? []).filter(f => !f.boss) : [])).map(f => {
+  const l = foeLook(q.foeType, f.arch, f.ver ?? 'normal');
+  return l ? `${l.what}${l.gender ? ` (${l.gender === 'man' ? 'male' : 'female'})` : ''}` : '';
+});
+/** E-0468 (D-1103 point 1158): what the check's goer does to its curio with the check's skill (locations.json `acts`), when the data has it */
+const curioAct = (q: Quest, n: Extract<Quest['nodes'][number], { kind: 'check' }>): { act?: string } => {
+  const c = !atHome(q) && n.curio ? questLocation(q).curios.find(x => x.slug === n.curio) : undefined, a = c?.acts?.[n.skill as SkillName];
+  return a ? { act: a } : {};
+};
+/** E-0468 audit class 3 ("bandits gather by the scarecrow" in a sewer): the card's scenery words are two of the quest's own rooms, where its
+ *  nodes play (the run names them too); a quest with no rooms keeps its dealt atoms */
+const roomAtoms = (s: GameState, q: Quest): string[] => {
+  const rooms = [...new Set(q.nodes.map(n => roomName(q, n.room)).filter(Boolean))].map(r => r.charAt(0).toLowerCase() + r.slice(1));
+  return rooms.length >= 2 ? hashDeal(`${s.seed}:${q.id}:rooms`, rooms, 2) : q.deal?.atoms ?? [];
+};
 /** D-0310: the quest card's deals: the engine's own (mods, skills, pairs) and its words (the fallback's place, two atoms). */
 export function questDeal(s: GameState, q: Quest, mods: BattleMod[], skills: SkillName[], pairs: ([DamageType, DamageType] | null)[]): QuestDeal {
   const place = questPlace(s, q);
@@ -84,9 +107,10 @@ export function questRequest(s: GameState, q: Quest): void {
   if (!d) return;
   put(s, {
     id: `quest:${q.id}`, kind: 'quest', ref: q.id, week: s.week,
-    foeType: q.foeType, place: d.place, atoms: d.atoms, // E-0387, D-1110: the card names its enemy type (the prompt glosses it with its look)
+    foeType: q.foeType, place: d.place, atoms: atHome(q) ? d.atoms : roomAtoms(s, q), // E-0387, D-1110: the card names its enemy type (the prompt glosses it with its look)
     mods: { deal: d.mods, n: q.mods.length }, checks: { deal: d.skills, n: 0 }, // D-1103 point 155: the engine picks the checks' skills; the card narrates
     pairs: q.foeType === 'Unknown' ? d.pairs.map(pairWords) : null, foes: q.foeNames.length,
+    ...(foeLooks(q).every(Boolean) && foeLooks(q).length === q.foeNames.length ? { foeLooks: foeLooks(q) } : {}), ...(bossGender(q) ? { bossIs: bossGender(q) } : {}), // FT-074
     drops: questTickets(q).map(t => ({ kind: t.kind, star: starWord(t.star), leans: leanWords(t.leans), is: isWords(t.leans) })),
     goal: hashPick(`${s.seed}:${q.id}:goal`, GOALS), bossWord: bossWord(s, q), boss: q.difficulty !== 'easy', // E-0387 section 9: easy has no boss (point 136)
     ...(fac ? { faction: { name: fac.name, story: fac.story, form: fac.form, voice: fac.voice, line: fac.line, envoy: envoyTitle(fac), who: q.faction!.envoy, leader: `${fac.leader} ${factionPerson(s, fac, 'leader').name}` } } : {}), // D-1124: the envoy's voice; D-1186: its and the leader's dealt names
@@ -148,19 +172,20 @@ function runReq(s: GameState, run: Run, quirk = false): RunReq {
   const q = run.quest, d = q.deal;
   return {
     id: `run:${q.id}`, kind: 'run', ref: q.id, week: s.week,
-    title: q.title, hook: q.hook, foeType: q.foeType, place: d?.place ?? '', foes: q.foeNames, boss: q.bossName,
+    // E-0468 audit class 8: a raid is fought at the fort (its rooms are the hold's), and the card's due date stays the card's
+    title: q.title, hook: q.hook.replace(/ by Y\d+ \w+ \d+/, ''), foeType: q.foeType, place: atHome(q) ? "the company's own fort" : d?.place ?? '', foes: q.foeNames, boss: q.bossName, ...(bossGender(q) ? { bossIs: bossGender(q) } : {}), // FT-074
     ...(q.place && q.place.weather !== 'clear' ? { weather: weatherWord(q.place.weather) } : {}), // D-1114: the one weather, named when not clear
     // the line before its treasure node (D-1103 point 153: the treasure never speaks), so the indices stay the nodes'; D-1114: each node's
-    // room and a hazard's kind, so the lines narrate the room, the curio and what rides on it (D-1103 point 221); D-1156: a check's odds for its goer
+    // room and a hazard's kind, so the lines narrate the room, the curio and what rides on it (D-1103 point 221); D-1156: a check's odds for its goer; D-1103 point 1158: its curio action
     nodes: q.nodes.flatMap((n, i): RunReq['nodes'] => {
       const room = roomName(q, n.room), at = room ? { room } : {};
       return n.kind === 'fight' ? [{ kind: 'fight' as const, boss: n.boss, foes: fightFoes(q, i), ...at }]
-        : n.kind === 'check' ? [{ kind: 'check' as const, skill: n.skill, place: n.place, ...(n.prize ? { prize: prizeWords(n.prize) } : {}), endsQuest: n.ends, ...(n.prize ? {} : { hazard: hazardOf(n).kind }), ...at, odds: checkOdds(s, run, n.skill) }] : [];
+        : n.kind === 'check' ? [{ kind: 'check' as const, skill: n.skill, place: n.place, ...curioAct(q, n), ...(n.prize ? { prize: prizeWords(n.prize) } : {}), endsQuest: n.ends, ...(n.prize ? {} : { hazard: hazardOf(n).kind }), ...at, odds: checkOdds(s, run, n.skill) }] : [];
     }),
     party: run.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean).map(m => {
       const speech = quirkSpeech(m.speech ?? '', `${s.seed}:${q.id}:${m.id}:quirk`);
       const ties = tiesAmong(s, m.id, run.squad); // D-1123 (point 442): one phrase for each squadmate with family or a status
-      return { id: m.id, name: m.name, persona: m.persona ?? '', speech: quirk ? speech : speech.split(';')[0]!.trim(), speechExamples: voiceExamples(m), traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name), ...(isAvatar(m) && m.title ? { leader: m.title } : {}), ...(ties.length ? { ties } : {}) };
+      return { id: m.id, name: m.name, gender: traitOf(m, 'gender'), persona: m.persona ?? '', speech: quirk ? speech : speech.split(';')[0]!.trim(), speechExamples: voiceExamples(m), traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name), ...(isAvatar(m) && m.title ? { leader: m.title } : {}), ...(ties.length ? { ties } : {}) };
     }),
     speaking: Object.keys(run.dialogue ?? {}).map(Number),
     fallback: Object.fromEntries(Object.entries(run.dialogue ?? {}).map(([i, x]) => [`n${Number(i) + 1}`, x])),

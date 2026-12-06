@@ -1,0 +1,31 @@
+SYSTEM:
+Write speech bubbles for mercenaries on a fantasy quest that has just played out. Plain spoken words, three to eight words a bubble.
+
+intro: one bubble as the squad sets out, about the quest itself: the place, the foes or the job.
+
+Each step below says what lay ahead, then what happened there. before: one bubble as the squad reaches that step, about what lies just ahead, said by someone who does not know yet how it goes, so it gives no hint of what happens there. For a step that needs a skill, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. They sound as sure as their odds: very likely, likely, a toss-up, unlikely or a long shot. The odds set how sure they sound; how it goes stays unsaid.
+
+after: one bubble said right after that step, about what just happened there to the speaker or a squadmate. A merc who went down still talks, hurt; a merc who died says nothing after that. After a step that needs a skill, whoever tried it says how it went with that thing, given its odds.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. face: the face they make saying it.
+
+In reward, give each merc alive at the end one end line: what they say on the way home, about the subject the Home talk lines give that merc.
+
+Examples from another quest:
+intro: Lior: Bandits again? Easy money.
+n1 (room "Forest track": fight with bandits. Then: won; Lior dealt the most damage): before: Lior: Here they come. after: Lior: That went quick.
+n2 (room "Guard post": Barred door (needs Roguery, to pick the door's lock) to get past it; a fail hurts the whole squad. Odds: unlikely. Then: Lior tried it and failed: the whole squad got hurt, the quest goes on): before: actor: Nasty lock. Give me a moment. after: Lior: Sorry. Everyone all right?
+Home talk, Lior: Isolde taking the most hits. Lior: Thanks for standing in front, Isolde.
+
+USER:
+Quest: Raid the strangling jungle. Spirits gather near the strangling jungle.
+Place: the strangling jungle. Weather: rain. Foes: Spirits (nature and ancestor spirits: wisps, totems, spirit animals).
+Mercs:
+m1 Uldros Garnetbreath, a man: Aloof prince; Quiet, Brave. Uldros leads the company; others may call Uldros Captain at times.
+n1: room "Thorn maze": Pitcher plant (needs Nature, to tip the pitcher plant to drain it) to win a plain loot chest there; a fail loses it. Odds: very likely. Then: Uldros tried it and pulled it off: they won a plain loot chest.
+n2: room "Swallowed manor": fight with Spirit Paladin (a man), Spirit Support Mage (a woman), Spirit Area Damage Wizard. Then: won; Uldros struck a foe down with one perfect blow.
+End: the quest was done; brought home the full purse.
+Home talk, m1: what they want back at the fort.
+
+JSON SCHEMA:
+{"type":"object","additionalProperties":false,"required":["intro","n1","n2","reward"],"properties":{"intro":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["speaker","text","face"],"properties":{"speaker":{"type":"string","enum":["m1"]},"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"minItems":1,"maxItems":1},"n1":{"type":"object","additionalProperties":false,"required":["before","after"],"properties":{"before":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["speaker","text","face"],"properties":{"speaker":{"type":"string","enum":["actor","m1"]},"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"minItems":1,"maxItems":1},"after":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["speaker","text","face"],"properties":{"speaker":{"type":"string","enum":["m1"]},"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"minItems":1,"maxItems":1}}},"n2":{"type":"object","additionalProperties":false,"required":["before","after"],"properties":{"before":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["speaker","text","face"],"properties":{"speaker":{"type":"string","enum":["m1"]},"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"minItems":1,"maxItems":1},"after":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["speaker","text","face"],"properties":{"speaker":{"type":"string","enum":["m1"]},"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"minItems":1,"maxItems":1}}},"reward":{"type":"object","additionalProperties":false,"required":["m1"],"properties":{"m1":{"type":"object","additionalProperties":false,"required":["end","face"],"properties":{"end":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}}}}}}

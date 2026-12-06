@@ -20,6 +20,8 @@ export interface QuestReq extends ReqBase {
   checks: { deal: string[]; n: number };        // check skills: pick n from the deal
   pairs: string[] | null;                        // Unknown only: the Weak/Resist pairs in words ("weak to fire, resists frost", "no weakness")
   foes: number;                                  // how many foe names (2–3)
+  foeLooks?: string[];                           // FT-074 (D-1103 point 1156): what each named foe is as its art draws it, in name order ("Bandit wheel-shield thug, wolfkin (a man)")
+  bossIs?: string;                               // FT-074: the boss's gender as its art draws it ('man' | 'woman'), absent for a beast or a thing
   // the Unknowns it drops, in node order (star as a word: plain, fine, rare); its Guaranteed leans in words, given facts the line may name
   // (D-0466, D-0467): `leans` the skills and qualities it is known for, `is` what it is (X2: a race or body word, a gender)
   drops: { kind: string; star: string; leans: string[]; is?: string[] }[];
@@ -35,12 +37,12 @@ export interface RunReq extends ReqBase {
   kind: 'run';
   title: string; hook: string; foeType: string; place: string;
   weather?: string;    // D-1114: the quest's one weather in words ("rain"), absent when clear
-  foes: string[]; boss: string;
+  foes: string[]; boss: string; bossIs?: string; // bossIs: FT-074, the boss's gender as its art draws it
   // foes: E-0387, the fight's own foes (not the boss); a check: its curio's name (place), the reward check (prize) or a hazard (D-1103
   // point 154) and its kind (D-1114); room: D-1114, the room of the LOCATION the node plays in; odds: D-1156, the check's pass chance for
   // the merc who faces it as a word band (dialogue's ODDS_WORDS)
-  nodes: ({ kind: 'fight'; boss: boolean; foes?: string[]; room?: string } | { kind: 'check'; skill: string; place?: string; prize?: string; endsQuest?: boolean; hazard?: string; room?: string; odds?: string })[];
-  party: { id: string; name: string; persona: string; speech: string; speechExamples?: string[]; speechExample?: string; traits: string[]; ties?: string[]; epithet?: string; leader?: string }[]; // D-1103 point 914: `leader`, the avatar's title, on the avatar alone; D-1186: `epithet` only on the departure call of a boss beaten // ties: D-1123's blurb for each squadmate with family or a status
+  nodes: ({ kind: 'fight'; boss: boolean; foes?: string[]; room?: string } | { kind: 'check'; skill: string; place?: string; act?: string; prize?: string; endsQuest?: boolean; hazard?: string; room?: string; odds?: string })[];
+  party: { id: string; name: string; gender?: string; persona: string; speech: string; speechExamples?: string[]; speechExample?: string; traits: string[]; ties?: string[]; epithet?: string; leader?: string }[]; // D-1103 point 914: `leader`, the avatar's title, on the avatar alone; D-1186: `epithet` only on the departure call of a boss beaten // ties: D-1123's blurb for each squadmate with family or a status
   speaking: number[];  // node indices that speak (engine-selected, no gameplay rng): `before` lines; with `after`, the after-lines' nodes
   // D-0599: the after lines, from the run as foreseen: what happened at each speaking node in words (in `speaking` order; D-1191: the
   // words alone, the prompt names the node from `nodes`), the end in words, and the mercs alive at the end (each gets an end line).

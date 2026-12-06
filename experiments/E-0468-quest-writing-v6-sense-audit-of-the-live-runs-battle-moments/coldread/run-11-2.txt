@@ -1,0 +1,35 @@
+SYSTEM:
+Write speech bubbles for mercenaries on a fantasy quest that has just played out. Plain spoken words, three to eight words a bubble.
+
+intro: one or two bubbles from different mercs as the squad sets out, about the quest itself: the place, the foes or the job.
+
+Each step below says what lay ahead, then what happened there. before: one bubble as the squad reaches that step, about what lies just ahead, said by someone who does not know yet how it goes, so it gives no hint of what happens there. For a step that needs a skill, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. They sound as sure as their odds: very likely, likely, a toss-up, unlikely or a long shot. The odds set how sure they sound; how it goes stays unsaid.
+
+after: one or two bubbles from different mercs, said right after that step, about what just happened there to the speaker or a squadmate. The second may answer or agree with the first, by first name. A merc who went down still talks, hurt; a merc who died says nothing after that. After a step that needs a skill, whoever tried it says how it went with that thing, given its odds.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. face: the face they make saying it.
+
+In reward, give each merc alive at the end one end line: what they say on the way home, about the subject the Home talk lines give that merc.
+
+Examples from another quest:
+intro: Lior: Bandits again? Easy money.
+n1 (room "Forest track": fight with bandits. Then: won; Isolde went down (injury: cracked rib); Lior dealt the most damage): before: Lior: Bandits ahead. Swords out. after: Lior: Isolde! Stay down, I've got this. / Isolde: Just a rib. I'm fine.
+n2 (room "Old mill": Jammed winch (needs Crafting, to free the winch's rusted gears) to get past it; a fail ends the quest. Odds: likely. Then: Lior tried it and pulled it off: the way is open): before: actor: Rusted solid. I can free it. after: Lior: Turned at last. Come on.
+Home talk, Lior: Isolde taking the most hits. Lior: Thanks for standing in front, Isolde.
+
+USER:
+Quest: Clear the warped forest. Plants gather near the warped forest.
+Place: the warped forest. Foes: Plants (walking thorns and carnivorous blooms: vine walls, spore pods).
+Mercs:
+m1 Myeongho Jang, a man: Kamidere; Cruel, Stubborn, Calm. Myeongho leads the company; others may call Myeongho Captain at times.
+m3 Nimue Swanvale, a woman: Gentle giant; Calm, Lustful.
+m2 Eddagna Snowsnarl, a woman: Laid-back; Temperate.
+n2: room "Crystal hollow": Violet crystal cluster (needs Mining, to chisel the relic out of the stone) to win an unidentified relic there; a fail loses it. Odds: likely. Then: Eddagna tried it and pulled it off: they won an unidentified relic.
+n3: room "The thin place": final fight, with the boss Plant Widow (a woman). Then: won; Myeongho went down (injury: bruised ribs); Eddagna landed the killing blow on the boss, Plant Widow; Eddagna's ward took a blow meant for Myeongho; Nimue dealt most of the damage; Myeongho took the most hits.
+End: the quest was done; came home hurt: Myeongho (injury: bruised ribs); brought home the full purse and an unidentified relic.
+Home talk, m1: Eddagna winning an unidentified relic at the violet crystal cluster.
+Home talk, m3: bringing home the full purse.
+Home talk, m2: Nimue dealing the most damage.
+
+JSON SCHEMA:
+{"type":"object","additionalProperties":false,"required":["intro","n2","n3","reward"],"properties":{"intro":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["speaker","text","face"],"properties":{"speaker":{"type":"string","enum":["m1","m3","m2"]},"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"minItems":1,"maxItems":2},"n2":{"type":"object","additionalProperties":false,"required":["before","after"],"properties":{"before":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["speaker","text","face"],"properties":{"speaker":{"type":"string","enum":["actor","m1","m3","m2"]},"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"minItems":1,"maxItems":1},"after":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["speaker","text","face"],"properties":{"speaker":{"type":"string","enum":["m1","m3","m2"]},"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"minItems":1,"maxItems":2}}},"n3":{"type":"object","additionalProperties":false,"required":["before","after"],"properties":{"before":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["speaker","text","face"],"properties":{"speaker":{"type":"string","enum":["m1","m3","m2"]},"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"minItems":1,"maxItems":1},"after":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["speaker","text","face"],"properties":{"speaker":{"type":"string","enum":["m1","m3","m2"]},"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"minItems":1,"maxItems":2}}},"reward":{"type":"object","additionalProperties":false,"required":["m1","m3","m2"],"properties":{"m1":{"type":"object","additionalProperties":false,"required":["end","face"],"properties":{"end":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"m3":{"type":"object","additionalProperties":false,"required":["end","face"],"properties":{"end":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"m2":{"type":"object","additionalProperties":false,"required":["end","face"],"properties":{"end":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}}}}}}

@@ -655,7 +655,7 @@ The relic rework (D-1236) asked whether rare, high-Value (mod, star) entries cou
 
 ## FT-074 — Playtest the quest writing: sense, and enemy genders
 
-**Status:** v5, to do (a playtest pass) · **Reported:** 2026-12-05 (D-1103 point 1045)
+**Status:** built (E-0468; D-1103 points 1155-1158): the sense audit of 250 live runs, the classes fixed at their source (curio actions, foes and bosses from their art, plain stakes); the prize goods from their curio wait for the designer · **Reported:** 2026-12-05 (D-1103 point 1045)
 
 The designer, verbatim: "add a todo for v5 where you need to playtest the quest writings. many makes no sense, e.g., \"talk the purse down\", talking a purse? also we are planning to have two versions of each enemy iirc, and if appropraite, male/female versions. the game still often misgenders enemies."
 

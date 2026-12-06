@@ -1,0 +1,321 @@
+===== run:q10 + runAfter:q10
+Quest: Sunstamp Necropolis Ghouls. Shambling ghouls and their Grave Butcher fill the sunstamp necropolis; escort someone across!
+Place: the sunstamp necropolis. Weather: ashfall. Foes: Zombies (shambling dead and plague carriers, raised by a corpse-caller).
+Mercs:
+m1 Sweetiris Glimmerleaf, a woman: Coward bully; Craven, Cruel. Sweetiris leads the company; others may call Sweetiris Captain at times. Talks: nervous, quick, sneering. Says things like this at the fort: "Oh, hello. Don't sneak up like that." "Sweetiris likes this stew, honestly."
+m2 Sylaine Goldgrove, a woman: Smooth sadist; Fickle, Cruel. Talks: sweet, sly, spiteful. Says things like this at the fort: "Captain, you look lovely today, love." "Did you see the cook slip? Lovely."
+m3 Testilus Vassilakis, a man: Laid-back shundere; Lazy. Talks: slow, sighing, blunt. Says things like this at the fort: "Captain. Don't mind me, I'm resting." "Ugh, the rope tore again. Figures."
+n2: room "Ash tray recess": Casket seal impression tills (needs Negotiation, to bargain with the tomb's coin warden) to win a haul of herbs there; a fail loses it. Odds: likely. Then: Sweetiris tried it and pulled it off: they won a haul of herbs.
+n3: room "Copper neck yard": Baked ash-arm gloves (needs Melee, to drill strikes wearing the ash guards) to make use of it; a pass makes the squad stronger for the next fight. Odds: likely. Then: Sweetiris tried it and pulled it off: the squad goes into the next fight stronger.
+n4: room "Pyre sight staircase": final fight, with the boss Grave Butcher. Then: lost: the whole squad went down; Sweetiris went down (injury: twisted ankle); Sylaine went down (injury: black eye); Testilus went down (injury: ringing ears); Sylaine dealt the most damage.
+End: the squad was beaten at n4; came home hurt: Sweetiris (injury: twisted ankle), Sylaine (injury: black eye), Testilus (injury: ringing ears); brought home part of the purse and herbs.
+Home talk, m1: what they want back at the fort.
+Home talk, m2: Testilus's injury (ringing ears).
+Home talk, m3: Sylaine's injury (black eye).
+--- OUT
+intro: m1: Ghouls in the necropolis? Wonderful. / m3: Just an escort through ashfall. Easy.
+n2 before: actor: A coin warden. I can talk him round.
+n2 after: m1: Herbs for me. He never saw it coming. / m2: Smooth talking, Sweetiris. Who knew?
+n3 before: actor: Those ash-arm gloves. I'll drill with them.
+n3 after: m1: Solid drill. Now we hit harder. / m3: Ugh, my arms ache. Worth it.
+n4 before: m2: Top of the stairs. Something's waiting, love.
+n4 after: m1: My ankle's gone. We lost. / m2: I hit it hardest. Didn't matter.
+reward: m1: Fort bed, hot stew, and no more ghouls. / m2: Testilus, your ears still ringing? Lovely. / m3: Sylaine, that eye. Ugh. Looks rough.
+===== run:q4 + runAfter:q4
+Quest: Sewer Glob Lobbers. Glob lobbers choke the sewers' great sump; scare them off for good!
+Place: the sewers. Weather: smoke. Foes: Slimes (oozes and jellies: engulfing blobs, acid spitters).
+Mercs:
+m1 Qiansi Khong, a woman: Airhead tomboy; Fickle, Honest, Brave. Qiansi leads the company; others may call Qiansi Captain at times. Talks: dreamy, blunt, moody. Says things like this at the fort: "Oh, hi! Look at those clouds." "Huh? Did the rain just stop?"
+n1: room "Cistern": Strongbox in the jelly (needs Physical labor, to drag the strongbox from the jelly) to win a purse of gold there; a fail loses it. Odds: very likely. Then: Qiansi tried it and pulled it off: they won a purse of gold.
+n2: room "Great sump": fight with Glob Lobber. Then: won.
+End: the quest was done; brought home the full purse.
+Home talk, m1: what they want back at the fort.
+--- OUT
+intro: m1: Smoky sewers, slimy foes. Sounds fun, actually.
+n1 before: actor: Jelly's got a strongbox. I'll haul it out.
+n1 after: m1: Heavy box, but it came out!
+n2 before: m1: Great sump. Something's lobbing globs at us.
+n2 after: m1: Glob lobber's down. Now that's quiet.
+reward: m1: Back at the fort, I want my hammock.
+===== run:q5 + runAfter:q5
+Quest: Counting Hulk Slavers. Collared cleavers, lizard-keepers and whip-witches hold the counting hulk; clear them out!
+Place: the counting hulk. Weather: fog. Foes: Slavers (slave-takers of every people with nets, clubs and hounds, cruel and heavy with restraints, and the chained warrior thralls they drive into the fight).
+Mercs:
+m1 Gharvax Bronzeward, a man: Mysterious haunted veteran; Quiet. Gharvax leads the company; others may call Gharvax Captain at times. Talks: low, slow, few words. Says things like this at the fort: "Busy today. Keep your voice down." "Didn't sleep. Storm kept me up."
+n1: room "Pennant sorting quarter": Black stamp duty rail (needs Smithing, to unscrew the rail's pitch-coated screws) to win a purse of gold there; a fail loses it. Odds: a long shot. Then: Gharvax tried it and failed: a purse of gold is lost, the quest goes on.
+n2: room "Hull verdict chamber": fight with Collared Cleaver (he), Lizard-Keeper (she), Whip-Witch (she). Then: won; standout moment: Gharvax struck down three foes in that fight.
+End: the quest was done; brought home part of the purse.
+Home talk, m1: Gharvax losing a purse of gold at the black stamp duty rail.
+--- OUT
+intro: m1: Fog over the hulk. Slavers waiting. Move quietly.
+n1 before: actor: Black rail, pitch-coated screws. Slim chance. Trying anyway.
+n1 after: m1: Pitch on my hands. Purse is gone.
+n2 before: m1: Three of them. Whips and collars ahead.
+n2 after: m1: Three down. Chamber's ours now.
+reward: m1: Lost gold at the rail. Won't forget.
+===== run:q9 + runAfter:q9
+Quest: Desert Caravanserai Vampires. Hunt vampire lord Butcher Malvane through his wolves and bats in the caravanserai!
+Place: the desert caravanserai. Weather: sandstorm. Foes: Vampires (pale nobles and their thralls: quick claws, blood magic, bats and wolves).
+Mercs:
+m1 Uro Crepe, a man: Gentle old hand; Lustful, Patient. Uro leads the company; others may call Uro Captain at times. Talks: slow, soft, dry. Says things like this at the fort: "Oh. Hello. Mind the stool." "Forge is hot. Stand back, please."
+m3 Thufa Sundfor, a woman: Blunt born leader; Gregarious, Honest. Talks: loud, frank, warm. Habit, used in just one of their lines: often starts with "Hm.". Says things like this at the fort: "Captain! Sit, I'll find you bread." "Hm. The cot creaks. I slept badly."
+m2 Gorza Wartusk, a woman: Old hand foodie; Patient, Greedy. Talks: slow, dry, plain. Says things like this at the fort: "Captain. Hungry? Got stew on." "Pot's cracked. Took all morning to mend."
+n2: room "Stables": Black silk bolts (needs Tailoring, to pick out the finest silk bolts) to win a haul of charms there; a fail loses it. Odds: very likely. Then: Thufa tried it and pulled it off: they won a haul of charms.
+n3: room "Tea room": Candle-ringed feast tray (needs Cooking, to spot the drugged wine and figs) to get past it; a fail weakens the squad for the next fight. Odds: very likely. Then: Gorza tried it and pulled it off: the squad got through unharmed.
+n4: room "Great gate": final fight, with the boss Butcher Malvane (he). Then: won; Uro went down (injury: ringing ears); Thufa landed the killing blow on the boss, Butcher Malvane; standout moment: Thufa, badly hurt, struck down the last foe; Thufa dealt the most damage; Thufa was left barely standing.
+End: the quest was done; came home hurt: Uro (injury: ringing ears); brought home the full purse and charms.
+Home talk, m1: winning at a cost.
+Home talk, m3: Thufa winning a haul of charms at the black silk bolts.
+Home talk, m2: what they found: charms.
+--- OUT
+intro: m1: Sandstorm rising. Vampires in the caravanserai. / m3: Hunt Malvane down. Wolves and bats, fine!
+n2 before: actor: Black silk bolts. Finest ones, I'll pick.
+n2 after: m3: Hm. Got the charms. Pulled it off. / m2: Good haul. Nice work, Thufa.
+n3 before: actor: Candle tray. Wine and figs. I know this.
+n3 after: m2: Wine was drugged. Figs too. Skipped them. / m1: Oh. Well spotted, Gorza. Thank you.
+n4 before: m3: Great gate! Malvane's in there. Let's go!
+n4 after: m1: Ears ringing. Thufa, you finished it. / m3: Got Malvane! Barely standing, but I'm here.
+reward: m1: Won, yes. Cost us dearly, though. / m3: Charms at the bolts, my best haul yet. / m2: Charms found. Worth more than stew, Captain.
+===== run:q4 + runAfter:q4
+Quest: Petrified Realm Thralls. Hunt down the enchanter leader behind the ensorcelled thralls in the petrified realm!
+Place: the petrified realm. Foes: Ensorcelled thralls (men and women held by the mind control of their enchanter masters and mistresses, who dress them up and drive them).
+Mercs:
+m1 Wenna Wildcoat, a woman: Penitent survivor; Kind, Wrathful, Temperate. Wenna leads the company; others may call Wenna Captain at times. Talks: calm, dry, earnest. Habit, used in just one of their lines: speaks of themselves by their own name. Says things like this at the fort: "Wenna's fine. Just checking the hooves." "Cold morning. My hands ache again."
+n1: room "Stone river": Living vine on a stone trellis (needs Nature, to pick the ripe grapes without bruising) to win a haul of water there; a fail loses it. Odds: very likely. Then: Wenna tried it and pulled it off: they won a haul of water.
+n2: room "Statue-crowned tower": fight with Collared Swordsman (he), Blindfold Knife Thrall (she), Crop Mistress (she). Then: won; standout moment: Wenna struck down three foes in that fight.
+End: the quest was done; brought home the full purse and water.
+Home talk, m1: Wenna winning a haul of water at the living vine on a stone trellis.
+--- OUT
+intro: m1: Wenna's ready. Let's find this enchanter.
+n1 before: actor: Ripe grapes up the trellis. Easy picking.
+n1 after: m1: Got them whole. Not one bruise.
+n2 before: m1: Thralls ahead in the tower. Keep close.
+n2 after: m1: Three down, and I'm still standing.
+reward: m1: That vine gave up its water. Tidy work.
+===== run:q5 + runAfter:q5
+Quest: Unwritten Court Devils. Burn the horned devils' nest in the court of unwritten years!
+Place: the court of unwritten years. Weather: fog. Foes: Devils (horned tricksters from below: hellfire, binding contracts, imps).
+Mercs:
+m1 Aurelio Lentulus, a man: Nervous mood swinger; Fickle. Aurelio leads the company; others may call Aurelio Captain at times. Talks: quick, moody, rushed. Says things like this at the fort: "You again! Brilliant. Wait, no, sit down." "The cot creaks. Worst night ever! Ha, fine."
+n1: room "Framed forfeit": Unyear blue cargo hose (needs Negotiation, to haggle with the hose's porter) to win a haul of herbs there; a fail loses it. Odds: a long shot. Then: Aurelio tried it and failed: a haul of herbs is lost, the quest goes on.
+n2: room "Receding calendar court": fight with Fork Tormentor (he). Then: won.
+End: the quest was done; brought home the full purse.
+Home talk, m1: bringing home the full purse.
+--- OUT
+intro: m1: Devils in the fog? Burn their nest, quick!
+n1 before: actor: Right, the hose porter. Let's haggle, then.
+n1 after: m1: Gone, all of it. Brilliant. Just brilliant.
+n2 before: m1: Something clanks in there. Stay sharp, everyone.
+n2 after: m1: Down it goes! Ha, finally.
+reward: m1: Full purse home! Count it again, ha.
+===== run:q9 + runAfter:q9
+Quest: Nameless Things, Silent Woods. Escort a charge through silent woods, where nameless things stalk the empty camp!
+Place: the silent woods. Foes: Unknown (something nobody can name).
+Mercs:
+m1 Aletta Lansdown, a woman: Workaholic disciplinarian; Diligent. Aletta leads the company; others may call Aletta Captain at times. Talks: brisk, exact, dry. Says things like this at the fort: "Good timing. There's always more to do." "The hawks woke me before dawn again."
+m3 Faelira Fernshade, a woman: Sweet, frank; Lustful. Background: rival of Ixos Goldgaze. Talks: Sweet, sly, teasing. Says things like this at the fort: "Captain! Got anything shiny for me?" "These boots pinch. Who walks this far?"
+m2 Ixos Goldgaze, a man: Stoic honor-bound; Honest, Quiet, Calm. Background: rival of Faelira Fernshade. Talks: quiet, plain, honest. Says things like this at the fort: "Gods, Captain. Didn't hear you come." "Cut the north ridge trail. Took two days."
+n2: room "Hunter's cabin": Survivor in the barrel (needs Leadership, to promise the survivor the squad's protection) to win a recruit there; a fail loses it. Odds: very likely. Then: Aletta tried it and pulled it off: they won a recruit.
+n3: room "Empty camp": final fight, with the boss Camp Butcher. Then: won; Faelira landed the killing blow on the boss, Camp Butcher; standout moment: Faelira struck the boss, Camp Butcher, down with one perfect blow; Faelira dealt most of the damage; Aletta took the most hits.
+End: the quest was done; brought home the full purse and a recruit.
+Home talk, m1: Faelira dealing the most damage.
+Home talk, m3: what they want back at the fort.
+Home talk, m2: Faelira felling the boss, Camp Butcher, easily.
+--- OUT
+intro: m1: Silent woods, empty camp. Keep the charge breathing. / m3: Nameless things. Pay had better be good.
+n2 before: actor: Someone's hiding in that barrel. I'll talk.
+n2 after: m1: He's ours. Took a promise, that's all. / m2: Good call, Aletta. Honest promise, kept.
+n3 before: m2: Clearing ahead. Keep the charge behind us.
+n3 after: m3: One clean blow. Down it goes! / m1: Took its hits. Faelira, clean finish.
+reward: m1: Faelira dealt most damage. Now, paperwork. / m3: Hot bath first. Then shiny rewards, Captain. / m2: Faelira felled the boss. Easily. Respect.
+===== run:q4 + runAfter:q4
+Quest: Snowmelt Pit Constructs. Brass automatons, assassin harnesses and key-winders guard the snowmelt pit; escort someone through!
+Place: the iron snowmelt pit. Weather: cold snap. Foes: Constructs (clockwork machines: plated walls, turrets, flamers).
+Mercs:
+m1 Oddny Rheborg, a woman: Stoic lone wolf; Quiet. Oddny leads the company; others may call Oddny Captain at times. Talks: quiet, blunt, few words. Says things like this at the fort: "Busy. Keep moving, I'm fine." "Too cold for the harbor tonight."
+n1: room "Mould stem crypt": Mask seller's cowl cup (needs Smithing, to pry the coin disks from the cowl) to win a haul of herbs there; a fail loses it. Odds: likely. Then: Oddny tried it and pulled it off: they won a haul of herbs.
+n2: room "Forged canopy": fight with Brass Shieldwall Automaton, Hollow Assassin Harness, Orc Key-Winder (he). Then: lost: the whole squad went down; Oddny went down (injury: bruised ribs).
+End: the squad was beaten at n2; came home hurt: Oddny (injury: bruised ribs); brought home no gold and herbs.
+Home talk, m1: coming home with no gold.
+--- OUT
+intro: m1: Cold pit, clockwork guards. Escort job. Move out.
+n1 before: actor: Coin disks on the cowl. I'll pry them.
+n1 after: m1: Herbs, a full haul. Clean work.
+n2 before: m1: Forged canopy ahead. Stay tight, keep moving.
+n2 after: m1: Ribs bruised. We lost. Get up.
+reward: m1: No gold this trip. Nothing to show.
+===== run:q5 + runAfter:q5
+Quest: Holding Samara Houses. Hold the Samara houses until dawn against the Ancestor Shield-Warden and Wolfkin Bear-Shaman!
+Place: Samara houses. Weather: smoke. Foes: Spirits (nature and ancestor spirits: wisps, totems, spirit animals).
+Mercs:
+m1 Tefin Bronze, a man: Paper gambler; Wrathful, Greedy, Craven. Tefin leads the company; others may call Tefin Captain at times. Talks: loud, touchy, quick to fold. Says things like this at the fort: "Oi, you again. Keep your hands off that." "This rain is soaking through my good coat."
+n1: room "Paired arch": Samara four-lid candlestick (needs Artistry, to charm the candle keeper with a song) to win a purse of gold there; a fail loses it. Odds: a long shot. Then: Tefin tried it and failed: a purse of gold is lost, the quest goes on.
+n2: room "Swale of three wings": fight with Ancestor Shield-Warden (he), Wolfkin Bear-Shaman (he). Then: won; standout moment: Tefin struck a foe down with one perfect blow.
+End: the quest was done; brought home part of the purse.
+Home talk, m1: what they want back at the fort.
+--- OUT
+intro: m1: Hold these houses till dawn, lads. Easy gold.
+n1 before: actor: A song for the candle keeper. Hopefully.
+n1 after: m1: Curse that singing. My gold!
+n2 before: m1: Two big ones ahead. Stay close, lads.
+n2 after: m1: Oi! One blow, and down he goes!
+reward: m1: Half a purse. Keep my room warm.
+===== run:q4 + runAfter:q4
+Quest: Split Tusk Tribesmen. Tribesmen and war hounds hold the split tusk run; clear them out!
+Place: the split tusk run. Weather: snowfall. Foes: Tribesmen (tribal warriors: spears and javelins, shamans, war hounds).
+Mercs:
+m1 Swiftoak Dewblossom, a man: Heartless foodie; Greedy. Swiftoak leads the company; others may call Swiftoak Captain at times. Talks: dry, blunt, tight-fisted. Says things like this at the fort: "You again. Got coin or just questions?" "Stew's thin again. Who cooked it?"
+n1: room "Brush cook bay": Ash-cut pay bowl (needs Negotiation, to haggle with the orc bowl keeper) to win a haul of ore there; a fail loses it. Odds: very likely. Then: Swiftoak tried it and pulled it off: they won a haul of ore.
+n2: room "Flag gnarl": fight with Catkin Hide-Shield Guard (she), Southern Eagle-Caller (she). Then: won.
+End: the quest was done; brought home the full purse and ore.
+Home talk, m1: bringing home the full purse.
+--- OUT
+intro: m1: Snow, spears, hounds. Split Tusk pays well.
+n1 before: actor: Orc at the bowl. Watch me haggle.
+n1 after: m1: Ore's mine. He never saw it coming.
+n2 before: m1: Flag gnarl ahead. Keep your guard up.
+n2 after: m1: Good. Now their gear is ours.
+reward: m1: Full purse and ore. Worth the snow.
+===== run:q10 + runAfter:q10
+Quest: Gargoyles of the Bolt. Stone gargoyles guard the quarried bolt; escort the scribe through alive!
+Place: the quarried bolt. Weather: gloom. Foes: Gargoyles (gargoyles and living statues: stone walls, crushing fists, warding idols).
+Mercs:
+m1 Axyra Bronzeheart, a woman: Pushy manipulator; Cruel, Deceitful. Axyra leads the company; others may call Axyra Captain at times. Talks: rough, sly, mocking. Says things like this at the fort: "Oh, it's you. Don't touch anything." "Somebody left the stew pot dirty again."
+m3 Tumirah Boltron, a woman: Bright sourpuss; Stubborn, Kind. Talks: warm, stubborn, quick. Says things like this at the fort: "Sit, Captain. The tea's still warm." "Rain again. Still, the crops will drink."
+m2 Kella Coldscent, a woman: Freeloading glutton; Greedy, Lazy. Talks: easygoing, sly, hungry. Says things like this at the fort: "Captain, you got any food?" "Dinner's late again. My stomach's complaining."
+n2: room "Yellow layout room": Pinblock hollow flagstaff (needs Roguery, to fish coins from the hollow flagstaff) to win a purse of gold there; a fail loses it. Odds: likely. Then: Tumirah tried it and pulled it off: they won a purse of gold.
+n3: room "Jacked false gate": final fight, with the boss King Varrow (he). Then: won; Axyra went down (injury: twisted ankle); Tumirah landed the killing blow on the boss, King Varrow; Tumirah dealt most of the damage; Tumirah was left badly hurt.
+End: the quest was done; came home hurt: Axyra (injury: twisted ankle); brought home the full purse and an unidentified relic.
+Home talk, m1: what they want back at the fort.
+Home talk, m3: Axyra dealing the most damage.
+Home talk, m2: Axyra's injury (twisted ankle).
+--- OUT
+intro: m1: Gargoyles guard the bolt. Scribe stays alive. / m2: Stone things. Hope someone packed lunch.
+n2 before: actor: Coins inside that flagstaff. I can fish them.
+n2 after: m3: Got the purse. Easy as breakfast. / m2: Told you, Tumirah. Pay me first.
+n3 before: m1: Final gate ahead. The king's in there.
+n3 after: m1: Ow, my ankle. Good hit, Tumirah. / m3: Killing blow's mine. Worth every bruise.
+reward: m1: Take me home. Somebody clean the stew pot. / m3: Axyra, you hit hard early. Impressive, Captain. / m2: Captain, that ankle's costing us dinner.
+===== run:q5 + runAfter:q5
+Quest: Barrow Woods Ghosts. Ghosts haunt the barrow woods; retake the relic stolen from the stone ring!
+Place: the barrow woods. Weather: snowfall. Foes: Ghosts (the restless dead: wraiths, banshees, wailing shades).
+Mercs:
+m1 Vorvexa Cinderhorn, a woman: Manipulative, lusty; Gregarious, Deceitful, Lustful. Vorvexa leads the company; others may call Vorvexa Captain at times. Talks: warm, sly, teasing. Says things like this at the fort: "Well, look who wandered in. Sit, sit." "Somebody's always short on the rations, isn't there?"
+n1: room "Ship mound": Burial boat (needs Lore, to lift the shield by the old rite) to win a loot chest there; a fail loses it. Odds: a long shot. Then: Vorvexa tried it and failed: a loot chest is lost, the quest goes on.
+n2: room "Stone ring": fight with Poltergeist. Then: lost: the whole squad went down; Vorvexa went down (injury: black eye).
+End: the squad was beaten at n2; came home hurt: Vorvexa (injury: black eye); brought home no gold.
+Home talk, m1: Vorvexa's injury (black eye).
+--- OUT
+intro: m1: Snowy barrows, ghosts, and a stolen relic. Lovely, darling.
+n1 before: actor: Old rite on that shield. Long shot, darling.
+n1 after: m1: Chest slid off. Pity, that.
+n2 before: m1: Stone ring ahead. Keep your blades ready.
+n2 after: m1: Ow... my eye. Dreadful, darling.
+reward: m1: Black eye suits me, darling. Ghosts earned it.
+===== run:q9 + runAfter:q9
+Quest: Lantern Orchard Catfolk. Burn the Bazaar nest in the lantern orchard, past quick knives and poisoners!
+Place: the lantern orchard. Weather: smoke. Foes: Catfolk Bazaar (the Bazaar Master's knives: quick blades, poisoners, fences).
+Mercs:
+m1 Gudra Sorrelhowl, a woman: Laid-back miser; Lazy, Greedy, Gregarious. Gudra leads the company; others may call Gudra Captain at times. Talks: slow, chatty, grasping. Says things like this at the fort: "Oh, hey. Anything to sell me?" "Ugh, my shoulders ache. Too much lifting."
+m2 Kolb Coldclaw, a man: Tough zen master; Temperate. Talks: dry, patient, few words. Says things like this at the fort: "Captain. Sit if you like. Mind the rocks." "Rain's coming. Good for the roots."
+m3 Gra Windcoat, a woman: Smooth cynic; Cynical, Lustful. Talks: dry, wary, teasing. Says things like this at the fort: "Captain. Sit, if you want. Nothing's free." "Dropped the ladle again. Don't ask."
+n2: room "Windfall arcade": Brass pear till (needs Negotiation, to haggle with the catfolk till keeper) to win a haul of salt there; a fail loses it. Odds: a long shot. Then: Gudra tried it and failed: a haul of salt is lost, the quest goes on.
+n3: room "Harness dais": Comfrey poultice stand (needs Nature, to steep fresh comfrey for poultices) to rest and heal there; a fail means no rest. Odds: likely. Then: Gra tried it and pulled it off: the squad rested and healed there.
+n4: room "Pear auction ring": final fight, with the boss Baron Velk (he). Then: lost: the whole squad went down; Gudra went down (injury: black eye); Kolb went down (injury: bruised ribs); Gra went down (injury: twisted ankle); Gra dealt the most damage; Kolb took the most hits.
+End: the squad was beaten at n4; came home hurt: Gudra (injury: black eye), Kolb (injury: bruised ribs), Gra (injury: twisted ankle); brought home part of the purse.
+Home talk, m1: Kolb taking the most hits.
+Home talk, m2: Kolb's injury (bruised ribs).
+Home talk, m3: Gudra's injury (black eye).
+--- OUT
+intro: m1: Burn their nest, get paid. Lovely work. / m2: Smoke in the lantern orchard. Stay sharp.
+n2 before: actor: Brass till, sharp keeper. Maybe I can haggle.
+n2 after: m1: Ugh. Lost the salt. Bad haggling. / m3: Told you. Nothing's free, Gudra.
+n3 before: actor: Fresh comfrey here. I can steep it right.
+n3 after: m3: Poultice worked. Everyone's patched up. / m2: Good work, Gra. Rest helps.
+n4 before: m1: Baron Velk, in the ring. Let's end this.
+n4 after: m3: Nearly had him. Ankle gave out. / m2: Gra hit hardest. Velk's still standing.
+reward: m1: Kolb ate every hit. Drinks on me. / m2: Ribs ache. They'll mend in time. / m3: Gudra, that eye suits you.
+===== run:q4 + runAfter:q4
+Quest: Possessed Town Demons. Hammer-swinging demons and succubi haunt the possessed town; find what went missing!
+Place: the possessed town. Weather: rain. Foes: Demons (muscular brutes from below: horned bruisers, hellfire blades).
+Mercs:
+m1 Seongbo Ong, a man: Stoic glutton; Calm, Humble, Lazy. Seongbo leads the company; others may call Seongbo Captain at times. Talks: slow, humble, few words. Says things like this at the fort: "Ah. Sit down, if you like." "My bowstring snapped again. Tiresome."
+n1: room "Well and bucket line": Saved household heap (needs Tailoring, to sort the good linens from the heap) to win a haul of stone there; a fail loses it. Odds: likely. Then: Seongbo tried it and pulled it off: they won a haul of stone.
+n2: room "Burning church": fight with Brute Hammerer (he), Salamander-Keeper Succubus (she). Then: won; standout moment: Seongbo struck a foe down with one perfect blow.
+End: the quest was done; brought home the full purse and stone.
+Home talk, m1: Seongbo winning a haul of stone at the saved household heap.
+--- OUT
+intro: m1: Possessed town. Hammer demons. Good pay.
+n1 before: actor: Linens in a heap. Let me sort them.
+n1 after: m1: Stone, too. Better than linens.
+n2 before: m1: Church is on fire. Demons inside, probably.
+n2 after: m1: Lucky swing. Hammer just found him.
+reward: m1: That linen heap paid off. Good stone, that.
+===== run:q5 + runAfter:q5
+Quest: Briars of the Seed Aqueduct. Briar walls choke the seed aqueduct, so rescue the captive held inside!
+Place: the seed aqueduct. Foes: Plants (walking thorns and carnivorous blooms: vine walls, spore pods).
+Mercs:
+m1 Urg Blackmauler, a man: Penitent team dad; Gregarious, Humble. Urg leads the company; others may call Urg Captain at times. Talks: gruff, warm, fussy. Says things like this at the fort: "Sit down. You look tired." "My knee's been bad all week."
+n1: room "Resin room": Headwater provision hamper (needs Roguery, to pick the hamper's bentwood catch) to win a haul of bandages there; a fail loses it. Odds: very likely. Then: Urg tried it and pulled it off: they won a haul of bandages.
+n2: room "Stone of shoots": fight with Briar Wall. Then: won.
+End: the quest was done; brought home the full purse and bandages.
+Home talk, m1: what they want back at the fort.
+--- OUT
+intro: m1: Briars choke the seed aqueduct. Captive's waiting.
+n1 before: actor: Bentwood catch, nothing to it.
+n1 after: m1: Told you. Bandages for everyone now.
+n2 before: m1: Wall of briars ahead. Stay close.
+n2 after: m1: Wall's down. Anyone bleeding? Sit down.
+reward: m1: Back to the fort. Hot supper, real bed.
+===== run:q4 + runAfter:q4
+Quest: Tidewake Pontoon Escort. Plague-raised zombies clog the tidewake pontoons; escort a traveller through!
+Place: the tidewake pontoons. Foes: Zombies (shambling dead and plague carriers, raised by a corpse-caller).
+Mercs:
+m1 Irfan Tabatabai, a man: Cynical rogue; Cynical, Greedy. Irfan leads the company; others may call Irfan Captain at times. Talks: dry, wary, sharp-eyed. Says things like this at the fort: "Back again? What's the catch this time?" "Roof's patched. Took all morning, honestly."
+n1: room "Drowned-ribbon bay": Tar-hem offering scoops (needs Negotiation, to bargain with the shroud's undead keeper) to win a haul of ore there; a fail loses it. Odds: a long shot. Then: Irfan tried it and failed: a haul of ore is lost, the quest goes on.
+n2: room "Rust bell aisle": fight with Coffin-Lid Shambler. Then: won.
+End: the quest was done; brought home the full purse.
+Home talk, m1: Irfan losing a haul of ore at the tar-hem offering scoops.
+--- OUT
+intro: m1: Dead things on the pontoons. Pay's decent.
+n1 before: actor: Long shot, but the keeper might listen.
+n1 after: m1: Didn't go my way. Ore's gone.
+n2 before: m1: Something's moving up ahead. Big one.
+n2 after: m1: Down it went. Good riddance.
+reward: m1: Tar-hem's scoops cost me a whole haul.
+===== run:q9 + runAfter:q9
+Quest: Constructs of the Underhall. Scare off the constructs guarding the carved underhall for good!
+Place: the carved underhall. Weather: rain. Foes: Constructs (clockwork machines: plated walls, turrets, flamers).
+Mercs:
+m1 Caelin Swanglow, a woman: Penny-pinching know-it-all; Stubborn. Caelin leads the company; others may call Caelin Captain at times. Talks: sharp, stubborn, lecturing. Habit, used in just one of their lines: often ends a line with ", friend". Says things like this at the fort: "Back already? Sit down, friend." "Actually, that hem was crooked before."
+m3 Dazin Sago, a man: Blunt nice guy; Honest, Diligent. Talks: blunt, earnest, few words. Says things like this at the fort: "Captain. Good timing, I need a hand." "Rain's coming. Your boots are soaked."
+m2 Aelin Hazeldew, a woman: Nervous hero worshipper; Craven, Gregarious. Talks: jittery, warm, rushed. Says things like this at the fort: "Captain! Hi. I didn't hear you come in." "Oh no, my hem came loose again."
+n2: room "Fountain court": Monk statue with a hollow belly (needs Mining, to chisel the monk's cracked belly wider) to win a purse of gold there; a fail loses it. Odds: likely. Then: Aelin tried it and pulled it off: they won a purse of gold.
+n3: room "Throne of the guardians": final fight, with the boss Iron Brute. Then: lost: the whole squad went down; Caelin went down (injury: black eye); Dazin went down (injury: ringing ears); Aelin went down (injury: black eye); Aelin dealt the most damage; a long, slow fight.
+End: the squad was beaten at n3; came home hurt: Caelin (injury: black eye), Dazin (injury: ringing ears), Aelin (injury: black eye); brought home part of the purse.
+Home talk, m1: what they want back at the fort.
+Home talk, m3: how Caelin struck a foe down with one perfect blow.
+Home talk, m2: losing to the boss, Iron Brute.
+--- OUT
+intro: m1: Clockwork guards in the rain, friend. Let's go. / m3: Plated walls, turrets, flamers. Stay sharp.
+n2 before: actor: The monk's belly's cracked. I can open it.
+n2 after: m2: Got it! Gold, look at that! / m1: Good hands, Aelin. Now count the coins.
+n3 before: m3: The throne room. Something big waits inside.
+n3 after: m2: Got in so many hits. Still lost. / m1: Every one of us down. Brute still standing.
+reward: m1: Back at the fort, I want my bed. / m3: Captain, that one blow was perfect. / m2: Iron Brute beat us. Next time, we win.
+===== run:q5 + runAfter:q5
+Quest: Chalk Mold Terraces. Escort your charge across the chalk mold terraces past roaming flesh hulks!
+Place: the chalk mold terraces. Weather: sandstorm. Foes: Golems (clay, flesh and iron golems and the rune-binder who drives them).
+Mercs:
+m1 Firri Talc, a woman: Dandere superstitious; Craven. Firri leads the company; others may call Firri Captain at times. Talks: soft, jumpy, few words. Says things like this at the fort: "...Oh. You're here. Hello." "Rain's coming. Don't whistle indoors."
+n1: room "Brick skin shop": Clay nose block sleeve (needs Mining, to split the chalk block with a pick) to win a loot chest there; a fail loses it. Odds: a long shot. Then: Firri tried it and failed: a loot chest is lost, the quest goes on.
+n2: room "Clay navel undercroft": fight with Flesh Hulk. Then: won; nobody got badly hurt.
+End: the quest was done; brought home the full purse.
+Home talk, m1: Firri losing a loot chest at the clay nose block sleeve.
+--- OUT
+intro: m1: Sandstorm up. Stay close, golems are out there.
+n1 before: actor: Chalk's thick. Pick ready. Here goes.
+n1 after: m1: The chest. It's gone. Sorry.
+n2 before: m1: Something's moving in the undercroft. Stay together.
+n2 after: m1: Still standing. Nobody's bleeding much, right?
+reward: m1: Full purse, at least. Sorry about the chest.

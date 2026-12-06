@@ -18,6 +18,7 @@ import { runAfterRequest, runRequest } from '../text';
 import { ensureDialogue, speakAfter, speakIntro, speakNode } from './dialogue';
 import { payFavour } from '../factions';
 import { foreseeCopy } from './foresee';
+import { dealMoment, moments } from './moments';
 
 /** The squad's mercs still on the roster, in order. */
 export const living = (s: GameState, run: Run): Merc[] => run.squad.map(id => findUnit(s, id)).filter((m): m is Merc => !!m);
@@ -112,6 +113,8 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   const res = runFight(fightInput(q, mercs, foes, run.items, !!run.soft), s.rng);
   ev.push(...res.events);
   const facts = fightFacts(idx, res, Object.fromEntries(mercs.map(m => [m.id, m.maxHp])), foes.find(f => f.boss)?.id);
+  const moment = dealMoment(moments(res, foes.find(f => f.boss)?.id), `${s.seed}:${q.id}:${idx}:moment`); // D-1103 point 1155
+  if (moment) facts.moment = moment;
   for (const m of res.mercs) {
     run.hp[m.id] = m.downed ? 1 : m.hp; // D-0305: back at 1 HP in the next fight
     if (m.spent) (run.spent ??= {})[m.id] = true; // a once-a-quest item used up

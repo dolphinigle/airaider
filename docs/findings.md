@@ -228,6 +228,7 @@ Rules:
 - **Check a quest cue's opening separately from its full-track loudness.** A mastered cave theme still opened at −61 LUFS for three seconds. Hymn Mysterious Caves starts at −18.4 LUFS at the same game volume. (E-0464)
 - **A thrall's disposition in the speaker's tone brackets steers a cheap model's line with no new prompt line.** 'Name, a thrall (defiant)' read clean cold; a separate 'a defiant thrall (plain)' made the reader guess which wins. Haiku's lines changed with the disposition (defiant, docile, cheerful survivor, captured noble). (E-0465)
 - **A coverage sweep must read the wiki's categories through its API, not by browsing.** E-0215 read about 15 trope categories and missed the blind loyalist, born leader and rival. Reading 117 categories (6,300 titles) and mapping ten games' casts found 13 gaps; the 52 characters that fit no archetype all point at those same 13 (E-0467)
+- **Quest-text nonsense is fixed at what is dealt, not in the prompt's rules.** Nine of eleven classes in 250 live runs came from the dealt data (a skill with no action, a foe with no look, stats as facts, scenery from a global pool); dealing a curio's action, the foe's art and one battle moment took the check nonsense from 6 to 0 in a blind 18-run set and the moments were remarked 23 of 25 times (E-0468)
 
 ## Doesn't work
 

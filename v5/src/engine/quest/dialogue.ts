@@ -5,7 +5,8 @@ import { findUnit, hash, hashPick, voiceExamples } from '../util';
 import { BATTLE_ITEM, type SkillName } from '../data';
 import { answers } from './items';
 import { attackSkill, avatarTitle, isAvatar } from '../roster';
-import { injuryWords } from './foresee';
+import { injuryWords, prizeWords } from './foresee';
+import { momentWords } from './moments';
 import { checkChance, checkItem, checker } from './run';
 
 /** The nodes that may speak: the line before its treasure node (D-1103 point 153: the treasure has no roll and no bubble). */
@@ -80,7 +81,8 @@ const same = (a: NodeFacts | undefined, b: NodeFacts | undefined): boolean => !!
 export const AFTER: Record<string, { by: 'self' | 'mate' | 'any'; lines: readonly string[] }> = {
   down: { by: 'mate', lines: ['{n}! Stay with me!', 'Get up, {n}!', "Easy, {n}. I've got you.", "{n}'s down! Cover them!", 'Breathe, {n}. Just breathe.'] },
   hurt: { by: 'self', lines: ['That one went deep.', "Ow. That'll scar.", "I'm hurt. I can still walk.", 'That really hurts.', 'Somebody hold this shut.'] },
-  killer: { by: 'self', lines: ["Got it! It's over.", "That's the one we came for.", 'Down it goes.', "Done. It's dead.", 'Is it dead? Good.'] },
+  // FT-074: no pronoun for a foe (the boss may be a man, a woman or a beast; foeLook)
+  killer: { by: 'self', lines: ["Got the big one! It's over.", "That's the one we came for.", 'Their leader is down.', 'Done. That was the last of them.', 'Is that one finished? Good.'] },
   close: { by: 'self', lines: ['That was too close.', 'I nearly died there.', 'That nearly had me.', 'I need a minute.', 'My hands are shaking.'] },
   top: { by: 'mate', lines: ['{n}, save some for us!', '{n}, you took most of them!', '{n} did half the work there.', 'Nice work, {n}.', 'Where did you learn that, {n}?'] },
   flawless: { by: 'any', lines: ['Not a scratch on us.', 'Nobody hurt? Good.', 'That was easy.', 'Was that all of them?', 'Barely broke a sweat.'] },
@@ -94,6 +96,16 @@ export const AFTER: Record<string, { by: 'self' | 'mate' | 'any'; lines: readonl
   fail: { by: 'self', lines: ["That didn't work.", 'Well, that went badly.', 'Sorry. I messed that up.', "Don't look at me like that.", 'Blast it all.', 'I knew it. Too hard.', 'Worth a try, I guess.', 'Not my kind of work.'] },
   failShock: { by: 'self', lines: ['How did I miss that?', 'That should have worked.', "I don't get it. That was easy.", 'Ugh. Stupid mistake.', 'Nobody saw that, right?', 'My hands slipped. Sorry.', 'I had it. I really did.', 'Not like me at all.'] },
   ends: { by: 'self', lines: ["That's as far as we go.", 'No way through. We turn back.', "I'm sorry. That's the end of it.", "It's no use. We're done.", 'That ends it, then.', "We can't get past. Turn around.", 'Back the way we came, then.', "That's it. We go home."] },
+  // D-1103 point 1155: the fight's moment (quest/moments.ts); a ward or a save is answered by the merc it saved, to its giver ({n})
+  felled: { by: 'self', lines: ['All at once! Did you see that?', 'One swing, and down they went.', 'That worked better than I hoped.', 'Who wants to be next?', 'Ha! Down together.'] },
+  sweep: { by: 'self', lines: ['Caught a few of them at once.', 'Nice of them to bunch up.', 'That one hit them all.', 'Keep them close together for me.', 'One swing, plenty of bruises.'] },
+  ward: { by: 'mate', lines: ['Thanks for the cover, {n}.', '{n}, that blow was meant for me. Thanks.', 'I owe you one, {n}.', 'Good timing, {n}.', 'I felt that ward, {n}. Thank you.'] },
+  save: { by: 'mate', lines: ['{n}, you pulled me back.', 'Thanks, {n}. I was nearly gone.', "I'd be dead without you, {n}.", 'Good hands, {n}. Thank you.', 'That came just in time, {n}.'] },
+  crit: { by: 'self', lines: ['Right where it hurts.', 'One clean hit. Done.', 'One blow. That was all it took.', 'Did you see that hit?', 'Perfect. Just perfect.'] },
+  streak: { by: 'mate', lines: ['{n}, leave some for us!', '{n} took down half of them.', 'How many was that, {n}?', 'Remind me never to cross you, {n}.', '{n} was everywhere.'] },
+  dot: { by: 'self', lines: ['Finally. That one gave up.', 'That one took a while to drop.', 'Knew that would work in the end.', 'Slow, but it worked.', 'Down at last.'] },
+  last: { by: 'self', lines: ['Last one. I can rest now.', 'Got the last of them. Barely.', 'That was the last one, right?', "I'm done. So are they.", 'Finished it. Help me up.'] },
+  blow: { by: 'self', lines: ['That hit nearly put me down.', 'I felt that one in my teeth.', 'What a hit. Still standing.', "I'm fine. Mostly.", 'That one rattled me.'] },
   // designer 2026-11-20: a packed battle item took effect, said by its carrier
   item: { by: 'self', lines: ['Good thing I packed this.', 'Knew that would come in handy.', 'Glad I brought that along.', 'That kit paid for itself.', 'Told you it was worth packing.'] },
 };
@@ -108,22 +120,25 @@ export function checkLine(s: GameState, run: Pick<Run, 'squad' | 'quest' | 'item
 export function stockAfter(s: GameState, run: Run, f: NodeFacts): SpeechLine[] {
   const alive = run.squad.filter(id => findUnit(s, id)), key = `${s.seed}:${run.quest.id}:${f.index}`;
   const name = (id: string): string => callName(s, run.squad, id);
-  const facts: [string, string][] = f.kind === 'check' ? [[checkLine(s, run, f), f.actor ?? '']]
+  // [the fact's table, the merc it is about, who must say it (a ward's or a save's: the merc it saved)]
+  const mo = f.moment, moment: [string, string, string?][] = mo ? [mo.to ? [mo.kind, mo.unit, mo.to] : [mo.kind, mo.unit]] : [];
+  const facts: [string, string, string?][] = f.kind === 'check' ? [[checkLine(s, run, f), f.actor ?? '']]
     : f.outcome === 'wipe' || f.outcome === 'stall' ? (f.down ?? []).map(d => ['hurt', d.unit] as [string, string]).concat([['cut', '']])
     : [
       ...(f.down ?? []).flatMap((d): [string, string][] => [['down', d.unit], ['hurt', d.unit]]),
-      ...(f.killer ? [['killer', f.killer] as [string, string]] : []), ...usedUp(f).map(x => ['item', x.unit] as [string, string]),
+      ...(f.killer ? [['killer', f.killer] as [string, string]] : []), ...moment, ...usedUp(f).map(x => ['item', x.unit] as [string, string]),
       ...(f.close ? [['close', f.close.unit] as [string, string]] : []),
       ...(f.top && (f.top.share >= 0.5 || !f.down?.length) ? [['top', f.top.unit] as [string, string]] : []),
       ...(f.items ?? []).filter(x => !usedUp(f).includes(x)).map(x => ['item', x.unit] as [string, string]),
       ...(f.flawless ? [['flawless', ''] as [string, string]] : []), ...(f.slow ? [['slow', ''] as [string, string]] : []), ['win', ''],
     ];
   const out: SpeechLine[] = [], max = alive.length === 1 ? 1 : P.ai.dialogueReplies, said = new Set<string>();
-  for (const [kind, about] of facts) {
+  for (const [kind, about, must] of facts) {
     if (out.length >= max) break;
     const t = AFTER[kind]!, k = `${key}:${kind}:${about}`;
     const mates = alive.filter(id => id !== about && !out.some(o => o.speaker === id));
-    const speaker = t.by === 'self' ? (alive.includes(about) && !out.some(o => o.speaker === about) ? about : '')
+    const speaker = must ? (alive.includes(must) && alive.includes(about) && !out.some(o => o.speaker === must) ? must : '')
+      : t.by === 'self' ? (alive.includes(about) && !out.some(o => o.speaker === about) ? about : '')
       : t.by === 'mate' ? (alive.includes(about) ? mates[hash(k) % Math.max(1, mates.length)] ?? '' : '')
       : alive.filter(id => !out.some(o => o.speaker === id))[hash(k) % Math.max(1, alive.length - out.length)] ?? '';
     if (!speaker || said.has(kind) || (kind === 'win' && out.length)) continue; // the plain win only when nothing else was said
@@ -142,7 +157,7 @@ export function stockAfter(s: GameState, run: Run, f: NodeFacts): SpeechLine[] {
  * writes the line to that topic; the stock line is the topic's. Flavor only (D-0467).
  */
 export type EndTopic = 'bossEasy' | 'bossHard' | 'bossLost' | 'top' | 'tank' | 'hurt' | 'close' | 'full' | 'part' | 'none' | 'find' | 'itemGood' | 'itemIdle'
-  | 'checkPass' | 'checkFail' | 'win' | 'costly' | 'fail' | 'retreat' | 'home';
+  | 'checkPass' | 'checkFail' | 'win' | 'costly' | 'fail' | 'retreat' | 'home' | 'moment';
 export interface EndTalk { topic: EndTopic; about: string; words: string } // about: the merc the fact is about ('' none); words: the topic for the AI
 /** a topic's stock lines: `self` said by the merc it is about, `mate` by another ({n} their first name) */
 const END_LINES: Record<EndTopic, { self?: readonly string[]; mate?: readonly string[] }> = {
@@ -174,6 +189,9 @@ const END_LINES: Record<EndTopic, { self?: readonly string[]; mate?: readonly st
   costly: { self: ['We won. It cost us.', 'That cost us too much.', 'We won, but it hurt.', 'I just want to go home.', 'Not the clean win I wanted.'] },
   fail: { self: ["We weren't ready.", 'That could have gone better.', 'Next time.', 'We messed that one up.', 'Back to training, then.'] },
   retreat: { self: ['At least we got out.', 'That was the right call.', 'We had to get out of there.', 'Not today, then.', "I'm just glad we're alive."] },
+  // D-1103 point 1155: a fight's moment, by the merc who did it or to them
+  moment: { self: ['Did you see that back there?', "I'll be telling that one for weeks.", 'Not bad, if I say so.', 'That one felt good.', 'Still shaking from that fight.'],
+    mate: ['{n} was something else out there.', 'Did you all see {n} back there?', "I won't forget what {n} did.", 'Tell the others about {n}.', '{n} turned that fight.'] },
   home: { self: ['I could use a drink.', 'A hot meal, then bed.', 'I want a bath.', 'Wake me next week.', 'I miss my own bunk.'] },
 };
 const PURSE = new Set<EndTopic>(['full', 'part', 'none']);
@@ -187,7 +205,10 @@ export function endTalk(s: GameState, run: Run): Record<string, EndTalk> {
   const most = (xs: string[]): string => { const c: Record<string, number> = {}; for (const x of xs) c[x] = (c[x] ?? 0) + 1; return Object.entries(c).sort((a, b) => b[1] - a[1])[0]?.[0] ?? ''; };
   const fights = nodes.filter(n => n.kind === 'fight'), bossFight = fights.find(n => { const q = run.quest.nodes[n.index]; return q?.kind === 'fight' && q.boss; });
   const killer = bossFight?.killer ?? '', bossHard = !!bossFight && (!!bossFight.down?.length || !!bossFight.close || !!bossFight.slow);
-  const top = most(fights.flatMap(n => (n.top ? [n.top.unit] : []))), tank = most(fights.flatMap(n => (n.tank ? [n.tank] : [])));
+  // E-0468's blind judge: a topic from a fight the call never shows credited the wrong merc ("you hit hard early") or a blow nobody saw;
+  // the most fighting, the blows and the moments are the shown fights' (those that speak after)
+  const shown = fights.filter(n => speaksAfter(s, run, n));
+  const top = most(shown.flatMap(n => (n.top ? [n.top.unit] : []))), tank = most(shown.flatMap(n => (n.tank ? [n.tank] : [])));
   const close = fights.flatMap(n => (n.close ? [n.close.unit] : []))[0] ?? '';
   const hurt = [...new Set(downs.map(d => d.unit))];
   const injury = (u: string): string => downs.filter(d => d.unit === u).map(d => injuryWords(d.injury)).find(Boolean) ?? 'a wound'; // no star: the model never sees a number
@@ -208,20 +229,25 @@ export function endTalk(s: GameState, run: Run): Record<string, EndTalk> {
   const all: [EndTopic, string, string][] = [
     ...(killer ? [[bossHard ? 'bossHard' : 'bossEasy', killer, `${name(killer)} felling the boss, ${run.quest.bossName}, ${bossHard ? 'after a hard fight' : 'easily'}`] as [EndTopic, string, string]] : []),
     ...(bossFight && bossFight.outcome !== 'win' ? [['bossLost', '', `losing to the boss, ${run.quest.bossName}`] as [EndTopic, string, string]] : []),
-    ...(top ? [['top', top, `${name(top)} dealing the most damage`] as [EndTopic, string, string]] : []),
-    ...(tank && tank !== top ? [['tank', tank, `${name(tank)} taking the most hits`] as [EndTopic, string, string]] : []),
+    ...(top ? [['top', top, `${name(top)} doing most of the fighting`] as [EndTopic, string, string]] : []),
+    ...(tank && tank !== top ? [['tank', tank, `${name(tank)} standing in front, taking the blows`] as [EndTopic, string, string]] : []),
     ...hurt.map((u): [EndTopic, string, string] => ['hurt', u, `${name(u)}'s injury (${injury(u)})`]),
     ...(close && !hurt.includes(close) ? [['close', close, `${name(close)} nearly dying`] as [EndTopic, string, string]] : []),
     [gold, '', gold === 'full' ? 'bringing home the full purse' : gold === 'part' ? 'bringing home only part of the purse' : 'coming home with no gold'],
     ...(finds.length ? [['find', '', `what they found: ${finds.join(', ')}`] as [EndTopic, string, string]] : []),
-    ...checks.map((n): [EndTopic, string, string] => [n.passed ? 'checkPass' : 'checkFail', n.actor!, `${name(n.actor!)} ${n.passed ? 'getting past' : 'failing at'} the ${placeOf(n)} on the way`]),
+    // E-0468 audit class 9: the verb follows what rode on it (a prize won or lost there; a hazard got past or not)
+    ...checks.map((n): [EndTopic, string, string] => { const q = run.quest.nodes[n.index], prize = q?.kind === 'check' && q.prize ? prizeWords(q.prize) : '';
+      return [n.passed ? 'checkPass' : 'checkFail', n.actor!, prize ? `${name(n.actor!)} ${n.passed ? 'winning' : 'losing'} ${prize} at the ${placeOf(n)}` : `${name(n.actor!)} ${n.passed ? 'getting past' : 'failing at'} the ${placeOf(n)} on the way`]; }),
+    // D-1103 point 1155: each fight's moment, but a huge blow taken (that one is the hurt merc's own, as close and hurt are)
+    ...shown.flatMap((n): [EndTopic, string, string][] => (n.moment && n.moment.kind !== 'blow' ? [['moment', n.moment.unit, `how ${momentWords(n.moment, name, run.quest.bossName)}`]] : [])),
     [end, '', how[end]!], ['home', '', 'what they want back at the fort'],
   ];
   const out: Record<string, EndTalk> = {}, taken = new Set<string>();
   for (const id of alive) {
     const mine = item(id);
     const opts = [...all, ...(mine ? [[mine.good ? 'itemGood' : 'itemIdle', id, `the ${mine.name} they packed ${mine.good ? 'paying off' : 'not being needed'}`] as [EndTopic, string, string]] : [])]
-      .filter(([t, about]) => !taken.has(`${t}:${about}`) && !(PURSE.has(t) && [...taken].some(k => PURSE.has(k.split(':')[0] as EndTopic)))
+      // E-0468 audit class 4: a stat topic (the most damage, the most hits) or a fight's moment is a squadmate's to say, never its merc's own (14 of 17 went wrong)
+      .filter(([t, about]) => !taken.has(`${t}:${about}`) && !(PURSE.has(t) && [...taken].some(k => PURSE.has(k.split(':')[0] as EndTopic))) && !((t === 'top' || t === 'tank' || t === 'moment') && about === id)
         && (about === id ? !!END_LINES[t].self : about ? !!END_LINES[t].mate : true));
     const [topic, about, words] = opts[hash(`${s.seed}:${run.quest.id}:${id}:endtopic`) % opts.length] ?? ['home', '', 'what they want back at the fort'];
     taken.add(`${topic}:${about}`);

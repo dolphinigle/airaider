@@ -16,10 +16,15 @@ export const GOALS = [
   'burn their nest', 'escort someone through', 'avenge someone', 'scare them off for good', 'find what went missing',
 ];
 /** E-0040: a word the boss's name builds on (left free, Haiku named eight of twenty-one bosses "Mother"). */
-export const BOSS_WORDS = [
-  'Captain', 'Warden', 'Butcher', 'King', 'Widow', 'Hermit', 'Brute', 'Prophet', 'Jailer', 'Twins', 'Glutton', 'Saint', 'Hunter',
-  'Baron', 'Hag', 'Shepherd', 'Tyrant', 'Smith', 'Matron', 'Fool', 'Bishop', 'Knight', 'Queen', 'Sow',
-];
+/** FT-074 (D-1103 point 1156; E-0468 audit classes 6-7: "Thorn Matron" on a plant, "Silk Knight" on an insect, "Veiled Widow" over a man's
+ *  art): the boss word fits the boss as its art draws it (data/foeLooks): any boss the first list, a person (a man or a woman) the
+ *  second too, then its own gender's; a beast or a thing (no gender) the first alone. */
+export const BOSS_WORDS = {
+  any: ['Warden', 'Butcher', 'Brute', 'Glutton', 'Hunter', 'Tyrant', 'Jailer'],
+  person: ['Captain', 'Hermit', 'Prophet', 'Saint', 'Smith', 'Fool', 'Shepherd'],
+  man: ['King', 'Baron', 'Bishop', 'Knight'],
+  woman: ['Widow', 'Hag', 'Matron', 'Queen'],
+} as const;
 /** D-0548: rare speech quirks the engine deals a recruit (P.ai.quirkChance); each fits the word cap and holds no digit. */
 export const QUIRKS = [
   'often ends a line with ", friend"', 'often ends a line with ", eh?"', 'gives everyone a nickname', 'calls everyone "boss"',

@@ -1,0 +1,69 @@
+// E-0468 (D-1103 points 1156-1158): what the quest's AI calls are handed, so the lines make literal sense: foes and bosses as their art
+// draws them (FT-074), the stakes and finds in plain words, no stat topic on its own merc, a raid at the fort, a check's curio action.
+import { describe, expect, it } from 'vitest';
+import { aiRequests, newGame, step, type GameState, type QuestReq, type RunReq } from '../src/engine';
+import { BOSS_WORDS } from '../src/engine/text/atoms';
+import { bossGender } from '../src/engine/text';
+import { endTalk } from '../src/engine/quest/dialogue';
+import { endWords, prizeWords } from '../src/engine/quest/foresee';
+import { favourKey } from '../src/engine/factions/keys';
+import { FACTIONS } from '../src/engine/data/factions';
+import { callGroups, promptFor } from '../src/ai';
+import { forCmd } from './board';
+import { hardGame } from './unlock-helpers';
+
+function depart(seed: number, qi: number): GameState {
+  let s = qi >= 2 ? hardGame(seed) : newGame({ seed });
+  const q = s.quest.board[qi]!;
+  for (const cmd of [{ t: 'selectQuest', quest: q.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }] as const) s = step(forCmd(s, cmd), cmd).state;
+  return s;
+}
+
+describe('FT-074 (point 1156): foes and bosses as their art draws them', () => {
+  it("a card's boss word fits its boss's gender (a beast or a thing the plain words only); each named foe's look goes on the card", () => {
+    let looked = 0;
+    for (let seed = 1; seed <= 12; seed++) {
+      const s = hardGame(seed);
+      for (const q of s.quest.board) {
+        const r = aiRequests(s).find(x => x.id === `quest:${q.id}`) as QuestReq | undefined;
+        if (!r || r.boss === false) continue;
+        const g = bossGender(q), ok: readonly string[] = g ? [...BOSS_WORDS.any, ...BOSS_WORDS.person, ...BOSS_WORDS[g]] : BOSS_WORDS.any;
+        expect(ok).toContain(r.bossWord);
+        expect(r.bossIs ?? '').toBe(g);
+        if (r.foeLooks) { looked++; expect(r.foeLooks).toHaveLength(r.foes); expect(r.foeLooks.join(' ')).not.toMatch(/ of [A-Z]/); }
+      }
+    }
+    expect(looked).toBeGreaterThan(10);
+  });
+
+  it('the run call: no "Elite" in a foe name, a gendered foe says so, each merc its gender', () => {
+    let gendered = 0;
+    for (let seed = 1; seed <= 6; seed++) for (const qi of [0, 2]) {
+      const s = depart(seed, qi), g = callGroups(aiRequests(s)).find(x => x[0]!.kind === 'run');
+      if (!g) continue;
+      const p = promptFor(g), r = g[0] as RunReq;
+      expect(p.user).not.toMatch(/\bElite\b/);
+      for (const m of r.party) expect(p.user).toContain(`${m.name}, a ${m.gender}`);
+      gendered += (p.user.match(/\((he|she)\)/g) ?? []).length;
+    }
+    expect(gendered).toBeGreaterThan(0);
+  });
+});
+
+describe('E-0468 audit classes 4, 8, 9: plain stakes, no stat on its own merc', () => {
+  it('a favour prize is the favour of its faction; a find twice is counted', () => {
+    const f = FACTIONS[0]!;
+    expect(prizeWords({ kind: 'drop', drop: { kind: 'goods', good: favourKey(f), qty: 3, value: 15, tier: 1 } } as never)).toBe(`the favour of ${f.name}`);
+    const s = depart(3, 1), run = s.quest.run!;
+    run.foreseen = { ...run.foreseen!, finds: ['a recruit', 'a recruit', 'Timber'] };
+    expect(endWords(s, run)).toContain('two recruits, Timber');
+  });
+
+  it("the way home never gives a merc the most damage or the most hits as its own topic (a squadmate's to say)", () => {
+    for (let seed = 1; seed <= 10; seed++) for (const qi of [0, 1, 2]) {
+      const s = depart(seed, qi);
+      if (!s.quest.run?.foreseen) continue;
+      for (const [id, t] of Object.entries(endTalk(s, s.quest.run))) if (t.topic === 'top' || t.topic === 'tank') expect(t.about).not.toBe(id);
+    }
+  });
+});
