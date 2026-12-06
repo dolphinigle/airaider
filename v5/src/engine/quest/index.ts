@@ -9,7 +9,7 @@
 
 import { P } from '../params';
 import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
-import { err, findMerc, idNum, tally } from '../util';
+import { allUnits, err, findUnit, idNum, tally } from '../util';
 import { power, restOfRun } from '../fight';
 import { dealtStar, downText, captiveMarketTicket, lookFor, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, prepareUnit, sellables, sellThing } from '../roster';
 import { CAPTIVE_MARKET, awayCost, buildingOutput, buyGoods, buyWhy, resting, stallCost, stallGoods, stallUnit, workBlock, workFits } from '../base';
@@ -31,7 +31,7 @@ export { answers, arsenalE, arsenalOpen, canCarry, canPack, carryClass, packText
 /** `level` is the goer's skill with its attribute counted ("1 (1.1 with INT 11)", D-0324, D-0325): the line both UIs show by the odds. */
 /** D-1103 points 153-154: `place` the node's name, `stake` what rides on it in words (the prize, or the hazard's fail), `prize` the reward check. */
 export function checkPreview(s: GameState, quest: Quest, squad: string[], items = packOf(s, quest)): { skill: string; unit: string | null; name: string; level: string; chance: number; failsQuest: boolean; place: string; stake: string; prize: boolean }[] {
-  const ms = squad.map(id => findMerc(s, id)!).filter(Boolean);
+  const ms = squad.map(id => findUnit(s, id)!).filter(Boolean);
   return quest.nodes.flatMap(n => {
     if (n.kind !== 'check') return [];
     const m = checker(ms, n.skill);
@@ -79,9 +79,10 @@ export function newQuestState(): QuestState {
   return { board: [], plan: { quest: null, squad: [] }, run: null, target: { kinds: [] }, completed: 0 };
 }
 
-const mercNo = (s: GameState, id: string): number => s.roster.mercs.findIndex(m => m.id === id) + 1;
-/** Mercs free to go (D-0299: thralls never quest; D-0308: a merc with no battle skill may go, for checks). */
-const goers = (s: GameState) => s.roster.mercs.filter(m => !isLoaned(s, m.id)); // a merc on a Merc loan (D-0405) is away already
+/** A squad unit's number in choice ids: a merc's place in the roster; a thrall's 't' and its place among the thralls (D-1103 point 1124). */
+const mercNo = (s: GameState, id: string): string => { const i = s.roster.mercs.findIndex(m => m.id === id); return i >= 0 ? String(i + 1) : `t${s.roster.thralls.findIndex(m => m.id === id) + 1}`; };
+/** Units free to go (D-1103 point 1124: thralls too, at the thrall penalty; was D-0299's thralls never quest; D-0308: one with no battle skill may go, for checks). */
+const goers = (s: GameState) => allUnits(s).filter(m => !isLoaned(s, m.id)); // a merc on a Merc loan (D-0405) is away already
 /** Auto-pick's order (fillSquad, shownSquad): Patients last (playtest round 6: Fill sent a hurt merc off its Infirmary bed), then the strongest by Power, then the fewest injuries. */
 const autoOrder = (s: GameState, ms: GameState['roster']['mercs']) => {
   const rest = (id: string): number => (resting(s, id) ? 1 : 0);
@@ -95,7 +96,7 @@ export function questChoices(s: GameState): Choice[] {
   if (s.phase === 'plan' && sc === 'board') {
     const plan = q.plan, sel = q.board.find(x => x.id === plan.quest);
     if (sel && plan.squad.length === sel.size) {
-      const mult = goldMult(plan.squad.map(id => findMerc(s, id)!).filter(Boolean));
+      const mult = goldMult(plan.squad.map(id => findUnit(s, id)!).filter(Boolean));
       // E-0043 r8b: and what the squad leaves unserved at home (their slots idle, D-0320), so Morale and Prestige move in steps
       // the player chose (E-0042: fighters holding need Jobs swung Morale 4–9 points a week)
       const away = awayCost(s, plan.squad);
@@ -103,7 +104,7 @@ export function questChoices(s: GameState): Choice[] {
         ...away.needs.map(n => n.text),
         ...(away.prestige ? [`Prestige held −${away.prestige} next week`] : []),
       ];
-      out.push({ id: 'ok', label: `Send ${plan.squad.map(id => findMerc(s, id)?.name).join(', ')} on ${sel.title}, then go to the base${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'confirmPlan' }, preview: { goldMult: mult, gold: Math.round(questGold(sel) * mult), away } });
+      out.push({ id: 'ok', label: `Send ${plan.squad.map(id => findUnit(s, id)?.name).join(', ')} on ${sel.title}, then go to the base${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'confirmPlan' }, preview: { goldMult: mult, gold: Math.round(questGold(sel) * mult), away } });
     }
     if (sel && plan.squad.length < sel.size && goers(s).length >= sel.size) out.push({ id: 'fill', label: 'Fill the squad', group: 'squad', cmd: { t: 'fillSquad' } });
     q.board.forEach((x, i) => {
@@ -169,7 +170,7 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
     }
     case 'squad': {
       const at = plan.squad.indexOf(cmd.unit);
-      if (cmd.op === 'add' && at < 0) { const m = findMerc(s, cmd.unit); if (m && !workFits(s, m)) return err(ev, workBlock(s, m)); plan.squad.push(cmd.unit); bark(s, m, 'quest', ev); } // point 1031 // D-0625; its item slot starts empty (the designer 2026-11-20)
+      if (cmd.op === 'add' && at < 0) { const m = findUnit(s, cmd.unit); if (m && !workFits(s, m)) return err(ev, workBlock(s, m)); plan.squad.push(cmd.unit); bark(s, m, 'quest', ev); } // point 1031 // D-0625; its item slot starts empty (the designer 2026-11-20)
       if (cmd.op === 'remove' && at >= 0) { plan.squad.splice(at, 1); trimPack(s); }
       if (cmd.op === 'up' && at > 0) [plan.squad[at - 1], plan.squad[at]] = [plan.squad[at]!, plan.squad[at - 1]!];
       return;
@@ -184,7 +185,7 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
     case 'confirmPlan': { // D-1117: the send-off (point 182): the front merc's shout and SENT, in words for the text UI
       s.screen = { name: 'base' };
       const sel = q.board.find(x => x.id === plan.quest), sh = sel ? sendOffLine(s, sel.id, plan.squad) : null;
-      if (sel && sh) ev.push({ t: 'sendOff', quest: sel.id, unit: sh.unit, line: sh.line, text: `SENT: ${sel.title}. ${findMerc(s, sh.unit)!.name}: “${sh.line}” The squad gives its battle cry and marches out (it departs at End week).` });
+      if (sel && sh) ev.push({ t: 'sendOff', quest: sel.id, unit: sh.unit, line: sh.line, text: `SENT: ${sel.title}. ${findUnit(s, sh.unit)!.name}: “${sh.line}” The squad gives its battle cry and marches out (it departs at End week).` });
       return;
     }
     case 'skipQuest': q.plan = { quest: null, squad: [] }; s.screen = { name: 'base' }; return; // D-0305: nobody away (no pack)

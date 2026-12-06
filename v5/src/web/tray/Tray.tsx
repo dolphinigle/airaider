@@ -100,7 +100,7 @@ function Card({ s, m, f, q, inSquad, sortKey }: { s: GameState; m: Merc; f: Card
     const ch = matchups(fightMerc(s, m, m.hp), q);
     if (ch.length) fitLine = ch.map(c => `${c.good ? '▲' : '▼'} ${c.trait}`).join(', ');
   }
-  const what = d.mode?.kind === 'squad' ? (m.thrall ? 'Thralls do not go on quests' : inSquad ? 'click: take out of the squad' : 'click: add to the squad') : d.mode ? 'click, then a place; or drag' : 'click: the card';
+  const what = d.mode?.kind === 'squad' ? (inSquad ? 'click: take out of the squad' : m.thrall ? 'click: add to the squad (a thrall deals −25% damage)' : 'click: add to the squad') : d.mode ? 'click, then a place; or drag' : 'click: the card';
   const state = [
     f.leaving ? `WILL LEAVE if ${f.leaving.need} is short this week` : null,
     m.injuries.length ? `🩹 ${m.injuries.map(injuryLabel).join(', ')}` : null,
@@ -171,7 +171,7 @@ export function Tray({ s, cs }: { s: GameState; cs: Choice[] }) {
   const pw = new Map(units.map(m => [m.id, power(s, m)]));
   const list = units.filter(is[active]).sort((a, b) => {
     if (sort === 'place') { const [ra, ba] = place(a), [rb, bb] = place(b); return ra - rb || ba.localeCompare(bb) || a.name.localeCompare(b.name); }
-    if (onBoard && a.thrall !== b.thrall) return a.thrall ? 1 : -1; // no quests for thralls: last on the board
+    if (onBoard && a.thrall !== b.thrall) return a.thrall ? 1 : -1; // thralls quest at −25% damage (D-1103 point 1124): after the mercs on the board
     const ia = facts.rows.get(a.id)?.kind === 'idle', ib = facts.rows.get(b.id)?.kind === 'idle';
     if (ia !== ib) return ia ? -1 : 1; // D-1103 point 1098, the designer: "idle mercs should be at the top" (every sort)
     if (sort === 'level') return b.level - a.level || pw.get(b.id)! - pw.get(a.id)!;

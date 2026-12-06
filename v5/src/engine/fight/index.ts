@@ -6,6 +6,7 @@
 // Files: abilities.ts (the one ability and mod system for foes and mercs, R102), foes.ts (the foe generator), sim.ts (runFight),
 // matchup.ts (the quest trait chips, D-0561 item 9), mods.ts (the counter mods in words), this file (inputs, Power, estimates).
 
+import { findUnit } from '../util';
 import { P, workW } from '../params';
 import { seedRng, type RngState } from '../rng';
 import { ABILITY_WORDS, BATTLE_ITEM, CLASS_RULE, PASSIVE_MODS, isPassive, SKINNED, TOUCHED, typeLabel, type BattleItemDef, type BattleMod, type BattleSkill, type DamageType, type SkillName } from '../data';
@@ -50,7 +51,8 @@ export function fightMerc(_s: GameState, m: Merc, hp: number): FightMerc {
   const skill = improvised ? improvisedSkill(m) : b.skill, // D-1103 point 1019: its main skill's
     level = abilityLevel(m, skill);
   const relic = m.worn?.damage ?? 0; // D-1237: its held relic's Damage mod, if it works today
-  const dps = F.wpDps * workW(level) * (1 + (tall ? T.tallDamage : 0) + (short ? T.shortDamage : 0)) * (1 + relic) * (improvised ? F.improvised : 1);
+  const dps = F.wpDps * workW(level) * (1 + (tall ? T.tallDamage : 0) + (short ? T.shortDamage : 0)) * (1 + relic) * (improvised ? F.improvised : 1)
+    * (m.thrall ? F.thrallDamage : 1); // D-1103 point 1124: a thrall on a quest fights at the thrall penalty
   const cd = abilityCd(b.ability);
   return {
     id: m.id, name: m.name, hp, maxHp: maxHp(m),
@@ -186,7 +188,7 @@ export function targetPower(q: Pick<Quest, 'difficulty' | 'level' | 'size'>): nu
   return Math.round(q.size * (P.fight.nominalPct / 100) * y);
 }
 /** The Power a squad sends: its mercs' Power summed (the briefing's meter). */
-export const squadPower = (s: GameState, ids: readonly string[]): number => ids.reduce((a, id) => { const m = s.roster.mercs.find(x => x.id === id); return a + (m ? power(s, m) : 0); }, 0);
+export const squadPower = (s: GameState, ids: readonly string[]): number => ids.reduce((a, id) => { const m = findUnit(s, id); return a + (m ? power(s, m) : 0); }, 0);
 
 /**
  * The foes of one fight node (E-0387, R100): its line as dealt with the card (fight/foes.ts dealLine, kept on the node), named: each non-boss
@@ -371,7 +373,7 @@ export function startHp(s: GameState, m: Merc, item?: string): number {
  * nothing shows it: the shown odds are estimateQuest's.
  */
 export function quickQuest(s: GameState, q: Quest, squad: string[]): QuestEstimate {
-  const ms = squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m);
+  const ms = squad.map(id => findUnit(s, id)).filter((m): m is Merc => !!m);
   if (!ms.length) return { win: 0, fights: [], downs: 0, hurt: 0, note: 'no squad' };
   const hp: Record<string, number> = Object.fromEntries(ms.map(m => [m.id, startHp(s, m)]));
   const fights: FightEstimate[] = [];
@@ -502,7 +504,7 @@ function playOut(s: GameState, q: Quest, ms: Merc[], hp0: Record<string, number>
  * (playOut from the first node). `runs` defaults to P.fight.oddsRuns.
  */
 export function estimateQuest(s: GameState, q: Quest, squad: string[], runs = P.fight.oddsRuns, items?: Record<string, string>): QuestEstimate {
-  const ms = squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m);
+  const ms = squad.map(id => findUnit(s, id)).filter((m): m is Merc => !!m);
   return playOut(s, q, ms, Object.fromEntries(ms.map(m => [m.id, startHp(s, m, items?.[m.id])])), 0, runs, items);
 }
 
@@ -524,6 +526,6 @@ export function nextFight(s: GameState): { node: number; foes: Foe[]; estimate: 
 export function restOfRun(s: GameState): QuestEstimate | null {
   const run = s.quest.run, q = run?.quest;
   if (!run || !q || run.result || !q.nodes.some((n, i) => i >= run.at && n.kind === 'fight')) return null;
-  const ms = run.squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m);
+  const ms = run.squad.map(id => findUnit(s, id)).filter((m): m is Merc => !!m);
   return playOut(s, q, ms, Object.fromEntries(ms.map(m => [m.id, run.hp[m.id] ?? 1])), run.at, P.fight.oddsRuns, run.items, run.spent, run.buff ?? 1);
 }

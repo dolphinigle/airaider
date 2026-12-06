@@ -7,7 +7,7 @@
 import { P } from '../params';
 import { ARSENAL_FREE, BATTLE_ITEM, BATTLE_ITEMS, ELITE_TEXT, MOD_ANSWERS, itemGlyph, type BattleItemDef } from '../data';
 import type { Choice, GameEvent, GameState, Merc, Quest } from '../types';
-import { err, findMerc } from '../util';
+import { err, findUnit } from '../util';
 import { attackOf } from '../roster';
 import { activeNodes, activeTier, goodValue } from '../base';
 import { madeAt } from '../stock';
@@ -68,13 +68,13 @@ export const packText = (c: Record<string, number>): string => Object.entries(c)
  * the rest of the pack's (the other mercs' items) taken first. `why` says what stops it (greyed in both UIs).
  */
 export function canPack(s: GameState, q: Quest, unit: string, d: BattleItemDef, items = s.quest.plan.items ?? {}): { ok: boolean; why: string; cost: Record<string, number> } {
-  const cost = itemCost(s, q, d), m = findMerc(s, unit);
+  const cost = itemCost(s, q, d), m = findUnit(s, unit);
   if (!itemSlots(q)) return { ok: false, why: 'this quest carries no items', cost };
   if (!unlockedItems(s).includes(d)) return { ok: false, why: arsenalOpen(s) ? `unlock it at the Arsenal (${d.unlock})` : 'build the Arsenal', cost };
   if (!m || !canCarry(m, d)) return { ok: false, why: `${d.who} mercs only`, cost };
   // D-1103 point 1072 (the designer: "map should not stack btw, only one map can be brought per quest")
   const mapBy = d.effect === 'map' ? Object.entries(items).find(([u, id]) => u !== unit && BATTLE_ITEM[id]?.effect === 'map')?.[0] : undefined;
-  if (mapBy) return { ok: false, why: `one Map a quest: ${findMerc(s, mapBy)?.name ?? 'another merc'} carries it`, cost };
+  if (mapBy) return { ok: false, why: `one Map a quest: ${findUnit(s, mapBy)?.name ?? 'another merc'} carries it`, cost };
   const others = packCost(s, q, Object.fromEntries(Object.entries(items).filter(([u]) => u !== unit)));
   const short = Object.entries(cost).filter(([g, n]) => (s.stock[g] ?? 0) - (others[g] ?? 0) < n - EPS);
   if (short.length) return { ok: false, why: short.map(([g, n]) => `needs ${n} ${g}, you have ${Math.round(Math.max(0, (s.stock[g] ?? 0) - (others[g] ?? 0)) * 10) / 10}${madeAt(g) ? ` (from ${madeAt(g)})` : ''}`).join('; '), cost };
@@ -99,14 +99,14 @@ export function answers(s: GameState, q: Quest, d: BattleItemDef, unit?: string)
   const fights = q.nodes.filter(n => n.kind === 'fight').length, gate = q.nodes.some(n => n.kind === 'check' && n.ends);
   if ((d.effect === 'bandages' || d.effect === 'jack' || d.effect === 'draught') && fights >= 3) helps.push('long quest');
   if (d.effect === 'map' && gate) helps.push('risky check');
-  if (d.effect === 'salts') { const m = unit ? findMerc(s, unit) : undefined; if (m && m.injuries.length >= P.roster.maxInjuries) helps.push('next down stacks'); }
+  if (d.effect === 'salts') { const m = unit ? findUnit(s, unit) : undefined; if (m && m.injuries.length >= P.roster.maxInjuries) helps.push('next down stacks'); }
   return { counters, helps };
 }
 
 /** One row of a merc's item picker (both UIs): every item the Arsenal unlocked that it could carry, pickable or greyed with why. */
 export interface ItemOption { id: string; k: number; name: string; tier: number; who: string; text: string; cost: Record<string, number>; costText: string; ok: boolean; why: string; counters: string[]; helps: string[]; picked: boolean }
 export function itemOptions(s: GameState, unit: string): ItemOption[] {
-  const q = s.quest.board.find(x => x.id === s.quest.plan.quest), m = findMerc(s, unit);
+  const q = s.quest.board.find(x => x.id === s.quest.plan.quest), m = findUnit(s, unit);
   if (!q || !m || !itemSlots(q)) return [];
   const picked = s.quest.plan.items?.[unit];
   return unlockedItems(s).filter(d => canCarry(m, d)).map(d => {
@@ -129,7 +129,7 @@ export function packAtDeparture(s: GameState, q: Quest, ev: GameEvent[]): Record
     const item = s.quest.plan.items?.[id], d = item ? BATTLE_ITEM[item] : undefined;
     if (!d) continue;
     if (canPack(s, q, id, d, out).ok) out[id] = item!;
-    else ev.push({ t: 'info', text: `${findMerc(s, id)?.name ?? id} leaves the ${d.name} home: ${canPack(s, q, id, d, out).why}.` });
+    else ev.push({ t: 'info', text: `${findUnit(s, id)?.name ?? id} leaves the ${d.name} home: ${canPack(s, q, id, d, out).why}.` });
   }
   return out;
 }
@@ -140,7 +140,7 @@ export function itemChoices(s: GameState, q: Quest): Choice[] {
   if (!itemSlots(q)) return out;
   const items = s.quest.plan.items ?? {};
   for (const id of s.quest.plan.squad) {
-    const m = findMerc(s, id), n = s.roster.mercs.findIndex(x => x.id === id) + 1;
+    const m = findUnit(s, id), n = s.roster.mercs.findIndex(x => x.id === id) + 1;
     if (!m) continue;
     for (const d of unlockedItems(s)) {
       if (items[id] === d.id || !canCarry(m, d)) continue;
@@ -174,7 +174,7 @@ export function trimPack(s: GameState): void {
 
 /** For the text UI and bench lines: "Kael: Fire Bomb (11 bombs)". */
 export function packLines(s: GameState, q: Quest, items: Record<string, string> | undefined): string[] {
-  return Object.entries(items ?? {}).map(([u, i]) => `${findMerc(s, u)?.name ?? u}: ${BATTLE_ITEM[i]?.name ?? i} (${packText(itemCost(s, q, BATTLE_ITEM[i]!))})`);
+  return Object.entries(items ?? {}).map(([u, i]) => `${findUnit(s, u)?.name ?? u}: ${BATTLE_ITEM[i]?.name ?? i} (${packText(itemCost(s, q, BATTLE_ITEM[i]!))})`);
 }
 
 /**

@@ -43,8 +43,7 @@ const nameOf = (s: GameState, id: string): string => [...s.roster.mercs, ...s.ro
 /** Why the board does not list a squad command (the engine lists none for a thrall or a merc on loan, so it has no words of its own). */
 function squadWhy(s: GameState, cmd: Command): string {
   if (cmd.t !== 'squad') return 'The quest board does not offer that move.';
-  if (s.roster.thralls.some(t => t.id === cmd.unit)) return 'Thralls do not go on quests.';
-  if (!s.roster.mercs.some(m => m.id === cmd.unit)) return 'Only mercs go on quests.';
+  if (![...s.roster.mercs, ...s.roster.thralls].some(m => m.id === cmd.unit)) return 'Only mercs and thralls go on quests.'; // D-1103 point 1124
   const q = pickedQuest(s);
   if (cmd.op === 'add' && q && s.quest.plan.squad.length >= q.size) return `The squad is full (${q.size} of ${q.size}).`;
   if (cmd.op === 'add') return `${nameOf(s, cmd.unit)} is on loan this week.`; // goers(): every merc but those on loan

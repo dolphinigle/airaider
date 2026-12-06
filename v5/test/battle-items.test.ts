@@ -82,14 +82,14 @@ describe('D-1009: charms, the Shrine at tier 3, Talismans, Salt Lick', () => {
     expect(goodValue('charms')).toBeGreaterThan(0);
     expect(GOODS['spirit essence']).toMatchObject({ tier: 4, sources: [{ building: 'Shrine', recipes: [['charms', 'holy water', 'incense']] }] });
   });
-  it('the Shrine comes at tier 3 with charms; spirit essence a tier-4 recipe; its toggles Votive Candles, Libations, Incense', () => {
+  it('the Shrine comes at tier 3 with charms; spirit essence a tier-4 recipe; its toggles Honey Offerings, Incense (sweet resin), Holy Unguents (D-1103 point 1125: no toggle draws its own good)', () => {
     const shrine = BUILDINGS.Shrine!;
     // D-1136: the Shrine opens at T1 (D-1103 point 548), its goods and toggles the page's
     expect(buildTier('Shrine')).toBe(1);
     expect(shrine.base.goods).toEqual(['charms']);
     expect(shrine.upgrades.filter(u => u.kind === 'yield').map(u => [u.name, u.tier])).toEqual([['candles', 2], ['incense', 3], ['holy water', 3], ['spirit essence', 4]]);
-    expect(toggles('Shrine')).toEqual([['Votive Candles', 2, ['candles']], ['Incense', 3, ['incense']], ['Holy Unguents', 4, ['lotions']]]);
-    expect(treeOf('Shrine').filter(n => n.kind === 'toggle').map(n => [n.label, n.tier])).toEqual([['Votive Candles', 2], ['Incense', 3], ['Holy Unguents', 4]]);
+    expect(toggles('Shrine')).toEqual([['Honey Offerings', 2, ['honey']], ['Incense', 3, ['sweet resin']], ['Holy Unguents', 4, ['lotions']]]);
+    expect(treeOf('Shrine').filter(n => n.kind === 'toggle').map(n => [n.label, n.tier])).toEqual([['Honey Offerings', 2], ['Incense', 3], ['Holy Unguents', 4]]);
   });
   it.skip('the Museum\'s tier-3 toggle is Talismans (charms); the Pasture\'s Salt Lick is tier 3', () => {
     expect(toggles('Museum')).toEqual([['Draping', 2, ['linen']], ['Talismans', 3, ['charms']], ['Vitrines', 4, ['glassware']]]);

@@ -240,7 +240,7 @@ export function canWork(m: Merc, j: JobDef): boolean {
   if (m.captive) return false; // D-0428: a captive in the pens holds no Job (never idles a merc or fills a labor slot, E-0028)
   if (j.who === 'merc' && m.thrall) return false;
   if (j.who === 'thrall' && !m.thrall) return false;
-  if (j.kind === 'patient') return !m.thrall && m.injuries.length > 0;
+  if (j.kind === 'patient') return m.injuries.length > 0; // D-1103 point 1124: a thrall hurt on a quest takes a bed too (was mercs only)
   if (j.kind === 'trainee') return true;
   return !j.skill || !!j.anyHand || (COMMON_SKILLS as readonly string[]).includes(j.skill) || !!m.skills[j.skill]; // D-0298: a common skill, anyone; D-0866: the Gladiator's Melee, any thrall (none: the unskilled floor)
 }

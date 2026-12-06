@@ -205,7 +205,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   Shrine: {
     icon: '⛩️', role: 'Priests carve charms here, and later candles, incense, holy water and spirit essence.', build: 'A stone altar.', gold: 'Longer Prayers', verb: 'makes', // D-1009: charms first, tier 3
     steps: [s('Chapel', 'Candles and a bell.'), s('Temple', 'Pillars and a choir.'), s('Sanctum', 'Light that falls from nowhere.')],
-    items: { 'Votive Candles': 'Votive Candles', Libations: 'Libations', Incense: 'Incense' }, // D-1009
+    items: { 'Honey Offerings': 'Honey Offerings', Libations: 'Libations', Incense: 'Incense' }, // D-1009
   },
   Laboratory: {
     icon: '⚡', role: 'Mages ink magic scrolls here, and later draw the element essences: lightning, frost, fire and dark.', // D-0574: the one Magic building; D-0992: magic scrolls first, tier 3

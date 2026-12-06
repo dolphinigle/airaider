@@ -1,7 +1,7 @@
 // D-0358: presentation-only selection, short fallbacks and actual-speaker delivery. Never draws gameplay RNG.
 import { P } from '../params';
 import type { BarkOn, EncounterDialogue, GameEvent, GameState, Merc, NodeFacts, NoteKind, Run, SpeechLine, WeekReport } from '../types';
-import { findMerc, hash, hashPick, voiceExamples } from '../util';
+import { findUnit, hash, hashPick, voiceExamples } from '../util';
 import { BATTLE_ITEM, type SkillName } from '../data';
 import { answers } from './items';
 import { attackSkill, avatarTitle, isAvatar } from '../roster';
@@ -28,7 +28,7 @@ export type OddsWord = typeof ODDS_WORDS[number];
 export const oddsWord = (p: number): OddsWord => { const i = P.ai.oddsBands.findIndex(f => p >= f - 1e-9); return ODDS_WORDS[i < 0 ? ODDS_WORDS.length - 1 : i]!; };
 /** The check's band for the merc who will face it: the squad's best at the skill (run's checker) at the engine's own odds, its packed item counted. */
 export function checkOdds(s: GameState, run: Pick<Run, 'squad' | 'quest' | 'items'>, skill: SkillName): OddsWord {
-  const m = checker(run.squad.map(id => findMerc(s, id)).filter((x): x is Merc => !!x), skill);
+  const m = checker(run.squad.map(id => findUnit(s, id)).filter((x): x is Merc => !!x), skill);
   return oddsWord(m ? checkChance(m, skill, run.quest.level, checkItem(run.items, m.id)) : 0);
 }
 /** A check's stock before line when the AI is off, by its band (D-1156): the merc names what they set to (point 312: the check gets a
@@ -61,8 +61,8 @@ const checkBefore = (key: string, place: string, odds: OddsWord): string => { co
 
 /** D-0599: a merc as the squad calls it: the first name, the full name when a squadmate shares it */
 export function callName(s: GameState, squad: readonly string[], id: string): string {
-  const name = findMerc(s, id)?.name ?? id, f = name.split(' ')[0]!;
-  return squad.some(x => x !== id && (findMerc(s, x)?.name ?? '').split(' ')[0] === f) ? name : f;
+  const name = findUnit(s, id)?.name ?? id, f = name.split(' ')[0]!;
+  return squad.some(x => x !== id && (findUnit(s, x)?.name ?? '').split(' ')[0] === f) ? name : f;
 }
 /** a once-a-quest battle item (Healing draught, Smelling salts) a node's facts say was used up there */
 const usedUp = (f: NodeFacts): { unit: string; item: string }[] => (f.items ?? []).filter(x => BATTLE_ITEM[x.item]?.effect === 'draught' || BATTLE_ITEM[x.item]?.effect === 'salts');
@@ -106,7 +106,7 @@ export function checkLine(s: GameState, run: Pick<Run, 'squad' | 'quest' | 'item
 /** One or two stock bubbles for a node's facts (a fact's merc gone, or no squadmate to say it, passes it to the next). A death or a
  *  down comes first; a once-a-quest item used up after the boss's killer, an item that just fired (a bomb, a poison) after the top hitter. */
 export function stockAfter(s: GameState, run: Run, f: NodeFacts): SpeechLine[] {
-  const alive = run.squad.filter(id => findMerc(s, id)), key = `${s.seed}:${run.quest.id}:${f.index}`;
+  const alive = run.squad.filter(id => findUnit(s, id)), key = `${s.seed}:${run.quest.id}:${f.index}`;
   const name = (id: string): string => callName(s, run.squad, id);
   const facts: [string, string][] = f.kind === 'check' ? [[checkLine(s, run, f), f.actor ?? '']]
     : f.outcome === 'wipe' || f.outcome === 'stall' ? (f.down ?? []).map(d => ['hurt', d.unit] as [string, string]).concat([['cut', '']])
@@ -182,7 +182,7 @@ const PURSE = new Set<EndTopic>(['full', 'part', 'none']);
 export function endTalk(s: GameState, run: Run): Record<string, EndTalk> {
   const f = run.foreseen, nodes = f?.nodes ?? run.facts ?? [], result = f?.result ?? run.result ?? 'win';
   const downs = nodes.flatMap(n => n.down ?? []);
-  const alive = run.squad.filter(id => findMerc(s, id));
+  const alive = run.squad.filter(id => findUnit(s, id));
   const name = (id: string): string => callName(s, run.squad, id);
   const most = (xs: string[]): string => { const c: Record<string, number> = {}; for (const x of xs) c[x] = (c[x] ?? 0) + 1; return Object.entries(c).sort((a, b) => b[1] - a[1])[0]?.[0] ?? ''; };
   const fights = nodes.filter(n => n.kind === 'fight'), bossFight = fights.find(n => { const q = run.quest.nodes[n.index]; return q?.kind === 'fight' && q.boss; });
@@ -440,7 +440,7 @@ export function bark(s: GameState, m: Merc | undefined, on: BarkOn, ev: GameEven
 
 /** Say a node's bubbles in order; a dead speaker is replaced by a living squadmate, never a corpse; a merc speaks once a moment. */
 function say(s: GameState, run: Run, index: number, moment: 'intro' | 'before' | 'after', lines: SpeechLine[], ev: GameEvent[], actor = ''): void {
-  const alive = run.squad.filter(id => findMerc(s, id));
+  const alive = run.squad.filter(id => findUnit(s, id));
   if (!alive.length) return;
   const limit = moment === 'before' || alive.length === 1 ? 1 : P.ai.dialogueReplies, used = new Set<string>();
   for (const line of lines.slice(0, limit)) {
@@ -448,7 +448,7 @@ function say(s: GameState, run: Run, index: number, moment: 'intro' | 'before' |
     const unit = alive.includes(wanted) ? wanted : alive.find(id => !used.has(id)) ?? alive[0]!;
     if (used.has(unit)) continue;
     used.add(unit);
-    const text = `${findMerc(s, unit)!.name}: “${line.text}”`;
+    const text = `${findUnit(s, unit)!.name}: “${line.text}”`;
     run.log.push(text);
     ev.push({ t: 'speech', unit, line: line.text, index, moment, text });
   }
@@ -476,7 +476,7 @@ export function stockIntro(s: GameState, run: Run): SpeechLine[] {
  *  and squad (no rng). Flavor only; both UIs show it (the board's send-off, the text UI's sendOff event). */
 const SHOUTS = ['Move out!', 'Packs on. We move!', "Let's go!", 'On me!', 'Forward, all of you!', "Let's earn our pay!", 'Time to work!', 'Stay together. March!'];
 export function sendOffLine(s: GameState, questId: string, squad: readonly string[]): { unit: string; line: string } | null {
-  const front = squad.find(id => findMerc(s, id));
+  const front = squad.find(id => findUnit(s, id));
   return front ? { unit: front, line: hashPick(`${s.seed}:${s.week}:${questId}:${squad.join(',')}:shout`, SHOUTS) } : null;
 }
 

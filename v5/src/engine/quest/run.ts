@@ -5,7 +5,7 @@ import { P } from '../params';
 import { chance } from '../rng';
 import { isBattleSkill, type SkillName } from '../data';
 import type { Drop, FightResult, GameEvent, GameState, Merc, NodeFacts, Quest, Run, Ticket } from '../types';
-import { clamp, clone, findMerc, tally } from '../util';
+import { clamp, clone, findUnit, tally } from '../util';
 import { buffed, fightInput, fightLine, healMostHurt, healShare, makeFoes, questMaxHp, runFight, softens, startHp } from '../fight';
 import { atHome, checkStakeText, hazardOf, placeText, questDrops, roomName } from './board';
 import { HAZARD_WORD } from '../data/checks';
@@ -20,7 +20,7 @@ import { payFavour } from '../factions';
 import { foreseeCopy } from './foresee';
 
 /** The squad's mercs still on the roster, in order. */
-export const living = (s: GameState, run: Run): Merc[] => run.squad.map(id => findMerc(s, id)).filter((m): m is Merc => !!m);
+export const living = (s: GameState, run: Run): Merc[] => run.squad.map(id => findUnit(s, id)).filter((m): m is Merc => !!m);
 
 /** D-0298: squad CHA (+1% a point from 10, summed) and Temperate/Greedy adjust the quest's gold, on top of the budget. */
 export function goldMult(mercs: Merc[]): number {
@@ -53,15 +53,15 @@ export const dropText = (d: Drop): string => (d.kind === 'ticket' ? ticketShown(
  *  (D-0599), the run played to its end on it, which the week module carries on to prepare next week (D-0721). */
 export function startRun(s: GameState, ev: GameEvent[]): GameState {
   const quest = s.quest.board.find(x => x.id === s.quest.plan.quest)!;
-  const squad = s.quest.plan.squad.filter(id => findMerc(s, id));
+  const squad = s.quest.plan.squad.filter(id => findUnit(s, id));
   // D-0993: the pack departs as planned while the stock still covers it; its upkeep is drawn as the week resolves (runHomeWork)
   const items = packAtDeparture(s, quest, ev), upkeep = packCost(s, quest, items);
   s.quest.run = {
-    quest: clone(quest) as Quest, squad, at: 0, hp: Object.fromEntries(squad.map(id => [id, startHp(s, findMerc(s, id)!, items[id])])), // D-0406: Dread Fog starts the squad at half HP
+    quest: clone(quest) as Quest, squad, at: 0, hp: Object.fromEntries(squad.map(id => [id, startHp(s, findUnit(s, id)!, items[id])])), // D-0406: Dread Fog starts the squad at half HP
     banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, skillUse: {}, log: [], result: null, paid: null, checks: [],
     ...(Object.keys(items).length ? { items, upkeep, spent: {}, soft: softens(quest, items), right: Object.entries(items).filter(([u, i]) => answers(s, quest, BATTLE_ITEM[i]!, u).counters.length).length } : {}),
   };
-  const text = `${atHome(quest) ? `The squad takes up arms: ${quest.title}, in the hold (at home)` : `The squad sets out: ${quest.title}, to ${placeText(quest)}`}.${Object.keys(items).length ? ` Packed: ${Object.entries(items).map(([u, i]) => `${findMerc(s, u)?.name ?? u} ${BATTLE_ITEM[i]?.name ?? i}`).join(', ')}.` : ''}`;
+  const text = `${atHome(quest) ? `The squad takes up arms: ${quest.title}, in the hold (at home)` : `The squad sets out: ${quest.title}, to ${placeText(quest)}`}.${Object.keys(items).length ? ` Packed: ${Object.entries(items).map(([u, i]) => `${findUnit(s, u)?.name ?? u} ${BATTLE_ITEM[i]?.name ?? i}`).join(', ')}.` : ''}`;
   s.quest.run.log.push(text);
   ev.push({ t: 'depart', quest: quest.id, text });
   runRequest(s, s.quest.run); // ui-ai.md: the run's before lines (D-1191: one call at departure with the after lines below)
@@ -116,7 +116,7 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
     run.hp[m.id] = m.downed ? 1 : m.hp; // D-0305: back at 1 HP in the next fight
     if (m.spent) (run.spent ??= {})[m.id] = true; // a once-a-quest item used up
     if (!m.downed) continue;
-    const name = findMerc(s, m.id)?.name ?? m.id, inj = injure(s, m.id, dealtStar(q), ev);
+    const name = findUnit(s, m.id)?.name ?? m.id, inj = injure(s, m.id, dealtStar(q), ev);
     if (inj) { (run.injuries[m.id] ??= []).push(inj); run.log.push(`${name} goes down: ${inj}.`); }
     facts.down!.push({ unit: m.id, injury: inj });
   }

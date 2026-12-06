@@ -3356,14 +3356,14 @@
   {
    "building": "Shrine",
    "tier": 2,
-   "label": "Votive Candles",
-   "good": "candles"
+   "label": "Honey Offerings",
+   "good": "honey"
   },
   {
    "building": "Shrine",
    "tier": 3,
    "label": "Incense",
-   "good": "incense"
+   "good": "sweet resin"
   },
   {
    "building": "Shrine",
@@ -3410,8 +3410,8 @@
   {
    "building": "Atelier",
    "tier": 3,
-   "label": "Pigments",
-   "good": "dye"
+   "label": "Stained Glass",
+   "good": "glassware"
   },
   {
    "building": "Atelier",
@@ -5097,10 +5097,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Votive Candles",
+     "name": "Honey Offerings",
      "tier": 2,
      "consumes": [
-      "candles"
+      "honey"
      ]
     },
     {
@@ -5120,7 +5120,7 @@
      "name": "Incense",
      "tier": 3,
      "consumes": [
-      "incense"
+      "sweet resin"
      ]
     },
     {
@@ -5337,10 +5337,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Pigments",
+     "name": "Stained Glass",
      "tier": 3,
      "consumes": [
-      "dye"
+      "glassware"
      ]
     },
     {
@@ -5764,7 +5764,7 @@
     },
     {
      "name": "Patient",
-     "skill": "any injured merc",
+     "skill": "any injured unit",
      "slots": 2,
      "note": "none until Patient beds"
     }
