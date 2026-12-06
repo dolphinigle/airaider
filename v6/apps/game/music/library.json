@@ -43,6 +43,138 @@
     "cynicmusic": {
       "label": "cynicmusic",
       "url": "https://cynicmusic.com/"
+    },
+    "John Bartmann": {
+      "label": "Music by John Bartmann",
+      "url": "https://johnbartmann.com/"
+    },
+    "Scott Buckley": {
+      "label": "www.scottbuckley.com.au",
+      "url": "https://www.scottbuckley.com.au/"
+    },
+    "syncopika": {
+      "label": "syncopika on OpenGameArt.org",
+      "url": "https://opengameart.org/users/syncopika"
+    },
+    "RandomMind": {
+      "label": "RandomMind on OpenGameArt.org",
+      "url": "https://opengameart.org/users/randommind"
+    },
+    "Marcelo Fernández": {
+      "url": "https://soundcloud.com/marcelo-fernandez3",
+      "label": "Marcelo Fernández on SoundCloud"
+    },
+    "Mageonduty": {
+      "label": "Mageonduty on OpenGameArt.org",
+      "url": "https://opengameart.org/users/mageonduty"
+    },
+    "tcarisland": {
+      "label": "tcarisland on OpenGameArt.org",
+      "url": "https://opengameart.org/users/tcarisland"
+    },
+    "Matthew Pablo": {
+      "label": "Matthew Pablo",
+      "url": "https://www.matthewpablo.com/"
+    },
+    "Tad and Hitctrl": {
+      "label": "Tad and Hitctrl on OpenGameArt.org",
+      "url": "https://opengameart.org/users/tad"
+    },
+    "Yubatake": {
+      "label": "Yubatake on OpenGameArt.org",
+      "url": "https://opengameart.org/users/yubatake"
+    },
+    "Otto Halmén": {
+      "label": "Otto Halmén on OpenGameArt.org",
+      "url": "https://opengameart.org/users/otto-halm%C3%A9n"
+    },
+    "Stefan Grossmann": {
+      "label": "Stefan Grossmann on OpenGameArt.org",
+      "url": "https://opengameart.org/users/stefancomposer"
+    },
+    "Joseph Collard": {
+      "url": "https://opengameart.org/users/jocolloman",
+      "label": "Joseph Collard on OpenGameArt.org"
+    },
+    "Elyvilon": {
+      "label": "Elyvilon on OpenGameArt.org",
+      "url": "https://opengameart.org/users/elyvilon"
+    },
+    "troubadour": {
+      "label": "troubadour on OpenGameArt.org",
+      "url": "https://opengameart.org/users/troubadour"
+    },
+    "Earl Beat": {
+      "url": "https://opengameart.org/users/earlbeat",
+      "label": "Earl Beat on OpenGameArt.org"
+    },
+    "Tarush Singhal": {
+      "label": "Tarush Singhal on OpenGameArt.org",
+      "url": "https://opengameart.org/users/tarush-singhal"
+    },
+    "Viktor Kraus": {
+      "label": "Viktor Kraus on OpenGameArt.org",
+      "url": "https://opengameart.org/users/viktor-kraus"
+    },
+    "Ted Kerr": {
+      "url": "https://opengameart.org/users/wolfgang",
+      "label": "Ted Kerr on OpenGameArt.org"
+    },
+    "FAINOD": {
+      "label": "FAINOD on OpenGameArt.org",
+      "url": "https://opengameart.org/users/fainod"
+    },
+    "Emma_MA": {
+      "label": "Emma_MA",
+      "url": "https://opengameart.org/users/emmama"
+    },
+    "Kim Lightyear": {
+      "label": "Kim Lightyear",
+      "url": "https://soundcloud.com/kim-lightyear"
+    },
+    "Juhani Junkala": {
+      "label": "Juhani Junkala",
+      "url": "https://opengameart.org/users/subspaceaudio"
+    },
+    "SketchyLogic": {
+      "label": "SketchyLogic",
+      "url": "https://opengameart.org/users/sketchylogic"
+    },
+    "Alexandr Zhelanov": {
+      "label": "Alexandr Zhelanov",
+      "url": "https://soundcloud.com/alexandr-zhelanov"
+    },
+    "Johan Brodd": {
+      "label": "Johan Brodd",
+      "url": "https://opengameart.org/users/jobromedia"
+    },
+    "Wolfgang_": {
+      "label": "Wolfgang_",
+      "url": "https://opengameart.org/users/wolfgang"
+    },
+    "Zander Noriega": {
+      "label": "Zander Noriega",
+      "url": "https://opengameart.org/users/zander-noriega"
+    },
+    "HydroGene": {
+      "label": "HydroGene",
+      "url": "https://opengameart.org/users/hydrogene"
+    },
+    "João Vitor Lisboa": {
+      "label": "João Vitor Lisboa",
+      "url": "https://soundcloud.com/jvantonieto"
+    },
+    "Telaron": {
+      "label": "Telaron",
+      "url": "https://opengameart.org/users/telaron"
+    },
+    "controllerhead": {
+      "label": "controllerhead",
+      "url": "https://opengameart.org/users/controllerhead"
+    },
+    "Marcus Rasseli": {
+      "label": "Marcus Rasseli",
+      "url": "https://opengameart.org/content/the-battle"
     }
   },
   "hold": [
@@ -2448,6 +2580,2493 @@
         "winter"
       ],
       "source_sha256": "21a396c0b60994e9e73bb2ff7a730c42acf5ee7b412eba8fda98f08c394c7769"
+    },
+    {
+      "id": "hold-nakarada-adventure-beyond",
+      "title": "Adventure Beyond",
+      "source": "https://creatorchords.com/music/adventure-beyond/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Adventure_Beyond_-_320bit.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "Alexander Nakarada",
+      "source_sha256": "c7ba1748bfde34b672d08f362c23ce90d2722676a944d8c89ea9f02dec6c691b",
+      "credit_note": "Music: Adventure Beyond by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hold-nakarada-bonfire",
+      "title": "Bonfire",
+      "source": "https://creatorchords.com/music/bonfire/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Bonfire.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "Alexander Nakarada",
+      "source_sha256": "ee583eed579eba33258d4a426ac21c1483dbd86cb5a667769f9d4db3e2ba0057",
+      "credit_note": "Music: Bonfire by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hold-nakarada-enchanted-echoes",
+      "title": "Enchanted Echoes",
+      "source": "https://creatorchords.com/music/enchanted-echoes/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Enchanted_Echoes.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "Alexander Nakarada",
+      "source_sha256": "f536b6d522094a00e7839402e8cf1bf73c21f3338ce709146269c2819e9e4ada",
+      "credit_note": "Music: Enchanted Echoes by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hold-nakarada-entertainment",
+      "title": "Entertainment",
+      "source": "https://creatorchords.com/music/entertainment/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Entertainment.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "Alexander Nakarada",
+      "source_sha256": "4ad47b694c65d39336eab636449017474b46d707f1f2567c12d132fde3a665ac",
+      "credit_note": "Music: Entertainment by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hold-nakarada-hope",
+      "title": "Hope",
+      "source": "https://creatorchords.com/music/hope/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Hope.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "Alexander Nakarada",
+      "source_sha256": "73a662cc563aac32f0d781705653c3445343a37ec6c4100e4e24ad569137bd13",
+      "credit_note": "Music: Hope by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hold-nakarada-pleasant-monologue",
+      "title": "Pleasant Monologue",
+      "source": "https://creatorchords.com/music/pleasant-monologue/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Pleasant_Monologue.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "Alexander Nakarada",
+      "source_sha256": "a4c516b55dce4ce16658c83919a9e4e8b76fe1874f06dc577f05e72fefe22df3",
+      "credit_note": "Music: Pleasant Monologue by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hold-nakarada-untouched-land",
+      "title": "Untouched Land",
+      "source": "https://creatorchords.com/music/untouched-land/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Untouched_Land.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "Alexander Nakarada",
+      "source_sha256": "4040cbbccb9d4ce681df183e5ab1afbd3888638795a0e2b89252ff4bd5698f72",
+      "credit_note": "Music: Untouched Land by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hold-nakarada-warmth",
+      "title": "Warmth",
+      "source": "https://creatorchords.com/music/warmth/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Warmth.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "Alexander Nakarada",
+      "source_sha256": "a32e1417fa295516c429a768a3ec130e7e986f9543244b83af6cc9fd17e09ab8",
+      "credit_note": "Music: Warmth by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hold-bartmann-blessed-return",
+      "title": "Blessed Return",
+      "artist": "John Bartmann",
+      "license": "CC BY 4.0",
+      "source": "https://freemusicarchive.org/music/John_Bartmann/western-skies/blessed-return/",
+      "download": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/rCnEcJCK6RItCPU2ifn9thqwu01muhiNMysD0pCC.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "c6716641278ac263eab2a8dfceffad038f58c401ad5d33140fb42d98be93ed87",
+      "credit_note": "Western Skies album licence and credit: https://freemusicarchive.org/music/John_Bartmann/western-skies/"
+    },
+    {
+      "id": "hold-bartmann-earning-happiness",
+      "title": "Earning Happiness",
+      "artist": "John Bartmann",
+      "license": "CC0 1.0",
+      "source": "https://freemusicarchive.org/music/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/earning-happiness/",
+      "download": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/ccCommunity/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/John_Bartmann_-_04_-_Earning_Happiness.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "d75937b87f8ad440d7655d33b5ffbd36e374ac71ad794976fdebd325541ae628"
+    },
+    {
+      "id": "hold-bartmann-mad-hatter-tea-party",
+      "title": "Mad Hatter Tea Party",
+      "artist": "John Bartmann",
+      "license": "CC0 1.0",
+      "source": "https://freemusicarchive.org/music/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/mad-hatter-tea-party/",
+      "download": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/ccCommunity/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/John_Bartmann_-_01_-_Mad_Hatter_Tea_Party.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "b8763715e6bae776b5ed0bdfcc7ab789236630bb13329fd0de476b6a255a7906"
+    },
+    {
+      "id": "hold-bartmann-running-through-the-fields",
+      "title": "Running Through the Fields",
+      "artist": "John Bartmann",
+      "license": "CC BY 4.0",
+      "source": "https://freemusicarchive.org/music/John_Bartmann/western-skies/running-through-the-fields/",
+      "download": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/xkZm9dWqGrb7NcigVwXq5iUsNbPDonTP03Xow6Rk.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "195ca71a8377fad8a1abe0bd33da4263e60a2e66b6574674dae217bd6f80a89b",
+      "credit_note": "Western Skies album licence and credit: https://freemusicarchive.org/music/John_Bartmann/western-skies/"
+    },
+    {
+      "id": "hold-jonathan-shaw-in-tranquil-spring",
+      "title": "In Tranquil Spring",
+      "artist": "Jonathan Shaw",
+      "license": "CC BY 3.0",
+      "source": "https://opengameart.org/content/in-tranquil-spring-rpg-orchestral-essentials",
+      "download": "https://opengameart.org/sites/default/files/In%20Tranquil%20Spring%20MP3.zip",
+      "source_sha256": "303b2cc8e771b84d0abacaa24409b6a29750d27176c974c1b48451363dc02afa",
+      "archive_member": "In Tranquil Spring - MP3.mp3",
+      "credit_note": "\"In Tranquil Spring\" composed by Jonathan Shaw (www.jshaw.co.uk).",
+      "seasons": [
+        "spring"
+      ]
+    },
+    {
+      "id": "hold-peritune-alleyway",
+      "title": "Alleyway",
+      "source": "https://peritune.com/blog/2024/04/08/alleyway/",
+      "download": "https://peritune.com/music/PeriTune_Alleyway.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "ddc24ce3a88f578258db22285312454743b6ab119cc6c198e13848324a300f2d"
+    },
+    {
+      "id": "hold-peritune-catnap",
+      "title": "Catnap",
+      "source": "https://peritune.com/blog/2023/11/10/catnap/",
+      "download": "https://peritune.com/music/Peritune_Catnap.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "b5ab7d834fb5491f718b01a4f423613b7df5fa7c07580656295b2437d6358b10"
+    },
+    {
+      "id": "hold-peritune-enjoyable2",
+      "title": "Enjoyable2",
+      "source": "https://peritune.com/blog/2015/06/16/enjoyable2/",
+      "download": "https://peritune.com/music/PerituneMaterial_Enjoyable2.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "PeriTune",
+      "source_sha256": "54eefe20422468e82d46230e47649e1cc2505a9b6d5502ea32dacf5d712cd90b"
+    },
+    {
+      "id": "hold-peritune-gentle-brew",
+      "title": "Gentle Brew",
+      "source": "https://peritune.com/blog/2025/01/22/gentle_brew/",
+      "download": "https://peritune.com/music/Peritune_Gentle_Brew.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "adab03351484712411460b02f6e84c95bf99057f32900da5c8848a890537e4d8"
+    },
+    {
+      "id": "hold-peritune-hanadoki",
+      "title": "Hanadoki",
+      "source": "https://peritune.com/blog/2025/03/03/hanadoki/",
+      "download": "https://peritune.com/music/Peritune_Hanadoki.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "4baa3ed2c3b4fbe01199d7043bd7ae21f07ff0847568f6eb407a994e826f5ce2"
+    },
+    {
+      "id": "hold-peritune-hanagoyomi2",
+      "title": "Hanagoyomi2",
+      "source": "https://peritune.com/blog/2021/03/29/hanagoyomi2/",
+      "download": "https://peritune.com/music/PerituneMaterial_Hanagoyomi2.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "96232ab1e58a611a9d8d8e12ed7f86d2252b0552a67c5c326ce7c06f9fd0c769"
+    },
+    {
+      "id": "hold-peritune-lollipop-lane",
+      "title": "Lollipop Lane",
+      "source": "https://peritune.com/blog/2024/07/15/lollipop_lane/",
+      "download": "https://peritune.com/music/Peritune_Lollipop_Lane.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "dd869946e25b097ab8f9b3def60baa51332dcece024ef449c958f3b3dce245eb"
+    },
+    {
+      "id": "hold-peritune-minamo",
+      "title": "Minamo",
+      "source": "https://peritune.com/blog/2016/06/12/minamo/",
+      "download": "https://peritune.com/music/PerituneMaterial_Minamo.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "PeriTune",
+      "source_sha256": "cdc9e52d01102b49ec70e41a243a3fe2b8f3f9a2eb926b89d05dc0d3b243db8d"
+    },
+    {
+      "id": "hold-peritune-otogi4",
+      "title": "Otogi4",
+      "source": "https://peritune.com/blog/2020/04/01/otogi4/",
+      "download": "https://peritune.com/music/PerituneMaterial_Otogi4.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "2b7f60d2eb465c2b147c33263c5a73493874ce2ff50c06ebb778101fc3029d66"
+    },
+    {
+      "id": "hold-peritune-petite-walk",
+      "title": "Petite Walk",
+      "source": "https://peritune.com/blog/2024/12/30/petite_walk/",
+      "download": "https://peritune.com/music/Peritune_Petite_Walk.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "8c7b93bf5c25ccb14f3340234b3d69687d230c77a0c6615ca88bd5cdcd012b89"
+    },
+    {
+      "id": "hold-peritune-positive2",
+      "title": "Positive2",
+      "source": "https://peritune.com/blog/2015/08/17/positive2/",
+      "download": "https://peritune.com/music/PerituneMaterial_Positive2.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "PeriTune",
+      "source_sha256": "562ff3b1709fadea885b71a160ba6871a96c592b9251bcb18ab7b0d701e0fa6e"
+    },
+    {
+      "id": "hold-peritune-ramble",
+      "title": "Ramble",
+      "source": "https://peritune.com/blog/2015/10/09/ramble/",
+      "download": "https://peritune.com/music/PerituneMaterial_Ramble.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "PeriTune",
+      "source_sha256": "451a1a1a24cc19a91b17d8c0e1936ba9520bcb2e102c1c892fc71090fa49704c"
+    },
+    {
+      "id": "hold-peritune-retroroman-koharu",
+      "title": "RetroRoman Koharu",
+      "source": "https://peritune.com/blog/2022/03/02/retroroman_koharu/",
+      "download": "https://peritune.com/music/PerituneMaterial_RetroRoman_Koharu.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "8f9af6afacb8556ea43d20299ee7383db026051d9279f96ea41e9900d5aa7de8"
+    },
+    {
+      "id": "hold-peritune-royal-baroque",
+      "title": "Royal Baroque",
+      "source": "https://peritune.com/blog/2019/02/04/royal_baroque/",
+      "download": "https://peritune.com/music/PerituneMaterial_Royal_Baroque.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "PeriTune",
+      "source_sha256": "c91d6d84c415c19f3ffbcc038e3d42bc773fb37ab62712765588547bea1bb494"
+    },
+    {
+      "id": "hold-peritune-sakuya",
+      "title": "Sakuya",
+      "source": "https://peritune.com/blog/2015/11/21/sakuya/",
+      "download": "https://peritune.com/music/PerituneMaterial_Sakuya.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "PeriTune",
+      "source_sha256": "cb6d7fb0f6fe051b6b7164075b5267c15e89a3c0cc824f3928cc82324f493201"
+    },
+    {
+      "id": "hold-peritune-shenxian",
+      "title": "Shenxian",
+      "source": "https://peritune.com/blog/2020/06/05/shenxian/",
+      "download": "https://peritune.com/music/PerituneMaterial_Shenxian.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "be59e8f4180dcb8a70b432ec10caa6ca90e71d812fb4b4c2e444ef34c1cee9bf"
+    },
+    {
+      "id": "hold-peritune-sugar-sprinkle",
+      "title": "Sugar Sprinkle",
+      "source": "https://peritune.com/blog/2024/04/11/sugar_sprinkle/",
+      "download": "https://peritune.com/music/PeriTune_Sugar_Sprinkle.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "225108f18a39b7e50c05b5ca8e5db6315275291e9d3f64410e6bbd574083e1fb"
+    },
+    {
+      "id": "hold-peritune-sunbathing",
+      "title": "Sunbathing",
+      "source": "https://peritune.com/blog/2015/11/03/sunbathing/",
+      "download": "https://peritune.com/music/PerituneMaterial_Sunbathing.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "PeriTune",
+      "source_sha256": "6fff91a4c1e221cf56a80fe0a876566424f94330b43ac753851c9bd13ec2b8f3"
+    },
+    {
+      "id": "hold-peritune-sweet",
+      "title": "Sweet",
+      "source": "https://peritune.com/blog/2016/06/28/sweet/",
+      "download": "https://peritune.com/music/PerituneMaterial_Sweet.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "PeriTune",
+      "source_sha256": "01cc25c2a2975264e92807223dea92007f16a4a359e9c4376cb5f38ebdae170d"
+    },
+    {
+      "id": "hold-peritune-taohua",
+      "title": "Taohua",
+      "source": "https://peritune.com/blog/2021/03/03/taohua/",
+      "download": "https://peritune.com/music/PerituneMaterial_Taohua.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "f906333bc846fad4853f55a1969156355cdec9ba9e8a6e5615fc2a9fa916c0a6"
+    },
+    {
+      "id": "hold-peritune-toys-factory",
+      "title": "Toys Factory",
+      "source": "https://peritune.com/blog/2022/05/14/toys_factory/",
+      "download": "https://peritune.com/music/PerituneMaterial_Toys_Factory.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "c557f5afdde34f2199cb14ae7361590be61247036f1394edb569c0439854a855"
+    },
+    {
+      "id": "hold-peritune-verdure",
+      "title": "Verdure",
+      "source": "https://peritune.com/blog/2016/06/22/verdure/",
+      "download": "https://peritune.com/music/PerituneMaterial_Verdure.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "PeriTune",
+      "source_sha256": "af70acf5040ff4601025cca788371235083ad750dabc815e823088f15b047c49"
+    },
+    {
+      "id": "hold-peritune-village-fete",
+      "title": "Village Fete",
+      "source": "https://peritune.com/blog/2024/04/12/village_fete/",
+      "download": "https://peritune.com/music/PeriTune_Village_Fete.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "6e9528b5271a00bc5da2571fa1f749845c84898f88436ca723d1145ef8645c76"
+    },
+    {
+      "id": "hold-peritune-winds-embrace",
+      "title": "Winds Embrace",
+      "source": "https://peritune.com/blog/2024/12/03/winds_embrace/",
+      "download": "https://peritune.com/music/Peritune_Winds_Embrace.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "spring"
+      ],
+      "source_sha256": "0dfd4720aaad5eb77f4279e018e6d0f66cf0e3b37157a4e14323a8c6b799d1b2"
+    },
+    {
+      "id": "hold-buckley-amberlight",
+      "title": "Amberlight",
+      "source": "https://www.scottbuckley.com.au/library/amberlight/",
+      "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2025/03/Amberlight.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "3cce8ecd622a870c833b3688658b10f8ebab4f621e7953b57f6d69e6e4bcf023",
+      "credit_note": "'Amberlight' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-an-unexpected-party",
+      "title": "An Unexpected Party",
+      "source": "https://www.scottbuckley.com.au/library/an-unexpected-party/",
+      "download": "https://www.scottbuckley.com.au/wp-content/audio/sb_anunexpectedparty.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "4d877c2dd3f52f3e207aebdaf79729b27655d60ed2fcaca03b5da1cc3f1de1de",
+      "credit_note": "'An Unexpected Party' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-castles-in-the-sky",
+      "title": "Castles in the Sky",
+      "source": "https://www.scottbuckley.com.au/library/castles-in-the-sky/",
+      "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2021/11/sb_castlesinthesky.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "5a3e8e5cb7e848f399f6215c913727d4fa18ad5b25ca8e1a220f9abe6b367f68",
+      "credit_note": "'Castles in the Sky' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-eidolon",
+      "title": "Eidolon",
+      "source": "https://www.scottbuckley.com.au/library/eidolon/",
+      "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2016/01/sb_eidolon.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "be54ff621d53cbca6dc3464428b4677d327a648f96631b80352ee3222a7d24d5",
+      "credit_note": "'Eidolon' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-felicity",
+      "title": "Felicity",
+      "source": "https://www.scottbuckley.com.au/library/felicity/",
+      "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2021/03/sb_felicity.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "054dcaafd60653b9b562941c478f762ace27d7620e11f1b83f95271756aedb4a",
+      "credit_note": "'Felicity' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-glow",
+      "title": "Glow",
+      "source": "https://www.scottbuckley.com.au/library/glow/",
+      "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2022/02/Glow.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "c35662d307b9890139e580eca66e863632bfcf7ac141b0164b67d586040e2088",
+      "credit_note": "'Glow' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-high-games",
+      "title": "High Games",
+      "source": "https://www.scottbuckley.com.au/library/high-games/",
+      "download": "https://www.scottbuckley.com.au/wp-content/audio/iha/sb_iha_highgames.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "b5d8cf65e1ea7f72ed01324b61bb6a8a2bfe8c36cb28fde9c6da1b7cde5db493",
+      "credit_note": "'High Games' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-life-in-silico",
+      "title": "Life in Silico",
+      "source": "https://www.scottbuckley.com.au/library/life-in-silico/",
+      "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2021/07/sb_lifeinsilico.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "63c98d71edb0071e143fc68b529cedac43b3f3eb9ebf9737b9f701d610db8f86",
+      "credit_note": "'Life in Silico' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-luminance",
+      "title": "Luminance",
+      "source": "https://www.scottbuckley.com.au/library/luminance/",
+      "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2020/07/sb_luminance.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "a3b1a1fde9beb11359270f7e1857eeb946e315f9925535fbd5643e9219d9d38a",
+      "credit_note": "'Luminance' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-new-beginnings",
+      "title": "New Beginnings",
+      "source": "https://www.scottbuckley.com.au/library/new-beginnings/",
+      "download": "https://www.scottbuckley.com.au/wp-content/audio/iha/sb_iha_newbeginnings.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "ed92c4be9e1c10e89c845d149958847c0a1d6b40db5383a1c927ac591fd58e51",
+      "credit_note": "'New Beginnings' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-quirky-lane",
+      "title": "Quirky Lane",
+      "source": "https://www.scottbuckley.com.au/library/quirky-lane/",
+      "download": "https://www.scottbuckley.com.au/wp-content/audio/iha/sb_iha_quirkylane.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "d3486d33f973e27cac0b959fa95a15c5150ee14f71cea6f6493f72cf6b024931",
+      "credit_note": "'Quirky Lane' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-simplicity",
+      "title": "Simplicity",
+      "source": "https://www.scottbuckley.com.au/library/simplicity/",
+      "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2024/03/Simplicity.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "71cfdd6d81765a0624f6b48704a26cfbeb095f83190c1d52d9fcfba3fe1afb0b",
+      "credit_note": "'Simplicity' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-wanderlust",
+      "title": "Wanderlust",
+      "source": "https://www.scottbuckley.com.au/library/wanderlust/",
+      "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2020/08/sb_wanderlust.mp3",
+      "seasons": [
+        "spring"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "1dda9c6a8ca852e1a75d043b0aeaf5e86f39fadd1c2cf6c896303992d01c51be",
+      "credit_note": "'Wanderlust' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-nakarada-banjo-fever",
+      "title": "Banjo Fever",
+      "source": "https://creatorchords.com/music/banjo-fever/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Banjo_Fever.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "Alexander Nakarada",
+      "source_sha256": "f545da589eadc4c341f80ce8c8e8fd07137f7a39392e70ebb4e927c9b1806de1",
+      "credit_note": "Music: Banjo Fever by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hold-nakarada-carolina-sunshine",
+      "title": "Carolina Sunshine",
+      "source": "https://creatorchords.com/music/carolina-sunshine/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Carolina_Sunshine.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "Alexander Nakarada",
+      "source_sha256": "2478f18efc1d7d48d4f61a571630525efcfaa60a9cb4b6e080abd16013e4a85a",
+      "credit_note": "Music: Carolina Sunshine by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hold-nakarada-celebration",
+      "title": "Celebration",
+      "source": "https://creatorchords.com/music/celebration/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Celebration.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "Alexander Nakarada",
+      "source_sha256": "8c988b62c10c3089fb0e846107648fea59ff7f7c119f8a44ef02da5019091ab2",
+      "credit_note": "Music: Celebration by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hold-nakarada-follow-the-sun",
+      "title": "Follow The Sun",
+      "source": "https://creatorchords.com/music/follow-the-sun/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Follow_The_Sun.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "Alexander Nakarada",
+      "source_sha256": "5ba6ad3f45f0dbcef8b6b551475ffbfb42caf2cadf304a7c40c400ab99daa88e",
+      "credit_note": "Music: Follow The Sun by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hold-nakarada-lively-tavern",
+      "title": "Lively Tavern",
+      "source": "https://creatorchords.com/music/lively-tavern/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Lively_Tavern.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "Alexander Nakarada",
+      "source_sha256": "f49488c7eef3f87a965dec52000a25340414de5f60fd9c3c1623cf5bed5caf32",
+      "credit_note": "Music: Lively Tavern by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hold-nakarada-midsummer-magic",
+      "title": "Midsummer Magic",
+      "source": "https://creatorchords.com/music/midsummer-magic/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Midsummer_Magic.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "Alexander Nakarada",
+      "source_sha256": "769c50b11b7203d8c1eb64d0c0b08d03eebe73d5f6cd011145db524716a60e8a",
+      "credit_note": "Music: Midsummer Magic by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hold-nakarada-tavern-tales",
+      "title": "Tavern Tales",
+      "source": "https://creatorchords.com/music/tavern-tales/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Tavern_Tales.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "Alexander Nakarada",
+      "source_sha256": "ef753383736b7ba0fc46a359a64052d886859e6b229a9a5bee3151c0c65a1bf0",
+      "credit_note": "Music: Tavern Tales by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hold-nakarada-the-streets-of-prague",
+      "title": "The Streets of Prague",
+      "source": "https://creatorchords.com/music/the-streets-of-prague/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/The_Streets_of_Prague.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "Alexander Nakarada",
+      "source_sha256": "89fd75bdd8be543aa53715ef286440d58767b26bdd77ece65501f22d1e9cb086",
+      "credit_note": "Music: The Streets of Prague by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hold-nakarada-townsong",
+      "title": "Townsong",
+      "source": "https://creatorchords.com/music/townsong/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Townsong.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "Alexander Nakarada",
+      "source_sha256": "44cd85056f2c82dcd03c7c3b60e914f3b3a6fd2305d23af38c9a32ce1b5c70af",
+      "credit_note": "Music: Townsong by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hold-nakarada-we-set-up-camp-here",
+      "title": "We Set Up Camp Here",
+      "source": "https://creatorchords.com/music/we-set-up-camp-here/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/We_Set_Up_Camp_Here.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "Alexander Nakarada",
+      "source_sha256": "cd068f3f395c5e21f1b8247ba8c8d7ce11d4503c853f5ff3ada97f38b0ddaa95",
+      "credit_note": "Music: We Set Up Camp Here by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hold-bartmann-back-on-the-wagon",
+      "title": "Back on the Wagon",
+      "artist": "John Bartmann",
+      "license": "CC BY 4.0",
+      "source": "https://freemusicarchive.org/music/John_Bartmann/western-skies/back-on-the-wagon/",
+      "download": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/jxKbScPtDYN8zmKhefOD3mtIwoQ9e08HGdISKWZf.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "f4e702aaf150dd072594a2ea99725bd456716a778e7430699fee593a768d2de7",
+      "credit_note": "Western Skies album licence and credit: https://freemusicarchive.org/music/John_Bartmann/western-skies/"
+    },
+    {
+      "id": "hold-bartmann-balkan-gypsy-party",
+      "title": "Balkan Gypsy Party",
+      "artist": "John Bartmann",
+      "license": "CC0 1.0",
+      "source": "https://freemusicarchive.org/music/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/balkan-gypsy-party/",
+      "download": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/ccCommunity/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/John_Bartmann_-_06_-_Balkan_Gypsy_Party.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "818a27b6158b402cf8000b516c9cdbbf2a8056661406f9bd6cb5721508550a61"
+    },
+    {
+      "id": "hold-bartmann-bouncy-gypsy-beats",
+      "title": "Bouncy Gypsy Beats",
+      "artist": "John Bartmann",
+      "license": "CC0 1.0",
+      "source": "https://freemusicarchive.org/music/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/bouncy-gypsy-beats/",
+      "download": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/ccCommunity/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/John_Bartmann_-_03_-_Bouncy_Gypsy_Beats.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "59bc640506ebbf88da85f8debfe2fb378d430b33023e80145d8d0e0164e9e13e"
+    },
+    {
+      "id": "hold-bartmann-heart-of-the-old-country",
+      "title": "Heart of the Old Country",
+      "artist": "John Bartmann",
+      "license": "CC BY 4.0",
+      "source": "https://freemusicarchive.org/music/John_Bartmann/western-skies/heart-of-the-old-country/",
+      "download": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/facHxufhlXLlR1iZDexCU6LjTF1V6aApx3SvIwPw.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "12b4bfa21925cf8c964fac33e12738e5eec012b570f5e60cb01c02e6704ad44b",
+      "credit_note": "Western Skies album licence and credit: https://freemusicarchive.org/music/John_Bartmann/western-skies/"
+    },
+    {
+      "id": "hold-jonathan-shaw-market-on-the-sea",
+      "title": "Market on the Sea",
+      "artist": "Jonathan Shaw",
+      "license": "CC BY 3.0",
+      "source": "https://opengameart.org/content/market-on-the-sea-rpg-orchestral-essentials-village-music",
+      "download": "https://opengameart.org/sites/default/files/market_on_the_sea_mp3.zip",
+      "source_sha256": "5e5234c7a7b40d48e3c60a91b324f2a0bdcb89028b6bc95bcd686ae49c387d7a",
+      "archive_member": "Market on the Sea - MP3.mp3",
+      "credit_note": "\"Market on the Sea\" composed by Jonathan Shaw (www.jshaw.co.uk).",
+      "seasons": [
+        "summer"
+      ]
+    },
+    {
+      "id": "hold-peritune-amenoshita3",
+      "title": "Amenoshita3",
+      "source": "https://peritune.com/blog/2020/08/13/amenoshita3/",
+      "download": "https://peritune.com/music/PerituneMaterial_Amenoshita3.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "0e56f6867f396ae7239c9d357df555d3b7f05fc8e668233d855700ebdc62cc61"
+    },
+    {
+      "id": "hold-peritune-ametsuchi",
+      "title": "Ametsuchi",
+      "source": "https://peritune.com/blog/2018/10/01/ametsuchi/",
+      "download": "https://peritune.com/music/PerituneMaterial_Ametsuchi.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "PeriTune",
+      "source_sha256": "c17eb0bf7dc6b23417d05628b26221ec51f66d1b35b25cb41d88363cfded3c3e"
+    },
+    {
+      "id": "hold-peritune-ancient-gust",
+      "title": "Ancient Gust",
+      "source": "https://peritune.com/blog/2026/02/06/ancient_gust/",
+      "download": "https://peritune.com/music/Peritune_Ancient_Gust.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "41705d44914364d5bbbc94151bc01f5399f98a5f1bd72c6014de76fd0b2c4107"
+    },
+    {
+      "id": "hold-peritune-beach2",
+      "title": "Beach2",
+      "source": "https://peritune.com/blog/2020/08/20/beach2/",
+      "download": "https://peritune.com/music/PerituneMaterial_Beach2.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "bb0844455ddd9ce9ef0a3045ea2d44443f1c4514949fa4e0aecc2077071cbaeb"
+    },
+    {
+      "id": "hold-peritune-chinatown-healing",
+      "title": "Chinatown Healing",
+      "source": "https://peritune.com/blog/2017/06/22/chinatown/",
+      "download": "https://peritune.com/music/PerituneMaterial_Chinatown_Healing.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "PeriTune",
+      "source_sha256": "a53ab9cdc2e7bf1279591e5c92f0ad50d27d98415fbc70ca00c7e288d32f0787"
+    },
+    {
+      "id": "hold-peritune-clay-and-spice",
+      "title": "Clay and Spice",
+      "source": "https://peritune.com/blog/2025/04/13/clay_and_spice/",
+      "download": "https://peritune.com/music/Peritune_Clay_and_Spice.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "fb95420fc3e17bcb551c606ecd1888273d38549d22973b105064886f389140f1"
+    },
+    {
+      "id": "hold-peritune-coffee-lounge",
+      "title": "Coffee Lounge",
+      "source": "https://peritune.com/blog/2016/08/17/coffee_lounge/",
+      "download": "https://peritune.com/music/PerituneMaterial_Coffee_Lounge.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "PeriTune",
+      "source_sha256": "84855c6a7ea5a7d72ae5d451a0ae8ea0afb102a8c7e410a2570e781f1e071320"
+    },
+    {
+      "id": "hold-peritune-dia-scriost",
+      "title": "Dia Scriost",
+      "source": "https://peritune.com/blog/2023/06/09/dia_scriost/",
+      "download": "https://peritune.com/music/Peritune_Dia_Scriost.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "944c218e2b157563e57411e972460a75b305ed6597e4539729f6cb1016900266"
+    },
+    {
+      "id": "hold-peritune-exotic",
+      "title": "Exotic",
+      "source": "https://peritune.com/blog/2017/03/19/exotic/",
+      "download": "https://peritune.com/music/PerituneMaterial_Exotic.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "PeriTune",
+      "source_sha256": "b6d4822425b93cf787503aa4cd5dd784e1b981ebc74afcaf2df6ffed54d4f8d2"
+    },
+    {
+      "id": "hold-peritune-folk-chinese",
+      "title": "Folk Chinese",
+      "source": "https://peritune.com/blog/2018/01/14/folk_chinese/",
+      "download": "https://peritune.com/music/PerituneMaterial_Folk_Chinese.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "PeriTune",
+      "source_sha256": "deaf0c9efe47e7ef7fd1986bebfe02db33250b5bae7c440005a4099049c3bcee"
+    },
+    {
+      "id": "hold-peritune-folk-dance",
+      "title": "Folk Dance",
+      "source": "https://peritune.com/blog/2016/10/04/folk_dance/",
+      "download": "https://peritune.com/music/PerituneMaterial_Folk_Dance.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "PeriTune",
+      "source_sha256": "f576726092eba55a4d6e8a39bd37653e688a8bac8d33f63d2df0e6ab0a06f9a3"
+    },
+    {
+      "id": "hold-peritune-folk-roma2",
+      "title": "Folk Roma2",
+      "source": "https://peritune.com/blog/2021/11/18/folk_roma2/",
+      "download": "https://peritune.com/music/PerituneMaterial_Folk_Roma2.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "18c69e396d9e510a91a000a4d70ede49ec6881ae0845537a8e1308c8fae2da27"
+    },
+    {
+      "id": "hold-peritune-kitten-s-caprice",
+      "title": "Kitten's Caprice",
+      "source": "https://peritune.com/blog/2024/04/18/kittens-caprice/",
+      "download": "https://peritune.com/music/Peritune_Kittens_Caprice.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "94f34f2ff5da03477900afb73d51fab67100358fb759260fe4d9906256fc861f"
+    },
+    {
+      "id": "hold-peritune-numina",
+      "title": "Numina",
+      "source": "https://peritune.com/blog/2019/09/23/numina/",
+      "download": "https://peritune.com/music/PerituneMaterial_Numina.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "PeriTune",
+      "source_sha256": "7915456a3e0cec996f3a05801729eb529d583131771bc8b5303e7edf59f5f0ee"
+    },
+    {
+      "id": "hold-peritune-ohayashi2",
+      "title": "Ohayashi2",
+      "source": "https://peritune.com/blog/2020/09/13/ohayashi2/",
+      "download": "https://peritune.com/music/PerituneMaterial_Ohayashi2A.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "ee37fa0de14a2660a3e760fd1aac6fdfc88735d00921b342e059151f0d4ff3e2"
+    },
+    {
+      "id": "hold-peritune-radiant-sunshine",
+      "title": "Radiant Sunshine",
+      "source": "https://peritune.com/blog/2023/05/31/radiant_sunshine/",
+      "download": "https://peritune.com/music/Peritune_Radiant_Sunshine.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "8b915861a6f42f89c53448791481e297943dd2971cf45ea472c4d13f7b299716"
+    },
+    {
+      "id": "hold-peritune-resort5",
+      "title": "Resort5",
+      "source": "https://peritune.com/blog/2021/08/09/resort5/",
+      "download": "https://peritune.com/music/PerituneMaterial_Resort5.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "14da908069deb292b1e6dfad51a4ff5e4fd3d2b30f2935f2a0c5fea5b02f8500"
+    },
+    {
+      "id": "hold-peritune-retroroman-march",
+      "title": "RetroRoman March",
+      "source": "https://peritune.com/blog/2022/01/11/retroroman_march/",
+      "download": "https://peritune.com/music/PerituneMaterial_RetroRoman_March.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "87345b8b711983d0c16db3c8167b94e39fa39945af1152ad5819e0be16d104d5"
+    },
+    {
+      "id": "hold-peritune-seanchas",
+      "title": "Seanchas",
+      "source": "https://peritune.com/blog/2015/10/03/seanchas/",
+      "download": "https://peritune.com/music/PerituneMaterial_Seanchas.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "PeriTune",
+      "source_sha256": "7865a150f2ce4230785e395a0bacca995d71400c2b3353f879e46b3bcf51d1b6"
+    },
+    {
+      "id": "hold-peritune-sunlit-cafe",
+      "title": "Sunlit Café",
+      "source": "https://peritune.com/blog/2025/03/07/sunlit_cafe/",
+      "download": "https://peritune.com/music/Peritune_Sunlit_Cafe.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "43a3aace3c782423d35d3d4699ef4189796499677beebd70ef31c22016c747c4"
+    },
+    {
+      "id": "hold-peritune-taishoroman-theme",
+      "title": "TaishoRoman Theme",
+      "source": "https://peritune.com/blog/2020/09/08/taishoroman_theme/",
+      "download": "https://peritune.com/music/PerituneMaterial_TaishoRoman_Theme.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "summer"
+      ],
+      "source_sha256": "ff4ff61bc5fc5351dc03ea8beb9a5609c5138c67ae4cd5979ccf56f33577b8c8"
+    },
+    {
+      "id": "hold-peritune-tango-romantic",
+      "title": "Tango Romantic",
+      "source": "https://peritune.com/blog/2018/05/10/tango_romantic/",
+      "download": "https://peritune.com/music/PerituneMaterial_Tango_Romantic.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "license": "CC BY 4.0",
+      "artist": "PeriTune",
+      "source_sha256": "8572a36c8475c4513cb8943c4af334fd74ab2fc227f4ec193efb0cb967f0baca"
+    },
+    {
+      "id": "hold-buckley-bring-me-the-sky",
+      "title": "Bring Me The Sky",
+      "source": "https://www.scottbuckley.com.au/library/bring-me-the-sky/",
+      "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2021/10/sb_bringmethesky.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "e51fc7e5e507152030fa3b0be53c27d1c6221a6370c8a32687745b91b467e757",
+      "credit_note": "'Bring Me The Sky' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-clear-skies",
+      "title": "Clear Skies",
+      "source": "https://www.scottbuckley.com.au/library/clear-skies/",
+      "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2024/02/ClearSkies.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "0b71c4460054e26f3a98cfe3477f3f967b8d5e4df0da1440ccc40d2a01eb31ab",
+      "credit_note": "'Clear Skies' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-freedom",
+      "title": "Freedom",
+      "source": "https://www.scottbuckley.com.au/library/freedom/",
+      "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2019/02/sb_freedom.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "3ede53066c7ad33e242f2c883482b08351cedcf839e150f5b162d8d7f35b2693",
+      "credit_note": "'Freedom' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-homeward",
+      "title": "Homeward",
+      "source": "https://www.scottbuckley.com.au/library/homeward/",
+      "download": "https://www.scottbuckley.com.au/wp-content/audio/sb_homeward.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "0e72f00a6133110054022e82e4617434d863e11e11e53db6ec288b02f002356a",
+      "credit_note": "'Homeward' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-journeys",
+      "title": "Journeys",
+      "source": "https://www.scottbuckley.com.au/library/journeys/",
+      "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2016/09/sb_journeys.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "86c70eeb02654b46771da58a8adced30fe8d512b6e09c529d27fe615cbe07529",
+      "credit_note": "'Journeys' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-jubilee",
+      "title": "Jubilee",
+      "source": "https://www.scottbuckley.com.au/library/jubilee/",
+      "download": "https://www.scottbuckley.com.au/wp-content/audio/sb_jubilee.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "fff65631aab1c712b9d5d77ba96c68ba04bd00c24ce0b09dc387ed9cd0463671",
+      "credit_note": "'Jubilee' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-latin-dish-pigs",
+      "title": "Latin Dish Pigs",
+      "source": "https://www.scottbuckley.com.au/library/latin-dish-pigs/",
+      "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2013/07/LatinDishPigs.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "e81e190736c129a08e9adaecd5d167fce7b1ff8bc9fa0bd366c7d881917318dc",
+      "credit_note": "'Latin Dish Pigs' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-mr-lonogan",
+      "title": "Mr Lonogan",
+      "source": "https://www.scottbuckley.com.au/library/mr-lonogan/",
+      "download": "https://www.scottbuckley.com.au/wp-content/audio/iha/sb_iha_mrlonogan.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "b59a981c399541a44dacef13a66c80734211d4c76b964a2885a0fcce1c798f86",
+      "credit_note": "'Mr Lonogan' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-patagonia",
+      "title": "Patagonia",
+      "source": "https://www.scottbuckley.com.au/library/patagonia/",
+      "download": "https://www.scottbuckley.com.au/wp-content/audio/sb_patagonia.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "531769b290c4fb779dc7c31a8ecba95ca8be8885fa42dc771a1e115546c11488",
+      "credit_note": "'Patagonia' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-solstice",
+      "title": "Solstice",
+      "source": "https://www.scottbuckley.com.au/library/solstice/",
+      "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2017/08/sb_solstice.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "2a8ec70a5d907d1381b468a9b8fe566a810fcfa08a0d86f9773c0567baee4094",
+      "credit_note": "'Solstice' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-three-sheets-to-the-wind",
+      "title": "Three Sheets to the Wind",
+      "source": "https://www.scottbuckley.com.au/library/three-sheets-to-the-wind/",
+      "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2023/03/ThreeSheetsToTheWind.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "bace0727baafbd9274a58ce08c2b07b04e53c85265c3993d990f37792cd11401",
+      "credit_note": "'Three Sheets to the Wind' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-tomorrow",
+      "title": "Tomorrow",
+      "source": "https://www.scottbuckley.com.au/library/tomorrow/",
+      "download": "https://www.scottbuckley.com.au/wp-content/audio/sb_tomorrow.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "d2af250a3756b827b45e3b463486c09b2d314de02876b3489e4423e8caeb2da7",
+      "credit_note": "'Tomorrow' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-buckley-wonderful",
+      "title": "Wonderful",
+      "source": "https://www.scottbuckley.com.au/library/wonderful/",
+      "download": "https://www.scottbuckley.com.au/wp-content/audio/sb_wonderful.mp3",
+      "seasons": [
+        "summer"
+      ],
+      "artist": "Scott Buckley",
+      "license": "CC BY 4.0",
+      "source_sha256": "b1ae020dc9c45060f4ef282878b4a474b7216419f98d7c1ab3bbc0fec4451ea1",
+      "credit_note": "'Wonderful' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
+    },
+    {
+      "id": "hold-starting-out-waltz-vivace",
+      "title": "Starting Out Waltz Vivace",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2100024",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Starting%20Out%20Waltz%20Vivace.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "2f438a2f8cf7e15c8737a3876a82d1fa4b4bcf0f680bfaeb4a59cd9afc494bc0"
+    },
+    {
+      "id": "hold-holy-place2",
+      "title": "Holy Place2",
+      "artist": "PeriTune",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://peritune.com/blog/2019/04/23/holy_place2/",
+      "download": "https://peritune.com/music/PerituneMaterial_Holy_Place2.mp3",
+      "source_sha256": "2d448b315e3c5454e4e2e0a2825b06fe137d030b2b2a458d3ba0c11c57dab348"
+    },
+    {
+      "id": "hold-aquarium",
+      "title": "Aquarium",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900026",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Aquarium.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "credit_note": "Aquarium from The Carnival of the Animals, composed by Camille Saint-Saëns and arranged by Kevin MacLeod.",
+      "source_sha256": "1f52f8d577c4ff6cc56c9acef25793c1d15c614dd2625f48772a9f4f63e8583d"
+    },
+    {
+      "id": "hold-ashton-manor",
+      "title": "Ashton Manor",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300043",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ashton%20Manor.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "95ce83d7fd5dbec0c472ed043d5e20cd1a5c03fefcb7a151e017ddbdc4f5bbaa"
+    },
+    {
+      "id": "hold-divertimento-k131",
+      "title": "Divertimento K131",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100533",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Divertimento%20K131.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "credit_note": "Wolfgang Amadeus Mozart’s Divertimento K. 131, arranged by Kevin MacLeod.",
+      "source_sha256": "ee64a4ef7dff03ae4699dbc5ee4f2853e771f45e635c7eb5a90dc3870ef31d1d"
+    },
+    {
+      "id": "hold-vulcan",
+      "title": "Vulcan",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100525",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Vulcan.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "e6291d744dd23a7f5c51a02fa1f6992a69f2816cb998c6709fd29d9060eaa69a"
+    },
+    {
+      "id": "hold-nothing-broken",
+      "title": "Nothing Broken",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100509",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Nothing%20Broken.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "7f56e49a263e3a91736d65c8341f079f49907a7af9023fb011ab038162f4053d"
+    },
+    {
+      "id": "hold-brandenburg-concerto-no-4-in-g-movement-i-allegro-bwv-1049",
+      "title": "Brandenburg Concerto No. 4 in G, Movement I (Allegro), BWV 1049",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100303",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Brandenburg%20No4-1%20BWV1049.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "credit_note": "Johann Sebastian Bach, Brandenburg Concerto No. 4 in G, BWV 1049, performed by Kevin MacLeod. Recording copyright 2005.",
+      "source_sha256": "1a184c1c94c5f8295579da8a98317839527d3710362e40cf06c0eaa8fb508ef7"
+    },
+    {
+      "id": "hold-sheep-may-safely-graze-bwv-208",
+      "title": "Sheep May Safely Graze - BWV 208",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100079",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sheep%20May%20Safely%20Graze%20-%20BWV%20208.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "credit_note": "Johann Sebastian Bach, BWV 208, arranged by Kevin MacLeod. Recording copyright 2004.",
+      "source_sha256": "323ac35136038f8a5d7f4c1036d6b742d43718fca6d2cecd84b23285cf913ca6"
+    },
+    {
+      "id": "hold-mischief-maker",
+      "title": "Mischief Maker",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700009",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mischief%20Maker.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "efc8109e080430f026b77dbbe2031e223e861fe195357cd113b15b14d948fb1f"
+    },
+    {
+      "id": "hold-shenyang",
+      "title": "Shenyang",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600066",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Shenyang.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "1cf2e0f57f820d82e9066ba4dca076735aedd512bc1909fdaa2e0065bd866786"
+    },
+    {
+      "id": "hold-meanwhile-in-bavaria",
+      "title": "Meanwhile in Bavaria",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500057",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Meanwhile%20in%20Bavaria.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "6e2a85a67d3b469e3cb2d3830c3ce69caea2344da46de2760f1d83d58b061c43"
+    },
+    {
+      "id": "hold-tango-de-manzana",
+      "title": "Tango de Manzana",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100404",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Tango%20de%20Manzana.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "2a26c442ae7e09e2023618c514795518887109591960b5072024bc483c7e9634"
+    },
+    {
+      "id": "hold-double-polka",
+      "title": "Double Polka",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100253",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Double%20Polka.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "01d344ae057d9f3ab553a8d3bee497fad3237de3d125011ddd8e28345423bfc4"
+    },
+    {
+      "id": "hold-four-beers-polka",
+      "title": "Four Beers' Polka",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100225",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Four%20Beers%20Polka.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "98c02099456dae508533ecba2673267d600c9f0fe65a1cb52343daf94fb41eef"
+    },
+    {
+      "id": "hold-jonathan-shaw-a-tale-of-peace",
+      "title": "A Tale of Peace",
+      "artist": "Jonathan Shaw",
+      "license": "CC BY 3.0",
+      "source": "https://opengameart.org/content/a-tale-of-peace-rpg-orchestral-essentials-peace-music",
+      "download": "https://opengameart.org/sites/default/files/a_tale_of_peace_mp3.zip",
+      "source_sha256": "fd0fe4927a974125b433c8c217a3f6e21a530213c773d433c5a8418b939d9579",
+      "archive_member": "A Tale of Peace - MP3.mp3",
+      "credit_note": "\"A Tale of Peace\" composed by Jonathan Shaw (www.jshaw.co.uk).",
+      "seasons": [
+        "autumn"
+      ]
+    },
+    {
+      "id": "hold-harvest",
+      "title": "Harvest",
+      "artist": "PeriTune",
+      "source": "https://peritune.com/blog/2015/11/25/harvest/",
+      "download": "https://peritune.com/music/PerituneMaterial_Harvest.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "d060250a51b30830b1aa2f1c06020da5984d5a68a18e8259c8ddb0bc6bc1ba85"
+    },
+    {
+      "id": "hold-market",
+      "title": "Market",
+      "artist": "PeriTune",
+      "source": "https://peritune.com/blog/2018/08/26/market/",
+      "download": "https://peritune.com/music/PerituneMaterial_Market.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "2d8aeeda75b73ca908a5aa3af919cd7c122a5f19473a30d033f0070b0a586345"
+    },
+    {
+      "id": "hold-tea-party",
+      "title": "Tea party",
+      "artist": "PeriTune",
+      "source": "https://peritune.com/blog/2016/06/15/tea-party/",
+      "download": "https://peritune.com/music/PerituneMaterial_Tea_party.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "cdc3865b1905722bb2f38b7bb2c7fb81e089e8ddad8c32d096fe6120b6c762d4"
+    },
+    {
+      "id": "hold-bazaar",
+      "title": "Bazaar",
+      "artist": "PeriTune",
+      "source": "https://peritune.com/blog/2016/09/29/bazaar/",
+      "download": "https://peritune.com/music/PerituneMaterial_Bazaar.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "5c348dc83d306b7ad6bf2e06e0e33f9a5372cbdc71d1f47cfc52c146f2697fbb"
+    },
+    {
+      "id": "hold-cafe-musette",
+      "title": "Cafe Musette",
+      "artist": "PeriTune",
+      "source": "https://peritune.com/blog/2019/02/10/cafe_musette/",
+      "download": "https://peritune.com/music/PerituneMaterial_Cafe_Musette.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "2977163746bc26cadf0b2a057f3dbd7e8e1fc492d30415278108516536a90f78"
+    },
+    {
+      "id": "hold-soft-day",
+      "title": "Soft Day",
+      "artist": "PeriTune",
+      "source": "https://peritune.com/blog/2019/01/27/soft_day/",
+      "download": "https://peritune.com/music/PerituneMaterial_Soft_Day.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "47e1b532f7451ca6d56446bb424485ca2c70d68a16d667f16bfc7f7ffee74f99"
+    },
+    {
+      "id": "hold-sketch-forest",
+      "title": "Sketch Forest",
+      "artist": "PeriTune",
+      "source": "https://peritune.com/blog/2019/02/20/sketch_forest/",
+      "download": "https://peritune.com/music/PerituneMaterial_Sketch_Forest.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "e247f215cf4ae813d131904a35a7e4ed1be21087a866fa2643b7ede4904c2c82"
+    },
+    {
+      "id": "hold-soft-day2",
+      "title": "Soft Day2",
+      "artist": "PeriTune",
+      "source": "https://peritune.com/blog/2019/04/25/soft_day2/",
+      "download": "https://peritune.com/music/PerituneMaterial_Soft_Day2.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "60f33380f812a5ab9b668dd7a8b20f030df97a734e8247d79576cf8d282534d7"
+    },
+    {
+      "id": "hold-snowy-day",
+      "title": "Snowy Day",
+      "artist": "PeriTune",
+      "source": "https://peritune.com/blog/2015/12/07/snowy-day/",
+      "download": "https://peritune.com/music/PerituneMaterial_Snowy_Day.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "913d52c987e4eaaa5ee8719ce35fe148fbad807e9da788d05a0a98b4d8405033"
+    },
+    {
+      "id": "hold-snowy-day3",
+      "title": "Snowy Day3",
+      "artist": "PeriTune",
+      "source": "https://peritune.com/blog/2018/12/12/snowy_day3/",
+      "download": "https://peritune.com/music/PerituneMaterial_Snowy_Day3.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "05e13cde3df17c17a414c388f93c0aec7956bf69239d1b112f6a83b7fa0d1048"
+    },
+    {
+      "id": "hold-morning-snowfields",
+      "title": "Morning Snowfields",
+      "artist": "PeriTune",
+      "source": "https://peritune.com/blog/2026/01/02/morning_snowfields/",
+      "download": "https://peritune.com/music/Peritune_Morning_Snowfields.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "718f12978e4d19164bc97ac3b4f6754b464dae04354091868ea027e5aa2ffc99"
+    },
+    {
+      "id": "hold-whiteveil-streets",
+      "title": "Whiteveil Streets",
+      "artist": "PeriTune",
+      "source": "https://peritune.com/blog/2025/11/12/whiteveil_streets/",
+      "download": "https://peritune.com/music/Peritune_Whiteveil_Streets.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "dd8e3aed0893bddf2b2cbc8fd38ebeb07195b1dcdfedd0f68cad7923d88a900b"
+    },
+    {
+      "id": "hold-pale-warmth",
+      "title": "Pale Warmth",
+      "artist": "PeriTune",
+      "source": "https://peritune.com/blog/2024/12/05/pale_warmth/",
+      "download": "https://peritune.com/music/Peritune_Pale_Warmth.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "f5ef1f9ec6f05d6eb3461c97dec687d326a0a35c346f1c4da081905ea992e6ce"
+    },
+    {
+      "id": "hold-awayuki",
+      "title": "Awayuki",
+      "artist": "PeriTune",
+      "source": "https://peritune.com/blog/2023/01/07/awayuki/",
+      "download": "https://peritune.com/music/PerituneMaterial_Awayuki.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "9280bbe0370630aa204a988016f6dd0f7ef080649c3793d1c124b9745399509f"
+    },
+    {
+      "id": "hold-snowchill",
+      "title": "SnowChill",
+      "artist": "PeriTune",
+      "source": "https://peritune.com/blog/2022/12/08/snowchill/",
+      "download": "https://peritune.com/music/PerituneMaterial_SnowChill.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "caa4ee502b5f563809bdb213aae56b42818e0f7362c56e62ea48a00ab561849d"
+    },
+    {
+      "id": "hold-frozen-forest",
+      "title": "Frozen Forest",
+      "artist": "PeriTune",
+      "source": "https://peritune.com/blog/2021/11/24/frozen_forest/",
+      "download": "https://peritune.com/music/PerituneMaterial_Frozen_Forest.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "a1b4286c7c0b8b5fede14d3da4f7e6078059f9abed81f10707b32679b6682f15"
+    },
+    {
+      "id": "hold-frozen-fjord",
+      "title": "Frozen Fjord",
+      "artist": "PeriTune",
+      "source": "https://peritune.com/blog/2023/12/31/frozen_fjord/",
+      "download": "https://peritune.com/music/Peritune_Frozen_Fjord.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "f33d7c67d9b1e7fc0710a8112c40791b98d2116f7f99d2d709fe209bc528a676"
+    },
+    {
+      "id": "hold-firststep",
+      "title": "Firststep",
+      "artist": "PeriTune",
+      "source": "https://peritune.com/blog/2019/12/08/firststep/",
+      "download": "https://peritune.com/music/PerituneMaterial_Firststep.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "f45525e9ef6d081fad70a4b2231e425cc5d05180e1f2db48ae467ed27e50000f"
+    },
+    {
+      "id": "hold-wish5",
+      "title": "Wish5",
+      "artist": "PeriTune",
+      "source": "https://peritune.com/blog/2019/05/10/wish5/",
+      "download": "https://peritune.com/music/PerituneMaterial_Wish5.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "2c470aea5e11117778647f59605c77183dbe6ac70f001349a24ca9873642016c"
+    },
+    {
+      "id": "hold-moonlit-overture",
+      "title": "Moonlit Overture",
+      "artist": "PeriTune",
+      "source": "https://peritune.com/blog/2024/01/09/moonlit_overture/",
+      "download": "https://peritune.com/music/Peritune_Moonlit_Overture.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "19d5559fae6c6747c930f11c233a9b6c087ce6d0fb5925ad560f9504c9a8c167"
+    },
+    {
+      "id": "hold-toys-march",
+      "title": "Toys March",
+      "artist": "PeriTune",
+      "source": "https://peritune.com/blog/2016/10/08/toys_march/",
+      "download": "https://peritune.com/music/PerituneMaterial_Toys_March.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "ec0888439f97e6ff11aa48621fa78f1c0ce2b1891997920986acaed779bc792f"
+    },
+    {
+      "id": "hold-toys-march2",
+      "title": "Toys March2",
+      "artist": "PeriTune",
+      "source": "https://peritune.com/blog/2019/12/01/toys_march2/",
+      "download": "https://peritune.com/music/PerituneMaterial_Toys_March2.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "0c0d9b3f1271b9d501159b11a044a2ab6120e38ced5b9e12246e4c430398a7f9"
+    },
+    {
+      "id": "hold-winter-waltz",
+      "title": "Winter Waltz",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/winter-waltz/",
+      "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2024/11/WinterWaltz.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "credit_note": "'Winter Waltz' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+      "source_sha256": "d8e91a139e54a800270289b4c2f6b663c3c10cf5e71e082e9c11933187cce88f"
+    },
+    {
+      "id": "hold-frankincense-and-myrrh",
+      "title": "Frankincense and Myrrh",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/frankincense-and-myrrh/",
+      "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2021/11/FrankincenseAndMyrrh.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "credit_note": "'Frankincense and Myrrh' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+      "source_sha256": "378c3617660c4ca5e904274003a3c10ffd85cd28b604054c4e459244997f9da3"
+    },
+    {
+      "id": "hold-royal-coupling",
+      "title": "Royal Coupling",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900054",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Royal%20Coupling.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "893735fa4e3b0f275a642f5660d3c42402c9ba7bc4d3b2ff9df5c35a2616bbbb"
+    },
+    {
+      "id": "hold-lachaim",
+      "title": "Lachaim",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100412",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lachaim.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "9e2fafd739d3a55fbdd86eaea88581420b2f3e5728044d4bdf8845be34e69272"
+    },
+    {
+      "id": "hold-finding-movement",
+      "title": "Finding Movement",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100693",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Finding%20Movement.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "b8621ea5d156839f3e1b349b6bfd904fdd35c33bf36867cba0e2bdf0307f4019"
+    },
+    {
+      "id": "hold-crinoline-dreams",
+      "title": "Crinoline Dreams",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700073",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crinoline%20Dreams.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "471b2f6128040bcd373802a4ad8a1bf7324bfa0fec9e71b0c8f381dc0331246d"
+    },
+    {
+      "id": "hold-nouvelle-noel",
+      "title": "Nouvelle Noel",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700072",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Nouvelle%20Noel.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "f65bcaaffa386f4b719bc3cfc8c89e5ac19804f2fdeb94940559790c4645bff7"
+    },
+    {
+      "id": "hold-dreamy-flashback",
+      "title": "Dreamy Flashback",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100532",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dreamy%20Flashback.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "e63abdb9bcadadb48945760a06ccd56f7fe17207a940729cb9bc806bac636473"
+    },
+    {
+      "id": "hold-frozen-star",
+      "title": "Frozen Star",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100356",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Frozen%20Star.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "28c7532b808086046f02164807cbcad659db614686f2a49a78d87516fa4d3236"
+    },
+    {
+      "id": "hold-medieval-town",
+      "title": "Medieval Town",
+      "artist": "syncopika",
+      "source": "https://opengameart.org/content/medieval-town",
+      "download": "https://opengameart.org/sites/default/files/022815townbgm.wav",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 3.0",
+      "source_sha256": "e6f8d019cda4fb4cec4d97e19f00bf9709a483e0d09b4f90f2cd53a3032cc75c"
+    },
+    {
+      "id": "hold-the-old-tower-inn",
+      "title": "The Old Tower Inn",
+      "artist": "RandomMind",
+      "source": "https://opengameart.org/content/medieval-the-old-tower-inn",
+      "download": "https://opengameart.org/sites/default/files/The_Old_Tower_Inn.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC0 1.0",
+      "source_sha256": "3fe4070015b880b591c79a7fca31156a0083a8768d88a39da39ab6c54f2f014d"
+    },
+    {
+      "id": "hold-medieval-rondo",
+      "title": "Medieval Rondo",
+      "artist": "Marcelo Fernández",
+      "source": "https://opengameart.org/content/medieval-rondo",
+      "download": "https://opengameart.org/sites/default/files/Medieval%20Rondo.ogg",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 3.0",
+      "credit_note": "Music by Marcelo Fernandez (soundcloud.com/marcelo-fernandez3).",
+      "source_sha256": "122facc98eb7f16e20341faa1faafd5edb8fb989a0c814965c4937499f1e0314"
+    },
+    {
+      "id": "hold-the-bards-tale",
+      "title": "The Bard’s Tale",
+      "artist": "RandomMind",
+      "source": "https://opengameart.org/content/medieval-the-bards-tale",
+      "download": "https://opengameart.org/sites/default/files/The_Bards_Tale.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC0 1.0",
+      "source_sha256": "6e93e8e8215bea17a209c321c182111058e024c53e3ad775ce1481ca1d1fcfc2"
+    },
+    {
+      "id": "hold-rejoicing",
+      "title": "Rejoicing",
+      "artist": "RandomMind",
+      "source": "https://opengameart.org/content/medieval-rejoicing",
+      "download": "https://opengameart.org/sites/default/files/Rejoicing_0.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC0 1.0",
+      "source_sha256": "00c08c2c7f1bab4720b387fc0a54edd54a6c618e5159b8724b766f0a02338304"
+    },
+    {
+      "id": "hold-kings-feast",
+      "title": "King’s Feast",
+      "artist": "RandomMind",
+      "source": "https://opengameart.org/content/medieval-kings-feast",
+      "download": "https://opengameart.org/sites/default/files/Kings_Feast_0.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC0 1.0",
+      "source_sha256": "62be996d03d996fb72e2d395613ca3c83851b889fca1b13ecd6bba730ce72a34"
+    },
+    {
+      "id": "hold-minstrel-dance",
+      "title": "Minstrel Dance",
+      "artist": "RandomMind",
+      "source": "https://opengameart.org/content/medieval-minstrel-dance",
+      "download": "https://opengameart.org/sites/default/files/Minstrel_Dance_0.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC0 1.0",
+      "source_sha256": "b01ff311b30a6cba5c12220d2171d903c73ba463e2ba45400223175ea00b8296"
+    },
+    {
+      "id": "hold-market-day",
+      "title": "Market Day",
+      "artist": "RandomMind",
+      "source": "https://opengameart.org/content/medieval-market-day",
+      "download": "https://opengameart.org/sites/default/files/Market_Day.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC0 1.0",
+      "source_sha256": "2ee59b8898adae044f29e490efabe0d5972606f93edceb501f892b3fe6613d49"
+    },
+    {
+      "id": "hold-harvest-season",
+      "title": "Harvest Season",
+      "artist": "RandomMind",
+      "source": "https://opengameart.org/content/medieval-harvest-season",
+      "download": "https://opengameart.org/sites/default/files/harvestseason_2.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC0 1.0",
+      "source_sha256": "f9fc3eab787aa70b035f48a07ec3d3bb2f5733f1d6096c6f2bba62abb6b84718"
+    },
+    {
+      "id": "hold-pretty-maiden",
+      "title": "Pretty Maiden",
+      "artist": "Mageonduty",
+      "source": "https://opengameart.org/content/pretty-maiden-medievalfantasy-game-cheerful-opening",
+      "download": "https://opengameart.org/sites/default/files/pretty-maiden-mageonduty.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC0 1.0",
+      "source_sha256": "b79f9afd5c1765c0a94febe31053a3caf826cf67db5e2967f7e28a0d4aa78981"
+    },
+    {
+      "id": "hold-merry-robbers",
+      "title": "Merry Robbers",
+      "artist": "tcarisland",
+      "source": "https://opengameart.org/content/merry-robbers",
+      "download": "https://opengameart.org/sites/default/files/merry_robbers_0.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "ac923e6f2e0df7c171cf72173ed9c400b83a37ccb02e0b00f09cdc907b07de8a"
+    },
+    {
+      "id": "hold-enchanted-festival",
+      "title": "Enchanted Festival",
+      "artist": "Matthew Pablo",
+      "source": "https://opengameart.org/content/enchanted-festival",
+      "download": "https://opengameart.org/sites/default/files/Enchanted%20Festival.zip",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 3.0",
+      "credit_note": "Music by Matthew Pablo (www.matthewpablo.com).",
+      "archive_member": "Enchanted Festival/Enchanted Festival.mp3",
+      "source_sha256": "a67edc7a4867b77da8fdc43e5eb5620ecf45715b6fa0eefcd86783902f4c68b1"
+    },
+    {
+      "id": "hold-dryad-s-feast",
+      "title": "Dryad's Feast",
+      "artist": "Tad and Hitctrl",
+      "source": "https://opengameart.org/content/dryads-feast",
+      "download": "https://opengameart.org/sites/default/files/Dryad%27s%20Fest_0.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "credit_note": "Music by Tad and Hitctrl.",
+      "source_sha256": "908ff3c90df18be7e7b0ae27869108208a5b4bdf230014d0b3d0d4eb21fe3386"
+    },
+    {
+      "id": "hold-mannin-fair",
+      "title": "Mannin Fair",
+      "artist": "Yubatake",
+      "source": "https://opengameart.org/content/mannin-fair",
+      "download": "https://opengameart.org/sites/default/files/manninfair.zip",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "credit_note": "Music by Yubatake on OpenGameArt.org.",
+      "archive_member": "ManninFair/ManninFair.flac",
+      "source_sha256": "c69c39543162340a5c2fae220812108a7ae25d30fd789e3607a66d22f937be2b"
+    },
+    {
+      "id": "hold-sylvan-waltz",
+      "title": "Sylvan Waltz",
+      "artist": "Otto Halmén",
+      "source": "https://opengameart.org/content/sylvan-waltz-standard-looped-version",
+      "download": "https://opengameart.org/sites/default/files/Otto%20Halm%C3%A9n%20-%20Sylvan%20Waltz_1.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 3.0",
+      "source_sha256": "edb48ef506d6f535f3de3e047867ae0d60d4c056591d0b8ead27a4891683d9ec"
+    },
+    {
+      "id": "hold-spinning-tavern",
+      "title": "Spinning Tavern",
+      "artist": "Jonathan Shaw",
+      "source": "https://opengameart.org/content/spinning-tavern-rpg-orchestral-essentials-funny-music",
+      "download": "https://opengameart.org/sites/default/files/Spinning%20Tavern%20MP3.zip",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 3.0",
+      "credit_note": "\"Spinning Tavern\" composed by Jonathan Shaw (www.jshaw.co.uk).",
+      "archive_member": "Spinning Tavern - MP3.mp3",
+      "source_sha256": "fbf817c3c3984511bcd8aaf50540906ce2e9273a3b2bd46193243a00aebd93db"
+    },
+    {
+      "id": "hold-inn-music",
+      "title": "Inn Music",
+      "artist": "tcarisland",
+      "source": "https://opengameart.org/content/inn-music",
+      "download": "https://opengameart.org/sites/default/files/inn_music_0.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "1776e48cda06102c22675c69c18cdd351a7fece1852fd96aac3bf668161108f0"
+    },
+    {
+      "id": "hold-peaceful-village",
+      "title": "Peaceful Village",
+      "artist": "Stefan Grossmann",
+      "source": "https://opengameart.org/content/peaceful-village",
+      "download": "https://opengameart.org/sites/default/files/Creative%20Commons%20Music%20Peaceful%20Village%20Stefan%20Grossmann.flac",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "source_sha256": "85bb1a0a8bc43e5ffeba5c77657f969cfd658117b8e365e6a62629e81e22b29d"
+    },
+    {
+      "id": "hold-relaxed-village",
+      "title": "Relaxed Village",
+      "artist": "Joseph Collard",
+      "source": "https://opengameart.org/content/relaxed-village",
+      "download": "https://opengameart.org/sites/default/files/relaxed_village.wav",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "credit_note": "Copyright 2021 Joseph Collard",
+      "source_sha256": "f2523e2c8631038b2f099159fc9ec77fc0ceda6c84192be6a7f8a7318ae63fa2"
+    },
+    {
+      "id": "hold-noonday-feast-of-the-jolly-friar",
+      "title": "Noonday Feast of the Jolly Friar",
+      "artist": "Elyvilon",
+      "source": "https://opengameart.org/content/medieval-fantasy-ambient-music-nimuehs-gift",
+      "download": "https://opengameart.org/sites/default/files/elyvilon_-_nimuehs_gift_-_07_noonday_feast_of_the_jolly_friar.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "credit_note": "Music by Elyvilon.",
+      "source_sha256": "09bad17b9b243f5a6a63e9bbfc0d031832311258a86f64875f7d5e1b4f1fbe41"
+    },
+    {
+      "id": "hold-back-to-nature",
+      "title": "Back to Nature",
+      "artist": "troubadour",
+      "source": "https://opengameart.org/content/fantasy-song-pack-volume-1",
+      "download": "https://opengameart.org/sites/default/files/back_to_nature.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC0 1.0",
+      "source_sha256": "0828819e80e4053e1d5aeb9a4ac0f0a408faa00baee56c1ca95b817bcd53f243"
+    },
+    {
+      "id": "hold-homestead",
+      "title": "Homestead",
+      "artist": "troubadour",
+      "source": "https://opengameart.org/content/fantasy-song-pack-volume-1",
+      "download": "https://opengameart.org/sites/default/files/homestead.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC0 1.0",
+      "source_sha256": "b6ce65fceb9373f32697ed27455ed995fa03a77649b04a6f3e86a0243d25d4b3"
+    },
+    {
+      "id": "hold-jaunt",
+      "title": "Jaunt",
+      "artist": "troubadour",
+      "source": "https://opengameart.org/content/fantasy-song-pack-volume-1",
+      "download": "https://opengameart.org/sites/default/files/jaunt.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC0 1.0",
+      "source_sha256": "2ae658c0dc91b731b0c27f7a7782f081286fd8ea1b40558f09eaa40d54a77bb5"
+    },
+    {
+      "id": "hold-wandering-woodlands",
+      "title": "Wandering Woodlands",
+      "artist": "troubadour",
+      "source": "https://opengameart.org/content/fantasy-song-pack-volume-1",
+      "download": "https://opengameart.org/sites/default/files/wandering_woodlands.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC0 1.0",
+      "source_sha256": "122c6726939e0358b916828fdf66fb275d88f4033562adfbe1c99b63803c6559"
+    },
+    {
+      "id": "hold-growing-village",
+      "title": "Growing Village",
+      "artist": "Earl Beat",
+      "source": "https://opengameart.org/content/growing-village",
+      "download": "https://opengameart.org/sites/default/files/Earl%20Beat%20-%20Growing%20Village.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC0 1.0",
+      "source_sha256": "00681c005d5728751790adf11585f8e77fb8e76d354ce1e0257196ad0c230648"
+    },
+    {
+      "id": "hold-nostalgic2",
+      "title": "Nostalgic2",
+      "artist": "PeriTune",
+      "seasons": [
+        "autumn"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://peritune.com/blog/2017/10/21/nostalgic2/",
+      "download": "https://peritune.com/music/PerituneMaterial_Nostalgic2.mp3",
+      "source_sha256": "ee5500b23d23dbb6704ab5025f86034119dff6d7eb910a7d00306f7015adce6f"
+    },
+    {
+      "id": "hold-northern-isles",
+      "title": "Northern Isles",
+      "artist": "Yubatake",
+      "source": "https://opengameart.org/content/northern-isles",
+      "download": "https://opengameart.org/sites/default/files/NorthernIsles.ogg",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "credit_note": "Music by Yubatake on OpenGameArt.org.",
+      "source_sha256": "be9a0e87a691cba4b8f86d3f60aece67586c47de402184e4598ceb088eb6f4d3"
+    },
+    {
+      "id": "hold-snow-city-theme",
+      "title": "Snow City Theme",
+      "artist": "Tarush Singhal",
+      "source": "https://opengameart.org/content/snow-city-theme",
+      "download": "https://opengameart.org/sites/default/files/snow_city.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC0 1.0",
+      "credit_note": "Snow City Theme by Tarush Singhal, also known as Faccio.",
+      "source_sha256": "e922e52628df636a511f2140527ce8ad42f013e7bf6e3d84b8a9daabb305c56a"
+    },
+    {
+      "id": "hold-treats-for-the-julbock",
+      "title": "Treats for the Julbock",
+      "artist": "Elyvilon",
+      "source": "https://opengameart.org/content/frosty-winter-holiday-comfy-storybook-theme-music-full-moon-over-yuletide-eve",
+      "download": "https://opengameart.org/sites/default/files/elyvilon_-_full_moon_over_yuletide_eve_-_07_treats_for_the_julbock.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "credit_note": "Performed on synthesizer by Elyvilon. Mixed and mastered by Tristan Feilla in collaboration with Mark Stewart and Barrow Hoard Records.",
+      "source_sha256": "cd5faf0ef9d671027307a8ac38f25a2f802960c9e2613e3491b79670d96fc22f"
+    },
+    {
+      "id": "hold-a-misty-winter-morning",
+      "title": "A Misty Winter Morning",
+      "artist": "Viktor Kraus",
+      "source": "https://opengameart.org/content/a-misty-winter-morning",
+      "download": "https://opengameart.org/sites/default/files/Viktor%20Kraus%20-%20A%20misty%20Winter%20Morning.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 3.0",
+      "credit_note": "\"A misty Winter Morning\" composed, performed, mixed and mastered by Viktor Kraus",
+      "source_sha256": "1028af56c37a8e0f8fe318ef1d3c5c69889b3f4bb8be0a2512d4d6f14f1c4241"
+    },
+    {
+      "id": "hold-snowy-winter-s-night",
+      "title": "Snowy Winter's Night",
+      "artist": "Ted Kerr",
+      "source": "https://opengameart.org/content/snowy-winters-night",
+      "download": "https://opengameart.org/sites/default/files/ChillWinterLoopable.wav",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 3.0",
+      "source_sha256": "7ded0147dccdf1b0d16884f1d0daf168baa9b66e51a95f42b9bdfcc08254d64b"
+    },
+    {
+      "id": "hold-a-long-winter-at-home",
+      "title": "A Long Winter at Home",
+      "artist": "FAINOD",
+      "source": "https://opengameart.org/content/a-long-winter-at-home-classical-fainod",
+      "download": "https://opengameart.org/sites/default/files/A%20Long%20Winter%20at%20Home_0.flac",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC0 1.0",
+      "source_sha256": "ca90e4cdd391407e7ba1a860f2af7210dd107a6c8091cf328769241695242ce4"
+    },
+    {
+      "id": "hold-wintery-loop",
+      "title": "Wintery Loop",
+      "artist": "Emma_MA",
+      "source": "https://opengameart.org/content/wintery-loop",
+      "download": "https://opengameart.org/sites/default/files/wintery%20loop.wav",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC0 1.0",
+      "source_sha256": "2abe80e3b68c4bd27ce33998ce1daf208564579bf4a1f91435d64d5b4403a670"
+    },
+    {
+      "id": "hold-waltz-no-i",
+      "title": "Waltz No. I",
+      "artist": "Kim Lightyear",
+      "source": "https://opengameart.org/content/waltz-no-i",
+      "download": "https://opengameart.org/sites/default/files/Kim%20Lightyear%20-%20Waltz%20No.%20I_0.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 3.0",
+      "source_sha256": "efba5bf812989383f587c8a17c0fd3bdfd9f12970be66fc5752a6cfeab916041",
+      "credit_note": "Copyright © 2018 KLY, some rights reserved."
+    },
+    {
+      "id": "hold-bells-of-winter",
+      "title": "Bells of Winter",
+      "artist": "troubadour",
+      "source": "https://opengameart.org/content/fantasy-song-pack-volume-1",
+      "download": "https://opengameart.org/sites/default/files/bells_of_winter.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC0 1.0",
+      "source_sha256": "4dd6866f5656be615d3350c834afde2a178db9bb39aa2eacb44175a5a1d78891"
+    },
+    {
+      "id": "hold-fairy-lights",
+      "title": "Fairy Lights",
+      "artist": "troubadour",
+      "source": "https://opengameart.org/content/fantasy-song-pack-volume-1",
+      "download": "https://opengameart.org/sites/default/files/fairy_lights.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC0 1.0",
+      "source_sha256": "611b9b954402fc39b3e09056be3aebe29b31d0fca9c8ba56bb9ccbef4e505c3d"
+    },
+    {
+      "id": "hold-snow-day",
+      "title": "Snow Day",
+      "artist": "troubadour",
+      "source": "https://opengameart.org/content/fantasy-song-pack-volume-1",
+      "download": "https://opengameart.org/sites/default/files/snow_day.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC0 1.0",
+      "source_sha256": "d86de22290751de924068c5203ac82f11bffaa704365622d028211c29498356f"
+    },
+    {
+      "id": "hold-folk-tango",
+      "title": "Folk Tango",
+      "artist": "PeriTune",
+      "seasons": [
+        "autumn"
+      ],
+      "source": "https://peritune.com/blog/2016/11/15/folk_tango/",
+      "license": "CC BY 4.0",
+      "download": "https://peritune.com/music/PerituneMaterial_Folk_Tango.zip",
+      "archive_member": "PerituneMaterial_Folk_Tango.mp3",
+      "source_sha256": "ae1c84142c21f69af5a397d5a6b9f814bb33deffce1110e67217b16bcc1649e0"
+    },
+    {
+      "id": "hold-mealtime-rag",
+      "title": "Mealtime Rag",
+      "artist": "PeriTune",
+      "seasons": [
+        "autumn"
+      ],
+      "source": "https://peritune.com/blog/2015/10/15/mealtime-rag/",
+      "license": "CC BY 4.0",
+      "download": "https://peritune.com/music/PerituneMaterial_Mealtime_Rag.zip",
+      "archive_member": "PerituneMaterial_Mealtime_Rag.mp3",
+      "source_sha256": "4b0db24fc4d36e1165d459f2db92979bdc02363c8ff0b57595a35c5ce9ed70cd"
+    },
+    {
+      "id": "hold-woodland-fantasy",
+      "title": "Woodland Fantasy",
+      "artist": "Matthew Pablo",
+      "seasons": [
+        "autumn"
+      ],
+      "source": "https://opengameart.org/content/woodland-fantasy",
+      "license": "CC BY 3.0",
+      "download": "https://opengameart.org/sites/default/files/Woodland%20Fantasy_0.mp3",
+      "credit_note": "Music by Matthew Pablo (www.matthewpablo.com).",
+      "source_sha256": "87f9a9d04fdd0b924db98b90e86c2906330f4931cb8734f7b431706e2869aacd"
+    },
+    {
+      "id": "hold-snowland-town",
+      "title": "Snowland Town",
+      "artist": "Matthew Pablo",
+      "seasons": [
+        "winter"
+      ],
+      "source": "https://opengameart.org/content/snowland-town",
+      "license": "CC BY 3.0",
+      "download": "https://opengameart.org/sites/default/files/Snowland%20Collection_1.zip",
+      "credit_note": "Music by Matthew Pablo (www.matthewpablo.com).",
+      "archive_member": "Snowland Collection/Snowland.mp3",
+      "source_sha256": "4f83c1d9e17d4d6a27d0505ecae1a165ecfdc9d727afb3e0fc5c0fcfe49a5c81"
+    },
+    {
+      "id": "hold-pleasant-creek",
+      "title": "Pleasant Creek",
+      "artist": "Matthew Pablo",
+      "seasons": [
+        "autumn"
+      ],
+      "source": "https://opengameart.org/content/pleasant-creek",
+      "license": "CC BY 3.0",
+      "download": "https://opengameart.org/sites/default/files/Pleasant%20Creek%20Pack.zip",
+      "credit_note": "Music by Matthew Pablo (www.matthewpablo.com).",
+      "archive_member": "Pleasant Creek Pack/Pleasant Creek.mp3",
+      "source_sha256": "88158f9c541979b831a0034bffd902458bbe1ba051630e7996791844393e6174"
+    },
+    {
+      "id": "hold-home-was-you",
+      "title": "Home Was You",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/home-was-you/",
+      "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/07/HomeWasYou.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "credit_note": "'Home Was You' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+      "source_sha256": "4d4cf96e941c61cbdab71ef49c6dd6b67d6fd1df00926fac2f6e419e34d76d61"
+    },
+    {
+      "id": "hold-echoes-of-home",
+      "title": "Echoes Of Home",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/echoes-of-home/",
+      "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2025/05/EchoesOfHome.mp3",
+      "seasons": [
+        "winter"
+      ],
+      "license": "CC BY 4.0",
+      "credit_note": "'Echoes Of Home' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+      "source_sha256": "b980963ac01d5211e2729906e2f5e74915a9d5df22fc8744e2d95045bb120e8e"
+    },
+    {
+      "id": "hold-laid-back",
+      "title": "Laid Back",
+      "source": "https://peritune.com/blog/2017/01/25/laid_back/",
+      "download": "https://peritune.com/music/PerituneMaterial_Laid_Back.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "c55c07440316b0a5fa8cdf00a655e5c816004c2a01df7c2ecd3d1e3b937f66ad"
+    },
+    {
+      "id": "hold-michikusa3",
+      "title": "Michikusa3",
+      "source": "https://peritune.com/blog/2019/11/05/michikusa3/",
+      "download": "https://peritune.com/music/PerituneMaterial_Michikusa3.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "59f28aaa849c0779979bd37cc87038b004b6fc80c86f8f5fae920eb7dd9d3c9a"
+    },
+    {
+      "id": "hold-verdure3",
+      "title": "Verdure3",
+      "source": "https://peritune.com/blog/2016/12/12/verdure3/",
+      "download": "https://peritune.com/music/PerituneMaterial_Verdure3.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "489c8c7f4579ed7369d5f26e2b0b8ca8e4219f0f3f87400e1490d40d8d5839b9"
+    },
+    {
+      "id": "hold-enjoyable",
+      "title": "Enjoyable",
+      "source": "https://peritune.com/blog/2015/05/04/enjoyable/",
+      "download": "https://peritune.com/music/PerituneMaterial_Enjoyable.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "9c4c56c7a5083fd5e38e79816c2f6ee08677758d51c29f937ed21e210dc755a6"
+    },
+    {
+      "id": "hold-enjoyable3",
+      "title": "Enjoyable3",
+      "source": "https://peritune.com/blog/2017/02/07/enjoyable3/",
+      "download": "https://peritune.com/music/PerituneMaterial_Enjoyable3.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "11f33da4f039a5c626887c4bf8a8be52463822ca15ee17c4ae1a8e6aa5fdb69e"
+    },
+    {
+      "id": "hold-sweet2",
+      "title": "Sweet2",
+      "source": "https://peritune.com/blog/2019/01/31/sweet2/",
+      "download": "https://peritune.com/music/PerituneMaterial_Sweet2.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "11b7018b2918a57d42f3811fdecc5a6e7150049ad4b5a13efa7407e46d2937b1"
+    },
+    {
+      "id": "hold-world-op",
+      "title": "World OP",
+      "source": "https://peritune.com/blog/2017/11/23/world_op/",
+      "download": "https://peritune.com/music/PerituneMaterial_World_OP.zip",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "winter"
+      ],
+      "archive_member": "PerituneMaterial_World_OP.mp3",
+      "source_sha256": "5089a5c312d69e4d6540eedd660109923a6c8d40207f1e3b29a45ba0221db782"
+    },
+    {
+      "id": "hold-wonder4",
+      "title": "Wonder4",
+      "source": "https://peritune.com/blog/2015/10/12/wonder4/",
+      "download": "https://peritune.com/music/PerituneMaterial_Wonder4.mp3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "54c1f16ea34a0fa6b1bbdcb24f9b241381aa0158bfcfaa56873b7a3f4e075744"
+    },
+    {
+      "id": "hold-jonathan-shaw-morning-frost",
+      "title": "Morning Frost",
+      "artist": "Jonathan Shaw",
+      "license": "CC BY 3.0",
+      "source": "https://opengameart.org/content/morning-frost-rpg-orchestral-essentials-village-music",
+      "download": "https://opengameart.org/sites/default/files/Morning%20Frost%20MP3.zip",
+      "seasons": [
+        "winter"
+      ],
+      "source_sha256": "ddd92792c08035cb1ab2a8479901095217b79da59acd6208170e80f03689c51b",
+      "archive_member": "Morning Frost - MP3.mp3",
+      "credit_note": "\"Morning Frost\" composed by Jonathan Shaw (www.jshaw.co.uk)."
     }
   ],
   "quest": [
@@ -3604,6 +6223,1230 @@
         "source_sha256": "5a610d0cc9b08bc67b1f20f50b33fd4b62f2168bad6dd60c129ee563c5548fae",
         "entry_seconds": 0.0
       }
+    },
+    {
+      "id": "waterside-06",
+      "terrain": "waterside",
+      "exploration": {
+        "id": "quest-juhani-junkala-tropical-island",
+        "title": "Tropical Island",
+        "artist": "Juhani Junkala",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/jrpg-pack-1-exploration",
+        "download": "https://opengameart.org/sites/default/files/JRPG%20Music%20Pack%20%231%20%5BExploration%5D%20by%20Juhani%20Junkala.zip",
+        "archive_member": "Exploration6 - Tropical Island.ogg",
+        "source_sha256": "115a36ca3e076e8e4bd6617a205f2b8834ea7bf250f2ba39613a7f1f1834d60a"
+      },
+      "battle": {
+        "id": "quest-matthew-pablo-blackmoor-tides",
+        "title": "Blackmoor Tides",
+        "artist": "Matthew Pablo",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/blackmoor-tides-epic-pirate-battle-theme",
+        "download": "https://opengameart.org/sites/default/files/Blackmoor%20Tides%20Collection.zip",
+        "archive_member": "Epic Pirate Battle Theme/Blackmoor Tides.mp3",
+        "source_sha256": "88a0b2798d2977c35e3ab4d0f3922d2c1f53f0b9089524be7bff9da0a815b631",
+        "entry_seconds": 0.0,
+        "credit_note": "Music by Matthew Pablo (www.matthewpablo.com)."
+      }
+    },
+    {
+      "id": "waterside-07",
+      "terrain": "waterside",
+      "exploration": {
+        "id": "quest-juhani-junkala-sumia-harbor",
+        "title": "Sumia Harbor",
+        "artist": "Juhani Junkala",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/gt-rpg-soundtrack",
+        "download": "https://opengameart.org/sites/default/files/gt-rpg-sountrack_2.zip",
+        "archive_member": "gt-rpg-sountrack/15 Juhani Junkala - GT - Sumia Harbor.mp3",
+        "source_sha256": "f5b126c8eab419bf8100da6da2f35b13932f06478033d4385af0abb1a71e8cf7"
+      },
+      "battle": {
+        "id": "quest-emma-ma-qazijamjam",
+        "title": "QaziJamJam",
+        "artist": "Emma_MA",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/qazijamjam-orchestral-battle-theme",
+        "download": "https://opengameart.org/sites/default/files/QaziJamJam.wav",
+        "source_sha256": "120613c07f8c4a20604d7be2a4be1ea9743a9a1c690aefedfb16a1639f7e2bce",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "waterside-08",
+      "terrain": "waterside",
+      "exploration": {
+        "id": "quest-juhani-junkala-sunshine-coast",
+        "title": "Sunshine Coast",
+        "artist": "Juhani Junkala",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/jrpg-pack-2-towns",
+        "download": "https://opengameart.org/sites/default/files/JRPG%20Music%20Pack%20%232%20%5BTowns%5D%20by%20Juhani%20Junkala.zip",
+        "archive_member": "Town3 - Sunshine Coast.ogg",
+        "source_sha256": "b56785b248ad0faf629a5981eed7ec507b738abf87230e19ae0dba2f4eb466f8"
+      },
+      "battle": {
+        "id": "quest-peritune-hopstep-battle",
+        "title": "Hopstep Battle",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2025/08/09/hopstep-battle/",
+        "download": "https://peritune.com/music/Peritune_Hopstep_Battle.mp3",
+        "source_sha256": "291d28e975ef963919c51f612f19455d7b78d9941799d7310c44141dd84e49e3",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "waterside-09",
+      "terrain": "waterside",
+      "exploration": {
+        "id": "quest-juhani-junkala-sand-castles",
+        "title": "Sand Castles",
+        "artist": "Juhani Junkala",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/jrpg-pack-4-calm",
+        "download": "https://opengameart.org/sites/default/files/JRPG%20Music%20Pack%20%234%20%5BCalm%5D%20by%20Juhani%20Junkala_0.zip",
+        "archive_member": "Calm4 - Sand Castles.ogg",
+        "source_sha256": "cfec70dd7ead4f5a4ebc6a1da5ad12906410ad69c43f79ec6e78c6664d6dddac"
+      },
+      "battle": {
+        "id": "quest-juhani-junkala-battle-tides-turn",
+        "title": "Battle - Tides Turn",
+        "artist": "Juhani Junkala",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/gt-rpg-soundtrack",
+        "download": "https://opengameart.org/sites/default/files/gt-rpg-sountrack_2.zip",
+        "archive_member": "gt-rpg-sountrack/30 Juhani Junkala - GT - Battle - Tides Turn.mp3",
+        "source_sha256": "f5b126c8eab419bf8100da6da2f35b13932f06478033d4385af0abb1a71e8cf7",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "waterside-10",
+      "terrain": "waterside",
+      "exploration": {
+        "id": "quest-peritune-crystal-falls",
+        "title": "Crystal Falls",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2024/02/20/crystal-falls/",
+        "download": "https://peritune.com/music/Peritune_Crystal_Falls.mp3",
+        "source_sha256": "4f8a3e1ebafffcabd51e0878ce872b4a3c64552fa573772c562a0fd2a145cffa"
+      },
+      "battle": {
+        "id": "quest-peritune-wuxia3",
+        "title": "Wuxia3",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2021/05/22/wuxia3/",
+        "download": "https://peritune.com/music/PerituneMaterial_Wuxia3.mp3",
+        "source_sha256": "762f8bffea47a924d08903f94f74ada60c655815bc3cf3067afa0bb8199ce96a",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "sanctum-06",
+      "terrain": "sanctum",
+      "exploration": {
+        "id": "quest-juhani-junkala-paladins-theme",
+        "title": "Paladins Theme",
+        "artist": "Juhani Junkala",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/gt-rpg-soundtrack",
+        "download": "https://opengameart.org/sites/default/files/gt-rpg-sountrack_2.zip",
+        "archive_member": "gt-rpg-sountrack/19 Juhani Junkala - GT - Paladins Theme.mp3",
+        "source_sha256": "f5b126c8eab419bf8100da6da2f35b13932f06478033d4385af0abb1a71e8cf7"
+      },
+      "battle": {
+        "id": "quest-jonathan-shaw-a-slave-to-no-one",
+        "title": "A Slave To No One",
+        "artist": "Jonathan Shaw",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/a-slave-to-no-one-rpg-orchestral-essentials-boss-music",
+        "download": "https://opengameart.org/sites/default/files/A%20Slave%20To%20No%20One%20MP3.zip",
+        "archive_member": "A Slave To No One MP3.mp3",
+        "source_sha256": "ac2c82c7bc10554146764813d2f774a4eda583db599896d354c6a8048accccd4",
+        "entry_seconds": 0.0,
+        "credit_note": "\"A Slave To No One\" composed by Jonathan Shaw (www.jshaw.co.uk)."
+      }
+    },
+    {
+      "id": "sanctum-07",
+      "terrain": "sanctum",
+      "exploration": {
+        "id": "quest-peritune-dungeon-tower",
+        "title": "Dungeon Tower",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2020/04/24/dungeon_tower/",
+        "download": "https://peritune.com/music/PerituneMaterial_Dungeon_Tower.mp3",
+        "source_sha256": "ab1c2a47ba3826e345ca44c77ab06016360a49abcfd960b99bfe6458b221703f"
+      },
+      "battle": {
+        "id": "quest-juhani-junkala-encounter-with-the-witches",
+        "title": "Encounter With The Witches",
+        "artist": "Juhani Junkala",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/jrpg-pack-5-action",
+        "download": "https://opengameart.org/sites/default/files/JRPG%20Music%20Pack%20%235%20%5BAction%5D%20by%20Juhani%20Junkala.zip",
+        "archive_member": "Action1 - Encounter With The Witches.ogg",
+        "source_sha256": "5a320c6e3d60a8b69700989f84691f6d87eca86e0c2817c3586fb108b64d5ad6",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "sanctum-08",
+      "terrain": "sanctum",
+      "exploration": {
+        "id": "quest-juhani-junkala-witch-s-lair",
+        "title": "Witch's Lair",
+        "artist": "Juhani Junkala",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/jrpg-pack-3-evil",
+        "download": "https://opengameart.org/sites/default/files/JRPG%20Music%20Pack%20%233%20%5BEvil%5D%20by%20Juhani%20Junkala.zip",
+        "archive_member": "Evil4 - Witch's Lair.ogg",
+        "source_sha256": "9f01fafed371d5f5cfdc29fcd4f2df117d4cf733633f667e66c1839f45f7ac71"
+      },
+      "battle": {
+        "id": "quest-peritune-obsession",
+        "title": "Obsession",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2022/07/01/obsession/",
+        "download": "https://peritune.com/music/PerituneMaterial_Obsession.mp3",
+        "source_sha256": "38f9258ef3dcc6e93ed60325bdf81a67c6d2f129a3cf9f019ee70c92b437d4b6",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "sanctum-09",
+      "terrain": "sanctum",
+      "exploration": {
+        "id": "quest-sketchylogic-sacred-omen",
+        "title": "Sacred Omen",
+        "artist": "SketchyLogic",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/war-of-the-arcane-18-rpg-tracks",
+        "download": "https://opengameart.org/sites/default/files/WaroftheArcane.zip",
+        "archive_member": "11 - Sketchy Logic - Sacred Omen.mp3",
+        "source_sha256": "2fdf5238400268576f331ef989034f65617a5f2728d789cc6b16a2827439bb76"
+      },
+      "battle": {
+        "id": "quest-alexandr-zhelanov-battle-theme-5",
+        "title": "Battle Theme 5",
+        "artist": "Alexandr Zhelanov",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/battle-themes",
+        "download": "https://opengameart.org/sites/default/files/Battle%20Themes.zip",
+        "archive_member": "Battle Theme 5.mp3",
+        "source_sha256": "8bbbaa8f5f34b157651745e6ef0c1e8c4e8689566f8e7710647174f1563bd714",
+        "entry_seconds": 0.0,
+        "credit_note": "Alexandr Zhelanov (https://soundcloud.com/alexandr-zhelanov)."
+      }
+    },
+    {
+      "id": "sanctum-10",
+      "terrain": "sanctum",
+      "exploration": {
+        "id": "quest-peritune-spirit-steeds",
+        "title": "Spirit Steeds",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2025/11/02/spirit_steeds/",
+        "download": "https://peritune.com/music/Peritune_Spirit_Steeds.mp3",
+        "source_sha256": "0699cd75360869812b4f981919e435763fb856a2ac02d3fa6963134c4d789efe"
+      },
+      "battle": {
+        "id": "quest-peritune-twilight-gallop",
+        "title": "Twilight Gallop",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2025/03/15/twilight_gallop/",
+        "download": "https://peritune.com/music/Peritune_Twilight_Gallop.mp3",
+        "source_sha256": "2ac6c196eb78b397e1434fa2680accb8d966ce5c6ed31e5c7b971eac3258d8c8",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "wilderness-06",
+      "terrain": "wilderness",
+      "exploration": {
+        "id": "quest-juhani-junkala-grasslands",
+        "title": "Grasslands",
+        "artist": "Juhani Junkala",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/jrpg-pack-1-exploration",
+        "download": "https://opengameart.org/sites/default/files/JRPG%20Music%20Pack%20%231%20%5BExploration%5D%20by%20Juhani%20Junkala.zip",
+        "archive_member": "Exploration1 - Grasslands.ogg",
+        "source_sha256": "115a36ca3e076e8e4bd6617a205f2b8834ea7bf250f2ba39613a7f1f1834d60a"
+      },
+      "battle": {
+        "id": "quest-cleyton-kauffman-fighting-is-not-an-option",
+        "title": "Fighting Is Not an Option",
+        "artist": "Cleyton Kauffman",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/rpg-battle-theme-ii",
+        "download": "https://opengameart.org/sites/default/files/Fighting%20is%20not%20an%20option.wav",
+        "source_sha256": "47842ba66b00856f173fcb576d466476c64742346e5c3c8d7dfa702b81a814ec",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "wilderness-07",
+      "terrain": "wilderness",
+      "exploration": {
+        "id": "quest-sketchylogic-golden-green-hills",
+        "title": "Golden-Green Hills",
+        "artist": "SketchyLogic",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/war-of-the-arcane-18-rpg-tracks",
+        "download": "https://opengameart.org/sites/default/files/WaroftheArcane.zip",
+        "archive_member": "03 - Sketchy Logic - Golden-Green Hills.mp3",
+        "source_sha256": "2fdf5238400268576f331ef989034f65617a5f2728d789cc6b16a2827439bb76"
+      },
+      "battle": {
+        "id": "quest-hitctrl-rpg-to-arms-battle-music-1",
+        "title": "RPG – To Arms! Battle Music 1",
+        "artist": "HitCtrl",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/rpg-to-arms-battle-music-1",
+        "download": "https://opengameart.org/sites/default/files/RPG%20-%20To%20Arms%21%20Battle%20Music%201.mp3",
+        "source_sha256": "c202566a93d5cb5d3e92e981be7b5640993c81b512cd9f690f16a12796971ba8",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "wilderness-08",
+      "terrain": "wilderness",
+      "exploration": {
+        "id": "quest-juhani-junkala-marshlands",
+        "title": "Marshlands",
+        "artist": "Juhani Junkala",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/gt-rpg-soundtrack",
+        "download": "https://opengameart.org/sites/default/files/gt-rpg-sountrack_2.zip",
+        "archive_member": "gt-rpg-sountrack/23 Juhani Junkala - GT - Marshlands.mp3",
+        "source_sha256": "f5b126c8eab419bf8100da6da2f35b13932f06478033d4385af0abb1a71e8cf7"
+      },
+      "battle": {
+        "id": "quest-sketchylogic-on-silver-wings",
+        "title": "On Silver Wings",
+        "artist": "SketchyLogic",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/war-of-the-arcane-18-rpg-tracks",
+        "download": "https://opengameart.org/sites/default/files/WaroftheArcane.zip",
+        "archive_member": "04 - Sketchy Logic - On Silver Wings.mp3",
+        "source_sha256": "2fdf5238400268576f331ef989034f65617a5f2728d789cc6b16a2827439bb76",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "wilderness-09",
+      "terrain": "wilderness",
+      "exploration": {
+        "id": "quest-peritune-retrorpg-field",
+        "title": "RetroRPG Field",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2021/10/27/retrorpg_field/",
+        "download": "https://peritune.com/music/PerituneMaterial_RetroRPG_Field.mp3",
+        "source_sha256": "190f499dca880dffb64500b5f410f633c840b6d65096dfc659af7f9431327ca1"
+      },
+      "battle": {
+        "id": "quest-peritune-retrorpg-battle",
+        "title": "RetroRPG Battle",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2021/09/03/retrorpg_battle/",
+        "download": "https://peritune.com/music/PerituneMaterial_RetroRPG_Battle.mp3",
+        "source_sha256": "1f23de4023d6a25d4bd79ef5aff05a313ae699164ef156f9740df66178dfc80a",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "wilderness-10",
+      "terrain": "wilderness",
+      "exploration": {
+        "id": "quest-juhani-junkala-jovial-creatures",
+        "title": "Jovial Creatures",
+        "artist": "Juhani Junkala",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/gt-rpg-soundtrack",
+        "download": "https://opengameart.org/sites/default/files/gt-rpg-sountrack_2.zip",
+        "archive_member": "gt-rpg-sountrack/32 Juhani Junkala - GT - Jovial Creatures.mp3",
+        "source_sha256": "f5b126c8eab419bf8100da6da2f35b13932f06478033d4385af0abb1a71e8cf7"
+      },
+      "battle": {
+        "id": "quest-alexandr-zhelanov-battle-theme-1",
+        "title": "Battle Theme 1",
+        "artist": "Alexandr Zhelanov",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/battle-themes",
+        "download": "https://opengameart.org/sites/default/files/Battle%20Themes.zip",
+        "archive_member": "Battle Theme 1.mp3",
+        "source_sha256": "8bbbaa8f5f34b157651745e6ef0c1e8c4e8689566f8e7710647174f1563bd714",
+        "entry_seconds": 0.0,
+        "credit_note": "Alexandr Zhelanov (https://soundcloud.com/alexandr-zhelanov)."
+      }
+    },
+    {
+      "id": "mountains-frozen-north-06",
+      "terrain": "mountains-frozen-north",
+      "exploration": {
+        "id": "quest-juhani-junkala-mist-covered-mountains",
+        "title": "Mist Covered Mountains",
+        "artist": "Juhani Junkala",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/gt-rpg-soundtrack",
+        "download": "https://opengameart.org/sites/default/files/gt-rpg-sountrack_2.zip",
+        "archive_member": "gt-rpg-sountrack/20 Juhani Junkala - GT - Mist Covered Mountains.mp3",
+        "source_sha256": "f5b126c8eab419bf8100da6da2f35b13932f06478033d4385af0abb1a71e8cf7"
+      },
+      "battle": {
+        "id": "quest-johan-brodd-battle-in-the-winter",
+        "title": "Battle in the Winter",
+        "artist": "Johan Brodd",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/battle-in-the-winter",
+        "download": "https://opengameart.org/sites/default/files/Battle%20in%20the%20winter.mp3",
+        "source_sha256": "344bdbb6e93025da148e3d738f4920c89927fec330544ca62b0ab33e8ecc953a",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "mountains-frozen-north-07",
+      "terrain": "mountains-frozen-north",
+      "exploration": {
+        "id": "quest-peritune-climbing",
+        "title": "Climbing",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2020/05/28/climbing/",
+        "download": "https://peritune.com/music/PerituneMaterial_Climbing.mp3",
+        "source_sha256": "e7144dcbafac10a9c7b6f5080f95617f8fbef7286d0969df8638e2d096a446ea"
+      },
+      "battle": {
+        "id": "quest-emma-ma-determined-pursuit",
+        "title": "Determined Pursuit",
+        "artist": "Emma_MA",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/determined-pursuit-epic-orchestra-loop",
+        "download": "https://opengameart.org/sites/default/files/determined_pursuit_loop.wav",
+        "source_sha256": "e4f3be098b50213b56a60aefe60fffae79cd9f7c9008088f93c187ef1bbc856b",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "mountains-frozen-north-08",
+      "terrain": "mountains-frozen-north",
+      "exploration": {
+        "id": "quest-juhani-junkala-town-cliffs-of-dooneen",
+        "title": "Town Cliffs of Dooneen",
+        "artist": "Juhani Junkala",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/gt-rpg-soundtrack",
+        "download": "https://opengameart.org/sites/default/files/gt-rpg-sountrack_2.zip",
+        "archive_member": "gt-rpg-sountrack/26 Juhani Junkala - GT - Town Cliffs of Dooneen.mp3",
+        "source_sha256": "f5b126c8eab419bf8100da6da2f35b13932f06478033d4385af0abb1a71e8cf7"
+      },
+      "battle": {
+        "id": "quest-peritune-rapid3",
+        "title": "Rapid3",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2016/10/26/rapid3/",
+        "download": "https://peritune.com/music/PerituneMaterial_Rapid3.mp3",
+        "source_sha256": "b4b44cb853a929094bbdc667d7b5a65cb0b9d633e76d27a7b794bc93788a548a",
+        "entry_seconds": 2.14
+      }
+    },
+    {
+      "id": "mountains-frozen-north-09",
+      "terrain": "mountains-frozen-north",
+      "exploration": {
+        "id": "quest-sketchylogic-one-true-path",
+        "title": "One True Path",
+        "artist": "SketchyLogic",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/war-of-the-arcane-18-rpg-tracks",
+        "download": "https://opengameart.org/sites/default/files/WaroftheArcane.zip",
+        "archive_member": "15 - Sketchy Logic - One True Path.mp3",
+        "source_sha256": "2fdf5238400268576f331ef989034f65617a5f2728d789cc6b16a2827439bb76"
+      },
+      "battle": {
+        "id": "quest-sketchylogic-taste-my-blade",
+        "title": "Taste My Blade",
+        "artist": "SketchyLogic",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/war-of-the-arcane-18-rpg-tracks",
+        "download": "https://opengameart.org/sites/default/files/WaroftheArcane.zip",
+        "archive_member": "08 - Sketchy Logic - Taste My Blade.mp3",
+        "source_sha256": "2fdf5238400268576f331ef989034f65617a5f2728d789cc6b16a2827439bb76",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "mountains-frozen-north-10",
+      "terrain": "mountains-frozen-north",
+      "exploration": {
+        "id": "quest-juhani-junkala-ice-hearts-frozen-fire",
+        "title": "Ice Hearts Frozen Fire",
+        "artist": "Juhani Junkala",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/gt-rpg-soundtrack",
+        "download": "https://opengameart.org/sites/default/files/gt-rpg-sountrack_2.zip",
+        "archive_member": "gt-rpg-sountrack/01 Juhani Junkala - GT - Ice Hearts Frozen Fire.mp3",
+        "source_sha256": "f5b126c8eab419bf8100da6da2f35b13932f06478033d4385af0abb1a71e8cf7"
+      },
+      "battle": {
+        "id": "quest-wolfgang-battle-theme",
+        "title": "Battle Theme",
+        "artist": "Wolfgang_",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/battle-theme-0",
+        "download": "https://opengameart.org/sites/default/files/Battle.mp3",
+        "source_sha256": "dde7bd4f10bde031800ba8e22151fad591b7c13e1c9ae51920341b4e4ae37be5",
+        "entry_seconds": 2.46
+      }
+    },
+    {
+      "id": "caves-undercity-06",
+      "terrain": "caves-undercity",
+      "exploration": {
+        "id": "quest-juhani-junkala-tha-el-mines",
+        "title": "Tha'el Mines",
+        "artist": "Juhani Junkala",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/jrpg-pack-1-exploration",
+        "download": "https://opengameart.org/sites/default/files/JRPG%20Music%20Pack%20%231%20%5BExploration%5D%20by%20Juhani%20Junkala.zip",
+        "archive_member": "Exploration3 - Tha'el Mines.ogg",
+        "source_sha256": "115a36ca3e076e8e4bd6617a205f2b8834ea7bf250f2ba39613a7f1f1834d60a"
+      },
+      "battle": {
+        "id": "quest-matthew-pablo-blackmoor-ninjas",
+        "title": "Blackmoor Ninjas",
+        "artist": "Matthew Pablo",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/blackmoor-ninjas-battle-theme",
+        "download": "https://opengameart.org/sites/default/files/Blackmoor%20Ninjas.zip",
+        "archive_member": "Rockin Ninjas Theme/Blackmoor Ninjas.mp3",
+        "source_sha256": "2aea5450e430564c0cf3bfd8f0e1983d91455c560aea7dd891d27aa8c0a85922",
+        "entry_seconds": 0.0,
+        "credit_note": "Music by Matthew Pablo (www.matthewpablo.com)."
+      }
+    },
+    {
+      "id": "caves-undercity-07",
+      "terrain": "caves-undercity",
+      "exploration": {
+        "id": "quest-peritune-retrorpg-dungeon",
+        "title": "RetroRPG Dungeon",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2021/10/29/retrorpg_dungeon/",
+        "download": "https://peritune.com/music/PerituneMaterial_RetroRPG_Dungeon.mp3",
+        "source_sha256": "11cff310502d60a0cb4b14836fb6c272876820e96dfb5aad3835bd4adad0b5e3"
+      },
+      "battle": {
+        "id": "quest-peritune-retrorpg-battle2",
+        "title": "RetroRPG Battle2",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2021/09/08/retrorpg_battle2/",
+        "download": "https://peritune.com/music/PerituneMaterial_RetroRPG_Battle2.mp3",
+        "source_sha256": "062805d87866cbf2835a85b67d267598232ecdfb158e6602f93c07d7b51e4a3d",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "caves-undercity-08",
+      "terrain": "caves-undercity",
+      "exploration": {
+        "id": "quest-juhani-junkala-catacombs",
+        "title": "Catacombs",
+        "artist": "Juhani Junkala",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/jrpg-pack-3-evil",
+        "download": "https://opengameart.org/sites/default/files/JRPG%20Music%20Pack%20%233%20%5BEvil%5D%20by%20Juhani%20Junkala.zip",
+        "archive_member": "Evil2 - Catacombs.ogg",
+        "source_sha256": "9f01fafed371d5f5cfdc29fcd4f2df117d4cf733633f667e66c1839f45f7ac71"
+      },
+      "battle": {
+        "id": "quest-matthew-pablo-blackmoor-colossus",
+        "title": "Blackmoor Colossus",
+        "artist": "Matthew Pablo",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/colossal-boss-battle-theme",
+        "download": "https://opengameart.org/sites/default/files/Colossal%20Boss%20Battle%20Theme_0.zip",
+        "archive_member": "Colossal Boss Battle Theme/Blackmoor Colossus.mp3",
+        "source_sha256": "d4be654272c60c47d4821a6a3ddca9022ab37d9d350a9755b7e658cb6be315bb",
+        "entry_seconds": 0.0,
+        "credit_note": "Music by Matthew Pablo (www.matthewpablo.com)."
+      }
+    },
+    {
+      "id": "caves-undercity-09",
+      "terrain": "caves-undercity",
+      "exploration": {
+        "id": "quest-juhani-junkala-flooded-cellars",
+        "title": "Flooded Cellars",
+        "artist": "Juhani Junkala",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/gt-rpg-soundtrack",
+        "download": "https://opengameart.org/sites/default/files/gt-rpg-sountrack_2.zip",
+        "archive_member": "gt-rpg-sountrack/22 Juhani Junkala - GT - Flooded Cellars.mp3",
+        "source_sha256": "f5b126c8eab419bf8100da6da2f35b13932f06478033d4385af0abb1a71e8cf7"
+      },
+      "battle": {
+        "id": "quest-alexandr-zhelanov-battle-theme-3",
+        "title": "Battle Theme 3",
+        "artist": "Alexandr Zhelanov",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/battle-themes",
+        "download": "https://opengameart.org/sites/default/files/Battle%20Themes.zip",
+        "archive_member": "Battle Theme 3.mp3",
+        "source_sha256": "8bbbaa8f5f34b157651745e6ef0c1e8c4e8689566f8e7710647174f1563bd714",
+        "entry_seconds": 0.0,
+        "credit_note": "Alexandr Zhelanov (https://soundcloud.com/alexandr-zhelanov)."
+      }
+    },
+    {
+      "id": "caves-undercity-10",
+      "terrain": "caves-undercity",
+      "exploration": {
+        "id": "quest-juhani-junkala-hymn-mysterious-caves",
+        "title": "Hymn Mysterious Caves",
+        "artist": "Juhani Junkala",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/gt-rpg-soundtrack",
+        "download": "https://opengameart.org/sites/default/files/gt-rpg-sountrack_2.zip",
+        "archive_member": "gt-rpg-sountrack/08 Juhani Junkala - GT - Hymn Mysterious Caves.mp3",
+        "source_sha256": "f5b126c8eab419bf8100da6da2f35b13932f06478033d4385af0abb1a71e8cf7"
+      },
+      "battle": {
+        "id": "quest-zander-noriega-the-recon-mission",
+        "title": "The Recon Mission",
+        "artist": "Zander Noriega",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/the-recon-mission",
+        "download": "https://opengameart.org/sites/default/files/Zander%20Noriega%20-%20The%20Recon%20Mission.zip",
+        "archive_member": "Zander Noriega - The Recon Mission.wav",
+        "source_sha256": "d3b0408e2bc7e5fe9fdafa74333ce43c4f0fea9f8d1e7067e7c9aa28eb7b2c93",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "wastes-06",
+      "terrain": "wastes",
+      "exploration": {
+        "id": "quest-jonathan-shaw-heated-lands",
+        "title": "Heated Lands",
+        "artist": "Jonathan Shaw",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/heated-lands-rpg-orchestral-essentials-dungeon-music",
+        "download": "https://opengameart.org/sites/default/files/Heated%20Lands%20MP3.zip",
+        "source_sha256": "e6060e2339dc3bf4a40ad7bac12add0e056367dc38259114b7f99a38704a6be8",
+        "archive_member": "Heated Lands - MP3.mp3",
+        "credit_note": "\"Heated Lands\" composed by Jonathan Shaw (www.jshaw.co.uk)."
+      },
+      "battle": {
+        "id": "quest-matthew-pablo-wasteland-showdown",
+        "title": "Wasteland Showdown",
+        "artist": "Matthew Pablo",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/wasteland-showdown-battle-music",
+        "download": "https://opengameart.org/sites/default/files/Wasteland%20Showdown_0.mp3",
+        "source_sha256": "7fa520bdac696363a6aed71ac72afab07bf4f86cb4a0720a9e2a82cc381c657e",
+        "entry_seconds": 3.88,
+        "credit_note": "Music by Matthew Pablo (www.matthewpablo.com)."
+      }
+    },
+    {
+      "id": "wastes-07",
+      "terrain": "wastes",
+      "exploration": {
+        "id": "quest-juhani-junkala-bazaar",
+        "title": "Bazaar",
+        "artist": "Juhani Junkala",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/jrpg-pack-2-towns",
+        "download": "https://opengameart.org/sites/default/files/JRPG%20Music%20Pack%20%232%20%5BTowns%5D%20by%20Juhani%20Junkala.zip",
+        "archive_member": "Town4 - Bazaar.ogg",
+        "source_sha256": "b56785b248ad0faf629a5981eed7ec507b738abf87230e19ae0dba2f4eb466f8"
+      },
+      "battle": {
+        "id": "quest-peritune-wuxia2",
+        "title": "Wuxia2",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2018/10/13/wuxia2/",
+        "download": "https://peritune.com/music/PerituneMaterial_Wuxia2.mp3",
+        "source_sha256": "3d4b4b98bd5355d48cc18892e781844dd38c2646a4dbe33f14118d3729c9221f",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "wastes-08",
+      "terrain": "wastes",
+      "exploration": {
+        "id": "quest-juhani-junkala-prairie-nights",
+        "title": "Prairie Nights",
+        "artist": "Juhani Junkala",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/jrpg-pack-1-exploration",
+        "download": "https://opengameart.org/sites/default/files/JRPG%20Music%20Pack%20%231%20%5BExploration%5D%20by%20Juhani%20Junkala.zip",
+        "archive_member": "Exploration4 - Prairie Nights.ogg",
+        "source_sha256": "115a36ca3e076e8e4bd6617a205f2b8834ea7bf250f2ba39613a7f1f1834d60a"
+      },
+      "battle": {
+        "id": "quest-alexandr-zhelanov-fantasy-armies",
+        "title": "Fantasy Armies",
+        "artist": "Alexandr Zhelanov",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/fantasy-armies",
+        "download": "https://opengameart.org/sites/default/files/Fantasy%20Armies_0.mp3",
+        "source_sha256": "91d34255e8bd5e36d9e5657fa73665c3b01d9642ffb1e27dd0a915b8305d1795",
+        "entry_seconds": 0.0,
+        "credit_note": "Alexandr Zhelanov (https://soundcloud.com/alexandr-zhelanov)."
+      }
+    },
+    {
+      "id": "wastes-09",
+      "terrain": "wastes",
+      "exploration": {
+        "id": "quest-sketchylogic-shop-of-the-arcane",
+        "title": "Shop of the Arcane",
+        "artist": "SketchyLogic",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/war-of-the-arcane-18-rpg-tracks",
+        "download": "https://opengameart.org/sites/default/files/WaroftheArcane.zip",
+        "archive_member": "07 - Sketchy Logic - Shop of the Arcane.mp3",
+        "source_sha256": "2fdf5238400268576f331ef989034f65617a5f2728d789cc6b16a2827439bb76"
+      },
+      "battle": {
+        "id": "quest-alexandr-zhelanov-battle-theme-4",
+        "title": "Battle Theme 4",
+        "artist": "Alexandr Zhelanov",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/battle-themes",
+        "download": "https://opengameart.org/sites/default/files/Battle%20Themes.zip",
+        "archive_member": "Battle Theme 4.mp3",
+        "source_sha256": "8bbbaa8f5f34b157651745e6ef0c1e8c4e8689566f8e7710647174f1563bd714",
+        "entry_seconds": 0.0,
+        "credit_note": "Alexandr Zhelanov (https://soundcloud.com/alexandr-zhelanov)."
+      }
+    },
+    {
+      "id": "wastes-10",
+      "terrain": "wastes",
+      "exploration": {
+        "id": "quest-sketchylogic-no-man-s-desert",
+        "title": "No Man’s Desert",
+        "artist": "SketchyLogic",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/war-of-the-arcane-18-rpg-tracks",
+        "download": "https://opengameart.org/sites/default/files/WaroftheArcane.zip",
+        "archive_member": "10 - Sketchy Logic - No man_s Desert.mp3",
+        "source_sha256": "2fdf5238400268576f331ef989034f65617a5f2728d789cc6b16a2827439bb76"
+      },
+      "battle": {
+        "id": "quest-peritune-rapid2",
+        "title": "Rapid2",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2016/05/09/rapid2/",
+        "download": "https://peritune.com/music/PerituneMaterial_Rapid2.mp3",
+        "source_sha256": "131c2ca46046b7bf2092abe65d1badc519090066f8c64b7e3e76f393f6454e56",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "ruins-06",
+      "terrain": "ruins",
+      "exploration": {
+        "id": "quest-peritune-cryptic-canvas",
+        "title": "Cryptic Canvas",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2023/09/15/cryptic_canvas/",
+        "download": "https://peritune.com/music/Peritune_Cryptic_Canvas.mp3",
+        "source_sha256": "4fe992e77c0a288ae693bec865b54f07d19faac55b75d68de0114761b2243b2f"
+      },
+      "battle": {
+        "id": "quest-peritune-rapid4",
+        "title": "Rapid4",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2018/11/27/rapid4/",
+        "download": "https://peritune.com/music/PerituneMaterial_Rapid4.mp3",
+        "source_sha256": "c57a91578eb1f40671b3dd0e0854cf7bbeb55616db8941980f209524d926ce03",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "ruins-07",
+      "terrain": "ruins",
+      "exploration": {
+        "id": "quest-juhani-junkala-haunted-veranda",
+        "title": "Haunted Veranda",
+        "artist": "Juhani Junkala",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/gt-rpg-soundtrack",
+        "download": "https://opengameart.org/sites/default/files/gt-rpg-sountrack_2.zip",
+        "archive_member": "gt-rpg-sountrack/21 Juhani Junkala - GT - Haunted Veranda.mp3",
+        "source_sha256": "f5b126c8eab419bf8100da6da2f35b13932f06478033d4385af0abb1a71e8cf7"
+      },
+      "battle": {
+        "id": "quest-hydrogene-jrpg-epic-rock-battle-theme-1",
+        "title": "JRPG Epic Rock Battle Theme #1",
+        "artist": "HydroGene",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/jrpg-epic-rock-battle-theme-1",
+        "download": "https://opengameart.org/sites/default/files/jrpg_battle_full_0.mp3",
+        "source_sha256": "811ae1740c3f4875f860f5f22e415bd56674605aa856de6d1bb09634b951729f",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "ruins-08",
+      "terrain": "ruins",
+      "exploration": {
+        "id": "quest-sketchylogic-the-forgotten-land",
+        "title": "The Forgotten Land",
+        "artist": "SketchyLogic",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/war-of-the-arcane-18-rpg-tracks",
+        "download": "https://opengameart.org/sites/default/files/WaroftheArcane.zip",
+        "archive_member": "09 - Sketchy Logic - The Forgotten Land.mp3",
+        "source_sha256": "2fdf5238400268576f331ef989034f65617a5f2728d789cc6b16a2827439bb76"
+      },
+      "battle": {
+        "id": "quest-sketchylogic-duel-with-the-angel-slayer",
+        "title": "Duel with the Angel Slayer",
+        "artist": "SketchyLogic",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/war-of-the-arcane-18-rpg-tracks",
+        "download": "https://opengameart.org/sites/default/files/WaroftheArcane.zip",
+        "archive_member": "12 - Sketchy Logic - Duel with the Angel Slayer.mp3",
+        "source_sha256": "2fdf5238400268576f331ef989034f65617a5f2728d789cc6b16a2827439bb76",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "ruins-09",
+      "terrain": "ruins",
+      "exploration": {
+        "id": "quest-jonathan-shaw-the-world-at-your-door",
+        "title": "The World at Your Door",
+        "artist": "Jonathan Shaw",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/the-world-at-your-door-rpg-orchestral-essentials-overworld-music",
+        "download": "https://opengameart.org/sites/default/files/The%20World%20At%20Your%20Door%20MP3.zip",
+        "source_sha256": "8d31cb763e8b70fcbc5a77e94a5a8ed8f2edd24b2559935d79346a0a51d86d06",
+        "archive_member": "The World At Your Door MP3.mp3",
+        "credit_note": "\"The World at Your Door\" composed by Jonathan Shaw (www.jshaw.co.uk)."
+      },
+      "battle": {
+        "id": "quest-jo-o-vitor-lisboa-batalha-1",
+        "title": "Batalha #1",
+        "artist": "João Vitor Lisboa",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/orchestral-battle-music-0",
+        "download": "https://opengameart.org/sites/default/files/Batalha%20%231.ogg",
+        "source_sha256": "a106f60511f2306cdecca055a6b5380eadfce0cb3742386c26bc4e3b2d9f6f09",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "ruins-10",
+      "terrain": "ruins",
+      "exploration": {
+        "id": "quest-juhani-junkala-ancient-evil-awakens",
+        "title": "Ancient Evil Awakens",
+        "artist": "Juhani Junkala",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/jrpg-pack-3-evil",
+        "download": "https://opengameart.org/sites/default/files/JRPG%20Music%20Pack%20%233%20%5BEvil%5D%20by%20Juhani%20Junkala.zip",
+        "archive_member": "Evil1 - Ancient Evil Awakens.ogg",
+        "source_sha256": "9f01fafed371d5f5cfdc29fcd4f2df117d4cf733633f667e66c1839f45f7ac71"
+      },
+      "battle": {
+        "id": "quest-juhani-junkala-epic-boss-battle",
+        "title": "Epic Boss Battle",
+        "artist": "Juhani Junkala",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/boss-battle-music",
+        "download": "https://opengameart.org/sites/default/files/Juhani%20Junkala%20-%20Epic%20Boss%20Battle%20%5BSeamlessly%20Looping%5D.wav",
+        "source_sha256": "35f75b4381dfbb053992876f7dfc567d9fd959d61b73954d5b1cd519753e7df1",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "settlement-06",
+      "terrain": "settlement",
+      "exploration": {
+        "id": "quest-juhani-junkala-home-town",
+        "title": "Home Town",
+        "artist": "Juhani Junkala",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/jrpg-pack-2-towns",
+        "download": "https://opengameart.org/sites/default/files/JRPG%20Music%20Pack%20%232%20%5BTowns%5D%20by%20Juhani%20Junkala.zip",
+        "archive_member": "Town1 - Home Town.ogg",
+        "source_sha256": "b56785b248ad0faf629a5981eed7ec507b738abf87230e19ae0dba2f4eb466f8"
+      },
+      "battle": {
+        "id": "quest-telaron-a-regular-battle",
+        "title": "A Regular Battle",
+        "artist": "Telaron",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/a-regular-battle",
+        "download": "https://opengameart.org/sites/default/files/regular%20battle.mp3",
+        "source_sha256": "fd7b2d4658628cff2aaf1a6596a0126ad1557fb8fc3bcab440843889dfbb135c",
+        "entry_seconds": 8.31
+      }
+    },
+    {
+      "id": "settlement-07",
+      "terrain": "settlement",
+      "exploration": {
+        "id": "quest-juhani-junkala-daisy-s-pub",
+        "title": "Daisy’s Pub",
+        "artist": "Juhani Junkala",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/gt-rpg-soundtrack",
+        "download": "https://opengameart.org/sites/default/files/gt-rpg-sountrack_2.zip",
+        "archive_member": "gt-rpg-sountrack/16 Juhani Junkala - GT - Daisys Pub.mp3",
+        "source_sha256": "f5b126c8eab419bf8100da6da2f35b13932f06478033d4385af0abb1a71e8cf7"
+      },
+      "battle": {
+        "id": "quest-peritune-battle-fun",
+        "title": "Battle Fun",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2021/04/13/battle_fun/",
+        "download": "https://peritune.com/music/PerituneMaterial_Battle_Fun.mp3",
+        "source_sha256": "97bf352a32cfffa65432d53a4b880b5e46807a95b189574d07a10ff29d9491e5",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "settlement-08",
+      "terrain": "settlement",
+      "exploration": {
+        "id": "quest-juhani-junkala-sneaking-around",
+        "title": "Sneaking Around",
+        "artist": "Juhani Junkala",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/jrpg-pack-1-exploration",
+        "download": "https://opengameart.org/sites/default/files/JRPG%20Music%20Pack%20%231%20%5BExploration%5D%20by%20Juhani%20Junkala.zip",
+        "archive_member": "Exploration5 - Sneaking Around.ogg",
+        "source_sha256": "115a36ca3e076e8e4bd6617a205f2b8834ea7bf250f2ba39613a7f1f1834d60a"
+      },
+      "battle": {
+        "id": "quest-controllerhead-random-battle",
+        "title": "Random Battle",
+        "artist": "controllerhead",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/random-battle",
+        "download": "https://opengameart.org/sites/default/files/Random%20Battle.mp3",
+        "source_sha256": "c885a549b7cacb5383f2beb366984715cdf4ce631562c00b38bd0e21f836e5fd",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "settlement-09",
+      "terrain": "settlement",
+      "exploration": {
+        "id": "quest-juhani-junkala-where-time-stands-still",
+        "title": "Where Time Stands Still",
+        "artist": "Juhani Junkala",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/jrpg-pack-2-towns",
+        "download": "https://opengameart.org/sites/default/files/JRPG%20Music%20Pack%20%232%20%5BTowns%5D%20by%20Juhani%20Junkala.zip",
+        "archive_member": "Town2 - Where Time Stands Still.ogg",
+        "source_sha256": "b56785b248ad0faf629a5981eed7ec507b738abf87230e19ae0dba2f4eb466f8"
+      },
+      "battle": {
+        "id": "quest-peritune-magic-skirmish",
+        "title": "Magic Skirmish",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2024/09/27/magic_skirmish/",
+        "download": "https://peritune.com/music/Peritune_Magic_Skirmish.mp3",
+        "source_sha256": "ea4bedacbb59bda8e3a8fb66c7ec592f3109b35fb7ddf680ad5f3b578145a880",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "settlement-10",
+      "terrain": "settlement",
+      "exploration": {
+        "id": "quest-peritune-unknown-cities",
+        "title": "Unknown Cities",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2022/06/05/unknown_cities/",
+        "download": "https://peritune.com/music/PerituneMaterial_Unknown_Cities.mp3",
+        "source_sha256": "0354b831be56aa0cd76f182efb0567cf3c6cc8d94fdf3ecd545aa9d5822e6471"
+      },
+      "battle": {
+        "id": "quest-alexandr-zhelanov-battle-theme-2",
+        "title": "Battle Theme 2",
+        "artist": "Alexandr Zhelanov",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/battle-themes",
+        "download": "https://opengameart.org/sites/default/files/Battle%20Themes.zip",
+        "archive_member": "Battle Theme 2.mp3",
+        "source_sha256": "8bbbaa8f5f34b157651745e6ef0c1e8c4e8689566f8e7710647174f1563bd714",
+        "entry_seconds": 0.0,
+        "credit_note": "Alexandr Zhelanov (https://soundcloud.com/alexandr-zhelanov)."
+      }
+    },
+    {
+      "id": "stronghold-06",
+      "terrain": "stronghold",
+      "exploration": {
+        "id": "quest-juhani-junkala-military-base",
+        "title": "Military Base",
+        "artist": "Juhani Junkala",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/jrpg-pack-1-exploration",
+        "download": "https://opengameart.org/sites/default/files/JRPG%20Music%20Pack%20%231%20%5BExploration%5D%20by%20Juhani%20Junkala.zip",
+        "archive_member": "Exploration2 - Military Base.ogg",
+        "source_sha256": "115a36ca3e076e8e4bd6617a205f2b8834ea7bf250f2ba39613a7f1f1834d60a"
+      },
+      "battle": {
+        "id": "quest-juhani-junkala-army-approaching",
+        "title": "Army Approaching",
+        "artist": "Juhani Junkala",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/jrpg-pack-5-action",
+        "download": "https://opengameart.org/sites/default/files/JRPG%20Music%20Pack%20%235%20%5BAction%5D%20by%20Juhani%20Junkala.zip",
+        "archive_member": "Action2 - Army Approaching.ogg",
+        "source_sha256": "5a320c6e3d60a8b69700989f84691f6d87eca86e0c2817c3586fb108b64d5ad6",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "stronghold-07",
+      "terrain": "stronghold",
+      "exploration": {
+        "id": "quest-juhani-junkala-castle-himmendal",
+        "title": "Castle Himmendal",
+        "artist": "Juhani Junkala",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/gt-rpg-soundtrack",
+        "download": "https://opengameart.org/sites/default/files/gt-rpg-sountrack_2.zip",
+        "archive_member": "gt-rpg-sountrack/27 Juhani Junkala - GT - Castle Himmendal.mp3",
+        "source_sha256": "f5b126c8eab419bf8100da6da2f35b13932f06478033d4385af0abb1a71e8cf7"
+      },
+      "battle": {
+        "id": "quest-alexandr-zhelanov-land-of-fearless",
+        "title": "Land of Fearless",
+        "artist": "Alexandr Zhelanov",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/land-of-fearless",
+        "download": "https://opengameart.org/sites/default/files/Land%20of%20fearless.mp3",
+        "source_sha256": "d154b64777578ba72a87e77c990934ad41a014fdc1c138853ddcee05d9c7070e",
+        "entry_seconds": 0.0,
+        "credit_note": "Alexandr Zhelanov (https://soundcloud.com/alexandr-zhelanov)."
+      }
+    },
+    {
+      "id": "stronghold-08",
+      "terrain": "stronghold",
+      "exploration": {
+        "id": "quest-peritune-steam-fortress",
+        "title": "Steam Fortress",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2020/05/15/steam_fortress/",
+        "download": "https://peritune.com/music/PerituneMaterial_Steam_Fortress.mp3",
+        "source_sha256": "c4329a668739372583557bd22ad3b57f7cd2c9a410d01269bc0e767cde52c38a"
+      },
+      "battle": {
+        "id": "quest-zander-noriega-fight-them-until-we-can-t",
+        "title": "Fight Them Until We Can't",
+        "artist": "Zander Noriega",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/fight-them-until-we-cant",
+        "download": "https://opengameart.org/sites/default/files/zander_noriega-fight_them_until_we_cant.zip",
+        "archive_member": "Zander Noriega - Fight Them Until We Cant.wav",
+        "source_sha256": "c998a9ec84cd5e03ea948489266a59a6f382e5e2b4139e645746cc2849797ea3",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "stronghold-09",
+      "terrain": "stronghold",
+      "exploration": {
+        "id": "quest-sketchylogic-shop-of-steel",
+        "title": "Shop of Steel",
+        "artist": "SketchyLogic",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/war-of-the-arcane-18-rpg-tracks",
+        "download": "https://opengameart.org/sites/default/files/WaroftheArcane.zip",
+        "archive_member": "13 - Sketchy Logic - Shop of Steel.mp3",
+        "source_sha256": "2fdf5238400268576f331ef989034f65617a5f2728d789cc6b16a2827439bb76"
+      },
+      "battle": {
+        "id": "quest-juhani-junkala-preparing-for-battle",
+        "title": "Preparing For Battle",
+        "artist": "Juhani Junkala",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/jrpg-pack-5-action",
+        "download": "https://opengameart.org/sites/default/files/JRPG%20Music%20Pack%20%235%20%5BAction%5D%20by%20Juhani%20Junkala.zip",
+        "archive_member": "Action3 - Preparing For Battle.ogg",
+        "source_sha256": "5a320c6e3d60a8b69700989f84691f6d87eca86e0c2817c3586fb108b64d5ad6",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "stronghold-10",
+      "terrain": "stronghold",
+      "exploration": {
+        "id": "quest-juhani-junkala-knights-theme-a",
+        "title": "Knights Theme A",
+        "artist": "Juhani Junkala",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/gt-rpg-soundtrack",
+        "download": "https://opengameart.org/sites/default/files/gt-rpg-sountrack_2.zip",
+        "archive_member": "gt-rpg-sountrack/09 Juhani Junkala - GT - Knights Theme A.mp3",
+        "source_sha256": "f5b126c8eab419bf8100da6da2f35b13932f06478033d4385af0abb1a71e8cf7"
+      },
+      "battle": {
+        "id": "quest-marcus-rasseli-the-battle",
+        "title": "The Battle",
+        "artist": "Marcus Rasseli",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/the-battle",
+        "download": "https://opengameart.org/sites/default/files/osn2u.mp3",
+        "source_sha256": "152e50f1a10e0384c8d4b7c9fd542b9457bc61c016a56c97276dbc15104b59b5",
+        "entry_seconds": 1.85
+      }
+    },
+    {
+      "id": "otherworld-06",
+      "terrain": "otherworld",
+      "exploration": {
+        "id": "quest-juhani-junkala-crystal-palace",
+        "title": "Crystal Palace",
+        "artist": "Juhani Junkala",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/gt-rpg-soundtrack",
+        "download": "https://opengameart.org/sites/default/files/gt-rpg-sountrack_2.zip",
+        "archive_member": "gt-rpg-sountrack/11 Juhani Junkala - GT - Crystal Palace.mp3",
+        "source_sha256": "f5b126c8eab419bf8100da6da2f35b13932f06478033d4385af0abb1a71e8cf7"
+      },
+      "battle": {
+        "id": "quest-juhani-junkala-battle-crystal-world",
+        "title": "Battle - Crystal World",
+        "artist": "Juhani Junkala",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/gt-rpg-soundtrack",
+        "download": "https://opengameart.org/sites/default/files/gt-rpg-sountrack_2.zip",
+        "archive_member": "gt-rpg-sountrack/13 Juhani Junkala - GT - Battle - Crystal World.mp3",
+        "source_sha256": "f5b126c8eab419bf8100da6da2f35b13932f06478033d4385af0abb1a71e8cf7",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "otherworld-07",
+      "terrain": "otherworld",
+      "exploration": {
+        "id": "quest-peritune-black-crystal",
+        "title": "Black Crystal",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2023/11/23/black_crystal/",
+        "download": "https://peritune.com/music/Peritune_Black_Crystal.mp3",
+        "source_sha256": "924ac77aed18559e0baba6ffff57f8ea45bac31b8bd93ca75bd2ebee7fcedccc"
+      },
+      "battle": {
+        "id": "quest-peritune-rapid",
+        "title": "Rapid",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2015/11/06/rapid/",
+        "download": "https://peritune.com/music/PerituneMaterial_Rapid.mp3",
+        "source_sha256": "1a58f0b329da80692b6f72c752115d6fed6ee57a48aa292a101dcc0e83793e7a",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "otherworld-08",
+      "terrain": "otherworld",
+      "exploration": {
+        "id": "quest-juhani-junkala-whispers-from-beyond",
+        "title": "Whispers From Beyond",
+        "artist": "Juhani Junkala",
+        "license": "CC0 1.0",
+        "source": "https://opengameart.org/content/jrpg-pack-3-evil",
+        "download": "https://opengameart.org/sites/default/files/JRPG%20Music%20Pack%20%233%20%5BEvil%5D%20by%20Juhani%20Junkala.zip",
+        "archive_member": "Evil5 - Whispers From Beyond.ogg",
+        "source_sha256": "9f01fafed371d5f5cfdc29fcd4f2df117d4cf733633f667e66c1839f45f7ac71"
+      },
+      "battle": {
+        "id": "quest-sketchylogic-destroy-the-divine",
+        "title": "Destroy the Divine",
+        "artist": "SketchyLogic",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/war-of-the-arcane-18-rpg-tracks",
+        "download": "https://opengameart.org/sites/default/files/WaroftheArcane.zip",
+        "archive_member": "16 - Sketchy Logic - Destroy the Divine.mp3",
+        "source_sha256": "2fdf5238400268576f331ef989034f65617a5f2728d789cc6b16a2827439bb76",
+        "entry_seconds": 9.88
+      }
+    },
+    {
+      "id": "otherworld-09",
+      "terrain": "otherworld",
+      "exploration": {
+        "id": "quest-peritune-midnight-masquerade",
+        "title": "Midnight Masquerade",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2023/06/15/midnight_masquerade/",
+        "download": "https://peritune.com/music/Peritune_Midnight_Masquerade.mp3",
+        "source_sha256": "af40199cfe367df53d101a293db8c563657a87bef336aa27d6a6cd889fcf7894"
+      },
+      "battle": {
+        "id": "quest-peritune-wuxia",
+        "title": "Wuxia",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2018/06/24/wuxia/",
+        "download": "https://peritune.com/music/PerituneMaterial_Wuxia.mp3",
+        "source_sha256": "fab4efe68237edd1bca55ce8a51f0d7587efe854d3dfb4a455c634801101d61c",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "otherworld-10",
+      "terrain": "otherworld",
+      "exploration": {
+        "id": "quest-juhani-junkala-dragon-gods",
+        "title": "Dragon Gods",
+        "artist": "Juhani Junkala",
+        "license": "CC BY 4.0",
+        "source": "https://opengameart.org/content/gt-rpg-soundtrack",
+        "download": "https://opengameart.org/sites/default/files/gt-rpg-sountrack_2.zip",
+        "archive_member": "gt-rpg-sountrack/33 Juhani Junkala - GT - Dragon Gods.mp3",
+        "source_sha256": "f5b126c8eab419bf8100da6da2f35b13932f06478033d4385af0abb1a71e8cf7"
+      },
+      "battle": {
+        "id": "quest-alexandr-zhelanov-it-s-our-battle",
+        "title": "It’s Our Battle",
+        "artist": "Alexandr Zhelanov",
+        "license": "CC BY 3.0",
+        "source": "https://opengameart.org/content/its-our-battle",
+        "download": "https://opengameart.org/sites/default/files/It%27s%20our%20battle.mp3",
+        "source_sha256": "e53f657647439e31b7e6e125a0ab35d04dbcd0da5e53a614cefc8dd0c1a9fa71",
+        "entry_seconds": 0.0,
+        "credit_note": "Alexandr Zhelanov (https://soundcloud.com/alexandr-zhelanov)."
+      }
     }
   ],
   "routes": {
@@ -3618,49 +7461,49 @@
     "sanctum": "sanctum-01",
     "otherworld": "otherworld-01",
     "wilderness/bandits": "wilderness-01",
-    "wilderness/beasts": "wilderness-01",
-    "wilderness/catfolk-bazaar": "wilderness-03",
+    "wilderness/beasts": "wilderness-06",
+    "wilderness/catfolk-bazaar": "wilderness-07",
     "wilderness/celestials": "wilderness-02",
     "wilderness/constructs": "wilderness-04",
     "wilderness/cultists": "wilderness-05",
-    "wilderness/demons": "wilderness-05",
+    "wilderness/demons": "wilderness-08",
     "wilderness/devils": "wilderness-05",
-    "wilderness/dragon-throne": "wilderness-05",
-    "wilderness/dragons": "wilderness-05",
-    "wilderness/eastern-empire": "wilderness-04",
+    "wilderness/dragon-throne": "wilderness-10",
+    "wilderness/dragons": "wilderness-09",
+    "wilderness/eastern-empire": "wilderness-08",
     "wilderness/eldritch": "wilderness-02",
-    "wilderness/elven-woods": "wilderness-02",
+    "wilderness/elven-woods": "wilderness-09",
     "wilderness/ensorcelled-thralls": "wilderness-05",
     "wilderness/gargoyles": "wilderness-04",
-    "wilderness/ghosts": "wilderness-02",
-    "wilderness/golems": "wilderness-04",
+    "wilderness/ghosts": "wilderness-10",
+    "wilderness/golems": "wilderness-08",
     "wilderness/greenskins": "wilderness-01",
-    "wilderness/inquisitors": "wilderness-04",
+    "wilderness/inquisitors": "wilderness-07",
     "wilderness/insects": "wilderness-01",
     "wilderness/mermen": "wilderness-02",
-    "wilderness/northern-jarldom": "wilderness-03",
-    "wilderness/orc-horde": "wilderness-05",
+    "wilderness/northern-jarldom": "wilderness-07",
+    "wilderness/orc-horde": "wilderness-06",
     "wilderness/plants": "wilderness-02",
-    "wilderness/skeletons": "wilderness-05",
-    "wilderness/slavers": "wilderness-01",
-    "wilderness/slimes": "wilderness-02",
+    "wilderness/skeletons": "wilderness-10",
+    "wilderness/slavers": "wilderness-07",
+    "wilderness/slimes": "wilderness-08",
     "wilderness/soldiers": "wilderness-03",
     "wilderness/southern-isles": "wilderness-03",
-    "wilderness/spirits": "wilderness-02",
+    "wilderness/spirits": "wilderness-09",
     "wilderness/tribesmen": "wilderness-03",
-    "wilderness/unknown": "wilderness-01",
-    "wilderness/vampires": "wilderness-05",
+    "wilderness/unknown": "wilderness-06",
+    "wilderness/vampires": "wilderness-10",
     "wilderness/western-kingdom": "wilderness-04",
     "wilderness/wolfkin-tribes": "wilderness-01",
     "wilderness/zombies": "wilderness-05",
-    "mountains-frozen-north/bandits": "mountains-frozen-north-01",
+    "mountains-frozen-north/bandits": "mountains-frozen-north-07",
     "mountains-frozen-north/beasts": "mountains-frozen-north-02",
     "mountains-frozen-north/catfolk-bazaar": "mountains-frozen-north-01",
-    "mountains-frozen-north/celestials": "mountains-frozen-north-04",
-    "mountains-frozen-north/constructs": "mountains-frozen-north-03",
+    "mountains-frozen-north/celestials": "mountains-frozen-north-09",
+    "mountains-frozen-north/constructs": "mountains-frozen-north-10",
     "mountains-frozen-north/cultists": "mountains-frozen-north-02",
-    "mountains-frozen-north/demons": "mountains-frozen-north-02",
-    "mountains-frozen-north/devils": "mountains-frozen-north-04",
+    "mountains-frozen-north/demons": "mountains-frozen-north-10",
+    "mountains-frozen-north/devils": "mountains-frozen-north-10",
     "mountains-frozen-north/dragon-throne": "mountains-frozen-north-03",
     "mountains-frozen-north/dragons": "mountains-frozen-north-03",
     "mountains-frozen-north/eastern-empire": "mountains-frozen-north-04",
@@ -3669,314 +7512,314 @@
     "mountains-frozen-north/ensorcelled-thralls": "mountains-frozen-north-02",
     "mountains-frozen-north/gargoyles": "mountains-frozen-north-03",
     "mountains-frozen-north/ghosts": "mountains-frozen-north-05",
-    "mountains-frozen-north/golems": "mountains-frozen-north-03",
-    "mountains-frozen-north/greenskins": "mountains-frozen-north-02",
+    "mountains-frozen-north/golems": "mountains-frozen-north-10",
+    "mountains-frozen-north/greenskins": "mountains-frozen-north-06",
     "mountains-frozen-north/inquisitors": "mountains-frozen-north-04",
-    "mountains-frozen-north/insects": "mountains-frozen-north-01",
+    "mountains-frozen-north/insects": "mountains-frozen-north-08",
     "mountains-frozen-north/mermen": "mountains-frozen-north-04",
-    "mountains-frozen-north/northern-jarldom": "mountains-frozen-north-04",
-    "mountains-frozen-north/orc-horde": "mountains-frozen-north-02",
-    "mountains-frozen-north/plants": "mountains-frozen-north-03",
-    "mountains-frozen-north/skeletons": "mountains-frozen-north-05",
+    "mountains-frozen-north/northern-jarldom": "mountains-frozen-north-06",
+    "mountains-frozen-north/orc-horde": "mountains-frozen-north-07",
+    "mountains-frozen-north/plants": "mountains-frozen-north-08",
+    "mountains-frozen-north/skeletons": "mountains-frozen-north-09",
     "mountains-frozen-north/slavers": "mountains-frozen-north-01",
     "mountains-frozen-north/slimes": "mountains-frozen-north-05",
-    "mountains-frozen-north/soldiers": "mountains-frozen-north-04",
-    "mountains-frozen-north/southern-isles": "mountains-frozen-north-01",
-    "mountains-frozen-north/spirits": "mountains-frozen-north-05",
-    "mountains-frozen-north/tribesmen": "mountains-frozen-north-04",
+    "mountains-frozen-north/soldiers": "mountains-frozen-north-07",
+    "mountains-frozen-north/southern-isles": "mountains-frozen-north-08",
+    "mountains-frozen-north/spirits": "mountains-frozen-north-08",
+    "mountains-frozen-north/tribesmen": "mountains-frozen-north-06",
     "mountains-frozen-north/unknown": "mountains-frozen-north-01",
-    "mountains-frozen-north/vampires": "mountains-frozen-north-05",
+    "mountains-frozen-north/vampires": "mountains-frozen-north-09",
     "mountains-frozen-north/western-kingdom": "mountains-frozen-north-04",
-    "mountains-frozen-north/wolfkin-tribes": "mountains-frozen-north-02",
+    "mountains-frozen-north/wolfkin-tribes": "mountains-frozen-north-06",
     "mountains-frozen-north/zombies": "mountains-frozen-north-02",
-    "caves-undercity/bandits": "caves-undercity-01",
+    "caves-undercity/bandits": "caves-undercity-06",
     "caves-undercity/beasts": "caves-undercity-01",
-    "caves-undercity/catfolk-bazaar": "caves-undercity-03",
-    "caves-undercity/celestials": "caves-undercity-04",
-    "caves-undercity/constructs": "caves-undercity-03",
-    "caves-undercity/cultists": "caves-undercity-02",
-    "caves-undercity/demons": "caves-undercity-04",
+    "caves-undercity/catfolk-bazaar": "caves-undercity-02",
+    "caves-undercity/celestials": "caves-undercity-10",
+    "caves-undercity/constructs": "caves-undercity-06",
+    "caves-undercity/cultists": "caves-undercity-10",
+    "caves-undercity/demons": "caves-undercity-08",
     "caves-undercity/devils": "caves-undercity-05",
-    "caves-undercity/dragon-throne": "caves-undercity-03",
+    "caves-undercity/dragon-throne": "caves-undercity-08",
     "caves-undercity/dragons": "caves-undercity-03",
-    "caves-undercity/eastern-empire": "caves-undercity-03",
+    "caves-undercity/eastern-empire": "caves-undercity-06",
     "caves-undercity/eldritch": "caves-undercity-02",
-    "caves-undercity/elven-woods": "caves-undercity-05",
-    "caves-undercity/ensorcelled-thralls": "caves-undercity-02",
-    "caves-undercity/gargoyles": "caves-undercity-03",
+    "caves-undercity/elven-woods": "caves-undercity-10",
+    "caves-undercity/ensorcelled-thralls": "caves-undercity-10",
+    "caves-undercity/gargoyles": "caves-undercity-08",
     "caves-undercity/ghosts": "caves-undercity-04",
-    "caves-undercity/golems": "caves-undercity-03",
-    "caves-undercity/greenskins": "caves-undercity-01",
+    "caves-undercity/golems": "caves-undercity-06",
+    "caves-undercity/greenskins": "caves-undercity-07",
     "caves-undercity/inquisitors": "caves-undercity-02",
     "caves-undercity/insects": "caves-undercity-03",
-    "caves-undercity/mermen": "caves-undercity-05",
+    "caves-undercity/mermen": "caves-undercity-09",
     "caves-undercity/northern-jarldom": "caves-undercity-04",
-    "caves-undercity/orc-horde": "caves-undercity-03",
+    "caves-undercity/orc-horde": "caves-undercity-07",
     "caves-undercity/plants": "caves-undercity-05",
     "caves-undercity/skeletons": "caves-undercity-04",
     "caves-undercity/slavers": "caves-undercity-02",
-    "caves-undercity/slimes": "caves-undercity-03",
+    "caves-undercity/slimes": "caves-undercity-07",
     "caves-undercity/soldiers": "caves-undercity-03",
     "caves-undercity/southern-isles": "caves-undercity-05",
     "caves-undercity/spirits": "caves-undercity-05",
-    "caves-undercity/tribesmen": "caves-undercity-01",
+    "caves-undercity/tribesmen": "caves-undercity-07",
     "caves-undercity/unknown": "caves-undercity-01",
-    "caves-undercity/vampires": "caves-undercity-02",
+    "caves-undercity/vampires": "caves-undercity-09",
     "caves-undercity/western-kingdom": "caves-undercity-03",
     "caves-undercity/wolfkin-tribes": "caves-undercity-01",
-    "caves-undercity/zombies": "caves-undercity-04",
-    "waterside/bandits": "waterside-02",
+    "caves-undercity/zombies": "caves-undercity-09",
+    "waterside/bandits": "waterside-06",
     "waterside/beasts": "waterside-01",
-    "waterside/catfolk-bazaar": "waterside-02",
-    "waterside/celestials": "waterside-01",
-    "waterside/constructs": "waterside-03",
+    "waterside/catfolk-bazaar": "waterside-07",
+    "waterside/celestials": "waterside-09",
+    "waterside/constructs": "waterside-10",
     "waterside/cultists": "waterside-02",
     "waterside/demons": "waterside-04",
     "waterside/devils": "waterside-02",
     "waterside/dragon-throne": "waterside-03",
     "waterside/dragons": "waterside-03",
-    "waterside/eastern-empire": "waterside-03",
-    "waterside/eldritch": "waterside-04",
-    "waterside/elven-woods": "waterside-05",
+    "waterside/eastern-empire": "waterside-10",
+    "waterside/eldritch": "waterside-05",
+    "waterside/elven-woods": "waterside-08",
     "waterside/ensorcelled-thralls": "waterside-04",
-    "waterside/gargoyles": "waterside-01",
-    "waterside/ghosts": "waterside-04",
+    "waterside/gargoyles": "waterside-10",
+    "waterside/ghosts": "waterside-09",
     "waterside/golems": "waterside-01",
-    "waterside/greenskins": "waterside-04",
-    "waterside/inquisitors": "waterside-03",
+    "waterside/greenskins": "waterside-08",
+    "waterside/inquisitors": "waterside-05",
     "waterside/insects": "waterside-01",
-    "waterside/mermen": "waterside-03",
+    "waterside/mermen": "waterside-09",
     "waterside/northern-jarldom": "waterside-05",
     "waterside/orc-horde": "waterside-04",
-    "waterside/plants": "waterside-01",
+    "waterside/plants": "waterside-08",
     "waterside/skeletons": "waterside-04",
-    "waterside/slavers": "waterside-04",
+    "waterside/slavers": "waterside-06",
     "waterside/slimes": "waterside-01",
     "waterside/soldiers": "waterside-03",
-    "waterside/southern-isles": "waterside-05",
-    "waterside/spirits": "waterside-01",
-    "waterside/tribesmen": "waterside-01",
-    "waterside/unknown": "waterside-01",
+    "waterside/southern-isles": "waterside-06",
+    "waterside/spirits": "waterside-09",
+    "waterside/tribesmen": "waterside-07",
+    "waterside/unknown": "waterside-07",
     "waterside/vampires": "waterside-02",
-    "waterside/western-kingdom": "waterside-03",
+    "waterside/western-kingdom": "waterside-07",
     "waterside/wolfkin-tribes": "waterside-05",
-    "waterside/zombies": "waterside-04",
+    "waterside/zombies": "waterside-10",
     "wastes/bandits": "wastes-02",
     "wastes/beasts": "wastes-05",
-    "wastes/catfolk-bazaar": "wastes-05",
-    "wastes/celestials": "wastes-04",
+    "wastes/catfolk-bazaar": "wastes-07",
+    "wastes/celestials": "wastes-01",
     "wastes/constructs": "wastes-01",
     "wastes/cultists": "wastes-04",
-    "wastes/demons": "wastes-04",
-    "wastes/devils": "wastes-03",
+    "wastes/demons": "wastes-06",
+    "wastes/devils": "wastes-06",
     "wastes/dragon-throne": "wastes-04",
-    "wastes/dragons": "wastes-04",
-    "wastes/eastern-empire": "wastes-02",
-    "wastes/eldritch": "wastes-04",
+    "wastes/dragons": "wastes-06",
+    "wastes/eastern-empire": "wastes-07",
+    "wastes/eldritch": "wastes-10",
     "wastes/elven-woods": "wastes-05",
     "wastes/ensorcelled-thralls": "wastes-03",
-    "wastes/gargoyles": "wastes-01",
+    "wastes/gargoyles": "wastes-09",
     "wastes/ghosts": "wastes-03",
-    "wastes/golems": "wastes-03",
+    "wastes/golems": "wastes-10",
     "wastes/greenskins": "wastes-02",
     "wastes/inquisitors": "wastes-03",
-    "wastes/insects": "wastes-04",
+    "wastes/insects": "wastes-09",
     "wastes/mermen": "wastes-05",
-    "wastes/northern-jarldom": "wastes-03",
+    "wastes/northern-jarldom": "wastes-08",
     "wastes/orc-horde": "wastes-02",
-    "wastes/plants": "wastes-05",
+    "wastes/plants": "wastes-10",
     "wastes/skeletons": "wastes-04",
-    "wastes/slavers": "wastes-02",
+    "wastes/slavers": "wastes-07",
     "wastes/slimes": "wastes-04",
-    "wastes/soldiers": "wastes-03",
+    "wastes/soldiers": "wastes-08",
     "wastes/southern-isles": "wastes-05",
-    "wastes/spirits": "wastes-05",
-    "wastes/tribesmen": "wastes-03",
+    "wastes/spirits": "wastes-10",
+    "wastes/tribesmen": "wastes-07",
     "wastes/unknown": "wastes-01",
-    "wastes/vampires": "wastes-04",
-    "wastes/western-kingdom": "wastes-03",
+    "wastes/vampires": "wastes-08",
+    "wastes/western-kingdom": "wastes-08",
     "wastes/wolfkin-tribes": "wastes-03",
-    "wastes/zombies": "wastes-04",
+    "wastes/zombies": "wastes-09",
     "ruins/bandits": "ruins-01",
     "ruins/beasts": "ruins-03",
     "ruins/catfolk-bazaar": "ruins-03",
     "ruins/celestials": "ruins-02",
-    "ruins/constructs": "ruins-04",
-    "ruins/cultists": "ruins-01",
-    "ruins/demons": "ruins-02",
+    "ruins/constructs": "ruins-08",
+    "ruins/cultists": "ruins-10",
+    "ruins/demons": "ruins-10",
     "ruins/devils": "ruins-02",
-    "ruins/dragon-throne": "ruins-05",
+    "ruins/dragon-throne": "ruins-10",
     "ruins/dragons": "ruins-05",
-    "ruins/eastern-empire": "ruins-02",
-    "ruins/eldritch": "ruins-04",
-    "ruins/elven-woods": "ruins-01",
+    "ruins/eastern-empire": "ruins-06",
+    "ruins/eldritch": "ruins-06",
+    "ruins/elven-woods": "ruins-07",
     "ruins/ensorcelled-thralls": "ruins-04",
     "ruins/gargoyles": "ruins-05",
-    "ruins/ghosts": "ruins-01",
-    "ruins/golems": "ruins-04",
+    "ruins/ghosts": "ruins-07",
+    "ruins/golems": "ruins-08",
     "ruins/greenskins": "ruins-04",
     "ruins/inquisitors": "ruins-02",
     "ruins/insects": "ruins-04",
-    "ruins/mermen": "ruins-01",
-    "ruins/northern-jarldom": "ruins-03",
+    "ruins/mermen": "ruins-08",
+    "ruins/northern-jarldom": "ruins-09",
     "ruins/orc-horde": "ruins-04",
     "ruins/plants": "ruins-01",
     "ruins/skeletons": "ruins-03",
-    "ruins/slavers": "ruins-04",
+    "ruins/slavers": "ruins-08",
     "ruins/slimes": "ruins-01",
     "ruins/soldiers": "ruins-02",
     "ruins/southern-isles": "ruins-01",
-    "ruins/spirits": "ruins-01",
-    "ruins/tribesmen": "ruins-01",
-    "ruins/unknown": "ruins-01",
-    "ruins/vampires": "ruins-02",
-    "ruins/western-kingdom": "ruins-02",
+    "ruins/spirits": "ruins-06",
+    "ruins/tribesmen": "ruins-09",
+    "ruins/unknown": "ruins-09",
+    "ruins/vampires": "ruins-07",
+    "ruins/western-kingdom": "ruins-09",
     "ruins/wolfkin-tribes": "ruins-05",
-    "ruins/zombies": "ruins-03",
-    "settlement/bandits": "settlement-05",
-    "settlement/beasts": "settlement-05",
-    "settlement/catfolk-bazaar": "settlement-03",
+    "ruins/zombies": "ruins-07",
+    "settlement/bandits": "settlement-07",
+    "settlement/beasts": "settlement-09",
+    "settlement/catfolk-bazaar": "settlement-07",
     "settlement/celestials": "settlement-04",
     "settlement/constructs": "settlement-02",
-    "settlement/cultists": "settlement-05",
-    "settlement/demons": "settlement-05",
+    "settlement/cultists": "settlement-10",
+    "settlement/demons": "settlement-08",
     "settlement/devils": "settlement-04",
-    "settlement/dragon-throne": "settlement-04",
+    "settlement/dragon-throne": "settlement-05",
     "settlement/dragons": "settlement-04",
-    "settlement/eastern-empire": "settlement-04",
+    "settlement/eastern-empire": "settlement-10",
     "settlement/eldritch": "settlement-05",
-    "settlement/elven-woods": "settlement-03",
-    "settlement/ensorcelled-thralls": "settlement-05",
+    "settlement/elven-woods": "settlement-09",
+    "settlement/ensorcelled-thralls": "settlement-01",
     "settlement/gargoyles": "settlement-02",
     "settlement/ghosts": "settlement-04",
-    "settlement/golems": "settlement-02",
-    "settlement/greenskins": "settlement-02",
-    "settlement/inquisitors": "settlement-02",
+    "settlement/golems": "settlement-08",
+    "settlement/greenskins": "settlement-06",
+    "settlement/inquisitors": "settlement-08",
     "settlement/insects": "settlement-05",
     "settlement/mermen": "settlement-03",
-    "settlement/northern-jarldom": "settlement-03",
+    "settlement/northern-jarldom": "settlement-07",
     "settlement/orc-horde": "settlement-02",
     "settlement/plants": "settlement-03",
     "settlement/skeletons": "settlement-02",
-    "settlement/slavers": "settlement-05",
+    "settlement/slavers": "settlement-07",
     "settlement/slimes": "settlement-05",
-    "settlement/soldiers": "settlement-02",
-    "settlement/southern-isles": "settlement-03",
-    "settlement/spirits": "settlement-03",
-    "settlement/tribesmen": "settlement-03",
+    "settlement/soldiers": "settlement-06",
+    "settlement/southern-isles": "settlement-08",
+    "settlement/spirits": "settlement-09",
+    "settlement/tribesmen": "settlement-06",
     "settlement/unknown": "settlement-01",
-    "settlement/vampires": "settlement-04",
-    "settlement/western-kingdom": "settlement-04",
+    "settlement/vampires": "settlement-10",
+    "settlement/western-kingdom": "settlement-06",
     "settlement/wolfkin-tribes": "settlement-03",
     "settlement/zombies": "settlement-01",
-    "stronghold/bandits": "stronghold-01",
+    "stronghold/bandits": "stronghold-06",
     "stronghold/beasts": "stronghold-01",
-    "stronghold/catfolk-bazaar": "stronghold-05",
-    "stronghold/celestials": "stronghold-04",
-    "stronghold/constructs": "stronghold-02",
-    "stronghold/cultists": "stronghold-01",
-    "stronghold/demons": "stronghold-03",
-    "stronghold/devils": "stronghold-05",
+    "stronghold/catfolk-bazaar": "stronghold-09",
+    "stronghold/celestials": "stronghold-10",
+    "stronghold/constructs": "stronghold-07",
+    "stronghold/cultists": "stronghold-05",
+    "stronghold/demons": "stronghold-09",
+    "stronghold/devils": "stronghold-07",
     "stronghold/dragon-throne": "stronghold-03",
-    "stronghold/dragons": "stronghold-03",
+    "stronghold/dragons": "stronghold-07",
     "stronghold/eastern-empire": "stronghold-02",
     "stronghold/eldritch": "stronghold-01",
     "stronghold/elven-woods": "stronghold-04",
     "stronghold/ensorcelled-thralls": "stronghold-02",
-    "stronghold/gargoyles": "stronghold-01",
-    "stronghold/ghosts": "stronghold-01",
-    "stronghold/golems": "stronghold-02",
+    "stronghold/gargoyles": "stronghold-08",
+    "stronghold/ghosts": "stronghold-10",
+    "stronghold/golems": "stronghold-08",
     "stronghold/greenskins": "stronghold-03",
-    "stronghold/inquisitors": "stronghold-02",
+    "stronghold/inquisitors": "stronghold-06",
     "stronghold/insects": "stronghold-02",
-    "stronghold/mermen": "stronghold-01",
+    "stronghold/mermen": "stronghold-05",
     "stronghold/northern-jarldom": "stronghold-04",
-    "stronghold/orc-horde": "stronghold-03",
-    "stronghold/plants": "stronghold-01",
+    "stronghold/orc-horde": "stronghold-06",
+    "stronghold/plants": "stronghold-04",
     "stronghold/skeletons": "stronghold-02",
-    "stronghold/slavers": "stronghold-01",
+    "stronghold/slavers": "stronghold-08",
     "stronghold/slimes": "stronghold-01",
     "stronghold/soldiers": "stronghold-03",
     "stronghold/southern-isles": "stronghold-05",
-    "stronghold/spirits": "stronghold-01",
+    "stronghold/spirits": "stronghold-10",
     "stronghold/tribesmen": "stronghold-04",
-    "stronghold/unknown": "stronghold-01",
-    "stronghold/vampires": "stronghold-01",
-    "stronghold/western-kingdom": "stronghold-03",
-    "stronghold/wolfkin-tribes": "stronghold-04",
-    "stronghold/zombies": "stronghold-02",
+    "stronghold/unknown": "stronghold-07",
+    "stronghold/vampires": "stronghold-09",
+    "stronghold/western-kingdom": "stronghold-10",
+    "stronghold/wolfkin-tribes": "stronghold-09",
+    "stronghold/zombies": "stronghold-01",
     "sanctum/bandits": "sanctum-05",
-    "sanctum/beasts": "sanctum-01",
-    "sanctum/catfolk-bazaar": "sanctum-05",
-    "sanctum/celestials": "sanctum-04",
-    "sanctum/constructs": "sanctum-02",
+    "sanctum/beasts": "sanctum-10",
+    "sanctum/catfolk-bazaar": "sanctum-08",
+    "sanctum/celestials": "sanctum-06",
+    "sanctum/constructs": "sanctum-07",
     "sanctum/cultists": "sanctum-02",
     "sanctum/demons": "sanctum-02",
     "sanctum/devils": "sanctum-01",
     "sanctum/dragon-throne": "sanctum-02",
-    "sanctum/dragons": "sanctum-02",
-    "sanctum/eastern-empire": "sanctum-04",
-    "sanctum/eldritch": "sanctum-01",
+    "sanctum/dragons": "sanctum-07",
+    "sanctum/eastern-empire": "sanctum-09",
+    "sanctum/eldritch": "sanctum-08",
     "sanctum/elven-woods": "sanctum-04",
     "sanctum/ensorcelled-thralls": "sanctum-02",
     "sanctum/gargoyles": "sanctum-04",
     "sanctum/ghosts": "sanctum-03",
-    "sanctum/golems": "sanctum-02",
-    "sanctum/greenskins": "sanctum-05",
-    "sanctum/inquisitors": "sanctum-04",
+    "sanctum/golems": "sanctum-07",
+    "sanctum/greenskins": "sanctum-09",
+    "sanctum/inquisitors": "sanctum-06",
     "sanctum/insects": "sanctum-01",
     "sanctum/mermen": "sanctum-04",
     "sanctum/northern-jarldom": "sanctum-05",
     "sanctum/orc-horde": "sanctum-05",
     "sanctum/plants": "sanctum-03",
-    "sanctum/skeletons": "sanctum-03",
+    "sanctum/skeletons": "sanctum-10",
     "sanctum/slavers": "sanctum-05",
     "sanctum/slimes": "sanctum-01",
-    "sanctum/soldiers": "sanctum-04",
-    "sanctum/southern-isles": "sanctum-05",
-    "sanctum/spirits": "sanctum-03",
-    "sanctum/tribesmen": "sanctum-05",
+    "sanctum/soldiers": "sanctum-06",
+    "sanctum/southern-isles": "sanctum-07",
+    "sanctum/spirits": "sanctum-09",
+    "sanctum/tribesmen": "sanctum-10",
     "sanctum/unknown": "sanctum-01",
-    "sanctum/vampires": "sanctum-02",
-    "sanctum/western-kingdom": "sanctum-04",
-    "sanctum/wolfkin-tribes": "sanctum-05",
+    "sanctum/vampires": "sanctum-08",
+    "sanctum/western-kingdom": "sanctum-06",
+    "sanctum/wolfkin-tribes": "sanctum-10",
     "sanctum/zombies": "sanctum-03",
     "otherworld/bandits": "otherworld-03",
     "otherworld/beasts": "otherworld-02",
-    "otherworld/catfolk-bazaar": "otherworld-03",
-    "otherworld/celestials": "otherworld-03",
-    "otherworld/constructs": "otherworld-02",
-    "otherworld/cultists": "otherworld-01",
-    "otherworld/demons": "otherworld-05",
+    "otherworld/catfolk-bazaar": "otherworld-09",
+    "otherworld/celestials": "otherworld-06",
+    "otherworld/constructs": "otherworld-06",
+    "otherworld/cultists": "otherworld-08",
+    "otherworld/demons": "otherworld-07",
     "otherworld/devils": "otherworld-01",
-    "otherworld/dragon-throne": "otherworld-05",
-    "otherworld/dragons": "otherworld-05",
-    "otherworld/eastern-empire": "otherworld-03",
-    "otherworld/eldritch": "otherworld-02",
+    "otherworld/dragon-throne": "otherworld-07",
+    "otherworld/dragons": "otherworld-06",
+    "otherworld/eastern-empire": "otherworld-09",
+    "otherworld/eldritch": "otherworld-07",
     "otherworld/elven-woods": "otherworld-03",
-    "otherworld/ensorcelled-thralls": "otherworld-02",
-    "otherworld/gargoyles": "otherworld-05",
+    "otherworld/ensorcelled-thralls": "otherworld-09",
+    "otherworld/gargoyles": "otherworld-08",
     "otherworld/ghosts": "otherworld-04",
     "otherworld/golems": "otherworld-02",
     "otherworld/greenskins": "otherworld-05",
     "otherworld/inquisitors": "otherworld-01",
     "otherworld/insects": "otherworld-02",
-    "otherworld/mermen": "otherworld-03",
-    "otherworld/northern-jarldom": "otherworld-04",
+    "otherworld/mermen": "otherworld-10",
+    "otherworld/northern-jarldom": "otherworld-08",
     "otherworld/orc-horde": "otherworld-05",
-    "otherworld/plants": "otherworld-03",
+    "otherworld/plants": "otherworld-10",
     "otherworld/skeletons": "otherworld-04",
-    "otherworld/slavers": "otherworld-01",
+    "otherworld/slavers": "otherworld-09",
     "otherworld/slimes": "otherworld-02",
     "otherworld/soldiers": "otherworld-05",
-    "otherworld/southern-isles": "otherworld-03",
-    "otherworld/spirits": "otherworld-04",
+    "otherworld/southern-isles": "otherworld-10",
+    "otherworld/spirits": "otherworld-10",
     "otherworld/tribesmen": "otherworld-03",
     "otherworld/unknown": "otherworld-01",
     "otherworld/vampires": "otherworld-01",
     "otherworld/western-kingdom": "otherworld-03",
     "otherworld/wolfkin-tribes": "otherworld-04",
-    "otherworld/zombies": "otherworld-04"
+    "otherworld/zombies": "otherworld-08"
   },
   "victory": [
     {

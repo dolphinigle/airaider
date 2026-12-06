@@ -72,7 +72,7 @@ def validate_catalog(catalog):
     for t in catalog["hold"]:
         season, = t["seasons"]
         counts[season] += 1
-    if min(counts.values()) < 50:
+    if min(counts.values()) < 100:
         raise ValueError(f"Seasonal coverage: {counts}")
     roster = json.loads((ROOT / "docs/design/location-coverage.json").read_text())
     terrains = {t["slug"] for t in roster["locationTypes"]}
@@ -83,8 +83,11 @@ def validate_catalog(catalog):
     if set(routes) != sites | terrains:
         raise ValueError(f"Unmatched location keys: {set(routes) ^ (sites | terrains)}")
     pairs = {p["id"]: p["terrain"] for p in catalog["quest"]}
-    if len(pairs) != len(catalog["quest"]) or len(pairs) < 50:
-        raise ValueError("Expected 50 or more uniquely identified pairs")
+    if len(pairs) != len(catalog["quest"]):
+        raise ValueError("Duplicate quest pair ID")
+    for terrain in terrains:
+        if sum(t == terrain for t in pairs.values()) < 10:
+            raise ValueError(f"Expected at least ten quest pairs for {terrain}")
     if {routes[s] for s in sites} != set(pairs):
         raise ValueError("Every quest pair must be assigned to a named site")
     for site, pair_id in routes.items():

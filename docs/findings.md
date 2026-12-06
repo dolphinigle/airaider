@@ -225,6 +225,7 @@ Rules:
 - **Telling gpt-image-2.5 to draw no effects on sprites (an Effects line, the attack shown by pose and weapon alone, the template burst marked as reach only) removes every effect; the near-black outline then closes round every cell, so the magenta key leaves no pink rim anywhere (Haiku 16/16 no effects, 0 fringe px, heads ~2x today's transparent)** (E-0462)
 - **A magenta key must find the pockets inside a figure by hue.** The model draws enclosed background pockets darker or lighter than the key colour, so a distance-from-key rule leaves them; a hue band (285-330°) grown from strictly magenta pixels clears them while crimson, rose, purple and plum survive, and the live key also clears the line's soft edge it would otherwise turn into ghost strips (E-0462)
 - **A building whose tiles are not goods still takes the E-0379 tile recipe: one station a key on one shared ground, styled by the key's own data (the Embassy: a faction's banner colours, mark and gifts)** (E-0463)
+- **Check a quest cue's opening separately from its full-track loudness.** A mastered cave theme still opened at −61 LUFS for three seconds. Hymn Mysterious Caves starts at −18.4 LUFS at the same game volume. (E-0464)
 
 ## Doesn't work
 

@@ -23,6 +23,9 @@ def check():
     assert all(base[t["id"]] == t for t in old["hold"])
     assert all(pairs[p["id"]] == p for p in old["quest"])
     assert current["victory"] == old["victory"]
+    assert all(current["credits"][artist] == credit for artist, credit in old["credits"].items())
+    subprocess.run(["git", "diff", "--quiet", "--no-renames", "--diff-filter=MDT", BASELINE,
+                    "--", str(LIBRARY.parent / "audio")], cwd=ROOT, check=True)
     assert set(old["routes"]) == set(route)
     assert all(route[k] == old["routes"][k] for k in route if "/" not in k)
     seasons = Counter(t["seasons"][0] for t in base.values())
