@@ -465,7 +465,7 @@ export const P = {
       { name: 'Spring', weeks: 3, halt: false }, { name: 'Summer', weeks: 3, halt: false },
       { name: 'Autumn', weeks: 3, halt: false }, { name: 'Winter', weeks: 3, halt: true },
     ],
-    haltBuildings: ['Farm', 'Pasture', "Hunter's Lodge"], // D-0426 (Claude's reading): in a halt week these make none of their food goods (stock.ts's Food group); their other goods (flax, flowers) and the Kitchen's cooking from stock go on
+    haltBuildings: ['Farm'], // D-0426; D-1103 point 1097 ("winter should only block farm food"): in a halt week the Farm makes none of its food goods (stock.ts's Food group); its other goods (flax), the Pasture, the Hunter's Lodge and the Kitchen's cooking from stock go on
     forecastWeeks: 4,        // D-0426 ("forecast from about week 5"): the top bar names the coming halt this many weeks ahead
     winterFoodMult: 2,       // D-0426: the Market's food goods cost this many times their price in a halt week
   },

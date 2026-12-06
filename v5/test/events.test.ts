@@ -405,7 +405,7 @@ describe('D-1126: the week\'s paper and the calendar', () => {
       '      Their quests and requests come more often (see the board, the Contracts Office and Factions).',
       '  - Shaft Collapse: Mine goods −50% (this week; from Shaft Collapse)',
       `      Your Mine is staffed by ${m}; stock 0 stone.`, // D-1136: the Mine's T1 good is stone; D-1139: the opening holds none (its lowest point: no Works building before the stall)
-      '  - Winter: Farm, Pasture, Hunter\'s Lodge: food goods −100%; the Market\'s food ×2 (3 weeks left; from Winter Comes)',
+      '  - Winter: Farm: food goods −100%; the Market\'s food ×2 (3 weeks left; from Winter Comes)',
       paperView(s).thisWeek[2]!.answer.replace(/^/, '      '),
       '',
       'COMING UP (the next 6 weeks)',
@@ -419,7 +419,7 @@ describe('D-1126: the week\'s paper and the calendar', () => {
       'IN THE COMPANY',
       '  Nothing new.',
     ]);
-    expect(eventBanner(s).map(b => [b.tag, b.title, b.chips.map(c => c.text).join(' ')])).toEqual([['BAD', 'Shaft Collapse', 'Mine −50% 1 wk'], ['BAD', 'Winter Comes', "Farm, Pasture, Hunter's Lodge food −100% Market food ×2 3 wk"]]); // D-1187: the winter chips name the gatherers and the Market's price
+    expect(eventBanner(s).map(b => [b.tag, b.title, b.chips.map(c => c.text).join(' ')])).toEqual([['BAD', 'Shaft Collapse', 'Mine −50% 1 wk'], ['BAD', 'Winter Comes', "Farm food −100% Market food ×2 3 wk"]]); // D-1187: the winter chips name the gatherers and the Market's price
     expect(s.events.log!.find(e => e.id === 'rumour' && e.paper === 8)!.line).toBe('Word is, next week: Shaft Collapse (Mine goods −50%, 1 week).');
   });
   it('the calendar date strings: Year 1, Spring, week 2 at the start; 12-week years, four seasons of 3', () => {

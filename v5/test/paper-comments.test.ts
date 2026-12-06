@@ -89,12 +89,12 @@ describe('D-1187: the paper\'s view data (the gamified screen)', () => {
   };
   it('headlines carry their chips; a condition its effect chips, its staff and stock as data; a coming event its chips', () => {
     const s = paperWeek(), v = paperView(s);
-    expect(v.front.map(f => [f.title, f.chips.map(c => c.text).join(' ')])).toEqual([['Shaft Collapse', 'Mine −50% 1 wk'], ['Winter Comes', "Farm, Pasture, Hunter's Lodge food −100% Market food ×2 3 wk"]]); // D-1187: the winter chips name the gatherers and the Market's price
+    expect(v.front.map(f => [f.title, f.chips.map(c => c.text).join(' ')])).toEqual([['Shaft Collapse', 'Mine −50% 1 wk'], ['Winter Comes', "Farm food −100% Market food ×2 3 wk"]]); // D-1187: the winter chips name the gatherers and the Market's price
     const shaft = v.thisWeek.find(c => c.name === 'Shaft Collapse')!;
     expect(shaft.chips.map(c => c.text)).toEqual(['Mine −50%', '1 wk']);
     expect(shaft.staff).toEqual([s.roster.mercs[1]!.id]);
     expect(shaft.stock).toEqual([{ good: 'stone', n: 0 }]);
-    expect(v.thisWeek.find(c => c.name === 'Winter')!.chips.map(c => c.text)).toEqual(["Farm, Pasture, Hunter's Lodge food −100%", 'Market food ×2', '3 wk']);
+    expect(v.thisWeek.find(c => c.name === 'Winter')!.chips.map(c => c.text)).toEqual(["Farm food −100%", 'Market food ×2', '3 wk']);
     expect(v.coming.find(c => c.title === 'Blizzard')!.chips!.map(c => c.text)).toEqual(['quests in the north (tundra, taiga)', 'Foes +25%', 'Rewards +25%', '1 wk']);
     expect(v.notices).toEqual([]);
     expect(v.company).toEqual([]);
