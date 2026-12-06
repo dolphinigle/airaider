@@ -8,6 +8,7 @@
 import { useEffect, useRef } from 'react';
 import type { GameState } from '../../engine/types';
 import { activeLessons, awayIds, slotOf, type Cell } from '../../engine/index';
+import { jobsOf } from '../../engine/base';
 import { BUILDINGS, DREADS, NEED_BUILDING } from '../../engine/data';
 
 export type Pt = [number, number];
@@ -39,8 +40,10 @@ export const restInDorm = (id: string, week: number): void => { resting.set(id, 
 /** Where every merc stands now: workers in their building, the squad (and loans) in the War Room, the idle in their week's lounge. */
 export function lifeOf(s: GameState): Body[] {
   const built = (n: string): boolean => !!s.base.buildings[n] && slotOf(s, n).length > 0;
-  const away = new Set(awayIds(s)), job = new Map<string, string>();
-  for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) for (const id of j.workers) if (!job.has(id)) job.set(id, b.name);
+  const away = new Set(awayIds(s)), job = new Map<string, string>(), patient = new Set<string>();
+  for (const b of Object.values(s.base.buildings)) b.jobs.forEach((j, k) => { for (const id of j.workers) if (!job.has(id)) { job.set(id, b.name); if (jobsOf(b.name)[k]?.kind === 'patient') patient.add(id); } });
+  /** D-1103 point 1160 (the designer: "merc in infirmary being cured should use their resting animation not working"): a patient rests in its bed */
+  const jobPose = (id: string): Pose => (patient.has(id) ? 'rest' : 'work');
   const lounges = Object.keys(s.base.buildings).filter(n => isMorale(n) && built(n)).sort();
   const at: { id: string; room: string; pose: Pose; away: boolean; rank: number; thrall?: boolean; flip?: boolean }[] = [];
   // D-1103 point 1104 (the designer: "training pit student should be animated in that building too", "same with training yard", "should
@@ -59,7 +62,7 @@ export function lifeOf(s: GameState): Body[] {
     const w = job.get(m.id);
     if (away.has(m.id)) { if (built(WAR_ROOM)) at.push({ id: m.id, room: WAR_ROOM, pose: 'idle', away: true, rank: 2 }); continue; }
     if (sparAt(m.id)) continue;
-    if (w && built(w)) { at.push({ id: m.id, room: w, pose: 'work', away: false, rank: 0 }); continue; }
+    if (w && built(w)) { at.push({ id: m.id, room: w, pose: jobPose(m.id), away: false, rank: 0 }); continue; }
     const room = resting.get(m.id) === s.week && built(DORM) ? DORM : loungeOf(lounges, s.week, m.id);
     if (room) at.push({ id: m.id, room, pose: room === DORM ? 'rest' : 'leisure', away: false, rank: 1 });
   }
@@ -67,7 +70,7 @@ export function lifeOf(s: GameState): Body[] {
     const w = job.get(t.id);
     if (away.has(t.id)) { if (built(WAR_ROOM)) at.push({ id: t.id, room: WAR_ROOM, pose: 'idle', away: true, rank: 2, thrall: true }); continue; }
     if (sparAt(t.id, true)) continue;
-    if (w && built(w)) { at.push({ id: t.id, room: w, pose: 'work', away: false, rank: 0, thrall: true }); continue; }
+    if (w && built(w)) { at.push({ id: t.id, room: w, pose: jobPose(t.id), away: false, rank: 0, thrall: true }); continue; }
     const room = loungeOf(terrorRooms, s.week, t.id);
     if (room) at.push({ id: t.id, room, pose: room === PRISON ? 'rest' : 'idle', away: false, rank: 1, thrall: true });
   }

@@ -140,6 +140,9 @@ describe('D-1009: charms, the Shrine at tier 3, Talismans, Salt Lick', () => {
 });
 
 describe('D-0978: the Arsenal', () => {
+  it('D-1103 points 788, 1159: the Whetstone comes with the Arsenal, so its tree has no Whetstone node', () => {
+    expect(treeOf('Arsenal').some(n => n.label === 'Whetstone')).toBe(false);
+  });
   it('is staffless; its effectiveness is 1 + 10% a tier step; its unlocks cost gold and goods, never Prestige', () => {
     const s = newGame({ seed: 2 });
     expect(arsenalE(s)).toBe(1);

@@ -2,7 +2,7 @@
 // stair's x, the week's lounge pick, the break pick.
 import { describe, expect, it } from 'vitest';
 import { newGame } from '../src/engine';
-import { makeBuilding } from '../src/engine/base';
+import { jobsOf, makeBuilding } from '../src/engine/base';
 import { along, lifeOf, loungeOf, pathTo, pickBreak, postX, type Body, type Flight } from '../src/web/hold/life';
 
 const walk = (f: number): number => 1000 - 270 * f - 32; // a walking line per floor (floor 0 at 968, +1 at 698, -1 at 1238)
@@ -56,6 +56,17 @@ describe('WP6: who stands where', () => {
     expect(['Dormitory', 'Mess Hall']).toContain(two.room);
     expect(two.pose).toBe(two.room === 'Dormitory' ? 'rest' : 'leisure');
     expect(lifeOf(s).find(x => x.id === c!.id)).toEqual(two);
+  });
+
+  it('D-1103 point 1160: a patient in the Infirmary rests in its bed (the rest pose), never the work pose', () => {
+    const s = newGame({ seed: 7 }), [a] = s.roster.mercs;
+    for (const bd of Object.values(s.base.buildings)) for (const j of bd.jobs) j.workers = [];
+    const inf = makeBuilding('Infirmary'), k = jobsOf('Infirmary').findIndex(j => j.kind === 'patient');
+    expect(k).toBeGreaterThanOrEqual(0);
+    inf.jobs[k]!.workers = [a!.id];
+    s.base.buildings.Infirmary = inf; s.base.hold.slots['3,0'] = 'Infirmary';
+    const at = lifeOf(s).find(x => x.id === a!.id);
+    expect(at).toMatchObject({ room: 'Infirmary', pose: 'rest' });
   });
 });
 

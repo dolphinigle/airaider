@@ -3,7 +3,7 @@
 // and unit work (D-0302), need and dread items (base.md "Morale", "Terror"). Pure; reads P and data only.
 
 import { P } from '../params';
-import { BUILDINGS, DREADS, GOODS, JOBS, LEDGER, NEED_BUILDING, RESEARCH_NODES, costMaterials, halfTier, tierHalf, type JobDef } from '../data';
+import { ARSENAL_FREE, BUILDINGS, DREADS, GOODS, JOBS, LEDGER, NEED_BUILDING, RESEARCH_NODES, costMaterials, halfTier, tierHalf, type JobDef } from '../data';
 import balanceJson from '../data/balance.json';
 import { EMBASSY, FAVOUR_KEYS, T5_NODE, isFavourKey } from '../factions/keys';
 
@@ -195,6 +195,7 @@ function buildTree(name: string): NodeDef[] {
   for (const u of def.upgrades) {
     if (u.kind === 'special' && /^\w+ slot \d+$/.test(u.name)) continue; // a Job slot, above
     if (housingSpecial(u)) continue; // D-1136: the Dormitory's rooms are its housing node, below
+    if (u.kind === 'special' && ARSENAL_FREE.includes(u.name)) continue; // D-1103 points 788, 1159: the Whetstone comes with the Arsenal, no node
     const n: NodeDef = { id: slug(u.kind, u.name), label: u.name, kind: u.kind, tier: u.tier, parent: tierParent(u.tier), max: 1 };
     if (u.kind === 'yield') n.good = u.good;
     if (u.kind === 'toggle') n.consumes = u.consumes;
