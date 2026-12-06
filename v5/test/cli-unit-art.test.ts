@@ -67,7 +67,7 @@ describe('D-1216: cli edit (name, height, archetype, lore; no AI)', () => {
     let o = run(out => editCmd(s, ['m1', 'name', ''], out)); expect(o.text).toContain('! A name is 1 to 24 letters.'); expect(o.r.roster.mercs[0]!.name).toBe(s.roster.mercs[0]!.name);
     o = run(out => editCmd(s, ['m1', 'archetype', 'teapot'], out)); expect(o.text).toContain('! No such archetype: teapot.');
     o = run(out => editCmd(s, ['m9', 'name', 'X'], out)); expect(o.text).toContain('! No unit "m9"'); expect(o.r).toBe(s);
-    o = run(out => editCmd(s, ['m1', 'colour', 'red'], out)); expect(o.text).toContain('! edit <unit> name|height|archetype|lore');
+    o = run(out => editCmd(s, ['m1', 'colour', 'red'], out)); expect(o.text).toContain('! edit <unit> name|ability|height|archetype|lore');
   });
 });
 

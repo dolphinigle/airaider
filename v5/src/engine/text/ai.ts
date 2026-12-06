@@ -701,6 +701,7 @@ function applyAbilities(s: GameState, req: Req<'abilities'>, ok: Record<string, 
   const b = req.uses ? (m.battle.length ? undefined : m.improvised) : m.battle.find(x => x.skill === req.skill), st = req.uses ? undefined : styleOf(m);
   if (!b?.deal || b.skill !== req.skill || (!st && !req.uses)) return;
   const open = picksOpen(s, m) || !!b.open, deal = b.deal; // D-0973: a consumable's redone attack keeps its picks open until this reply
+  const was = b.ability, kept = b.named ? b.name : undefined; // D-1103 point 1148: the player's name for it
   delete b.open;
   const chosen = deal.abilities.find(id => FOE_ABILITIES[id]?.name === ok.move);
   if (open && chosen) { b.ability = chosen; b.name = FOE_ABILITIES[chosen]!.name; }
@@ -713,6 +714,7 @@ function applyAbilities(s: GameState, req: Req<'abilities'>, ok: Record<string, 
   }
   if (st && typeof ok.weapon === 'string') st.skin = ok.weapon;
   if (typeof ok.name === 'string' && chosen === b.ability) b.name = ok.name; // the name fits the pick
+  if (kept !== undefined) { if (b.ability === was) b.name = kept; else delete b.named; } // the player's name stays on the same ability
   if (hiddenUnit(s, m.id) !== m) say(ev, `${m.name}'s ${b.skill}${req.uses ? ` (improvised, ${req.uses})` : ''}: ${b.name} (${FOE_ABILITIES[b.ability]?.name ?? b.ability}${b.mods.length ? `; ${b.mods.map(modLabel).join(', ')}` : ''})${st ? `, ${st.name}${st.skin ? `: ${st.skin}` : ''}` : ''}${b.type ? `, ${typeLabel(b.type)}` : ''}.`);
 }
 

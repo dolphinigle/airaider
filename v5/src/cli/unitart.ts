@@ -15,7 +15,7 @@ import { unitRef } from './screens/common';
 
 export type Out = (line: string) => void;
 type Field = Extract<Command, { t: 'edit' }>['field'];
-const FIELDS: readonly Field[] = ['name', 'height', 'archetype', 'lore', 'title', 'body', 'background', 'backgroundShown', 'styleShown', ...LOOK_ROWS.map(r => r.field), 'bio', 'disposition']; // D-1103 point 1002: body type, and what the background and style are shown as; points 1044, 1083: every written-look line
+const FIELDS: readonly Field[] = ['name', 'ability', 'height', 'archetype', 'lore', 'title', 'body', 'background', 'backgroundShown', 'styleShown', ...LOOK_ROWS.map(r => r.field), 'bio', 'disposition']; // D-1103 point 1002: body type, and what the background and style are shown as; points 1044, 1083: every written-look line
 
 /** A unit named on the command line: its roster number (`m1`, or `1`), a thrall's (`th1`), a captive's id, or its name. */
 export function unitArg(s: GameState, key: string): Merc | undefined {
@@ -40,7 +40,7 @@ const show = (s: GameState, out: Out): void => out(renderScreen(s, textChoices(s
 export function editCmd(s: GameState, args: string[], out: Out): GameState {
   const [who = '', field = '', ...words] = args, m = unitArg(s, who);
   if (!m) { out(NOT_FOUND(who)); return s; }
-  if (!(FIELDS as readonly string[]).includes(field)) { out(`! edit <unit> name|height|archetype|lore|title|body|background|backgroundShown|styleShown|bio|disposition|${LOOK_ROWS.map(r => r.field).join('|')} <text...> (an archetype takes one or two, comma-separated; an empty lore clears it; body: one of its body types; background: one of the backgrounds; backgroundShown, styleShown: what it is shown as, empty for its own name; look*: a line of the written look the splash is drawn from, empty to undo; lookColours: names, comma-separated)`); return s; }
+  if (!(FIELDS as readonly string[]).includes(field)) { out(`! edit <unit> name|ability|height|archetype|lore|title|body|background|backgroundShown|styleShown|bio|disposition|${LOOK_ROWS.map(r => r.field).join('|')} <text...> (ability: its fighting ability's shown name; an archetype takes one or two, comma-separated; an empty lore clears it; body: one of its body types; background: one of the backgrounds; backgroundShown, styleShown: what it is shown as, empty for its own name; look*: a line of the written look the splash is drawn from, empty to undo; lookColours: names, comma-separated)`); return s; }
   const r = step(s, { t: 'edit', merc: m.id, field: field as Field, value: words.join(' ') });
   for (const e of r.events) out(eventLine(e));
   s = onCard(r.state, m);

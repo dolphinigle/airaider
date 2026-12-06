@@ -70,6 +70,7 @@ function setSize(m: Merc): void {
 }
 
 export const NAME_MAX = 24;
+export const ABILITY_NAME_MAX = 32;
 export const LORE_MAX = 300;
 /** D-1103 point 1083: a written-look line's length (an outfit line with its fixed bulge phrase runs long). */
 export const LOOK_MAX = 600;
@@ -89,6 +90,13 @@ export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEven
       if (!v || v.length > NAME_MAX) return err(ev, `A name is 1 to ${NAME_MAX} letters.`);
       m.name = v;
       return info(ev, `Renamed to ${v}.`);
+    case 'ability': { // D-1103 point 1148 (the designer: "allow renaming abilities"): the fighting ability's shown name, the improvised one's for a non-fighter
+      const b = m.battle[0] ?? m.improvised;
+      if (!b) return err(ev, `${m.name} has no ability to rename.`);
+      if (!v || v.length > ABILITY_NAME_MAX) return err(ev, `An ability name is 1 to ${ABILITY_NAME_MAX} letters.`);
+      b.name = v; b.named = true;
+      return info(ev, `${m.name}'s ability is now called ${v}.`);
+    }
     case 'height': {
       const t = artTable(traitOf(m, 'race'), traitOf(m, 'gender')), n = parseInt(v, 10);
       if (!t || !Number.isFinite(n)) return err(ev, 'Height is a number of cm.');

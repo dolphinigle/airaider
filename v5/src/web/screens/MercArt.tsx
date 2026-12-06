@@ -5,7 +5,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, EarnedEpithet, EditField, GameState, LookEdits, Merc } from '../../engine/types';
-import { P, ARCHETYPES, LORE_MAX, NAME_MAX, SHOWN_MAX, TEMPERAMENTS, archetypeName, archetypeShown, artTable, bodyTypesFor, dispositionOf } from '../../engine/index';
+import { P, ARCHETYPES, ABILITY_NAME_MAX, LORE_MAX, NAME_MAX, SHOWN_MAX, TEMPERAMENTS, archetypeName, archetypeShown, artTable, bodyTypesFor, dispositionOf } from '../../engine/index';
 import { bodyShown } from '../../engine/data';
 import { BACKGROUNDS } from '../../engine/data';
 import { artBase, mercImg } from '../look';
@@ -34,6 +34,7 @@ const archetypesFor = (gender: string): { name: string; shown: string }[] => ARC
 /** What a field holds now, as its editor starts. */
 function current(m: Merc, field: Field): string {
   if (field === 'name') return m.name;
+  if (field === 'ability') return (m.battle[0] ?? m.improvised)?.name ?? '';
   if (field === 'height') return m.heightCm != null ? String(m.heightCm) : '';
   if (field === 'lore') return m.lore ?? '';
   if (field === 'bio') return m.backstory ?? '';
@@ -85,7 +86,7 @@ export function Edit({ m, field, send, what, children, epithet, initial }: { m: 
       placeholder={field === 'lore' ? 'what the next redraw should show, e.g. a scar over one eye, red hair' : LOOK_FIELD.has(field) ? 'empty: back to the drawn text' : undefined} />;
   } else {
     input = <input className="txt" autoFocus aria-label={cap(what)} value={v} onKeyDown={keys} onChange={e => setV(e.target.value)}
-      {...(field === 'height' ? { type: 'number', min: t?.minCm, max: t?.maxCm, step: 1 } : { maxLength: field === 'epithet' ? P.epithets.titleChars : field === 'name' ? NAME_MAX : SHOWN[field] ? SHOWN_MAX : LOOK_FIELD.has(field) ? LOOK_MAX : LORE_MAX })}
+      {...(field === 'height' ? { type: 'number', min: t?.minCm, max: t?.maxCm, step: 1 } : { maxLength: field === 'epithet' ? P.epithets.titleChars : field === 'name' ? NAME_MAX : field === 'ability' ? ABILITY_NAME_MAX : SHOWN[field] ? SHOWN_MAX : LOOK_FIELD.has(field) ? LOOK_MAX : LORE_MAX })}
       placeholder={String(field) === 'lore' ? 'what the next redraw should show, e.g. a scar over one eye, red hair' : LOOK_FIELD.has(field) ? 'empty: back to the drawn text' : SHOWN[field] ? traitOf(m, SHOWN[field]!) : undefined} />;
   }
   if (long) return ( // point 1090: the long fields edit in a window with room to read and write (the card's column is narrow)

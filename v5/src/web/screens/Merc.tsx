@@ -240,7 +240,7 @@ export function AbilityNums({ a }: { a: AbilityView }) {
   );
 }
 
-function Abilities({ s, m }: { s: GameState; m: Merc }) {
+function Abilities({ s, m, send }: { s: GameState; m: Merc; send?: Send }) {
   const f = fighterView(s, m), a = f.ab, sk = (f.improvised ? f.skill : f.cls) as SkillName, v = m.skills[sk];
   return (
     <div className="mc-abils" data-testid="abilities">
@@ -248,7 +248,7 @@ function Abilities({ s, m }: { s: GameState; m: Merc }) {
         `${a.hitText} · ${a.dpsText} on one foe · fights at Lv ${r1(f.level)}`, f.style ? `Style: ${f.style}${f.weapon ? ` (${f.weapon})` : ''}` : null])}>
         <span className="mc-abic" aria-hidden="true"><SkillIcon skill={sk} /></span>
         <span className="mc-abody">
-          <b className="mc-aname">{f.moveName}</b>
+          <b className="mc-aname">{send && !m.captive ? <Edit m={m} field="ability" send={send} what="ability name">{f.moveName}</Edit> : f.moveName}</b>{/* D-1103 point 1148 */}
           <span className="mc-arow">{`${f.cls} · ${f.improvised ? f.skill : f.style}`}</span>
           <span className="mc-arow">{v && <StarRow n={v.star} size="xs" tip={false} />}<span className="mc-lvb">{trainedLevel(m, sk)}</span>
             {f.improvised && <span className="mc-improv" data-testid="improvised" {...tip(['Improvised', improvisedText(), `no combat skill: fights as ${f.cls} with ${f.skill}`])}>IMPROVISED</span>}</span>
@@ -596,7 +596,7 @@ export function MercSheet({ s, cs, send, act, m }: Cs & { act: (cmd: Command) =>
             <div className="mc-col b">
             <Panel icon="📈" title="Skills" cls="mc-p-skills"><Skills s={s} cs={cs} send={send} m={m} /></Panel>
             <Panel icon="⚔" title="Fights with" cls="mc-p-fight">
-              <Abilities s={s} m={m} />
+              <Abilities s={s} m={m} send={send} />
             </Panel>
             </div>
           </div>

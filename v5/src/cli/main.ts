@@ -32,7 +32,7 @@ const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--save
        cli curve --seeds N --weeks N [--every 2] [--from S] [--set k=v]   the board's odds by week, squad size and difficulty (the fighter curve)
        cli theme <building> <text...>        theme a building (free text; the AI writes the rest)
        cli epithet <unit> <number> [new name...]   display an earned epithet, or rename it
-       cli edit <unit> name|height|archetype|lore|look<Line> <text...>   change a unit's name, height (cm), archetype (one or two, comma-separated), lore (empty clears it)
+       cli edit <unit> name|ability|height|archetype|lore|look<Line> <text...>   change a unit's name, its ability's name, height (cm), archetype (one or two, comma-separated), lore (empty clears it)
                                              or a line of its written look (lookName, lookBody, lookClothes, lookPose, lookHappy, ...: the card lists them; empty undoes); no AI call
                                              a thrall's or captive's disposition: edit th1 disposition Docile (one of the thrall table's 20)
        cli regen <unit> look|lookonly|sprites|splash   redraw a merc's art (needs the OpenAI key, python3 and the claude CLI): look = a new look, splash and faces, the sprites kept

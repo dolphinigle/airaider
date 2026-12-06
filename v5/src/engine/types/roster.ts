@@ -17,7 +17,7 @@ export interface SkillState {
 }
 
 /** D-1216, D-1103 point 1002: what a player edit may change (body: the Body type; background: which one; backgroundShown, styleShown: what that trait is shown as). */
-export type EditField = 'name' | 'height' | 'archetype' | 'lore' | 'title' | 'body' | 'background' | 'backgroundShown' | 'styleShown' | 'bio' | 'disposition' | LookField; // bio: D-1103 point 1047; disposition: point 1141
+export type EditField = 'name' | 'ability' | 'height' | 'archetype' | 'lore' | 'title' | 'body' | 'background' | 'backgroundShown' | 'styleShown' | 'bio' | 'disposition' | LookField; // bio: D-1103 point 1047; disposition: point 1141; ability: point 1148 (its shown name)
 /** D-1103 points 1044, 1083: every written-look line the splash is drawn from, the player's to rewrite (Merc.lookEdits): the concept
  *  line (the spec's name), body, face, expression, personality, details, clothes, gear, colours (names, comma-separated), the splash pose
  *  and the four face portraits. */
@@ -47,7 +47,8 @@ export interface BattleSkillState {
   skill: BattleSkill;      // the class
   ability: string;         // a FOE_ABILITIES id ('cleave'): one ability set for foes and mercs (R102)
   mods: AbilityMod[];
-  name: string;            // the ability's shown name (the generic FOE_ABILITIES name; the AI renames it)
+  name: string;            // the ability's shown name (the generic FOE_ABILITIES name; the AI renames it; the player may too)
+  named?: boolean;         // D-1103 point 1148: the player renamed it; the AI's later replies keep that name unless the ability itself changes
   type?: DamageType;       // D-0562: a Magic merc's element, the fight call's pick of the two dealt (the first until it lands; Chaos is shown as Dark)
   open?: boolean;          // D-0973: a consumable redid this attack: the AI's picks (ability, mods, name) stay open until its abilities reply lands
   deal?: { abilities: string[]; offer: AbilityMod[]; take: number; styles: string[]; elements?: DamageType[] }; // the dealt abilities, mod offer and count, styles (the first is the engine's pick), a Magic merc's two elements (the AI picks)
