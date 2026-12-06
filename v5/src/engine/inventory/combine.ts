@@ -1,7 +1,6 @@
 // engine/inventory/combine.ts: the Warehouse's combinator (D-0968, D-0972; the Inventory System artifact "Relic combining", approved).
-// A tier-3 Warehouse upgrade with two places of its own. The player puts two loose relics on them; as
-// the week resolves (step 3c) they combine into one new relic and both are used up, for gold in proportion to the
-// two relics' average sale value. At most one a week. The new relic takes the Type of one of the two at random, its value rolled
+// A tier-2 Warehouse upgrade with two places of its own (D-1103 point 1118: was tier 3, and a gold cost). The player puts two loose relics
+// on them; as the week resolves (step 3c) they combine into one new relic and both are used up, free. At most one a week. The new relic takes the Type of one of the two at random, its value rolled
 // between the two relics' values (D-1097 point 7; uniform, Claude's), the higher star of the two, and (D-1237) its mods drawn from the
 // two relics' mods: no mod twice (the higher star kept), as many as its star's count roll (roster rollCount), 1 to P.relic.slots. Its dice are its own stream (the seed and the week), so the foresee copy and the real week combine the same
 // relic; its AI name is asked at the End week click (preload.md).
@@ -11,7 +10,7 @@ import { int, pick, seedRng, shuffle } from '../rng';
 import type { Choice, GameEvent, GameState, InventoryCommand, Relic, RelicMod } from '../types';
 import { err, hash, idNum, newId, tally } from '../util';
 import { activeNodes } from '../base/rules';
-import { marketPrice, modsLine, rollCount, valueText } from '../roster';
+import { modsLine, rollCount, valueText } from '../roster';
 import { relicName, relicRequest, relicSubtype } from '../text';
 
 /** D-0968: the combinator's node in the Warehouse's tree (its ledger card's tier-3 special). */
@@ -21,8 +20,8 @@ export const combinatorOpen = (s: GameState): boolean => {
   const b = s.base.buildings[P.inventory.building];
   return !!b && (activeNodes(s, b)[COMBINE_NODE] ?? 0) > 0;
 };
-/** D-0972: the combine's gold: P.inventory.combineGold x the two relics' average sale value (relics.md section 5: the Market's price). */
-export const combineCost = (a: Relic, b: Relic): number => Math.round(P.inventory.combineGold * (marketPrice(a) + marketPrice(b)) / 2);
+/** D-1103 point 1118 (the designer: "combinator should not cost gold"): the combine is free (was D-0972's half the two relics' average sale value). */
+export const combineCost = (_a: Relic, _b: Relic): number => 0;
 
 /** The relics on the combinator that are still loose and owned (a relic given to a unit or sold since leaves it). */
 function onIt(s: GameState): Relic[] {
@@ -32,7 +31,7 @@ export interface CombineView { open: boolean; relics: Relic[]; cost: number | nu
 /** The combinator as both UIs show it: its relics, the gold it will take and why it won't combine this week. */
 export function combineView(s: GameState): CombineView {
   const relics = onIt(s), open = combinatorOpen(s), cost = relics.length === 2 ? combineCost(relics[0]!, relics[1]!) : null;
-  const why = !open ? 'buy the Combinator (a tier-3 Warehouse upgrade)' : relics.length < 2 ? `put ${2 - relics.length} more loose relic${relics.length === 1 ? '' : 's'} on it` : s.gold < cost! ? `needs ${cost} gold, ${s.gold} held` : null;
+  const why = !open ? 'buy the Combinator (a tier-2 Warehouse upgrade)' : relics.length < 2 ? `put ${2 - relics.length} more loose relic${relics.length === 1 ? '' : 's'} on it` : null;
   return { open, relics, cost, why };
 }
 
@@ -88,7 +87,7 @@ export function combineWeek(s: GameState, ev: GameEvent[]): string[] {
   s.gold -= cost;
   v.combine = [];
   tally(s, 'combine');
-  const text = `The Warehouse combined ${a.name} and ${b.name} into ${relic.name}, a ${type} (${cost} gold): ${valueText(relic)}, ${modsLine(relic)}.`;
+  const text = `The Warehouse combined ${a.name} and ${b.name} into ${relic.name}, a ${type}: ${valueText(relic)}, ${modsLine(relic)}.`;
   ev.push({ t: 'combined', relic: relic.id, from: [a.id, b.id], gold: cost, text });
   return [text];
 }

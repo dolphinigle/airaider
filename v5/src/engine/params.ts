@@ -1291,7 +1291,6 @@ innRows: [
     craftMax: 3,             // the artifact (approved): Add a skill's craft form only for a unit with fewer than this many specific skills (the common skills not counted)
     volatileUp: 0.5,         // D-0973: the volatile raise's chance of +1/2 star (else -1/2 star, never below the skill's minimum)
     attrLean: 2,             // the artifact (D-0966): the attribute trade's lean: the raised attribute weighted (16 - value)^attrLean, the lowered (value - 4)^attrLean, so it usually evens the unit out
-    combineGold: 0.5,        // D-0972: the combine's gold = this x the two relics' average sale value (Claude's number)
     sellShare: 0.5,          // D-1103 point 315 (the designer: "add the ability to sell warehouse items for ... 50%" of its price): a consumable sells for this x its gold value
   },
 

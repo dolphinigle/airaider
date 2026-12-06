@@ -369,7 +369,7 @@ function Warehouse({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) 
       <h4 className="uh">Combinator</h4>
       {!combinatorOpen(s) ? <p className="note">A tier-3 upgrade (its upgrades, 🌳): two loose relics combine into one new relic as the week ends, for gold.</p> : <>
         <p className="note" data-testid="combine-state">{cv.relics.length ? cv.relics.map(x => `${x.name} (${x.type}, ${starText(x.star)})`).join(' + ') : 'Empty.'}
-          {cv.cost != null && ` → combines as the week ends for ${cv.cost} gold.`}{cv.why && ` (${cv.why})`}</p>
+          {cv.cost != null && ' → combines as the week ends, free.'}{cv.why && ` (${cv.why})`}</p>
         {off.length > 0 && <div className="wh-row">{off.map(c => <ChoiceBtn key={c.id} c={c} send={send} kind="small">{c.label}</ChoiceBtn>)}</div>}
         {on.length > 0 && <div className="wh-row">{on.map(c => <ChoiceBtn key={c.id} c={c} send={send} kind="small">{c.label}</ChoiceBtn>)}</div>}
       </>}
