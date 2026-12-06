@@ -6,7 +6,7 @@
 
 import { useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
-import { AUTO_NODE, RESOURCE_GLYPH, autoNodeCost, autoNodeReady, autoOn, tileView, tileWaste, type TileCell, type TileGood, type TileView } from '../../engine/index';
+import { AUTO_NODE, RESOURCE_GLYPH, autoNodeCost, autoNodeReady, autoOn, buildingFlows, previewWeek, stockView, tileView, tileWaste, type TileCell, type TileGood, type TileView } from '../../engine/index';
 import { goodBg, goodImg, mercImg, mercPlay, tileImg } from '../look';
 import { Frames } from '../ui';
 import { GoodIcon } from '../GoodIcon';
@@ -102,6 +102,36 @@ function Picker({ b, v, at, tile, onClose, send }: { b: BuildingState; v: TileVi
   );
 }
 
+/**
+ * D-1103 point 1119 (the designer: "next to the hands on the field, add something very similar to the goods bar, but just for that
+ * building. so we know if we need to swap tiles around"): beside the tiles, the goods bar's rows for this building's goods: what it
+ * makes (every good its tiles may hold) and what it draws: icon, stock, this week's change for the whole company, ⛔ out / ⚠ short;
+ * the names, what is made and used here, and how long the stock lasts in each row's tip.
+ */
+function BuildingGoods({ s, b, v }: { s: GameState; b: BuildingState; v: TileView }) {
+  const lines = new Map(stockView(s, previewWeek(s)).goods.map(x => [x.good, x])), here = new Map(buildingFlows(s, b.name).map(x => [x.good, x]));
+  const goods = [...new Set([...v.goods.map(g => g.good), ...[...here.values()].filter(x => x.used > 0.005 || x.short).map(x => x.good)])];
+  if (!goods.length) return null;
+  return (
+    <div className="tl-goods" data-testid="building-goods">
+      {goods.map(g => {
+        const x = lines.get(g), h = here.get(g), stock = x?.stock ?? s.stock[g] ?? 0, out = (!!x?.low || stock <= 1e-9) && stock <= 1e-9 && (x?.used ?? 0) > 0, short = !!x?.notEnough && stock > 1e-9, net = x?.net ?? 0;
+        const input = !v.goods.some(t => t.good === g);
+        return (
+          <div key={g} className={`tl-gl${out ? ' out' : short ? ' short' : ''}${input ? ' in' : ''}`} data-testid="building-good" data-good={g}
+            {...tip([g.charAt(0).toUpperCase() + g.slice(1), input ? 'an input this building draws' : 'made here', h && h.made > 0.005 && `made here +${num(h.made)}`, h && h.used > 0.005 && `used here −${num(h.used)}`,
+              `${num(stock)} in stock`, `this week ${Math.abs(net) < 0.05 ? '0' : (net > 0 ? '+' : '−') + num(Math.abs(net))} (the whole company)`, x?.weeks != null && `lasts ${x.weeks} wk`, out && 'out', short && 'not enough this week', h?.short && h.short])}>
+            <span className="tl-gic" aria-hidden="true"><GoodIcon good={g} /></span>
+            <b className="tl-gn">{num(stock)}</b>
+            <span className={`tl-gd${net > 0.05 ? ' up' : net < -0.05 ? ' down' : ''}`}>{Math.abs(net) < 0.05 ? '' : `${net > 0 ? '▲' : '▼'}${num(Math.abs(net))}`}</span>
+            <span className="tl-gm">{out ? '⛔' : short ? '⚠' : ''}</span>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
 export function TileGrid({ s, b, cs, send }: { s: GameState; b: BuildingState; cs: Choice[]; send: Send }) {
   const v = tileView(s, b.name), [at, setAt] = useState<{ el: HTMLElement; i: number } | null>(null);
   if (!v) return null;
@@ -116,6 +146,7 @@ export function TileGrid({ s, b, cs, send }: { s: GameState; b: BuildingState; c
       {waste && <p className="tl-need" data-testid="tile-need-line"><span>⚠ {waste.text}</span>
         <button type="button" className="btn sm" data-testid="tile-need-buy" disabled={!buy} onClick={() => buy && send(buy)}
           {...tip(['Buy a tile', `${v.price} gold; it starts as ${v.next ?? 'empty'}`, buy ? null : `short of gold (have ${s.gold})`])}>+ Tile {v.price} g</button></p>}
+      <div className="tl-row">
       <div className="tl-map" style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))`, maxWidth: `${cols * 118}px` }}>
         {v.cells.map(c => <Tile key={c.index} s={s} b={b} c={c} v={v} auto={auto} onPick={el => !auto && setAt({ el, i: c.index })} />)}
         <button type="button" className="tl-land buy" data-testid="tile-buy" disabled={!buy} onClick={() => buy && send(buy)}
@@ -124,6 +155,8 @@ export function TileGrid({ s, b, cs, send }: { s: GameState; b: BuildingState; c
           <Chip size="sm" icon={RESOURCE_GLYPH.gold} n={v.price} short={!buy} />
         </button>
         {Array.from({ length: total - n - 1 }, (_, i) => <span key={i} className="tl-land" aria-hidden="true" />)}
+      </div>
+      <BuildingGoods s={s} b={b} v={v} />
       </div>
       {v.warns.length > 0 && <p className="tl-warn" data-testid="tile-warn">{v.warns.join(' · ')}</p>}
       {at && <Picker b={b} v={v} at={at.el} tile={at.i} onClose={() => setAt(null)} send={send} />}

@@ -105,3 +105,17 @@
 .tl-worker + .tl-worker, .tl-worker + .tl-face { margin-left: -14%; }
 .tl-worker img { position: absolute; left: 0; bottom: 0; height: 100%; width: auto; pointer-events: none; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .45)); }
 .tl-pic.tl-ptile { width: 52px; height: 52px; background-size: cover; background-position: center; border: 1px solid var(--edge); } /* E-0441: a recipe row shows its own tile picture */
+
+/* D-1103 point 1119: the building's goods beside its tiles, the goods bar's rows: icon, stock, the week's change, ⛔/⚠; an input dimmer */
+.tl-row { display: flex; gap: var(--s3); align-items: flex-start; }
+.tl-row > .tl-map { flex: 1 1 auto; min-width: 0; }
+.tl-goods { flex: none; display: grid; gap: 2px; padding: 4px 6px; border: 1px solid var(--edge); border-radius: var(--r); background: var(--panel); min-width: 128px; }
+.tl-gl { display: grid; grid-template-columns: 22px 40px 44px 14px; align-items: center; column-gap: 3px; min-height: 24px; padding: 1px 2px; cursor: help; }
+.tl-gl.in { opacity: .75; }
+.tl-gl.out { box-shadow: inset 2px 0 0 var(--bad); } .tl-gl.out .tl-gn { color: var(--bad); }
+.tl-gl.short { box-shadow: inset 2px 0 0 var(--warn); } .tl-gl.short .tl-gn { color: var(--warn); }
+.tl-gic { font-size: 18px; line-height: 1; text-align: center; }
+.tl-gn { font: 700 var(--t-sm) var(--mono); font-variant-numeric: tabular-nums; text-align: right; }
+.tl-gd { font: 600 var(--t-xs) var(--mono); text-align: right; white-space: nowrap; }
+.tl-gd.up { color: var(--ok); } .tl-gd.down { color: var(--bad); }
+.tl-gm { font-size: 11px; text-align: center; }

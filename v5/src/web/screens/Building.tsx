@@ -416,7 +416,7 @@ export function Building({ s, cs, send, act, aiOn }: ScreenProps) {
       <div className="bs-hero">
         <div className="bs-heroleft">
         <span className="bs-art bs-room" {...tip([name, b.theme?.title ?? null, def.base.text && !/^(Unlocks around tier|Keep from tier)/.test(def.base.text) ? def.base.text : null])}>{/* point 918: the room as the hold draws it */}{slotOf(s, name)[0] ? <RoomView s={s} name={name} /> : <Art name={name} tier={b.tier} />}</span>
-        <Flows s={s} name={name} />
+        {b.tiles.length === 0 && <Flows s={s} name={name} />}{/* point 1119: a production building's goods sit beside its tiles */}
         </div>
         <Panel className="bs-headline">
           {name === P.inventory.building ? <Warehouse s={s} cs={cs} send={send} /> : name === P.items.building ? <Arsenal s={s} /> : name === RELIQUARY ? <ReliquaryKey s={s} /> : <KeyNumber s={s} name={name} cs={cs} />}{/* D-0968: no Job, no work: its decay and combinator are its key */}
