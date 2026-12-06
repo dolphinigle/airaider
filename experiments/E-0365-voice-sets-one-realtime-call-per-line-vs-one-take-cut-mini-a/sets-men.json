@@ -5261,5 +5261,541 @@
    "a short open cry, a grin right after",
    "a reckless shout on a full breath"
   ]
+ },
+ {
+  "id": "born-leader--man",
+  "voice": "cedar",
+  "direction": "a born leader adult man, the natural commander: a strong Scottish accent, firm, steady and sure, calm authority in every word, warm underneath, already thinking of everyone else",
+  "style": [
+   "scottish"
+  ],
+  "job": [
+   "Aye. Handled.",
+   "Mine, then."
+  ],
+  "quest": [
+   "Everyone fed?",
+   "Ready, aye."
+  ],
+  "thanks": [
+   "For the squad.",
+   "Much obliged."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Hah!",
+   "angry": "Hmph.",
+   "surprised": "Oh?",
+   "hurt": "Ngh!",
+   "attack": "Hraah!"
+  },
+  "cues": [
+   "a firm nod in 'Aye', then calm and certain, no doubt at all",
+   "steady and sure, taking the weight without a second thought",
+   "warm concern, the pitch lifting on 'FED', checking on his people",
+   "calm authority, a firm drop on 'aye', settled",
+   "pleased but deflecting, warm stress on 'SQUAD'",
+   "warm and steady, a grateful nod in it",
+   "a short hum with the lips closed, one level note; listening, in command",
+   "one warm laugh pushed out from the chest, mouth open; proud of his people",
+   "a stern huff through the nose, lips pressed tight; displeased but controlled",
+   "a short open 'oh', the pitch rising a little; alert at once",
+   "a grunt forced through clenched teeth, cut off; refusing to falter",
+   "a commanding roar from the belly on one full breath, mouth wide"
+  ]
+ },
+ {
+  "id": "rival--man",
+  "voice": "cedar",
+  "direction": "a rival adult man, the cocky competitor: keen and grinning, sizing you up, a smug confident laugh, competitive to the bone, always keeping score and hungry to win",
+  "style": [],
+  "job": [
+   "Easy win.",
+   "Race you!"
+  ],
+  "quest": [
+   "Finally!",
+   "Keeping score!"
+  ],
+  "thanks": [
+   "One up!",
+   "Doesn't count."
+  ],
+  "sounds": {
+   "base": "Heh?",
+   "happy": "Hah!",
+   "angry": "Tch!",
+   "surprised": "Huh?!",
+   "hurt": "Kh!",
+   "attack": "Rraah!"
+  },
+  "cues": [
+   "cocky and grinning, a smug stress on 'EASY'",
+   "a keen, challenging grin, the pitch jumping on 'RACE'",
+   "fired up and cocky, punching the word out",
+   "smug and keen, a grin on 'SCORE'",
+   "pleased and gloating, a smug grin in it",
+   "brushing it off, cocky, but pleased underneath",
+   "a cocky breath of a laugh through the nose, rising; sizing you up",
+   "one sharp gloating laugh from an open mouth; he won",
+   "a sharp click of the tongue against the teeth; sore about losing",
+   "a sharp open 'huh', the pitch jumping up; caught off guard and offended",
+   "a breath sucked in through clenched teeth, cut off; too proud to show it",
+   "a loud competitive shout from the gut, teeth bared, one full breath"
+  ]
+ },
+ {
+  "id": "penitent--man",
+  "voice": "ash",
+  "direction": "a penitent adult man, the remorseful soul: a deep, warm voice, earnest and gentle, a little heavy with guilt, humble, eager to take the hard part on himself",
+  "style": [
+   "deep-warm"
+  ],
+  "job": [
+   "Let me.",
+   "I'll carry it."
+  ],
+  "quest": [
+   "I owe it.",
+   "Gladly."
+  ],
+  "thanks": [
+   "Not deserved.",
+   "You're too kind."
+  ],
+  "sounds": {
+   "base": "Mm.",
+   "happy": "Hah.",
+   "angry": "Hn.",
+   "surprised": "Oh.",
+   "hurt": "Ngh!",
+   "attack": "Hngh!"
+  },
+  "cues": [
+   "earnest and gentle, offering at once",
+   "humble and sincere, a heavy warmth on 'CARRY'",
+   "earnest, a weight of guilt under the words",
+   "sincere gratitude, a sad little smile in it",
+   "humbled, the voice dropping, moved and uneasy",
+   "touched and earnest, the voice catching on 'KIND'",
+   "a low hum with the lips closed, falling; thoughtful and heavy",
+   "one soft puff of a laugh through the nose; a sad, grateful smile",
+   "a short tight grunt in the throat, lips pressed; angry at himself",
+   "a small open 'oh', the pitch dipping; humbled",
+   "a grunt through clenched teeth, taken without complaint, as if deserved",
+   "a heavy grunt of effort from the gut, the breath forced out"
+  ]
+ },
+ {
+  "id": "haunted-veteran--man",
+  "voice": "echo",
+  "direction": "a haunted veteran adult man with a standard British accent: low, clipped and tense, a soldier always half-listening for trouble, flinching at sudden noise, grim and steady on the surface",
+  "style": [
+   "uk"
+  ],
+  "job": [
+   "Copy.",
+   "Yeah. Fine."
+  ],
+  "quest": [
+   "Out there?",
+   "Again, then."
+  ],
+  "thanks": [
+   "...Thanks.",
+   "Might help sleep."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Heh.",
+   "angry": "Tch.",
+   "surprised": "Ah!",
+   "hurt": "Gh!",
+   "attack": "Hngh!"
+  },
+  "cues": [
+   "clipped and tense, a soldier's one-word reply",
+   "low and tight, distracted, eyes on the door",
+   "a flicker of dread, then steadying",
+   "grim and resigned, the voice going hard",
+   "caught off guard, a gruff, tired gratitude",
+   "low and tired, a dry, bleak edge on 'SLEEP'",
+   "a short tense hum with the lips closed, rising; listening for something",
+   "one tired puff of a laugh through the nose; brief, almost surprised",
+   "a dry click of the tongue, jaw tight; on edge",
+   "a sharp gasp snatched in through an open mouth, a flinch, cut off",
+   "a grunt through clenched teeth, cut short; been here before",
+   "a hard, practiced shout from the gut, one breath, no wasted effort"
+  ]
+ },
+ {
+  "id": "blind-loyalist--man",
+  "voice": "echo",
+  "direction": "a blind loyalist adult man, the zealous follower: crisp, eager and certain, snapping to attention, total devotion to the boss, no doubt or questions, an unsettling cheer in his obedience",
+  "style": [],
+  "job": [
+   "Yes, boss!",
+   "No questions."
+  ],
+  "quest": [
+   "Orders, boss?",
+   "Anything."
+  ],
+  "thanks": [
+   "From you?!",
+   "Honored."
+  ],
+  "sounds": {
+   "base": "Hm!",
+   "happy": "Ha!",
+   "angry": "Hrm!",
+   "surprised": "Huh?!",
+   "hurt": "Gh!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "crisp and eager, snapping to attention on 'BOSS'",
+   "certain and cheerful, utterly sure, nothing to think about",
+   "eager, leaning in, rising on 'ORDERS'",
+   "devoted and certain, a cheerful, unsettling calm",
+   "overjoyed, the pitch jumping on 'YOU'",
+   "crisp and proud, a sharp nod in it",
+   "a crisp hum with the lips closed, one short firm note; at attention",
+   "one sharp proud laugh from an open mouth; eager to please",
+   "a hard grunt from the throat, lips tight; someone doubted the boss",
+   "a sharp open 'huh', the pitch jumping; waiting to be told",
+   "a clipped grunt behind closed teeth, ignored at once",
+   "a fierce, eager shout on one breath, pushed out from the belly"
+  ]
+ },
+ {
+  "id": "reluctant-hero--man",
+  "voice": "cedar",
+  "direction": "a reluctant hero adult man with a deep, warm voice: polite and sighing, he never wanted this and would rather be home, yet calm and steady, no fear, just weary decency",
+  "style": [
+   "deep-warm"
+  ],
+  "job": [
+   "Haah... okay.",
+   "Sure. Fine."
+  ],
+  "quest": [
+   "Why me?",
+   "Alright. Going."
+  ],
+  "thanks": [
+   "Oh. Thank you.",
+   "Very kind."
+  ],
+  "sounds": {
+   "base": "Haa.",
+   "happy": "Heh.",
+   "angry": "Hmm!",
+   "surprised": "Oh!",
+   "hurt": "Ugh!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "a weary sigh on 'Haah', then a polite, resigned okay",
+   "polite and tired, a small reluctant nod",
+   "a pained, polite sigh in it, not scared, just unlucky",
+   "resigned, then the voice firming up with resolve",
+   "mildly surprised, then sincere and polite",
+   "warm and polite, a tired little smile",
+   "a weary sigh pushed out through an open mouth, falling",
+   "one soft breath of a laugh through the nose; a tired smile",
+   "a low displeased hum through closed lips; patience thinning",
+   "a short open 'oh', the pitch rising; caught off guard",
+   "a pained groan from an open mouth, cut off; why always him",
+   "a firm shout of effort from the chest, sudden resolve, one breath"
+  ]
+ },
+ {
+  "id": "ambitious--man",
+  "voice": "echo",
+  "direction": "an ambitious adult man, the smooth social climber: silky, polished and charming, a hungry edge under every word, always weighing who matters and what's in it for him",
+  "style": [],
+  "job": [
+   "Who's watching?",
+   "Noted."
+  ],
+  "quest": [
+   "Anyone important?",
+   "Big job?"
+  ],
+  "thanks": [
+   "I'll remember.",
+   "Wise investment."
+  ],
+  "sounds": {
+   "base": "Mm?",
+   "happy": "Heh heh.",
+   "angry": "Tsk.",
+   "surprised": "Oh?",
+   "hurt": "Gh!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "smooth and interested, leaning in on 'WATCHING'",
+   "silky and polished, filing it away",
+   "smooth curiosity, a hungry lift on 'IMPORTANT'",
+   "eager under the polish, rising",
+   "smooth and pointed, a knowing smile",
+   "charming and pleased, a sly warmth on 'WISE'",
+   "a smooth hum with the lips closed, rising; weighing you up",
+   "a pleased, silky chuckle through a smile, two short puffs",
+   "a soft click of the tongue on the teeth; a wasted opportunity",
+   "a short open 'oh', rising with interest; an opening spotted",
+   "a sharp grunt through the teeth, annoyed more than hurt",
+   "a crisp shout of effort, one controlled breath out"
+  ]
+ },
+ {
+  "id": "hero-worshipper--man",
+  "voice": "cedar",
+  "direction": "a hero worshipper adult man, the starstruck fan: breathless and awed, gushing, his voice catching every time you notice him, thrilled just to be near his hero",
+  "style": [],
+  "job": [
+   "Like you do!",
+   "Wow, okay!"
+  ],
+  "quest": [
+   "With YOU?!",
+   "Me? Really?!"
+  ],
+  "thanks": [
+   "From YOU?!",
+   "I'll treasure it!"
+  ],
+  "sounds": {
+   "base": "Hm?!",
+   "happy": "Hehe!",
+   "angry": "Hmph!",
+   "surprised": "Whoa!",
+   "hurt": "Ow!",
+   "attack": "Hyah!"
+  },
+  "cues": [
+   "awed and eager, stressing 'YOU', copying his hero",
+   "breathless and thrilled to be asked",
+   "starstruck, the voice cracking up on 'YOU'",
+   "breathless disbelief, rising higher each word",
+   "an awed gasp, the voice cracking on 'YOU'",
+   "gushing and sincere, warm on 'TREASURE'",
+   "an eager hum with the lips closed, popping up; hoping you noticed",
+   "a giddy laugh through a wide smile, two short bursts",
+   "a pouting huff through the nose, lips pressed; defending his hero",
+   "an awed open 'whoa', the pitch sliding up",
+   "a short yelp from an open mouth, then shaken off bravely",
+   "an eager shout copying his hero's swing, one full breath"
+  ]
+ },
+ {
+  "id": "joker--man",
+  "voice": "ash",
+  "direction": "a joker adult man, the class clown: goofy and grinning, cracking himself up, a giggly snort of laughter at his own jokes, never serious, even when things look grim",
+  "style": [
+   "giggly"
+  ],
+  "job": [
+   "Ha! Sure!",
+   "Knock knock!"
+  ],
+  "quest": [
+   "Me? Hilarious!",
+   "Get it?"
+  ],
+  "thanks": [
+   "Heh, thanks!",
+   "No joke?"
+  ],
+  "sounds": {
+   "base": "Heh?",
+   "happy": "Pfft-haha!",
+   "angry": "Hmph!",
+   "surprised": "Whoa!",
+   "hurt": "Ow ow!",
+   "attack": "Hiyah!"
+  },
+  "cues": [
+   "grinning, a goofy laugh on 'Ha', then cheerful",
+   "playful and goofy, a sing-song lilt, barely holding in a laugh",
+   "cracking himself up, a snort on 'HILARIOUS'",
+   "a big goofy grin, rising, waiting for the laugh",
+   "a giggly snort, then cheerful thanks",
+   "mock-amazed, a grin in it, rising",
+   "a goofy hum through a grin, lips closed, bouncing up",
+   "a snort through the nose bursting into a goofy open laugh",
+   "a comic, exaggerated huff through the nose, lips pressed; mock offense",
+   "a big goofy open 'whoa', the pitch wobbling up then down",
+   "two comic yelps from an open mouth, each higher",
+   "a goofy, exaggerated battle shout, one full breath"
+  ]
+ },
+ {
+  "id": "old-hand--man",
+  "voice": "ash",
+  "direction": "a seasoned veteran adult man, the gruff mentor who has seen it all: a strong Scottish accent, dry and patient, wry humour, gruff but proud of the people he trains",
+  "style": [
+   "scottish"
+  ],
+  "job": [
+   "Aye. Simple.",
+   "I'll show you."
+  ],
+  "quest": [
+   "Aye. Ready.",
+   "Like always."
+  ],
+  "thanks": [
+   "Good eye.",
+   "You're learning."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Heh heh.",
+   "angry": "Tsk.",
+   "surprised": "Hoh?",
+   "hurt": "Ngh.",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "dry and patient, unimpressed by the job",
+   "gruff and patient, a mentor's dry warmth",
+   "steady and dry, a nod in it",
+   "wry, a dry smile in it",
+   "gruffly approving, proud on 'GOOD'",
+   "dry and proud underneath, a small warm smile",
+   "a low hum with the lips closed, one steady note; patient",
+   "a dry chuckle from the chest, two low puffs",
+   "a dry click of the tongue on the teeth; a rookie mistake",
+   "a short open 'hoh', the pitch rising; mildly impressed",
+   "a grunt with the mouth shut, shrugged off; had worse",
+   "a short practiced grunt of effort, no wasted breath"
+  ]
+ },
+ {
+  "id": "ruthless-pragmatist--man",
+  "voice": "echo",
+  "direction": "a ruthless pragmatist adult man: cold, flat and businesslike, deadpan, no mercy and no sentiment, only interested in what works and the shortest way to get it done",
+  "style": [
+   "deadpan"
+  ],
+  "job": [
+   "Quickest way?",
+   "Whatever works."
+  ],
+  "quest": [
+   "Odds?",
+   "Any rules?"
+  ],
+  "thanks": [
+   "Practical.",
+   "It'll do."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Hm-hm.",
+   "angry": "Tch.",
+   "surprised": "Hm?",
+   "hurt": "Kh.",
+   "attack": "Hngh."
+  },
+  "cues": [
+   "flat and businesslike, straight to the point",
+   "cold and deadpan, a shrug in it",
+   "flat and clipped, one cold question",
+   "deadpan, a cold hint he'll ignore them",
+   "flat approval, no warmth, one word",
+   "cold and dry, a curt nod",
+   "a flat hum with the lips closed, one level note; calculating",
+   "two flat hums of a laugh through the nose; satisfied, no warmth",
+   "one cold click of the tongue on the teeth; a waste of effort",
+   "a short closed-lip hum, barely rising; recalculating",
+   "a breath sucked in through clenched teeth, cut off by a click",
+   "a tight, efficient grunt from the gut, teeth clenched, no wasted breath"
+  ]
+ },
+ {
+  "id": "free-spirit--man",
+  "voice": "cedar",
+  "direction": "a free spirit adult man, the wandering soul: breezy, easy and cheerful, a carefree laugh, airy and restless, lighting up at any talk of the road or the open sky",
+  "style": [],
+  "job": [
+   "Eh, sure!",
+   "Then I'm off?"
+  ],
+  "quest": [
+   "Open road!",
+   "Outside? Yes!"
+  ],
+  "thanks": [
+   "Aw, thanks!",
+   "Travels well!"
+  ],
+  "sounds": {
+   "base": "Hm~?",
+   "happy": "Haha!",
+   "angry": "Hmph.",
+   "surprised": "Ooh!",
+   "hurt": "Ow!",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "breezy and easy, a carefree shrug",
+   "hopeful and airy, rising, already halfway out the door",
+   "delighted, lighting up on 'ROAD', a happy sigh of freedom",
+   "airy surprise, then a cheerful whoop on 'YES'",
+   "easy and warm, a carefree smile",
+   "breezy and pleased, a happy lilt",
+   "a carefree hum with the lips closed, drifting up; daydreaming",
+   "an airy, carefree laugh through an open smile, two bursts",
+   "a short huff through the nose; feeling caged",
+   "a delighted open 'ooh', the pitch floating up",
+   "a short open 'ow', then shrugged off with a breath",
+   "a nimble, easy shout of effort on one breath"
+  ]
+ },
+ {
+  "id": "aesthete--man",
+  "voice": "ash",
+  "direction": "an aesthete adult man, the fussy connoisseur of beauty: a posh British accent, delighted and dramatic, sighing with pleasure at anything lovely, wincing in disgust at anything ugly",
+  "style": [
+   "posh-uk"
+  ],
+  "job": [
+   "Ugh, grubby.",
+   "Is it pretty?"
+  ],
+  "quest": [
+   "Scenic?",
+   "Oh, lovely!"
+  ],
+  "thanks": [
+   "Exquisite!",
+   "Hm... garish."
+  ],
+  "sounds": {
+   "base": "Hmm?",
+   "happy": "Ahh~",
+   "angry": "Ugh!",
+   "surprised": "Oh!",
+   "hurt": "Ah!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "fussy disgust, wincing on 'GRUBBY'",
+   "hopeful and fussy, rising on 'PRETTY'",
+   "delighted curiosity, the pitch lifting",
+   "a sigh of pleasure on 'lovely', delighted",
+   "rapturous delight, stressing 'QUI'",
+   "a fussy, pained wince, polite disappointment",
+   "an appraising hum with the lips closed, rising; judging what he sees",
+   "a delighted open sigh of pleasure, rising then falling",
+   "a disgusted groan from the throat, lips curled; how ugly",
+   "a delighted open 'oh', the pitch jumping up; something lovely",
+   "a sharp offended gasp through the teeth, more insulted than hurt",
+   "a crisp, elegant shout of effort on one breath"
+  ]
  }
 ]

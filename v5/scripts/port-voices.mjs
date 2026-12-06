@@ -3,6 +3,8 @@
 // (thrall-<temperament>--<gender>). Each set's clips are peak-normalised together to -3 dBFS, so the sets play at one loudness and a set
 // keeps its own soft and loud takes.
 //   node scripts/port-voices.mjs [raw folder under the experiment, default raw/redo]
+//   ONLY=id,id,... ports just those sets; every other set already in public/audio/voice is kept as is and still counted in voices.json
+//   (D-1103 point 1145: new sets without re-encoding the 3,540 clips in the assets repo)
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync, spawnSync } from 'node:child_process';
@@ -18,8 +20,14 @@ const peakOf = f => Number(/max_volume: (-?[\d.]+) dB/.exec(spawnSync('ffmpeg', 
 
 const ids = ['sets-men.json', 'sets-women.json', 'thralls-men.json', 'thralls-women.json'].flatMap(f => JSON.parse(fs.readFileSync(path.join(exp, f), 'utf8')).map(s => s.id));
 const shipped = [], partial = {};
+const only = process.env.ONLY ? new Set(process.env.ONLY.split(',')) : null;
 for (const id of ids) {
   const src = path.join(raw, id), dst = path.join(out, id), keys = KEYS.filter(k => fs.existsSync(path.join(src, `${k}.wav`)));
+  if (only && !only.has(id)) {
+    const have = KEYS.filter(k => fs.existsSync(path.join(dst, `${k}.ogg`)));
+    if (have.length === KEYS.length) shipped.push(id); else partial[id] = KEYS.filter(k => !have.includes(k));
+    continue;
+  }
   if (!keys.length) { partial[id] = KEYS; continue; }
   const gain = -3 - Math.max(...keys.map(k => peakOf(path.join(src, `${k}.wav`))));
   fs.rmSync(dst, { recursive: true, force: true }); fs.mkdirSync(dst, { recursive: true });
