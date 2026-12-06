@@ -72,10 +72,12 @@ export const factionOf = (d: DealFaction | undefined): FactionDef | undefined =>
 /** The 26 answers: the 17 non-battle skills and the 9 races (point 407: backgrounds removed). */
 export const WEIRD_ANSWERS: readonly WeirdMod[] = [...WORK_SKILLS.map(skill => ({ kind: 'skill' as const, skill })), ...RACES.map(race => ({ kind: 'race' as const, race }))];
 const answerKey = (w: WeirdMod): string => (w.kind === 'skill' ? w.skill : w.race);
-/** Point 402 ("Which", Claude's): the answer rolled with the faction's favours x5: its non-battle skills and its race. */
+/** Point 402 ("Which", Claude's): the answer rolled with the faction's favours x5: its non-battle skills and its race. D-1103 point 1117
+ *  (the designer: "for say wolfkin requests, the request for race should be that race. e.g., wolfkin requesting wofkin not dragonkin"):
+ *  a race answer is only ever the faction's own race; the skills stay all 17. */
 export function rollWeird(r: RngState, f: FactionDef): WeirdMod {
-  const fav = [...f.skills, f.race];
-  return weighted(r, WEIRD_ANSWERS, w => (fav.includes(answerKey(w)) ? P.factionDeals.lean : 1));
+  const fav = [...f.skills, f.race], answers = WEIRD_ANSWERS.filter(w => w.kind === 'skill' || w.race === f.race);
+  return weighted(r, answers, w => (fav.includes(answerKey(w)) ? P.factionDeals.lean : 1));
 }
 /** The card's words for it (point 402): "needs: Negotiation", "needs: an elf". */
 export const weirdNeeds = (w: WeirdMod): string => `needs: ${w.kind === 'skill' ? w.skill : `${/^[aeiou]/i.test(raceWord(w.race)) ? 'an' : 'a'} ${raceWord(w.race)}`}`;

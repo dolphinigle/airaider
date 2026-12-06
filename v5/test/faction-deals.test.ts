@@ -18,7 +18,7 @@ import { ENEMY_TYPE, ENEMY_TYPES } from '../src/engine/data';
 import { bankRun } from '../src/engine/quest/run';
 import { QUEST_SCREENS } from '../src/cli/screens/quest';
 import {
-  EMBASSY, FACTION, broughtBy, dealOdds, dealWeight, dealingFactions, factionsInDebt, favourKey, favourStamp, relationWeek, relationsOf, rollDeal, rollWeird,
+  EMBASSY, FACTION, FACTIONS, broughtBy, dealOdds, dealWeight, dealingFactions, factionsInDebt, favourKey, favourStamp, relationWeek, relationsOf, rollDeal, rollWeird,
   runningRelations, stampDeal, weirdNeeds,
 } from '../src/engine/factions';
 
@@ -99,12 +99,12 @@ describe('the free favour (D-1103 points 402, 489)', () => {
 });
 
 describe('weird mods (D-1103 points 402-407)', () => {
-  it('rolls one of 26 answers, the faction\'s skills and race x5', () => {
+  it('rolls one of 18 answers (D-1103 point 1117: the 17 skills and its own race), the faction\'s skills and race x5', () => {
     const r = seedRng(3), seen: Record<string, number> = {};
     for (let i = 0; i < 2000; i++) { const w = rollWeird(r, FACTION.woods!); const k = w.kind === 'skill' ? w.skill : w.race; seen[k] = (seen[k] ?? 0) + 1; }
-    expect(Object.keys(seen).length).toBe(26);
-    // the elves' Nature, Lore and elf at 5 / 38 each (263 of 2000), any other answer 1 / 38 (53)
-    expect({ Nature: seen.Nature, Lore: seen.Lore, elf: seen.elf, Cooking: seen.Cooking, orc: seen.orc }).toEqual({ Nature: 229, Lore: 279, elf: 259, Cooking: 43, orc: 56 });
+    expect(Object.keys(seen).length).toBe(18);
+    // the elves' Nature, Lore and elf at 5 / 30 each (333 of 2000), any other skill 1 / 30 (67); no other race (D-1103 point 1117)
+    expect({ Nature: seen.Nature, Lore: seen.Lore, elf: seen.elf, Cooking: seen.Cooking, orc: seen.orc }).toEqual({ Nature: 314, Lore: 338, elf: 338, Cooking: 79, orc: undefined });
     expect(weirdNeeds({ kind: 'skill', skill: 'Negotiation' })).toBe('needs: Negotiation');
     expect(weirdNeeds({ kind: 'race', race: 'elf' })).toBe('needs: an elf');
     expect(weirdNeeds({ kind: 'race', race: 'orc' })).toBe('needs: an orc');
@@ -192,12 +192,12 @@ describe('the board and the office (D-1103 points 397-402)', () => {
     const f = cards.filter(q => q.faction).slice(0, 3);
     expect(f.map(q => ({ d: q.difficulty, f: q.faction!.id, weird: q.faction!.weird ?? null, favour: q.faction!.favour, foot: broughtBy(q.faction), hook: q.hook }))).toEqual([
       // D-1219: the enemy deal's weights (the 36 types) moved the foes; D-1185: the board draws no Resist star, so the cards and envoys moved; D-1179: the paper's weights moved the dice (was Cato, Malia);
-      // D-1178: the relic row deals from week 1, so the pulls' dice and the envoys moved
-      { d: 'easy', f: 'empire', favour: { empire: 1.3 }, foot: 'Brought by Wushan, court scribe of Eastern Empire', weird: { kind: 'race', race: 'easterner' },
+      // D-1178: the relic row deals from week 1, so the pulls' dice and the envoys moved; D-1103 point 1117: a race ask only the faction's own, so the weird dice moved
+      { d: 'easy', f: 'empire', favour: { empire: 1.3 }, foot: 'Brought by Wushan, court scribe of Eastern Empire', weird: { kind: 'skill', skill: 'Alchemy' },
         hook: `To the honoured captain, greetings. Her Radiance wonders, humbly, whether you might look into the plants near ${questPlace(s, f[0]!)}.` },
       { d: 'easy', f: 'isles', favour: { isles: 0.4 }, foot: 'Brought by Atmojo, trade captain of Southern Isles', weird: null,
         hook: `Ahoy, friend! There be ensorcelled thralls at ${questPlace(s, f[1]!)}, and the Prince wants ’em gone. What say ye?` },
-      { d: 'easy', f: 'horde', favour: { horde: 1.3 }, foot: 'Brought by Gulvluz, slave trader of Orc Horde', weird: { kind: 'skill', skill: 'Lore' },
+      { d: 'easy', f: 'horde', favour: { horde: 1.3 }, foot: 'Brought by Gulvluz, slave trader of Orc Horde', weird: { kind: 'skill', skill: 'Intimidation' },
         hook: `Oi! Warchief got a job. Mermen at ${questPlace(s, f[2]!)}. Go smash ’em.` },
     ]); // Lv 1 easy cards: tiny budgets, so tenths of a point (10%; 30% with a weird mod)
   });
@@ -272,5 +272,15 @@ describe('the board and the office (D-1103 points 397-402)', () => {
       // D-1103 point 977: iron's unit is 0.916 WP (was 3.15), so one iron (the floor) pays 11 gold, its surplus under a tenth of a favour point
       { f: 'empire', favour: { empire: 0 }, kind: 'supply', text: 'Wushan, court scribe of Eastern Empire, wants 1 iron for 11 gold.' /* D-1103 points 710-711: the seeded name moved */ }, // D-1179: the envoy's name moved (was Bo) // D-1139: S an offer re-derived (contracts.surplusWp), its favour 0.2; D-1178: the envoy's name moved with the dice
     ]); // a tier-1 office at threat Lv 1: one Supply a week, S about 3 gold (paid in gold: under a favour point)
+  });
+});
+
+describe('D-1103 point 1117: a faction asks only for its own race', () => {
+  it('over many rolls every race answer is the faction\'s own', () => {
+    for (const f of FACTIONS) {
+      const r = seedRng(11), races = new Set<string>();
+      for (let i = 0; i < 400; i++) { const w = rollWeird(r, f); if (w.kind === 'race') races.add(w.race); }
+      expect([...races]).toEqual([f.race]);
+    }
   });
 });
