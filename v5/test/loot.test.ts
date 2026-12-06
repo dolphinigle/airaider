@@ -57,12 +57,12 @@ describe('the pull (loot.md "The pull")', () => {
       for (const d of p.drops) expect(d.tier).toBeLessThanOrEqual(9);
     }
   });
-  it('a unit ticket\'s value is 10 + 22.5 x (star - 1); its rarity its star nudged (recruit +½ tier, captive +1)', () => {
+  it('a unit ticket\'s value is 10 + 22.5 x (star - 1); its rarity its star nudged half a tier (recruit and captive, D-1103 point 1115)', () => {
     expect([1, 1.5, 2, 3, 5].map(unitTicketValue)).toEqual([10, 21, 33, 55, 100]);
     const s = newGame({ seed: 6 });
     s.base.buildings.Prison = makeBuilding('Prison');
     for (const ds of pulls(s, 300, 400, { odds: tierOdds(12, 8) })) for (const d of ds) if (d.kind === 'ticket' && d.ticket.kind !== 'relic') {
-      expect(d.tier).toBe(Math.round((d.ticket.star - 1) * 2) + (d.ticket.kind === 'recruit' ? 1 : 2));
+      expect(d.tier).toBe(Math.round((d.ticket.star - 1) * 2) + 1);
       expect(d.value).toBe(unitTicketValue(d.ticket.star));
     }
   });

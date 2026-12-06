@@ -631,7 +631,7 @@ No building holds a relic (D-1179); since D-1103 point 711 the relic the unit ho
 **R70. The Inn's and the Captive Market's increased rarity = k × the staff's WP × the building's whole Effectiveness (1 at 100%, toggles included, the Prestige-short dimming in), +300% at Lv 21.**
 - Designer: "ok looks good. but just smooth it out so the formula is just simple like WP * effectiveness * [fixed number] for the rarity." / "so lets aim for 300% at 21." (D-1099 points 14-15); "(3) fix it." (D-1100 point 12); "inn: rarity use the whole eff ofc???? whyw ouldnt it???" (D-1101 point 6).
 - **Reads:** the Lv 21 row (`INN_IR_TOP`).
-- **Check:** `R70` (k × the Lv 21 base WP × the building's whole E = +300%).
+- **Check:** `R70` (k × the Lv 21 base WP × the building's whole E = +600%, D-1103 point 1114; was +300%).
 - **Status:** holds (D-1101 point 6, the designer: "inn: rarity use the whole eff ofc????"): k 0.056 at the whole E 4.85 at Lv 21; an Inn at 100% with one worker +6% at Lv 1 (was +0%: the bonus only, Claude's reading of D-1099 point 14, retired).
 
 **R71. Deriving one system leaves the others alone:** a tunable that is independent stays independent.

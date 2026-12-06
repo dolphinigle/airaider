@@ -22,7 +22,7 @@
 
 ## The rarity draw
 
-- **Each difficulty's odds are a table by word** (D-1100 point 3, `P.loot.odds`): easy 90 / 10 (no Rare); medium Common 44.5, Uncommon 44.5, Rare 10, Epic 1%; hard 31.3 / 31.3 / 31.4, Epic 5, Legendary 1%; nightmare 29 / 29 / 28.9, Epic 10, Legendary 3, Mythic 0.1%. A word's "+" tiers split it as the base odds do (Claude's). The Gold chance comes first (above).
+- **Each difficulty's odds are a table by word** (D-1100 point 3, D-1103 point 1114, `P.loot.odds`): easy 90 / 10 (no Rare); medium Common 39.5, Uncommon 39.5, Rare 10, Epic 1%; hard 30 / 30 / 30, Epic 9, Legendary 1%; nightmare 25 / 25 / 25, Epic 20, Legendary 4.9, Mythic 0.1%. A word's "+" tiers split it as the base odds do (Claude's). The Gold chance comes first (above).
 - **The base odds** (D-1100 point 4): Rare + Rare+ 10%, Epic + Epic+ 2%, Common the rest. They serve the Prestige ladder's boxes (the base odds at the box's star's increased rarity, no Gold tier: a ladder box has no source difficulty) and the Inn and the Captive Market (Effectiveness as increased rarity).
 
 ## The loot table (points 27, 28, 33 to 37)
@@ -33,7 +33,7 @@ Each row is one self-contained loot type (no gold row: gold is its own tier, D-1
 |---|---|---|---|---|---|
 | Goods | cells at Common, Common+, Uncommon, Uncommon+ (point 16); the good is of the source level's tier (Lv 1-6 T1, 7-11 T2, 12-16 T3, 17+ T4), a tier lower when none fits the budget left (D-1103 point 1000) | all the budget left, whole units of one good; ends | 0.8 | 1 | the Uncommon and Uncommon+ cells once the source's level is in tier 2 and 3 (D-1100 point 21) |
 | Recruit ticket | its star + half a tier: 1★ Common+ to 5★ Legendary+ (point 22) | one ticket, value by star | 1.0 | 0.5 (point 38) | always |
-| Captive ticket | its star + a tier: 1★ Uncommon to 5★ Mythic | one ticket, value by star | 1.0 | 0.3 | the Prison stands |
+| Captive ticket | its star + half a tier, as a recruit's (D-1103 point 1115; was a whole tier): 1★ Common+ to 5★ Legendary+ | one ticket, value by star | 1.0 | 0.3 | the Prison stands |
 | Relic ticket (D-1178; was the Material ticket) | its star + a tier (point 24) | all the budget left is its value; ends | 1.0 | 0.2 | always (D-1178: from week 1) |
 | Skill XP | random Uncommon, Uncommon+; specific Uncommon+, Rare; generic Rare, Rare+ (D-1097 point 33, point 28) | the highest star that fits | 1.0 | 1 | always |
 | Raise a skill | by star, 2½★ to 5★ (D-0972's rarities) | one item at that star | 1.0 | 1 | always |

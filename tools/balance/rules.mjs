@@ -204,7 +204,7 @@ export function checkRules(D, C, ops) {
   // R57: two non-gold draws
   if (C.P.loot.draws !== 2) bad('R57', `P.loot.draws ${C.P.loot.draws}`, 'P.loot.draws');
   // R58: the odds by word (in %, Common .. Mythic), each named word within 0.5 points
-  { const want = { easy: { 0: 90, 1: 10, 2: 0 }, medium: { 2: 10, 3: 1 }, hard: { 3: 5, 4: 1 }, nightmare: { 3: 10, 4: 3, 5: 0.1 } }, od = C.P.loot.odds;
+  { const want = { easy: { 0: 90, 1: 10, 2: 0 }, medium: { 2: 10, 3: 1 }, hard: { 2: 30, 3: 9, 4: 1 }, nightmare: { 2: 25, 3: 20, 4: 4.9, 5: 0.1 } }, od = C.P.loot.odds;
     for (const [d, ws] of Object.entries(want)) { const tot = od[d].reduce((a, x) => a + x, 0); for (const [w, x] of Object.entries(ws)) if (Math.abs((100 * od[d][w]) / tot - x) > 0.5) bad('R58', `${d}: word ${w} at ${r2((100 * od[d][w]) / tot)}%, the designer's ${x}%`, 'P.loot.odds'); } }
   // R59: the base odds
   { const b = C.P.loot.base, tot = b.reduce((a, x) => a + x, 0), w = ts => (100 * ts.reduce((a, t) => a + b[t], 0)) / tot;

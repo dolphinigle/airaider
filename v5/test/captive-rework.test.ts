@@ -183,8 +183,8 @@ describe('the Inn\'s and the Captive Market\'s ticket by rarity (D-1095, D-1099 
       expect(o[0]![0]).toBe(1);
       expect(meanTicketStar(kind, 1)).toBeGreaterThan(meanTicketStar(kind, 0));
     }
-    // the recruit row's 1★ is Common+ and below; the captive row's runs to Uncommon: a captive is rarer
-    expect(buildingTicketOdds('captive', 0)[0]![1]).toBeGreaterThan(buildingTicketOdds('recruit', 0)[0]![1]);
+    // D-1103 point 1115: the captive row sits where the recruit row does (both 1★ at Common+): the same star odds
+    expect(buildingTicketOdds('captive', 0)[0]![1]).toBeCloseTo(buildingTicketOdds('recruit', 0)[0]![1], 9);
   });
   it('D-1099 points 13 to 15: the ticket\'s increased rarity = P.roster.ticketIrPerWp x the staff\'s base WP x the Effectiveness bonus', () => {
     const s = newGame({ seed: 5 });

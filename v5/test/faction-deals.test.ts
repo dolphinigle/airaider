@@ -235,8 +235,9 @@ describe('the board and the office (D-1103 points 397-402)', () => {
     // D-1237: a relic ticket deals no leans (no s.rng draws), so the kinds moved again
     // D-1103 point 1014: the weights refitted (0.509 / 0.297 / 1.37 / 0.448; was goods 56, recruit 21, relic 40, skillXp:random 66); D-1238: the ticket weights refitted with the orb rows (0.462 / 0.262 / 1.24 / 0.412), so the dealt counts moved
     // D-1103 point 1073: 1.5 relic tickets a merc a tier (the weights refitted 0.692 / 0.568 / 4.13 / 0.771): relics 38 → 76, Skill XP and recruits give way
-    expect(kinds).toEqual({ box: 22, favour: 38, goods: 53, heal: 4, 'raise:best': 1, 'raise:specific': 7, recruit: 15, relic: 76,
-      'skillXp:generic': 7, 'skillXp:random': 31, 'skillXp:specific': 22 });
+    // D-1103 points 1114, 1115 (the quests' odds raised; captive tickets half a tier as recruits; the weights refitted 0.771 / 0.148 / 3.99 / 0.842): the kinds moved again
+    expect(kinds).toEqual({ box: 24, favour: 36, goods: 50, heal: 4, 'raise:specific': 7, recruit: 14, relic: 68,
+      'skillXp:generic': 7, 'skillXp:random': 38, 'skillXp:specific': 20 });
   });
   it('a won faction quest pays its free favour; a lost one pays none', () => {
     const s = withFavour({ woods: 40 }), q = makeBoard(s)[0]!;
