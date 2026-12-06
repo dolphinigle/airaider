@@ -183,8 +183,9 @@ def master(track, cache, *, battle=False):
             if loudness + gain < target - 2.7:
                 adjustment = f"volume={target - loudness:.4f}dB,alimiter=limit=0.794328:level=0:latency=1"
         trim = ["-t", str(track["clip_seconds"])] if "clip_seconds" in track else []
-        if trim:
-            # The publisher’s Vorbis pages carry nonmonotonic timestamps. Count decoded samples.
+        recording_name = track.get("archive_member", urlsplit(track["download"]).path)
+        if trim or Path(recording_name).suffix.lower() in {".ogg", ".oga"}:
+            # Some source Ogg pages have discontinuous timestamps. Count decoded samples.
             adjustment += ",asetpts=N/SR/TB"
         pending = temp / output.name
         for attempt in range(2):
