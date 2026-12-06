@@ -11,7 +11,7 @@
 import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportSkillXp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { weekNotes } from './notes';
 import { weekTopics } from './topics';
-import { TRAINING, holdOrder, relicMenuOpen, terrorOpen, consumeNeeds, taughtStudents, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
+import { TRAINING, holdOrder, relicMenuOpen, terrorOpen, consumeNeeds, taughtStudents, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, endFinishedLessons, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
 import { seedNextMorale } from '../base/training';
 import { PENS, PIT, supported, convertWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, skillBar, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, NEEDS, type LeaveNeed } from '../data';
@@ -331,6 +331,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const work: WorkLine[] = runHomeWork(s, away, ev, away.length ? s.quest.run?.upkeep : undefined); // 3. home work; D-0993: the pack's upkeep drawn first (D-0302, D-0320; runHomeWork adds the loans itself)
   const ev3c = ev.length, combineLines = combineWeek(s, ev); // 3c'. D-0968: the Warehouse's combinator (its own dice stream)
   const combined = ev.slice(ev3c).find((e): e is Extract<GameEvent, { t: 'combined' }> => e.t === 'combined');
+  const lessons0 = [...(s.base.lessons ?? [])];
   const wardLines = convertWeek(s, work, ev);     // 3d. D-1244: a captive's conversion lesson; at full progress it becomes a thrall or a merc in a free cell or room
   recountPrestige(s, ev, true);                   // 3b. Prestige held from what ran (prestige.md Open details); D-1103 point 612: the week's one grace read
   const fed = noFed();
@@ -342,6 +343,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const wages = payWages(s, ev);                  // 6. wages, even into debt (D-0298)
   const xp0 = new Map(allUnits(s).map(m => [m.id, xpBar(m).xp])), lv0 = new Map(allUnits(s).map(m => [m.id, m.level])), ev7 = ev.length;
   weeklyXp(s, work, away.length > 0, ev);         // 7. skill XP from work, lessons (both training buildings) and the quest (D-1094: the level follows the top skill)
+  const doneLines = endFinishedLessons(s, lessons0); // 7a. D-1103 point 1110: a finished lesson ends; its Trainer and trainee go idle
   const contractLines = resolveContracts(s, ev);  // 7b. Merc loans pay their fee and skill XP (D-0405); the Supply and Relic deals made this week are listed
   const got = new Map<string, number>();
   for (const e of ev.slice(ev7)) if (e.t === 'skillXp') got.set(e.unit, (got.get(e.unit) ?? 0) + e.gained);
@@ -376,7 +378,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     ...(award ? { epithet: award.naming } : {}),
     ...(companyLines.length ? { company: companyLines } : {}), // D-1123: "In the company": the relationship notices since the last report; D-1186: an epithet's one line
     combined: combined ? { relic: combined.relic } : null, // D-0968: the combined relic, for the foresee copy's AI name
-    lines: [`Gold ${gold0} → ${s.gold}.`, ...combineLines, ...wardLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...threatLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.grace != null ? [e.text] : [])), ...contractLines, ...(run?.favour ?? []), ...factionLines, ...relationLines, ...lessonSummary(s, work, gone)],
+    lines: [`Gold ${gold0} → ${s.gold}.`, ...combineLines, ...wardLines, ...doneLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...threatLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.grace != null ? [e.text] : [])), ...contractLines, ...(run?.favour ?? []), ...factionLines, ...relationLines, ...lessonSummary(s, work, gone)],
   };
   report.notes = weekNotes(s, report, away, ev.slice(ev0)); // D-0600, D-0607: the week's speakers, one list for the stock lines and the AI (flavor, D-0467)
   report.topics = weekTopics(s, report, away, ev.slice(ev0)); // D-1180: what happened, by topic, written out (each section's facts above its comments)

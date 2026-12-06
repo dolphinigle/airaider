@@ -139,7 +139,9 @@ describe('the Training Pit (D-1096 points 21 to 24, 40; captives.md section 3)',
     for (let w = 0; w < 6; w++) x = week(x).s;
     const after = x.roster.pens[0]!;
     expect(after.obedience!.level).toBe(4); // never past the Trainer's Intimidation 4
-    expect(lessonStatus(x, x.base.lessons![0]!).reason).toMatch(/^target reached|^Trainer too low/);
+    // D-1103 point 1110: the lesson ends at its goal; its Trainer leaves the seat (idle)
+    expect(x.base.lessons ?? []).toEqual([]);
+    expect(x.base.buildings[PIT]!.jobs[0]!.workers).not.toContain(t.id);
   });
 
   it('D-1244: Obedience caps no skill: a captive at Obedience 1 learns Cooking past it', () => {

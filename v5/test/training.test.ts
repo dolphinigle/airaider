@@ -5,7 +5,7 @@ import { bedsInfirmary, openBeds } from './unlock-helpers';
 import { choices, newGame, P, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
 import {
-  TRAINING, activeLessons, awayCost, evictUnit, lessonStatus, lessonSummary, makeBuilding, paceRule, runHomeWork, trainerOutput, trainerPlaces, trainerPlacesLocked, trainersOf, traineeOf, unstaffedNeeds,
+  TRAINING, activeLessons, awayCost, endFinishedLessons, evictUnit, lessonStatus, lessonSummary, makeBuilding, paceRule, runHomeWork, trainerOutput, trainerPlaces, trainerPlacesLocked, trainersOf, traineeOf, unstaffedNeeds,
 } from '../src/engine/base';
 import { baseLevel, improvisedAttack, lessonWeeks, weeklyXp } from '../src/engine/roster';
 import { resolveWeek } from '../src/engine/week';
@@ -399,5 +399,29 @@ describe('D-1103 point 1054: any merc may be the Training Ground\'s Trainer', ()
     expect(ev.some(e => e.t === 'error')).toBe(false);
     s.screen = { name: 'training', id: st!.id } as typeof s.screen;
     expect(choices(s).some(c => c.cmd.t === 'lesson' && (c.cmd as { skill: string }).skill === 'Mining')).toBe(true);
+  });
+});
+
+describe('D-1103 point 1110: a finished lesson ends; its Trainer and trainee go idle', () => {
+  it('at its goal the lesson leaves, the Trainer leaves its seat and the trainee its home Job; a running lesson stays', () => {
+    const { s, trainer, student } = ground();
+    const home = Object.values(s.base.buildings).find(b => b.name !== TRAINING && b.jobs.length > 0)!;
+    home.jobs[0]!.workers = [...home.jobs[0]!.workers.filter(w => w !== student.id), student.id];
+    s.base.lessons = [{ building: TRAINING, student: student.id, trainer: trainer.id, skill: 'Cooking', target: 3 }];
+    const before = [...s.base.lessons];
+    expect(endFinishedLessons(s, before)).toEqual([]); // Lv 1 of 3: it runs on
+    expect(s.base.lessons).toHaveLength(1);
+    student.skills.Cooking = { star: 4, level: 3, xp: 0 };
+    const lines = endFinishedLessons(s, before);
+    expect(lines[0]).toMatch(/Lesson done: .* reaches Cooking 3 .*both are idle now/);
+    expect(s.base.lessons).toEqual([]);
+    for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) { expect(j.workers).not.toContain(trainer.id); expect(j.workers).not.toContain(student.id); }
+  });
+  it('a Trainer below the target ends the lesson at its own level', () => {
+    const { s, trainer, student } = ground();
+    s.base.lessons = [{ building: TRAINING, student: student.id, trainer: trainer.id, skill: 'Cooking', target: 5 }];
+    trainer.skills.Cooking = { star: 4, level: 4, xp: 0 }; student.skills.Cooking = { star: 4, level: 4, xp: 0 };
+    expect(endFinishedLessons(s, [...s.base.lessons])).toHaveLength(1);
+    expect(s.base.buildings[TRAINING]!.jobs[0]!.workers).toEqual([]);
   });
 });

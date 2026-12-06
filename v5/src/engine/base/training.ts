@@ -229,8 +229,7 @@ export function lessonSummary(s: GameState, work: WorkLine[], away: string[]): s
     if (!student || l.convert) continue; // D-1244: a conversion's lines are convertWeek's
     const lvl = baseLevel(student, l.skill), st = lessonStatus(s, l, away);
     if (taught.has(`${l.student}:${l.trainer}`)) {
-      if (lvl >= l.target) out.push(`Lesson done: ${student.name} reaches ${l.skill} ${lvl} (taught by ${trainer?.name ?? '?'}); stop it or set a higher target.`);
-      else out.push(`Lesson: ${student.name} learns ${l.skill} from ${trainer?.name ?? '?'} (Lv ${lvl}, target ${l.target}${st.teaching ? `, ${weeksText(st.weeks)} left` : st.reason ? `; ${st.reason}` : ''}).`);
+      out.push(`Lesson: ${student.name} learns ${l.skill} from ${trainer?.name ?? '?'} (Lv ${lvl}, target ${l.target}${st.teaching ? `, ${weeksText(st.weeks)} left` : st.reason ? `; ${st.reason}` : ''}).`);
     } else if (!st.teaching && !st.reason.startsWith('target reached')) out.push(`Lesson paused: ${student.name}'s ${l.skill} from ${trainer?.name ?? '?'} (${st.reason}).`);
   }
   return out;
@@ -246,6 +245,32 @@ export function lessonNote(s: GameState): string | null {
 }
 
 /** Take a unit's lessons out (it died, was dismissed, sold or converted): as trainee or Trainer. */
+/**
+ * D-1103 point 1110 (the designer: "once training pit/ground is finished, both trainer/trianee should be unasignd band become idle"): after
+ * the week's XP, a skill lesson whose trainee reached its goal (the target, or the Trainer's own level when that is lower) ends; a conversion
+ * that converted its captive has ended already (`before`: the lessons at the week's start). Each ended lesson's Trainer and trainee leave
+ * every Job (idle; a thrall keeps its cell), unless one still has another lesson. Report lines.
+ */
+export function endFinishedLessons(s: GameState, before: readonly Lesson[]): string[] {
+  const lines: string[] = [], ended: Lesson[] = [];
+  for (const l of [...lessonsOf(s)]) {
+    if (l.convert) continue;
+    const student = unitAt(s, l.student), trainer = findUnit(s, l.trainer);
+    if (!student || !trainer) continue;
+    const lvl = baseLevel(student, l.skill), goal = Math.min(l.target, baseLevel(trainer, teacherSkill(l.skill)));
+    if (lvl < goal) continue;
+    ended.push(l);
+    lines.push(`Lesson done: ${student.name} reaches ${l.skill} ${lvl} (taught by ${trainer.name}); both are idle now.`);
+  }
+  s.base.lessons = (s.base.lessons ?? []).filter(l => !ended.includes(l));
+  const now = lessonsOf(s), gone = [...ended, ...before.filter(l => l.convert && !now.some(x => x.student === l.student && x.convert === l.convert))];
+  for (const l of gone) for (const u of [l.trainer, l.student]) {
+    if (now.some(x => x.trainer === u || x.student === u)) continue;
+    for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== u);
+  }
+  return lines;
+}
+
 export function dropLessons(s: GameState, unit: string): void {
   if (s.base.lessons) s.base.lessons = s.base.lessons.filter(l => l.student !== unit && l.trainer !== unit);
 }
