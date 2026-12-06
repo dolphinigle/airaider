@@ -83,7 +83,10 @@ def masks(im):
     from any line stays figure), alpha."""
     r, g, b, a = [im[..., i].astype(int) for i in range(4)]
     cy = (b > 150) & (g > 100) & (b - r > 50) & (a > 40)
-    return cy, cy | ((g - r > 50) & (b - r > 50) & (a > 40) & grow(cy, 3)), a > 40
+    # the line's anti-aliased edge into the magenta key (D-1245 sheets): a blend of cyan and magenta, blue-violet (99, 99, 202 to a darker 70, 70, 190), which
+    # neither the cyan test nor the magenta key takes; left in, it was a blue sliver down a cell's side (D-1103 point 1147, the tiger's idle)
+    blend = (b > 150) & (abs(r - g) < 40) & (b - np.maximum(r, g) > 70) & (a > 40)  # red near green, blue well over both
+    return cy, cy | (((g - r > 50) & (b - r > 50) | blend) & (a > 40) & grow(cy, 3)), a > 40
 
 
 def bands(idx):
