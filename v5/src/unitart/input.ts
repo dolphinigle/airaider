@@ -26,7 +26,6 @@ export interface ArtInput {
   workSkills: string[];    // the trade (job) first, then its other work skills by star
   body: string;            // the dealt art body (hunk, curvy, ...)
   heightCm: number;
-  bulge: boolean;
   fur?: Fur;
   job: string;             // the work pose's trade
   thrall?: true;           // D-1103 point 1055: a thrall: drawn in D-0861's thrall look (rags, a keepsake, a job piece, restraints), with its work tool
@@ -71,7 +70,6 @@ export function artInput(m: Merc): ArtInput {
     ...(m.lookEdits ? { edits: { ...m.lookEdits } } : {}),
     workSkills: [job, ...held],
     body: m.body ?? dealt?.body ?? '', heightCm: m.heightCm ?? dealt?.heightCm ?? 170,
-    bulge: dealt ? !!dealt.bulge : !!m.bulge,
     ...((dealt ? dealt.fur : m.fur) ? { fur: (dealt ? dealt.fur : m.fur)! } : {}),
     job,
   };

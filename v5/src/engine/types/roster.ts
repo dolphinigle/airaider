@@ -134,7 +134,6 @@ export interface UnitLook {
   carried?: string;        // the one carried noun every pose names (the spec's _kit)
   /** look, clothes, gear: the suggestion's number, 'own' or 'missing'; a pose slot or 'face-<mood>': the pose idea's name, or 'own' */
   sources: Record<string, number | string>;
-  bulgeAnchored?: boolean; // a large bulge: true when the phrase follows a lower garment, false when it was appended (absent: no bulge)
   spec: Record<string, unknown>; // the E-0206 spec the prompts draw from (src/unitart ArtSpec)
 }
 

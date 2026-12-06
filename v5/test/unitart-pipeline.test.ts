@@ -87,7 +87,7 @@ describe('the job store', () => {
 const e0429InputLite = {
   id: 'm7', name: 'Testa', race: 'westerner', gender: 'woman', background: 'Sellsword', weapon: 'longsword', styles: ['Two-handed'], battle: ['Melee'],
   traits: ['Brave'], personality: ['Brave'], archetypes: ['knight'], persona: 'knight', bio: 'A sellsword.', workSkills: ['Smithing'],
-  body: 'athletic', heightCm: 172, bulge: false, job: 'Smithing',
+  body: 'athletic', heightCm: 172, job: 'Smithing',
 };
 const py = spawnSync('python3', ['-c', 'import numpy, PIL'], { timeout: 20_000 }).status === 0;
 describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v76)', () => {

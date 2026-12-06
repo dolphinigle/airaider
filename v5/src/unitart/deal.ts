@@ -128,18 +128,16 @@ const RESTRAINT_SHARES: Record<string, [number, number, number, number]> = {
 };
 /** A thrall's temperament: its first archetype's (D-0861: from the merc's archetype). */
 export const thrallTemperament = (input: Pick<ArtInput, 'archetypes'>): string => TEMP[input.archetypes[0] ?? ''] ?? '';
-export const COVER = /\b(apron|tabard|flap|kilt|robes?|skirt|hakama|kimono|sarong|loin flap|faulds|tassets|long tunic)\b/i;
 
 export function dealSuggestions(input: ArtInput, seed: number): Deal {
   const r = seedRng(seed), g = input.gender, table = `${artRace(input.race)}-${g}`, rows = TABLES[table] ?? [];
-  const T = temperaments(input), K = kitOf(input), large = g === 'man' && input.bulge;
+  const T = temperaments(input), K = kitOf(input);
   // look families, toward the merc's temperaments
   const fam = (row: PoolRow): [string, string | undefined] => [row.archetype_family, temperament(row.archetype_family)];
   const looks = spread(r, rows, 4, row => (T.includes(fam(row)[1] ?? '') ? 4 : 1),
     (a, b) => (fam(a)[0] === fam(b)[0] ? 2 : fam(a)[1] === fam(b)[1] ? 1 : 0));
   // outfits, toward the body
-  const crow = rows.filter(x => !(large && COVER.test(x.clothing)));
-  const clothes = spread(r, crow, 4, row => (row.body === input.body ? 2 : 1) * (large && row.bulge === 'large' ? 2 : 1),
+  const clothes = spread(r, rows, 4, row => (row.body === input.body ? 2 : 1),
     (a, b) => (a.clothing_subtype === b.clothing_subtype ? 2 : a.clothing_family === b.clothing_family ? 1 : 0));
   // nine single named colours, spread in Lab
   const seen = new Set<string>(), pool0: [string, string][] = [];

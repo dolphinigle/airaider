@@ -1,6 +1,6 @@
 // D-1209, D-0837: the writer's answer to the stored look and spec (write.py build), and tidy.mjs's rules.
 import { describe, expect, it } from 'vitest';
-import { addBulge, build, buildPoses, pick, type ArtSpec } from '../../src/unitart/build';
+import { build, buildPoses, pick, type ArtSpec } from '../../src/unitart/build';
 import type { Deal } from '../../src/unitart/deal';
 import { tidy } from '../../src/unitart/tidy';
 import { BULGE, renderPoses, renderWrite, SHEET_SLOTS } from '../../src/unitart/write';
@@ -40,16 +40,12 @@ describe('build', () => {
     expect([b.look.look.gear, b.sources.gear]).toEqual([deal.suggest.gear[0]!.line, 'missing']);
     expect(b.sources.idle).toBe('own');
   });
-  it('puts the bulge phrase right after the lower garment (D-0837)', () => {
-    const man = { ...input, bulge: true };
-    const b = build(man, deal, stubAnswer(deal, { clothes: 'a red vest, brown leather trousers, tall boots' }));
-    expect(b.spec.clothes).toBe(`a red vest, brown leather trousers ${BULGE}, tall boots`);
-    expect(b.look.bulgeAnchored).toBe(true);
-    expect(b.spec._sheet.bulge).toBe('large');
-    expect(addBulge('a vest and loose shorts')).toEqual([`a vest and loose shorts ${BULGE}`, true]);
-    expect(addBulge('a vest, a fundoshi; sandals')[0]).toBe(`a vest, a fundoshi ${BULGE}; sandals`);
-    expect(addBulge('a long coat and boots.')).toEqual([`a long coat and boots, ${BULGE}`, false]);
-    expect(build({ ...input, gender: 'woman', bulge: true }, deal, stubAnswer(deal)).look.bulgeAnchored).toBeUndefined();
+  it('D-1103 point 1093: a generated look carries no bulge phrase; the sheet reads none', () => {
+    const b = build({ ...input, gender: 'man' }, deal, stubAnswer(deal, { clothes: 'a red vest, brown leather trousers, tall boots' }));
+    expect(b.spec.clothes).toBe('a red vest, brown leather trousers, tall boots');
+    expect(b.spec.clothes).not.toContain(BULGE);
+    expect(b.spec._sheet.bulge).toBe('none');
+    expect(renderWrite({ ...input, gender: 'man' }, deal).user).not.toMatch(/bulge|hanging over the front/i);
   });
   it('tidies every field for mid-sentence use: a lower-case leading article, no trailing full stop', () => {
     const b = build(input, deal, stubAnswer(deal, {

@@ -7,7 +7,7 @@ import type { Deal } from './deal';
 import type { ArtInput } from './input';
 import { artRace } from './input';
 import { tidy } from './tidy';
-import { BULGE, MOODS, SHEET_SLOTS, SLOTS } from './write';
+import { MOODS, SHEET_SLOTS, SLOTS } from './write';
 
 export type Mood = (typeof MOODS)[number];
 export type PoseAB = { pose: string; a: string; b: string };
@@ -37,16 +37,6 @@ export function pick<T>(v: unknown, opts: readonly T[]): [T | string, Source] {
   }
   if (typeof v === 'string' && v.trim()) return [v.trim(), 'own'];
   return [opts[0]!, 'missing'];
-}
-
-const LOWER = /\b(trousers|breeches|pants|loincloth|breechclout|fundoshi|britches|leggings|shorts|chaps)\b/i;
-/** D-0837: the fixed bulge phrase right after the first lower garment; with none named, at the end of the outfit (anchored false). */
-export function addBulge(clothes: string): [string, boolean] {
-  const m = LOWER.exec(clothes);
-  if (clothes.includes(BULGE)) return [clothes, !!m];
-  if (!m) return [`${clothes.replace(/[.;\s]+$/, '')}, ${BULGE}`, false];
-  const end = m.index + m[0].length, rest = clothes.slice(end);
-  return [clothes.slice(0, end) + ' ' + BULGE + (/^\s*[,;.]/.test(rest) || !rest.trim() ? '' : ',') + rest, true]; // no doubled comma
 }
 
 const ideaNo = (fr: unknown): number | 'own' => (isNum(fr) || isDigits(fr) ? Math.trunc(Number(fr)) : 'own');
@@ -95,7 +85,7 @@ export function build(m: ArtInput, d: Deal, a: Record<string, unknown>): { look:
     }
   }
   const twist = look.split(/:(.*)/s)[1]?.trim() ?? look.trim();
-  const [clothes, anchored] = m.gender === 'man' && m.bulge ? addBulge(cv as string) : [cv as string, undefined];
+  const clothes = cv as string; // D-1103 point 1093: a player's generated look carries no bulge phrase (the table's art keeps its own)
   const poses = posesOf(m, d, a.poses, SLOTS, sources);
   const F = obj(a.faces), faces: Partial<Record<Mood, string>> = {};
   for (const mood of MOODS) {
@@ -106,7 +96,7 @@ export function build(m: ArtInput, d: Deal, a: Record<string, unknown>): { look:
   const posture = a.posture === 'kneeling' || a.posture === 'crouching' || a.posture === 'sitting' ? a.posture : undefined;
   const carried = (Array.isArray(a.carried) ? a.carried : []).filter((k): k is string => typeof k === 'string' && !!k.trim()).slice(0, 1);
   const spec = tidy<ArtSpec>({
-    _sheet: { body: m.body, bulge: m.gender === 'man' && m.bulge ? 'large' : 'none', body_hair: 'no', look_family: look },
+    _sheet: { body: m.body, bulge: 'none', body_hair: 'no', look_family: look },
     name: str(a.name), race: artRace(m.race), gender: m.gender, skill: (m.battle.length ? m.styles[0] : undefined) ?? m.job,
     furry: m.fur === 'furry' ? true : m.fur === 'scales' ? 'scales' : false,
     body: str(a.body), face: str(a.face), details: str(a.details), clothes, gear: gv as string,
@@ -119,7 +109,7 @@ export function build(m: ArtInput, d: Deal, a: Record<string, unknown>): { look:
     seed: typeof d.seed === 'number' ? d.seed : 0,
     look: { look, clothes: cv as string, gear: gv as string, colours },
     ...(carried[0] ? { carried: carried[0] } : {}),
-    sources, ...(anchored !== undefined ? { bulgeAnchored: anchored } : {}), spec,
+    sources, spec,
   };
   return { look: lookOut, spec, sources };
 }

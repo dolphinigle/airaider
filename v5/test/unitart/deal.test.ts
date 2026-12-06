@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { newGame } from '../../src/engine';
 import { newMerc } from '../../src/engine/roster';
-import { COVER, dealSuggestions, workKey, type PoseArchetype } from '../../src/unitart/deal';
+import { dealSuggestions, workKey, type PoseArchetype } from '../../src/unitart/deal';
 import POSES from '../../src/unitart/data/poses.json';
 import { artInput, type ArtInput } from '../../src/unitart/input';
 
@@ -11,7 +11,7 @@ const PA = POSES as unknown as Record<string, PoseArchetype[]> & { work: Record<
 const base: ArtInput = {
   id: 'm1', name: 'Test', race: 'orc', gender: 'man', background: 'Smith', weapon: 'longbow', styles: ['Bow'], battle: ['Ranged'],
   traits: ['Brave'], personality: ['Brave'], archetypes: ['sweetheart'], persona: 'Kind soul', bio: 'A smith.', workSkills: ['Smithing'],
-  body: 'bara', heightCm: 190, bulge: true, job: 'Smithing',
+  body: 'bara', heightCm: 190, job: 'Smithing',
 };
 const seeds = Array.from({ length: 40 }, (_, i) => 1000 + i * 7919);
 
@@ -47,11 +47,6 @@ describe('dealSuggestions', () => {
       expect(Object.keys(d.poses).sort()).toEqual(Object.keys(PA).sort());
       for (const [slot, ideas] of Object.entries(d.poses)) expect(ideas, slot).toHaveLength(3);
     }
-  });
-  it('a large-bulge man never gets an outfit with a front flap, apron, kilt or robe (D-0838)', () => {
-    for (const seed of seeds) for (const c of dealSuggestions(base, seed).suggest.clothes) expect(c.line).not.toMatch(COVER);
-    const plain = seeds.flatMap(seed => dealSuggestions({ ...base, bulge: false }, seed).suggest.clothes);
-    expect(plain.some(c => COVER.test(c.line))).toBe(true); // the filter is what keeps them out
   });
   it('the pose ideas fit the kit; work ideas are the trade\'s', () => {
     for (const seed of seeds.slice(0, 10)) {

@@ -21,7 +21,7 @@ export function e0429Input(id: string, deal = json(`deals/${id}.json`)): ArtInpu
     ...(m.battle.length ? { weapon: m.weapon } : {}), styles: m.fight_style ? [m.fight_style] : [], battle: m.battle,
     traits: [...m.personality, ...m.body_traits, ...m.mark], personality: m.personality,
     archetypes: m.archetypes, persona: m.persona, bio: m.bio, ...(m.lore ? { lore: m.lore } : {}),
-    workSkills: m.work_skills, body: dl.body, heightCm: dl.height_cm, bulge: dl.bulge === 'large',
+    workSkills: m.work_skills, body: dl.body, heightCm: dl.height_cm,
     ...(dl.furry ? { fur: dl.furry } : {}), job: dl.work,
   };
 }

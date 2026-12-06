@@ -15,7 +15,7 @@ const PEOPLE: Record<string, string> = {
   southerner: '"a Persian face", "an Indian face", "a Bedouin desert face", "a Polynesian islander face" or "a Mediterranean face"',
 };
 const RACE_WORD: Record<string, string> = { catfolk: 'catfolk', northerner: 'Northerner human', westerner: 'Westerner human', easterner: 'Easterner human', southerner: 'Southerner human' };
-/** D-0837: the fixed bulge phrase (build() puts it after the lower garment). */
+/** D-0837: the table art's fixed bulge phrase. A player's generated look never adds it (D-1103 point 1093); the server reads it only to tell a kept table look's bulge. */
 export const BULGE = 'whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape';
 const BODY_GLOSS: Record<string, string> = {
   hunk: 'hunk (tall, broad shoulders, sculpted muscles)', bara: 'bara (huge thick muscles, a massive chest)', musclegut: 'musclegut (big muscles with a big round belly)',
@@ -147,13 +147,13 @@ function thrallLines(m: ArtInput, d: Deal, worn?: string): { look: string[]; pos
   // the pose write: the weight its drawn clothes show (a new deal's draw is not the look's)
   const man = m.gender === 'man', his = man ? 'his' : 'her', t = thrallTemperament(m), w = worn === undefined ? d.restraint ?? 'light' : /\b(collar|cuffs?|manacles?|chains?|rope|harness)\b/i.test(worn) ? 'light' : 'none';
   const trade = aiSkill(m.job).toLowerCase();
-  const tops = man ? `${m.bulge ? '' : 'a sleeveless tunic, '}a torn shirt, a bare chest, bandages` : 'a sleeveless tunic, a torn shirt, bandages, sackcloth';
+  const tops = man ? 'a sleeveless tunic, a torn shirt, a bare chest, bandages' : 'a sleeveless tunic, a torn shirt, bandages, sackcloth';
   const temper = `A thrall: a captive kept to work, drawn like a RimWorld or Kenshi prisoner worker. Temperament: ${t || 'their own'}${t === 'Masochistic' ? ' (glad of the hard work and proud of the collar)' : ''}, shown in the poses and faces.`;
   const prop = w === 'none' ? [] : ['Only the rest pose may chain the collar or a cuff to a ring in the floor.'];
   return {
     look: [
       temper,
-      `Clothes: worn prisoner rags, a little rugged, sexy where it suits, e.g. ${tops}; below, ${man && m.bulge ? 'a loincloth or long pants' : 'a loincloth, shorts or long pants'}; with one small piece of ${his} ${trade} work kit worn on the body and one small keepsake from ${his} old life.`,
+      `Clothes: worn prisoner rags, a little rugged, sexy where it suits, e.g. ${tops}; below, a loincloth, shorts or long pants; with one small piece of ${his} ${trade} work kit worn on the body and one small keepsake from ${his} old life.`,
       `Restraints, ${RESTRAINTS[w]!(man)}.` + (w === 'none' ? '' : ' Hide is tan or brown rawhide, stitched and tied with cord. A collar sits loose and low on the collarbones. Each cuff is on its own, so the hands work and fight freely. Name the restraints in the clothes: they are worn in the splash and in every box.'),
       ...prop,
     ],
@@ -166,7 +166,6 @@ export function renderWrite(m: ArtInput, d: Deal): { system: string; user: strin
   const g = m.gender, s = d.suggest, p = parts(m), { he, his, weapon, bodyWeapon, companion } = p;
   const dealt = [...p.dealt];
   if (PEOPLE[m.race]) dealt.push(`People: the "face" field opens with one of ${PEOPLE[m.race]}, followed by a colon, and names the skin colour; the "body" field names the skin colour too.`);
-  if (g === 'man' && m.bulge) dealt.push('Lower garment: fitted trousers, breeches or a loincloth with nothing hanging over the front.');
   const th = m.thrall ? thrallLines(m, d) : null, who = th ? 'thrall' : 'merc'; // D-1103 points 1055, 1081 (D-0861's look)
   if (th) dealt.push(...th.look);
   const sug = [
