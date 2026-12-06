@@ -681,4 +681,20 @@ The designer, verbatim: "pls add todo: for enemy skills, make several random nam
 
 An enemy's attack and ability now show one fixed name per kind (`data/foes.json`: "Cleave", "Slow Cleave"). To do: a short name list for each (faction or enemy type, skill) pair, about three names each (a zombie's Cleave reads "Heave", "Sweep" or similar), one dealt per foe on the quest's seed so a fight shows a mix, and the mechanics unchanged (the kind stays in the tip: "Heave (Cleave)"). Plain, short names that fit the foe (plain-dialogue rule); the lists are data, written once, not AI calls.
 
+## FT-078 — Translation, or at least its plumbing
+
+**Status:** final version (v6, the real game) · **Reported:** 2026-12-06 (D-1103 point 1106)
+
+The designer, verbatim: "add todo to v6 for translation" / "(or at least the infra should be there for translation in the future)".
+
+For v6 from the start: every player-facing string the code writes (labels, tips, rules, the engine's sentences) goes through one string table with keys and plural and number forms (Godot's translation server and its CSV or PO files: D-1232's engine), never built from fragments a translator cannot reorder; numbers, dates and lists formatted by locale; fonts that cover the scripts we may ship. The AI-written text (quest cards, comments, bios) asks the model in the player's language through one setting the prompts read. To settle: the first languages, whether the AI writes in that language or the game translates, and how a translated build is checked (a pseudo-locale that lengthens every string, to catch clipped text).
+
+## FT-079 — Plain names for the geeky words (Steam players)
+
+**Status:** final version (v6, the real game) · **Reported:** 2026-12-06 (D-1103 point 1108)
+
+The designer, verbatim: "add todo for v6 to rename the geeky things like 'bara', and the -dere stuffs to a normie term for steam".
+
+The art and personality tables use fandom words a general Steam player won't know: body types ("bara", "musclegut", "twink" and the like) and the anime "-dere" archetypes (tsundere, kuudere, yandere...). For v6: give each a plain player-facing name ("bara" → "burly", "kuudere" → "cool and distant", and so on), shown wherever a player reads it (cards, tips, edit fields, the text UI). The internal keys and the image prompts may keep the precise word where it steers the art better (check with a trial before changing a prompt). List every such word from the tables first, then settle the plain names with the designer.
+
 - **Old GUI tests failing on main (moved from now/4.md 2026-12-05):** `screens.mjs`, `starup.mjs`, `factions.mjs` (paper overflow, map painting), `items.mjs` (waits for the squad bar but the week opens on the paper), and past their room clicks `buy-up`, `food`, `pull`, `art-v2`, `popups`, `pens`, `inn`, `drag`; `contracts-save.ts` crashes. `pay.mjs` and `map-board.mjs` pass.
