@@ -3,7 +3,7 @@
 // item's shape (a swing lunges and sweeps, a bow shoots, a thrown item lobs, a focus or open hand casts by form), an area move plays one
 // cleave or one big burst over the group, and each target gets its flash, hurt frame, number and debris by material.
 /* eslint-disable @typescript-eslint/no-explicit-any */
-import { Actor, END, DOT_TYPE, arcPoints, sweepBand, type FxItem } from './actor';
+import { Actor, END, DOT_TYPE, arcPoints, sweepBand, type FxArc, type FxItem } from './actor';
 import { Beam, COL, EL, FX, Pillar, Proj, RIM, SPEED, Stream, clamp, easeIn, easeIO, easeOut, glowAt, lerp, rgba, rnd, waveFx, type Element, type World } from './fx';
 import { HIT_SOUND, type SoundName } from './sound';
 
@@ -40,6 +40,28 @@ export interface BeatHost extends World { stop: number; shakeA: number; push: { 
 
 const itemEnd = (it: FxItem | null | undefined): number[] | undefined => (it ? it[END[it.shape]!] : undefined);
 
+/**
+ * D-1103 point 1150 (the designer: "for merc particles do you only allow one? eg for dual wielders?" / "yea fix it"): a weapon's own swing
+ * into frame rA. The read keys its arcs by frame and shape (tools/fx-read.py derive), so a dual wielder's two blades share one key and the
+ * second overwrote the first; the read's arc stands when it is this hand's, else the arc is made here from this hand's own points, as
+ * derive makes it: its end in the wind-up frame to its end now, through the read's swing point when it lies between them, else round the grip.
+ */
+export function slotArc(A: Actor, rW: string, rA: string, it: FxItem): FxArc | undefined {
+  if (!CONTACT.has(it.shape) || !it.ok) return undefined;
+  const read = A.S.read.arcs[rA + ':' + it.shape];
+  if (read && (read.item ?? 'main') === it.slot) return read;
+  const prev = A.fr(rW).items.find((j) => j.slot === it.slot && j.shape === it.shape), e = END[it.shape]!;
+  const p0 = prev?.[e] as number[] | undefined, p2 = it[e] as number[] | undefined;
+  if (!p0 || !p2) return undefined;
+  const F = A.fr(rA), hgt = F.box[3] - F.box[1], travel = Math.hypot(p2[0]! - p0[0]!, p2[1]! - p0[1]!);
+  const arc: FxArc = { item: it.slot, shape: it.shape, from: p0 as any, to: p2 as any, travel: travel / hgt, trail: travel > 0.15 * hgt };
+  for (const k of ['grip', 'base'] as const) if (prev![k] && it[k]) { (arc as any)[k + 'From'] = prev![k]; (arc as any)[k + 'To'] = it[k]; }
+  const v = it.swing as number[] | undefined, d0 = v ? Math.hypot(v[0]! - p0[0]!, v[1]! - p0[1]!) : 0, d2 = v ? Math.hypot(v[0]! - p2[0]!, v[1]! - p2[1]!) : 0;
+  if (v && travel && d0 < 1.3 * travel && d2 < 1.3 * travel && Math.min(d0, d2) > 0.1 * travel) arc.via = v as any;
+  else arc.pivot = (it.grip ?? F.points.handF ?? F.points.chest) as any;
+  return arc;
+}
+
 export function planBeat(A: Actor, Ts: Actor[], cfg: Required<Pick<AttackSpec, 'kind' | 'weight' | 'outcome' | 'applies'>> & AttackSpec & { el: Element }): any {
   const S = A.S, n = Ts.length, el = cfg.el;
   const hasCast = A.has('cast-windup') && A.has('cast'), cast = cfg.kind === 'cast';
@@ -66,8 +88,10 @@ export function planBeat(A: Actor, Ts: Actor[], cfg: Required<Pick<AttackSpec, '
   const end = itemEnd(item);
   const reach = end || [FA.box[2], FA.points.chest[1]];
   const emit = (del === 'stream' ? FA.points.mouth || end : end) || FA.points.handF || FA.points.chest;
-  const arc = item ? S.read.arcs[rA + ':' + shape] : undefined;
+  const arc = item ? (slotArc(A, rW, rA, item) ?? S.read.arcs[rA + ':' + shape]) : undefined;
   const trailOn = del === 'contact' && !!arc && (!!arc.trail || shown === 'cleave') && !!item && item.ok;
+  // point 1150: every other weapon swinging into this frame (a dual wielder's off hand) draws its own trail beside the first
+  const more = del === 'contact' && item ? items.filter((i) => i !== item).map((i) => ({ it: i, arc: slotArc(A, rW, rA, i) })).filter((x) => x.arc && (x.arc.trail || shown === 'cleave')) as { it: FxItem; arc: FxArc }[] : [];
   const T = TELE[cfg.weight], R = REL[cfg.weight], o = OUT[cfg.outcome];
   const tier: Tier = cfg.tier ?? (cfg.hits.some((h) => h.kill) ? 'big' : o.tier);
   let L = 0;
@@ -97,7 +121,7 @@ export function planBeat(A: Actor, Ts: Actor[], cfg: Required<Pick<AttackSpec, '
     tc = oneShot ? Ts.map((_, i) => T + R + flight[0]! + i * 50) : Ts.map((_, i) => T + R + flight[i]! + (fanned ? i * 30 : 0));
   }
   const H = HOLD[tier], last = Math.max(...tc), endHold = Math.max(last + H, T + rel), total = endHold + 1000;
-  return { castish, oneShot, fanned, A, Ts, n, rW, rA, item, shape, del, shown, el, cfg, o, tier, T, R, rel, L, hits, emit, emitS, center, tc, H, endHold, total, arc, trailOn, kind, flight, cast, hasCast, reach };
+  return { castish, oneShot, fanned, A, Ts, n, rW, rA, item, shape, del, shown, el, cfg, o, tier, T, R, rel, L, hits, emit, emitS, center, tc, H, endHold, total, arc, trailOn, more, kind, flight, cast, hasCast, reach };
 }
 
 /** The fight beat: plays one AttackSpec on the actors; `done` once its linger is over (about a second after the hold). */
@@ -119,14 +143,18 @@ export class FightBeat {
       if (p.shown !== 'contact' && p.shown !== 'wave') { const e = A.P(p.emit, p.rA); fx.glow(e[0], e[1], 34 * ws, c, 0.18, 1); fx.glow(e[0], e[1], 14 * ws, RIM[p.el as Element], 0.1); }
       if (p.kind === 'arrow') sc.sound('shot-bow'); else if (p.kind === 'bomb') sc.sound('throw');
       else if (p.castish || p.del === 'stream' || p.del === 'beam' || p.del === 'instant') sc.sound(('cast-' + (p.el === 'Physical' ? 'physical' : (p.el as string).toLowerCase())) as SoundName);
-      if (p.trailOn || (p.shown === 'wave' && p.arc && p.arc.trail && p.item.ok)) {
+      const trail = (arc: FxArc, shape: string): void => {
         const lungeOf = p.shown === 'contact' || p.shown === 'cleave' ? p.L : 0, toStage = (q: number[]): number[] => A.P(q, p.rA, lungeOf);
-        const pts = arcPoints(p.arc, p.shape).map(toStage);
+        const pts = arcPoints(arc, shape).map(toStage);
         let scale = 1;
-        if (p.shown === 'cleave' && p.arc.gripTo) { const g = toStage(p.arc.gripTo), tp = toStage(p.arc.to), far = Math.max(...p.hits.map((h: number[]) => Math.hypot(h[0]! - g[0]!, h[1]! - g[1]!))); scale = clamp((far + 30) / Math.max(20, Math.hypot(tp[0]! - g[0]!, tp[1]! - g[1]!)), 1, 4); }
-        const phys = p.el === 'Physical', band = sweepBand(p.arc, p.shape, 28, scale);
+        if (p.shown === 'cleave' && arc.gripTo) { const g = toStage(arc.gripTo), tp = toStage(arc.to), far = Math.max(...p.hits.map((h: number[]) => Math.hypot(h[0]! - g[0]!, h[1]! - g[1]!))); scale = clamp((far + 30) / Math.max(20, Math.hypot(tp[0]! - g[0]!, tp[1]! - g[1]!)), 1, 4); }
+        const phys = p.el === 'Physical', band = sweepBand(arc, shape, 28, scale);
         if (band) fx.ribbons.push({ tip: band.tip.map(toStage), base: band.base.map(toStage), grip: band.grip.map(toStage), age: 0, sweep: p.R / 1000, hold: (p.endHold - p.T - p.R) / 1000, fade: 0.9, color: phys ? '#9fb0c8' : c, edge: phys ? '#ffffff' : RIM[p.el as Element], edgeW: 2.5 * ws * (A.figH() / 170), alpha: phys ? 0.85 : 1, el: p.el });
-        else fx.ribbons.push({ pts, age: 0, sweep: p.R / 1000, hold: (p.endHold - p.T - p.R) / 1000, fade: 0.9, width: 26 * ws * (A.figH() / 170), color: phys ? '#e8ecf2' : c, core: phys ? null : RIM[p.el as Element], alpha: phys ? 0.55 : 0.95, flex: p.shape === 'flexible' ? 0.08 * A.figH() : 0, el: p.el });
+        else fx.ribbons.push({ pts, age: 0, sweep: p.R / 1000, hold: (p.endHold - p.T - p.R) / 1000, fade: 0.9, width: 26 * ws * (A.figH() / 170), color: phys ? '#e8ecf2' : c, core: phys ? null : RIM[p.el as Element], alpha: phys ? 0.55 : 0.95, flex: shape === 'flexible' ? 0.08 * A.figH() : 0, el: p.el });
+      };
+      if (p.trailOn || (p.shown === 'wave' && p.arc && p.arc.trail && p.item.ok)) {
+        trail(p.arc, p.shape);
+        for (const x of p.more as { it: FxItem; arc: FxArc }[]) trail(x.arc, x.it.shape); // point 1150: the off hand's own trail
       }
       if (p.shown === 'instant' || p.shown === 'chain') p.Ts.forEach((_: Actor, i: number) => at(p.tc[i] - 30, () => this.lightning(A.P(p.emit, p.rA), p.hits[i])));
       if (p.shown === 'stream' || p.shown === 'cone') fx.streams.push(new Stream(fx, p.el, () => A.P(p.emit, p.rA), p.hits, p.rel / 1000));

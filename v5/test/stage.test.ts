@@ -79,4 +79,16 @@ describe('the stage', () => {
     const cleave = planBeat(merc, [f1, f2], { ...base, actor: 'm', hits: [{ target: 'a' }, { target: 'b', kill: true }], el: 'Fire' });
     expect(cleave.shown).toBe('cleave'); expect(cleave.tier).toBe('big'); expect(cleave.tc[1]).toBeGreaterThan(cleave.tc[0]);
   });
+  it('D-1103 point 1150: a dual wielder swings two trails, each its own hand\'s arc, and both blades glow', () => {
+    const fx = { q: QUALITY.medium, gy: 330 } as unknown as { q: typeof QUALITY.medium; gy: number; fx: FX }; fx.fx = new FX(fx);
+    const dual = new Actor(fx, 'm', sheet('img/units/catkin-man/dual-wield', 'merc', 190), 250, 1, 0.85), foe = new Actor(fx, 'a', sheet('img/units/foes/type/cultists', 'foe', 170), 430, -1, 0.85, 'foe');
+    const b = planBeat(dual, [foe], { kind: 'attack', weight: 'normal', outcome: 'normal', applies: 'none', actor: 'm', hits: [{ target: 'a' }], el: 'Fire' });
+    expect(b.trailOn).toBe(true);
+    expect(b.more).toHaveLength(1);
+    expect(new Set([b.arc.item, b.more[0].arc.item])).toEqual(new Set(['main', 'off'])); // the read kept only the off hand's arc under 'attack:blade'
+    expect(b.arc.to).not.toEqual(b.more[0].arc.to);
+    expect(dual.weapons(dual.fr('attack')).map((i) => i.slot)).toEqual(['main', 'off']);
+    dual.st.glow = 'Fire' as any; dual.step(0.05);
+    expect(Object.keys(dual.glowEm).sort()).toEqual(['main', 'off']);
+  });
 });

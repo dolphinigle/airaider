@@ -144,7 +144,7 @@ export class Actor {
   lunge = 0; kb = 0; punch = 0; jolt = 0; alpha = 1; // punch: a short size punch on its own attack or hit (D-1103 point 316); jolt: its own shake on them (point 322); both decay in step
    flash = 0; rime = 0; wash = -1; ghost = false; bubble = 0; crack = 0; markStamp: number | undefined; dead = false; back = 0; slot: number | undefined; facing: 1 | -1 | undefined; at: number | undefined; // facing: which way it turns once in place (point 309); at: its own spot as a share of the stage width (the homecoming spreads the squad, point 308)
   st: Status = { dot: null, stun: false, weak: false, mark: false, glow: null, look: 'aura', aura: null, ring: null, sources: true, breath: false };
-  em: Record<string, Emitters> = {}; anc: Record<string, any> = {}; dotEm: Emitters | null = null; dotEl: Element | null = null; glowEm: Emitters | null = null; glowEl: Element | null = null; breathEm: Emitters | null = null;
+  em: Record<string, Emitters> = {}; anc: Record<string, any> = {}; dotEm: Emitters | null = null; dotEl: Element | null = null; glowEm: Record<string, Emitters> = {}; glowEl: Element | null = null; breathEm: Emitters | null = null;
   tick = 0; t = 0; glowA = 0;
   bars: Bars | null = null; say: { text: string; age: number; life: number } | null = null;
   onFrame: ((u: Actor, role: string, prev: string) => void) | null = null;
@@ -162,6 +162,8 @@ export class Actor {
   figH(): number { return this.fh * this.k; }
   idleRoles(): string[] { return this.st.weak && this.has('kneel') ? ['kneel'] : this.loop.roles; }
   mainItem(F = this.fr()): FxItem | null { return F.items.find((i) => i.slot === 'main' && i.shape !== 'shield') || F.items.find((i) => i.shape !== 'shield') || null; }
+  /** D-1103 point 1150: every weapon the frame holds (a dual wielder's two), the main first; a shield never glows */
+  weapons(F = this.fr()): FxItem[] { const xs = F.items.filter((i) => i.shape !== 'shield'); return [...xs.filter((i) => i.slot === 'main'), ...xs.filter((i) => i.slot !== 'main')].slice(0, 2); }
   step(dt: number): void {
     this.t += dt;
     if (this.punch) this.punch = this.punch < 0.002 ? 0 : this.punch * Math.exp(-dt * 6);
@@ -186,23 +188,27 @@ export class Actor {
       this.breathEm ??= Particles.emitters([{ type: 'breath', x: 0.5, y: 0.5, w: 0.01, h: 0.01, color: '#ffffff' }], { rate: q.particles });
       const S = this.H * this.k, m = this.P(F.points.mouth); this.breathEm.sources[0]!.x = m[0] / S; this.breathEm.sources[0]!.y = m[1] / S; this.breathEm.step(dt);
     }
-    // the item glow follows the new frame at once; its emitter at the item's end eases to the new point (world-space particles)
-    const it = this.mainItem(F), el = this.st.glow;
-    const end = it && it[END[it.shape]!];
-    this.glowA = lerp(this.glowA, el && end && it!.ok ? 1 : 0, Math.min(1, dt * 10));
+    // the item glow follows the new frame at once; its emitter at the item's end eases to the new point (world-space particles).
+    // D-1103 point 1150: one glow and one emitter per weapon held (a dual wielder's off hand burns too), keyed by its hand
+    const ws = this.weapons(F), el = this.st.glow;
+    this.glowA = lerp(this.glowA, el && ws.some((it) => it.ok && it[END[it.shape]!]) ? 1 : 0, Math.min(1, dt * 10));
     const ge = el ? GLOW_EMIT[el] : undefined;
     if (el && ge) {
-      if (this.glowEl !== el) { const [type, color] = ge; this.glowEm = Particles.emitters([{ type, x: 0.5, y: 0.5, w: 0.03, h: 0.03, color, noHalo: true }], { rate: q.particles }); this.glowEl = el; this.anc.glow = null; }
-      const s0 = this.glowEm!.sources[0]!;
-      const circ = it && it.glow && it.glow.length ? it.glow : null;
-      const wsum = circ ? circ.reduce((a, c) => a + c[2]! * c[2]!, 0) : 0;
-      const c0: P2 | undefined = circ ? [circ.reduce((a, c) => a + c[0]! * c[2]! * c[2]!, 0) / wsum, circ.reduce((a, c) => a + c[1]! * c[2]! * c[2]!, 0) / wsum] : end;
-      if (end && it!.ok && c0) {
-        if (this.anc.glow && this.anc.glow.off) { this.anc.glow = null; s0.acc = 0; }
-        this.moveEmitter('glow', this.glowEm!, this.P(c0), changed, strike, dt, EL[el]);
-        if (circ) { const qq = Particles.pointInCircles(circ), S = this.H * this.k, a = this.P(qq), b = this.P(c0); s0.x += (a[0] - b[0]) / S; s0.y += (a[1] - b[1]) / S; }
-      } else { s0.acc = -1; if (this.anc.glow) this.anc.glow.off = true; }
-      this.glowEm!.step(dt);
+      if (this.glowEl !== el) { this.glowEm = {}; this.glowEl = el; for (const k of Object.keys(this.anc)) if (k.startsWith('glow')) this.anc[k] = null; }
+      for (const slot of new Set([...Object.keys(this.glowEm), ...ws.map((it) => it.slot)])) {
+        const it = ws.find((x) => x.slot === slot), key = 'glow:' + slot, [type, color] = ge;
+        const em = (this.glowEm[slot] ??= Particles.emitters([{ type, x: 0.5, y: 0.5, w: 0.03, h: 0.03, color, noHalo: true }], { rate: q.particles }));
+        const s0 = em.sources[0]!, end = it && it[END[it.shape]!];
+        const circ = it && it.glow && it.glow.length ? it.glow : null;
+        const wsum = circ ? circ.reduce((a, c) => a + c[2]! * c[2]!, 0) : 0;
+        const c0: P2 | undefined = circ ? [circ.reduce((a, c) => a + c[0]! * c[2]! * c[2]!, 0) / wsum, circ.reduce((a, c) => a + c[1]! * c[2]! * c[2]!, 0) / wsum] : end;
+        if (it && end && it.ok && c0) {
+          if (this.anc[key] && this.anc[key].off) { this.anc[key] = null; s0.acc = 0; }
+          this.moveEmitter(key, em, this.P(c0), changed, strike, dt, EL[el]);
+          if (circ) { const qq = Particles.pointInCircles(circ), S = this.H * this.k, a = this.P(qq), b = this.P(c0); s0.x += (a[0] - b[0]) / S; s0.y += (a[1] - b[1]) / S; }
+        } else { s0.acc = -1; if (this.anc[key]) this.anc[key].off = true; }
+        em.step(dt);
+      }
     } else this.glowEl = null;
   }
   // an attached emitter's source, in world px: snaps on the strike, otherwise eases from the old frame's point to the new one over ~80 ms
@@ -245,7 +251,7 @@ export class Actor {
     ctx.strokeStyle = rgba(this.st.ring, 0.25 * pul); ctx.lineWidth = 16; ctx.beginPath(); ctx.arc(0, 0, w, 0, 7); ctx.stroke(); ctx.restore();
   }
   drawAura(ctx: CanvasRenderingContext2D, F: FxFrame, img: HTMLImageElement): void {
-    const it = this.mainItem(F), failed = !!this.st.glow && (!it || !it.ok); // a failed item gets a body aura in place of its glow (point 196)
+    const failed = !!this.st.glow && !this.weapons(F).some((it) => it.ok); // a failed item gets a body aura in place of its glow (point 196; point 1150: when no weapon held glows)
     const kind = this.dead ? null : this.st.aura || (failed ? 'elite' : null); if (!kind) return;
     const col = kind === 'str' ? COL.buff : kind === 'boss' ? (this.st.glow ? EL[this.st.glow] : '#ffcf5a') : this.st.glow ? EL[this.st.glow] : '#dfe6f5';
     const H = F.size[1], soft = this.w.q.glow;
@@ -265,14 +271,15 @@ export class Actor {
   }
   drawItemGlow(ctx: CanvasRenderingContext2D, F: FxFrame, img: HTMLImageElement): void {
     if (this.glowA < 0.02 || !this.st.glow || this.dead) return;
-    const it = this.mainItem(F); if (!it) return;
-    const end = it[END[it.shape]!]; if (!end || !it.glow || !it.glow.length) return;
     // the read's circles on the glowing part (points 257-259), drawn by the central particle system; Low draws the cheap 'lit' look
     // drawn on a cached copy of the frame about 260 px tall (E-0399's size): its blur filters on a full 768 px frame cost ~250 ms a frame
     const sm = small(img), k = sm.width / img.width, sc = (p: number[]): number[] => p.map((v) => v * k);
-    ctx.save(); ctx.scale(1 / k, 1 / k);
-    Particles.itemGlow(ctx, sm, sm.width, sm.height, it.glow.map(sc), EL[this.st.glow], { look: this.w.q.glow ? this.st.look : 'lit', t: this.t, a: this.glowA, from: it.grip && sc(it.grip), to: sc(end) });
-    ctx.restore();
+    for (const it of this.weapons(F)) { // point 1150: each weapon held glows
+      const end = it[END[it.shape]!]; if (!end || !it.glow || !it.glow.length || !it.ok) continue;
+      ctx.save(); ctx.scale(1 / k, 1 / k);
+      Particles.itemGlow(ctx, sm, sm.width, sm.height, it.glow.map(sc), EL[this.st.glow], { look: this.w.q.glow ? this.st.look : 'lit', t: this.t, a: this.glowA, from: it.grip && sc(it.grip), to: sc(end) });
+      ctx.restore();
+    }
   }
   /** the body: aura, sprite, the hour's tint on its own pixels, flash, rime, the weaken wash, the item glow and the sprite's own particles */
   draw(ctx: CanvasRenderingContext2D, env: { dark: number; tint: [string, number][] }): void {
@@ -301,7 +308,7 @@ export class Actor {
     if (this.dead) return;
     const F = this.fr(), S = this.H * this.k, wbox = { x: 0, y: 0, w: S, h: S };
     if (this.dotEm && this.st.dot) this.dotEm.draw(ctx, wbox, env);
-    if (this.glowEm && this.st.glow) this.glowEm.draw(ctx, wbox, env);
+    if (this.st.glow) for (const em of Object.values(this.glowEm)) em.draw(ctx, wbox, env); // point 1150: one a weapon
     if (this.breathEm && this.st.breath) this.breathEm.draw(ctx, wbox, env);
     const head = this.P(F.points.head), fh = this.figH();
     if (this.st.stun) {
