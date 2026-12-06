@@ -170,6 +170,8 @@ export function Tray({ s, cs }: { s: GameState; cs: Choice[] }) {
   const list = units.filter(is[active]).sort((a, b) => {
     if (sort === 'place') { const [ra, ba] = place(a), [rb, bb] = place(b); return ra - rb || ba.localeCompare(bb) || a.name.localeCompare(b.name); }
     if (onBoard && a.thrall !== b.thrall) return a.thrall ? 1 : -1; // no quests for thralls: last on the board
+    const ia = facts.rows.get(a.id)?.kind === 'idle', ib = facts.rows.get(b.id)?.kind === 'idle';
+    if (ia !== ib) return ia ? -1 : 1; // D-1103 point 1098, the designer: "idle mercs should be at the top" (every sort)
     if (sort === 'level') return b.level - a.level || pw.get(b.id)! - pw.get(a.id)!;
     return (q ? (fit.get(b.id) ?? 0) - (fit.get(a.id) ?? 0) : 0) || pw.get(b.id)! - pw.get(a.id)!;
   });
