@@ -1,0 +1,86 @@
+/* D-1103 point 1139: the quest board's fetch quests (Fetch.tsx), in the contract posters' look (board.css): parchment tickets, the dark
+   tag pill with skulls, the coin and the loot pictures big, the ready ones edged green. No rotated text; every fact written on the card. */
+
+.fq-strip { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: var(--s2); min-width: 0; }
+/* the title: a dark plate (it sits over the dimmed map) with light words, beside the tickets */
+.fq-title { display: grid; justify-items: start; gap: 3px; width: 124px; padding: 8px 9px; border-radius: 12px; background: rgba(20, 14, 8, .9); color: #f6ead0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .35); }
+.fq-tic { font: 22px/1 "Game Emoji", var(--body); }
+.fq-title b { font: 700 var(--t-md)/1.1 var(--display); }
+.fq-title small { font: 600 var(--t-xs)/1.25 var(--body); color: #e3d3ae; }
+.fq-ready { display: inline-flex; align-items: center; padding: 1px 8px; border-radius: 999px; background: #2f7d3e; color: #fff; font: 800 var(--t-xs)/1.4 var(--body); white-space: nowrap; }
+.fq-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: var(--s2); min-width: 0; }
+@media (max-width: 700px) { .fq-strip { grid-template-columns: minmax(0, 1fr); } .fq-title { width: auto; grid-auto-flow: column; align-items: center; } }
+
+/* the ticket */
+.fq-card { --paper: #f4e7c9; --ink2: #6b5536; display: grid; align-content: start; gap: 4px; min-width: 0; padding: 5px 8px 6px; color: #2a1c08; background: var(--paper);
+  border: 2px solid transparent; border-radius: 12px; box-shadow: 0 8px 18px rgba(0, 0, 0, .34); }
+.fq-card.ready { border-color: #3d8a3d; }
+.fq-card.done { background: #ece3cc; }
+.fq-head { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.fq-tag { flex: none; display: inline-flex; align-items: center; }
+.fq-tag > span { display: inline-flex; align-items: center; gap: 2px; padding: 3px 9px 3px 6px; border-radius: 999px; background: rgba(20, 14, 8, .85); color: #f6ead0; font: 800 var(--t-xs)/1 var(--body); }
+.fq-tag.d-nightmare > span { background: #5a0f0a; }
+.fq-tag .qb-skull { width: 13px; height: 13px; }
+.fq-tag .qb-skull + span { margin-left: 3px; }
+.fq-ic { font: 13px/1 "Game Emoji", var(--body); margin-right: 3px; }
+/* the client's name wraps to a second line on a narrow ticket rather than cut */
+.fq-who { flex: 1 1 auto; min-width: 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font: italic 600 var(--t-sm)/1.15 var(--body); color: #2a1c08; }
+.fq-left { flex: none; font: 700 var(--t-xs)/1 var(--body); color: #5a4526; white-space: nowrap; }
+.fq-reroll { flex: none; }
+.fq-reroll .k-ibtn { --bs: 26px; }
+
+/* the body: what it wants ➜ what it pays, the way to fill it at the right end; one row when it fits, else it wraps */
+/* a fixed shape, so every ticket is as tall: the want over the pay on the left, the way to fill it on the right across both */
+.fq-body { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "want fill" "pay fill"; align-items: center; gap: 4px 6px; min-width: 0; }
+.fq-body > .fq-want, .fq-body > .fq-done { grid-area: want; }
+.fq-body > .fq-pay { grid-area: pay; }
+.fq-body > .fq-fill { grid-area: fill; }
+.fq-arrow { font: 800 var(--t-sm)/1 var(--body); color: #8a7250; }
+/* what it wants: the good big with its count and a have / need gauge; a captive's asks as chips and the trait as its picture and word */
+.fq-want { display: flex; flex-wrap: wrap; align-items: center; gap: 3px; min-width: 0; min-height: 30px; }
+.fq-want .k-chip { background: #fff7e4; }
+.fq-good { display: inline-flex; flex: 0 1 auto; align-items: center; gap: 4px; min-width: 0; font: 600 var(--t-sm)/1.1 var(--body); color: #2a1c08; }
+.fq-good .gi, .fq-good .gi-emo { width: 30px; height: 30px; flex: none; object-fit: contain; font-size: 24px; line-height: 30px; text-align: center; }
+.fq-good b { font: 800 1.1rem/1 var(--body); font-variant-numeric: tabular-nums; }
+.fq-good > span:last-child { max-width: 7em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fq-gauge { flex: 1 1 70px; min-width: 48px; max-width: 96px; }
+.fq-gauge .k-gauge { width: 100%; }
+.fq-trait { display: inline-flex; align-items: center; gap: 3px; min-width: 0; padding: 1px 7px 1px 2px; border-radius: 8px; border: 1.5px solid #b9a27a; background: #fff7e4;
+  font: 700 var(--t-xs)/1.2 var(--body); color: #2a1c08; }
+.fq-trait img, .fq-trait svg { width: 22px; height: 22px; flex: none; object-fit: contain; }
+
+/* what it pays and how to fill it */
+.fq-pay { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; min-width: 0; min-height: 28px; }
+.fq-gold { display: inline-flex; align-items: center; gap: 4px; font: 800 1.2rem/1 var(--body); color: #2a1c08; font-variant-numeric: tabular-nums; }
+.fq-pay .qb-loot.short .qb-lpic, .fq-pay .qb-loot.short .qb-lpic img, .fq-pay .qb-loot.short .qb-lpic .gi { width: 24px; height: 24px; }
+.fq-worth { padding: 1px 7px; border-radius: 8px; border: 1.5px solid #b9a27a; background: #fff7e4; font: 700 var(--t-xs)/1.3 var(--body); color: #5a4526; white-space: nowrap; }
+.fq-fill { display: flex; align-items: center; justify-content: flex-end; max-width: 108px; }
+.fq-fill .btn.go { font-weight: 800; }
+.fq-faces { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 3px; }
+.fq-faces .k-pc.xs { --face-xs: 30px; }
+.fq-none { display: inline-flex; max-width: 84px; text-align: left; align-items: center; gap: 4px; padding: 2px 6px; border-radius: 10px; border: 1.5px dashed #8a7250; font: 700 var(--t-xs)/1.2 var(--body); color: #5a4526; }
+.fq-none > span { font: 13px/1 "Game Emoji", var(--body); }
+.fq-near { position: relative; display: inline-flex; }
+.fq-train { display: grid; justify-items: end; gap: 1px; }
+.fq-train small { font: 700 var(--t-xs)/1.1 var(--body); color: #5a4526; white-space: nowrap; }
+.fq-target { position: absolute; right: -4px; bottom: -4px; font: 13px/1 "Game Emoji", var(--body); }
+.fq-relic { display: inline-flex; align-items: center; gap: 2px; padding: 2px; border: 1.5px solid #8a7250; border-radius: 8px; background: #fff7e4; cursor: pointer; }
+.fq-relic:hover { border-color: var(--gold); }
+.fq-relic:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; }
+.fq-done { justify-self: start; padding: 2px 10px; border-radius: 8px; border: 2px solid #3d8a3d; background: #e6f2dc; color: #2f6b2a; font: 800 var(--t-sm)/1.3 var(--body); }
+
+/* beside a picked quest: the fetch quests as one tab (the quest tabs' parchment), what each wants as a small icon, the ready ones edged green */
+.qb-qtab.fq-tab { grid-template-columns: minmax(0, 1fr); grid-template-areas: none; grid-template-rows: auto auto; gap: 4px; }
+.fq-tabhead { display: flex; align-items: center; gap: 6px; font: 600 var(--t-sm)/1.2 var(--display); }
+.fq-tabhead > span[aria-hidden] { font: 15px/1 "Game Emoji", var(--body); }
+.fq-tabicons { display: flex; flex-wrap: wrap; align-items: center; gap: 3px; }
+.fq-tabsum { font: 600 var(--t-xs)/1.2 var(--body); color: #5a4526; }
+.fq-tabic { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 6px; border: 1.5px solid #b9a27a; background: #fff7e4; font: 15px/1 "Game Emoji", var(--body); }
+.fq-tabic.ready { border: 2px solid #3d8a3d; }
+.fq-tabic img, .fq-tabic svg, .fq-tabic .gi { width: 22px; height: 22px; object-fit: contain; }
+
+/* the board's list view (board.css): a row for the fetch quests between the posters and the map's window, sized to its tickets; the map's
+   window keeps what is left (a lower floor than without them, so a 1080-tall window still fits) */
+.qb-world.list .qb-cards:has(> .fq-strip) { grid-template-rows: auto auto minmax(72px, 1fr); }
+@media (min-width: 1101px) and (min-height: 600px) { .qb-world.list .qb-cards:has(> .fq-strip) .qb-side .qb-hole { min-height: 72px; } }

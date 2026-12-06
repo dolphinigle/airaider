@@ -9,6 +9,7 @@ import { threatLine } from '../../engine/events';
 import { NO_FACTION, answersWeird, broughtBy, dealFactionName, factionsOpen, favourWords, relationsOf, shapeName, weirdNeeds, weirdText } from '../../engine/index';
 import { metLines } from './roster';
 import { chipText } from './fight';
+import { fetchLines } from './contracts';
 
 /** D-0583: a merc's place passive on its squad slot (Melee ` +10%` at the front and ` −10%` behind; Ranged ` −10%` at the front, ` +10%` at position 3, D-1103 point 1035; the rest nothing). */
 const placeMark = (m: Merc, pos: number): string => { const b = placeBonus(m, pos); return b ? ` ${b > 0 ? '+' : '−'}${Math.round(Math.abs(b) * 100)}%` : ''; };
@@ -121,6 +122,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     const wv = worldView(s); // D-0521: the board's world level, the line the GUI's shield chip shows
     const out = [...(wv ? [`🛡 ${wv.line} (the land's threat grows with your Prestige; quests are set to it)`] : []), ...s.quest.board.flatMap((q, i) => questCard(s, q, i, q.id === plan.quest))];
     for (const l of lockedPlaces(s)) out.push(`  ${l.next ? 'NEXT WEEK' : 'LOCKED'} ${l.title}: ${l.line}`); // D-0804: the places the War Room's upgrades open
+    out.push(...fetchLines(s)); // D-1103 point 1139: the fetch quests (the Contracts Office's and the Broker's Hall's asks), as on the GUI's board
     const ms = plan.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean);
     out.push(sel ? `Plan: ${sel.title} · squad ${ms.map((m, i) => `#${s.roster.mercs.indexOf(m) + 1} ${m.name}${placeMark(m, i)}`).join(', ') || '(empty)'} (${ms.length}/${sel.size}${ms.length > 1 ? ', the first holds the front and takes the hits' : ''}${ms.length ? '; #n is the picker\'s number: a<n> adds, x<n> removes, u<n> moves up' : ''}) · gold ×${goldMult(ms).toFixed(2)} (CHA, traits): ${Math.round(questGold(sel) * goldMult(ms))} gold on a win · Power sent ${squadPower(s, plan.squad)} of target ${targetPower(sel)}` : 'Plan: none yet (pick a quest or skip)');
     if (sel && itemSlots(sel) && ms.length) out.push(...packView(s, sel)); // D-0993: the pack, merc by merc, with each item's odds

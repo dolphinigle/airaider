@@ -287,12 +287,18 @@ export function loanCost(s: GameState, unit: string): string[] {
   return [...(idles.length ? [`idles ${idles.join(', ')}`] : []), ...(lessons.length ? ['their lesson pauses'] : [])];
 }
 
-/** Choices on the Contracts Office screen (phase plan only). Open offers: accept (each way it can be filled) and decline; accepted loans: cancel. */
+/** D-1103 point 1139: an offer the quest board also lists as a fetch quest (everything but a Merc loan, which sends a merc away for the week). */
+export const isFetchOffer = (o: Offer): boolean => o.kind !== 'loan';
+
+/** Choices on the Contracts Office screen (phase plan only). Open offers: accept (each way it can be filled) and decline; accepted loans: cancel.
+ *  D-1103 point 1139: the quest board lists the same choices for its fetch quests (the offers but the Merc loans), same ids. */
 export function contractsChoices(s: GameState): Choice[] {
-  if (s.phase !== 'plan' || s.screen.name !== 'contracts' || !s.base.buildings[OFFICE]) return [];
+  const board = s.screen.name === 'board';
+  if (s.phase !== 'plan' || (s.screen.name !== 'contracts' && !board) || !s.base.buildings[OFFICE]) return [];
   const out: Choice[] = [];
   for (const o of s.contracts?.offers ?? []) {
     const n = offerNo(s, o);
+    if (board && !isFetchOffer(o)) continue;
     if (o.status === 'accepted' && o.kind === 'loan') {
       const m = findMerc(s, o.unit ?? '');
       out.push({ id: `cx${n}`, label: `Cancel the loan of ${m?.name ?? '?'} (${o.skill} for ${o.client}): they stay home`, group: 'contracts', cmd: { t: 'cancelLoan', offer: o.id } });

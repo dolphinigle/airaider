@@ -3,7 +3,7 @@
 import type { GameState, Offer } from '../../engine/types';
 import {
   OFFICE, BROKER, brokerLines, baseLevel, boardSize, closedReason, officeLines, workDoes, loanCandidates, loanCost, officePay, supplyUnit, weekPlan, effLevelText, endWeekSummary,
-  captivePrice, relicOfferMatches, saleMatches, thingPrice,
+  captivePrice, relicOfferMatches, saleMatches, thingPrice, isFetchOffer,
 } from '../../engine/index';
 import { NO_FACTION, broughtBy, dealFactionName, factionsOpen, favourWords } from '../../engine/index';
 import { r1, type Render } from './common';
@@ -35,6 +35,19 @@ function offerBody(s: GameState, o: Offer, n: number): string[] {
     const taken = o.status === 'accepted' ? ` · ACCEPTED: ${who?.name ?? '?'} goes (cx${n} cancels)${loanCost(s, o.unit ?? '').length ? `; ${loanCost(s, o.unit ?? '').join('; ')}` : ''}` : '';
     return [`${head}: ${o.text}${taken}${state}`, ...(o.status === 'open' ? [`       ${cands.length ? `can go: ${cands.join(', ')}` : `nobody has ${o.skill} ${o.level} (BASE level)`}`] : [])];
   }
+}
+
+/** D-1103 point 1139: the quest board's fetch quests (the GUI's tickets under the posters): the Contracts Office's offers but the Merc loans
+ *  (open, or done this week), then the Broker's Hall's open requests; the same choice ids as the requests screen. */
+export function fetchLines(s: GameState): string[] {
+  const offers = s.base.buildings[OFFICE] ? s.contracts.offers.map((o, i) => ({ o, n: i + 1 })).filter(x => isFetchOffer(x.o) && (x.o.status === 'open' || x.o.status === 'done')) : [];
+  const hall = s.base.buildings[BROKER] ? brokerLines(s).slice(1) : [];
+  if (!offers.length && !hall.length) return [];
+  return [
+    'FETCH QUESTS (filled from home, paid on the spot, no squad):',
+    ...(offers.length ? [`  ${OFFICE} (ca<n> delivers a Supply, cc<n>u<captive> / cr<n>r<relic> sells, cd<n> rerolls; Merc loans: the requests screen):`, ...offers.flatMap(x => offerLines(s, x.o, x.n))] : []),
+    ...(hall.length ? [`  ${BROKER} (hf<n>u<captive> sells, hr<n> rerolls; the asked level and the leans: the requests screen):`, ...hall] : []),
+  ];
 }
 
 /** The one requests screen (D-1096 point 19): the Contracts Office's offers and the Broker's Hall's requests. */

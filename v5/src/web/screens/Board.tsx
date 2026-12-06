@@ -9,6 +9,8 @@
 // beside the picked poster, under the tabs). On a desktop window the whole board fits the screen, no scrolling (Send in view); each card names its place, direction and distance (its number on the pin) and a
 // leader line runs from the card to its pin; the picked or hovered card's pin and route light up. Send plays the send-off on the
 // poster while the squad's faces walk from the base to the pin on the map, at once; nothing on the screen waits on the walk.
+// D-1103 point 1139: the board is the one quest menu: under the posters, the fetch quests (Fetch.tsx: the Contracts Office's offers but
+// the Merc loans, the Broker's Hall's captive requests), filled from home; beside a picked quest they are one tab that shows the whole board.
 
 import { useCallback, useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode, type Ref, type RefObject } from 'react';
 import type { Choice, Difficulty, Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
@@ -36,6 +38,8 @@ import { SkillIcon } from '../SkillIcon';
 import { PosterWindow } from '../present/PosterWindow';
 import { Briefing, type BriefingHandle } from '../present/Briefing';
 import { MapBand, toPx, useWidth, type Clear, type PinSpec, type View, type WalkSpec } from './Map';
+import { Coin, Loot, Seat, Skull } from './boardBits';
+import { FetchStrip, FetchTab, FETCH_HANDLED, fetchQuests } from './Fetch';
 
 type Send = ScreenProps['send'];
 const SKULLS: Record<string, number> = { easy: 1, medium: 2, hard: 3, nightmare: 4 };
@@ -96,11 +100,6 @@ function FoeArt({ q }: { q: Quest }) {
 // reward as pictures, the squad's size as empty seats, and at most a flag or two for what changes the quest (a threat, an elite boss, a
 // faction's need, a standing nightmare's clock). The route, the checks and the squad come when it is picked.
 
-/** Drawn marks (no emoji): the coin, a skull, an empty squad seat. */
-const Coin = ({ size = 28 }: { size?: number }) => <svg className="qb-coin" width={size} height={size} viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#e2b13c" /><circle cx="20" cy="20" r="13" fill="none" stroke="#a87a18" strokeWidth="2.5" /><circle cx="20" cy="20" r="18" fill="none" stroke="#7a560e" strokeWidth="2" /></svg>;
-const SKULL_D = 'M12 2C7 2 3.5 5.6 3.5 10.2c0 2.8 1.3 4.6 3 5.8V19a1 1 0 0 0 1 1h1.6v-2h1.8v2h2.2v-2h1.8v2h1.6a1 1 0 0 0 1-1v-3c1.7-1.2 3-3 3-5.8C20.5 5.6 17 2 12 2Zm-3.4 11a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm6.8 0a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z';
-const Skull = ({ on }: { on: boolean }) => <svg className={`qb-skull${on ? ' on' : ''}`} viewBox="0 0 24 24" aria-hidden="true"><path d={SKULL_D} /></svg>;
-const Seat = () => <span className="qb-seat" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" /></svg></span>;
 /** The difficulty on the art: its skulls (four for the nightmare) and its name. */
 const DiffPill = ({ q }: { q: Quest }) => <span className={`qb-dpill d-${q.difficulty}`} {...tip([DIFF_NAME[q.difficulty], `Level ${q.level}`])}>
   {Array.from({ length: SKULLS[q.difficulty] ?? 1 }, (_, i) => <Skull key={i} on />)}<b>{DIFF_NAME[q.difficulty]}</b></span>;
@@ -119,19 +118,6 @@ const hurtTone = (h: number): 'ok' | 'warn' | 'bad' => (h >= 0.5 ? 'bad' : h >= 
 const Seal = ({ win, big, tipLines }: { win: number; big?: boolean; tipLines: (string | null)[] }) =>
   <span className={`qb-seal ${verdict(win).tone}${big ? ' big' : ''}`} style={{ '--p': `${Math.round(win * 360)}deg` } as CSSProperties} role="img" aria-label={`${pct(win)} to win`}
     {...tip(tipLines.filter((x): x is string => !!x))}><span className="qb-seal-in"><b>{pct(win)}</b></span></span>;
-
-/** A drop of the reward as its picture: a material's icon and count, a lootbox's chest, an Unknown's kind; its stars and rarity frame. */
-function Loot({ d, short }: { d: Drop; short?: boolean }) {
-  const rar = RARITY_COLOR[d.tier] ?? 'grey';
-  const [pic, label, stars, lines]: [ReactNode, string, number, string[]] =
-    d.kind === 'goods' ? [<GoodIcon good={d.good} />, `${d.qty} ${d.good}`, 0, [`${d.qty} ${d.good}`, 'part of the reward: a build material, comes home whole when its node is passed']]
-    : d.kind === 'box' ? [<img src={PROPS.chest} alt="" draggable={false} />, 'Lootbox', d.box.star, [`${dropWords(d)} (${LOOT_RARITY[d.tier] ?? 'Common'})`, 'part of the reward: opened the moment its node is passed; what is inside shows then']]
-    : d.kind === 'item' ? [<img src={subtypeImg('potion')} alt="" draggable={false} />, itemLabel(d.item), 0, [itemLabel(d.item), itemText(d.item), 'part of the reward: a consumable, comes home when its node is passed']]
-    : [d.ticket.kind === 'relic' ? <img src={typeImg()} alt="" draggable={false} /> : <Seat />, d.ticket.kind[0]!.toUpperCase() + d.ticket.kind.slice(1), d.ticket.star,
-      [`${KIND_ICON[d.ticket.kind] ?? ''} ${ticketShown(d.ticket)}`, 'part of the reward: an Unknown, comes home when its node is passed']];
-  return <span className={`qb-loot rar-${rar}${short ? ' short' : ''}`} data-testid="reward-drop" data-kind={d.kind} {...(d.kind === 'goods' ? { 'data-good': d.good } : {})} {...tip(lines)}>
-    <span className="qb-lpic">{pic}</span>{short ? (d.kind === 'goods' ? <b>{d.qty}</b> : null) : <span className="qb-lname"><b>{label}</b>{stars ? <StarRow n={stars} size="xs" tip={false} /> : null}</span>}</span>;
-}
 
 /** A flag on the poster's art: one thing that changes the quest, in a few words; the sentence in its tip. */
 const Flag = ({ tone, testid, tipLines, children }: { tone: 'bad' | 'gold' | 'dark'; testid: string; tipLines: (string | null)[]; children: ReactNode }) =>
@@ -337,7 +323,7 @@ function Act({ c, send, kind, testid, why, tipLines, children }: { c?: Choice; s
 // ------------------------------------------------------------ the squad panel
 
 /** The commands the board draws itself (posters, the squad panel); every other listed choice stays in Rest. */
-const HANDLED = ['selectQuest', 'squad', 'fillSquad', 'confirmPlan', 'skipQuest', 'packItem'];
+const HANDLED = ['selectQuest', 'squad', 'fillSquad', 'confirmPlan', 'skipQuest', 'packItem', ...FETCH_HANDLED]; // D-1103 point 1139: and the fetch quests' presses
 
 /** A battle item's icon: the good it is made of (a two-good item shows both). */
 const ItemIcon = ({ id }: { id: string }) => <span className="qb-iic" aria-hidden="true">{(BATTLE_ITEM[id]?.goods ?? []).map(g => <GoodIcon key={g} good={g} />)}</span>;
@@ -575,7 +561,7 @@ export function Board({ s, cs, send }: ScreenProps) {
   });
   const litRoute = lit && base != null && cells[lit] != null ? [{ key: lit, from: base, to: cells[lit]!, lit: true }] : [];
   const onFrame = useCallback((f: View, k: number, H: number) => setFrame({ f, k, H }), []);
-  const layout = `${sel?.id ?? ''}:${overview}:${s.quest.board.length}:${locked.length}`, clear = useHole(world, hole, layout);
+  const layout = `${sel?.id ?? ''}:${overview}:${s.quest.board.length}:${locked.length}:${fetchQuests(s).length}`, clear = useHole(world, hole, layout);
   const leaders = useLeaders(world, frame, cells, lit, `${layout}:${clear ? `${clear.x},${clear.y},${clear.w},${clear.h}` : ''}`);
   // Send: the send-off on the poster and the squad's walk on the map, at once; the listed Send goes when the send-off is done (a click
   // on the poster or the map skips it). Whatever the player pressed meanwhile stands: the choice goes only while it is still listed.
@@ -624,6 +610,7 @@ export function Board({ s, cs, send }: ScreenProps) {
               </div>
               <div className="qb-side">
                 <span className="qb-tabs">{s.quest.board.map((q, i) => (q.id === sel.id ? null : <QuestTab key={q.id} s={s} q={q} n={i + 1} c={pick(q)} send={send} hot={setHot} />))}
+                  <FetchTab s={s} cs={cs} onOpen={() => setAll(true)} />{/* D-1103 point 1139: the fetch quests, one tab; a press shows them on the whole board */}
                   {locked.map(l => <LockedCard key={l.difficulty} l={l} small tiny />)}</span>
                 <div className="qb-hole" ref={hole} data-testid="map-window" />
               </div>
@@ -632,6 +619,8 @@ export function Board({ s, cs, send }: ScreenProps) {
             <>
               <div className={`qb-posters c${s.quest.board.length}`} style={{ '--n': s.quest.board.length } as CSSProperties}>{s.quest.board.map((q, i) => <Poster key={q.id} s={s} q={q} n={i + 1} picked={false} c={pick(q)} hot={setHot}
                 mine={q.id === sel?.id} onOpen={q.id === sel?.id ? () => setAll(false) : undefined} send={c => { setAll(false); send(c); }} />)}</div>
+              {/* D-1103 point 1139: the fetch quests (the Contracts Office's supply and faction asks, the Broker's Hall's captive requests) under the posters */}
+              <FetchStrip s={s} cs={cs} send={send} />
               <div className="qb-side">
                 {/* point 964: the locked places as one-line tags over the map's window (the upgrade's full line in each tip) */}
                 {locked.length > 0 && <div className="qb-locks">{locked.map(l => <LockedCard key={l.difficulty} l={l} small tiny />)}</div>}

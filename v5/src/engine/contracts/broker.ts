@@ -180,9 +180,11 @@ export function dealBroker(s: GameState, ev: GameEvent[]): void {
 
 // ------------------------------------------------------------ choices and commands
 
-/** The Hall's choices on the requests screen ('contracts'). */
+/** The Hall's choices on the requests screen ('contracts'). D-1103 point 1139: the quest board lists its requests as fetch quests, with
+ *  the same fill and reroll choices (same ids); the asked-level slider and the loot leans stay on the requests screen. */
 export function brokerChoices(s: GameState): Choice[] {
-  if (s.phase !== 'plan' || s.screen.name !== 'contracts' || !s.base.buildings[BROKER]) return [];
+  const board = s.screen.name === 'board';
+  if (s.phase !== 'plan' || (s.screen.name !== 'contracts' && !board) || !s.base.buildings[BROKER]) return [];
   const out: Choice[] = [], b = s.broker ?? newBroker();
   for (const { r, n } of openRequests(s)) {
     for (const c of requestMatches(s, r)) {
@@ -195,6 +197,7 @@ export function brokerChoices(s: GameState): Choice[] {
     }
     if (s.gold >= P.broker.reroll) out.push({ id: `hr${n}`, group: 'broker', cmd: { t: 'brokerReroll', request: r.id }, label: `Reroll request ${n} for ${P.broker.reroll} gold (a new ${r.difficulty} request comes next week)`, preview: { gold: P.broker.reroll } });
   }
+  if (board) return out;
   for (let L = P.broker.minLevel; L <= sliderTop(s); L++) {
     if (L === askedLevel(s)) continue;
     const easy = askXpOf(L, askLevels('easy', L)), budget = requestBudget(s, 'easy', easy, L);
