@@ -1477,6 +1477,145 @@
    ],
    "talk": "restless and bright; chases danger for the fun of it",
    "temperament": "Cheerful survivor"
+  },
+  {
+   "name": "born leader",
+   "what": "Takes charge without being asked; people fall in behind them, and they carry everyone's weight.",
+   "gender": "any",
+   "clashes": [
+    "Craven",
+    "Lazy"
+   ],
+   "talk": "steady and sure, gives a quick order; asks whether everyone has eaten",
+   "temperament": "Defiant"
+  },
+  {
+   "name": "rival",
+   "what": "Competitive to the bone; must win at everything, and has one person they simply have to beat.",
+   "gender": "any",
+   "clashes": [
+    "Humble",
+    "Lazy"
+   ],
+   "talk": "cocky and keen, sizes you up; brings up the score between you",
+   "temperament": "Defiant"
+  },
+  {
+   "name": "penitent",
+   "what": "Carries a wrong they once did; quietly makes amends and never quite forgives themselves.",
+   "gender": "any",
+   "clashes": [
+    "Proud",
+    "Cruel"
+   ],
+   "talk": "quiet and earnest, a little heavy; offers to take the hard job",
+   "temperament": "Resigned"
+  },
+  {
+   "name": "haunted veteran",
+   "what": "Grim and steady, but the war never ended for them; old memories still catch them off guard.",
+   "gender": "any",
+   "clashes": [
+    "Fickle"
+   ],
+   "talk": "low and clipped, glances at the door; mentions sleeping badly",
+   "temperament": "Enduring"
+  },
+  {
+   "name": "blind loyalist",
+   "what": "Total obedience to their leader; the boss's word is their conscience, whatever it asks.",
+   "gender": "any",
+   "clashes": [
+    "Cynical",
+    "Fickle"
+   ],
+   "talk": "crisp and eager, waiting for orders; asks what the boss wants done",
+   "temperament": "Devoted"
+  },
+  {
+   "name": "reluctant hero",
+   "what": "Never wanted this fight or this job; would rather be anywhere else, but steps up when it matters.",
+   "gender": "any",
+   "clashes": [
+    "Reckless",
+    "Cruel"
+   ],
+   "talk": "sighing but polite; wishes they were somewhere quiet",
+   "temperament": "Resigned"
+  },
+  {
+   "name": "ambitious",
+   "what": "Hungry to rise; every job, friend and favour is a rung on the ladder to the top.",
+   "gender": "any",
+   "clashes": [
+    "Lazy",
+    "Humble"
+   ],
+   "talk": "smooth and hungry; asks who matters around here",
+   "temperament": "Schemer"
+  },
+  {
+   "name": "hero worshipper",
+   "what": "Idolises someone they look up to, copies them, and lights up at a word of praise from them.",
+   "gender": "any",
+   "clashes": [
+    "Cynical",
+    "Proud"
+   ],
+   "talk": "bright and breathless; says how much they look up to you",
+   "temperament": "Devoted"
+  },
+  {
+   "name": "joker",
+   "what": "Always cracking jokes and terrible puns; clowns around to keep everyone laughing, even at the worst moments.",
+   "gender": "any",
+   "clashes": [
+    "Quiet"
+   ],
+   "talk": "grinning, tries a terrible pun; laughs at their own joke",
+   "temperament": "Cheerful survivor"
+  },
+  {
+   "name": "old hand",
+   "what": "Seasoned veteran who teaches the young ones the hard way and is quietly proud when they grow.",
+   "gender": "any",
+   "clashes": [
+    "Reckless",
+    "Fickle"
+   ],
+   "talk": "dry and patient; gives a bit of hard-won advice",
+   "temperament": "Enduring"
+  },
+  {
+   "name": "ruthless pragmatist",
+   "what": "Does whatever works; mercy, honour and rules come second to getting it done.",
+   "gender": "any",
+   "clashes": [
+    "Kind",
+    "Zealous"
+   ],
+   "talk": "flat and businesslike; asks what gets the job done fastest",
+   "temperament": "Cold"
+  },
+  {
+   "name": "free spirit",
+   "what": "Goes where the wind blows; hates ties, rules and cages, and lives to be free.",
+   "gender": "any",
+   "clashes": [
+    "Stubborn"
+   ],
+   "talk": "breezy and easy; talks about the road and the open sky",
+   "temperament": "Cheerful survivor"
+  },
+  {
+   "name": "aesthete",
+   "what": "Lives for beauty; judges every person, meal and fight by whether it is beautiful.",
+   "gender": "any",
+   "clashes": [
+    "Humble"
+   ],
+   "talk": "fussy and delighted; remarks on something beautiful, or ugly",
+   "temperament": "Dramatic"
   }
  ],
  "byTrait": {
@@ -1493,7 +1632,9 @@
    "cool guy",
    "crusader",
    "tough survivor",
-   "chuunibyou hero"
+   "chuunibyou hero",
+   "born leader",
+   "haunted veteran"
   ],
   "Craven": [
    "shrinking violet",
@@ -1507,7 +1648,8 @@
    "dandere",
    "recluse",
    "smug",
-   "opportunist"
+   "opportunist",
+   "reluctant hero"
   ],
   "Calm": [
    "onee-san",
@@ -1521,7 +1663,8 @@
    "deadpan snarker",
    "the stoic",
    "jaded",
-   "sweetheart"
+   "sweetheart",
+   "old hand"
   ],
   "Wrathful": [
    "hot-blooded",
@@ -1535,7 +1678,8 @@
    "loose cannon",
    "mood swinger",
    "curmudgeon",
-   "blood knight"
+   "blood knight",
+   "rival"
   ],
   "Humble": [
    "nice guy",
@@ -1549,7 +1693,9 @@
    "flatterer",
    "shundere",
    "by-the-book",
-   "innocent"
+   "innocent",
+   "penitent",
+   "hero worshipper"
   ],
   "Proud": [
    "genius",
@@ -1564,7 +1710,9 @@
    "chuunibyou",
    "ice queen",
    "perfectionist",
-   "chuunibyou villain"
+   "chuunibyou villain",
+   "rival",
+   "aesthete"
   ],
   "Patient": [
    "daddy",
@@ -1578,7 +1726,9 @@
    "aloof prince",
    "mysterious",
    "paranoid",
-   "laid-back"
+   "laid-back",
+   "reluctant hero",
+   "old hand"
   ],
   "Reckless": [
    "klutz",
@@ -1593,7 +1743,8 @@
    "psycho",
    "blood knight",
    "masochist",
-   "spendthrift"
+   "spendthrift",
+   "free spirit"
   ],
   "Gregarious": [
    "nerd",
@@ -1607,7 +1758,10 @@
    "shameless flirt",
    "stepford smiler",
    "team mom/dad",
-   "smug tease"
+   "smug tease",
+   "born leader",
+   "hero worshipper",
+   "joker"
   ],
   "Quiet": [
    "dandere",
@@ -1621,7 +1775,8 @@
    "mysterious",
    "nemuidere",
    "cloudcuckoolander",
-   "secret pervert"
+   "secret pervert",
+   "haunted veteran"
   ],
   "Kind": [
    "sweetheart",
@@ -1635,7 +1790,9 @@
    "tsundere",
    "rogue",
    "saint",
-   "silent protector"
+   "silent protector",
+   "penitent",
+   "reluctant hero"
   ],
   "Cruel": [
    "ice queen",
@@ -1650,7 +1807,9 @@
    "kamidere",
    "manipulator",
    "heartless sellsword",
-   "chuunibyou villain"
+   "chuunibyou villain",
+   "blind loyalist",
+   "ruthless pragmatist"
   ],
   "Stubborn": [
    "loyal retainer",
@@ -1664,7 +1823,8 @@
    "honor-bound",
    "disciplinarian",
    "blunt",
-   "sourpuss"
+   "sourpuss",
+   "rival"
   ],
   "Fickle": [
    "doormat",
@@ -1678,7 +1838,9 @@
    "nervous wreck",
    "casanova",
    "tease",
-   "himedere"
+   "himedere",
+   "joker",
+   "free spirit"
   ],
   "Zealous": [
    "idealist",
@@ -1692,7 +1854,9 @@
    "kamidere",
    "kekkondere",
    "mad scientist",
-   "chuunibyou hero"
+   "chuunibyou hero",
+   "blind loyalist",
+   "hero worshipper"
   ],
   "Cynical": [
    "paranoid",
@@ -1706,7 +1870,9 @@
    "genius",
    "lone wolf",
    "mercenary professional",
-   "miser"
+   "miser",
+   "haunted veteran",
+   "ruthless pragmatist"
   ],
   "Chaste": [
    "yamato nadeshiko",
@@ -1749,7 +1915,9 @@
    "dumb muscle",
    "lusty",
    "cynic",
-   "inudere"
+   "inudere",
+   "born leader",
+   "penitent"
   ],
   "Deceitful": [
    "mysterious",
@@ -1761,7 +1929,9 @@
    "braggart",
    "casanova",
    "secret pervert",
-   "queen bee"
+   "queen bee",
+   "ambitious",
+   "ruthless pragmatist"
   ],
   "Temperate": [
    "gentleman",
@@ -1775,7 +1945,8 @@
    "daddy",
    "yamato nadeshiko",
    "workaholic",
-   "laid-back"
+   "laid-back",
+   "aesthete"
   ],
   "Greedy": [
    "foodie",
@@ -1789,7 +1960,8 @@
    "gyaru",
    "boisterous bruiser",
    "ojou-sama",
-   "snob"
+   "snob",
+   "ambitious"
   ],
   "Diligent": [
    "workaholic",
@@ -1803,7 +1975,9 @@
    "obsessive",
    "mad scientist",
    "nice guy",
-   "genki"
+   "genki",
+   "blind loyalist",
+   "ambitious"
   ],
   "Lazy": [
    "himedere",

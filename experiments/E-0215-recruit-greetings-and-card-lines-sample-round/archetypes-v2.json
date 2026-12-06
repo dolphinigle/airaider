@@ -120,8 +120,7 @@
    "aliases": [
     "big brother mentor",
     "aniki",
-    "big bro",
-    "mentor"
+    "big bro"
    ],
    "what": "Friendly older comrade who backs you up, advises you, and corrects you with a punch.",
    "family": "warm",
@@ -141,7 +140,6 @@
   {
    "name": "daddy",
    "aliases": [
-    "a father to his men",
     "papa wolf",
     "war-father"
    ],
@@ -249,7 +247,6 @@
    "aliases": [
     "eager rookie",
     "plucky newbie",
-    "goudere",
     "the determinator"
    ],
    "what": "Eager, green and desperate to prove themselves; never gives up.",
@@ -355,10 +352,6 @@
    "aliases": [
     "otaku",
     "geek",
-    "fanboy",
-    "fangirl",
-    "hero worshipper",
-    "starstruck fan",
     "hero otaku"
    ],
    "what": "Knows everything about the thing they love and gushes about it to anyone who listens.",
@@ -665,8 +658,7 @@
    "aliases": [
     "bokukko",
     "one of the boys",
-    "ladette",
-    "spirited competitor"
+    "ladette"
    ],
    "what": "Blunt, sporty and competitive; one of the lads and hates being fussed over.",
    "family": "cheerful",
@@ -1329,8 +1321,7 @@
    "aliases": [
     "the prankster",
     "karmic trickster",
-    "harlequin",
-    "class clown"
+    "harlequin"
    ],
    "what": "Playful, mischievous and sly; lives to fool, prank and outwit.",
    "family": "sly",
@@ -1844,7 +1835,6 @@
    "aliases": [
     "lovable coward",
     "cowardly comic",
-    "cowardly lion",
     "dirty coward",
     "the craven"
    ],
@@ -2002,8 +1992,7 @@
    "name": "mad scientist",
    "aliases": [
     "genius scientist",
-    "gadgeteer genius",
-    "absent-minded professor"
+    "gadgeteer genius"
    ],
    "what": "Brilliant, obsessive and reckless; would blow up the camp for a breakthrough.",
    "family": "chaotic",
@@ -2417,9 +2406,7 @@
   },
   {
    "name": "death seeker",
-   "aliases": [
-    "fatalist"
-   ],
+   "aliases": [],
    "what": "Fearless because they no longer care whether they survive.",
    "family": "weary",
    "gender": "any",
@@ -2779,6 +2766,293 @@
     "Craven",
     "Lazy"
    ]
+  },
+  {
+   "name": "born leader",
+   "aliases": [
+    "the leader",
+    "the captain",
+    "a father to his men",
+    "benevolent boss",
+    "commanding presence"
+   ],
+   "what": "Takes charge without being asked; people fall in behind them, and they carry everyone's weight.",
+   "family": "earnest",
+   "gender": "any",
+   "source": "E-0467 archetype coverage sweep",
+   "inArtTable": false,
+   "fits": [
+    "Brave",
+    "Gregarious",
+    "Honest"
+   ],
+   "clashes": [
+    "Craven",
+    "Lazy"
+   ]
+  },
+  {
+   "name": "rival",
+   "aliases": [
+    "the rival",
+    "competition freak",
+    "spirited competitor",
+    "sore loser"
+   ],
+   "what": "Competitive to the bone; must win at everything, and has one person they simply have to beat.",
+   "family": "proud",
+   "gender": "any",
+   "source": "E-0467 archetype coverage sweep",
+   "inArtTable": false,
+   "fits": [
+    "Proud",
+    "Stubborn",
+    "Wrathful"
+   ],
+   "clashes": [
+    "Humble",
+    "Lazy"
+   ]
+  },
+  {
+   "name": "penitent",
+   "aliases": [
+    "the atoner",
+    "guilt-ridden",
+    "seeking redemption"
+   ],
+   "what": "Carries a wrong they once did; quietly makes amends and never quite forgives themselves.",
+   "family": "weary",
+   "gender": "any",
+   "source": "E-0467 archetype coverage sweep",
+   "inArtTable": false,
+   "fits": [
+    "Humble",
+    "Kind",
+    "Honest"
+   ],
+   "clashes": [
+    "Proud",
+    "Cruel"
+   ]
+  },
+  {
+   "name": "haunted veteran",
+   "aliases": [
+    "shell-shocked veteran",
+    "war-weary",
+    "survivor's guilt"
+   ],
+   "what": "Grim and steady, but the war never ended for them; old memories still catch them off guard.",
+   "family": "weary",
+   "gender": "any",
+   "source": "E-0467 archetype coverage sweep",
+   "inArtTable": false,
+   "fits": [
+    "Quiet",
+    "Cynical",
+    "Brave"
+   ],
+   "clashes": [
+    "Fickle"
+   ]
+  },
+  {
+   "name": "blind loyalist",
+   "aliases": [
+    "psycho supporter",
+    "just following orders",
+    "attack dog",
+    "the dragon"
+   ],
+   "what": "Total obedience to their leader; the boss's word is their conscience, whatever it asks.",
+   "family": "zealous",
+   "gender": "any",
+   "source": "E-0467 archetype coverage sweep",
+   "inArtTable": false,
+   "fits": [
+    "Zealous",
+    "Diligent",
+    "Cruel"
+   ],
+   "clashes": [
+    "Cynical",
+    "Fickle"
+   ]
+  },
+  {
+   "name": "reluctant hero",
+   "aliases": [
+    "reluctant warrior",
+    "martial pacifist",
+    "reluctant ruler",
+    "cowardly lion",
+    "lover not a fighter"
+   ],
+   "what": "Never wanted this fight or this job; would rather be anywhere else, but steps up when it matters.",
+   "family": "weary",
+   "gender": "any",
+   "source": "E-0467 archetype coverage sweep",
+   "inArtTable": false,
+   "fits": [
+    "Craven",
+    "Kind",
+    "Patient"
+   ],
+   "clashes": [
+    "Reckless",
+    "Cruel"
+   ]
+  },
+  {
+   "name": "ambitious",
+   "aliases": [
+    "social climber",
+    "the usurper",
+    "the starscream"
+   ],
+   "what": "Hungry to rise; every job, friend and favour is a rung on the ladder to the top.",
+   "family": "greedy",
+   "gender": "any",
+   "source": "E-0467 archetype coverage sweep",
+   "inArtTable": false,
+   "fits": [
+    "Greedy",
+    "Diligent",
+    "Deceitful"
+   ],
+   "clashes": [
+    "Lazy",
+    "Humble"
+   ]
+  },
+  {
+   "name": "hero worshipper",
+   "aliases": [
+    "fanboy",
+    "fangirl",
+    "starstruck fan",
+    "hero worship"
+   ],
+   "what": "Idolises someone they look up to, copies them, and lights up at a word of praise from them.",
+   "family": "earnest",
+   "gender": "any",
+   "source": "E-0467 archetype coverage sweep",
+   "inArtTable": false,
+   "fits": [
+    "Humble",
+    "Zealous",
+    "Gregarious"
+   ],
+   "clashes": [
+    "Cynical",
+    "Proud"
+   ]
+  },
+  {
+   "name": "joker",
+   "aliases": [
+    "class clown",
+    "comic relief",
+    "wacky guy",
+    "punster"
+   ],
+   "what": "Always cracking jokes and terrible puns; clowns around to keep everyone laughing, even at the worst moments.",
+   "family": "cheerful",
+   "gender": "any",
+   "source": "E-0467 archetype coverage sweep",
+   "inArtTable": false,
+   "fits": [
+    "Gregarious",
+    "Fickle"
+   ],
+   "clashes": [
+    "Quiet"
+   ]
+  },
+  {
+   "name": "old hand",
+   "aliases": [
+    "mentor",
+    "veteran instructor",
+    "sergeant rock",
+    "retired badass"
+   ],
+   "what": "Seasoned veteran who teaches the young ones the hard way and is quietly proud when they grow.",
+   "family": "stoic",
+   "gender": "any",
+   "source": "E-0467 archetype coverage sweep",
+   "inArtTable": false,
+   "fits": [
+    "Patient",
+    "Calm"
+   ],
+   "clashes": [
+    "Reckless",
+    "Fickle"
+   ]
+  },
+  {
+   "name": "ruthless pragmatist",
+   "aliases": [
+    "the unfettered",
+    "combat pragmatist",
+    "ends justify the means"
+   ],
+   "what": "Does whatever works; mercy, honour and rules come second to getting it done.",
+   "family": "cold",
+   "gender": "any",
+   "source": "E-0467 archetype coverage sweep",
+   "inArtTable": false,
+   "fits": [
+    "Cruel",
+    "Cynical",
+    "Deceitful"
+   ],
+   "clashes": [
+    "Kind",
+    "Zealous"
+   ]
+  },
+  {
+   "name": "free spirit",
+   "aliases": [
+    "wanderer",
+    "drifter",
+    "rebellious spirit"
+   ],
+   "what": "Goes where the wind blows; hates ties, rules and cages, and lives to be free.",
+   "family": "cheerful",
+   "gender": "any",
+   "source": "E-0467 archetype coverage sweep",
+   "inArtTable": false,
+   "fits": [
+    "Fickle",
+    "Reckless"
+   ],
+   "clashes": [
+    "Stubborn"
+   ]
+  },
+  {
+   "name": "aesthete",
+   "aliases": [
+    "art lover",
+    "doing it for the art",
+    "starving artist"
+   ],
+   "what": "Lives for beauty; judges every person, meal and fight by whether it is beautiful.",
+   "family": "proud",
+   "gender": "any",
+   "source": "E-0467 archetype coverage sweep",
+   "inArtTable": false,
+   "fits": [
+    "Proud",
+    "Temperate"
+   ],
+   "clashes": [
+    "Humble"
+   ]
   }
  ],
  "byTrait": {
@@ -2795,7 +3069,9 @@
    "cool guy",
    "crusader",
    "tough survivor",
-   "chuunibyou hero"
+   "chuunibyou hero",
+   "born leader",
+   "haunted veteran"
   ],
   "Craven": [
    "shrinking violet",
@@ -2809,7 +3085,8 @@
    "dandere",
    "recluse",
    "smug",
-   "opportunist"
+   "opportunist",
+   "reluctant hero"
   ],
   "Calm": [
    "onee-san",
@@ -2823,7 +3100,8 @@
    "deadpan snarker",
    "the stoic",
    "jaded",
-   "sweetheart"
+   "sweetheart",
+   "old hand"
   ],
   "Wrathful": [
    "hot-blooded",
@@ -2837,7 +3115,8 @@
    "loose cannon",
    "mood swinger",
    "curmudgeon",
-   "blood knight"
+   "blood knight",
+   "rival"
   ],
   "Humble": [
    "nice guy",
@@ -2851,7 +3130,9 @@
    "flatterer",
    "shundere",
    "by-the-book",
-   "innocent"
+   "innocent",
+   "penitent",
+   "hero worshipper"
   ],
   "Proud": [
    "genius",
@@ -2866,7 +3147,9 @@
    "chuunibyou",
    "ice queen",
    "perfectionist",
-   "chuunibyou villain"
+   "chuunibyou villain",
+   "rival",
+   "aesthete"
   ],
   "Patient": [
    "daddy",
@@ -2880,7 +3163,9 @@
    "aloof prince",
    "mysterious",
    "paranoid",
-   "laid-back"
+   "laid-back",
+   "reluctant hero",
+   "old hand"
   ],
   "Reckless": [
    "klutz",
@@ -2895,7 +3180,8 @@
    "psycho",
    "blood knight",
    "masochist",
-   "spendthrift"
+   "spendthrift",
+   "free spirit"
   ],
   "Gregarious": [
    "nerd",
@@ -2909,7 +3195,10 @@
    "shameless flirt",
    "stepford smiler",
    "team mom/dad",
-   "smug tease"
+   "smug tease",
+   "born leader",
+   "hero worshipper",
+   "joker"
   ],
   "Quiet": [
    "dandere",
@@ -2923,7 +3212,8 @@
    "mysterious",
    "nemuidere",
    "cloudcuckoolander",
-   "secret pervert"
+   "secret pervert",
+   "haunted veteran"
   ],
   "Kind": [
    "sweetheart",
@@ -2937,7 +3227,9 @@
    "tsundere",
    "rogue",
    "saint",
-   "silent protector"
+   "silent protector",
+   "penitent",
+   "reluctant hero"
   ],
   "Cruel": [
    "ice queen",
@@ -2952,7 +3244,9 @@
    "kamidere",
    "manipulator",
    "heartless sellsword",
-   "chuunibyou villain"
+   "chuunibyou villain",
+   "blind loyalist",
+   "ruthless pragmatist"
   ],
   "Stubborn": [
    "loyal retainer",
@@ -2966,7 +3260,8 @@
    "honor-bound",
    "disciplinarian",
    "blunt",
-   "sourpuss"
+   "sourpuss",
+   "rival"
   ],
   "Fickle": [
    "doormat",
@@ -2980,7 +3275,9 @@
    "nervous wreck",
    "casanova",
    "tease",
-   "himedere"
+   "himedere",
+   "joker",
+   "free spirit"
   ],
   "Zealous": [
    "idealist",
@@ -2994,7 +3291,9 @@
    "kamidere",
    "kekkondere",
    "mad scientist",
-   "chuunibyou hero"
+   "chuunibyou hero",
+   "blind loyalist",
+   "hero worshipper"
   ],
   "Cynical": [
    "paranoid",
@@ -3008,7 +3307,9 @@
    "genius",
    "lone wolf",
    "mercenary professional",
-   "miser"
+   "miser",
+   "haunted veteran",
+   "ruthless pragmatist"
   ],
   "Chaste": [
    "yamato nadeshiko",
@@ -3051,7 +3352,9 @@
    "dumb muscle",
    "lusty",
    "cynic",
-   "inudere"
+   "inudere",
+   "born leader",
+   "penitent"
   ],
   "Deceitful": [
    "mysterious",
@@ -3063,7 +3366,9 @@
    "braggart",
    "casanova",
    "secret pervert",
-   "queen bee"
+   "queen bee",
+   "ambitious",
+   "ruthless pragmatist"
   ],
   "Temperate": [
    "gentleman",
@@ -3077,7 +3382,8 @@
    "daddy",
    "yamato nadeshiko",
    "workaholic",
-   "laid-back"
+   "laid-back",
+   "aesthete"
   ],
   "Greedy": [
    "foodie",
@@ -3091,7 +3397,8 @@
    "gyaru",
    "boisterous bruiser",
    "ojou-sama",
-   "snob"
+   "snob",
+   "ambitious"
   ],
   "Diligent": [
    "workaholic",
@@ -3105,7 +3412,9 @@
    "obsessive",
    "mad scientist",
    "nice guy",
-   "genki"
+   "genki",
+   "blind loyalist",
+   "ambitious"
   ],
   "Lazy": [
    "himedere",
