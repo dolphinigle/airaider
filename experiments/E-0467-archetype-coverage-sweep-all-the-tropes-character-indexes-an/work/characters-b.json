@@ -1,0 +1,1176 @@
+{
+ "sources": [
+  {
+   "url": "https://darkestdungeon.wiki.gg/wiki/Shieldbreaker",
+   "ok": true,
+   "what": "Shieldbreaker lore and barks"
+  },
+  {
+   "url": "https://megamitensei.fandom.com/wiki/Shinya_Oda",
+   "ok": false,
+   "what": "HTTP 402 (fandom wikis refuse automated fetches); P5 characters mapped from knowledge"
+  },
+  {
+   "url": "https://bg3.wiki/wiki/Minthara",
+   "ok": true,
+   "what": "Minthara personality"
+  },
+  {
+   "url": "(knowledge)",
+   "ok": true,
+   "what": "Every other character's summary is from the agent's knowledge of the games, not fetched"
+  }
+ ],
+ "games": [
+  {
+   "game": "Baldur's Gate 3",
+   "characters": [
+    {
+     "name": "Astarion",
+     "personality": "Vain, sardonic, charming vampire spawn; manipulative and self-serving, hiding centuries of abuse behind wit and cruelty.",
+     "archetypes": [
+      "narcissist",
+      "manipulator"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": "Snark and sadistic streak come through both."
+    },
+    {
+     "name": "Shadowheart",
+     "personality": "Guarded, secretive, dry-humoured cleric of Shar; obeys her Mother Superior and doubts her faith.",
+     "archetypes": [
+      "kuudere",
+      "zealot"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": "Obedience to the Mother Superior is faith here; zealot carries it."
+    },
+    {
+     "name": "Lae'zel",
+     "personality": "Proud, blunt, aggressive githyanki warrior; scorns weakness, devoted to her god-queen's creed until it breaks.",
+     "archetypes": [
+      "proud warrior",
+      "blunt"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": "Devotion to Vlaakith is religious (zealot as a third)."
+    },
+    {
+     "name": "Gale",
+     "personality": "Verbose, charming, self-deprecating wizard who lectures cheerfully; secretly hungry for greatness and godhood.",
+     "archetypes": [
+      "know-it-all",
+      "gentleman"
+     ],
+     "fit": "stretch",
+     "gap": "ambitious climber",
+     "note": "Lecturing and courtesy fit; the hunger to rise above his station (Karsus's ambition) has no archetype."
+    },
+    {
+     "name": "Wyll",
+     "personality": "Noble, gallant, theatrical folk hero; protects the weak and enjoys the legend of the Blade of Frontiers.",
+     "archetypes": [
+      "knight in shining armor",
+      "showman"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Karlach",
+     "personality": "Warm, loud, enthusiastic tiefling who loves a fight, a laugh and people; furious at those who used her.",
+     "archetypes": [
+      "hot-blooded",
+      "deredere"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Minsc",
+     "personality": "Huge-hearted, boisterous ranger who talks to his hamster and roars about butt-kicking for goodness.",
+     "archetypes": [
+      "boisterous bruiser",
+      "cloudcuckoolander"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Jaheira",
+     "personality": "Seasoned, stern, sardonic Harper veteran; teaches, scolds and protects younger fighters, grief behind the edge.",
+     "archetypes": [
+      "tough survivor",
+      "disciplinarian"
+     ],
+     "fit": "stretch",
+     "gap": "mentor",
+     "note": "No archetype for a woman's seasoned teacher-guide: big brother (alias mentor) and daddy are men's words; onee-san is teasing, not stern."
+    },
+    {
+     "name": "Minthara",
+     "personality": "Proud, cruel, power-hungry drow paladin; values strength and results, a cold pragmatist, once the Absolute's zealot.",
+     "archetypes": [
+      "kamidere",
+      "proud warrior"
+     ],
+     "fit": "stretch",
+     "gap": "ambitious climber",
+     "note": "Superiority and pride fit; the drive to seize rank and power (and pragmatism over principle) is lost."
+    },
+    {
+     "name": "Halsin",
+     "personality": "Gentle, wise, earthy archdruid; warm, protective of nature and children, easygoing about pleasure.",
+     "archetypes": [
+      "gentle giant",
+      "zen master"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "The Dark Urge",
+     "personality": "Amnesiac killer fighting (or giving in to) a murderous compulsion; horrified by what they were.",
+     "archetypes": [
+      "psycho",
+      "the stoic"
+     ],
+     "fit": "stretch",
+     "gap": "penitent",
+     "note": "Gives-in path = psycho; the resisting path is a person fighting their own evil and atoning, which nothing says."
+    },
+    {
+     "name": "Withers",
+     "personality": "Ancient, cryptic, dry undead who speaks formally and knows more than he says.",
+     "archetypes": [
+      "mysterious",
+      "zen master"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Volo",
+     "personality": "Self-promoting, cheerful, bumbling bard and author who inflates every tale.",
+     "archetypes": [
+      "braggart",
+      "showman"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Alfira",
+     "personality": "Sweet, earnest young tiefling bard anxious about writing her first great song.",
+     "archetypes": [
+      "earnest rookie",
+      "sweetheart"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "game": "Dragon Age: Origins",
+   "characters": [
+    {
+     "name": "Alistair",
+     "personality": "Self-deprecating jokester, kind and loyal; dodges leadership and covers insecurity with goofy humour.",
+     "archetypes": [
+      "nice guy",
+      "deadpan snarker"
+     ],
+     "fit": "stretch",
+     "gap": "class clown",
+     "note": "His humour is goofy and self-mocking, not dry; trickster means pranks and outwitting. The reluctance to lead is also unexpressed (reluctant fighter/leader)."
+    },
+    {
+     "name": "Morrigan",
+     "personality": "Cold, sardonic witch who mocks sentiment and weakness; pragmatic, seeks power and freedom.",
+     "archetypes": [
+      "hinedere",
+      "ice queen"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Leliana (Origins)",
+     "personality": "Gentle, faithful bard who believes the Maker sent her a vision; romantic storyteller with a hidden past as a spy.",
+     "archetypes": [
+      "saint",
+      "rogue"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": "Saint's 'sly earthy streak' covers the bard."
+    },
+    {
+     "name": "Sten",
+     "personality": "Stoic, blunt Qunari who lives by the Qun's rules and judges everything by them; duty over feeling.",
+     "archetypes": [
+      "the stoic",
+      "by-the-book"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Zevran",
+     "personality": "Flirtatious, merry Antivan assassin; hedonist who jokes about death and hides old hurt.",
+     "archetypes": [
+      "casanova",
+      "rogue"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Oghren",
+     "personality": "Drunk, crude, bawdy dwarf berserker; loud and lewd.",
+     "archetypes": [
+      "drunkard",
+      "lusty"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Wynne",
+     "personality": "Motherly, wise, moralising elder mage; lectures the young and guides them.",
+     "archetypes": [
+      "team mom/dad",
+      "zen master"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": "The teacher role reads through both."
+    },
+    {
+     "name": "Shale",
+     "personality": "Sarcastic golem who looks down on 'squishy' humans and despises birds.",
+     "archetypes": [
+      "hinedere",
+      "deadpan snarker"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Loghain",
+     "personality": "Proud, hard, embittered war hero; paranoid of foreign threat, does terrible things for his country.",
+     "archetypes": [
+      "knight templar",
+      "paranoid"
+     ],
+     "fit": "stretch",
+     "gap": "haunted veteran",
+     "note": "The war that made him (occupation, rebellion) colours everything; nothing gives the scarred old soldier."
+    }
+   ]
+  },
+  {
+   "game": "Dragon Age: Inquisition",
+   "characters": [
+    {
+     "name": "Cassandra",
+     "personality": "Passionate, blunt, righteous Seeker; disgusted by nonsense, secretly a romantic reader.",
+     "archetypes": [
+      "hot-blooded",
+      "honor-bound"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": "The hidden romantic is a twist the Persona tail can carry."
+    },
+    {
+     "name": "Varric",
+     "personality": "Charming, witty storyteller and businessman; gives everyone nicknames; a loyal friend.",
+     "archetypes": [
+      "smooth talker",
+      "deadpan snarker"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Solas",
+     "personality": "Calm, scholarly, aloof elven apostate; lectures on the Fade, secretive and sorrowful.",
+     "archetypes": [
+      "mysterious",
+      "zen master"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Sera",
+     "personality": "Chaotic, crude, prankster elf who hates the rich and the pompous; childish fun.",
+     "archetypes": [
+      "trickster",
+      "delinquent"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Iron Bull",
+     "personality": "Big, jovial, hedonistic Qunari mercenary captain; perceptive, loves his crew and a good fight.",
+     "archetypes": [
+      "boisterous bruiser",
+      "lusty"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Blackwall",
+     "personality": "Gruff, honourable-seeming Warden; really a disgraced captain hiding a massacre and trying to atone.",
+     "archetypes": [
+      "grump",
+      "honor-bound"
+     ],
+     "fit": "stretch",
+     "gap": "penitent",
+     "note": "His core is guilt and atonement; honor-bound says the opposite (an unbroken code)."
+    },
+    {
+     "name": "Vivienne",
+     "personality": "Elegant, haughty, politically shrewd First Enchanter; plays the court perfectly.",
+     "archetypes": [
+      "queen bee",
+      "schemer"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": "Ambition reads through queen bee + schemer."
+    },
+    {
+     "name": "Cole",
+     "personality": "Childlike spirit of compassion; speaks people's pain aloud in cryptic fragments, wants only to help.",
+     "archetypes": [
+      "cloudcuckoolander",
+      "innocent"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Dorian",
+     "personality": "Witty, flamboyant, vain Tevinter mage; rebels against his family and his homeland's ways.",
+     "archetypes": [
+      "showman",
+      "deadpan snarker"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Cullen",
+     "personality": "Disciplined, earnest commander; haunted by torture and his templar past, fighting lyrium withdrawal.",
+     "archetypes": [
+      "by-the-book",
+      "the reliable one"
+     ],
+     "fit": "stretch",
+     "gap": "haunted veteran",
+     "note": "The trauma and guilt that drive him are lost."
+    },
+    {
+     "name": "Josephine",
+     "personality": "Gracious, warm, optimistic diplomat; tactful and persuasive.",
+     "archetypes": [
+      "yamato nadeshiko",
+      "smooth talker"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Leliana (Inquisition)",
+     "personality": "Hardened, ruthless spymaster; grieving and questioning her faith.",
+     "archetypes": [
+      "consummate professional",
+      "jaded"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "game": "Mass Effect 1-3",
+   "characters": [
+    {
+     "name": "Shepard (paragon)",
+     "personality": "Inspiring, principled commander; rallies everyone, fights for the right thing.",
+     "archetypes": [
+      "knight in shining armor",
+      "the reliable one"
+     ],
+     "fit": "stretch",
+     "gap": "born leader",
+     "note": "Nothing gives commanding, rallying presence."
+    },
+    {
+     "name": "Shepard (renegade)",
+     "personality": "Ruthless, intimidating commander; gets the mission done whatever it costs.",
+     "archetypes": [
+      "blunt",
+      "jerk"
+     ],
+     "fit": "stretch",
+     "gap": "pragmatist",
+     "note": "Hard ends-over-means command is neither jerk nor sellsword; also born leader."
+    },
+    {
+     "name": "Kaidan Alenko",
+     "personality": "Thoughtful, earnest, polite officer; principled and steady.",
+     "archetypes": [
+      "gentleman",
+      "the reliable one"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Ashley Williams",
+     "personality": "Proud soldier from a military family; blunt, devout, poetry-quoting, wary of aliens.",
+     "archetypes": [
+      "by-the-book",
+      "blunt"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": "good soldier is an alias of by-the-book; works here."
+    },
+    {
+     "name": "Garrus Vakarian",
+     "personality": "Dry-humoured ex-cop turned vigilante; fed up with red tape, a loyal friend.",
+     "archetypes": [
+      "deadpan snarker",
+      "the reliable one"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Urdnot Wrex",
+     "personality": "Old, wry krogan mercenary who has seen everything; wants a future for his people.",
+     "archetypes": [
+      "tough survivor",
+      "mercenary professional"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Tali'Zorah",
+     "personality": "Earnest, sweet engineer; rambles when flustered, eager to prove herself.",
+     "archetypes": [
+      "earnest rookie",
+      "hajidere"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Liara T'Soni",
+     "personality": "Shy, scholarly, awkward archaeologist (ME1), later a cool information broker.",
+     "archetypes": [
+      "nerd",
+      "shrinking violet"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Miranda Lawson",
+     "personality": "Cold, proud, perfectionist operative; engineered to be perfect and resents it.",
+     "archetypes": [
+      "perfectionist",
+      "ice queen"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Jacob Taylor",
+     "personality": "Steady, decent, straightforward soldier.",
+     "archetypes": [
+      "the reliable one",
+      "by-the-book"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Jack (Subject Zero)",
+     "personality": "Furious, foul-mouthed, traumatised biotic; hostile and guarded.",
+     "archetypes": [
+      "delinquent",
+      "loose cannon"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Mordin Solus",
+     "personality": "Rapid, clipped, brilliant salarian scientist; sings, jokes, and wrestles with guilt over the genophage.",
+     "archetypes": [
+      "genius",
+      "cloudcuckoolander"
+     ],
+     "fit": "stretch",
+     "gap": "penitent",
+     "note": "The quirky genius fits; the guilt-and-atonement arc that defines him does not."
+    },
+    {
+     "name": "Grunt",
+     "personality": "Young tank-bred krogan who lives to fight and is looking for a purpose.",
+     "archetypes": [
+      "blood knight",
+      "earnest rookie"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Thane Krios",
+     "personality": "Calm, devout, poetic assassin; dying and seeking to atone before the end.",
+     "archetypes": [
+      "zen master",
+      "death seeker"
+     ],
+     "fit": "stretch",
+     "gap": "penitent",
+     "note": "Regret and atonement are his core."
+    },
+    {
+     "name": "Samara",
+     "personality": "Serene, stern justicar who follows an absolute code.",
+     "archetypes": [
+      "honor-bound",
+      "knight templar"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Morinth",
+     "personality": "Seductive, predatory, thrill-hungry killer.",
+     "archetypes": [
+      "femme fatale",
+      "psycho"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Legion",
+     "personality": "Literal, logical geth platform speaking as 'we'; curious about organics.",
+     "archetypes": [
+      "kuudere",
+      "cloudcuckoolander"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": "kuudere's alias 'emotionless' covers the machine."
+    },
+    {
+     "name": "Zaeed Massani",
+     "personality": "Grizzled, vengeful old mercenary full of war stories.",
+     "archetypes": [
+      "vengeful",
+      "mercenary professional"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Kasumi Goto",
+     "personality": "Playful, sly master thief; grieves a lost partner.",
+     "archetypes": [
+      "rogue",
+      "tease"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "James Vega",
+     "personality": "Macho, flirty, jockish marine; gives nicknames, haunted by a failed mission.",
+     "archetypes": [
+      "boisterous bruiser",
+      "shameless flirt"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "EDI",
+     "personality": "AI learning to be human; deadpan, with dark jokes.",
+     "archetypes": [
+      "kuudere",
+      "deadpan snarker"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Javik",
+     "personality": "Bitter, arrogant last Prothean; contempt for the present's 'primitive' races, lives for vengeance.",
+     "archetypes": [
+      "hinedere",
+      "vengeful"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Joker",
+     "personality": "Snarky, cocky pilot; defensive humour over brittle bones.",
+     "archetypes": [
+      "deadpan snarker",
+      "smug"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "David Anderson",
+     "personality": "Steady, honourable veteran; father figure and mentor to Shepard.",
+     "archetypes": [
+      "daddy",
+      "the reliable one"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "game": "Darkest Dungeon",
+   "characters": [
+    {
+     "name": "Crusader",
+     "personality": "Righteous, devout, honourable knight back from a holy war.",
+     "archetypes": [
+      "crusader",
+      "honor-bound"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Vestal",
+     "personality": "Devout, forgiving nun; serene faith.",
+     "archetypes": [
+      "saint",
+      "zealot"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Highwayman",
+     "personality": "Grim rogue who killed an innocent family in a robbery and fights to atone.",
+     "archetypes": [
+      "rogue",
+      "jaded"
+     ],
+     "fit": "stretch",
+     "gap": "penitent",
+     "note": "His guilt and redemption are the class's whole story."
+    },
+    {
+     "name": "Plague Doctor",
+     "personality": "Cold, obsessive physician who experiments on the dying.",
+     "archetypes": [
+      "mad scientist"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Leper",
+     "personality": "Abdicated king rotting with leprosy; serene, stoic, wise.",
+     "archetypes": [
+      "the stoic",
+      "zen master"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Hellion",
+     "personality": "Wild, fierce, untamed barbarian warrior; fights for glory.",
+     "archetypes": [
+      "wild barbarian",
+      "proud warrior"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Jester",
+     "personality": "Mocking, melancholy, sinister entertainer; plays to an audience.",
+     "archetypes": [
+      "trickster",
+      "showman"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Occultist",
+     "personality": "Secretive, dangerous scholar of eldritch powers.",
+     "archetypes": [
+      "mysterious",
+      "schemer"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Bounty Hunter",
+     "personality": "Cold, ruthless professional; the target is the job.",
+     "archetypes": [
+      "consummate professional",
+      "heartless sellsword"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Grave Robber",
+     "personality": "Sly, cheeky, greedy thief.",
+     "archetypes": [
+      "rogue",
+      "smug tease"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Man-at-Arms",
+     "personality": "Old veteran haunted by the friends he lost; stands guard over the young.",
+     "archetypes": [
+      "silent protector",
+      "tough survivor"
+     ],
+     "fit": "stretch",
+     "gap": "haunted veteran",
+     "note": "Survivor's guilt and old war memories, not just toughness."
+    },
+    {
+     "name": "Arbalest",
+     "personality": "Hardened war survivor; protective, dependable sharpshooter.",
+     "archetypes": [
+      "the reliable one",
+      "tough survivor"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": "Musketeer is the same character in another skin."
+    },
+    {
+     "name": "Houndmaster",
+     "personality": "Former watchman; dutiful, kind, bonded to his hound.",
+     "archetypes": [
+      "the reliable one",
+      "by-the-book"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Antiquarian",
+     "personality": "Greedy, timid treasure-seeker; runs from danger.",
+     "archetypes": [
+      "coward",
+      "miser"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Abomination",
+     "personality": "Cursed man who hates the beast inside him; restrains it with faith and chains.",
+     "archetypes": [
+      "the stoic",
+      "death seeker"
+     ],
+     "fit": "stretch",
+     "gap": "self-loathing",
+     "note": "A person at war with their own nature; neither stoic nor death seeker says it."
+    },
+    {
+     "name": "Flagellant",
+     "personality": "Ecstatic self-punisher and fanatic.",
+     "archetypes": [
+      "masochist",
+      "zealot"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Shieldbreaker",
+     "personality": "Calm, driven, tactical dancer-warrior; ruthless edge, nurturing, nightmares of her past.",
+     "archetypes": [
+      "the stoic",
+      "tough survivor"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": "Checked on darkestdungeon.wiki.gg."
+    },
+    {
+     "name": "The Ancestor",
+     "personality": "Decadent, arrogant, bored aristocrat who doomed his line chasing forbidden knowledge.",
+     "archetypes": [
+      "obsessive",
+      "spoiled rich"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "game": "Persona 5 Royal",
+   "characters": [
+    {
+     "name": "Joker / Ren",
+     "personality": "Quiet, composed, rebellious leader with a hidden playful streak.",
+     "archetypes": [
+      "mysterious",
+      "trickster"
+     ],
+     "fit": "stretch",
+     "gap": "born leader",
+     "note": "Player stand-in; the quiet leader the others rally behind is lost."
+    },
+    {
+     "name": "Ryuji Sakamoto",
+     "personality": "Brash, hot-headed, loyal ex-athlete delinquent.",
+     "archetypes": [
+      "delinquent",
+      "hot-blooded"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Morgana",
+     "personality": "Pompous, bossy, self-important cat; craves recognition, smitten with Ann.",
+     "archetypes": [
+      "know-it-all",
+      "tsundere"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Ann Takamaki",
+     "personality": "Kind, outspoken, fiery model; stands up for friends.",
+     "archetypes": [
+      "hot-blooded",
+      "sweetheart"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Yusuke Kitagawa",
+     "personality": "Eccentric, intense, broke artist obsessed with beauty.",
+     "archetypes": [
+      "cloudcuckoolander",
+      "obsessive"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": "Aesthete fits inside obsessive."
+    },
+    {
+     "name": "Makoto Niijima",
+     "personality": "Serious, studious, strict council president; first obeys authority, then finds her own will.",
+     "archetypes": [
+      "disciplinarian",
+      "the reliable one"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Futaba Sakura",
+     "personality": "Reclusive genius hacker; otaku, socially anxious, playful once close.",
+     "archetypes": [
+      "recluse",
+      "genius"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Haru Okumura",
+     "personality": "Gentle, polite heiress who gardens; hidden ferocity.",
+     "archetypes": [
+      "yamato nadeshiko",
+      "ojou-sama"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Goro Akechi",
+     "personality": "Charming, polite detective facade over bitter rage; fixated on beating Joker.",
+     "archetypes": [
+      "two-faced",
+      "vengeful"
+     ],
+     "fit": "stretch",
+     "gap": "rival",
+     "note": "His fixation on defeating one equal is the core; nothing gives it."
+    },
+    {
+     "name": "Sumire Yoshizawa",
+     "personality": "Earnest, insecure gymnast; tries hard, unsure of who she is.",
+     "archetypes": [
+      "earnest rookie",
+      "klutz"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Sojiro Sakura",
+     "personality": "Gruff, sardonic cafe owner; secretly a caring guardian.",
+     "archetypes": [
+      "grump",
+      "daddy"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Sadayo Kawakami",
+     "personality": "Exhausted, overworked teacher; dry, guilt-ridden, secretly works as a maid.",
+     "archetypes": [
+      "jaded",
+      "workaholic"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Tae Takemi",
+     "personality": "Punk doctor; aloof, dry and teasing.",
+     "archetypes": [
+      "kuudere",
+      "smug tease"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Munehisa Iwai",
+     "personality": "Gruff ex-yakuza airsoft dealer; protective father.",
+     "archetypes": [
+      "grump",
+      "daddy"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Ichiko Ohya",
+     "personality": "Hard-drinking, cynical journalist.",
+     "archetypes": [
+      "drunkard",
+      "cynic"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Chihaya Mifune",
+     "personality": "Earnest, naive fortune teller who believes in fate.",
+     "archetypes": [
+      "superstitious",
+      "innocent"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Yuuki Mishima",
+     "personality": "Eager fan of the Phantom Thieves who wants to matter by being near them.",
+     "archetypes": [
+      "nerd",
+      "earnest rookie"
+     ],
+     "fit": "stretch",
+     "gap": "hero worshipper",
+     "note": "hero worshipper is only an alias of nerd; nerd reads as hobby-otaku."
+    },
+    {
+     "name": "Toranosuke Yoshida",
+     "personality": "Humble, sincere disgraced politician trying to do right.",
+     "archetypes": [
+      "idealist",
+      "tough survivor"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Hifumi Togo",
+     "personality": "Shogi prodigy; polite idol facade pushed by her mother.",
+     "archetypes": [
+      "yamato nadeshiko",
+      "genius"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Shinya Oda",
+     "personality": "Cocky child gaming prodigy who must win.",
+     "archetypes": [
+      "smug",
+      "hot-blooded"
+     ],
+     "fit": "stretch",
+     "gap": "rival",
+     "note": "Competitiveness for a man/boy has no archetype (tomboy is women only)."
+    },
+    {
+     "name": "Sae Niijima",
+     "personality": "Cold, driven prosecutor who will win at any cost to climb.",
+     "archetypes": [
+      "ice queen",
+      "workaholic"
+     ],
+     "fit": "stretch",
+     "gap": "ambitious climber",
+     "note": "Careerist ambition is the core."
+    },
+    {
+     "name": "Takuto Maruki",
+     "personality": "Kind, gentle counselor whose compassion turns into imposing happiness on everyone.",
+     "archetypes": [
+      "sweetheart",
+      "knight templar"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Igor",
+     "personality": "Mysterious, polite master of the Velvet Room.",
+     "archetypes": [
+      "mysterious"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Caroline",
+     "personality": "Harsh, bossy, cheeky warden twin.",
+     "archetypes": [
+      "smug tease",
+      "disciplinarian"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    },
+    {
+     "name": "Justine",
+     "personality": "Cold, formal, precise warden twin.",
+     "archetypes": [
+      "kuudere",
+      "by-the-book"
+     ],
+     "fit": "good",
+     "gap": null,
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

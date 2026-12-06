@@ -1,0 +1,7050 @@
+{
+ "about": "Personality tropes from the All The Tropes indexes judged against the 136 live archetypes. status: covered (one archetype), blend (two together), folded (only an alias of a different archetype), missing (no archetype or pair; gap names the proposal). 6,300 titles scanned (raw/list*.txt); only ways a person IS are listed.",
+ "summary": {
+  "covered": 516,
+  "blend": 155,
+  "folded": 16,
+  "missing": 94
+ },
+ "gapTropeCounts": {
+  "rival": 17,
+  "born leader": 16,
+  "reluctant hero": 12,
+  "old hand": 10,
+  "blind loyalist": 9,
+  "penitent": 9,
+  "hero worshipper": 8,
+  "ambitious": 7,
+  "haunted veteran": 7,
+  "free spirit": 7,
+  "joker": 6,
+  "aesthete": 5,
+  "ruthless pragmatist": 4,
+  "chatterbox": 3,
+  "scared but brave": 3
+ },
+ "tropes": [
+  {
+   "trope": "Ax Crazy",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "psycho"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Battle Butler",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "loyal retainer"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Berserker",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "wild barbarian"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Best Served Cold",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "vengeful"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Big Eater",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "glutton"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Blood Knight",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "blood knight"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Brainless Beauty",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "blend",
+   "archetypes": [
+    "airhead",
+    "narcissist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Bumbling Sidekick",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "klutz"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Caligula",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "blend",
+   "archetypes": [
+    "psycho",
+    "kamidere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Casanova",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "casanova"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Charmer",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "smooth talker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Chivalrous Pervert",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "lecher"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Church Militant",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "crusader"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Class Clown",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "folded",
+   "archetypes": [],
+   "gap": "joker",
+   "note": "alias of trickster; a trickster pranks and outwits, a class clown clowns for laughs and attention"
+  },
+  {
+   "trope": "Control Freak",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "control freak"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Covert Pervert",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "secret pervert"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Cowboy Cop",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "blend",
+   "archetypes": [
+    "loose cannon",
+    "bad boy"
+   ],
+   "gap": null,
+   "note": "bad boy is man-only"
+  },
+  {
+   "trope": "Cranky Neighbor",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "curmudgeon"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Crazy Awesome",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "blend",
+   "archetypes": [
+    "cloudcuckoolander",
+    "blood knight"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Crazy Survivalist",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "blend",
+   "archetypes": [
+    "paranoid",
+    "tough survivor"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Crusty Caretaker",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "grump"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Cute Mute",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "dandere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Danger Deadpan",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "cool guy"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Death Seeker",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "death seeker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Defrosting Ice Queen",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "ice queen"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Determinator",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "folded",
+   "archetypes": [
+    "earnest rookie"
+   ],
+   "gap": null,
+   "note": "alias of earnest rookie, which is green; a veteran who never gives up is obsessive + tough survivor (blend), so not a gap"
+  },
+  {
+   "trope": "Dirty Coward",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "coward"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Ditz",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "airhead"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Dogged Nice Guy",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "nice guy"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Doting Parent",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "team mom/dad"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Drill Sergeant Nasty",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "disciplinarian"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Eeyore",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "shundere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Everyman",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "blend",
+   "archetypes": [
+    "nice guy",
+    "the reliable one"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Femme Fatale",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "femme fatale"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Fighting Narcissist",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "narcissist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Genius Ditz",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "blend",
+   "archetypes": [
+    "cloudcuckoolander",
+    "genius"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Glory Hound",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "showman"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Glory Seeker",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "proud warrior"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Gold Digger",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "kanedere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Handsome Lech",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "lecher"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Hardboiled Detective",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "blend",
+   "archetypes": [
+    "jaded",
+    "cynic"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Heavy Sleeper",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "nemuidere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Hermit",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "recluse"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Idiot Savant",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "blend",
+   "archetypes": [
+    "airhead",
+    "genius"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Know-Nothing Know-It-All",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "know-it-all"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Klutz",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "klutz"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Literal-Minded",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "blend",
+   "archetypes": [
+    "kuudere",
+    "cloudcuckoolander"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Lovable Sex Maniac",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "lusty"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Lower Class Lout",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "blend",
+   "archetypes": [
+    "boisterous bruiser",
+    "jerk"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Miles Gloriosus",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "braggart"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Mysterious Waif",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "mysterious"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Narcissist",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "narcissist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "One of the Boys",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "tomboy"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Proud Warrior Race Guy",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "proud warrior"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Psycho Supporter",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "blind loyalist",
+   "note": "follows another's cause because they are unhinged; psycho gives the madness, nothing gives the leash"
+  },
+  {
+   "trope": "The Reliable One",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "the reliable one"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Rival",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "rival",
+   "note": "no archetype says \"must beat that one person\""
+  },
+  {
+   "trope": "The Scrooge",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "miser"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Serial Romeo",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "casanova"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Spirited Competitor",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "folded",
+   "archetypes": [],
+   "gap": "rival",
+   "note": "alias of tomboy, which is woman-only; a competitive man has no archetype"
+  },
+  {
+   "trope": "The Stoic",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "the stoic"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Strange Girl",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "cloudcuckoolander"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Trickster",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "trickster"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Jewish Mother",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "blend",
+   "archetypes": [
+    "team mom/dad",
+    "control freak"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Kindly Housekeeper",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "team mom/dad"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Apron Matron",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "team mom/dad"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Grande Dame",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "blend",
+   "archetypes": [
+    "snob",
+    "ice queen"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Evil Matriarch",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "blend",
+   "archetypes": [
+    "control freak",
+    "queen bee"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Sickly Neurotic Geek",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "blend",
+   "archetypes": [
+    "nervous wreck",
+    "nerd"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Southern Belle",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "yamato nadeshiko"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Starving Artist",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "aesthete",
+   "note": "weak: art-above-all; obsessive is the nearest"
+  },
+  {
+   "trope": "Self-Made Man",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "blend",
+   "archetypes": [
+    "tough survivor"
+   ],
+   "gap": "ambitious",
+   "note": "the drive to rise has no archetype (see ambitious)"
+  },
+  {
+   "trope": "Bunny Ears Lawyer",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "blend",
+   "archetypes": [
+    "cloudcuckoolander",
+    "consummate professional"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Unsatisfiable Customer",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "covered",
+   "archetypes": [
+    "sourpuss"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Absent-Minded Professor",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "folded",
+   "archetypes": [
+    "genius",
+    "cloudcuckoolander"
+   ],
+   "gap": null,
+   "note": "alias of mad scientist (reckless); the blend genius + cloudcuckoolander says it"
+  },
+  {
+   "trope": "Dad the Veteran",
+   "index": "Stock Characters (Category:Stock Characters)",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "haunted veteran",
+   "note": "the veteran half; the father half is daddy"
+  },
+  {
+   "trope": "Black Widow",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "femme fatale"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Bokukko",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "tomboy"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Broken Bird",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "shundere",
+    "cynic"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Clingy Jealous Girl",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "yandere",
+    "inudere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Crazy Jealous Guy",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "yandere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Cool Big Sis",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "onee-san"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Cool Old Lady",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "laid-back"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Cool Old Guy",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "laid-back"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Dojikko",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "klutz"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Cute Clumsy Girl",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "klutz"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Dragon Lady",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "femme fatale",
+    "control freak"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Earth Mother",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "team mom/dad",
+    "saint"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Emotionless Girl",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "kuudere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Fake Cutie",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "two-faced"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Girl Next Door",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "deredere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Hard-Drinking Party Girl",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "drunkard"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Lady Drunk",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "drunkard"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Ingenue",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "innocent"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Innocent Flower Girl",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "innocent"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Naive Everygirl",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "innocent"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Iron Lady",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "disciplinarian",
+    "ice queen"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Ladette",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "tomboy"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Lady of War",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "the stoic",
+    "proud warrior"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Lady Macbeth",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "schemer"
+   ],
+   "gap": "ambitious",
+   "note": "the ambition half has no archetype"
+  },
+  {
+   "trope": "Lovable Alpha Bitch",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "queen bee"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Alpha Bitch",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "queen bee"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Mama Bear",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "team mom/dad"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Papa Wolf",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "daddy"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Overprotective Dad",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "daddy"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Manic Pixie Dream Girl",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "genki",
+    "cloudcuckoolander"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Mrs. Robinson",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "onee-san",
+    "lusty"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Ojou",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "ojou-sama"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Onee-Sama",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "onee-san"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Passionate Sports Girl",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "tomboy"
+   ],
+   "gap": "rival",
+   "note": "her competitiveness needs the rival gap when she is not a tomboy"
+  },
+  {
+   "trope": "Plucky Girl",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "earnest rookie"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Proper Lady",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "yamato nadeshiko"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Yamato Nadeshiko",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "yamato nadeshiko"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Silk Hiding Steel",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "yamato nadeshiko"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Rebellious Princess",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "ojou-sama",
+    "delinquent"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Rich Bitch",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "spoiled rich"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Schoolmarm",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "disciplinarian"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Spirited Young Lady",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "tomboy",
+    "hot-blooded"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Spoiled Sweet",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "ojou-sama",
+    "innocent"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Tease",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "tease"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Tiny Tyrannical Girl",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "kamidere",
+    "loose cannon"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Vamp",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "femme fatale"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Valley Girl",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "gyaru"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Woman Scorned",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "vengeful"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Team Mom",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "team mom/dad"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Team Dad",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "team mom/dad"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Cutie",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "innocent"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Hysterical Woman",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "nervous wreck"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Bratty Teenage Daughter",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "smug tease"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Class Representative",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "by-the-book"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Dumb Blonde",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "airhead"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Education Mama",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "control freak",
+    "team mom/dad"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Evil Diva",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "narcissist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Fiery Redhead",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "hot-blooded"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Fragile Flower",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "shrinking violet"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Glacier Waif",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "the stoic"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Gossipy Hens",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "chatterbox",
+   "note": "considered, not proposed: E-0215 cut gossip as a habit"
+  },
+  {
+   "trope": "Lonely Doll Girl",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "recluse"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Little Miss Snarker",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "smug tease"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Battleaxe Nurse",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "disciplinarian",
+    "grump"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Granola Girl",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "free spirit",
+   "note": "weak"
+  },
+  {
+   "trope": "Agent Peacock",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "narcissist",
+    "proud warrior"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Bastard Boyfriend",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "bad boy"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Big Man on Campus",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "showman",
+    "boisterous bruiser"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Casanova Wannabe",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "casanova",
+    "braggart"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Cultured Badass",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "gentleman",
+    "proud warrior"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Dandy",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "narcissist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Dirty Old Man",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "lecher"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Dumb Muscle",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "dumb muscle"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "A Father to His Men",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "folded",
+   "archetypes": [],
+   "gap": "born leader",
+   "note": "alias of daddy (protects the young); the commander others follow has no archetype"
+  },
+  {
+   "trope": "Gentleman Adventurer",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "gentleman",
+    "thrill-seeker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Gentleman Thief",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "rogue"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Gambler",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "gambler"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Good Ol' Boy",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "nice guy",
+    "laid-back"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Good King",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "born leader",
+   "note": "the ruler half; knight in shining armor gives the goodness"
+  },
+  {
+   "trope": "Henpecked Husband",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "doormat"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Keet",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "genki"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Knight Errant",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "knight in shining armor",
+    "thrill-seeker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Knight in Shining Armor",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "knight in shining armor"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Lazy Husband",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "slacker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Manipulative Mentor",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "manipulator"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Millionaire Playboy",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "casanova",
+    "spendthrift"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Mountain Man",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "recluse",
+    "wild barbarian"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Mysterious Protector",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "silent protector"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Non-Action Snarker",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "deadpan snarker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Officer and a Gentleman",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "gentleman"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Old School Chivalry",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "gentleman"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Patriarch",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "daddy",
+    "control freak"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Prince Charming",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "knight in shining armor",
+    "gentleman"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Prince Charmless",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "two-faced",
+    "jerk"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Princely Young Man",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "aloof prince"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Proud Elite",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "snob",
+    "proud warrior"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Rebel Prince",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "aloof prince",
+    "bad boy"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Sensei for Scoundrels",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "old hand"
+  },
+  {
+   "trope": "The Slacker",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "slacker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Southern Gentleman",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "gentleman"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Stoic Spectacles",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "the stoic"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Surfer Dude",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "laid-back"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Troubled but Cute",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "bad boy",
+    "shundere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Understanding Boyfriend",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "nice guy"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Upper Class Wit",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "gentleman",
+    "deadpan snarker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Warrior Prince",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "aloof prince",
+    "proud warrior"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Wise Prince",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "aloof prince",
+    "zen master"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Young Gun",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "earnest rookie",
+    "hot-blooded"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Testosterone Poisoning",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "boisterous bruiser"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Egomaniac Hunter",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "narcissist",
+    "thrill-seeker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Ascended Fanboy",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "folded",
+   "archetypes": [],
+   "gap": "hero worshipper",
+   "note": "hero worshipper is an alias of nerd (hobby otaku)"
+  },
+  {
+   "trope": "Converted Fanboy",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "folded",
+   "archetypes": [],
+   "gap": "hero worshipper"
+  },
+  {
+   "trope": "Promoted Fanboy",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "folded",
+   "archetypes": [],
+   "gap": "hero worshipper"
+  },
+  {
+   "trope": "Big Brother Mentor",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "big brother"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Big Guy",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "boisterous bruiser"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Cool Uncle",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "big brother",
+    "laid-back"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Straight Man",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "the reliable one",
+    "deadpan snarker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Tsundere",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "tsundere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Tsunshun",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "blend",
+   "archetypes": [
+    "tsundere",
+    "shundere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Yandere",
+   "index": "Always Female / Usually Female / Always Male / Unisex",
+   "status": "covered",
+   "archetypes": [
+    "yandere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Card Sharp",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "blend",
+   "archetypes": [
+    "gambler",
+    "rogue"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Hustler",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "smooth talker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Snake Oil Salesman",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "smooth talker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Little Miss Con Artist",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "blend",
+   "archetypes": [
+    "smooth talker",
+    "smug tease"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Alter Kocker",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "curmudgeon"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Grumpy Old Man",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "curmudgeon"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Old Windbag",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "curmudgeon"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Rambling Old Man Monologue",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "curmudgeon"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Screw Politeness, I'm a Senior!",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "blend",
+   "archetypes": [
+    "blunt",
+    "curmudgeon"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Eccentric Mentor",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "blend",
+   "archetypes": [
+    "cloudcuckoolander",
+    "zen master"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Elderly Sensei",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "zen master"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Older and Wiser",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "zen master"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Wasteland Elder",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "zen master"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Barefoot Sage",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "zen master"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Hermit Guru",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "zen master"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Fun-Hating Confiscating Adult",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "sourpuss"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Granny Classic",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "team mom/dad"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Obi-Wan",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "folded",
+   "archetypes": [],
+   "gap": "old hand",
+   "note": "\"mentor\" is an alias of big brother (man-only); a woman or an old teacher has no home"
+  },
+  {
+   "trope": "Mentor Archetype",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "folded",
+   "archetypes": [],
+   "gap": "old hand",
+   "note": "as above"
+  },
+  {
+   "trope": "Old Retainer",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "loyal retainer"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Old Soldier",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "old hand",
+   "note": "the grizzled backbone of the unit; part haunted veteran"
+  },
+  {
+   "trope": "Retired Badass",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "old hand"
+  },
+  {
+   "trope": "Cool Teacher",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "old hand",
+   "note": "weak; big brother covers men"
+  },
+  {
+   "trope": "Sink-or-Swim Mentor",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "old hand"
+  },
+  {
+   "trope": "Trickster Mentor",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "blend",
+   "archetypes": [
+    "trickster"
+   ],
+   "gap": "old hand"
+  },
+  {
+   "trope": "Cynical Mentor",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "cynic"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Zen Survivor",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "tough survivor"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Professor",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "know-it-all"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Evil Mentor",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "manipulator"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Mooching Master",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "freeloader"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Fair Weather Mentor",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "opportunist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Sexy Mentor",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "onee-san"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Bastard Understudy",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "ambitious",
+   "note": "the protege who means to replace the master"
+  },
+  {
+   "trope": "Consummate Professional",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "consummate professional"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Hitman with a Heart",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "blend",
+   "archetypes": [
+    "heartless sellsword",
+    "nice guy"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Lovable Rogue",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "rogue"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Only in It For the Money",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "mercenary professional"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Professional Killer",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "heartless sellsword"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Psycho for Hire",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "psycho"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Punch Clock Hero",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "mercenary professional"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Punch Clock Villain",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "mercenary professional"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Corporate Samurai",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "blind loyalist",
+   "note": "loyal to the company past conscience; loyal retainer covers the honourable kind"
+  },
+  {
+   "trope": "I Just Want to Be Normal",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "reluctant hero",
+   "note": "never wanted the fight or the power; does it anyway"
+  },
+  {
+   "trope": "I Just Want to Be Special",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "blend",
+   "archetypes": [
+    "showman"
+   ],
+   "gap": "ambitious"
+  },
+  {
+   "trope": "Only Sane Man",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "blend",
+   "archetypes": [
+    "the reliable one",
+    "deadpan snarker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Unfazed Everyman",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "cool guy"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Cowardly Sidekick",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "coward"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Hypercompetent Sidekick",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "blend",
+   "archetypes": [
+    "loyal retainer",
+    "consummate professional"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Psycho Sidekick",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "blend",
+   "archetypes": [
+    "psycho"
+   ],
+   "gap": "blind loyalist"
+  },
+  {
+   "trope": "Reckless Sidekick",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "loose cannon"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Snarky Non-Human Sidekick",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "deadpan snarker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Watson",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "rookie"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Butt Monkey",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "klutz"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Woobie",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "blend",
+   "archetypes": [
+    "shundere",
+    "innocent"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Unlikely Hero",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "scared but brave",
+   "note": "timid and unfit, rises when it counts"
+  },
+  {
+   "trope": "Failure Hero",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "klutz"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Dandere",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "dandere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Stalker with a Crush",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "yandere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Sugar and Ice Personality",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "ice queen"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Insecure Love Interest",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "shrinking violet"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Self-Proclaimed Love Interest",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "kekkondere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Patient Childhood Love Interest",
+   "index": "Con Man / Elders / Hired Guns / Mentors / Pupils / Normal People / Sidekick / Loser Archetype / Love Interests",
+   "status": "covered",
+   "archetypes": [
+    "sweetheart"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Genki Girl",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "genki"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Hikikomori",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "recluse"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Japanese Delinquents",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "delinquent"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Otaku",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "nerd"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Occidental Otaku",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "nerd"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Oba-san",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "team mom/dad"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Idiot From Osaka",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "joker",
+   "note": "the loud comic of the group"
+  },
+  {
+   "trope": "Ronin",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "blend",
+   "archetypes": [
+    "lone wolf",
+    "mercenary professional"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Heir to the Dojo",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "honor-bound"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Tomboy",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "tomboy"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Outdoorsy Gal",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "blend",
+   "archetypes": [
+    "tomboy",
+    "thrill-seeker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Adorably Precocious Child",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "genius"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Artful Dodger",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "rogue"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Bully",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "bully"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Bratty Half-Pint",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "smug tease"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Can Not Tell a Lie",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "blunt"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Cheerful Child",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "genki"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Constantly Curious",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "blend",
+   "archetypes": [
+    "innocent",
+    "nerd"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Creepy Child",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "mysterious"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Emo Teen",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "shundere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Enfant Terrible",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "psycho"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Feral Child",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "wild barbarian"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Kid Hero",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "earnest rookie"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Kids Are Cruel",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "bully"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Lonely Rich Kid",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "blend",
+   "archetypes": [
+    "spoiled rich",
+    "shundere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Mouthy Kid",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "smug tease"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Royal Brat",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "spoiled rich"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Spoiled Brat",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "spoiled rich"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Teen Genius",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "genius"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Troubled Child",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "delinquent"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Wise Beyond Their Years",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "zen master"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Street Urchin",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "covered",
+   "archetypes": [
+    "tough survivor"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Never Grew Up",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "blend",
+   "archetypes": [
+    "genki",
+    "airhead"
+   ],
+   "gap": null,
+   "note": "the designer turned down \"big kid\" in E-0215"
+  },
+  {
+   "trope": "Man Child",
+   "index": "Stock Japanese / Tomboy / Youngsters",
+   "status": "blend",
+   "archetypes": [
+    "genki",
+    "airhead"
+   ],
+   "gap": null,
+   "note": "as above"
+  },
+  {
+   "trope": "The Alcoholic",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "drunkard"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Allergic to Routine",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "thrill-seeker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Ambition Is Evil",
+   "index": "Character Flaw Index",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "ambitious",
+   "note": "hunger to rise; kamidere is sure they are already on top, schemer plots but need not climb"
+  },
+  {
+   "trope": "Anything That Moves",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "lusty"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Apologises a Lot",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "shrinking violet"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Attention Deficit Ooh Shiny",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "airhead"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Attention Whore",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "showman"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Bad Boss",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "control freak"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Blood Lust",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "blood knight"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Brilliant but Lazy",
+   "index": "Character Flaw Index",
+   "status": "blend",
+   "archetypes": [
+    "genius",
+    "slacker"
+   ],
+   "gap": null,
+   "note": "the designer's split (E-0215)"
+  },
+  {
+   "trope": "Brutal Honesty",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "blunt"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Cannot Keep a Secret",
+   "index": "Character Flaw Index",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "chatterbox",
+   "note": "considered, not proposed"
+  },
+  {
+   "trope": "Cannot Spit It Out",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "hajidere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Chronic Hero Syndrome",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "knight in shining armor"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Combat Sadomasochist",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "masochist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Competition Freak",
+   "index": "Character Flaw Index",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "rival"
+  },
+  {
+   "trope": "Conspiracy Theorist",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "paranoid"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Corruptible",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "opportunist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Cute and Psycho",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "psycho"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Cynic",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "cynic"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Deadpan Snarker",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "deadpan snarker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Desperately Craves Affection",
+   "index": "Character Flaw Index",
+   "status": "blend",
+   "archetypes": [
+    "inudere",
+    "doormat"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Dismotivation",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "slacker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Ditherer",
+   "index": "Character Flaw Index",
+   "status": "blend",
+   "archetypes": [
+    "nervous wreck",
+    "doormat"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Drama Queen",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "mood swinger"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Drowning My Sorrows",
+   "index": "Character Flaw Index",
+   "status": "blend",
+   "archetypes": [
+    "drunkard",
+    "shundere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Drunk with Power",
+   "index": "Character Flaw Index",
+   "status": "blend",
+   "archetypes": [
+    "kamidere",
+    "control freak"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Emotionally Tongue-Tied",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "kuudere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Entitled Bastard",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "spoiled rich"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Extreme Doormat",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "doormat"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Fearless Fool",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "loose cannon"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Fundamentalist",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "zealot"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Gambling Addict",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "gambler"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Greed",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "miser"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Green-Eyed Monster",
+   "index": "Character Flaw Index",
+   "status": "blend",
+   "archetypes": [
+    "yandere"
+   ],
+   "gap": "rival",
+   "note": "envy: rival (gap) for a person, yandere for a lover"
+  },
+  {
+   "trope": "The Grinch",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "sourpuss"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Grumpy Bear",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "grump"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Guilt Complex",
+   "index": "Character Flaw Index",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "penitent"
+  },
+  {
+   "trope": "Hair-Trigger Temper",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "loose cannon"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Hates Everyone Equally",
+   "index": "Character Flaw Index",
+   "status": "blend",
+   "archetypes": [
+    "jerk",
+    "cynic"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Heroic Comedic Sociopath",
+   "index": "Character Flaw Index",
+   "status": "blend",
+   "archetypes": [
+    "trickster",
+    "jerk"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Honor Before Reason",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "honor-bound"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Hormone-Addled Teenager",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "lusty"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "In Love with Love",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "kekkondere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Ineffectual Loner",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "lone wolf"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Inferiority Superiority Complex",
+   "index": "Character Flaw Index",
+   "status": "blend",
+   "archetypes": [
+    "braggart",
+    "nervous wreck"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Innocently Insensitive",
+   "index": "Character Flaw Index",
+   "status": "blend",
+   "archetypes": [
+    "blunt",
+    "innocent"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Insufferable Genius",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "know-it-all"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "It's All About Me",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "narcissist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Jerkass",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "jerk"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Knight Templar",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "knight templar"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Lack of Empathy",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "heartless sellsword"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Lazy Bum",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "slacker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Leeroy Jenkins",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "loose cannon"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Losing Is Worse Than Death",
+   "index": "Character Flaw Index",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "rival"
+  },
+  {
+   "trope": "Love Hungry",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "kekkondere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Love Martyr",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "doormat"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Lust",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "lusty"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Married to the Job",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "workaholic"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Martyr Without a Cause",
+   "index": "Character Flaw Index",
+   "status": "blend",
+   "archetypes": [
+    "saint",
+    "death seeker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Mood Swinger",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "mood swinger"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Motor Mouth",
+   "index": "Character Flaw Index",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "chatterbox",
+   "note": "considered, not proposed"
+  },
+  {
+   "trope": "Neat Freak",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "perfectionist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Nervous Wreck",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "nervous wreck"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Never My Fault",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "smug"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Nietzsche Wannabe",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "cynic"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "No Sense of Humor",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "disciplinarian"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "No Social Skills",
+   "index": "Character Flaw Index",
+   "status": "blend",
+   "archetypes": [
+    "recluse",
+    "blunt"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "No Sympathy",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "jerk"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Not a Morning Person",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "nemuidere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Obsessed with Food",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "glutton"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "One of the Kids",
+   "index": "Character Flaw Index",
+   "status": "blend",
+   "archetypes": [
+    "genki",
+    "airhead"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Paper Tiger",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "paper tiger"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Perfectionist",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "perfectionist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Prankster",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "trickster"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Pride",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "narcissist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Psychopathic Manchild",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "psycho"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Rebellious Spirit",
+   "index": "Character Flaw Index",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "free spirit",
+   "note": "weak; bad boy (man-only) and delinquent cover the rule-breaking"
+  },
+  {
+   "trope": "The Resenter",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "vengeful"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Revenge Before Reason",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "vengeful"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Rich in Dollars, Poor In Sense",
+   "index": "Character Flaw Index",
+   "status": "blend",
+   "archetypes": [
+    "spoiled rich",
+    "spendthrift"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Ridiculous Procrastinator",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "slacker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Schedule Fanatic",
+   "index": "Character Flaw Index",
+   "status": "blend",
+   "archetypes": [
+    "control freak",
+    "perfectionist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Schemer",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "schemer"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Sex Is Evil and I Am Horny",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "secret pervert"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Shrinking Violet",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "shrinking violet"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Skilled but Naive",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "innocent"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Slave to PR",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "showman"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Small Name, Big Ego",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "braggart"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Smug Super",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "smug"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Socially Awkward Hero",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "recluse"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Sore Loser",
+   "index": "Character Flaw Index",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "rival"
+  },
+  {
+   "trope": "Sour Prudes",
+   "index": "Character Flaw Index",
+   "status": "blend",
+   "archetypes": [
+    "disciplinarian",
+    "zealot"
+   ],
+   "gap": null,
+   "note": "considered \"prude\"; the pair says it"
+  },
+  {
+   "trope": "Stopped Caring",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "jaded"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Super OCD",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "perfectionist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Too Clever by Half",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "smug"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Too Dumb to Live",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "airhead"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Toxic Friend Influence",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "manipulator"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Trash Talk",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "smug tease"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Unfettered",
+   "index": "Character Flaw Index",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "ruthless pragmatist",
+   "note": "no restraint on the way to the goal; knight templar needs a creed"
+  },
+  {
+   "trope": "Ungrateful Bastard",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "jerk"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Unstoppable Rage",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "loose cannon"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Upper Class Twit",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "snob"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Weak-Willed",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "doormat"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Well-Intentioned Extremist",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "knight templar"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Workaholic",
+   "index": "Character Flaw Index",
+   "status": "covered",
+   "archetypes": [
+    "workaholic"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Friend to All Living Things",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "sweetheart"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Good Samaritan",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "nice guy"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Heart",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "blend",
+   "archetypes": [
+    "sweetheart",
+    "idealist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Turn the Other Cheek",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "blend",
+   "archetypes": [
+    "saint"
+   ],
+   "gap": "reluctant hero"
+  },
+  {
+   "trope": "Arrogant Kung Fu Guy",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "blend",
+   "archetypes": [
+    "proud warrior",
+    "smug"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Awesome Ego",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "narcissist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "A God Am I",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "kamidere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Prima Donna",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "narcissist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Smug Snake",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "smug"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Affably Evil",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "affably evil"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Big Fun",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "blend",
+   "archetypes": [
+    "boisterous bruiser",
+    "foodie"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Boisterous Bruiser",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "boisterous bruiser"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Cultured Warrior",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "blend",
+   "archetypes": [
+    "gentleman",
+    "proud warrior"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Extroverted Nerd",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "blend",
+   "archetypes": [
+    "nerd",
+    "genki"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Hates the Job, Loves the Limelight",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "showman"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Hot-Blooded",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "hot-blooded"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Life of the Party",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "blend",
+   "archetypes": [
+    "genki",
+    "showman"
+   ],
+   "gap": null,
+   "note": "the joking side wants joker"
+  },
+  {
+   "trope": "Nice Guy",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "nice guy"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Stepford Smiler",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "stepford smiler"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Twenty-Four-Hour Party People",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "blend",
+   "archetypes": [
+    "lusty",
+    "drunkard"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Aloof Ally",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "lone wolf"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Aloof Big Brother",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "blend",
+   "archetypes": [
+    "aloof prince",
+    "kuudere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Beware the Quiet Ones",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "silent protector"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Bookworm",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "nerd"
+   ],
+   "gap": null,
+   "note": "E-0215 cut it as a habit"
+  },
+  {
+   "trope": "Cloudcuckoolander",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "cloudcuckoolander"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Hates Small Talk",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "kuudere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "I Work Alone",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "lone wolf"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Kuudere",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "kuudere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Leave Me Alone",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "recluse"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Misunderstood Loner with a Heart of Gold",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "lone wolf"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Nerd",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "nerd"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Quiet One",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "dandere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Reclusive Artist",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "blend",
+   "archetypes": [
+    "recluse"
+   ],
+   "gap": "aesthete"
+  },
+  {
+   "trope": "The Snark Knight",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "deadpan snarker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Spock",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "kuudere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Stoic Woobie",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "the stoic"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Wonka",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "cloudcuckoolander"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Mad Mathematician",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "mad scientist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Bitch in Sheep's Clothing",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "two-faced"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "For the Evulz",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "sadist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Jerk with a Heart of Gold",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "jerk"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Jerkass Facade",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "tsundere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Jerk with a Heart of Jerk",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "jerk"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Karmic Trickster",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "trickster"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Troll",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "tease"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Mean Boss",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "control freak"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "\"Stop Having Fun!\" Guys",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "sourpuss"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "It Amused Me",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "trickster"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Griefer",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "bully"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "At Least I Admit It",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "blunt"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Knight in Sour Armor",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "folded",
+   "archetypes": [
+    "cynic"
+   ],
+   "gap": null,
+   "note": "the designer folded it into cynic (E-0215); it loses \"still fights for good\"; cynic + knight in shining armor says it"
+  },
+  {
+   "trope": "Sour Supporter",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "cynic"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Jade-Colored Glasses",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "jaded"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Actual Pacifist",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "reluctant hero"
+  },
+  {
+   "trope": "The Idealist",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "idealist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Dork Knight",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "blend",
+   "archetypes": [
+    "knight in shining armor",
+    "klutz"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Fettered",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "honor-bound"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Ideal Hero",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "knight in shining armor"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Incorruptible Pure Pureness",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "saint"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Messiah",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "saint"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Pollyanna",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "idealist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Reluctant Ruler",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "reluctant hero",
+   "note": "the leader variant (Dante, Kokomi, Alistair)"
+  },
+  {
+   "trope": "Cincinnatus",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "reluctant hero",
+   "note": "the leader variant"
+  },
+  {
+   "trope": "Doing It for the Art",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "aesthete",
+   "note": "weak"
+  },
+  {
+   "trope": "The Fundamentalist (fanatics)",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "zealot"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "General Ripper",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "blend",
+   "archetypes": [
+    "knight templar",
+    "paranoid"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "He Who Fights Monsters",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "vengeful"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Lawful Stupid",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "honor-bound"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "My Country, Right or Wrong",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "blind loyalist",
+   "note": "the patriot variant"
+  },
+  {
+   "trope": "Principles Zealot",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "knight templar"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Soulsaving Crusader",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "crusader"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Witch Hunter",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "crusader"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Will Not Tell a Lie",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "blunt"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Windmill Crusader",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "blend",
+   "archetypes": [
+    "idealist",
+    "paranoid"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Dry Crusader",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "blend",
+   "archetypes": [
+    "disciplinarian",
+    "zealot"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Totalitarian Utilitarian",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "knight templar"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Gentleman Snarker",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "blend",
+   "archetypes": [
+    "gentleman",
+    "deadpan snarker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Servile Snarker",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "blend",
+   "archetypes": [
+    "loyal retainer",
+    "deadpan snarker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Sarcastic Devotee",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "blend",
+   "archetypes": [
+    "loyal retainer",
+    "deadpan snarker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Stepford Snarker",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "blend",
+   "archetypes": [
+    "stepford smiler",
+    "deadpan snarker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Tall, Dark and Snarky",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "deadpan snarker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Silent Snarker",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "blend",
+   "archetypes": [
+    "kuudere",
+    "deadpan snarker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Sassy Secretary",
+   "index": "Virtue / Ego / Extraversion / Introversion / Jerk / Cynicism / Idealism / Fanatics / Snark",
+   "status": "covered",
+   "archetypes": [
+    "smug tease"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Beware the Nice Ones",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "sweetheart"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Suppressed Rage",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "blend",
+   "archetypes": [
+    "the stoic",
+    "vengeful"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Tranquil Fury",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "the stoic"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Cowardly Lion",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "folded",
+   "archetypes": [],
+   "gap": "scared but brave",
+   "note": "alias of coward (\"own skin first\"), the opposite of standing firm when it counts"
+  },
+  {
+   "trope": "Lovable Coward",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "coward"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The So-Called Coward",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "scared but brave"
+  },
+  {
+   "trope": "Cower Power",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "coward"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Literally Fearless",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "cool guy"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Not Afraid to Die",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "death seeker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Sunny Sunflower Disposition",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "deredere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Perpetual Smiler",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "stepford smiler"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Perpetual Frowner",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "grump"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Smug Smiler",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "smug"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Angst? What Angst?",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "tough survivor"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Broken Ace",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "blend",
+   "archetypes": [
+    "stepford smiler",
+    "perfectionist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Emo",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "shundere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Heartbroken Badass",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "haunted veteran"
+  },
+  {
+   "trope": "Hurting Hero",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "haunted veteran"
+  },
+  {
+   "trope": "Iron Woobie",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "tough survivor"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "It's All My Fault",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "penitent"
+  },
+  {
+   "trope": "Sad Clown",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "stepford smiler"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Survivor Guilt",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "haunted veteran",
+   "note": "shared with penitent"
+  },
+  {
+   "trope": "Wangst",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "shundere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Heroic Self-Deprecation",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "shrinking violet"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Talkative Loon",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "cloudcuckoolander"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Pyromaniac",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "loose cannon"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Mentally Disturbed",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "psycho"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Mad Dreamer",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "cloudcuckoolander"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Crazy Prepared",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "paranoid"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Properly Paranoid",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "paranoid"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Sticky Fingers",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "rogue"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Napoleon Delusion",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "chuunibyou"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Sociopathic Hero",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "heartless sellsword"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Creepy Cleanliness",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "perfectionist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Badass Bookworm",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "nerd"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Celibate Eccentric Genius",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "genius"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Chessmaster",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "schemer"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Ditzy Genius",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "blend",
+   "archetypes": [
+    "cloudcuckoolander",
+    "genius"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Evil Genius",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "blend",
+   "archetypes": [
+    "genius",
+    "affably evil"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Genius Bruiser",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "blend",
+   "archetypes": [
+    "genius",
+    "boisterous bruiser"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Genius Slob",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "blend",
+   "archetypes": [
+    "genius",
+    "slacker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Guile Hero",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "schemer"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Manipulative Bastard",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "manipulator"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Obfuscating Stupidity",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "blend",
+   "archetypes": [
+    "schemer",
+    "airhead"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Philosopher",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "zen master"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Smart Guy",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "genius"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Social Expert",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "smooth talker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Strategist",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "blend",
+   "archetypes": [
+    "genius",
+    "schemer"
+   ],
+   "gap": null,
+   "note": "considered; the pair says it"
+  },
+  {
+   "trope": "Street Smart",
+   "index": "Anger / Fear / Happiness / Sadness / Smile / Madness / Intelligence",
+   "status": "covered",
+   "archetypes": [
+    "tough survivor"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Driven by Envy",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "rival"
+  },
+  {
+   "trope": "Failure Knight",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "blind loyalist",
+   "note": "ATT defines it as embarrassing devotion to one person"
+  },
+  {
+   "trope": "For Science!",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "mad scientist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "I Just Want to Be Badass",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "earnest rookie"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "I Just Want to Be Beautiful",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "narcissist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "I Just Want to Be Free",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "free spirit",
+   "note": "weak"
+  },
+  {
+   "trope": "I Just Want to Be You",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "hero worshipper"
+  },
+  {
+   "trope": "Never Be Hurt Again",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "lone wolf"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Rich Boredom",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "blend",
+   "archetypes": [
+    "spoiled rich",
+    "thrill-seeker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Revenge",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "vengeful"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Undying Loyalty",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "loyal retainer"
+   ],
+   "gap": null,
+   "note": "the honourable kind; the conscience-surrendered kind is blind loyalist"
+  },
+  {
+   "trope": "Debt Detester",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "honor-bound"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Family Honor",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "honor-bound"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Wild Card",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "opportunist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Ambiguous Allegiance",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "opportunist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Champion",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "knight in shining armor"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Good Is Not Nice",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "blend",
+   "archetypes": [
+    "knight in shining armor",
+    "jerk"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Inspector Javert",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "blend",
+   "archetypes": [
+    "by-the-book",
+    "knight templar"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Noble Demon",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "blend",
+   "archetypes": [
+    "affably evil",
+    "honor-bound"
+   ],
+   "gap": null,
+   "note": "the designer removed it as a label (E-0215)"
+  },
+  {
+   "trope": "The Paladin",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "knight in shining armor"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Paragon",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "knight in shining armor"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Screw the Money, I Have Rules!",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "honor-bound"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Screw the Rules, I'm Doing What's Right!",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "blend",
+   "archetypes": [
+    "knight in shining armor",
+    "loose cannon"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Self-Proclaimed Knight",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "chuunibyou hero"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Think Nothing of It",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "nice guy"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Warrior Monk",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "blend",
+   "archetypes": [
+    "crusader",
+    "zen master"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Worthy Opponent",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "blend",
+   "archetypes": [
+    "proud warrior"
+   ],
+   "gap": "rival"
+  },
+  {
+   "trope": "Badass Pacifist",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "reluctant hero"
+  },
+  {
+   "trope": "Martial Pacifist",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "reluctant hero",
+   "note": "gentle giant is slow to anger, not opposed to fighting"
+  },
+  {
+   "trope": "Technical Pacifist",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "reluctant hero"
+  },
+  {
+   "trope": "Doesn't Like Guns",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "reluctant hero"
+  },
+  {
+   "trope": "The Hedonist",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "blend",
+   "archetypes": [
+    "lusty",
+    "laid-back"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Ethical Slut",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "lusty"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Really Gets Around",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "casanova"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Sex God",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "casanova"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Peeping Tom",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "lecher"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Dirty Old Monk",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "lecher"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "I Gave My Word",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "honor-bound"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Just Following Orders",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "folded",
+   "archetypes": [],
+   "gap": "blind loyalist",
+   "note": "\"good soldier\" is an alias of by-the-book (rules); obeying a person past conscience has no archetype"
+  },
+  {
+   "trope": "Lickspittle",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "flatterer"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Loyal to the Position",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "by-the-book"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "My Master, Right or Wrong",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "blend",
+   "archetypes": [
+    "loyal retainer",
+    "honor-bound"
+   ],
+   "gap": null,
+   "note": "obeys a cruel lord while hating it"
+  },
+  {
+   "trope": "Patriotic Fervor",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "zealot"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Sycophantic Servant",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "blend",
+   "archetypes": [
+    "flatterer"
+   ],
+   "gap": "blind loyalist"
+  },
+  {
+   "trope": "Yes-Man",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "flatterer"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Hachiko",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "inudere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Broken Hero",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "haunted veteran"
+  },
+  {
+   "trope": "I'm Not a Hero, I'm X",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "reluctant hero"
+  },
+  {
+   "trope": "Jumped At the Call",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "earnest rookie"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Unscrupulous Hero",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "ruthless pragmatist"
+  },
+  {
+   "trope": "Nominal Hero",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "mercenary professional"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Hero with an F In Good",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "klutz"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Classical Anti-Hero",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "blend",
+   "archetypes": [
+    "nervous wreck",
+    "shrinking violet"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Byronic Hero",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "blend",
+   "archetypes": [
+    "lone wolf",
+    "bad boy"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Empath",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "sweetheart"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Emotional Bruiser",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "blend",
+   "archetypes": [
+    "boisterous bruiser",
+    "mood swinger"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The McCoy",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "hot-blooded"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Straw Vulcan",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "kuudere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Tin Man",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "kuudere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Shell-Shocked Veteran",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "haunted veteran",
+   "note": "jaded is weariness, tough survivor shrugs it off; neither is the war that never ended"
+  },
+  {
+   "trope": "Big Brother Worship",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "folded",
+   "archetypes": [],
+   "gap": "hero worshipper"
+  },
+  {
+   "trope": "Hero Worshipper",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "folded",
+   "archetypes": [],
+   "gap": "hero worshipper",
+   "note": "alias of nerd; nerd reads as a hobby otaku"
+  },
+  {
+   "trope": "Like a God to Me",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "hero worshipper",
+   "note": "shared with blind loyalist"
+  },
+  {
+   "trope": "Even Heroes Have Heroes",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "hero worshipper"
+  },
+  {
+   "trope": "The Atoner",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "penitent"
+  },
+  {
+   "trope": "Must Make Amends",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "penitent"
+  },
+  {
+   "trope": "Redemption Quest",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "penitent"
+  },
+  {
+   "trope": "Reformed Criminal",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "penitent"
+  },
+  {
+   "trope": "Reformed but Rejected",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "penitent"
+  },
+  {
+   "trope": "The Penance",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "penitent"
+  },
+  {
+   "trope": "Retired Outlaw",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "penitent"
+  },
+  {
+   "trope": "Anti-Villain",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "blend",
+   "archetypes": [
+    "affably evil",
+    "knight templar"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Hidden Heart of Gold",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "blend",
+   "archetypes": [
+    "grump",
+    "nice guy"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Fool for Love",
+   "index": "Motivation / Knight in Shining / Pacifist / Perverts / Loyalty / Hero / Emotion / Internal Conflict / Admiration / Redemption",
+   "status": "covered",
+   "archetypes": [
+    "kekkondere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Professional Butt-Kisser",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "flatterer"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Jeeves",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "loyal retainer",
+    "consummate professional"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Praetorian Guard",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "blind loyalist"
+  },
+  {
+   "trope": "Legacy of Service",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "loyal retainer"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Bodyguard Crush",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "silent protector"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Leader",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "born leader",
+   "note": "daddy, big brother and the reliable one are cared-for or leaned-on, none takes charge"
+  },
+  {
+   "trope": "The Sneaky Guy",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "rogue"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Team Prima Donna",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "narcissist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Always Second Best",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "rival"
+  },
+  {
+   "trope": "Anything You Can Do I Can Do Better",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "rival"
+  },
+  {
+   "trope": "Benevolent Boss",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "born leader"
+  },
+  {
+   "trope": "Boisterous Weakling",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "paper tiger"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Bourgeois Bohemian",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "spoiled rich"
+   ],
+   "gap": "free spirit"
+  },
+  {
+   "trope": "The Caregiver",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "team mom/dad"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Captain Oblivious",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "airhead"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Cavalier Competitor",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "rival"
+  },
+  {
+   "trope": "Combat Pragmatist",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "ruthless pragmatist"
+  },
+  {
+   "trope": "The Comically Serious",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "the stoic"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Consummate Liar",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "two-faced"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Devil's Advocate",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "tease"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Doomed Defeatist",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "shundere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Etiquette Nazi",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "disciplinarian"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Gadfly",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "tease"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Glorious Leader",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "born leader",
+   "note": "the dark variant (with kamidere)"
+  },
+  {
+   "trope": "Heroic Wannabe",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "chuunibyou hero"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Holier Than Thou",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "snob",
+    "zealot"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Jester",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "trickster"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Jaded Washout",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "jaded"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Kindhearted Simpleton",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "innocent",
+    "airhead"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Kindhearted Cat Lover",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "sweetheart"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Large and In Charge",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "born leader"
+  },
+  {
+   "trope": "Lovable Nerd",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "nerd"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Lover Not a Fighter",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "reluctant hero"
+  },
+  {
+   "trope": "Mad Artist",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "aesthete"
+  },
+  {
+   "trope": "The Mad Hatter",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "cloudcuckoolander"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Malaproper",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "airhead"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Mr. Vice Guy",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "lusty",
+    "gambler"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Munchausen",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "braggart"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Naive Newcomer",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "rookie"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Napoleon",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "braggart",
+    "kamidere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "New Age Retro Hippie",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "free spirit"
+  },
+  {
+   "trope": "Non-Ironic Clown",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "joker"
+  },
+  {
+   "trope": "\"No Respect\" Guy",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "doormat"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Not Good with People",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "recluse"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Professional Slacker",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "slacker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Reasonable Authority Figure",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "born leader"
+  },
+  {
+   "trope": "Seemingly-Profound Fool",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "cloudcuckoolander"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Seen It All",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "jaded"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Stoner",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "laid-back"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Storyteller",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "showman"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Super Stoic Shopkeeper",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "the stoic"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Teetotaler",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "saint"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Terrifying Teammate",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "psycho"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Ubermensch",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "kamidere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Unflappable Guardian",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "cool guy"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Very Punchable Man",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "smug"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Wacky Guy",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "joker"
+  },
+  {
+   "trope": "Walking Disaster Area",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "klutz"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Wide-Eyed Idealist",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "idealist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Country Mouse",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "innocent"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Supporting Leader",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "born leader"
+  },
+  {
+   "trope": "The Kirk",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "hot-blooded"
+   ],
+   "gap": "born leader"
+  },
+  {
+   "trope": "The Spymaster",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "schemer"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Friendly Rivalry",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "rival"
+  },
+  {
+   "trope": "Vitriolic Best Buds",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "rival"
+  },
+  {
+   "trope": "Fair-Weather Friend",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "opportunist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "I'm Not Here to Make Friends",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "lone wolf"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Colonel Badass",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "born leader"
+  },
+  {
+   "trope": "Sergeant Rock",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "old hand",
+   "note": "also born leader; disciplinarian covers the shouting"
+  },
+  {
+   "trope": "Veteran Instructor",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "old hand"
+  },
+  {
+   "trope": "Returning War Vet",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "haunted veteran"
+  },
+  {
+   "trope": "Military Maverick",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "loose cannon",
+    "bad boy"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Neidermeyer",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "control freak",
+    "coward"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Cold Sniper",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "consummate professional"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Gung-Holier Than Thou",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "earnest rookie"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Sociopathic Soldier",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "psycho"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Phony Veteran",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "braggart"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Scrounger",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "rogue"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Four-Star Badass",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "born leader"
+  },
+  {
+   "trope": "Commanding Coolness",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "born leader"
+  },
+  {
+   "trope": "The Captain",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "born leader"
+  },
+  {
+   "trope": "The Men First",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "born leader"
+  },
+  {
+   "trope": "Insane Admiral",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "psycho"
+   ],
+   "gap": "born leader"
+  },
+  {
+   "trope": "Rebel Leader",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "born leader",
+   "note": "the designer turned down \"revolutionary\" (E-0215); the leading is the gap"
+  },
+  {
+   "trope": "War Is Glorious",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "blood knight"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Chronic Backstabbing Disorder",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "opportunist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Starscream",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "ambitious",
+   "note": "the second-in-command who means to take the throne"
+  },
+  {
+   "trope": "The Usurper",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "ambitious"
+  },
+  {
+   "trope": "Lovable Traitor",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "opportunist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Les Collaborateurs",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "opportunist"
+   ],
+   "gap": null,
+   "note": "a political role; the personality is the turncoat (opportunist alias)"
+  },
+  {
+   "trope": "The Quisling",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "opportunist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Mole",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "two-faced"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Reliable Traitor",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "opportunist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Big Brother Instinct",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "big brother"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Big Brother Bully",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "bully"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Knight Templar Big Brother",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "big brother",
+    "knight templar"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Dutiful Son",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "honor-bound",
+    "by-the-book"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Sibling Rivalry",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "rival"
+  },
+  {
+   "trope": "Annoying Younger Sibling",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "smug tease"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Always Someone Better",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "rival"
+  },
+  {
+   "trope": "Plucky Comic Relief",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "joker"
+  },
+  {
+   "trope": "Commander Contrarian",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "blunt"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Privileged Rival",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "rival"
+  },
+  {
+   "trope": "Born Detective",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "genius",
+    "know-it-all"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Warrior Poet",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "gentleman"
+   ],
+   "gap": "aesthete"
+  },
+  {
+   "trope": "Mad Oracle",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "cloudcuckoolander"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Drifter",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "free spirit",
+   "note": "lone wolf covers the quiet stranger"
+  },
+  {
+   "trope": "The Gunfighter Wannabe",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "earnest rookie",
+    "braggart"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Gunslinger",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "cool guy"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Meek Townsman",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "shrinking violet"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Preacher Man",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "zealot"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Hanging Judge",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "knight templar"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Stern Teacher",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "disciplinarian"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Apathetic Teacher",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "jaded"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Sadist Teacher",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "sadist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Hippie Teacher",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "free spirit"
+  },
+  {
+   "trope": "Idiot Hero",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "hot-blooded",
+    "airhead"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Stupid Good",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "idealist",
+    "airhead"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Closet Geek",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "nerd"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Shameless Self Promoter",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "showman"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Conscience",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "idealist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Grudging Thank You",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "tsundere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Hopeless Suitor",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "kekkondere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Insult Comic",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "jerk"
+   ],
+   "gap": "joker"
+  },
+  {
+   "trope": "Super Zeroes",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "chuunibyou hero"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Ladykiller in Love",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "casanova"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Loving Bully",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "tsundere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Belligerent Sexual Tension",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "tsundere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Faux Affably Evil",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "affably evil"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Magnificent Bastard",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "schemer"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Brute",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "dumb muscle"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Dragon",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "blind loyalist",
+   "note": "the villain's enforcer; loyal retainer covers the honourable one"
+  },
+  {
+   "trope": "Card-Carrying Villain",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "chuunibyou villain"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Laughably Evil",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "chuunibyou villain"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Sociopath",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "psycho"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Torture Technician",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "sadist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Visionary Villain",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "knight templar"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Noble Top Enforcer",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "loyal retainer",
+    "honor-bound"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Harmless Villain",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "paper tiger"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Psycho Ex-Girlfriend",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "yandere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Wicked Cultured",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "gentleman",
+    "affably evil"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Man of Wealth and Taste",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "gentleman",
+    "affably evil"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Evil Overlord",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "kamidere",
+    "control freak"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "The Social Darwinist",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "kamidere"
+   ],
+   "gap": "ruthless pragmatist"
+  },
+  {
+   "trope": "Minion with an F In Evil",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "klutz"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Halfhearted Henchman",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "missing",
+   "archetypes": [],
+   "gap": "reluctant hero"
+  },
+  {
+   "trope": "Villain with Good Publicity",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "two-faced"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Mister Danger",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "blood knight"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Sinister Minister",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "blend",
+   "archetypes": [
+    "zealot",
+    "schemer"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Trigger Happy",
+   "index": "Servant / Index Team / Characters As Device / Friendship / Military / Betrayal / Sibling / Foil / Western / Schoolteachers / Villains / misc",
+   "status": "covered",
+   "archetypes": [
+    "loose cannon"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Deredere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "deredere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Dorodere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "two-faced"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Hiyakasudere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "shameless flirt"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Goudere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "folded",
+   "archetypes": [
+    "control freak",
+    "kekkondere"
+   ],
+   "gap": null,
+   "note": "alias of earnest rookie, a misfile: goudere is the overbearing suitor who pushes lavish gestures; the pair says it"
+  },
+  {
+   "trope": "Ahodere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "airhead"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Megadere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "kekkondere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Onidere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "chuunibyou villain"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Sadodere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "sadist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Usodere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "two-faced"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Kamidere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "kamidere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Inudere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "inudere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Shundere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "shundere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Masodere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "masochist"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Erodere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "lecher"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Bakadere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "airhead"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Himedere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "himedere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Oujidere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "aloof prince"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Bodere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "tsundere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Undere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "doormat"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Darudere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "slacker"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Nemuidere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "nemuidere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Kanedere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "kanedere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Yottadere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "yottadere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Kekkondere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "kekkondere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Hajidere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "hajidere"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Oujoudere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "yamato nadeshiko"
+   ],
+   "gap": null
+  },
+  {
+   "trope": "Utsudere",
+   "index": "Dere types (no All The Tropes index: only Tsundere, Kuudere, Yandere, Dandere have pages; list from fictionhorizon.com's 20 and E-0215's Lingopie / TheSmartLocal lists)",
+   "status": "covered",
+   "archetypes": [
+    "shundere"
+   ],
+   "gap": null
+  }
+ ]
+}

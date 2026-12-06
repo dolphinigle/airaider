@@ -1,0 +1,756 @@
+{
+ "about": "Ranked gap proposals (strong, medium, weak), each with meaning, why no live archetype says it, the tropes (missing or folded in tropes.json) and characters (stretch fits in characters.json; alsoCharacters = the coordinator's second read) that need it. traits and temperament are Claude's suggestions for the pools and the art temperament field, not rulings.",
+ "proposals": [
+  {
+   "name": "born leader",
+   "tier": "strong",
+   "meaning": "Takes charge without being asked; people fall in behind them, and they carry the weight of every one.",
+   "notIs": "daddy and big brother (men only) protect and advise the young; the reliable one is leaned on; kamidere and control freak demand obedience. None takes command so that others want to follow.",
+   "tropeNames": "The Leader, A Father to His Men (now a daddy alias), The Captain, Colonel Badass, Commanding Coolness, Benevolent Boss",
+   "traits": [
+    "Brave",
+    "Proud",
+    "Gregarious",
+    "Honest"
+   ],
+   "temperament": "Defiant",
+   "gender": "any",
+   "tropes": [
+    "A Father to His Men",
+    "The Good King",
+    "The Leader",
+    "Benevolent Boss",
+    "Glorious Leader",
+    "Large and In Charge",
+    "Reasonable Authority Figure",
+    "Supporting Leader",
+    "Colonel Badass",
+    "Four-Star Badass",
+    "Commanding Coolness",
+    "The Captain",
+    "The Men First",
+    "Rebel Leader"
+   ],
+   "characters": [
+    "Amiya (Arknights)",
+    "SilverAsh (Arknights)",
+    "Siege (Arknights)",
+    "Theresa (Arknights)",
+    "Edelgard (Fire Emblem: Three Houses)",
+    "Beidou (Genshin Impact)",
+    "Mavuika (Genshin Impact)",
+    "Gyumao (Tokyo Afterschool Summoners)",
+    "Shepard (paragon) (Mass Effect 1-3)",
+    "Joker / Ren (Persona 5 Royal)"
+   ],
+   "alsoCharacters": [],
+   "evidence": {
+    "tropes": 14,
+    "characters": 10,
+    "alsoCharacters": 0
+   }
+  },
+  {
+   "name": "rival",
+   "tier": "strong",
+   "meaning": "Competitive to the bone; must win at everything and has one person they simply have to beat.",
+   "notIs": "tomboy holds the competitor alias but is woman-only and is about being one of the lads; proud warrior lives for glory, blood knight for the fight itself; braggart boasts. None is fixed on beating someone.",
+   "tropeNames": "The Rival, Competition Freak, Spirited Competitor (now a tomboy alias), Sore Loser, Always Second Best, Driven by Envy",
+   "traits": [
+    "Proud",
+    "Stubborn",
+    "Reckless",
+    "Wrathful"
+   ],
+   "temperament": "Defiant",
+   "gender": "any",
+   "tropes": [
+    "The Rival",
+    "Spirited Competitor",
+    "Competition Freak",
+    "Losing Is Worse Than Death",
+    "Sore Loser",
+    "Driven by Envy",
+    "Always Second Best",
+    "Anything You Can Do I Can Do Better",
+    "Cavalier Competitor",
+    "Friendly Rivalry",
+    "Vitriolic Best Buds",
+    "Sibling Rivalry",
+    "Always Someone Better",
+    "Privileged Rival"
+   ],
+   "characters": [
+    "Swire (Arknights)",
+    "Ferdinand (Fire Emblem: Three Houses)",
+    "Kengo (Tokyo Afterschool Summoners)",
+    "Goro Akechi (Persona 5 Royal)",
+    "Shinya Oda (Persona 5 Royal)"
+   ],
+   "alsoCharacters": [
+    "Leonie (Fire Emblem: Three Houses)"
+   ],
+   "evidence": {
+    "tropes": 14,
+    "characters": 5,
+    "alsoCharacters": 1
+   }
+  },
+  {
+   "name": "penitent",
+   "tier": "strong",
+   "meaning": "Carries a wrong they once did; works quietly to make up for it and never quite forgives themselves.",
+   "notIs": "honor-bound keeps an unbroken code (the opposite of having broken it); shundere is gloom without cause; death seeker no longer cares. Includes the self-loathing variant (hates what they are, e.g. Abomination).",
+   "tropeNames": "The Atoner, Must Make Amends, Guilt Complex, Redemption Quest, Reformed Criminal, It's All My Fault",
+   "traits": [
+    "Humble",
+    "Honest",
+    "Kind",
+    "Chaste"
+   ],
+   "temperament": "Resigned",
+   "caveat": "D-0616: a Persona is a nature, never an event from the past. Penitent is written as the present nature (guilt, making amends); the bio keeps what they did.",
+   "gender": "any",
+   "tropes": [
+    "Guilt Complex",
+    "It's All My Fault",
+    "The Atoner",
+    "Must Make Amends",
+    "Redemption Quest",
+    "Reformed Criminal",
+    "Reformed but Rejected",
+    "The Penance",
+    "Retired Outlaw"
+   ],
+   "characters": [
+    "Gilbert (Fire Emblem: Three Houses)",
+    "The Dark Urge (Baldur's Gate 3)",
+    "Blackwall (Dragon Age: Inquisition)",
+    "Mordin Solus (Mass Effect 1-3)",
+    "Thane Krios (Mass Effect 1-3)",
+    "Highwayman (Darkest Dungeon)",
+    "Abomination (Darkest Dungeon)"
+   ],
+   "alsoCharacters": [
+    "Gregor (Limbus Company)",
+    "Xiao (Genshin Impact)"
+   ],
+   "evidence": {
+    "tropes": 9,
+    "characters": 7,
+    "alsoCharacters": 2
+   }
+  },
+  {
+   "name": "haunted veteran",
+   "tier": "strong",
+   "meaning": "The war never ended for them; grim and steady, but old memories still catch them off guard.",
+   "notIs": "jaded is weariness, tough survivor shrugs hardship off, the stoic hides feeling by discipline; death seeker no longer cares. None carries the scars of what they saw.",
+   "tropeNames": "Shell-Shocked Veteran, Returning War Vet, Survivor Guilt, Broken Hero, Heartbroken Badass, Hurting Hero",
+   "traits": [
+    "Quiet",
+    "Cynical",
+    "Calm",
+    "Brave"
+   ],
+   "temperament": "Enduring",
+   "caveat": "Same D-0616 note as penitent: the nature (haunted), not the event.",
+   "gender": "any",
+   "tropes": [
+    "Dad the Veteran",
+    "Heartbroken Badass",
+    "Hurting Hero",
+    "Survivor Guilt",
+    "Broken Hero",
+    "Shell-Shocked Veteran",
+    "Returning War Vet"
+   ],
+   "characters": [
+    "Gregor (Limbus Company)",
+    "Old G Corp. Head Manager (Gregor ID) (Limbus Company)",
+    "Dimitri (Fire Emblem: Three Houses)",
+    "Xiao (Genshin Impact)",
+    "Loghain (Dragon Age: Origins)",
+    "Cullen (Dragon Age: Inquisition)",
+    "Man-at-Arms (Darkest Dungeon)"
+   ],
+   "alsoCharacters": [],
+   "evidence": {
+    "tropes": 7,
+    "characters": 7,
+    "alsoCharacters": 0
+   }
+  },
+  {
+   "name": "blind loyalist",
+   "tier": "strong",
+   "meaning": "Gives their leader total obedience; the boss's word is their conscience, and they do whatever is asked without a second thought.",
+   "notIs": "loyal retainer is solemn devotion with its own honour; by-the-book follows rules and orders, not a person; inudere is a puppy's affection; flatterer fawns for advantage. The surrendered conscience is the missing part.",
+   "tropeNames": "Psycho Supporter, Just Following Orders (now under by-the-book's good soldier alias), My Country Right or Wrong, The Dragon, Praetorian Guard, Corporate Samurai, Failure Knight",
+   "traits": [
+    "Zealous",
+    "Humble",
+    "Cruel",
+    "Diligent"
+   ],
+   "temperament": "Devoted",
+   "caveat": "The designer's own example (Heishou Pack, Limbus Company).",
+   "gender": "any",
+   "tropes": [
+    "Psycho Supporter",
+    "Corporate Samurai",
+    "My Country, Right or Wrong",
+    "Failure Knight",
+    "Just Following Orders",
+    "Praetorian Guard",
+    "The Dragon"
+   ],
+   "characters": [
+    "Heishou Pack - Mao Branch (Faust, Ryōshū, Outis IDs) (Limbus Company)",
+    "Heishou Pack - You Branch (Heathcliff, Sinclair IDs) (Limbus Company)",
+    "Heishou Pack - Si Branch (Meursault, Gregor, Rodion IDs) (Limbus Company)",
+    "Gravel (Arknights)",
+    "Kujou Sara (Genshin Impact)"
+   ],
+   "alsoCharacters": [],
+   "evidence": {
+    "tropes": 7,
+    "characters": 5,
+    "alsoCharacters": 0
+   }
+  },
+  {
+   "name": "reluctant hero",
+   "tier": "medium",
+   "meaning": "Never wanted this fight or this job; would rather be anywhere else, but steps up when it matters.",
+   "notIs": "coward runs (own skin first); nervous wreck is anxious, not unwilling; gentle giant is slow to anger, not opposed to fighting; saint is serene. Covers the pacifist who fights only when they must and the leader who never wanted command.",
+   "tropeNames": "I Just Want to Be Normal, Reluctant Warrior, Martial Pacifist, Actual Pacifist, Reluctant Ruler, Halfhearted Henchman, Lover Not a Fighter",
+   "traits": [
+    "Kind",
+    "Craven",
+    "Patient",
+    "Temperate"
+   ],
+   "temperament": "Resigned",
+   "gender": "any",
+   "tropes": [
+    "I Just Want to Be Normal",
+    "Actual Pacifist",
+    "Reluctant Ruler",
+    "Cincinnatus",
+    "Badass Pacifist",
+    "Martial Pacifist",
+    "Technical Pacifist",
+    "Doesn't Like Guns",
+    "I'm Not a Hero, I'm X",
+    "Lover Not a Fighter",
+    "Halfhearted Henchman"
+   ],
+   "characters": [
+    "Dante (Limbus Company)",
+    "Kokomi (Genshin Impact)"
+   ],
+   "alsoCharacters": [
+    "Linhardt (Fire Emblem: Three Houses)",
+    "Alistair (Dragon Age: Origins)"
+   ],
+   "evidence": {
+    "tropes": 11,
+    "characters": 2,
+    "alsoCharacters": 2
+   }
+  },
+  {
+   "name": "ambitious",
+   "tier": "medium",
+   "meaning": "Hungry to rise; every job, friend and favour is a rung on the ladder to the top.",
+   "notIs": "kamidere is already sure they are on top; schemer plots but need not climb; opportunist follows the winner rather than becoming one; showman wants applause, not power.",
+   "tropeNames": "Ambition Is Evil, The Starscream, The Usurper, Bastard Understudy, Lady Macbeth (half), Self-Made Man (half)",
+   "traits": [
+    "Greedy",
+    "Proud",
+    "Diligent",
+    "Deceitful"
+   ],
+   "temperament": "Schemer",
+   "gender": "any",
+   "tropes": [
+    "Bastard Understudy",
+    "Ambition Is Evil",
+    "The Starscream",
+    "The Usurper"
+   ],
+   "characters": [
+    "Gale (Baldur's Gate 3)",
+    "Minthara (Baldur's Gate 3)",
+    "Sae Niijima (Persona 5 Royal)"
+   ],
+   "alsoCharacters": [
+    "SilverAsh (Arknights)",
+    "Edelgard (Fire Emblem: Three Houses)",
+    "Ningguang (Genshin Impact)",
+    "Vivienne (Dragon Age: Inquisition)"
+   ],
+   "evidence": {
+    "tropes": 4,
+    "characters": 3,
+    "alsoCharacters": 4
+   }
+  },
+  {
+   "name": "hero worshipper",
+   "tier": "medium",
+   "meaning": "Idolises someone they look up to, copies them, and lights up at a word of praise from them.",
+   "notIs": "nerd holds it as an alias but reads as a hobby otaku; inudere is puppy affection for anyone kind; blind loyalist obeys, the worshipper admires. A merc who idolises the leader is a natural fit for the game.",
+   "tropeNames": "Hero Worshipper and Big Brother Worship (now nerd aliases), Fan Boy, Ascended Fanboy, Like a God to Me, I Just Want to Be You",
+   "traits": [
+    "Humble",
+    "Zealous",
+    "Gregarious"
+   ],
+   "temperament": "Devoted",
+   "splitOutOf": "nerd",
+   "gender": "any",
+   "tropes": [
+    "Ascended Fanboy",
+    "Converted Fanboy",
+    "Promoted Fanboy",
+    "I Just Want to Be You",
+    "Big Brother Worship",
+    "Hero Worshipper",
+    "Like a God to Me",
+    "Even Heroes Have Heroes"
+   ],
+   "characters": [
+    "Leonie (Fire Emblem: Three Houses)",
+    "Yuuki Mishima (Persona 5 Royal)"
+   ],
+   "alsoCharacters": [
+    "Don Quixote (Limbus Company)",
+    "Alois (Fire Emblem: Three Houses)"
+   ],
+   "evidence": {
+    "tropes": 8,
+    "characters": 2,
+    "alsoCharacters": 2
+   }
+  },
+  {
+   "name": "joker",
+   "tier": "medium",
+   "meaning": "Always cracking jokes and terrible puns; clowns around to keep everyone laughing, even at the worst moments.",
+   "notIs": "trickster holds class clown as an alias but pranks and outwits; deadpan snarker is dry; showman wants applause; genki is energy. The goofy, self-mocking joker has no home.",
+   "tropeNames": "Class Clown (now a trickster alias), Plucky Comic Relief, Wacky Guy, The Idiot From Osaka, Non-Ironic Clown",
+   "traits": [
+    "Gregarious",
+    "Fickle",
+    "Kind"
+   ],
+   "temperament": "Cheerful survivor",
+   "splitOutOf": "trickster",
+   "gender": "any",
+   "tropes": [
+    "Class Clown",
+    "The Idiot From Osaka",
+    "Non-Ironic Clown",
+    "Wacky Guy",
+    "Plucky Comic Relief"
+   ],
+   "characters": [
+    "Alois (Fire Emblem: Three Houses)",
+    "Cyno (Genshin Impact)",
+    "Alistair (Dragon Age: Origins)"
+   ],
+   "alsoCharacters": [],
+   "evidence": {
+    "tropes": 5,
+    "characters": 3,
+    "alsoCharacters": 0
+   }
+  },
+  {
+   "name": "old hand",
+   "tier": "weak",
+   "meaning": "Seasoned veteran who teaches the young ones the hard way and is quietly proud when they grow.",
+   "notIs": "big brother (alias mentor) and daddy are men's words; onee-san teases; zen master is serene, disciplinarian demands order, curmudgeon complains. Only a woman or an old teacher lacks a home, so it may be fixed instead by making big brother any gender.",
+   "tropeNames": "Mentor Archetype and The Obi-Wan (now under big brother's mentor alias), Old Soldier, Sergeant Rock, Veteran Instructor, Sink-or-Swim Mentor, Retired Badass",
+   "traits": [
+    "Patient",
+    "Diligent",
+    "Calm"
+   ],
+   "temperament": "Enduring",
+   "gender": "any",
+   "tropes": [
+    "Sensei for Scoundrels",
+    "The Obi-Wan",
+    "Mentor Archetype",
+    "Old Soldier",
+    "Retired Badass",
+    "Cool Teacher",
+    "Sink-or-Swim Mentor",
+    "Sergeant Rock",
+    "Veteran Instructor"
+   ],
+   "characters": [
+    "Jaheira (Baldur's Gate 3)"
+   ],
+   "alsoCharacters": [
+    "Vergilius (Limbus Company)"
+   ],
+   "evidence": {
+    "tropes": 9,
+    "characters": 1,
+    "alsoCharacters": 1
+   }
+  },
+  {
+   "name": "ruthless pragmatist",
+   "tier": "weak",
+   "meaning": "Does whatever works; mercy, honour and rules come second to getting it done.",
+   "notIs": "knight templar needs a righteous creed; heartless sellsword works for coin; consummate professional is unemotional but follows the contract; schemer plots. Close to heartless sellsword + consummate professional, hence weak.",
+   "tropeNames": "Combat Pragmatist, Unscrupulous Hero, The Unfettered",
+   "traits": [
+    "Cruel",
+    "Calm",
+    "Cynical",
+    "Deceitful"
+   ],
+   "temperament": "Cold",
+   "gender": "any",
+   "tropes": [
+    "The Unfettered",
+    "Unscrupulous Hero",
+    "Combat Pragmatist"
+   ],
+   "characters": [
+    "Shepard (renegade) (Mass Effect 1-3)"
+   ],
+   "alsoCharacters": [
+    "Minthara (Baldur's Gate 3)"
+   ],
+   "evidence": {
+    "tropes": 3,
+    "characters": 1,
+    "alsoCharacters": 1
+   }
+  },
+  {
+   "name": "free spirit",
+   "tier": "weak",
+   "meaning": "Goes where the wind blows; hates ties, rules and cages, and lives for being free.",
+   "notIs": "laid-back is calm sloth, thrill-seeker chases the rush, lone wolf distrusts people, bad boy (man-only) defies rules. Partly expressible as laid-back + thrill-seeker, hence weak.",
+   "tropeNames": "The Drifter, New Age Retro Hippie, I Just Want to Be Free, Rebellious Spirit, Granola Girl",
+   "traits": [
+    "Fickle",
+    "Reckless",
+    "Gregarious"
+   ],
+   "temperament": "Cheerful survivor",
+   "gender": "any",
+   "tropes": [
+    "Granola Girl",
+    "Rebellious Spirit",
+    "I Just Want to Be Free",
+    "New Age Retro Hippie",
+    "The Drifter",
+    "Hippie Teacher"
+   ],
+   "characters": [
+    "Ling (Arknights)",
+    "Venti (Genshin Impact)",
+    "Kazuha (Genshin Impact)"
+   ],
+   "alsoCharacters": [],
+   "evidence": {
+    "tropes": 6,
+    "characters": 3,
+    "alsoCharacters": 0
+   }
+  },
+  {
+   "name": "aesthete",
+   "tier": "weak",
+   "meaning": "Lives for beauty; judges every person, meal and fight by whether it is beautiful.",
+   "notIs": "narcissist loves their own reflection, snob looks down on people, obsessive is fixed on any one thing. Borderline: close to a hobby, which D-0616 keeps out of a Persona.",
+   "tropeNames": "Doing It for the Art, Mad Artist, Starving Artist, Warrior Poet (half)",
+   "traits": [
+    "Proud",
+    "Fickle",
+    "Temperate"
+   ],
+   "temperament": "Dramatic",
+   "gender": "any",
+   "tropes": [
+    "Starving Artist",
+    "Doing It for the Art",
+    "Mad Artist"
+   ],
+   "characters": [
+    "Ryōshū (Limbus Company)",
+    "Dusk (Arknights)",
+    "Kaveh (Genshin Impact)"
+   ],
+   "alsoCharacters": [
+    "Yusuke Kitagawa (Persona 5 Royal)"
+   ],
+   "evidence": {
+    "tropes": 3,
+    "characters": 3,
+    "alsoCharacters": 1
+   }
+  }
+ ],
+ "consideredNotProposed": [
+  {
+   "name": "scared but brave",
+   "why": "Cowardly Lion, The So-Called Coward, Unlikely Hero; folded as a coward alias, and coward means the opposite (own skin first). Once reluctant hero exists, nervous wreck + reluctant hero says it; split it out only if the designer wants the comic coward-who-rises on its own. Evidence: Sinclair (Limbus).",
+   "tropes": [
+    "Unlikely Hero",
+    "Cowardly Lion",
+    "The So-Called Coward"
+   ],
+   "characters": [
+    "Sinclair (Limbus Company)"
+   ]
+  },
+  {
+   "name": "chatterbox",
+   "why": "Motor Mouth, Cannot Keep a Secret, Gossipy Hens. E-0215 cut gossip as a habit; no cast member needed it.",
+   "tropes": [
+    "Gossipy Hens",
+    "Cannot Keep a Secret",
+    "Motor Mouth"
+   ],
+   "characters": []
+  },
+  {
+   "name": "good soldier",
+   "why": "Alias of by-the-book, whose own meaning (follows orders and rules to the letter) covers it; the person-loyal kind is blind loyalist.",
+   "tropes": [],
+   "characters": []
+  },
+  {
+   "name": "dutiful heir",
+   "why": "Heir duty (Petra, Ingrid, Hong Lu, Edelgard in part): honor-bound covers it.",
+   "tropes": [],
+   "characters": []
+  },
+  {
+   "name": "strategist",
+   "why": "The Strategist, The Chessmaster, Guile Hero: genius + schemer says it.",
+   "tropes": [],
+   "characters": []
+  },
+  {
+   "name": "prude",
+   "why": "Sour Prudes, Holier Than Thou, Dry Crusader: disciplinarian + zealot says it.",
+   "tropes": [],
+   "characters": []
+  },
+  {
+   "name": "determinator",
+   "why": "Alias of earnest rookie (green); a veteran who never gives up is obsessive + tough survivor.",
+   "tropes": [],
+   "characters": []
+  },
+  {
+   "name": "hedonist",
+   "why": "The Hedonist, Life of the Party, Big Fun: lusty, drunkard, foodie, boisterous bruiser and genki cover it in pairs.",
+   "tropes": [],
+   "characters": []
+  },
+  {
+   "name": "envious",
+   "why": "Green-Eyed Monster, Driven by Envy: rival (for a person) and yandere (for a lover) cover it.",
+   "tropes": [],
+   "characters": []
+  },
+  {
+   "name": "big kid / revolutionary",
+   "why": "The designer turned both down in E-0215; Man Child is genki + airhead, Rebel Leader goes to born leader.",
+   "tropes": [],
+   "characters": []
+  }
+ ],
+ "aliasSplitOuts": [
+  {
+   "alias": "class clown",
+   "under": "trickster",
+   "to": "joker",
+   "why": "trickster pranks and outwits; the class clown clowns for laughs"
+  },
+  {
+   "alias": "hero worshipper (and fanboy, fangirl, starstruck fan)",
+   "under": "nerd",
+   "to": "hero worshipper",
+   "why": "nerd reads as a hobby otaku"
+  },
+  {
+   "alias": "cowardly lion",
+   "under": "coward",
+   "to": "nervous wreck + reluctant hero (blend), or its own \"scared but brave\"",
+   "why": "coward is \"own skin first\", the cowardly lion stands firm when it counts"
+  },
+  {
+   "alias": "spirited competitor",
+   "under": "tomboy",
+   "to": "rival",
+   "why": "tomboy is woman-only; a competitive man has no archetype"
+  },
+  {
+   "alias": "a father to his men",
+   "under": "daddy",
+   "to": "born leader",
+   "why": "daddy protects the young; the trope is a commander"
+  },
+  {
+   "alias": "mentor",
+   "under": "big brother",
+   "to": "old hand (or make big brother any gender)",
+   "why": "big brother is man-only"
+  },
+  {
+   "alias": "good soldier",
+   "under": "by-the-book",
+   "to": "stay",
+   "why": "by-the-book covers it; noted because the designer named it"
+  },
+  {
+   "alias": "goudere",
+   "under": "earnest rookie",
+   "to": "drop the alias",
+   "why": "misfiled: goudere is the overbearing suitor, not an eager rookie"
+  },
+  {
+   "alias": "absent-minded professor",
+   "under": "mad scientist",
+   "to": "drop the alias",
+   "why": "misfiled: scatterbrained, not reckless; genius + cloudcuckoolander says it"
+  },
+  {
+   "alias": "fatalist",
+   "under": "death seeker",
+   "to": "drop the alias",
+   "why": "misfiled: The Fatalist believes everything is destined, not that they do not care to live"
+  },
+  {
+   "alias": "the determinator",
+   "under": "earnest rookie",
+   "to": "stay",
+   "why": "only the green version fits; obsessive + tough survivor covers the rest"
+  },
+  {
+   "alias": "knight in sour armor",
+   "under": "cynic",
+   "to": "stay (the designer's ruling)",
+   "why": "loses \"still fights for good\"; cynic + knight in shining armor says it"
+  }
+ ],
+ "mergeCandidates": [
+  {
+   "pair": [
+    "lecher",
+    "lusty"
+   ],
+   "why": "\"flirty, shameless, ogles everyone\" vs \"bawdy, frank, enjoys pleasure loudly\": one archetype in two moods. Neither ruled by the designer."
+  },
+  {
+   "pair": [
+    "grump",
+    "curmudgeon",
+    "sourpuss"
+   ],
+   "why": "three complainers: grump (gruff, never lets you down), curmudgeon (crotchety, long-winded, wiser than they look), sourpuss (finds fault in every kindness). The designer ruled \"grump good\"; curmudgeon or sourpuss could fold into it."
+  },
+  {
+   "pair": [
+    "kuudere",
+    "the stoic"
+   ],
+   "why": "\"cool, blunt, unreadable; care in quiet deeds\" vs \"grave, disciplined, silent; feels deeply, shows nothing\". The most-used pair in the cast map (the stoic 22, kuudere 15). Unruled."
+  },
+  {
+   "pair": [
+    "dandere",
+    "shrinking violet"
+   ],
+   "why": "\"silent and shy with strangers, warm once they trust you\" vs \"timid, self-effacing, tries to vanish\". Unruled; dandere was never picked in 314 characters."
+  },
+  {
+   "pair": [
+    "himedere",
+    "spoiled rich"
+   ],
+   "why": "\"spoiled, expects to be treated like royalty\" (woman) vs \"pampered heir who never heard no\" (any). The designer added spoiled rich; himedere was never picked."
+  },
+  {
+   "pair": [
+    "braggart",
+    "paper tiger"
+   ],
+   "why": "\"boasts, then vanishes when the fighting starts\" vs \"loud and threatening until someone calls their bluff\". The designer ruled braggart good; paper tiger was never picked."
+  },
+  {
+   "pair": [
+    "slacker",
+    "laid-back",
+    "nemuidere"
+   ],
+   "why": "three lazy ones. The designer ruled slacker good; laid-back (relaxed, carefree) is the calm, not lazy, one, so the clearer merge is nemuidere into slacker."
+  },
+  {
+   "pair": [
+    "zealot",
+    "crusader"
+   ],
+   "why": "\"faith answers every question\" vs \"carries their creed into battle, sword first\". Close; unruled."
+  },
+  {
+   "pair": [
+    "deredere",
+    "sweetheart"
+   ],
+   "why": "\"openly affectionate and easygoing with everyone\" vs \"soft, forgiving, kind, stubborn about protecting\". Close; unruled."
+  },
+  {
+   "pair": [
+    "chuunibyou",
+    "chuunibyou hero",
+    "chuunibyou villain"
+   ],
+   "why": "one archetype in three costumes; chuunibyou villain was never picked."
+  }
+ ],
+ "pairsTheDesignerKept": [
+  "smug tease / tease (\"smug tease keep, add tease\")",
+  "rookie / earnest rookie (\"keep both\")",
+  "foodie / glutton (\"glutton good\")",
+  "heartless sellsword / mercenary professional / consummate professional (each kept)",
+  "cynic / jaded (\"jaded add\")",
+  "schemer / manipulator (kept apart in the first split)"
+ ],
+ "neverPicked": [
+  "affably evil",
+  "bad boy",
+  "bully",
+  "chuunibyou villain",
+  "control freak",
+  "curmudgeon",
+  "dandere",
+  "doormat",
+  "dumb muscle",
+  "freeloader",
+  "gyaru",
+  "himedere",
+  "lecher",
+  "opportunist",
+  "paper tiger",
+  "rookie",
+  "secret pervert",
+  "sourpuss",
+  "spendthrift",
+  "yandere",
+  "yottadere"
+ ]
+}
