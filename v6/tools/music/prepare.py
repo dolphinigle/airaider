@@ -103,8 +103,11 @@ def get_source(track, cache):
         ".wav" if urlsplit(track["download"]).path.lower().endswith(".wav") else ".mp3")
     path = cache / (track["id"] + ext)
     if not path.is_file():
+        # Buckley's library serves downloads to identified clients.
+        host = urlsplit(track["download"]).hostname
+        agent = "Airaider-Music-Authoring/1.0" if host in {"scottbuckley.com.au", "www.scottbuckley.com.au"} else "Mozilla/5.0"
         request = urllib.request.Request(track["download"], headers={
-            "User-Agent": "Mozilla/5.0", "Referer": track["source"]})
+            "User-Agent": agent, "Referer": track["source"]})
         with tempfile.NamedTemporaryFile(dir=cache, delete=False) as tmp:
             pending = Path(tmp.name)
         try:
