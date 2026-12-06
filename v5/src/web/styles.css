@@ -237,6 +237,7 @@ img.cell { -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000
 .al-bar select { margin-left: 6px; background: var(--bg); color: var(--ink); border: 1px solid var(--edge); border-radius: 4px; padding: 2px 4px; font-size: 13.5px; }
 .al-totals { font-size: 13.5px; padding: 6px 10px; margin-bottom: 8px; background: var(--brass-soft); border: 1px solid var(--line); border-radius: 6px; }
 .al-totals b { color: var(--brass); margin-right: 4px; }
+.al-reset { margin-left: auto; display: flex; align-items: center; gap: 6px; }
 .al-empty { color: var(--muted); font-size: 15px; text-align: center; padding: 24px 0; }
 .al-scroll { flex: 1; min-height: 0; overflow: auto; border: 1px solid var(--line); border-radius: 6px; }
 .al-table { width: 100%; border-collapse: collapse; font-size: 13px; }

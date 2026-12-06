@@ -33,3 +33,7 @@ export async function proxyHistory(base = '/ai', n = 200): Promise<AiCallRecord[
     return r.ok && Array.isArray(j) ? (j as AiCallRecord[]) : null;
   } catch { return null; }
 }
+/** empty the log (DELETE /ai/log); false when the proxy is down or older than the route (restart npm run gui) */
+export async function proxyResetLog(base = '/ai'): Promise<boolean> {
+  try { return (await fetch(`${base}/log`, { method: 'DELETE' })).ok; } catch { return false; }
+}

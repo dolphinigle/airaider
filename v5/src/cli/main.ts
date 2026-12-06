@@ -50,7 +50,7 @@ const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--save
        cli use <n> on <k>                    use consumable n of \`inv\` on its target k (as listed by \`inv n\`)
        cli slots [save <n> [name...] [yes] | load <n> | del <n> [yes]]   the save slots (FT-060, the GUI's): list them, save the game to slot n (yes: overwrite),
                                              load slot n as the game (it replaces the --save file), delete one (yes: confirm); files beside the save (saves/slot.N.json)
-       cli ailog [--n 20] [--full] [--provider haiku]   the AI call log (saves/ai-calls.jsonl)
+       cli ailog [--n 20] [--full] [--provider haiku] [--reset]   the AI call log (saves/ai-calls.jsonl); --reset empties it
        cli prompts [--seed 7]                render one prompt of each AI call kind to test/prompts/*.txt
        any command: --save path (default saves/cli.json) · --ai off|luna|sonnet|haiku|codex-luna|codex-sol (default off: the AI answers after each step)
                     · --fights full (print every action with its reason tags; by default a fight prints its start, the clock, who falls and its result table)`;

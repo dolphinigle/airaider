@@ -1,5 +1,6 @@
 // The AI log (designer 2026-10-26: AI query/response log, as v3's AI ledger): every call in saves/ai-calls.jsonl, newest first, the calls
-// in flight on top; each row opens to its SYSTEM, USER and RAW answer. Text parity: `npm run -s cli -- ailog [--full]` reads the same file.
+// in flight on top; each row opens to its SYSTEM, USER and RAW answer. By default only this session's calls (since the tab opened; designer
+// 2026-12-06), and Reset empties the log (the proxy keeps one old copy). Text parity: `npm run -s cli -- ailog [--full]` reads the same file.
 // Ported from v4 (src/web/ai-log.tsx).
 import { Fragment, useEffect, useState } from 'react';
 import type { GuiAi } from '../ai/browser';
@@ -23,7 +24,9 @@ export function AiLog({ ai, onClose }: { ai: GuiAi; onClose: () => void }) {
   const [recs, setRecs] = useState<AiCallRecord[] | null | undefined>(undefined); // undefined: loading; null: the proxy is down or older than the GET /ai/log route
   const [n, setN] = useState<number>(200);
   const [kind, setKind] = useState('');
-  const [mine, setMine] = useState(false);
+  const [mine, setMine] = useState(true);
+  const [ask, setAsk] = useState<'' | 'confirm' | 'failed'>(''); // Reset asks once before it empties the log
+  const [cleared, setCleared] = useState(0);
   const [open, setOpen] = useState<ReadonlySet<string>>(new Set());
   const [, tick] = useState(0);
   const running = ai.running;
@@ -32,7 +35,7 @@ export function AiLog({ ai, onClose }: { ai: GuiAi; onClose: () => void }) {
     let live = true;
     void ai.history(n).then(r => { if (live) setRecs(r); });
     return () => { live = false; };
-  }, [ai, n, ai.logged]);
+  }, [ai, n, ai.logged, cleared]);
   useEffect(() => { // the running rows' elapsed seconds
     if (!running.length) return;
     const t = setInterval(() => tick(x => x + 1), 1000);
@@ -44,6 +47,10 @@ export function AiLog({ ai, onClose }: { ai: GuiAi; onClose: () => void }) {
   const shown = all.filter(r => (!kind || r.kind === kind) && (!mine || r.at >= ai.since));
   const run = running.filter(r => !kind || r.kind === kind);
   const t = logTotals(shown);
+  const reset = (): void => {
+    if (ask !== 'confirm') { setAsk('confirm'); return; }
+    void ai.resetLog().then(ok => { setAsk(ok ? '' : 'failed'); if (ok) { setOpen(new Set()); setCleared(c => c + 1); } });
+  };
   const flip = (k: string): void => setOpen(s => { const x = new Set(s); if (x.has(k)) x.delete(k); else x.add(k); return x; });
 
   return (
@@ -55,12 +62,18 @@ export function AiLog({ ai, onClose }: { ai: GuiAi; onClose: () => void }) {
             {kinds.map(k => <option key={k} value={k}>{k}</option>)}
           </select></label>
           <label>Calls <select value={mine ? 'mine' : 'all'} onChange={e => setMine(e.target.value === 'mine')}>
+            <option value="mine">this session</option>
             <option value="all">all logged</option>
-            <option value="mine">since this page opened</option>
           </select></label>
           <label>Last <select value={n} onChange={e => setN(Number(e.target.value))}>
             {SIZES.map(s => <option key={s} value={s}>{s}</option>)}
           </select></label>
+          <span className="al-reset">
+            {ask === 'confirm' && <span>Delete every logged call? </span>}
+            {ask === 'failed' && <span className="al-fail">The AI proxy could not reset (restart npm run gui). </span>}
+            <button type="button" className="btn small" data-testid="ai-log-reset" onClick={reset}>{ask === 'confirm' ? 'Yes, reset' : '🗑 Reset log'}</button>
+            {ask === 'confirm' && <button type="button" className="btn small" onClick={() => setAsk('')}>Keep</button>}
+          </span>
         </div>
         <div className="al-totals">
           <b>Totals</b> {t.calls} call{t.calls === 1 ? '' : 's'} · {t.tokensIn.toLocaleString()} in / {t.tokensOut.toLocaleString()} out tokens
@@ -71,7 +84,7 @@ export function AiLog({ ai, onClose }: { ai: GuiAi; onClose: () => void }) {
         </div>
         {recs === undefined && !run.length && <p className="al-empty">Reading the log…</p>}
         {recs !== undefined && !shown.length && !run.length && (
-          <p className="al-empty">No AI calls yet{kind || mine ? ' that match' : ''}. AI proxy: {recs === null ? 'not answering the log (start or restart npm run gui)' : 'up'}.</p>
+          <p className="al-empty">No AI calls yet{kind ? ' that match' : mine ? ' this session (Calls: all logged shows older ones)' : ''}. AI proxy: {recs === null ? 'not answering the log (start or restart npm run gui)' : 'up'}.</p>
         )}
         {(shown.length > 0 || run.length > 0) && (
           <div className="al-scroll">

@@ -4,6 +4,7 @@
 //   POST /ai/chat  { prompt, model, provider? } → { text, tokensIn, tokensOut, model?, listUsd? } (one OpenAI call, or one claude call)
 //   POST /ai/log   an AiCallRecord → appended to saves/ai-calls.jsonl
 //   GET  /ai/log?n=N → the last N records (default 200, at most 1000), newest first (the GUI's AI log)
+//   DELETE /ai/log → { ok, moved }: empties the log (designer 2026-12-06); the calls move to saves/ai-calls.old.jsonl, the one copy kept
 //   POST /ai/crash a GUI crash report (error, stack, screen, the saves) → appended to saves/crashes.jsonl, for Claude to read
 //   POST /ai/art/start { input: ArtInput, part?: 'look' | 'lookonly' | 'sprites' | 'splash', current?: { art, look }, set?: string } → { job }: one unit art regenerate (D-1215,
 //        server/unitart.ts; one at a time, about 3 minutes); part: D-1103 point 915's two buttons (the merc's kept art and look in current;
@@ -21,7 +22,7 @@ import { fileURLToPath } from 'node:url';
 import { P } from '../src/engine/params';
 import { callOpenai } from '../src/ai/openai';
 import { callClaude, claudeBin } from '../src/ai/claude';
-import { loadKey, logToFile, tailLog } from '../src/ai/node';
+import { loadKey, logToFile, resetLog, tailLog } from '../src/ai/node';
 import { callCodex, codexBin } from '../src/ai/codex';
 import { PROVIDERS, isClaudeProvider, isCodexProvider, isProvider } from '../src/ai/providers';
 import type { AiCallRecord, AiPrompt } from '../src/ai/types';
@@ -77,6 +78,7 @@ createServer(async (req, res) => {
       const q = new URL(req.url, 'http://x').searchParams.get('n'), n = q ? Number(q) : 200;
       return send(res, 200, tailLog(Number.isFinite(n) ? Math.min(1000, Math.max(1, Math.floor(n))) : 200).reverse());
     }
+    if (req.method === 'DELETE' && req.url === '/ai/log') return send(res, 200, { ok: true, moved: resetLog() });
     if (req.method === 'POST' && req.url === '/ai/log') { logToFile(JSON.parse(await body(req)) as AiCallRecord); return send(res, 200, { ok: true }); }
     if (req.method === 'POST' && req.url === '/ai/crash') { // the GUI's crash reports, the saves included
       const rec = JSON.parse(await body(req, 2e7)) as Record<string, unknown>;

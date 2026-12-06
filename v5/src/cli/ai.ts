@@ -10,7 +10,7 @@ import { abilitiesRequest, recruitRequest } from '../engine/text';
 import { newsWords, speakerTone, thrallWords } from '../engine/text/ai';
 import { CALENDAR_EVENTS } from '../engine/events/data';
 import { AI_MODES, promptFor, settle, type AiMode, type AiOptions } from '../ai/index';
-import { logToFile, nodeTransport, tailLog, V5_ROOT } from '../ai/node';
+import { logToFile, nodeTransport, resetLog, tailLog, V5_ROOT } from '../ai/node';
 import { logTotals, prettyJson } from '../ai/log';
 import { clone } from '../engine/util';
 import { QUIRKS } from '../engine/text/atoms';
@@ -36,8 +36,9 @@ export async function settleAi(s: GameState, opts: AiOptions | null, print: (e: 
   return r.state;
 }
 
-/** `ailog [--n 20] [--full] [--provider haiku]`: the call log (saves/ai-calls.jsonl), oldest first */
+/** `ailog [--n 20] [--full] [--provider haiku] [--reset]`: the call log (saves/ai-calls.jsonl), oldest first; --reset empties it (the GUI's Reset) */
 export function printAiLog(flags: Record<string, string>): void {
+  if (flags.reset === 'true') { console.log(`AI log reset: ${resetLog()} calls moved to saves/ai-calls.old.jsonl.`); return; }
   let recs = tailLog(Number(flags.n ?? 20) * (flags.provider ? 10 : 1));
   if (flags.provider) recs = recs.filter(r => r.provider === flags.provider).slice(-Number(flags.n ?? 20));
   if (!recs.length) { console.log('No AI calls logged yet (saves/ai-calls.jsonl).'); return; }

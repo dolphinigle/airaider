@@ -14,10 +14,11 @@ import { aiRequests } from '../engine/index';
 import type { Command, GameState } from '../engine/types';
 import { aiCommands, callGroups } from './index';
 import { DEFAULT_PROVIDER, emptyProviders, isProvider, type Provider } from './providers';
-import { proxyAlive, proxyHistory, proxyLog, proxyTransport } from './proxy';
+import { proxyAlive, proxyHistory, proxyLog, proxyResetLog, proxyTransport } from './proxy';
 import type { AiCallRecord } from './types';
 
 const PREF = 'airaider.v5.ai';
+const SESSION = 'airaider.v5.aiSession'; // sessionStorage: this tab's session start
 export type AiMode = 'off' | Provider;
 /** a call in flight: the requests it answers (their ids), who answers, since when (ISO) */
 export interface AiRunning { id: string; kind: string; provider: Provider; at: string }
@@ -32,12 +33,25 @@ export interface GuiAi {
   ready: Promise<void>;              // resolves once the proxy was pinged
   readonly running: readonly AiRunning[]; // the calls in flight, oldest first
   readonly logged: number;           // finished calls this page sent to the file log (each bump: the log has a new record)
-  readonly since: string;            // when this page started (ISO): "this session" in the log
+  readonly since: string;            // when this session started (ISO): the first page load in this browser tab, kept over reloads
   history(n?: number): Promise<AiCallRecord[] | null>; // the file log, newest first; null when the proxy is down
+  resetLog(): Promise<boolean>;      // empty the file log (the proxy keeps one old copy); false when the proxy cannot
+}
+
+/** the session's start (designer 2026-12-06: "by default only show the ai log from the latest session"): the first page load in this
+ *  browser tab, kept in sessionStorage so a reload (Vite's, after a pull) stays in the same session; a new tab or window starts a new one */
+function sessionStart(): string {
+  const now = new Date().toISOString();
+  try {
+    const v = sessionStorage.getItem(SESSION);
+    if (v) return v;
+    sessionStorage.setItem(SESSION, now);
+  } catch { /* no storage */ }
+  return now;
 }
 
 export function createGuiAi(apply: (cmd: Extract<Command, { t: 'aiText' }>) => void, o: { base?: string; onChange?: () => void } = {}): GuiAi {
-  const base = o.base ?? '/ai', inFlight = new Map<string, AiRunning>(), busy = new Set<string>(), since = new Date().toISOString();
+  const base = o.base ?? '/ai', inFlight = new Map<string, AiRunning>(), busy = new Set<string>(), since = sessionStart();
   let logged = 0;
   let available: Record<Provider, boolean> = emptyProviders(), pref: AiMode | null = null, last: GameState | null = null;
   try {
@@ -72,6 +86,7 @@ export function createGuiAi(apply: (cmd: Extract<Command, { t: 'aiText' }>) => v
     get logged() { return logged; },
     since,
     history: (n = 200) => proxyHistory(base, n),
+    resetLog: () => proxyResetLog(base),
   };
   return api;
 }

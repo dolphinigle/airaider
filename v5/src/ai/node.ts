@@ -2,7 +2,7 @@
 // the call log file.
 // The CLI and the proxy server use these; the browser never imports this file.
 
-import { appendFileSync, existsSync, mkdirSync, readFileSync } from 'node:fs';
+import { appendFileSync, existsSync, mkdirSync, readFileSync, renameSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -50,6 +50,14 @@ export function tailLog(n: number, path = CALL_LOG): AiCallRecord[] {
     try { out.push(JSON.parse(l) as AiCallRecord); } catch { /* torn line */ }
   }
   return out;
+}
+/** empty the log (designer 2026-12-06: "add a way to reset ai log"); the calls move to ai-calls.old.jsonl, the one copy kept, so a
+ *  reset by mistake can be read back once. Returns how many calls it moved. */
+export function resetLog(path = CALL_LOG): number {
+  if (!existsSync(path)) return 0;
+  const n = readFileSync(path, 'utf8').split('\n').filter(Boolean).length;
+  renameSync(path, path.replace(/\.jsonl$/, '.old.jsonl'));
+  return n;
 }
 export function readLog(path = CALL_LOG): AiCallRecord[] {
   if (!existsSync(path)) return [];
