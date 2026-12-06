@@ -694,6 +694,8 @@ For v6 from the start: every player-facing string the code writes (labels, tips,
 
 **Status:** final version (v6, the real game) · **Reported:** 2026-12-06 (D-1103 point 1108)
 
+**Done in v5 for the archetypes and body types (D-1103 point 1142):** `ARCHETYPE_SHOWN` and `BODY_SHOWN`, display only. Left: any other fandom word a player reads (check the art table's style and look words).
+
 The designer, verbatim: "add todo for v6 to rename the geeky things like 'bara', and the -dere stuffs to a normie term for steam".
 
 The art and personality tables use fandom words a general Steam player won't know: body types ("bara", "musclegut", "twink" and the like) and the anime "-dere" archetypes (tsundere, kuudere, yandere...). For v6: give each a plain player-facing name ("bara" → "burly", "kuudere" → "cool and distant", and so on), shown wherever a player reads it (cards, tips, edit fields, the text UI). The internal keys and the image prompts may keep the precise word where it steers the art better (check with a trial before changing a prompt). List every such word from the tables first, then settle the plain names with the designer.

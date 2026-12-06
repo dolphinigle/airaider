@@ -2,8 +2,8 @@
 
 import { displayedEpithet, earnedEpithets } from '../../engine/names/epithets';
 import type { GameState, Merc } from '../../engine/types';
-import { ALL_SKILLS, ATTRS, isBattleSkill, traitKindLabel, type SkillName } from '../../engine/data';
-import { TEMPERAMENTS, dispositionOf, mainSkill, originText } from '../../engine/index';
+import { ALL_SKILLS, ATTRS, bodyShown, isBattleSkill, traitKindLabel, type SkillName } from '../../engine/data';
+import { TEMPERAMENTS, archetypeShown, dispositionOf, mainSkill, originText } from '../../engine/index';
 import {
   P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, freePens, controlView, defianceOf, joinBlock, manpowerWarn, pensFull, pensLines,
   relicLine, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, skillXpNeed, captivePrice, marketSale, captiveWants, brokerLines, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
@@ -80,7 +80,7 @@ const cap = (x: string): string => x.charAt(0).toUpperCase() + x.slice(1);
 function bodyLines(m: Merc): string[] {
   const t = artTable(traitName(m, 'race') ?? '', traitName(m, 'gender') ?? ''), size = traitName(m, 'body', ['Tall', 'Short']), build = traitName(m, 'build');
   const parts = [
-    build,
+    build && bodyShown(build), // D-1103 point 1142: the plain word
     m.heightCm != null ? `${m.heightCm} cm${size ? ` (${size})` : ''}${t ? `, their people stand ${t.minCm} to ${t.maxCm} cm` : ''}` : undefined,
     m.job ? `Trade: ${m.job} (the work pose)` : undefined,
     m.fur ? FUR_WORD[m.fur] : undefined,
@@ -88,7 +88,7 @@ function bodyLines(m: Merc): string[] {
   return parts.length ? [`  Body: ${parts.join(' · ')}`] : [];
 }
 /** D-1216: the archetype and the player's image generation instructions (D-1103 point 1039: was "lore"; under the bio, which is never rewritten). */
-const whoLines = (m: Merc): string[] => [`  Archetype: ${(m.archetypes ?? []).map(cap).join(', ') || 'none'}`,
+const whoLines = (m: Merc): string[] => [`  Archetype: ${(m.archetypes ?? []).map(a => cap(archetypeShown(a))).join(', ') || 'none'}`,
   ...(m.thrall || m.captive ? [`  Disposition: ${dispositionOf(m) || 'none'}`] : []), // D-1103 point 1141: the thrall table's temperament (edit <unit> disposition <one of the 20>)
   ...(m.lore ? [`  Image generation instructions: ${m.lore}`] : [])];
 

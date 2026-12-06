@@ -245,7 +245,7 @@ const TILE_ART: Record<string, string[]> = {
   Tailor: ['linen', 'leather', 'basic clothes', 'boots', 'bandages', 'cloak', 'buckles', 'fine clothes', 'fine boots', 'gloves', 'rags', 'hats', 'rugs', 'winterwear', 'velvet', 'empty'],
   Smithy: ['iron', 'steel', 'iron tools', 'steel tools', 'glassware', 'cages', 'jewelry', 'armaments', 'armour', 'machinery', 'empty'],
   'Alchemy Lab': ['oil', 'soap', 'salve', 'moonshine', 'potion', 'dye', 'ink', 'medicines', 'liqueur', 'fragrance', 'lye', 'lotions', 'empty'],
-  Apothecary: ['bandages', 'salve', 'potion', 'poison', 'medicines', 'tea', 'pipeweed', 'sweet resin', 'opium', 'empty'], // D-1070: its pictures are the ones drawn where these goods were made (TILE_FROM); poison its own (E-0379)
+  Apothecary: ['bandages', 'salve', 'potion', 'poison', 'medicines', 'tea', 'pipeweed', 'sweet resin', 'opium', 'lotions', 'empty'], // D-1070: its pictures are the ones drawn where these goods were made (TILE_FROM); poison its own (E-0379)
   Kitchen: ['gruel', 'juice', 'bread', 'cheese', 'meal', 'tea', 'beer', 'wine', 'feast', 'sweets', 'roast', 'soup', 'sugar', 'jerky', 'preserved food', 'empty'],
   Shrine: ['charms', 'spirit essence', 'candles', 'incense', 'holy water', 'empty'],
   'Mage Tower': ['mana', 'runestones', 'magic scrolls', 'lightning essence', 'frost essence', 'fire essence', 'dark essence', 'empty'], // D-0574; D-1103 point 583: strong fertilizer removed; point 1133: the Laboratory renamed; mana and runestones drawn in E-0466
@@ -254,11 +254,11 @@ const TILE_ART: Record<string, string[]> = {
 /** D-1070: a building drawn with another's pictures, by good (the Apothecary's goods were made in the Tailor, the Alchemy Lab and the Kitchen). */
 /** D-1136: the new workshops (Brewery, Scriptorium, Atelier) are drawn with the pictures of the goods they took over, until their own art. */
 const TILE_FROM: Record<string, Record<string, string>> = {
-  Apothecary: { bandages: 'Tailor', salve: 'Alchemy Lab', potion: 'Alchemy Lab', medicines: 'Alchemy Lab', tea: 'Kitchen', empty: 'Alchemy Lab' },
+  Apothecary: { bandages: 'Tailor', salve: 'Alchemy Lab', potion: 'Alchemy Lab', medicines: 'Alchemy Lab', tea: 'Kitchen', lotions: 'Alchemy Lab', empty: 'Alchemy Lab' }, // lotions: point 977's move kept its picture
   "Hunter's Lodge": { beasts: 'Pasture' }, // D-1103 point 1128: poison is the Apothecary's own // E-0415: a good that moved keeps the picture drawn where it was made
   Brewery: { juice: 'Kitchen', beer: 'Kitchen', wine: 'Kitchen', moonshine: 'Alchemy Lab', liqueur: 'Alchemy Lab', empty: 'Kitchen' },
   Scriptorium: { parchment: 'Workshop', ink: 'Alchemy Lab', empty: 'Workshop' },
-  Atelier: { games: 'Workshop', pottery: 'Workshop', empty: 'Workshop' }, // D-1103 point 1134: pottery from the Workshop
+  Atelier: { games: 'Workshop', pottery: 'Workshop', rugs: 'Tailor', jewelry: 'Smithy', empty: 'Workshop' }, // D-1103 point 1134: pottery from the Workshop
   Workshop: { glassware: 'Smithy' }, 'Alchemy Lab': { bombs: 'Workshop' }, // D-1103 point 1132: glassware and bombs left the Laboratory, drawn where they were first made
 };
 // E-0415: the goods the new workshops brought are drawn on their own files

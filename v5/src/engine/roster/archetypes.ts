@@ -52,8 +52,25 @@ export const unitArchetypes = (seed: number, m: Pick<Merc, 'id' | 'traits'>): De
 /** An archetype's own name from any name it goes by ("team mom" → "team mom/dad"); undefined when none matches. */
 export const archetypeName = (word: string): string | undefined => {
   const w = word.toLowerCase();
-  return ARCHETYPES.find(a => a.name === w || Object.values(a.words ?? {}).includes(w))?.name;
+  return ARCHETYPES.find(a => a.name === w || Object.values(a.words ?? {}).includes(w))?.name
+    ?? Object.entries(ARCHETYPE_SHOWN).find(([, v]) => v === w)?.[0]; // a plain name typed back (point 1142)
 };
+/**
+ * D-1103 point 1142 (the designer: "pls rename the geeky ones like the "danderer", "bara" etc into ordinary names (eg "muscular", etc). when
+ * you are giving to AI you can still use the "bara" etc, just the DISPLAY needs to be fixed"): an archetype's player-facing name, by its
+ * stored word (Claude's picks, for the designer's review); the stored word and every prompt keep the precise term.
+ */
+export const ARCHETYPE_SHOWN: Readonly<Record<string, string>> = {
+  'onee-san': 'big sister', 'yamato nadeshiko': 'graceful lady', dandere: 'quiet and shy', hajidere: 'bashful', genki: 'bubbly',
+  deredere: 'openly affectionate', gyaru: 'party girl', himbo: 'sweet lunk', tsundere: 'prickly softie', 'ojou-sama': 'noble lady',
+  himedere: 'little princess', kamidere: 'god complex', kuudere: 'cool and distant', hinedere: 'sneering cynic', yandere: 'obsessive lover',
+  kanedere: 'gold digger', nemuidere: 'sleepyhead', yottadere: 'tipsy flirt', kekkondere: 'marriage-minded', shundere: 'melancholic',
+  inudere: 'puppy-loyal', chuunibyou: 'delusions of grandeur', 'chuunibyou hero': 'self-styled hero', 'chuunibyou villain': 'self-styled dark lord',
+  cloudcuckoolander: 'oddball', 'stepford smiler': 'forced smile', 'deadpan snarker': 'dry wit', 'blood knight': 'battle-hungry',
+  'knight templar': 'righteous fanatic', 'affably evil': 'charming villain',
+};
+/** The archetype as the player reads it (point 1142): the plain name where the stored word is a fandom term. */
+export const archetypeShown = (word: string): string => ARCHETYPE_SHOWN[word.toLowerCase()] ?? word;
 const hyphen = (n: string): string => n.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 /** D-0761, D-0785, D-0954: a unit's voice set (E-0365's ids: the archetype's name in hyphens, then the gender): its `voice` pick, else its
  *  first archetype; a thrall the set of that archetype's thrall temperament (`thrall-<temperament>--<gender>`, D-0861); null without

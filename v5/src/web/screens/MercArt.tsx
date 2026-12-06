@@ -5,7 +5,8 @@
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, EarnedEpithet, EditField, GameState, LookEdits, Merc } from '../../engine/types';
-import { P, ARCHETYPES, LORE_MAX, NAME_MAX, SHOWN_MAX, TEMPERAMENTS, archetypeName, artTable, bodyTypesFor, dispositionOf } from '../../engine/index';
+import { P, ARCHETYPES, LORE_MAX, NAME_MAX, SHOWN_MAX, TEMPERAMENTS, archetypeName, archetypeShown, artTable, bodyTypesFor, dispositionOf } from '../../engine/index';
+import { bodyShown } from '../../engine/data';
 import { BACKGROUNDS } from '../../engine/data';
 import { artBase, mercImg } from '../look';
 import { ChoiceBtn, Sprite, type Send } from '../ui';
@@ -27,7 +28,7 @@ const cap = (x: string): string => x.charAt(0).toUpperCase() + x.slice(1);
 /** The archetypes a unit may take (its gender's or any), as the unit names them (the gendered word where there is one). */
 const archetypesFor = (gender: string): { name: string; shown: string }[] => ARCHETYPES
   .filter(a => a.gender === 'any' || a.gender === gender)
-  .map(a => ({ name: a.name, shown: cap(((gender === 'man' || gender === 'woman') && a.words?.[gender]) || a.name) }))
+  .map(a => ({ name: a.name, shown: cap(archetypeShown(((gender === 'man' || gender === 'woman') && a.words?.[gender]) || a.name)) })) // point 1142: the plain name
   .sort((a, b) => a.shown.localeCompare(b.shown));
 
 /** What a field holds now, as its editor starts. */
@@ -76,7 +77,7 @@ export function Edit({ m, field, send, what, children, epithet, initial }: { m: 
   } else if (PICKS[field]) {
     const list = PICKS[field]!(m);
     input = <select className="txt" aria-label={cap(what)} value={v} autoFocus onKeyDown={keys} onChange={e => setV(e.target.value)}>
-      {!list.includes(v) && <option value="">Pick one</option>}{list.map(x => <option key={x} value={x}>{x}</option>)}
+      {!list.includes(v) && <option value="">Pick one</option>}{list.map(x => <option key={x} value={x}>{field === 'body' ? bodyShown(x) : x}</option>)}
     </select>;
   } else if (long) { // D-1103 point 1090 (the designer: "pls fix the textboxes when i edit the look, theyre really small"): a full-width box that grows with the text
     input = <textarea className="txt mc-edbox" autoFocus aria-label={cap(what)} value={v} onKeyDown={keys} onChange={e => setV(e.target.value)}
@@ -120,7 +121,7 @@ export function SizeChips({ m, send }: { m: Merc; send?: Send }) {
 
 /** The archetype line and the lore line under the bio, each with its pencil (the bio itself is never rewritten, D-1216). */
 export function WhoLines({ m, send }: { m: Merc; send: Send }) {
-  const arch = (m.archetypes ?? []).map(cap).join(', ');
+  const arch = (m.archetypes ?? []).map(a => cap(archetypeShown(a))).join(', '); // point 1142: the plain name
   const bg = m.traits.find(t => t.kind === 'background'), st = m.traits.find(t => t.kind === 'style');
   return <>
     {m.traits.some(t => t.kind === 'avatar') && <p className="mc-line" data-testid="merc-title"><span aria-hidden="true">👑</span> <Edit m={m} field="title" send={send} what="title">
@@ -132,7 +133,7 @@ export function WhoLines({ m, send }: { m: Merc; send: Send }) {
     {(m.thrall || m.captive) && <p className="mc-line" data-testid="merc-disposition"><span aria-hidden="true">⛓</span> <Edit m={m} field="disposition" send={send} what="disposition">
       <span {...tip(['Disposition', 'how they bear being held: their lines and the next redraw follow it'])}>Disposition: {dispositionOf(m) || 'none'}</span></Edit></p>}
     {m.traits.some(t => t.kind === 'build') && <p className="mc-line" data-testid="merc-body"><span aria-hidden="true">🧍</span> <Edit m={m} field="body" send={send} what="body type">
-      <span {...tip(['Body type', 'how they are drawn: the next redraw draws it; no effect on skills'])}>Body type: {traitOf(m, 'build')}</span></Edit></p>}
+      <span {...tip(['Body type', 'how they are drawn: the next redraw draws it; no effect on skills'])}>Body type: {bodyShown(traitOf(m, 'build'))}</span></Edit></p>}
     {bg && <p className="mc-line" data-testid="merc-background"><span aria-hidden="true">🧳</span> <Edit m={m} field="background" send={send} what="background">
       <span {...tip(['Background', 'skewed their skills when recruited; changing it re-deals nothing'])}>Background: {bg.name}</span></Edit>
       {' '}<Edit m={m} field="backgroundShown" send={send} what="what the background is shown as"><span className="note">shown as {bg.skin ?? bg.name}</span></Edit></p>}
