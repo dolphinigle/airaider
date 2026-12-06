@@ -167,9 +167,11 @@ function Toggles({ s, name, cs, send, items }: { s: GameState; name: string; cs:
   })}</span>;
 }
 
+/** D-1103 point 1116: the skip choices' kinds by their id (tx1..tx5, TARGET_KINDS' order). */
+const TARGET_ORDER = ['gold', 'recruit', 'captive', 'relic', 'goods'];
 /** The War Room's Hunt for: a Toggle per reward kind (the tg choices); D-1099 point 6: each ticked kind leans its loot row. */
 function HuntFor({ cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
-  const kinds = cs.filter(c => c.cmd.t === 'target');
+  const kinds = cs.filter(c => c.cmd.t === 'target'), offs = cs.filter(c => c.cmd.t === 'targetOff');
   if (!kinds.length) return null;
   const KICON: Record<string, string> = { gold: RESOURCE_GLYPH.gold, recruit: KIND_ICON.recruit!, captive: KIND_ICON.captive!, relic: KIND_ICON.relic!, goods: '📦' };
   return (
@@ -178,6 +180,12 @@ function HuntFor({ cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
         const cmd = c.cmd as { kind: string; on: boolean };
         return <Toggle key={c.id} on={!cmd.on} icon={KICON[cmd.kind] ?? '❔'} c={c} send={send} tip={[cmd.kind.charAt(0).toUpperCase() + cmd.kind.slice(1), c.label]} />;
       })}</span>
+      {/* D-1103 point 1116: one kind the board's quests skip, the rest sharing its chance; one at a time */}
+      {offs.length > 0 && <div className="bs-skip" data-testid="hunt-skip"><span className="note small">Skip one:</span>
+        <span className="bs-toggles">{offs.map(c => {
+          const cmd = c.cmd as { kind: string | null }, kind = cmd.kind ?? (c.id ? TARGET_ORDER[Number(c.id.slice(2)) - 1] : '') ?? '', on = cmd.kind === null;
+          return <span key={c.id} className={`bs-skipk${on ? ' on' : ''}`}><Toggle on={on} icon={<>{KICON[kind] ?? '❔'}{on && <span className="bs-skipx" aria-hidden="true">🚫</span>}</>} c={c} send={send} tip={[`Skip ${kind}`, c.label]} /></span>;
+        })}</span></div>}
     </Panel>
   );
 }

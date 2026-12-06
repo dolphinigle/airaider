@@ -147,6 +147,12 @@ export function questChoices(s: GameState): Choice[] {
       const on = t.kinds.includes(k), later = k === 'captive' && !pensOpen(s); // D-1103 point 1024: listed before the pens (D-0428: none drop until they stand)
       out.push({ id: `tg${++n}`, label: `${on ? 'Untick' : 'Tick'} ${KIND_LABEL[k]} for next week's board: more of them in the loot${later ? ' once the pens stand' : ''} (now ${on ? 'on' : 'off'})`, group: 'target', cmd: { t: 'target', kind: k, on: !on } });
     }
+    // D-1103 point 1116: one kind the board's quests skip (the rest share its chance); picking another moves the one
+    for (const k of TARGET_KINDS) {
+      const off = t.off === k;
+      out.push({ id: `tx${TARGET_KINDS.indexOf(k) + 1}`, group: 'targetOff', cmd: { t: 'targetOff', kind: off ? null : k },
+        label: off ? `Allow ${KIND_LABEL[k]} again in next week's rewards (now skipped)` : `Skip ${KIND_LABEL[k]} in next week's rewards: the other kinds share its chance${t.off ? ` (in place of ${KIND_LABEL[t.off]}; one at a time)` : ''}` });
+    }
   }
   return out;
 }
@@ -184,9 +190,15 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
     case 'skipQuest': q.plan = { quest: null, squad: [] }; s.screen = { name: 'base' }; return; // D-0305: nobody away (no pack)
     case 'go': advanceRun(s, ev); return;
     case 'goAll': while (q.run && !q.run.result) advanceRun(s, ev); return;
+    case 'targetOff': { // D-1103 point 1116: one kind skipped; a skipped kind is no longer leaned
+      q.target = { kinds: cmd.kind ? q.target.kinds.filter(k => k !== cmd.kind) : q.target.kinds, ...(cmd.kind ? { off: cmd.kind } : {}) };
+      ev.push({ t: 'info', text: cmd.kind ? `War Room: next week's quests skip ${KIND_LABEL[cmd.kind]}; the other rewards share its chance.` : 'War Room: no reward kind skipped.' });
+      return;
+    }
     case 'target': {
       const ks = q.target.kinds.filter(k => k !== cmd.kind);
-      q.target = { kinds: cmd.on ? [...ks, cmd.kind] : ks };
+      const off = cmd.on && q.target.off === cmd.kind ? null : q.target.off; // point 1116: a kind ticked is no longer skipped
+      q.target = { kinds: cmd.on ? [...ks, cmd.kind] : ks, ...(off ? { off } : {}) };
       ev.push({ t: 'info', text: `War Room: ${KIND_LABEL[cmd.kind]} ${cmd.on ? 'ticked' : 'unticked'} for next week's board.` });
       return;
     }

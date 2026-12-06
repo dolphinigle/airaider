@@ -203,7 +203,9 @@ export interface RewardComment { end?: string; face?: string } // face: D-1159, 
 /** D-0305: War Room reward targeting (T2); a standing setting read when the week ends. D-1103 point 1024: relics too (was never, D-0426 item 4).
  *  D-1099 point 6: a ticked kind is a lean: it multiplies its loot row's weight by P.loot.leanMult (D-1099 point 17; the Super lean P.loot.superLeanMult) (the wanted good is gone). */
 export type TargetKind = 'gold' | 'recruit' | 'captive' | 'relic' | 'goods';
-export interface WarRoomTarget { kinds: TargetKind[] }
+/** D-1103 point 1116 (the designer: "at T2 war room, also unlock for quests the abilityt o disable rewards. can only disable one. the
+ *  "probability" is spread over the rest."): `off`, one kind the board's quests never pay (its loot row out of every draw, Gold: no Gold draw). */
+export interface WarRoomTarget { kinds: TargetKind[]; off?: TargetKind | null }
 
 /**
  * A Market ware (D-0300, D-0305): an Unknown or a goods bundle at a markup. D-0329: `needsTrader` wares sell only with a
@@ -230,6 +232,7 @@ export type QuestCommand =
   | { t: 'skipQuest' }                                          // D-0305: no quest; board → base grid
   | { t: 'go' } | { t: 'goAll' }                                // run: the next node / every node (ui-ai.md Open details)
   | { t: 'target'; kind: TargetKind; on: boolean } // War Room T2 (D-0305; D-0426 item 4: no relic; D-1099 point 6: a lean on its row)
+  | { t: 'targetOff'; kind: TargetKind | null }     // D-1103 point 1116: War Room T2, the one kind the board's quests skip (null: none)
   | { t: 'buyGoods'; good: string; qty: number }               // D-1138: any amount of a good on the stall (outside the choices: any qty)
   | { t: 'sell'; kind: 'relic' | 'thrall' | 'captive' | 'ticket'; id: string }; // always works (D-0301, D-0320); captive: D-0428
 

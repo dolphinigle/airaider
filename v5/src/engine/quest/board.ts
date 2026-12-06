@@ -60,6 +60,8 @@ export const weeksLeft = (s: GameState, q: Quest): number | null => (q.stands ==
  * before the pens stand (they drop once the pens do, D-0428).
  */
 export const TARGET_KINDS: TargetKind[] = ['gold', 'recruit', 'captive', 'relic', 'goods'];
+/** D-1103 point 1116: the War Room's disabled kind as loot rows ([] with none, or before its tier-2 targeting). */
+export const offKinds = (s: GameState): string[] => (targetingOpen(s) && s.quest.target.off ? [s.quest.target.off] : []);
 
 /**
  * The easy squad's size, 1 → 2 (D-0293), never above the roster. D-1103 point 925 (the designer: "switch to 2 mercs should only happen once
@@ -470,7 +472,7 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
  * (the gold half and the pull's) is split evenly over the fights, the intermediate fights paying theirs as they are won (gold only,
  * point 154) and the last fight's share going with every other piece to the treasure node after it. The paid total is unchanged.
  */
-function fillRewards(s: GameState, q: Quest, tilt: readonly string[], squad: Merc[]): void {
+function fillRewards(s: GameState, q: Quest, tilt: readonly string[], squad: Merc[], off: readonly string[] = []): void {
   // D-1127: a debtor's raid carries its faction for the weird mod only: it pays from the general table (no Favour row; the debt stays)
   // D-1100 (D-1099 point 16): the card pays its difficulty's share of the budget in gold (70 / 60 / 50 / 40%), the rest goes to the loot engine (its own gold on top)
   // D-1126 (point 478): a danger's "rewards +N%" raises the card's whole reward (its budget, both halves)
@@ -480,8 +482,8 @@ function fillRewards(s: GameState, q: Quest, tilt: readonly string[], squad: Mer
   const budget = rewardBudget(q);
   const half = Math.round(budget * goldShare(q.difficulty)), odds = difficultyOdds(q.difficulty);
   // D-1124 (D-1103 point 398): a faction quest pulls from its faction's own table, with the Favour row (point 399)
-  const pull = q.faction && !q.threat ? factionLoot(s, q.faction.id, budget - half, { difficulty: q.difficulty, level: q.level, deal: true, lean: tilt, leanMult: leanMult(s), from: 'quest' })
-    : loot(s, budget - half, { odds, gold: goldChance(q.difficulty), level: q.level, from: 'quest', lean: tilt, leanMult: leanMult(s) }); // D-1100 point 28: its difficulty's Gold chance // D-1099 point 6: each ticked kind leans its own row
+  const pull = q.faction && !q.threat ? factionLoot(s, q.faction.id, budget - half, { difficulty: q.difficulty, level: q.level, deal: true, lean: tilt, leanMult: leanMult(s), from: 'quest', off })
+    : loot(s, budget - half, { odds, gold: off.includes('gold') ? 0 : goldChance(q.difficulty), level: q.level, from: 'quest', lean: tilt, leanMult: leanMult(s), off: off.filter(k => k !== 'gold') }); // D-1100 point 28: its difficulty's Gold chance // D-1099 point 6: each ticked kind leans its own row
   q.targeted = tilt.length > 0;
   const drops = [...pull.drops];
   let left = Math.max(0, half + pull.gold), prize: CheckPrize | null = null;
@@ -539,7 +541,7 @@ export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
   // D-0406, D-1126: the quest conditions (all quests', and the card's region's by its LOCATION's biome), stamped on each card before its
   // rewards are filled, so the odds, the foes, the loot budget and the gold all read the same
   for (const q of made) Object.assign(q, questStamp(s, q));
-  for (const q of made) fillRewards(s, q, tilt, q.difficulty === 'easy' ? two : squad);
+  for (const q of made) fillRewards(s, q, tilt, q.difficulty === 'easy' ? two : squad, offKinds(s));
   for (const q of made) Object.assign(q.place, questSky(s, q)); // D-1103 point 248 (D-1114): a quest condition's weather wins over the deal (Dread Fog fog, Blood Moon night, a region's storm)
   for (const q of made) questRequest(s, q); // ui-ai.md: one quest card call per new board quest (a standing nightmare keeps its card)
   return [...(standing ? [...weekly, standing] : made), ...threats];
@@ -565,7 +567,7 @@ export function makeThreatQuest(s: GameState, t: QuestThreat): Quest {
   const f = t.faction ? FACTION[t.faction] : undefined;
   if (f) q.faction = { id: f.id, envoy: envoyName(s, f), ...(float(s.rng) < P.factionDeals.weirdChance ? { weird: rollWeird(s.rng, f) } : {}), favour: {} };
   Object.assign(q, questStamp(s, q));
-  fillRewards(s, q, targetingOpen(s) ? s.quest.target.kinds : [], squad);
+  fillRewards(s, q, targetingOpen(s) ? s.quest.target.kinds : [], squad, offKinds(s));
   Object.assign(q.place, questSky(s, q));
   // D-1103 points 887-888: a raid on the base (the bandits' or a debtor's) is fought at home, in the hold's rooms; the LOCATION dealt above
   // stays for its curios (the raiders' gear at the checks and the hoard), its weather and its region's conditions (Claude's), as dealt

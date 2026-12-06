@@ -3,7 +3,7 @@
 // left, the third non-gold draw ends it, gold / goods / a relic ticket / a box take all), the unlocks, the War Room's lean, Skill XP's star by
 // budget, a lootbox opened at once (a quest's on its node, a Prestige box rung's, a request's), and a request's half gold half loot pay.
 import { describe, expect, it } from 'vitest';
-import { P, newGame } from '../src/engine';
+import { P, choices, newGame, step } from '../src/engine';
 import { boxRung, claimRungs, makeBuilding, rungAt } from '../src/engine/base';
 import { boxIr, drawTier, grantDrops, itemValue, loot, openBox, tierOdds, unitTicketValue, wordOdds, type LootOpts } from '../src/engine/loot';
 import { seedRng } from '../src/engine/rng';
@@ -168,5 +168,33 @@ describe('a request pays half gold, half loot (D-1097 point 14)', () => {
       }
     }
     expect(seen).toBeGreaterThan(0);
+  });
+});
+
+describe('D-1103 point 1116: the War Room skips one reward kind', () => {
+  it('a skipped row never drops and the other rows take its draws; a skipped Gold means no Gold draw', () => {
+    const s = newGame({ seed: 6 });
+    s.base.buildings.Prison = makeBuilding('Prison');
+    const kinds = (ds: Drop[][]): Set<string> => new Set(ds.flat().map(d => (d.kind === 'ticket' ? d.ticket.kind : d.kind)));
+    const all = kinds(pulls(s, 300, 400, { odds: tierOdds(12, 8) }));
+    expect(all.has('relic')).toBe(true);
+    const skip = kinds(pulls(s, 300, 400, { odds: tierOdds(12, 8), off: ['relic'] }));
+    expect(skip.has('relic')).toBe(false);
+    expect(skip.size).toBeGreaterThan(1);
+  });
+  it('the War Room\'s skip choice: one kind at a time, a ticked kind skipped loses its tick', () => {
+    let s = newGame({ seed: 4 });
+    s.phase = 'plan';
+    s.base.buildings['War Room'] = makeBuilding('War Room'); s.base.buildings['War Room']!.tier = 2;
+    s.screen = { name: 'building', id: 'War Room', from: 'base' };
+    s.quest.target = { kinds: ['relic'] };
+    const skip = (k: string) => choices(s).find(c => c.cmd.t === 'targetOff' && (c.cmd as { kind: string | null }).kind === k);
+    expect(skip('relic')).toBeTruthy();
+    s = step(s, skip('relic')!.cmd).state;
+    expect(s.quest.target).toEqual({ kinds: [], off: 'relic' });
+    s = step(s, skip('goods')!.cmd).state;
+    expect(s.quest.target.off).toBe('goods');
+    s = step(s, choices(s).find(c => c.cmd.t === 'targetOff' && (c.cmd as { kind: string | null }).kind === null)!.cmd).state;
+    expect(s.quest.target.off).toBeUndefined();
   });
 });
