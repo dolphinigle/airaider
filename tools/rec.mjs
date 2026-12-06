@@ -5,7 +5,8 @@
 //   node tools/rec.mjs index                 → rewrite every generated table (decisions, experiments, design, reference)
 //   node tools/rec.mjs finding works|fails|open "Claim. Detail" E-0001 [D-0004 …]  → add a lesson to docs/findings.md
 //   node tools/rec.mjs check                 → validate fields, links, index freshness, findings, and that the maps name every folder
-//   node tools/rec.mjs links                 → link this clone's experiments to their raw folders in ~/airaider-data (also at session start)
+//   node tools/rec.mjs links                 → link this clone's experiments to their raw folders in ~/airaider-data and the game media
+//                                              (tools/assets.txt) to the assets clone ~/airaider/assets (also at session start and by the git hooks)
 //   node tools/rec.mjs point | ft            → take the next D-1103 point or FT id (prints it; the text is written by hand)
 // Ids come from one counter shared by every clone on this machine (D-1103 points 898, 902): the clones in ~/airaider/<n> would
 // otherwise each see only their own records and take the same number. The counter is $AIRAIDER_DATA/ids.json (default
@@ -121,6 +122,47 @@ function linkData() {
     if (!fs.existsSync(path.join(ROOT, rel.split('/').slice(0, 2).join('/')))) continue; // the experiment is not in this clone yet
     fs.mkdirSync(path.dirname(here), { recursive: true });
     fs.symlinkSync(path.join(DATA, rel), here);
+  }
+}
+
+// Game media (music masters, unit art, voice clips) is not in this repo: it lives in the assets repo (github dolphinigle/airaider-assets),
+// cloned once at ~/airaider/assets beside the numbered folders. tools/assets.txt lists the paths, gitignored, and every folder links each
+// one to the same path there. A folder that still has a real folder at a listed path (it pulled the
+// commit that untracked it) is migrated: a file the store already has at the same size is dropped, a missing one moved in, a
+// differing one moved to $AIRAIDER_DATA/leftovers. Run by `links`, the session start and the git hooks after a pull or checkout.
+const ASSETS = path.join(os.homedir(), 'airaider', 'assets');
+function linkAssets() {
+  const list = path.join(ROOT, 'tools/assets.txt');
+  if (!fs.existsSync(list)) return;
+  const rels = fs.readFileSync(list, 'utf8').split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('#'));
+  const spare = path.join(DATA, 'leftovers', `assets-${path.basename(ROOT)}-${new Date().toISOString().slice(0, 10)}`);
+  const merge = (here, store, rel) => {
+    for (const e of fs.readdirSync(here, { withFileTypes: true })) {
+      const h = path.join(here, e.name), s = path.join(store, e.name);
+      let ss = null;
+      try { ss = fs.lstatSync(s); } catch {}
+      if (e.isDirectory()) {
+        if (!ss) { fs.renameSync(h, s); continue; }
+        if (ss.isDirectory()) { merge(h, s, path.join(rel, e.name)); continue; }
+      } else if (!ss) { fs.renameSync(h, s); continue; }
+      else if (e.isSymbolicLink() || (ss.isFile() && ss.size === fs.statSync(h).size)) { fs.rmSync(h, { recursive: true }); continue; }
+      const keep = path.join(spare, rel, e.name);
+      fs.mkdirSync(path.dirname(keep), { recursive: true });
+      fs.renameSync(h, keep);
+      console.error(`rec.mjs links: ${path.join(rel, e.name)} differs from the shared copy; this folder's is kept in ${keep}`);
+    }
+    fs.rmdirSync(here);
+  };
+  for (const rel of rels) {
+    const here = path.join(ROOT, rel), store = path.join(ASSETS, rel);
+    let st = null;
+    try { st = fs.lstatSync(here); } catch {}
+    if (st?.isSymbolicLink()) continue;
+    fs.mkdirSync(store, { recursive: true });
+    if (st?.isDirectory()) merge(here, store, rel);
+    else if (st) { console.error(`rec.mjs links: ${rel} is a file here; expected a link to ${store}`); continue; }
+    fs.mkdirSync(path.dirname(here), { recursive: true });
+    fs.symlinkSync(store, here);
   }
 }
 
@@ -409,6 +451,7 @@ function check() {
 // Only each lesson's bold claim is printed (the ledger's index); the detail and citations are read in docs/findings.md when a claim touches the work.
 function session() {
   try { linkData(); } catch (e) { console.error(`rec.mjs links: ${e.message}`); }
+  try { linkAssets(); } catch (e) { console.error(`rec.mjs links: ${e.message}`); }
   const here = path.basename(ROOT);
   const clones = nowFiles().map(f => `### In flight in folder ${path.basename(f, '.md')}${path.basename(f, '.md') === here ? ' (this folder)' : ''}\n\n${fs.readFileSync(f, 'utf8').trim()}`);
   const now = fs.readFileSync(NOW, 'utf8') + (clones.length ? `\n\n${clones.join('\n\n')}\n\nThis session's folder: ${here}; its In flight lines go in docs/now/${here}.md.` : '');
@@ -457,7 +500,7 @@ const title = rest.join(' ').trim();
 if (cmd === 'decision') create('D', title);
 else if (cmd === 'experiment') create('E', title);
 else if (cmd === 'finding') addFinding(rest[0], rest.slice(1));
-else if (cmd === 'links') linkData();
+else if (cmd === 'links') { linkData(); linkAssets(); }
 else if (cmd === 'point') console.log(take('point'));
 else if (cmd === 'ft') console.log(`FT-${String(take('FT')).padStart(3, '0')}`);
 else if (cmd === 'index') index();

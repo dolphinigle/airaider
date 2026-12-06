@@ -1,3 +1,9 @@
 #!/bin/sh
-# Block commits that leave the records inconsistent (D-0001). Enabled by: git config core.hooksPath tools/githooks
+# Enabled by: git config core.hooksPath tools/githooks (tools/setup-clone.sh sets it).
+# 1. Game media stays out of git (tools/assets.txt): refuse a commit that adds a file over 10 MB or 50 MB in all.
+#    Put the media in ~/airaider-assets and list its folder in tools/assets.txt and .gitignore instead.
+git diff --cached --raw --no-abbrev --diff-filter=AM | awk '{print $4}' | git cat-file --batch-check='%(objectsize)' | awk '
+  { t += $1; if ($1 > 10e6) big++ }
+  END { if (big || t > 50e6) { printf "pre-commit: this commit adds %d MB of files (%d over 10 MB). Game media lives in ~/airaider-assets, not git: see tools/assets.txt. (git commit --no-verify overrides.)\n", t/1e6, big; exit 1 } }' || exit 1
+# 2. Records stay consistent (D-0001).
 exec node "$(git rev-parse --show-toplevel)/tools/rec.mjs" check

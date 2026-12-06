@@ -8,7 +8,7 @@ work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 project="$work/project"
 mkdir -p "$project" "$work/shipped"
-cp -R "$music" "$project/music"
+cp -RL "$music" "$project/music"  # -L: audio/ is a link to the shared store (tools/assets.txt)
 cp "$here/check.gd" "$project/check.gd"
 cat > "$project/project.godot" <<'EOF'
 config_version=5

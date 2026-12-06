@@ -1,0 +1,7 @@
+# Game media lives in the assets repo (github dolphinigle/airaider-assets), cloned once at ~/airaider/assets, never in this repo.
+# Every folder links each path below to the same path there (`node tools/rec.mjs links`, run at session start and by tools/githooks
+# after a pull or checkout); .gitignore lists them. New media: commit and push it in ~/airaider/assets. A new media folder goes
+# here, in .gitignore and in the assets repo.
+v6/apps/game/music/audio
+v5/public/img/units
+v5/public/audio/voice

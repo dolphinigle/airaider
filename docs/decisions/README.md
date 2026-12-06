@@ -1101,4 +1101,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1244](D-1244-thralls-lose-obedience-a-captive-s-conversion-is-its-own-training-pit-lesson.md) | "Thralls lose Obedience; a captive's conversion is its own Training Pit lesson; Obedience stays for captive selling, capping no skill" | accepted | designer | 2026-12-05 |
 | [D-1245](D-1245-the-live-sprite-sheet-is-drawn-opaque-on-a-magenta-template-.md) | The live sprite sheet is drawn opaque on a magenta template with a black outline and no effects, and cut.py keys it; the splash stays transparent | accepted | designer | 2026-12-05 |
 | [D-1246](D-1246-double-the-seasonal-base-rotation-and-location-quest-scores.md) | Double the seasonal base rotation and location quest scores | accepted | designer | 2026-12-06 |
+| [D-1247](D-1247-game-media-lives-in-its-own-repo-airaider-assets-cloned-once.md) | Game media lives in its own repo airaider-assets, cloned once at ~/airaider/assets and linked into every folder | accepted | designer | 2026-12-06 |
 <!-- index:end -->
