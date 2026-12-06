@@ -16,7 +16,7 @@ import { useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointer
 import type { Command, GameEvent, GameState, Merc, Relic, RelicMod, Ticket } from '../../engine/types';
 import { ALL_SKILLS, HALF_STARS, type SkillName } from '../../engine/data';
 import { choices, relicHolders, relicOf, thrallRelicsOpen } from '../../engine/index';
-import { bestFit, huntHit, huntPossible, modFits, relicPower, relicTier, relicFor, relicMenuState, relicsFor, reliquaryE, type RelicFor } from '../../engine/roster/relics';
+import { bestFit, huntHit, huntPossible, modFits, relicPower, relicTier, relicFor, relicMenuState, relicsFor, reliquaryE, swapNet, type RelicFor } from '../../engine/roster/relics';
 import { huntOrbs, inventoryView, isOrb, itemTargets, type InvRow, type UseTarget } from '../../engine/inventory';
 import { TypeIcon } from '../TypeIcon';
 import { SkillIcon } from '../SkillIcon';
@@ -89,6 +89,7 @@ const Gain = ({ g, holds }: { g: number; holds?: boolean }) =>
 function GainRow({ s, u, r, e, pop, onGive }: { s: GameState; u: Merc; r: Relic; e: number; pop: boolean; onGive: () => void }) {
   const f = relicFor(s, u, r), cur = relicOf(s, u.id), holds = r.holder === u.id;
   const g = relicPower(u, r) - (cur ? relicPower(u, cur) : 0);
+  const net = swapNet(u, r, cur, e); // D-1103 point 1102: the net change, a skill as its level now + the change
   return (
     <div className={`rl-g${holds ? ' holds' : ''}${pop ? ' pop' : ''}`} data-testid="relic-gain" data-rdrop="unit" data-u={u.id}>
       <PortraitCard m={u} size="xs" level={false} name={false} tip={[u.name]} />
@@ -97,6 +98,7 @@ function GainRow({ s, u, r, e, pop, onGive }: { s: GameState; u: Merc; r: Relic;
       {holds ? <span className="rl-gnote">holds it</span> : <button type="button" className="btn small go" data-testid="relic-give" onClick={onGive}>{cur ? 'Swap' : 'Give'}</button>}
       <span className="rl-gline"><ModSlots mods={r.mods} e={e} lands={f.lands} small row />
         {cur && !holds && <span className="rl-gnow" {...tip(['Holds now', cur.name])}>now <RelicArt r={cur} className="sm" /><StarRow n={cur.star} size="xs" tip={false} /></span>}</span>
+      {!holds && <span className="rl-gnet" data-testid="relic-net" {...tip([cur ? `Net change, ${cur.name} off` : 'What it gives', 'a skill: its level now + the change'])}>{cur ? 'change: ' : 'gives: '}{net.parts.length ? net.parts.map((x, i) => <span key={x.label} className={x.d < 0 ? 'dn' : 'up'}>{i ? ', ' : ''}{x.text}</span>) : 'no change'}</span>}
     </div>
   );
 }

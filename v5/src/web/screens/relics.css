@@ -208,6 +208,9 @@
 .rl-gline { grid-column: 3; grid-row: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
 .rl-gnow { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; color: var(--muted); }
 .rl-gnote { font-size: 13px; color: var(--muted); }
+/* D-1103 point 1102: the net change of a give or swap, a skill as its level now + the change: under the row, gains green, losses red */
+.rl-gnet { grid-column: 2 / -1; font: 600 13px/1.3 var(--body); color: var(--muted); }
+.rl-gnet .up { color: var(--ok); } .rl-gnet .dn { color: var(--bad); }
 .rl-gain { min-width: 44px; padding: 3px 9px; border-radius: var(--r-pill); text-align: center; font: 800 16px/1.1 var(--body); background: var(--sunk); color: var(--ink); border: 1.5px solid var(--hair); }
 .rl-gain.up { background: var(--rl-fit, var(--ok)); border-color: var(--rl-fit, var(--ok)); color: #fff; } /* the Best fit popup sits outside .rl-screen */
 .rl-gain.dn { background: var(--rl-no, var(--bad)); border-color: var(--rl-no, var(--bad)); color: #fff; }

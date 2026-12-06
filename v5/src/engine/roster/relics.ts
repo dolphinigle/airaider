@@ -7,7 +7,7 @@
 
 import { P } from '../params';
 import { float, pick, weighted, type RngState } from '../rng';
-import { HALF_STARS, RELIC_MOD, RELIC_MODS, RELIC_TYPES, isWorkSkill, type RelicModDef } from '../data';
+import { HALF_STARS, RELIC_MOD, RELIC_MODS, RELIC_TYPES, isWorkSkill, type Attr, type RelicModDef, type SkillName } from '../data';
 import type { GameState, Merc, Relic, RelicMod, TicketKind, WornEffect } from '../types';
 import { newId } from '../util';
 import { relicName, relicRequest, relicSubtype, starText, ticketLine } from '../text';
@@ -156,6 +156,31 @@ export function modText(m: RelicMod, e = 1): string {
     case 'morale': return `+${n1(x * P.morale.roomRelicPerPoint)} Morale`;
     case 'thrifty': return `−${pc(x * z.thrifty)} goods`;
   }
+}
+/** D-1103 point 1102 (the designer: "when replacing another relic on merc, should instead show the net effect"): what swapping the unit's
+ *  relic for `r` changes, effect by effect (the new relic's effect less the one it holds, both at the Reliquary's Effectiveness `e`),
+ *  largest change first; zero changes left out. `text` is the one line: "Melee 6 + 1.5, Cooking 4.8 − 0.8, +12% damage" ("no change" when none). */
+export function swapNet(u: Merc, r: Pick<Relic, 'id' | 'mods'>, cur: Pick<Relic, 'id' | 'mods'> | undefined, e = 1): { parts: { label: string; d: number; text: string }[]; text: string } {
+  const a = relicEffect(r, u, e), b: WornEffect = cur ? relicEffect(cur, u, e) : { relic: '', skills: {}, attrs: {} };
+  const parts: { label: string; d: number; text: string; w: number }[] = [];
+  const sg = (x: number): string => (x > 0 ? '+' : '−');
+  const add = (label: string, d: number, show: (x: number) => string, w: number): void => { if (!/^0%?$/.test(show(Math.abs(d)))) parts.push({ label, d, text: `${sg(d)}${show(Math.abs(d))} ${label}`, w: Math.abs(d) * w }); };
+  // D-1103 point 1102 (the designer: "it should also show what the merc skill is, e.g., tailoring, shoudl say 10 + 1.7 instead of just
+  // 1.7"): a skill reads its level now (trained, with the relic it holds) and the change: "Tailoring 10 + 1.7"
+  for (const k of new Set([...Object.keys(a.skills), ...Object.keys(b.skills)]) as Set<SkillName>) {
+    const d = ((a.skills[k] ?? 0) - (b.skills[k] ?? 0)) / 10, now = (u.skills[k]?.level ?? 0) + (u.worn?.skills[k] ?? 0) / 10;
+    if (n1(Math.abs(d)) !== '0') parts.push({ label: k, d, text: `${k} ${n1(now)} ${d > 0 ? '+' : '−'} ${n1(Math.abs(d))}`, w: Math.abs(d) });
+  }
+  for (const k of new Set([...Object.keys(a.attrs), ...Object.keys(b.attrs)]) as Set<Attr>) add(k, ((a.attrs[k] ?? 0) - (b.attrs[k] ?? 0)) / 10, n1, 1);
+  for (const k of new Set([...Object.keys(a.work ?? {}), ...Object.keys(b.work ?? {})])) add(k, (a.work?.[k] ?? 0) - (b.work?.[k] ?? 0), pc, 10);
+  add('damage', (a.damage ?? 0) - (b.damage ?? 0), pc, 10);
+  add('HP', (a.hp ?? 0) - (b.hp ?? 0), pc, 10);
+  add('Morale', (a.morale ?? 0) - (b.morale ?? 0), n1, 0.2);
+  const t = (a.thrifty ?? 0) - (b.thrifty ?? 0);
+  if (pc(Math.abs(t)) !== '0%') parts.push({ label: 'goods', d: t, text: `${pc(Math.abs(t))} ${t > 0 ? 'fewer' : 'more'} goods`, w: Math.abs(t) * 10 }); // thrifty: fewer goods used is the gain
+  parts.sort((x, y) => y.w - x.w);
+  const out = parts.map(({ label, d, text }) => ({ label, d, text }));
+  return { parts: out, text: out.length ? out.map(x => x.text).join(', ') : 'no change' };
 }
 /** A relic's mods in one line (the text UI), empty slots as "·": "+1.5 Melee, +18% Smithy, ·". */
 export const modsLine = (r: Pick<Relic, 'mods'>, e = 1): string => [...r.mods.map(m => `${modText(m, e)} ${starText(m.star)}`), ...Array(Math.max(0, P.relic.slots - r.mods.length)).fill('·')].join(', ');

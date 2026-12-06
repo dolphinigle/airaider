@@ -8,7 +8,7 @@ import { needsMult } from '../difficulty'; // FT-036 (D-1103 point 971)
 import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, GENDERS, RACES, raceLabel, JOBS, NEEDS, RESEARCH, RESEARCH_NODES, parentsMet, type SkillName } from '../data';
 import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Relic, Wp } from '../types';
 import { seedRng } from '../rng';
-import { INN_SEEK_NODE, KIN_BUILDINGS, injuryLabel, worstInjury, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, PIT, effLevel, effLevelText, minStar, timesText, marketPrice, relicForLine, relicFor, relicsFor, bestFit, sellables, valueText, huntHit, huntPossible, modsLine, orbBlock, relicLine, reliquaryE } from '../roster';
+import { INN_SEEK_NODE, KIN_BUILDINGS, injuryLabel, worstInjury, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, PIT, effLevel, effLevelText, minStar, timesText, marketPrice, relicForLine, relicFor, relicsFor, bestFit, swapNet, sellables, valueText, huntHit, huntPossible, modsLine, orbBlock, relicLine, reliquaryE } from '../roster';
 import { allUnits, err, findUnit, hash, hashPick, idNum, info, round1, tally } from '../util';
 import { starText, themeRequest } from '../text';
 import { needFree } from '../events/read';
@@ -586,7 +586,7 @@ export function relicChoices(s: GameState): Choice[] {
   if (unit) {
     for (const f of relicsFor(s, unit)) {
       const p = projectDims(withHolder(s, f.relic.id, unit.id), 0), own = relicOf(s, unit.id);
-      const from = f.holder ? ` (off ${f.holder.name})` : '', swap = own ? `; ${own.name} goes back to the stock` : '';
+      const from = f.holder ? ` (off ${f.holder.name})` : '', net = swapNet(unit, f.relic, own, reliquaryE(s)).text, swap = own ? `; ${own.name} goes back to the stock; change: ${net}` : `; gives: ${net}`; // D-1103 point 1102
       out.push({ id: `rgv${idNum(f.relic.id)}`, label: `Give ${unit.name} ${relicForLine(f)}${from}${swap}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'giveRelic', relic: f.relic.id, unit: unit.id }, preview: { ...p, gain: f.power } });
     }
     const own = relicOf(s, unit.id);
