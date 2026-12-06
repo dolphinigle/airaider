@@ -7,7 +7,7 @@ type: lab
 question: Does the week report's call, with a thrall speaker named as one and its disposition in the tone, read clearly cold and give lines that fit the disposition on a cheap model?
 verdict: Yes. Two cold reads (the second clean on the thrall line); Haiku's thrall lines change with the disposition; the GUI shows the thrall's comment and edits its disposition.
 decisions: [D-1103]
-commit:
+commit: 518764252
 ---
 
 ## Question
