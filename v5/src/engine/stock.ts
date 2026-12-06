@@ -19,6 +19,7 @@ export function rationUnlocked(s: Pick<GameState, 'base'>, need: string): boolea
 }
 const groupOf = (good: string): string => FOOD_GOODS.has(good) ? 'Food'
   : good.endsWith(' essence') ? 'Essences' : GOODS[good]?.sources[0]?.building ?? 'Other';
+export const PRODUCERS = LEDGER.buildings.filter(b => ['Gatherers', 'Workshops'].includes(b.category)).map(b => b.name);
 const ORDER = ['Food', ...LEDGER.buildings.filter(b => ['Gatherers', 'Workshops'].includes(b.category)).map(b => b.name), 'Essences', 'Other'];
 
 /** Where a good is made, from the ledger: its production buildings and the buildings with its yield upgrade, else quest drops and the Market (both UIs' Stock lists). */

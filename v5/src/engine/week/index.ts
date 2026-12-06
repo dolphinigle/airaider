@@ -19,7 +19,7 @@ import { needItems } from '../base/tree';
 import { unmetShown } from './unmet';
 export { unmetShown } from './unmet';
 import type { SkillName } from '../data/content';
-import { RATION_GOOD, rationUnlocked, madeAt, stockGroupOf, stockSummary, usedAt } from '../stock';
+import { PRODUCERS, RATION_GOOD, rationUnlocked, madeAt, stockGroupOf, stockSummary, usedAt } from '../stock';
 import { needFree } from '../events/read';
 import { difficultyChoices, needsMult, setDifficulty } from '../difficulty';
 import { calendarView, type CalendarView } from '../calendar';
@@ -628,8 +628,20 @@ export interface GoodsGroupView { name: string; total: number; change: number; w
  * any of them is. `rations`: the group's goods that sit in the Rations (named, never counted). A group whose goods are all rations
  * is left out.
  */
-export function goodsView(s: GameState, expected: WeekPreview | null = previewWeek(s)): GoodsGroupView[] {
+export function goodsView(s: GameState, expected: WeekPreview | null = previewWeek(s), byMaker = false): GoodsGroupView[] {
   const inRations = new Set(rationView(s, expected).flatMap(r => r.goods)), { goods, groups } = stockView(s, expected);
+  // D-1103 point 1105 (the designer: "instead of having the needs at top then group by production donw, just make everything grouped by
+  // the production buidling"): the GUI's left bar asks byMaker: every good, the rations' too, under the building that makes it (its
+  // first source), in the ledger's building order; a good no building makes under Other
+  if (byMaker) {
+    const maker = (g: string): string => GOODS[g]?.sources[0]?.building ?? 'Other';
+    const names = [...new Set([...PRODUCERS, ...goods.map(x => maker(x.good)), 'Other'])];
+    return names.flatMap((name): GoodsGroupView[] => {
+      const rows = goods.filter(x => maker(x.good) === name), ws = rows.flatMap(x => (x.weeks == null ? [] : [x.weeks]));
+      return rows.length ? [{ name, total: rows.reduce((a, x) => a + x.stock, 0), change: rows.reduce((a, x) => a + x.net, 0), weeks: ws.length ? Math.min(...ws) : null,
+        low: rows.some(x => x.low), notEnough: rows.some(x => x.notEnough), goods: rows, rations: rows.filter(x => inRations.has(x.good)).map(x => x.good) }] : [];
+    });
+  }
   const grouped = new Set(groups.flatMap(g => g.goods.map(x => x.good))), loose = goods.filter(x => !grouped.has(x.good));
   const all = groups.map(g => ({ name: g.name, goods: g.name === 'Other' ? [...g.goods, ...loose] : g.goods }));
   if (loose.length && !groups.some(g => g.name === 'Other')) all.push({ name: 'Other', goods: loose });

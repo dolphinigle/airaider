@@ -63,12 +63,12 @@ const groupName = async h => (await h.locator('xpath=ancestor::div[starts-with(@
 // 1. the base at week 31: the Goods under the Rations, each group collapsed, a header with its total
 await load('goods-base.json');
 const W = await width();
-check((await goods.count()) === 1 && /goods/i.test(await goods.innerText()), 'the left bar has a Goods list under the Rations');
+check((await goods.count()) === 1 && /goods/i.test(await goods.innerText()), 'the left bar has its Goods list');
 const nHeads = await heads().count();
 check(nHeads >= 3, `the Goods list has its groups as headers with an arrow (${nHeads})`);
 const closed = await page.locator('[data-testid="goods"] .rp-ghead[aria-expanded="false"]').count();
 check(closed === nHeads, `nothing is short, so every group starts collapsed (${closed}/${nHeads})`);
-check((await page.locator('[data-testid="goods"] .rp-good').count()) === 0, 'collapsed, no good rows show');
+check((await page.locator('[data-testid="goods"] .rp-good:not(.out):not(.short)').count()) === 0, 'collapsed, only out or short goods show');
 await shot('base-collapsed', false);
 
 // 2. one group opened: its goods with a count; the ration goods stay in the Rations rows only
@@ -80,12 +80,13 @@ const rows = goodsOf(target);
 const first = await rows.first().innerText();
 check(/\d/.test(first), `a good row shows its count (${first.replace(/\s+/g, ' ')})`);
 check(/[−+▲▼]\d|\b0\b/.test(`${first} ${await rows.first().getAttribute('data-tip')}`), "a good row shows this week's net"); // ▲/▼ on the chip, 0 in its tip
-const rationGoods = await page.evaluate(() => [...document.querySelectorAll('[data-testid^="ration-"]')].map(e => e.getAttribute('title') ?? ''));
-check(rationGoods.length >= 5, `the ration rows are still there (${rationGoods.length}: every need's, D-1103 point 759)`);
-for (const g of ['water', 'vegetables', 'linen']) check((await page.locator(`[data-testid="good-${g}"]`).count()) === 0, `${g} (a ration row's good) is not listed again under Goods`);
+// D-1103 point 1105: no rations block on the wide bar; every good sits under the building that makes it, names only in the tips
+check((await page.locator('[data-testid^="ration-"]').count()) === 0, 'no ration rows on the wide bar (point 1105)');
+check((await page.locator('[data-testid="goods"] .rp-name').count()) === 0, 'no names on the bar (point 1105: icons only)');
 await shot('base-group-open', false);
 // every group open: the panel stays narrow and scrolls inside itself
 for (let i = 0; i < nHeads; i++) { const h = heads().nth(i); if ((await h.getAttribute('aria-expanded')) === 'false') await h.click(); }
+for (const g of ['water', 'vegetables']) check((await page.locator(`[data-testid="good-${g}"]`).count()) === 1, `${g} (a ration's good) is listed once, under its maker (point 1105)`);
 // D-0484: a header is its own goods' (no group of ration goods alone): every open group lists a good of its own
 const bare = await page.locator('[data-testid="goods"] .rp-group').evaluateAll(gs => gs.filter(g => !g.querySelector('.rp-good')).map(g => g.getAttribute('data-testid')));
 check(bare.length === 0, `every group holds a good beyond the rations (${bare.join(', ') || 'none bare'})`);
@@ -139,12 +140,11 @@ if (other) {
   await page.waitForTimeout(300);
   check((await page.locator(`[data-testid="stock-good"].lit[data-good="${other}"]`).count()) === 1 && (await page.locator('[data-testid="stock-good"].lit').count()) === 1, `on the Stock, another good moves the light (${other})`);
 }
-// a ration row opens the Stock on its good too
-await click('[data-testid="ration-Drink"]');
+// a ration's good opens the Stock on itself too (point 1105: under its maker)
+await click('[data-testid="good-water"]');
 await page.waitForTimeout(300);
-check((await page.locator('[data-testid="stock-good"].lit[data-good="water"]').count()) === 1, 'a ration row opens the Stock on its good');
-await click('[data-testid="ration-Food"]');
-await sameWidth(W, 'the Food row pressed');
+check((await page.locator('[data-testid="stock-good"].lit[data-good="water"]').count()) === 1, "a ration's good opens the Stock on itself");
+await sameWidth(W, 'water pressed');
 await shot('stock-food', false);
 // from a sub-screen (the Roster): back to the base, then the Stock
 await click('.shead button:has-text("←")');

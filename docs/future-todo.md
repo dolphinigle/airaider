@@ -670,7 +670,7 @@ The designer, verbatim: "add a todo for v5 where you need to playtest the quest 
 
 The designer, verbatim: "the goods screen on the left is way too crowded i think. (1) remove the names, just icons should do (2) in full game, i think we want to get rid of partials (eg. 9.2) and just multiply them into integers and round things."
 
-- **(1) Icons only:** the left goods panel (shell.tsx, redone in point 1076) drops each good's name and shows its icon, the stock and the ⛔/⚠ marks (point 1066); the name moves to the icon's hover and click, and the text UI keeps its names (text-UI parity). Check every good has an icon that reads apart from its neighbours at the panel's size (Haiku on 1:1 crops) before the names go.
+- **(1) Icons only (built, D-1103 point 1105, grouped by the producing building):** the left goods panel (shell.tsx, redone in point 1076) drops each good's name and shows its icon, the stock and the ⛔/⚠ marks (point 1066); the name moves to the icon's hover and click, and the text UI keeps its names (text-UI parity). Check every good has an icon that reads apart from its neighbours at the panel's size (Haiku on 1:1 crops) before the names go.
 - **(2) Whole numbers in the real game:** no fractional goods anywhere a player reads them (stock 9.2, a ration 0.8, a recipe's 1.5 in). Scale the goods' units by one factor (x5 or x10, picked so the smallest portion and recipe amount land on whole numbers) and round what remains; the paper (tools/balance) works in the new unit so prices, rations and recipes stay in step. To settle for v6: the factor, and where rounding happens (amounts held as integers in the engine, or only rounded for display).
 
 ## FT-077 — Enemy skills: several names each, per faction

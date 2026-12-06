@@ -93,15 +93,16 @@ button.tb-block:hover { background: var(--dark-2); }
 .seed { width: 120px; font: 500 var(--t-md) var(--mono); padding: var(--s1) var(--s2); border: 1px solid var(--edge); border-radius: var(--r); background: var(--panel); color: var(--ink); }
 
 /* ---------------------------------------------------------------- the resource rail (D-0451, D-0452, D-0483, D-0484): a column left of the screen */
-.respanel { position: sticky; top: var(--res-top, 64px); width: 214px; overflow-x: hidden; max-height: calc(100vh - var(--res-top, 64px) - var(--s3) - var(--k-dock-h, 0px)); overflow-y: auto;
+.respanel { position: sticky; top: var(--res-top, 64px); width: 136px; overflow-x: hidden; max-height: calc(100vh - var(--res-top, 64px) - var(--s3) - var(--k-dock-h, 0px)); overflow-y: auto;
   background: var(--panel); border: 1px solid var(--edge); border-radius: var(--r); box-shadow: var(--sh1); font-size: var(--t-sm); color: var(--ink); padding: var(--s1) 0; }
-/* D-1103 point 1072 ("VERY MESSY esp when lots of shorategs"): one column, one line a row; every row the same fixed columns (icon, name,
+/* D-1103 point 1105 (FT-076 (1): "remove the names, just icons should do"): icons only, the names in the tips; the panel 136 px (was 214).
+   D-1103 point 1072 ("VERY MESSY esp when lots of shorategs"): one column, one line a row; every row the same fixed columns (icon, name,
    stock, change, ⛔/⚠) and a 16 px end cell (a ration's ▸), so the numbers, arrows and marks line up down the whole panel. The state is the
    number's colour and the mark (out red, short amber); no tinted rows. A nested row only indents its icon: its columns stay put. */
 .rp-rows, .rp-rlist, .rp-list { display: grid; }
 .rp-line { display: grid; grid-template-columns: minmax(0, 1fr) 16px; align-items: center; }
-.rp-row { display: grid; grid-template-columns: 18px minmax(0, 1fr) 32px 36px 12px; column-gap: 3px; align-items: center; min-height: 22px; padding: 1px 2px 1px 6px; box-sizing: border-box; width: 100%; }
-.rp-item { padding-left: 16px; grid-template-columns: 16px minmax(0, 1fr) 32px 36px 12px; min-height: 20px; }
+.rp-row { display: grid; grid-template-columns: 18px 36px 38px 12px; column-gap: 3px; align-items: center; min-height: 22px; padding: 1px 2px 1px 6px; box-sizing: border-box; width: 100%; }
+.rp-item { padding-left: 6px; grid-template-columns: 18px 36px 38px 12px; min-height: 20px; }
 .rp-ic { font-family: "Game Emoji", var(--body); font-size: 16px; line-height: 1; text-align: center; }
 .rp-item .rp-ic { font-size: 14px; }
 .rp-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
@@ -134,7 +135,9 @@ button.tb-block:hover { background: var(--dark-2); }
 .rp-goods { padding-top: 2px; }
 .rp-sub { display: flex; align-items: center; justify-content: space-between; font: 600 var(--t-sm) var(--body); color: var(--ink); padding: 1px 6px; border-top: 1px solid var(--hair); margin-top: 2px; }
 .rp-ghead { font-weight: 600; }
-.rp-arrow { color: var(--gold); font-size: 12px; }
+.rp-ghead { grid-template-columns: 30px 36px 38px 12px 10px; } /* point 1105: the icon cell 12 px wider than a good row's, so the numbers line up with the indented goods */
+.rp-ghead .rp-ic { text-align: left; }
+.rp-arrow { color: var(--ink); font-size: 12px; font-weight: 700; text-align: center; }
 .rp-note { padding: 2px var(--s3); font-size: var(--t-xs); color: var(--muted); }
 
 /* the per-good table in its drawer: stacked rows, never a wide table */
