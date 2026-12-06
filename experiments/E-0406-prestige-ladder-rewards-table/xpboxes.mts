@@ -14,7 +14,7 @@ const file = new URL('../../v5/src/engine/params.ts', import.meta.url);
 let src = readFileSync(file, 'utf8'), n = 0;
 const out: [number, string][] = [];
 for (const [k, x] of P.prestige.ladder.rewards as [number, string][]) {
-  if (!x.startsWith('item:skillXp:')) continue;
+  if (!x.startsWith('item:skillXp:') || x.startsWith('item:skillXp:generic')) continue; // D-1103 point 1152: any-skill Skill XP stays itself
   const it = parseItem(x)!, star = stars[k] ?? stars.at(-1)!, worth = itemValue(it), to = `box:${star}:${worth}`;
   const from = `[${k}, '${x}']`;
   if (src.split(from).length !== 2) throw new Error(`rung ${k}: ${from} not found once`);

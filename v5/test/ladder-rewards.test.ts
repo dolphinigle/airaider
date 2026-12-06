@@ -20,7 +20,7 @@ describe('D-1103 point 333: the ladder\'s reward table', () => {
   it('the designer\'s split: 18 potions, two of each star; Skill XP of all three forms; D-1237: the gold rungs are orbs, every fifth an exalt', () => {
     const heal = items.filter(([, it]) => it?.kind === 'heal').map(([, it]) => it!.star);
     expect(heal).toEqual([1, 1, 1.5, 1.5, 2, 2, 2.5, 2.5, 3, 3, 3.5, 3.5, 4, 4, 4.5, 4.5, 5, 5]);
-    expect(items.filter(([, it]) => it?.kind === 'skillXp')).toEqual([]); // D-1103 point 1149: the Skill XP rungs are lootboxes
+    expect(items.filter(([, it]) => it?.kind === 'skillXp').every(([, it]) => it!.form === 'generic')).toBe(true); // D-1103 points 1149, 1152: only any-skill Skill XP is left; no named skill's
     expect(table.filter(([, x]) => x.startsWith('gold:'))).toEqual([]);
     const orbs = items.filter(([, it]) => it?.kind === 'reroll' || it?.kind === 'exalt');
     expect(orbs).toHaveLength(65);
@@ -46,10 +46,11 @@ describe('D-1103 point 333: the ladder\'s reward table', () => {
     expect(rungFor(s, kr).item).toEqual(parseItem(xr));
     expect(rungFor(s, kr).text).toContain('Raise main skill');
   });
-  it('D-1103 point 1149: the 131 Skill XP rungs are lootboxes, worth the Skill XP item each replaced, their stars rising with the ladder; one opens at once', () => {
+  it('D-1103 points 1149, 1152: the 88 named-skill and random-skill Skill XP rungs are lootboxes, worth the item each replaced, their stars rising with the ladder; one opens at once', () => {
     const boxes = table.filter(([, x]) => x.startsWith('box:')).map(([k, x]) => [k, ...x.split(':').slice(1).map(Number)] as [number, number, number]);
-    expect(boxes).toHaveLength(131);
-    expect(new Set(boxes.map(b => b[2]))).toEqual(new Set([37, 49, 216])); // the 1★ specific, random and any-skill Skill XP items' worth
+    expect(boxes).toHaveLength(88);
+    expect(new Set(boxes.map(b => b[2]))).toEqual(new Set([37, 49])); // the 1★ named-skill and random-skill Skill XP items' worth
+    expect(items.filter(([, it]) => it?.kind === 'skillXp')).toHaveLength(43); // point 1152: the any-skill ones are Skill XP again
     expect(boxes.every((b, i) => i === 0 || b[1] >= boxes[i - 1]![1])).toBe(true);
     const [k, star, worth] = boxes[0]!;
     expect(rung(k)).toMatchObject({ kind: 'box', star, worth, prize: false });

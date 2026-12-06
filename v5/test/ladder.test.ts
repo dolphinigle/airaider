@@ -31,7 +31,7 @@ describe('D-0367: the Prestige ladder', () => {
     for (let k = 1; k < ks.length; k++) expect(ks[k]!.at).toBeGreaterThan(ks[k - 1]!.at);
     expect(ks[0]).toMatchObject({ at: P.prestige.ladder.rungs[0]![0], kind: 'recruit', star: P.prestige.ladder.firstStar }); expect(P.prestige.ladder.firstStar).toBe(4); // the rungs are a table (P.prestige.ladder.rungs)
     expect(ks[0]!.at).toBeGreaterThan(P.prestige.buildingPerW); // E-0260: above a lone Library's starting Scribe (one point of work)
-    expect(ks.slice(1, 9).map(r => r.kind)).toEqual(['item', 'box', 'box', 'relic', 'item', 'item', 'box', 'recruit']); // D-1103 point 1149: the Skill XP rungs are lootboxes; D-1028: the first captive prize is a recruit; D-1139: the reward table re-placed on the re-applied ladder (R87); D-1237: rung 6's gold is a reroll orb
+    expect(ks.slice(1, 9).map(r => r.kind)).toEqual(['item', 'box', 'box', 'relic', 'item', 'item', 'item', 'recruit']); // D-1103 point 1149: the Skill XP rungs are lootboxes; D-1028: the first captive prize is a recruit; D-1139: the reward table re-placed on the re-applied ladder (R87); D-1237: rung 6's gold is a reroll orb
     expect(ks.map(r => r.at)).toEqual(P.prestige.ladder.rungs.slice(0, 30).map(r => r[0]));
   });
 

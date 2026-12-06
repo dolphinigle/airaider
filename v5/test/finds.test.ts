@@ -88,7 +88,7 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
   it('small rungs (a consumable each, D-0976) between prizes; the prizes cycle relic, captive, recruit at 3★ and rise by ½★ a round, capped; D-1027, D-1178: the later relic prizes are relic Unknowns; D-1028: the first captive prize is a recruit', () => {
     const L = P.prestige.ladder;
     expect(rung(0)).toMatchObject({ kind: 'recruit', star: P.prestige.ladder.firstStar, prize: true }); // 4★ since D-1103 point 327;
-    expect([1, 2, 3, 4, 5, 6, 7, 8].map(k => rung(k).kind)).toEqual(['item', 'box', 'box', 'relic', 'item', 'item', 'box', 'recruit']); // D-1103 point 1149: the Skill XP rungs are lootboxes; D-1139: the reward table re-placed (R87); D-1237: rung 6's gold is a reroll orb
+    expect([1, 2, 3, 4, 5, 6, 7, 8].map(k => rung(k).kind)).toEqual(['item', 'box', 'box', 'relic', 'item', 'item', 'item', 'recruit']); // D-1103 point 1149: the Skill XP rungs are lootboxes; D-1139: the reward table re-placed (R87); D-1237: rung 6's gold is a reroll orb
     const all = Array.from({ length: 80 }, (_, k) => rung(k)).filter(r => r.prize && r.index > 0);
     // D-1099 point 25: past the first two unit tickets (D-1028) a recruit prize is a lootbox (P.prestige.ladder.prizeBoxes: a week of progress where it lands)
     expect(all.slice(0, 9).map(r => r.kind)).toEqual(['relic', 'recruit', 'box', 'relicUnknown', 'captive', 'box', 'relicUnknown', 'captive', 'box']);
