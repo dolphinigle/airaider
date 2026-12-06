@@ -12,7 +12,7 @@ if (!process.argv.includes('--no-magic')) {
   C.goods.push(mana); G.mana = mana;
   const runes = { name: 'runestones', tier: 2, raw: false, sources: [{ building: LAB, gathered: false, recipes: [['stone', 'mana']] }] };
   C.goods.push(runes); G.runestones = runes;
-  const rec = { jewelry: ['gems', 'runestones'], potion: ['herbs', 'mana', 'glassware'], 'magic scrolls': ['parchment', 'ink', 'mana'], 'frost essence': ['gems', 'salt', 'mana'], 'lightning essence': ['machinery', 'glassware', 'mana'],
+  const rec = { jewelry: ['gems', 'runestones'], potion: ['herbs', 'mana', 'glassware'], 'magic scrolls': ['parchment', 'ink', 'mana'], 'frost essence': ['gems', 'runestones', 'mana'], 'lightning essence': ['machinery', 'glassware', 'mana'],
     'fire essence': ['bombs', 'moonshine', 'mana'], 'dark essence': ['poison', 'opium', 'mana'], 'spirit essence': ['holy water', 'incense', 'mana'] };
   for (const [g, r] of Object.entries(rec)) { const x = good(g); if (x.sources[0].recipes.length !== 1) throw new Error(g); x.sources[0].recipes = [r]; }
   const lab = bld(LAB);
