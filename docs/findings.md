@@ -224,6 +224,7 @@ Rules:
 - **On magenta, gpt-image-2.5-sunburst medium inks figures in black when the last line asks, and a key with edge un-blending and despill leaves no pink on them; heads are 1.4-1.7x sharper than transparent output; the template (t-v76, own sprites, a neutral placeholder) changes nothing on magenta and none leaks its look; the unoutlined attack glow keeps a faint pink rim** (E-0462)
 - **Telling gpt-image-2.5 to draw no effects on sprites (an Effects line, the attack shown by pose and weapon alone, the template burst marked as reach only) removes every effect; the near-black outline then closes round every cell, so the magenta key leaves no pink rim anywhere (Haiku 16/16 no effects, 0 fringe px, heads ~2x today's transparent)** (E-0462)
 - **A magenta key must find the pockets inside a figure by hue.** The model draws enclosed background pockets darker or lighter than the key colour, so a distance-from-key rule leaves them; a hue band (285-330°) grown from strictly magenta pixels clears them while crimson, rose, purple and plum survive, and the live key also clears the line's soft edge it would otherwise turn into ghost strips (E-0462)
+- **A building whose tiles are not goods still takes the E-0379 tile recipe: one station a key on one shared ground, styled by the key's own data (the Embassy: a faction's banner colours, mark and gifts)** (E-0463)
 
 ## Doesn't work
 

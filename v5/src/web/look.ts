@@ -3,7 +3,7 @@
 // engine's state, choices() or its read helpers.
 
 import type { Choice, Command, Foe, GameState, Merc } from '../engine/types';
-import { BATTLE_GLYPH, SKILL_GLYPH, TYPE_GLYPH, artKey, goodGlyph, manpowerWarn } from '../engine/index';
+import { BATTLE_GLYPH, FACTIONS, SKILL_GLYPH, TYPE_GLYPH, artKey, favourKey, goodGlyph, manpowerWarn } from '../engine/index';
 import { STAND_IN } from '../engine/data';
 import UNIT_ART from './unit-art.json';
 import { installedLook, installedLookByBase, type ArtUnit } from '../unitart/shared';
@@ -265,6 +265,10 @@ TILE_ART.Scriptorium = [...Object.keys(TILE_FROM.Scriptorium!), 'books'];
 TILE_ART.Atelier = [...Object.keys(TILE_FROM.Atelier!), 'instruments', 'art', 'figurines', 'fine art'];
 /** D-1136 (D-1103 points 544, 560, 574): a renamed good keeps its old picture file until it is redrawn. */
 const OLD_FILE: Record<string, string> = { ore: 'iron ore', moonshine: 'spirits', buckles: 'belts and clasps' };
+/** E-0463 (the designer, 2026-12-06: "pls add images for the embassy tiles"): an Embassy tile's key is the favour of the faction it lobbies;
+ *  its picture is the envoy's table in that faction's colours, `embassy-<faction id>.jpg`. */
+TILE_ART.Embassy = [...FACTIONS.map(f => favourKey(f)), 'empty'];
+for (const f of FACTIONS) OLD_FILE[favourKey(f)] = f.id;
 /** E-0441 (the designer, 2026-12-04: "for tiles that have multiple recipes, pls make each recipe image different"): every recipe key of a good
  *  with several recipes in its building (tiles.ts tileKey, "milk/grain") has its own picture, `<building>-<good>--<inputs>.jpg`. */
 const RECIPE_ART: Record<string, string[]> = {

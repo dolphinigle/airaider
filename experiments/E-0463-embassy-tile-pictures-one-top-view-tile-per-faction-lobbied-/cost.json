@@ -1,0 +1,41 @@
+[
+  {
+    "at": "2026-12-06T09:08:54.152Z",
+    "sheet": "tiles-3",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 420,
+    "out": 439,
+    "cost": 0.01527,
+    "ms": 17343,
+    "ok": true
+  },
+  {
+    "at": "2026-12-06T09:08:55.767Z",
+    "sheet": "tiles-1",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 455,
+    "out": 439,
+    "cost": 0.01545,
+    "ms": 18957,
+    "ok": true
+  },
+  {
+    "at": "2026-12-06T09:09:02.388Z",
+    "sheet": "tiles-2",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 454,
+    "out": 439,
+    "cost": 0.01544,
+    "ms": 25575,
+    "ok": true
+  }
+]
