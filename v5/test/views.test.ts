@@ -6,6 +6,7 @@ import {
   P, assignEffect, attrEffects, attrTenths, buildingKey, canWork, choices, clone, costView, levelGate, levelSummary, levelGain, maxHp, moraleBreakdown, moraleParts, moraleSources, power, wage, needScore, newGame, pitXp, lessonStatus, skillXpNeed, topSkillOf, xpBar, prestigeBar, previewMorale, previewWeek, step, topBar, type GameState,
 } from '../src/engine';
 import { applyBaseCommand, buildCost, goodValue, makeBuilding, shortOf, treeOf } from '../src/engine/base';
+import { nodeCost } from '../src/engine/base/tree';
 import type { GameEvent } from '../src/engine/types';
 import { BUILDINGS, DREADS, GOOD_GLYPH, GOOD_NAMES, JOBS, LEDGER } from '../src/engine/data';
 import { allUnits } from '../src/engine/util';
@@ -193,6 +194,11 @@ describe('week/views: costs, the level gate, the Pit', () => {
       }
       // red as shortOf reads it, every chip
       expect(items.some(i => i.short), n).toBe(shortOf(s, c).length > 0);
+    }
+    // D-1103 point 1132: every build is T1 now (one material), so the multi-material case is read on the Smithy's later nodes (T2.5 and up)
+    for (const nd of treeOf('Smithy')) {
+      const c = nodeCost('Smithy', nd, 0), mats = costView(s, c).filter(i => i.kind === 'goods');
+      if (c.wp > 0 && c.materials.length > 1) { several++; c.materials.forEach((g, k) => expect(mats[k]!.need * goodValue(g)).toBeCloseTo(c.wp / c.materials.length, 9)); }
     }
     expect(several).toBeGreaterThan(0);
     // a seed the stock lacks (a research yield step's cost): D-1103 point 617 ("upgrades dont autobuy"): its chip is red whatever the

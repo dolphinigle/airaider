@@ -219,9 +219,8 @@ td .chips + .chips { margin-top: 4px; }
     <h1>Production Chains</h1>
     <p class="lede">The real game's goods and buildings for the default scenario, a mercenary company. <b>Key design</b>: why scenarios differ by their goods, and the common pool. <b>Goods</b>: each good's tier and recipe. <b>Chains</b>: what the company gathers, makes and consumes each week. <b>Buildings</b>: the one source for every building's Jobs, slots, goods, toggles and upgrades. Click any good to trace its chain.</p>
     <div class="stats" id="stats"></div>
-    <div class="viewbar" id="viewbar"><b>Goods shuffle: waiting for your OK (D-1103 point 1128)</b>
-      <span class="seg"><button type="button" data-v="proposed">Proposed</button><button type="button" data-v="live">Live game</button></span>
-      <span>Every tab draws the view picked here. The changes, one by one: <a href="#proposal">Proposed changes</a>. Workers per building: <a href="#workers">Workers</a>.</span></div>
+    <div class="viewbar" id="viewbar"><b>Goods shuffle built (D-1103 points 1125-1137)</b>
+      <span>What changed, one by one: <a href="#proposal">Goods shuffle</a>. Workers per building: <a href="#workers">Workers</a>.</span></div>
   </header>
 
   <nav class="tabs" id="tabs" role="tablist">
@@ -229,7 +228,7 @@ td .chips + .chips { margin-top: 4px; }
     <button type="button" role="tab" data-t="goods" aria-selected="false">Goods</button>
     <button type="button" role="tab" data-t="chains" aria-selected="false">Chains</button>
     <button type="button" role="tab" data-t="buildings" aria-selected="false">Buildings</button>
-    <button type="button" role="tab" data-t="proposal" aria-selected="false">Proposed changes</button>
+    <button type="button" role="tab" data-t="proposal" aria-selected="false">Goods shuffle</button>
     <button type="button" role="tab" data-t="workers" aria-selected="false">Workers</button>
   </nav>
   <div class="tabpane prop" id="tab-proposal" hidden></div>
@@ -394,10 +393,7 @@ document.getElementById("tabs").addEventListener("click", e => { const b = e.tar
 window.addEventListener("hashchange", () => { const h = location.hash.slice(1); if (["key", "buildings", "goods", "chains", "proposal", "workers"].includes(h)) showTab(h); });
 document.addEventListener("click", e => { const a = e.target.closest('a[href^="#"]'); const h = a && a.getAttribute("href").slice(1); if (["buildings", "goods", "chains", "proposal", "workers", "key"].includes(h)) { e.preventDefault(); showTab(h); } });
 // ---------- the view: the goods shuffle proposed (D-1103 point 1128) or the live game ----------
-let VIEW = "proposed"; try { VIEW = localStorage.getItem("pc.view") || "proposed"; } catch (e) {}
-const LAB = VIEW === "proposed" ? "Mage Tower" : "Laboratory"; // D-1103 point 1133: the Laboratory renamed, opening at T1
-document.querySelectorAll("#viewbar button").forEach(b => { b.setAttribute("aria-pressed", b.dataset.v === VIEW);
-  b.addEventListener("click", () => { if (b.dataset.v === VIEW) return; try { localStorage.setItem("pc.view", b.dataset.v); } catch (e) {} location.reload(); }); });
+const LAB = "Mage Tower"; // D-1103 point 1133: the Laboratory renamed, opening at T1
 
 </script>
 <script>
@@ -424,10 +420,11 @@ const PLAN = [
     ["coal", 2, null, "a deeper seam: the hot fuel"], ["salt", 1, null, "rock salt: a staple from the start"], ["gems", 4, [["stone", "bombs"]], "blasted out of the deep rock"]]],
   ["Workshop", "Crafting", [
     ["woodenware", 2, [["wood"]], "turned cups, bowls and barrels"], ["planks", 1, [["wood"]], "sawn"], ["rope", 1, [["flax"]], "twisted"],
-    ["pottery", 2, [["clay"]], "fired jugs, jars and pots"], ["furniture", 2, [["planks"]], "plain chairs, tables and cots"],
+    ["furniture", 2, [["planks"]], "plain chairs, tables and cots"],
     ["practice weapons", 2, [["planks", "leather"]], "wooden swords with leather grips, worn out weekly"],
     ["cushions", 3, [["linen", "wool"]], "linen stuffed with wool"],
-    ["luxury furniture", 4, [["furniture", "cushions", "velvet"]], "upholstered in velvet: furniture two tiers up"]]],
+    ["luxury furniture", 4, [["furniture", "cushions", "velvet"]], "upholstered in velvet: furniture two tiers up"],
+    ["glassware", 3, [["sand", "lye", "coal"]], "sand and ash in the furnace: the fine vessel; a T3 building material (moved from the Smithy, D-1103 point 977; from the Laboratory, point 1132)"]]],
   ["Tailor", "Tailoring", [
     ["linen", 1, [["flax"]], "woven"], ["rags", 1, [["hides"]], "hide wraps"],
     ["leather", 1, [["hides"]], "tanned hides: T1 (D-1103 point 973)"], ["basic clothes", 2, [["linen"], ["wool"]], "tunics and trousers"],
@@ -440,19 +437,21 @@ const PLAN = [
     ["iron tools", 2, [["iron", "planks"]], "hafted"],
     ["cages", 3, [["steel", "rope"]], "steel bars lashed shut: nothing breaks out"], ["armaments", 3, [["iron", "planks", "leather"]], "blades, spear shafts and shields with leather grips"],
     ["steel", 3, [["iron", "coal"]], "iron worked hotter with coal"], ["steel tools", 4, [["steel", "planks"]], "iron tools two tiers up"],
-    ["mail", 4, [["steel", "linen", "buckles"]], "steel rings over a padded linen coat, buckled on"], ["machinery", 4, [["steel", "rope", "oil"]], "greased winches, pulleys and cranes; a T4 building material"]]],
+    ["armour", 4, [["steel", "linen", "buckles"]], "steel plate and rings over a padded linen coat, buckled on (renamed from mail: D-1103 point 1135)"], ["machinery", 4, [["steel", "rope", "oil"]], "greased winches, pulleys and cranes; a T4 building material"]]],
   ["Alchemy Lab", "Alchemy", [
     ["oil", 1, [["fish"], ["flax"]], "rendered from fish, or linseed pressed from flax"], ["lye", 2, [["wood", "water"]], "ash leached in water"],
     ["soap", 3, [["oil", "lye", "flowers"]], "scented with flowers"],
-    ["poison", 3, [["flowers", "moonshine"], ["mushrooms", "moonshine"]], "nightshade or toadstool steeped in moonshine"],
-    ["fragrance", 4, [["flowers", "moonshine", "glassware"]], "perfume: flowers steeped in moonshine, bottled"]]],
+    ["fragrance", 4, [["flowers", "moonshine", "glassware"]], "perfume: flowers steeped in moonshine, bottled"],
+    ["bombs", 3, [["pottery", "coal", "fertilizer"]], "black powder in a clay pot, its saltpetre from manure beds: fireworks, blasting and battle bombs (moved from the Workshop, D-1103 point 977; from the Laboratory, point 1132)"],
+    ["dye", 3, [["flowers", "lye"], ["mushrooms", "lye"]], "lye fixes the colour (was salt) (made at the Alchemy Lab again: D-1103 point 1134)"]]],
   ["Apothecary", "Doctor", [
     ["lotions", 4, [["milk", "honey", "oil", "salve"]], "a rich cream: milk and honey in salve and oil, no still (moved from the Alchemy Lab, D-1103 point 977)"],
     ["bandages", 1, [["linen"]], "linen strips, boiled"],
     ["salve", 2, [["herbs", "oil"]], "rubbed on"], ["pipeweed", 2, [["smokeleaf", "woodenware"]], "cured and smoked in a pipe"],
-    ["potion", 3, [["herbs", "moonshine", "glassware"]], "drunk; glassware is the bottle"], ["sweet resin", 3, [["smokeleaf", "honey"]], "the leaf's resin pressed with honey"],
+    ["potion", 3, [["herbs", "mana", "glassware"]], "herbs steeped in mana; glassware is the bottle (D-1103 point 1133)"], ["sweet resin", 3, [["smokeleaf", "honey"]], "the leaf's resin pressed with honey"],
     ["medicines", 4, [["bandages", "salve", "potion"]], "the physician's kit"], ["tea", 4, [["flowers", "sugar", "honey", "milk"]], "a sweet blossom milk tea (D-1043: a hard recipe)"],
-    ["opium", 4, [["sweet resin", "glassware", "flowers"]], "poppy milk in the resin, smoked from a glass lamp in the den"]]],
+    ["opium", 4, [["sweet resin", "glassware", "flowers"]], "poppy milk in the resin, smoked from a glass lamp in the den"],
+    ["poison", 3, [["flowers", "moonshine"], ["mushrooms", "moonshine"]], "nightshade or toadstool steeped in moonshine (moved from the Alchemy Lab: D-1103 point 1128)"]]],
   ["Kitchen", "Cooking", [
     ["gruel", 1, [["grain", "water"], ["vegetables", "water"]], "the thralls' bowl"],
     ["soup", 2, [["fish", "water"], ["mushrooms", "water"]], "the stock pot: fish or mushroom soup"], ["sugar", 2, [["vegetables"]], "sugar beets boiled down"],
@@ -470,66 +469,26 @@ const PLAN = [
   ["Shrine", "Spirit", [
     ["charms", 1, [["wood", "herbs"]], "carved wood stuffed with herbs"],
     ["incense", 3, [["sweet resin", "herbs"]], "burnt resin and herbs: a costly temple luxury"], ["candles", 2, [["honey"]], "beeswax"],
-    ["holy water", 3, [["water", "charms"]], "water blessed with charms"], ["spirit essence", 4, [["charms", "holy water", "incense"]], "the whole rite distilled"]]],
-  ["Laboratory", "Magic (opens at T3)", [
-    ["glassware", 3, [["sand", "lye", "coal"]], "sand and ash in the furnace: the fine vessel; a T3 building material (moved from the Smithy, D-1103 point 977)"],
-    ["bombs", 3, [["pottery", "coal", "fertilizer"]], "black powder in a clay pot, its saltpetre from manure beds: fireworks, blasting and battle bombs (moved from the Workshop, D-1103 point 977)"],
-    ["magic scrolls", 3, [["parchment", "ink", "potion"]], "a spell inked with a potion (D-0989)"], ["lightning essence", 4, [["machinery", "glassware"]], "a spark engine sealed in glass: storm in a jar"], ["frost essence", 4, [["gems", "salt", "fertilizer"]], "a gem frozen in saltpetre and salt, the old freezing mix"],
-    ["fire essence", 4, [["bombs", "moonshine", "jewelry"]], "powder and spirit kindled in a set jewel"], ["dark essence", 4, [["poison", "books", "opium"]], "a poisoned dream read from forbidden pages"]]],
+    ["holy water", 3, [["water", "charms"]], "water blessed with charms"], ["spirit essence", 4, [["holy water", "incense", "mana"]], "the whole rite distilled, mana in the censer (D-1103 point 1133)"]]],
+  ["Mage Tower", "Magic", [ // the Laboratory renamed, opening at T1 (D-1103 points 1132-1133)
+    ["mana", 1, null, "drawn from a ley-line well: magic's raw stuff (D-1103 point 1132)"], ["runestones", 2, [["stone", "mana"]], "stone carved with charged runes (D-1103 point 1133)"],
+    ["magic scrolls", 3, [["parchment", "ink", "mana"]], "a spell inked with mana (D-0989; mana: D-1103 point 1133)"], ["lightning essence", 4, [["machinery", "glassware", "mana"]], "mana sparked in a spark engine sealed in glass: storm in a jar"], ["frost essence", 4, [["gems", "runestones", "mana"]], "mana frozen into a gem bound by runes (D-1103 point 1136)"],
+    ["fire essence", 4, [["bombs", "moonshine", "mana"]], "powder and spirit kindled with mana"], ["dark essence", 4, [["poison", "opium", "mana"]], "mana steeped in poison and a poppy dream"]]],
   ["Scriptorium", "Lore", [
     ["parchment", 1, [["hides"], ["flax"]], "scraped hide or flax paper"], ["ink", 2, [["coal", "oil"]], "soot ink"],
-    ["books", 3, [["parchment", "ink", "leather"]], "bound in leather"]]],
+    ["books", 3, [["parchment", "ink", "leather"]], "bound in leather"], ["tomes", 4, [["books", "magic scrolls", "holy water"]], "a heavy book of rites and spells (D-1103 point 1128)"]]],
   ["Atelier", "Artistry", [
-    ["jewelry", 4, [["gems", "steel"]], "gems set in polished steel (moved from the Smithy, D-1103 point 982)"],
-    ["dye", 3, [["flowers", "lye"], ["mushrooms", "lye"]], "lye fixes the colour (was salt) (moved from the Alchemy Lab, D-1103 point 977)"],
+    ["jewelry", 4, [["gems", "runestones"]], "gems set in carved runestone (moved from the Smithy, D-1103 point 982; runestones: point 1133)"],
     ["games", 1, [["parchment", "wood"]], "cards, dice and boards"], ["rugs", 2, [["wool"]], "woven wall and floor rugs: decor, from the Tailor (D-1103 point 976)"],
-    ["figurines", 3, [["stone", "dye"]], "carved stone, painted"], ["instruments", 2, [["planks", "hides"]], "drums and lutes"], ["art", 2, [["parchment", "ink"]], "ink drawings on parchment"],
-    ["fine art", 4, [["velvet", "dye", "oil"]], "an oil painting on velvet: art two tiers up"]]],
+    ["figurines", 3, [["stone", "dye"]], "carved stone, painted"], ["art", 2, [["parchment", "ink"]], "ink drawings on parchment"],
+    ["fine art", 4, [["velvet", "dye", "oil"]], "an oil painting on velvet: art two tiers up"],
+    ["pottery", 2, [["clay"]], "fired jugs, jars and pots (moved from the Workshop: D-1103 point 1134)"]]],
 ];
 // The goods that decay at the perishable rate (D-0790: food and drink and their edible inputs; the rest keep). Claude's (point 606: the
 // new goods' decay is Claude's): the v5 list plus eggs, soup, grog, mead and mulled wine; jerky and preserved food keep (point 517).
 const PERISHABLE = ["vegetables", "grain", "mushrooms", "fruit", "milk", "eggs", "meat", "fish", "bread", "meal", "soup", "cheese", "sweets", "feast", "roast",
   "gruel", "juice", "grog", "mead", "beer", "wine", "mulled wine", "tea", "liqueur"];
 // PLAN-END
-// PROPOSAL-START: the goods shuffle (D-1103 point 1128), applied in the proposed view only
-const PROPOSAL = {
-  plan(PLAN) {
-    const row = b => PLAN.find(r => r[0] === b)[2];
-    const take = (b, g) => { const L = row(b), i = L.findIndex(x => x[0] === g); return L.splice(i, 1)[0]; };
-    const poison = take("Alchemy Lab", "poison"); poison[3] += " (moved from the Alchemy Lab: point 1128)"; row("Apothecary").push(poison);
-    take("Atelier", "instruments");
-    row("Scriptorium").push(["tomes", 4, [["books", "magic scrolls", "holy water"]], "a heavy book of rites and spells (new: point 1128)"]);
-    // point 1132-1133: the Laboratory becomes the Mage Tower, opens at T1; glassware and bombs leave; mana and runestones; mana in the magic recipes
-    const lab = PLAN.find(r => r[0] === "Laboratory"); lab[0] = "Mage Tower"; lab[1] = "Magic";
-    const glass = take("Mage Tower", "glassware"); glass[3] += " (moved from the Laboratory to the Workshop: point 1132)"; row("Workshop").push(glass);
-    const bombs = take("Mage Tower", "bombs"); bombs[3] += " (moved from the Laboratory to the Alchemy Lab: point 1132)"; row("Alchemy Lab").push(bombs);
-    row("Mage Tower").unshift(["mana", 1, null, "drawn from a ley-line well: magic's raw stuff (new: point 1132)"], ["runestones", 2, [["stone", "mana"]], "stone carved with charged runes (new: point 1132)"]);
-    const recipe = (b, g, r, why) => { const x = row(b).find(y => y[0] === g); x[2] = [r]; x[3] = why + " (recipe changed: point 1132)"; };
-    recipe("Mage Tower", "magic scrolls", ["parchment", "ink", "mana"], "a spell inked with mana");
-    recipe("Mage Tower", "frost essence", ["gems", "runestones", "mana"], "mana frozen into a gem bound by runes"); recipe("Mage Tower", "lightning essence", ["machinery", "glassware", "mana"], "mana sparked in a spark engine sealed in glass: storm in a jar");
-    recipe("Mage Tower", "fire essence", ["bombs", "moonshine", "mana"], "powder and spirit kindled with mana"); recipe("Mage Tower", "dark essence", ["poison", "opium", "mana"], "mana steeped in poison and a poppy dream");
-    recipe("Shrine", "spirit essence", ["holy water", "incense", "mana"], "the whole rite distilled, mana in the censer"); recipe("Apothecary", "potion", ["herbs", "mana", "glassware"], "herbs steeped in mana; glassware is the bottle");
-    recipe("Atelier", "jewelry", ["gems", "runestones"], "gems set in carved runestone");
-    const dye = take("Atelier", "dye"); dye[3] += " (made at the Alchemy Lab again: point 1134)"; row("Alchemy Lab").push(dye);
-    for (const [, , list] of PLAN) for (const g of list) { if (g[0] === "mail") { g[0] = "armour"; g[3] = "steel plate and rings over a padded linen coat, buckled on (renamed from mail: point 1135)"; } if (g[2]) g[2] = g[2].map(r => r.map(i => i === "mail" ? "armour" : i)); }
-    const pot = take("Workshop", "pottery"); pot[3] += " (moved from the Workshop to the Atelier: point 1134)"; row("Atelier").push(pot);
-  },
-  default(D) {
-    D.needs.Entertainment[3] = D.needs.Entertainment[3].map(x => x[0] === "instruments" ? ["books", "reading nights"] : x);
-    D.needs.Entertainment[4] = D.needs.Entertainment[4].map(x => x[0] === "lightning essence" ? ["tomes", "magicians"] : x);
-    for (const t of Object.keys(D.luxPool)) D.luxPool[t] = D.luxPool[t].filter(g => g !== "instruments");
-    for (const tiers of Object.values(D.needs)) for (const t of Object.keys(tiers)) tiers[t] = tiers[t].map(x => x[0] === "mail" ? ["armour", ...x.slice(1)] : x);
-    for (const t of Object.keys(D.luxPool)) D.luxPool[t] = D.luxPool[t].map(g => g === "mail" ? "armour" : g);
-    D.toggles = D.toggles.map(x => x[3] !== "mail" ? x : [x[0], x[1], x[0] === "Armory" ? "Armour Fittings" : x[2], "armour"]);
-    D.luxPool[2].push("mana", "runestones"); D.luxPool[4].push("tomes"); // the designer: "ensure you add mana and runes to the merc customized needs" / "and tomes too"
-    D.toggles = D.toggles.map(x => x[0] === "Salon" && x[1] === 3 ? ["Salon", 3, "Wine Tastings", "wine"] : x[0] === "Library" && x[1] === 4 ? ["Library", 4, "Arcane Archive", "tomes"] : x[0] === "Workshop" && x[1] === 4 ? ["Workshop", 4, "Lightning Lathes", "lightning essence"] : x[0] === "Atelier" && x[1] === 3 ? ["Atelier", 3, "Pigments", "dye"]
-      : x[0] === "Laboratory" && x[1] === 3 ? ["Mage Tower", 3, "Brewed Reagents", "potion"] : x[0] === "Laboratory" && x[1] === 4 ? ["Mage Tower", 4, "Gem Foci", "gems"] : x);
-    D.toggles.splice(D.toggles.findIndex(x => x[0] === "Mage Tower"), 0, ["Mage Tower", 2, "Scribed Sigils", "ink"]);
-    D.materialLines.Works.buildings = D.materialLines.Works.buildings.map(b => b === "Laboratory" ? "Mage Tower" : b);
-  },
-};
-if (VIEW === "proposed") PROPOSAL.plan(PLAN);
-// PROPOSAL-END
 // ---------- the tiers-and-recipes view (point 563) ----------
 (() => {
   const T = {}, B = {}, R = {}, WHY = {}, FEEDS = {};
@@ -569,22 +528,22 @@ const DEFAULT = {
     "Hygiene": {1: [["wood","hot bath"]], 2: [["coal","very hot bath"],["oil","bath oil"],["lye","lye wash"]], 3: [["soap"],["incense"],["wool","towels"]], 4: [["fragrance","perfume"],["lotions"],["fire essence","steam room"]]},
     "Clothing": {1: [["linen"]], 2: [["basic clothes"],["boots"],["hats"]], 3: [["cloak"],["gloves"],["buckles"]], 4: [["fine clothes"],["fine boots"],["jewelry"]]}, // point 982: jewelry for mail (mail goes to the Dormitory's Armour Stands)
     "Medicine": {1: [["herbs"]], 2: [["bandages"],["salve"],["planks","splints"]], 3: [["potion"],["moonshine","wound wash"],["holy water"]], 4: [["medicines"],["spirit essence"],["machinery","prosthetics"]]},
-    "Entertainment": {1: [["smokeleaf"]], 2: [["games"],["art"],["pipeweed"]], 3: [["sweet resin"],["instruments"],["figurines"]], 4: [["opium","opium den"],["fine art"],["lightning essence","magicians"]]},
-    "Quarters": {1: [["hides"]], 2: [["furniture"],["candles","candlelit rooms"]], 3: [["cushions"],["books","bookshelves"]], 4: [["luxury furniture"],["mail","armour stands"]]}, // point 982 (and the designer's "isnt it a need building now?"): candles, books and mail are need items
+    "Entertainment": {1: [["smokeleaf"]], 2: [["games"],["art"],["pipeweed"]], 3: [["sweet resin"],["books","reading nights"],["figurines"]], 4: [["opium","opium den"],["fine art"],["tomes","magicians"]]},
+    "Quarters": {1: [["hides"]], 2: [["furniture"],["candles","candlelit rooms"]], 3: [["cushions"],["books","bookshelves"]], 4: [["luxury furniture"],["armour","armour stands"]]}, // point 982 (and the designer's "isnt it a need building now?"): candles, books and mail are need items
     "Thralls' Food": {1: [["vegetables","raw vegetables"],["water"]], 2: [["gruel"],["grog"],["milk"],["fish"]], 3: [["bread"],["meat","meat scraps"],["cheese"],["beer"]], 4: [["roast","roast reward"],["meal"],["wine"],["preserved food"]]},
     "Thralls' Discipline": {1: [["wood","hauling wood"],["flax","scutching flax"]], 2: [["rope","rope binds"],["stone","breaking stone"],["planks","hauling planks"],["leather","leather straps"]], 3: [["iron tools","irons"],["poison","venom"],["cages"],["practice weapons","cudgels"]], 4: [["steel tools","steel irons"],["beasts"],["dark essence","dark rites"],["fire essence","brands"]]},
     "Thralls' Wellbeing": {1: [["herbs"],["rags"]], 2: [["basic clothes"],["furniture","cots"],["bandages"],["salve"]], 3: [["cushions"],["potion"],["pottery","chamber pots"],["soap"]], 4: [["medicines"],["lotions","balm for the lash"],["cloak"],["gloves"]]},
   },
   luxPool: {
-    2: ["rugs","wool","linen","pottery","woodenware","flowers","fruit","parchment","ink","games","charms","instruments","art","hats","boots","practice weapons","leather","pipeweed","mead"],
+    2: ["rugs","wool","linen","pottery","woodenware","flowers","fruit","parchment","ink","games","charms","art","hats","boots","practice weapons","leather","pipeweed","mead","mana","runestones"],
     3: ["velvet","figurines","glassware","armaments","cloak","gloves","buckles","incense","soap","wine","moonshine","sweet resin","holy water","potion","cages","poison","bombs","dye","iron tools","honey"],
-    4: ["fine art","jewelry","gems","fine clothes","fine boots","fragrance","lotions","liqueur","tea","sweets","opium","beasts","steel tools","medicines","magic scrolls"],
+    4: ["fine art","jewelry","gems","fine clothes","fine boots","fragrance","lotions","liqueur","tea","sweets","opium","beasts","steel tools","medicines","magic scrolls","tomes"],
   },
   toggles: [
-    ["Library",2,"Copying","parchment"], ["Library",3,"Reading Room","books"], ["Library",4,"Arcane Archive","magic scrolls"],
+    ["Library",2,"Copying","parchment"], ["Library",3,"Reading Room","books"], ["Library",4,"Arcane Archive","tomes"],
     ["Colosseum",2,"Arena Sand","sand"], ["Colosseum",3,"Armed Bouts","armaments"], ["Colosseum",4,"Beast Fights","beasts"],
-    ["Salon",2,"Gaming Tables","games"], ["Salon",3,"Musicians","instruments"], ["Salon",4,"Perfumed Rooms","fragrance"],
-    ["Armory",2,"Oiling","oil"], ["Armory",3,"Refitting","buckles"], ["Armory",4,"Mail Coats","mail"],
+    ["Salon",2,"Gaming Tables","games"], ["Salon",3,"Wine Tastings","wine"], ["Salon",4,"Perfumed Rooms","fragrance"],
+    ["Armory",2,"Oiling","oil"], ["Armory",3,"Refitting","buckles"], ["Armory",4,"Armour Fittings","armour"],
     ["Museum",2,"Sketches","art"], ["Museum",3,"Talismans","charms"], ["Museum",4,"Portrait Gallery","fine art"],
     ["Garden",2,"Compost","fertilizer"], ["Garden",3,"Statuary","figurines"], ["Garden",4,"Crystal Grotto","gems"],
     ["Zoo",2,"Feeding","meat"], ["Zoo",3,"Enclosures","cages"], ["Zoo",4,"New Stock","beasts"],
@@ -594,7 +553,7 @@ const DEFAULT = {
     ["Hunter's Lodge",2,"Snares","rope"], ["Hunter's Lodge",3,"Cage Traps","cages"], ["Hunter's Lodge",4,"Steel Traps","steel tools"],
     ["Work Yard",2,"Work Boots","boots"], ["Work Yard",3,"Work Gloves","gloves"], ["Work Yard",4,"Hobnailed Boots","fine boots"],
     ["Mine",2,"Candles","candles"], ["Mine",3,"Blasting","bombs"], ["Mine",4,"Hoists","machinery"],
-    ["Workshop",2,"Blueprints","parchment"], ["Workshop",3,"Iron Tools","iron tools"], ["Workshop",4,"Steel Tools","steel tools"],
+    ["Workshop",2,"Blueprints","parchment"], ["Workshop",3,"Iron Tools","iron tools"], ["Workshop",4,"Lightning Lathes","lightning essence"],
     ["Tailor",2,"Fulling","lye"], ["Tailor",3,"Dye Vats","dye"], ["Tailor",4,"Mechanical Looms","machinery"],
     ["Smithy",2,"Coal Hearth","coal"], ["Smithy",3,"Smith's Gloves","gloves"], ["Smithy",4,"Fire Forge","fire essence"],
     ["Alchemy Lab",2,"Crucibles","pottery"], ["Alchemy Lab",3,"Glassware","glassware"], ["Alchemy Lab",4,"Catalysts","dark essence"],
@@ -602,11 +561,11 @@ const DEFAULT = {
     ["Kitchen",2,"Firewood","wood"], ["Kitchen",3,"Crockery","pottery"], ["Kitchen",4,"Ice Cellar","frost essence"],
     ["Brewery",2,"Priming Sugar","sugar"], ["Brewery",3,"Bottling","glassware"], ["Brewery",4,"Lagering","frost essence"],
     ["Shrine",2,"Honey Offerings","honey"], ["Shrine",3,"Incense","sweet resin"], ["Shrine",4,"Holy Unguents","lotions"],
-    ["Laboratory",3,"Reagents","potion"], ["Laboratory",4,"Focus Gems","gems"],
+    ["Mage Tower",2,"Scribed Sigils","ink"], ["Mage Tower",3,"Brewed Reagents","potion"], ["Mage Tower",4,"Gem Foci","gems"],
     ["Scriptorium",2,"Candlelight","candles"], ["Scriptorium",3,"Book Clasps","buckles"], ["Scriptorium",4,"Jeweled Covers","jewelry"],
-    ["Atelier",2,"Egg Tempera","eggs"], ["Atelier",3,"Stained Glass","glassware"], ["Atelier",4,"Lapis Blue","gems"],
+    ["Atelier",2,"Egg Tempera","eggs"], ["Atelier",3,"Pigments","dye"], ["Atelier",4,"Lapis Blue","gems"],
     ["Torture Chamber",2,"Whips","leather"], ["Torture Chamber",3,"Truth Serum","poison"], ["Torture Chamber",4,"Shock","lightning essence"],
-    ["Training Ground",2,"Sparring","practice weapons"], ["Training Ground",3,"Manuals","books"], ["Training Ground",4,"Armoured Drill","mail"],
+    ["Training Ground",2,"Sparring","practice weapons"], ["Training Ground",3,"Manuals","books"], ["Training Ground",4,"Armoured Drill","armour"],
     ["Training Pit",2,"Leashes","rope"], ["Training Pit",3,"Weapons Drill","armaments"], ["Training Pit",4,"Opium Haze","opium"],
     ["Embassy",2,"Sealed Letters","ink"], ["Embassy",3,"Diplomatic Wine","wine"], ["Embassy",4,"Gifts of State","jewelry"],
   ],
@@ -624,7 +583,7 @@ const DEFAULT = {
   materialLines: {
     Yard: {buildings: ["Farm", "Pasture", "Hunter's Lodge", "Work Yard", "Mine"],
       halves: [["wood"], ["clay","stone"], ["planks"], ["planks","bricks"], ["bricks","iron"], ["steel","glassware"], ["steel"], ["machinery","steel"]]},
-    Works: {buildings: ["Workshop", "Tailor", "Smithy", "Alchemy Lab", "Apothecary", "Kitchen", "Brewery", "Shrine", "Laboratory", "Scriptorium", "Atelier", "Arsenal", "Warehouse"],
+    Works: {buildings: ["Workshop", "Tailor", "Smithy", "Alchemy Lab", "Apothecary", "Kitchen", "Brewery", "Shrine", "Mage Tower", "Scriptorium", "Atelier", "Arsenal", "Warehouse"],
       // D-1103 point 677 (the designer: "pls change so iron is a T2.5 goods not a T2 goods" ... "for research"): T2 pays planks only, iron from T2.5
       halves: [["wood"], ["wood","stone"], ["planks"], ["bricks","iron"], ["bricks","furniture"], ["steel","glassware"], ["steel","glassware"], ["machinery","glassware"]]},
     Halls: {buildings: null,
@@ -634,7 +593,6 @@ const DEFAULT = {
   notMade: ["winterwear"],
 };
 // DEFAULT-END
-if (VIEW === "proposed") PROPOSAL.default(DEFAULT);
 // ---------- the chains tab: the real game's goods, end to end, for the default company (point 590) ----------
 (() => {
   const OLD = {"ore": "iron ore", "moonshine": "spirits", "buckles": "belts and clasps"};
@@ -699,7 +657,7 @@ if (VIEW === "proposed") PROPOSAL.default(DEFAULT);
   for (const [grp, names] of TOG_GROUPS) {
     cons += `<div class="sub">Toggles · ${esc(grp)}</div><div class="pres-grid">` + names.map(b => {
       const ts = DEFAULT.toggles.filter(x => x[0] === b);
-      return `<div class="bld"><div class="bld-h"><h3>${esc(b)}</h3><small>${b === "Laboratory" ? "opens at T3" : "one a tier"}</small></div>` +
+      return `<div class="bld"><div class="bld-h"><h3>${esc(b)}</h3><small>one a tier</small></div>` +
         ts.map(([, t, label, g]) => trow("T" + t, `<span class="tag">${esc(label)}</span>${chip(g)}`, new Set([g]))).join("") + `</div>`;
     }).join("") + `</div>`;
   }
@@ -721,8 +679,8 @@ if (VIEW === "proposed") PROPOSAL.default(DEFAULT);
   for (const [n, tiers] of Object.entries(DEFAULT.needs)) if (n !== "Quarters") for (const t of [1, 2, 3, 4]) { const want = (n.startsWith("Thralls") ? tcounts : counts)[t];
     if ((tiers[t] || []).length !== want) bad.push(`${n} T${t} has ${(tiers[t] || []).length}, wants ${want}`); }
   checks.push({ok: !bad.length, text: bad.length ? "Pick counts off: " + bad.join("; ") : "Pick counts hold: merc needs 1 / 3 / 3 / 3, thrall needs 2 / 4 / 4 / 4."});
-  const togBad = TOG_GROUPS.flatMap(([, ns]) => ns).filter(b => DEFAULT.toggles.filter(x => x[0] === b).map(x => x[1]).join() !== (b === "Laboratory" ? "3,4" : "2,3,4"));
-  checks.push({ok: !togBad.length, text: togBad.length ? "Toggle tiers off at: " + togBad.join(", ") : (VIEW === "proposed" ? "Every toggle building has one toggle a tier from T2." : "Every toggle building has one toggle a tier from T2 (the Laboratory from T3).")});
+  const togBad = TOG_GROUPS.flatMap(([, ns]) => ns).filter(b => DEFAULT.toggles.filter(x => x[0] === b).map(x => x[1]).join() !== "2,3,4");
+  checks.push({ok: !togBad.length, text: togBad.length ? "Toggle tiers off at: " + togBad.join(", ") : "Every toggle building has one toggle a tier from T2."});
   const below = DEFAULT.toggles.filter(([, t, , g]) => T[g] < t).map(([b, t, , g]) => `${b} T${t} (${g}, T${T[g]})`);
   checks.push({ok: true, text: `Toggles on a lower-tier good (allowed): ${below.length} of ${nTog}: ${below.join("; ")}.`});
   checks.push({ok: !unused.length, text: unused.length ? "Unused goods: " + unused.join(", ") : "Every good is used: each is a need, a toggle, a building material or a recipe input."});
@@ -803,7 +761,7 @@ const BLD = [
     ["Work Yard", "settled", [["Laborer", "Athletics", 0]], "wood", 1, [], "", ""],
     ["Mine", "settled", [["Miner", "Mining", 0]], "stone", 1, [], "", "Coal is a deeper seam, at T2."],
   ]],
-  ["Workshops", "Unlimited Job slots; every one opens at T1 except the Laboratory, at T3 (points 526, 547, 548). Build gives the first good; every other good is a recipe upgrade at its tier. One toggle a tier from T2 (the Laboratory's from T3).", [
+  ["Workshops", "Unlimited Job slots; every one opens at T1 (the Mage Tower too: D-1103 point 1132). Build gives the first good; every other good is a recipe upgrade at its tier. One toggle a tier from T2.", [
     ["Workshop", "settled", [["Carpenter", "Crafting", 0]], "planks", 1, [], "", ""],
     ["Tailor", "settled", [["Tailor", "Tailoring", 0]], "linen", 1, [], "", ""],
     ["Smithy", "settled", [["Smith", "Smithing", 0]], "iron", 1, [], "", "Iron is smelted over wood at T1, over coal once the Mine has it."],
@@ -812,7 +770,7 @@ const BLD = [
     ["Kitchen", "settled", [["Cook", "Cooking", 0]], "gruel", 1, [], "", "The drinks moved to the Brewery (point 558)."],
     ["Brewery", "settled", [["Brewer", "Roguery", 0]], "juice", 1, [], "", "New (points 558-559): the moonshiner and bootlegger."],
     ["Shrine", "settled", [["Priest", "Spirit", 0]], "charms", 1, [], "", "Opens at T1 (point 548)."],
-    ["Laboratory", "settled", [["Mage", "Magic", 0]], "magic scrolls", 3, [], "", "Any Magic merc, whatever its element, makes every element's essence here."],
+    ["Mage Tower", "settled", [["Mage", "Magic", 0]], "mana", 1, [], "", "The Laboratory renamed (D-1103 point 1133). Opens at T1 like every production building: mana, runestones, magic scrolls and every element's essence. Any Magic merc, whatever its element, makes every essence here."],
     ["Scriptorium", "settled", [["Scribe", "Lore", 0]], "parchment", 1, [], "", "New (points 561-562)."],
     ["Atelier", "settled", [["Artist", "Artistry", 0]], "games", 1, [], "", "New (point 553)."],
   ]],
@@ -821,7 +779,7 @@ const BLD = [
     ["Tavern", "settled", [["Barkeep", "Lore", 1]], "", null, [], "", ""],
     ["Bathhouse", "settled", [["Attendant", "Doctor", 1]], "", null, [], "", ""],
     ["Laundry", "settled", [["Launderer", "Tailoring", 1]], "", null, [], "", ""],
-    ["Infirmary", "settled", [["Doctor", "Doctor", 1], ["Patient", "any injured merc", 2, "none until Patient beds"]], "", null, [["Patient beds", 1]], "", "A bed heals one injury a week for its treatment fee (D-0671)."],
+    ["Infirmary", "settled", [["Doctor", "Doctor", 1], ["Patient", "any injured unit", 2, "none until Patient beds"]], "", null, [["Patient beds", 1]], "", "A bed heals one injury a week for its treatment fee (D-0671)."],
     ["Common Room", "settled", [["Entertainer", "Artistry", 1]], "", null, [], "", "One Entertainer slot, like every need building (point 532; was 2)."],
     ["Dormitory", "settled", [["Maid", "Athletics", 1]], "5 rooms", null, [["Rooms up to 10", 1], ["Rooms up to 15", 2], ["Rooms up to 20", 3], ["Rooms up to 25", 4]], "",
       "Serves Quarters (points 531-542, 594): a need building with Effectiveness and tier steps, its rooms kept (D-1179: no room relics; a merc holds its relic itself). Each room adds 1 to the fort's max mercs and holds no Prestige. At T2-T4 each merc also wants 1 good of its own (2 until D-1103 point 982), picked once by the game's AI from that tier's pool (the Chains tab), optional extras."],
@@ -848,19 +806,17 @@ const BLD = [
       "Its Effectiveness raises the ticket's rarity, never the count. Balanced on its own (D-1090)."],
     ["Reliquary", "settled", [], "staffless; opens the Relic menu; its Effectiveness multiplies every held relic's mods", null, [], "",
       "staffless like the Warehouse: building it opens the Relic menu, its Effectiveness (1 + 10% a tier step) multiplies every held relic's mods; the orbs drop once it stands. Was the Inn for relics."],
-    ["Training Ground", "settled", [["Trainer", "Leadership; works at the skill it teaches; mercs only", 2, "slot 2 at T3"]], "one merc trainee", null, [], "",
+    ["Training Ground", "settled", [["Trainer", "Leadership; works at the skill it teaches; mercs or thralls (a thrall teaches all but Obedience)", 2, "slot 2 at T3"]], "one merc trainee", null, [], "",
       "Each Trainer works at the skill it teaches (10 skill XP a point of its work) and teaches only up to its own level; the trainee's home Job idles."],
-    ["Training Pit", "settled", [["Trainer", "Intimidation; works at the skill it teaches (a captive's Obedience on Intimidation); any merc (D-1244); mercs only", 2, "slot 2 at T3"]], "one captive or thrall trainee", null, [], "",
+    ["Training Pit", "settled", [["Trainer", "Intimidation; works at the skill it teaches (a captive's Obedience on Intimidation); mercs or thralls (a thrall teaches all but Obedience and converts nobody)", 2, "slot 2 at T3"]], "one captive or thrall trainee", null, [], "",
       "Captives and thralls never learn Intimidation here; a thrall has no Obedience (D-1244). A captive's conversion is a lesson of its own: make a thrall (a Trainer with any Intimidation, works it; 1 week) or win it over as a merc (the Trainer's best work skill; 1 + slope x (1 - that work / its Resistance) weeks), with no upgrade (D-1188, D-1244)."],
     ["Market", "settled", [], "buy goods", null, [], "", "No Job, no toggles, no Effectiveness (D-1122). Goods only, in any amount (FT-049, D-1138): each stall upgrade opens one goods family's tier (Food and Drink, Materials, Cloth and Remedies, Arts and Rites). Selling relics and thralls always works."],
-    ["Contracts Office", "draft", [], "a board of offers a week", null, [], "", "Supply and Merc loan offers (D-0405; D-1178: no relic offers); each tier step adds offers, dearer goods and the other kinds. No Job; its Effectiveness raises what the offers pay."],
-    ["Warehouse", "settled", [], "the Inventory", null, [["Combinator", 3]], "", "No Job; its effectiveness divides every decay rate (x 1/E). The Combinator combines two loose relics into one, for gold."],
+    ["Contracts Office", "draft", [], "a board of offers a week", null, [], "", "Supply and Merc loan offers (D-0405; D-1178: no relic offers), each standing 5 weeks; tier 2 holds two (D-1103 point 1120); each tier step adds dearer goods and the other kinds. No Job; its Effectiveness raises what the offers pay."],
+    ["Warehouse", "settled", [], "the Inventory", null, [["Combinator", 2]], "", "No Job; its effectiveness divides every decay rate (x 1/E). The Combinator (tier 2) combines two loose relics into one, free (D-1103 point 1118)."],
     ["Embassy", "draft", [["Envoy", "Negotiation", 0, "at most half the factions"]], "favour tiles", null, [], "", "Its tiles make favour, one tile set to each faction it lobbies; workers, Effectiveness, tiers, gold levels and Auto as at any workshop. Building it opens factions (D-1122)."],
   ]],
 ];
 // BLD-END
-if (VIEW === "proposed") { const w = BLD.find(g => g[0] === "Workshops"); w[1] = w[1].replace("every one opens at T1 except the Laboratory, at T3 (points 526, 547, 548)", "every one opens at T1 (the Mage Tower too: D-1103 point 1132)").replace(" (the Laboratory's from T3)", "");
-  const i = w[2].findIndex(b => b[0] === "Laboratory"); w[2][i] = ["Mage Tower", "settled", [["Mage", "Magic", 0]], "mana", 1, [], "", "The Laboratory renamed (point 1133). Opens at T1 like every production building: mana, runestones, magic scrolls and every element's essence."]; }
 
 // ---------- the buildings tab: the real game's buildings for the default company (D-1135) ----------
 (() => {
@@ -921,7 +877,7 @@ if (VIEW === "proposed") { const w = BLD.find(g => g[0] === "Workshops"); w[1] =
   Object.entries(DEFAULT.materialLines).forEach(([line, l]) => { if ((l.halves || []).length !== 8 || !l.halves.every(gs => gs.length && gs.every(g => T[g]))) errs.push(`materialLines ${line}: its 8 half-tiers' materials are not goods`); });
   const checks = [
     {ok: !errs.length, text: errs.length ? "The catalogue disagrees with the goods: " + errs.join("; ") : "The catalogue agrees with the Chains tab: every building that makes goods or draws toggles has a card, each need building has its goods, each Build good opens with its building, and every need building's staff Job is max 1."},
-    {ok: true, text: "Built into the game (D-1136): every production building opens at T1 but the Laboratory (T3; the proposal opens the Mage Tower at T1 too); research opens with any Prestige building (point 557); the goods, needs, toggles and building materials of the Chains tab are the game's, ported from this page."},
+    {ok: true, text: "Built into the game (D-1136): every production building opens at T1, the Mage Tower too (D-1103 point 1132); research opens with any Prestige building (point 557); the goods, needs, toggles and building materials of the Chains tab are the game's, ported from this page."},
   ];
   html += `<h2>Building checks</h2><div class="open">${checks.map(p => `<div class="pt${p.ok ? " ok" : ""}"><p>${esc(p.text)}</p></div>`).join("")}</div>`;
   pane.innerHTML = html;
@@ -971,9 +927,9 @@ if (VIEW === "proposed") { const w = BLD.find(g => g[0] === "Workshops"); w[1] =
     ["Saves", "old saves", "-", "may not load (no migration)", "you: \"im fine with them breaking save compatibility\"", ""],
   ];
   const tagOf = t => t === "live" ? '<span class="tag">already live</span>' : t === "ask" ? '<span class="tag ask">your call</span>' : "";
-  document.getElementById("tab-proposal").innerHTML = `<h2>Proposed changes: nothing below is built until you say OK</h2>
-    <p class="note">The switch at the top flips every tab between this proposal and the live game. The toggle fix (the first three rows) went live before your ruling to review the shuffle first; it stays in this review, and I revert it if you reject it.</p>
-    <table><thead><tr><th>Area</th><th>What</th><th>Live game</th><th>Proposed</th><th>Why</th></tr></thead><tbody>${CH.map(([a, w, b, n, y, t]) => `<tr><td>${esc(a)}</td><td><b>${esc(w)}</b>${tagOf(t)}</td><td><span class="was">${esc(b)}</span></td><td><span class="now">${esc(n)}</span></td><td>${esc(y)}</td></tr>`).join("")}</tbody></table>
+  document.getElementById("tab-proposal").innerHTML = `<h2>The goods shuffle: built (D-1103 points 1125-1137)</h2>
+    <p class="note">Built as approved (point 1137, the designer: "ok looks good"). The left column is the game before the shuffle; the toggle fix (the first three rows) went live first.</p>
+    <table><thead><tr><th>Area</th><th>What</th><th>Before</th><th>Now</th><th>Why</th></tr></thead><tbody>${CH.map(([a, w, b, n, y, t]) => `<tr><td>${esc(a)}</td><td><b>${esc(w)}</b>${tagOf(t)}</td><td><span class="was">${esc(b)}</span></td><td><span class="now">${esc(n)}</span></td><td>${esc(y)}</td></tr>`).join("")}</tbody></table>
     <h2>What it does to the workers</h2>
     <p class="note">The total barely moves (18.73 → 18.86 workers at Lv 21): the same Morale work, spread differently. At Lv 21 (T4): the Alchemy Lab 1.03 → 1.53 (bombs and dye in, poison out); the Workshop 1.34 → 1.31 (glassware in, pottery out, the Lathes); the Atelier 1.27 → 1.10 (pottery in; dye and instruments out); the Mage Tower 0.92 → 0.76 (glassware and bombs out, mana and runestones in); the Scriptorium 0.66 → 0.93 (tomes); the Smithy 1.39 → 1.21 (jewelry no longer takes steel; the Lathes take lightning essence, not steel tools); the Tailor stays about 2.1. At Lv 16 the Mage Tower has almost nothing to do (0.03): its T3 goods sell little until the essences open at T4. Poison's main buyer is the Torture Chamber, so its move shows only with the captive buildings counted. Every row is on the <a href="#workers">Workers</a> tab.</p>`;
 
@@ -982,17 +938,17 @@ if (VIEW === "proposed") { const w = BLD.find(g => g[0] === "Workshops"); w[1] =
   const f = x => x == null ? "-" : x.toFixed(2);
   const cell = (a, b) => { const d = b - a, c = Math.abs(d) < 0.02 ? "" : d > 0 ? "up" : "dn", h = b > 1.6 ? " hot" : b < 0.35 ? " cold" : "";
     return `<td class="n${h}">${f(b)}${c ? ` <span class="${c}">${d > 0 ? "+" : "−"}${Math.abs(d).toFixed(2)}</span>` : ""}</td>`; };
-  const table = (k, base, cmp, note) => `<table><thead><tr><th>Building</th>${L.map(l => `<th class="n">Lv ${l} live</th><th class="n">Lv ${l} ${cmp === "prop" ? "proposed" : "before"}</th>`).join("")}</tr></thead><tbody>${
+  const table = (k, base, cmp, note) => `<table><thead><tr><th>Building</th>${L.map(l => `<th class="n">Lv ${l} ${cmp === "prop" ? "before" : "before fix"}</th><th class="n">Lv ${l} ${cmp === "prop" ? "now" : "after fix"}</th>`).join("")}</tr></thead><tbody>${
     [...B, "total"].map(b => `<tr><td>${b === "total" ? "<b>All 16</b>" : b === "Laboratory" ? "Mage Tower (the Laboratory)" : esc(b)}</td>${L.map(l => `<td class="n">${f(WK[base][k][l][b])}</td>${cell(WK[base][k][l][b], WK[cmp][k][l][b])}`).join("")}</tr>`).join("")}</tbody></table>${note ? `<p class="note">${note}</p>` : ""}`;
-  const glass = WK.glass && Object.keys(WK.glass).length ? `<h2>Glassware: where could it go? (your open question)</h2>
+  const glass = false ? `<h2>Glassware: where could it go? (your open question)</h2>
     <p class="note">Workers at Lv 21 with the proposal, glassware made at each candidate building instead of the Laboratory (same recipe: sand + lye + coal). Only the two buildings it moves between change.</p>
     <table><thead><tr><th>Glassware made at</th><th class="n">Laboratory (${f(WK.prop.out[21].Laboratory)} now)</th><th class="n">the new maker, with glassware</th><th class="n">the new maker, without</th></tr></thead><tbody>${
       Object.entries(WK.glass).map(([to, x]) => `<tr><td>${esc(to)}</td><td class="n">${f(x.lab)}</td><td class="n">${f(x.to)}</td><td class="n">${f(x.toBefore)}</td></tr>`).join("")}</tbody></table>` : "";
   document.getElementById("tab-workers").innerHTML = `<h2>Workers per production building</h2>
     <p class="note">How many workers each goods building needs at Lv 11 (T2), 16 (T3) and 21 (T4) with full Effectiveness and every toggle on, so the company's Morale goods, the Prestige toggles, the production toggles and the quest buildings' toggles (War Room, Contracts Office, Inn, Reliquary, Training Ground, Embassy) are all made. Counted on paper from the live recipe book (every recipe makes 4 units, E-0447 round 2, applied) and traced up each good's chain. Red: over 1.6 workers; grey: under 0.35. The small number is the change.</p>
-    <h2>The proposal against the live game</h2>${table("out", "live", "prop", "")}
+    <h2>The shuffle against the game before it</h2>${table("out", "live", "prop", "")}
     <h2>Counting the captive buildings' toggles too</h2>${table("cap", "live", "prop", "The Torture Chamber, Captive Market, Broker's Hall and Training Pit with every toggle on as well. Here the poison move shows (the Torture Chamber's Truth Serum draws it).")}
-    <h2>The toggle fix (already live) against before it</h2>${table("out", "pre", "live", "").replace(/live<\/th>/g, "before fix</th>").replace(/before<\/th>/g, "live</th>")}
+    <h2>The toggle fix (already live) against before it</h2>${table("out", "pre", "live", "")}
     ${glass}
     <p class="note">This tab replaces the page "Recipe ratios: one worker per building" (retired). Its history (round 1: every recipe makes 4; round 2: rugs to the Atelier, glassware and bombs to the Laboratory, dye to the Atelier, lotions to the Apothecary, no chain bonus) is the record E-0447.</p>`;
 })();

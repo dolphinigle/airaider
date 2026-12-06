@@ -66,7 +66,7 @@ export const GOOD_GLYPH: Record<string, string> = {
   mushrooms: '🍄', gloves: '🧤', fragrance: '💐', roast: '🥩', // D-0871, D-0885, D-0888, D-0895
   bombs: '💣', poison: '☠️', 'magic scrolls': '📃', charms: '🧿', // D-0985, D-0989, D-1009
   // D-1136: the goods rework's new goods
-  smokeleaf: '🍂', eggs: '🥚', bricks: '🧱', furniture: '🪑', cushions: '🛋️', 'luxury furniture': '🛏️', rags: '🩲', hats: '👒', rugs: '🧶', winterwear: '🧣', velvet: '🟪', armaments: '⚔️', mail: '🛡️', machinery: '⚙️', lye: '🪣', lotions: '🫧', pipeweed: '🚬', 'sweet resin': '🟠', opium: '💭', soup: '🥣', sugar: '🍭', jerky: '🥓', 'preserved food': '🥫', grog: '🍹', mead: '🍶', 'mulled wine': '♨️', incense: '🪔', candles: '🕯️', 'holy water': '⛲', books: '📚', figurines: '🗿', instruments: '🪕', art: '🖼️', 'fine art': '🖌️',
+  smokeleaf: '🍂', eggs: '🥚', bricks: '🧱', furniture: '🪑', cushions: '🛋️', 'luxury furniture': '🛏️', rags: '🩲', hats: '👒', rugs: '🧶', winterwear: '🧣', velvet: '🟪', armaments: '⚔️', armour: '🛡️', machinery: '⚙️', lye: '🪣', lotions: '🫧', pipeweed: '🚬', 'sweet resin': '🟠', opium: '💭', soup: '🥣', sugar: '🍭', jerky: '🥓', 'preserved food': '🥫', grog: '🍹', mead: '🍶', 'mulled wine': '♨️', incense: '🪔', candles: '🕯️', 'holy water': '⛲', books: '📚', figurines: '🗿', tomes: '📕', mana: '💠', runestones: '🔯', art: '🖼️', 'fine art': '🖌️',
 };
 export const goodGlyph = (good: string): string => GOOD_GLYPH[good] ?? '📦';
 /** The six needs and the two dreads (the GUI's Needs screen table). */
@@ -78,7 +78,7 @@ export const RESOURCE_GLYPH = { gold: '🪙', prestige: '◆', morale: '🙂', t
 export const BUILDING_GLYPH: Record<string, string> = {
   Library: '📚', Colosseum: '🏟️', Salon: '🎭', Armory: '🗡️', Museum: '🏛️', Garden: '🌷', Zoo: '🦁', 'Guild Hall': '🏰',
   Farm: '🌾', Pasture: '🐄', "Hunter's Lodge": '🏹', 'Work Yard': '🪵', Mine: '⛏️',
-  Workshop: '🔧', Tailor: '🧵', Smithy: '⚒️', 'Alchemy Lab': '⚗️', Apothecary: '🌿', Kitchen: '🍳', Brewery: '🍺', Shrine: '⛩️', Laboratory: '🔬', Scriptorium: '📜', Atelier: '🎨',
+  Workshop: '🔧', Tailor: '🧵', Smithy: '⚒️', 'Alchemy Lab': '⚗️', Apothecary: '🌿', Kitchen: '🍳', Brewery: '🍺', Shrine: '⛩️', 'Mage Tower': '🔮', Scriptorium: '📜', Atelier: '🎨',
   'Mess Hall': '🍽️', Tavern: '🍻', Bathhouse: '🛁', Laundry: '🧺', Infirmary: '🏥', 'Common Room': '🛋️', Dormitory: '🏘️',
   Prison: '🚪', 'Torture Chamber': '🗜️', 'Thrall Mess': '🥣', 'Discipline Yard': '🪢', 'Captive Yard': '🔒', 'Captive Market': '🏷️', "Broker's Hall": '💼',
   'War Room': '🧭', Arsenal: '🛡️', Inn: '🏨', Reliquary: '🏺', 'Training Ground': '🎯', 'Training Pit': '🥊', Market: '🛒', 'Contracts Office': '📋', Warehouse: '📦', Embassy: '🏳️',

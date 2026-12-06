@@ -213,7 +213,7 @@ const BUILDING: Render = s => {
     // E-0039 playtest r2: the Prestige buildings' data text is empty; say what they do
     `  ${def.base.text || (def.category === 'Prestige' ? 'Its Job\'s work adds Prestige held each week.' : '')}${b.theme ? ` · theme "${b.theme.text}"` : ''}`,
   ];
-  // the Job's skill when only its holders may work it (a common skill takes anyone; D-0574: the Laboratory's Mage needs Magic)
+  // the Job's skill when only its holders may work it (a common skill takes anyone; D-0574: the Mage Tower's Mage needs Magic)
   const needs = JOBS[b.name]!.filter(j => j.kind === 'worker' && j.skill && !(COMMON_SKILLS as readonly string[]).includes(j.skill)).map(j => `${j.name} ${j.anyHand ? 'works at' : 'needs'} ${j.skill}`).join(', ');
   if (b.jobs.length) out.push(`  ${singleJob(b) ? 'Workers' : 'Jobs'}: ${jobsLine(s, b)}${needs ? ` · ${needs}` : ''}`);
   // the projected work if the best free workers were added (the GUI's assign picker shows the same before and after)

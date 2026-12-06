@@ -699,3 +699,11 @@ The designer, verbatim: "add todo for v6 to rename the geeky things like 'bara',
 The art and personality tables use fandom words a general Steam player won't know: body types ("bara", "musclegut", "twink" and the like) and the anime "-dere" archetypes (tsundere, kuudere, yandere...). For v6: give each a plain player-facing name ("bara" → "burly", "kuudere" → "cool and distant", and so on), shown wherever a player reads it (cards, tips, edit fields, the text UI). The internal keys and the image prompts may keep the precise word where it steers the art better (check with a trial before changing a prompt). List every such word from the tables first, then settle the plain names with the designer.
 
 - **Old GUI tests failing on main (moved from now/4.md 2026-12-05):** `screens.mjs`, `starup.mjs`, `factions.mjs` (paper overflow, map painting), `items.mjs` (waits for the squad bar but the week opens on the paper), and past their room clicks `buy-up`, `food`, `pull`, `art-v2`, `popups`, `pens`, `inn`, `drag`; `contracts-save.ts` crashes. `pay.mjs` and `map-board.mjs` pass.
+
+## FT-080 — A proper name for the game
+
+**Status:** before v6 (the real game's store page) · **Reported:** 2026-12-06 (D-1103 point 1138)
+
+The designer, verbatim: "pls also add a todo before v6 to give this game a proper name."
+
+"airaider" is the working name. Before v6 goes public (Steam page, title screen, save folder, window title), settle the real name with the designer: a shortlist with the reasons, checked for clashes on Steam and for trademarks, then rename every player-facing place it shows.

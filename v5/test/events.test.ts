@@ -31,7 +31,7 @@ const copy = (s: GameState): GameState => clone(s);
 function mid(seed = 1, week = 40): GameState {
   const s = newGame({ seed });
   s.week = week;
-  ['Farm', 'Pasture', "Hunter's Lodge", 'Mine', 'Workshop', 'Tailor', 'Smithy', 'Alchemy Lab', 'Apothecary', 'Kitchen', 'Shrine', 'Laboratory',
+  ['Farm', 'Pasture', "Hunter's Lodge", 'Mine', 'Workshop', 'Tailor', 'Smithy', 'Alchemy Lab', 'Apothecary', 'Kitchen', 'Shrine', 'Mage Tower',
     'Bathhouse', 'Mess Hall', 'Tavern', 'Laundry', 'Infirmary', 'Inn', 'Market'].forEach((b, i) => { s.base.buildings[b] = makeBuilding(b); });
   for (const b of Object.keys(s.base.buildings)) s.base.output[b] = 2;
   s.roster.mercs[0]!.injuries.push({ kind: 'chest' as const, star: 1, name: 'Bruised', attr: 'CON' as const, week: 1 });

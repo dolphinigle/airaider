@@ -13,7 +13,7 @@ const START = new Set(P.start.buildings);
 describe('D-1165: the half-tier classification', () => {
   it('TX opens content: builds, yields, rooms, the harder boards, the gold buildings; TX.5 improves it; a tier step is T(k-1).5', () => {
     expect(halfName(buildHalf('Farm'))).toBe('T1');
-    expect(halfName(buildHalf('Laboratory'))).toBe('T3');
+    expect(halfName(buildHalf('Mage Tower'))).toBe('T1'); // D-1103 point 1132
     expect(half('Work Yard', 'yield:clay')).toBe('T1');
     expect(half('Work Yard', 'yield:bricks')).toBe('T2');
     expect(half('Dormitory', 'room')).toBe('T1');

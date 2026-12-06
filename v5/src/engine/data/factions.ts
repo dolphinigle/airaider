@@ -74,7 +74,7 @@ const ROWS: readonly Omit<FactionDef, 'goods'>[] = [
     banner: ['#8e2a2a', '#1b1b1b'], mark: 'a paper lantern on crimson',
     lean: 'Items', skills: ['Alchemy', 'Doctor', 'Magic'], traits: ['Clever', 'Calm'],
     backgrounds: ['Physician', 'Wizard', 'Monk'], styles: ['Japanese'],
-    goodsFrom: ['Alchemy Lab', 'Apothecary', 'Laboratory'],
+    goodsFrom: ['Alchemy Lab', 'Apothecary', 'Mage Tower'],
     t5: 'Alchemy Lab' },
   { id: 'isles', name: 'Southern Isles', race: 'southerner', home: 'The great harbour city of the tropics',
     leader: 'Prince of the Isles', envoy: 'A trade captain',

@@ -74,7 +74,7 @@ const BUILDING_NAMES: [string, string, string, string, string, string, string, s
   ['Apothecary', 'Spoiled Tinctures', 'Mislabelled Jars', 'Fresh Herbs', 'Steady Hands', 'Poisoned Stock', "Herbalist's Year", 'The Apothecary Burns'],
   ['Kitchen', 'Smoky Hearth', 'Grease Fire Scare', 'Sharp Knives', "Cook's Inspiration", 'Spoiled Larder', 'Feast Masters', 'The Kitchen Fire'],
   ['Shrine', 'Quiet Prayers', 'Doubt Among the Faithful', 'Pilgrim Visit', 'Blessed Week', 'Desecration', 'Divine Favour', 'The Gods Turn Away'],
-  ['Laboratory', 'Static Haze', 'Short-Circuited Coils', 'Charged Air', 'Storm Overhead', 'Coil Meltdown', 'Lightning Harvest', 'The Great Burnout'],
+  ['Mage Tower', 'Static Haze', 'Short-Circuited Coils', 'Charged Air', 'Storm Overhead', 'Coil Meltdown', 'Lightning Harvest', 'The Great Burnout'],
 ];
 /** [need key, name shown, used ×2, met free] (the Event list tab; the thralls' three after the mercs' six). */
 /** [need, shown, drain ×2, free, D-1103 point 946: mild drain ×1.5, mild saving ×0.5] */

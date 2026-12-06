@@ -10,7 +10,7 @@ export type RelicModKind = 'skill' | 'attr' | 'building' | 'damage' | 'hp' | 'mo
 export interface RelicModDef { id: string; kind: RelicModKind; name: string; skill?: SkillName; attr?: Attr; building?: string }
 
 /** D-1237: the 16 production buildings (the gatherers and the workshops) a building mod can name. */
-export const RELIC_MOD_BUILDINGS = ['Farm', 'Pasture', "Hunter's Lodge", 'Work Yard', 'Mine', 'Workshop', 'Tailor', 'Smithy', 'Alchemy Lab', 'Apothecary', 'Kitchen', 'Brewery', 'Shrine', 'Laboratory', 'Scriptorium', 'Atelier'] as const;
+export const RELIC_MOD_BUILDINGS = ['Farm', 'Pasture', "Hunter's Lodge", 'Work Yard', 'Mine', 'Workshop', 'Tailor', 'Smithy', 'Alchemy Lab', 'Apothecary', 'Kitchen', 'Brewery', 'Shrine', 'Mage Tower', 'Scriptorium', 'Atelier'] as const;
 
 const ATTR_MOD_NAME = Object.fromEntries(Object.entries(PASSIVE_MODS).map(([n, a]) => [a, n])) as Record<Attr, string>; // D-1237: named after the fight's passive mods
 

@@ -25,12 +25,12 @@ export type UpgradeDef =
   | { kind: 'yield'; name: string; tier: number; good: string }
   | { kind: 'toggle'; name: string; tier: number; consumes: string[] }
   | { kind: 'special'; name: string; tier: number };
-/** `opens`: the tier a production building is built at (BLD: every one T1 but the Laboratory T3; null off production). */
+/** `opens`: the tier a production building is built at (BLD: every one T1, the Mage Tower too (D-1103 point 1132); null off production). */
 export interface BuildingDef {
   category: string; name: string; status: string; jobs: JobRow[]; base: { goods: string[]; text: string }; opens: number | null;
   upgrades: UpgradeDef[]; prestigeBonus?: string; note: string;
 }
-/** DEFAULT.toggles: one a tier T2-T4 on every building that has them (the Laboratory T3-T4), each drawing one good. */
+/** DEFAULT.toggles: one a tier T2-T4 on every building that has them, each drawing one good. */
 export interface ToggleRow { building: string; tier: number; label: string; good: string }
 /** D-1136 (FT-048), D-1165: a building line's materials by cost half-tier T1, T1.5 ... T4.5 (index 0-7; every one required, the WP split
  *  evenly); `buildings` null: every other building. */

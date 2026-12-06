@@ -238,7 +238,7 @@ export const STALL_FAMILIES: readonly { name: string; icon: string; makers: read
   { name: 'Food and Drink', icon: '🍞', makers: ['Farm', 'Pasture', "Hunter's Lodge", 'Kitchen', 'Brewery'] },
   { name: 'Materials', icon: '🪵', makers: ['Work Yard', 'Mine', 'Workshop', 'Smithy'] },
   { name: 'Cloth and Remedies', icon: '🧵', makers: ['Tailor', 'Alchemy Lab', 'Apothecary'] },
-  { name: 'Arts and Rites', icon: '🕯️', makers: ['Shrine', 'Laboratory', 'Scriptorium', 'Atelier'] },
+  { name: 'Arts and Rites', icon: '🕯️', makers: ['Shrine', 'Mage Tower', 'Scriptorium', 'Atelier'] },
 ];
 /** D-1138: the families' tiers that come with building the Market (the opening's needs and wood): T1 Food and Drink, T1 Materials. */
 export const STALL_START: readonly [string, number][] = [['Food and Drink', 1], ['Materials', 1]];
@@ -290,7 +290,7 @@ export function buildTier(name: string): number {
   const o = P.base.buildTier[name];
   if (o) return o;
   const def = BUILDINGS[name];
-  if (def?.opens) return def.opens; // D-1136: the production building's card (BLD: T1, the Laboratory T3)
+  if (def?.opens) return def.opens; // D-1136: the production building's card (BLD: T1, every one)
   const g = isProduction(name) ? def?.base.goods[0] : undefined;
   return g ? GOODS[g]?.tier ?? 1 : 1;
 }

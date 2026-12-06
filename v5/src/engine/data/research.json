@@ -139,7 +139,7 @@
   },
   {
    "name": "Production",
-   "note": "A building follows the one that makes its first input. Every production building opens at T1 but the Laboratory, at T3.",
+   "note": "A building follows the one that makes its first input. Every production building opens at T1, the Mage Tower too.",
    "ramp": false,
    "nodes": [
     {
@@ -243,11 +243,11 @@
      "start": false
     },
     {
-     "id": "Laboratory",
+     "id": "Mage Tower",
      "parents": [
-      "Smithy"
+      "Mine"
      ],
-     "subtitle": "Magic scrolls, essences (Magic) · T3",
+     "subtitle": "Mana; runestones from stone (Magic) · T1",
      "start": false
     },
     {

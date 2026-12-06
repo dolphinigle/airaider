@@ -181,14 +181,14 @@
    ]
   },
   "fertilizer": {
-   "value": 1.69,
-   "size": 1.6896990618661256,
+   "value": 0.379,
+   "size": 0.37921796874999997,
    "sources": [
     {
      "building": "Pasture",
      "recipe": [],
      "inputs": {},
-     "work": 1.6897
+     "work": 0.3792
     }
    ]
   },
@@ -361,14 +361,14 @@
    ]
   },
   "salt": {
-   "value": 1.69,
-   "size": 1.6896990618661256,
+   "value": 1.666,
+   "size": 1.6659804924242423,
    "sources": [
     {
      "building": "Mine",
      "recipe": [],
      "inputs": {},
-     "work": 1.6897
+     "work": 1.666
     }
    ]
   },
@@ -435,22 +435,6 @@
       "flax": 0.2
      },
      "work": 0.3034
-    }
-   ]
-  },
-  "pottery": {
-   "value": 1.239,
-   "size": 0.9915162499999999,
-   "sources": [
-    {
-     "building": "Workshop",
-     "recipe": [
-      "clay"
-     ],
-     "inputs": {
-      "clay": 0.6537
-     },
-     "work": 0.9915
     }
    ]
   },
@@ -523,6 +507,26 @@
       "velvet": 0.4109
      },
      "work": 2.5473
+    }
+   ]
+  },
+  "glassware": {
+   "value": 2.664,
+   "size": 1.42068,
+   "sources": [
+    {
+     "building": "Workshop",
+     "recipe": [
+      "sand",
+      "lye",
+      "coal"
+     ],
+     "inputs": {
+      "sand": 0.9366,
+      "lye": 0.4299,
+      "coal": 0.9366
+     },
+     "work": 1.4206
     }
    ]
   },
@@ -886,7 +890,7 @@
     }
    ]
   },
-  "mail": {
+  "armour": {
    "value": 5.513,
    "size": 2.5751985401459856,
    "sources": [
@@ -990,36 +994,6 @@
     }
    ]
   },
-  "poison": {
-   "value": 2.664,
-   "size": 1.6007661971830984,
-   "sources": [
-    {
-     "building": "Alchemy Lab",
-     "recipe": [
-      "flowers",
-      "moonshine"
-     ],
-     "inputs": {
-      "flowers": 0.4229,
-      "moonshine": 0.2488
-     },
-     "work": 1.6008
-    },
-    {
-     "building": "Alchemy Lab",
-     "recipe": [
-      "mushrooms",
-      "moonshine"
-     ],
-     "inputs": {
-      "mushrooms": 0.4196,
-      "moonshine": 0.2488
-     },
-     "work": 1.6008
-    }
-   ]
-  },
   "fragrance": {
    "value": 5.513,
    "size": 2.584631501831502,
@@ -1037,6 +1011,56 @@
       "glassware": 0.4548
      },
      "work": 2.5846
+    }
+   ]
+  },
+  "bombs": {
+   "value": 2.664,
+   "size": 1.4696689655172412,
+   "sources": [
+    {
+     "building": "Alchemy Lab",
+     "recipe": [
+      "pottery",
+      "coal",
+      "fertilizer"
+     ],
+     "inputs": {
+      "pottery": 0.3706,
+      "coal": 0.9689,
+      "fertilizer": 0.9689
+     },
+     "work": 1.4696
+    }
+   ]
+  },
+  "dye": {
+   "value": 2.664,
+   "size": 1.6392461538461538,
+   "sources": [
+    {
+     "building": "Alchemy Lab",
+     "recipe": [
+      "flowers",
+      "lye"
+     ],
+     "inputs": {
+      "flowers": 0.433,
+      "lye": 0.496
+     },
+     "work": 1.6393
+    },
+    {
+     "building": "Alchemy Lab",
+     "recipe": [
+      "mushrooms",
+      "lye"
+     ],
+     "inputs": {
+      "mushrooms": 0.4297,
+      "lye": 0.496
+     },
+     "work": 1.6392
     }
    ]
   },
@@ -1116,21 +1140,21 @@
   },
   "potion": {
    "value": 2.664,
-   "size": 1.2489494505494505,
+   "size": 1.3530285714285712,
    "sources": [
     {
      "building": "Apothecary",
      "recipe": [
       "herbs",
-      "moonshine",
+      "mana",
       "glassware"
      ],
      "inputs": {
-      "herbs": 0.8234,
-      "moonshine": 0.1941,
-      "glassware": 0.2198
+      "herbs": 0.892,
+      "mana": 0.3539,
+      "glassware": 0.2381
      },
-     "work": 1.249
+     "work": 1.353
     }
    ]
   },
@@ -1154,7 +1178,7 @@
   },
   "medicines": {
    "value": 5.513,
-   "size": 2.447890372940156,
+   "size": 2.4933017667844526,
    "sources": [
     {
      "building": "Apothecary",
@@ -1165,10 +1189,10 @@
      ],
      "inputs": {
       "bandages": 1,
-      "salve": 0.7715,
-      "potion": 0.49
+      "salve": 0.7858,
+      "potion": 0.4607
      },
-     "work": 2.8719
+     "work": 2.9322
     }
    ]
   },
@@ -1211,6 +1235,36 @@
       "flowers": 0.6904
      },
      "work": 2.6133
+    }
+   ]
+  },
+  "poison": {
+   "value": 2.664,
+   "size": 1.6007661971830984,
+   "sources": [
+    {
+     "building": "Apothecary",
+     "recipe": [
+      "flowers",
+      "moonshine"
+     ],
+     "inputs": {
+      "flowers": 0.4229,
+      "moonshine": 0.2488
+     },
+     "work": 1.6008
+    },
+    {
+     "building": "Apothecary",
+     "recipe": [
+      "mushrooms",
+      "moonshine"
+     ],
+     "inputs": {
+      "mushrooms": 0.4196,
+      "moonshine": 0.2488
+     },
+     "work": 1.6008
     }
    ]
   },
@@ -1382,7 +1436,7 @@
      ],
      "inputs": {
       "milk": 1,
-      "salt": 0.2522
+      "salt": 0.2558
      },
      "work": 1.8584
     }
@@ -1400,7 +1454,7 @@
      ],
      "inputs": {
       "meat": 0.4299,
-      "salt": 0.2522
+      "salt": 0.2558
      },
      "work": 1.7048
     }
@@ -1419,7 +1473,7 @@
      ],
      "inputs": {
       "fish": 0.9689,
-      "salt": 0.2174,
+      "salt": 0.2205,
       "pottery": 0.3706
      },
      "work": 1.4697
@@ -1433,7 +1487,7 @@
      ],
      "inputs": {
       "vegetables": 0.9689,
-      "salt": 0.2174,
+      "salt": 0.2205,
       "pottery": 0.3706
      },
      "work": 1.4697
@@ -1488,11 +1542,11 @@
      ],
      "inputs": {
       "meat": 0.6739,
-      "salt": 0.3954,
+      "salt": 0.4011,
       "herbs": 1,
       "mushrooms": 0.7006
      },
-     "work": 2.9618
+     "work": 2.9616
     }
    ]
   },
@@ -1679,8 +1733,8 @@
    ]
   },
   "charms": {
-   "value": 1.609,
-   "size": 1.0728764009581104,
+   "value": 1.445,
+   "size": 0.9633417067307691,
    "sources": [
     {
      "building": "Shrine",
@@ -1689,10 +1743,10 @@
       "herbs"
      ],
      "inputs": {
-      "wood": 0.7073,
-      "herbs": 0.7073
+      "wood": 0.6351,
+      "herbs": 0.6351
      },
-     "work": 1.0729
+     "work": 0.9633
     }
    ]
   },
@@ -1742,7 +1796,7 @@
      ],
      "inputs": {
       "water": 1,
-      "charms": 0.382
+      "charms": 0.4254
      },
      "work": 1.6698
     }
@@ -1750,159 +1804,151 @@
   },
   "spirit essence": {
    "value": 5.513,
-   "size": 2.5155237076648844,
+   "size": 2.6676914933837432,
    "sources": [
     {
      "building": "Shrine",
      "recipe": [
-      "charms",
       "holy water",
-      "incense"
+      "incense",
+      "mana"
      ],
      "inputs": {
-      "charms": 0.5862,
-      "holy water": 0.3836,
-      "incense": 0.3873
+      "holy water": 0.4068,
+      "incense": 0.4108,
+      "mana": 0.6978
      },
-     "work": 2.5157
+     "work": 2.6677
     }
    ]
   },
-  "glassware": {
-   "value": 2.664,
-   "size": 1.42068,
+  "mana": {
+   "value": 0.956,
+   "size": 0.9556997514880952,
    "sources": [
     {
-     "building": "Laboratory",
-     "recipe": [
-      "sand",
-      "lye",
-      "coal"
-     ],
-     "inputs": {
-      "sand": 0.9366,
-      "lye": 0.4299,
-      "coal": 0.9366
-     },
-     "work": 1.4206
+     "building": "Mage Tower",
+     "recipe": [],
+     "inputs": {},
+     "work": 0.9557
     }
    ]
   },
-  "bombs": {
-   "value": 2.664,
-   "size": 1.4696689655172412,
+  "runestones": {
+   "value": 1.239,
+   "size": 0.8262635416666666,
    "sources": [
     {
-     "building": "Laboratory",
+     "building": "Mage Tower",
      "recipe": [
-      "pottery",
-      "coal",
-      "fertilizer"
+      "stone",
+      "mana"
      ],
      "inputs": {
-      "pottery": 0.3706,
-      "coal": 0.9689,
-      "fertilizer": 0.2174
+      "stone": 0.5447,
+      "mana": 0.2161
      },
-     "work": 1.4697
+     "work": 0.8263
     }
    ]
   },
   "magic scrolls": {
-   "value": 2.664,
-   "size": 1.1911378165938864,
+   "value": 1.805,
+   "size": 0.9240339499999999,
    "sources": [
     {
-     "building": "Laboratory",
+     "building": "Mage Tower",
      "recipe": [
       "parchment",
       "ink",
-      "potion"
+      "mana"
      ],
      "inputs": {
-      "parchment": 0.9816,
-      "ink": 0.3754,
-      "potion": 0.2384
+      "parchment": 0.7615,
+      "ink": 0.2912,
+      "mana": 0.2417
      },
-     "work": 1.1912
+     "work": 0.9241
     }
    ]
   },
   "lightning essence": {
    "value": 5.513,
-   "size": 2.7889501976284587,
+   "size": 2.4758049122807018,
    "sources": [
     {
-     "building": "Laboratory",
+     "building": "Mage Tower",
      "recipe": [
       "machinery",
-      "glassware"
+      "glassware",
+      "mana"
      ],
      "inputs": {
-      "machinery": 0.2569,
-      "glassware": 0.4908
+      "machinery": 0.2281,
+      "glassware": 0.4357,
+      "mana": 0.6476
      },
-     "work": 2.789
+     "work": 2.4756
     }
    ]
   },
   "frost essence": {
    "value": 5.513,
-   "size": 2.8624924949290063,
+   "size": 2.688016761904762,
    "sources": [
     {
-     "building": "Laboratory",
+     "building": "Mage Tower",
      "recipe": [
       "gems",
-      "salt",
-      "fertilizer"
+      "runestones",
+      "mana"
      ],
      "inputs": {
-      "gems": 0.2211,
-      "salt": 0.4235,
-      "fertilizer": 0.4235
+      "gems": 0.2076,
+      "runestones": 0.8133,
+      "mana": 0.7032
      },
-     "work": 2.8625
+     "work": 2.6881
     }
    ]
   },
   "fire essence": {
    "value": 5.513,
-   "size": 2.3707833683326336,
+   "size": 2.603706273062731,
    "sources": [
     {
-     "building": "Laboratory",
+     "building": "Mage Tower",
      "recipe": [
       "bombs",
       "moonshine",
-      "jewelry"
+      "mana"
      ],
      "inputs": {
-      "bombs": 0.4033,
-      "moonshine": 0.3685,
-      "jewelry": 0.197
+      "bombs": 0.4429,
+      "moonshine": 0.4047,
+      "mana": 0.6811
      },
-     "work": 2.3707
+     "work": 2.6038
     }
    ]
   },
   "dark essence": {
    "value": 5.513,
-   "size": 2.252528012769354,
+   "size": 2.513283704363313,
    "sources": [
     {
-     "building": "Laboratory",
+     "building": "Mage Tower",
      "recipe": [
       "poison",
-      "books",
-      "opium"
+      "opium",
+      "mana"
      ],
      "inputs": {
-      "poison": 0.3518,
-      "books": 0.4261,
-      "opium": 0.2155
+      "poison": 0.3925,
+      "opium": 0.2404,
+      "mana": 0.6574
      },
-     "work": 2.2524
+     "work": 2.5135
     }
    ]
   },
@@ -1970,51 +2016,41 @@
     }
    ]
   },
+  "tomes": {
+   "value": 5.513,
+   "size": 2.2983856677524432,
+   "sources": [
+    {
+     "building": "Scriptorium",
+     "recipe": [
+      "books",
+      "magic scrolls",
+      "holy water"
+     ],
+     "inputs": {
+      "books": 0.4348,
+      "magic scrolls": 0.6218,
+      "holy water": 0.3505
+     },
+     "work": 2.2985
+    }
+   ]
+  },
   "jewelry": {
    "value": 5.513,
-   "size": 3.008973987206823,
+   "size": 3.0611904555314537,
    "sources": [
     {
      "building": "Atelier",
      "recipe": [
       "gems",
-      "steel"
+      "runestones"
      ],
      "inputs": {
-      "gems": 0.2324,
-      "steel": 0.6489
+      "gems": 0.2364,
+      "runestones": 0.9262
      },
-     "work": 3.0089
-    }
-   ]
-  },
-  "dye": {
-   "value": 2.664,
-   "size": 1.6392461538461538,
-   "sources": [
-    {
-     "building": "Atelier",
-     "recipe": [
-      "flowers",
-      "lye"
-     ],
-     "inputs": {
-      "flowers": 0.433,
-      "lye": 0.496
-     },
-     "work": 1.6393
-    },
-    {
-     "building": "Atelier",
-     "recipe": [
-      "mushrooms",
-      "lye"
-     ],
-     "inputs": {
-      "mushrooms": 0.4297,
-      "lye": 0.496
-     },
-     "work": 1.6392
+     "work": 3.0614
     }
    ]
   },
@@ -2070,24 +2106,6 @@
     }
    ]
   },
-  "instruments": {
-   "value": 1.239,
-   "size": 0.793213,
-   "sources": [
-    {
-     "building": "Atelier",
-     "recipe": [
-      "planks",
-      "hides"
-     ],
-     "inputs": {
-      "planks": 0.6537,
-      "hides": 0.5229
-     },
-     "work": 0.7932
-    }
-   ]
-  },
   "art": {
    "value": 1.239,
    "size": 0.7277183486238532,
@@ -2123,6 +2141,22 @@
       "oil": 1
      },
      "work": 2.9884
+    }
+   ]
+  },
+  "pottery": {
+   "value": 1.239,
+   "size": 0.9915162499999999,
+   "sources": [
+    {
+     "building": "Atelier",
+     "recipe": [
+      "clay"
+     ],
+     "inputs": {
+      "clay": 0.6537
+     },
+     "work": 0.9915
     }
    ]
   }

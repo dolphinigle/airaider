@@ -482,24 +482,6 @@
    ]
   },
   {
-   "name": "pottery",
-   "tier": 2,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Workshop",
-     "gathered": false,
-     "recipes": [
-      [
-       "clay"
-      ]
-     ],
-     "note": "fired jugs, jars and pots",
-     "flagged": false
-    }
-   ]
-  },
-  {
    "name": "furniture",
    "tier": 2,
    "raw": false,
@@ -571,6 +553,26 @@
       ]
      ],
      "note": "upholstered in velvet: furniture two tiers up",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "glassware",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Workshop",
+     "gathered": false,
+     "recipes": [
+      [
+       "sand",
+       "lye",
+       "coal"
+      ]
+     ],
+     "note": "sand and ash in the furnace: the fine vessel; a T3 building material (moved from the Smithy ; from the Laboratory)",
      "flagged": false
     }
    ]
@@ -948,7 +950,7 @@
    ]
   },
   {
-   "name": "mail",
+   "name": "armour",
    "tier": 4,
    "raw": false,
    "sources": [
@@ -962,7 +964,7 @@
        "buckles"
       ]
      ],
-     "note": "steel rings over a padded linen coat, buckled on",
+     "note": "steel plate and rings over a padded linen coat, buckled on (renamed from mail:)",
      "flagged": false
     }
    ]
@@ -1048,29 +1050,6 @@
    ]
   },
   {
-   "name": "poison",
-   "tier": 3,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Alchemy Lab",
-     "gathered": false,
-     "recipes": [
-      [
-       "flowers",
-       "moonshine"
-      ],
-      [
-       "mushrooms",
-       "moonshine"
-      ]
-     ],
-     "note": "nightshade or toadstool steeped in moonshine",
-     "flagged": false
-    }
-   ]
-  },
-  {
    "name": "fragrance",
    "tier": 4,
    "raw": false,
@@ -1086,6 +1065,49 @@
       ]
      ],
      "note": "perfume: flowers steeped in moonshine, bottled",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "bombs",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Alchemy Lab",
+     "gathered": false,
+     "recipes": [
+      [
+       "pottery",
+       "coal",
+       "fertilizer"
+      ]
+     ],
+     "note": "black powder in a clay pot, its saltpetre from manure beds: fireworks, blasting and battle bombs (moved from the Workshop ; from the Laboratory)",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "dye",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Alchemy Lab",
+     "gathered": false,
+     "recipes": [
+      [
+       "flowers",
+       "lye"
+      ],
+      [
+       "mushrooms",
+       "lye"
+      ]
+     ],
+     "note": "lye fixes the colour (was salt) (made at the Alchemy Lab again:)",
      "flagged": false
     }
    ]
@@ -1178,11 +1200,11 @@
      "recipes": [
       [
        "herbs",
-       "moonshine",
+       "mana",
        "glassware"
       ]
      ],
-     "note": "drunk; glassware is the bottle",
+     "note": "herbs steeped in mana; glassware is the bottle",
      "flagged": false
     }
    ]
@@ -1264,6 +1286,29 @@
       ]
      ],
      "note": "poppy milk in the resin, smoked from a glass lamp in the den",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "poison",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Apothecary",
+     "gathered": false,
+     "recipes": [
+      [
+       "flowers",
+       "moonshine"
+      ],
+      [
+       "mushrooms",
+       "moonshine"
+      ]
+     ],
+     "note": "nightshade or toadstool steeped in moonshine (moved from the Alchemy Lab:)",
      "flagged": false
     }
    ]
@@ -1774,52 +1819,45 @@
      "gathered": false,
      "recipes": [
       [
-       "charms",
        "holy water",
-       "incense"
+       "incense",
+       "mana"
       ]
      ],
-     "note": "the whole rite distilled",
+     "note": "the whole rite distilled, mana in the censer",
      "flagged": false
     }
    ]
   },
   {
-   "name": "glassware",
-   "tier": 3,
-   "raw": false,
+   "name": "mana",
+   "tier": 1,
+   "raw": true,
    "sources": [
     {
-     "building": "Laboratory",
+     "building": "Mage Tower",
      "gathered": false,
-     "recipes": [
-      [
-       "sand",
-       "lye",
-       "coal"
-      ]
-     ],
-     "note": "sand and ash in the furnace: the fine vessel; a T3 building material (moved from the Smithy)",
+     "recipes": [],
+     "note": "drawn from a ley-line well: magic's raw stuff",
      "flagged": false
     }
    ]
   },
   {
-   "name": "bombs",
-   "tier": 3,
+   "name": "runestones",
+   "tier": 2,
    "raw": false,
    "sources": [
     {
-     "building": "Laboratory",
+     "building": "Mage Tower",
      "gathered": false,
      "recipes": [
       [
-       "pottery",
-       "coal",
-       "fertilizer"
+       "stone",
+       "mana"
       ]
      ],
-     "note": "black powder in a clay pot, its saltpetre from manure beds: fireworks, blasting and battle bombs (moved from the Workshop)",
+     "note": "stone carved with charged runes",
      "flagged": false
     }
    ]
@@ -1830,16 +1868,16 @@
    "raw": false,
    "sources": [
     {
-     "building": "Laboratory",
+     "building": "Mage Tower",
      "gathered": false,
      "recipes": [
       [
        "parchment",
        "ink",
-       "potion"
+       "mana"
       ]
      ],
-     "note": "a spell inked with a potion",
+     "note": "a spell inked with mana (mana:)",
      "flagged": false
     }
    ]
@@ -1850,15 +1888,16 @@
    "raw": false,
    "sources": [
     {
-     "building": "Laboratory",
+     "building": "Mage Tower",
      "gathered": false,
      "recipes": [
       [
        "machinery",
-       "glassware"
+       "glassware",
+       "mana"
       ]
      ],
-     "note": "a spark engine sealed in glass: storm in a jar",
+     "note": "mana sparked in a spark engine sealed in glass: storm in a jar",
      "flagged": false
     }
    ]
@@ -1869,16 +1908,16 @@
    "raw": false,
    "sources": [
     {
-     "building": "Laboratory",
+     "building": "Mage Tower",
      "gathered": false,
      "recipes": [
       [
        "gems",
-       "salt",
-       "fertilizer"
+       "runestones",
+       "mana"
       ]
      ],
-     "note": "a gem frozen in saltpetre and salt, the old freezing mix",
+     "note": "mana frozen into a gem bound by runes",
      "flagged": false
     }
    ]
@@ -1889,16 +1928,16 @@
    "raw": false,
    "sources": [
     {
-     "building": "Laboratory",
+     "building": "Mage Tower",
      "gathered": false,
      "recipes": [
       [
        "bombs",
        "moonshine",
-       "jewelry"
+       "mana"
       ]
      ],
-     "note": "powder and spirit kindled in a set jewel",
+     "note": "powder and spirit kindled with mana",
      "flagged": false
     }
    ]
@@ -1909,16 +1948,16 @@
    "raw": false,
    "sources": [
     {
-     "building": "Laboratory",
+     "building": "Mage Tower",
      "gathered": false,
      "recipes": [
       [
        "poison",
-       "books",
-       "opium"
+       "opium",
+       "mana"
       ]
      ],
-     "note": "a poisoned dream read from forbidden pages",
+     "note": "mana steeped in poison and a poppy dream",
      "flagged": false
     }
    ]
@@ -1984,6 +2023,26 @@
    ]
   },
   {
+   "name": "tomes",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Scriptorium",
+     "gathered": false,
+     "recipes": [
+      [
+       "books",
+       "magic scrolls",
+       "holy water"
+      ]
+     ],
+     "note": "a heavy book of rites and spells",
+     "flagged": false
+    }
+   ]
+  },
+  {
    "name": "jewelry",
    "tier": 4,
    "raw": false,
@@ -1994,33 +2053,10 @@
      "recipes": [
       [
        "gems",
-       "steel"
+       "runestones"
       ]
      ],
-     "note": "gems set in polished steel (moved from the Smithy)",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "name": "dye",
-   "tier": 3,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Atelier",
-     "gathered": false,
-     "recipes": [
-      [
-       "flowers",
-       "lye"
-      ],
-      [
-       "mushrooms",
-       "lye"
-      ]
-     ],
-     "note": "lye fixes the colour (was salt) (moved from the Alchemy Lab)",
+     "note": "gems set in carved runestone (moved from the Smithy ; runestones:)",
      "flagged": false
     }
    ]
@@ -2082,25 +2118,6 @@
    ]
   },
   {
-   "name": "instruments",
-   "tier": 2,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Atelier",
-     "gathered": false,
-     "recipes": [
-      [
-       "planks",
-       "hides"
-      ]
-     ],
-     "note": "drums and lutes",
-     "flagged": false
-    }
-   ]
-  },
-  {
    "name": "art",
    "tier": 2,
    "raw": false,
@@ -2135,6 +2152,24 @@
       ]
      ],
      "note": "an oil painting on velvet: art two tiers up",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "pottery",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Atelier",
+     "gathered": false,
+     "recipes": [
+      [
+       "clay"
+      ]
+     ],
+     "note": "fired jugs, jars and pots (moved from the Workshop:)",
      "flagged": false
     }
    ]
@@ -2539,9 +2574,9 @@
    },
    {
     "tier": 3,
-    "label": "Instruments",
+    "label": "Reading nights",
     "goods": [
-     "instruments"
+     "books"
     ]
    },
    {
@@ -2569,7 +2604,7 @@
     "tier": 4,
     "label": "Magicians",
     "goods": [
-     "lightning essence"
+     "tomes"
     ]
    }
   ],
@@ -2620,7 +2655,7 @@
     "tier": 4,
     "label": "Armour stands",
     "goods": [
-     "mail"
+     "armour"
     ]
    }
   ]
@@ -2942,14 +2977,15 @@
     "ink",
     "games",
     "charms",
-    "instruments",
     "art",
     "hats",
     "boots",
     "practice weapons",
     "leather",
     "pipeweed",
-    "mead"
+    "mead",
+    "mana",
+    "runestones"
    ],
    "3": [
     "velvet",
@@ -2988,7 +3024,8 @@
     "beasts",
     "steel tools",
     "medicines",
-    "magic scrolls"
+    "magic scrolls",
+    "tomes"
    ]
   }
  },
@@ -3009,7 +3046,7 @@
    "building": "Library",
    "tier": 4,
    "label": "Arcane Archive",
-   "good": "magic scrolls"
+   "good": "tomes"
   },
   {
    "building": "Colosseum",
@@ -3038,8 +3075,8 @@
   {
    "building": "Salon",
    "tier": 3,
-   "label": "Musicians",
-   "good": "instruments"
+   "label": "Wine Tastings",
+   "good": "wine"
   },
   {
    "building": "Salon",
@@ -3062,8 +3099,8 @@
   {
    "building": "Armory",
    "tier": 4,
-   "label": "Mail Coats",
-   "good": "mail"
+   "label": "Armour Fittings",
+   "good": "armour"
   },
   {
    "building": "Museum",
@@ -3242,8 +3279,8 @@
   {
    "building": "Workshop",
    "tier": 4,
-   "label": "Steel Tools",
-   "good": "steel tools"
+   "label": "Lightning Lathes",
+   "good": "lightning essence"
   },
   {
    "building": "Tailor",
@@ -3372,15 +3409,21 @@
    "good": "lotions"
   },
   {
-   "building": "Laboratory",
+   "building": "Mage Tower",
+   "tier": 2,
+   "label": "Scribed Sigils",
+   "good": "ink"
+  },
+  {
+   "building": "Mage Tower",
    "tier": 3,
-   "label": "Reagents",
+   "label": "Brewed Reagents",
    "good": "potion"
   },
   {
-   "building": "Laboratory",
+   "building": "Mage Tower",
    "tier": 4,
-   "label": "Focus Gems",
+   "label": "Gem Foci",
    "good": "gems"
   },
   {
@@ -3410,8 +3453,8 @@
   {
    "building": "Atelier",
    "tier": 3,
-   "label": "Stained Glass",
-   "good": "glassware"
+   "label": "Pigments",
+   "good": "dye"
   },
   {
    "building": "Atelier",
@@ -3453,7 +3496,7 @@
    "building": "Training Ground",
    "tier": 4,
    "label": "Armoured Drill",
-   "good": "mail"
+   "good": "armour"
   },
   {
    "building": "Training Pit",
@@ -3558,7 +3601,7 @@
     "Kitchen",
     "Brewery",
     "Shrine",
-    "Laboratory",
+    "Mage Tower",
     "Scriptorium",
     "Atelier",
     "Arsenal",
@@ -3647,7 +3690,7 @@
   },
   {
    "name": "Workshops",
-   "note": "Unlimited Job slots; every one opens at T1 except the Laboratory, at T3. Build gives the first good; every other good is a recipe upgrade at its tier. One toggle a tier from T2 (the Laboratory's from T3)."
+   "note": "Unlimited Job slots; every one opens at T1 (the Mage Tower too:). Build gives the first good; every other good is a recipe upgrade at its tier. One toggle a tier from T2."
   },
   {
    "name": "Morale",
@@ -3702,7 +3745,7 @@
      "name": "Arcane Archive",
      "tier": 4,
      "consumes": [
-      "magic scrolls"
+      "tomes"
      ]
     }
    ],
@@ -3783,10 +3826,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Musicians",
+     "name": "Wine Tastings",
      "tier": 3,
      "consumes": [
-      "instruments"
+      "wine"
      ]
     },
     {
@@ -3837,10 +3880,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Mail Coats",
+     "name": "Armour Fittings",
      "tier": 4,
      "consumes": [
-      "mail"
+      "armour"
      ]
     }
    ],
@@ -4437,12 +4480,6 @@
     },
     {
      "kind": "yield",
-     "name": "pottery",
-     "tier": 2,
-     "good": "pottery"
-    },
-    {
-     "kind": "yield",
      "name": "furniture",
      "tier": 2,
      "good": "furniture"
@@ -4468,6 +4505,12 @@
      "good": "cushions"
     },
     {
+     "kind": "yield",
+     "name": "glassware",
+     "tier": 3,
+     "good": "glassware"
+    },
+    {
      "kind": "toggle",
      "name": "Iron Tools",
      "tier": 3,
@@ -4483,10 +4526,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Steel Tools",
+     "name": "Lightning Lathes",
      "tier": 4,
      "consumes": [
-      "steel tools"
+      "lightning essence"
      ]
     }
    ],
@@ -4681,9 +4724,9 @@
     },
     {
      "kind": "yield",
-     "name": "mail",
+     "name": "armour",
      "tier": 4,
-     "good": "mail"
+     "good": "armour"
     },
     {
      "kind": "yield",
@@ -4745,9 +4788,15 @@
     },
     {
      "kind": "yield",
-     "name": "poison",
+     "name": "bombs",
      "tier": 3,
-     "good": "poison"
+     "good": "bombs"
+    },
+    {
+     "kind": "yield",
+     "name": "dye",
+     "tier": 3,
+     "good": "dye"
     },
     {
      "kind": "toggle",
@@ -4826,6 +4875,12 @@
      "name": "sweet resin",
      "tier": 3,
      "good": "sweet resin"
+    },
+    {
+     "kind": "yield",
+     "name": "poison",
+     "tier": 3,
+     "good": "poison"
     },
     {
      "kind": "toggle",
@@ -5143,7 +5198,7 @@
   },
   {
    "category": "Workshops",
-   "name": "Laboratory",
+   "name": "Mage Tower",
    "status": "settled",
    "jobs": [
     {
@@ -5155,27 +5210,35 @@
    ],
    "base": {
     "goods": [
-     "magic scrolls"
+     "mana"
     ],
     "text": ""
    },
-   "opens": 3,
+   "opens": 1,
    "upgrades": [
     {
      "kind": "yield",
-     "name": "glassware",
-     "tier": 3,
-     "good": "glassware"
-    },
-    {
-     "kind": "yield",
-     "name": "bombs",
-     "tier": 3,
-     "good": "bombs"
+     "name": "runestones",
+     "tier": 2,
+     "good": "runestones"
     },
     {
      "kind": "toggle",
-     "name": "Reagents",
+     "name": "Scribed Sigils",
+     "tier": 2,
+     "consumes": [
+      "ink"
+     ]
+    },
+    {
+     "kind": "yield",
+     "name": "magic scrolls",
+     "tier": 3,
+     "good": "magic scrolls"
+    },
+    {
+     "kind": "toggle",
+     "name": "Brewed Reagents",
      "tier": 3,
      "consumes": [
       "potion"
@@ -5207,7 +5270,7 @@
     },
     {
      "kind": "toggle",
-     "name": "Focus Gems",
+     "name": "Gem Foci",
      "tier": 4,
      "consumes": [
       "gems"
@@ -5215,7 +5278,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "Any Magic merc, whatever its element, makes every element's essence here."
+   "note": "The Laboratory renamed. Opens at T1 like every production building: mana, runestones, magic scrolls and every element's essence. Any Magic merc, whatever its element, makes every essence here."
   },
   {
    "category": "Workshops",
@@ -5266,6 +5329,12 @@
      ]
     },
     {
+     "kind": "yield",
+     "name": "tomes",
+     "tier": 4,
+     "good": "tomes"
+    },
+    {
      "kind": "toggle",
      "name": "Jeweled Covers",
      "tier": 4,
@@ -5305,15 +5374,15 @@
     },
     {
      "kind": "yield",
-     "name": "instruments",
-     "tier": 2,
-     "good": "instruments"
-    },
-    {
-     "kind": "yield",
      "name": "art",
      "tier": 2,
      "good": "art"
+    },
+    {
+     "kind": "yield",
+     "name": "pottery",
+     "tier": 2,
+     "good": "pottery"
     },
     {
      "kind": "toggle",
@@ -5325,22 +5394,16 @@
     },
     {
      "kind": "yield",
-     "name": "dye",
-     "tier": 3,
-     "good": "dye"
-    },
-    {
-     "kind": "yield",
      "name": "figurines",
      "tier": 3,
      "good": "figurines"
     },
     {
      "kind": "toggle",
-     "name": "Stained Glass",
+     "name": "Pigments",
      "tier": 3,
      "consumes": [
-      "glassware"
+      "dye"
      ]
     },
     {
@@ -5912,10 +5975,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Instruments",
+     "name": "Reading nights",
      "tier": 3,
      "consumes": [
-      "instruments"
+      "books"
      ]
     },
     {
@@ -5947,7 +6010,7 @@
      "name": "Magicians",
      "tier": 4,
      "consumes": [
-      "lightning essence"
+      "tomes"
      ]
     }
    ],
@@ -6034,7 +6097,7 @@
      "name": "Armour stands",
      "tier": 4,
      "consumes": [
-      "mail"
+      "armour"
      ]
     },
     {
@@ -6766,7 +6829,7 @@
      "name": "Armoured Drill",
      "tier": 4,
      "consumes": [
-      "mail"
+      "armour"
      ]
     }
    ],

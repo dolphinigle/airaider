@@ -361,9 +361,9 @@ export const P = {
     // balance.md: a building's Build node tier is its intro tier: the tier of its starting good by default (need, Prestige and
     // quest buildings 1); these are the stated exceptions.
     buildTier: {
-      // D-1103 points 526, 547, 548 (D-1136): every production building opens at T1 but the Laboratory at T3, as its card's `opens` says (tree.ts buildTier); the Smithy and the Shrine were 3 (D-1009)
+      // D-1103 points 526, 547, 548 (D-1136): every production building opens at T1 (the Mage Tower too, D-1103 point 1132), as its card's `opens` says (tree.ts buildTier); the Smithy and the Shrine were 3 (D-1009)
       // D-1103 point 311: the Warehouse is tier 1 (was 2, D-0968), so the items a quest brings home can be used from the start
-      // D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
+      // D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory (the Mage Tower since D-1103 point 1133)
       // D-1170 (D-1103 point 678, the designer: "captive buildings all of them should be dropped down to T1." / "except training pit"): the
       // Prison, Torture Chamber, Captive Yard, Thrall Mess, Discipline Yard and Captive Market open at T1 (were 2; D-1068's Captive Market at
       // the tier-2 price); the Training Pit stays 2; the Broker's Hall keeps its card's T2 (D-1160)
@@ -863,7 +863,7 @@ export const P = {
     // E-0387 (R100): the enemy budget, the boss share, the squad-size threat and the foe count are gone: the foe generator (P.foes) derives every fight
     nightmareWeeks: 4,       // D-0804 (designer: "only gets rerolled once you do it or after 4 weeks"): the weeks a nightmare quest stands on the board
     // balance.md: the rest are Unknowns; D-1178: a relic Unknown from week 1 (roster's ticketKinds); D-0428: a captive only once the pens stand
-    unknownKinds: { recruit: 38.27, captive: 7.36, relic: 54.37 } as Record<string, number>, // balance-numbers.md "loot": the Unknown kinds' weights = each kind's share of the tickets loot deals a game (E-0382 step 4); was { recruit: 48.22, captive: 9.22, relic: 42.56 }
+    unknownKinds: { recruit: 38.29, captive: 7.36, relic: 54.35 } as Record<string, number>, // balance-numbers.md "loot": the Unknown kinds' weights = each kind's share of the tickets loot deals a game (E-0382 step 4); D-1103 point 1137: re-derived after the goods shuffle (was 38.27 / 7.36 / 54.37); was { recruit: 48.22, captive: 9.22, relic: 42.56 }
     // balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold
     // R99 (Enemy Mods section 1, point 134): the T3 counter mods a quest carries, on every foe: hard and nightmare one (the nightmare's T4 is
     // Quest.elite), easy and medium none ("easy and medium are plain"); picked from a deal of modDeal (D-0310). Was 1 / 1 / 2 / 2 starred mods

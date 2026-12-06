@@ -88,7 +88,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     icon: '🎻', gold: 'Livelier Nights', role: 'Mercs unwind here. The fun on offer is their Entertainment Morale.', build: 'Benches, a fire, a fiddle.', noun: 'pastimes',
     steps: [s('Gaming Hall', 'Dice, cards and loud arguments.'), s('Music Hall', 'A fiddle, a drum and a lot of shouting.'), s('Playhouse', 'A stage, a curtain, a full house.')],
     // D-1103 points 517, 532 (D-1136): every pastime draws a good; the rooms with no good (the Den, the Brawling Cage, the Theatre) are gone
-    items: { Smokeleaf: 'Smoke Breaks', Games: 'Dice and Cards', Art: 'Sketch Corner', Pipeweed: 'Pipe Nights', 'Sweet resin': 'Resin Pipes', Instruments: 'Music Nights', Figurines: 'Painted Figures', 'Opium den': 'Opium Den', 'Fine art': 'Gallery Wall', Magicians: 'Magic Shows' },
+    items: { Smokeleaf: 'Smoke Breaks', Games: 'Dice and Cards', Art: 'Sketch Corner', Pipeweed: 'Pipe Nights', 'Sweet resin': 'Resin Pipes', 'Reading nights': 'Reading Nights', Figurines: 'Painted Figures', 'Opium den': 'Opium Den', 'Fine art': 'Gallery Wall', Magicians: 'Magic Shows' },
   },
   // ---------------------------------------------------------------- Captives
   Prison: {
@@ -172,9 +172,9 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   },
   // ---------------------------------------------------------------- Production: Workshops
   Workshop: {
-    icon: '🪚', role: 'Carpenters twist rope here, and later planks, furniture, pottery and bombs.', build: 'A bench and a saw.', gold: 'Steady Hands', verb: 'makes',
+    icon: '🪚', role: 'Carpenters twist rope here, and later planks, furniture, glassware and fine furniture.', build: 'A bench and a saw.', gold: 'Steady Hands', verb: 'makes',
     steps: [s('Joinery', 'Planes, chisels and a glue pot.'), s('Craft Hall', 'Every trade under one roof.'), s('Guild Works', 'Masters and apprentices by the dozen.')],
-    items: { Blueprints: 'Blueprints', 'Iron Tools': 'Iron Chisels', 'Steel Tools': 'Steel Chisels' },
+    items: { Blueprints: 'Blueprints', 'Iron Tools': 'Iron Chisels', 'Lightning Lathes': 'Lightning Lathes' },
   },
   Tailor: {
     icon: '🧵', role: 'Tailors weave linen here, and later clothes, boots and bandages.', build: 'A loom by the window.', gold: 'Finer Thread', verb: 'makes',
@@ -182,12 +182,12 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     items: { Fulling: 'Fulling', 'Iron Needles': 'Iron Needles', 'Steel Needles': 'Steel Needles' },
   },
   Smithy: {
-    icon: '⚒️', role: 'Smiths make iron, steel and tools here.', build: 'An anvil and a fire.', gold: 'Hotter Fire', verb: 'smelts',
+    icon: '⚒️', role: 'Smiths make iron, steel, tools and armour here.', build: 'An anvil and a fire.', gold: 'Hotter Fire', verb: 'smelts',
     steps: [s('Smithy Yard', 'Bellows and a quench tub.'), s('Foundry', 'Molten iron in clay moulds.'), s('Master Smithy', 'Steel that sings when struck.')],
     card: 'Metal from Foundry', items: { "Smith's Gloves": "Smith's Gloves", 'Coal Hearth': 'Coal Hearth', 'Fire Forge': 'Fire Forge' },
   },
   'Alchemy Lab': {
-    icon: '⚗️', role: 'Alchemists press oil here, and later lye, soap, dyes, poison and perfume.', build: 'A still and a shelf of jars.', gold: 'Purer Reagents', verb: 'brews',
+    icon: '⚗️', role: 'Alchemists press oil here, and later lye, soap, bombs, dyes and perfume.', build: 'A still and a shelf of jars.', gold: 'Purer Reagents', verb: 'brews',
     steps: [s('Still Room', 'A copper still and a shelf of jars.'), s('Distillery', 'Copper coils and a steady flame.'), s('Arcane Lab', 'Smoke of every colour.')],
     items: { 'Coal Burner': 'Coal Burner', Glassware: 'Glass Retorts', Catalysts: 'Catalysts' },
   },
@@ -207,11 +207,11 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     steps: [s('Chapel', 'Candles and a bell.'), s('Temple', 'Pillars and a choir.'), s('Sanctum', 'Light that falls from nowhere.')],
     items: { 'Honey Offerings': 'Honey Offerings', Libations: 'Libations', Incense: 'Incense' }, // D-1009
   },
-  Laboratory: {
-    icon: '⚡', role: 'Mages ink magic scrolls here, and later draw the element essences: lightning, frost, fire and dark.', // D-0574: the one Magic building; D-0992: magic scrolls first, tier 3
-    build: 'Copper rods on the roof.', gold: 'Finer Coils', verb: 'makes',
-    items: { Reagents: 'Reagents', Spellbooks: 'Spellbooks', 'Focus Crystals': 'Focus Crystals' }, // D-0993
-    steps: [s('Workbench', 'Wires, jars and burnt fingers.'), s('Spark Hall', 'The air smells of storms.'), s('Storm Engine', 'It hums all night.')],
+  'Mage Tower': { // D-1103 points 1132-1133: the Laboratory renamed, opening at T1 with mana
+    icon: '🔮', role: 'Mages draw mana here, and later carve runestones, ink magic scrolls and draw the element essences: lightning, frost, fire and dark.', // D-0574: the one Magic building
+    build: 'A stone ring over a ley-line well.', gold: 'Deeper Wells', verb: 'draws',
+    items: { 'Scribed Sigils': 'Scribed Sigils', 'Brewed Reagents': 'Brewed Reagents', 'Gem Foci': 'Gem Foci' },
+    steps: [s('Rune Hall', 'Chalk circles and humming stones.'), s('Spire', 'Scrolls stacked to the rafters.'), s('Storm Spire', 'It hums all night.')],
   },
   // D-1103 points 553, 558-562 (D-1136): the three new workshops (names Claude's for the designer to review in play)
   Brewery: {
@@ -219,11 +219,11 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     steps: [s('Brewhouse', 'Mash tuns and a hop loft.'), s('Distillery', 'A copper still that never cools.'), s('Cellar Vaults', 'Barrels to the ceiling, and a key nobody lends.')],
   },
   Scriptorium: {
-    icon: '🪶', role: 'Scribes make parchment here, and later ink and bound books.', build: 'A sloped desk and a pot of quills.', gold: 'Sharper Quills', verb: 'makes',
+    icon: '🪶', role: 'Scribes make parchment here, and later ink, bound books and tomes.', build: 'A sloped desk and a pot of quills.', gold: 'Sharper Quills', verb: 'makes',
     steps: [s('Copy Room', 'Three desks and good light.'), s('Bindery', 'Presses, thread and leather.'), s('Great Scriptorium', 'Every desk full from dawn.')],
   },
   Atelier: {
-    icon: '🎨', role: 'Artists make games here, and later instruments, art, figurines and fine art.', build: 'An easel by the window.', gold: 'Finer Brushes', verb: 'makes',
+    icon: '🎨', role: 'Artists make games here, and later rugs, pottery, art, figurines, jewelry and fine art.', build: 'An easel by the window.', gold: 'Finer Brushes', verb: 'makes',
     steps: [s('Studio', 'Canvas, clay and a north window.'), s('Workshop of Masters', 'Apprentices grind the colours.'), s('Grand Atelier', 'Patrons queue at the door.')],
   },
   // ---------------------------------------------------------------- Prestige

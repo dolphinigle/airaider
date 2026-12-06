@@ -97,9 +97,9 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(job('Torture Chamber').who).toBe('merc');
     expect([job('Farm').skill, job('Farm').max]).toEqual(['Nature', null]);
     expect(job('Infirmary', 1).kind).toBe('patient');
-    expect([job('Laboratory').name, job('Laboratory').skill]).toEqual(['Mage', 'Magic']); // D-0574: the one Magic building
+    expect([job('Mage Tower').name, job('Mage Tower').skill]).toEqual(['Mage', 'Magic']); // D-0574: the one Magic building
     expect([job('Shrine').name, job('Shrine').skill]).toEqual(['Priest', 'Spirit']);
-    expect(BUILDINGS.Laboratory!.upgrades.filter(u => u.kind === 'yield').map(u => u.good)).toEqual(['glassware', 'bombs', 'lightning essence', 'frost essence', 'fire essence', 'dark essence']); // D-0992: magic scrolls first, every essence a tier-4 recipe; D-1103 point 583: strong fertilizer removed; point 977: glassware and bombs moved in
+    expect(BUILDINGS['Mage Tower']!.upgrades.filter(u => u.kind === 'yield').map(u => u.good)).toEqual(['runestones', 'magic scrolls', 'lightning essence', 'frost essence', 'fire essence', 'dark essence']); // D-0992: magic scrolls first, every essence a tier-4 recipe; D-1103 point 583: strong fertilizer removed; point 977: glassware and bombs moved in
     for (const b of ['Icehouse', 'Pyre', 'Ritual Site']) expect(BUILDINGS[b], b).toBeUndefined();
     for (const b of ['War Room', 'Prison', 'Thrall Mess', 'Discipline Yard', "Broker's Hall", 'Contracts Office', 'Market']) expect(JOBS[b]).toEqual([]); // D-1094 point 35, D-1096 point 38: no Job; D-1122 (D-1103 point 356): the Market's Trader is gone
     expect([job('Embassy').name, job('Embassy').skill, job('Embassy').max]).toEqual(['Envoy', 'Negotiation', null]); // D-1122: Negotiation's Job, capped at half the factions in its tree
@@ -224,9 +224,9 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(refused(s, { t: 'assign', unit: a!.id, building: 'Mess Hall', job: 0 })).toBe(true);
     run(s, { t: 'assign', unit: b!.id, building: 'Mess Hall', job: 0 });
     run(s, { t: 'assign', unit: a!.id, building: 'Farm', job: 0 });
-    build(s, 'Mine'); build(s, 'Smithy'); build(s, 'Laboratory'); // D-1136: the Smithy follows the Mine
-    delete a!.skills.Magic; // D-0574: the Laboratory's Mage needs the Magic class
-    expect(refused(s, { t: 'assign', unit: a!.id, building: 'Laboratory', job: 0 })).toBe(true);
+    build(s, 'Mine'); build(s, 'Mage Tower'); // D-1103 point 1132: the Mage Tower follows the Mine (stone for runestones)
+    delete a!.skills.Magic; // D-0574: the Mage Tower's Mage needs the Magic class
+    expect(refused(s, { t: 'assign', unit: a!.id, building: 'Mage Tower', job: 0 })).toBe(true);
     delete a!.skills.Athletics; // a common skill: anyone, even without the entry
     run(s, { t: 'assign', unit: a!.id, building: 'Work Yard', job: 0 });
   });
@@ -762,14 +762,14 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     build(s, 'Laundry');
     expect(researchCost(s, 'Tavern')).toBe(P.prestige.purchase[0]);
     expect(researchCost(s, 'Mess Hall')).toBe(researchCost(s, 'Tavern'));
-    expect(researchCost(s, 'Laboratory')).toBe(P.prestige.purchase[2]); // a tier-3 building (D-1136: the Smithy opens at T1 now)
+    expect(researchCost(s, 'Mage Tower')).toBe(P.prestige.purchase[0]); // a tier-1 building (D-1103 point 1132: the Mage Tower opens at T1)
   });
   it('P15, P17: research edges match the section table', () => {
     const parent = (id: string) => RESEARCH.sections.flatMap(s => s.nodes).find(n => n.id === id)!.parents;
     for (const n of ['Mess Hall', 'Tavern', 'Bathhouse']) expect(parent(n)).toEqual(['Dormitory']);
     for (const n of ['Laundry', 'Infirmary', 'Common Room']) expect([...parent(n)].sort()).toEqual(['Bathhouse', 'Mess Hall', 'Tavern']); // D-1103 point 1029: behind the three mandatory needs, all of them
     expect(parent('Shrine')).toEqual(['Kitchen']);
-    expect(parent('Laboratory')).toEqual(['Smithy']);
+    expect(parent('Mage Tower')).toEqual(['Mine']);
     expect(parent('Training Pit')).toEqual(['Prison']);
     expect(parent('Training Ground')).toEqual(['Inn']);
     expect(parent('Colosseum')).toEqual(['Library']);
@@ -777,7 +777,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     const EDGES: Record<string, string[]> = {
       Prison: ['Torture Chamber', 'Thrall Mess', 'Discipline Yard', 'Training Pit'], 'Torture Chamber': ['Captive Yard'], // D-1063
       Farm: ['Tailor', 'Kitchen', 'Brewery', 'Pasture', 'Alchemy Lab', 'Scriptorium'], Kitchen: ['Shrine'], Scriptorium: ['Atelier'], // D-1136: the new workshops
-      'Work Yard': ['Hunter\'s Lodge', 'Workshop', 'Mine'], Mine: ['Smithy'], Smithy: ['Laboratory'], // D-1136: the Smithy follows the Mine (ore)
+      'Work Yard': ['Hunter\'s Lodge', 'Workshop', 'Mine'], Mine: ['Smithy', 'Mage Tower'], // D-1136: the Smithy follows the Mine (ore); D-1103 point 1132: the Mage Tower too (stone)
       Library: ['Garden', 'Guild Hall', 'Museum', 'Armory', 'Salon', 'Zoo', 'Colosseum'], 'War Room': ['Market'], Inn: ['Training Ground'],
     };
     for (const [p, kids] of Object.entries(EDGES)) for (const k of kids) expect(parent(k), k).toEqual([p]);
@@ -971,7 +971,7 @@ describe('D-0800: one value for every price, the cheapest recipe, toggles charge
   });
   it('the Market prices every goods ware at the markup over its value, so the stall never sells at or below the making cost', () => {
     const s = rich();
-    for (const b of ['Mine', 'Smithy', 'Laboratory', 'Workshop']) if (!s.base.buildings[b]) { run(s, { t: 'build', building: b }); }
+    for (const b of ['Mine', 'Smithy', 'Mage Tower', 'Workshop']) if (!s.base.buildings[b]) { run(s, { t: 'build', building: b }); }
     s.base.buildings.Market ??= mkBuilding('Market'); // D-1122: the Market's own tier is the top tier of the goods it sells
     for (const b of Object.values(s.base.buildings)) b.tier = 4; // every tier's goods on the stall
     const m = s.base.buildings.Market!; // D-1138: every family's upgrade bought
