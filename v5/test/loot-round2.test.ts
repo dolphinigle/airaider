@@ -46,7 +46,7 @@ describe('D-1099 round 2', () => {
     expect(n(['recruit'])).toBeGreaterThan(2.5 * Math.max(1, n([]))); // D-1103 point 1120: the recruit row's refit 1.42 leaves less room above its unleaned draws (2.8x on this seed); the old 3x bound: at leanMult 4 (point 1070) this seed's ticket row saturates near 3.9x
   });
   it('point 25: a recruit prize past the first two unit tickets is a lootbox, opened when its rung is crossed', () => {
-    const k = Array.from({ length: 40 }, (_, i) => rung(i)).find(r => r.kind === 'box')!.index;
+    const k = Array.from({ length: 40 }, (_, i) => rung(i)).find(r => r.kind === 'box' && r.prize)!.index; // a prize box (D-1103 point 1149: small rungs pay boxes too)
     expect(k).toBe(P.prestige.ladder.prizeBoxes[0]![0]);
     const s = newGame({ seed: 22 }), ev: any[] = [];
     s.base.prestige.held = rungAt(k);

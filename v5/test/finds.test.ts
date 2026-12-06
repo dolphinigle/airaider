@@ -88,7 +88,7 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
   it('small rungs (a consumable each, D-0976) between prizes; the prizes cycle relic, captive, recruit at 3★ and rise by ½★ a round, capped; D-1027, D-1178: the later relic prizes are relic Unknowns; D-1028: the first captive prize is a recruit', () => {
     const L = P.prestige.ladder;
     expect(rung(0)).toMatchObject({ kind: 'recruit', star: P.prestige.ladder.firstStar, prize: true }); // 4★ since D-1103 point 327;
-    expect([1, 2, 3, 4, 5, 6, 7, 8].map(k => rung(k).kind)).toEqual(['item', 'item', 'item', 'relic', 'item', 'item', 'item', 'recruit']); // D-1139: the reward table re-placed (R87); D-1237: rung 6's gold is a reroll orb
+    expect([1, 2, 3, 4, 5, 6, 7, 8].map(k => rung(k).kind)).toEqual(['item', 'box', 'box', 'relic', 'item', 'item', 'box', 'recruit']); // D-1103 point 1149: the Skill XP rungs are lootboxes; D-1139: the reward table re-placed (R87); D-1237: rung 6's gold is a reroll orb
     const all = Array.from({ length: 80 }, (_, k) => rung(k)).filter(r => r.prize && r.index > 0);
     // D-1099 point 25: past the first two unit tickets (D-1028) a recruit prize is a lootbox (P.prestige.ladder.prizeBoxes: a week of progress where it lands)
     expect(all.slice(0, 9).map(r => r.kind)).toEqual(['relic', 'recruit', 'box', 'relicUnknown', 'captive', 'box', 'relicUnknown', 'captive', 'box']);
@@ -98,7 +98,7 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     expect(prizes.slice(0, 2).every(r => r.star === L.prizeStar)).toBe(true); // the first round: relic, captive-as-recruit (its recruit a box)
     expect(prizes.slice(2, 4).every(r => r.star === L.prizeStar + L.prizeStarStep)).toBe(true); // the round's relic Unknown and captive
     expect(Math.max(...prizes.map(r => r.star))).toBe(L.prizeStarMax);
-    expect(Array.from({ length: 30 }, (_, k) => rung(k)).filter(r => !r.prize).every(r => r.kind === 'item' || r.kind === 'gold')).toBe(true); // D-1103 point 333: or a gold rung
+    expect(Array.from({ length: 30 }, (_, k) => rung(k)).filter(r => !r.prize).every(r => r.kind === 'item' || r.kind === 'gold' || r.kind === 'box')).toBe(true); // D-1103 point 333: or a gold rung; point 1149: or a lootbox
   });
 
   it('a gated prize pays its fallback: a captive a recruit with no pens; a later relic prize is a relic Unknown (D-1178); a small rung names its consumable', () => {
@@ -111,8 +111,8 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     expect(rungFor(t, cap).kind).toBe('captive');
     expect(rung(mat)).toMatchObject({ kind: 'relicUnknown', text: 'a 3½★ relic Unknown' });
     expect(rungFor(s, mat)).toMatchObject({ kind: 'relicUnknown', text: 'a 3½★ relic Unknown' });
-    expect(rungFor(s, 2)).toMatchObject({ kind: 'item', note: 'kept until you build a Warehouse' }); // D-0976
-    expect(rungFor(s, 2).item).toEqual(rungFor(t, 2).item); // the rung's own stream: the same consumable whatever the base
+    expect(rungFor(s, 1)).toMatchObject({ kind: 'item', note: 'kept until you build a Warehouse' }); // D-0976
+    expect(rungFor(s, 1).item).toEqual(rungFor(t, 1).item); // the same consumable whatever the base
   });
 
   it('a relic prize is a finished relic (D-1237: its mods rolled), with its find moment; a ticket prize comes from "prestige" at the prize star', () => {
@@ -144,9 +144,9 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     claimRungs(s, ev);
     expect(finds(ev)).toEqual([]);
     const g = topBar(s).goal;
-    expect(g).toMatchObject({ at: rungAt(2), prize: false, reward: `${rungFor(s, 2).text} (kept until you build a Warehouse)` }); // D-0976, D-0994
+    expect(g).toMatchObject({ at: rungAt(2), prize: false, reward: rungFor(s, 2).text }); // D-0976, D-0994; D-1103 point 1149: rung 2 is a lootbox, opened at once (no Warehouse note)
     expect(g.next).toMatchObject({ at: rungAt(4), prize: true, reward: 'a 3★ relic + a decoration: Trophy cup' }); // D-1022 point 5: it opens no slot; D-1200: the first prize's decoration
-    expect(renderScreen(s, choices(s)).split('\n')[0]).toContain(`next ◆${rungAt(2)} (${rungAt(2) - s.base.prestige.held} to go): ${rungFor(s, 2).text} (kept until you build a Warehouse), +${rungManpower(2)} manpower limit (to ${limitAfter(2)}) · prize at ◆${rungAt(4)}: a 3★ relic`);
+    expect(renderScreen(s, choices(s)).split('\n')[0]).toContain(`next ◆${rungAt(2)} (${rungAt(2) - s.base.prestige.held} to go): ${rungFor(s, 2).text}, +${rungManpower(2)} manpower limit (to ${limitAfter(2)}) · prize at ◆${rungAt(4)}: a 3★ relic`);
     s.base.prestige.rungs = 4;
     expect(topBar(s).goal).toMatchObject({ prize: true, next: null });
   });

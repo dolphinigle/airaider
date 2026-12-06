@@ -31,7 +31,7 @@ describe('D-0367: the Prestige ladder', () => {
     for (let k = 1; k < ks.length; k++) expect(ks[k]!.at).toBeGreaterThan(ks[k - 1]!.at);
     expect(ks[0]).toMatchObject({ at: P.prestige.ladder.rungs[0]![0], kind: 'recruit', star: P.prestige.ladder.firstStar }); expect(P.prestige.ladder.firstStar).toBe(4); // the rungs are a table (P.prestige.ladder.rungs)
     expect(ks[0]!.at).toBeGreaterThan(P.prestige.buildingPerW); // E-0260: above a lone Library's starting Scribe (one point of work)
-    expect(ks.slice(1, 9).map(r => r.kind)).toEqual(['item', 'item', 'item', 'relic', 'item', 'item', 'item', 'recruit']); // D-1028: the first captive prize is a recruit; D-1139: the reward table re-placed on the re-applied ladder (R87); D-1237: rung 6's gold is a reroll orb
+    expect(ks.slice(1, 9).map(r => r.kind)).toEqual(['item', 'box', 'box', 'relic', 'item', 'item', 'box', 'recruit']); // D-1103 point 1149: the Skill XP rungs are lootboxes; D-1028: the first captive prize is a recruit; D-1139: the reward table re-placed on the re-applied ladder (R87); D-1237: rung 6's gold is a reroll orb
     expect(ks.map(r => r.at)).toEqual(P.prestige.ladder.rungs.slice(0, 30).map(r => r[0]));
   });
 
@@ -47,7 +47,7 @@ describe('D-0367: the Prestige ladder', () => {
   it('crossing a rung pays it once: a ticket from "prestige", or a consumable (D-0976); a fall in held takes nothing back and re-crossing pays nothing', () => {
     const s = newGame({ seed: 1 });
     s.base.prestige.held = rung(0).at;
-    expect(pay(s).filter(l => !l.includes('lootbox'))).toHaveLength(1); // the 1★ box rung (D-1101: at the first Prestige) pays with it
+    expect(pay(s).filter(l => !/, opened\.$/.test(l))).toHaveLength(1); // the 1★ box rung (D-1101: at the first Prestige) pays with it
     const t = s.roster.tickets.filter(x => x.from === 'prestige' && x.kind !== 'relic').at(-1)!; // D-1178: the box rung's contents may hold a relic Unknown
     expect(t).toMatchObject({ kind: 'recruit', from: 'prestige' });
     expect(t.star).toBeGreaterThanOrEqual(3); // D-0466: computed from its leans; the rung's star is a Guaranteed lean
@@ -60,18 +60,18 @@ describe('D-0367: the Prestige ladder', () => {
     expect(s.gold).toBe(gold);
     s.base.prestige.held = rung(1).at;
     const want = rungFor(s, 1).item!;
-    const box = (xs: string[]): string[] => xs.filter(l => !l.includes('lootbox')); // E-0382: the 1★ box rung (D-1099 point 4) sits between rungs 0 and 1
+    const box = (xs: string[]): string[] => xs.filter(l => !/, opened\.$/.test(l)); // E-0382: the 1★ box rung (D-1099 point 4) sits between rungs 0 and 1
     expect(box(pay(s))).toHaveLength(1);
     expect(s.inv!.stacks.map(x => x.kind)).toContain(want.kind);
-    s.base.prestige.held = rung(2).at;
-    pay(s);
-    expect(s.inv!.stacks.reduce((a, x) => a + x.n, 0)).toBe(2);
+    s.base.prestige.held = rung(2).at; // D-1103 point 1149: rung 2 is a lootbox, opened at once
+    expect(box(pay(s))).toHaveLength(1);
+    expect(rungsPaid(s)).toBe(3);
   });
 
   it('one big jump pays every rung it crosses, in order', () => {
     const s = newGame({ seed: 2 });
     s.base.prestige.held = rung(4).at; // E-0376 round 5: rungs a Prestige apart (26, 27), so held is rung 4's own
-    const lines = pay(s).filter(l => !l.includes('lootbox')); // E-0382: the box rungs (D-1099 point 4) pay on their own lines
+    const lines = pay(s).filter(l => !/, opened\.$/.test(l)); // E-0382: the box rungs (D-1099 point 4) pay on their own lines
     expect(lines).toHaveLength(5);
     expect(lines[0]).toContain(`Prestige ${rung(0).at} reached`);
     expect(lines[4]).toContain(`Prestige ${rung(4).at} reached`);

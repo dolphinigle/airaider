@@ -61,12 +61,11 @@ describe('rarity (D-0971 to D-0975)', () => {
 describe('the ladder pays consumables (D-1103 point 333)', () => {
   it('the small rungs are consumable rungs; each names its reward from the table', () => {
     const s = newGame({ seed: 4 });
-    expect([1, 2, 3, 4].map(k => rung(k).kind)).toEqual(['item', 'item', 'item', 'relic']);
+    expect([1, 2, 3, 4].map(k => rung(k).kind)).toEqual(['item', 'box', 'box', 'relic']); // D-1103 point 1149: the Skill XP rungs are lootboxes
     const r = rungFor(s, 1);
     expect(r.item).toEqual({ kind: 'heal', star: 1 });
     expect(r.text).toMatch(/\(Rare, \d+ gold\)$/); // its gold value on the label (a potion is Rare, D-1103 point 413)
-    expect(rungFor(newGame({ seed: 4 }), 2).item).toEqual(rungFor(s, 2).item); // a specific Skill XP item's skill: the seed and the rung decide it
-    expect(rungFor(s, 2).item?.skill).toBeTruthy();
+    expect(rungFor(s, 2)).toMatchObject({ kind: 'box', prize: false }); // D-1103 point 1149: a Skill XP rung is a lootbox now
   });
   it('a paid rung puts its consumable in the Inventory (kept before the Warehouse stands)', () => {
     const s = newGame({ seed: 2 });

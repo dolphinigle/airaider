@@ -1,5 +1,5 @@
 // D-1103 points 3 and 333 (E-0406): the ladder's consumable rungs are a fixed table: the raises at the star caps' cusps, rare copies,
-// 18 healing potions (two of each star), the rest Skill XP and (D-1237) the orbs that were gold.
+// 18 healing potions (two of each star), the rest Skill XP and (D-1237) the orbs that were gold; D-1103 point 1149: the Skill XP rungs lootboxes.
 import { describe, expect, it } from 'vitest';
 import { P, newGame } from '../src/engine';
 import { claimRungs, rung, rungFor } from '../src/engine/base';
@@ -20,14 +20,12 @@ describe('D-1103 point 333: the ladder\'s reward table', () => {
   it('the designer\'s split: 18 potions, two of each star; Skill XP of all three forms; D-1237: the gold rungs are orbs, every fifth an exalt', () => {
     const heal = items.filter(([, it]) => it?.kind === 'heal').map(([, it]) => it!.star);
     expect(heal).toEqual([1, 1, 1.5, 1.5, 2, 2, 2.5, 2.5, 3, 3, 3.5, 3.5, 4, 4, 4.5, 4.5, 5, 5]);
-    const xp = items.filter(([, it]) => it?.kind === 'skillXp');
-    expect(new Set(xp.map(([, it]) => it!.form))).toEqual(new Set(['specific', 'random', 'generic']));
+    expect(items.filter(([, it]) => it?.kind === 'skillXp')).toEqual([]); // D-1103 point 1149: the Skill XP rungs are lootboxes
     expect(table.filter(([, x]) => x.startsWith('gold:'))).toEqual([]);
     const orbs = items.filter(([, it]) => it?.kind === 'reroll' || it?.kind === 'exalt');
     expect(orbs).toHaveLength(65);
     expect(orbs.map(([, it], i) => it!.kind === 'exalt' ? i % 5 : -1).filter(i => i >= 0).every(i => i === 4)).toBe(true); // every fifth
     expect(orbs.every(([, it]) => it!.star! >= P.relic.orbFrom)).toBe(true);
-    expect(xp.length).toBeGreaterThan(0);
   });
   it('one raise of each star: Raise any skill 2★ to 5★, Raise attack skill 2½★ to 5★, the attack one first at each star', () => {
     const r = (form: string) => items.filter(([, it]) => it?.kind === 'raise' && it.form === form);
@@ -47,6 +45,21 @@ describe('D-1103 point 333: the ladder\'s reward table', () => {
     const [kr, xr] = table.find(([, x]) => x.startsWith('item:raise:best'))!;
     expect(rungFor(s, kr).item).toEqual(parseItem(xr));
     expect(rungFor(s, kr).text).toContain('Raise main skill');
+  });
+  it('D-1103 point 1149: the 131 Skill XP rungs are lootboxes, worth the Skill XP item each replaced, their stars rising with the ladder; one opens at once', () => {
+    const boxes = table.filter(([, x]) => x.startsWith('box:')).map(([k, x]) => [k, ...x.split(':').slice(1).map(Number)] as [number, number, number]);
+    expect(boxes).toHaveLength(131);
+    expect(new Set(boxes.map(b => b[2]))).toEqual(new Set([37, 49, 216])); // the 1★ specific, random and any-skill Skill XP items' worth
+    expect(boxes.every((b, i) => i === 0 || b[1] >= boxes[i - 1]![1])).toBe(true);
+    const [k, star, worth] = boxes[0]!;
+    expect(rung(k)).toMatchObject({ kind: 'box', star, worth, prize: false });
+    expect(rung(k).text).toMatch(/lootbox \(worth \d+ gold\)/);
+    const s = newGame({ seed: 3 }), gold = s.gold;
+    s.base.prestige.rungs = k; s.base.prestige.held = rung(k).at; s.base.prestige.boxes = P.prestige.ladder.boxes.length;
+    const ev: GameEvent[] = [], lines = claimRungs(s, ev);
+    expect(s.base.prestige.rungs).toBe(k + 1);
+    expect(lines.join(' ') + ev.map(e => JSON.stringify(e)).join(' ')).toMatch(/lootbox/);
+    expect(s.gold).toBeGreaterThanOrEqual(gold);
   });
   it('the 2★ generic raise (the ladder\'s only) reads a tier under the 2½★\'s', () => {
     const t25 = itemTierOf({ kind: 'raise', form: 'generic', star: 2.5 }), t2 = itemTierOf({ kind: 'raise', form: 'generic', star: 2 });

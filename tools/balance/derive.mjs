@@ -1365,6 +1365,9 @@ function deriveOnce(C) {
         if (dealt === 'relic') firstRelic = false; }
       if (kind) { lo.ladder[kind]++; lo.ladder.byTier[t - 1][kind]++; } });
     // D-1103 point 333 (R87): the consumable rungs' rewards are a fixed table, written by E-0406 rewards.mts (P.prestige.ladder.rewards)
+    // D-1103 point 1149 (the designer: "prestige ladder should give more lootboes instead of gneric rewards"): the table's Skill XP rungs
+    // are lootboxes, each its star by the level the paper reaches that rung (the prize boxes' rule); E-0406 xpboxes.mts reads this list
+    lo.rungStar = pr.rungPay.map(wk => starAt(lvAt(Math.min(wk, end))));
   }
   // the targets a game (D-1098 point 37, D-1099 points 9 and 11):
   // - recruits: the manpower the rows add over the game (the Lv 21 row less the starters) less the ladder's recruits (the Inn is a choice the

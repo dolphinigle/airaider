@@ -64,3 +64,5 @@ The designer, on the proposal: "too many healing potions: instead just give more
 - **Totals:** potions 18 (11,452 g), Skill XP 110 (9,083 g), gold 55 (3,126 g), raises 13 (8,991 g), rares 12 (5,496 g). All: 38,148 g on 208 consumable rungs. The total is 57% over the drawn ladder, mostly from the 4★ to 5★ potions at their injury fee.
 - **Engine:** `rung()` reads the table: a gold rung (`kind: 'gold'`) adds its gold, and an item rung gives its item. A specific Skill XP item's skill is drawn from the rung's own stream. `rungItem` and `rungCap` are gone (capBase/capPerRung too). The paper's R87 now checks the table, and the paper writes no `ladder.raises`.
 - **Golden:** only seed 4 moves. Its first difference is week 45 done, when rung 11 pays the first gold rung (20 gold). The item rungs before it are kept, since there is no Warehouse yet.
+
+**2026-12-07 (D-1103 point 1149):** the 131 Skill XP rungs became lootboxes (`xpboxes.mts`, run from v5): `'box:<star>:<worth>'`, worth the item replaced, star by the paper's landing level (`derive.mjs lo.rungStar`). rewards.mts still prints the table it wrote in November; the live table is params.ts.
