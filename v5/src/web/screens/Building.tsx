@@ -11,10 +11,10 @@ import type { BuildingState, Choice, GameState } from '../../engine/types';
 import type { BuildingKey } from '../../engine/index';
 import { BUILDINGS, raceLabel } from '../../engine/data';
 import { BuildingIcon } from '../BuildingIcon';
-import { OFFICE, P, PIT, PENS, RESOURCE_GLYPH, TORTURE, controlView, needName, officeLines, assignAdd, figText, workNote, buildingKey, goodGlyph, penCap, pitXp, lessonsOf, lessonStatus, lessonLine, buildingTree, skillGlyph, treeOf, prestigeFormula, workDoes, leanIcon, gendersWord, looksLines, ticketShown, CAPTIVE_MARKET, timesText, RELIQUARY, relicMenuOpen
+import { OFFICE, P, PIT, PENS, RESOURCE_GLYPH, TORTURE, buildingFlows, controlView, needName, officeLines, assignAdd, figText, workNote, buildingKey, goodGlyph, penCap, pitXp, lessonsOf, lessonStatus, lessonLine, buildingTree, skillGlyph, treeOf, prestigeFormula, workDoes, leanIcon, gendersWord, looksLines, ticketShown, CAPTIVE_MARKET, timesText, RELIQUARY, relicMenuOpen
 } from '../../engine/index';
 
-import { KIND_ICON, buildingImg, byId, findChoice } from '../look';
+import { KIND_ICON, buildingImg, byId, cap, findChoice } from '../look';
 import { ChoiceBtn } from '../ui';
 import { Badge, Chip, CountUp, Drawer, Gauge, IconBtn, Panel, Pips, Popover, PortraitCard, ScreenHead, Slot, Toggle, num, signed, tip } from '../kit';
 import { JobSlots } from './JobSlots';
@@ -110,6 +110,30 @@ function KeyNumber({ s, name, cs }: { s: GameState; name: string; cs: Choice[] }
         <div className="bs-goods">{k.goods.map(g => <Chip key={g.good} size="sm" icon={<GoodIcon good={g.good} />} n={g.units} tip={[g.good, `this week ${num(g.units)}`, `last week ${num(g.last)}`]} />)}</div>
       )}
     </div>
+  );
+}
+
+/** D-1103 point 1113 (the designer: "it hsould very critically show the goods plus/minus produced there"): this week's goods at this
+ *  building, the first thing under its key number: each good's net in big type (made green, used red), what it makes and uses, the stock,
+ *  and the reason a draw came up short. The text UI prints buildingFlowsText on the card. */
+function Flows({ s, name }: { s: GameState; name: string }) {
+  const fs = buildingFlows(s, name);
+  if (!fs.length) return null;
+  return (
+    <Panel className="bs-flows" testid="building-flows">
+      <b className="bs-flowsh">This week here</b>
+      <div className="bs-flowsl">
+        {fs.map(x => (
+          <span key={x.good} className={`bs-flow${x.net > 0.005 ? ' up' : x.net < -0.005 ? ' down' : ''}${x.short ? ' short' : ''}`} data-testid="building-flow" data-good={x.good}
+            {...tip([cap(x.good), x.made > 0.005 && `made here +${num(x.made)}`, x.used > 0.005 && `used here −${num(x.used)}`, `${num(x.stock)} in stock`, x.short && `short: ${x.short}`])}>
+            <span className="bs-flowic" aria-hidden="true"><GoodIcon good={x.good} /></span>
+            <b className="bs-flown">{x.net > 0.005 ? '+' : x.net < -0.005 ? '−' : ''}{num(Math.abs(x.net))}</b>
+            <span className="bs-flowsub">{cap(x.good)} {x.made > 0.005 && x.used > 0.005 ? `made +${num(x.made)}, used −${num(x.used)}` : x.made > 0.005 ? 'made here' : x.used > 0.005 ? 'used here' : x.short ? 'needed here' : ''} · {num(x.stock)} held</span>
+            {x.short && <span className="bs-flowshort">⚠ {x.short}</span>}
+          </span>
+        ))}
+      </div>
+    </Panel>
   );
 }
 
@@ -233,19 +257,6 @@ function ReliquaryKey({ s }: { s: GameState }) {
     </div>
   );
 }
-/** D-1179: the workers' relics, read only, each opening the Relic menu on its unit (once the Reliquary stands). */
-function WorkerRelics({ s, b, cs, act }: { s: GameState; b: BuildingState; cs: Choice[]; act: ScreenProps['act'] }) {
-  if (!relicMenuOpen(s)) return null;
-  const ids = [...new Set(b.jobs.flatMap(j => j.workers))], us = ids.flatMap(id => { const u = unitOf(s, id); return u ? [u] : []; });
-  if (!us.length) return null;
-  return (
-    <div className="bs-wrelics" data-testid="worker-relics">
-      <span className="note small">Relics:</span>
-      {us.map(u => <span key={u.id} className="bs-wrelic"><b>{u.name}</b> <UnitRelic s={s} u={u} cs={cs} act={act} compact /></span>)}
-    </div>
-  );
-}
-/** The Prestige in use chip and its Drawer: each entry with its cost and Disable or Enable (dis/en choices). */
 export function InUse({ s, name, cs, send }: { s: GameState; name: string; cs: Choice[]; send: Send }) {
   const [open, setOpen] = useState(false);
   const entries = s.base.prestige.entries.filter(e => e.building === name);
@@ -395,7 +406,10 @@ export function Building({ s, cs, send, act, aiOn }: ScreenProps) {
       <ScreenHead title={<span className="bs-title"><BuildingIcon name={name} tier={s.base.buildings[name]?.tier} />{name}</span>} cs={cs} send={send}
         right={<><InUse s={s} name={name} cs={cs} send={send} /><Upgrades s={s} name={name} cs={cs} send={send} /><Menu s={s} name={name} cs={cs} send={send} aiOn={aiOn} /></>} />
       <div className="bs-hero">
+        <div className="bs-heroleft">
         <span className="bs-art bs-room" {...tip([name, b.theme?.title ?? null, def.base.text && !/^(Unlocks around tier|Keep from tier)/.test(def.base.text) ? def.base.text : null])}>{/* point 918: the room as the hold draws it */}{slotOf(s, name)[0] ? <RoomView s={s} name={name} /> : <Art name={name} tier={b.tier} />}</span>
+        <Flows s={s} name={name} />
+        </div>
         <Panel className="bs-headline">
           {name === P.inventory.building ? <Warehouse s={s} cs={cs} send={send} /> : name === P.items.building ? <Arsenal s={s} /> : name === RELIQUARY ? <ReliquaryKey s={s} /> : <KeyNumber s={s} name={name} cs={cs} />}{/* D-0968: no Job, no work: its decay and combinator are its key */}
           {cs.some(c => c.cmd.t === 'toggle') && <div className="bs-mods">
@@ -405,7 +419,7 @@ export function Building({ s, cs, send, act, aiOn }: ScreenProps) {
       </div>
       {name === P.items.building && <ArsenalItems s={s} />}
       <div className="bs-body">
-        {b.jobs.length > 0 && <Panel className="bs-workers" testid="workers"><JobSlots s={s} b={b} cs={cs} send={send} /><PlaceBuys s={s} name={name} cs={cs} send={send} /><WorkerRelics s={s} b={b} cs={cs} act={act} /></Panel>}
+        {b.jobs.length > 0 && <Panel className="bs-workers" testid="workers"><JobSlots s={s} b={b} cs={cs} send={send} /><PlaceBuys s={s} name={name} cs={cs} send={send} /></Panel>} {/* point 1113: no relic row (the Relic menu holds them) */}
         {!b.jobs.length && b.rooms.length > 0 && <Panel className="bs-workers" testid="rooms"><PlaceBuys s={s} name={name} cs={cs} send={send} /></Panel>}
         {b.tiles.length > 0 && <TileGrid s={s} b={b} cs={cs} send={send} />}
         {b.tiles.length > 0 && <CropCards s={s} b={b} cs={cs} send={send} />}

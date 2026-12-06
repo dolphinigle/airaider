@@ -20,7 +20,7 @@
 
 /* the hero: the art and the key number */
 .bs-hero { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: var(--s3); align-items: stretch; }
-.bs-hero:has(> .bs-room .hrv) { grid-template-columns: minmax(360px, 46%) minmax(0, 1fr); } /* point 918: the room's own picture, 16:9-ish */
+.bs-hero:has(> .bs-heroleft .hrv) { grid-template-columns: minmax(260px, 32%) minmax(0, 1fr); } /* point 1113: the room picture smaller (was 360 px, 46%) */ /* point 918: the room's own picture, 16:9-ish */
 .bs-art.bs-room:has(.hrv) { aspect-ratio: auto; align-self: start; border: 0; background: none; box-shadow: none; overflow: visible; }
 .bs-art { display: block; aspect-ratio: 1; border-radius: var(--r-lg); overflow: hidden; border: 1px solid var(--edge); background: var(--sunk); box-shadow: var(--sh1); }
 .bs-art img:not(.hrv img) { display: block; width: 100%; height: 100%; object-fit: cover; -webkit-user-drag: none; user-select: none; } /* the flat picture only: the room view's own images keep the hold's sizes (point 950: this stretched its decorations to the world's width, a blur over the card) */
@@ -167,3 +167,20 @@
 /* D-1103 point 1014: a need's items, apart from the output toggles */
 .bs-serves { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
 .bs-serves > b { font: 700 var(--t-sm)/1.2 var(--body); white-space: nowrap; }
+
+/* D-1103 point 1113: this week's goods here, under the key number: each good's net big (made green, used red), its parts and stock small */
+.bs-heroleft { display: flex; flex-direction: column; gap: var(--s2); min-width: 0; }
+.bs-heroleft > .bs-art { width: 100%; }
+.bs-flows { margin: 0; }
+.bs-flowsh { display: block; font: 700 var(--t-sm) var(--body); color: var(--muted); margin-bottom: var(--s1); }
+.bs-flowsl { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.bs-flow { display: grid; grid-template-columns: 34px auto; grid-template-rows: auto auto; column-gap: var(--s2); align-items: center; padding: 4px 10px 4px 6px;
+  border: 1.5px solid var(--hair); border-radius: var(--r); background: var(--card); min-width: 130px; }
+.bs-flow.up { border-color: color-mix(in srgb, var(--ok) 60%, var(--hair)); }
+.bs-flow.down { border-color: color-mix(in srgb, var(--bad) 60%, var(--hair)); }
+.bs-flow.short { border-color: var(--warn); background: color-mix(in srgb, var(--warn) 10%, var(--card)); }
+.bs-flowic { grid-row: 1 / span 2; font-size: 28px; line-height: 1; text-align: center; }
+.bs-flown { font: 800 22px/1.05 var(--mono); font-variant-numeric: tabular-nums; }
+.bs-flow.up .bs-flown { color: var(--ok); } .bs-flow.down .bs-flown { color: var(--bad); }
+.bs-flowsub { font-size: var(--t-xs); color: var(--muted); white-space: nowrap; }
+.bs-flowshort { grid-column: 1 / -1; font-size: var(--t-xs); color: var(--warn); font-weight: 600; }

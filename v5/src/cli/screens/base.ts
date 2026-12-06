@@ -3,6 +3,7 @@
 
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
 import { traitMoraleOf } from '../../engine/base/week';
+import { buildingFlows, buildingFlowsText } from '../../engine/index';
 import { payWords } from '../../engine/contracts';
 import { BATTLE_ITEMS, BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUILDING, NEEDS, decorName, needName } from '../../engine/data';
 import {
@@ -205,6 +206,7 @@ const BUILDING: Render = s => {
     ...(b.name === P.items.building ? arsenalLines(s) : []), // D-0978: the Arsenal's effectiveness and its items
     // buildingKey: the key number this week and last, the workers, the efficiency the week runs at (the GUI tile's tip)
     ...(b.jobs.length || k.kind === 'housing' ? [`  ${k.tip.slice(1).filter(l => l !== k.workText).join(' · ')}`] : []),
+    ...(() => { const t = buildingFlowsText(buildingFlows(s, b.name)); return t ? [`  ${t}`] : []; })(), // D-1103 point 1113: the goods made and used here this week
     ...(workDoes(s, b.name) ?? []).map(l => `  ${l}`), // what a service building's work buys (the Inn, the Market)
     ...(() => { const pf = k.kind === 'prestige' ? prestigeFormula(s, b.name) : null; return pf ? [`  Prestige ${r1(pf.total)} = ${pf.parts.map(x => `${r1(x.amount)} ${x.label.toLowerCase()} (${x.how})`).join(' + ')}`] : []; })(), // D-0664
     // E-0039 playtest r2: the Prestige buildings' data text is empty; say what they do

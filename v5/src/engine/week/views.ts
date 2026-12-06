@@ -768,6 +768,25 @@ export function goodsBreakdown(s: GameState, expected: WeekPreview = previewWeek
   const running = cards.filter(c => flows(c) && (c.low || c.short.length)).sort((a, b) => (a.weeks ?? 99) - (b.weeks ?? 99) || a.good.localeCompare(b.good));
   return { running, moving: cards.filter(c => flows(c) && !running.includes(c)), idle: cards.filter(c => !flows(c)) };
 }
+/** D-1103 point 1113 (the designer: "it hsould very critically show the goods plus/minus produced there"): a building's goods this
+ *  week, from the projection's flowLines with this building as `who`: each good it makes (+) and uses (−), its stock now, and the reason
+ *  when a draw came up short; largest first. Empty for a building with no flows. */
+export interface BuildingFlow { good: string; made: number; used: number; net: number; stock: number; short: string | null }
+export function buildingFlows(s: GameState, name: string): BuildingFlow[] {
+  const by = new Map<string, BuildingFlow>();
+  for (const l of projectedState(s).base.flowLines ?? []) {
+    if (l.who !== name) continue;
+    const x = by.get(l.good) ?? { good: l.good, made: 0, used: 0, net: 0, stock: s.stock[l.good] ?? 0, short: null };
+    if (l.amount > 0) x.made += l.amount; else x.used -= l.amount;
+    x.net = x.made - x.used;
+    if (l.short) x.short = l.short;
+    by.set(l.good, x);
+  }
+  return [...by.values()].filter(x => x.made > EPS || x.used > EPS || x.short).sort((a, b) => Math.abs(b.net) - Math.abs(a.net) || a.good.localeCompare(b.good));
+}
+/** The same as one line (the text UI's building card): "This week here: +10.5 vegetables, −1.2 water (short: ...)". */
+export const buildingFlowsText = (fs: BuildingFlow[]): string => (fs.length ? `This week here: ${fs.map(x => `${x.made > EPS ? flowFig(x.made) : ''}${x.made > EPS && x.used > EPS ? '/' : ''}${x.used > EPS ? flowFig(-x.used) : ''}${!x.made && !x.used ? '0' : ''} ${x.good}${x.short ? ` (short: ${x.short})` : ''}`).join(', ')}` : '');
+
 /** D-0740: a good's card as one text block (the text UI): "wheat 14.9: +2.4 Farm (3 Farmers on 4 wheat tiles) −1.2 Mess Hall (Food for 9 mercs) = +1.2 a week". */
 export function goodsCardText(c: GoodsCard): string {
   const line = (l: FlowLine): string => `${flowFig(l.amount)} ${l.who} (${l.how})`;
