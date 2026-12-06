@@ -6,7 +6,7 @@ import { seedRng } from './rng';
 import type { Choice, Command, CommandTag, GameEvent, GameState, NewGameOpts, StepResult } from './types';
 import { clone, cmdKey, err } from './util';
 import { applyWeekCommand, settle, weekChoices } from './week';
-import { applyBaseCommand, baseChoices, hasEff, houseUnit, isHousing, newBase, recountPrestige, syncIdle, syncWorn } from './base';
+import { applyBaseCommand, baseChoices, hasEff, houseUnit, isHousing, newBase, recountPrestige, syncWorn } from './base';
 import { applyRosterCommand, newRoster, rosterChoices, starters } from './roster';
 import { applyQuestCommand, latchSquad, makeBoard, newQuestState, questChoices } from './quest';
 import { BROKER, OFFICE, applyContractsCommand, brokerChoices, contractsChoices, dealBoard, dealBroker, newContracts } from './contracts';
@@ -198,7 +198,6 @@ export function step(input: GameState, cmd: Command, listed?: Choice[]): StepRes
   // history lines are never changed once written, so they are shared, not copied (the save grows by one line a week)
   // D-1121: the chronicle's entries likewise (written once, never changed)
   const s: GameState = { ...clone({ ...input, history: [], chronicle: [] }), history: input.history.slice(), chronicle: (input.chronicle ?? []).slice() }, ev: GameEvent[] = [];
-  syncIdle(s); // D-1103 point 1031: a state made or loaded outside step keeps its work within the manpower limit
   switch (ROUTE[cmd.t]) {
     case 'week': applyWeekCommand(s, cmd as Extract<Command, { t: 'open' | 'back' | 'endWeek' | 'continue' }>, ev); break;
     case 'base':
@@ -216,10 +215,8 @@ export function step(input: GameState, cmd: Command, listed?: Choice[]): StepRes
   }
   if (ev.some(e => e.t === 'error')) return { state: input, events: ev }; // a module refused: nothing changes
   syncWorn(s); // D-1022, D-1179: a held relic's effect on its unit follows Relic.holder and the week (given, taken off, sold, its unit gone)
-  syncIdle(s); // point 1031: the work stays within the manpower limit at once (a rung lost, a captive at work made a thrall)
-  settle(s, ev);
+  settle(s, ev); // D-1103 point 1121: no unseating after a step (was syncIdle): End week waits while over the limit instead
   syncWorn(s);
-  syncIdle(s);
   latchSquad(s); // D-1103 point 925: the easy squad's switch to 2 stays on once the manpower in use has reached its line
   relationsStep(input, s, ev); // D-1123: newcomers roll kin and take their first standings; a unit gone gives its leaving moodlets
   chronicleStep(input, s, ev); // D-1121: the step's memories, from its events and what changed on the units

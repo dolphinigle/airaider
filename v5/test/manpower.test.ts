@@ -8,7 +8,7 @@ import { choices, estimateQuest, newGame, P, step, moraleSources, weekPlan } fro
 import { JOBS } from '../src/engine/data';
 import {
   applyBaseCommand, canWork, workerWp, claimRungs, consumeNeeds, houseUnit, joinBlock, limitLines, makeBuilding, manpowerFits, manpowerLimit, manpowerUsed,
-  manpowerView, manpowerWarn, nextRung, nodeCost, nodeState, overWarning, rungAt, rungManpower, runHomeWork, syncIdle, treeOf, workBlock, workFits, workingIds, workingManpower,
+  manpowerView, manpowerWarn, nextRung, nodeCost, nodeState, overWarning, rungAt, rungManpower, runHomeWork, syncIdle, treeOf, workBlock, workFits, overWork, workingIds, workingManpower,
 } from '../src/engine/base';
 import { PIT, YARD, effLevel, newMerc, skillXpNeed, supportLevel, trainedLevel, workingLevel, xpBar } from '../src/engine/roster';
 import { resolveWeek } from '../src/engine/week';
@@ -180,43 +180,36 @@ describe('D-1103 point 1031: over the limit, only the limit\'s worth works; the 
     expect(xpBar(m).frozen).toBe(false);
     expect(moraleSources(s, m).support).toBe(12);
   });
-  it('a seat, a squad place or a loan past the limit is refused with the reason; a unit already at work may move; a Patient bed is not work', () => {
+  it('D-1103 point 1121: a seat or a squad place past the limit is taken freely; End week waits with the reason until enough idle; a Patient bed is not work', () => {
     const s = overGame(2);
     fillWork(s);
     const limit = manpowerLimit(s), idle = s.roster.mercs.find(m => !workingIds(s).has(m.id))!;
     expect(workingManpower(s)).toBe(limit);
-    expect(workFits(s, idle)).toBe(false);
-    expect(workBlock(s, idle)).toMatch(new RegExp(`^Manpower full: ${limit} of ${limit} at work, so ${idle.name} idles\\. Take someone off work first, or reach ◆\\d+ \\(limit → [\\d.]+\\)\\.$`));
-    // the seat: refused, never listed
+    expect(overWork(s)).toBe('');
+    // the seat: taken, no refusal
     const ev: GameEvent[] = [];
     applyBaseCommand(s, { t: 'assign', building: WY, job: 0, unit: idle.id }, ev);
-    expect(ev.find(e => e.t === 'error')?.text).toBe(workBlock(s, idle));
-    expect(workingIds(s).has(idle.id)).toBe(false);
-    const listed = (x: GameState) => Object.keys(x.base.buildings).flatMap(name => choices({ ...x, screen: { name: 'building', id: name, from: 'base' } })).filter(c => c.cmd.t === 'assign' && c.cmd.unit === idle.id && JOBS[c.cmd.building]?.[c.cmd.job]?.kind === 'worker');
-    expect(listed(s)).toEqual([]);
-    // a unit at work may change seats
-    const busy = [...workingIds(s)][0]!, ev2: GameEvent[] = [];
-    expect(workFits(s, s.roster.mercs.find(m => m.id === busy)!)).toBe(true);
-    applyBaseCommand(s, { t: 'assign', building: WY, job: 0, unit: busy }, ev2);
-    expect(ev2.some(e => e.t === 'error' && /Manpower full/.test(e.text))).toBe(false);
-    // the quest squad: an idle merc is refused
-    const q = s.quest.board[0]!;
-    s.quest.plan = { quest: q.id, squad: [] };
-    const sqEv: GameEvent[] = [];
-    applyQuestCommand(s, { t: 'squad', unit: idle.id, op: 'add' }, sqEv);
-    expect(s.quest.plan.squad).not.toContain(idle.id);
-    expect(sqEv.find(e => e.t === 'error')?.text).toBe(workBlock(s, idle));
-    expect(choices(on(structuredClone(s), 'board')).some(c => c.cmd.t === 'squad' && c.cmd.unit === idle.id && c.cmd.op === 'add')).toBe(false);
-    // a merc at work goes on the quest without taking more manpower
-    applyQuestCommand(s, { t: 'squad', unit: busy, op: 'add' }, []);
-    expect(s.quest.plan.squad).toContain(busy);
-    expect(workingManpower(s)).toBe(limit);
+    expect(ev.some(e => e.t === 'error')).toBe(false);
+    expect(workingIds(s).has(idle.id)).toBe(true);
+    expect(overWork(s)).toMatch(/^Manpower: [\d.]+ at work of [\d.]+, so 1 must idle first/);
+    // End week waits: its label says why, and the command is refused
+    s.phase = 'plan'; s.screen = { name: 'base' };
+    const end = choices(s).find(c => c.id === 'end')!;
+    expect(end.label).toMatch(/^End week waits: Manpower/);
+    const r = step(s, end.cmd);
+    expect(r.events.find(e => e.t === 'error')?.text).toMatch(/^Can't end the week: Manpower/);
+    expect(r.state.week).toBe(s.week);
+    // one off work: End week goes
+    const back = structuredClone(s);
+    for (const b of Object.values(back.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== idle.id);
+    expect(overWork(back)).toBe('');
     // a Patient bed is not work
     const pat = Object.entries(JOBS).find(([, js]) => js.some(j => j.kind === 'patient'));
     if (pat) {
-      s.base.buildings[pat[0]] ??= makeBuilding(pat[0]);
-      s.base.buildings[pat[0]]!.jobs[pat[1].findIndex(j => j.kind === 'patient')]!.workers.push(idle.id);
-      expect(workingIds(s).has(idle.id)).toBe(false);
+      const t = structuredClone(back);
+      t.base.buildings[pat[0]] ??= makeBuilding(pat[0]);
+      t.base.buildings[pat[0]]!.jobs[pat[1].findIndex(j => j.kind === 'patient')]!.workers.push(idle.id);
+      expect(workingIds(t).has(idle.id)).toBe(false);
     }
   });
   it('the limit falling under the work: the newest joiners leave their seats first', () => {

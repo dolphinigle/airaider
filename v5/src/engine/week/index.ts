@@ -11,7 +11,7 @@
 import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportSkillXp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { weekNotes } from './notes';
 import { weekTopics } from './topics';
-import { TRAINING, holdOrder, relicMenuOpen, terrorOpen, consumeNeeds, taughtStudents, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, endFinishedLessons, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
+import { TRAINING, overWork, holdOrder, relicMenuOpen, terrorOpen, consumeNeeds, taughtStudents, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, endFinishedLessons, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
 import { seedNextMorale } from '../base/training';
 import { PENS, PIT, supported, convertWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, skillBar, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, NEEDS, type LeaveNeed } from '../data';
@@ -264,6 +264,8 @@ export function applyWeekCommand(s: GameState, cmd: WeekCommand, ev: GameEvent[]
 /** D-0320: End week. A full plan departs (phase 'run'); otherwise the week resolves with nobody away (D-0305: skip). D-0721: either
  *  way the next week is prepared now, on a copy (prepareWeek). */
 export function endWeek(s: GameState, ev: GameEvent[]): void {
+  const over = overWork(s); // D-1103 point 1121: End week waits while more work than the manpower limit
+  if (over) { ev.push({ t: 'error', text: `Can't end the week: ${over}.` }); return; }
   const plan = s.quest.plan, q = s.quest.board.find(x => x.id === plan.quest);
   if (q && plan.squad.length === q.size) {
     const copy = startRun(s, ev); // the foresee copy, the run played to its end (D-0599)
@@ -516,7 +518,8 @@ function endChoice(s: GameState): Choice {
     ...(expected.grace ? [expected.grace] : []), // D-1103 point 612: the coming week spends grace (or has none left)
     ...(p ? [`Prestige next week about ${p.held} (in use ${prestigeInUse(s)})${p.dims.length ? `; dims ${p.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}` : ''}`] : []),
   ];
-  return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, unserved, short, quest: s.quest.plan.quest, prestige: p, expected, hunger, forecast: cal.forecast } };
+  const over = overWork(s); // D-1103 point 1121
+  return { id: 'end', label: over ? `End week waits: ${over}` : `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, unserved, short, quest: s.quest.plan.quest, prestige: p, expected, hunger, forecast: cal.forecast, ...(over ? { over } : {}) } };
 }
 
 export interface HungerLine { unit: string; name: string; need: LeaveNeed; streak: number; leaving: boolean; shortNow: boolean; text: string }

@@ -36,7 +36,7 @@ const hurt = (m: Merc): boolean => m.injuries.length > 0 || m.hp < maxHp(m);
 
 type EndPreview = {
   short?: { good: string; have: number; need: number }[]; unserved?: { need: string; building: string }[];
-  prestige?: { held: number; dims: { label: string; eff: number }[] } | null; hunger?: HungerLine[]; medicine?: string | null; forecast?: string | null;
+  prestige?: { held: number; dims: { label: string; eff: number }[] } | null; hunger?: HungerLine[]; medicine?: string | null; forecast?: string | null; over?: string;
 };
 
 /** The End-week preview's warnings as icon chips (the old End-week dock's), then End week (its spinner while the AI writes). */
@@ -59,7 +59,9 @@ export function EndGroup({ s, end, send, wait }: { s: GameState; end: Choice; se
       </span>
       {wait // the squad's lines are still being written: End week goes on once they are back (at most 20 s)
         ? <button type="button" className="btn go tray-endbtn" disabled data-testid="end-wait" {...tip(['Writing the squad\'s lines', 'End week goes on by itself'], { named: true })}><span className="tray-spin" aria-hidden="true" /> End week</button>
-        : <span data-testid="end"><ChoiceBtn c={end} send={send} kind="go tray-endbtn" title={end.label}>End week ▸</ChoiceBtn></span>}
+        : pv?.over // D-1103 point 1121: End week waits while more units work than the manpower limit
+          ? <button type="button" className="btn go tray-endbtn" disabled data-testid="end-over" {...tip(['End week waits', pv.over], { named: true })}>⛔ End week</button>
+          : <span data-testid="end"><ChoiceBtn c={end} send={send} kind="go tray-endbtn" title={end.label}>End week ▸</ChoiceBtn></span>}
     </span>
   );
 }

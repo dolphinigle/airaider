@@ -47,8 +47,14 @@ export function workingManpower(s: GameState, except?: string): number {
   for (const id of workingIds(s)) { const m = id === except ? undefined : findUnit(s, id); if (m) n += takeOf(m); }
   return n;
 }
-/** Point 1031: may `m` start work (a seat, the squad, a loan) under the limit? A unit already at work always may. */
-export const workFits = (s: GameState, m: Merc): boolean => workingIds(s).has(m.id) || workingManpower(s, m.id) + takeOf(m) <= manpowerLimit(s) + EPS;
+/** Point 1031: may `m` start work (a seat, the squad, a loan)? D-1103 point 1121 (the designer: "for the forced idle merc, just make it you cant
+ *  end week if you dont have an idle merc" / "instead of blocking"): always; End week waits while the work is over the limit (overWork). */
+export const workFits = (_s: GameState, _m: Merc): boolean => true;
+/** D-1103 point 1121: why End week waits ('' when it may go): more manpower at work than the limit. */
+export function overWork(s: GameState): string {
+  const at = workingManpower(s), limit = manpowerLimit(s);
+  return at > limit + EPS ? `Manpower: ${mpText(at)} at work of ${mpText(limit)}, so ${mpText(at - limit)} must idle first: take someone off a Job, the squad or a loan` : '';
+}
 /** Point 1031: why `m` cannot start work, both UIs; '' when it can. */
 export function workBlock(s: GameState, m: Merc): string {
   if (workFits(s, m)) return '';

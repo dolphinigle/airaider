@@ -36,7 +36,7 @@ import {
   PIT, bestBase, pensOpen,
   FOOD_GOODS, isHalt, marketMult, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, rationUnlocked, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
-  healFee, dealtStar, injuryFee, itemGold, innSeekOpen, INN_SEEK_NODE, PLACE_NODE, placeShut, manpowerLimit, manpowerTake, manpowerUsed, TORTURE,
+  healFee, dealtStar, injuryFee, itemGold, innSeekOpen, INN_SEEK_NODE, PLACE_NODE, placeShut, manpowerLimit, manpowerTake, manpowerUsed, workingIds, workingManpower, TORTURE,
   supported, xpBar, defianceOf, defianceSum, mastersAtWork, convertForecast, convertLesson, convertSkill, convertTrainer, manpowerOver,
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, BUILDING_NAMES, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, tierMaterials, type SkillName } from '../engine/data';
@@ -657,6 +657,12 @@ export function keepScore(s: GameState, m: Merc): number {
 // ------------------------------------------------------------ the entry point
 
 /** One pick from the listed choices (undefined only if nothing is listed). */
+/** D-1103 point 1121: the old work limit as the auto-player's own habit (the engine no longer refuses; End week waits while over): may
+ *  unit `id` start work without the work passing the manpower limit? A unit already at work always may. */
+function fitsWork(s: GameState, id: string): boolean {
+  const m = [...s.roster.mercs, ...s.roster.thralls].find(x => x.id === id);
+  return !m || workingIds(s).has(id) || workingManpower(s, id) + (m.thrall ? P.base.thrallHousing : 1) <= manpowerLimit(s) + 1e-9;
+}
 export function autoPick(s: GameState, cs: Choice[]): Choice | undefined {
   if (s.phase === 'run') return byId(cs, 'go') ?? cs[0]; // D-0730: to the end
   if (s.phase === 'reward') return rewardPick(s, cs) ?? byId(cs, 'next') ?? cs[0];
@@ -986,7 +992,7 @@ function boardPick(s: GameState, cs: Choice[]): Choice | undefined {
   if (plan.quest) {
     const q = s.quest.board.find(x => x.id === plan.quest)!, pick = chooseQuest(s);
     const want = (pick?.quest === q.id ? pick.squad : pickSquad(s, q.size)).filter(id => !plan.squad.includes(id));
-    for (const id of want) { const c = find(cs, { t: 'squad', unit: id, op: 'add' }); if (c) return c; }
+    for (const id of want) { const c = fitsWork(s, id) ? find(cs, { t: 'squad', unit: id, op: 'add' }) : undefined; if (c) return c; } // point 1121
     return byId(cs, 'fill') ?? byId(cs, 'skip');
   }
   const pick = chooseQuest(s);
@@ -1392,7 +1398,7 @@ function jobsAct(s: GameState): Act | null {
     if (jobKey(s, unit) === key) continue;
     const [building, k] = key.split('#') as [string, string], job = Number(k), b = s.base.buildings[building]!;
     const at: Target = { screen: 'building', id: building };
-    const a = listed(s, at, { t: 'assign', unit, building, job });
+    const a = fitsWork(s, unit) ? listed(s, at, { t: 'assign', unit, building, job }) : null; // D-1103 point 1121: the engine lets anyone work; a sensible player keeps within the limit
     if (a) return a;
     const squatter = b.jobs[job]!.workers.find(w => want.get(w) !== key); // the slot is full: free it first
     if (squatter) { const u = listed(s, at, { t: 'unassign', unit: squatter }); if (u) return u; }
@@ -1463,6 +1469,7 @@ function contractsAct(s: GameState): Act | null {
   let best: { c: Choice; v: number } | null = null;
   for (const c of cs) {
     const cmd = c.cmd as Extract<Command, { t: 'offer' }>, pv = c.preview as Record<string, unknown>, gold = Number(pv.gold ?? 0);
+    if ((cmd as { unit?: string }).unit && !fitsWork(s, (cmd as { unit: string }).unit)) continue; // D-1103 point 1121: a loan is work
     let v = -1;
     if (pv.good) { // Supply
       const g = String(pv.good), keep = Math.max(HABITS.contractKeepWeeks * (s.base.flows[g]?.used ?? 0), wantedGoods(s).has(g) || nowGoods(s).has(g) ? HABITS.materialStock : 0);
