@@ -50,6 +50,9 @@
 .tl-land.buy:hover:not(:disabled) { background: var(--brass-soft); }
 .tl-land.buy:disabled { cursor: not-allowed; }
 .tl-land.buy:focus-visible { outline: 3px solid var(--focus); outline-offset: -3px; }
+.tl-land.ghost { display: flex; align-items: center; justify-content: center; border: 2px dashed var(--warn); box-shadow: none;
+  background: repeating-linear-gradient(135deg, var(--warn-soft) 0 8px, transparent 8px 16px), var(--panel); color: var(--warn); font: 600 var(--t-sm) var(--body); }
+.tl-land.buy.ghost { border-color: var(--warn); }
 .tl-buyplus { font: 600 var(--t-md) var(--display); color: var(--gold); }
 /* D-1154: work past the tiles, at the tiles' head with its buy */
 .tl-need { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); margin: 0 0 var(--s2); padding: var(--s1) var(--s2); border-radius: var(--r); border: 1px solid var(--warn);

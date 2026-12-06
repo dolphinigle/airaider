@@ -151,7 +151,7 @@ function tileLines(s: GameState, b: BuildingState, cs: Choice[]): string[] {
   const mode = b.auto && s.base.autoTiles ? 'Auto: lowest stock first until its target' : `Manual${s.base.autoTiles ? '' : '; Auto is a Research unlock'}`;
   const out = [`  Tiles (${mode}): work ${r1(v.used)} of ${v.cells.length} tiles (the workers have ${r1(v.raw)})${v.spare ? ` · unused ${v.spare}` : ''}`];
   const waste = tileWaste(s, b.name), tb0 = cs.find(c => c.cmd.t === 'buyTile'); // D-1154: work past its tiles, with the buy's id
-  if (waste) out.push(`  ⚠ ${waste.text}${tb0 ? ` [${tb0.id}]` : ' (short of gold)'}`);
+  if (waste) out.push(`  ⚠ ${waste.text}: ${waste.need} more tile${waste.need === 1 ? '' : 's'} would use it all${tb0 ? ` [${tb0.id}]` : ' (short of gold)'}`); // D-1103 point 1153: the ghost tiles' count
   for (const c of v.cells) out.push(`    ${String(c.index + 1).padStart(2)} ${lab(c).padEnd(w)} ${c.good ? bar(c.share) : '          '} ${c.status}${c.workers.length ? ` [${c.workers.map(id => unitName(s, id)).join(', ')}]` : ''}`);
   const tb = cs.find(c => c.cmd.t === 'buyTile');
   out.push(`    + tile ${v.cells.length + 1}: ${v.price} g, starts as ${v.next ?? 'empty'}${tb ? ` [${tb.id}]` : ' (short of gold)'}`);

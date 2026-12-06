@@ -136,17 +136,20 @@ function BuildingGoods({ s, b, v }: { s: GameState; b: BuildingState; v: TileVie
 export function TileGrid({ s, b, cs, send, cols: fixed, side, under }: { s: GameState; b: BuildingState; cs: Choice[]; send: Send; cols?: number; side?: ReactNode; under?: ReactNode }) {
   const v = tileView(s, b.name), [at, setAt] = useState<{ el: HTMLElement; i: number } | null>(null);
   if (!v) return null;
-  const auto = autoOn(s, b), n = v.cells.length, cols = fixed ?? (n + 1 > 12 ? 8 : 6), total = Math.ceil((n + 1) / cols) * cols, buy = cs.find(c => c.cmd.t === 'buyTile');
-  const waste = tileWaste(s, b.name); // D-1154: the work past its tiles, said at the tiles' head with the buy next to it
+  const waste = tileWaste(s, b.name), ghosts = waste?.need ?? 0; // D-1154: the work past its tiles, said at the tiles' head with the buy next to it; point 1153: that many ghost tiles
+  const auto = autoOn(s, b), n = v.cells.length, slots = n + Math.max(1, ghosts), cols = fixed ?? (slots > 12 ? 8 : 6), total = Math.ceil(slots / cols) * cols, buy = cs.find(c => c.cmd.t === 'buyTile');
   const map = (
     <div className="tl-map" style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))`, maxWidth: `${cols * 118}px` }}>
       {v.cells.map(c => <Tile key={c.index} s={s} b={b} c={c} v={v} auto={auto} onPick={el => !auto && setAt({ el, i: c.index })} />)}
-      <button type="button" className="tl-land buy" data-testid="tile-buy" disabled={!buy} onClick={() => buy && send(buy)}
-        {...tip(['Buy a tile', `${v.price} gold; it starts as ${v.next ?? 'empty'}`, 'Each tile costs more than the last', buy ? null : `short of gold (have ${s.gold})`])}>
+      <button type="button" className={`tl-land buy${ghosts ? ' ghost' : ''}`} data-testid="tile-buy" disabled={!buy} onClick={() => buy && send(buy)}
+        {...tip(['Buy a tile', `${v.price} gold; it starts as ${v.next ?? 'empty'}`, ghosts ? `${ghosts} more tile${ghosts === 1 ? '' : 's'} would use all the work${waste!.skips.length ? ' (or repaint the tiles that skip)' : ''}` : null, 'Each tile costs more than the last', buy ? null : `short of gold (have ${s.gold})`])}>
         <span className="tl-buyplus">+ Tile</span>
         <Chip size="sm" icon={RESOURCE_GLYPH.gold} n={v.price} short={!buy} />
       </button>
-      {Array.from({ length: total - n - 1 }, (_, i) => <span key={i} className="tl-land" aria-hidden="true" />)}
+      {/* D-1103 point 1153 (the designer: "if a workplace needs more tiles, it should show a "ghost" of the amount of tiles you need to purchase"):
+          the buy is the first ghost; the rest stand where the further tiles would go */}
+      {Array.from({ length: Math.max(0, ghosts - 1) }, (_, i) => <span key={`g${i}`} className="tl-land ghost" data-testid="tile-ghost" {...tip(['A tile needed', `the work needs ${ghosts} more tile${ghosts === 1 ? '' : 's'}`, 'buy them with + Tile'])}><span>needed</span></span>)}
+      {Array.from({ length: total - n - Math.max(1, ghosts) }, (_, i) => <span key={i} className="tl-land" aria-hidden="true" />)}
     </div>
   );
   return (

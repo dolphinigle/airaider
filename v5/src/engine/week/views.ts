@@ -457,6 +457,7 @@ export interface TileWaste {
   name: string;
   work: number; tiles: number; unused: number; // the workers' WP, its tiles, the WP no tile takes (round1)
   price: number;                               // the next tile's gold
+  need: number;                                // D-1103 point 1153: the tiles it would take to use all the work (each tile takes one WP): the grid's ghost tiles
   skips: string[];                             // why tiles let work pass (skipWords): none when it simply has too few tiles
   short: string;                               // "0.6 WP unused: buy a tile" (a list's mark)
   text: string;                                // "2.6 WP of work, 2 tiles: 0.6 WP unused, buy a tile 12 g" (a tip, the card's line)
@@ -469,7 +470,8 @@ export function tileWaste(s: GameState, name: string): TileWaste | null {
   if (!plan || plan.unused < 0.1 - 1e-9) return null; // a tenth of a tile or more: less is not worth a tile's gold to say (show only)
   const skips = skipWords(plan), work = round1(plan.raw), unused = round1(plan.unused), price = tilePrice(b), tiles = plan.tiles.length;
   const fix = skips.length ? `tiles skip (${skips.join(', ')}): buy a tile ${price} g or repaint` : `buy a tile ${price} g`;
-  return { name, work, tiles, unused, price, skips, short: `${unused} WP unused: ${skips.length ? `tiles skip (${skips.join(', ')})` : 'buy a tile'}`, text: `${work} WP of work, ${tiles} tile${tiles === 1 ? '' : 's'}: ${unused} WP unused, ${fix}` };
+  const need = Math.max(1, Math.ceil(plan.unused - 1e-6)); // point 1153: a tile takes one WP of work a week
+  return { name, work, tiles, unused, price, need, skips, short: `${unused} WP unused: ${skips.length ? `tiles skip (${skips.join(', ')})` : 'buy a tile'}`, text: `${work} WP of work, ${tiles} tile${tiles === 1 ? '' : 's'}: ${unused} WP unused, ${fix}` };
 }
 /** D-1154: every production building wasting work this week, in base order (the week plan's warning, the End week preview). */
 export const tileWastes = (s: GameState): TileWaste[] =>
