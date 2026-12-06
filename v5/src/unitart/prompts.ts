@@ -27,9 +27,6 @@ const NO_TEXT = 'Writing: any lettering on a prop, label, tag, scroll, banner, s
 const SCALES = 'Scales: a fully scaled anthro dragon: the same scales cover the whole body, the chest, belly, arms, hands and legs included, with scaled, clawed hands and a thick dragon tail; the skin never shows.';
 /** D-1103 point 919 (the designer: "say in prompt to make them sharp explicitly"): the sheet's sprites as crisp, full-resolution art. */
 const SHARP = 'Sharpness: draw every sprite fresh at the full 1280 by 1008 resolution, as crisp, high-detail finished game art: sharp hard-edged lineart, clean flat color fills with sharp edges between tones, and fine details (eyes, hair strands, buckles, weapon edges) drawn clearly; the sheet\'s stand-ins are only soft placeholders for size and place.';
-/** D-1103 point 924, E-0437 (the designer: "make transparent as crisp as magenta with prompt change"): the set's bold ink on a
- *  transparent background; the splash's line before its Background line. */
-const INK = 'Ink and paint: finished cel-animation ink and paint, drawn exactly as on a cel over a plain flat backdrop: every shape outlined in a bold, solid, near-black ink line, the whole outer silhouette traced by the thickest line; flat, fully opaque color fills with one hard-edged shadow tone and a glossy highlight; the figure ends at that outline in a hard, clean cut-out edge.';
 /** D-1103 point 1057, E-0462 (magenta, no effects drawn): the sheet's ink line, its cut-out words dropped (the Background line asks for
  *  the outline against the magenta), then the Effects line (the game's particles draw every effect) and the magenta Background line, last. */
 const INK_SHEET = 'Ink and paint: finished cel-animation ink and paint: every shape outlined in a bold, solid, near-black ink line, the whole outer silhouette traced by the thickest line; flat color fills with one hard-edged shadow tone and a glossy highlight.';
@@ -98,7 +95,6 @@ export function splashPrompt(sp: ArtSpec): string {
     NO_TEXT,
     STYLE,
     RENDER,
-    INK,
     'Background: fully transparent everywhere; the image holds only the separator line, the character, what they hold, their effects and the four portraits.',
   ].join('\n');
 }
