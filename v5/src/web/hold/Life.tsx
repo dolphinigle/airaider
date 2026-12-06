@@ -48,7 +48,7 @@ export function useLife({ s, fr, items, on, breaks, root }: { s: GameState; fr: 
   const [brk, setBrk] = useState<Brk | null>(null);
   const live = useRef({ fr, flights, bodies, brk }); live.current = { fr, flights, bodies, brk };
   const walk = (a: Spot, b: Spot): Path | null => pathTo(f => walkLine(live.current.fr, f), live.current.flights, a, b);
-  const mercs = useMemo(() => new Map([...s.roster.mercs, ...s.roster.thralls].map(m => [m.id, m])), [s]); // point 1085: thralls drawn too
+  const mercs = useMemo(() => new Map([...s.roster.mercs, ...s.roster.thralls, ...(s.roster.pens ?? [])].map(m => [m.id, m])), [s]); // point 1085: thralls drawn too; point 1104: a captive trainee at the Pit
 
   // a merc whose room changed this week walks from its last spot to its new one
   useEffect(() => {
@@ -112,7 +112,7 @@ export function useLife({ s, fr, items, on, breaks, root }: { s: GameState; fr: 
   const posts = useMemo(() => !on ? null : <>
     {bodies.filter(b => !hidden.has(b.id)).map(b => {
       const m = mercs.get(b.id), sp = spotOf(b);
-      return m && <div key={b.id} className={`hmerc post${b.i % 2 ? ' flip' : ''}`} data-unit={b.id} data-pose={b.pose} style={at(sp.x, floorLine(fr, sp.floor) - POST)}>
+      return m && <div key={b.id} className={`hmerc post${(b.pose === 'spar' ? b.flip : b.i % 2) ? ' flip' : ''}`} data-unit={b.id} data-pose={b.pose} style={at(sp.x, floorLine(fr, sp.floor) - POST)}>
         <Sprite m={m} act={b.pose} />{b.away && <span className="hbub" aria-label="away on the quest">⚔</span>}</div>;
     })}
     {brk?.phase === 'stay' && (() => {

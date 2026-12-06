@@ -82,7 +82,7 @@ const FRAME_FILE = /^img\/(?:units\/(.+)|gen\/[^/]+\/u)-(idle-b|idle|leisure|res
  * frames, the wind-up, serious, leisure, rest and three more faces. The frames a pose plays, in order (D-0565 to D-0567): idle, walk, work and
  * rest loop their two frames; victory alternates with idle A; serious and leisure are held; the attack plays the wind-up, then holds
  * the blow; hurt is held (the stage already shows idle before it). */
-export type Act = Pose | 'serious' | 'leisure' | 'rest' | 'windup' | 'blow';
+export type Act = Pose | 'serious' | 'leisure' | 'rest' | 'windup' | 'blow' | 'spar';
 export type Mood = 'neutral' | 'happy' | 'serious' | 'shocked';
 const PLAYS: Record<Act, { f: string[]; ms: number; loop: boolean }> = {
   idle: { f: ['idle', 'idle-b'], ms: 520, loop: true }, walk: { f: ['walk', 'walk-b'], ms: 210, loop: true },
@@ -91,10 +91,11 @@ const PLAYS: Record<Act, { f: string[]; ms: number; loop: boolean }> = {
   hurt: { f: ['hurt'], ms: 0, loop: false }, serious: { f: ['serious'], ms: 0, loop: false }, leisure: { f: ['leisure'], ms: 0, loop: false },
   // D-0592: the quest stage's beat holds each attack frame itself on the play clock (the wind-up, then the blow), so each is one held frame
   windup: { f: ['windup'], ms: 0, loop: false }, blow: { f: ['attack'], ms: 0, loop: false },
+  spar: { f: ['windup', 'attack'], ms: 480, loop: true }, // D-1103 point 1104: a lesson's Trainer and trainee in the hold, the attack looping
 };
 /** The one-picture pose an act shows where a unit has no frames for it (older art, foes, silhouettes): the held poses stand idle, the
  * beat's wind-up stands idle and its blow is the attack (D-0592). */
-export const stillPose = (a: Act): Pose => (a === 'serious' || a === 'leisure' || a === 'rest' || a === 'windup' ? 'idle' : a === 'blow' ? 'attack' : a);
+export const stillPose = (a: Act): Pose => (a === 'serious' || a === 'leisure' || a === 'rest' || a === 'windup' ? 'idle' : a === 'blow' || a === 'spar' ? 'attack' : a);
 /** A unit's frames for an act, with the frame time and whether it loops; null without v2 or v3 art (the screen keeps mercImg's one pose). */
 export const mercPlay = (m: ArtUnit | undefined, act: Act): { src: string[]; ms: number; loop: boolean } | null => {
   const b = artBase(m);

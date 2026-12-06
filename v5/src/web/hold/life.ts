@@ -7,13 +7,13 @@
 
 import { useEffect, useRef } from 'react';
 import type { GameState } from '../../engine/types';
-import { awayIds, slotOf, type Cell } from '../../engine/index';
+import { activeLessons, awayIds, slotOf, type Cell } from '../../engine/index';
 import { BUILDINGS, DREADS, NEED_BUILDING } from '../../engine/data';
 
 export type Pt = [number, number];
-export type Pose = 'work' | 'rest' | 'leisure' | 'idle';
+export type Pose = 'work' | 'rest' | 'leisure' | 'idle' | 'spar';
 /** One merc drawn in a room: the room's first cell, its pose, and its place among the room's bodies (i of n). */
-export interface Body { id: string; room: string; cell: Cell; pose: Pose; i: number; n: number; away: boolean; thrall?: boolean }
+export interface Body { id: string; room: string; cell: Cell; pose: Pose; i: number; n: number; away: boolean; thrall?: boolean; flip?: boolean }
 
 export const SPEED = 80;                           // walkers, world units a second
 export const BREAK = { min: 20, max: 40, stay: 4 }; // seconds between breaks, and away on one
@@ -42,11 +42,23 @@ export function lifeOf(s: GameState): Body[] {
   const away = new Set(awayIds(s)), job = new Map<string, string>();
   for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) for (const id of j.workers) if (!job.has(id)) job.set(id, b.name);
   const lounges = Object.keys(s.base.buildings).filter(n => isMorale(n) && built(n)).sort();
-  const at: { id: string; room: string; pose: Pose; away: boolean; rank: number; thrall?: boolean }[] = [];
+  const at: { id: string; room: string; pose: Pose; away: boolean; rank: number; thrall?: boolean; flip?: boolean }[] = [];
+  // D-1103 point 1104 (the designer: "training pit student should be animated in that building too", "same with training yard", "should
+  // use their attacking poses for both trainer and trainee"): a running lesson's Trainer and trainee spar in its building, the trainee
+  // after its Trainers and turned to face them
+  const spar = new Map<string, { room: string; trainee: boolean }>();
+  for (const { lesson: l } of activeLessons(s)) if (built(l.building)) { spar.set(l.trainer, { room: l.building, trainee: false }); spar.set(l.student, { room: l.building, trainee: true }); }
+  const sparAt = (id: string, thrall?: boolean): boolean => {
+    const x = spar.get(id);
+    if (!x) return false;
+    at.push({ id, room: x.room, pose: 'spar', away: false, rank: x.trainee ? 0.5 : 0, ...(thrall ? { thrall: true } : {}), ...(x.trainee ? { flip: true } : {}) });
+    return true;
+  };
   const terrorRooms = Object.keys(s.base.buildings).filter(n => isTerror(n) && built(n)).sort();
   for (const m of s.roster.mercs) {
     const w = job.get(m.id);
     if (away.has(m.id)) { if (built(WAR_ROOM)) at.push({ id: m.id, room: WAR_ROOM, pose: 'idle', away: true, rank: 2 }); continue; }
+    if (sparAt(m.id)) continue;
     if (w && built(w)) { at.push({ id: m.id, room: w, pose: 'work', away: false, rank: 0 }); continue; }
     const room = resting.get(m.id) === s.week && built(DORM) ? DORM : loungeOf(lounges, s.week, m.id);
     if (room) at.push({ id: m.id, room, pose: room === DORM ? 'rest' : 'leisure', away: false, rank: 1 });
@@ -54,14 +66,16 @@ export function lifeOf(s: GameState): Body[] {
   for (const t of s.roster.thralls) { // point 1085: the same for a thrall; its rest is a cell or a Terror room
     const w = job.get(t.id);
     if (away.has(t.id)) { if (built(WAR_ROOM)) at.push({ id: t.id, room: WAR_ROOM, pose: 'idle', away: true, rank: 2, thrall: true }); continue; }
+    if (sparAt(t.id, true)) continue;
     if (w && built(w)) { at.push({ id: t.id, room: w, pose: 'work', away: false, rank: 0, thrall: true }); continue; }
     const room = loungeOf(terrorRooms, s.week, t.id);
     if (room) at.push({ id: t.id, room, pose: room === PRISON ? 'rest' : 'idle', away: false, rank: 1, thrall: true });
   }
+  for (const c of s.roster.pens ?? []) sparAt(c.id, true); // a captive trainee at the Pit (otherwise unseen in the pens)
   const out: Body[] = [];
   for (const room of new Set(at.map(x => x.room))) {
     const here = at.filter(x => x.room === room).sort((a, b) => a.rank - b.rank); // workers first, then the idle, then the squad
-    here.forEach((x, i) => out.push({ id: x.id, room, cell: slotOf(s, room)[0]!, pose: x.pose, i, n: here.length, away: x.away, ...(x.thrall ? { thrall: true } : {}) }));
+    here.forEach((x, i) => out.push({ id: x.id, room, cell: slotOf(s, room)[0]!, pose: x.pose, i, n: here.length, away: x.away, ...(x.thrall ? { thrall: true } : {}), ...(x.flip ? { flip: true } : {}) }));
   }
   return out;
 }
