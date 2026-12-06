@@ -135,7 +135,19 @@ button.tb-block:hover { background: var(--dark-2); }
 .rp-goods { padding-top: 2px; }
 .rp-sub { display: flex; align-items: center; justify-content: space-between; font: 600 var(--t-sm) var(--body); color: var(--ink); padding: 1px 6px; border-top: 1px solid var(--hair); margin-top: 2px; }
 .rp-ghead { font-weight: 600; }
-.rp-ghead { grid-template-columns: 30px 36px 38px 12px 10px; } /* point 1105: the icon cell 12 px wider than a good row's, so the numbers line up with the indented goods */
+.rp-ghead { grid-template-columns: 19px 36px 38px 12px 10px; } /* point 1105: sized so the header's numbers line up with its goods' (measured) */
+/* D-1103 point 1111 (the designer: "use colors or something to make clear if goods are under production building" / "make the
+   per-production-building larger but the individual item keep their size"): each building's group is one band in its own colour (--gc):
+   a tinted header, larger (its icon 20 px, its number a size up), and the same colour down the left of its goods; the goods rows keep
+   their size. */
+.rp-group { margin: 3px 4px 3px 2px; border-left: 3px solid var(--gc, var(--hair)); border-radius: 0 var(--r-sm) var(--r-sm) 0; background: color-mix(in srgb, var(--gc, transparent) 8%, transparent); }
+.rp-goods .rp-group button.rp-ghead { background: color-mix(in srgb, var(--gc, transparent) 24%, var(--panel)); min-height: 28px; padding-left: 3px; }
+.rp-goods .rp-group button.rp-ghead:hover { background: color-mix(in srgb, var(--gc, transparent) 38%, var(--panel)); }
+.rp-ghead .rp-ic { font-size: 20px; }
+.rp-ghead .rp-n { font-size: var(--t-md); }
+.rp-group.open > .rp-list { border-left: 0; margin-left: 0; }
+.rp-goods .rp-group .rp-line { grid-template-columns: minmax(0, 1fr); } /* the band fills to its right edge: no empty end cell beside the arrow */
+.rp-goods .rp-group .rp-end { display: none; }
 .rp-ghead .rp-ic { text-align: left; }
 .rp-arrow { color: var(--ink); font-size: 12px; font-weight: 700; text-align: center; }
 .rp-note { padding: 2px var(--s3); font-size: var(--t-xs); color: var(--muted); }

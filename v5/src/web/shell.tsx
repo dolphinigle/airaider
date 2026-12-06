@@ -3,7 +3,7 @@
 // and one ⚙ that opens the settings drawer: the AI writer (D-0322), the AI log, sound and the saves), the resource rail (the rations
 // and the Goods, D-0483 and D-0484), the start screen, a rare find's card and the toasts made from the events' typed fields.
 
-import { Fragment, useEffect, useRef, useState, type Dispatch, type ReactNode, type SetStateAction } from 'react';
+import { Fragment, useEffect, useRef, useState, type CSSProperties, type Dispatch, type ReactNode, type SetStateAction } from 'react';
 import type { Choice, GameDifficulty, GameEvent, GameState } from '../engine/types';
 import { DIFFICULTIES, NEED_GLYPH, buildingGlyph, P, PENS, penCap, choices, controlView, figText, difficultyName, difficultyOf, lowerDifficulties, findView, nextThreat, goodsView, levelGate, levelSummary, mainScreen, manpowerView, manpowerWords, mpText, nextManpowerText, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
@@ -335,6 +335,9 @@ const Mark = ({ out, short, what }: { out: boolean; short: boolean; what?: strin
   : <span className="rp-mark" aria-hidden="true" />);
 /** D-1103 point 1105 (FT-076 (1), the designer: "remove the names, just icons should do"): a goods group's icon, its building's glyph
  *  (the group is named after the building that makes its goods), Food, Essences and Other their own; the name stays in the tip. */
+/** D-1103 point 1111 (the designer: "use colors or something to make clear if goods are under production building"): each group's band
+ *  colour, in turn down the bar so neighbours differ. */
+const GROUP_TINT = ['#d08a2c', '#3f86d0', '#4fa65a', '#7f68d6', '#d0544a', '#2fa3a0', '#c4a23a'];
 const groupGlyph = (name: string): string => (name === 'Food' ? NEED_GLYPH.Food ?? '🍞' : name === 'Essences' ? '✨' : name === 'Other' ? '📦' : buildingGlyph(name) || '📦');
 const weekLine = (plan: boolean, c: number, w: number | null): (string | false)[] => [plan && `this week ${Math.abs(c) < 0.05 ? '0' : signed(c)}`, w != null && `lasts ${w} wk`];
 /** A row's state class: out (none held, red), short (some held, not enough this week, amber); low and ne stay for the reads and tests. */
@@ -418,12 +421,12 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
     <div className="rp-goods" data-testid="goods">
       <div className="rp-sub"><span>📦 Goods</span>{!narrow && head}</div>
       {groups.length === 0 && <div className="rp-note">📦 Nothing beyond the rations yet</div>}
-      {groups.map(g => {
+      {groups.map((g, gi) => {
         const outs = g.goods.filter(x => x.low && x.stock <= 1e-9), shorts = g.goods.filter(x => x.notEnough && x.stock > 1e-9);
         const alarm = g.goods.filter(x => alarmOf(x.good)), isOpen = !!picked[g.name]?.open, shown = isOpen ? g.goods : alarm;
         const markWhat = [...outs.map(x => `${cap(x.good)}: out`), ...shorts.map(x => `${cap(x.good)}: not enough this week`)].join(' · ');
         return (
-          <div key={g.name} className={`rp-group${isOpen ? ' open' : ''}`} data-testid={`group-${g.name}`}>
+          <div key={g.name} className={`rp-group${isOpen ? ' open' : ''}`} data-testid={`group-${g.name}`} style={{ '--gc': GROUP_TINT[gi % GROUP_TINT.length] } as CSSProperties}>
             <div className="rp-line">
               <button type="button" className={`rp-row rp-ghead${stateCls(outs.length > 0, outs.length === 0 && shorts.length > 0, g.low, g.notEnough)}`} aria-expanded={isOpen} onClick={() => setGroup(g.name, !isOpen, alarm.length > 0)}
                 {...tip([g.name, g.notEnough && 'not enough this week', `${g.goods.length} good${g.goods.length === 1 ? '' : 's'}`, g.rations.length > 0 && `${g.rations.map(cap).join(', ')} in the rations`, ...weekLine(plan, g.change, g.weeks), markWhat || null], { named: true })}>
