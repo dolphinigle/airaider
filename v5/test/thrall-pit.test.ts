@@ -157,3 +157,35 @@ describe('D-1244: Control on the top bar once there are thralls ("pls display co
     if (v.share < 1) expect(header(t)).toContain('(SHORT)');
   });
 });
+
+describe('D-1103 point 1095: a thrall takes either Trainer seat and teaches all but Obedience', () => {
+  it('a thrall Trainer at the Pit teaches a captive Cooking, never Obedience, and converts nobody', () => {
+    const { s, th, c } = base();
+    th.skills.Cooking = { star: 3, level: 6, xp: 0 }; th.skills.Intimidation = { star: 3, level: 6, xp: 0 }; th.skills.Leadership = { star: 3, level: 6, xp: 0 };
+    s.base.buildings[PIT]!.jobs[0]!.workers = [th.id];
+    expect(canWork(th, JOBS[PIT]![0]!)).toBe(true);
+    s.screen = { name: 'pens', id: c.id, from: 'base' };
+    expect(teachable(c, th, PIT)).toContain('Cooking');
+    expect(teachable(c, th, PIT)).not.toContain(OBEDIENCE);
+    const r = step(s, { t: 'lesson', building: PIT, student: c.id, trainer: th.id, skill: OBEDIENCE, target: 2 });
+    expect(r.events.some(e => e.t === 'error')).toBe(true); // not a listed choice: refused
+    const r2 = step(s, { t: 'lesson', building: PIT, student: c.id, trainer: th.id, skill: '', target: 0, convert: 'merc' });
+    expect(r2.events.some(e => e.t === 'error')).toBe(true);
+    expect(choices(s).some(x => x.cmd.t === 'lesson' && x.cmd.trainer === th.id && x.cmd.skill === 'Cooking')).toBe(true);
+    expect(choices(s).some(x => x.cmd.t === 'lesson' && x.cmd.trainer === th.id && x.cmd.skill === OBEDIENCE)).toBe(false);
+    expect(choices(s).some(x => x.cmd.t === 'lesson' && x.cmd.trainer === th.id && !!x.cmd.convert)).toBe(false);
+  });
+  it('a thrall Trainer at the Training Ground teaches a merc', () => {
+    const { s, th } = base();
+    s.base.buildings['Training Ground'] = makeBuilding('Training Ground');
+    th.skills.Cooking = { star: 3, level: 6, xp: 0 };
+    s.base.buildings['Training Ground']!.jobs[0]!.workers = [th.id];
+    const m = s.roster.mercs[1]!;
+    s.screen = { name: 'training', id: m.id, from: 'base' };
+    m.skills.Cooking = { star: 3, level: 1, xp: 0 }; m.morale = 1e9; m.moraleLevel = 10;
+    expect(teachable(m, th, 'Training Ground')).toContain('Cooking');
+    const r = step(s, { t: 'lesson', building: 'Training Ground', student: m.id, trainer: th.id, skill: 'Cooking', target: 3 });
+    expect(r.events.filter(e => e.t === 'error')).toEqual([]);
+    expect(lessonStatus(r.state, r.state.base.lessons.find(l => l.trainer === th.id)!).teaching).toBe(true);
+  });
+});

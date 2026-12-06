@@ -286,8 +286,8 @@ describe('Thrall masters and the mercs-only Jobs', () => {
     expect(ev.some(e => e.t === 'error')).toBe(true);
     expect(s.base.buildings[TC]!.jobs[0]!.workers).toEqual([]);
   });
-  it('D-0845: the Recruiter, the Trader, the Steward and both Trainers take mercs only; a thrall cannot, a merc can (the Broker went with D-1096 point 38)', () => {
-    const named: [string, string][] = [['Inn', 'Recruiter'], ['Guild Hall', 'Steward'], ['Training Ground', 'Trainer'], ['Training Pit', 'Trainer']]; // D-1122: the Market's Trader is gone
+  it('D-0845: the Recruiter, the Trader and the Steward take mercs only; a thrall cannot, a merc can (the Broker went with D-1096 point 38; both Trainers take thralls, D-1103 point 1095)', () => {
+    const named: [string, string][] = [['Inn', 'Recruiter'], ['Guild Hall', 'Steward']]; // D-1122: the Market's Trader is gone
     const s = game();
     const [t] = thralls(s, 1), m = s.roster.mercs[0]!;
     for (const [b, name] of named) {
@@ -297,7 +297,8 @@ describe('Thrall masters and the mercs-only Jobs', () => {
       expect(canWork(t!, j), `${b}/${name}`).toBe(false);
       expect(canWork(m, j), `${b}/${name}`).toBe(true);
     }
-    // a plain worker Job open to both
+    // a plain worker Job open to both; D-1103 point 1095: so are both Trainer seats
     expect(JOBS['Work Yard']![0]!.who).toBe('any');
+    for (const b of ['Training Ground', 'Training Pit']) expect(JOBS[b]!.find(x => x.name === 'Trainer')!.who, b).toBe('any');
   });
 });

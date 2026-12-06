@@ -43,7 +43,7 @@ One formula for mercs, captives and thralls (§32 (1)). Both buildings work the 
 - **A lesson is one Trainer and one trainee to start.** An upgrade opens a **second Trainer place on the same trainee** (Claude's: with tier 3, where w(L) doubles). The two Trainers teach the same skill or different ones and their results add: an Intimidation Trainer and a Nature Trainer raise Obedience and Nature together.
 - **Each Trainer works at the skill it teaches, at 10 XP a WP of its output** (§32), and its XP stops at **its own level in that skill** (§32 (2); D-1096 §22). The trainee's caps hold as well: Morale or Terror, and its star (full speed to 4 levels a star plus 1, slowed past). Obedience caps nothing (D-1244).
 - **A captive's Obedience is trained at the Training Pit by a merc Trainer on Intimidation,** held to its Intimidation (D-1096 §22), and retrained later like any skill (D-1096 §24). A thrall has none (D-1244).
-- **Either building's Trainer seat takes any merc** (D-1103 point 1054; the Pit's D-1244): it teaches the trainee's held skills it is better at.
+- **Either building's Trainer seat takes any merc or thrall** (D-1103 points 1054, 1095; the Pit's D-1244): it teaches the trainee's held skills it is better at. A thrall Trainer teaches every skill but Obedience, and converts nobody: making a thrall and winning over stay a merc Trainer's (Claude's reading of point 1095).
 - **Captives and thralls never train Intimidation at the Pit;** no captive or thrall request or Job asks for it (D-1096 §22; D-1244, the designer: "aptive intimidation cannot be trained, same as thralls"). A skill XP item still raises it ("skil xp items*").
 
 | | Training Ground | Training Pit |

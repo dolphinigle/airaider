@@ -6734,7 +6734,7 @@
    "jobs": [
     {
      "name": "Trainer",
-     "skill": "Leadership; works at the skill it teaches; mercs only",
+     "skill": "Leadership; works at the skill it teaches; mercs or thralls (a thrall teaches all but Obedience)",
      "slots": 2,
      "note": "slot 2 at T3"
     }
@@ -6780,7 +6780,7 @@
    "jobs": [
     {
      "name": "Trainer",
-     "skill": "Intimidation; works at the skill it teaches (a captive's Obedience on Intimidation); any merc; mercs only",
+     "skill": "Intimidation; works at the skill it teaches (a captive's Obedience on Intimidation); mercs or thralls (a thrall teaches all but Obedience and converts nobody)",
      "slots": 2,
      "note": "slot 2 at T3"
     }

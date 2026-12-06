@@ -94,8 +94,9 @@ export interface JobDef { name: string; skill: SkillName | null; max: number | n
 // D-1244 (D-1103 point 1056): the Training Pit's Trainer too (it teaches what it is better at; Obedience and making a thrall need Intimidation)
 const ANY_HAND_JOBS = new Set(['Colosseum/Gladiator', 'Training Ground/Trainer', 'Training Pit/Trainer']);
 /** base.md table: the Jobs that take mercs only where the ledger card does not say it: the Torture Chamber's Thrall master (D-0428);
- *  D-0845: the Recruiter, the Trader, the Broker, the Steward and both Trainers; D-1068: the Captive Market's Trafficker. */
-const MERC_ONLY_JOBS = new Set(['Captive Market/Trafficker', 'Torture Chamber/Thrall master', 'Inn/Recruiter', 'Embassy/Envoy', 'Contracts Office/Broker', 'Guild Hall/Steward', 'Training Ground/Trainer', 'Training Pit/Trainer']);
+ *  D-0845: the Recruiter, the Trader, the Broker and the Steward; D-1068: the Captive Market's Trafficker. D-1103 point 1095: both Trainers
+ *  take a thrall too (it teaches any skill but Obedience; a captive's conversion stays a merc's). */
+const MERC_ONLY_JOBS = new Set(['Captive Market/Trafficker', 'Torture Chamber/Thrall master', 'Inn/Recruiter', 'Embassy/Envoy', 'Contracts Office/Broker', 'Guild Hall/Steward']);
 
 function normJob(building: string, j: JobRow): JobDef {
   const phrase = j.skill.split(';')[0]!.trim();

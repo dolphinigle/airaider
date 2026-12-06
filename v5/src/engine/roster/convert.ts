@@ -60,6 +60,7 @@ export function convertForecast(s: GameState, c: Merc, t: Merc | undefined, to: 
   const work = t && skill && s.base.buildings[PIT] ? round1(trainerOutput(s, t, skill, PIT)) : 0;
   const no = (refused: string): ConvertForecast => ({ to, skill, work, need: 0, share: 0, weeks: null, left: null, refused });
   if (!t) return no('no Trainer in the Training Pit');
+  if (t.thrall) return no(`${t.name} is a thrall: only a merc Trainer converts a captive`); // D-1103 point 1095
   if (!skill) return no(to === 'thrall' ? `${t.name} holds no Intimidation (making a thrall needs it, at any level)` : `${t.name} holds no Leadership (winning over needs it)`);
   if (to === 'thrall') return { to, skill, work, need: 0, share: 1, weeks: 1, left: 1, refused: '' };
   const need = resistance(c), share = need > 0 ? work / need : 1, weeks = convertWeeks(share);
@@ -86,7 +87,7 @@ export const convertLesson = (s: GameState, id: string): Lesson | undefined => l
  */
 export function convertTrainer(s: GameState, to: Convert = 'thrall', exclude?: string): Merc | undefined {
   const score = (t: Merc): number => (to === 'thrall' ? baseLevel(t, 'Intimidation') : trainerOutput(s, t, 'Leadership', PIT));
-  return trainersOf(s, PIT).filter(t => t.id !== exclude && convertSkill(t, to)).sort((a, b) => score(b) - score(a) || a.id.localeCompare(b.id))[0];
+  return trainersOf(s, PIT).filter(t => t.id !== exclude && !t.thrall && convertSkill(t, to)).sort((a, b) => score(b) - score(a) || a.id.localeCompare(b.id))[0];
 }
 
 /** A conversion's progress in words: "2 of 4 weeks" (weeks worked, and the total at this week's pace); full: "done, waiting for a free cell". */

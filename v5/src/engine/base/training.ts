@@ -8,7 +8,8 @@
 //   caps hold as well (Morale or Terror, its star's soft cap; D-1244: Obedience caps nothing), through gainSkillXp.
 // - At the Pit a Trainer on Intimidation teaches a captive Obedience (D-1244: captives only, the requests' ask; a thrall has none);
 //   captives and thralls never learn Intimidation (D-1096 point 22). Any merc may take either building's Trainer seat (D-1103 points
-//   1054, 1056): it teaches the skills it is better at.
+//   1054, 1056): it teaches the skills it is better at. D-1103 point 1095: a thrall too, teaching any skill but Obedience; a captive's
+//   conversion (make a thrall, win over) stays a merc Trainer's.
 // - The Trainer's week is teaching; a trainee's home Job idles that week. A lesson that cannot run pauses with a reason and charges nothing.
 // - D-1244 (D-1103 point 1056; was D-1188's tick on the Obedience lesson): a captive's conversion is a Pit lesson of its own (`convert`, no
 //   skill taught): make a thrall (a Trainer holding Intimidation, at any level, works on it; 1 week) or win over as a merc (the Trainer works
@@ -259,7 +260,7 @@ export function learnable(student: Merc, building: string): string[] {
 }
 /** Skills a Trainer could teach a trainee now: the trainee may learn it and the Trainer's level in the skill it teaches with is above the trainee's. */
 export function teachable(student: Merc, trainer: Merc, building: string = TRAINING): string[] {
-  return learnable(student, building).filter(k => baseLevel(trainer, teacherSkill(k)) > baseLevel(student, k));
+  return learnable(student, building).filter(k => !(trainer.thrall && k === OBEDIENCE) && baseLevel(trainer, teacherSkill(k)) > baseLevel(student, k)); // D-1103 point 1095: a thrall teaches all but Obedience
 }
 
 /** The lesson a pick would make, previewed: the weekly XP and the weeks to its goal, by the same rules the week plays. */
@@ -384,6 +385,7 @@ export function applyLessonCommand(s: GameState, cmd: Extract<BaseCommand, { t: 
     return info(ev, `${trainer.name} will ${cmd.convert === 'thrall' ? `make ${student.name} a thrall when the lesson week runs (works ${f.skill})` : `win ${student.name} over as a merc (${convertText(f)}, works ${f.skill})`}.`);
   }
   if (!learnable(student, cmd.building).includes(cmd.skill)) return err(ev, `${student.name} cannot learn ${cmd.skill} here.`);
+  if (trainer.thrall && cmd.skill === OBEDIENCE) return err(ev, `${trainer.name} is a thrall: only a merc Trainer teaches Obedience.`); // D-1103 point 1095
   const top = baseLevel(trainer, teacherSkill(cmd.skill)), lv = baseLevel(student, cmd.skill);
   if (cmd.target <= lv || cmd.target > top) return err(ev, `${trainer.name} teaches ${cmd.skill} from Lv ${lv + 1} up to Lv ${top}, their own level.`);
   // one trainee at a time (D-1094 point 36a): a new trainee replaces the building's lessons; one lesson a Trainer; D-1244: a lesson ends

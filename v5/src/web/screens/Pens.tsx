@@ -59,7 +59,7 @@ function ConvertButtons({ s, cs, send, c }: Cs & { c: Merc }) {
     const t = convertTrainer(s, to, c.id);
     const ch = cs.find((x): x is Choice => x.cmd.t === 'lesson' && x.cmd.student === c.id && x.cmd.convert === to);
     const f = t ? convertForecast(s, c, t, to) : null;
-    const why = !s.base.buildings[PIT] ? `build the ${PIT}` : !t ? (to === 'thrall' ? `put a Trainer with Intimidation (any level) in the ${PIT}` : `put a Trainer in the ${PIT}`) : f?.refused || undefined;
+    const why = !s.base.buildings[PIT] ? `build the ${PIT}` : !t ? (to === 'thrall' ? `put a merc Trainer with Intimidation (any level) in the ${PIT}` : `put a merc Trainer with Leadership in the ${PIT}`) : f?.refused || undefined;
     return <ChoiceBtn key={to} c={ch} send={send} kind="small" title={ch?.label} why={why}>{to === 'thrall' ? '⛓ Make a thrall' : '🤝 Win over'}{ch && f ? ` · ${to === 'thrall' ? '1 wk' : `${f.left} wk`}` : ''}</ChoiceBtn>;
   };
   return <>{btn('thrall')}{btn('merc')}</>;
