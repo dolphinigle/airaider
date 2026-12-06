@@ -49,7 +49,11 @@ export function weeklyDiffs(s: GameState): Difficulty[] {
 export const nightmareOpen = (s: GameState): boolean => warRoomRuns(s, NIGHTMARE_NODE);
 /** D-1099 point 17: the War Room's tier-4 Super lean upgrade: a ticked kind's row weighs P.loot.superLeanMult (8x, D-1103 point 1078) instead of P.loot.leanMult (4x, D-1103 point 1070). */
 export const SUPER_LEAN_NODE = 'special:Super lean';
-export const leanMult = (s: GameState): number => (warRoomRuns(s, SUPER_LEAN_NODE) ? P.loot.superLeanMult : P.loot.leanMult);
+/** D-1103 point 1138: the War Room's tier-3 Strong lean: a ticked kind's row weighs P.loot.strongLeanMult (6x); the Super lean (T4) 8x over it. */
+export const STRONG_LEAN_NODE = 'special:Strong lean';
+/** D-1103 point 1138: the War Room's tier-3 Do not drop: one reward kind (never gold) drops at P.loot.offMult (x 0.2) of its chance. */
+export const DO_NOT_DROP_NODE = 'special:Do not drop';
+export const leanMult = (s: GameState): number => (warRoomRuns(s, SUPER_LEAN_NODE) ? P.loot.superLeanMult : warRoomRuns(s, STRONG_LEAN_NODE) ? P.loot.strongLeanMult : P.loot.leanMult);
 /** The hard quest's shape (three fights, the Immune roll, the Long quest matchup): the hard and the nightmare (D-0804). */
 export const longQuest = (d: Difficulty): boolean => d === 'hard' || d === 'nightmare';
 /** D-0804: a standing nightmare's weeks left on the board, this one counted (1 = its last week); null for a weekly card. */
@@ -60,8 +64,11 @@ export const weeksLeft = (s: GameState, q: Quest): number | null => (q.stands ==
  * before the pens stand (they drop once the pens do, D-0428).
  */
 export const TARGET_KINDS: TargetKind[] = ['gold', 'recruit', 'captive', 'relic', 'goods'];
-/** D-1103 point 1116: the War Room's disabled kind as loot rows ([] with none, or before its tier-2 targeting). */
-export const offKinds = (s: GameState): string[] => (targetingOpen(s) && s.quest.target.off ? [s.quest.target.off] : []);
+/** D-1103 point 1138: the kinds Do not drop may pick: every target kind but gold ("gold cannot be chosen"). */
+export const OFF_KINDS: TargetKind[] = TARGET_KINDS.filter(k => k !== 'gold');
+/** D-1103 point 1138 (was point 1116's skip at T2): the War Room's Do not drop kind as loot rows ([] with none, or before its tier-3 upgrade). */
+export const doNotDropOpen = (s: GameState): boolean => warRoomRuns(s, DO_NOT_DROP_NODE);
+export const offKinds = (s: GameState): string[] => (doNotDropOpen(s) && s.quest.target.off && s.quest.target.off !== 'gold' ? [s.quest.target.off] : []);
 
 /**
  * The easy squad's size, 1 → 2 (D-0293), never above the roster. D-1103 point 925 (the designer: "switch to 2 mercs should only happen once

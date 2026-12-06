@@ -3,8 +3,9 @@
 // left, the third non-gold draw ends it, gold / goods / a relic ticket / a box take all), the unlocks, the War Room's lean, Skill XP's star by
 // budget, a lootbox opened at once (a quest's on its node, a Prestige box rung's, a request's), and a request's half gold half loot pay.
 import { describe, expect, it } from 'vitest';
-import { P, choices, newGame, step } from '../src/engine';
-import { boxRung, claimRungs, makeBuilding, rungAt } from '../src/engine/base';
+import { P, choices, newGame, step, DO_NOT_DROP_NODE } from '../src/engine';
+import { offKinds } from '../src/engine/quest/board';
+import { boxRung, claimRungs, makeBuilding, rungAt, treeOf } from '../src/engine/base';
 import { boxIr, drawTier, grantDrops, itemValue, loot, openBox, tierOdds, unitTicketValue, wordOdds, type LootOpts } from '../src/engine/loot';
 import { seedRng } from '../src/engine/rng';
 import { advanceRun } from '../src/engine/quest/run';
@@ -171,30 +172,36 @@ describe('a request pays half gold, half loot (D-1097 point 14)', () => {
   });
 });
 
-describe('D-1103 point 1116: the War Room skips one reward kind', () => {
-  it('a skipped row never drops and the other rows take its draws; a skipped Gold means no Gold draw', () => {
+describe('D-1103 point 1138 (was point 1116): the War Room\'s T3 Do not drop damps one reward kind', () => {
+  it('a damped row drops about a fifth as often (x P.loot.offMult) and never vanishes', () => {
     const s = newGame({ seed: 6 });
     s.base.buildings.Prison = makeBuilding('Prison');
-    const kinds = (ds: Drop[][]): Set<string> => new Set(ds.flat().map(d => (d.kind === 'ticket' ? d.ticket.kind : d.kind)));
-    const all = kinds(pulls(s, 300, 400, { odds: tierOdds(12, 8) }));
-    expect(all.has('relic')).toBe(true);
-    const skip = kinds(pulls(s, 300, 400, { odds: tierOdds(12, 8), off: ['relic'] }));
-    expect(skip.has('relic')).toBe(false);
-    expect(skip.size).toBeGreaterThan(1);
+    const relics = (ds: Drop[][]): number => ds.flat().filter(d => d.kind === 'ticket' && d.ticket.kind === 'relic').length;
+    expect(P.loot.offMult).toBe(0.2);
+    const all = relics(pulls(s, 300, 400, { odds: tierOdds(12, 8) }));
+    const off = relics(pulls(s, 300, 400, { odds: tierOdds(12, 8), off: ['relic'] }));
+    expect(all).toBeGreaterThan(20);
+    expect(off).toBeGreaterThan(0);
+    expect(off).toBeLessThan(all * 0.45);
   });
-  it('the War Room\'s skip choice: one kind at a time, a ticked kind skipped loses its tick', () => {
+  it('the choice: only once Do not drop stands (T3); one kind at a time, never gold; a ticked kind damped loses its tick', () => {
     let s = newGame({ seed: 4 });
     s.phase = 'plan';
-    s.base.buildings['War Room'] = makeBuilding('War Room'); s.base.buildings['War Room']!.tier = 2;
+    const wr = s.base.buildings['War Room'] = makeBuilding('War Room'); wr.tier = 3;
+    for (const n of treeOf('War Room')) if (n.kind === 'tier' || n.id === 'special:Reward targeting') wr.nodes[n.id] = 1;
     s.screen = { name: 'building', id: 'War Room', from: 'base' };
     s.quest.target = { kinds: ['relic'] };
-    const skip = (k: string) => choices(s).find(c => c.cmd.t === 'targetOff' && (c.cmd as { kind: string | null }).kind === k);
-    expect(skip('relic')).toBeTruthy();
+    const skip = (k: string | null) => choices(s).find(c => c.cmd.t === 'targetOff' && (c.cmd as { kind: string | null }).kind === k);
+    expect(skip('relic')).toBeUndefined(); // not before the upgrade
+    wr.nodes[DO_NOT_DROP_NODE] = 1;
+    expect(treeOf('War Room').find(n => n.id === DO_NOT_DROP_NODE)!.tier).toBe(3);
+    expect(skip('gold')).toBeUndefined(); // "gold cannot be chosen"
     s = step(s, skip('relic')!.cmd).state;
     expect(s.quest.target).toEqual({ kinds: [], off: 'relic' });
+    expect(offKinds(s)).toEqual(['relic']);
     s = step(s, skip('goods')!.cmd).state;
     expect(s.quest.target.off).toBe('goods');
-    s = step(s, choices(s).find(c => c.cmd.t === 'targetOff' && (c.cmd as { kind: string | null }).kind === null)!.cmd).state;
+    s = step(s, skip(null)!.cmd).state;
     expect(s.quest.target.off).toBeUndefined();
   });
 });

@@ -181,11 +181,11 @@ function HuntFor({ cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
         const cmd = c.cmd as { kind: string; on: boolean };
         return <Toggle key={c.id} on={!cmd.on} icon={KICON[cmd.kind] ?? '❔'} c={c} send={send} tip={[cmd.kind.charAt(0).toUpperCase() + cmd.kind.slice(1), c.label]} />;
       })}</span>
-      {/* D-1103 point 1116: one kind the board's quests skip, the rest sharing its chance; one at a time */}
-      {offs.length > 0 && <div className="bs-skip" data-testid="hunt-skip"><span className="note small">Skip one:</span>
+      {/* D-1103 points 1116, 1138: Do not drop (War Room T3): one kind, never gold, 80% less likely; one at a time */}
+      {offs.length > 0 && <div className="bs-skip" data-testid="hunt-skip"><span className="note small">Do not drop:</span>
         <span className="bs-toggles">{offs.map(c => {
           const cmd = c.cmd as { kind: string | null }, kind = cmd.kind ?? (c.id ? TARGET_ORDER[Number(c.id.slice(2)) - 1] : '') ?? '', on = cmd.kind === null;
-          return <span key={c.id} className={`bs-skipk${on ? ' on' : ''}`}><Toggle on={on} icon={<>{KICON[kind] ?? '❔'}{on && <span className="bs-skipx" aria-hidden="true">🚫</span>}</>} c={c} send={send} tip={[`Skip ${kind}`, c.label]} /></span>;
+          return <span key={c.id} className={`bs-skipk${on ? ' on' : ''}`}><Toggle on={on} icon={<>{KICON[kind] ?? '❔'}{on && <span className="bs-skipx" aria-hidden="true">🚫</span>}</>} c={c} send={send} tip={[`Do not drop ${kind}`, c.label]} /></span>;
         })}</span></div>}
     </Panel>
   );

@@ -19,7 +19,7 @@
 import type { Choice, Command, Convert, Difficulty, GameState, Merc, PrestigeEntry, Relic, ScreenName } from '../engine/types';
 import type { NodeDef } from '../engine/base/tree';
 import { COMBINE_NODE, combinatorOpen, combineCost, inventoryOpen, itemKey, itemTargets, unitOf, type UseTarget } from '../engine/index';
-import { MEDIUM_NODE, SUPER_LEAN_NODE, answers, questDrops, hardOpen, arsenalOpen, canCarry, canPack, itemCost, itemSlots, mediumOpen, nightmareOpen, unlockedItems } from '../engine/index';
+import { MEDIUM_NODE, SUPER_LEAN_NODE, STRONG_LEAN_NODE, DO_NOT_DROP_NODE, answers, questDrops, hardOpen, arsenalOpen, canCarry, canPack, itemCost, itemSlots, mediumOpen, nightmareOpen, unlockedItems } from '../engine/index';
 import { BATTLE_ITEMS, type BattleItemDef } from '../engine/data';
 import type { Stack } from '../engine/types';
 import { MARKET, goodFamily, isDread, isProduction as isProd, stallGold } from '../engine/base/tree';
@@ -2483,7 +2483,8 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
   if (n.id === HARD_NODE) return HABITS.hardWant; // D-0804: the War Room's board upgrades, above its avenue weight (a board card, not a spec)
   if (n.id === NIGHTMARE_NODE) return HABITS.nightmareWant;
   // D-1099 point 17: the Super lean once a reward kind is ticked (its lean then weighs 8x, not 4x: D-1103 points 1070, 1078), under the board's own upgrades
-  if (n.id === SUPER_LEAN_NODE) return s.quest.target.kinds.length ? HABITS.nightmareWant - 20 : 0;
+  if (n.id === SUPER_LEAN_NODE || n.id === STRONG_LEAN_NODE) return s.quest.target.kinds.length ? HABITS.nightmareWant - 20 : 0; // D-1103 point 1138: the T3 Strong lean (6x) likewise
+  if (n.id === DO_NOT_DROP_NODE) return 0; // D-1103 point 1138: a player's pick (a company without thralls); the auto-player leaves it
   // D-0804, D-1006: the War Room's steps to the Nightmare quests upgrade's tier: wanted a little below it once Hard quests stands
   if (b === 'War Room' && kind === 'tier' && stepTo <= wrTier(NIGHTMARE_NODE) && (bs.nodes[HARD_NODE] ?? 0) > 0 && !bs.nodes[NIGHTMARE_NODE]) return HABITS.nightmareWant - 10;
   // D-1023: the supplies upgrade once a switched-on good of the building could rise a step (its good in stock or made at home); before the avenues' rule, so the War Room's and the office's wait for a toggle too

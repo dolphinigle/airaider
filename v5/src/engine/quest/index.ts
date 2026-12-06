@@ -15,7 +15,7 @@ import { dealtStar, downText, captiveMarketTicket, lookFor, effLevelText, innSee
 import { CAPTIVE_MARKET, awayCost, buildingOutput, buyGoods, buyWhy, resting, stallCost, stallGoods, stallUnit, workBlock, workFits } from '../base';
 import { starText } from '../text';
 import { isLoaned } from '../contracts/read';
-import { TARGET_KINDS, checkStakeText, makeBoard, questGold, rewardText, targetingOpen } from './board';
+import { OFF_KINDS, TARGET_KINDS, checkStakeText, doNotDropOpen, makeBoard, questGold, rewardText, targetingOpen } from './board';
 import { advanceRun, checkChance, checkItem, checker, goldMult, nodeWords } from './run';
 import { bark, sendOffLine } from './dialogue';
 import { applyPack, itemChoices, trimPack } from './items';
@@ -23,7 +23,7 @@ import type { Quest, QuestEstimate } from '../types';
 
 export type { LockedPlace, SquadStep } from './board';
 export { dropWords, questTier, rewardText } from './board';
-export { hardOpen, mediumOpen, weeklyDiffs, cardSize, MEDIUM_NODE, lockedPlaces, longQuest, makeBoard, nightmareOpen, nextSquadStep, latchSquad, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SUPER_LEAN_NODE, leanMult, questBudget, questWp, packWp, questGold, questValue, rewardBudget, questDrops, lineGold, checkStakeText, hazardText, hazardOf, placeText, roomName, questLocation, atHome, questDir, HOME_LINE, HOME_BACK, weatherWord, bossShare, squadSize, worldSquad, targetingOpen, TARGET_KINDS, worldView } from './board';
+export { hardOpen, mediumOpen, weeklyDiffs, cardSize, MEDIUM_NODE, lockedPlaces, longQuest, makeBoard, nightmareOpen, nextSquadStep, latchSquad, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SUPER_LEAN_NODE, STRONG_LEAN_NODE, DO_NOT_DROP_NODE, doNotDropOpen, leanMult, questBudget, questWp, packWp, questGold, questValue, rewardBudget, questDrops, lineGold, checkStakeText, hazardText, hazardOf, placeText, roomName, questLocation, atHome, questDir, HOME_LINE, HOME_BACK, weatherWord, bossShare, squadSize, worldSquad, targetingOpen, TARGET_KINDS, worldView } from './board';
 export { advanceRun, bankRun, checkChance, checker, goldMult, nodeWords, startRun } from './run';
 export { answers, arsenalE, arsenalOpen, canCarry, canPack, carryClass, packText, eliteLine, itemCost, itemMoment, itemOptions, itemSlots, itemTag, packCost, packLines, planUpkeep, unlockedItems, type ItemOption, type ItemAnswers } from './items';
 
@@ -148,11 +148,11 @@ export function questChoices(s: GameState): Choice[] {
       const on = t.kinds.includes(k), later = k === 'captive' && !pensOpen(s); // D-1103 point 1024: listed before the pens (D-0428: none drop until they stand)
       out.push({ id: `tg${++n}`, label: `${on ? 'Untick' : 'Tick'} ${KIND_LABEL[k]} for next week's board: more of them in the loot${later ? ' once the pens stand' : ''} (now ${on ? 'on' : 'off'})`, group: 'target', cmd: { t: 'target', kind: k, on: !on } });
     }
-    // D-1103 point 1116: one kind the board's quests skip (the rest share its chance); picking another moves the one
-    for (const k of TARGET_KINDS) {
-      const off = t.off === k;
+    // D-1103 point 1138 (point 1116's skip, moved to the T3 Do not drop): at most one kind, never gold, drops at a fifth of its chance; picking another moves the one
+    if (doNotDropOpen(s)) for (const k of OFF_KINDS) {
+      const off = t.off === k, pct = Math.round((1 - P.loot.offMult) * 100);
       out.push({ id: `tx${TARGET_KINDS.indexOf(k) + 1}`, group: 'targetOff', cmd: { t: 'targetOff', kind: off ? null : k },
-        label: off ? `Allow ${KIND_LABEL[k]} again in next week's rewards (now skipped)` : `Skip ${KIND_LABEL[k]} in next week's rewards: the other kinds share its chance${t.off ? ` (in place of ${KIND_LABEL[t.off]}; one at a time)` : ''}` });
+        label: off ? `Let ${KIND_LABEL[k]} drop as usual again (now ${pct}% less likely)` : `Do not drop ${KIND_LABEL[k]}: ${pct}% less likely in next week's rewards${t.off ? ` (in place of ${KIND_LABEL[t.off]}; one at a time)` : ''}` });
     }
   }
   return out;
@@ -191,14 +191,14 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
     case 'skipQuest': q.plan = { quest: null, squad: [] }; s.screen = { name: 'base' }; return; // D-0305: nobody away (no pack)
     case 'go': advanceRun(s, ev); return;
     case 'goAll': while (q.run && !q.run.result) advanceRun(s, ev); return;
-    case 'targetOff': { // D-1103 point 1116: one kind skipped; a skipped kind is no longer leaned
+    case 'targetOff': { // D-1103 points 1116, 1138: one kind damped (Do not drop); a damped kind is no longer leaned
       q.target = { kinds: cmd.kind ? q.target.kinds.filter(k => k !== cmd.kind) : q.target.kinds, ...(cmd.kind ? { off: cmd.kind } : {}) };
-      ev.push({ t: 'info', text: cmd.kind ? `War Room: next week's quests skip ${KIND_LABEL[cmd.kind]}; the other rewards share its chance.` : 'War Room: no reward kind skipped.' });
+      ev.push({ t: 'info', text: cmd.kind ? `War Room: ${KIND_LABEL[cmd.kind]} ${Math.round((1 - P.loot.offMult) * 100)}% less likely in next week's rewards.` : 'War Room: Do not drop cleared.' });
       return;
     }
     case 'target': {
       const ks = q.target.kinds.filter(k => k !== cmd.kind);
-      const off = cmd.on && q.target.off === cmd.kind ? null : q.target.off; // point 1116: a kind ticked is no longer skipped
+      const off = cmd.on && q.target.off === cmd.kind ? null : q.target.off; // point 1116: a kind ticked is no longer damped
       q.target = { kinds: cmd.on ? [...ks, cmd.kind] : ks, ...(off ? { off } : {}) };
       ev.push({ t: 'info', text: `War Room: ${KIND_LABEL[cmd.kind]} ${cmd.on ? 'ticked' : 'unticked'} for next week's board.` });
       return;

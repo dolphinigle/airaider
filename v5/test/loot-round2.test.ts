@@ -1,7 +1,7 @@
 // E-0382 step 4, round 2 (D-1099 points 16, 17, 19, 20): a quest card's gold part by difficulty and tier, the lean as a multiplier with the
 // War Room's tier-4 Super lean, and gold inside a lootbox (D-1178: point 19's Forge is gone).
 import { describe, expect, it } from 'vitest';
-import { P, newGame, leanMult, SUPER_LEAN_NODE } from '../src/engine';
+import { P, newGame, leanMult, SUPER_LEAN_NODE, STRONG_LEAN_NODE } from '../src/engine';
 import { activeNodes, buildTier, makeBuilding, treeOf } from '../src/engine/base';
 import { loot, openBox, tierOdds } from '../src/engine/loot';
 import { claimRungs, rung, rungAt } from '../src/engine/base';
@@ -17,13 +17,17 @@ describe('D-1099 round 2', () => {
       expect(lineGold(q)).toBeGreaterThanOrEqual(Math.round(q.budget * P.loot.questGold[q.difficulty]!));
     }
   });
-  it('point 17: a lean triples its row; the War Room\'s tier-4 Super lean makes it 5x', () => {
-    expect(P.loot.leanMult).toBe(4); expect(P.loot.superLeanMult).toBe(8); // D-1103 points 1070, 1078
+  it('point 17 (D-1103 point 1138: 4x / 6x / 8x): a lean weighs 4x; the War Room\'s tier-3 Strong lean 6x, its tier-4 Super lean 8x', () => {
+    expect(P.loot.leanMult).toBe(4); expect(P.loot.strongLeanMult).toBe(6); expect(P.loot.superLeanMult).toBe(8); // D-1103 points 1070, 1078, 1138
+    expect(treeOf('War Room').find(n => n.id === STRONG_LEAN_NODE)!.tier).toBe(3);
     const node = treeOf('War Room').find(n => n.id === SUPER_LEAN_NODE)!;
     expect(node.tier).toBe(4);
     const s = newGame({ seed: 4 });
     expect(leanMult(s)).toBe(4);
     const b = s.base.buildings['War Room']!;
+    b.tier = 3; for (const n of treeOf('War Room')) if (n.kind === 'tier' && n.tier <= 3) b.nodes[n.id] = 1;
+    b.nodes[STRONG_LEAN_NODE] = 1;
+    expect(leanMult(s)).toBe(6);
     b.tier = 4; for (const n of treeOf('War Room')) if (n.kind === 'tier' || n.id === SUPER_LEAN_NODE) b.nodes[n.id] = 1;
     expect(activeNodes(s, b)[SUPER_LEAN_NODE]).toBeGreaterThan(0);
     expect(leanMult(s)).toBe(8);

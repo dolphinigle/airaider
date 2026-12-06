@@ -32,7 +32,7 @@ export interface LootOpts {
   level: number;           // the level its Unknowns are made at (a captive's, a relic's; a recruit is always Lv 1)
   from: Ticket['from'];    // where its Unknowns say they came from
   lean?: readonly string[]; // rows leaned (the War Room, D-1099 points 6, 17): each row's weight x leanMult
-  off?: readonly string[];  // D-1103 point 1116: rows out of every draw (the War Room's disabled kind): the rest share their chance
+  off?: readonly string[];  // D-1103 point 1138: rows damped in every draw (the War Room's Do not drop): weight x P.loot.offMult (point 1116 had them out)
   leanMult?: number;       // the lean's multiplier (P.loot.leanMult; the War Room's super lean P.loot.superLeanMult)
   inBox?: boolean;         // a lootbox's contents: no box row (D-1099 points 2, 20: gold is drawn inside)
   // D-1122 (D-1103 points 398, 426-430): a faction's own table (factions/loot.ts factionLootRows), its favoured goods (each weighing
@@ -156,7 +156,6 @@ export function loot(s: GameState, budget: number, opts: LootOpts): LootPull {
     for (; tier >= 0; tier--) {
       cands = rows.flatMap(row => {
         if (opts.inBox && row.row === 'box') return []; // D-1099 point 20: a box's contents can be gold; never a box inside a box
-        if (opts.off?.includes(row.row)) return []; // D-1103 point 1116: a disabled kind's row is out; its tier's draw goes to the rest
         const xs = (row.cells[tier] ?? []).filter(o => unlocked(s, row, o, opts.level) && fit(o, row.price, left, opts.level) != null);
         return xs.length ? [{ row, opts: xs }] : [];
       });
@@ -168,7 +167,7 @@ export function loot(s: GameState, budget: number, opts: LootOpts): LootPull {
     // D-1099 point 22: a leaned row weighs leanMult (super lean 5) plain rows of weight 1, its own (fitted) weight aside; D-1103 point 1073:
     // a row fitted heavier than one plain row (the relic row, 4.13) weighs leanMult x its own weight, so a lean never lowers a row
     const lm = opts.leanMult ?? L.leanMult;
-    const c = weighted(r, cands, x => (opts.lean?.includes(x.row.row) ? lm * Math.max(1, x.row.weight) : x.row.weight)), o = pick(r, c.opts);
+    const c = weighted(r, cands, x => (opts.lean?.includes(x.row.row) ? lm * Math.max(1, x.row.weight) : x.row.weight) * (opts.off?.includes(x.row.row) ? L.offMult : 1)), o = pick(r, c.opts); // D-1103 point 1138: Do not drop x 0.2
     const got = make(s, c.row, o, tier, left, opts);
     if (got.drop) { drops.push(got.drop); nonGold++; }
     left -= got.took;
