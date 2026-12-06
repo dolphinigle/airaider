@@ -1,0 +1,3781 @@
+{
+ "about": "E-0467 closure check (2026-12-06): the 136 live archetypes plus the 13 being added, against sources the sweep did not use. Verdicts: covered = one live archetype says it; blend = two live archetypes say it naturally; new = one of the 13 says it; not a nature = role, job, body, habit, past or stance (D-0616); GAP = nothing does.",
+ "sources": [
+  {
+   "id": "jung12",
+   "name": "Jung's 12 archetypes (the Mark & Pearson brand set)",
+   "read": "memory (the set is standard; no page fetched)",
+   "items": [
+    {
+     "item": "Innocent: optimistic, trusting, wants to be good",
+     "verdict": "covered",
+     "by": [
+      "innocent"
+     ]
+    },
+    {
+     "item": "Everyman / Orphan: down to earth, ordinary, wants to belong",
+     "verdict": "blend",
+     "by": [
+      "nice guy",
+      "the reliable one"
+     ],
+     "note": "same blend E-0467 gave The Everyman"
+    },
+    {
+     "item": "Hero: brave, proves worth by courage",
+     "verdict": "covered",
+     "by": [
+      "knight in shining armor"
+     ],
+     "note": "also hot-blooded"
+    },
+    {
+     "item": "Caregiver: protective, self-giving",
+     "verdict": "covered",
+     "by": [
+      "team mom/dad"
+     ],
+     "note": "also sweetheart"
+    },
+    {
+     "item": "Explorer: restless, independent, seeks the new",
+     "verdict": "covered",
+     "by": [
+      "thrill-seeker"
+     ],
+     "note": "free spirit (new) also fits"
+    },
+    {
+     "item": "Rebel / Outlaw: breaks rules, defies authority",
+     "verdict": "blend",
+     "by": [
+      "free spirit",
+      "hot-blooded"
+     ],
+     "note": "bad boy (man only) and delinquent cover it one-archetype; free spirit is new"
+    },
+    {
+     "item": "Lover: passionate, intimate, devoted to a beloved",
+     "verdict": "covered",
+     "by": [
+      "kekkondere"
+     ],
+     "note": "also casanova, lusty, deredere by flavour"
+    },
+    {
+     "item": "Creator: imaginative, must make things",
+     "verdict": "blend",
+     "by": [
+      "aesthete",
+      "perfectionist"
+     ],
+     "note": "perfectionist carries the craftsman alias; aesthete is new"
+    },
+    {
+     "item": "Jester: lives to make people laugh",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "joker"
+     ],
+     "note": "trickster covers the prank side"
+    },
+    {
+     "item": "Sage: seeks truth and knowledge",
+     "verdict": "blend",
+     "by": [
+      "genius",
+      "nerd"
+     ],
+     "note": "zen master for the wise elder"
+    },
+    {
+     "item": "Magician: visionary who makes things happen",
+     "verdict": "blend",
+     "by": [
+      "genius",
+      "mysterious"
+     ]
+    },
+    {
+     "item": "Ruler: takes control, responsible for order",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "born leader"
+     ],
+     "note": "control freak and kamidere for the domineering shadow"
+    }
+   ],
+   "tally": {
+    "covered": 5,
+    "blend": 5,
+    "new (one of the 13)": 2
+   }
+  },
+  {
+   "id": "vogler",
+   "name": "Vogler, The Writer's Journey: the Hero's Journey archetypes",
+   "read": "memory",
+   "items": [
+    {
+     "item": "Hero",
+     "verdict": "covered",
+     "by": [
+      "knight in shining armor"
+     ]
+    },
+    {
+     "item": "Mentor",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "old hand"
+     ],
+     "note": "zen master (elderly sensei) and big brother (alias mentor, man only) also"
+    },
+    {
+     "item": "Herald",
+     "verdict": "not a nature",
+     "note": "plot function: brings the call"
+    },
+    {
+     "item": "Threshold guardian",
+     "verdict": "not a nature",
+     "note": "plot function; as a nature: by-the-book or the stoic"
+    },
+    {
+     "item": "Shapeshifter: loyalty and face keep changing",
+     "verdict": "covered",
+     "by": [
+      "two-faced"
+     ],
+     "note": "opportunist, mysterious, femme fatale by flavour"
+    },
+    {
+     "item": "Shadow",
+     "verdict": "not a nature",
+     "note": "the antagonist role; natures: vengeful, sadist, affably evil"
+    },
+    {
+     "item": "Trickster",
+     "verdict": "covered",
+     "by": [
+      "trickster"
+     ]
+    },
+    {
+     "item": "Ally",
+     "verdict": "not a nature",
+     "note": "role"
+    }
+   ],
+   "tally": {
+    "covered": 3,
+    "new (one of the 13)": 1,
+    "not a nature": 4
+   }
+  },
+  {
+   "id": "enneagram",
+   "name": "Enneagram, 9 types with Riso-Hudson levels",
+   "read": "type names and keyword lines fetched (enneagraminstitute.com/type-descriptions); type 9 levels fetched; the levels of 1-8 from memory",
+   "url": "https://www.enneagraminstitute.com/type-descriptions",
+   "items": [
+    {
+     "item": "1 Reformer, healthy: wise, principled",
+     "verdict": "covered",
+     "by": [
+      "honor-bound"
+     ]
+    },
+    {
+     "item": "1 Reformer, average: orderly, critical, perfectionistic",
+     "verdict": "covered",
+     "by": [
+      "perfectionist"
+     ],
+     "note": "disciplinarian also"
+    },
+    {
+     "item": "1 Reformer, unhealthy: self-righteous, punitive",
+     "verdict": "covered",
+     "by": [
+      "knight templar"
+     ]
+    },
+    {
+     "item": "2 Helper, healthy: generous, caring",
+     "verdict": "covered",
+     "by": [
+      "nice guy"
+     ],
+     "note": "sweetheart also"
+    },
+    {
+     "item": "2 Helper, average: people-pleasing, intrusive, needs to be needed",
+     "verdict": "blend",
+     "by": [
+      "team mom/dad",
+      "doormat"
+     ],
+     "note": "doormat carries the people-pleaser alias"
+    },
+    {
+     "item": "2 Helper, unhealthy: possessive, manipulative helping",
+     "verdict": "blend",
+     "by": [
+      "team mom/dad",
+      "manipulator"
+     ],
+     "note": "yandere for the possessive lover"
+    },
+    {
+     "item": "3 Achiever, healthy: driven, a model to others",
+     "verdict": "blend",
+     "by": [
+      "earnest rookie",
+      "born leader"
+     ],
+     "note": "workaholic also"
+    },
+    {
+     "item": "3 Achiever, average: image-conscious, competitive, status-hungry",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "ambitious"
+     ],
+     "note": "rival (new), showman"
+    },
+    {
+     "item": "3 Achiever, unhealthy: deceitful, opportunistic, vindictive",
+     "verdict": "blend",
+     "by": [
+      "ambitious",
+      "two-faced"
+     ],
+     "note": "opportunist"
+    },
+    {
+     "item": "4 Individualist, healthy: creative, self-aware",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "aesthete"
+     ]
+    },
+    {
+     "item": "4 Individualist, average: moody, self-absorbed, feels different",
+     "verdict": "blend",
+     "by": [
+      "mood swinger",
+      "aesthete"
+     ],
+     "note": "shundere, narcissist"
+    },
+    {
+     "item": "4 Individualist, unhealthy: despairing, self-hating",
+     "verdict": "blend",
+     "by": [
+      "shundere",
+      "penitent"
+     ],
+     "note": "death seeker"
+    },
+    {
+     "item": "5 Investigator, healthy: perceptive, visionary",
+     "verdict": "covered",
+     "by": [
+      "genius"
+     ]
+    },
+    {
+     "item": "5 Investigator, average: detached, cerebral, hoards knowledge",
+     "verdict": "blend",
+     "by": [
+      "nerd",
+      "recluse"
+     ]
+    },
+    {
+     "item": "5 Investigator, unhealthy: isolated, nihilistic, eccentric",
+     "verdict": "blend",
+     "by": [
+      "recluse",
+      "cloudcuckoolander"
+     ],
+     "note": "cynic for the nihilism"
+    },
+    {
+     "item": "6 Loyalist, healthy: committed, courageous",
+     "verdict": "covered",
+     "by": [
+      "loyal retainer"
+     ]
+    },
+    {
+     "item": "6 Loyalist, average: anxious, dutiful, seeks authority",
+     "verdict": "blend",
+     "by": [
+      "nervous wreck",
+      "by-the-book"
+     ],
+     "note": "blind loyalist (new)"
+    },
+    {
+     "item": "6 Loyalist, unhealthy: paranoid, panicky",
+     "verdict": "covered",
+     "by": [
+      "paranoid"
+     ]
+    },
+    {
+     "item": "7 Enthusiast, healthy: joyful, grateful",
+     "verdict": "covered",
+     "by": [
+      "genki"
+     ]
+    },
+    {
+     "item": "7 Enthusiast, average: restless, hedonistic, scattered",
+     "verdict": "blend",
+     "by": [
+      "thrill-seeker",
+      "lusty"
+     ],
+     "note": "free spirit (new)"
+    },
+    {
+     "item": "7 Enthusiast, unhealthy: impulsive, escapist, manic",
+     "verdict": "covered",
+     "by": [
+      "loose cannon"
+     ],
+     "note": "drunkard"
+    },
+    {
+     "item": "8 Challenger, healthy: magnanimous, protective, takes charge",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "born leader"
+     ]
+    },
+    {
+     "item": "8 Challenger, average: dominating, combative, self-reliant",
+     "verdict": "covered",
+     "by": [
+      "control freak"
+     ],
+     "note": "bully, tough survivor"
+    },
+    {
+     "item": "8 Challenger, unhealthy: ruthless, megalomaniac",
+     "verdict": "blend",
+     "by": [
+      "kamidere",
+      "ruthless pragmatist"
+     ],
+     "note": "control freak; ruthless pragmatist is new"
+    },
+    {
+     "item": "9 Peacemaker, healthy: serene, a calming mediator",
+     "verdict": "blend",
+     "by": [
+      "sweetheart",
+      "zen master"
+     ],
+     "note": "team mom/dad keeps the group together"
+    },
+    {
+     "item": "9 Peacemaker, average: self-effacing, accommodating, peace at any price",
+     "verdict": "blend",
+     "by": [
+      "doormat",
+      "laid-back"
+     ]
+    },
+    {
+     "item": "9 Peacemaker, unhealthy: numb, shut down",
+     "verdict": "blend",
+     "by": [
+      "jaded",
+      "shundere"
+     ]
+    }
+   ],
+   "tally": {
+    "covered": 10,
+    "blend": 14,
+    "new (one of the 13)": 3
+   }
+  },
+  {
+   "id": "persona-arcana",
+   "name": "The Major Arcana as the Persona games use them (P3/P4/P5 confidants)",
+   "read": "memory (megatenwiki returned 403, Fandom refuses scripts)",
+   "items": [
+    {
+     "item": "Fool: beginnings, spontaneity, the wild card",
+     "verdict": "covered",
+     "by": [
+      "innocent"
+     ],
+     "note": "free spirit (new)"
+    },
+    {
+     "item": "Magician: will and wit (Morgana, Kenji, Yosuke)",
+     "verdict": "blend",
+     "by": [
+      "smug",
+      "hot-blooded"
+     ]
+    },
+    {
+     "item": "Priestess: intuition, the composed honor student (Makoto, Yukiko, Fuuka)",
+     "verdict": "blend",
+     "by": [
+      "by-the-book",
+      "genius"
+     ]
+    },
+    {
+     "item": "Empress: nurture, grace (Haru, Mitsuru, Margaret)",
+     "verdict": "covered",
+     "by": [
+      "ojou-sama"
+     ],
+     "note": "team mom/dad for nurture"
+    },
+    {
+     "item": "Emperor: authority, rule (Yusuke, Kanji, the student council)",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "born leader"
+     ]
+    },
+    {
+     "item": "Hierophant: tradition, the teacher (Sojiro, Dojima, the old couple)",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "old hand"
+     ],
+     "note": "daddy, grump"
+    },
+    {
+     "item": "Lovers: romance, choice (Ann, Rise, Yukari)",
+     "verdict": "covered",
+     "by": [
+      "kekkondere"
+     ],
+     "note": "deredere"
+    },
+    {
+     "item": "Chariot: drive, the competitor (Ryuji, Chie, Kazushi)",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "rival"
+     ],
+     "note": "hot-blooded"
+    },
+    {
+     "item": "Justice: fairness (Akechi, Nanako, Chihiro)",
+     "verdict": "blend",
+     "by": [
+      "honor-bound",
+      "blunt"
+     ],
+     "note": "Akechi is rival (new) + two-faced"
+    },
+    {
+     "item": "Hermit: withdrawal, introspection (Futaba, Maya online)",
+     "verdict": "covered",
+     "by": [
+      "recluse"
+     ]
+    },
+    {
+     "item": "Fortune: fate, luck (Chihaya, Keisuke)",
+     "verdict": "covered",
+     "by": [
+      "superstitious"
+     ],
+     "note": "gambler; fatalist = zen master + superstitious"
+    },
+    {
+     "item": "Strength: inner strength, the disciplinarian twins",
+     "verdict": "covered",
+     "by": [
+      "disciplinarian"
+     ],
+     "note": "tough survivor, gentle giant"
+    },
+    {
+     "item": "Hanged Man: sacrifice, suspension (Iwai, Naoki)",
+     "verdict": "blend",
+     "by": [
+      "sweetheart",
+      "death seeker"
+     ],
+     "note": "ATT Martyr Without a Cause got saint + death seeker"
+    },
+    {
+     "item": "Death: endings (Takemi, Pharos)",
+     "verdict": "covered",
+     "by": [
+      "jaded"
+     ],
+     "note": "death seeker"
+    },
+    {
+     "item": "Temperance: balance, moderation (Kawakami, Bebe)",
+     "verdict": "covered",
+     "by": [
+      "the reliable one"
+     ],
+     "note": "zen master"
+    },
+    {
+     "item": "Devil: temptation, vice (Ohya, Tanaka)",
+     "verdict": "blend",
+     "by": [
+      "drunkard",
+      "smooth talker"
+     ],
+     "note": "lusty, femme fatale"
+    },
+    {
+     "item": "Tower: upheaval (Shinya, Mutatsu)",
+     "verdict": "blend",
+     "by": [
+      "rival",
+      "loose cannon"
+     ]
+    },
+    {
+     "item": "Star: hope (Hifumi, Teddie, Mamoru)",
+     "verdict": "covered",
+     "by": [
+      "idealist"
+     ]
+    },
+    {
+     "item": "Moon: illusion, anxiety (Mishima, Ai, Nanako's father)",
+     "verdict": "covered",
+     "by": [
+      "nervous wreck"
+     ],
+     "note": "Mishima = hero worshipper (new)"
+    },
+    {
+     "item": "Sun: joy, renewal (Yoshida, Akinari)",
+     "verdict": "covered",
+     "by": [
+      "genki"
+     ],
+     "note": "Yoshida = penitent (new)"
+    },
+    {
+     "item": "Judgement: reckoning, rebirth (Sae, the team)",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "penitent"
+     ],
+     "note": "Sae = ambitious (new)"
+    },
+    {
+     "item": "World / Aeon / Jester / Faith / Councillor",
+     "verdict": "not a nature",
+     "note": "story-arc arcana; Faith (Kasumi) = stepford smiler + earnest rookie, Councillor (Maruki) = idealist + knight templar"
+    }
+   ],
+   "tally": {
+    "covered": 11,
+    "blend": 6,
+    "new (one of the 13)": 4,
+    "not a nature": 1
+   }
+  },
+  {
+   "id": "theophrastus",
+   "name": "Theophrastus, Characters (30 types), Bennett and Hammond translation",
+   "read": "fetched: Project Gutenberg 58242 table of contents and opening definitions",
+   "url": "https://gutenberg.org/cache/epub/58242/pg58242-images.html",
+   "items": [
+    {
+     "item": "The Dissembler",
+     "verdict": "covered",
+     "by": [
+      "two-faced"
+     ]
+    },
+    {
+     "item": "The Flatterer",
+     "verdict": "covered",
+     "by": [
+      "flatterer"
+     ]
+    },
+    {
+     "item": "The Coward",
+     "verdict": "covered",
+     "by": [
+      "coward"
+     ]
+    },
+    {
+     "item": "The Over-zealous Man: excess of zeal, volunteers beyond his means",
+     "verdict": "blend",
+     "by": [
+      "earnest rookie",
+      "know-it-all"
+     ],
+     "note": "the busybody"
+    },
+    {
+     "item": "The Tactless Man",
+     "verdict": "covered",
+     "by": [
+      "blunt"
+     ],
+     "note": "alias the tactless man"
+    },
+    {
+     "item": "The Shameless Man",
+     "verdict": "covered",
+     "by": [
+      "freeloader"
+     ],
+     "note": "alias the shameless man"
+    },
+    {
+     "item": "The Newsmonger: invents rumours",
+     "verdict": "blend",
+     "by": [
+      "two-faced",
+      "showman"
+     ],
+     "note": "chatterbox, considered and ruled out in E-0215 as a habit"
+    },
+    {
+     "item": "The Mean Man",
+     "verdict": "covered",
+     "by": [
+      "miser"
+     ]
+    },
+    {
+     "item": "The Stupid Man: sluggish, absent-minded",
+     "verdict": "covered",
+     "by": [
+      "airhead"
+     ]
+    },
+    {
+     "item": "The Surly Man",
+     "verdict": "covered",
+     "by": [
+      "grump"
+     ]
+    },
+    {
+     "item": "The Superstitious Man",
+     "verdict": "covered",
+     "by": [
+      "superstitious"
+     ]
+    },
+    {
+     "item": "The Thankless Man",
+     "verdict": "covered",
+     "by": [
+      "sourpuss"
+     ]
+    },
+    {
+     "item": "The Suspicious Man",
+     "verdict": "covered",
+     "by": [
+      "paranoid"
+     ]
+    },
+    {
+     "item": "The Disagreeable Man",
+     "verdict": "covered",
+     "by": [
+      "jerk"
+     ]
+    },
+    {
+     "item": "The Exquisite: vain over trifles",
+     "verdict": "covered",
+     "by": [
+      "narcissist"
+     ],
+     "note": "alias the exquisite"
+    },
+    {
+     "item": "The Garrulous Man: constant heedless talk",
+     "verdict": "blend",
+     "by": [
+      "genki",
+      "know-it-all"
+     ],
+     "note": "or any archetype + the word talkative; see chatterbox in README"
+    },
+    {
+     "item": "The Bore: cannot stop talking",
+     "verdict": "covered",
+     "by": [
+      "curmudgeon"
+     ],
+     "note": "long-winded is in its meaning"
+    },
+    {
+     "item": "The Rough: coarse in word and deed",
+     "verdict": "covered",
+     "by": [
+      "bully"
+     ],
+     "note": "alias the rough"
+    },
+    {
+     "item": "The Affable Man: pleases at the cost of what is best",
+     "verdict": "covered",
+     "by": [
+      "flatterer"
+     ],
+     "note": "alias the affable man; doormat"
+    },
+    {
+     "item": "The Impudent Man",
+     "verdict": "covered",
+     "by": [
+      "jerk"
+     ],
+     "note": "lecher for the lewd side"
+    },
+    {
+     "item": "The Gross Man: neglects his person",
+     "verdict": "not a nature",
+     "note": "a habit (slovenliness)"
+    },
+    {
+     "item": "The Boor: no sense of good form",
+     "verdict": "blend",
+     "by": [
+      "blunt",
+      "boisterous bruiser"
+     ]
+    },
+    {
+     "item": "The Penurious Man",
+     "verdict": "covered",
+     "by": [
+      "miser"
+     ]
+    },
+    {
+     "item": "The Pompous Man: contempt for all but himself",
+     "verdict": "covered",
+     "by": [
+      "snob"
+     ]
+    },
+    {
+     "item": "The Braggart",
+     "verdict": "covered",
+     "by": [
+      "braggart"
+     ]
+    },
+    {
+     "item": "The Oligarch: loves power for his own advantage",
+     "verdict": "blend",
+     "by": [
+      "control freak",
+      "snob"
+     ],
+     "note": "ambitious (new)"
+    },
+    {
+     "item": "The Backbiter",
+     "verdict": "covered",
+     "by": [
+      "two-faced"
+     ],
+     "note": "alias the backbiter"
+    },
+    {
+     "item": "The Avaricious Man",
+     "verdict": "covered",
+     "by": [
+      "kanedere"
+     ],
+     "note": "miser"
+    },
+    {
+     "item": "The Late Learner: takes up study and young men's pursuits late in life",
+     "verdict": "blend",
+     "by": [
+      "earnest rookie",
+      "curmudgeon"
+     ],
+     "note": "age goes in the bio"
+    },
+    {
+     "item": "The Vicious Man: loves what is bad, befriends rogues",
+     "verdict": "covered",
+     "by": [
+      "affably evil"
+     ],
+     "note": "rogue for the milder kind"
+    }
+   ],
+   "tally": {
+    "covered": 23,
+    "blend": 6,
+    "not a nature": 1
+   }
+  },
+  {
+   "id": "commedia",
+   "name": "Commedia dell'arte stock characters",
+   "read": "fetched: Wikipedia, Commedia dell'arte (first 100k characters)",
+   "url": "https://en.wikipedia.org/wiki/Commedia_dell%27arte",
+   "items": [
+    {
+     "item": "Arlecchino: nimble, greedy, mischievous servant",
+     "verdict": "covered",
+     "by": [
+      "trickster"
+     ],
+     "note": "alias harlequin"
+    },
+    {
+     "item": "Brighella: clever, vindictive schemer",
+     "verdict": "blend",
+     "by": [
+      "schemer",
+      "vengeful"
+     ]
+    },
+    {
+     "item": "Pantalone: greedy, lecherous old merchant",
+     "verdict": "blend",
+     "by": [
+      "miser",
+      "lecher"
+     ],
+     "note": "alias pantalone"
+    },
+    {
+     "item": "Il Dottore: pompous know-it-all",
+     "verdict": "covered",
+     "by": [
+      "know-it-all"
+     ],
+     "note": "alias il dottore"
+    },
+    {
+     "item": "Il Capitano / La Signora: boastful coward",
+     "verdict": "covered",
+     "by": [
+      "braggart"
+     ],
+     "note": "alias il capitano"
+    },
+    {
+     "item": "Innamorati: young lovers, hopelessly in love, vain and melodramatic",
+     "verdict": "blend",
+     "by": [
+      "kekkondere",
+      "mood swinger"
+     ]
+    },
+    {
+     "item": "Colombina: quick-witted lively maid",
+     "verdict": "blend",
+     "by": [
+      "genki",
+      "smug tease"
+     ]
+    },
+    {
+     "item": "Pulcinella: cowardly, cunning, gluttonous",
+     "verdict": "blend",
+     "by": [
+      "coward",
+      "glutton"
+     ]
+    },
+    {
+     "item": "Pierrot: sad clown",
+     "verdict": "covered",
+     "by": [
+      "shundere"
+     ],
+     "note": "alias pierrot"
+    },
+    {
+     "item": "Scaramuccia: braggart rogue",
+     "verdict": "blend",
+     "by": [
+      "braggart",
+      "rogue"
+     ]
+    },
+    {
+     "item": "Tartaglia: stuttering official",
+     "verdict": "not a nature",
+     "note": "a speech trait"
+    },
+    {
+     "item": "Pedrolino / Scapino: honest or sly servant",
+     "verdict": "covered",
+     "by": [
+      "rogue"
+     ],
+     "note": "alias scapino; pedrolino = nice guy"
+    },
+    {
+     "item": "Beltrame: poor man who plays rich",
+     "verdict": "blend",
+     "by": [
+      "braggart",
+      "ambitious"
+     ],
+     "note": "ambitious is new"
+    },
+    {
+     "item": "Gianduja: honest peasant who loves wine and food",
+     "verdict": "blend",
+     "by": [
+      "boisterous bruiser",
+      "nice guy"
+     ],
+     "note": "foodie, drunkard"
+    },
+    {
+     "item": "Sandrone: cunning peasant",
+     "verdict": "covered",
+     "by": [
+      "rogue"
+     ]
+    }
+   ],
+   "tally": {
+    "covered": 6,
+    "blend": 8,
+    "not a nature": 1
+   }
+  },
+  {
+   "id": "dnd5e",
+   "name": "D&D 5e backgrounds: personality trait, ideal, bond and flaw tables",
+   "read": "fetched: D&D Beyond Basic Rules 2014 (Acolyte, Criminal, Folk Hero, Noble, Sage, Soldier, paraphrased by the fetcher); Charlatan, Entertainer, Guild Artisan, Hermit, Outlander, Sailor, Urchin from memory of the PHB",
+   "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/personality-and-background",
+   "items": [
+    {
+     "item": "Acolyte: idolizes a hero of the faith",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "hero worshipper"
+     ]
+    },
+    {
+     "item": "Acolyte: finds common ground between enemies, works for peace",
+     "verdict": "blend",
+     "by": [
+      "sweetheart",
+      "zen master"
+     ]
+    },
+    {
+     "item": "Acolyte: sees omens everywhere",
+     "verdict": "covered",
+     "by": [
+      "superstitious"
+     ]
+    },
+    {
+     "item": "Acolyte: unshakable optimism",
+     "verdict": "covered",
+     "by": [
+      "idealist"
+     ]
+    },
+    {
+     "item": "Acolyte: quotes sacred texts / blind faith in fellow believers",
+     "verdict": "covered",
+     "by": [
+      "zealot"
+     ]
+    },
+    {
+     "item": "Acolyte: little experience outside the temple",
+     "verdict": "covered",
+     "by": [
+      "innocent"
+     ]
+    },
+    {
+     "item": "Acolyte flaw: over-trusts those in power",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "blind loyalist"
+     ],
+     "note": "innocent + by-the-book"
+    },
+    {
+     "item": "Acolyte flaw: obsessive goal-chasing",
+     "verdict": "covered",
+     "by": [
+      "obsessive"
+     ]
+    },
+    {
+     "item": "Criminal: always has a plan",
+     "verdict": "covered",
+     "by": [
+      "schemer"
+     ]
+    },
+    {
+     "item": "Criminal: calm whatever happens",
+     "verdict": "covered",
+     "by": [
+      "cool guy"
+     ],
+     "note": "man only; kuudere for any"
+    },
+    {
+     "item": "Criminal: notes valuables in every room",
+     "verdict": "covered",
+     "by": [
+      "rogue"
+     ]
+    },
+    {
+     "item": "Criminal: slow to trust",
+     "verdict": "covered",
+     "by": [
+      "paranoid"
+     ]
+    },
+    {
+     "item": "Criminal: ignores risks",
+     "verdict": "covered",
+     "by": [
+      "thrill-seeker"
+     ]
+    },
+    {
+     "item": "Criminal: blows up at the slightest insult",
+     "verdict": "covered",
+     "by": [
+      "loose cannon"
+     ],
+     "note": "hot-blooded"
+    },
+    {
+     "item": "Criminal bond: seeks redemption / guilt over a fatal mistake",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "penitent"
+     ]
+    },
+    {
+     "item": "Criminal flaw: money over friends",
+     "verdict": "covered",
+     "by": [
+      "mercenary professional"
+     ]
+    },
+    {
+     "item": "Criminal flaw: flees when things go bad",
+     "verdict": "covered",
+     "by": [
+      "coward"
+     ]
+    },
+    {
+     "item": "Folk Hero: judges by deeds, helps anyone in trouble",
+     "verdict": "covered",
+     "by": [
+      "knight in shining armor"
+     ]
+    },
+    {
+     "item": "Folk Hero: persistent, follows through",
+     "verdict": "blend",
+     "by": [
+      "earnest rookie",
+      "tough survivor"
+     ],
+     "note": "the determinator"
+    },
+    {
+     "item": "Folk Hero: prefers action to thought",
+     "verdict": "covered",
+     "by": [
+      "hot-blooded"
+     ]
+    },
+    {
+     "item": "Folk Hero: misuses long words",
+     "verdict": "blend",
+     "by": [
+      "braggart",
+      "airhead"
+     ]
+    },
+    {
+     "item": "Folk Hero flaw: secret wish to rule",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "ambitious"
+     ]
+    },
+    {
+     "item": "Folk Hero flaw: slow to trust allies",
+     "verdict": "covered",
+     "by": [
+      "lone wolf"
+     ]
+    },
+    {
+     "item": "Noble: flatters everyone",
+     "verdict": "covered",
+     "by": [
+      "smooth talker"
+     ],
+     "note": "gentleman"
+    },
+    {
+     "item": "Noble: generous, loved by the common folk",
+     "verdict": "blend",
+     "by": [
+      "ojou-sama",
+      "sweetheart"
+     ],
+     "note": "gentleman + nice guy"
+    },
+    {
+     "item": "Noble: regal bearing, above the unwashed",
+     "verdict": "covered",
+     "by": [
+      "snob"
+     ]
+    },
+    {
+     "item": "Noble: obsessed with fashion and looks",
+     "verdict": "covered",
+     "by": [
+      "narcissist"
+     ]
+    },
+    {
+     "item": "Noble: won't get hands dirty",
+     "verdict": "covered",
+     "by": [
+      "spoiled rich"
+     ]
+    },
+    {
+     "item": "Noble: humble despite birth",
+     "verdict": "blend",
+     "by": [
+      "gentleman",
+      "nice guy"
+     ]
+    },
+    {
+     "item": "Noble: favour once lost is lost forever / vengeful threats",
+     "verdict": "covered",
+     "by": [
+      "vengeful"
+     ]
+    },
+    {
+     "item": "Noble ideal: noble obligation, responsibility",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "born leader"
+     ],
+     "note": "honor-bound"
+    },
+    {
+     "item": "Sage: polysyllabic words, explains patiently, speaks slowly to others",
+     "verdict": "covered",
+     "by": [
+      "know-it-all"
+     ]
+    },
+    {
+     "item": "Sage: loves a mystery, distracted by information",
+     "verdict": "blend",
+     "by": [
+      "nerd",
+      "genius"
+     ],
+     "note": "nearest miss: curiosity; see README"
+    },
+    {
+     "item": "Sage: weighs every side before judging",
+     "verdict": "blend",
+     "by": [
+      "the reliable one",
+      "zen master"
+     ]
+    },
+    {
+     "item": "Sage: socially awkward",
+     "verdict": "covered",
+     "by": [
+      "recluse"
+     ]
+    },
+    {
+     "item": "Sage ideal: beauty",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "aesthete"
+     ]
+    },
+    {
+     "item": "Sage ideal: logic over emotion",
+     "verdict": "covered",
+     "by": [
+      "kuudere"
+     ],
+     "note": "alias the spock"
+    },
+    {
+     "item": "Sage flaw: values a mystery over a civilisation",
+     "verdict": "covered",
+     "by": [
+      "mad scientist"
+     ]
+    },
+    {
+     "item": "Soldier: always polite and respectful",
+     "verdict": "covered",
+     "by": [
+      "gentleman"
+     ],
+     "note": "man only; yamato nadeshiko or by-the-book for any"
+    },
+    {
+     "item": "Soldier: haunted by memories of war",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "haunted veteran"
+     ]
+    },
+    {
+     "item": "Soldier: lost too many friends, slow to make new ones",
+     "verdict": "blend",
+     "by": [
+      "haunted veteran",
+      "lone wolf"
+     ]
+    },
+    {
+     "item": "Soldier: full of cautionary tales from the service",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "old hand"
+     ]
+    },
+    {
+     "item": "Soldier: stares down a hell hound without flinching",
+     "verdict": "covered",
+     "by": [
+      "cool guy"
+     ]
+    },
+    {
+     "item": "Soldier: enjoys being strong and breaking things",
+     "verdict": "covered",
+     "by": [
+      "dumb muscle"
+     ],
+     "note": "boisterous bruiser"
+    },
+    {
+     "item": "Soldier: crude sense of humour",
+     "verdict": "blend",
+     "by": [
+      "joker",
+      "lusty"
+     ],
+     "note": "joker is new"
+    },
+    {
+     "item": "Soldier flaw: obeys the law even when unjust",
+     "verdict": "covered",
+     "by": [
+      "by-the-book"
+     ]
+    },
+    {
+     "item": "Soldier flaw: cannot admit being wrong",
+     "verdict": "blend",
+     "by": [
+      "smug",
+      "the word stubborn"
+     ]
+    },
+    {
+     "item": "Soldier ideal: might (the strongest rule)",
+     "verdict": "blend",
+     "by": [
+      "bully",
+      "blood knight"
+     ]
+    },
+    {
+     "item": "Soldier ideal: live and let live",
+     "verdict": "covered",
+     "by": [
+      "laid-back"
+     ]
+    },
+    {
+     "item": "Charlatan: falls in and out of love easily",
+     "verdict": "covered",
+     "by": [
+      "casanova"
+     ],
+     "note": "kekkondere"
+    },
+    {
+     "item": "Charlatan: a joke for every occasion, especially the wrong one",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "joker"
+     ]
+    },
+    {
+     "item": "Charlatan: lies about almost everything",
+     "verdict": "blend",
+     "by": [
+      "smooth talker",
+      "braggart"
+     ],
+     "note": "usodere alias under two-faced"
+    },
+    {
+     "item": "Charlatan: sarcasm and insults are weapons",
+     "verdict": "covered",
+     "by": [
+      "deadpan snarker"
+     ]
+    },
+    {
+     "item": "Entertainer: a story for every situation / spreads gossip",
+     "verdict": "blend",
+     "by": [
+      "showman",
+      "genki"
+     ],
+     "note": "chatterbox; see README"
+    },
+    {
+     "item": "Entertainer: hopeless romantic",
+     "verdict": "covered",
+     "by": [
+      "kekkondere"
+     ]
+    },
+    {
+     "item": "Entertainer: nobody stays angry at me",
+     "verdict": "covered",
+     "by": [
+      "deredere"
+     ]
+    },
+    {
+     "item": "Entertainer: bitter if not the centre of attention",
+     "verdict": "covered",
+     "by": [
+      "showman"
+     ],
+     "note": "narcissist"
+    },
+    {
+     "item": "Entertainer: changes mood as fast as a song changes key",
+     "verdict": "covered",
+     "by": [
+      "mood swinger"
+     ]
+    },
+    {
+     "item": "Guild Artisan: anything worth doing is worth doing right",
+     "verdict": "covered",
+     "by": [
+      "perfectionist"
+     ]
+    },
+    {
+     "item": "Guild Artisan: snob about art",
+     "verdict": "blend",
+     "by": [
+      "aesthete",
+      "snob"
+     ]
+    },
+    {
+     "item": "Guild Artisan: wants to know how things work",
+     "verdict": "blend",
+     "by": [
+      "nerd",
+      "mad scientist"
+     ],
+     "note": "curiosity again"
+    },
+    {
+     "item": "Guild Artisan: rude to the lazy",
+     "verdict": "blend",
+     "by": [
+      "workaholic",
+      "blunt"
+     ]
+    },
+    {
+     "item": "Hermit: utterly serene",
+     "verdict": "covered",
+     "by": [
+      "zen master"
+     ]
+    },
+    {
+     "item": "Hermit: rarely speaks after long isolation",
+     "verdict": "covered",
+     "by": [
+      "recluse"
+     ]
+    },
+    {
+     "item": "Hermit: connects everything to a cosmic plan",
+     "verdict": "covered",
+     "by": [
+      "cloudcuckoolander"
+     ],
+     "note": "paranoid (alias conspiracy theorist)"
+    },
+    {
+     "item": "Hermit: oblivious to etiquette",
+     "verdict": "covered",
+     "by": [
+      "cloudcuckoolander"
+     ],
+     "note": "blunt"
+    },
+    {
+     "item": "Hermit: feels for all who suffer",
+     "verdict": "covered",
+     "by": [
+      "saint"
+     ]
+    },
+    {
+     "item": "Outlander: driven by wanderlust",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "free spirit"
+     ],
+     "note": "thrill-seeker"
+    },
+    {
+     "item": "Outlander: watches over friends like newborn pups",
+     "verdict": "covered",
+     "by": [
+      "silent protector"
+     ],
+     "note": "team mom/dad"
+    },
+    {
+     "item": "Outlander: no stock in wealth or manners",
+     "verdict": "blend",
+     "by": [
+      "blunt",
+      "wild barbarian"
+     ]
+    },
+    {
+     "item": "Outlander: more at ease with animals than people",
+     "verdict": "covered",
+     "by": [
+      "recluse"
+     ]
+    },
+    {
+     "item": "Sailor: friends can rely on me",
+     "verdict": "covered",
+     "by": [
+      "the reliable one"
+     ]
+    },
+    {
+     "item": "Sailor: work hard, play hard / a tavern brawl is a fine greeting",
+     "verdict": "covered",
+     "by": [
+      "boisterous bruiser"
+     ]
+    },
+    {
+     "item": "Sailor: never passes up a wager",
+     "verdict": "covered",
+     "by": [
+      "gambler"
+     ]
+    },
+    {
+     "item": "Sailor: stretches the truth for a good story",
+     "verdict": "covered",
+     "by": [
+      "braggart"
+     ]
+    },
+    {
+     "item": "Sailor: likes a job done, especially by someone else",
+     "verdict": "covered",
+     "by": [
+      "slacker"
+     ]
+    },
+    {
+     "item": "Urchin: hides scraps of food",
+     "verdict": "covered",
+     "by": [
+      "glutton"
+     ],
+     "note": "alias food hoarder; tough survivor"
+    },
+    {
+     "item": "Urchin: sleeps with back to the wall, thinks nice people hide evil intent",
+     "verdict": "covered",
+     "by": [
+      "paranoid"
+     ]
+    },
+    {
+     "item": "Urchin: bluntly says what others hint at",
+     "verdict": "covered",
+     "by": [
+      "blunt"
+     ]
+    },
+    {
+     "item": "Urchin: eats like a pig, no manners",
+     "verdict": "blend",
+     "by": [
+      "glutton",
+      "blunt"
+     ]
+    },
+    {
+     "item": "Background ideals: tradition (the old ways must be kept)",
+     "verdict": "blend",
+     "by": [
+      "honor-bound",
+      "curmudgeon"
+     ],
+     "note": "by-the-book"
+    },
+    {
+     "item": "Background ideals: greed / power / glory / retribution",
+     "verdict": "covered",
+     "by": [
+      "kanedere / control freak / proud warrior / vengeful"
+     ]
+    },
+    {
+     "item": "Background ideals: independence / freedom",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "free spirit"
+     ],
+     "note": "lone wolf"
+    },
+    {
+     "item": "Background ideals: redemption (good in everyone)",
+     "verdict": "covered",
+     "by": [
+      "idealist"
+     ]
+    }
+   ],
+   "tally": {
+    "new (one of the 13)": 11,
+    "blend": 19,
+    "covered": 54
+   }
+  },
+  {
+   "id": "ck3",
+   "name": "Crusader Kings 3 personality and coping traits",
+   "read": "memory; the wiki page failed to render to the fetcher; a web search confirmed Forgiving, Vengeful, Just, Arbitrary, Trusting, Paranoid, Content",
+   "items": [
+    {
+     "item": "Brave / Craven",
+     "verdict": "covered",
+     "by": [
+      "knight in shining armor / coward"
+     ],
+     "note": "pool traits too"
+    },
+    {
+     "item": "Calm / Wrathful",
+     "verdict": "covered",
+     "by": [
+      "zen master / loose cannon"
+     ]
+    },
+    {
+     "item": "Chaste / Lustful",
+     "verdict": "covered",
+     "by": [
+      "saint / lusty"
+     ]
+    },
+    {
+     "item": "Content / Ambitious",
+     "verdict": "covered",
+     "by": [
+      "laid-back / ambitious"
+     ],
+     "note": "ambitious is new"
+    },
+    {
+     "item": "Diligent / Lazy",
+     "verdict": "covered",
+     "by": [
+      "workaholic / slacker"
+     ]
+    },
+    {
+     "item": "Fickle / Stubborn",
+     "verdict": "blend",
+     "by": [
+      "mood swinger / honor-bound"
+     ],
+     "note": "both are pool trait words"
+    },
+    {
+     "item": "Forgiving / Vengeful",
+     "verdict": "covered",
+     "by": [
+      "sweetheart / vengeful"
+     ]
+    },
+    {
+     "item": "Generous / Greedy",
+     "verdict": "covered",
+     "by": [
+      "nice guy / miser"
+     ]
+    },
+    {
+     "item": "Gregarious / Shy",
+     "verdict": "covered",
+     "by": [
+      "genki / dandere"
+     ]
+    },
+    {
+     "item": "Honest / Deceitful",
+     "verdict": "covered",
+     "by": [
+      "blunt / two-faced"
+     ]
+    },
+    {
+     "item": "Humble / Arrogant",
+     "verdict": "covered",
+     "by": [
+      "nice guy / snob"
+     ]
+    },
+    {
+     "item": "Just / Arbitrary",
+     "verdict": "blend",
+     "by": [
+      "honor-bound",
+      "gentleman / mood swinger",
+      "kamidere"
+     ],
+     "note": "the whim-ruled lord"
+    },
+    {
+     "item": "Patient / Impatient",
+     "verdict": "covered",
+     "by": [
+      "zen master / hot-blooded"
+     ]
+    },
+    {
+     "item": "Temperate / Gluttonous",
+     "verdict": "blend",
+     "by": [
+      "disciplinarian",
+      "zen master / glutton"
+     ],
+     "note": "the ascetic"
+    },
+    {
+     "item": "Trusting / Paranoid",
+     "verdict": "covered",
+     "by": [
+      "innocent / paranoid"
+     ]
+    },
+    {
+     "item": "Zealous / Cynical",
+     "verdict": "covered",
+     "by": [
+      "zealot / cynic"
+     ]
+    },
+    {
+     "item": "Compassionate / Callous / Sadistic",
+     "verdict": "covered",
+     "by": [
+      "saint / heartless sellsword / sadist"
+     ],
+     "note": "ruthless pragmatist (new) for callous"
+    },
+    {
+     "item": "Eccentric",
+     "verdict": "covered",
+     "by": [
+      "cloudcuckoolander"
+     ]
+    },
+    {
+     "item": "Coping: Contrite, Flagellant",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "penitent"
+     ],
+     "note": "masochist for the flagellant's pain"
+    },
+    {
+     "item": "Coping: Drunkard, Hashishiyah",
+     "verdict": "covered",
+     "by": [
+      "drunkard"
+     ]
+    },
+    {
+     "item": "Coping: Rakish",
+     "verdict": "covered",
+     "by": [
+      "casanova"
+     ]
+    },
+    {
+     "item": "Coping: Reclusive",
+     "verdict": "covered",
+     "by": [
+      "recluse"
+     ]
+    },
+    {
+     "item": "Coping: Irritable",
+     "verdict": "covered",
+     "by": [
+      "grump"
+     ]
+    },
+    {
+     "item": "Coping: Profligate, Improvident",
+     "verdict": "covered",
+     "by": [
+      "spendthrift"
+     ]
+    },
+    {
+     "item": "Coping: Comfort Eater",
+     "verdict": "covered",
+     "by": [
+      "glutton"
+     ]
+    },
+    {
+     "item": "Coping: Journaller, Confider, Athletic, Inappetetic",
+     "verdict": "not a nature",
+     "note": "habits"
+    },
+    {
+     "item": "Lifestyle and commander traits",
+     "verdict": "not a nature",
+     "note": "skills and jobs"
+    }
+   ],
+   "tally": {
+    "covered": 21,
+    "blend": 3,
+    "new (one of the 13)": 1,
+    "not a nature": 2
+   }
+  },
+  {
+   "id": "rimworld",
+   "name": "RimWorld traits",
+   "read": "fetched: rimworldwiki.com/wiki/Traits",
+   "url": "https://rimworldwiki.com/wiki/Traits",
+   "items": [
+    {
+     "item": "Kind",
+     "verdict": "covered",
+     "by": [
+      "sweetheart"
+     ]
+    },
+    {
+     "item": "Abrasive",
+     "verdict": "covered",
+     "by": [
+      "blunt"
+     ],
+     "note": "jerk"
+    },
+    {
+     "item": "Psychopath: no empathy",
+     "verdict": "covered",
+     "by": [
+      "heartless sellsword"
+     ],
+     "note": "manipulator, affably evil"
+    },
+    {
+     "item": "Bloodlust",
+     "verdict": "covered",
+     "by": [
+      "blood knight"
+     ]
+    },
+    {
+     "item": "Masochist",
+     "verdict": "covered",
+     "by": [
+      "masochist"
+     ]
+    },
+    {
+     "item": "Ascetic: wants plain living",
+     "verdict": "blend",
+     "by": [
+      "disciplinarian",
+      "zen master"
+     ],
+     "note": "saint"
+    },
+    {
+     "item": "Greedy (needs a fine room)",
+     "verdict": "covered",
+     "by": [
+      "spoiled rich"
+     ],
+     "note": "miser"
+    },
+    {
+     "item": "Jealous: upset when others have more",
+     "verdict": "blend",
+     "by": [
+      "rival",
+      "sourpuss"
+     ],
+     "note": "rival is new; ATT Driven by Envy went to rival"
+    },
+    {
+     "item": "Pyromaniac",
+     "verdict": "covered",
+     "by": [
+      "psycho"
+     ],
+     "note": "a compulsion rather than a nature"
+    },
+    {
+     "item": "Gourmand",
+     "verdict": "covered",
+     "by": [
+      "glutton"
+     ]
+    },
+    {
+     "item": "Too smart",
+     "verdict": "covered",
+     "by": [
+      "genius"
+     ]
+    },
+    {
+     "item": "Tortured artist",
+     "verdict": "blend",
+     "by": [
+      "aesthete",
+      "shundere"
+     ]
+    },
+    {
+     "item": "Recluse",
+     "verdict": "covered",
+     "by": [
+      "recluse"
+     ]
+    },
+    {
+     "item": "Wimp",
+     "verdict": "covered",
+     "by": [
+      "coward"
+     ]
+    },
+    {
+     "item": "Industrious / Hard worker",
+     "verdict": "covered",
+     "by": [
+      "workaholic"
+     ]
+    },
+    {
+     "item": "Lazy / Slothful",
+     "verdict": "covered",
+     "by": [
+      "slacker"
+     ]
+    },
+    {
+     "item": "Sanguine / Optimist",
+     "verdict": "covered",
+     "by": [
+      "genki"
+     ],
+     "note": "idealist"
+    },
+    {
+     "item": "Pessimist / Depressive",
+     "verdict": "covered",
+     "by": [
+      "shundere"
+     ],
+     "note": "cynic"
+    },
+    {
+     "item": "Iron-willed / Steadfast",
+     "verdict": "covered",
+     "by": [
+      "the stoic"
+     ],
+     "note": "tough survivor"
+    },
+    {
+     "item": "Nervous / Volatile",
+     "verdict": "covered",
+     "by": [
+      "nervous wreck"
+     ],
+     "note": "mood swinger"
+    },
+    {
+     "item": "Neurotic",
+     "verdict": "blend",
+     "by": [
+      "nervous wreck",
+      "perfectionist"
+     ]
+    },
+    {
+     "item": "Teetotaler",
+     "verdict": "blend",
+     "by": [
+      "disciplinarian",
+      "zealot"
+     ],
+     "note": "the prude blend E-0467 kept"
+    },
+    {
+     "item": "Chemical fascination / interest",
+     "verdict": "covered",
+     "by": [
+      "drunkard"
+     ]
+    },
+    {
+     "item": "Joyous",
+     "verdict": "covered",
+     "by": [
+      "deredere"
+     ]
+    },
+    {
+     "item": "Disturbing (unsettling small talk)",
+     "verdict": "blend",
+     "by": [
+      "cloudcuckoolander",
+      "mysterious"
+     ]
+    },
+    {
+     "item": "Misandrist / Misogynist",
+     "verdict": "not a nature",
+     "note": "a prejudice, not a nature; jerk or snob carries it"
+    },
+    {
+     "item": "Night owl, Undergrounder, Nudist, Body modder/purist, Cannibal",
+     "verdict": "not a nature",
+     "note": "habits and stances"
+    },
+    {
+     "item": "Nimble, Brawler, Tough, Delicate, learners, beauty, psychic, immunity, speed, shooting",
+     "verdict": "not a nature",
+     "note": "body and skills"
+    }
+   ],
+   "tally": {
+    "covered": 19,
+    "blend": 6,
+    "not a nature": 3
+   }
+  },
+  {
+   "id": "darkest-dungeon",
+   "name": "Darkest Dungeon quirks, afflictions and virtues",
+   "read": "quirks fetched (darkestdungeon.wiki.gg/wiki/Quirks, as grouped by the fetcher); afflictions and virtues from memory",
+   "url": "https://darkestdungeon.wiki.gg/wiki/Quirks",
+   "items": [
+    {
+     "item": "Affliction: Fearful",
+     "verdict": "covered",
+     "by": [
+      "coward"
+     ]
+    },
+    {
+     "item": "Affliction: Paranoid",
+     "verdict": "covered",
+     "by": [
+      "paranoid"
+     ]
+    },
+    {
+     "item": "Affliction: Selfish",
+     "verdict": "covered",
+     "by": [
+      "jerk"
+     ],
+     "note": "miser"
+    },
+    {
+     "item": "Affliction: Masochistic",
+     "verdict": "covered",
+     "by": [
+      "masochist"
+     ]
+    },
+    {
+     "item": "Affliction: Abusive",
+     "verdict": "covered",
+     "by": [
+      "bully"
+     ]
+    },
+    {
+     "item": "Affliction: Hopeless",
+     "verdict": "covered",
+     "by": [
+      "shundere"
+     ],
+     "note": "death seeker"
+    },
+    {
+     "item": "Affliction: Irrational",
+     "verdict": "covered",
+     "by": [
+      "loose cannon"
+     ]
+    },
+    {
+     "item": "Virtue: Courageous / Stalwart / Focused / Powerful / Vigorous",
+     "verdict": "covered",
+     "by": [
+      "knight in shining armor / the stoic / consummate professional / proud warrior / hot-blooded"
+     ]
+    },
+    {
+     "item": "Quirk: God Fearing, Hagiomania",
+     "verdict": "covered",
+     "by": [
+      "zealot"
+     ]
+    },
+    {
+     "item": "Quirk: Flagellant",
+     "verdict": "blend",
+     "by": [
+      "penitent",
+      "masochist"
+     ],
+     "note": "penitent is new"
+    },
+    {
+     "item": "Quirk: Guilty Conscience",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "penitent"
+     ]
+    },
+    {
+     "item": "Quirk: Tippler, Dipsomania",
+     "verdict": "covered",
+     "by": [
+      "drunkard"
+     ]
+    },
+    {
+     "item": "Quirk: Gambler, Risktaker",
+     "verdict": "covered",
+     "by": [
+      "gambler"
+     ]
+    },
+    {
+     "item": "Quirk: Love Interest",
+     "verdict": "covered",
+     "by": [
+      "kekkondere"
+     ]
+    },
+    {
+     "item": "Quirk: Nymphomania, Hot to Trot, Deviant Tastes",
+     "verdict": "covered",
+     "by": [
+      "lusty"
+     ],
+     "note": "secret pervert"
+    },
+    {
+     "item": "Quirk: Fairweather Fighter",
+     "verdict": "covered",
+     "by": [
+      "paper tiger"
+     ]
+    },
+    {
+     "item": "Quirk: Daredevil",
+     "verdict": "covered",
+     "by": [
+      "thrill-seeker"
+     ]
+    },
+    {
+     "item": "Quirk: Perfectionist, Ablutomania, Germophobe",
+     "verdict": "covered",
+     "by": [
+      "perfectionist"
+     ],
+     "note": "alias neat freak"
+    },
+    {
+     "item": "Quirk: Calm, Steady, Resilient",
+     "verdict": "covered",
+     "by": [
+      "the stoic"
+     ],
+     "note": "zen master"
+    },
+    {
+     "item": "Quirk: Nervous, Unquiet Mind",
+     "verdict": "covered",
+     "by": [
+      "nervous wreck"
+     ],
+     "note": "haunted veteran (new)"
+    },
+    {
+     "item": "Quirk: Mercurial",
+     "verdict": "covered",
+     "by": [
+      "mood swinger"
+     ]
+    },
+    {
+     "item": "Quirk: Imposter Syndrome",
+     "verdict": "blend",
+     "by": [
+      "nervous wreck",
+      "earnest rookie"
+     ],
+     "note": "ATT Inferiority Superiority Complex = braggart + nervous wreck"
+    },
+    {
+     "item": "Quirk: Kleptomaniac",
+     "verdict": "covered",
+     "by": [
+      "rogue"
+     ]
+    },
+    {
+     "item": "Quirk: Curious",
+     "verdict": "blend",
+     "by": [
+      "nerd",
+      "thrill-seeker"
+     ],
+     "note": "curiosity; see README"
+    },
+    {
+     "item": "Quirk: Bloodthirsty",
+     "verdict": "covered",
+     "by": [
+      "blood knight"
+     ]
+    },
+    {
+     "item": "Quirk: Egomania",
+     "verdict": "covered",
+     "by": [
+      "narcissist"
+     ]
+    },
+    {
+     "item": "Quirk: Plutomania",
+     "verdict": "covered",
+     "by": [
+      "miser"
+     ]
+    },
+    {
+     "item": "Quirk: Sitiomania",
+     "verdict": "covered",
+     "by": [
+      "glutton"
+     ]
+    },
+    {
+     "item": "Quirk: Compulsive",
+     "verdict": "covered",
+     "by": [
+      "obsessive"
+     ]
+    },
+    {
+     "item": "Quirk: Dark Temptation, Demonomania, Necromania",
+     "verdict": "blend",
+     "by": [
+      "chuunibyou",
+      "obsessive"
+     ],
+     "note": "drawn to the forbidden; part hobby"
+    },
+    {
+     "item": "Quirk: Faithless",
+     "verdict": "covered",
+     "by": [
+      "cynic"
+     ]
+    },
+    {
+     "item": "Quirk: Known Cheat",
+     "verdict": "covered",
+     "by": [
+      "rogue"
+     ]
+    },
+    {
+     "item": "Phobias, region quirks, combat and stat quirks",
+     "verdict": "not a nature",
+     "note": "fears of a place or foe, skills"
+    }
+   ],
+   "tally": {
+    "covered": 27,
+    "blend": 4,
+    "new (one of the 13)": 1,
+    "not a nature": 1
+   }
+  },
+  {
+   "id": "battle-brothers",
+   "name": "Battle Brothers character traits",
+   "read": "memory (the Fandom wiki returned 402 and raiderking 403)",
+   "items": [
+    {
+     "item": "Brave, Fearless",
+     "verdict": "covered",
+     "by": [
+      "knight in shining armor"
+     ],
+     "note": "cool guy"
+    },
+    {
+     "item": "Craven, Dastard, Fainthearted, Weasel",
+     "verdict": "covered",
+     "by": [
+      "coward"
+     ]
+    },
+    {
+     "item": "Bloodthirsty",
+     "verdict": "covered",
+     "by": [
+      "blood knight"
+     ]
+    },
+    {
+     "item": "Brute",
+     "verdict": "covered",
+     "by": [
+      "dumb muscle"
+     ]
+    },
+    {
+     "item": "Cocky",
+     "verdict": "covered",
+     "by": [
+      "braggart"
+     ],
+     "note": "smug"
+    },
+    {
+     "item": "Determined",
+     "verdict": "blend",
+     "by": [
+      "earnest rookie",
+      "tough survivor"
+     ]
+    },
+    {
+     "item": "Deathwish",
+     "verdict": "covered",
+     "by": [
+      "death seeker"
+     ]
+    },
+    {
+     "item": "Loyal",
+     "verdict": "covered",
+     "by": [
+      "loyal retainer"
+     ]
+    },
+    {
+     "item": "Disloyal",
+     "verdict": "covered",
+     "by": [
+      "opportunist"
+     ]
+    },
+    {
+     "item": "Drunkard",
+     "verdict": "covered",
+     "by": [
+      "drunkard"
+     ]
+    },
+    {
+     "item": "Gluttonous",
+     "verdict": "covered",
+     "by": [
+      "glutton"
+     ]
+    },
+    {
+     "item": "Greedy",
+     "verdict": "covered",
+     "by": [
+      "mercenary professional"
+     ]
+    },
+    {
+     "item": "Optimist / Pessimist",
+     "verdict": "covered",
+     "by": [
+      "idealist / cynic"
+     ]
+    },
+    {
+     "item": "Paranoid",
+     "verdict": "covered",
+     "by": [
+      "paranoid"
+     ]
+    },
+    {
+     "item": "Superstitious",
+     "verdict": "covered",
+     "by": [
+      "superstitious"
+     ]
+    },
+    {
+     "item": "Irrational, Impatient",
+     "verdict": "covered",
+     "by": [
+      "loose cannon"
+     ],
+     "note": "hot-blooded"
+    },
+    {
+     "item": "Hesitant, Insecure",
+     "verdict": "covered",
+     "by": [
+      "nervous wreck"
+     ],
+     "note": "shrinking violet"
+    },
+    {
+     "item": "Spartan",
+     "verdict": "blend",
+     "by": [
+      "disciplinarian",
+      "zen master"
+     ]
+    },
+    {
+     "item": "Team Player",
+     "verdict": "covered",
+     "by": [
+      "the reliable one"
+     ]
+    },
+    {
+     "item": "Hate for / Fear of greenskins, undead, beasts",
+     "verdict": "not a nature",
+     "note": "about one foe"
+    },
+    {
+     "item": "Clumsy, Lucky, Bright, Dumb",
+     "verdict": "covered",
+     "by": [
+      "klutz / gambler / genius / airhead"
+     ]
+    },
+    {
+     "item": "Huge, Tiny, Fat, Athletic, Iron Jaw, Iron Lungs, Asthmatic, Quick, Strong, Sure Footing, Night Blind, Night Owl, Short Sighted, Eagle Eyes",
+     "verdict": "not a nature",
+     "note": "body"
+    }
+   ],
+   "tally": {
+    "covered": 18,
+    "blend": 2,
+    "not a nature": 2
+   }
+  },
+  {
+   "id": "anime-dere",
+   "name": "Current anime archetype and dere lists, and post-2013 internet character types",
+   "read": "fetched: whatnerd.com 16 most common anime archetypes; pedestrian.tv internet boyfriend types; search snippets from CBR, Lingopie, Trojan Times, the Dere Types wiki. tvtropes.org itself not tried (403 in E-0215 and E-0467); the dere names beyond those pages from memory",
+   "url": "https://whatnerd.com/most-common-anime-character-archetypes-explaine",
+   "items": [
+    {
+     "item": "Genius",
+     "verdict": "covered",
+     "by": [
+      "genius"
+     ]
+    },
+    {
+     "item": "Hard worker",
+     "verdict": "covered",
+     "by": [
+      "workaholic"
+     ]
+    },
+    {
+     "item": "Quiet and mysterious",
+     "verdict": "covered",
+     "by": [
+      "mysterious"
+     ]
+    },
+    {
+     "item": "No brains, all brawn",
+     "verdict": "covered",
+     "by": [
+      "dumb muscle"
+     ]
+    },
+    {
+     "item": "Lucky one",
+     "verdict": "not a nature",
+     "note": "luck is not a nature; airhead covers the blunder-through"
+    },
+    {
+     "item": "Fraud",
+     "verdict": "covered",
+     "by": [
+      "braggart"
+     ],
+     "note": "paper tiger"
+    },
+    {
+     "item": "Good demon",
+     "verdict": "not a nature",
+     "note": "species; deredere or sweetheart carries the nature"
+    },
+    {
+     "item": "Antihero",
+     "verdict": "blend",
+     "by": [
+      "jaded",
+      "ruthless pragmatist"
+     ],
+     "note": "lone wolf + bad boy (ATT Byronic Hero); ruthless pragmatist is new"
+    },
+    {
+     "item": "Hero with a dark past",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "haunted veteran"
+     ],
+     "note": "the past is bio; penitent for the guilty kind"
+    },
+    {
+     "item": "Yandere",
+     "verdict": "covered",
+     "by": [
+      "yandere"
+     ]
+    },
+    {
+     "item": "Sadodere",
+     "verdict": "blend",
+     "by": [
+      "sadist",
+      "tsundere"
+     ]
+    },
+    {
+     "item": "Mayadere: enemy who falls for the hero and switches sides",
+     "verdict": "blend",
+     "by": [
+      "femme fatale",
+      "kekkondere"
+     ],
+     "note": "mostly a story arc"
+    },
+    {
+     "item": "Tsundere",
+     "verdict": "covered",
+     "by": [
+      "tsundere"
+     ]
+    },
+    {
+     "item": "Himedere",
+     "verdict": "covered",
+     "by": [
+      "himedere"
+     ]
+    },
+    {
+     "item": "Kamidere",
+     "verdict": "covered",
+     "by": [
+      "kamidere"
+     ]
+    },
+    {
+     "item": "Dandere",
+     "verdict": "covered",
+     "by": [
+      "dandere"
+     ]
+    },
+    {
+     "item": "Kuudere, Deredere, Hinedere, Oujidere, Kanedere, Shundere, Nemuidere, Hajidere, Yottadere, Kekkondere, Undere, Bodere, Dorodere, Usodere, Bakadere, Hiyakasudere",
+     "verdict": "covered",
+     "note": "each is a live archetype or an alias of one"
+    },
+    {
+     "item": "Goudere: does anything for the beloved, overbearing",
+     "verdict": "blend",
+     "by": [
+      "yandere",
+      "team mom/dad"
+     ],
+     "note": "the alias under earnest rookie is misfiled, as E-0467 said"
+    },
+    {
+     "item": "Utsudere: depressed",
+     "verdict": "covered",
+     "by": [
+      "shundere"
+     ]
+    },
+    {
+     "item": "Erodere",
+     "verdict": "covered",
+     "by": [
+      "secret pervert"
+     ],
+     "note": "lusty"
+    },
+    {
+     "item": "Kichidere / Yangire",
+     "verdict": "covered",
+     "by": [
+      "psycho"
+     ]
+    },
+    {
+     "item": "Thugdere",
+     "verdict": "blend",
+     "by": [
+      "delinquent",
+      "hajidere"
+     ]
+    },
+    {
+     "item": "Kouhai / Senpai / Imouto",
+     "verdict": "not a nature",
+     "note": "age roles; earnest rookie, onee-san, smug tease carry the natures"
+    },
+    {
+     "item": "Ore-sama",
+     "verdict": "covered",
+     "by": [
+      "kamidere"
+     ],
+     "note": "narcissist"
+    },
+    {
+     "item": "Student council president",
+     "verdict": "blend",
+     "by": [
+      "born leader",
+      "disciplinarian"
+     ],
+     "note": "a job; born leader is new"
+    },
+    {
+     "item": "Golden retriever (boyfriend)",
+     "verdict": "covered",
+     "by": [
+      "inudere"
+     ],
+     "note": "deredere"
+    },
+    {
+     "item": "Black cat",
+     "verdict": "covered",
+     "by": [
+      "lone wolf"
+     ],
+     "note": "kuudere"
+    },
+    {
+     "item": "Himbo / Beefcake",
+     "verdict": "covered",
+     "by": [
+      "himbo"
+     ],
+     "note": "gentle giant"
+    },
+    {
+     "item": "Softboi / performative male",
+     "verdict": "blend",
+     "by": [
+      "smooth talker",
+      "aesthete"
+     ]
+    },
+    {
+     "item": "Zaddy / silver fox",
+     "verdict": "covered",
+     "by": [
+      "daddy"
+     ]
+    },
+    {
+     "item": "Cinnamon roll",
+     "verdict": "covered",
+     "by": [
+      "sweetheart"
+     ],
+     "note": "innocent"
+    },
+    {
+     "item": "Sunshine / grumpy pairing",
+     "verdict": "covered",
+     "by": [
+      "deredere / grump"
+     ],
+     "note": "alias sunshine"
+    },
+    {
+     "item": "Gremlin: small chaos agent",
+     "verdict": "blend",
+     "by": [
+      "trickster",
+      "loose cannon"
+     ]
+    },
+    {
+     "item": "Wet cat / woobie: miserable but lovable",
+     "verdict": "blend",
+     "by": [
+      "shundere",
+      "klutz"
+     ]
+    },
+    {
+     "item": "Main character syndrome",
+     "verdict": "covered",
+     "by": [
+      "chuunibyou hero"
+     ],
+     "note": "narcissist"
+    },
+    {
+     "item": "Pick-me / people-pleaser",
+     "verdict": "covered",
+     "by": [
+      "doormat"
+     ],
+     "note": "flatterer"
+    }
+   ],
+   "tally": {
+    "covered": 23,
+    "not a nature": 3,
+    "blend": 9,
+    "new (one of the 13)": 1
+   }
+  },
+  {
+   "id": "casts",
+   "name": "Casts the sweep did not map: Disco Elysium, Hades 1 and 2, Honkai: Star Rail, Final Fantasy XIV, Fire Emblem Engage",
+   "read": "memory (no character pages fetched)",
+   "items": [
+    {
+     "item": "DE Harry: Superstar cop",
+     "verdict": "covered",
+     "by": [
+      "showman"
+     ],
+     "note": "narcissist"
+    },
+    {
+     "item": "DE Harry: Apocalypse cop",
+     "verdict": "blend",
+     "by": [
+      "paranoid",
+      "superstitious"
+     ]
+    },
+    {
+     "item": "DE Harry: Sorry cop",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "penitent"
+     ],
+     "note": "doormat"
+    },
+    {
+     "item": "DE Harry: Boring cop",
+     "verdict": "covered",
+     "by": [
+      "by-the-book"
+     ],
+     "note": "the reliable one"
+    },
+    {
+     "item": "DE Harry: Hobocop",
+     "verdict": "blend",
+     "by": [
+      "freeloader",
+      "tough survivor"
+     ]
+    },
+    {
+     "item": "DE Harry: Art cop",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "aesthete"
+     ]
+    },
+    {
+     "item": "DE Kim Kitsuragi",
+     "verdict": "covered",
+     "by": [
+      "consummate professional"
+     ],
+     "note": "the stoic"
+    },
+    {
+     "item": "DE Klaasje",
+     "verdict": "blend",
+     "by": [
+      "femme fatale",
+      "mysterious"
+     ]
+    },
+    {
+     "item": "DE Evrart Claire",
+     "verdict": "covered",
+     "by": [
+      "affably evil"
+     ],
+     "note": "schemer"
+    },
+    {
+     "item": "DE Titus Hardie",
+     "verdict": "covered",
+     "by": [
+      "boisterous bruiser"
+     ],
+     "note": "delinquent"
+    },
+    {
+     "item": "DE Garte",
+     "verdict": "covered",
+     "by": [
+      "grump"
+     ]
+    },
+    {
+     "item": "DE Measurehead",
+     "verdict": "blend",
+     "by": [
+      "zealot",
+      "dumb muscle"
+     ]
+    },
+    {
+     "item": "DE Ruby",
+     "verdict": "blend",
+     "by": [
+      "paranoid",
+      "lone wolf"
+     ]
+    },
+    {
+     "item": "DE Idiot Doom Spiral",
+     "verdict": "blend",
+     "by": [
+      "shundere",
+      "drunkard"
+     ]
+    },
+    {
+     "item": "DE Lena",
+     "verdict": "blend",
+     "by": [
+      "cloudcuckoolander",
+      "sweetheart"
+     ]
+    },
+    {
+     "item": "DE Trant Heidelstam",
+     "verdict": "covered",
+     "by": [
+      "know-it-all"
+     ]
+    },
+    {
+     "item": "DE René Arnoux",
+     "verdict": "blend",
+     "by": [
+      "curmudgeon",
+      "haunted veteran"
+     ],
+     "note": "haunted veteran is new"
+    },
+    {
+     "item": "DE skill voices: Electrochemistry, Inland Empire, Half Light, Authority, Suggestion, Drama, Rhetoric, Logic, Volition, Conceptualization, Savoir Faire, Physical Instrument",
+     "verdict": "covered",
+     "note": "lusty, cloudcuckoolander, paranoid, control freak, smooth talker, showman, know-it-all, kuudere, the stoic, aesthete (new), cool guy, dumb muscle"
+    },
+    {
+     "item": "Hades Zagreus: cheerful, defiant prince",
+     "verdict": "blend",
+     "by": [
+      "hot-blooded",
+      "smug tease"
+     ]
+    },
+    {
+     "item": "Hades: Hades himself",
+     "verdict": "blend",
+     "by": [
+      "control freak",
+      "grump"
+     ]
+    },
+    {
+     "item": "Hades Nyx",
+     "verdict": "blend",
+     "by": [
+      "mysterious",
+      "zen master"
+     ]
+    },
+    {
+     "item": "Hades Thanatos",
+     "verdict": "covered",
+     "by": [
+      "the stoic"
+     ],
+     "note": "kuudere"
+    },
+    {
+     "item": "Hades Megaera",
+     "verdict": "blend",
+     "by": [
+      "tsundere",
+      "sadist"
+     ]
+    },
+    {
+     "item": "Hades Achilles",
+     "verdict": "blend",
+     "by": [
+      "old hand",
+      "penitent"
+     ],
+     "note": "both new"
+    },
+    {
+     "item": "Hades Orpheus",
+     "verdict": "blend",
+     "by": [
+      "aesthete",
+      "shundere"
+     ]
+    },
+    {
+     "item": "Hades Sisyphus: cheerful under endless punishment",
+     "verdict": "blend",
+     "by": [
+      "laid-back",
+      "tough survivor"
+     ]
+    },
+    {
+     "item": "Hades Skelly",
+     "verdict": "blend",
+     "by": [
+      "joker",
+      "chuunibyou"
+     ]
+    },
+    {
+     "item": "Hades Hypnos",
+     "verdict": "blend",
+     "by": [
+      "nemuidere",
+      "joker"
+     ]
+    },
+    {
+     "item": "Hades Dusa",
+     "verdict": "blend",
+     "by": [
+      "workaholic",
+      "hajidere"
+     ]
+    },
+    {
+     "item": "Hades Theseus / Asterius",
+     "verdict": "covered",
+     "by": [
+      "braggart / loyal retainer"
+     ]
+    },
+    {
+     "item": "Hades Dionysus",
+     "verdict": "blend",
+     "by": [
+      "laid-back",
+      "drunkard"
+     ]
+    },
+    {
+     "item": "Hades 2 Nemesis",
+     "verdict": "blend",
+     "by": [
+      "rival",
+      "vengeful"
+     ]
+    },
+    {
+     "item": "Hades 2 Schelemeus",
+     "verdict": "blend",
+     "by": [
+      "old hand",
+      "boisterous bruiser"
+     ]
+    },
+    {
+     "item": "Hades 2 Odysseus",
+     "verdict": "blend",
+     "by": [
+      "schemer",
+      "old hand"
+     ]
+    },
+    {
+     "item": "Hades 2 Eris",
+     "verdict": "blend",
+     "by": [
+      "trickster",
+      "psycho"
+     ]
+    },
+    {
+     "item": "Hades 2 Dora",
+     "verdict": "blend",
+     "by": [
+      "shundere",
+      "smug tease"
+     ]
+    },
+    {
+     "item": "HSR March 7th",
+     "verdict": "blend",
+     "by": [
+      "genki",
+      "airhead"
+     ]
+    },
+    {
+     "item": "HSR Dan Heng",
+     "verdict": "covered",
+     "by": [
+      "kuudere"
+     ]
+    },
+    {
+     "item": "HSR Himeko / Welt",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "old hand"
+     ],
+     "note": "onee-san / gentleman"
+    },
+    {
+     "item": "HSR Kafka",
+     "verdict": "blend",
+     "by": [
+      "affably evil",
+      "onee-san"
+     ]
+    },
+    {
+     "item": "HSR Silver Wolf",
+     "verdict": "blend",
+     "by": [
+      "smug tease",
+      "nerd"
+     ]
+    },
+    {
+     "item": "HSR Blade",
+     "verdict": "blend",
+     "by": [
+      "death seeker",
+      "vengeful"
+     ]
+    },
+    {
+     "item": "HSR Jing Yuan",
+     "verdict": "blend",
+     "by": [
+      "slacker",
+      "genius"
+     ],
+     "note": "alias lazy genius"
+    },
+    {
+     "item": "HSR Bronya",
+     "verdict": "blend",
+     "by": [
+      "born leader",
+      "by-the-book"
+     ]
+    },
+    {
+     "item": "HSR Herta / Dr. Ratio",
+     "verdict": "blend",
+     "by": [
+      "genius",
+      "snob"
+     ]
+    },
+    {
+     "item": "HSR Ruan Mei",
+     "verdict": "blend",
+     "by": [
+      "mad scientist",
+      "aesthete"
+     ]
+    },
+    {
+     "item": "HSR Aventurine",
+     "verdict": "blend",
+     "by": [
+      "gambler",
+      "stepford smiler"
+     ]
+    },
+    {
+     "item": "HSR Jingliu / Acheron",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "haunted veteran"
+     ],
+     "note": "ice queen / mysterious"
+    },
+    {
+     "item": "HSR Sparkle",
+     "verdict": "blend",
+     "by": [
+      "trickster",
+      "psycho"
+     ]
+    },
+    {
+     "item": "HSR Sunday",
+     "verdict": "blend",
+     "by": [
+      "knight templar",
+      "control freak"
+     ]
+    },
+    {
+     "item": "HSR Argenti",
+     "verdict": "blend",
+     "by": [
+      "aesthete",
+      "knight in shining armor"
+     ]
+    },
+    {
+     "item": "HSR Huohuo",
+     "verdict": "blend",
+     "by": [
+      "nervous wreck",
+      "reluctant hero"
+     ]
+    },
+    {
+     "item": "HSR Firefly",
+     "verdict": "blend",
+     "by": [
+      "sweetheart",
+      "tough survivor"
+     ]
+    },
+    {
+     "item": "HSR Feixiao / Mydei",
+     "verdict": "blend",
+     "by": [
+      "born leader",
+      "blood knight"
+     ]
+    },
+    {
+     "item": "HSR Phainon",
+     "verdict": "blend",
+     "by": [
+      "idealist",
+      "reluctant hero"
+     ]
+    },
+    {
+     "item": "FFXIV Alphinaud",
+     "verdict": "blend",
+     "by": [
+      "know-it-all",
+      "idealist"
+     ]
+    },
+    {
+     "item": "FFXIV Alisaie",
+     "verdict": "blend",
+     "by": [
+      "tsundere",
+      "hot-blooded"
+     ]
+    },
+    {
+     "item": "FFXIV Y'shtola",
+     "verdict": "blend",
+     "by": [
+      "kuudere",
+      "blunt"
+     ]
+    },
+    {
+     "item": "FFXIV Thancred",
+     "verdict": "blend",
+     "by": [
+      "rogue",
+      "penitent"
+     ]
+    },
+    {
+     "item": "FFXIV Estinien",
+     "verdict": "blend",
+     "by": [
+      "lone wolf",
+      "haunted veteran"
+     ]
+    },
+    {
+     "item": "FFXIV G'raha Tia",
+     "verdict": "blend",
+     "by": [
+      "hero worshipper",
+      "nerd"
+     ]
+    },
+    {
+     "item": "FFXIV Haurchefant",
+     "verdict": "blend",
+     "by": [
+      "knight in shining armor",
+      "deredere"
+     ]
+    },
+    {
+     "item": "FFXIV Aymeric / Raubahn / Merlwyb",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "born leader"
+     ]
+    },
+    {
+     "item": "FFXIV Gosetsu",
+     "verdict": "blend",
+     "by": [
+      "loyal retainer",
+      "old hand"
+     ]
+    },
+    {
+     "item": "FFXIV Zenos: lives for one worthy foe",
+     "verdict": "blend",
+     "by": [
+      "blood knight",
+      "rival"
+     ]
+    },
+    {
+     "item": "FFXIV Emet-Selch",
+     "verdict": "blend",
+     "by": [
+      "jaded",
+      "snob"
+     ]
+    },
+    {
+     "item": "FFXIV Fandaniel: wants everything to end",
+     "verdict": "blend",
+     "by": [
+      "psycho",
+      "death seeker"
+     ],
+     "note": "cynic"
+    },
+    {
+     "item": "FFXIV Elidibus",
+     "verdict": "blend",
+     "by": [
+      "zealot",
+      "blind loyalist"
+     ]
+    },
+    {
+     "item": "FFXIV Tataru",
+     "verdict": "blend",
+     "by": [
+      "workaholic",
+      "team mom/dad"
+     ]
+    },
+    {
+     "item": "FFXIV Wuk Lamat",
+     "verdict": "blend",
+     "by": [
+      "earnest rookie",
+      "born leader"
+     ]
+    },
+    {
+     "item": "FFXIV Zoraal Ja",
+     "verdict": "blend",
+     "by": [
+      "ambitious",
+      "chuunibyou"
+     ]
+    },
+    {
+     "item": "FFXIV Nero",
+     "verdict": "blend",
+     "by": [
+      "rival",
+      "smug"
+     ]
+    },
+    {
+     "item": "FFXIV Cid",
+     "verdict": "covered",
+     "by": [
+      "mad scientist"
+     ]
+    },
+    {
+     "item": "FE Engage Alear",
+     "verdict": "blend",
+     "by": [
+      "earnest rookie",
+      "deredere"
+     ]
+    },
+    {
+     "item": "FE Engage Vander / Zelkov / Mauvier",
+     "verdict": "covered",
+     "by": [
+      "loyal retainer"
+     ],
+     "note": "Mauvier + penitent"
+    },
+    {
+     "item": "FE Engage Céline",
+     "verdict": "blend",
+     "by": [
+      "ojou-sama",
+      "perfectionist"
+     ]
+    },
+    {
+     "item": "FE Engage Alfred / Etie",
+     "verdict": "blend",
+     "by": [
+      "hot-blooded",
+      "workaholic"
+     ]
+    },
+    {
+     "item": "FE Engage Boucheron / Louis",
+     "verdict": "covered",
+     "by": [
+      "gentle giant"
+     ]
+    },
+    {
+     "item": "FE Engage Chloé",
+     "verdict": "blend",
+     "by": [
+      "yamato nadeshiko",
+      "idealist"
+     ]
+    },
+    {
+     "item": "FE Engage Jade",
+     "verdict": "blend",
+     "by": [
+      "deadpan snarker",
+      "kuudere"
+     ]
+    },
+    {
+     "item": "FE Engage Lapis",
+     "verdict": "covered",
+     "by": [
+      "blunt"
+     ]
+    },
+    {
+     "item": "FE Engage Alcryst: insecure, idolises his brother",
+     "verdict": "blend",
+     "by": [
+      "shrinking violet",
+      "hero worshipper"
+     ]
+    },
+    {
+     "item": "FE Engage Yunaka",
+     "verdict": "blend",
+     "by": [
+      "trickster",
+      "stepford smiler"
+     ]
+    },
+    {
+     "item": "FE Engage Hortensia",
+     "verdict": "covered",
+     "by": [
+      "spoiled rich"
+     ]
+    },
+    {
+     "item": "FE Engage Panette: sweet until the battle rage",
+     "verdict": "blend",
+     "by": [
+      "sweetheart",
+      "wild barbarian"
+     ]
+    },
+    {
+     "item": "FE Engage Fogado / Timerra",
+     "verdict": "new (one of the 13)",
+     "by": [
+      "free spirit"
+     ],
+     "note": "laid-back, genki"
+    },
+    {
+     "item": "FE Engage Rosado",
+     "verdict": "covered",
+     "by": [
+      "narcissist"
+     ]
+    },
+    {
+     "item": "FE Engage Saphir",
+     "verdict": "covered",
+     "by": [
+      "blood knight"
+     ]
+    },
+    {
+     "item": "FE Engage Ivy",
+     "verdict": "blend",
+     "by": [
+      "shundere",
+      "kuudere"
+     ]
+    },
+    {
+     "item": "FE Engage Kagetsu",
+     "verdict": "blend",
+     "by": [
+      "earnest rookie",
+      "rival"
+     ]
+    },
+    {
+     "item": "FE Engage Veyle: split personality",
+     "verdict": "not a nature",
+     "note": "a condition; sweetheart for the main self, mood swinger + two-faced for the flip"
+    }
+   ],
+   "tally": {
+    "covered": 18,
+    "blend": 66,
+    "new (one of the 13)": 6,
+    "not a nature": 1
+   }
+  }
+ ],
+ "nearestMisses": [
+  {
+   "candidate": "curious / inquisitive",
+   "sources": [
+    "Enneagram 5",
+    "Jung Sage and Explorer",
+    "Darkest Dungeon Curious",
+    "D&D Sage and Guild Artisan",
+    "ATT Constantly Curious"
+   ],
+   "verdict": "blend",
+   "by": [
+    "nerd + thrill-seeker (the explorer-scholar)",
+    "nerd + genius (the investigator)",
+    "innocent + nerd (wide-eyed; E-0467's call)"
+   ],
+   "why": "nerd's meaning is a love of knowing, aimed at one thing; any of these pairs, or nerd + the word curious, writes the nosy question-asker. Five sources is strong evidence for the nature, so this is the closest to a gap. It stays a blend because nerd's core (loves knowing, gushes) is curiosity aimed narrowly; the AI widens it with a second archetype or one word."
+  },
+  {
+   "candidate": "peacemaker / mediator",
+   "sources": [
+    "Enneagram 9",
+    "D&D Acolyte",
+    "Persona Temperance"
+   ],
+   "verdict": "blend",
+   "by": [
+    "sweetheart + zen master",
+    "team mom/dad + laid-back",
+    "doormat + laid-back (peace at any price)"
+   ],
+   "why": "kind to everyone plus serene and patient is the mediator; team mom/dad already keeps the group together."
+  },
+  {
+   "candidate": "chatterbox / gossip",
+   "sources": [
+    "Theophrastus Garrulous Man, Bore, Newsmonger",
+    "D&D Entertainer",
+    "ATT Motor Mouth, Gossipy Hens"
+   ],
+   "verdict": "ruled out earlier",
+   "why": "E-0215 cut gossip as a habit; E-0467 kept that. A manner of talking, not a nature: genki, deredere or know-it-all with the word talkative writes it. Raised again only because three Theophrastus sketches need it; it is the designer's call, not a hole."
+  },
+  {
+   "candidate": "ascetic / spartan",
+   "sources": [
+    "RimWorld Ascetic",
+    "Battle Brothers Spartan",
+    "CK3 Temperate"
+   ],
+   "verdict": "blend",
+   "by": [
+    "disciplinarian + zen master",
+    "saint"
+   ],
+   "why": "severe with themselves plus serene."
+  },
+  {
+   "candidate": "insecure / imposter",
+   "sources": [
+    "Darkest Dungeon Imposter Syndrome",
+    "Battle Brothers Insecure",
+    "FE Engage Alcryst"
+   ],
+   "verdict": "blend",
+   "by": [
+    "nervous wreck + earnest rookie",
+    "shrinking violet + perfectionist"
+   ],
+   "why": "E-0467 already blended Inferiority Superiority Complex (braggart + nervous wreck)."
+  },
+  {
+   "candidate": "envious",
+   "sources": [
+    "RimWorld Jealous",
+    "Enneagram 4 average",
+    "ATT Driven by Envy"
+   ],
+   "verdict": "covered once rival exists",
+   "by": [
+    "rival + sourpuss",
+    "yandere for a lover"
+   ],
+   "why": "rival takes Driven by Envy."
+  },
+  {
+   "candidate": "pacifist",
+   "sources": [
+    "Enneagram 9",
+    "HSR Huohuo, Phainon",
+    "ATT Actual Pacifist"
+   ],
+   "verdict": "covered once reluctant hero exists",
+   "by": [
+    "reluctant hero + saint"
+   ],
+   "why": "E-0467 sent the pacifist tropes to reluctant hero."
+  },
+  {
+   "candidate": "hopeless romantic",
+   "sources": [
+    "Commedia Innamorati",
+    "Jung Lover",
+    "D&D Entertainer",
+    "Persona Lovers"
+   ],
+   "verdict": "covered",
+   "by": [
+    "kekkondere",
+    "kekkondere + idealist"
+   ],
+   "why": "falls hard and fast and plans the wedding is the hopeless romantic."
+  },
+  {
+   "candidate": "fatalist",
+   "sources": [
+    "Persona Fortune",
+    "ATT The Fatalist"
+   ],
+   "verdict": "blend",
+   "by": [
+    "zen master + superstitious"
+   ],
+   "why": "E-0467 already proposes dropping the fatalist alias from death seeker."
+  },
+  {
+   "candidate": "everyman / salt of the earth",
+   "sources": [
+    "Jung Everyman",
+    "Commedia Gianduja"
+   ],
+   "verdict": "blend",
+   "by": [
+    "nice guy + the reliable one"
+   ],
+   "why": "E-0467's call for The Everyman; ordinary is mostly an absence of a quirk."
+  }
+ ],
+ "gaps": [],
+ "duplicateFlags": [
+  {
+   "new": "blind loyalist",
+   "overlaps": "loyal retainer + by-the-book",
+   "strength": "high",
+   "why": "\"Devoted unto death to the one they serve\" plus \"follows orders to the letter and buries their own wants\" is very nearly \"the boss's word is their conscience\". E-0467 said loyal retainer keeps its own honour, but its meaning text does not say so. Either add it (the designer named it, and one archetype is surer than a pair), or rewrite loyal retainer's meaning to say it keeps its own judgement, so the two read apart."
+  },
+  {
+   "new": "ruthless pragmatist",
+   "overlaps": "heartless sellsword + consummate professional",
+   "strength": "high",
+   "why": "Cold, does the job, nothing else counts. The only difference is coin versus results. E-0467 already called it weak and close to this pair."
+  },
+  {
+   "new": "free spirit",
+   "overlaps": "laid-back + thrill-seeker",
+   "strength": "medium",
+   "why": "Carefree plus always off to the next horizon. The pair lacks the hates-cages note, and bad boy (man only) and wild barbarian carry it. It earns a slot only as the any-gender rebel, which the external sources do want (Jung Rebel and Explorer, D&D Outlander, Enneagram 7)."
+  },
+  {
+   "new": "old hand",
+   "overlaps": "big brother (alias mentor, man only), zen master (elderly sensei), disciplinarian (drill sergeant)",
+   "strength": "medium",
+   "why": "For a man, big brother already says it. The real hole is an any-gender, older, tough-love teacher. Rewriting big brother as any gender cannot fix that, because of the name."
+  },
+  {
+   "new": "hero worshipper",
+   "overlaps": "inudere",
+   "strength": "low",
+   "why": "\"Lights up at a word of praise\" repeats inudere's \"lives for praise\". Drop that clause and keep \"idolises one person and copies them\", so the two read apart."
+  },
+  {
+   "new": "haunted veteran",
+   "overlaps": "the stoic + nervous wreck",
+   "strength": "low",
+   "why": "The pair writes a steady but jumpy person but not haunting by memory. It stays distinct."
+  }
+ ],
+ "tally": {
+  "covered": 238,
+  "blend": 148,
+  "new (one of the 13)": 30,
+  "not a nature": 19
+ },
+ "newArchetypeExternalEvidence": {
+  "born leader": {
+   "sources": 6,
+   "hits": [
+    "jung12:1",
+    "enneagram:2",
+    "persona-arcana:1",
+    "dnd5e:1",
+    "anime-dere:1",
+    "casts:4"
+   ]
+  },
+  "rival": {
+   "sources": 4,
+   "hits": [
+    "enneagram:1",
+    "persona-arcana:3",
+    "rimworld:1",
+    "casts:4"
+   ]
+  },
+  "penitent": {
+   "sources": 6,
+   "hits": [
+    "enneagram:1",
+    "persona-arcana:2",
+    "dnd5e:1",
+    "ck3:1",
+    "darkest-dungeon:2",
+    "casts:3"
+   ]
+  },
+  "haunted veteran": {
+   "sources": 4,
+   "hits": [
+    "dnd5e:2",
+    "darkest-dungeon:1",
+    "anime-dere:1",
+    "casts:3"
+   ]
+  },
+  "blind loyalist": {
+   "sources": 3,
+   "hits": [
+    "enneagram:1",
+    "dnd5e:1",
+    "casts:1"
+   ]
+  },
+  "reluctant hero": {
+   "sources": 1,
+   "hits": [
+    "casts:2"
+   ]
+  },
+  "ambitious": {
+   "sources": 7,
+   "hits": [
+    "enneagram:2",
+    "persona-arcana:1",
+    "theophrastus:1",
+    "commedia:1",
+    "dnd5e:1",
+    "ck3:1",
+    "casts:1"
+   ]
+  },
+  "hero worshipper": {
+   "sources": 3,
+   "hits": [
+    "persona-arcana:1",
+    "dnd5e:1",
+    "casts:2"
+   ]
+  },
+  "joker": {
+   "sources": 3,
+   "hits": [
+    "jung12:1",
+    "dnd5e:2",
+    "casts:2"
+   ]
+  },
+  "old hand": {
+   "sources": 4,
+   "hits": [
+    "vogler:1",
+    "persona-arcana:1",
+    "dnd5e:1",
+    "casts:5"
+   ]
+  },
+  "ruthless pragmatist": {
+   "sources": 3,
+   "hits": [
+    "enneagram:1",
+    "ck3:1",
+    "anime-dere:1"
+   ]
+  },
+  "free spirit": {
+   "sources": 5,
+   "hits": [
+    "jung12:2",
+    "enneagram:1",
+    "persona-arcana:1",
+    "dnd5e:2",
+    "casts:1"
+   ]
+  },
+  "aesthete": {
+   "sources": 6,
+   "hits": [
+    "jung12:1",
+    "enneagram:2",
+    "dnd5e:2",
+    "rimworld:1",
+    "anime-dere:1",
+    "casts:5"
+   ]
+  }
+ }
+}

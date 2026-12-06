@@ -36,7 +36,7 @@ NEW = [
   "Hungry to rise; every job, friend and favour is a rung on the ladder to the top.", "greedy",
   ["Greedy", "Diligent", "Deceitful"], ["Lazy", "Humble"], "Schemer", "smooth and hungry; asks who matters around here"),
  ("hero worshipper", ["fanboy", "fangirl", "starstruck fan", "hero worship"],
-  "Idolises someone they look up to, copies them, and lights up at a word of praise from them.", "earnest",
+  "Idolises someone they look up to and copies everything they do, down to the way they talk.", "earnest",
   ["Humble", "Zealous", "Gregarious"], ["Cynical", "Proud"], "Devoted", "bright and breathless; says how much they look up to you"),
  ("joker", ["class clown", "comic relief", "wacky guy", "punster"],
   "Always cracking jokes and terrible puns; clowns around to keep everyone laughing, even at the worst moments.", "cheerful",
@@ -67,6 +67,8 @@ d['archetypes'] = [a for a in d['archetypes'] if a['name'] not in names]
 for t in d['byTrait']: d['byTrait'][t] = [n for n in d['byTrait'][t] if n not in names]
 A = {a['name']: a for a in d['archetypes']}
 for old, gone in MOVE.items(): A[old]['aliases'] = [x for x in A[old]['aliases'] if x not in gone]
+# the closing check (closure/README.md): loyal retainer now says it keeps its own honour, which sets it apart from the blind loyalist
+A['loyal retainer']['what'] = "Solemn and dutiful, devoted unto death to the one they serve, yet keeps their own honour."
 for n, aliases, what, fam, fits, clashes, temp, talk in NEW:
     assert not set(fits) & set(clashes), n
     assert len(what.split()) <= 18, (n, len(what.split()))
