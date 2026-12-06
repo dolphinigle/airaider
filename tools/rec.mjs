@@ -136,19 +136,27 @@ function linkAssets() {
   if (!fs.existsSync(list)) return;
   const rels = fs.readFileSync(list, 'utf8').split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('#'));
   const spare = path.join(DATA, 'leftovers', `assets-${path.basename(ROOT)}-${new Date().toISOString().slice(0, 10)}`);
+  // A rename, or a copy and delete when the folder sits on another disk.
+  const move = (from, to) => {
+    try { fs.renameSync(from, to); } catch (e) {
+      if (e.code !== 'EXDEV') throw e;
+      fs.cpSync(from, to, { recursive: true, verbatimSymlinks: true });
+      fs.rmSync(from, { recursive: true });
+    }
+  };
   const merge = (here, store, rel) => {
     for (const e of fs.readdirSync(here, { withFileTypes: true })) {
       const h = path.join(here, e.name), s = path.join(store, e.name);
       let ss = null;
       try { ss = fs.lstatSync(s); } catch {}
       if (e.isDirectory()) {
-        if (!ss) { fs.renameSync(h, s); continue; }
+        if (!ss) { move(h, s); continue; }
         if (ss.isDirectory()) { merge(h, s, path.join(rel, e.name)); continue; }
-      } else if (!ss) { fs.renameSync(h, s); continue; }
+      } else if (!ss) { move(h, s); continue; }
       else if (e.isSymbolicLink() || (ss.isFile() && ss.size === fs.statSync(h).size)) { fs.rmSync(h, { recursive: true }); continue; }
       const keep = path.join(spare, rel, e.name);
       fs.mkdirSync(path.dirname(keep), { recursive: true });
-      fs.renameSync(h, keep);
+      move(h, keep);
       console.error(`rec.mjs links: ${path.join(rel, e.name)} differs from the shared copy; this folder's is kept in ${keep}`);
     }
     fs.rmdirSync(here);
@@ -500,7 +508,7 @@ const title = rest.join(' ').trim();
 if (cmd === 'decision') create('D', title);
 else if (cmd === 'experiment') create('E', title);
 else if (cmd === 'finding') addFinding(rest[0], rest.slice(1));
-else if (cmd === 'links') { linkData(); linkAssets(); }
+else if (cmd === 'links') for (const f of [linkData, linkAssets]) { try { f(); } catch (e) { console.error(`rec.mjs links: ${e.message}`); } }
 else if (cmd === 'point') console.log(take('point'));
 else if (cmd === 'ft') console.log(`FT-${String(take('FT')).padStart(3, '0')}`);
 else if (cmd === 'index') index();
