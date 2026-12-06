@@ -80,3 +80,7 @@ All three were fixed in the formula. Applied with `balance-apply --except=start.
 - The paper's `--check`: only R38 and R87 (both from before) and the parked start.* are left.
 - The unit suite passes (1,396).
 - The browser checks pass: difficulty, market, map-board, pay.
+
+## Folded into the Production Chains page (2026-12-06)
+
+The designer, verbatim: "can you combine both artifacts to just the production chains one and retire the other". The workers table now lives on the Production Chains page's Workers tab (docs/production-chains.html, https://claude.ai/artifact/Lvj5kjWmbtN85Yg2YMHoZq#workers), computed by `tomes.mjs` (the live book: round 2's N units a recipe, no bonus; one run per checkout through BAL_V5) and `glass.mjs` (glassware's candidate makers). The page "Recipe ratios: one worker per building" (https://claude.ai/artifact/ERskykL2S6H2u1EuhvXxvD) is retired to a pointer. `calc.mjs` is kept as round 1 was published: its value check fails on today's book by design (round 2 changed the yields). The goods shuffle under review (D-1103 point 1128) is kept as `goods-shuffle.patch` (and its rule test) until the designer approves it.

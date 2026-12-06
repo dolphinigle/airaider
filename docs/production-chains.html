@@ -194,6 +194,23 @@ td .chips + .chips { margin-top: 4px; }
   .inspector { position: static; }
 }
 @media (prefers-reduced-motion: no-preference) { .chip, .trow { transition: background-color .12s, border-color .12s; } }
+.viewbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 14px 0 4px; padding: 10px 14px; border: 2px solid var(--out); border-radius: 8px; background: var(--out-soft); }
+.viewbar b { font-family: var(--f-display); font-size: 1.15rem; letter-spacing: .02em; }
+.viewbar .seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+.viewbar .seg button { font: inherit; padding: 5px 12px; border: 0; background: var(--panel); color: var(--ink); cursor: pointer; }
+.viewbar .seg button[aria-pressed="true"] { background: var(--out); color: #fff; font-weight: 600; }
+.prop h2, .wk h2 { font-family: var(--f-display); font-size: 1.5rem; margin: 18px 0 6px; }
+.prop table, .wk table { border-collapse: collapse; width: 100%; background: var(--panel); margin: 6px 0 14px; }
+.prop th, .prop td, .wk th, .wk td { border-bottom: 1px solid var(--rule); padding: 6px 8px; text-align: left; vertical-align: top; }
+.prop th, .wk th { font-size: .8rem; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .03em; }
+.prop .was { color: var(--ink); text-decoration: line-through; text-decoration-thickness: 1px; text-decoration-color: var(--muted); }
+.prop .now { color: var(--out); font-weight: 600; }
+.prop .tag { display: inline-block; font-size: .72rem; padding: 1px 7px; border-radius: 10px; background: var(--in-soft); color: var(--in); font-weight: 600; margin-left: 6px; }
+.prop .tag.ask { background: var(--warn-soft); color: var(--warn); }
+.wk td.n, .wk th.n { text-align: right; font-family: var(--f-mono); font-size: .88rem; white-space: nowrap; }
+.wk .up { color: var(--warn); font-weight: 600; } .wk .dn { color: var(--in); font-weight: 600; }
+.wk .hot { background: var(--warn-soft); } .wk .cold { color: var(--muted); }
+.wk .note, .prop .note { color: var(--muted); font-size: .9rem; max-width: 80ch; }
 </style>
 
 <div class="wrap">
@@ -202,6 +219,9 @@ td .chips + .chips { margin-top: 4px; }
     <h1>Production Chains</h1>
     <p class="lede">The real game's goods and buildings for the default scenario, a mercenary company. <b>Key design</b>: why scenarios differ by their goods, and the common pool. <b>Goods</b>: each good's tier and recipe. <b>Chains</b>: what the company gathers, makes and consumes each week. <b>Buildings</b>: the one source for every building's Jobs, slots, goods, toggles and upgrades. Click any good to trace its chain.</p>
     <div class="stats" id="stats"></div>
+    <div class="viewbar" id="viewbar"><b>Goods shuffle: waiting for your OK (D-1103 point 1128)</b>
+      <span class="seg"><button type="button" data-v="proposed">Proposed</button><button type="button" data-v="live">Live game</button></span>
+      <span>Every tab draws the view picked here. The changes, one by one: <a href="#proposal">Proposed changes</a>. Workers per building: <a href="#workers">Workers</a>.</span></div>
   </header>
 
   <nav class="tabs" id="tabs" role="tablist">
@@ -209,7 +229,11 @@ td .chips + .chips { margin-top: 4px; }
     <button type="button" role="tab" data-t="goods" aria-selected="false">Goods</button>
     <button type="button" role="tab" data-t="chains" aria-selected="false">Chains</button>
     <button type="button" role="tab" data-t="buildings" aria-selected="false">Buildings</button>
+    <button type="button" role="tab" data-t="proposal" aria-selected="false">Proposed changes</button>
+    <button type="button" role="tab" data-t="workers" aria-selected="false">Workers</button>
   </nav>
+  <div class="tabpane prop" id="tab-proposal" hidden></div>
+  <div class="tabpane wk" id="tab-workers" hidden></div>
 
   <div class="tabpane" id="tab-key">
   <section class="kd">
@@ -366,7 +390,13 @@ function showTab(id) {
   try { history.replaceState(null, "", "#" + id); } catch (e) {}
 }
 document.getElementById("tabs").addEventListener("click", e => { const b = e.target.closest("button"); if (b) showTab(b.dataset.t); });
-if (location.hash === "#buildings") showTab("buildings"); else if (location.hash === "#goods") showTab("goods"); else if (location.hash === "#chains") showTab("chains");
+{ const h = location.hash.slice(1); if (["buildings", "goods", "chains", "proposal", "workers"].includes(h)) showTab(h); }
+window.addEventListener("hashchange", () => { const h = location.hash.slice(1); if (["key", "buildings", "goods", "chains", "proposal", "workers"].includes(h)) showTab(h); });
+document.addEventListener("click", e => { const a = e.target.closest('a[href^="#"]'); const h = a && a.getAttribute("href").slice(1); if (["buildings", "goods", "chains", "proposal", "workers", "key"].includes(h)) { e.preventDefault(); showTab(h); } });
+// ---------- the view: the goods shuffle proposed (D-1103 point 1128) or the live game ----------
+let VIEW = "proposed"; try { VIEW = localStorage.getItem("pc.view") || "proposed"; } catch (e) {}
+document.querySelectorAll("#viewbar button").forEach(b => { b.setAttribute("aria-pressed", b.dataset.v === VIEW);
+  b.addEventListener("click", () => { if (b.dataset.v === VIEW) return; try { localStorage.setItem("pc.view", b.dataset.v); } catch (e) {} location.reload(); }); });
 
 </script>
 <script>
@@ -460,6 +490,24 @@ const PLAN = [
 const PERISHABLE = ["vegetables", "grain", "mushrooms", "fruit", "milk", "eggs", "meat", "fish", "bread", "meal", "soup", "cheese", "sweets", "feast", "roast",
   "gruel", "juice", "grog", "mead", "beer", "wine", "mulled wine", "tea", "liqueur"];
 // PLAN-END
+// PROPOSAL-START: the goods shuffle (D-1103 point 1128), applied in the proposed view only
+const PROPOSAL = {
+  plan(PLAN) {
+    const row = b => PLAN.find(r => r[0] === b)[2];
+    const take = (b, g) => { const L = row(b), i = L.findIndex(x => x[0] === g); return L.splice(i, 1)[0]; };
+    const poison = take("Alchemy Lab", "poison"); poison[3] += " (moved from the Alchemy Lab: point 1128)"; row("Apothecary").push(poison);
+    take("Atelier", "instruments");
+    row("Scriptorium").push(["tomes", 4, [["books", "magic scrolls", "holy water"]], "a heavy book of rites and spells (new: point 1128)"]);
+  },
+  default(D) {
+    D.needs.Entertainment[3] = D.needs.Entertainment[3].map(x => x[0] === "instruments" ? ["books", "reading nights"] : x);
+    D.needs.Entertainment[4] = D.needs.Entertainment[4].map(x => x[0] === "lightning essence" ? ["tomes", "magicians"] : x);
+    for (const t of Object.keys(D.luxPool)) D.luxPool[t] = D.luxPool[t].filter(g => g !== "instruments");
+    D.toggles = D.toggles.map(x => x[0] === "Salon" && x[1] === 3 ? ["Salon", 3, "Wine Tastings", "wine"] : x[0] === "Library" && x[1] === 4 ? ["Library", 4, "Arcane Archive", "tomes"] : x);
+  },
+};
+if (VIEW === "proposed") PROPOSAL.plan(PLAN);
+// PROPOSAL-END
 // ---------- the tiers-and-recipes view (point 563) ----------
 (() => {
   const T = {}, B = {}, R = {}, WHY = {}, FEEDS = {};
@@ -531,10 +579,10 @@ const DEFAULT = {
     ["Apothecary",2,"Wooden Mortars","woodenware"], ["Apothecary",3,"Tinctures","moonshine"], ["Apothecary",4,"Blessed Remedies","spirit essence"],
     ["Kitchen",2,"Firewood","wood"], ["Kitchen",3,"Crockery","pottery"], ["Kitchen",4,"Ice Cellar","frost essence"],
     ["Brewery",2,"Priming Sugar","sugar"], ["Brewery",3,"Bottling","glassware"], ["Brewery",4,"Lagering","frost essence"],
-    ["Shrine",2,"Votive Candles","candles"], ["Shrine",3,"Incense","incense"], ["Shrine",4,"Holy Unguents","lotions"],
+    ["Shrine",2,"Honey Offerings","honey"], ["Shrine",3,"Incense","sweet resin"], ["Shrine",4,"Holy Unguents","lotions"],
     ["Laboratory",3,"Reagents","potion"], ["Laboratory",4,"Focus Gems","gems"],
     ["Scriptorium",2,"Candlelight","candles"], ["Scriptorium",3,"Book Clasps","buckles"], ["Scriptorium",4,"Jeweled Covers","jewelry"],
-    ["Atelier",2,"Egg Tempera","eggs"], ["Atelier",3,"Pigments","dye"], ["Atelier",4,"Lapis Blue","gems"],
+    ["Atelier",2,"Egg Tempera","eggs"], ["Atelier",3,"Stained Glass","glassware"], ["Atelier",4,"Lapis Blue","gems"],
     ["Torture Chamber",2,"Whips","leather"], ["Torture Chamber",3,"Truth Serum","poison"], ["Torture Chamber",4,"Shock","lightning essence"],
     ["Training Ground",2,"Sparring","practice weapons"], ["Training Ground",3,"Manuals","books"], ["Training Ground",4,"Armoured Drill","mail"],
     ["Training Pit",2,"Leashes","rope"], ["Training Pit",3,"Weapons Drill","armaments"], ["Training Pit",4,"Opium Haze","opium"],
@@ -564,6 +612,7 @@ const DEFAULT = {
   notMade: ["winterwear"],
 };
 // DEFAULT-END
+if (VIEW === "proposed") PROPOSAL.default(DEFAULT);
 // ---------- the chains tab: the real game's goods, end to end, for the default company (point 590) ----------
 (() => {
   const OLD = {"ore": "iron ore", "moonshine": "spirits", "buckles": "belts and clasps"};
@@ -854,5 +903,52 @@ const BLD = [
   pane.innerHTML = html;
   document.getElementById("stats").innerHTML = `<span><b>${Object.keys(T).length}</b> goods</span><span><b>${Object.keys(T).length - Object.values(MADE).flat().filter(x => x[2]).length}</b> gathered</span><span><b>${PLAN.length}</b> production buildings</span><span><b>${all.length}</b> buildings</span><span><b>${DEFAULT.toggles.length}</b> toggles</span>`;
   pane.addEventListener("click", e => { const c = e.target.closest(".chip[data-c]"); if (c && window.chainSelect) window.chainSelect(c.dataset.c); });
+})();
+</script>
+
+<script>
+// ---------- Proposed changes and Workers (D-1103 point 1128; the workers page E-0447 folded in here) ----------
+(() => {
+  const CH = [
+    // [area, what, before, after, why, tag]
+    ["Toggle fix", "Atelier T3 toggle", "Pigments (dye, made by the Atelier itself)", "Stained Glass (glassware, the Laboratory's)", "your rule: no toggle draws its own building's good (point 1125)", "live"],
+    ["Toggle fix", "Shrine T2 toggle", "Votive Candles (candles, the Shrine's own)", "Honey Offerings (honey, the Pasture's)", "same rule", "live"],
+    ["Toggle fix", "Shrine T3 toggle", "Incense (incense, the Shrine's own)", "Incense, burning sweet resin (the Apothecary's)", "same rule", "live"],
+    ["Goods", "poison (T3)", "made at the Alchemy Lab (flowers or mushrooms + moonshine)", "made at the Apothecary, same recipes", "your ask: balance the Apothecary and the Alchemy Lab", ""],
+    ["Goods", "tomes (new, T4)", "-", "made at the Scriptorium: books + magic scrolls + holy water", "your pick for the Scriptorium's T4 good", ""],
+    ["Goods", "instruments (T2)", "made at the Atelier (planks + hides)", "removed from the game", "your ask: \"its rathes uelsses\"", ""],
+    ["Needs", "Entertainment T3", "Instruments (instruments)", "Books: Reading Nights (books)", "your ask", ""],
+    ["Needs", "Entertainment T4", "Magicians (lightning essence)", "Magicians (tomes)", "your ask", ""],
+    ["Toggles", "Library T4", "Arcane Archive (magic scrolls)", "Arcane Archive (tomes)", "your ask", ""],
+    ["Toggles", "Salon T3", "Musicians (instruments)", "Wine Tastings (wine, the Brewery's)", "instruments are gone; wine is my pick, change it if you like", "ask"],
+    ["Pools", "Quarters T2 personal pool", "... charms, instruments, art ...", "instruments dropped", "instruments are gone", ""],
+    ["Art", "tile pictures", "Alchemy Lab draws poison; Atelier draws instruments", "the Apothecary draws poison; no instruments picture", "follows the goods", ""],
+    ["Saves", "old saves", "-", "may not load (no migration)", "you: \"im fine with them breaking save compatibility\"", ""],
+  ];
+  const tagOf = t => t === "live" ? '<span class="tag">already live</span>' : t === "ask" ? '<span class="tag ask">your call</span>' : "";
+  document.getElementById("tab-proposal").innerHTML = `<h2>Proposed changes: nothing below is built until you say OK</h2>
+    <p class="note">The switch at the top flips every tab between this proposal and the live game. The toggle fix (the first three rows) went live before your ruling to review the shuffle first; it stays in this review, and I revert it if you reject it.</p>
+    <table><thead><tr><th>Area</th><th>What</th><th>Live game</th><th>Proposed</th><th>Why</th></tr></thead><tbody>${CH.map(([a, w, b, n, y, t]) => `<tr><td>${esc(a)}</td><td><b>${esc(w)}</b>${tagOf(t)}</td><td><span class="was">${esc(b)}</span></td><td><span class="now">${esc(n)}</span></td><td>${esc(y)}</td></tr>`).join("")}</tbody></table>
+    <h2>What it does to the workers</h2>
+    <p class="note">Small, and the total is unchanged (the same Morale work, spread differently). At Lv 21 (T4): the Scriptorium 0.66 → 0.90 (tomes); the Atelier 1.27 → 1.12 (no instruments); the Laboratory 0.92 → 0.80 (the Magicians stop drawing lightning essence; the Lab still makes the magic scrolls that go into tomes); the Brewery 1.06 → 1.12 (Wine Tastings); the Shrine 0.85 → 0.90 (holy water into tomes). Poison's main buyer is the Torture Chamber (Truth Serum), so its move shows only with the captive buildings counted: the Alchemy Lab 1.11 → 1.03, the Apothecary 1.01 → 1.08. Every row is on the <a href="#workers">Workers</a> tab.</p>`;
+
+  const WK = {"pre":{"out":{"11":{"Farm":1.351,"Pasture":1.149,"Hunter's Lodge":1.11,"Work Yard":1.448,"Mine":0.398,"Workshop":1.104,"Tailor":1.552,"Smithy":0,"Alchemy Lab":0.829,"Apothecary":0.735,"Kitchen":0.672,"Brewery":0.518,"Shrine":0.414,"Laboratory":0,"Scriptorium":0.47,"Atelier":0.584,"total":12.333},"16":{"Farm":1.336,"Pasture":1.477,"Hunter's Lodge":1.026,"Work Yard":1.396,"Mine":0.768,"Workshop":1.323,"Tailor":2.107,"Smithy":0.418,"Alchemy Lab":0.988,"Apothecary":0.761,"Kitchen":0.97,"Brewery":1.08,"Shrine":0.831,"Laboratory":0.223,"Scriptorium":0.766,"Atelier":1.174,"total":16.644},"21":{"Farm":1.141,"Pasture":1.371,"Hunter's Lodge":1.09,"Work Yard":1.267,"Mine":1.237,"Workshop":1.343,"Tailor":2.074,"Smithy":1.389,"Alchemy Lab":1.03,"Apothecary":0.912,"Kitchen":0.992,"Brewery":1.057,"Shrine":0.972,"Laboratory":0.851,"Scriptorium":0.661,"Atelier":1.348,"total":18.736}},"cap":{"11":{"Farm":1.381,"Pasture":1.154,"Hunter's Lodge":1.142,"Work Yard":1.454,"Mine":0.398,"Workshop":1.223,"Tailor":1.667,"Smithy":0,"Alchemy Lab":0.84,"Apothecary":0.735,"Kitchen":0.672,"Brewery":0.518,"Shrine":0.415,"Laboratory":0,"Scriptorium":0.484,"Atelier":0.584,"total":12.667},"16":{"Farm":1.388,"Pasture":1.489,"Hunter's Lodge":1.059,"Work Yard":1.421,"Mine":0.794,"Workshop":1.458,"Tailor":2.246,"Smithy":0.514,"Alchemy Lab":1.081,"Apothecary":0.761,"Kitchen":0.975,"Brewery":1.105,"Shrine":0.836,"Laboratory":0.233,"Scriptorium":0.78,"Atelier":1.185,"total":17.324},"21":{"Farm":1.199,"Pasture":1.387,"Hunter's Lodge":1.12,"Work Yard":1.298,"Mine":1.281,"Workshop":1.462,"Tailor":2.189,"Smithy":1.506,"Alchemy Lab":1.114,"Apothecary":0.978,"Kitchen":0.997,"Brewery":1.084,"Shrine":0.985,"Laboratory":0.949,"Scriptorium":0.672,"Atelier":1.358,"total":19.579}}},"live":{"out":{"11":{"Farm":1.359,"Pasture":1.181,"Hunter's Lodge":1.11,"Work Yard":1.45,"Mine":0.398,"Workshop":1.104,"Tailor":1.552,"Smithy":0,"Alchemy Lab":0.829,"Apothecary":0.735,"Kitchen":0.675,"Brewery":0.518,"Shrine":0.369,"Laboratory":0,"Scriptorium":0.47,"Atelier":0.584,"total":12.333},"16":{"Farm":1.339,"Pasture":1.527,"Hunter's Lodge":1.011,"Work Yard":1.416,"Mine":0.794,"Workshop":1.326,"Tailor":2.112,"Smithy":0.417,"Alchemy Lab":0.984,"Apothecary":0.805,"Kitchen":0.975,"Brewery":1.086,"Shrine":0.689,"Laboratory":0.3,"Scriptorium":0.767,"Atelier":1.082,"total":16.631},"21":{"Farm":1.145,"Pasture":1.421,"Hunter's Lodge":1.077,"Work Yard":1.285,"Mine":1.259,"Workshop":1.345,"Tailor":2.079,"Smithy":1.389,"Alchemy Lab":1.026,"Apothecary":0.948,"Kitchen":0.996,"Brewery":1.061,"Shrine":0.847,"Laboratory":0.921,"Scriptorium":0.661,"Atelier":1.266,"total":18.726}},"cap":{"11":{"Farm":1.389,"Pasture":1.186,"Hunter's Lodge":1.142,"Work Yard":1.456,"Mine":0.398,"Workshop":1.223,"Tailor":1.667,"Smithy":0,"Alchemy Lab":0.84,"Apothecary":0.735,"Kitchen":0.675,"Brewery":0.518,"Shrine":0.37,"Laboratory":0,"Scriptorium":0.484,"Atelier":0.584,"total":12.667},"16":{"Farm":1.391,"Pasture":1.539,"Hunter's Lodge":1.045,"Work Yard":1.441,"Mine":0.82,"Workshop":1.461,"Tailor":2.251,"Smithy":0.512,"Alchemy Lab":1.078,"Apothecary":0.806,"Kitchen":0.98,"Brewery":1.111,"Shrine":0.693,"Laboratory":0.311,"Scriptorium":0.78,"Atelier":1.093,"total":17.311},"21":{"Farm":1.203,"Pasture":1.437,"Hunter's Lodge":1.106,"Work Yard":1.317,"Mine":1.303,"Workshop":1.464,"Tailor":2.194,"Smithy":1.506,"Alchemy Lab":1.109,"Apothecary":1.014,"Kitchen":1.001,"Brewery":1.088,"Shrine":0.858,"Laboratory":1.02,"Scriptorium":0.672,"Atelier":1.275,"total":19.569}}},"prop":{"out":{"11":{"Farm":1.359,"Pasture":1.181,"Hunter's Lodge":1.11,"Work Yard":1.45,"Mine":0.398,"Workshop":1.104,"Tailor":1.552,"Smithy":0,"Alchemy Lab":0.829,"Apothecary":0.735,"Kitchen":0.675,"Brewery":0.518,"Shrine":0.369,"Laboratory":0,"Scriptorium":0.47,"Atelier":0.584,"total":12.333},"16":{"Farm":1.357,"Pasture":1.509,"Hunter's Lodge":0.975,"Work Yard":1.407,"Mine":0.796,"Workshop":1.287,"Tailor":2.154,"Smithy":0.413,"Alchemy Lab":0.993,"Apothecary":0.806,"Kitchen":0.98,"Brewery":1.147,"Shrine":0.705,"Laboratory":0.291,"Scriptorium":0.927,"Atelier":0.883,"total":16.632},"21":{"Farm":1.164,"Pasture":1.418,"Hunter's Lodge":1.047,"Work Yard":1.279,"Mine":1.239,"Workshop":1.312,"Tailor":2.119,"Smithy":1.365,"Alchemy Lab":1.013,"Apothecary":0.953,"Kitchen":1.001,"Brewery":1.121,"Shrine":0.895,"Laboratory":0.798,"Scriptorium":0.896,"Atelier":1.122,"total":18.743}},"cap":{"11":{"Farm":1.389,"Pasture":1.186,"Hunter's Lodge":1.142,"Work Yard":1.456,"Mine":0.398,"Workshop":1.223,"Tailor":1.667,"Smithy":0,"Alchemy Lab":0.84,"Apothecary":0.735,"Kitchen":0.675,"Brewery":0.518,"Shrine":0.37,"Laboratory":0,"Scriptorium":0.484,"Atelier":0.584,"total":12.667},"16":{"Farm":1.409,"Pasture":1.522,"Hunter's Lodge":1.009,"Work Yard":1.43,"Mine":0.823,"Workshop":1.422,"Tailor":2.293,"Smithy":0.508,"Alchemy Lab":1.009,"Apothecary":0.883,"Kitchen":0.986,"Brewery":1.179,"Shrine":0.708,"Laboratory":0.297,"Scriptorium":0.941,"Atelier":0.894,"total":17.313},"21":{"Farm":1.223,"Pasture":1.435,"Hunter's Lodge":1.077,"Work Yard":1.31,"Mine":1.283,"Workshop":1.431,"Tailor":2.234,"Smithy":1.482,"Alchemy Lab":1.035,"Apothecary":1.08,"Kitchen":1.006,"Brewery":1.153,"Shrine":0.911,"Laboratory":0.891,"Scriptorium":0.906,"Atelier":1.131,"total":19.587}}},"glass":{"Workshop":{"lab":0.5398946088280286,"to":1.5693599511060603,"toBefore":1.3117794942327257},"Smithy":{"lab":0.5533756314163295,"to":1.6199942065681396,"toBefore":1.365079266029042},"Alchemy Lab":{"lab":0.5489950837619465,"to":1.2834347789570928,"toBefore":1.0128562020494636}}};
+  const B = Object.keys(WK.live.out[21]).filter(k => k !== "total"), L = ["11", "16", "21"];
+  const f = x => x == null ? "-" : x.toFixed(2);
+  const cell = (a, b) => { const d = b - a, c = Math.abs(d) < 0.02 ? "" : d > 0 ? "up" : "dn", h = b > 1.6 ? " hot" : b < 0.35 ? " cold" : "";
+    return `<td class="n${h}">${f(b)}${c ? ` <span class="${c}">${d > 0 ? "+" : "−"}${Math.abs(d).toFixed(2)}</span>` : ""}</td>`; };
+  const table = (k, base, cmp, note) => `<table><thead><tr><th>Building</th>${L.map(l => `<th class="n">Lv ${l} live</th><th class="n">Lv ${l} ${cmp === "prop" ? "proposed" : "before"}</th>`).join("")}</tr></thead><tbody>${
+    [...B, "total"].map(b => `<tr><td>${b === "total" ? "<b>All 16</b>" : esc(b)}</td>${L.map(l => `<td class="n">${f(WK[base][k][l][b])}</td>${cell(WK[base][k][l][b], WK[cmp][k][l][b])}`).join("")}</tr>`).join("")}</tbody></table>${note ? `<p class="note">${note}</p>` : ""}`;
+  const glass = WK.glass && Object.keys(WK.glass).length ? `<h2>Glassware: where could it go? (your open question)</h2>
+    <p class="note">Workers at Lv 21 with the proposal, glassware made at each candidate building instead of the Laboratory (same recipe: sand + lye + coal). Only the two buildings it moves between change.</p>
+    <table><thead><tr><th>Glassware made at</th><th class="n">Laboratory (${f(WK.prop.out[21].Laboratory)} now)</th><th class="n">the new maker, with glassware</th><th class="n">the new maker, without</th></tr></thead><tbody>${
+      Object.entries(WK.glass).map(([to, x]) => `<tr><td>${esc(to)}</td><td class="n">${f(x.lab)}</td><td class="n">${f(x.to)}</td><td class="n">${f(x.toBefore)}</td></tr>`).join("")}</tbody></table>` : "";
+  document.getElementById("tab-workers").innerHTML = `<h2>Workers per production building</h2>
+    <p class="note">How many workers each goods building needs at Lv 11 (T2), 16 (T3) and 21 (T4) with full Effectiveness and every toggle on, so the company's Morale goods, the Prestige toggles, the production toggles and the quest buildings' toggles (War Room, Contracts Office, Inn, Reliquary, Training Ground, Embassy) are all made. Counted on paper from the live recipe book (every recipe makes 4 units, E-0447 round 2, applied) and traced up each good's chain. Red: over 1.6 workers; grey: under 0.35. The small number is the change.</p>
+    <h2>The proposal against the live game</h2>${table("out", "live", "prop", "")}
+    <h2>Counting the captive buildings' toggles too</h2>${table("cap", "live", "prop", "The Torture Chamber, Captive Market, Broker's Hall and Training Pit with every toggle on as well. Here the poison move shows (the Torture Chamber's Truth Serum draws it).")}
+    <h2>The toggle fix (already live) against before it</h2>${table("out", "pre", "live", "").replace(/live<\/th>/g, "before fix</th>").replace(/before<\/th>/g, "live</th>")}
+    ${glass}
+    <p class="note">This tab replaces the page "Recipe ratios: one worker per building" (retired). Its history (round 1: every recipe makes 4; round 2: rugs to the Atelier, glassware and bombs to the Laboratory, dye to the Atelier, lotions to the Apothecary, no chain bonus) is the record E-0447.</p>`;
 })();
 </script>

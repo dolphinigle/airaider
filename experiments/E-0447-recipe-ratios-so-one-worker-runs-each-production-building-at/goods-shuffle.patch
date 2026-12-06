@@ -1,0 +1,290 @@
+diff --git a/v5/src/engine/data/icons.ts b/v5/src/engine/data/icons.ts
+index 8715be41a..faa7b27dd 100644
+--- a/v5/src/engine/data/icons.ts
++++ b/v5/src/engine/data/icons.ts
+@@ -66,7 +66,7 @@ export const GOOD_GLYPH: Record<string, string> = {
+   mushrooms: '🍄', gloves: '🧤', fragrance: '💐', roast: '🥩', // D-0871, D-0885, D-0888, D-0895
+   bombs: '💣', poison: '☠️', 'magic scrolls': '📃', charms: '🧿', // D-0985, D-0989, D-1009
+   // D-1136: the goods rework's new goods
+-  smokeleaf: '🍂', eggs: '🥚', bricks: '🧱', furniture: '🪑', cushions: '🛋️', 'luxury furniture': '🛏️', rags: '🩲', hats: '👒', rugs: '🧶', winterwear: '🧣', velvet: '🟪', armaments: '⚔️', mail: '🛡️', machinery: '⚙️', lye: '🪣', lotions: '🫧', pipeweed: '🚬', 'sweet resin': '🟠', opium: '💭', soup: '🥣', sugar: '🍭', jerky: '🥓', 'preserved food': '🥫', grog: '🍹', mead: '🍶', 'mulled wine': '♨️', incense: '🪔', candles: '🕯️', 'holy water': '⛲', books: '📚', figurines: '🗿', instruments: '🪕', art: '🖼️', 'fine art': '🖌️',
++  smokeleaf: '🍂', eggs: '🥚', bricks: '🧱', furniture: '🪑', cushions: '🛋️', 'luxury furniture': '🛏️', rags: '🩲', hats: '👒', rugs: '🧶', winterwear: '🧣', velvet: '🟪', armaments: '⚔️', mail: '🛡️', machinery: '⚙️', lye: '🪣', lotions: '🫧', pipeweed: '🚬', 'sweet resin': '🟠', opium: '💭', soup: '🥣', sugar: '🍭', jerky: '🥓', 'preserved food': '🥫', grog: '🍹', mead: '🍶', 'mulled wine': '♨️', incense: '🪔', candles: '🕯️', 'holy water': '⛲', books: '📚', figurines: '🗿', tomes: '📕', art: '🖼️', 'fine art': '🖌️',
+ };
+ export const goodGlyph = (good: string): string => GOOD_GLYPH[good] ?? '📦';
+ /** The six needs and the two dreads (the GUI's Needs screen table). */
+diff --git a/v5/src/engine/data/ledger.json b/v5/src/engine/data/ledger.json
+index b7eebdca9..2e6de189a 100644
+--- a/v5/src/engine/data/ledger.json
++++ b/v5/src/engine/data/ledger.json
+@@ -1053,7 +1053,7 @@
+    "raw": false,
+    "sources": [
+     {
+-     "building": "Alchemy Lab",
++     "building": "Apothecary",
+      "gathered": false,
+      "recipes": [
+       [
+@@ -1983,6 +1983,26 @@
+     }
+    ]
+   },
++  {
++   "name": "tomes",
++   "tier": 4,
++   "raw": false,
++   "sources": [
++    {
++     "building": "Scriptorium",
++     "gathered": false,
++     "recipes": [
++      [
++       "books",
++       "magic scrolls",
++       "holy water"
++      ]
++     ],
++     "note": "a heavy book of rites and spells",
++     "flagged": false
++    }
++   ]
++  },
+   {
+    "name": "jewelry",
+    "tier": 4,
+@@ -2081,25 +2101,6 @@
+     }
+    ]
+   },
+-  {
+-   "name": "instruments",
+-   "tier": 2,
+-   "raw": false,
+-   "sources": [
+-    {
+-     "building": "Atelier",
+-     "gathered": false,
+-     "recipes": [
+-      [
+-       "planks",
+-       "hides"
+-      ]
+-     ],
+-     "note": "drums and lutes",
+-     "flagged": false
+-    }
+-   ]
+-  },
+   {
+    "name": "art",
+    "tier": 2,
+@@ -2539,9 +2540,9 @@
+    },
+    {
+     "tier": 3,
+-    "label": "Instruments",
++    "label": "Books",
+     "goods": [
+-     "instruments"
++     "books"
+     ]
+    },
+    {
+@@ -2569,7 +2570,7 @@
+     "tier": 4,
+     "label": "Magicians",
+     "goods": [
+-     "lightning essence"
++     "tomes"
+     ]
+    }
+   ],
+@@ -2942,7 +2943,6 @@
+     "ink",
+     "games",
+     "charms",
+-    "instruments",
+     "art",
+     "hats",
+     "boots",
+@@ -3009,7 +3009,7 @@
+    "building": "Library",
+    "tier": 4,
+    "label": "Arcane Archive",
+-   "good": "magic scrolls"
++   "good": "tomes"
+   },
+   {
+    "building": "Colosseum",
+@@ -3038,8 +3038,8 @@
+   {
+    "building": "Salon",
+    "tier": 3,
+-   "label": "Musicians",
+-   "good": "instruments"
++   "label": "Wine Tastings",
++   "good": "wine"
+   },
+   {
+    "building": "Salon",
+@@ -3702,7 +3702,7 @@
+      "name": "Arcane Archive",
+      "tier": 4,
+      "consumes": [
+-      "magic scrolls"
++      "tomes"
+      ]
+     }
+    ],
+@@ -3783,10 +3783,10 @@
+     },
+     {
+      "kind": "toggle",
+-     "name": "Musicians",
++     "name": "Wine Tastings",
+      "tier": 3,
+      "consumes": [
+-      "instruments"
++      "wine"
+      ]
+     },
+     {
+@@ -4743,12 +4743,6 @@
+      "tier": 3,
+      "good": "soap"
+     },
+-    {
+-     "kind": "yield",
+-     "name": "poison",
+-     "tier": 3,
+-     "good": "poison"
+-    },
+     {
+      "kind": "toggle",
+      "name": "Glassware",
+@@ -4866,6 +4860,12 @@
+      "consumes": [
+       "spirit essence"
+      ]
++    },
++    {
++     "kind": "yield",
++     "name": "poison",
++     "tier": 3,
++     "good": "poison"
+     }
+    ],
+    "prestigeBonus": "",
+@@ -5272,6 +5272,12 @@
+      "consumes": [
+       "jewelry"
+      ]
++    },
++    {
++     "kind": "yield",
++     "name": "tomes",
++     "tier": 4,
++     "good": "tomes"
+     }
+    ],
+    "prestigeBonus": "",
+@@ -5303,12 +5309,6 @@
+      "tier": 2,
+      "good": "rugs"
+     },
+-    {
+-     "kind": "yield",
+-     "name": "instruments",
+-     "tier": 2,
+-     "good": "instruments"
+-    },
+     {
+      "kind": "yield",
+      "name": "art",
+@@ -5912,10 +5912,10 @@
+     },
+     {
+      "kind": "toggle",
+-     "name": "Instruments",
++     "name": "Books",
+      "tier": 3,
+      "consumes": [
+-      "instruments"
++      "books"
+      ]
+     },
+     {
+@@ -5947,7 +5947,7 @@
+      "name": "Magicians",
+      "tier": 4,
+      "consumes": [
+-      "lightning essence"
++      "tomes"
+      ]
+     }
+    ],
+diff --git a/v5/src/engine/data/names.ts b/v5/src/engine/data/names.ts
+index e2bac732c..105339b23 100644
+--- a/v5/src/engine/data/names.ts
++++ b/v5/src/engine/data/names.ts
+@@ -88,7 +88,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
+     icon: '🎻', gold: 'Livelier Nights', role: 'Mercs unwind here. The fun on offer is their Entertainment Morale.', build: 'Benches, a fire, a fiddle.', noun: 'pastimes',
+     steps: [s('Gaming Hall', 'Dice, cards and loud arguments.'), s('Music Hall', 'A fiddle, a drum and a lot of shouting.'), s('Playhouse', 'A stage, a curtain, a full house.')],
+     // D-1103 points 517, 532 (D-1136): every pastime draws a good; the rooms with no good (the Den, the Brawling Cage, the Theatre) are gone
+-    items: { Smokeleaf: 'Smoke Breaks', Games: 'Dice and Cards', Art: 'Sketch Corner', Pipeweed: 'Pipe Nights', 'Sweet resin': 'Resin Pipes', Instruments: 'Music Nights', Figurines: 'Painted Figures', 'Opium den': 'Opium Den', 'Fine art': 'Gallery Wall', Magicians: 'Magic Shows' },
++    items: { Smokeleaf: 'Smoke Breaks', Games: 'Dice and Cards', Art: 'Sketch Corner', Pipeweed: 'Pipe Nights', 'Sweet resin': 'Resin Pipes', Books: 'Reading Nights', Figurines: 'Painted Figures', 'Opium den': 'Opium Den', 'Fine art': 'Gallery Wall', Magicians: 'Magic Shows' },
+   },
+   // ---------------------------------------------------------------- Captives
+   Prison: {
+diff --git a/v5/src/engine/params.ts b/v5/src/engine/params.ts
+index 98810a939..59a95dee4 100644
+--- a/v5/src/engine/params.ts
++++ b/v5/src/engine/params.ts
+@@ -863,7 +863,7 @@ export const P = {
+     // E-0387 (R100): the enemy budget, the boss share, the squad-size threat and the foe count are gone: the foe generator (P.foes) derives every fight
+     nightmareWeeks: 4,       // D-0804 (designer: "only gets rerolled once you do it or after 4 weeks"): the weeks a nightmare quest stands on the board
+     // balance.md: the rest are Unknowns; D-1178: a relic Unknown from week 1 (roster's ticketKinds); D-0428: a captive only once the pens stand
+-    unknownKinds: { recruit: 38.27, captive: 7.36, relic: 54.37 } as Record<string, number>, // balance-numbers.md "loot": the Unknown kinds' weights = each kind's share of the tickets loot deals a game (E-0382 step 4); was { recruit: 48.22, captive: 9.22, relic: 42.56 }
++    unknownKinds: { recruit: 38.26, captive: 7.36, relic: 54.38 } as Record<string, number>, // balance-numbers.md "loot": the Unknown kinds' weights = each kind's share of the tickets loot deals a game (E-0382 step 4); was { recruit: 48.22, captive: 9.22, relic: 42.56 }
+     // balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold
+     // R99 (Enemy Mods section 1, point 134): the T3 counter mods a quest carries, on every foe: hard and nightmare one (the nightmare's T4 is
+     // Quest.elite), easy and medium none ("easy and medium are plain"); picked from a deal of modDeal (D-0310). Was 1 / 1 / 2 / 2 starred mods
+diff --git a/v5/src/web/look.ts b/v5/src/web/look.ts
+index 6019106ef..7ec4e466b 100644
+--- a/v5/src/web/look.ts
++++ b/v5/src/web/look.ts
+@@ -244,7 +244,7 @@ const TILE_ART: Record<string, string[]> = {
+   Workshop: ['woodenware', 'rope', 'planks', 'games', 'parchment', 'practice weapons', 'clay', 'pottery', 'salt', 'bombs', 'furniture', 'cushions', 'luxury furniture', 'empty'],
+   Tailor: ['linen', 'leather', 'basic clothes', 'boots', 'bandages', 'cloak', 'buckles', 'fine clothes', 'fine boots', 'gloves', 'rags', 'hats', 'rugs', 'winterwear', 'velvet', 'empty'],
+   Smithy: ['iron', 'steel', 'iron tools', 'steel tools', 'glassware', 'cages', 'jewelry', 'armaments', 'mail', 'machinery', 'empty'],
+-  'Alchemy Lab': ['oil', 'soap', 'salve', 'moonshine', 'potion', 'dye', 'ink', 'medicines', 'liqueur', 'fragrance', 'poison', 'lye', 'lotions', 'empty'],
++  'Alchemy Lab': ['oil', 'soap', 'salve', 'moonshine', 'potion', 'dye', 'ink', 'medicines', 'liqueur', 'fragrance', 'lye', 'lotions', 'empty'],
+   Apothecary: ['bandages', 'salve', 'potion', 'poison', 'medicines', 'tea', 'pipeweed', 'sweet resin', 'opium', 'empty'], // D-1070: its pictures are the ones drawn where these goods were made (TILE_FROM); poison its own (E-0379)
+   Kitchen: ['gruel', 'juice', 'bread', 'cheese', 'meal', 'tea', 'beer', 'wine', 'feast', 'sweets', 'roast', 'soup', 'sugar', 'jerky', 'preserved food', 'empty'],
+   Shrine: ['charms', 'spirit essence', 'candles', 'incense', 'holy water', 'empty'],
+@@ -255,7 +255,7 @@ const TILE_ART: Record<string, string[]> = {
+ /** D-1136: the new workshops (Brewery, Scriptorium, Atelier) are drawn with the pictures of the goods they took over, until their own art. */
+ const TILE_FROM: Record<string, Record<string, string>> = {
+   Apothecary: { bandages: 'Tailor', salve: 'Alchemy Lab', potion: 'Alchemy Lab', medicines: 'Alchemy Lab', tea: 'Kitchen', empty: 'Alchemy Lab' },
+-  "Hunter's Lodge": { beasts: 'Pasture' }, 'Alchemy Lab': { poison: 'Apothecary' }, // E-0415: a good that moved keeps the picture drawn where it was made
++  "Hunter's Lodge": { beasts: 'Pasture' }, // D-1103 point 1128: poison is the Apothecary's own // E-0415: a good that moved keeps the picture drawn where it was made
+   Brewery: { juice: 'Kitchen', beer: 'Kitchen', wine: 'Kitchen', moonshine: 'Alchemy Lab', liqueur: 'Alchemy Lab', empty: 'Kitchen' },
+   Scriptorium: { parchment: 'Workshop', ink: 'Alchemy Lab', empty: 'Workshop' },
+   Atelier: { games: 'Workshop', empty: 'Workshop' },
+@@ -263,7 +263,7 @@ const TILE_FROM: Record<string, Record<string, string>> = {
+ // E-0415: the goods the new workshops brought are drawn on their own files
+ TILE_ART.Brewery = [...Object.keys(TILE_FROM.Brewery!), 'grog', 'mead', 'mulled wine'];
+ TILE_ART.Scriptorium = [...Object.keys(TILE_FROM.Scriptorium!), 'books'];
+-TILE_ART.Atelier = [...Object.keys(TILE_FROM.Atelier!), 'instruments', 'art', 'figurines', 'fine art'];
++TILE_ART.Atelier = [...Object.keys(TILE_FROM.Atelier!), 'art', 'figurines', 'fine art']; // D-1103 point 1128: instruments removed
+ /** D-1136 (D-1103 points 544, 560, 574): a renamed good keeps its old picture file until it is redrawn. */
+ const OLD_FILE: Record<string, string> = { ore: 'iron ore', moonshine: 'spirits', buckles: 'belts and clasps' };
+ /** E-0463 (the designer, 2026-12-06: "pls add images for the embassy tiles"): an Embassy tile's key is the favour of the faction it lobbies;
+@@ -276,7 +276,7 @@ const RECIPE_ART: Record<string, string[]> = {
+   Pasture: ['milk/vegetables', 'milk/grain', 'meat/vegetables', 'meat/grain', 'wool/vegetables', 'wool/grain'],
+   Tailor: ['basic clothes/linen', 'basic clothes/wool', 'hats/grain', 'hats/wool', 'cloak/wool+oil', 'cloak/velvet'],
+   Smithy: ['iron/ore+wood', 'iron/ore+coal'],
+-  'Alchemy Lab': ['oil/fish', 'oil/flax', 'dye/flowers+lye', 'dye/mushrooms+lye', 'poison/flowers+moonshine', 'poison/mushrooms+moonshine'],
++  'Alchemy Lab': ['oil/fish', 'oil/flax', 'dye/flowers+lye', 'dye/mushrooms+lye'], // D-1103 point 1128: poison moved to the Apothecary (its good picture)
+   Kitchen: ['gruel/grain+water', 'gruel/vegetables+water', 'soup/fish+water', 'soup/mushrooms+water', 'meal/vegetables+eggs+fish', 'meal/vegetables+mushrooms+fish',
+     'meal/vegetables+eggs+mushrooms', 'meal/eggs+fish+mushrooms', 'preserved food/fish+salt+pottery', 'preserved food/vegetables+salt+pottery',
+     'feast/meal+soup+jerky', 'feast/meal+soup+preserved food'],
