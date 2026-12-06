@@ -54,16 +54,18 @@ export const P = {
     // offers at the tier it runs at (index 0 = T1, as built): requests a week, the top tier of a good a Supply asks, the kinds it deals
     // (the Fourth and Fifth offer upgrades are gone: the tier steps carry the count). D-1019: a Supply's bundle is sized from surplusWp.
     byTier: [
-      { offers: 1, goodTier: 1, kinds: ['supply'] },
+      { offers: 1, goodTier: 1, kinds: ['supply'] }, // D-1103 point 1120: offers standing on the board, 1 at T1 and 2 from T2 (was 1 / 2 / 3 / 5 a week)
       { offers: 2, goodTier: 2, kinds: ['supply', 'loan'] }, // D-1094 point 32 (7): the Captive buyer goes (captive requests are the Broker's Hall's)
-      { offers: 3, goodTier: 3, kinds: ['supply', 'loan'] }, // D-1096 point 8: the Relic buyer goes (the relic request is the Broker's Hall's)
-      { offers: 5, goodTier: 4, kinds: ['supply', 'loan'] },
+      { offers: 2, goodTier: 3, kinds: ['supply', 'loan'] }, // D-1096 point 8: the Relic buyer goes (the relic request is the Broker's Hall's)
+      { offers: 2, goodTier: 4, kinds: ['supply', 'loan'] },
     ] as { offers: number; goodTier: number; kinds: string[] }[],
+    weeks: 5,                // D-1103 point 1120 (the designer: "contract office requests should each last 5 weeks same as broker hall"): an offer stands this many weeks
+    reroll: 10,              // D-1103 point 1120 ("and same has reroll too"): a reroll's gold, the Broker's (P.broker.reroll)
     kindWeights: { supply: 1, loan: 1 } as Record<string, number>, // D-0405: each offer one of the kinds its tier allows (byTier), drawn at random; D-0436: each kind's share of the board's places, so a Captive buyer (standing captiveWeeks) is drawn at its weight / captiveWeeks
     // D-1019 (balance-numbers.md, the office table; the peg: side incomes a week = 1/2 the weekly quest's expected surplus, split over the
     // offers): every offer pays what it takes (the goods' value, the loaned merc's week, the item's floor) plus its surplus S. S an offer in
     // WP by the board's threat level, Lv 1 to 21 (the last repeats above), for an office at its level's tier and target Effectiveness:
-    surplusWp: [0.3, 0.5, 1.4, 1.8, 2.2, 2.6, 3.3, 3.9, 4.6, 5.4, 6.2, 6.3, 7.3, 8.4, 9.5, 10.8, 12.9, 15.2, 17.5, 19.9, 22.6] as number[], // balance-numbers.md "office": S an offer by the board's level: SIDE_PEG x the weekly quest's whole surplus over its 1x part / the tier's offers (D-1058)
+    surplusWp: [0.3, 0.5, 1.4, 1.8, 2.2, 2.6, 3.2, 3.8, 4.5, 5.3, 6, 9.2, 10.7, 12.3, 14, 15.8, 31.4, 36.8, 42.5, 48.6, 55.2] as number[], // balance-numbers.md "office": S an offer by the board's level: SIDE_PEG x the weekly quest's whole surplus over its 1x part / the tier's offers (D-1058)
     // D-1019: the office's Effectiveness scales S: x (1 + its Effectiveness) / (1 + the level's target). The target is the key table's
     // Effectiveness row, [level, target], linear between (balance-numbers.md "Root targets": 0 / 0 / 10 / 50 / 120 / 250% at Lv 1 / 2 / 6 / 11 / 16 / 21)
     stepTarget: [[1, 0], [6, 0.1], [11, 0.2], [16, 0.3], [21, 0.3]] as [number, number][], // D-1103 point 1014: balance.md's STEPS row, the tier steps a building has by the row (a toggle-less, worker-less building's whole Effectiveness)
@@ -861,7 +863,7 @@ export const P = {
     // E-0387 (R100): the enemy budget, the boss share, the squad-size threat and the foe count are gone: the foe generator (P.foes) derives every fight
     nightmareWeeks: 4,       // D-0804 (designer: "only gets rerolled once you do it or after 4 weeks"): the weeks a nightmare quest stands on the board
     // balance.md: the rest are Unknowns; D-1178: a relic Unknown from week 1 (roster's ticketKinds); D-0428: a captive only once the pens stand
-    unknownKinds: { recruit: 38.55, captive: 7.4, relic: 54.05 } as Record<string, number>, // balance-numbers.md "loot": the Unknown kinds' weights = each kind's share of the tickets loot deals a game (E-0382 step 4); was { recruit: 48.22, captive: 9.22, relic: 42.56 }
+    unknownKinds: { recruit: 38.27, captive: 7.36, relic: 54.37 } as Record<string, number>, // balance-numbers.md "loot": the Unknown kinds' weights = each kind's share of the tickets loot deals a game (E-0382 step 4); was { recruit: 48.22, captive: 9.22, relic: 42.56 }
     // balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold
     // R99 (Enemy Mods section 1, point 134): the T3 counter mods a quest carries, on every foe: hard and nightmare one (the nightmare's T4 is
     // Quest.elite), easy and medium none ("easy and medium are plain"); picked from a deal of modDeal (D-0310). Was 1 / 1 / 2 / 2 starred mods
@@ -1128,7 +1130,7 @@ innRows: [
     // D-1098 point 37, D-1099 points 9 and 11: the ticket rows' weights, fitted on paper to the counts a game the key table needs (recruits:
     // the manpower rows less the ladder's; captives: half of that, the designer's "captive tickets per game to be half of mercs for now";
     // relics: the relic slots the Effectiveness split fills). Written by tools/balance-apply.mjs; a row's own `weight` stands where absent
-    ticketWeights: { recruit: 0.771, captive: 0.148, relic: 3.99, box: 0.842 } as Record<string, number>, // D-1103 point 1073: refitted at 1.5 relic tickets a merc a tier (RELICS_PER_MERC; was 0.509 / 0.297 / 1.37 / 0.448 at one); D-1103 point 1014: refitted (15 fewer upgrades, a shorter paper game; was 0.462 / 0.262 / 1.24 / 0.412); D-1238: refitted after the orb rows (they weigh the relic row's) and the relic-ticket curve; was { recruit: 0.41, captive: 0.216, relic: 0.977, box: 0.353 } // balance-numbers.md "loot": D-1098 point 37, D-1099 points 9 and 11: each ticket row's weight fitted so loot deals the tickets a game the rows need: recruits = the Lv 21 manpower less the starters less the ladder's recruits; captives = half the recruits loot deals; relics (D-1179) = one relic a merc at each anchor's star from T1, less the ladder's relic Unknowns, each tier (the Reliquary's outside, as the Inn's: D-1103 point 710); the box row's so no difficulty deals a box in more than 10% of its quests at any level (R61, D-1100 point 14)
+    ticketWeights: { recruit: 1.42, captive: 0.273, relic: 6.13, box: 1.16 } as Record<string, number>, // D-1103 point 1073: refitted at 1.5 relic tickets a merc a tier (RELICS_PER_MERC; was 0.509 / 0.297 / 1.37 / 0.448 at one); D-1103 point 1014: refitted (15 fewer upgrades, a shorter paper game; was 0.462 / 0.262 / 1.24 / 0.412); D-1238: refitted after the orb rows (they weigh the relic row's) and the relic-ticket curve; was { recruit: 0.41, captive: 0.216, relic: 0.977, box: 0.353 } // balance-numbers.md "loot": D-1098 point 37, D-1099 points 9 and 11: each ticket row's weight fitted so loot deals the tickets a game the rows need: recruits = the Lv 21 manpower less the starters less the ladder's recruits; captives = half the recruits loot deals; relics (D-1179) = one relic a merc at each anchor's star from T1, less the ladder's relic Unknowns, each tier (the Reliquary's outside, as the Inn's: D-1103 point 710); the box row's so no difficulty deals a box in more than 10% of its quests at any level (R61, D-1100 point 14)
     // D-1097 points 8, 15: the easy quest's whole reward (gold) at each level, Lv 1 to 21: an item's value is this at its level. Written by
     // tools/balance-apply.mjs from the paper's quest('easy', L) (2 mercs to Lv 11, 3 from Lv 12, at the threat a level below, x 1.75 x 10 gold a WP)
     easyReward: [22, 32, 88, 113, 139, 166, 203, 244, 288, 336, 387, 458, 536, 619, 709, 804, 952, 1111, 1281, 1463, 1655] as number[], // D-1097 points 8, 15: the easy quest's whole reward (gold) at each level, Lv 1 to 21: an item's value is this at its level (the paper's quest('easy', L))

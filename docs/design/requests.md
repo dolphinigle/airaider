@@ -14,7 +14,7 @@ The Contracts Office's weekly board: offers from four kinds, Supply, Merc loan, 
 | Relic buyer | A relic of the named Type, optionally with a named quality or trait (D-0427) | The relic, permanently | Fixed price above floor |
 | ~~Captive buyer~~ (gone, D-1094 point 32 (7)) | A captive from the pens with the named BASE skill at the level, optionally a named gender, race or one of its traits (D-0428) | The captive, permanently | Fixed price above the Market floor |
 
-- Offers a week and their kinds by the office's tier (D-0644, the table below); random eligible kinds; mostly unfillable is fine if one is fillable (D-0403). Merc loans and Captive buyers ask for **BASE skill level** (D-0389 section 4, D-0428).
+- **Offers stand 5 weeks** (D-1103 point 1120, the designer: "contract office requests should each last 5 weeks same as broker hall" / "and same has reroll too. a T2 upgrade increase contarcts to ttwo"): an offer stays until filled, rerolled or its 5 weeks run out (`P.contracts.weeks`); a filled or rerolled place gets a new offer at the next week's start; Reroll costs `P.contracts.reroll` 10 gold (the Broker's; was a free Decline). Offers on the board and their kinds by the office's tier (D-0644, the table below); random eligible kinds; mostly unfillable is fine if one is fillable (D-0403). Merc loans and Captive buyers ask for **BASE skill level** (D-0389 section 4, D-0428).
 - Harder offers raise the level or add a second meaningful condition. Terms and due dates never reset on acceptance, reassignment or reload; delivery is the player's confirmation.
 - Needs goods never sell on the Market (D-0301); Supply is the only route for home stock to become gold. No new currency, no automatic Prestige payout.
 - **Captive buyer** (D-0428, designer: "yes add captive buyers"): the fourth kind, replacing D-0389's prisoner orders. The buyer asks for a specific captive (a BASE skill at a level, optionally a gender, a race or one of its traits, the D-0389 section 6 shape); the captive leaves the pens for good at a fixed price above the Market floor, the relic buyer's pricing frame (D-0405, D-0418). An ask is always one a captive the player can train toward could fill, never a trait the engine could not have dealt (D-0428). The premium and how often it appears are the balancer's (BT-011). Captives: [mercs.md](mercs.md); lessons: [training.md](training.md).
@@ -26,12 +26,12 @@ The Contracts Office's weekly board: offers from four kinds, Supply, Merc loan, 
 - **The building.** Contracts Office, a root of the Quest research tab (like the Farm and the Inn): the Library's research holds Prestige while it stays on (D-0409); Build costs goods and gold only, at the **tier-1 price** (2 wood + 25 g; was the tier-2 price, 3 wood + 120 g, before D-0644); every upgrade holds Prestige. Job: **Broker** (Negotiation, up to 2 slots, slot 2 at T3). Upgrades: the usual tier steps (+5% effectiveness each, D-0643) and gold levels; the Fourth and Fifth offer upgrades are gone (D-0644: the tier steps carry the board).
 - **The office grows with its tier** (D-0644, designer: "contract office should initially offer requests for basic things only cheaply, like wood etc, and onlhy offer 1 contract per week. as u upgrade the office it can offer more quests per week and offer more valuable requests."; `P.contracts.byTier`, the tier it runs at, a dark step lower). Both UIs show the row now and what the next tier step gives (the Contracts screen, the office's card and its tier step on Research):
 
-  | Office tier | Offers a week | Supply goods up to | Kinds |
+  | Office tier | Offers standing (point 1120) | Supply goods up to | Kinds |
   |---|---|---|---|
   | T1 (as built) | 1 | tier 1 (wood, water ...) | Supply |
   | T2 | 2 | tier 2 | Supply, Merc loan, Captive buyer (once the pens and the Captive Market stand, D-1068) |
-  | T3 | 3 | tier 3 | + Relic buyer |
-  | T4 | 5 | tier 4 | all |
+  | T3 | 2 (was 3) | tier 3 | + Relic buyer |
+  | T4 | 2 (was 5) | tier 4 | all |
 
   Its cost by step (the usual tier-step prices): research ◆2+ held; Build 2 wood + 25 g; T2 3 wood + 150 g + ◆3; T3 15 WP of planks/stone + 500 g + ◆6; T4 48 WP of iron/clay + 1,600 g + ◆10. Before D-0644: Build 3 wood + 120 g for a three-offer board of every kind; T2 + Fourth offer (1.5 wood + 60 g + ◆2) four offers; T3 + Fifth offer (6 WP + 200 g + ◆4) five.
 - **The board.** Dealt every week while the office stands lit, and the moment it is built (D-0508): **no Broker is needed**; the screen says why only when the office is unbuilt or dark. The tier's offers, each one of its kinds at equal odds (the Captive buyer once the pens stand, at an equal share of the places, D-0436). Terms are stamped when dealt and never change; the board vanishes at End week, but for an open Captive buyer, which stands until its last week (D-0435).

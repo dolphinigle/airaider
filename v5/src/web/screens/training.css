@@ -123,6 +123,7 @@
 .ct-sent { display: flex; align-items: center; gap: var(--s2); }
 .ct-act { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
 .ct-x { position: absolute; top: var(--s1); right: var(--s1); z-index: 1; }
+.ct-left { position: absolute; top: var(--s1); right: calc(var(--s1) + 34px); z-index: 1; padding: 1px 6px; border-radius: var(--r-pill); background: var(--sunk); font: 600 var(--t-xs) var(--body); color: var(--ink); } /* D-1103 point 1120: the weeks an offer still stands */
 .ct-stampbig { position: absolute; left: 50%; top: 38px; transform: translateX(-50%); padding: 2px var(--s2); border: 2px solid currentColor; border-radius: var(--r-sm);
   font: 700 var(--t-md)/1.2 var(--display); background: var(--panel); pointer-events: none; }
 .ct-stampbig.no { color: var(--bad); }

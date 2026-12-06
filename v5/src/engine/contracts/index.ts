@@ -78,7 +78,7 @@ const KIND_NAME: Record<string, string> = { loan: 'Merc loans' };
 export function officeText(tier: number, from?: number): string {
   const r = officeRow(tier), o = from ? officeRow(from) : null;
   const kinds = r.kinds.filter(k => k !== 'supply' && !o?.kinds.includes(k)).map(k => KIND_NAME[k] ?? k);
-  return [`${r.offers} request${r.offers === 1 ? '' : 's'} a week`, `Supply of goods up to tier ${r.goodTier}`, ...kinds].join(' · ');
+  return [`${r.offers} offer${r.offers === 1 ? '' : 's'} standing ${P.contracts.weeks} weeks`, `Supply of goods up to tier ${r.goodTier}`, ...kinds].join(' · '); // D-1103 point 1120
 }
 /** D-0644: the office's tier now and what its next tier step gives, both UIs' two lines (no next line past the top tier). */
 export function officeLines(s: GameState): string[] {
@@ -210,11 +210,14 @@ function dealRelicSale(s: GameState, pay: OfficePay, dealt: DealPick): RelicOffe
  */
 export function dealBoard(s: GameState, ev: GameEvent[]): void {
   const closed = closedReason(s);
-  s.contracts = { ...newContracts(), week: s.week, offers: [], closed: s.base.buildings[OFFICE] ? closed : '' };
+  // D-1103 point 1120: an open offer stands until filled, rerolled or its weeks run out (P.contracts.weeks); the places left get new ones
+  const kept = (s.contracts?.offers ?? []).filter(o => o.status === 'open' && (o.until ?? s.week) >= s.week);
+  s.contracts = { ...newContracts(), week: s.week, offers: closed ? [] : kept, closed: s.base.buildings[OFFICE] ? closed : '' };
   if (closed || !s.base.buildings[OFFICE]) return;
   // D-0644: the kinds the office's tier deals (P.contracts.byTier)
   const pay = officePay(s), allowed = officeRow(officeTier(s)).kinds, kinds = Object.keys(P.contracts.kindWeights).filter(k => allowed.includes(k)) as OfferKind[];
-  for (let i = 0, n = boardSize(s); i < n; i++) {
+  const n = boardSize(s), fresh0 = s.contracts.offers.length;
+  for (let i = fresh0; i < n; i++) {
     // D-1124 (D-1103 point 402): each offer first rolls faction-or-not; a relation event's offer is one of its kinds (trade a Supply or a relic
     // request, intelligence a loan or a captive sale; D-1137: the event's captive and relic kinds at any office tier, while the base holds one)
     const can = [...kinds, ...eventKinds(s)], dealt = rollDeal(s, 'offer', n, can);
@@ -222,9 +225,10 @@ export function dealBoard(s: GameState, ev: GameEvent[]): void {
     const kind = ek.length ? (ek.length > 1 ? pick(s.rng, ek) : ek[0]!) : weighted(s.rng, kinds, k => P.contracts.kindWeights[k]!); // D-1137: an event's kinds at even odds
     const o = kind === 'captive' ? dealCaptiveSale(s, pay, dealt!) : kind === 'relic' ? dealRelicSale(s, pay, dealt!) : kind === 'supply' ? dealSupply(s, pay, dealt) : dealLoan(s, pay, dealt);
     if (o.kind === 'supply') stampPay(s, o, pay.level);
+    o.until = s.week + P.contracts.weeks - 1;
     s.contracts.offers.push(o);
   }
-  ev.push({ t: 'info', text: `The Contracts Office: ${s.contracts.offers.length} offers on the board.` });
+  if (s.contracts.offers.length > fresh0) ev.push({ t: 'info', text: `The Contracts Office: ${s.contracts.offers.length - fresh0} new offer${s.contracts.offers.length - fresh0 === 1 ? '' : 's'} (${s.contracts.offers.length} on the board).` });
 }
 
 // ------------------------------------------------------------ a request's pay: easy's gold share, the rest loot (D-1097 point 14, D-1100)
@@ -329,7 +333,7 @@ export function contractsChoices(s: GameState): Choice[] {
         });
       }
     }
-    out.push({ id: `cd${n}`, label: `Decline offer ${n} (${o.kind})`, group: 'contracts', cmd: { t: 'declineOffer', offer: o.id } });
+    if (s.gold >= P.contracts.reroll) out.push({ id: `cd${n}`, label: `Reroll offer ${n} for ${P.contracts.reroll} gold (a new ${o.kind === 'loan' ? 'offer' : 'one'} next week; this one stands to week ${o.until ?? s.week})`, group: 'contracts', cmd: { t: 'declineOffer', offer: o.id } }); // D-1103 point 1120: was a free Decline
   }
   return out;
 }
@@ -343,7 +347,11 @@ export function applyContractsCommand(s: GameState, cmd: ContractsCommand, ev: G
   if (cmd.t === 'brokerFill' || cmd.t === 'brokerReroll' || cmd.t === 'brokerLevel' || cmd.t === 'brokerLean') return applyBrokerCommand(s, cmd, ev);
   const o = offerById(s, cmd.offer);
   if (!o) return err(ev, 'No such offer.');
-  if (cmd.t === 'declineOffer') { o.status = 'declined'; ev.push({ t: 'info', text: `Declined ${o.client}'s offer.` }); return; }
+  if (cmd.t === 'declineOffer') { // D-1103 point 1120: a reroll, the Broker's price
+    if (s.gold < P.contracts.reroll) return err(ev, `A reroll costs ${P.contracts.reroll} gold.`);
+    s.gold -= P.contracts.reroll; o.status = 'declined';
+    ev.push({ t: 'info', text: `${o.client}'s offer is let go for ${P.contracts.reroll} gold: a new one comes next week.` }); return;
+  }
   if (cmd.t === 'cancelLoan') {
     if (o.kind !== 'loan' || o.status !== 'accepted') return err(ev, 'That loan is not accepted.');
     const name = findMerc(s, o.unit ?? '')?.name ?? 'The merc';

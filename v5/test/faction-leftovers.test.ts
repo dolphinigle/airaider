@@ -24,7 +24,7 @@ const relic = (id: string, type: Relic['type']): Relic => ({ id, name: `Relic ${
 /** Deal `weeks` boards on fixed dice; the event's offers of `kind`. */
 function dealt<T>(s: GameState, kind: string, weeks: number): T[] {
   const out: T[] = [];
-  for (let w = 0; w < weeks; w++) { s.rng = seedRng(300 + w); dealBoard(s, []); out.push(...(s.contracts.offers.filter(o => o.kind === kind) as T[])); }
+  for (let w = 0; w < weeks; w++) { s.rng = seedRng(300 + w); if (s.contracts) s.contracts.offers = []; /* D-1103 point 1120: offers stand; clear to deal a fresh board */ dealBoard(s, []); out.push(...(s.contracts.offers.filter(o => o.kind === kind) as T[])); }
   return out;
 }
 

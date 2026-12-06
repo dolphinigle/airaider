@@ -89,9 +89,9 @@ describe('D-0405, D-0409: the office and the research gate', () => {
 });
 
 describe('D-0405: the weekly board', () => {
-  it('deals three offers of the two kinds, stamped; the same seed deals the same board', () => {
+  it('deals two offers of the two kinds at T3 (D-1103 point 1120: 1 at T1, 2 from T2), stamped; the same seed deals the same board', () => {
     const { s } = office();
-    expect(s.contracts.offers).toHaveLength(3);
+    expect(s.contracts.offers).toHaveLength(2);
     expect(s.contracts.week).toBe(4);
     for (const o of s.contracts.offers) { expect(['supply', 'loan']).toContain(o.kind); expect(o.status).toBe('open'); expect(o.text.length).toBeGreaterThan(10); }
     expect(office().s.contracts.offers).toEqual(s.contracts.offers);
@@ -101,17 +101,17 @@ describe('D-0405: the weekly board', () => {
     expect([...kinds].sort()).toEqual(['loan', 'supply']);
   });
 
-  it('the board is dealt with nobody in the office, three offers at the base pay (D-0508)', () => {
+  it('the board is dealt with nobody in the office, its offers at the base pay (D-0508)', () => {
     const { s } = office(5, false);
     delete s.base.output[OFFICE];
     dealBoard(s, []);
     expect(s.contracts.closed).toBe('');
-    expect(s.contracts.offers).toHaveLength(3);
+    expect(s.contracts.offers).toHaveLength(2);
     expect(officePay(s).eff).toBeCloseTo(buildingWp(s, OFFICE).eff - 1); // its tier steps' Effectiveness, with nobody in it
     // the same through the week start, and the moment the office is built
     s.phase = 'report'; s.screen = { name: 'report' };
     startNextWeek(s, []);
-    expect(s.contracts.offers).toHaveLength(3);
+    expect(s.contracts.offers).toHaveLength(2);
     let t = newGame({ seed: 1 });
     t.base.buildings.Library = makeBuilding('Library');
     t.base.prestige.held = 200; t.base.research.push(OFFICE); t.gold = 900; t.stock = { wood: 50, planks: 30, stone: 30, clay: 30 }; // D-1136: wood and clay (the Halls line)
@@ -141,15 +141,24 @@ describe('D-0405: the weekly board', () => {
     }
   });
 
-  it('startNextWeek deals the new board; the old board is gone', () => {
-    const { s } = office(5, false);
+  it('D-1103 point 1120: startNextWeek keeps the open offers standing until their weeks run out; a filled or rerolled place gets a new one', () => {
+    const { s } = office(5);
     s.phase = 'report'; s.screen = { name: 'report' };
+    const ids0 = s.contracts.offers.map(o => o.id);
     startNextWeek(s, []);
-    expect(s.contracts.offers).toHaveLength(3);
+    expect(s.contracts.offers.map(o => o.id)).toEqual(ids0); // still standing
     expect(s.contracts.week).toBe(s.week);
+    for (const o of s.contracts.offers) expect(o.until).toBeGreaterThanOrEqual(s.week);
+    s.contracts.offers[0]!.status = 'declined'; // rerolled
     s.base.output[OFFICE] = 0;
+    s.phase = 'report';
     startNextWeek(s, []);
-    expect(s.contracts.offers).toHaveLength(3);
+    expect(s.contracts.offers).toHaveLength(2);
+    expect(s.contracts.offers.map(o => o.id)).not.toContain(ids0[0]);
+    expect(s.contracts.offers.map(o => o.id)).toContain(ids0[1]);
+    const last = Math.max(...s.contracts.offers.map(o => o.until ?? 0));
+    while (s.week <= last) { s.phase = 'report'; startNextWeek(s, []); }
+    expect(s.contracts.offers.every(o => !ids0.includes(o.id))).toBe(true); // out of weeks: replaced
     expect(s.contracts.closed).toBe('');
   });
 
@@ -179,8 +188,8 @@ describe('D-0405: the weekly board', () => {
     tier(s, 1);
     const show = (x: GameState): string => renderScreen(x, choices(x));
     const t = show({ ...s, screen: { name: 'contracts' } });
-    expect(t).toMatch(/Now \(T1\): 1 request a week · Supply of goods up to tier 1/);
-    expect(t).toMatch(/Tier 2 gives: 2 requests a week · Supply of goods up to tier 2 · Merc loans/);
+    expect(t).toMatch(/Now \(T1\): 1 offer standing 5 weeks · Supply of goods up to tier 1/);
+    expect(t).toMatch(/Tier 2 gives: 2 offers standing 5 weeks · Supply of goods up to tier 2 · Merc loans/);
     const card = show({ ...s, screen: { name: 'building', id: OFFICE } });
     expect(card).toMatch(/Tier 2 gives:/);
     tier(s, 4);
@@ -390,7 +399,7 @@ describe('D-0405: the week report, history and screens', () => {
     expect(text).toMatch(/Contracts Office T3/);
     expect(text).toMatch(/every offer pays \+\d+ gold over its worth \(Effectiveness \+\d+%, on target at \+\d+% for Threat Lv \d+\)/);
     expect(text).not.toMatch(/Broker|did no work|No board/);
-    for (let i = 1; i <= 3; i++) expect(text).toMatch(new RegExp(`\\n  ${i}\\. (Supply|Merc loan)`));
+    for (let i = 1; i <= 2; i++) expect(text).toMatch(new RegExp(`\\n  ${i}\\. (Supply|Merc loan)`));
   });
 
   it('the base lists the office door only once it is built; choice ids stay unique on the board screen', () => {

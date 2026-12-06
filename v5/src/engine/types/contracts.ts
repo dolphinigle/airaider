@@ -17,6 +17,7 @@ interface OfferBase {
   client: string;          // the engine's client name (the AI may rewrite it later; none is asked for yet)
   text: string;            // the ask as one line, written when the offer is dealt
   result?: string;         // once done: what happened (the report line)
+  until?: number;          // D-1103 point 1120: the last week it stands on the board (P.contracts.weeks from the week dealt)
   // D-1097 point 14 ("for quests and all requests, should just make half of it to be gold, then the other half is given to the LOOT engine"):
   // a request's pay, stamped when dealt: half its price in gold, the other half a loot pull (its things and the rest in gold); absent on a loan
   pay?: { gold: number; drops: Drop[] };

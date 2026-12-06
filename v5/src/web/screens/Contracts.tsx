@@ -40,7 +40,7 @@ const pays = (o: Offer) => (o.kind === 'captive' || o.kind === 'relic'
   ? <>{gold(o.pay.gold, ['Pays', `${o.pay.gold} gold`, `and loot worth about ${(o.kind === 'loan' ? o.fee : o.price) - o.pay.gold} gold`])}{o.pay.drops.map((d, i) => <Chip key={i} size="sm" icon={d.kind === 'goods' ? <GoodIcon good={d.good} /> : d.kind === 'box' ? '🎁' : d.kind === 'item' ? '🧪' : '🎴'} text={dropWords(d)} tip={['Loot', dropLabel(d)]} />)}</>
   : gold(o.kind === 'loan' ? o.fee : o.price));
 
-/** One notice: the kind icon, the client, WANT, GET and the way to fill it; ✕ declines. */
+/** One notice: the kind icon, the client, WANT, GET and the way to fill it; its weeks left; 🎲 rerolls (D-1103 point 1120, was ✕ declines). */
 function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
   const k = KIND[o.kind], decline = cs.find(c => c.id === `cd${n}`), open = o.status === 'open';
   const pick = (t: 'unit' | 'relic', id: string): Choice | undefined => cs.find(c => c.cmd.t === 'offer' && c.cmd.offer === o.id && (c.cmd as Record<string, unknown>)[t] === id);
@@ -111,8 +111,10 @@ function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
           <span className="ct-row"><span className="ct-arrow" aria-hidden="true">➜</span>{get}</span>
           {fill && <span className="ct-act">{fill}</span>}
         </span>} />
-      {o.status === 'declined' && <span className="ct-stampbig no" {...tip(['Declined'])}>✕</span>}
-      {open && decline && <span className="ct-x"><IconBtn icon="✕" size="sm" tip={['Decline', decline.label]} c={decline} send={send} /></span>}
+      {o.status === 'declined' && <span className="ct-stampbig no" {...tip(['Rerolled', 'a new offer comes next week'])}>🎲</span>}
+      {/* D-1103 point 1120: an offer stands its weeks; a reroll (gold) brings a new one next week */}
+      {open && o.until != null && <span className="ct-left" data-testid="offer-left" {...tip(['Stands until', `week ${o.until}`])}>⏳ {Math.max(1, o.until - s.week + 1)} wk</span>}
+      {open && decline && <span className="ct-x"><IconBtn icon="🎲" size="sm" tip={['Reroll', decline.label]} c={decline} send={send} /></span>}
     </div>
   );
 }
