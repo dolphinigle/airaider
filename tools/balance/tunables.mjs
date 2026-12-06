@@ -197,7 +197,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   RUNG_WEEKS: 3,
   // D-1099 point 15, the designer: "we want most of the good recruits to be from lootboxes / quests. so lets aim for 300% at 21": the Inn's
   // and the Captive Market's ticket IR at the Lv 21 row (staff of the row's base WP, the no-toggle buildings' Effectiveness); k derived
-  INN_IR_TOP: 6, // D-1103 point 1114 (the designer: "double the increased rarity from inn and captive markets"); was 3
+  INN_IR_TOP: 4.5, // D-1103 point 1131 (the designer: "so it is still increased but by 50% instead of 100%"): the first value 3 x 1.5; point 1114 had doubled it to 6
   // D-1099 point 16, the designer: a quest's coin share by difficulty, "easy 70%, medium 60%, hard 50%, nightmare 40%" (its gold part and its
   // pull's gold); each card's gold part (P.loot.questGold) is derived so the total lands there
   COIN_SHARE: { easy: 0.7, medium: 0.6, hard: 0.5, nightmare: 0.4 },
