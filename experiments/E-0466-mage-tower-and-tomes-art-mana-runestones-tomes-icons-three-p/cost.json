@@ -1,0 +1,44 @@
+[
+  {
+    "at": "2026-12-06T14:12:30.644Z",
+    "sheet": "icons",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "medium",
+    "background": "transparent",
+    "status": 200,
+    "in": 316,
+    "out": 439,
+    "cost": 0.01475,
+    "ms": 18698,
+    "ok": true
+  },
+  {
+    "at": "2026-12-06T14:12:42.037Z",
+    "sheet": "tiles",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "medium",
+    "background": "auto",
+    "status": 200,
+    "in": 394,
+    "out": 439,
+    "cost": 0.01514,
+    "ms": 29101,
+    "ok": true
+  },
+  {
+    "at": "2026-12-06T14:12:46.719Z",
+    "sheet": "building-magetower",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "medium",
+    "background": "auto",
+    "status": 200,
+    "in": 468,
+    "out": 439,
+    "cost": 0.01551,
+    "ms": 31766,
+    "ok": true
+  }
+]

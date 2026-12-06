@@ -248,7 +248,7 @@ const TILE_ART: Record<string, string[]> = {
   Apothecary: ['bandages', 'salve', 'potion', 'poison', 'medicines', 'tea', 'pipeweed', 'sweet resin', 'opium', 'empty'], // D-1070: its pictures are the ones drawn where these goods were made (TILE_FROM); poison its own (E-0379)
   Kitchen: ['gruel', 'juice', 'bread', 'cheese', 'meal', 'tea', 'beer', 'wine', 'feast', 'sweets', 'roast', 'soup', 'sugar', 'jerky', 'preserved food', 'empty'],
   Shrine: ['charms', 'spirit essence', 'candles', 'incense', 'holy water', 'empty'],
-  'Mage Tower': ['magic scrolls', 'lightning essence', 'frost essence', 'fire essence', 'dark essence', 'empty'], // D-0574; D-1103 point 583: strong fertilizer removed; point 1133: the Laboratory renamed (mana and runestones wait on their art)
+  'Mage Tower': ['mana', 'runestones', 'magic scrolls', 'lightning essence', 'frost essence', 'fire essence', 'dark essence', 'empty'], // D-0574; D-1103 point 583: strong fertilizer removed; point 1133: the Laboratory renamed; mana and runestones drawn in E-0466
 };
 /** A tile's top view of the plot (or station), spaces as hyphens; null for a picture not drawn (the GUI draws the good's icon on its ground). */
 /** D-1070: a building drawn with another's pictures, by good (the Apothecary's goods were made in the Tailor, the Alchemy Lab and the Kitchen). */
@@ -263,7 +263,7 @@ const TILE_FROM: Record<string, Record<string, string>> = {
 };
 // E-0415: the goods the new workshops brought are drawn on their own files
 TILE_ART.Brewery = [...Object.keys(TILE_FROM.Brewery!), 'grog', 'mead', 'mulled wine'];
-TILE_ART.Scriptorium = [...Object.keys(TILE_FROM.Scriptorium!), 'books'];
+TILE_ART.Scriptorium = [...Object.keys(TILE_FROM.Scriptorium!), 'books', 'tomes']; // tomes: E-0466
 TILE_ART.Atelier = [...Object.keys(TILE_FROM.Atelier!), 'art', 'figurines', 'fine art']; // D-1103 point 1128: instruments removed
 TILE_ART.Workshop!.push('glassware'); TILE_ART['Alchemy Lab']!.push('bombs');
 /** D-1136 (D-1103 points 544, 560, 574): a renamed good keeps its old picture file until it is redrawn. */
