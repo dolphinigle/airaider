@@ -17,6 +17,7 @@ import type { ScreenProps } from './screens/props';
 import { LeanChips, TicketLine, UnitIcons } from './icons';
 import { Stars } from './ui';
 import { AiLog } from './ai-log';
+import { SaveSlots } from './SaveSlots';
 import { Badge, Chip, CountUp, Drawer, Gauge, IconBtn, Modal, MoraleArrow, Panel, PortraitCard, num, pushToast, signed, tip, useNarrow, type Tone } from './kit';
 import './shell.css';
 
@@ -267,7 +268,8 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, o
         <AiMenu ai={ai} busy={ai.mode !== 'off' ? aiBusy : 0} />
         <Panel icon="🔊" title="Sound"><SoundControl /></Panel>
         <DifficultyPanel s={s} lower={lower ?? []} send={c => { close(); send?.(c); }} />
-        <Panel icon="💾" title="Game" right={<span className="sh-note" {...tip(['Seed', 'saved after every step'])}>🌱 {s.seed}</span>}>
+        <Panel icon="💾" title="Save slots" testid="slots-panel"><SaveSlots game={s} onLoad={g => { close(); onLoad(g); }} /></Panel>
+        <Panel icon="💾" title="Game" right={<span className="sh-note" {...tip(['Seed', 'autosaved after every step'])}>🌱 {s.seed}</span>}>
           <span className="row">
             <button type="button" className="btn small" onClick={() => exportSave(s)}>💾 Export save</button>
             <ImportBtn onLoad={g => { close(); onLoad(g); }} bad={m => alert(m)} />
@@ -504,14 +506,14 @@ function DifficultyPanel({ s, lower, send }: { s: GameState; lower: Choice[]; se
 export function StartScreen({ prefs, setPrefs, onBegin, onResume, ai }: { prefs: Prefs; setPrefs: Dispatch<SetStateAction<Prefs>>; onBegin: (seed: number, difficulty: GameDifficulty) => void; onResume: (g: GameState) => void; ai: GuiAi }) {
   const saved = loadSave(), ok = saved?.v === 5 ? saved : null;
   const [msg, setMsg] = useState(''); // an imported file that is not a save
-  const [opts, setOpts] = useState(false), [pick, setPick] = useState(false), [diff, setDiff] = useState<GameDifficulty>(prefs.difficulty ?? 'hard');
+  const [opts, setOpts] = useState(false), [pick, setPick] = useState(false), [slots, setSlots] = useState(false), [diff, setDiff] = useState<GameDifficulty>(prefs.difficulty ?? 'hard');
   const top = ok ? [...ok.roster.mercs].sort((a, b) => b.level - a.level || unitStar(b) - unitStar(a)).slice(0, 3) : [];
   return (
     <div className="start">
       <div className="start-box">
         <h1 className="title"><span className="title-mark" aria-hidden="true">⚔</span> airaider</h1>
         {ok && (
-          <Panel className="start-continue" testid="continue">
+          <Panel className="start-continue" testid="continue" title="Autosave" icon="⟳">
             <span className="sc-faces">{top.map(m => <PortraitCard key={m.id} m={m} size="xs" />)}</span>
             <span className="sc-chips">
               <Chip icon="📅" n={ok.week} tip={['Week']} />
@@ -523,6 +525,7 @@ export function StartScreen({ prefs, setPrefs, onBegin, onResume, ai }: { prefs:
         )}
         <span className="row center">
           <button type="button" className={`btn big ${ok ? '' : 'go'}`} data-testid="new-game" onClick={() => setPick(true)}>New company</button>
+          <button type="button" className="btn big" data-testid="load-game" onClick={() => setSlots(true)}>📂 Load game</button>
           <button type="button" className="btn big" data-testid="options-btn" onClick={() => setOpts(true)}>⚙ Options</button>
         </span>
         {msg && <p className="note bad">{msg}</p>}
@@ -533,6 +536,8 @@ export function StartScreen({ prefs, setPrefs, onBegin, onResume, ai }: { prefs:
         <p className="note">Easier settings only change how many goods the needs use: Morale and Terror still count the same. You can lower it later, never raise it.</p>
         <span className="row center"><button type="button" className="btn go big" data-testid="diff-begin" onClick={() => { setPick(false); onBegin(prefs.seed, diff); }}>Begin on {difficultyName(diff)}</button></span>
       </Modal>
+      {/* FT-060: the save slots (saving is in the game's ⚙ Settings) */}
+      <Modal open={slots} onClose={() => setSlots(false)} title="Load game" icon="📂" testid="slots"><div className="start-slots"><SaveSlots onLoad={g => { setSlots(false); onResume(g); }} /></div></Modal>
       <Drawer open={opts} onClose={() => setOpts(false)} title="Options" icon="⚙" testid="options">
         <Panel icon="🌱" title="Seed">
           <span className="row">

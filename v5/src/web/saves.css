@@ -1,0 +1,18 @@
+/* FT-060: the save slots (SaveSlots.tsx) */
+.saveslots { display: grid; gap: var(--s2); width: 100%; }
+.ss-name { display: flex; align-items: center; gap: var(--s2); font-weight: 600; }
+.ss-name input::placeholder { color: var(--muted); opacity: 1; }
+.ss-name input { flex: 1; min-width: 0; padding: 4px 8px; border: 1px solid var(--edge); border-radius: var(--r-sm); font: inherit; font-weight: 400; background: var(--panel); color: var(--ink); }
+.ss-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s2); width: 100%; }
+.ss-row { box-sizing: border-box; width: 100%; display: grid; gap: var(--s1); padding: var(--s2); border: 1px solid var(--edge); border-radius: var(--r); background: var(--card); color: var(--ink); }
+.ss-row.ss-empty { background: var(--sunk); }
+.ss-head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s2); }
+.ss-title { font-size: 1rem; overflow-wrap: anywhere; }
+.ss-when { font-size: .8rem; color: var(--muted); white-space: nowrap; }
+.ss-chips { display: flex; flex-wrap: wrap; gap: var(--s1); }
+.ss-btns, .ss-ask { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.ss-ask > span { font-weight: 600; flex-basis: 100%; }
+.start-slots { width: 100%; }
+.ss-n { display: inline-grid; place-items: center; min-width: 1.4em; height: 1.4em; margin-right: var(--s2); border-radius: var(--r-pill); background: var(--ink); color: var(--panel); font-size: .8rem; }
+.ss-msg { margin: 0; padding: var(--s2); border: 1px solid currentColor; border-radius: var(--r); font-weight: 600; }
+.ss-ask .btn { min-height: 32px; min-width: 56px; }

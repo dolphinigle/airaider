@@ -1,7 +1,7 @@
 // Text UI (ARCHITECTURE.md "Text UI"): new / show / do / auto against a save file. Renders state and choices, prints
 // events; no rules here. Built for an agent: one command per call, compact screens, numbered choices (D-0322, D-0323).
 
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { DIFFICULTIES, P, choices, difficultyLine, difficultyOf, inventoryView, newGame, pullCards, pullOrRevealText, stallGoods, step } from '../engine/index';
@@ -17,6 +17,7 @@ import { endWeekText } from './screens/contracts';
 import { aiOptions, printAiLog, renderPrompts, settleAi } from './ai';
 import { artCmd, editCmd, epithetCmd, regenCmd } from './unitart';
 import type { AiOptions } from '../ai/index';
+import { SLOTS, deleteSlot, listSlots, readSlot, slotLine, writeSlot, type KV } from '../web/saves';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const DEFAULT_SAVE = resolve(ROOT, 'saves/cli.json');
@@ -46,6 +47,8 @@ const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--save
        cli tile <building> <n|a-b|all> <good|recipe key|none>   paint tiles (free; a good with several recipes is painted by one key, "oil/fish": the card lists them) · cli tile buy <building>   buy the next tile · cli tile auto <building> on|off   the Auto planner (once researched)
        cli inv [n]                           the Inventory (consumables, rarest first); n opens one: its targets, lit or dimmed with the reason, and the odds
        cli use <n> on <k>                    use consumable n of \`inv\` on its target k (as listed by \`inv n\`)
+       cli slots [save <n> [name...] [yes] | load <n> | del <n> [yes]]   the save slots (FT-060, the GUI's): list them, save the game to slot n (yes: overwrite),
+                                             load slot n as the game (it replaces the --save file), delete one (yes: confirm); files beside the save (saves/slot.N.json)
        cli ailog [--n 20] [--full] [--provider haiku]   the AI call log (saves/ai-calls.jsonl)
        cli prompts [--seed 7]                render one prompt of each AI call kind to test/prompts/*.txt
        any command: --save path (default saves/cli.json) · --ai off|luna|sonnet|haiku|codex-luna|codex-sol (default off: the AI answers after each step)
@@ -66,6 +69,40 @@ const load = (path: string): GameState => {
   return JSON.parse(readFileSync(path, 'utf8')) as GameState; // D-0449: no save migration (the designer: "ignore OLD SAVES")
 };
 const save = (path: string, s: GameState): void => { mkdirSync(dirname(path), { recursive: true }); writeFileSync(path, JSON.stringify(s)); };
+
+/** FT-060: the GUI's slot keys as files beside the save (airaider.v5.slot.2 → slot.2.json); setItem may throw like a full localStorage */
+const fileKv = (dir: string): KV => {
+  const f = (k: string): string => resolve(dir, `${k.replace(/^airaider\.v5\./, '')}.json`);
+  return {
+    getItem: k => (existsSync(f(k)) ? readFileSync(f(k), 'utf8') : null),
+    setItem: (k, v) => { mkdirSync(dir, { recursive: true }); writeFileSync(f(k), v); },
+    removeItem: k => rmSync(f(k), { force: true }),
+  };
+};
+function slotsCmd(path: string, rest: string[]): void {
+  const kv = fileKv(dirname(path)), [what, nArg, ...more] = rest, n = Number(nArg), list = listSlots(kv);
+  const yes = more.at(-1) === 'yes', words = (yes ? more.slice(0, -1) : more).join(' ');
+  const show = (): void => { console.log(`SAVE SLOTS (${SLOTS}; the game in play is ${path})`); listSlots(kv).forEach((m, i) => console.log(`  ${slotLine(i + 1, m)}`)); };
+  if (!what) { show(); return; }
+  if (!Number.isInteger(n) || n < 1 || n > SLOTS) { console.log(`! Name a slot 1-${SLOTS}: cli slots ${what} <n>`); return; }
+  const m = list[n - 1] ?? null;
+  if (what === 'save') {
+    if (m && !yes) { console.log(`! Slot ${n} holds ${m.name} (week ${m.week}). To overwrite it: cli slots save ${n}${words ? ` ${words}` : ''} yes`); return; }
+    const err = writeSlot(kv, n, load(path), words);
+    console.log(err ? `! ${err}` : `Saved to slot ${n}.`); show(); return;
+  }
+  if (what === 'load') {
+    const g = readSlot(kv, n);
+    if (!g) { console.log(`! Slot ${n} holds no game this version can load.`); return; }
+    save(path, g); console.log(`Loaded slot ${n}${m ? `: ${m.name} (week ${m.week})` : ''}.`); console.log(renderScreen(g, textChoices(g))); return;
+  }
+  if (what === 'del') {
+    if (!m) { console.log(`! Slot ${n} is empty.`); return; }
+    if (!yes) { console.log(`! Delete slot ${n}, ${m.name} (week ${m.week})? To confirm: cli slots del ${n} yes`); return; }
+    deleteSlot(kv, n); console.log(`Deleted slot ${n}.`); show(); return;
+  }
+  console.log(`! cli slots save|load|del <n>`);
+}
 
 /** a choice by id, or by its 1-based list number */
 const find = (cs: Choice[], key: string): Choice | undefined => cs.find(c => c.id === key) ?? (/^\d+$/.test(key) ? cs[Number(key) - 1] : undefined);
@@ -295,6 +332,7 @@ async function main(): Promise<void> {
       console.log(renderScreen(s, textChoices(s)));
       return;
     }
+    case 'slots': slotsCmd(path, rest); return;
     case 'ailog': printAiLog(flags); return;
     case 'prompts': renderPrompts(Number(flags.seed ?? 7)); return;
     default:

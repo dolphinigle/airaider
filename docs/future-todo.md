@@ -526,7 +526,7 @@ The designer, verbatim: "add todo for sound design in real game should have diff
 
 ## FT-060 — Save slots
 
-**Status:** open, the real game (D-1103 point 786) · **Reported:** 2026-12-01
+**Status:** built in v5 (D-1103 point 1129: five named slots beside the autosave, src/web/saves.ts); the real game carries it (D-1103 point 786) · **Reported:** 2026-12-01
 
 The designer, verbatim: "full game require: save slots pls add to todo" So the real game keeps several saves side by side: the player names, loads, overwrites and deletes a slot, each shown with its company, week and last-played time (v5 keeps one save).
 

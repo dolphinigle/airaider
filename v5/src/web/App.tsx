@@ -12,7 +12,8 @@ import { aiRequests, atHome, questLocation, choices, eventBanner, newGame, prepP
 import type { Choice, Command, GameDifficulty, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
 import { createGuiAi } from '../ai/browser';
 import { ResourcePanel, TopBar, StartScreen, stepToasts } from './shell';
-import { ToastLayer } from './kit';
+import { ToastLayer, pushToast } from './kit';
+import { isQuota } from './saves';
 import { Board } from './screens/Board';
 import { Hold, type HoldView } from './hold/Hold';
 import { markWeekEnd } from './hold/life';
@@ -119,7 +120,16 @@ export function App() {
   useEffect(() => { if (!barkPop) return; const t = setTimeout(() => setBarkPop(null), BARK_MS); return () => clearTimeout(t); }, [barkPop]);
   const [pull, setPull] = useState<GameEvent[] | null>(null); // X2 (E-0127): a step's reveal events: the result screen or the careful reveal, over every screen
   useEffect(() => store(PREFS, prefs), [prefs]);
-  useEffect(() => { gameRef.current = game; if (game) store(SAVE, game); }, [game]);
+  // the autosave (FT-060: the save slots are extra); a failed write says so once, until a write works again
+  const autoFailed = useRef(false);
+  useEffect(() => {
+    gameRef.current = game;
+    if (!game) return;
+    try { localStorage.setItem(SAVE, JSON.stringify(game)); autoFailed.current = false; } catch (e) {
+      if (!autoFailed.current) pushToast({ icon: '⚠️', tone: 'bad', sound: 'deny', text: isQuota(e) ? 'Autosave failed: storage is full. Delete a save slot (⚙ Settings) or export the save.' : 'Autosave failed: this browser keeps no storage.' });
+      autoFailed.current = true;
+    }
+  }, [game]);
 
   // the AI hook (src/ai/browser.ts, v4's): each waiting request goes to the proxy (3212, through Vite); the reply is applied to the state as it is then
   const [, setAiTick] = useState(0);
