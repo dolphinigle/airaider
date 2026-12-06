@@ -26,8 +26,8 @@ import {
 import type {
   AbilityMod, AiRequest, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, RelicMod, Run, Ticket,
 } from '../types';
-import { allUnits, findMerc, hash, hashPick, voiceExamples } from '../util';
-import { ART_PENDING, avatarTitle, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, styleOf, topSkill, unitArchetypes } from '../roster';
+import { allUnits, findMerc, findUnit, hash, hashPick, voiceExamples } from '../util';
+import { ART_PENDING, avatarTitle, dispositionOf, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, styleOf, topSkill, unitArchetypes } from '../roster';
 import { ATOMS, GOALS, QUIRKS, hashDeal } from './atoms';
 import { blurb, tiesAmong } from '../relations';
 import { bossWord, questPlace, ticketPrefix } from './index';
@@ -294,27 +294,32 @@ export function reportRequest(s: GameState): void {
   // D-1123: the blurb for each other speaker with family or a status; D-1159 (D-1103 point 651: "mercs saying things like "vegetables are
   // gone, and i'm maelor's friend"????"): only for a speaker the line's subject names (a shared subject such as a shortage is not enough)
   const names = (n: ReportNote, x: ReportNote): boolean => {
-    const first = findMerc(s, x.unit)?.name.split(' ')[0];
+    const first = findUnit(s, x.unit)?.name.split(' ')[0];
     return !!first && n.why.split(/[^\p{L}'-]+/u).includes(first);
   };
   const notes = r.notes ?? [], speakers: Req<'report'>['speakers'] = notes.map(n => {
-    const m = findMerc(s, n.unit), ties = tiesAmong(s, n.unit, notes.filter(x => x !== n && names(n, x)).map(x => x.unit)).join('; ');
-    return { unit: n.unit, who: `${m?.name ?? n.unit}${m && isAvatar(m) && m.title ? `, the company's leader, called ${m.title}` : ''} (${tone(m) || 'plain'})`, about: n.why, ...(ties ? { ties } : {}) }; // D-1103 point 914: the avatar's title in `who`
+    const m = findUnit(s, n.unit), ties = tiesAmong(s, n.unit, notes.filter(x => x !== n && names(n, x)).map(x => x.unit)).join('; ');
+    return { unit: n.unit, who: `${m?.name ?? n.unit}${m && isAvatar(m) && m.title ? `, the company's leader, called ${m.title}` : ''}${thrallWords(m)} (${speakerTone(m, tone(m))})`, about: n.why, ...(ties ? { ties } : {}) }; // D-1103 point 914: the avatar's title in `who`
   });
   // D-1187 (D-1103 points 764, 765): the next paper's headline comments ride on this call (no call of their own): each headline's speaker
   // (post.ts picked it) with the news in words; the request then lives through the paper's week, so a late reply still lands
   for (const e of heads) {
-    const m = findMerc(s, e.comment!.unit);
-    speakers.push({ unit: e.comment!.unit, who: `${m?.name ?? e.comment!.unit} (${tone(m) || 'plain'})`, about: newsWords(e), paper: { id: e.id, week: e.week, title: e.title } });
+    const m = findUnit(s, e.comment!.unit);
+    speakers.push({ unit: e.comment!.unit, who: `${m?.name ?? e.comment!.unit}${thrallWords(m)} (${speakerTone(m, tone(m))})`, about: newsWords(e), paper: { id: e.id, week: e.week, title: e.title } });
   }
   put(s, { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: heads.length ? s.week + 1 : s.week, speakers, ...(epithet ? { epithet } : {}),
     fallback: { lines: notes.map(n => n.line), ...(heads.length ? { paper: heads.map(e => e.comment!.line) } : {}) } });
 }
 
+/** D-1103 point 1140 (the designer: "(and make note that they are thralls)"): a thrall speaker's status after its name; '' for a merc. */
+export const thrallWords = (m: Merc | undefined): string => (m?.thrall ? ', a thrall' : '');
+/** D-1103 point 1141 (a thrall's disposition "given to ai for flavor text things"): the speaker's tone in brackets, a thrall's
+ *  disposition first ("defiant", "defiant, clipped"); 'plain' with neither. */
+export const speakerTone = (m: Merc | undefined, tone: string): string => [m?.thrall ? dispositionOf(m).toLowerCase() : '', tone].filter(Boolean).join(', ') || 'plain';
 /** D-1187: the next paper's headlines with a merc's comment: the week's own posts (paper s.week + 1) and the prepared week's start. */
 function paperHeads(s: GameState): PostedEvent[] {
   const wk = s.week + 1, prep = s.prep?.week === wk ? s.prep.posted ?? [] : [];
-  return [...(s.events?.log ?? []), ...prep].filter(e => e.paper === wk && e.class === 'headline' && e.comment && findMerc(s, e.comment.unit));
+  return [...(s.events?.log ?? []), ...prep].filter(e => e.paper === wk && e.class === 'headline' && e.comment && findUnit(s, e.comment.unit)); // D-1103 point 1140: a thrall's too
 }
 /** D-1187: a headline as the model's words (no number, D-0278): good or bad, its title, then its line's sentences (up to about 120
  *  characters) and the first of what it gave, their brackets and counts dropped ("took 123 gold" reads "took gold"); a sentence still holding a number (a date) or an engine

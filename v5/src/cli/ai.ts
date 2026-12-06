@@ -7,7 +7,7 @@ import { aiRequests, newGame, step } from '../engine/index';
 import type { AiRequest, GameEvent, GameState, Lean } from '../engine/types';
 import { newMerc, newRelic } from '../engine/roster';
 import { abilitiesRequest, recruitRequest } from '../engine/text';
-import { newsWords } from '../engine/text/ai';
+import { newsWords, speakerTone, thrallWords } from '../engine/text/ai';
 import { CALENDAR_EVENTS } from '../engine/events/data';
 import { AI_MODES, promptFor, settle, type AiMode, type AiOptions } from '../ai/index';
 import { logToFile, nodeTransport, tailLog, V5_ROOT } from '../ai/node';
@@ -106,8 +106,10 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   // D-1187: the week report's call also writing the next paper's headline comments (a winter week's, the calendar's own words)
   const rep = out.get('report'), rm = s.roster.mercs.at(-1);
   const paperReq = rep?.kind === 'report' && rm ? { ...rep, speakers: [...rep.speakers, { unit: rm.id, who: `${rm.name} (plain)`, about: newsWords({ title: CALENDAR_EVENTS.winter.title, line: CALENDAR_EVENTS.winter.flavor, good: false }), paper: { id: CALENDAR_EVENTS.winter.id, week: s.week + 1, title: CALENDAR_EVENTS.winter.title } }] } : undefined;
+  // D-1103 points 1140, 1141: a thrall speaks too, said to be one, with its disposition (a sample thrall at the Farm)
+  const thrallReq = rep?.kind === 'report' && rm ? { ...rep, speakers: [...rep.speakers.slice(0, 2), { unit: rm.id, who: `${rm.name}${thrallWords({ ...rm, thrall: true })} (${speakerTone({ ...rm, thrall: true, disposition: 'Defiant' }, '')})`, about: 'worked at the Farm' }] } : undefined;
   const reportVariants: [string, AiRequest][] = rep?.kind === 'report' ? [
-    ['report-epithet', { ...rep, epithet }], ['report-epithet-alone', { ...rep, speakers: [], epithet }],
+    ['report-epithet', { ...rep, epithet }], ['report-epithet-alone', { ...rep, speakers: [], epithet }], ...(thrallReq ? [['report-thrall', thrallReq] as [string, AiRequest]] : []),
   ] : [];
   return [...out.entries(), ...reportVariants, ...(capReq ? [['recruit-captive', capReq] as [string, AiRequest]] : []), ...(quirkReq ? [['recruit-quirk', quirkReq] as [string, AiRequest]] : []), ...(paperReq ? [['report-paper', paperReq] as [string, AiRequest]] : []), ...masks];
 }

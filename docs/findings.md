@@ -226,6 +226,7 @@ Rules:
 - **A magenta key must find the pockets inside a figure by hue.** The model draws enclosed background pockets darker or lighter than the key colour, so a distance-from-key rule leaves them; a hue band (285-330°) grown from strictly magenta pixels clears them while crimson, rose, purple and plum survive, and the live key also clears the line's soft edge it would otherwise turn into ghost strips (E-0462)
 - **A building whose tiles are not goods still takes the E-0379 tile recipe: one station a key on one shared ground, styled by the key's own data (the Embassy: a faction's banner colours, mark and gifts)** (E-0463)
 - **Check a quest cue's opening separately from its full-track loudness.** A mastered cave theme still opened at −61 LUFS for three seconds. Hymn Mysterious Caves starts at −18.4 LUFS at the same game volume. (E-0464)
+- **A thrall's disposition in the speaker's tone brackets steers a cheap model's line with no new prompt line.** 'Name, a thrall (defiant)' read clean cold; a separate 'a defiant thrall (plain)' made the reader guess which wins. Haiku's lines changed with the disposition (defiant, docile, cheerful survivor, captured noble). (E-0465)
 
 ## Doesn't work
 

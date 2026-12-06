@@ -126,8 +126,8 @@ const RESTRAINT_SHARES: Record<string, [number, number, number, number]> = {
   Schemer: [10, 30, 50, 10], Enduring: [20, 50, 20, 10], Resigned: [20, 30, 40, 10], 'Earnest worker': [70, 30, 0, 0], Serene: [60, 30, 10, 0],
   Dramatic: [20, 50, 20, 10], Cold: [20, 50, 30, 0], Fearful: [20, 50, 30, 0], Resentful: [0, 10, 40, 50], Masochistic: [0, 20, 40, 40],
 };
-/** A thrall's temperament: its first archetype's (D-0861: from the merc's archetype). */
-export const thrallTemperament = (input: Pick<ArtInput, 'archetypes'>): string => TEMP[input.archetypes[0] ?? ''] ?? '';
+/** A thrall's temperament: its stored disposition (D-1103 point 1141, the player's to change), else its first archetype's (D-0861: from the merc's archetype). */
+export const thrallTemperament = (input: Pick<ArtInput, 'archetypes' | 'disposition'>): string => input.disposition ?? TEMP[input.archetypes[0] ?? ''] ?? '';
 
 export function dealSuggestions(input: ArtInput, seed: number): Deal {
   const r = seedRng(seed), g = input.gender, table = `${artRace(input.race)}-${g}`, rows = TABLES[table] ?? [];

@@ -6,7 +6,7 @@
 
 import { P } from '../params';
 import type { EventClass, GameEvent, GameState, PostedEvent, Poster } from '../types';
-import { hash } from '../util';
+import { allUnits, hash } from '../util';
 import { remember } from '../chronicle';
 import { starTier } from '../inventory';
 import { EVENT_BY_ID, REGION, type CondEffect } from './data';
@@ -80,9 +80,9 @@ function commentLine(e: PostedEvent): string {
   if (d?.give) return `More hands, or more to sell. I'll take it.`;
   return e.good === false ? `That's bad news. Let's be ready for it.` : `Good news for once.`;
 }
-/** The speaker: a merc at the building the event bends when one works there, else one picked by a hash (no dice). */
+/** The speaker: a merc or thrall (D-1103 point 1140) at the building the event bends when one works there, else one picked by a hash (no dice). */
 function comment(s: GameState, e: PostedEvent): { unit: string; line: string } | null {
-  const ms = s.roster.mercs;
+  const ms = allUnits(s);
   if (!ms.length) return null;
   const eff = EVENT_BY_ID[e.id]?.condition?.effect;
   const at = eff?.kind === 'output' ? (s.base.buildings[eff.building]?.jobs ?? []).flatMap(j => j.workers).filter(id => ms.some(m => m.id === id)) : [];

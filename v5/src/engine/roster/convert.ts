@@ -23,6 +23,7 @@ import { starText } from '../text';
 import { dropLessons, evictUnit, freeCells, freeRooms, houseUnit, lessonsOf, manpowerWarn, trainerOutput, trainersOf } from '../base';
 import { baseLevel, convertSkill, maxHp, topLevel, unitStar } from './index';
 import { PIT, findCaptive, freePens } from './captives';
+import { dispositionOf } from './archetypes';
 
 const EPS = 1e-9;
 export const CONVERTS: readonly Convert[] = ['thrall', 'merc'];
@@ -144,6 +145,7 @@ function convert(s: GameState, c: Merc, l: Lesson, ev: GameEvent[]): string {
   dropLessons(s, c.id);
   Object.assign(c, { thrall, level: topLevel(c), morale: 0, needs: {}, moraleLevel: 1, joined: s.week });
   c.hp = maxHp(c);
+  if (thrall && !c.disposition && dispositionOf(c)) c.disposition = dispositionOf(c); // D-1103 point 1141: its disposition, stored as it becomes a thrall
   (thrall ? ro.thralls : ro.mercs).push(c);
   houseUnit(s, c.id, thrall);
   tally(s, thrall ? 'enthrall' : 'winOver');

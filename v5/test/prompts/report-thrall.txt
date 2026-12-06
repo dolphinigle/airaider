@@ -1,0 +1,91 @@
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+The week ends at a mercenary company's base. Each speaker below says one plain remark, three to eight words, about the entry after their name, in the tone in brackets.
+Each remark stands alone: nobody answers another.
+text: the spoken words only. face: the one that fits the remark.
+Sample lines from another company, to show the style only: We earned this one. / Pay me first, Hale!
+
+n1: Garlak Flintshank, the company's leader, called Captain (plain), who won the job: Hunt in the faceted shield keep.
+n2: Awaz Matini (plain), who is new to the company this week, talented.
+n3: Plancina Latinius, a thrall (defiant), who worked at the Farm.
+
+=== schema
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "n1",
+  "n2",
+  "n3"
+ ],
+ "properties": {
+  "n1": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "text",
+    "face"
+   ],
+   "properties": {
+    "text": {
+     "type": "string"
+    },
+    "face": {
+     "type": "string",
+     "enum": [
+      "neutral",
+      "happy",
+      "serious",
+      "shocked"
+     ]
+    }
+   }
+  },
+  "n2": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "text",
+    "face"
+   ],
+   "properties": {
+    "text": {
+     "type": "string"
+    },
+    "face": {
+     "type": "string",
+     "enum": [
+      "neutral",
+      "happy",
+      "serious",
+      "shocked"
+     ]
+    }
+   }
+  },
+  "n3": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "text",
+    "face"
+   ],
+   "properties": {
+    "text": {
+     "type": "string"
+    },
+    "face": {
+     "type": "string",
+     "enum": [
+      "neutral",
+      "happy",
+      "serious",
+      "shocked"
+     ]
+    }
+   }
+  }
+ }
+}

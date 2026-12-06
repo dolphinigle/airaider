@@ -7,7 +7,7 @@ import { BACKGROUNDS, SIZE_TRAITS, type Race } from '../data/content';
 import { chance, pick, seedRng, weighted } from '../rng';
 import type { ArtSet, EditField, GameEvent, LookEdits, LookField, LookKey, Merc, Trait, UnitLook } from '../types';
 import { err, hash, info } from '../util';
-import { ARCHETYPES, archetypeName } from './archetypes';
+import { ARCHETYPES, TEMPERAMENTS, archetypeName } from './archetypes';
 
 interface ArtTable { body: Record<string, number>; heights: [number, string][]; shortCm: number; tallCm: number; minCm: number; maxCm: number; furry: number; hunks: number }
 const TABLES = ART as unknown as Record<string, ArtTable>;
@@ -113,6 +113,13 @@ export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEven
       if (!v) return err(ev, 'A bio needs some words.');
       m.backstory = v.slice(0, LORE_MAX);
       return info(ev, `${m.name}'s bio saved.`);
+    case 'disposition': { // D-1103 point 1141 (the designer: "(and editable as usual)"): one of the thrall table's temperaments; the AI's lines and the next redraw read it
+      if (!m.thrall && !m.captive) return err(ev, 'Only a thrall or a captive has a disposition.');
+      const name = TEMPERAMENTS.find(x => x.toLowerCase() === v.toLowerCase());
+      if (!name) return err(ev, `Disposition is one of ${TEMPERAMENTS.join(', ')}.`);
+      m.disposition = name;
+      return info(ev, `${m.name}'s disposition: ${name}.`);
+    }
     case 'lookName': case 'lookBody': case 'lookFace': case 'lookExpression': case 'lookPersonality': case 'lookDetails': case 'lookClothes': case 'lookGear':
     case 'lookColours': case 'lookPose': case 'lookNeutral': case 'lookHappy': case 'lookSerious': case 'lookShocked': { // D-1103 points 1044, 1083: the written look, rewritten; empty: back to the drawn one
       const k = LOOK_KEY[field], e = { ...(m.lookEdits ?? {}) };

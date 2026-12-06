@@ -2,7 +2,7 @@
 // Light on purpose: the web may import this one file of src/unitart (the pools and prompts stay with the server and the CLI).
 
 import { COMMON_SKILLS, isBattleSkill, isWorkSkill, type WorkSkill } from '../engine/data/content';
-import { artKey, bestSkill, dealBody } from '../engine/roster';
+import { artKey, bestSkill, dealBody, dispositionOf } from '../engine/roster';
 import { installedLook } from './shared';
 import type { LookEdits, Merc } from '../engine/types';
 
@@ -28,6 +28,7 @@ export interface ArtInput {
   heightCm: number;
   fur?: Fur;
   job: string;             // the work pose's trade
+  disposition?: string;    // D-1103 point 1141: a thrall's stored disposition (its temperament; the restraints' weight and the poses' temperament read it)
   thrall?: true;           // D-1103 point 1055: a thrall: drawn in D-0861's thrall look (rags, a keepsake, a job piece, restraints), with its work tool
 }
 
@@ -66,7 +67,7 @@ export function artInput(m: Merc): ArtInput {
     personality: of('personality').map(t => t.name),
     archetypes: m.archetypes ?? [], persona: m.persona ?? '', bio: m.backstory,
     ...(m.lore ? { lore: m.lore } : {}),
-    ...(m.thrall ? { thrall: true as const } : {}),
+    ...(m.thrall ? { thrall: true as const, ...(dispositionOf(m) ? { disposition: dispositionOf(m) } : {}) } : {}),
     ...(m.lookEdits ? { edits: { ...m.lookEdits } } : {}),
     workSkills: [job, ...held],
     body: m.body ?? dealt?.body ?? '', heightCm: m.heightCm ?? dealt?.heightCm ?? 170,

@@ -17,7 +17,7 @@ export interface SkillState {
 }
 
 /** D-1216, D-1103 point 1002: what a player edit may change (body: the Body type; background: which one; backgroundShown, styleShown: what that trait is shown as). */
-export type EditField = 'name' | 'height' | 'archetype' | 'lore' | 'title' | 'body' | 'background' | 'backgroundShown' | 'styleShown' | 'bio' | LookField; // bio: D-1103 point 1047
+export type EditField = 'name' | 'height' | 'archetype' | 'lore' | 'title' | 'body' | 'background' | 'backgroundShown' | 'styleShown' | 'bio' | 'disposition' | LookField; // bio: D-1103 point 1047; disposition: point 1141
 /** D-1103 points 1044, 1083: every written-look line the splash is drawn from, the player's to rewrite (Merc.lookEdits): the concept
  *  line (the spec's name), body, face, expression, personality, details, clothes, gear, colours (names, comma-separated), the splash pose
  *  and the four face portraits. */
@@ -94,6 +94,10 @@ export interface Merc {
   speechExample?: string;  // legacy saves/queued replies; retained until a new pair is generated
   persona?: string;        // D-0339, D-0618: the archetypes and maybe one word ("Tsundere ice queen with a good heart"); optional for older saves
   archetypes?: string[];   // D-0619: the one or two dealt archetypes the Persona took (the AI's, else the first dealt)
+  /** D-1103 point 1141 (the designer: "thrall disposition (eg obedient, etc, see the thrall table) should be stored and given to ai for
+   *  flavor text things", "(and editable as usual)"): a thrall's temperament, one of the thrall table's 20 (D-0861; roster's TEMPERAMENTS),
+   *  stored when the captive is made a thrall (its first archetype's), the player's to change; absent: read from the archetype (dispositionOf) */
+  disposition?: string;
   voice?: string;          // D-0785: the dealt archetype whose voice set they speak with (the recruit AI's pick); absent: the first of `archetypes`
   backstory: string;       // D-0341: short life-so-far bio (older saves keep their original text)
   joined: number;          // week hired or kept

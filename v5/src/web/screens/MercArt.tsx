@@ -5,7 +5,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, EarnedEpithet, EditField, GameState, LookEdits, Merc } from '../../engine/types';
-import { P, ARCHETYPES, LORE_MAX, NAME_MAX, SHOWN_MAX, archetypeName, artTable, bodyTypesFor } from '../../engine/index';
+import { P, ARCHETYPES, LORE_MAX, NAME_MAX, SHOWN_MAX, TEMPERAMENTS, archetypeName, artTable, bodyTypesFor, dispositionOf } from '../../engine/index';
 import { BACKGROUNDS } from '../../engine/data';
 import { artBase, mercImg } from '../look';
 import { ChoiceBtn, Sprite, type Send } from '../ui';
@@ -18,7 +18,7 @@ import { LOOK_MAX, LOOK_ROWS, lookText } from '../../unitart/edits';
 type Field = EditField;
 const skinOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind === kind)?.skin ?? '';
 /** D-1103 point 1002: the pickers' lists (body type: its race and gender's; background: all). */
-const PICKS: Partial<Record<string, (m: Merc) => string[]>> = { body: bodyTypesFor, background: () => Object.keys(BACKGROUNDS).sort() };
+const PICKS: Partial<Record<string, (m: Merc) => string[]>> = { body: bodyTypesFor, background: () => Object.keys(BACKGROUNDS).sort(), disposition: () => [...TEMPERAMENTS] }; // disposition: D-1103 point 1141
 const SHOWN: Partial<Record<string, string>> = { backgroundShown: 'background', styleShown: 'style' };
 /** D-1103 points 1044, 1083: the written look's lines (an empty one goes back to the drawn text). */
 const LOOK_FIELD = new Set<string>(LOOK_ROWS.map(r => r.field));
@@ -39,6 +39,7 @@ function current(m: Merc, field: Field): string {
   if (field === 'title') return m.title ?? '';
   if (field === 'body') return traitOf(m, 'build');
   if (field === 'background') return traitOf(m, 'background');
+  if (field === 'disposition') return dispositionOf(m);
   if (field === 'backgroundShown' || field === 'styleShown') return skinOf(m, SHOWN[field]!);
   return (m.archetypes ?? []).map(a => archetypeName(a) ?? '').filter(Boolean).join(', ');
 }
@@ -127,6 +128,9 @@ export function WhoLines({ m, send }: { m: Merc; send: Send }) {
     <p className="mc-line" data-testid="merc-archetype"><span aria-hidden="true">🎭</span> <Edit m={m} field="archetype" send={send} what="archetype">
       <span {...tip(['Archetype', 'steers how the next redraw dresses and poses them'])}>Archetype: {arch || 'none'}</span></Edit></p>
     {/* D-1103 point 1002: the body type, the background and what it is shown as, the style's shown-as: each with its pencil */}
+    {/* D-1103 point 1141: a thrall's (or captive's) disposition, the thrall table's temperament: the AI's lines and the redraw read it */}
+    {(m.thrall || m.captive) && <p className="mc-line" data-testid="merc-disposition"><span aria-hidden="true">⛓</span> <Edit m={m} field="disposition" send={send} what="disposition">
+      <span {...tip(['Disposition', 'how they bear being held: their lines and the next redraw follow it'])}>Disposition: {dispositionOf(m) || 'none'}</span></Edit></p>}
     {m.traits.some(t => t.kind === 'build') && <p className="mc-line" data-testid="merc-body"><span aria-hidden="true">🧍</span> <Edit m={m} field="body" send={send} what="body type">
       <span {...tip(['Body type', 'how they are drawn: the next redraw draws it; no effect on skills'])}>Body type: {traitOf(m, 'build')}</span></Edit></p>}
     {bg && <p className="mc-line" data-testid="merc-background"><span aria-hidden="true">🧳</span> <Edit m={m} field="background" send={send} what="background">

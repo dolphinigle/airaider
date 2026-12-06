@@ -58,11 +58,17 @@ const hyphen = (n: string): string => n.toLowerCase().replace(/[^a-z0-9]+/g, '-'
 /** D-0761, D-0785, D-0954: a unit's voice set (E-0365's ids: the archetype's name in hyphens, then the gender): its `voice` pick, else its
  *  first archetype; a thrall the set of that archetype's thrall temperament (`thrall-<temperament>--<gender>`, D-0861); null without
  *  either. Looks only: the GUI plays the set's clips. */
-export function voiceSetOf(m: Pick<Merc, 'voice' | 'archetypes' | 'traits'> & { thrall?: boolean }): string | null {
+export function voiceSetOf(m: Pick<Merc, 'voice' | 'archetypes' | 'traits'> & { thrall?: boolean; disposition?: string }): string | null {
   const g = m.traits.find(t => t.kind === 'gender')?.name, a = archetypeName(m.voice ?? m.archetypes?.[0] ?? '');
   if (!a || (g !== 'man' && g !== 'woman')) return null;
-  return m.thrall ? `thrall-${hyphen(ARCHETYPES.find(x => x.name === a)!.temperament)}--${g}` : `${hyphen(a)}--${g}`;
+  return m.thrall ? `thrall-${hyphen(m.disposition ?? ARCHETYPES.find(x => x.name === a)!.temperament)}--${g}` : `${hyphen(a)}--${g}`; // D-1103 point 1141: its stored disposition
 }
+
+/** D-1103 point 1141: the thrall table's temperaments (D-0861: 20, each archetype's), a thrall's disposition is one of them. */
+export const TEMPERAMENTS: readonly string[] = [...new Set(ARCHETYPES.map(a => a.temperament))].sort();
+/** D-1103 point 1141: a thrall's (or captive's) disposition: its stored one, else its first archetype's temperament ('' with none). */
+export const dispositionOf = (m: Pick<Merc, 'archetypes'> & { disposition?: string }): string =>
+  m.disposition ?? ARCHETYPES.find(a => a.name === archetypeName(m.archetypes?.[0] ?? ''))?.temperament ?? '';
 
 /** D-0619: the Persona with the AI off: the first dealt archetype's name, capitalised ('' with no deal). */
 export const fallbackPersona = (deal: readonly DealtArchetype[]): string => (deal[0] ? deal[0].name[0]!.toUpperCase() + deal[0].name.slice(1) : '');

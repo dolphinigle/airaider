@@ -34,6 +34,7 @@ const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--save
        cli epithet <unit> <number> [new name...]   display an earned epithet, or rename it
        cli edit <unit> name|height|archetype|lore|look<Line> <text...>   change a unit's name, height (cm), archetype (one or two, comma-separated), lore (empty clears it)
                                              or a line of its written look (lookName, lookBody, lookClothes, lookPose, lookHappy, ...: the card lists them; empty undoes); no AI call
+                                             a thrall's or captive's disposition: edit th1 disposition Docile (one of the thrall table's 20)
        cli regen <unit> look|lookonly|sprites|splash   redraw a merc's art (needs the OpenAI key, python3 and the claude CLI): look = a new look, splash and faces, the sprites kept
                                              (about 1 minute, $0.02; the first redraw draws the sprites too, about $0.06); lookonly = a new written look into the card's look lines, no picture
                                              (about $0.002); sprites = new poses and sprites on the same look and splash (about 2 minutes, $0.04); splash = the splash and faces from the written look, edits included

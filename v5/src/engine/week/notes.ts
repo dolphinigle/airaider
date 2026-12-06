@@ -16,7 +16,7 @@ import { reportComment } from '../quest/dialogue';
 import { MEMORY_KINDS } from '../chronicle';
 import { moraleLevelFor } from '../base/week';
 import { levelTable } from '../roster';
-import { findMerc, hash } from '../util';
+import { allUnits, findMerc, findUnit, hash } from '../util';
 
 /** How notable each kind is (higher first): a death or a leaving, a level-up, a held one, an injury, a Prestige rung, a find, a
  *  rich quest, a skill up, the quest's result, a newcomer, a building, a need gone short, a big Morale swing, then the plain weeks. */
@@ -61,7 +61,9 @@ interface Raw { kind: NoteKind; why: string; who: string[]; big?: true; topic?: 
 export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: GameEvent[]): ReportNote[] {
   const key = (x: string): number => hash(`${s.seed}:${r.week}:${x}:note`);
   const order = (ids: string[]): string[] => [...ids].sort((a, b) => key(a) - key(b) || (a < b ? -1 : 1));
-  const mercs = s.roster.mercs, all = order(mercs.map(m => m.id));
+  // D-1103 point 1140 (the designer: "(make thralls also able tocomment, eg on end of week)"): the thralls speak too, of their own week
+  // (a level, a skill, an injury, new, their Job) and of the company's news; the Morale notes stay the mercs' (a thrall's score is Terror)
+  const mercs = allUnits(s), all = order(mercs.map(m => m.id));
   const run = away.length ? s.quest.run : null;
   const squad = run ? order(run.squad.filter(id => findMerc(s, id))) : [];
   const there = squad.length ? squad : all; // the quest's news: a squad member who was there, else a hashed merc
@@ -74,7 +76,7 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
   for (const m of mercs) {
     const x = r.xp?.[m.id], bar = xpBar(m), up = (r.skillUps ?? []).find(u => u.unit === m.id), hurt = m.injuries.find(i => i.week === s.week);
     if (x?.leveled) own(m, 'leveled', 'levelled up');
-    if (bar.full && bar.blocked && !bar.frozen && m.level < P.roster.maxLevel) own(m, 'held', 'wanted to level up but Morale is too low');
+    if (!m.thrall && bar.full && bar.blocked && !bar.frozen && m.level < P.roster.maxLevel) own(m, 'held', 'wanted to level up but Morale is too low');
     if (hurt) own(m, 'hurt', `came home hurt, a ${hurt.name.toLowerCase()}`);
     // D-0642 (the designer: "injury recovery should be a comment"): an injury healed this week (the Infirmary's heal event), unless a new one came the same week
     const healed = evs.find(e => e.t === 'injury' && e.healed && e.unit === m.id);
@@ -87,7 +89,7 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
     }
     const short = hungerStatus(m)[0]?.need ?? m.unmet?.find(n => unmetShown(s, n)); // D-1103 point 758
     if (short) own(m, 'hungry', `went without ${short.toLowerCase()}`);
-    const mo = r.morale.find(y => y.unit === m.id), swing = m.joined === s.week ? undefined : mo; // D-1180: a newcomer had no Morale before this week, so no swing
+    const mo = m.thrall ? undefined : r.morale.find(y => y.unit === m.id), swing = m.joined === s.week ? undefined : mo; // D-1180: a newcomer had no Morale before this week, so no swing
     if (swing && swing.after - swing.before >= P.ai.moraleSwing) own(m, 'cheered', 'is in better spirits');
     if (swing && swing.before - swing.after >= P.ai.moraleSwing) own(m, 'sank', 'is in low spirits');
     // D-1101 point 4 (the designer: "end of week: add comment when a merc level is lowered to due morale dropping low"): the level its
@@ -139,7 +141,7 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
   for (const e of (s.chronicle ?? []).filter(x => x.kind === 'tie' && x.week === r.week)) {
     const a = e.people.filter(p => p.role === 'who').map(p => p.id), b = e.people.filter(p => p.role === 'with').map(p => p.id);
     const how = MEMORY_KINDS.tie!.how?.[e.about?.ref ?? ''] ?? MEMORY_KINDS.tie!.how?.['*'] ?? 'grew close';
-    const nm = (id: string): string => findMerc(s, id)?.name ?? '';
+    const nm = (id: string): string => findUnit(s, id)?.name ?? '';
     const pair = [...a, ...b].filter(id => s.roster.mercs.some(m => m.id === id));
     if (pair.length) raw.push({ kind: 'tie', why: b.length ? `${how} ${nm(b[0]!)}` : `${how} ${a.slice(1).map(nm).join(' and ')}`.trim(), who: pair });
   }
