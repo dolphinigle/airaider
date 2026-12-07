@@ -8,7 +8,7 @@ import type { CSSProperties, MouseEvent } from 'react';
 import type { BuildingState, GameState } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import { BuildingIcon } from '../BuildingIcon';
-import { awayIds, slotOf, tileWaste } from '../../engine/index';
+import { autoOn, awayIds, slotOf, tileWaste } from '../../engine/index';
 import { mercFace, unitById } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { SkillIcon } from '../SkillIcon';
@@ -53,6 +53,8 @@ export function JobCard({ s, b, fit, best, look, guard }: {
     <div className={cls} style={style} data-testid="job-tile" data-building={b.name} {...dropAttrs(target)} onClick={press}
       {...tip([`${b.name}, tier ${b.tier}`, `${key.n} ${key.label}`, seats.length ? null : 'No places yet: its upgrades open them', held ? (fit ? `${held.name}: +${f1(fit.gain)} work${fit.swap ? `, in place of ${unitById(s, fit.swap)?.name ?? ''}` : ''}` : `${held.name} cannot work here`) : 'click: its page on the right'])}>
       <div className="jc-top"><b className={`jc-name${b.name.length > 12 ? ' long' : ''}`}><BuildingIcon name={b.name} tier={b.tier} />{b.name}</b>
+        {/* D-1103 point 1221 (the designer: "if autotile is active it should have an indicator on the job layer"): Auto paints this building's tiles */}
+        {autoOn(s, b) && <span className="jc-auto" data-testid="job-auto" {...tip(['Auto tiles', 'paints its tiles itself: the lowest stock first until its target', 'click: its page, to switch to Manual'])}>🤖 Auto</span>}
         {waste && <span className="jc-tile" data-testid="job-tile-need" {...tip(['Needs a tile', waste.text, 'click: its page, where tiles are bought'])}>+ Tile <small>{waste.unused} WP</small></span>}</div>
       <div className="jc-key">
         {skill && <span className="jc-sk"><SkillIcon skill={skill} /></span>}
