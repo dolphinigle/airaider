@@ -209,7 +209,11 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 .qb-flags { position: absolute; z-index: 2; left: 0; top: 10px; display: grid; justify-items: start; gap: 4px; max-width: calc(100% - 120px); }
 .qb-flag { display: inline-flex; align-items: center; gap: 5px; max-width: 100%; padding: 4px 12px 4px 10px; border-radius: 0 999px 999px 0; font: 800 var(--t-sm)/1.15 var(--body);
   color: #fff; background: #8e1f16; box-shadow: 0 2px 6px rgba(0, 0, 0, .35); }
+.qb-flag.bad { background: #8e1f16; color: #fff; } /* D-1103 point 1167: a global .bad text colour turned the threat flag red on red */
 .qb-flag.gold { background: #f0cd6a; color: #2a1a05; }
+.qb-flag.event { background: #1d4f7a; color: #fff; } /* D-1103 point 1167: a week's event on the card */
+.qb-event { font: 800 var(--t-xs)/1.2 var(--body); color: #fff; background: #1d4f7a; padding: 2px 8px; border-radius: 999px; }
+.qb-qevent { font: 800 var(--t-xs)/1.2 var(--body); color: #fff; background: #1d4f7a; padding: 1px 6px; border-radius: 999px; white-space: nowrap; }
 .qb-flag.dark { background: rgba(20, 14, 8, .88); }
 .qb-flag .gi, .qb-flag .gi-emo { width: 18px; height: 18px; flex: none; }
 .qb-ribbon { position: absolute; z-index: 2; right: 8px; bottom: 8px; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 999px;

@@ -120,11 +120,19 @@ const Seal = ({ win, big, tipLines }: { win: number; big?: boolean; tipLines: (s
     {...tip(tipLines.filter((x): x is string => !!x))}><span className="qb-seal-in"><b>{pct(win)}</b></span></span>;
 
 /** A flag on the poster's art: one thing that changes the quest, in a few words; the sentence in its tip. */
-const Flag = ({ tone, testid, tipLines, children }: { tone: 'bad' | 'gold' | 'dark'; testid: string; tipLines: (string | null)[]; children: ReactNode }) =>
+const Flag = ({ tone, testid, tipLines, children }: { tone: 'bad' | 'gold' | 'dark' | 'event'; testid: string; tipLines: (string | null)[]; children: ReactNode }) =>
   <span className={`qb-flag ${tone}`} data-testid={testid} {...tip(tipLines.filter((x): x is string => !!x), { named: true })}>{children}</span>;
+/** D-1103 point 1167 (the designer: "if quest are effected by event mods (eg +25% gold in tundra) it should be indicated in the quest board"):
+ *  what the week's events do to this card, in words ("gold +25%"), and the events' names; '' when none touches it. */
+const pctWord = (m: number | undefined): string => (m == null || m === 1 ? '' : `${m > 1 ? '+' : '−'}${Math.round(Math.abs(m - 1) * 100)}%`);
+export function eventMods(q: Quest): { names: string; parts: string[] } | null {
+  const parts = [pctWord(q.goldMult) && `gold ${pctWord(q.goldMult)}`, pctWord(q.rewardMult) && `rewards ${pctWord(q.rewardMult)}`, pctWord(q.foeMult) && `foes ${pctWord(q.foeMult)}`].filter(Boolean) as string[];
+  return parts.length ? { names: (q.conds ?? []).join(', '), parts } : null;
+}
 function Flags({ s, q }: { s: GameState; q: Quest }) {
   const el = eliteLine(q), w = q.faction?.weird;
   const out = [
+    eventMods(q) ? <Flag key="ev" tone="event" testid="event-mods" tipLines={[eventMods(q)!.names, `this week's events: ${eventMods(q)!.parts.join(', ')}`]}>📣 {eventMods(q)!.names} · {eventMods(q)!.parts.join(' · ')}</Flag> : null,
     q.threat ? <Flag key="t" tone="bad" testid="threat" tipLines={[threatLine(s, q)]}>Threat · {dueText(s, q)}</Flag> : null,
     el ? <Flag key="e" tone="bad" testid="elite" tipLines={[`${el.mod}: ${el.text}`, `${el.softener} (${el.who}) answers it: ${el.answered}`]}>{el.mod}</Flag> : null,
     w ? <Flag key="w" tone="gold" testid="weird-mod" tipLines={['Weird mod', weirdText(w)]}>{w.kind === 'skill' ? <SkillIcon skill={w.skill} /> : null}{weirdNeeds(w).replace(/^needs: /, 'Needs ')}</Flag> : null,
@@ -263,7 +271,8 @@ function Poster({ s, q, n, picked, c, send, wide, brief, hot, mine, onOpen }: { 
       {q.threat && <span className="qb-elite">{threatLine(s, q)}</span>}
       <FoeTraits s={s} q={q} sq={sq} full />
       <span className="qb-chips">
-        {q.conds?.length ? <span className="qb-conds" data-testid="card-conds" {...tip([q.conds.join(', '), q.foeMult ? `foes ×${q.foeMult}` : null, q.rewardMult ? `rewards ×${q.rewardMult}` : null, q.goldMult ? `gold ×${q.goldMult}` : null].filter((x): x is string => !!x))}>{q.conds.join(', ')}</span> : null}</span>
+        {eventMods(q) ? <span className="qb-event" data-testid="card-conds" {...tip([eventMods(q)!.names, eventMods(q)!.parts.join(', ')])}>📣 {eventMods(q)!.names}: {eventMods(q)!.parts.join(', ')}</span>
+          : q.conds?.length ? <span className="qb-conds" data-testid="card-conds" {...tip([q.conds.join(', ')])}>{q.conds.join(', ')}</span> : null}</span>
     </span>
     <Route s={s} q={q} sq={sq} />
   </> : <>
@@ -306,7 +315,8 @@ function QuestTab({ s, q, n, c, send, hot }: { s: GameState; q: Quest; n: number
       <span className="qb-qtitle"><b className="qb-pinno" aria-label={`pin ${n}`}>{n}</b> {q.title}</span>
       <span className="qb-qgold" data-testid="tab-pay" {...tip(goldTip(questGold(q)))}><Coin size={18} />{num(questGold(q))}
         {questDrops(q).map((d, i) => <Loot key={i} d={d} short />)}
-        {q.stands != null && <b className="qb-qstays">{weeksText(s, q)}</b>}</span>
+        {q.stands != null && <b className="qb-qstays">{weeksText(s, q)}</b>}
+        {eventMods(q) && <b className="qb-qevent" data-testid="tab-event" {...tip([eventMods(q)!.names, eventMods(q)!.parts.join(', ')])}>📣 {eventMods(q)!.parts.join(' · ')}</b>}</span>
       <Seal win={est.win} tipLines={[`Win ${pct(est.win)}`, gate < 1 ? `passes the checks that end it ${pct(gate)}` : null]} />
     </button>
   );
