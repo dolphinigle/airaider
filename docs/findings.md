@@ -232,6 +232,7 @@ Rules:
 - **Faction identity on a card reads at a glance only from a large colour surface plus the faction's mark; an 8 px banner stripe and a grey name line under the title did not.** Haiku could not tell the live faction posters from plain ones; a full-width ribbon in the banner colour with a wax seal, the faction's own paper stock, or a pennant and frame all read at once, and the ribbon separated all nine best. Two banner pairs in factions.ts collide on any design (Empire/Horde crimson-red, Jarldom/Tribes slate-grey). (E-0469)
 - **gpt-image-2.5 medium draws flat text-free paper stocks with a calm light middle when the prompt says every decoration stays in a narrow border band; a few come on a near-white or cream surround, cleared by flood-filling the grey-white pixels joined to the edge.** Transparent icon sheets can join two neighbours into one alpha piece; re-cut those cells by the grid. (E-0469)
 - **A list of names asked 'in order' loses its order on a cheap model when an item has its own comma (Haiku read a foe's look 'X, ancestor spirit' as two foes and every later name slid); one schema key an item (f1, f2 ...) keeps every name on its foe.** Written pools (Sonnet once, deduped) replace a per-week flavour call fully: 5185 cards cover every LOCATION's foe types (E-0470)
+- **A new building's full art set (top-view sheet, hold rooms above and below, chibi icons) comes out on one pass by reusing the E-0379/E-0428/E-0430 templates with one new row, on Batch at medium for about $0.06; no re-roll needed** (E-0471)
 
 ## Doesn't work
 

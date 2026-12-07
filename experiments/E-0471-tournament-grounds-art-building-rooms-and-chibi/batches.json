@@ -1,0 +1,41 @@
+{
+ "refs": {
+  "/home/irvan/airaider/4/experiments/E-0471-tournament-grounds-art-building-rooms-and-chibi/raw/ref/room-tournament-grounds-above.png": "file-TqmAHWNrtSW2HbcuHhUXbz"
+ },
+ "batches": [
+  {
+   "id": "batch_6b16815ba41881909905190d0094b81c",
+   "endpoint": "/v1/images/generations",
+   "ids": [
+    "building-tournamentgrounds",
+    "room-tournament-grounds-above",
+    "room-tournament-grounds-below"
+   ],
+   "est": 0.06,
+   "at": "2026-12-07T09:50:20.201Z",
+   "saved": true,
+   "status": "completed",
+   "result": {
+    "saved": 3,
+    "failed": 0,
+    "cost": 0.0484
+   }
+  },
+  {
+   "id": "batch_6b168ac0f4108190aff55475081c1f89",
+   "endpoint": "/v1/images/edits",
+   "ids": [
+    "chibi-tournament-grounds"
+   ],
+   "est": 0.012,
+   "at": "2026-12-07T10:30:25.210Z",
+   "saved": true,
+   "status": "completed",
+   "result": {
+    "saved": 1,
+    "failed": 0,
+    "cost": 0.0129
+   }
+  }
+ ]
+}

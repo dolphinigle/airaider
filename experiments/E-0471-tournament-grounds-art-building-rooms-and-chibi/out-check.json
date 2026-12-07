@@ -1,0 +1,58 @@
+{
+ "building": {
+  "reads_as_archery_tournament": 8,
+  "legible_at_game_size": 7,
+  "same_art_style_as_reference": 8,
+  "same_framing_and_view_as_reference": 8,
+  "same_layout_every_tier": 7,
+  "tiers_step_up_distinct": 8,
+  "any_text_letters_or_numbers_in_art": false,
+  "any_people_or_animals": false,
+  "anything_broken_or_cut_badly": "none major; T3 right banner touches the top edge",
+  "quality": 8,
+  "notes": "Targets, bow racks, and blue-cushioned stands read clearly as an archery hall. Painterly top-down style matches the Armory. Layout holds across tiers, though T4 swaps the stand's bottom-left for a trophy table. Progression runs grass, palisade, stone, then marble with gold. Small props like arrow barrels and lanterns are tiny at grid size.",
+  "fail": false
+ },
+ "room-above": {
+  "reads_as_archery_tournament": 8,
+  "legible_at_game_size": 7,
+  "same_art_style_as_reference": 8,
+  "same_framing_and_view_as_reference": 8,
+  "same_layout_every_tier": 8,
+  "tiers_step_up_distinct": 8,
+  "any_text_letters_or_numbers_in_art": false,
+  "any_people_or_animals": false,
+  "anything_broken_or_cut_badly": "T1 and T4 right-side canopy runs off the frame edge; otherwise none",
+  "quality": 8,
+  "notes": "Targets, bow rack, blue bunting and the canopied blue-cushion stand sit in the same positions on all six tiers, matching the Armory's frontal wall view. Tiers move from rustic log (T1) through timber, stone, panelled wood and marble to ice-crystal (T6), which is distinct. The stand reads more like a canopied bench than a grandstand, and the crystal glow in T6 is busier than the rest.",
+  "fail": false
+ },
+ "room-below": {
+  "reads_as_archery_tournament": 8,
+  "legible_at_game_size": 7,
+  "same_art_style_as_reference": 9,
+  "same_framing_and_view_as_reference": 9,
+  "same_layout_every_tier": 9,
+  "tiers_step_up_distinct": 8,
+  "any_text_letters_or_numbers_in_art": false,
+  "any_people_or_animals": false,
+  "anything_broken_or_cut_badly": "none",
+  "quality": 8,
+  "notes": "Front-on, centered layout matches the Armory reference: bow rack left, gentry stand with blue cushions and canopy right, three bullseye targets center, blue bunting. Layout is identical across all six tiers. Tiers progress from rough wood (T1) through plaster, grey stone, gold-trim wood and marble to ice-blue magic (T6), so they are distinct. Targets read as bullseyes but are small at thumbnail size, and the straw-butt texture is weak.",
+  "fail": false
+ },
+ "chibi": {
+  "reads_as_archery_tournament": 6,
+  "legible_at_game_size": 7,
+  "same_art_style_as_reference": 9,
+  "same_framing_and_view_as_reference": 9,
+  "same_layout_every_tier": 8,
+  "tiers_step_up_distinct": 8,
+  "any_text_letters_or_numbers_in_art": false,
+  "any_people_or_animals": false,
+  "anything_broken_or_cut_badly": "Bench and canopy at the right edge are clipped in several tiers (T1, T2, T4, T5, T6); the pennant string touches the top edge in T3 and T4.",
+  "quality": 8,
+  "notes": "Same flat, outlined chibi style, square frontal view, and centered target as the Armory set, with blue pennants, a cushioned royal-blue bench and a quiver in every tier. Tiers progress clearly from log cabin to stone hall to gilded marble to a teal magic hall. The target reads as archery, but the tournament cue is weak: no straw targets, no gentry, and the bench is the only stand. Small props like the quiver and bow rack get fine at game size.",
+  "fail": false
+ }
+}

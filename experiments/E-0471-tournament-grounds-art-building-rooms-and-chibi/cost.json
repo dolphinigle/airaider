@@ -1,0 +1,78 @@
+[
+ {
+  "at": "2026-12-07T10:30:16.007Z",
+  "id": "building-tournamentgrounds",
+  "batch": "batch_6b16815ba41881909905190d0094b81c",
+  "usage": {
+   "input_tokens": 469,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 469
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 908
+  },
+  "cost": 0.00776
+ },
+ {
+  "at": "2026-12-07T10:30:16.059Z",
+  "id": "room-tournament-grounds-above",
+  "batch": "batch_6b16815ba41881909905190d0094b81c",
+  "usage": {
+   "input_tokens": 992,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 992
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2188
+  },
+  "cost": 0.02042
+ },
+ {
+  "at": "2026-12-07T10:30:16.128Z",
+  "id": "room-tournament-grounds-below",
+  "batch": "batch_6b16815ba41881909905190d0094b81c",
+  "usage": {
+   "input_tokens": 912,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 912
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2108
+  },
+  "cost": 0.02022
+ },
+ {
+  "at": "2026-12-07T10:50:47.832Z",
+  "id": "chibi-tournament-grounds",
+  "batch": "batch_6b168ac0f4108190aff55475081c1f89",
+  "usage": {
+   "input_tokens": 2203,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 691
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2546
+  },
+  "cost": 0.01292
+ }
+]

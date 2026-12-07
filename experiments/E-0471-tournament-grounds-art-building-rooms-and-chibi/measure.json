@@ -1,0 +1,55 @@
+{
+ "building-tournamentgrounds": [
+  [
+   "tournamentgrounds-t1.jpg",
+   [
+    4,
+    4,
+    506,
+    506
+   ],
+   502,
+   502,
+   true
+  ],
+  [
+   "tournamentgrounds-t2.jpg",
+   [
+    519,
+    6,
+    1018,
+    506
+   ],
+   499,
+   500,
+   true
+  ],
+  [
+   "tournamentgrounds-t3.jpg",
+   [
+    6,
+    519,
+    504,
+    1016
+   ],
+   498,
+   497,
+   true
+  ],
+  [
+   "tournamentgrounds-t4.jpg",
+   [
+    519,
+    512,
+    1017,
+    1017
+   ],
+   498,
+   505,
+   true
+  ]
+ ],
+ "chibi-tournament-grounds": "cut 6",
+ "room-tournament-grounds-above": "cut 6",
+ "room-tournament-grounds-below": "cut 6"
+}
