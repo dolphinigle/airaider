@@ -88,7 +88,7 @@ export function factWords(s: GameState, f: NodeFacts, boss: string, prize = 'the
   // E-0468's blind judge: a stat in the facts was said back as one ("Faelira dealt most damage"): what the fight looked like instead
   if (f.top) out.push(`${n(f.top.unit)} ${f.top.share >= 0.6 ? 'did most of the fighting' : 'hit the foes hardest'}`);
   if (f.tank) out.push(`${n(f.tank)} stood in front and took the blows`);
-  if (f.close) out.push(`${n(f.close.unit)} ${leftWords(f.close.share)}`);
+  if (f.close && !(f.moment?.kind === 'brink' && f.moment.unit === f.close.unit)) out.push(`${n(f.close.unit)} ${leftWords(f.close.share)}`);
   if (f.flawless) out.push('nobody got badly hurt');
   if (f.slow) out.push('a long, slow fight');
   return `${out.join('; ')}.`;

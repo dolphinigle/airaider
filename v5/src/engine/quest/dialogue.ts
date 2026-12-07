@@ -105,6 +105,9 @@ export const AFTER: Record<string, { by: 'self' | 'mate' | 'any'; lines: readonl
   streak: { by: 'mate', lines: ['{n}, leave some for us!', '{n} took down half of them.', 'How many was that, {n}?', 'Remind me never to cross you, {n}.', '{n} was everywhere.'] },
   dot: { by: 'self', lines: ['Finally. That one gave up.', 'That one took a while to drop.', 'Knew that would work in the end.', 'Slow, but it worked.', 'Down at last.'] },
   last: { by: 'self', lines: ['Last one. I can rest now.', 'Got the last of them. Barely.', 'That was the last one, right?', "I'm done. So are they.", 'Finished it. Help me up.'] },
+  critHit: { by: 'self', lines: ['Right where it hurts.', 'Did you see that hit?', 'Perfect. Just perfect.', 'Found the gap in their guard.', 'That one landed clean.'] }, // point 1162: a crit that did not fell
+  foecrit: { by: 'self', lines: ['Ow! That one found the gap.', 'Lucky hit. It won\'t happen twice.', 'Where did that come from?', 'That went right through me.', 'Ugh. Right in the ribs.'] },
+  brink: { by: 'self', lines: ["I'm still standing. Just.", "I nearly didn't make that one.", 'One more hit and I was done.', 'Never let me fight like that again.', 'Someone help me up. Please.'] },
   blow: { by: 'self', lines: ['That hit nearly put me down.', 'I felt that one in my teeth.', 'What a hit. Still standing.', "I'm fine. Mostly.", 'That one rattled me.'] },
   // designer 2026-11-20: a packed battle item took effect, said by its carrier
   item: { by: 'self', lines: ['Good thing I packed this.', 'Knew that would come in handy.', 'Glad I brought that along.', 'That kit paid for itself.', 'Told you it was worth packing.'] },
@@ -121,13 +124,13 @@ export function stockAfter(s: GameState, run: Run, f: NodeFacts): SpeechLine[] {
   const alive = run.squad.filter(id => findUnit(s, id)), key = `${s.seed}:${run.quest.id}:${f.index}`;
   const name = (id: string): string => callName(s, run.squad, id);
   // [the fact's table, the merc it is about, who must say it (a ward's or a save's: the merc it saved)]
-  const mo = f.moment, moment: [string, string, string?][] = mo ? [mo.to ? [mo.kind, mo.unit, mo.to] : [mo.kind, mo.unit]] : [];
+  const mo = f.moment, table = mo?.kind === 'crit' && !mo.fell ? 'critHit' : mo?.kind, moment: [string, string, string?][] = mo ? [mo.to ? [table!, mo.unit, mo.to] : [table!, mo.unit]] : [];
   const facts: [string, string, string?][] = f.kind === 'check' ? [[checkLine(s, run, f), f.actor ?? '']]
     : f.outcome === 'wipe' || f.outcome === 'stall' ? (f.down ?? []).map(d => ['hurt', d.unit] as [string, string]).concat([['cut', '']])
     : [
       ...(f.down ?? []).flatMap((d): [string, string][] => [['down', d.unit], ['hurt', d.unit]]),
       ...(f.killer ? [['killer', f.killer] as [string, string]] : []), ...moment, ...usedUp(f).map(x => ['item', x.unit] as [string, string]),
-      ...(f.close ? [['close', f.close.unit] as [string, string]] : []),
+      ...(f.close && !(mo?.kind === 'brink' && mo.unit === f.close.unit) ? [['close', f.close.unit] as [string, string]] : []), // point 1162: the brink says it
       ...(f.top && (f.top.share >= 0.5 || !f.down?.length) ? [['top', f.top.unit] as [string, string]] : []),
       ...(f.items ?? []).filter(x => !usedUp(f).includes(x)).map(x => ['item', x.unit] as [string, string]),
       ...(f.flawless ? [['flawless', ''] as [string, string]] : []), ...(f.slow ? [['slow', ''] as [string, string]] : []), ['win', ''],
@@ -239,7 +242,7 @@ export function endTalk(s: GameState, run: Run): Record<string, EndTalk> {
     ...checks.map((n): [EndTopic, string, string] => { const q = run.quest.nodes[n.index], prize = q?.kind === 'check' && q.prize ? prizeWords(q.prize) : '';
       return [n.passed ? 'checkPass' : 'checkFail', n.actor!, prize ? `${name(n.actor!)} ${n.passed ? 'winning' : 'losing'} ${prize} at the ${placeOf(n)}` : `${name(n.actor!)} ${n.passed ? 'getting past' : 'failing at'} the ${placeOf(n)} on the way`]; }),
     // D-1103 point 1155: each fight's moment, but a huge blow taken (that one is the hurt merc's own, as close and hurt are)
-    ...shown.flatMap((n): [EndTopic, string, string][] => (n.moment && n.moment.kind !== 'blow' ? [['moment', n.moment.unit, `how ${momentWords(n.moment, name, run.quest.bossName)}`]] : [])),
+    ...shown.flatMap((n): [EndTopic, string, string][] => (n.moment && n.moment.kind !== 'blow' && n.moment.kind !== 'foecrit' ? [['moment', n.moment.unit, `how ${momentWords(n.moment, name, run.quest.bossName)}`]] : [])),
     [end, '', how[end]!], ['home', '', 'what they want back at the fort'],
   ];
   const out: Record<string, EndTalk> = {}, taken = new Set<string>();

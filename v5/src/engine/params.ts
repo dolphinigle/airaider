@@ -1362,7 +1362,7 @@ innRows: [
     // D-1103 point 1155 (Claude's, presentation only): a fight's moments (quest/moments.ts): a ward counts once it took this share of its
     // ward's max HP in the fight, a heal saves when its target was under `low` and it gave `heal` of their max HP, a foe's blow of `blow`
     // of a merc's max HP is huge, `streak` foes struck down by one merc in a fight; `low` also marks the last foe felled while badly hurt
-    moments: { ward: 0.05, heal: 0.1, low: 0.3, blow: 0.4, streak: 3 },
+    moments: { ward: 0.05, heal: 0.1, low: 0.3, blow: 0.4, streak: 3, brink: 0.05 }, // point 1162: brink, a win with a merc standing under this HP share
     heldSpeakers: 1,         // D-0607, D-0640 (designer, 2026-11-15: "max one comment per week"; was 2): at most this many held mercs speak (the closest to their Morale need); the rest share one red line (WeekReport.heldMore)
     richQuest: 1.5,          // D-0600: a quest paying this many times the mean of the last richWeeks quests' gold is a rich quest the dialogue speaks of
     richWeeks: 4,            // D-0600

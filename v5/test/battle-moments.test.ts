@@ -38,6 +38,20 @@ describe('D-1103 point 1155: battle moments', () => {
     expect(kinds(topUp)).not.toContain('save');
   });
 
+  it('point 1162: a win with a merc standing under 5% HP; a crit of its own that did not fell; a foe\'s crit taken and stood', () => {
+    const brink = result([act('f1', 'foe', [hit('m2', 48, 2)]), act('m1', 'merc', [hit('f1', 20, 0, { down: true })])]);
+    expect(moments(brink).find(m => m.kind === 'brink')).toMatchObject({ unit: 'm2' });
+    expect(kinds(result([act('f1', 'foe', [hit('m2', 45, 5)])]))).not.toContain('brink'); // 10%: a close call, not the brink
+    const crits = moments(result([act('m1', 'merc', [hit('f1', 12, 8, { crit: true })]), act('f2', 'foe', [hit('m2', 9, 41, { crit: true })])]));
+    expect(crits.find(m => m.kind === 'crit')).toMatchObject({ unit: 'm1' });
+    expect(crits.find(m => m.kind === 'crit')?.fell).toBeUndefined();
+    expect(crits.find(m => m.kind === 'foecrit')).toMatchObject({ unit: 'm2' });
+    const n = (id: string) => ({ m1: 'Sela', m2: 'Ines' }[id] ?? id);
+    expect(momentWords(crits.find(m => m.kind === 'crit')!, n)).toBe('Sela landed a perfect blow on a foe');
+    expect(momentWords({ kind: 'crit', unit: 'm1', fell: true }, n)).toBe('Sela struck a foe down with one perfect blow');
+    expect(momentWords(moments(brink).find(m => m.kind === 'brink')!, n)).toBe('Ines won that fight with almost no strength left');
+  });
+
   it('a lost fight has none (what a merc did there was undone)', () => {
     expect(moments(result([act('m1', 'merc', [hit('f1', 20, 0, { down: true }), hit('f2', 20, 0, { down: true })])], false))).toEqual([]);
   });

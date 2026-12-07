@@ -139,8 +139,8 @@ export interface NodeFacts {
  *  streak: `unit` struck down `n` foes in the fight; dot: a foe `unit` left burning (its `type`) died of it; last: `unit`, badly hurt,
  *  struck down the last foe; blow: one huge blow nearly felled `unit`, who kept fighting. `move` the merc's ability name; `size` the
  *  candidate's own size (dealing only). */
-export type MomentKind = 'felled' | 'sweep' | 'ward' | 'save' | 'crit' | 'streak' | 'dot' | 'last' | 'blow';
-export interface Moment { kind: MomentKind; unit: string; to?: string; n?: number; move?: string; boss?: boolean; type?: string; size?: number }
+export type MomentKind = 'felled' | 'sweep' | 'ward' | 'save' | 'crit' | 'streak' | 'dot' | 'last' | 'blow' | 'brink' | 'foecrit';
+export interface Moment { kind: MomentKind; unit: string; to?: string; n?: number; move?: string; boss?: boolean; type?: string; size?: number; fell?: boolean }
 /** D-0599: the run foreseen at departure (the whole quest played on a copy): each node's facts and how it ends. */
 export interface Foreseen {
   nodes: NodeFacts[];
