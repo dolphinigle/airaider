@@ -26,7 +26,7 @@ const send = (s: GameState, cmd: Command): GameState => {
   expect(r.events.filter(e => e.t === 'error')).toEqual([]);
   return r.state;
 };
-const on = (s: GameState, name: 'base' | 'market' | 'unknowns' | 'research' | 'building' | 'merc', id?: string): GameState =>
+const on = (s: GameState, name: 'base' | 'market' | 'unknowns' | 'research' | 'building' | 'merc' | 'relics', id?: string): GameState =>
   ({ ...s, screen: name === 'base' ? { name } : { name, ...(id ? { id } : {}), from: 'base' } });
 
 /** A new game whose first two mercs work the Farm and the Work Yard. */
@@ -136,10 +136,11 @@ describe('loop.md checklist: the week', () => {
     s0.base.prestige.held = 1000;
     s0.base.buildings.Farm = makeBuilding('Farm'); // D-0352: the Farm needs research, so the opening has no Farm and the rich-buyer case builds it
     s0.base.buildings.Market = makeBuilding('Market');
+    s0.base.buildings.Reliquary = makeBuilding('Reliquary'); // D-1103 point 1165: a relic sells in its Relic menu
     newRelic(s0, 1, 10, 'x'); // a relic to sell
     s0.base.research.push('Garden');
     expect(ev.filter(e => e.t === 'error')).toEqual([]);
-    const screens = (s: GameState): GameState[] => [on(s, 'base'), on(s, 'research', 'Farm'), on(s, 'building', 'Farm'), on(s, 'market'), on(s, 'unknowns')];
+    const screens = (s: GameState): GameState[] => [on(s, 'base'), on(s, 'research', 'Farm'), on(s, 'building', 'Farm'), on(s, 'market'), on(s, 'unknowns'), on(s, 'relics')]; // D-1103 point 1165: a relic sells in the Relic menu
     const tags = (s: GameState): Set<string> => new Set(screens(s).flatMap(x => choices(x).map(c => c.cmd.t)));
     const rich = tags(s0);
     for (const t of ['build', 'buy', 'buyGoods', 'sell']) expect(rich.has(t), `${t} listed when rich`).toBe(true); // D-1138: the stall's w<n> buys one unit (buyGoods)

@@ -177,6 +177,7 @@ describe('E-0039 playtest r4 fixes', () => {
     s = step(s, { t: 'reveal', ticket: s.roster.tickets[0]!.id }).state; // the first goes: the rest keep their ids
     for (const c of choices(s)) if (before.has(c.id) && c.cmd.t === 'reveal') expect(JSON.stringify(c.cmd)).toBe(before.get(c.id));
     s = step(s, { t: 'reveal', ticket: 'all' }).state;
+    s.roster.tickets.push(newTicket(s, 'relic', 1, 1, 'quest')); // D-1103 point 1165: the revealed relics sell in the Relic menu; a relic Unknown still sells here
     const sells = new Map(choices(s).filter(c => c.cmd.t === 'sell' || c.cmd.t === 'pass').map(c => [c.id, JSON.stringify(c.cmd)]));
     const firstSell = choices(s).find(c => c.cmd.t === 'sell')!, firstPass = choices(s).find(c => c.cmd.t === 'pass')!;
     s = step(s, firstSell.cmd).state;
