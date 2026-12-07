@@ -100,9 +100,9 @@ BUILD MENU, a tree from the centre (one purchase pays its ◆ and its build · d
   🌾 FARMLAND
     [v] Farm [rs16]
       └ [$] Kitchen ◆1 · 🪙 16 · 🪵 wood 0.8 (have 0) (Makes gruel · Cook: Cooking · gruel from grain + water or vegetables + water) · Need 0.8 more wood · or Buy 0.8 wood (12 g) and build Kitchen [bd19buy] [rs18]
-        └ [#] Shrine · after the Kitchen [rs20]
   ⚒️ INDUSTRY
     [v] Work Yard [rs26]
+      └ [#] Shrine · after the Work Yard [rs20]
       └ [$] Mine ◆1 · 🪙 16 · 🪵 wood 0.8 (have 0) (Makes stone · Miner: Mining) · … [bd13buy] [rs31]
         └ [#] Smithy · after the Mine [rs28]
           └ [#] Laboratory · after the Smithy [rs29]

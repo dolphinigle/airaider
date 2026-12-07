@@ -212,7 +212,7 @@ describe('the build menu (D-1192; D-1103 point 797: a tree, each sector a specia
     const kitchen = m.flatMap(x => x.cards).find(c => c.building === 'Kitchen')!;
     expect(kitchen).toMatchObject({ after: 'Farm', depth: 1 });
     expect(m.find(x => x.name === 'farmland')!.cards.map(c => c.building)).toContain('Kitchen');
-    expect(m.find(x => x.name === 'industry')!.cards.map(c => c.building)).toEqual(['Work Yard', "Hunter's Lodge", 'Mage Tower', 'Workshop', 'Mine', 'Smithy']); // D-1103 point 1169: the Mage Tower behind the Work Yard
+    expect(m.find(x => x.name === 'industry')!.cards.map(c => c.building)).toEqual(['Work Yard', "Hunter's Lodge", 'Mage Tower', 'Shrine', 'Workshop', 'Mine', 'Smithy']); // D-1103 point 1169: the Mage Tower behind the Work Yard; point 1208: the Shrine too (its charms are carved wood)
     expect(m.find(x => x.name === 'thralls')!.cards[0]!.building).toBe('Prison');
     expect(m.flatMap(l => l.cards.map(c => c.building)).sort()).toEqual([...LANE_BUILDINGS].sort());
     for (const c of m.flatMap(l => l.cards)) {
@@ -223,7 +223,7 @@ describe('the build menu (D-1192; D-1103 point 797: a tree, each sector a specia
       else if (c.room) expect(c.chips.some(x => x.kind === 'gold'), c.building).toBe(true);
       else expect(c.chips.some(x => x.kind === 'prestige') || s.base.research.includes(c.building), c.building).toBe(true); // its research's Prestige on the card
     }
-    expect(m.flatMap(l => l.cards).find(c => c.building === 'Shrine')!).toMatchObject({ state: 'locked', gate: 'after the Kitchen' });
+    expect(m.flatMap(l => l.cards).find(c => c.building === 'Apothecary')!).toMatchObject({ state: 'locked', gate: 'after the Tailor' }); // point 1208: the Shrine follows the Work Yard now; the Apothecary waits on the Tailor
   });
 });
 
