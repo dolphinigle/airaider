@@ -33,6 +33,8 @@ const flow = (s: GameState, g: string, key: 'made' | 'used' | 'drawn', n: number
   const f = (s.base.flows[g] ??= { made: 0, used: 0 });
   if (key === 'drawn') { f.drawn = (f.drawn ?? 0) + n; f.used += n; } else f[key] += n;
 };
+/** D-1103 point 1232: what was asked of a good this week, a short good's cut undone (Auto tiles reads it, tiles.ts autoPaint). */
+const want = (s: GameState, g: string, n: number): void => { const f = (s.base.flows[g] ??= { made: 0, used: 0 }); f.wanted = (f.wanted ?? 0) + n; };
 /** D-0740: a line of the week's flows beside `flow` (amount + made, − used; 0 with `short`), merged with a line of the same words. */
 const flowLine = (s: GameState, good: string, amount: number, who: string, how: string, short?: string): void => {
   const ls = (s.base.flowLines ??= []), x = ls.find(l => l.good === good && l.who === who && l.how === how && Math.sign(l.amount) === Math.sign(amount));
@@ -63,7 +65,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[], upke
   // reading: the week the quest is sent); the pick was checked against the stock, so it is short only if the stock fell since
   for (const [g, n] of Object.entries(upkeep ?? {})) {
     const x = Math.min(n, s.stock[g] ?? 0);
-    s.stock[g] = (s.stock[g] ?? 0) - x; flow(s, g, 'used', x);
+    s.stock[g] = (s.stock[g] ?? 0) - x; flow(s, g, 'used', x); want(s, g, n);
     flowLine(s, g, -x, P.items.building, 'battle items for the quest');
   }
   for (const name of WORK_ORDER) {
@@ -555,7 +557,7 @@ export function consumeNeeds(s: GameState, ev: GameEvent[], fed?: FedShares): Re
   const lines = new Map<string, { good: string; amount: number; who: string; need: string; units: number; thrall: boolean; cover: number; wear: boolean }>();
   for (const b of bs) {
     for (const [g, n] of Object.entries(draws(b))) {
-      const x = n * (cover[g] ?? 1); s.stock[g] = Math.max(0, (s.stock[g] ?? 0) - x); flow(s, g, 'used', x);
+      const x = n * (cover[g] ?? 1); s.stock[g] = Math.max(0, (s.stock[g] ?? 0) - x); flow(s, g, 'used', x); want(s, g, n);
       // D-0740: the need's line: its building, or the ration drawn while that building is not serving
       const who = b.ration ? 'Ration' : NEED_BUILDING[b.need as keyof typeof NEED_BUILDING], key = `${g}|${who}|${b.need}|${b.unit.thrall ? 't' : 'm'}`;
       const l = lines.get(key) ?? { good: g, amount: 0, who, need: b.need, units: 0, thrall: !!b.unit.thrall, cover: cover[g] ?? 1, wear: !isConsumed(g) };

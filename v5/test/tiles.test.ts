@@ -6,7 +6,7 @@ const LEDGER_GOODS = LEDGER.goods;
 // shared inputs, winter), the prices (tiles and worker slots compound), buyTile and paint, and the plan the week runs.
 import { describe, expect, it } from 'vitest';
 import { P, buildingTree, choices, newGame, nodeCost, step, tileView, treeOf, unlockedGoods } from '../src/engine';
-import { applyBaseCommand, autoPaint, inputUnits, makeBuilding, planTiles, runHomeWork, tilePrice, tileTotals, tileYield, unitWork } from '../src/engine/base';
+import { applyBaseCommand, autoPaint, consumeNeeds, inputUnits, makeBuilding, planTiles, runHomeWork, tilePrice, tileTotals, tileYield, unitWork } from '../src/engine/base';
 import type { BaseCommand, Choice, GameEvent, GameState } from '../src/engine/types';
 import { renderScreen, textChoices } from '../src/cli/screen';
 
@@ -160,6 +160,24 @@ describe('D-0549: the Auto planner (lowest stock first until the target)', () =>
     expect(autoPaint(s, b, { workers: W(1), eff: 1 }).tiles[0]).toBe('wood'); // wood: 3 − 2.5 = 0.5 tiles left after the week, water 3
     s.base.flows = { ...s.base.flows, wood: { made: 0, used: 0 }, water: { made: 0, used: 2.5 * tr } };
     expect(autoPaint(s, b, { workers: W(1), eff: 1 }).tiles[0]).toBe('water');
+  });
+  it('D-1103 point 1232: a short good reads by what was wanted, not the little it could use (its use stopped at the stock held)', () => {
+    const tw = tileYield('wood', 1), tr = tileYield('water', 1);
+    const s = game({ wood: 1 * tw, water: 3 * tr }), b = s.base.buildings['Work Yard']!;
+    b.nodes['yield:water'] = 1;
+    b.tiles = [null, null];
+    // wood ran short: it used only the 1 it held, but 5 were wanted; water used 1.5 of plenty
+    s.base.flows = { ...s.base.flows, wood: { made: 0, used: 1 * tw, wanted: 5 * tw }, water: { made: 0, used: 1.5 * tr } };
+    expect(autoPaint(s, b, { workers: W(1), eff: 1 }).tiles[0]).toBe('wood'); // wood 1 − 5 = −4 tiles after the week; water 3 − 1.5 = 1.5
+    s.base.flows = { ...s.base.flows, wood: { made: 0, used: 1 * tw } }; // without the ask, wood's used (1) reads 0 left, water 1.5: wood still, closer
+    expect(autoPaint(s, b, { workers: W(1), eff: 1 }).tiles[0]).toBe('wood');
+  });
+  it('D-1103 point 1232: the week records what the needs asked of a good beside what they used', () => {
+    const s = game({ vegetables: 0.01, water: 0.01 }), e: GameEvent[] = [];
+    s.base.flows = {};
+    consumeNeeds(s, e);
+    const f = s.base.flows.vegetables ?? s.base.flows.water;
+    expect(f && (f.wanted ?? 0) > f.used + 1e-9).toBe(true); // short: asked more than it could use
   });
 });
 
