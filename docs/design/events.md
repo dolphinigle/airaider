@@ -68,6 +68,7 @@ The designer, 2026-11-14: "a one time event that happens when inn is first opene
 | The Inn Opens | the Inn first stands | two free recruit Strangers (Wandering Sellsword's free recruit ticket, twice; a recruit still needs a free room to hire) |
 | Market Day | the Market first stands | the Travelling Merchant's stall for the week (sells without a Trader, carries the premium tickets) |
 | The Warehouse Opens | the Warehouse first stands | one free Uncommon consumable (D-0970; drawn as D-0994's catalogue, its own stream); its line explains the Inventory |
+| The Prison Opens | the Prison first stands | one free 1★ captive Unknown (D-1103 point 1218, the designer: "add an event that gives you one 1* captive ticket the week after you build the prison") |
 
 A new key event is one row: `{ id, title, flavor, milestone: { built }, effect, times? }` with an existing effect kind (`freeItem`, D-0970, gives the Warehouse's consumable).
 

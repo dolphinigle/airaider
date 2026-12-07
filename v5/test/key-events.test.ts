@@ -23,7 +23,7 @@ const ordinary = (s: GameState): string[] => s.events.active.map(a => a.id).filt
 
 describe('D-0603, D-1126: the milestones', () => {
   it('the table: each row has a milestone, is a 3★ headline and is never in the weekly draw', () => {
-    expect(KEY_EVENTS.map(k => k.id)).toEqual(['key.inn', 'key.warehouse', 'key.embassy']); // D-0970: the Warehouse's; point 479: Market Day cut; point 478: the Embassy's
+    expect(KEY_EVENTS.map(k => k.id)).toEqual(['key.inn', 'key.warehouse', 'key.embassy', 'key.prison']); // point 1218: the Prison's // D-0970: the Warehouse's; point 479: Market Day cut; point 478: the Embassy's
     for (const k of KEY_EVENTS) { expect(EVENT_BY_ID[k.id]).toBe(k); expect([k.star, k.class]).toEqual([3, 'headline']); }
   });
 
@@ -102,5 +102,21 @@ describe('D-0603, D-1126: the milestones', () => {
     expect(keysIn(s)).toEqual(['key.inn']);
     nextWeek(s);
     expect(keysIn(s)).toEqual([]);
+  });
+});
+
+describe('D-1103 point 1218: The Prison Opens', () => {
+  it('the week after the Prison first stands, one 1★ captive Unknown arrives free, once', () => {
+    const s = newGame({ seed: 3 });
+    s.week = 8;
+    s.base.buildings.Prison = makeBuilding('Prison');
+    const t0 = s.roster.tickets.length;
+    nextWeek(s);
+    expect(keysIn(s)).toContain('key.prison');
+    const got = s.roster.tickets.slice(t0).filter(t => t.kind === 'captive');
+    expect(got.some(t => t.star === 1)).toBe(true);
+    expect(s.events.active.find(a => a.id === 'key.prison')!.note).toMatch(/^Free captive Unknown: .+ \(see Unknowns\)\.$/);
+    expect(eventBanner(s).find(b => b.id === 'key.prison')!.chips[0]!.text).toBe('+1 captive');
+    for (let i = 0; i < 3; i++) { nextWeek(s); expect(keysIn(s)).not.toContain('key.prison'); }
   });
 });

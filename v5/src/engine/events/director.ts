@@ -171,6 +171,7 @@ export function dealNow(s: GameState, d: EventDef, finds: Ticket[]): string | un
       return `Free ${g.ticket} Unknown: ${free(other(g.ticket, odds))} (see Unknowns).`;
     }
     case 'recruits': return recruits(g.n, oddsAt(0)); // D-0603: the Inn's opening gives two
+    case 'captive': return `Free captive Unknown: ${free(newTicket(s, 'captive', g.star, median(s.roster.mercs.map(m => m.level)), 'market', [], false))} (see Unknowns).`; // D-1103 point 1218: the Prison's opening
     case 'refugees': return recruits(int(s.rng, E.refugees[0]!, E.refugees[1]!), difficultyOdds('easy')); // "low-star": the easy quests' odds
     case 'item': { const it = giftItem(s); giveItem(s, it); return `Free consumable: ${itemLabel(it)} (see the Inventory).`; } // D-0970
     case 'goods': {

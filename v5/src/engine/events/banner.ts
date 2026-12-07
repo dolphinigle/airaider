@@ -49,6 +49,7 @@ function chipsOf(s: GameState, e: CondEffect | undefined, weeks: number, p: Post
     if (gave?.kind === 'recruits') return [c(UNKNOWN, `+${gave.n} recruits`)];
     if (gave?.kind === 'refugees') { const n = /^(\d+) free/.exec(p.gave ?? '')?.[1] ?? '2'; return [c(UNKNOWN, `+${n} recruits`)]; }
     if (gave?.kind === 'ticket') return [c(UNKNOWN, `+1 ${gave.ticket}`)];
+    if (gave?.kind === 'captive') return [c(UNKNOWN, `+1 captive`)]; // D-1103 point 1218
     return [];
   }
   switch (e.kind) {

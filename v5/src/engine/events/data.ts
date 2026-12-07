@@ -34,7 +34,8 @@ export interface ConditionDef { id: string; name: string; good: boolean; effect:
 /** D-1126: what an event gives (one-shot, when it happens). `step`: how many difficulties above the board's hardest the ticket's star odds sit. */
 export type EventGive =
   | { kind: 'ticket'; ticket: 'recruit' | 'relic' | 'captive'; step: number }
-  | { kind: 'refugees' } | { kind: 'goods' } | { kind: 'item' } | { kind: 'recruits'; n: number } | { kind: 'favour' };
+  | { kind: 'refugees' } | { kind: 'goods' } | { kind: 'item' } | { kind: 'recruits'; n: number } | { kind: 'favour' }
+  | { kind: 'captive'; star: number }; // D-1103 point 1218: a captive Unknown of this star (the Prison's opening)
 
 export interface EventDef {
   id: string;
@@ -227,6 +228,9 @@ export const KEY_EVENTS: readonly KeyEventDef[] = [
   // D-1126 (point 478): +10 favour with the faction of the race most of the mercs are (a random one on a tie)
   { id: 'key.embassy', title: 'The Embassy Opens', good: true, key: 'freeTicket', target: 'free:favour', star: 3, class: 'headline', forecast: 0, milestone: { built: 'Embassy' }, give: { kind: 'favour' },
     flavor: 'The new Embassy flies its flags, and the people most of your company come from send their envoy first.' },
+  // D-1103 point 1218 (the designer: "add an event that gives you one 1* captive ticket the week after you build the prison")
+  { id: 'key.prison', title: 'The Prison Opens', good: true, key: 'freeTicket', target: 'free:captive', star: 3, class: 'headline', forecast: 0, milestone: { built: 'Prison' }, give: { kind: 'captive', star: 1 },
+    flavor: 'Word gets round that the company has cells now, and a slaver drops off a captive at the gate, a first one on the house.' },
 ];
 
 /** D-1126: the calendar's events (point 478): Winter Comes spawns the winter condition (events/conditions.ts reads it off the calendar). */
