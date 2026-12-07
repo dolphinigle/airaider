@@ -9,6 +9,7 @@ import { ticketShown } from '../roster/tickets';
 import { downCostText } from '../roster/injury';
 import { previewWeek, stockView, type GoodLine } from './index';
 import { weekPlan, type PlanKind, type PlanRow, type PlanWarning } from './plan';
+import { comingNextWeek, type PaperComing } from '../events/paper';
 
 /** The Week plan's lanes in its order: the activity, its icon and its one word. */
 export const PLAN_LANES: { kind: PlanKind; icon: string; name: string }[] = [
@@ -40,6 +41,7 @@ export interface EndWeekSummary {
   /** D-0637: Prestige held before and after this week's work (previewWeek's), with the sources that dim */
   prestige: { before: number; after: number; change: number; dims: { label: string; eff: number }[] };
   goods: EndWeekGood[];          // short ones first, then low ones, then the biggest weekly change first
+  next: PaperComing[];           // D-1103 point 1209 (the designer: "end week screen should show what event is predicted next week, if any"): next week's announced items
 }
 
 export function endWeekSummary(s: GameState): EndWeekSummary {
@@ -71,7 +73,7 @@ export function endWeekSummary(s: GameState): EndWeekSummary {
   } : null;
   return {
     quest,
-    lanes, idle: plan.counts.idle, warnings: plan.warnings, calendar: plan.calendar, goods,
+    lanes, idle: plan.counts.idle, warnings: plan.warnings, calendar: plan.calendar, goods, next: comingNextWeek(s),
     gold: { before: e.gold.before, after: e.gold.after, change: e.gold.change, wages: e.wages, income: e.gold.change + e.wages + e.treatment, treatment: e.treatment, treatShort: e.treatShort },
     prestige: { before: e.prestige.before, after: e.prestige.held, change: e.prestige.change, dims: e.prestige.dims },
   };

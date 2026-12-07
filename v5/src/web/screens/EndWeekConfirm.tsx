@@ -9,12 +9,14 @@ import { cap, unitById } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { Chip, Modal, num, tip } from '../kit';
 import { Alert, Face } from './WeekPlan';
+import { AHEAD_ICON, Chips } from './Paper';
 import type { ScreenProps } from './props';
 import './weekplan.css';
 import './endweek.css';
 
 const signed = (n: number): string => `${n > 0.05 ? '+' : ''}${num(n)}`;
 const pctOf = (x: number): string => `${Math.round(x * 100)}%`;
+const STAR = (n: number): string => '★'.repeat(Math.floor(n)) + (n % 1 ? '½' : '');
 
 // D-1143: SHORT only when the week's needs run out of the good (after the week's work); LOW when it is out or lasts few weeks
 // D-1103 point 970: a LOW good says when it runs out ("out next week", "out in 3 wk"); P.food.lowWeeks is 3
@@ -95,6 +97,16 @@ export function EndWeekConfirm({ s, cs, send, act, onConfirm, onClose }: Pick<Sc
               </div>
             : <p className="ew-none">⚔️ No quest this week</p>}
         </section>
+        {/* D-1103 point 1209 (the designer: "end week screen should show what event is predicted next week, if any"): next week's announced items, as the paper's Coming up rows */}
+        {w.next.length > 0 && <section className="ew-sec" data-testid="ew-next">
+          <h3 className="ew-nexth"><span aria-hidden="true">🔮</span> Next week</h3>
+          <ul className="pp-rows pp-coming">{w.next.map((c, k) => (
+            <li key={k} className={`pp-row${c.bad ? ' bad' : ''}`} data-testid="ew-next-item">
+              <span className="pp-tic" aria-hidden="true">{AHEAD_ICON[c.kind] ?? (c.bad ? '⚠️' : '✨')}</span>
+              <span className="pp-tbody"><b className="pp-tt">{c.title}{c.star ? <span className="pp-star"> {STAR(c.star)}</span> : null}</b>{c.chips?.length ? <Chips chips={c.chips} /> : <span className="pp-line">{c.text}</span>}</span>
+            </li>
+          ))}</ul>
+        </section>}
         {loud.length > 0 && <section className="ew-sec ew-louds" data-testid="ew-louds">{loud.map((x, i) => <LoudWarn key={i} x={x} s={s} cs={cs} send={send} onClose={onClose} />)}</section>}
         <section className="ew-sec" data-testid="ew-lanes">
           <div className="ew-lanes">

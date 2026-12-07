@@ -120,7 +120,7 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
 }
 
 /** D-1187: an item's chips (the engine's EventChip: a good's picture, else its icon; the tone its colour). */
-function Chips({ chips }: { chips: EventChip[] }) {
+export function Chips({ chips }: { chips: EventChip[] }) {
   return chips.length ? <span className="pp-chips">{chips.map((c, k) => <Chip key={k} size="sm" icon={c.good ? <GoodIcon good={c.good} /> : c.icon} text={c.text} tone={c.tone === 'bad' ? 'bad' : 'ok'} />)}</span> : null;
 }
 
@@ -207,7 +207,7 @@ export function Conditions({ s, cs, send }: ScreenProps) {
 const SEASON_ICON = ['🌱', '☀️', '🍂', '❄️'];
 const AHEAD_WEEKS = 12;
 /** D-1147: each strip item's icon by what it is (a headline or rumoured event by good or bad). */
-const AHEAD_ICON: Record<string, string> = { threat: '⚔️', winter: '❄️', spring: '🌱', year: '🎉', wedding: '💍', faction: '🏳️' };
+export const AHEAD_ICON: Record<string, string> = { threat: '⚔️', winter: '❄️', spring: '🌱', year: '🎉', wedding: '💍', faction: '🏳️' };
 const aheadIcon = (x: AheadCell['items'][number]): string => AHEAD_ICON[x.kind] ?? (x.bad ? '⚠️' : '✨');
 /** D-1147 (point 618): the coming weeks as a strip of cells, this week first (D-1143's "this week" look): each with its week, its season (named
  * where it turns, its icon on every cell) and what falls on it, an icon, the name and the star; every word on the cell, none in a tip. */

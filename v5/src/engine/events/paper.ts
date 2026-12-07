@@ -154,6 +154,9 @@ function comingAt(s: GameState, wk: number): PaperComing[] {
   return out;
 }
 
+/** D-1103 point 1209: what is announced for next week (a rumoured event, a deadline, winter, a wedding, a faction's relation): the end-week screen's line. */
+export const comingNextWeek = (s: GameState): PaperComing[] => comingAt(s, s.week + 1);
+
 /** D-1126: the week's paper. */
 export function paperView(s: GameState): PaperView {
   const now = (s.events?.log ?? []).filter(e => e.paper === s.week);

@@ -87,3 +87,18 @@ describe('End week summary (D-0628)', () => {
     expect(endWeekText(s).join('\n')).toContain('ready to heal: 10 gold short');
   });
 });
+
+describe('D-1103 point 1209: the end-week screen names what is announced for next week', () => {
+  it('the week before winter: next week lists winter, as the paper does; the text UI prints it; a quiet week lists nothing announced', async () => {
+    const { nextHalt } = await import('../src/engine/calendar');
+    const { comingNextWeek } = await import('../src/engine/events');
+    const s = newGame({ seed: 7 }), h = nextHalt(s)!;
+    s.week = h.from - 1;
+    const w = endWeekSummary(s);
+    expect(w.next).toEqual(comingNextWeek(s));
+    expect(w.next.some(c => c.kind === 'winter')).toBe(true);
+    expect(endWeekText(s).find(l => l.startsWith('  Next week: '))).toMatch(/Winter/i);
+    const q = newGame({ seed: 7 });
+    if (!comingNextWeek(q).length) expect(endWeekText(q).some(l => l.startsWith('  Next week: '))).toBe(false);
+  });
+});

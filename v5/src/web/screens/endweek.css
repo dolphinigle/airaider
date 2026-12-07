@@ -64,3 +64,5 @@
 .ew-loud-ic { font-size: 22px; animation: ew-pulse 1.1s ease-in-out infinite; }
 @keyframes ew-pulse { 50% { transform: scale(1.25); } }
 @media (prefers-reduced-motion: reduce) { .ew-loud-ic { animation: none; } }
+/* D-1103 point 1209: next week's announced items */
+.ew-nexth { margin: 0 0 var(--s1); font-size: var(--t-md); display: flex; gap: var(--s1); align-items: center; }
