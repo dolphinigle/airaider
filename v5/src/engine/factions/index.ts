@@ -413,7 +413,7 @@ export function embassyLines(s: GameState, flows: readonly { good: string; made:
   const e = embassyView(s, flows), F = P.factions, sg = (x: number): string => `${x > 0.005 ? '+' : x < -0.005 ? '−' : ''}${r1(Math.abs(x))}`;
   const out = [`  Favour: +${r1(e.gain)} a week from the envoys (at most ${e.envoys} envoys, half the factions).`, ...e.rules.map(l => `  ${l}`),
     '  Ladder (every faction; a step\'s decay is taken each week while it is the highest held):',
-    ...F.ladder.map((at, i) => `    ${String(at).padStart(4)}: ${stepGives(s, null, at).join('; ')} · decay ${r1(F.decay[i] ?? 0)} a week`),
+    ...F.ladder.map((at, i) => `    ${String(at).padStart(4)}: ${stepGives(s, null, at).join('; ')} · decay ${r1(F.decay[i] ?? 0)} a week${at <= F.floor ? ` above ${F.floor}, none at ${F.floor}` : ''}`), // D-1103 point 1229
     `  Danger lines: ${e.dangers.join(' ')}`];
   for (const r of e.rows) {
     const nx = r.steps.find(x => x.state === 'next');

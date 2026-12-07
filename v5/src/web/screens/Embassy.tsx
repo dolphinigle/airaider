@@ -7,7 +7,7 @@
 
 import { useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
-import { EMBASSY, autoLevel, buildingFlows, tileView, embassyView, favourKey, type EmbassyRow, type FactionDef } from '../../engine/index';
+import { EMBASSY, P, autoLevel, buildingFlows, tileView, embassyView, favourKey, type EmbassyRow, type FactionDef } from '../../engine/index';
 import { raceLabel } from '../../engine/data';
 import { Gauge, Panel, Stepper, num } from '../kit';
 import { KeyCheck, TileGrid } from './Tiles';
@@ -92,7 +92,8 @@ function Ladder({ s, b, r, dangers, cs, send }: { s: GameState; b: BuildingState
             <span className="em-stp-top"><b className="em-at">{x.at}</b>
               <span className="em-tag">{x.state === 'here' ? `◆ Here: ${num(r.favour)}` : x.state === 'next' ? `Next: needs +${num(x.at - r.favour)}` : x.state === 'reached' ? '✔ Reached' : 'Locked'}</span></span>
             <ul>{x.gives.map(g => <li key={g}>{g}</li>)}</ul>
-            <span className="em-decay">Decay −{num(x.decay)} a week</span>
+            {/* D-1103 point 1229: at the floor step the decay only takes favour above it (point 375: "cannot go lower than 10") */}
+            <span className="em-decay">{x.at <= P.factions.floor ? `Decay −${num(x.decay)} a week above ${P.factions.floor}; none at ${P.factions.floor}` : `Decay −${num(x.decay)} a week`}</span>
           </div>
         ))}
       </div>
