@@ -88,13 +88,13 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
   it('small rungs (a consumable each, D-0976) between prizes; the prizes cycle relic, captive, recruit at 3★ and rise by ½★ a round, capped; D-1027, D-1178: the later relic prizes are relic Unknowns; D-1028: the first captive prize is a recruit', () => {
     const L = P.prestige.ladder;
     expect(rung(0)).toMatchObject({ kind: 'recruit', star: P.prestige.ladder.firstStar, prize: true }); // 4★ since D-1103 point 327;
-    expect([1, 2, 3, 4, 5, 6, 7, 8].map(k => rung(k).kind)).toEqual(['item', 'box', 'box', 'relic', 'item', 'item', 'item', 'recruit']); // D-1103 point 1149: the Skill XP rungs are lootboxes; D-1139: the reward table re-placed (R87); D-1237: rung 6's gold is a reroll orb
+    expect([1, 2, 3, 4, 5, 6, 7, 8].map(k => rung(k).kind)).toEqual(['item', 'box', 'box', 'relicUnknown', 'item', 'item', 'item', 'recruit']); // D-1103 point 1168: every relic prize a relic Unknown; point 1149: the Skill XP rungs are lootboxes; D-1139: the reward table re-placed (R87); D-1237: rung 6's gold is a reroll orb
     const all = Array.from({ length: 80 }, (_, k) => rung(k)).filter(r => r.prize && r.index > 0);
     // D-1099 point 25: past the first two unit tickets (D-1028) a recruit prize is a lootbox (P.prestige.ladder.prizeBoxes: a week of progress where it lands)
-    expect(all.slice(0, 9).map(r => r.kind)).toEqual(['relic', 'recruit', 'box', 'relicUnknown', 'captive', 'box', 'relicUnknown', 'captive', 'box']);
+    expect(all.slice(0, 9).map(r => r.kind)).toEqual(['relicUnknown', 'recruit', 'box', 'relicUnknown', 'captive', 'box', 'relicUnknown', 'captive', 'box']); // D-1103 point 1168
     for (const r of all.filter(x => x.kind === 'box')) expect(P.prestige.ladder.prizeBoxes.find(x => x[0] === r.index)).toEqual([r.index, r.star, r.worth]);
     const prizes = all.filter(r => r.kind !== 'box');
-    expect(prizes.filter(r => r.kind === 'relic')).toHaveLength(1); // D-1027: only the first relic prize is a finished relic
+    expect(prizes.filter(r => r.kind === 'relic')).toHaveLength(0); // D-1103 point 1168: no finished relic prize (D-1027's first one goes)
     expect(prizes.slice(0, 2).every(r => r.star === L.prizeStar)).toBe(true); // the first round: relic, captive-as-recruit (its recruit a box)
     expect(prizes.slice(2, 4).every(r => r.star === L.prizeStar + L.prizeStarStep)).toBe(true); // the round's relic Unknown and captive
     expect(Math.max(...prizes.map(r => r.star))).toBe(L.prizeStarMax);
@@ -115,18 +115,16 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     expect(rungFor(s, 1).item).toEqual(rungFor(t, 1).item); // the same consumable whatever the base
   });
 
-  it('a relic prize is a finished relic (D-1237: its mods rolled), with its find moment; a ticket prize comes from "prestige" at the prize star', () => {
+  it('a relic prize is a relic Unknown (D-1103 point 1168), with its find moment; a ticket prize comes from "prestige" at the prize star', () => {
     const s = newGame({ seed: 3 }), ev: GameEvent[] = [];
     s.base.prestige.rungs = 4; s.base.prestige.held = rungAt(4);
     const relics = s.roster.relics.length;
     const lines = claimRungs(s, ev);
-    expect(lines[0]).toMatch(/^Prestige \d+ reached: a 3★ relic \(see Stock\): /);
-    expect(s.roster.relics).toHaveLength(relics + 1);
-    const x = s.roster.relics.at(-1)!;
-    expect(x.star).toBe(3);
-    expect(x.mods.length).toBeGreaterThan(0);
-    expect(finds(ev)).toEqual([expect.objectContaining({ at: 'prize', kind: 'relic', ref: x.id, headline: 'A Prestige prize: a 3★ relic!' })]);
-    expect(findView(s, finds(ev)[0]!)?.where).toMatch(/Stock/);
+    expect(lines[0]).toMatch(/^Prestige \d+ reached: a 3★ relic Unknown/);
+    expect(s.roster.relics).toHaveLength(relics);
+    const x = s.roster.tickets.find(k => k.id === finds(ev)[0]!.ref)!;
+    expect(x).toMatchObject({ kind: 'relic', star: 3, from: 'prestige' });
+    expect(finds(ev)[0]).toMatchObject({ at: 'prize', kind: 'relic' });
     const t = newGame({ seed: 3 }), ev2: GameEvent[] = [];
     t.base.prestige.rungs = 0; t.base.prestige.held = rungAt(0);
     claimRungs(t, ev2);
@@ -145,8 +143,8 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     expect(finds(ev)).toEqual([]);
     const g = topBar(s).goal;
     expect(g).toMatchObject({ at: rungAt(2), prize: false, reward: rungFor(s, 2).text }); // D-0976, D-0994; D-1103 point 1149: rung 2 is a lootbox, opened at once (no Warehouse note)
-    expect(g.next).toMatchObject({ at: rungAt(4), prize: true, reward: 'a 3★ relic + a decoration: Trophy cup' }); // D-1022 point 5: it opens no slot; D-1200: the first prize's decoration
-    expect(renderScreen(s, choices(s)).split('\n')[0]).toContain(`next ◆${rungAt(2)} (${rungAt(2) - s.base.prestige.held} to go): ${rungFor(s, 2).text}, +${rungManpower(2)} manpower limit (to ${limitAfter(2)}) · prize at ◆${rungAt(4)}: a 3★ relic`);
+    expect(g.next).toMatchObject({ at: rungAt(4), prize: true, reward: 'a 3★ relic Unknown + a decoration: Trophy cup' }); // D-1103 point 1168 // D-1022 point 5: it opens no slot; D-1200: the first prize's decoration
+    expect(renderScreen(s, choices(s)).split('\n')[0]).toContain(`next ◆${rungAt(2)} (${rungAt(2) - s.base.prestige.held} to go): ${rungFor(s, 2).text}, +${rungManpower(2)} manpower limit (to ${limitAfter(2)}) · prize at ◆${rungAt(4)}: a 3★ relic Unknown`);
     s.base.prestige.rungs = 4;
     expect(topBar(s).goal).toMatchObject({ prize: true, next: null });
   });

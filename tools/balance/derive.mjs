@@ -1360,7 +1360,7 @@ function deriveOnce(C) {
       let kind = null;
       if (k === 0) kind = 'rec';
       else if (c[(k - 1) % c.length] === 'prize') { const n = before(k), dealt = Lad.prizes[n % Lad.prizes.length], tickets = 1 + Array.from({ length: n }, (_, i) => Lad.prizes[i % Lad.prizes.length]).filter(x => x !== 'relic').length;
-        kind = dealt === 'relic' ? (firstRelic ? 'relic' : 'mat') : tickets < Lad.recruitTickets || (dealt === 'captive' && !un.pens) ? 'rec' : dealt === 'captive' ? 'cap' : 'box';
+        kind = dealt === 'relic' ? 'mat' : /* D-1103 point 1168: every relic prize a relic Unknown */ tickets < Lad.recruitTickets || (dealt === 'captive' && !un.pens) ? 'rec' : dealt === 'captive' ? 'cap' : 'box';
         if (kind === 'box') { const L = lvAt(wk); lo.prizeBoxes.push([k, starAt(L), weekWorth(L)]); }
         if (dealt === 'relic') firstRelic = false; }
       if (kind) { lo.ladder[kind]++; lo.ladder.byTier[t - 1][kind]++; } });

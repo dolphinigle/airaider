@@ -48,18 +48,17 @@ describe('D-0799 item 3: the Infirmary heals only with its Patient beds upgrade'
 });
 
 describe('D-1022 point 5: the first relic prize opens no slot', () => {
-  it('the prize opens nothing; it is a relic in a Type a merc holding none wants (D-1179)', () => {
+  it('the prize opens nothing; it is a relic Unknown (D-1103 point 1168)', () => {
     const s = rich();
     const k = firstRelicRung();
     expect(k).toBeGreaterThan(0);
-    expect(rung(k).kind).toBe('relic');
+    expect(rung(k).kind).toBe('relicUnknown');
     expect(rung(k).text).not.toContain('slot');
     expect(renderScreen({ ...s, screen: { name: 'merc', id: s.roster.mercs[0]!.id, from: 'roster' } }, [])).not.toContain('Equipped relic');
     s.base.prestige.rungs = k;
     s.base.prestige.held = rungAt(k);
     const ev: GameEvent[] = [];
     claimRungs(s, ev);
-    const relic = s.roster.relics.at(-1)!;
-    expect(relic.mods.length).toBeGreaterThan(0); // D-1237: a finished relic, its mods rolled
+    expect(s.roster.tickets.some(t => t.kind === 'relic' && t.from === 'prestige')).toBe(true); // D-1103 point 1168: a relic Unknown
   });
 });

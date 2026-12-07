@@ -81,15 +81,15 @@ export function rung(k: number): Rung {
   // D-1028: the first P.prestige.ladder.recruitTickets unit tickets are recruits (rung 0's is the first), whatever the cycle deals
   const tickets = 1 + Array.from({ length: n }, (_, i) => L.prizes[i % L.prizes.length]!).filter(x => x !== 'relic').length;
   // D-1027, D-1178: the first relic prize is a finished relic, every later one a relic Unknown at the prize's star
-  const kind0: RungKind = dealt === 'relic' ? (k === firstRelicRung() ? 'relic' : 'relicUnknown') : tickets < L.recruitTickets ? 'recruit' : dealt;
+  // D-1103 point 1168 (the designer: "all prestige reward that give relic should give relic tickets instaed"): every relic prize a relic Unknown (D-1178's first finished relic goes)
+  const kind0: RungKind = dealt === 'relic' ? 'relicUnknown' : tickets < L.recruitTickets ? 'recruit' : dealt;
   // D-1099 point 25: past the first recruitTickets unit tickets (D-1028) a recruit prize is a lootbox, worth a week of progress where it lands (P.prestige.ladder.prizeBoxes, written by the paper: [rung, star, worth]; past the table its last)
   if (kind0 === 'recruit' && dealt === 'recruit' && tickets >= L.recruitTickets) {
     const bx = L.prizeBoxes.find(x => x[0] === k) ?? L.prizeBoxes.filter(x => x[0] < k).at(-1) ?? [k, 1, 0];
     return withDecor({ index, at, kind: 'box', amount: 1, star: bx[1], worth: bx[2], prize: true, text: `a ${starNum(bx[1])} lootbox (worth ${bx[2]} gold)` }, n);
   }
   const kind = kind0;
-  // D-0799: the first relic prize opens every merc's own relic slot, and says so
-  return withDecor({ index, at, kind, amount: 1, star, prize: true, text: kind === 'relic' ? `a ${starNum(star)} relic` : ticketText(kind === 'relicUnknown' ? 'relic' : kind, star) }, n);
+  return withDecor({ index, at, kind, amount: 1, star, prize: true, text: ticketText(kind === 'relicUnknown' ? 'relic' : kind, star) }, n);
 }
 
 /** D-0799: the first ladder rung that pays a relic (the first prize rung whose prize is a relic); -1 if the ladder pays none. */
