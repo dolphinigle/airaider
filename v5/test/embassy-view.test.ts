@@ -30,24 +30,27 @@ describe('embassyView (the Embassy page)', () => {
     }
   });
 
-  it('says each band in words: debt past −10, debt, under 10, rising, falling, held at 10', () => {
+  it('says each band in words: debt past −10, debt, under 10, rising, falling, steady at 10 (D-1103 point 1230: short, plain, whole numbers)', () => {
     const s = withEmbassy(), set = (id: string, n: number) => { s.stock[favourKey(id)] = n; };
     set('tribes', -12); set('empire', -3); set('isles', 4); set('kingdom', 10); set('jarldom', 44.5); set('woods', 30);
-    expect(row(s, 'tribes').status).toMatch(/Debt Collectors may come/);
+    expect(row(s, 'tribes').status).toBe('Debt Collectors may come');
     expect(row(s, 'tribes').tone).toBe('bad');
-    expect(row(s, 'tribes').rule).toMatch(/Debt has no decay/);
-    expect(row(s, 'empire').status).toMatch(/In debt; Debt Collectors at −10/);
-    expect(row(s, 'isles').status).toMatch(/No work from them until 10/);
-    expect(row(s, 'isles', 3).status).toMatch(/Their work starts in 2 wk/);
-    expect(row(s, 'kingdom').status).toMatch(/Held at 10/);
-    expect(row(s, 'jarldom').status).toBe('Falls below 40 in 1 wk'); // 44.5 − 18.8
-    expect(row(s, 'jarldom').why).toBe(`−${P.factions.decay[2]} decay, no envoys`);
-    expect(row(s, 'woods', 8).status).toBe('Reaches 40 in 2 wk'); // 30 + 8 − 0.8 a week
-    expect(row(s, 'woods', 8).net).toBeCloseTo(7.2);
-    expect(row(s, 'woods', 15).status).toBe('Reaches 40 but cannot hold it: the decay there is 18.8 a week'); // 30 + 15 − 18.8
-    expect(row(s, 'woods', 15).net).toBeCloseTo(-3.8);
-    expect(row(s, 'jarldom').jobs).toMatch(/% of faction jobs/);
-    expect(row(s, 'isles').jobs).toBe('No work under 10');
+    expect(row(s, 'tribes').why).toBe('No envoys, no decay in debt');
+    expect(row(s, 'empire').status).toBe('In debt');
+    expect(row(s, 'empire', 2).status).toBe('In debt; out in 2 wk');
+    expect(row(s, 'isles').status).toBe('No quests until 10');
+    expect(row(s, 'isles', 3).status).toBe('Quests in 2 wk');
+    expect(row(s, 'kingdom').status).toBe('Steady');
+    expect(row(s, 'jarldom').status).toBe('Falls below 40 in 1 wk'); // 44.5 − 19
+    expect(row(s, 'jarldom').why).toBe(`No envoys, −${P.factions.decay[2]} decay`);
+    expect(row(s, 'jarldom', 2.2).why).toBe(`+2 from envoys, −${P.factions.decay[2]} decay`); // whole numbers
+    expect(row(s, 'woods', 8).status).toBe('Reaches 40 in 2 wk'); // 30 + 8 − 1 a week
+    expect(row(s, 'woods', 8).net).toBeCloseTo(8 - P.factions.decay[1]!);
+    expect(row(s, 'woods', 15).status).toBe("Can't hold 40 yet"); // 30 + 15 − 19
+    expect(row(s, 'woods', 15).net).toBeCloseTo(15 - P.factions.decay[2]!);
+    expect(row(s, 'jarldom').jobs).toMatch(/% of faction quests and offers are theirs/);
+    expect(row(s, 'isles').jobs).toBe('No quests from them under 10');
+    for (const r of embassyView(s, []).rows) expect(`${r.status} ${r.why} ${r.jobs}`).not.toMatch(/WP|lane|weight|\d\.\d/);
   });
 
   it('lays out the ladder: each step what it gives and its decay, where favour stands', () => {
@@ -57,23 +60,28 @@ describe('embassyView (the Embassy page)', () => {
     expect(r.steps.map(x => x.at)).toEqual(P.factions.ladder);
     expect(r.steps.map(x => x.decay)).toEqual(P.factions.decay);
     expect(r.steps.map(x => x.state)).toEqual(['reached', 'reached', 'reached', 'reached', 'here', 'next', 'locked', 'locked']);
-    expect(r.steps[0]!.gives).toContain('Their quests and requests');
-    expect(r.steps[2]!.gives).toContain('72 WP gift every ~8 wk (medium quest loot)');
-    expect(r.steps[1]!.gives.join(' ')).toMatch(/2½★ elf unit every ~10½ wk.*First likely: Elf search blueprint/);
-    expect(r.steps[7]!.gives.join(' ')).toMatch(/4★ elf unit.*Library T5 blueprint/);
+    const said = (i: number) => r.steps[i]!.gives.map(g => g.text).join(' · ');
+    expect(said(0)).toBe('Their quests and requests');
+    expect(said(2)).toBe('Gift: medium quest loot · More of their quests');
+    expect(r.steps[2]!.gives[0]!.tip).toBe('A gift about every 8 weeks: a medium quest\'s loot, worth about 720 gold.');
+    expect(said(1)).toMatch(/^2½★ (recruit|captive) · Blueprint: Elf search$/);
+    expect(r.steps[1]!.gives[0]!.tip).toMatch(/every 10½ weeks/);
+    expect(said(7)).toMatch(/4★ (recruit|captive) · Blueprint: Library T5/);
+    expect(r.steps.map(x => x.gives.map(g => `${g.text} ${g.tip}`).join(' ')).join(' ')).not.toMatch(/WP|lane|share/);
     s.factions!.blueprints.push(raceBlueprint('elf'));
-    expect(row(s, 'woods').steps[1]!.gives.join(' ')).not.toMatch(/search blueprint/);
-    expect(r.gift.text).toBe('Gifts start at 40'); // no lane has run yet
+    expect(row(s, 'woods').steps[1]!.gives.map(g => g.text).join(' ')).not.toMatch(/search/);
+    expect(r.gift.text).toBe('Starts at 40'); // no lane has run yet
     expect(r.from).toBe(160); expect(r.to).toBe(320);
   });
 
-  it('the rules and danger lines are said once, and the gain sums the envoys', () => {
+  it('the rules (a tip) and danger lines are said once, and the gain sums the envoys', () => {
     const s = withEmbassy(), e = embassyView(s, [{ good: favourKey('woods'), made: 4 }, { good: favourKey('throne'), made: 2.5 }, { good: 'wood', made: 9 }]);
     expect(e.rows).toHaveLength(FACTIONS.length);
     expect(e.gain).toBe(6.5);
     expect(e.envoys).toBe(4);
-    expect(e.rules.join(' ')).toMatch(/2 favour for each WP.*decay of the highest step.*never below 10/);
-    expect(e.dangers.join(' ')).toMatch(/Under 10: they send no quests or requests.*Under 0: debt.*At −10 or lower: Debt Collectors may come/);
+    expect(e.rules.join(' ')).toMatch(/2 for each ⚒ work.*decay of the highest step/);
+    expect(e.rules.join(' ')).not.toMatch(/WP|lane/);
+    expect(e.dangers).toEqual(['Under 10: no quests', 'Under 0: debt, only envoys repay it', '−10: Debt Collectors may come']);
   });
 
   it("the text UI's Embassy card prints the same facts", () => {
@@ -81,9 +89,11 @@ describe('embassyView (the Embassy page)', () => {
     s.stock[favourKey('jarldom')] = 44.5;
     s.screen = { name: 'building', id: EMBASSY, from: 'base' } as GameState['screen'];
     const t = renderScreen(s, choices(s));
-    expect(t).toMatch(/Northern Jarldom: favour 44\.5 · this week −18\.8 \(−18\.8 decay, no envoys\) · step 40 → next 80 · Falls below 40 in 1 wk/);
-    expect(t).toMatch(/Ladder \(every faction/);
-    expect(t).toMatch(/ {4}40: Their|72 WP gift every ~8 wk \(medium quest loot\); \+1 share of faction jobs · decay 18\.8 a week/);
-    expect(t).toMatch(/Danger lines: Under 10/);
+    expect(t).toMatch(/Northern Jarldom: favour 44 · this week −19 \(No envoys, −19 decay\) · step 40 → next 80 \(\+36\): \S+ (recruit|captive) · Falls below 40 in 1 wk/);
+    expect(t).toMatch(/Steps \(every faction/);
+    expect(t).toMatch(/ {6}10: Their quests and requests \(.*\) · No decay/); // D-1103 point 1231
+    expect(t).toMatch(/ {6}40: Gift: medium quest loot \(.*worth about 720 gold\); More of their quests \(.*\) · Decay −19 a week/);
+    expect(t).toMatch(/Danger: Under 10: no quests/);
+    expect(t.split('\n').filter(l => /Favour|Steps|favour \d|Next gift|Blueprints|Danger|^ {6}\d/.test(l)).join('\n')).not.toMatch(/WP|lane|deal weight|\d\.\d/);
   });
 });

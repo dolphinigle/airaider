@@ -1232,7 +1232,7 @@ innRows: [
     // D-1103 point 375 (the ladder) and the page's table (total decay in favour a week, points 370-382); point 425: from 10, 1 a week,
     // never below 10. A fixed amount of the reached step, never a share (point 377); below 0 none (debt, point 380)
     ladder: [10, 20, 40, 80, 160, 320, 640, 1000] as number[],
-    decay: [1, 0.8, 18.8, 19.8, 39.2, 41.1, 80.7, 84.7] as number[], // balance-numbers.md "factions": a step's decay in favour a week = (one Embassy worker's WP at its value step's row, the row's Merc WP (its toggles in) + 0.1 of one at its free step's row) / favourWp; at 10 the designer's 1 (D-1103 points 366, 370, 379, 382, 425, 500; D-1132); was [1, 0.8, 15.8, 16.5, 27, 28.1, 49.9, 52]
+    decay: [0, 1, 19, 20, 39, 41, 81, 85] as number[], // D-1103 point 1231: none at 10, 1 a week at 20 (the designer's; was 1 and the formula's 0.8); whole favour ("also round the numbers pls"; was [.., 18.8, 19.8, 39.2, 41.1, 80.7, 84.7]); // balance-numbers.md "factions": a step's decay in favour a week = (one Embassy worker's WP at its value step's row, the row's Merc WP (its toggles in) + 0.1 of one at its free step's row) / favourWp; at 10 the designer's 1 (D-1103 points 366, 370, 379, 382, 425, 500; D-1132); was [1, 0.8, 15.8, 16.5, 27, 28.1, 49.9, 52]
     floor: 10,               // D-1103 point 375: decay never takes favour below 10
     questsAt: 10,            // D-1103 point 375: at 10 the faction's quests open (part 2 reads it)
     // D-1103 points 375, 381-382, 427: the value lane (40 / 160 / 640, T2 / T3 / T4): its meter fills by the step's WP a week toward one

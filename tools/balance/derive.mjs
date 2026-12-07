@@ -1531,9 +1531,10 @@ function deriveOnce(C) {
     const value = F.value.map(v => ({ step: v.step, wp: r2(embWp(v.level)), difficulty: v.difficulty, level: v.level }));
     const free = F.free.map(v => ({ step: v.step, L: v.level, upkeep: FREE * embWp(v.level) }));
     // a step's decay (favour a week) = the value lane's WP at the highest value step reached + the free lane's upkeep at the highest free step
-    // reached, over favourWp; the first step (10) keeps the designer's 1 a week (point 425: "that placeholder is fine")
-    const decay = F.ladder.map((step, i) => { if (i === 0) return F.decay[0]; const v = value.filter(x => x.step <= step).at(-1), f = free.filter(x => x.step <= step).at(-1);
-      return Math.round((((v?.wp ?? 0) + (f?.upkeep ?? 0)) / F.favourWp) * 10 + 1e-9) / 10; });
+    // reached, over favourWp; the first two steps are the designer's (D-1103 point 1231: "just make it so that at 10 it doesnt decay, and at 20
+    // it starts decay at -1."; was 1 at 10 from point 425 and the formula's 0.8 at 20)
+    const decay = F.ladder.map((step, i) => { if (i === 0) return 0; if (i === 1) return 1; const v = value.filter(x => x.step <= step).at(-1), f = free.filter(x => x.step <= step).at(-1);
+      return Math.round(((v?.wp ?? 0) + (f?.upkeep ?? 0)) / F.favourWp + 1e-9); }); // whole favour (D-1103 point 1231: "also round the numbers pls"; was a tenth)
     const workers = F.ladder.map((step, i) => { const L = [...value, ...free.map(f => ({ step: f.step, level: f.L }))].filter(x => x.step <= step).reduce((a, x) => Math.max(a, x.level), 0);
       return L ? (decay[i] * F.favourWp) / embWp(Math.max(L, T.TIER_PEAK[1])) : 0; }); // the Embassy's workers at the step's highest row (it stands from T2)
     // quest favour (D-1103 point 402): free on a win, outside the budget: a quest bonus.quest of its budget (bonus.weird with a weird mod, half

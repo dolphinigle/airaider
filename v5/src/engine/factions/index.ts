@@ -275,23 +275,24 @@ export function factionView(s: GameState, f: FactionDef): FactionView {
 const meter = (l: LaneView | null, what: string): string => {
   if (!l) return `${what}: not reached`;
   const saved = l.saved.length ? ` · saved: ${l.saved.map(x => `${x.step}'s ${r1(x.fill)}/${r1(x.need)}`).join(', ')}` : '';
-  return l.need ? `${what} (${l.step}): ${r1(l.fill)} / ${r1(l.need)} ${l.unit}${l.rate ? ` (+${r1(l.rate)} a week)` : ' (paused: favour below its step)'}${saved}` : `${what}: paused${saved}`;
+  const unit = l.unit === 'WP' ? '⚒ work' : l.unit; // D-1103 point 1230: no WP on the faction screens
+  return l.need ? `${what} (${l.step}): ${r1(l.fill)} / ${r1(l.need)} ${unit}${l.rate ? ` (+${r1(l.rate)} a week)` : ' (paused: favour below its step)'}${saved}` : `${what}: paused${saved}`;
 };
 /** The Factions screen's text (the CLI prints it; the GUI's panel draws factionView). */
 export function factionLines(s: GameState): string[] {
   if (!factionsOpen(s)) return [`Factions open when the ${EMBASSY} is built (research it under the Market). Until then every quest, request and event is "${NO_FACTION}".`, ...relationLines(s)];
   const F = P.factions, D = P.factionDeals, out = [
-    `Favour is made at the ${EMBASSY} (${1 / F.favourWp} a WP, each tile set to the faction it lobbies) and drops each week by its step's fixed decay, never below ${F.floor}; below 0 it is a debt that never recovers on its own.`,
-    `Ladder ${F.ladder.join(' · ')}: quests open at ${F.questsAt}; the value lane pays at ${F.value.map(v => v.step).join(' / ')}, the free lane at ${F.free.map(v => v.step).join(' / ')}.`,
+    `Favour is made at the ${EMBASSY} (${1 / F.favourWp} for each ⚒ work, each tile set to the faction it lobbies) and drops each week by its step's decay; below 0 it is a debt that never recovers on its own.`,
+    `Steps ${F.ladder.join(' · ')}: quests open at ${F.questsAt}; gifts at ${F.value.map(v => v.step).join(' / ')}, units at ${F.free.map(v => v.step).join(' / ')}.`,
     // D-1124: the faction-or-not roll and the free favour, in words
-    `Work: each quest card (${pct(dealOdds(s, 'quest'))} now, ${pct((D.perWeek * D.questShare) / D.cards)} at the cap) and each Contracts Office offer (${pct(dealOdds(s, 'offer'))}, ${pct((D.perWeek * (1 - D.questShare)) / D.offers)} at the cap) may be a faction's; a faction's pick weight is 1 from ${F.questsAt}, +1 at ${D.weightSteps.join(', ')}. A won faction quest pays ${pct(D.bonus.quest)} of its budget as free favour (${pct(D.bonus.weird)} with a weird mod), a request ${pct(D.bonus.request)} of its surplus.`,
+    `Work: each quest card (${pct(dealOdds(s, 'quest'))} now, ${pct((D.perWeek * D.questShare) / D.cards)} at the cap) and each Contracts Office offer (${pct(dealOdds(s, 'offer'))}, ${pct((D.perWeek * (1 - D.questShare)) / D.offers)} at the cap) may be a faction's; a faction gets 1 share of them from ${F.questsAt}, +1 at ${D.weightSteps.join(', ')}. A won faction quest pays ${pct(D.bonus.quest)} of its budget as free favour (${pct(D.bonus.weird)} with a weird mod), a request ${pct(D.bonus.request)} of its surplus.`,
     ...relationLines(s),
   ];
   FACTIONS.forEach((f, i) => {
     const v = factionView(s, f);
     out.push(
-      `${i + 1}. ${f.name} [banner ${f.banner.join(' / ')}: ${f.mark}] · ${raceLabel(f.race)} · favour ${r1(v.favour)}${v.debt ? ' (DEBT)' : ''}${dealWeight(s, f.id) ? ` · deal weight ${dealWeight(s, f.id)}` : ''} (worth ${r1(v.worthWp)} WP) · step ${v.step || 'none'}${v.next ? `, next ${v.next}` : ''} · decay −${r1(v.decay)} a week${v.questsOpen ? ' · quests open' : ''} · ${v.tiles} Embassy tile${v.tiles === 1 ? '' : 's'}${v.target != null ? `, until ${v.target}` : ''}`,
-      `     ${meter(v.value, 'Value lane')} · ${meter(v.free, 'Free lane')}`,
+      `${i + 1}. ${f.name} [banner ${f.banner.join(' / ')}: ${f.mark}] · ${raceLabel(f.race)} · favour ${whole(favourShown(v.favour))}${v.debt ? ' (DEBT)' : ''}${dealWeight(s, f.id) ? ` · ${dealWeight(s, f.id)} share${dealWeight(s, f.id) === 1 ? '' : 's'} of faction work` : ''} (worth ${Math.round(v.worthWp * P.base.wpToGold)} gold) · step ${v.step || 'none'}${v.next ? `, next ${v.next}` : ''} · ${v.decay > 0.005 ? `decay −${Math.round(v.decay)} a week` : 'no decay'}${v.questsOpen ? ' · quests open' : ''} · ${v.tiles} Embassy tile${v.tiles === 1 ? '' : 's'}${v.target != null ? `, until ${v.target}` : ''}`,
+      `     ${meter(v.value, 'Gift')} · ${meter(v.free, 'Unit')}`,
       `     ${factionPeopleLine(s, f)}. ${f.home}. ${f.story}`,
       `     Leans: ${f.lean ?? 'no loot lean'}; its skills ${f.skills.join(', ')}; T5 blueprint: ${f.t5}${hasBlueprint(s, t5Blueprint(f.t5)) ? ' (OWNED)' : ''}; ${raceLabel(f.race)} search blueprint${hasBlueprint(s, raceBlueprint(f.race)) ? raceSearched(s, f.race) ? ' (owned, search bought)' : ' (OWNED: buy the free search)' : ' (not yet)'}`,
     );
@@ -302,39 +303,53 @@ export function factionLines(s: GameState): string[] {
 const pct = (x: number): string => `${Math.round(x * 1000) / 10}%`;
 
 // ------------------------------------------------------------ the Embassy's page (both UIs; the designer: "embassy shoudl also tell about the
-// decays", "embassy ui in general should be completely reworked so the benefits, tiers, decay, everything is noted"; Mock C, Embassy Floor)
+// decays", "embassy ui in general should be completely reworked so the benefits, tiers, decay, everything is noted"; Mock C, Embassy Floor).
+// D-1103 point 1230 (the designer: "pls also remove weird jargons like WP and stuffs from the embassy screen. its also very cluttered with
+// texts"; "also round the numbers pls"): every face text is a short plain phrase in whole numbers; the detail rides in a `tip`.
 
-/** One ladder step of one faction, as the Embassy page draws it: what it gives in plain words, its decay a week, where favour stands. */
-export interface EmbassyStep { at: number; decay: number; gives: string[]; state: 'reached' | 'here' | 'next' | 'locked' }
-/** One lane's meter in words: the gift lane (in WP) or the unit lane (in weeks); `need` 0 while it has not started. */
-export interface EmbassyLane { fill: number; need: number; text: string }
+/** One thing a ladder step gives: an icon and a short face text, the detail in its tip. */
+export interface EmbassyGive { icon: string; text: string; tip: string }
+/** One ladder step of one faction, as the Embassy page draws it: what it gives, its decay a week, where favour stands. */
+export interface EmbassyStep { at: number; decay: number; gives: EmbassyGive[]; state: 'reached' | 'here' | 'next' | 'locked' }
+/** One lane's meter: the gift lane (in work) or the unit lane (in weeks); `need` 0 while it has not started. `text` the face, `tip` the detail. */
+export interface EmbassyLane { fill: number; need: number; text: string; tip: string }
 /** One faction's row: favour now, this week's lobbying gain and decay (the decay read at favour after the gain, as the week runs it), the
- *  net, the step and the next, a status in words with its tone, the decay rule in words, its share of faction jobs, the ladder and lanes. */
+ *  net, the step and the next, a short status with its tone, the week's sum in words (`why`), its share of faction work (`jobs`), the ladder
+ *  and lanes. Favour and the week's numbers are shown whole (`shown`, `round`). */
 export interface EmbassyRow {
   def: FactionDef; favour: number; gain: number; decay: number; net: number; step: number; next: number | null;
   from: number; to: number;             // the gauge's ends: the step reached and the next (in debt: the debt line and 0)
-  tone: 'ok' | 'warn' | 'bad' | 'muted'; status: string; why: string; rule: string; jobs: string;
-  tiles: number; target: number | null; steps: EmbassyStep[]; gift: EmbassyLane; unit: EmbassyLane; saved: string[]; blueprints: string[];
+  tone: 'ok' | 'warn' | 'bad' | 'muted'; status: string; why: string; jobs: string; lean: string;
+  tiles: number; target: number | null; steps: EmbassyStep[]; gift: EmbassyLane; unit: EmbassyLane; saved: string[]; blueprints: { text: string; owned: boolean; tip: string }[];
 }
 export interface EmbassyView { rows: EmbassyRow[]; gain: number; envoys: number; rules: string[]; dangers: string[] }
 
 const stars = (x: number): string => `${Math.floor(x)}${x % 1 ? '½' : ''}★`;
 const half = (x: number): string => `${Math.floor(x)}${x % 1 ? '½' : ''}`;
+/** Favour as the page shows it: whole, rounded down (44.5 shows 44, so "needs +36" still adds up to 80; −12.3 shows −13). */
+export const favourShown = (x: number): number => Math.floor(x + 1e-6);
+/** A week's gain, decay or net as the page shows it: the nearest whole, with a real minus. */
+const whole = (x: number): string => { const n = Math.round(x); return n < 0 ? `−${-n}` : String(n); };
+const signedWhole = (x: number): string => { const n = Math.round(x); return n > 0 ? `+${n}` : n < 0 ? `−${-n}` : '0'; };
 /** Whole weeks until `gap` is covered at `rate` a week (at least 1). */
 const weeksFor = (gap: number, rate: number): number => Math.max(1, Math.ceil(gap / rate - 1e-6));
+/** A step's decay on its card: "No decay" at 0 (point 1231: none at 10). */
+export const stepDecayText = (d: number): string => (d > 0.005 ? `Decay −${whole(d)} a week` : 'No decay');
 
-/** What one ladder step gives a faction, in plain words (the gift and unit lanes' rows, quests at 10, a share of faction jobs); with no
- *  faction, the ladder every faction shares ("a unit of their race"). */
-function stepGives(s: GameState, f: FactionDef | null, at: number): string[] {
-  const F = P.factions, v = F.value.find(x => x.step === at), fr = F.free.find(x => x.step === at), out: string[] = [];
-  if (at === F.questsAt) out.push('Their quests and requests', '1 share of faction jobs');
-  if (v) out.push(`${Math.round(v.wp * F.valueWeeks)} WP gift every ~${F.valueWeeks} wk (${v.difficulty} quest loot)`);
+/** What one ladder step gives a faction (the gift and unit lanes' rows, quests at 10, more of their work at the weight steps); with no
+ *  faction, the ladder every faction shares. */
+function stepGives(s: GameState, f: FactionDef | null, at: number): EmbassyGive[] {
+  const F = P.factions, v = F.value.find(x => x.step === at), fr = F.free.find(x => x.step === at), out: EmbassyGive[] = [];
+  const race = f ? raceLabel(f.race) : 'their race';
+  if (at === F.questsAt) out.push({ icon: '📜', text: 'Their quests and requests', tip: `They post quests and requests; none under ${F.questsAt}.` });
+  if (v) out.push({ icon: '🎁', text: `Gift: ${v.difficulty} quest loot`, tip: `A gift about every ${F.valueWeeks} weeks: a ${v.difficulty} quest's loot, worth about ${Math.round(v.wp * F.valueWeeks * P.base.wpToGold)} gold.` });
   if (fr) {
-    out.push(`${stars(fr.star)} ${f ? `${raceWord(f.race)} unit` : 'unit of their race'} every ~${half(F.freeWeeks.usual)} wk`);
-    if (at === F.free[0]!.step && (!f || !hasBlueprint(s, raceBlueprint(f.race)))) out.push(`First likely: ${f ? raceLabel(f.race) : 'their race\'s'} search blueprint`);
-    if (at === F.free.at(-1)!.step && (!f || !hasBlueprint(s, t5Blueprint(f.t5)))) out.push(`First likely: ${f ? f.t5 : 'their'} T5 blueprint`);
+    const kind = f?.lean === 'Captive ticket' ? 'captive' : 'recruit';
+    out.push({ icon: '🧑', text: `${stars(fr.star)} ${kind}`, tip: `A ${stars(fr.star)} ${f ? raceWord(f.race) : 'unit of their race'} about every ${half(F.freeWeeks.usual)} weeks, sometimes ½★ better: a recruit, or a captive once the pens are open.` });
+    if (at === F.free[0]!.step && (!f || !hasBlueprint(s, raceBlueprint(f.race)))) out.push({ icon: '📐', text: `Blueprint: ${f ? raceLabel(f.race) : 'their race\'s'} search`, tip: `Likely their first gift here. It lets the Inn's and the ${CAPTIVE_MARKET}'s Kin notices pick ${race}.` });
+    if (at === F.free.at(-1)!.step && (!f || !hasBlueprint(s, t5Blueprint(f.t5)))) out.push({ icon: '📐', text: `Blueprint: ${f ? f.t5 : 'their'} T5`, tip: `Likely their first gift here: the T5 upgrade (+${Math.round(F.t5Mod * 100)}% Effectiveness), bought at tier 4.` });
   }
-  if (P.factionDeals.weightSteps.includes(at)) out.push('+1 share of faction jobs');
+  if (P.factionDeals.weightSteps.includes(at)) out.push({ icon: '📜', text: 'More of their quests', tip: 'More of the faction quests and offers are theirs.' });
   return out;
 }
 
@@ -349,78 +364,73 @@ export function embassyView(s: GameState, flows: readonly { good: string; made: 
   const rows = FACTIONS.map((f): EmbassyRow => {
     const v = factionView(s, f), fav = v.favour, gain = made.get(favourKey(f)) ?? 0, after = fav + gain;
     const decay = after + EPS >= F.floor ? Math.min(decayAt(after), after - F.floor) : 0, net = gain - decay, at = stepAt(after);
-    const plus = gain > 0.005 ? `+${r1(gain)} from envoys` : 'no envoys';
-    const why = fav < 0 && after < 0 ? `${plus}, no decay in debt` : after + EPS < F.floor ? `${plus}, no decay under ${F.floor}`
-      : decay < 0.005 ? `${plus}, decay stops at ${F.floor}` : gain > 0.005 ? `${plus} − ${r1(decay)} decay` : `−${r1(decay)} decay, no envoys`;
-    const rule = fav < 0 && after < 0 ? 'Debt has no decay, and never shrinks on its own'
-      : after + EPS < F.floor ? `No decay under ${F.floor}`
-        : decay + EPS < decayAt(after) ? `Decay ${r1(decayAt(after))} a week at step ${at}, but never below ${F.floor}`
-          : at > v.step ? `Decay ${r1(decayAt(after))} a week: this week's gain reaches step ${at}, the highest held`
-            : `Decay ${r1(decayAt(after))} a week while ${at} is the highest step held`;
+    const why = `${gain > 0.005 ? `+${whole(gain)} from envoys` : 'No envoys'}, ${decay > 0.005 ? `−${whole(decay)} decay` : fav < 0 && after < 0 ? 'no decay in debt' : 'no decay'}`;
     let tone: EmbassyRow['tone'], status: string;
-    if (fav <= debt + EPS) [tone, status] = ['bad', `Debt Collectors may come${gain > 0.005 ? `; out of debt in ${weeksFor(-fav, gain)} wk` : '; only envoys repay it'}`];
-    else if (fav < 0) [tone, status] = ['bad', `In debt; Debt Collectors at −${Math.abs(debt)}${gain > 0.005 ? `; out of debt in ${weeksFor(-fav, gain)} wk` : ''}`];
-    else if (fav + EPS < F.questsAt) [tone, status] = gain > 0.005 ? ['ok', `Their work starts in ${weeksFor(F.questsAt - fav, gain)} wk (at ${F.questsAt})`] : ['muted', `No work from them until ${F.questsAt}`];
-    else if (at > v.step && after - decay + EPS < at) [tone, status] = ['warn', `Reaches ${at} but cannot hold it: the decay there is ${r1(decayAt(after))} a week`];
+    if (fav <= debt + EPS) [tone, status] = ['bad', gain > 0.005 ? `Debt Collectors may come; out of debt in ${weeksFor(-fav, gain)} wk` : 'Debt Collectors may come'];
+    else if (fav < 0) [tone, status] = ['bad', gain > 0.005 ? `In debt; out in ${weeksFor(-fav, gain)} wk` : 'In debt'];
+    else if (fav + EPS < F.questsAt) [tone, status] = gain > 0.005 ? ['ok', `Quests in ${weeksFor(F.questsAt - fav, gain)} wk`] : ['muted', `No quests until ${F.questsAt}`];
+    else if (at > v.step && after - decay + EPS < at) [tone, status] = ['warn', `Can't hold ${at} yet`];
     else if (net > 0.005 && v.next) [tone, status] = ['ok', `Reaches ${v.next} in ${weeksFor(v.next - fav, net)} wk`];
     else if (net < -0.005 && v.step > F.floor) [tone, status] = ['warn', `Falls below ${v.step} in ${Math.floor((fav - v.step) / -net + EPS) + 1} wk`];
-    else if (net < -0.005) [tone, status] = ['muted', `Falls to ${F.floor} in ${weeksFor(fav - F.floor, -net)} wk, then holds`];
+    else if (net < -0.005) [tone, status] = ['muted', `Falls to ${F.floor} in ${weeksFor(fav - F.floor, -net)} wk`];
     else if (!v.next) [tone, status] = ['ok', 'Top step held'];
-    else [tone, status] = ['muted', fav <= F.floor + 0.05 ? `Held at ${F.floor}: decay stops there` : 'Holding steady'];
+    else [tone, status] = ['muted', 'Steady'];
     const w = dealWeight(s, f.id);
-    const jobs = w ? `${Math.round((w / Math.max(1, weights)) * 100)}% of faction jobs` : fav < 0 ? 'In debt: no work' : `No work under ${F.questsAt}`;
+    const jobs = w ? `${Math.round((w / Math.max(1, weights)) * 100)}% of faction quests and offers are theirs` : fav < 0 ? 'In debt: no quests from them' : `No quests from them under ${F.questsAt}`;
     const lane = (l: LaneView | null, open: number, unit: 'gift' | 'unit'): EmbassyLane => {
-      if (!l || !l.need) return { fill: 0, need: 0, text: unit === 'gift' ? `Gifts start at ${open}` : `Units start at ${open}` };
-      const left = l.need - l.fill, eta = l.rate ? ` · ~${weeksFor(left, l.rate)} wk` : ' · paused: favour under its step';
+      if (!l || !l.need) return { fill: 0, need: 0, text: `Starts at ${open}`, tip: `Starts when favour reaches ${open}.` };
+      const left = l.need - l.fill, text = l.rate ? `In ~${weeksFor(left, l.rate)} wk` : `Paused under ${l.step}`;
       return unit === 'gift'
-        ? { fill: l.fill, need: l.need, text: `Gift (step ${l.step}): ${r1(l.fill)} of ${r1(l.need)} WP, +${r1(l.rate)} a week${eta}` }
-        : { fill: l.fill, need: l.need, text: `Unit (step ${l.step}): ${r1(l.fill)} of ${half(Math.round(l.need * 2) / 2)} wk${eta}; what comes stays a surprise` };
+        ? { fill: l.fill, need: l.need, text, tip: `The step ${l.step} gift: ${Math.round(l.fill)} of ${Math.round(l.need)} ⚒ work done${l.rate ? `, +${Math.round(l.rate)} a week` : `; paused while favour is under ${l.step}`}.` }
+        : { fill: l.fill, need: l.need, text, tip: `The step ${l.step} unit: ${half(Math.floor(l.fill * 2) / 2)} of ${half(Math.round(l.need * 2) / 2)} weeks${l.rate ? '' : `; paused while favour is under ${l.step}`}. Who comes stays a surprise.` };
     };
-    const saved = [...(v.value?.saved ?? []).map(x => ({ ...x, what: 'gift', unit: 'WP' })), ...(v.free?.saved ?? []).map(x => ({ ...x, what: 'unit', unit: 'wk' }))]
-      .map(x => `Saved: step ${x.step}'s ${x.what}, ${r1(x.fill)} of ${x.unit === 'wk' ? half(Math.round(x.need * 2) / 2) : r1(x.need)} ${x.unit}; it resumes when favour is back at ${x.step}`);
-    const race = raceLabel(f.race), bp = hasBlueprint(s, raceBlueprint(f.race));
+    const saved = [...(v.value?.saved ?? []).map(x => ({ ...x, what: 'gift' })), ...(v.free?.saved ?? []).map(x => ({ ...x, what: 'unit' }))]
+      .map(x => `The ${x.step} ${x.what} waits until favour is back at ${x.step}`);
+    const race = raceLabel(f.race), bp = hasBlueprint(s, raceBlueprint(f.race)), searched = bp && raceSearched(s, f.race), t5 = hasBlueprint(s, t5Blueprint(f.t5));
     const blueprints = [
-      `${race} search: ${bp ? raceSearched(s, f.race) ? 'bought' : 'blueprint owned, buy the free search on the Factions screen' : 'not yet (the unit lane sends its blueprint)'}`,
-      `${f.t5} T5 blueprint (+${Math.round(F.t5Mod * 100)}% Effectiveness): ${hasBlueprint(s, t5Blueprint(f.t5)) ? 'owned' : `not yet (the unit lane at ${F.free.at(-1)!.step})`}`,
+      { text: `${race} search${searched ? ': bought' : bp ? ': buy it on Factions' : ''}`, owned: bp,
+        tip: searched ? `Bought: the Kin notices can pick ${race}.` : bp ? `Blueprint owned: buy the free ${race} search on the Factions screen.` : `Not yet: their unit gifts from ${F.free[0]!.step} send it.` },
+      { text: `${f.t5} T5`, owned: t5, tip: t5 ? `Owned: the T5 upgrade (+${Math.round(F.t5Mod * 100)}% Effectiveness) at tier 4.` : `Not yet: their unit gifts at ${F.free.at(-1)!.step} send it (+${Math.round(F.t5Mod * 100)}% Effectiveness).` },
     ];
     const steps = F.ladder.map((x, i): EmbassyStep => ({
       at: x, decay: F.decay[i] ?? 0, gives: stepGives(s, f, x), state: x === v.step ? 'here' : x === v.next ? 'next' : x < v.step ? 'reached' : 'locked',
     }));
     return {
       def: f, favour: fav, gain, decay, net, step: v.step, next: v.next, from: fav < 0 ? debt : v.step, to: fav < 0 ? 0 : v.next ?? v.step,
-      tone, status, why, rule, jobs, tiles: v.tiles, target: v.target, steps, gift: lane(v.value, F.value[0]!.step, 'gift'), unit: lane(v.free, F.free[0]!.step, 'unit'), saved, blueprints,
+      tone, status, why, jobs, lean: f.lean ? `Their gifts lean to ${f.lean}s` : 'Their gifts lean to nothing', tiles: v.tiles, target: v.target, steps,
+      gift: lane(v.value, F.value[0]!.step, 'gift'), unit: lane(v.free, F.free[0]!.step, 'unit'), saved, blueprints,
     };
   });
   return {
     rows, gain: rows.reduce((a, r) => a + r.gain, 0), envoys: Math.floor(FACTIONS.length * F.workerShare),
     rules: [
-      `Each envoy tile makes ${1 / F.favourWp} favour for each WP of work it gets.`,
-      `Each week favour drops by the decay of the highest step it holds (the red number on each step), never below ${F.floor}.`,
-      'A higher step replaces the one below it in its lane (gifts or units). A reward in progress is saved when favour falls under its step, and resumes when it climbs back.',
-      `A won faction quest adds ${pct(D.bonus.quest)} of its budget as favour (${pct(D.bonus.weird)} with a weird mod); a request ${pct(D.bonus.request)} of its surplus.`,
+      `Envoys make favour for the faction on their tile: ${1 / F.favourWp} for each ⚒ work.`,
+      'Each week favour drops by the decay of the highest step it holds (on each step).',
+      'A gift in progress waits when favour falls under its step, and goes on when it climbs back.',
+      `Winning one of their quests adds ${pct(D.bonus.quest)} of its budget as favour (${pct(D.bonus.weird)} with a weird mod); a request ${pct(D.bonus.request)} of its surplus.`,
     ],
     dangers: [
-      `Under ${F.questsAt}: they send no quests or requests.`,
-      'Under 0: debt. No decay, and it never shrinks on its own; only envoys repay it.',
-      `At −${Math.abs(D.debtLine)} or lower: Debt Collectors may come.`,
+      `Under ${F.questsAt}: no quests`,
+      'Under 0: debt, only envoys repay it',
+      `−${Math.abs(D.debtLine)}: Debt Collectors may come`,
     ],
   };
 }
 
 /** The Embassy card's text (the text UI): the rules, the ladder every faction shares (what each step gives, its decay), the danger lines,
- *  then a block per faction: its row (favour, this week's net and why, the step, the status), what its next step gives, its lanes. */
+ *  then a block per faction: its row (favour, this week's net and why, the step, the status), its lanes, its blueprints. Whole numbers. */
 export function embassyLines(s: GameState, flows: readonly { good: string; made: number }[]): string[] {
-  const e = embassyView(s, flows), F = P.factions, sg = (x: number): string => `${x > 0.005 ? '+' : x < -0.005 ? '−' : ''}${r1(Math.abs(x))}`;
-  const out = [`  Favour: +${r1(e.gain)} a week from the envoys (at most ${e.envoys} envoys, half the factions).`, ...e.rules.map(l => `  ${l}`),
-    '  Ladder (every faction; a step\'s decay is taken each week while it is the highest held):',
-    ...F.ladder.map((at, i) => `    ${String(at).padStart(4)}: ${stepGives(s, null, at).join('; ')} · decay ${r1(F.decay[i] ?? 0)} a week${at <= F.floor ? ` above ${F.floor}, none at ${F.floor}` : ''}`), // D-1103 point 1229
-    `  Danger lines: ${e.dangers.join(' ')}`];
+  const e = embassyView(s, flows), F = P.factions, fav = (x: number): string => whole(favourShown(x));
+  const out = [`  Favour: ${signedWhole(e.gain)} a week from envoys (at most ${e.envoys} envoys).`, ...e.rules.map(l => `  ${l}`),
+    '  Steps (every faction):',
+    ...F.ladder.map((at, i) => `    ${String(at).padStart(4)}: ${stepGives(s, null, at).map(g => `${g.text} (${g.tip.replace(/\.$/, '')})`).join('; ')} · ${stepDecayText(F.decay[i] ?? 0)}`), // D-1103 point 1231: none at 10
+    `  Danger: ${e.dangers.join(' · ')}.`];
   for (const r of e.rows) {
     const nx = r.steps.find(x => x.state === 'next');
-    out.push(`  ${r.def.name}: favour ${r1(r.favour)} · this week ${sg(r.net)} (${r.why}) · step ${r.step || 'none'}${r.next ? ` → next ${r.next}` : ''} · ${r.status} · ${r.jobs}${r.tiles ? ` · ${r.tiles} tile${r.tiles === 1 ? '' : 's'}` : ''}${r.target != null ? `, until ${r.target}` : ''}`);
-    out.push(`    ${r.rule}.${nx ? ` At ${nx.at} (needs +${r1(nx.at - r.favour)}): ${nx.gives.join('; ')}.` : ''}`);
-    out.push(`    ${r.gift.text} · ${r.unit.text}${r.saved.length ? ` · ${r.saved.join(' · ')}` : ''}`);
-    out.push(`    ${r.blueprints.join(' · ')}`);
+    out.push(`  ${r.def.name}: favour ${fav(r.favour)} · this week ${signedWhole(r.net)} (${r.why}) · step ${r.step || 'none'}${nx ? ` → next ${nx.at} (+${Math.ceil(nx.at - r.favour - 1e-6)}): ${nx.gives.map(g => g.text).join('; ')}` : ''} · ${r.status} · ${r.jobs}${r.tiles ? ` · ${r.tiles} tile${r.tiles === 1 ? '' : 's'}` : ''}${r.target != null ? `, until ${r.target}` : ''}`);
+    const lane = (l: EmbassyLane): string => (l.need ? `${l.text} (${l.tip.replace(/\.$/, '')})` : l.text);
+    out.push(`    Next gift: ${lane(r.gift)} · Next unit: ${lane(r.unit)}${r.saved.length ? ` · ${r.saved.join(' · ')}` : ''}`);
+    out.push(`    Blueprints: ${r.blueprints.map(b => `${b.text}${b.owned ? '' : ' (not yet)'}`).join(' · ')}`);
   }
   return out;
 }
