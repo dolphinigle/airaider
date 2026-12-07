@@ -11,7 +11,7 @@ import { BuildingIcon } from '../BuildingIcon';
 import { awayIds, baseBiome, baseBiomeLine, buildingKey, buildingTree, cellKey, parseCell, eventBanner, inventoryLine, inventoryOpen, noQuestThisWeek, relicMenuOpen, relicMenuState, seasonAt, sectorOf, slotOf, tileWaste, type Cell } from '../../engine/index';
 import { GoodOr } from '../GoodIcon';
 import { byId, findChoice, mercFace, unitById } from '../look';
-import { Badge, Chip, IconBtn, PortraitCard, num, tip, type BadgeSpec } from '../kit';
+import { Badge, Chip, IconBtn, Popover, PortraitCard, num, tip, type BadgeSpec } from '../kit';
 import { LibraryGuide } from '../screens/common';
 import { Rest } from '../screens/parts';
 import { BuildMenu, SECTOR_TONE } from '../screens/BuildMenu';
@@ -350,16 +350,25 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
           <button type="button" data-testid="zoom-out" {...tip(['Zoom out'])} disabled={cam.k <= KMIN + 0.001} onClick={() => zoomAt(size.w / 2, size.h / 2, 0.8, true)}>−</button>
           <button type="button" data-testid="zoom-in" {...tip(['Zoom in'])} disabled={cam.k >= KMAX - 0.001} onClick={() => zoomAt(size.w / 2, size.h / 2, 1.25, true)}>+</button>
         </span>
+        <MoreBtn>{/* D-1103 point 1174 (the designer: "make base screen not scrollable down"): what sat under the hold */}
+          {!inventoryOpen(s) && (s.inv?.stacks ?? []).some(x => x.n > 0) && <p className="binvlock" data-testid="inventory-lock-line">🎒 {inventoryLine(s)}</p>}
+          <p className="note" data-testid="base-biome">🗺️ {baseBiomeLine(s)}</p>
+          <Rest cs={cs} send={send} handled={['build', 'buyAndUpgrade', 'endWeek', 'toggle']} skip={[...shown]} open />
+        </MoreBtn>
         <button type="button" className="btn go hnew" data-testid="build-open" onClick={() => setMenu({})} {...tip(['New building', builds ? `${builds} affordable now` : 'nothing affordable yet'])}>
           🏗️ New building{builds > 0 && <span className="hcount">{builds}</span>}</button>
       </div>
       </div>
-      {!inventoryOpen(s) && (s.inv?.stacks ?? []).some(x => x.n > 0) && <p className="binvlock" data-testid="inventory-lock-line">🎒 {inventoryLine(s)}</p>}
-      <p className="note" data-testid="base-biome">🗺️ {baseBiomeLine(s)}</p>
-      <Rest cs={cs} send={send} handled={['build', 'buyAndUpgrade', 'endWeek', 'toggle']} skip={[...shown]} />
       <BuildMenu s={s} cs={cs} send={send} open={!!menu} at={menu?.at} onClose={() => setMenu(null)} onPick={menu?.at ? buildHere(menu.at) : send} />
     </section>
   );
+}
+
+/** D-1103 point 1174: the hold bar's ⋯ More: the base's notes and the actions no widget draws (text parity), in a popover, so the base never scrolls. */
+function MoreBtn({ children }: { children: ReactNode }) {
+  const [open, setOpen] = useState(false), at = useRef<HTMLSpanElement>(null);
+  return <span ref={at}><button type="button" className="btn small" data-testid="hold-more" onClick={() => setOpen(o => !o)} {...tip(['More', 'notes and other actions'])}>⋯ More</button>
+    <Popover anchor={at} open={open} onClose={() => setOpen(false)} title="More" testid="hold-more-pop"><div className="hmore">{children}</div></Popover></span>;
 }
 
 /** A room's door: its own screen (the Market, the Dormitory, ...), else its building card. */
