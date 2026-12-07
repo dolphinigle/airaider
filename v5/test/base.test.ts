@@ -224,7 +224,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(refused(s, { t: 'assign', unit: a!.id, building: 'Mess Hall', job: 0 })).toBe(true);
     run(s, { t: 'assign', unit: b!.id, building: 'Mess Hall', job: 0 });
     run(s, { t: 'assign', unit: a!.id, building: 'Farm', job: 0 });
-    build(s, 'Mine'); build(s, 'Mage Tower'); // D-1103 point 1132: the Mage Tower follows the Mine (stone for runestones)
+    build(s, 'Mine'); build(s, 'Mage Tower'); // D-1103 point 1169: the Mage Tower follows the Work Yard (was the Mine, point 1132)
     delete a!.skills.Magic; // D-0574: the Mage Tower's Mage needs the Magic class
     expect(refused(s, { t: 'assign', unit: a!.id, building: 'Mage Tower', job: 0 })).toBe(true);
     delete a!.skills.Athletics; // a common skill: anyone, even without the entry
@@ -769,7 +769,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     for (const n of ['Mess Hall', 'Tavern', 'Bathhouse']) expect(parent(n)).toEqual(['Dormitory']);
     for (const n of ['Laundry', 'Infirmary', 'Common Room']) expect([...parent(n)].sort()).toEqual(['Bathhouse', 'Mess Hall', 'Tavern']); // D-1103 point 1029: behind the three mandatory needs, all of them
     expect(parent('Shrine')).toEqual(['Kitchen']);
-    expect(parent('Mage Tower')).toEqual(['Mine']);
+    expect(parent('Mage Tower')).toEqual(['Work Yard']); // D-1103 point 1169
     expect(parent('Training Pit')).toEqual(['Prison']);
     expect(parent('Training Ground')).toEqual(['Inn']);
     expect(parent('Colosseum')).toEqual(['Library']);
@@ -777,7 +777,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     const EDGES: Record<string, string[]> = {
       Prison: ['Torture Chamber', 'Thrall Mess', 'Discipline Yard', 'Training Pit'], 'Torture Chamber': ['Captive Yard'], // D-1063
       Farm: ['Tailor', 'Kitchen', 'Brewery', 'Pasture', 'Alchemy Lab', 'Scriptorium'], Kitchen: ['Shrine'], Scriptorium: ['Atelier'], // D-1136: the new workshops
-      'Work Yard': ['Hunter\'s Lodge', 'Workshop', 'Mine'], Mine: ['Smithy', 'Mage Tower'], // D-1136: the Smithy follows the Mine (ore); D-1103 point 1132: the Mage Tower too (stone)
+      'Work Yard': ['Hunter\'s Lodge', 'Mage Tower', 'Workshop', 'Mine'], Mine: ['Smithy'], // D-1136: the Smithy follows the Mine (ore); D-1103 point 1169: the Mage Tower the Work Yard (stone)
       Library: ['Garden', 'Guild Hall', 'Museum', 'Armory', 'Salon', 'Zoo', 'Colosseum'], 'War Room': ['Market'], Inn: ['Training Ground'],
     };
     for (const [p, kids] of Object.entries(EDGES)) for (const k of kids) expect(parent(k), k).toEqual([p]);

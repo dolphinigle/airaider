@@ -212,7 +212,7 @@ describe('the build menu (D-1192; D-1103 point 797: a tree, each sector a specia
     const kitchen = m.flatMap(x => x.cards).find(c => c.building === 'Kitchen')!;
     expect(kitchen).toMatchObject({ after: 'Farm', depth: 1 });
     expect(m.find(x => x.name === 'farmland')!.cards.map(c => c.building)).toContain('Kitchen');
-    expect(m.find(x => x.name === 'industry')!.cards.map(c => c.building)).toEqual(['Work Yard', "Hunter's Lodge", 'Workshop', 'Mine', 'Smithy', 'Mage Tower']);
+    expect(m.find(x => x.name === 'industry')!.cards.map(c => c.building)).toEqual(['Work Yard', "Hunter's Lodge", 'Mage Tower', 'Workshop', 'Mine', 'Smithy']); // D-1103 point 1169: the Mage Tower behind the Work Yard
     expect(m.find(x => x.name === 'thralls')!.cards[0]!.building).toBe('Prison');
     expect(m.flatMap(l => l.cards.map(c => c.building)).sort()).toEqual([...LANE_BUILDINGS].sort());
     for (const c of m.flatMap(l => l.cards)) {
