@@ -25,8 +25,8 @@ export function warehouseE(s: GameState): number {
 export const decayFactor = (s: GameState): number => 1 / warehouseE(s);
 /** A good's weekly decay rate now (perishable goods decay faster). */
 export const decayRate = (s: GameState, good: string): number => (GOODS[good]?.perishable ? P.base.decay.perishable : P.base.decay.goods) * decayFactor(s);
-/** What a stock of `qty` loses this week. */
-export const goodDecay = (s: GameState, good: string, qty: number): number => Math.max(0, qty) * decayRate(s, good);
+/** What a stock of `qty` loses this week: whole units, rounded down (D-1103 point 1171, the designer: "decay should be rounded down (so at low amount no decay)"). */
+export const goodDecay = (s: GameState, good: string, qty: number): number => Math.floor(Math.max(0, qty) * decayRate(s, good) + 1e-9);
 /** What the gold held loses this week: floor(rate × gold), 0 for a small purse or a debt. */
 export const goldDecay = (s: GameState, gold = s.gold): number => (gold > 0 ? Math.floor(gold * P.base.decay.gold * decayFactor(s) + 1e-9) : 0);
 
