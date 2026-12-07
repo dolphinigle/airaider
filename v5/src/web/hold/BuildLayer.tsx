@@ -1,10 +1,12 @@
-// Build mode (D-1200, the Decorate layer merged in; D-1195): the hold's third layer. The slots that can be opened show "⛏ dig · N g"
-// (below ground) or "🪵 frame · N g" (above) and open on a click (the listed choice); an open slot shows "+ Build here", which opens
-// the build menu for that slot. A room drags to another slot (a ghost, the target green or red with the engine's reason) and moves or
-// swaps there, free; each housing slot moves on its own. A stair drags along its floor, held where both its floors are. The chest
-// tray along the bottom holds the decorations not placed: one drags onto a walkway (its base on the walkway's front edge) or onto the
-// dirt walk, and back to the chest to put it away. Everything in the foreground shows solid (scene.ts), and with Labels on All the
-// decorations show their names. Every change is an engine command (move, stair, decor; open is a listed choice).
+// The hold's Build and Decorate layers (D-1200, D-1195; D-1103 point 1223, the designer: "decoration and build should be separate
+// layers", so Decorate is its own layer again). Build: the slots that can be opened show "⛏ dig · N g" (below ground) or "🪵 frame ·
+// N g" (above) and open on a click (the listed choice); an open slot shows "+ Build here", which opens the build menu for that slot. A
+// room drags to another slot (a ghost, the target green or red with the engine's reason) and moves or swaps there, free; each housing
+// slot moves on its own. A stair drags along its floor, held where both its floors are. Decorate: the chest tray along the bottom holds
+// the decorations not placed: one drags onto a walkway (its base on the walkway's front edge) or onto the dirt walk, and back to the
+// chest to put it away; with Labels on All the decorations show their names. One drag system (useBuild) serves both, each layer
+// taking only its own drags; the layer's own pieces show solid (scene.ts). Every change is an engine command (move, stair, decor;
+// open is a listed choice).
 
 import { useMemo, useRef, useState, type CSSProperties, type PointerEvent as RPointerEvent } from 'react';
 import type { Choice, Command, GameEvent, GameState, StepResult } from '../../engine/types';
@@ -27,9 +29,10 @@ export type BuildDrag =
 const DRAG_PX = 6; // a press turns into a drag past this many screen pixels
 const overChest = (cx: number, cy: number): boolean => !!document.elementFromPoint(cx, cy)?.closest('[data-testid="chest"]');
 
-/** The Build mode's drags. `view` is the state the scene draws: the dragged stair or decoration where it would land. `down` starts a
- *  drag from a press on the stage (true: it took the press, so the stage does not pan); `grab` starts one from a chest item. */
-export function useBuild({ s, act, toast, world }: { s: GameState; act: (cmd: Command) => StepResult | null; toast: (ev: GameEvent[]) => void; world: { current: BuildWorld } }) {
+/** The Build and Decorate layers' drags. `view` is the state the scene draws: the dragged stair or decoration where it would land.
+ *  `down` starts a drag from a press on the stage, the layer's own kinds only (Build: a room or a stair; Decorate: a decoration;
+ *  true: it took the press, so the stage does not pan); `grab` starts one from a chest item. */
+export function useBuild({ s, act, toast, world, mode }: { s: GameState; act: (cmd: Command) => StepResult | null; toast: (ev: GameEvent[]) => void; world: { current: BuildWorld }; mode: 'build' | 'decor' | null }) {
   const [drag, setDrag] = useState<BuildDrag | null>(null);
   const live = useRef({ s, drag }); live.current.s = s;
 
@@ -70,9 +73,10 @@ export function useBuild({ s, act, toast, world }: { s: GameState; act: (cmd: Co
   };
 
   const down = (e: RPointerEvent<HTMLElement>): boolean => {
+    if (!mode) return false;
     const t = e.target as HTMLElement, w = world.current, p = w.toWorld(e.clientX, e.clientY), h = s.base.hold;
     // a room is taken by its picture or by its labels' chips (the label box carries the same cell)
-    const st = t.closest<HTMLElement>('.hstair'), dc = t.closest<HTMLElement>('.hdecor'), rm = t.closest<HTMLElement>('[data-building][data-cell]');
+    const build = mode === 'build', st = build ? t.closest<HTMLElement>('.hstair') : null, dc = build ? null : t.closest<HTMLElement>('.hdecor'), rm = build ? t.closest<HTMLElement>('[data-building][data-cell]') : null;
     let d: BuildDrag | null = null;
     if (st) { const floor = Number(st.dataset.k?.split(':')[1]), x0 = h.stairs[String(floor)]; if (x0 != null) d = { kind: 'stair', floor, x0, wx0: p.x, x: x0 }; }
     else if (dc) { const x = h.decor[Number(dc.dataset.k?.split(':')[1])]; if (x) d = { kind: 'decor', n: x.n, fresh: false, spot: { floor: x.floor, x: x.x }, stow: false }; }
@@ -102,10 +106,10 @@ export function useBuild({ s, act, toast, world }: { s: GameState; act: (cmd: Co
 /** A box in world units whose own contents are drawn at screen size (the labels' counter-scale, hold.css .hlab). */
 const screenBox = (r: Rect): CSSProperties => ({ left: r.x, top: r.y, width: `calc(${r.w}px * var(--s))`, height: `calc(${r.h}px * var(--s))` });
 
-/** Build mode's marks in the world: the slots to open with their price, "+ Build here" on each open slot, the dragged room's ghost and
- *  its target, and (Labels All) the decorations' names. */
-export function BuildMarks({ s, cs, send, fr, items, drag, names, onHere }: {
-  s: GameState; cs: Choice[]; send: (c: Choice) => void; fr: Frame; items: Item[]; drag: BuildDrag | null; names: boolean; onHere: (c: Cell) => void;
+/** The Build layer's marks in the world: the slots to open with their price, "+ Build here" on each open slot, the dragged room's ghost
+ *  and its target. */
+export function BuildMarks({ s, cs, send, fr, drag, onHere }: {
+  s: GameState; cs: Choice[]; send: (c: Choice) => void; fr: Frame; drag: BuildDrag | null; onHere: (c: Cell) => void;
 }) {
   const room = drag?.kind === 'room' ? drag : null, to = room ? cellAt(fr, room.x, room.y) : null, toKey = to ? cellKey(to) : '';
   const why = room && to && toKey !== room.from ? moveWhy(s, room.from, toKey) : '';
@@ -121,8 +125,6 @@ export function BuildMarks({ s, cs, send, fr, items, drag, names, onHere }: {
       return <div key={`here:${k}`} className="hlab hhere" style={screenBox(cellRect(fr, c.col, c.floor))}>
         <button type="button" className="hpill" data-empty={k} onClick={() => onHere(c)} {...tip(['Build here', 'Pick the building for this room'])}>+ Build here</button>
       </div>; })}
-    {names && items.filter(i => i.cls.startsWith('decor')).map(i => (
-      <div key={`dn:${i.key}`} className="hlab hdname" style={{ left: i.rect.x, top: i.rect.y }}><span>{i.name}</span></div>))}
     {room && to && toKey !== room.from && (
       <div className={`hlab hdrop ${why ? 'bad' : 'ok'}`} data-testid="move-target" data-to={toKey} style={screenBox(cellRect(fr, to.col, to.floor))}>
         {why && <span className="hpill bad" data-testid="move-why">{why}</span>}
@@ -131,25 +133,41 @@ export function BuildMarks({ s, cs, send, fr, items, drag, names, onHere }: {
   </>;
 }
 
+/** The Decorate layer's marks in the world (Labels All): the decorations' names. */
+export function DecorMarks({ items, names }: { items: Item[]; names: boolean }) {
+  return names ? <>{items.filter(i => i.cls.startsWith('decor')).map(i => (
+    <div key={`dn:${i.key}`} className="hlab hdname" style={{ left: i.rect.x, top: i.rect.y }}><span>{i.name}</span></div>))}</> : null;
+}
+
 /** A decoration's picture in the chest (hidden while its art is missing: the name shows anyway). */
 function DecorPic({ n }: { n: number }) {
   const [bad, setBad] = useState(false);
   return bad ? null : <img src={holdImg(`decor/decor-${n}`)} alt="" draggable={false} onError={() => setBad(true)} />;
 }
 
-/** The chest along the bottom (Build mode): the decorations not placed, the mode's one-line help, and Done (back to the Rooms layer). */
-export function BuildTray({ s, chibi, grab, onDone }: { s: GameState; chibi: boolean; grab: (e: RPointerEvent<HTMLElement>, n: number) => void; onDone: () => void }) {
+/** The Build layer's tray along the bottom: its one-line help and Done (back to the Rooms layer). */
+export function BuildTray({ onDone }: { onDone: () => void }) {
+  return (
+    <div className="hchest" data-testid="build-tray">
+      <p className="hchest-help wide">🔨 ⛏ dig or 🪵 frame opens a room · + Build here picks its building · drag a room to move or swap it (free) · drag a stair along its floor</p>
+      <button type="button" className="btn go" data-testid="build-done" onClick={onDone}>Done ✓</button>
+    </div>
+  );
+}
+
+/** The Decorate layer's chest along the bottom: the decorations not placed, the layer's one-line help, and Done (back to the Rooms layer). */
+export function DecorTray({ s, chibi, grab, onDone }: { s: GameState; chibi: boolean; grab: (e: RPointerEvent<HTMLElement>, n: number) => void; onDone: () => void }) {
   const chest = s.base.hold.chest;
   return (
     <div className="hchest" data-testid="chest">
-      <p className="hchest-help">🔨 ⛏ dig or 🪵 frame opens a room · drag a room to move or swap it (free) · drag a stair along its floor · drag a decoration onto a walkway, back here to put it away</p>
+      <p className="hchest-help">🏆 drag a decoration onto a walkway or the dirt walk · drag one back here to put it away</p>
       <div className="hchest-items">
         {chest.length ? chest.map(n => (
           <button key={n} type="button" className="hchest-it" data-n={n} data-testid="chest-item" disabled={chibi} onPointerDown={e => grab(e, n)}
             {...tip([decorName(n), chibi ? 'Decorations show in Painted art' : 'Drag it onto a walkway'])}><DecorPic n={n} /><span>{decorName(n)}</span></button>))
           : <span className="hchest-none">The chest is empty: Prestige prizes bring decorations.</span>}
       </div>
-      <button type="button" className="btn go" data-testid="build-done" onClick={onDone}>Done ✓</button>
+      <button type="button" className="btn go" data-testid="decor-done" onClick={onDone}>Done ✓</button>
     </div>
   );
 }

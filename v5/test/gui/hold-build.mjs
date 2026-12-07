@@ -1,8 +1,10 @@
-// GUI check, the hold's Build mode (WP5; D-1200, D-1195). The save from `npx tsx test/gui/hold-build-save.ts <dir>`: the opening hold
-// with the Library and the Mine built, floor -1 dug at columns 2-3 (one open), a ground lot open, three decorations in the chest. At
-// 1920 x 1080 it switches to Build, opens a slot (gold drops by its 20 g), builds a Tavern on "+ Build here" in the dug room (a Farm
-// there shows why not), drags the Mine to a ground lot (red, refused with the reason), swaps two rooms, slides a stair (it clamps and
-// is kept over a reload), places a decoration from the chest on a walkway (its base on F-16, its name shown) and puts it back.
+// GUI check, the hold's Build and Decorate layers (WP5; D-1200, D-1195; D-1103 point 1223 parted them). The save from `npx tsx
+// test/gui/hold-build-save.ts <dir>`: the opening hold with the Library and the Mine built, floor -1 dug at columns 2-3 (one open), a
+// ground lot open, three decorations in the chest. At 1920 x 1080 it switches to Build (no chest, no decoration names, decorations
+// not draggable), opens a slot (gold drops by its 10 g), builds a Tavern on "+ Build here" in the dug room (a Farm there shows why
+// not), drags the Mine to a ground lot (red, refused with the reason), swaps two rooms, slides a stair (it clamps and is kept over a
+// reload); then switches to Decorate (the chest, no dig, frame or "+ Build here" marks, rooms not draggable), places a decoration
+// from the chest on a walkway (its base on F-16, its name shown) and puts it back.
 // With --haiku it sends the Build screenshot to Haiku (cheap vision) for "labels readable, nothing overlaps".
 //   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/hold-build.mjs --dir <dir> [--out <dir>] [--url http://localhost:$AIRAIDER_TEST_PORT/] [--haiku]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a check that failed.
@@ -61,16 +63,18 @@ const press = async (from, to, during) => {
 const toasts = () => page.locator('[data-testid="toasts"]').innerText().catch(() => '');
 
 // ------------------------------------------------------------------ into Build mode
-check(!(await seg('layer', 'build').isDisabled()) && await seg('layer', 'jobs').isDisabled(), 'Layer: Build is on offer, Jobs not yet');
+check(!(await seg('layer', 'build').isDisabled()) && !(await seg('layer', 'decor').isDisabled()), 'Layer: Build and Decorate are on offer');
 await seg('layer', 'build').click(); await page.waitForTimeout(500);
 const marks = await page.evaluate(() => ({ dig: [...document.querySelectorAll('[data-open]')].map(e => [e.dataset.open, e.textContent]), here: [...document.querySelectorAll('[data-empty]')].map(e => e.dataset.empty),
-  chest: [...document.querySelectorAll('[data-testid="chest-item"]')].map(e => e.dataset.n), page: [document.documentElement.scrollWidth, document.documentElement.clientWidth] }));
+  chest: document.querySelectorAll('[data-testid="chest"]').length, names: document.querySelectorAll('.hdname').length, tray: document.querySelectorAll('[data-testid="build-tray"]').length,
+  decorPe: [...document.querySelectorAll('.hdecor')].map(e => getComputedStyle(e).pointerEvents), page: [document.documentElement.scrollWidth, document.documentElement.clientWidth] }));
 console.log('  open on offer', JSON.stringify(marks.dig), 'build here', marks.here.join(' '));
-check(marks.dig.some(([c, t]) => c === '0,-1' && /dig · 20 g/.test(t)) && marks.dig.some(([c, t]) => c === '0,1' && /frame · 20 g/.test(t)) && marks.dig.some(([c, t]) => c === '1,-2' && /dig · 40 g/.test(t)),
-  'the slots to open show ⛏ dig / 🪵 frame with their price (20 g a floor away from the ground)');
+check(marks.dig.some(([c, t]) => c === '0,-1' && /dig · 10 g/.test(t)) && marks.dig.some(([c, t]) => c === '0,1' && /frame · 10 g/.test(t)) && marks.dig.some(([c, t]) => c === '1,-2' && /dig · 20 g/.test(t)),
+  'the slots to open show ⛏ dig / 🪵 frame with their price (10 g a floor away from the ground, D-1103 point 1059)');
 check(marks.dig.some(([c]) => c === '4,1'), 'a frame on offer over an open ground lot (D-1103 point 1001)');
 check(marks.here.includes('2,-1') && marks.here.includes('4,0'), '"+ Build here" on each open slot');
-check(marks.chest.join(',') === '1,2,3', `the chest holds the three decorations (${marks.chest.join(',')})`);
+check(marks.tray === 1 && marks.chest === 0 && marks.names === 0, `Build shows its own tray, no decorations' chest and no decoration names (tray ${marks.tray}, chest ${marks.chest}, names ${marks.names})`);
+check(marks.decorPe.length > 0 && marks.decorPe.every(x => x === 'none'), `Build: the decorations take no pointer (${marks.decorPe.join(',')})`);
 check(marks.page[0] <= marks.page[1], `no sideways page scroll (${marks.page[0]} <= ${marks.page[1]})`);
 const covered = await page.evaluate(() => {
   const bx = e => e.getBoundingClientRect(), hit = (a, c) => a.left < c.right && c.left < a.right && a.top < c.bottom && c.top < a.bottom;
@@ -82,11 +86,11 @@ const opStair = await page.locator('.hstair').first().evaluate(e => Number(getCo
 check(near(opStair, 1, 0.02), `the foreground shows solid in Build (stair ${opStair})`);
 const buildShot = await shot('build');
 
-// ------------------------------------------------------------------ open a slot: gold drops by 20
+// ------------------------------------------------------------------ open a slot: gold drops by 10
 const g0 = (await save()).gold;
 await page.locator('[data-open="0,-1"]').click(); await page.waitForTimeout(300);
 let sv = await save();
-check(sv.gold === g0 - 20 && sv.base.hold.slots['0,-1'] === '', `dig 0,-1: gold ${g0} -> ${sv.gold}, the slot is open`);
+check(sv.gold === g0 - 10 && sv.base.hold.slots['0,-1'] === '', `dig 0,-1: gold ${g0} -> ${sv.gold}, the slot is open`);
 check(await page.locator('[data-empty="0,-1"]').count() === 1, 'the new dug room offers "+ Build here"');
 
 // ------------------------------------------------------------------ build here: a Farm can't go below ground; a Tavern can
@@ -138,7 +142,23 @@ await page.reload(); await toHold();
 const st2 = await boxOf('.hstair[data-k="stair:-1"]');
 check((await save()).base.hold.stairs['-1'] === 2.5 && near(st2.x, st1.x, 1) && await page.locator('[data-testid="hold"]').getAttribute('data-layer') === 'build', 'the stair (and Build mode) are kept over a reload');
 
-// ------------------------------------------------------------------ a decoration: from the chest to a walkway, then back
+// ------------------------------------------------------------------ the Decorate layer: the chest, no Build marks; a decoration from the chest to a walkway, then back
+check(await page.locator('[data-testid="hold-layer"] button[data-v="decor"]').innerText() === '🏆 Decorate', 'Layer: Decorate is its own switch');
+await seg('layer', 'decor').click(); await page.waitForTimeout(500);
+const dm = await page.evaluate(() => ({ dig: document.querySelectorAll('[data-open], [data-empty], [data-testid="build-tray"]').length,
+  chest: [...document.querySelectorAll('[data-testid="chest-item"]')].map(e => e.dataset.n), names: [...document.querySelectorAll('.hdname')].map(e => e.textContent),
+  pref: JSON.parse(localStorage.getItem('airaider.v5.prefs') ?? '{}').hold?.layer,
+  pe: [...document.querySelectorAll('.hstair')].map(e => getComputedStyle(e).pointerEvents), cur: [...document.querySelectorAll('.hroom[data-building]')].map(e => getComputedStyle(e).cursor),
+  decCur: [...document.querySelectorAll('.hdecor')].map(e => getComputedStyle(e).cursor) }));
+check(dm.dig === 0, `Decorate shows no dig, frame or "+ Build here" marks and no Build tray (${dm.dig})`);
+check(dm.chest.join(',') === '1,2,3', `the chest holds the three decorations (${dm.chest.join(',')})`);
+check(dm.names.join(',') === 'Potted palm', `Labels All: the placed decoration shows its name (${dm.names.join(', ')})`);
+check(dm.pref === 'decor', `the Decorate layer is kept in the prefs (${dm.pref})`);
+check(dm.pe.length > 0 && dm.pe.every(x => x === 'none') && !dm.cur.includes('grab') && dm.decCur.every(x => x === 'grab'), `Decorate: the stairs take no pointer, the rooms show no grab, the decorations do (${dm.decCur.join(',')})`);
+await shot('decorate');
+const slots0 = JSON.stringify((await save()).base.hold.slots);
+await press(await inRoom('0,0'), mid(await boxOf('.hroom[data-cell="1,0"]')));
+check(JSON.stringify((await save()).base.hold.slots) === slots0 && await page.locator('[data-testid="move-target"]').count() === 0, 'Decorate: a room does not drag (the press pans the view)');
 const ground = await boxOf('.hroom[data-cell="2,0"]'), S2 = await scaleOf();
 await press(mid(await boxOf('[data-testid="chest-item"][data-n="1"]')), { x: ground.x + ground.width / 2, y: ground.y + ground.height - 30 * S2 });
 sv = await save();
@@ -154,7 +174,9 @@ check(sv.base.hold.chest.includes(1) && !sv.base.hold.decor.some(d => d.n === 1)
 
 // ------------------------------------------------------------------ chibi keeps the slots; Done goes back to the Rooms layer
 await seg('art', 'chibi').click(); await page.waitForTimeout(300);
-check(await page.locator('[data-open]').count() > 0 && await page.locator('[data-testid="chest-item"]').first().isDisabled(), 'Chibi: the slots still open; the chest waits for Painted art');
+check(await page.locator('[data-testid="chest-item"]').first().isDisabled(), 'Chibi: the chest waits for Painted art');
+await seg('layer', 'build').click(); await page.waitForTimeout(300);
+check(await page.locator('[data-open]').count() > 0, 'Chibi: the Build layer\'s slots still open');
 await seg('art', 'painted').click();
 await page.locator('[data-testid="build-done"]').click(); await page.waitForTimeout(300);
 check(await page.locator('[data-testid="hold"]').getAttribute('data-layer') === 'rooms' && await page.locator('[data-open], [data-testid="chest"]').count() === 0, 'Done: back to the Rooms layer, the Build marks gone');

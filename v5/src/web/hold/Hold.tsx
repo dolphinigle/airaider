@@ -1,8 +1,8 @@
 // The hold (D-1193..D-1207): the base screen as a painted side-on cross-section. The world (scene.ts) sits in a stage that fills the
 // window (D-1103 point 913: the five rooms span it; the stock panel and the hero list float over it, App.tsx) with free zoom (wheel and
 // -/+, k 0.5..4.5: below 1 the player sees past the floating panels), drag to pan, and a click on a room opens it (D-1103 point 949: its own screen, else its card; a right-click its card) and a click
-// on an open slot the build menu. The bottom bar holds the view switches, kept in the prefs: the layer (Rooms; Build, BuildLayer.tsx;
-// Jobs comes later), Painted / Chibi, the foreground level, the labels (All / Titles / Off) and the zoom. Labels and panels are drawn at screen
+// on an open slot the build menu. The bottom bar holds the view switches, kept in the prefs: the layer (Rooms; Jobs; Toggles; Build and
+// Decorate, BuildLayer.tsx), Painted / Chibi, the foreground level, the labels (All / Titles / Off) and the zoom. Labels and panels are drawn at screen
 // size over the world (the --inv counter-scale), so they read at every zoom. The doors, the Library guide and the build menu stay.
 
 import { memo, useEffect, useMemo, useRef, useState, type CSSProperties, type MouseEvent, type PointerEvent as RPointerEvent, type ReactNode } from 'react';
@@ -22,7 +22,7 @@ import { sceneOf, type Art, type Fg, type Item, type Layer } from './scene';
 import { Weather, skyOf } from './Backdrop';
 import { RoomFx } from './RoomFx';
 import { RaiseOverlay, useRaiseFxs, type RaiseFx } from './raise';
-import { BuildMarks, BuildTray, useBuild, type BuildWorld } from './BuildLayer';
+import { BuildMarks, BuildTray, DecorMarks, DecorTray, useBuild, type BuildWorld } from './BuildLayer';
 import { WEEK_END_MS, WeekEnd, beatsOf, useLife, type Beats } from './Life';
 import { takeWeekEnd, weekEndWaits } from './life';
 import { JobCard } from '../jobs/JobCard';
@@ -160,9 +160,9 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
   const v: HoldView = { ...VIEW, ...prefs.hold };
   const set = <K extends keyof HoldView>(k: K, x: HoldView[K]): void => setPrefs(p => ({ ...p, hold: { ...VIEW, ...p.hold, [k]: x } }));
   const season = dev('season', 4) ?? seasonAt(s, s.week).index + 1, tier = dev('tier', 6), biome = baseBiome(s);
-  const data = useHoldData(), painted = v.art === 'painted', building = v.layer === 'build';
+  const data = useHoldData(), painted = v.art === 'painted', building = v.layer === 'build', decorating = v.layer === 'decor';
   const world = useRef<BuildWorld>({ fr: { top: 0, bot: 0, w: 0, h: 0, hw: 0 }, items: [], toWorld: () => ({ x: 0, y: 0, inside: false }) });
-  const bm = useBuild({ s, act, toast, world });
+  const bm = useBuild({ s, act, toast, world, mode: building ? 'build' : decorating ? 'decor' : null });
   const { frame: fr, items } = useMemo(() => sceneOf(bm.view, { art: v.art, fg: v.fg, layer: v.layer, season, biome, tier, anchors: data.anchors, gates: data.gates }), [bm.view, v.art, v.fg, v.layer, season, biome, tier, data.anchors, data.gates]);
   const rooms = items.filter(i => i.name !== undefined && i.layer === 1);
   const fx = useRaiseFxs(useMemo(() => Object.values(s.base.buildings).map(b => [b.name, b.tier] as [string, number]), [s]));
@@ -173,7 +173,7 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
   useEffect(() => (jobsOn ? openJobsView() : undefined), [jobsOn]);
   useEffect(() => { if (!jobsOn) return; const k = (e: KeyboardEvent): void => { if (e.key === 'Escape') clearPick(); }; window.addEventListener('keydown', k); return () => window.removeEventListener('keydown', k); }, [jobsOn]);
   // point 921, the designer: "if you drag a merc in base menu it should automatically switch to job layer": a unit picked up on the
-  // Rooms or Build layer (a drag, or a click's pick) switches the layer to Jobs, where its places light
+  // Rooms, Build or Decorate layer (a drag, or a click's pick) switches the layer to Jobs, where its places light
   const picked = d.mode?.kind === 'job' && !!d.hold;
   useEffect(() => { if (picked && !jobsOn) set('layer', 'jobs'); }, [picked]); // eslint-disable-line react-hooks/exhaustive-deps
   const heldU = jobsOn && d.mode?.kind === 'job' && d.hold ? d.hold.unit : null;
@@ -190,7 +190,7 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
     ro.observe(el); setSize({ w: el.clientWidth, h: el.clientHeight });
     return () => ro.disconnect();
   }, []);
-  // point 913: the floating panels (App.tsx's stock panel and hero list) stay within the stage's height, the Build chest's included
+  // point 913: the floating panels (App.tsx's stock panel and hero list) stay within the stage's height, the Build or Decorate tray's included
   useEffect(() => { if (size.h) document.documentElement.style.setProperty('--stage-h', `${size.h}px`); }, [size.h]);
   useEffect(() => () => { document.documentElement.style.removeProperty('--stage-h'); }, []);
   const fit = fitOf(fr, size.w, size.h); // the hold's own width: the gatehouse's band right of it is panned to, never fitted
@@ -225,14 +225,14 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
   // drag to pan (past 4 px; the click that ends a drag is swallowed)
   // the life layer (Life.tsx): painted only, on every layer, the Jobs layer's cards in front (point 918); breaks on the Rooms and Jobs layers at the full view
   const worldEl = useRef<HTMLDivElement | null>(null);
-  const life = useLife({ s, fr, items, on: painted, breaks: v.layer !== 'build' && cam.k <= 1.001, root: worldEl });
+  const life = useLife({ s, fr, items, on: painted, breaks: !building && !decorating && cam.k <= 1.001, root: worldEl });
   const drag = useRef<{ x: number; y: number; c: Cam; moved: boolean; mid?: boolean } | null>(null);
   const down = (e: RPointerEvent<HTMLDivElement>): void => {
     // D-1103 point 944, the designer: "need to be able to drag base by mid click hold so i can use it in like the job layer": the middle
-    // button pans from anywhere on the stage (over a Job card, a seat or a room in Build mode too), and never picks or clicks anything
+    // button pans from anywhere on the stage (over a Job card, a seat, or a room in the Build layer too), and never picks or clicks anything
     if (e.button === 1 && !(e.target as HTMLElement).closest('.hui')) { e.preventDefault(); drag.current = { x: e.clientX, y: e.clientY, c: cam, moved: false, mid: true }; return; }
     if (e.button !== 0 || (e.target as HTMLElement).closest('.hui, button, .jc-seat')) return; // a seat's face is picked up, not panned
-    if (building && bm.down(e)) return; // Build mode: a room, a stair or a decoration drags instead of the view
+    if (bm.down(e)) return; // Build: a room or a stair drags instead of the view; Decorate: a decoration
     drag.current = { x: e.clientX, y: e.clientY, c: cam, moved: false };
   };
   const move = (e: RPointerEvent<HTMLDivElement>): void => {
@@ -254,7 +254,7 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
   // point 931: from every layer (a room, or its Jobs-layer card); point 949, the designer: "just switch most to single click. if player
   // want to zoom they can just zoom manually. click should SELECT it like most games": on the Rooms layer one click opens the room's
   // door (its own screen, else its card) or, on an open slot, the build menu; no fly-in. The Jobs layer's click picks its card (and
-  // drops a held merc), so a double click opens the room there; the Build layer's click is its own (the marks' buttons)
+  // drops a held merc), so a double click opens the room there; the Build and Decorate layers' clicks are their own (the marks' buttons)
   const openAt = (e: MouseEvent<HTMLDivElement>): void => {
     const t = e.target as HTMLElement;
     if (t.closest('.hui, button, .jc-seat')) return; // a seat's face is picked up, not opened
@@ -330,7 +330,8 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
             return <RoomLabel key={it.key} s={s} cs={cs} send={send} it={it} chibi={!painted} fx={it.name ? fx[it.name] : undefined} />;
           })}
           {beats && <WeekEnd b={beats} />}
-          {building && <BuildMarks s={s} cs={cs} send={send} fr={fr} items={items} drag={bm.drag} names={v.labels === 'all'} onHere={at => setMenu({ at })} />}
+          {building && <BuildMarks s={s} cs={cs} send={send} fr={fr} drag={bm.drag} onHere={at => setMenu({ at })} />}
+          {decorating && <DecorMarks items={items} names={v.labels === 'all'} />}
         </div>
         <nav className="hdoors hui" data-testid="doors" aria-label="Doors">
           {doors.map(d => <span key={d.id} className="door" data-door={d.id}><IconBtn icon={d.icon} tip={[d.label]} c={d.c} send={send}
@@ -340,9 +341,10 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
         </nav>
         <div className="hguide hui"><LibraryGuide s={s} cs={cs} send={send} /></div>
       </div>
-      {building && <BuildTray s={s} chibi={!painted} grab={bm.grab} onDone={() => set('layer', 'rooms')} />}
+      {building && <BuildTray onDone={() => set('layer', 'rooms')} />}
+      {decorating && <DecorTray s={s} chibi={!painted} grab={bm.grab} onDone={() => set('layer', 'rooms')} />}
       <div className="hbar" data-testid="hold-bar">
-        <Seg label="Layer" testid="hold-layer" value={v.layer} onPick={x => set('layer', x)} items={[['rooms', '🏠 Rooms'], ['jobs', '👥 Jobs'], ['toggles', '🎛️ Toggles'], ['build', '🔨 Build']]} />
+        <Seg label="Layer" testid="hold-layer" value={v.layer} onPick={x => set('layer', x)} items={[['rooms', '🏠 Rooms'], ['jobs', '👥 Jobs'], ['toggles', '🎛️ Toggles'], ['build', '🔨 Build'], ['decor', '🏆 Decorate']]} />
         <Seg label="Art" testid="hold-art" value={v.art} onPick={x => set('art', x)} items={[['painted', 'Painted'], ['chibi', 'Chibi']]} />
         <Seg label="Front" testid="hold-fg" value={v.fg} onPick={x => set('fg', x)} items={[['full', 'Full'], ['stairs', 'Faded stairs only'], ['faded', 'Faded'], ['hidden', 'Hidden']]} />
         <Seg label="Labels" testid="hold-labels" value={v.labels} onPick={x => set('labels', x)} items={[['all', 'All'], ['titles', 'Titles'], ['off', 'Off']]} />

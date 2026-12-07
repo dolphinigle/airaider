@@ -13,7 +13,7 @@ import { CORR_H, CORR_TOP, DECOR, EDGE, GATE, PILLAR, RH, ROOF, RW, STAIR_DEFAUL
 
 export type Art = 'painted' | 'chibi';
 export type Fg = 'full' | 'stairs' | 'faded' | 'hidden';
-export type Layer = 'rooms' | 'jobs' | 'toggles' | 'build'; // D-1103 point 952: the Toggles layer
+export type Layer = 'rooms' | 'jobs' | 'toggles' | 'build' | 'decor'; // D-1103 point 952: the Toggles layer; point 1223: Decorate apart from Build
 /** D-1202 (Claude's opacities): [stairs, decorations] per foreground level. */
 export const FG: Record<Fg, [number, number]> = { full: [1, 1], stairs: [0.2, 1], faded: [0.3, 0.3], hidden: [0, 0] };
 
@@ -45,7 +45,7 @@ function drawnSlots(s: GameState): Record<string, string> {
 
 export function sceneOf(s: GameState, o: SceneOpts): Scene {
   const slots = drawnSlots(s), cells = Object.keys(slots).map(parseCell);
-  // Build mode shows the slots that can be opened too, so a floor not yet begun (dug or framed) is in the world
+  // the Build layer shows the slots that can be opened too, so a floor not yet begun (dug or framed) is in the world
   const f0 = frameOf([...cells, ...(o.layer === 'build' ? frontier(s) : [])].map(c => c.floor)), items: Item[] = [], chibi = o.art === 'chibi';
   // the gatehouse (painted only): its tier the Prestige ladder's (entranceTier, D-1103 point 895), its band of ground widens the world to the right
   const gt = o.tier ?? entranceTier(s), gsz = o.gates?.[`t${gt}`];
@@ -121,7 +121,8 @@ export function sceneOf(s: GameState, o: SceneOpts): Scene {
     items.push({ key: 'dirt:l', layer: 4, cls: 'dirt', strip: 'right top repeat-x', rect: { x: 0, y: F0, w: colX(g[0]), h: CORR_H }, src: holdImg(`parts/dirtwalk-s${o.season}`) });
     items.push({ key: 'dirt:r', layer: 4, cls: 'dirt', strip: 'left top repeat-x', rect: { x: colX(g[1] + 1), y: F0, w: f.w - colX(g[1] + 1), h: CORR_H }, src: holdImg(`parts/dirtwalk-s${o.season}`) });
 
-    const [so, dop] = o.layer === 'build' ? [1, 1] : FG[o.fg];
+    // the Build and Decorate layers show their own pieces solid (Build its stairs, Decorate its decorations; D-1103 point 1223), the rest by the level
+    const [so, dop] = o.layer === 'build' ? [1, FG[o.fg][1]] : o.layer === 'decor' ? [FG[o.fg][0], 1] : FG[o.fg];
     // 6: a stair from each floor up to the next, its tier the lower room's at its x
     for (const [k, x] of Object.entries(s.base.hold.stairs)) {
       const lower = Number(k);
@@ -139,7 +140,7 @@ export function sceneOf(s: GameState, o: SceneOpts): Scene {
   return { frame: f, items: items.sort((a, b) => a.layer - b.layer) };
 }
 
-/** Where a dragged decoration lands (Build mode): on the walkway whose base line (F-16) is nearest the point, its x (columns) held on
+/** Where a dragged decoration lands (the Decorate layer): on the walkway whose base line (F-16) is nearest the point, its x (columns) held on
  *  that walkway (the engine's own clamp; null: no floor has a walkway). */
 export function decorSpot(s: GameState, f: Frame, wx: number, wy: number): { floor: number; x: number } | null {
   let best: { floor: number; x: number; d: number } | null = null;

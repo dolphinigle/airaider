@@ -103,13 +103,15 @@ describe('the hold scene', () => {
     expect(one(items, 'room:1,0').src).toBe('img/hold/chibi/workyard-t3.webp');
   });
 
-  it('the foreground levels: [stairs, decorations] full 1/1, faded stairs .2/1, faded .3/.3, hidden 0/0; Build shows both solid', () => {
+  it('the foreground levels: [stairs, decorations] full 1/1, faded stairs .2/1, faded .3/.3, hidden 0/0; Build shows its stairs solid, Decorate its decorations', () => {
     const op = (o: Partial<SceneOpts>) => { const { items } = scene(o); return [one(items, 'stair:0').opacity, one(items, 'decor:0').opacity]; };
     expect(op({ fg: 'full' })).toEqual([1, 1]);
     expect(op({ fg: 'stairs' })).toEqual([0.2, 1]);
     expect(op({ fg: 'faded' })).toEqual([0.3, 0.3]);
     expect(op({ fg: 'hidden' })).toEqual([0, 0]);
-    expect(op({ fg: 'hidden', layer: 'build' })).toEqual([1, 1]);
+    expect(op({ fg: 'hidden', layer: 'build' })).toEqual([1, 0]);
+    expect(op({ fg: 'hidden', layer: 'decor' })).toEqual([0, 1]);
+    expect(op({ fg: 'faded', layer: 'decor' })).toEqual([0.3, 1]);
   });
 
   it('rooms: the art tier and place, an open slot by its place, the old picture as fallback; the tier override paints every room', () => {
@@ -131,6 +133,7 @@ describe('the hold scene', () => {
     expect(scene().frame).toMatchObject({ top: 1, bot: -1 });
     const { frame } = scene({ layer: 'build' });
     expect(frame).toMatchObject({ top: 2, bot: -2 });
+    expect(scene({ layer: 'decor' }).frame).toMatchObject({ top: 1, bot: -1 }); // the Decorate layer has no slots to open
   });
 
   it('Build mode: the cell under a world point, none off the columns or the floors', () => {
@@ -142,7 +145,7 @@ describe('the hold scene', () => {
     expect(cellAt(f, colX(2), rowTop(f, 1) - 5)).toBeNull(); // the sky band over the top floor
   });
 
-  it('Build mode: a dragged decoration lands on the nearest walkway, held on it; the ground runs on over the dirt walk', () => {
+  it('Decorate: a dragged decoration lands on the nearest walkway, held on it; the ground runs on over the dirt walk', () => {
     const s = hold(), { frame: f } = sceneOf(s, O);
     expect(decorSpot(s, f, colX(2.5), floorLine(f, 1) - 16 + 30)).toEqual({ floor: 1, x: 2.5 });
     expect(decorSpot(s, f, colX(4.5), floorLine(f, 1) - 40)).toEqual({ floor: 1, x: 3 }); // floor 1 runs over columns 1-2: its right end
