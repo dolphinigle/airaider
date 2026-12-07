@@ -144,9 +144,9 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
   });
   it('B4, D-1192: a building is built only once its research parent stands', () => {
     const s = rich();
-    expect(refused(s, { t: 'build', building: 'Shrine' })).toBe(true); // needs the Kitchen
-    build(s, 'Kitchen');
-    build(s, 'Shrine');
+    expect(refused(s, { t: 'build', building: 'Apothecary' })).toBe(true); // needs the Tailor (D-1103 point 1208: the Shrine follows the Work Yard now)
+    build(s, 'Tailor');
+    build(s, 'Apothecary');
   });
   it('B5: Build gives the first Job slot and the one starting good; other yields are tiered upgrades', () => {
     const s = rich();
@@ -667,9 +667,9 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     const s = rich(), gold = s.gold;
     expect(refused(s, { t: 'research', building: 'Prison' })).toBe(true);
     expect(s.gold).toBe(gold);
-    expect(refused(s, { t: 'build', building: 'Shrine' })).toBe(true); // needs the Kitchen
-    build(s, 'Kitchen');
-    build(s, 'Shrine');
+    expect(refused(s, { t: 'build', building: 'Apothecary' })).toBe(true); // needs the Tailor (D-1103 point 1208: the Shrine follows the Work Yard now)
+    build(s, 'Tailor');
+    build(s, 'Apothecary');
   });
   it.skip('P6: research and upgrades need free Prestige', () => {
     const s = rich();
@@ -768,7 +768,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     const parent = (id: string) => RESEARCH.sections.flatMap(s => s.nodes).find(n => n.id === id)!.parents;
     for (const n of ['Mess Hall', 'Tavern', 'Bathhouse']) expect(parent(n)).toEqual(['Dormitory']);
     for (const n of ['Laundry', 'Infirmary', 'Common Room']) expect([...parent(n)].sort()).toEqual(['Bathhouse', 'Mess Hall', 'Tavern']); // D-1103 point 1029: behind the three mandatory needs, all of them
-    expect(parent('Shrine')).toEqual(['Kitchen']);
+    expect(parent('Shrine')).toEqual(['Work Yard']); // D-1103 point 1208
     expect(parent('Mage Tower')).toEqual(['Work Yard']); // D-1103 point 1169
     expect(parent('Training Pit')).toEqual(['Prison']);
     expect(parent('Training Ground')).toEqual(['Inn']);
@@ -776,8 +776,8 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     // the whole section table (prestige.md "Section edges")
     const EDGES: Record<string, string[]> = {
       Prison: ['Torture Chamber', 'Thrall Mess', 'Discipline Yard', 'Training Pit'], 'Torture Chamber': ['Captive Yard'], // D-1063
-      Farm: ['Tailor', 'Kitchen', 'Brewery', 'Pasture', 'Alchemy Lab', 'Scriptorium'], Kitchen: ['Shrine'], Scriptorium: ['Atelier'], // D-1136: the new workshops
-      'Work Yard': ['Hunter\'s Lodge', 'Mage Tower', 'Workshop', 'Mine'], Mine: ['Smithy'], // D-1136: the Smithy follows the Mine (ore); D-1103 point 1169: the Mage Tower the Work Yard (stone)
+      Farm: ['Tailor', 'Kitchen', 'Brewery', 'Pasture', 'Alchemy Lab', 'Scriptorium'], Scriptorium: ['Atelier'], // D-1136: the new workshops
+      'Work Yard': ['Hunter\'s Lodge', 'Mage Tower', 'Shrine', 'Workshop', 'Mine'], Mine: ['Smithy'], // D-1136: the Smithy follows the Mine (ore); D-1103 point 1169: the Mage Tower the Work Yard (stone)
       Library: ['Garden', 'Guild Hall', 'Museum', 'Tournament Grounds', 'Salon', 'Zoo', 'Colosseum'], 'War Room': ['Market'], Inn: ['Training Ground'],
     };
     for (const [p, kids] of Object.entries(EDGES)) for (const k of kids) expect(parent(k), k).toEqual([p]);

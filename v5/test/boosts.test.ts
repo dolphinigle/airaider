@@ -301,7 +301,7 @@ describe('the text UI\'s build menu and upgrade screens (research-screen.md "Tex
     for (const l of ['MORALE', 'FARMLAND', 'INDUSTRY', 'PRESTIGE', 'QUESTS', 'THRALLS']) expect(text).toMatch(new RegExp(`^ {2}\\S+ ${l}$`, 'm'));
     expect(text).toMatch(/^ {4}\[v\] Work Yard ▲\d+ \[rs\d+\]$/m); // a root, built
     expect(text).toMatch(/^ {6}└ \[\^\] .+ ◆\d+ .+ \[bd\d+\] \[rs\d+\]$/m); // a build behind its parent: its one price, its id and its door
-    expect(text).toMatch(/^ {8}└ \[#\] Shrine · after the Kitchen \[rs\d+\]$/m); // D-1103 point 797: the Kitchen's child under it
+    expect(text).toMatch(/^ {8}└ \[#\] Apothecary · after the Tailor \[rs\d+\]$/m); // D-1103 point 797: the Tailor's child under it (point 1208: the Shrine left the Kitchen)
     expect(text).not.toMatch(/^ *\d+\. \[(rs\d|bd)/m); // inline, not in the numbered list
     const own = step(s, textChoices(s).find(c => c.cmd.t === 'open' && c.cmd.screen === 'research' && c.cmd.id === 'Work Yard')!.cmd).state, one = show(own);
     expect(one).toMatch(/^UPGRADES · 🪙 \d+ · ◆ \d+ free of \d+ · next prize at ◆\d+/m);
