@@ -750,3 +750,11 @@ v6 teaches a new player the game as they play it. The design is still open: what
 The designer, verbatim: “add a todo bug: when opening lootbox it should have diffrent sounds effects for 4*, 4.5* and 5*. also the sound should not spoiler it. but yea todo for v6 not actionalbe for v5.”
 
 In v6, opening a lootbox (a treasure chest, FT-081) plays a different sound for a 4★, a 4.5★ and a 5★ find. Each sound starts only as the find is revealed, never during the opening build-up, so the sound does not tell the star before the player sees it. Not for v5.
+
+## FT-086 — Per-call AI switches in v6's settings
+
+**Status:** v6 · **Reported:** 2026-12-08
+
+The designer, verbatim: “for v6 make sure the ai can be toggled in settings which one youd like to activate. for example, maybe some players only want ai for the end of week screen, etc”.
+
+v6's settings list each kind of AI text on its own switch (the end-of-week report and paper, the quest run's lines, recruit greetings and bios, the art redraws, and the rest of the call kinds), so a player can keep AI for some screens and play the others on the stock lines. Each call already falls back to stock text when the AI is off (the preload rule); the switch picks that fallback per kind.
