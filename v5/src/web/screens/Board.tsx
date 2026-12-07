@@ -101,8 +101,9 @@ function FoeArt({ q }: { q: Quest }) {
 // faction's need, a standing nightmare's clock). The route, the checks and the squad come when it is picked.
 
 /** The difficulty on the art: its skulls (four for the nightmare) and its name. */
-const DiffPill = ({ q }: { q: Quest }) => <span className={`qb-dpill d-${q.difficulty}`} {...tip([DIFF_NAME[q.difficulty], `Level ${q.level}`])}>
-  {Array.from({ length: SKULLS[q.difficulty] ?? 1 }, (_, i) => <Skull key={i} on />)}<b>{DIFF_NAME[q.difficulty]}</b></span>;
+// D-1103 point 1233 (the designer: "quests should have their estimated merc level displayed"): the level its foes are made for, on its face
+const DiffPill = ({ q }: { q: Quest }) => <span className={`qb-dpill d-${q.difficulty}`} {...tip([DIFF_NAME[q.difficulty], `Made for mercs of level ${q.level}`])}>
+  {Array.from({ length: SKULLS[q.difficulty] ?? 1 }, (_, i) => <Skull key={i} on />)}<b>{DIFF_NAME[q.difficulty]}</b><b className="qb-dlv" data-testid="quest-level">Lv {q.level}</b></span>;
 
 /** The odds in a word (Claude's bands). */
 const verdict = (w: number): { word: string; tone: 'ok' | 'warn' | 'bad' } =>

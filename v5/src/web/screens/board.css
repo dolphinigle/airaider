@@ -485,3 +485,5 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 .qb-fface.bad { background: #b3261e; }
 .qb-fface .k-pc { --pcs: 24px; }
 @media (min-width: 1101px) and (max-height: 900px) { .qb-world.list .qb-foes { margin-top: 0; } }
+/* D-1103 point 1233: the quest's level beside its difficulty */
+.qb-dlv { margin-left: 6px; padding-left: 6px; border-left: 1px solid currentColor; }
