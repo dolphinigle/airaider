@@ -54,10 +54,10 @@ export const P = {
     // offers at the tier it runs at (index 0 = T1, as built): requests a week, the top tier of a good a Supply asks, the kinds it deals
     // (the Fourth and Fifth offer upgrades are gone: the tier steps carry the count). D-1019: a Supply's bundle is sized from surplusWp.
     byTier: [
-      { offers: 1, goodTier: 1, kinds: ['supply'] }, // D-1103 point 1120: offers standing on the board, 1 at T1 and 2 from T2 (was 1 / 2 / 3 / 5 a week)
-      { offers: 2, goodTier: 2, kinds: ['supply', 'loan'] }, // D-1094 point 32 (7): the Captive buyer goes (captive requests are the Broker's Hall's)
-      { offers: 2, goodTier: 3, kinds: ['supply', 'loan'] }, // D-1096 point 8: the Relic buyer goes (the relic request is the Broker's Hall's)
-      { offers: 2, goodTier: 4, kinds: ['supply', 'loan'] },
+      { offers: 1, goodTier: 1, kinds: ['supply'] }, // D-1103 point 1120: offers standing on the board (was 1 / 2 / 3 / 5 a week); point 1164: 1 at every tier, the tier-2 Second Offer upgrade +1
+      { offers: 1, goodTier: 2, kinds: ['supply', 'loan'] }, // D-1094 point 32 (7): the Captive buyer goes (captive requests are the Broker's Hall's)
+      { offers: 1, goodTier: 3, kinds: ['supply', 'loan'] }, // D-1096 point 8: the Relic buyer goes (the relic request is the Broker's Hall's)
+      { offers: 1, goodTier: 4, kinds: ['supply', 'loan'] },
     ] as { offers: number; goodTier: number; kinds: string[] }[],
     weeks: 5,                // D-1103 point 1120 (the designer: "contract office requests should each last 5 weeks same as broker hall"): an offer stands this many weeks
     reroll: 10,              // D-1103 point 1120 ("and same has reroll too"): a reroll's gold, the Broker's (P.broker.reroll)

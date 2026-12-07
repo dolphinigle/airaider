@@ -68,22 +68,27 @@ export function officeTier(s: GameState): number {
   const b = s.base.buildings[OFFICE];
   return b ? activeTier(activeNodes(s, b)) : 1;
 }
-/** Offers on the board a week: the office's tier row (D-0644). */
-export const boardSize = (s: GameState): number => officeRow(officeTier(s)).offers;
+/** D-1103 point 1164 (the designer: "you havent made the contract office T2 upgrade that increase fetch quest count by 1?"): the office's tier-2 upgrade, one offer more. */
+export const OFFICE_SECOND = 'special:Second Offer';
+const secondOffer = (s: GameState): number => { const b = s.base.buildings[OFFICE]; return b && (activeNodes(s, b)[OFFICE_SECOND] ?? 0) > 0 ? 1 : 0; };
+/** Offers on the board a week: the office's tier row (D-0644), and the Second Offer upgrade's one. */
+export const boardSize = (s: GameState): number => officeRow(officeTier(s)).offers + secondOffer(s);
 const KIND_NAME: Record<string, string> = { loan: 'Merc loans' };
 /**
  * D-0644: what the office offers at a tier, in words for both UIs: "1 request a week · Supply of goods up to tier 1"; with
  * `from`, the kinds that tier adds over that one only ("... · Relic buyers · Captive buyers (once the pens stand)").
  */
-export function officeText(tier: number, from?: number): string {
-  const r = officeRow(tier), o = from ? officeRow(from) : null;
+export function officeText(tier: number, from?: number, more = 0): string {
+  const r = { ...officeRow(tier), offers: officeRow(tier).offers + more }, o = from ? officeRow(from) : null;
   const kinds = r.kinds.filter(k => k !== 'supply' && !o?.kinds.includes(k)).map(k => KIND_NAME[k] ?? k);
-  return [`${r.offers} offer${r.offers === 1 ? '' : 's'} standing ${P.contracts.weeks} weeks`, `Supply of goods up to tier ${r.goodTier}`, ...kinds].join(' · '); // D-1103 point 1120
+  const count = o && o.offers === r.offers ? [] : [`${r.offers} offer${r.offers === 1 ? '' : 's'} standing ${P.contracts.weeks} weeks`]; // D-1103 point 1120
+  const second = from && from < 2 && tier >= 2 ? ['the Second Offer upgrade (one offer more)'] : []; // point 1164
+  return [...count, `Supply of goods up to tier ${r.goodTier}`, ...kinds, ...second].join(' · ');
 }
 /** D-0644: the office's tier now and what its next tier step gives, both UIs' two lines (no next line past the top tier). */
 export function officeLines(s: GameState): string[] {
   const t = officeTier(s);
-  return [`Now (T${t}): ${officeText(t)}`, ...(t < P.contracts.byTier.length ? [`Tier ${t + 1} gives: ${officeText(t + 1, t)}`] : [])];
+  return [`Now (T${t}): ${officeText(t, undefined, secondOffer(s))}`, ...(t < P.contracts.byTier.length ? [`Tier ${t + 1} gives: ${officeText(t + 1, t)}`] : [])];
 }
 /** Why the office offers nothing this week (D-0508: only that it is unbuilt or dark) ('' when it does), for both screens. */
 export function closedReason(s: GameState): string {

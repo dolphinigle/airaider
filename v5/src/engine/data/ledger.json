@@ -6916,9 +6916,15 @@
     "text": "a board of offers a week"
    },
    "opens": null,
-   "upgrades": [],
+   "upgrades": [
+    {
+     "kind": "special",
+     "name": "Second Offer",
+     "tier": 2
+    }
+   ],
    "prestigeBonus": "",
-   "note": "Supply and Merc loan offers (no relic offers), each standing 5 weeks; tier 2 holds two; each tier step adds dearer goods and the other kinds. No Job; its Effectiveness raises what the offers pay."
+   "note": "Supply and Merc loan offers (no relic offers), each standing 5 weeks; one offer, the tier-2 Second Offer upgrade a second; each tier step adds dearer goods and the other kinds. No Job; its Effectiveness raises what the offers pay."
   },
   {
    "category": "Quest and other",

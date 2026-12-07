@@ -19,7 +19,8 @@ P.base.placeTier = {}; P.base.needStanding = 0; // each test file runs in its ow
 type Skill = keyof Merc['skills'];
 
 /** A tier-3 office (three offers of every kind, D-0644) */
-const tier = (s: GameState, t: number): void => { const b = s.base.buildings[OFFICE]!; for (let k = 2; k <= 4; k++) if (k <= t) b.nodes[`t${k}`] = 1; else delete b.nodes[`t${k}`]; b.tier = t as typeof b.tier; };
+// D-1103 point 1164: a tier-2 office here has its Second Offer bought too (its one offer more)
+const tier = (s: GameState, t: number): void => { const b = s.base.buildings[OFFICE]!; for (let k = 2; k <= 4; k++) if (k <= t) b.nodes[`t${k}`] = 1; else delete b.nodes[`t${k}`]; if (t >= 2) b.nodes['special:Second Offer'] = 1; else delete b.nodes['special:Second Offer']; b.tier = t as typeof b.tier; };
 /** A game with a tier-3 Contracts Office (D-0644: three offers of every kind; no Job, D-1096 point 38) and a freshly dealt board; `broker` is mercs[0] (Negotiation 3). */
 function office(seed = 5, deal = true): { s: GameState; broker: Merc; a: Merc; b: Merc } {
   const s = newGame({ seed });
@@ -43,10 +44,10 @@ const supply = (o: Partial<SupplyOffer> = {}): SupplyOffer => ({ id: 'o901', kin
 const loan = (o: Partial<LoanOffer> = {}): LoanOffer => ({ id: 'o902', kind: 'loan', status: 'open', client: 'the village reeve', text: 'the village reeve needs a hand with Cooking.', skill: 'Cooking', level: 2, fee: 40, xp: 20, ...o });
 
 describe('D-0405, D-0409: the office and the research gate', () => {
-  it('the card: no Job (D-1096 point 38), no special upgrades (D-0644: the tier steps grow the board), a Quest-tab research root, built at tier 1', () => {
+  it('the card: no Job (D-1096 point 38), one special upgrade (D-1103 point 1164: the tier-2 Second Offer), a Quest-tab research root, built at tier 1', () => {
     expect(BUILDINGS[OFFICE]).toBeDefined();
     expect(JOBS[OFFICE]).toEqual([]);
-    expect(treeOf(OFFICE).filter(n => n.kind === 'special').map(n => n.label)).toEqual(['T5 upgrade']); // D-1103 point 1014: no toggles, so no supplies steps // D-1026: its toggles' step upgrades (D-1079: no tier-1 step); D-1122: every building's T5 upgrade
+    expect(treeOf(OFFICE).filter(n => n.kind === 'special').map(n => n.label)).toEqual(['Second Offer', 'T5 upgrade']); // D-1103 point 1014: no toggles, so no supplies steps // D-1026: its toggles' step upgrades (D-1079: no tier-1 step); D-1122: every building's T5 upgrade
     expect(treeOf(OFFICE).filter(n => n.kind === 'toggle').map(n => n.label)).toEqual([]); // D-1103 point 1014: only buildings with workers have toggles (was Ink and Seals, Wine, Tea)
     expect(buildCost(OFFICE).gold).toBe(P.base.cost.half![0]![1]); // D-1165: a build is TX, here T1
     const node = RESEARCH_NODES[OFFICE]!;
@@ -169,9 +170,9 @@ describe('D-0405: the weekly board', () => {
         const { s } = office(seed, false);
         tier(s, t);
         s.stock = { wood: 40, water: 9, planks: 12, stone: 9, iron: 9, steel: 9 };
-        expect(boardSize(s)).toBe(P.contracts.byTier[t - 1]!.offers);
+        expect(boardSize(s)).toBe(P.contracts.byTier[t - 1]!.offers + (t >= 2 ? 1 : 0));
         dealBoard(s, []);
-        expect(s.contracts.offers).toHaveLength(P.contracts.byTier[t - 1]!.offers);
+        expect(s.contracts.offers).toHaveLength(P.contracts.byTier[t - 1]!.offers + (t >= 2 ? 1 : 0));
         for (const o of s.contracts.offers) {
           kinds.add(o.kind);
           expect(P.contracts.byTier[t - 1]!.kinds).toContain(o.kind);
@@ -189,7 +190,7 @@ describe('D-0405: the weekly board', () => {
     const show = (x: GameState): string => renderScreen(x, choices(x));
     const t = show({ ...s, screen: { name: 'contracts' } });
     expect(t).toMatch(/Now \(T1\): 1 offer standing 5 weeks · Supply of goods up to tier 1/);
-    expect(t).toMatch(/Tier 2 gives: 2 offers standing 5 weeks · Supply of goods up to tier 2 · Merc loans/);
+    expect(t).toMatch(/Tier 2 gives: Supply of goods up to tier 2 · Merc loans · the Second Offer upgrade \(one offer more\)/); // D-1103 point 1164
     const card = show({ ...s, screen: { name: 'building', id: OFFICE } });
     expect(card).toMatch(/Tier 2 gives:/);
     tier(s, 4);
