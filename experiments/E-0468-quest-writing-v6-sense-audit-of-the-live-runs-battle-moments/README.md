@@ -5,7 +5,7 @@ date: 2026-12-06
 status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Which classes of quest text make no literal sense in the designer's live game, and which prompt or dealt-data fixes (with the battle moments the designer asked for) remove them on the Haiku stand-in?
-verdict: Nine of the eleven nonsense classes came from what the engine dealt, not the prompt; dealing the curio's action, the foe's art and in-world stakes took the check nonsense from 6 to 0 a blind 18-run set, and the dealt battle moments were remarked on 23 of 25 times; the prize goods still mismatch (designer's call)
+verdict: Nine of the eleven nonsense classes came from what the engine dealt, not the prompt; dealing the curio's action, the foe's art and in-world stakes took the check nonsense from 6 to 0 a blind 18-run set, and the dealt battle moments were remarked on 23 of 25 times; the prize goods still mismatch, kept as flavour (D-1103 point 1161)
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -55,10 +55,9 @@ The judge: "X makes more sense: its checks come with a purpose... Y has six [tal
 
 ## Verdict
 
-The quest text's nonsense is mostly dealt, not written: the model was handed a skill with no action, a foe with no look, stats as facts and scenery from nowhere, and filled the gap. Dealing the curio's action (D-1103 point 1158), the foe's art (point 1156), in-world stakes (point 1157) and one battle moment a fight (point 1155) fixes it at the source, with the prompt's own rules nearly unchanged. Open for the designer: deal a goods prize from what its curio could hold (the goods lists are written in `curio-acts/curio-acts.json`; a location's goods curios cover T1 goods 98%, T2 88%, T3 74%, T4 33%, so a fallback is needed), which changes which goods quests drop and goes on the Production Chains page first.
+The quest text's nonsense is mostly dealt, not written: the model was handed a skill with no action, a foe with no look, stats as facts and scenery from nowhere, and filled the gap. Dealing the curio's action (D-1103 point 1158), the foe's art (point 1156), in-world stakes (point 1157) and one battle moment a fight (point 1155) fixes it at the source, with the prompt's own rules nearly unchanged. Dealing a goods prize from what its curio could hold (lists in `curio-acts/curio-acts.json`; T1 98%, T2 88%, T3 74%, T4 33% covered) is not done: the designer, verbatim, "prize goods is fine. the goal isnt for novel quality its just as flavor" (D-1103 point 1161).
 
 ## Next
 
-- The designer's call on the prize goods (above).
 - Class 11 (coined curio names read as people's names, "Welcome aboard, little Skinbeat!") and the one-merc squad told "Stay close" are left.
 - The real game's model (gpt-6-luna) has not run the new prompts yet: read the designer's next live runs in the call log for the same classes.

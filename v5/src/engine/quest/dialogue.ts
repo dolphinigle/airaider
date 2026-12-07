@@ -58,7 +58,7 @@ export function ensureDialogue(s: GameState, run: Run): void {
 }
 
 /** "the jammed winch" from a curio's name ("Jammed winch"); with no name, "this". */
-const checkBefore = (key: string, place: string, odds: OddsWord): string => { const c = place ? `the ${place.charAt(0).toLowerCase()}${place.slice(1)}` : 'this'; const t = hashPick(key, CHECK_BEFORE[odds]).replace('{c}', c); return t.charAt(0).toUpperCase() + t.slice(1); };
+export const checkBefore = (key: string, place: string, odds: OddsWord): string => { const c = place ? `the ${place.charAt(0).toLowerCase()}${place.slice(1)}` : 'this'; const t = hashPick(key, CHECK_BEFORE[odds]).replace('{c}', c); return t.replace(/(^|[.?!] )([a-z])/g, (_, a: string, b: string) => a + b.toUpperCase()); }; // point 1161: a sentence's start, mid-line too
 
 /** D-0599: a merc as the squad calls it: the first name, the full name when a squadmate shares it */
 export function callName(s: GameState, squad: readonly string[], id: string): string {

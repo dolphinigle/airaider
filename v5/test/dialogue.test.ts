@@ -428,7 +428,7 @@ describe('D-1156 (D-1103 point 640): a merc\'s check comment follows its odds', 
     return { before: rs.find(r => !r.after)!, after: rs.find(r => r.after) };
   };
   const lineOf = (band: OddsWord, place: string, text: string): boolean =>
-    CHECK_BEFORE[band].some(l => { const t = l.replace('{c}', `the ${place.charAt(0).toLowerCase()}${place.slice(1)}`); return t.charAt(0).toUpperCase() + t.slice(1) === text; });
+    CHECK_BEFORE[band].some(l => { const t = l.replace('{c}', `the ${place.charAt(0).toLowerCase()}${place.slice(1)}`); return t.toLowerCase() === text.toLowerCase(); }); // point 1161 capitalises each sentence's start
 
   it('the bands read the pass chance at their floors', () => {
     expect([0.95, 0.85, 0.84, 0.6, 0.59, 0.4, 0.39, 0.15, 0.14, 0.05].map(oddsWord))

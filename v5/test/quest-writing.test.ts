@@ -67,3 +67,10 @@ describe('E-0468 audit classes 4, 8, 9: plain stakes, no stat on its own merc', 
     }
   });
 });
+
+describe('point 1161: the offline check lines', () => {
+  it("a check's thing after a sentence end starts with a capital", async () => {
+    const { checkBefore } = await import('../src/engine/quest/dialogue');
+    for (let i = 0; i < 200; i++) expect(checkBefore(`k${i}`, 'money belt on an oar', 'a long shot')).not.toMatch(/[.?!] [a-z]/);
+  });
+});
