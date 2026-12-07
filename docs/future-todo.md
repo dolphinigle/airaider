@@ -717,3 +717,11 @@ The designer, verbatim: "pls also add a todo before v6 to give this game a prope
 The designer, verbatim: "(btw in v6 lootbox should be named to treasure chest)".
 
 Every player-facing "lootbox" (the quest board's drops, the ladder's rungs, a request's pay, the week report) reads "treasure chest" in v6. v5's code and records keep "lootbox".
+
+## FT-082 — Redraw the panorama images: a stray line along the top
+
+**Status:** open · **Reported:** 2026-12-07
+
+The designer, verbatim: "add todo to regenerate panorama image since they have a weird line on top sometimes".
+
+Redraw the panoramas that show a line along their top edge (the hold's seasonal panorama behind the base, and any scene panorama with the same fault): find them with a Haiku check of each image's top band, then redraw on the Batch API at medium quality.
