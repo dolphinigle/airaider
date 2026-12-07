@@ -88,7 +88,7 @@ h1{font:700 30px/1.1 var(--display);margin:0 0 4px;color:#f6ead0}
 .A .t.fac .th{padding-right:36px}
 
 /* B · the faction's own paper stock */
-.B .p,.B .t{background-size:100% 100%;background-repeat:no-repeat}
+.B .p,.B .t{background-color:transparent;background-size:100% 100%;background-repeat:no-repeat;box-shadow:none;border-radius:0;filter:drop-shadow(0 8px 10px rgba(0,0,0,.45))}
 .B .p .txt,.B .p .odds,.B .p .reward{position:relative}
 .B .p .txt{padding-left:22px;padding-right:22px}.B .p .odds,.B .p .reward{margin-left:22px;margin-right:22px}
 .B .p .reward{margin-bottom:22px}
@@ -184,7 +184,7 @@ const DIR = {
 
 function poster(d, q) {
   const x = DIR[d].poster(q);
-  return `<article class="p${q.f ? ' fac' : ''}" ${fvars(q.f)} ${x.style ? `style="${x.style};${q.f ? `--f0:${F[q.f].c[0]};--f1:${F[q.f].c[1]};--fi:${F[q.f].fi}` : ''}"` : ''}>
+  return `<article class="p${q.f ? ' fac' : ''}" ${x.style ? `style="${x.style};${q.f ? `--f0:${F[q.f].c[0]};--f1:${F[q.f].c[1]};--fi:${F[q.f].fi}` : ''}"` : fvars(q.f)}>
     <div class="art"><img class="room" src="img/${q.room}.jpg" alt=""><span class="pill">${skulls(q.sk)}<b>${q.diff}</b></span></div>
     <span class="medal"><img src="img/foe-${q.foe}.webp" alt=""></span>${x.extra ?? ''}
     <div class="txt"><span class="title">${esc(q.title)}</span>${x.line}<span class="where">${esc(q.where)} · ${q.size} mercs</span><span class="hook">${esc(q.hook)}</span></div>
@@ -194,7 +194,7 @@ function poster(d, q) {
 }
 function ticket(d, id) {
   const t = TICKETS[id], fac = t.f !== null, x = DIR[d].ticket(id, t);
-  const who = x.who ?? (fac ? `${esc(F[id].envoy)}` : esc(t.who));
+  const who = x.who ?? (fac ? esc(F[id].envoy.split(',')[0]) : esc(t.who)); // the envoy's name only: a ticket is narrow
   return `<article class="t${fac ? ' fac' : ''}" ${x.style ? `style="${x.style};${fac ? `--f0:${F[id].c[0]};--f1:${F[id].c[1]};--fi:${F[id].fi}` : ''}"` : fvars(fac ? id : null)}>${x.extra ?? ''}${x.head ?? ''}
     <span class="th"><span class="tag">${t.tag}</span><span class="who">${who}</span><span class="left">${t.left} wk</span></span>
     <span class="tb"><span class="want">${t.want}${t.have ? ` <span class="by">· have ${t.have}</span>` : ''}</span>

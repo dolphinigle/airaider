@@ -27,8 +27,22 @@ for d in glob.glob(os.path.join(HERE, 'raw', 'cut', '*')):
     for f in glob.glob(os.path.join(d, '*.png')):
         im = Image.open(f).convert('RGBA'); im.thumbnail((192, 192))
         im.save(f'{M}/{os.path.basename(d)}-{os.path.basename(f)[:-4]}.webp', quality=88)
+import numpy as np
+from scipy import ndimage
+def clear_surround(im):
+    """Some sheets came on a near-white surround (Haiku: plain, jarldom, empire, isles, tribes, horde tickets): the grey-white pixels
+    joined to the image edge go clear (cream paper has more colour than the threshold), then the sheet is trimmed to what is left."""
+    a = np.asarray(im.convert('RGB')).astype(int)
+    white = (a.min(axis=2) > 212) & (a.max(axis=2) - a.min(axis=2) < 32)
+    lab, n = ndimage.label(white)
+    edge = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
+    clear = np.isin(lab, list(edge))
+    rgba = np.dstack([a.astype(np.uint8), np.where(clear, 0, 255).astype(np.uint8)])
+    out = Image.fromarray(rgba, 'RGBA')
+    return out.crop(out.getchannel('A').getbbox()), clear.mean()
 for f in glob.glob(os.path.join(HERE, 'raw', 'paper-*.png')) + glob.glob(os.path.join(HERE, 'raw', 'ticket-*.png')):
-    im = Image.open(f).convert('RGB'); w, h = im.size
+    im, share = clear_surround(Image.open(f)); w, h = im.size
+    if share > 0.002: print(os.path.basename(f), f'surround cleared {share:.1%}')
     s = 600 / h if h > w else 760 / w
     im.resize((round(w * s), round(h * s)), Image.LANCZOS).save(f'{M}/{os.path.basename(f)[:-4]}.webp', quality=82)
 print(sorted(os.listdir(M)))
