@@ -2011,7 +2011,6 @@
   {
    "name": "wild barbarian",
    "aliases": [
-    "the berserker",
     "wild child"
    ],
    "what": "Wild, loud and untamed; acts on instinct, fights joyfully, and laughs at rules.",
@@ -2022,6 +2021,27 @@
    "fits": [
     "Reckless",
     "Lustful"
+   ],
+   "clashes": [
+    "Calm",
+    "Craven"
+   ]
+  },
+  {
+   "name": "berserker",
+   "aliases": [
+    "battle frenzy",
+    "battle-mad warrior"
+   ],
+   "what": "Quiet off the field; in a fight a red frenzy takes them, and they swing until nothing stands.",
+   "family": "chaotic",
+   "gender": "any",
+   "source": "https://allthetropes.org/wiki/Stock_Characters",
+   "inArtTable": false,
+   "fits": [
+    "Wrathful",
+    "Reckless",
+    "Brave"
    ],
    "clashes": [
     "Calm",
@@ -3071,7 +3091,8 @@
    "tough survivor",
    "chuunibyou hero",
    "born leader",
-   "haunted veteran"
+   "haunted veteran",
+   "berserker"
   ],
   "Craven": [
    "shrinking violet",
@@ -3116,7 +3137,8 @@
    "mood swinger",
    "curmudgeon",
    "blood knight",
-   "rival"
+   "rival",
+   "berserker"
   ],
   "Humble": [
    "nice guy",
@@ -3181,7 +3203,8 @@
    "blood knight",
    "masochist",
    "spendthrift",
-   "free spirit"
+   "free spirit",
+   "berserker"
   ],
   "Gregarious": [
    "nerd",

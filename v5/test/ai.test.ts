@@ -20,7 +20,7 @@ import { abilitiesRequest, checkReply } from '../src/engine/text';
 import { ELEMENT_STYLE, FOE_ABILITIES, LEDGER, isPassive, quartersPool, typeLabel } from '../src/engine/data';
 /** a legal mod pick from an offer: the plain mods first, then one passive and one Element (D-0294, D-1109) */
 const legal = (offer: string[], take: number): string[] => [...offer.filter(o => !o.startsWith('to ') && !isPassive(o)), ...offer.filter(isPassive).slice(0, 1), ...offer.filter(o => o.startsWith('to ')).slice(0, 1)].slice(0, take);
-import { bestSkill, newMerc, prepareUnit, rollBattleSkill, styleOf, styleTrait } from '../src/engine/roster';
+import { bestSkill, improvisedSkill, newMerc, prepareUnit, rollBattleSkill, styleOf, styleTrait } from '../src/engine/roster';
 import { seedRng } from '../src/engine/rng';
 import { questDrops } from '../src/engine/quest/board';
 
@@ -282,11 +282,11 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
       abilitiesRequest(s, m, b);
       const r = aiRequests(s).at(-1)!;
       if (r.kind !== 'abilities') throw new Error('no fight request');
-      expect(r).toMatchObject({ skill: b.skill, uses: bestSkill(m), styles: [] });
+      expect(r).toMatchObject({ skill: b.skill, uses: improvisedSkill(m), styles: [] }); // D-1103 point 1200: its main skill
       const p = promptFor(r), keys = Object.keys((p.schema as Sc).properties!);
       expect(keys).toEqual([...(r.elements.length ? ['element'] : []), 'move', ...(r.take ? ['mods'] : []), 'name']);
       expect(p.user).toContain(`They fight as ${b.skill}`);
-      expect(p.user).toContain(`Untrained in fighting, they use their ${aiSkill(bestSkill(m))}`); // D-1103 point 938: Athletics reads Physical labor
+      expect(p.user).toContain(`Untrained in fighting, they use their ${aiSkill(improvisedSkill(m))}`); // D-1103 point 938: Athletics reads Physical labor
       const move = b.deal!.abilities.find(id => id !== b.ability)!, mods = legal(r.offer, r.take);
       if (!r.take || mods.length < r.take || n++ > 3) continue;
       const out = { ...(r.elements.length ? { element: r.elements.at(-1) } : {}), move: FOE_ABILITIES[move]!.name, mods, name: 'Pick Jab' };

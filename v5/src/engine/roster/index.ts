@@ -600,7 +600,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   picked.forEach((b, i) => { skills[b] = { star: pStars[i]!, level: 1, xp: 0 }; });
   const body = hit.filter(l => l.group === 'Trait' && l.kind === 'body').map(l => l.name);
   // the draws keep their order: abilities, then traits (D-1179: no room wants)
-  const main = topSkill({ skills }, ART_PENDING); // D-1103 point 1019: the main skill, the art's (the AI's picks may move it before they land)
+  const main = topSkill({ skills }, ART_PENDING, mainTieKey(s.seed, id)); // D-1103 points 1019, 1200 (a tie at the top star: one at random): the main skill, the art's (the AI's picks may move it before they land)
   const combat = rollCombat(r, skills, battle, background, race, undefined, main), battleStates = combat.battle, traits = rollTraits(r, race, gender, background, body, opts.favour?.traits);
 
   const dealt = dealName(s, id, race, gender); // D-1186: the engine deals the name (its own seeded stream, no s.rng draw)
@@ -977,11 +977,15 @@ function reveal(s: GameState, t: Ticket, ev: GameEvent[], no: number): void {
 // ------------------------------------------------------------ art (D-0327)
 
 /** The unit's highest-star skill, battle and work alike; ties go to the skill listed first in ALL_SKILLS (D-0327). `skip`: skills left out. */
-export function topSkill(m: Pick<Merc, 'skills'>, skip?: ReadonlySet<SkillName>): SkillName | null {
-  let best: SkillName | null = null;
-  for (const k of ALL_SKILLS) { const v = m.skills[k]; if (v && !skip?.has(k) && (!best || v.star > m.skills[best]!.star)) best = k; }
-  return best;
+export function topSkill(m: Pick<Merc, 'skills'>, skip?: ReadonlySet<SkillName>, tieKey?: string): SkillName | null {
+  const ks = ALL_SKILLS.filter(k => m.skills[k] && !skip?.has(k));
+  if (!ks.length) return null;
+  const top = Math.max(...ks.map(k => m.skills[k]!.star)), ties = ks.filter(k => m.skills[k]!.star === top);
+  // D-1103 point 1200: skills tied at the top star: the main skill is one of them at random (hashed on tieKey, so no s.rng draw moves); without a key, the first
+  return tieKey && ties.length > 1 ? ties[hash(tieKey) % ties.length]! : ties[0]!;
 }
+/** The key a unit's main-skill tie is dealt on (D-1103 point 1200). */
+export const mainTieKey = (seed: number, id: string): string => `${seed}:${id}:main`;
 /** Skills whose art row is not made yet: the sheet falls back to the unit's next-highest skill. Empty since Berserk's 12 sheets landed (E-0041). */
 export const ART_PENDING: ReadonlySet<SkillName> = new Set<SkillName>();
 /** D-0818, E-0354: each of the four human races has its own sheets. */

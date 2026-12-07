@@ -1082,6 +1082,17 @@
    "temperament": "Menacing"
   },
   {
+   "name": "berserker",
+   "what": "Quiet off the field; in a fight a red frenzy takes them, and they swing until nothing stands.",
+   "gender": "any",
+   "clashes": [
+    "Calm",
+    "Craven"
+   ],
+   "talk": "few words, jaw clenched; itching before a fight, shaky and quiet after, asks what they did",
+   "temperament": "Menacing"
+  },
+  {
    "name": "delinquent",
    "what": "Rough, cocky and quick with their fists, but fiercely loyal to their crew.",
    "gender": "any",
@@ -1634,7 +1645,8 @@
    "tough survivor",
    "chuunibyou hero",
    "born leader",
-   "haunted veteran"
+   "haunted veteran",
+   "berserker"
   ],
   "Craven": [
    "shrinking violet",
@@ -1679,7 +1691,8 @@
    "mood swinger",
    "curmudgeon",
    "blood knight",
-   "rival"
+   "rival",
+   "berserker"
   ],
   "Humble": [
    "nice guy",
@@ -1744,7 +1757,8 @@
    "blood knight",
    "masochist",
    "spendthrift",
-   "free spirit"
+   "free spirit",
+   "berserker"
   ],
   "Gregarious": [
    "nerd",

@@ -154,7 +154,8 @@ A = [
 ("cloudcuckoolander", ["space case", "the wonka"], "Lives in their own odd world; says baffling things that are sometimes brilliant.", "chaotic", "any", "CHAR", ["Fickle", "Quiet", "Honest"], ["Cynical"]),
 ("chuunibyou", ["delusions of grandeur"], "Grandiose and theatrical; convinced they hold secret powers and a dark destiny.", "chaotic", "any", "CHUNI", ["Zealous", "Proud", "Reckless"], ["Cynical", "Humble"]),
 ("mad scientist", ["genius scientist", "gadgeteer genius", "absent-minded professor"], "Brilliant, obsessive and reckless; would blow up the camp for a breakthrough.", "chaotic", "any", "WSTOCK", ["Reckless", "Diligent", "Zealous"], ["Lazy"]),
-("wild barbarian", ["the berserker", "wild child"], "Wild, loud and untamed; acts on instinct, fights joyfully, and laughs at rules.", "chaotic", "any", "STOCK", ["Reckless", "Lustful", "Honest"], ["Calm", "Craven"]),
+("wild barbarian", ["wild child"], "Wild, loud and untamed; acts on instinct, fights joyfully, and laughs at rules.", "chaotic", "any", "STOCK", ["Reckless", "Lustful", "Honest"], ["Calm", "Craven"]),
+("berserker", ["battle frenzy", "battle-mad warrior"], "Quiet off the field; in a fight a red frenzy takes them, and they swing until nothing stands.", "chaotic", "any", "STOCK", ["Wrathful", "Reckless", "Brave"], ["Calm", "Craven"]),  # D-1103 point 1203
 ("delinquent", ["yankee", "sukeban", "japanese delinquent"], "Rough, cocky and quick with their fists, but fiercely loyal to their crew.", "chaotic", "any", "JP", ["Wrathful", "Kind", "Reckless"], ["Calm", "Craven"]),
 ("loose cannon", ["leeroy jenkins", "fearless fool"], "Impulsive and explosive; acts first and thinks never.", "chaotic", "any", "FLAW", ["Reckless", "Wrathful", "Fickle"], ["Patient", "Calm"]),
 ("mood swinger", ["drama queen"], "Laughing one moment, sobbing or raging the next; every feeling is huge.", "chaotic", "any", "FLAW", ["Fickle", "Wrathful", "Lustful"], ["Calm", "Patient"]),

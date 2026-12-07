@@ -95,6 +95,7 @@ export interface Merc {
   speechExample?: string;  // legacy saves/queued replies; retained until a new pair is generated
   persona?: string;        // D-0339, D-0618: the archetypes and maybe one word ("Tsundere ice queen with a good heart"); optional for older saves
   archetypes?: string[];   // D-0619: the one or two dealt archetypes the Persona took (the AI's, else the first dealt)
+  artArch?: string;        // D-1103 point 1202: the archetype its picture was picked by, fixed at the start (its first archetype when the Persona lands; an edit keeps it)
   /** D-1103 point 1141 (the designer: "thrall disposition (eg obedient, etc, see the thrall table) should be stored and given to ai for
    *  flavor text things", "(and editable as usual)"): a thrall's temperament, one of the thrall table's 20 (D-0861; roster's TEMPERAMENTS),
    *  stored when the captive is made a thrall (its first archetype's), the player's to change; absent: read from the archetype (dispositionOf) */

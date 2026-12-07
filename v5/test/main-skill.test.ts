@@ -26,7 +26,7 @@ describe('the main skill (D-1103 point 1019)', () => {
     const ms = recruits(400);
     let workMainWithCombat = 0;
     for (const m of ms) {
-      expect(m.main).toBe(topSkill(m));
+      expect(m.skills[m.main!]!.star).toBe(m.skills[topSkill(m)!]!.star); // D-1103 point 1200: one of the skills tied at the top star
       expect(mainSkill(m)).toBe(m.main);
       const f = fightMerc(newGame({ seed: 1 }), m, 10);
       if (isBattleSkill(m.main!)) {

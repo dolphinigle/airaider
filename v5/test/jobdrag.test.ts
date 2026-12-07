@@ -8,7 +8,7 @@ import type { GameState } from '../src/engine/types';
 /** A new game on the Base with a Farm, a Library and a Mess Hall, each starting merc in the first building the board lists for
  *  them that no one works yet (a new game starts with no Jobs and the Work Yard alone). */
 const base = (): GameState => {
-  let s = newGame({ seed: 8 }); s.phase = 'plan'; s.screen = { name: 'jobs', from: 'base' }; // D-1103 point 1019: the starters moved (a work main skill rolls no fight): seed 8 (was 6); D-1237: the starters moved again (no wanted Type): seed 6 (was 1); D-1179: the starters moved with the RNG stream (no room wants): seed 1 (was 23); D-1109 moved the starters' deal: a seed whose starters can both swap and be refused
+  let s = newGame({ seed: 19 }); s.phase = 'plan'; s.screen = { name: 'jobs', from: 'base' }; // D-1103 point 1200: the main-skill tie moved the starters: seed 19 (was 8); point 1019: the starters moved (a work main skill rolls no fight): seed 8 (was 6); D-1237: the starters moved again (no wanted Type): seed 6 (was 1); D-1179: the starters moved with the RNG stream (no room wants): seed 1 (was 23); D-1109 moved the starters' deal: a seed whose starters can both swap and be refused
   for (const n of ['Farm', 'Library', 'Mess Hall']) s.base.buildings[n] = makeBuilding(n);
   const used = new Set<string>();
   for (const m of s.roster.mercs) {

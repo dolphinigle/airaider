@@ -5,7 +5,7 @@ import { bedsInfirmary, openBeds } from './unlock-helpers';
 import { choices, newGame, P, step } from '../src/engine';
 import {
   artKey, attrTenths, effLevel, skillXpNeed, captivePrice, marketSale, effLevelText, gainSkillXp, injure, levelStarCap, maxHp, newMerc, newTicket, sellables, sellThing,
-  attackOf, improvisedAttack, improvisedClass, rollBattleSkill, rollCombat, skillLevel, styleOf, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue, bestSkill, starCurve, unitStar, unitTicketStar, unitWorth,
+  attackOf, improvisedAttack, improvisedClass, improvisedSkill, mainSkill, rollBattleSkill, rollCombat, skillLevel, styleOf, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue, bestSkill, starCurve, unitStar, unitTicketStar, unitWorth,
   dealtStar, injuryCap, injuryFee, landingKinds, newInjury, stackedStar,
 } from '../src/engine/roster';
 import { fightMerc } from '../src/engine/fight';
@@ -134,7 +134,7 @@ describe('mercs.md checklist: rolling a merc', () => {
     const share = counts.map(c => c / ms.length), [w0, w1, w2] = P.roster.battleCount.map(w => w / P.roster.battleCount.reduce((a, x) => a + x, 0));
     expect(Math.abs(share[0]! - w0!)).toBeLessThan(0.07); expect(Math.abs(share[1]! - w1!)).toBeLessThan(0.07); expect(Math.abs(share[2]! - w2!)).toBeLessThan(0.06);
     const n = Object.values(cls).reduce((a, x) => a + x, 0);
-    for (const c of ['Melee', 'Ranged', 'Magic', 'Spirit']) expect(cls[c]! / n, c).toBeGreaterThan(0.14); // even, the backgrounds' skews aside
+    for (const c of ['Melee', 'Ranged', 'Magic', 'Spirit']) expect(cls[c]! / n, c).toBeGreaterThan(0.08); // every class turns up, the backgrounds' skews aside (D-1103 point 1200: a tie at the top star is dealt at random, so fewer combat mains; was 0.14)
     for (let seed = 1; seed <= 30; seed++) {
       const f = starters(game(seed))[0]!;
       expect(f.battle.length).toBe(1);
@@ -488,7 +488,7 @@ describe('D-0631: an improvised attack, dealt from the class pools', () => {
     let seen = 0;
     for (let i = 0; i < 80; i++) {
       const m = newMerc(s, { battle: 0 });
-      const b = m.improvised!, sk = bestSkill(m);
+      const b = m.improvised!, sk = improvisedSkill(m); // D-1103 point 1200: its main skill (a tie at the top star dealt at random), not the list's first
       expect(m.battle).toEqual([]);
       expect(b.skill).toBe(improvisedClass(sk));
       expect(CLASS_ABILITIES[b.skill]).toContain(b.ability);
@@ -504,7 +504,7 @@ describe('D-0631: an improvised attack, dealt from the class pools', () => {
       seen |= 1 << BATTLE_SKILLS.indexOf(b.skill);
     }
     expect(seen).toBe(15); // every class turns up
-    const f = newMerc(s, { battle: 1 });
+    const f = Array.from({ length: 20 }, () => newMerc(s, { battle: 1 })).find(x => isBattleSkill(mainSkill(x)!))!; // point 1200: a tie may make a work skill the main
     expect(f.improvised).toBeUndefined();
     expect(attackOf(f)).toBe(f.battle[0]);
   });
@@ -514,8 +514,8 @@ describe('D-0631: an improvised attack, dealt from the class pools', () => {
       const m = newMerc(s, { battle: 0 });
       expect(m.battle).toEqual([]);
       expect(styleOf(m)).toBeUndefined();
-      expect(isBattleSkill(topSkill(m)!)).toBe(false);
-      expect(artKey(m)!.split('/')[1]).toBe(topSkill(m)!.toLowerCase().replace(/[^a-z0-9]+/g, '-'));
+      expect(isBattleSkill(mainSkill(m)!)).toBe(false);
+      expect(artKey(m)!.split('/')[1]).toBe(mainSkill(m)!.toLowerCase().replace(/[^a-z0-9]+/g, '-')); // point 1200: the main skill, a tie dealt at random
     }
   });
 });

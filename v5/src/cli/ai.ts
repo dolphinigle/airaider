@@ -76,7 +76,7 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   x.roster.met.push(m);
   x.ai.requests = [];
   recruitRequest(x, m, false); // the reveal's own hook (roster's reveal calls it the same way)
-  if (m.battle[0]) abilitiesRequest(x, m, m.battle[0]);
+  const atk = m.battle[0] ?? m.improvised; if (atk) abilitiesRequest(x, m, atk); // D-1103 point 1200: a tie at the top star may make Doctor the main skill (an improvised attack)
   // D-1178: a relic revealed from its Unknown (the reveal's own hook, roster's newRelic: rolled, then its relic call)
   newRelic(x, 2, 100, 'Unidentified relic ★★: a bundle of oily hides');
   x.ai.requests.forEach(r => out.set(sampleKey(r), r));

@@ -6,7 +6,7 @@ import mapping from '../../../v6/tools/merc-looks/mapping.json';
 import installed from '../../../v6/tools/merc-looks/installed.json';
 
 export type ArtUnit = Pick<Merc, 'skills' | 'traits'> &
-  Partial<Pick<Merc, 'artSet' | 'heightCm' | 'art' | 'battle' | 'thrall' | 'captive' | 'archetypes'>>;
+  Partial<Pick<Merc, 'artSet' | 'heightCm' | 'art' | 'battle' | 'thrall' | 'captive' | 'archetypes' | 'artArch'>>;
 
 export interface InstalledLook {
   base: string;
@@ -25,7 +25,7 @@ const slug = (value: string): string => value.toLowerCase().replace(/[^a-z0-9]+/
 
 export function sharedLookId(m: ArtUnit): string | undefined {
   if (m.artSet || m.art || m.thrall || m.captive) return undefined;
-  const key = artKey(m), skill = mainSkill(m), primary = archetypeName(m.archetypes?.[0] ?? '');
+  const key = artKey(m), skill = mainSkill(m), primary = archetypeName(m.artArch ?? m.archetypes?.[0] ?? ''); // D-1103 point 1202: the picture's archetype, fixed at the start
   if (!key || !skill || !primary) return undefined;
   return MAP[key.split('/')[0]!]?.[slug(skill)]?.[primary];
 }

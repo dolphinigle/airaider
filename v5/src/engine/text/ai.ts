@@ -29,7 +29,7 @@ import type {
   AbilityMod, AiRequest, Foe, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, RelicMod, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, findUnit, hash, hashPick, voiceExamples } from '../util';
-import { ART_PENDING, avatarTitle, dispositionOf, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, styleOf, topSkill, unitArchetypes } from '../roster';
+import { ART_PENDING, avatarTitle, dispositionOf, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, mainTieKey, styleOf, topSkill, unitArchetypes } from '../roster';
 import { ATOMS, GOALS, QUIRKS, hashDeal } from './atoms';
 import { blurb, tiesAmong } from '../relations';
 import { bossGender, bossWord, questPlace, ticketPrefix } from './index';
@@ -652,7 +652,7 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
   // D-1103 point 1041: the flavor of each own good that stands (the picks may have been kept from before the call)
   if (ok.quartersWhy && m.quarters && !m.captive && !m.thrall) { const have = new Set(Object.values(m.quarters).flat()), w = Object.fromEntries(Object.entries(ok.quartersWhy as Record<string, string>).filter(([g]) => have.has(g))); if (Object.keys(w).length) m.quartersWhy = w; }
   if (typeof ok.persona === 'string') m.persona = ok.persona;
-  if (Array.isArray(ok.archetypes)) m.archetypes = ok.archetypes as string[];
+  if (Array.isArray(ok.archetypes)) { m.archetypes = ok.archetypes as string[]; m.artArch ??= m.archetypes[0]; } // D-1103 point 1202: the picture's archetype, set once
   if (typeof ok.voice === 'string') m.voice = ok.voice; // D-0785
   if (typeof ok.speech === 'string') m.speech = req.quirk ? `${ok.speech.split(';')[0]!.trim() || 'plain'}; ${req.quirk}` : ok.speech; // D-0548: tone words; quirk
   if (Array.isArray(ok.speechExamples)) m.speechExamples = ok.speechExamples as string[];
@@ -682,7 +682,7 @@ function repick(s: GameState, m: Merc, work: SkillName[], battle: BattleSkill[])
   battle.forEach((b, i) => { m.skills[b] = { star: bs[i]!, level: 1, xp: 0 }; });
   // D-0466, D-0472 item 3: a lean's battle skill stays, state and all; D-0585: the higher star fights, each combat skill keeps a style trait
   const leanB = BATTLE_SKILLS.filter(k => m.skills[k] && !battle.includes(k));
-  m.main = topSkill(m, ART_PENDING) ?? undefined; // D-1103 point 1019: the main skill moves with the picks until they land, then stays
+  m.main = topSkill(m, ART_PENDING, mainTieKey(s.seed, m.id)) ?? undefined; // D-1103 points 1019, 1200: the main skill moves with the picks until they land, then stays; a tie at the top star, one at random
   if (!m.main) delete m.main;
   const c = rollCombat(r, m.skills, [...leanB, ...battle], background, m.traits.find(t => t.kind === 'race')?.name ?? '', m, m.main ?? null);
   m.battle = c.battle;

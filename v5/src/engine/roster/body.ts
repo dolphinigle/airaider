@@ -110,7 +110,9 @@ export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEven
       if (!words.length || words.length > 2) return err(ev, 'Give one or two archetypes, comma-separated.');
       const bad = words.filter((_, i) => !names[i]);
       if (bad.length) return err(ev, `No such archetype: ${bad.join(', ')}.`);
-      // the name this unit goes by (the gendered word where the archetype has one), as the recruit deal names it
+      // the name this unit goes by (the gendered word where the archetype has one), as the recruit deal names it; the picture keeps the
+      // archetype it was picked by (D-1103 point 1202, the designer: "changing their archetype should not change their images. image should be set at start only")
+      if (m.archetypes?.[0]) m.artArch ??= m.archetypes[0];
       m.archetypes = [...new Set(names.map(n => { const a = ARCHETYPES.find(x => x.name === n)!; return ((g === 'man' || g === 'woman') && a.words?.[g]) || a.name; }))];
       return info(ev, `${m.name}'s archetype: ${m.archetypes.join(', ')}.`);
     }
