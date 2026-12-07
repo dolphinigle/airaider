@@ -758,3 +758,11 @@ In v6, opening a lootbox (a treasure chest, FT-081) plays a different sound for 
 The designer, verbatim: “for v6 make sure the ai can be toggled in settings which one youd like to activate. for example, maybe some players only want ai for the end of week screen, etc”.
 
 v6's settings list each kind of AI text on its own switch (the end-of-week report and paper, the quest run's lines, recruit greetings and bios, the art redraws, and the rest of the call kinds), so a player can keep AI for some screens and play the others on the stock lines. Each call already falls back to stock text when the AI is off (the preload rule); the switch picks that fallback per kind.
+
+## FT-087 — Offline lines by archetype for every situation (v6)
+
+**Status:** v6 · **Reported:** 2026-12-08
+
+The designer, verbatim: “ad a todo later for v6: for the offline version, we want the comments to all be based on archetype, e.g., add like 50 possible dialogues per archetype or something for each sitaution”.
+
+With the AI off (or its kind switched off, FT-086), every comment a unit makes comes from a written pool per archetype and situation (about 50 lines each): the week's comments, quest lines, reactions to events, level-ups, the way home, greetings. v5 already has two such pools (E-0474's greetings, E-0475's quest remarks), and D-1103 point 1213 makes dealt pools the preferred way; v6 extends them to every situation the stock lines cover today.
