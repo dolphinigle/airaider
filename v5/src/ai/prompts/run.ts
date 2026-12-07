@@ -74,7 +74,7 @@ export function runPrompt(...reqs: RunReq[]): AiPrompt {
     : ex('room "Forest track": fight with bandits', 'won; Isolde went down (injury: cracked rib); Lior hit the foes hardest', 'Lior: Bandits ahead. Swords out.', "Lior: Isolde! Stay down, I've got this. / Isolde: Just a rib. I'm fine.");
   const system = [
     `Write speech bubbles for mercenaries on a fantasy quest${a ? ' that has just played out' : ''}. ${BUBBLE}`,
-    ...(before ? [`intro: ${solo ? 'one bubble' : 'one or two bubbles from different mercs'} as the squad sets out, about the quest itself: the place, the foes, the job or what is odd about it.`] : []),
+    ...(before ? [`intro: ${solo ? 'one bubble' : 'one or two bubbles from different mercs'} as the squad sets out, about the quest itself: the place, the foes, the job or what is worth a remark.`] : []),
     `Each step below says what lay ahead${a ? ', then what happened there' : ''}.${before ? ` before: one bubble as the squad reaches that step, about what lies just ahead, said by someone who does not know yet how it goes, so it gives no hint of what happens there.${check ? ` For a step that needs a skill, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. ${ODDS_LINE} The odds set how sure they sound; how it goes stays unsaid.` : ''}` : ''}`,
     ...(a ? [`after: ${solo ? 'one bubble' : 'one or two bubbles from different mercs,'} said right after that step, about what just happened there to the speaker or a squadmate.${solo ? '' : ' The second may answer or agree with the first, by first name.'} A standout moment is good to remark on. A merc who went down still talks, hurt; a merc who died says nothing after that. After a step that needs a skill, whoever tried it says how it went with that thing, given its odds.`] : []),
     VOICE + (r.party.some(m => m.ties?.length) ? ` ${TIES}` : ''), // D-1159 (D-1103 point 651): the ties sentence, when a merc of the squad has a tie
@@ -85,7 +85,7 @@ export function runPrompt(...reqs: RunReq[]): AiPrompt {
   const user = [
     `Quest: ${r.title}. ${r.hook}`,
     `Place: ${r.place}.${r.weather ? ` Weather: ${r.weather}.` : ''} Foes: ${foeWords(r.foeType)}.`,
-    ...(r.odd ? [`Odd about it: ${r.odd}.`] : []), // D-1103 point 1176 // D-1114: the LOCATION and its one weather
+    ...(r.odd ? [`Worth a remark: ${r.odd}.`] : []), // D-1103 points 1176, 1178 // D-1114: the LOCATION and its one weather
     'Mercs:',
     ...r.party.map(mercLine),
     ...lines,

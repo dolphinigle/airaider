@@ -16,7 +16,7 @@
 import { P } from '../params';
 import { checkOdds, endTalk, ensureDialogue, greetingOf, greetingUtterance, shortUtterance, speaksAfter } from '../quest/dialogue';
 import { endWords, factWords, prizeWords } from '../quest/foresee';
-import { makeFoes } from '../fight';
+import { attackType, makeFoes } from '../fight';
 import { atHome, hazardOf, questDrops, questLocation, roomName, weatherWord } from '../quest/board';
 import { raceLabel } from '../data/content';
 import { foeLook } from '../data/foeLooks';
@@ -141,12 +141,17 @@ export function runRequest(s: GameState, run: Run): void {
  *  (a faction's weird mod, the foes' battle mod), '' when none. */
 const ODD_ELITE: Record<string, string> = { Undying: 'word is the foes there get back up after they fall', Ironclad: 'word is the foes there are armoured like walls',
   Frenzied: 'word is the foes there are half-mad and fast', Herculean: 'word is the foes there hit like giants' };
-function oddWords(q: Quest): string {
+/** D-1103 point 1178 (the designer: "merc should comment if the foes are weak to them or resisting them at ques tstart too (rmb all these
+ *  are optional and randomly dealt by engine to ai)"): a damage type as the thing a merc brings */
+const TYPE_THING: Record<string, string> = { Physical: 'steel', Fire: 'fire', Frost: 'frost', Lightning: 'lightning', Chaos: 'dark magic', Spirit: 'holy light' };
+function oddWords(s: GameState, q: Quest, squad: readonly string[]): string {
   // E-0468-style cold read (Opus, zero context): stat words ("fights weaker", "x2") get copied into the lines, so each odd thing is a
-  // rumour or a client's wish, and only one is dealt (by hash) for the three-to-eight-word intro
-  const w = q.faction?.weird, all = [
+  // rumour or a client's wish, and only one is dealt (by hash) for the three-to-eight-word intro; point 1178: a squad merc's matchup too
+  const w = q.faction?.weird, first = (id: string): string => findUnit(s, id)?.name.split(' ')[0] ?? '';
+  const all = [
     w ? `the client wants it done their way: ${w.kind === 'skill' ? `a merc who fights with ${w.skill} will shine` : `${raceLabel(w.race)} mercs will shine`}, the rest will struggle` : '',
     q.elite ? ODD_ELITE[q.elite] ?? '' : '',
+    ...squad.flatMap(id => { const u = findUnit(s, id), t = u ? attackType(u as Merc) : undefined; return t && q.weak === t ? [`word is the foes there are weak to ${first(id)}'s ${TYPE_THING[t] ?? t}`] : t && q.resist === t ? [`word is the foes there shrug off ${first(id)}'s ${TYPE_THING[t] ?? t}`] : []; }),
   ].filter(Boolean);
   return all.length ? hashPick(`${q.id}:odd`, all) : '';
 }
@@ -190,7 +195,7 @@ function runReq(s: GameState, run: Run, quirk = false): RunReq {
     // E-0468 audit class 8: a raid is fought at the fort (its rooms are the hold's), and the card's due date stays the card's
     title: q.title, hook: q.hook.replace(/ by Y\d+ \w+ \d+/, ''), foeType: q.foeType, place: atHome(q) ? "the company's own fort" : d?.place ?? '', foes: q.foeNames, boss: q.bossName, ...(bossGender(q) ? { bossIs: bossGender(q) } : {}), // FT-074
     ...(q.place && q.place.weather !== 'clear' ? { weather: weatherWord(q.place.weather) } : {}), // D-1114: the one weather, named when not clear
-    ...(oddWords(q) ? { odd: oddWords(q) } : {}), // D-1103 point 1176
+    ...(oddWords(s, q, run.squad) ? { odd: oddWords(s, q, run.squad) } : {}), // D-1103 points 1176, 1178
     // the line before its treasure node (D-1103 point 153: the treasure never speaks), so the indices stay the nodes'; D-1114: each node's
     // room and a hazard's kind, so the lines narrate the room, the curio and what rides on it (D-1103 point 221); D-1156: a check's odds for its goer; D-1103 point 1158: its curio action
     nodes: q.nodes.flatMap((n, i): RunReq['nodes'] => {

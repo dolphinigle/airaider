@@ -86,9 +86,10 @@ describe('D-1103 point 1176: a quick fight and the odd terms', () => {
       if (!run?.foreseen) continue;
       for (const n of run.foreseen.nodes) if (n.quick) { quick++; expect(n.slow).toBeFalsy(); expect(factWords(s, n, run.quest.bossName)).toContain('a short fight'); }
       const r = aiRequests(s).find(x => x.kind === 'run') as RunReq | undefined;
-      if (r?.odd) { odd++; expect(promptFor(callGroups([r]).find(g => g[0]!.kind === 'run')!).user).toContain(`Odd about it: ${r.odd}.`); }
+      if (r?.odd) { odd++; expect(promptFor(callGroups([r]).find(g => g[0]!.kind === 'run')!).user).toContain(`Worth a remark: ${r.odd}.`); }
       if (run.quest.faction?.weird || run.quest.elite) expect(r?.odd ?? '').not.toBe('');
     }
     expect(quick).toBeGreaterThan(0);
+    expect(odd).toBeGreaterThan(0); // D-1103 point 1178: a squad merc's matchup is dealt too
   });
 });
