@@ -734,3 +734,11 @@ Redraw the panoramas that show a line along their top edge (the hold's seasonal 
 The designer, verbatim: "add todo that projectiles need other variations too, e.g., ones for firearms".
 
 The stage's projectiles (`v5/src/web/stage/fx.ts` part 7) are an arrow, a bomb, a magic bolt by element and the cast orb and shards. Add more kinds, firearms first (a muzzle flash and a fast tracer or ball), then the others a merc's or foe's weapon calls for (thrown blades and spears, slings, crossbow bolts), each picked from the attacker's weapon. For v6's stage too.
+
+## FT-084 — A tutorial in v6
+
+**Status:** v6 · **Reported:** 2026-12-07
+
+The designer, verbatim: “add todo: v6 should have a "tutorial"”.
+
+v6 teaches a new player the game as they play it. The design is still open: what it covers (the base and Jobs, the week, the quest board and squad, a fight, the Embassy and factions), and whether it is a guided first stretch of weeks or prompts that fire the first time each screen or feature opens (the unlock-by-clicking upgrades already give each feature a natural first moment).
