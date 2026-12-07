@@ -32,11 +32,16 @@ E-0450 gave each (race and gender, battle skill) seven looks, which came out as 
 - **Drawing** is E-0450's `production.py` with explicit look IDs: `draw-pair.sh` on the Codex subscription (Sol, built-in image tool, transparent), then the cut, the height-and-effects read, the game-size review and the install.
 - **Every image check on Haiku**: `AIRAIDER_VISION=haiku` sends `tools/art_vision.py` reads (the review) to Haiku through the claude CLI, and the v5 cutter's height and effects reads take their own Haiku path; `height.py` and `install.py` accept a Haiku read. Luna stays the default when the variable is unset.
 - The designer's 2026-12-05 stop of E-0450's work-skill queue stays: its pause file is kept as `raw/draws/pause.designer-stop-2026-12-05.json` (the pending order is in `designer-stop-checkpoint.json`), and only explicit cohorts of E-0473 IDs run.
+- **Unattended run**: `tick.py` on an hourly user timer (`airaider-e0473-tick.timer`) commits newly installed rows of `installed.json` to main, waits out a usage-limit pause until the reset time the refusal names, launches `launch.sh` (3 workers, second looks of every style first), retries each held look once from scratch (first attempt kept as `<look>.attempt1`), and disables itself when nothing is left. Any other pause stops it for a person (`raw/tick.log`).
 - Game: `v5/src/unitart/shared.ts` reads a fighter's style row first; an undrawn look falls back to the per-style stock set until it installs.
 
 ## Result
 
-Pilot running.
+**Pilot, 2026-12-07 (four looks, two workers).** Two pairs drew, then the Codex subscription refused the rest: "You’ve hit your usage limit. [...] try again at Dec 10th, 2026 2:27 PM." Of the two drawn:
+- `northerner-man/single-weapon-2`, the Nordic rapier assassin (bara, large bulge, revealing cut): the cut passed, Haiku read the height and effects, and the game-size review passed every field ("Minor: rapier blade is hard to read in attack and windup at game size"). Installed.
+- `elf-woman/fire-magic-2`, the elven ash-veiled pyromancer: held by Haiku's review ("Stray white speck beside the rest-b head (clean fails). idle vs idle-b differ only slightly in staff-arm height, and rest vs rest-b look nearly identical"), the same kind of hold Luna gave E-0450's first attempts. It gets the one retry.
+
+The designer chose to wait for the reset over paying for the OpenAI API (estimated $60–100 for the set). The timer resumes the queue after 14:32 on December 10.
 
 ## Verdict
 

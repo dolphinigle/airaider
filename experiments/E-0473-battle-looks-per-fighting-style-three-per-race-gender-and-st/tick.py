@@ -63,7 +63,7 @@ def publish():
 def limit_reset():
     """The reset time the newest usage-limit refusal named, or None."""
     newest = None
-    for part in RUN.glob('*/*/*-worker.txt'):
+    for part in [*RUN.glob('*/*/*-worker.log'), *RUN.glob('*/*/*-worker.txt')]:
         if part.parent.name.endswith('.attempt1'):
             continue
         match = RESET.search(part.read_text(errors='ignore'))
