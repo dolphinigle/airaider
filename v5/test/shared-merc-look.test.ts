@@ -41,6 +41,14 @@ describe('an installed shared merc look', () => {
     expect(artBase(other)).toBe('img/units/wolfkin-man/bow');
     expect(artBase({ ...unit, archetypes: undefined })).toBe('img/units/wolfkin-man/bow');
   });
+  it('picks a fighter look among the three drawn for its style by archetype (E-0473, D-1103 point 1206)', () => {
+    const style = (name: string) => [...unit.traits, { kind: 'style' as const, name, skill: 'Ranged' as const }];
+    expect(sharedLookId({ ...unit, traits: style('Throwing'), archetypes: ['cynic'] })).toBe('wolfkin-man/ranged-6');
+    expect(sharedLookId({ ...unit, traits: style('Throwing'), archetypes: ['big brother'] })).toBe('wolfkin-man/throwing-3');
+    expect(installedLook({ ...unit, traits: style('Throwing'), archetypes: ['big brother'] })).toBeUndefined(); // not drawn yet: the stock set
+    const brawler = { ...unit, skills: { Melee: { star: 5, level: 1, xp: 0 } }, traits: [...unit.traits, { kind: 'style' as const, name: 'Beast form', skill: 'Melee' as const }] };
+    expect(sharedLookId({ ...brawler, archetypes: ['blunt'] })).toBe('wolfkin-man/natural-weapons-3'); // a beast race's Beast form reads its Natural weapons row
+  });
   it('keeps pinned, captive, thrall and custom art identities', () => {
     expect(artBase({ ...unit, art: 'wolfkin-man/crossbow' })).toBe('img/units/wolfkin-man/crossbow');
     expect(artBase({ ...unit, captive: true })).toBe('img/units/wolfkin-man/thrall-ranged');

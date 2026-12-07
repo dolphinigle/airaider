@@ -15,7 +15,7 @@ from scale_review import LANDMARK_REQUEST, decision, eligible, ruler_board
 from motion import duplicates, sample
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'tools'))
-from art_vision import MODEL, read_luna
+from art_vision import read_luna, vision_model
 
 
 REVIEW_FIELDS = ('identity', 'silhouette', 'ink', 'clean', 'idle', 'walk', 'work', 'rest', 'attack', 'faces', 'kit', 'outfit', 'body_scale', 'grounded')
@@ -165,7 +165,7 @@ hips/groin stay safely covered in every frame)."""
         updated = report_path.with_suffix('.updated')
         updated.write_text(json.dumps(report, indent=2) + '\n')
         updated.replace(report_path)
-    out.write_text(json.dumps({**review, 'ok': ok, 'visual_ok': visual_ok, 'model': MODEL, 'sha256': hashes, 'motion': motion, 'near_duplicates': near_duplicates, 'call': meta}, indent=2) + '\n')
+    out.write_text(json.dumps({**review, 'ok': ok, 'visual_ok': visual_ok, 'model': vision_model(), 'sha256': hashes, 'motion': motion, 'near_duplicates': near_duplicates, 'call': meta}, indent=2) + '\n')
     return 0 if ok else 1
 
 

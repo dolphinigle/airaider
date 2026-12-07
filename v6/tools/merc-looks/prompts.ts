@@ -3,7 +3,7 @@ import { constants, copyFileSync, existsSync, linkSync, mkdirSync, readFileSync,
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { ArtSpec } from '../../../v5/src/unitart/build';
-import { sheetPrompt, splashPrompt } from '../../../v5/src/unitart/prompts';
+import { sheetPrompt, splashPrompt } from './offline-v5-prompts';
 
 const OFFLINE_TEMPLATE = fileURLToPath(new URL(
   '../../../experiments/E-0450-shared-offline-merc-looks-by-race-gender-skill-and-primary-a/t-v76-idle.png', import.meta.url,

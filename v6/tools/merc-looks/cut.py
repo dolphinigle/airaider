@@ -305,7 +305,7 @@ def main():
     except ValueError as error:
         parser.error(str(error))
     os.environ.pop('UNITART_READ', None)
-    os.environ['AIRAIDER_VISION'] = 'luna'
+    os.environ.setdefault('AIRAIDER_VISION', 'luna')  # E-0473: haiku when the producer sets it
     sys.argv[:] = [str(cutter.origin), str(directory), str(spec['height_cm'])]
     if not args.vision:
         sys.argv.append('--no-ai')

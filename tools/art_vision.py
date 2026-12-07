@@ -14,8 +14,44 @@ def use_luna():
     return os.getenv('AIRAIDER_VISION') == 'luna' or bool(os.getenv('CODEX_THREAD_ID'))
 
 
+def vision_model():
+    """E-0473: AIRAIDER_VISION=haiku sends every offline art check to Haiku on the Claude login (the cheap vision rule)."""
+    return 'haiku' if os.getenv('AIRAIDER_VISION') == 'haiku' else MODEL
+
+
+def read_haiku(images, prompt, system, timeout=240, meta=None):
+    """One Haiku read through the claude CLI (stream-json, base64 images, no tools, settings or MCP). Return the answer text."""
+    import base64
+    started = monotonic()
+    kinds = {'.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp'}
+    content = [{'type': 'image', 'source': {'type': 'base64', 'media_type': kinds[Path(p).suffix.lower()],
+                                            'data': base64.b64encode(Path(p).read_bytes()).decode()}} for p in images]
+    message = {'type': 'user', 'message': {'role': 'user', 'content': [*content, {'type': 'text', 'text': prompt}]}}
+    env = {k: v for k, v in os.environ.items() if k not in ('ANTHROPIC_API_KEY', 'OPENAI_API_KEY')}
+    if meta is not None:
+        meta.update(system=system, user=prompt, model='haiku', images=len(images), tokens_in=0, tokens_out=0, ms=0)
+    with tempfile.TemporaryDirectory(prefix='airaider-vision-') as folder:
+        out = subprocess.run(['claude', '-p', '--model', 'haiku', '--input-format', 'stream-json', '--output-format', 'stream-json',
+                              '--verbose', '--tools', '', '--strict-mcp-config', '--disable-slash-commands', '--no-session-persistence',
+                              '--system-prompt', system], input=json.dumps(message) + '\n', capture_output=True, text=True,
+                             cwd=folder, env=env, timeout=timeout)
+    results = [json.loads(line) for line in out.stdout.splitlines() if line.strip().startswith('{')]
+    results = [r for r in results if r.get('type') == 'result']
+    if meta is not None:
+        meta['ms'] = round((monotonic() - started) * 1000)
+    if not results or results[-1].get('is_error') or not results[-1].get('result'):
+        raise RuntimeError(('Haiku read failed: ' + (out.stderr or out.stdout))[-300:])
+    if meta is not None:
+        usage = results[-1].get('usage') or {}
+        meta.update(tokens_in=usage.get('input_tokens', 0), tokens_out=usage.get('output_tokens', 0),
+                    cli_cost_usd=results[-1].get('total_cost_usd', 0))
+    return results[-1]['result']
+
+
 def read_luna(images, prompt, system, timeout=180, meta=None):
     """Read local image paths, in their supplied order. Return the answer text."""
+    if os.getenv('AIRAIDER_VISION') == 'haiku':
+        return read_haiku(images, prompt, system, meta=meta)
     images = [Path(p).resolve(strict=True) for p in images]
     env = os.environ.copy()
     for key in ('OPENAI_API_KEY', 'CODEX_API_KEY', 'OPENAI_BASE_URL'):

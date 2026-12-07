@@ -3,12 +3,13 @@ import math
 
 
 def completed_height_read(read):
-    if read.get('call', {}).get('model') != 'gpt-6-luna' or read.get('error'):
+    model = str(read.get('call', {}).get('model', ''))
+    if not (model == 'gpt-6-luna' or 'haiku' in model) or read.get('error'):  # E-0473: Haiku reads too
         return False
     points = [read.get(key) for key in ('skull_top_read_px', 'feet_bottom_read_px')]
     if any(type(point) not in (int, float) or not math.isfinite(point) for point in points):
         return False
-    if read.get('source') == 'luna':
+    if read.get('source') in ('luna', 'haiku'):
         return True
     # D-1215 uses the measured idle alpha box when a completed ruler reading
     # falls outside the native silhouette. Preserve the reported source.

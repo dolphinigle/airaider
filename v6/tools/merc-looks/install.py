@@ -127,7 +127,7 @@ def generated(look_id, directory, public):
     review = load(directory / 'review.json')
     if not report['checks']['ok'] or not completed_height_read(report['read']):
         raise ValueError('Native canvas checks or Luna height check failed')
-    if (review.get('ok') is not True or review.get('model') != 'gpt-6-luna'
+    if (review.get('ok') is not True or review.get('model') not in ('gpt-6-luna', 'haiku')
         or review.get('body_scale') is not True or review.get('grounded') is not True):
         raise ValueError('Game-size Luna review did not pass')
     spec = load(directory / 'spec.json')
