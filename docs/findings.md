@@ -233,6 +233,7 @@ Rules:
 - **gpt-image-2.5 medium draws flat text-free paper stocks with a calm light middle when the prompt says every decoration stays in a narrow border band; a few come on a near-white or cream surround, cleared by flood-filling the grey-white pixels joined to the edge.** Transparent icon sheets can join two neighbours into one alpha piece; re-cut those cells by the grid. (E-0469)
 - **A list of names asked 'in order' loses its order on a cheap model when an item has its own comma (Haiku read a foe's look 'X, ancestor spirit' as two foes and every later name slid); one schema key an item (f1, f2 ...) keeps every name on its foe.** Written pools (Sonnet once, deduped) replace a per-week flavour call fully: 5185 cards cover every LOCATION's foe types (E-0470)
 - **A new building's full art set (top-view sheet, hold rooms above and below, chibi icons) comes out on one pass by reusing the E-0379/E-0428/E-0430 templates with one new row, on Batch at medium for about $0.06; no re-roll needed** (E-0471)
+- **A foe sheet whose row line the model did not draw is cut at the template's line, through the figures: the cutter reports flag it (lines drawn: null), with no image read.** The Glaive angel and the Nodachi guard lost their legs this way; 2 of 208 E-0433 sets, 3 of 1,469 E-0439 sets have such a line. (E-0472)
 
 ## Doesn't work
 

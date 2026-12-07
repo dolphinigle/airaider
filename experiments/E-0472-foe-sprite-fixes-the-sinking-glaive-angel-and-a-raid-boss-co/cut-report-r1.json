@@ -1,0 +1,398 @@
+{
+ "celestials--frontline-mage": {
+  "type": "Celestials",
+  "cm": 214,
+  "layout": "v76",
+  "rows": 3,
+  "boxes": 10,
+  "scale": 1,
+  "drawn_cm": 214,
+  "row_heights": [
+   339,
+   324,
+   334
+  ],
+  "lines": [
+   {
+    "row_line": [
+     332,
+     337
+    ],
+    "drawn": [
+     339,
+     343
+    ]
+   },
+   {
+    "row_line": [
+     670,
+     675
+    ],
+    "drawn": [
+     668,
+     673
+    ]
+   },
+   {
+    "row": 0,
+    "col_line": [
+     315,
+     320
+    ],
+    "drawn": [
+     316,
+     321
+    ]
+   },
+   {
+    "row": 0,
+    "col_line": [
+     636,
+     641
+    ],
+    "drawn": [
+     637,
+     642
+    ]
+   },
+   {
+    "row": 0,
+    "col_line": [
+     958,
+     963
+    ],
+    "drawn": [
+     958,
+     963
+    ]
+   },
+   {
+    "row": 1,
+    "col_line": [
+     315,
+     320
+    ],
+    "drawn": [
+     316,
+     321
+    ]
+   },
+   {
+    "row": 1,
+    "col_line": [
+     636,
+     641
+    ],
+    "drawn": [
+     637,
+     642
+    ]
+   },
+   {
+    "row": 2,
+    "col_line": [
+     315,
+     320
+    ],
+    "drawn": [
+     316,
+     321
+    ]
+   },
+   {
+    "row": 2,
+    "col_line": [
+     636,
+     641
+    ],
+    "drawn": [
+     637,
+     642
+    ]
+   }
+  ],
+  "lines_matched": 9,
+  "border_cyan_pct": {
+   "top": 1.3,
+   "bottom": 0.9,
+   "left": 1.1,
+   "right": 1.1
+  },
+  "read": {
+   "source": "haiku",
+   "skull_top_px": 80.0,
+   "feet_bottom_px": 335.0,
+   "alpha_top_px": 16,
+   "alpha_bottom_px": 337,
+   "px_per_cm": 1.1916,
+   "why_alpha": null
+  },
+  "cut_scale": 1.9111,
+  "fit_scale": 1.911105007781745,
+  "standing_vs_idle_pct": {
+   "idle-b": 100.0,
+   "cry": 103.4,
+   "windup": 95.7,
+   "cast-windup": 90.7
+  },
+  "canvas_clip": [],
+  "frames": {
+   "idle": {
+    "cell": [
+     0,
+     0,
+     316,
+     339
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 3,
+     "left": 0,
+     "right": 0
+    },
+    "clear": true,
+    "feet_gap_px": 1,
+    "alpha_top": 16,
+    "alpha_bottom": 337,
+    "alpha_height_px": 322,
+    "canvas_edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "idle-b": {
+    "cell": [
+     322,
+     0,
+     637,
+     339
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 6,
+     "left": 0,
+     "right": 0
+    },
+    "clear": true,
+    "feet_gap_px": 1,
+    "alpha_top": 16,
+    "alpha_bottom": 337,
+    "alpha_height_px": 322,
+    "canvas_edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "hurt": {
+    "cell": [
+     643,
+     0,
+     958,
+     339
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 40,
+     "right": 0
+    },
+    "clear": false,
+    "feet_gap_px": 2,
+    "alpha_top": 62,
+    "alpha_bottom": 336,
+    "alpha_height_px": 275,
+    "canvas_edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "cry": {
+    "cell": [
+     964,
+     0,
+     1280,
+     339
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "clear": true,
+    "feet_gap_px": 2,
+    "alpha_top": 4,
+    "alpha_bottom": 336,
+    "alpha_height_px": 333,
+    "canvas_edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "kneel": {
+    "cell": [
+     0,
+     344,
+     316,
+     668
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "clear": true,
+    "feet_gap_px": 2,
+    "alpha_top": 15,
+    "alpha_bottom": 321,
+    "alpha_height_px": 307,
+    "canvas_edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "windup": {
+    "cell": [
+     322,
+     344,
+     637,
+     668
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "clear": true,
+    "feet_gap_px": 2,
+    "alpha_top": 14,
+    "alpha_bottom": 321,
+    "alpha_height_px": 308,
+    "canvas_edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "attack": {
+    "cell": [
+     643,
+     344,
+     1280,
+     668
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "clear": true,
+    "feet_gap_px": 2,
+    "alpha_top": 68,
+    "alpha_bottom": 321,
+    "alpha_height_px": 254,
+    "canvas_edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "corpse": {
+    "cell": [
+     0,
+     674,
+     316,
+     1008
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "clear": true,
+    "feet_gap_px": 3,
+    "alpha_top": 162,
+    "alpha_bottom": 330,
+    "alpha_height_px": 169,
+    "canvas_edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "cast-windup": {
+    "cell": [
+     322,
+     674,
+     637,
+     1008
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 45
+    },
+    "clear": false,
+    "feet_gap_px": 14,
+    "alpha_top": 28,
+    "alpha_bottom": 319,
+    "alpha_height_px": 292,
+    "canvas_edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "cast": {
+    "cell": [
+     643,
+     674,
+     1280,
+     1008
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 52,
+     "right": 0
+    },
+    "clear": false,
+    "feet_gap_px": 12,
+    "alpha_top": 53,
+    "alpha_bottom": 321,
+    "alpha_height_px": 269,
+    "canvas_edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   }
+  },
+  "frames_clear": 7,
+  "notes": [
+   "hurt touches its cell ({'top': 0, 'bottom': 0, 'left': 40, 'right': 0})",
+   "cast-windup touches its cell ({'top': 0, 'bottom': 0, 'left': 0, 'right': 45})",
+   "cast touches its cell ({'top': 0, 'bottom': 0, 'left': 52, 'right': 0})"
+  ]
+ }
+}

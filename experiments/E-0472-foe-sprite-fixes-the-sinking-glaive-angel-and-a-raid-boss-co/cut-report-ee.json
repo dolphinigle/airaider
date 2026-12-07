@@ -1,0 +1,397 @@
+{
+ "eastern-empire--heavyweight": {
+  "type": "Eastern Empire",
+  "cm": 182,
+  "layout": "v76",
+  "rows": 3,
+  "boxes": 10,
+  "scale": 1,
+  "drawn_cm": 182,
+  "row_heights": [
+   380,
+   316,
+   300
+  ],
+  "lines": [
+   {
+    "row_line": [
+     332,
+     337
+    ],
+    "drawn": [
+     380,
+     385
+    ]
+   },
+   {
+    "row_line": [
+     670,
+     675
+    ],
+    "drawn": [
+     702,
+     707
+    ]
+   },
+   {
+    "row": 0,
+    "col_line": [
+     315,
+     320
+    ],
+    "drawn": [
+     316,
+     320
+    ]
+   },
+   {
+    "row": 0,
+    "col_line": [
+     636,
+     641
+    ],
+    "drawn": [
+     637,
+     642
+    ]
+   },
+   {
+    "row": 0,
+    "col_line": [
+     958,
+     963
+    ],
+    "drawn": [
+     958,
+     963
+    ]
+   },
+   {
+    "row": 1,
+    "col_line": [
+     315,
+     320
+    ],
+    "drawn": [
+     316,
+     320
+    ]
+   },
+   {
+    "row": 1,
+    "col_line": [
+     636,
+     641
+    ],
+    "drawn": [
+     637,
+     642
+    ]
+   },
+   {
+    "row": 2,
+    "col_line": [
+     315,
+     320
+    ],
+    "drawn": [
+     316,
+     320
+    ]
+   },
+   {
+    "row": 2,
+    "col_line": [
+     636,
+     641
+    ],
+    "drawn": [
+     637,
+     642
+    ]
+   }
+  ],
+  "lines_matched": 9,
+  "border_cyan_pct": {
+   "top": 1.2,
+   "bottom": 0.9,
+   "left": 1.1,
+   "right": 1.2
+  },
+  "read": {
+   "source": "haiku",
+   "skull_top_px": 90.0,
+   "feet_bottom_px": 375.0,
+   "alpha_top_px": 8,
+   "alpha_bottom_px": 379,
+   "px_per_cm": 1.5659,
+   "why_alpha": null
+  },
+  "cut_scale": 1.4543,
+  "fit_scale": 1.4542900103919325,
+  "standing_vs_idle_pct": {
+   "idle-b": 100.0,
+   "cry": 100.0,
+   "windup": 83.1,
+   "cast-windup": 80.6
+  },
+  "canvas_clip": [],
+  "frames": {
+   "idle": {
+    "cell": [
+     0,
+     0,
+     316,
+     380
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 71,
+     "left": 0,
+     "right": 0
+    },
+    "clear": true,
+    "feet_gap_px": 0,
+    "alpha_top": 8,
+    "alpha_bottom": 379,
+    "alpha_height_px": 372,
+    "canvas_edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "idle-b": {
+    "cell": [
+     321,
+     0,
+     637,
+     380
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 80,
+     "left": 0,
+     "right": 0
+    },
+    "clear": true,
+    "feet_gap_px": 0,
+    "alpha_top": 8,
+    "alpha_bottom": 379,
+    "alpha_height_px": 372,
+    "canvas_edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "hurt": {
+    "cell": [
+     643,
+     0,
+     958,
+     380
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 63,
+     "left": 0,
+     "right": 0
+    },
+    "clear": true,
+    "feet_gap_px": 0,
+    "alpha_top": 92,
+    "alpha_bottom": 379,
+    "alpha_height_px": 288,
+    "canvas_edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "cry": {
+    "cell": [
+     964,
+     0,
+     1280,
+     380
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 93,
+     "left": 0,
+     "right": 0
+    },
+    "clear": true,
+    "feet_gap_px": 0,
+    "alpha_top": 8,
+    "alpha_bottom": 379,
+    "alpha_height_px": 372,
+    "canvas_edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "kneel": {
+    "cell": [
+     0,
+     386,
+     316,
+     702
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 25,
+     "left": 0,
+     "right": 0
+    },
+    "clear": true,
+    "feet_gap_px": 1,
+    "alpha_top": 77,
+    "alpha_bottom": 314,
+    "alpha_height_px": 238,
+    "canvas_edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "windup": {
+    "cell": [
+     321,
+     386,
+     637,
+     702
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 70,
+     "left": 0,
+     "right": 0
+    },
+    "clear": true,
+    "feet_gap_px": 0,
+    "alpha_top": 7,
+    "alpha_bottom": 315,
+    "alpha_height_px": 309,
+    "canvas_edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "attack": {
+    "cell": [
+     643,
+     386,
+     1280,
+     702
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 86,
+     "left": 0,
+     "right": 0
+    },
+    "clear": true,
+    "feet_gap_px": 0,
+    "alpha_top": 51,
+    "alpha_bottom": 315,
+    "alpha_height_px": 265,
+    "canvas_edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "corpse": {
+    "cell": [
+     0,
+     708,
+     316,
+     1008
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "clear": true,
+    "feet_gap_px": 4,
+    "alpha_top": 131,
+    "alpha_bottom": 295,
+    "alpha_height_px": 165,
+    "canvas_edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "cast-windup": {
+    "cell": [
+     321,
+     708,
+     637,
+     1008
+    ],
+    "edges_px": {
+     "top": 12,
+     "bottom": 130,
+     "left": 0,
+     "right": 0
+    },
+    "clear": false,
+    "feet_gap_px": 0,
+    "alpha_top": 0,
+    "alpha_bottom": 299,
+    "alpha_height_px": 300,
+    "canvas_edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "cast": {
+    "cell": [
+     643,
+     708,
+     1280,
+     1008
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 122,
+     "left": 0,
+     "right": 0
+    },
+    "clear": true,
+    "feet_gap_px": 0,
+    "alpha_top": 49,
+    "alpha_bottom": 299,
+    "alpha_height_px": 251,
+    "canvas_edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   }
+  },
+  "frames_clear": 9,
+  "notes": [
+   "cast-windup touches its cell ({'top': 12, 'bottom': 130, 'left': 0, 'right': 0})",
+   "standing frames off the idle height: windup 83.1%, cast-windup 80.6%"
+  ]
+ }
+}

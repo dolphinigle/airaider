@@ -742,3 +742,11 @@ The stage's projectiles (`v5/src/web/stage/fx.ts` part 7) are an arrow, a bomb, 
 The designer, verbatim: “add todo: v6 should have a "tutorial"”.
 
 v6 teaches a new player the game as they play it. The design is still open: what it covers (the base and Jobs, the week, the quest board and squad, a fight, the Embassy and factions), and whether it is a guided first stretch of weeks or prompts that fire the first time each screen or feature opens (the unlock-by-clicking upgrades already give each feature a natural first moment).
+
+## FT-085 — Lootbox opening sounds by star, without spoiling it
+
+**Status:** v6 · **Reported:** 2026-12-07
+
+The designer, verbatim: “add a todo bug: when opening lootbox it should have diffrent sounds effects for 4*, 4.5* and 5*. also the sound should not spoiler it. but yea todo for v6 not actionalbe for v5.”
+
+In v6, opening a lootbox (a treasure chest, FT-081) plays a different sound for a 4★, a 4.5★ and a 5★ find. Each sound starts only as the find is revealed, never during the opening build-up, so the sound does not tell the star before the player sees it. Not for v5.
