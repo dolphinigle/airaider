@@ -543,7 +543,7 @@ const DEFAULT = {
     ["Library",2,"Copying","parchment"], ["Library",3,"Reading Room","books"], ["Library",4,"Arcane Archive","tomes"],
     ["Colosseum",2,"Arena Sand","sand"], ["Colosseum",3,"Armed Bouts","armaments"], ["Colosseum",4,"Beast Fights","beasts"],
     ["Salon",2,"Gaming Tables","games"], ["Salon",3,"Wine Tastings","wine"], ["Salon",4,"Perfumed Rooms","fragrance"],
-    ["Archery Range",2,"Waxed Bowstrings","oil"], ["Archery Range",3,"Quivers and Bracers","buckles"], ["Archery Range",4,"Champions' Mail","armour"],
+    ["Tournament Grounds",2,"Waxed Bowstrings","oil"], ["Tournament Grounds",3,"Quivers and Bracers","buckles"], ["Tournament Grounds",4,"Champions' Mail","armour"],
     ["Museum",2,"Sketches","art"], ["Museum",3,"Talismans","charms"], ["Museum",4,"Portrait Gallery","fine art"],
     ["Garden",2,"Compost","fertilizer"], ["Garden",3,"Statuary","figurines"], ["Garden",4,"Crystal Grotto","gems"],
     ["Zoo",2,"Feeding","meat"], ["Zoo",3,"Enclosures","cages"], ["Zoo",4,"New Stock","beasts"],
@@ -603,7 +603,7 @@ const DEFAULT = {
   const NEED_BLD = {Food: "Mess Hall", Drink: "Tavern", Hygiene: "Bathhouse", Clothing: "Laundry", Medicine: "Infirmary", Entertainment: "Common Room",
     Quarters: "Dormitory", "Thralls' Food": "Thrall Mess", "Thralls' Discipline": "Discipline Yard", "Thralls' Wellbeing": "Captive Yard"};
   const TOG_GROUPS = [
-    ["Prestige", ["Library", "Colosseum", "Salon", "Archery Range", "Museum", "Garden", "Zoo", "Guild Hall"]],
+    ["Prestige", ["Library", "Colosseum", "Salon", "Tournament Grounds", "Museum", "Garden", "Zoo", "Guild Hall"]],
     ["Gatherers", GATHERERS],
     ["Workshops", ["Workshop", "Tailor", "Smithy", "Alchemy Lab", "Apothecary", "Kitchen", "Brewery", "Shrine", LAB, "Scriptorium", "Atelier"]],
     ["Captives", ["Torture Chamber", "Captive Market", "Broker's Hall"]],
@@ -748,7 +748,7 @@ const BLD = [
     ["Library", "settled", [["Librarian", "Lore", 1]], "", null, [], "Prestige spent", "The default company's first Prestige building: owned at the start (point 557)."],
     ["Colosseum", "settled", [["Gladiator", "Melee; thralls only", 1]], "", null, [], "average star of the relics the thralls hold (D-0428; D-1179: was in their cells)", ""],
     ["Salon", "settled", [["Courtier", "Roguery", 1]], "", null, [], "none yet", ""],
-    ["Archery Range", "settled", [["Marksman", "Ranged", 1]], "", null, [], "the company's average level, of 25 (D-1103 point 1189)", "D-1103 point 1191: replaces the Armory (Ranged had no Job; Smithing has its uses); the Armory's goods, its toggles renamed"],
+    ["Tournament Grounds", "settled", [["Marksman", "Ranged", 1]], "", null, [], "the company's average level, of 25 (D-1103 point 1189)", "D-1103 point 1191: replaces the Armory (Ranged had no Job; Smithing has its uses); the Armory's goods, its toggles renamed"],
     ["Museum", "settled", [["Curator", "Artistry", 1]], "", null, [], "average star of the relics in use (a unit that can hold one and holds none counts as zero)", "Displays the company's history."],
     ["Garden", "settled", [["Gardener", "Nature", 1]], "", null, [], "total value of goods produced", ""],
     ["Zoo", "settled", [["Keeper", "Animal Handling", 1]], "", null, [], "none yet", ""],

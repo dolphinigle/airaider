@@ -247,9 +247,9 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     steps: [s('Gallery', 'Paintings in gilt frames.'), s('Exhibition Hall', 'Crowds file past the cases.'), s('Grand Museum', 'Treasures of a hundred campaigns.')],
     items: { Draping: 'Velvet Drapes', Talismans: 'Talismans', 'Jewel Cases': 'Jewel Cases' }, // D-1009: Talismans (charms) replaced Preserving (soap)
   },
-  'Archery Range': { // D-1103 point 1191: replaces the Armory
-    icon: '🏹', gold: 'Finer Targets', role: 'Marksmen shoot at the butts while the gentry watch and wager.', build: 'A straw butt and a chalk line.',
-    steps: [s('Shooting Butts', 'Straw targets in a row.'), s('Archery Lists', 'Pennants and a stand for the gentry.'), s('Royal Range', 'Tournaments the whole realm talks of.')],
+  'Tournament Grounds': { // D-1103 point 1191, 1193: replaces the Armory
+    icon: '🏹', gold: 'Finer Targets', role: 'Marksmen shoot for prizes while the gentry watch and wager.', build: 'A straw butt and a chalk line.',
+    steps: [s('Shooting Field', 'Straw targets in a row.'), s('Tourney Lists', 'Pennants and a stand for the gentry.'), s('Royal Tournament', 'Contests the whole realm talks of.')],
     items: { 'Waxed Bowstrings': 'Waxed Bowstrings', 'Quivers and Bracers': 'Quivers and Bracers', "Champions' Mail": "Champions' Mail" },
   },
   Salon: {
