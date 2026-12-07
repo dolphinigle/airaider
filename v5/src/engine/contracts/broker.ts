@@ -21,7 +21,7 @@ import { P, rowPay } from '../params';
 import { ALL_SKILLS, COMMON_SKILLS, GENDERS, raceWord, type SkillName } from '../data';
 import type { BrokerAsk, BrokerRequest, BrokerState, CaptiveRequest, Choice, ContractsCommand, GameEvent, GameState, Merc, RequestDifficulty } from '../types';
 import { chance, pick, shuffle } from '../rng';
-import { err, idNum, newId, tally } from '../util';
+import { err, hashPick, idNum, newId, tally } from '../util';
 import { activeNodes, buildingEff } from '../base';
 import { TARGET_KINDS } from '../quest/board';
 import { OBEDIENCE, baseLevel, captivePrice, goneCard, lessonWeeksAt, obedienceOf, pensOpen, pickRace, skillXpTo } from '../roster';
@@ -150,10 +150,11 @@ export function dealRequest(s: GameState, d: RequestDifficulty): CaptiveRequest 
   const L = askedLevel(s), levels = askLevels(d, L), skills = shuffle(s.rng, askable(s, d)).slice(0, levels.length);
   const asks: BrokerAsk[] = skills.map((skill, i) => ({ skill, level: levels[i]! }));
   const trait = dealTrait(s, d), askXp = askXpOf(L, asks.map(a => a.level)), budget = requestBudget(s, d, askXp, L);
-  const weeks = askWeeks(L, asks.map(a => a.level)), until = s.week + Math.max(1, Math.ceil(weeks * P.broker.leeway - 1e-9)) - 1;
+  const weeks = askWeeks(L, asks.map(a => a.level)), span = Math.ceil(weeks * P.broker.leeway - 1e-9);
   const half = Math.round(budget * goldShare(d)), odds = difficultyOdds(d); // D-1100: its difficulty's gold share, the rest loot
   const pull = loot(s, budget - half, { odds, gold: goldChance(d), level: L, from: 'contract', lean: brokerTargeting(s) ? s.broker?.lean ?? [] : [] });
   const id = newId(s, 'br'), client = clientOf(s, id);
+  const until = s.week + Math.max(1, span + hashPick(`${s.seed}:${id}:weeks`, [-1, 0, 1])) - 1; // D-1103 point 1172 (the designer: "side quest expiration should be a random -1 0 +1 duration"), by hash
   const r: CaptiveRequest = { id, kind: 'captive', status: 'open', difficulty: d, level: L, asks, trait, askXp, budget, weeks, until, pay: { gold: half + pull.gold, drops: pull.drops }, client, text: '' };
   r.text = `${client} wants a captive with ${requestAskText(r)} by week ${until}: ${requestPayWords(r)}, and its worth over the ask in gold.`;
   return r;

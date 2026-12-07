@@ -507,3 +507,14 @@ describe('E-0068: the auto-player values the office', () => {
 // keep the helpers used so a refactor of them shows here
 void [JOBS];
 void ({} as Skill);
+
+describe('D-1103 point 1172: side quest lengths vary', () => {
+  it('an offer stands P.contracts.weeks ±1 (by hash), and all three lengths come up', () => {
+    const lens = new Set<number>();
+    for (let seed = 1; seed <= 30; seed++) {
+      const { s } = office(seed);
+      for (const o of s.contracts.offers) { const n = o.until! - s.week + 1; expect(Math.abs(n - P.contracts.weeks)).toBeLessThanOrEqual(1); lens.add(n); }
+    }
+    expect([...lens].sort()).toEqual([P.contracts.weeks - 1, P.contracts.weeks, P.contracts.weeks + 1]);
+  });
+});
