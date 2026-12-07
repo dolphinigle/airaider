@@ -198,18 +198,21 @@ export function autoPaint(s: GameState, b: BuildingState, x: Omit<PlanInput, 'go
   let reach = 0, rest = x.workers.reduce((a, w) => a + w.power, 0); // the running sum as D-0549 kept it (the same floats with no gate)
   const leftFor = (g: string): number => { const able = ws.filter(o => meetsGate(o.w, tileGate(b.name, g))); return able.length === ws.length ? rest : able.reduce((a, o) => a + o.left, 0); };
   const keyFor = (g: string): string | undefined => keysCheapFirst(b.name, g).find(k => autoKeyOn(b, k) && (tileRecipe(b.name, k) ?? []).every(i => (stock[i] ?? 0) > EPS));
-  const low = (g: string): boolean => (stock[g] ?? 0) < autoFloor(b, g) - EPS;
+  // D-1103 point 1227 (the designer: "auto tile production doesnt take into account consumption?"): Auto reads a good by the stock left after
+  // a week of its use (last week's, s.base.flows), not the stock alone: the lowest-first order, the lower limit and the make-until target
+  const used = (g: string): number => s.base.flows?.[g]?.used ?? 0, left = (g: string): number => (stock[g] ?? 0) - used(g);
+  const low = (g: string): boolean => left(g) < autoFloor(b, g) - EPS;
   const tiles = b.tiles.map(cur => {
     if (rest <= EPS) return keep(cur);
-    const ok = goods.filter(g => (targets[g] == null || (stock[g] ?? 0) < targets[g]! - EPS) && !!keyFor(g) && leftFor(g) > EPS);
+    const ok = goods.filter(g => (targets[g] == null || left(g) < targets[g]! - EPS) && !!keyFor(g) && leftFor(g) > EPS);
     const urgent = ok.filter(low), pick = urgent.length ? urgent : ok;
-    const g = pick.sort((p, q) => (urgent.length ? autoPrio(b, q) - autoPrio(b, p) : 0) || (stock[p] ?? 0) - (stock[q] ?? 0))[0];
+    const g = pick.sort((p, q) => (urgent.length ? autoPrio(b, q) - autoPrio(b, p) : 0) || left(p) - left(q))[0];
     if (!g) return keep(cur);
     reach++;
     const key = keyFor(g)!, recipe = tileRecipe(b.name, key) ?? [];
     const pf = tileYield(g, x.eff, x.boost?.[g], recipe), tgt = targets[g];
     const sh = (i: string): number => inputUnits(g, recipe, i);
-    const fill = Math.max(0, Math.min(1, leftFor(g), tgt == null ? Infinity : (tgt - (stock[g] ?? 0)) / pf, ...recipe.map(i => (stock[i] ?? 0) / (pf * sh(i)))));
+    const fill = Math.max(0, Math.min(1, leftFor(g), tgt == null ? Infinity : (tgt - left(g)) / pf, ...recipe.map(i => (stock[i] ?? 0) / (pf * sh(i)))));
     let need = fill;
     for (const o of ws) if (need > 1e-9 && meetsGate(o.w, tileGate(b.name, g))) { const take = Math.min(o.left, need); o.left -= take; need -= take; }
     rest -= fill;

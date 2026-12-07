@@ -151,6 +151,16 @@ describe('D-0549: the Auto planner (lowest stock first until the target)', () =>
     expect(reach).toBe(4);
     expect(autoPaint(s, b, { workers: W(3.5), eff: 1, goods: ['wood'] }).tiles).toEqual(['wood', 'wood', 'wood', 'wood', 'wood']);
   });
+  it('D-1103 point 1227: reads a good by the stock left after a week of its use (last week\'s), not the stock alone', () => {
+    const tw = tileYield('wood', 1), tr = tileYield('water', 1);
+    const s = game({ wood: 3 * tw, water: 3 * tr }), b = s.base.buildings['Work Yard']!;
+    b.nodes['yield:water'] = 1;
+    b.tiles = [null, null];
+    s.base.flows = { ...s.base.flows, wood: { made: 0, used: 2.5 * tw }, water: { made: 0, used: 0 } }; // the same stock, wood used fast
+    expect(autoPaint(s, b, { workers: W(1), eff: 1 }).tiles[0]).toBe('wood'); // wood: 3 − 2.5 = 0.5 tiles left after the week, water 3
+    s.base.flows = { ...s.base.flows, wood: { made: 0, used: 0 }, water: { made: 0, used: 2.5 * tr } };
+    expect(autoPaint(s, b, { workers: W(1), eff: 1 }).tiles[0]).toBe('water');
+  });
 });
 
 describe('D-1103 point 1224: each production building\'s own Auto tiles (T2: switch and recipe checklist) and Auto tiles II (T4: lower limits, priorities)', () => {

@@ -129,7 +129,7 @@ function BuildingGoods({ s, b, v, cs, send }: { s: GameState; b: BuildingState; 
   const goods = [...new Set([...v.goods.map(g => g.good), ...[...here.values()].filter(x => x.used > 0.005 || x.short).map(x => x.good)])];
   if (!goods.length) return null;
   const on = autoOn(s, b), lv = autoLevel(b);
-  const note = lv < 1 ? null : `${on ? '🤖 Auto paints the checked tiles, lowest stock first' : '🤖 The checks work once the tiles are on Auto'}${lv >= 2 ? '; below its lower limit a good goes first, the higher priority first' : ''}`;
+  const note = lv < 1 ? null : `${on ? '🤖 Auto paints the checked tiles, the lowest stock after a week of use first' : '🤖 The checks work once the tiles are on Auto'}${lv >= 2 ? '; below its lower limit a good goes first, the higher priority first' : ''}`;
   return (
     <div className={`tl-goods${on ? ' live' : ''} lv${lv}`} data-testid="building-goods">
       {note && <small className="tl-anote" data-testid="auto-note">{note}</small>}
@@ -171,7 +171,7 @@ function FloorStepper({ b, g, cs, send }: { b: BuildingState; g: TileGood; cs: C
   const lo = (re: RegExp): Choice | undefined => cs.find(c => c.cmd.t === 'autoFloor' && c.cmd.building === b.name && c.cmd.good === g.good && re.test(c.id));
   const set = (n: number): void => { if (n >= 0) send({ id: 'autoFloor', label: `${g.good}'s lower limit ${Math.round(n)}`, cmd: { t: 'autoFloor', building: b.name, good: g.good, n: Math.round(n) } }); };
   return <span className="tl-lim" data-testid="auto-floor" data-good={g.good}><Stepper value={g.floor || '–'} minusC={lo(/^lo\d+d$/)} plusC={lo(/^lo\d+$/)} send={send} onEdit={set} why={g.floor ? undefined : 'No lower limit'}
-    tip={['Lower limit', g.floor ? `below ${g.floor} in stock, Auto makes it first` : 'none', 'Tap the number to type one']} /></span>;
+    tip={['Lower limit', g.floor ? `below ${g.floor} left after a week's use, Auto makes it first` : 'none', 'Tap the number to type one']} /></span>;
 }
 
 /** D-1103 point 1224 (Auto tiles II): a good's priority, a tap the next (1 to 3, round to 1; the listed pr<n>), the number with a flag. */
