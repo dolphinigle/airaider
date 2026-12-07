@@ -68,3 +68,13 @@ describe('D-1103 point 1139: fetch quests on the quest board', () => {
     expect(out).toMatch(/SIDE QUESTS[\s\S]*Merc loan/); // point 1166
   });
 });
+
+describe('D-1103 point 1179: a side quest dealt this week is marked NEW', () => {
+  it('an offer and a request carry the week they were dealt; the text board marks this week\'s NEW', () => {
+    const { s } = base();
+    s.contracts.offers[0]!.dealt = s.week; s.broker!.requests[0]!.dealt = s.week - 1;
+    const out = renderScreen({ ...s, screen: { name: 'board' } } as GameState, choices({ ...s, screen: { name: 'board' } } as GameState));
+    expect(out).toMatch(/1\. NEW /);
+    expect(out).not.toMatch(/NEW \[easy/);
+  });
+});

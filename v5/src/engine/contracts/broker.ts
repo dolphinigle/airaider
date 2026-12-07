@@ -155,7 +155,7 @@ export function dealRequest(s: GameState, d: RequestDifficulty): CaptiveRequest 
   const pull = loot(s, budget - half, { odds, gold: goldChance(d), level: L, from: 'contract', lean: brokerTargeting(s) ? s.broker?.lean ?? [] : [] });
   const id = newId(s, 'br'), client = clientOf(s, id);
   const until = s.week + Math.max(1, span + hashPick(`${s.seed}:${id}:weeks`, [-1, 0, 1])) - 1; // D-1103 point 1172 (the designer: "side quest expiration should be a random -1 0 +1 duration"), by hash
-  const r: CaptiveRequest = { id, kind: 'captive', status: 'open', difficulty: d, level: L, asks, trait, askXp, budget, weeks, until, pay: { gold: half + pull.gold, drops: pull.drops }, client, text: '' };
+  const r: CaptiveRequest = { id, dealt: s.week, kind: 'captive', status: 'open', difficulty: d, level: L, asks, trait, askXp, budget, weeks, until, pay: { gold: half + pull.gold, drops: pull.drops }, client, text: '' };
   r.text = `${client} wants a captive with ${requestAskText(r)} by week ${until}: ${requestPayWords(r)}, and its worth over the ask in gold.`;
   return r;
 }
@@ -250,7 +250,7 @@ function captiveLines(s: GameState): string[] {
   else if (!brokerOpen(s)) out.push(`  The ${BROKER} is dark (its Prestige is short): no new requests.`);
   for (const { r, n } of openRequests(s)) {
     const fill = requestMatches(s, r), near = requestNear(s, r);
-    out.push(`  ${n}. [${r.difficulty}, Lv ${r.level}] ${r.client}: ${requestAskText(r)} · pays ${requestPayWords(r)} (the ask ${r.budget} gold at x${Math.round(requestMult(s, r.difficulty) * 100) / 100}) + the captive's worth over the ask · ${requestWeeksLeft(s, r)} week${requestWeeksLeft(s, r) === 1 ? '' : 's'} left (through week ${r.until}; about ${Math.round(r.weeks * 10) / 10} weeks of training)`,
+    out.push(`  ${n}. ${r.dealt === s.week ? 'NEW ' : ''}[${r.difficulty}, Lv ${r.level}] ${r.client}: ${requestAskText(r)} · pays ${requestPayWords(r)} (the ask ${r.budget} gold at x${Math.round(requestMult(s, r.difficulty) * 100) / 100}) + the captive's worth over the ask · ${requestWeeksLeft(s, r)} week${requestWeeksLeft(s, r) === 1 ? '' : 's'} left (through week ${r.until}; about ${Math.round(r.weeks * 10) / 10} weeks of training)`,
       `     ${fill.length ? `Fills it: ${fill.map(c => c.name).join(', ')}.` : near.length ? `Train toward it at the Training Pit: ${near.map(c => c.name).join(', ')}.` : 'No captive here holds every asked skill yet.'}`);
   }
   return out;

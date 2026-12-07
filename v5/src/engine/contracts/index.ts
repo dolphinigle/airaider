@@ -230,6 +230,7 @@ export function dealBoard(s: GameState, ev: GameEvent[]): void {
     const kind = ek.length ? (ek.length > 1 ? pick(s.rng, ek) : ek[0]!) : weighted(s.rng, kinds, k => P.contracts.kindWeights[k]!); // D-1137: an event's kinds at even odds
     const o = kind === 'captive' ? dealCaptiveSale(s, pay, dealt!) : kind === 'relic' ? dealRelicSale(s, pay, dealt!) : kind === 'supply' ? dealSupply(s, pay, dealt) : dealLoan(s, pay, dealt);
     if (o.kind === 'supply') stampPay(s, o, pay.level);
+    o.dealt = s.week; // D-1103 point 1179
     o.until = s.week + P.contracts.weeks - 1 + hashPick(`${s.seed}:${o.id}:weeks`, [-1, 0, 1]); // D-1103 point 1172 (the designer: "side quest expiration should be a random -1 0 +1 duration")
     s.contracts.offers.push(o);
   }

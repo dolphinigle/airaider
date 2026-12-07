@@ -15,7 +15,7 @@ export function offerLines(s: GameState, o: Offer, n: number): string[] {
   return [...offerBody(s, o, n), ...(o.faction ? [`       FACTION ${dealFactionName(o.faction)} · ${broughtBy(o.faction)} · free favour when done: ${favourWords(o.faction)}${o.faction.event ? ' (relation event)' : ''}`] : factionsOpen(s) ? [`       ${NO_FACTION}`] : [])]; // D-1124
 }
 function offerBody(s: GameState, o: Offer, n: number): string[] {
-  const head = `  ${n}. ${KIND[o.kind]}`;
+  const head = `  ${n}. ${o.dealt === s.week && o.status === 'open' ? 'NEW ' : ''}${KIND[o.kind]}`; // D-1103 point 1179
   const state = o.status === 'done' ? ` · DONE: ${o.result ?? ''}` : o.status === 'declined' ? ' · declined' : '';
   if (o.kind === 'supply') {
     const have = s.stock[o.good] ?? 0, per = Math.round(supplyUnit(o.good));

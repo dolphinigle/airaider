@@ -400,7 +400,7 @@ describe('D-0405: the week report, history and screens', () => {
     expect(text).toMatch(/Contracts Office T3/);
     expect(text).toMatch(/every offer pays \+\d+ gold over its worth \(Effectiveness \+\d+%, on target at \+\d+% for Threat Lv \d+\)/);
     expect(text).not.toMatch(/Broker|did no work|No board/);
-    for (let i = 1; i <= 2; i++) expect(text).toMatch(new RegExp(`\\n  ${i}\\. (Supply|Merc loan)`));
+    for (let i = 1; i <= 2; i++) expect(text).toMatch(new RegExp(`\\n  ${i}\\. (NEW )?(Supply|Merc loan)`));
   });
 
   it('the base lists the office door only once it is built; choice ids stay unique on the board screen', () => {

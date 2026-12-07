@@ -12,6 +12,7 @@ export type OfferStatus = 'open' | 'accepted' | 'done' | 'declined';
 
 interface OfferBase {
   id: string;
+  dealt?: number;          // D-1103 point 1179: the week it was dealt (its NEW mark that week)
   kind: OfferKind;
   status: OfferStatus;
   client: string;          // the engine's client name (the AI may rewrite it later; none is asked for yet)
@@ -76,6 +77,7 @@ export interface BrokerAsk { skill: string; level: number }
  */
 export interface CaptiveRequest {
   id: string;
+  dealt?: number;          // D-1103 point 1179: the week it was dealt (its NEW mark that week)
   kind: 'captive';
   status: 'open' | 'done' | 'rerolled';
   difficulty: RequestDifficulty;

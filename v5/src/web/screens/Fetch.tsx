@@ -57,6 +57,7 @@ const Trait = ({ kind, value, of }: { kind: string; value: string; of: string })
 
 /** D-1103 point 1173 (the designer: "side quests should be clickable too, esp things like merc loan so i can pick better"): opens a ticket's pick panel. */
 const OpenTicket = createContext<(key: string) => void>(() => {});
+const WeekNow = createContext(0);
 
 /** The pick panel: every way to fill a side quest (each merc a loan could take, each captive or relic that fills an ask, the delivery), with
  *  what each pays, best first; a loan's merc with its skill level, its XP and the home Job it leaves; Cancel for a loan under way. */
@@ -96,10 +97,12 @@ function Ticket({ f, tag, tagTone, client, source, left, reroll, send, ready, do
   ready: boolean; done?: string; want: ReactNode; pay: ReactNode; fill: ReactNode;
 }) {
   const openTicket = useContext(OpenTicket); // D-1103 point 1173: a click anywhere but a button opens the pick panel
+  const week = useContext(WeekNow), fresh = (f.o ?? f.r)?.dealt === week && (f.o ? f.o.status === 'open' : true); // D-1103 point 1179 (the designer: "for side quests, there should be an eye catching indicator in the quest screen if it just got replaced with a new one")
   return (
     <article className={`fq-card clickable${ready ? ' ready' : ''}${done ? ' done' : ''}`} data-testid="fetch" data-kind={f.o ? f.o.kind : 'request'} data-status={f.o ? f.o.status : 'open'}
       tabIndex={0} role="button" aria-label={`${client}: open to pick`} onClick={e => { if (!(e.target as HTMLElement).closest('button')) openTicket(f.key); }}
       onKeyDown={e => { if (e.key === 'Enter' && e.target === e.currentTarget) openTicket(f.key); }}>
+      {fresh && <span className="fq-new" data-testid="fetch-new" {...tip(['New this week', 'just dealt'])}>NEW</span>}{/* D-1103 point 1179 */}
       <span className="fq-head">
         <span className={`fq-tag${tagTone ? ` ${tagTone}` : ''}`}>{tag}</span>
         <span className="fq-who" data-source={source} {...tip([client, `from the ${source}`], { named: true })}>{client}</span>
@@ -205,7 +208,7 @@ export function FetchStrip({ s, cs, send }: Cs) {
   if (!fs.length) return null;
   const ready = fs.filter(f => fillable(cs, f)).length;
   return (
-    <OpenTicket.Provider value={setOpen}><section className="fq-strip" data-testid="fetch-strip" aria-label="Side quests">
+    <OpenTicket.Provider value={setOpen}><WeekNow.Provider value={s.week}><section className="fq-strip" data-testid="fetch-strip" aria-label="Side quests">
       <span className="fq-title"><span className="fq-tic" aria-hidden="true">📦</span><b>Side quests</b><small>{OFFICE} and {BROKER} asks · no squad</small>
         {ready > 0 && <span className="fq-ready" data-testid="fetch-ready">{ready} ready</span>}</span>
       <span className="fq-list">{fs.map(f => (f.o ? <OfferTicket key={f.key} s={s} cs={cs} send={send} f={f} /> : <RequestTicket key={f.key} s={s} cs={cs} send={send} f={f as Extract<Fetch, { r: BrokerRequest }>} />))}</span>
@@ -213,7 +216,7 @@ export function FetchStrip({ s, cs, send }: Cs) {
       <Modal open={!!picked} onClose={() => setOpen(null)} title={picked ? `${picked.o ? picked.o.client : picked.r!.client}` : ''} icon="📜" testid="fill-modal">
         {picked && <FillPanel s={s} cs={cs} send={send} f={picked} onClose={() => setOpen(null)} />}
       </Modal>
-    </OpenTicket.Provider>
+    </WeekNow.Provider></OpenTicket.Provider>
   );
 }
 
@@ -227,10 +230,11 @@ const tabSum = (fs: Fetch[]): string => {
 export function FetchTab({ s, cs, onOpen }: { s: GameState; cs: Choice[]; onOpen: () => void }) {
   const fs = fetchQuests(s).filter(f => !f.o || f.o.status === 'open');
   if (!fs.length) return null;
+  const fresh = fs.filter(f => (f.o ?? f.r)?.dealt === s.week).length; // D-1103 point 1179
   const ready = fs.filter(f => fillable(cs, f)).length;
   return (
     <button type="button" className="qb-qtab fq-tab" data-testid="fetch-tab" onClick={onOpen} {...tip(['Side quests', `${fs.length} open, ${ready} ready to fill`, 'see them with every quest on the board'], { named: true })}>
-      <span className="fq-tabhead"><span aria-hidden="true">📦</span><b>Side quests</b>{ready > 0 && <span className="fq-ready">{ready} ready</span>}</span>
+      <span className="fq-tabhead"><span aria-hidden="true">📦</span><b>Side quests</b>{fresh > 0 && <span className="fq-new static" data-testid="tab-new">{fresh} NEW</span>}{ready > 0 && <span className="fq-ready">{ready} ready</span>}</span>
       <span className="fq-tabsum">{tabSum(fs)}</span>
       <span className="fq-tabicons">{fs.map(f => <span key={f.key} className={`fq-tabic${fillable(cs, f) ? ' ready' : ''}`}>
         {f.o?.kind === 'supply' ? <GoodIcon good={f.o.good} /> : f.o?.kind === 'loan' ? <span aria-hidden="true">🤝</span> : f.o?.kind === 'relic' ? <TypeIcon type={f.o.relicType} /> : <span aria-hidden="true">⛓</span>}</span>)}</span>

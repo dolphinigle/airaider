@@ -98,3 +98,11 @@
 .fq-rowtext small { color: var(--ink2, #6b5536); }
 .fq-rowgold { display: inline-flex; align-items: center; gap: 3px; font: 800 var(--t-lg) var(--body); color: #6b4a08; }
 .fq-extra { margin: 0; display: flex; gap: var(--s2); justify-content: flex-end; }
+
+/* D-1103 point 1179: a side quest dealt this week: a bright corner tag that pulses a few times */
+.fq-card { position: relative; }
+.fq-new { position: absolute; top: -8px; right: -6px; z-index: 2; padding: 2px 8px; border-radius: 999px; font: 900 var(--t-xs)/1.2 var(--body); letter-spacing: .06em;
+  color: #fff; background: #d9480f; box-shadow: 0 0 0 2px #fff, 0 2px 6px rgba(0, 0, 0, .35); animation: fq-pulse 1.2s ease-in-out 4; }
+@keyframes fq-pulse { 50% { transform: scale(1.18); box-shadow: 0 0 0 2px #fff, 0 0 14px 4px rgba(255, 140, 40, .8); } }
+@media (prefers-reduced-motion: reduce) { .fq-new { animation: none; } }
+.fq-new.static { position: static; margin-left: 6px; animation: none; }
