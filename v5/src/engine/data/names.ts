@@ -247,10 +247,10 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     steps: [s('Gallery', 'Paintings in gilt frames.'), s('Exhibition Hall', 'Crowds file past the cases.'), s('Grand Museum', 'Treasures of a hundred campaigns.')],
     items: { Draping: 'Velvet Drapes', Talismans: 'Talismans', 'Jewel Cases': 'Jewel Cases' }, // D-1009: Talismans (charms) replaced Preserving (soap)
   },
-  Armory: {
-    icon: '🛡️', gold: 'Oiled Racks', role: 'A Quartermaster keeps a hall of arms that impresses guests.', build: 'Racks on the wall.',
-    steps: [s('Arms Room', 'Shields in rows.'), s('Weapon Hall', 'Every blade polished to a mirror.'), s('Hall of Trophies', "Captured banners and a dragon's skull.")],
-    items: { Oiling: 'Oiled Blades', Refitting: 'Refitting', Tempering: 'Tempering' },
+  'Archery Range': { // D-1103 point 1191: replaces the Armory
+    icon: '🏹', gold: 'Finer Targets', role: 'Marksmen shoot at the butts while the gentry watch and wager.', build: 'A straw butt and a chalk line.',
+    steps: [s('Shooting Butts', 'Straw targets in a row.'), s('Archery Lists', 'Pennants and a stand for the gentry.'), s('Royal Range', 'Tournaments the whole realm talks of.')],
+    items: { 'Waxed Bowstrings': 'Waxed Bowstrings', 'Quivers and Bracers': 'Quivers and Bracers', "Champions' Mail": "Champions' Mail" },
   },
   Salon: {
     icon: '🍷', gold: 'Finer Wine', role: 'Courtiers entertain the nobility here.', build: 'Two chairs and a decanter.',

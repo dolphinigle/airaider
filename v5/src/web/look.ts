@@ -28,7 +28,9 @@ export const buildingSlug = (name: string): string => name.toLowerCase().replace
 /** A building's tier panel (D-0317: one 2x2 sheet per building, split by scripts/gen-building-sheets.mjs). A building without
  * art yet fails to load, and BuildingArt shows the mock's patterned placeholder instead. */
 /** A building drawn with another's pictures (D-1136 stand-ins); none today: E-0415 drew the Brewery, Scriptorium and Atelier. */
-const IMG_FROM: Record<string, string> = {};
+/** A building drawn with another's art until its own is made (D-1103 point 1191: the Archery Range wears the Armory's). */
+const IMG_FROM: Record<string, string> = { 'Archery Range': 'Armory' };
+export const artName = (name: string): string => IMG_FROM[name] ?? name;
 export const buildingImg = (name: string, tier: number): string => `img/buildings/${buildingSlug(IMG_FROM[name] ?? name)}-t${tier}.jpg`;
 
 // ------------------------------------------------------------ unit art (D-0327: a fixed set, cut by scripts/cut-unit-sheets.py)

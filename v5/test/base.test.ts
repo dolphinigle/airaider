@@ -778,7 +778,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
       Prison: ['Torture Chamber', 'Thrall Mess', 'Discipline Yard', 'Training Pit'], 'Torture Chamber': ['Captive Yard'], // D-1063
       Farm: ['Tailor', 'Kitchen', 'Brewery', 'Pasture', 'Alchemy Lab', 'Scriptorium'], Kitchen: ['Shrine'], Scriptorium: ['Atelier'], // D-1136: the new workshops
       'Work Yard': ['Hunter\'s Lodge', 'Mage Tower', 'Workshop', 'Mine'], Mine: ['Smithy'], // D-1136: the Smithy follows the Mine (ore); D-1103 point 1169: the Mage Tower the Work Yard (stone)
-      Library: ['Garden', 'Guild Hall', 'Museum', 'Armory', 'Salon', 'Zoo', 'Colosseum'], 'War Room': ['Market'], Inn: ['Training Ground'],
+      Library: ['Garden', 'Guild Hall', 'Museum', 'Archery Range', 'Salon', 'Zoo', 'Colosseum'], 'War Room': ['Market'], Inn: ['Training Ground'],
     };
     for (const [p, kids] of Object.entries(EDGES)) for (const k of kids) expect(parent(k), k).toEqual([p]);
     const roots = RESEARCH.sections.flatMap(x => x.nodes).filter(n => !n.parents.length).map(n => n.id).sort();
@@ -795,7 +795,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
       Library: ['Scribe', 'Lore', 1, [], ['Lamplight:oil', 'Copying:parchment', 'Annals:ink']],
       Colosseum: ['Gladiator', 'Melee', 1, [], ['Cutmen:bandages', 'Armed Bouts:practice weapons', 'Beast Fights:beasts']],
       Salon: ['Courtier', 'Roguery', 1, [], ['Gaming Tables:games', 'Wine Service:wine', 'Perfumed Rooms:fragrance']],
-      Armory: ['Quartermaster', 'Smithing', 1, [], ['Oiling:oil', 'Scouring:soap', 'Refitting:belts and clasps']],
+      'Archery Range': ['Marksman', 'Ranged', 1, [], ['Waxed Bowstrings:oil', 'Quivers and Bracers:buckles', "Champions' Mail:armour"]], // D-1103 point 1189
       Museum: ['Curator', 'Artistry', 1, [], ['Draping:linen', 'Talismans:charms', 'Vitrines:glassware']], // D-1009: Talismans (charms) replaced Preserving (soap)
       Garden: ['Gardener', 'Nature', 1, [], ['Running Water:water', 'Fertilizing:fertilizer', 'Rich Soil:strong fertilizer']],
       Zoo: ['Keeper', 'Animal Handling', 1, [], ['Grazing:vegetables', 'Feeding:meat', 'New Stock:beasts']],
@@ -848,7 +848,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(gh.share).toBeCloseTo(s.roster.mercs.length / endManpower(), 9);
     expect(gh.share + co.share).toBeLessThanOrEqual(1 + 1e-9);
     expect(gh.eff).toBeCloseTo(gh.share * P.prestige.bonusPairEff, 9);
-    for (const name of ['Library', 'Garden', 'Guild Hall', 'Colosseum', 'Museum', 'Salon', 'Zoo', 'Armory']) expect(uniqueBonus(s, name), name).not.toBeNull();
+    for (const name of ['Library', 'Garden', 'Guild Hall', 'Colosseum', 'Museum', 'Salon', 'Zoo', 'Archery Range']) expect(uniqueBonus(s, name), name).not.toBeNull();
   });
   it('P23 (D-0606): buying an upgrade changes Prestige held by nothing; P25 (D-1179): every held relic adds its star once it works; moving it adds none by itself', () => {
     // the relics' source only: a Prestige building's share moves with its own dimming

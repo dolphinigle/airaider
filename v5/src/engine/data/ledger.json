@@ -3085,21 +3085,21 @@
    "good": "fragrance"
   },
   {
-   "building": "Armory",
+   "building": "Archery Range",
    "tier": 2,
-   "label": "Oiling",
+   "label": "Waxed Bowstrings",
    "good": "oil"
   },
   {
-   "building": "Armory",
+   "building": "Archery Range",
    "tier": 3,
-   "label": "Refitting",
+   "label": "Quivers and Bracers",
    "good": "buckles"
   },
   {
-   "building": "Armory",
+   "building": "Archery Range",
    "tier": 4,
-   "label": "Armour Fittings",
+   "label": "Champions' Mail",
    "good": "armour"
   },
   {
@@ -3846,12 +3846,12 @@
   },
   {
    "category": "Prestige",
-   "name": "Armory",
+   "name": "Archery Range",
    "status": "settled",
    "jobs": [
     {
-     "name": "Quartermaster",
-     "skill": "Smithing",
+     "name": "Marksman",
+     "skill": "Ranged",
      "slots": 1,
      "note": ""
     }
@@ -3864,7 +3864,7 @@
    "upgrades": [
     {
      "kind": "toggle",
-     "name": "Oiling",
+     "name": "Waxed Bowstrings",
      "tier": 2,
      "consumes": [
       "oil"
@@ -3872,7 +3872,7 @@
     },
     {
      "kind": "toggle",
-     "name": "Refitting",
+     "name": "Quivers and Bracers",
      "tier": 3,
      "consumes": [
       "buckles"
@@ -3880,15 +3880,15 @@
     },
     {
      "kind": "toggle",
-     "name": "Armour Fittings",
+     "name": "Champions' Mail",
      "tier": 4,
      "consumes": [
       "armour"
      ]
     }
    ],
-   "prestigeBonus": "average star of the relics the mercs hold (was in their rooms)",
-   "note": ""
+   "prestigeBonus": "the company's average level, of 25",
+   "note": " point 1191: replaces the Armory (Ranged had no Job; Smithing has its uses); the Armory's goods, its toggles renamed"
   },
   {
    "category": "Prestige",

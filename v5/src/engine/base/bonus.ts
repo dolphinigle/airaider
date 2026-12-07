@@ -30,7 +30,7 @@ const r1 = (x: number): number => Math.round(x * 10) / 10;
 export const BONUS_WORDS: Record<string, string> = {
   Library: 'the Prestige spent', Garden: 'the kinds of goods made this week', 'Guild Hall': 'the mercs in the company',
   Colosseum: 'the thralls in the company', Museum: 'the Value stars of the relics held', Salon: 'favour with the factions',
-  Zoo: "the company's Morale (or its thralls' Terror, if higher)", Armory: "the company's average level",
+  Zoo: "the company's Morale (or its thralls' Terror, if higher)", 'Archery Range': "the company's average level",
 };
 
 /** A Prestige building's unique bonus now: its share, 0 to 1, the Effectiveness it adds, and what it reads in words. */
@@ -61,7 +61,7 @@ export function uniqueBonus(s: GameState, name: string): BonusRead | null {
       now = te > mo ? `Terror ${Math.round(te * top(P.morale.terrorForLevel))} of ${top(P.morale.terrorForLevel)}` : `Morale ${Math.round(mo * top(P.morale.forLevel))} of ${top(P.morale.forLevel)}`;
       break;
     }
-    case 'Armory': { // the Archery Range to come (D-1103 point 1189): the company's average level against P.prestige.bonusLevel (the designer:
+    case 'Archery Range': { // D-1103 point 1189: the company's average level against P.prestige.bonusLevel (the designer:
       // "average level is good, lets do that. HOWEVER, make the \"cap\" 25 instead." / "remember 20 is a soft cap" / "22 is what a player can
       // reasonably achieve. 23 is pushing it. 24 is basicaly impsosible")
       const a = avg([...s.roster.mercs, ...s.roster.thralls].map(m => m.level)), cap = P.prestige.bonusLevel;

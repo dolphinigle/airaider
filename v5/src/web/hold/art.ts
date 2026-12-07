@@ -8,7 +8,7 @@ import { useEffect, useState } from 'react';
 import type { BuildingState, GameState, Quest } from '../../engine/types';
 import { P, T5_NODE, atHome, rungsPaid, slotOf } from '../../engine/index';
 import type { RoomSpec } from '../stage/stage';
-import { buildingSlug } from '../look';
+import { artName, buildingSlug } from '../look';
 import type { ParticleSource } from '../stage/particle-system';
 import type { Anchor } from './geom';
 
@@ -18,8 +18,8 @@ export const artTier = (b: Pick<BuildingState, 'tier' | 'nodes'>): number => b.t
 export const entranceTier = (s: GameState): number => 1 + P.hold.entranceRungs.filter(k => rungsPaid(s) > k).length;
 /** A key under img/hold (no extension) to its file. */
 export const holdImg = (key: string): string => `img/hold/${key}.webp`;
-export const roomKey = (name: string, below: boolean, tier: number): string => `rooms/${buildingSlug(name)}-${below ? 'below' : 'above'}-t${tier}`;
-export const chibiKey = (name: string, tier: number): string => `chibi/${buildingSlug(name)}-t${tier}`;
+export const roomKey = (name: string, below: boolean, tier: number): string => `rooms/${buildingSlug(artName(name))}-${below ? 'below' : 'above'}-t${tier}`;
+export const chibiKey = (name: string, tier: number): string => `chibi/${buildingSlug(artName(name))}-t${tier}`;
 
 /** The file to show when a key's own is missing (none: hide it). */
 export function fallbackOf(key: string): string | undefined {

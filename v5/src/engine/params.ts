@@ -595,7 +595,7 @@ export const P = {
     // (summed, at most that). The paper counts half of bonusEff on every Prestige worker (derive.mjs keyRow).
     bonusEff: 0.3,
     bonusPairEff: 0.6,
-    bonusLevel: 25,          // D-1103 point 1189: the Archery Range's (now the Armory's) average level at its whole bonus, past the reachable (20 the soft cap, 22 reasonable)
+    bonusLevel: 25,          // D-1103 point 1189: the Archery Range's average level at its whole bonus, past the reachable (20 the soft cap, 22 reasonable)
     // D-0813, D-0815: the overall manpower limit (mercs + base.thrallHousing x thralls) = base + the manpower of every ladder rung paid
     // (ladder.rungs; never falls). `base` is the limit before any rung, the balancer's with the rungs (the key table's Lv 1 manpower is 3;
     // 8 is D-0847's, E-0355: rooms pace the opening, the limit the mid-game).
