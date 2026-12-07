@@ -6,7 +6,7 @@
 // map pin: a fetch quest is filled from home, paid on the spot. Every press is the listed choice the requests screen shows (the engine lists
 // the same ids on the board); the asked-level slider, the loot leans and the Merc loans stay on the requests screen.
 
-import type { ReactNode } from 'react';
+import { createContext, useContext, useState, type ReactNode } from 'react';
 import type { BrokerRequest, Choice, GameState, Offer } from '../../engine/types';
 import { BROKER, OFFICE, captivePrice, sideShown, openRequests, relicOfferMatches, requestMatches, requestMult, requestNear, requestPay, requestShort, requestWeeksLeft, saleMatches, thingPrice } from '../../engine/index';
 import { raceWord } from '../../engine/data';
@@ -15,7 +15,7 @@ import { GoodIcon } from '../GoodIcon';
 import { StarRow } from '../icons';
 import { RelicArt } from '../RelicBits';
 import { ChoiceBtn } from '../ui';
-import { Chip, Gauge, IconBtn, PortraitCard, num, tip } from '../kit';
+import { Chip, Gauge, IconBtn, Modal, PortraitCard, num, tip } from '../kit';
 import { SkillIcon } from '../SkillIcon';
 import { TraitArt } from '../TraitArt';
 import { TypeIcon } from '../TypeIcon';
@@ -55,13 +55,51 @@ const Obedience = ({ level }: { level: number }) => <Chip size="sm" icon="⛓" n
 const Trait = ({ kind, value, of }: { kind: string; value: string; of: string }) =>
   <span className="fq-trait" {...tip([kind === 'race' ? raceWord(value) : value, kind])}><TraitArt kind={of} name={value} /><b>{kind === 'race' ? raceWord(value) : value}</b></span>;
 
+/** D-1103 point 1173 (the designer: "side quests should be clickable too, esp things like merc loan so i can pick better"): opens a ticket's pick panel. */
+const OpenTicket = createContext<(key: string) => void>(() => {});
+
+/** The pick panel: every way to fill a side quest (each merc a loan could take, each captive or relic that fills an ask, the delivery), with
+ *  what each pays, best first; a loan's merc with its skill level, its XP and the home Job it leaves; Cancel for a loan under way. */
+function FillPanel({ s, cs, send, f, onClose }: Cs & { f: Fetch; onClose: () => void }) {
+  const mine = cs.filter(c => (f.o ? (c.cmd.t === 'offer' && c.cmd.offer === f.o.id) : (c.cmd.t === 'brokerFill' && c.cmd.request === f.r!.id)));
+  const extra = f.o ? cs.filter(c => c.id === `cx${f.n}` || c.id === `cd${f.n}`) : cs.filter(c => c.id === `hr${f.n}`);
+  const gold = (c: Choice): number => Number((c.preview as { total?: number; gold?: number } | undefined)?.total ?? (c.preview as { gold?: number } | undefined)?.gold ?? 0);
+  const rows = [...mine].sort((a, b) => gold(b) - gold(a));
+  const o = f.o, r = f.r, loan = o?.kind === 'loan' ? o : undefined;
+  const unitOf = (c: Choice) => { const id = (c.cmd as { unit?: string }).unit; return id ? [...s.roster.mercs, ...s.roster.pens, ...s.roster.thralls].find(m => m.id === id) : undefined; };
+  const relicOf = (c: Choice) => { const id = (c.cmd as { relic?: string }).relic; return id ? s.roster.relics.find(x => x.id === id) : undefined; };
+  const away = loan && loan.status === 'accepted' ? s.roster.mercs.find(m => m.id === loan.unit) : undefined;
+  return (
+    <div className="fq-panel" data-testid="fill-panel">
+      <p className="fq-ask">{(o ?? r)!.text}</p>
+      {loan && <p className="fq-terms"><Chip size="sm" icon={<SkillIcon skill={loan.skill} />} n={`${loan.skill} Lv ${loan.level}+`} tip={[loan.skill, `BASE level ${loan.level} or better`]} /> away the whole week · pays at End week · +{loan.xp} {loan.skill} XP · a higher level pays more</p>}
+      {away && <p className="fq-terms">🤝 {away.name} is away on it this week.</p>}
+      {rows.length ? <ul className="fq-rows">{rows.map(c => {
+        const m = unitOf(c), x = relicOf(c), p = (c.preview ?? {}) as { over?: number; xp?: number; idles?: string[]; cost?: string[]; worth?: number; total?: number; gold?: number };
+        const lv = loan && m ? m.skills[loan.skill as keyof typeof m.skills]?.level : undefined;
+        return <li key={c.id} className="fq-row" data-testid="fill-row" {...tip([c.label])}>
+          <span className="fq-rowpic">{m ? <PortraitCard m={m} size="sm" name={false} tip={[m.name, `🪙 ${num(gold(c))} gold`]} /> : x ? <RelicArt r={x} className="sm" /> : <GoodIcon good={o?.kind === 'supply' ? o.good : ''} />}</span>
+          <span className="fq-rowtext"><b>{m?.name ?? x?.name ?? (o?.kind === 'supply' ? `${o.qty} ${o.good}` : '')}</b>
+            <small>{[lv != null && loan ? `${loan.skill} ${lv}` : null, p.over ? `+${p.over} for its level` : null, p.xp ? `+${p.xp} XP` : null, p.idles?.length ? `leaves ${p.idles.join(', ')}` : null, p.worth != null ? `worth ${p.worth}` : null, ...(p.cost ?? []).filter(x => !/^idles /.test(x))].filter(Boolean).join(' · ')}</small></span>
+          <span className="fq-rowgold" data-testid="fill-gold"><Coin size={20} />{num(gold(c))}</span>
+          <ChoiceBtn c={c} send={c2 => { onClose(); send(c2); }} kind="small go">{loan ? 'Send' : o?.kind === 'supply' ? 'Deliver' : 'Sell'}</ChoiceBtn>
+        </li>;
+      })}</ul> : !away && <p className="fq-terms">Nobody fills it now.</p>}
+      {extra.length > 0 && <p className="fq-extra">{extra.map(c => <ChoiceBtn key={c.id} c={c} send={c2 => { onClose(); send(c2); }} kind="small">{c.id.startsWith('cx') ? 'Cancel the loan' : 'Reroll'}</ChoiceBtn>)}</p>}
+    </div>
+  );
+}
+
 /** The ticket's frame: the tag, the client and its building, the weeks left and the reroll; under them what it wants over what it pays, and the fill beside both. */
 function Ticket({ f, tag, tagTone, client, source, left, reroll, send, ready, done, want, pay, fill }: {
   f: Fetch; tag: ReactNode; tagTone?: string; client: string; source: string; left?: { n: number; tip: string[] }; reroll?: { c: Choice; icon: string }; send: ScreenProps['send'];
   ready: boolean; done?: string; want: ReactNode; pay: ReactNode; fill: ReactNode;
 }) {
+  const openTicket = useContext(OpenTicket); // D-1103 point 1173: a click anywhere but a button opens the pick panel
   return (
-    <article className={`fq-card${ready ? ' ready' : ''}${done ? ' done' : ''}`} data-testid="fetch" data-kind={f.o ? f.o.kind : 'request'} data-status={f.o ? f.o.status : 'open'}>
+    <article className={`fq-card clickable${ready ? ' ready' : ''}${done ? ' done' : ''}`} data-testid="fetch" data-kind={f.o ? f.o.kind : 'request'} data-status={f.o ? f.o.status : 'open'}
+      tabIndex={0} role="button" aria-label={`${client}: open to pick`} onClick={e => { if (!(e.target as HTMLElement).closest('button')) openTicket(f.key); }}
+      onKeyDown={e => { if (e.key === 'Enter' && e.target === e.currentTarget) openTicket(f.key); }}>
       <span className="fq-head">
         <span className={`fq-tag${tagTone ? ` ${tagTone}` : ''}`}>{tag}</span>
         <span className="fq-who" data-source={source} {...tip([client, `from the ${source}`], { named: true })}>{client}</span>
@@ -114,7 +152,7 @@ function OfferTicket({ s, cs, send, f }: Cs & { f: Extract<Fetch, { o: Offer }> 
       want={<Chip size="sm" icon={<SkillIcon skill={o.skill} />} n={`Lv ${o.level}`} tip={[o.skill, `a merc with BASE level ${o.level} or better, away the whole week`]} />}
       pay={<Pay gold={o.pay?.gold ?? o.fee} drops={drops} lines={['Pays at End week', `${o.pay?.gold ?? o.fee} gold and ${o.xp} ${o.skill} XP`, 'a higher level pays more']} />}
       fill={away ? <span className="fq-faces"><PortraitCard m={away} size="xs" name={false} tip={[away.name, 'away on the loan this week']} />{cancel && <ChoiceBtn c={cancel} send={send} kind="small">Cancel</ChoiceBtn>}</span>
-        : cands.length ? <span className="fq-faces">{cands.map(c => { const m = s.roster.mercs.find(x => x.id === (c.cmd as { unit?: string }).unit); return m ? <PortraitCard key={c.id} m={m} size="xs" name={false} c={c} send={send} testid="fetch-loan" tip={[m.name, c.label, 'Tap to send them']} /> : null; })}</span>
+        : cands.length ? <span className="fq-faces">{cands.map(c => { const m = s.roster.mercs.find(x => x.id === (c.cmd as { unit?: string }).unit); return m ? <PortraitCard key={c.id} m={m} size="xs" name={false} c={c} send={send} testid="fetch-loan" tip={[m.name, `🪙 ${num(Number((c.preview as { gold?: number } | undefined)?.gold ?? 0))} gold + ${o.xp} ${o.skill} XP`, 'Tap to send them']} /> : null; })}</span>
         : <Nobody icon="🤝" text="None free" tipLines={['No merc can go', `${o.skill} ${o.level} or better, not on the squad`]} />} />;
   }
   if (o.kind === 'captive') {
@@ -163,15 +201,19 @@ function RequestTicket({ s, cs, send, f }: Cs & { f: Extract<Fetch, { r: BrokerR
 
 /** The fetch quests on the board (no quest picked, or All quests): a written header, then the tickets. */
 export function FetchStrip({ s, cs, send }: Cs) {
-  const fs = fetchQuests(s);
+  const fs = fetchQuests(s), [open, setOpen] = useState<string | null>(null), picked = fs.find(f => f.key === open);
   if (!fs.length) return null;
   const ready = fs.filter(f => fillable(cs, f)).length;
   return (
-    <section className="fq-strip" data-testid="fetch-strip" aria-label="Side quests">
+    <OpenTicket.Provider value={setOpen}><section className="fq-strip" data-testid="fetch-strip" aria-label="Side quests">
       <span className="fq-title"><span className="fq-tic" aria-hidden="true">📦</span><b>Side quests</b><small>{OFFICE} and {BROKER} asks · no squad</small>
         {ready > 0 && <span className="fq-ready" data-testid="fetch-ready">{ready} ready</span>}</span>
       <span className="fq-list">{fs.map(f => (f.o ? <OfferTicket key={f.key} s={s} cs={cs} send={send} f={f} /> : <RequestTicket key={f.key} s={s} cs={cs} send={send} f={f as Extract<Fetch, { r: BrokerRequest }>} />))}</span>
     </section>
+      <Modal open={!!picked} onClose={() => setOpen(null)} title={picked ? `${picked.o ? picked.o.client : picked.r!.client}` : ''} icon="📜" testid="fill-modal">
+        {picked && <FillPanel s={s} cs={cs} send={send} f={picked} onClose={() => setOpen(null)} />}
+      </Modal>
+    </OpenTicket.Provider>
   );
 }
 

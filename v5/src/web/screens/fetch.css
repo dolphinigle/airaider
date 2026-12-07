@@ -84,3 +84,17 @@
    window keeps what is left (a lower floor than without them, so a 1080-tall window still fits) */
 .qb-world.list .qb-cards:has(> .fq-strip) { grid-template-rows: auto auto minmax(72px, 1fr); }
 @media (min-width: 1101px) and (min-height: 600px) { .qb-world.list .qb-cards:has(> .fq-strip) .qb-side .qb-hole { min-height: 72px; } }
+
+/* D-1103 point 1173: a ticket opens its pick panel */
+.fq-card.clickable { cursor: pointer; }
+.fq-card.clickable:hover { box-shadow: 0 0 0 2px var(--gold), var(--sh1); }
+.fq-card.clickable:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.fq-panel { display: grid; gap: var(--s2); min-width: min(560px, 90vw); }
+.fq-ask { margin: 0; font: 600 var(--t-md)/1.3 var(--body); }
+.fq-terms { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; color: var(--ink); }
+.fq-rows { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; max-height: 60vh; overflow: auto; }
+.fq-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; gap: var(--s2); padding: 6px 8px; border-radius: var(--r); background: var(--card); border: 1px solid var(--edge); }
+.fq-rowtext { display: grid; min-width: 0; }
+.fq-rowtext small { color: var(--ink2, #6b5536); }
+.fq-rowgold { display: inline-flex; align-items: center; gap: 3px; font: 800 var(--t-lg) var(--body); color: #6b4a08; }
+.fq-extra { margin: 0; display: flex; gap: var(--s2); justify-content: flex-end; }
