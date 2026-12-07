@@ -27,6 +27,9 @@ const bags = new Map<string, Recording[]>(), lastHold = new Map<string, string>(
 let season: string | null = null, place: string | null = null, combat = false;
 let active: Voice | null = null, voices = new Map<string, Voice>();
 let gap: ReturnType<typeof setTimeout> | undefined;
+// D-1103 point 1163 (the designer: "for base music, if the season havent changed, it should resume from the base music played last
+// time before you go quests"): the home track and where it was when a quest took over, resumed on the way back in the same season.
+let resume: { season: string; track: Recording; time: number } | null = null;
 
 let victoryKey: string | null = null;
 let victoryCue: Recording | null = null;
@@ -88,6 +91,7 @@ function retire(v: Voice) {
 }
 
 function clearScene() {
+  if (active && season && !place && !victoryCue && library.hold.includes(active.track as never)) resume = { season, track: active.track, time: active.media.currentTime };
   clearTimeout(gap);
   gap = undefined;
   for (const v of voices.values()) retire(v);
@@ -124,7 +128,8 @@ function sync() {
     const id = library.routes[place] ?? library.routes[place.split('/')[0]!];
     track = id ? pairs.get(id)?.[combat ? 'battle' : 'exploration'] : undefined;
   } else if (season && !active) {
-    track = nextHold(season);
+    if (resume && resume.season !== season) resume = null;
+    track = resume?.track ?? nextHold(season);
   }
   if (!track) return;
   let v = voices.get(track.id);
@@ -155,7 +160,8 @@ function sync() {
     media.onerror = () => after(15000);
     media.loop = !!place;
     media.src = new URL(`../../../../v6/apps/game/music/audio/${track.id}.ogg`, import.meta.url).href;
-    media.currentTime = track.entry_seconds ?? 0;
+    media.currentTime = resume?.track === track ? resume.time : track.entry_seconds ?? 0;
+    if (resume?.track === track) resume = null;
   }
   active = v;
   clearTimeout(v.park);
