@@ -250,7 +250,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   'Tournament Grounds': { // D-1103 point 1191, 1193: replaces the Armory
     icon: '🏹', gold: 'Finer Targets', role: 'Marksmen shoot for prizes while the gentry watch and wager.', build: 'A straw butt and a chalk line.',
     steps: [s('Shooting Field', 'Straw targets in a row.'), s('Tourney Lists', 'Pennants and a stand for the gentry.'), s('Royal Tournament', 'Contests the whole realm talks of.')],
-    items: { 'Waxed Bowstrings': 'Waxed Bowstrings', 'Quivers and Bracers': 'Quivers and Bracers', "Champions' Mail": "Champions' Mail" },
+    items: { 'Wagering Booths': 'Wagering Booths', 'Steel-Tipped Arrows': 'Steel-Tipped Arrows', "Champions' Mail": "Champions' Mail" },
   },
   Salon: {
     icon: '🍷', gold: 'Finer Wine', role: 'Courtiers entertain the nobility here.', build: 'Two chairs and a decanter.',

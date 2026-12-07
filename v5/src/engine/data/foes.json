@@ -36,33 +36,33 @@
   },
   "cleave": {
    "name": "Cleave",
-   "rule": "the front foe, and the next for half",
+   "rule": "the front foe, and the next for 40",
    "parts": [
     {
      "label": "front",
-     "pct": 80,
-     "worth": 80
+     "pct": 90,
+     "worth": 90
     },
     {
-     "label": "next (counts half)",
+     "label": "next (counts a quarter)",
      "pct": 40,
-     "worth": 20
+     "worth": 10
     }
    ]
   },
   "slowcleave": {
    "name": "Slow Cleave",
-   "rule": "slow: twice the cooldown and the hit; the front foe, and the next for half; 5% more, as Heavy Attack",
+   "rule": "slow: twice the cooldown and the hit; Cleave × 1.05, as Heavy Attack (94.5 + 42, whole 95 + 42)",
    "parts": [
     {
      "label": "front",
-     "pct": 84,
-     "worth": 84
+     "pct": 95,
+     "worth": 95
     },
     {
-     "label": "next (counts half)",
+     "label": "next (counts a quarter)",
      "pct": 42,
-     "worth": 21
+     "worth": 10.5
     }
    ]
   },
@@ -71,8 +71,8 @@
    "rule": "the front two foes",
    "parts": [
     {
-     "label": "each of two (× 1.5)",
-     "pct": 67,
+     "label": "each of two (× 1.25)",
+     "pct": 80,
      "worth": 100
     }
    ]
@@ -82,9 +82,9 @@
    "rule": "every foe",
    "parts": [
     {
-     "label": "each foe (× 2)",
-     "pct": 50,
-     "worth": 100
+     "label": "each foe (× 1.5; the designer's 70)",
+     "pct": 70,
+     "worth": 105
     }
    ]
   },
@@ -93,9 +93,9 @@
    "rule": "slow: twice the cooldown and the hit, every foe; 5% more, as Heavy Attack",
    "parts": [
     {
-     "label": "each foe (× 2)",
-     "pct": 52.5,
-     "worth": 105
+     "label": "each foe (× 1.5): Area Attack × 1.05",
+     "pct": 73.5,
+     "worth": 110.25
     }
    ]
   },
@@ -120,9 +120,9 @@
    "rule": "every foe, each Knocked back 10% of its own cooldown",
    "parts": [
     {
-     "label": "each foe (× 2)",
-     "pct": 36,
-     "worth": 71.5
+     "label": "each foe (× 1.5): 36 × 1.4",
+     "pct": 50.4,
+     "worth": 75.6
     },
     {
      "label": "Knock back 10, all, whiffs 5% (× 100 × 3)",
@@ -152,9 +152,9 @@
    "rule": "every foe, all Weak (deal 15% less) for a cooldown",
    "parts": [
     {
-     "label": "each foe (× 2)",
-     "pct": 30,
-     "worth": 59.5
+     "label": "each foe (× 1.5): 30 × 1.4",
+     "pct": 42,
+     "worth": 63
     },
     {
      "label": "Weak 15, all (× 3), whiffs 10%",
@@ -405,14 +405,14 @@
    "rule": "every foe, the Pure DoT split: a light hit and damage over the next 3 s",
    "parts": [
     {
-     "label": "each foe: now (× 2)",
-     "pct": 10,
-     "worth": 20
+     "label": "each foe: now (× 1.5): 10 × 1.4",
+     "pct": 14,
+     "worth": 21
     },
     {
-     "label": "each foe: DoT 44 (× 2), whiffs 10%",
-     "pct": 44.4,
-     "worth": 80
+     "label": "each foe: DoT 62 (× 1.5): 44.4 × 1.4, whiffs 10%",
+     "pct": 62.2,
+     "worth": 84
     }
    ]
   },

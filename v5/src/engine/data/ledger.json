@@ -3087,14 +3087,14 @@
   {
    "building": "Tournament Grounds",
    "tier": 2,
-   "label": "Waxed Bowstrings",
-   "good": "oil"
+   "label": "Wagering Booths",
+   "good": "games"
   },
   {
    "building": "Tournament Grounds",
    "tier": 3,
-   "label": "Quivers and Bracers",
-   "good": "buckles"
+   "label": "Steel-Tipped Arrows",
+   "good": "steel"
   },
   {
    "building": "Tournament Grounds",
@@ -3864,18 +3864,18 @@
    "upgrades": [
     {
      "kind": "toggle",
-     "name": "Waxed Bowstrings",
+     "name": "Wagering Booths",
      "tier": 2,
      "consumes": [
-      "oil"
+      "games"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Quivers and Bracers",
+     "name": "Steel-Tipped Arrows",
      "tier": 3,
      "consumes": [
-      "buckles"
+      "steel"
      ]
     },
     {
@@ -3888,7 +3888,7 @@
     }
    ],
    "prestigeBonus": "the company's average level, of 25",
-   "note": " point 1191: replaces the Armory (Ranged had no Job; Smithing has its uses); the Armory's goods, its toggles renamed"
+   "note": " point 1191: replaces the Armory (Ranged had no Job; Smithing has its uses); the Armory's goods, its toggles renamed; point 1195: games and steel for oil and buckles"
   },
   {
    "category": "Prestige",

@@ -201,7 +201,7 @@ export const MAGIC_TYPES = ['Fire', 'Frost', 'Lightning', 'Chaos'] as const sati
  */
 export const ABILITY_WORDS: Record<string, string> = {
   attack: 'a steady hit on the front foe', heavy: 'slow, heavy hits on the front foe', quick: 'fast, light hits on the front foe',
-  cleave: 'hits the front foe and the next one for half', slowcleave: 'slow, heavy swings at the front foe and the next one for half',
+  cleave: 'hits the front foe and the next one for less', slowcleave: 'slow, heavy swings at the front foe and the next one for less',
   double: 'hits the front two foes', area: 'hits every foe', slowarea: 'slow, heavy blasts at every foe',
   stun: "hits the front foe and knocks its attack back", areastun: "hits every foe and knocks their attacks back",
   weaken: 'hits the front foe and weakens its hits for a while', areaweak: 'hits every foe and weakens their hits for a while',
