@@ -74,15 +74,13 @@ describe('no record id reaches the player (ui-language.md: plain words)', () => 
 });
 
 describe('the Relic menu\'s state says what is true now (D-0798 item 3, D-1179)', () => {
-  it('before the Reliquary: build it; built: open for the mercs, the thralls from its tier 2', () => {
+  it('before the Reliquary: build it; built: open for the mercs and the thralls (D-1103 point 1228; was the thralls from its tier 2)', () => {
     const s = newGame({ seed: 3 });
     expect(relicMenuState(s)).toMatchObject({ open: false });
     expect(relicMenuState(s).state).toMatch(/^Build the Reliquary/);
     s.base.buildings.Reliquary = makeBuilding('Reliquary');
-    expect(relicMenuState(s)).toMatchObject({ open: true, thralls: false });
-    expect(relicMenuState(s).state).toMatch(/thralls from the Reliquary's tier 2/);
-    s.base.buildings.Reliquary.tier = 2;
     expect(relicMenuState(s)).toMatchObject({ open: true, thralls: true });
+    expect(relicMenuState(s).state).toBe('Every merc and thrall holds one relic.');
   });
 });
 
