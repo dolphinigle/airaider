@@ -92,3 +92,51 @@ describe('the stage', () => {
     expect(Object.keys(dual.glowEm).sort()).toEqual(['main', 'off']);
   });
 });
+
+// D-1103 point 1210: a click on the quest stage outside a fight ends the beat playing now, one beat a click, behind a guard
+describe('the click that skips one beat (D-1103 point 1210)', () => {
+  const stubStage = async (): Promise<import('../src/web/stage/stage').Stage> => {
+    (globalThis as any).requestAnimationFrame ??= () => 0; (globalThis as any).cancelAnimationFrame ??= () => {};
+    const { Stage } = await import('../src/web/stage/stage');
+    const cv = { width: 0, height: 0, getContext: () => ({}), getBoundingClientRect: () => ({ width: 960, height: 540, left: 0, top: 0 }) } as unknown as HTMLCanvasElement;
+    return new Stage(cv);
+  };
+  it('ends the line playing now and only it: the next line then plays its full time', async () => {
+    const st = await stubStage(), done: string[] = [];
+    void st.play([{ t: 'say', actor: 'a', text: 'one', ms: 2400, wait: true }]).then(() => done.push('one'));
+    void st.play([{ t: 'say', actor: 'a', text: 'two', ms: 2400, wait: true }]).then(() => done.push('two'));
+    st.step(0.016); // the first line starts
+    expect(st.beatAt).toBeGreaterThan(0);
+    expect(st.skipOne()).toBe(true);
+    await Promise.resolve();
+    expect(done).toEqual(['one']);
+    expect(st.skipOne()).toBe(false); // the second has not started: a second click in the same frame skips nothing
+    st.step(0.016); // the second line starts
+    for (let i = 0; i < 100; i++) st.step(0.02); // 2 s of its 2.4
+    await Promise.resolve();
+    expect(done).toEqual(['one']);
+    for (let i = 0; i < 30; i++) st.step(0.02);
+    await Promise.resolve();
+    expect(done).toEqual(['one', 'two']);
+  });
+  it('never ends a fight action, nor a beat while the stage is paused', async () => {
+    const st = await stubStage();
+    void st.play([{ t: 'wait', ms: 5000 }]);
+    st.step(0.016);
+    st.paused = true; expect(st.skipOne()).toBe(false);
+    st.paused = false; expect(st.skipOne()).toBe(true);
+    expect(st.skipOne()).toBe(false); // nothing playing
+    (st as any).current = { beat: { t: 'attack', actor: 'x', hits: [] } }; (st as any).run = { done: false, step: () => {}, finish: () => {} };
+    expect(st.skipOne()).toBe(false);
+  });
+  it('guards against double clicks and unseen beats: none within SKIP_GUARD_MS of a skip or of a beat starting, none in a fight or a hold', async () => {
+    const { maySkip, SKIP_GUARD_MS: G } = await import('../src/web/quest/skip');
+    const base = { now: 10_000, beatAt: 0, skipAt: 0, fighting: false, held: false };
+    expect(maySkip(base)).toBe(true);
+    expect(maySkip({ ...base, skipAt: base.now - 150 })).toBe(false); // a double click's second click
+    expect(maySkip({ ...base, beatAt: base.now - (G - 1) })).toBe(false); // the line that just appeared
+    expect(maySkip({ ...base, beatAt: base.now - G, skipAt: base.now - G })).toBe(true);
+    expect(maySkip({ ...base, fighting: true })).toBe(false);
+    expect(maySkip({ ...base, held: true })).toBe(false);
+  });
+});

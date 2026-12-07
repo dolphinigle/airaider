@@ -11,12 +11,14 @@
 //   - a battle item taking effect: its icon and name popped big over its carrier (D-1119); each merc's packed item on its card in the strip;
 //   - speed tabs (2× by default, remembered), Pause (or the space bar), Skip (plays none, jumps to the result), Auto or a click before
 //     fights and claims (point 182), Low/Medium/High graphics (point 195), the log (the text UI's lines);
-//   - a click on a foe pauses and opens its card (RunFoe.tsx; the designer 2026-12-04): its stats and splash; closing it plays on.
+//   - a click on a foe pauses and opens its card (RunFoe.tsx; the designer 2026-12-04): its stats and splash; closing it plays on;
+//   - a click anywhere else on the stage outside a fight ends the beat playing now (D-1103 point 1210, quest/skip.ts): a line closes, a
+//     walk, a check or the loot jumps to its end; one beat a click, none within SKIP_GUARD_MS of the last skip or of a beat starting.
 // No result card after each fight (point 186): the full stats show once, on the reward screen.
 
 import { seasonAt } from '../../engine/calendar';
 import { setQuestCombat, setVictoryMusic } from '../audio/music';
-import { memo, useEffect, useRef, useState, type CSSProperties } from 'react';
+import { memo, useEffect, useRef, useState, type CSSProperties, type MouseEvent as ClickEvent } from 'react';
 import type { Foe, GameState, Merc, Run as RunT } from '../../engine/types';
 import { BATTLE_ITEM, itemGlyph, typeLabel } from '../../engine/data';
 import { aiRequests, checkPreview, checkStakeText, choices, downCostText, dropWords, nextFight, placeText, restClear } from '../../engine/index';
@@ -34,6 +36,7 @@ import { chimeOf, newMemo, nodeHour, nodeRoom, planNode, questAssets, type BossV
 import { NowPlaying } from '../sound';
 import { stageSound } from '../quest/sound';
 import { GFX, loadGfx } from '../stage/quality';
+import { NO_SKIP, maySkip } from '../quest/skip';
 import './run.css';
 
 const BOSS_MS = 3200, CUTIN_MS = 720, END_MS = 2600;
@@ -169,7 +172,9 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
   const seq = useRef(1);
   const carded = !!card.openId || !!foeId; // a unit's or a foe's card holds the run
   // the play clock: every wait of the overlays runs on it (scaled by the speed, held while paused, at once under Skip)
-  const ctl = useRef({ ms: 0, frame: 0, speed: prefs.speed as number, paused: false, all: false, auto, waits: [] as { at: number; ok: () => void }[], gate: null as (() => void) | null, boss: null as (() => void) | null });
+  const ctl = useRef({ ms: 0, frame: 0, speed: prefs.speed as number, paused: false, all: false, auto, waits: [] as { at: number; ok: () => void }[], gate: null as (() => void) | null, boss: null as (() => void) | null,
+    // D-1103 point 1210: a click's skip of one overlay beat (rush: its waits end at once), the fight flag, when an overlay beat started and the last skip
+    rush: false, fighting: false, beatAt: 0, skipAt: 0 });
   const c0 = ctl.current;
   c0.speed = prefs.speed; c0.paused = paused || carded || !!gate; c0.auto = auto;
   useEffect(() => { const st = stageRef.current; if (st) { st.speed = prefs.speed; st.paused = paused || carded; } }, [prefs.speed, paused, carded]);
@@ -222,7 +227,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
     Object.assign(el.style, { left: `${from.x - size / 2}px`, top: `${from.y - size / 2}px`, width: `${size}px`, height: `${size}px` });
     fx.appendChild(el);
     const dx = r.left + r.width / 2 - from.x, dy = r.top + r.height / 2 - from.y;
-    const a = el.animate([{ transform: 'translate(0, 0) scale(1)', opacity: 1 }, { transform: `translate(${dx * 0.5}px, ${dy * 0.5 - 60}px) scale(.9)`, opacity: 1, offset: 0.5 }, { transform: `translate(${dx}px, ${dy}px) scale(.45)`, opacity: 0.2 }], { duration: real(ms), easing: 'cubic-bezier(.5,0,.6,1)' });
+    const a = el.animate([{ transform: 'translate(0, 0) scale(1)', opacity: 1 }, { transform: `translate(${dx * 0.5}px, ${dy * 0.5 - 60}px) scale(.9)`, opacity: 1, offset: 0.5 }, { transform: `translate(${dx}px, ${dy}px) scale(.45)`, opacity: 0.2 }], { duration: ctl.current.rush ? 0 : real(ms), easing: 'cubic-bezier(.5,0,.6,1)' });
     a.onfinish = () => { el.remove(); ok(); };
   });
   /** D-1119: a battle item taking effect: its icon and name, big over its carrier, and what it did (the item pop, bigger than a number) */
@@ -269,7 +274,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
       requestAnimationFrame(frame);
     };
     requestAnimationFrame(frame);
-    const sleep = (ms: number): Promise<void> => new Promise(ok => { if (c.all || ms <= 0) return ok(); c.waits.push({ at: c.ms + ms, ok }); });
+    const sleep = (ms: number): Promise<void> => new Promise(ok => { if (c.all || c.rush || ms <= 0) return ok(); c.waits.push({ at: c.ms + ms, ok }); });
     const say = (text: string, cls?: string): void => { if (text) setLog(l => [...l.slice(-120), { key: seq.current++, text, ...(cls ? { cls } : {}) }]); };
 
     /** loot pops from its source by kind (point 177), holds to be read, then flies into the bag, which bumps; a chime by rarity */
@@ -309,6 +314,10 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
       c.gate = () => { c.gate = null; setGate(null); ok(); };
     });
     const runUi = async (u: UiStep): Promise<void> => {
+      c.rush = false; c.beatAt = performance.now();
+      try { await uiStep(u); } finally { c.rush = false; }
+    };
+    const uiStep = async (u: UiStep): Promise<void> => {
       switch (u.t) {
         case 'at':
           setQuestCombat(run0?.quest.nodes[u.node]?.kind === 'fight');
@@ -336,7 +345,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
         }
         case 'cutin': { const key = seq.current++; setCut({ actor: u.actor, move: u.move, el: u.el, key }); stageSound({ name: 'cutin', kind: 'once' }); await sleep(CUTIN_MS); setCut(x => (x?.key === key ? null : x)); break; }
         case 'sound': stageSound({ name: u.name, kind: 'once', ...(u.volume != null ? { volume: u.volume } : {}) }); break;
-        case 'fight': setFighting(u.on); break;
+        case 'fight': c.fighting = u.on; setFighting(u.on); break;
         case 'victory': if (run0) setVictoryMusic(run0.quest.id, seasonAt(live.current, live.current.week).name.toLowerCase()); break;
         case 'end': setBanner(u.result === 'win' ? 'Quest complete' : u.result === 'retreat' ? 'The squad pulls back' : u.result === 'wipe' ? 'Wiped out' : 'Quest failed'); break;
       }
@@ -411,6 +420,21 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
   const top = Math.max(1, ...Object.values(meter));
   const about = [q.title, `${cap(q.difficulty)} · level ${q.level} · ${q.foeType}`, q.place ? placeText(q) : null, q.weak ? `weak to ${typeLabel(q.weak)}, resists ${typeLabel(q.resist)}` : null];
   const cutMerc = cut ? mercs.find(m => m.id === cut.actor) : undefined;
+  /** D-1103 point 1210: a click on the stage outside a fight ends the beat playing now (the stage's, else the overlay's: the check panel's
+   *  close, the loot flying to the bag), one beat a click, behind the guard (quest/skip.ts). In Click mode the same click answers the
+   *  click before a fight or a claim, as its button and Enter do. The boss's intro closes on its own click. */
+  const skipOne = (e: ClickEvent): void => {
+    const c = ctl.current, st = stageRef.current, t = e.target as Element | null, now = performance.now();
+    if (!st || !t || !rootRef.current?.contains(t) || t.closest(NO_SKIP)) return;
+    const held = paused || carded || ended || c.all || !!c.boss;
+    if (!maySkip({ now, beatAt: Math.max(c.beatAt, st.beatAt), skipAt: c.skipAt, fighting: c.fighting, held })) return;
+    if (c.gate) { c.skipAt = now; c.gate(); return; }
+    if (st.skipOne()) { c.skipAt = now; return; }
+    if (st.busy || !c.waits.length) return; // the stage between two beats, or nothing timed playing
+    c.rush = true; c.skipAt = now;
+    for (const w of c.waits.splice(0)) w.ok();
+    for (const a of fxRef.current?.getAnimations({ subtree: true }) ?? []) if (((a.effect as KeyframeEffect | null)?.target as Element | null)?.classList.contains('qp-fly')) a.finish();
+  };
   const skip = (): void => { const c = ctl.current; c.all = true; setFighting(false); stageRef.current?.skip(); c.gate?.(); c.boss?.(); for (const w of c.waits.splice(0)) w.ok(); setCheck(null); setBoss(null); setCut(null); };
   const style = { ['--spd' as string]: prefs.speed } as CSSProperties;
   /** the foe on the stage under a page point (its figure's box from its head and ground points), or null */
@@ -435,7 +459,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
   const shownFoe = foeId ? foesRef.current.get(foeId) ?? null : null;
   return (
     <section ref={rootRef} className={`qp${paused || carded ? ' paused' : ''}${fighting ? ' fighting' : ''}`} data-testid="run-stage" style={style}
-      onClick={e => { const st = stageRef.current; if (!st || e.target !== st.cv) return; const id = foeAt(e.clientX, e.clientY); if (id) setFoeId(id); }}
+      onClick={e => { const st = stageRef.current, id = st && e.target === st.cv ? foeAt(e.clientX, e.clientY) : null; if (id) setFoeId(id); else skipOne(e); }}
       onMouseMove={e => { const st = stageRef.current; if (st && e.target === st.cv) st.cv.style.cursor = foeAt(e.clientX, e.clientY) ? 'pointer' : ''; }}>
       <StageView className="qp-canvas" quality={quality} onReady={st => { stageRef.current = st; st.speed = ctl.current.speed; (window as unknown as { __stage?: Stage }).__stage = st; /* scripts read it, as on the dev page */ }} onSound={stageSound} onCue={onCue} style={{ width: '100%', height: '100%', aspectRatio: 'auto' }} />
       <div className="qp-top on-dark" data-testid="run-top">
@@ -449,7 +473,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
           {(q.weak || q.resist || q.mods.length > 0) && <span className="qp-traits" data-testid="run-traits"><TypeChips q={q} /><ModChips q={q} /></span>}
           {!ended && <Odds s={view} />}
           <span data-testid="run-speed"><Tabs items={speeds} value={String(prefs.speed)} onChange={k => setPrefs(p => ({ ...p, speed: Number(k) as 1 | 2 | 4 }))} /></span>
-          <button type="button" className={`btn small${auto ? ' on' : ''}`} data-testid="run-auto" aria-pressed={auto} {...tip([auto ? 'Auto: on' : 'Auto: off', auto ? 'The quest plays on its own' : 'A click before each fight and each claim'], { named: true })} onClick={e => { setPrefs(p => ({ ...p, auto: !auto })); e.currentTarget.blur(); }}>{auto ? '⟳ Auto' : '☝ Click'}</button>
+          <button type="button" className={`btn small${auto ? ' on' : ''}`} data-testid="run-auto" aria-pressed={auto} {...tip([auto ? 'Auto: on' : 'Auto: off', auto ? 'The quest plays on its own' : 'A click on the screen before each fight and each claim'], { named: true })} onClick={e => { setPrefs(p => ({ ...p, auto: !auto })); e.currentTarget.blur(); }}>{auto ? '⟳ Auto' : '☝ Click'}</button>
           <button type="button" className="btn small" data-testid="run-pause" aria-pressed={paused} disabled={ended} {...tip([paused ? 'Resume' : 'Pause', 'or press the space bar'], { named: true })} onClick={e => { setPaused(p => !p); e.currentTarget.blur(); }}>{paused ? '▶ Resume' : '⏸ Pause'}</button>
           {/* D-1101 point 2: Skip waits on the end-of-week report's AI call; with the AI off it never waits */}
           <button type="button" className="btn small" data-testid="run-skip" data-prep={reportWriting == null ? 'off' : reportWriting ? 'writing' : 'ready'} disabled={ended || !!reportWriting}

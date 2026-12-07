@@ -165,13 +165,24 @@ export class Stage implements BeatHost {
     while (this.queue.length) { const q = this.queue.shift()!; const r = this.runner(q.beat); r.finish(); q.resolve?.(); }
     this.fx.clear();
   }
+  /** D-1103 point 1210 (the designer: "in quest, clicking the screen on non cobat scene should allow players to "skip""): ends the beat
+   *  playing now, at once in its end state (a line closes, a walk or a check jumps to its end), and only that one: the next starts on
+   *  the next frame. Never a fight action, never a beat still loading its art, never while paused. True when it ended one. */
+  skipOne(): boolean {
+    const r = this.run, cur = this.current;
+    if (!r || !cur || r.done || this.waiting || this.paused || cur.beat.t === 'attack') return false;
+    r.finish(); this.run = null; this.current = null; cur.resolve?.();
+    return true;
+  }
+  /** When the beat playing now started (performance.now() ms): the quest player's click guard reads it (point 1210). */
+  beatAt = 0;
   get busy(): boolean { return !!this.run || this.queue.length > 0; }
-  private current: { resolve?: () => void } | null = null;
+  private current: { beat: StageBeat; resolve?: () => void } | null = null;
   private advance(dt: number): void {
     if (this.waiting) return;
     if (!this.run) {
       const next = this.queue.shift(); if (!next) return;
-      this.current = next; this.run = this.runner(next.beat);
+      this.current = next; this.run = this.runner(next.beat); this.beatAt = performance.now();
       if (this.run.ready) { this.waiting = true; this.run.ready.then(() => { this.waiting = false; }, () => { this.waiting = false; }); return; }
     }
     this.run.step(dt);
@@ -310,7 +321,8 @@ export class Stage implements BeatHost {
         if (phase === 3 && t > 0.9) { phase = 4; a.force = null; step = this.walkTo(a, home, 600); }
         if (phase === 4 && step!(dt)) r.done = true;
       },
-      finish: () => { if (phase < 3) { if (b.pass) cu?.open(); } a.force = null; a.onFrame = this.stepHook; a.loop = { roles: ['idle', 'idle-b'], ms: 520 }; a.x = home; a.f = 1; if (cu) { cu.openT = 1; cu.flashT = 0; cu.shake = 0; } r.done = true; } };
+      // a skipped check still shows its roll and result on the panel (point 1210: a click jumps it to its end); Skip all ignores the cues
+      finish: () => { if (phase < 2) this.cue('check-roll', { actor: a.id, pass: b.pass }); if (phase < 3) { this.cue('check-result', { actor: a.id, pass: b.pass }); if (b.pass) cu?.open(); } a.force = null; a.onFrame = this.stepHook; a.loop = { roles: ['idle', 'idle-b'], ms: 520 }; a.x = home; a.f = 1; if (cu) { cu.openT = 1; cu.flashT = 0; cu.shake = 0; } r.done = true; } };
     return r;
   }
   private attackRunner(b: Extract<StageBeat, { t: 'attack' }>): Runner {
