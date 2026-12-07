@@ -142,7 +142,7 @@ export class Actor {
   S: Sheet; fh: number; k: number; gx0: number; H: number;
   force: string | null = null; loop: { roles: string[]; ms: number } = { roles: ['idle', 'idle-b'], ms: 520 }; lt = Math.random() * 500; role = 'idle';
   lunge = 0; kb = 0; punch = 0; jolt = 0; alpha = 1; // punch: a short size punch on its own attack or hit (D-1103 point 316); jolt: its own shake on them (point 322); both decay in step
-   flash = 0; rime = 0; wash = -1; ghost = false; bubble = 0; crack = 0; markStamp: number | undefined; dead = false; back = 0; slot: number | undefined; facing: 1 | -1 | undefined; at: number | undefined; // facing: which way it turns once in place (point 309); at: its own spot as a share of the stage width (the homecoming spreads the squad, point 308)
+   flash = 0; rime = 0; wash = -1; ghost = false; bubble = 0; crack = 0; wardT = -9; lastShield = 0; markStamp: number | undefined; dead = false; back = 0; slot: number | undefined; facing: 1 | -1 | undefined; at: number | undefined; // facing: which way it turns once in place (point 309); at: its own spot as a share of the stage width (the homecoming spreads the squad, point 308)
   st: Status = { dot: null, stun: false, weak: false, mark: false, glow: null, look: 'aura', aura: null, ring: null, sources: true, breath: false };
   em: Record<string, Emitters> = {}; anc: Record<string, any> = {}; dotEm: Emitters | null = null; dotEl: Element | null = null; glowEm: Record<string, Emitters> = {}; glowEl: Element | null = null; breathEm: Emitters | null = null;
   tick = 0; t = 0; glowA = 0;
@@ -318,6 +318,29 @@ export class Actor {
     }
     if (this.st.mark) this.drawBrand(ctx, head[0], head[1] - fh * 0.2, fh * 0.07, 1);
     else if (this.markStamp !== undefined && this.markStamp < 1) { const k = easeOut(clamp(this.markStamp, 0, 1)); this.drawBrand(ctx, head[0], head[1] - fh * 0.2, fh * 0.07 * (2.2 - 1.2 * k), k); }
+    // D-1103 point 1182 (the designer: "skilsl that apply ward (aka defense buffs) should have a visual effect, e.g., a barrier or something"):
+    // while a ward holds (its shield on the bar), a faint hex-latticed dome around the unit, shimmering; a bright flash as it goes up
+    const sh = this.bars?.shield ?? 0;
+    if (sh > this.lastShield + 0.5) this.wardT = this.t;
+    this.lastShield = sh;
+    if (sh > 0.5 && this.bubble <= 0) {
+      const c = this.P(F.points.chest), r = fh * 0.58, up = clamp(1 - (this.t - this.wardT) / 0.7, 0, 1), pul = 0.5 + 0.5 * Math.sin(this.t * 2.4);
+      ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.translate(c[0], c[1]); ctx.scale(0.74 * (1 + 0.12 * up), 1 + 0.12 * up);
+      const g = ctx.createRadialGradient(0, 0, r * 0.55, 0, 0, r);
+      g.addColorStop(0, rgba(COL.shield, 0)); g.addColorStop(1, rgba(COL.shield, 0.24 + 0.08 * pul + 0.3 * up));
+      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, r, 0, 7); ctx.fill();
+      ctx.save(); ctx.beginPath(); ctx.arc(0, 0, r, 0, 7); ctx.clip(); // the lattice: hexagons inside the dome
+      ctx.strokeStyle = rgba(COL.shield, 0.2 + 0.07 * pul + 0.3 * up); ctx.lineWidth = 1.5;
+      const hs = r * 0.26, hh = hs * Math.sqrt(3);
+      for (let gy = -r - hh; gy < r + hh; gy += hh) for (let gx = -r - hs * 3, odd = Math.round((gy + r) / hh) % 2; gx < r + hs * 3; gx += hs * 3) {
+        const ox = gx + (odd ? hs * 1.5 : 0); ctx.beginPath();
+        for (let k = 0; k < 7; k++) { const an = Math.PI / 3 * k; const px = ox + hs * Math.cos(an), py = gy + hs * Math.sin(an); if (k) ctx.lineTo(px, py); else ctx.moveTo(px, py); }
+        ctx.stroke();
+      }
+      ctx.restore();
+      ctx.strokeStyle = rgba(COL.shield, 0.6 + 0.15 * pul + 0.3 * up); ctx.lineWidth = 3 + 3 * up; ctx.beginPath(); ctx.arc(0, 0, r, 0, 7); ctx.stroke();
+      ctx.restore();
+    }
     if (this.bubble > 0) {
       const c = this.P(F.points.chest), r = fh * 0.55;
       ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.translate(c[0], c[1]); ctx.scale(0.72, 1);
