@@ -6,15 +6,16 @@
 
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
-import { buildingKey, holdOrder, needScore, slotOf } from '../../engine/index';
+import { P, buildingKey, holdOrder, needScore, slotOf } from '../../engine/index';
 import { Frames } from '../ui';
 import { mercImg, mercPlay, type Act } from '../look';
 import { MH, POST, RH, RW, colX, floorLine, walkLine, type Frame } from './geom';
 import type { Item } from './scene';
-import { BREAK, SPEED, along, lifeOf, pathTo, pickBreak, postX, useLoop, walking, type Body, type Flight, type Path } from './life';
+import { BREAK, GATE, SPEED, along, lifeOf, pathTo, pickBreak, postX, useLoop, walking, type Body, type Flight, type Path } from './life';
 
 type Spot = { floor: number; x: number };
-const spotOf = (b: Pick<Body, 'cell' | 'i' | 'n'>): Spot => ({ floor: b.cell.floor, x: colX(b.cell.col) + RW * postX(b.i, b.n) });
+// D-1103 point 1177: a loaned merc stands outside on the ground's right dirt walk, by the gatehouse (pan right to see it, as the gatehouse), facing it
+const spotOf = (b: Pick<Body, 'cell' | 'i' | 'n'> & { room?: string }): Spot => (b.room === GATE ? { floor: 0, x: colX(P.hold.cols) + RW * 0.55 + 90 * b.i } : { floor: b.cell.floor, x: colX(b.cell.col) + RW * postX(b.i, b.n) });
 /** A visitor on a break stands mid-room. */
 const visitSpot = (cell: { col: number; floor: number }): Spot => ({ floor: cell.floor, x: colX(cell.col) + RW * 0.5 });
 /** Each stair's flight from the scene's stair items: the foot at .1 of the picture's width on the lower walking line, the head at .9 on the upper. */
@@ -112,8 +113,8 @@ export function useLife({ s, fr, items, on, breaks, root }: { s: GameState; fr: 
   const posts = useMemo(() => !on ? null : <>
     {bodies.filter(b => !hidden.has(b.id)).map(b => {
       const m = mercs.get(b.id), sp = spotOf(b);
-      return m && <div key={b.id} className={`hmerc post${(b.pose === 'spar' ? b.flip : b.i % 2) ? ' flip' : ''}`} data-unit={b.id} data-pose={b.pose} style={at(sp.x, floorLine(fr, sp.floor) - POST)}>
-        <Sprite m={m} act={b.pose} />{b.away && <span className="hbub" aria-label="away on the quest">⚔</span>}</div>;
+      return m && <div key={b.id} className={`hmerc post${b.room === GATE ? '' : (b.pose === 'spar' ? b.flip : b.i % 2) ? ' flip' : ''}`} data-unit={b.id} data-pose={b.pose} style={at(sp.x, floorLine(fr, sp.floor) - POST)}>
+        <Sprite m={m} act={b.pose} />{b.away && (b.room === GATE ? <span className="hbub" aria-label="away on a loan">🤝</span> : <span className="hbub" aria-label="away on the quest">⚔</span>)}</div>;
     })}
     {brk?.phase === 'stay' && (() => {
       const m = mercs.get(brk.id), sp = roomSpot(brk.to);

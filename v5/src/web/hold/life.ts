@@ -7,7 +7,7 @@
 
 import { useEffect, useRef } from 'react';
 import type { GameState } from '../../engine/types';
-import { activeLessons, awayIds, slotOf, type Cell } from '../../engine/index';
+import { P, activeLessons, awayIds, loanedOut, slotOf, type Cell } from '../../engine/index';
 import { jobsOf } from '../../engine/base';
 import { BUILDINGS, DREADS, NEED_BUILDING } from '../../engine/data';
 
@@ -37,10 +37,14 @@ export const loungeOf = (rooms: string[], week: number, id: string): string | un
 const resting = new Map<string, number>();
 export const restInDorm = (id: string, week: number): void => { resting.set(id, week); };
 
+/** D-1103 point 1177 (the designer: "mercs going on side quests loans should instead go outside to the gate"): the loaned mercs' spot, the
+ *  ground floor's right dirt walk (the column past the hold's last, before the gatehouse). */
+export const GATE = 'gate';
+const GATE_CELL = { col: P.hold.cols, floor: 0 } as Cell;
 /** Where every merc stands now: workers in their building, the squad (and loans) in the War Room, the idle in their week's lounge. */
 export function lifeOf(s: GameState): Body[] {
   const built = (n: string): boolean => !!s.base.buildings[n] && slotOf(s, n).length > 0;
-  const away = new Set(awayIds(s)), job = new Map<string, string>(), patient = new Set<string>();
+  const away = new Set(awayIds(s)), loans = new Set(loanedOut(s).filter(u => !s.quest.plan.squad.includes(u))), job = new Map<string, string>(), patient = new Set<string>();
   for (const b of Object.values(s.base.buildings)) b.jobs.forEach((j, k) => { for (const id of j.workers) if (!job.has(id)) { job.set(id, b.name); if (jobsOf(b.name)[k]?.kind === 'patient') patient.add(id); } });
   /** D-1103 point 1160 (the designer: "merc in infirmary being cured should use their resting animation not working"): a patient rests in its bed */
   const jobPose = (id: string): Pose => (patient.has(id) ? 'rest' : 'work');
@@ -60,6 +64,7 @@ export function lifeOf(s: GameState): Body[] {
   const terrorRooms = Object.keys(s.base.buildings).filter(n => isTerror(n) && built(n)).sort();
   for (const m of s.roster.mercs) {
     const w = job.get(m.id);
+    if (loans.has(m.id)) { at.push({ id: m.id, room: GATE, pose: 'idle', away: true, rank: 2 }); continue; } // D-1103 point 1177: a loaned merc waits outside by the gate
     if (away.has(m.id)) { if (built(WAR_ROOM)) at.push({ id: m.id, room: WAR_ROOM, pose: 'idle', away: true, rank: 2 }); continue; }
     if (sparAt(m.id)) continue;
     if (w && built(w)) { at.push({ id: m.id, room: w, pose: jobPose(m.id), away: false, rank: 0 }); continue; }
@@ -78,7 +83,7 @@ export function lifeOf(s: GameState): Body[] {
   const out: Body[] = [];
   for (const room of new Set(at.map(x => x.room))) {
     const here = at.filter(x => x.room === room).sort((a, b) => a.rank - b.rank); // workers first, then the idle, then the squad
-    here.forEach((x, i) => out.push({ id: x.id, room, cell: slotOf(s, room)[0]!, pose: x.pose, i, n: here.length, away: x.away, ...(x.thrall ? { thrall: true } : {}), ...(x.flip ? { flip: true } : {}) }));
+    here.forEach((x, i) => out.push({ id: x.id, room, cell: room === GATE ? GATE_CELL : slotOf(s, room)[0]!, pose: x.pose, i, n: here.length, away: x.away, ...(x.thrall ? { thrall: true } : {}), ...(x.flip ? { flip: true } : {}) }));
   }
   return out;
 }
