@@ -980,7 +980,7 @@ Left open, a rule and not a number:
 - T4: 39.6 relics come (loot 33.6 + the ladder 6; the Reliquary's 0.1 at the anchor's star or above sit outside, D-1103 point 710) against the 34 the anchors give the mercs (one each, D-1179; accepted, D-1099 point 24)
 - The star cap (D-0298: a skill stops at 4 levels a star + 1) holds a Job skill under the merc's level for low-star workers: skill = level needs 2.5★ at Lv 11, 3.8★ at Lv 16, 5★ at Lv 21. By design (D-1100 point 7): 4★ workers carry the table to Lv 16-17, and 5★ workers for Lv 18-21 are the endgame's find.
 - Quarters' per-merc picks (D-1103 point 540: "optional extras"; 1 a tier at T2-T4 from pools of 19 / 20 / 15) sit outside the options and the walkthrough, so every threshold is reached without them; a merc's pick drawn is Morale over its row, like a room relic's.
-- A Prestige building's unique bonus (up to 20% of a maxed building) and a relic's star in Prestige sit outside the table, as the ladder's prizes do.
+- A Prestige building's unique bonus (up to 20% of its own work, D-1103 point 1188) and a relic's star in Prestige sit outside the table, as the ladder's prizes do.
 <!-- balance:indicators:end -->
 
 ## 5. Derived blocks

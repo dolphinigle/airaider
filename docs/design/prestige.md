@@ -50,7 +50,7 @@ All take the building shape: tiers 1–4, one Job, one relic slot, toggles at ti
 Their Jobs, toggles and bonuses: the Production Chains page's Buildings tab (https://claude.ai/artifact/Lvj5kjWmbtN85Yg2YMHoZq#buildings), the only source (D-1135).
 
 - **The Armory and Colosseum read relics** (D-0427): the Armory the average Craftsmanship of the relics in the mercs' rooms (D-1022; was their equipped slots), the Colosseum that of the relics in the thralls' cells (D-0428); an empty slot counts 0, as at the Museum. Claude's reading.
-- **The unique bonus is noticeable and soft-capped, about 20% of the building's maximum, never its biggest source** (D-0300). Sketch (Claude's draft in D-0300): bonus = 20% × building max × x / (x + k), with k the stat's value around week 120.
+- **The unique bonus is noticeable and soft-capped, about 20%, never its biggest source** (D-0300). D-1103 point 1188: bonus = 20% × the building's own work Prestige × x / (x + k), so at most +20% on what its workers make and +10% at x = k (it was 20% of a maxed building's, which let a young building's bonus nearly match its work); k is the stat's value around week 120 (the Library's and Garden's derived, the rest sketches).
 - **The Museum displays the company's history** (D-0300).
 - **The player picks which Prestige building to research first,** by playstyle (D-0300).
 
@@ -152,7 +152,7 @@ The section below describes the first Research mock (D-0307), whose tree data th
 - **Tier and relic nodes:** a tier node is that tier's effectiveness upgrade (the mock's separate Effectiveness node merges into it), and the relic-slot upgrade is one Research node, a root in the Production tab, open once any building reaches tier 2 ([base.md](base.md); Claude's reading of D-0300, D-0303).
 - **Dormitory and Prison trees:** rooms and cells are repeatable nodes, plus the room-relic or cell-relic node; costs as any upgrade ([base.md](base.md); Claude's reading of D-0300, D-0307, D-0318).
 - **Section gates:** every section is open from the start once the Library stands (Claude's reading of D-0307). Captive tickets appear only once the Prison and its pens are built (D-0428, D-1063).
-- **Bonus cap** (build): a unique bonus never exceeds the building's own Prestige that week, so it is never the biggest source (Claude's reading of D-0300).
+- **Bonus cap** (D-1103 point 1188): a unique bonus is a share of the building's own work Prestige that week (at most 20%), so it is never the biggest source. The principle (the designer): "this is NOT the main way to gain prestige, it is an added bonus", so it stays outside the budget.
 - **Held is whole and lit** (build): held rounds down to a whole number; a disabled upgrade adds no small-source Prestige, and a relic counts only in an open slot (Claude's reading of D-0292, D-0307).
 - **Dark tiers and slot copies** (build): a repeatable node's copies that opened at a tier go dark while that tier step is disabled (Claude's reading of D-0307).
 - **Relic-slot node price** (build): ◆3 plus a tier-2 node's goods and gold (Claude's reading of D-0300; balance.md).
@@ -185,7 +185,7 @@ None.
 18. Each of the eight Prestige buildings has the Job, slot count and tier 2–4 toggles in its table row; tier 1 has no toggle (D-0300, D-0303).
 19. A Prestige building with no worker in its Job gives no Prestige from it (D-0300, D-0303).
 20. A toggle the week's stock can't cover does not run and adds no Prestige that week (D-0308).
-21. Each Prestige building's unique bonus is soft-capped near 20% of its maximum and is never its largest source (D-0300).
+21. Each Prestige building's unique bonus is at most 20% of its own work's Prestige and is never its largest source (D-0300, D-1103 point 1188).
 22. The Salon and the Zoo have no unique bonus (D-0300).
 23. Buying an upgrade changes Prestige held by nothing unless it changes a Prestige building's output (D-0606); every relic placed adds a little Prestige (D-0292, D-0308).
 24. Before a relic move, the game lists which entries would lose efficiency (D-0292).

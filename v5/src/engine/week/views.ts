@@ -689,7 +689,7 @@ export function workDoes(s: GameState, name: string): string[] | null {
     ...(name === 'Training Pit' ? [`Every captive request asks Obedience at its level (a thrall has none). It also makes a captive a thrall (a Trainer with any Intimidation, 1 week) or wins it over as a merc (any Trainer, more weeks). This week's lessons: ${pitXp(s)} skill XP.`] : ['More work teaches faster; two Trainers on one trainee add their XP.']),
   ];
   if (isPrestigeBuilding(name)) { const u = uniqueBonus(s, name); if (u) return [ // D-1103 point 1181
-    `Unique bonus: up to +${Math.round(u.max * 10) / 10} Prestige more, growing with ${u.words}. Now ${Math.round(u.stat * 10) / 10}, giving +${Math.round(u.bonus * 10) / 10} (never more than its workers' own Prestige).`] ; }
+    `Unique bonus: up to +${Math.round(P.prestige.bonusShare * 100)}% on its workers' Prestige (now up to +${Math.round(u.max * 10) / 10} Prestige more), growing with ${u.words}. Now ${Math.round(u.stat * 10) / 10}, giving +${Math.round(u.bonus * 10) / 10}.`] ; }
   if (name === 'Contracts Office') {
     return [ // D-1019, D-1035; D-1096 point 38: no Job
       "The office's Effectiveness raises what every offer pays over its worth; the Second Offer upgrade (tier 2) adds a second side quest.", // D-1103 point 1164

@@ -190,13 +190,16 @@ export const BONUS_WORDS: Record<string, string> = {
   Library: 'the Prestige you have spent', Colosseum: "the stars of the relics your thralls hold (their average)", Armory: "the stars of the relics your mercs hold (their average)",
   Museum: 'the stars of every relic in use (their average)', Garden: "the worth of the goods made this week", 'Guild Hall': 'the quests you have won',
 };
-/** The unique bonus of a Prestige building now: what it reads (`stat`), what it pays (`bonus`), and the most it can pay at this Effectiveness (`max`). */
+/** D-1103 point 1188 (the designer: "i got something like \"50 prestige from work\" and \"40 from unique bonus\" which is insane"): a Prestige
+ *  building's unique bonus is a share of its own work's Prestige, bonusShare x work x stat / (stat + k): never over +20% of what its
+ *  workers make, +10% at the stat's scale (was 20% of a maxed building's, so a young building's bonus nearly matched its work). */
+export const bonusOf = (work: number, x: number, k: number): number => P.prestige.bonusShare * work * (x / (x + k));
+/** The unique bonus of a Prestige building now: what it reads (`stat`), what it pays (`bonus`), and the most it can pay on this week's work (`max`). */
 export function uniqueBonus(s: GameState, name: string): { stat: number; bonus: number; max: number; words: string } | null {
   const k = P.prestige.bonusK[name], x = bonusStat(s, name), b = s.base.buildings[name];
   if (!k || x == null || !b) return null;
-  const pr = P.prestige, max = pr.bonusShare * pr.buildingMaxW * pr.buildingPerW * b.eff;
-  const work = pr.buildingPerW * (s.base.wp[name]?.wp ?? 0);
-  return { stat: x, bonus: Math.min(work, max * (x / (x + k))), max, words: BONUS_WORDS[name] ?? '' };
+  const work = P.prestige.buildingPerW * (s.base.wp[name]?.wp ?? 0);
+  return { stat: x, bonus: bonusOf(work, x, k), max: P.prestige.bonusShare * work, words: BONUS_WORDS[name] ?? '' };
 }
 /** A Prestige building's unique-bonus stat (prestige.md table; the Salon and Zoo have none in v5, D-0300). */
 function bonusStat(s: GameState, name: string): number | null {
@@ -252,8 +255,8 @@ export function prestigeContributions(s: GameState, wps: Record<string, Wp> = s.
     if (out <= 0) continue; // nobody working (D-0666: no Prestige unstaffed), dimmed to 0%, or not run yet
     const work = pr.buildingPerW * out; // D-0665, D-0666: each point of work counts the same, whatever the places; no flat part a tier
     const x = bonusStat(s, b.name), k = pr.bonusK[b.name];
-    // D-0300: soft-capped near 20% of the building's max, never its biggest source (capped at the building's own Prestige)
-    const bonus = x != null && k ? Math.min(work, pr.bonusShare * pr.buildingMaxW * pr.buildingPerW * (x / (x + k)) * b.eff) : 0;
+    // D-0300, D-1103 point 1188: soft-capped at 20% of the building's own work, never its biggest source
+    const bonus = x != null && k ? bonusOf(work, x, k) : 0;
     src[b.name] = work + bonus;
     details[b.name] = [
       { id: 'work', name: `${jobsOf(b.name)[0]!.name} work`, amount: work },

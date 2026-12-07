@@ -13,7 +13,7 @@ describe('D-1103 point 1181: the unique bonus in words', () => {
       expect(u.words).toBe(BONUS_WORDS[name]);
       const lines = workDoes(s, name)!.join(' ');
       expect(lines).toContain(`growing with ${BONUS_WORDS[name]}`);
-      expect(lines).toMatch(/Unique bonus: up to \+[\d.]+ Prestige more/);
+      expect(lines).toMatch(/Unique bonus: up to \+\d+% on its workers' Prestige/); // D-1103 point 1188
     }
   });
 });

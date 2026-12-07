@@ -1710,7 +1710,7 @@ function deriveOnce(C) {
     `The star cap (D-0298: a skill stops at ${C.P.roster.starCap.perStar} levels a star + ${C.P.roster.starCap.plus}) holds a Job skill under the merc's level for low-star workers: skill = level needs ${r1(capStar(11))}★ at Lv 11, ${r1(capStar(16))}★ at Lv 16, ${r1(capStar(21))}★ at Lv 21. By design (D-1100 point 7): 4★ workers carry the table to Lv 16-17, and 5★ workers for Lv 18-21 are the endgame's find.`,
     ...(sum(mo.options.map(o => o.rooms)) ? [`The no-upkeep rooms give their tier's item Morale with no WP drawn (${Math.round((100 * sum(mo.options.map((o, i) => o.rooms * mo.inc[i]))) / mo.max[3])}% of the full Morale): a purchase's lasting gain, like a relic's Morale.`] : []),
     `Quarters' per-merc picks (D-1103 point 540: "optional extras"; ${C.quarters?.picks ?? 2} a tier at T2-T4 from pools of ${Object.values(C.quarters?.pools ?? {}).map(p => p.length).join(' / ')}) sit outside the options and the walkthrough, so every threshold is reached without them; a merc's pick drawn is Morale over its row, like a room relic's.`,
-    'A Prestige building\'s unique bonus (up to 20% of a maxed building) and a relic\'s star in Prestige sit outside the table, as the ladder\'s prizes do.',
+    'A Prestige building\'s unique bonus (up to 20% of its own work, D-1103 point 1188) and a relic\'s star in Prestige sit outside the table, as the ladder\'s prizes do.',
   ];
   HB = D.halfB; // D-1103 point 669: the next pass prices at this boundary
   return D;

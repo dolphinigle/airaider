@@ -833,7 +833,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     week(s);
     expect(s.base.prestige.sources.Garden!).toBeGreaterThan(dry);
   });
-  it('P21, P22: a unique bonus is soft-capped near 20% of the max and never the biggest source; none for the Salon and Zoo', () => {
+  it('P21, P22: a unique bonus is soft-capped at 20% of its building\'s own work (D-1103 point 1188), so never the biggest source; none for the Salon and Zoo', () => {
     expect(P.prestige.bonusK.Salon).toBeUndefined();
     expect(P.prestige.bonusK.Zoo).toBeUndefined();
     const s = rich(), m = plain(s.roster.mercs[0]!, { Lore: 1 });
@@ -842,8 +842,9 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     s.base.prestige.held = 1e6;
     week(s);
     const main = P.prestige.buildingPerW * s.base.output.Library!;
-    expect(s.base.prestige.sources.Library).toBeLessThanOrEqual(2 * main + 0.1);
-    expect(s.base.prestige.sources.Library! - main).toBeLessThanOrEqual(P.prestige.bonusShare * P.prestige.buildingMaxW * P.prestige.buildingPerW);
+    const bonus = s.base.prestige.sources.Library! - main;
+    expect(bonus).toBeGreaterThan(0);
+    expect(bonus).toBeLessThanOrEqual(P.prestige.bonusShare * main + 1e-9);
   });
   it('P23 (D-0606): buying an upgrade changes Prestige held by nothing; P25 (D-1179): every held relic adds its star once it works; moving it adds none by itself', () => {
     // the relics' source only: a Prestige building's share moves with its own dimming

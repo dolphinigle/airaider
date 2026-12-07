@@ -197,8 +197,8 @@ function simulate1(x) {
     const sup = support(morale);
     // ---- Prestige (base/week.ts recount): held = floor(the staff's work x 10 + the Library's unique bonus); in use never over it (the gate)
     const libW = mercs.some(m => m.now === 'Library') ? W(mercs.find(m => m.now === 'Library').sk.Lore.lv) : 0, garW = mercs.some(m => m.now === 'Garden') ? W(mercs.find(m => m.now === 'Garden').sk.Nature.lv) : 0;
-    const bonus = libW ? Math.min(10 * libW, P.prestige.bonusShare * P.prestige.buildingMaxW * 10 * inUse / (inUse + bonusK)) : 0;
-    const madeWp = sum(Object.entries(made).map(([g, x]) => Math.max(0, x))), bonusG = garW ? Math.min(10 * garW, P.prestige.bonusShare * P.prestige.buildingMaxW * 10 * madeWp / (madeWp + bonusKG)) : 0;
+    const bonus = libW ? P.prestige.bonusShare * 10 * libW * inUse / (inUse + bonusK) : 0; // D-1103 point 1188: a share of its own work
+    const madeWp = sum(Object.entries(made).map(([g, x]) => Math.max(0, x))), bonusG = garW ? P.prestige.bonusShare * 10 * garW * madeWp / (madeWp + bonusKG) : 0;
     held = Math.floor(10 * (libW + garW) + bonus + bonusG + 1e-9);
     if (w % (P.prestige.grace?.refillWeeks ?? 12) === 0) grace = Math.min(P.prestige.grace?.weeks ?? 0, grace + 1); // the engine refills, then spends
     if (inUse > held) { if (grace > 0) { grace--; graceSpent++; acts.push('Prestige short: a grace week'); } }
