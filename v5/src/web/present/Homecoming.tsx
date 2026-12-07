@@ -11,6 +11,8 @@ import { Face } from '../ui';
 import type { Mood } from '../look';
 import { Panel, num, tip, useUnitCard } from '../kit';
 import { faceKey, useSpeakOnShow } from '../voice';
+import { SkillIcon } from '../SkillIcon';
+import { pct } from '../look';
 import { homePlace, mercSpec } from './scene';
 import { holdData } from '../hold/art';
 import { hold } from './march';
@@ -110,22 +112,51 @@ export function Homecoming({ s }: { s: GameState }) {
   );
 }
 
-/** The quest's full stats, once (point 186): per merc its damage dealt (a bar against the squad's best), kills, damage taken, HP given, checks. */
+/** The recap's four bars: each stat a colour (the game's palette), its icon and one word in the header row. */
+const STATS = [
+  { k: 'dealt', icon: '⚔', word: 'Damage', color: 'var(--attr-str)', tip: ['Damage dealt', "over the quest's fights"] },
+  { k: 'taken', icon: '🩸', word: 'Taken', color: 'var(--attr-con)', tip: ['Damage taken'] },
+  { k: 'healed', icon: '✚', word: 'Healed', color: 'var(--hp)', tip: ['HP given', 'heals and wards it gave'] },
+  { k: 'kills', icon: '💀', word: 'Kills', color: 'var(--terror)', tip: ['Kills', 'foes its own hits struck down'] },
+] as const;
+
+/** The quest's full stats, once (point 186; as charts, D-1103 point 1217): a row a merc, its face big, one bar a stat against the squad's
+ *  best with its number written beside it, the best of each stat crowned, the MVP first; its checks as skill chips, passed or failed. */
 export function Recap({ s }: { s: GameState }) {
-  const cards = homecoming(s), top = Math.max(1, ...cards.map(c => c.stats.dealt));
+  const run = s.quest.run!, cards = homecoming(s), checks = run.checks ?? [];
   if (!cards.some(c => c.stats.dealt + c.stats.taken + c.stats.healed + c.stats.checks > 0)) return null;
+  const many = cards.length > 1, top = (k: (typeof STATS)[number]['k']): number => Math.max(0, ...cards.map(c => c.stats[k]));
+  const mvp = (c: HomeCard): boolean => c.badges.some(b => b.kind === 'mvp');
+  const rows = [...cards].sort((a, b) => Number(mvp(b)) - Number(mvp(a)) || b.stats.dealt + b.stats.healed - (a.stats.dealt + a.stats.healed));
+  const ck = checks.length > 0;
   return (
     <Panel className="hm-recap" testid="recap" icon={<span aria-hidden="true">📊</span>} title="The quest in numbers">
-      {cards.map(c => {
-        const m = s.roster.mercs.find(x => x.id === c.unit), k = c.stats;
+      <div className={`rc-row rc-head${ck ? ' ck' : ''}`}>
+        <span />
+        {STATS.map(st => <span key={st.k} className="rc-h" {...tip([...st.tip])}><span className="rc-hic" aria-hidden="true">{st.icon}</span>{st.word}</span>)}
+        {ck && <span className="rc-h"><span className="rc-hic" aria-hidden="true">🎲</span>Checks</span>}
+      </div>
+      {rows.map(c => {
+        const m = s.roster.mercs.find(x => x.id === c.unit);
         return (
-          <div key={c.unit} className="hm-row" data-testid="recap-row" data-unit={c.unit}>
-            <span className="hm-rwho"><Face m={m} name={c.name} /><b>{c.name.split(' ')[0]}</b></span>
-            <span className="hm-dealt" {...tip(['Damage dealt', `${num(k.dealt)} over the quest's fights`])}><span aria-hidden="true">⚔</span><b>{num(k.dealt)}</b><span className="hm-dbar"><i style={{ width: `${(100 * k.dealt) / top}%` }} /></span></span>
-            <span className="hm-stat" {...tip(['Kills', 'foes its own hits struck down'])}><span aria-hidden="true">💀</span><b>{k.kills}</b> kills</span>
-            <span className="hm-stat" {...tip(['Damage taken'])}><span aria-hidden="true">🩸</span><b>{num(k.taken)}</b> taken</span>
-            <span className="hm-stat" {...tip(['HP given', 'heals and wards it gave'])}><span aria-hidden="true">✚</span><b>{num(k.healed)}</b> given</span>
-            {k.checks > 0 && <span className="hm-stat" {...tip(['Checks', `${k.passed} of ${k.checks} passed`])}><span aria-hidden="true">🎲</span><b>{k.passed}/{k.checks}</b> checks</span>}
+          <div key={c.unit} className={`rc-row${ck ? ' ck' : ''}${mvp(c) ? ' mvp' : ''}`} data-testid="recap-row" data-unit={c.unit}>
+            <span className="rc-who"><Face m={m} name={c.name} /><span className="rc-wn"><b>{c.name.split(' ')[0]}</b>{mvp(c) && <span className="rc-mvp" data-testid="recap-mvp">👑 MVP</span>}</span></span>
+            {STATS.map(st => {
+              const v = c.stats[st.k], t = top(st.k), best = many && v > 0 && v === t;
+              return (
+                <span key={st.k} className={`rc-stat${best ? ' best' : ''}${v === 0 ? ' zero' : ''}`} style={{ ['--c' as string]: st.color }}
+                  data-testid="recap-stat" data-stat={st.k} data-best={best ? '1' : undefined} {...tip([st.tip[0], `${c.name}: ${num(v)}`])}>
+                  <span className="rc-track"><i style={{ width: `${t > 0 ? (100 * v) / t : 0}%` }} /></span>
+                  <b className="rc-num">{num(v)}{best && <span className="rc-crown" aria-label="the most">👑</span>}</b>
+                </span>
+              );
+            })}
+            {ck && <span className="rc-checks">{!checks.some(x => x.unit === c.unit) && <span className="rc-none" {...tip(['No checks'])}>–</span>}{checks.filter(x => x.unit === c.unit).map((x, i) => (
+              <span key={i} className={`rc-ck ${x.pass ? 'pass' : 'fail'}`} data-testid="recap-check" data-pass={x.pass ? '1' : '0'}
+                {...tip([`${x.place ? `${x.place}: ` : ''}${x.skill} check: ${x.pass ? 'passed' : 'failed'}`, `at ${pct(x.chance)}`])}>
+                <SkillIcon skill={x.skill} /><b>{x.pass ? '✓' : '✗'}</b>
+              </span>
+            ))}</span>}
           </div>
         );
       })}
