@@ -121,8 +121,8 @@ export function sceneOf(s: GameState, o: SceneOpts): Scene {
     items.push({ key: 'dirt:l', layer: 4, cls: 'dirt', strip: 'right top repeat-x', rect: { x: 0, y: F0, w: colX(g[0]), h: CORR_H }, src: holdImg(`parts/dirtwalk-s${o.season}`) });
     items.push({ key: 'dirt:r', layer: 4, cls: 'dirt', strip: 'left top repeat-x', rect: { x: colX(g[1] + 1), y: F0, w: f.w - colX(g[1] + 1), h: CORR_H }, src: holdImg(`parts/dirtwalk-s${o.season}`) });
 
-    // the Build and Decorate layers show their own pieces solid (Build its stairs, Decorate its decorations; D-1103 point 1223), the rest by the level
-    const [so, dop] = o.layer === 'build' ? [1, FG[o.fg][1]] : o.layer === 'decor' ? [FG[o.fg][0], 1] : FG[o.fg];
+    // Decorate shows its pieces solid, the stairs and the decorations (D-1103 points 1223, 1226: the stairs slide there), the rest by the level
+    const [so, dop] = o.layer === 'decor' ? [1, 1] : FG[o.fg];
     // 6: a stair from each floor up to the next, its tier the lower room's at its x
     for (const [k, x] of Object.entries(s.base.hold.stairs)) {
       const lower = Number(k);

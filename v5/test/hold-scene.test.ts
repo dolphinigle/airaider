@@ -103,15 +103,15 @@ describe('the hold scene', () => {
     expect(one(items, 'room:1,0').src).toBe('img/hold/chibi/workyard-t3.webp');
   });
 
-  it('the foreground levels: [stairs, decorations] full 1/1, faded stairs .2/1, faded .3/.3, hidden 0/0; Build shows its stairs solid, Decorate its decorations', () => {
+  it('the foreground levels: [stairs, decorations] full 1/1, faded stairs .2/1, faded .3/.3, hidden 0/0; Decorate shows its stairs and decorations solid (D-1103 point 1226: the stairs slide there), Build follows the level', () => {
     const op = (o: Partial<SceneOpts>) => { const { items } = scene(o); return [one(items, 'stair:0').opacity, one(items, 'decor:0').opacity]; };
     expect(op({ fg: 'full' })).toEqual([1, 1]);
     expect(op({ fg: 'stairs' })).toEqual([0.2, 1]);
     expect(op({ fg: 'faded' })).toEqual([0.3, 0.3]);
     expect(op({ fg: 'hidden' })).toEqual([0, 0]);
-    expect(op({ fg: 'hidden', layer: 'build' })).toEqual([1, 0]);
-    expect(op({ fg: 'hidden', layer: 'decor' })).toEqual([0, 1]);
-    expect(op({ fg: 'faded', layer: 'decor' })).toEqual([0.3, 1]);
+    expect(op({ fg: 'hidden', layer: 'build' })).toEqual([0, 0]);
+    expect(op({ fg: 'hidden', layer: 'decor' })).toEqual([1, 1]);
+    expect(op({ fg: 'faded', layer: 'decor' })).toEqual([1, 1]);
   });
 
   it('rooms: the art tier and place, an open slot by its place, the old picture as fallback; the tier override paints every room', () => {

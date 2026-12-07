@@ -133,6 +133,7 @@ sv = await save();
 check(sv.base.hold.slots['0,0'] === 'Dormitory' && sv.base.hold.slots['1,0'] === 'Work Yard', 'a room dragged by its output chip swaps back');
 
 // ------------------------------------------------------------------ slide a stair: it clamps where both floors are; kept over a reload
+await seg('layer', 'decor').click(); // D-1103 point 1226: the stairs slide on Decorate
 const st0 = await boxOf('.hstair[data-k="stair:-1"]');
 await press(mid(st0), { x: mid(st0).x + 900, y: mid(st0).y + 10 });
 sv = await save();
@@ -140,7 +141,7 @@ const st1 = await boxOf('.hstair[data-k="stair:-1"]'), S = await scaleOf();
 check(sv.base.hold.stairs['-1'] === 2.5 && near(st1.x - st0.x, 480 * S, 2), `the stair slides and stops at the end both floors share (x ${sv.base.hold.stairs['-1']}, moved ${Math.round(st1.x - st0.x)} px)`);
 await page.reload(); await toHold();
 const st2 = await boxOf('.hstair[data-k="stair:-1"]');
-check((await save()).base.hold.stairs['-1'] === 2.5 && near(st2.x, st1.x, 1) && await page.locator('[data-testid="hold"]').getAttribute('data-layer') === 'build', 'the stair (and Build mode) are kept over a reload');
+check((await save()).base.hold.stairs['-1'] === 2.5 && near(st2.x, st1.x, 1) && await page.locator('[data-testid="hold"]').getAttribute('data-layer') === 'decor', 'the stair (and Decorate) are kept over a reload');
 
 // ------------------------------------------------------------------ the Decorate layer: the chest, no Build marks; a decoration from the chest to a walkway, then back
 check(await page.locator('[data-testid="hold-layer"] button[data-v="decor"]').innerText() === '🏆 Decorate', 'Layer: Decorate is its own switch');

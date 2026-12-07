@@ -232,7 +232,7 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
     // button pans from anywhere on the stage (over a Job card, a seat, or a room in the Build layer too), and never picks or clicks anything
     if (e.button === 1 && !(e.target as HTMLElement).closest('.hui')) { e.preventDefault(); drag.current = { x: e.clientX, y: e.clientY, c: cam, moved: false, mid: true }; return; }
     if (e.button !== 0 || (e.target as HTMLElement).closest('.hui, button, .jc-seat')) return; // a seat's face is picked up, not panned
-    if (bm.down(e)) return; // Build: a room or a stair drags instead of the view; Decorate: a decoration
+    if (bm.down(e)) return; // Build: a room drags instead of the view; Decorate: a decoration or a stair (D-1103 point 1226)
     drag.current = { x: e.clientX, y: e.clientY, c: cam, moved: false };
   };
   const move = (e: RPointerEvent<HTMLDivElement>): void => {

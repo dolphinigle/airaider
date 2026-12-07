@@ -30,7 +30,7 @@ const DRAG_PX = 6; // a press turns into a drag past this many screen pixels
 const overChest = (cx: number, cy: number): boolean => !!document.elementFromPoint(cx, cy)?.closest('[data-testid="chest"]');
 
 /** The Build and Decorate layers' drags. `view` is the state the scene draws: the dragged stair or decoration where it would land.
- *  `down` starts a drag from a press on the stage, the layer's own kinds only (Build: a room or a stair; Decorate: a decoration;
+ *  `down` starts a drag from a press on the stage, the layer's own kinds only (Build: a room; Decorate: a decoration or a stair, point 1226;
  *  true: it took the press, so the stage does not pan); `grab` starts one from a chest item. */
 export function useBuild({ s, act, toast, world, mode }: { s: GameState; act: (cmd: Command) => StepResult | null; toast: (ev: GameEvent[]) => void; world: { current: BuildWorld }; mode: 'build' | 'decor' | null }) {
   const [drag, setDrag] = useState<BuildDrag | null>(null);
@@ -76,7 +76,8 @@ export function useBuild({ s, act, toast, world, mode }: { s: GameState; act: (c
     if (!mode) return false;
     const t = e.target as HTMLElement, w = world.current, p = w.toWorld(e.clientX, e.clientY), h = s.base.hold;
     // a room is taken by its picture or by its labels' chips (the label box carries the same cell)
-    const build = mode === 'build', st = build ? t.closest<HTMLElement>('.hstair') : null, dc = build ? null : t.closest<HTMLElement>('.hdecor'), rm = build ? t.closest<HTMLElement>('[data-building][data-cell]') : null;
+    // D-1103 point 1226: the stairs slide on Decorate, not Build
+    const build = mode === 'build', st = build ? null : t.closest<HTMLElement>('.hstair'), dc = build ? null : t.closest<HTMLElement>('.hdecor'), rm = build ? t.closest<HTMLElement>('[data-building][data-cell]') : null;
     let d: BuildDrag | null = null;
     if (st) { const floor = Number(st.dataset.k?.split(':')[1]), x0 = h.stairs[String(floor)]; if (x0 != null) d = { kind: 'stair', floor, x0, wx0: p.x, x: x0 }; }
     else if (dc) { const x = h.decor[Number(dc.dataset.k?.split(':')[1])]; if (x) d = { kind: 'decor', n: x.n, fresh: false, spot: { floor: x.floor, x: x.x }, stow: false }; }
@@ -149,7 +150,7 @@ function DecorPic({ n }: { n: number }) {
 export function BuildTray({ onDone }: { onDone: () => void }) {
   return (
     <div className="hchest" data-testid="build-tray">
-      <p className="hchest-help wide">🔨 ⛏ dig or 🪵 frame opens a room · + Build here picks its building · drag a room to move or swap it (free) · drag a stair along its floor</p>
+      <p className="hchest-help wide">🔨 ⛏ dig or 🪵 frame opens a room · + Build here picks its building · drag a room to move or swap it (free)</p>
       <button type="button" className="btn go" data-testid="build-done" onClick={onDone}>Done ✓</button>
     </div>
   );
@@ -160,7 +161,7 @@ export function DecorTray({ s, chibi, grab, onDone }: { s: GameState; chibi: boo
   const chest = s.base.hold.chest;
   return (
     <div className="hchest" data-testid="chest">
-      <p className="hchest-help">🏆 drag a decoration onto a walkway or the dirt walk · drag one back here to put it away</p>
+      <p className="hchest-help">🏆 drag a decoration onto a walkway or the dirt walk · drag one back here to put it away · drag a stair along its floor</p>
       <div className="hchest-items">
         {chest.length ? chest.map(n => (
           <button key={n} type="button" className="hchest-it" data-n={n} data-testid="chest-item" disabled={chibi} onPointerDown={e => grab(e, n)}
