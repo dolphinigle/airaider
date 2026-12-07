@@ -172,6 +172,22 @@ describe('D-0549: the Auto planner (lowest stock first until the target)', () =>
     s.base.flows = { ...s.base.flows, wood: { made: 0, used: 1 * tw } }; // without the ask, wood's used (1) reads 0 left, water 1.5: wood still, closer
     expect(autoPaint(s, b, { workers: W(1), eff: 1 }).tiles[0]).toBe('wood');
   });
+  it('D-1103 point 1232: through the week\'s own run (it clears the flows before the tiles are planned), Auto still reads last week\'s use', async () => {
+    const { tileView } = await import('../src/engine/week/views');
+    const tw = tileYield('wood', 1), tr = tileYield('water', 1);
+    const first = (fast: 'wood' | 'water'): string | null | undefined => {
+      const s = game({ wood: 3 * tw, water: 3 * tr }), b = s.base.buildings['Work Yard']!;
+      b.nodes['yield:water'] = 1; b.autoLv = 1; b.auto = true; b.tiles = [null, null];
+      b.jobs[0]!.workers = [s.roster.mercs[0]!.id]; // one worker, so Auto has work to paint with
+      const n = 2.5 * (fast === 'wood' ? tw : tr);
+      s.base.flows = { wood: { made: 0, used: 0 }, water: { made: 0, used: 0 }, [fast]: { made: 0, used: n, wanted: n } }; // one used fast
+      const key = tileView(s, 'Work Yard')!.cells[0]!.key;
+      expect(s.base.lastFlows).toBeUndefined(); // the preview runs on a copy; the game's own state keeps no stale record
+      return key;
+    };
+    expect(first('water')).toBe('water');
+    expect(first('wood')).toBe('wood');
+  });
   it('D-1103 point 1232: the week records what the needs asked of a good beside what they used', () => {
     const s = game({ vegetables: 0.01, water: 0.01 }), e: GameEvent[] = [];
     s.base.flows = {};

@@ -54,6 +54,7 @@ export { unlockedGoods };
 export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[], upkeep?: Record<string, number>): WorkLine[] {
   const away = [...away0, ...loanedOut(s).filter(u => !away0.includes(u))]; // D-0405: the mercs on a Merc loan are away too (their Job slots idle)
   const ctx = wpCtx(s, away0), gone = ctx.gone, lines: WorkLine[] = []; // ctx.taught: a taught student's home Job idles this week (D-0405)
+  s.base.lastFlows = s.base.flows; // point 1232: Auto plans from the last whole week's use, which this clears
   s.base.flows = {};
   s.base.flowLines = [];
   s.base.output = {};

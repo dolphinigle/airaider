@@ -161,6 +161,7 @@ export interface BaseState {
    *  get it). Everyone and Nobody set every unit's tick; Custom keeps the per-unit ticks, and `recruits` is what a unit joining later gets. */
   goodAccess?: Record<string, GoodAccess>;
   levels?: Record<string, number>; // D-0931: each need's (dread's) good's spending level, company-wide, keyed `need|good` (absent: the item's own tier)
+  lastFlows?: Record<string, { made: number; used: number; drawn?: number; wanted?: number }>; // D-1103 point 1232: the last whole week's flows, kept when the week clears `flows` (Auto tiles reads them while it plans)
   flows: Record<string, { made: number; used: number; drawn?: number; wanted?: number }>; // last week's production and use per good (Stock screen, D-0308); drawn: recipes and toggles; wanted (D-1103 point 1232): what the needs and the battle items asked for, before a short good cut it
   /**
    * Last week's output per building (E × workforce × efficiency, base.md "Work points"; a no-Job building: E alone), set by

@@ -100,6 +100,7 @@ export function projectHome(s: GameState): HomeProjection {
   recountPrestige(projected, ev, true); // D-1103 point 612: the copy reads the grace pool as the week would (the real pool never moves)
   const fed = noFed();
   consumeNeeds(projected, ev, fed);
+  delete projected.base.lastFlows; // D-1103 point 1232: the week's own flows are whole now
   moodWeek(projected); // D-1127: this week's mood events' moodlets (their headline is known), as resolveWeek's step 4d gives them
   const wages = payWages(projected, ev);
   const decay = decayWeek(projected); // D-0790: as the week resolves (step 7e); quest pay unknown, so the gold's is on the gold before the quest
@@ -338,6 +339,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   recountPrestige(s, ev, true);                   // 3b. Prestige held from what ran (prestige.md Open details); D-1103 point 612: the week's one grace read
   const fed = noFed();
   const used = consumeNeeds(s, ev, fed);          // 4. need and dread baskets; the five basic rations always (D-0300, D-0302, D-0451)
+  delete s.base.lastFlows;                       // D-1103 point 1232: the week's own flows are whole now (Auto read the last week's while it planned)
   const hungerLines = hungerWeek(s, fed, ev);     // 4b. D-0426, D-0449: Food- and Drink-short streaks; a merc short P.food.leaveAt weeks in a row leaves
   const companyLines = relationsWeek(s, away, gone); // 4c. D-1123: the week's interactions, statuses, couples and moodlets (its own dice stream)
   const threatLines = eventsWeek(s, away, ev);    // 4d. D-1127: the threats due land, the mood events' moodlets, a solo moment, the moment of the week

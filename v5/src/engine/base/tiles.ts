@@ -202,7 +202,8 @@ export function autoPaint(s: GameState, b: BuildingState, x: Omit<PlanInput, 'go
   // a week of its use (last week's, s.base.flows), not the stock alone: the lowest-first order, the lower limit and the make-until target
   // point 1232 (the designer: "in my game it still tries to make hats over linen thats sitting at 1 linen"): a short good's use stopped at
   // what was held, so its demand reads as what was wanted (the needs' and the battle items' asks), else what was used
-  const used = (g: string): number => { const f = s.base.flows?.[g]; return Math.max(f?.used ?? 0, (f?.wanted ?? 0) + (f?.drawn ?? 0)); }, left = (g: string): number => (stock[g] ?? 0) - used(g);
+  // the last whole week's flows: inside the week's run `flows` is being rebuilt (cleared before the tiles are planned), so read `lastFlows`
+  const used = (g: string): number => { const f = (s.base.lastFlows ?? s.base.flows)?.[g]; return Math.max(f?.used ?? 0, (f?.wanted ?? 0) + (f?.drawn ?? 0)); }, left = (g: string): number => (stock[g] ?? 0) - used(g);
   const low = (g: string): boolean => left(g) < autoFloor(b, g) - EPS;
   const tiles = b.tiles.map(cur => {
     if (rest <= EPS) return keep(cur);
