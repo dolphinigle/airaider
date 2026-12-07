@@ -91,6 +91,7 @@ export function factWords(s: GameState, f: NodeFacts, boss: string, prize = 'the
   if (f.close && !(f.moment?.kind === 'brink' && f.moment.unit === f.close.unit)) out.push(`${n(f.close.unit)} ${leftWords(f.close.share)}`);
   if (f.flawless) out.push('nobody got badly hurt');
   if (f.slow) out.push('a long, slow fight');
+  if (f.quick) out.push('a short fight, over in moments'); // D-1103 point 1176
   return `${out.join('; ')}.`;
 }
 

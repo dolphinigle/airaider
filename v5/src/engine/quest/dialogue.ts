@@ -86,6 +86,7 @@ export const AFTER: Record<string, { by: 'self' | 'mate' | 'any'; lines: readonl
   close: { by: 'self', lines: ['That was too close.', 'I nearly died there.', 'That nearly had me.', 'I need a minute.', 'My hands are shaking.'] },
   top: { by: 'mate', lines: ['{n}, save some for us!', '{n}, you took most of them!', '{n} did half the work there.', 'Nice work, {n}.', 'Where did you learn that, {n}?'] },
   flawless: { by: 'any', lines: ['Not a scratch on us.', 'Nobody hurt? Good.', 'That was easy.', 'Was that all of them?', 'Barely broke a sweat.'] },
+  quick: { by: 'any', lines: ['That was quick.', 'Over before it started.', 'Is that all of them?', 'Barely broke a sweat.', 'Quick work. Good.'] }, // D-1103 point 1176
   slow: { by: 'any', lines: ['That took forever.', 'My arms are dead.', 'They just kept coming.', 'Finally. That dragged on.', "Long fight. I'm spent."] },
   win: { by: 'any', lines: ['Still standing. Good.', "That's that.", 'On we go.', 'Not bad at all.', 'Keep moving.'] },
   cut: { by: 'any', lines: ['Get back!', 'Fall back, now!', 'Out! Everyone out!', 'Pull back!', 'Run!'] },
@@ -133,7 +134,7 @@ export function stockAfter(s: GameState, run: Run, f: NodeFacts): SpeechLine[] {
       ...(f.close && !(mo?.kind === 'brink' && mo.unit === f.close.unit) ? [['close', f.close.unit] as [string, string]] : []), // point 1162: the brink says it
       ...(f.top && (f.top.share >= 0.5 || !f.down?.length) ? [['top', f.top.unit] as [string, string]] : []),
       ...(f.items ?? []).filter(x => !usedUp(f).includes(x)).map(x => ['item', x.unit] as [string, string]),
-      ...(f.flawless ? [['flawless', ''] as [string, string]] : []), ...(f.slow ? [['slow', ''] as [string, string]] : []), ['win', ''],
+      ...(f.flawless ? [['flawless', ''] as [string, string]] : []), ...(f.slow ? [['slow', ''] as [string, string]] : []), ...(f.quick ? [['quick', ''] as [string, string]] : []), ['win', ''],
     ];
   const out: SpeechLine[] = [], max = alive.length === 1 ? 1 : P.ai.dialogueReplies, said = new Set<string>();
   for (const [kind, about, must] of facts) {
@@ -147,7 +148,7 @@ export function stockAfter(s: GameState, run: Run, f: NodeFacts): SpeechLine[] {
     if (!speaker || said.has(kind) || (kind === 'win' && out.length)) continue; // the plain win only when nothing else was said
     said.add(kind);
     out.push({ speaker, text: hashPick(k, t.lines).replace('{n}', name(about)) });
-    if (kind === 'win' || kind === 'flawless' || kind === 'slow' || kind === 'cut') break; // the plain closers stand alone
+    if (kind === 'win' || kind === 'flawless' || kind === 'slow' || kind === 'quick' || kind === 'cut') break; // the plain closers stand alone
   }
   return out;
 }

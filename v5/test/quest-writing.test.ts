@@ -74,3 +74,21 @@ describe('point 1161: the offline check lines', () => {
     for (let i = 0; i < 200; i++) expect(checkBefore(`k${i}`, 'money belt on an oar', 'a long shot')).not.toMatch(/[.?!] [a-z]/);
   });
 });
+
+describe('D-1103 point 1176: a quick fight and the odd terms', () => {
+  it('a won fight over by P.ai.quickFight seconds is a quick one (its fact and stock closer); the run call names a weird mod or battle mod as odd', async () => {
+    const { factWords } = await import('../src/engine/quest/foresee');
+    const { P } = await import('../src/engine');
+    expect(P.ai.quickFight).toBeGreaterThan(0);
+    let quick = 0, odd = 0;
+    for (let seed = 1; seed <= 12; seed++) for (const qi of [0, 1, 2]) {
+      const s = depart(seed, qi), run = s.quest.run;
+      if (!run?.foreseen) continue;
+      for (const n of run.foreseen.nodes) if (n.quick) { quick++; expect(n.slow).toBeFalsy(); expect(factWords(s, n, run.quest.bossName)).toContain('a short fight'); }
+      const r = aiRequests(s).find(x => x.kind === 'run') as RunReq | undefined;
+      if (r?.odd) { odd++; expect(promptFor(callGroups([r]).find(g => g[0]!.kind === 'run')!).user).toContain(`Odd about it: ${r.odd}.`); }
+      if (run.quest.faction?.weird || run.quest.elite) expect(r?.odd ?? '').not.toBe('');
+    }
+    expect(quick).toBeGreaterThan(0);
+  });
+});

@@ -180,6 +180,7 @@ function fightFacts(index: number, res: FightResult, maxHp: Record<string, numbe
   if (low && share(low) < a.closeCall) f.close = { unit: low.id, share: Math.round(share(low) * 100) / 100 };
   if (res.won && up.length === res.mercs.length && up.every(m => share(m) >= a.flawless)) f.flawless = true;
   if (res.events.some(e => e.t === 'clock')) f.slow = true;
+  else if (res.won && Math.max(0, ...res.events.map(e => e.at ?? 0)) <= a.quickFight) f.quick = true; // D-1103 point 1176
   if (res.won && boss) {
     const blow = res.events.find(e => e.t === 'act' && e.side === 'merc' && e.hits.some(h => h.to === boss && h.down));
     if (blow?.t === 'act') f.killer = blow.unit;

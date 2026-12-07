@@ -128,7 +128,7 @@ export interface NodeFacts {
   outcome?: 'win' | 'wipe' | 'stall';
   down?: { unit: string; injury: string }[];
   top?: { unit: string; share: number }; tank?: string; close?: { unit: string; share: number };
-  flawless?: boolean; slow?: boolean; killer?: string;
+  flawless?: boolean; slow?: boolean; quick?: boolean; killer?: string; // quick: D-1103 point 1176, a won fight over in moments
   skill?: string; actor?: string; passed?: boolean; ends?: boolean;
   hazard?: HazardKind; injury?: string; // D-1114: a hazard check's kind; a failed Wound's injury on the actor
   items?: { unit: string; item: string }[];

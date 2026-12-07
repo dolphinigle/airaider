@@ -1357,6 +1357,7 @@ innRows: [
     timeoutMs: 60000,        // v4 (D-0322): a call that takes longer falls back
     styleDeal: 3,            // sketch: a room's Style deal (D-0299: its race's Style about half the time) and a theme's Style deal (D-0303)
     traitDeal: 5,            // sketch: a theme's wanted-trait deal (D-0303: it picks 0–2)
+    quickFight: 6,           // D-1103 point 1176 (the designer: "merc battle can also comment if fight were long / short"): a won fight over by this many seconds is a quick one
     closeCall: 0.3,          // D-0599: a survivor left under this HP share is a close call the dialogue speaks of (sketch)
     flawless: 0.7,           // D-0599: a won fight with nobody down and nobody under this HP share is flawless (sketch)
     // D-1103 point 1155 (Claude's, presentation only): a fight's moments (quest/moments.ts): a ward counts once it took this share of its

@@ -37,6 +37,7 @@ export interface RunReq extends ReqBase {
   kind: 'run';
   title: string; hook: string; foeType: string; place: string;
   weather?: string;    // D-1114: the quest's one weather in words ("rain"), absent when clear
+  odd?: string;        // D-1103 point 1176: the quest's weird faction terms or its foes' battle mod, in plain words
   foes: string[]; boss: string; bossIs?: string; // bossIs: FT-074, the boss's gender as its art draws it
   // foes: E-0387, the fight's own foes (not the boss); a check: its curio's name (place), the reward check (prize) or a hazard (D-1103
   // point 154) and its kind (D-1114); room: D-1114, the room of the LOCATION the node plays in; odds: D-1156, the check's pass chance for
