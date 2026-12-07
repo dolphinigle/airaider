@@ -101,7 +101,10 @@ describe('the quest player translator (D-1116)', () => {
       if (node.boss) {
         bosses++;
         expect(u.find(x => x.t === 'boss')).toMatchObject({ t: 'boss', view: { name: run.quest.bossName } });
-        expect(b.find(x => x.t === 'curio')).toMatchObject({ curio: hoardOf(run.quest), x: 0.9 });
+        // D-1103 point 1220: every reward curio stands at its place and full size from the boss fight's start, the hoard first
+        const at = rewardCurios(run.quest).at;
+        expect(b.find(x => x.t === 'curio')).toMatchObject({ curio: hoardOf(run.quest), x: at[0]!.x, scale: at[0]!.scale });
+        for (const c of at.slice(1)) expect(b.some(x => x.t === 'curio' && x.curio === c.curio && x.add && x.x === c.x && x.scale === c.scale)).toBe(true);
       } else expect(u.some(x => x.t === 'boss')).toBe(false);
       const won = p.events.some(e => e.t === 'fightEnd' && e.outcome === 'win');
       const loot = u.find(x => x.t === 'loot');
@@ -137,7 +140,7 @@ describe('the quest player translator (D-1116)', () => {
     expect(won + lost).toBeGreaterThan(0);
   });
 
-  it('opens the hoard after the boss: the fallen fade, the hoard comes forward and opens, its gold and pieces fly into the bag', () => {
+  it('opens the hoard after the boss: the fallen fade, the hoard (standing at its size since the boss, point 1220) opens, its gold and pieces fly into the bag', () => {
     let seen = 0;
     for (const { played } of runs) for (const p of played) {
       const run = p.before.quest.run!, node = run.quest.nodes[run.at]!;
@@ -145,16 +148,13 @@ describe('the quest player translator (D-1116)', () => {
       seen++;
       const b = beats(p.items), hoard = hoardOf(run.quest);
       expect(b.some(x => x.t === 'remove' && (x.fade ?? 0) > 0)).toBe(true);
-      expect(b.some(x => x.t === 'curio' && x.curio === hoard && (x.move ?? 0) > 0)).toBe(true);
+      expect(b.some(x => x.t === 'curio' && (x.move ?? 0) > 0)).toBe(false); // D-1103 point 1220: no curio grows or moves after the fight
       expect(b.some(x => x.t === 'curio' && x.curio === hoard && x.state === 'open')).toBe(true);
       // D-1103 point 742: one curio a kind of reward, each holding that kind, every piece out of one of them
       const ends = rewardCurios(run.quest), loc = questLocation(run.quest);
       for (const [k, c] of ends.of) if (c !== hoard) expect(loc.curios.find(x => x.slug === c)!.holds).toContain(k);
       expect(ends.at.length).toBe(ends.of.size <= 1 ? 1 : new Set(ends.of.values()).size); // point 757: one curio unless two kinds or more
-      for (const c of ends.at.slice(1)) {
-        expect(b.some(x => x.t === 'curio' && x.curio === c.curio && x.add)).toBe(true);
-        expect(b.some(x => x.t === 'curio' && x.curio === c.curio && x.state === 'open')).toBe(true);
-      }
+      for (const c of ends.at.slice(1)) expect(b.some(x => x.t === 'curio' && x.curio === c.curio && x.state === 'open')).toBe(true); // standing since the boss (point 1220)
       const loots = uis(p.items).filter((x): x is Extract<UiStep, { t: 'loot' }> => x.t === 'loot');
       for (const l of loots) expect(l.from.kind).toBe('curio');
       expect(loots.reduce((a, l) => a + l.pieces.length, 0)).toBe((node.gold > 0 ? 1 : 0) + node.drops.length);

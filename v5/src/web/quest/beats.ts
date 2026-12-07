@@ -59,7 +59,7 @@ export type UiStep =
 export type QItem = { stage: StageBeat } | { ui: UiStep };
 
 /** What the stage shows between nodes: the room on stage, the hoard's curio, the downed mercs lying there, a squad buff's look. */
-export interface StageMemo { room: string | null; hoard: string | null; down: Set<string>; buff: boolean; foes: string[] }
+export interface StageMemo { room: string | null; hoard: string | null; down: Set<string>; buff: boolean; foes: string[]; rewards?: boolean } // rewards: the end's curios stand (point 1220)
 export const newMemo = (): StageMemo => ({ room: null, hoard: null, down: new Set(), buff: false, foes: [] });
 
 export interface NodePlan { items: QItem[]; words: Record<string, string> }
@@ -106,6 +106,8 @@ export function hoardOf(q: Quest): string {
 }
 /** A drop's kind as a curio holds it (D-1103 point 742): a ticket by its kind, a lootbox, goods, an item. */
 export const holdOf = (d: Drop): PrizeHold => d.kind === 'ticket' ? d.ticket.kind : d.kind === 'box' ? 'lootbox' : d.kind;
+/** D-1103 points 742, 1220: the end's curios as stage beats, each at its place and full size (the hoard first, then one a kind of reward). */
+const rewardSetup = (q: Quest): StageBeat[] => rewardCurios(q).at.map((c, i) => ({ t: 'curio' as const, curio: c.curio, x: c.x, scale: c.scale, ...(i ? { add: true } : {}) }));
 /** Where the end's curios stand (x, scale), the hoard first: spread over the right of the room, smaller as they grow in number. */
 const REWARD_AT = (n: number): { x: number; scale: number }[] => {
   const xs = n <= 1 ? [0.72] : n === 2 ? [0.64, 0.84] : n === 3 ? [0.6, 0.75, 0.9] : Array.from({ length: n }, (_, i) => 0.55 + (0.39 * i) / (n - 1));
@@ -300,7 +302,10 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
   const lineFoes = foes ?? [];
   const boss = node.kind === 'fight' && node.boss ? lineFoes.find(f => f.boss) : undefined;
   if (node.kind === 'fight') {
-    if (node.boss) { memo.hoard = hoardOf(q); setup.push({ t: 'curio', curio: memo.hoard, x: 0.9, scale: 0.7 }); } // the hoard behind the boss (point 178)
+    // the hoard behind the boss (point 178); D-1103 point 1220 (the designer: "for final quest room, dont make the curios "zoom in" after the
+    // fight, it was weird. just make them full sized from start positioned behind the enemies"): every reward curio stands at its own place
+    // and size from the start, behind the foes, and nothing moves after the fight
+    if (node.boss) { memo.hoard = hoardOf(q); setup.push(...rewardSetup(q)); memo.rewards = true; }
     if (lineFoes.length) setup.push({ t: 'spawn', enter: 'stand', actors: lineFoes.map((f, j): ActorSpec => ({
       id: f.id, side: 'foe', sheet: foeArchSheet(q.foeType, f.arch, '', f.boss ? 'boss' : f.ver), slot: foeSlot(j, lineFoes.length), hp: round(f.hp), max: round(f.maxHp), boss: f.boss,
       ...(f.ver === 'elite' ? { status: { aura: 'elite' as const } } : {}),
@@ -334,10 +339,7 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
     if (memo.foes.length) S({ t: 'remove', ids: memo.foes, fade: 700 });
     memo.foes = [];
     memo.hoard ??= hoardOf(q);
-    const rc = rewardCurios(q), [h0, ...ex] = rc.at;
-    S({ t: 'curio', curio: memo.hoard, x: 0.9, scale: 0.7 }); // already there after the boss: this is a no-op move
-    for (const c of ex) S({ t: 'curio', curio: c.curio, x: c.x, scale: c.scale, add: true }); // D-1103 point 742: a curio a kind of reward
-    S({ t: 'curio', curio: memo.hoard, x: h0?.x ?? 0.72, scale: h0?.scale ?? 1, move: 1200 });
+    if (!memo.rewards) { for (const b of rewardSetup(q)) S(b); memo.rewards = true; } // point 1220: already standing after the boss; else now, at their size
   }
   for (const e of speeches) if (e.moment === 'before') say(e);
 
