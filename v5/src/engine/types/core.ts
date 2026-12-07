@@ -186,6 +186,7 @@ export type ReportDid = 'quest' | 'work' | 'lesson' | 'patient' | 'loan' | 'idle
 export type NoteKind = 'death' | 'left' | 'leveled' | 'held' | 'hurt' | 'rung' | 'ticket' | 'rich' | 'skill' | 'win' | 'loss' | 'newcomer' | 'built' | 'hungry' | 'sank' | 'cheered' | 'demoted'
   | 'lesson' | 'loan' | 'patient' | 'idle' | 'work'
   | 'shortage' | 'runout' | 'request' | 'event' | 'season' | 'rare' // D-0629, D-0630
+  | 'taste' | 'enjoy' // D-1103 point 1183: a need good served the first time; now and then, a good a merc uses
   | 'healed' // D-0642: an injury healed this week
   | 'raised' | 'tie'; // D-1103 point 768: a building raised a tier (a new one is 'built'); a relationship notice
 /** D-0600: one of the week's notable things and who speaks of it: `why` in plain words, no numbers (the reason beside the bubble and the

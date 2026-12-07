@@ -17,12 +17,14 @@ import { MEMORY_KINDS } from '../chronicle';
 import { moraleLevelFor } from '../base/week';
 import { levelTable } from '../roster';
 import { allUnits, findMerc, findUnit, hash } from '../util';
+import { needName } from '../data/content';
 
 /** How notable each kind is (higher first): a death or a leaving, a level-up, a held one, an injury, a Prestige rung, a find, a
  *  rich quest, a skill up, the quest's result, a newcomer, a building, a need gone short, a big Morale swing, then the plain weeks. */
 const NOTE_RANK: Record<NoteKind, number> = {
   death: 100, left: 95, leveled: 90, rare: 88, demoted: 86, held: 85, hurt: 80, built: 78, rung: 75, healed: 72, ticket: 70, rich: 65, event: 62, skill: 60, win: 55, loss: 55,
   request: 54, newcomer: 50, raised: 45, shortage: 42, runout: 41, hungry: 40, sank: 36, cheered: 35, tie: 30, season: 21, lesson: 20, loan: 18, patient: 16,
+  taste: 63, enjoy: 52, // D-1103 point 1183: a new need good above the week's event (else it never got a speaker); a good enjoyed (dealt P.ai.enjoyShare of the weeks) above a newcomer
   idle: 12, work: 10, // D-0629, D-0630: shortage, runout, request, event, season (just above the plain weeks), rare; D-1103 point 768: a new
   // building with the big news (was 45, raised's now); point 769: a relationship notice low (tie)
 };
@@ -34,7 +36,7 @@ export const TOPIC_OF: Record<NoteKind, ReportTopic> = {
   leveled: 'level', held: 'level', demoted: 'level', skill: 'skill', rung: 'prestige',
   win: 'quest', loss: 'quest', hurt: 'quest', rich: 'quest', death: 'quest', ticket: 'quest', rare: 'quest',
   idle: 'work', patient: 'work', healed: 'work',
-  hungry: 'needs', shortage: 'needs', runout: 'needs', cheered: 'needs', sank: 'needs',
+  hungry: 'needs', shortage: 'needs', runout: 'needs', cheered: 'needs', sank: 'needs', taste: 'needs', enjoy: 'needs',
   newcomer: 'company', left: 'company', loan: 'company', request: 'company', tie: 'company', raised: 'base',
   built: 'base', event: 'base', season: 'base', work: 'base', lesson: 'base',
 };
@@ -114,7 +116,8 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
   const paid = evs.filter(e => e.t === 'prestige' && e.milestone).length;
   if (paid) {
     const now = standingAt(rungsPaid(s)), was = standingAt(rungsPaid(s) - paid), up = now.index > was.index;
-    raw.push({ kind: 'rung', why: up ? `saw the company rise to a new standing, ${now.name}, ${now.height}` : `saw the company climb a step, still ${now.name}, ${now.height}`, who: all, big: true });
+    // D-1103 point 1184 (the designer: "the minor ones no need, and you can remove mercs commenting on them"): only a new standing is spoken of
+    if (up) raw.push({ kind: 'rung', why: `saw the company rise to a new standing, ${now.name}, ${now.height}`, who: all, big: true });
   }
   // D-0630: finds met at the Inn or bought at the Market this week (a quest's are above)
   const shop = s.roster.tickets.filter(t => t.week === r.week && (t.from === 'inn' || t.from === 'market')).sort((a, b) => b.star - a.star)[0];
@@ -144,6 +147,14 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
     const nm = (id: string): string => findUnit(s, id)?.name ?? '';
     const pair = [...a, ...b].filter(id => s.roster.mercs.some(m => m.id === id));
     if (pair.length) raw.push({ kind: 'tie', why: b.length ? `${how} ${nm(b[0]!)}` : `${how} ${a.slice(1).map(nm).join(' and ')}`.trim(), who: pair });
+  }
+  // D-1103 point 1183: a need good served the first time, by a unit who got it (a merc's need good, a thrall's dread good); and now and then
+  // (P.ai.enjoyShare of the weeks, by hash) a merc of a good it used this week
+  for (const t of s.base.tastes ?? []) if (findUnit(s, t.unit)) raw.push({ kind: 'taste', why: `started getting ${t.good} (${needName(t.need)}) for the first time`, who: [t.unit] });
+  if (hash(`${s.seed}:${r.week}:enjoy`) % 1000 < P.ai.enjoyShare * 1000) {
+    const got = order(Object.keys(s.base.servedNow ?? {}).filter(id => findMerc(s, id) && !findMerc(s, id)!.thrall));
+    const id = got[0], items = id ? s.base.servedNow![id]! : [];
+    if (id && items.length) { const it = items[hash(`${s.seed}:${r.week}:${id}:enjoy`) % items.length]!; raw.push({ kind: 'enjoy', why: `enjoyed the ${it.good} (${needName(it.need)}) this week`, who: [id] }); }
   }
   const { notes, heldMore } = pickNotes(s, r.week, raw);
   r.heldMore = heldMore;

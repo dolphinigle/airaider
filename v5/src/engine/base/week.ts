@@ -603,6 +603,18 @@ export function consumeNeeds(s: GameState, ev: GameEvent[], fed?: FedShares): Re
     if (fed && !b.unit.thrall && (LEAVE_NEEDS as readonly string[]).includes(b.need)) fed[b.need as LeaveNeed][b.unit.id] = fedShare(b);
     if (!b.unit.thrall && isMet(b)) b.unit.unmet = b.unit.unmet!.filter(n => n !== b.need);
   }
+  // D-1103 point 1183 (the designer: "merc should comment when they first start getting a new type of need goods, same as thrall for terrors.
+  // and should rarely comment on a random need goods they are using"): the goods served the first time (a merc's need goods and a thrall's
+  // dread goods apart), and this week's by unit; the first count records without news (a new game's goods are not "new")
+  { const first = s.base.tasted === undefined, seen = new Set(s.base.tasted ?? []), now: Record<string, { good: string; need: string }[]> = {};
+    s.base.tastes = [];
+    for (const b of bs) for (const [g, n] of Object.entries(draws(b))) {
+      if (n * (cover[g] ?? 1) <= EPS) continue;
+      (now[b.unit.id] ??= []).push({ good: g, need: b.need });
+      const k = `${b.unit.thrall ? 't' : 'm'}:${g}`;
+      if (!seen.has(k)) { seen.add(k); if (!first) s.base.tastes.push({ good: g, unit: b.unit.id, need: b.need }); }
+    }
+    s.base.tasted = [...seen].sort(); s.base.servedNow = now; }
   // D-1067: the Morale buildings' staff serve the thralls too: their share as Terror, under its own key (setMorale sums the needs)
   { const svc = Math.round(staffTerror(s) * 100) / 100; if (svc > EPS) for (const t of s.roster.thralls) t.needs.Service = svc; }
   for (const l of lines.values()) {

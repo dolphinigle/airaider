@@ -145,6 +145,9 @@ export interface GoodAccess { mode: AccessMode; recruits: boolean }
 
 export interface BaseState {
   buildings: Record<string, BuildingState>; // built buildings by name
+  tasted?: string[];       // D-1103 point 1183: the need goods the mercs ('m:<good>') and thralls ('t:<good>') have been served, ever
+  tastes?: { good: string; unit: string; need: string }[]; // point 1183: the goods served the first time this week, a unit who got each
+  servedNow?: Record<string, { good: string; need: string }[]>; // point 1183: this week's goods by unit (the rare remark on one)
   hold: HoldState;         // D-1193: the slots the buildings stand in
   lessons: Lesson[];       // the Training Ground's programs, one per student (D-0405)
   research: string[];      // buildings unlocked by research, start nodes included (D-0307); the Library is unlocked, unbuilt
