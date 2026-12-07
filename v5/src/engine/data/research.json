@@ -70,7 +70,7 @@
   },
   {
    "name": "Captives",
-   "note": "Housing, Control and the thralls' three needs; thralls come around tier 2.: the Prison houses captives and thralls; the Torture Chamber's Thrall masters give Control before the first thrall is made (in the Training Pit's conversion lesson).",
+   "note": "Housing, Control and the thralls' three needs; thralls come around tier 2. point 1225: the Training Pit, then the Torture Chamber, then the thralls' three needs.: the Prison houses captives and thralls; the Torture Chamber's Thrall masters give Control before the first thrall is made (in the Training Pit's conversion lesson).",
    "ramp": false,
    "nodes": [
     {
@@ -80,9 +80,17 @@
      "start": false
     },
     {
-     "id": "Torture Chamber",
+     "id": "Training Pit",
      "parents": [
       "Prison"
+     ],
+     "subtitle": "Captive and thrall lessons",
+     "start": false
+    },
+    {
+     "id": "Torture Chamber",
+     "parents": [
+      "Training Pit"
      ],
      "subtitle": "Thrall masters · Control",
      "start": false
@@ -98,7 +106,7 @@
     {
      "id": "Thrall Mess",
      "parents": [
-      "Prison"
+      "Torture Chamber"
      ],
      "subtitle": "Food · vegetables, water",
      "start": false
@@ -106,17 +114,9 @@
     {
      "id": "Discipline Yard",
      "parents": [
-      "Prison"
+      "Torture Chamber"
      ],
      "subtitle": "Discipline · wood, flax",
-     "start": false
-    },
-    {
-     "id": "Training Pit",
-     "parents": [
-      "Prison"
-     ],
-     "subtitle": "Captive and thrall lessons",
      "start": false
     },
     {

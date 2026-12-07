@@ -106,8 +106,10 @@ describe('the hold (D-1200)', () => {
     run(s, { t: 'build', building: 'Prison' });
     expect(at(s, 0, 1)).toBe('Prison');
     open(s, 1, 1);
+    run(s, { t: 'build', building: 'Training Pit' }); // D-1103 point 1225: the Torture Chamber follows the Training Pit
+    open(s, 2, 1);
     run(s, { t: 'build', building: 'Torture Chamber' });
-    expect(at(s, 1, 1)).toBe('Torture Chamber');
+    expect(slotOf(s, 'Torture Chamber')[0]!.floor).toBe(1);
   });
 
   it('moves a room into an open slot (the old one stays open) and swaps two rooms, free; refuses earth, air and its own slot', () => {

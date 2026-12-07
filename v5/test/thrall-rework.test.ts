@@ -57,11 +57,12 @@ describe('D-1063: the buildings', () => {
     expect(JOBS['Discipline Yard']).toEqual([]);
     expect(JOBS['Captive Yard']).toEqual([]); // D-1188, D-1244: the Warden went to the Training Pit's conversion lesson
   });
-  it('research: Prison, then the Torture Chamber, then the Captive Yard; the Mess, the Discipline Yard and the Pit under the Prison', () => {
+  it('research (D-1103 point 1225): Prison, then the Training Pit, then the Torture Chamber, then the Captive Yard, the Mess and the Discipline Yard', () => {
     expect(RESEARCH_NODES.Prison!.parents).toEqual([]);
-    expect(RESEARCH_NODES[TORTURE]!.parents).toEqual(['Prison']);
+    expect(RESEARCH_NODES[TORTURE]!.parents).toEqual(['Training Pit']); // D-1103 point 1225 (was the Prison)
     expect(RESEARCH_NODES['Captive Yard']!.parents).toEqual([TORTURE]);
-    for (const b of ['Thrall Mess', 'Discipline Yard', 'Training Pit']) expect(RESEARCH_NODES[b]!.parents, b).toEqual(['Prison']);
+    expect(RESEARCH_NODES['Training Pit']!.parents).toEqual(['Prison']); // D-1103 point 1225
+    for (const b of ['Thrall Mess', 'Discipline Yard', 'Captive Yard']) expect(RESEARCH_NODES[b]!.parents, b).toEqual(['Torture Chamber']);
   });
   it('the Torture Chamber: unlimited Thrall master places at goods and gold (no Prestige), mercs only; its three toggles a tier from T2', () => {
     const slot = treeOf(TORTURE).find(n => n.kind === 'slot')!;

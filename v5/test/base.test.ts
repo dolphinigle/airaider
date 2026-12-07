@@ -204,6 +204,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(buildingOutput(s, 'Dormitory')).toBe(0); // D-1136: the Dormitory has a Job now (the Maid, point 542): unstaffed it makes no work, as a Mess Hall
     expect(s.base.buildings.Dormitory!.eff).toBeGreaterThan(0); // and still serves Quarters, built and lit (D-0495)
     build(s, 'Prison');
+    build(s, 'Training Pit'); // D-1103 point 1225: the Torture Chamber follows the Pit
     build(s, 'Torture Chamber'); // D-1063: the Captive Yard comes after it
     build(s, 'Captive Yard');
     week(s);
@@ -775,7 +776,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(parent('Colosseum')).toEqual(['Library']);
     // the whole section table (prestige.md "Section edges")
     const EDGES: Record<string, string[]> = {
-      Prison: ['Torture Chamber', 'Thrall Mess', 'Discipline Yard', 'Training Pit'], 'Torture Chamber': ['Captive Yard'], // D-1063
+      Prison: ['Training Pit'], 'Training Pit': ['Torture Chamber'], 'Torture Chamber': ['Captive Yard', 'Thrall Mess', 'Discipline Yard'], // D-1063; D-1103 point 1225: the Pit, then the Chamber, then the needs
       Farm: ['Tailor', 'Kitchen', 'Brewery', 'Pasture', 'Alchemy Lab', 'Scriptorium'], Scriptorium: ['Atelier'], // D-1136: the new workshops
       'Work Yard': ['Hunter\'s Lodge', 'Mage Tower', 'Shrine', 'Workshop', 'Mine'], Mine: ['Smithy'], // D-1136: the Smithy follows the Mine (ore); D-1103 point 1169: the Mage Tower the Work Yard (stone)
       Library: ['Garden', 'Guild Hall', 'Museum', 'Tournament Grounds', 'Salon', 'Zoo', 'Colosseum'], 'War Room': ['Market'], Inn: ['Training Ground'],
