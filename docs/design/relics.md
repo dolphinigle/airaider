@@ -30,8 +30,8 @@ Each (mod, star) is one entry, nine a mod by half stars. An entry's rarity tier 
 
 ## 4. The Reliquary and the Relic menu
 
-- **The Reliquary** is staffless (D-1236): building it opens the Relic menu; its Effectiveness (1 + 10% a tier step) multiplies every held relic's mods. Thralls hold relics from its tier 2.
-- **Every merc holds one relic** (thralls from the Reliquary's tier 2). A relic given works at once (D-1103 point 1033: "it should be instant, now that weve reworked it"; was the next week). A unit that leaves drops its relic into the stock.
+- **The Reliquary** is staffless (D-1236): building it opens the Relic menu; its Effectiveness (1 + 10% a tier step) multiplies every held relic's mods. Thralls hold relics from its build, as mercs (D-1103 point 1228; was its tier 2).
+- **Every merc and every thrall holds one relic** (D-1103 point 1228). A relic given works at once (D-1103 point 1033: "it should be instant, now that weve reworked it"; was the next week). A unit that leaves drops its relic into the stock.
 - **The Relic menu** (both UIs): give, take off, swap, sell, the orbs and the hunt. Text is minimal: stars as symbols, rarity as colour.
 - **The GUI's layout for 30+ units** (D-1103 points 1005, 1009): one screen, no page scroll. Left, the shelf (loose or all, by star or Value; the orbs; drag a relic onto any unit). Right, the company (empty sockets first, then the relics that work least) or, a relic picked, its card (the orbs that work on it, the hunt, take off, sell) over **Who gains**: every unit it helps, ranked by the gain in relicPower over what it holds, its mods lit or dimmed for each, Give or Swap; the units it does nothing for only counted. Picking a unit sorts the shelf for it. **✨ Best fit** (the text UI's `rbf`): greedy moves, each loose relic to the unit it gains most, a given-up relic back to the loose ones; 📌 pins keep units out.
 

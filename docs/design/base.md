@@ -59,7 +59,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 
 - **No building, room or cell holds a relic** (D-1179): the Relic slots research, every building's slot and its Type ask, the slot score and its wants, a relic's Effectiveness on a building, and the Dormitory's and the Prison's relic upgrades are gone. The building half of the relics' Effectiveness share is in the toggles (balance.md R17, R72).
 - **The Reliquary** is a tier-1 building, the Inn for relics: its one Artisan (D-1181, D-1103 points 716-718: any unit, working at its best skill or the Skill notice's) crafts one relic Unknown a staffed week, free, at the lowest Value (0 Value stars), leaning to its skill and that skill's Types; from tier 2 a stock relic sacrificed as the material gives the relic its value; its Effectiveness and toggles (Polishing Balm T2, Blessed Wash T3, Curio Cabinets T4) raise only that ticket's rarity, by the Inn's rule on the loot table's relic row. Its Type notice (T1) and Skill notice (T2) lean its own tickets at Likely (80%), free.
-- **Building it opens the Relic menu,** a screen of its own: every merc holds at most one relic, every thrall from the Reliquary's tier 2; give, take off, swap, sell and reveal relic tickets happen there. Before it, relics wait in the stock or sell at the Market. A relic given works at once (D-1103 point 1033); a relic of another Type than the unit wants works at half. Relic rules: [relics.md](relics.md).
+- **Building it opens the Relic menu,** a screen of its own: every merc and every thrall holds at most one relic (D-1103 point 1228: thralls from its build, was its tier 2); give, take off, swap, sell and reveal relic tickets happen there. Before it, relics wait in the stock or sell at the Market. A relic given works at once (D-1103 point 1033); a relic of another Type than the unit wants works at half. Relic rules: [relics.md](relics.md).
 
 ### Special effects (the essentials only in v5)
 
@@ -236,7 +236,7 @@ None.
 12. Making a unit consumes its recipe's inputs; a good whose inputs are missing is not made (D-0300, D-0302).
 13. A raw gatherable's yield upgrade costs some of that good; workshop recipes and starting goods do not (D-0305, D-0308).
 14. A toggle consumes only goods of its tier or lower, exists only from tier 2, and does not run in a week the stock can't cover it (D-0300, D-0308).
-15. No building, room or cell holds a relic; every merc holds at most one, every thrall from the Reliquary's tier 2, given on the Relic menu the Reliquary opens (D-1179; was D-0300, D-0427, D-1022).
+15. No building, room or cell holds a relic; every merc and every thrall holds at most one (thralls from its build, D-1103 point 1228), given on the Relic menu the Reliquary opens (D-1179; was D-0300, D-0427, D-1022).
 16. A relic of another Type than its unit wants works at half; a relic given works at once (D-1103 point 1033, was the next week; D-1179; was D-0427's Type gate).
 17. A building theme changes only the Job's title, flavor and wanted traits; skill, slot count and output are unchanged (D-0303, D-0308; D-1179: no relic Style).
 18. The Market sells a small stock without a Trader and its full stall with one, and selling works without one (D-0300, D-0329); its Trader place opens at tier 2 (D-0780).

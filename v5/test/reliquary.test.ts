@@ -61,16 +61,13 @@ describe('D-1236: the staffless Reliquary', () => {
 });
 
 describe('D-1179: the Relic menu and the one relic a unit holds', () => {
-  it('before the Reliquary nobody holds a relic; built, every merc can hold one, thralls from its tier 2', () => {
+  it('before the Reliquary nobody holds a relic; built (tier 1), every merc and every thrall can hold one (D-1103 point 1228; was thralls from tier 2)', () => {
     const s0 = newGame({ seed: 2 });
     expect(canHoldRelic(s0, s0.roster.mercs[0]!.id)).toBe(false);
     const s = withReliquary(2, 1), t = newMerc(s, { thrall: true });
     s.roster.thralls.push(t);
     s.roster.relics.push(relic('r900'));
     expect(canHoldRelic(s, s.roster.mercs[0]!.id)).toBe(true);
-    expect(canHoldRelic(s, t.id)).toBe(false);
-    expect(step(s, { t: 'giveRelic', relic: 'r900', unit: t.id }).events.some(e => e.t === 'error')).toBe(true);
-    s.base.buildings[RELIQUARY]!.tier = 2; s.base.buildings[RELIQUARY]!.nodes.t2 = 1;
     expect(canHoldRelic(s, t.id)).toBe(true);
     s.screen = { name: 'relics', id: t.id, from: 'base' };
     expect(send(s, { t: 'giveRelic', relic: 'r900', unit: t.id }).s.roster.relics[0]!.holder).toBe(t.id);

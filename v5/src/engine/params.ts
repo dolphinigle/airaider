@@ -702,8 +702,9 @@ export const P = {
 
   // ------------------------------------------------------------ a unit's one relic (D-1179; D-1022: the effect on the unit)
   slots: {
-    // D-1179 (Claude's pick, D-1103 point 706): thralls hold relics from the Reliquary's tier 2 (mercs from its build)
-    thrallTier: 2,
+    // D-1179 (Claude's pick, D-1103 point 706) had thralls hold relics from the Reliquary's tier 2; D-1103 point 1228 (the designer: "thats a
+    // dumb thing. just make level 1 reliquary capable of that"): from its build, as mercs
+    thrallTier: 1,
   },
 
 

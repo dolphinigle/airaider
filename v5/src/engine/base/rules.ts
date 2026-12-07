@@ -141,7 +141,7 @@ export const activeSlots = (act: Record<string, number>, job: number, building: 
 export const terrorOpen = (s: GameState): boolean => s.roster.thralls.length > 0 || !!s.base.buildings['Prison'];
 /** D-1179 (D-1103 point 703): building the Reliquary opens the Relic menu; before it a relic waits in the stock or sells. */
 export const relicMenuOpen = (s: GameState): boolean => !!s.base.buildings[RELIQUARY];
-/** D-1179 (Claude's pick, D-1103 point 706): thralls hold a relic from the Reliquary's tier 2 (P.slots.thrallTier); mercs from its build. */
+/** D-1179: thralls hold a relic from the Reliquary's tier P.slots.thrallTier (D-1103 point 1228: 1, its build, as mercs). */
 export const thrallRelicsOpen = (s: GameState): boolean => (s.base.buildings[RELIQUARY]?.tier ?? 0) >= P.slots.thrallTier;
 /** The units that can hold a relic now: every merc once the menu is open, every thrall from the Reliquary's tier 2 (never a captive). */
 export const relicHolders = (s: GameState): Merc[] => [...(relicMenuOpen(s) ? s.roster.mercs : []), ...(thrallRelicsOpen(s) ? s.roster.thralls : [])];
