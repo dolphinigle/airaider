@@ -305,3 +305,19 @@ describe('D-1103 point 1122: a quest whose weird mod needs a skill leans its che
     expect(hit / all).toBeLessThan(0.9);
   });
 });
+
+describe('D-1103 point 1180: the Broker\'s Hall\'s requests come from factions too', () => {
+  it('with the Embassy up and a faction dealing, some requests are its (its envoy the client), and none without the Embassy', async () => {
+    const { dealRequest } = await import('../src/engine/contracts/broker');
+    const f = FACTIONS[0]!, s = withFavour({ [f.id]: 200 });
+    s.base.buildings.Prison = makeBuilding('Prison');
+    s.rng = seedRng(7);
+    const rs = Array.from({ length: 60 }, () => dealRequest(s, 'easy'));
+    const theirs = rs.filter(r => r.faction?.id === f.id);
+    expect(theirs.length).toBeGreaterThan(0);
+    for (const r of theirs) { expect(r.client).toContain(f.name); expect(r.faction!.favour).toBeDefined(); }
+    const t = newGame({ seed: 5 });
+    t.rng = seedRng(7);
+    expect(Array.from({ length: 60 }, () => dealRequest(t, 'easy')).some(r => r.faction)).toBe(false);
+  });
+});

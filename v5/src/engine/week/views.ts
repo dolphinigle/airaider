@@ -12,6 +12,7 @@ import { setMoraleProjector } from '../base/training';
 import { holdOrder, boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungReward, rungsPaid, relicMorale, RELIQUARY, graceLine, graceView, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialUnits, placeTier, prestigeCovers } from '../base/rules';
 import { OWN_NODE, goodValue, inputUnits, isPrestigeBuilding, needItems } from '../base/tree';
+import { uniqueBonus } from '../base/week';
 import { buildingTicketOdds, ticketIr, moraleNeed, innLookFor, looksLines, reliquaryE, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
@@ -687,9 +688,11 @@ export function workDoes(s: GameState, name: string): string[] | null {
     `One trainee at a time${name === 'Training Pit' ? ' (a captive or a thrall)' : ' (a merc)'}; a second Trainer place opens at tier 3. A Trainer works at the skill it teaches${name === 'Training Pit' ? ' (a captive\'s Obedience on Intimidation)' : ''}, and its work becomes ${P.training.xpPerWp} skill XP a week for every point, up to its own level in that skill.`,
     ...(name === 'Training Pit' ? [`Every captive request asks Obedience at its level (a thrall has none). It also makes a captive a thrall (a Trainer with any Intimidation, 1 week) or wins it over as a merc (any Trainer, more weeks). This week's lessons: ${pitXp(s)} skill XP.`] : ['More work teaches faster; two Trainers on one trainee add their XP.']),
   ];
+  if (isPrestigeBuilding(name)) { const u = uniqueBonus(s, name); if (u) return [ // D-1103 point 1181
+    `Unique bonus: up to +${Math.round(u.max * 10) / 10} Prestige more, growing with ${u.words}. Now ${Math.round(u.stat * 10) / 10}, giving +${Math.round(u.bonus * 10) / 10} (never more than its workers' own Prestige).`] ; }
   if (name === 'Contracts Office') {
     return [ // D-1019, D-1035; D-1096 point 38: no Job
-      "The office's Effectiveness raises what every offer pays over its worth; the tier sets how many are offered.",
+      "The office's Effectiveness raises what every offer pays over its worth; the Second Offer upgrade (tier 2) adds a second side quest.", // D-1103 point 1164
       `${payRule(s)}.`,
     ];
   }

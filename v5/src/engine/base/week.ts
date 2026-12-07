@@ -184,6 +184,20 @@ function heal(s: GameState, b: BuildingState, id: string, ev: GameEvent[]): Work
 
 // ------------------------------------------------------------ step 3b: Prestige held
 
+/** D-1103 point 1181 (the designer: "so i think pretsige buiding uqnieu bonus is very obscure, nothing explaining it?"): what each Prestige
+ *  building's unique bonus grows with, in words for both UIs. */
+export const BONUS_WORDS: Record<string, string> = {
+  Library: 'the Prestige you have spent', Colosseum: "the stars of the relics your thralls hold (their average)", Armory: "the stars of the relics your mercs hold (their average)",
+  Museum: 'the stars of every relic in use (their average)', Garden: "the worth of the goods made this week", 'Guild Hall': 'the quests you have won',
+};
+/** The unique bonus of a Prestige building now: what it reads (`stat`), what it pays (`bonus`), and the most it can pay at this Effectiveness (`max`). */
+export function uniqueBonus(s: GameState, name: string): { stat: number; bonus: number; max: number; words: string } | null {
+  const k = P.prestige.bonusK[name], x = bonusStat(s, name), b = s.base.buildings[name];
+  if (!k || x == null || !b) return null;
+  const pr = P.prestige, max = pr.bonusShare * pr.buildingMaxW * pr.buildingPerW * b.eff;
+  const work = pr.buildingPerW * (s.base.wp[name]?.wp ?? 0);
+  return { stat: x, bonus: Math.min(work, max * (x / (x + k))), max, words: BONUS_WORDS[name] ?? '' };
+}
 /** A Prestige building's unique-bonus stat (prestige.md table; the Salon and Zoo have none in v5, D-0300). */
 function bonusStat(s: GameState, name: string): number | null {
   const avg = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
@@ -243,7 +257,7 @@ export function prestigeContributions(s: GameState, wps: Record<string, Wp> = s.
     src[b.name] = work + bonus;
     details[b.name] = [
       { id: 'work', name: `${jobsOf(b.name)[0]!.name} work`, amount: work },
-      { id: 'bonus', name: 'Unique bonus', amount: bonus },
+      { id: 'bonus', name: `Unique bonus: ${BONUS_WORDS[b.name] ?? 'its own stat'}`, amount: bonus }, // D-1103 point 1181
     ];
   }
   return { sources: src, details };

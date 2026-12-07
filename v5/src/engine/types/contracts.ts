@@ -89,6 +89,7 @@ export interface CaptiveRequest {
   weeks: number;           // the training weeks at its row (two lessons back to back below Lv 11, side by side from Lv 11)
   until: number;           // the last week it stands
   pay: { gold: number; drops: Drop[] }; // the budget: its gold share in gold, the rest a loot pull (stamped, D-1100)
+  faction?: DealFaction; // D-1103 point 1180: a faction's request (the Embassy built, the faction dealing), its free favour paid when filled
   client: string;
   text: string;
   result?: string;
