@@ -12,9 +12,10 @@
 
 import { P, stepTarget, workW } from '../params';
 import { GOODS, type SkillName } from '../data';
-import type { CaptiveOffer, Choice, ContractsCommand, ContractsState, GameEvent, GameState, LoanOffer, Merc, Offer, OfferKind, Relic, RelicOffer, SupplyOffer } from '../types';
+import type { CaptiveOffer, Choice, ContractsCommand, ContractsState, GameEvent, GameState, LoanOffer, Merc, Offer, OfferKind, Relic, RelicOffer, SupplyOffer, DealFaction } from '../types';
 import { chance, int, pick, weighted } from '../rng';
 import { err, findMerc, hashPick, idNum, newId, round1, tally } from '../util';
+import { QUEST_GIVERS } from '../data/pools';
 import { activeNodes, activeTier, workBlock, workFits, buildingEff, dropLessons, goodValue, holderOf, homeJobsOf, lessonsOf, ownGoods, resting, unlockedGoods } from '../base';
 import { worldLevel, worldSquad } from '../quest/board';
 import { baseLevel, captivePrice, gainSkillXp, goneCard, obedienceOf, organicXp, pensOpen, thingPrice } from '../roster';
@@ -37,7 +38,15 @@ const CLIENTS = [
   'a caravan master', 'the village reeve', 'a guild factor', 'a travelling tinker', 'the abbey steward', 'a river-barge captain', 'a hedge-knight\'s squire',
   'the keep\'s quartermaster', 'a spice merchant', 'the mill-wright', 'a border sheriff', 'a collector from the coast',
 ];
-export const clientOf = (s: GameState, id: string): string => hashPick(`${s.seed}:${id}:client`, CLIENTS);
+// D-1103 point 1186 (the designer: "remove AI flavoring side quest quest givers -- nobody reads them. instead, just have like 1000 or something
+// possible quest givesr ... and picka random one. also include extra 100 per faction", then "ok get 2000 quest givers, and 200 per faction"):
+// a side quest's giver from the written pool (E-0470; the twelve stock clients while it is empty), a faction's from its own 200
+export const clientOf = (s: GameState, id: string): string => hashPick(`${s.seed}:${id}:client`, QUEST_GIVERS.general.length ? QUEST_GIVERS.general : CLIENTS);
+/** A side quest's giver when a faction sends it: one of the faction's own givers (E-0470), else its envoy (senderOf). */
+export const sideClient = (s: GameState, d: DealFaction | undefined, id: string, plain: string): string => {
+  const pool = d ? QUEST_GIVERS.factions[d.id] ?? [] : [];
+  return pool.length ? hashPick(`${s.seed}:${id}:giver`, pool) : senderOf(d, plain);
+};
 
 // ------------------------------------------------------------ reads
 
@@ -127,7 +136,7 @@ function dealSupply(s: GameState, pay: OfficePay, dealt: DealPick | null = null)
   const good = leanPick(s.rng, goods, fav), wp = pay.wp / (supplyMultOf(good) - 1); // D-1124 (point 403): a faction's goods x5
   const qty = Math.max(1, Math.round(wp / goodValue(good))), price = Math.round(qty * supplyUnit(good));
   const o: SupplyOffer = { id, kind: 'supply', status: 'open', client: clientOf(s, id), good, qty, price, text: '' };
-  if (dealt) { o.faction = stampDeal(s, dealt, id, Math.max(0, price - qty * goldValue(good)), false); o.client = senderOf(o.faction, o.client); }
+  if (dealt) { o.faction = stampDeal(s, dealt, id, Math.max(0, price - qty * goldValue(good)), false); o.client = sideClient(s, o.faction, id, o.client); }
   o.text = `${o.client}${o.faction ? ',' : ''} wants ${qty} ${good} for ${price} gold.`;
   return o;
 }
@@ -141,7 +150,7 @@ function dealLoan(s: GameState, pay: OfficePay, dealt: DealPick | null = null): 
   if (dealt) {
     // D-1124 (point 398, Claude's): a faction loan pays the merc's week in gold and its surplus S as a pull from the faction's table, stamped now
     o.faction = stampDeal(s, dealt, id, pay.gold, false);
-    o.client = senderOf(o.faction, o.client);
+    o.client = sideClient(s, o.faction, o.id, o.client);
     const pull = factionLoot(s, dealt.faction.id, pay.gold, { difficulty: 'easy', level: pay.level, deal: true, from: 'contract' });
     o.pay = { gold: week + pull.gold, drops: pull.drops };
   }
@@ -186,7 +195,7 @@ function dealCaptiveSale(s: GameState, pay: OfficePay, dealt: DealPick): Captive
   const asks = c.traits.filter(x => ASK_KIND[x.kind]), t = leanPick(s.rng, asks.map(x => x.name), [f.race, ...f.traits, ...f.backgrounds]);
   const o: CaptiveOffer = { id, kind: 'captive', status: 'open', client: clientOf(s, id), skill, level, trait: { kind: ASK_KIND[asks.find(x => x.name === t)!.kind]!, value: t, of: asks.find(x => x.name === t)!.kind }, text: '' };
   o.faction = stampDeal(s, dealt, id, pay.gold, false);
-  o.client = senderOf(o.faction, o.client);
+  o.client = sideClient(s, o.faction, o.id, o.client);
   const pull = factionLoot(s, f.id, pay.gold, { difficulty: 'easy', level: pay.level, deal: true, from: 'contract' });
   o.pay = { gold: pull.gold, drops: pull.drops };
   o.text = `${o.client}, wants a captive with ${saleAskText(o)}, for good: the captive's worth in gold${pullWords(o) ? ` + ${pullWords(o)}` : ''}.`;
@@ -201,7 +210,7 @@ function dealRelicSale(s: GameState, pay: OfficePay, dealt: DealPick): RelicOffe
   const types = [...new Set(s.roster.relics.map(x => x.type))].sort();
   const o: RelicOffer = { id, kind: 'relic', status: 'open', client: clientOf(s, id), relicType: pick(s.rng, types), text: '' };
   o.faction = stampDeal(s, dealt, id, pay.gold, false);
-  o.client = senderOf(o.faction, o.client);
+  o.client = sideClient(s, o.faction, o.id, o.client);
   const pull = factionLoot(s, f.id, pay.gold, { difficulty: 'easy', level: pay.level, deal: true, from: 'contract' });
   o.pay = { gold: pull.gold, drops: pull.drops };
   o.text = `${o.client}, wants ${/^[AEIOU]/.test(o.relicType) ? 'an' : 'a'} ${o.relicType} relic, for good: the relic's worth in gold${pullWords(o) ? ` + ${pullWords(o)}` : ''}.`;

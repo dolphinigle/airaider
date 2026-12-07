@@ -2,18 +2,18 @@
 You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A character's card: Iveta Pamfilov, a Nordic or Slavic human woman, once a mercenary. How they were met: a chained smuggler from the river docks.
-Traits: Proud, Zealous, Curvy, Short.
-They already know Roguery (locks, traps and sneaking).
-battle: the two ways of fighting that fit them best, from: Melee (close combat, with weapons or bare hands), Magic (battle spells), Spirit (holy, nature or fae powers that strike and help), Ranged (bows, slings and thrown weapons).
-background: their exact former trade in one or two words, a specific kind of mercenary.
+A character's card: Khatereh Moslemi, a Persian, Polynesian or island human woman, once a priest. How they were met: a chained smuggler from the river docks.
+Traits: Brave, Stubborn, Curvy.
+They already know Roguery (locks, traps and sneaking), Intimidation (threats).
+work: the two other skills that fit them best, from: Leadership (leading people), Nature (plants and weather), Negotiation (talk and bargains), Crafting (making and mending).
+background: their exact former trade in one or two words, a specific kind of priest.
 Archetypes that fit them, and how each talks:
-- ice queen: cold and clipped, "I see."; keeps you at a distance, no chat
-- tsundere: snappy, then flustered; helps you, then says it was nothing
-- genius: quick and confident, a bit impatient; has already worked it out
-- kekkondere: dreamy and eager; already imagining the two of you together
-- mad scientist: excited, cackles; itching to experiment on whatever is nearby
-- kamidere: slow and certain, like a ruler; expects thanks for joining
+- born leader: steady and sure, gives a quick order; asks whether everyone has eaten
+- tomboy: blunt and sporty; turns everything into a contest
+- knight in shining armor: noble and earnest; looks out for the weak and anyone in danger
+- miser: short and sharp; counts every coin, hates waste
+- know-it-all: lecturing, "actually"; corrects the small things you say
+- disciplinarian: clipped; points out mess, lateness and slouching
 archetypes: two of the six that are unlike each other, or one alone.
 persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
 voice: the one of the archetypes you took that leads how they talk.
@@ -28,7 +28,7 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
  "type": "object",
  "additionalProperties": false,
  "required": [
-  "battle",
+  "work",
   "background",
   "archetypes",
   "persona",
@@ -38,15 +38,15 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
   "bio"
  ],
  "properties": {
-  "battle": {
+  "work": {
    "type": "array",
    "items": {
     "type": "string",
     "enum": [
-     "Melee",
-     "Magic",
-     "Spirit",
-     "Ranged"
+     "Leadership",
+     "Nature",
+     "Negotiation",
+     "Crafting"
     ]
    },
    "minItems": 2,
@@ -60,12 +60,12 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
    "items": {
     "type": "string",
     "enum": [
-     "ice queen",
-     "tsundere",
-     "genius",
-     "kekkondere",
-     "mad scientist",
-     "kamidere"
+     "born leader",
+     "tomboy",
+     "knight in shining armor",
+     "miser",
+     "know-it-all",
+     "disciplinarian"
     ]
    },
    "minItems": 1,
@@ -77,12 +77,12 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
   "voice": {
    "type": "string",
    "enum": [
-    "ice queen",
-    "tsundere",
-    "genius",
-    "kekkondere",
-    "mad scientist",
-    "kamidere"
+    "born leader",
+    "tomboy",
+    "knight in shining armor",
+    "miser",
+    "know-it-all",
+    "disciplinarian"
    ]
   },
   "speech": {

@@ -7,9 +7,8 @@ Each remark stands alone: nobody answers another.
 text: the spoken words only. face: the one that fits the remark.
 Sample lines from another company, to show the style only: We earned this one. / Pay me first, Hale!
 
-n1: Garlak Flintshank (plain), who won the job: Hunt in the roosted castle.
-n2: Bruzzog Coalripper (plain), who saw the company run out of linen.
-n3: Awaz Matini (plain), who is new to the company this week, promising.
+n1: Garlak Flintshank, the company's leader, called Captain (plain), who won the job: Soldiers in the Penner Screens.
+n2: Awaz Matini (plain), who is new to the company this week, talented.
 
 === schema
 {
@@ -17,8 +16,7 @@ n3: Awaz Matini (plain), who is new to the company this week, promising.
  "additionalProperties": false,
  "required": [
   "n1",
-  "n2",
-  "n3"
+  "n2"
  ],
  "properties": {
   "n1": {
@@ -44,28 +42,6 @@ n3: Awaz Matini (plain), who is new to the company this week, promising.
    }
   },
   "n2": {
-   "type": "object",
-   "additionalProperties": false,
-   "required": [
-    "text",
-    "face"
-   ],
-   "properties": {
-    "text": {
-     "type": "string"
-    },
-    "face": {
-     "type": "string",
-     "enum": [
-      "neutral",
-      "happy",
-      "serious",
-      "shocked"
-     ]
-    }
-   }
-  },
-  "n3": {
    "type": "object",
    "additionalProperties": false,
    "required": [

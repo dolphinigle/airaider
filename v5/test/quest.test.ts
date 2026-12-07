@@ -94,7 +94,6 @@ describe('the quest card (quests.md "The quest card")', () => {
   it('3 + 6. every card holds its full data with the AI off, a line of fights and checks ending in the boss, no other node', () => {
     for (let seed = 1; seed <= 30; seed++) {
       const s = newGame({ seed });
-      expect(s.ai.requests.filter(r => r.kind === 'quest').length).toBe(3); // D-0991: three easy cards as built; stage 6: each card asks for its AI text; with the AI off nobody answers
       for (const q of s.quest.board) {
         expect(q.title && q.hook && q.bossName).toBeTruthy();
         // E-0387 section 5: one name a non-boss foe of the whole quest, in line order (the card call replaces them in order)

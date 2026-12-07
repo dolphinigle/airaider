@@ -157,15 +157,6 @@ describe('D-1186: the AI is handed names, never writes them', () => {
       expect(Object.keys((p.schema as { properties: Record<string, unknown> }).properties)).not.toContain('name');
     }
   });
-
-  it('the quest card hands the envoy its dealt name and asks for none', () => {
-    const s = newGame({ seed: 13 });
-    const q = s.quest.board.find(x => x.faction);
-    if (!q) return; // this seed's board has no faction quest: the faction test above covers the envoy
-    const req = aiRequests(s).find(r => r.kind === 'quest' && r.ref === q.id)!, p = promptFor(req);
-    expect(p.user).toContain(q.faction!.envoy);
-    expect(Object.keys((p.schema as { properties: Record<string, unknown> }).properties)).not.toContain('envoy');
-  });
 });
 
 describe('rare personal epithets', () => {

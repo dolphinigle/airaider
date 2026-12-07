@@ -17,7 +17,6 @@ import { aiRequests, auditAi, step } from '../engine/index';
 import type { AiRequest, Command, GameEvent, GameState } from '../engine/types';
 import type { AiCallRecord, AiOptions, AiPrompt } from './types';
 import { DEFAULT_PROVIDER, PROVIDERS, type Provider } from './providers';
-import { boardPrompt, cardsOut } from './prompts/quest';
 import { runOut, runPrompt } from './prompts/run';
 import { recruitPrompt } from './prompts/recruit';
 import { abilitiesPrompt } from './prompts/abilities';
@@ -41,12 +40,12 @@ export const callCost = (tokensIn: number, tokensOut: number): number => (tokens
 type AiText = Extract<Command, { t: 'aiText' }>;
 type Out = Record<string, unknown>;
 
-/** D-1191: the requests that share one call, in request order: a quest's run (its before lines, then its after lines) and the cards of one
- *  board (the quest requests of one week); every other request alone */
+/** D-1191: the requests that share one call, in request order: a quest's run (its before lines, then its after lines); every other
+ *  request alone (a board's cards are dealt from the pools, E-0470) */
 export function callGroups(reqs: readonly AiRequest[]): AiRequest[][] {
   const out: AiRequest[][] = [], by = new Map<string, AiRequest[]>();
   for (const r of reqs) {
-    const k = r.kind === 'run' ? `run:${r.ref}` : r.kind === 'quest' ? `quest:${r.week}` : '';
+    const k = r.kind === 'run' ? `run:${r.ref}` : '';
     const g = k ? by.get(k) : undefined;
     if (g) { g.push(r); continue; }
     const fresh = [r];
@@ -64,7 +63,6 @@ export const promptFor = (reqs: AiRequest | readonly AiRequest[]): AiPrompt => a
 function built(reqs: AiRequest | readonly AiRequest[]): AiPrompt {
   const g: readonly AiRequest[] = Array.isArray(reqs) ? reqs : [reqs as AiRequest], req = g[0]!;
   switch (req.kind) {
-    case 'quest': return boardPrompt(g as Of<'quest'>[]);
     case 'run': return runPrompt(...g as Of<'run'>[]);
     case 'recruit': return recruitPrompt(req);
     case 'abilities': return abilitiesPrompt(req);
@@ -78,7 +76,6 @@ function built(reqs: AiRequest | readonly AiRequest[]): AiPrompt {
 /** a group's answer cut back into each request's own answer (null: that request keeps its fallback) */
 export function splitOut(reqs: readonly AiRequest[], out: Out): (Out | null)[] {
   const req = reqs[0]!;
-  if (req.kind === 'quest') return cardsOut(out, reqs.length);
   if (req.kind === 'run') { const x = runOut(out); return reqs.map(r => (r.kind === 'run' && r.after ? x.after : x.before)); }
   return [out];
 }

@@ -2,10 +2,10 @@
 You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-A relic the company found, first seen as a bundle of oily hides: a piece of metalwork.
-It carries fine fire power, a fine Medieval look, faint help with Mining.
+A relic the company found, first seen as a bundle of oily hides: something to wear.
+It carries fine help with Intimidation (threats).
 
-kind: what it is, one of melee weapon, ranged weapon, firearm, armour, restraints, tool, tableware, contraption.
+kind: what it is, one of cape, hat, boots, gloves, clothes, accessory.
 name: two to four words naming it as that kind, with its look.
 line: two plain sentences, under twenty-five words in total: what the piece is and how it looks, then what it is for, from what it carries.
 
@@ -22,14 +22,12 @@ line: two plain sentences, under twenty-five words in total: what the piece is a
   "kind": {
    "type": "string",
    "enum": [
-    "melee weapon",
-    "ranged weapon",
-    "firearm",
-    "armour",
-    "restraints",
-    "tool",
-    "tableware",
-    "contraption"
+    "cape",
+    "hat",
+    "boots",
+    "gloves",
+    "clothes",
+    "accessory"
    ]
   },
   "name": {

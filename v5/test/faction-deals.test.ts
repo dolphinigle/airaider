@@ -13,6 +13,7 @@ import { attackOf, bestSkill } from '../src/engine/roster';
 import { makeBoard } from '../src/engine/quest/board';
 import { questPlace } from '../src/engine/text';
 import { dealBoard, OFFICE } from '../src/engine/contracts';
+import { QUEST_GIVERS } from '../src/engine/data/pools';
 import { factionLoot } from '../src/engine/factions';
 import { ENEMY_TYPE, ENEMY_TYPES } from '../src/engine/data';
 import { bankRun } from '../src/engine/quest/run';
@@ -257,7 +258,7 @@ describe('the board and the office (D-1103 points 397-402)', () => {
     expect(pay('win')).toBe(40 + q.faction.favour.woods!);
     expect(pay('wipe')).toBe(40);
   });
-  it('the office: a faction offer leans the faction\'s goods, is sent by its envoy and pays its surplus as a faction pull', () => {
+  it('the office: a faction offer leans the faction\'s goods, is sent by one of its givers (E-0470) and pays its surplus as a faction pull', () => {
     const s = withFavour({ isles: 1000, empire: 1000 });
     s.base.buildings[OFFICE] = makeBuilding(OFFICE);
     const got: unknown[] = [];
@@ -265,15 +266,15 @@ describe('the board and the office (D-1103 points 397-402)', () => {
       s.rng = seedRng(200 + w);
       if (s.contracts) s.contracts.offers = []; // D-1103 point 1120: offers stand; clear to deal a fresh board
       dealBoard(s, []);
-      for (const o of s.contracts.offers) if (o.faction) got.push({ kind: o.kind, f: o.faction.id, text: o.text, favour: o.faction.favour });
+      for (const o of s.contracts.offers) if (o.faction) { expect(QUEST_GIVERS.factions[o.faction.id]).toContain(o.client); got.push({ kind: o.kind, f: o.faction.id, text: o.text.slice(o.client.length + 2), favour: o.faction.favour }); }
     }
     expect(got).toEqual([
       // D-1103 point 977: a T1 unit is 0.379 WP (was 1), so the bundle is 3 wood for about the same WP
-      { f: 'isles', favour: { isles: 0.1 }, kind: 'supply', text: 'Atmojo, trade captain of Southern Isles, wants 3 wood for 14 gold.' },
+      { f: 'isles', favour: { isles: 0.1 }, kind: 'supply', text: 'wants 3 wood for 14 gold.' },
       // D-1136: the base's own goods (ownGoods) hold every line's build materials now, so the Supplies' goods moved
-      { f: 'empire', favour: { empire: 0.1 }, kind: 'supply', text: 'Wushan, court scribe of Eastern Empire, wants 3 stone for 14 gold.' },
+      { f: 'empire', favour: { empire: 0.1 }, kind: 'supply', text: 'wants 3 stone for 14 gold.' },
       // D-1103 point 977: iron's unit is 0.916 WP (was 3.15), so one iron (the floor) pays 11 gold, its surplus under a tenth of a favour point
-      { f: 'empire', favour: { empire: 0 }, kind: 'supply', text: 'Wushan, court scribe of Eastern Empire, wants 1 iron for 11 gold.' /* D-1103 points 710-711: the seeded name moved */ }, // D-1179: the envoy's name moved (was Bo) // D-1139: S an offer re-derived (contracts.surplusWp), its favour 0.2; D-1178: the envoy's name moved with the dice
+      { f: 'empire', favour: { empire: 0 }, kind: 'supply', text: 'wants 1 iron for 11 gold.' /* D-1103 points 710-711: the seeded name moved */ }, // D-1179: the envoy's name moved (was Bo) // D-1139: S an offer re-derived (contracts.surplusWp), its favour 0.2; D-1178: the envoy's name moved with the dice
     ]); // a tier-1 office at threat Lv 1: one Supply a week, S about 3 gold (paid in gold: under a favour point)
   });
 });
@@ -307,7 +308,7 @@ describe('D-1103 point 1122: a quest whose weird mod needs a skill leans its che
 });
 
 describe('D-1103 point 1180: the Broker\'s Hall\'s requests come from factions too', () => {
-  it('with the Embassy up and a faction dealing, some requests are its (its envoy the client), and none without the Embassy', async () => {
+  it('with the Embassy up and a faction dealing, some requests are its (one of its givers the client), and none without the Embassy', async () => {
     const { dealRequest } = await import('../src/engine/contracts/broker');
     const f = FACTIONS[0]!, s = withFavour({ [f.id]: 200 });
     s.base.buildings.Prison = makeBuilding('Prison');
@@ -315,7 +316,7 @@ describe('D-1103 point 1180: the Broker\'s Hall\'s requests come from factions t
     const rs = Array.from({ length: 60 }, () => dealRequest(s, 'easy'));
     const theirs = rs.filter(r => r.faction?.id === f.id);
     expect(theirs.length).toBeGreaterThan(0);
-    for (const r of theirs) { expect(r.client).toContain(f.name); expect(r.faction!.favour).toBeDefined(); }
+    for (const r of theirs) { expect(QUEST_GIVERS.factions[f.id]).toContain(r.client); expect(r.faction!.favour).toBeDefined(); } // E-0470: one of its own givers
     const t = newGame({ seed: 5 });
     t.rng = seedRng(7);
     expect(Array.from({ length: 60 }, () => dealRequest(t, 'easy')).some(r => r.faction)).toBe(false);

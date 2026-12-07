@@ -1,0 +1,30 @@
+Write speech bubbles for mercenaries on a fantasy quest that has just played out. Plain spoken words, three to eight words a bubble.
+
+intro: one bubble as the squad sets out, about the quest itself: the place, the foes, the job or what is worth a remark.
+
+Each step below says what lay ahead, then what happened there. before: one bubble as the squad reaches that step, about what lies just ahead, said by someone who does not know yet how it goes, so it gives no hint of what happens there. For a step that needs a skill, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. They sound as sure as their odds: very likely, likely, a toss-up, unlikely or a long shot. The odds set how sure they sound; how it goes stays unsaid.
+
+after: one bubble said right after that step, about what just happened there to the speaker or a squadmate. A standout moment is good to remark on. A merc who went down still talks, hurt; a merc who died says nothing after that. After a step that needs a skill, whoever tried it says how it went with that thing, given its odds.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. face: the face they make saying it.
+
+names (before the rest): under each foe's key, what to call that foe: a kind of foe in new words (not the words given, not a person's name), singular, one to three words, as "Bone Hound" for a skeletal dog. The lines may call the foes by these or by the names in the steps.
+
+In reward, give each merc alive at the end one end line: what they say on the way home, about the subject the Home talk lines give that merc.
+
+Examples from another quest:
+intro: Lior: Bandits again? Easy money.
+n1 (room "Forest track": fight with bandits. Then: won; Lior hit the foes hardest): before: Lior: Here they come. after: Lior: That went quick.
+n2 (room "Chapel": Sealed reliquary (needs Lore, to read its old script) to win a purse of gold there; a fail loses it. Odds: very likely. Then: Lior tried it and pulled it off: they won a purse of gold): before: actor: Old script. I can read this. after: Lior: Old words, and gold behind them.
+Home talk, Lior: Isolde standing in front, taking the blows. Lior: Thanks for that, Isolde.
+
+Quest: Hunt in the demon bazaar. Cultists gather near the demon bazaar.
+Place: the demon bazaar. Weather: cold snap. Foes: Cultists (robed fanatics: hexes, fire rites, sacrificial knives).
+Worth a remark: word is the foes there are weak to Eilaria's steel.
+Name the foes: f1 Wolfkin eye-shield knight (male); f2 Rite-knife sister, southerner (female).
+Mercs:
+m1 Eilaria Dusklight, a woman: Mad scientist; Diligent. Eilaria leads the company; others may call Eilaria Captain at times.
+n1: room "Spice stalls": Brimstone till (needs Roguery, to pick the till's little grille lock) to win a purse of gold there; a fail loses it. Odds: very likely. Then: Eilaria tried it and pulled it off: they won a purse of gold.
+n2: room "The peddler's great tent": fight with Wolfkin Eye-Shield Knight (he), Rite-Knife Sister (she). Then: won.
+End: the quest was done; brought home the full purse.
+Home talk, m1: Eilaria winning a purse of gold at the brimstone till.

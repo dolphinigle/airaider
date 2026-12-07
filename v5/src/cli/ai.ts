@@ -61,7 +61,7 @@ export function sampleRequests(seed: number): AiRequest[] {
 export function sampleEntries(seed: number): [string, AiRequest][] {
   let s = newGame({ seed });
   const out = new Map<string, AiRequest>();
-  const take = (st: GameState): void => { for (const r of aiRequests(st)) if (!out.has(sampleKey(r)) || (r.kind === 'quest' && r.drops.length > (out.get('quest') as typeof r).drops.length)) out.set(sampleKey(r), r); };
+  const take = (st: GameState): void => { for (const r of aiRequests(st)) if (!out.has(sampleKey(r))) out.set(sampleKey(r), r); };
   take(s);
   const veteran = clone(s);
   veteran.week += P.epithets.minWeeks;
@@ -96,10 +96,6 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   // the Base report's bubbles: the run played out, the week resolved
   s = step(s, { t: 'goAll' }).state;
   take(s);
-  // X2 (D-0466, D-0467): the quest card's finds get their Guaranteed leans as given facts; a week-1 board deals plain ones, so the
-  // sample adds a find with two leans (a skill and a race) to show that variant of the call
-  const qr = out.get('quest');
-  if (qr?.kind === 'quest' && !qr.drops.some(d => d.leans?.length || d.is?.length)) out.set('quest', { ...qr, drops: [...qr.drops, { kind: 'recruit', star: 'fine', leans: ['Doctor'], is: ['wolfkin', 'woman'] }] });
   // D-0548: a recruit with a dealt speech quirk (rare, so the sample adds one)
   const rec = out.get('recruit'), quirkReq = rec?.kind === 'recruit' ? { ...rec, quirk: rec.quirk ?? QUIRKS[0]! } : undefined;
   // D-0821: the recruit card once for each other human race, so each mask is pinned in place (the sample recruit is a northern human)
@@ -116,15 +112,13 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
 }
 
 /** `prompts [--seed 7]`: render one prompt of each call to test/prompts/<kind>.txt; prints each one's size in characters. D-1191: as the
- *  game asks them: the run's two requests in one prompt (run.txt), the sample card with the rest of its board (quest.txt) */
+ *  game asks them: the run's two requests in one prompt (run.txt) */
 export function renderPrompts(seed: number): void {
   const dir = resolve(V5_ROOT, 'test/prompts'), entries = sampleEntries(seed), of = (k: string): AiRequest | undefined => entries.find(([x]) => x === k)?.[1];
   mkdirSync(dir, { recursive: true });
   for (const [k, r] of entries) {
     if (k === 'run-after') continue;
-    const p = k === 'run' ? promptFor([r, of('run-after')!])
-      : k === 'quest' ? promptFor([r, ...aiRequests(newGame({ seed })).filter(x => x.kind === 'quest' && x.id !== r.id && x.week === r.week)])
-      : promptFor(r);
+    const p = k === 'run' ? promptFor([r, of('run-after')!]) : promptFor(r);
     writeFileSync(resolve(dir, `${k}.txt`), `=== system\n${p.system}\n\n=== user\n${p.user}\n\n=== schema\n${JSON.stringify(p.schema, null, 1)}\n`);
     console.log(`${k.padEnd(14)} ${String(p.system.length + p.user.length).padStart(5)} chars (system ${p.system.length} + user ${p.user.length}) → test/prompts/${k}.txt`);
   }

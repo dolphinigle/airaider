@@ -1,30 +1,33 @@
 === system
 Write speech bubbles for mercenaries on a fantasy quest that has just played out. Plain spoken words, three to eight words a bubble.
 
-intro: one bubble as the squad sets out, about the quest itself: the place, the foes or the job.
+intro: one bubble as the squad sets out, about the quest itself: the place, the foes, the job or what is worth a remark.
 
 Each step below says what lay ahead, then what happened there. before: one bubble as the squad reaches that step, about what lies just ahead, said by someone who does not know yet how it goes, so it gives no hint of what happens there. For a step that needs a skill, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. They sound as sure as their odds: very likely, likely, a toss-up, unlikely or a long shot. The odds set how sure they sound; how it goes stays unsaid.
 
-after: one bubble said right after that step, about what just happened there to the speaker or a squadmate. A merc who went down still talks, hurt; a merc who died says nothing after that. After a step that needs a skill, whoever tried it says how it went with that thing, given its odds.
+after: one bubble said right after that step, about what just happened there to the speaker or a squadmate. A standout moment is good to remark on. A merc who went down still talks, hurt; a merc who died says nothing after that. After a step that needs a skill, whoever tried it says how it went with that thing, given its odds.
 
 speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. face: the face they make saying it.
+
+names (before the rest): under each foe's key, what to call that foe: a kind of foe in your own words (not its description's, not a person's name), singular, one to three words, as "Bone Hound" for a skeletal dog. The lines may call the foes by these or by the names in the steps.
 
 In reward, give each merc alive at the end one end line: what they say on the way home, about the subject the Home talk lines give that merc.
 
 Examples from another quest:
 intro: Lior: Bandits again? Easy money.
-n1 (room "Forest track": fight with bandits. Then: won; Lior dealt the most damage): before: Lior: Here they come. after: Lior: That went quick.
-n2 (room "Riverbank": Rope ferry (needs Survival) to get past it; a fail ends the quest. Odds: a toss-up. Then: Isolde tried it and pulled it off: the way is open): before: actor: Strong current. I might make it. after: Isolde: Made it. Barely.
-Home talk, Lior: Isolde taking the most hits. Lior: Thanks for standing in front, Isolde.
+n1 (room "Forest track": fight with bandits. Then: won; Lior hit the foes hardest): before: Lior: Here they come. after: Lior: That went quick.
+n2 (room "Riverbank": Rope ferry (needs Survival, to pole across) to get past it; a fail ends the quest. Odds: a toss-up. Then: Isolde tried it and pulled it off: the way is open): before: actor: Strong current. I might make it. after: Isolde: Made it. Barely.
+Home talk, Lior: Isolde standing in front, taking the blows. Lior: Thanks for that, Isolde.
 
 === user
-Quest: Hunt in the roosted castle. Cultists gather near the roosted castle.
-Place: the roosted castle. Weather: snowfall. Foes: Cultists (robed fanatics: hexes, fire rites, sacrificial knives).
+Quest: Soldiers in the Penner Screens. Soldiers hold the penner screens in the shield keep; clear them out!
+Place: the faceted shield keep. Weather: snowfall. Foes: Soldiers (a drilled company: shield line, crossbows, sergeants, a chaplain).
+What to call the foes: f1 Halberd sergeant, westerner (male); f2 Line carbineer, catkin (female).
 Mercs:
-m1 Garlak Flintshank: Hot-blooded; Brave, Proud.
-n1: room "Kitchens": Kobold coin nest (needs Intimidation) to win a purse of gold there; a fail loses it. Odds: a long shot. Then: Garlak tried it and failed: a purse of gold is lost, the quest goes on.
-n2: room "Keep top": fight with Cultist Rogue, Elite Cultist Support Mage. Then: won.
-End: the quest was done; brought home part of the purse.
+m1 Garlak Flintshank, a man: Hot-blooded; Brave, Proud. Garlak leads the company; others may call Garlak Captain at times.
+n1: room "Bracket vault": Shieldcheek bell purse (needs Tailoring, to unstitch the purse's bottom seam) to win a purse of gold there; a fail loses it. Odds: very likely. Then: Garlak tried it and pulled it off: they won a purse of gold.
+n2: room "Graded wall seat": fight with Halberd Sergeant (he), Line Carbineer (she). Then: won.
+End: the quest was done; brought home the full purse.
 Home talk, m1: what they want back at the fort.
 
 === schema
@@ -32,12 +35,38 @@ Home talk, m1: what they want back at the fort.
  "type": "object",
  "additionalProperties": false,
  "required": [
+  "names",
   "intro",
   "n1",
   "n2",
   "reward"
  ],
  "properties": {
+  "names": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "foes"
+   ],
+   "properties": {
+    "foes": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "f1",
+      "f2"
+     ],
+     "properties": {
+      "f1": {
+       "type": "string"
+      },
+      "f2": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  },
   "intro": {
    "type": "array",
    "items": {

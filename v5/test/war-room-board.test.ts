@@ -117,7 +117,7 @@ describe('D-0804: the standing nightmare', () => {
     expect(s2.quest.board.filter(q => q.id === n.id)).toHaveLength(1);
   });
 
-  it('a new nightmare is dealt in the prepared week, its card asked with the prepared week\'s; the copy and the real week agree', () => {
+  it('a new nightmare is dealt in the prepared week; the copy and the real week agree', () => {
     for (const seed of [11, 12]) {
       let s = nightGame(seed);
       for (let w = 1; w < P.quest.nightmareWeeks; w++) s = skip(s);
@@ -126,7 +126,6 @@ describe('D-0804: the standing nightmare', () => {
       s = go(s, { t: 'selectQuest', quest: n.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }, { t: 'goAll' });
       const p = s.prep!, fresh = p.board.find(q => q.difficulty === 'nightmare')!;
       expect(fresh.id).not.toBe(n.id);
-      expect(aiRequests(s).find(r => r.ref === fresh.id)?.week).toBe(p.week);
       const made = clone(s);
       made.nextId = (JSON.parse(made.prep!.key) as unknown[])[1] as number;
       delete made.prep;
@@ -144,7 +143,6 @@ describe('D-0804: the standing nightmare', () => {
     expect(s.quest.run!.result).not.toBe('win');
     const p = s.prep!, fresh = p.board.find(q => q.difficulty === 'nightmare')!;
     expect(fresh.id).not.toBe(n.id);
-    expect(aiRequests(s).find(r => r.ref === fresh.id)?.week).toBe(p.week); // its card asked with the prepared week's
     const made = clone(s);
     made.nextId = (JSON.parse(made.prep!.key) as unknown[])[1] as number;
     delete made.prep;

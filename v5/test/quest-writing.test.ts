@@ -1,7 +1,7 @@
 // E-0468 (D-1103 points 1156-1158): what the quest's AI calls are handed, so the lines make literal sense: foes and bosses as their art
 // draws them (FT-074), the stakes and finds in plain words, no stat topic on its own merc, a raid at the fort, a check's curio action.
 import { describe, expect, it } from 'vitest';
-import { aiRequests, newGame, step, type GameState, type QuestReq, type RunReq } from '../src/engine';
+import { aiRequests, newGame, step, type GameState, type RunReq } from '../src/engine';
 import { BOSS_WORDS } from '../src/engine/text/atoms';
 import { bossGender } from '../src/engine/text';
 import { endTalk } from '../src/engine/quest/dialogue';
@@ -20,20 +20,30 @@ function depart(seed: number, qi: number): GameState {
 }
 
 describe('FT-074 (point 1156): foes and bosses as their art draws them', () => {
-  it("a card's boss word fits its boss's gender (a beast or a thing the plain words only); each named foe's look goes on the card", () => {
-    let looked = 0;
-    for (let seed = 1; seed <= 12; seed++) {
-      const s = hardGame(seed);
-      for (const q of s.quest.board) {
-        const r = aiRequests(s).find(x => x.id === `quest:${q.id}`) as QuestReq | undefined;
-        if (!r || r.boss === false) continue;
+  it("point 1187: the run call names the foes (as their art draws them) and the boss on a word that fits its gender, once, before the first fight", () => {
+    let looked = 0, bossed = 0;
+    for (let seed = 1; seed <= 12; seed++) for (const qi of [0, 2]) {
+      const s = depart(seed, qi), r = aiRequests(s).find(x => x.kind === 'run' && !x.after) as RunReq | undefined, q = s.quest.run?.quest;
+      if (!r?.naming || !q) continue;
+      looked++;
+      expect(r.naming.looks).toHaveLength(q.foeNames.length);
+      expect(r.naming.looks.join(' ')).not.toMatch(/ of [A-Z]/);
+      if (r.naming.bossWord) {
+        bossed++;
         const g = bossGender(q), ok: readonly string[] = g ? [...BOSS_WORDS.any, ...BOSS_WORDS.person, ...BOSS_WORDS[g]] : BOSS_WORDS.any;
-        expect(ok).toContain(r.bossWord);
-        expect(r.bossIs ?? '').toBe(g);
-        if (r.foeLooks) { looked++; expect(r.foeLooks).toHaveLength(r.foes); expect(r.foeLooks.join(' ')).not.toMatch(/ of [A-Z]/); }
+        expect(ok).toContain(r.naming.bossWord);
       }
+      const p = promptFor(callGroups([r]).find(g => g[0]!.kind === 'run')!);
+      expect(p.user).toContain('What to call the foes: f1 ');
+      const names = r.naming.looks.map((_, i) => `Foe ${'ABCDEFGH'[i]}`);
+      const y = step(s, { t: 'aiText', id: r.id, out: { names: { foes: Object.fromEntries(names.map((n, i) => [`f${i + 1}`, n])), ...(r.naming.bossWord ? { boss: 'Old Rot' } : {}) } } }).state;
+      expect(y.quest.run!.quest.foeNames).toEqual(names);
+      expect(y.quest.run!.named).toBe(true);
+      if (r.naming.bossWord) expect(y.quest.run!.quest.bossName).toBe('Old Rot');
+      expect(aiRequests(y).filter(x => x.kind === 'run' && !x.after && x.naming)).toHaveLength(0);
     }
     expect(looked).toBeGreaterThan(10);
+    expect(bossed).toBeGreaterThan(0);
   });
 
   it('the run call: no "Elite" in a foe name, a gendered foe says so, each merc its gender', () => {

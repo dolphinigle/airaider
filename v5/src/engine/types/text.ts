@@ -3,7 +3,7 @@
 // every field against the request (picks on their deal, short lines, no digits, no markup) and keeps the fallback for a bad one.
 // Inputs are words only: the model never sees a number (D-0278).
 
-export type AiKind = 'quest' | 'run' | 'recruit' | 'abilities' | 'relic' | 'theme' | 'report' | 'moment';
+export type AiKind = 'run' | 'recruit' | 'abilities' | 'relic' | 'theme' | 'report' | 'moment';
 
 interface ReqBase {
   id: string;              // `${kind}:${ref}`: one request per artifact (D-0309, single-shot)
@@ -12,32 +12,13 @@ interface ReqBase {
   fallback: Record<string, unknown>; // what stands with no reply (the artifact's own text and the engine's picks), for the log and the GUI
 }
 
-/** A quest card (D-0310): picks from the card's deals, names, title, hook and a line per Unknown it drops. */
-export interface QuestReq extends ReqBase {
-  kind: 'quest';
-  foeType: string; place: string; atoms: string[]; // the enemy type (data/foes.ts ENEMY_TYPES)
-  mods: { deal: string[]; n: number };          // battle mods: pick n from the deal (D-0295)
-  checks: { deal: string[]; n: number };        // check skills: pick n from the deal
-  pairs: string[] | null;                        // Unknown only: the Weak/Resist pairs in words ("weak to fire, resists frost", "no weakness")
-  foes: number;                                  // how many foe names (2–3)
-  foeLooks?: string[];                           // FT-074 (D-1103 point 1156): what each named foe is as its art draws it, in name order ("Bandit wheel-shield thug, wolfkin (a man)")
-  bossIs?: string;                               // FT-074: the boss's gender as its art draws it ('man' | 'woman'), absent for a beast or a thing
-  // the Unknowns it drops, in node order (star as a word: plain, fine, rare); its Guaranteed leans in words, given facts the line may name
-  // (D-0466, D-0467): `leans` the skills and qualities it is known for, `is` what it is (X2: a race or body word, a gender)
-  drops: { kind: string; star: string; leans: string[]; is?: string[] }[];
-  goal: string; bossWord: string;                // hashed atoms for the hook's job and the boss's name (E-0040: variety)
-  boss: boolean;                                 // the card has a boss to name (E-0387 section 9: easy has none, point 136)
-  // D-1124 (D-1103 point 397): a faction quest's sender: the faction's name, story, how its work arrives and how it talks (the roster's), its
-  // sample line, and the envoy's title; the hook is written in the envoy's voice and the call names the envoy
-  faction?: { name: string; story: string; form: string; voice: string; line: string; envoy: string; who: string; leader: string }; // D-1186: `who` the envoy's dealt first name, `leader` the leader's title and dealt name (the AI never names them)
-}
-
 /** A quest run (D-0309): lines in the order the run shows them. */
 export interface RunReq extends ReqBase {
   kind: 'run';
   title: string; hook: string; foeType: string; place: string;
   weather?: string;    // D-1114: the quest's one weather in words ("rain"), absent when clear
   odd?: string;        // D-1103 point 1176: the quest's weird faction terms or its foes' battle mod, in plain words
+  naming?: { looks: string[]; bossWord?: string }; // D-1103 point 1187: the foes to name (each one's look, in order) and the boss's word; the card call did it
   foes: string[]; boss: string; bossIs?: string; // bossIs: FT-074, the boss's gender as its art draws it
   // foes: E-0387, the fight's own foes (not the boss); a check: its curio's name (place), the reward check (prize) or a hazard (D-1103
   // point 154) and its kind (D-1114); room: D-1114, the room of the LOCATION the node plays in; odds: D-1156, the check's pass chance for
@@ -120,7 +101,7 @@ export interface MomentReq extends ReqBase {
 
 export interface EpithetNaming { unit: string; milestone: string; name: string; feat: string; detail: string }
 
-export type AiRequest = QuestReq | RunReq | RecruitReq | AbilitiesReq | RelicReq | ThemeReq | ReportReq | MomentReq;
+export type AiRequest = RunReq | RecruitReq | AbilitiesReq | RelicReq | ThemeReq | ReportReq | MomentReq;
 
 export interface AiState { requests: AiRequest[] }
 

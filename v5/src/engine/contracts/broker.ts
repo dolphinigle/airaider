@@ -27,7 +27,7 @@ import { TARGET_KINDS } from '../quest/board';
 import { OBEDIENCE, baseLevel, captivePrice, goneCard, lessonWeeksAt, obedienceOf, pensOpen, pickRace, skillXpTo } from '../roster';
 import { difficultyOdds, dropWords, goldChance, grantDrops, loot } from '../loot';
 import { goldShare } from '../loot/table';
-import { clientOf } from './index';
+import { clientOf, sideClient } from './index';
 import { broughtBy, dealFactionName, favourWords, payFavour, rollDeal, senderOf, stampDeal } from '../factions';
 
 export const BROKER = "Broker's Hall";
@@ -154,7 +154,7 @@ export function dealRequest(s: GameState, d: RequestDifficulty): CaptiveRequest 
   const weeks = askWeeks(L, asks.map(a => a.level)), span = Math.ceil(weeks * P.broker.leeway - 1e-9);
   const half = Math.round(budget * goldShare(d)), odds = difficultyOdds(d); // D-1100: its difficulty's gold share, the rest loot
   const pull = loot(s, budget - half, { odds, gold: goldChance(d), level: L, from: 'contract', lean: brokerTargeting(s) ? s.broker?.lean ?? [] : [] });
-  const id = newId(s, 'br'), dealt = rollDeal(s, 'offer', P.factionDeals.offers), faction = dealt ? stampDeal(s, dealt, id, budget, false) : undefined, client = senderOf(faction, clientOf(s, id)); // D-1103 point 1180 (the designer: "contract and broker requests, once you unlock embassy should start appearing from factions. same free \"favour\" bonus as well")
+  const id = newId(s, 'br'), dealt = rollDeal(s, 'offer', P.factionDeals.offers), faction = dealt ? stampDeal(s, dealt, id, budget, false) : undefined, client = sideClient(s, faction, id, clientOf(s, id)); // D-1103 point 1180 (the designer: "contract and broker requests, once you unlock embassy should start appearing from factions. same free \"favour\" bonus as well")
   const until = s.week + Math.max(1, span + hashPick(`${s.seed}:${id}:weeks`, [-1, 0, 1])) - 1; // D-1103 point 1172 (the designer: "side quest expiration should be a random -1 0 +1 duration"), by hash
   const r: CaptiveRequest = { id, dealt: s.week, kind: 'captive', status: 'open', difficulty: d, level: L, asks, trait, askXp, budget, weeks, until, pay: { gold: half + pull.gold, drops: pull.drops }, client, text: '', ...(faction ? { faction } : {}) };
   r.text = `${client} wants a captive with ${requestAskText(r)} by week ${until}: ${requestPayWords(r)}, and its worth over the ask in gold.`;

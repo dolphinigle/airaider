@@ -8,7 +8,8 @@ import { BATTLE_MODS, DAMAGE_TYPES, ELITE_MODS, ENEMY_TYPE, ENEMY_TYPES, LOCATIO
 import type { CheckPrize, Difficulty, Drop, GameState, Merc, Quest, QuestNode, QuestPlace, QuestThreat, Run, TargetKind } from '../types';
 import { HAZARD_WORD, prizeKind } from '../data/checks';
 import { hash, hashPick, newId } from '../util';
-import { questDeal, questFoes, questPlace, questRequest, questText } from '../text';
+import { questDeal, questFoes, questPlace, questText } from '../text';
+import { QUEST_CARDS } from '../data/pools';
 import { FACTION, envoyName, factionHook, factionLoot, factionOf, leanPick, otherSide, rollDeal, rollWeird, stampDeal, type DealPick } from '../factions';
 import { edgeState, power } from '../fight';
 import { dealLine, fightSlots } from '../fight/foes';
@@ -556,7 +557,10 @@ export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
   for (const q of made) Object.assign(q, questStamp(s, q));
   for (const q of made) fillRewards(s, q, tilt, q.difficulty === 'easy' ? two : squad, offKinds(s));
   for (const q of made) Object.assign(q.place, questSky(s, q)); // D-1103 point 248 (D-1114): a quest condition's weather wins over the deal (Dread Fog fog, Blood Moon night, a region's storm)
-  for (const q of made) questRequest(s, q); // ui-ai.md: one quest card call per new board quest (a standing nightmare keeps its card)
+  // D-1103 point 1186 (the designer: "same for ordinary quests, nobody reads them. so just make a bunch of quest titles and texts and pick
+  // randomly. so we skip the extra \"generate quest titles and flavor\" at end week." / "for normal quest should be per LOCATION"): no card
+  // call; the card's title and shout from its LOCATION's written pool (E-0470), by hash; foe names come with the run call (point 1187)
+  for (const q of made) cardText(s, q, [...made, ...(standing ? [standing] : []), ...threats]);
   return [...(standing ? [...weekly, standing] : made), ...threats];
 }
 
@@ -569,6 +573,18 @@ const debtFoe = (t: QuestThreat): string => factionFoeType(FACTION[t.faction ?? 
  * rewards"); the escape attempt at that difficulty held to medium, at the world level too. A debtor's raid carries its faction for its weird mod, half
  * the time (P.factionDeals.weirdChance), and pays no favour. It stands to `t.due` (its deadline); the conditions stamp it as any card.
  */
+/** D-1103 point 1186: a card's title and crier's shout, dealt by hash from its LOCATION's pool: one naming its kind of foe, else one naming
+ *  none; a title another card of the board has is passed over. A raid at home keeps its own (no LOCATION); a faction's card its envoy's hook. */
+export function cardText(s: GameState, q: Quest, board: readonly Quest[]): void {
+  if (!q.place?.dir || atHome(q)) return;
+  const pool = QUEST_CARDS[q.place.dir] ?? [], own = pool.filter(e => e.foe === q.foeType), xs = own.length ? own : pool.filter(e => e.foe === 'none');
+  if (!xs.length) return;
+  const at = hash(`${s.seed}:${q.id}:card`) % xs.length, taken = new Set(board.filter(o => o.id !== q.id).map(o => o.title));
+  const e = xs.map((_, i) => xs[(at + i) % xs.length]!).find(x => !taken.has(x.title)) ?? xs[at]!;
+  q.title = e.title;
+  if (!q.faction) q.hook = e.hook; // a faction's card keeps its envoy's own words (questText, D-1124)
+}
+
 export function makeThreatQuest(s: GameState, t: QuestThreat): Quest {
   const world = worldLevel(s, worldSquad(s)), top: Difficulty = hardOpen(s) ? 'hard' : mediumOpen(s) ? 'medium' : 'easy';
   const d: Difficulty = t.kind === 'escape' && top === 'hard' ? 'medium' : top;

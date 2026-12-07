@@ -160,31 +160,6 @@ describe('D-1102 point 6: the Unknowns open on the Unknowns screen only', () => 
   });
 });
 
-describe('X2: the quest card call gets each find\'s Guaranteed leans as given facts, what it is apart from what it is known for', () => {
-  it('a race and a gender say what the find is; a skill what it is known for; finds apart by semicolons', async () => {
-    const { promptFor } = await import('../src/ai/index');
-    const { aiRequests } = await import('../src/engine/index');
-    const s = newGame({ seed: 7 });
-    const q = aiRequests(s).find(r => r.kind === 'quest')!;
-    if (q.kind !== 'quest') throw new Error('no quest request');
-    const user = promptFor({ ...q, drops: [{ kind: 'recruit', star: 'plain', leans: [], is: [] }, { kind: 'recruit', star: 'fine', leans: ['Doctor'], is: ['wolfkin', 'woman'] }] }).user;
-    expect(user).toContain('Finds, in this order: a common recruit; a fine wolfkin recruit (a woman) known for Doctor (wounds and sickness).'); // D-0624: a gender after the kind
-  });
-  it('the request splits a ticket\'s Guaranteed Trait leans (is) from its skill and quality leans (leans); Probably and Maybe ones stay chips only', async () => {
-    const { questRequest } = await import('../src/engine/text');
-    const s = plan(newGame({ seed: 8 }), 'board'), qu = s.quest.board[0]!;
-    const chest = qu.nodes.find(n => n.kind === 'treasure');
-    if (chest?.kind !== 'treasure') throw new Error('no treasure node');
-    chest.drops = [{ kind: 'ticket', value: 0, tier: 0, ticket: newTicket(s, 'recruit', 1, 1, 'quest', [{ group: 'Skill', name: 'Doctor', star: 3, strength: 'guaranteed' }, { group: 'Trait', kind: 'race', name: 'wolfkin', strength: 'guaranteed' }, { group: 'Trait', kind: 'gender', name: 'man', strength: 'maybe' }]) }];
-    s.ai.requests = [];
-    questRequest(s, qu);
-    const r = s.ai.requests.find(x => x.kind === 'quest');
-    if (r?.kind !== 'quest') throw new Error('no quest request');
-    const d = r.drops.find(x => x.leans.length)!;
-    expect(d).toMatchObject({ leans: ['Doctor'], is: ['wolfkin'] });
-  });
-});
-
 describe('X2 review: the "Ticket #n" a pull card names is on every list it comes from, and who a met Stranger is shows in both UIs', () => {
   const setup = (name: GameState['screen']['name']): GameState => {
     const s = plan(newGame({ seed: 21 }), name);

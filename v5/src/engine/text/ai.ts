@@ -102,34 +102,6 @@ export function styleDeal(key: string, race: Race, own: string): string[] {
 }
 // ------------------------------------------------------------ requests (the hook points call these where the artifact is made)
 
-/** D-0310: each new board quest (quest/board.ts makeBoard). */
-export function questRequest(s: GameState, q: Quest): void {
-  const d = q.deal, fac = q.faction ? FACTION[q.faction.id] : undefined;
-  if (!d) return;
-  put(s, {
-    id: `quest:${q.id}`, kind: 'quest', ref: q.id, week: s.week,
-    foeType: q.foeType, place: d.place, atoms: atHome(q) ? d.atoms : roomAtoms(s, q), // E-0387, D-1110: the card names its enemy type (the prompt glosses it with its look)
-    mods: { deal: d.mods, n: q.mods.length }, checks: { deal: d.skills, n: 0 }, // D-1103 point 155: the engine picks the checks' skills; the card narrates
-    pairs: q.foeType === 'Unknown' ? d.pairs.map(pairWords) : null, foes: q.foeNames.length,
-    ...(foeLooks(q).every(Boolean) && foeLooks(q).length === q.foeNames.length ? { foeLooks: foeLooks(q) } : {}), ...(bossGender(q) ? { bossIs: bossGender(q) } : {}), // FT-074
-    drops: questTickets(q).map(t => ({ kind: t.kind, star: starWord(t.star), leans: leanWords(t.leans), is: isWords(t.leans) })),
-    goal: hashPick(`${s.seed}:${q.id}:goal`, GOALS), bossWord: bossWord(s, q), boss: q.difficulty !== 'easy', // E-0387 section 9: easy has no boss (point 136)
-    ...(fac ? { faction: { name: fac.name, story: fac.story, form: fac.form, voice: fac.voice, line: fac.line, envoy: envoyTitle(fac), who: q.faction!.envoy, leader: `${fac.leader} ${factionPerson(s, fac, 'leader').name}` } } : {}), // D-1124: the envoy's voice; D-1186: its and the leader's dealt names
-    fallback: {
-      title: q.title, hook: q.hook, mods: q.mods, foes: q.foeNames,
-      boss: q.bossName, ...(q.foeType === 'Unknown' ? { pair: pairWords(q.weak && q.resist ? [q.weak, q.resist] : null) } : {}),
-    },
-  });
-}
-/** D-0466, D-0467: a ticket's Guaranteed skill leans in words for the model (no stars: it never sees a number): "Doctor". */
-const leanWords = (ls: readonly Lean[] | undefined): string[] =>
-  (ls ?? []).filter(l => l.strength === 'guaranteed' && l.group === 'Skill').map(l => l.name);
-/** X2 (the zero-context prompt check: a race read as a skill): the Guaranteed Trait leans apart, what the find is ("wolfkin", "woman", "tool"). */
-const isWords = (ls: readonly Lean[] | undefined): string[] =>
-  (ls ?? []).filter(l => l.strength === 'guaranteed' && l.group === 'Trait').map(l => (l.kind === 'race' ? raceForAi(l.name) : l.name.toLowerCase())); // D-0821: a human race's mask
-/** a quest's Unknown drops in node order (the card's drop lines) */
-const questTickets = (q: Quest): Ticket[] => questDrops(q).flatMap(d => (d.kind === 'ticket' ? [d.ticket] : []));
-
 /** D-0309, D-0599: at departure (quest/run.ts startRun): the before lines (intro and a line before each speaking node). D-1191: the
  *  orchestrator asks it in one call with the after lines (runAfterRequest), each still its own request with its own checks. */
 export function runRequest(s: GameState, run: Run): void {
@@ -196,6 +168,9 @@ function runReq(s: GameState, run: Run, quirk = false): RunReq {
     title: q.title, hook: q.hook.replace(/ by Y\d+ \w+ \d+/, ''), foeType: q.foeType, place: atHome(q) ? "the company's own fort" : d?.place ?? '', foes: q.foeNames, boss: q.bossName, ...(bossGender(q) ? { bossIs: bossGender(q) } : {}), // FT-074
     ...(q.place && q.place.weather !== 'clear' ? { weather: weatherWord(q.place.weather) } : {}), // D-1114: the one weather, named when not clear
     ...(oddWords(s, q, run.squad) ? { odd: oddWords(s, q, run.squad) } : {}), // D-1103 points 1176, 1178
+    // D-1103 point 1187 (the designer: "for foe selection, let engine do it. for foe naming, let the quest runner prompt name them"): asked
+    // once, before the first fight plays
+    ...(run.at === 0 && !run.named && foeLooks(q).length === q.foeNames.length && foeLooks(q).every(Boolean) ? { naming: { looks: foeLooks(q), ...(q.difficulty !== 'easy' ? { bossWord: bossWord(s, q) } : {}) } } : {}),
     // the line before its treasure node (D-1103 point 153: the treasure never speaks), so the indices stay the nodes'; D-1114: each node's
     // room and a hazard's kind, so the lines narrate the room, the curio and what rides on it (D-1103 point 221); D-1156: a check's odds for its goer; D-1103 point 1158: its curio action
     nodes: q.nodes.flatMap((n, i): RunReq['nodes'] => {
@@ -478,17 +453,6 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
     ok[k] = Array.from({ length: n }, (_, i) => { const v = check(xs[i]); if (v == null) bad.push(`${k}.${i + 1}`); return v; });
   };
   switch (req.kind) {
-    case 'quest': {
-      if (req.mods.n) f('mods', pickN(out.mods, req.mods.deal, req.mods.n)); // R99: hard and nightmare pick their one counter mod; easy and medium none
-      if (req.checks.n) f('checks', pickN(out.checks, req.checks.deal, req.checks.n));
-      if (req.pairs) f('pair', pickOne(out.pair, req.pairs));
-      each('foes', req.foes, x => nameOf(x, 24, 3));
-      if (req.boss !== false) f('boss', nameOf(out.boss, 28, 3)); // E-0387 section 9: easy asks no boss name
-      f('title', line(out.title, 40, { min: 3 }));
-      f('hook', line(out.hook, req.faction ? 220 : 160, { min: 10 })); // D-1124: an envoy's words run a little longer than a crier's
-      if (req.drops.length) each('drops', req.drops.length, x => line(x, 70, { min: 4 })?.replace(/\.$/, '').replace(/^A /, 'a ') ?? null); // E-0040: a phrase in a list
-      break;
-    }
     case 'run': {
       // D-0358, D-0599: the before call: one bubble a speaking node ('actor' the check's performer); the departure call: one or two
       // bubbles after each node (one for a solo merc), an end line for each merc alive at the end
@@ -504,6 +468,11 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
           return [{ speaker, text, ...faceOf(b.face) }];
         });
         f(`${k}.${phase}`, valid.length ? valid : null);
+      }
+      if (!after && req.naming) { // D-1103 point 1187: a name for each foe (in the card's order) and the boss's, as the card call checked them
+        const nm = obj(out.names), xs = obj(nm.foes);
+        ok['names.foes'] = req.naming.looks.map((_, i) => { const v = nameOf(xs[`f${i + 1}`], 24, 3); if (v == null) bad.push(`names.foes.${i + 1}`); return v; });
+        if (req.naming.bossWord) f('names.boss', nameOf(nm.boss, 28, 3));
       }
       if (!after) { // D-1075: the intro, one or two bubbles from different mercs
         const seen = new Set<string>(), xs = Array.isArray(out.intro) ? out.intro as unknown[] : [];
@@ -615,7 +584,6 @@ export function applyAiText(s: GameState, cmd: Extract<Command, { t: 'aiText' }>
   if (!cmd.out || typeof cmd.out !== 'object') return;
   const { ok } = checkReply(req, cmd.out);
   switch (req.kind) {
-    case 'quest': return applyQuest(s, req, ok, ev);
     case 'run': return applyRun(s, req, ok, ev);
     case 'recruit': return applyRecruit(s, req, ok, ev);
     case 'abilities': return applyAbilities(s, req, ok, ev);
@@ -634,35 +602,7 @@ function applyMoment(s: GameState, req: Req<'moment'>, ok: Record<string, unknow
   if (m) m.line = ok.line;
 }
 
-/** D-0720, D-0721: a quest of the prepared week takes the AI's picks (twists, checks, the Unknown pair); a quest on the shown board
- *  (week 1's, one made at the report when the prepared week failed its key, a prepared one adopted before its reply came) takes its names and text only. */
-function applyQuest(s: GameState, req: Req<'quest'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
-  const prepared = s.prep?.board.find(x => x.id === req.ref), shown = s.quest.board.find(x => x.id === req.ref);
-  // D-0804: a standing nightmare sits on the shown board and on the prepared one (same id): it has been shown, so both copies take text only
-  if (prepared && shown) applyQuestTo(s, req, shown, s.quest.board, ok, false, s.phase !== 'plan', ev);
-  const q = prepared ?? (s.phase === 'plan' ? shown : undefined);
-  if (q) applyQuestTo(s, req, q, prepared ? s.prep!.board : s.quest.board, ok, !!prepared && !shown, !!prepared, ev);
-}
-/** One copy of the quest takes the answer: the picks only when `picks` (a prepared quest never shown), names and text always. */
-function applyQuestTo(s: GameState, req: Req<'quest'>, q: Quest, board: Quest[], ok: Record<string, unknown>, picks: boolean, quiet: boolean, ev: GameEvent[]): void {
-  if (!q.deal) return;
-  if (picks) {
-    if (ok.mods) q.mods = ok.mods as BattleMod[]; // R99: the counter mod the card call picked from the deal
-    if (typeof ok.pair === 'string' && req.pairs) {
-      const p = q.deal.pairs[req.pairs.indexOf(ok.pair)] ?? null;
-      [q.weak, q.resist] = p ?? [null, null];
-      if (!q.resist) q.immune = false;
-    }
-  }
-  const foes = ok.foes as (string | null)[], used = new Set<string>();
-  q.foeNames = q.foeNames.map((f, i) => { const n = foes[i] && titled(foes[i]!); if (n && !used.has(n.toLowerCase())) { used.add(n.toLowerCase()); return n; } return f; });
-  if (typeof ok.boss === 'string' && !used.has(ok.boss.toLowerCase())) q.bossName = ok.boss;
-  if (typeof ok.title === 'string' && !board.some(o => o.id !== q.id && o.title === ok.title)) q.title = ok.title;
-  if (typeof ok.hook === 'string') q.hook = ok.hook;
-  const drops = (ok.drops as (string | null)[] | undefined) ?? [];
-  questTickets(q).forEach((t, i) => { const d = drops[i]; if (d) t.text = `${ticketPrefix(t)}: ${d}`; }); // D-0304: the line the reveal never contradicts
-  if (!quiet) say(ev, `Quest card: ${q.title}. ${q.hook}`); // a prepared card is news only once shown
-}
+
 
 
 
@@ -679,6 +619,17 @@ function applyRun(s: GameState, req: Req<'run'>, ok: Record<string, unknown>, _e
     (run.dialogue![idx] ??= { before: [] })[phase] = value as { speaker: string; text: string }[];
   }
   if (!req.after && run.at === 0 && !run.result && Array.isArray(ok.intro)) run.intro = ok.intro as { speaker: string; text: string }[]; // D-1075: before the first node only
+  // D-1103 point 1187: the foes' names (and the boss's) from the run call, before the first fight plays; the board's copy too
+  if (!run.named && run.at === 0 && !run.result && Array.isArray(ok['names.foes'])) {
+    const foes = ok['names.foes'] as (string | null)[], used = new Set<string>();
+    const name = (q: Quest): void => {
+      q.foeNames = q.foeNames.map((f, i) => { const n = foes[i] && titled(foes[i]!); if (n && !used.has(n.toLowerCase())) { used.add(n.toLowerCase()); return n; } return f; });
+      if (typeof ok['names.boss'] === 'string' && !used.has((ok['names.boss'] as string).toLowerCase())) q.bossName = titled(ok['names.boss'] as string);
+    };
+    name(run.quest); used.clear();
+    const b = s.quest.board.find(x => x.id === run.quest.id); if (b) name(b);
+    run.named = true;
+  }
   if (req.after && !run.result) for (const m of req.party) {
     const v = ok[`reward.${m.id}.end`];
     if (typeof v !== 'string') continue;
@@ -823,7 +774,6 @@ export function pruneAi(s: GameState): void {
 }
 function alive(s: GameState, r: AiRequest): boolean {
   switch (r.kind) {
-    case 'quest': return (s.phase === 'plan' && s.quest.board.some(q => q.id === r.ref)) || !!s.prep?.board.some(q => q.id === r.ref); // D-0721: a prepared quest's too
     case 'run': return s.quest.run?.quest.id === r.ref && !s.quest.run.result;
     case 'recruit': return !!anyUnit(s, r.ref);
     case 'abilities': { const u = anyUnit(s, r.ref); return r.uses ? !!u && !u.battle.length && u.improvised?.skill === r.skill : !!u?.battle.some(b => b.skill === r.skill); }

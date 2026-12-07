@@ -201,7 +201,7 @@ The designer, verbatim: "eventually we also want to add leans to contract office
 
 ## FT-021 — Quest text nobody reads: rework or remove
 
-**Status:** designer note, later · **Reported:** 2026-11-21 (the NEW GAME playtest)
+**Status:** closed (D-1103 point 1186, E-0470: cards from written pools per LOCATION, no card call; the run call names the foes, point 1187) · **Reported:** 2026-11-21 (the NEW GAME playtest)
 
 The designer, verbatim: "quest text is read by nobody, so probably need to rework or just remove it or something, its wasted ai tokens."
 

@@ -3,7 +3,7 @@
 import { forCmd } from './board';
 import { describe, expect, it } from 'vitest';
 import { P, aiRequests, choices, estimateQuest, newGame, shownSquad, step } from '../src/engine/index';
-import type { Command, GameState, QuestReq, RecruitReq, Ticket } from '../src/engine/types';
+import type { Command, GameState, RecruitReq, Ticket } from '../src/engine/types';
 import { newTicket, prepareUnit } from '../src/engine/roster';
 import { clone } from '../src/engine/util';
 import { questDrops } from '../src/engine/quest/board';
@@ -55,49 +55,9 @@ describe('D-0721 part 1: the prepared week', () => {
     expect(next.quest.board).toHaveLength(3); // D-0991: three easy cards as built
   });
 
-  it('the prepared quests\' AI calls are asked at the click and live through the week turn', () => {
-    const s = depart(7), p = s.prep!;
-    const ids = p.board.map(q => `quest:${q.id}`);
-    expect(aiRequests(s).filter(r => ids.includes(r.id)).map(r => r.week)).toEqual([2, 2, 2]);
-    const after = go(s, { t: 'goAll' }, { t: 'continue' }, { t: 'continue' });
-    expect(aiRequests(after).filter(r => ids.includes(r.id))).toHaveLength(3); // not answered (AI off): still waiting, now for the shown board
-  });
-
   it('the AI off: a seed and its commands play the same twice', () => {
     const play = (): GameState => go(depart(3, 0), { t: 'goAll' }, { t: 'continue' }, { t: 'continue' }, { t: 'skipQuest' }, { t: 'endWeek' }, { t: 'continue' });
     expect(JSON.stringify(play())).toBe(JSON.stringify(play()));
-  });
-});
-
-describe('D-0721 part 2: facts freeze when shown', () => {
-  /** a reply to a quest call that picks other twists and checks than the engine did, and a new title */
-  const reply = (r: QuestReq, title: string): Record<string, unknown> => {
-    const mods = [...r.mods.deal].reverse().filter((m, _, all) => !(m === 'Single target' && all.includes('Swarm'))).slice(0, r.mods.n);
-    return { mods, checks: [...r.checks.deal].reverse().slice(0, r.checks.n), title, foes: [], boss: 'Old Rot', hook: 'Clear them out before the rains come.' };
-  };
-  const questReq = (s: GameState, id: string) => aiRequests(s).find(r => r.id === `quest:${id}`) as QuestReq;
-
-  it('an answer on a prepared quest sets its twists (the checks stay the engine\'s, D-1103 point 155); on a shown quest it writes the text only, the odds unmoved', () => {
-    const s = depart(2), pq = s.prep!.board[0]!;
-    const pr = questReq(s, pq.id), out = reply(pr, 'Ash and Ember');
-    const s1 = go(s, { t: 'aiText', id: pr.id, out }), q1 = s1.prep!.board.find(q => q.id === pq.id)!;
-    expect(q1.mods).toEqual(out.mods);
-    expect(q1.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : []))).toEqual(pq.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : [])));
-    expect(q1.title).toBe('Ash and Ember');
-
-    const w = newGame({ seed: 2 }), sq = w.quest.board[0]!; // week 1's board is shown from the start
-    const sr = questReq(w, sq.id), squad = shownSquad(w, sq), odds = estimateQuest(w, sq, squad);
-    const w1 = go(w, { t: 'aiText', id: sr.id, out: reply(sr, 'Ash and Ember') }), q2 = w1.quest.board.find(q => q.id === sq.id)!;
-    expect(q2.title).toBe('Ash and Ember');
-    expect([q2.mods, q2.nodes, q2.weak, q2.resist, q2.immune]).toEqual([sq.mods, sq.nodes, sq.weak, sq.resist, sq.immune]);
-    expect(estimateQuest(w1, q2, squad)).toEqual(odds);
-  });
-
-  it('D-1103 point 155: the card call asks no check skills (the engine picks the prize, the node, the skill); a reply naming some moves nothing', () => {
-    const s = depart(2), pq = s.prep!.board[0]!, r = questReq(s, pq.id);
-    expect(r.checks.n).toBe(0);
-    const y = go(s, { t: 'aiText', id: r.id, out: { checks: ['Lore'], title: 'Gate Test' } });
-    expect(y.prep!.board.find(z => z.id === pq.id)!.nodes).toEqual(pq.nodes);
   });
 });
 

@@ -58,6 +58,8 @@ export function runPrompt(...reqs: RunReq[]): AiPrompt {
   const then = new Map((after?.speaking ?? []).map((i, j) => [i, a!.facts[j]]));
   const steps = [...new Set([...(before?.speaking ?? []), ...(after?.speaking ?? [])])].sort((x, y) => x - y);
   const check = steps.some(i => r.nodes[i]?.kind === 'check');
+  const naming = before?.naming ?? after?.naming; // D-1103 point 1187: the foes' names first, so the lines can use them
+  if (naming) props.names = obj({ foes: obj(Object.fromEntries(naming.looks.map((_, i) => [`f${i + 1}`, str]))), ...(naming.bossWord ? { boss: str } : {}) }); // E-0470 lab: a list lost its order (a look's own comma read as a foe)
   if (before) props.intro = arr(said(ids), solo ? 1 : 2, 1); // D-1075
   const lines = steps.map(i => {
     const key = `n${i + 1}`, node: Record<string, Schema> = {};
@@ -78,6 +80,7 @@ export function runPrompt(...reqs: RunReq[]): AiPrompt {
     `Each step below says what lay ahead${a ? ', then what happened there' : ''}.${before ? ` before: one bubble as the squad reaches that step, about what lies just ahead, said by someone who does not know yet how it goes, so it gives no hint of what happens there.${check ? ` For a step that needs a skill, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. ${ODDS_LINE} The odds set how sure they sound; how it goes stays unsaid.` : ''}` : ''}`,
     ...(a ? [`after: ${solo ? 'one bubble' : 'one or two bubbles from different mercs,'} said right after that step, about what just happened there to the speaker or a squadmate.${solo ? '' : ' The second may answer or agree with the first, by first name.'} A standout moment is good to remark on. A merc who went down still talks, hurt; a merc who died says nothing after that. After a step that needs a skill, whoever tried it says how it went with that thing, given its odds.`] : []),
     VOICE + (r.party.some(m => m.ties?.length) ? ` ${TIES}` : ''), // D-1159 (D-1103 point 651): the ties sentence, when a merc of the squad has a tie
+    ...(naming ? [`names (before the rest): under each foe's key, what to call that foe: a kind of foe in your own words (not its description's, not a person's name), singular, one to three words, as "Bone Hound" for a skeletal dog${naming.bossWord ? "; and the boss's own name, built on its word" : ''}. The lines may call the foes by these or by the names in the steps.`] : []),
     ...(a ? ['In reward, give each merc alive at the end one end line: what they say on the way home, about the subject the Home talk lines give that merc.'] : []),
     ['Examples from another quest:', ...(before ? ['intro: Lior: Bandits again? Easy money.'] : []), `n1 ${fight}`, ...(check ? [`n2 ${ex(...c)}`] : []),
       ...(a ? ['Home talk, Lior: Isolde standing in front, taking the blows. Lior: Thanks for that, Isolde.'] : [])].join('\n'),
@@ -85,7 +88,8 @@ export function runPrompt(...reqs: RunReq[]): AiPrompt {
   const user = [
     `Quest: ${r.title}. ${r.hook}`,
     `Place: ${r.place}.${r.weather ? ` Weather: ${r.weather}.` : ''} Foes: ${foeWords(r.foeType)}.`,
-    ...(r.odd ? [`Worth a remark: ${r.odd}.`] : []), // D-1103 points 1176, 1178 // D-1114: the LOCATION and its one weather
+    ...(r.odd ? [`Worth a remark: ${r.odd}.`] : []), // D-1103 points 1176, 1178
+    ...(naming ? [`What to call the foes: ${naming.looks.map((l, i) => `f${i + 1} ${l}`).join('; ')}.${naming.bossWord ? ` The boss: a name built on "${naming.bossWord}".` : ''}`] : []), // point 1187 // D-1114: the LOCATION and its one weather
     'Mercs:',
     ...r.party.map(mercLine),
     ...lines,
@@ -96,7 +100,7 @@ export function runPrompt(...reqs: RunReq[]): AiPrompt {
 
 /** the run's answer cut back into the before lines' answer (intro, each step's before) and the after lines' (each step's after, reward) */
 export function runOut(out: Record<string, unknown>): { before: Record<string, unknown>; after: Record<string, unknown> } {
-  const before: Record<string, unknown> = { intro: out.intro }, after: Record<string, unknown> = { reward: out.reward };
+  const before: Record<string, unknown> = { intro: out.intro, ...(out.names !== undefined ? { names: out.names } : {}) }, after: Record<string, unknown> = { reward: out.reward };
   for (const [k, v] of Object.entries(out)) if (/^n\d+$/.test(k) && v && typeof v === 'object') {
     const n = v as Record<string, unknown>;
     if (n.before !== undefined) before[k] = { before: n.before };

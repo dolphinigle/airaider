@@ -178,6 +178,7 @@ export interface Run {
   hp: Record<string, number>; // HP carries between fights (D-0293); a downed merc comes back at 1 (D-0305)
   banked: { gold: number; goods: Record<string, number>; tickets: Ticket[]; items?: Item[]; boxes?: Lootbox[] }; // items: a consumable won; boxes: the lootboxes opened on the way (their contents banked with the rest, D-1099)
   fightsWon: number;
+  named?: boolean;     // D-1103 point 1187: the run call named its foes
   injuries: Record<string, string[]>; // injuries taken this run, by merc
   skillUse: Record<string, string[]>; // skills used per merc (skill XP, D-0298)
   log: string[];           // the run's lines (text UI log)

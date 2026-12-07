@@ -56,8 +56,8 @@ A ticket with no hidden recruit (an older save) is rolled at the reveal from the
 
 ### The standing nightmare (D-0804, D-0828; built)
 
-- **A standing nightmare is carried into the prepared week unchanged.** The copy's step 8 makes the board from the copy's own board and the copy's ended run (`makeBoard(s, last)`): a nightmare still standing (not sent, within its weeks) is the same object cloned, same id, same facts; its AI card is not asked again (one card call, the week it was dealt). The prepared week's key is unmoved: the carry draws no dice and makes no id.
-- **A new nightmare** (the week after a squad was sent on the old one, won or lost (D-0828), after its weeks, or the upgrade's first board) is dealt on the week's own stream after the weekly cards, and its card call is asked with the prepared week's (`week` the prepared week), so a prepared week and one made at the report deal the same nightmare (`v5/test/war-room-board.test.ts`).
+- **A standing nightmare is carried into the prepared week unchanged.** The copy's step 8 makes the board from the copy's own board and the copy's ended run (`makeBoard(s, last)`): a nightmare still standing (not sent, within its weeks) is the same object cloned, same id, same facts; no AI call is asked for it (cards are dealt from the pools, D-1103 point 1186). The prepared week's key is unmoved: the carry draws no dice and makes no id.
+- **A new nightmare** (the week after a squad was sent on the old one, won or lost (D-0828), after its weeks, or the upgrade's first board) is dealt on the week's own stream after the weekly cards, so a prepared week and one made at the report deal the same nightmare (`v5/test/war-room-board.test.ts`).
 - **The AI's answer** to a standing nightmare's card (asked the week it was dealt) finds the quest on the shown board and on the prepared one: both take the text only, never the picks (it was shown). The report's wait (`prepPending`) waits only on the prepared week's own calls, so an old nightmare call never holds the board.
 
 ## Found while tracing, to settle in the same build (both built)
