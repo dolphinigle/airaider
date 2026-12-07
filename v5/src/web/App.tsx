@@ -53,6 +53,7 @@ import { Gallery } from './kit/Gallery';
 import { UnitCardHost } from './unitcard';
 import { EventIntro } from './screens/common';
 import { BoxReveals } from './BoxReveal';
+import { StandingUp } from './StandingUp';
 import { SpeechBubble } from './ui';
 import { clearRaised, noteRaised } from './raised';
 
@@ -270,6 +271,7 @@ export function App() {
       {barkPop && (() => { const m = game.roster.mercs.find(x => x.id === barkPop.unit); return m ? <div className="barkpop" key={barkPop.n}><SpeechBubble m={m} line={barkPop.line} testid="bark" voice={null} /></div> : null; })()}
       {pull && <PullScreen s={game} events={pull} onClose={closePull} />}
       {!showRun && !pull && <BoxReveals s={game} />}{/* D-1099: each lootbox opened this week, revealed once */}
+      {!showRun && !pull && <StandingUp s={game} />}{/* D-1103 point 1185: a new standing's celebration, once */}
 
       {asking && weekOpen && <EndWeekConfirm s={game} cs={cs} send={send} act={act} onConfirm={confirmEnd} onClose={closeAsk} />}
       <EventIntro s={game} open={weekOpen && introDone !== introKey} onClose={closeIntro} />{/* D-0547, D-1126: all the week's headlines (the milestones' too) in one popup, once a week; then the paper */}
