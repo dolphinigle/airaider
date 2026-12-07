@@ -47,7 +47,7 @@ export function printAiLog(flags: Record<string, string>): void {
     if (flags.full === 'true') console.log(`--- system\n${r.prompt.system}\n--- user\n${r.prompt.user}\n--- answer\n${prettyJson(r.raw)}\n`);
   }
   const t = logTotals(recs);
-  console.log(`=== ${t.calls} calls: ${t.ok} ok, ${t.partial} partial, ${t.fallback} fallback · ${t.tokensIn}/${t.tokensOut} tokens · $${t.usd.toFixed(4)} Luna, ${t.subscription} on the subscription`);
+  console.log(`=== ${t.calls} calls: ${t.ok} ok, ${t.partial} partial, ${t.fallback} fallback · ${t.tokensIn}/${t.tokensOut} tokens · $${t.usd.toFixed(4)} API (images $${t.usdImages.toFixed(4)}, everything else $${t.usdOther.toFixed(4)}), ${t.subscription} on the subscription`); // D-1103 point 1235
 }
 
 /** A sample's key: its kind, with the run's after-call kept apart. */

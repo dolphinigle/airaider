@@ -77,7 +77,7 @@ export function AiLog({ ai, onClose }: { ai: GuiAi; onClose: () => void }) {
         </div>
         <div className="al-totals">
           <b>Totals</b> {t.calls} call{t.calls === 1 ? '' : 's'} · {t.tokensIn.toLocaleString()} in / {t.tokensOut.toLocaleString()} out tokens
-          {' '}· API ${t.usd.toFixed(4)}
+          {' '}· API ${t.usd.toFixed(4)} <span data-testid="al-split">(🖼️ images ${t.usdImages.toFixed(4)} · ✍️ everything else ${t.usdOther.toFixed(4)})</span>
           {t.subscription ? ` · ${t.subscription} subscription calls${t.listUsd ? ` (reported list $${t.listUsd.toFixed(4)})` : ''}` : ''}
           {' '}· ✓ {t.ok} · ◐ {t.partial} · ✗ {t.fallback}
           {run.length ? ` · ${run.length} running` : ''}
