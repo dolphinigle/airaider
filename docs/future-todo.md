@@ -726,3 +726,11 @@ Every player-facing "lootbox" (the quest board's drops, the ladder's rungs, a re
 The designer, verbatim: "add todo to regenerate panorama image since they have a weird line on top sometimes".
 
 Redraw the panoramas that show a line along their top edge (the hold's seasonal panorama behind the base, and any scene panorama with the same fault): find them with a Haiku check of each image's top band, then redraw on the Batch API at medium quality.
+
+## FT-083 — More projectile kinds: firearms and the rest
+
+**Status:** open · **Reported:** 2026-12-07
+
+The designer, verbatim: "add todo that projectiles need other variations too, e.g., ones for firearms".
+
+The stage's projectiles (`v5/src/web/stage/fx.ts` part 7) are an arrow, a bomb, a magic bolt by element and the cast orb and shards. Add more kinds, firearms first (a muzzle flash and a fast tracer or ball), then the others a merc's or foe's weapon calls for (thrown blades and spears, slings, crossbow bolts), each picked from the attacker's weapon. For v6's stage too.
