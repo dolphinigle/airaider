@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faction quest papers</title>
+<style>
+/* VOICE: a game screen, not a report: the quest board as the player sees it, three ways.
+   IDEA: the quest board's own posters and side-quest tickets, pinned on the dimmed board.
+   PICTURE: each tab is a slice of the board: a plain poster beside three faction posters, then the side-quest strip under them.
+   COLOUR and TYPE: the game's own: parchment #f4e7c9, ink #2a1c08, the dark board; Spectral SC titles over Source Sans 3 (the game's fonts).
+   LAYOUT: tabs on top, the posters row, the tickets row, a one-line note on what the direction does. */
+@font-face{font-family:"Spectral SC";font-weight:700;src:url("fonts/spectral-sc-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Source Sans 3";font-weight:400;src:url("fonts/source-sans-3-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Source Sans 3";font-weight:600;src:url("fonts/source-sans-3-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Source Sans 3";font-weight:700;src:url("fonts/source-sans-3-latin-700-normal.woff2") format("woff2")}
+:root{color-scheme:dark;--display:"Spectral SC",Georgia,serif;--body:"Source Sans 3",system-ui,sans-serif;--paper:#f4e7c9;--ink:#2a1c08;--ink2:#6b5536;--ok:#2f7d3e;--bad:#a8281e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#1d160e radial-gradient(120% 80% at 50% 0%,#3a2c1b 0%,#1d160e 70%);color:#f3e6c8;font:16px/1.45 var(--body);overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:20px max(3vw,14px) 48px}
+h1{font:700 30px/1.1 var(--display);margin:0 0 4px;color:#f6ead0}
+.sub{margin:0 0 16px;color:#d9c8a4;max-width:70ch}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.tabs button{font:700 16px/1 var(--body);padding:12px 16px;min-height:44px;border-radius:999px;border:2px solid #6b5536;background:#2a2014;color:#f3e6c8;cursor:pointer}
+.tabs button[aria-selected=true]{background:#f4e7c9;color:#2a1c08;border-color:#f4e7c9}
+.tabs button:focus-visible{outline:3px solid #ffd76a;outline-offset:2px}
+.note{background:rgba(20,14,8,.85);border-radius:12px;padding:10px 14px;margin:0 0 16px;color:#f0e2c2;max-width:96ch}
+.note b{color:#fff}
+.lab{font:700 15px/1.2 var(--body);color:#e3d3ae;margin:18px 0 8px}
+.posters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.tickets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.nine{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:980px){.posters,.tickets{grid-template-columns:repeat(2,minmax(0,1fr))}.nine{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.posters,.tickets,.nine{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- the poster (the live game's shape: art window, medallion, title, faction line, hook, odds, reward) */
+.p{position:relative;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);border-radius:14px;box-shadow:0 10px 24px rgba(0,0,0,.45);overflow:visible;min-height:430px}
+.p .art{position:relative;height:132px;border-radius:12px 12px 0 0;overflow:hidden;background:#2b2116}
+.p .art>img.room{width:100%;height:100%;object-fit:cover;display:block}
+.p .art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.5))}
+.medal{position:absolute;z-index:3;left:12px;top:98px;width:68px;height:68px;border-radius:50%;overflow:hidden;background:#3a2a18;border:4px solid var(--paper);box-shadow:0 3px 8px rgba(0,0,0,.4)}
+.medal img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.pill{position:absolute;z-index:2;right:8px;top:8px;display:inline-flex;align-items:center;gap:3px;padding:3px 9px 3px 6px;border-radius:999px;background:rgba(20,14,8,.85);color:#f6ead0;font:800 13px/1.2 var(--body)}
+.pill svg{width:14px;height:14px;fill:#f6ead0}
+.txt{display:grid;gap:4px;padding:40px 14px 0}
+.title{font:700 19px/1.12 var(--display)}
+.where{font-size:14px;color:var(--ink2)}
+.hook{font:italic 400 14px/1.3 var(--body);color:#4a3920}
+.odds{display:flex;align-items:center;gap:12px;margin:10px 14px 0}
+.seal{flex:none;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--ok) var(--p),rgba(42,28,8,.14) 0)}
+.seal b{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--paper);font:800 17px/1 var(--body)}
+.verdict{font:700 19px/1.05 var(--display);color:var(--ok)}
+.ko{font-size:13px;color:var(--ink2)}
+.reward{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:auto 14px 12px;padding-top:10px;border-top:2px dashed rgba(42,28,8,.22)}
+.gold{display:inline-flex;align-items:center;gap:6px;font:800 26px/1 var(--body);font-variant-numeric:tabular-nums}
+.fav{display:inline-flex;align-items:center;gap:4px;padding:3px 8px;border-radius:999px;background:#e3f0dc;color:#1f5a2a;font:700 13px/1.2 var(--body);border:1.5px solid #9cc391}
+.coin{width:26px;height:26px;flex:none}
+
+/* ---------- the side-quest ticket (the live game's shape: tag, client, weeks; want ➜ pay; the fill button) */
+.t{position:relative;display:grid;gap:6px;padding:8px 10px 9px;background:var(--paper);color:var(--ink);border-radius:12px;box-shadow:0 8px 18px rgba(0,0,0,.4);min-height:118px}
+.th{display:flex;align-items:center;gap:6px}
+.tag{flex:none;display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;background:rgba(20,14,8,.85);color:#f6ead0;font:800 12px/1.2 var(--body)}
+.who{flex:1;font:italic 600 14px/1.15 var(--body)}
+.left{flex:none;font:700 12px/1 var(--body);color:#5a4526}
+.tb{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 8px}
+.want{font:600 14px/1.2 var(--body)}
+.want b{font:800 17px/1 var(--body)}
+.pay{display:flex;align-items:center;gap:6px;font:800 18px/1 var(--body)}
+.pay .coin{width:20px;height:20px}
+.fill{grid-row:1/3;grid-column:2;font:700 14px/1 var(--body);padding:10px 12px;min-height:44px;border-radius:10px;border:0;background:#2f7d3e;color:#fff}
+.fill.off{background:#cdbd99;color:#5a4526}
+
+/* ---------- shared faction bits */
+.fname{font:700 14px/1.2 var(--body)}
+.by{font:400 13px/1.25 var(--body);color:var(--ink2)}
+.plainmark{display:inline-flex;align-items:center;gap:6px;font:600 13px/1.2 var(--body);color:var(--ink2)}
+.plainmark img{width:22px;height:22px}
+
+/* A · wax seal and ribbon on the one parchment */
+.A .ribbon{display:flex;align-items:center;gap:8px;margin:0;padding:6px 62px 6px 14px;background:var(--f0);color:var(--fi);font:700 15px/1.15 var(--body);border-top:3px solid var(--f1);border-bottom:3px solid var(--f1)}
+.A .p .ribbon{position:absolute;left:0;right:0;top:132px;z-index:2;padding-left:90px}
+.A .p.fac .txt{padding-top:44px}
+.A .wax{position:absolute;z-index:4;width:78px;height:78px;right:-8px;top:104px;filter:drop-shadow(0 3px 3px rgba(0,0,0,.45))}
+.A .tack{position:absolute;z-index:4;width:30px;height:30px;left:50%;top:-10px;margin-left:-15px;filter:drop-shadow(0 2px 2px rgba(0,0,0,.5))}
+.A .t.fac{padding-top:0;overflow:visible}
+.A .t .ribbon{margin:0 -10px;padding:5px 52px 5px 10px;border-radius:12px 12px 0 0;border-top:0}
+.A .t .wax{width:56px;height:56px;right:-10px;top:-12px}
+.A .t.fac .th{padding-right:36px}
+
+/* B · the faction's own paper stock */
+.B .p,.B .t{background-size:100% 100%;background-repeat:no-repeat}
+.B .p .txt,.B .p .odds,.B .p .reward{position:relative}
+.B .p .txt{padding-left:22px;padding-right:22px}.B .p .odds,.B .p .reward{margin-left:22px;margin-right:22px}
+.B .p .reward{margin-bottom:22px}
+.B .p .art{margin:16px 16px 0;border-radius:6px}
+.B .medal{top:110px;left:26px}
+.B .p .seal b{background:rgba(255,250,236,.92)}
+.B .t{padding:16px 22px 18px}
+.B .stamp{display:inline-flex;align-items:center;gap:6px}
+.B .stamp img{width:34px;height:34px;flex:none}
+.B .t .stamp img{width:30px;height:30px}
+
+/* C · a hanging pennant and a frame in the faction's colour */
+.C .p.fac,.C .t.fac{outline:5px solid var(--f0);outline-offset:-5px}
+.C .p.fac .art{border-bottom:5px solid var(--f0)}
+.C .pennant{position:absolute;z-index:4;right:10px;top:-14px;width:64px;height:auto;filter:drop-shadow(0 4px 3px rgba(0,0,0,.45))}
+.C .p.fac .pill{right:84px}
+.C .crestline{display:flex;align-items:center;gap:8px}
+.C .crestline img{width:36px;height:36px;flex:none}
+.C .t .crestline img{width:30px;height:30px}
+.C .tack{position:absolute;z-index:4;width:28px;height:28px;left:50%;top:-10px;margin-left:-14px;filter:drop-shadow(0 2px 2px rgba(0,0,0,.5))}
+.C .t.fac{padding-left:14px}
+
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Faction quest papers</h1>
+<p class="sub">How a quest poster and a side-quest ticket can show which faction sent them. Each tab is one direction, on the same week of the board: plain company work first, then requests from the Western Kingdom, the Orc Horde and the Elven Woods. The last tab shows all nine factions' side-quest tickets in each direction.</p>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div id="views"></div>
+</div>
+<script>
+{
+const F = {
+  jarldom:{name:'Northern Jarldom',c:['#4a5560','#f1f1ec'],fi:'#fff',envoy:'Hrolf’s shieldbearer'},
+  kingdom:{name:'Western Kingdom',c:['#1f3a5f','#d9b44a'],fi:'#fff',envoy:'Sir Aldwyn, a knight of the court'},
+  empire:{name:'Eastern Empire',c:['#8e2a2a','#1b1b1b'],fi:'#fff',envoy:'Mei Lin, a court scribe'},
+  isles:{name:'Southern Isles',c:['#d99a2b','#1f7a73'],fi:'#2a1c08',envoy:'Captain Rosa, a trade captain'},
+  tribes:{name:'Wolfkin Tribes',c:['#6b6f72','#e8e0cc'],fi:'#fff',envoy:'Grey Ash, a warrior'},
+  bazaar:{name:'Catfolk Bazaar',c:['#5b2a6e','#d9b44a'],fi:'#fff',envoy:'Silk, a fence'},
+  woods:{name:'Elven Woods',c:['#e9ece4','#3f6b3a'],fi:'#1f3a1a',envoy:'Ilwen, an emissary'},
+  throne:{name:'Dragon Throne',c:['#1d1d1d','#d9672b'],fi:'#fff',envoy:'Vessk, an appraiser'},
+  horde:{name:'Orc Horde',c:['#8f2b22','#3b3b3b'],fi:'#fff',envoy:'Grukk, a slave trader'},
+};
+const IDS = Object.keys(F);
+const SKULL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C7 2 3.5 5.6 3.5 10.2c0 2.8 1.3 4.6 3 5.8V19a1 1 0 0 0 1 1h1.6v-2h1.8v2h2.2v-2h1.8v2h1.6a1 1 0 0 0 1-1v-3c1.7-1.2 3-3 3-5.8C20.5 5.6 17 2 12 2Zm-3.4 11a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm6.8 0a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z"/></svg>';
+const COIN = '<svg class="coin" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#e2b13c"/><circle cx="20" cy="20" r="13" fill="none" stroke="#a87a18" stroke-width="2.5"/><circle cx="20" cy="20" r="18" fill="none" stroke="#7a560e" stroke-width="2"/></svg>';
+// sample week (the shapes of the live board; numbers are samples)
+const POSTERS = [
+  {f:null,title:'Clear the bandit hideout',where:'North, 2 days',hook:'Bandits hole up above the pass and rob the wagons.',diff:'Easy',sk:1,size:2,win:82,word:'Likely',hurt:14,gold:106,room:'room1',foe:'humanoid'},
+  {f:'kingdom',title:'Clear the King’s road',where:'West, 3 days',hook:'By royal decree of His Majesty: the company is hereby called upon to clear the beasts from the King’s road.',diff:'Medium',sk:2,size:3,win:71,word:'Likely',hurt:22,gold:137,fav:9,room:'room2',foe:'beast'},
+  {f:'horde',title:'Remind the river village',where:'East, 2 days',hook:'Oi! River village don’t pay tribute no more. Go remind ’em.',diff:'Hard',sk:3,size:3,win:58,word:'Close',hurt:35,gold:154,fav:12,room:'room3',foe:'construct'},
+  {f:'woods',title:'Put the barrow to sleep',where:'South, 4 days',hook:'When the moon is thin and the river black, / the barrow wakes. The fort shall put it back.',diff:'Medium',sk:2,size:3,win:76,word:'Likely',hurt:18,gold:128,fav:9,room:'room4',foe:'undead'},
+];
+const TICKETS = {
+  plain:{f:null,tag:'Supply',who:'a travelling tinker',left:3,want:'<b>25</b> stone',have:'0.4 / 25',gold:118,ok:false},
+  kingdom:{tag:'Supply',left:2,want:'<b>6</b> fine cloth',have:'6 / 6',gold:240,fav:4,ok:true},
+  horde:{tag:'Captive sale',left:1,want:'Mining <b>4+</b> · Scarred',have:'',gold:310,fav:5,ok:false},
+  woods:{tag:'Relic',left:3,want:'a <b>Lore</b> relic',have:'',gold:205,fav:4,ok:true},
+  jarldom:{tag:'Merc loan',left:2,want:'Melee <b>5+</b> for 2 wk',have:'',gold:160,fav:4,ok:true},
+  empire:{tag:'Supply',left:3,want:'<b>4</b> potions',have:'1 / 4',gold:150,fav:4,ok:false},
+  isles:{tag:'Supply',left:2,want:'<b>12</b> bread',have:'12 / 12',gold:96,fav:3,ok:true},
+  tribes:{tag:'Merc loan',left:3,want:'Survival <b>4+</b> for 1 wk',have:'',gold:120,fav:3,ok:true},
+  bazaar:{tag:'Relic',left:1,want:'a <b>Trinket</b> relic',have:'',gold:180,fav:4,ok:false},
+  throne:{tag:'Supply',left:2,want:'<b>3</b> steel bars',have:'0 / 3',gold:220,fav:5,ok:false},
+};
+const fvars = id => id ? `style="--f0:${F[id].c[0]};--f1:${F[id].c[1]};--fi:${F[id].fi}"` : '';
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const skulls = n => Array.from({length:n}, () => SKULL).join('');
+
+// what each direction adds to a poster and a ticket: [extra markup on the card, the card's inline style, the faction line]
+const DIR = {
+  A: {
+    name:'A · Wax seal', note:'<b>One parchment for everything.</b> A faction’s request gets a ribbon in its banner colours with its name, under the art, and its wax seal pressed on the ribbon’s end. Company work has no ribbon and no seal: a plain sheet pinned with a brass tack. Tickets get the same ribbon and seal along their top.',
+    poster: q => q.f ? {extra:`<span class="ribbon">${esc(F[q.f].name)}</span><img class="wax" src="img/seals-2-${q.f}.webp" alt="">`, line:`<span class="by">brought by ${esc(F[q.f].envoy)}</span>`}
+      : {extra:'<img class="tack" src="img/props-1-tack.webp" alt="">', line:'<span class="by">Company work</span>'},
+    ticket: (id, t) => t.f === null ? {extra:'<img class="tack" src="img/props-1-tack.webp" alt="">', head:''}
+      : {extra:`<img class="wax" src="img/seals-2-${id}.webp" alt="">`, head:`<span class="ribbon">${esc(F[id].name)}</span>`},
+  },
+  B: {
+    name:'B · Faction paper', note:'<b>The paper itself is the faction’s.</b> Each faction writes on its own stock, as its story says it sends work: the Kingdom’s sealed decree on vellum, the Empire’s scroll, the Isles’ sailcloth, the Tribes’ hide, the Bazaar’s note, the Woods’ leaf, the Throne’s ledger, the Horde’s rough paper, the Jarldom’s birch board. A small seal sits beside the name. Company work is a plain torn notice.',
+    poster: q => ({style:`background-image:url(img/paper-${q.f ?? 'plain'}.webp)`, line: q.f ? `<span class="stamp"><img src="img/seals-2-${q.f}.webp" alt=""><span><span class="fname">${esc(F[q.f].name)}</span><br><span class="by">brought by ${esc(F[q.f].envoy)}</span></span></span>` : '<span class="by">Company work</span>'}),
+    ticket: (id, t) => ({style:`background-image:url(img/ticket-${t.f === null ? 'plain' : id}.webp)`, who: t.f === null ? null : `<span class="stamp"><img src="img/seals-2-${id}.webp" alt=""><span class="fname">${esc(F[id].name)}</span></span>`}),
+  },
+  C: {
+    name:'C · Pennant and frame', note:'<b>The faction hangs its pennant on the poster.</b> A faction’s request is framed in its banner colour, its pennant hangs over the art, and its crest stands beside its name. Company work keeps the plain parchment and a brass tack. Tickets get the frame and the crest.',
+    poster: q => q.f ? {extra:`<img class="pennant" src="img/pennants-1-${q.f}.webp" alt="">`, line:`<span class="crestline"><img src="img/crests-1-${q.f}.webp" alt=""><span><span class="fname">${esc(F[q.f].name)}</span><br><span class="by">brought by ${esc(F[q.f].envoy)}</span></span></span>`}
+      : {extra:'<img class="tack" src="img/props-1-tack.webp" alt="">', line:'<span class="by">Company work</span>'},
+    ticket: (id, t) => t.f === null ? {extra:'<img class="tack" src="img/props-1-tack.webp" alt="">'} : {who:`<span class="crestline"><img src="img/crests-1-${id}.webp" alt=""><span class="fname">${esc(F[id].name)}</span></span>`},
+  },
+};
+
+function poster(d, q) {
+  const x = DIR[d].poster(q);
+  return `<article class="p${q.f ? ' fac' : ''}" ${fvars(q.f)} ${x.style ? `style="${x.style};${q.f ? `--f0:${F[q.f].c[0]};--f1:${F[q.f].c[1]};--fi:${F[q.f].fi}` : ''}"` : ''}>
+    <div class="art"><img class="room" src="img/${q.room}.jpg" alt=""><span class="pill">${skulls(q.sk)}<b>${q.diff}</b></span></div>
+    <span class="medal"><img src="img/foe-${q.foe}.webp" alt=""></span>${x.extra ?? ''}
+    <div class="txt"><span class="title">${esc(q.title)}</span>${x.line}<span class="where">${esc(q.where)} · ${q.size} mercs</span><span class="hook">${esc(q.hook)}</span></div>
+    <div class="odds"><span class="seal" style="--p:${q.win * 3.6}deg"><b>${q.win}%</b></span><span><span class="verdict">${q.word}</span><br><span class="ko">Injury chance ${q.hurt}%</span></span></div>
+    <div class="reward"><span class="gold">${COIN}${q.gold}</span>${q.fav ? `<span class="fav">+${q.fav} ${esc(F[q.f].name)} favour</span>` : ''}</div>
+  </article>`;
+}
+function ticket(d, id) {
+  const t = TICKETS[id], fac = t.f !== null, x = DIR[d].ticket(id, t);
+  const who = x.who ?? (fac ? `${esc(F[id].envoy)}` : esc(t.who));
+  return `<article class="t${fac ? ' fac' : ''}" ${x.style ? `style="${x.style};${fac ? `--f0:${F[id].c[0]};--f1:${F[id].c[1]};--fi:${F[id].fi}` : ''}"` : fvars(fac ? id : null)}>${x.extra ?? ''}${x.head ?? ''}
+    <span class="th"><span class="tag">${t.tag}</span><span class="who">${who}</span><span class="left">${t.left} wk</span></span>
+    <span class="tb"><span class="want">${t.want}${t.have ? ` <span class="by">· have ${t.have}</span>` : ''}</span>
+      <span class="pay">➜ ${COIN}${t.gold}${t.fav ? ` <span class="fav">+${t.fav} favour</span>` : ''}</span>
+      <button type="button" class="fill${t.ok ? '' : ' off'}">${t.tag === 'Supply' ? 'Deliver' : t.tag === 'Merc loan' ? 'Lend' : 'Sell'}</button></span>
+  </article>`;
+}
+const views = [...Object.keys(DIR).map(d => ({id:d, name:DIR[d].name, html:`<div class="${d}"><p class="note">${DIR[d].note}</p>
+    <p class="lab">Quest posters: company work, then the Western Kingdom, the Orc Horde, the Elven Woods</p>
+    <div class="posters">${POSTERS.map(q => poster(d, q)).join('')}</div>
+    <p class="lab">Side quests: the same four senders</p>
+    <div class="tickets">${['plain','kingdom','horde','woods'].map(id => ticket(d, id)).join('')}</div></div>`})),
+  {id:'nine', name:'All nine factions', html:`<p class="note"><b>Every faction, each direction.</b> Side-quest tickets of the nine factions, plus company work first, to judge whether each faction reads apart at a glance.</p>` +
+    Object.keys(DIR).map(d => `<div class="${d}"><p class="lab">${DIR[d].name}</p><div class="nine">${['plain', ...IDS].map(id => ticket(d, id)).join('')}</div></div>`).join('')}];
+const tabs = document.getElementById('tabs'), box = document.getElementById('views');
+tabs.innerHTML = views.map(v => `<button type="button" role="tab" id="tab-${v.id}" aria-controls="view-${v.id}">${v.name}</button>`).join('');
+box.innerHTML = views.map(v => `<section role="tabpanel" id="view-${v.id}" aria-labelledby="tab-${v.id}">${v.html}</section>`).join('');
+const show = id => { if (!views.some(v => v.id === id)) id = views[0].id;
+  for (const v of views) { document.getElementById('view-' + v.id).hidden = v.id !== id; document.getElementById('tab-' + v.id).setAttribute('aria-selected', String(v.id === id)); } };
+tabs.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const id = b.id.slice(4); history.replaceState(null, '', '#' + id); show(id); });
+window.addEventListener('hashchange', () => show(location.hash.slice(1)));
+show(location.hash.slice(1) || 'A');
+}
+</script>
+</body>
+</html>
