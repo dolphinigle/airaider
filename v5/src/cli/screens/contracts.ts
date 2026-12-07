@@ -3,7 +3,7 @@
 import type { GameState, Offer } from '../../engine/types';
 import {
   OFFICE, BROKER, brokerLines, baseLevel, boardSize, closedReason, officeLines, workDoes, loanCandidates, loanCost, officePay, supplyUnit, weekPlan, effLevelText, endWeekSummary,
-  captivePrice, relicOfferMatches, saleMatches, thingPrice, isFetchOffer,
+  captivePrice, relicOfferMatches, saleMatches, thingPrice, sideShown,
 } from '../../engine/index';
 import { NO_FACTION, broughtBy, dealFactionName, factionsOpen, favourWords } from '../../engine/index';
 import { r1, type Render } from './common';
@@ -40,12 +40,12 @@ function offerBody(s: GameState, o: Offer, n: number): string[] {
 /** D-1103 point 1139: the quest board's fetch quests (the GUI's tickets under the posters): the Contracts Office's offers but the Merc loans
  *  (open, or done this week), then the Broker's Hall's open requests; the same choice ids as the requests screen. */
 export function fetchLines(s: GameState): string[] {
-  const offers = s.base.buildings[OFFICE] ? s.contracts.offers.map((o, i) => ({ o, n: i + 1 })).filter(x => isFetchOffer(x.o) && (x.o.status === 'open' || x.o.status === 'done')) : [];
+  const offers = s.base.buildings[OFFICE] ? s.contracts.offers.map((o, i) => ({ o, n: i + 1 })).filter(x => sideShown(x.o)) : [];
   const hall = s.base.buildings[BROKER] ? brokerLines(s).slice(1) : [];
   if (!offers.length && !hall.length) return [];
   return [
-    'FETCH QUESTS (filled from home, paid on the spot, no squad):',
-    ...(offers.length ? [`  ${OFFICE} (ca<n> delivers a Supply, cc<n>u<captive> / cr<n>r<relic> sells, cd<n> rerolls; Merc loans: the requests screen):`, ...offers.flatMap(x => offerLines(s, x.o, x.n))] : []),
+    'SIDE QUESTS (filled from home, no squad; a Merc loan sends one merc away the week):', // D-1103 point 1166
+    ...(offers.length ? [`  ${OFFICE} (ca<n> delivers a Supply, cl<n>m<merc> loans a merc, cx<n> cancels a loan, cc<n>u<captive> / cr<n>r<relic> sells, cd<n> rerolls):`, ...offers.flatMap(x => offerLines(s, x.o, x.n))] : []),
     ...(hall.length ? [`  ${BROKER} (hf<n>u<captive> sells, hr<n> rerolls; the asked level and the leans: the requests screen):`, ...hall] : []),
   ];
 }

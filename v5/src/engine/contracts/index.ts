@@ -292,18 +292,18 @@ export function loanCost(s: GameState, unit: string): string[] {
   return [...(idles.length ? [`idles ${idles.join(', ')}`] : []), ...(lessons.length ? ['their lesson pauses'] : [])];
 }
 
-/** D-1103 point 1139: an offer the quest board also lists as a fetch quest (everything but a Merc loan, which sends a merc away for the week). */
-export const isFetchOffer = (o: Offer): boolean => o.kind !== 'loan';
+/** D-1103 point 1139: an offer the quest board lists as a side quest (point 1166, the designer: "merc loan quest is not currently shown in quest list? it should be in
+ *  the "fetch quest" which should be renamed to side quests"): open, done this week, or a Merc loan accepted (its merc away, cancellable). */
+export const sideShown = (o: Offer): boolean => o.status === 'open' || o.status === 'done' || (o.kind === 'loan' && o.status === 'accepted');
 
 /** Choices on the Contracts Office screen (phase plan only). Open offers: accept (each way it can be filled) and decline; accepted loans: cancel.
- *  D-1103 point 1139: the quest board lists the same choices for its fetch quests (the offers but the Merc loans), same ids. */
+ *  D-1103 points 1139, 1166: the quest board lists the same choices for its side quests, same ids. */
 export function contractsChoices(s: GameState): Choice[] {
-  const board = s.screen.name === 'board';
+  const board = s.screen.name === 'board'; // D-1103 point 1166: every offer, a Merc loan too, is a side quest there
   if (s.phase !== 'plan' || (s.screen.name !== 'contracts' && !board) || !s.base.buildings[OFFICE]) return [];
   const out: Choice[] = [];
   for (const o of s.contracts?.offers ?? []) {
     const n = offerNo(s, o);
-    if (board && !isFetchOffer(o)) continue;
     if (o.status === 'accepted' && o.kind === 'loan') {
       const m = findMerc(s, o.unit ?? '');
       out.push({ id: `cx${n}`, label: `Cancel the loan of ${m?.name ?? '?'} (${o.skill} for ${o.client}): they stay home`, group: 'contracts', cmd: { t: 'cancelLoan', offer: o.id } });

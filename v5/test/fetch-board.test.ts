@@ -1,5 +1,5 @@
-// D-1103 point 1139: the quest board holds the fetch quests: the Contracts Office's offers but the Merc loans, and the Broker's Hall's captive
-// requests, with the requests screen's own choices (same ids, same commands); the slider, the leans and the loans stay on the requests screen.
+// D-1103 point 1139: the quest board holds the side quests (point 1166: were "fetch quests"): the Contracts Office's offers, the Merc loans too
+// (point 1166), and the Broker's Hall's captive requests, with the requests screen's own choices (same ids, same commands); the slider and the leans stay there.
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, step } from '../src/engine';
 import { makeBuilding } from '../src/engine/base';
@@ -34,14 +34,14 @@ function base(): { s: GameState; cap: string } {
 const play = (s: GameState, c: Choice): GameState => { const r = step(s, c.cmd); expect(r.events.filter(e => e.t === 'error')).toEqual([]); return r.state; };
 
 describe('D-1103 point 1139: fetch quests on the quest board', () => {
-  it('the board lists the Supply delivery, the request fill and both rerolls, with the requests screen\'s ids; no loan, no slider, no lean', () => {
+  it('the board lists the Supply delivery, the request fill and both rerolls, with the requests screen\'s ids; the Merc loan too (point 1166); no slider, no lean', () => {
     const { s, cap } = base();
     const ids = choices(s).map(c => c.id);
     expect(ids).toContain('ca1');                     // deliver the Supply
     expect(ids).toContain('cd1');                     // reroll it
     expect(ids).toContain(`hf1u${idNum(cap)}`);       // sell the captive to the request
     expect(ids).toContain('hr1');                     // reroll the request
-    expect(ids.filter(id => /^cl2/.test(id) || id === 'cd2')).toEqual([]); // the Merc loan stays on the requests screen
+    expect(ids.some(id => /^cl2m/.test(id))).toBe(true); // D-1103 point 1166: the Merc loan is a side quest too
     expect(ids.filter(id => /^h[lt]/.test(id))).toEqual([]);                 // the asked level and the leans too
     const onScreen = choices({ ...s, screen: { name: 'contracts', from: 'base' } });
     for (const id of ['ca1', 'cd1', `hf1u${idNum(cap)}`, 'hr1']) expect(onScreen.find(c => c.id === id)?.cmd).toEqual(choices(s).find(c => c.id === id)?.cmd);
@@ -59,12 +59,12 @@ describe('D-1103 point 1139: fetch quests on the quest board', () => {
     expect(t.roster.pens.some(x => x.id === cap)).toBe(false);
   });
 
-  it('the text board lists the fetch quests with their ids (text-UI parity)', () => {
+  it('the text board lists the side quests with their ids (text-UI parity)', () => {
     const { s } = base();
     const out = renderScreen(s, choices(s));
-    expect(out).toMatch(/FETCH QUESTS/);
+    expect(out).toMatch(/SIDE QUESTS/);
     expect(out).toMatch(/ca1 delivers/);
     expect(out).toMatch(/a guild factor/);
-    expect(out).not.toMatch(/FETCH QUESTS[\s\S]*Merc loan: /);
+    expect(out).toMatch(/SIDE QUESTS[\s\S]*Merc loan/); // point 1166
   });
 });

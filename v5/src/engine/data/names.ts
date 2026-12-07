@@ -104,9 +104,9 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   },
   // D-1094 points 25 to 35 (captives.md section 4): the captive requests' War Room (names Claude's)
   "Broker's Hall": {
-    icon: '⚖️', gold: 'Smoother Talk', role: 'Buyers ask here for trained captives, and pay their full price and a bonus.', build: 'A bench, a bell and a ledger of buyers.',
+    icon: '⚖️', gold: 'Smoother Talk', role: 'Adds side quests that ask for trained captives, and pay their full price and a bonus.', build: 'A bench, a bell and a ledger of buyers.',
     steps: [s('Back Room', 'Two buyers and a whisper.'), s('Brokerage', 'A crier calls the wants of the week.'), s('Grand Exchange', 'Houses from three borders send their agents.')],
-    card: 'Captive requests', items: { 'Medium Requests': 'Medium Requests', 'Reward targeting': 'Buyer Ledgers', 'Hard Requests': 'Hard Requests', 'Nightmare Requests': 'Nightmare Requests', 'Washed and Oiled': 'Washed and Oiled', "Buyers' Spirits": "Buyers' Spirits", 'Perfumed Lots': 'Perfumed Lots' },
+    card: 'Side quests: captives', items: { 'Medium Requests': 'Medium Requests', 'Reward targeting': 'Buyer Ledgers', 'Hard Requests': 'Hard Requests', 'Nightmare Requests': 'Nightmare Requests', 'Washed and Oiled': 'Washed and Oiled', "Buyers' Spirits": "Buyers' Spirits", 'Perfumed Lots': 'Perfumed Lots' },
     specials: { 'Medium Requests': 'turns one easy request into a medium one (a second skill)', 'Reward targeting': 'choose what the requests pay in loot', 'Hard Requests': 'one request becomes hard (a trait too)', 'Nightmare Requests': 'one request becomes a nightmare (a third skill)' },
   },
   'Torture Chamber': {
@@ -316,8 +316,8 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     specials: arsenalLines(), // D-1009: made from the items, so the goods named never drift from battleItems.ts
   },
   'Contracts Office': {
-    icon: '📜', gold: 'Thicker Ledgers', role: 'Takes work for the company: supply runs, loans, relic buyers.', build: 'A desk and a notice board.',
+    icon: '📜', gold: 'Thicker Ledgers', role: 'Adds side quests: supply runs and Merc loans.', build: 'A desk and a notice board.',
     steps: [s('Notice Board', 'Pinned offers flap in the wind.'), s('Brokerage', 'Clerks, ledgers and a strongbox.'), s('Trade Bureau', 'Every contract in the land comes here first.')],
-    card: 'Takes contracts',
+    card: 'Side quests: supplies and loans', specials: { 'Second Offer': 'one side quest more on the board' }, // D-1103 points 1164, 1166
   },
 };

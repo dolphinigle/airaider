@@ -8,7 +8,7 @@
 
 import type { ReactNode } from 'react';
 import type { BrokerRequest, Choice, GameState, Offer } from '../../engine/types';
-import { BROKER, OFFICE, captivePrice, isFetchOffer, openRequests, relicOfferMatches, requestMatches, requestMult, requestNear, requestPay, requestShort, requestWeeksLeft, saleMatches, thingPrice } from '../../engine/index';
+import { BROKER, OFFICE, captivePrice, sideShown, openRequests, relicOfferMatches, requestMatches, requestMult, requestNear, requestPay, requestShort, requestWeeksLeft, saleMatches, thingPrice } from '../../engine/index';
 import { raceWord } from '../../engine/data';
 import { r1 } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -25,14 +25,14 @@ import './fetch.css';
 
 type Cs = Pick<ScreenProps, 's' | 'cs' | 'send'>;
 /** The commands the fetch tickets draw (the board leaves them out of Rest). */
-export const FETCH_HANDLED = ['offer', 'declineOffer', 'brokerFill', 'brokerReroll'];
+export const FETCH_HANDLED = ['offer', 'declineOffer', 'brokerFill', 'brokerReroll', 'cancelLoan'];
 
 /** One fetch quest: a Contracts Office offer (its place n on the office's board) or a Broker's Hall request (its place n among the open ones). */
 export type Fetch = { key: string; o: Offer; n: number; r?: undefined } | { key: string; r: BrokerRequest; n: number; o?: undefined };
 /** The board's fetch quests: the office's (open, or done this week: its stamp) in its order, then the Hall's open requests. */
 export function fetchQuests(s: GameState): Fetch[] {
   const offers: Fetch[] = s.base.buildings[OFFICE] ? (s.contracts?.offers ?? []).map((o, i) => ({ key: o.id, o, n: i + 1 }))
-    .filter(f => isFetchOffer(f.o) && (f.o.status === 'open' || f.o.status === 'done')) : [];
+    .filter(f => sideShown(f.o)) : [];
   const reqs: Fetch[] = s.base.buildings[BROKER] ? openRequests(s).map(({ r, n }) => ({ key: r.id, r, n })) : [];
   return [...offers, ...reqs];
 }
@@ -41,7 +41,8 @@ const fillable = (cs: Choice[], f: Fetch): boolean => (f.o
   ? f.o.status === 'open' && cs.some(c => c.cmd.t === 'offer' && c.cmd.offer === f.o!.id)
   : cs.some(c => c.cmd.t === 'brokerFill' && c.cmd.request === f.r!.id));
 
-const KIND: Record<'supply' | 'captive' | 'relic', { icon: string; name: string; rule: string }> = {
+const KIND: Record<'supply' | 'captive' | 'relic' | 'loan', { icon: string; name: string; rule: string }> = {
+  loan: { icon: '🤝', name: 'Merc loan', rule: 'Send a merc with the skill to work for them this week: away from home and the squad, paid the fee and skill XP at End week.' }, // D-1103 point 1166
   supply: { icon: '📦', name: 'Supply', rule: 'Deliver the goods from your stock: paid on the spot.' },
   captive: { icon: '⛓', name: 'Captive sale', rule: 'A faction buys a captive with the skill level and the trait, for good: its worth in gold and the loot, paid on the spot.' },
   relic: { icon: '🏺', name: 'Relic', rule: 'A faction buys a relic of a Type, for good: its worth in gold and the loot, paid on the spot (a placed one leaves its slot).' },
@@ -90,7 +91,7 @@ const Nobody = ({ icon, text, tipLines }: { icon: string; text: string; tipLines
 
 /** A Contracts Office offer as a fetch ticket: a Supply's good and have/need gauge with Deliver; a captive sale's or relic request's ask and the captives or relics that fill it. */
 function OfferTicket({ s, cs, send, f }: Cs & { f: Extract<Fetch, { o: Offer }> }) {
-  const o = f.o, n = f.n, k = KIND[o.kind as 'supply' | 'captive' | 'relic'], open = o.status === 'open';
+  const o = f.o, n = f.n, k = KIND[o.kind], open = o.status === 'open';
   const reroll = open ? cs.find(c => c.id === `cd${n}`) : undefined, pick = (key: 'unit' | 'relic', id: string): Choice | undefined => cs.find(c => c.cmd.t === 'offer' && c.cmd.offer === o.id && (c.cmd as Record<string, unknown>)[key] === id);
   const left = open && o.until != null ? { n: Math.max(1, o.until - s.week + 1), tip: ['Stands until', `week ${o.until}`] } : undefined;
   const drops = o.pay?.drops ?? [], tag = <span {...tip([k.name, k.rule])}><span className="fq-ic" aria-hidden="true">{k.icon}</span>{k.name}</span>;
@@ -105,6 +106,16 @@ function OfferTicket({ s, cs, send, f }: Cs & { f: Extract<Fetch, { o: Offer }> 
       </>}
       pay={<Pay gold={gold} drops={drops} lines={['Pays on delivery', `${gold} gold`, o.pay ? `and loot worth about ${o.price - o.pay.gold} gold` : null].filter((x): x is string => !!x)} />}
       fill={<span data-testid="fetch-deliver"><ChoiceBtn c={accept} send={send} kind={`small${accept ? ' go' : ''}`} why={`Short ${r1(o.qty - have)} ${o.good}`} title={accept?.label}>Deliver</ChoiceBtn></span>} />;
+  }
+  if (o.kind === 'loan') { // D-1103 point 1166: a Merc loan on the board; accepted, its merc shows away with Cancel
+    const cands = open ? cs.filter(c => c.cmd.t === 'offer' && c.cmd.offer === o.id && 'unit' in c.cmd) : [], away = o.status === 'accepted' ? s.roster.mercs.find(m => m.id === o.unit) : undefined;
+    const cancel = cs.find(c => c.id === `cx${n}`);
+    return <Ticket {...common} ready={cands.length > 0}
+      want={<Chip size="sm" icon={<SkillIcon skill={o.skill} />} n={`Lv ${o.level}`} tip={[o.skill, `a merc with BASE level ${o.level} or better, away the whole week`]} />}
+      pay={<Pay gold={o.pay?.gold ?? o.fee} drops={drops} lines={['Pays at End week', `${o.pay?.gold ?? o.fee} gold and ${o.xp} ${o.skill} XP`, 'a higher level pays more']} />}
+      fill={away ? <span className="fq-faces"><PortraitCard m={away} size="xs" name={false} tip={[away.name, 'away on the loan this week']} />{cancel && <ChoiceBtn c={cancel} send={send} kind="small">Cancel</ChoiceBtn>}</span>
+        : cands.length ? <span className="fq-faces">{cands.map(c => { const m = s.roster.mercs.find(x => x.id === (c.cmd as { unit?: string }).unit); return m ? <PortraitCard key={c.id} m={m} size="xs" name={false} c={c} send={send} testid="fetch-loan" tip={[m.name, c.label, 'Tap to send them']} /> : null; })}</span>
+        : <Nobody icon="🤝" text="None free" tipLines={['No merc can go', `${o.skill} ${o.level} or better, not on the squad`]} />} />;
   }
   if (o.kind === 'captive') {
     const fits = open ? saleMatches(s, o).map(m => ({ m, c: pick('unit', m.id) })).filter(x => x.c) : [];
@@ -156,8 +167,8 @@ export function FetchStrip({ s, cs, send }: Cs) {
   if (!fs.length) return null;
   const ready = fs.filter(f => fillable(cs, f)).length;
   return (
-    <section className="fq-strip" data-testid="fetch-strip" aria-label="Fetch quests">
-      <span className="fq-title"><span className="fq-tic" aria-hidden="true">📦</span><b>Fetch quests</b><small>{OFFICE} and {BROKER} asks · paid on the spot</small>
+    <section className="fq-strip" data-testid="fetch-strip" aria-label="Side quests">
+      <span className="fq-title"><span className="fq-tic" aria-hidden="true">📦</span><b>Side quests</b><small>{OFFICE} and {BROKER} asks · no squad</small>
         {ready > 0 && <span className="fq-ready" data-testid="fetch-ready">{ready} ready</span>}</span>
       <span className="fq-list">{fs.map(f => (f.o ? <OfferTicket key={f.key} s={s} cs={cs} send={send} f={f} /> : <RequestTicket key={f.key} s={s} cs={cs} send={send} f={f as Extract<Fetch, { r: BrokerRequest }>} />))}</span>
     </section>
@@ -167,7 +178,7 @@ export function FetchStrip({ s, cs, send }: Cs) {
 /** The tab's written count by kind ("1 supply · 2 captive requests"). */
 const tabSum = (fs: Fetch[]): string => {
   const n = (k: string): number => fs.filter(f => (f.o ? f.o.kind : 'request') === k).length;
-  return [[n('supply'), 'supply', 'supplies'], [n('captive') + n('request'), 'captive request', 'captive requests'], [n('relic'), 'relic request', 'relic requests']]
+  return [[n('supply'), 'supply', 'supplies'], [n('loan'), 'Merc loan', 'Merc loans'], [n('captive') + n('request'), 'captive request', 'captive requests'], [n('relic'), 'relic request', 'relic requests']]
     .filter(([c]) => (c as number) > 0).map(([c, one, many]) => `${c} ${c === 1 ? one : many}`).join(' · ');
 };
 /** Beside the picked quest: the fetch quests as one tab (what each wants, how many are ready); a press shows the whole board with them. */
@@ -176,11 +187,11 @@ export function FetchTab({ s, cs, onOpen }: { s: GameState; cs: Choice[]; onOpen
   if (!fs.length) return null;
   const ready = fs.filter(f => fillable(cs, f)).length;
   return (
-    <button type="button" className="qb-qtab fq-tab" data-testid="fetch-tab" onClick={onOpen} {...tip(['Fetch quests', `${fs.length} open, ${ready} ready to fill`, 'see them with every quest on the board'], { named: true })}>
-      <span className="fq-tabhead"><span aria-hidden="true">📦</span><b>Fetch quests</b>{ready > 0 && <span className="fq-ready">{ready} ready</span>}</span>
+    <button type="button" className="qb-qtab fq-tab" data-testid="fetch-tab" onClick={onOpen} {...tip(['Side quests', `${fs.length} open, ${ready} ready to fill`, 'see them with every quest on the board'], { named: true })}>
+      <span className="fq-tabhead"><span aria-hidden="true">📦</span><b>Side quests</b>{ready > 0 && <span className="fq-ready">{ready} ready</span>}</span>
       <span className="fq-tabsum">{tabSum(fs)}</span>
       <span className="fq-tabicons">{fs.map(f => <span key={f.key} className={`fq-tabic${fillable(cs, f) ? ' ready' : ''}`}>
-        {f.o?.kind === 'supply' ? <GoodIcon good={f.o.good} /> : f.o?.kind === 'relic' ? <TypeIcon type={f.o.relicType} /> : <span aria-hidden="true">⛓</span>}</span>)}</span>
+        {f.o?.kind === 'supply' ? <GoodIcon good={f.o.good} /> : f.o?.kind === 'loan' ? <span aria-hidden="true">🤝</span> : f.o?.kind === 'relic' ? <TypeIcon type={f.o.relicType} /> : <span aria-hidden="true">⛓</span>}</span>)}</span>
     </button>
   );
 }
