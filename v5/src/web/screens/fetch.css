@@ -106,3 +106,13 @@
 @keyframes fq-pulse { 50% { transform: scale(1.18); box-shadow: 0 0 0 2px #fff, 0 0 14px 4px rgba(255, 140, 40, .8); } }
 @media (prefers-reduced-motion: reduce) { .fq-new { animation: none; } }
 .fq-new.static { position: static; margin-left: 6px; animation: none; }
+
+/* D-1103 point 1199 (E-0469 direction A, "wax seal"): a faction's side quest carries the posters' ribbon along its top, its name in white with the
+   black outline, and its wax seal on the ribbon's right end; company work is the plain ticket with a brass tack */
+.fq-card.fac { padding-top: 0; }
+.fq-card > .qb-fribbon { margin: 0 -8px; padding: 2px 48px 2px 10px; border-radius: 10px 10px 0 0; }
+.fq-card .qb-wax { top: -14px; right: -12px; width: 52px; height: 52px; margin-top: 0; }
+.fq-card.fac > .fq-head { padding-right: 30px; }
+.fq-card.fac > .fq-new { right: 52px; }
+.fq-card:not(.fac) { padding-top: 12px; }
+.fq-card > .qb-tack { top: -13px; width: 24px; height: 24px; margin-left: -12px; }

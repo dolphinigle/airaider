@@ -23,7 +23,7 @@ import {
   BATTLE_ITEM, eliteLine, itemLabel, itemOptions, itemSlots, itemText, arsenalOpen, packOf, RARITY_COLOR, LOOT_RARITY, dropLabel, dropWords, type ItemOption,
   dealtStar, downCostText, downText, injuryLabel, injuryStarText, baseCell, questRoute, wonPlaces, atHome, HOME_LINE,
 } from '../../engine/index';
-import { answersWeird, broughtBy, factionOf, favourWords, weirdMerc, weirdNeeds, weirdText } from '../../engine/index'; // D-1124
+import { answersWeird, broughtBy, factionOf, factionsOpen, favourWords, weirdMerc, weirdNeeds, weirdText } from '../../engine/index'; // D-1124
 import { dueText, threatLine } from '../../engine/events'; // D-1127
 import { KIND_ICON, MOD_ICON, TYPE_ICON, PROPS, byId, findChoice, foeTypeImg, pct, subtypeImg, typeImg } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -38,7 +38,7 @@ import { SkillIcon } from '../SkillIcon';
 import { PosterWindow } from '../present/PosterWindow';
 import { Briefing, type BriefingHandle } from '../present/Briefing';
 import { MapBand, toPx, useWidth, type Clear, type PinSpec, type View, type WalkSpec } from './Map';
-import { Coin, Loot, Seat, Skull } from './boardBits';
+import { Coin, FactionRibbon, Loot, Seat, Skull, Tack } from './boardBits';
 import { FetchStrip, FetchTab, FETCH_HANDLED, fetchQuests } from './Fetch';
 
 type Send = ScreenProps['send'];
@@ -251,7 +251,10 @@ function MiniRoute({ s, q, sq }: { s: GameState; q: Quest; sq: string[] }) {
 function Poster({ s, q, n, picked, c, send, wide, brief, hot, mine, onOpen }: { s: GameState; q: Quest; n: number; picked: boolean; c?: Choice; send: Send; wide?: boolean; brief?: Ref<BriefingHandle>; hot?: (id: string | null) => void; mine?: boolean; onOpen?: () => void }) {
   const sq = squadFor(s, q), est = estimateQuest(s, q, sq, undefined, packOf(s, q)), gate = gateChance(s, q, sq);
   const v = verdict(est.win), ko = knocked(est), who = first(s, sq), sims = est.sims?.of ? `from ${est.sims.of} test fights` : null;
-  const fac = factionOf(q.faction), fd = q.faction;
+  const fac = factionOf(q.faction), fd = fac ? q.faction : undefined;
+  // D-1103 point 1199 (E-0469 direction A): the ribbon names the faction, so the line under the title names only who brought it
+  const facTip = fac && fd ? [broughtBy(fd), q.threat ? 'collecting its debt: no favour either way' : `free favour on a win: ${favourWords(fd)}`] : undefined;
+  const by = fac && fd ? broughtBy(fd).replace(` of ${fac.name}`, '') : '';
   const art = brief
     ? <Briefing ref={brief} s={s} q={q} squad={s.quest.plan.squad}><DiffPill q={q} /><Flags s={s} q={q} /></Briefing>
     : <span className="qb-art"><PosterWindow q={q} s={s} fallback={<FoeArt key={q.foeType} q={q} />} />
@@ -261,12 +264,12 @@ function Poster({ s, q, n, picked, c, send, wide, brief, hot, mine, onOpen }: { 
       {q.targeted && <span className="qb-ribbon" data-testid="target-ribbon" {...tip(['War Room target', 'its loot leans to the kinds ticked at the War Room'])}>🎯</span>}
     </span>;
   const body = wide ? <>
-    {fac && <span className="qb-fband" data-testid="faction-band" style={{ background: `linear-gradient(90deg, ${fac.banner[0]} 50%, ${fac.banner[1]} 50%)` }} aria-hidden="true" />}
+    {fd && <FactionRibbon d={fd} tipLines={facTip} />}
     {art}
     <span className="qb-text">
       <span className="qb-title">{q.title}</span>
       <PlaceLine s={s} q={q} n={n} />
-      {fac && fd && <span className="qb-fac" data-testid="faction-foot" {...tip([broughtBy(fd), `free favour on a win: ${favourWords(fd)}`])}><b data-testid="faction-name">{fac.name}</b> · {broughtBy(fd).replace(/^brought by /i, 'brought by ')}</span>}
+      {fac && fd && <span className="qb-fac" data-testid="faction-foot" {...tip(facTip!)}>{by}</span>}
       <span className="qb-hook">{q.hook}</span>
       {q.threat && <span className="qb-elite">{threatLine(s, q)}</span>}
       <FoeTraits s={s} q={q} sq={sq} full />
@@ -276,12 +279,12 @@ function Poster({ s, q, n, picked, c, send, wide, brief, hot, mine, onOpen }: { 
     </span>
     <Route s={s} q={q} sq={sq} />
   </> : <>
-    {fac && <span className="qb-fband" data-testid="faction-band" style={{ background: `linear-gradient(90deg, ${fac.banner[0]} 50%, ${fac.banner[1]} 50%)` }} aria-hidden="true" />}
     {art}
+    {fd ? <FactionRibbon d={fd} tipLines={facTip} /> : <Tack />}
     <span className="qb-text">
       <span className="qb-title">{q.title}</span>
+      {fac ? <span className="qb-fac" data-testid="faction-foot" {...tip(facTip!)}>{by}</span> : factionsOpen(s) ? <span className="qb-fac">Company work</span> : null}
       <PlaceLine s={s} q={q} n={n} bare />
-      {fac && <span className="qb-fac" data-testid="faction-name"><b>{fac.name}</b></span>}
       <FoeTraits s={s} q={q} />
     </span>
     <span className="qb-odds">
@@ -296,7 +299,7 @@ function Poster({ s, q, n, picked, c, send, wide, brief, hot, mine, onOpen }: { 
     <MiniRoute s={s} q={q} sq={sq} />
     <Reward q={q} gold={questGold(q)} />
   </>;
-  const cls = `qb-poster${picked ? ' sel' : ''}${wide ? ' wide' : ''}${brief ? ' brief' : ''}${q.targeted ? ' targeted' : ''}${q.difficulty === 'nightmare' ? ' nightmare' : ''}${est.win < 0.4 ? ' deadly' : ''}`;
+  const cls = `qb-poster${fac ? ' fac' : ''}${picked ? ' sel' : ''}${wide ? ' wide' : ''}${brief ? ' brief' : ''}${q.targeted ? ' targeted' : ''}${q.difficulty === 'nightmare' ? ' nightmare' : ''}${est.win < 0.4 ? ' deadly' : ''}`;
   const on = hot ? { onMouseEnter: () => hot(q.id), onMouseLeave: () => hot(null), onFocus: () => hot(q.id), onBlur: () => hot(null) } : {};
   const ribbon = mine ? <span className="qb-mine" data-testid="poster-mine" aria-hidden="true">✔ Your pick</span> : null; // D-1103 point 960: the overview marks the quest being planned
   if (onOpen) return <button type="button" className={`${cls}${mine ? ' mine' : ''}`} data-testid="poster" data-diff={q.difficulty} data-qid={q.id} onClick={onOpen} aria-label={`${q.title}: back to its squad`} {...on}>{ribbon}{body}</button>;

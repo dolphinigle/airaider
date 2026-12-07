@@ -8,8 +8,9 @@
 
 import { createContext, useContext, useState, type ReactNode } from 'react';
 import type { BrokerRequest, Choice, GameState, Offer } from '../../engine/types';
-import { BROKER, OFFICE, captivePrice, sideShown, openRequests, relicOfferMatches, requestMatches, requestMult, requestNear, requestPay, requestShort, requestWeeksLeft, saleMatches, thingPrice } from '../../engine/index';
+import { BROKER, OFFICE, broughtBy, captivePrice, factionOf, favourWords, sideShown, openRequests, relicOfferMatches, requestMatches, requestMult, requestNear, requestPay, requestShort, requestWeeksLeft, saleMatches, thingPrice } from '../../engine/index';
 import { raceWord } from '../../engine/data';
+import { FACTION } from '../../engine/data/factions';
 import { r1 } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { StarRow } from '../icons';
@@ -20,7 +21,7 @@ import { SkillIcon } from '../SkillIcon';
 import { TraitArt } from '../TraitArt';
 import { TypeIcon } from '../TypeIcon';
 import type { ScreenProps } from './props';
-import { Coin, Loot, Skull } from './boardBits';
+import { Coin, FactionRibbon, Loot, Skull, Tack } from './boardBits';
 import './fetch.css';
 
 type Cs = Pick<ScreenProps, 's' | 'cs' | 'send'>;
@@ -98,11 +99,13 @@ function Ticket({ f, tag, tagTone, client, source, left, reroll, send, ready, do
 }) {
   const openTicket = useContext(OpenTicket); // D-1103 point 1173: a click anywhere but a button opens the pick panel
   const week = useContext(WeekNow), fresh = (f.o ?? f.r)?.dealt === week && (f.o ? f.o.status === 'open' : true); // D-1103 point 1179 (the designer: "for side quests, there should be an eye catching indicator in the quest screen if it just got replaced with a new one")
+  const fd = factionOf((f.o ?? f.r)?.faction) ? (f.o ?? f.r)!.faction : undefined; // D-1103 point 1199 (E-0469 direction A): a faction's ribbon and seal, company work's tack
   return (
-    <article className={`fq-card clickable${ready ? ' ready' : ''}${done ? ' done' : ''}`} data-testid="fetch" data-kind={f.o ? f.o.kind : 'request'} data-status={f.o ? f.o.status : 'open'}
+    <article className={`fq-card clickable${fd ? ' fac' : ''}${ready ? ' ready' : ''}${done ? ' done' : ''}`} data-testid="fetch" data-kind={f.o ? f.o.kind : 'request'} data-status={f.o ? f.o.status : 'open'}
       tabIndex={0} role="button" aria-label={`${client}: open to pick`} onClick={e => { if (!(e.target as HTMLElement).closest('button')) openTicket(f.key); }}
       onKeyDown={e => { if (e.key === 'Enter' && e.target === e.currentTarget) openTicket(f.key); }}>
       {fresh && <span className="fq-new" data-testid="fetch-new" {...tip(['New this week', 'just dealt'])}>NEW</span>}{/* D-1103 point 1179 */}
+      {fd ? <FactionRibbon d={fd} tipLines={[broughtBy(fd), `free favour when filled: ${favourWords(fd)}`]} /> : <Tack />}
       <span className="fq-head">
         <span className={`fq-tag${tagTone ? ` ${tagTone}` : ''}`}>{tag}</span>
         <span className="fq-who" data-source={source} {...tip([client, `from the ${source}`], { named: true })}>{client}</span>
@@ -112,12 +115,16 @@ function Ticket({ f, tag, tagTone, client, source, left, reroll, send, ready, do
       {/* the body: what it wants over ➜ what it pays, the way to fill it at the right across both (a done one: its stamp over what it paid) */}
       <span className="fq-body">
         {done ? <span className="fq-done" data-testid="fetch-done" {...tip([done])}>✔ Done</span> : <span className="fq-want">{want}</span>}
-        <span className="fq-pay"><span className="fq-arrow" aria-hidden="true">➜</span>{pay}</span>
+        <span className="fq-pay"><span className="fq-arrow" aria-hidden="true">➜</span>{pay}{fd && !done && <FavourChip d={fd} />}</span>
         {!done && <span className="fq-fill">{fill}</span>}
       </span>
     </article>
   );
 }
+
+/** A faction request's free favour when filled, as one chip a faction (a conflict's other side negative). */
+const FavourChip = ({ d }: { d: NonNullable<Offer['faction']> }) => <>{Object.entries(d.favour).map(([id, n]) => <span key={id} className="fq-fav" data-testid="fetch-favour" data-faction={id}>
+  <Chip size="sm" icon="🤝" n={`${n >= 0 ? '+' : '−'}${Math.abs(n)}`} tone={n >= 0 ? 'ok' : 'bad'} tip={['Favour when filled', `${n >= 0 ? '+' : '−'}${Math.abs(n)} ${FACTION[id]?.name ?? id} favour, free, outside the pay`]} /></span>)}</>;
 
 /** The gold paid on the spot, big, with the coin; the loot as its pictures. */
 const Pay = ({ gold, lines, drops, worth }: { gold: number; lines: string[]; drops: Parameters<typeof Loot>[0]['d'][]; worth?: string }) => <>
