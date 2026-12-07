@@ -202,11 +202,13 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 | 16 | 120 | 30 | 70 (two at 35) | 20 | 0 |
 | 21 | 250 | 30 | 135 (three at 45) | 45 | 40 (four levels; Claude's, D-1100 point 17) |
 
+**A Prestige building's split** (D-1103 point 1189, the designer: "i think you can increase their shares from 20% to 30%. pls add half of this into the core balancing table and make note of it", then "the 15% addition is only added for T4 in the core balancing table -- subtract it from the "repeatable upgrade" contribution"): its unique bonus (up to +30% Effectiveness, `P.prestige.bonusEff`) counts half, +15%, at T4 only (none at Lv 16, the whole at Lv 21, ramped as the gold levels), and comes out of its gold levels (40% → 25% at Lv 21), so its row's target, and every derived number, holds. Production buildings keep the whole gold levels; the bonus's other half sits outside the table (section 5's notes).
+
 No building holds a relic (D-1179); since D-1103 point 711 the relic the unit holds carries the designer's whole relics' share (5 / 20 / 45%, `RELICS` = `RELIC_SHARE`, R72) and the toggles keep their net 25 / 35 / 45% (R18; D-1179 had moved the building half into the toggles, 27.5 / 80 / 157.5, undone by point 711).
 
 - Designer: "11: 20 from tier steps, 25 from toggles, 5 from relics (just combine both relics). 16: eff should be increased to 120. 30 from tier steps, 70 from toggles, 20 from relics (both merc and room)" (2026-11-18); "so at T6, you should be doing all the T1 stuffs PLUS UPGRADING IT TO T2 but not purchase any of the T2 upgrades. same with level 11, 16" (D-1079). The T2 step is a T1 purchase, a T1.5 one (R122), the last of its building's T1 buys, priced at the T1 peak row (Lv 6), between the T1 and T2 prices, and paying its line's T1.5 materials (clay + stone Yard, wood + stone Works, clay + hides Halls; D-1165, was `step1`); every tier step likewise a T(k−1).5 purchase at its tier's peak row (D-1103 points 619, 620; Claude's reading, D-1144, to confirm; R49). Fittings is removed (D-1079 point 2).
 - **Reads:** the tier peaks (`STEPS`, `TOGGLES`, `RELICS`, `GOLD_LEVELS`); `RELIC_SHARE` (the designer's whole relic share).
-- **Check:** `R17` (the sources sum to the target; the split at Lv 11 / 16 / 21 is the table above; `STEPS` = the steps bought by each peak, +10% a tier to T4).
+- **Check:** `R17` (the sources sum to the target; the split at Lv 11 / 16 / 21 is the table above; `STEPS` = the steps bought by each peak, +10% a tier to T4; a Prestige building's split, its gold levels less `bonusEff / 2` plus that bonus at Lv 21 only, sums to the same target).
 - **Status:** holds (E-0383: `GOLD_LEVELS[21]` 0.3 → 0.4).
 
 **R18. A row's target counts net Effectiveness; a toggle shows twice its net and draws goods worth its net × the building's base WP.** One toggle a tier from T2, raised a step each tier: net 25 / 37.5 / 50% (D-1238; was 25 / 35 / 45%) (D-1103 point 711: unchanged by D-1179; the building relic's half went to the unit's relic, R72). Its upgrade is a −/+ spending level, each step behind an upgrade (D-1023).
@@ -223,8 +225,9 @@ No building holds a relic (D-1179); since D-1103 point 711 the relic the unit ho
 
 **R20. Gold levels open only in T4, +10% each, each next ×1.5 in gold;** off production a level also holds Prestige (one system, D-1018). Four levels by Lv 21 (40%: they give the 10 points the tier steps no longer give; Claude's, D-1100 point 17).
 - Designer: "(1) gold levels should only appear in T4." (2026-11-18); "gold upgrades should be +10% each." (D-1023).
-- **Reads:** `GOLD_LEVELS`, `GOLD_LEVEL_PCT`, `GOLD_LEVEL_GROWTH`.
-- **Check:** `R20` (none before T4, +10% each, ×1.5, four by Lv 21; `base.goldBranch.fromTier` 4).
+- A Prestige building's gold levels on paper are 25% by Lv 21 (2.5 levels): the unique bonus's +15% takes the rest (D-1103 point 1189, R17).
+- **Reads:** `GOLD_LEVELS`, `GOLD_LEVEL_PCT`, `GOLD_LEVEL_GROWTH`; `P.prestige.bonusEff`.
+- **Check:** `R20` (none before T4, +10% each, ×1.5, four by Lv 21; `base.goldBranch.fromTier` 4; a Prestige building's, less the bonus, none before T4 and never under 0).
 - **Status:** holds.
 
 **R21. Traits are out of the split.** A worker's trait stays a per-worker ±.
@@ -980,7 +983,7 @@ Left open, a rule and not a number:
 - T4: 39.6 relics come (loot 33.6 + the ladder 6; the Reliquary's 0.1 at the anchor's star or above sit outside, D-1103 point 710) against the 34 the anchors give the mercs (one each, D-1179; accepted, D-1099 point 24)
 - The star cap (D-0298: a skill stops at 4 levels a star + 1) holds a Job skill under the merc's level for low-star workers: skill = level needs 2.5★ at Lv 11, 3.8★ at Lv 16, 5★ at Lv 21. By design (D-1100 point 7): 4★ workers carry the table to Lv 16-17, and 5★ workers for Lv 18-21 are the endgame's find.
 - Quarters' per-merc picks (D-1103 point 540: "optional extras"; 1 a tier at T2-T4 from pools of 19 / 20 / 15) sit outside the options and the walkthrough, so every threshold is reached without them; a merc's pick drawn is Morale over its row, like a room relic's.
-- A Prestige building's unique bonus (up to 20% of its own work, D-1103 point 1188) and a relic's star in Prestige sit outside the table, as the ladder's prizes do.
+- A Prestige building's unique bonus (up to 30% Effectiveness, D-1103 points 1188, 1189) is half in the table: +15% at T4 only (none at Lv 16, the whole at Lv 21, as the gold levels), taken out of the Prestige buildings' gold levels (40% -> 25% at Lv 21), so their Effectiveness row holds; its other half, and a relic's star in Prestige, sit outside the table, as the ladder's prizes do.
 <!-- balance:indicators:end -->
 
 ## 5. Derived blocks
@@ -1316,7 +1319,7 @@ The Prestige a purchase holds and the rungs (R40, R41, R77); the purchases by ti
 | Manpower it adds | 2 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Manpower limit after it | 7 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 11 | 15 | 19 | 24 | 28 | 31 | 36 |
 
-156 rungs in all; the manpower limit starts at 5 and ends at 36. A maxed Prestige building holds 534 (the unique bonus's scale).
+156 rungs in all; the manpower limit starts at 5 and ends at 36. A maxed Prestige building holds 534.
 <!-- balance:prestige:end -->
 
 <!-- balance:time:start -->
@@ -1463,6 +1466,14 @@ The sources and their sizes (R17-R20), the relic star table and the anchors (R72
 | A relic's star table | by star 1-5★: 3% / 6% / 11% / 17% / 25% | from T2 (the split's first relic share); the quadratic through the designer's anchors (D-1046); D-1179: no building holds one, its half is in the toggles |
 | The relic a unit holds | the star table on its unit's work and fights (half off its wanted Type, D-1179) | a work skill: working levels = the star's share x the merc's base WP / INCREMENT / (1 + the row's Effectiveness) (D-1061), a 3★ 11% and a 5★ 25% of its work at every level; Combat and Magic: ln(1 + the share) / ln(1.2) levels, the share of its damage on the fight's level table (D-1062): 1★ +0.2, 2★ +0.3, 3★ +0.6, 4★ +0.9, 5★ +1.2 |
 | Gold level | +10% each | T4 only | 2530 gold, each next x1.5 (three: 12018); off production also 21 Prestige, each next +11 |
+| A Prestige building's unique bonus | up to +30%; the table counts half, +15% | T4 only, as the gold levels (none at Lv 16, the whole at Lv 21) | out of a Prestige building's gold levels, so its row holds (D-1103 point 1189) |
+
+| Lv | Target | Tier steps | Toggles (net) | Relics (the merc's) | Gold levels | A Prestige building: gold levels + unique bonus |
+|---|---|---|---|---|---|---|
+| 6 | 10% | 10% | 0% | 0% | 0% | 0% + 0% |
+| 11 | 50% | 20% | 25% | 5% | 0% | 0% + 0% |
+| 16 | 120% | 30% | 75% | 15% | 0% | 0% + 0% |
+| 21 | 250% | 30% | 150% | 30% | 40% | 25% + 15% |
 
 | Lv | Relics' share (the designer's) | Relics (the designer's anchors) | Star | A relic's share | The star table gives | In the split now (the merc's, D-1179) |
 |---|---|---|---|---|---|---|
@@ -1838,7 +1849,6 @@ Wages, tiles, training, an injury's treatment and the minor numbers.
 | A room relic's Morale | 0.98 a slot-score point | 5% of Lv 16's Morale for its 3★ anchor relic |
 | An unmet basic need | Food -3.79, Drink -3.79, Hygiene -1.9, Clothing -1.9 | a tier-1 item's Morale at the T1 peak (Hygiene and Clothing half); the engine scales it by the merc's tier-1 item (t1Wp) |
 | The world level | 1 + 0.128 a rung, never under the squad's level | the rungs of the whole game spread over the levels |
-| Bonus scales | Library 550, Garden 102 | the stat at Lv 12: Prestige held, goods made a week |
 <!-- balance:misc:end -->
 
 ### Tunables, today's values

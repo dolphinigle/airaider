@@ -17,7 +17,9 @@ export const T = {
   TOGGLES: { 1: 0, 6: 0, 11: 0.25, 16: 0.75, 21: 1.5 },      // toggles, NET (one at 25, two at 37.5, three at 50; D-1023, D-1024; D-1238: the relics' cut 5 / 15 points at Lv 16 / 21 moved here, so EFF holds; was two at 35, three at 45)
   RELICS: { 1: 0, 6: 0, 11: 0.05, 16: 0.15, 21: 0.3 },       // D-1237 (BT-025): a typical held relic's mods, an average over every merc, never the ideal relic (was 5 / 20 / 45)
   RELIC_SHARE: { 1: 0, 6: 0, 11: 0.05, 16: 0.15, 21: 0.3 },  // D-1237 (the designer: "probably change to 5, 15, 30"; "lower the end game relic eff target to 30"): the relics' share (R72)
-  GOLD_LEVELS: { 1: 0, 16: 0, 21: 0.4 },                     // gold levels, T4 only, four at +10% (D-1100 point 17, Claude's: the 10 points the tier steps no longer give; E-0383 moved 0.3 -> 0.4)
+  // D-1103 point 1189: a Prestige building's gold levels give up P.prestige.bonusEff / 2 (0.15 at Lv 21, ramped as this row) to its unique
+  // bonus, so its row holds (derive.mjs presBonus); production buildings keep this row whole
+  GOLD_LEVELS: { 1: 0, 16: 0, 21: 0.4 },                    // gold levels, T4 only, four at +10% (D-1100 point 17, Claude's: the 10 points the tier steps no longer give; E-0383 moved 0.3 -> 0.4)
   TOGGLE_NET: [0.25, 0.375, 0.5],  // D-1238: was [0.25, 0.35, 0.45]; the relics' cut moved into the toggles (EFF holds)
                              // a toggle's net by its step (its own tier, +1, +2); it shows TOGGLE_SHOWN x the net (D-1103 point 711: unchanged by D-1179)
   TOGGLE_SHOWN: 2,

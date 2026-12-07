@@ -589,8 +589,13 @@ export const P = {
     // note: about 25 rungs by week 60 and 37 to 39 by week 120), so the last is reached near the end of a long game. Tuned in play.
     standings: [[0, 'Nobodies'], [1, 'A Name in the Village'], [3, 'Known in the Valley'], [6, 'Talk of the Town'], [10, 'A Respected Company'],
       [14, 'A Famed Company'], [19, 'Renowned Across the Realm'], [25, 'Feared and Honoured'], [31, 'Legends'], [37, 'Living Legends']] as [number, string][],
-    bonusShare: 0.2,         // D-0300: the unique bonus = 20% × max × x / (x + k)
-    bonusK: { Library: 550, Colosseum: 2, Armory: 2, Museum: 2, Garden: 102, 'Guild Hall': 100 } as Record<string, number>, // sketch: k ≈ the stat around week 120 from balance.md's walk (Prestige in use ~600, goods made ~30 WP/wk, ~100 quests won, relic star in rooms and cells ~2, D-1178)
+    // D-1103 point 1189 (the designer: "i think you can increase their shares from 20% to 30%. pls add half of this into the core balancing
+    // table and make note of it"): a Prestige building's unique bonus is Effectiveness, bonusEff x its share (0 to 1, against the most at
+    // the end of the game: base/bonus.ts); the Guild Hall's and the Colosseum's shares split the roster, so each scales to bonusPairEff
+    // (summed, at most that). The paper counts half of bonusEff on every Prestige worker (derive.mjs keyRow).
+    bonusEff: 0.3,
+    bonusPairEff: 0.6,
+    bonusLevel: 25,          // D-1103 point 1189: the Archery Range's (now the Armory's) average level at its whole bonus, past the reachable (20 the soft cap, 22 reasonable)
     // D-0813, D-0815: the overall manpower limit (mercs + base.thrallHousing x thralls) = base + the manpower of every ladder rung paid
     // (ladder.rungs; never falls). `base` is the limit before any rung, the balancer's with the rungs (the key table's Lv 1 manpower is 3;
     // 8 is D-0847's, E-0355: rooms pace the opening, the limit the mid-game).

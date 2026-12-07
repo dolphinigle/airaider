@@ -20,6 +20,7 @@ import { PIT } from '../roster';
 import { buildingWp, outputToggles, servicePoints, staffOf, staffTerror, toggleLevel, toggleShown, toggleUnits, toggleWork, wpCtx } from './wp';
 import { unlockedGoods } from './tiles';
 import { claimRungs, manpowerAt, rungsPaid, rungsReached } from './ladder';
+import { uniqueBonus } from './bonus';
 import { TORTURE, mpText, syncIdle, weekControlShare } from './manpower';
 import { moodletMorale } from '../relations/moodlets';
 import { LIFT_NODE, NEED_OF, OWN_NODE, PRISON, WORK_ORDER, goodValue, inputUnits, isDread, itemDrawShare, itemPoints, rationDraw, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
@@ -184,47 +185,6 @@ function heal(s: GameState, b: BuildingState, id: string, ev: GameEvent[]): Work
 
 // ------------------------------------------------------------ step 3b: Prestige held
 
-/** D-1103 point 1181 (the designer: "so i think pretsige buiding uqnieu bonus is very obscure, nothing explaining it?"): what each Prestige
- *  building's unique bonus grows with, in words for both UIs. */
-export const BONUS_WORDS: Record<string, string> = {
-  Library: 'the Prestige you have spent', Colosseum: "the stars of the relics your thralls hold (their average)", Armory: "the stars of the relics your mercs hold (their average)",
-  Museum: 'the stars of every relic in use (their average)', Garden: "the worth of the goods made this week", 'Guild Hall': 'the quests you have won',
-};
-/** D-1103 point 1188 (the designer: "i got something like \"50 prestige from work\" and \"40 from unique bonus\" which is insane"): a Prestige
- *  building's unique bonus is a share of its own work's Prestige, bonusShare x work x stat / (stat + k): never over +20% of what its
- *  workers make, +10% at the stat's scale (was 20% of a maxed building's, so a young building's bonus nearly matched its work). */
-export const bonusOf = (work: number, x: number, k: number): number => P.prestige.bonusShare * work * (x / (x + k));
-/** The unique bonus of a Prestige building now: what it reads (`stat`), what it pays (`bonus`), and the most it can pay on this week's work (`max`). */
-export function uniqueBonus(s: GameState, name: string): { stat: number; bonus: number; max: number; words: string } | null {
-  const k = P.prestige.bonusK[name], x = bonusStat(s, name), b = s.base.buildings[name];
-  if (!k || x == null || !b) return null;
-  const work = P.prestige.buildingPerW * (s.base.wp[name]?.wp ?? 0);
-  return { stat: x, bonus: bonusOf(work, x, k), max: P.prestige.bonusShare * work, words: BONUS_WORDS[name] ?? '' };
-}
-/** A Prestige building's unique-bonus stat (prestige.md table; the Salon and Zoo have none in v5, D-0300). */
-function bonusStat(s: GameState, name: string): number | null {
-  const avg = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
-  // prestige.md (D-0427, D-0428, D-1022, Claude's reading): the Colosseum reads the star of the relics the thralls hold, the Armory that of
-  // the relics the mercs hold (D-1179: was in their cells and rooms); a unit with no working relic counts 0
-  const inUse = new Map(relicsInUse(s).map(r => [r.holder!, r.star]));
-  const homeCraft = (m: Merc): number => inUse.get(m.id) ?? 0;
-  switch (name) {
-    case 'Library': return prestigeInUse(s); // prestige.md Open details: "Prestige spent" is Prestige in use
-    case 'Colosseum': return avg(s.roster.thralls.map(homeCraft));
-    case 'Armory': return avg(s.roster.mercs.map(homeCraft));
-    case 'Museum': { // average star of the relics in use; D-1179: over every unit that can hold one (one holding none counts 0)
-      const slots = relicHolders(s).length;
-      return slots ? relicsInUse(s).reduce((a, r) => a + r.star, 0) / slots : 0;
-    }
-    case 'Garden': return Object.entries(s.base.flows).reduce((a, [g, f]) => a + f.made * goodValue(g), 0);
-    case 'Guild Hall': { // quests completed, this week's included (its history line is written after the recount)
-      const now = s.quest.run?.result === 'win' && !s.history.some(h => h.week === s.week) ? 1 : 0;
-      return s.history.filter(h => h.quest?.outcome === 'win').length + now;
-    }
-    default: return null;
-  }
-}
-
 /**
  * Next week's work points of each Prestige building if the Jobs stand as they are now and `away` goes on the quest (prestige.md
  * Open details "When Prestige is counted": the projection reads this week's staffing, so moving a worker shows before End
@@ -254,13 +214,12 @@ export function prestigeContributions(s: GameState, wps: Record<string, Wp> = s.
     const w = wps[b.name], out = w?.wp ?? 0;
     if (out <= 0) continue; // nobody working (D-0666: no Prestige unstaffed), dimmed to 0%, or not run yet
     const work = pr.buildingPerW * out; // D-0665, D-0666: each point of work counts the same, whatever the places; no flat part a tier
-    const x = bonusStat(s, b.name), k = pr.bonusK[b.name];
-    // D-0300, D-1103 point 1188: soft-capped at 20% of the building's own work, never its biggest source
-    const bonus = x != null && k ? bonusOf(work, x, k) : 0;
-    src[b.name] = work + bonus;
+    // D-1103 point 1189: the unique bonus is Effectiveness (in the work already); its part of the work shown apart
+    const u = uniqueBonus(s, b.name), E = b.eff > 0 && w!.eff > 0 ? w!.eff / b.eff : 1, bonus = u ? work * u.eff / E : 0;
+    src[b.name] = work;
     details[b.name] = [
-      { id: 'work', name: `${jobsOf(b.name)[0]!.name} work`, amount: work },
-      { id: 'bonus', name: `Unique bonus: ${BONUS_WORDS[b.name] ?? 'its own stat'}`, amount: bonus }, // D-1103 point 1181
+      { id: 'work', name: `${jobsOf(b.name)[0]!.name} work`, amount: work - bonus },
+      ...(u ? [{ id: 'bonus', name: `Unique bonus: +${Math.round(u.eff * 1000) / 10}% Effectiveness from ${u.words} (${u.now})`, amount: bonus }] : []),
     ];
   }
   return { sources: src, details };

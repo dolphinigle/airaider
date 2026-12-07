@@ -4,7 +4,7 @@
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { P, boostCost, boostMods, boostPct, boostGoods, boostTotals, boostView, choices, foldText, newGame, nodeCost, prestigeInUse, researchOutline, step, treeOf, treeView } from '../src/engine';
 import { applyBaseCommand, isPlaceNode, runHomeWork, unitWork } from '../src/engine/base';
-import { activeNodes, applyEff, buildingMods } from '../src/engine/base/rules';
+import { activeNodes, applyEff, buildingModParts, buildingMods, sumMods } from '../src/engine/base/rules';
 import { BUILDINGS, GOODS } from '../src/engine/data';
 import type { BaseCommand, Choice, GameEvent, GameState } from '../src/engine/types';
 import { openByName, renderScreen, textChoices } from '../src/cli/screen';
@@ -215,14 +215,16 @@ describe('D-0491, D-1018: no Effectiveness node; a building-wide gold level, gol
     expect(c0.id).toMatch(/^gb\d+$/);
     expect(c0.preview).toMatchObject({ gold: g.baseGold, prestige: g.prestige });
     expect(allBuys(s).some(c => c.cmd.t === 'goldLevel' && ['Farm', 'Work Yard', 'Prison'].includes(c.cmd.building))).toBe(false); // D-1136: the Dormitory (Quarters' building) has gold levels now
-    const before = buildingMods(s, lib, activeNodes(s, lib), 0), gold = s.gold, inUse = prestigeInUse(s);
+    // D-1103 point 1189: the level spends Prestige, so the Library's unique bonus (Prestige spent) moves too; the gold levels' own part here
+    const own = (): number => sumMods(buildingModParts(s, lib, activeNodes(s, lib), 0).filter(p => p.label !== 'Unique bonus'));
+    const before = own(), gold = s.gold, inUse = prestigeInUse(s);
     run(s, { t: 'goldLevel', building: 'Library' });
     expect(lib.goldLevels).toBe(1);
     expect(s.gold).toBe(gold - g.baseGold);
     expect(s.base.prestige.entries).toHaveLength(n + 1);
     expect(s.base.prestige.entries.at(-1)).toMatchObject({ kind: 'level', building: 'Library', cost: g.prestige });
     expect(prestigeInUse(s) - inUse).toBe(g.prestige);
-    expect(buildingMods(s, lib, activeNodes(s, lib), 0)).toBeCloseTo(before + g.pct, 9);
+    expect(own()).toBeCloseTo(before + g.pct, 9);
     const g2 = s.gold, u2 = prestigeInUse(s);
     run(s, { t: 'goldLevel', building: 'Library' });
     expect(g2 - s.gold).toBe(Math.round(g.baseGold * g.growth));

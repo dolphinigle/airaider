@@ -3,7 +3,7 @@
 // there; this file holds the rest. A rule that paper cannot check says so in balance.md (its Check line).
 import { T } from './tunables.mjs';
 import { progressAndPiles } from './opening.mjs';
-import { ARSENAL_E, BASE, EFF, P, lerp, lootUnlocks, quest } from './derive.mjs';
+import { ARSENAL_E, BASE, EFF, P, lerp, lootUnlocks, presBonus, quest } from './derive.mjs';
 
 const LEVELS = Array.from({ length: T.MAX_LEVEL }, (_, i) => i + 1);
 const tierOf = L => T.TIER_START.filter(s => L >= s).length;
@@ -70,6 +70,11 @@ export function checkRules(D, C, ops) {
   // the designer's split (D-1103 point 711: the relics' share is the unit's relic, which carries it whole; the toggles unchanged)
   const SRC = { 11: [0.2, 0.25, 0.05, 0], 16: [0.3, 0.75, 0.15, 0], 21: [0.3, 1.5, 0.3, 0.4] }; // D-1238: the relics 5 / 15 / 30 (D-1237), the toggles take the cut
   for (const [L, v] of Object.entries(SRC)) if ([T.STEPS, T.TOGGLES, T.RELICS, T.GOLD_LEVELS].some((x, i) => !near(lerp(x, +L), v[i], 1e-9))) bad('R17', `Lv ${L}: the split is not the designer's ${v.join(' / ')}`, 'STEPS, TOGGLES, RELICS, GOLD_LEVELS');
+  // D-1103 point 1189 ("the 15% addition is only added for T4 in the core balancing table -- subtract it from the "repeatable upgrade"
+  // contribution"): a Prestige building's split beside it, the unique bonus's half (P.prestige.bonusEff / 2) at Lv 21 only, out of its gold levels
+  const HALF = C.P.prestige.bonusEff / 2;
+  for (const [L, v] of Object.entries(SRC)) { const want = +L === T.MAX_LEVEL ? HALF : 0, b = presBonus(+L, HALF);
+    if (!near(b, want, 1e-9) || !near(lerp(T.GOLD_LEVELS, +L) - b, v[3] - want, 1e-9)) bad('R17', `Lv ${L}: a Prestige building's split is not ${[...v.slice(0, 3), r3(v[3] - want)].join(' / ')} + its unique bonus ${r3(want)} (gold levels ${r3(lerp(T.GOLD_LEVELS, +L) - b)}, bonus ${r3(b)})`, 'GOLD_LEVELS, P.prestige.bonusEff'); }
   for (const L of [11, 16, 21]) if (!near(lerp(T.RELICS, L), lerp(T.RELIC_SHARE, L), 1e-9)) bad('R72', `Lv ${L}: the held relic does not carry the relics' share (D-1237)`, 'RELICS, RELIC_SHARE');
   // R18: toggles
   if (!eqJ(T.TOGGLE_NET, [0.25, 0.375, 0.5]) || T.TOGGLE_SHOWN !== 2) bad('R18', 'a toggle step is not net 25 / 37.5 / 50%, shown twice (D-1238)', 'TOGGLE_NET, TOGGLE_SHOWN');
@@ -78,6 +83,8 @@ export function checkRules(D, C, ops) {
   for (const t of D.eff.toggles) if (t.goodTier != null && t.goodTier > t.tier) bad('R19', `${t.building}'s ${t.name} (T${t.tier}) draws ${t.good}, a tier-${t.goodTier} good`, 'the toggle\'s good');
   // R20: gold levels
   if (lerp(T.GOLD_LEVELS, 16) !== 0 || T.GOLD_LEVEL_PCT !== 0.1 || T.GOLD_LEVEL_GROWTH !== 1.5 || !near(T.GOLD_LEVELS[21], 4 * T.GOLD_LEVEL_PCT) || W('base.goldBranch.fromTier') !== 4) bad('R20', 'gold levels: T4 only, +10% each, x1.5, four by Lv 21', 'GOLD_LEVELS');
+  // D-1103 point 1189: a Prestige building's gold levels (less its unique bonus's half) are T4 only too, and never under 0
+  if (presBonus(16, HALF) !== 0 || LEVELS.some(L => lerp(T.GOLD_LEVELS, L) - presBonus(L, HALF) < -1e-9)) bad('R20', `a Prestige building's gold levels: T4 only, ${r2(T.GOLD_LEVELS[T.MAX_LEVEL] - HALF)} by Lv ${T.MAX_LEVEL} (the unique bonus's ${HALF} out of the ${T.GOLD_LEVELS[T.MAX_LEVEL]})`, 'GOLD_LEVELS, P.prestige.bonusEff');
   // R21: the split has no trait source
   for (const s of D.eff.split) if (Object.keys(s).some(k => /trait/i.test(k))) bad('R21', `Lv ${s.L}: a trait in the split`, 'derive.mjs');
   // R22: 4★ workers carry skill = level to Lv 16-17; Lv 21 needs 5★

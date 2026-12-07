@@ -9,6 +9,7 @@ import { convertSkill, effLevel, hasTrait, maxHp, relicEffect, reliquaryE, teach
 import { allUnits } from '../util';
 import { T5_NODE } from '../factions/keys';
 import { tieWork } from '../relations';
+import { uniqueBonus } from './bonus';
 import { BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, baseSlots, copyTier, goodValue, hasEff, isHousing, isPrestigeBuilding, treeOf, type Cost } from './tree';
 
 // ------------------------------------------------------------ the base's own goods (E-0039 round 2)
@@ -199,7 +200,13 @@ export function buildingModParts(s: GameState, b: BuildingState, act: Record<str
     { label: 'Switched-on goods', value: togglesRun, source: 'goods consumed for more output' },
     // D-1122 (D-1103 point 368): the T5 upgrade, bought behind its blueprint, +10% flat at its node's efficiency
     ...(act[T5_NODE] ? [{ label: 'T5 upgrade', value: P.factions.t5Mod * (ne[T5_NODE] ?? 1), source: 'its blueprint' }] : []),
+    ...uniqueParts(s, b.name), // D-1103 point 1189: a Prestige building's unique bonus
   ];
+}
+/** D-1103 point 1189: a Prestige building's unique bonus as an Effectiveness part (base/bonus.ts), what it reads in words. */
+function uniqueParts(s: GameState, name: string): { label: string; value: number; source: string }[] {
+  const u = isPrestigeBuilding(name) ? uniqueBonus(s, name) : null;
+  return u ? [{ label: 'Unique bonus', value: u.eff, source: `${u.words}: ${u.now}` }] : [];
 }
 /** The mods' sum, left to right (the order the parts list them). */
 export const sumMods = (parts: { value: number }[]): number => parts.reduce((a, p) => a + p.value, 0);

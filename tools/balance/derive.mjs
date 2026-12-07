@@ -97,6 +97,13 @@ function convexMinorant(v) {
 export const BASE = L => 1 + T.INCREMENT * (L - 1);
 export const EFF = L => lerp(T.EFF, L);
 export const P = L => BASE(L) * (1 + EFF(L));
+// D-1103 point 1189 (the designer: "i think you can increase their shares from 20% to 30%. pls add half of this into the core balancing
+// table and make note of it", then "the 15% addition is only added for T4 in the core balancing table -- subtract it from the "repeatable
+// upgrade" contribution"): a Prestige building's unique bonus (up to P.prestige.bonusEff Effectiveness) counts half in the split, T4 only,
+// ramped as the gold levels row is (none at Lv 16, the whole at Lv 21), and comes out of the Prestige buildings' gold levels, so their
+// row's Effectiveness (EFF) holds. Production buildings keep GOLD_LEVELS whole (the bonus is the Prestige buildings' only).
+let PBH = 0; // half of P.prestige.bonusEff, set by derive()
+export const presBonus = (L, half = PBH) => (lerp(T.GOLD_LEVELS, L) / T.GOLD_LEVELS[T.MAX_LEVEL]) * half;
 // its tier steps (D-1179: no building holds a relic, so D-1069's relic slot is gone, R73 retired); no toggles, no gold levels
 export const ARSENAL_E = L => 1 + lerp(T.STEPS, L);
 
@@ -194,7 +201,9 @@ function keyRow(L) {
   // Morale staff's even share, TOGGLED_MORALE of them) runs at the full row, shows twice its toggles' net (R18) and draws base x tog of goods
   const mEff = eff - tog, dStaff = mStaff * TOGGLED_MORALE, dGoods = dStaff * base * tog;
   const mStaffWp = mStaff * base * (1 + mEff) + 2 * dGoods;        // the staff's service (Morale, at what their buildings show)
-  const pStaffWp = pStaff * p, pGoods = pStaff * base * tog;        // a toggle's goods are its net x W (D-1024), turned into Prestige
+  // D-1103 point 1189: the Prestige staff's Effectiveness is the row's whole, its unique bonus's half inside it at T4 (presBonus, out of their
+  // gold levels: the same EFF, so p holds)
+  const pStaffWp = pStaff * p, pGoods = pStaff * base * tog, pBonus = presBonus(L); // a toggle's goods are its net x W (D-1024), turned into Prestige
   // R1 (the designer: "the production is merc WP all summed up. doesnt matter what the merc does, quest etc."; D-1100 point 10): production
   // is every merc's WP, the squad's included, the Morale staff at the Effectiveness they work at (R12, D-1100 point 19), the Dormitory's
   // at the full row's net (its service less its toggles' goods)
@@ -225,7 +234,7 @@ function keyRow(L) {
   const dP = Math.min(decay / 2, pStaffWp + pGoods), dM = decay - dP; // the Prestige half, never more than Prestige makes (Lv 1 has none)
   const morale = mGoods + mStaffWp - dM, prestige = pStaffWp + pGoods - dP, company = production;
   const needMult = ((T.PROGRESS_SHARE / (1 + T.SIDE_PEG)) * company + wq.oneX) / (wq.odds * wq.oneX);
-  return { L, tier, m, mRaw: lerp(T.MANPOWER, L), base, eff, p, tog, gap: L === 1 ? 0 : p - P(L - 1), squad, mStaff, dStaff, dGoods, pStaff, producers, mEff, mStaffWp, pStaffWp, pGoods, prestige, prestigeMade: pStaffWp + pGoods, mGoods, mGoodsRow: mGoods, moraleRow: morale, morale, company, production,
+  return { L, tier, m, mRaw: lerp(T.MANPOWER, L), base, eff, p, tog, gap: L === 1 ? 0 : p - P(L - 1), squad, mStaff, dStaff, dGoods, pStaff, pBonus, producers, mEff, mStaffWp, pStaffWp, pGoods, prestige, prestigeMade: pStaffWp + pGoods, mGoods, mGoodsRow: mGoods, moraleRow: morale, morale, company, production,
     goodsOver, mk, share: morale / company, pShare: prestige / company, decay, dM, dP, dShare: decay / company, sShare: 0, surplus: 0, moraleMerc: morale / m, goodsMerc: (mGoods - dM) / m, staffMerc: mStaffWp / m, wq, side, progress, qMat, qGot, stall, stallGoods, stallOverhead, homeBuild, per, price: progress / per, needMult, inKind: K, spendable: S };
 }
 
@@ -244,7 +253,7 @@ function innWork(C) {
   return star => { if (star <= mean(0)) return 1; let lo = 0, hi = 200; for (let k = 0; k < 60; k++) { const m = (lo + hi) / 2; if (mean(m) < star) lo = m; else hi = m; } return 1 + lo / per; };
 }
 export function derive(C) {
-  LM = null; PREVFIT = null; QG = null; MKMAT = null; HB = null; BT = Object.fromEntries(C.buildings.map(b => [b.name, b.buildTier ?? 1]));
+  LM = null; PREVFIT = null; QG = null; MKMAT = null; HB = null; PBH = C.P.prestige.bonusEff / 2; BT = Object.fromEntries(C.buildings.map(b => [b.name, b.buildTier ?? 1]));
   LGP = C.loot.rows.find(r => r.row === 'goods')?.price ?? 1;
   // E-0382 step 4: the derivation iterated to a fixed point. The loot model of a pass reads the previous pass's goods values (a good's unit
   // fits a budget and leaves its part unit in gold) and ticket weights (fitted to the counts the rows need, section 6c); the prices read the
@@ -1104,7 +1113,7 @@ function deriveOnce(C) {
   // D-1165: the T1 and T1.5 prices, rates, mixes and purchases bought by the peak (Lv 1-3 buy T1 purchases, Lv 4-6 T1.5's and the T1 ones left)
   const linenSrc = goods.linen.sources.find(x => x.building === 'Tailor' && x.recipe.join() === 'flax') ?? goods.linen.sources[0];
   const simBase = () => ({ linen: { perHand: goods.linen.value / linenSrc.work, flax: 1 - linenSrc.work / goods.linen.value }, C, row, X1, rungs: pr.rungs, manpowerBase: pr.manpowerBase, priceT1: D.cost.half[0], priceT15: D.cost.half[1], weeksAt: L => Math.round(D.weeks[L - 1] * 100) / 100,
-    treePer: D.treePerHalf[0], treePer15: D.treePerHalf[1], t1Bound: HS.tiers[0].level, pools: [0, 1].map(h => D.countHalf[h].all * T.BOUGHT), stepT1: D.stepT1, stepPrice: D.cost.tierStep[0], mixT1: D.matMix[0], mixT15: D.matMix[1], bonusKG: C.P.prestige.bonusK?.Garden ?? 102, val, needGood: NEED_GOOD, needBuilding: C.needBuilding, matsAt, bonusK: Math.round(pr.held[11]), wagePerW, roomCaps: D.roomCaps, endWeek: Math.ceil(D.reach[T.TIER_START[1] - 1] + 1e-9) + 8,
+    treePer: D.treePerHalf[0], treePer15: D.treePerHalf[1], t1Bound: HS.tiers[0].level, pools: [0, 1].map(h => D.countHalf[h].all * T.BOUGHT), stepT1: D.stepT1, stepPrice: D.cost.tierStep[0], mixT1: D.matMix[0], mixT15: D.matMix[1], val, needGood: NEED_GOOD, needBuilding: C.needBuilding, matsAt, wagePerW, roomCaps: D.roomCaps, endWeek: Math.ceil(D.reach[T.TIER_START[1] - 1] + 1e-9) + 8,
     lowUntil: Math.ceil(D.reach[T.TIER_START[1] - 1] - 1e-9), t1End: Math.ceil(D.reach[T.TIER_START[1] - 1] - 1e-9) }); // T1's lows: the goods' until the Market stands, the gold's over T1 with the stall as the cushion (opening.mjs, D-1103 point 625)
   mo.getsAt = [0, 0, ...LEVELS.slice(1).map(L => T.POINTS_PER_WP * mo.gets[L - 2])];
   // D-1132 (D-1103 point 504, the designer: "its fine. if neede you can give 1-2 morale leeways to the leveling requirements"): the
@@ -1231,7 +1240,7 @@ function deriveOnce(C) {
         const heldEnd = (L < T.MAX_LEVEL ? row(L + 1) : r).prestige * T.POINTS_PER_WP, ps = presStep(hold * pr.purchase[t - 1], heldEnd);
         return { L, half: h, wTX, week: D.reach[L - 1], weeks: w, m: r.m, mNext: L < T.MAX_LEVEL ? row(L + 1).m : r.m, rungs, squad: r.squad, mStaff: r.mStaff, pStaff: r.pStaff, producers: r.producers,
           planned, buys, by, backlog, idle, poolLeft: { ...pool }, needs: perL('need', wTX, w5), toggles: perL('toggle', wTX, w5), tiers: perL('tier', wTX, w5), relics: perL('relic', wTX, w5), itemsOn: Math.max(0, draw - lower) / Xt, draw, Xt,
-          eff: { target: r.eff, steps: lerp(T.STEPS, L), toggles: lerp(T.TOGGLES, L), relics: lerp(T.RELICS, L), gold: lerp(T.GOLD_LEVELS, L) },
+          eff: { target: r.eff, steps: lerp(T.STEPS, L), toggles: lerp(T.TOGGLES, L), relics: lerp(T.RELICS, L), gold: lerp(T.GOLD_LEVELS, L), presBonus: presBonus(L), presGold: lerp(T.GOLD_LEVELS, L) - presBonus(L) }, // D-1103 point 1189: a Prestige building's gold levels less its bonus
           gets: T.POINTS_PER_WP * mo.gets[L - 1], next: mo.forLevel[L + 1] ?? null, goldStart, goldEnd: gold,
           held: heldEnd, inUse: ps.inUse, wait: ps.wait, share: r.share, pShare: r.pShare, sShare: r.sShare, limit: pr.limitAt[L - 1] }; });
       // D-1165: the halves' gold, shown (not a rule): the gold left at the boundary, the gold the TX.5 weeks have (that and their own income),
@@ -1265,9 +1274,11 @@ function deriveOnce(C) {
   D.stepTarget = Object.keys(T.STEPS).map(Number).sort((a, b) => a - b).map(L => [L, T.STEPS[L]]); // D-1103 point 1014
 
   // ---------------------------------------------------------- 12. Effectiveness sources
-  const ef = (D.eff = { tierStep: T.STEPS[6], toggleNet: T.TOGGLE_NET, toggleShown: T.TOGGLE_SHOWN, goldLevelPct: T.GOLD_LEVEL_PCT });
-  ef.split = T.TIER_PEAK.map(L => ({ L, target: EFF(L), steps: lerp(T.STEPS, L), toggles: lerp(T.TOGGLES, L), relics: lerp(T.RELICS, L), gold: lerp(T.GOLD_LEVELS, L) }));
+  const ef = (D.eff = { tierStep: T.STEPS[6], toggleNet: T.TOGGLE_NET, toggleShown: T.TOGGLE_SHOWN, goldLevelPct: T.GOLD_LEVEL_PCT, bonusEff: C.P.prestige.bonusEff, bonusHalf: PBH });
+  // D-1103 point 1189: a Prestige building's split beside it: its gold levels less presBonus, the unique bonus's half (bonus) in their place
+  ef.split = T.TIER_PEAK.map(L => ({ L, target: EFF(L), steps: lerp(T.STEPS, L), toggles: lerp(T.TOGGLES, L), relics: lerp(T.RELICS, L), gold: lerp(T.GOLD_LEVELS, L), presGold: lerp(T.GOLD_LEVELS, L) - presBonus(L), bonus: presBonus(L) }));
   for (const s of ef.split) if (Math.abs(s.steps + s.toggles + s.relics + s.gold - s.target) > 1e-9) bad('R17', `Lv ${s.L}: the sources sum to ${Math.round((s.steps + s.toggles + s.relics + s.gold) * 100)}%, the target is ${Math.round(s.target * 100)}%`, 'the split rows');
+  for (const s of ef.split) if (Math.abs(s.steps + s.toggles + s.relics + s.presGold + s.bonus - s.target) > 1e-9 || s.presGold < -1e-9) bad('R17', `Lv ${s.L}: a Prestige building's sources sum to ${Math.round((s.steps + s.toggles + s.relics + s.presGold + s.bonus) * 100)}% (gold levels ${Math.round(s.presGold * 100)}%), the target is ${Math.round(s.target * 100)}%`, 'GOLD_LEVELS, P.prestige.bonusEff');
   // D-1046 (the designer: "in level 11 relic share 5* its like 1 star relic. 20% is like TWO three star relics, one in the building, one in
   // the merc, each contributing 10%. same with 45%."): each anchor's relics' share / its relics is one relic's Effectiveness at its star;
   // the star table is the quadratic through the three anchors (1★ 5%, 3★ 10%, 5★ 22.5%), every star giving something. The room relic
@@ -1316,7 +1327,6 @@ function deriveOnce(C) {
     injuryBill: LEVELS.map(L => { const d = weeklyDiff(L), q = quest(d, L), gold = q.budget * T.WP_TO_GOLD, star = dealtStar(injuryFees, d, gold), fee = injuryFees[(star - 1) * 2]; return { L, d, star, fee, reward: Math.round(gold), ofReward: fee / gold, ofProfit: fee / (q.win * T.WP_TO_GOLD) }; }),
     innRowPerOutput: 1, // the designer (D-0668): "1star should be gone by wp 4, 1.5 by wp 8": one row a point of work (D-1057)
     forgeNeed: (() => { const lo = BASE(3), hi = BASE(15) * (1 + 3 * T.OLD_FORGE_MODS.tierStep + 3 * T.OLD_FORGE_MODS.upgrade); return [0, 1, 2, 3, 4].map(i => r1(lo * (hi / lo) ** (i / 4))); })(), // its own written method: 1★ a skill-3 Forger in a bare Forge, 5★ a skill-15 one with every step and upgrade
-    bonusK: { Library: Math.round(pr.held[11]), Garden: Math.round(row(12).producers * row(12).p) }, // the stat about Lv 12: Prestige in use, goods made a week
     worldPerRung: r3((T.MAX_LEVEL - 1) / pr.rungs.length),
     traitScale: mo.oldPoint,
   };
@@ -1710,7 +1720,7 @@ function deriveOnce(C) {
     `The star cap (D-0298: a skill stops at ${C.P.roster.starCap.perStar} levels a star + ${C.P.roster.starCap.plus}) holds a Job skill under the merc's level for low-star workers: skill = level needs ${r1(capStar(11))}★ at Lv 11, ${r1(capStar(16))}★ at Lv 16, ${r1(capStar(21))}★ at Lv 21. By design (D-1100 point 7): 4★ workers carry the table to Lv 16-17, and 5★ workers for Lv 18-21 are the endgame's find.`,
     ...(sum(mo.options.map(o => o.rooms)) ? [`The no-upkeep rooms give their tier's item Morale with no WP drawn (${Math.round((100 * sum(mo.options.map((o, i) => o.rooms * mo.inc[i]))) / mo.max[3])}% of the full Morale): a purchase's lasting gain, like a relic's Morale.`] : []),
     `Quarters' per-merc picks (D-1103 point 540: "optional extras"; ${C.quarters?.picks ?? 2} a tier at T2-T4 from pools of ${Object.values(C.quarters?.pools ?? {}).map(p => p.length).join(' / ')}) sit outside the options and the walkthrough, so every threshold is reached without them; a merc's pick drawn is Morale over its row, like a room relic's.`,
-    'A Prestige building\'s unique bonus (up to 20% of its own work, D-1103 point 1188) and a relic\'s star in Prestige sit outside the table, as the ladder\'s prizes do.',
+    `A Prestige building's unique bonus (up to ${Math.round(C.P.prestige.bonusEff * 100)}% Effectiveness, D-1103 points 1188, 1189) is half in the table: +${Math.round(PBH * 100)}% at T4 only (none at Lv 16, the whole at Lv 21, as the gold levels), taken out of the Prestige buildings' gold levels (${Math.round(T.GOLD_LEVELS[T.MAX_LEVEL] * 100)}% -> ${Math.round((T.GOLD_LEVELS[T.MAX_LEVEL] - PBH) * 100)}% at Lv ${T.MAX_LEVEL}), so their Effectiveness row holds; its other half, and a relic's star in Prestige, sit outside the table, as the ladder's prizes do.`,
   ];
   HB = D.halfB; // D-1103 point 669: the next pass prices at this boundary
   return D;

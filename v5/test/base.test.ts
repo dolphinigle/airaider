@@ -833,18 +833,22 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     week(s);
     expect(s.base.prestige.sources.Garden!).toBeGreaterThan(dry);
   });
-  it('P21, P22: a unique bonus is soft-capped at 20% of its building\'s own work (D-1103 point 1188), so never the biggest source; none for the Salon and Zoo', () => {
-    expect(P.prestige.bonusK.Salon).toBeUndefined();
-    expect(P.prestige.bonusK.Zoo).toBeUndefined();
+  it('P21, P22 (D-1103 point 1189): a Prestige building\'s unique bonus is Effectiveness, bonusEff x its share against the end of the game; the Guild Hall and Colosseum split bonusPairEff', async () => {
+    const { uniqueBonus, endPrestige, endManpower } = await import('../src/engine/base/bonus');
+    const { buildingWp } = await import('../src/engine/base');
     const s = rich(), m = plain(s.roster.mercs[0]!, { Lore: 1 });
     run(s, { t: 'assign', unit: m.id, building: 'Library', job: 0 });
-    for (let i = 0; i < 40; i++) s.base.prestige.entries.push({ id: `x${i}`, kind: 'upgrade', building: '', node: 'x', label: 'x', cost: 1000, disabled: false, eff: 1, week: 1 });
-    s.base.prestige.held = 1e6;
-    week(s);
-    const main = P.prestige.buildingPerW * s.base.output.Library!;
-    const bonus = s.base.prestige.sources.Library! - main;
-    expect(bonus).toBeGreaterThan(0);
-    expect(bonus).toBeLessThanOrEqual(P.prestige.bonusShare * main + 1e-9);
+    s.base.prestige.entries = [];
+    s.base.prestige.entries.push({ id: 'half', kind: 'upgrade', building: '', node: 'x', label: 'x', cost: endPrestige() / 2, disabled: false, eff: 1, week: 1 });
+    expect(uniqueBonus(s, 'Library')!.eff).toBeCloseTo(P.prestige.bonusEff / 2, 9);
+    expect(buildingWp(s, 'Library').parts.find(x => x.label === 'Unique bonus')?.value).toBeCloseTo(P.prestige.bonusEff / 2, 9); // in the Effectiveness
+    s.base.prestige.entries.push({ id: 'all', kind: 'upgrade', building: '', node: 'x', label: 'x', cost: 10 * endPrestige(), disabled: false, eff: 1, week: 1 });
+    expect(uniqueBonus(s, 'Library')!.share).toBe(1); // never past the end's
+    const gh = uniqueBonus(s, 'Guild Hall')!, co = uniqueBonus(s, 'Colosseum')!;
+    expect(gh.share).toBeCloseTo(s.roster.mercs.length / endManpower(), 9);
+    expect(gh.share + co.share).toBeLessThanOrEqual(1 + 1e-9);
+    expect(gh.eff).toBeCloseTo(gh.share * P.prestige.bonusPairEff, 9);
+    for (const name of ['Library', 'Garden', 'Guild Hall', 'Colosseum', 'Museum', 'Salon', 'Zoo', 'Armory']) expect(uniqueBonus(s, name), name).not.toBeNull();
   });
   it('P23 (D-0606): buying an upgrade changes Prestige held by nothing; P25 (D-1179): every held relic adds its star once it works; moving it adds none by itself', () => {
     // the relics' source only: a Prestige building's share moves with its own dimming
@@ -898,13 +902,13 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     s.quest.plan.squad = [m.id]; // the squad's slots idle (D-0320)
     expect(projectDims(s, 0).held).toBeLessThan(staffed);
   });
-  it('P21: the Guild Hall bonus counts this week\'s won quest at the recount', () => {
+  it('P21 (D-1103 point 1189): the Guild Hall\'s bonus grows with the mercs in the company', () => {
     const s = rich(), m = plain(s.roster.mercs[0]!, { Leadership: 5 });
     build(s, 'Guild Hall');
     run(s, { t: 'assign', unit: m.id, building: 'Guild Hall', job: 0 });
     week(s);
     const before = s.base.prestige.sources['Guild Hall']!;
-    s.quest.run = { result: 'win' } as GameState['quest']['run'];
+    s.roster.mercs.push({ ...clone(s.roster.mercs[1]!), id: 'extra' });
     week(s);
     expect(s.base.prestige.sources['Guild Hall']!).toBeGreaterThan(before);
   });

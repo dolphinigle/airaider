@@ -55,8 +55,6 @@ export function writes(D, C) {
     // ---- Prestige
     { path: 'prestige.buildingPerW', value: T.POINTS_PER_WP, cite: `${doc('prestige')}: Prestige IS WP, shown x10`, from: A },
     { path: 'prestige.buildingMaxW', value: r2(D.prestige.buildingMax / T.POINTS_PER_WP), cite: `${doc('prestige')}: a staffed Prestige building's work at Lv ${T.MAX_LEVEL} with every source (the unique bonus's scale)`, from: A },
-    { path: 'prestige.bonusK.Library', value: D.misc.bonusK.Library, cite: `${doc('misc')}: the Prestige held at Lv 12` },
-    { path: 'prestige.bonusK.Garden', value: D.misc.bonusK.Garden, cite: `${doc('misc')}: the goods made a week at Lv 12 (WP)` },
     { path: 'prestige.ladder.rungs', value: D.prestige.rungs, perLine: 10, cite: `${doc('prestige')}: a rung every ${T.RUNG_WEEKS} weeks: [the walkthrough's Prestige held at its week (T1 a step a level), the manpower that brings the limit to the row's at the level reached before the next rung pays] (D-1053)`, from: A },
     { path: 'prestige.manpower.base', value: D.prestige.manpowerBase, cite: `${doc('prestige')}: the Lv 1 row's manpower`, from: A },
     { path: 'prestige.purchase', value: h, cite: `${doc('time')}: the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier)` },

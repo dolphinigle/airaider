@@ -37,14 +37,14 @@ export function specificShare(P) {
 // a run is a pure function of its inputs; the derivation's outer fixed point calls it once a pass, so its runs are cached by their inputs
 const CACHE = new Map();
 export function simulate(x) {
-  const key = JSON.stringify([x.linen, x.forLevel, x.rungs, x.priceT1, x.priceT15, x.treePer, x.treePer15, x.pools, x.mixT15, x.t1Bound, x.X1, x.stock0, x.gold0, x.bio, x.endWeek, x.lowUntil, x.bonusK, x.stepT1, x.stepPrice, x.mixT1, x.atOdds, x.wagePerW, x.roomCaps, x.manpowerBase, Array.from({ length: 8 }, (_, i) => [x.row(i + 1).m, x.row(i + 1).side, x.weeksAt(i + 1)])]);
+  const key = JSON.stringify([x.linen, x.forLevel, x.rungs, x.priceT1, x.priceT15, x.treePer, x.treePer15, x.pools, x.mixT15, x.t1Bound, x.X1, x.stock0, x.gold0, x.bio, x.endWeek, x.lowUntil, x.stepT1, x.stepPrice, x.mixT1, x.atOdds, x.wagePerW, x.roomCaps, x.manpowerBase, Array.from({ length: 8 }, (_, i) => [x.row(i + 1).m, x.row(i + 1).side, x.weeksAt(i + 1)])]);
   if (!CACHE.has(key)) { if (CACHE.size > 5000) CACHE.clear(); CACHE.set(key, simulate1(x)); }
   return structuredClone(CACHE.get(key));
 }
 function simulate1(x) {
   // linen (R80, D-1103 point 977): a Tailor hand's WP makes perHand WP of linen (its value over its work a unit), which draws flax WP at
   // flax of each linen WP (its inputs' share); was a 1.05 WP hand and a flax a 2.1 WP linen (D-1055)
-  const { linen = { perHand: 2.1, flax: 1 / 2.1 }, stepT1 = { share: 0, mix: {} }, stepPrice, mixT1 = {}, mixT15 = mixT1, priceT15 = priceT1, treePer15 = treePer, t1Bound = T.TIER_MID[0] + 1, pools = [Infinity, Infinity], bonusKG = 102, C, row, X1, forLevel, rungs, manpowerBase, priceT1, placeT1, weeksAt, treePer, val, needGood, needBuilding, matsAt, bonusK, wagePerW, roomCaps, stock0 = {}, gold0 = 0, bio = {}, endWeek, lowUntil = endWeek, atOdds = false } = x; // atOdds: the reward check at the engine's odds (R101 books it passed: "luck thing should not be budgeted"), shown apart // lowUntil: the opening holds T1's lows (the T2 walkthrough takes the rest)
+  const { linen = { perHand: 2.1, flax: 1 / 2.1 }, stepT1 = { share: 0, mix: {} }, stepPrice, mixT1 = {}, mixT15 = mixT1, priceT15 = priceT1, treePer15 = treePer, t1Bound = T.TIER_MID[0] + 1, pools = [Infinity, Infinity], C, row, X1, forLevel, rungs, manpowerBase, priceT1, placeT1, weeksAt, treePer, val, needGood, needBuilding, matsAt, wagePerW, roomCaps, stock0 = {}, gold0 = 0, bio = {}, endWeek, lowUntil = endWeek, atOdds = false } = x; // atOdds: the reward check at the engine's odds (R101 books it passed: "luck thing should not be budgeted"), shown apart // lowUntil: the opening holds T1's lows (the T2 walkthrough takes the rest)
   const P = C.P, W = L => 1 + T.INCREMENT * (Math.max(1, L) - 1);
   const cal = P.calendar, isHalt = w => { let y = ((((w - 1 + cal.startAt - 1) % cal.yearWeeks) + cal.yearWeeks) % cal.yearWeeks) + 1; for (const s of cal.seasons) { if (y <= s.weeks) return s.halt; y -= s.weeks; } return false; };
   const haltAhead = w => { if (isHalt(w)) return 0; for (let d = 1; d <= cal.forecastWeeks; d++) if (isHalt(w + d)) { let n = 0; while (isHalt(w + d + n)) n++; return n; } return 0; };
@@ -195,11 +195,10 @@ function simulate1(x) {
     const served = Object.keys(needGood).filter(n => standing.has(needBuilding[n]) && (drawn[needGood[n]] ?? 0) > 0).length;
     const morale = T.POINTS_PER_WP * X1 * served - (drawn.linen ? 0 : T.POINTS_PER_WP * X1 * (T.UNMET_ITEMS.Clothing ?? 0));
     const sup = support(morale);
-    // ---- Prestige (base/week.ts recount): held = floor(the staff's work x 10 + the Library's unique bonus); in use never over it (the gate)
+    // ---- Prestige (base/week.ts recount): held = floor(the staff's work x 10); in use never over it (the gate). D-1103 point 1189: the unique
+    // bonus counts in the table at T4 only (derive.mjs presBonus), so T1's opening counts none
     const libW = mercs.some(m => m.now === 'Library') ? W(mercs.find(m => m.now === 'Library').sk.Lore.lv) : 0, garW = mercs.some(m => m.now === 'Garden') ? W(mercs.find(m => m.now === 'Garden').sk.Nature.lv) : 0;
-    const bonus = libW ? P.prestige.bonusShare * 10 * libW * inUse / (inUse + bonusK) : 0; // D-1103 point 1188: a share of its own work
-    const madeWp = sum(Object.entries(made).map(([g, x]) => Math.max(0, x))), bonusG = garW ? P.prestige.bonusShare * 10 * garW * madeWp / (madeWp + bonusKG) : 0;
-    held = Math.floor(10 * (libW + garW) + bonus + bonusG + 1e-9);
+    held = Math.floor(10 * (libW + garW) + 1e-9);
     if (w % (P.prestige.grace?.refillWeeks ?? 12) === 0) grace = Math.min(P.prestige.grace?.weeks ?? 0, grace + 1); // the engine refills, then spends
     if (inUse > held) { if (grace > 0) { grace--; graceSpent++; acts.push('Prestige short: a grace week'); } }
     while (paidRungs < rungs.length && held >= rungs[paidRungs][0]) { const k = paidRungs++; limitAdd += rungs[k][1]; const kind = C.rungKinds[k];
