@@ -12,6 +12,7 @@ export interface HomeBadge { kind: HomeBadgeKind; icon: string; text: string }
 export interface HomeCard {
   unit: string; name: string; present: boolean;        // present: still on the roster (a merc who left shows its name only)
   part: string;                                         // what it did, one or two short phrases ("Struck the boss down · 46% of the damage")
+  slew: string | null;                                  // the boss it struck down (its name), else null (the GUI's chip; the text UI says it in part)
   badges: HomeBadge[];
   xp: { got: number; before: number; after: number; need: number | null } | null; // the merc XP this week (the report's)
   leveled: { from: number; to: number } | null;
@@ -52,7 +53,7 @@ export function homecoming(s: GameState, run: Run = s.quest.run!): HomeCard[] {
     if (id === medic && id !== mvp && pctOf(t.healed, taken) >= 15) badges.push({ kind: 'medic', icon: '✚', text: 'Kept them standing' });
     const x = s.report?.xp?.[id], note = m ? levelNote(s, m) : null;
     return {
-      unit: id, name: name(id), present: !!m, part: part.charAt(0).toUpperCase() + part.slice(1), badges,
+      unit: id, name: name(id), present: !!m, part: part.charAt(0).toUpperCase() + part.slice(1), slew: killer === id ? run.quest.bossName || 'the boss' : null, badges,
       xp: x ? { got: x.got, before: x.before, after: x.after, need: x.need } : null, leveled: x?.leveled ?? null,
       held: note?.state === 'held' ? note.line : null, line: rewardComment(s, run, id), face: rewardFace(s, run, id),
       stats: { dealt: Math.round(t.dealt), taken: Math.round(t.taken), healed: Math.round(t.healed), kills: t.kills, checks: checks.length, passed: checks.filter(c => c.pass).length },

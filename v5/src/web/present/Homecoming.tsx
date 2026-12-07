@@ -1,6 +1,6 @@
 // The homecoming (D-1117; presentation-plan.md "The build" item 3, D-1103 points 182, 186): the squad walks back to the fort's Entrance
 // (point 889: over the hold's panorama, scene.ts homePlace; the training yard when the Entrance's art is missing); one card
-// a merc comes up after the other (their part, badges, the XP filling, a level-up, their line, said on the stage too). The reward flow
+// a merc comes up after the other (badges, the boss it slew, the XP filling, a level-up, their line, said on the stage too; its numbers are the recap's chart). The reward flow
 // mounts it once the run has ended (Reward.tsx); Skip lands it all at once. The quest's full stats show once beneath it (Recap).
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { GameState, Merc } from '../../engine/types';
@@ -42,8 +42,11 @@ function HomeCardView({ s, c, shown, win }: { s: GameState; c: HomeCard; shown: 
       <span className="hm-face"><Face m={m} name={c.name} mood={mood} /></span>
       <figcaption className="hm-body">
         <b className="hm-name">{c.name}</b>
-        {c.badges.length > 0 && <span className="hm-badges">{c.badges.map(b => <span key={b.kind} className={`hm-badge ${b.kind}`} data-testid="home-badge" data-kind={b.kind}><span aria-hidden="true">{b.icon}</span> {b.text}</span>)}</span>}
-        <span className="hm-part" data-testid="home-part">{c.part}</span>
+        {/* D-1103 point 1217: the stats are the recap's chart below; the card keeps what the chart does not show, as chips (the boss it slew) */}
+        {(c.badges.length > 0 || c.slew) && <span className="hm-badges">
+          {c.slew && <span className="hm-badge boss" data-testid="home-slew" {...tip(['Struck the boss down', c.slew])}><span aria-hidden="true">🗡</span> Slew {c.slew}</span>}
+          {c.badges.map(b => <span key={b.kind} className={`hm-badge ${b.kind}`} data-testid="home-badge" data-kind={b.kind}><span aria-hidden="true">{b.icon}</span> {b.text}</span>)}
+        </span>}
         {x && <span className="hm-xp" {...tip(['Merc XP this week', x.need != null ? `${num(Math.round(x.after))} of ${num(x.need)}` : 'top level'])}>
           <span className="hm-xplab"><span>XP</span><b>+{num(Math.round(x.got))}</b>{x.need != null && <span>{num(Math.round(x.after))} / {num(x.need)}</span>}</span>
           <span className="hm-bar"><i style={{ width: `${w}%`, transition: phase === 2 ? 'none' : undefined }} /></span>
