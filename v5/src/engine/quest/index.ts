@@ -138,7 +138,8 @@ export function questChoices(s: GameState): Choice[] {
   if (s.phase === 'plan' && (sc === 'market' || sc === 'unknowns' || sc === 'pens')) {
     // D-0428: the pens screen sells its captives (the Market and Unknowns sell everything that sells)
     // D-1103 point 1165 (the designer: "remove relic sleling menu from market. relic selling is done via relic menu"): no relic here (the Relic menu's rsl<n>)
-    sellables(s).filter(x => x.kind !== 'relic' && (sc !== 'pens' || (x.kind === 'captive' && s.roster.pens.some(c => c.id === x.id)))).forEach(x => out.push({ id: `sell${idNum(x.id)}`, label: `Sell ${x.name} for ${x.price} gold`, group: 'sell', cmd: { t: 'sell', kind: x.kind, id: x.id }, preview: { price: x.price } }));
+    // D-1103 point 1234 (the designer: "also remove the selling thrall/captive from market menu"): the Market sells no unit (captives sell on the pens)
+    sellables(s).filter(x => x.kind !== 'relic' && (sc !== 'market' || (x.kind !== 'captive' && x.kind !== 'thrall')) && (sc !== 'pens' || (x.kind === 'captive' && s.roster.pens.some(c => c.id === x.id)))).forEach(x => out.push({ id: `sell${idNum(x.id)}`, label: `Sell ${x.name} for ${x.price} gold`, group: 'sell', cmd: { t: 'sell', kind: x.kind, id: x.id }, preview: { price: x.price } }));
   }
   // D-1068: the Captive Market's candidate on its card: buy it (cmb; no markup) or let it go (cmp)
   // D-0305: War Room T2 targeting on its building card: tick reward kinds; D-1099 point 6: each ticked kind leans its loot row (x P.loot.leanMult, D-1099 point 17)

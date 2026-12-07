@@ -40,7 +40,8 @@ import {
   supported, xpBar, defianceOf, defianceSum, mastersAtWork, convertForecast, convertLesson, convertSkill, convertTrainer, manpowerOver,
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, BUILDING_NAMES, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, tierMaterials, type SkillName } from '../engine/data';
-import { sameCmd } from '../engine/util';
+import { findUnit, sameCmd } from '../engine/util';
+import { marketSale } from '../engine/roster';
 import { raidTake, rumoured } from '../engine/events';
 import { levelTier } from '../engine/loot/table';
 import { EMBASSY, decayAt, favourKey } from '../engine/factions';
@@ -954,7 +955,7 @@ export function chooseQuest(s: GameState): Chosen | null {
 function threatStake(s: GameState, q: GameState['quest']['board'][number]): number {
   const t = q.threat;
   if (!t) return 0;
-  if (t.kind === 'escape') return sellables(s).find(x => x.id === t.unit)?.price ?? 0;
+  if (t.kind === 'escape') { const u = t.unit ? findUnit(s, t.unit) : undefined; return u ? marketSale(u) : 0; } // D-1103 point 1234: a thrall no longer sells, so its worth as a sale
   return raidTake(q);
 }
 

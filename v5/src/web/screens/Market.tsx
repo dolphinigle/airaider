@@ -5,7 +5,7 @@
 // The head row:
 // the Unknowns fan with Pull all (rvall, or the one rv). The stall: one shelf a goods family's tier (base/stall.ts stallFamilies): an open
 // one's goods as NodeCards (icon, unit price, an amount box and the Buy button: the buyGoods command, greyed with buyWhy's reason), a
-// locked one dimmed with the upgrade that opens it. The bag: Tabs of what sells now (thralls and captives, Unknowns; D-1103 point 1165:
+// locked one dimmed with the upgrade that opens it. The bag: what sells now (the Unknowns; D-1103 point 1234: no unit; point 1165:
 // relics sell in the Relic menu), each a tile with its price button (sell<n>). No Market built: a locked
 // shop sign, and the bag still sells. Goods never sell. In winter a ❄ Chip in the head says food costs more (the CLI's winter line).
 
@@ -169,8 +169,8 @@ function Sign() {
 // ------------------------------------------------------------ the bag
 
 type BagKey = 'unit' | 'ticket'; // D-1103 point 1165: relics sell in the Relic menu
+// D-1103 point 1234: the Market sells no unit (captives sell on the pens, thralls not at all): the bag is the Unknowns only
 const BAG: { key: BagKey; icon: string; label: string }[] = [
-  { key: 'unit', icon: '⛓', label: 'Thralls and captives' },
   { key: 'ticket', icon: '❓', label: 'Unknowns' },
 ];
 const bagOf = (c: Choice): BagKey => { const k = (c.cmd as { kind: string }).kind; return k === 'thrall' || k === 'captive' ? 'unit' : (k as BagKey); };
@@ -219,7 +219,7 @@ function BagItem({ s, c, send }: { s: GameState; c: Choice; send: Send }) {
 function Bag({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
   const sells = cs.filter(c => c.cmd.t === 'sell');
   const n = (k: BagKey): number => sells.filter(c => bagOf(c) === k).length;
-  const first = BAG.find(b => n(b.key))?.key ?? 'unit';
+  const first = BAG.find(b => n(b.key))?.key ?? 'ticket';
   const [pick, setPick] = useState<BagKey | null>(null);
   const tab = pick && n(pick) ? pick : first;
   return (

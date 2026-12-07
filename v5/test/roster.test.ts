@@ -307,14 +307,14 @@ describe('mercs.md checklist: relics', () => {
     expect(levelStarCap(5)).toBe(1);
     expect(levelStarCap(20)).toBe(5);
   });
-  it('M21/L17: relics, thralls and non-recruit Unknowns sell any time, even in debt; recruit Strangers never', () => {
+  it('M21/L17: relics and non-recruit Unknowns sell any time, even in debt; recruit Strangers and thralls never (D-1103 point 1234)', () => {
     const t = game();
     t.gold = -50;
     t.roster.relics.push(relic());
     t.roster.thralls.push(newMerc(t, { thrall: true }));
     t.roster.tickets.push(newTicket(t, 'relic', 1, 1, 'quest'), newTicket(t, 'recruit', 1, 1, 'inn'));
     const sell = sellables(t);
-    expect(sell.map(x => x.kind).sort()).toEqual(['relic', 'thrall', 'ticket']);
+    expect(sell.map(x => x.kind).sort()).toEqual(['relic', 'ticket']);
     for (const x of sell) expect(sellThing(t, x.kind, x.id, [])).toBe(true);
     expect(t.gold).toBe(-50 + sell.reduce((a, x) => a + x.price, 0));
     expect(t.roster.tickets.map(x => x.kind)).toEqual(['recruit']);

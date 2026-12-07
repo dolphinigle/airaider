@@ -718,7 +718,8 @@ export function sellables(s: GameState): Sellable[] {
   // what a sale takes from the base is named (E-0039 playtest r3: a relic placed in the Garden read like a loose one); D-1179: its holder
   const where = (r: Relic): string => { const u = r.holder ? allUnits(s).find(x => x.id === r.holder) : undefined; return u ? ` (held by ${u.name})` : ''; };
   for (const x of ro.relics) out.push({ kind: 'relic', id: x.id, name: `${x.name} ${starText(x.star)}${where(x)}`, price: marketPrice(x) }); // relics.md section 5: at the Market's half
-  for (const c of ro.thralls) out.push({ kind: 'thrall', id: c.id, name: `${c.name} ${starText(unitStar(c))} (thrall)`, price: marketSale(c) }); // D-1094 point 13: at the Market's half
+  // D-1103 point 1234 (the designer: "remove the abilityt o sell thralls. only captives can be sold. trhalls have to be converted to captive
+  // first"): no thrall sells; a thrall goes back to the pens (toPens, D-0857) and sells as a captive
   const captives = captiveMarketOpen(s); // D-1068: captives sell once the Captive Market stands
   for (const c of (ro.pens ?? []).filter(() => captives)) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(unitStar(c))} (captive)`, price: marketSale(c) }); // D-1094 point 13: half its price (D-1188: a captive in a conversion sells too; its lesson goes)
   for (const c of ro.met.filter(m => captives && m.captive)) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(unitStar(c))} (met Stranger, a captive if kept)`, price: marketSale(c) });

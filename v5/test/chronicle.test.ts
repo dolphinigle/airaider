@@ -140,16 +140,16 @@ describe('D-1121 people who are gone keep a card', () => {
     expect(chronicleView(s).memorial.map(c => `${c.name} ${c.was}: ${c.how}, ${c.when} (${c.weeks} weeks)`)).toEqual(['Awaz Matini merc: dismissed, Y1 Sum (3 weeks)']);
   });
 
-  it('a sold thrall and a sold captive from the pens keep cards and get sold entries; a met captive never joined, so no card', () => {
+  it('a sold captive from the pens keeps a card and gets a sold entry (D-1103 point 1234: a thrall no longer sells); a met captive never joined, so no card', () => {
     const s = newGame({ seed: 7 });
     const m3 = s.roster.mercs.pop()!;
     s.roster.thralls.push({ ...m3, thrall: true });
     const cap = { ...clone(m3), id: 'm90', name: 'Bera Vos', captive: true, thrall: false, joined: 1 };
     s.roster.pens.push(cap);
     s.base.buildings['Captive Market'] ??= clone(s.base.buildings['War Room']!); // sellables: captives sell once the Captive Market stands
-    const t = after(s, x => { const ev: GameEvent[] = []; sellThing(x, 'thrall', 'm3', ev); sellThing(x, 'captive', 'm90', ev); return ev; });
-    expect(t.roster.fallen.map(f => [f.id, f.cause, f.was])).toEqual([['m3', 'sold', 'thrall'], ['m90', 'sold', 'captive']]);
-    expect(texts(t).slice(-2)).toEqual(['1 sold 2: Plancina Latinius was sold.', '1 sold 2: Bera Vos was sold.']); // D-1237: seed 7's third founder moved
+    const t = after(s, x => { const ev: GameEvent[] = []; expect(sellThing(x, 'thrall', 'm3', ev)).toBe(false); sellThing(x, 'captive', 'm90', ev); return ev; });
+    expect(t.roster.fallen.map(f => [f.id, f.cause, f.was])).toEqual([['m90', 'sold', 'captive']]);
+    expect(texts(t).slice(-1)).toEqual(['1 sold 2: Bera Vos was sold.']);
     const met = newGame({ seed: 7 });
     met.roster.met.push({ ...clone(cap), id: 'm91' });
     met.base.buildings['Captive Market'] ??= clone(met.base.buildings['War Room']!);
