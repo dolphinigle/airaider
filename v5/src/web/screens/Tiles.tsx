@@ -26,7 +26,7 @@ function cellClass(c: TileCell): string {
 function Face({ s, id, ghost }: { s: GameState; id: string; ghost?: boolean }) {
   const m = allUnits(s).find(u => u.id === id), src = mercImg(m, 'face'), work = !ghost ? mercPlay(m, 'work') : null;
   // D-0565 art: a worker stands on the tile playing its work loop (D-0572); an away worker stays a ghost face
-  if (work) return <span className="tl-worker" {...tip([m?.name ?? id, 'Works this tile'])}><Frames play={work} alt={m?.name ?? id} /></span>;
+  if (work) return <span className="tl-worker" {...tip([m?.name ?? id, 'Works this tile'])}><Frames play={work} alt={m?.name ?? id} fx={m} /></span>;
   return <span className={`tl-face${ghost ? ' ghost' : ''}`} {...tip([m?.name ?? id, ghost ? 'Away this week: this tile idles' : 'Works this tile'])}>
     {src ? <img src={src} alt="" draggable={false} /> : <span>{(m?.name ?? '?').slice(0, 1)}</span>}
   </span>;

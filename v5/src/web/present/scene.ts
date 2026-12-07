@@ -2,7 +2,7 @@
 // Quest.place, the nodes' rooms and curios). Pure: no canvas, so the tests read it.
 import type { GameState, Merc, Quest } from '../../engine/types';
 import { artKey, atHome, baseBiome, locationOf, questLocation, seasonAt, type Location } from '../../engine/index';
-import { foeArchSheet, hasFoeSheet, mercSheetOf, roomSrc } from '../stage/assets';
+import { foeArchSheet, hasFoeSheet, mercSheetOf, roomSrc, weaponGlowOf } from '../stage/assets';
 import { ARCHETYPES } from '../../engine/data/foes';
 import type { ActorSpec, RoomSpec } from '../stage/stage';
 import { entranceTier, fallbackOf, holdImg, holdRoomSpecs, type EntranceData } from '../hold/art';
@@ -59,10 +59,10 @@ export function homePlace(s: GameState, e: EntranceData): HomePlace {
   return { ...HOME, room: 'entrance', rooms: { entrance: spec } };
 }
 
-/** A merc on the stage: its own sheet (mercSheetOf), in squad slot `slot` (front 0); null without art. */
+/** A merc on the stage: its own sheet (mercSheetOf) and weapon glow, in squad slot `slot` (front 0); null without art. */
 export function mercSpec(m: Merc, slot: number, extra: Partial<ActorSpec> = {}): ActorSpec | null {
-  const sheet = mercSheetOf(m);
-  return sheet ? { id: m.id, side: 'squad', sheet, slot, ...extra } : null;
+  const sheet = mercSheetOf(m), glow = weaponGlowOf(m); // D-1103 point 1205: its weapon glows here as in the fight
+  return sheet ? { id: m.id, side: 'squad', sheet, slot, ...(glow ? { status: { glow } } : {}), ...extra } : null;
 }
 /** A merc's battle cry by its art's gender (sounds.json cry-man / cry-woman). */
 export const cryOf = (m: Merc): 'cry-man' | 'cry-woman' => (artKey(m)?.split('/')[0]?.endsWith('-woman') ? 'cry-woman' : 'cry-man');

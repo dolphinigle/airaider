@@ -8,6 +8,7 @@ import { SkillStar, StarRow, type StarSize } from './icons';
 import { tip, type TipLines } from './kit/tip';
 import { useUnitCard } from './kit/portrait';
 import { useSpeakOnShow, type VoiceKey } from './voice';
+import { SpriteFx } from './stage/SpriteFx';
 import { BATTLE_CM, SKILL_ICON, V3_K, foeFrames, foePlay, frameClass, initials, isV3, mercFace, mercImg, mercPlay, sheetCm, shownCm, stillPose, type Act, type Mood, type Pose } from './look';
 
 export type Send = (c: Choice) => void;
@@ -68,7 +69,8 @@ const SHEET = ['idle', 'walk', 'windup', 'attack', 'hurt', 'celebrate', 'serious
 export function Poses({ m }: { m?: Merc }) {
   if (!mercImg(m, 'idle')) return null;
   const cells = mercPlay(m, 'idle') ? SHEET : POSES;
-  return <div className="poses">{cells.map(p => { const src = mercImg(m, p as Pose)!; return <img key={p} className={`cell ${frameClass(src)}`} src={src} alt={p} {...tip([p === 'windup' ? 'wind-up' : p])} />; })}</div>;
+  // D-1103 point 1205: each pose with its sprite effects (SpriteFx), as the fight draws them
+  return <div className="poses">{cells.map(p => { const src = mercImg(m, p as Pose)!; return <span key={p} className="pose" style={{ position: 'relative', display: 'block' }}><img className={`cell ${frameClass(src)}`} src={src} alt={p} {...tip([p === 'windup' ? 'wind-up' : p])} />{m && <SpriteFx m={m} />}</span>; })}</div>;
 }
 
 /** A skill as its icon, star row and level (the name and star in the tooltip, X2). */
@@ -96,6 +98,7 @@ export function Sprite({ m, pose, name }: { m?: Merc; pose: Act; name?: string }
   // D-1211, D-1215: v3 and regenerated art at one scale, × the unit's own height over the height its art is drawn at (a height edit rescales at once)
   return <span className="spr" style={{ ['--k' as string]: isV3(m) ? V3_K * shownCm(m) / sheetCm(m) : shownCm(m) / BATTLE_CM }}>
     {play ? <Frames play={play} alt={m?.name ?? name ?? ''} all={unitFrames(m)} /> : <img className={`cell ${frameClass(src)}`} src={src} alt={m?.name ?? name ?? ''} />}
+    {m && <SpriteFx m={m} />}
   </span>;
 }
 
@@ -138,8 +141,9 @@ export function preloadUnit(m: Merc | undefined): void {
 }
 
 /** D-0565 to D-0567: a v2 unit's frames for one act (look.ts mercPlay), all loaded and stacked so a swap never flickers; a loop
- * cycles them, a one-shot (the attack) steps through once and holds the last. Reduced motion holds the first frame of a loop. */
-export function Frames({ play, alt, className = 'cell', all }: { play: { src: string[]; ms: number; loop: boolean }; alt: string; className?: string; all?: string[] }) {
+ * cycles them, a one-shot (the attack) steps through once and holds the last. Reduced motion holds the first frame of a loop. `fx`:
+ * the unit whose sprite effects draw over the shown frame (SpriteFx, D-1103 point 1205). */
+export function Frames({ play, alt, className = 'cell', all, fx }: { play: { src: string[]; ms: number; loop: boolean }; alt: string; className?: string; all?: string[]; fx?: Merc }) {
   const [i, setI] = useState(0), key = play.src.join('|');
   useEffect(() => {
     setI(0);
@@ -151,7 +155,7 @@ export function Frames({ play, alt, className = 'cell', all }: { play: { src: st
   }, [key]); // eslint-disable-line react-hooks/exhaustive-deps
   // `all` (the stage): every frame of the unit stays mounted and only the shown one is visible, so a pose change never waits on a load
   const shown = play.src[Math.min(i, play.src.length - 1)];
-  return <>{(all ?? play.src).map(s => <img key={s} className={`${className} ${frameClass(s)}`} src={s} alt={s === shown ? alt : ''} style={s === shown ? undefined : { visibility: 'hidden' }} />)}</>;
+  return <>{(all ?? play.src).map(s => <img key={s} className={`${className} ${frameClass(s)}`} src={s} alt={s === shown ? alt : ''} style={s === shown ? undefined : { visibility: 'hidden' }} />)}{fx && <SpriteFx m={fx} />}</>;
 }
 
 export function HpBar({ hp, max, foe }: { hp: number; max: number; foe?: boolean }) {

@@ -9,6 +9,7 @@ import type { Choice, GameState, Merc } from '../../engine/types';
 import { P, buildingKey, holdOrder, needScore, slotOf } from '../../engine/index';
 import { Frames } from '../ui';
 import { mercImg, mercPlay, type Act } from '../look';
+import { SpriteFx } from '../stage/SpriteFx';
 import { MH, POST, RH, RW, colX, floorLine, walkLine, type Frame } from './geom';
 import type { Item } from './scene';
 import { BREAK, GATE, SPEED, along, lifeOf, pathTo, pickBreak, postX, useLoop, walking, type Body, type Flight, type Path } from './life';
@@ -31,7 +32,7 @@ export function flightsOf(fr: Frame, items: Item[]): Record<number, Flight> {
 /** A merc's sprite: its act's frames looping (or its one picture), feet at the box's origin. */
 function Sprite({ m, act }: { m: Merc; act: Act }) {
   const play = mercPlay(m, act), one = play ? null : mercImg(m, 'idle');
-  return play ? <Frames play={play} alt="" className="hsp" /> : one ? <img className="hsp" src={one} alt="" /> : null;
+  return play ? <Frames play={play} alt="" className="hsp" fx={m} /> : one ? <><img className="hsp" src={one} alt="" /><SpriteFx m={m} /></> : null; // fx: its sprite effects (D-1103 point 1205)
 }
 const at = (x: number, feet: number): CSSProperties => ({ transform: `translate(${x}px, ${feet - MH * 0.985}px)` });
 

@@ -10,10 +10,10 @@
 //   - battle items (D-1119): each one's moment on its carrier as it acts: the stage's look, its icon and name popped big, its sound, a log line.
 import type { Drop, FightHit, Foe, GameEvent, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { BATTLE_ITEM, BATTLE_ITEMS, ENEMY_TYPES, ELITE_TEXT, itemGlyph, typeLabel, type BattleItemDef, type Location, type PrizeHold } from '../../engine/data';
-import { P, atHome, attackOf, dropWords, effLevel, hazardOf, hazardText, itemLabel, itemMoment, modChips, questLocation, questMaxHp, ruleOf } from '../../engine/index';
+import { P, atHome, dropWords, effLevel, hazardOf, hazardText, itemLabel, itemMoment, modChips, questLocation, questMaxHp, ruleOf } from '../../engine/index';
 import { abilityOf } from '../../engine/fight';
 import { RARITY_COLOR, wordOf } from '../../engine/loot/table';
-import { foeArchSheet, foeBossImage, mercSheetOf } from '../stage/assets';
+import { foeArchSheet, foeBossImage, mercSheetOf, weaponGlowOf } from '../stage/assets';
 import type { ActorSpec, RoomSpec, StageBeat } from '../stage/stage';
 import { holdRoomSpecs } from '../hold/art';
 import type { SheetRef } from '../stage/actor';
@@ -228,8 +228,8 @@ function squadSpecs(s: GameState, ids: string[]): ActorSpec[] {
   const run = s.quest.run!;
   return ids.flatMap((id, i): ActorSpec[] => {
     const m = mercOf(s, id), sheet = m && mercSheetOf(m); if (!m || !sheet) return [];
-    const conv = attackOf(m)?.mods.find(x => x.mod === 'to')?.type;
-    return [{ id, side: 'squad', sheet, slot: i, hp: round(run.hp[id] ?? 1), max: questMaxHp(m, run.items?.[id]), ...(conv ? { status: { glow: conv as never } } : {}) }];
+    const glow = weaponGlowOf(m);
+    return [{ id, side: 'squad', sheet, slot: i, hp: round(run.hp[id] ?? 1), max: questMaxHp(m, run.items?.[id]), ...(glow ? { status: { glow } } : {}) }];
   });
 }
 /** Foe slots, squeezed so a long line stays inside the stage (the stage's slots run 0.13 of the width apart from 0.62). */

@@ -1,6 +1,9 @@
 // Where the stage's art lives (D-1114, D-1115): the LOCATION images (gitignored, /home/irvan/airaider-assets/locations, served at
 // loc/ through the v5/public/loc link) and the unit sheets with their effects reads. Paths are relative, like the rest of the GUI's art.
 import type { FoeVersion, Location } from '../../engine';
+import type { Merc } from '../../engine/types';
+import { attackOf } from '../../engine/index';
+import { elementOf, type Element } from './fx';
 import UNIT_ART from '../unit-art.json';
 import FOE_ART from '../foe-art.json';
 import FOE_ARCH from '../foe-arch.json';
@@ -30,6 +33,12 @@ export const mercSheetOf = (m: ArtUnit): SheetRef | null => {
   const shared = installedLook(m);
   const drawnCm = m.artSet?.drawnCm ?? (shared?.canvas === 'v3' ? shared.drawnCm ?? shared.cm : undefined);
   return base ? { base, kind: 'merc', cm: shownCm(m), material: 'flesh', ...(drawnCm !== undefined ? { drawnCm } : {}) } : null;
+};
+/** The element a merc's or thrall's weapon glows with, its attack's conversion (an enchanted attack's 'to' mod); null without one. The fight
+ * and every sprite outside it (SpriteFx: the base, the week report, the homecoming, the merc card) read it here (D-1103 point 1205). */
+export const weaponGlowOf = (m: Pick<Merc, 'battle' | 'improvised'>): Element | null => {
+  const t = attackOf(m)?.mods.find(x => x.mod === 'to')?.type;
+  return t ? elementOf(t) : null;
 };
 /** A foe type's sheet (foe-art.json; E-0388's type sheets): `img/units/foes/type/<slug>-<pose>.webp` and `<slug>.fx.json`; a type with no
  *  sheet of its own shows its stand-in's (D-1218, look.ts foeSheetSlug). */

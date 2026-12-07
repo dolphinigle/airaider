@@ -24,7 +24,8 @@ export interface Sheet extends SheetRef { read: FxRead; img: Record<string, HTML
 
 export const END: Record<string, string> = { blade: 'tip', point: 'tip', flexible: 'tip', haft: 'head', launcher: 'emit', focus: 'emit', shield: 'face', thrown: 'emit', unarmed: 'strike', natural: 'strike', companion: 'strike' };
 export const DOT_TYPE: Record<Element, [string, string]> = { Physical: ['blood', COL.blood], Fire: ['embers', EL.Fire], Frost: ['rime', '#cdeeff'], Storm: ['arcs', '#4a6cf0'], Dark: ['hex', EL.Dark], Spirit: ['magic', EL.Spirit] };
-const GLOW_EMIT: Partial<Record<Element, [string, string]>> = { Fire: ['embers', EL.Fire], Frost: ['rime', '#cdeeff'], Storm: ['arcs', '#4a6cf0'], Dark: ['hex', '#8a3ab0'], Spirit: ['magic', EL.Spirit] };
+/** an item glow's particles by element (the Physical glow has none) */
+export const GLOW_EMIT: Partial<Record<Element, [string, string]>> = { Fire: ['embers', EL.Fire], Frost: ['rime', '#cdeeff'], Storm: ['arcs', '#4a6cf0'], Dark: ['hex', '#8a3ab0'], Spirit: ['magic', EL.Spirit] };
 
 // ------------------------------------------------------------------ the curve through a read arc (part 6), in frame px
 export function arcPoints(arc: FxArc, shape: string, n = 28): P2[] {
@@ -127,14 +128,37 @@ export function loadSheet(ref: SheetRef): Promise<Sheet> {
   return p;
 }
 
-// ------------------------------------------------------------------ the actor
+// ------------------------------------------------------------------ the item glow (the stage's actors and SpriteFx)
+/** D-1103 point 1150: every weapon a frame holds (a dual wielder's two), the main first; a shield never glows */
+export function weaponsOf(F: FxFrame): FxItem[] { const xs = F.items.filter((i) => i.shape !== 'shield'); return [...xs.filter((i) => i.slot === 'main'), ...xs.filter((i) => i.slot !== 'main')].slice(0, 2); }
+/** Where a weapon's glow particles rise from, in frame px: the read's glow circles' centre (weighted by area), else the item's end. */
+export function glowAnchor(it: FxItem): P2 | undefined {
+  const circ = it.glow && it.glow.length ? it.glow : null, end = it[END[it.shape]!] as P2 | undefined;
+  if (!circ) return end;
+  const wsum = circ.reduce((a, c) => a + c[2]! * c[2]!, 0);
+  return [circ.reduce((a, c) => a + c[0]! * c[2]! * c[2]!, 0) / wsum, circ.reduce((a, c) => a + c[1]! * c[2]! * c[2]!, 0) / wsum];
+}
+/** The item glow on each weapon a frame holds (points 257-259, 1150), drawn by the central particle system with ctx set so the frame
+ * draws at (0, 0, its size). The stage's actors and the GUI's sprites outside the fight (SpriteFx, D-1103 point 1205) share it. */
+export function drawItemGlows(ctx: CanvasRenderingContext2D, F: FxFrame, img: HTMLImageElement, el: Element, look: Status['look'], t: number, a: number): void {
+  // drawn on a cached copy of the frame about 260 px tall (E-0399's size): its blur filters on a full 768 px frame cost ~250 ms a frame
+  const sm = small(img), k = sm.width / (img.naturalWidth || img.width), sc = (p: number[]): number[] => p.map((v) => v * k);
+  for (const it of weaponsOf(F)) {
+    const end = it[END[it.shape]!]; if (!end || !it.glow || !it.glow.length || !it.ok) continue;
+    ctx.save(); ctx.scale(1 / k, 1 / k);
+    Particles.itemGlow(ctx, sm, sm.width, sm.height, it.glow.map(sc), EL[el], { look, t, a, from: it.grip && sc(it.grip), to: sc(end) });
+    ctx.restore();
+  }
+}
 const smallCache = new WeakMap<HTMLImageElement, HTMLCanvasElement>();
 /** a frame scaled down to about 260 px tall, for the item glow's filters */
 function small(img: HTMLImageElement): HTMLCanvasElement {
   const hit = smallCache.get(img); if (hit) return hit;
-  const k = Math.min(1, 260 / img.height), c = document.createElement('canvas'); c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+  const W = img.naturalWidth || img.width, H = img.naturalHeight || img.height; // a DOM img's width is its shown size (SpriteFx)
+  const k = Math.min(1, 260 / H), c = document.createElement('canvas'); c.width = Math.round(W * k); c.height = Math.round(H * k);
   c.getContext('2d')!.drawImage(img, 0, 0, c.width, c.height); smallCache.set(img, c); return c;
 }
+// ------------------------------------------------------------------ the actor
 export interface Status { dot: Element | null; stun: boolean; weak: boolean; mark: boolean; glow: Element | null; look: 'aura' | 'lit' | 'both'; aura: 'elite' | 'boss' | 'str' | null; ring: string | null; sources: boolean; breath: boolean }
 export interface Bars { hp: number; max: number; shield?: number; ready?: number; cd?: number } // ready: the fight second it acts next, cd its cooldown (D-1103 point 787) // shield: a Block or Ward's pool, drawn blue after the HP (D-1103 point 780)
 
@@ -163,7 +187,7 @@ export class Actor {
   idleRoles(): string[] { return this.st.weak && this.has('kneel') ? ['kneel'] : this.loop.roles; }
   mainItem(F = this.fr()): FxItem | null { return F.items.find((i) => i.slot === 'main' && i.shape !== 'shield') || F.items.find((i) => i.shape !== 'shield') || null; }
   /** D-1103 point 1150: every weapon the frame holds (a dual wielder's two), the main first; a shield never glows */
-  weapons(F = this.fr()): FxItem[] { const xs = F.items.filter((i) => i.shape !== 'shield'); return [...xs.filter((i) => i.slot === 'main'), ...xs.filter((i) => i.slot !== 'main')].slice(0, 2); }
+  weapons(F = this.fr()): FxItem[] { return weaponsOf(F); }
   step(dt: number): void {
     this.t += dt;
     if (this.punch) this.punch = this.punch < 0.002 ? 0 : this.punch * Math.exp(-dt * 6);
@@ -200,8 +224,7 @@ export class Actor {
         const em = (this.glowEm[slot] ??= Particles.emitters([{ type, x: 0.5, y: 0.5, w: 0.03, h: 0.03, color, noHalo: true }], { rate: q.particles }));
         const s0 = em.sources[0]!, end = it && it[END[it.shape]!];
         const circ = it && it.glow && it.glow.length ? it.glow : null;
-        const wsum = circ ? circ.reduce((a, c) => a + c[2]! * c[2]!, 0) : 0;
-        const c0: P2 | undefined = circ ? [circ.reduce((a, c) => a + c[0]! * c[2]! * c[2]!, 0) / wsum, circ.reduce((a, c) => a + c[1]! * c[2]! * c[2]!, 0) / wsum] : end;
+        const c0 = it ? glowAnchor(it) : undefined;
         if (it && end && it.ok && c0) {
           if (this.anc[key] && this.anc[key].off) { this.anc[key] = null; s0.acc = 0; }
           this.moveEmitter(key, em, this.P(c0), changed, strike, dt, EL[el]);
@@ -272,14 +295,7 @@ export class Actor {
   drawItemGlow(ctx: CanvasRenderingContext2D, F: FxFrame, img: HTMLImageElement): void {
     if (this.glowA < 0.02 || !this.st.glow || this.dead) return;
     // the read's circles on the glowing part (points 257-259), drawn by the central particle system; Low draws the cheap 'lit' look
-    // drawn on a cached copy of the frame about 260 px tall (E-0399's size): its blur filters on a full 768 px frame cost ~250 ms a frame
-    const sm = small(img), k = sm.width / img.width, sc = (p: number[]): number[] => p.map((v) => v * k);
-    for (const it of this.weapons(F)) { // point 1150: each weapon held glows
-      const end = it[END[it.shape]!]; if (!end || !it.glow || !it.glow.length || !it.ok) continue;
-      ctx.save(); ctx.scale(1 / k, 1 / k);
-      Particles.itemGlow(ctx, sm, sm.width, sm.height, it.glow.map(sc), EL[this.st.glow], { look: this.w.q.glow ? this.st.look : 'lit', t: this.t, a: this.glowA, from: it.grip && sc(it.grip), to: sc(end) });
-      ctx.restore();
-    }
+    drawItemGlows(ctx, F, img, this.st.glow, this.w.q.glow ? this.st.look : 'lit', this.t, this.glowA);
   }
   /** the body: aura, sprite, the hour's tint on its own pixels, flash, rime, the weaken wash, the item glow and the sprite's own particles */
   draw(ctx: CanvasRenderingContext2D, env: { dark: number; tint: [string, number][] }): void {
