@@ -257,8 +257,8 @@ export function recountPrestige(s: GameState, ev: GameEvent[], week = false): vo
 /** Is the company Prestige-short now (D-1103 point 612)? `dims`: Prestige in use over held (the newest entries would dim); `falls`:
  *  the manpower limit the held would leave (held under a paid manpower rung, D-1076), null when it holds. Grace aside. */
 export function graceShort(s: GameState): { dims: boolean; falls: number | null } {
-  const p = s.base.prestige, reach = manpowerAt(rungsReached(s));
-  return { dims: prestigeDimmable(s) > p.held + EPS, falls: reach < manpowerAt(rungsPaid(s)) - EPS ? reach : null };
+  const p = s.base.prestige, reach = manpowerAt(rungsReached(s), s);
+  return { dims: prestigeDimmable(s) > p.held + EPS, falls: reach < manpowerAt(rungsPaid(s), s) - EPS ? reach : null };
 }
 
 /**

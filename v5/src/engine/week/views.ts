@@ -562,7 +562,7 @@ export function prestigeBar(s: GameState): PrestigeBar {
   const pp = projectWeek(s).projected.base.prestige, paid = rungsPaid(s), inUse = prestigeInUse(s), rungs: PrestigeRung[] = [];
   for (let k = Math.max(0, paid - 1); k <= paid + 2; k++) {
     const r = rungFor(s, k);
-    rungs.push({ index: k, at: r.at, kind: r.kind, icon: RUNG_GLYPH[r.kind] ?? RESOURCE_GLYPH.prestige, reward: rungReward(r, true), prize: r.prize, paid: k < paid, manpower: rungManpower(k), limit: limitAfter(k) });
+    rungs.push({ index: k, at: r.at, kind: r.kind, icon: RUNG_GLYPH[r.kind] ?? RESOURCE_GLYPH.prestige, reward: rungReward(r, true), prize: r.prize, paid: k < paid, manpower: rungManpower(k), limit: limitAfter(k, s) });
   }
   return {
     open: libraryOpen(s), held: s.base.prestige.held, inUse, free: s.base.prestige.held - inUse, projected: pp.held,
@@ -607,14 +607,14 @@ export function ladderView(s: GameState, ahead = LADDER_AHEAD): LadderView {
       index: k, at: r.at, kind: r.kind, icon: RUNG_GLYPH[r.kind] ?? RESOURCE_GLYPH.prestige, prize: r.prize,
       reward: done ? log[k]?.reward ?? rungReward(r) : rungReward(r, k === paid), // a gated prize's note with the next rung only (as nextRung)
       state: done ? 'paid' : k === paid ? 'next' : 'ahead', week: done ? log[k]?.week ?? firstWeek(r.at) : null,
-      left: done ? 0 : Math.max(0, r.at - held), manpower: rungManpower(k), limit: limitAfter(k),
+      left: done ? 0 : Math.max(0, r.at - held), manpower: rungManpower(k), limit: limitAfter(k, s),
       standing: after.index !== before.index ? after.name : null,
     });
   }
   const next = rows[paid]!;
   const manpowerLater: { at: number; limit: number }[] = []; // D-1101 point 1 (the designer: "the limit is 12??? i dont see any further limit increase")
   for (let k = (mp?.index ?? Infinity) + 1, end = Math.max(paid, P.prestige.ladder.rungs.length) + 1; k < end && manpowerLater.length < MANPOWER_AHEAD - 1; k++)
-    if (rungManpower(k) > 1e-9) manpowerLater.push({ at: rungAt(k), limit: limitAfter(k) });
+    if (rungManpower(k) > 1e-9) manpowerLater.push({ at: rungAt(k), limit: limitAfter(k, s) });
   const later = manpowerLater.map(x => `${mpText(x.limit)} at ◆${x.at}`).join(', ');
   const summary = `Prestige held ◆${n1(held)} · next rung ◆${next.at} (${n1(next.left)} to go) · ${mp ? `next manpower: +${mpText(mp.adds)} at ◆${mp.at} (limit → ${mpText(mp.limit)})${later ? `, then ${later}` : ''}` : 'no more manpower on the ladder'}`;
   const boxes = boxRungs().map(b => ({ at: b.at, text: b.text, paid: b.index < boxesPaid(s) }));

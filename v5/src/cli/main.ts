@@ -21,7 +21,7 @@ import { SLOTS, deleteSlot, listSlots, readSlot, slotLine, writeSlot, type KV } 
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const DEFAULT_SAVE = resolve(ROOT, 'saves/cli.json');
-const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--save path]      start a seeded game (FT-036: Hard the default; Normal and Easy draw 75% / 50% of the needs' goods)
+const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--save path]      start a seeded game (FT-036: Hard the default; Normal and Easy draw 75% / 50% of the needs' goods and add +1 / +2 to the manpower limit)
        cli show [screen] [--json]            the open screen, or open a screen by name (jobs, needs …); --json: the whole state
        cli show ladder                       the Prestige ladder: rungs paid, Prestige held, the rungs ahead and the manpower each adds
        cli show research <building> · cli show research look <id>   a building's own upgrade screen (built or not: its build first), one node in full; the build menu is on the Base screen (show base)

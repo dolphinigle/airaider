@@ -12,8 +12,8 @@ export const needsMult = (s: Pick<GameState, 'difficulty'>): number => P.difficu
 export const difficultyName = (d: GameDifficulty): string => d.charAt(0).toUpperCase() + d.slice(1);
 /** A setting in words, for both UIs: "Normal: the needs use 75% of the goods". */
 export const difficultyLine = (d: GameDifficulty): string => {
-  const m = P.difficulty.needs[d] ?? 1;
-  return `${difficultyName(d)}: the needs use ${Math.round(m * 100)}% of their goods`;
+  const m = P.difficulty.needs[d] ?? 1, mp = P.difficulty.manpower[d] ?? 0;
+  return `${difficultyName(d)}: the needs use ${Math.round(m * 100)}% of their goods${mp ? `; +${mp} manpower limit` : ''}`; // D-1103 point 1212
 };
 /** The settings below the game's own: the only ones it can move to. */
 export const lowerDifficulties = (s: Pick<GameState, 'difficulty'>): GameDifficulty[] => DIFFICULTIES.slice(DIFFICULTIES.indexOf(difficultyOf(s)) + 1);

@@ -36,3 +36,16 @@ describe('difficulty setting', () => {
     expect(levelText('Food', 'vegetables', 1, easy)).not.toBe(levelText('Food', 'vegetables', 1, hard));
   });
 });
+
+describe('D-1103 point 1212: the difficulty adds to the manpower limit', () => {
+  it('Easy +2, Normal +1, Hard as before, at the start and after every rung (the ladder\'s "rises to" line too)', async () => {
+    const { manpowerLimit, limitAfter } = await import('../src/engine/base');
+    const hard = newGame({ seed: 3 }), base = manpowerLimit(hard);
+    expect(base).toBe(P.prestige.manpower.base);
+    expect(manpowerLimit(newGame({ seed: 3, difficulty: 'hard' }))).toBe(base);
+    expect(manpowerLimit(newGame({ seed: 3, difficulty: 'normal' }))).toBe(base + 1);
+    const easy = newGame({ seed: 3, difficulty: 'easy' });
+    expect(manpowerLimit(easy)).toBe(base + 2);
+    expect(limitAfter(3, easy)).toBeCloseTo(limitAfter(3, hard) + 2, 6);
+  });
+});

@@ -25,7 +25,7 @@ export const mpText = (x: number): string => String(Math.round(x * 100) / 100);
 /** What one more merc or thrall takes of the overall limit. */
 export const manpowerTake = (kind: ManKind): number => (kind === 'merc' ? 1 : P.base.thrallHousing);
 /** The overall limit with `rungs` rungs counted (default: the game's now, D-1076: the paid rungs the Prestige held still reaches). */
-export const manpowerLimit = (s: GameState, rungs = rungsHeld(s)): number => manpowerAt(rungs);
+export const manpowerLimit = (s: GameState, rungs = rungsHeld(s)): number => manpowerAt(rungs, s); // D-1103 point 1212: the difficulty's extra
 /** Manpower used: mercs + thrallHousing x thralls (captives in the pens take none). */
 export const manpowerUsed = (s: GameState): number => s.roster.mercs.length + P.base.thrallHousing * s.roster.thralls.length;
 /** Does one more merc (thrall) fit under the overall limit? (Nothing is blocked by it, D-0839: the warning and the auto-player read this.) */

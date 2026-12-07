@@ -459,6 +459,9 @@ export const P = {
     // point 975 (the designer: "for difficulties: easy is 50%, normal is 75, hard is 95%"): Hard draws 95%; the paper stays at 100%
     needs: { hard: 0.95, normal: 0.75, easy: 0.5 } as Record<string, number>,
     order: ['hard', 'normal', 'easy'] as string[], // hardest first: a setting can move only right
+    // D-1103 point 1212 (the designer: "for easy difficulty add +2 starting manpower. for normal add +1. for hard we stay at +0 as now"): added
+    // to the manpower limit (prestige.manpower.base) at every rung, so it holds all game; the paper's limit is Hard's
+    manpower: { hard: 0, normal: 1, easy: 2 } as Record<string, number>,
   },
   calendar: {
     yearWeeks: 12,           // D-0426 (Claude's proposal): a 12-week year

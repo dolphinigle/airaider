@@ -41,8 +41,9 @@ export const rungAt = (k: number): number => {
 /** D-0815: the manpower rung k adds to the limit, from the table (the last row's past it). */
 export const rungManpower = (k: number): number => { const t = P.prestige.ladder.rungs; return t[Math.min(k, t.length - 1)]![1]; };
 /** D-0815: the overall manpower limit with `rungs` rungs paid: P.prestige.manpower.base + each paid rung's manpower. */
-export function manpowerAt(rungs: number): number {
-  let x = P.prestige.manpower.base;
+/** The manpower limit with `rungs` paid; given the game, its difficulty's extra (D-1103 point 1212: Easy +2, Normal +1, Hard none). */
+export function manpowerAt(rungs: number, s?: Pick<GameState, 'difficulty'>): number {
+  let x = P.prestige.manpower.base + (s ? P.difficulty.manpower[s.difficulty ?? 'hard'] ?? 0 : 0);
   for (let k = 0; k < rungs; k++) x += rungManpower(k);
   return Math.round(x * 100) / 100;
 }
@@ -183,7 +184,7 @@ function claimBoxes(s: GameState, ev: GameEvent[], lines: string[], old: boolean
 }
 export interface RungView { at: number; reward: string; left: number; prize: boolean; manpower: number; limit: number } // D-0815: what it adds to the manpower limit, and the limit after it
 /** D-0815: the overall manpower limit once rung k (0-based) is paid. */
-export const limitAfter = (k: number): number => manpowerAt(k + 1);
+export const limitAfter = (k: number, s?: Pick<GameState, 'difficulty'>): number => manpowerAt(k + 1, s);
 /** D-0815: the words a rung's line carries beside its prize: "+0.4 manpower limit" (`manpower`: what the rung adds, RungView.manpower). */
 export const manpowerWords = (manpower: number): string => `+${Math.round(manpower * 100) / 100} manpower limit`;
 /**
@@ -191,13 +192,13 @@ export const manpowerWords = (manpower: number): string => `+${Math.round(manpow
  * bar and the header (both UIs) show what each pays.
  */
 export function nextRung(s: GameState): RungView & { held: number; next: RungView | null } {
-  const held = s.base.prestige.held, k = rungsPaid(s), view = (r: Rung): RungView => ({ at: r.at, reward: rungReward(r, true), left: Math.max(0, r.at - held), prize: r.prize, manpower: rungManpower(r.index), limit: limitAfter(r.index) });
+  const held = s.base.prestige.held, k = rungsPaid(s), view = (r: Rung): RungView => ({ at: r.at, reward: rungReward(r, true), left: Math.max(0, r.at - held), prize: r.prize, manpower: rungManpower(r.index), limit: limitAfter(r.index, s) });
   const r = rungFor(s, k);
   let j = k + 1;
   while (!r.prize && !rung(j).prize && j < k + 50) j++;
   // D-1099 point 4: a box rung before the next ladder rung is the goal shown (it adds no manpower)
   const b = boxRung(boxesPaid(s));
-  if (b && b.at < r.at) return { at: b.at, reward: b.text, left: Math.max(0, b.at - held), prize: false, manpower: 0, limit: manpowerAt(k), held, next: view(r) };
+  if (b && b.at < r.at) return { at: b.at, reward: b.text, left: Math.max(0, b.at - held), prize: false, manpower: 0, limit: manpowerAt(k, s), held, next: view(r) };
   return { ...view(r), held, next: r.prize ? null : view(rungFor(s, j)) };
 }
 
@@ -211,7 +212,7 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
   while (rungAt(k) <= p.held && k < RUNG_GUARD()) {
     const r = rungFor(s, k);
     let where = '', find: (() => void) | null = null;
-    const paid: RungPaid = { at: r.at, reward: rungReward(r), prize: r.prize, kind: r.kind, star: r.star, limit: limitAfter(k) }; // D-0593: the popup's display; D-0815: the new manpower limit
+    const paid: RungPaid = { at: r.at, reward: rungReward(r), prize: r.prize, kind: r.kind, star: r.star, limit: limitAfter(k, s) }; // D-0593: the popup's display; D-0815: the new manpower limit
     if (r.kind === 'box') {
       // D-1099 points 8, 25: opened on the spot, its contents to the base, its gold paid
       const box = openBox(s, r.star, r.worth ?? 0, { level: medianLevel(s), from: 'prestige' });
@@ -245,7 +246,7 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
     }
     if (r.decor) { s.base.hold.chest.push(r.decor); paid.decor = r.decor; paid.detail = `${paid.detail}; ${decorName(r.decor)} waits in the chest: place it in the hold`; } // D-1200
     (p.paidLog ??= [])[k] = { week: s.week, reward: rungReward(r) }; // the Ladder view's past rungs: the week and what it paid
-    const text = `Prestige ${r.at} reached: ${r.text}${where}${decorText(r)}. The manpower limit rises to ${Math.round(limitAfter(k) * 100) / 100}.`; // D-0815
+    const text = `Prestige ${r.at} reached: ${r.text}${where}${decorText(r)}. The manpower limit rises to ${Math.round(limitAfter(k, s) * 100) / 100}.`; // D-0815
     lines.push(text);
     ev.push({ t: 'prestige', held: p.held, inUse: 0, milestone: true, text, rung: paid });
     find?.();
