@@ -80,6 +80,7 @@ Sources: partner.steamgames.com docs on the Content Survey, Early Access, the ap
 - **D-0248:** a token pack sells at about twice its provider cost ($6 buys $3 of calls).
 - **D-0124, D-0209:** `gpt-6-luna` for text; play-time images on a cheap model.
 - **D-1103 point 722: GAMIFICATION of the UIs is a major key point of the real game.** The designer, verbatim: "(add the GAMIFICATION as a major key point in when making the real game)" "GAMIFICATION of uis". Every screen is a game surface, not a spreadsheet: icons and art over words, one key number, gauges and slots, drag and drop, juicy feedback on every action (a match glows, a level-up pops), roleplaying names, no jargon or raw tables, no hover-only facts. The prototype's screens are the floor, not the target.
+- **D-1103 point 1170: less text, everywhere (a v6 core concept).** The designer, verbatim: "pls add core concept to v6: less texts in general. e.g., instead of saying X upgraded, just put an up symbol. but yea its for when we build v6". A change, a state or a result is shown as a symbol on the thing it touches (an up arrow on the upgraded thing, not "X upgraded"); words only where a symbol cannot carry it. With point 722's gamification, every v6 screen is checked for sentences that a symbol could replace.
 
 ## Risks to watch
 
