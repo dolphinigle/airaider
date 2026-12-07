@@ -37,7 +37,7 @@ export function writes(D, C) {
     { path: 'base.slotCopyTiers', value: D.slotCopyTiers, cite: `D-1066, the designer: "actually for worker slot it should be T1 T1 T1 T2 T2 T3 T3 T4 T4 T5..." (T5 not made: T4, as the designer's "just put T4"): the tiers of the levels in base.cost.slotCopy` },
     { path: 'base.cost.slotCopy', value: D.cost.slotCopy, cite: `${doc('prices')}: D-1066 ("T1 early, T1 mid, T1 late, ..."): the key table's price at Lv ${D.slotCopyLevels.join(' / ')} ([WP of materials, gold], split as a tier's price)` },
     { path: 'base.tile.gateByTier', value: T.SKILL_GATE, cite: `${doc('misc')}: D-1167: a good's skill gate by its tier, the designer's (SKILL_GATE; D-1164's tier peaks replaced)` },
-    { path: 'base.tile.autoGold', value: D.priceGold[1], cite: `${doc('prices')}: one T2 purchase` },
+    // base.tile.autoGold: no longer derived (was one T2 purchase): the designer's prices for a building's own Auto tiles (100) and Auto tiles II (1000), D-1103 point 1224
     { path: 'base.cost.room', value: D.cost.room, cite: `${doc('manpower')}: D-1103 point 930 ("dorm prices go progressively up instead of on ladders", D-1066's way): room k (a hold slot of base.housing.beds) at the key table's price at the level the manpower row first passes its beds, Lv ${D.roomLevels.join(' / ')}, the last for every further room ([WP of materials, gold], split as a tier's price; x base.housing.price)` },
     // ---- Morale and Terror
     { path: 'morale.pointsPerWp', value: T.POINTS_PER_WP, cite: `${doc('morale')}: Morale and Terror ARE WP, shown x10: an item's points = 10 x the WP it draws, staff give 10 a WP split over the units served` },

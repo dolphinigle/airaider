@@ -42,7 +42,7 @@ Opened from the build menu, the building's card (🌳 Upgrades), a Base tile's �
 1. **The head:** the building's name, the Prestige free, the ◆ held here (its drawer holds Switch off and on, D-0307's Disable), and ⋯ to its card.
 2. **The hero:** the picture at its current step, the step's name and four pips (never "Tier"), the role line, who works it ("Server: Cooking" with who-can icons), the Dormitory's and Prison's limits, and the **one key number** on a gauge (D-0492: a need a merc, goods a week, the ◆ it holds, rooms or cells, a Quests building's own unit), with the picked buy's after as a hollow ghost and "<step>: full" under it.
 3. **The board: four step columns.** Each column's head is that step's picture (grey until owned) with its name, its gain chip ("+10%") and its price, or its gate ("after Long Tables"). Under it, the extras that step opens, as compact tiles: the thing's icon or the good's picture, its roleplaying name, one gain chip ("+12.4", "+1"), and one state mark. An unbuilt building's first column head is **Build** at its one price.
-4. **The gold levels:** coins under the columns (the good's picture, "Lv N" and "+10%"; a non-production building's one named coin). A production building also holds Auto tiles here (D-0549).
+4. **The gold levels:** coins under the columns (the good's picture, "Lv N" and "+10%"; a non-production building's one named coin). A production building also holds its own Auto tiles and Auto tiles II here (D-1103 point 1224).
 5. **The picked node's bar:** what it is (icon, name, where it sits, its state, the flavour line), what it does (its effect line from data, the materials of a good it opens, and the engine's before and after: the key number's gauge, the goods, the work, Morale a merc, mercs reaching their next level, ◆ held "counts at End week", ◆ free), and what it needs (the step before it, its gate, "no meat yet" with where the good comes from) with the button: the verb and its price ("Build ◆1 🪙16 🪵0.8", "Buy ◆3 🪙125 …"), or its reasons one a line in red ("Need 1 more ◆ free", "Need 0.8 more wood"), plus Buy & build or Buy & upgrade when only stall goods are short.
 
 The board opens with the first buy that can be made now picked (Build on an unbuilt building). After a buy the node flips, the next buy is picked, and a named step or a new building plays a short reveal card ("Your Mess Hall is now a Long Tables!"). It fits the game's window (1280 x 900) for every building, the largest tree (the Tailor's 37 nodes) included; a 1024 x 768 window may still scroll a little on the larger boards (the prototype may, ui-language.md section 11 rule 8). On a phone the columns pair up and the bar becomes a bottom sheet.
@@ -76,7 +76,7 @@ Every state is a mark plus an outline plus a colour, the same on every board, re
 
 ## Engine (read helpers; no number of their own)
 
-- `buildable(s)`: the buildings not built whose research parents stand or that the start researched; `buildPrice(s, b)`: the build's goods and gold plus, until researched, its research's Prestige; `buildGate(s, b)`: why it can't be built before its price. The one `build` command pays both and holds the Prestige in the building's entry (base/actions.ts). The `research` command is left for Auto tiles only.
+- `buildable(s)`: the buildings not built whose research parents stand or that the start researched; `buildPrice(s, b)`: the build's goods and gold plus, until researched, its research's Prestige; `buildGate(s, b)`: why it can't be built before its price. The one `build` command pays both and holds the Prestige in the building's entry (base/actions.ts). The `research` command builds nothing now (Auto tiles is each building's own `autoTiles` buy, D-1103 point 1224).
 - `buildMenu(s)`: the six sectors (`SECTORS`, `sectorOf`), each building's card in tree order (`after` the building it needs, its `depth`, its one price, its build choice, its gate or reasons, its door). `buildBuy(s, b)`: the Build node's state, chips, choice and reasons (week/research.ts).
 - `buildingTree(s, b)`: one building's board in rows (Build, each named step with its extras, the gold row), every node with its name, effect line, state, chips, choice id and gate; for a building not built too.
 - `previewBuy(s, node)`: the state stepped by the node's command on its building's own screen, the End-week projection read before and after (the UI does no maths).
@@ -85,7 +85,7 @@ Every state is a mark plus an outline plus a colour, the same on every board, re
 ## Choice ids (both UIs)
 
 - Base screen: `bd<n>` builds (its ledger place), `bd<n>buy` Buy & build, `rs<n>` opens a building's own screen (its research-tree place), built or not.
-- A building's own screen: `bd<n>` (unbuilt), `ru<n>n<k>` its tree's buys, `bo<n>g<k>` a good's gold level, `gb<n>` a building's gold level, `rsauto` Auto tiles (production), `dis<k>` / `en<k>` its Prestige switches, `card` its card.
+- A building's own screen: `bd<n>` (unbuilt), `ru<n>n<k>` its tree's buys, `bo<n>g<k>` a good's gold level, `gb<n>` a building's gold level, `at1` / `at2` its Auto tiles and Auto tiles II (production), `dis<k>` / `en<k>` its Prestige switches, `card` its card.
 - A building card, the Dormitory's and the Prison's grids: `research` opens its own screen.
 
 ## Text UI

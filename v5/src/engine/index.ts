@@ -82,8 +82,8 @@ export type { JobWho, AccessView } from './base';
 export { OPEN_SLOT, canOpen, cellKey, firstSlotFor, floorName, frontier, holdOrder, moveWhy, openPrice, parseCell, placeWhy, slotOf, span, stairClamp, walkSpan, type Cell } from './base'; // D-1200: the hold
 export { buildingOutput, healFee, healFeeText, freeCells, freeRooms, housingCap, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse } from './base';
 export {
-  SHORTAGE_RULE, LIFT_NODE, PORTIONS_NAME, TOGGLE_LIFT, SUPPLIES_NAME, nodeRecipes, recipeText, recipeViews, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, toggleUnits, toggleWork, goodLevel, levelCap, levelText, accessLock, accessView, goodAccess, hasAccess, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, placeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, buildGate, buildPrice, buildId, researchId, canWork, jobWho, whoRefused, whoRefusedText, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, topUpFor, projectDims,
-  researchCost, researchOpen, servedItems, shortOf, treeOf, unlockedGoods, NEED_OF, AUTO_NODE, BEDS_NODE, PLACE_NODE, hasPlaceNode, isPlaceNode, placeBuyName, placeName, placeShut, workJob, autoNodeCost, autoNodeReady, autoOn,
+  SHORTAGE_RULE, LIFT_NODE, PORTIONS_NAME, TOGGLE_LIFT, SUPPLIES_NAME, nodeRecipes, recipeText, recipeViews, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, toggleUnits, toggleWork, goodLevel, levelCap, levelText, accessLock, accessView, goodAccess, hasAccess, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, placeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, buildGate, buildPrice, buildId, researchId, canWork, jobWho, whoRefused, whoRefusedText, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, floorSteps, autoKeys, AUTO_WHAT, autoChoices, topUpFor, projectDims,
+  researchCost, researchOpen, servedItems, shortOf, treeOf, unlockedGoods, NEED_OF, AUTO_NODE, BEDS_NODE, PLACE_NODE, hasPlaceNode, isPlaceNode, placeBuyName, placeName, placeShut, workJob, autoNodeCost, autoNodeName, autoNodeReady, autoOn, autoKeyOn, autoLevel, autoFloor, autoPrio,
   boostCost, boostPct, boostMods, boostGoods, boostText, boostTotals, boostView, paybackText, nodeCost,
 } from './base';
 export type { BoostView, RecipeView } from './base';
@@ -146,7 +146,7 @@ export type { EndWeekGood, EndWeekLane, EndWeekSummary } from './week/summary';
 /** Which module applies each command tag. Exhaustive: a new tag fails typecheck until it is routed. */
 const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 'contracts' | 'inventory' | 'factions'> = {
   open: 'week', back: 'week', endWeek: 'week', continue: 'week', difficulty: 'week',
-  build: 'base', buy: 'base', buyAndUpgrade: 'base', boost: 'base', goldLevel: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', toggleLevel: 'base', level: 'base', innSeek: 'base', kinTick: 'base', kinScope: 'base', kinStrength: 'base', paint: 'base', buyTile: 'base', tileMode: 'base', assign: 'base', unassign: 'base',
+  build: 'base', buy: 'base', buyAndUpgrade: 'base', boost: 'base', goldLevel: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', toggleLevel: 'base', level: 'base', innSeek: 'base', kinTick: 'base', kinScope: 'base', kinStrength: 'base', paint: 'base', buyTile: 'base', tileMode: 'base', autoTiles: 'base', autoKey: 'base', autoFloor: 'base', autoPrio: 'base', assign: 'base', unassign: 'base',
   lesson: 'base', endLesson: 'base', access: 'base', accessMode: 'base', accessRecruits: 'base', giveRelic: 'base', takeRelic: 'base', bestFit: 'base', theme: 'base', makeUntil: 'base', openSlot: 'base', move: 'base', stair: 'base', decor: 'base',
   dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', toPens: 'roster', starUp: 'roster', edit: 'roster', epithet: 'roster', artDrawn: 'roster', artKeep: 'roster', lookWritten: 'roster',
   selectQuest: 'quest', squad: 'quest', packItem: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest',
@@ -157,7 +157,7 @@ const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 
   raceSearch: 'factions',
 };
 /** Commands that carry free text or come from the AI: never listed in choices(); their module checks them (v4's rename / aiText). */
-const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil', 'move', 'stair', 'decor', 'paint', 'buyGoods', 'edit', 'epithet', 'artDrawn', 'lookWritten', 'hunt', 'giveRelic', 'bestFit']); // hunt: D-1237, any skill mod at any star (the handler checks it; the Relic menu lists the relic's own star) // free text (D-1216's edits); the regenerate's art (D-1215); D-0324's make-until target, D-1200's room move, stair slide and decoration spot and D-0549's tile paint take any number (any slot, any spot, any tile, any good)
+const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil', 'autoFloor', 'move', 'stair', 'decor', 'paint', 'buyGoods', 'edit', 'epithet', 'artDrawn', 'lookWritten', 'hunt', 'giveRelic', 'bestFit']); // hunt: D-1237, any skill mod at any star (the handler checks it; the Relic menu lists the relic's own star) // free text (D-1216's edits); the regenerate's art (D-1215); D-0324's make-until target, D-1200's room move, stair slide and decoration spot and D-0549's tile paint take any number (any slot, any spot, any tile, any good)
 
 /** loop.md "The opening" (D-0298, D-0307, D-0309): the starting base, 3 starters (2 fighters), gold and goods, the first board. */
 export function newGame(opts: NewGameOpts): GameState {

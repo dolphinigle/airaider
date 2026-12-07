@@ -86,10 +86,17 @@ export function boostMods(_s: GameState, b: BuildingState): Record<string, numbe
   return Object.fromEntries(Object.entries(b.boosts ?? {}).map(([g, n]) => [g, P.base.goldBranch.pct * n]));
 }
 
-/** D-0549: the Auto tiles research is offered once any production building stands at tier 2 (and is not bought yet). */
-export const autoNodeReady = (s: GameState): boolean => !s.base.autoTiles && Object.values(s.base.buildings).some(b => isProduction(b.name) && b.tier >= 2);
-/** Does the Auto planner paint this building's tiles this week (its switch on, the research bought)? */
-export const autoOn = (s: GameState, b: BuildingState): boolean => !!s.base.autoTiles && !!b.auto;
+/** D-1103 point 1224: the building's own Auto tiles upgrades bought (0 none, 1 Auto tiles, 2 Auto tiles II). */
+export const autoLevel = (b: BuildingState | undefined): number => (b && isProduction(b.name) ? b.autoLv ?? 0 : 0);
+/** ... is its next one (`level`) open: the one before it bought and the building at that upgrade's tier (2, then 4)? */
+export const autoNodeReady = (b: BuildingState, level: number): boolean => autoLevel(b) === level - 1 && level <= P.base.tile.autoTier.length && b.tier >= P.base.tile.autoTier[level - 1]!;
+/** Does the Auto planner paint this building's tiles this week (its switch on, its own Auto tiles bought)? */
+export const autoOn = (_s: GameState, b: BuildingState): boolean => autoLevel(b) >= 1 && !!b.auto;
+/** D-1103 point 1224: is a recipe tile (a tile key) checked for this building's Auto planner (absent from autoOff: checked)? Manual paint ignores it. */
+export const autoKeyOn = (b: BuildingState, key: string): boolean => !(b.autoOff ?? []).includes(key);
+/** ... a good's lower limit (0: none) and priority (1 to autoPrioMax) for Auto, read only with Auto tiles II. */
+export const autoFloor = (b: BuildingState, g: string): number => (autoLevel(b) >= 2 ? b.floors?.[g] ?? 0 : 0);
+export const autoPrio = (b: BuildingState, g: string): number => (autoLevel(b) >= 2 ? b.prio?.[g] ?? 1 : 1);
 /** D-1143: what a bought tile starts as on Auto, in words (the stored copy of the last tile is repainted by the planner this week). */
 export const AUTO_NEXT = 'the Auto planner\'s pick (lowest stock first)';
 
@@ -181,18 +188,23 @@ export function planTiles(s: GameState, b: BuildingState, x: PlanInput): TilePla
  * worker with work left), and its work is spent as planTiles would; a tile past the work, or with no good that can work, keeps its
  * paint. D-0871: the good's recipe tile whose inputs are in stock, the cheaper first (keysCheapFirst). `goods`: the goods it may pick
  * (the building's unlocked goods by default; the auto-player passes the ones it wants). `reach`: the tiles the work reaches.
+ * D-1103 point 1224: never a recipe tile unchecked here (b.autoOff; a tile it leaves holding one is emptied, so no tile makes it); with
+ * Auto tiles II, the goods below their lower limit go first, the highest priority first (then the lowest stock).
  */
 export function autoPaint(s: GameState, b: BuildingState, x: Omit<PlanInput, 'goods'> & { goods?: string[] }): { tiles: (string | null)[]; reach: number } {
   const unlocked = unlockedGoods(s, b), goods = (x.goods ?? unlocked).filter(g => unlocked.includes(g) && !haltsGood(s, b.name, g));
+  const keep = (cur: string | null): string | null => (cur && !autoKeyOn(b, cur) ? null : cur);
   const targets = b.targets ?? {}, stock: Record<string, number> = { ...s.stock }, ws = pool(x.workers);
   let reach = 0, rest = x.workers.reduce((a, w) => a + w.power, 0); // the running sum as D-0549 kept it (the same floats with no gate)
   const leftFor = (g: string): number => { const able = ws.filter(o => meetsGate(o.w, tileGate(b.name, g))); return able.length === ws.length ? rest : able.reduce((a, o) => a + o.left, 0); };
-  const keyFor = (g: string): string | undefined => keysCheapFirst(b.name, g).find(k => (tileRecipe(b.name, k) ?? []).every(i => (stock[i] ?? 0) > EPS));
+  const keyFor = (g: string): string | undefined => keysCheapFirst(b.name, g).find(k => autoKeyOn(b, k) && (tileRecipe(b.name, k) ?? []).every(i => (stock[i] ?? 0) > EPS));
+  const low = (g: string): boolean => (stock[g] ?? 0) < autoFloor(b, g) - EPS;
   const tiles = b.tiles.map(cur => {
-    if (rest <= EPS) return cur;
+    if (rest <= EPS) return keep(cur);
     const ok = goods.filter(g => (targets[g] == null || (stock[g] ?? 0) < targets[g]! - EPS) && !!keyFor(g) && leftFor(g) > EPS);
-    const g = ok.sort((p, q) => (stock[p] ?? 0) - (stock[q] ?? 0))[0];
-    if (!g) return cur;
+    const urgent = ok.filter(low), pick = urgent.length ? urgent : ok;
+    const g = pick.sort((p, q) => (urgent.length ? autoPrio(b, q) - autoPrio(b, p) : 0) || (stock[p] ?? 0) - (stock[q] ?? 0))[0];
+    if (!g) return keep(cur);
     reach++;
     const key = keyFor(g)!, recipe = tileRecipe(b.name, key) ?? [];
     const pf = tileYield(g, x.eff, x.boost?.[g], recipe), tgt = targets[g];

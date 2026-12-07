@@ -39,13 +39,13 @@ const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--save
                                              (about 1 minute, $0.02; the first redraw draws the sprites too, about $0.06); lookonly = a new written look into the card's look lines, no picture
                                              (about $0.002); sprites = new poses and sprites on the same look and splash (about 2 minutes, $0.04); splash = the splash and faces from the written look, edits included
        cli art <unit> new|old                keep the redrawn art or the old art (a unit: its roster number m1, a thrall's th1, a captive's id, or its name)
-       cli target <building> <good> <n|off>  make a good until n in stock (quote a building name with spaces)
+       cli target <building> <good> <n|off>  make a good until n in stock, its limit (Manual and Auto tiles; quote a building name with spaces)
        cli buy <good|w<n>> <n>               buy n units of a good on the Market's stall (any amount)
        cli open <col> <floor>                open a slot in the hold (dig below ground, frame above; gold by floor; columns 1-5, floor 0 the ground)
        cli move <col>,<floor> <col>,<floor>  move a room to an open slot, or swap it with the room there (free; Farm and Pasture ground only, Mine below)
        cli stair <floor> <col>               slide the stair from that floor up to the column (flavour only)
        cli decor <n> <floor> <col> | chest   place or move decoration n on a floor's walkway (ground: columns 0-6, the dirt walk too), or put it in the chest
-       cli tile <building> <n|a-b|all> <good|recipe key|none>   paint tiles (free; a good with several recipes is painted by one key, "oil/fish": the card lists them) · cli tile buy <building>   buy the next tile · cli tile auto <building> on|off   the Auto planner (once researched)
+       cli tile <building> <n|a-b|all> <good|recipe key|none>   paint tiles (free; a good with several recipes is painted by one key, "oil/fish": the card lists them) · cli tile buy <building>   buy the next tile · cli tile auto <building> on|off   the Auto planner (once its own Auto tiles is bought) · cli tile key <building> <recipe key> on|off   check a recipe tile for Auto · cli tile floor <building> <good> <n|off> · cli tile prio <building> <good> <1-3>   a good's lower limit and priority (Auto tiles II)
        cli inv [n]                           the Inventory (consumables, rarest first); n opens one: its targets, lit or dimmed with the reason, and the odds
        cli use <n> on <k>                    use consumable n of \`inv\` on its target k (as listed by \`inv n\`)
        cli slots [save <n> [name...] [yes] | load <n> | del <n> [yes]]   the save slots (FT-060, the GUI's): list them, save the game to slot n (yes: overwrite),
@@ -280,6 +280,10 @@ async function main(): Promise<void> {
       s = load(path);
       const cmds: Command[] = [];
       if (rest[0] === 'buy') cmds.push({ t: 'buyTile', building: rest[1] ?? '' });
+      // D-1103 point 1224: check or uncheck a recipe tile for Auto (Auto tiles); a good's lower limit and priority (Auto tiles II)
+      else if (rest[0] === 'key') cmds.push({ t: 'autoKey', building: rest[1] ?? '', key: rest[2] ?? '', on: rest[3] !== 'off' });
+      else if (rest[0] === 'floor') cmds.push({ t: 'autoFloor', building: rest[1] ?? '', good: rest[2] ?? '', n: rest[3] === 'off' ? 0 : Number(rest[3]) });
+      else if (rest[0] === 'prio') cmds.push({ t: 'autoPrio', building: rest[1] ?? '', good: rest[2] ?? '', n: Number(rest[3]) });
       else if (rest[0] === 'auto') cmds.push({ t: 'tileMode', building: rest[1] ?? '', auto: rest[2] !== 'off' });
       else {
         const [building, which, good] = rest, b = s.base.buildings[building ?? ''];

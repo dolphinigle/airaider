@@ -5,9 +5,10 @@ const LEDGER_GOODS = LEDGER.goods;
 // D-0549: production tiles. The plan (tiles.ts planTiles: grid order, a WP a tile, the last part-worked, skipped tiles pass the work on,
 // shared inputs, winter), the prices (tiles and worker slots compound), buyTile and paint, and the plan the week runs.
 import { describe, expect, it } from 'vitest';
-import { P, choices, newGame, nodeCost, step, tileView, treeOf } from '../src/engine';
+import { P, buildingTree, choices, newGame, nodeCost, step, tileView, treeOf, unlockedGoods } from '../src/engine';
 import { applyBaseCommand, autoPaint, inputUnits, makeBuilding, planTiles, runHomeWork, tilePrice, tileTotals, tileYield, unitWork } from '../src/engine/base';
-import type { BaseCommand, GameEvent, GameState } from '../src/engine/types';
+import type { BaseCommand, Choice, GameEvent, GameState } from '../src/engine/types';
+import { renderScreen, textChoices } from '../src/cli/screen';
 
 /** A planning game with plenty of gold, the stock as given, and a Kitchen with gruel, juice and bread unlocked (tier 3). */
 function game(stock: Record<string, number> = {}): GameState {
@@ -152,33 +153,117 @@ describe('D-0549: the Auto planner (lowest stock first until the target)', () =>
   });
 });
 
-describe('D-0549: Auto tiles, a paid Research node', () => {
-  /** A game with the Library (Research opens with it). */
-  function lib(): GameState {
-    const s = game({ wood: 50, clay: 50, water: 0 }); // D-1136: the Library pays wood and clay (the Halls line)
-    run(s, { t: 'build', building: 'Library' });
-    s.base.prestige.held = 100;
+describe('D-1103 point 1224: each production building\'s own Auto tiles (T2: switch and recipe checklist) and Auto tiles II (T4: lower limits, priorities)', () => {
+  /** A Pasture making wool from vegetables or grain (the designer's example), and the Work Yard, both on this game. */
+  function pasture(stock: Record<string, number> = {}): GameState {
+    const s = game(stock), p = makeBuilding('Pasture');
+    for (const id of ['t2', 't3', 'yield:wool', 'yield:milk']) p.nodes[id] = 1;
+    p.tier = 3;
+    s.base.buildings.Pasture = p;
     return s;
   }
-  it('is offered only once a production building stands at step 2, for gold only (no Prestige entry)', () => {
-    const s = lib(), at = { ...s, screen: { name: 'research' as const, id: 'Kitchen', from: 'base' as const } }; // D-1192: on a production building's own screen
-    expect(choices(at).some(c => c.id === 'rsauto')).toBe(false);
-    s.base.buildings.Kitchen!.tier = 2;
-    const c = choices({ ...at, base: s.base }).find(x => x.id === 'rsauto')!;
-    expect(c.preview).toMatchObject({ gold: P.base.tile.autoGold, prestige: 0 });
+  it('opens Auto tiles at the building\'s tier 2 for 100 gold and Auto tiles II at its tier 4 for 1000, gold only, that building only', () => {
+    const s = game(), b = s.base.buildings['Work Yard']!, at = { ...s, screen: { name: 'research' as const, id: 'Work Yard', from: 'base' as const } };
+    expect(P.base.tile.autoGold).toEqual([100, 1000]);
+    b.tier = 1;
+    expect(choices(at).some(c => c.cmd.t === 'autoTiles')).toBe(false);
+    expect(failed(run(s, { t: 'autoTiles', building: 'Work Yard', level: 1 }))).toBe(true);
+    b.tier = 2;
+    const c1 = choices({ ...at, base: s.base }).find(c => c.id === 'at1')!;
+    expect(c1.preview).toMatchObject({ gold: 100, prestige: 0 });
     const gold = s.gold, entries = s.base.prestige.entries.length;
-    expect(failed(run(s, c.cmd as BaseCommand))).toBe(false);
-    expect(s.base.autoTiles).toBe(true);
-    expect(s.gold).toBe(gold - P.base.tile.autoGold);
+    expect(failed(run(s, c1.cmd as BaseCommand))).toBe(false);
+    expect(b.autoLv).toBe(1);
+    expect(s.gold).toBe(gold - 100);
     expect(s.base.prestige.entries).toHaveLength(entries);
-    expect(choices({ ...at, base: s.base, gold: s.gold }).some(x => x.id === 'rsauto')).toBe(false); // once
+    expect(s.base.buildings.Kitchen!.autoLv).toBeUndefined(); // its own: the Kitchen has none
+    expect(choices({ ...at, base: s.base, gold: s.gold }).some(c => c.cmd.t === 'autoTiles')).toBe(false); // II waits for tier 4
+    b.tier = 4; s.gold = 5000;
+    const c2 = choices({ ...at, base: s.base, gold: s.gold }).find(c => c.id === 'at2')!;
+    expect(c2.preview).toMatchObject({ gold: 1000 });
+    expect(failed(run(s, c2.cmd as BaseCommand))).toBe(false);
+    expect(b.autoLv).toBe(2);
+    const t = buildingTree(s, 'Work Yard').gold.filter(n => n.key.startsWith('auto'));
+    expect(t.map(n => [n.name, n.state])).toEqual([['Auto tiles', 'owned'], ['Auto tiles II', 'owned']]);
+  });
+  it('lists the switch and the recipe checklist with Auto tiles, the lower limits and priorities with Auto tiles II', () => {
+    const s = pasture(), p = s.base.buildings.Pasture!;
+    s.screen = { name: 'building', id: 'Pasture' };
+    const of = (t: string): Choice[] => choices(s).filter(c => c.cmd.t === t);
+    expect(of('tileMode').length + of('autoKey').length + of('autoFloor').length + of('autoPrio').length).toBe(0);
+    p.autoLv = 1;
+    expect(of('tileMode')).toHaveLength(1);
+    expect(of('autoKey').map(c => (c.cmd as { key: string }).key)).toEqual(expect.arrayContaining(['wool/vegetables', 'wool/grain']));
+    expect(of('autoFloor').length + of('autoPrio').length).toBe(0);
+    const ak = of('autoKey').find(c => (c.cmd as { key: string }).key === 'wool/grain')!;
+    expect(ak.cmd).toMatchObject({ on: false });
+    expect(step(s, ak.cmd).events.some(e => e.t === 'error')).toBe(false);
+    expect(failed(run(s, ak.cmd as BaseCommand))).toBe(false);
+    expect(p.autoOff).toEqual(['wool/grain']);
+    expect(failed(run(s, { t: 'autoFloor', building: 'Pasture', good: 'wool', n: 10 }))).toBe(true); // II not bought
+    p.autoLv = 2;
+    const lo = of('autoFloor').find(c => c.id.match(/^lo\d+$/) && (c.cmd as { good: string }).good === 'wool')!;
+    expect(failed(run(s, lo.cmd as BaseCommand))).toBe(false);
+    expect(p.floors!.wool).toBe((lo.cmd as { n: number }).n);
+    expect(of('autoFloor').some(c => /d$/.test(c.id) && (c.cmd as { good: string }).good === 'wool')).toBe(true);
+    for (const n of [2, 3, 1]) { // the priority cycles 1 → 2 → 3 → 1
+      const pr = of('autoPrio').find(c => (c.cmd as { good: string }).good === 'wool')!;
+      expect(pr.cmd).toMatchObject({ n });
+      run(s, pr.cmd as BaseCommand);
+    }
+    expect(failed(run(s, { t: 'autoFloor', building: 'Pasture', good: 'wool', n: 37 }))).toBe(false); // any number: outside choices
+    expect(p.floors!.wool).toBe(37);
+    expect(failed(run(s, { t: 'autoPrio', building: 'Pasture', good: 'wool', n: 4 }))).toBe(true);
+  });
+  it('never paints an unchecked recipe tile (and empties a tile left holding one); Manual paint is unaffected', () => {
+    const s = pasture({ vegetables: 0, grain: 50 }), p = s.base.buildings.Pasture!;
+    p.autoLv = 1;
+    p.tiles = ['wool/grain', 'wool/grain'];
+    const W1 = W(2);
+    expect(autoPaint(s, p, { workers: W1, eff: 1, goods: ['wool'] }).tiles).toEqual(['wool/grain', 'wool/grain']); // vegetables out: grain's recipe
+    p.autoOff = ['wool/grain'];
+    expect(autoPaint(s, p, { workers: W1, eff: 1, goods: ['wool'] }).tiles).toEqual([null, null]); // wool only from vegetables, and none in stock
+    s.stock.vegetables = 50;
+    expect(autoPaint(s, p, { workers: W1, eff: 1, goods: ['wool'] }).tiles).toEqual(['wool/vegetables', 'wool/vegetables']);
+    expect(planTiles(s, p, { goods: ['wool/grain'], workers: W(1), eff: 1 }).tiles[0]!.state).toBe('worked'); // Manual: the paint works
+  });
+  it('with Auto tiles II paints a good below its lower limit first, the higher priority first, then the lowest stock', () => {
+    const tw = tileYield('wood', 1), tr = tileYield('water', 1);
+    const s = game({ wood: 1 * tw, water: 4 * tr, clay: 3 * tw }), b = s.base.buildings['Work Yard']!;
+    b.nodes['yield:water'] = 1; b.nodes['yield:clay'] = 1;
+    b.tiles = [null, null];
+    const goods = ['wood', 'water', 'clay'].filter(g => unlockedGoods(s, b).includes(g));
+    expect(goods).toContain('water');
+    b.autoLv = 2;
+    expect(autoPaint(s, b, { workers: W(2), eff: 1, goods }).tiles[0]).toBe('wood'); // no limits: the lowest stock
+    b.floors = { water: 10 * tr };
+    expect(autoPaint(s, b, { workers: W(2), eff: 1, goods }).tiles).toEqual(['water', 'water']); // water below its limit first, though wood is lower
+    if (goods.includes('clay')) {
+      b.floors = { water: 10 * tr, clay: 10 * tw }; b.prio = { clay: 3 };
+      expect(autoPaint(s, b, { workers: W(2), eff: 1, goods }).tiles[0]).toBe('clay'); // both below: the higher priority
+    }
+    b.autoLv = 1; // the limits wait for Auto tiles II
+    expect(autoPaint(s, b, { workers: W(2), eff: 1, goods }).tiles[0]).toBe('wood');
+  });
+  it('the text card prints the upgrades, the checklist, the limits and priorities with their ids', () => {
+    const s = pasture(), p = s.base.buildings.Pasture!;
+    s.screen = { name: 'building', id: 'Pasture' };
+    p.tier = 2; p.autoLv = undefined;
+    let out = renderScreen(s, textChoices(s));
+    expect(out).toMatch(/Auto tiles not bought · Auto tiles II not bought · Buy Auto tiles at Pasture \(100 g\): .* \[at1\]/);
+    p.autoLv = 2; p.autoOff = ['wool/grain']; p.floors = { wool: 20 }; p.prio = { wool: 3 };
+    out = renderScreen(s, textChoices(s));
+    expect(out).toMatch(/\[x\] wool ← vegetables \[ak\d+ unchecks\]/);
+    expect(out).toMatch(/\[ \] wool ← grain \[ak\d+ checks\]/);
+    expect(out).toMatch(/wool: stock 0 · lower limit 20 · priority 3 · make until none \[mk\d+ until \d+ · lo\d+ lower limit \d+ · lo\d+d lower limit \d+|none · pr\d+ priority 1\]/);
+    expect(out).toContain('tile prio "Pasture" <good> <1-3>');
   });
   it('gives each production building a Manual/Auto switch; on Auto the planner paints and the paint stays on the tiles', () => {
-    const s = lib(), b = s.base.buildings['Work Yard']!;
+    const s = game({ wood: 50, clay: 50, water: 0 }), b = s.base.buildings['Work Yard']!;
     s.screen = { name: 'building', id: 'Work Yard' };
-    expect(choices(s).some(c => c.cmd.t === 'tileMode')).toBe(false); // Manual only before the research
+    expect(choices(s).some(c => c.cmd.t === 'tileMode')).toBe(false); // Manual only before its own Auto tiles
     expect(failed(run(s, { t: 'tileMode', building: 'Work Yard', auto: true }))).toBe(true);
-    s.base.autoTiles = true;
+    b.autoLv = 1;
     b.nodes['yield:water'] = 1;
     b.tiles = ['wood', 'wood', 'wood'];
     b.jobs[0]!.workers = [s.roster.mercs[0]!.id];

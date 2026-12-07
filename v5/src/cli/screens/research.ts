@@ -4,7 +4,7 @@
 //                       door to its own upgrade screen (rs<n>)
 //   research screen     one building (s.screen.id): Build (until built), each named step with its extras, the gold row, the
 //                       Prestige it holds with switch off / on; `show research look <id>` shows one node in full
-// Every buy is a listed choice with the GUI's id (bd ru bo gb rsauto dis en); `do <id>` buys it.
+// Every buy is a listed choice with the GUI's id (bd ru bo gb at dis en); `do <id>` buys it.
 
 import type { GameState } from '../../engine/types';
 import {

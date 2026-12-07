@@ -37,8 +37,12 @@ export interface BuildingState {
   toggles: Record<string, boolean>; // owned toggles (by toggle name) → on/off; a need or dread good is a toggle too (D-0300)
   toggleLevels?: Record<string, number>; // D-1023: an output toggle's step as the player set it on its -/+ bar (a tier, 2-4; absent: its own tier); wp.ts toggleLevel reads it under the cap
   tiles: (string | null)[]; // D-0549: a production building's tiles in grid order, each painted with one tile key (D-0871: one recipe; tiles.ts tileKey: the good, or "oil/fish" where it has several recipes here) or empty (null); [] for every other building
-  auto?: boolean;          // D-0549: the Auto switch (once the Auto tiles research is bought): the planner paints the tiles itself, lowest stock first until the make-until target (tiles.ts autoPaint)
+  auto?: boolean;          // D-0549: the Auto switch (D-1103 point 1224: once its own Auto tiles is bought): the planner paints the tiles itself, lowest stock first until the make-until target (tiles.ts autoPaint)
+  autoLv?: number;         // D-1103 point 1224: its own Auto tiles upgrades bought: 1 Auto tiles (the switch, the recipe checklist), 2 Auto tiles II (lower limits, priorities); absent: none
   targets?: Record<string, number>; // D-0324: make-until targets by good; a ticked good at or over its target is not made (absent: none)
+  autoOff?: string[];      // D-1103 point 1224: the tile keys (recipes, tiles.ts tileKey) unchecked for the Auto planner here: autoPaint never paints them (Manual paint unaffected; absent: none)
+  floors?: Record<string, number>; // D-1103 point 1224 (Auto tiles II): each good's lower limit: below it the good is painted first, the higher priority first (absent or 0: none)
+  prio?: Record<string, number>;   // ... each good's priority among the goods below their lower limits, 1 (absent) to P.base.tile.autoPrioMax
   boosts?: Record<string, number>;  // D-0453, D-0549, D-1018: production gold levels bought here, by good → levels (endless; gold only); tiles.ts boostMods
   seek?: string;           // D-0669, D-0690, D-0939: the Inn and (D-1068) the Captive Market: the skill its Wanted notice names (every Unknown it brings leans to it); absent: off
   kin?: KinNotice;         // D-1068: the Inn and the Captive Market: what its Kin notice ticks (absent: nothing ticked)
@@ -151,7 +155,6 @@ export interface BaseState {
   hold: HoldState;         // D-1193: the slots the buildings stand in
   lessons: Lesson[];       // the Training Ground's programs, one per student (D-0405)
   research: string[];      // buildings unlocked by research, start nodes included (D-0307); the Library is unlocked, unbuilt
-  autoTiles?: boolean;     // D-0549: the one Auto tiles research (gold only): each production building gets its Manual/Auto switch
   prestige: PrestigeState;
   noAccess: Record<string, string[]>; // unit id → goods switched off for it (default: every served good, base.md Open details)
   /** D-1189 (D-1103 points 773-774): each good's who-draws-it mode, keyed `mercs|good` or `thralls|good` (absent: everyone, new recruits
@@ -203,6 +206,10 @@ export type BaseCommand =
   | { t: 'paint'; building: string; tile: number; good: string | null } // D-0549: paint a tile (0-based) with a tile key (D-0871: the good, or "oil/fish" for one of its recipes), or empty it (null); free in the plan phase, outside choices (any tile, any key: checked by base)
   | { t: 'buyTile'; building: string }                          // D-0549: one more tile, gold only, copying the last tile's good
   | { t: 'tileMode'; building: string; auto: boolean }           // D-0549: a building's Manual/Auto switch, once the Auto tiles research is bought
+  | { t: 'autoTiles'; building: string; level: number }        // D-1103 point 1224: buy the building's own Auto tiles (level 1, at its tier 2) or Auto tiles II (level 2, at its tier 4), gold only
+  | { t: 'autoKey'; building: string; key: string; on: boolean } // D-1103 point 1224 (Auto tiles): check or uncheck one recipe tile for the Auto planner
+  | { t: 'autoFloor'; building: string; good: string; n: number } // ... (Auto tiles II): a good's lower limit (0: none); any n: outside choices
+  | { t: 'autoPrio'; building: string; good: string; n: number }  // ... (Auto tiles II): a good's priority, 1 to P.base.tile.autoPrioMax
   | { t: 'makeUntil'; building: string; good: string; n: number | null } // D-0324: make until n in stock (null clears); any n: outside choices
   | { t: 'openSlot'; col: number; floor: number }                // D-1200: dig (below ground) or frame (above) a slot, gold by its floor; a listed choice
   | { t: 'move'; from: string; to: string }                      // D-1200: a building's slot to another open slot or a building's (they swap); free, outside choices

@@ -7,10 +7,10 @@
 
 import { useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
-import { EMBASSY, buildingFlows, embassyView, favourKey, type EmbassyRow, type FactionDef } from '../../engine/index';
+import { EMBASSY, autoLevel, buildingFlows, tileView, embassyView, favourKey, type EmbassyRow, type FactionDef } from '../../engine/index';
 import { raceLabel } from '../../engine/data';
 import { Gauge, Panel, Stepper, num } from '../kit';
-import { TileGrid } from './Tiles';
+import { KeyCheck, TileGrid } from './Tiles';
 import type { ScreenProps } from './props';
 import './embassy.css';
 
@@ -74,7 +74,7 @@ function Lane({ icon, name, l }: { icon: string; name: string; l: EmbassyRow['gi
 }
 
 /** The picked faction's ladder, its danger lines, its lanes and blueprints, and its make-until target. */
-function Ladder({ b, r, dangers, cs, send }: { b: BuildingState; r: EmbassyRow; dangers: string[]; cs: Choice[]; send: Send }) {
+function Ladder({ s, b, r, dangers, cs, send }: { s: GameState; b: BuildingState; r: EmbassyRow; dangers: string[]; cs: Choice[]; send: Send }) {
   const good = favourKey(r.def), target = b.targets?.[good] ?? null;
   const up = cs.find(c => c.cmd.t === 'makeUntil' && c.cmd.good === good && c.cmd.n != null);
   const set = (n: number): void => { if (n >= 0) send({ id: 'makeUntil', label: `Make ${good} until ${n}`, cmd: { t: 'makeUntil', building: b.name, good, n } }); };
@@ -110,6 +110,7 @@ function Ladder({ b, r, dangers, cs, send }: { b: BuildingState; r: EmbassyRow; 
           {r.blueprints.map(x => <span key={x}>{x}</span>)}
           <span className="em-target"><b>{r.tiles} tile{r.tiles === 1 ? '' : 's'} lobby them</b> · on Auto, until
             <Stepper value={target ?? '–'} minusC={down} plusC={up} send={send} onEdit={set} tip={['Lobby until', target != null ? `${target}` : 'no target', 'Auto paints its tiles until favour reaches it']} />
+            {(() => { const k = autoLevel(b) >= 1 ? tileView(s, b.name)?.picks.find(x => x.good === good) : undefined; return k ? <KeyCheck b={b} k={k} many={false} cs={cs} send={send} /> : null; })()}{/* D-1103 point 1224: this faction's tile checked for Auto */}
           </span>
         </div>
       </div>
@@ -126,7 +127,7 @@ export function EmbassyFloor({ s, b, cs, send }: { s: GameState; b: BuildingStat
       <TileGrid s={s} b={b} cs={cs} send={send} cols={3}
         side={<Rows rows={e.rows} gain={e.gain} envoys={e.envoys} pick={setSel} sel={r.def.id} />}
         under={<div className="em-rules" data-testid="embassy-rules"><b>How favour moves</b><ul>{e.rules.map(x => <li key={x}>{x}</li>)}</ul></div>} />
-      <Ladder b={b} r={r} dangers={e.dangers} cs={cs} send={send} />
+      <Ladder s={s} b={b} r={r} dangers={e.dangers} cs={cs} send={send} />
     </div>
   );
 }

@@ -35,7 +35,7 @@ import {
   rungsPaid, unitStar, unitWorth, RELIQUARY, relicHolders, relicMenuOpen, relicOf, relicPower, relicModFits, orbBlock, isOrb,
   PIT, bestBase, pensOpen,
   FOOD_GOODS, isHalt, marketMult, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, rationUnlocked, goodValue,
-  shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
+  shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, autoLevel, autoNodeCost, autoNodeReady,
   healFee, dealtStar, injuryFee, itemGold, innSeekOpen, INN_SEEK_NODE, PLACE_NODE, placeShut, manpowerLimit, manpowerTake, manpowerUsed, workingIds, workingManpower, TORTURE,
   supported, xpBar, defianceOf, defianceSum, mastersAtWork, convertForecast, convertLesson, convertSkill, convertTrainer, manpowerOver,
 } from '../engine/index';
@@ -1943,11 +1943,13 @@ function paintAct(s: GameState): Act | null {
   }
   return tileAct(s) ?? targetsAct(s);
 }
-/** D-0549: buy the Auto tiles research once it is offered and the gold is spare (past the reserve and the ration base's), then switch every production building to Auto. */
+/** D-0549, D-1103 point 1224: buy a production building's own Auto tiles once it is open and the gold is spare (past the reserve and the ration base's), then switch it to Auto. */
 function autoAct(s: GameState): Act | null {
-  if (autoNodeReady(s) && s.gold - autoNodeCost().gold >= goldReserve(s) + rationBaseGold(s)) { const a = listed(s, upgradesOf(Object.keys(s.base.buildings).find(isProd) ?? ''), { t: 'research', building: AUTO_NODE }); if (a) return a; }
-  if (!s.base.autoTiles) return null;
-  for (const b of Object.values(s.base.buildings)) if (b.tiles.length && !b.auto) { const a = listed(s, { screen: 'building', id: b.name }, { t: 'tileMode', building: b.name, auto: true }); if (a) return a; }
+  for (const b of Object.values(s.base.buildings)) {
+    if (!b.tiles.length) continue;
+    if (autoNodeReady(b, 1) && s.gold - autoNodeCost(1).gold >= goldReserve(s) + rationBaseGold(s)) { const a = listed(s, upgradesOf(b.name), { t: 'autoTiles', building: b.name, level: 1 }); if (a) return a; }
+    if (autoLevel(b) >= 1 && !b.auto) { const a = listed(s, { screen: 'building', id: b.name }, { t: 'tileMode', building: b.name, auto: true }); if (a) return a; }
+  }
   return null;
 }
 /** D-0549: buy a tile (in place, on the building card) where 0.5 WP or more goes unused this week and the bought tile would take work, keeping the gold reserve and the ration base's gold. */

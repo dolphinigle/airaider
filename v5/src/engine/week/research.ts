@@ -12,12 +12,12 @@ import { T5_NODE } from '../factions/keys';
 import { P } from '../params';
 import { BUILDINGS, GOODS, JOBS, type JobDef, NEEDS, NEED_GLYPH, RESEARCH, RESEARCH_NODES, RESOURCE_GLYPH, goodGlyph, needName, parentsMet } from '../data';
 import { BUILDING_NAMES_DATA, type BuildingNames } from '../data/names';
-import { autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../base/tiles';
+import { autoLevel, autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../base/tiles';
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, jobWho, materialUnits, prestigeCovers, prestigeFree, shortOf } from '../base/rules';
-import { ROOM_NODE, boostId, boostView, buildGate, buildId, buildPrice, buyId, goldLevelId, goldLevelView, firstPrestigeText, libraryOpen, nodeState, researchId, roomBuyText, topUpFor } from '../base/actions';
+import { AUTO_WHAT, ROOM_NODE, boostId, boostView, buildGate, buildId, buildPrice, buyId, goldLevelId, goldLevelView, firstPrestigeText, libraryOpen, nodeState, researchId, roomBuyText, topUpFor } from '../base/actions';
 import { topUpGoodsText, type TopUpGood } from '../base/stall';
-import { AUTO_NODE, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, bedWord, housingCapAt, hasPlaceNode, NEED_OF, RELIQUARY, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
+import { autoNodeName, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, bedWord, housingCapAt, hasPlaceNode, NEED_OF, RELIQUARY, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
 import { isConsumed } from '../base/week';
 import { goodsMult } from '../base/wp';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, toggleCostText, type Raise } from '../base/wp';
@@ -582,7 +582,7 @@ function makeTree(s: GameState, name: string): RTree {
     gold.push(n);
   }
 
-  if (b && isProduction(name)) gold.push(autoNode(s, name)); // D-1192: the Auto tiles research on each production building's own screen
+  if (b && isProduction(name)) gold.push(autoNode(s, name, 1), autoNode(s, name, 2)); // D-1103 point 1224: its own Auto tiles and Auto tiles II
   const all = [...rows.flatMap(r => [...(r.step ? [r.step] : []), ...r.nodes]), ...gold];
   const tier = b?.tier ?? 0, k = keyInfo(name);
   return {
@@ -630,20 +630,20 @@ function buildLine(name: string): string {
   return cardLine(name);
 }
 
-/** D-0549: the paid Auto tiles research (gold only, one node), D-1192: in each production building's gold row (it switches them all). */
-export function autoNode(s: GameState, building: string): RNode {
-  const c = autoNodeCost(), owned = !!s.base.autoTiles, ready = autoNodeReady(s), sh = shortOf(s, c);
+/** D-1103 point 1224: a production building's own Auto tiles upgrade (level 1 at its tier 2, II at its tier 4; gold only), in its gold row. */
+export function autoNode(s: GameState, building: string, level: number): RNode {
+  const b = s.base.buildings[building], c = autoNodeCost(level), owned = autoLevel(b) >= level, sh = shortOf(s, c), tier = P.base.tile.autoTier[level - 1] ?? 4;
   const n: RNode = {
-    key: 'auto', building, branch: 'research', row: 4, name: AUTO_NODE, icon: '🤖', tier: null, flavour: null,
-    effect: { lever: 'special', scope: 'building', amount: 0, unit: '', cond: null, opens: [], raises: [] }, line: 'a Manual/Auto switch on every production building: Auto makes the lowest stock first until its target',
+    key: level >= 2 ? 'auto2' : 'auto', building, branch: 'research', row: 4, name: autoNodeName(level), icon: '🤖', tier: null, flavour: null,
+    effect: { lever: 'special', scope: 'building', amount: 0, unit: '', cond: null, opens: [], raises: [] }, line: AUTO_WHAT[level - 1]!,
     state: owned ? 'owned' : 'locked', repeat: false, copies: owned ? 1 : 0, max: 1, cost: owned ? null : c, chips: owned ? [] : costView(s, c),
-    choice: null, cmd: { t: 'research', building: AUTO_NODE }, gate: null, why: [], note: null, sources: [], idle: false, goals: ['Goods'], recipes: [], recipeLine: '',
+    choice: null, cmd: { t: 'autoTiles', building, level }, gate: null, why: [], note: null, sources: [], idle: false, goals: ['Goods'], recipes: [], recipeLine: '',
   };
-  if (owned) return n;
-  if (!libraryOpen(s)) { n.gate = firstPrestigeText; n.why = [firstPrestigeText]; } // D-1103 point 957: the engine lists its buy only then (researchChoices)
-  else if (!ready) { n.gate = 'after a production building\'s first named step'; n.why = ['Raise a gatherer or workshop to its second step first']; }
+  if (owned || !b) return n;
+  if (autoLevel(b) < level - 1) { n.gate = `after ${autoNodeName(level - 1)}`; n.why = [`${autoNodeName(level - 1)} first`]; }
+  else if (b.tier < tier) { n.gate = `after ${stepName(building, tier)}`; n.why = [`${stepName(building, tier)} first`]; }
   else if (sh.length) { n.state = 'short'; n.why = shortWhy(s, c); }
-  else { n.state = 'ready'; n.choice = 'rsauto'; }
+  else if (autoNodeReady(b, level)) { n.state = 'ready'; n.choice = `at${level}`; }
   return n;
 }
 

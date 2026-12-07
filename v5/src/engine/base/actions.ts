@@ -19,7 +19,7 @@ import {
 } from './rules';
 import { bark } from '../quest/dialogue';
 import { huntOrbs, isOrb, itemKey, itemName } from '../inventory';
-import { AUTO_NODE, BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, bedWord, isHousing, isPrestigeBuilding, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
+import { autoNodeName, BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, bedWord, isHousing, isPrestigeBuilding, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, lessonsFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, accessView, goodAccess, holdNobody, setGoodAccess, goodLevel, hasAccess, healFeeText, levelCap, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
 import { figText, toggleCap, toggleLevel, toggleText } from './wp';
@@ -27,7 +27,7 @@ import { workBlock, workFits } from './manpower';
 import { LIFT_NODE, PORTIONS_NAME, PRISON, buildTier as nodeBuildTier, isDread, itemDrawShare, itemPoints, placeBuyName } from './tree';
 import { NEED_BUILDING, needName } from '../data';
 import { buildingWp, staffOf, workerWp, wpCtx } from './wp';
-import { AUTO_NEXT, autoNodeReady, autoOn, boostMods, lastGood, skipWords, startTiles, tileGood, tileKeys, tileLabel, tilePrice, tileRecipe } from './tiles';
+import { AUTO_NEXT, autoFloor, autoKeyOn, autoLevel, autoNodeReady, autoOn, autoPrio, boostMods, lastGood, skipWords, startTiles, tileGood, tileKeys, tileLabel, tilePrice, tileRecipe } from './tiles';
 import { T5_NODE, hasBlueprint, raceSearched, t5Blueprint } from '../factions/keys';
 import { FACTION_OF_RACE } from '../data/factions';
 import { buyTopUp, stallTopUp, topUpGoodsText, type StallTopUp } from './stall';
@@ -371,7 +371,7 @@ function upgradeDoors(s: GameState): Choice[] {
 function upgradeChoices(s: GameState, name: string): Choice[] {
   const b = s.base.buildings[name];
   if (!b) return buildChoices(s, name);
-  const auto = isProduction(name) ? researchChoices(s) : [];
+  const auto = autoChoices(s, name);
   return [...treeBuyChoices(s, name), ...boostChoices(s).filter(c => (c.cmd as { building: string }).building === name), ...goldLevelChoices(s).filter(c => (c.cmd as { building: string }).building === name),
     ...auto, ...entryChoices(s, e => e.building === name), { id: 'card', label: `Open ${name}'s card`, group: 'open', cmd: { t: 'open', screen: 'building', id: name } }];
 }
@@ -384,11 +384,15 @@ export const researchId = (name: string): string => `rs${RESEARCH_ORDER.indexOf(
 export const buyId = (name: string, nodeIndex: number): string => `ru${BUILDING_NAMES.indexOf(name) + 1}n${nodeIndex + 1 + (isHousing(name) ? 0 : 1)}`;
 export const goldLevelId = (name: string): string => `gb${BUILDING_NAMES.indexOf(name) + 1}`;
 export const boostId = (name: string, goodIndex: number): string => `bo${BUILDING_NAMES.indexOf(name) + 1}g${goodIndex + 1}`;
-/** D-0549: the paid Auto tiles research (gold only), the one research left beside the builds (D-1192): on a production building's screen. */
-function researchChoices(s: GameState): Choice[] {
-  const ac = autoNodeCost();
-  if (!libraryOpen(s) || !autoNodeReady(s) || shortOf(s, ac).length) return [];
-  return [{ id: 'rsauto', label: `Research ${AUTO_NODE}: a Manual/Auto switch on every production building (${costText(ac)}; Auto makes the lowest stock first until its target)`, group: 'research', cmd: { t: 'research', building: AUTO_NODE }, preview: { ...ac } }];
+/** D-1103 point 1224: what each of a building's own Auto tiles upgrades opens, in words (both UIs). */
+export const AUTO_WHAT = ['a Manual/Auto switch here and a checklist of the recipe tiles Auto may paint', 'a lower limit and a priority for each good: below its limit a good is made first, the highest priority first'] as const;
+/** D-1103 point 1224: a production building's own Auto tiles upgrades (gold only), the next one when open and affordable: at1 (its tier 2), at2 (II, its tier 4). On its upgrade screen and its card. */
+export function autoChoices(s: GameState, name: string): Choice[] {
+  const b = s.base.buildings[name];
+  if (!b || !isProduction(name)) return [];
+  const lv = autoLevel(b) + 1, c = autoNodeCost(lv);
+  if (!autoNodeReady(b, lv) || shortOf(s, c).length) return [];
+  return [{ id: `at${lv}`, label: `Buy ${autoNodeName(lv)} at ${name} (${costText(c)}): ${AUTO_WHAT[lv - 1]}`, group: 'production', cmd: { t: 'autoTiles', building: name, level: lv }, preview: { ...c } }];
 }
 
 /**
@@ -432,6 +436,13 @@ export function nextTarget(s: GameState, b: BuildingState, g: string): number {
   const from = Math.max(b.targets?.[g] ?? 0, s.stock[g] ?? 0), step = P.base.targetStepWp / goodValue(g);
   return Math.ceil((from + step) / 5) * 5;
 }
+/** D-1103 point 1224 (Auto tiles II): a good's listed lower-limit steps, up and down by targetStepWp of the good from the limit now, to a multiple of 5 (0: none). */
+export function floorSteps(b: BuildingState, g: string): { up: number; down: number | null } {
+  const cur = autoFloor(b, g), step = P.base.targetStepWp / goodValue(g);
+  return { up: Math.ceil((cur + step) / 5) * 5, down: cur > 0 ? Math.max(0, Math.floor((cur - step) / 5) * 5) : null };
+}
+/** D-1103 point 1224: the recipe tiles (tile keys) a building's Auto checklist lists: each good it makes now, each of its recipes here. */
+export const autoKeys = (s: GameState, b: BuildingState): string[] => unlockedGoods(s, b).flatMap(g => tileKeys(b.name, g));
 
 // D-0325: the level the Job reads (the attribute counted)
 const skillOf = (s: GameState, m: Merc, b: string, k: number): number => { const j = workJob(s, b, JOBS[b]![k]!, m); return j.skill ? effLevel(m, j.skill) : 0; };
@@ -542,14 +553,29 @@ function buildingChoices(s: GameState, b: BuildingState): Choice[] {
   }
   if (isProduction(b.name)) {
     // D-0549: the dashed "+ Tile" plot buys a tile in place (gold only); painting is the free `paint` command (any tile, any good)
-    if (s.base.autoTiles) out.push({ id: 'ta', label: `Switch ${b.name}'s tiles to ${b.auto ? 'Manual' : 'Auto (lowest stock first until its target)'}`, group: 'production', cmd: { t: 'tileMode', building: b.name, auto: !b.auto } });
+    out.push(...autoChoices(s, b.name)); // D-1103 point 1224: its own Auto tiles upgrades, bought from its tiles too
+    if (autoLevel(b) >= 1) out.push({ id: 'ta', label: `Switch ${b.name}'s tiles to ${b.auto ? 'Manual' : 'Auto (lowest stock first until its target)'}`, group: 'production', cmd: { t: 'tileMode', building: b.name, auto: !b.auto } });
     const price = tilePrice(b);
     if (price <= s.gold) out.push({ id: 'tb', label: `Buy tile ${b.tiles.length + 1} at ${b.name} (${price} g; it starts as ${autoOn(s, b) ? AUTO_NEXT : lastGood(b) ? tileLabel(lastGood(b)!) : 'empty'})`, group: 'production', cmd: { t: 'buyTile', building: b.name }, preview: { gold: price, prestige: 0 } });
     // D-0324: make-until targets: raise a good's by a step (mk<n>), clear one (mk<n>x); any number: the free `makeUntil` command
+    // D-1103 point 1224, with Auto tiles II: each good's lower limit, up (lo<n>) and down (lo<n>d) a step (any number: the free
+    // `autoFloor` command), and its priority (pr<n>: the next, 1 to autoPrioMax and round to 1)
+    const lv = autoLevel(b);
     unlockedGoods(s, b, act).forEach((g, i) => {
       const cur = b.targets?.[g];
       out.push({ id: `mk${i + 1}`, label: `Make ${g} until ${nextTarget(s, b, g)}${cur != null ? ` (target ${cur})` : ''}`, group: 'production', cmd: { t: 'makeUntil', building: b.name, good: g, n: nextTarget(s, b, g) } });
       if (cur != null) out.push({ id: `mk${i + 1}x`, label: `Clear the ${g} target (${cur})`, group: 'production', cmd: { t: 'makeUntil', building: b.name, good: g, n: null } });
+      if (lv < 2) return;
+      const f = autoFloor(b, g), st = floorSteps(b, g), pr = autoPrio(b, g);
+      out.push({ id: `lo${i + 1}`, label: `Auto: ${g}'s lower limit ${st.up} (now ${f || 'none'}; below it ${g} is made first)`, group: 'production', cmd: { t: 'autoFloor', building: b.name, good: g, n: st.up } });
+      if (st.down != null) out.push({ id: `lo${i + 1}d`, label: `Auto: ${g}'s lower limit ${st.down || 'none'} (now ${f})`, group: 'production', cmd: { t: 'autoFloor', building: b.name, good: g, n: st.down } });
+      const nx = pr >= P.base.tile.autoPrioMax ? 1 : pr + 1;
+      out.push({ id: `pr${i + 1}`, label: `Auto: ${g}'s priority ${nx} (now ${pr} of ${P.base.tile.autoPrioMax}; below the lower limits the higher goes first)`, group: 'production', cmd: { t: 'autoPrio', building: b.name, good: g, n: nx } });
+    });
+    // D-1103 point 1224, with Auto tiles: check or uncheck each recipe tile for Auto (ak<n>, by its place in autoKeys)
+    if (lv >= 1) autoKeys(s, b).forEach((k, i) => {
+      const on = autoKeyOn(b, k);
+      out.push({ id: `ak${i + 1}`, label: `Auto: ${on ? 'uncheck' : 'check'} ${tileLabel(k)} (now ${on ? 'checked: Auto may paint it' : 'unchecked: Auto never paints it'})`, group: 'production', cmd: { t: 'autoKey', building: b.name, key: k, on: !on } });
     });
   }
   out.push(...assignFor(s, b, allUnits(s), act), ...unassignFor(s, [b]));
@@ -719,15 +745,6 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
     }
     case 'research': {
       if (!libraryOpen(s)) return err(ev, 'Research opens once a Prestige building stands (the Library).'); // D-0300, D-0307, D-1136
-      if (cmd.building === AUTO_NODE) { // D-0549: gold only, no Prestige entry (never dims, no Disable)
-        const c = autoNodeCost();
-        if (!autoNodeReady(s) || shortOf(s, c).length) return err(ev, `${AUTO_NODE}: not available.`);
-        pay(s, c);
-        s.base.autoTiles = true;
-        tally(s, 'upgrade');
-        ev.push({ t: 'researched', building: '', node: AUTO_NODE, text: `Researched ${AUTO_NODE} (${costText(c)}): each production building has a Manual/Auto switch.` });
-        return;
-      }
       return err(ev, `${cmd.building}: build it from the build menu (its Prestige and its build in one purchase).`); // D-1192
     }
     case 'buy': {
@@ -904,11 +921,48 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       b.tiles = b.tiles.map((g, i) => (i === cmd.tile ? cmd.good : g));
       return info(ev, `${b.name}: tile ${cmd.tile + 1} ${cmd.good ? tileLabel(cmd.good) : 'empty'}.`);
     }
-    case 'tileMode': { // D-0549: listed once the Auto tiles research is bought
+    case 'tileMode': { // D-0549: listed once the building's own Auto tiles is bought (D-1103 point 1224)
       const b = s.base.buildings[cmd.building];
-      if (!b || !isProduction(b.name) || !s.base.autoTiles) return err(ev, `${cmd.building} has no Auto switch.`);
+      if (!b || autoLevel(b) < 1) return err(ev, `${cmd.building} has no Auto switch (buy its ${autoNodeName(1)}).`);
       b.auto = cmd.auto;
       return info(ev, `${b.name}: tiles on ${cmd.auto ? 'Auto (lowest stock first until its target)' : 'Manual'}.`);
+    }
+    case 'autoTiles': { // D-1103 point 1224: the building's own Auto tiles upgrades, gold only, no Prestige entry (never dims, no Disable)
+      const b = s.base.buildings[cmd.building], c = autoNodeCost(cmd.level);
+      if (!b || !isProduction(b.name) || !autoNodeReady(b, cmd.level)) return err(ev, `${autoNodeName(cmd.level)} at ${cmd.building}: not available.`);
+      if (shortOf(s, c).length) return err(ev, `${autoNodeName(cmd.level)} at ${b.name}: ${costText(c)} (have ${s.gold} gold).`);
+      pay(s, c);
+      b.autoLv = cmd.level;
+      tally(s, 'upgrade');
+      ev.push({ t: 'upgraded', building: b.name, node: 'auto', text: `${b.name}: bought ${autoNodeName(cmd.level)} (${costText(c)}): ${AUTO_WHAT[cmd.level - 1]}.` });
+      return;
+    }
+    case 'autoKey': { // D-1103 point 1224: listed with Auto tiles, for each recipe tile of the goods the building makes now
+      const b = s.base.buildings[cmd.building];
+      if (!b || autoLevel(b) < 1) return err(ev, `${cmd.building} has no Auto checklist (buy its ${autoNodeName(1)}).`);
+      if (!autoKeys(s, b).includes(cmd.key)) return err(ev, `${b.name} has no ${cmd.key} tile now.`);
+      const off = (b.autoOff ?? []).filter(k => k !== cmd.key);
+      if (!cmd.on) off.push(cmd.key);
+      if (off.length) b.autoOff = off; else delete b.autoOff;
+      return info(ev, `${b.name}: Auto ${cmd.on ? 'may paint' : 'never paints'} ${tileLabel(cmd.key)}.`);
+    }
+    case 'autoFloor': case 'autoPrio': { // D-1103 point 1224: with Auto tiles II; a lower limit takes any whole number ≥ 0 (outside choices), a priority 1 to autoPrioMax
+      const b = s.base.buildings[cmd.building];
+      if (!b || autoLevel(b) < 2) return err(ev, `${cmd.building} has no lower limits or priorities (buy its ${autoNodeName(2)}).`);
+      if (!unlockedGoods(s, b).includes(cmd.good)) return err(ev, `${b.name} can't make ${cmd.good}.`);
+      const n = Math.round(cmd.n);
+      if (cmd.t === 'autoFloor') {
+        if (!(Number.isFinite(n) && n >= 0)) return err(ev, 'A lower limit is a number of units, 0 or more.');
+        const f = { ...(b.floors ?? {}) };
+        if (n > 0) f[cmd.good] = n; else delete f[cmd.good];
+        b.floors = f;
+        return info(ev, n > 0 ? `${b.name}: below ${n} ${cmd.good}, Auto makes it first.` : `${b.name}: no lower limit on ${cmd.good}.`);
+      }
+      if (!(n >= 1 && n <= P.base.tile.autoPrioMax)) return err(ev, `A priority is 1 to ${P.base.tile.autoPrioMax}.`);
+      const pr = { ...(b.prio ?? {}) };
+      if (n > 1) pr[cmd.good] = n; else delete pr[cmd.good];
+      b.prio = pr;
+      return info(ev, `${b.name}: ${cmd.good}'s Auto priority ${n}.`);
     }
     case 'buyTile': { // D-0549: gold only; the new tile copies the last painted tile's good
       const b = s.base.buildings[cmd.building];

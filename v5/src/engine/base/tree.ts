@@ -466,9 +466,10 @@ export const KIN_NODES: readonly string[] = [KIN_NODE, SHARP_NODE, EXACT_NODE];
 /** D-1179, D-1236: the Reliquary, staffless as the Warehouse: building it opens the Relic menu and the orbs; its Effectiveness multiplies
  *  every held relic's mods (roster reliquaryE). */
 export const RELIQUARY = 'Reliquary';
-/** D-0549: the one Auto tiles research: a paid (gold only) Research node, open once any production building reaches tier 2. */
+/** D-1103 point 1224: each production building's own Auto tiles upgrades (gold only): level 1 at its tier 2, level 2 (II) at its tier 4. */
 export const AUTO_NODE = 'Auto tiles';
-export const autoNodeCost = (): Cost => ({ prestige: 0, gold: P.base.tile.autoGold, wp: 0, materials: [], seed: null, tier: 2 });
+export const autoNodeName = (level: number): string => (level >= 2 ? `${AUTO_NODE} II` : AUTO_NODE);
+export const autoNodeCost = (level: number): Cost => ({ prestige: 0, gold: P.base.tile.autoGold[level - 1] ?? 0, wp: 0, materials: [], seed: null, tier: P.base.tile.autoTier[level - 1] ?? 4 });
 
 export const researchDepth = (id: string): number => {
   let d = 0, n = RESEARCH_NODES[id];

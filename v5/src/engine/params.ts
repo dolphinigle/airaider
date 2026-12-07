@@ -349,7 +349,13 @@ export const P = {
       // levels on it); D-1167 (D-1103 point 671): the designer's numbers, T2 3, T3 6, T4 10 (were D-1164's tier-before peaks 6, 11, 16);
       // under the star cap (4 a star + 1: 5, 9, 13) every star reaches T2, 1.5★ and up T3, 2.5★ and up T4 (tunables SKILL_GATE)
       gateByTier: [1, 3, 6, 10],
-      autoGold: 120, // balance-numbers.md "prices": one T2 purchase; was 161
+      // D-1103 point 1224 (the designer: "ok autotile should be a building's own upgrades, each costing 100 unlocked at T2. another autotile is
+      // unlocked at T4"): each production building's own Auto tiles (at its tier 2: the Manual/Auto switch and the recipe checklist) and
+      // Auto tiles II (at its tier 4: each good's lower limit and priority), gold only; II (the designer: "autotiles 2 should be priced at
+      // like 1000?") 1000. Was one global Research node at 120 gold (D-0549; balance-numbers.md "prices": one T2 purchase)
+      autoGold: [100, 1000] as number[],
+      autoTier: [2, 4] as number[],
+      autoPrioMax: 3, // D-1103 point 1224 (Claude's pick): a good's Auto priority runs 1 (the default) to 3
     },
     thrallHousing: 0.5,      // D-0810, D-0813, D-0843 (was 0.75, D-0816): a thrall takes this much of the overall manpower limit (a merc 1), so a Thrall master and his four thralls take three; captives in the pens take none
     targetStepWp: 40,        // D-0324 (Claude's reading): the listed "make until" choice raises a target by 40 WP of the good (40 wood, 10 iron)

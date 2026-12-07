@@ -14,7 +14,7 @@ import {
   choices, buildingTree, canOpen, cellKey, floorName, holdOrder, openPrice, tileView, tileWaste, healFeeText, injuryLabel, worstInjury,
   assignAdd, buildingKey, jobWho, whoRefusedText, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
   assignEffect, conditions, effectText, needFree, outputMult, outputWhy, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, studentsOf, teachable, trainerOutput, trainersOf,
-  supported, placeBuys, placeBuyName, ladderView, roomBuy,
+  autoOn, autoLevel, autoNodeName, autoNodeCost, AUTO_WHAT, stepName as stepNameOf, supported, placeBuys, placeBuyName, ladderView, roomBuy,
 } from '../../engine/index';
 import { PORTIONS_NAME, SUPPLIES_NAME, goodLevel, levelCap, levelText, tileLabel, toggleCap, toggleLevel, toggleText, toggleUnits, toggleWork } from '../../engine/base';
 import { gateText, r1, unitName, type Render } from './common';
@@ -148,7 +148,7 @@ function tileLines(s: GameState, b: BuildingState, cs: Choice[]): string[] {
   if (!v) return [];
   const lab = (c: { key: string | null }): string => (c.key ? tileLabel(c.key) : '(empty)');
   const w = Math.max(5, ...v.cells.map(c => lab(c).length)), bar = (x: number): string => '█'.repeat(Math.round(x * 10)) + '░'.repeat(10 - Math.round(x * 10));
-  const mode = b.auto && s.base.autoTiles ? 'Auto: lowest stock first until its target' : `Manual${s.base.autoTiles ? '' : '; Auto is a Research unlock'}`;
+  const lv = autoLevel(b), mode = autoOn(s, b) ? 'Auto: lowest stock first until its target' : `Manual${lv ? '' : `; Auto is its own ${autoNodeName(1)} upgrade`}`;
   const out = [`  Tiles (${mode}): work ${r1(v.used)} of ${v.cells.length} tiles (the workers have ${r1(v.raw)})${v.spare ? ` · unused ${v.spare}` : ''}`];
   const waste = tileWaste(s, b.name), tb0 = cs.find(c => c.cmd.t === 'buyTile'); // D-1154: work past its tiles, with the buy's id
   if (waste) out.push(`  ⚠ ${waste.text}: ${waste.need} more tile${waste.need === 1 ? '' : 's'} would use it all${tb0 ? ` [${tb0.id}]` : ' (short of gold)'}`); // D-1103 point 1153: the ghost tiles' count
@@ -164,8 +164,24 @@ function tileLines(s: GameState, b: BuildingState, cs: Choice[]): string[] {
     // D-0871: a good with several recipes here: one tile pick a recipe, each with its key to paint
     if (many) for (const k of g.picks) out.push(`      ${k.label} [paint "${k.key}"]: ${k.tiles} tile${k.tiles === 1 ? '' : 's'} (+${r1(k.perTile)} a full tile) · ${k.ratio} (in stock: ${k.inputs.map(x => `${x.good} ${r1(x.have)}`).join(', ')})`);
   }
+  // D-1103 point 1224: the building's own Auto tiles upgrades (their buys' ids), the recipe checklist (ak<n>) and, with Auto tiles II,
+  // each good's lower limit (lo<n> up, lo<n>d down) and priority (pr<n>: the next, round to 1)
+  const buyAt = cs.find(c => c.cmd.t === 'autoTiles');
+  out.push(`  ${autoNodeName(1)} ${lv >= 1 ? 'bought' : 'not bought'} · ${autoNodeName(2)} ${lv >= 2 ? 'bought' : 'not bought'}${buyAt ? ` · ${buyAt.label} [${buyAt.id}]` : lv < 2 ? ` · ${autoNodeName(lv + 1)} (${autoNodeCost(lv + 1).gold} g) opens at ${stepNameOf(b.name, P.base.tile.autoTier[lv]!)}: ${AUTO_WHAT[lv]}` : ''}`);
+  if (lv >= 1) {
+    out.push(`  Auto checklist${autoOn(s, b) ? '' : ' (used once the tiles are on Auto)'}: Auto paints only the checked recipe tiles`);
+    for (const k of v.picks) { const c = cs.find(x => x.cmd.t === 'autoKey' && x.cmd.key === k.key); out.push(`    [${k.on ? 'x' : ' '}] ${k.label}${c ? ` [${c.id} ${k.on ? 'unchecks' : 'checks'}]` : ''}`); }
+  }
+  if (lv >= 2) {
+    out.push('  Auto limits: below its lower limit a good is made first, the higher priority first (then the lowest stock); make until stops it at its target');
+    for (const g of v.goods) {
+      const ids = cs.filter(c => (c.cmd.t === 'autoFloor' || c.cmd.t === 'autoPrio' || c.cmd.t === 'makeUntil') && c.cmd.building === b.name && c.cmd.good === g.good)
+        .map(c => `${c.id} ${c.cmd.t === 'autoFloor' ? `lower limit ${c.cmd.n || 'none'}` : c.cmd.t === 'autoPrio' ? `priority ${c.cmd.n}` : c.cmd.t === 'makeUntil' && c.cmd.n != null ? `until ${c.cmd.n}` : 'no target'}`);
+      out.push(`    ${g.good}: stock ${r1(g.stock)} · lower limit ${g.floor || 'none'} · priority ${g.prio} · make until ${g.target ?? 'none'} [${ids.join(' · ')}]`);
+    }
+  }
   const ta = cs.find(c => c.cmd.t === 'tileMode');
-  out.push(`  ${b.auto && s.base.autoTiles ? '' : `Paint: tile "${b.name}" <n|a-b|all> <good|recipe key|none> · `}target "${b.name}" <good> <n|off> (mk<n> raises one by a step)${ta ? ` · tile auto "${b.name}" ${b.auto ? 'off' : 'on'} [${ta.id}]` : ''}`);
+  out.push(`  ${autoOn(s, b) ? '' : `Paint: tile "${b.name}" <n|a-b|all> <good|recipe key|none> · `}target "${b.name}" <good> <n|off>${ta ? ` · tile auto "${b.name}" ${b.auto ? 'off' : 'on'} [${ta.id}] · tile key "${b.name}" <recipe key> on|off` : ''}${lv >= 2 ? ` · tile floor "${b.name}" <good> <n> · tile prio "${b.name}" <good> <1-${P.base.tile.autoPrioMax}>` : ''}`);
   return out;
 }
 

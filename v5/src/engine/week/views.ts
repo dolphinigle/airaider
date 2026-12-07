@@ -19,7 +19,7 @@ import { loanedOut } from '../contracts/read';
 import { askedLevel, payRule } from '../contracts';
 import { arsenalE } from '../quest/items';
 import { needFree } from '../events/read';
-import { AUTO_NEXT, autoOn, boostMods, keysCheapFirst, lastGood, recipesAt, skipWords, tileGate, tileGood, tileLabel, tilePrice, tileRecipe, tileYield } from '../base/tiles';
+import { AUTO_NEXT, autoFloor, autoKeyOn, autoOn, autoPrio, boostMods, keysCheapFirst, lastGood, recipesAt, skipWords, tileGate, tileGood, tileLabel, tilePrice, tileRecipe, tileYield } from '../base/tiles';
 import { BUILDINGS, DREADS, NEEDS, NEED_BUILDING, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, TRAIT_KIND_GLYPH, goodGlyph, needName, traitGlyph, type SkillName } from '../data';
 import { controlView, manpowerLimit, manpowerUsed, nextManpower, mpText, type ManpowerNext } from '../base/manpower';
 import { standingAt } from '../base/ladder';
@@ -364,12 +364,15 @@ export interface TileGood {
   gateText: string | null;   // "Cooking 3" (null: no gate)
   met: boolean;              // a present worker meets the gate
   picks: TilePick[];         // D-0871: its recipe tiles (one for a good with one way here); perTile above is the cheapest's
+  floor: number;             // D-1103 point 1224 (Auto tiles II): its lower limit (0: none)
+  prio: number;              // ... its priority among the goods below their lower limits (1 to autoPrioMax)
 }
 /** D-0871: one recipe tile a building may paint (the picker's row): its key, its name ("oil ← fish"), a full tile's units at its own work (D-0894), what a unit eats. */
 export interface TilePick {
   key: string; good: string; label: string; icon: string; perTile: number; tiles: number;
   ratio: string | null;      // "1 fish → 1 oil"; null: made from nothing
   inputs: { good: string; icon: string; have: number }[];
+  on: boolean;               // D-1103 point 1224: checked for this building's Auto planner (b.autoOff)
   gate: number; gateText: string | null; met: boolean;
 }
 export interface TileView {
@@ -426,10 +429,10 @@ export function tileView(s: GameState, name: string): TileView | null {
     const picks = keysCheapFirst(name, g).map((key): TilePick => {
       const rc = tileRecipe(name, key) ?? [];
       return { key, good: g, label: tileLabel(key), icon: goodGlyph(g), perTile: tileYield(g, eff, (mods[g] ?? 0) * b.eff * goodsMult(s, name), rc), tiles: plan.tiles.filter(x => x.key === key).length,
-        ratio: rc.length ? `${rc.map(x => `${figText(inputUnits(g, rc, x))} ${x}`).join(' + ')} → 1 ${g}` : null, inputs: inputsOf(rc), gate, gateText, met }; // E-0363: each input at its share
+        ratio: rc.length ? `${rc.map(x => `${figText(inputUnits(g, rc, x))} ${x}`).join(' + ')} → 1 ${g}` : null, inputs: inputsOf(rc), gate, gateText, met, on: autoKeyOn(b, key) }; // E-0363: each input at its share
     });
     return {
-      gate, gateText, met, picks,
+      gate, gateText, met, picks, floor: autoFloor(b, g), prio: autoPrio(b, g),
       good: g, icon: goodGlyph(g), tiles: plan.tiles.filter(x => x.good === g).length, units: plan.made[g] ?? 0, perTile: picks[0]!.perTile,
       stock: s.stock[g] ?? 0, target: b.targets?.[g] ?? null, inputs: inputsOf(recipesAt(name, g).flat()),
       ratio: recipesAt(name, g).length ? `${recipesAt(name, g).map(r => r.map(x => `${figText(inputUnits(g, r, x))} ${x}`).join(' + ')).join(' or ')} → 1 ${g}` : null,

@@ -60,7 +60,7 @@ function Tile({ n, on, pick, coin }: { n: RNode; on: boolean; pick: (n: RNode) =
       <span className="ub-ic" aria-hidden="true"><GoodOr good={n.good ?? (n.key.startsWith('gold:') ? n.key.slice(5) : undefined)} icon={n.icon} /></span>
       {coin && n.key.startsWith('gold:') ? null : <span className="ub-tname">{n.name}</span>}{/* a good's coin: its picture says which good (the name is in the tip) */}
       <span className="ub-tside">
-        {n.branch === 'gold' && n.key !== 'auto' ? <span className="ub-lv">Lv {n.copies}</span> : MARK[n.state] && <span className={`ub-mark m-${n.state}`} aria-hidden="true">{MARK[n.state]}</span>}
+        {n.branch === 'gold' && !n.key.startsWith('auto') ? <span className="ub-lv">Lv {n.copies}</span> : MARK[n.state] && <span className={`ub-mark m-${n.state}`} aria-hidden="true">{MARK[n.state]}</span>}
         {g && <b className="ub-gain">{g}</b>}
         {n.note && <span className="ub-note" aria-hidden="true">!</span>}
       </span>

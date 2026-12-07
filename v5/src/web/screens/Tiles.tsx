@@ -6,7 +6,7 @@
 
 import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
-import { AUTO_NODE, RESOURCE_GLYPH, autoNodeCost, autoNodeReady, autoOn, buildingFlows, previewWeek, stockView, tileView, tileWaste, type TileCell, type TileGood, type TileView } from '../../engine/index';
+import { AUTO_NODE, AUTO_WHAT, RESOURCE_GLYPH, autoLevel, autoNodeCost, autoNodeName, autoNodeReady, autoOn, stepName, buildingFlows, previewWeek, stockView, tileView, tileWaste, type TileCell, type TileGood, type TilePick, type TileView } from '../../engine/index';
 import { goodBg, goodImg, mercImg, mercPlay, tileImg } from '../look';
 import { Frames } from '../ui';
 import { GoodIcon } from '../GoodIcon';
@@ -61,18 +61,31 @@ function Tile({ s, b, c, v, auto, onPick }: { s: GameState; b: BuildingState; c:
   );
 }
 
-/** Manual / Auto (D-0549): Auto is a paid Research unlock; before it, the tab is locked and its tip names the unlock and its price. */
+/** D-1103 point 1224: the building's next own Auto tiles upgrade: its buy (the listed at<n> choice) with its price on the face, or locked with its gate. */
+function AutoBuy({ s, b, cs, send }: { s: GameState; b: BuildingState; cs: Choice[]; send: Send }) {
+  const lv = autoLevel(b) + 1;
+  if (lv > 2) return null;
+  const c = cs.find(x => x.cmd.t === 'autoTiles'), cost = autoNodeCost(lv), tier = cost.tier, open = autoNodeReady(b, lv);
+  const why = !open ? `Opens at ${stepName(b.name, tier)} (step ${tier})` : c ? null : `Short of gold (have ${s.gold})`;
+  return (
+    <button type="button" className={`btn sm tl-abuy${c ? '' : ' lock'}`} disabled={!c} data-testid="auto-buy" data-level={lv} onClick={() => c && send(c)}
+      {...tip([autoNodeName(lv), `${cost.gold} gold, this building only`, `Unlocks ${AUTO_WHAT[lv - 1]}`, why])}>
+      {c ? '🤖' : '🔒'} {autoNodeName(lv)} · {cost.gold} g{open ? '' : ` · step ${tier}`}
+    </button>
+  );
+}
+
+/** Manual / Auto (D-0549; D-1103 point 1224: once the building's own Auto tiles is bought; before it, the tab is locked). */
 function Mode({ s, b, cs, send }: { s: GameState; b: BuildingState; cs: Choice[]; send: Send }) {
   const ta = cs.find(c => c.cmd.t === 'tileMode'), on = autoOn(s, b);
-  if (!s.base.autoTiles) {
-    const lock = [AUTO_NODE, `A Research unlock: ${autoNodeCost().gold} gold, no Prestige`, autoNodeReady(s) ? 'Ready to buy in Research' : 'Opens once a gatherer or workshop reaches its second step', 'Auto makes the lowest stock first until its target'];
+  if (autoLevel(b) < 1) {
     return <span className="k-tabs tl-mode" data-testid="tile-mode"><button type="button" className="k-tab on" aria-pressed="true">Manual</button>
-      <button type="button" className="k-tab tl-lock" aria-disabled="true" data-testid="tile-auto-lock" {...tip(lock)}>🔒 Auto</button></span>;
+      <button type="button" className="k-tab tl-lock" aria-disabled="true" data-testid="tile-auto-lock" {...tip([AUTO_NODE, `Buy ${AUTO_NODE} for this building first (beside its goods)`, `Unlocks ${AUTO_WHAT[0]}`])}>🔒 Auto</button></span>;
   }
   return (
     <span className="k-tabs tl-mode" data-testid="tile-mode">
       <button type="button" className={`k-tab${on ? '' : ' on'}`} aria-pressed={!on} onClick={() => on && ta && send(ta)} {...tip(['Manual', 'You paint each tile'])}>Manual</button>
-      <button type="button" className={`k-tab${on ? ' on' : ''}`} aria-pressed={on} onClick={() => !on && ta && send(ta)} {...tip(['Auto', 'Paints the tiles itself: the lowest stock first until its target'])}>Auto</button>
+      <button type="button" className={`k-tab${on ? ' on' : ''}`} aria-pressed={on} onClick={() => !on && ta && send(ta)} {...tip(['Auto', 'Paints the checked recipe tiles itself: the lowest stock first until its target'])}>🤖 Auto</button>
     </span>
   );
 }
@@ -107,28 +120,66 @@ function Picker({ b, v, at, tile, onClose, send }: { b: BuildingState; v: TileVi
  * building. so we know if we need to swap tiles around"): beside the tiles, the goods bar's rows for this building's goods: what it
  * makes (every good its tiles may hold) and what it draws: icon, stock, this week's change for the whole company, ⛔ out / ⚠ short;
  * the names, what is made and used here, and how long the stock lasts in each row's tip.
+ * D-1103 point 1222 (the designer: "on farm, i may want to toggle certain goods off. or have a lower limit"): each good made here also
+ * carries its Auto switch and its make-until limit. Before the research the switches are locked (the limits still stop Manual tiles);
+ * on Manual the switches wait for Auto.
  */
-function BuildingGoods({ s, b, v }: { s: GameState; b: BuildingState; v: TileView }) {
+function BuildingGoods({ s, b, v, cs, send }: { s: GameState; b: BuildingState; v: TileView; cs: Choice[]; send: Send }) {
   const lines = new Map(stockView(s, previewWeek(s)).goods.map(x => [x.good, x])), here = new Map(buildingFlows(s, b.name).map(x => [x.good, x]));
   const goods = [...new Set([...v.goods.map(g => g.good), ...[...here.values()].filter(x => x.used > 0.005 || x.short).map(x => x.good)])];
   if (!goods.length) return null;
+  const on = autoOn(s, b), lv = autoLevel(b);
+  const note = lv < 1 ? null : `${on ? '🤖 Auto paints the checked tiles, lowest stock first' : '🤖 The checks work once the tiles are on Auto'}${lv >= 2 ? '; below its lower limit a good goes first, the higher priority first' : ''}`;
   return (
-    <div className="tl-goods" data-testid="building-goods">
+    <div className={`tl-goods${on ? ' live' : ''} lv${lv}`} data-testid="building-goods">
+      {note && <small className="tl-anote" data-testid="auto-note">{note}</small>}
+      {lv >= 1 && <span className="tl-gl tl-acols" aria-hidden="true"><span>Stock</span><span>Auto</span>{lv >= 2 && <><span>Lower limit</span><span>Priority</span></>}</span>}
       {goods.map(g => {
         const x = lines.get(g), h = here.get(g), stock = x?.stock ?? s.stock[g] ?? 0, out = (!!x?.low || stock <= 1e-9) && stock <= 1e-9 && (x?.used ?? 0) > 0, short = !!x?.notEnough && stock > 1e-9, net = x?.net ?? 0;
-        const input = !v.goods.some(t => t.good === g);
+        const made = v.goods.find(t => t.good === g), input = !made, off = !!made && lv >= 1 && made.picks.every(k => !k.on);
         return (
-          <div key={g} className={`tl-gl${out ? ' out' : short ? ' short' : ''}${input ? ' in' : ''}`} data-testid="building-good" data-good={g}
+          <div key={g} className={`tl-gl${out ? ' out' : short ? ' short' : ''}${input ? ' in' : ''}${off ? ' off' : ''}`} data-testid="building-good" data-good={g}
             {...tip([g.charAt(0).toUpperCase() + g.slice(1), input ? 'an input this building draws' : 'made here', h && h.made > 0.005 && `made here +${num(h.made)}`, h && h.used > 0.005 && `used here −${num(h.used)}`,
-              `${num(stock)} in stock`, `this week ${Math.abs(net) < 0.05 ? '0' : (net > 0 ? '+' : '−') + num(Math.abs(net))} (the whole company)`, x?.weeks != null && `lasts ${x.weeks} wk`, out && 'out', short && 'not enough this week', h?.short && h.short])}>
+              `${num(stock)} in stock`, `this week ${Math.abs(net) < 0.05 ? '0' : (net > 0 ? '+' : '−') + num(Math.abs(net))} (the whole company)`, x?.weeks != null && `lasts ${x.weeks} wk`, out && 'out', short && 'not enough this week', h?.short && h.short,
+              made && lv >= 2 && `lower limit ${made.floor || 'none'} · priority ${made.prio}`])}>
             <span className="tl-gic" aria-hidden="true"><GoodIcon good={g} /></span>
             <b className="tl-gn">{num(stock)}</b>
-            <span className={`tl-gd${net > 0.05 ? ' up' : net < -0.05 ? ' down' : ''}`}>{Math.abs(net) < 0.05 ? '' : `${net > 0 ? '▲' : '▼'}${num(Math.abs(net))}`}</span>
-            <span className="tl-gm">{out ? '⛔' : short ? '⚠' : ''}</span>
+            <span className={`tl-gd${net > 0.05 ? ' up' : net < -0.05 ? ' down' : ''}`}>{Math.abs(net) < 0.05 ? '' : `${net > 0 ? '▲' : '▼'}${num(Math.abs(net))}`}{out ? '⛔' : short ? '⚠' : ''}</span>
+            {lv >= 1 && (made ? <span className="tl-keys">{made.picks.map(k => <KeyCheck key={k.key} b={b} k={k} many={made.picks.length > 1} cs={cs} send={send} />)}</span> : <small className="tl-gin">input</small>)}
+            {lv >= 2 && made && <><FloorStepper b={b} g={made} cs={cs} send={send} /><PrioButton b={b} g={made} cs={cs} send={send} /></>}
           </div>
         );
       })}
+      <AutoBuy s={s} b={b} cs={cs} send={send} />
     </div>
+  );
+}
+
+/** D-1103 point 1224 (Auto tiles): one recipe tile's check (the listed ak<n> choice): ✓ / ✕ on its face, with the recipe's inputs where a good has several. */
+export function KeyCheck({ b, k, many, cs, send }: { b: BuildingState; k: TilePick; many: boolean; cs: Choice[]; send: Send }) {
+  const c = cs.find(x => x.cmd.t === 'autoKey' && x.cmd.building === b.name && x.cmd.key === k.key);
+  return (
+    <button type="button" className={`tl-aon${k.on ? ' on' : ''}`} aria-pressed={k.on} disabled={!c} data-testid="auto-key" data-key={k.key} onClick={() => c && send(c)}
+      {...tip([cap1(k.label), k.on ? 'Checked: Auto may paint it' : 'Unchecked: Auto never paints it', c?.label ?? null])}>
+      {k.on ? '✓' : '✕'}{many ? <>{' '}{k.inputs.map(x => <GoodIcon key={x.good} good={x.good} />)}</> : k.on ? ' On' : ' Off'}
+    </button>
+  );
+}
+
+/** D-1103 point 1224 (Auto tiles II): a good's lower limit: − / the number (– for none; tap to type) / +; the listed lo<n>d and lo<n>, a typed one the free autoFloor. */
+function FloorStepper({ b, g, cs, send }: { b: BuildingState; g: TileGood; cs: Choice[]; send: Send }) {
+  const lo = (re: RegExp): Choice | undefined => cs.find(c => c.cmd.t === 'autoFloor' && c.cmd.building === b.name && c.cmd.good === g.good && re.test(c.id));
+  const set = (n: number): void => { if (n >= 0) send({ id: 'autoFloor', label: `${g.good}'s lower limit ${Math.round(n)}`, cmd: { t: 'autoFloor', building: b.name, good: g.good, n: Math.round(n) } }); };
+  return <span className="tl-lim" data-testid="auto-floor" data-good={g.good}><Stepper value={g.floor || '–'} minusC={lo(/^lo\d+d$/)} plusC={lo(/^lo\d+$/)} send={send} onEdit={set} why={g.floor ? undefined : 'No lower limit'}
+    tip={['Lower limit', g.floor ? `below ${g.floor} in stock, Auto makes it first` : 'none', 'Tap the number to type one']} /></span>;
+}
+
+/** D-1103 point 1224 (Auto tiles II): a good's priority, a tap the next (1 to 3, round to 1; the listed pr<n>), the number with a flag. */
+function PrioButton({ b, g, cs, send }: { b: BuildingState; g: TileGood; cs: Choice[]; send: Send }) {
+  const c = cs.find(x => x.cmd.t === 'autoPrio' && x.cmd.building === b.name && x.cmd.good === g.good);
+  return (
+    <button type="button" className={`tl-prio p${g.prio}`} disabled={!c} data-testid="auto-prio" data-good={g.good} onClick={() => c && send(c)}
+      {...tip(['Priority', `${g.prio}: below their lower limits the higher goes first`, c?.label ?? null])}>⚑ {g.prio}</button>
   );
 }
 
@@ -163,7 +214,7 @@ export function TileGrid({ s, b, cs, send, cols: fixed, side, under }: { s: Game
           {...tip(['Buy a tile', `${v.price} gold; it starts as ${v.next ?? 'empty'}`, buy ? null : `short of gold (have ${s.gold})`])}>+ Tile {v.price} g</button></p>}
       <div className="tl-row">
       {under ? <div className="tl-left">{map}{under}</div> : map}
-      {side === undefined ? <BuildingGoods s={s} b={b} v={v} /> : side}
+      {side === undefined ? <BuildingGoods s={s} b={b} v={v} cs={cs} send={send} /> : side}
       </div>
       {v.warns.length > 0 && <p className="tl-warn" data-testid="tile-warn">{v.warns.join(' · ')}</p>}
       {at && <Picker b={b} v={v} at={at.el} tile={at.i} onClose={() => setAt(null)} send={send} />}
@@ -180,7 +231,7 @@ function CropCard({ s, b, g, v, cs, send }: { s: GameState; b: BuildingState; g:
   const down: Choice | undefined = g.target != null && g.target > 0 ? { id: 'makeUntil', label: `Make ${g.good} until ${Math.max(0, g.target - 5)}`, cmd: { t: 'makeUntil', building: b.name, good: g.good, n: Math.max(0, g.target - 5) } } : undefined;
   return (
     <div className={`tl-card${g.tiles ? '' : ' zero'}`} data-testid="crop-card" data-good={g.good}>
-      <button type="button" className="tl-chead" onClick={() => setOpen(o => !o)} {...tip([cap1(g.good), `${g.tiles} tile${g.tiles === 1 ? '' : 's'}`, `target ${g.target ?? 'none'}`, 'Tap to set its make-until target'])}>
+      <button type="button" className="tl-chead" onClick={() => setOpen(o => !o)} {...tip([cap1(g.good), `${g.tiles} tile${g.tiles === 1 ? '' : 's'}`, `target ${g.target ?? 'none'}`, autoLevel(b) >= 2 ? 'Tap to set its make-until target' : `${autoNodeName(2)} sets its make-until target`])}>
         <span className="tl-pic" style={{ background: goodBg(g.good) }}><GoodIcon good={g.good} /></span>
         <span className="tl-cname"><b>{cap1(g.good)}</b><small>×{g.tiles} tile{g.tiles === 1 ? '' : 's'}</small></span>
       </button>
@@ -193,7 +244,7 @@ function CropCard({ s, b, g, v, cs, send }: { s: GameState; b: BuildingState; g:
       {g.inputs.length > 0 && <span className="tl-eats"><small>eats</small>{g.inputs.map(x => <Chip key={x.good} size="sm" icon={<GoodIcon good={x.good} />} n={x.have} short={x.have < 0.05} tip={[x.good, `${num(x.have)} in stock`]} />)}</span>}
       <Gauge size="sm" tone="ok" value={g.stock} max={Math.max(1, g.stock, g.target ?? 0) * 1.15} target={g.target ?? undefined} tip={[g.good, `stock ${num(g.stock)}`, g.target != null ? `make until ${g.target}` : 'no target']} />
       <small className="tl-stock">{num(g.stock)} / {g.target ?? '–'}</small>
-      {open && <span className="tl-target"><Stepper value={g.target ?? '–'} minusC={down} plusC={up} send={send} onEdit={set} tip={['Make until', g.target != null ? `${g.target}` : 'no target', 'Tap the number to type one']} /><small>make until</small></span>}
+      {open && autoLevel(b) >= 2 && <span className="tl-target"><Stepper value={g.target ?? '–'} minusC={down} plusC={up} send={send} onEdit={set} tip={['Make until', g.target != null ? `${g.target}` : 'no target', 'Tap the number to type one']} /><small>make until</small></span>}
     </div>
   );
 }
