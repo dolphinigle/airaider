@@ -3,7 +3,8 @@
 
 import { P } from '../params';
 import data from '../data/archetypes.json';
-import { hash } from '../util';
+import greetings from '../data/greetings.json';
+import { hash, hashPick } from '../util';
 import type { Merc } from '../types';
 
 export interface Archetype { name: string; what: string; gender: string; words?: Record<string, string>; clashes: string[]; talk?: string; temperament: string }
@@ -86,6 +87,18 @@ export const TEMPERAMENTS: readonly string[] = [...new Set(ARCHETYPES.map(a => a
 /** D-1103 point 1141: a thrall's (or captive's) disposition: its stored one, else its first archetype's temperament ('' with none). */
 export const dispositionOf = (m: Pick<Merc, 'archetypes'> & { disposition?: string }): string =>
   m.disposition ?? ARCHETYPES.find(a => a.name === archetypeName(m.archetypes?.[0] ?? ''))?.temperament ?? '';
+
+/**
+ * D-1103 point 1214 (E-0474; the designer: "create like 100-200 lines PER ARCHETYPE then engine can randomly give some it to the ai as
+ * inspiration"): first words to the leader, written once by a lab model, keyed by archetype (data/greetings.json). General lines: no name,
+ * trade or skill, so any unit of that kind can take one; the call adds its own name and skill. One is dealt per archetype the recruit call
+ * shows, by hash of `key` (`${seed}:${id}`): no s.rng draw.
+ */
+export const GREETINGS: Readonly<Record<string, readonly string[]>> = greetings;
+export const dealtGreeting = (key: string, word: string): string => {
+  const pool = GREETINGS[archetypeName(word) ?? word];
+  return pool?.length ? hashPick(`${key}:greet:${word}`, pool) : '';
+};
 
 /** D-0619: the Persona with the AI off: the first dealt archetype's name, capitalised ('' with no deal). */
 export const fallbackPersona = (deal: readonly DealtArchetype[]): string => (deal[0] ? deal[0].name[0]!.toUpperCase() + deal[0].name.slice(1) : '');

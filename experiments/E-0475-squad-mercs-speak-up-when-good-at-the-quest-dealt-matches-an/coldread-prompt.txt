@@ -1,0 +1,452 @@
+=== system
+Write speech bubbles for mercenaries on a fantasy quest that has just played out. Plain spoken words, three to eight words a bubble.
+
+intro: one or two bubbles from different mercs as the squad sets out, about the quest itself: the place, the foes, the job or what is worth a remark.
+
+Each step below says what lay ahead, then what happened there. before: one bubble as the squad reaches that step, about what lies just ahead, said by someone who does not know yet how it goes, so it gives no hint of what happens there. For a step that needs a skill, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. They sound as sure as their odds: very likely, likely, a toss-up, unlikely or a long shot. The odds set how sure they sound; how it goes stays unsaid.
+
+after: one or two bubbles from different mercs, said right after that step, about what just happened there to the speaker or a squadmate. The second may answer or agree with the first, by first name. A standout moment is good to remark on. A merc who went down still talks, hurt; a merc who died says nothing after that. After a step that needs a skill, whoever tried it says how it went with that thing, given its odds.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. face: the face they make saying it.
+
+names (before the rest): under each foe's key, what to call that foe: a kind of foe in your own words (not its description's, not a person's name), singular, one to three words, as "Bone Hound" for a skeletal dog; and the boss's own name, built on its word. The lines may call the foes by these or by the names in the steps.
+
+In reward, give each merc alive at the end one end line: what they say on the way home, about the subject the Home talk lines give that merc.
+
+Examples from another quest:
+intro: Lior: Bandits again? Easy money.
+n1 (room "Forest track": fight with bandits. Then: won; Isolde went down (injury: cracked rib); Lior hit the foes hardest): before: Lior: Bandits ahead. Swords out. after: Lior: Isolde! Stay down, I've got this. / Isolde: Just a rib. I'm fine.
+n2 (room "Chapel": Sealed reliquary (needs Lore, to read its old script) to win a purse of gold there; a fail loses it. Odds: very likely. Then: Lior tried it and pulled it off: they won a purse of gold): before: actor: Old script. I can read this. after: Lior: Old words, and gold behind them.
+Home talk, Lior: Isolde standing in front, taking the blows. Lior: Thanks for that, Isolde.
+
+=== user
+Quest: Copyists in Chains. Free the spellbound thralls copying books in the library!
+Place: the forbidden library. Weather: fog. Foes: Ensorcelled thralls (men and women held by the mind control of their enchanter masters and mistresses, who dress them up and drive them).
+What to call the foes: f1 Collared swordsman, easterner (male); f2 Pendulum mesmerist, easterner (male); f3 Islander chain-cuff crossbowman, southerner (male); f4 Orc buckled-shield thrall (male). The boss: a name built on "Hermit".
+Mercs:
+m1 Morvexa Azurevein, a woman: Casanova; Fickle. Morvexa leads the company; others may call Morvexa Captain at times. Talks: smooth and confident, calls you "love". Habit, used in just one of their lines: sweet-talks you, then eyes someone else.
+m2 Gukoga Rustspear, a woman: Joker; Fickle, Deceitful, Cruel. Talks: grinning, tries a terrible pun. Habit, used in just one of their lines: laughs at their own joke.
+m3 Suprobo Agbulos, a man: Boisterous bruiser; Greedy, Proud. Talks: big laugh, loud, "Ha!".
+m1 Morvexa's remark, for Morvexa to say in the intro: word is the foes there hurt whoever strikes them with blades or arrows, and Morvexa's spells are safe from that. Morvexa is glad of it and says it in their own words, in a tone like: "Breathe, sweetheart. I know this." / "Don't worry, love. I'm good." / "Watch closely, darling. Learn something."
+m3 Suprobo's remark, for Suprobo to say in the intro: word is the foes there shrug off Suprobo's dark magic. Suprobo is uneasy about it and says it in their own words, in a tone like: "Don't look at me. Not today." / "Hoo, this is gonna sting." / "Oh, this is going to be awful."
+n2: room "Scroll vault": Crate of parchment and ink (needs Artistry, to pick out the finest inks and parchment) to win a haul of water there; a fail loses it. Odds: a long shot. Then: Morvexa tried it and failed: a haul of water is lost, the quest goes on.
+n3: room "Map room": Case of spell scrolls (needs Lore, to pick the useful scrolls from the case) to make use of it; a pass makes the squad stronger for the next fight. Odds: very likely. Then: Gukoga tried it and pulled it off: the squad goes into the next fight stronger.
+n4: room "Heart of the stacks": final fight, with the boss Ensorcelled thrall Hermit (she). Then: lost: the whole squad went down; Morvexa went down (injury: black eye); Gukoga went down (injury: pulled muscle); Suprobo went down (injury: bruised ribs); Gukoga hit the foes hardest.
+End: the squad was beaten at n4; came home hurt: Morvexa (injury: black eye), Gukoga (injury: pulled muscle), Suprobo (injury: bruised ribs); brought home part of the purse.
+Home talk, m1: Gukoga getting past the case of spell scrolls on the way.
+Home talk, m2: Gukoga's injury (pulled muscle).
+Home talk, m3: Suprobo's injury (bruised ribs).
+
+=== schema
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "names",
+  "intro",
+  "n2",
+  "n3",
+  "n4",
+  "reward"
+ ],
+ "properties": {
+  "names": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "foes",
+    "boss"
+   ],
+   "properties": {
+    "foes": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "f1",
+      "f2",
+      "f3",
+      "f4"
+     ],
+     "properties": {
+      "f1": {
+       "type": "string"
+      },
+      "f2": {
+       "type": "string"
+      },
+      "f3": {
+       "type": "string"
+      },
+      "f4": {
+       "type": "string"
+      }
+     }
+    },
+    "boss": {
+     "type": "string"
+    }
+   }
+  },
+  "intro": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "speaker",
+     "text",
+     "face"
+    ],
+    "properties": {
+     "speaker": {
+      "type": "string",
+      "enum": [
+       "m1",
+       "m2",
+       "m3"
+      ]
+     },
+     "text": {
+      "type": "string"
+     },
+     "face": {
+      "type": "string",
+      "enum": [
+       "neutral",
+       "happy",
+       "serious",
+       "shocked"
+      ]
+     }
+    }
+   },
+   "minItems": 1,
+   "maxItems": 2
+  },
+  "n2": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "before",
+    "after"
+   ],
+   "properties": {
+    "before": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "speaker",
+       "text",
+       "face"
+      ],
+      "properties": {
+       "speaker": {
+        "type": "string",
+        "enum": [
+         "actor",
+         "m1",
+         "m2",
+         "m3"
+        ]
+       },
+       "text": {
+        "type": "string"
+       },
+       "face": {
+        "type": "string",
+        "enum": [
+         "neutral",
+         "happy",
+         "serious",
+         "shocked"
+        ]
+       }
+      }
+     },
+     "minItems": 1,
+     "maxItems": 1
+    },
+    "after": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "speaker",
+       "text",
+       "face"
+      ],
+      "properties": {
+       "speaker": {
+        "type": "string",
+        "enum": [
+         "m1",
+         "m2",
+         "m3"
+        ]
+       },
+       "text": {
+        "type": "string"
+       },
+       "face": {
+        "type": "string",
+        "enum": [
+         "neutral",
+         "happy",
+         "serious",
+         "shocked"
+        ]
+       }
+      }
+     },
+     "minItems": 1,
+     "maxItems": 2
+    }
+   }
+  },
+  "n3": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "before",
+    "after"
+   ],
+   "properties": {
+    "before": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "speaker",
+       "text",
+       "face"
+      ],
+      "properties": {
+       "speaker": {
+        "type": "string",
+        "enum": [
+         "actor",
+         "m1",
+         "m2",
+         "m3"
+        ]
+       },
+       "text": {
+        "type": "string"
+       },
+       "face": {
+        "type": "string",
+        "enum": [
+         "neutral",
+         "happy",
+         "serious",
+         "shocked"
+        ]
+       }
+      }
+     },
+     "minItems": 1,
+     "maxItems": 1
+    },
+    "after": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "speaker",
+       "text",
+       "face"
+      ],
+      "properties": {
+       "speaker": {
+        "type": "string",
+        "enum": [
+         "m1",
+         "m2",
+         "m3"
+        ]
+       },
+       "text": {
+        "type": "string"
+       },
+       "face": {
+        "type": "string",
+        "enum": [
+         "neutral",
+         "happy",
+         "serious",
+         "shocked"
+        ]
+       }
+      }
+     },
+     "minItems": 1,
+     "maxItems": 2
+    }
+   }
+  },
+  "n4": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "before",
+    "after"
+   ],
+   "properties": {
+    "before": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "speaker",
+       "text",
+       "face"
+      ],
+      "properties": {
+       "speaker": {
+        "type": "string",
+        "enum": [
+         "m1",
+         "m2",
+         "m3"
+        ]
+       },
+       "text": {
+        "type": "string"
+       },
+       "face": {
+        "type": "string",
+        "enum": [
+         "neutral",
+         "happy",
+         "serious",
+         "shocked"
+        ]
+       }
+      }
+     },
+     "minItems": 1,
+     "maxItems": 1
+    },
+    "after": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "speaker",
+       "text",
+       "face"
+      ],
+      "properties": {
+       "speaker": {
+        "type": "string",
+        "enum": [
+         "m1",
+         "m2",
+         "m3"
+        ]
+       },
+       "text": {
+        "type": "string"
+       },
+       "face": {
+        "type": "string",
+        "enum": [
+         "neutral",
+         "happy",
+         "serious",
+         "shocked"
+        ]
+       }
+      }
+     },
+     "minItems": 1,
+     "maxItems": 2
+    }
+   }
+  },
+  "reward": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "m1",
+    "m2",
+    "m3"
+   ],
+   "properties": {
+    "m1": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "end",
+      "face"
+     ],
+     "properties": {
+      "end": {
+       "type": "string"
+      },
+      "face": {
+       "type": "string",
+       "enum": [
+        "neutral",
+        "happy",
+        "serious",
+        "shocked"
+       ]
+      }
+     }
+    },
+    "m2": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "end",
+      "face"
+     ],
+     "properties": {
+      "end": {
+       "type": "string"
+      },
+      "face": {
+       "type": "string",
+       "enum": [
+        "neutral",
+        "happy",
+        "serious",
+        "shocked"
+       ]
+      }
+     }
+    },
+    "m3": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "end",
+      "face"
+     ],
+     "properties": {
+      "end": {
+       "type": "string"
+      },
+      "face": {
+       "type": "string",
+       "enum": [
+        "neutral",
+        "happy",
+        "serious",
+        "shocked"
+       ]
+      }
+     }
+    }
+   }
+  }
+ }
+}

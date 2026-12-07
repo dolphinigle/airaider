@@ -95,11 +95,13 @@ describe('D-1103 point 1176: a quick fight and the odd terms', () => {
       const s = depart(seed, qi), run = s.quest.run;
       if (!run?.foreseen) continue;
       for (const n of run.foreseen.nodes) if (n.quick) { quick++; expect(n.slow).toBeFalsy(); expect(factWords(s, n, run.quest.bossName)).toContain('a short fight'); }
-      const r = aiRequests(s).find(x => x.kind === 'run') as RunReq | undefined;
-      if (r?.odd) { odd++; expect(promptFor(callGroups([r]).find(g => g[0]!.kind === 'run')!).user).toContain(`Worth a remark: ${r.odd}.`); }
-      if (run.quest.faction?.weird || run.quest.elite) expect(r?.odd ?? '').not.toBe('');
+      // D-1103 point 1216: the quest's odd terms and the squad's matches are one deal (remarks); a quest-level one keeps its line
+      const r = aiRequests(s).find(x => x.kind === 'run' && !x.after) as RunReq | undefined, said = (r?.remarks ?? []).filter(x => !x.id);
+      if (r?.remarks?.length) odd++;
+      if (said.length) { for (const x of said) expect(promptFor(callGroups([r!]).find(g => g[0]!.kind === 'run')!).user).toContain(`Worth a remark: ${x.about}.`); }
+      if (run.quest.faction?.weird || run.quest.elite) expect(r?.remarks?.length ?? 0).toBeGreaterThan(0);
     }
     expect(quick).toBeGreaterThan(0);
-    expect(odd).toBeGreaterThan(0); // D-1103 point 1178: a squad merc's matchup is dealt too
+    expect(odd).toBeGreaterThan(0);
   });
 });

@@ -235,6 +235,8 @@ Rules:
 - **A new building's full art set (top-view sheet, hold rooms above and below, chibi icons) comes out on one pass by reusing the E-0379/E-0428/E-0430 templates with one new row, on Batch at medium for about $0.06; no re-roll needed** (E-0471)
 - **A foe sheet whose row line the model did not draw is cut at the template's line, through the figures: the cutter reports flag it (lines drawn: null), with no image read.** The Glaive angel and the Nodachi guard lost their legs this way; 2 of 208 E-0433 sets, 3 of 1,469 E-0439 sets have such a line. (E-0472)
 - **Dealt sample pools make AI text better: a pool of written lines per category, a few dealt at random into the call as inspiration, gives variety and voice that prompt rules did not (the designer: 'has been working well'; the preferred way for AI text and AI-written prompts, D-1103 point 1213)** (E-0470)
+- **A merc's match on the quest as a plain fact plus three dealt lines of its archetype's sure or worried pool makes that merc say it in voice.** Haiku, live run call: the named merc spoke it 34 of 34, on topic 32, no stat words, 1 pool line copied whole. (E-0475)
+- **A dealt pool line per archetype varies the recruit greetings.** Each of the six archetypes shown with one of its 144-171 written first greetings, the greeting asked as the voice's line in new words with the skill worked in: self-introduction openings fell from 35 to 9 of 36 on Haiku, none copied; the old wording (name, then what they do) was the cause (E-0474)
 
 ## Doesn't work
 

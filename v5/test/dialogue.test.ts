@@ -9,7 +9,7 @@ import { callGroups } from '../src/ai/index';
 import { eventLine } from '../src/cli/screen';
 import { applyAiText, quirkSpeech, recruitRequest, reportRequest } from '../src/engine/text';
 import { unlabel } from '../src/engine/text/ai';
-import { ARCHETYPES, voiceSetOf } from '../src/engine/roster/archetypes';
+import { ARCHETYPES, GREETINGS, archetypeName, voiceSetOf } from '../src/engine/roster/archetypes';
 import { QUIRKS } from '../src/engine/text/atoms';
 import { GOLD_SAMPLES, recruitPrompt } from '../src/ai/prompts/recruit';
 import { P } from '../src/engine/params';
@@ -238,19 +238,53 @@ describe('D-0358 sparse dialogue', () => {
     expect(voiceSetOf({ voice: 'chuunibyou villain', traits: g('man'), thrall: true })).toBe('thrall-dramatic--man');
     for (const a of ARCHETYPES) for (const gd of a.gender === 'any' ? ['man', 'woman'] : [a.gender]) expect(voiceSetOf({ voice: a.words?.[gd] ?? a.name, traits: g(gd) })).toMatch(/^[a-z0-9-]+--(man|woman)$/);
   });
-  it('E-0215 round 5: each recruit call shows two gold greetings and one gold card line, from Personas sharing no archetype with its six, hashed (the same on a rerun), varied', () => {
-    const greets = new Set<string>(), forms = (n: string): string[] => { const a = ARCHETYPES.find(x => x.name === n || Object.values(x.words ?? {}).includes(n)); return a ? [a.name, ...Object.values(a.words ?? {})] : [n]; };
+  it('E-0215 round 5: each recruit call shows one gold card line (no gold greeting since D-1103 point 1214), from a Persona sharing no archetype with its six, hashed (the same on a rerun), varied', () => {
+    const cards = new Set<string>(), forms = (n: string): string[] => { const a = ARCHETYPES.find(x => x.name === n || Object.values(x.words ?? {}).includes(n)); return a ? [a.name, ...Object.values(a.words ?? {})] : [n]; };
     for (let seed = 1; seed <= 20; seed++) for (const r of aiRequests(newGame({ seed }))) {
       if (r.kind !== 'recruit') continue;
       const user = recruitPrompt(r).user, mine = new Set(r.archetypes.flatMap(a => forms(a.name)));
-      const g = GOLD_SAMPLES.filter(x => user.includes(`Greeting (${x.persona}): ${x.greeting}`)), c = GOLD_SAMPLES.filter(x => x.card && user.includes(`Card line (${x.persona}): ${x.card}`));
-      expect([g.length, c.length]).toEqual([2, 1]);
-      for (const x of [...g, ...c]) expect(x.archetypes.some(a => mine.has(a))).toBe(false);
-      expect(recruitPrompt(r, g[0]!.id).user).not.toContain(g[0]!.greeting); // the lab's skip: that id's own lines stay out
+      const c = GOLD_SAMPLES.filter(x => x.card && user.includes(`Card line (${x.persona}): ${x.card}`));
+      expect(c.length).toBe(1);
+      expect(user).not.toMatch(/^Greeting \(/m);
+      for (const x of c) expect(x.archetypes.some(a => mine.has(a))).toBe(false);
+      expect(recruitPrompt(r, c[0]!.id).user).not.toContain(c[0]!.card!); // the lab's skip: that id's own lines stay out
       expect(recruitPrompt(aiRequests(newGame({ seed })).find(x => x.id === r.id) as typeof r).user).toBe(user);
-      g.forEach(x => greets.add(x.id));
+      c.forEach(x => cards.add(x.id));
     }
-    expect(greets.size).toBeGreaterThanOrEqual(15);
+    expect(cards.size).toBeGreaterThanOrEqual(12);
+  });
+  it('D-1103 point 1214 (E-0474): the greeting pool holds 100-200 plain lines per archetype, each within the greeting caps with room to spare', () => {
+    expect(Object.keys(GREETINGS).sort()).toEqual(ARCHETYPES.map(a => a.name).sort());
+    for (const [a, xs] of Object.entries(GREETINGS)) {
+      expect(xs.length, a).toBeGreaterThanOrEqual(100);
+      expect(xs.length, a).toBeLessThanOrEqual(200);
+      expect(new Set(xs.map(x => x.toLowerCase())).size, a).toBe(xs.length);
+      for (const x of xs) { expect(x.length, x).toBeLessThanOrEqual(120); expect(x.split(' ').length, x).toBeLessThanOrEqual(18); expect(x, x).not.toMatch(/[\d{}<>*_`]/); }
+    }
+  });
+  it('D-1103 point 1214 (E-0474): a merc\'s recruit call is dealt one greeting from each of its archetypes\' pools, by hash of the seed and unit (the same on a rerun, no rng drawn), shown beside that archetype; a captive is dealt none', () => {
+    const lines = new Set<string>();
+    for (let seed = 1; seed <= 20; seed++) {
+      const s = newGame({ seed }), rng = [...s.rng];
+      for (const r of aiRequests(s)) {
+        if (r.kind !== 'recruit') continue;
+        const user = recruitPrompt(r).user, again = aiRequests(newGame({ seed })).find(x => x.id === r.id) as typeof r;
+        expect(again.archetypes.map(a => a.greet)).toEqual(r.archetypes.map(a => a.greet));
+        for (const a of r.archetypes) {
+          expect(GREETINGS[archetypeName(a.name)!], a.name).toContain(a.greet);
+          expect(user).toContain(`- ${a.name}: ${a.talk}. "${a.greet}"`);
+          lines.add(a.greet!);
+        }
+      }
+      expect(s.rng).toEqual(rng);
+    }
+    expect(lines.size).toBeGreaterThanOrEqual(150); // 20 games x 3 starters x 6 archetypes, nearly all different
+    const s = newGame({ seed: 3 }), c = { ...s.roster.mercs[0]!, captive: true };
+    s.ai.requests = []; recruitRequest(s, c, false);
+    const cr = aiRequests(s)[0]!;
+    if (cr.kind !== 'recruit') throw new Error('recruit');
+    expect(cr.archetypes.every(a => a.greet === undefined)).toBe(true);
+    expect(recruitPrompt(cr).user).toContain('Archetypes that fit them, and how each talks:');
   });
   it('D-0614, D-0622: about half of the mercs\' greetings are dealt the name, by hash, no rng drawn; a captive has no greeting to deal', () => {
     let named = 0, total = 0;

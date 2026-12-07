@@ -9,8 +9,8 @@ work: the two other skills that fit them best, from: Leadership (leading people)
 background: their exact former trade in one or two words, a specific kind of priest.
 Archetypes that fit them, and how each talks:
 - born leader: steady and sure, gives a quick order; asks whether everyone has eaten
+- berserker: few words, jaw clenched; itching before a fight, shaky and quiet after, asks what they did
 - tomboy: blunt and sporty; turns everything into a contest
-- knight in shining armor: noble and earnest; looks out for the weak and anyone in danger
 - miser: short and sharp; counts every coin, hates waste
 - know-it-all: lecturing, "actually"; corrects the small things you say
 - disciplinarian: clipped; points out mess, lateness and slouching
@@ -61,8 +61,8 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
     "type": "string",
     "enum": [
      "born leader",
+     "berserker",
      "tomboy",
-     "knight in shining armor",
      "miser",
      "know-it-all",
      "disciplinarian"
@@ -78,8 +78,8 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
    "type": "string",
    "enum": [
     "born leader",
+    "berserker",
     "tomboy",
-    "knight in shining armor",
     "miser",
     "know-it-all",
     "disciplinarian"

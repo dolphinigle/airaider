@@ -16,9 +16,8 @@
 import { P } from '../params';
 import { checkOdds, endTalk, ensureDialogue, greetingOf, greetingUtterance, shortUtterance, speaksAfter } from '../quest/dialogue';
 import { endWords, factWords, prizeWords } from '../quest/foresee';
-import { attackType, makeFoes } from '../fight';
+import { makeFoes } from '../fight';
 import { atHome, hazardOf, questDrops, questLocation, roomName, weatherWord } from '../quest/board';
-import { raceLabel } from '../data/content';
 import { foeLook } from '../data/foeLooks';
 import { seedRng } from '../rng';
 import {
@@ -29,8 +28,9 @@ import type {
   AbilityMod, AiRequest, Foe, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, RelicMod, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, findUnit, hash, hashPick, voiceExamples } from '../util';
-import { ART_PENDING, avatarTitle, dispositionOf, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, mainTieKey, styleOf, topSkill, unitArchetypes } from '../roster';
+import { ART_PENDING, avatarTitle, dealtGreeting, dispositionOf, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, mainTieKey, styleOf, topSkill, unitArchetypes } from '../roster';
 import { ATOMS, GOALS, QUIRKS, hashDeal } from './atoms';
+import { dealRemarks } from './remarks';
 import { blurb, tiesAmong } from '../relations';
 import { bossGender, bossWord, questPlace, ticketPrefix } from './index';
 import { FACTION } from '../data/factions';
@@ -109,25 +109,6 @@ export function runRequest(s: GameState, run: Run): void {
   put(s, runReq(s, run));
 }
 
-/** D-1103 point 1176 (the designer: "merc in quests shoudl also comment if it got some weird quest mods"): the quest's odd terms in plain words
- *  (a faction's weird mod, the foes' battle mod), '' when none. */
-const ODD_ELITE: Record<string, string> = { Undying: 'word is the foes there get back up after they fall', Ironclad: 'word is the foes there are armoured like walls',
-  Frenzied: 'word is the foes there are half-mad and fast', Herculean: 'word is the foes there hit like giants' };
-/** D-1103 point 1178 (the designer: "merc should comment if the foes are weak to them or resisting them at ques tstart too (rmb all these
- *  are optional and randomly dealt by engine to ai)"): a damage type as the thing a merc brings */
-const TYPE_THING: Record<string, string> = { Physical: 'steel', Fire: 'fire', Frost: 'frost', Lightning: 'lightning', Chaos: 'dark magic', Spirit: 'holy light' };
-function oddWords(s: GameState, q: Quest, squad: readonly string[]): string {
-  // E-0468-style cold read (Opus, zero context): stat words ("fights weaker", "x2") get copied into the lines, so each odd thing is a
-  // rumour or a client's wish, and only one is dealt (by hash) for the three-to-eight-word intro; point 1178: a squad merc's matchup too
-  const w = q.faction?.weird, first = (id: string): string => findUnit(s, id)?.name.split(' ')[0] ?? '';
-  const all = [
-    w ? `the client wants it done their way: ${w.kind === 'skill' ? `a merc who fights with ${w.skill} will shine` : `${raceLabel(w.race)} mercs will shine`}, the rest will struggle` : '',
-    q.elite ? ODD_ELITE[q.elite] ?? '' : '',
-    ...squad.flatMap(id => { const u = findUnit(s, id), t = u ? attackType(u as Merc) : undefined; return t && q.weak === t ? [`word is the foes there are weak to ${first(id)}'s ${TYPE_THING[t] ?? t}`] : t && q.resist === t ? [`word is the foes there shrug off ${first(id)}'s ${TYPE_THING[t] ?? t}`] : []; }),
-  ].filter(Boolean);
-  return all.length ? hashPick(`${q.id}:odd`, all) : '';
-}
-
 /**
  * D-0599: the after lines, at departure, from the run as foreseen (run.foreseen): the lines after each speaking node it reaches
  * with a merc still standing, and an end line for each merc alive at the end. Its own id, so the before request stands beside it.
@@ -161,13 +142,13 @@ export function quirkSpeech(speech: string, key: string): string {
 /** The run's request: the quest, the squad and the before lines' nodes. `quirk`: the speech quirk shows (D-0548: it stays on the
  *  after lines' request, whose squad the one run call shows, so it is used once a quest); the before lines' request has the tone words alone. */
 function runReq(s: GameState, run: Run, quirk = false): RunReq {
-  const q = run.quest, d = q.deal;
+  const q = run.quest, d = q.deal, remarks = dealRemarks(s, run);
   return {
     id: `run:${q.id}`, kind: 'run', ref: q.id, week: s.week,
     // E-0468 audit class 8: a raid is fought at the fort (its rooms are the hold's), and the card's due date stays the card's
     title: q.title, hook: q.hook.replace(/ by Y\d+ \w+ \d+/, ''), foeType: q.foeType, place: atHome(q) ? "the company's own fort" : d?.place ?? '', foes: q.foeNames, boss: q.bossName, ...(bossGender(q) ? { bossIs: bossGender(q) } : {}), // FT-074
     ...(q.place && q.place.weather !== 'clear' ? { weather: weatherWord(q.place.weather) } : {}), // D-1114: the one weather, named when not clear
-    ...(oddWords(s, q, run.squad) ? { odd: oddWords(s, q, run.squad) } : {}), // D-1103 points 1176, 1178
+    ...(remarks.length ? { remarks } : {}), // D-1103 points 1176, 1178, 1216 (E-0475): the quest's odd terms and the squad's matches, one or two dealt
     // D-1103 point 1187 (the designer: "for foe selection, let engine do it. for foe naming, let the quest runner prompt name them"): asked
     // once, before the first fight plays
     ...(run.at === 0 && !run.named && foeLooks(q).length === q.foeNames.length && foeLooks(q).every(Boolean) ? { naming: { looks: foeLooks(q), ...(q.difficulty !== 'easy' ? { bossWord: bossWord(s, q) } : {}) } } : {}),
@@ -217,7 +198,8 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
     work: fixed ? { deal: d.picked.work, n: 0 } : { deal: d.work, n: d.workN },
     battle: fixed ? { deal: d.picked.battle, n: 0 } : { deal: d.battle, n: d.battleN },
     name: m.name, atom: hashPick(`${key}:atom`, ATOMS), ...(quirk ? { quirk } : {}), // D-1186: the dealt name, whole
-    archetypes: unitArchetypes(s.seed, m), // D-0619
+    // D-0619; D-1103 point 1214 (E-0474): a merc's call is dealt one greeting from each archetype's written pool, hashed (a captive has no greeting, D-0613)
+    archetypes: unitArchetypes(s.seed, m).map(a => (m.captive ? a : { ...a, greet: dealtGreeting(key, a.name) })),
     // D-0614, D-0622: a merc's greeting is dealt whether it gives the name (about half); a captive has no greeting (D-0613)
     ...(m.captive ? {} : { named: hash(`${key}:named`) % 2 === 0 }),
     // D-1145 (D-1103 point 613): a merc's own Quarters goods ride this call (no call of their own); a captive keeps its seeded deal (its room is a cell)

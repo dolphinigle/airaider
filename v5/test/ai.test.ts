@@ -76,7 +76,7 @@ describe('requests and prompts (ui-ai.md)', () => {
       for (const r of reqs) {
         const p: AiPrompt = promptFor(r);
         expect(p.user.replace(/\b[nmqf]\d+\b/g, ''), `${r.kind} has a digit`).not.toMatch(/\d/); // node/speaker IDs (n1, m1…) are labels, not game numbers
-        expect(p.system.length + p.user.length).toBeLessThan(r.kind === 'recruit' ? 4600 : r.kind === 'run' ? 2800 : 2200); // D-1103 point 1187: up to +450 for the foe naming, its looks list as long as the line of foes (the card call, ~3000, is gone); point 1178: +100 for the dealt remark line ("Worth a remark: ..."); point 914: the run's avatar line (its title) takes ~65 more; D-0278: short; D-0594: the recruit call writes nine fields, the greeting among them; D-0619: and lists six archetypes with their meanings; D-0622: and six Persona samples; E-0215 round 5: a Talks cue per archetype and five gold examples
+        expect(p.system.length + p.user.length).toBeLessThan(r.kind === 'recruit' ? 4600 : r.kind === 'run' ? 2800 : 2200); // D-1103 point 1187: up to +450 for the foe naming, its looks list as long as the line of foes (the card call, ~3000, is gone); point 1178: +100 for the dealt remark line ("Worth a remark: ..."); point 914: the run's avatar line (its title) takes ~65 more; D-0278: short; D-0594: the recruit call writes nine fields, the greeting among them; D-0619: and lists six archetypes with their meanings; D-0622: and six Persona samples; E-0215 round 5: a Talks cue per archetype and five gold examples; D-1103 point 1214: a dealt greeting per archetype (up to ~740) in place of the two gold greetings (~4300 at worst)
         const walk = (sc: Sc & { required?: string[]; additionalProperties?: boolean }): void => {
           if (sc.type === 'object') { expect(sc.required).toEqual(Object.keys(sc.properties!)); expect(sc.additionalProperties).toBe(false); Object.values(sc.properties!).forEach(walk); }
           if (sc.type === 'array') walk(sc.items!);
@@ -130,7 +130,7 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     for (const g of [run]) {
       const p = promptFor(g);
       expect(p.user.replace(/\b[nmqf]\d+\b/g, '')).not.toMatch(/\d/);
-      expect(p.system.length + p.user.length).toBeLessThan(3400);
+      expect(p.system.length + p.user.length).toBeLessThan(3700); // D-1103 point 1216: +300 for a squad merc's remark line with its three dealt pool lines (E-0475)
       const cmds = await aiCommands(g, { transport: fake(), provider: 'haiku' });
       expect(cmds.map(c => c.id)).toEqual(g.map(r => r.id));
       cmds.forEach((c, i) => expect(checkReply(g[i]!, c.out!).bad, c.id).toEqual([]));

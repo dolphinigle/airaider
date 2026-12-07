@@ -17,7 +17,9 @@ export interface RunReq extends ReqBase {
   kind: 'run';
   title: string; hook: string; foeType: string; place: string;
   weather?: string;    // D-1114: the quest's one weather in words ("rain"), absent when clear
-  odd?: string;        // D-1103 point 1176: the quest's weird faction terms or its foes' battle mod, in plain words
+  // D-1103 points 1176, 1178, 1216 (E-0475): one or two dealt remarks: the quest's odd terms (no id), or a squad merc's match on the quest
+  // (id: that merc says it; sure: it suits them, else it works against them; like: lines of its archetype's pool in that tone), plain words
+  remarks?: { id?: string; about: string; sure?: boolean; like?: string[] }[];
   naming?: { looks: string[]; bossWord?: string }; // D-1103 point 1187: the foes to name (each one's look, in order) and the boss's word; the card call did it
   foes: string[]; boss: string; bossIs?: string; // bossIs: FT-074, the boss's gender as its art draws it
   // foes: E-0387, the fight's own foes (not the boss); a check: its curio's name (place), the reward check (prize) or a hazard (D-1103
@@ -46,7 +48,7 @@ export interface RecruitReq extends ReqBase {
   leader?: string;                               // D-1103 point 914: the avatar's title, what the company calls the leader the recruit talks to
   name: string; atom: string;                    // D-1186: the person's dealt name, given whole (the AI never writes or completes it); a dealt word for the backstory
   quirk?: string;                                // D-0548: a rare dealt speech quirk (QUIRKS), stored after the tone words in speech
-  archetypes: { name: string; what: string; trait: string; talk: string }[]; // D-0619: the six dealt archetypes (roster/archetypes.ts), each with its meaning, the trait that dealt it and how it talks (E-0215 round 5)
+  archetypes: { name: string; what: string; trait: string; talk: string; greet?: string }[]; // D-0619: the six dealt archetypes (roster/archetypes.ts), each with its meaning, the trait that dealt it and how it talks (E-0215 round 5); greet: D-1103 point 1214, a merc's first greeting dealt from that archetype's pool (E-0474)
   named?: boolean;                               // D-0614, D-0622: whether its greeting gives its first name (about half); absent for a captive
   does?: string;                                 // D-0641: the skill its greeting starts from: the highest-star skill the card gives as a fact (a starter: of all its skills), so the line matches what the unit can do
 }

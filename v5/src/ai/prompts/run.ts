@@ -44,6 +44,13 @@ function mercLine(m: RunReq['party'][number]): string {
   return `${m.id} ${m.name}${m.gender ? `, a ${m.gender}` : ''}${who ? `: ${who}` : ''}.${m.leader ? ` ${m.name.split(' ')[0]} leads the company; others may call ${m.name.split(' ')[0]} ${m.leader} at times.` : ''}${m.epithet ? ` The company calls them ${m.name.split(' ')[0]} ${m.epithet}; another merc may call them that in one bubble, once in the whole reply.` : ''}${m.ties?.length ? ` Background: ${m.ties.join('; ')}.` : ''}${tone ? ` Talks: ${tone}.` : ''}${quirk ? ` Habit, used in just one of their lines: ${quirk}.` : ''}${says ? ` At the fort says things like: ${says}` : ''}`;
 }
 
+/** D-1103 point 1216 (E-0475): a squad merc's match on the quest, for that merc to say in the intro: the fact in plain words, glad or uneasy,
+ *  and a few lines of its archetype's pool for the tone (D-1103 point 1213; the cold read: say the fact in new words, the lines set the tone) */
+function remarkLine(m: RunReq['party'][number], x: NonNullable<RunReq['remarks']>[number]): string {
+  const f = m.name.split(' ')[0];
+  return `${m.id} ${f}'s remark, for ${f} to say in the intro: ${x.about}. ${f} is ${x.sure ? 'glad of it' : 'uneasy about it'} and says it in their own words${x.like?.length ? `, in a tone like: ${x.like.map(l => `"${l}"`).join(' / ')}` : '.'}`;
+}
+
 /** D-1114 (D-1103 point 221): a step in words: the room first, then the fight or the curio and what rides on its check; D-1156 (point 640): its odds for whoever tries it;
  *  D-1103 point 1158 (E-0468): what the goer does to it with the skill, from the curio's data (a skill alone gave "talk the purse down") */
 function stepWords(r: RunReq, i: number): string {
@@ -88,10 +95,11 @@ export function runPrompt(...reqs: RunReq[]): AiPrompt {
   const user = [
     `Quest: ${r.title}. ${r.hook}`,
     `Place: ${r.place}.${r.weather ? ` Weather: ${r.weather}.` : ''} Foes: ${foeWords(r.foeType)}.`,
-    ...(r.odd ? [`Worth a remark: ${r.odd}.`] : []), // D-1103 points 1176, 1178
+    ...(r.remarks ?? []).filter(x => !x.id).map(x => `Worth a remark: ${x.about}.`), // D-1103 points 1176, 1178: the quest's odd terms
     ...(naming ? [`What to call the foes: ${naming.looks.map((l, i) => `f${i + 1} ${l}`).join('; ')}.${naming.bossWord ? ` The boss: a name built on "${naming.bossWord}".` : ''}`] : []), // point 1187 // D-1114: the LOCATION and its one weather
     'Mercs:',
     ...r.party.map(mercLine),
+    ...(before ? r.party.flatMap(m => (r.remarks ?? []).filter(x => x.id === m.id).map(x => remarkLine(m, x))) : []), // D-1103 point 1216: a merc's own remark, for the intro, in squad order
     ...lines,
     ...(a ? [a.end, ...r.party.filter(m => a.talk?.[m.id]).map(m => `Home talk, ${m.id}: ${a.talk![m.id]}.`)] : []),
   ].join('\n');
