@@ -1,24 +1,22 @@
 // Reward (D-0320, D-0304; ui-ai.md "The weekly path"; ui-language.md): the result banner, then the loot strip (gold paid counting
 // up, goods, this quest's Unknowns as face-down cards with Open), the checks row (Run.checks: each check's skill, ✓ or ✗ and who
 // tried it). D-1117: the homecoming first (the squad walks into the yard, one card a merc: part, badges, XP, level-up, line) and the
-// quest's full stats once (Recap) after the checks; the skill XP block (D-1020) stays. The run log stays one collapsed 📜 line. The player may meet a Stranger now (the engine lists reveal / hire /
-// keep / pass here). Every number is the run's or an engine read's; every button sends a listed choice. D-1146: under the banner, a strip of
+// quest's full stats once (Recap) after the checks; the skill XP block (D-1020) stays. The run log stays one collapsed 📜 line. D-1103 point 1219: no Stranger is met here (the Inn and Unknowns do it). Every number is the run's or an engine read's; every button sends a listed choice. D-1146: under the banner, a strip of
 // the world map where the squad's faces walk home from the quest's pin to the base while the homecoming plays (nothing waits on it).
 
 import { useEffect, useState } from 'react';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import { FACTION } from '../../engine/data/factions';
-import { levelNote, freePens, joinBlock, manpowerWarn, penCap, pensFull, rareDrops, wage, unitStar, abilityText, attrsText, starColor, QUEST_XP_RULE, itemLabel, itemName, itemText, rarityColor, rarityWord, dropLabel, baseCell, questRoute, atHome, HOME_BACK, type Lootbox } from '../../engine/index';
+import { levelNote, rareDrops, starColor, QUEST_XP_RULE, itemLabel, itemName, itemText, rarityColor, rarityWord, dropLabel, baseCell, questRoute, atHome, HOME_BACK, type Lootbox } from '../../engine/index';
 import { starNum } from '../icons';
 
 /** A box's contents in words, one line each (its tip; the reveal popup shows them big). */
 const boxLines = (b: Lootbox): string[] => [...b.contents.map(dropLabel), ...(b.gold ? [`${b.gold} gold`] : [])];
 import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon, pct, unitById } from '../look';
 import { GoodIcon } from '../GoodIcon';
-import { ChoiceBtn, Profile, Poses, Splash, Stars } from '../ui';
-import { HireBtn, Rest } from './parts';
-import { LeanChips, TicketStar, BaseStar, UnitIcons } from '../icons';
-import { NamedTraits } from './common';
+import { ChoiceBtn } from '../ui';
+import { Rest } from './parts';
+import { LeanChips, TicketStar, BaseStar } from '../icons';
 import type { ScreenProps } from './props';
 import { Badge, Chip, CountUp, NodeChip, Panel, PortraitCard, tip } from '../kit';
 import './results.css';
@@ -97,30 +95,6 @@ function Checks({ s }: { s: GameState }) {
   );
 }
 
-function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, 'cs' | 'send'>) {
-  const hire = findChoice(cs, 'hire', c => c.unit === m.id), keep = findChoice(cs, 'keep', c => c.unit === m.id), pass = findChoice(cs, 'pass', c => c.unit === m.id);
-  const sell = m.captive ? findChoice(cs, 'sell', c => c.id === m.id) : undefined; // D-1103 point 756: a captive is sold, not let go
-  return (
-    <div className="metcard">
-      <Splash m={m} name={m.name} className="metsplash" />
-      <div>
-        <b>{m.name}</b> <Stars n={unitStar(m)} /> {m.captive ? <Chip size="sm" icon="⛓" tip={['Captive', 'no wage']} /> : <Chip size="sm" icon="🪙" n={wage(m)} tip={['Wage', `Lv ${m.level}`]} />}
-        <div><UnitIcons m={m} /></div>
-        <NamedTraits m={m} />
-        <p className="note">{abilityText(m)} · {attrsText(m)}</p>
-        <div className="row"><LeanChips leans={m.leans ?? []} /></div>
-        <Profile m={m} />
-        <Poses m={m} />
-        <div className="row">
-          {!m.captive && <HireBtn s={s} c={hire} send={send} kind="small go" why={joinBlock(s, 'merc')}>Hire</HireBtn>}
-          {m.captive && <ChoiceBtn c={keep} send={send} kind="small go" why={pensFull(s)}>{`Keep ⛓ ${s.roster.pens.length}/${penCap(s)}`}</ChoiceBtn>}
-          {sell ? <ChoiceBtn c={sell} send={send} kind="small">{`Sell 💰${String(sell.preview?.price ?? '')}`}</ChoiceBtn> : <ChoiceBtn c={pass} send={send} kind="small">Let go</ChoiceBtn>}
-        </div>
-        {!m.captive && hire && manpowerWarn(s, 'merc') && <p className="warnline" data-testid="manpower-warn">👥 {manpowerWarn(s, 'merc')}</p>}
-      </div>
-    </div>
-  );
-}
 
 /** The walk home's strip height (a low band of the map: the pin and the base framed). */
 const homeRange = (W: number): [number, number] => [140, W < 700 ? 170 : 210];
@@ -175,13 +149,7 @@ export function Reward({ s, cs, send }: ScreenProps) {
           </div>
         );
       })()}
-      {s.roster.met.length > 0 && (
-        <Panel className="rw-met" testid="met">
-          {s.roster.met.some(m => !m.captive) && joinBlock(s, 'merc') && <p className="warnline" data-testid="hire-block">{joinBlock(s, 'merc')}</p>}
-          {s.roster.met.some(m => m.captive) && freePens(s) <= 0 && <p className="warnline">{pensFull(s)}</p>}
-          {s.roster.met.map(m => <Met key={m.id} s={s} m={m} cs={cs} send={send} />)}
-        </Panel>
-      )}
+      {/* D-1103 point 1219 (the designer: "you havent removed the recruit preview on end of week screen (specifially the quest result cscreen), its useless and out of place"): the met Strangers and captives are not shown here; the Inn and Unknowns screens hire, keep or let them go */}
       <details className="rw-log"><summary {...tip(['The run, as it went', `${run.log.length} lines`])}>📜 {run.log.length}</summary><div className="log">{run.log.map((l, i) => <div key={i}>{l}</div>)}</div></details>
       <Rest cs={cs} send={send} handled={['reveal', 'hire', 'keep', 'pass', 'continue']} />
       {cta}
