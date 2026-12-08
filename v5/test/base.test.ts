@@ -849,6 +849,14 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(gh.share).toBeCloseTo(s.roster.mercs.length / endManpower(), 9);
     expect(gh.share + co.share).toBeLessThanOrEqual(1 + 1e-9);
     expect(gh.eff).toBeCloseTo(gh.share * P.prestige.bonusPairEff, 9);
+    // D-1103 point 1262 (the designer: "guild hall AND colosseum combined will never exceed 60% right? thats the principle"): a roster far over the
+    // end's manpower (over the limit, or a difficulty's extra) still sums to the pair's top
+    const big = clone(s), m0 = big.roster.mercs[0]!;
+    for (let i = 0; i < 40; i++) big.roster.mercs.push({ ...clone(m0), id: `xm${i}` });
+    for (let i = 0; i < 30; i++) big.roster.thralls.push({ ...clone(m0), id: `xt${i}`, thrall: true } as typeof m0);
+    const gh2 = uniqueBonus(big, 'Guild Hall')!, co2 = uniqueBonus(big, 'Colosseum')!;
+    expect(gh2.eff + co2.eff).toBeLessThanOrEqual(P.prestige.bonusPairEff + 1e-9);
+    expect(gh2.eff + co2.eff).toBeCloseTo(P.prestige.bonusPairEff, 9); // a full roster gets the whole pair
     for (const name of ['Library', 'Garden', 'Guild Hall', 'Colosseum', 'Museum', 'Salon', 'Zoo', 'Tournament Grounds']) expect(uniqueBonus(s, name), name).not.toBeNull();
   });
   it('P23 (D-0606): buying an upgrade changes Prestige held by nothing; P25 (D-1103 point 1260; was a star each, D-1179): a held relic adds no Prestige', () => {

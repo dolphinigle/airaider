@@ -33,6 +33,9 @@ export const BONUS_WORDS: Record<string, string> = {
   Zoo: "the company's Morale (or its thralls' Terror, if higher)", 'Tournament Grounds': "the company's average level",
 };
 
+/** The Guild Hall's and the Colosseum's yardstick (point 1262): the end's manpower, or the roster's whole manpower when that is more. */
+const pairYard = (s: GameState): number => Math.max(endManpower(), s.roster.mercs.length + P.base.thrallHousing * s.roster.thralls.length);
+
 /** A Prestige building's unique bonus now: its share, 0 to 1, the Effectiveness it adds, and what it reads in words. */
 export function uniqueBonus(s: GameState, name: string): BonusRead | null {
   const words = BONUS_WORDS[name];
@@ -44,8 +47,10 @@ export function uniqueBonus(s: GameState, name: string): BonusRead | null {
       const h = prestigeInUse(s), m = endPrestige(); share = h / m; now = `${Math.round(h)} of ${Math.round(m)} Prestige spent`; break;
     }
     case 'Garden': { const all = makeable(), made = all.filter(g => (s.base.flows[g]?.made ?? 0) > 0).length; share = made / all.length; now = `${made} of ${all.length} kinds`; break; }
-    case 'Guild Hall': { const n = s.roster.mercs.length, m = endManpower(); share = n / m; now = `${n} mercs of a manpower of ${r1(m)}`; break; }
-    case 'Colosseum': { const n = s.roster.thralls.length, mp = n * P.base.thrallHousing, m = endManpower(); share = mp / m; now = `${n} thralls (${r1(mp)} manpower) of ${r1(m)}`; break; }
+    // D-1103 point 1262 (the designer: "guild hall AND colosseum combined will never exceed 60% right? thats the principle"): both shares read
+    // the same yardstick, the end's manpower or the roster's whole manpower if more (over the limit, or a difficulty's extra), so they sum to at most 1
+    case 'Guild Hall': { const n = s.roster.mercs.length, m = pairYard(s); share = n / m; now = `${n} mercs of a manpower of ${r1(m)}`; break; }
+    case 'Colosseum': { const n = s.roster.thralls.length, mp = n * P.base.thrallHousing, m = pairYard(s); share = mp / m; now = `${n} thralls (${r1(mp)} manpower) of ${r1(m)}`; break; }
     case 'Museum': { // the designer: "museum should be based on the sum of relic value stars equipped, not relic quality star": the relics held,
       // their Value stars summed, against the end's manpower limit of units each holding a top-Value relic
       const sum = relicsInUse(s).reduce((a, r) => a + valueStar(r.value), 0), most = Math.round(endManpower() * P.relic.valueRows.length);
