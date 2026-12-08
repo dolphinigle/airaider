@@ -81,7 +81,7 @@ describe('D-1103 point 1083: every splash input is a look edit', () => {
     for (const r of LOOK_ROWS) expect(text, r.key).toMatch(new RegExp(`^ {2}${r.label}: .+$`, 'm'));
     expect(text).toContain('  Colours: navy, brass and salt white (edited: the next splash redraw draws it)');
     expect(text).toContain('  Splash pose: standing tall on planted feet, the sabre drawn and lowered');
-    expect(text).toContain('lookName|lookBody|lookFace|lookExpression|lookPersonality|lookDetails|lookClothes|lookGear|lookColours|lookPose|lookNeutral|lookHappy|lookSerious|lookShocked <text>');
+    expect(text).toContain('lookName|lookBody|lookFace|lookExpression|lookPersonality|lookDetails|lookClothes|lookGear|lookColours|lookPose|lookNeutral|lookHappy|lookSerious|lookShocked|poseIdle');
     expect(text).toContain('`regen m1 lookonly`');
   });
 

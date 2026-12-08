@@ -17,12 +17,20 @@ export interface SkillState {
 }
 
 /** D-1216, D-1103 point 1002: what a player edit may change (body: the Body type; background: which one; backgroundShown, styleShown: what that trait is shown as). */
-export type EditField = 'name' | 'ability' | 'height' | 'archetype' | 'lore' | 'title' | 'body' | 'background' | 'backgroundShown' | 'styleShown' | 'bio' | 'disposition' | LookField; // bio: D-1103 point 1047; disposition: point 1141; ability: point 1148 (its shown name)
+export type EditField = 'name' | 'ability' | 'height' | 'archetype' | 'lore' | 'title' | 'body' | 'background' | 'backgroundShown' | 'styleShown' | 'bio' | 'disposition' | LookField | PoseKey | FlavorField; // bio: D-1103 point 1047; disposition: point 1141; ability: point 1148 (its shown name); PoseKey: point 1258; FlavorField: point 1259
+/** D-1103 point 1259 (the designer: "also make everything flavor about merc and thralls editalbe. in particular speech samples"): the
+ *  unit's flavor lines, stored as typed (no AI call): speechExamples (one sample a line), speech (its tone; quirk), persona, voice (the
+ *  archetype whose voice set it speaks with), greeting and the barks (one line each; mercs only, D-0613: a thrall or captive has none). */
+export type FlavorField = 'speechExamples' | 'speech' | 'persona' | 'voice' | 'greeting' | 'barkJob' | 'barkQuest' | 'barkGift';
 /** D-1103 points 1044, 1083: every written-look line the splash is drawn from, the player's to rewrite (Merc.lookEdits): the concept
  *  line (the spec's name), body, face, expression, personality, details, clothes, gear, colours (names, comma-separated), the splash pose
  *  and the four face portraits. */
 export type LookKey = 'name' | 'body' | 'face' | 'expression' | 'personality' | 'details' | 'clothes' | 'gear' | 'colours' | 'pose' | 'neutral' | 'happy' | 'serious' | 'shocked';
-export type LookEdits = Partial<Record<LookKey, string>>;
+/** D-1103 point 1258 (the designer: "make pose generation work like splash: thers an "pose only" button and you can edit the poses"):
+ *  every sprite-sheet pose line the sheet is drawn from (the spec's poses but the splash's), the player's to rewrite (Merc.lookEdits);
+ *  the edit field is the key itself ('poseIdle'). */
+export type PoseKey = 'poseIdle' | 'poseLeisure' | 'poseRest' | 'poseRestA' | 'poseRestB' | 'poseSerious' | 'poseHurt' | 'poseVictory' | 'poseWork' | 'poseWorkA' | 'poseWorkB' | 'poseWindup' | 'poseAttack';
+export type LookEdits = Partial<Record<LookKey | PoseKey, string>>;
 /** The edit command's field for a look line: 'lookBody', 'lookPose', 'lookHappy', ... */
 export type LookField = `look${Capitalize<LookKey>}`;
 /** skin: the AI's reskin (a background, D-0298; the fighting style's exact weapon or school, D-0584). skill: a style trait's class (D-0585). */

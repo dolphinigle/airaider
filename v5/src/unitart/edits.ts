@@ -1,8 +1,9 @@
-// D-1103 points 1044, 1083 (docs/design/unit-art.md section 3): every written-look line the splash is drawn from, as the player sees and
+// D-1103 points 1044, 1083 (docs/design/unit-art.md section 3): every written-look line the splash is drawn from (point 1258: and every
+// sprite pose line the sheet is drawn from), as the player sees and
 // rewrites it (Merc.lookEdits), and those lines read from and put back on a spec. Light on purpose: the web imports it.
 
 import { LOOK_MAX } from '../engine/index';
-import type { LookEdits, LookField, LookKey } from '../engine/types';
+import type { LookEdits, LookField, LookKey, PoseKey } from '../engine/types';
 import type { ArtSpec } from './build';
 
 export { LOOK_MAX };
@@ -24,6 +25,14 @@ export const LOOK_ROWS: readonly { key: LookKey; field: LookField; label: string
   ['neutral', 'Calm face'], ['happy', 'Happy face'], ['serious', 'Serious face'], ['shocked', 'Shocked face'],
 ] as const).map(([key, label]) => ({ key, field: `look${key.charAt(0).toUpperCase()}${key.slice(1)}` as LookField, label }));
 
+/** D-1103 point 1258: the sprite pose lines in the sheet's order (sheetPrompt), each key (also its edit field) and its label; where it
+ *  sits in the spec's poses (a slot, or rest's and work's pose, a and b). */
+export const POSE_ROWS: readonly { key: PoseKey; field: PoseKey; label: string; slot: string; part?: 'pose' | 'a' | 'b' }[] = ([
+  ['poseIdle', 'Idle', 'idle'], ['poseLeisure', 'Leisure', 'leisure'], ['poseRest', 'Rest', 'rest', 'pose'], ['poseRestA', 'Rest A', 'rest', 'a'], ['poseRestB', 'Rest B', 'rest', 'b'],
+  ['poseSerious', 'Serious', 'serious'], ['poseHurt', 'Hurt', 'hurt'], ['poseVictory', 'Victory', 'victory'],
+  ['poseWork', 'Work', 'work', 'pose'], ['poseWorkA', 'Work A', 'work', 'a'], ['poseWorkB', 'Work B', 'work', 'b'], ['poseWindup', 'Wind-up', 'windup'], ['poseAttack', 'Attack', 'attack'],
+] as const).map(([key, label, slot, part]) => ({ key, field: key, label, slot, ...(part ? { part } : {}) }));
+
 /** The colour scheme as the splash prompt says it: "crimson, bone white and black". */
 export const colourText = (cs: ArtSpec['colors'] | undefined): string =>
   (cs ?? []).map(c => (Array.isArray(c) ? c[0] : c)).join(', ').replace(/, ([^,]*)$/, ' and $1');
@@ -43,14 +52,31 @@ export function lookText(sp: Partial<ArtSpec> | Record<string, unknown> | undefi
   return out;
 }
 
-/** The player's look lines over a spec, each where the splash prompt reads it (an empty edit leaves the spec's own line). */
+/** D-1103 point 1258: every sprite pose line a spec holds, as the sheet prompt reads it (a missing wind-up: none, the prompt's stock one). */
+export function poseText(sp: Partial<ArtSpec> | Record<string, unknown> | undefined): LookEdits {
+  const p = ((sp ?? {}) as Partial<ArtSpec>).poses as Record<string, unknown> | undefined, out: LookEdits = {};
+  for (const r of POSE_ROWS) {
+    const at = p?.[r.slot], v = r.part ? (at && typeof at === 'object' ? (at as Record<string, unknown>)[r.part] : undefined) : at;
+    if (typeof v === 'string' && v.trim()) out[r.key] = v;
+  }
+  return out;
+}
+
+/** The player's look lines over a spec, each where the splash prompt reads it (an empty edit leaves the spec's own line); point 1258:
+ *  the pose lines where the sheet prompt reads them. */
 export function applyLookEdits<T extends Partial<ArtSpec>>(sp: T, e: LookEdits | undefined): T {
-  const v = (k: LookKey): string | undefined => (typeof e?.[k] === 'string' && e[k]!.trim() ? e[k]!.trim() : undefined);
-  if (!e || !LOOK_ROWS.some(r => v(r.key))) return sp;
+  const v = (k: LookKey | PoseKey): string | undefined => (typeof e?.[k] === 'string' && e[k]!.trim() ? e[k]!.trim() : undefined);
+  const pe = POSE_ROWS.filter(r => v(r.key));
+  if (!e || (!LOOK_ROWS.some(r => v(r.key)) && !pe.length)) return sp;
   const out: Partial<ArtSpec> = { ...sp };
   for (const k of PLAIN_KEYS) { const x = v(k); if (x) out[k] = x; }
   const c = v('colours'); if (c) out.colors = parseColours(c, sp.colors);
   const p = v('pose'); if (p) out.poses = { ...(sp.poses ?? {}), splash: p } as ArtSpec['poses'];
   if (MOOD_KEYS.some(m => v(m))) out.faces = { ...(sp.faces ?? {}), ...Object.fromEntries(MOOD_KEYS.flatMap(m => (v(m) ? [[m, v(m)!]] : []))) };
+  if (pe.length) {
+    const poses = { ...(out.poses ?? {}) } as Record<string, unknown>;
+    for (const r of pe) poses[r.slot] = r.part ? { ...((poses[r.slot] ?? {}) as object), [r.part]: v(r.key)! } : v(r.key)!;
+    out.poses = poses as ArtSpec['poses'];
+  }
   return out as T;
 }

@@ -5,7 +5,7 @@
 import ART from '../data/art-deal.json';
 import { BACKGROUNDS, SIZE_TRAITS, type Race } from '../data/content';
 import { chance, pick, seedRng, weighted } from '../rng';
-import type { ArtSet, EditField, GameEvent, LookEdits, LookField, LookKey, Merc, Trait, UnitLook } from '../types';
+import type { ArtSet, BarkOn, EditField, FlavorField, GameEvent, LookEdits, LookField, LookKey, Merc, PoseKey, Trait, UnitLook } from '../types';
 import { err, hash, info } from '../util';
 import { ARCHETYPES, TEMPERAMENTS, archetypeName } from './archetypes';
 
@@ -78,6 +78,14 @@ export const LOOK_MAX = 600;
 /** D-1103 point 1002: the Body types a unit may take, its race and gender's art table's (the dealt ones), as trait names. */
 export const bodyTypesFor = (m: Pick<Merc, 'traits'>): string[] => Object.keys(artTable(traitOf(m, 'race'), traitOf(m, 'gender'))?.body ?? {}).map(bodyTypeName);
 export const SHOWN_MAX = 40;
+/** D-1103 point 1259: a flavor line's length (a speech sample, a greeting, a bark, the persona, the speech tone), and how many lines a
+ *  list takes (the speech samples, each bark's): Claude's numbers, room above what the recruit call writes (D-0361's two short remarks). */
+export const SAY_MAX = 200;
+export const SAY_LINES = 4;
+/** D-1103 point 1259: a list field's lines as typed: one a line, or split on " | " (the text UI's one-line form). */
+export const sayLines = (v: string): string[] => v.split(/\n|\s*\|\s*/).map(x => x.trim()).filter(Boolean);
+const BARK_OF: Partial<Record<FlavorField, BarkOn>> = { barkJob: 'job', barkQuest: 'quest', barkGift: 'gift' };
+const BARK_WORD: Record<BarkOn, string> = { job: 'lines when given a job', quest: 'lines when sent on a quest', gift: 'lines when given a relic' };
 export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEvent[]): void {
   const v = value.trim();
   switch (field) {
@@ -137,6 +145,44 @@ export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEven
       if (Object.keys(e).length) m.lookEdits = e; else delete m.lookEdits;
       return info(ev, v ? `${m.name}'s ${LOOK_WORD[k]} for the art saved: the next splash or sprites redraw draws it.` : `${m.name}'s ${LOOK_WORD[k]} for the art is back to the drawn one.`);
     }
+    case 'poseIdle': case 'poseLeisure': case 'poseRest': case 'poseRestA': case 'poseRestB': case 'poseSerious': case 'poseHurt': case 'poseVictory':
+    case 'poseWork': case 'poseWorkA': case 'poseWorkB': case 'poseWindup': case 'poseAttack': { // D-1103 point 1258: a sprite pose line, rewritten; empty: back to the drawn one
+      const e = { ...(m.lookEdits ?? {}) };
+      if (v) e[field] = v.slice(0, LOOK_MAX); else delete e[field];
+      if (Object.keys(e).length) m.lookEdits = e; else delete m.lookEdits;
+      return info(ev, v ? `${m.name}'s ${POSE_WORD[field]} pose saved: the next sprites redraw draws it.` : `${m.name}'s ${POSE_WORD[field]} pose is back to the drawn one.`);
+    }
+    // D-1103 point 1259 (the designer: "also make everything flavor about merc and thralls editalbe. in particular speech samples"): stored as typed, no AI call
+    case 'speechExamples': { // one sample a line; empty: the stock card line
+      const xs = sayLines(v);
+      if (xs.length > SAY_LINES || xs.some(x => x.length > SAY_MAX)) return err(ev, `Speech samples: at most ${SAY_LINES}, each at most ${SAY_MAX} letters.`);
+      if (xs.length) m.speechExamples = xs; else delete m.speechExamples;
+      delete m.speechExample;
+      return info(ev, xs.length ? `${m.name}'s speech samples saved.` : `${m.name}'s speech samples cleared.`);
+    }
+    case 'speech': case 'persona': case 'greeting': {
+      if (v.length > SAY_MAX) return err(ev, `At most ${SAY_MAX} letters.`);
+      if (field === 'greeting' && (m.thrall || m.captive)) return err(ev, 'A thrall or a captive greets no one (D-0613).');
+      if (v) m[field] = v; else delete m[field];
+      const word = field === 'speech' ? 'way of speaking' : field;
+      return info(ev, v ? `${m.name}'s ${word} saved.` : `${m.name}'s ${word} cleared${field === 'greeting' ? ': the stock greeting' : ''}.`);
+    }
+    case 'voice': { // the archetype whose voice set it speaks with (D-0785); empty: its first archetype's
+      if (!v) { delete m.voice; return info(ev, `${m.name} speaks in its first archetype's voice.`); }
+      const name = archetypeName(v);
+      if (!name) return err(ev, `No such archetype: ${v}.`);
+      m.voice = name;
+      return info(ev, `${m.name} speaks in the ${name} voice.`);
+    }
+    case 'barkJob': case 'barkQuest': case 'barkGift': { // one line each; empty: the stock lines
+      if (m.thrall || m.captive) return err(ev, 'A thrall or a captive has no such lines (D-0613).');
+      const on = BARK_OF[field]!, xs = sayLines(v);
+      if (xs.length > SAY_LINES || xs.some(x => x.length > SAY_MAX)) return err(ev, `At most ${SAY_LINES} lines, each at most ${SAY_MAX} letters.`);
+      const b = { ...(m.barks ?? {}) };
+      if (xs.length) b[on] = xs; else delete b[on];
+      if (Object.keys(b).length) m.barks = b; else delete m.barks;
+      return info(ev, xs.length ? `${m.name}'s ${BARK_WORD[on]} saved.` : `${m.name}'s ${BARK_WORD[on]} are the stock ones again.`);
+    }
     case 'body': { // D-1103 point 1002: one of the race and gender's body types; the next redraw draws it
       const list = bodyTypesFor(m), name = list.find(b => b.toLowerCase() === v.toLowerCase());
       if (!name) return err(ev, list.length ? `Body type is one of ${list.join(', ')}.` : 'This unit has no body types to pick from.');
@@ -166,14 +212,21 @@ const LOOK_KEY: Record<LookField, LookKey> = { lookName: 'name', lookBody: 'body
   lookClothes: 'clothes', lookGear: 'gear', lookColours: 'colours', lookPose: 'pose', lookNeutral: 'neutral', lookHappy: 'happy', lookSerious: 'serious', lookShocked: 'shocked' };
 const LOOK_WORD: Record<LookKey, string> = { name: 'concept', body: 'body', face: 'face', expression: 'expression', personality: 'personality', details: 'details',
   clothes: 'clothes', gear: 'gear', colours: 'colours', pose: 'splash pose', neutral: 'calm face', happy: 'happy face', serious: 'serious face', shocked: 'shocked face' };
-/** D-1103 point 1083: a Look only write lands as the unit's look edits, every line (the art and the kept look stay); Splash draws from them. */
+/** D-1103 point 1258: each sprite pose line as an event names it. */
+const POSE_WORD: Record<PoseKey, string> = { poseIdle: 'idle', poseLeisure: 'leisure', poseRest: 'rest', poseRestA: 'rest A', poseRestB: 'rest B', poseSerious: 'serious',
+  poseHurt: 'hurt', poseVictory: 'victory', poseWork: 'work', poseWorkA: 'work A', poseWorkB: 'work B', poseWindup: 'wind-up', poseAttack: 'attack' };
+/** D-1103 point 1083: a Look only write lands as the unit's look edits, every line (the art and the kept look stay); Splash draws from them.
+ *  Point 1258: a Pose only write is the pose lines (Redraw sprites only draws them). A write replaces its own kind's lines; the other
+ *  kind's edits stay. */
 export function applyLookWritten(m: Merc | undefined, edits: LookEdits, ev: GameEvent[]): void {
   if (!m) return info(ev, 'The unit is gone; its new look is not kept.');
-  const e: LookEdits = {};
-  for (const k of Object.keys(LOOK_WORD) as LookKey[]) { const v = edits[k]; if (typeof v === 'string' && v.trim()) e[k] = v.trim().slice(0, LOOK_MAX); }
+  const poses = (Object.keys(POSE_WORD) as PoseKey[]).some(k => typeof edits[k] === 'string' && edits[k]!.trim());
+  const mine = (poses ? Object.keys(POSE_WORD) : Object.keys(LOOK_WORD)) as (LookKey | PoseKey)[], e: LookEdits = {};
+  for (const k of mine) { const v = edits[k]; if (typeof v === 'string' && v.trim()) e[k] = v.trim().slice(0, LOOK_MAX); }
   if (!Object.keys(e).length) return err(ev, 'The new look came back empty.');
-  m.lookEdits = e;
-  info(ev, `${m.name}'s new look is written: edit any line, then redraw the splash to draw it.`);
+  const kept = Object.fromEntries(Object.entries(m.lookEdits ?? {}).filter(([k]) => !(mine as string[]).includes(k)));
+  m.lookEdits = { ...kept, ...e };
+  info(ev, poses ? `${m.name}'s new poses are written: edit any, then redraw the sprites only to draw them.` : `${m.name}'s new look is written: edit any line, then redraw the splash to draw it.`);
 }
 
 /** D-1215: a finished regenerate waits beside the old art; the player keeps one (Claude's proposal, unit-art.md section 3). */

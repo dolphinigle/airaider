@@ -30,10 +30,11 @@ const fail = (id: string, name: string, text: string): void => {
  * shown, so a first draw never draws the sprites); 'sprites' writes new poses on the current look and draws the sheet from the current splash.
  */
 // 'splash': D-1103 point 1044, the splash and faces again from the kept written look (the player's edits on it), no writer;
-// 'lookonly': point 1083, the writer alone (no image): its whole look lands as the unit's look edits, for 'splash' to draw
-export type RedrawPart = 'look' | 'lookonly' | 'sprites' | 'splash';
+// 'lookonly': point 1083, the writer alone (no image): its whole look lands as the unit's look edits, for 'splash' to draw;
+// 'poseonly' and 'sheet': D-1103 point 1258, the same two for the poses (the pose writer alone; the sheet from the written poses)
+export type RedrawPart = 'look' | 'lookonly' | 'sprites' | 'splash' | 'poseonly' | 'sheet';
 /** Whether a part can run for the merc: 'sprites' needs its own kept look and art, or the shared set it shows (D-1103 point 923). */
-export const canRedraw = (m: Merc, part: RedrawPart): boolean => part === 'look' || canPose(m); // 'sprites', 'splash' and 'lookonly' (its look feeds 'splash') keep a drawn look
+export const canRedraw = (m: Merc, part: RedrawPart): boolean => part === 'look' || canPose(m); // 'sprites', 'splash', 'lookonly' (its look feeds 'splash'), 'poseonly' and 'sheet' keep a drawn look
 
 /** Start redrawing a merc (no-op while its redraw runs). `send` and `week` deliver the result; an open card refreshes them (bindRedraw). */
 export async function startRedraw(m: Merc, week: number, send: (c: Choice) => void, part: RedrawPart = 'look', base = '/ai'): Promise<void> {
@@ -60,9 +61,9 @@ export async function startRedraw(m: Merc, week: number, send: (c: Choice) => vo
     if (j.done && j.result) {
       if (job.seed !== gameSeed) return fail(m.id, m.name, 'another game is open now, so the new art is not kept');
       jobs.delete(m.id); changed();
-      if (!j.result.art) { // point 1083: Look only: the new look's lines as the unit's look edits, the art stays
+      if (!j.result.art) { // point 1083: Look only: the new look's lines as the unit's look edits, the art stays (point 1258: Pose only, the poses')
         if (!j.result.edits) return fail(m.id, m.name, 'no look came back');
-        job.send({ id: 'lookWritten', label: 'New look', cmd: { t: 'lookWritten', merc: m.id, edits: j.result.edits } });
+        job.send({ id: 'lookWritten', label: part === 'poseonly' ? 'New poses' : 'New look', cmd: { t: 'lookWritten', merc: m.id, edits: j.result.edits } });
         return;
       }
       const art: ArtSet = { ...j.result.art, week: job.week };

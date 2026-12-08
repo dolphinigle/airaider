@@ -15,6 +15,10 @@
 //   'sprites' the pose write on the merc's current look (write.ts renderPoses), then the sheet drawn from its current splash.png and cut;
 //             the current splash and faces are copied in. Point 923: a merc still on the shared set art (no art of its own) runs it too,
 //             on the set's own spec (E-0354's tables) and a reference composed from the set's cut splash and faces (unitart/setref.py)
+//   'poseonly' D-1103 point 1258: the pose write alone, no image (about $0.002): its pose lines come back as the unit's look edits
+//             (edits.ts poseText), the art stays; 'sheet' then draws from them
+//   'sheet'   point 1258: no writer: the sprite sheet from the current splash and the kept poses with the player's edits (as 'splash' is
+//             to the look); the splash and faces stay
 // Every call (the writer, each image, cut.py's Haiku reads) also goes to the AI log as an AiCallRecord (o.log: the proxy and the CLI
 // pass logToFile; kinds art-look, art-poses, art-splash, art-sheet, art-read, art-check, art-fx).
 
@@ -33,7 +37,7 @@ import { dealSuggestions } from '../src/unitart/deal';
 import type { ArtInput } from '../src/unitart/input';
 import type { InstalledLook } from '../src/unitart/shared';
 import { noBulge, SHEET_SIZE, SHEET_TEMPLATE, SPLASH_SIZE, sheetPrompt, splashPrompt } from '../src/unitart/prompts';
-import { applyLookEdits, lookText } from '../src/unitart/edits';
+import { applyLookEdits, lookText, poseText } from '../src/unitart/edits';
 import { BULGE, renderPoses, renderWrite, WRITE_CALL } from '../src/unitart/write';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -48,7 +52,7 @@ export const SET_BASE = /^img\/units\/(shared\/)?([a-z]+-(?:man|woman))\/([a-z0-
 /** Where the run folders go: $UNIT_ART_DIR, else v5/public/img/gen (gitignored; a link to the assets folder on the designer's machine). */
 export const artDir = (): string => process.env.UNIT_ART_DIR ?? resolve(HERE, '../public/img/gen');
 /** D-1103 point 915: the redraw's parts (each button's); point 1242: the whole ('full', splash and sheet at once) is gone. */
-export type RegenPart = 'look' | 'lookonly' | 'sprites' | 'splash'; // 'splash': D-1103 point 1044, the splash and faces from the kept written look (the player's edits on it), no writer; the sprites stay; 'lookonly': point 1083, the writer alone
+export type RegenPart = 'look' | 'lookonly' | 'sprites' | 'splash' | 'poseonly' | 'sheet'; // 'splash': D-1103 point 1044, the splash and faces from the kept written look (the player's edits on it), no writer; the sprites stay; 'lookonly': point 1083, the writer alone; 'poseonly', 'sheet': point 1258, the same two for the poses
 const CUT_ALL = ['Cutting', 'Checking', 'Reading height', 'Scaling the frames', 'Checking the images', 'Reading effects'];
 /** Each part's step labels, in order (cut.py's are relayed from its STEP lines). */
 export const STEP_LABELS: Record<RegenPart, string[]> = {
@@ -56,6 +60,8 @@ export const STEP_LABELS: Record<RegenPart, string[]> = {
   lookonly: ['Choosing ideas', 'Writing the look', 'Saving'],
   sprites: ['Choosing ideas', 'Writing the poses', 'Drawing the sprite sheet', ...CUT_ALL, 'Saving'],
   splash: ['Choosing ideas', 'Reading the look', 'Drawing splash and faces', 'Cutting', 'Checking', 'Checking the images', 'Keeping the sprites', 'Saving'],
+  poseonly: ['Choosing ideas', 'Writing the poses', 'Saving'],
+  sheet: ['Choosing ideas', 'Reading the poses', 'Drawing the sprite sheet', ...CUT_ALL, 'Saving'],
 };
 const FRAMES = ['idle', 'idle-b', 'leisure', 'rest', 'rest-b', 'serious', 'hurt', 'celebrate', 'work', 'work-b', 'walk', 'walk-b', 'windup', 'attack'];
 /** The files a run's sheet gave (the 'look' part copies them from the current set) and its splash gave (the 'sprites' part copies them). */
@@ -211,11 +217,12 @@ export function withEdits(look: UnitLook, edits: ArtInput['edits']): UnitLook {
     ...(e.clothes?.trim() ? { clothes: noBulge(sp.clothes!) } : {}), ...(e.gear?.trim() ? { gear: sp.gear! } : {}),
     ...(e.colours?.trim() ? { colours: (sp.colors ?? []).map(([name, hex]) => ({ name, hex, source: l.colours.find(c => c.name.toLowerCase() === name.toLowerCase())?.source ?? 'own' })) } : {}) } };
 }
-/** D-1103 points 1044, 1083: the written look a merc's shared art was drawn from (every line the splash reads), for the card. */
+/** D-1103 points 1044, 1083: the written look a merc's shared art was drawn from (every line the splash reads; point 1258: and every
+ *  sprite pose line), for the card. */
 export function setWrittenLook(base: string): LookEdits | null {
   try {
-    const w = lookText(setLook(base).spec);
-    return w.body && w.face ? w : null;
+    const sp = setLook(base).spec, w = lookText(sp);
+    return w.body && w.face ? { ...w, ...poseText(sp) } : null;
   } catch { return null; }
 }
 
@@ -226,11 +233,12 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
   const fromSet = !o.current?.art && o.set ? o.set : '', setSp = keepsSprites && fromSet ? setSprites(fromSet) : null;
   // point 1242: the sprites a kept-sprites part copies in: the kept art's own sheet, or the set's; with neither the new set is splash-only
   const ownSprites = !!o.current?.art && !o.current.art.splashOnly, splashOnly = keepsSprites && !setSp && !ownSprites;
-  const cur0: { art?: ArtSet; look?: UnitLook } | undefined = fromSet && (part === 'sprites' || part === 'splash') ? { look: setLook(fromSet) } : o.current;
+  const poses = part === 'sprites' || part === 'poseonly' || part === 'sheet'; // the parts on the kept look's poses (point 1258)
+  const cur0: { art?: ArtSet; look?: UnitLook } | undefined = fromSet && (poses || part === 'splash') ? { look: setLook(fromSet) } : o.current;
   const cur = cur0?.look ? { ...cur0, look: withEdits(cur0.look, input.edits) } : cur0, curSpec = cur?.look?.spec as unknown as ArtSpec | undefined; // point 1044: the player's edits on the kept look
-  if (part === 'sprites' && (!(cur?.art || fromSet) || !cur?.look || !curSpec?.poses)) throw new Error('Redraw the look and splash first: there is no drawn look to pose');
+  if (poses && (!(cur?.art || fromSet) || !cur?.look || !curSpec?.poses)) throw new Error('Redraw the look and splash first: there is no drawn look to pose');
   if (part === 'splash' && (!cur?.look || !curSpec?.body || !(cur.art || setSp))) throw new Error('Redraw the look and splash first: there is no written look to draw again');
-  const from = part === 'lookonly' || fromSet || !cur?.art ? '' : currentRun(dir, cur.art, keepsSprites && ownSprites ? 'u-idle.webp' : 'splash.png');
+  const from = part === 'lookonly' || part === 'poseonly' || fromSet || !cur?.art ? '' : currentRun(dir, cur.art, keepsSprites && ownSprites ? 'u-idle.webp' : 'splash.png');
   try { mkdirSync(dir, { recursive: true }); } catch { /* a link to a folder that is there */ }
   const name = `${input.id.replace(/[^A-Za-z0-9_-]/g, '')}-${Date.now().toString(36)}`, run = join(dir, name);
   mkdirSync(run, { recursive: true });
@@ -318,7 +326,15 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
       pSplash = splashPrompt(drawn);
       prompts = `== splash (the kept look${input.edits ? ', the player\'s edits on it' : ''})\n${pSplash}\n`;
       save(run, 'look.json', { look, check: checked.check, deal });
-    } else if (part === 'sprites') {
+    } else if (part === 'sheet') { // point 1258: no writer: the kept poses (with the player's edits) draw the sheet again
+      const checked = checkSpec(curSpec!, deal);
+      // the splash and faces are drawn already; the player's lines stand as typed (the check never rewrites an edited line)
+      const spec = applyLookEdits({ ...checked.spec, poses: { ...checked.spec.poses, splash: curSpec!.poses.splash }, faces: curSpec!.faces } as ArtSpec, input.edits);
+      look = { ...cur!.look!, spec: spec as unknown as Record<string, unknown> };
+      pSheet = sheetPrompt(spec);
+      prompts = `== sheet (the kept poses${input.edits ? ', the player\'s edits on them' : ''})\n${pSheet}\n`;
+      save(run, 'look.json', { look, check: checked.check, deal });
+    } else if (part === 'sprites' || part === 'poseonly') {
       const cl = cur!.look!.look, w = renderPoses(input, deal, { look: cl.look, clothes: cl.clothes, gear: cl.gear, body: curSpec!.body });
       const b = buildPoses(input, deal, await write('poses', w, 'The pose writer'), cur!.look!), checked = checkSpec(b.spec, deal);
       // the splash and faces are drawn already: the check's fallbacks never change them
@@ -336,15 +352,15 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
       save(run, 'look.json', { look, check: checked.check, deal });
     }
     save(run, 'prompts.txt', prompts);
-    if (part === 'lookonly') { // point 1083: no image: the whole look comes back as the unit's look edits
+    if (part === 'lookonly' || part === 'poseonly') { // point 1083: no image: the whole look comes back as the unit's look edits; point 1258: or the poses
       step('Saving');
-      const edits = lookText(look.spec);
+      const edits = part === 'poseonly' ? poseText(look.spec) : lookText(look.spec);
       runLog({ ok: true, edits });
       return { look, edits, run, part };
     }
 
     let splash: Buffer;
-    if (part === 'sprites') { if (fromSet) setSplash(fromSet, run); else copyRun(from, run, SPLASH_FILES); splash = readFileSync(join(run, 'splash.png')); }
+    if (poses) { if (fromSet) setSplash(fromSet, run); else copyRun(from, run, SPLASH_FILES); splash = readFileSync(join(run, 'splash.png')); }
     else {
       step('Drawing splash and faces');
       splash = await image('splash', 'The splash and faces', pSplash, SPLASH_SIZE, () => generateImage(o.key, pSplash, f), 'splash.png');

@@ -4,8 +4,8 @@
 // their progress and the new art waiting beside the old (Keep new / Keep old). Only the redraw buttons call the AI (web/redraw.ts).
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import type { Choice, EarnedEpithet, EditField, GameState, LookEdits, Merc } from '../../engine/types';
-import { P, ARCHETYPES, ABILITY_NAME_MAX, LORE_MAX, NAME_MAX, SHOWN_MAX, TEMPERAMENTS, archetypeName, archetypeShown, artTable, bodyTypesFor, dispositionOf } from '../../engine/index';
+import type { BarkOn, Choice, EarnedEpithet, EditField, GameState, LookEdits, Merc } from '../../engine/types';
+import { P, ARCHETYPES, ABILITY_NAME_MAX, LORE_MAX, NAME_MAX, SAY_LINES, SAY_MAX, SHOWN_MAX, TEMPERAMENTS, archetypeName, archetypeShown, artTable, bodyTypesFor, dispositionOf, greetingOf, voiceExamples } from '../../engine/index';
 import { bodyShown } from '../../engine/data';
 import { BACKGROUNDS } from '../../engine/data';
 import { artBase, mercImg, spriteBase } from '../look';
@@ -14,15 +14,20 @@ import { Chip, Gauge, IconBtn, Modal, portal, tip, useOverlay } from '../kit';
 import { SkillIcon } from '../SkillIcon';
 import { bindRedraw, canRedraw, startRedraw, useArtReady, useRedraw } from '../redraw';
 import { setBaseOf } from '../../unitart/input';
-import { LOOK_MAX, LOOK_ROWS, lookText } from '../../unitart/edits';
+import { LOOK_MAX, LOOK_ROWS, POSE_ROWS, lookText, poseText } from '../../unitart/edits';
 
 type Field = EditField;
 const skinOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind === kind)?.skin ?? '';
 /** D-1103 point 1002: the pickers' lists (body type: its race and gender's; background: all). */
-const PICKS: Partial<Record<string, (m: Merc) => string[]>> = { body: bodyTypesFor, background: () => Object.keys(BACKGROUNDS).sort(), disposition: () => [...TEMPERAMENTS] }; // disposition: D-1103 point 1141
+const PICKS: Partial<Record<string, (m: Merc) => string[]>> = { body: bodyTypesFor, background: () => Object.keys(BACKGROUNDS).sort(), disposition: () => [...TEMPERAMENTS], // disposition: D-1103 point 1141
+  voice: m => archetypesFor(traitOf(m, 'gender')).map(a => a.name) }; // voice: point 1259
 const SHOWN: Partial<Record<string, string>> = { backgroundShown: 'background', styleShown: 'style' };
 /** D-1103 points 1044, 1083: the written look's lines (an empty one goes back to the drawn text). */
-const LOOK_FIELD = new Set<string>(LOOK_ROWS.map(r => r.field));
+const LOOK_FIELD = new Set<string>([...LOOK_ROWS.map(r => r.field), ...POSE_ROWS.map(r => r.field)]); // point 1258: and the sprite pose lines
+/** D-1103 point 1259: the flavor lines (stored as typed; empty goes back to the stock text); the lists take one line each. */
+const BARK_FIELD: Record<BarkOn, 'barkJob' | 'barkQuest' | 'barkGift'> = { job: 'barkJob', quest: 'barkQuest', gift: 'barkGift' };
+const LIST_FIELD = new Set<string>(['speechExamples', 'barkJob', 'barkQuest', 'barkGift']);
+const FLAVOR_FIELD = new Set<string>([...LIST_FIELD, 'speech', 'persona', 'voice', 'greeting']);
 const traitOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind === kind)?.name ?? '';
 const cap = (x: string): string => x.charAt(0).toUpperCase() + x.slice(1);
 /** The archetypes a unit may take (its gender's or any), as the unit names them (the gendered word where there is one). */
@@ -42,6 +47,10 @@ function current(m: Merc, field: Field): string {
   if (field === 'body') return traitOf(m, 'build');
   if (field === 'background') return traitOf(m, 'background');
   if (field === 'disposition') return dispositionOf(m);
+  if (field === 'speechExamples') return voiceExamples(m).join('\n'); // point 1259
+  if (field === 'speech' || field === 'persona' || field === 'greeting') return m[field] ?? '';
+  if (field === 'voice') return archetypeName(m.voice ?? m.archetypes?.[0] ?? '') ?? '';
+  if (field === 'barkJob' || field === 'barkQuest' || field === 'barkGift') return (m.barks?.[field === 'barkJob' ? 'job' : field === 'barkQuest' ? 'quest' : 'gift'] ?? []).join('\n');
   if (field === 'backgroundShown' || field === 'styleShown') return skinOf(m, SHOWN[field]!);
   return (m.archetypes ?? []).map(a => archetypeName(a) ?? '').filter(Boolean).join(', ');
 }
@@ -54,13 +63,13 @@ export function Edit({ m, field, send, what, children, epithet, initial }: { m: 
   const [open, setOpen] = useState(false), [v, setV] = useState('');
   const t = field === 'height' ? artTable(traitOf(m, 'race'), traitOf(m, 'gender')) : undefined;
   const start = (): void => { setV(field === 'epithet' ? epithet.word : initial ?? current(m, field)); setOpen(true); };
-  const ok = field === 'lore' || LOOK_FIELD.has(field) || !!SHOWN[field] || (field === 'archetype' ? !!v.split(',')[0]?.trim() : !!v.trim()); // an empty lore clears it
+  const ok = field === 'lore' || LOOK_FIELD.has(field) || FLAVOR_FIELD.has(field) || !!SHOWN[field] || (field === 'archetype' ? !!v.split(',')[0]?.trim() : !!v.trim()); // an empty lore clears it
   const save = (): void => {
     if (!ok) return;
     send({ id: 'edit', label: `Change ${what}`, cmd: field === 'epithet' ? { t: 'epithet', merc: m.id, milestone: epithet.id, name: v } : { t: 'edit', merc: m.id, field, value: v } });
     setOpen(false);
   };
-  const long = LOOK_FIELD.has(field) || field === 'lore' || field === 'bio'; // the long text fields (point 1090)
+  const long = LOOK_FIELD.has(field) || field === 'lore' || field === 'bio' || (FLAVOR_FIELD.has(field) && field !== 'voice'); // the long text fields (point 1090; the flavor lines, point 1259)
   const keys = (e: React.KeyboardEvent): void => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); save(); } else if (e.key === 'Escape') setOpen(false); };
   if (!open) return <span className="mc-ed">{children}<span data-testid={`edit-${field}`}><IconBtn icon="✏️" size="sm" tip={[`Change ${what}`, 'no AI: stored as you type it']} onClick={start} /></span></span>;
   let input: ReactNode;
@@ -78,12 +87,13 @@ export function Edit({ m, field, send, what, children, epithet, initial }: { m: 
   } else if (PICKS[field]) {
     const list = PICKS[field]!(m);
     input = <select className="txt" aria-label={cap(what)} value={v} autoFocus onKeyDown={keys} onChange={e => setV(e.target.value)}>
-      {!list.includes(v) && <option value="">Pick one</option>}{list.map(x => <option key={x} value={x}>{field === 'body' ? bodyShown(x) : x}</option>)}
+      {!list.includes(v) && <option value="">Pick one</option>}{list.map(x => <option key={x} value={x}>{field === 'body' ? bodyShown(x) : field === 'voice' ? cap(archetypeShown(x)) : x}</option>)}
     </select>;
   } else if (long) { // D-1103 point 1090 (the designer: "pls fix the textboxes when i edit the look, theyre really small"): a full-width box that grows with the text
     input = <textarea className="txt mc-edbox" autoFocus aria-label={cap(what)} value={v} onKeyDown={keys} onChange={e => setV(e.target.value)}
-      rows={Math.min(14, Math.max(5, Math.ceil(v.length / 80) + 2))} maxLength={LOOK_FIELD.has(field) ? LOOK_MAX : LORE_MAX}
-      placeholder={field === 'lore' ? 'what the next redraw should show, e.g. a scar over one eye, red hair' : LOOK_FIELD.has(field) ? 'empty: back to the drawn text' : undefined} />;
+      rows={Math.min(14, Math.max(5, Math.ceil(v.length / 80) + 2))} maxLength={LOOK_FIELD.has(field) ? LOOK_MAX : LIST_FIELD.has(field) ? (SAY_MAX + 1) * SAY_LINES : FLAVOR_FIELD.has(field) ? SAY_MAX : LORE_MAX}
+      placeholder={field === 'lore' ? 'what the next redraw should show, e.g. a scar over one eye, red hair' : LOOK_FIELD.has(field) ? 'empty: back to the drawn text'
+        : LIST_FIELD.has(field) ? `one line each, up to ${SAY_LINES}; empty: the stock lines` : FLAVOR_FIELD.has(field) ? 'empty: none, or the stock line' : undefined} />;
   } else {
     input = <input className="txt" autoFocus aria-label={cap(what)} value={v} onKeyDown={keys} onChange={e => setV(e.target.value)}
       {...(field === 'height' ? { type: 'number', min: t?.minCm, max: t?.maxCm, step: 1 } : { maxLength: field === 'epithet' ? P.epithets.titleChars : field === 'name' ? NAME_MAX : field === 'ability' ? ABILITY_NAME_MAX : SHOWN[field] ? SHOWN_MAX : LOOK_FIELD.has(field) ? LOOK_MAX : LORE_MAX })}
@@ -94,7 +104,7 @@ export function Edit({ m, field, send, what, children, epithet, initial }: { m: 
       <Modal open onClose={() => setOpen(false)} title={`Change ${what}`} icon="✏️" wide testid={`editing-${field}`}>
         <div className="mc-edwin">
           {input}
-          <span className="mc-edacts"><small className="note">Enter saves · Shift+Enter a new line · Esc cancels</small>
+          <span className="mc-edacts"><small className="note">Enter saves · Shift+Enter a new line{LIST_FIELD.has(field) ? ' (one line each)' : ''} · Esc cancels</small>
             <button type="button" className="btn small" onClick={() => setOpen(false)}>✕ Cancel</button>
             <button type="button" className="btn small go" data-testid="edit-save" disabled={!ok} onClick={save}>✓ Save</button></span>
         </div>
@@ -158,7 +168,7 @@ function useDrawnLook(m: Merc): LookEdits | null {
       .then(j => { SET_LOOKS.set(base, j); bump(x => x + 1); });
   }, [base]);
   const own = m.artSet && m.look?.spec ? lookText(m.look.spec) : null;
-  if (own?.body && own.face) return own;
+  if (own?.body && own.face) return { ...own, ...poseText(m.look!.spec) }; // point 1258: and the sprite pose lines
   return base ? SET_LOOKS.get(base) ?? null : null;
 }
 
@@ -166,8 +176,9 @@ function useDrawnLook(m: Merc): LookEdits | null {
  *  line the splash is drawn from (D-1103 points 1044, 1083), each the player may rewrite; the next Splash (or Sprites) redraw draws it. */
 export function LookLine({ m, send }: { m: Merc; send?: Send }) {
   const l = m.look?.look, drawn = useDrawnLook(m), edits = m.lookEdits ?? {};
-  const rows = LOOK_ROWS.flatMap(r => { const text = edits[r.key] ?? drawn?.[r.key]; return text || drawn ? [{ ...r, text: text ?? '', edited: edits[r.key] != null }] : []; });
-  const nEdited = rows.filter(r => r.edited).length;
+  const rowsOf = <R extends { key: keyof LookEdits }>(list: readonly R[]) => list.flatMap(r => { const text = edits[r.key] ?? drawn?.[r.key]; return text || drawn ? [{ ...r, text: text ?? '', edited: edits[r.key] != null }] : []; });
+  const rows = rowsOf(LOOK_ROWS), poses = rowsOf(POSE_ROWS); // point 1258: the sprite pose lines, a fold of their own
+  const nEdited = rows.filter(r => r.edited).length, nPosed = poses.filter(r => r.edited).length;
   if (!l && !rows.length) return null;
   return (
     <div className="mc-look" data-testid="merc-look">
@@ -183,8 +194,44 @@ export function LookLine({ m, send }: { m: Merc; send?: Send }) {
           })}
         </dl>
       </details>}
+      {/* D-1103 point 1258 (the designer: "make pose generation work like splash: thers an "pose only" button and you can edit the poses") */}
+      {poses.length > 0 && <details className="mc-lookedit" data-testid="pose-edit" open={nPosed > 0 || undefined}>
+        <summary>✏️ Edit the poses <small className="note">{poses.length} lines the sprites are drawn from{nPosed ? ` · ${nPosed} edited: Redraw sprites only draws them` : ''}</small></summary>
+        <dl className="mc-lookrows">
+          {poses.map(r => {
+            const body = <span>{r.text || <i className="note">none: the stock one</i>}{r.edited && <small className="note" data-testid="look-edited"> (edited)</small>}</span>;
+            return <div key={r.key} className="mc-lookrow" data-testid={`pose-${r.key}`}><dt>{r.label}</dt>
+              <dd>{send ? <Edit m={m} field={r.field} send={send} what={`the ${r.label.toLowerCase()} pose`} initial={r.text}>{body}</Edit> : body}</dd></div>;
+          })}
+        </dl>
+      </details>}
     </div>
   );
+}
+
+/** D-1103 point 1259 (the designer: "also make everything flavor about merc and thralls editalbe. in particular speech samples"): the
+ *  unit's voice, each line with its pencil (stored as typed, no AI call): the speech samples first, then its way of speaking, the persona,
+ *  and for a merc (D-0613: a thrall or captive greets no one and has no job lines) its voice set, greeting and the lines it says when
+ *  given a job, sent on a quest or given a relic. An empty edit goes back to the stock text. */
+export function VoiceLines({ s, m, send }: { s: GameState; m: Merc; send: Send }) {
+  const say = voiceExamples(m), held = !!(m.thrall || m.captive), greet = greetingOf(s, m);
+  const row = (id: string, icon: string, label: string, text: ReactNode, field: EditField, what: string, why: string) =>
+    <p className="mc-line" data-testid={`merc-${id}`}><span aria-hidden="true">{icon}</span> <Edit m={m} field={field} send={send} what={what}><span {...tip([label, why])}>{label}: {text}</span></Edit></p>;
+  const BARK: [BarkOn, string][] = [['job', 'Given a job'], ['quest', 'Sent on a quest'], ['gift', 'Given a relic']];
+  const voice = archetypeName(m.voice ?? m.archetypes?.[0] ?? '');
+  return <>
+    {row('speech-samples', '💬', 'Speech samples', say.length ? say.map(x => `“${x}”`).join(' · ') : <span className="note">none: a stock line</span>, 'speechExamples', 'speech samples',
+      'how they talk: the AI writes their lines in this voice; the first is the card\'s line')}
+    <details className="mc-lookedit" data-testid="voice-edit">
+      <summary>🗣️ Voice and lines <small className="note">{held ? 'how they speak, their persona' : 'how they speak, their persona, greeting and lines'}</small></summary>
+      {row('speech-tone', '🎙️', 'Way of speaking', m.speech || <span className="note">plain</span>, 'speech', 'way of speaking', 'a tone, then a habit after a semicolon: the AI\'s lines follow it')}
+      {row('persona', '🎭', 'Persona', m.persona || <span className="note">none</span>, 'persona', 'persona', 'who they are in a few words: the AI reads it')}
+      {!held && voice && row('voice', '🔊', 'Voice', cap(archetypeShown(voice)), 'voice', 'voice', 'the archetype whose voice clips they speak with')}
+      {!held && row('greeting', '👋', 'Greeting', m.greeting ? `“${m.greeting}”` : greet ? <>“{greet}” <span className="note">(stock)</span></> : <span className="note">stock</span>, 'greeting', 'greeting', 'their first words to you')}
+      {!held && BARK.map(([on, label]) => { const xs = m.barks?.[on]?.filter(Boolean) ?? [];
+        return <span key={on}>{row(`bark-${on}`, '💭', label, xs.length ? xs.map(x => `“${x}”`).join(' · ') : <span className="note">the stock lines</span>, BARK_FIELD[on], `lines when ${label.toLowerCase()}`, 'one of these is said as it happens')}</span>; })}
+    </details>
+  </>;
 }
 
 /** Point 922: the pictures a redraw makes, as the compare view names them: the splash, then every sprite frame (the files' order). */
@@ -275,16 +322,26 @@ export function ArtPanel({ s, cs, send, m }: { s: GameState; cs: Choice[]; send:
               <button type="button" className="btn small" data-testid="redraw-lookonly" disabled={ready !== true || !canRedraw(m, 'lookonly')}
                 {...tip(['Look only', 'writes a new look (concept, outfit, colours, pose, faces) into Edit the look, no picture yet', 'edit any line, then Redraw splash only draws it; the art stays'])}
                 onClick={() => void startRedraw(m, s.week, send, 'lookonly')}>📝 Look only</button>
-              <button type="button" className="btn small" data-testid="redraw-sprites" disabled={ready !== true || !pose}
-                {...tip(['Redraw poses and sprites', 'new poses on the same look: the sprites are drawn again from the current splash, which stays', 'you pick the old or the new after'])}
-                onClick={() => void startRedraw(m, s.week, send, 'sprites')}>🏃 Redraw poses and sprites</button>
               <button type="button" className="btn small" data-testid="redraw-splash" disabled={ready !== true || !canRedraw(m, 'splash')}
                 {...tip(['Redraw splash only', 'the splash and faces again from the written look in Edit the look as it reads now, your edits included', 'no new look; the sprites stay; you pick the old or the new after'])}
                 onClick={() => void startRedraw(m, s.week, send, 'splash')}>🖼️ Redraw splash only</button>
             </span>
+            {/* D-1103 point 1258 (the designer: "make pose generation work like splash: thers an "pose only" button and you can edit the poses"):
+                the poses' row as the look's: write and draw, write only (into Edit the poses), draw only (from those lines) */}
+            <span className="row">
+              <button type="button" className="btn small" data-testid="redraw-sprites" disabled={ready !== true || !pose}
+                {...tip(['Redraw poses and sprites', 'new poses on the same look: the sprites are drawn again from the current splash, which stays', 'you pick the old or the new after'])}
+                onClick={() => void startRedraw(m, s.week, send, 'sprites')}>🏃 Redraw poses and sprites</button>
+              <button type="button" className="btn small" data-testid="redraw-poseonly" disabled={ready !== true || !canRedraw(m, 'poseonly')}
+                {...tip(['Pose only', 'writes new poses (idle, rest, work, hurt, attack...) into Edit the poses, no picture yet', 'edit any line, then Redraw sprites only draws them; the art stays'])}
+                onClick={() => void startRedraw(m, s.week, send, 'poseonly')}>📝 Pose only</button>
+              <button type="button" className="btn small" data-testid="redraw-sheet" disabled={ready !== true || !canRedraw(m, 'sheet')}
+                {...tip(['Redraw sprites only', 'the sprites again from the current splash and the poses in Edit the poses as they read now, your edits included', 'no new poses; the splash stays; you pick the old or the new after'])}
+                onClick={() => void startRedraw(m, s.week, send, 'sheet')}>🖼️ Redraw sprites only</button>
+            </span>
             {m.artSet?.splashOnly && <small className="note" data-testid="art-splash-only">Its own sprites are not drawn yet: it shows the shared ones until Redraw poses and sprites</small>}
             <small className="note">{ready === false ? 'Art drawing is off: no AI key or tools'
-              : pose ? 'Look and splash: about 1 minute, about $0.02 · Look only: a few seconds, about $0.002 · Poses and sprites: about 2 minutes, about $0.04 · Splash only: about 1 minute, about $0.02'
+              : pose ? 'Look and splash: about 1 minute, about $0.02 · Look only, Pose only: a few seconds, about $0.002 · Splash only: about 1 minute, about $0.02 · Poses and sprites, Sprites only: about 2 minutes, about $0.04'
                 : 'Look and splash first: about 1 minute, about $0.02 · then Poses and sprites from that splash: about 2 minutes, about $0.04'}</small>
           </div>)}
     </div>

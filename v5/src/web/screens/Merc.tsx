@@ -27,7 +27,7 @@ import { Badge, Chip, Cost, Gauge, IconBtn, MoraleArrow, Popover, PortraitCard, 
 import { ATTR_DOES, ATTR_ICON, AheadChips, UnitRelic, traitIcon, unitOf } from './parts';
 import type { ScreenProps } from './props';
 import { Memories } from './Chronicle';
-import { ArtPanel, Edit, LookLine, SizeChips, WhoLines } from './MercArt';
+import { ArtPanel, Edit, LookLine, SizeChips, VoiceLines, WhoLines } from './MercArt';
 import { Relations } from './Relations';
 import './merc.css';
 import { SkillIcon } from '../SkillIcon';
@@ -126,7 +126,7 @@ function EpithetLine({ m, send }: { m: Merc; send: Send }) {
 function Bio({ m, send }: { m: Merc; send?: Send }) {
   const line = [m.backstory, m.persona && !/[.!?]$/.test(m.persona) ? `${m.persona}.` : m.persona].filter(Boolean).join(' '); // D-0619: the Persona is a phrase, a full stop joins it
   if (!line) return null;
-  // D-1103 point 1047: the bio takes a pencil like the other lines (the persona stays the recruit call's)
+  // D-1103 point 1047: the bio takes a pencil like the other lines (the persona's is in Voice and lines, point 1259)
   const edit = !!send && !m.captive; // D-1103 point 1086: a thrall edits its bio as a merc does
   return <p className="mc-bio" data-testid="merc-bio" {...tip([m.backstory, m.persona])}>{edit ? <Edit m={m} field="bio" send={send!} what="bio" initial={m.backstory}>{line}</Edit> : line}</p>;
 }
@@ -457,6 +457,7 @@ function CaptiveCard({ s, cs, send, m }: Cs & { m: Merc }) {
           <EpithetLine m={m} send={send} />
           <Bio m={m} send={send} />
           <WhoLines m={m} send={send} />
+          <VoiceLines s={s} m={m} send={send} />
           <LookLine m={m} send={send} />
           <Attrs m={m} />
           <Skills s={s} cs={cs} send={send} m={m} />
@@ -589,6 +590,7 @@ export function MercSheet({ s, cs, send, act, m }: Cs & { act: (cmd: Command) =>
             <Panel icon="📜" title="Story" cls="mc-p-story">
               <Bio m={m} send={send} />
               <WhoLines m={m} send={send} />
+              <VoiceLines s={s} m={m} send={send} />
               <LookLine m={m} send={send} />
               <p className="note small" data-testid="merc-origin" {...tip(['Origin', 'the faction this unit comes from: flavour'])}>Origin: {originText(s, m)}</p>
             </Panel>

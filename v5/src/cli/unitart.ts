@@ -1,11 +1,11 @@
-// D-1215, D-1216 (docs/design/unit-art.md sections 2-3): the text UI's side of the unit art: `edit` (name, height, archetype, lore:
-// stored as typed, no AI call), `regen <unit> look|lookonly|sprites|splash` (one redraw in process, the same regenerate the proxy server runs, its steps printed) and
+// D-1215, D-1216 (docs/design/unit-art.md sections 2-3): the text UI's side of the unit art: `edit` (name, height, archetype, lore, the
+// look and pose lines, the flavor lines: stored as typed, no AI call), `regen <unit> look|lookonly|sprites|splash|poseonly|sheet` (one redraw in process, the same regenerate the proxy server runs, its steps printed) and
 // `art <unit> new|old` (the merc card's listed Keep new / Keep old). Text parity with the GUI's merc card (web/screens/MercArt.tsx).
 
 import { step } from '../engine/index';
 import type { Command, GameState, Merc } from '../engine/types';
 import { artInput } from '../unitart/input';
-import { LOOK_ROWS } from '../unitart/edits';
+import { LOOK_ROWS, POSE_ROWS } from '../unitart/edits';
 import { localSetBase } from './shared-art';
 import type { RegenOpts, RegenPart, RegenResult } from '../../server/unitart';
 import type { ArtInput } from '../unitart/input';
@@ -15,7 +15,9 @@ import { unitRef } from './screens/common';
 
 export type Out = (line: string) => void;
 type Field = Extract<Command, { t: 'edit' }>['field'];
-const FIELDS: readonly Field[] = ['name', 'ability', 'height', 'archetype', 'lore', 'title', 'body', 'background', 'backgroundShown', 'styleShown', ...LOOK_ROWS.map(r => r.field), 'bio', 'disposition']; // D-1103 point 1002: body type, and what the background and style are shown as; points 1044, 1083: every written-look line
+/** D-1103 point 1259: the flavor fields (the speech samples first; a list's lines split on " | "). */
+const FLAVOR = ['speechExamples', 'speech', 'persona', 'voice', 'greeting', 'barkJob', 'barkQuest', 'barkGift'] as const;
+const FIELDS: readonly Field[] = ['name', 'ability', 'height', 'archetype', 'lore', 'title', 'body', 'background', 'backgroundShown', 'styleShown', ...LOOK_ROWS.map(r => r.field), 'bio', 'disposition', ...POSE_ROWS.map(r => r.field), ...FLAVOR]; // D-1103 point 1002: body type, and what the background and style are shown as; points 1044, 1083: every written-look line; point 1258: every sprite pose line; point 1259: the flavor lines
 
 /** A unit named on the command line: its roster number (`m1`, or `1`), a thrall's (`th1`), a captive's id, or its name. */
 export function unitArg(s: GameState, key: string): Merc | undefined {
@@ -40,7 +42,7 @@ const show = (s: GameState, out: Out): void => out(renderScreen(s, textChoices(s
 export function editCmd(s: GameState, args: string[], out: Out): GameState {
   const [who = '', field = '', ...words] = args, m = unitArg(s, who);
   if (!m) { out(NOT_FOUND(who)); return s; }
-  if (!(FIELDS as readonly string[]).includes(field)) { out(`! edit <unit> name|ability|height|archetype|lore|title|body|background|backgroundShown|styleShown|bio|disposition|${LOOK_ROWS.map(r => r.field).join('|')} <text...> (ability: its fighting ability's shown name; an archetype takes one or two, comma-separated; an empty lore clears it; body: one of its body types; background: one of the backgrounds; backgroundShown, styleShown: what it is shown as, empty for its own name; look*: a line of the written look the splash is drawn from, empty to undo; lookColours: names, comma-separated)`); return s; }
+  if (!(FIELDS as readonly string[]).includes(field)) { out(`! edit <unit> name|ability|height|archetype|lore|title|body|background|backgroundShown|styleShown|bio|disposition|${FLAVOR.join('|')}|${LOOK_ROWS.map(r => r.field).join('|')}|${POSE_ROWS.map(r => r.field).join('|')} <text...> (ability: its fighting ability's shown name; an archetype takes one or two, comma-separated; an empty lore clears it; body: one of its body types; background: one of the backgrounds; backgroundShown, styleShown: what it is shown as, empty for its own name; speechExamples, barkJob, barkQuest, barkGift: lines split by " | ", empty for the stock ones; speech: its tone, a habit after a semicolon; voice: an archetype; look*: a line of the written look the splash is drawn from, pose*: a sprite pose line the sheet is drawn from, empty to undo; lookColours: names, comma-separated)`); return s; }
   const r = step(s, { t: 'edit', merc: m.id, field: field as Field, value: words.join(' ') });
   for (const e of r.events) out(eventLine(e));
   s = onCard(r.state, m);
@@ -71,7 +73,7 @@ export async function liveArtTools(): Promise<ArtTools> {
 }
 
 const READ_SOURCE: Record<string, string> = { luna: 'Luna read the height', haiku: 'Haiku read the height', alpha: 'the height came from the figure’s outline' };
-const PARTS = ['look', 'lookonly', 'sprites', 'splash'] as const; // splash: D-1103 point 1044; lookonly: point 1083
+const PARTS = ['look', 'lookonly', 'sprites', 'splash', 'poseonly', 'sheet'] as const; // splash: D-1103 point 1044; lookonly: point 1083; poseonly, sheet: point 1258
 
 /**
  * `regen <unit> look|lookonly|sprites|splash`: redraw a merc's or a thrall's art (D-1103 point 1055; a captive's is fixed, D-0911), D-1103 point 915's two
@@ -85,13 +87,16 @@ export async function regenCmd(s: GameState, args: string[], out: Out, tools: ()
   if (!m) { out(NOT_FOUND(who)); return s; }
   if (m.captive) { out(`! ${m.name} is a captive: a merc's or a thrall's art can be redrawn (a captive keeps its art).`); return s; } // D-1103 point 1055
   const ref = unitRef(s, m);
-  if (!(PARTS as readonly string[]).includes(part)) { out(`! regen ${ref} look|lookonly|sprites|splash: look redraws the look, splash and faces (keeping the sprites); lookonly writes a new look into the card's look lines, no picture (edit any line, then splash draws it); sprites redraws the poses and sprites (keeping the look and splash); splash redraws the splash and faces from the written look as it reads now, your edits included (keeping the look and sprites).`); return s; }
+  if (!(PARTS as readonly string[]).includes(part)) { out(`! regen ${ref} look|lookonly|sprites|splash|poseonly|sheet: look redraws the look, splash and faces (keeping the sprites); lookonly writes a new look into the card's look lines, no picture (edit any line, then splash draws it); sprites redraws the poses and sprites (keeping the look and splash); splash redraws the splash and faces from the written look as it reads now, your edits included (keeping the look and sprites); poseonly writes new poses into the card's pose lines, no picture (edit any, then sheet draws them); sheet redraws the sprites from the current splash and the pose lines as they read now, your edits included (keeping the look and splash).`); return s; }
   if (m.artNew) { out(`! New art already waits for ${m.name}: \`art ${ref} new\` or \`art ${ref} old\` first.`); return s; }
   const set = localSetBase(m), keeps = (!!m.artSet && !!m.look?.spec) || !!set; // point 923: a merc on the shared set art poses the set's look
-  if ((part === 'sprites' || part === 'splash' || part === 'lookonly') && !keeps) { out(`! ${m.name} has no drawn look to ${part === 'sprites' ? 'pose' : 'draw again'} yet: \`regen ${ref} look\` first (the look and splash; the sprites come after).`); return s; }
+  if (part !== 'look' && !keeps) { out(`! ${m.name} has no drawn look to ${part === 'sprites' || part === 'poseonly' || part === 'sheet' ? 'pose' : 'draw again'} yet: \`regen ${ref} look\` first (the look and splash; the sprites come after).`); return s; }
   const t = await tools();
   if (t.missing.length || !t.key) { out(`Art drawing is off: ${t.missing.join(', ') || 'no OpenAI key'}.`); return s; }
+  const posed = POSE_ROWS.some(r => m.lookEdits?.[r.key] != null);
   out(part === 'lookonly' ? `Writing a new look for ${m.name} (no picture; the art stays): a few seconds, about $0.002`
+    : part === 'poseonly' ? `Writing new poses for ${m.name} (no picture; the art stays): a few seconds, about $0.002`
+    : part === 'sheet' ? `Redrawing ${m.name}'s sprites from the current splash and the pose lines${posed ? ' (your edits on them)' : ''} (the look and splash stay): about 2 minutes, about $0.04`
     : part === 'splash' ? `Redrawing ${m.name}'s splash and faces from the written look${m.lookEdits ? ' (your edits on it)' : ''} (the look and sprites stay): about 1 minute, about $0.02`
     : part === 'sprites' ? `Redrawing ${m.name}'s poses and sprites (the look and splash stay): about 2 minutes, about $0.04`
     : `Redrawing ${m.name}'s look and splash (the sprites stay${keeps ? '' : '; `regen ' + ref + ' sprites` draws its own after'}): about 1 minute, about $0.02`); // point 1242: never the sprites with the splash
@@ -103,12 +108,13 @@ export async function regenCmd(s: GameState, args: string[], out: Out, tools: ()
     out(`! The redraw failed: ${(e instanceof Error ? e.message : String(e)).replace(/[.\s]+$/, '')}. Nothing was kept; you can try again.`);
     return s;
   }
-  if (!r.art) { // point 1083: Look only: its lines become the unit's look edits
+  if (!r.art) { // point 1083: Look only: its lines become the unit's look edits (point 1258: Pose only, its pose lines)
     const res = step(s, { t: 'lookWritten', merc: m.id, edits: r.edits ?? {} });
     for (const e of res.events) out(eventLine(e));
     s = onCard(res.state, m);
     show(s, out);
-    out(`Type \`edit ${ref} lookClothes <text>\` (or any look line) to change it, then \`regen ${ref} splash\` to draw it.`);
+    out(part === 'poseonly' ? `Type \`edit ${ref} poseIdle <text>\` (or any pose line) to change it, then \`regen ${ref} sheet\` to draw them.`
+      : `Type \`edit ${ref} lookClothes <text>\` (or any look line) to change it, then \`regen ${ref} splash\` to draw it.`);
     return s;
   }
   const res = step(s, { t: 'artDrawn', merc: m.id, look: r.look, art: { ...r.art, week: s.week } });

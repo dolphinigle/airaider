@@ -3,7 +3,7 @@
 import { displayedEpithet, earnedEpithets } from '../../engine/names/epithets';
 import type { GameState, Merc } from '../../engine/types';
 import { ALL_SKILLS, ATTRS, bodyShown, isBattleSkill, traitKindLabel, type SkillName } from '../../engine/data';
-import { TEMPERAMENTS, archetypeShown, dispositionOf, mainSkill, originText } from '../../engine/index';
+import { TEMPERAMENTS, archetypeName, archetypeShown, dispositionOf, mainSkill, originText, voiceExamples } from '../../engine/index';
 import {
   P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, freePens, controlView, defianceOf, joinBlock, manpowerWarn, pensFull, pensLines,
   relicLine, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, skillXpNeed, captivePrice, marketSale, captiveWants, brokerLines, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
@@ -12,7 +12,7 @@ import {
 } from '../../engine/index';
 import { localSetBase } from '../shared-art';
 import { setWrittenLook } from '../../../server/unitart';
-import { LOOK_ROWS, lookText } from '../../unitart/edits';
+import { LOOK_ROWS, POSE_ROWS, lookText, poseText } from '../../unitart/edits';
 import { gateText, mercLine, r1, unitRef, type Render } from './common';
 import { lessonBlock } from './base';
 import { memoryLines } from './chronicle';
@@ -92,6 +92,24 @@ const whoLines = (m: Merc): string[] => [`  Archetype: ${(m.archetypes ?? []).ma
   ...(m.thrall || m.captive ? [`  Disposition: ${dispositionOf(m) || 'none'}`] : []), // D-1103 point 1141: the thrall table's temperament (edit <unit> disposition <one of the 20>)
   ...(m.lore ? [`  Image generation instructions: ${m.lore}`] : [])];
 
+/** D-1103 point 1259 (the designer: "also make everything flavor about merc and thralls editalbe. in particular speech samples"): the
+ *  unit's voice, each line the player may rewrite (no AI): the speech samples, its way of speaking, and for a merc (D-0613: a thrall or
+ *  captive has none) its voice set, greeting and the lines it says when given a job, sent on a quest or given a relic. */
+function voiceLines(s: GameState, m: Merc): string[] {
+  const q = (xs: string[]): string => xs.map(x => `“${x}”`).join(' · '), held = !!(m.thrall || m.captive), ref = unitRef(s, m);
+  const voice = archetypeName(m.voice ?? m.archetypes?.[0] ?? ''), b = (on: 'job' | 'quest' | 'gift'): string => q(m.barks?.[on]?.filter(Boolean) ?? []) || 'the stock lines';
+  return [
+    `  Speech samples: ${q(voiceExamples(m)) || 'none (a stock line)'}`,
+    `  Way of speaking: ${m.speech || 'plain'}`,
+    ...(held ? [] : [
+      ...(voice ? [`  Voice: ${cap(archetypeShown(voice))}`] : []),
+      `  Greeting: ${m.greeting ? `“${m.greeting}”` : greetingOf(s, m) ? `“${greetingOf(s, m)}” (stock)` : 'stock'}`,
+      `  Lines: given a job ${b('job')}; sent on a quest ${b('quest')}; given a relic ${b('gift')}`,
+    ]),
+    `  Change the voice: \`edit ${ref} speechExamples|speech|persona${held ? '' : '|voice|greeting|barkJob|barkQuest|barkGift'} <text>\` (no AI; the lists take lines split by " | "; empty: the stock ones)`,
+  ];
+}
+
 /** D-1211, D-1215: the look the last kept redraw wrote, the art shown (the shared set or its own), the checks, new art waiting, the commands. */
 function artLines(s: GameState, m: Merc): string[] {
   const l = m.look?.look, a = m.artSet, ref = unitRef(s, m), out: string[] = [];
@@ -103,15 +121,21 @@ function artLines(s: GameState, m: Merc): string[] {
     const text = m.lookEdits?.[r.key] ?? drawn?.[r.key];
     if (text) out.push(`  ${r.label}: ${text}${m.lookEdits?.[r.key] != null ? ' (edited: the next splash redraw draws it)' : ''}`);
   }
+  // D-1103 point 1258: the sprite pose lines the sheet is drawn from, the player's edits over them (`regen <unit> sheet` draws them)
+  const posed = own?.body ? poseText(m.look!.spec) : drawn ?? {};
+  for (const r of POSE_ROWS) {
+    const text = m.lookEdits?.[r.key] ?? posed[r.key];
+    if (text) out.push(`  Pose ${r.label}: ${text}${m.lookEdits?.[r.key] != null ? ' (edited: the next sprites redraw draws it)' : ''}`);
+  }
   if (l) out.push(`  Look: ${l.look}; wears ${l.clothes}; carries ${l.gear}; colours ${l.colours.map(c => c.name).join(', ')}`);
   if (a) out.push(`  Art: own art ${a.base} (drawn at ${a.drawnCm} cm, shown at ${m.heightCm ?? a.drawnCm} cm; drawn in week ${a.week})${a.splashOnly ? ` · splash and faces only: its own sprites are not drawn yet, it shows the shared ones until \`regen ${ref} sprites\`` : ''}`); // D-1103 point 1242
   else { const k = localSetBase(m)?.replace('img/units/', '') ?? artKey(m); out.push(`  Art: ${k ? `shared set ${k}` : 'none (initials)'}`); }
   if (a?.checks.flags.length) out.push(`  Checks: ${a.checks.flags.join('; ')}`);
   if (m.artNew) out.push(`  New art waiting: ${m.artNew.art.base}${m.artNew.art.checks.flags.length ? ` (checks: ${m.artNew.art.checks.flags.join('; ')})` : ''}. Keep it with \`art ${ref} new\`, or \`art ${ref} old\``);
   const redraw = a && m.look?.spec
-    ? ` · Redraw: \`regen ${ref} look\` (look and splash, about 1 minute, about $0.02), \`regen ${ref} lookonly\` (a new look into the lines above, no picture, about $0.002), \`regen ${ref} sprites\` (poses and sprites, about 2 minutes, about $0.04) or \`regen ${ref} splash\` (the splash from the written look, edits included, about 1 minute, about $0.02)`
-    : ` · Redraw: \`regen ${ref} look\` ${localSetBase(m) ? '(look and splash, the shared sprites stay, about 1 minute, about $0.02)' : '(look and splash, about 1 minute, about $0.02; then \`regen ' + ref + ' sprites\` draws its sprites)'}${localSetBase(m) ? `, \`regen ${ref} lookonly\` (a new look into the lines above, no picture, about $0.002), \`regen ${ref} sprites\` (poses and sprites on the shared look, about 2 minutes, about $0.04) or \`regen ${ref} splash\` (the splash from the written look, edits included, about 1 minute, about $0.02)` : ''}`; // points 923, 927, 1044
-  out.push(`  Change: \`edit ${ref} name|height|archetype|bio|lore|${m.thrall || m.captive ? 'disposition|' : ''}${LOOK_ROWS.map(r => r.field).join('|')} <text>\` (no AI; lore: the image generation instructions;${m.thrall || m.captive ? ` disposition: one of ${TEMPERAMENTS.join(', ')};` : ''} look*: the written look's lines above, empty to undo; lookColours: names, comma-separated)${m.captive ? '' : redraw}`);
+    ? ` · Redraw: \`regen ${ref} look\` (look and splash, about 1 minute, about $0.02), \`regen ${ref} lookonly\` (a new look into the lines above, no picture, about $0.002), \`regen ${ref} sprites\` (poses and sprites, about 2 minutes, about $0.04), \`regen ${ref} splash\` (the splash from the written look, edits included, about 1 minute, about $0.02), \`regen ${ref} poseonly\` (new poses into the pose lines above, no picture, about $0.002) or \`regen ${ref} sheet\` (the sprites from the pose lines, edits included, about 2 minutes, about $0.04)`
+    : ` · Redraw: \`regen ${ref} look\` ${localSetBase(m) ? '(look and splash, the shared sprites stay, about 1 minute, about $0.02)' : '(look and splash, about 1 minute, about $0.02; then \`regen ' + ref + ' sprites\` draws its sprites)'}${localSetBase(m) ? `, \`regen ${ref} lookonly\` (a new look into the lines above, no picture, about $0.002), \`regen ${ref} sprites\` (poses and sprites on the shared look, about 2 minutes, about $0.04), \`regen ${ref} splash\` (the splash from the written look, edits included, about 1 minute, about $0.02), \`regen ${ref} poseonly\` (new poses into the pose lines above, no picture, about $0.002) or \`regen ${ref} sheet\` (the sprites from the pose lines, edits included, about 2 minutes, about $0.04)` : ''}`; // points 923, 927, 1044, 1258
+  out.push(`  Change: \`edit ${ref} name|height|archetype|bio|lore|${m.thrall || m.captive ? 'disposition|' : ''}${LOOK_ROWS.map(r => r.field).join('|')}|${POSE_ROWS.map(r => r.field).join('|')} <text>\` (no AI; lore: the image generation instructions;${m.thrall || m.captive ? ` disposition: one of ${TEMPERAMENTS.join(', ')};` : ''} look*: the written look's lines above, pose*: the pose lines above, empty to undo; lookColours: names, comma-separated)${m.captive ? '' : redraw}`);
   return out;
 }
 
@@ -129,6 +153,7 @@ function mercCard(s: GameState, m: Merc): string[] {
     ...hungerStatus(m).map(h => `  ${h.text}`),
     `  ${m.backstory}`,
     ...whoLines(m),
+    ...voiceLines(s, m),
     `  Origin: ${originText(s, m)} (flavour)`,
     ...(m.persona ? [`  ${m.persona}`] : []),
     ...(mercCardLine(s, m) ? [`  “${mercCardLine(s, m)}”`] : []),
@@ -155,6 +180,7 @@ function captiveCard(s: GameState, c: Merc): string[] {
     `  ${c.backstory}`,
     ...whoLines(c),
     ...(c.persona ? [`  ${c.persona}`] : []),
+    ...voiceLines(s, c),
     `  Obedience L${c.obedience?.level ?? 1} xp ${r1(c.obedience?.xp ?? 0)}/${skillXpNeed(c.obedience?.level ?? 1)} (every captive request asks it at the request's level; trained at the Training Pit by a Trainer on Intimidation)`,
     `  Skills (BASE levels): ${ALL_SKILLS.filter(k => c.skills[k]).map(row).join(' · ')}`,
     ...captiveWants(s, c).map(w => `  Broker's Hall: ${w}`),
