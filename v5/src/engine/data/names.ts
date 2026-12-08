@@ -244,7 +244,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     items: { Carpets: 'Fine Carpets', 'Guest Ale': 'Guest Ale', Sweetmeats: 'Sweetmeats' },
   },
   Museum: {
-    icon: '🏺', gold: 'Better Lighting', role: 'Curators show off your relics to visitors.', build: 'A glass case and a plinth.',
+    icon: '🏺', gold: 'Better Lighting', role: 'Curators dig up old finds and show off your relics to visitors.', build: 'A glass case and a plinth.',
     steps: [s('Gallery', 'Paintings in gilt frames.'), s('Exhibition Hall', 'Crowds file past the cases.'), s('Grand Museum', 'Treasures of a hundred campaigns.')],
     items: { Draping: 'Velvet Drapes', Talismans: 'Talismans', 'Jewel Cases': 'Jewel Cases' }, // D-1009: Talismans (charms) replaced Preserving (soap)
   },
