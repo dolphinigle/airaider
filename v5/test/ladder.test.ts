@@ -31,7 +31,7 @@ describe('D-0367: the Prestige ladder', () => {
     for (let k = 1; k < ks.length; k++) expect(ks[k]!.at).toBeGreaterThan(ks[k - 1]!.at);
     expect(ks[0]).toMatchObject({ at: P.prestige.ladder.rungs[0]![0], kind: 'recruit', star: P.prestige.ladder.firstStar }); expect(P.prestige.ladder.firstStar).toBe(4); // the rungs are a table (P.prestige.ladder.rungs)
     expect(ks[0]!.at).toBeGreaterThan(P.prestige.buildingPerW); // E-0260: above a lone Library's starting Scribe (one point of work)
-    expect(ks.slice(1, 9).map(r => r.kind)).toEqual(['item', 'box', 'box', 'relicUnknown', 'item', 'item', 'item', 'recruit']); // D-1103 point 1168; point 1149: the Skill XP rungs are lootboxes; D-1028: the first captive prize is a recruit; D-1139: the reward table re-placed on the re-applied ladder (R87); D-1237: rung 6's gold is a reroll orb
+    expect(ks.slice(1, 9).map(r => r.kind)).toEqual(['item', 'item', 'item', 'relicUnknown', 'box', 'box', 'item', 'recruit']); // D-1103 point 1278: the table re-placed on the 155-rung ladder (rungs 1-3 potions, 5-6 lootboxes, 7 a reroll orb); // D-1103 point 1168; point 1149: the Skill XP rungs are lootboxes; D-1028: the first captive prize is a recruit; D-1139: the reward table re-placed on the re-applied ladder (R87); D-1237: rung 6's gold is a reroll orb
     expect(ks.map(r => r.at)).toEqual(P.prestige.ladder.rungs.slice(0, 30).map(r => r[0]));
   });
 
@@ -63,7 +63,7 @@ describe('D-0367: the Prestige ladder', () => {
     const box = (xs: string[]): string[] => xs.filter(l => !/, opened\.$/.test(l)); // E-0382: the 1★ box rung (D-1099 point 4) sits between rungs 0 and 1
     expect(box(pay(s))).toHaveLength(1);
     expect(s.inv!.stacks.map(x => x.kind)).toContain(want.kind);
-    s.base.prestige.held = rung(2).at; // D-1103 point 1149: rung 2 is a lootbox, opened at once
+    s.base.prestige.held = rung(2).at; // D-1103 point 1278: rung 2 is a potion on the re-placed table (was a lootbox, point 1149)
     expect(box(pay(s))).toHaveLength(1);
     expect(rungsPaid(s)).toBe(3);
   });
@@ -86,7 +86,7 @@ describe('D-0367: the Prestige ladder', () => {
     expect(rungsPaid(s)).toBe(k);
     expect(pay(s)).toEqual([]);
     s.base.prestige.held = rung(k).at; // the next rung up (and a box rung below it, if one sits between: D-1099 point 4)
-    expect(pay(s).filter(x => !/lootbox/.test(x))).toHaveLength(1);
+    expect(pay(s).filter(x => x.includes(`Prestige ${rung(k).at} reached`))).toHaveLength(1); // D-1103 point 1278: rung 6 is a lootbox itself now, so the rung's own line is counted
   });
 
   /* E-0376 (D-1045): pins the old opening's auto-player timing */ it.skip('a staffed Library alone never pays the first rung in week 1 (E-0260: its starting Scribe holds 31 to 32 against 33); the auto-player earns it with its own buys within 10 weeks', () => {

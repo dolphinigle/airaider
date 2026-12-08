@@ -97,8 +97,10 @@ export function checkRules(D, C, ops) {
   // R25: no herbs and no linen at the start; the stall only once the Market stands
   if (D.start.stock.herbs || D.start.stock.linen) bad('R25', 'the opening holds herbs or linen', 'OPENING_OUT');
   for (const r of D.rows) if (r.stallGoods > 1e-9 && r.L < T.WALK_MARKET) bad('R25', `Lv ${r.L}: goods bought at the stall before the Market stands (Lv ${T.WALK_MARKET})`, 'WALK_MARKET');
-  // R26: starting wood
-  if (D.start.stock.wood + 1e-9 < Math.max(D.startWood, Math.ceil((D.start.derivedWood / (D.goods.wood?.value ?? 1)) * 100 - 1e-9) / 100) || (D.start.stock.wood > D.startWood + 1e-9 && D.start.stock.wood > D.start.lows.wood + 1e-9 && !D.start.raised?.wood) || W('start.stock')?.wood !== D.start.stock.wood) bad('R26', `starting wood ${W('start.stock')?.wood}, the rule's max(${D.startWood} (START_WOOD ${T.START_WOOD} WP), the derived)`, 'START_WOOD');
+  // R26: starting wood. Since D-1103 point 1277 the starting stock is the designer's ("current starting rss feels fine. just need to round
+  // them to a good number"; the paper no longer writes it): the written wood must hold the floor, max(START_WOOD, the derived lowest point)
+  { const want = Math.max(D.startWood, Math.ceil((D.start.derivedWood / (D.goods.wood?.value ?? 1)) * 100 - 1e-9) / 100), w = W('start.stock')?.wood ?? 0;
+    if (w + 1e-9 < want) bad('R26', `starting wood ${w}, under the floor max(${D.startWood} (START_WOOD ${T.START_WOOD} WP), the derived)`, 'P.start.stock'); }
   // R27: the no-linen path is computed on the walkthrough (its viability by another way is the player's: shown, not checked)
   for (const w of D.walk) if (!Number.isFinite(w.noLinen)) bad('R27', `Lv ${w.L}: the no-linen column is not computed`, 'derive.mjs walk');
   // R28: Lv 1-3 weeks

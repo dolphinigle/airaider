@@ -88,7 +88,7 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
   it('small rungs (a consumable each, D-0976) between prizes; the prizes cycle relic, captive, recruit at 3★ and rise by ½★ a round, capped; D-1027, D-1178: the later relic prizes are relic Unknowns; D-1028: the first captive prize is a recruit', () => {
     const L = P.prestige.ladder;
     expect(rung(0)).toMatchObject({ kind: 'recruit', star: P.prestige.ladder.firstStar, prize: true }); // 4★ since D-1103 point 327;
-    expect([1, 2, 3, 4, 5, 6, 7, 8].map(k => rung(k).kind)).toEqual(['item', 'box', 'box', 'relicUnknown', 'item', 'item', 'item', 'recruit']); // D-1103 point 1168: every relic prize a relic Unknown; point 1149: the Skill XP rungs are lootboxes; D-1139: the reward table re-placed (R87); D-1237: rung 6's gold is a reroll orb
+    expect([1, 2, 3, 4, 5, 6, 7, 8].map(k => rung(k).kind)).toEqual(['item', 'item', 'item', 'relicUnknown', 'box', 'box', 'item', 'recruit']); // D-1103 point 1278: the table re-placed on the 155-rung ladder (rungs 1-3 potions, 5-6 lootboxes, 7 a reroll orb); // D-1103 point 1168: every relic prize a relic Unknown; point 1149: the Skill XP rungs are lootboxes; D-1139: the reward table re-placed (R87); D-1237: rung 6's gold is a reroll orb
     const all = Array.from({ length: 80 }, (_, k) => rung(k)).filter(r => r.prize && r.index > 0);
     // D-1099 point 25: past the first two unit tickets (D-1028) a recruit prize is a lootbox (P.prestige.ladder.prizeBoxes: a week of progress where it lands)
     expect(all.slice(0, 9).map(r => r.kind)).toEqual(['relicUnknown', 'recruit', 'box', 'relicUnknown', 'captive', 'box', 'relicUnknown', 'captive', 'box']); // D-1103 point 1168
@@ -142,9 +142,9 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     claimRungs(s, ev);
     expect(finds(ev)).toEqual([]);
     const g = topBar(s).goal;
-    expect(g).toMatchObject({ at: rungAt(2), prize: false, reward: rungFor(s, 2).text }); // D-0976, D-0994; D-1103 point 1149: rung 2 is a lootbox, opened at once (no Warehouse note)
+    expect(g).toMatchObject({ at: rungAt(2), prize: false, reward: `${rungFor(s, 2).text} (kept until you build a Warehouse)` }); // D-0976, D-0994; D-1103 point 1278: rung 2 is a potion on the re-placed table (was a lootbox, point 1149)
     expect(g.next).toMatchObject({ at: rungAt(4), prize: true, reward: 'a 3★ relic Unknown + a decoration: Trophy cup' }); // D-1103 point 1168 // D-1022 point 5: it opens no slot; D-1200: the first prize's decoration
-    expect(renderScreen(s, choices(s)).split('\n')[0]).toContain(`next ◆${rungAt(2)} (${rungAt(2) - s.base.prestige.held} to go): ${rungFor(s, 2).text}, +${rungManpower(2)} manpower limit (to ${limitAfter(2)}) · prize at ◆${rungAt(4)}: a 3★ relic Unknown`);
+    expect(renderScreen(s, choices(s)).split('\n')[0]).toContain(`next ◆${rungAt(2)} (${rungAt(2) - s.base.prestige.held} to go): ${rungFor(s, 2).text} (kept until you build a Warehouse), +${rungManpower(2)} manpower limit (to ${limitAfter(2)}) · prize at ◆${rungAt(4)}: a 3★ relic Unknown`);
     s.base.prestige.rungs = 4;
     expect(topBar(s).goal).toMatchObject({ prize: true, next: null });
   });

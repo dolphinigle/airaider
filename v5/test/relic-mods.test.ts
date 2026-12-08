@@ -138,10 +138,10 @@ describe('D-1237: the Reliquary\'s hunt', () => {
 });
 
 describe('D-1237: the Prestige ladder\'s orbs', () => {
-  it('the ladder table holds 52 reroll and 13 exalt rungs, each from 2★', () => {
+  it('the ladder table holds 20 reroll and 4 exalt rungs, each from 2★', () => { // D-1103 point 1278: on the 155-rung ladder (was 52 and 13)
     const rs = P.prestige.ladder.rewards.map(x => x[1]);
-    expect(rs.filter(x => x.startsWith('item:reroll:'))).toHaveLength(52);
-    expect(rs.filter(x => x.startsWith('item:exalt:'))).toHaveLength(13);
+    expect(rs.filter(x => x.startsWith('item:reroll:'))).toHaveLength(20);
+    expect(rs.filter(x => x.startsWith('item:exalt:'))).toHaveLength(4);
     for (const x of rs.filter(y => /item:(reroll|exalt):/.test(y))) expect(Number(x.split(':')[2])).toBeGreaterThanOrEqual(P.relic.orbFrom);
   });
 });
