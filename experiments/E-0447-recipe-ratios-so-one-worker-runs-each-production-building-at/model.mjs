@@ -105,8 +105,10 @@ export function workers(B, L, opts = {}) {
   // 1. the Morale goods: the row's mGoods spread evenly over the need options (R10's method; derive.mjs workAt)
   const needOpts = Object.values(C.needs).flat().filter(i => i.goods.length && (opts.spread === 'top' ? i.tier === t || (t === 1 && i.tier === 1) : i.tier <= t));
   for (const i of needOpts) add(morale, chainWork(B, i.goods[0], r.mGoods / needOpts.length, split));
-  // 2. the Prestige toggles' goods (pGoods = pStaff x base x tog, R7): the staff spread over the 8 buildings (Lv 21: the 9th at the Colosseum)
-  const staffAt = b => (L === 21 ? (b === 'Colosseum' ? 2 : 1) * r.pStaff / 9 : r.pStaff / PRESTIGE.length);
+  // 2. the Prestige toggles' goods (pGoods = pStaff x base x tog, R7): the staff spread evenly over the company's Prestige buildings, one
+  // place each (D-1134; was a 9th at the Colosseum at Lv 21, a second Gladiator place that does not exist: the designer's "CRITICLA MISTAKE",
+  // 2026-12-08). A merc company leaves out the Colosseum, a thrall company the Guild Hall (the caller drops it from PRESTIGE)
+  const staffAt = () => r.pStaff / PRESTIGE.length;
   for (const b of PRESTIGE) for (const n of toggles(b).filter(n => n.tier <= t)) add(prestige, chainWork(B, n.consumes[0], staffAt(b) * base * net, split));
   // 2b. (opts.outside) the toggles of the buildings outside the rows (War Room, Contracts Office, Inn, Reliquary, Training Ground, Embassy;
   // with opts.captives the Torture Chamber, Captive Market, Broker's Hall and Training Pit too), every one on
