@@ -34,7 +34,7 @@ Every piece of knowledge has exactly one home. If you are about to write somethi
 
 ## Published pages (the artifact directory)
 
-Every live page, at claude.ai/artifact/&lt;id&gt;; the same list as one page with share ticks: [page-directory.artifact.html](page-directory.artifact.html), claude.ai/artifact/XK3BgjMJGndr3NXmQxG8XH. A page's source is in the repo, so an agent reads the file and needs no access to the page. Updated 2026-11-26. Superseded trial pages are left off; their experiment records keep the links.
+Every live page, at claude.ai/artifact/&lt;id&gt;; the same list as one page with share ticks: [page-directory.artifact.html](page-directory.artifact.html), claude.ai/artifact/XK3BgjMJGndr3NXmQxG8XH. A page's source is in the repo, so an agent reads the file and needs no access to the page. Updated 2026-12-09. Superseded trial pages are left off; their experiment records keep the links.
 
 **For the build of factions, relationships, the world map and memories:** needed, Factions and Standing, Merc Relationships, World Map, World Map Grid (its code is the map generator) and Memories and Chronicle; helpful, Loot Catalogue (faction loot leans), Enemy Mods (faction quest mods), Quest Play, the Final Game Blueprint (build rules) and the World Map Painting Trial (only to repaint).
 
@@ -61,6 +61,7 @@ Every live page, at claude.ai/artifact/&lt;id&gt;; the same list as one page wit
 | Unit Effects System | [TNVFvjzDNunAumXZtJTQWR](https://claude.ai/artifact/TNVFvjzDNunAumXZtJTQWR) | design/unit-effects-system.artifact.html |
 | Unit Effects | [FaG48FXj9XuNG9ZTHj7ajj](https://claude.ai/artifact/FaG48FXj9XuNG9ZTHj7ajj) | design/unit-effects.artifact.html |
 | Particle System | [LihtHssQDyXZNB1XMSwJkL](https://claude.ai/artifact/LihtHssQDyXZNB1XMSwJkL) | design/particles.page.html |
+| Samples SOP (read before any prompt or sample pool work; D-1103 point 1281) | [RSKmRFhBz95fJi4QCHQmF2](https://claude.ai/artifact/RSKmRFhBz95fJi4QCHQmF2) | design/samples.artifact.html, rendered from design/samples.md by E-0477 render-sop.py |
 
 **Reference views and mocks**
 
