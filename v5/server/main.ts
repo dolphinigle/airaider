@@ -8,7 +8,8 @@
 //   POST /ai/crash a GUI crash report (error, stack, screen, the saves) → appended to saves/crashes.jsonl, for Claude to read
 //   POST /ai/art/start { input: ArtInput, part?: 'look' | 'lookonly' | 'sprites' | 'splash', current?: { art, look }, set?: string } → { job }: one unit art regenerate (D-1215,
 //        server/unitart.ts; one at a time, about 3 minutes); part: D-1103 point 915's two buttons (the merc's kept art and look in current;
-//        point 923: set, the shared art a merc with none of its own shows, img/units/<race>-<gender>/<key>, for 'sprites').
+//        point 923: set, the shared art a merc with none of its own shows, img/units/<race>-<gender>/<key>, for 'sprites'). Point 1242:
+//        no part draws the splash and the sprites at once; a unit's first 'look' is splash-only (its sprites stay the shared ones)
 //        Every call it makes lands in the AI log (saves/ai-calls.jsonl, kinds art-*)
 //   GET  /ai/art/look?set=img/units/… → { name, body, face, ... }: the written look a shared art was drawn from, every line the splash reads (D-1103 points 1044, 1083, the merc card)
 //   GET  /ai/art/job?id=… → { step, of, label, done, error?, result?: { look, art?, edits? } } ('lookonly', point 1083: edits, no art) (jobs kept an hour; a reload loses the id, not the run)
@@ -63,7 +64,7 @@ createServer(async (req, res) => {
       if (!input || typeof input.id !== 'string' || typeof input.heightCm !== 'number' || !(input.heightCm > 0 && input.heightCm < 1000) || typeof input.race !== 'string') return send(res, 400, { error: 'no unit given' });
       if (part != null && !(part in STEP_LABELS)) return send(res, 400, { error: `unknown part ${String(part)}` });
       const cur = current?.art && typeof current.art.base === 'string' ? current : undefined, shared = typeof set === 'string' && SET_BASE.test(set) ? set : undefined;
-      return send(res, 200, { job: startJob(onStep => regenerate(input, { key, onStep, log: logToFile, ...(part ? { part } : {}), ...(cur ? { current: cur } : {}), ...(shared ? { set: shared } : {}) }), Date.now(), STEP_LABELS[partFor(part, cur, shared)].length) });
+      return send(res, 200, { job: startJob(onStep => regenerate(input, { key, onStep, log: logToFile, ...(part ? { part } : {}), ...(cur ? { current: cur } : {}), ...(shared ? { set: shared } : {}) }), Date.now(), STEP_LABELS[partFor(part)].length) });
     }
     if (req.method === 'GET' && req.url?.split('?')[0] === '/ai/art/look') { // D-1103 point 1044: the written look a shared art was drawn from, for the merc card
       const set = new URL(req.url, 'http://x').searchParams.get('set') ?? '';

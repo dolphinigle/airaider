@@ -8,7 +8,7 @@ import type { Choice, EarnedEpithet, EditField, GameState, LookEdits, Merc } fro
 import { P, ARCHETYPES, ABILITY_NAME_MAX, LORE_MAX, NAME_MAX, SHOWN_MAX, TEMPERAMENTS, archetypeName, archetypeShown, artTable, bodyTypesFor, dispositionOf } from '../../engine/index';
 import { bodyShown } from '../../engine/data';
 import { BACKGROUNDS } from '../../engine/data';
-import { artBase, mercImg } from '../look';
+import { artBase, mercImg, spriteBase } from '../look';
 import { ChoiceBtn, Sprite, type Send } from '../ui';
 import { Chip, Gauge, IconBtn, Modal, portal, tip, useOverlay } from '../kit';
 import { SkillIcon } from '../SkillIcon';
@@ -191,7 +191,7 @@ export function LookLine({ m, send }: { m: Merc; send?: Send }) {
 const FRAMES: [string, string][] = [['idle', 'Idle'], ['idle-b', 'Idle 2'], ['walk', 'Walk'], ['walk-b', 'Walk 2'], ['work', 'Work'], ['work-b', 'Work 2'],
   ['rest', 'Rest'], ['rest-b', 'Rest 2'], ['leisure', 'Leisure'], ['serious', 'Serious'], ['celebrate', 'Victory'], ['hurt', 'Hurt'], ['windup', 'Wind-up'], ['attack', 'Attack']];
 const LOOKS: [string, string][] = [['splash', 'Splash'], ...FRAMES];
-const pic = (m: Merc, f: string): string | null => { const b = artBase(m); return b ? `${b}-${f}.webp` : null; };
+const pic = (m: Merc, f: string): string | null => { const b = f === 'splash' ? artBase(m) : spriteBase(m); return b ? `${b}-${f}.webp` : null; }; // point 1242: a splash-only set's frames are the shared ones
 const hideBroken = (e: React.SyntheticEvent<HTMLImageElement>): void => { e.currentTarget.style.visibility = 'hidden'; }; // older art lacks some frames
 
 /** Point 922, the designer: "also need to be able to preview / zoom on the new sprites before you decide to keep or not": one picture
@@ -231,7 +231,7 @@ function ArtZoom({ m, newM, at, setAt, onClose }: { m: Merc; newM: Merc; at: str
  * beside the old, the check line, Keep new / Keep old (the listed artKeep choices).
  */
 export function ArtPanel({ s, cs, send, m }: { s: GameState; cs: Choice[]; send: Send; m: Merc }) {
-  const job = useRedraw(m.id), ready = useArtReady(), can = !m.captive, /* D-1103 point 1055: a thrall redraws as a merc does; a captive keeps its art */ pose = canRedraw(m, 'sprites'), keeps = (!!m.artSet && !!m.look?.spec) || !!setBaseOf(m); // point 927: the look part keeps the set's sprites too
+  const job = useRedraw(m.id), ready = useArtReady(), can = !m.captive, /* D-1103 point 1055: a thrall redraws as a merc does; a captive keeps its art */ pose = canRedraw(m, 'sprites');
   useEffect(() => bindRedraw(m.id, s.week, send));
   const nw = m.artNew, newM: Merc | undefined = nw ? { ...m, artSet: nw.art } : undefined;
   const [zoom, setZoom] = useState<string | null>(null);
@@ -270,7 +270,7 @@ export function ArtPanel({ s, cs, send, m }: { s: GameState; cs: Choice[]; send:
         : <div className="mc-job">
             <span className="row">
               <button type="button" className="btn small" data-testid="redraw-look" disabled={ready !== true}
-                {...tip(['Redraw look and splash', keeps ? 'a new look, outfit and colours: the splash and faces; the sprites stay' : 'a new look: the splash, faces and every sprite', 'keeps who they are; you pick the old or the new after'])}
+                {...tip(['Redraw look and splash', 'a new look, outfit and colours: the splash and faces; the sprites stay (Redraw poses and sprites draws them from the splash)', 'keeps who they are; you pick the old or the new after'])}
                 onClick={() => void startRedraw(m, s.week, send, 'look')}>🎨 Redraw look and splash</button>
               <button type="button" className="btn small" data-testid="redraw-lookonly" disabled={ready !== true || !canRedraw(m, 'lookonly')}
                 {...tip(['Look only', 'writes a new look (concept, outfit, colours, pose, faces) into Edit the look, no picture yet', 'edit any line, then Redraw splash only draws it; the art stays'])}
@@ -282,9 +282,10 @@ export function ArtPanel({ s, cs, send, m }: { s: GameState; cs: Choice[]; send:
                 {...tip(['Redraw splash only', 'the splash and faces again from the written look in Edit the look as it reads now, your edits included', 'no new look; the sprites stay; you pick the old or the new after'])}
                 onClick={() => void startRedraw(m, s.week, send, 'splash')}>🖼️ Redraw splash only</button>
             </span>
+            {m.artSet?.splashOnly && <small className="note" data-testid="art-splash-only">Its own sprites are not drawn yet: it shows the shared ones until Redraw poses and sprites</small>}
             <small className="note">{ready === false ? 'Art drawing is off: no AI key or tools'
-              : keeps ? 'Look and splash: about 1 minute, about $0.02 · Look only: a few seconds, about $0.002 · Poses and sprites: about 2 minutes, about $0.04 · Splash only: about 1 minute, about $0.02'
-                : 'Look and splash draws the sprites too: about 2 minutes, about $0.06 · Poses and sprites: about 2 minutes, about $0.04'}</small>
+              : pose ? 'Look and splash: about 1 minute, about $0.02 · Look only: a few seconds, about $0.002 · Poses and sprites: about 2 minutes, about $0.04 · Splash only: about 1 minute, about $0.02'
+                : 'Look and splash first: about 1 minute, about $0.02 · then Poses and sprites from that splash: about 2 minutes, about $0.04'}</small>
           </div>)}
     </div>
   );

@@ -61,11 +61,20 @@ export const artBase = (m: ArtUnit | undefined): string | null => {
   const k = shownKey(m);
   return k ? `img/units/${k}` : null;
 };
+/** D-1103 point 1242: the unit its sprites are looked up on: a first draw is the splash and faces only (ArtSet.splashOnly), so until its
+ *  own sprites are drawn the unit's frames, their scale and effects are the ones it showed without art of its own (the shared set). */
+export const spriteUnit = <U extends ArtUnit>(m: U | undefined): U | undefined => {
+  if (!m?.artSet?.splashOnly) return m;
+  const { artSet: _own, ...rest } = m;
+  return rest as U;
+};
+/** Where a unit's sprite frames live (artBase of its spriteUnit): its own drawn sheet, else the shared one. */
+export const spriteBase = (m: ArtUnit | undefined): string | null => artBase(spriteUnit(m));
 /** Whether a unit's art has the frames and four faces (its own set, or v2 / v3 shared art). */
 const framed = (m: ArtUnit | undefined): boolean => { if (m?.artSet || installedLook(m)) return true; const k = shownKey(m); return !!k && hasArt(k); };
-/** A merc's or thrall's picture for a pose (artBase); null keeps the silhouette and initials. */
+/** A merc's or thrall's picture for a pose: the splash and faces from artBase, a sprite frame from spriteBase; null keeps the silhouette and initials. */
 export const mercImg = (m: ArtUnit | undefined, pose: Pose | 'face' | 'splash'): string | null => {
-  const b = artBase(m);
+  const b = pose === 'splash' || pose.startsWith('face') ? artBase(m) : spriteBase(m);
   return b ? `${b}-${pose}.webp` : null;
 };
 /** V3 frames stand at one scale: a 220 cm canvas shown as tall as an old 192 cm unit's sprite box × 417/501 (the old figure share), so a
@@ -99,13 +108,13 @@ const PLAYS: Record<Act, { f: string[]; ms: number; loop: boolean }> = {
 export const stillPose = (a: Act): Pose => (a === 'serious' || a === 'leisure' || a === 'rest' || a === 'windup' ? 'idle' : a === 'blow' || a === 'spar' ? 'attack' : a);
 /** A unit's frames for an act, with the frame time and whether it loops; null without v2 or v3 art (the screen keeps mercImg's one pose). */
 export const mercPlay = (m: ArtUnit | undefined, act: Act): { src: string[]; ms: number; loop: boolean } | null => {
-  const b = artBase(m);
-  if (!b || !framed(m)) return null;
+  const b = spriteBase(m);
+  if (!b || !framed(spriteUnit(m))) return null;
   const p = PLAYS[act];
   return { src: p.f.map(f => `${b}-${f}.webp`), ms: p.ms, loop: p.loop };
 };
 /** Whether a unit shows v3 art (the battle sprite then stands at V3_K): a regenerated set is drawn on the v3 canvas too. */
-export const isV3 = (m: ArtUnit | undefined): boolean => { if (m?.artSet) return true; const shared = installedLook(m); const k = shownKey(m); return !!shared || (!!k && k in V3); };
+export const isV3 = (m0: ArtUnit | undefined): boolean => { const m = spriteUnit(m0); if (m?.artSet) return true; const shared = installedLook(m); const k = shownKey(m); return !!shared || (!!k && k in V3); };
 /** A unit's face for a moment (D-0565: neutral the base card; happy a quest success or level-up; serious a boss or lost Morale;
  * shocked a failed check or botched job). Art without the four faces shows its one face. */
 export const mercFace = (m: ArtUnit | undefined, mood: Mood = 'neutral'): string | null => {
@@ -173,8 +182,9 @@ const HEIGHTS: Record<string, [number, number]> = {
   human: [178, 166], elf: [186, 176], wolfkin: [192, 178], catkin: [168, 156], dragonkin: [205, 188], orc: [200, 184],
 };
 export const BATTLE_CM = 192; // the stage's sprite height (--sh) is a unit this tall
-/** The height a unit's pictures are drawn at: its own set's (D-1215), else the shared v3 sheet's, else its race's usual height. */
-export const sheetCm = (m: ArtUnit | undefined): number => {
+/** The height a unit's sprites are drawn at: its own set's (D-1215), else the shared v3 sheet's, else its race's usual height. */
+export const sheetCm = (m0: ArtUnit | undefined): number => {
+  const m = spriteUnit(m0);
   if (m?.artSet) return m.artSet.drawnCm;
   const shared = installedLook(m);
   if (shared) return shared.drawnCm ?? shared.cm;
@@ -184,7 +194,7 @@ export const sheetCm = (m: ArtUnit | undefined): number => {
   return HEIGHTS[race ?? '']?.[gender === 'woman' ? 1 : 0] ?? BATTLE_CM;
 };
 /** The height a unit is shown at: its own (D-1211; an edit rescales at once, no redraw), else the height its art is drawn at. */
-export const shownCm = (m: ArtUnit | undefined): number => m?.heightCm ?? installedLook(m)?.cm ?? sheetCm(m);
+export const shownCm = (m: ArtUnit | undefined): number => m?.heightCm ?? installedLook(spriteUnit(m))?.cm ?? sheetCm(m);
 /** A skill's transparent icon (public/img/skills, E-0212; spaces as hyphens); the SkillIcon component falls back to the emoji. */
 export const skillImg = (skill: string): string => `img/skills/${skill.toLowerCase().replace(/ /g, '-')}.png`;
 /** A relic Type's transparent icon (public/img/relics, E-0214, D-0589); no Type or an unknown one: the plain relic. TypeIcon falls back to the emoji. */

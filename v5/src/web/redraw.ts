@@ -26,7 +26,8 @@ const fail = (id: string, name: string, text: string): void => {
 
 /**
  * D-1103 point 915: the redraw's two parts. 'look' draws the look and the splash with faces and keeps the current sprites (a merc on
- * shared art keeps the set's, point 927); 'sprites' writes new poses on the current look and draws the sheet from the current splash.
+ * shared art keeps the set's, point 927; point 1242: with no sprites of its own the new set is splash-only and the shared sprites stay
+ * shown, so a first draw never draws the sprites); 'sprites' writes new poses on the current look and draws the sheet from the current splash.
  */
 // 'splash': D-1103 point 1044, the splash and faces again from the kept written look (the player's edits on it), no writer;
 // 'lookonly': point 1083, the writer alone (no image): its whole look lands as the unit's look edits, for 'splash' to draw

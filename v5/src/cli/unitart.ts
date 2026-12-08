@@ -88,14 +88,13 @@ export async function regenCmd(s: GameState, args: string[], out: Out, tools: ()
   if (!(PARTS as readonly string[]).includes(part)) { out(`! regen ${ref} look|lookonly|sprites|splash: look redraws the look, splash and faces (keeping the sprites); lookonly writes a new look into the card's look lines, no picture (edit any line, then splash draws it); sprites redraws the poses and sprites (keeping the look and splash); splash redraws the splash and faces from the written look as it reads now, your edits included (keeping the look and sprites).`); return s; }
   if (m.artNew) { out(`! New art already waits for ${m.name}: \`art ${ref} new\` or \`art ${ref} old\` first.`); return s; }
   const set = localSetBase(m), keeps = (!!m.artSet && !!m.look?.spec) || !!set; // point 923: a merc on the shared set art poses the set's look
-  if ((part === 'sprites' || part === 'splash' || part === 'lookonly') && !keeps) { out(`! ${m.name} has no drawn look to ${part === 'sprites' ? 'pose' : 'draw again'} yet: \`regen ${ref} look\` first (it keeps the sprites).`); return s; }
+  if ((part === 'sprites' || part === 'splash' || part === 'lookonly') && !keeps) { out(`! ${m.name} has no drawn look to ${part === 'sprites' ? 'pose' : 'draw again'} yet: \`regen ${ref} look\` first (the look and splash; the sprites come after).`); return s; }
   const t = await tools();
   if (t.missing.length || !t.key) { out(`Art drawing is off: ${t.missing.join(', ') || 'no OpenAI key'}.`); return s; }
   out(part === 'lookonly' ? `Writing a new look for ${m.name} (no picture; the art stays): a few seconds, about $0.002`
     : part === 'splash' ? `Redrawing ${m.name}'s splash and faces from the written look${m.lookEdits ? ' (your edits on it)' : ''} (the look and sprites stay): about 1 minute, about $0.02`
     : part === 'sprites' ? `Redrawing ${m.name}'s poses and sprites (the look and splash stay): about 2 minutes, about $0.04`
-    : keeps ? `Redrawing ${m.name}'s look and splash (the sprites stay): about 1 minute, about $0.02`
-      : `Redrawing ${m.name}: a new look, splash and sprites: about 2 minutes, about $0.06`);
+    : `Redrawing ${m.name}'s look and splash (the sprites stay${keeps ? '' : '; `regen ' + ref + ' sprites` draws its own after'}): about 1 minute, about $0.02`); // point 1242: never the sprites with the splash
   let r: RegenResult;
   try {
     r = await t.regenerate(artInput(m), { key: t.key, part: part as RegenPart, ...(m.artSet ? { current: { art: m.artSet, ...(m.look ? { look: m.look } : {}) } } : {}), ...(set ? { set } : {}),
@@ -116,7 +115,7 @@ export async function regenCmd(s: GameState, args: string[], out: Out, tools: ()
   for (const e of res.events) out(eventLine(e));
   s = onCard(res.state, m);
   show(s, out);
-  out(`New art: ${r.art.base} (folder ${r.run}) · cost $${r.art.costUsd.toFixed(3)} · ${r.part === 'look' || r.part === 'splash' ? 'the sprites are the current ones' : READ_SOURCE[r.readSource ?? ''] ?? 'no height read reported'}`);
+  out(`New art: ${r.art.base} (folder ${r.run}) · cost $${r.art.costUsd.toFixed(3)} · ${r.art.splashOnly ? `the splash and faces only: it shows the shared sprites until \`regen ${ref} sprites\`` : r.part === 'look' || r.part === 'splash' ? 'the sprites are the current ones' : READ_SOURCE[r.readSource ?? ''] ?? 'no height read reported'}`);
   out(r.art.checks.ok ? 'Checks: all passed' : `Checks: ${r.art.checks.flags.join('; ') || 'failed'} (some frames may be cut off; you can redraw again)`);
   out(`Type \`art ${ref} new\` to keep it or \`art ${ref} old\` to keep the old art.`);
   return s;

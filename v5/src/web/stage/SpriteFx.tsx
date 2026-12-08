@@ -12,7 +12,7 @@
 
 import { memo, useEffect, useRef } from 'react';
 import type { Merc } from '../../engine/types';
-import { artBase } from '../look';
+import { spriteBase } from '../look';
 import { GLOW_EMIT, END, drawItemGlows, glowAnchor, weaponsOf, type FxFrame, type FxRead } from './actor';
 import { weaponGlowOf } from './assets';
 import { EL, silhouette, type Element } from './fx';
@@ -132,7 +132,7 @@ const run = (): void => { if (!raf) { last = 0; raf = requestAnimationFrame(tick
 
 /** A unit's sprite effects over its shown frame; put it last inside the element that holds the frame images. */
 export const SpriteFx = memo(function SpriteFx({ m }: { m: Merc }) {
-  const ref = useRef<HTMLCanvasElement>(null), base = artBase(m), el = weaponGlowOf(m);
+  const ref = useRef<HTMLCanvasElement>(null), base = spriteBase(m), el = weaponGlowOf(m); // D-1103 point 1242: the effects read beside the frames shown
   useEffect(() => {
     const canvas = ref.current, host = canvas?.parentElement;
     if (!canvas || !host || !base || reduced()) return;

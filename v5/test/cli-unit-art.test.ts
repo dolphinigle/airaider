@@ -28,7 +28,9 @@ const stub = (calls: unknown[] = [], opts: RegenOpts[] = []): (() => Promise<Art
   regenerate: async (input, o) => {
     calls.push(input); opts.push(o);
     o.onStep?.(1, 11, 'Choosing ideas'); o.onStep?.(3, 11, 'Drawing splash and faces'); o.onStep?.(11, 11, 'Saving');
-    return { look: LOOK, art: ART, run: '/tmp/gen/m1-abc', part: o.part === 'sprites' ? 'sprites' : o.current ? 'look' : 'full', readSource: 'haiku' };
+    // D-1103 point 1242: as the server does, a look part with no sprites to keep (no own sheet, no shared set) comes back splash-only
+    const splashOnly = o.part === 'look' && !o.current && !o.set;
+    return { look: LOOK, art: splashOnly ? { ...ART, splashOnly: true } : ART, run: '/tmp/gen/m1-abc', part: o.part ?? 'look', readSource: 'haiku' };
   },
 });
 
@@ -87,7 +89,7 @@ describe('D-1215: cli regen and art new|old', () => {
     expect(o.text).toContain('[1/11] Choosing ideas');
     expect(o.text).toContain('[3/11] Drawing splash and faces');
     expect(o.text).toContain('[11/11] Saving');
-    expect(o.text).toContain('New art: img/gen/m1-abc/u (folder /tmp/gen/m1-abc) · cost $0.061 · Haiku read the height');
+    expect(o.text).toContain('New art: img/gen/m1-abc/u (folder /tmp/gen/m1-abc) · cost $0.061 · the sprites are the current ones'); // point 927: the shared set's, copied in
     expect(o.text).toContain('Checks: walk touches its left edge');
     expect(o.text).toContain('Type `art m1 new` to keep it or `art m1 old` to keep the old art.');
     expect(o.text).toContain('New art waiting: img/gen/m1-abc/u (checks: walk touches its left edge). Keep it with `art m1 new`, or `art m1 old`');
@@ -146,6 +148,18 @@ describe('D-1215: cli regen and art new|old', () => {
     const opts: RegenOpts[] = [];
     let o = await runAsync(out => regenCmd(s, ['th1', 'look'], out, stub([], opts)));
     expect(o.text).not.toContain('only a merc');
+    // D-1103 point 1242: a first draw (a thrall has no shared set to keep) is the look and splash only; its sprites come after
+    expect(opts[0]).toMatchObject({ part: 'look' });
+    expect(opts[0]!.set).toBeUndefined();
+    expect(o.text).toContain(`Redrawing ${th.name}'s look and splash (the sprites stay; \`regen th1 sprites\` draws its own after): about 1 minute, about $0.02`);
+    expect(o.text).toContain('the splash and faces only: it shows the shared sprites until `regen th1 sprites`');
+    expect(o.text).not.toContain('about $0.06');
+    const kept = run(out => artCmd(o.r, ['th1', 'new'], out));
+    expect(kept.r.roster.thralls[0]!.artSet?.splashOnly).toBe(true);
+    expect(kept.text).toContain('splash and faces only: its own sprites are not drawn yet, it shows the shared ones until `regen th1 sprites`');
+    const sp = await runAsync(out => regenCmd(kept.r, ['th1', 'sprites'], out, stub([], opts)));
+    expect(opts[1]).toMatchObject({ part: 'sprites', current: { art: { splashOnly: true }, look: LOOK } });
+    expect(sp.r.roster.thralls[0]!.artNew?.art.splashOnly).toBeUndefined();
     const inputs = artInput(th);
     expect(inputs.thrall).toBe(true);
     expect(inputs.weapon).toBeUndefined();

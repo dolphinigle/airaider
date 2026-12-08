@@ -8,7 +8,7 @@ import UNIT_ART from '../unit-art.json';
 import FOE_ART from '../foe-art.json';
 import FOE_ARCH from '../foe-arch.json';
 import type { SheetRef } from './actor';
-import { artBase, foeSheetSlug, shownCm, type ArtUnit } from '../look';
+import { foeSheetSlug, shownCm, spriteBase, spriteUnit, type ArtUnit } from '../look';
 import { installedLook } from '../../unitart/shared';
 import { STAND_IN } from '../../engine/data';
 
@@ -28,11 +28,11 @@ export const foeSlugOf = (type: string): string => type.toLowerCase().replace(/[
 export const mercSheet = (key: string, base = ''): SheetRef => ({ base: `${base}img/units/${key}`, kind: 'merc', cm: V3[key]?.cm ?? 180, material: 'flesh' });
 /** A merc's own sheet (D-1215, D-1211): its regenerated set (at the scale its height read set) or its shared one (look.ts artBase), shown at
  * its own height (shownCm). */
-export const mercSheetOf = (m: ArtUnit): SheetRef | null => {
-  const base = artBase(m);
+export const mercSheetOf = (m0: ArtUnit): SheetRef | null => {
+  const m = spriteUnit(m0)!, base = spriteBase(m); // D-1103 point 1242: a splash-only set fights in the shared sprites
   const shared = installedLook(m);
   const drawnCm = m.artSet?.drawnCm ?? (shared?.canvas === 'v3' ? shared.drawnCm ?? shared.cm : undefined);
-  return base ? { base, kind: 'merc', cm: shownCm(m), material: 'flesh', ...(drawnCm !== undefined ? { drawnCm } : {}) } : null;
+  return base ? { base, kind: 'merc', cm: shownCm(m0), material: 'flesh', ...(drawnCm !== undefined ? { drawnCm } : {}) } : null;
 };
 /** The element a merc's or thrall's weapon glows with, its attack's conversion (an enchanted attack's 'to' mod); null without one. The fight
  * and every sprite outside it (SpriteFx: the base, the week report, the homecoming, the merc card) read it here (D-1103 point 1205). */

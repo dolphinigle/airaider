@@ -132,7 +132,12 @@ export interface Merc {
 }
 
 /** D-1215: a regenerated unit's art on disk (paths only, never bytes): `base` + '-idle.webp' etc. (e.g. 'img/gen/m12-lx3k/u'). */
-export interface ArtSet { base: string; drawnCm: number; week: number; checks: { ok: boolean; flags: string[] }; costUsd: number }
+export interface ArtSet {
+  base: string; drawnCm: number; week: number; checks: { ok: boolean; flags: string[] }; costUsd: number;
+  /** D-1103 point 1242: the look, splash and faces only (a first draw): the unit's sprites are still the shared ones (web/look.ts spriteBase)
+   *  until 'Redraw poses and sprites' draws its own from this splash */
+  splashOnly?: true;
+}
 /** D-1209, D-1211: the look one regenerate wrote (src/unitart build() fills it). The pose and face lines live in `spec` (its poses, faces). */
 export interface UnitLook {
   seed: number;            // the suggestion deal's seed

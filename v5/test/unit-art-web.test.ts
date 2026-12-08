@@ -4,7 +4,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { choices, newGame, step } from '../src/engine';
 import type { ArtSet, Choice, Merc, UnitLook } from '../src/engine/types';
-import { artBase, frameClass, isV3, mercFace, mercImg, mercPlay, sheetCm, shownCm } from '../src/web/look';
+import { artBase, frameClass, isV3, mercFace, mercImg, mercPlay, sheetCm, shownCm, spriteBase } from '../src/web/look';
 import { mercSheetOf } from '../src/web/stage/assets';
 import { Actor, CANVAS_PPC, type Sheet } from '../src/web/stage/actor';
 import { canRedraw, redrawGame, startRedraw } from '../src/web/redraw';
@@ -32,6 +32,27 @@ describe('D-1215: a regenerated set\'s paths', () => {
     const m = merc();
     expect(artBase(m)).toMatch(/^img\/units\/(?:shared\/)?[a-z]+-(man|woman)\/[a-z0-9-]+$/);
     expect(mercImg(m, 'idle')).toBe(`${artBase(m)}-idle.webp`);
+  });
+});
+
+describe('D-1103 point 1242: a splash-only set (a first draw)', () => {
+  it('the splash and faces are its own; every sprite frame, its scale and the stage sheet are the ones it showed before; sprites can be drawn', () => {
+    const m = merc(), own = { ...m, artSet: { ...ART, splashOnly: true as const }, look: { ...LOOK, spec: { poses: {} } } };
+    expect(mercImg(own, 'splash')).toBe('img/gen/m9-abc/u-splash.webp');
+    expect(mercImg(own, 'face')).toBe('img/gen/m9-abc/u-face.webp');
+    expect(mercFace(own, 'shocked')).toBe('img/gen/m9-abc/u-face-shocked.webp');
+    expect(spriteBase(own)).toBe(artBase(m));
+    expect(mercImg(own, 'idle')).toBe(mercImg(m, 'idle'));
+    expect(mercPlay(own, 'attack')).toEqual(mercPlay(m, 'attack'));
+    expect([isV3(own), sheetCm(own), shownCm(own)]).toEqual([isV3(m), sheetCm(m), shownCm(m)]);
+    expect(mercSheetOf(own)).toEqual(mercSheetOf(m));
+    expect(canRedraw(own, 'sprites')).toBe(true);
+    // a thrall (no shared look) falls back the same way, to the sheet by its art key
+    const th = { ...m, thrall: true as const }, thOwn = { ...th, artSet: own.artSet };
+    expect(mercImg(thOwn, 'walk')).toBe(mercImg(th, 'walk'));
+    expect(mercImg(thOwn, 'splash')).toBe('img/gen/m9-abc/u-splash.webp');
+    // once its own sprites are drawn (a set without the mark), every picture is its own
+    expect(mercImg({ ...m, artSet: ART }, 'idle')).toBe('img/gen/m9-abc/u-idle.webp');
   });
 });
 
