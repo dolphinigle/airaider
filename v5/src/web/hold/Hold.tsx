@@ -22,6 +22,7 @@ import { sceneOf, type Art, type Fg, type Item, type Layer } from './scene';
 import { Weather, skyOf } from './Backdrop';
 import { RoomFx } from './RoomFx';
 import { RaiseOverlay, useRaiseFxs, type RaiseFx } from './raise';
+import { slotFx } from '../raised';
 import { BuildMarks, BuildTray, DecorMarks, DecorTray, useBuild, type BuildWorld } from './BuildLayer';
 import { WEEK_END_MS, WeekEnd, beatsOf, useLife, type Beats } from './Life';
 import { takeWeekEnd, weekEndWaits } from './life';
@@ -71,6 +72,9 @@ function HImg({ src, fb, className, style, k }: { src?: string; fb?: string; cla
   return <img className={className} style={style} data-k={k} src={url} alt="" draggable={false} onError={() => setAt(a => (a === 0 && fb ? 1 : 2))} />;
 }
 
+/** A room's animation: its building's, or an open slot's (raised.ts slotFx). */
+const fxOf = (fx: Record<string, RaiseFx>, it: Item): RaiseFx | undefined => (it.name ? fx[it.name] : it.name === '' ? fx[slotFx(`${it.col},${it.floor}`)] : undefined);
+
 /** One draw item. Rooms carry data-cell (and data-building) for the click; everything else takes no pointer. */
 function Draw({ it, fx, hit }: { it: Item; fx?: RaiseFx; hit?: boolean }) {
   const r = it.rect;
@@ -98,7 +102,7 @@ export const World = memo(function World({ items, ground, w, season, painted, fx
   return <>
     {pano.map(i => <Draw key={i.key} it={i} />)}
     {painted && <Weather season={season} w={w} ground={ground} />}
-    {rooms.map(i => <Draw key={i.key} it={i} fx={i.name ? fx[i.name] : undefined} hit={!!i.name && hits.has(i.name)} />)}
+    {rooms.map(i => <Draw key={i.key} it={i} fx={fxOf(fx, i)} hit={!!i.name && hits.has(i.name)} />)}
     <RoomFx boxes={fxBoxes} sources={sources} />
     {posts}
     {mid.map(i => <Draw key={i.key} it={i} />)}
@@ -111,7 +115,8 @@ export const World = memo(function World({ items, ground, w, season, painted, fx
 function RoomLabel({ s, cs, send, it, chibi, fx }: Pick<ScreenProps, 's' | 'cs' | 'send'> & { it: Item; chibi: boolean; fx?: RaiseFx }) {
   const name = it.name!, b = name ? s.base.buildings[name] : undefined, r = it.rect;
   const style: CSSProperties = { left: r.x, top: r.y, width: `calc(${RW}px * var(--s))`, height: `calc(${RH}px * var(--s))` };
-  if (!b) return chibi ? null : <div className="hlab" style={style}><span className="hplate open"><span>{OPEN_NAME(it.floor!)}</span><small>open</small></span></div>;
+  if (!b) return chibi ? (fx ? <div className="hlab chibi" style={style}><RaiseOverlay fx={fx} /></div> : null)
+    : <div className="hlab" style={style}>{fx && <RaiseOverlay fx={fx} />}<span className="hplate open"><span>{OPEN_NAME(it.floor!)}</span><small>open</small></span></div>;
   const key = buildingKey(s, name);
   const up = buildingTree(s, name).ready, rs = up ? findChoice(cs, 'open', x => x.screen === 'research' && x.id === name) : undefined;
   const card = findChoice(cs, 'open', c => c.screen === 'building' && c.id === name), waste = tileWaste(s, name);
@@ -165,7 +170,8 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
   const bm = useBuild({ s, act, toast, world, mode: building ? 'build' : decorating ? 'decor' : null });
   const { frame: fr, items } = useMemo(() => sceneOf(bm.view, { art: v.art, fg: v.fg, layer: v.layer, season, biome, tier, anchors: data.anchors, gates: data.gates }), [bm.view, v.art, v.fg, v.layer, season, biome, tier, data.anchors, data.gates]);
   const rooms = items.filter(i => i.name !== undefined && i.layer === 1);
-  const fx = useRaiseFxs(useMemo(() => Object.values(s.base.buildings).map(b => [b.name, b.tier] as [string, number]), [s]));
+  const fx = useRaiseFxs(useMemo(() => [...Object.values(s.base.buildings).map(b => [b.name, b.tier] as [string, number]),
+    ...Object.entries(s.base.hold.slots).flatMap(([k, v]) => (v === '' ? [[slotFx(k), 1] as [string, number]] : []))], [s]));
   const hits = useMemo(() => new Set(eventBanner(s).map(b => b.target.building).filter((x): x is string => !!x)), [s]); // D-0406
   // D-1103 point 917 (D-1198): the Jobs layer is the jobs board on the rooms: each room with a Job carries its card (jobs/JobCard.tsx),
   // the right panel turns into the jobs panel, a held unit lights where it fits
@@ -327,7 +333,7 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
               <JobCard s={s} b={b} look="hold" fit={jobFit.get(b.name)} best={bestB === b.name} guard={() => skipClick.current} /></div>;
             if (v.layer === 'toggles' && it.name && s.base.buildings[it.name]) return <div key={it.key} className="htog" data-building={it.name} style={{ left: it.rect.x, top: it.rect.y, width: `calc(${RW}px * var(--s))`, height: `calc(${RH}px * var(--s))` }}>
               <ToggleCard s={s} cs={cs} send={send} name={it.name} /></div>; // D-1103 point 952: the Toggles layer
-            return <RoomLabel key={it.key} s={s} cs={cs} send={send} it={it} chibi={!painted} fx={it.name ? fx[it.name] : undefined} />;
+            return <RoomLabel key={it.key} s={s} cs={cs} send={send} it={it} chibi={!painted} fx={fxOf(fx, it)} />;
           })}
           {beats && <WeekEnd b={beats} />}
           {building && <BuildMarks s={s} cs={cs} send={send} fr={fr} drag={bm.drag} onHere={at => setMenu({ at })} />}

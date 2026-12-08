@@ -201,6 +201,30 @@ main.stagewrap.wide { position: relative; display: block; max-width: none; paddi
 .braise-tag { position: absolute; top: 40%; left: 50%; transform: translate(-50%, -50%); padding: 4px 12px; border-radius: 999px; white-space: nowrap;
   background: var(--dark); color: var(--gold-l); border: 2px solid var(--gold-l); font: 700 var(--t-sm)/1.2 var(--display); box-shadow: var(--sh2);
   animation: braise-bump .5s cubic-bezier(.3, 1.6, .5, 1) both; }
+/* D-1103 point 1280: a slot just opened. dug: earth fills the room and is cleared from the left a third at each pick knock, clods
+   flying from the face; framed: three posts rise one by one, the top beam then the middle one drop, the hammer knocks. */
+.bdig-earth { position: absolute; inset: 0;
+  background: radial-gradient(circle at 22% 30%, #5a3c22 0 6%, transparent 7%), radial-gradient(circle at 64% 70%, #4a301a 0 7%, transparent 8%),
+    radial-gradient(circle at 84% 24%, #6b4a2b 0 5%, transparent 6%), linear-gradient(#7a5532, #4e331c);
+  animation: bdig-clear 1s steps(3, end) both; }
+.bdig-at { position: absolute; top: 0; bottom: 0; width: 0; animation: bdig-walk 1s linear both; }
+.bdig-pick { position: absolute; top: 46%; left: 0; font-size: 40px; line-height: 1; transform: translate(-50%, -50%) rotate(-35deg); transform-origin: 80% 80%;
+  filter: drop-shadow(0 2px 2px rgba(0,0,0,.5)); animation: braise-knock .32s ease-in 3; }
+.bdig-clods i { position: absolute; top: 52%; left: 0; width: 9px; height: 7px; border-radius: 45%; background: #5a3c22; box-shadow: 0 0 0 1px rgba(0,0,0,.35);
+  animation: bdig-clod .32s ease-out 3 both; animation-delay: calc(var(--k) * 24ms); }
+.bdig-clods i:nth-child(odd) { background: #7a5532; }
+.bframe-post { position: absolute; bottom: 0; left: calc(4% + var(--k) * 43%); width: 6%; height: 100%; transform-origin: bottom;
+  background: linear-gradient(90deg, #7a4e24, #a06a34 45%, #6b4320); box-shadow: 0 0 0 2px rgba(0,0,0,.3);
+  animation: bframe-up .25s ease-out both; animation-delay: calc(var(--k) * 150ms); }
+.bframe-beam { position: absolute; left: 2%; right: 2%; top: 0; height: 8%; background: linear-gradient(#a06a34, #6b4320); box-shadow: 0 0 0 2px rgba(0,0,0,.3);
+  animation: bframe-drop .28s cubic-bezier(.5, 0, .75, 0) .45s both; }
+.bframe-beam.mid { top: 46%; animation-delay: .7s; }
+@keyframes bdig-clear { from { clip-path: inset(0 0 0 0); } to { clip-path: inset(0 0 0 100%); } }
+@keyframes bdig-walk { 0%, 33% { left: 8%; } 34%, 66% { left: 41%; } 67%, 100% { left: 74%; } }
+@keyframes bdig-clod { 0% { opacity: 0; transform: translate(0, 0); } 15% { opacity: 1; }
+  50% { transform: translate(calc(-14px - var(--k) * 7px), calc(-26px + var(--k) * 4px)); } 100% { opacity: 0; transform: translate(calc(-22px - var(--k) * 11px), 18px); } }
+@keyframes bframe-up { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes bframe-drop { 0% { opacity: 0; transform: translateY(-140%); } 30% { opacity: 1; } 100% { opacity: 1; transform: translateY(0); } }
 @keyframes braise-shake { from { transform: translate(-1px, 0) rotate(-.4deg); } to { transform: translate(1px, 1px) rotate(.4deg); } }
 @keyframes braise-rise { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
 @keyframes braise-dust { from { opacity: .9; transform: translateY(0) scale(.8); } to { opacity: 0; transform: translateY(-18px) scale(1.25); } }

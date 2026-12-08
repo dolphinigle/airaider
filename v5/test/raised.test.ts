@@ -1,7 +1,7 @@
 // FT-057 (D-1190): the "just built" bookkeeping behind the Base grid's construction animation (web/raised.ts): a build or a tier
 // from any screen waits per building until its tile takes it once; a new game forgets them.
 import { beforeEach, describe, expect, it } from 'vitest';
-import { clearRaised, noteRaised, takeRaised } from '../src/web/raised';
+import { clearRaised, noteRaised, slotFx, takeRaised } from '../src/web/raised';
 import { newGame, treeOf } from '../src/engine';
 import { applyBaseCommand } from '../src/engine/base';
 import type { GameEvent } from '../src/engine/types';
@@ -17,6 +17,15 @@ describe('raised (FT-057)', () => {
     expect(takeRaised('Farm')).toEqual({ kind: 'tier', tier: 2 });
     expect(takeRaised('Mine')).toBeUndefined();
     expect(takeRaised('Farm')).toBeUndefined(); // played once
+  });
+
+  it('flags a slot just opened as dug below ground and framed above, once (D-1103 point 1280)', () => {
+    const held = (slots: Record<string, string>) => ({ base: { buildings: {}, hold: { slots } } });
+    noteRaised(held({ '0,0': 'Farm' }), held({ '0,0': 'Farm', '1,-1': '', '2,1': '' }));
+    expect(takeRaised(slotFx('1,-1'))).toEqual({ kind: 'dug', tier: 1 });
+    expect(takeRaised(slotFx('2,1'))).toEqual({ kind: 'framed', tier: 1 });
+    expect(takeRaised(slotFx('0,0'))).toBeUndefined();
+    expect(takeRaised(slotFx('1,-1'))).toBeUndefined();
   });
 
   it('keeps a build that was raised before the grid showed it a build; nothing without a before; clear forgets', () => {

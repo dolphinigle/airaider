@@ -778,3 +778,11 @@ The designer, verbatim: “pls add to todo: some (harder) scenarios can allwo ma
 A harder scenario can set the weeks the Market opens (a fair every few weeks, or closed in winter), so the company must stock up ahead.
 
 The designer on a winter closing in the default game, 2026-12-08, verbatim: “actually, make market not open on winters by default.” then “ok nvm thats too annoying” and “just reserve for harder scenairos”. So the default game's Market stays open every week; the closed weeks belong to harder scenarios only.
+
+## FT-089 — Pictures for the events
+
+**Status:** open · **Reported:** 2026-12-09
+
+The designer, verbatim: “add todo to create images for events”.
+
+Every event (events.md: the random events, milestones, the calendar's, threats and raids, faction, relationship and merc moments) gets a picture on its card, as the quests have their room scenes. Events have no art today (no image path in `v5/src/engine/events/`). Make the set like the other art sets: a prompt per event kind from E-0471's pipeline, on Batch at medium, checked by Haiku.
