@@ -1,28 +1,27 @@
 // Market (D-0300, D-0304, D-0320; D-1122: no Trader, no premium; D-1138: goods only, any amount; ui-language.md): a shop. D-1103 point 978
 // (the designer: "pls improve the market ui" / "also annoying to buy the amount you want"; mock A of the Market mocks): Running short first
 // (the goods this week uses that run out within P.food.lowWeeks, with +1 wk / +4 wk), the stall by family tabs (cards: held, price,
-// − / count / + / +5, +1 wk), an order with its total and Buy all, the bag beside it. The rest of this note is the older layout's:
+// − / count / + / +5, +1 wk), an order with its total and Buy all beside it. D-1103 point 1282 (the designer: "remove selling unknowns
+// from market"): no bag; the Market sells nothing (Unknowns sell on the Unknowns screen, relics in the Relic menu, captives on the pens).
+// The rest of this note is the older layout's:
 // The head row:
 // the Unknowns fan with Pull all (rvall, or the one rv). The stall: one shelf a goods family's tier (base/stall.ts stallFamilies): an open
 // one's goods as NodeCards (icon, unit price, an amount box and the Buy button: the buyGoods command, greyed with buyWhy's reason), a
-// locked one dimmed with the upgrade that opens it. The bag: what sells now (the Unknowns; D-1103 point 1234: no unit; point 1165:
-// relics sell in the Relic menu), each a tile with its price button (sell<n>). No Market built: a locked
-// shop sign, and the bag still sells. Goods never sell. In winter a ❄ Chip in the head says food costs more (the CLI's winter line).
+// locked one dimmed with the upgrade that opens it. No Market built: a locked
+// shop sign. Goods never sell. In winter a ❄ Chip in the head says food costs more (the CLI's winter line).
 
-import { useMemo, useRef, useState, type ReactNode } from 'react';
-import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
-import { P, buyWhy, choices, isHalt, marketClosed, marketMult, projectDims, stallCost, stallFamilies, stallUnit, stockView, previewWeek, weekNeed, ticketNo, unitStar, takeOffPreview, starColor } from '../../engine/index';
+import { useMemo, useState } from 'react';
+import type { GameState, Ticket } from '../../engine/types';
+import { P, buyWhy, choices, isHalt, marketClosed, marketMult, stallCost, stallFamilies, stallUnit, stockView, previewWeek, weekNeed, starColor } from '../../engine/index';
 import { KIND_ICON, buildingImg, cap } from '../look';
 import { GoodIcon } from '../GoodIcon';
-import { ChoiceBtn } from '../ui';
 import { IconKey, TicketStar, starNum } from '../icons';
-import { Badge, Chip, Panel, Popover, PortraitCard, ScreenHead, Tabs, num, tip, type TipLines } from '../kit';
+import { Badge, Chip, Panel, ScreenHead, Tabs, num, tip } from '../kit';
 import { MoreMenu } from './Stock';
 import { Upgrades } from './parts';
 import type { ScreenProps } from './props';
 import './stock.css';
 
-type Send = ScreenProps['send'];
 
 /** An Unknown face down: its kind icon, its star (a relic ticket's real star; a unit ticket's label from its leans) and its level
  *  (D-0602: read without a hover; the small fan of waiting tickets shows the icon alone). */
@@ -129,7 +128,7 @@ function Stall({ s, held, order, set, fam, setFam }: { s: GameState; held: Map<s
   return (
     <div className="mk-stall" data-testid="market-stall">
       <Tabs items={names.map(n => { const f = all.find(x => x.family === n)!, any = all.some(x => x.family === n && x.open); return { key: n, icon: f.icon, label: `${n}${any ? '' : ' 🔒'}` }; })} value={fam} onChange={setFam} />
-      {closed && <p className="note bad">🚫 The Market is closed this week: nothing to buy (selling still works).</p>}
+      {closed && <p className="note bad">🚫 The Market is closed this week: nothing to buy.</p>}
       {open.length > 0 && !closed && <div className="mk-shelf">{open.flatMap(f => f.goods.map(g => <GoodCard key={g} s={s} good={g} h={held.get(g)} n={order[g] ?? 0} set={set} />))}</div>}
       <div className="mk-locks">
         {open.map(f => <span key={f.tier} hidden data-testid="stall-family" data-open="yes" />)}
@@ -159,75 +158,10 @@ function OrderPanel({ s, order, set, act, clear }: { s: GameState; order: Order;
 /** No Market built: the shop sign, locked. */
 function Sign() {
   return (
-    <div className="mk-sign" data-testid="market-sign" {...tip(['Market', 'Research and build it to open the stall', 'Selling works without it'])}>
+    <div className="mk-sign" data-testid="market-sign" {...tip(['Market', 'Research and build it to open the stall'])}>
       <img src={buildingImg('Market', 1)} alt="" draggable={false} onError={e => { e.currentTarget.style.visibility = 'hidden'; }} />
       <span className="mk-signtx"><Badge kind="lock" tip={['Locked', 'Research and build the Market']} /> Build the Market</span>
     </div>
-  );
-}
-
-// ------------------------------------------------------------ the bag
-
-type BagKey = 'unit' | 'ticket'; // D-1103 point 1165: relics sell in the Relic menu
-// D-1103 point 1234: the Market sells no unit (captives sell on the pens, thralls not at all): the bag is the Unknowns only
-const BAG: { key: BagKey; icon: string; label: string }[] = [
-  { key: 'ticket', icon: '❓', label: 'Unknowns' },
-];
-const bagOf = (c: Choice): BagKey => { const k = (c.cmd as { kind: string }).kind; return k === 'thrall' || k === 'captive' ? 'unit' : (k as BagKey); };
-
-/** The price button; a placed relic first asks in a small Popover (the sale pulls it out of its slot), with the projected
- *  Prestige held before and after and the dims it causes (the engine's unplacePreview, as the unrel choice). */
-function SellBtn({ s, c, send, placed }: { s: GameState; c: Choice; send: Send; placed?: string }) {
-  const [open, setOpen] = useState(false);
-  const at = useRef<HTMLSpanElement>(null);
-  const price = `🪙${String(c.preview?.price ?? '')}`;
-  if (!placed) return <ChoiceBtn c={c} send={send} kind="small">{price}</ChoiceBtn>;
-  const held = projectDims(s, 0).held, p = takeOffPreview(s, (c.cmd as { id: string }).id);
-  return (
-    <span ref={at}>
-      <button type="button" className="btn small" {...tip([c.label], { named: true })} onClick={() => setOpen(o => !o)}>{price}</button>
-      <Popover anchor={at} open={open} onClose={() => setOpen(false)} title="Sell?" testid="sell-confirm">
-        <div className="mk-confirm"><span>📌 {placed}</span>
-          <span data-testid="sell-effect">◆ {num(held)} → {num(p.held)}{p.dims.map(d => ` · 🔻 ${d.label} ${Math.round(d.eff * 100)}%`).join('')}</span>
-          <ChoiceBtn c={c} send={c2 => { setOpen(false); send(c2); }} kind="small danger">Sell {price}</ChoiceBtn></div>
-      </Popover>
-    </span>
-  );
-}
-
-function BagItem({ s, c, send }: { s: GameState; c: Choice; send: Send }) {
-  const cmd = c.cmd as { kind: string; id: string }, ro = s.roster;
-  let pic: ReactNode = null, lines: TipLines = [c.label], placed: string | undefined;
-  if (cmd.kind === 'thrall' || cmd.kind === 'captive') {
-    const m: Merc | undefined = [...ro.thralls, ...ro.pens, ...ro.met].find(x => x.id === cmd.id);
-    if (m) {
-      lines = [m.name, cmd.kind === 'thrall' ? `thrall, Lv ${m.level}` : ro.met.includes(m) ? 'met Stranger, a captive if kept' : 'captive', starNum(unitStar(m))];
-      pic = <PortraitCard m={m} size="sm" name={false} stars tip={[]} />;
-    }
-  } else if (cmd.kind === 'ticket') {
-    const t = ro.tickets.find(x => x.id === cmd.id);
-    if (t) { lines = [...ticketTip(t, ticketNo(s, t.id)), 'sells at its floor']; pic = <TicketBack t={t} />; }
-  }
-  return (
-    <div className="mk-item" data-testid="bag-item">
-      <span className="mk-ibody" role="img" tabIndex={0} {...tip(lines)}>{pic}</span>
-      <SellBtn s={s} c={c} send={send} placed={placed} />
-    </div>
-  );
-}
-
-function Bag({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
-  const sells = cs.filter(c => c.cmd.t === 'sell');
-  const n = (k: BagKey): number => sells.filter(c => bagOf(c) === k).length;
-  const first = BAG.find(b => n(b.key))?.key ?? 'ticket';
-  const [pick, setPick] = useState<BagKey | null>(null);
-  const tab = pick && n(pick) ? pick : first;
-  return (
-    <Panel testid="market-bag" icon="🎒" title={<Tabs items={BAG.map(b => ({ key: b.key, icon: b.icon, label: b.label, count: n(b.key) }))} value={tab} onChange={k => setPick(k as BagKey)} />}>
-      {sells.length
-        ? <div className="mk-bag">{sells.filter(c => bagOf(c) === tab).map(c => <BagItem key={c.id} s={s} c={c} send={send} />)}</div>
-        : <p className="st-empty">🎒 Nothing to sell yet</p>}
-    </Panel>
   );
 }
 
@@ -253,7 +187,7 @@ export function Market({ s, cs, send, act }: ScreenProps) {
       {(isHalt(s) || marketClosed(s) || s.roster.tickets.length > 0 || s.roster.met.length > 0) && <div className="mk-head">
         <span className="mk-hl">
           {isHalt(s) && <span data-testid="market-winter"><Chip icon="❄️" text={`🍞 ×${num(P.calendar.winterFoodMult)}`} tone="warn" tip={['Winter', `food costs ×${num(P.calendar.winterFoodMult)} this week`, 'no food is gathered']} /></span>}
-          {marketClosed(s) && <Chip icon="🚫" text="Closed" tone="bad" tip={['Market Closed', 'a condition this week: no goods to buy; selling still works']} />}
+          {marketClosed(s) && <Chip icon="🚫" text="Closed" tone="bad" tip={['Market Closed', 'a condition this week: no goods to buy']} />}
         </span>
         <Fan s={s} cs={cs} send={send} act={act} />
       </div>}
@@ -264,7 +198,6 @@ export function Market({ s, cs, send, act }: ScreenProps) {
         </Panel>
         <div className="mk-side">
           {b && <OrderPanel s={s} order={order} set={set} act={act} clear={() => setOrder({})} />}
-          <Bag s={s} cs={cs} send={send} />
         </div>
       </div>
     </section>

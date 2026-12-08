@@ -455,12 +455,14 @@ describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
     expect(s.roster.tickets.filter(t => t.from === 'inn').every(t => t.kind === 'recruit')).toBe(true);
   });
 
-  it('28. a buy needs the Market built (D-1138: the stall is read from the state); selling works without one', () => {
+  it('28. a buy needs the Market built (D-1138: the stall is read from the state); the Market sells nothing, an Unknown sells on the Unknowns screen (D-1103 point 1282)', () => {
     let s = newGame({ seed: 32 });
     s.roster.tickets.push({ id: 't999', kind: 'relic', star: 1, level: 1, leans: [], text: 'Unidentified relic ★: a worn trinket', from: 'quest', week: 1 });
     s = doCmd(doId(s, 'skip'), { t: 'open', screen: 'market' });
-    expect(ids(s)).toContain('sell999');
+    expect(ids(s)).not.toContain('sell999');
     expect(ids(s).some(i => /^w\d/.test(i))).toBe(false); // no Market
+    s = doCmd(doId(s, 'back'), { t: 'open', screen: 'unknowns' });
+    expect(ids(s)).toContain('sell999');
     const g = s.gold;
     s = doId(s, 'sell999');
     expect(s.gold).toBeGreaterThan(g);
