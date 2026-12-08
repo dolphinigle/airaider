@@ -102,9 +102,19 @@ export function workers(B, L, opts = {}) {
   const gross = base * (1 + r.eff + r.tog); // a producer's work out with its toggles on: shown = 2 x net (R18); net = r.p
   const add = (at, w, k = 1) => { for (const [b, x] of Object.entries(w)) at[b] = (at[b] ?? 0) + x * k; };
   const morale = {}, prestige = {}, outside = {}, split = { final: {}, input: {} };
-  // 1. the Morale goods: the row's mGoods spread evenly over the need options (R10's method; derive.mjs workAt)
+  // 0. (opts.company === 'thrall', 2026-12-08, the designer: "workers estimates for a merc company and thrall company"; Claude's reading):
+  // the row's manpower is the squad (mercs) and masters with their thralls on the paper's peg, every master THRALLS_PER_MASTER (k) thralls
+  // of h manpower each (D-1060), so masters = (m - squad) / (1 + k h); every place but the squad's and the masters' is a thrall's. A merc
+  // eats the row's Morale goods a merc (mGoods / m), a thrall its dread goods (D.thralls.goods, D-1063), and the masters' Torture Chamber
+  // toggles draw base x net each (D-1069)
+  const thrall = opts.company === 'thrall', th = D.thralls;
+  const masters = thrall ? (r.m - r.squad) / (1 + th.k * th.h) : 0, thralls = masters * (thrall ? th.k : 0), mercs = r.m - th.h * thralls;
+  // 1. the Morale goods: the row's mGoods (a merc's share of it each) spread evenly over the need options (R10's method; derive.mjs workAt)
   const needOpts = Object.values(C.needs).flat().filter(i => i.goods.length && (opts.spread === 'top' ? i.tier === t || (t === 1 && i.tier === 1) : i.tier <= t));
-  for (const i of needOpts) add(morale, chainWork(B, i.goods[0], r.mGoods / needOpts.length, split));
+  for (const i of needOpts) add(morale, chainWork(B, i.goods[0], (r.mGoods / r.m) * mercs / needOpts.length, split));
+  if (thrall) { const dreadOpts = Object.values(C.dreads).flat().filter(i => i.goods.length && i.tier <= t);
+    for (const i of dreadOpts) add(morale, chainWork(B, i.goods[0], thralls * th.goods[L - 1] / dreadOpts.length, split));
+    for (const n of toggles('Torture Chamber').filter(n => n.tier <= t)) add(outside, chainWork(B, n.consumes[0], masters * base * net, split)); }
   // 2. the Prestige toggles' goods (pGoods = pStaff x base x tog, R7): the staff spread evenly over the company's Prestige buildings, one
   // place each (D-1134; was a 9th at the Colosseum at Lv 21, a second Gladiator place that does not exist: the designer's "CRITICLA MISTAKE",
   // 2026-12-08). A merc company leaves out the Colosseum, a thrall company the Guild Hall (the caller drops it from PRESTIGE)
@@ -112,7 +122,7 @@ export function workers(B, L, opts = {}) {
   for (const b of PRESTIGE) for (const n of toggles(b).filter(n => n.tier <= t)) add(prestige, chainWork(B, n.consumes[0], staffAt(b) * base * net, split));
   // 2b. (opts.outside) the toggles of the buildings outside the rows (War Room, Contracts Office, Inn, Reliquary, Training Ground, Embassy;
   // with opts.captives the Torture Chamber, Captive Market, Broker's Hall and Training Pit too), every one on
-  if (opts.outside) for (const o of outsideToggles(L).filter(o => opts.captives || !CAPTIVE.has(o.building))) for (const g of o.goods) add(outside, chainWork(B, g, o.W * net, split));
+  if (opts.outside) for (const o of outsideToggles(L).filter(o => (opts.captives || !CAPTIVE.has(o.building)) && !(thrall && o.building === 'Torture Chamber'))) for (const g of o.goods) add(outside, chainWork(B, g, o.W * net, split));
   // 3. the production buildings' own toggles: a worker at Y draws net x base of each active toggle's good; that good's chain lands on X
   const A = {}; // A[Y][X]: work at X a worker at Y causes
   const Asplit = {};
@@ -130,7 +140,9 @@ export function workers(B, L, opts = {}) {
   const rows = PROD.map(b => ({ building: b, morale: morale[b] ?? 0, prestige: prestige[b] ?? 0, outside: outside[b] ?? 0, toggles: togAt[b], demand: (direct[b] ?? 0) + togAt[b], workers: n[b],
     final: split.final[b] ?? 0, input: split.input[b] ?? 0 }));
   return { L, t, base, net, gross, p: r.p, eff: r.eff, tog: r.tog, mGoods: r.mGoods, pGoods: r.pGoods, producers: r.producers, squad: r.squad, pStaff: r.pStaff, m: r.m,
-    rows, total: sum(rows.map(x => x.workers)), demandWp: sum(rows.map(x => x.demand)), options: needOpts.length };
+    rows, total: sum(rows.map(x => x.workers)), demandWp: sum(rows.map(x => x.demand)), options: needOpts.length, mercs, masters, thralls,
+    // the home producers the company has: the row's for mercs; for thralls, the thralls less the Morale and Prestige places they fill
+    producersHave: thrall ? thralls - r.mStaff - r.pStaff : r.producers };
 }
 
 /** The toggles of buildings outside the Core Balancing Table's rows (quest and other buildings, the captive ones), all on: the
