@@ -1530,11 +1530,14 @@ function deriveOnce(C) {
   { const F = C.P.factions, FREE = 0.1, embWp = L => P(L);
     const value = F.value.map(v => ({ step: v.step, wp: r2(embWp(v.level)), difficulty: v.difficulty, level: v.level }));
     const free = F.free.map(v => ({ step: v.step, L: v.level, upkeep: FREE * embWp(v.level) }));
-    // a step's decay (favour a week) = the value lane's WP at the highest value step reached + the free lane's upkeep at the highest free step
-    // reached, over favourWp; the first two steps are the designer's (D-1103 point 1231: "just make it so that at 10 it doesnt decay, and at 20
-    // it starts decay at -1."; was 1 at 10 from point 425 and the formula's 0.8 at 20)
-    const decay = F.ladder.map((step, i) => { if (i === 0) return 0; if (i === 1) return 1; const v = value.filter(x => x.step <= step).at(-1), f = free.filter(x => x.step <= step).at(-1);
-      return Math.round(((v?.wp ?? 0) + (f?.upkeep ?? 0)) / F.favourWp + 1e-9); }); // whole favour (D-1103 point 1231: "also round the numbers pls"; was a tenth)
+    // D-1103 point 1239: the decay is one curve of favour (straight lines between points, held past the last): at each value step (40 / 160
+    // / 640) the value lane's WP + the free lane's upkeep at the highest free step reached, over favourWp, whole favour (point 1231); 10 (none)
+    // and 1000 (100) the designer's ("your proposal is ok but for 1000 should be 100"; "we want decay rate at 40 to be maintained"). The gift
+    // lane fills by the decay's worth less that upkeep (factions/index.ts giftRate), so the two match at every favour
+    const upkeepAt = step => free.filter(x => x.step <= step).at(-1)?.upkeep ?? 0;
+    const curve = [[10, 0], ...value.map(v => [v.step, Math.round((v.wp + upkeepAt(v.step)) / F.favourWp + 1e-9)]), [1000, 100]];
+    const along = fav => { if (fav < curve[0][0]) return 0; for (let i = 1; i < curve.length; i++) { const [x0, y0] = curve[i - 1], [x1, y1] = curve[i]; if (fav <= x1) return y0 + ((y1 - y0) * (fav - x0)) / (x1 - x0); } return curve.at(-1)[1]; };
+    const decay = F.ladder.map(along); // the curve read at each ladder step (the table)
     const workers = F.ladder.map((step, i) => { const L = [...value, ...free.map(f => ({ step: f.step, level: f.L }))].filter(x => x.step <= step).reduce((a, x) => Math.max(a, x.level), 0);
       return L ? (decay[i] * F.favourWp) / embWp(Math.max(L, T.TIER_PEAK[1])) : 0; }); // the Embassy's workers at the step's highest row (it stands from T2)
     // quest favour (D-1103 point 402): free on a win, outside the budget: a quest bonus.quest of its budget (bonus.weird with a weird mod, half
@@ -1543,7 +1546,7 @@ function deriveOnce(C) {
     const atRow = [11, 16, 21].map((L, i) => { const d = ['medium', 'hard', 'nightmare'][i], q = quest(d, L), S = D.surplusWp?.[L - 1] ?? 0, n = C.factionCount ?? 9; // the engine's factions (9)
       const perWeek = (B.perWeek / n) * (B.questShare * wMean * q.budget + (1 - B.questShare) * B.bonus.request * S);
       return { L, d, budget: q.budget, quest: B.bonus.quest * q.budget, weird: B.bonus.weird * q.budget, request: B.bonus.request * S, perWeek, freeUpkeep: FREE * embWp(L) }; });
-    D.factions = { ladder: F.ladder, embWp: [6, 11, 16, 21].map(L => ({ L, base: BASE(L), eff: EFF(L), tog: row(L).tog, wp: embWp(L) })), value, free, decay, workers, pull: value.map(v => v.wp * F.valueWeeks), atRow, wMean, free0: FREE }; }
+    D.factions = { ladder: F.ladder, curve, embWp: [6, 11, 16, 21].map(L => ({ L, base: BASE(L), eff: EFF(L), tog: row(L).tog, wp: embWp(L) })), value, free, decay, workers, pull: value.map(v => v.wp * F.valueWeeks), atRow, wMean, free0: FREE }; }
 
   // ---------------------------------------------------------- 13c. events (D-1126, D-1127; docs/design/events.artifact.html; D-1129)
   // Pen and paper on the engine's own director (events/director.ts) and its rows (C.events): the pools' weights and gates (P.events), the

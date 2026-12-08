@@ -106,10 +106,10 @@ describe('D-1216: edits are stored as typed, no AI call', () => {
     expect(edit(s, m.id, 'archetype', 'space pirate').events.some(e => e.t === 'error')).toBe(true);
     expect(edit(s, m.id, 'archetype', 'sweetheart, team dad, sweetheart').events.some(e => e.t === 'error')).toBe(true);
   });
-  it('lore: trimmed, at most 300 letters; empty clears it', () => {
+  it('lore: trimmed, at most 600 letters (D-1103 point 1241; was 300); empty clears it', () => {
     const s = newGame({ seed: 9 }), m = s.roster.mercs[0]!;
-    const a = edit(s, m.id, 'lore', `  ${'a'.repeat(400)} `).state;
-    expect(a.roster.mercs[0]!.lore).toBe('a'.repeat(300));
+    const a = edit(s, m.id, 'lore', `  ${'a'.repeat(700)} `).state;
+    expect(a.roster.mercs[0]!.lore).toBe('a'.repeat(600));
     expect(edit(a, m.id, 'lore', '').state.roster.mercs[0]!.lore).toBeUndefined();
   });
   it('D-1103 point 1002: body type from its race and gender\'s list; the trait and the stored body follow', () => {

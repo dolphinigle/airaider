@@ -71,3 +71,4 @@
   .em-foot { grid-template-columns: minmax(0, 1fr); }
   .em-dangers { margin-left: 0; }
 }
+.em-giftw { font: 700 .82rem var(--body); color: var(--gold, #c9a227); }

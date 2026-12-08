@@ -113,6 +113,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     icon: '🔗', gold: 'Sharper Irons', role: 'Thrall masters work here. Their work is Control, which holds the thralls\' Defiance down.', build: 'A cold room under the keep.', noun: 'tools',
     steps: [s('Dungeon', 'Chains on the walls.'), s('Inquisitory', 'Questions, and the means to ask them.'), s('Black Keep', 'Nobody speaks of it above ground.')],
     items: { 'Rawhide Whips': 'Rawhide Whips', Chains: 'Chains', 'Shock Collars': 'Shock Collars' },
+    specials: { 'Iron Locks': 'captives and thralls try to escape less often: at most once in 54 weeks instead of 36' }, // D-1103 point 1240
   },
   'Thrall Mess': {
     icon: '🥣', gold: 'Fuller Troughs', role: 'Thralls eat here. What they eat is their Food Terror.', build: 'A trough and a ladle.', noun: 'rations',

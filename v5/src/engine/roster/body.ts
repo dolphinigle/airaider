@@ -71,7 +71,7 @@ function setSize(m: Merc): void {
 
 export const NAME_MAX = 24;
 export const ABILITY_NAME_MAX = 32;
-export const LORE_MAX = 300;
+export const LORE_MAX = 600; // D-1103 point 1241 (the designer: "image gneeraito instruction limit shoudl be doubled" / "the charct erlimti"): was 300
 /** D-1103 point 1083: a written-look line's length (an outfit line with its fixed bulge phrase runs long). */
 export const LOOK_MAX = 600;
 /** D-1216: a player edit, stored as typed (no AI call; the persona and the bio are never rewritten). */

@@ -20,7 +20,7 @@ import { chance, float, int, pick, seedRng, weighted } from '../rng';
 import { NEED_BUILDING } from '../data';
 import { FACTION_OF_RACE } from '../data/factions';
 import type { GameEvent, GameState, PastEvent, Ticket } from '../types';
-import { goodValue, joinBlock, manpowerFits, needServing, ownGoods } from '../base';
+import { ESCAPE_NODE, activeNodes, goodValue, joinBlock, manpowerFits, needServing, ownGoods } from '../base';
 import { rungsPaid } from '../base/ladder';
 import { drawStarAtOdds, innLeans, newTicket, promiseLean, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
 import { freePens } from '../roster/captives';
@@ -62,7 +62,7 @@ export function fit(s: GameState, d: EventDef, week = s.week): number {
   if (d.key === 'escape') {
     // D-1103 point 1089: at most one escape in P.threats.escapeGap weeks (from the last one dealt)
     const last = Math.max(-Infinity, ...(s.events.log ?? []).filter(x => x.id === d.id).map(x => x.week));
-    if (week - last < P.threats.escapeGap) return 0;
+    if (week - last < escapeGapNow(s)) return 0;
     return (s.roster.pens?.length ?? 0) + s.roster.thralls.length > 0 && !s.quest.board.some(q => q.threat?.kind === 'escape') ? 1 : 0;
   }
   if (d.mood) { const se = seasonAt(s, week).name; return !s.roster.mercs.length || (d.mood.season === 'spring' && se !== 'Spring') || (d.mood.season === 'notWinter' && se === 'Winter') ? 0 : 1; }
@@ -79,6 +79,12 @@ export function fit(s: GameState, d: EventDef, week = s.week): number {
   if (g?.kind === 'ticket') return g.ticket === 'recruit' ? (roomFree(s) ? 1 : 0) : g.ticket === 'relic' ? 1 : freePens(s) > 0 ? 1 : 0; // D-1178: a relic from week 1
   if (g?.kind === 'refugees') return roomFree(s) ? 1 : 0;
   return 1;
+}
+
+/** D-1103 points 1089, 1240: the weeks between escapes: P.threats.escapeGap, x escapeLock.gapMult while the Torture Chamber's Iron Locks run. */
+export function escapeGapNow(s: GameState): number {
+  const L = P.threats.escapeLock, b = s.base.buildings[L.building];
+  return P.threats.escapeGap * (b && activeNodes(s, b)[ESCAPE_NODE] ? L.gapMult : 1);
 }
 
 /** The director's events that happened and those drawn ahead (its spacing, cooldowns and target rule read both). */

@@ -7,7 +7,7 @@
 
 import { useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
-import { EMBASSY, autoLevel, buildingFlows, stepDecayText, tileView, embassyView, favourKey, favourShown, type EmbassyRow, type FactionDef } from '../../engine/index';
+import { EMBASSY, autoLevel, buildingFlows, stepDecayText, stepGiftText, tileView, embassyView, favourKey, favourShown, type EmbassyRow, type FactionDef } from '../../engine/index';
 import { raceLabel } from '../../engine/data';
 import { Gauge, Panel, Stepper, num, tip } from '../kit';
 import { KeyCheck, TileGrid } from './Tiles';
@@ -96,8 +96,9 @@ function Ladder({ s, b, r, dangers, cs, send }: { s: GameState; b: BuildingState
             <span className="em-stp-top"><b className="em-at">{x.at}</b>
               <span className="em-tag">{x.state === 'here' ? '◆ Here' : x.state === 'next' ? `Next: +${Math.ceil(x.at - r.favour - 1e-6)}` : x.state === 'reached' ? '✔' : '🔒'}</span></span>
             <ul>{x.gives.map(g => <li key={g.text} {...tip([g.text, g.tip])}><span aria-hidden="true">{g.icon}</span> {g.text}</li>)}</ul>
-            {/* D-1103 point 1231: no decay at 10, from 20 the step's own */}
+            {/* D-1103 point 1231: no decay at 10; point 1239: the decay at this favour and its worth to the gift, in the gift's unit */}
             <span className={`em-decay${x.decay > 0.005 ? '' : ' none'}`}>{stepDecayText(x.decay)}</span>
+            {x.gift > 0.005 && <span className="em-giftw" {...tip(['Gift work', 'What the decay buys: the gift meter fills by this each week'])}>🎁 {stepGiftText(x.gift)}</span>}
           </div>
         ))}
       </div>

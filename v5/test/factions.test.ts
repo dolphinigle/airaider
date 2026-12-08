@@ -13,7 +13,7 @@ import { GOODS, RACES } from '../src/engine/data';
 import { lootTable, factionOnlyRows } from '../src/engine/loot';
 import { goodFamily, stallGoods } from '../src/engine/base';
 import {
-  EMBASSY, FACTION, FACTIONS, T5_NODE, addFavour, decayAt, deliverReward, factionGoldChance, factionLoot, factionLootRows, factionWeek, favour, favourKey,
+  EMBASSY, FACTION, FACTIONS, T5_NODE, addFavour, decayAt, deliverReward, giftRate, factionGoldChance, factionLoot, factionLootRows, factionWeek, favour, favourKey,
   isFavourKey, originOf, raceBlueprint, stepAt, t5Blueprint,
 } from '../src/engine/factions';
 
@@ -29,18 +29,27 @@ function week(s: GameState, id: string, add: number): string[] {
   return factionWeek(s, []);
 }
 
+/** D-1103 point 1239: what to add a week to hold favour at `fav` (the decay is read after the gain: fav + d − decayAt(fav + d) = fav). */
+const holdAdd = (fav: number): number => { let d = decayAt(fav); for (let i = 0; i < 60; i++) d = decayAt(fav + d); return d; };
+
 describe('favour and the ladder (D-1103 points 375-382, 425)', () => {
-  it('decays by the reached step\'s fixed amount, never below 10; a debt and favour under 10 stay', () => {
+  it('decays on the smooth curve (D-1103 point 1239), never below 10; a debt and favour under 10 stay', () => {
     const s = withEmbassy(), k = favourKey('woods');
     const after = (fav: number): number => { s.stock[k] = fav; s.factions = { lanes: {}, blueprints: [], searches: [] }; factionWeek(s, []); return Math.round(s.stock[k]! * 1000) / 1000; };
-    expect(P.factions.ladder.map(after)).toEqual([10, 19, 21, 60, 121, 279, 559, 915]); // D-1103 point 1231: none at 10, 1 at 20, whole favour (was 19.2, 21.2, 60.2, ..; D-1132)
-    expect(after(15)).toBe(15);      // step 10: no decay (point 1231; was 1 a week)
-    expect(after(21)).toBe(20);      // step 20: 1 a week
-    expect(after(45)).toBe(26);      // the step reached (40) decides, not the next
+    // D-1103 point 1239: straight lines through (10, 0), (40, 19), (160, 39), (640, 81), (1000, 100) (was the step's own: 0, 1, 19, 20, 39, 41, 81, 85)
+    expect(P.factions.ladder.map(after)).toEqual([10, 13.667, 21, 54.333, 121, 267, 559, 900]);
+    expect(after(15)).toBe(11.833);  // between 10 and 40: 19 x 5/30
+    expect(after(45)).toBe(25.167);  // past 40 the curve goes on rising (19 + 20 x 5/120), no step decides
     expect(after(5)).toBe(5);        // under 10: no decay
     expect(after(-30)).toBe(-30);    // a debt never recovers on its own (point 380)
     expect(stepAt(39.9)).toBe(20);
-    expect(decayAt(1000)).toBe(85); // D-1103 point 1231: whole favour; D-1132: (38.5 + 3.85) WP over 0.5 = 84.7, the row's Merc WP at Lv 21 (balance.md R106)
+    expect(decayAt(1000)).toBe(100); // D-1103 point 1239: the designer's 100 at 1000 (was 85: (38.5 + 3.85) WP over 0.5)
+    expect(decayAt(2000)).toBe(100); // held past the last point
+    expect(decayAt(9)).toBe(0);
+  });
+  it('the gift fills by what the decay is worth, less the unit lane\'s share (D-1103 point 1239: "the progress for gift is equivalent to the decay")', () => {
+    for (const fav of [40, 55, 80, 120, 160, 300, 640, 1000]) expect(giftRate(fav)).toBeCloseTo(decayAt(fav) * P.factions.favourWp - P.factions.free.filter(f => fav >= f.step).at(-1)!.share, 9);
+    expect(giftRate(39)).toBe(0); // under 40, the first tier of real gifts: none
   });
   it('is a good worth 0.5 WP that the Embassy makes 2 a WP; shown as favour, never a goods line', () => {
     expect(goodValue(favourKey('kingdom'))).toBe(0.5);
@@ -108,11 +117,12 @@ describe('the value lane (points 375, 381-382, 427)', () => {
   it('fills by the step\'s WP a week toward a pull worth 8 weeks of it (±10%), then pays from the faction\'s table', () => {
     const s = withEmbassy(5), lines: string[] = [];
     s.stock[favourKey('woods')] = 40;
-    for (let w = 1; w <= 16; w++) lines.push(...week(s, 'woods', P.factions.decay[2]!).map(l => `week ${w}: ${l}`)); // favour held at 40 by its decay
+    for (let w = 1; w <= 16; w++) lines.push(...week(s, 'woods', holdAdd(40)).map(l => `week ${w}: ${l}`)); // favour held at 40 by its decay
     const gifts = lines.filter(l => l.includes('sends a gift'));
     expect(gifts).toEqual([
       // D-1136: the seed's draws moved with the goods rework (the goods pool and the faction goods by goodsFrom)
       'week 8: Elven Woods sends a gift (favour 40): 73 ink (Common) + 1 gold.', // D-1103 point 1000: goods at the source level's tier (T2 here), the same worth (was 238 juice + 3 gold); D-1237: the RNG stream moved (no wanted Type, no relic leans), was 230 vegetables + 2 gold, then a Healing potion 3½★ + 219 gold at week 16; D-1103 points 972/977: the goods' values and the loot weights re-derived, so the pulls moved (was 678 gold, then Ranged XP 2★ + 94 gold); D-1212: the RNG stream moved (two fewer body axes), so the pulls moved (was Lore XP 2★ + 69 gold, then 46 pottery + 3 gold); D-1185: the board draws no Resist star, so the pulls moved (was 678 gold, then Ranged XP 2★ + 94 gold); D-1179: the weights refitted moved the pulls (was Lore XP 2★ + 97 gold, then 46 pottery + 3 gold); point 399: its own Skill XP at Uncommon; D-1139: the Skill XP scale fell (3.24), so more of the pull is gold (was 147)
+      'week 16: Elven Woods sends a gift (favour 40): 743 gold.', // D-1103 point 1239: 9.115 a week at 40 (the decay's 19 x 0.5 less the unit share 0.385; was 9), so the second gift lands by week 16
     ]);
     const v = s.factions!.lanes.woods!.value.cur!;
     expect(v.step).toBe(40);
@@ -128,7 +138,7 @@ describe('the free lane (points 383, 399, 428-430)', () => {
   it('counts weeks: the race blueprint first (90% while not owned), then a unit of the race at the step\'s star, half a star above one time in 4 (slower)', () => {
     const s = withEmbassy(5), lines: string[] = [];
     s.stock[favourKey('woods')] = 20;
-    for (let w = 1; w <= 40; w++) lines.push(...week(s, 'woods', P.factions.decay[1]!).map(l => `week ${w}: ${l}`)); // favour held at 20
+    for (let w = 1; w <= 40; w++) lines.push(...week(s, 'woods', holdAdd(20)).map(l => `week ${w}: ${l}`)); // favour held at 20
     expect(lines).toEqual([
       'week 12: Elven Woods sends the Elf search blueprint: the Elf search is a free upgrade on the Factions screen; then the Inn\'s and the Captive Market\'s Kin notices can tick Elf.',
       'week 29: Elven Woods sends a 3★ elf recruit Unknown (favour 20): it waits on Unknowns.', // D-1237: the RNG stream moved; the one-in-4 better half star (3★ in 16½ weeks after the blueprint; was 2½★ at weeks 23 and 33)
@@ -154,15 +164,17 @@ describe('saved rewards and leftover fill (point 382)', () => {
     const ln = s.factions.lanes.throne!;
     expect(ln.value.cur).toBeNull();
     expect(ln.value.saved).toEqual([{ step: 40, need: 70, fill: 30, kind: 'pull' }]);
-    s.stock[k] = 40 + P.factions.decay[2]!; factionWeek(s, []);          // back at 40: resumed, +9
-    expect(ln.value.cur).toEqual({ step: 40, need: 70, fill: 39, kind: 'pull' } satisfies LaneReward);
+    const g40 = giftRate(40), g160 = giftRate(160); // D-1103 point 1239: the decay's worth less the unit share, 9.115 and 18.6
+    s.stock[k] = 40 + holdAdd(40); factionWeek(s, []);          // back at 40: resumed
+    expect(ln.value.cur!.fill).toBeCloseTo(30 + g40, 9);
     expect(ln.value.saved).toEqual([]);
-    s.stock[k] = 160 + P.factions.decay[4]!; factionWeek(s, []);         // climbed to 160: the 40 reward goes on, at 160's 18.7 a week
-    expect(ln.value.cur).toEqual({ step: 40, need: 70, fill: 57.7, kind: 'pull' });
-    s.stock[k] = 160 + P.factions.decay[4]!; const lines = factionWeek(s, []); // full: it pays, the 1.4 left over carries into the 160 reward
+    s.stock[k] = 160 + holdAdd(160); factionWeek(s, []);        // climbed to 160: the 40 reward goes on, at 160's speed
+    expect(ln.value.cur).toMatchObject({ step: 40, need: 70 } satisfies Partial<LaneReward>);
+    expect(ln.value.cur!.fill).toBeCloseTo(30 + g40 + g160, 9);
+    s.stock[k] = 160 + holdAdd(160); const lines = factionWeek(s, []); // full: it pays, the left over carries into the 160 reward
     expect(lines.length).toBe(1);
     expect(ln.value.cur!.step).toBe(160);
-    expect(ln.value.cur!.fill).toBeCloseTo(57.7 + 18.7 - 70, 9);
+    expect(ln.value.cur!.fill).toBeCloseTo(30 + g40 + 2 * g160 - 70, 9);
   });
 });
 

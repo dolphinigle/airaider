@@ -333,13 +333,14 @@ export function checkRules(D, C, ops) {
   // R106 (D-1103 points 366, 370, 379, 382, 500, 503, 506; D-1132): one Embassy worker at a step's jump row holds its value step on the full
   // row (the Embassy has a toggle a tier, T2-T4, like every production building, so it runs the row's Merc WP); a tier's two lanes total
   // 1 to 1.1 workers; a point is 0.5 WP
-  { const F = D.factions, val = W('factions.value'), dec = W('factions.decay'), fw = C.P.factions.favourWp;
+  { const F = D.factions, val = W('factions.value'), dec = W('factions.decayCurve'), fw = C.P.factions.favourWp;
     if (fw !== 0.5) bad('R106', `a favour point is worth ${fw} WP, not the designer's 0.5`, 'P.factions.favourWp');
     const emb = C.buildings.find(b => b.name === 'Embassy'), et = (emb?.nodes ?? []).filter(n => n.kind === 'toggle' && !n.item).map(n => n.tier).sort();
     if (!eqJ(et, [2, 3, 4])) bad('R106', `the Embassy's toggles sit at tiers [${et.join(', ')}], not one a tier T2-T4 (R18): its worker would not run the full row`, 'docs/production-chains.html (the Embassy card)');
     for (const v of val) { const L = v.level, e = P(L); if (!near(v.wp, Math.round(e * 100) / 100, 1e-6)) bad('R106', `the ${v.step} step pays ${v.wp} WP a week, one Embassy worker at Lv ${L} makes ${r2(e)} (the row's Merc WP)`, 'balance-apply (factions.value)'); }
-    F.workers.forEach((n, i) => { if (i >= 2 && (n < 1 - 1e-6 || n > 1.1 + 0.01)) bad('R106', `step ${F.ladder[i]}: its decay takes ${r2(n)} Embassy workers at its row (1 to 1.1)`, 'factions.decay'); });
-    if (!eqJ(dec, F.decay)) bad('R106', `params.ts's factions.decay ${JSON.stringify(dec)} is not the derivation's ${JSON.stringify(F.decay)}`, 'balance-apply (factions.decay)');
+    F.workers.forEach((n, i) => { if (C.P.factions.value.some(v => v.step === F.ladder[i]) && (n < 1 - 1e-6 || n > 1.1 + 0.01)) bad('R106', `step ${F.ladder[i]}: its decay takes ${r2(n)} Embassy workers at its row (1 to 1.1)`, 'factions.decay'); });
+    if (!eqJ(dec, F.curve)) bad('R106', `params.ts's factions.decayCurve ${JSON.stringify(dec)} is not the derivation's ${JSON.stringify(F.curve)}`, 'balance-apply (factions.decayCurve)');
+    C.P.factions.free.forEach((r, i) => { if (!near(r.share, Math.round(F.free[i].upkeep * 1000) / 1000, 1e-6)) bad('R106', `the free step ${r.step}'s share ${r.share} is not its ${F.free0} worker at Lv ${r.level}, ${r2(F.free[i].upkeep)} (D-1103 point 1239)`, 'P.factions.free'); });
   // R107 (D-1103 point 402): quest favour is free, outside the budget: 10% of a quest's budget, 30% with a weird mod, a request 10% of its S;
   // one faction's share of the faction deals at the cap pays at least the free lane's 0.1 worker at Lv 11 / 16 / 21 (point 382's "the extra 0.1")
     const B = C.P.factionDeals.bonus; if (B.quest !== 0.1 || B.weird !== 0.3 || B.request !== 0.1) bad('R107', 'quest favour is not the designer\'s 10% / 30% / 10%', 'P.factionDeals.bonus');

@@ -244,6 +244,9 @@ export const P = {
     debtChance: 1 / 15,
     escapeWeeks: 3,          // point 487: the escape attempt's card is due in 2-3 weeks (Claude's pick 3)
     escapeGap: 36,           // D-1103 point 1089 (the designer: "prisoner escape attempt should be rarer, at most once per 36 weeks"): no escape drawn within this many weeks of the last
+    // D-1103 point 1240 (the designer: "add a torture chamber T3 upgrade that lowers the probability of thralls/captives secaping (i.e.,
+    // increase the time between them)"): Iron Locks, a T3 special of the Torture Chamber; while it runs the escape gap is x gapMult (36 -> 54 weeks; Claude's 1.5)
+    escapeLock: { building: 'Torture Chamber', label: 'Iron Locks', tier: 3, gapMult: 1.5 },
     // the escape's weight is P.events.weights.bad.escape (the director's pool, point 487)
   },
   // D-1127 (point 492): merc moments. A pair moment is D-1123's interaction (relations); one a week is the paper's moment of the week.
@@ -1229,9 +1232,15 @@ innRows: [
     debtWp: 0.25,            // D-1103 point 369: a point below 0 is worth half (shown only: debt has no recovery of its own, point 380)
     workerShare: 0.5,        // D-1103 point 352: the Embassy takes at most half the factions in workers (9 factions: 4)
     // D-1103 point 375 (the ladder) and the page's table (total decay in favour a week, points 370-382); point 425: from 10, 1 a week,
-    // never below 10. A fixed amount of the reached step, never a share (point 377); below 0 none (debt, point 380)
+    // never below 10; below 0 none (debt, point 380). Point 377 (a fixed amount of the reached step) gave way to point 1239 (decayCurve below)
     ladder: [10, 20, 40, 80, 160, 320, 640, 1000] as number[],
-    decay: [0, 1, 19, 20, 39, 41, 81, 85] as number[], // D-1103 point 1231: none at 10, 1 a week at 20 (the designer's; was 1 and the formula's 0.8); whole favour ("also round the numbers pls"; was [.., 18.8, 19.8, 39.2, 41.1, 80.7, 84.7]); // balance-numbers.md "factions": a step's decay in favour a week = (one Embassy worker's WP at its value step's row, the row's Merc WP (its toggles in) + 0.1 of one at its free step's row) / favourWp; at 10 the designer's 1 (D-1103 points 366, 370, 379, 382, 425, 500; D-1132); was [1, 0.8, 15.8, 16.5, 27, 28.1, 49.9, 52]
+    // D-1103 point 1239 (the designer: "pls propose how to make the decay rate smooth insted of laddering at certain checkpoints"; "your
+    // proposal is ok but for 1000 should be 100"; "we want decay rate at 40 to be maintained, so just make the curve smooth to that then ramp
+    // up", "because 40 is the first "non-gift" gift, the first tier of real gifts"): the decay a week is one curve of favour, straight lines
+    // between these (favour, decay) points, held past the last; the gift lane fills by what that decay is worth less the unit lane's share
+    // (factions/index.ts giftRate), so the gift and the decay match at every favour. 40, 160 and 640 are the formula's (balance-numbers.md
+    // "factions": (one Embassy worker's WP at the value step's row + the free step's share) / favourWp, whole favour); 10 (none) and 1000 the designer's
+    decayCurve: [[10, 0], [40, 19], [160, 39], [640, 81], [1000, 100]] as [number, number][],
     floor: 10,               // D-1103 point 375: decay never takes favour below 10
     questsAt: 10,            // D-1103 point 375: at 10 the faction's quests open (part 2 reads it)
     // D-1103 points 375, 381-382, 427: the value lane (40 / 160 / 640, T2 / T3 / T4): its meter fills by the step's WP a week toward one
@@ -1247,11 +1256,11 @@ innRows: [
     // D-1103 points 383, 429-430: the free lane (20 / 80 / 320 / 1000) counts weeks: a unit of the faction's race at the step's usual star,
     // or half a star above one time in 4; 10½ weeks for the usual star, 16½ for the better (12 on average); a blueprint 12. Lv as the value lane's rows
     free: [
-      { step: 20, star: 2.5, level: 6 },
-      { step: 80, star: 3, level: 11 },
-      { step: 320, star: 3.5, level: 16 },
-      { step: 1000, star: 4, level: 21 },
-    ] as { step: number; star: number; level: number }[],
+      { step: 20, star: 2.5, level: 6, share: 0.385 },
+      { step: 80, star: 3, level: 11, share: 0.9 },
+      { step: 320, star: 3.5, level: 16, share: 1.87 },
+      { step: 1000, star: 4, level: 21, share: 3.85 },
+    ] as { step: number; star: number; level: number; share: number }[], // share: D-1103 point 1239, the unit lane's part of the decay in WP a week (0.1 of an Embassy worker at its row, balance-numbers.md "factions"); the gift lane fills by the rest
     freeWeeks: { usual: 10.5, better: 16.5, blueprint: 12 },
     betterChance: 0.25,      // D-1103 point 429: one time in 4 half a star above
     // D-1103 points 428-429: recruit : captive 2 : 1 (the designer's "captives half of the recruits"), its loot lean 5 (Recruit lean 5 : 1,
