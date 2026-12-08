@@ -24,7 +24,7 @@ A label example ("as "Stoic himbo"", "as "blunt, few words"") was copied under 1
 1. **One pool, two uses.** Every piece of text the AI writes for the player has a written pool. With the AI on, the engine deals a few lines from it into the call as examples; with the AI off (the offline game, v6 FT-086/FT-087), the engine shows a line from the same pool directly. So every pool line must stand on its own: general (no names, places or numbers), or with the engine's slots (`{n}` a unit's name, `{place}`, `{foe}`, `{c}` a curio) that the engine fills.
 2. **No single fixed example for spoken or descriptive text.** A fixed example is allowed only for a short label or a format (a persona label, tone words, a JSON shape), and only while its copy rate stays under 2%.
 3. **Key the pool by what changes the text.** The speaker's archetype for anything a unit says (150 archetypes, `archetypes.json`); the situation (the quest's start, a fight won, a check failed, the week's note kind); the subject (a location, a foe type, a relic subtype, a fighting style). A line must fit every unit or thing under its key.
-4. **100 lines per key, written in one call** (the designer, 2026-12-09: "just do 100 for each instead of by how often, just make sure all 100 fits in the ai context size so no clear duplicates"), so the writer sees the whole set and repeats nothing. **Short items (a word or a short phrase: a trade like "squire" for the soldier background, a foe name, a weapon, an epithet, a relic name): 500 per key**, also in one call ("for things that are short ... do have more, like 500 is good for short ones"). **Longer examples (a bio, a challenge) stay examples the AI can play with**: varied in shape and opening, each a different take, so the AI writes its own rather than filling one frame ("rmb for some like bio, to make sure ai can still play with it, again these are examples").
+4. **100 lines per key, written in one call** (the designer, 2026-12-09: "just do 100 for each instead of by how often, just make sure all 100 fits in the ai context size so no clear duplicates"), so the writer sees the whole set and repeats nothing. **Short items (a word or a short phrase: a trade like "squire" for the soldier background, a foe name, a weapon, an epithet, a relic name): 1000 per key**, also in one call ("for the short items make them 1000 instead for ultimate variety"; first "like 500"). **Longer examples (a bio, a challenge) stay examples the AI can play with**: varied in shape and opening, each a different take, so the AI writes its own rather than filling one frame ("rmb for some like bio, to make sure ai can still play with it, again these are examples").
 5. **Deal by hash, never by `s.rng`.** The key is the seed, the unit or quest and the field (`hashPick(\`${key}:<field>:<archetype>\`, pool)`), so a reload deals the same and no two units of a kind share a line by design.
 6. **Deal for the voice that speaks.** When the AI picks the voice (the recruit call), deal one line beside each choice, labelled, so the example for the picked voice is there; when the engine knows the speaker, deal from that speaker's key only.
 7. **Carried lines are samples too.** A unit's saved `speechExamples` and greeting ride every later run, moment and report call as its voice. A bad line on a card repeats for the whole game, so the pools that make cards get the strictest review.
@@ -55,6 +55,10 @@ A label example ("as "Stoic himbo"", "as "blunt, few words"") was copied under 1
 - **Examples from other keys show register only**, labelled so ("from another company, to show the style only"), and never the unit's own voice.
 - **Prompts stay short (AGENTS.md):** a dealt line replaces a rule, never sits beside it; give the word count with every change.
 - **Render and cold-read** every touched prompt (`npm run -s cli -- prompts`; a zero-context reader explains every field).
+
+## 4b. Adding a key later
+
+A new archetype, background, foe type, fighting style, good or relic kind gets its own lines in every pool keyed by that kind, before it ships: add it to its data file (`archetypes.json`, `content.ts`, `foes.json`), then for each pool in the registry keyed by it run the pool's writer for that key alone (`run.mts run '^<key>$'`), its review (`run.mts review '^<key>$'`), the top-up if under size, and `merge`; show the designer a few lines; tick the key in the registry. A key with no lines deals nothing and shows nothing offline, so a test (`samples.test.ts`, with the first pool built) fails when a pool lacks a key its kind has.
 
 ## 5. Measuring
 
@@ -118,12 +122,15 @@ Every AI-written field the player sees, by call. **Pool**: what is dealt to the 
 
 Not AI fields, already offline: quest card titles and hooks (`quest-cards.json`, 5,185, E-0470) and side-quest clients (`quest-givers.json`, E-0470).
 
-## 7. Proposed order
+## 7. Order (the designer, 2026-12-09)
 
-1. Finish E-0477 (remarks), with its review and top-up.
-2. The reply lines (job, quest, gift): pool per archetype, dealt by the engine, cut from the recruit call.
-3. The run's bubbles: intro, fight, check, home talk, per archetype × situation (the bulk of FT-087's offline speech).
-4. The run's challenge wording and check pool; foe names per foe type.
-5. The week's bubbles and paper comments; the moment pool.
-6. Weapons, ability names, epithets, bios, quarters uses, relic names and lines.
-7. The art gaps (thrall looks, expressions, work ideas).
+"i think you should try with the short items, everyday, and long eexamples first. if it works well, then you can do the ultra long unit speech one."
+
+1. Finish E-0477 (everyday remarks, per archetype): review, top-up, merge, lab, wire.
+2. **Short items, 1000 per key:** foe names (36 foe types), weapons (29 fighting styles), ability names (29 moves), epithets and trades (28 backgrounds each), quarters uses (60 goods), relic names (34 relic kinds). About 244 keys.
+3. **Everyday subject pools, 100 per key:** boss names, challenge and pass/fail lines per check skill, location start/win/retreat/wipe lines, paper comments per event effect, moments, relic lines. About 199 keys.
+4. **Long examples, 100 per key:** bios per background, thrall looks per race × gender, expressions per temperament, work poses per trade (art rows under the art rules). About 84 keys.
+5. Wire each pool into its prompt (one dealt example) and into the AI-off text, measure (section 5), show the designer.
+6. **Then, if those work well, the unit speech per archetype × situation** (about 20-39 situations × 150 archetypes × 100; the reply lines dealt by the engine with no AI). Merge the situations to about 20 first.
+
+Cost at API prices (Sonnet 5.5, $2 / $10 per million, through the subscription, measured on E-0477: about 1,700 tokens in and 34 out per everyday line, thinking included): steps 2-4 about $90 (short items about $56 at 1000 per key); step 6 about $210 at 20 situations, $405 at 39.

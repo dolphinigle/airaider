@@ -3,6 +3,7 @@
 // archetype (150), as E-0474's greetings. Run from v5:
 //   npx tsx ../experiments/E-0477-*/run.mts run [regex]   (raw answers cached in raw/pool-<archetype>.json; a cached job is skipped)
 //   npx tsx ../experiments/E-0477-*/run.mts review [regex] (Sonnet reads each archetype's pool and marks the lines to drop; raw/review-<archetype>.json)
+//   npx tsx ../experiments/E-0477-*/run.mts top          (a second writer round for each archetype kept under 100, told what was dropped; raw/top-<archetype>.json; review again)
 //   npx tsx ../experiments/E-0477-*/run.mts merge         (checks, dedupes, drops the review's lines, writes v5/src/engine/data/small-talk.json)
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
@@ -40,18 +41,41 @@ Keep a line only when all of these hold:
 - it sounds like this kind of person;
 - it fits any leader and any company: no title or form of address that fixes the leader's sex or rank (lord, lady, sir, ma'am, captain), no names.
 List every line that fails, with its number and a few words on why. Most lines should pass; list only real failures.`;
-const reviewJobs = A.flatMap(a => {
-  if (!existsSync(file(a.name))) return [];
-  const lines = (JSON.parse(readFileSync(file(a.name), 'utf8')).out as { lines: string[] }).lines;
-  return [{ key: a.name, lines, user: `The kind of person: ${a.name}. ${a.what}${a.talk ? ` How they talk: ${a.talk}.` : ''}\n\nThe lines:\n${lines.map((l, i) => `${i + 1}. ${l}`).join('\n')}` }];
-});
+// the writer rounds and their reviews: the first (pool-), the top-up (top-)
+const ROUNDS = [['pool', 'review'], ['top', 'review-top']] as const;
+const linesOf = (name: string, kind: string): string[] => existsSync(file(name, kind)) ? (JSON.parse(readFileSync(file(name, kind), 'utf8')).out as { lines: string[] }).lines : [];
+const dropsOf = (name: string, kind: string): { line: string; why: string }[] => existsSync(file(name, kind)) ? JSON.parse(readFileSync(file(name, kind), 'utf8')).drop : [];
+const reviewJobs = ROUNDS.flatMap(([w, r]) => A.flatMap(a => {
+  const lines = linesOf(a.name, w);
+  return lines.length ? [{ key: a.name, out: r, lines, user: `The kind of person: ${a.name}. ${a.what}${a.talk ? ` How they talk: ${a.talk}.` : ''}\n\nThe lines:\n${lines.map((l, i) => `${i + 1}. ${l}`).join('\n')}` }] : [];
+}));
+const KEEP = 100;
+/** the lines merge keeps for one archetype (both rounds, each minus its review's drops), and the round lines it saw */
+function keptFor(a: { name: string; talk?: string }): { xs: string[]; raw: number; dropped: number; reviewed: boolean } {
+  const seen = new Set<string>(), xs: string[] = [], freeCaps = /title|move|dark lord/.test(a.talk ?? ''), cued = new Set((a.talk ?? '').match(/\b[A-Z][a-z]+\b/g) ?? []);
+  let raw = 0, dropped = 0, reviewed = true;
+  for (const [w, r] of ROUNDS) {
+    const ls = linesOf(a.name, w);
+    if (ls.length && !existsSync(file(a.name, r))) reviewed = false;
+    const rv = new Set(dropsOf(a.name, r).map(d => d.line));
+    for (const l0 of ls) {
+      raw++;
+      const l = l0.trim().replace(/^["“](.*)["”]$/, '$1').replace(/["“”]/g, "'").replace(/\s+/g, ' '), k = l.toLowerCase().replace(/[^a-z ]/g, '').trim(), n = l.split(' ').length;
+      const midCaps = !freeCaps && l.split(/(?<=[.!?…]["”']?)\s+/).some(x => x.split(' ').slice(1).some(y => /^[A-Z]/.test(y) && !/^I(?:'[a-z]+)?\W*$/.test(y) && !cued.has(y.replace(/\W/g, ''))));
+      if (rv.has(l0)) { dropped++; continue; }
+      if (n < 3 || n > 9 || l.length > 60 || /[\d{}<>*_`\n]/.test(l) || midCaps || seen.has(k)) continue;
+      seen.add(k); xs.push(l);
+    }
+  }
+  return { xs, raw, dropped, reviewed };
+}
 
 if (process.argv[2] === 'review') {
   const only = process.argv[3] ? new RegExp(process.argv[3]) : null;
   let next = 0, done = 0;
   const work = async (): Promise<void> => {
     while (next < reviewJobs.length) {
-      const j = reviewJobs[next++]!, f = file(j.key, 'review');
+      const j = reviewJobs[next++]!, f = file(j.key, j.out);
       if (existsSync(f) || (only && !only.test(j.key))) continue;
       for (let tries = 0; tries < 2; tries++) {
         try {
@@ -61,6 +85,25 @@ if (process.argv[2] === 'review') {
           console.log(`${j.key} reviewed: ${drop.length} of ${j.lines.length} dropped (${++done})`);
           break;
         } catch (e) { console.log(`${j.key} review failed: ${String(e).slice(0, 160)}`); }
+      }
+    }
+  };
+  await Promise.all([work(), work()]);
+} else if (process.argv[2] === 'top') {
+  const todo = A.filter(a => existsSync(file(a.name)) && !existsSync(file(a.name, 'top')) && keptFor(a).xs.length < KEEP);
+  console.log(`${todo.length} archetypes under ${KEEP}`);
+  let next = 0, done = 0;
+  const work = async (): Promise<void> => {
+    while (next < todo.length) {
+      const a = todo[next++]!, k = keptFor(a), want = Math.ceil((KEEP - k.xs.length) * 1.4) + 10, drops = dropsOf(a.name, 'review').slice(0, 12);
+      const user = `The kind of person: ${a.name}${a.gender === 'man' ? ' (a man)' : a.gender === 'woman' ? ' (a woman)' : ''}. ${a.what}${a.talk ? ` How they talk: ${a.talk}.` : ''}\n\nAn earlier set for this kind of person lost these lines in review, for the reason given:\n${drops.map(d => `- "${d.line}": ${d.why}`).join('\n')}\nThey speak to the leader as "you", or with no address at all.\n\nWrite ${want} new lines for this kind of person, each different from these: ${k.xs.slice(0, 40).map(x => `"${x}"`).join(' ')}`;
+      for (let tries = 0; tries < 2; tries++) {
+        try {
+          const r = await callClaude({ name: 'pool', system: RULES, user, schema: obj({ lines: arr(str, want + 15, Math.max(5, want - 15)) }) }, 'sonnet', undefined, 600_000);
+          writeFileSync(file(a.name, 'top'), JSON.stringify({ key: a.name, user, out: JSON.parse(r.text), tokensIn: r.tokensIn, tokensOut: r.tokensOut }));
+          console.log(`${a.name} topped up: ${want} asked (${++done})`);
+          break;
+        } catch (e) { console.log(`${a.name} top failed: ${String(e).slice(0, 160)}`); }
       }
     }
   };
@@ -84,30 +127,21 @@ if (process.argv[2] === 'review') {
   };
   await Promise.all([work(), work()]);
 } else if (process.argv[2] === 'merge') {
-  // Kept: a line of 3-9 words (the speech example's own length) and at most 60 characters, no digit or markup, no capitalised word
-  // mid-sentence (a name or a place; "I" and its forms aside, and a word the archetype's talk cue capitalises; the chuunibyou kinds keep
-  // their capitals, E-0474), once in its archetype (case and punctuation aside). The figurative count is reported, not filtered.
+  // Kept (keptFor): both rounds minus their reviews' drops; a line of 3-9 words (the speech example's own length) and at most 60
+  // characters, no digit or markup, no capitalised word mid-sentence (a name or a place; "I" and its forms aside, and a word the
+  // archetype's talk cue capitalises; the chuunibyou kinds keep their capitals, E-0474), once in its archetype (case and punctuation
+  // aside). The figurative count is reported, not filtered.
   const FIG = /\b(bites?|biting|bit me|stings?|howls?|whispers?|screams?|sings?|groans?|creaks? at)\b/i;
-  const pool: Record<string, string[]> = {}, report: string[] = [];
-  let raw = 0, kept = 0, fig = 0, dropped = 0; const unreviewed: string[] = [];
+  const pool: Record<string, string[]> = {}, report: string[] = [], unreviewed: string[] = [];
+  let raw = 0, kept = 0, fig = 0, dropped = 0;
   for (const a of A) {
-    const out = existsSync(file(a.name)) ? JSON.parse(readFileSync(file(a.name), 'utf8')).out as { lines: string[] } : undefined;
-    const rv = existsSync(file(a.name, 'review')) ? new Set((JSON.parse(readFileSync(file(a.name, 'review'), 'utf8')).drop as { line: string }[]).map(d => d.line)) : new Set<string>();
-    if (out && !rv.size && !existsSync(file(a.name, 'review'))) unreviewed.push(a.name);
-    const seen = new Set<string>(), xs: string[] = [], freeCaps = /title|move|dark lord/.test(a.talk ?? ''), cued = new Set((a.talk ?? '').match(/\b[A-Z][a-z]+\b/g) ?? []);
-    for (const l0 of out?.lines ?? []) {
-      raw++;
-      const l = l0.trim().replace(/^["“](.*)["”]$/, '$1').replace(/["“”]/g, "'").replace(/\s+/g, ' '), k = l.toLowerCase().replace(/[^a-z ]/g, '').trim(), w = l.split(' ').length;
-      const midCaps = !freeCaps && l.split(/(?<=[.!?…]["”']?)\s+/).some(s => s.split(' ').slice(1).some(x => /^[A-Z]/.test(x) && !/^I(?:'[a-z]+)?\W*$/.test(x) && !cued.has(x.replace(/\W/g, ''))));
-      if (rv.has(l0)) { dropped++; continue; }
-      if (w < 3 || w > 9 || l.length > 60 || /[\d{}<>*_`\n]/.test(l) || midCaps || seen.has(k)) continue;
-      seen.add(k); xs.push(l); if (FIG.test(l)) fig++;
-    }
-    pool[a.name] = xs; kept += xs.length;
-    report.push(`${a.name} ${xs.length}/${out?.lines.length ?? 0}`);
+    const k = keptFor(a);
+    pool[a.name] = k.xs; kept += k.xs.length; raw += k.raw; dropped += k.dropped; fig += k.xs.filter(x => FIG.test(x)).length;
+    if (!k.reviewed) unreviewed.push(a.name);
+    report.push(`${a.name} ${k.xs.length}/${k.raw}`);
   }
   writeFileSync(join(REPO, 'v5/src/engine/data/small-talk.json'), JSON.stringify(pool, null, 1) + '\n');
   const sizes = Object.values(pool).map(x => x.length);
-  console.log(`kept ${kept} of ${raw}; per archetype min ${Math.min(...sizes)} max ${Math.max(...sizes)}; figurative-word lines ${fig}; dropped by the review ${dropped}; unreviewed ${unreviewed.length}; missing ${A.filter(a => !pool[a.name]?.length).map(a => a.name).join(', ') || 'none'}`);
+  console.log(`kept ${kept} of ${raw}; per archetype min ${Math.min(...sizes)} max ${Math.max(...sizes)}; under ${KEEP}: ${sizes.filter(x => x < KEEP).length}; figurative-word lines ${fig}; dropped by the review ${dropped}; unreviewed ${unreviewed.join(', ') || 'none'}`);
   console.log(report.join('; '));
 } else console.log(jobs.length, 'jobs\n', jobs[0]!.system, '\n\n', jobs[0]!.user);

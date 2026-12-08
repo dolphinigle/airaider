@@ -9,7 +9,7 @@ conv = lambda t: markdown.markdown(t, extensions=['tables', 'sane_lists'])
 tabs = []
 for s in secs:
     name, body = s.split('\n', 1)
-    slug = ['why', 'rules', 'writing', 'prompts', 'measuring', 'registry', 'order'][len(tabs)] if len(tabs) < 7 else f's{len(tabs)}'
+    slug = ['why', 'rules', 'writing', 'prompts', 'adding', 'measuring', 'registry', 'order'][len(tabs)] if len(tabs) < 8 else f's{len(tabs)}'
     short = re.sub(r'^\d+\.\s*', '', name).split(':')[0]
     tabs.append((slug, short, name, conv(body)))
 status = lambda h: h.replace('✅', '<b class="st ok">✅</b>').replace('🟡', '<b class="st mid">🟡</b>').replace('❌', '<b class="st bad">❌</b>')
