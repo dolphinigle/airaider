@@ -89,9 +89,9 @@ export const BLOCKS = {
   // company's row, the limit, and (D-1103 point 930) the rooms the company buys at the level: room k at the key table's price at the first
   // level whose manpower passes its beds (one price a room, rising room by room; x base.housing.price a slot of beds)
   manpower: D => { const p = D.prestige, beds = n => n * D.roomBeds, x = D.roomLevels;
-    return md(['Lv', 'Tier', 'The company (Core Balancing Table manpower)', 'The limit (the rungs bring it by the level\'s reach)', 'Rooms bought at this level (the beds after)', 'Each one\'s price (goods WP + gold, before x base.housing.price)'],
+    return md(['Lv', 'Tier', 'The company (Core Balancing Table manpower)', 'The limit the rungs bring by the level\'s reach (its target row)', 'Rooms bought at this level (the beds after)', 'Each one\'s price (goods WP + gold, before x base.housing.price)'],
       D.rows.map((r, i) => { const ks = x.map((L, k) => (L === r.L ? k : -1)).filter(k => k >= 0);
-        return [r.L, `T${r.tier}`, r.m, p.limitRow[i], ks.length ? ks.map(k => `room ${k + 1} (${beds(k + 2)} beds)`).join(', ') : '-', ks.length ? ks.map(k => `${f(D.cost.room[k][0])} WP + ${D.cost.room[k][1]} gold`).join(', ') : '-']; })); },
+        return [r.L, `T${r.tier}`, r.m, `${p.limitAt[i]} (${p.limitRow[i]})`, ks.length ? ks.map(k => `room ${k + 1} (${beds(k + 2)} beds)`).join(', ') : '-', ks.length ? ks.map(k => `${f(D.cost.room[k][0])} WP + ${D.cost.room[k][1]} gold`).join(', ') : '-']; })); },
   prestige: D => { const p = D.prestige, pick = [0, 1, 2, 3, 4, 5, 9, 14, 19, 29, 39, 59, 79, 99, p.rungs.length - 1].filter((k, i, a) => k < p.rungs.length && a.indexOf(k) === i); let m = p.manpowerBase; const lim = p.rungs.map(r => (m += r[1])); return [
     md(['Lv', ...T.TIER_PEAK], [['Prestige held (shown)', ...p.atPeak.map(x => Math.round(x))], ['A purchase of the tier holds', ...p.purchase]]),
     '',
@@ -114,7 +114,7 @@ export const BLOCKS = {
     md(['Lv', 'Relics\' share (the designer\'s)', 'Relics (the designer\'s anchors)', 'Star', 'A relic\'s share', 'The star table gives', 'In the split now (the merc\'s, D-1179)'], e.relic.map(r => [r.L, pct(lerp(T.RELIC_SHARE, r.L)), r.n, `${r.star}★`, pct(r.each), pct(e.relicByStar[r.star - 1]), pct(lerp(T.RELICS, r.L))])),
   ].join('\n'); },
 
-  toggles: D => md(['Building', 'Toggle', 'Tier', 'Good (its tier)', 'W of the example (one worker at the tier\'s middle level)', 'Units a week at the T2 step (net 25%, Lv 9)', 'T3 step (35%, Lv 14)', 'T4 step (45%, Lv 19)'],
+  toggles: D => md(['Building', 'Toggle', 'Tier', 'Good (its tier)', 'W of the example (one worker at the tier\'s middle level)', `Units a week at the T2 step (net ${pct(T.TOGGLE_NET[0])}, Lv 9)`, `T3 step (${pct(T.TOGGLE_NET[1])}, Lv 14)`, `T4 step (${pct(T.TOGGLE_NET[2])}, Lv 19)`],
     D.eff.toggles.map(t => [t.building, t.name, `T${t.tier}`, `${t.good} (T${t.goodTier})`, f(t.W), ...t.units.map(u => (u == null ? '-' : f(u, 2)))])),
 
   opening: D => { const s = D.start, o = D.walkOld, W = D.walk, mo = D.morale; return [md(['', 'Value', 'How (every term a row\'s)'], [

@@ -535,7 +535,8 @@ function deriveOnce(C) {
   th.vsMerc = T.TIER_PEAK.map((L, i) => th.inc[i] / (row(L).goodsMerc / (mo.options[i].goods + mo.options[i].rooms)));
   // the room every dread option of the row's tier holds (all on at that tier's size): T at every row of the tier must fit
   th.room = th.options.map((o, i) => th.inc[i] * o.own + (i ? th.inc[i - 1] * (o.goods - o.own) : 0)); // R123
-  // the room check on the rows thralls live on: from the thrall buildings' build tier (all at T2 prices; no thrall stands on a T1 row)
+  // the room check on the rows thralls live on: from the thrall buildings' build tier (T1 since D-1170: the Prison and the captive buildings
+  // open at T1, so thralls stand on T1 rows and the check reads from Lv 1; balance.md section 6 point 40)
   th.fromTier = Math.min(4, ...C.buildings.filter(b => b.need && C.dreads[b.need]).map(b => b.buildTier ?? 1));
   rows.forEach((r, i) => { if (r.tier >= th.fromTier && th.goods[i] > th.room[r.tier - 1] + 1e-9) bad('R38', `Lv ${r.L}: a thrall's dread goods ${r2(th.goods[i])} over its dread items' ${r2(th.room[r.tier - 1])}`, 'the dread sizes'); });
   th.inc.forEach((x, i) => { if (!(x > 0)) bad('R38', `T${i + 1}: a dread item draws ${r3(x)} WP`, 'the dread counts'); });
@@ -1334,7 +1335,7 @@ function deriveOnce(C) {
   { const t = C.P.fight.table, g = t[1].mercDps / t[0].mercDps; ef.roomCombat = ef.relicByStar.map(x => Math.round((10 * Math.log(1 + x)) / Math.log(g)) / 10); ef.fightStep = r2(g); }
   ef.relicsFrom = tierOf(Number(Object.keys(T.RELICS).find(L => T.RELICS[L] > 0))); // the tier whose row first needs the relics' share (D-1179: no slot opens; the Reliquary opens the Relic menu at T1)
   // every output toggle in the tree: what one worker's building draws a week at each step, at that step's tier's middle level. A step is
-  // a tier (T2 / T3 / T4: net 25 / 35 / 45%); a toggle starts at its own tier's step and is raised a tier with the building's supplies upgrade
+  // a tier (T2 / T3 / T4: net 25 / 37.5 / 50%, D-1238); a toggle starts at its own tier's step and is raised a tier with the building's supplies upgrade
   ef.toggles = C.buildings.flatMap(b => b.nodes.filter(n => n.kind === 'toggle' && !n.item).map(n => {
     const W = L => BASE(L), g = n.consumes[0]; // D-1103 point 1014: only buildings with workers have toggles (one worker's base work)
     return { building: b.name, name: n.label, tier: n.tier, good: g, goodTier: goods[g]?.tier, W: W(T.TIER_MID[n.tier - 1]), units: [2, 3, 4].map(step => (step >= n.tier ? r2((T.TOGGLE_NET[step - 2] * W(T.TIER_MID[step - 1])) / val(g)) : null)) };
@@ -1412,12 +1413,13 @@ function deriveOnce(C) {
     lo.rungStar = pr.rungPay.map(wk => starAt(lvAt(Math.min(wk, end))));
   }
   // the targets a game (D-1098 point 37, D-1099 points 9 and 11):
-  // - recruits: the manpower the rows add over the game (the Lv 21 row less the starters) less the ladder's recruits (the Inn is a choice the
-  //   walkthrough does not staff: a Recruiter's week bought instead of a producer's);
+  // - recruits: the manpower the rows add over the game (the Lv 21 row less the starters) x RECRUIT_FACTOR (2.5, D-1169) less the ladder's
+  //   recruits (the Inn is a choice the walkthrough does not staff: a Recruiter's week bought instead of a producer's);
   // - captives: half the recruits (D-1099 point 11, the designer: "lets put captive tickets per game to be half of mercs for now"), read on
   //   the loot's recruits (the ladder's own captive prizes are its outside bonus);
   // - relics (D-1178: the relic tickets, the `mat` count; D-1179): one relic a unit, not a slot: the mercs on the manpower row (the row holds
-  //   no thralls: they hold one from the Reliquary's tier 2, outside the row as the thrall option is), each refilled at every anchor's
+  //   no thralls: they hold one from the Reliquary's tier 2, outside the row as the thrall option is), RELICS_PER_MERC (1.5, D-1103 point
+  //   1073) relics a merc, each refilled at every anchor's
   //   higher star (RELIC_ANCHORS: 1★ T2, 3★ T3, 5★ T4), from T1, less the Reliquary's tickets and the ladder's relic tickets, each tier.
   //   The Reliquary's (Claude's reading of "less the Reliquary's"): one Relic Hunter every week (the auto-player staffs it, D-1179; its hand is
   //   off the row, as the captive route's Trafficker), its ticket's star by the Inn's rule (R70: IR = k x the row's base WP x its whole
@@ -1693,8 +1695,9 @@ function deriveOnce(C) {
 
     // R114 raids: the board's top open difficulty (the nightmare aside) at the world level (the squad's level on paper; D-1131, D-1103 point
     // 501: point 486's level above dropped), paid at it: the table's squad is the card's balanced squad (x 1 the threat, over edgeMargin, R100
-    // step 5), so it wins at the difficulty's odds and a win costs the balanced quest's one down, its fee inside the table's pay (R95). Left or lost the raiders take RAID_TAKE (2) x the card's value (D-1153, D-1103 point 638; was point 486's 2-3x), all of it, into debt when the gold held is short (D-1103 point 515; D-1127's
-    // "never into debt" dropped), so the purse no longer caps the take; the clock is point 1257's 15-21 weeks (P.threats.raidEvery; was point 515's 10-14)
+    // step 5), so it wins at the difficulty's odds and a win costs the balanced quest's one down, its fee inside the table's pay (R95). Left or lost the raiders take RAID_TAKE (2) x the card's value (D-1153, D-1103 point 638; was point 486's 2-3x). In the engine
+    // the take never goes past the gold held, and a short company is Raided at -20 (D-1166, D-1103 point 670, reversing point 515's debt); the
+    // paper prices the full take (balance.md section 6 point 51); the clock is point 1257's 15-21 weeks (P.threats.raidEvery; was point 515's 10-14)
     // E-0410: a condition that strengthens every fight also wears the squad more in the normal fights, and that wear moves into the boss's edge
     // state (R101's S ÷ S′, the closed form linear in the state): a threat x f on every fight is x f x S(s) ÷ S(f s) at the boss, S = Σ (n - j + 1) h_j
     // over the plain line's state (fight/edge.ts state: each normal fight deals its share x N to the front, the survivors heal 15%)

@@ -12,8 +12,9 @@ export const T = {
   // UPGRADING IT TO T2 but not purchase any of the T2 upgrades. same with level 11, 16"): the step to T2 is bought in T1, to T3 in T2, to T4
   // in T3 (no tier-1 step: the Fittings upgrade is gone)
   STEPS: { 1: 0, 6: 0.1, 11: 0.2, 16: 0.3, 21: 0.3 },        // tier steps, +10% each, T2-T4
-  // D-1179 (Claude's pick, D-1103 point 706): the building half of the relics' share (2.5 / 10 / 22.5% at Lv 11 / 16 / 21, "one in the
-  // building, one in the merc") moved into the toggles (no building holds a relic), so the targets hold: one at 27.5, two at 40, three at 52.5
+  // the toggles' net share of the target: one toggle at 25% (Lv 11), two at 37.5% (Lv 16), three at 50% (Lv 21). D-1238: the 5 and 15 points
+  // the relics' cut freed at Lv 16 / 21 (D-1237) moved here, so EFF holds (was two at 35, three at 45). D-1179 had moved the building relic's
+  // half here too (27.5 / 40 / 52.5), undone by D-1103 point 711
   TOGGLES: { 1: 0, 6: 0, 11: 0.25, 16: 0.75, 21: 1.5 },      // toggles, NET (one at 25, two at 37.5, three at 50; D-1023, D-1024; D-1238: the relics' cut 5 / 15 points at Lv 16 / 21 moved here, so EFF holds; was two at 35, three at 45)
   RELICS: { 1: 0, 6: 0, 11: 0.05, 16: 0.15, 21: 0.3 },       // D-1237 (BT-025): a typical held relic's mods, an average over every merc, never the ideal relic (was 5 / 20 / 45)
   RELIC_SHARE: { 1: 0, 6: 0, 11: 0.05, 16: 0.15, 21: 0.3 },  // D-1237 (the designer: "probably change to 5, 15, 30"; "lower the end game relic eff target to 30"): the relics' share (R72)
