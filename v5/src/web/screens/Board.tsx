@@ -38,7 +38,7 @@ import { SkillIcon } from '../SkillIcon';
 import { PosterWindow } from '../present/PosterWindow';
 import { Briefing, type BriefingHandle } from '../present/Briefing';
 import { MapBand, toPx, useWidth, type Clear, type PinSpec, type View, type WalkSpec } from './Map';
-import { Coin, FactionRibbon, Loot, Seat, Skull, Tack, factionPaper } from './boardBits';
+import { Coin, FactionRibbon, Loot, Seat, Skull, Tack, factionDark, factionPaper } from './boardBits';
 import { FetchStrip, FetchTab, FETCH_HANDLED, fetchQuests } from './Fetch';
 
 type Send = ScreenProps['send'];
@@ -301,7 +301,7 @@ function Poster({ s, q, n, picked, c, send, wide, brief, hot, mine, onOpen }: { 
     <MiniRoute s={s} q={q} sq={sq} />
     <Reward q={q} gold={questGold(q)} />
   </>;
-  const cls = `qb-poster${fac ? ' fac' : ''}${picked ? ' sel' : ''}${wide ? ' wide' : ''}${brief ? ' brief' : ''}${q.targeted ? ' targeted' : ''}${q.difficulty === 'nightmare' ? ' nightmare' : ''}${est.win < 0.4 ? ' deadly' : ''}`;
+  const cls = `qb-poster${fac ? ' fac' : ''}${factionDark(fd) ? ' dark' : ''}${picked ? ' sel' : ''}${wide ? ' wide' : ''}${brief ? ' brief' : ''}${q.targeted ? ' targeted' : ''}${q.difficulty === 'nightmare' ? ' nightmare' : ''}${est.win < 0.4 ? ' deadly' : ''}`;
   const paper = factionPaper(fd); // point 1245: the faction's colours on its poster
   const on = hot ? { onMouseEnter: () => hot(q.id), onMouseLeave: () => hot(null), onFocus: () => hot(q.id), onBlur: () => hot(null) } : {};
   const ribbon = mine ? <span className="qb-mine" data-testid="poster-mine" aria-hidden="true">✔ Your pick</span> : null; // D-1103 point 960: the overview marks the quest being planned
@@ -315,7 +315,7 @@ function Poster({ s, q, n, picked, c, send, wide, brief, hot, mine, onOpen }: { 
 function QuestTab({ s, q, n, c, send, hot }: { s: GameState; q: Quest; n: number; c?: Choice; send: Send; hot: (id: string | null) => void }) {
   const sq = squadFor(s, q), est = estimateQuest(s, q, sq, undefined, packOf(s, q)), gate = gateChance(s, q, sq);
   return (
-    <button type="button" className={`qb-qtab${q.faction && factionOf(q.faction) ? ' fac' : ''}`} style={factionPaper(q.faction)} data-testid="quest-tab" data-diff={q.difficulty} data-qid={q.id} disabled={!c} onClick={() => c && send(c)}
+    <button type="button" className={`qb-qtab${q.faction && factionOf(q.faction) ? ' fac' : ''}${factionDark(q.faction) ? ' dark' : ''}`} style={factionPaper(q.faction)} data-testid="quest-tab" data-diff={q.difficulty} data-qid={q.id} disabled={!c} onClick={() => c && send(c)}
       onMouseEnter={() => hot(q.id)} onMouseLeave={() => hot(null)} onFocus={() => hot(q.id)} onBlur={() => hot(null)} {...tip([q.title, c?.label ?? 'not enough mercs free'], { named: true })}>
       <span className="qb-qpips"><DiffPill q={q} /></span>
       <span className="qb-qtitle"><b className="qb-pinno" aria-label={`pin ${n}`}>{n}</b> {q.title}</span>

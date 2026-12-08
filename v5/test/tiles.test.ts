@@ -218,6 +218,7 @@ describe('D-1103 point 1224: each production building\'s own Auto tiles (T2: swi
     const gold = s.gold, entries = s.base.prestige.entries.length;
     expect(failed(run(s, c1.cmd as BaseCommand))).toBe(false);
     expect(b.autoLv).toBe(1);
+    expect(b.auto).toBe(true); // D-1103 point 1256: bought means switched on
     expect(s.gold).toBe(gold - 100);
     expect(s.base.prestige.entries).toHaveLength(entries);
     expect(s.base.buildings.Kitchen!.autoLv).toBeUndefined(); // its own: the Kitchen has none

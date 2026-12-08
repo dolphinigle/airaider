@@ -44,7 +44,7 @@ Each (mod, star) is one entry, nine a mod by half stars. An entry's rarity tier 
 
 ## 6. Prestige
 
-A held relic that works gives its star in Prestige (P.prestige.perRelicStar); the Museum's unique bonus reads the Value stars of the relics held (D-1103 point 1189).
+A held relic gives no Prestige (D-1103 point 1260; it gave its star before); the Museum's unique bonus reads the Value stars of the relics held (D-1103 point 1189).
 
 ## 7. The paper
 

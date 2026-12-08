@@ -36,6 +36,15 @@ export const factionPaper = (d: DealFaction | undefined): CSSProperties | undefi
   const [fill, edge] = ribbonColours(f);
   return { '--f0': fill, '--f1': edge } as CSSProperties;
 };
+/** D-1103 point 1255 (the designer: "the background should be a lighter version or something??? not exactly the same color?? ... or make it black
+ *  with white text is fine too"): a faction whose ribbon is near-black and grey (the Dragon Throne, the Orc Horde) sends its work on dark paper, a
+ *  shade lighter than its ribbon, in light ink (board.css .qb-poster.fac.dark); a tint of that black would be a muddy grey. */
+export const factionDark = (d: DealFaction | undefined): boolean => {
+  const f = d ? factionOf(d) : undefined;
+  if (!f) return false;
+  const hex = ribbonColours(f)[0], n = parseInt(hex.slice(1), 16), ch = [n >> 16, (n >> 8) & 255, n & 255];
+  return lum(hex) < 0.25 && Math.max(...ch) - Math.min(...ch) < 40;
+};
 export const Tack = () => <img className="qb-tack" src="img/factions/tack.webp" alt="" aria-hidden="true" draggable={false} />;
 
 /** A drop of the reward as its picture: a material's icon and count, a lootbox's chest, an Unknown's kind; its stars and rarity frame.

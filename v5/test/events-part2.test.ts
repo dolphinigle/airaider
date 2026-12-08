@@ -31,7 +31,7 @@ function raidReady(seed: number, w: number): GameState {
 }
 
 describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
-  it('raids open at the Prestige held of the table\'s Lv 6 (D-1153, point 637; was the third rung): a card the week the clock is met, then every 10-14 weeks (point 515); the card stands 4 weeks, one try', () => {
+  it('raids open at the Prestige held of the table\'s Lv 6 (D-1153, point 637; was the third rung): a card the week the clock is met, then every 15-21 weeks (point 1257; was 10-14, point 515); the card stands 4 weeks, one try', () => {
     const s = raidReady(3, 12), ev: GameEvent[] = [];
     const before = newGame({ seed: 3 });
     before.week = 12; before.quest.board = makeBoard(before, null);
@@ -375,12 +375,12 @@ describe('D-1127 text-playable: the threat card on the board and the paper', () 
 });
 
 // ------------------------------------------------------------ the golden values (fixed seeds)
-const RAID_NEXT = 23; // week 12 + int(10, 14) on the threats' stream (point 515)
+const RAID_NEXT = 28; // week 12 + int(15, 21) on the threats' stream (D-1103 point 1257; was 23 at point 515's int(10, 14))
 const RAID_LINE = 'THREAT RAID: due in 3 weeks, one try; if left by Y2 Summer 1 (week 15) or lost: the raiders take 42 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks; −20 if the company holds less than that)';
 // D-1153 (D-1103 point 638): 2x the card's pay, 17 (its budget 18 x the quest's own roll 0.958, D-1103 point 628); was 40, 17 x 2.33 rolled in 2-3x
 const RAIDED_TAKE = 42; // D-1169: 2x a pay the x1.22 multipliers raised (was 34)
 const RAIDED_LINE = 'The raiders came unopposed and took 42 gold. Everyone is Raided (−10 Morale points, fading over 8 weeks).';
-const DEBT_COUNTS = [360, 26, 10]; // 26 cards in 360 weeks (1 in 15 of the weeks with none up: D-1129, R113; was 24 at 1 in 18), 10 with the weird mod (11 before D-1103 points 972/977 re-derived the goods' values, which moved the board's rolls; 13 before D-1185's board drew no Resist star)
+const DEBT_COUNTS = [360, 24, 10]; // 24 cards in 360 weeks (26 before point 1257's raid clock moved the shared stream's rolls) (1 in 15 of the weeks with none up: D-1129, R113; was 24 at 1 in 18), 10 with the weird mod (11 before D-1103 points 972/977 re-derived the goods' values, which moved the board's rolls; 13 before D-1185's board drew no Resist star)
 const SOLO_N = 37;
 const SOLO_FIRST: [number, string, string][] = [[2, 'solo.comrade', 'm3'], [3, 'solo.comrade', 'm1'], [7, 'solo.comrade', 'm2'], [8, 'solo.comrade', 'm3']];
 const MOMENT_LINE = 'Bion and Thruk worked well together at the Farm.'; // D-1212: the RNG stream moved (two fewer body axes): the third starter (was Nymphidia); D-1186: the engine's names (was Hugh and Isabel); D-1179 before it

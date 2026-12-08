@@ -206,11 +206,10 @@ export function prestigeContributions(s: GameState, wps: Record<string, Wp> = s.
   const src: Record<string, number> = {
     ...(pr.perBuilding ? { buildings: bs.length * pr.perBuilding } : {}), // D-0363: no blanket Prestige for a standing building (perBuilding 0); a tuning run may set it back
     // D-0606: no source for the upgrades owned (the blanket Prestige an upgrade is removed)
-    relics: relicsInUse(s).reduce((a, r) => a + r.star * pr.perRelicStar, 0), // balance.md: a held relic gives its star (D-1179: once it works, whatever its Type)
+    // D-1103 point 1260 (the designer: "yes remove it wtf."): no Prestige for a held relic (was its star, P25; off the balance paper)
   };
   const details: Record<string, PrestigeDetail[]> = {
     ...(pr.perBuilding ? { buildings: bs.map(b => ({ id: b.name, name: b.name, amount: pr.perBuilding })) } : {}),
-    relics: relicsInUse(s).map(r => ({ id: r.id, name: `${r.name} · ${holderOf(s, r)?.name ?? ''}`, amount: r.star * pr.perRelicStar })),
   };
   for (const b of bs) {
     if (!isPrestigeBuilding(b.name)) continue;

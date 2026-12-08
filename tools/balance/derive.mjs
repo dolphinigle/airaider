@@ -1661,7 +1661,7 @@ function deriveOnce(C) {
     // R114 raids: the board's top open difficulty (the nightmare aside) at the world level (the squad's level on paper; D-1131, D-1103 point
     // 501: point 486's level above dropped), paid at it: the table's squad is the card's balanced squad (x 1 the threat, over edgeMargin, R100
     // step 5), so it wins at the difficulty's odds and a win costs the balanced quest's one down, its fee inside the table's pay (R95). Left or lost the raiders take RAID_TAKE (2) x the card's value (D-1153, D-1103 point 638; was point 486's 2-3x), all of it, into debt when the gold held is short (D-1103 point 515; D-1127's
-    // "never into debt" dropped), so the purse no longer caps the take; the clock is point 515's 10-14 weeks (P.threats.raidEvery)
+    // "never into debt" dropped), so the purse no longer caps the take; the clock is point 1257's 15-21 weeks (P.threats.raidEvery; was point 515's 10-14)
     // E-0410: a condition that strengthens every fight also wears the squad more in the normal fights, and that wear moves into the boss's edge
     // state (R101's S ÷ S′, the closed form linear in the state): a threat x f on every fight is x f x S(s) ÷ S(f s) at the boss, S = Σ (n - j + 1) h_j
     // over the plain line's state (fight/edge.ts state: each normal fight deals its share x N to the front, the survivors heal 15%)

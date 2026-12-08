@@ -1491,7 +1491,7 @@ The sources and their sizes (R17-R20), the relic star table and the anchors (R72
 | Whetstone | T1 | 0.33 | 3 | 0.68 | 7 | 1.79 wood |
 | Padded jack | T1 | 0.33 | 3 | 0.68 | 7 | 1.79 hides |
 | Map | T2 | 0.33 | 9 | 2.23 | 22 | 5.88 parchment |
-| Healing draught | T2 | 0.33 | 9 | 2.23 | 22 | 0.84 potion |
+| Healing draught | T2 | 0.33 | 9 | 2.23 | 22 | 1.8 salve |
 | Smelling salts | T2 | 0.33 | 9 | 2.23 | 22 | 1.32 salt |
 | Coating: Venom | T3 | 1.30 | 14 | 18.72 | 187 | 7.03 poison |
 | Coating: Corrosive | T3 | 1.30 | 14 | 18.72 | 187 | 7.03 poison |
@@ -1979,7 +1979,7 @@ Only what no ruling settles yet (E-0383's fix pass):
 13. *(settled: the calm after a hard week is removed, D-1103 point 502; D-1153: one random roll a week from week 10, the director deals 0.20 bad, 0.41 good and 0.18 mood events a week at every tier, R111)*
 14. *(settled: a raid sits at the world level, D-1103 point 501; D-1131: the table's squad wins it at its difficulty's odds and answers it at every tier, R114)*
 15. *(settled: the full take, into debt, stays (2× since D-1103 point 638, was 2-3×); the designer, D-1103 point 516: "lost raids is fine since theyre easier now"; R114, D-1133)*
-16. *(settled: raids every 10-14 weeks, D-1103 point 515; Raided's 8 weeks now end before the next raid, R115)*
+16. *(settled: raids every 15-21 weeks, D-1103 point 1257 (was 10-14, point 515); Raided's 8 weeks now end before the next raid, R115)*
 17. **"Mostly scary" late** (D-1126's open question 1; R110, R111): the scheme's gates are all in weeks 10-35 and its weights symmetric by star, so from week 35 the pool never changes: good events outnumber the bad 2 : 1 at every tier and a 3★ or bigger bad one comes about once in 20 weeks (mostly the escape). No existing formula ramps it; a week or tier ramp (the scariness curve by tier, the good side's weight falling, or the good side a step under the bad per star as D-1126 had) is a design call.
 18. *(settled: the Windfall Cart's size was a bug, D-1103 point 505; D-1131: 1-2 × a merc's WP as the table reads it, base WP × (1 + the row's Effectiveness) at the board's world level, R111)*
 19. **A danger on a quest of 2-3 fights** (R117, E-0410): the stronger normal fights wear the squad more and the wear reaches the boss (R101's S ÷ S′), so Blood Moon is × 1.57 the threat on 2 fights (a merc falls before the boss on 3: past the closed form), a regional danger × 1.34 / 1.49, Dread Fog × 2 on 2 (a merc falls on 3), against the pay's × 1.4 / 1.25 / 2: the "same share" holds on one fight only. Pay by the card's fights (rewards = the threat − 1: +57%, +34% / +49%), keep the shown +40% / +25% (simple to read, a little short), or put the danger on the boss's fight only?

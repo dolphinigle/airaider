@@ -937,6 +937,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (shortOf(s, c).length) return err(ev, `${autoNodeName(cmd.level)} at ${b.name}: ${costText(c)} (have ${s.gold} gold).`);
       pay(s, c);
       b.autoLv = cmd.level;
+      b.auto = true; // D-1103 point 1256 (the designer: "buying autotile on a production building should immediatley use it"): bought means switched on
       tally(s, 'upgrade');
       ev.push({ t: 'upgraded', building: b.name, node: 'auto', text: `${b.name}: bought ${autoNodeName(cmd.level)} (${costText(c)}): ${AUTO_WHAT[cmd.level - 1]}.` });
       return;

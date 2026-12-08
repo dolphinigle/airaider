@@ -851,7 +851,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(gh.eff).toBeCloseTo(gh.share * P.prestige.bonusPairEff, 9);
     for (const name of ['Library', 'Garden', 'Guild Hall', 'Colosseum', 'Museum', 'Salon', 'Zoo', 'Tournament Grounds']) expect(uniqueBonus(s, name), name).not.toBeNull();
   });
-  it('P23 (D-0606): buying an upgrade changes Prestige held by nothing; P25 (D-1179): every held relic adds its star once it works; moving it adds none by itself', () => {
+  it('P23 (D-0606): buying an upgrade changes Prestige held by nothing; P25 (D-1103 point 1260; was a star each, D-1179): a held relic adds no Prestige', () => {
     // the relics' source only: a Prestige building's share moves with its own dimming
     const s = rich(), raw = (x: GameState) => x.base.prestige.sources.relics ?? 0;
     week(s);
@@ -870,7 +870,8 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     s.roster.relics.push(relic('r1', 3));
     run(s, { t: 'giveRelic', relic: 'r1', unit: a!.id });
     week(s); // D-1103 point 1033: given, it works at once
-    expect(raw(s)).toBe(h0 + 3 * P.prestige.perRelicStar);
+    expect(raw(s)).toBe(0); // point 1260 (the designer: "yes remove it wtf."): no relic source
+    expect(s.base.prestige.sources.relics).toBeUndefined();
     run(s, { t: 'giveRelic', relic: 'r1', unit: b!.id });
     expect(s.tally.place).toBe(1);
   });
@@ -887,8 +888,9 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     applyEff(s);
     s.screen = { name: 'relics', from: 'base' };
     const c = baseChoices(s).find(x => x.cmd.t === 'takeRelic')!;
-    expect((c.preview as { dims: unknown[] }).dims.length).toBeGreaterThan(0);
-    expect((c.preview as { held: number }).held).toBe(projectDims(s, -5).held);
+    // D-1103 point 1260: a relic gives no Prestige, so taking it off holds the held level and dims nothing (no Museum here)
+    expect((c.preview as { dims: unknown[] }).dims).toEqual([]);
+    expect((c.preview as { held: number }).held).toBe(projectDims(s, 0).held);
   });
   it('P24: next week\'s projection reads the Jobs as they stand now: moving the Scribe off drops it before End week (E-0039 playtest)', () => {
     const s = rich(), m = plain(s.roster.mercs[0]!, { Lore: 5 });

@@ -228,7 +228,7 @@ export const P = {
     // runs only while the Prestige held reaches this, or while any faction's favour is below 0 (was point 487's third Prestige rung, about
     // week 10). The Core Balancing Table holds 73 at Lv 6
     raidFromHeld: 73, // balance-numbers.md "events": R114, the Prestige held on the table at Lv 6, the T1 peak (D-1103 point 637, D-1153); was point 487's third rung
-    raidEvery: [10, 14],     // point 515 (was point 487's 6-8): then a raid every 10-14 weeks (rolled), on the bandits' own clock
+    raidEvery: [15, 21],     // D-1103 point 1257 (the designer: "raiders at the gate is a little too often. pls increase time btween it by 50%"): 1.5x point 515's 10-14 (was point 487's 6-8): then a raid every 15-21 weeks (rolled), on the bandits' own clock
     raidWeeks: 4,            // point 486: a raid's card is due in about 4 weeks (it stands this many weeks, its first one counted)
     // point 501 (D-1131): a raid (and a debtor's) sits at the world level, at the board's top open difficulty (the nightmare aside); point
     // 486's level above the world is dropped
@@ -487,7 +487,7 @@ export const P = {
   prestige: {
     perBuilding: 0,          // D-0363 (BT-001): the blanket per-building Prestige is removed (was 3, balance.md; E-0039 r1: was 2)
     // D-0606 (designer: "the blanket prestige rule should be removed"): no Prestige for an upgrade owned (was perUpgrade 1, balance.md)
-    perRelicStar: 1,         // balance.md: each relic placed gives its star (1–5)
+    // perRelicStar removed (D-1103 point 1260, the designer: "yes remove it wtf."): a held relic gives no Prestige
     // D-0665, D-0666 (E-0260): a Prestige building's ◆ = buildingPerW × its work (the workers' work × its Effectiveness) + its unique
     // bonus; no division by the Job's places, no flat part a tier (was buildingPerTier 14.5, D-0606), nothing unstaffed (was standingBase 0.1, D-0500)
     buildingPerW: 10, // balance-numbers.md "prestige": Prestige IS WP, shown x10; was 31 (E-0260). The one rate the Prestige side reads

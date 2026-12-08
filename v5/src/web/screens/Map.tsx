@@ -120,9 +120,9 @@ export interface RouteSpec { key: string; from: number; to: number; lit?: boolea
  * The map drawn over `view`: the painting, the lands' tint, the hovered territory, the won marks, the homes, the base, the routes, the
  * pins, then every label on top. `k`: the screen pixels a cell spans (the labels' floor). `fit`: the SVG's preserveAspectRatio.
  */
-export function MapLayer({ v, view = FULL, k, pins, routes = [], hover, homeLabels = true, svgRef, onMove, onLeave, className = 'wm-over' }: {
+export function MapLayer({ v, view = FULL, k, pins, routes = [], hover, homeLabels = true, wonMarks = true, svgRef, onMove, onLeave, className = 'wm-over' }: {
   v: MapView; view?: View; k: number; pins: PinSpec[]; routes?: RouteSpec[]; hover?: { cells: number[]; label: string; cell: number } | null;
-  homeLabels?: boolean; svgRef?: RefObject<SVGSVGElement>; onMove?: (e: MouseEvent<SVGSVGElement>) => void; onLeave?: () => void; className?: string;
+  homeLabels?: boolean; wonMarks?: boolean; svgRef?: RefObject<SVGSVGElement>; onMove?: (e: MouseEvent<SVGSVGElement>) => void; onLeave?: () => void; className?: string;
 }) {
   const [bx, by] = mid(v.base.cell);
   const labels = layoutLabels([
@@ -137,7 +137,7 @@ export function MapLayer({ v, view = FULL, k, pins, routes = [], hover, homeLabe
       <image href={IMG} x={0} y={0} width={PAINT_W} height={PAINT_H} preserveAspectRatio="none" />
       {LAND_RECTS.map(({ tile, f }) => <rect key={tile} x={tile % PAINT_W} y={Math.floor(tile / PAINT_W)} width={1} height={1} fill={BANNER[f]} className="wm-tint" />)}
       {hover && hover.cells.length > 0 && <path d={outline(hover.cells)} className="wm-hover" />}
-      {v.won.map(p => <WonMark key={p.id} x={mid(p.cell)[0]} y={mid(p.cell)[1]} n={p.won} />)}
+      {wonMarks && v.won.map(p => <WonMark key={p.id} x={mid(p.cell)[0]} y={mid(p.cell)[1]} n={p.won} />)}
       {v.homes.map(h => { const [x, y] = mid(h.cell); return (
         <rect key={h.faction} x={x - 0.28} y={y - 0.28} width={0.56} height={0.56} fill={h.banner[0]} stroke={h.banner[1]} strokeWidth={0.08} className="wm-home" data-testid="map-home" />
       ); })}
@@ -162,12 +162,13 @@ export function WorldMap({ s, cs, send }: ScreenProps) {
     setHover(x >= 0 && x < MAP_W && y >= 0 && y < MAP_H ? ownerAt(s, y * MAP_W + x) : null);
   };
   const hp = hover ? placeOf(s, hover) : null;
-  const pins: PinSpec[] = v.quests.map(p => ({ key: p.quest!.id, cell: p.cell, label: p.quest!.title, won: p.won, quest: p.quest, planned: p.quest!.planned }));
+  // D-1103 point 1254 (the designer: "world map checklist: remove the one in green when i click the world map button"): no green won marks here
+  const pins: PinSpec[] = v.quests.map(p => ({ key: p.quest!.id, cell: p.cell, label: p.quest!.title, won: 0, quest: p.quest, planned: p.quest!.planned }));
   return (
     <section className="screen wm" data-testid="world-map">
       <ScreenHead title="World map" icon="🗺️" cs={cs} send={send} right={<span className="wm-base" data-testid="map-biome">{v.base.line}</span>} />
       <div className="wm-frame">
-        <MapLayer v={v} k={k} pins={pins} svgRef={box} onMove={onMove} onLeave={() => setHover(null)}
+        <MapLayer v={v} k={k} pins={pins} wonMarks={false} svgRef={box} onMove={onMove} onLeave={() => setHover(null)}
           hover={hp && hover ? { cells: hover !== 'base' ? territoryCells(s, hover) : [], label: `${nameOf(hover)} · ${hp.biomeName}`, cell: hp.cell } : null} />
       </div>
       <p className="note wm-foot">
