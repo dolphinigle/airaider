@@ -72,9 +72,8 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // moved, pass 1: Lv 11 3 -> 4. The row did not sum: at 3 staff the Prestige buildings and their toggles (a toggle's goods are its
   // net x W, D-1024) make 57.75 WP of Prestige at Lv 11 against the 89.1 the 70% Morale share left for it. The staff are the real
   // places, so the share is now DERIVED from them (below) and the Lv 11 staff move to 4 for a smooth 2 / 4 / 6 / 9.
-  // Lv 1 0 (D-1045; D-1044 had moved it to 1): the Lv 1 row is all consumption (designer); the game's opening Scribe is paid by the opening.
+  // Lv 1 0 (D-1045; D-1044 had moved it to 1): the Lv 1 row is all consumption (designer); the game's opening Librarian is paid by the opening.
   PRESTIGE_STAFF: { 1: 0, 2: 1, 6: 2, 11: 4, 16: 6, 21: 9 }, // the designer's 9 (R8), in 10 places less one left-out building (D-1103 point 1268; was "9 places (D-1017)", stale since D-1134)
-  PRESTIGE_BUILDINGS: 8,
   // MORALE_SHARE was a tunable (100 / 75 / 80 / 70 / 65 / 60%): deleted, pass 1. Prestige WP = what its staff and toggles make; Morale
   // is the rest of the company's week (derive.mjs keyRow), so every row sums by construction.
 
@@ -215,9 +214,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
 
   // ---- thralls (pegged to mercs; D-0812)
   THRALLS_PER_MASTER: 4,
-  // the designer (D-1060), verbatim: "ok good. lets put z = 3/4 then. so this PEGS one thing right, where a thrall UPKEEP is only 3/4 what a
-  // merc upkeep would be? this is the key PEG?": a thrall's upkeep T = this x a merc's upkeep at the same row (its Morale goods + its wage)
-  THRALL_UPKEEP_SHARE: 0.75,
+  // THRALL_UPKEEP_SHARE (D-1060's fixed 3/4) is no tunable since D-1103 point 1269: the share is derived from company parity (derive.mjs thralls)
   // Claude's (D-1062): the --check band of a tile's engine price around its intended one (was a hidden 2 in derive.mjs, T1 buildings only)
   TILE_STEP_GOLD: 1,                                         // Claude's (D-1066): a building's next tile costs this much more gold than the last (a formality price)
 

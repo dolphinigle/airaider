@@ -466,7 +466,7 @@
      ],
      "inputs": {
       "planks": 0.6285,
-      "leather": 0.6285
+      "leather": 0.2332
      },
      "work": 0.7627
     }
@@ -563,8 +563,8 @@
    ]
   },
   "leather": {
-   "value": 0.379,
-   "size": 0.303374375,
+   "value": 1.022,
+   "size": 0.8176579425182482,
    "sources": [
     {
      "building": "Tailor",
@@ -572,9 +572,9 @@
       "hides"
      ],
      "inputs": {
-      "hides": 0.2
+      "hides": 0.539
      },
-     "work": 0.3034
+     "work": 0.8177
     }
    ]
   },
@@ -614,7 +614,7 @@
       "leather"
      ],
      "inputs": {
-      "leather": 0.7782
+      "leather": 0.2887
      },
      "work": 0.9443
     }
@@ -657,10 +657,10 @@
       "iron"
      ],
      "inputs": {
-      "leather": 1,
+      "leather": 0.4826,
       "iron": 0.6465
      },
-     "work": 1.6926
+     "work": 1.5785
     }
    ]
   },
@@ -703,10 +703,10 @@
       "wool"
      ],
      "inputs": {
-      "leather": 1,
+      "leather": 0.5012,
       "wool": 0.4133
      },
-     "work": 1.7723
+     "work": 1.6393
     }
    ]
   },
@@ -760,11 +760,11 @@
       "dye"
      ],
      "inputs": {
-      "leather": 1,
+      "leather": 0.7874,
       "buckles": 0.4078,
       "dye": 0.3927
      },
-     "work": 3.001
+     "work": 2.5754
     }
    ]
   },
@@ -835,8 +835,8 @@
    ]
   },
   "armaments": {
-   "value": 1.671,
-   "size": 0.8356669140624999,
+   "value": 1.725,
+   "size": 0.8622668570369525,
    "sources": [
     {
      "building": "Smithy",
@@ -846,11 +846,11 @@
       "leather"
      ],
      "inputs": {
-      "iron": 0.3422,
-      "planks": 0.6886,
-      "leather": 0.6886
+      "iron": 0.3531,
+      "planks": 0.7106,
+      "leather": 0.2636
      },
-     "work": 0.8357
+     "work": 0.8623
     }
    ]
   },
@@ -2010,9 +2010,9 @@
      "inputs": {
       "parchment": 1,
       "ink": 0.4165,
-      "leather": 1
+      "leather": 0.4041
      },
-     "work": 1.3891
+     "work": 1.3553
     }
    ]
   },

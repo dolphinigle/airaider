@@ -19,6 +19,7 @@ const buildings = LEDGER.buildings.map((b: any) => ({
   name: b.name, category: b.category, buildTier: T.buildTier(b.name), production: T.isProduction(b.name), housing: T.isHousing(b.name),
   prestige: T.isPrestigeBuilding(b.name), need: T.NEED_OF[b.name] ?? null, goldBranch: T.hasGoldBranch(b.name), baseGoods: b.base.goods,
   jobs: (JOBS[b.name] ?? []).map((j: any, k: number) => ({ name: j.name, skill: j.skill, max: j.max, who: j.who, kind: j.kind, base: T.baseSlots(b.name, k) })),
+  holdsPrestige: !T.holdsNoPrestige(b.name), // D-1103 point 1267: the people buildings' purchases hold none (their research still does)
   buildHalf: T.buildHalf(b.name), // D-1165: the half-tier its build is bought in (TX of its opening tier)
   nodes: T.treeOf(b.name).map((n: any) => ({ ...n, half: T.nodeHalf(b.name, n) })), // the structure only (prices are what the derivation writes, so the dump never reads them); D-1165: each node's half-tier (null: a worker slot)
 }));

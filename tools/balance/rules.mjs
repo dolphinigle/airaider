@@ -130,7 +130,9 @@ export function checkRules(D, C, ops) {
     if ([1, 2, 3, 4].some(t => q.filter(i => i.tier === t).length !== (t === 1 ? 1 : 2)) || q.some(i => i.goods.some(g => pool.has(g)))) bad('R36', `Quarters has ${q.length} items, not its fixed goods (1 at T1, 2 a tier after, none from the picks' pools)`, 'the content (ledger needs.Quarters)'); }
   // R37 (also derive.mjs): the thrall's U has the squad's goods in
   for (const r of D.rows) if (!near(th.U[r.L - 1], r.goodsMerc + r.staffMerc)) bad('R37', `Lv ${r.L}: a thrall's U is not the merc's Morale goods and service`, 'derive.mjs thralls');
-  if (T.THRALL_UPKEEP_SHARE !== 0.75 || T.THRALLS_PER_MASTER !== 4) bad('R37', 'the peg is not 3/4 and 1 : 4', 'THRALL_UPKEEP_SHARE');
+  if (T.THRALLS_PER_MASTER !== 4) bad('R37', 'the peg is not 1 master : 4 thralls (D-1060)', 'THRALLS_PER_MASTER');
+  // R37 (D-1103 point 1269): the share is derived, never set: the lowest parity at Lv 11 / 16 / 21, rounded down to the tenth
+  if (th.z !== Math.floor(Math.min(...T.TIER_PEAK.slice(1).map(L => th.company[L - 1].parity)) * 10 + 1e-9) / 10) bad('R37', `the thrall share ${th.z} is not the lowest parity rounded down to the tenth`, 'derive.mjs thralls');
   // R38: the dread items, the mercs' formula
   th.inc.forEach((x, i) => { if (!near(x, (th.goods[T.TIER_MID[0] - 1] / th.drawnAtMid) * P(T.TIER_MID[i]) / P(T.TIER_MID[0]))) bad('R38', `Y${i + 1} is not the mercs' formula`, 'the dread sizes'); });
   // R39: Defiance and Control
@@ -282,7 +284,7 @@ export function checkRules(D, C, ops) {
   // D-1161 (D-1103 point 648: "actually lets just use 10 for good number."; "the above table should finish as 36."): 10 by Lv 4, then the
   // row + 1, 36 at Lv 21 (Lv 17-20 smoothed from Lv 16's), whole and never falling
   const lr = D.prestige.limitRow;
-  if (!eqJ(T.MANPOWER_LIMIT, { 1: 5, 2: 6, 3: 7, 4: 10 }) || T.MANPOWER_LIMIT_OVER !== 1 || T.MANPOWER_LIMIT_TOP !== 36 || D.prestige.manpowerBase !== 5 || D.prestige.limitAt[3] < 10 || lr.at(-1) !== 36) bad('R77', `the limit starts at ${D.prestige.manpowerBase}, ${D.prestige.limitAt[3]} at Lv 4, ${lr.at(-1)} at Lv 21`, 'MANPOWER_LIMIT');
+  if (!eqJ(T.MANPOWER_LIMIT, { 1: 5, 2: 6, 3: 7, 4: 10 }) || T.MANPOWER_LIMIT_OVER !== 1 || T.MANPOWER_LIMIT_TOP !== 36 || D.prestige.manpowerBase !== 5 || lr.at(-1) !== 36) bad('R77', `the limit starts at ${D.prestige.manpowerBase}, ${lr.at(-1)} at Lv 21`, 'MANPOWER_LIMIT'); // D-1103 point 1052: +1 a rung, so 10 comes at ◆47, not by Lv 4
   lr.forEach((x, i) => { if (x !== Math.round(x) || (i && x < lr[i - 1]) || (i >= 4 && x < row(i + 1).m + T.MANPOWER_LIMIT_OVER)) bad('R77', `Lv ${i + 1}: the limit row is ${x} (whole, never falling, at least the row + ${T.MANPOWER_LIMIT_OVER})`, 'MANPOWER_LIMIT_TOP'); });
   for (let L = 5; L <= T.MAX_LEVEL; L++) if (D.prestige.limitAt[L - 1] + 1e-9 < row(L).m + T.MANPOWER_LIMIT_OVER) bad('R77', `Lv ${L}: the rungs paid by its reach give ${D.prestige.limitAt[L - 1]} manpower, the row + ${T.MANPOWER_LIMIT_OVER} is ${row(L).m + T.MANPOWER_LIMIT_OVER}`, 'RUNG_WEEKS');
   // R121 (D-1103 point 930: "dorm prices go progressively up instead of on ladders"; D-1161: "thrall rooms should be the same"): room k at the

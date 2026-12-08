@@ -5,12 +5,12 @@
 // toggles, the Armory and the Port). Core demand only (the row's Morale or dread goods, the Prestige toggles, the producers' own toggles,
 // a thrall company's masters' toggles); the quest buildings' toggles are outside the row (shown apart). The live book (round 2: N units a
 // recipe, no bonus). Run: BAL_V5=<a v5 folder> node rework.mjs -> one JSON line.
-import { book, workers, C, PRESTIGE } from './model.mjs';
+import { book, workers, C, PRESTIGE, D } from './model.mjs';
 import { N } from './round2.mjs';
 const B = book(() => N, 0);
 // D-1103 point 1269: a thrall's upkeep share derived from parity (the lowest parity at Lv 11 / 16 / 21, 0.752, rounded down to the tenth),
 // the Morale staff's service split by weight; "today" is the paper's ¾ with the merc company's slice
-const Z = 0.7;
+const Z = D.thralls.z; // the paper's derived share (D-1103 point 1269; 0.7 at the acceptance)
 export const REWORK = {
   Museum: [['Sketches', 2, 'art'], ['Runestone Hall', 3, 'runestones'], ['Portrait Gallery', 4, 'fine art']],
   Armory: [['Oiling', 2, 'oil'], ['Weapon Racks', 3, 'armaments'], ['Armour Fittings', 4, 'armour']],

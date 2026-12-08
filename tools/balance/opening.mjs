@@ -37,14 +37,14 @@ export function specificShare(P) {
 // a run is a pure function of its inputs; the derivation's outer fixed point calls it once a pass, so its runs are cached by their inputs
 const CACHE = new Map();
 export function simulate(x) {
-  const key = JSON.stringify([x.linen, x.forLevel, x.rungs, x.priceT1, x.priceT15, x.treePer, x.treePer15, x.pools, x.mixT15, x.t1Bound, x.X1, x.stock0, x.gold0, x.bio, x.endWeek, x.lowUntil, x.stepT1, x.stepPrice, x.mixT1, x.atOdds, x.wagePerW, x.roomCaps, x.manpowerBase, Array.from({ length: 8 }, (_, i) => [x.row(i + 1).m, x.row(i + 1).side, x.weeksAt(i + 1)])]);
+  const key = JSON.stringify([x.linen, x.forLevel, x.rungs, x.priceT1, x.priceT15, x.treePer, x.treePer15, x.held1, x.holdShare, x.pools, x.mixT15, x.t1Bound, x.X1, x.stock0, x.gold0, x.bio, x.endWeek, x.lowUntil, x.stepT1, x.stepPrice, x.mixT1, x.atOdds, x.wagePerW, x.roomCaps, x.manpowerBase, Array.from({ length: 8 }, (_, i) => [x.row(i + 1).m, x.row(i + 1).side, x.weeksAt(i + 1)])]);
   if (!CACHE.has(key)) { if (CACHE.size > 5000) CACHE.clear(); CACHE.set(key, simulate1(x)); }
   return structuredClone(CACHE.get(key));
 }
 function simulate1(x) {
   // linen (R80, D-1103 point 977): a Tailor hand's WP makes perHand WP of linen (its value over its work a unit), which draws flax WP at
   // flax of each linen WP (its inputs' share); was a 1.05 WP hand and a flax a 2.1 WP linen (D-1055)
-  const { linen = { perHand: 2.1, flax: 1 / 2.1 }, stepT1 = { share: 0, mix: {} }, stepPrice, mixT1 = {}, mixT15 = mixT1, priceT15 = priceT1, treePer15 = treePer, t1Bound = T.TIER_MID[0] + 1, pools = [Infinity, Infinity], C, row, X1, forLevel, rungs, manpowerBase, priceT1, placeT1, weeksAt, treePer, val, needGood, needBuilding, matsAt, wagePerW, roomCaps, stock0 = {}, gold0 = 0, bio = {}, endWeek, lowUntil = endWeek, atOdds = false } = x; // atOdds: the reward check at the engine's odds (R101 books it passed: "luck thing should not be budgeted"), shown apart // lowUntil: the opening holds T1's lows (the T2 walkthrough takes the rest)
+  const { linen = { perHand: 2.1, flax: 1 / 2.1 }, stepT1 = { share: 0, mix: {} }, stepPrice, mixT1 = {}, mixT15 = mixT1, priceT15 = priceT1, treePer15 = treePer, t1Bound = T.TIER_MID[0] + 1, pools = [Infinity, Infinity], C, row, X1, forLevel, rungs, manpowerBase, priceT1, placeT1, weeksAt, treePer, held1 = 1, holdShare = [1, 1], val, needGood, needBuilding, matsAt, wagePerW, roomCaps, stock0 = {}, gold0 = 0, bio = {}, endWeek, lowUntil = endWeek, atOdds = false } = x; // atOdds: the reward check at the engine's odds (R101 books it passed: "luck thing should not be budgeted"), shown apart // lowUntil: the opening holds T1's lows (the T2 walkthrough takes the rest)
   const P = C.P, W = L => 1 + T.INCREMENT * (Math.max(1, L) - 1);
   const cal = P.calendar, isHalt = w => { let y = ((((w - 1 + cal.startAt - 1) % cal.yearWeeks) + cal.yearWeeks) % cal.yearWeeks) + 1; for (const s of cal.seasons) { if (y <= s.weeks) return s.halt; y -= s.weeks; } return false; };
   const haltAhead = w => { if (isHalt(w)) return 0; for (let d = 1; d <= cal.forecastWeeks; d++) if (isHalt(w + d)) { let n = 0; while (isHalt(w + d + n)) n++; return n; } return 0; };
@@ -110,7 +110,7 @@ function simulate1(x) {
       const urgent = !!it.need || it.b === 'Inn'; // the Inn: the hires the next level's manpower row asks (R41) // Morale is the level's gate and a need building is a T1 price: each is bought as soon as the engine allows
       if (bought >= capBuys && !urgent) continue;
       if (it.kind === 'build' && !researched.has(it.b)) continue;
-      const pr = it.kind === 'build' ? 0 : 1;
+      const pr = it.kind === 'build' ? 0 : held1; // a research or a production yield holds the T1 purchase's Prestige (derive.mjs section 8)
       if (pr && (free() < pr || ![...standing].some(b => C.buildings.find(x => x.name === b)?.prestige))) continue;
       if (it.kind === 'yield' && !standing.has(it.b)) continue;
       if (it.kind === 'research') { researched.add(it.b); inUse += pr; acts.push(`research ${it.b}`); }
@@ -127,7 +127,7 @@ function simulate1(x) {
     while (bought < capBuys && free() >= 1) {
       const h = pool[0] > 1e-9 ? 0 : half && pool[1] > 1e-9 ? 1 : -1;
       if (h < 0) break;
-      inUse += 1; gen[h]++; bought++; pool[h]--;
+      inUse += held1 * holdShare[h]; gen[h]++; bought++; pool[h]--; // the half's holding share: the people buildings' purchases hold none (D-1103 point 1267)
       if (h === 0) { gold -= priceT1[1]; spendMats(priceT1[0], mixT1); }
       else { gold -= (1 - s1) * priceT15[1] + s1 * stepPrice[1]; spendMats((1 - s1) * priceT15[0] + s1 * stepPrice[0], mixT15); } }
     if (gen[0] + gen[1]) acts.push(`${gen[0] + gen[1]} other T1 purchase${gen[0] + gen[1] > 1 ? 's' : ''} (${gen[0]} T1, ${gen[1]} T1.5: ${Math.round(s1 * 100)}% of the T1.5 ones tier steps; stone and hides from the stall)`);

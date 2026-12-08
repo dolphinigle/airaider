@@ -6,7 +6,7 @@
 import { book, workers, C, PRESTIGE, D, PROD } from './model.mjs';
 import { N } from './round2.mjs';
 import { REWORK, DREAD_SWAPS, setDreads } from './rework.mjs';
-const B = book(() => N, 0), Z = 0.7, th = D.thralls;
+const B = book(() => N, 0), Z = D.thralls.z, th = D.thralls; // Z: the paper's derived share
 const keep = JSON.parse(JSON.stringify(C.buildings));
 function setup(skip) {
   C.buildings.length = 0; C.buildings.push(...JSON.parse(JSON.stringify(keep)).filter(b => b.name !== skip));

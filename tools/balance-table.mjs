@@ -30,14 +30,14 @@ checkRules(D, C, ops); // balance.md section 3: one indicator a rule, named by i
 // D-1062 (the fourth audit: the old peg check plugged T back into the equation it was solved from): the peg checked on the ENGINE, from the
 // params as written (the ops; else today's params) through the engine's formulas: W = (1 + wpPerLevel (L - 1)) x (1 + the effTarget row at
 // L) (a thrall and a merc alike, D-1060), a merc's wage round(wagePerW x base WP) gold (roster wage(); a thrall's 0), the housing and the
-// masters as the engine reads them. A thrall's upkeep is THRALL_UPKEEP_SHARE x a merc's (U + w), U the row's Morale goods a merc (the engine
-// holds no upkeep number). The designer's peg's consequence (D-1061): 1 master + k thralls net 4/3 of what mercs net a point of manpower.
+// masters as the engine reads them. D-1103 point 1269: the thrall share z is derived from company parity (derive.mjs thralls), which counts
+// k thralls a master at the row with the Torture Chamber's toggles on; this checks the engine gives a master those k thralls (Control /
+// Defiance) and holds the derived z (morale.thrallWeight). Replaces D-1061's 4/3 group check (the fixed 3/4 peg's consequence).
 { const W = path => { const o = ops.find(x => x.path === path); return o ? o.value : path.split('.').reduce((a, k) => a?.[k], C.P); };
   // D-1063, D-1065: read through Control and Defiance as the engine runs them. Control = controlPerWp x a master's WP at the Torture
   // Chamber's Effectiveness; a thrall's Defiance = captives.defiance[its level]. The row's E holds its toggles' net (tog), so the Chamber
   // runs at E - tog with its toggles off and at E - tog + toggleShown x tog with them on, drawing base x tog in goods, which Control nets out (D-1069) (the E-0378 audit:
-  // the old check read a Chamber at E, a state the engine never reaches). The peg holds with the toggles on: the group nets at least 4/3
-  // of the mercs a point of manpower (exactly 4/3 where tog is 0).
+  // the old check read a Chamber at E, a state the engine never reaches).
   const inc = W('base.wpPerLevel'), e = W('contracts.effTarget'), wpw = W('roster.wagePerW'), k = W('captives.controlPerWp'), dfy = W('captives.defiance'), shown = W('base.toggleShown'), h = C.P.base.thrallHousing;
   // the Chamber's toggles' net at the row from the WRITTEN toggle sizes (E-0378 re-audit): one a tier from T2, each at the row's tier's step
   // (Lv 11: one at the T2 step; Lv 16: two at the T3 step; Lv 21: three at the T4 step), linear between the peaks as the row's toggles
@@ -45,13 +45,14 @@ checkRules(D, C, ops); // balance.md section 3: one indicator a rule, named by i
   const togW = L => { const ks = Object.keys(togAt).map(Number); const j = ks.findIndex(l => l >= L); return j <= 0 ? togAt[ks[Math.max(0, j)]] : togAt[ks[j - 1]] + ((togAt[ks[j]] - togAt[ks[j - 1]]) * (L - ks[j - 1])) / (ks[j] - ks[j - 1]); };
   for (const L of [11, 16, 21]) if (Math.abs(togW(L) - D.thralls.tog[L - 1]) > 1e-9) D.indicators.push({ key: 'R37', text: `Lv ${L}: the written toggles net ${togW(L)} on the row, the table's TOGGLES ${D.thralls.tog[L - 1]}`, fix: 'TOGGLES or TOGGLE_NET' });
   const E = L => { const j = e.findIndex(([l]) => l >= L); return j < 0 ? e.at(-1)[1] : j === 0 ? e[0][1] : e[j - 1][1] + ((e[j][1] - e[j - 1][1]) * (L - e[j - 1][0])) / (e[j][0] - e[j - 1][0]); };
-  D.thralls.engine = D.rows.map(r => { const base = 1 + inc * (r.L - 1), w = Math.round(wpw * base) / T.WP_TO_GOLD, Wk = base * (1 + E(r.L)), U = r.goodsMerc + r.staffMerc, t = T.THRALL_UPKEEP_SHARE * (U + w);
+  const zW = W('morale.thrallWeight');
+  if (zW !== D.thralls.z) D.indicators.push({ key: 'R37', text: `the engine's thrall weight ${zW} is not the derived share ${D.thralls.z}`, fix: 'morale.thrallWeight (balance-apply)' });
+  D.thralls.engine = D.rows.map(r => { const base = 1 + inc * (r.L - 1), Wk = base * (1 + E(r.L));
     const tog = togW(r.L), d = dfy?.[r.L], n = d ? (k * base * (1 + E(r.L) - tog + shown * tog) - k * base * tog) / d : NaN, nOff = d ? (k * base * (1 + E(r.L) - tog)) / d : NaN;
-    const merc = Wk - U - w, group = (n * Wk - (U + w) - n * t) / (1 + n * h);
-    return { L: r.L, W: Wk, U, w, T: t, d, n, nOff, merc, group, ratio: group / merc }; });
+    return { L: r.L, W: Wk, d, n, nOff }; });
   for (const x of D.thralls.engine) {
     if (!(Math.abs(x.d - x.W) <= 0.005 + 1e-9)) D.indicators.push({ key: 'R39', text: `Lv ${x.L}: Defiance ${x.d} in the engine, not the row's Merc WP ${x.W.toFixed(2)}`, fix: 'captives.defiance (balance-apply)' });
-    else if (x.merc > 0 && Math.abs(x.group - (4 / 3) * x.merc) > 2e-3 * Math.max(1, Math.abs(x.merc))) D.indicators.push({ key: 'R37', text: `Lv ${x.L}: 1 master + ${x.n.toFixed(2)} thralls (the Chamber's toggles on, at their net) net ${x.group.toFixed(2)} WP a point of manpower in the engine, not 4/3 of the mercs' ${x.merc.toFixed(2)}`, fix: 'THRALL_UPKEEP_SHARE, thrallHousing or THRALLS_PER_MASTER' });
+    else if (x.L >= T.TIER_START[1] && Math.abs(x.n - T.THRALLS_PER_MASTER) > 0.01 * T.THRALLS_PER_MASTER) D.indicators.push({ key: 'R37', text: `Lv ${x.L}: a master handles ${x.n.toFixed(2)} thralls in the engine (the Chamber's toggles on, at their net), not the ${T.THRALLS_PER_MASTER} the thrall share's parity counts`, fix: 'captives.controlPerWp or captives.defiance' });
   } }
 const names = args.filter(a => !a.startsWith('--'));
 
