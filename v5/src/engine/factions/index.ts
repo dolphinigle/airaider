@@ -12,7 +12,7 @@ import { FACTION, FACTIONS, FACTION_OF_RACE, NO_FACTION, type FactionDef } from 
 import { RACES, raceLabel, raceWord } from '../data';
 import type { Choice, FactionsCommand, FactionsState, GameEvent, GameState, LaneReward, LaneState, Lean, Merc, Ticket } from '../types';
 import { chance, float, weighted } from '../rng';
-import { err, hash, info, tally } from '../util';
+import { err, hash, info, tally, earnGold } from '../util';
 import { difficultyOdds, dropLabel, factionOnlyRows, goldChance, grantDrops, loot, lootTable, type LootPull, type LootRow } from '../loot';
 import { newTicket, prepareUnit } from '../roster';
 import { promiseLean } from '../roster/tickets';
@@ -227,7 +227,7 @@ export function deliverReward(s: GameState, f: FactionDef, r: LaneReward, ev: Ga
     const row = P.factions.value.find(v => v.step === r.step) ?? P.factions.value[0]!;
     const pull = factionLoot(s, f.id, r.need * P.base.wpToGold, { difficulty: row.difficulty, level: row.level });
     const gold = pull.gold + grantDrops(s, pull.drops, ev);
-    s.gold += gold;
+    earnGold(s, gold);
     text = `${f.name} sends a gift (favour ${r.step}): ${[...pull.drops.map(dropLabel), ...(gold ? [`${gold} gold`] : [])].join(' + ') || 'nothing'}.`;
   } else if (r.kind === 'race' && !hasBlueprint(s, raceBlueprint(f.race))) {
     st.blueprints.push(raceBlueprint(f.race));

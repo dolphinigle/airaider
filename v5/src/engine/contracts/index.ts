@@ -14,7 +14,7 @@ import { P, stepTarget, workW } from '../params';
 import { GOODS, type SkillName } from '../data';
 import type { CaptiveOffer, Choice, ContractsCommand, ContractsState, GameEvent, GameState, LoanOffer, Merc, Offer, OfferKind, Relic, RelicOffer, SupplyOffer, DealFaction } from '../types';
 import { chance, int, pick, weighted } from '../rng';
-import { err, findMerc, hashPick, idNum, newId, round1, tally } from '../util';
+import { err, findMerc, hashPick, idNum, newId, round1, tally, earnGold } from '../util';
 import { QUEST_GIVERS } from '../data/pools';
 import { activeNodes, activeTier, workBlock, workFits, buildingEff, dropLessons, goodValue, holderOf, homeJobsOf, lessonsOf, ownGoods, resting, unlockedGoods } from '../base';
 import { worldLevel, worldSquad } from '../quest/board';
@@ -284,9 +284,9 @@ export const payWords = (o: Offer): string =>
     : o.pay ? [`${o.pay.gold} gold`, ...o.pay.drops.map(dropWords)].join(' + ') : o.kind === 'loan' ? `${o.fee} gold` : `${o.price} gold`;
 /** Pay an accepted request: its gold, then its loot to the base (a lootbox opened at once, D-1099 point 8). Returns the gold paid. */
 function payOffer(s: GameState, o: SupplyOffer | LoanOffer, ev: GameEvent[]): number {
-  if (!o.pay) { const g = o.kind === 'loan' ? o.fee : o.price; s.gold += g; return g; }
+  if (!o.pay) { const g = o.kind === 'loan' ? o.fee : o.price; earnGold(s, g); return g; }
   const gold = o.pay.gold + grantDrops(s, o.pay.drops, ev);
-  s.gold += gold;
+  earnGold(s, gold);
   return gold;
 }
 
@@ -427,7 +427,7 @@ function sellToOffer(s: GameState, o: CaptiveOffer | RelicOffer, cmd: Extract<Co
     s.roster.relics = s.roster.relics.filter(r => r.id !== x.id); // for good; D-1179: a held relic comes off its unit with it (Relic.holder is the only record)
   }
   const gold = price + (o.pay?.gold ?? 0) + grantDrops(s, o.pay?.drops ?? [], ev);
-  s.gold += gold;
+  earnGold(s, gold);
   o.status = 'done';
   const fav = payFavour(s, o.faction, `${o.client}'s ${o.kind === 'captive' ? 'captive sale' : 'relic request'}`);
   o.result = `Sold ${name} to ${o.client} for ${price} gold${pullWords(o) ? ` + ${pullWords(o)}` : ''}.${fav.length ? ` ${fav.join(' ')}` : ''}`;

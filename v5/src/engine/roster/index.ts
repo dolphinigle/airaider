@@ -22,7 +22,7 @@ import {
 import type {
   AbilityMod, BattleSkillState, Choice, GameEvent, GameState, GoneCard, Lean, Merc, Relic, RosterCommand, RosterState, SkillXpWhy, Strength, Ticket, TicketKind, Trait, WorkLine, WornEffect,
 } from '../types';
-import { allUnits, clamp, err, findUnit, hash, idNum, newId, round1, signedTenths, tally, tenths } from '../util';
+import { allUnits, clamp, err, findUnit, hash, idNum, newId, round1, signedTenths, tally, tenths, earnGold } from '../util';
 import { modFits } from '../fight/abilities';
 import { drawKind, marketPrice, newRelic, relicLine } from './relics';
 import { outsideValue, valueStar } from './value';
@@ -743,7 +743,7 @@ export function sellThing(s: GameState, kind: SellKind, id: string, ev: GameEven
     ro.thralls = ro.thralls.filter(c => c.id !== id);
   }
   if (kind === 'captive') { ro.pens = ro.pens.filter(c => c.id !== id); ro.met = ro.met.filter(c => c.id !== id); dropLessons(s, id); } // D-0428: nothing to evict (no Job, room or relic)
-  s.gold += it.price;
+  earnGold(s, it.price);
   tally(s, 'sell');
   ev.push({ t: 'sell', kind, id, gold: it.price, text: `Sold ${it.name} for ${it.price} gold (gold ${s.gold}).` });
   return true;

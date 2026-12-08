@@ -21,7 +21,7 @@ import { P, rowPay } from '../params';
 import { ALL_SKILLS, COMMON_SKILLS, GENDERS, raceWord, type SkillName } from '../data';
 import type { BrokerAsk, BrokerRequest, BrokerState, CaptiveRequest, Choice, ContractsCommand, GameEvent, GameState, Merc, RequestDifficulty } from '../types';
 import { chance, pick, shuffle } from '../rng';
-import { err, hashPick, idNum, newId, tally } from '../util';
+import { err, hashPick, idNum, newId, tally, earnGold } from '../util';
 import { activeNodes, buildingEff } from '../base';
 import { TARGET_KINDS } from '../quest/board';
 import { OBEDIENCE, baseLevel, captivePrice, goneCard, lessonWeeksAt, obedienceOf, pensOpen, pickRace, skillXpTo } from '../roster';
@@ -233,7 +233,7 @@ export function applyBrokerCommand(s: GameState, cmd: Extract<ContractsCommand, 
   s.roster.pens = s.roster.pens.filter(x => x.id !== c.id);
   s.base.lessons = (s.base.lessons ?? []).filter(l => l.student !== c.id);
   const gold = p.gold + grantDrops(s, r.pay.drops, ev);
-  s.gold += gold;
+  earnGold(s, gold);
   r.status = 'done';
   r.result = `Sold ${c.name} to ${r.client} (${requestAskText(r)}) for ${requestPayWords(r)} + ${p.rest} gold.`;
   b.taken.captive++; b.taken.gold += gold;

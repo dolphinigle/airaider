@@ -10,7 +10,7 @@
 import { P } from '../params';
 import type { GameEvent, GameState, RungPaid } from '../types';
 import { newTicket, pensOpen, prepareUnit, prizeRelic, promiseLean, pushFind, starNum, ticketShown } from '../roster';
-import { hash, tally } from '../util';
+import { hash, tally, earnGold } from '../util';
 import { giveItem, inventoryOpen, isOrb, itemLabel, withSkill } from '../inventory';
 import { parseItem } from '../loot/table';
 import { seedRng } from '../rng';
@@ -179,7 +179,7 @@ function claimBoxes(s: GameState, ev: GameEvent[], lines: string[], old: boolean
     const text = `Prestige ${b.at} reached: ${b.text}, opened.`;
     lines.push(text);
     ev.push({ t: 'prestige', held: p.held, inUse: 0, milestone: true, text });
-    s.gold += grantDrops(s, [{ kind: 'box', box, value: b.worth, tier: Math.max(0, Math.round((b.star - 1) * 2) + 1) }], ev);
+    earnGold(s, grantDrops(s, [{ kind: 'box', box, value: b.worth, tier: Math.max(0, Math.round((b.star - 1) * 2) + 1) }], ev));
   }
 }
 export interface RungView { at: number; reward: string; left: number; prize: boolean; manpower: number; limit: number } // D-0815: what it adds to the manpower limit, and the limit after it
@@ -216,10 +216,10 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
     if (r.kind === 'box') {
       // D-1099 points 8, 25: opened on the spot, its contents to the base, its gold paid
       const box = openBox(s, r.star, r.worth ?? 0, { level: medianLevel(s), from: 'prestige' });
-      s.gold += grantDrops(s, [{ kind: 'box', box, value: r.worth ?? 0, tier: Math.max(0, Math.round((r.star - 1) * 2) + 1) }], ev);
+      earnGold(s, grantDrops(s, [{ kind: 'box', box, value: r.worth ?? 0, tier: Math.max(0, Math.round((r.star - 1) * 2) + 1) }], ev));
       paid.detail = 'opened at once';
     } else if (r.kind === 'gold') {
-      s.gold += r.amount; // D-1103 point 333
+      earnGold(s, r.amount); // D-1103 point 333
       paid.detail = 'added to your gold';
     } else if (r.kind === 'item') {
       giveItem(s, r.item!);

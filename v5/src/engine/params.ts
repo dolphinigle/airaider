@@ -7,7 +7,7 @@
 export const P = {
   // ------------------------------------------------------------ the opening (loop.md "The opening", D-0309; balance.md "Starting state")
   start: {
-    gold: 200, // D-1103 point 929 (the designer: "increase the starting gold by around 50 gold, to account that now we have to excavate rooms to build them"; was 150); TEMPORARY (D-1103 point 623): the playtest's quick fix, the cushion for the stall after the Market (the paper writes 115); // balance-numbers.md "simulation": the lowest point of T1's gold on the opening simulation (D-1144, R118; the reward check booked passed, R101); was 260
+    gold: 200, // the designer's (D-1103 point 1277: "current starting rss feels fine"; point 929's 150 + 50 for the rooms to excavate)
     // D-0452: one tier-1 ration good per basic need (data RATION_GOOD), a clock that runs down on purpose. Placeholders for the balancer
     // (BT-005, BT-006): a ration is P.morale.basketQ (0.15) a merc a week, so the 3 starters draw 0.45 of each a week: vegetables and
     // water about 4 weeks (they run out first: mercs leave over them), herbs and linen about 7; wood is the 6 WP build wood
@@ -22,7 +22,7 @@ export const P = {
     // rations); wood (the builds) and herbs (the wounded) stay
     // D-1136 PLACEHOLDER (the paper pass re-derives the opening): every T1 cost now pays half its WP in clay (Yard, Halls) or stone (Works),
     // which no starting building makes; each starts at half of wood's row so the first purchases can be paid
-    stock: { vegetables: 34, water: 24, wood: 32, herbs: 0, linen: 0, clay: 8 } as Record<string, number>, // D-1103 point 977: the same WP in the consumption units (a T1 unit 0.379 WP; was 13 / 9 / 12 / 3 at 1 WP); TEMPORARY (D-1103 point 623, the designer: "yes apply now"): the quick fix for the playtest, the simulation's draw until the Market stands (week 7), gold the cushion after; to be derived after the playtest (the paper writes { vegetables: 3.48, water: 2.91, wood: 10, clay: 2.82 }) // balance-numbers.md "simulation": each basic good's and T1 building material's lowest point over T1 on the opening simulation, every biome, a fixed point from the written stock (D-1144, R118, R24-R26)
+    stock: { vegetables: 35, water: 25, wood: 30, herbs: 0, linen: 0, clay: 10 } as Record<string, number>, // the designer's (D-1103 point 1277: "i think current starting rss feels fine. just need to round them to a good number"; was 34 / 24 / 32 / 8, D-1103 point 977's units of point 623's quick fix)
     starters: 3,             // D-0298: 3 starter mercs
     // D-0464 item 6, D-0466: the player's character (first in the roster) rolls with a Guaranteed 4★ combat skill lean (was a 4★ unit);
     // the other starters are plain recruits (no leans). D-0561 item 3: the lean's class is Melee, Ranged or Magic, never Spirit (D-0556 item 12)
@@ -605,6 +605,7 @@ export const P = {
     // (summed, at most that). The paper counts half of bonusEff on every Prestige worker (derive.mjs keyRow).
     bonusEff: 0.3,
     bonusPairEff: 0.6,
+    bonusGold: 381700, // balance-numbers.md "prestige": the Port's X, the gold the paper's company takes in by Lv 21 (quest gold and side incomes; D-1103 point 1279)
     bonusLevel: 25,          // D-1103 point 1189: the Tournament Grounds's average level at its whole bonus, past the reachable (20 the soft cap, 22 reasonable)
     // D-0813, D-0815: the overall manpower limit (mercs + base.thrallHousing x thralls) = base + the manpower of every ladder rung paid
     // (ladder.rungs; never falls). `base` is the limit before any rung, the balancer's with the rungs (the key table's Lv 1 manpower is 3;

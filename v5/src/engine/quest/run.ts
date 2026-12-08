@@ -5,7 +5,7 @@ import { P } from '../params';
 import { chance } from '../rng';
 import { isBattleSkill, type SkillName } from '../data';
 import type { Drop, FightResult, GameEvent, GameState, Merc, NodeFacts, Quest, Run, Ticket } from '../types';
-import { clamp, clone, findUnit, tally } from '../util';
+import { clamp, clone, findUnit, tally, earnGold } from '../util';
 import { buffed, fightInput, fightLine, healMostHurt, healShare, makeFoes, questMaxHp, runFight, softens, startHp } from '../fight';
 import { atHome, checkStakeText, hazardOf, placeText, questDrops, roomName } from './board';
 import { HAZARD_WORD } from '../data/checks';
@@ -330,7 +330,7 @@ export function bankRun(s: GameState, ev: GameEvent[]): void {
   const cha = goldMult(living(s, run)), omens = run.quest.goldMult ?? 1, paid = Math.round(run.banked.gold * cha * omens);
   run.paid = paid;
   run.payout = { cha, omens };
-  s.gold += paid;
+  earnGold(s, paid);
   for (const [g, n] of Object.entries(run.banked.goods)) s.stock[g] = (s.stock[g] ?? 0) + n;
   s.roster.tickets.push(...run.banked.tickets);
   for (const t of run.banked.tickets) prepareUnit(s, t); // D-0721: rolled at departure already; nothing new

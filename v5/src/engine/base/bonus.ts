@@ -12,6 +12,7 @@ import { favour } from '../factions';
 import { manpowerAt, rungAt } from './ladder';
 import { prestigeInUse, relicsInUse } from './rules';
 import { valueStar } from '../roster/value';
+import { ALL_SKILLS } from '../data/content';
 
 export interface BonusRead { share: number; eff: number; words: string; now: string }
 
@@ -31,6 +32,7 @@ export const BONUS_WORDS: Record<string, string> = {
   Library: 'the Prestige spent', Garden: 'the kinds of goods made this week', 'Guild Hall': 'the mercs in the company',
   Colosseum: 'the thralls in the company', Museum: 'the Value stars of the relics held', Salon: 'favour with the factions',
   Zoo: "the company's Morale (or its thralls' Terror, if higher)", 'Tournament Grounds': "the company's average level",
+  Armory: 'the skills a merc or thrall holds at 5★', Port: 'the gold earned over the game',
 };
 
 /** The Guild Hall's and the Colosseum's yardstick (point 1262): the end's manpower, or the roster's whole manpower when that is more. */
@@ -71,6 +73,16 @@ export function uniqueBonus(s: GameState, name: string): BonusRead | null {
       // reasonably achieve. 23 is pushing it. 24 is basicaly impsosible")
       const a = avg([...s.roster.mercs, ...s.roster.thralls].map(m => m.level)), cap = P.prestige.bonusLevel;
       share = a / cap; now = `average level ${r1(a)} of ${cap}`; break;
+    }
+    case 'Armory': { // D-1103 point 1279 (the designer: "number of skills whom you have a merc/thrall with a 5* on that skill"): of every skill
+      const units = [...s.roster.mercs, ...s.roster.thralls], n = ALL_SKILLS.filter(k => units.some(u => (u.skills[k]?.star ?? 0) >= 5)).length;
+      share = n / ALL_SKILLS.length; now = `${n} of ${ALL_SKILLS.length} skills at 5★`; break;
+    }
+    case 'Port': { // D-1103 point 1279 (the designer: "TOTAL gold acquired throughout the game (capped, compute the expected gold you get by time you
+      // reach T21 as X. when you reach X, you should get 90% of the efficiency. should follow a log distribution or something that makes it
+      // impossible to reach 100%)"): 1 - 10^(-earned / X), X the paper's gold coming in by Lv 21 (P.prestige.bonusGold): 90% at X, 99% at 2X
+      const g = s.goldEarned ?? 0, X = P.prestige.bonusGold;
+      share = 1 - Math.pow(10, -g / X); now = `${Math.round(g).toLocaleString('en-US')} gold earned (90% at ${X.toLocaleString('en-US')})`; break;
     }
   }
   share = Math.max(0, Math.min(1, share));

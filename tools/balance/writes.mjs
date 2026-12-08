@@ -13,8 +13,8 @@ export function writes(D, C) {
 
   const ops = [
     // ---- the opening
-    { path: 'start.gold', value: D.start.gold, cite: `${doc('simulation')}: the lowest point of T1's gold on the opening simulation (D-1144, R118; the reward check booked passed, R101)` },
-    { path: 'start.stock', value: D.start.stock, cite: `${doc('simulation')}: each basic good's and T1 building material's lowest point over T1 on the opening simulation, every biome, a fixed point from the written stock (D-1144, R118, R24-R26)` },
+    // start.gold and start.stock are the designer's since D-1103 point 1277 ("current starting rss feels fine. just need to round them to a
+    // good number"): the paper's opening simulation still derives its own (shown, R118), never written
     // ---- base: work, mods, prices
     { path: 'base.seedUnits', value: Math.round(T.SEED_WP / D.goods[P0.base.seedGoods[0]].value), cite: `${doc('goods')}: a seeded yield upgrade costs SEED_WP (${T.SEED_WP}, D-0305, D-0308's 3 units of a 1 WP gathered good) of its good, in its units (a gathered unit is X1, R79; D-1103 point 977), whole units` },
     { path: 'base.wpPerLevel', value: T.INCREMENT, cite: `${doc('key-table')}: base WP = 1 + INCREMENT x (skill - 1), the key table's increment (D-1051)` },
@@ -81,6 +81,7 @@ export function writes(D, C) {
     { path: 'quest.squadManpower', value: T.SQUAD_MANPOWER, cite: `${doc('key-table')}: the easy squad is 2 for good once the company's manpower in use reaches this (SQUAD_MANPOWER, D-1103 point 925; medium and harder ask 3, D-1105)` },
     // D-1103 point 1164: the office's second offer is its own upgrade (Second Offer, special, tier 2; the engine's boardSize adds it), so the
     // tier's base offers are OFFERS less the offer upgrades open by then, read from the content (was OFFERS whole: it wrote 2 from T2)
+    { path: 'prestige.bonusGold', value: D.prestige.bonusGold, cite: `${doc('prestige')}: the Port's X, the gold the table's company takes in by Lv 21 (each level's quest gold and side incomes x its weeks; D-1103 point 1279)` },
     { path: 'hold.entranceRungs', value: D.prestige.entranceRungs, cite: `${doc('prestige')}: D-1103 point 895: the Entrance's art steps, the first rung priced at or over the Prestige held at T2's, T3's and T4's first rows, T4's half boundary and Lv 21` },
     { path: 'contracts.byTier', value: P0.contracts.byTier.map((r, i) => ({ ...r, offers: T.OFFERS[i] - (C.buildings.find(b => b.name === 'Contracts Office')?.nodes ?? []).filter(n => /Offer$/.test(n.label ?? '') && n.kind === 'special' && n.tier <= i + 1).length })), cite: `${doc('office')}: offers a week by tier (OFFERS) less the office's offer upgrades (D-1103 point 1164: Second Offer at T2); the kinds and goods tiers are the design's (D-0644, D-1055)` },
     { path: 'items.tierStep', value: T.STEPS[6], cite: `${doc('effectiveness')}: the Arsenal's E = 1 + a tier step each (STEPS, the derivation's ARSENAL_E; D-1055)` },

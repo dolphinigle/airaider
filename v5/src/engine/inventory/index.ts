@@ -15,7 +15,7 @@ import {
   isBattleSkill, raceLabel, type Attr, type BattleSkill, type SkillName,
 } from '../data';
 import type { Choice, GameEvent, GameState, InventoryCommand, InventoryState, Item, ItemTarget, Lean, Merc, Relic, Stack, Strength, Ticket } from '../types';
-import { err, hash, idNum, signedTenths, tally, tenths } from '../util';
+import { err, hash, idNum, signedTenths, tally, tenths, earnGold } from '../util';
 import {
   STAR_NUM, STRENGTH_WORD, injuryFee, injuryLabel, injuryTenths, attackOf, attackSkill, attrTenths, bestSkill, curveText, fightingSkill, mainSkill, gainSkillXp, improvisedAttack, leanText, maxHp, minStar, pickRace,
   rollBattleSkill, rollCurve, sortLeans, styleTrait, ticketShown, unitTicketStar, xpBar, syncLevel,
@@ -503,7 +503,7 @@ function sellItem(s: GameState, key: string, ev: GameEvent[]): void {
   const gold = itemSellGold(it), name = itemName(it), v = inv(s);
   it.n--;
   v.stacks = v.stacks.filter(x => x.n > 0);
-  s.gold += gold;
+  earnGold(s, gold);
   tally(s, 'sell');
   ev.push({ t: 'itemSold', key, item: name, gold, text: `Sold ${name} for ${gold} gold (gold ${s.gold}).` });
   if (!stackOf(s, key) && s.screen.name === 'inventory') delete s.screen.id; // the last of a stack: back to the list

@@ -47,6 +47,7 @@ export interface GameState {
   phase: WeekPhase;
   screen: Screen;
   gold: number;            // may go below 0: wages are paid into debt (D-0298)
+  goldEarned?: number;     // D-1103 point 1279: every gold the company has taken in over the game (util earnGold), the Port's bonus
   stock: Stock;            // goods on hand (decimals; no cap, no spoilage, D-0301)
   base: BaseState;         // buildings, research, Prestige, access (base.ts)
   roster: RosterState;     // mercs, thralls, Unknowns, relics (roster.ts)

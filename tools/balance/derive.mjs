@@ -881,6 +881,9 @@ function deriveOnce(C) {
   pr.purchase = pr.purchaseRaw.map(x => Math.max(1, Math.floor(x))); // whole Prestige (rounded down, so the held at the peak covers the tier's holds); 1 the least (D-1061)
   pr.purchase.forEach((x, i) => { if (pr.purchaseRaw[i] < 0.5) bad('R40', `a T${i + 1} purchase would hold ${r2(pr.purchaseRaw[i])} Prestige`, 'PRESTIGE_STAFF or BOUGHT'); });
   pr.purchase.forEach((x, i) => { if (i && x <= pr.purchase[i - 1]) bad('R40', `a T${i + 1} purchase holds ${x} Prestige, not more than a T${i} one`, 'PRESTIGE_STAFF'); });
+  // D-1103 point 1279: the Port's bonus reads the gold earned over the game, 90% at X = the gold the table's company takes in by Lv 21 (the
+  // quest's gold and the side incomes, a week of each level's row x its weeks), to the hundred
+  pr.bonusGold = Math.round(sum(rows.filter(r => r.L < T.MAX_LEVEL).map(r => D.weeks[r.L - 1] * r.goldIn * T.WP_TO_GOLD)) / 100) * 100;
   pr.buildingMax = Math.round(T.POINTS_PER_WP * BASE(T.MAX_LEVEL) * (1 + EFF(T.MAX_LEVEL) + lerp(T.TOGGLES, T.MAX_LEVEL)));
   pr.rungs = [];
   { // a rung every RUNG_WEEKS on the table's timeline, to the week the last level is reached; the engine repeats the last row for ever,

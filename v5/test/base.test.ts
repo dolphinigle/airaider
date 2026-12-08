@@ -1,4 +1,6 @@
 // The base system against the Build checklists of docs/design/base.md (B#) and prestige.md (P#).
+import { ALL_SKILLS } from '../src/engine/data/content';
+import { earnGold } from '../src/engine/util';
 import { toBoard } from './board';
 import balanceJson from '../src/engine/data/balance.json';
 import { describe, expect, it } from 'vitest';
@@ -860,7 +862,19 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     const gh2 = uniqueBonus(big, 'Guild Hall')!, co2 = uniqueBonus(big, 'Colosseum')!;
     expect(gh2.eff + co2.eff).toBeLessThanOrEqual(P.prestige.bonusPairEff + 1e-9);
     expect(gh2.eff + co2.eff).toBeCloseTo(P.prestige.bonusPairEff, 9); // a full roster gets the whole pair
-    for (const name of ['Library', 'Garden', 'Guild Hall', 'Colosseum', 'Museum', 'Salon', 'Zoo', 'Tournament Grounds']) expect(uniqueBonus(s, name), name).not.toBeNull();
+    for (const name of ['Library', 'Garden', 'Guild Hall', 'Colosseum', 'Museum', 'Salon', 'Zoo', 'Tournament Grounds', 'Armory', 'Port']) expect(uniqueBonus(s, name), name).not.toBeNull();
+    // D-1103 point 1279: the Armory reads the skills held at 5★, of every skill; the Port the gold earned, 1 - 10^(-earned / X): 90% at X, never 100%
+    const five = clone(s), m5 = five.roster.mercs[0]!;
+    for (const k of Object.keys(m5.skills) as (keyof typeof m5.skills)[]) m5.skills[k]!.star = 1;
+    expect(uniqueBonus(five, 'Armory')!.share).toBe(0);
+    m5.skills.Melee = { star: 5, level: 1, xp: 0 }; m5.skills.Lore = { star: 5, level: 1, xp: 0 };
+    expect(uniqueBonus(five, 'Armory')!.share).toBeCloseTo(2 / ALL_SKILLS.length, 9);
+    const port = clone(s); port.goldEarned = 0;
+    expect(uniqueBonus(port, 'Port')!.share).toBe(0);
+    port.goldEarned = P.prestige.bonusGold; expect(uniqueBonus(port, 'Port')!.share).toBeCloseTo(0.9, 9);
+    port.goldEarned = 10 * P.prestige.bonusGold; expect(uniqueBonus(port, 'Port')!.share).toBeLessThan(1);
+    const g0 = port.goldEarned; earnGold(port, 50); earnGold(port, -20);
+    expect(port.goldEarned).toBe(g0 + 50); // spending never counts
   });
   it('P23 (D-0606): buying an upgrade changes Prestige held by nothing; P25 (D-1103 point 1260; was a star each, D-1179): a held relic adds no Prestige', () => {
     // the relics' source only: a Prestige building's share moves with its own dimming

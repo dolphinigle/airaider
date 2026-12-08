@@ -2,6 +2,14 @@
 
 import type { Choice, Command, GameEvent, GameState, Merc, TallyKey } from './types';
 
+/** D-1103 point 1279: gold coming in (a quest's pay, an offer or request paid, a sale, a box's gold, a faction's step): added to the purse and
+ *  to the game's running total (s.goldEarned, the Port's bonus). Returns the gold. */
+export function earnGold(s: GameState, gold: number): number {
+  s.gold += gold;
+  if (gold > 0) s.goldEarned = (s.goldEarned ?? 0) + gold;
+  return gold;
+}
+
 /** A deep copy that is exactly JSON.parse(JSON.stringify(x)) for the plain data a state holds (undefined fields dropped, undefined
  *  in arrays → null, NaN/±Infinity → null, -0 → 0, keys in the same order), walked directly: the bench's top cost was the JSON round trip. */
 export const clone = <T>(x: T): T => jsonCopy(x) as T;
