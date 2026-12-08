@@ -17,33 +17,28 @@ export const Skull = ({ on }: { on: boolean }) => <svg className={`qb-skull${on 
 export const Seat = () => <span className="qb-seat" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" /></svg></span>;
 
 /** D-1103 point 1199 (E-0469 direction A, "wax seal"): one parchment for every quest and side quest. A faction's request carries a ribbon in its
- *  banner's colours with its name (white words with the black outline) and its wax seal pressed on the ribbon's right end; company work is the plain sheet with a brass tack.
- *  The ribbon's fill is the banner's darker colour (the Woods' white field would hide it), its edges the other. */
-const lum = (hex: string): number => { const n = parseInt(hex.slice(1), 16); return (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255; };
-export const ribbonColours = (f: FactionDef): [string, string] => (lum(f.banner[0]) > 0.8 ? [f.banner[1], f.banner[0]] : [f.banner[0], f.banner[1]]);
+ *  colours with its name (white words with the black outline) and its wax seal pressed on the ribbon's right end; company work is the plain sheet with a brass tack.
+ *  The ribbon fills with the scheme's main colour and is edged with its accent (point 1261; the Woods' white field would hide it). */
+/** D-1103 point 1261: a faction's colours as the CSS reads them, all from its scheme (FactionDef.colors): --f0 main, --f1 accent, --fp its light ground, --fi the ink on it. */
+export const factionVars = (f: FactionDef): CSSProperties => ({ '--f0': f.colors.main, '--f1': f.colors.accent, '--fp': f.colors.light, '--fi': f.colors.ink } as CSSProperties);
 export const FactionRibbon = ({ d, tipLines }: { d: DealFaction; tipLines?: string[] }) => {
   const f = factionOf(d);
   if (!f) return null;
-  const [fill, edge] = ribbonColours(f);
-  return <span className="qb-fribbon" data-testid="faction-band" data-faction={f.id} style={{ '--f0': fill, '--f1': edge } as CSSProperties} {...tip(tipLines ?? [f.name, `banner: ${f.mark}`])}>
+  return <span className="qb-fribbon" data-testid="faction-band" data-faction={f.id} style={factionVars(f)} {...tip(tipLines ?? [f.name, `banner: ${f.mark}`])}>
     <b data-testid="faction-name">{f.name}</b><img className="qb-wax" src={`img/factions/seal-${f.id}.webp`} alt="" aria-hidden="true" draggable={false} /></span>;
 };
 /** D-1103 point 1245 (the designer: "the faction quests are still not very visible. should make the background color for the quest change too from
- *  yellow to their colors"): a faction's poster's paper and frame in its ribbon's colours (board.css .qb-poster.fac); none for company work. */
+ *  yellow to their colors"): a faction's poster's paper and frame in its scheme (board.css .qb-poster.fac); none for company work. */
 export const factionPaper = (d: DealFaction | undefined): CSSProperties | undefined => {
   const f = d ? factionOf(d) : undefined;
-  if (!f) return undefined;
-  const [fill, edge] = ribbonColours(f);
-  return { '--f0': fill, '--f1': edge } as CSSProperties;
+  return f ? factionVars(f) : undefined;
 };
 /** D-1103 point 1255 (the designer: "the background should be a lighter version or something??? not exactly the same color?? ... or make it black
- *  with white text is fine too"): a faction whose ribbon is near-black and grey (the Dragon Throne, the Orc Horde) sends its work on dark paper, a
- *  shade lighter than its ribbon, in light ink (board.css .qb-poster.fac.dark); a tint of that black would be a muddy grey. */
+ *  with white text is fine too"): a faction whose scheme has a dark ground (the Dragon Throne, the Orc Horde) gets the light-ink rules (board.css .qb-poster.fac.dark). */
+const LIGHT_INK = (hex: string): boolean => { const n = parseInt(hex.slice(1), 16); return (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255 > 0.6; };
 export const factionDark = (d: DealFaction | undefined): boolean => {
   const f = d ? factionOf(d) : undefined;
-  if (!f) return false;
-  const hex = ribbonColours(f)[0], n = parseInt(hex.slice(1), 16), ch = [n >> 16, (n >> 8) & 255, n & 255];
-  return lum(hex) < 0.25 && Math.max(...ch) - Math.min(...ch) < 40;
+  return !!f && LIGHT_INK(f.colors.ink);
 };
 export const Tack = () => <img className="qb-tack" src="img/factions/tack.webp" alt="" aria-hidden="true" draggable={false} />;
 

@@ -7,7 +7,7 @@
 import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
 import { AUTO_NODE, AUTO_WHAT, RESOURCE_GLYPH, autoLevel, autoNodeCost, autoNodeName, autoNodeReady, autoOn, stepName, buildingFlows, previewWeek, stockView, tileView, tileWaste, type TileCell, type TileGood, type TilePick, type TileView } from '../../engine/index';
-import { goodBg, goodImg, mercImg, mercPlay, tileImg } from '../look';
+import { factionOfGood, goodBg, goodImg, mercImg, mercPlay, tileImg } from '../look';
 import { Frames } from '../ui';
 import { GoodIcon } from '../GoodIcon';
 import { Chip, Gauge, Panel, Popover, Stepper, num, tip } from '../kit';
@@ -39,11 +39,13 @@ function Tile({ s, b, c, v, auto, onPick }: { s: GameState; b: BuildingState; c:
   const top = tileImg(b.name, key), flat = !top ? goodImg(c.good ?? 'empty') : null;
   const shade = c.state === 'part' || c.state === 'target' || c.state === 'idle'; // designer: "no hands" greys like a part-worked tile's unworked part
   const ghost = c.state === 'idle' && v.away[0];
+  const fac = c.good ? factionOfGood(c.good) : undefined; // D-1103 point 1261: an Embassy tile framed in its faction's main colour
   const look = top ? { backgroundImage: `url(${top})` } : { backgroundImage: `url(${flat})`, backgroundColor: c.good ? goodBg(c.good) : undefined };
   return (
     <button type="button" className={`${cellClass(c)}${top ? '' : ' flat'}`} data-testid="tile" data-state={c.state} style={look}
       {...tip([...c.tip, c.workers.length ? `work: ${c.workers.map(id => allUnits(s).find(u => u.id === id)?.name ?? id).join(', ')}` : null, auto ? 'On Auto: the planner paints it (switch to Manual to paint)' : 'Tap to paint'])} onClick={e => onPick(e.currentTarget)}>
       {!c.good && <span className="tl-plus" aria-hidden="true">+</span>}
+      {fac && <span className="tl-fac" style={{ borderColor: fac.colors.main }} aria-hidden="true" />}
       {shade && <span className="tl-shade" style={{ width: pct(1 - c.share) }} />}
       {top && c.good && <span className="tl-chip" style={{ background: goodBg(c.good) }}><GoodIcon good={c.good} /></span>}
       {shade && c.state !== 'idle' && <span className="tl-pct">{pct(c.share)}</span>}

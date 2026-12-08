@@ -202,11 +202,11 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 .qb-poster.fac .qb-ribbon { right: 76px; } /* the War Room's target mark clears the seal */
 .qb-poster.fac .qb-fac { color: #4a3920; }
 /* D-1103 point 1245: a faction's poster: its paper tinted with the ribbon's fill and its frame in it, so the request stands out from the yellow sheets */
-.qb-poster.fac { --paper: color-mix(in srgb, var(--f0) 30%, #f4e7c9); border-color: var(--f0); background-image: linear-gradient(color-mix(in srgb, var(--f1) 14%, transparent), transparent 60%); }
+.qb-poster.fac { --paper: var(--fp); /* point 1261: the faction's own ground */ border-color: var(--f0); background-image: linear-gradient(color-mix(in srgb, var(--f1) 14%, transparent), transparent 60%); }
 .qb-poster.fac.deadly, .qb-poster.fac.nightmare { border-color: var(--bad); }
 /* D-1103 point 1255: a near-black faction (the Dragon Throne, the Orc Horde): dark paper a shade lighter than its ribbon, light ink, the frame in
    its second colour (the Throne's ember, the Horde's tusk), so the two blacks differ; chips and stakes keep their own light fills */
-.qb-poster.fac.dark { --paper: color-mix(in srgb, var(--f0) 74%, #fff); --ink2: #d6c9ad; color: #f6ead0; border-color: var(--f1);
+.qb-poster.fac.dark { --ink2: #d6c9ad; color: var(--fi); border-color: var(--f1);
   background-image: linear-gradient(color-mix(in srgb, var(--f1) 22%, transparent), transparent 60%); }
 .qb-poster.fac.dark :is(.qb-title, .qb-fac, .qb-fac b, .qb-gold, .qb-dgold, .qb-lname, .qb-skind, .qb-swho, .qb-seal-in b) { color: #fffaf0; }
 .qb-poster.fac.dark :is(.qb-hook, .qb-conds) { color: #d6c9ad; }
@@ -503,6 +503,6 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 .qb-dlv { margin-left: 6px; padding-left: 6px; border-left: 1px solid currentColor; }
 
 /* D-1103 point 1245: a faction's tab in its colours too */
-.qb-qtab.fac { background: color-mix(in srgb, var(--f0) 30%, #f4e7c9); border-color: var(--f0); }
-.qb-qtab.fac.dark { background: color-mix(in srgb, var(--f0) 74%, #fff); border-color: var(--f1); color: #fffaf0; }
+.qb-qtab.fac { background: var(--fp); border-color: var(--f0); }
+.qb-qtab.fac.dark { border-color: var(--f1); color: var(--fi); }
 .qb-qtab.fac.dark :is(.qb-qtitle, .qb-qgold, .qb-qplace, .qb-qstays) { color: #fffaf0; }

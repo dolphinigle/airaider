@@ -10,6 +10,8 @@ import ledgerJson from './ledger.json';
 /** A faction's loot lean (point 411): one of the six plain loot rows, XP items, Items, or none (null). */
 export type LootLean = 'Gold' | 'Goods' | 'Recruit ticket' | 'Captive ticket' | 'Relic ticket' | 'Lootbox' | 'XP items' | 'Items' | null;
 
+/** A faction's colour scheme (FactionDef.colors). */
+export interface FactionColors { main: string; accent: string; light: string; ink: string }
 export interface FactionDef {
   id: string;              // short stable id (choice ids use the faction's place in FACTIONS)
   name: string;
@@ -23,6 +25,11 @@ export interface FactionDef {
   line: string;            // a sample work offer in its voice
   banner: [string, string]; // its banner's two colours (point 414: the real game draws the flag; the prototype a code-drawn stand-in)
   mark: string;            // the banner's mark in words
+  /** D-1103 point 1261 (the designer: "add color scheme to each faction -- so we can make them consistent for quest color, and tile color in
+   *  embassy, etc"): the one source of a faction's colours away from its flag. `main` fills (a poster's ribbon, the map's tint), `accent`
+   *  edges it (the ribbon's rules, a poster's frame), `light` is its ground (a poster's paper, a quest tab, its Embassy tile and chips),
+   *  `ink` the text on that ground (light on the two dark grounds). */
+  colors: FactionColors;
   lean: LootLean;
   skills: string[];        // its favoured skills: its own specific raises and Skill XP (the item lean, point 411)
   traits: string[];
@@ -50,6 +57,7 @@ const ROWS: readonly Omit<FactionDef, 'goods'>[] = [
     voice: 'Short and blunt. The job, the danger, the pay; nothing else.',
     line: 'Jarl Hrolf sends me. Raiders at the east pass. Bring blades. Silver when it is done.',
     banner: ['#4a5560', '#f1f1ec'], mark: 'crossed white axes on slate',
+    colors: { main: '#4a5560', accent: '#f1f1ec', light: '#d3d9df', ink: '#2a1c08' },
     lean: 'Recruit ticket', skills: ['Melee', 'Leadership', 'Animal Handling'], traits: ['Tough', 'Brave'],
     backgrounds: ['Soldier', 'Officer', 'Sailor'], styles: ['Rustic'],
     goodsFrom: ['Pasture'],
@@ -61,6 +69,7 @@ const ROWS: readonly Omit<FactionDef, 'goods'>[] = [
     voice: 'Formal and grand, in the King’s own voice: "hereby", "His Majesty", titles in full.',
     line: 'By royal decree of His Majesty King Aldric the Second: the company is hereby called upon to clear the bandits from the King’s road. A fitting reward shall be paid upon completion. Sealed this day at the royal castle.',
     banner: ['#1f3a5f', '#d9b44a'], mark: 'a gold lion on blue',
+    colors: { main: '#1f3a5f', accent: '#d9b44a', light: '#c9d6e8', ink: '#2a1c08' },
     lean: 'Gold', skills: ['Negotiation', 'Tailoring'], traits: ['Gregarious', 'Honest'],
     backgrounds: ['Merchant', 'Noble', 'Knight'], styles: ['Medieval'],
     goodsFrom: ['Tailor'],
@@ -72,6 +81,7 @@ const ROWS: readonly Omit<FactionDef, 'goods'>[] = [
     voice: 'Very polite and indirect. Greets at length, praises the reader, asks humbly.',
     line: 'To the honoured captain, greetings from the imperial palace. Her Radiance the Empress has heard of your company’s skill, and wonders, humbly, whether you might look into a small trouble on the river road.',
     banner: ['#8e2a2a', '#1b1b1b'], mark: 'a paper lantern on crimson',
+    colors: { main: '#8e2a2a', accent: '#1b1b1b', light: '#ecc6c0', ink: '#2a1c08' },
     lean: 'Items', skills: ['Alchemy', 'Doctor', 'Magic'], traits: ['Clever', 'Calm'],
     backgrounds: ['Physician', 'Wizard', 'Monk'], styles: ['Japanese'],
     goodsFrom: ['Alchemy Lab', 'Apothecary', 'Mage Tower'],
@@ -83,6 +93,7 @@ const ROWS: readonly Omit<FactionDef, 'goods'>[] = [
     voice: 'A pirate captain, for fun: "ahoy", "ye", "be", loud and cheerful.',
     line: 'Ahoy, friend! There be smugglers in the north cove, and the Prince wants ’em gone. Fair pay, and a barrel of rum for yer trouble. What say ye?',
     banner: ['#d99a2b', '#1f7a73'], mark: 'a sun over waves on saffron',
+    colors: { main: '#d99a2b', accent: '#1f7a73', light: '#f3d9a4', ink: '#2a1c08' },
     lean: 'Goods', skills: ['Cooking', 'Crafting'], traits: ['Diligent', 'Kind'],
     backgrounds: ['Farmer', 'Cook', 'Artisan'], styles: ['Tropical'],
     goodsFrom: ['Kitchen', 'Workshop'],
@@ -94,6 +105,7 @@ const ROWS: readonly Omit<FactionDef, 'goods'>[] = [
     voice: 'Few words, no small talk. Talks like a hunter: the prey, the place, the pack.',
     line: 'Big beast. North woods. Chieftain says you hunt with us.',
     banner: ['#7a6450', '#e8e0cc'], mark: 'a bone fang on brown-grey',
+    colors: { main: '#7a6450', accent: '#e8e0cc', light: '#ddd0bf', ink: '#2a1c08' },
     lean: null, skills: ['Survival', 'Athletics'], traits: ['Nimble', 'Patient'],
     backgrounds: ['Bandit', 'Freed Thrall', 'Witch'], styles: ['Tribal'],
     goodsFrom: ["Hunter's Lodge", 'Work Yard'],
@@ -105,6 +117,7 @@ const ROWS: readonly Omit<FactionDef, 'goods'>[] = [
     voice: 'Sly and friendly. Hints, winks, never says the whole thing out loud.',
     line: 'Psst. A little bird says a merchant’s caravan carries something it should not. Bring it to me, and nobody asks questions. Deal?',
     banner: ['#5b2a6e', '#d9b44a'], mark: 'a gold key on violet',
+    colors: { main: '#5b2a6e', accent: '#d9b44a', light: '#dccbe6', ink: '#2a1c08' },
     lean: 'Lootbox', skills: ['Roguery', 'Artistry'], traits: ['Deceitful', 'Handsome'],
     backgrounds: ['Thief', 'Entertainer', 'Assassin'], styles: ['Arabesque'],
     goodsFrom: ['Brewery', 'Atelier'],
@@ -116,6 +129,7 @@ const ROWS: readonly Omit<FactionDef, 'goods'>[] = [
     voice: 'A short prophecy in verse, like a line of an old song: two rhymed lines, no more.',
     line: 'When the moon is thin and the river black, / the barrow wakes. The fort shall put it back.',
     banner: ['#e9ece4', '#3f6b3a'], mark: 'a green leaf on white',
+    colors: { main: '#3f6b3a', accent: '#e9ece4', light: '#cfe0c8', ink: '#2a1c08' },
     lean: 'XP items', skills: ['Nature', 'Lore', 'Ranged'], traits: ['Sharp-eyed', 'Quiet'],
     backgrounds: ['Scholar', 'Shaman', 'Hunter'], styles: ['Elven'],
     goodsFrom: ['Farm', 'Scriptorium'],
@@ -127,6 +141,7 @@ const ROWS: readonly Omit<FactionDef, 'goods'>[] = [
     voice: 'Exact and dry, like a ledger. Numbers, weights and terms; no feelings.',
     line: 'Contract 4,112. Item: one blue gem, three grains, stolen. Task: recover and return. Fee: weighed in gold on delivery. For the Hoardlord.',
     banner: ['#1d1d1d', '#d9672b'], mark: 'an ember in a locked chest on black',
+    colors: { main: '#1d1d1d', accent: '#d9672b', light: '#585858', ink: '#fffaf0' },
     lean: 'Relic ticket', skills: ['Smithing', 'Spirit'], traits: ['Proud', 'Greedy'], // D-1178: the lean was the Material ticket
     backgrounds: ['Smith', 'Priest', 'Apprentice'], styles: ['Ancient'],
     goodsFrom: ['Smithy', 'Shrine'],
@@ -138,6 +153,7 @@ const ROWS: readonly Omit<FactionDef, 'goods'>[] = [
     voice: 'Crude and loud. Simple words, bad grammar, all business.',
     line: 'Oi! Warchief got a job. River village don’t pay tribute no more. Go remind ’em. Bring back anybody, I buy ’em.',
     banner: ['#2e3430', '#c0281f'], mark: 'a red tusk on iron black',
+    colors: { main: '#2e3430', accent: '#c0281f', light: '#646966', ink: '#fffaf0' },
     lean: 'Captive ticket', skills: ['Intimidation', 'Mining'], traits: ['Scarred', 'Wrathful'],
     backgrounds: ['Thug', 'Mercenary', 'Laborer'], styles: ['Martial'],
     goodsFrom: ['Mine'],

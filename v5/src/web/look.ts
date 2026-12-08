@@ -285,6 +285,9 @@ const OLD_FILE: Record<string, string> = { ore: 'iron ore', moonshine: 'spirits'
  *  its picture is the envoy's table in that faction's colours, `embassy-<faction id>.jpg`. */
 TILE_ART.Embassy = [...FACTIONS.map(f => favourKey(f)), 'empty'];
 for (const f of FACTIONS) OLD_FILE[favourKey(f)] = f.id;
+/** D-1103 point 1261: the faction whose favour a good is (an Embassy tile's good), for its colour scheme; none for any other good. */
+const FAVOUR_OF = new Map(FACTIONS.map(f => [favourKey(f), f]));
+export const factionOfGood = (good: string) => FAVOUR_OF.get(good);
 /** E-0441 (the designer, 2026-12-04: "for tiles that have multiple recipes, pls make each recipe image different"): every recipe key of a good
  *  with several recipes in its building (tiles.ts tileKey, "milk/grain") has its own picture, `<building>-<good>--<inputs>.jpg`. */
 const RECIPE_ART: Record<string, string[]> = {
@@ -312,6 +315,8 @@ export const tileImg = (building: string, key: string): string | null => {
 export const goodImg = (good: string): string => `img/goods/${(OLD_FILE[good] ?? good).replace(/ /g, '-')}.png`;
 /** A good's ground colour where its icon needs a backing (a tile's chip, a tile with no top view): a light hue from its name. Looks only. */
 export function goodBg(good: string): string {
+  const f = factionOfGood(good);
+  if (f) return f.colors.light; // D-1103 point 1261: a faction's favour (the Embassy's tiles) on its own ground
   let h = 0;
   for (const ch of good) h = (h * 31 + ch.charCodeAt(0)) % 360;
   return `hsl(${h} 42% 84%)`;

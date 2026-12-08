@@ -17,7 +17,8 @@ import type { ScreenProps } from './props';
 import './map.css';
 
 const IMG = 'img/map/world.jpg';
-const BANNER: Record<string, string> = Object.fromEntries(FACTIONS.map(f => [f.id, f.banner[0]]));
+// D-1103 point 1261: the lands' tint is the faction scheme's main colour (was the flag's first, the Woods' white)
+const BANNER: Record<string, string> = Object.fromEntries(FACTIONS.map(f => [f.id, f.colors.main]));
 const CELL_SIZE = 1 / MAP_SUBDIVISION;
 export const mid = (c: number): [number, number] => [(cellX(c) + 0.5) * CELL_SIZE, (cellY(c) + 0.5) * CELL_SIZE];
 

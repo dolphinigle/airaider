@@ -154,3 +154,5 @@
 .tl-prio.p3 { border: 2px solid var(--warn); background: var(--warn-soft); }
 .tl-abuy { justify-self: start; margin-top: 2px; font-size: 15px; }
 .tl-abuy.lock { color: var(--muted); }
+/* D-1103 point 1261: an Embassy tile's frame in its faction's main colour (look.ts factionOfGood), over the picture, under the state marks */
+.tl-fac { position: absolute; inset: 0; border: 3px solid; border-radius: inherit; pointer-events: none; }
