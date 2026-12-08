@@ -98,7 +98,7 @@ describe('D-1009: charms, the Shrine at tier 3, Talismans, Salt Lick', () => {
     expect(toggles('Museum')).toEqual([['Draping', 2, ['linen']], ['Talismans', 3, ['charms']], ['Vitrines', 4, ['glassware']]]);
     expect(toggles('Pasture').find(x => x[0] === 'Salt Lick')).toEqual(['Salt Lick', 3, ['salt']]);
   });
-  it('charms go to the Museum\'s Talismans, the Common Room\'s Fortune Telling (D-1015), spirit essence and the three Spirit charms only (R99)', () => {
+  it('charms go to the Port\'s Sailor Charms (D-1103 point 1268), the Common Room\'s Fortune Telling (D-1015), spirit essence and the three Spirit charms only (R99)', () => {
     const blessings = BATTLE_ITEMS.filter(d => d.who === 'Spirit' && d.tier === 3);
     expect(blessings.map(d => d.id)).toEqual(['withering', 'nullward', 'vigil']);
     for (const d of blessings) expect(d).toMatchObject({ who: 'Spirit', goods: ['charms'], unlock: 'Blessings' });
@@ -106,9 +106,9 @@ describe('D-1009: charms, the Shrine at tier 3, Talismans, Salt Lick', () => {
     expect(BATTLE_ITEMS.some(d => d.goods.includes('buckles'))).toBe(false);
     expect(BUILDING_NAMES_DATA.Arsenal!.specials!.Blessings).toContain('(charms)'); // D-1010: the Arsenal's lines are read off the items
     const rows = [...Object.values(LEDGER.needs), ...Object.values(LEDGER.dreads)].flat();
-    // D-1136: the default company's (DEFAULT): no need draws charms, the Museum's Talismans does; holy water is made of them
+    // D-1136: the default company's (DEFAULT): no need draws charms, the Port's Sailor Charms does (D-1103 point 1268: the Museum's Talismans became Runestone Hall); holy water is made of them
     expect(rows.filter(r => r.goods.includes('charms')).map(r => r.label)).toEqual([]);
-    expect(LEDGER.buildings.flatMap(b => b.upgrades.flatMap(u => (u.kind === 'toggle' && u.consumes.includes('charms') ? [`${b.name}:${u.name}`] : []))).sort()).toEqual(['Museum:Talismans']);
+    expect(LEDGER.buildings.flatMap(b => b.upgrades.flatMap(u => (u.kind === 'toggle' && u.consumes.includes('charms') ? [`${b.name}:${u.name}`] : []))).sort()).toEqual(['Port:Sailor Charms']);
     expect(LEDGER.goods.filter(g => g.sources.some(x => x.recipes.some(r => r.includes('charms')))).map(g => g.name)).toEqual(['holy water']); // D-1103 point 1133: spirit essence is holy water + incense + mana
   });
   it('a Spirit merc packs a blessing from charms once the Arsenal\'s Blessings stand', () => {

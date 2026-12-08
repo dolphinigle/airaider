@@ -292,7 +292,7 @@
      "parents": [
       "Library"
      ],
-     "subtitle": "Quests completed",
+     "subtitle": "Steward · mercs",
      "start": false
     },
     {
@@ -333,6 +333,22 @@
       "Library"
      ],
      "subtitle": "Thrall gladiators",
+     "start": false
+    },
+    {
+     "id": "Armory",
+     "parents": [
+      "Library"
+     ],
+     "subtitle": "Quartermaster",
+     "start": false
+    },
+    {
+     "id": "Port",
+     "parents": [
+      "Library"
+     ],
+     "subtitle": "Shipwright · ground floor or underground",
      "start": false
     },
     {

@@ -352,7 +352,7 @@ describe('the Research outline (D-0462, engine read helpers)', () => {
       expect(rows.findIndex(x => x.name === r.parent)).toBeLessThan(rows.findIndex(x => x.name === r.name));
       expect(r.depth).toBe(rows.find(x => x.name === r.parent)!.depth + 1);
     }
-    expect(1 + groups.length + rows.length + 1).toBeLessThanOrEqual(56); // D-1136: the Brewery, Scriptorium and Atelier joined; relic, groups, buildings, in use (D-1122: the Embassy; D-1063: the Thrall Mess and the Discipline Yard joined; D-1070: the Apothecary; D-1094: the Broker's Hall)
+    expect(1 + groups.length + rows.length + 1).toBeLessThanOrEqual(58); // D-1103 point 1268: the Armory and the Port joined; D-1136: the Brewery, Scriptorium and Atelier joined; relic, groups, buildings, in use (D-1122: the Embassy; D-1063: the Thrall Mess and the Discipline Yard joined; D-1070: the Apothecary; D-1094: the Broker's Hall)
   });
   it('folds a tier whose step is not bought; a node\'s state is bought, buy, short or locked', () => {
     const s = base(), b = s.base.buildings['Work Yard']!;

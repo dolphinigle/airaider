@@ -88,13 +88,16 @@ const relic = (id: string, star: number, extra: Partial<Relic> = {}): Relic => (
 });
 
 describe('buildings and the card (base.md B1–B8, B33)', () => {
-  it('B1: all 48 buildings exist with the table\'s Job, skill and max', () => {
-    expect(LEDGER.buildings).toHaveLength(48); // D-1179: the Reliquary joined; D-1178: the Forge left; D-1136: the Brewery, Scriptorium and Atelier joined (D-1103 points 553, 558-562); // D-1122: the Embassy joined, last; D-1094 point 34: the Broker's Hall joined; D-1070: the Apothecary joined; D-1068: the Captive Market joined; D-1063: the Thrall Mess and the Discipline Yard joined; // D-0978: the Arsenal joined; D-0968: the Warehouse joined; D-0802: the Forge joined; D-0405: the Contracts Office joined the 38; D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
+  it('B1: all 50 buildings exist with the table\'s Job, skill and max', () => {
+    expect(LEDGER.buildings).toHaveLength(50); // D-1103 point 1268: the Armory back, the Port joined; D-1179: the Reliquary joined; D-1178: the Forge left; D-1136: the Brewery, Scriptorium and Atelier joined (D-1103 points 553, 558-562); // D-1122: the Embassy joined, last; D-1094 point 34: the Broker's Hall joined; D-1070: the Apothecary joined; D-1068: the Captive Market joined; D-1063: the Thrall Mess and the Discipline Yard joined; // D-0978: the Arsenal joined; D-0968: the Warehouse joined; D-0802: the Forge joined; D-0405: the Contracts Office joined the 38; D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
     const job = (b: string, k = 0) => JOBS[b]![k]!;
     expect([job('Library').name, job('Library').skill, job('Library').max]).toEqual(['Librarian', 'Lore', 1]); // D-1017; D-1103 pt 562: Librarian
     expect([job('Apothecary').name, job('Apothecary').skill, job('Apothecary').max]).toEqual(['Apothecary', 'Doctor', null]); // D-1070: the Doctor skill's workshop
     expect([job('Colosseum').skill, job('Colosseum').max, job('Colosseum').who]).toEqual(['Melee', 1, 'thrall']); // D-0866; D-1134: 1 (was 2, D-1017)
     expect(job('Torture Chamber').who).toBe('merc');
+    expect([job('Armory').name, job('Armory').skill, job('Armory').max]).toEqual(['Quartermaster', 'Smithing', 1]); // D-1103 point 1268
+    expect([job('Port').name, job('Port').skill, job('Port').max]).toEqual(['Shipwright', 'Crafting', 1]);
+    expect(job('Museum').name).toBe('Archaeologist');
     expect([job('Farm').skill, job('Farm').max]).toEqual(['Nature', null]);
     expect(job('Infirmary', 1).kind).toBe('patient');
     expect([job('Mage Tower').name, job('Mage Tower').skill]).toEqual(['Mage', 'Magic']); // D-0574: the one Magic building

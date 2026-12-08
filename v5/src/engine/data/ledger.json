@@ -1107,7 +1107,7 @@
        "lye"
       ]
      ],
-     "note": "lye fixes the colour (was salt) (made at the Alchemy Lab again:)",
+     "note": "lye fixes the colour",
      "flagged": false
     }
    ]
@@ -2799,9 +2799,9 @@
    },
    {
     "tier": 2,
-    "label": "Leather straps",
+    "label": "Ink marks",
     "goods": [
-     "leather"
+     "ink"
     ]
    },
    {
@@ -2878,9 +2878,9 @@
    },
    {
     "tier": 2,
-    "label": "Basic clothes",
+    "label": "Candles",
     "goods": [
-     "basic clothes"
+     "candles"
     ]
    },
    {
@@ -3111,8 +3111,8 @@
   {
    "building": "Museum",
    "tier": 3,
-   "label": "Talismans",
-   "good": "charms"
+   "label": "Runestone Hall",
+   "good": "runestones"
   },
   {
    "building": "Museum",
@@ -3173,6 +3173,42 @@
    "tier": 4,
    "label": "Grand Hall",
    "good": "luxury furniture"
+  },
+  {
+   "building": "Armory",
+   "tier": 2,
+   "label": "Oiling",
+   "good": "oil"
+  },
+  {
+   "building": "Armory",
+   "tier": 3,
+   "label": "Weapon Racks",
+   "good": "armaments"
+  },
+  {
+   "building": "Armory",
+   "tier": 4,
+   "label": "Armour Fittings",
+   "good": "armour"
+  },
+  {
+   "building": "Port",
+   "tier": 2,
+   "label": "Sailor Charms",
+   "good": "charms"
+  },
+  {
+   "building": "Port",
+   "tier": 3,
+   "label": "Salted Cargo",
+   "good": "preserved food"
+  },
+  {
+   "building": "Port",
+   "tier": 4,
+   "label": "Tea Clippers",
+   "good": "tea"
   },
   {
    "building": "Farm",
@@ -3682,7 +3718,7 @@
  "categories": [
   {
    "name": "Prestige",
-   "note": "One Job slot each (made the Colosseum's 1 as well). A unique soft-capped bonus, about 20% of the building's Prestige. Building any Prestige building opens Prestige and the research tree, even unstaffed: each scenario owns its first one at the start and guarantees its Job's skill; the default company's is the Library, and Lore."
+   "note": "One Job slot each (made the Colosseum's 1 as well). Ten buildings for the 9 Prestige staff at Lv 21: a merc company leaves out the Colosseum (thralls only), a thrall company the Guild Hall (mercs only), and either fills the other nine. A unique soft-capped bonus, about 20% of the building's Prestige. Building any Prestige building opens Prestige and the research tree, even unstaffed: each scenario owns its first one at the start and guarantees its Job's skill; the default company's is the Library, and Lore."
   },
   {
    "name": "Gatherers",
@@ -3795,7 +3831,7 @@
      ]
     }
    ],
-   "prestigeBonus": "average star of the relics the thralls hold (was in their cells)",
+   "prestigeBonus": "the thralls in the company (with the Guild Hall's mercs, never past 60% together)",
    "note": ""
   },
   {
@@ -3841,7 +3877,7 @@
      ]
     }
    ],
-   "prestigeBonus": "none yet",
+   "prestigeBonus": "favour with the factions",
    "note": ""
   },
   {
@@ -3888,7 +3924,7 @@
     }
    ],
    "prestigeBonus": "the company's average level, of 25",
-   "note": " point 1191: replaces the Armory (Ranged had no Job; Smithing has its uses); the Armory's goods, its toggles renamed; point 1195: games and steel for oil and buckles"
+   "note": "Ranged's Prestige Job, beside the Armory."
   },
   {
    "category": "Prestige",
@@ -3896,7 +3932,7 @@
    "status": "settled",
    "jobs": [
     {
-     "name": "Curator",
+     "name": "Archaeologist",
      "skill": "Mining",
      "slots": 1,
      "note": ""
@@ -3918,10 +3954,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Talismans",
+     "name": "Runestone Hall",
      "tier": 3,
      "consumes": [
-      "charms"
+      "runestones"
      ]
     },
     {
@@ -3933,8 +3969,8 @@
      ]
     }
    ],
-   "prestigeBonus": "average star of the relics in use (a unit that can hold one and holds none counts as zero)",
-   "note": "Displays the company's history."
+   "prestigeBonus": "the Value stars of the relics held",
+   "note": "Archaeologists dig up old finds and show off the company's relics."
   },
   {
    "category": "Prestige",
@@ -3979,7 +4015,7 @@
      ]
     }
    ],
-   "prestigeBonus": "total value of goods produced",
+   "prestigeBonus": "the kinds of goods made this week",
    "note": ""
   },
   {
@@ -4025,7 +4061,7 @@
      ]
     }
    ],
-   "prestigeBonus": "none yet",
+   "prestigeBonus": "the company's Morale (or its thralls' Terror, if higher)",
    "note": ""
   },
   {
@@ -4071,8 +4107,100 @@
      ]
     }
    ],
-   "prestigeBonus": "quests completed",
+   "prestigeBonus": "the mercs in the company (with the Colosseum's thralls, never past 60% together)",
    "note": ""
+  },
+  {
+   "category": "Prestige",
+   "name": "Armory",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Quartermaster",
+     "skill": "Smithing",
+     "slots": 1,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": ""
+   },
+   "opens": null,
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Oiling",
+     "tier": 2,
+     "consumes": [
+      "oil"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Weapon Racks",
+     "tier": 3,
+     "consumes": [
+      "armaments"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Armour Fittings",
+     "tier": 4,
+     "consumes": [
+      "armour"
+     ]
+    }
+   ],
+   "prestigeBonus": "to talk over later (the designer: \"the unique bonuses we need to talk about later not now\")",
+   "note": "Smithing's Prestige Job. Toggles the designer's picks."
+  },
+  {
+   "category": "Prestige",
+   "name": "Port",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Shipwright",
+     "skill": "Crafting",
+     "slots": 1,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": ""
+   },
+   "opens": null,
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Sailor Charms",
+     "tier": 2,
+     "consumes": [
+      "charms"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Salted Cargo",
+     "tier": 3,
+     "consumes": [
+      "preserved food"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Tea Clippers",
+     "tier": 4,
+     "consumes": [
+      "tea"
+     ]
+    }
+   ],
+   "prestigeBonus": "to talk over later",
+   "note": "Crafting's Prestige Job. Built on the ground floor or underground only (the designer: \"its only on ground floor OR undergournd, cannot be built upstairs.\"). Toggles the designer's picks."
   },
   {
    "category": "Gatherers",
@@ -6015,7 +6143,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "One Entertainer slot, like every need building (was 2)."
+   "note": "One Entertainer slot, like every need building."
   },
   {
    "category": "Morale",
@@ -6344,10 +6472,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Leather straps",
+     "name": "Ink marks",
      "tier": 2,
      "consumes": [
-      "leather"
+      "ink"
      ]
     },
     {
@@ -6434,10 +6562,10 @@
    "upgrades": [
     {
      "kind": "toggle",
-     "name": "Basic clothes",
+     "name": "Candles",
      "tier": 2,
      "consumes": [
-      "basic clothes"
+      "candles"
      ]
     },
     {

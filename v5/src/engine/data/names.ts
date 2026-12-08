@@ -244,11 +244,21 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     items: { Carpets: 'Fine Carpets', 'Guest Ale': 'Guest Ale', Sweetmeats: 'Sweetmeats' },
   },
   Museum: {
-    icon: '🏺', gold: 'Better Lighting', role: 'Curators dig up old finds and show off your relics to visitors.', build: 'A glass case and a plinth.',
+    icon: '🏺', gold: 'Better Lighting', role: 'Archaeologists dig up old finds and show off your relics to visitors.', build: 'A glass case and a plinth.',
     steps: [s('Gallery', 'Paintings in gilt frames.'), s('Exhibition Hall', 'Crowds file past the cases.'), s('Grand Museum', 'Treasures of a hundred campaigns.')],
-    items: { Draping: 'Velvet Drapes', Talismans: 'Talismans', 'Jewel Cases': 'Jewel Cases' }, // D-1009: Talismans (charms) replaced Preserving (soap)
+    items: { Sketches: 'Sketches', 'Runestone Hall': 'Runestone Hall', 'Portrait Gallery': 'Portrait Gallery' }, // D-1103 point 1268: Runestone Hall (runestones) for Talismans
   },
-  'Tournament Grounds': { // D-1103 point 1191, 1193: replaces the Armory
+  Armory: { // D-1103 point 1268: back beside the Tournament Grounds, Smithing's Prestige Job
+    icon: '⚔️', gold: 'Polished Steel', role: 'Quartermasters keep the company\'s arms in parade order for visitors.', build: 'A rack of spears.',
+    steps: [s('Arms Room', 'Racks along the walls.'), s('Armoury Hall', 'Rows of polished mail.'), s('Grand Arsenal', 'Arms enough for an army, gleaming.')],
+    items: { Oiling: 'Oiling', 'Weapon Racks': 'Weapon Racks', 'Armour Fittings': 'Armour Fittings' },
+  },
+  Port: { // D-1103 point 1268: Crafting's Prestige Job; the ground floor or below only
+    icon: '⚓', gold: 'Tarred Hulls', role: 'Shipwrights build and berth ships at the company\'s own dock.', build: 'A slipway and a rowing boat.',
+    steps: [s('Jetty', 'A plank pier and a skiff.'), s('Dockyard', 'A ship on the slipway.'), s('Grand Harbour', 'Masts from every coast.')],
+    items: { 'Sailor Charms': 'Sailor Charms', 'Salted Cargo': 'Salted Cargo', 'Tea Clippers': 'Tea Clippers' },
+  },
+  'Tournament Grounds': { // D-1103 point 1191, 1193; the Armory is back beside it (point 1268)
     icon: '🏹', gold: 'Finer Targets', role: 'Marksmen shoot for prizes while the gentry watch and wager.', build: 'A straw butt and a chalk line.',
     steps: [s('Shooting Field', 'Straw targets in a row.'), s('Tourney Lists', 'Pennants and a stand for the gentry.'), s('Royal Tournament', 'Contests the whole realm talks of.')],
     items: { 'Wagering Booths': 'Wagering Booths', 'Steel-Tipped Arrows': 'Steel-Tipped Arrows', "Champions' Mail": "Champions' Mail" },

@@ -398,7 +398,7 @@ const PLAN = [
     ["soap", 3, [["oil", "lye", "flowers"]], "scented with flowers"],
     ["fragrance", 4, [["flowers", "moonshine", "glassware"]], "perfume: flowers steeped in moonshine, bottled"],
     ["bombs", 3, [["pottery", "coal", "fertilizer"]], "black powder in a clay pot, its saltpetre from manure beds: fireworks, blasting and battle bombs (moved from the Workshop, D-1103 point 977; from the Laboratory, point 1132)"],
-    ["dye", 3, [["flowers", "lye"], ["mushrooms", "lye"]], "lye fixes the colour (made at the Alchemy Lab again: D-1103 point 1134)"]]],
+    ["dye", 3, [["flowers", "lye"], ["mushrooms", "lye"]], "lye fixes the colour"]]],
   ["Apothecary", "Doctor", [
     ["lotions", 4, [["milk", "honey", "oil", "salve"]], "a rich cream: milk and honey in salve and oil, no still (moved from the Alchemy Lab, D-1103 point 977)"],
     ["bandages", 1, [["linen"]], "linen strips, boiled"],
@@ -705,15 +705,15 @@ document.getElementById("lux-rows").innerHTML = [2, 3, 4].map(t => `<tr><td clas
 const BLD = [
   ["Prestige", "One Job slot each (D-1134 made the Colosseum's 1 as well). Ten buildings for the 9 Prestige staff at Lv 21 (D-1103 point 1268): a merc company leaves out the Colosseum (thralls only), a thrall company the Guild Hall (mercs only), and either fills the other nine. A unique soft-capped bonus, about 20% of the building's Prestige. Building any Prestige building opens Prestige and the research tree, even unstaffed (point 557): each scenario owns its first one at the start and guarantees its Job's skill; the default company's is the Library, and Lore.", [
     ["Library", "settled", [["Librarian", "Lore", 1]], "", null, [], "Prestige spent", "The default company's first Prestige building: owned at the start (point 557)."],
-    ["Colosseum", "settled", [["Gladiator", "Melee; thralls only", 1]], "", null, [], "the thralls in the company (with the Guild Hall's mercs, never past 60% together: point 1262)", ""],
+    ["Colosseum", "settled", [["Gladiator", "Melee; thralls only", 1]], "", null, [], "the thralls in the company (with the Guild Hall's mercs, never past 60% together)", ""],
     ["Salon", "settled", [["Courtier", "Roguery", 1]], "", null, [], "favour with the factions", ""],
-    ["Tournament Grounds", "settled", [["Marksman", "Ranged", 1]], "", null, [], "the company's average level, of 25 (D-1103 point 1189)", "D-1103 point 1191: replaced the Armory (Ranged had no Job); point 1195: games and steel for oil and buckles; point 1268: the Armory comes back beside it"],
-    ["Museum", "settled", [["Archaeologist", "Mining", 1]], "", null, [], "the Value stars of the relics held", "Archaeologists dig up old finds and show off the company's relics (point 1266: Mining; point 1268: the Archaeologist, Runestone Hall for Talismans)."],
+    ["Tournament Grounds", "settled", [["Marksman", "Ranged", 1]], "", null, [], "the company's average level, of 25", "Ranged's Prestige Job, beside the Armory."],
+    ["Museum", "settled", [["Archaeologist", "Mining", 1]], "", null, [], "the Value stars of the relics held", "Archaeologists dig up old finds and show off the company's relics."],
     ["Garden", "settled", [["Gardener", "Nature", 1]], "", null, [], "the kinds of goods made this week", ""],
     ["Zoo", "settled", [["Keeper", "Animal Handling", 1]], "", null, [], "the company's Morale (or its thralls' Terror, if higher)", ""],
-    ["Guild Hall", "settled", [["Steward", "Leadership; mercs only", 1]], "", null, [], "the mercs in the company (with the Colosseum's thralls, never past 60% together: point 1262)", ""],
-    ["Armory", "settled", [["Quartermaster", "Smithing", 1]], "", null, [], "to talk over later (the designer: \"the unique bonuses we need to talk about later not now\")", "Back (point 1268; replaced by the Tournament Grounds at point 1191). Toggles the designer's picks."],
-    ["Port", "settled", [["Shipwright", "Crafting", 1]], "", null, [], "to talk over later", "New (point 1268). Built on the ground floor or underground only (the designer: \"its only on ground floor OR undergournd, cannot be built upstairs.\"). Toggles the designer's picks."],
+    ["Guild Hall", "settled", [["Steward", "Leadership; mercs only", 1]], "", null, [], "the mercs in the company (with the Colosseum's thralls, never past 60% together)", ""],
+    ["Armory", "settled", [["Quartermaster", "Smithing", 1]], "", null, [], "to talk over later (the designer: \"the unique bonuses we need to talk about later not now\")", "Smithing's Prestige Job. Toggles the designer's picks."],
+    ["Port", "settled", [["Shipwright", "Crafting", 1]], "", null, [], "to talk over later", "Crafting's Prestige Job. Built on the ground floor or underground only (the designer: \"its only on ground floor OR undergournd, cannot be built upstairs.\"). Toggles the designer's picks."],
   ]],
   ["Gatherers", "Unlimited Job slots; every one opens at T1 (point 526). Build gives the first good; every other good is a yield upgrade at its tier. One toggle a tier from T2.", [
     ["Farm", "settled", [["Farmer", "Nature", 0]], "vegetables", 1, [], "", ""],

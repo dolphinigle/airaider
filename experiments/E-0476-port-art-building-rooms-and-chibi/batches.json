@@ -1,0 +1,17 @@
+{
+ "refs": {},
+ "batches": [
+  {
+   "id": "batch_6b18347257488190b553d19f80f2053b",
+   "endpoint": "/v1/images/generations",
+   "ids": [
+    "building-port",
+    "room-port-above",
+    "room-port-below"
+   ],
+   "est": 0.06,
+   "at": "2026-12-08T16:46:42.565Z",
+   "saved": false
+  }
+ ]
+}

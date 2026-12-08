@@ -76,7 +76,7 @@ export const RESOURCE_GLYPH = { gold: '🪙', prestige: '◆', morale: '🙂', t
 /** D-1103 point 1050 (the designer: "each building should have an ICON. its placed in front of the, seg [garden] in layers etc"): one glyph
  *  a building, before its name on the hold's layers, the job cards, the building card and the text UI. */
 export const BUILDING_GLYPH: Record<string, string> = {
-  Library: '📚', Colosseum: '🏟️', Salon: '🎭', 'Tournament Grounds': '🏹', Museum: '🏛️', Garden: '🌷', Zoo: '🦁', 'Guild Hall': '🏰',
+  Library: '📚', Colosseum: '🏟️', Salon: '🎭', 'Tournament Grounds': '🏹', Museum: '🏛️', Garden: '🌷', Zoo: '🦁', 'Guild Hall': '🏰', Armory: '⚔️', Port: '⚓',
   Farm: '🌾', Pasture: '🐄', "Hunter's Lodge": '🏹', 'Work Yard': '🪵', Mine: '⛏️',
   Workshop: '🔧', Tailor: '🧵', Smithy: '⚒️', 'Alchemy Lab': '⚗️', Apothecary: '🌿', Kitchen: '🍳', Brewery: '🍺', Shrine: '⛩️', 'Mage Tower': '🔮', Scriptorium: '📜', Atelier: '🎨',
   'Mess Hall': '🍽️', Tavern: '🍻', Bathhouse: '🛁', Laundry: '🧺', Infirmary: '🏥', 'Common Room': '🛋️', Dormitory: '🏘️',

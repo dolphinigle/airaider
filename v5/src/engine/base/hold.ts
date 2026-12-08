@@ -49,10 +49,11 @@ export function frontier(s: GameState): Cell[] {
 export const OPEN_SLOT = 'needs an open slot';
 
 /** D-1199, D-1103 point 828: why a building can't stand on this slot ('' it can): Farm and Pasture on the ground floor only, the Mine
- *  below ground only, everything else anywhere. */
+ *  below ground only, the Port on the ground floor or below (point 1268), everything else anywhere. */
 export function placeWhy(name: string, c: Cell): string {
   if ((name === 'Farm' || name === 'Pasture') && c.floor !== 0) return 'goes on the ground floor only';
   if (name === 'Mine' && c.floor >= 0) return 'goes below ground only';
+  if (name === 'Port' && c.floor > 0) return 'goes on the ground floor or below only'; // D-1103 point 1268: "its only on ground floor OR undergournd, cannot be built upstairs."
   return '';
 }
 

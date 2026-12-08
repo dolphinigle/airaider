@@ -76,7 +76,7 @@ export function buildGate(s: GameState, name: string): string | null {
   if (!buildable(s).includes(name)) return `after the ${(RESEARCH_NODES[name]?.parents ?? []).filter(x => !s.base.research.includes(x)).join(' or the ') || 'parent building'}`;
   if (buildPrice(s, name).prestige > 0 && !libraryOpen(s)) return firstPrestigeText; // D-0300, D-0307, D-1136
   if (s.base.prestige.entries.some(e => e.kind === 'research' && e.building === name && e.disabled)) return 'its Prestige is switched off';
-  if (!firstSlotFor(s, name)) return name === 'Mine' ? 'needs an open dug slot' : placeWhy(name, { col: 0, floor: 1 }) ? 'needs an open ground-floor slot' : OPEN_SLOT; // D-1200: a building goes only into an open slot
+  if (!firstSlotFor(s, name)) return name === 'Mine' ? 'needs an open dug slot' : !placeWhy(name, { col: 0, floor: 1 }) ? OPEN_SLOT : placeWhy(name, { col: 0, floor: -1 }) ? 'needs an open ground-floor slot' : 'needs an open ground-floor or dug slot'; // the Port: the ground floor or below (D-1103 point 1268) // D-1200: a building goes only into an open slot
   return null;
 }
 /** Every research node not yet owned, in data order (the rs<n> numbering), with whether its parents are owned. */

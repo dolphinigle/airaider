@@ -4,6 +4,7 @@
 import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, previewWeek, step, type GameState } from '../src/engine';
 import { applyBaseCommand, buildGate, canOpen, firstSlotFor, holdOrder, openPrice, slotOf } from '../src/engine/base';
+import { placeWhy } from '../src/engine/base/hold';
 import type { BaseCommand, GameEvent } from '../src/engine/types';
 import { autoPick } from '../src/cli/policy';
 
@@ -101,6 +102,9 @@ describe('the hold (D-1200)', () => {
     run(s, { t: 'build', building: 'Mine' });
     expect(at(s, 1, -1)).toBe('Mine');
     expect(refusal(s, { t: 'move', from: '1,-1', to: '0,1' })).toBe('Mine: goes below ground only.');
+    expect(placeWhy('Port', { col: 0, floor: 1 })).toBe('goes on the ground floor or below only'); // D-1103 point 1268: "its only on ground floor OR undergournd, cannot be built upstairs."
+    expect(placeWhy('Port', { col: 0, floor: 0 })).toBe('');
+    expect(placeWhy('Port', { col: 0, floor: -2 })).toBe('');
     expect(refusal(s, { t: 'move', from: '1,-1', to: '4,0' })).toBe('Mine: goes below ground only.'); // a swap puts it on the ground
     expect(refusal(s, { t: 'move', from: '0,0', to: '1,-1' })).toBe('Mine: goes below ground only.'); // the Dormitory's swap brings the Mine up
     run(s, { t: 'build', building: 'Prison' });

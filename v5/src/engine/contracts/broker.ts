@@ -74,11 +74,12 @@ export const askLevels = (d: RequestDifficulty, L: number): number[] => (d === '
 export const askXpOf = (L: number, levels: readonly number[]): number => skillXpTo(L) + levels.reduce((a, l) => a + skillXpTo(l), 0);
 /**
  * The ask's training weeks at its row (captives.md section 1): its lessons' weeks w(l) (Obedience to L and each asked skill above Lv 1), one
- * Trainer back to back below Lv 11, two side by side from Lv 11 (the second Trainer place, D-1096 point 43).
+ * Trainer back to back below T3, two side by side from T3's first level (the Pit's second Trainer place opens at T3, the ledger's "slot 2 at
+ * T3"; D-1096 point 43 had it at Lv 11; D-1103 point 1271).
  */
 export function askWeeks(L: number, levels: readonly number[]): number {
   const lessons = [L, ...levels].filter(l => l > 1).map(lessonWeeksAt);
-  return lessons.reduce((a, w) => a + w, 0) / (L >= P.training.lessonWeeks.at ? 2 : 1);
+  return lessons.reduce((a, w) => a + w, 0) / (L >= P.quest.tierStart[2]! ? 2 : 1);
 }
 /** D-1173: the route's factor on every request's budget, by the Hall's hardest open difficulty (P.broker.scale: Medium, Hard, Nightmare Requests). */
 export const brokerScale = (s: GameState): number => (P.broker.scale ?? [])[runs(s, BROKER_NIGHTMARE) ? 2 : runs(s, BROKER_HARD) ? 1 : 0] ?? 1;

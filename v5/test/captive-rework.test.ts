@@ -117,21 +117,23 @@ describe('the Broker\'s Hall (D-1094 points 25 to 35; captives.md section 4)', (
       expect(r.asks[0]!.skill).not.toBe('Intimidation');
       expect(r.askXp).toBe(480); // Obedience to 11 and the skill to 11: 240 + 240
       expect(r.budget).toBe(Math.round(480 * 1.75 * P.broker.scale[0]! * rowPay(11, buildingEff(s, BROKER)))); // D-1173: the route's factor (no Hard Requests yet: T2's); D-1103 point 1014: rowPay at the asked level
-      expect(r.weeks).toBeCloseTo(3); // w(11) = 3 a lesson, two side by side from Lv 11
-      expect(Math.abs(r.until - (s.week + Math.ceil(3 * 1.75) - 1))).toBeLessThanOrEqual(1); // D-1103 point 1172: ±1 week
+      expect(r.weeks).toBeCloseTo(6); // w(11) = 3 a lesson, back to back: the Pit's second Trainer opens at T3 (Lv 12; D-1103 point 1271)
+      expect(Math.abs(r.until - (s.week + Math.ceil(6 * 1.75) - 1))).toBeLessThanOrEqual(1); // D-1103 point 1172: ±1 week
       expect(r.pay.gold + r.pay.drops.reduce((a, d) => a + d.value, 0)).toBeGreaterThan(0);
     }
     expect(requestBudget({ ...s, base: { ...s.base, wp: {} } } as GameState, 'easy', 480)).toBeGreaterThanOrEqual(Math.round(840 * P.broker.scale[0]!)); // 840 at no Effectiveness, x the route's factor (D-1173)
     expect(Math.round(askXpOf(11, askLevels('easy', 11)) * P.broker.mult.easy!)).toBe(840);
   });
 
-  it('the difficulties stack (medium + 2/3 L, nightmare L, L, 2/3 L) and weeks are their lessons\' (one Trainer below Lv 11)', () => {
+  it('the difficulties stack (medium + 2/3 L, nightmare L, L, 2/3 L) and weeks are their lessons\' (one Trainer below T3: the second place opens at Lv 12, D-1103 point 1271)', () => {
     expect(askLevels('medium', 9)).toEqual([9, lowerLevel(9)]);
     expect(lowerLevel(9)).toBe(6);
     expect(askLevels('hard', 9)).toEqual([9, 6]);
     expect(askLevels('nightmare', 9)).toEqual([9, 9, 6]);
     expect(askWeeks(6, [6])).toBeCloseTo(2 * (1 + 5 / 20)); // back to back: 2.5 weeks
     expect(askWeeks(21, [21])).toBeCloseTo(4);
+    expect(askWeeks(11, [11])).toBeCloseTo(2 * 3); // Lv 11 is T2: back to back, 3 weeks a lesson
+    expect(askWeeks(12, [12])).toBeCloseTo(3.1); // T3: side by side
   });
 
   it('a captive holding the ask fills it: pays the stamped gold, the loot and the rest of its price in gold; it leaves for good', () => {
