@@ -33,15 +33,18 @@ function week(s: GameState, id: string, add: number): string[] {
 const holdAdd = (fav: number): number => { let d = decayAt(fav); for (let i = 0; i < 60; i++) d = decayAt(fav + d); return d; };
 
 describe('favour and the ladder (D-1103 points 375-382, 425)', () => {
-  it('decays on the smooth curve (D-1103 point 1239), never below 20 (point 1248); a debt and favour at 20 or under stay', () => {
+  it('decays on the curve (D-1103 points 1239, 1252), never below 20 (point 1248); a debt and favour at 20 or under stay', () => {
     const s = withEmbassy(), k = favourKey('woods');
     const after = (fav: number): number => { s.stock[k] = fav; s.factions = { lanes: {}, blueprints: [], searches: [] }; factionWeek(s, []); return Math.round(s.stock[k]! * 1000) / 1000; };
     // D-1103 point 1239: straight lines through (20, 0) (point 1248; was 10), (40, 19), (160, 39), (640, 81), (1000, 100) (was the step's own: 0, 1, 19, 20, 39, 41, 81, 85)
+    expect(P.factions.decayCurve).toEqual([[20, 1], [40, 1], [40, 19], [160, 39], [640, 81], [1000, 100]]); // point 1252: 1 from 20 to 40, the free lane's 0.385 WP / 0.5
     expect(P.factions.ladder.map(after)).toEqual([10, 20, 21, 54.333, 121, 267, 559, 900]);
-    expect(after(30)).toBe(20.5);    // between 20 and 40: 19 x 10/20
-    expect(after(21)).toBe(20.05);   // just above 20: a little, never below 20
+    expect(after(30)).toBe(29);      // between 20 and 40: the free lane's 1 a week
+    expect(after(20.5)).toBe(20);    // just above 20: never below 20
+    expect(after(39.9)).toBe(38.9);  // just under 40: still 1
+    expect(decayAt(40)).toBe(19);    // at 40 the value lane opens: 19
     expect(after(15)).toBe(15);      // at 20 or under: no decay (point 1248)
-    expect(after(45)).toBe(25.167);  // past 40 the curve goes on rising (19 + 20 x 5/120), no step decides
+    expect(after(45)).toBe(25.167);  // past 40 the curve goes on rising (19 + 20 x 5/120)
     expect(after(5)).toBe(5);
     expect(after(-30)).toBe(-30);    // a debt never recovers on its own (point 380)
     expect(stepAt(39.9)).toBe(20);

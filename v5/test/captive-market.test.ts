@@ -15,7 +15,7 @@ function base(market = true, work = 1, seed = 21): GameState {
   const s = newGame({ seed });
   s.phase = 'plan';
   s.base.buildings.Prison = makeBuilding('Prison');
-  if (market) { s.base.buildings[CAPTIVE_MARKET] = makeBuilding(CAPTIVE_MARKET); s.base.output[CAPTIVE_MARKET] = work; }
+  if (market) { s.base.buildings[CAPTIVE_MARKET] = makeBuilding(CAPTIVE_MARKET); s.base.output[CAPTIVE_MARKET] = work; if (work > 0) s.base.buildings[CAPTIVE_MARKET]!.jobs[0]!.workers = [s.roster.mercs[0]!.id]; } // D-1103 point 1251: a Trafficker at work
   s.screen = { name: 'building', id: CAPTIVE_MARKET };
   return s;
 }
@@ -33,7 +33,7 @@ describe('D-1068: the Captive Market', () => {
     expect(RESEARCH_NODES[CAPTIVE_MARKET]!.parents).toEqual(['Prison']);
     expect(buildTier(CAPTIVE_MARKET)).toBe(1); // D-1170 (D-1103 point 678): the captive buildings open at T1 (was 2)
     expect(buildCost(CAPTIVE_MARKET).gold).toBe(P.base.cost.half![0]![1]); // D-1165: a build is TX, here T1
-    expect(JOBS[CAPTIVE_MARKET]).toMatchObject([{ name: 'Trafficker', skill: 'Leadership', max: 1, who: 'merc', kind: 'worker' }]);
+    expect(JOBS[CAPTIVE_MARKET]).toMatchObject([{ name: 'Trafficker', skill: 'Leadership', max: 2, who: 'merc', kind: 'worker' }]);
     const ids = treeOf(CAPTIVE_MARKET).map(n => n.id);
     for (const id of [INN_SEEK_NODE, KIN_NODE, 'special:Sharp notice', 'special:Exact notice']) expect(ids).toContain(id);
     expect(nodeCost(CAPTIVE_MARKET, treeOf(CAPTIVE_MARKET).find(n => n.id === KIN_NODE)!, 0).prestige).toBe(0);

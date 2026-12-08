@@ -64,3 +64,28 @@ describe('D-1103 point 1246: a supplies upgrade raises the bars', () => {
     if (later) { if (later.tier > b.tier) run({ t: 'buy', building: 'Farm', node: `t${later.tier}` }); run({ t: 'buy', building: 'Farm', node: later.id }); expect(toggleLevel(b, later, activeNodes(s, b))).toBe(3); }
   });
 });
+
+// D-1103 point 1251: the Inn's and the Captive Market's second worker place (T3); each worker at work brings its own Unknown, at the
+// rarity its own work raises (its share of the building's work), not one Unknown at the summed work
+describe('D-1103 point 1251: one Unknown a Recruiter or Trafficker', () => {
+  it('two at work: two tickets, each at its own share of the work', async () => {
+    const { makeBuilding } = await import('../src/engine/base');
+    const { ticketIrs, ticketIr } = await import('../src/engine/roster');
+    const { nextWeekQuest } = await import('../src/engine/quest');
+    const { P } = await import('../src/engine/index');
+    for (const name of ['Inn', 'Captive Market']) expect(treeOf(name).filter(n => n.kind === 'slot').map(n => [n.tier, n.max]), name).toEqual([[3, 1]]);
+    const s = newGame({ seed: 12 });
+    s.base.buildings.Inn = makeBuilding('Inn');
+    const b = s.base.buildings.Inn!;
+    b.jobs[0]!.slots = 2; b.jobs[0]!.workers = [s.roster.mercs[0]!.id, s.roster.mercs[1]!.id];
+    s.base.output.Inn = 5;
+    s.base.wp.Inn = { base: 4, eff: 1.25, wp: 5, work: 4, parts: [], each: [3, 2] };
+    expect(ticketIrs(s, 'Inn')).toEqual([3 * P.roster.ticketIrPerWp, 2 * P.roster.ticketIrPerWp]);
+    expect(ticketIr(s, 'Inn')).toBeCloseTo(5 * P.roster.ticketIrPerWp); // the summed work is no ticket's rarity any more
+    const n = s.roster.tickets.length;
+    nextWeekQuest(s, []);
+    expect(s.roster.tickets.slice(n).map(t => [t.kind, t.from])).toEqual([['recruit', 'inn'], ['recruit', 'inn']]);
+    s.base.wp.Inn = { ...s.base.wp.Inn!, each: [0, 2] }; // a worker away does no work: one ticket
+    expect(ticketIrs(s, 'Inn')).toHaveLength(1);
+  });
+});

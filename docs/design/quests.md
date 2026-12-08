@@ -119,7 +119,7 @@ The card shows, before the pick (D-0305, D-0310):
 
 ### The Inn
 
-- **The Inn requires research before building (D-0352).** Building it at T1 includes its first and only Recruiter slot (D-0349). Ticket reveal/hiring works without the Inn; the staffed Inn is a source of weekly tickets.
+- **The Inn requires research before building (D-0352).** Building it at T1 includes its first Recruiter slot (D-0349); a second opens at T3 (D-1103 point 1251). Ticket reveal/hiring works without the Inn; the staffed Inn is a source of weekly tickets: one for each Recruiter at work, each at the rarity its own work (its share of the Inn's work, the whole Effectiveness in) raises, not one at the summed work (point 1251). The Captive Market's Traffickers work the same way, its second place at T3 too.
 - **The Inn's Recruiter (Leadership, max 1) ends each staffed week with recruit Strangers** (D-0300). Unstaffed, it makes none (D-0300).
 - **The Inn's effectiveness raises recruit quality, not their number:** its output shifts the odds of the Strangers' quality star upward (D-0300), and the quality sets the ticket's lean budget: more and stronger leans (D-0466 item 7, D-0472 item 1). Starting sketch: v4's Merchant star odds table as the quality rows (1★ 90%, 1½★ 8%, 2★ 2% at the lowest row), one row up per point of output above 1 (E × the Recruiter's W, so the Recruiter's Leadership counts too); never a 5★ quality.
 - **Inn toggles:** wood T2, beer T3, feast T4, each raising effectiveness (D-0300).

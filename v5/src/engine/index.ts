@@ -54,7 +54,7 @@ export {
   starUpCost, starUpId, starUpLabel, starUpLines, starUpOpen, starUpRows, starUpTier,
   metLastWeek, metWeeksLeft, // D-0605
   INJURY_STARS, dealtStar, downCostText, downText, injuryCap, injuryFee, injuryLabel, injuryStarText, injuryTenths, worstInjury, // D-1112 (roster/injury.ts)
-  INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, captiveMarketOpen, captiveMarketTicket, buildingTicketOdds, meanTicketStar, ticketIr, gendersWord, innLookFor, innLooks, innSeek, innSeekOpen, innLeans, kinLeans, kinOf, kinOpen, kinStrength, kinStrengths, kinWords, lookFor, looksLines, seekLeans, seekOf, seekOpen, timesText, // D-0669, D-0690, D-0939: the Inn's notices
+  INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, captiveMarketOpen, captiveMarketTicket, captiveMarketTickets, ticketIrs, buildingTicketOdds, meanTicketStar, ticketIr, gendersWord, innLookFor, innLooks, innSeek, innSeekOpen, innLeans, kinLeans, kinOf, kinOpen, kinStrength, kinStrengths, kinWords, lookFor, looksLines, seekLeans, seekOf, seekOpen, timesText, // D-0669, D-0690, D-0939: the Inn's notices
   ARCHETYPES, archetypeName, archetypeShown, TEMPERAMENTS, dispositionOf, artTable, LORE_MAX, LOOK_MAX, NAME_MAX, ABILITY_NAME_MAX, SHOWN_MAX, bodyTypesFor, // D-1216, D-1103 point 1002: the player's edits (roster/body.ts, roster/archetypes.ts)
   attackOf, attackSkill, bestSkill, improvisedAttack, improvisedClass, improvisedSkill, mainSkill, styleOf, styleText, ticketValue, topSkill, trainedLevel, baseLevel, lessonWeeks, skillCap, skillCapWhy, skillXpToReach, unitSummary, wage, ticketFrom, workingLevel, xpBar, skillBar, xpBoostText, skillXpBoost, skillHeadroom, skillSplit, skillLevelCap, boostAt, supportLevel, supported, moraleNeed,
 } from './roster';

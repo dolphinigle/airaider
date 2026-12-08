@@ -98,7 +98,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[], upke
     }
     const w = buildingWp(s, name, { ctx, act, staff: st, run }), out = w.wp; // D-0492: the one function for the building's work points
     if (name === TORTURE) s.base.control = P.captives.controlPerWp * out; // D-1063: its Thrall masters' work (home mercs only) at its Effectiveness
-    s.base.wp[name] = charged ? { ...w, toggleWork: charged } : w;
+    s.base.wp[name] = { ...w, ...(charged ? { toggleWork: charged } : {}), each: present.map((_, i) => (raw > 0 ? (out * powers[i]!) / raw : 0)) }; // point 1251: each worker's own work (the Inn's and the Captive Market's tickets)
     s.base.output[name] = out;
     // D-0549: the tile plan buildingWp ran (D-0406's Output event is in its units, never in the work output) is the week's making
     const { made, starved } = isProduction(name) && w.tiles ? applyTiles(s, b, w.tiles) : { made: {}, starved: {} };

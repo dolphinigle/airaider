@@ -45,12 +45,16 @@ export const stepAt = (fav: number): number => P.factions.ladder.filter(x => fav
 /** The next step up, or null past the top. */
 export const nextStep = (fav: number): number | null => P.factions.ladder.find(x => fav + EPS < x) ?? null;
 /** D-1103 point 1239 (was the reached step's fixed decay, points 375-382, 425): the decay a week at this favour, on the straight lines
- *  between P.factions.decayCurve's points; none below the first (20, point 1248), held past the last. */
+ *  between P.factions.decayCurve's points; none at the first (20, point 1248) or below, held past the last; point 1252: 1 from 20 to 40 (the free lane's worth), 19 at 40. */
 export const decayAt = (fav: number): number => {
   const c = P.factions.decayCurve;
-  if (fav < c[0]![0] - EPS) return 0;
-  for (let i = 1; i < c.length; i++) { const [x0, y0] = c[i - 1]!, [x1, y1] = c[i]!; if (fav <= x1) return y0 + ((y1 - y0) * (fav - x0)) / (x1 - x0); }
-  return c.at(-1)![1];
+  if (fav <= c[0]![0] + EPS) return 0; // point 1248: none at 20 or lower
+  // D-1103 point 1252: a point's own step holds from its favour on (two points at 40: 1 below it, the free lane alone; 19 at it, the value lane opens)
+  let i = 0;
+  while (i + 1 < c.length && c[i + 1]![0] <= fav + EPS) i++;
+  if (i >= c.length - 1) return c.at(-1)![1];
+  const [x0, y0] = c[i]!, [x1, y1] = c[i + 1]!;
+  return y0 + ((y1 - y0) * (fav - x0)) / (x1 - x0);
 };
 /** The value lane's row at its reached step (40 / 160 / 640), or null below 40. */
 export const valueLaneRow = (fav: number) => P.factions.value.filter(v => fav + EPS >= v.step).at(-1) ?? null;

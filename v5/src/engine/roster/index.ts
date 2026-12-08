@@ -53,6 +53,7 @@ import { applyToPens, toPensChoices } from './convert';
 import { rollOrientation } from '../relations';
 import { PENS, captivePrice, freePens, penCap as penCapOf, pensFull, pensOpen } from './captives';
 import { FACTION } from '../data/factions';
+import { staffOf, wpCtx } from '../base/wp'; // D-1103 point 1251: the Inn's tickets by worker
 import { CAPTIVE_MARKET, EXACT_NODE, KIN_NODE, SHARP_NODE, NEED_OF, activeNodes, activeSlots, buildingEff, buildingWp, buildingOutput, evictUnit, dropLessons, freeRooms, goodValue, houseUnit, joinBlock, manpowerWarn, needItems, ownGoods, placeTier, stallGold } from '../base';
 
 export function newRoster(): RosterState {
@@ -803,6 +804,19 @@ export const ticketIr = (s: GameState, building: string): number => {
   const w = s.base.wp[building] ?? buildingWp(s, building);
   return P.roster.ticketIrPerWp * Math.max(0, w.wp); // the staff's base WP x the whole E, the Prestige-short dimming in (w.eff = E x its efficiency)
 };
+/**
+ * D-1103 point 1251 (the designer: "inn should have a T3 upgrade that adds another worker slot -- it works in a special way: instead of
+ * summing WP like any other places, each inn worker wp is calculated individually and each gives a recruit. same logic for captive market"):
+ * the Inn's (the Captive Market's) tickets this week, one for each worker at work, each at the rarity its own work raises (its share of the
+ * building's work: its power over the staff's, x the whole Effectiveness). Last week's resolved work (Wp.each), else the staff as planned.
+ */
+export const ticketIrs = (s: GameState, building: string): number[] => {
+  const b = s.base.buildings[building];
+  if (!b) return [];
+  const w = s.base.wp[building] ?? buildingWp(s, building);
+  const each = w.each ?? (() => { const st = staffOf(s, b, wpCtx(s)); return st.powers.map(p => (st.raw > 0 ? (w.wp * p) / st.raw : 0)); })();
+  return each.filter(x => x > 0).map(x => P.roster.ticketIrPerWp * x);
+};
 
 /** D-0669, D-0690: the Inn's tier-1 upgrade, the Wanted notice (the card's special; its node id in the Inn's tree); D-1068: the Captive Market's too. */
 export const INN_SEEK_NODE = 'special:Wanted notice';
@@ -886,8 +900,8 @@ export const innLooks = (s: GameState): string[] => looksLines(s, 'Inn');
  * lean at that star making it that star (as a loot ticket, Claude's), the notices' leans on top (the Kin notice's are newTicket's, D-1068).
  * Made at the End week click on the prepared week (D-0721), so its leans are fixed there.
  */
-export function innTicket(s: GameState): Ticket {
-  const star = drawTicketStar(s, 'recruit', ticketIr(s, 'Inn'));
+export function innTicket(s: GameState, ir = ticketIr(s, 'Inn')): Ticket { // point 1251: one a Recruiter, at its own rarity (ticketIrs)
+  const star = drawTicketStar(s, 'recruit', ir);
   return newTicket(s, 'recruit', star, 1, 'inn', [...(star >= 1.5 ? [promiseLean(s.rng, star)] : []), ...innLeans(s)], false);
 }
 /** D-1068: the Captive Market stands: it opens selling captives. */
@@ -897,11 +911,13 @@ export const captiveMarketOpen = (s: GameState): boolean => !!s.base.buildings[C
  * Captive Market's captive ticket, as the Inn's recruit (its Effectiveness the increased rarity), its Wanted notice's lean; only once the
  * pens stand (a captive needs a pen). The buy step is gone. null when it gives none.
  */
-export function captiveMarketTicket(s: GameState): Ticket | null {
+export function captiveMarketTicket(s: GameState, ir = ticketIr(s, CAPTIVE_MARKET)): Ticket | null {
   if (buildingOutput(s, CAPTIVE_MARKET) <= 0 || !pensOpen(s)) return null;
-  const star = drawTicketStar(s, 'captive', ticketIr(s, CAPTIVE_MARKET));
+  const star = drawTicketStar(s, 'captive', ir);
   return newTicket(s, 'captive', star, 1, 'captiveMarket', [...(star >= 1.5 ? [promiseLean(s.rng, star)] : []), ...seekLeans(s, CAPTIVE_MARKET)], false);
 }
+/** Point 1251: the Captive Market's tickets this week, one a Trafficker at work, each at its own rarity (none before the pens). */
+export const captiveMarketTickets = (s: GameState): Ticket[] => (pensOpen(s) ? ticketIrs(s, CAPTIVE_MARKET).map(ir => captiveMarketTicket(s, ir)).filter((x): x is Ticket => !!x) : []);
 /** A star row's mean quality star (rowStar's draw read as its expectation, no rng): the Research screen's Inn and Market key number. */
 export function rowMeanStar(steps: number, rows: number[][] = P.quest.innRows): number {
   const row = starRow(steps, rows);

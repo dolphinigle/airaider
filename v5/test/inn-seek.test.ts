@@ -17,6 +17,7 @@ function inn(bought: boolean, seek?: string): GameState {
   const s = newGame({ seed: 41 });
   s.base.buildings.Inn = makeBuilding('Inn');
   s.base.output.Inn = 5;
+  s.base.buildings.Inn.jobs[0]!.workers = [s.roster.mercs[0]!.id]; // D-1103 point 1251: an Unknown comes for each Recruiter at work
   if (bought) s.base.buildings.Inn.nodes[INN_SEEK_NODE] = 1;
   if (seek) s.base.buildings.Inn.seek = seek;
   s.screen = { name: 'building', id: 'Inn' };

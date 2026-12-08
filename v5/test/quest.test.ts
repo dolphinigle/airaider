@@ -431,6 +431,7 @@ describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
   it('22. a staffed Inn yields one recruit Stranger at week\'s end, an unstaffed one none, whatever the output', () => {
     const s = newGame({ seed: 31 });
     s.base.buildings.Inn = makeBuilding('Inn');
+    s.base.buildings.Inn.jobs[0]!.workers = [s.roster.mercs[0]!.id]; // D-1103 point 1251: one ticket a Recruiter at work
     for (const [out, n] of [[0, 0], [1, 1], [2.5, 1]] as const) {
       const x = clone(s);
       x.base.output.Inn = out;

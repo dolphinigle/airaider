@@ -6540,8 +6540,8 @@
     {
      "name": "Trafficker",
      "skill": "Leadership; mercs only",
-     "slots": 1,
-     "note": ""
+     "slots": 2,
+     "note": "slot 2 at T3"
     }
    ],
    "base": {
@@ -6752,13 +6752,13 @@
     {
      "name": "Recruiter",
      "skill": "Leadership; mercs only",
-     "slots": 1,
-     "note": ""
+     "slots": 2,
+     "note": "slot 2 at T3"
     }
    ],
    "base": {
     "goods": [],
-    "text": "a recruit Unknown each staffed week"
+    "text": "a recruit Unknown a week for each Recruiter at work"
    },
    "opens": null,
    "upgrades": [

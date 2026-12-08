@@ -104,7 +104,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     for (const b of ['War Room', 'Prison', 'Thrall Mess', 'Discipline Yard', "Broker's Hall", 'Contracts Office', 'Market']) expect(JOBS[b]).toEqual([]); // D-1094 point 35, D-1096 point 38: no Job; D-1122 (D-1103 point 356): the Market's Trader is gone
     expect([job('Embassy').name, job('Embassy').skill, job('Embassy').max]).toEqual(['Envoy', 'Negotiation', null]); // D-1122: Negotiation's Job, capped at half the factions in its tree
     expect([job('Torture Chamber').name, job('Torture Chamber').max]).toEqual(['Thrall master', null]); // D-1063: unlimited places
-    expect([job('Captive Market').name, job('Captive Market').skill, job('Captive Market').max, job('Captive Market').who]).toEqual(['Trafficker', 'Leadership', 1, 'merc']); // D-1068: the Inn for captives; D-1103 point 561: Leadership
+    expect([job('Captive Market').name, job('Captive Market').skill, job('Captive Market').max, job('Captive Market').who]).toEqual(['Trafficker', 'Leadership', 2, 'merc']); // D-1068: the Inn for captives; D-1103 point 561: Leadership; point 1251: a second at T3
     expect([job('Dormitory').name, job('Dormitory').skill, job('Dormitory').max]).toEqual(['Maid', 'Athletics', 1]); // D-1103 point 542
     expect([job('Common Room').max, job('Brewery').skill, job('Scriptorium').name, job('Atelier').skill]).toEqual([1, 'Roguery', 'Scribe', 'Artistry']); // points 532, 559, 562, 553
     expect(JOBS['Captive Yard']).toEqual([]); // D-1188: no Job (its Warden went to the Training Pit; D-1244: a conversion lesson of its own)
@@ -157,11 +157,11 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     const ys = treeOf('Farm').filter(n => n.kind === 'yield');
     expect(ys.map(n => [n.good, n.tier])).toEqual([['grain', 1], ['flax', 1], ['fruit', 1], ['flowers', 1], ['smokeleaf', 1]]); // D-1136: the whole Farm is T1 (point 567)
   });
-  it('D-0349: building the Inn includes its only Recruiter slot at T1', () => {
+  it('D-0349: building the Inn includes its Recruiter slot at T1; D-1103 point 1251: a second at T3', () => {
     const s = rich(), inn = s.base.buildings.Inn!, m = s.roster.mercs.find(m => m.skills.Leadership)!;
     expect(inn.tier).toBe(1);
     expect(inn.jobs[0]!.slots).toBe(1);
-    expect(treeOf('Inn').some(n => n.kind === 'slot')).toBe(false);
+    expect(treeOf('Inn').filter(n => n.kind === 'slot').map(n => [n.tier, n.max])).toEqual([[3, 1]]);
     run(s, { t: 'assign', building: 'Inn', job: 0, unit: m.id });
     week(s);
     expect(s.base.output.Inn).toBeGreaterThan(0);
