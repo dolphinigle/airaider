@@ -33,4 +33,4 @@ const res = {
   merc: { today: at(null, {}, 'merc'), rework: at('Colosseum', REWORK, 'merc'), reworkOut: at('Colosseum', REWORK, 'merc', true) },
   thrall: { today: at(null, {}, 'thrall'), rework: at('Guild Hall', REWORK, 'thrall', false, Z), reworkOut: at('Guild Hall', REWORK, 'thrall', true, Z) },
 };
-console.log(JSON.stringify(res));
+if (process.argv[1]?.endsWith('rework.mjs')) console.log(JSON.stringify(res)); // only when run, not when imported (mix.mjs)

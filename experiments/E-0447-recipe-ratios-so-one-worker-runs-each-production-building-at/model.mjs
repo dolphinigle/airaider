@@ -107,8 +107,10 @@ export function workers(B, L, opts = {}) {
   // of h manpower each (D-1060), so masters = (m - squad) / (1 + k h); every place but the squad's and the masters' is a thrall's. A merc
   // eats the row's Morale goods a merc (mGoods / m), a thrall its dread goods (D.thralls.goods, D-1063), and the masters' Torture Chamber
   // toggles draw base x net each (D-1069)
-  const thrall = opts.company === 'thrall', th = D.thralls;
-  const masters = thrall ? (r.m - r.squad) / (1 + th.k * th.h) : 0, thralls = masters * (thrall ? th.k : 0), mercs = r.m - th.h * thralls;
+  // opts.thrallShare f (the mixed spot check, point 1269): f of the non-squad manpower in masters with their thralls, the rest merc workers;
+  // company 'thrall' is f = 1
+  const th = D.thralls, f = opts.company === 'thrall' ? 1 : (opts.thrallShare ?? 0), thrall = f > 0;
+  const masters = (f * (r.m - r.squad)) / (1 + th.k * th.h), thralls = masters * th.k, mercs = r.m - th.h * thralls;
   // 1. the Morale goods: the row's mGoods (a merc's share of it each) spread evenly over the need options (R10's method; derive.mjs workAt)
   const needOpts = Object.values(C.needs).flat().filter(i => i.goods.length && (opts.spread === 'top' ? i.tier === t || (t === 1 && i.tier === 1) : i.tier <= t));
   // opts.z (D-1103 point 1269): the thrall's upkeep share, with the Morale staff's service split by weight (a merc 1, a thrall z: W / (mercs +
@@ -146,7 +148,7 @@ export function workers(B, L, opts = {}) {
   return { L, t, base, net, gross, p: r.p, eff: r.eff, tog: r.tog, mGoods: r.mGoods, pGoods: r.pGoods, producers: r.producers, squad: r.squad, pStaff: r.pStaff, m: r.m,
     rows, total: sum(rows.map(x => x.workers)), demandWp: sum(rows.map(x => x.demand)), options: needOpts.length, mercs, masters, thralls,
     // the home producers the company has: the row's for mercs; for thralls, the thralls less the Morale and Prestige places they fill
-    producersHave: thrall ? thralls - r.mStaff - r.pStaff : r.producers };
+    producersHave: mercs - r.squad - masters + thralls - r.mStaff - r.pStaff, mercGoods, dread: thrall ? dread : 0 };
 }
 
 /** The toggles of buildings outside the Core Balancing Table's rows (quest and other buildings, the captive ones), all on: the
