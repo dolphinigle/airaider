@@ -768,3 +768,13 @@ v6's settings list each kind of AI text on its own switch (the end-of-week repor
 The designer, verbatim: “ad a todo later for v6: for the offline version, we want the comments to all be based on archetype, e.g., add like 50 possible dialogues per archetype or something for each sitaution”.
 
 With the AI off (or its kind switched off, FT-086), every comment a unit makes comes from a written pool per archetype and situation (about 50 lines each): the week's comments, quest lines, reactions to events, level-ups, the way home, greetings. v5 already has two such pools (E-0474's greetings, E-0475's quest remarks), and D-1103 point 1213 makes dealt pools the preferred way; v6 extends them to every situation the stock lines cover today.
+
+## FT-088 — Scenarios where the Market opens only on some weeks
+
+**Status:** for the scenarios (FT-017) · **Reported:** 2026-12-08
+
+The designer, verbatim: “pls add to todo: some (harder) scenarios can allwo market to only open on certain weeks.”
+
+A harder scenario can set the weeks the Market opens (a fair every few weeks, or closed in winter), so the company must stock up ahead.
+
+The designer on a winter closing in the default game, 2026-12-08, verbatim: “actually, make market not open on winters by default.” then “ok nvm thats too annoying” and “just reserve for harder scenairos”. So the default game's Market stays open every week; the closed weeks belong to harder scenarios only.

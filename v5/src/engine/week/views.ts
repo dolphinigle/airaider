@@ -165,10 +165,10 @@ export function moraleParts(s: GameState, m: Merc): MoraleParts {
 export const unmetMercs = (s: GameState): Record<string, string[]> => unmetByNeed(projectWeek(s).projected);
 
 /** One line of a unit's Morale (Terror) breakdown, RimWorld's mood list (D-0541). */
-export interface MoraleRow { kind: 'need' | 'trait' | 'relic' | 'penalty' | 'moodlet'; label: string; icon: string; value: number; tip: string[] }
+export interface MoraleRow { kind: 'need' | 'trait' | 'relic' | 'penalty' | 'moodlet'; label: string; icon: string; value: number; tip: string[]; from?: string; need?: string } // from: the good an item drew; need: a need row's need (D-1103 point 1264)
 export interface MoraleSources {
   stat: 'Morale' | 'Terror';
-  rows: MoraleRow[];        // highest first: what gives the most, the 0 rows (a need not met, with why), then what takes
+  rows: MoraleRow[];        // the moodlets, relic and traits, then the needs, then the penalties; the biggest effect first in each (D-1103 point 1264)
   total: number;            // the projected Morale (Terror) after this week (moraleParts.total)
   now: number;              // as last set at End week
   level: number;            // the unit's level now
@@ -180,11 +180,12 @@ export interface MoraleSources {
  * D-0541 (the designer, 2026-11-11: "for a merc need to see where the morale is coming from like in rimworld"): moraleParts as one
  * list of rows, after this week as planned: every need (a thrall: dread) with its score, the items it got in the tip, and a need at 0
  * with the reason it is (its building not built, dark, no worker, its goods out or off); then traits, the room (cell) relic, a
- * penalty row for each basic need left unmet (D-0546). Sorted by value, highest first. Display only: the numbers are moraleParts'.
+ * penalty row for each basic need left unmet (D-0546). The special rows first (moodlets, relic, traits), then the needs a row an item (D-1103 point 1264), then the penalties, the biggest effect (gain or loss) first in each. Display only: the numbers are moraleParts'.
  */
 export function moraleSources(s: GameState, m: Merc): MoraleSources {
   const parts = moraleParts(s, m), p = projectWeek(s), ps = allUnits(p.projected).some(x => x.id === m.id) ? p.projected : s;
   const terror = !!m.thrall, rows: MoraleRow[] = [], whys: Record<string, string> = {};
+  const pu = allUnits(ps).find(x => x.id === m.id);
   const left = (g: string): number => (ps.stock[g] ?? 0) + (ps.base.flows[g]?.used ?? 0); // the stock the baskets drew from
   for (const need of terror ? DREADS : NEEDS) {
     const v = parts.needs[need] ?? 0, bname = NEED_BUILDING[need], b = ps.base.buildings[bname];
@@ -204,7 +205,16 @@ export function moraleSources(s: GameState, m: Merc): MoraleSources {
     else if (v <= EPS) why = out[0] ?? (items.some(i => i.goods.length) ? `${terror ? 'their' : `${m.name}'s`} goods are off` : 'nothing reached them');
     if (why) whys[need] = why;
     const tip = why ? [why] : [...(free ? ['met free this week'] : []), ...counted, ...out];
-    rows.push({ kind: 'need', label: needName(need), icon: NEED_GLYPH[need] ?? '•', value: v, tip });
+    // D-1103 point 1264 (the designer: "merc morale / terror in rimwrold style shown, e.g., +10 warm bath (from <wood icon>) etc as
+    // flavors"): a need that gave something is one row an item ("Hot bath", from 🪵 wood; "Linen", from 🧻 alone when the names match) and one
+    // for the staff, scaled to add up to it
+    const its = v > EPS ? pu?.needParts?.[need] ?? [] : [], sum = its.reduce((a, x) => a + x.v, 0);
+    if (its.length && sum > EPS) {
+      for (const x of its) rows.push({ kind: 'need', need, label: x.label, icon: NEED_GLYPH[need] ?? '•', value: x.v * v / sum,
+        from: x.good ? `${goodGlyph(x.good)}${x.label.toLowerCase() === x.good ? '' : ` ${x.good}`}` : undefined, tip: [needName(need), x.good ? `from ${x.good}` : 'the staff\'s service', ...(free ? ['met free this week'] : []), ...out] });
+      continue;
+    }
+    rows.push({ kind: 'need', need, label: needName(need), icon: NEED_GLYPH[need] ?? '•', value: v, tip });
   }
   // D-1067: the Morale buildings' staff serve the thralls too
   if (terror && (parts.needs.Service ?? 0) > EPS) rows.push({ kind: 'need', label: 'Staff service', icon: '🎭', value: parts.needs.Service!, tip: ['the Morale buildings\' staff serve the thralls as well as the mercs'] });
@@ -217,7 +227,11 @@ export function moraleSources(s: GameState, m: Merc): MoraleSources {
   // The designer, 2026-11-15: "change \"no food\" to \"no mess hall\" or osmething, its misleading": the penalty row names its cause
   // ("Mess Hall has no worker", "Tavern not built"), or that the need's goods ran out, never a bare "No Food"
   for (const x of parts.unmet) rows.push({ kind: 'penalty', label: whys[x.need] ?? `${x.need} goods ran out`, icon: NEED_GLYPH[x.need] ?? '•', value: x.v, tip: x.need === 'Food' ? ['no Food Morale this week', ...(whys.Food ? [whys.Food] : [])] : [`got none of its ${x.need} goods this week: all out`] });
-  rows.sort((a, b) => b.value - a.value); // stable: needs keep their order among equals
+  // D-1103 point 1264 (the designer: "make sure the non standard ones (eg events, relationship, relics, etc) are at the top, and the
+  // standard ones (like needs) are below"): the moodlets, the relic and the traits first, then the needs item by item, then the penalties;
+  // within each, "like in rimworld sorted by how severe": the biggest effect first, gain or loss (stable: needs keep their order among equals)
+  const GROUP: Record<MoraleRow['kind'], number> = { moodlet: 0, relic: 1, trait: 2, need: 3, penalty: 4 };
+  rows.sort((a, b) => GROUP[a.kind] - GROUP[b.kind] || Math.abs(b.value) - Math.abs(a.value));
   const g = levelGate(s, m);
   return { stat: g.stat, rows, total: parts.total, now: m.morale, level: m.level, need: g.need, short: g.need != null ? Math.max(0, round1(g.need - parts.total)) : 0, support: g.xp.support };
 }

@@ -93,6 +93,7 @@ export interface Merc {
   injuries: Injury[];      // at most 3 (D-0305); a down past them stacks on a held one (D-1112: no death)
   morale: number;          // last week's Morale (Terror for a thrall) score (D-0291, D-0299)
   needs: Record<string, number>; // last week's score per need (per dread for a thrall): the Needs screen
+  needParts?: Record<string, { label: string; good: string | null; v: number }[]>; // D-1103 point 1264: last week's need score item by item (consumeNeeds; the card's mood list)
   unmet?: string[];        // D-0546: the basic needs last week left unmet (P.morale.unmetPenalty's keys; consumeNeeds sets it, setMorale reads it); mercs only
   moraleLevel: number;     // the highest level that score supports: caps every trained skill (D-0298)
   worn?: WornEffect | null; // D-1022, D-1179: what the relic it holds adds to its skills and attributes (x 0.5 off its Type), a derived read of Relic.holder kept by base's syncWorn after every step

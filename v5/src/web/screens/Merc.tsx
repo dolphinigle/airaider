@@ -90,14 +90,27 @@ function Who({ s, m, children }: { s: GameState; m: Merc; children?: ReactNode }
   // D-0818: the race reads as a word too (four human peoples share no one face, so the icon alone would hide which)
   // D-1102 point 4 (the designer: "you want to put the traits all above, next to ghe dner and backgrounds"): every trait here, who it is first
   const who = [...m.traits.filter(t => WHO.includes(t.kind)), ...m.traits.filter(t => !WHO.includes(t.kind))];
-  return <span className="mc-who" data-testid="traits-who">{who.map(t => t.kind === 'race'
+  // D-1103 point 1263: the orientation (D-1123 point 436) beside the gender, a word chip; its tip says who they are drawn to
+  const ori = m.orientation ?? 'Straight';
+  const oriChip = <Chip key="orientation" size="sm" icon="💞" text={ori} tip={[ori, 'Orientation', ORI_TIP[ori]]} />;
+  const chips = who.map(t => t.kind === 'race'
     ? <Chip key={t.name} size="sm" icon={<TraitArt kind={t.kind} name={t.name} />} text={raceLabel(t.name)} tip={[raceLabel(t.name), 'Race', traitLines(m, t, mor).join(' · ')]} />
     : t.kind === 'build' // D-1212: the Body type in words (it carries no stat)
       ? <Chip key={t.name} size="sm" icon={<TraitArt kind={t.kind} name={t.name} />} text={`Body type: ${bodyShown(t.name)}`} tip={['Body type', t.name, 'how they are drawn; no effect on skills']} />
       : t.kind === 'background' // D-1103 point 1002 (the designer: "background with 'shown as' should have it in the icon"): its icon and the name it is shown as
         ? <Chip key={t.name} size="sm" icon={<TraitArt kind={t.kind} name={t.name} />} text={t.skin ?? t.name} tip={[t.skin ?? t.name, t.skin ? `Background: ${t.name}` : 'Background', traitLines(m, t, mor).filter(x => !x.startsWith('shown as')).join(' · ')]} />
-        : <TraitIcon key={t.name} kind={t.kind} name={t.name} extra={traitLines(m, t, mor).join(' · ')} />)}{children}</span>;
+        : <TraitIcon key={t.name} kind={t.kind} name={t.name} extra={traitLines(m, t, mor).join(' · ')} />);
+  const at = who.findIndex(t => t.kind === 'gender');
+  chips.splice(at < 0 ? Math.min(chips.length, 2) : at + 1, 0, oriChip);
+  return <span className="mc-who" data-testid="traits-who">{chips}{children}</span>;
 }
+
+const ORI_TIP: Record<string, string> = {
+  Straight: 'drawn to the other gender',
+  Bisexual: 'drawn to either gender',
+  Gay: 'drawn to their own gender',
+  Asexual: 'rarely falls in love',
+};
 
 function PowerEmblem({ s, m }: { s: GameState; m: Merc }) {
   const fm = fightMerc(s, m, maxHp(m));
@@ -136,22 +149,30 @@ function Bio({ m, send }: { m: Merc; send?: Send }) {
 /** D-0541 (RimWorld's mood list): where the Morale (Terror) after this week comes from, one row a source (moraleSources), the
  * total, and the next level's need with the shortfall. Opened by the level block's gauge, on the card and the inspector alike. */
 function MoraleList({ s, m, at, onClose }: { s: GameState; m: Merc; at: HTMLElement | null; onClose: () => void }) {
-  const ms = at ? moraleSources(s, m) : null;
+  return (
+    <Popover anchor={at} open={!!at} onClose={onClose} title={m.thrall ? 'Terror' : 'Morale'} testid="morale-list">
+      {at && <MoodRows s={s} m={m} />}
+    </Popover>
+  );
+}
+
+/** The list's rows (D-0541; D-1103 point 1264: a need item by item, "Hot bath +3 · from 🪵 wood", as RimWorld's mood list), the total and
+ *  the next level's need: in the gauge's popover and in the card's own Morale (Terror) panel. */
+function MoodRows({ s, m }: { s: GameState; m: Merc }) {
+  const ms = moraleSources(s, m);
   const sg = (v: number): string => (Math.abs(v) < 0.05 ? '0' : `${v > 0 ? '+' : '−'}${num(Math.abs(v))}`);
   return (
-    <Popover anchor={at} open={!!at} onClose={onClose} title={ms?.stat ?? 'Morale'} testid="morale-list">
-      {ms && <div className="mc-ml">
-        {ms.rows.map(r => (
-          <div key={`${r.kind}-${r.label}`} className={`mc-mlrow ${r.value > 0.04 ? 'up' : r.value < -0.04 ? 'down' : 'zero'}`} data-testid="morale-row" {...tip([r.label, ...r.tip])}>
+      <div className="mc-ml">
+        {ms.rows.map((r, k) => (
+          <div key={`${r.kind}-${r.label}-${k}`} className={`mc-mlrow ${r.value > 0.04 ? 'up' : r.value < -0.04 ? 'down' : 'zero'}`} data-testid="morale-row" {...tip([r.label, ...r.tip])}>
             <span className="mc-mlic" aria-hidden="true">{r.icon}</span>
-            <span className="mc-mlname">{r.label}{r.value <= 0.04 && r.value >= -0.04 && r.tip[0] ? <small className="mc-mlwhy">{r.tip[0]}</small> : null}</span>
+            <span className="mc-mlname">{r.label}{r.from ? <small className="mc-mlwhy">from {r.from}</small> : r.value <= 0.04 && r.value >= -0.04 && r.tip[0] ? <small className="mc-mlwhy">{r.tip[0]}</small> : null}</span>
             <b className="mc-mlv">{sg(r.value)}</b>
           </div>
         ))}
         <div className="mc-mlrow total" data-testid="morale-total" {...tip(['Total', 'after this week as planned', `now ${num(ms.now)}`])}><span className="mc-mlic" aria-hidden="true">{ms.stat === 'Terror' ? '⛓' : '🙂'}</span><span className="mc-mlname">Total</span><b className="mc-mlv"><MoraleArrow now={ms.now} after={ms.total} /></b></div>
         <div className="mc-mlneed" data-testid="morale-need">{`Supports Lv ${ms.support} · `}{ms.level >= P.roster.maxLevel ? 'Top level' : ms.need == null ? `Lv ${ms.level + 1} out of reach` : `Lv ${ms.level + 1} needs ${num(ms.need)}${ms.short > 0 ? ` · ${num(ms.short)} short` : ' ✓'}`}</div>
-      </div>}
-    </Popover>
+      </div>
   );
 }
 
@@ -600,6 +621,7 @@ export function MercSheet({ s, cs, send, act, m }: Cs & { act: (cmd: Command) =>
             <Panel icon="⚔" title="Fights with" cls="mc-p-fight">
               <Abilities s={s} m={m} send={send} />
             </Panel>
+            {!m.captive && <Panel icon={m.thrall ? '⛓' : '🙂'} title={m.thrall ? 'Terror' : 'Morale'} cls="mc-p-mood"><MoodRows s={s} m={m} /></Panel>}{/* D-1103 point 1264 */}
             </div>
           </div>
           <Relations s={s} id={m.id} />

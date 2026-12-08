@@ -131,13 +131,20 @@ describe('week/views: the projection agrees with End week', () => {
 });
 
 describe('week/views: moraleSources, the Morale list (D-0541)', () => {
-  it('lists every need (a thrall: dread), sorted highest first, the rows adding to the total', () => {
+  it('lists every need (a thrall: dread; D-1103 point 1264: item by item where it gave), the special rows first and the biggest effect first in each group, the rows adding to the total', () => {
     for (const m of allUnits(s0)) {
       const ms = moraleSources(s0, m), p = moraleParts(s0, m);
       expect(ms.total, m.name).toBe(p.total);
       expect(ms.rows.reduce((a, r) => a + r.value, 0), m.name).toBeCloseTo(p.total, 1); // setMorale rounds to two decimals
-      expect(ms.rows.filter(r => r.kind === 'need').map(r => r.label).sort(), m.name).toEqual([...(m.thrall ? DREADS : ['Food', 'Drink', 'Hygiene', 'Clothing', 'Medicine', 'Entertainment', 'Quarters'])].sort()); // D-1136: Quarters, the seventh need
-      for (let i = 1; i < ms.rows.length; i++) expect(ms.rows[i - 1]!.value, m.name).toBeGreaterThanOrEqual(ms.rows[i]!.value);
+      expect([...new Set(ms.rows.filter(r => r.kind === 'need').map(r => r.need))].sort(), m.name).toEqual([...(m.thrall ? DREADS : ['Food', 'Drink', 'Hygiene', 'Clothing', 'Medicine', 'Entertainment', 'Quarters'])].sort()); // D-1136: Quarters, the seventh need
+      const G = { moodlet: 0, relic: 1, trait: 2, need: 3, penalty: 4 };
+      for (let i = 1; i < ms.rows.length; i++) {
+        const a = ms.rows[i - 1]!, b = ms.rows[i]!;
+        expect(G[a.kind], m.name).toBeLessThanOrEqual(G[b.kind]);
+        if (a.kind === b.kind) expect(Math.abs(a.value), m.name).toBeGreaterThanOrEqual(Math.abs(b.value));
+      }
+      // an item row names its good ("Hot bath", from 🪵 wood) and the need's rows add up to its score
+      for (const [need, v] of Object.entries(p.needs)) if (v > 0) expect(ms.rows.filter(r => r.need === need).reduce((a, r) => a + r.value, 0), `${m.name} ${need}`).toBeCloseTo(v, 6);
       for (const r of ms.rows) if (r.kind === 'need' && r.value > 0) expect(r.tip.length, `${m.name} ${r.label}: the items it got`).toBeGreaterThan(0);
       expect(ms.short, m.name).toBeCloseTo(ms.need == null ? 0 : Math.max(0, Math.round((ms.need - p.total) * 10) / 10), 9);
     }

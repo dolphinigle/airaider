@@ -443,7 +443,7 @@ export function joinAccess(s: GameState, unit: string, thrall: boolean): void {
 }
 
 // ration: a basic need drawn with no Morale (its building not serving: D-0451); eff: the item's node efficiency (D-0292)
-interface Basket { unit: Merc; need: string; items: { tier: number; own: number; good: string | null; cover: number; eff: number }[]; mult: number; free?: boolean; ration?: boolean }
+interface Basket { unit: Merc; need: string; items: { tier: number; own: number; good: string | null; cover: number; eff: number; label: string }[]; mult: number; free?: boolean; ration?: boolean }
 
 /**
  * Each unit's baskets this week (D-0927: every item draws its own tier's X; was the split basket, D-0302); every item's cover starts whole (consumeNeeds shares a short
@@ -468,19 +468,19 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
         const ne = nodeEffs(s, nb!);
         for (const i of servedItems(s, need, free)) {
           const eff = i.node ? (ne[i.node] ?? 1) : 1;
-          if (!i.goods.length) { items.push({ tier: i.tier, own: i.tier, good: null, cover: 1, eff }); continue; } // a room or service (Common Room, Den)
+          if (!i.goods.length) { items.push({ tier: i.tier, own: i.tier, good: null, cover: 1, eff, label: i.label }); continue; } // a room or service (Common Room, Den)
           const g = free ? i.goods[0]! : itemGood(s, u, i.goods);
           // D-1136 (D-1103 points 531, 540): Quarters starts at zero stock with no penalty and its goods are extras: a good the stock lacks is
           // left out of the basket (no shortage named, nothing scored), as the merc's own picks are
           if (g && need === 'Quarters' && !free && !((s.stock[g] ?? 0) > EPS)) continue;
-          if (g) items.push({ tier: goodLevel(s, need, g, i.tier), own: i.tier, good: g, cover: 1, eff }); // D-0931: drawn and scored at its spending level
+          if (g) items.push({ tier: goodLevel(s, need, g, i.tier), own: i.tier, good: g, cover: 1, eff, label: i.label }); // D-0931: drawn and scored at its spending level
         }
         // D-1103 points 538-540 (D-1136): a merc's own Quarters goods, beside the fixed ones: a tier's picks once that tier's fixed item is
         // bought and lit (its toggle aside), each an item of its tier; optional extras, drawn only while the stock holds the good
         if (need === 'Quarters' && !u.thrall) for (const i of needItems(need).filter((x, k, all) => x.tier >= 2 && x.node && all.findIndex(y => y.tier === x.tier && y.node) === k /* point 982: two fixed items a tier, the first opens the picks */ && (activeNodes(s, nb!)[x.node] ?? 0) > 0 && (activeNodes(s, nb!)[OWN_NODE(x.tier)] ?? 0) > 0)) // point 959: and its own comforts bought
           for (const g of u.quarters?.[i.tier] ?? []) if (hasAccess(s, u.id, g) && (free || (s.stock[g] ?? 0) > EPS))
-            items.push({ tier: goodLevel(s, need, g, i.tier), own: i.tier, good: g, cover: 1, eff: ne[i.node!] ?? 1 });
-      } else for (const i of needItems(need).filter(x => x.tier === 1 && x.goods.length)) items.push({ tier: 1, own: 1, good: i.goods[0]!, cover: 1, eff: 1 });
+            items.push({ tier: goodLevel(s, need, g, i.tier), own: i.tier, good: g, cover: 1, eff: ne[i.node!] ?? 1, label: g[0]!.toUpperCase() + g.slice(1) });
+      } else for (const i of needItems(need).filter(x => x.tier === 1 && x.goods.length)) items.push({ tier: 1, own: 1, good: i.goods[0]!, cover: 1, eff: 1, label: i.label });
       out.push({ unit: u, need, items, mult: drainMult(s, need) * needsMult(s), ...(free ? { free } : {}), ...(served ? {} : { ration: true }) }); // D-0406: Need Drain draws ×2
     }
   }
@@ -552,7 +552,7 @@ export const noFed = (): FedShares => ({ Food: {}, Drink: {} });
 export function consumeNeeds(s: GameState, ev: GameEvent[], fed?: FedShares): Record<string, number> {
   const bs = baskets(s), { cover } = shareOut(s, bs, g => s.stock[g] ?? 0);
   for (const [g, c] of Object.entries(cover)) if (c < 1 - EPS) ev.push({ t: 'shortage', good: g, text: `Not enough ${g} for everyone: each gets ${Math.round(c * 100)}% of their share this week.` });
-  for (const u of allUnits(s)) { u.needs = {}; if (!u.thrall) u.unmet = Object.keys(P.morale.unmetPenalty); } // a need with no basket is unmet
+  for (const u of allUnits(s)) { u.needs = {}; u.needParts = {}; if (!u.thrall) u.unmet = Object.keys(P.morale.unmetPenalty); } // a need with no basket is unmet
   if (fed) for (const need of LEAVE_NEEDS) { fed[need] = {}; for (const m of s.roster.mercs) fed[need][m.id] = 0; }
   const lines = new Map<string, { good: string; amount: number; who: string; need: string; units: number; thrall: boolean; cover: number; wear: boolean }>();
   for (const b of bs) {
@@ -620,7 +620,13 @@ function needScore(s: GameState, b: Basket): number {
   const name = Object.keys(NEED_OF).find(x => NEED_OF[x] === b.need)!, bld = s.base.buildings[name]!;
   if (!b.items.some(i => i.cover > EPS) && servedItems(s, b.need).length) return 0; // nothing reached the unit: not served
   const points = b.items.reduce((a, i) => a + itemPoints(b.need, i.tier, i.own) * i.cover * i.eff, 0) * bld.eff; // a short good counts for its part (shareOut); an item at its node's efficiency (D-0292)
-  return Math.round((points + (isDread(b.need) ? 0 : servicePoints(s, name))) * 100) / 100;
+  const service = isDread(b.need) ? 0 : servicePoints(s, name);
+  // D-1103 point 1264: each item's part (and the staff's) for the card's mood list, RimWorld's "+3 Hot bath (wood)"; display only
+  (b.unit.needParts ??= {})[b.need] = [
+    ...b.items.map(i => ({ label: i.label, good: i.good, v: itemPoints(b.need, i.tier, i.own) * i.cover * i.eff * bld.eff })).filter(x => x.v > EPS),
+    ...(service > EPS ? [{ label: `${name} staff`, good: null, v: service }] : []),
+  ];
+  return Math.round((points + service) * 100) / 100;
 }
 
 // ------------------------------------------------------------ step 5: Morale and Terror
