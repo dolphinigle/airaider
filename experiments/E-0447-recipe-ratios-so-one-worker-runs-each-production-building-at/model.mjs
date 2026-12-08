@@ -111,10 +111,14 @@ export function workers(B, L, opts = {}) {
   const masters = thrall ? (r.m - r.squad) / (1 + th.k * th.h) : 0, thralls = masters * (thrall ? th.k : 0), mercs = r.m - th.h * thralls;
   // 1. the Morale goods: the row's mGoods (a merc's share of it each) spread evenly over the need options (R10's method; derive.mjs workAt)
   const needOpts = Object.values(C.needs).flat().filter(i => i.goods.length && (opts.spread === 'top' ? i.tier === t || (t === 1 && i.tier === 1) : i.tier <= t));
-  for (const i of needOpts) add(morale, chainWork(B, i.goods[0], (r.mGoods / r.m) * mercs / needOpts.length, split));
+  // opts.z (D-1103 point 1269): the thrall's upkeep share, with the Morale staff's service split by weight (a merc 1, a thrall z: W / (mercs +
+  // z thralls) a merc, z W / (...) a thrall); without it, the paper today (z = THRALL_UPKEEP_SHARE, a thrall's dread goods D.thralls.goods)
+  const U = r.mGoods / r.m + r.mStaffWp / r.m, wage = th.wage[L - 1], wt = mercs + (opts.z ?? 0) * thralls;
+  const mercGoods = thrall && opts.z != null ? U - r.mStaffWp / wt : r.mGoods / r.m, dread = thrall && opts.z != null ? opts.z * (U + wage) - (opts.z * r.mStaffWp) / wt : th.goods[L - 1];
   if (thrall) { const dreadOpts = Object.values(C.dreads).flat().filter(i => i.goods.length && i.tier <= t);
-    for (const i of dreadOpts) add(morale, chainWork(B, i.goods[0], thralls * th.goods[L - 1] / dreadOpts.length, split));
+    for (const i of dreadOpts) add(morale, chainWork(B, i.goods[0], thralls * dread / dreadOpts.length, split));
     for (const n of toggles('Torture Chamber').filter(n => n.tier <= t)) add(outside, chainWork(B, n.consumes[0], masters * base * net, split)); }
+  for (const i of needOpts) add(morale, chainWork(B, i.goods[0], mercGoods * mercs / needOpts.length, split));
   // 2. the Prestige toggles' goods (pGoods = pStaff x base x tog, R7): the staff spread evenly over the company's Prestige buildings, one
   // place each (D-1134; was a 9th at the Colosseum at Lv 21, a second Gladiator place that does not exist: the designer's "CRITICLA MISTAKE",
   // 2026-12-08). A merc company leaves out the Colosseum, a thrall company the Guild Hall (the caller drops it from PRESTIGE)

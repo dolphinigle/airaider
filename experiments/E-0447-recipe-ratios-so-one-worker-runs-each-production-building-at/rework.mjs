@@ -8,19 +8,22 @@
 import { book, workers, C, PRESTIGE } from './model.mjs';
 import { N } from './round2.mjs';
 const B = book(() => N, 0);
+// D-1103 point 1269: a thrall's upkeep share derived from parity (the lowest parity at Lv 11 / 16 / 21, 0.752, rounded down to the tenth),
+// the Morale staff's service split by weight; "today" is the paper's ¾ with the merc company's slice
+const Z = 0.7;
 export const REWORK = {
   Museum: [['Sketches', 2, 'art'], ['Runestone Hall', 3, 'runestones'], ['Portrait Gallery', 4, 'fine art']],
   Armory: [['Oiling', 2, 'oil'], ['Weapon Racks', 3, 'armaments'], ['Armour Fittings', 4, 'armour']],
   Port: [['Sailor Charms', 2, 'charms'], ['Salted Cargo', 3, 'preserved food'], ['Tea Clippers', 4, 'tea']],
 };
 const keep = JSON.parse(JSON.stringify(C.buildings)), base = PRESTIGE.slice();
-function at(skip, set, company, outside = false) {
+function at(skip, set, company, outside = false, z) {
   C.buildings.length = 0; C.buildings.push(...JSON.parse(JSON.stringify(keep)).filter(b => b.name !== skip));
   for (const [bn, list] of Object.entries(set)) { let b = C.buildings.find(x => x.name === bn); if (!b) { b = { name: bn, prestige: true, nodes: [] }; C.buildings.push(b); }
     b.nodes = b.nodes.filter(n => n.kind !== 'toggle').concat(list.map(([label, tier, g]) => ({ id: `toggle:${label}`, label, kind: 'toggle', tier, max: 1, consumes: [g] }))); }
   PRESTIGE.length = 0; PRESTIGE.push(...C.buildings.filter(b => b.prestige).map(b => b.name));
   const out = {};
-  for (const L of [11, 16, 21]) { const w = workers(B, L, { company, outside, captives: outside && company === 'thrall' });
+  for (const L of [11, 16, 21]) { const w = workers(B, L, { company, outside, captives: outside && company === 'thrall', z });
     out[L] = { ...Object.fromEntries(w.rows.map(r => [r.building, +r.workers.toFixed(3)])), total: +w.total.toFixed(3), squad: w.squad, have: +w.producersHave.toFixed(2),
       mercs: +w.mercs.toFixed(2), masters: +w.masters.toFixed(2), thralls: +w.thralls.toFixed(2), prestigeBuildings: PRESTIGE.length }; }
   C.buildings.length = 0; C.buildings.push(...JSON.parse(JSON.stringify(keep))); PRESTIGE.length = 0; PRESTIGE.push(...base);
@@ -28,6 +31,6 @@ function at(skip, set, company, outside = false) {
 }
 const res = {
   merc: { today: at(null, {}, 'merc'), rework: at('Colosseum', REWORK, 'merc'), reworkOut: at('Colosseum', REWORK, 'merc', true) },
-  thrall: { today: at(null, {}, 'thrall'), rework: at('Guild Hall', REWORK, 'thrall'), reworkOut: at('Guild Hall', REWORK, 'thrall', true) },
+  thrall: { today: at(null, {}, 'thrall'), rework: at('Guild Hall', REWORK, 'thrall', false, Z), reworkOut: at('Guild Hall', REWORK, 'thrall', true, Z) },
 };
 console.log(JSON.stringify(res));
