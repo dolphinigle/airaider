@@ -35,12 +35,6 @@ export function recruitSamples(r: RecruitReq, skip?: string): { greets: GoldSamp
   return { greets: order('greet', ok).slice(0, 2), cards: order('card', ok.filter(g => g.card)).slice(0, 1) };
 }
 
-/** D-0624: one everyday remark dealt by hash per call, each on a different subject (work, food, a squadmate, the camp, an animal,
- *  gear, sleep, the road), so the second small-talk line stops defaulting to the weather (E-0215 round 6: 15 of 30 about rain) */
-export const REMARKS = ['Got the fence fixed. Took all morning.', 'Whoever made the porridge, thank you.', 'My tentmate snores all night.',
-  'Somebody left the gate open again.', 'That grey mule bit me.', 'My boots are falling apart.', 'I slept badly. The cot creaks.',
-  'My feet hurt from all that walking.'];
-
 /** `skip`: a gold id whose own lines stay out of the deal (the lab, so a round is not an echo of the gold) */
 export function recruitPrompt(r: RecruitReq, skip?: string): AiPrompt {
   const props: Record<string, Schema> = {}, who = `${r.race} ${r.gender}`, { cards } = recruitSamples(r, skip);
@@ -63,8 +57,9 @@ export function recruitPrompt(r: RecruitReq, skip?: string): AiPrompt {
     `background: their exact former trade in one or two words, a specific kind of ${r.background.toLowerCase()}.`,
     // D-0618, D-0619: the dealt archetypes; E-0215 round 6 (the designer: prompts for cheap models are SIMPLE): the name and how it talks only
     // D-1103 point 1214 (E-0474): a merc's archetypes each carry a first greeting dealt from that archetype's pool
-    r.captive ? 'Archetypes that fit them, and how each talks:' : 'Archetypes that fit them, how each talks, and a first greeting from someone of that kind:',
-    ...r.archetypes.map(x => `- ${x.name}: ${x.talk || x.what}${x.greet ? `. "${x.greet}"` : ''}`),
+    // point 1281 (E-0477): and an everyday remark from that archetype's pool (D-0624's eight fixed remarks seeded one motif into an eighth of the cards)
+    r.captive ? 'Archetypes that fit them, and how each talks:' : 'Archetypes that fit them, how each talks, and a first greeting and an everyday remark from someone of that kind:',
+    ...r.archetypes.map(x => `- ${x.name}: ${x.talk || x.what}${x.greet ? `. Greeting: "${x.greet}"` : ''}${x.remark ? ` Remark: "${x.remark}"` : ''}`),
     'archetypes: two of the six that are unlike each other, or one alone.',
     'persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.',
     // D-0785: the voice set they speak with (E-0293: one recorded set per archetype and gender)
@@ -73,7 +68,7 @@ export function recruitPrompt(r: RecruitReq, skip?: string): AiPrompt {
     ...(r.leader && !r.captive ? [`The player leads the company. Everyone calls the leader ${r.leader}; this character may too, in some lines.`] : []), // D-1103 point 914
     r.captive
       ? `speechExamples: two plain everyday remarks in their tone, three to eight words each, no numbers, as "Fine. I'll go." or "Oh, lovely, soup again!"${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`
-      : `speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then an everyday remark like the Remark below.${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`,
+      : `speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then an everyday remark in the manner of the Remark shown for the voice you took, about a different small thing.${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`,
     // D-0620, D-0622: the first words a real person says to a stranger, the name dealt (D-0614). D-0613: a captive has no greeting
     ...(r.captive ? [] : [
       // D-1103 point 1214 (E-0474): shaped like the voice's dealt greeting, so the opening varies; D-0641: the skill is dealt (`does`), so the
@@ -90,7 +85,7 @@ export function recruitPrompt(r: RecruitReq, skip?: string): AiPrompt {
       'quartersUse: under the same list names, for each good picked in quarters, why they want it or what they do with it, without naming the good: two to six plain words, as "for a woodcarving hobby" or "to remember a lost sister".'] : []),
     'Bio and speech fit in a hundred forty characters. Examples from other characters:',
     'Bio: A border guide who led caravans and smugglers through the marshes for a price.',
-    ...(r.captive ? [] : [...cards.map(g => `Card line (${g.persona}): ${g.card}`), `Remark: ${REMARKS[hash(`${r.ref}:${r.name}:remark`) % REMARKS.length]}`]),
+    ...(r.captive ? [] : cards.map(g => `Card line (${g.persona}): ${g.card}`)),
   );
   Object.assign(props, { background: str, archetypes: arr(strEnum(r.archetypes.map(x => x.name)), 2, 1), persona: str, voice: strEnum(r.archetypes.map(x => x.name)), speech: str, speechExamples: arr(str, P.ai.speechExamples), bio: str, ...(r.quarters ? { quarters: obj(Object.fromEntries(Object.entries(r.quarters.pools).map(([t, pool]) => [quartersKey(t), arr(strEnum(pool), r.quarters!.n)]))), quartersUse: obj(Object.fromEntries(Object.keys(r.quarters.pools).map(t => [quartersKey(t), arr(str, r.quarters!.n)]))) } : {}), ...(r.captive ? {} : { greeting: str, lines: obj({ job: arr(str, 2), quest: arr(str, 2), gift: arr(str, 2) }) }) });
   return { name: 'recruit', system: 'You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.', user: lines.join('\n'), schema: obj(props) };

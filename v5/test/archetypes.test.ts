@@ -59,7 +59,7 @@ describe('D-0619 the archetype deal', () => {
       expect(m.persona).toBe(fallbackPersona(deal));
       expect(m.persona![0]).toBe(m.persona![0]!.toUpperCase());
       const req = s.ai.requests.find(r => r.kind === 'recruit' && r.ref === m.id);
-      if (req?.kind === 'recruit') expect(req.archetypes.map(({ greet: _, ...a }) => a)).toEqual(deal); // D-1103 point 1214: each with its dealt greeting
+      if (req?.kind === 'recruit') expect(req.archetypes.map(({ greet: _, remark: __, ...a }) => a)).toEqual(deal); // D-1103 point 1214: each with its dealt greeting; point 1281: and remark
     }
     unitArchetypes(s.seed, s.roster.mercs[0]!);
     expect(s.rng).toEqual(rng);

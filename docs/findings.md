@@ -237,6 +237,7 @@ Rules:
 - **Dealt sample pools make AI text better: a pool of written lines per category, a few dealt at random into the call as inspiration, gives variety and voice that prompt rules did not (the designer: 'has been working well'; the preferred way for AI text and AI-written prompts, D-1103 point 1213)** (E-0470)
 - **A merc's match on the quest as a plain fact plus three dealt lines of its archetype's sure or worried pool makes that merc say it in voice.** Haiku, live run call: the named merc spoke it 34 of 34, on topic 32, no stat words, 1 pool line copied whole. (E-0475)
 - **A dealt pool line per archetype varies the recruit greetings.** Each of the six archetypes shown with one of its 144-171 written first greetings, the greeting asked as the voice's line in new words with the skill worked in: self-introduction openings fell from 35 to 9 of 36 on Haiku, none copied; the old wording (name, then what they do) was the cause (E-0474)
+- **A pool per archetype dealt one beside each archetype ends a fixed example's motif.** E-0477: 150 pools of 75-100 everyday remarks in the recruit call; asked for the dealt remark's manner about a different small thing, Haiku near-copied 2 of 36 and used no figurative word (the 8 fixed lines had put the mule's bite in 12% of cards) (E-0477)
 
 ## Doesn't work
 

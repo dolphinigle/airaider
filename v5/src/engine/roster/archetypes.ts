@@ -4,6 +4,7 @@
 import { P } from '../params';
 import data from '../data/archetypes.json';
 import greetings from '../data/greetings.json';
+import smallTalk from '../data/small-talk.json';
 import { hash, hashPick } from '../util';
 import type { Merc } from '../types';
 
@@ -98,6 +99,18 @@ export const GREETINGS: Readonly<Record<string, readonly string[]>> = greetings;
 export const dealtGreeting = (key: string, word: string): string => {
   const pool = GREETINGS[archetypeName(word) ?? word];
   return pool?.length ? hashPick(`${key}:greet:${word}`, pool) : '';
+};
+
+/**
+ * D-1103 point 1281 (E-0477; the designer on "Mind the rope, it bites": "yup fix it." / "how bout 100 per archetype instead?"): everyday
+ * remarks, about a hundred per archetype, written once by a lab model (data/small-talk.json). One is dealt beside each archetype the
+ * recruit call shows, as the greeting is, so the card's second speech example takes its voice's remark as the shape; no one line is
+ * dealt to an eighth of the company (D-0624's eight fixed remarks seeded "That grey mule bit me." into every bite line).
+ */
+export const SMALL_TALK: Readonly<Record<string, readonly string[]>> = smallTalk;
+export const dealtRemark = (key: string, word: string): string => {
+  const pool = SMALL_TALK[archetypeName(word) ?? word];
+  return pool?.length ? hashPick(`${key}:remark:${word}`, pool) : '';
 };
 
 /** D-0619: the Persona with the AI off: the first dealt archetype's name, capitalised ('' with no deal). */

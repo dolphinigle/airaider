@@ -63,11 +63,13 @@ function keptFor(a: { name: string; talk?: string }): { xs: string[]; raw: numbe
       const l = l0.trim().replace(/^["“](.*)["”]$/, '$1').replace(/["“”]/g, "'").replace(/\s+/g, ' '), k = l.toLowerCase().replace(/[^a-z ]/g, '').trim(), n = l.split(' ').length;
       const midCaps = !freeCaps && l.split(/(?<=[.!?…]["”']?)\s+/).some(x => x.split(' ').slice(1).some(y => /^[A-Z]/.test(y) && !/^I(?:'[a-z]+)?\W*$/.test(y) && !cued.has(y.replace(/\W/g, ''))));
       if (rv.has(l0)) { dropped++; continue; }
+      // the designer, 2026-12-09: "just dont have reviews etc": the review stopped at 91 of 150; its two commonest faults are filtered in code for all (E-0478's FIGURATIVE and ADDRESS)
+      if (/\b(bites?|biting|bit me|stings? (?:me|you)|howls? at|whispers? to me|screams? at|sings? to me|groans? at|creaks? at|calling my name|kicked the bucket)\b/i.test(l) || /\b(my lord|my lady|milord|milady|sir|ma'am|madam|captain|commander|boss)\b/i.test(l)) { dropped++; continue; }
       if (n < 3 || n > 9 || l.length > 60 || /[\d{}<>*_`\n]/.test(l) || midCaps || seen.has(k)) continue;
       seen.add(k); xs.push(l);
     }
   }
-  return { xs, raw, dropped, reviewed };
+  return { xs: xs.slice(0, KEEP), raw, dropped, reviewed };
 }
 
 if (process.argv[2] === 'review') {

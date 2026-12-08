@@ -9,7 +9,7 @@ import { callGroups } from '../src/ai/index';
 import { eventLine } from '../src/cli/screen';
 import { applyAiText, quirkSpeech, recruitRequest, reportRequest } from '../src/engine/text';
 import { unlabel } from '../src/engine/text/ai';
-import { ARCHETYPES, GREETINGS, archetypeName, voiceSetOf } from '../src/engine/roster/archetypes';
+import { ARCHETYPES, GREETINGS, SMALL_TALK, archetypeName, voiceSetOf } from '../src/engine/roster/archetypes';
 import { QUIRKS } from '../src/engine/text/atoms';
 import { GOLD_SAMPLES, recruitPrompt } from '../src/ai/prompts/recruit';
 import { P } from '../src/engine/params';
@@ -269,10 +269,11 @@ describe('D-0358 sparse dialogue', () => {
       for (const r of aiRequests(s)) {
         if (r.kind !== 'recruit') continue;
         const user = recruitPrompt(r).user, again = aiRequests(newGame({ seed })).find(x => x.id === r.id) as typeof r;
-        expect(again.archetypes.map(a => a.greet)).toEqual(r.archetypes.map(a => a.greet));
+        expect(again.archetypes.map(a => [a.greet, a.remark])).toEqual(r.archetypes.map(a => [a.greet, a.remark]));
         for (const a of r.archetypes) {
           expect(GREETINGS[archetypeName(a.name)!], a.name).toContain(a.greet);
-          expect(user).toContain(`- ${a.name}: ${a.talk}. "${a.greet}"`);
+          expect(user).toContain(`- ${a.name}: ${a.talk}. Greeting: "${a.greet}" Remark: "${a.remark}"`); // point 1281 (E-0477): and its dealt everyday remark
+          expect(SMALL_TALK[archetypeName(a.name)!], a.name).toContain(a.remark);
           lines.add(a.greet!);
         }
       }

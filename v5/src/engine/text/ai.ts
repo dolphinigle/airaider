@@ -28,7 +28,7 @@ import type {
   AbilityMod, AiRequest, Foe, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, RelicMod, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, findUnit, hash, hashPick, voiceExamples } from '../util';
-import { ART_PENDING, avatarTitle, dealtGreeting, dispositionOf, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, mainTieKey, styleOf, topSkill, unitArchetypes } from '../roster';
+import { ART_PENDING, avatarTitle, dealtGreeting, dealtRemark, dispositionOf, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, mainTieKey, styleOf, topSkill, unitArchetypes } from '../roster';
 import { ATOMS, GOALS, QUIRKS, hashDeal } from './atoms';
 import { dealRemarks } from './remarks';
 import { blurb, tiesAmong } from '../relations';
@@ -208,8 +208,9 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
     work: fixed ? { deal: d.picked.work, n: 0 } : { deal: d.work, n: d.workN },
     battle: fixed ? { deal: d.picked.battle, n: 0 } : { deal: d.battle, n: d.battleN },
     name: m.name, atom: hashPick(`${key}:atom`, ATOMS), ...(quirk ? { quirk } : {}), // D-1186: the dealt name, whole
-    // D-0619; D-1103 point 1214 (E-0474): a merc's call is dealt one greeting from each archetype's written pool, hashed (a captive has no greeting, D-0613)
-    archetypes: unitArchetypes(s.seed, m).map(a => (m.captive ? a : { ...a, greet: dealtGreeting(key, a.name) })),
+    // D-0619; D-1103 point 1214 (E-0474): a merc's call is dealt one greeting from each archetype's written pool, hashed (a captive has no greeting, D-0613);
+    // point 1281 (E-0477): and one everyday remark from its small-talk pool
+    archetypes: unitArchetypes(s.seed, m).map(a => (m.captive ? a : { ...a, greet: dealtGreeting(key, a.name), remark: dealtRemark(key, a.name) })),
     // D-0614, D-0622: a merc's greeting is dealt whether it gives the name (about half); a captive has no greeting (D-0613)
     ...(m.captive ? {} : { named: hash(`${key}:named`) % 2 === 0 }),
     // D-1145 (D-1103 point 613): a merc's own Quarters goods ride this call (no call of their own); a captive keeps its seeded deal (its room is a cell)

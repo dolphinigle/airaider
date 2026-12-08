@@ -83,7 +83,7 @@ Every AI-written field the player sees, by call. **Pool**: what is dealt to the 
 | Field | Pool now | Offline now | Status | Proposal |
 |---|---|---|---|---|
 | greeting | `greetings.json`, 150 archetypes × ~160 (E-0474) | OPENER × HOOK template (8 × 42) | ✅ / 🟡 | offline: deal from `greetings.json` by the voice |
-| speechExamples[1] remark | `small-talk.json`, 150 × ~100 (E-0477, in progress; was 8 fixed) | none | ✅ (building) | offline: deal by the voice |
+| speechExamples[1] remark | `small-talk.json`, 150 archetypes × 75-100, one dealt beside each archetype (E-0477; was 8 fixed) | none | ✅ | offline: deal by the voice |
 | speechExamples[0] card line | `gold-samples.json`, 30 personas, one dealt from another persona | CARD pool, 25 traits × 2-3 | 🟡 | a "leader drops by" pool per archetype, ~100, beside the remark |
 | lines.job / quest / gift | one fixed "Fine. I'll get started." | BARK, 4 voices × 3 × 3 | ❌ | pool per archetype × kind, ~50 each; **the engine deals a line each time, no AI** (generic by design; the call shrinks) |
 | bio | one fixed bio | template: race, background, place, turn | ❌ | pool per background group (~30), with `{race}` `{place}` slots; dealt one as example |

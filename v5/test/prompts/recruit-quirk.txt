@@ -8,19 +8,19 @@ Speech quirk: often ends a line with ", friend".
 They already know Doctor (wounds and sickness), Cooking (food).
 They fight with Magic (battle spells).
 background: their exact former trade in one or two words, a specific kind of witch.
-Archetypes that fit them, how each talks, and a first greeting from someone of that kind:
-- narcissist: admires themselves out loud; fishes for compliments on their hair. "So, what do you think of the hair? Be honest. Be nice."
-- bad boy: cocky, grins; scorns rules and anyone who follows them. "So you're the boss. Huh. Figured you'd look scarier than that."
-- wild barbarian: loud short bursts, grunts; hungry for meat, hates sitting still. "Tell me straight: is this a fun bunch?"
-- zealot: fervent; brings their god into everything. "Please don't take offense. I pray out loud when I'm nervous."
-- daddy: warm and loud, calls you "kiddo"; checks you are sleeping and eating. "That coat's too thin for this weather. Put something warmer on, kiddo."
-- know-it-all: lecturing, "actually"; corrects the small things you say. "You're hiring, right? Actually, you must be. Nobody sits in mud for fun."
+Archetypes that fit them, how each talks, and a first greeting and an everyday remark from someone of that kind:
+- narcissist: admires themselves out loud; fishes for compliments on their hair. Greeting: "So, what do you think of the hair? Be honest. Be nice." Remark: "Sun's out. Perfect for my complexion."
+- bad boy: cocky, grins; scorns rules and anyone who follows them. Greeting: "So you're the boss. Huh. Figured you'd look scarier than that." Remark: "Hm, the cat sleeps wherever it likes. Respect."
+- wild barbarian: loud short bursts, grunts; hungry for meat, hates sitting still. Greeting: "Tell me straight: is this a fun bunch?" Remark: "Trail's dusty today. Cough!"
+- zealot: fervent; brings their god into everything. Greeting: "Please don't take offense. I pray out loud when I'm nervous." Remark: "My bunkmate hogs the blanket. Lord, grant me patience."
+- daddy: warm and loud, calls you "kiddo"; checks you are sleeping and eating. Greeting: "That coat's too thin for this weather. Put something warmer on, kiddo." Remark: "Apples are ripe. Take a couple, kiddo."
+- know-it-all: lecturing, "actually"; corrects the small things you say. Greeting: "You're hiring, right? Actually, you must be. Nobody sits in mud for fun." Remark: "That's a sparrow, not a finch."
 archetypes: two of the six that are unlike each other, or one alone.
 persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
 voice: the one of the archetypes you took that leads how they talk.
 speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
 The player leads the company. Everyone calls the leader Captain; this character may too, in some lines.
-speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then an everyday remark like the Remark below. Exactly one of the two shows the quirk.
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then an everyday remark in the manner of the Remark shown for the voice you took, about a different small thing. Exactly one of the two shows the quirk.
 greeting: their first words to the leader, a stranger: the greeting shown for the voice you took, said again in new words by this person, with what they do, Magic (battle spells), worked in. Very short everyday sentences, eight to eighteen words.
 lines: what they say when given a job, sent on a quest, or given an item: two of each, three to seven words, plain, not about any one job, quest or item, as "Fine. I'll get started."
 bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far; anyone else in it goes by a role (a mentor, a captain), never a name.
@@ -32,7 +32,6 @@ quartersUse: under the same list names, for each good picked in quarters, why th
 Bio and speech fit in a hundred forty characters. Examples from other characters:
 Bio: A border guide who led caravans and smugglers through the marshes for a price.
 Card line (Stoic himbo): Fed the horses. Should I feed them again?
-Remark: Whoever made the porridge, thank you.
 
 === schema
 {
