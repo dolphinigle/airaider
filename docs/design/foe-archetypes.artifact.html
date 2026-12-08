@@ -161,8 +161,8 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
         <tr><td>Damage to the front target</td><td>its % of DPS</td><td><span class="tag dec">D-0306</span></td></tr>
         <tr><td>Speed</td><td>Heavy Attack deals 105 (its big hits whiff on overkill), Quick Attack 95, Attack 100</td><td><span class="tag dec">the designer, point 95</span></td></tr>
         <tr><td>The front and the next</td><td>the second target counts a quarter</td><td><span class="tag dec">D-1103 point 1194: a hit past the front foe counts a quarter (was a half; the designer: "most fights you usually want to wallbreak the first enemy first, so bypassing that and hitting 2nd etc is not as good. so it has to compensate by having higher total power")</span></td></tr>
-        <tr><td>The front two</td><td>× 1.25 (the second counts a quarter)</td><td><span class="tag dec">D-0306; point 1194 (was × 1.5)</span></td></tr>
-        <tr><td>Every foe</td><td>× 1.5 the per-target % (the two behind count a quarter each)</td><td><span class="tag dec">D-0306; point 1194 (was × 2). The designer set Area Attack at 70 (× 1.5 = 105); every other every-foe ability takes its damage part × 1.4, as Area Attack did (point 1196: "do not forget to also apply that concept to the DOT area attacks etc. they should be derived similarly")</span></td></tr>
+        <tr><td>The front two</td><td>× 1.25 (the second counts a quarter)</td><td><span class="tag dec">D-0306; point 1194 (was × 1.5); point 1283: the designer's 75 each (was 80); Cleave's front the designer's 85 (was 90); Quick Attack 2% less (was 5%)</span></td></tr>
+        <tr><td>Every foe</td><td>× 1.5 the per-target % (the two behind count a quarter each)</td><td><span class="tag dec">D-0306; point 1194 (was × 2). The designer set Area Attack at 65 (× 1.5 = 97.5; point 1283: "aoe damage were overbuffed", was 70); every other every-foe ability takes its damage part × 1.3, as Area Attack does (65 over a single hit's 50; was × 1.4; point 1196: "do not forget to also apply that concept to the DOT area attacks etc. they should be derived similarly")</span></td></tr>
         <tr><td><b>Prevent X</b>: a block on its own next hit taken</td><td>X: the block is X% of its HPS × its own cooldown, taken off the next hit. Against the reference foe's hit at its own speed that is X% less from the next attack.</td><td>the designer's Guardian (point 91); a flat block, so its worth does not change with who hits</td></tr>
         <tr><td><b>Ward X</b>: the same block on the front ally</td><td>X, as Prevent</td><td>Prevent given to an ally</td></tr>
         <tr><td><b>Heal X</b> the most hurt ally, or itself</td><td>X: heals X% of its HPS a second, as one heal a hit</td><td>R92; wasted past the damage taken</td></tr>
@@ -294,16 +294,16 @@ td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; w
 const AB = {
   attack:    { n: "Attack", r: "a hit on the front foe, at the normal cooldown", p: [["damage", 100, 100]], was: "Strike, Javelin, Flame Blade" },
   heavy: { n: "Heavy Attack", r: "slow, big hits on the front foe: twice the cooldown, twice the hit; 5% more for its overkill", p: [["damage (overkill whiff, + 5%)", 105, 105]], was: "Crushing Blow, Aimed Shot, Arcane Bolt" },
-  quick: { n: "Quick Attack", r: "fast, small hits on the front foe: half the cooldown, half the hit; 5% less, since it wastes less", p: [["damage (− 5%)", 95, 95]], was: "Flurry, Volley, Wolf" },
-  cleave:    { n: "Cleave", r: "the front foe, and the next for 40", p: [["front", 90, 90], ["next (counts a quarter)", 40, 10]], was: "Sweeping Blow, Firebomb, Arc Slash, Bear" },
-  slowcleave: { n: "Slow Cleave", r: "slow: twice the cooldown and the hit; Cleave × 1.05, as Heavy Attack (94.5 + 42, whole 95 + 42)", p: [["front", 95, 95], ["next (counts a quarter)", 42, 10.5]], was: "" },
-  double:    { n: "Double Attack", r: "the front two foes", p: [["each of two (× 1.25)", 80, 100]], was: "Double Shot" },
-  area:      { n: "Area Attack", r: "every foe", p: [["each foe (× 1.5; the designer's 70)", 70, 105]], was: "Blast, Quick Blasts" },
-  slowarea: { n: "Slow Area Attack", r: "slow: twice the cooldown and the hit, every foe; 5% more, as Heavy Attack", p: [["each foe (× 1.5): Area Attack × 1.05", 73.5, 110.25]], was: "" },
+  quick: { n: "Quick Attack", r: "fast, small hits on the front foe: half the cooldown, half the hit; 2% less, since it wastes less", p: [["damage (− 2%)", 98, 98]], was: "Flurry, Volley, Wolf" },
+  cleave:    { n: "Cleave", r: "the front foe, and the next for 40", p: [["front", 85, 85], ["next (counts a quarter)", 40, 10]], was: "Sweeping Blow, Firebomb, Arc Slash, Bear" },
+  slowcleave: { n: "Slow Cleave", r: "slow: twice the cooldown and the hit; Cleave × 1.05, as Heavy Attack (89.25 + 42, whole 89 + 42)", p: [["front", 89, 89], ["next (counts a quarter)", 42, 10.5]], was: "" },
+  double:    { n: "Double Attack", r: "the front two foes", p: [["each of two (× 1.25)", 75, 93.75]], was: "Double Shot" },
+  area:      { n: "Area Attack", r: "every foe", p: [["each foe (× 1.5; the designer's 65)", 65, 97.5]], was: "Blast, Quick Blasts" },
+  slowarea: { n: "Slow Area Attack", r: "slow: twice the cooldown and the hit, every foe; 5% more, as Heavy Attack", p: [["each foe (× 1.5): Area Attack × 1.05", 68.25, 102.375]], was: "" },
   stun: { n: "Stun", r: "Knock back: the front foe's attack bar back 10% of its own cooldown", p: [["damage", 90.5, 90.5], ["Knock back 10, whiffs 5% (× 100)", 10, 9.5]], was: "Stunning Blow, Pinning Shot, Net, Boar" },
-  areastun: { n: "Area Stun", r: "every foe, each Knocked back 10% of its own cooldown", p: [["each foe (× 1.5): 36 × 1.4", 50.4, 75.6], ["Knock back 10, all, whiffs 5% (× 100 × 3)", 10, 28.5]], was: "Daze" },
+  areastun: { n: "Area Stun", r: "every foe, each Knocked back 10% of its own cooldown", p: [["each foe (× 1.5): 36 × 1.3", 46.8, 70.2], ["Knock back 10, all, whiffs 5% (× 100 × 3)", 10, 28.5]], was: "Daze" },
   weaken: { n: "Weaken", r: "the front foe is Weak (deals 15% less) for a cooldown", p: [["damage", 86.5, 86.5], ["Weak 15, one, whiffs 10%", 15, 13.5]], was: "Choking Bomb" },
-  areaweak: { n: "Area Weaken", r: "every foe, all Weak (deal 15% less) for a cooldown", p: [["each foe (× 1.5): 30 × 1.4", 42, 63], ["Weak 15, all (× 3), whiffs 10%", 15, 40.5]], was: "Enfeeble" },
+  areaweak: { n: "Area Weaken", r: "every foe, all Weak (deal 15% less) for a cooldown", p: [["each foe (× 1.5): 30 × 1.3", 39, 58.5], ["Weak 15, all (× 3), whiffs 10%", 15, 40.5]], was: "Enfeeble" },
   mark: { n: "Mark", r: "the front foe is Marked (takes 10% more from every ally) for a cooldown", p: [["damage: a Witch 77, a Hexer 76", "77 / 76", "77 / 76"], ["Marked 10 × (1 + 2 ÷ its damage ×), whiffs 10%: a Witch 23, a Hexer 24", 10, "23 / 24"]], was: "Curse", sum: 100 },
   guard: { n: "Guard", r: "Block: 20% of its HPS × its cooldown off the next hit it takes", p: [["damage", 82, 82], ["Block 20, whiffs 10%", 20, 18]], was: "Bulwark, Guarded Throw, Spell Guard" },
   wall: { n: "Shield Wall", r: "Block+: 40% of its HPS × its cooldown off the next hit it takes", p: [["damage", 64, 64], ["Block+ 40, whiffs 10%", 40, 36]], was: "Shield Wall, Holy Shield" },
@@ -318,7 +318,7 @@ const AB = {
   dot: { n: "DoT", r: "60% a hit now, 40% damage over the next 3 s", p: [["now", 60, 60], ["DoT 44, whiffs 10%", 44.4, 40]], was: "Bleeding Cut, Hex Bolt, Viper" },
   puredot: { n: "Pure DoT", r: "20% a light hit, 80% damage over the next 3 s", p: [["now", 20, 20], ["DoT 89, whiffs 10%", 88.9, 80]], was: "DoT+" },
   slowpuredot: { n: "Slow Pure DoT", r: "slow cast: twice the cooldown and the hit; 20% a light hit, 80% over time; 5% more, as Heavy Attack", p: [["now", 21, 21], ["DoT 93, whiffs 10%", 93.3, 84]], was: "Slow DoT+" },
-  areadot: { n: "Area DoT", r: "every foe, the Pure DoT split: a light hit and damage over the next 3 s", p: [["each foe: now (× 1.5): 10 × 1.4", 14, 21], ["each foe: DoT 62 (× 1.5): 44.4 × 1.4, whiffs 10%", 62.2, 84]], was: "" },
+  areadot: { n: "Area DoT", r: "every foe, the Pure DoT split: a light hit and damage over the next 3 s", p: [["each foe: now (× 1.5): 10 × 1.3", 13, 19.5], ["each foe: DoT 58 (× 1.5): 44.4 × 1.3, whiffs 10%", 57.7, 77.9]], was: "" },
   execute: { n: "Execute", r: "harder the more hurt the foe it hits: × (1 + 0.9 × the share of its HP lost)", p: [["damage at the foe's full HP 77 (× 1.45 averaged)", 77, 111.7], ["whiff 10%: its big hits overkill", "", -11.7]], was: "" },
   berserk: { n: "Berserk", r: "harder the more hurt: × (1 + 0.9 × the share of HP lost)", p: [["damage at full HP 77 (× 1.45 averaged)", 77, 111.7], ["whiff 10%: the bonus comes late", "", -11.7]], was: "Berserk" },
 };
