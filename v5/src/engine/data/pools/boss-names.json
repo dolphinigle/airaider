@@ -1,0 +1,5454 @@
+{
+ "Insects/Warden": [
+  "Hive Warden",
+  "Husk Warden",
+  "Amber Warden",
+  "Burrow Warden",
+  "Thorn Warden",
+  "Cobweb Warden"
+ ],
+ "Insects/Butcher": [
+  "Mantis Butcher",
+  "Red Mandible Butcher",
+  "Gutter Butcher",
+  "Cleaver Claw Butcher",
+  "Hornet Butcher",
+  "Bloody Pincer Butcher"
+ ],
+ "Insects/Brute": [
+  "Horned Brute",
+  "Rhino Beetle Brute",
+  "Stone Shell Brute",
+  "Mud Dauber Brute",
+  "Hulking Pincer Brute",
+  "Bog Brute"
+ ],
+ "Insects/Glutton": [
+  "Leaf Glutton",
+  "Locust Glutton",
+  "Bloated Glutton",
+  "Honey Glutton",
+  "Carrion Glutton",
+  "Greedy Maw the Glutton"
+ ],
+ "Insects/Hunter": [
+  "Lacewing Hunter",
+  "Wolf Spider Hunter",
+  "Dusk Hunter",
+  "Dragonfly Hunter",
+  "Reed Hunter",
+  "Sand Pit Hunter"
+ ],
+ "Insects/Tyrant": [
+  "Dung Tyrant",
+  "Ant Hill Tyrant",
+  "Glass Wing Tyrant",
+  "Gilded Tyrant",
+  "Fen Tyrant",
+  "Cricket Tyrant"
+ ],
+ "Insects/Jailer": [
+  "Web Jailer",
+  "Resin Jailer",
+  "Cocoon Jailer",
+  "Pit Jailer",
+  "Tangle Jailer",
+  "Mud Wasp Jailer"
+ ],
+ "Insects/Captain": [
+  "Bone Pincer Captain",
+  "Redback Captain",
+  "Blue Dart Captain",
+  "Stag Beetle Captain",
+  "Dragonfly Captain",
+  "Captain Needle Leg"
+ ],
+ "Insects/Hermit": [
+  "Dust Hermit",
+  "Cave Hermit",
+  "Rafter Hermit",
+  "Bark Hermit",
+  "Brown Recluse Hermit",
+  "Mold Hermit"
+ ],
+ "Insects/Prophet": [
+  "Mantis Prophet",
+  "Cicada Prophet",
+  "Moth Prophet",
+  "Firefly Prophet",
+  "Weeping Prophet",
+  "Hollow Prophet"
+ ],
+ "Insects/Saint": [
+  "Gilded Saint",
+  "Honeyed Saint",
+  "Lantern Saint",
+  "Cracked Shell Saint",
+  "Blind Saint",
+  "Pale Larva Saint"
+ ],
+ "Insects/Smith": [
+  "Silk Smith",
+  "Wax Smith",
+  "Stinger Smith",
+  "Shell Smith",
+  "Needle Smith",
+  "Mud Smith"
+ ],
+ "Insects/Fool": [
+  "Dancing Fool",
+  "Painted Fool",
+  "Bright Wing Fool",
+  "Cricket Fool",
+  "Beetle Fool",
+  "Giggling Fool"
+ ],
+ "Insects/Shepherd": [
+  "Aphid Shepherd",
+  "Grub Shepherd",
+  "Mealybug Shepherd",
+  "Pale Shepherd",
+  "Bee Shepherd",
+  "Larva Shepherd"
+ ],
+ "Insects/Widow": [
+  "Ash Widow",
+  "Crimson Widow",
+  "Larder Widow",
+  "Gray Widow",
+  "Salt Widow",
+  "Bone Widow"
+ ],
+ "Insects/Hag": [
+  "Bog Hag",
+  "Mosquito Hag",
+  "Thistle Hag",
+  "Gnat Hag",
+  "Fly Hag",
+  "Rot Hag"
+ ],
+ "Insects/Matron": [
+  "Brood Matron",
+  "Paper Matron",
+  "Termite Matron",
+  "Flea Matron",
+  "Pale Matron",
+  "Nest Matron"
+ ],
+ "Insects/Queen": [
+  "Gravel Queen",
+  "Ash Queen",
+  "Stinging Queen",
+  "Tumble Queen",
+  "Sand Queen",
+  "Glass Queen"
+ ],
+ "Slimes/Warden": [
+  "Moat Warden",
+  "Sump Warden",
+  "Warden of the Flooded Cellar",
+  "Green Glass Warden",
+  "Half-Melted Warden"
+ ],
+ "Slimes/Butcher": [
+  "Old Suet the Butcher",
+  "Tallow Butcher",
+  "Butcher of Bubbling Row",
+  "Gutter Butcher",
+  "Pale Butcher"
+ ],
+ "Slimes/Brute": [
+  "Slag Brute",
+  "Wobbling Brute",
+  "Brute of the Tarpit",
+  "Great Gelatin Brute",
+  "Bog Brute"
+ ],
+ "Slimes/Glutton": [
+  "Bottomless Glutton",
+  "Glutton of the Larder",
+  "Candle-Eating Glutton",
+  "Fat Glutton Mallow",
+  "Bone Glutton"
+ ],
+ "Slimes/Hunter": [
+  "Drip Hunter",
+  "Hunter in the Ceiling",
+  "Lantern Hunter",
+  "Tunnel Hunter",
+  "Moth Hunter"
+ ],
+ "Slimes/Tyrant": [
+  "Tyrant of the Drain",
+  "Spreading Tyrant",
+  "Jelly Tyrant",
+  "Tyrant Acidmouth",
+  "Slick Tyrant"
+ ],
+ "Slimes/Jailer": [
+  "Jailer of the Gel Cells",
+  "Amber Jailer",
+  "Sticky Jailer",
+  "Jailer Undermire",
+  "Clear Jailer"
+ ],
+ "Slimes/Captain": [
+  "Captain Rustbelly",
+  "Captain of the Sluice",
+  "Captain Brine",
+  "Drowned Captain",
+  "Captain Greenwax"
+ ],
+ "Slimes/Hermit": [
+  "Cave Hermit",
+  "Hermit of the Wet Hollow",
+  "Slow Hermit",
+  "Hermit Under the Well",
+  "Mold Hermit"
+ ],
+ "Slimes/Prophet": [
+  "Dripping Prophet",
+  "Prophet of the Deep Damp",
+  "Blind Prophet",
+  "Murmuring Prophet",
+  "Prophet of the Seep"
+ ],
+ "Slimes/Saint": [
+  "Saint of Slow Rot",
+  "Weeping Saint",
+  "Saint Meltwax",
+  "Glass Saint",
+  "Saint of the Wellspring"
+ ],
+ "Slimes/Smith": [
+  "Rust Smith",
+  "Acid Smith",
+  "Slag Smith",
+  "Smith Ironmaw",
+  "Pewter Smith"
+ ],
+ "Slimes/Fool": [
+  "Jelly Fool",
+  "Fool of the Marsh",
+  "Grinning Fool",
+  "Drooling Fool",
+  "Fool in Green Bells"
+ ],
+ "Slimes/Shepherd": [
+  "Shepherd of Small Oozes",
+  "Pit Shepherd",
+  "Moss Shepherd",
+  "Blob Shepherd",
+  "Shepherd Greenstaff"
+ ],
+ "Slimes/King": [
+  "Jelly King",
+  "King Under the Floor",
+  "Bile King",
+  "Sunken King",
+  "Wobbling King"
+ ],
+ "Slimes/Baron": [
+  "Baron Bilewater",
+  "Baron of the Rot Cellar",
+  "Baron Gelatin",
+  "Fen Baron",
+  "Baron Wax"
+ ],
+ "Slimes/Bishop": [
+  "Bishop Mildew",
+  "Bishop of Cracked Bells",
+  "Moldy Bishop",
+  "Bishop of the Black Font",
+  "Candle Bishop"
+ ],
+ "Slimes/Knight": [
+  "Rusted Knight",
+  "Knight of the Melted Helm",
+  "Knight Slumpmail",
+  "Gel Knight",
+  "Knight in Jelly Armor"
+ ],
+ "Slimes/Widow": [
+  "Widow of the Fen",
+  "Widow Marrowmoss",
+  "Silk Widow",
+  "Widow Gravewater",
+  "Grey Widow"
+ ],
+ "Slimes/Hag": [
+  "Cauldron Hag",
+  "Hag of the Hundred Drips",
+  "Spitting Hag",
+  "Vat Hag",
+  "Sour Hag"
+ ],
+ "Slimes/Matron": [
+  "Brood Matron",
+  "Matron Ropeslime",
+  "Crushing Matron",
+  "Hive Matron",
+  "Matron of the Warm Dark"
+ ],
+ "Slimes/Queen": [
+  "Gravel Queen",
+  "Gilded Queen",
+  "Queen of the Underflow",
+  "Black Bile Queen",
+  "Sleeping Queen"
+ ],
+ "Western Kingdom/Warden": [
+  "Warden of the Lion Gate",
+  "Iron Gate Warden",
+  "Warden of the Mews",
+  "Warden Hollis Redcloak",
+  "Border Warden Crane"
+ ],
+ "Western Kingdom/Butcher": [
+  "Butcher of Harrow Field",
+  "Bloody Butcher Hugh",
+  "Royal Butcher Maud",
+  "The Butcher Knight",
+  "Siege Butcher Garrick"
+ ],
+ "Western Kingdom/Brute": [
+  "Gatehouse Brute",
+  "Scarred Brute Odo",
+  "Tourney Brute",
+  "Ironhide Brute",
+  "Pit Guard Brute"
+ ],
+ "Western Kingdom/Glutton": [
+  "Glutton of the High Table",
+  "Duke Glutton",
+  "Fat Glutton Wendell",
+  "Feast Hall Glutton",
+  "The Pie Glutton"
+ ],
+ "Western Kingdom/Hunter": [
+  "Hunter of the Royal Wood",
+  "Stag Hunter Elwin",
+  "Pale Hunter",
+  "Longbow Hunter Marian",
+  "Wolf Hunter Brannock"
+ ],
+ "Western Kingdom/Tyrant": [
+  "Tyrant of Ashford",
+  "Tax Tyrant",
+  "Young Tyrant Edmund",
+  "Crowned Tyrant",
+  "Tyrant of the Marches"
+ ],
+ "Western Kingdom/Jailer": [
+  "Jailer of Greywatch",
+  "Keyring Jailer",
+  "Tower Jailer Osric",
+  "Dungeon Jailer Mags",
+  "Blind Jailer"
+ ],
+ "Western Kingdom/Captain": [
+  "Captain of the Lantern Guard",
+  "Captain Rook the Archer",
+  "One-Eyed Captain Dunstan",
+  "Captain Halric Stonewall",
+  "Banner Captain"
+ ],
+ "Western Kingdom/Hermit": [
+  "Hermit of Cold Chapel",
+  "Mad Hermit Alder",
+  "Moss Hermit",
+  "Hermit of the Ruined Abbey",
+  "Star Hermit"
+ ],
+ "Western Kingdom/Prophet": [
+  "Prophet of the Crown",
+  "Ashen Prophet",
+  "Court Prophet Zenobia",
+  "Prophet of the Seven Bells",
+  "Weeping Prophet"
+ ],
+ "Western Kingdom/Saint": [
+  "Saint of Broken Swords",
+  "Saint Cecily the Pale",
+  "Gilded Saint",
+  "Living Saint Aldric",
+  "Saint of the Gallows"
+ ],
+ "Western Kingdom/Smith": [
+  "Royal Smith Garrett",
+  "Armor Smith Tilda",
+  "Blackened Smith",
+  "Smith of the Lion Forge",
+  "Lance Smith Wick"
+ ],
+ "Western Kingdom/Fool": [
+  "Fool of the Court",
+  "Grinning Fool",
+  "Bell Fool Pip",
+  "The King's Fool",
+  "Cruel Fool Jasper"
+ ],
+ "Western Kingdom/Shepherd": [
+  "Shepherd of the Faithful",
+  "Crook Shepherd Aelred",
+  "Grey Shepherd",
+  "Shepherd of Lost Soldiers",
+  "War Shepherd Bryn"
+ ],
+ "Western Kingdom/King": [
+  "Old King Harwick",
+  "Pretender King",
+  "The Hollow King",
+  "King Edric Ironcrown",
+  "Boy King Alaric"
+ ],
+ "Western Kingdom/Baron": [
+  "Baron Mudwell",
+  "Baron of Thornwall",
+  "Red Baron Hale",
+  "Baron Pike the Debtor",
+  "Baron of the Salt Road"
+ ],
+ "Western Kingdom/Bishop": [
+  "Bishop of Ash",
+  "War Bishop Anselm",
+  "Bishop Vane the Bellringer",
+  "Mitred Bishop",
+  "Bishop of the Black Psalm"
+ ],
+ "Western Kingdom/Knight": [
+  "Knight of Withered Roses",
+  "Silent Knight Aldous",
+  "Knight Errant Corbin",
+  "Gilt Knight",
+  "Tourney Knight Rafe"
+ ],
+ "Western Kingdom/Widow": [
+  "Widow of Ravenmoor",
+  "Black Widow Margery",
+  "The Battlefield Widow",
+  "Crown Widow",
+  "Lady Widow Isabeau"
+ ],
+ "Western Kingdom/Hag": [
+  "Hag of the Court Garden",
+  "Mirror Hag",
+  "Old Hag Gundred",
+  "Candlewax Hag",
+  "Moat Hag"
+ ],
+ "Western Kingdom/Matron": [
+  "Matron of Saint Brides",
+  "Iron Matron",
+  "Matron Hester of the Ward",
+  "Matron of the Foundling House",
+  "Matron of Keys"
+ ],
+ "Western Kingdom/Queen": [
+  "Queen Mother Odile",
+  "Ice Queen",
+  "Queen of Thorns",
+  "Queen of the Tourney",
+  "Queen Regent Maelis"
+ ],
+ "Orc Horde/Warden": [
+  "Bone Gate Warden",
+  "Warden of the Red Pit",
+  "Chain Warden",
+  "Iron-Tusk Warden",
+  "Old Ember Warden"
+ ],
+ "Orc Horde/Butcher": [
+  "Old Gristle the Butcher",
+  "Butcher of Split Hill",
+  "Red Apron Butcher",
+  "Tusk Butcher",
+  "Hook-Hand Butcher"
+ ],
+ "Orc Horde/Brute": [
+  "Wall Brute",
+  "Scarred Brute",
+  "Ox-Chain Brute",
+  "Boulder Brute",
+  "Brute of the Tusk Line"
+ ],
+ "Orc Horde/Glutton": [
+  "Cauldron Glutton",
+  "Glutton of the Long Table",
+  "Greasy Glutton",
+  "Bone-Sucking Glutton",
+  "Carrion Glutton"
+ ],
+ "Orc Horde/Hunter": [
+  "Long Trail Hunter",
+  "Collar Hunter",
+  "Fen Hunter",
+  "Lame Hunter",
+  "Hound-Faced Hunter"
+ ],
+ "Orc Horde/Tyrant": [
+  "Drum Tyrant",
+  "Tyrant of the Pit",
+  "Whip Tyrant",
+  "Cinder Tyrant",
+  "Hill Tyrant"
+ ],
+ "Orc Horde/Jailer": [
+  "Cage Jailer",
+  "Key-Ring Jailer",
+  "Jailer of Black Chains",
+  "Pale Jailer",
+  "Old Rust Jailer"
+ ],
+ "Orc Horde/Captain": [
+  "Captain Red Hands",
+  "Spear Captain",
+  "Drum Captain",
+  "One-Tusk Captain",
+  "Captain of the Wolf Riders"
+ ],
+ "Orc Horde/Hermit": [
+  "Deep-Vein Hermit",
+  "Cave Hermit",
+  "Hermit of the Slag Pit",
+  "Bone Hermit",
+  "Skin-Painted Hermit"
+ ],
+ "Orc Horde/Prophet": [
+  "Prophet of Black Powder",
+  "Ash Prophet",
+  "Blind Prophet",
+  "Scar Prophet",
+  "Prophet of the Red Moon"
+ ],
+ "Orc Horde/Saint": [
+  "Saint of Knives",
+  "Blood Saint",
+  "Tusk Saint",
+  "Saint of Broken Spears",
+  "Mud Saint"
+ ],
+ "Orc Horde/Smith": [
+  "Cage Smith",
+  "Tusk Smith",
+  "Black Anvil Smith",
+  "Powder Smith",
+  "Smith of Bad Iron"
+ ],
+ "Orc Horde/Fool": [
+  "Painted Fool",
+  "Fool of the Warband",
+  "Bell Fool",
+  "Cackling Fool",
+  "Tusk-Cap Fool"
+ ],
+ "Orc Horde/Shepherd": [
+  "Beast Shepherd",
+  "Slave Shepherd",
+  "Boar Shepherd",
+  "Shepherd of Chains",
+  "Wolf Shepherd"
+ ],
+ "Orc Horde/King": [
+  "Mountain King",
+  "Tusk King",
+  "Bone-Pile King",
+  "Drum King",
+  "Mud King"
+ ],
+ "Orc Horde/Baron": [
+  "Powder Baron",
+  "Baron of Cages",
+  "Salt Baron",
+  "Mine Baron",
+  "Boar Baron"
+ ],
+ "Orc Horde/Bishop": [
+  "Blood Bishop",
+  "Bishop of Bones",
+  "Drum Bishop",
+  "Skin Bishop",
+  "Mine Bishop"
+ ],
+ "Orc Horde/Knight": [
+  "Tusk Knight",
+  "Wolf Knight",
+  "Rusty Knight",
+  "Knight of Spears",
+  "Pit Knight"
+ ],
+ "Orc Horde/Widow": [
+  "Red Widow",
+  "Spear Widow",
+  "Powder Widow",
+  "Widow of the Warchief",
+  "Gray Widow"
+ ],
+ "Orc Horde/Hag": [
+  "Skin Hag",
+  "Bone Hag",
+  "Mine Hag",
+  "Cauldron Hag",
+  "Hag of the Long Hunt"
+ ],
+ "Orc Horde/Matron": [
+  "Matron of the Cages",
+  "Black Powder Matron",
+  "Tusk Matron",
+  "Mud Matron",
+  "Matron of Drums"
+ ],
+ "Orc Horde/Queen": [
+  "Gravel Queen",
+  "Tusk Queen",
+  "Cage Queen",
+  "Queen of the Red Spear",
+  "Bone Queen"
+ ],
+ "Ghosts/Warden": [
+  "Reed Warden",
+  "Warden of the Salt Gate",
+  "Lantern Warden",
+  "Frostbitten Warden",
+  "Graveyard Warden"
+ ],
+ "Ghosts/Butcher": [
+  "Cleaver-Handed Butcher",
+  "Butcher of Hollow Lane",
+  "Red Apron Butcher",
+  "Hanging Butcher",
+  "Meathook Madge"
+ ],
+ "Ghosts/Brute": [
+  "Chained Brute",
+  "Brute of the Quarry",
+  "Dull-Eyed Brute",
+  "Ironbound Brute",
+  "Slab the Brute"
+ ],
+ "Ghosts/Glutton": [
+  "Starving Glutton",
+  "Glutton of the Feast Hall",
+  "Bone-Picking Glutton",
+  "Fat Wendel the Glutton",
+  "Hollow-Bellied Glutton"
+ ],
+ "Ghosts/Hunter": [
+  "Midnight Hunter",
+  "Hunter of the Black Pines",
+  "Antlered Hunter",
+  "Hound-Calling Hunter",
+  "Pale Hunter"
+ ],
+ "Ghosts/Tyrant": [
+  "Tyrant of Ash Hill",
+  "Bell-Tower Tyrant",
+  "Frozen Tyrant",
+  "Crown-Cracked Tyrant",
+  "Whispering Tyrant"
+ ],
+ "Ghosts/Jailer": [
+  "Keyring Jailer",
+  "Jailer of Drowned Cells",
+  "One-Eyed Jailer",
+  "Rusted Jailer",
+  "Cold Cell Jailer"
+ ],
+ "Ghosts/Captain": [
+  "Drowned Captain",
+  "Captain Gale",
+  "Shipwreck Captain",
+  "Captain of the Lost Watch",
+  "Scarred Captain"
+ ],
+ "Ghosts/Hermit": [
+  "Cave Hermit",
+  "Hermit of Cold Rock",
+  "Wailing Hermit",
+  "Moss-Bearded Hermit",
+  "Candleless Hermit"
+ ],
+ "Ghosts/Prophet": [
+  "Blind Prophet",
+  "Ash Prophet",
+  "Prophet of the Last Bell",
+  "Sewn-Mouth Prophet",
+  "Rain Prophet"
+ ],
+ "Ghosts/Saint": [
+  "Weeping Saint",
+  "Saint of Broken Glass",
+  "Saint of Cinders",
+  "Faceless Saint",
+  "Thorn-Crowned Saint"
+ ],
+ "Ghosts/Smith": [
+  "Cinder Smith",
+  "Smith of Cold Iron",
+  "Black Anvil Smith",
+  "Hammering Smith",
+  "Nail Smith"
+ ],
+ "Ghosts/Fool": [
+  "Jingling Fool",
+  "Mournful Fool",
+  "Fool of the Gallows",
+  "Motley Fool",
+  "Grinning Fool of the Court"
+ ],
+ "Ghosts/Shepherd": [
+  "Fogbound Shepherd",
+  "Shepherd of Lost Sheep",
+  "Crook-Handed Shepherd",
+  "Bone Shepherd",
+  "Night Shepherd"
+ ],
+ "Ghosts/King": [
+  "Barrow King",
+  "Bone-Crowned King",
+  "Hollow King",
+  "Forgotten King",
+  "Old King Cobb"
+ ],
+ "Ghosts/Baron": [
+  "Ledger Baron",
+  "Rust Hall Baron",
+  "Plague Baron",
+  "Hanged Baron",
+  "Tithe Baron"
+ ],
+ "Ghosts/Bishop": [
+  "Ashen Bishop",
+  "Bishop of Hollow Bells",
+  "Rotting Bishop",
+  "Silent Bishop",
+  "Crypt Bishop"
+ ],
+ "Ghosts/Knight": [
+  "Rust Knight",
+  "Knight of the Dry Well",
+  "Tourney Knight",
+  "Lanceless Knight",
+  "Kneeling Knight"
+ ],
+ "Ghosts/Widow": [
+  "Black Veil Widow",
+  "Widow of the Wreck",
+  "Moorside Widow",
+  "Needle Widow",
+  "Harbor Widow"
+ ],
+ "Ghosts/Hag": [
+  "Bog Hag",
+  "Crooked Hag",
+  "Hag of the Hollow Oak",
+  "Cinder Hag",
+  "Tallow Hag"
+ ],
+ "Ghosts/Matron": [
+  "Orphanage Matron",
+  "Stern Matron",
+  "Matron of Lost Children",
+  "Gaunt Matron",
+  "Infirmary Matron"
+ ],
+ "Ghosts/Queen": [
+  "Queen of Thorns",
+  "Ash Queen",
+  "Mourning Queen",
+  "Moth Queen",
+  "Hollow-Eyed Queen"
+ ],
+ "Cultists/Warden": [
+  "Ash Warden",
+  "Warden of the Black Candle",
+  "Pit Warden",
+  "Veiled Warden",
+  "Bell Warden"
+ ],
+ "Cultists/Butcher": [
+  "Altar Butcher",
+  "Hooded Butcher",
+  "Butcher of the Pit",
+  "Red Apron Butcher",
+  "Bone Butcher"
+ ],
+ "Cultists/Brute": [
+  "Chain Brute",
+  "Robed Brute",
+  "Furnace Brute",
+  "Scarred Brute",
+  "Pit Brute"
+ ],
+ "Cultists/Glutton": [
+  "Blood Glutton",
+  "Glutton of the Red Feast",
+  "Pale Glutton",
+  "Candle-Fat Glutton",
+  "Skull Cup Glutton"
+ ],
+ "Cultists/Hunter": [
+  "Moon Hunter",
+  "Sacrifice Hunter",
+  "Lantern Hunter",
+  "Hunter in Red",
+  "Pilgrim Hunter"
+ ],
+ "Cultists/Tyrant": [
+  "Ember Tyrant",
+  "Sunless Tyrant",
+  "Tyrant of Ash",
+  "Bleeding Tyrant",
+  "Cinder Tyrant"
+ ],
+ "Cultists/Jailer": [
+  "Key Jailer",
+  "Jailer of Souls",
+  "Pale Jailer",
+  "Cage Jailer",
+  "Thorn Jailer"
+ ],
+ "Cultists/Captain": [
+  "Captain of the Flame",
+  "Torch Captain",
+  "Red Sash Captain",
+  "Black Robe Captain",
+  "Knife Captain"
+ ],
+ "Cultists/Hermit": [
+  "Cave Hermit",
+  "Ash Hermit",
+  "Hermit of the Well",
+  "Bone Hermit",
+  "Scorched Hermit"
+ ],
+ "Cultists/Prophet": [
+  "Prophet of Embers",
+  "Weeping Prophet",
+  "Blind Prophet",
+  "Burning Prophet",
+  "Soot Prophet"
+ ],
+ "Cultists/Saint": [
+  "Saint of Cinders",
+  "Bleeding Saint",
+  "Crooked Saint",
+  "Saint of Knives",
+  "Candle Saint"
+ ],
+ "Cultists/Smith": [
+  "Sigil Smith",
+  "Knife Smith",
+  "Chain Smith",
+  "Brand Smith",
+  "Blood Smith"
+ ],
+ "Cultists/Fool": [
+  "Pale Fool",
+  "Fool of the Flame",
+  "Laughing Fool",
+  "Motley Fool",
+  "Hollow Fool"
+ ],
+ "Cultists/Shepherd": [
+  "Black Shepherd",
+  "Shepherd of the Pit",
+  "Lamb Shepherd",
+  "Pale Shepherd",
+  "Red Shepherd"
+ ],
+ "Cultists/King": [
+  "Pit King",
+  "Rag King",
+  "King of Bones",
+  "Thorn King",
+  "Tallow King"
+ ],
+ "Cultists/Baron": [
+  "Tallow Baron",
+  "Crimson Baron",
+  "Grave Baron",
+  "Salt Baron",
+  "Pyre Baron"
+ ],
+ "Cultists/Bishop": [
+  "Bishop of Flies",
+  "Bone Bishop",
+  "Black Bishop",
+  "Burning Bishop",
+  "Mourning Bishop"
+ ],
+ "Cultists/Knight": [
+  "Ember Knight",
+  "Knight of the Pit",
+  "Hollow Knight",
+  "Thorn Knight",
+  "Cinder Knight"
+ ],
+ "Cultists/Widow": [
+  "Candle Widow",
+  "Widow of the Flame",
+  "Weeping Widow",
+  "Grave Widow",
+  "Veiled Widow"
+ ],
+ "Cultists/Hag": [
+  "Bone Hag",
+  "Well Hag",
+  "Cauldron Hag",
+  "Hexing Hag",
+  "Marsh Hag"
+ ],
+ "Cultists/Matron": [
+  "Knife Matron",
+  "Temple Matron",
+  "Blood Matron",
+  "Ash Matron",
+  "Hex Matron"
+ ],
+ "Cultists/Queen": [
+  "Ember Queen",
+  "Thorn Queen",
+  "Queen of Knives",
+  "Red Veil Queen",
+  "Bone Queen"
+ ],
+ "Demons/Warden": [
+  "Cinder Warden",
+  "Warden of the Red Stair",
+  "Three-Eyed Warden",
+  "Slag Gate Warden",
+  "Bone Key Warden"
+ ],
+ "Demons/Butcher": [
+  "Red Apron Butcher",
+  "Butcher of Skull Row",
+  "Hook-Handed Butcher",
+  "Blistered Butcher",
+  "Scalding Hob the Butcher"
+ ],
+ "Demons/Brute": [
+  "Horn-Cracked Brute",
+  "Pit Brute",
+  "Tusked Brute",
+  "Boulder Brute",
+  "Brute of Red Hollow"
+ ],
+ "Demons/Glutton": [
+  "Bloated Glutton",
+  "Glutton of the Long Feast",
+  "Marrow Glutton",
+  "Spit-Roast Glutton",
+  "Gallows Glutton"
+ ],
+ "Demons/Hunter": [
+  "Hound Hunter",
+  "Skull Hunter",
+  "Antlered Hunter",
+  "Hunter of Lost Souls",
+  "Pale Moon Hunter"
+ ],
+ "Demons/Tyrant": [
+  "Ember Tyrant",
+  "Tyrant of the Salt Flats",
+  "Cracked Crown Tyrant",
+  "Limping Tyrant",
+  "Lash Tyrant"
+ ],
+ "Demons/Jailer": [
+  "Keyring Jailer",
+  "Jailer of the Deep Cells",
+  "Iron Maiden Jailer",
+  "Hollow-Eyed Jailer",
+  "Mute Jailer"
+ ],
+ "Demons/Captain": [
+  "Blackflag Captain",
+  "Captain of the Pyre Guard",
+  "Scar-Faced Captain",
+  "Siege Captain",
+  "Hellhound Captain"
+ ],
+ "Demons/Hermit": [
+  "Cave Hermit",
+  "Hermit of the Sulphur Pools",
+  "Howling Hermit",
+  "Antler Hermit"
+ ],
+ "Demons/Prophet": [
+  "Prophet of Ruin",
+  "Ash-Mouthed Prophet",
+  "Burning Prophet",
+  "Blind Prophet",
+  "Raven Prophet"
+ ],
+ "Demons/Saint": [
+  "Saint of Nails",
+  "Bleeding Saint",
+  "Fallen Saint",
+  "Saint of the Last Pyre",
+  "Ninth Saint"
+ ],
+ "Demons/Smith": [
+  "Hellforge Smith",
+  "Blackiron Smith",
+  "Chain Smith",
+  "Soot Smith",
+  "Blind Smith of the Furnace"
+ ],
+ "Demons/Fool": [
+  "Laughing Fool",
+  "Motley Fool",
+  "Hellfire Fool",
+  "Fool of the Burning Court",
+  "Grinning Fool"
+ ],
+ "Demons/Shepherd": [
+  "Black Flock Shepherd",
+  "Crook Shepherd",
+  "Bone Flute Shepherd",
+  "Shepherd of the Damned",
+  "Wolf Shepherd"
+ ],
+ "Demons/King": [
+  "Bone Pile King",
+  "Magma King",
+  "Cellar King",
+  "King of Hollow Graves",
+  "One-Horned King"
+ ],
+ "Demons/Baron": [
+  "Baron of Flies",
+  "Ledger Baron",
+  "Bonfire Baron",
+  "Scarlet Baron",
+  "Tarnished Baron"
+ ],
+ "Demons/Bishop": [
+  "Bishop of Nine Flames",
+  "Pale Bishop",
+  "Horned Bishop",
+  "Bishop of Maggots",
+  "Bell Bishop"
+ ],
+ "Demons/Knight": [
+  "Smoking Knight",
+  "Black Spur Knight",
+  "Knight of Ten Brands",
+  "Rust Horn Knight",
+  "Hollow Helm Knight"
+ ],
+ "Demons/Widow": [
+  "Brimstone Widow",
+  "Weeping Widow",
+  "Widow of Nine Husbands",
+  "Candle Widow",
+  "Iron Veil Widow"
+ ],
+ "Demons/Hag": [
+  "Cauldron Hag",
+  "Sulphur Hag",
+  "Blister Hag",
+  "Hag of the Black Well",
+  "Spindle Hag"
+ ],
+ "Demons/Matron": [
+  "Brood Matron",
+  "Matron of the Pit Nursery",
+  "Iron Matron",
+  "Crimson Matron",
+  "Hearth Matron"
+ ],
+ "Demons/Queen": [
+  "Ash Queen",
+  "Queen of Broken Teeth",
+  "Scorched Veil Queen",
+  "Pale-Eyed Queen",
+  "Thorn Queen"
+ ],
+ "Dragon Throne/Warden": [
+  "Cinder Warden",
+  "Warden of Ninety Locks",
+  "Brass Mask Warden",
+  "Slag Gate Warden",
+  "Sooty Warden Grell"
+ ],
+ "Dragon Throne/Butcher": [
+  "Old Gristle the Butcher",
+  "Red Apron Butcher",
+  "Butcher of the Tallow Pit",
+  "Forge Butcher",
+  "Cleaver Hand Butcher"
+ ],
+ "Dragon Throne/Brute": [
+  "Anvil Fist Brute",
+  "Plated Brute",
+  "Hollin Coalback the Brute",
+  "Slag Brute",
+  "Chain Gate Brute"
+ ],
+ "Dragon Throne/Glutton": [
+  "Coin Glutton",
+  "Gold Glutton Pell",
+  "Glutton of the Vault",
+  "Fat Ember Glutton",
+  "Molten Feast Glutton"
+ ],
+ "Dragon Throne/Hunter": [
+  "Thief Hunter",
+  "Coin Hunter",
+  "Ash Trail Hunter",
+  "Hunter Kessa Varn",
+  "Debtor Hunter"
+ ],
+ "Dragon Throne/Tyrant": [
+  "Tithe Tyrant",
+  "Gilded Tyrant",
+  "Tyrant of the Lower Forge",
+  "Brass Tyrant",
+  "Ledger Tyrant"
+ ],
+ "Dragon Throne/Jailer": [
+  "Key Ring Jailer",
+  "Pit Jailer",
+  "Soot Jailer",
+  "Jailer Mordo Thale",
+  "Furnace Jailer"
+ ],
+ "Dragon Throne/Captain": [
+  "Captain Brannoch Slag",
+  "Scorch Captain",
+  "Gatehouse Captain",
+  "Captain of the Ember Guard",
+  "One Eyed Captain Dray"
+ ],
+ "Dragon Throne/Smith": [
+  "Shackle Smith",
+  "Dragonscale Smith",
+  "Smith Ordane the Pale",
+  "Blind Smith",
+  "Coin Smith"
+ ],
+ "Dragon Throne/King": [
+  "Coal King",
+  "Slag King",
+  "King of Ten Thousand Coins",
+  "Rust King",
+  "Pauper King"
+ ],
+ "Dragon Throne/Hermit": [
+  "Smoke Hermit",
+  "Hermit of the Cold Hearth",
+  "Scorched Hermit",
+  "Glass Eyed Hermit",
+  "Cave Hermit of Ash"
+ ],
+ "Dragon Throne/Prophet": [
+  "Prophet of the Last Flame",
+  "Weeping Prophet",
+  "Coal Mouthed Prophet",
+  "Burnt Prophet Ilsa",
+  "Ash Prophet"
+ ],
+ "Dragon Throne/Saint": [
+  "Saint of Cinders",
+  "Soot Saint",
+  "Saint Orwen the Burned",
+  "Blistered Saint",
+  "Gilded Saint"
+ ],
+ "Dragon Throne/Fool": [
+  "Gilded Fool",
+  "Fool of the Hoard",
+  "Jingling Fool",
+  "Fool Tam Cindergate",
+  "Court Fool of Coals"
+ ],
+ "Dragon Throne/Shepherd": [
+  "Shepherd of Embers",
+  "Coal Shepherd",
+  "Shepherd Gunnar Pike",
+  "Lantern Shepherd",
+  "Ash Shepherd"
+ ],
+ "Dragon Throne/Baron": [
+  "Baron Slagheart",
+  "Coin Baron",
+  "Baron of the Lower Vault",
+  "Tallow Baron",
+  "Soot Baron Varric"
+ ],
+ "Dragon Throne/Bishop": [
+  "Pyre Bishop",
+  "Bishop of Brass",
+  "Bishop Corvane Ashe",
+  "Bell Bishop",
+  "Scarred Bishop"
+ ],
+ "Dragon Throne/Knight": [
+  "Slag Knight",
+  "Gilded Knight",
+  "Knight of Cold Iron",
+  "Cracked Helm Knight",
+  "Rust Knight"
+ ],
+ "Dragon Throne/Widow": [
+  "Ash Widow",
+  "Widow of the Forge",
+  "Black Veil Widow",
+  "Coal Widow",
+  "Widow Marrow Venn"
+ ],
+ "Dragon Throne/Hag": [
+  "Clinker Hag",
+  "Soot Hag",
+  "Hag of the Bone Furnace",
+  "Tallow Hag",
+  "Crooked Hag Morra"
+ ],
+ "Dragon Throne/Matron": [
+  "Matron of Chains",
+  "Vault Matron",
+  "Iron Matron",
+  "Ash Matron",
+  "Matron Hesper Coil"
+ ],
+ "Dragon Throne/Queen": [
+  "Coin Queen",
+  "Ash Queen",
+  "Queen of Hot Coals",
+  "Brass Queen",
+  "Furnace Queen"
+ ],
+ "Catfolk Bazaar/Warden": [
+  "Lockbox Warden",
+  "Warden of the Brass Gate",
+  "Saffron Warden",
+  "Gray Whisker Warden",
+  "Scale Warden"
+ ],
+ "Catfolk Bazaar/Butcher": [
+  "Spice Row Butcher",
+  "Camel Butcher",
+  "Red Apron Butcher",
+  "Butcher of the Dye Pits",
+  "Tallow Butcher"
+ ],
+ "Catfolk Bazaar/Brute": [
+  "Carpet Beater Brute",
+  "Porter Brute",
+  "Brass Knuckle Brute",
+  "Cudgel Brute",
+  "Torn Ear Brute"
+ ],
+ "Catfolk Bazaar/Glutton": [
+  "Honeyed Date Glutton",
+  "Sweetmeat Glutton",
+  "Fat Purse Glutton",
+  "Glutton of the Spice Hall",
+  "Pomegranate Glutton"
+ ],
+ "Catfolk Bazaar/Hunter": [
+  "Rooftop Hunter",
+  "Poison Dart Hunter",
+  "Thief Hunter",
+  "Night Market Hunter",
+  "Silent Paw Hunter"
+ ],
+ "Catfolk Bazaar/Tyrant": [
+  "Tyrant of the Weigh House",
+  "Coin Tyrant",
+  "Dust Street Tyrant",
+  "Gilded Tyrant",
+  "Tithe Tyrant"
+ ],
+ "Catfolk Bazaar/Jailer": [
+  "Debt Jailer",
+  "Jailer of the Lower Vaults",
+  "Chain Jailer",
+  "Hooded Jailer",
+  "Jingling Jailer"
+ ],
+ "Catfolk Bazaar/Captain": [
+  "Captain of the Knives",
+  "Stolen Caravan Captain",
+  "Silk Road Captain",
+  "Captain of the Gutter Guard",
+  "Scarred Captain"
+ ],
+ "Catfolk Bazaar/Hermit": [
+  "Well Hermit",
+  "Lamp Oil Hermit",
+  "Incense Hermit",
+  "Hermit of the Back Alley",
+  "Counting Hermit"
+ ],
+ "Catfolk Bazaar/Prophet": [
+  "Prophet of Coin",
+  "False Prophet of Silk",
+  "Tea Leaf Prophet",
+  "Whispering Prophet",
+  "Smoke Prophet"
+ ],
+ "Catfolk Bazaar/Saint": [
+  "Saint of Thieves",
+  "Poisoned Saint",
+  "Gilded Saint",
+  "Saint of Bad Weights",
+  "Candle Saint"
+ ],
+ "Catfolk Bazaar/Smith": [
+  "Poison Blade Smith",
+  "Trick Lock Smith",
+  "Brass Smith",
+  "Coin Smith",
+  "Needle Smith"
+ ],
+ "Catfolk Bazaar/Fool": [
+  "Laughing Fool",
+  "Bazaar Fool",
+  "Tasseled Fool",
+  "Fool of Many Faces",
+  "Dicing Fool"
+ ],
+ "Catfolk Bazaar/Shepherd": [
+  "Camel Shepherd",
+  "Shepherd of Thieves",
+  "Pickpocket Shepherd",
+  "Night Shepherd",
+  "Shepherd of the Stalls"
+ ],
+ "Catfolk Bazaar/King": [
+  "Rug King",
+  "Beggar King",
+  "Lantern King",
+  "King of Counterfeits",
+  "Scrap King"
+ ],
+ "Catfolk Bazaar/Baron": [
+  "Silk Baron",
+  "Glass Baron",
+  "Tea Baron",
+  "Smuggler Baron",
+  "Baron of the Back Stalls"
+ ],
+ "Catfolk Bazaar/Bishop": [
+  "Bishop of Bribes",
+  "Ink Bishop",
+  "Black Robed Bishop",
+  "Bishop of the Dyers",
+  "Hollow Bishop"
+ ],
+ "Catfolk Bazaar/Knight": [
+  "Knight of Needles",
+  "Copper Knight",
+  "Knight of the Open Palm",
+  "Sand Knight",
+  "Cutpurse Knight"
+ ],
+ "Catfolk Bazaar/Widow": [
+  "Venom Widow",
+  "Widow of the Spice Lord",
+  "Weeping Widow",
+  "Candlewax Widow",
+  "Thimble Widow"
+ ],
+ "Catfolk Bazaar/Hag": [
+  "Hex Hag",
+  "Bone Dice Hag",
+  "Rag Hag",
+  "Mirror Hag",
+  "Hag of Many Rings"
+ ],
+ "Catfolk Bazaar/Matron": [
+  "Perfume Matron",
+  "Bathhouse Matron",
+  "Iron Matron",
+  "Matron of Glass Beads",
+  "Honey Matron"
+ ],
+ "Catfolk Bazaar/Queen": [
+  "Scorpion Queen",
+  "Queen of Knives",
+  "Ember Queen",
+  "Poppy Queen",
+  "Queen of Whispers"
+ ],
+ "Devils/Warden": [
+  "Cinder Warden",
+  "Warden of the Ash Stair",
+  "Ledger Warden",
+  "Red Door Warden",
+  "Warden Blackhoof"
+ ],
+ "Devils/Butcher": [
+  "Brimstone Butcher",
+  "Old Gristle the Butcher",
+  "Butcher of Cinder Row",
+  "Hook Hand Butcher",
+  "Smiling Butcher"
+ ],
+ "Devils/Brute": [
+  "Anvil Brute",
+  "Coal Brute",
+  "Brute Ironhorn",
+  "Chained Brute",
+  "Scorched Brute"
+ ],
+ "Devils/Glutton": [
+  "Ember Glutton",
+  "Hollow Glutton",
+  "Glutton of the Long Table",
+  "Soul Glutton",
+  "Fat Tallow the Glutton"
+ ],
+ "Devils/Hunter": [
+  "Hound Hunter",
+  "Midnight Hunter",
+  "Debt Hunter",
+  "Hunter of Stray Souls",
+  "Black Antler Hunter"
+ ],
+ "Devils/Tyrant": [
+  "Tyrant of the Furnace",
+  "Brass Tyrant",
+  "Ink Tyrant",
+  "Smiling Tyrant",
+  "Pit Tyrant"
+ ],
+ "Devils/Jailer": [
+  "Jailer of the Ninth Cell",
+  "Rusted Jailer",
+  "Coal Cellar Jailer",
+  "Hoofed Jailer",
+  "Whispering Jailer"
+ ],
+ "Devils/Captain": [
+  "Captain Cinderjaw",
+  "Imp Captain",
+  "Brass Captain",
+  "Captain of the Pyre Guard",
+  "Scarlet Captain"
+ ],
+ "Devils/Hermit": [
+  "Bone Hermit",
+  "Hermit of the Cinder Cave",
+  "Smoke Hermit",
+  "Crooked Hermit",
+  "Brimstone Hermit"
+ ],
+ "Devils/Prophet": [
+  "Prophet of Ash",
+  "False Prophet of Flame",
+  "Ledger Prophet",
+  "Blind Prophet",
+  "Burnt Prophet"
+ ],
+ "Devils/Saint": [
+  "Saint of Cinders",
+  "Black Saint",
+  "Saint Candlewick",
+  "Gilded Saint",
+  "Saint of Small Print"
+ ],
+ "Devils/Smith": [
+  "Chain Smith",
+  "Hellforge Smith",
+  "Horn Smith",
+  "Soul Smith",
+  "Smith of Red Iron"
+ ],
+ "Devils/Fool": [
+  "Motley Fool",
+  "Court Fool of Ash",
+  "Grinning Fool",
+  "Fool of the Ninth Court",
+  "Jingling Fool"
+ ],
+ "Devils/Shepherd": [
+  "Black Goat Shepherd",
+  "Pale Shepherd",
+  "Shepherd of the Pit Flock",
+  "Hellfire Shepherd",
+  "Shepherd Crookhorn"
+ ],
+ "Devils/King": [
+  "Coal King",
+  "Pit King",
+  "King of Empty Promises",
+  "Debt King",
+  "Red Mask King"
+ ],
+ "Devils/Baron": [
+  "Baron Sulphur",
+  "Baron of Locked Doors",
+  "Ledger Baron",
+  "Baron Hollowfang",
+  "Velvet Baron"
+ ],
+ "Devils/Bishop": [
+  "Soot Bishop",
+  "Bishop of the Black Pew",
+  "Inverted Bishop",
+  "Crimson Bishop",
+  "Bishop Tallowcandle"
+ ],
+ "Devils/Knight": [
+  "Hellfire Knight",
+  "Knight of the Burning Ledger",
+  "Rust Knight",
+  "Barbed Knight",
+  "Knight Embermaw"
+ ],
+ "Devils/Widow": [
+  "Widow of Wax",
+  "Widow Ashgrove",
+  "Red Widow",
+  "Widow of Nine Husbands",
+  "Weeping Widow"
+ ],
+ "Devils/Hag": [
+  "Hag of the Cauldron",
+  "Sulphur Hag",
+  "Candle Hag",
+  "Crossroads Hag",
+  "Hag Gallowsbrew"
+ ],
+ "Devils/Matron": [
+  "Matron of Imps",
+  "Brass Matron",
+  "Iron Matron",
+  "Matron Scorch",
+  "Matron of the Cold Hearth"
+ ],
+ "Devils/Queen": [
+  "Ember Queen",
+  "Queen of Hollow Smiles",
+  "Thorn Queen",
+  "Pitch Queen",
+  "Coin Queen"
+ ],
+ "Wolfkin Tribes/Warden": [
+  "Bone Fence Warden",
+  "Warden of the Ninth Cairn",
+  "Pale Hawk Warden",
+  "Frostpath Warden",
+  "Old Snowline Warden"
+ ],
+ "Wolfkin Tribes/Butcher": [
+  "Red Apron Butcher",
+  "Hide-Splitter the Butcher",
+  "Lame Jorund the Butcher",
+  "Skinning-Yard Butcher",
+  "Butcher of Elk Ridge"
+ ],
+ "Wolfkin Tribes/Brute": [
+  "Stone-Fist Brute",
+  "Brute of the Long Pit",
+  "Antler-Helm Brute",
+  "Snarling Tolve the Brute",
+  "Cairn-Breaker Brute"
+ ],
+ "Wolfkin Tribes/Glutton": [
+  "Marrow Glutton",
+  "Greasy Hild the Glutton",
+  "Feast-Hall Glutton",
+  "Glutton of Bare Bones",
+  "Fat Wolf Glutton"
+ ],
+ "Wolfkin Tribes/Hunter": [
+  "Three-Arrow Hunter",
+  "Hawk-Eyed Sigrun the Hunter",
+  "Snowtrack Hunter",
+  "Last Hunter of the Pass",
+  "Black Quiver Hunter"
+ ],
+ "Wolfkin Tribes/Tyrant": [
+  "Tyrant of the Tall Pines",
+  "Iron-Collar Tyrant",
+  "Gaunt Tyrant",
+  "Bearskin Tyrant",
+  "Whip-Hand Tyrant"
+ ],
+ "Wolfkin Tribes/Jailer": [
+  "Pit Jailer",
+  "Keyring Jailer",
+  "Rattling Dag the Jailer",
+  "Cage Jailer of the Den",
+  "Frozen Cell Jailer"
+ ],
+ "Wolfkin Tribes/Captain": [
+  "Captain Redtooth",
+  "Spear Captain Aldis",
+  "Ragged Pack Captain",
+  "Captain of the Hawk Line",
+  "Scarfaced Captain"
+ ],
+ "Wolfkin Tribes/Hermit": [
+  "Cave Hermit",
+  "Moss-Cloaked Hermit",
+  "Hermit of Bleak Tarn",
+  "Deaf Hermit Orm",
+  "Antler Hermit"
+ ],
+ "Wolfkin Tribes/Prophet": [
+  "Prophet of the Hungry Moon",
+  "Ash-Eyed Prophet",
+  "Blind Prophet Sten",
+  "Bone-Reading Prophet",
+  "Winter Prophet"
+ ],
+ "Wolfkin Tribes/Saint": [
+  "Saint of Broken Spears",
+  "Wolf-Pelt Saint",
+  "Ember Saint",
+  "Starving Saint",
+  "Saint Hallvard the Lame"
+ ],
+ "Wolfkin Tribes/Smith": [
+  "Arrowhead Smith",
+  "Black Anvil Smith",
+  "Spear Smith Ketil",
+  "Bone-Needle Smith",
+  "Smith of Cold Iron"
+ ],
+ "Wolfkin Tribes/Fool": [
+  "Bell-Cap Fool",
+  "Fool of the Feast Fire",
+  "Laughing Fool Bjarn",
+  "Mud-Painted Fool",
+  "Antlered Fool"
+ ],
+ "Wolfkin Tribes/Shepherd": [
+  "Hawk Shepherd",
+  "Shepherd of Hounds",
+  "Lean Shepherd Ragna",
+  "Grey Flock Shepherd",
+  "Crooked Staff Shepherd"
+ ],
+ "Wolfkin Tribes/King": [
+  "Antler King",
+  "King of the Snow Trail",
+  "Pelt King",
+  "Thin King Haldor",
+  "Spearshaft King"
+ ],
+ "Wolfkin Tribes/Baron": [
+  "Baron of the Bone Pass",
+  "Fur Baron",
+  "Toll Baron Vigdis",
+  "Cold Hearth Baron",
+  "Salt Baron"
+ ],
+ "Wolfkin Tribes/Bishop": [
+  "Bishop of Ash",
+  "Antler-Mitre Bishop",
+  "Drum Bishop",
+  "Gaunt Bishop Alrik",
+  "Hawk-Feather Bishop"
+ ],
+ "Wolfkin Tribes/Knight": [
+  "Wolf-Helm Knight",
+  "Knight of the Torn Banner",
+  "Snow Knight Egil",
+  "Rust-Mail Knight",
+  "Oathless Knight"
+ ],
+ "Wolfkin Tribes/Widow": [
+  "Widow of the Hunt",
+  "Black-Veil Widow",
+  "Spear Widow Thora",
+  "Lonely Hearth Widow",
+  "Grey Widow"
+ ],
+ "Wolfkin Tribes/Hag": [
+  "Bone-Rattle Hag",
+  "Hollow Tree Hag",
+  "Crow-Tongue Hag",
+  "Toothless Hag Maren",
+  "Hawk-Plucking Hag"
+ ],
+ "Wolfkin Tribes/Matron": [
+  "Den Matron",
+  "Matron of the Long Hall",
+  "Iron-Hip Matron",
+  "Kettle Matron",
+  "Matron Gudrun Redhand"
+ ],
+ "Wolfkin Tribes/Queen": [
+  "Frost Queen",
+  "Ice-Fang Queen",
+  "Pale Queen Eira",
+  "Hawk Queen",
+  "Queen of the Bone Fire"
+ ],
+ "Greenskins/Warden": [
+  "Ironjaw Warden",
+  "Warden of the Split Gate",
+  "Cairn Warden Snag",
+  "Rusty Chain Warden",
+  "Moss Gate Warden"
+ ],
+ "Greenskins/Butcher": [
+  "Hook-Hand Butcher",
+  "Red Apron Butcher",
+  "Butcher of Cinder Camp",
+  "Fat Nub the Butcher",
+  "Tusk Butcher"
+ ],
+ "Greenskins/Brute": [
+  "Cellar Brute",
+  "One-Ear Brute",
+  "Scarback Brute",
+  "Chain Brute Mugg",
+  "Slab the Brute"
+ ],
+ "Greenskins/Glutton": [
+  "Bloated Glutton",
+  "Gorge the Glutton",
+  "Pot-Belly Glutton",
+  "Stew Pit Glutton",
+  "Greasy Glutton of the Hill"
+ ],
+ "Greenskins/Hunter": [
+  "Wolf Hunter Skarn",
+  "Night Hunter",
+  "Antler-Crowned Hunter",
+  "Fen Hunter",
+  "Skull Hunter Zug"
+ ],
+ "Greenskins/Tyrant": [
+  "Mud Tyrant",
+  "Tyrant of the Quarry",
+  "Limping Tyrant",
+  "Salt Tyrant",
+  "Little Tyrant Nix"
+ ],
+ "Greenskins/Jailer": [
+  "Keyring Jailer",
+  "Dungeon Jailer Vorg",
+  "Cage Jailer",
+  "Blind Jailer",
+  "Jailer of Wet Stones"
+ ],
+ "Greenskins/Captain": [
+  "Bent Spear Captain",
+  "Captain Rotgut",
+  "Wolfrider Captain",
+  "Black Banner Captain",
+  "Short Captain Dreg"
+ ],
+ "Greenskins/Hermit": [
+  "Cave Hermit",
+  "Ash Hermit",
+  "Hermit of Bone Lake",
+  "Mushroom Hermit",
+  "Gibbering Hermit"
+ ],
+ "Greenskins/Prophet": [
+  "Mad Prophet Zorg",
+  "Smoke Prophet",
+  "Toad Prophet",
+  "Prophet of the Red Moon",
+  "Bell-Mouth Prophet"
+ ],
+ "Greenskins/Saint": [
+  "Saint of Ashes",
+  "Blistered Saint",
+  "Grimy Saint",
+  "Pit Saint",
+  "Saint Grubnose"
+ ],
+ "Greenskins/Smith": [
+  "Slag Smith",
+  "Soot-Thumb Smith",
+  "Smith of Spikes",
+  "Cinder Smith Orga",
+  "Scrap Smith"
+ ],
+ "Greenskins/Fool": [
+  "Cap-and-Bells Fool",
+  "Giggling Fool",
+  "Bomb Fool Snik",
+  "Court Fool",
+  "Burnt-Beard Fool"
+ ],
+ "Greenskins/Shepherd": [
+  "Wolf Shepherd",
+  "Shepherd of Rats",
+  "Crooked Shepherd",
+  "Thorn Staff Shepherd",
+  "Hill Shepherd Brakka"
+ ],
+ "Greenskins/King": [
+  "Rat King",
+  "Mushroom King",
+  "Cesspit King",
+  "King Under the Bridge",
+  "Stilt King"
+ ],
+ "Greenskins/Baron": [
+  "Mud Baron",
+  "Baron Blackfang",
+  "Toll Baron",
+  "Baron of Ten Huts",
+  "Pig Baron"
+ ],
+ "Greenskins/Bishop": [
+  "Maggot Bishop",
+  "Bishop of Flies",
+  "Crooked Mitre Bishop",
+  "Candle Bishop",
+  "Bishop Mudtooth"
+ ],
+ "Greenskins/Knight": [
+  "Rust Knight",
+  "Stolen Armor Knight",
+  "Dented Knight",
+  "Knight of the Ditch",
+  "Boar Knight"
+ ],
+ "Greenskins/Widow": [
+  "Grave Widow",
+  "Widow Skullcracker",
+  "Weeping Widow",
+  "Widow of the Wolfpack",
+  "Torch Widow"
+ ],
+ "Greenskins/Hag": [
+  "Bog Hag",
+  "Hag of Teeth",
+  "Crow Hag",
+  "Lantern Hag",
+  "Warty Hag Mogg"
+ ],
+ "Greenskins/Matron": [
+  "Nest Matron",
+  "Iron Matron",
+  "Matron Sourmilk",
+  "Drum Matron",
+  "Brood Matron"
+ ],
+ "Greenskins/Queen": [
+  "Scrap Queen",
+  "Ember Queen",
+  "Queen of Dung Hill",
+  "Spore Queen",
+  "Tusked Queen"
+ ],
+ "Mermen/Warden": [
+  "Reef Warden",
+  "Warden of the Drowned Gate",
+  "Brine Warden",
+  "Barnacle Warden",
+  "Tidepool Warden"
+ ],
+ "Mermen/Butcher": [
+  "Shark Butcher",
+  "Butcher of Gull Bay",
+  "Net Butcher",
+  "Fishbone Butcher",
+  "Harbor Butcher"
+ ],
+ "Mermen/Brute": [
+  "Coral Brute",
+  "Scarred Harpoon Brute",
+  "Anchor Brute",
+  "Barrel Chested Brute",
+  "Black Eel Brute"
+ ],
+ "Mermen/Glutton": [
+  "Oyster Glutton",
+  "Bloated Glutton of the Deep",
+  "Clam Glutton",
+  "Eel Glutton",
+  "Hungry Tide Glutton"
+ ],
+ "Mermen/Hunter": [
+  "Pearl Hunter",
+  "Ray Hunter",
+  "Night Net Hunter",
+  "Hunter of Drowned Sailors",
+  "Squid Hunter"
+ ],
+ "Mermen/Tyrant": [
+  "Tidal Tyrant",
+  "Coral Throne Tyrant",
+  "Brackish Tyrant",
+  "Whirlpool Tyrant",
+  "Tyrant of Saltmarrow"
+ ],
+ "Mermen/Jailer": [
+  "Cage Jailer",
+  "Jailer of the Sunken Cells",
+  "Chain Jailer",
+  "Kelp Jailer",
+  "Wreck Jailer"
+ ],
+ "Mermen/Captain": [
+  "Captain Saltbeard",
+  "Drowned Captain",
+  "Scarred Spear Captain",
+  "Sunken Fleet Captain",
+  "Captain Longfin"
+ ],
+ "Mermen/Hermit": [
+  "Shell Hermit",
+  "Hermit of the Wreck",
+  "Deep Cave Hermit",
+  "Blind Hermit of the Trench",
+  "Sea Cave Hermit"
+ ],
+ "Mermen/Prophet": [
+  "Prophet of the Ebb",
+  "Drowned Prophet",
+  "Moon Tide Prophet",
+  "Whale Song Prophet",
+  "Blind Prophet of Brine"
+ ],
+ "Mermen/Saint": [
+  "Saint of Drowned Sailors",
+  "Tidewater Saint",
+  "Weeping Saint of the Reef",
+  "Saint Brinegill",
+  "Black Water Saint"
+ ],
+ "Mermen/Smith": [
+  "Coral Smith",
+  "Shipwreck Smith",
+  "Trident Smith",
+  "Anchor Smith",
+  "Smith of the Deep Forge"
+ ],
+ "Mermen/Fool": [
+  "Laughing Fool of the Reef",
+  "Tide Fool",
+  "Crab Crowned Fool",
+  "Drift Fool",
+  "Fool Jellycap"
+ ],
+ "Mermen/Shepherd": [
+  "Eel Shepherd",
+  "Shark Shepherd",
+  "Shepherd of the Drift",
+  "Seal Shepherd",
+  "Jellyfish Shepherd"
+ ],
+ "Mermen/King": [
+  "Brine King",
+  "Sunken King",
+  "Kelp King",
+  "King Undertow",
+  "Ebb King"
+ ],
+ "Mermen/Baron": [
+  "Baron Saltgrave",
+  "Salvage Baron",
+  "Baron of the Shoals",
+  "Whelk Baron",
+  "Rope Baron"
+ ],
+ "Mermen/Bishop": [
+  "Conch Bishop",
+  "Bishop of the Drowned Bells",
+  "Bishop Mudgill",
+  "Tide Bishop",
+  "Black Coral Bishop"
+ ],
+ "Mermen/Knight": [
+  "Coral Knight",
+  "Knight of the Broken Hull",
+  "Shell Knight",
+  "Pale Knight of the Trench",
+  "Spearfin Knight"
+ ],
+ "Mermen/Widow": [
+  "Widow of the Wreck",
+  "Black Pearl Widow",
+  "Salt Widow",
+  "Weeping Tide Widow",
+  "Eel Widow"
+ ],
+ "Mermen/Hag": [
+  "Kelp Hag",
+  "Gull Rock Hag",
+  "Squid Ink Hag",
+  "Whelk Hag",
+  "Foam Hag"
+ ],
+ "Mermen/Matron": [
+  "Brood Matron",
+  "Matron of the Spawning Reef",
+  "Shell Matron",
+  "Matron Deepgill",
+  "Net Mending Matron"
+ ],
+ "Mermen/Queen": [
+  "Coral Queen",
+  "Foam Queen",
+  "Queen of Drowned Bells",
+  "Storm Queen",
+  "Shell Throne Queen"
+ ],
+ "Northern Jarldom/Warden": [
+  "Fjord Warden",
+  "Warden of the Grey Cairn",
+  "Wolfgate Warden",
+  "Stone Ring Warden",
+  "Barrow Warden"
+ ],
+ "Northern Jarldom/Butcher": [
+  "Old Skarn the Butcher",
+  "Salt Butcher",
+  "Bone-Saw Butcher",
+  "Hook-Handed Butcher",
+  "Longhouse Butcher"
+ ],
+ "Northern Jarldom/Brute": [
+  "Ox-Necked Brute",
+  "Hallgard the Brute",
+  "Brute of the Rowing Benches",
+  "Iron-Jaw Brute",
+  "Scarred Brute Kolfinn"
+ ],
+ "Northern Jarldom/Hunter": [
+  "Elk Hunter",
+  "Hunter of the Ice Floes",
+  "Antler Hunter",
+  "Bear Hunter Gunnar",
+  "One-Eyed Hunter"
+ ],
+ "Northern Jarldom/Tyrant": [
+  "Tithe Tyrant",
+  "Salt Tyrant",
+  "Tyrant Hakon Ironhand",
+  "Pale Tyrant",
+  "Crooked Crown Tyrant"
+ ],
+ "Northern Jarldom/Captain": [
+  "Captain Ragnvald Tar-Beard",
+  "Ice-Break Captain",
+  "Captain of the Black Oars",
+  "Shield-Wall Captain",
+  "Captain Brenna Saltwind"
+ ],
+ "Northern Jarldom/Smith": [
+  "Axe-Smith Orm",
+  "Cold-Forge Smith",
+  "Smith of the Hundred Rivets",
+  "Blind Smith",
+  "Gudrun the Smith"
+ ],
+ "Northern Jarldom/King": [
+  "Drift King",
+  "Ash King",
+  "Hollow King",
+  "Antler King",
+  "King Eirik Half-Beard"
+ ],
+ "Northern Jarldom/Widow": [
+  "Widow of the Wreck Strand",
+  "Grey Widow",
+  "Widow Solveig",
+  "Weeping Widow",
+  "Widow of Nine Sons"
+ ],
+ "Northern Jarldom/Queen": [
+  "Queen of Ravens",
+  "Queen Aslaug Whitebraid",
+  "Longship Queen",
+  "Sleet Queen",
+  "Cinder Queen"
+ ],
+ "Northern Jarldom/Glutton": [
+  "Hogshead Glutton",
+  "Glutton Bolli",
+  "Feast-Hall Glutton",
+  "Herring Glutton",
+  "Gorm the Glutton"
+ ],
+ "Northern Jarldom/Jailer": [
+  "Pit Jailer",
+  "Chain Jailer Skeggi",
+  "Jailer of the Ice Cells",
+  "Hall Jailer",
+  "Jailer Thora Keyring"
+ ],
+ "Northern Jarldom/Hermit": [
+  "Cave Hermit",
+  "Hermit of the Grey Cliffs",
+  "Sea-Cave Hermit",
+  "Moss-Beard Hermit",
+  "Hermit Ketil"
+ ],
+ "Northern Jarldom/Prophet": [
+  "Storm Prophet",
+  "Prophet of the Long Night",
+  "One-Eyed Prophet",
+  "Ash-Tree Prophet",
+  "Blind Prophet Alrek"
+ ],
+ "Northern Jarldom/Saint": [
+  "Wolf-Saint",
+  "Saint of the Shield-Wall",
+  "Saint Ingrid of Ash",
+  "Mad Saint of the Cairn",
+  "Frozen Saint"
+ ],
+ "Northern Jarldom/Fool": [
+  "Fool of the Feast Bench",
+  "Bell-Cap Fool",
+  "Dancing Fool",
+  "Fool Hallbjorn",
+  "Drunken Fool of the Docks"
+ ],
+ "Northern Jarldom/Shepherd": [
+  "Goat Shepherd",
+  "Wolf Shepherd",
+  "Shepherd of the High Fells",
+  "Storm Shepherd",
+  "Shepherd Arnulf"
+ ],
+ "Northern Jarldom/Baron": [
+  "Herring Baron",
+  "Baron of the Tar Pits",
+  "Timber Baron",
+  "Baron Ulf Coldhand",
+  "Salt Baron"
+ ],
+ "Northern Jarldom/Bishop": [
+  "Bishop of Bones",
+  "Grey Bishop",
+  "Bell Bishop",
+  "Sea Bishop",
+  "Bishop of the Burning Church"
+ ],
+ "Northern Jarldom/Knight": [
+  "Knight of the Rimed Helm",
+  "Black Shield Knight",
+  "Exile Knight",
+  "Round-Shield Knight",
+  "Oathless Knight"
+ ],
+ "Northern Jarldom/Hag": [
+  "Fen Hag",
+  "Hag of the Fish Racks",
+  "Tooth-Necklace Hag",
+  "Snow Hag",
+  "Hag Grimhild"
+ ],
+ "Northern Jarldom/Matron": [
+  "Longhouse Matron",
+  "Matron of the Weaving Hall",
+  "Matron Sif Ironladle",
+  "Iron Matron",
+  "Matron of the Smokehouse"
+ ],
+ "Zombies/Warden": [
+  "Grave Warden",
+  "Warden of the Drowned Crypt",
+  "Lantern Warden",
+  "Crow-Eaten Warden",
+  "Old Hollowcheek the Warden",
+  "Bellringer Warden"
+ ],
+ "Zombies/Butcher": [
+  "Maggot Butcher",
+  "Butcher of Tanners Lane",
+  "Red Apron Butcher",
+  "Slab-Handed Butcher",
+  "Tallow Butcher",
+  "One-Eyed Hob the Butcher"
+ ],
+ "Zombies/Brute": [
+  "Chain Brute",
+  "Marsh Brute",
+  "Stitched Brute",
+  "Brute of the Salt Pans",
+  "Burlap Brute",
+  "Hollow-Chested Brute"
+ ],
+ "Zombies/Glutton": [
+  "Tick-Fat Glutton",
+  "Glutton of the Larder",
+  "Maw-Mouthed Glutton",
+  "Starving Glutton",
+  "Wet Mouth Gorm the Glutton",
+  "Pantry Glutton"
+ ],
+ "Zombies/Hunter": [
+  "Crow Hunter",
+  "Pale Hunter",
+  "Hunter of the Fen",
+  "Snare Hunter",
+  "Stag Hunter",
+  "Gaunt Hunter"
+ ],
+ "Zombies/Tyrant": [
+  "Toll Road Tyrant",
+  "Mud Tyrant",
+  "Tyrant of Ash Hill",
+  "Rusted Tyrant",
+  "Drum Tyrant",
+  "Blind Tyrant"
+ ],
+ "Zombies/Jailer": [
+  "Key-Rattle Jailer",
+  "Cellar Jailer",
+  "Jailer of the Wet Cells",
+  "Iron Collar Jailer",
+  "Old Turnkey the Jailer",
+  "Gallows Jailer"
+ ],
+ "Zombies/Captain": [
+  "Drowned Captain",
+  "Captain Mudboot",
+  "Captain of the Last Watch",
+  "Rotted Captain",
+  "Banner Captain",
+  "Cracked Helm Captain"
+ ],
+ "Zombies/Hermit": [
+  "Cave Hermit",
+  "Hermit of Dead Pines",
+  "Moss Hermit",
+  "Well Hermit",
+  "Salt Hermit",
+  "Mad Tobin the Hermit"
+ ],
+ "Zombies/Prophet": [
+  "Weeping Prophet",
+  "Ash Prophet",
+  "Prophet of the Worm",
+  "Tongueless Prophet",
+  "Crooked Prophet",
+  "Lamp Prophet"
+ ],
+ "Zombies/Saint": [
+  "Split Saint",
+  "Saint of Flies",
+  "Wax Saint",
+  "Saint Marrow",
+  "Black Saint",
+  "Thumbless Saint"
+ ],
+ "Zombies/Smith": [
+  "Bone Smith",
+  "Coffin Smith",
+  "Nail Smith",
+  "Slag Smith",
+  "One-Armed Smith",
+  "Smith of Cold Forge"
+ ],
+ "Zombies/Fool": [
+  "Grinning Fool",
+  "Pied Fool",
+  "Mud Fool",
+  "Fool of Hanging Hill",
+  "Dancing Fool",
+  "Motley Fool"
+ ],
+ "Zombies/Shepherd": [
+  "Tomb Shepherd",
+  "Crook Shepherd",
+  "Lean Shepherd",
+  "Moor Shepherd",
+  "Wolf-Bitten Shepherd",
+  "Cairn Shepherd"
+ ],
+ "Zombies/King": [
+  "Barrow King",
+  "Beggar King",
+  "Ferry King",
+  "Thorn King",
+  "Candle King",
+  "Hay King"
+ ],
+ "Zombies/Baron": [
+  "Baron Cobweb",
+  "Baron of Black Orchards",
+  "Mildew Baron",
+  "Gout Baron",
+  "Baron Ashmere",
+  "Tithe Baron"
+ ],
+ "Zombies/Bishop": [
+  "Wormed Bishop",
+  "Bishop of Nine Bells",
+  "Bishop Greywater",
+  "Pauper Bishop",
+  "Gravel Bishop",
+  "Leper Bishop"
+ ],
+ "Zombies/Knight": [
+  "Dented Knight",
+  "Headless Knight",
+  "Knight of the Ford",
+  "Tourney Knight",
+  "Cracked Shield Knight",
+  "Moth Knight"
+ ],
+ "Gargoyles/Warden": [
+  "Gutter Warden",
+  "Warden of the Cracked Bell",
+  "Mossy Warden",
+  "Belfry Warden",
+  "Warden Greyface"
+ ],
+ "Gargoyles/Butcher": [
+  "Slab Butcher",
+  "Old Chisel the Butcher",
+  "Red Hands the Butcher",
+  "Marble Butcher",
+  "Butcher of the Quarry"
+ ],
+ "Gargoyles/Brute": [
+  "Granite Brute",
+  "Cracked Jaw Brute",
+  "Brute of the Rampart",
+  "Hollow Brute",
+  "Mossback Brute"
+ ],
+ "Gargoyles/Glutton": [
+  "Rain Gorged Glutton",
+  "Glutton of the Gutters",
+  "Bloated Glutton",
+  "Gravel Chewing Glutton",
+  "Stonebelly the Glutton"
+ ],
+ "Gargoyles/Hunter": [
+  "Pigeon Hunter",
+  "Lantern Hunter",
+  "Winged Hunter",
+  "Dusk Hunter",
+  "Hunter in the Rafters"
+ ],
+ "Gargoyles/Tyrant": [
+  "Ledge Tyrant",
+  "Cold Tyrant",
+  "Crumbling Tyrant",
+  "Tyrant Stonejaw",
+  "Gatehouse Tyrant"
+ ],
+ "Gargoyles/Jailer": [
+  "Keyhole Jailer",
+  "Jailer of the Crypt",
+  "Stone Jailer",
+  "Chain Wrapped Jailer",
+  "Jailer Graymaw"
+ ],
+ "Gargoyles/Captain": [
+  "Captain of the Wall",
+  "Captain Rubble",
+  "Broken Shield Captain",
+  "Parapet Captain",
+  "Granite Captain"
+ ],
+ "Gargoyles/Hermit": [
+  "Hermit of the Niche",
+  "Moss Hermit",
+  "Belltower Hermit",
+  "Hollow Hermit",
+  "Alcove Hermit"
+ ],
+ "Gargoyles/Prophet": [
+  "Weeping Prophet",
+  "Cracked Prophet",
+  "Prophet of Dust",
+  "Blind Eyed Prophet",
+  "Doorway Prophet"
+ ],
+ "Gargoyles/Saint": [
+  "Headless Saint",
+  "Weathered Saint",
+  "Saint Gravel",
+  "Saint of the Sunken Chapel",
+  "Faceless Saint"
+ ],
+ "Gargoyles/Smith": [
+  "Stone Smith",
+  "Smith of Hollow Hammers",
+  "Anvil Smith",
+  "Black Hammer Smith",
+  "Cinder Smith"
+ ],
+ "Gargoyles/Fool": [
+  "Stone Fool",
+  "Fool of the Fountain",
+  "Capering Fool",
+  "Grinning Fool",
+  "Cap and Bells Fool"
+ ],
+ "Gargoyles/Shepherd": [
+  "Crook Bearing Shepherd",
+  "Grave Shepherd",
+  "Hillside Shepherd",
+  "Shepherd of Stone Sheep",
+  "Pale Shepherd"
+ ],
+ "Gargoyles/King": [
+  "Rubble King",
+  "King Basalt",
+  "Hollow King",
+  "Pedestal King",
+  "King of the Rooftops"
+ ],
+ "Gargoyles/Baron": [
+  "Baron Mortar",
+  "Baron of the Buttress",
+  "Slate Baron",
+  "Baron Greystone",
+  "Soot Baron"
+ ],
+ "Gargoyles/Bishop": [
+  "Stone Bishop",
+  "Choir Bishop",
+  "Bishop Hollowbell",
+  "Bishop of the Nave",
+  "Pillar Bishop"
+ ],
+ "Gargoyles/Knight": [
+  "Tomb Knight",
+  "Knight of the Cracked Lance",
+  "Lidless Knight",
+  "Granite Knight",
+  "Rusted Sword Knight"
+ ],
+ "Gargoyles/Widow": [
+  "Black Veiled Widow",
+  "Widow of the Spire",
+  "Weeping Widow",
+  "Chapel Widow",
+  "Marble Widow"
+ ],
+ "Gargoyles/Hag": [
+  "Rain Hag",
+  "Moss Hag",
+  "Well Hag",
+  "Crooked Hag",
+  "Hag of the Eaves"
+ ],
+ "Gargoyles/Matron": [
+  "Matron of the Cloister",
+  "Granite Matron",
+  "Stern Matron",
+  "Matron Stonebreast",
+  "Iron Keyed Matron"
+ ],
+ "Gargoyles/Queen": [
+  "Cobweb Queen",
+  "Basalt Queen",
+  "Queen of Broken Crowns",
+  "Veiled Queen",
+  "Queen of the Ossuary"
+ ],
+ "Plants/Warden": [
+  "Moss Warden",
+  "Warden of the Thornfold",
+  "Hollow Log Warden",
+  "Sap-Eyed Warden",
+  "Fenroot Warden"
+ ],
+ "Plants/Butcher": [
+  "Thistle the Butcher",
+  "Cleaver-Vine Butcher",
+  "Butcher of Bitterroot",
+  "Red Sap Butcher",
+  "Gourd-Headed Butcher"
+ ],
+ "Plants/Brute": [
+  "Knotwood Brute",
+  "Hollow Oak Brute",
+  "Mossback Brute",
+  "Splintered Brute",
+  "Mudroot Brute"
+ ],
+ "Plants/Glutton": [
+  "Flytrap Glutton",
+  "Honeyed Glutton",
+  "Glutton of the Marsh Bloom",
+  "Pitcher Glutton",
+  "Rotfruit Glutton"
+ ],
+ "Plants/Hunter": [
+  "Nightshade Hunter",
+  "Antlered Vine Hunter",
+  "Snare Hunter",
+  "Pale Moss Hunter",
+  "Seedling Hunter"
+ ],
+ "Plants/Tyrant": [
+  "Bramble Tyrant",
+  "Tyrant of the Canopy",
+  "Iron Thorn Tyrant",
+  "Creeping Tyrant",
+  "Rotbark Tyrant"
+ ],
+ "Plants/Jailer": [
+  "Cage-Root Jailer",
+  "Vine Jailer",
+  "Jailer of the Greenhouse",
+  "Thornlock Jailer",
+  "Weeping Jailer"
+ ],
+ "Plants/Captain": [
+  "Captain Burrstorm",
+  "Thistle Captain",
+  "Pumpkin Captain",
+  "Captain of the Hedgewall",
+  "Captain Mudroot"
+ ],
+ "Plants/Hermit": [
+  "Mushroom Hermit",
+  "Hermit of the Dead Orchard",
+  "Toadstool Hermit",
+  "Cave Moss Hermit",
+  "Fern Hermit"
+ ],
+ "Plants/Prophet": [
+  "Spore Prophet",
+  "Prophet of the Last Bloom",
+  "Withered Prophet",
+  "Dandelion Prophet",
+  "Weeping Sap Prophet"
+ ],
+ "Plants/Saint": [
+  "Saint of Rotten Fruit",
+  "Blighted Saint",
+  "Saint Thornwick",
+  "Lily Saint",
+  "Saint of the Overgrowth"
+ ],
+ "Plants/Smith": [
+  "Thorn Smith",
+  "Splinter Smith",
+  "Greenfire Smith",
+  "Acorn Smith",
+  "Ivy Smith"
+ ],
+ "Plants/Fool": [
+  "Foxglove Fool",
+  "Mad Fool of Burrs",
+  "Pollen Fool",
+  "Fool in Petals",
+  "Turnip-Cap Fool"
+ ],
+ "Plants/Shepherd": [
+  "Seed Shepherd",
+  "Shepherd of Thorns",
+  "Pale Vine Shepherd",
+  "Grass Shepherd",
+  "Shepherd of Weeds"
+ ],
+ "Plants/King": [
+  "Moss King",
+  "King Nettle",
+  "Thorn Crown King",
+  "Toadstool King",
+  "Antler Oak King"
+ ],
+ "Plants/Baron": [
+  "Baron Burdock",
+  "Fungus Baron",
+  "Mulch Baron",
+  "Baron Hogweed",
+  "Pale Orchard Baron"
+ ],
+ "Plants/Bishop": [
+  "Mold Bishop",
+  "Bishop of Black Roses",
+  "Rootbound Bishop",
+  "Pollen Bishop",
+  "Bellflower Bishop"
+ ],
+ "Plants/Knight": [
+  "Holly Knight",
+  "Knight of Nettles",
+  "Thistle-Helm Knight",
+  "Moss Knight",
+  "Ashen Pine Knight"
+ ],
+ "Plants/Widow": [
+  "Black Lily Widow",
+  "Nightbloom Widow",
+  "Widow of Willow Lane",
+  "Thorn Widow",
+  "Moth Orchid Widow"
+ ],
+ "Plants/Hag": [
+  "Bog Hag",
+  "Root Hag",
+  "Mistletoe Hag",
+  "Hag of Sour Berries",
+  "Wormwood Hag"
+ ],
+ "Plants/Matron": [
+  "Fig Matron",
+  "Seed Matron",
+  "Matron of Blight",
+  "Pitcher Matron",
+  "Orchard Matron"
+ ],
+ "Plants/Queen": [
+  "Poppy Queen",
+  "Queen of Burrs",
+  "Lotus Queen",
+  "Swamp Orchid Queen",
+  "Dew Queen"
+ ],
+ "Dragons/Warden": [
+  "Ashgate Warden",
+  "Warden of the Cinder Stair",
+  "Blind Cliff Warden",
+  "Hollow Peak Warden",
+  "Old Soot Warden"
+ ],
+ "Dragons/Butcher": [
+  "Red Apron Butcher",
+  "Bonepile Butcher",
+  "Hook-Handed Butcher",
+  "Butcher of the Kobold Pens",
+  "Marrow Butcher"
+ ],
+ "Dragons/Brute": [
+  "Scar-Faced Brute",
+  "Chain-Dragger Brute",
+  "Big Tam the Brute",
+  "Slag Brute",
+  "Horned Cave Brute"
+ ],
+ "Dragons/Glutton": [
+  "Hoard Glutton",
+  "Gold-Gorged Glutton",
+  "Fat Mags the Glutton",
+  "Sheep-Eating Glutton",
+  "Bone-Sucking Glutton"
+ ],
+ "Dragons/Hunter": [
+  "Pale Drake Hunter",
+  "Turncoat Hunter",
+  "Night Hunter of the Crags",
+  "Lone Wyvern Hunter",
+  "Antler-Crowned Hunter"
+ ],
+ "Dragons/Tyrant": [
+  "Tyrant of the Ash Road",
+  "Whip Tyrant",
+  "Cavern Tyrant",
+  "Gilded Tyrant",
+  "Toll Road Tyrant"
+ ],
+ "Dragons/Jailer": [
+  "Egg Jailer",
+  "Keyring Jailer",
+  "Jailer of the Deep Cells",
+  "One-Eyed Jailer",
+  "Sooty Jailer"
+ ],
+ "Dragons/Captain": [
+  "Wyvern Captain",
+  "Captain of the Scorched Guard",
+  "Black Banner Captain",
+  "Limping Captain",
+  "Captain Ashby Crow"
+ ],
+ "Dragons/Hermit": [
+  "Ash Hermit",
+  "Hermit of the Smoking Hill",
+  "Mad Cave Hermit",
+  "Bone-Collecting Hermit",
+  "Scale-Covered Hermit"
+ ],
+ "Dragons/Prophet": [
+  "Prophet of the Burning Sky",
+  "Ash-Tongued Prophet",
+  "Weeping Prophet",
+  "Last Flame Prophet",
+  "Egg Prophet"
+ ],
+ "Dragons/Saint": [
+  "Saint of Cinders",
+  "Burned Saint",
+  "Glass-Eyed Saint",
+  "Crooked Saint of the Hoard",
+  "Saint of the Last Egg"
+ ],
+ "Dragons/Smith": [
+  "Scale Smith",
+  "Black Anvil Smith",
+  "Smith of Red Iron",
+  "Claw Smith",
+  "Blistered Smith"
+ ],
+ "Dragons/Fool": [
+  "Fool of the Hoard",
+  "Gold-Drunk Fool",
+  "Grinning Fool",
+  "Cinder Fool",
+  "Court Fool of the Wyrm"
+ ],
+ "Dragons/Shepherd": [
+  "Kobold Shepherd",
+  "Drake Shepherd",
+  "Crag Flock Shepherd",
+  "Crooked Shepherd",
+  "Shepherd of Smoke"
+ ],
+ "Dragons/King": [
+  "Kobold King",
+  "Ember King",
+  "Rust Crown King",
+  "Pauper King of the Pits",
+  "Scale King"
+ ],
+ "Dragons/Baron": [
+  "Soot Baron",
+  "Red Ledger Baron",
+  "Baron of Broken Eggs",
+  "Gold Tooth Baron",
+  "Burnt Baron"
+ ],
+ "Dragons/Bishop": [
+  "Ash Bishop",
+  "Bishop of the Black Altar",
+  "Smoke Bishop",
+  "Scale-Mitred Bishop",
+  "Gilded Bishop"
+ ],
+ "Dragons/Knight": [
+  "Scorched Knight",
+  "Drake Knight",
+  "Knight of the Red Lance",
+  "Fallen Wyrm Knight",
+  "Dented Knight"
+ ],
+ "Dragons/Widow": [
+  "Ash Widow",
+  "Widow of the Slain Drake",
+  "Cliff Widow",
+  "Black Veil Widow",
+  "Hoard Widow"
+ ],
+ "Dragons/Hag": [
+  "Cave Hag",
+  "Tar Hag",
+  "Egg Hag",
+  "Bone-Pot Hag",
+  "Scale-Skinned Hag"
+ ],
+ "Dragons/Matron": [
+  "Kobold Matron",
+  "Brood Matron",
+  "Iron Matron of the Nest",
+  "Matron of the Warm Stones",
+  "Soot Matron"
+ ],
+ "Dragons/Queen": [
+  "Glass Queen",
+  "Queen of Bones",
+  "Ember Queen",
+  "Kobold Queen",
+  "Wyvern Queen"
+ ],
+ "Southern Isles/Warden": [
+  "Lagoon Warden",
+  "Salt Pan Warden",
+  "Warden of the Sunken Bell",
+  "Pearl Warden",
+  "Lighthouse Warden"
+ ],
+ "Southern Isles/Butcher": [
+  "Whale Butcher",
+  "Dockside Butcher",
+  "Old Brine the Butcher",
+  "Blubber Butcher",
+  "Red Tide Butcher"
+ ],
+ "Southern Isles/Brute": [
+  "Mooring Brute",
+  "Barefoot Brute",
+  "Breakwater Brute",
+  "Hammerhand Brute",
+  "Rope-Scarred Brute"
+ ],
+ "Southern Isles/Glutton": [
+  "Oyster Glutton",
+  "Fat Gannet the Glutton",
+  "Galley Glutton",
+  "Coconut Glutton",
+  "Clam Glutton"
+ ],
+ "Southern Isles/Hunter": [
+  "Harpoon Hunter",
+  "Squid Hunter",
+  "Shark Hunter",
+  "Wreck Hunter",
+  "Shoal Hunter"
+ ],
+ "Southern Isles/Tyrant": [
+  "Tyrant of the Tideflats",
+  "Sunburnt Tyrant",
+  "Whip-Hand Tyrant",
+  "Coral Tyrant",
+  "Salt Tyrant"
+ ],
+ "Southern Isles/Jailer": [
+  "Hulk Jailer",
+  "Fort Jailer",
+  "Chainwater Jailer",
+  "Barnacle Jailer",
+  "Keyring Jailer"
+ ],
+ "Southern Isles/Captain": [
+  "Drowned Captain",
+  "Black Sail Captain",
+  "Captain Ninefingers",
+  "Ghost Lantern Captain",
+  "Gilded Captain"
+ ],
+ "Southern Isles/Hermit": [
+  "Kelp Hermit",
+  "Rock Hermit",
+  "Lantern Hermit",
+  "Sandbar Hermit",
+  "Cave Hermit"
+ ],
+ "Southern Isles/Prophet": [
+  "Wave Prophet",
+  "Prophet of the Drowned Sun",
+  "Storm Prophet",
+  "Blind Prophet of the Shoals",
+  "Gull Prophet"
+ ],
+ "Southern Isles/Saint": [
+  "Saint of Burnt Sails",
+  "Saint of Nets",
+  "Saint of the Last Beacon",
+  "Sunlit Saint",
+  "Hollow Saint"
+ ],
+ "Southern Isles/Smith": [
+  "Anchor Smith",
+  "Harpoon Smith",
+  "Cutlass Smith",
+  "Chain Smith",
+  "Bell Smith"
+ ],
+ "Southern Isles/Fool": [
+  "Dancing Fool",
+  "Painted Fool",
+  "Sunstruck Fool",
+  "Mad Fool Pell",
+  "Laughing Fool"
+ ],
+ "Southern Isles/Shepherd": [
+  "Seal Shepherd",
+  "Cliff Shepherd",
+  "Shepherd of Gulls",
+  "Turtle Shepherd",
+  "Drift Shepherd"
+ ],
+ "Southern Isles/King": [
+  "Sand King"
+ ],
+ "Southern Isles/Baron": [
+  "Spice Baron",
+  "Copra Baron",
+  "Rum Baron",
+  "Fog Baron",
+  "Sugar Baron"
+ ],
+ "Southern Isles/Bishop": [
+  "Bishop of Salt",
+  "Bishop of the Black Surf",
+  "Fisher Bishop",
+  "Sunrise Bishop",
+  "Reef Bishop"
+ ],
+ "Southern Isles/Knight": [
+  "Surf Knight",
+  "Coral Knight",
+  "Brine Knight",
+  "Knight of the Broken Oar",
+  "Sunken Knight"
+ ],
+ "Southern Isles/Widow": [
+  "Veiled Widow",
+  "Harbor Widow",
+  "Lantern Widow",
+  "Widow of Nine Ships",
+  "Net Widow"
+ ],
+ "Southern Isles/Hag": [
+  "Weed Hag",
+  "Tangle Hag",
+  "Tooth Hag",
+  "Bone-Comb Hag",
+  "Mussel Hag"
+ ],
+ "Southern Isles/Matron": [
+  "Fire-Pot Matron",
+  "Dock Matron",
+  "Cookhouse Matron",
+  "Parasol Matron",
+  "Tidepool Matron"
+ ],
+ "Southern Isles/Queen": [
+  "Conch Queen",
+  "Foam Queen",
+  "Jellyfish Queen",
+  "Drum Queen",
+  "Fish Market Queen"
+ ],
+ "Skeletons/Warden": [
+  "Barrow Warden",
+  "Warden of Split Skulls",
+  "Lantern Eyed Warden",
+  "Salt Marsh Warden",
+  "Blind Warden Orsa",
+  "Tithe Warden"
+ ],
+ "Skeletons/Butcher": [
+  "Hook Hand Butcher",
+  "Marrow Butcher",
+  "Butcher of Bleak Row",
+  "Cleaver Meg the Butcher",
+  "Red Apron Butcher",
+  "Rib Butcher"
+ ],
+ "Skeletons/Brute": [
+  "Ditch Brute",
+  "Iron Jawed Brute",
+  "Chain Dragging Brute",
+  "Brute of the Black Quarry",
+  "Mossy Brute",
+  "Cairn Brute"
+ ],
+ "Skeletons/Glutton": [
+  "Grave Glutton",
+  "Feast Hall Glutton",
+  "Gaunt Glutton",
+  "Crow Fed Glutton",
+  "Glutton of Empty Plates",
+  "Wine Cellar Glutton"
+ ],
+ "Skeletons/Hunter": [
+  "Moonlit Hunter",
+  "Hunter of Lost Pilgrims",
+  "Antler Crowned Hunter",
+  "Fen Hunter",
+  "Black Bow Hunter",
+  "Night Hound Hunter"
+ ],
+ "Skeletons/Tyrant": [
+  "Tyrant of Cinder Hill",
+  "Hollow Throne Tyrant",
+  "Crowned Tyrant",
+  "Bone Tax Tyrant",
+  "Rusted Tyrant",
+  "Last Tyrant of Vael"
+ ],
+ "Skeletons/Jailer": [
+  "Keyring Jailer",
+  "Dungeon Jailer",
+  "Jailer of Lost Souls",
+  "Iron Mask Jailer",
+  "Cell Block Jailer",
+  "Tidewater Jailer"
+ ],
+ "Skeletons/Captain": [
+  "Captain Ashgrave",
+  "Shipwreck Captain",
+  "Captain of Rusted Spears",
+  "Broken Banner Captain",
+  "Gallows Captain",
+  "Dread Captain Morrow"
+ ],
+ "Skeletons/Hermit": [
+  "Cave Hermit",
+  "Hermit of Cold Peak",
+  "Gray Hermit",
+  "Lamp Hermit",
+  "Well Hermit",
+  "Hermit of the Reeds"
+ ],
+ "Skeletons/Prophet": [
+  "Weeping Prophet",
+  "Prophet of Dust",
+  "Ash Mouthed Prophet",
+  "Cracked Bell Prophet",
+  "Last Prophet of Dawn",
+  "Veiled Prophet"
+ ],
+ "Skeletons/Saint": [
+  "Saint of Skulls",
+  "Drowned Saint",
+  "Bleeding Saint",
+  "Hollow Saint",
+  "Candlelit Saint",
+  "Saint Verra the Sundered"
+ ],
+ "Skeletons/Smith": [
+  "Bone Smith",
+  "Cinder Smith",
+  "Smith of Rattling Chains",
+  "Grave Smith",
+  "Anvil Eyed Smith",
+  "Needle Smith"
+ ],
+ "Skeletons/Fool": [
+  "Grinning Fool",
+  "Court Fool",
+  "Fool of Bells",
+  "Dancing Fool",
+  "Moth Eaten Fool",
+  "Fool of the Feast"
+ ],
+ "Skeletons/Shepherd": [
+  "Shepherd of Bones",
+  "Pale Shepherd",
+  "Hill Shepherd",
+  "Wolf Bone Shepherd",
+  "Lantern Shepherd",
+  "Shepherd of Silent Flocks"
+ ],
+ "Skeletons/Widow": [
+  "Black Veil Widow",
+  "Widow of Ashford",
+  "Widow Graymoor",
+  "Cliffside Widow",
+  "Battlefield Widow",
+  "Candle Widow"
+ ],
+ "Skeletons/Hag": [
+  "Bog Hag",
+  "Hag of the Hollow Tree",
+  "Toothless Hag",
+  "Crooked Hag",
+  "Hag of the Cairns",
+  "Cauldron Hag"
+ ],
+ "Skeletons/Matron": [
+  "Matron of Silence",
+  "Orphanage Matron",
+  "Bone House Matron",
+  "Iron Matron",
+  "Mad Matron Hale",
+  "Plague Ward Matron"
+ ],
+ "Skeletons/Queen": [
+  "Ivory Queen",
+  "Thorn Queen",
+  "Queen of Hollow Crowns",
+  "Salt Queen",
+  "Ash Queen",
+  "Rat Queen"
+ ],
+ "Eldritch/Warden": [
+  "Brine Warden",
+  "Warden of Seven Eyes",
+  "Sunken Gate Warden",
+  "Hollow Lantern Warden",
+  "Kelp Warden"
+ ],
+ "Eldritch/Butcher": [
+  "Old Gristle the Butcher",
+  "Hookarm Butcher",
+  "Ink-Stained Butcher",
+  "Butcher of Drowned Lane",
+  "Maw Street Butcher"
+ ],
+ "Eldritch/Brute": [
+  "Barnacle Brute",
+  "Many-Armed Brute",
+  "Gorran Deepfoot the Brute",
+  "Wet Stone Brute",
+  "Eyeless Brute"
+ ],
+ "Eldritch/Glutton": [
+  "Bloated Glutton",
+  "Glutton of the Tideflats",
+  "Bottomless Glutton",
+  "Fat Nell the Glutton",
+  "Pearl-Choked Glutton"
+ ],
+ "Eldritch/Hunter": [
+  "Moonlit Hunter",
+  "Hunter of Lost Sailors",
+  "Net Hunter",
+  "Deepwater Hunter",
+  "Ghostlight Hunter"
+ ],
+ "Eldritch/Tyrant": [
+  "Tide Tyrant",
+  "Coral Tyrant",
+  "Tyrant of the Wrecks",
+  "Whispering Tyrant",
+  "Squid-Crowned Tyrant"
+ ],
+ "Eldritch/Jailer": [
+  "Lamp Jailer",
+  "Jailer of Drowned Cells",
+  "Chain-Eyed Jailer",
+  "Sunless Jailer",
+  "Barnacle Key Jailer"
+ ],
+ "Eldritch/Captain": [
+  "Drowned Captain",
+  "Captain Ashen Wake",
+  "Ghost-Ship Captain",
+  "Captain Four Lanterns",
+  "Black Tide Captain"
+ ],
+ "Eldritch/Hermit": [
+  "Shell Hermit",
+  "Hermit of the Salt Cave",
+  "Mad Reef Hermit",
+  "Blind Hermit Orrin",
+  "Lamp-Eyed Hermit"
+ ],
+ "Eldritch/Prophet": [
+  "Prophet of the Deep Star",
+  "Weeping Prophet",
+  "Salt Prophet",
+  "Sunken Prophet",
+  "Eye-Scarred Prophet"
+ ],
+ "Eldritch/Saint": [
+  "Saint of Black Water",
+  "Weeping Saint",
+  "Coral Saint",
+  "Glass Saint",
+  "Many-Eyed Saint"
+ ],
+ "Eldritch/Smith": [
+  "Anchor Smith",
+  "Smith of Sunken Forges",
+  "Brinefire Smith",
+  "Hook-Handed Smith",
+  "Bone Smith"
+ ],
+ "Eldritch/Fool": [
+  "Jingling Fool",
+  "Tide Fool",
+  "Fool of Many Faces",
+  "Grinning Fool",
+  "Motley Fool of the Deep"
+ ],
+ "Eldritch/Shepherd": [
+  "Shepherd of Drowned Flocks",
+  "Tide Shepherd",
+  "Crook-Armed Shepherd",
+  "Eel Shepherd",
+  "Gray Shepherd"
+ ],
+ "Eldritch/King": [
+  "Mussel King",
+  "King Below the Tides",
+  "Shoal King",
+  "Pale King of Wrecks",
+  "Hollow King"
+ ],
+ "Eldritch/Baron": [
+  "Baron Saltgrave",
+  "Kelp Baron",
+  "Baron of Black Silt",
+  "Ink Baron",
+  "Baron Many-Teeth"
+ ],
+ "Eldritch/Bishop": [
+  "Bishop of the Drowned Choir",
+  "Squid Bishop",
+  "Gill Bishop",
+  "Mud Bishop",
+  "Blind Bishop Marrow"
+ ],
+ "Eldritch/Knight": [
+  "Rust Knight",
+  "Knight of the Deep Gate",
+  "Pale Knight",
+  "Coral-Armored Knight",
+  "Tidewrack Knight"
+ ],
+ "Eldritch/Widow": [
+  "Sea Widow",
+  "Widow Salt-Tear",
+  "Wreck Widow",
+  "Widow of Lost Ships",
+  "Gray Widow"
+ ],
+ "Eldritch/Hag": [
+  "Mudflat Hag",
+  "Weed Hag",
+  "Hag of Whispering Shells",
+  "Three-Eyed Hag",
+  "Rotgill Hag"
+ ],
+ "Eldritch/Matron": [
+  "Brood Matron",
+  "Matron of the Spawning Pools",
+  "Tentacled Matron",
+  "Matron Greywater",
+  "Egg-Heavy Matron"
+ ],
+ "Eldritch/Queen": [
+  "Coral Queen",
+  "Queen of Salt Graves",
+  "Maggot Queen",
+  "Spiral Queen",
+  "Queen of Hollow Eyes"
+ ],
+ "Vampires/Warden": [
+  "Crypt Warden",
+  "Warden of the Red Cellar",
+  "Gate Warden",
+  "Bone Gate Warden",
+  "Candle Warden"
+ ],
+ "Vampires/Butcher": [
+  "Cellar Butcher",
+  "Butcher of Cold Lane",
+  "Marrow Butcher",
+  "Hook-Handed Butcher",
+  "Red Apron Butcher"
+ ],
+ "Vampires/Brute": [
+  "Chain Brute",
+  "Grave Brute",
+  "Brute of the Ossuary",
+  "Scarred Brute",
+  "Tombdoor Brute"
+ ],
+ "Vampires/Glutton": [
+  "Glutton of the Long Table",
+  "Wine Glutton",
+  "Bloated Glutton",
+  "Cask Glutton",
+  "Red Chin Glutton"
+ ],
+ "Vampires/Hunter": [
+  "Moonlit Hunter",
+  "Hound Hunter",
+  "Lantern Hunter",
+  "Hunter of the Black Pines",
+  "Antler Hunter"
+ ],
+ "Vampires/Tyrant": [
+  "Tyrant of the Hollow Keep",
+  "Throne Tyrant",
+  "Whip Tyrant",
+  "Gilded Tyrant",
+  "Tyrant of Ash Hill"
+ ],
+ "Vampires/Jailer": [
+  "Keyring Jailer",
+  "Jailer of the Low Cells",
+  "Cistern Jailer",
+  "Lamp-Eyed Jailer",
+  "Iron Collar Jailer"
+ ],
+ "Vampires/Captain": [
+  "Captain of the Dead Guard",
+  "Black Plume Captain",
+  "Torn Banner Captain",
+  "Captain Cold Hand",
+  "Grey Wolf Captain"
+ ],
+ "Vampires/Hermit": [
+  "Hermit of the Bell Cave",
+  "Moss Hermit",
+  "Starving Hermit",
+  "Raven Hermit",
+  "Hermit of the Salt Marsh"
+ ],
+ "Vampires/Prophet": [
+  "Prophet of the Red Moon",
+  "Bleeding Prophet",
+  "Ash-Tongued Prophet",
+  "Blind Prophet",
+  "Wolf Prophet"
+ ],
+ "Vampires/Saint": [
+  "Saint of Open Veins",
+  "Fallen Saint",
+  "Taper Saint",
+  "Weeping Saint",
+  "Bone Saint"
+ ],
+ "Vampires/Smith": [
+  "Coffin Smith",
+  "Nail Smith",
+  "Fang Smith",
+  "Bell Smith",
+  "Cinder Smith"
+ ],
+ "Vampires/Fool": [
+  "Fool of the Court",
+  "Bell-Capped Fool",
+  "Grinning Fool",
+  "Dancing Fool",
+  "Cracked Mask Fool"
+ ],
+ "Vampires/Shepherd": [
+  "Night Shepherd",
+  "Shepherd of Bats",
+  "Crook-Handed Shepherd",
+  "Hill Shepherd",
+  "Shepherd of the Pale Flock"
+ ],
+ "Vampires/King": [
+  "Bat King",
+  "King of the Ossuary",
+  "Drowned King",
+  "Wine-Dark King",
+  "Frost King"
+ ],
+ "Vampires/Baron": [
+  "Baron of Thorns",
+  "Orchard Baron",
+  "Fen Baron",
+  "Gaunt Baron",
+  "Rook Baron"
+ ],
+ "Vampires/Bishop": [
+  "Bishop of Ash",
+  "Black Mitre Bishop",
+  "Cathedral Bishop",
+  "Wine Bishop",
+  "Bishop of Crows"
+ ],
+ "Vampires/Knight": [
+  "Rust Knight",
+  "Knight of the Black Tide",
+  "Dusk Knight",
+  "Broken Lance Knight",
+  "Faceless Knight"
+ ],
+ "Vampires/Widow": [
+  "Lilac Widow",
+  "Widow of Nine Husbands",
+  "Black Veil Widow",
+  "Lace Widow",
+  "Widow of the Salt Mine"
+ ],
+ "Vampires/Hag": [
+  "Marsh Hag",
+  "Bone Comb Hag",
+  "Hag of the Well",
+  "Crooked Hag",
+  "Moth Hag"
+ ],
+ "Vampires/Matron": [
+  "Matron of the Foundling House",
+  "Nursery Matron",
+  "Poppy Matron",
+  "Matron of Mourners",
+  "Kennel Matron"
+ ],
+ "Vampires/Queen": [
+  "Queen of Moths",
+  "Winter Queen",
+  "Bone Queen",
+  "Rose Queen",
+  "Mirror Queen"
+ ],
+ "Inquisitors/Warden": [
+  "Ashen Warden",
+  "Warden of the Last Pyre",
+  "Bell Tower Warden",
+  "Scarred Warden",
+  "Oathbound Warden"
+ ],
+ "Inquisitors/Butcher": [
+  "Butcher of the Square",
+  "Red Apron Butcher",
+  "Holy Butcher",
+  "Hooded Butcher",
+  "Butcher of the Chapel"
+ ],
+ "Inquisitors/Brute": [
+  "Chapel Brute",
+  "Brute in White Plate",
+  "Iron Collar Brute",
+  "Hammerhand Brute",
+  "Gatehouse Brute"
+ ],
+ "Inquisitors/Glutton": [
+  "Tithe Glutton",
+  "Feast Day Glutton",
+  "Glutton Friar",
+  "Pious Glutton",
+  "Goblet Glutton"
+ ],
+ "Inquisitors/Hunter": [
+  "Crossbow Hunter",
+  "Hunter of the Marked",
+  "Lantern Hunter",
+  "Stag Helm Hunter",
+  "Hooded Hunter"
+ ],
+ "Inquisitors/Tyrant": [
+  "Pulpit Tyrant",
+  "Tyrant of the Ninth Bell",
+  "White Tyrant",
+  "Cathedral Tyrant",
+  "Gilded Tyrant"
+ ],
+ "Inquisitors/Jailer": [
+  "Chapel Jailer",
+  "Keyring Jailer",
+  "Cold Cell Jailer",
+  "One-Eyed Jailer",
+  "Jailer of the Condemned"
+ ],
+ "Inquisitors/Captain": [
+  "Pyre Captain",
+  "Crossbow Captain",
+  "Sunburst Captain",
+  "Torchbearer Captain",
+  "Captain of the Chain Guard"
+ ],
+ "Inquisitors/Hermit": [
+  "Ash Hermit",
+  "Bone Hermit",
+  "Penitent Hermit",
+  "Whip Hermit",
+  "Hermit of Cold Stones"
+ ],
+ "Inquisitors/Prophet": [
+  "Prophet of Flames",
+  "Weeping Prophet",
+  "Blind Prophet",
+  "Nailed Hand Prophet"
+ ],
+ "Inquisitors/Saint": [
+  "Saint of Nails",
+  "Lantern Saint",
+  "Glass Saint",
+  "Saint of the Last Rites",
+  "Blood Saint"
+ ],
+ "Inquisitors/Smith": [
+  "Brand Smith",
+  "Smith of Holy Iron",
+  "Chain Smith",
+  "Bolt Smith",
+  "Penance Smith"
+ ],
+ "Inquisitors/Fool": [
+  "Pious Fool",
+  "Holy Fool",
+  "Fool in Chains",
+  "Fool of the Flame",
+  "Painted Fool"
+ ],
+ "Inquisitors/Shepherd": [
+  "Shepherd of Ash",
+  "Crook Shepherd",
+  "Hooded Shepherd",
+  "Wolf Shepherd",
+  "Shepherd of the Pure"
+ ],
+ "Inquisitors/King": [
+  "Ember King",
+  "Bone Crown King",
+  "Beggar King",
+  "Rack King",
+  "Pale Crown King"
+ ],
+ "Inquisitors/Baron": [
+  "Tithe Baron",
+  "Baron of Bells",
+  "Iron Baron",
+  "Baron of the Gallows",
+  "Baron Whitehood"
+ ],
+ "Inquisitors/Bishop": [
+  "Bishop of Nails",
+  "Gallows Bishop",
+  "Red Mitre Bishop",
+  "Torch Bishop",
+  "Ironhand Bishop"
+ ],
+ "Inquisitors/Knight": [
+  "Ash Knight",
+  "Knight of Cold Iron",
+  "Crossbow Knight",
+  "Stag Knight",
+  "Knight of the Last Bell"
+ ],
+ "Inquisitors/Widow": [
+  "Black Veil Widow",
+  "Widow of the Pyre",
+  "Crossbow Widow",
+  "Bell Widow",
+  "Widow of the Wall"
+ ],
+ "Inquisitors/Hag": [
+  "Cinder Hag",
+  "Inquisition Hag",
+  "Hook Nosed Hag",
+  "Stooped Hag",
+  "Candle Hag"
+ ],
+ "Inquisitors/Matron": [
+  "Iron Matron",
+  "Matron of the Cells",
+  "Matron of the Cloister",
+  "Whip Matron",
+  "Veiled Matron"
+ ],
+ "Inquisitors/Queen": [
+  "Thorn Queen",
+  "Chalk Queen",
+  "Queen of Knives",
+  "Blade Queen",
+  "Cloister Queen"
+ ],
+ "Eastern Empire/Warden": [
+  "Jade Gate Warden",
+  "Salt Canal Warden",
+  "Bronze Bell Warden",
+  "Cinder Wall Warden",
+  "Warden of Nine Locks"
+ ],
+ "Eastern Empire/Butcher": [
+  "Red Cleaver Butcher",
+  "Butcher Wen",
+  "The Pagoda Butcher",
+  "Ward Nine Butcher",
+  "Butcher Fang the Gentle"
+ ],
+ "Eastern Empire/Brute": [
+  "Iron Gong Brute",
+  "Brute of the Salt Docks",
+  "Scarred Gate Brute",
+  "Drillyard Brute",
+  "Big Sun the Brute"
+ ],
+ "Eastern Empire/Glutton": [
+  "Banquet Hall Glutton",
+  "Honeyed Glutton",
+  "Plum Wine Glutton",
+  "Glutton Pei the Hollow",
+  "Ten Course Glutton"
+ ],
+ "Eastern Empire/Hunter": [
+  "Crane Hunter",
+  "Hunter of Red Cranes",
+  "Black Quiver Hunter",
+  "Rei the Tiger Hunter",
+  "Bamboo Hunter"
+ ],
+ "Eastern Empire/Tyrant": [
+  "Tyrant of the Ninth Ward",
+  "Ink Court Tyrant",
+  "Gilded Tyrant",
+  "Granary Tyrant",
+  "Lacquer Tyrant"
+ ],
+ "Eastern Empire/Jailer": [
+  "Cold Lantern Jailer",
+  "Chain Tower Jailer",
+  "Jailer Yun of Ten Keys",
+  "Cage Bridge Jailer",
+  "Wet Stone Jailer"
+ ],
+ "Eastern Empire/Captain": [
+  "Drum Gate Captain",
+  "Captain Ren Half-Hand",
+  "River Fleet Captain",
+  "Captain of the Jade Guard",
+  "Captain Bo the Unbent"
+ ],
+ "Eastern Empire/Hermit": [
+  "Mountain Pine Hermit",
+  "Hermit of Burning Incense",
+  "Cinder Hermit",
+  "Deaf Hermit of Tea Hill",
+  "Mercury Hermit"
+ ],
+ "Eastern Empire/Prophet": [
+  "Star Reading Prophet",
+  "Prophet of Cold Rain",
+  "Ink Blind Prophet",
+  "Moon Ash Prophet",
+  "Paper Prophet"
+ ],
+ "Eastern Empire/Saint": [
+  "Saint of Bitter Tea",
+  "Lantern Saint",
+  "Saint of the Ninth Needle",
+  "Weeping Jade Saint",
+  "Saint Hyun the Mourner"
+ ],
+ "Eastern Empire/Smith": [
+  "Gong Smith",
+  "Nine Blade Smith",
+  "Black Furnace Smith",
+  "Spearhead Smith",
+  "Smith Kuro of Cinder Row"
+ ],
+ "Eastern Empire/Fool": [
+  "Painted Court Fool",
+  "Fool of the Hundred Masks",
+  "Laughing Fool Tomo",
+  "Firecracker Fool",
+  "Fool in Silk Rags"
+ ],
+ "Eastern Empire/Shepherd": [
+  "Crane Shepherd",
+  "Silkworm Shepherd",
+  "Shepherd of Drilled Ranks",
+  "Bee Shepherd",
+  "Rice Terrace Shepherd"
+ ],
+ "Eastern Empire/King": [
+  "Canal Rat King",
+  "Beggar King",
+  "Cinder King",
+  "Salt King Mu",
+  "King of Broken Spears"
+ ],
+ "Eastern Empire/Baron": [
+  "Baron of Black Tea",
+  "Smoke Baron",
+  "Saltpeter Baron",
+  "Baron Itsuki Coin Hand",
+  "Silk Baron"
+ ],
+ "Eastern Empire/Bishop": [
+  "Hollow Lantern Bishop",
+  "Incense Bishop",
+  "Bishop Ryo the Pale",
+  "Bishop of Red Paper",
+  "Temple Dog Bishop"
+ ],
+ "Eastern Empire/Knight": [
+  "Lacquer Knight",
+  "Knight of the Falling Plum",
+  "Hollow Spear Knight",
+  "Dawn Gate Knight",
+  "Knight Jin Three Scars"
+ ],
+ "Eastern Empire/Widow": [
+  "White Veil Widow",
+  "Widow of Ten Generals",
+  "Black Silk Widow",
+  "Widow Hana Needle Fingers",
+  "Poppy Widow"
+ ],
+ "Eastern Empire/Hag": [
+  "Plum Root Hag",
+  "Medicine Smoke Hag",
+  "Hag of the Bone Well",
+  "Toad Pot Hag",
+  "Moss Tooth Hag"
+ ],
+ "Eastern Empire/Matron": [
+  "Matron of the Inner Court",
+  "Bathhouse Matron",
+  "Iron Fan Matron",
+  "Matron Ume of Needles",
+  "Ash Ward Matron"
+ ],
+ "Eastern Empire/Queen": [
+  "Jade Scale Queen",
+  "Wasp Queen",
+  "Paper Queen",
+  "Frost Orchard Queen",
+  "Red Koi Queen"
+ ],
+ "Ensorcelled thralls/Warden": [
+  "Hollow-Eyed Warden",
+  "Ribbon Warden",
+  "Glass Cell Warden",
+  "Sleepwalking Warden",
+  "Gilded Warden"
+ ],
+ "Ensorcelled thralls/Butcher": [
+  "Smiling Butcher",
+  "Silk-Aproned Butcher",
+  "Dull Marie the Butcher",
+  "Butcher of Lantern Row",
+  "Cold-Handed Butcher"
+ ],
+ "Ensorcelled thralls/Brute": [
+  "Chain-Dragging Brute",
+  "Gentle Brute",
+  "Velvet Brute",
+  "Scarred Pit Brute",
+  "Wide-Eyed Brute"
+ ],
+ "Ensorcelled thralls/Glutton": [
+  "Banquet Glutton",
+  "Fat Tobias the Glutton",
+  "Honey-Fed Glutton",
+  "Empty-Eyed Glutton",
+  "Glutton of the Long Table"
+ ],
+ "Ensorcelled thralls/Hunter": [
+  "Antler Hunter",
+  "Pale Hunter",
+  "Hunter in Red Ribbons",
+  "Houndless Hunter",
+  "Marsh Hunter"
+ ],
+ "Ensorcelled thralls/Tyrant": [
+  "Paper Crown Tyrant",
+  "Tyrant of the Salt Road",
+  "Sleepless Tyrant",
+  "Gentle-Voiced Tyrant",
+  "Iron Collar Tyrant"
+ ],
+ "Ensorcelled thralls/Jailer": [
+  "Key-Sewn Jailer",
+  "Jailer Moth",
+  "Lamp-Eyed Jailer",
+  "Old Hollin the Jailer",
+  "Barefoot Jailer"
+ ],
+ "Ensorcelled thralls/Captain": [
+  "Hollow Captain",
+  "Captain Rust",
+  "Drum Captain",
+  "Captain of the Gilded Guard",
+  "One-Armed Captain"
+ ],
+ "Ensorcelled thralls/Hermit": [
+  "Ash Hermit",
+  "Whispering Hermit",
+  "Hermit of Cold Hill",
+  "Mud-Caked Hermit",
+  "Lamp Hermit"
+ ],
+ "Ensorcelled thralls/Prophet": [
+  "Mute Prophet",
+  "Prophet of the Hollow Choir",
+  "Stitch-Mouthed Prophet",
+  "Candle Prophet",
+  "Weeping Prophet"
+ ],
+ "Ensorcelled thralls/Saint": [
+  "Thorn Saint",
+  "Wax Saint",
+  "Drowned Saint",
+  "Marching Saint",
+  "Saint Orla the Hollow"
+ ],
+ "Ensorcelled thralls/Smith": [
+  "Blackened Smith",
+  "Burned Smith",
+  "Silent Smith",
+  "Smith of Iron Vows",
+  "Cinder Smith"
+ ],
+ "Ensorcelled thralls/Fool": [
+  "Painted Fool",
+  "Jingling Fool",
+  "Pim the Fool",
+  "Grinning Fool",
+  "Pitiful Fool"
+ ],
+ "Ensorcelled thralls/Shepherd": [
+  "Wool-Cloaked Shepherd",
+  "Shepherd of Sleepers",
+  "Gaunt Shepherd",
+  "Whistling Shepherd",
+  "Flockless Shepherd"
+ ],
+ "Ensorcelled thralls/King": [
+  "Thimble King",
+  "Beggar King",
+  "Mirror King",
+  "King Aldous the Obedient",
+  "Cobweb King"
+ ],
+ "Ensorcelled thralls/Baron": [
+  "Powdered Baron",
+  "Moth-Eaten Baron",
+  "Baron of Empty Chairs",
+  "Sleepy Baron",
+  "Lacquered Baron"
+ ],
+ "Ensorcelled thralls/Bishop": [
+  "Hooded Bishop",
+  "Bishop of Whispers",
+  "Gold-Tongued Bishop",
+  "Bishop Hale the Kneeling",
+  "Chanting Bishop"
+ ],
+ "Ensorcelled thralls/Knight": [
+  "Rusted Knight",
+  "Knight of the Dry Well",
+  "Tournament Knight",
+  "Broken Lance Knight",
+  "Faceless Knight"
+ ],
+ "Ensorcelled thralls/Widow": [
+  "Black Lace Widow",
+  "Weeping Widow",
+  "Widow of Seven Husbands",
+  "Pearl Widow",
+  "Veiled Widow"
+ ],
+ "Ensorcelled thralls/Hag": [
+  "Spindle Hag",
+  "Hag of the Reed Pond",
+  "Toothless Hag",
+  "Rag-Doll Hag",
+  "Lullaby Hag"
+ ],
+ "Ensorcelled thralls/Matron": [
+  "Orphanage Matron",
+  "Starched Matron",
+  "Matron of Needles",
+  "Kindly Matron",
+  "Keyring Matron"
+ ],
+ "Ensorcelled thralls/Queen": [
+  "Glass Queen",
+  "Moth Queen",
+  "Queen of Dolls",
+  "Winter Queen",
+  "Rose Queen"
+ ],
+ "Elven Woods/Warden": [
+  "Mossback Warden",
+  "Warden of the Split Oak",
+  "Lantern Warden of Duskfen",
+  "Greyfeather Warden",
+  "One-Eyed Warden"
+ ],
+ "Elven Woods/Butcher": [
+  "Antler Butcher",
+  "Old Sallow the Butcher",
+  "Butcher of Red Clearing",
+  "Hooded Butcher",
+  "Bonepile Butcher"
+ ],
+ "Elven Woods/Brute": [
+  "Rootfist Brute",
+  "Brute of the Boar Gate",
+  "Barefoot Brute",
+  "Ironbark Brute",
+  "Sap-Soaked Brute"
+ ],
+ "Elven Woods/Glutton": [
+  "Honeymouth Glutton",
+  "Glutton of the Long Table",
+  "Fat Fennel the Glutton",
+  "Toadstool Glutton",
+  "Berry-Stained Glutton"
+ ],
+ "Elven Woods/Hunter": [
+  "Hunter of Dappled Deer",
+  "Nightjar Hunter",
+  "Crowfoot Hunter",
+  "Snowtrack Hunter",
+  "Sunken-Eyed Hunter"
+ ],
+ "Elven Woods/Tyrant": [
+  "Bramble Tyrant",
+  "Tyrant of the Last Glade",
+  "Thistle-Crowned Tyrant",
+  "Whispering Tyrant",
+  "Lichen Tyrant"
+ ],
+ "Elven Woods/Jailer": [
+  "Root Cage Jailer",
+  "Jailer of the Burnt Tree",
+  "Keyless Jailer",
+  "Willow Jailer",
+  "Old Hask the Jailer"
+ ],
+ "Elven Woods/Captain": [
+  "Captain Swiftbow",
+  "Captain of the Green Veil",
+  "Scarlet Captain",
+  "Captain Ashfletch",
+  "Dusk Captain"
+ ],
+ "Elven Woods/Hermit": [
+  "Hermit of Ninefold Pines",
+  "Moth Hermit",
+  "Deafened Hermit",
+  "Fenwater Hermit",
+  "Stilt-Legged Hermit"
+ ],
+ "Elven Woods/Prophet": [
+  "Prophet of Falling Stars",
+  "Blind Prophet",
+  "Ember Prophet",
+  "Dewmouth Prophet",
+  "Raven Prophet"
+ ],
+ "Elven Woods/Saint": [
+  "Saint of Splintered Bows",
+  "Weeping Saint",
+  "Antlered Saint",
+  "Saint Marrow",
+  "Lamp Saint of the Glen"
+ ],
+ "Elven Woods/Smith": [
+  "Silverleaf Smith",
+  "Smith of Green Iron",
+  "Cinder Smith",
+  "Blind Smith",
+  "Arrowhead Smith"
+ ],
+ "Elven Woods/Fool": [
+  "Jingle Fool",
+  "Fool of the Fern Court",
+  "Motley Fool",
+  "Laughing Fool",
+  "Old Tansy the Fool"
+ ],
+ "Elven Woods/Shepherd": [
+  "Stag Shepherd",
+  "Shepherd of Gray Wolves",
+  "Bell Shepherd",
+  "Shepherd of Lost Hounds",
+  "Thornfold Shepherd"
+ ],
+ "Elven Woods/King": [
+  "Antler King",
+  "Beggar King of the Glade",
+  "Hollow King",
+  "Mistletoe King",
+  "King Under Roots"
+ ],
+ "Elven Woods/Baron": [
+  "Baron Brackenfell",
+  "Toll Baron",
+  "Fat Baron of the Ford",
+  "Baron Dusk-Pelt",
+  "Mudboot Baron"
+ ],
+ "Elven Woods/Bishop": [
+  "Bishop of Bitter Sap",
+  "Birch Bishop",
+  "Bishop of Withered Fruit",
+  "Pale-Robed Bishop",
+  "Bishop Ninefingers"
+ ],
+ "Elven Woods/Knight": [
+  "Knight of Broken Boughs",
+  "Black Birch Knight",
+  "Knight of the White Hart",
+  "Rust Knight",
+  "Wolfhelm Knight"
+ ],
+ "Elven Woods/Widow": [
+  "Widow of the Ninth Arrow",
+  "Black Veil Widow",
+  "Widow Greenmantle",
+  "Cobweb Widow",
+  "Widow Thistledown"
+ ],
+ "Elven Woods/Hag": [
+  "Hag of Rotting Reeds",
+  "Bone-Chime Hag",
+  "Crooked Hag",
+  "Hag of the Salt Spring",
+  "Toothless Hag"
+ ],
+ "Elven Woods/Matron": [
+  "Matron of Quiet Nests",
+  "Seedling Matron",
+  "Iron Matron",
+  "Stern Matron",
+  "Matron Hollyberry"
+ ],
+ "Elven Woods/Queen": [
+  "Queen of Briars",
+  "Bone Queen",
+  "Queen of Thin Ice",
+  "Dewdrop Queen",
+  "Ivory Queen"
+ ],
+ "Spirits/Warden": [
+  "Mire Warden",
+  "Warden of the Last Ember",
+  "Antler Warden",
+  "Cairn Warden",
+  "Moss-Eyed Warden"
+ ],
+ "Spirits/Butcher": [
+  "Old Gristle the Butcher",
+  "Bone Butcher of the Fen",
+  "Butcher Under the Birches",
+  "Red Moon Butcher",
+  "Pelt Butcher"
+ ],
+ "Spirits/Brute": [
+  "Barrow Brute",
+  "Boulder-Fisted Brute",
+  "Ash Brute",
+  "Brute of the Standing Stones",
+  "Mossback Brute"
+ ],
+ "Spirits/Glutton": [
+  "Root Glutton",
+  "Glutton of the Hungry Spring",
+  "Fat Marrow Glutton",
+  "Wisp Glutton",
+  "Fungus Glutton"
+ ],
+ "Spirits/Hunter": [
+  "Hunter of Grey Antlers",
+  "Night Hunter",
+  "Pale Hunter",
+  "Bone-Arrow Hunter",
+  "Wolfskin Hunter"
+ ],
+ "Spirits/Tyrant": [
+  "Thorn Tyrant",
+  "Tyrant of the Drowned Grove",
+  "Bramble Tyrant",
+  "Tyrant Beneath the Mound",
+  "Frost Tyrant"
+ ],
+ "Spirits/Jailer": [
+  "Root Jailer",
+  "Jailer of Lost Names",
+  "Briar Jailer",
+  "Cage-Antlered Jailer",
+  "Fen Jailer"
+ ],
+ "Spirits/Captain": [
+  "Captain Ashfeather",
+  "Ghost Captain of the Reeds",
+  "Wolf-Pack Captain",
+  "Captain of the Dead Hunt",
+  "Lantern Captain"
+ ],
+ "Spirits/Hermit": [
+  "Hermit of the Hollow Log",
+  "Cave Hermit",
+  "Lichen Hermit",
+  "Salt Marsh Hermit",
+  "Blind Hermit of Elk Hill"
+ ],
+ "Spirits/Prophet": [
+  "Ember Prophet",
+  "Prophet of the Crow Bones",
+  "Weeping Prophet",
+  "Bark-Skinned Prophet",
+  "Dawn Prophet"
+ ],
+ "Spirits/Saint": [
+  "Saint of Ashes",
+  "Wicker Saint",
+  "Saint of the Seven Springs",
+  "Moss Saint",
+  "Bleeding Saint of the Birch"
+ ],
+ "Spirits/Smith": [
+  "Ghost Smith",
+  "Stormforge Smith",
+  "Antler Smith",
+  "Ember Smith",
+  "Smith of the Hollow Hill"
+ ],
+ "Spirits/Fool": [
+  "Fool of the Ford",
+  "Moth Fool",
+  "Laughing Fool of the Glen",
+  "Straw Fool",
+  "Bell-Capped Fool"
+ ],
+ "Spirits/Shepherd": [
+  "Wisp Shepherd",
+  "Shepherd of Lost Souls",
+  "Grey Shepherd",
+  "Pale Flock Shepherd",
+  "Heath Shepherd"
+ ],
+ "Spirits/King": [
+  "Barrow King",
+  "Rook King",
+  "Stone-Crowned King",
+  "Drowned King",
+  "Elk King"
+ ],
+ "Spirits/Baron": [
+  "Baron Mothwing",
+  "Baron of the Briar Hedge",
+  "Bog Baron",
+  "Fungus Baron",
+  "Stag-Skull Baron"
+ ],
+ "Spirits/Bishop": [
+  "Bishop of Crows",
+  "Moss Bishop",
+  "Grave Bishop",
+  "Bishop Thistledown",
+  "Pale Bishop of the Reeds"
+ ],
+ "Spirits/Knight": [
+  "Hollow Knight of the Glen",
+  "Thorn Knight",
+  "Wolf-Helmed Knight",
+  "Birch Knight",
+  "Knight of Dead Leaves"
+ ],
+ "Spirits/Widow": [
+  "Widow of the Willow",
+  "Black Moth Widow",
+  "Widow Greywater",
+  "Cold Hearth Widow",
+  "Spider Widow"
+ ],
+ "Spirits/Hag": [
+  "Bog Hag",
+  "Hag of the Hollow Tree",
+  "Crooked Hag",
+  "Rime Hag",
+  "Tallow Hag"
+ ],
+ "Spirits/Matron": [
+  "Matron of Moths",
+  "Stone Matron",
+  "Hive Matron",
+  "Matron of the Long Table",
+  "Fox Matron"
+ ],
+ "Spirits/Queen": [
+  "Gravel Queen",
+  "Snow Queen of the Pines",
+  "Queen of the Drowned Bells",
+  "Hollow Queen",
+  "Honey Queen"
+ ],
+ "Golems/Warden": [
+  "Clay Pit Warden",
+  "Rune Scarred Warden",
+  "Warden of the Cold Kiln",
+  "Ashen Gate Warden",
+  "Iron Collar Warden",
+  "Warden Mossback"
+ ],
+ "Golems/Butcher": [
+  "Old Gristle the Butcher",
+  "Thread Hand Butcher",
+  "Tannery Row Butcher",
+  "Butcher of Bent Nails",
+  "Bloody Apron Butcher",
+  "Slab Street Butcher"
+ ],
+ "Golems/Brute": [
+  "Slag Brute",
+  "Rust Jaw Brute",
+  "Mud Flat Brute",
+  "Hammer Fist Brute",
+  "Brute of the Quarry",
+  "Cracked Skull Brute"
+ ],
+ "Golems/Glutton": [
+  "Coal Glutton",
+  "Furnace Belly Glutton",
+  "Glutton of the Granary",
+  "Bone Gnawing Glutton",
+  "Hungry Mags the Glutton",
+  "Clay Mouthed Glutton"
+ ],
+ "Golems/Hunter": [
+  "Bog Hunter",
+  "Hunter of Wandering Stones",
+  "Moonlit Quarry Hunter",
+  "Iron Snare Hunter",
+  "Red Trail Hunter",
+  "Ember Eyed Hunter"
+ ],
+ "Golems/Tyrant": [
+  "Brick Tyrant",
+  "Tyrant of the Furnace Hall",
+  "Crimson Seal Tyrant",
+  "Pale Clay Tyrant",
+  "Iron Crowned Tyrant",
+  "Mad Tyrant of Ashfall"
+ ],
+ "Golems/Jailer": [
+  "Key Chain Jailer",
+  "Jailer of the Drowned Cells",
+  "Pit Jailer",
+  "Rust Lock Jailer",
+  "Gaunt Jailer Vesna",
+  "Stone Cell Jailer"
+ ],
+ "Golems/Captain": [
+  "Captain Cinder",
+  "Broken Sword Captain",
+  "Captain of the Clay Guard",
+  "Iron Shield Captain",
+  "Captain Rue Hallow",
+  "Rampart Captain"
+ ],
+ "Golems/Hermit": [
+  "Hermit of the Kiln Hills",
+  "Cave Hermit",
+  "Silent Hermit of Cairn Hill",
+  "Ash Hermit",
+  "Hermit Under the Bridge",
+  "Lantern Hermit"
+ ],
+ "Golems/Prophet": [
+  "Prophet of Red Clay",
+  "Rune Prophet",
+  "Blind Prophet of the Forge",
+  "Ashen Prophet",
+  "Prophet of the Last Word",
+  "Cistern Prophet"
+ ],
+ "Golems/Saint": [
+  "Saint of Rust",
+  "Saint of the Broken Wheel",
+  "Mud Saint",
+  "Black Candle Saint",
+  "Saint Ferra the Hollow",
+  "Iron Saint"
+ ],
+ "Golems/Smith": [
+  "Flesh Smith",
+  "Boneyard Smith",
+  "Rune Smith",
+  "Gray Anvil Smith",
+  "Soot Smith",
+  "Hollow Hammer Smith"
+ ],
+ "Golems/Fool": [
+  "Fool of the Clay Court",
+  "Mad Fool",
+  "Jingling Fool",
+  "Bell Capped Fool",
+  "Painted Fool",
+  "Patchwork Fool"
+ ],
+ "Golems/Shepherd": [
+  "Shepherd of Stones",
+  "Iron Flock Shepherd",
+  "Clay Shepherd",
+  "Hillside Shepherd of Mud",
+  "Pale Shepherd",
+  "Shepherd of the Silent Herd"
+ ],
+ "Golems/Widow": [
+  "Brick Widow",
+  "Widow of the Mill",
+  "Black Veil Widow",
+  "Iron Widow",
+  "Widow Ashgrove",
+  "Grave Clay Widow"
+ ],
+ "Golems/Hag": [
+  "Kiln Hag",
+  "Marsh Hag of Mud",
+  "Hag of the Stone Well",
+  "Clay Pot Hag",
+  "Crooked Hag",
+  "Bent Back Hag"
+ ],
+ "Golems/Matron": [
+  "Matron of the Clay Pits",
+  "Iron Matron",
+  "Foundling Matron",
+  "Matron Brakewell",
+  "Stern Matron of Ash",
+  "Furnace Matron"
+ ],
+ "Golems/Queen": [
+  "Gravel Queen",
+  "Queen of Broken Pots",
+  "Brick Queen",
+  "Rust Queen",
+  "Mud Crowned Queen",
+  "Queen of the Kiln Throne"
+ ],
+ "Constructs/Warden": [
+  "Cogwork Warden",
+  "Warden of the Brass Gate",
+  "Rusted Gate Warden",
+  "Old Tallow the Warden",
+  "Wall Warden",
+  "Furnace Warden"
+ ],
+ "Constructs/Butcher": [
+  "Steam Butcher",
+  "Butcher of the Boiler Yard",
+  "Hookchain Butcher",
+  "Brass Apron Butcher",
+  "Rivet Butcher",
+  "Slag Row Butcher"
+ ],
+ "Constructs/Brute": [
+  "Piston Brute",
+  "Bolted Brute",
+  "Scrapheap Brute",
+  "Cast Iron Brute",
+  "Pitted Brute",
+  "Dented Brute"
+ ],
+ "Constructs/Glutton": [
+  "Coal Glutton",
+  "Oil Glutton",
+  "Scrap Glutton",
+  "Glutton of the Foundry",
+  "Bloated Boiler Glutton",
+  "Fat Cinder the Glutton"
+ ],
+ "Constructs/Hunter": [
+  "Rail Hunter",
+  "Lantern Hunter",
+  "Copper Hunter",
+  "Whirring Hunter",
+  "Snare Hunter",
+  "Hunter of the Salt Flats"
+ ],
+ "Constructs/Tyrant": [
+  "Boiler Tyrant",
+  "Brass Tyrant",
+  "Tyrant of the Ninth Gear",
+  "Gilded Tyrant",
+  "Cracked Dial Tyrant",
+  "Smokestack Tyrant"
+ ],
+ "Constructs/Jailer": [
+  "Jailer of Cold Cells",
+  "Rusty Key Jailer",
+  "Padlock Jailer",
+  "Cellblock Jailer",
+  "Chain Jailer",
+  "Lamp-Eyed Jailer"
+ ],
+ "Constructs/Captain": [
+  "Captain Cinder",
+  "Captain Hobnail",
+  "Rivet Captain",
+  "Captain of the Iron Guard",
+  "Six-Barrel Captain",
+  "One-Armed Captain"
+ ],
+ "Constructs/Hermit": [
+  "Boiler Room Hermit",
+  "Hermit of the Cold Forge",
+  "Ash Hermit",
+  "Rust Hermit",
+  "Walled Hermit",
+  "Mute Hermit"
+ ],
+ "Constructs/Prophet": [
+  "Prophet of the Last Hour",
+  "Bell Prophet",
+  "Soot Prophet",
+  "Weeping Prophet",
+  "Prophet of Smoke",
+  "Mainspring Prophet"
+ ],
+ "Constructs/Saint": [
+  "Saint of Cinders",
+  "Tin Saint",
+  "Iron Saint",
+  "Saint of the Anvil",
+  "Candle Saint",
+  "Blackened Saint"
+ ],
+ "Constructs/Smith": [
+  "Dread Smith",
+  "Smith of Endless Hammers",
+  "Cog Smith",
+  "Soot Smith",
+  "Red Hand Smith",
+  "Bellows Smith"
+ ],
+ "Constructs/Fool": [
+  "Brass Fool",
+  "Jingling Fool",
+  "Grinning Fool",
+  "Wind-Up Fool",
+  "Fool of the Cogs",
+  "Painted Fool"
+ ],
+ "Constructs/Shepherd": [
+  "Shepherd of Scrap",
+  "Iron Shepherd",
+  "Gear Shepherd",
+  "Steam Shepherd",
+  "Crook-Armed Shepherd",
+  "Shepherd of the Smokestacks"
+ ],
+ "Constructs/King": [
+  "King of Rust",
+  "Scrap King",
+  "Clockwork King",
+  "Hollow King",
+  "Coal King",
+  "Bronze King"
+ ],
+ "Constructs/Baron": [
+  "Baron Soot",
+  "Baron of the Slag Pits",
+  "Boiler Baron",
+  "Steel Baron",
+  "Gunmetal Baron",
+  "Baron of Brass Hill"
+ ],
+ "Constructs/Bishop": [
+  "Bishop of Bells",
+  "Ash Bishop",
+  "Copper Bishop",
+  "Bishop of the Iron Chapel",
+  "Pipe Organ Bishop",
+  "Steam Bishop"
+ ],
+ "Constructs/Knight": [
+  "Brass Knight",
+  "Scorched Knight",
+  "Empty Knight",
+  "Lance Knight",
+  "Knight of the Broken Spring",
+  "Black Plate Knight"
+ ],
+ "Celestials/Warden": [
+  "Halo Warden",
+  "Silver Stair Warden",
+  "Broken Wing Warden",
+  "Dawnwatch Warden",
+  "Stern Warden Ashfeather"
+ ],
+ "Celestials/Butcher": [
+  "Bright Butcher",
+  "Old Pinion the Butcher",
+  "Altar Butcher",
+  "Choir Loft Butcher",
+  "Redspear Butcher"
+ ],
+ "Celestials/Brute": [
+  "Gilded Brute",
+  "Thunderwing Brute",
+  "Bronze Stair Brute",
+  "Cracked Halo Brute",
+  "Marble Brute"
+ ],
+ "Celestials/Glutton": [
+  "Manna Glutton",
+  "Feast Hall Glutton",
+  "Incense Glutton",
+  "Cherub Glutton",
+  "Moonbread Glutton"
+ ],
+ "Celestials/Hunter": [
+  "Cloud Hunter",
+  "Hunter of Fallen Angels",
+  "Wingtaker Hunter",
+  "Silent Dusk Hunter",
+  "Sunlit Hunter"
+ ],
+ "Celestials/Tyrant": [
+  "Tyrant of Noon",
+  "Burning Tyrant",
+  "Lantern Tyrant",
+  "Seventh Heaven Tyrant",
+  "Bright Hall Tyrant"
+ ],
+ "Celestials/Jailer": [
+  "Cloud Jailer",
+  "Jailer of Fallen Stars",
+  "Silver Chain Jailer",
+  "Old Jailer Pennon",
+  "Pearl Gate Jailer"
+ ],
+ "Celestials/Captain": [
+  "Captain of Lances",
+  "Captain Dawnspear",
+  "Skyward Captain",
+  "Whitewing Captain",
+  "Vesper Captain"
+ ],
+ "Celestials/Hermit": [
+  "Cloud Hermit",
+  "Cold Spire Hermit",
+  "Moth Eaten Hermit",
+  "Wingless Hermit",
+  "Starless Hermit"
+ ],
+ "Celestials/Prophet": [
+  "Trumpet Prophet",
+  "Blind Prophet of Noon",
+  "Seven Seals Prophet",
+  "Ashen Prophet",
+  "Weeping Prophet"
+ ],
+ "Celestials/Saint": [
+  "Saint of Spears",
+  "Iron Saint",
+  "Candle Saint",
+  "Saint Verrow the Unbent",
+  "Gilded Saint"
+ ],
+ "Celestials/Smith": [
+  "Halo Smith",
+  "Sunsteel Smith",
+  "Lance Smith",
+  "Bellmetal Smith",
+  "Gold Anvil Smith"
+ ],
+ "Celestials/Fool": [
+  "Laughing Fool",
+  "Fool of Heaven",
+  "Trumpet Fool",
+  "Haloed Fool",
+  "Cloud Fool"
+ ],
+ "Celestials/Shepherd": [
+  "Starflock Shepherd",
+  "Shepherd of Wings",
+  "Pale Shepherd",
+  "Lantern Shepherd",
+  "Last Hour Shepherd"
+ ],
+ "Celestials/King": [
+  "Sun King",
+  "Pale Spear King",
+  "King Above Clouds",
+  "Thunder King",
+  "Ash King of Dawn"
+ ],
+ "Celestials/Baron": [
+  "Baron Cloudfall",
+  "Storm Baron",
+  "Baron of Cold Light",
+  "Silver Baron",
+  "Baron Featherless"
+ ],
+ "Celestials/Bishop": [
+  "Bishop of Bells",
+  "Bone Choir Bishop",
+  "Gilded Bishop",
+  "Waxwing Bishop",
+  "Censer Bishop"
+ ],
+ "Celestials/Knight": [
+  "White Knight of Ash",
+  "Open Sky Knight",
+  "Starlit Knight",
+  "Swordwing Knight",
+  "Hollow Halo Knight"
+ ],
+ "Celestials/Widow": [
+  "Morning Star Widow",
+  "Cloud Widow",
+  "Pale Widow",
+  "Candle Widow",
+  "Widow Whitewing"
+ ],
+ "Celestials/Hag": [
+  "Cloud Hag",
+  "Halo Hag",
+  "Feather Hag",
+  "Frozen Choir Hag",
+  "Moon Hag"
+ ],
+ "Celestials/Matron": [
+  "Nursery Heights Matron",
+  "Choir Matron",
+  "Matron Brightwing",
+  "Stern Matron",
+  "Iron Matron of Cloud"
+ ],
+ "Celestials/Queen": [
+  "Queen of Nine Wings",
+  "Dawn Queen",
+  "Queen of Spears",
+  "Ivory Queen",
+  "Veiled Queen of Noon"
+ ],
+ "Bandits/Warden": [
+  "Ditch Warden",
+  "Warden of the Toll Road",
+  "Lantern Warden",
+  "Bridge Warden Corvin",
+  "Cracked Bell Warden"
+ ],
+ "Bandits/Butcher": [
+  "Old Gristle the Butcher",
+  "Butcher of Three Fords",
+  "Blind Butcher of Marl",
+  "Red Apron Butcher",
+  "Tallow Row Butcher"
+ ],
+ "Bandits/Captain": [
+  "Captain Nine Fingers",
+  "Drowned Captain",
+  "Captain Hollis Crake",
+  "Cutpurse Captain",
+  "Captain Two Coats"
+ ],
+ "Bandits/Hag": [
+  "Bog Hag",
+  "Thistle Hag",
+  "Hag of the Cold Ford",
+  "Crooked Mill Hag",
+  "One-Eyed Hag Morrow"
+ ],
+ "Bandits/King": [
+  "Beggar King",
+  "Ditch King",
+  "King of the Ash Road",
+  "Rag King",
+  "Tin Crown King"
+ ],
+ "Bandits/Queen": [
+  "Thorn Queen",
+  "Queen of Knives",
+  "Salt Queen",
+  "Lamplight Queen",
+  "Rust Queen"
+ ],
+ "Bandits/Widow": [
+  "Black Veil Widow",
+  "Widow Marrow",
+  "Crossbow Widow",
+  "Harvest Widow",
+  "Widow of Dry Creek"
+ ],
+ "Bandits/Baron": [
+  "Pike Baron",
+  "Baron Fishhook",
+  "Mud Baron",
+  "Tallow Baron",
+  "Baron of the Salt Pans"
+ ],
+ "Bandits/Tyrant": [
+  "Quarry Tyrant",
+  "Limping Tyrant",
+  "Tyrant of Cold Hollow",
+  "Rope Tyrant",
+  "Mule Tyrant"
+ ],
+ "Bandits/Brute": [
+  "Brute Garrick",
+  "Iron Jaw Brute",
+  "Barn Brute",
+  "Scarred Brute of Kell",
+  "Stump the Brute"
+ ],
+ "Bandits/Glutton": [
+  "Pork Glutton",
+  "Honey Glutton",
+  "Greasy Glutton",
+  "Glutton Dunmore",
+  "Feast Day Glutton"
+ ],
+ "Bandits/Hunter": [
+  "Head Hunter Rask",
+  "Stag Hunter",
+  "Hunter of Lost Carts",
+  "Night Hunter",
+  "Wolfskin Hunter"
+ ],
+ "Bandits/Jailer": [
+  "Jailer Pell",
+  "Pit Jailer",
+  "Keyring Jailer",
+  "Jailer of Dunmoor Cells",
+  "Cellar Jailer"
+ ],
+ "Bandits/Hermit": [
+  "Cave Hermit",
+  "Hermit of Split Rock",
+  "Mad Hermit Orsk",
+  "Reed Hermit",
+  "Lime Pit Hermit"
+ ],
+ "Bandits/Prophet": [
+  "Ash Prophet",
+  "False Prophet Hob",
+  "Crowbone Prophet",
+  "Barefoot Prophet",
+  "Drover Prophet"
+ ],
+ "Bandits/Saint": [
+  "Saint of Nails",
+  "Roadside Saint",
+  "Saint Fenwick the Cruel",
+  "Candle Saint",
+  "Pilgrim Saint"
+ ],
+ "Bandits/Smith": [
+  "Knife Smith Orla",
+  "Smith of Cold Iron",
+  "Coin Smith",
+  "Bent Nail Smith",
+  "Smith Dunstan Grey"
+ ],
+ "Bandits/Fool": [
+  "Motley Fool",
+  "Laughing Fool",
+  "Fool Bellwether",
+  "Court Fool Gaunt",
+  "Painted Fool"
+ ],
+ "Bandits/Shepherd": [
+  "Shepherd of Thieves",
+  "Wolf Shepherd",
+  "Lost Lamb Shepherd",
+  "Crook Shepherd",
+  "Hill Shepherd Tam"
+ ],
+ "Bandits/Bishop": [
+  "Ragged Bishop",
+  "Pawn Bishop",
+  "Bishop of the Ditch",
+  "Drunken Bishop",
+  "Bishop Vane"
+ ],
+ "Bandits/Knight": [
+  "Fallen Knight",
+  "Rusted Knight Aldous",
+  "Knight of the Black Boot",
+  "Penniless Knight",
+  "Hedge Knight Corwin"
+ ],
+ "Bandits/Matron": [
+  "Orphan Matron",
+  "Soup Matron",
+  "Matron Skeld",
+  "Iron Matron",
+  "Matron of Wolves"
+ ],
+ "Slavers/Warden": [
+  "Ironcollar Warden",
+  "Warden of the Salt Pens",
+  "Pale Lantern Warden",
+  "Keyring Warden",
+  "Hollow-Eyed Warden"
+ ],
+ "Slavers/Butcher": [
+  "Old Gristle the Butcher",
+  "Block Street Butcher",
+  "Red Apron Butcher",
+  "Butcher of Dry Wells",
+  "Limping Butcher"
+ ],
+ "Slavers/Hunter": [
+  "Fen Hunter",
+  "Snare Hunter",
+  "Lamplit Hunter",
+  "Hunter of the Low Road",
+  "Black Net Hunter"
+ ],
+ "Slavers/Jailer": [
+  "Deaf Jailer",
+  "Barrow Jailer",
+  "Cellar Jailer",
+  "Whistling Jailer",
+  "Nail-Biting Jailer"
+ ],
+ "Slavers/Captain": [
+  "Captain Hardtack",
+  "Galley Captain",
+  "Captain of the Black Barge",
+  "Captain Whipcord",
+  "One-Eyed Captain"
+ ],
+ "Slavers/Baron": [
+  "Salt Baron",
+  "Gout Baron",
+  "Tallow Baron",
+  "Baron of the Brine Pits",
+  "Silver Tooth Baron"
+ ],
+ "Slavers/Widow": [
+  "Black Veil Widow",
+  "Widow of the Marsh Road",
+  "Needle Widow",
+  "Weeping Widow",
+  "Cinder Widow"
+ ],
+ "Slavers/Matron": [
+  "Pen Matron",
+  "Iron Spoon Matron",
+  "Cradle Matron",
+  "Bitter Broth Matron",
+  "Lye Soap Matron"
+ ],
+ "Slavers/Queen": [
+  "Gravel Queen",
+  "Queen of the Lash",
+  "Bone Comb Queen",
+  "Slate Queen",
+  "Carrion Queen"
+ ],
+ "Slavers/King": [
+  "Cage King",
+  "Mudflat King",
+  "King of Hooks",
+  "Beggar King",
+  "Drover King"
+ ],
+ "Slavers/Brute": [
+  "Yoke Brute",
+  "Bull-Necked Brute",
+  "Hammerhand Brute",
+  "Branded Brute",
+  "Gate Brute"
+ ],
+ "Slavers/Glutton": [
+  "Gravy Glutton",
+  "Feast Hall Glutton",
+  "Pie-Fingered Glutton",
+  "Bloated Glutton",
+  "Sweetmeat Glutton"
+ ],
+ "Slavers/Tyrant": [
+  "Pit Tyrant",
+  "Tyrant of the Quarry",
+  "Whip Tyrant",
+  "Little Tyrant",
+  "Dockside Tyrant"
+ ],
+ "Slavers/Hermit": [
+  "Lighthouse Hermit",
+  "Cairn Hermit",
+  "Hermit of the Reeds",
+  "Bone-Collecting Hermit",
+  "Hollow Tree Hermit"
+ ],
+ "Slavers/Prophet": [
+  "Prophet of the Yoke",
+  "Ashen Prophet",
+  "Prophet of Sweet Smoke",
+  "Blind Prophet",
+  "Prophet of the Last Bell"
+ ],
+ "Slavers/Saint": [
+  "Saint of Small Mercies",
+  "Gilded Saint",
+  "Saint of the Locked Door",
+  "Penny Saint",
+  "Black Candle Saint"
+ ],
+ "Slavers/Smith": [
+  "Collar Smith",
+  "Cinder Smith",
+  "Smith of Links",
+  "Soot-Faced Smith",
+  "Cold Iron Smith"
+ ],
+ "Slavers/Fool": [
+  "Jingling Fool",
+  "Laughing Fool",
+  "Painted Fool",
+  "Bell-Capped Fool",
+  "Fool in Motley"
+ ],
+ "Slavers/Shepherd": [
+  "Pale Shepherd",
+  "Crook Shepherd",
+  "Wolf Shepherd",
+  "Shepherd of the Fold",
+  "Lantern Shepherd"
+ ],
+ "Slavers/Bishop": [
+  "Counting Bishop",
+  "Purple Bishop",
+  "Bishop of the Fourth Bell",
+  "Ledger Bishop",
+  "Scarlet Bishop"
+ ],
+ "Slavers/Knight": [
+  "Rust Knight",
+  "Knight of the Whip",
+  "Dented Knight",
+  "Hired Knight",
+  "Knight of Locks"
+ ],
+ "Slavers/Hag": [
+  "Fen Hag",
+  "Rope Hag",
+  "Knitting Hag",
+  "Toothless Hag",
+  "Tar Hag"
+ ],
+ "Soldiers/Warden": [
+  "Warden of the Broken Gate",
+  "Bridge Warden",
+  "Greycloak Warden",
+  "One-Eyed Warden",
+  "Warden Stonehand"
+ ],
+ "Soldiers/Butcher": [
+  "Butcher of Harrow Ford",
+  "Red Apron Butcher",
+  "Field Butcher",
+  "Butcher of the Ninth Line",
+  "Limping Butcher"
+ ],
+ "Soldiers/Brute": [
+  "Barracks Brute",
+  "Brute Orrin the Broad",
+  "Scarred Brute of the Vanguard",
+  "Hammerhand Brute",
+  "Bellowing Brute"
+ ],
+ "Soldiers/Glutton": [
+  "Glutton of the Supply Wagons",
+  "Fat Glutton Hale",
+  "Ration Glutton",
+  "Banquet Glutton",
+  "Plunder Glutton"
+ ],
+ "Soldiers/Hunter": [
+  "Deserter Hunter",
+  "Crossbow Hunter",
+  "Stag Hunter Maren",
+  "Ridge Hunter",
+  "Night Hunter"
+ ],
+ "Soldiers/Tyrant": [
+  "Drillyard Tyrant",
+  "Tyrant of the Parade Ground",
+  "Little Tyrant Voss",
+  "Whip Tyrant",
+  "Tyrant of the Long March"
+ ],
+ "Soldiers/Jailer": [
+  "Jailer of Blackmoor Keep",
+  "Key Jailer",
+  "Chain Jailer",
+  "Gaunt Jailer",
+  "Tollgate Jailer"
+ ],
+ "Soldiers/Captain": [
+  "Captain Ashgrove",
+  "Black Banner Captain",
+  "Cinder Captain",
+  "Captain of the Last Rank",
+  "Half-Pay Captain"
+ ],
+ "Soldiers/Hermit": [
+  "Hermit of the Watchtower",
+  "Deserter Hermit",
+  "Barrow Hermit",
+  "Mad Hermit of Fort Dray",
+  "Snowbound Hermit"
+ ],
+ "Soldiers/Prophet": [
+  "Prophet of the Drumbeat",
+  "Psalm Prophet",
+  "Pale Prophet",
+  "Prophet of Burning Fields",
+  "Muster Prophet"
+ ],
+ "Soldiers/Saint": [
+  "Saint of the Shield Wall",
+  "Saint Marrow",
+  "Mud Saint",
+  "Bell Saint",
+  "Drill Saint"
+ ],
+ "Soldiers/Smith": [
+  "Bolt Smith",
+  "Blacksmith of Camp Ketter",
+  "Siege Smith",
+  "Red Forge Smith",
+  "Smith Brannock"
+ ],
+ "Soldiers/Fool": [
+  "Fool of the Forlorn Hope",
+  "Painted Fool",
+  "Marching Fool",
+  "Drummer Fool",
+  "Fool Colonel Pym"
+ ],
+ "Soldiers/Shepherd": [
+  "Shepherd of Pikes",
+  "Flag Shepherd",
+  "Hospital Shepherd",
+  "Wolf Shepherd",
+  "Grey Shepherd of Recruits"
+ ],
+ "Soldiers/King": [
+  "Tin King",
+  "Pauper King",
+  "Dice King",
+  "Hill King",
+  "King of Empty Barracks"
+ ],
+ "Soldiers/Baron": [
+  "Baron Hollowell",
+  "Salt Baron",
+  "Baron of Tall Shields",
+  "Baron of the Levy",
+  "Bannerless Baron"
+ ],
+ "Soldiers/Knight": [
+  "Knight of the Last Charge",
+  "Black Lance Knight",
+  "Rust Knight",
+  "Bareheaded Knight",
+  "Tourney Knight"
+ ],
+ "Soldiers/Bishop": [
+  "Battle Bishop",
+  "Bishop of the Last Rites",
+  "Field Bishop Orsa",
+  "Powder Bishop",
+  "Sword Bishop"
+ ],
+ "Soldiers/Widow": [
+  "Widow of the Third Company",
+  "Black Veil Widow",
+  "Garrison Widow",
+  "Crossbow Widow",
+  "Widow Carrow"
+ ],
+ "Soldiers/Hag": [
+  "Camp Hag",
+  "Bone Needle Hag",
+  "Sutler Hag",
+  "Hag Morwen"
+ ],
+ "Soldiers/Matron": [
+  "Infirmary Matron",
+  "Iron Matron",
+  "Matron of the Mess",
+  "Stern Matron Vael",
+  "Laundry Matron"
+ ],
+ "Soldiers/Queen": [
+  "Battery Queen",
+  "Queen of Spears",
+  "Ash Queen",
+  "Queen of the Rear Guard",
+  "Siege Queen"
+ ],
+ "Tribesmen/Warden": [
+  "Bone Hill Warden",
+  "Warden of the Salt Pits",
+  "Kennel Warden",
+  "Flint Gate Warden",
+  "Warden of Seven Spears"
+ ],
+ "Tribesmen/Butcher": [
+  "Butcher of the Long Hunt",
+  "Mammoth Butcher",
+  "One-Eyed Butcher",
+  "Feast Butcher",
+  "Butcher of Hollow Ridge"
+ ],
+ "Tribesmen/Brute": [
+  "Tusk-Necklace Brute",
+  "Stone Fist Brute",
+  "Brute of the Black Mud",
+  "Limping Brute",
+  "Boar-Hide Brute"
+ ],
+ "Tribesmen/Glutton": [
+  "Marrow Glutton",
+  "Honey Glutton",
+  "Bone-Sucking Glutton",
+  "Greasy Glutton",
+  "Fire Pit Glutton"
+ ],
+ "Tribesmen/Hunter": [
+  "Night Hunter",
+  "Skull Hunter",
+  "Hunter in the Reeds",
+  "Pale Antler Hunter",
+  "Javelin Hunter"
+ ],
+ "Tribesmen/Tyrant": [
+  "Tyrant of the Painted Valley",
+  "Mud Tyrant",
+  "Copper Tyrant",
+  "Tyrant of the Ford",
+  "Spear Tyrant"
+ ],
+ "Tribesmen/Jailer": [
+  "Pit Jailer",
+  "Cage Jailer",
+  "Jailer of the Salt Caves",
+  "Hound Jailer",
+  "Blind Jailer"
+ ],
+ "Tribesmen/Captain": [
+  "Captain of the Red Spears",
+  "Javelin Captain",
+  "Ten Scar Captain",
+  "River Captain",
+  "Dog Captain"
+ ],
+ "Tribesmen/Hermit": [
+  "Cave Hermit",
+  "Hermit of the Dead Tree",
+  "Bone Hermit",
+  "Hermit of Gull Rock",
+  "Smoke Hermit"
+ ],
+ "Tribesmen/Prophet": [
+  "Smoke Prophet",
+  "Blind Prophet",
+  "Ash Prophet",
+  "Prophet of Dry Rivers",
+  "Antler Prophet"
+ ],
+ "Tribesmen/Saint": [
+  "Saint of Broken Spears",
+  "Bone Saint",
+  "Saint of the Red Rain",
+  "Mud Saint",
+  "Weeping Saint"
+ ],
+ "Tribesmen/Smith": [
+  "Spearhead Smith",
+  "Flint Smith",
+  "Black Fire Smith",
+  "Bone Smith",
+  "Smith of Ash Hollow"
+ ],
+ "Tribesmen/Fool": [
+  "Painted Fool",
+  "Laughing Fool",
+  "Fool of the Feather Crown",
+  "Crooked Fool",
+  "Mud-Daubed Fool"
+ ],
+ "Tribesmen/Shepherd": [
+  "Hound Shepherd",
+  "Shepherd of the Dead",
+  "Storm Shepherd",
+  "Shepherd of Gaunt Hounds",
+  "Bone Shepherd"
+ ],
+ "Tribesmen/King": [
+  "King of the Rotting Ford",
+  "Antler King",
+  "Mud King",
+  "Salt King",
+  "Boar King"
+ ],
+ "Tribesmen/Baron": [
+  "Mud Baron",
+  "Hide Baron",
+  "Tusk Baron",
+  "Salt Baron",
+  "Baron of the Fish Weirs"
+ ],
+ "Tribesmen/Bishop": [
+  "Bone Bishop",
+  "Ash Bishop",
+  "Bishop of Feathers",
+  "Crow Bishop",
+  "Bishop of the Standing Stones"
+ ],
+ "Tribesmen/Knight": [
+  "Boar Knight",
+  "Hide Knight",
+  "Knight of the Black Spear",
+  "Bear-Cloaked Knight",
+  "Antler Knight"
+ ],
+ "Tribesmen/Widow": [
+  "Spear Widow",
+  "Widow of the Drowned Chief",
+  "Black Feather Widow",
+  "Grieving Widow",
+  "Widow of Nine Hunters"
+ ],
+ "Tribesmen/Hag": [
+  "Bog Hag",
+  "Hag of the Hollow Tree",
+  "Toothless Hag",
+  "Bone Rattle Hag",
+  "Smoke Hag"
+ ],
+ "Tribesmen/Matron": [
+  "Hound Matron",
+  "Matron of the Long House",
+  "Hearth Matron",
+  "Matron of Nine Sons",
+  "Red Clay Matron"
+ ],
+ "Tribesmen/Queen": [
+  "Bone Queen",
+  "Queen of the Salt Marsh",
+  "Reed Queen",
+  "Queen of Wolves",
+  "Hornet Queen"
+ ],
+ "Beasts/Warden": [
+  "Mire Warden",
+  "Warden of the Split Oak",
+  "Scarred Ridge Warden",
+  "Frostfang Warden",
+  "Old Moss the Warden"
+ ],
+ "Beasts/Butcher": [
+  "Old Gristle the Butcher",
+  "Red Muzzle Butcher",
+  "Ford Butcher",
+  "Butcher of Dunmoor Pass",
+  "Boneyard Butcher"
+ ],
+ "Beasts/Brute": [
+  "Cave Brute",
+  "Broken Horn Brute",
+  "Mud Wallow Brute",
+  "Brute of the Salt Marsh",
+  "Slab Back Brute"
+ ],
+ "Beasts/Glutton": [
+  "Carrion Glutton",
+  "Fat Hob the Glutton",
+  "Orchard Glutton",
+  "Glutton of Hollow Farm",
+  "Honey Glutton"
+ ],
+ "Beasts/Hunter": [
+  "Night Hunter",
+  "Snow Hunter",
+  "Hunter of Lost Sheep",
+  "Three Toed Hunter",
+  "Reed Bed Hunter"
+ ],
+ "Beasts/Tyrant": [
+  "Antler Tyrant",
+  "Tyrant of the Bogs",
+  "Scab Tyrant",
+  "Hill Tyrant",
+  "Cinder Tyrant"
+ ],
+ "Beasts/Jailer": [
+  "Pit Jailer",
+  "Jailer of the Thornwall",
+  "Briar Jailer",
+  "Cold Cellar Jailer",
+  "Chain Scarred Jailer"
+ ],
+ "Beasts/Captain": [
+  "Captain Redtail",
+  "One Eared Captain",
+  "Bristle Captain",
+  "Pack Captain of Greywood",
+  "Captain Longtooth"
+ ],
+ "Beasts/Hermit": [
+  "Cave Hermit",
+  "Hermit of Bear Rock",
+  "Lame Hermit",
+  "Moss Hermit",
+  "Hermit Bruin"
+ ],
+ "Beasts/Prophet": [
+  "Howling Prophet",
+  "Prophet of the Full Moon",
+  "Crow Prophet",
+  "Mad Eyed Prophet",
+  "Ash Prophet"
+ ],
+ "Beasts/Saint": [
+  "Saint Mangle",
+  "Saint of Splintered Bones",
+  "Mossback Saint",
+  "Black Saint of the Weald",
+  "Gentle Saint Grizzle"
+ ],
+ "Beasts/Smith": [
+  "Bonesmith",
+  "Iron Tooth Smith",
+  "Smith of Broken Traps",
+  "Anvil Hide Smith",
+  "Horn Smith"
+ ],
+ "Beasts/Fool": [
+  "Fool of the Fen",
+  "Bell Fool",
+  "Limping Fool",
+  "Midnight Fool",
+  "Grinning Fool"
+ ],
+ "Beasts/Shepherd": [
+  "Wolf Shepherd",
+  "Shepherd of Teeth",
+  "Boar Shepherd",
+  "Shepherd of the High Fells",
+  "Stag Shepherd"
+ ],
+ "Beasts/King": [
+  "Mudflat King",
+  "Thistle King",
+  "King of Ravens",
+  "Pale Stag King",
+  "Rootback King"
+ ],
+ "Beasts/Baron": [
+  "Baron Bristleback",
+  "Fen Baron",
+  "Baron of Bloody Meadow",
+  "Chestnut Baron",
+  "Sleet Baron"
+ ],
+ "Beasts/Bishop": [
+  "Bishop Mudsnout",
+  "Bell Bishop",
+  "Bishop of the Briars",
+  "Black Wool Bishop",
+  "Rook Bishop"
+ ],
+ "Beasts/Knight": [
+  "Thorn Knight",
+  "Knight of Rust Hide",
+  "Tusked Knight",
+  "Scar Knight",
+  "Ice Knight"
+ ],
+ "Beasts/Widow": [
+  "Widow of Pine Hollow",
+  "Widow Greymane",
+  "Grave Widow",
+  "Widow of the Snare",
+  "Marsh Widow"
+ ],
+ "Beasts/Hag": [
+  "Bog Hag",
+  "Hag of the Hollow Tree",
+  "Toothless Hag",
+  "Briar Hag",
+  "Mangy Hag"
+ ],
+ "Beasts/Matron": [
+  "Den Matron",
+  "Matron Sharpclaw",
+  "Barrow Matron",
+  "Matron of Nine Cubs",
+  "Sow Matron"
+ ],
+ "Beasts/Queen": [
+  "Gravel Queen",
+  "Thistle Queen",
+  "Queen of Ash Antlers",
+  "Bone Queen",
+  "Frost Queen"
+ ],
+ "Unknown/Warden": [
+  "Mire Warden",
+  "Antlered Warden",
+  "Salt Flat Warden",
+  "Warden of the Drowned Bell",
+  "Thornback Warden",
+  "Pale Moth Warden",
+  "Cinder Warden",
+  "Frostbitten Warden",
+  "Warden of Split Rock",
+  "Hollow Log Warden",
+  "Old Gray Warden",
+  "Reed Warden",
+  "Cracked Horn Warden",
+  "Toll Bridge Warden",
+  "Orchard Warden"
+ ],
+ "Unknown/Butcher": [
+  "Old Gristle the Butcher",
+  "Red Apron Butcher",
+  "Butcher of Gallows Hill",
+  "Cleaver Claw Butcher",
+  "Marrow Butcher",
+  "Fen Butcher",
+  "Two Headed Butcher",
+  "Slab Butcher",
+  "Black Boar Butcher",
+  "Tallow Butcher",
+  "Tidal Butcher",
+  "Smokehouse Butcher",
+  "Sinew Butcher",
+  "Limping Butcher",
+  "Butcher of the Salt Lick"
+ ],
+ "Unknown/Brute": [
+  "Cave Brute",
+  "Stone Hide Brute",
+  "Scarred Brute",
+  "Bog Brute",
+  "Chained Brute",
+  "Brute of the Ash Pit",
+  "Hill Brute",
+  "Moss Back Brute",
+  "Three Horned Brute",
+  "Bellowing Brute",
+  "Quarry Brute",
+  "Tusked Brute",
+  "Broken Tooth Brute",
+  "Lumbering Brute",
+  "Snowfield Brute"
+ ],
+ "Unknown/Glutton": [
+  "Bloated Glutton",
+  "Swamp Glutton",
+  "Granary Glutton",
+  "Glutton of the Deep Well",
+  "Split Belly Glutton",
+  "Carrion Glutton",
+  "Honey Glutton",
+  "Old Lard the Glutton",
+  "Silent Glutton",
+  "Wet Mouth Glutton",
+  "Gaping Glutton",
+  "Midnight Glutton",
+  "Glutton of Feast Hall",
+  "River Glutton",
+  "Crumb Glutton"
+ ],
+ "Unknown/Hunter": [
+  "Night Hunter",
+  "Web Hunter",
+  "Bone Hunter",
+  "Hunter of the Last Stag",
+  "Crag Hunter",
+  "Pale Hunter",
+  "Lantern Hunter",
+  "White Fang Hunter",
+  "Reef Hunter",
+  "Burrow Hunter",
+  "Red Eyed Hunter",
+  "Dusk Hunter",
+  "Trapdoor Hunter",
+  "Hunter of Hollow Road",
+  "Ridge Hunter"
+ ],
+ "Unknown/Tyrant": [
+  "Rat Tyrant",
+  "Crowned Tyrant",
+  "Tyrant of the Rookery",
+  "Ember Tyrant",
+  "Glacier Tyrant",
+  "Lizard Tyrant",
+  "Toad Tyrant",
+  "Hive Tyrant",
+  "Tyrant of Ten Tails",
+  "Gilded Tyrant",
+  "Bat Tyrant",
+  "Black Mane Tyrant",
+  "Crab Tyrant",
+  "Bone Throne Tyrant",
+  "Little Tyrant"
+ ],
+ "Unknown/Jailer": [
+  "Iron Key Jailer",
+  "Pit Jailer",
+  "Cellar Jailer",
+  "Chain Jailer",
+  "Cocoon Jailer",
+  "Bell Jailer",
+  "Drowned Jailer",
+  "Crystal Jailer",
+  "Hollow Armor Jailer",
+  "Gate Jailer",
+  "Lamp Jailer",
+  "Tower Jailer",
+  "Jailer of Weeping Stones",
+  "Many Handed Jailer",
+  "Root Jailer"
+ ]
+}
