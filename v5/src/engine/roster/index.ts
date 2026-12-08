@@ -919,8 +919,12 @@ export function rowMeanStar(steps: number, rows: number[][] = P.quest.innRows): 
 export function ticketUnit(s: GameState, t: Ticket): Merc {
   // the designer (2026-11-20): a recruit joins at Lv 1 (its skills at their starting level), whatever the ticket's level
   const f = t.faction ? FACTION[t.faction] : undefined; // D-1137: a faction reward's unit leans the faction's favoured traits and backgrounds
-  return newMerc(s, { captive: t.kind === 'captive', leans: t.leans ?? [], ticket: t.text, dropLevel: t.kind === 'recruit' ? 1 : t.level, id: `${t.kind === 'captive' ? 'c' : 'm'}${idNum(t.id) || t.id}`, rng: seedRng(hash(`${s.seed}:${t.id}:unit`)), ...(f ? { favour: { traits: f.traits, backgrounds: f.backgrounds } } : {}) });
+  const m = newMerc(s, { captive: t.kind === 'captive', leans: t.leans ?? [], ticket: t.text, dropLevel: t.kind === 'recruit' ? 1 : t.level, id: `${t.kind === 'captive' ? 'c' : 'm'}${idNum(t.id) || t.id}`, rng: seedRng(hash(`${s.seed}:${t.id}:unit`)), ...(f ? { favour: { traits: f.traits, backgrounds: f.backgrounds } } : {}) });
+  m.origin = ticketOrigin(t); // D-1103 point 1236: set before its recruit call, which reads where it was found
+  return m;
 }
+/** D-1121, D-1103 point 1236: where a unit's Unknown came from: its source, week, and a quest's place or a faction's id. */
+export const ticketOrigin = (t: Ticket): NonNullable<Merc['origin']> => ({ from: t.from, week: t.week, ...(t.where ? { where: t.where } : {}), ...(t.faction ? { faction: t.faction } : {}) });
 
 /**
  * D-0720, D-0721 part 3: a unit ticket that is now the player's or sure to be (it joins the Unknowns: the Inn, an event, a Prestige
@@ -956,7 +960,7 @@ function reveal(s: GameState, t: Ticket, ev: GameEvent[], no: number): void {
     // D-0721 part 3: the recruit rolled when the ticket became the player's (its AI calls asked then); none: rolled now, the same dice
     const ready = ro.hidden?.[t.id], m = ready ?? ticketUnit(s, t); // D-0428: a captive, kept into a pen
     if (ready) delete ro.hidden![t.id];
-    m.origin = { from: t.from, week: t.week }; // D-1121: where it came from (the chronicle's joined and captured entries)
+    m.origin = ticketOrigin(t); // D-1121: where it came from (the chronicle's joined and captured entries)
     m.metWeek = s.report?.week === s.week ? s.week + 1 : s.week; // D-0605: met after this week resolved (the Reward, the report): its wait starts next week
     ro.met.push(m);
     if (!ready) recruitRequest(s, m, false); // ui-ai.md: one reveal call per ticket (asked at the reveal: its facts frozen from now, D-0721)

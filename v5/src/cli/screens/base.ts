@@ -269,7 +269,7 @@ const BUILDING: Render = s => {
     if (kinOpen(s, b.name)) out.push(`  Kin ticks: races ${k.races.map(r => raceLabel(r)).join(', ') || 'none'} · genders ${k.genders.map(gendersWord).join(', ') || 'none'} · on ${k.all ? 'every Unknown of its kind' : 'its own only'} · ${Math.round(P.tickets.strength[kinStrength(s, b.name)] * 100)}%`);
   }
   if (b.name === OFFICE) out.push(...officeLines(s).map(l => `  ${l}`)); // D-0644: the office's offers by tier
-  if (b.name === 'Prison') out.push(`  Pens: ${s.roster.pens.length}/${penCap(s)} captives (see pens; +${P.captives.pensPerTier} a tier)`); // D-0428, D-1063: the pens are the Prison's
+  if (b.name === 'Prison') out.push(`  Pens: ${s.roster.pens.length}/${penCap(s)} captives (see pens; +${P.captives.pens} for each Prison)`); // D-0428, D-1063: the pens are the Prison's
   if (b.name === PIT) out.push(`  Lessons: ${lessonsOf(s, PIT).map(l => lessonLine(s, l)).join(' | ') || 'none (set them on the Pens: show pens)'} · ${pitXp(s)} skill XP this week`); // D-1096 point 40
   // D-1192: its upgrades are bought on its own upgrade screen; the card sums up what can be bought there now
   const ready = buildingTree(s, b.name).ready; // the same count as the build menu's and the Base tile's ▲N
@@ -335,7 +335,7 @@ const housing = (name: 'Dormitory' | 'Prison'): Render => s => {
   const rb = roomBuy(s, name);
   if (rb) out.push(`  Next: ${rb.label}: ${chipsText(rb.chips)} · ${rb.choice ? `from the build menu (back to the Base screen, do ${rb.choice})` : rb.why.join('; ')}`);
   out.push(`  Limits: ${limitLines(s).join(' · ')}`); // D-0813: the three limits and what is used
-  if (name === 'Prison') out.push(`  Pens: ${s.roster.pens.length}/${penCap(s)} captives (see pens; +${P.captives.pensPerTier} a Prison tier)`, terrorLine(s)); // D-1063: the pens are the Prison's
+  if (name === 'Prison') out.push(`  Pens: ${s.roster.pens.length}/${penCap(s)} captives (see pens; +${P.captives.pens} for each Prison)`, terrorLine(s)); // D-1063: the pens are the Prison's
   return out;
 };
 

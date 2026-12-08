@@ -79,7 +79,7 @@ describe('D-0428: the pens and the gate on captive Unknowns', () => {
     expect(kinds.has('captive')).toBe(true);
     expect(penCap(s)).toBe(P.captives.pens);
     s.base.buildings.Prison!.tier = 2;
-    expect(penCap(s)).toBe(P.captives.pens + P.captives.pensPerTier);
+    expect(penCap(s)).toBe(P.captives.pens); // D-1103 point 1238: the tier adds no pens, another Prison does
     expect(penCap(newGame({ seed: 3 }))).toBe(0);
   });
 

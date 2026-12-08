@@ -120,8 +120,7 @@ export const P = {
 
   // ------------------------------------------------------------ captives in the pens, thralls and mercs made in the Training Pit (D-0428, D-0857, D-1188; design/mercs.md "Captives", training.md; every number a placeholder for the balancer, BT-011)
   captives: {
-    pens: 4,                 // D-0428 sketch (D-0404 item 2): 4 pens when the Prison is built (D-1063: the pens moved there from the Yard) ...
-    pensPerTier: 4,          //   ... + 4 a Prison tier above 1
+    pens: 4,                 // D-0428 sketch (D-0404 item 2): 4 pens for each Prison in the hold (D-1063: the pens moved there from the Yard; D-1103 point 1238: no tier term)
     // D-1094 points 11, 13, 32 (4) (captives.md section 1): a captive's price = its star's worth (P.loot.ticketValue's line, 10 + 22.5 x (star - 1))
     // + the XP its skills hold, Obedience's included, at 1 gold an XP; the Captive Market buys at marketCut of it (the designer: "sold at 1/2")
     marketCut: 0.5,

@@ -1,7 +1,7 @@
 // engine/roster/captives: captives, free stock in the pens, and their way to a thrall or a merc (D-0428, D-0857; design/captives.md,
 // mercs.md "Captives and thralls", base.md "Housing"). A captive is a merc-shaped unit with `captive: true` in `roster.pens`: no Job,
 // Morale, wage or needs, and it costs nothing. Its level is its top skill (D-1094 point 33); its Obedience (D-1096) is what every captive
-// request asks at its level (D-1244: it caps no skill). The pens belong to the Prison (D-1063): P.captives.pens when built, + P.captives.pensPerTier a Prison tier. Captive tickets
+// request asks at its level (D-1244: it caps no skill). The pens belong to the Prison (D-1063): P.captives.pens for each Prison (D-1103 point 1238). Captive tickets
 // are dealt only once the pens stand. A captive learns at the Training Pit (base/training.ts, the one lesson rule), sells at the
 // Captive Market at half its price (D-1094 point 13), fills a Broker's Hall request (contracts/broker.ts), or becomes a thrall or a
 // merc in its own Training Pit lesson (convert.ts, D-1244). A thrall's way back is convert.ts's `pb`; selling is the
@@ -26,10 +26,14 @@ export const PIT = 'Training Pit';
 
 /** D-0428, D-1063: the pens stand once the Prison is built. Before that no captive Unknown is dealt. */
 export const pensOpen = (s: GameState): boolean => !!s.base.buildings[PENS];
-/** D-0428 (sketch, BT-011), D-1063: pens = P.captives.pens when the Prison is built, + P.captives.pensPerTier a Prison tier above 1; 0 without it. */
+/** D-0428 (sketch, BT-011), D-1063: pens = P.captives.pens for each Prison standing in the hold, 0 without one (D-1103 point 1238, the
+ *  designer: "captive limit is bugged, still at 4 even though i have two prions" / "pen count should not be based on prison tier, it
+ *  should be based on prison count, same as mercs": another Prison is 4 more pens, as another Dormitory is more beds; the tier adds none). */
 export function penCap(s: GameState): number {
   const b = s.base.buildings[PENS];
-  return b ? P.captives.pens + P.captives.pensPerTier * (Math.max(1, b.tier) - 1) : 0;
+  if (!b) return 0;
+  const prisons = Math.max(1, Object.values(s.base.hold?.slots ?? {}).filter(n => n === PENS).length);
+  return P.captives.pens * prisons;
 }
 export const freePens = (s: GameState): number => penCap(s) - (s.roster.pens?.length ?? 0);
 export const findCaptive = (s: GameState, id: string): Merc | undefined => s.roster.pens?.find(c => c.id === id);
@@ -37,7 +41,7 @@ export const findCaptive = (s: GameState, id: string): Merc | undefined => s.ros
 /** D-0428: the line both UIs show when a met captive has no free pen (as housingFull for rooms and cells): build the Prison or raise its tier, or sell. */
 export function pensFull(s: GameState): string {
   const b = s.base.buildings[PENS];
-  const step = !b ? `build the ${PENS} (its pens hold captives)` : `the ${PENS}'s next tier adds ${P.captives.pensPerTier} pens`;
+  const step = !b ? `build the ${PENS} (its pens hold captives)` : `another ${PENS} adds ${P.captives.pens} pens`;
   return `No free pen (${s.roster.pens?.length ?? 0}/${penCap(s)}): ${step}; or sell a captive (Pens) or this Stranger, or let it go.`;
 }
 
@@ -95,7 +99,7 @@ export function pensLines(s: GameState): string[] {
   const ro = s.roster;
   if (!pensOpen(s)) return [`No pens: build the ${PENS} (research it in the Captives tree). Captive Unknowns are found only once the pens stand.`];
   const out = [
-    `Pens ${ro.pens.length}/${penCap(s)} (${PENS} T${s.base.buildings[PENS]!.tier}; +${P.captives.pensPerTier} a tier). Captives cost nothing and never work; train them at the ${PIT} (every request asks Obedience at its level), fill a Broker's Hall request, sell at the Captive Market for half their worth, or at the ${PIT} make one a thrall (1 week, a Trainer with any Intimidation) or win it over as a merc (more weeks, any Trainer).`,
+    `Pens ${ro.pens.length}/${penCap(s)} (+${P.captives.pens} for each ${PENS}). Captives cost nothing and never work; train them at the ${PIT} (every request asks Obedience at its level), fill a Broker's Hall request, sell at the Captive Market for half their worth, or at the ${PIT} make one a thrall (1 week, a Trainer with any Intimidation) or win it over as a merc (more weeks, any Trainer).`,
   ];
   const waiting = pensWaiting(s);
   if (waiting) out.push(waiting, ...(freePens(s) <= 0 ? [pensFull(s)] : []));

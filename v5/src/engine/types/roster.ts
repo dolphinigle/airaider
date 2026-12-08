@@ -104,7 +104,7 @@ export interface Merc {
   backstory: string;       // D-0341: short life-so-far bio (older saves keep their original text)
   joined: number;          // week hired or kept
   metWeek?: number;        // D-0605: a met Stranger's first week of waiting (the week it was met; the next one when met after the week resolved); absent on an old save: counts from now
-  origin?: { from: Ticket['from']; week: number }; // D-1121: the Unknown it was met from (its source and week), the chronicle's joined and captured entries read it
+  origin?: { from: Ticket['from']; week: number; where?: string; faction?: string }; // D-1121: the Unknown it was met from (its source and week), the chronicle's joined and captured entries read it
   ticket: string | null;   // the ticket it was revealed from (its text line)
   leans?: LeanResult[];    // D-0466: the ticket's leans as given, each with its strength roll and where a skill lean's star landed (the reveal shows them); absent or [] for a plain one
   dropLevel: number;       // the level of the Unknown it was revealed from (1 for starters): a thrall's sale floor (balance.md)
@@ -192,6 +192,7 @@ export interface Ticket {
   week: number;
   value?: number;          // D-1098 point 24: a relic ticket from loot carries the budget it took as its value (relics.md: its Value quality)
   faction?: string;        // D-1137: a faction reward's unit ticket (a lane's gift, a faction pull): its unit leans the faction's traits and backgrounds
+  where?: string;          // D-1103 point 1236: a quest's Unknown: the quest's place, so the recruit writer knows where the Stranger was found
 }
 
 /** D-1237: one rolled mod on a relic: the mod (data RELIC_MOD's id) at its star (half stars). */

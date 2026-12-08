@@ -514,6 +514,10 @@ function fillRewards(s: GameState, q: Quest, tilt: readonly string[], squad: Mer
   fights.forEach((n, i) => { if (n.kind === 'fight') n.gold = i === fights.length - 1 ? 0 : each; });
   const chest = q.nodes.find(n => n.kind === 'treasure');
   if (chest?.kind === 'treasure') { chest.gold = last; chest.drops = drops; }
+  // D-1103 point 1236 (the designer: "source hint from tickets ... gives them a little background where they were found"): every Unknown
+  // the quest pays, a lootbox's too, carries the quest's place for its recruit writer
+  const where = questPlace(s, q), stamp = (d: Drop): void => { if (d.kind === 'ticket') d.ticket.where = where; else if (d.kind === 'box') d.box.contents.forEach(stamp); };
+  pull.drops.forEach(stamp);
 }
 
 /**

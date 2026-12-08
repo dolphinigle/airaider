@@ -56,6 +56,21 @@ const foundWords = (text: string): string => {
   const i = text.indexOf(': ');
   return (i >= 0 ? text.slice(i + 2) : text).replace(/[★½\d]/g, '').replace(/\s+/g, ' ').trim();
 };
+/** D-1103 point 1236: where a Stranger was found, for its recruit writer: "found on a quest at the salt marsh", "met at the Inn". */
+const metWords = (o: Merc['origin']): string => {
+  if (!o) return '';
+  const fac = o.faction ? FACTION[o.faction]?.name : undefined;
+  switch (o.from) {
+    case 'quest': return o.where ? `found on a quest at ${o.where}` : 'found on a quest';
+    case 'inn': return 'met at the Inn';
+    case 'market': return 'bought at the Market';
+    case 'captiveMarket': return 'bought at the Captive Market';
+    case 'prestige': return 'came for the company\'s fame';
+    case 'contract': return 'part of a request\'s payment';
+    case 'faction': return fac ? `sent by the ${fac.replace(/^The /, '')}` : 'sent by a faction';
+    default: return '';
+  }
+};
 /** a star as a word (the model never sees a number) */
 export const starWord = (star: number): string => (star >= 3 ? 'rare' : star >= 2 ? 'fine' : 'plain');
 /** a mod's label in a menu: "Potent", "to Fire" */
@@ -193,7 +208,7 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
     id: `recruit:${m.id}`, kind: 'recruit', ref: m.id, week: s.week, thrall: m.thrall, fixed, ...(avatarTitle(s) && !isAvatar(m) ? { leader: avatarTitle(s) } : {}), ...(m.captive ? { captive: true as const } : {}),
     race: raceForAi(traitOf(m, 'race')), gender: traitOf(m, 'gender'), background: traitOf(m, 'background'),
     traits: m.traits.filter(t => ['body', 'build', 'mark', 'personality'].includes(t.kind)).map(t => t.name), // D-0624: mood traits stay off (mechanics; they drew doom lines); D-1212: the Body type rides along
-    found: m.ticket ? foundWords(m.ticket) : '',
+    found: [m.ticket ? foundWords(m.ticket) : '', metWords(m.origin)].filter(Boolean).join(', '), // D-1103 point 1236: and where
     known, fights, ...(does && !m.captive ? { does } : {}),
     work: fixed ? { deal: d.picked.work, n: 0 } : { deal: d.work, n: d.workN },
     battle: fixed ? { deal: d.picked.battle, n: 0 } : { deal: d.battle, n: d.battleN },

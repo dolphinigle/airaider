@@ -337,7 +337,7 @@ function buildChoices(s: GameState, only?: string): Choice[] {
 export const ROOM_NODE = 'room';
 export const HOUSING_NAMES: readonly string[] = ['Dormitory', PRISON];
 /** The room buy in words, both UIs: "build another Dormitory (+4 beds)" (D-1103 point 936). */
-export const roomBuyText = (b: BuildingState, n: NodeDef): string => `build ${placeBuyName(b.name, n.id)} (+${P.base.housing.beds} ${bedWord(b.name)})`;
+export const roomBuyText = (b: BuildingState, n: NodeDef): string => `build ${placeBuyName(b.name, n.id)} (+${P.base.housing.beds} ${bedWord(b.name)}${b.name === 'Prison' ? `, +${P.captives.pens} pens` : ''})`; // D-1103 point 1238: another Prison's pens
 function roomChoices(s: GameState): Choice[] {
   return HOUSING_NAMES.flatMap(name => {
     const b = s.base.buildings[name], n = treeOf(name).find(x => x.id === ROOM_NODE);
