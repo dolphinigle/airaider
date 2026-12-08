@@ -50,7 +50,7 @@ describe('the Inn\'s Wanted notice (D-0669, D-0690, D-0939)', () => {
     expect(n.tier).toBe(1);
     expect(n.parent).toBe('b');
     const c = nodeCost('Inn', n, 0);
-    expect(c.prestige).toBe(P.prestige.purchase[0]);
+    expect(c.prestige).toBe(0); // D-1103 point 1267: the Inn holds no Prestige (getting people)
     expect(c.gold).toBe(P.base.cost.half![1]![1]); // D-1165: the Inn is no gold building, so its notices are TX.5 (T1.5)
     ([[KIN_NODE, 1], [SHARP_NODE, 3], [EXACT_NODE, 4]] as const).forEach(([id, t]) => {
       const x = treeOf('Inn').find(y => y.id === id)!;

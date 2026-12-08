@@ -49,12 +49,12 @@ describe('D-1016: a Morale building\'s worker place is an upgrade at its place t
     expect(needServing(withBuilding('Mess Hall', 1), 'Food')).toBe(true); // no "has no worker"
   });
 
-  it('the upgrade sits at the place tier, named for the Job, priced as that tier\'s other nodes (it holds Prestige)', () => {
+  it('the upgrade sits at the place tier, named for the Job, priced as that tier\'s other nodes in gold, holding no Prestige (D-1103 point 1267)', () => {
     for (const name of NEEDS) {
       const n = treeOf(name).find(x => x.id === PLACE_NODE)!;
       expect(n.tier).toBe(P.base.placeTier[name]);
       expect(n.label).toBe(placeName(name));
-      expect(nodeCost(name, n, 0).prestige).toBe(P.prestige.purchase[n.tier - 1]);
+      expect(nodeCost(name, n, 0).prestige).toBe(0); // D-1103 point 1267: a Morale building's purchases hold no Prestige
     }
     expect(placeName('Mess Hall')).toBe('Server place');
     expect(treeOf('Market').some(x => x.id === PLACE_NODE)).toBe(false); // D-1122: the Market has no worker place at all

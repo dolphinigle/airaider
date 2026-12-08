@@ -342,7 +342,20 @@ export function buildCost(name: string): Cost {
 }
 
 /** D-0307: every node past Build costs Prestige plus goods and gold; a repeatable node's next copy only (balance.md). */
+/** D-1103 point 1267 (the designer: "pls change it so all thrall buildings doesnt require prestige ... thrall heavy companies to be at
+ *  disadvantage due to needing extra prestige compared to merc only", "or just chagne it so only BUILDING them needs prestige, the upgrades
+ *  dont"), then "i think you should change so ALL morale and terror building upgrades no longer cost prestige.", and on Claude's list
+ *  ("agree with your prestige stuffs"): what a company spends on its own people (housing, needs and dreads, getting and training people), the
+ *  merc side and the thrall side alike, holds no Prestige: every Morale and Captives building, the Inn and both training grounds. Their
+ *  upgrades, places, items and cells cost none; their research still does. What every company shares (production, Prestige, quest and
+ *  trade buildings) still costs Prestige. */
+const PEOPLE_BUILDINGS = new Set(['Inn', 'Training Ground', 'Training Pit']);
+export const holdsNoPrestige = (building: string): boolean => ['Morale', 'Captives'].includes(BUILDINGS[building]?.category ?? '') || PEOPLE_BUILDINGS.has(building);
 export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
+  const cost = nodeCostAt(building, n, copies);
+  return holdsNoPrestige(building) ? { ...cost, prestige: 0 } : cost;
+}
+function nodeCostAt(building: string, n: NodeDef, copies: number): Cost {
   const pr = P.prestige, c = P.base.cost;
   const held = (tier: number): number => pr.purchase[tier - 1] ?? 0; // one Prestige price a tier (balance-numbers.md "Time")
   // E-0378 (the audit): a node is bought no earlier than its building stands, so it costs (and holds) its own tier's price or its building's
