@@ -24,7 +24,7 @@ const buildings = LEDGER.buildings.map((b: any) => ({
   nodes: T.treeOf(b.name).map((n: any) => ({ ...n, half: T.nodeHalf(b.name, n) })), // the structure only (prices are what the derivation writes, so the dump never reads them); D-1165: each node's half-tier (null: a worker slot)
 }));
 process.stdout.write(JSON.stringify({
-  P, buildings, goods: LEDGER.goods, needs: LEDGER.needs, buildMaterials: LEDGER.buildMaterials, dreads: LEDGER.dreads, needBuilding: NEED_BUILDING, research: RESEARCH.sections,
+  P, buildings, startResearch: [...D.START_RESEARCH], goods: LEDGER.goods, needs: LEDGER.needs, buildMaterials: LEDGER.buildMaterials, dreads: LEDGER.dreads, needBuilding: NEED_BUILDING, research: RESEARCH.sections,
   // D-1136 (FT-048): the building materials by line and tier (every material required, an even split), each building's line; the basic needs
   // (a ration each, data BASIC_NEEDS); Quarters' per-merc pools (optional picks, D-1103 point 540)
   materialLines: LEDGER.materialLines, costLine: Object.fromEntries(LEDGER.buildings.map((b: any) => [b.name, D.costLine(b.name)])), basicNeeds: [...D.BASIC_NEEDS], quarters: LEDGER.quarters,

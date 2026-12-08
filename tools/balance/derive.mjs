@@ -382,15 +382,20 @@ function deriveOnce(C) {
       const value = raw, star = Math.max(1, valueRows.filter(x => value >= x).length);
       // D-1103 point 766: the anchor's share is met at the designer's Value star (RELIC_VALUE_STAR, 4★), whatever Value the level's relic holds
       return { L, raw, value, star, bonus: 1, fromLoot }; }; } // D-1238: Value no longer multiplies a relic's effect (it gates the mod types, D-1103 point 994)
-  // R11 (D-1134; D-1103 point 1268): the Prestige staff fit the Prestige places less one building's. The places are the content's (each
-  // Prestige building's Job places, read from the engine: one each since D-1134), and a company leaves one building out (a merc company
-  // the Colosseum, its Gladiator thralls only; a thrall company the Guild Hall, its Steward mercs only), so the room is the places less the
-  // largest building's. Read from the content, never a count written here (the paper kept "9 places" after D-1134: point 1268)
-  { const per = C.buildings.filter(b => b.prestige).map(b => ({ name: b.name, places: sum(b.jobs.map(j => j.max ?? 1)) }));
-    D.prestigePlaces = { buildings: per.length, places: sum(per.map(x => x.places)), room: sum(per.map(x => x.places)) - Math.max(0, ...per.map(x => x.places)) }; }
+  // R11 (D-1134; D-1103 point 1268): the Prestige staff fit the Prestige places a company can fill. The places are the content's (each
+  // Prestige building's worker Job places, read from the engine: one each since D-1134), counted for each company by who may take them (a
+  // Job's `who`): a merc company fills the places open to mercs (the Colosseum's Gladiator is thralls only), a thrall company those open to
+  // thralls (the Guild Hall's Steward is mercs only); the staff fit the smaller. Read from the content, never a count written here (the
+  // paper kept "9 places" after D-1134: point 1268). The Morale staff the same, over the need buildings' worker places (one each, D-1103 point 532)
+  { const placesFor = (names, who) => sum(C.buildings.filter(b => names(b)).flatMap(b => b.jobs.filter(j => j.kind === 'worker' && (j.who === 'any' || j.who === who)).map(j => j.max ?? 1)));
+    const isP = b => b.prestige, isM = b => b.need && !C.dreads[b.need];
+    D.prestigePlaces = { buildings: C.buildings.filter(isP).length, merc: placesFor(isP, 'merc'), thrall: placesFor(isP, 'thrall') };
+    D.prestigePlaces.room = Math.min(D.prestigePlaces.merc, D.prestigePlaces.thrall);
+    D.moralePlaces = Math.min(placesFor(isM, 'merc'), placesFor(isM, 'thrall')); }
   for (const r of rows) {
     if (r.producers < 0) bad('R8', `Lv ${r.L}: the split leaves ${r1(r.producers)} producers`, 'MANPOWER or the staff rows');
-    if (r.pStaff > D.prestigePlaces.room + 1e-9) bad('R11', `Lv ${r.L}: ${r1(r.pStaff)} Prestige staff over the ${D.prestigePlaces.room} places a company fills (${D.prestigePlaces.places} in ${D.prestigePlaces.buildings} buildings, less one building's)`, 'PRESTIGE_STAFF');
+    if (r.pStaff > D.prestigePlaces.room + 1e-9) bad('R11', `Lv ${r.L}: ${r1(r.pStaff)} Prestige staff over the ${D.prestigePlaces.room} places a company fills (a merc company ${D.prestigePlaces.merc}, a thrall company ${D.prestigePlaces.thrall}, of ${D.prestigePlaces.buildings} buildings)`, 'PRESTIGE_STAFF');
+    if (r.mStaff > D.moralePlaces + 1e-9) bad('R11', `Lv ${r.L}: ${r.mStaff} Morale staff over the ${D.moralePlaces} Morale places in the content`, 'MORALE_STAFF');
   }
 
   // ---------------------------------------------------------- 2. Morale: the options, the sizes pinned at each tier's peak
@@ -588,7 +593,8 @@ function deriveOnce(C) {
   const needItemsAll = Object.values(C.needs).flat().filter(i => i.goods.length);
   const basics = C.basicNeeds.map(n => C.needs[n].find(i => i.tier === 1).goods[0]);
   const moraleToggles = t => C.buildings.filter(b => Object.values(C.needBuilding ?? {}).includes(b.name)).flatMap(b => b.nodes.filter(n => n.kind === 'toggle' && !n.item && n.consumes?.[0] && n.tier <= t).map(n => n.consumes[0]));
-  const prestigeToggles = t => C.buildings.filter(b => b.prestige).flatMap(b => b.nodes.filter(n => n.kind === 'toggle' && !n.item && n.consumes?.[0] && n.tier <= t).map(n => n.consumes[0]));
+  // the Prestige buildings the row's company staffs: a merc company leaves out a building whose Jobs are thralls only (the Colosseum, R11)
+  const prestigeToggles = t => C.buildings.filter(b => b.prestige && b.jobs.some(j => j.who !== 'thrall')).flatMap(b => b.nodes.filter(n => n.kind === 'toggle' && !n.item && n.consumes?.[0] && n.tier <= t).map(n => n.consumes[0]));
   // a good's WP split between its maker's work and each input: on the ¼ target in standard units (written false), or on the recipes as
   // written (R80, R79's one-unit cap in), each traced up its first source's first recipe
   const splitOf = (g, written) => { const src = (G[g]?.sources ?? [])[0]; if (!src) return null; const rec = src.recipes.find(x => x.length) ?? [];
@@ -701,11 +707,13 @@ function deriveOnce(C) {
   // the rooms (and cells) at build = Lv 2's manpower, then the designer's price bands (D-1161: "1-10, 11-20, 21-30, 31-40, 41+ instead",
   // "thrall rooms should be the same"); the rooms the company BUYS are the manpower row's, counted in the tier it reaches each count
   // (rooms at the tier peaks), so a T2 week buying room 9 or 10 pays the T1 price the band gives (the paper counts it at T2's, a little dear)
-  D.roomCaps = [row(2).m, ...T.ROOM_BANDS];
-  const roomCaps = [row(2).m, ...T.TIER_PEAK.map(L => row(L).m)];
-  D.roomsBought = roomCaps;
+  // the rooms are hold slots of base.housing.beds (D-1200; the audit, 2026-12-09: the paper still counted a one-bed room a manpower unit, so
+  // T1-T4 had 6 / 11 / 10 / 8 rooms, not R121's 2 / 4 / 3 / 3 slots, and the weeks ran 3-4% long): the Dormitory's slots bought are R121's
+  // (D.roomLevels, the first row whose manpower passes each slot's beds), each in its level's tier
   for (const b of C.buildings) {
-    if (!starts.has(b.name)) add(b.name, 'research + build', b.buildHalf ?? tierHalf(b.buildTier), 'build', true); // the research holds the Prestige, the Build takes the price
+    // the research holds the Prestige, the Build takes the price; a building researched at the start (the engine's START_RESEARCH: the
+    // Library) holds none, its Build still bought (the audit, 2026-12-09)
+    if (!starts.has(b.name)) add(b.name, 'research + build', b.buildHalf ?? tierHalf(b.buildTier), 'build', !(C.startResearch ?? []).includes(b.name));
     for (const n of b.nodes) {
       // a need's (dread's) items and servings are one-time purchases like any other (the designer, 2026-11-19: "the goods should be one
       // time purchases right?"); counted in their own column. They hold Prestige as the engine's nodeCost has it (items yes,
@@ -723,7 +731,7 @@ function deriveOnce(C) {
       // company spends on its own people, every Morale and Captives building, the Inn, the Training Ground and the Training Pit (D-1103 point
       // 1267, base/tree.ts holdsNoPrestige, the dump's holdsPrestige); their research still holds (the 'research + build' line above)
       const holds = b.holdsPrestige && b.name !== C.P.items.building && !/^special:(Kin|Sharp|Exact) notice$/.test(n.id);
-      if (n.kind === 'room') { for (let t = 1; t <= 4; t++) for (let k = 0; k < roomCaps[t] - roomCaps[t - 1]; k++) if (b.name === 'Dormitory' || k < 1) add(b.name, n.label, tierHalf(Math.max(t, b.buildTier)), 'room', false); continue; } // every room the manpower row asks; a cell a tier (the thrall company is optional); a room is TX (D-1165)
+      if (n.kind === 'room') { if (b.name === 'Dormitory') for (const L of D.roomLevels) add(b.name, n.label, tierHalf(Math.max(tierOf(L), b.buildTier)), 'room', false); else for (let t = 1; t <= 4; t++) add(b.name, n.label, tierHalf(Math.max(t, b.buildTier)), 'room', false); continue; } // every room the manpower row asks; a cell a tier (the thrall company is optional); a room is TX (D-1165)
       if (n.max == null) continue; // an unlimited Job's places: counted from the producers row below (D-1066)
       const copies = n.id === 'special:decay' ? T.UNLIMITED_COUNT : n.max;
       // D-1079: a tier step is bought in the tier before its own (the T2 step by Lv 6), as the engine's nodeCost prices it; D-1165: a T(k-1).5
@@ -914,6 +922,12 @@ function deriveOnce(C) {
     if (cap - lastM > 0.005) { pr.rungs.push([lastAt + step, cap - lastM]); lastAt += step; }
     pr.rungs.push([lastAt + step, 0]);
     pr.rungs = spaceManpower(pr.rungs); // D-1103 point 1052: +1 a rung at most, the rest spaced out
+    // D-1103 point 895 (the designer: "use the core balancing table to find the step points"): the Entrance's art tier steps at the rung due
+    // when the table reaches T2, T3 and T4 (their first rows), T4's half boundary (HS) and the cap (Lv 21): the first rung priced at or over
+    // the Prestige held there (the engine's entranceTier: a step once more rungs are paid than its index). Derived since the audit
+    // (2026-12-09): it was hand-set [16, 51, 116, 169, 250] against a 318-rung ladder, and its last two never paid on the 160-rung one
+    { const heldAtL = L => lerp({ [Math.floor(L)]: pr.held[Math.floor(L) - 1], [Math.ceil(L)]: pr.held[Math.ceil(L) - 1] }, L);
+      pr.entranceRungs = [T.TIER_START[1], T.TIER_START[2], T.TIER_START[3], HS.tiers[3].level, T.MAX_LEVEL].map(L => { const h = heldAtL(L), k = pr.rungs.findIndex(([at]) => at + 1e-9 >= h); return k < 0 ? pr.rungs.length - 1 : k; }); }
     // the walkthrough's manpower limit at each level's reach (the rungs paid by then), against the row
     pr.limitAt = LEVELS.map(L => limM(1) + sum(pr.rungs.filter((r, k) => (pr.rungPay[k] ?? Infinity) <= D.reach[L - 1] + 1e-9).map(r => r[1])));
     pr.limitAt.forEach((x, i) => { if (x + 1e-9 < rows[i].m) bad('R41', `Lv ${i + 1}: the rungs paid by its reach give ${x} manpower, the row ${rows[i].m}`, 'RUNG_WEEKS'); });
@@ -1131,7 +1145,7 @@ function deriveOnce(C) {
   // D-1165: the T1 and T1.5 prices, rates, mixes and purchases bought by the peak (Lv 1-3 buy T1 purchases, Lv 4-6 T1.5's and the T1 ones left)
   const linenSrc = goods.linen.sources.find(x => x.building === 'Tailor' && x.recipe.join() === 'flax') ?? goods.linen.sources[0];
   const simBase = () => ({ linen: { perHand: goods.linen.value / linenSrc.work, flax: 1 - linenSrc.work / goods.linen.value }, C, row, X1, rungs: pr.rungs, manpowerBase: pr.manpowerBase, priceT1: D.cost.half[0], priceT15: D.cost.half[1], weeksAt: L => Math.round(D.weeks[L - 1] * 100) / 100,
-    treePer: D.treePerHalf[0], treePer15: D.treePerHalf[1], held1: pr.purchase[0], holdShare: [0, 1].map(h => D.countHalf[h].holding / Math.max(1, D.countHalf[h].all)), t1Bound: HS.tiers[0].level, pools: [0, 1].map(h => D.countHalf[h].all * T.BOUGHT), stepT1: D.stepT1, stepPrice: D.cost.tierStep[0], mixT1: D.matMix[0], mixT15: D.matMix[1], val, needGood: NEED_GOOD, needBuilding: C.needBuilding, matsAt, wagePerW, roomCaps: D.roomCaps, endWeek: Math.ceil(D.reach[T.TIER_START[1] - 1] + 1e-9) + 8,
+    treePer: D.treePerHalf[0], treePer15: D.treePerHalf[1], held1: pr.purchase[0], holdShare: [0, 1].map(h => D.countHalf[h].holding / Math.max(1, D.countHalf[h].all)), t1Bound: HS.tiers[0].level, pools: [0, 1].map(h => D.countHalf[h].all * T.BOUGHT), stepT1: D.stepT1, stepPrice: D.cost.tierStep[0], mixT1: D.matMix[0], mixT15: D.matMix[1], val, needGood: NEED_GOOD, needBuilding: C.needBuilding, matsAt, wagePerW, roomCost: D.cost.room, endWeek: Math.ceil(D.reach[T.TIER_START[1] - 1] + 1e-9) + 8,
     lowUntil: Math.ceil(D.reach[T.TIER_START[1] - 1] - 1e-9), t1End: Math.ceil(D.reach[T.TIER_START[1] - 1] - 1e-9) }); // T1's lows: the goods' until the Market stands, the gold's over T1 with the stall as the cushion (opening.mjs, D-1103 point 625)
   mo.getsAt = [0, 0, ...LEVELS.slice(1).map(L => T.POINTS_PER_WP * mo.gets[L - 2])];
   // D-1132 (D-1103 point 504, the designer: "its fine. if neede you can give 1-2 morale leeways to the leveling requirements"): the

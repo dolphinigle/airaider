@@ -57,7 +57,6 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // D-1161, the designer: "1-10, 11-20, 21-30, 31-40, 41+ instead" and "thrall rooms should be the same": the rooms' (and the Prison's
   // cells') price bands: a copy up to 10 costs the T1 price, 11-20 T2, 21-30 T3, 31-40 T4, past 40 the T4 price x extraRoomGrowth a copy past
   // it (was each tier's cap the manpower row at its peak: 8 / 18 / 27 / 34). The rooms at build stay the row at Lv 2 (3, D-1144)
-  ROOM_BANDS: [10, 20, 30, 40],
   // the squad a quest asks, by its difficulty (D-1105, the designer: "easy always 2", "merc third slot is ALWAYS NECESSARY for
   // medium/hard/nightmare quests"): easy 2 (1 until the company's manpower reaches SQUAD_MANPOWER, point 925), medium and harder 3. The row's squad
   // column is its weekly quest's (derive.mjs keyRow). Was L => 1 / 2 / 3 from Lv 12, the War Room's Squads of three (D-0940, removed)

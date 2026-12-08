@@ -37,14 +37,14 @@ export function specificShare(P) {
 // a run is a pure function of its inputs; the derivation's outer fixed point calls it once a pass, so its runs are cached by their inputs
 const CACHE = new Map();
 export function simulate(x) {
-  const key = JSON.stringify([x.linen, x.forLevel, x.rungs, x.priceT1, x.priceT15, x.treePer, x.treePer15, x.held1, x.holdShare, x.pools, x.mixT15, x.t1Bound, x.X1, x.stock0, x.gold0, x.bio, x.endWeek, x.lowUntil, x.stepT1, x.stepPrice, x.mixT1, x.atOdds, x.wagePerW, x.roomCaps, x.manpowerBase, Array.from({ length: 8 }, (_, i) => [x.row(i + 1).m, x.row(i + 1).side, x.weeksAt(i + 1)])]);
+  const key = JSON.stringify([x.linen, x.forLevel, x.rungs, x.priceT1, x.priceT15, x.treePer, x.treePer15, x.held1, x.holdShare, x.pools, x.mixT15, x.t1Bound, x.X1, x.stock0, x.gold0, x.bio, x.endWeek, x.lowUntil, x.stepT1, x.stepPrice, x.mixT1, x.atOdds, x.wagePerW, x.roomCost, x.manpowerBase, Array.from({ length: 8 }, (_, i) => [x.row(i + 1).m, x.row(i + 1).side, x.weeksAt(i + 1)])]);
   if (!CACHE.has(key)) { if (CACHE.size > 5000) CACHE.clear(); CACHE.set(key, simulate1(x)); }
   return structuredClone(CACHE.get(key));
 }
 function simulate1(x) {
   // linen (R80, D-1103 point 977): a Tailor hand's WP makes perHand WP of linen (its value over its work a unit), which draws flax WP at
   // flax of each linen WP (its inputs' share); was a 1.05 WP hand and a flax a 2.1 WP linen (D-1055)
-  const { linen = { perHand: 2.1, flax: 1 / 2.1 }, stepT1 = { share: 0, mix: {} }, stepPrice, mixT1 = {}, mixT15 = mixT1, priceT15 = priceT1, treePer15 = treePer, t1Bound = T.TIER_MID[0] + 1, pools = [Infinity, Infinity], C, row, X1, forLevel, rungs, manpowerBase, priceT1, placeT1, weeksAt, treePer, held1 = 1, holdShare = [1, 1], val, needGood, needBuilding, matsAt, wagePerW, roomCaps, stock0 = {}, gold0 = 0, bio = {}, endWeek, lowUntil = endWeek, atOdds = false } = x; // atOdds: the reward check at the engine's odds (R101 books it passed: "luck thing should not be budgeted"), shown apart // lowUntil: the opening holds T1's lows (the T2 walkthrough takes the rest)
+  const { linen = { perHand: 2.1, flax: 1 / 2.1 }, stepT1 = { share: 0, mix: {} }, stepPrice, mixT1 = {}, mixT15 = mixT1, priceT15 = priceT1, treePer15 = treePer, t1Bound = T.TIER_MID[0] + 1, pools = [Infinity, Infinity], C, row, X1, forLevel, rungs, manpowerBase, priceT1, placeT1, weeksAt, treePer, held1 = 1, holdShare = [1, 1], val, needGood, needBuilding, matsAt, wagePerW, roomCost = [], stock0 = {}, gold0 = 0, bio = {}, endWeek, lowUntil = endWeek, atOdds = false } = x; // atOdds: the reward check at the engine's odds (R101 books it passed: "luck thing should not be budgeted"), shown apart // lowUntil: the opening holds T1's lows (the T2 walkthrough takes the rest)
   const P = C.P, W = L => 1 + T.INCREMENT * (Math.max(1, L) - 1);
   const cal = P.calendar, isHalt = w => { let y = ((((w - 1 + cal.startAt - 1) % cal.yearWeeks) + cal.yearWeeks) % cal.yearWeeks) + 1; for (const s of cal.seasons) { if (y <= s.weeks) return s.halt; y -= s.weeks; } return false; };
   const haltAhead = w => { if (isHalt(w)) return 0; for (let d = 1; d <= cal.forecastWeeks; d++) if (isHalt(w + d)) { let n = 0; while (isHalt(w + d + n)) n++; return n; } return 0; };
@@ -66,7 +66,8 @@ function simulate1(x) {
   // ---- the base
   const standing = new Set(['Dormitory', 'Work Yard', 'War Room']), researched = new Set(['Dormitory', 'Work Yard', 'Library', 'War Room']), yields = new Set();
   const tiles = { 'Work Yard': P.base.tile.start ?? 2 }, tilesBought = {};
-  let rooms = roomCaps[0], gold = gold0, held = 0, inUse = 0, bought = 0, limitAdd = 0, paidRungs = 0, tickets = 0, grace = P.prestige.grace?.weeks ?? 0, graceSpent = 0, innNext = 0;
+  const H = P.base.housing; let slots = 0; // D-1200: the Dormitory's hold slots of H.beds, the first with the build; slot k at H.gold[k] (point 933)
+  let rooms = H.beds, gold = gold0, held = 0, inUse = 0, bought = 0, limitAdd = 0, paidRungs = 0, tickets = 0, grace = P.prestige.grace?.weeks ?? 0, graceSpent = 0, innNext = 0;
   const st = { ...stock0 }, lo = {}, out = [];
   const goodsOf = b => ({ 'Work Yard': ['wood', ...(yields.has('water') ? ['water'] : []), ...(yields.has('clay') ? ['clay'] : [])], Farm: ['vegetables', ...(yields.has('flax') ? ['flax'] : [])], "Hunter's Lodge": ['herbs'], Tailor: yields.has('flax') ? ['linen'] : [] })[b] ?? [];
   // D-1165: a build, a yield and a room are T1 purchases (TX: wood); the tree's other purchases are T1 at Lv 1-3 and T1.5 at Lv 4-6 (its
@@ -96,8 +97,10 @@ function simulate1(x) {
     const acts = [], lead = Math.max(...mercs.map(lvl)), limit = manpowerBase + limitAdd, st0 = { ...st }, gStart = gold; // D-1158 (R118): the week's buys' goods and its spend
     // ---- hires: this week's tickets (last week's Inn, the ladder's recruit prizes), a room bought for each past the Dormitory's (T1's cap)
     tickets += innNext; innNext = 0;
-    while (tickets > 0 && mercs.length < limit && (mercs.length < rooms || rooms < roomCaps[1])) {
-      if (mercs.length >= rooms) { rooms++; bought++; pool[0]--; pay(priceT1[1], matsFor('Dormitory'), w); acts.push(`room ${rooms}`); } // a room is a T1 purchase (the tree's Room kind; D-1165: TX)
+    while (tickets > 0 && mercs.length < limit) {
+      if (mercs.length >= rooms) { // a slot of beds at the designer's gold, its goods part cost.room's share of it (the engine's nodeCost 'room')
+        const g = H.gold[Math.min(slots, H.gold.length - 1)], rc = roomCost[Math.min(slots, roomCost.length - 1)], f = rc && rc[1] ? (rc[0] / rc[1]) * g / priceT1[0] : 1;
+        rooms += H.beds; slots++; bought++; pool[0]--; pay(g, Object.fromEntries(Object.entries(matsFor('Dormitory')).map(([k, v]) => [k, v * f])), w); acts.push(`room slot ${slots + 1} (${rooms} beds)`); }
       tickets--; const m = recruit(w); acts.push(`hire ${m.id}${Object.keys(m.sk).filter(k => !['Nature', 'Athletics'].includes(k)).map(k => ` (${k})`).join('')} → ${m.job}`); }
     // ---- purchases: the named plan first, then the tree's other T1 purchases, at the tree's rate (D.treePer, R51) and the engine's gates
     // (research and nodes need a Prestige building standing and their Prestige free, actions.ts; held counts at End week: nothing in week 1)
@@ -135,7 +138,7 @@ function simulate1(x) {
     // ---- staffing: the Librarian (Lore) always; the founder and the 2nd fighter quest (squad 2 for good once the company's manpower in use
     // reaches SQUAD_MANPOWER, D-1103 point 925: the mercs, no thralls in T1 here); an Inn week
     // (the founder, the one Leadership merc, recruits; no quest) while the company is under the next level's manpower row
-    const target = row(Math.min(T.MAX_LEVEL, lead + 1)).m, inn = standing.has('Inn') && mercs.length + tickets < Math.min(limit, roomCaps[1], target);
+    const target = row(Math.min(T.MAX_LEVEL, lead + 1)).m, inn = standing.has('Inn') && mercs.length + tickets < Math.min(limit, target);
     if (mercs.length >= T.SQUAD_MANPOWER) pair = true;
     const F = mercs[0], B = mercs[2], squad = inn ? [] : pair ? [F, B] : [F];
     // the Garden is staffed once Prestige binds (Claude's sensible player): the free Prestige under a week's purchases, or the next rung's
