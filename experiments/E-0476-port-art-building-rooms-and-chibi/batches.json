@@ -1,5 +1,7 @@
 {
- "refs": {},
+ "refs": {
+  "/home/irvan/airaider/4/experiments/E-0476-port-art-building-rooms-and-chibi/raw/ref/room-port-above.png": "file-Nq4Z8G1bXHwjY4fXg5vq2K"
+ },
  "batches": [
   {
    "id": "batch_6b18347257488190b553d19f80f2053b",
@@ -11,6 +13,22 @@
    ],
    "est": 0.06,
    "at": "2026-12-08T16:46:42.565Z",
+   "saved": true,
+   "status": "completed",
+   "result": {
+    "saved": 3,
+    "failed": 0,
+    "cost": 0.0483
+   }
+  },
+  {
+   "id": "batch_6b184475e6f48190866a4415a9b697cd",
+   "endpoint": "/v1/images/edits",
+   "ids": [
+    "chibi-port"
+   ],
+   "est": 0.012,
+   "at": "2026-12-08T17:55:02.129Z",
    "saved": false
   }
  ]

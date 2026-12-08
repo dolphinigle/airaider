@@ -535,9 +535,10 @@ function deriveOnce(C) {
   th.vsMerc = T.TIER_PEAK.map((L, i) => th.inc[i] / (row(L).goodsMerc / (mo.options[i].goods + mo.options[i].rooms)));
   // the room every dread option of the row's tier holds (all on at that tier's size): T at every row of the tier must fit
   th.room = th.options.map((o, i) => th.inc[i] * o.own + (i ? th.inc[i - 1] * (o.goods - o.own) : 0)); // R123
-  // the room check on the rows thralls live on: from the thrall buildings' build tier (T1 since D-1170: the Prison and the captive buildings
-  // open at T1, so thralls stand on T1 rows and the check reads from Lv 1; balance.md section 6 point 40)
-  th.fromTier = Math.min(4, ...C.buildings.filter(b => b.need && C.dreads[b.need]).map(b => b.buildTier ?? 1));
+  // the room check on the rows thralls live on: the thrall buildings' build tier (T1 since D-1170), but from T2 (below)
+  // D-1103 point 1276 (the designer, on section 6 point 40: "eh its fine, T1 usually thrall is very few / non existant"): the room check reads
+  // from T2, the first tier a company holds thralls in number
+  th.fromTier = Math.max(2, Math.min(4, ...C.buildings.filter(b => b.need && C.dreads[b.need]).map(b => b.buildTier ?? 1)));
   rows.forEach((r, i) => { if (r.tier >= th.fromTier && th.goods[i] > th.room[r.tier - 1] + 1e-9) bad('R38', `Lv ${r.L}: a thrall's dread goods ${r2(th.goods[i])} over its dread items' ${r2(th.room[r.tier - 1])}`, 'the dread sizes'); });
   th.inc.forEach((x, i) => { if (!(x > 0)) bad('R38', `T${i + 1}: a dread item draws ${r3(x)} WP`, 'the dread counts'); });
   // Terror to reach (D-1062, D-1063): Morale's method on what a thrall gets, now its dread goods alone: the greatest convex minorant of
@@ -1697,7 +1698,9 @@ function deriveOnce(C) {
     // 501: point 486's level above dropped), paid at it: the table's squad is the card's balanced squad (x 1 the threat, over edgeMargin, R100
     // step 5), so it wins at the difficulty's odds and a win costs the balanced quest's one down, its fee inside the table's pay (R95). Left or lost the raiders take RAID_TAKE (2) x the card's value (D-1153, D-1103 point 638; was point 486's 2-3x). In the engine
     // the take never goes past the gold held, and a short company is Raided at -20 (D-1166, D-1103 point 670, reversing point 515's debt); the
-    // paper prices the full take (balance.md section 6 point 51); the clock is point 1257's 15-21 weeks (P.threats.raidEvery; was point 515's 10-14)
+    // paper takes no more than the gold held too (D-1103 point 1276, the designer: "yes it should only count gold company has"): T1's purse
+    // from the weekly ledger, from T2 the week's gold coming in (the table's company spends its gold on purchases as it comes); a short
+    // company's mercs are Raided at raidedShort (R115). The clock is point 1257's 15-21 weeks (P.threats.raidEvery; was point 515's 10-14)
     // E-0410: a condition that strengthens every fight also wears the squad more in the normal fights, and that wear moves into the boss's edge
     // state (R101's S ÷ S′, the closed form linear in the state): a threat x f on every fight is x f x S(s) ÷ S(f s) at the boss, S = Σ (n - j + 1) h_j
     // over the plain line's state (fight/edge.ts state: each normal fight deals its share x N to the front, the survivors heal 15%)
@@ -1716,21 +1719,24 @@ function deriveOnce(C) {
       // raid), its quest gold already in it
       const win = rq.odds;
       const held = t === 1 ? Math.max(0, (D.weekly[due - 1]?.gold ?? 0) - row(L).side) : 0;
-      const takeLeft = takeMean * V, keep = rq.lossKeep * rq.budget * rq.share, takeLost = takeMean * V;
+      const purse = t === 1 ? held : goldIn, short = takeMean * V > purse + 1e-9;
+      const takeLeft = Math.min(takeMean * V, purse), keep = rq.lossKeep * rq.budget * rq.share, takeLost = Math.min(takeMean * V, purse);
       // the downs past the balanced quest's one (R95; its fee inside the table's pay): a win none, a loss the rest of the squad, each at the fee its
       // reward deals (D-1112: the highest star whose fee is at most the cap's share of the reward)
       const fees = D.misc.injuryFee, fee = fees[(dealtStar(fees, d, V * T.WP_TO_GOLD) - 1) * 2] / T.WP_TO_GOLD, n3 = T.SQUAD(d, L);
       const leave = wq.expected - takeLeft, answer = win * (V - rq.oneX) + (1 - win) * (keep - rq.oneX - takeLost - (n3 - 1) * fee), best = Math.max(leave, answer);
-      return { t, L, d, V, take: takeMean * V, held, goldIn: t === 1 ? 0 : goldIn, takeLeft, takeLost, keep, n3, win, leave, answer, fee, choice: answer > leave ? 'answer' : 'leave', cost: wq.expected - best, perWeek: (wq.expected - best) / every, ofCompany: (wq.expected - best) / every / row(L).company, ofProgress: (wq.expected - best) / every / row(L).progress, weekly: wq.expected }; });
+      return { t, L, d, V, take: takeMean * V, purse, short, held, goldIn: t === 1 ? 0 : goldIn, takeLeft, takeLost, keep, n3, win, leave, answer, fee, choice: answer > leave ? 'answer' : 'leave', cost: wq.expected - best, perWeek: (wq.expected - best) / every, ofCompany: (wq.expected - best) / every / row(L).company, ofProgress: (wq.expected - best) / every / row(L).progress, weekly: wq.expected }; });
     // R115 the moodlets in Morale (point 444: a point 1% of the Morale to reach the merc's level, rounded, at least 1; a moodlet fades evenly):
     // each week's Morale, its sum, a point's share of the level's step, and the weeks it holds a merc at the walkthrough's margin (what it gets
     // less what its next level needs)
     const margin = L => { const w = tierOf(L) === 1 ? D.walk[L - 1] : D.walks[tierOf(L)].find(x => x.L === L); return w && w.next != null ? w.gets - w.next : null; };
     const mor = (pts, L) => (Math.abs(pts) < 1e-9 ? 0 : Math.sign(pts) * Math.max(1, Math.round(Math.abs(pts) * PS * fl[L])));
-    const moodlet = (kind, L) => { const k = MK[kind], wk = Math.max(1, k.weeks), rowsM = Array.from({ length: wk }, (_, i) => mor((k.points * (wk - i)) / wk, L)), mg = margin(L);
+    const moodlet = (kind, L, k = MK[kind]) => { const wk = Math.max(1, k.weeks), rowsM = Array.from({ length: wk }, (_, i) => mor((k.points * (wk - i)) / wk, L)), mg = margin(L);
       return { kind, L, points: k.points, weeks: k.weeks, morale: rowsM, total: sum(rowsM), full: fl[L], step: (fl[L + 1] ?? fl[L]) - fl[L], ofStep: Math.abs(rowsM[0]) / Math.max(1e-9, (fl[L + 1] ?? fl[L]) - fl[L]), perLevel: ((fl[L + 1] ?? fl[L]) - fl[L]) / (PS * fl[L]), margin: mg, held: mg == null ? null : rowsM.filter(x => Math.abs(x) > mg + 1e-9).length }; };
     const mids = T.TIER_MID.map((L, i) => (i === 0 ? Math.max(L, raids[0].L) : L));
     const raided = mids.map(L => moodlet('raided', L));
+    // D-1166: a company short of the take is Raided at P.threats.raidedShort (its mercs' moodlet, the same weeks)
+    const raidedShort = mids.map(L => moodlet('raidedShort', L, { ...MK.raided, points: TH.raidedShort ?? 2 * MK.raided.points }));
     // R116 company mood (the director's third roll, P.events.mood: 1 in 5, good or bad evenly) and the solo
     // moments (P.moments: 1 in 3 a week, one merc it fits, evenly among the moments that fit it). Point-weeks a merc: a moodlet of p points over
     // n weeks gives p (n + 1) / 2 (fading); a mood event is everyone's (+-3, 1 week) or one race's or gender's (+-5, 2 weeks)
@@ -1754,7 +1760,7 @@ function deriveOnce(C) {
     const fog = fights => { const a = edgeSt(N3, fights, sF), b = edgeSt(N3, fights, sF, E.dreadFogHp); return fights === 1 ? 1 / E.dreadFogHp : b.length < N3 ? Infinity : Ssum(a) / Ssum(b); };
     const dangers = [['Blood Moon', E.bloodMoon, E.bloodMoon], ['a regional danger', E.regionFoes, E.regionFoes]].map(([name, f, rw]) => ({ name, threat: 1 + f, byFights: [1, 2, 3].map(k => onAll(1 + f, k)), pay: 1 + rw }))
       .concat([{ name: 'Dread Fog', threat: 1 / E.dreadFogHp, byFights: [1, 2, 3].map(fog), pay: 1 + E.dreadFogRewards }]);
-    D.events = { halt, STEP, GATE, scheme, escapeW, escapeWas: W0.bad.escape, dreadFogRewards: Math.round((1 / E.dreadFogHp - 1) * 1000) / 1000, debtChance, DEBT_WEEKS, ESCAPE_WEEKS, badW, goodW, gateW, stages, tiers, raids, first, raidFromHeld, W0b, takeMean, every, raided, mood, solo, swings, dangers, RACE, GENDER, WORRIED_WEEKS,
+    D.events = { halt, STEP, GATE, scheme, escapeW, escapeWas: W0.bad.escape, dreadFogRewards: Math.round((1 / E.dreadFogHp - 1) * 1000) / 1000, debtChance, DEBT_WEEKS, ESCAPE_WEEKS, badW, goodW, gateW, stages, tiers, raids, first, raidFromHeld, W0b, takeMean, every, raided, raidedShort, mood, solo, swings, dangers, RACE, GENDER, WORRIED_WEEKS,
       tierWeek: [2, 3].map(tierWeek), escapeAt: tiers.map(x => x.dir.byBad.escape ?? 0),
       escapeOld: (pb / (1 + pb)) * (W0.bad.escape / (W0b + W0.bad.escape)), pb, eShare, FIRST, rate: chain(), debtGapBuilt: 1 / TH.debtChance + (TH.raidWeeks - 1) }; }
 

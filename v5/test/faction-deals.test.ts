@@ -239,7 +239,8 @@ describe('the board and the office (D-1103 points 397-402)', () => {
     // D-1103 points 1114, 1115 (the quests' odds raised; captive tickets half a tier as recruits; the weights refitted 0.771 / 0.148 / 3.99 / 0.842): the kinds moved again
     // D-1103 point 1120 (the office's fewer, standing offers: the ticket weights refitted 1.42 / 0.273 / 6.13 / 1.16): the kinds moved again
     // D-1103 point 1151 (a box's relic and stretched Skill XP or potion only on its first draw): the box contents' draws moved the rng
-    expect(kinds).toEqual({ box: 28, favour: 34, goods: 43, heal: 4, 'raise:best': 4, 'raise:specific': 6, recruit: 24, relic: 71,
+    // D-1103 point 1276 (medium's odds 44.5 / 44.5 / 10 / 1, adding to 100): the kinds moved again
+    expect(kinds).toEqual({ box: 24, favour: 37, goods: 41, heal: 4, 'raise:best': 4, 'raise:specific': 6, recruit: 26, relic: 69,
       'skillXp:generic': 4, 'skillXp:random': 28, 'skillXp:specific': 20 });
   });
   it('a won faction quest pays its free favour; a lost one pays none', () => {
