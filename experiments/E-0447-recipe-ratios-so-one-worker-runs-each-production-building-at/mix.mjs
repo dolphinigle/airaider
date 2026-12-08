@@ -5,7 +5,7 @@
 // Prestige buildings (any nine staffed: the staff spread over the ten); f = 0 leaves out the Colosseum, f = 1 the Guild Hall.
 import { book, workers, C, PRESTIGE, D, PROD } from './model.mjs';
 import { N } from './round2.mjs';
-import { REWORK } from './rework.mjs';
+import { REWORK, DREAD_SWAPS, setDreads } from './rework.mjs';
 const B = book(() => N, 0), Z = 0.7, th = D.thralls;
 const keep = JSON.parse(JSON.stringify(C.buildings));
 function setup(skip) {
@@ -13,6 +13,7 @@ function setup(skip) {
   for (const [bn, list] of Object.entries(REWORK)) { let b = C.buildings.find(x => x.name === bn); if (!b) { b = { name: bn, prestige: true, nodes: [] }; C.buildings.push(b); }
     b.nodes = b.nodes.filter(n => n.kind !== 'toggle').concat(list.map(([label, tier, g]) => ({ id: `toggle:${label}`, label, kind: 'toggle', tier, max: 1, consumes: [g] }))); }
   PRESTIGE.length = 0; PRESTIGE.push(...C.buildings.filter(b => b.prestige).map(b => b.name));
+  setDreads(DREAD_SWAPS);
 }
 const out = [];
 for (const L of [11, 16, 21]) for (const f of [0, 0.25, 0.5, 0.75, 1]) {

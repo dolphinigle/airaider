@@ -16,12 +16,19 @@ export const REWORK = {
   Armory: [['Oiling', 2, 'oil'], ['Weapon Racks', 3, 'armaments'], ['Armour Fittings', 4, 'armour']],
   Port: [['Sailor Charms', 2, 'charms'], ['Salted Cargo', 3, 'preserved food'], ['Tea Clippers', 4, 'tea']],
 };
+// D-1103 point 1270 (the designer: "basic clothes -> candles good. leather -> parchment good.", then "actually can you use ink instead of parchment? eg branding"): two thrall dread items move off the Tailor
+export const DREAD_SWAPS = [['Leather straps', 'ink'], ['Basic clothes', 'candles']];
+const keepD = JSON.parse(JSON.stringify(C.dreads));
+export function setDreads(swaps) { const dr = JSON.parse(JSON.stringify(keepD));
+  for (const [label, good] of swaps) for (const items of Object.values(dr)) for (const i of items) if (i.label === label) i.goods = [good];
+  for (const k of Object.keys(C.dreads)) delete C.dreads[k]; Object.assign(C.dreads, dr); }
 const keep = JSON.parse(JSON.stringify(C.buildings)), base = PRESTIGE.slice();
 function at(skip, set, company, outside = false, z) {
   C.buildings.length = 0; C.buildings.push(...JSON.parse(JSON.stringify(keep)).filter(b => b.name !== skip));
   for (const [bn, list] of Object.entries(set)) { let b = C.buildings.find(x => x.name === bn); if (!b) { b = { name: bn, prestige: true, nodes: [] }; C.buildings.push(b); }
     b.nodes = b.nodes.filter(n => n.kind !== 'toggle').concat(list.map(([label, tier, g]) => ({ id: `toggle:${label}`, label, kind: 'toggle', tier, max: 1, consumes: [g] }))); }
   PRESTIGE.length = 0; PRESTIGE.push(...C.buildings.filter(b => b.prestige).map(b => b.name));
+  setDreads(skip ? DREAD_SWAPS : []); // the rework's thrall items; today's as the game has them
   const out = {};
   for (const L of [11, 16, 21]) { const w = workers(B, L, { company, outside, captives: outside && company === 'thrall', z });
     out[L] = { ...Object.fromEntries(w.rows.map(r => [r.building, +r.workers.toFixed(3)])), total: +w.total.toFixed(3), squad: w.squad, have: +w.producersHave.toFixed(2),
