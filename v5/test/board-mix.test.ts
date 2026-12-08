@@ -1,0 +1,66 @@
+// D-1103 point 1244 (the designer: "make it so war room has an option for you to choose how many easy/med/hard quest you want to be dealt.
+// specifically, the options are: three easy quests, two easy and two normal (with T2 upgrade), one easy two normal one hard (with T3
+// upgrade), and the T4 version too"): the War Room's Quests dealt, any mix its upgrades opened, from next week's board.
+// Point 1246: buying a supplies upgrade raises every good's bar to its new top.
+import { describe, expect, it } from 'vitest';
+import { choices, newGame, step } from '../src/engine/index';
+import { boardMix, lockedPlaces, makeBoard, mixText, weeklyDiffs } from '../src/engine/quest/board';
+import { TOGGLE_LIFT, applyBaseCommand, toggleLevel, treeOf } from '../src/engine/base';
+import { activeNodes } from '../src/engine/base/rules';
+import type { GameEvent, GameState } from '../src/engine/types';
+import { openHard, openMedium, openNightmare, roomyHold } from './unlock-helpers';
+
+const atWarRoom = (s: GameState): GameState => { s.phase = 'plan'; s.screen = { name: 'building', id: 'War Room', from: 'base' }; return s; };
+const pick = (s: GameState, id: string): GameState => { const c = choices(s).find(x => x.id === id); expect(c, id).toBeDefined(); return step(s, c!.cmd).state; };
+
+describe('D-1103 point 1244: the War Room picks the quests dealt', () => {
+  it('no choice before Medium quests; then each opened mix is a choice and the board follows it', () => {
+    const s = atWarRoom(newGame({ seed: 3 }));
+    expect(choices(s).some(c => c.cmd.t === 'boardMix')).toBe(false);
+    openMedium(s);
+    expect(boardMix(s)).toBe('medium');
+    expect(choices(s).filter(c => c.cmd.t === 'boardMix').map(c => c.id)).toEqual(['bm1']); // easy only: medium is the one dealt
+    const e = pick(s, 'bm1');
+    expect(e.quest.mix).toBe('easy');
+    expect(weeklyDiffs(e)).toEqual(['easy', 'easy', 'easy', 'easy']); // War Room tier 2: four cards either way
+    expect(lockedPlaces({ ...e, quest: { ...e.quest, board: makeBoard(e) } }).find(l => l.difficulty === 'medium')?.line).toMatch(/^Not dealt: the War Room deals 4 easy/);
+    const m = pick(e, 'bm2');
+    expect(m.quest.mix).toBeUndefined(); // the top mix is stored as none
+    expect(weeklyDiffs(m)).toEqual(['easy', 'easy', 'medium', 'medium']);
+  });
+  it('a lower mix holds after a new upgrade; none follows the new top', () => {
+    const s = atWarRoom(openMedium(newGame({ seed: 5 })));
+    const e = pick(s, 'bm1');
+    openHard(e);
+    expect(boardMix(e)).toBe('easy');
+    const h = openHard(atWarRoom(openMedium(newGame({ seed: 5 }))));
+    expect(boardMix(h)).toBe('hard');
+    expect(choices(h).filter(c => c.cmd.t === 'boardMix').map(c => c.id)).toEqual(['bm1', 'bm2']);
+    expect(weeklyDiffs(pick(h, 'bm2'))).toEqual(['easy', 'easy', 'medium', 'medium']);
+    expect(mixText(h, 'hard')).toBe('1 easy, 2 medium, 1 hard');
+  });
+  it('the nightmare comes with the nightmare mix only', () => {
+    const n = atWarRoom(openNightmare(newGame({ seed: 4 })));
+    expect(makeBoard(n).map(q => q.difficulty)).toEqual(['easy', 'medium', 'hard', 'hard', 'nightmare']);
+    const h = pick(n, 'bm3');
+    expect(makeBoard(h).map(q => q.difficulty)).toEqual(['easy', 'medium', 'medium', 'hard']);
+    expect(mixText(n, 'nightmare')).toBe('1 easy, 1 medium, 2 hard + the nightmare');
+  });
+});
+
+describe('D-1103 point 1246: a supplies upgrade raises the bars', () => {
+  it('Fine supplies puts every good at step 3; a good switched on after starts at the top', () => {
+    const s = roomyHold(newGame({ seed: 1 }));
+    s.gold = 1e7; s.phase = 'plan'; s.base.prestige.held = 1e5;
+    for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel']) s.stock[g] = 1e4;
+    const run = (cmd: Parameters<typeof applyBaseCommand>[1]): void => { const ev: GameEvent[] = []; applyBaseCommand(s, cmd, ev); expect(ev.filter(x => x.t === 'error'), JSON.stringify(cmd)).toEqual([]); };
+    run({ t: 'build', building: 'Library' }); run({ t: 'build', building: 'Farm' });
+    const b = s.base.buildings.Farm!, w = treeOf('Farm').find(n => n.id === 'toggle:Fertilizing')!;
+    for (const node of ['t2', 'toggle:Fertilizing', 't3']) run({ t: 'buy', building: 'Farm', node });
+    expect(toggleLevel(b, w, activeNodes(s, b))).toBe(2);
+    run({ t: 'buy', building: 'Farm', node: TOGGLE_LIFT(3) });
+    expect(toggleLevel(b, w, activeNodes(s, b))).toBe(3);
+    const later = treeOf('Farm').find(n => n.kind === 'toggle' && !n.item && n.tier <= 3 && n.id !== w.id && !b.nodes[n.id]);
+    if (later) { if (later.tier > b.tier) run({ t: 'buy', building: 'Farm', node: `t${later.tier}` }); run({ t: 'buy', building: 'Farm', node: later.id }); expect(toggleLevel(b, later, activeNodes(s, b))).toBe(3); }
+  });
+});

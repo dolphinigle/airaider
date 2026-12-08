@@ -82,7 +82,9 @@ describe('a toggle\'s steps (D-1023) and its draw on the base work (D-1024)', ()
     expect(choices(s).some(c => c.cmd.t === 'toggleLevel')).toBe(false);
     buy(s, 'Farm', 't3', TOGGLE_LIFT(3));
     expect(toggleCap(activeNodes(s, b))).toBe(3);
-    expect(toggleLevel(b, w, activeNodes(s, b))).toBe(2); // the player raises it
+    expect(toggleLevel(b, w, activeNodes(s, b))).toBe(3); // D-1103 point 1246: buying the supplies raises the bar to its top
+    run(s, { t: 'toggleLevel', building: 'Farm', toggle: w.id, level: 2 });
+    expect(toggleLevel(b, w, activeNodes(s, b))).toBe(2); // the player lowers it, then raises it again
     const up = choices(s).find(c => c.cmd.t === 'toggleLevel')!;
     expect(up).toMatchObject({ id: 'tgu1', cmd: { t: 'toggleLevel', building: 'Farm', toggle: w.id, level: 3 } });
     const before = E(s, 'Farm');
@@ -124,6 +126,7 @@ describe('a toggle\'s steps (D-1023) and its draw on the base work (D-1024)', ()
   it('the auto-player raises a step the stock covers and lowers it when the stock runs short', () => {
     let s = rich();
     buy(s, 'Farm', 't2', 'toggle:Fertilizing', 't3', TOGGLE_LIFT(3));
+    run(s, { t: 'toggleLevel', building: 'Farm', toggle: 'toggle:Fertilizing', level: 2 }); // point 1246 raised it; the player lowered it
     s.stock.fertilizer = 1e4;
     runHomeWork(s, [], []); // last week's charged work, as the auto-player reads it
     s.screen = { name: 'base' };

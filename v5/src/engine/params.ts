@@ -1239,9 +1239,9 @@ innRows: [
     // up", "because 40 is the first "non-gift" gift, the first tier of real gifts"): the decay a week is one curve of favour, straight lines
     // between these (favour, decay) points, held past the last; the gift lane fills by what that decay is worth less the unit lane's share
     // (factions/index.ts giftRate), so the gift and the decay match at every favour. 40, 160 and 640 are the formula's (balance-numbers.md
-    // "factions": (one Embassy worker's WP at the value step's row + the free step's share) / favourWp, whole favour); 10 (none) and 1000 the designer's
-    decayCurve: [[10, 0], [40, 19], [160, 39], [640, 81], [1000, 100]] as [number, number][],
-    floor: 10,               // D-1103 point 375: decay never takes favour below 10
+    // "factions": (one Embassy worker's WP at the value step's row + the free step's share) / favourWp, whole favour); 20 (none; point 1248, was 10) and 1000 the designer's
+    decayCurve: [[20, 0], [40, 19], [160, 39], [640, 81], [1000, 100]] as [number, number][], // balance-numbers.md "factions": D-1103 point 1239: the decay a week is one curve of favour, straight lines between these (favour, decay) points; at each value step (one Embassy worker's WP at its row, the row's Merc WP (its toggles in) + 0.1 of one at its free step's row) / favourWp, whole favour; none at 20 or lower and 100 at 1000, the designer's (D-1103 points 366, 370, 379, 382, 500, 1231, 1239, 1248; D-1132)
+    floor: 20,               // D-1103 point 375: decay never takes favour below the floor; point 1248 (the designer: "for favour, 20 should be the new threshold for decays, no decay at 20 or lower"): 20, was 10
     questsAt: 10,            // D-1103 point 375: at 10 the faction's quests open (part 2 reads it)
     // D-1103 points 375, 381-382, 427: the value lane (40 / 160 / 640, T2 / T3 / T4): its meter fills by the step's WP a week toward one
     // loot pull worth `weeks` of it (72 / 150 / 308 WP), at the difficulty's odds and gold chance; Lv the tier's jump row (the pull's goods and Unknowns).
@@ -1346,7 +1346,7 @@ innRows: [
     jack: 0.15,              //   +15% max HP all quest (was 10%, 25% before)
     map: 1,                  // D-1103 point 1079 (the designer: "map should be +100% chance for ALL mercs in the team, not just the holder"): every squad check's chance × (1 + this) while a squad merc carries a Map (one a quest, point 1072), at most the clamp's top; was +50% on its carrier's checks (point 1071), +15% on the level (point 321)
     draughtBelow: 0.5, draughtHeal: 0.3, // R93: once a quest, below 50% HP, heals this share of max HP; D-1103 point 1074 (the designer: "healing draught should heal 30% instead"): 30% (was 15%, point 321; 10% before)
-    saltsHp: 0.15,           // R93: once a quest, at 0 HP it stands up at 15% HP and takes no injury (was 10%, point 321)
+    saltsHp: 0.1,            // R93: once a quest, at 0 HP it stands up at 10% HP and takes no injury; D-1103 point 1249 (the designer: "smelling salt should heal 10% instead of 15%"): 10%, was 15% (10% before point 321)
     // R99 (Enemy Mods sections 3-5): the counters, squad-wide, all quest, carrier down or not, only on a quest with their mod.
     //   t3Gain: a T3 counter disables its mod and the squad deals this much more to the foes with it (point 122: "t3 20%")
     //   ward: a ward scroll: the squad takes this × its touched element (point 126: 1.5 × 5/9 = 1 ÷ 1.2, worth +20%; no t3Gain)

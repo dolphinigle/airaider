@@ -225,6 +225,7 @@ export interface QuestState {
   plan: Plan;
   run: Run | null;         // the quest in progress, or the last one until next week's board (Reward screen)
   target: WarRoomTarget;
+  mix?: Difficulty;        // D-1103 point 1244: the War Room's quests dealt, picked on its card (absent: the top mix its upgrades open; board.ts boardMix)
   completed: number;       // quests won (the Guild Hall's bonus stat)
   skipped?: number;        // D-0750: weeks in a row ended with no quest sent (absent: 0); next week's board eases one threat level a week
   pair?: boolean;          // D-1103 point 925: the easy squad's one-off switch to 2 (on once the manpower in use reaches P.quest.squadManpower)
@@ -241,6 +242,7 @@ export type QuestCommand =
   | { t: 'skipQuest' }                                          // D-0305: no quest; board → base grid
   | { t: 'go' } | { t: 'goAll' }                                // run: the next node / every node (ui-ai.md Open details)
   | { t: 'target'; kind: TargetKind; on: boolean } // War Room T2 (D-0305; D-0426 item 4: no relic; D-1099 point 6: a lean on its row)
+  | { t: 'boardMix'; mix: Difficulty }            // D-1103 point 1244: the War Room's quests dealt from next week (a mix its upgrades opened)
   | { t: 'targetOff'; kind: TargetKind | null }     // D-1103 point 1116: War Room T2, the one kind the board's quests skip (null: none)
   | { t: 'buyGoods'; good: string; qty: number }               // D-1138: any amount of a good on the stall (outside the choices: any qty)
   | { t: 'sell'; kind: 'relic' | 'thrall' | 'captive' | 'ticket'; id: string }; // always works (D-0301, D-0320); captive: D-0428

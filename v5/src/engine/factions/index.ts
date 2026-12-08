@@ -1,7 +1,7 @@
 // engine/factions: factions, part 1, the favour economy (D-1122; docs/design/factions.artifact.html "The system", "The math", "Each
 // faction's loot table"; D-1103 points 342-431, 488-490). Favour is a good in `s.stock` under its faction's key (keys.ts): the Embassy's
 // tiles make it as a workshop makes goods (2 a WP), it can go below 0, and it drops each week by the fixed decay of the ladder step it
-// has reached, never below 10 (debt never recovers). Each faction has two lanes: the value lane (40 / 160 / 640) fills a meter with the
+// has reached, never below 20 (D-1103 point 1248; debt never recovers). Each faction has two lanes: the value lane (40 / 160 / 640) fills a meter with the
 // step's WP a week toward a loot pull of 8 weeks of it from the faction's own loot table; the free lane (20 / 80 / 320 / 1000) counts
 // weeks toward a unit of its race or a one-time blueprint. Rewards arrive as a notice in the week's report (deliverReward, the one place
 // a reward lands, so the events system can turn it into an event card later). Part 2 (faction quests, the favour bonus, weird mods,
@@ -45,7 +45,7 @@ export const stepAt = (fav: number): number => P.factions.ladder.filter(x => fav
 /** The next step up, or null past the top. */
 export const nextStep = (fav: number): number | null => P.factions.ladder.find(x => fav + EPS < x) ?? null;
 /** D-1103 point 1239 (was the reached step's fixed decay, points 375-382, 425): the decay a week at this favour, on the straight lines
- *  between P.factions.decayCurve's points; none below the first (10), held past the last. */
+ *  between P.factions.decayCurve's points; none below the first (20, point 1248), held past the last. */
 export const decayAt = (fav: number): number => {
   const c = P.factions.decayCurve;
   if (fav < c[0]![0] - EPS) return 0;
@@ -152,7 +152,7 @@ function advance(s: GameState, f: FactionDef, lane: LaneState, step: number, rat
 }
 
 /**
- * Loop step 7f (after the goods' decay): each faction's favour decays by its reached step's fixed amount (never below 10; a debt
+ * Loop step 7f (after the goods' decay): each faction's favour decays by its reached step's fixed amount (never below 20, point 1248; a debt
  * not at all), then its value and free lanes run. Nothing before the Embassy stands. Returns the report's lines (the rewards).
  */
 export function factionWeek(s: GameState, ev: GameEvent[]): string[] {
@@ -342,7 +342,7 @@ const whole = (x: number): string => { const n = Math.round(x); return n < 0 ? `
 const signedWhole = (x: number): string => { const n = Math.round(x); return n > 0 ? `+${n}` : n < 0 ? `−${-n}` : '0'; };
 /** Whole weeks until `gap` is covered at `rate` a week (at least 1). */
 const weeksFor = (gap: number, rate: number): number => Math.max(1, Math.ceil(gap / rate - 1e-6));
-/** A step's decay on its card: "No decay" at 0 (point 1231: none at 10). */
+/** A step's decay on its card: "No decay" at 0 (point 1231; point 1248: none at 20 or lower). */
 export const stepDecayText = (d: number): string => (d > 0.005 ? `Decay −${whole(d)} a week` : 'No decay');
 /** D-1103 point 1239 (the designer: page text "yes"): the decay's worth to the gift, in the gift's own unit: "+9 gift work a week". */
 export const stepGiftText = (g: number): string => (g > 0.005 ? `+${whole(g)} gift work a week` : '');
@@ -367,7 +367,7 @@ function stepGives(s: GameState, f: FactionDef | null, at: number): EmbassyGive[
 /**
  * The Embassy's page, one read for both UIs: a row per faction and the rules and danger lines in plain words. `flows` is the Embassy's
  * goods this week (buildingFlows(s, EMBASSY)): each favour key's `made` is its lobbying gain. The week adds the gain first, then takes
- * the decay of the step favour then holds (factionWeek), never below 10, none under 10 or in debt.
+ * the decay of the step favour then holds (factionWeek), never below 20, none at 20 or under or in debt (point 1248).
  */
 export function embassyView(s: GameState, flows: readonly { good: string; made: number }[]): EmbassyView {
   const F = P.factions, D = P.factionDeals, debt = D.debtLine, made = new Map(flows.map(x => [x.good, x.made]));

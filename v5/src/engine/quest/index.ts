@@ -15,7 +15,7 @@ import { dealtStar, downText, captiveMarketTicket, lookFor, effLevelText, innSee
 import { CAPTIVE_MARKET, awayCost, buildingOutput, buyGoods, buyWhy, resting, stallCost, stallGoods, stallUnit, workBlock, workFits } from '../base';
 import { starText } from '../text';
 import { isLoaned } from '../contracts/read';
-import { OFF_KINDS, TARGET_KINDS, checkStakeText, doNotDropOpen, makeBoard, questGold, rewardText, targetingOpen } from './board';
+import { MIXES, OFF_KINDS, TARGET_KINDS, boardMix, checkStakeText, doNotDropOpen, makeBoard, mixOpen, mixText, mediumOpen, questGold, rewardText, targetingOpen } from './board';
 import { advanceRun, checkChance, checkItem, checker, goldMult, nodeWords } from './run';
 import { bark, sendOffLine } from './dialogue';
 import { applyPack, itemChoices, trimPack } from './items';
@@ -23,7 +23,7 @@ import type { Quest, QuestEstimate } from '../types';
 
 export type { LockedPlace, SquadStep } from './board';
 export { dropWords, questTier, rewardText } from './board';
-export { hardOpen, mediumOpen, weeklyDiffs, cardSize, MEDIUM_NODE, lockedPlaces, longQuest, makeBoard, nightmareOpen, nextSquadStep, latchSquad, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SUPER_LEAN_NODE, STRONG_LEAN_NODE, DO_NOT_DROP_NODE, doNotDropOpen, leanMult, questBudget, questWp, packWp, questGold, questValue, rewardBudget, questDrops, lineGold, checkStakeText, hazardText, hazardOf, placeText, roomName, questLocation, atHome, questDir, HOME_LINE, HOME_BACK, weatherWord, bossShare, squadSize, worldSquad, targetingOpen, TARGET_KINDS, worldView } from './board';
+export { hardOpen, mediumOpen, weeklyDiffs, MIXES, boardMix, mixCards, mixOpen, mixText, mixUpgrade, cardSize, MEDIUM_NODE, lockedPlaces, longQuest, makeBoard, nightmareOpen, nextSquadStep, latchSquad, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SUPER_LEAN_NODE, STRONG_LEAN_NODE, DO_NOT_DROP_NODE, doNotDropOpen, leanMult, questBudget, questWp, packWp, questGold, questValue, rewardBudget, questDrops, lineGold, checkStakeText, hazardText, hazardOf, placeText, roomName, questLocation, atHome, questDir, HOME_LINE, HOME_BACK, weatherWord, bossShare, squadSize, worldSquad, targetingOpen, TARGET_KINDS, worldView } from './board';
 export { advanceRun, bankRun, checkChance, checker, goldMult, nodeWords, startRun } from './run';
 export { answers, arsenalE, arsenalOpen, canCarry, canPack, carryClass, packText, eliteLine, itemCost, itemMoment, itemOptions, itemSlots, itemTag, packCost, packLines, planUpkeep, unlockedItems, type ItemOption, type ItemAnswers } from './items';
 
@@ -143,6 +143,11 @@ export function questChoices(s: GameState): Choice[] {
   }
   // D-1068: the Captive Market's candidate on its card: buy it (cmb; no markup) or let it go (cmp)
   // D-0305: War Room T2 targeting on its building card: tick reward kinds; D-1099 point 6: each ticked kind leans its loot row (x P.loot.leanMult, D-1099 point 17)
+  // D-1103 point 1244: the quests dealt (War Room's card), any mix its upgrades opened; picked from next week's board (bm<n>, MIXES' order)
+  if (s.phase === 'plan' && sc === 'building' && s.screen.id === 'War Room' && mediumOpen(s)) {
+    const now = boardMix(s);
+    MIXES.forEach((d, i) => { if (d !== now && mixOpen(s, d)) out.push({ id: `bm${i + 1}`, group: 'boardMix', cmd: { t: 'boardMix', mix: d }, label: `Deal ${mixText(s, d)} from next week's board (now ${mixText(s, now)})` }); });
+  }
   if (s.phase === 'plan' && sc === 'building' && s.screen.id === 'War Room' && targetingOpen(s)) {
     const t = q.target;
     let n = 0;
@@ -193,6 +198,12 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
     case 'skipQuest': q.plan = { quest: null, squad: [] }; s.screen = { name: 'base' }; return; // D-0305: nobody away (no pack)
     case 'go': advanceRun(s, ev); return;
     case 'goAll': while (q.run && !q.run.result) advanceRun(s, ev); return;
+    case 'boardMix': { // D-1103 point 1244: the top mix is stored as none, so a later upgrade's mix follows on its own
+      const top = [...MIXES].reverse().find(d => mixOpen(s, d));
+      if (cmd.mix === top) delete q.mix; else q.mix = cmd.mix;
+      ev.push({ t: 'info', text: `War Room: ${mixText(s, cmd.mix)} quests from next week's board.` });
+      return;
+    }
     case 'targetOff': { // D-1103 points 1116, 1138: one kind damped (Do not drop); a damped kind is no longer leaned
       q.target = { kinds: cmd.kind ? q.target.kinds.filter(k => k !== cmd.kind) : q.target.kinds, ...(cmd.kind ? { off: cmd.kind } : {}) };
       ev.push({ t: 'info', text: cmd.kind ? `War Room: ${KIND_LABEL[cmd.kind]} ${Math.round((1 - P.loot.offMult) * 100)}% less likely in next week's rewards.` : 'War Room: Do not drop cleared.' });

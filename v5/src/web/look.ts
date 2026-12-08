@@ -236,6 +236,8 @@ export function findChoice(cs: Choice[], t: Command['t'], match: (cmd: Record<st
   return cs.find(c => c.cmd.t === t && match(c.cmd as unknown as Record<string, unknown>));
 }
 export const byId = (cs: Choice[], id: string): Choice | undefined => cs.find(c => c.id === id);
+/** A squad's unit by id: a merc or a thrall (D-1103 point 1124: thralls quest too; point 1247: every quest screen finds them). */
+export const squadUnit = (s: GameState, id: string | undefined): Merc | undefined => (id ? s.roster.mercs.find(m => m.id === id) ?? s.roster.thralls.find(m => m.id === id) : undefined);
 /** The designer, 2026-11-20 ("there should be a warning if you try to hire above your manpower limit"): the words a Hire press asks
  *  about first (the engine's manpowerWarn), '' when the hire fits or `c` is not a listed hire. D-0839: the hire is never blocked. */
 export const hireWarning = (s: GameState, c: Choice | undefined): string => (c?.cmd.t === 'hire' ? manpowerWarn(s, 'merc') : '');

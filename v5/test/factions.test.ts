@@ -33,19 +33,21 @@ function week(s: GameState, id: string, add: number): string[] {
 const holdAdd = (fav: number): number => { let d = decayAt(fav); for (let i = 0; i < 60; i++) d = decayAt(fav + d); return d; };
 
 describe('favour and the ladder (D-1103 points 375-382, 425)', () => {
-  it('decays on the smooth curve (D-1103 point 1239), never below 10; a debt and favour under 10 stay', () => {
+  it('decays on the smooth curve (D-1103 point 1239), never below 20 (point 1248); a debt and favour at 20 or under stay', () => {
     const s = withEmbassy(), k = favourKey('woods');
     const after = (fav: number): number => { s.stock[k] = fav; s.factions = { lanes: {}, blueprints: [], searches: [] }; factionWeek(s, []); return Math.round(s.stock[k]! * 1000) / 1000; };
-    // D-1103 point 1239: straight lines through (10, 0), (40, 19), (160, 39), (640, 81), (1000, 100) (was the step's own: 0, 1, 19, 20, 39, 41, 81, 85)
-    expect(P.factions.ladder.map(after)).toEqual([10, 13.667, 21, 54.333, 121, 267, 559, 900]);
-    expect(after(15)).toBe(11.833);  // between 10 and 40: 19 x 5/30
+    // D-1103 point 1239: straight lines through (20, 0) (point 1248; was 10), (40, 19), (160, 39), (640, 81), (1000, 100) (was the step's own: 0, 1, 19, 20, 39, 41, 81, 85)
+    expect(P.factions.ladder.map(after)).toEqual([10, 20, 21, 54.333, 121, 267, 559, 900]);
+    expect(after(30)).toBe(20.5);    // between 20 and 40: 19 x 10/20
+    expect(after(21)).toBe(20.05);   // just above 20: a little, never below 20
+    expect(after(15)).toBe(15);      // at 20 or under: no decay (point 1248)
     expect(after(45)).toBe(25.167);  // past 40 the curve goes on rising (19 + 20 x 5/120), no step decides
-    expect(after(5)).toBe(5);        // under 10: no decay
+    expect(after(5)).toBe(5);
     expect(after(-30)).toBe(-30);    // a debt never recovers on its own (point 380)
     expect(stepAt(39.9)).toBe(20);
     expect(decayAt(1000)).toBe(100); // D-1103 point 1239: the designer's 100 at 1000 (was 85: (38.5 + 3.85) WP over 0.5)
     expect(decayAt(2000)).toBe(100); // held past the last point
-    expect(decayAt(9)).toBe(0);
+    expect(decayAt(20)).toBe(0);
   });
   it('the gift fills by what the decay is worth, less the unit lane\'s share (D-1103 point 1239: "the progress for gift is equivalent to the decay")', () => {
     for (const fav of [40, 55, 80, 120, 160, 300, 640, 1000]) expect(giftRate(fav)).toBeCloseTo(decayAt(fav) * P.factions.favourWp - P.factions.free.filter(f => fav >= f.step).at(-1)!.share, 9);

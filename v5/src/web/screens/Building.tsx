@@ -28,7 +28,7 @@ import './building.css';
 import './needs.css'; // the step bar (.nd-level), shared with the Needs screen's goods (D-1023)
 import { SkillIcon } from '../SkillIcon';
 import { reliquaryE } from '../../engine/roster/relics';
-import { slotOf, combineView, combinatorOpen, decayRate, inventoryLine, starText, warehouseE, arsenalE, unlockedItems, BATTLE_ITEMS, SUPPLIES_NAME, activeNodes, toggleCap, toggleLevel, toggleShown, toggleText, toggleUnits, toggleWork } from '../../engine/index';
+import { slotOf, combineView, combinatorOpen, decayRate, inventoryLine, starText, warehouseE, arsenalE, unlockedItems, BATTLE_ITEMS, SUPPLIES_NAME, activeNodes, toggleCap, toggleLevel, toggleShown, toggleText, toggleUnits, toggleWork, MIXES, boardMix, mixCards, mixOpen, mixText, mixUpgrade, mediumOpen } from '../../engine/index';
 import './inventory.css';
 import { RoomView } from '../hold/RoomView';
 
@@ -166,6 +166,26 @@ function Toggles({ s, name, cs, send, items }: { s: GameState; name: string; cs:
       </span>
     );
   })}</span>;
+}
+
+/** D-1103 point 1244: the War Room's Quests dealt: each mix of weekly cards its upgrades opened, one picked (the bm choices; the locked ones name their upgrade). */
+const MIX_NAME: Record<string, string> = { easy: 'Easy', medium: 'Medium', hard: 'Hard', nightmare: 'Nightmare' };
+const MIX_DOT: Record<string, string> = { easy: 'e', medium: 'm', hard: 'h', nightmare: 'n' };
+function QuestsDealt({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
+  if (!mediumOpen(s)) return null;
+  const now = boardMix(s);
+  return (
+    <Panel title="Quests dealt" icon="📜" testid="quests-dealt">
+      <span className="bs-mixes">{MIXES.map((d, i) => {
+        const open = mixOpen(s, d), c = byId(cs, `bm${i + 1}`), cards = [...mixCards(s, d), ...(d === 'nightmare' ? ['nightmare' as const] : [])];
+        const body = <>{cards.map((x, k) => <span key={k} className={`bs-mixc ${MIX_DOT[x]}`}>{MIX_NAME[x]!.charAt(0)}</span>)}</>;
+        const words = [MIX_NAME[d]!, open ? `${mixText(s, d)}${d === now ? ': dealt from next week' : ''}` : `opens with ${mixUpgrade(d)}`];
+        return <button key={d} type="button" data-testid={`mix-${d}`} className={`bs-mix${d === now ? ' on' : ''}${open ? '' : ' locked'}`} disabled={!c}
+          onClick={() => c && send(c)} {...tip(words)}>{open ? body : <>🔒 {body}</>}</button>;
+      })}</span>
+      <p className="note small">Next week&apos;s board: {mixText(s, now)}. Medium and harder quests take a squad of three.</p>
+    </Panel>
+  );
 }
 
 /** D-1103 point 1116: the skip choices' kinds by their id (tx1..tx5, TARGET_KINDS' order). */
@@ -307,7 +327,7 @@ function Theme({ s, name, send }: { s: GameState; name: string; send: Send }) {
 
 /** The open choices the sheet draws itself (Back, 🌳 Upgrades, the Yard's Pens); the rest go to ⋯. */
 const SHOWN = ['back', 'research', 'pens'];
-const HANDLED = ['combine', 'buy', 'buyAndUpgrade', 'toggle', 'buyTile', 'assign', 'unassign', 'relicNotice', 'disable', 'enable', 'target', 'makeUntil', 'autoTiles', 'autoKey', 'autoFloor', 'autoPrio', 'pitLesson', 'innSeek', 'kinTick', 'kinScope', 'kinStrength', 'passCaptive'];
+const HANDLED = ['combine', 'buy', 'buyAndUpgrade', 'toggle', 'buyTile', 'assign', 'unassign', 'relicNotice', 'disable', 'enable', 'target', 'boardMix', 'makeUntil', 'autoTiles', 'autoKey', 'autoFloor', 'autoPrio', 'pitLesson', 'innSeek', 'kinTick', 'kinScope', 'kinStrength', 'passCaptive'];
 
 /** ⋯: the theme (with the AI on) and every listed choice the sheet draws nowhere else (Rest). */
 function Menu({ s, name, cs, send, aiOn }: { s: GameState; name: string; cs: Choice[]; send: Send; aiOn: boolean }) {
@@ -433,6 +453,7 @@ export function Building({ s, cs, send, act, aiOn }: ScreenProps) {
         {name === EMBASSY ? <EmbassyFloor s={s} b={b} cs={cs} send={send} /> : <>{/* the Embassy's tiles sit beside its favour rows (Mock C) */}
           {b.tiles.length > 0 && <TileGrid s={s} b={b} cs={cs} send={send} />}
           {b.tiles.length > 0 && <CropCards s={s} b={b} cs={cs} send={send} />}</>}
+        {name === 'War Room' && <QuestsDealt s={s} cs={cs} send={send} />}
         <HuntFor s={s} cs={cs} send={send} />
         {(name === 'Inn' || name === CAPTIVE_MARKET) && <WantedNotice s={s} name={name} cs={cs} send={send} />}
         {name === RELIQUARY && relicMenuOpen(s) && <Panel className="bs-office" testid="reliquary-menu"><p className="note">🏺 Give, swap, sell, use orbs and hunt mods on the Relic menu.</p><button type="button" className="btn small go" data-testid="reliquary-to-menu" onClick={() => walkMenu(cs, act)}>🏺 Relic menu ▸</button></Panel>}

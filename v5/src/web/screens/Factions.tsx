@@ -33,7 +33,7 @@ export function Factions({ s, cs, send }: ScreenProps) {
         {relationLines(s).map((l, i) => <div key={i}>{i ? <small>{l.trim()}</small> : <b>{l}</b>}</div>)}
       </div>
       {!factionsOpen(s) ? <p>Factions open when the {EMBASSY} is built. Until then everything is "{NO_FACTION}".</p> : <>
-        <p>Favour is made at the {EMBASSY} ({1 / F.favourWp} a WP, each tile set to the faction it lobbies) and drops each week by its step's fixed decay, never below {F.floor}. Below 0 it is a debt. Ladder: {F.ladder.join(' · ')}.</p>
+        <p>Favour is made at the {EMBASSY} ({1 / F.favourWp} a WP, each tile set to the faction it lobbies) and drops each week by a decay that grows with it, none at {F.floor} or lower. Below 0 it is a debt. Ladder: {F.ladder.join(' · ')}.</p>
         <div style={{ display: 'grid', gap: 12, gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))' }}>
           {FACTIONS.map(f => {
             const v = factionView(s, f);

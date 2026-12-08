@@ -24,7 +24,7 @@ const pctOf = (x: number, need: number | null): number => (need ? Math.max(0, Ma
 
 /** One merc's card: face, name, badges, part, the XP bar filling (a level-up fills it, flashes, then shows the new bar), its line. */
 function HomeCardView({ s, c, shown, win }: { s: GameState; c: HomeCard; shown: boolean; win: boolean }) {
-  const m = s.roster.mercs.find(x => x.id === c.unit), card = useUnitCard(), hurt = c.badges.some(b => b.kind === 'hurt');
+  const m = s.roster.mercs.find(x => x.id === c.unit) ?? s.roster.thralls.find(x => x.id === c.unit), card = useUnitCard(), hurt = c.badges.some(b => b.kind === 'hurt');
   // D-1159: the AI's face for its line when it gave one, else the rule's
   const mood: Mood = (c.face as Mood | null) ?? (hurt ? 'shocked' : c.badges.some(b => b.kind === 'mvp') || c.leveled ? 'happy' : win ? 'neutral' : 'serious');
   const [phase, setPhase] = useState(0); // 0 the bar before, 1 filled (to after, or full on a level-up), 2 the level-up's new bar
@@ -64,7 +64,7 @@ export function Homecoming({ s }: { s: GameState }) {
   const [stage, setStage] = useState<Stage | null>(null), [n, setN] = useState(0), [skipped, setSkipped] = useState(false);
   const live = useRef(true), setUp = useRef<Stage | null>(null), skipRef = useRef(false);
   useEffect(() => { live.current = true; return () => { live.current = false; }; }, []); // StrictMode mounts twice
-  const mercs = run.squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m);
+  const mercs = run.squad.map(id => s.roster.mercs.find(m => m.id === id) ?? s.roster.thralls.find(m => m.id === id)).filter((m): m is Merc => !!m);
 
   // the Entrance (its wall line read first; the hold loaded it already), then the squad walking in from the left; the hurt hold their
   // hurt frame, a win cheers
@@ -140,7 +140,7 @@ export function Recap({ s }: { s: GameState }) {
         {ck && <span className="rc-h"><span className="rc-hic" aria-hidden="true">🎲</span>Checks</span>}
       </div>
       {rows.map(c => {
-        const m = s.roster.mercs.find(x => x.id === c.unit);
+        const m = s.roster.mercs.find(x => x.id === c.unit) ?? s.roster.thralls.find(x => x.id === c.unit);
         return (
           <div key={c.unit} className={`rc-row${ck ? ' ck' : ''}${mvp(c) ? ' mvp' : ''}`} data-testid="recap-row" data-unit={c.unit}>
             <span className="rc-who"><Face m={m} name={c.name} /><span className="rc-wn"><b>{c.name.split(' ')[0]}</b>{mvp(c) && <span className="rc-mvp" data-testid="recap-mvp">👑 MVP</span>}</span></span>

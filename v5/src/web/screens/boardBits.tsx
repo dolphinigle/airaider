@@ -20,13 +20,21 @@ export const Seat = () => <span className="qb-seat" aria-hidden="true"><svg view
  *  banner's colours with its name (white words with the black outline) and its wax seal pressed on the ribbon's right end; company work is the plain sheet with a brass tack.
  *  The ribbon's fill is the banner's darker colour (the Woods' white field would hide it), its edges the other. */
 const lum = (hex: string): number => { const n = parseInt(hex.slice(1), 16); return (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255; };
-const ribbonColours = (f: FactionDef): [string, string] => (lum(f.banner[0]) > 0.8 ? [f.banner[1], f.banner[0]] : [f.banner[0], f.banner[1]]);
+export const ribbonColours = (f: FactionDef): [string, string] => (lum(f.banner[0]) > 0.8 ? [f.banner[1], f.banner[0]] : [f.banner[0], f.banner[1]]);
 export const FactionRibbon = ({ d, tipLines }: { d: DealFaction; tipLines?: string[] }) => {
   const f = factionOf(d);
   if (!f) return null;
   const [fill, edge] = ribbonColours(f);
   return <span className="qb-fribbon" data-testid="faction-band" data-faction={f.id} style={{ '--f0': fill, '--f1': edge } as CSSProperties} {...tip(tipLines ?? [f.name, `banner: ${f.mark}`])}>
     <b data-testid="faction-name">{f.name}</b><img className="qb-wax" src={`img/factions/seal-${f.id}.webp`} alt="" aria-hidden="true" draggable={false} /></span>;
+};
+/** D-1103 point 1245 (the designer: "the faction quests are still not very visible. should make the background color for the quest change too from
+ *  yellow to their colors"): a faction's poster's paper and frame in its ribbon's colours (board.css .qb-poster.fac); none for company work. */
+export const factionPaper = (d: DealFaction | undefined): CSSProperties | undefined => {
+  const f = d ? factionOf(d) : undefined;
+  if (!f) return undefined;
+  const [fill, edge] = ribbonColours(f);
+  return { '--f0': fill, '--f1': edge } as CSSProperties;
 };
 export const Tack = () => <img className="qb-tack" src="img/factions/tack.webp" alt="" aria-hidden="true" draggable={false} />;
 

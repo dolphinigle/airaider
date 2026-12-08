@@ -26,7 +26,7 @@ export const Briefing = forwardRef<BriefingHandle, { s: GameState; q: Quest; squ
   const [stage, setStage] = useState<Stage | null>(null), [ready, setReady] = useState(false), [sent, setSent] = useState(false), [going, setGoing] = useState(false);
   const shown = useRef<string[]>([]), live = useRef(true), sending = useRef<{ skip: () => void } | null>(null), setUp = useRef<Stage | null>(null);
   const box = useRef<HTMLSpanElement>(null), tags = useRef<Record<string, HTMLSpanElement | null>>({});
-  const mercs = squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m);
+  const mercs = squad.map(id => s.roster.mercs.find(m => m.id === id) ?? s.roster.thralls.find(m => m.id === id)).filter((m): m is Merc => !!m);
   useEffect(() => { live.current = true; return () => { live.current = false; }; }, []); // StrictMode mounts twice
 
   // the place, the prize and the foes, once the canvas is up

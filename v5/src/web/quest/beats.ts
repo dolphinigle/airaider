@@ -24,7 +24,7 @@ import type { SoundName } from '../stage/sound';
 /** D-1103 point 954, the designer: "when mercs say something in quests pls add their 'grunts' to it", "the sound effects": a quest line's
  *  face sound (voice.ts): setting out plain, before a node serious, after it pleased. */
 const SAY_VOICE: Record<'intro' | 'before' | 'after', string> = { intro: 'base', before: 'angry', after: 'happy' };
-import { KIND_ICON, foeCasts, goodIcon, goodImg } from '../look';
+import { KIND_ICON, foeCasts, goodIcon, goodImg, squadUnit } from '../look';
 
 /** A piece of loot as the bag and the loot show draw it: its words, its icon, its rarity colour (RARITY_COLOR), its tier. */
 export interface LootPiece { label: string; icon: string; good?: string; rc: string; tier: number; gold?: number } // good: a goods drop's good (drawn as its picture, D-1103 point 632)
@@ -148,7 +148,7 @@ export function questAssets(s: GameState): { location: Location; rooms: string[]
   return { location: questLocation(q), rooms, curios, hoard, hold: holdRoomSpecs(s, q), mercs: run.squad.flatMap(id => { const m = mercOf(s, id), sh = m && mercSheetOf(m); return sh ? [sh] : []; }), foe: q.foeType };
 }
 
-const mercOf = (s: GameState, id: string): Merc | undefined => s.roster.mercs.find(m => m.id === id);
+const mercOf = (s: GameState, id: string): Merc | undefined => squadUnit(s, id); // point 1247: a thrall in the squad too
 const round = (n: number): number => Math.round(n);
 const shown = (n: number): number | undefined => (Math.round(n) >= 1 ? Math.round(n) : undefined);
 

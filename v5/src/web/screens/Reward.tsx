@@ -12,7 +12,7 @@ import { starNum } from '../icons';
 
 /** A box's contents in words, one line each (its tip; the reveal popup shows them big). */
 const boxLines = (b: Lootbox): string[] => [...b.contents.map(dropLabel), ...(b.gold ? [`${b.gold} gold`] : [])];
-import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon, pct, unitById } from '../look';
+import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon, pct, squadUnit, unitById } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { ChoiceBtn } from '../ui';
 import { Rest } from './parts';
@@ -105,7 +105,7 @@ function WalkHome({ s }: { s: GameState }) {
   // D-1103 point 887: a raid fought at home has no walk back: a short home line (the text reward prints the same)
   if (atHome(run.quest)) return <div className="rw-walkhome"><p className="note rw-where" data-testid="home-where">🏠 {HOME_BACK}</p></div>;
   if (!r || base == null) return null;
-  const mercs = run.squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m);
+  const mercs = run.squad.map(id => squadUnit(s, id)).filter((m): m is Merc => !!m);
   return (
     <div className="rw-walkhome">
       <MapBand s={s} cells={[base, r.place.cell]} range={homeRange} homeLabels={false} testid="walk-home"
@@ -140,7 +140,7 @@ export function Reward({ s, cs, send }: ScreenProps) {
       <SkillXpBlock s={s} only={run.squad} rule={QUEST_XP_RULE} /> {/* D-1020 */}
       {/* each living merc's short comment (the designer, 2026-11-09): the run call's line, else the stock line */}
       {(() => {
-        const notes = run.squad.map(id => s.roster.mercs.find(x => x.id === id)).filter((m): m is Merc => !!m).map(m => ({ m, n: levelNote(s, m) }));
+        const notes = run.squad.map(id => squadUnit(s, id)).filter((m): m is Merc => !!m).map(m => ({ m, n: levelNote(s, m) }));
         const ready = notes.filter(x => x.n.state === 'ready'), held = notes.filter(x => x.n.state === 'held');
         return ready.length + held.length > 0 && (
           <div className="rw-lvsum" data-testid="lvl-summary" role="status">

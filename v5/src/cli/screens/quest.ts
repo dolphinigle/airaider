@@ -2,7 +2,7 @@
 
 import type { Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
-import { P, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardBudget, rewardText, rareDrops, starText, targetingOpen, ticketShown, stallFamilies, stallGoods, stallUnit, stockView, placeTier, marketClosed, isHalt, projectDims, placeBonus, holderOf, takeOffPreview, traitWants, homecoming, homeCardText, recapText, squadPower, targetPower, worldView, lockedPlaces, weeksLeft, eliteLine, questRoute, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, BATTLE_ITEM, modChips, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
+import { P, boardMix, mediumOpen, mixText, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardBudget, rewardText, rareDrops, starText, targetingOpen, ticketShown, stallFamilies, stallGoods, stallUnit, stockView, placeTier, marketClosed, isHalt, projectDims, placeBonus, holderOf, takeOffPreview, traitWants, homecoming, homeCardText, recapText, squadPower, targetPower, worldView, lockedPlaces, weeksLeft, eliteLine, questRoute, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, BATTLE_ITEM, modChips, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
 import { mercLine, skillXpLines, unitName, type Render } from './common';
 import { foeText, makeFoes, HAZARD_WORD, hazardText, placeText, roomName, atHome, HOME_LINE, HOME_BACK } from '../../engine/index';
 import { threatLine } from '../../engine/events';
@@ -128,6 +128,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     if (sel && itemSlots(sel) && ms.length) out.push(...packView(s, sel)); // D-0993: the pack, merc by merc, with each item's odds
     const step = nextSquadStep(s);
     if (step) out.push(`Next squad size: ${step.size} ${step.line}`); // the easy squad's step (D-1105: medium and harder cards always take 3)
+    if (mediumOpen(s)) out.push(`War Room deals (next week): ${mixText(s, boardMix(s))} (pick on its card: bm<n>)`); // D-1103 point 1244
     if (targetingOpen(s)) out.push(`War Room target (next week): ${s.quest.target.kinds.join(', ') || 'none'}`);
     out.push('Squad picker:', ...s.roster.mercs.map((m, i) => `${mercLine(s, m, i + 1)}${sel && chipText(s, m, sel) ? `\n     on ${sel.title}: ${chipText(s, m, sel)}` : ''}`)); // D-0561 item 9: the matchup chips
     return out;

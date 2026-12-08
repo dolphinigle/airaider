@@ -67,7 +67,7 @@ export const BATTLE_ITEMS: BattleItemDef[] = [
   // T2: reactive
   { id: 'map', name: 'Map', tier: 2, who: 'any', goods: ['parchment'], unlock: 'Map', effect: 'map', text: '+100% chance on every check the squad takes (one Map a quest)' },
   { id: 'draught', name: 'Healing draught', tier: 2, who: 'any', goods: ['potion'], unlock: 'Healing draught', effect: 'draught', text: 'once a quest, below 50% HP, heals 30% of its max HP' },
-  { id: 'salts', name: 'Smelling salts', tier: 2, who: 'any', goods: ['salt'], unlock: 'Smelling salts', effect: 'salts', text: 'once a quest, when it goes down, it stands up at 15% HP with no injury' },
+  { id: 'salts', name: 'Smelling salts', tier: 2, who: 'any', goods: ['salt'], unlock: 'Smelling salts', effect: 'salts', text: 'once a quest, when it goes down, it stands up at 10% HP with no injury' },
   // T3: three counters a class (Enemy Mods section 4): Melee coatings, Spirit charms, Magic ward scrolls, Ranged bombs
   coating('venom', 'Coating: Venom', 'Vampiric', 'foes cannot drink life (Vampiric)'),
   coating('corrosive', 'Coating: Corrosive', 'Thorns', 'no thorns (Thorns)'),

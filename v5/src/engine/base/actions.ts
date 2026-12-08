@@ -24,7 +24,7 @@ import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, lessonsFor
 import { accessLock, accessView, goodAccess, holdNobody, setGoodAccess, goodLevel, hasAccess, healFeeText, levelCap, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
 import { figText, toggleCap, toggleLevel, toggleText } from './wp';
 import { workBlock, workFits } from './manpower';
-import { LIFT_NODE, PORTIONS_NAME, PRISON, buildTier as nodeBuildTier, isDread, itemDrawShare, itemPoints, placeBuyName } from './tree';
+import { LIFT_NODE, PORTIONS_NAME, PRISON, TOGGLE_LIFT, buildTier as nodeBuildTier, isDread, itemDrawShare, itemPoints, placeBuyName } from './tree';
 import { NEED_BUILDING, needName } from '../data';
 import { buildingWp, staffOf, workerWp, wpCtx } from './wp';
 import { AUTO_NEXT, autoFloor, autoKeyOn, autoLevel, autoNodeReady, autoOn, autoPrio, boostMods, lastGood, skipWords, startTiles, tileGood, tileKeys, tileLabel, tilePrice, tileRecipe } from './tiles';
@@ -765,6 +765,10 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
         for (let i = 0; i < P.base.housing.beds; i++) b.rooms.push({ variant: b.rooms.length % 4, occupant: null });
       }
       if (n.kind === 'toggle') b.toggles[n.id] = true;
+      // D-1103 point 1246 (the designer: "when you buy fine supplies it should automatically increase the toggle consjuption to the new max"):
+      // a supplies upgrade raises every switched-on-able good's bar to its step; a good switched on later starts at the bar's top
+      if (n.id === TOGGLE_LIFT(n.tier)) for (const x of treeOf(b.name)) if (x.kind === 'toggle' && !x.item && x.tier < n.tier) (b.toggleLevels ??= {})[x.id] = n.tier;
+      if (n.kind === 'toggle' && !n.item) { const cap = toggleCap(activeNodes(s, b)); if (cap > n.tier) (b.toggleLevels ??= {})[n.id] = cap; }
       if (n.id === PLACE_NODE) jobsOf(b.name).forEach((j, k) => { if (j.kind === 'worker') b.jobs[k]!.slots += baseSlots(b.name, k); }); // D-1016: the worker place
       if (n.id === BEDS_NODE) jobsOf(b.name).forEach((j, k) => { if (j.kind === 'patient') b.jobs[k]!.slots += baseSlots(b.name, k); }); // D-0799: the first bed
       tally(s, 'upgrade');

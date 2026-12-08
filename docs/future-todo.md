@@ -609,6 +609,8 @@ The designer, verbatim: "note for final version: room images are kinda too simil
 - The Farm is drawn as an indoor room; it should read as outdoors (fields, open sky or a yard), as should any other open-air building.
 - Not now: today's room art stands for the prototype.
 
+**More varied, and the kind reads at a glance** (2026-12-08, D-1103 point 1243). The designer, verbatim: "add to the building redraw todo to make it so the buildings are more varied, and in particular, easier to tell the prestige buidlings, production, etc." So the redraw also gives each kind of building its own look, one family per kind: Prestige buildings, production buildings and the rest (the company's rooms such as the War Room or the Dormitory). A player tells a room's kind from its picture alone, before reading its name. The tier ladder (FT-055) still applies inside each family.
+
 ## FT-068 — The real game's architecture: the game, the AI server and the content scripts
 
 **Status:** the [v6 architecture decision](decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) sets the boundaries for the vertical slice. **Reported:** 2026-12-03

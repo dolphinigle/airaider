@@ -189,3 +189,12 @@
 .bs-skip { display: flex; align-items: center; gap: var(--s2); margin-top: var(--s2); }
 .bs-skipk { position: relative; display: inline-flex; }
 .bs-skipx { position: absolute; right: -4px; bottom: -4px; font-size: 14px; }
+
+/* D-1103 point 1244: the War Room's Quests dealt, one button a mix, a letter chip a card */
+.bs-mixes { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.bs-mix { display: inline-flex; align-items: center; gap: 3px; padding: 6px 8px; border: 2px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink); cursor: pointer; font-size: 15px; }
+.bs-mix.on { border-color: var(--gold); box-shadow: 0 0 0 2px color-mix(in srgb, var(--gold) 40%, transparent); }
+.bs-mix.locked { opacity: 0.55; cursor: default; }
+.bs-mix:disabled:not(.locked):not(.on) { cursor: default; }
+.bs-mixc { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 5px; font-weight: 700; font-size: 13px; color: #111; }
+.bs-mixc.e { background: #7cc576; } .bs-mixc.m { background: #e8c15a; } .bs-mixc.h { background: #e07a5a; } .bs-mixc.n { background: #b48ce0; }

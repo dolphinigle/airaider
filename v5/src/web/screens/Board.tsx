@@ -38,7 +38,7 @@ import { SkillIcon } from '../SkillIcon';
 import { PosterWindow } from '../present/PosterWindow';
 import { Briefing, type BriefingHandle } from '../present/Briefing';
 import { MapBand, toPx, useWidth, type Clear, type PinSpec, type View, type WalkSpec } from './Map';
-import { Coin, FactionRibbon, Loot, Seat, Skull, Tack } from './boardBits';
+import { Coin, FactionRibbon, Loot, Seat, Skull, Tack, factionPaper } from './boardBits';
 import { FetchStrip, FetchTab, FETCH_HANDLED, fetchQuests } from './Fetch';
 
 type Send = ScreenProps['send'];
@@ -77,7 +77,8 @@ export function jobText(s: GameState, id: string): string {
 
 /** The squad an estimate is shown for: the engine's shownSquad, the same squad the text UI's board odds rate. */
 const squadFor = (s: GameState, q: Quest): string[] => shownSquad(s, q);
-const mercOf = (s: GameState, id: string): Merc | undefined => s.roster.mercs.find(m => m.id === id);
+/** A squad unit: a merc, or a thrall (D-1103 point 1124: thralls quest too; point 1247: the seats and the walk find them). */
+const mercOf = (s: GameState, id: string): Merc | undefined => s.roster.mercs.find(m => m.id === id) ?? s.roster.thralls.find(m => m.id === id);
 const first = (s: GameState, ids: string[]): string => ids.map(id => mercOf(s, id)?.name.split(' ')[0]).filter(Boolean).join(', ');
 
 /** A drop in words for a tip: goods with their icon, an Unknown with its kind icon and its leans (D-0466, ticketShown). */
@@ -301,19 +302,20 @@ function Poster({ s, q, n, picked, c, send, wide, brief, hot, mine, onOpen }: { 
     <Reward q={q} gold={questGold(q)} />
   </>;
   const cls = `qb-poster${fac ? ' fac' : ''}${picked ? ' sel' : ''}${wide ? ' wide' : ''}${brief ? ' brief' : ''}${q.targeted ? ' targeted' : ''}${q.difficulty === 'nightmare' ? ' nightmare' : ''}${est.win < 0.4 ? ' deadly' : ''}`;
+  const paper = factionPaper(fd); // point 1245: the faction's colours on its poster
   const on = hot ? { onMouseEnter: () => hot(q.id), onMouseLeave: () => hot(null), onFocus: () => hot(q.id), onBlur: () => hot(null) } : {};
   const ribbon = mine ? <span className="qb-mine" data-testid="poster-mine" aria-hidden="true">✔ Your pick</span> : null; // D-1103 point 960: the overview marks the quest being planned
-  if (onOpen) return <button type="button" className={`${cls}${mine ? ' mine' : ''}`} data-testid="poster" data-diff={q.difficulty} data-qid={q.id} onClick={onOpen} aria-label={`${q.title}: back to its squad`} {...on}>{ribbon}{body}</button>;
+  if (onOpen) return <button type="button" className={`${cls}${mine ? ' mine' : ''}`} data-testid="poster" data-diff={q.difficulty} data-qid={q.id} style={paper} onClick={onOpen} aria-label={`${q.title}: back to its squad`} {...on}>{ribbon}{body}</button>;
   return c && !picked
-    ? <button type="button" className={`${cls}${mine ? ' mine' : ''}`} data-testid="poster" data-diff={q.difficulty} data-qid={q.id} onClick={() => send(c)} aria-label={`${q.title}: ${c.label}`} {...on}>{ribbon}{body}</button>
-    : <div className={cls} data-testid="poster" data-diff={q.difficulty} data-qid={q.id} aria-current={picked || undefined} {...on}>{body}</div>;
+    ? <button type="button" className={`${cls}${mine ? ' mine' : ''}`} data-testid="poster" data-diff={q.difficulty} data-qid={q.id} style={paper} onClick={() => send(c)} aria-label={`${q.title}: ${c.label}`} {...on}>{ribbon}{body}</button>
+    : <div className={cls} data-testid="poster" data-diff={q.difficulty} data-qid={q.id} style={paper} aria-current={picked || undefined} {...on}>{body}</div>;
 }
 
 /** A shrunk poster while another quest is picked: its skulls, title, gold and loot, and its win seal; a press picks it. */
 function QuestTab({ s, q, n, c, send, hot }: { s: GameState; q: Quest; n: number; c?: Choice; send: Send; hot: (id: string | null) => void }) {
   const sq = squadFor(s, q), est = estimateQuest(s, q, sq, undefined, packOf(s, q)), gate = gateChance(s, q, sq);
   return (
-    <button type="button" className="qb-qtab" data-testid="quest-tab" data-diff={q.difficulty} data-qid={q.id} disabled={!c} onClick={() => c && send(c)}
+    <button type="button" className={`qb-qtab${q.faction && factionOf(q.faction) ? ' fac' : ''}`} style={factionPaper(q.faction)} data-testid="quest-tab" data-diff={q.difficulty} data-qid={q.id} disabled={!c} onClick={() => c && send(c)}
       onMouseEnter={() => hot(q.id)} onMouseLeave={() => hot(null)} onFocus={() => hot(q.id)} onBlur={() => hot(null)} {...tip([q.title, c?.label ?? 'not enough mercs free'], { named: true })}>
       <span className="qb-qpips"><DiffPill q={q} /></span>
       <span className="qb-qtitle"><b className="qb-pinno" aria-label={`pin ${n}`}>{n}</b> {q.title}</span>
@@ -584,7 +586,7 @@ export function Board({ s, cs, send }: ScreenProps) {
   useLayoutEffect(() => { live.current.on = true; return () => { live.current.on = false; }; }, []);
   const onSend = (): void => {
     if (!sel) return;
-    const mercs = plan.squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m), to = cells[sel.id];
+    const mercs = plan.squad.map(id => mercOf(s, id)).filter((m): m is Merc => !!m), to = cells[sel.id];
     if (base != null && to != null && mercs.length) setWalk({ key: `${sel.id}:${Date.now()}`, from: base, to, mercs, ms: WALK_MS, label: `${first(s, plan.squad)} walking to ${questRoute(s, sel)?.place.name ?? sel.title}` });
     const go = (): void => { const c = live.current.on ? byId(live.current.cs, 'ok') : undefined; if (c) send(c); };
     // D-1150: on a desktop screen the board fits the window (the walk is in view); a phone scrolls the map's window into view if it is not

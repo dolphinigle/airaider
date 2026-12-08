@@ -22,7 +22,7 @@ import { memo, useEffect, useRef, useState, type CSSProperties, type MouseEvent 
 import type { Foe, GameState, Merc, Run as RunT } from '../../engine/types';
 import { BATTLE_ITEM, itemGlyph, typeLabel } from '../../engine/data';
 import { aiRequests, checkPreview, checkStakeText, choices, downCostText, dropWords, nextFight, placeText, restClear } from '../../engine/index';
-import { SKILL_ICON, byId, cap, mercImg, pct } from '../look';
+import { SKILL_ICON, byId, cap, mercImg, pct, squadUnit } from '../look';
 import { GoodOr } from '../GoodIcon';
 import { Face } from '../ui';
 import { CountUp, Drawer, Gauge, IconBtn, NodeChip, Ring, Tabs, tip, useUnitCard, type ChipState } from '../kit';
@@ -62,7 +62,7 @@ const Odds = memo(function Odds({ s }: { s: GameState }) {
 
 /** The path bar: one stop a node (done, failed, here, ahead), the squad's face over the stop it stands on, the reward check's prize over its stop (struck out once lost), the hoard at the end. */
 const PathBar = memo(function PathBar({ s, run, at, ended, lost }: { s: GameState; run: RunT; at: number; ended: boolean; lost: boolean }) {
-  const q = run.quest, preview = checkPreview(s, q, run.squad), front = s.roster.mercs.find(m => m.id === run.squad[0]);
+  const q = run.quest, preview = checkPreview(s, q, run.squad), front = squadUnit(s, run.squad[0]);
   const played = ended ? run.at : at, here = ended ? Math.max(0, run.at - 1) : at;
   const fightsPlayed = q.nodes.slice(0, played).filter(n => n.kind === 'fight').length;
   const lostFight = run.fightsWon < fightsPlayed ? q.nodes.slice(0, played).map(n => n.kind).lastIndexOf('fight') : -1;
@@ -182,7 +182,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
     for (const a of fxRef.current?.getAnimations({ subtree: true }) ?? []) { if (paused || carded) a.pause(); else a.play(); }
   }, [paused, carded]);
   useEffect(() => { try { localStorage.setItem(GFX, quality); } catch { /* storage off */ } }, [quality]);
-  useEffect(() => { preloadVoices(squad.map(id => first.current.roster.mercs.find(m => m.id === id))); }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { preloadVoices(squad.map(id => squadUnit(first.current, id))); }, []); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { // the space bar pauses; Enter answers the click before a fight or a claim
     const key = (e: KeyboardEvent): void => {
       if (e.repeat || foeOpen.current || (e.target as HTMLElement | null)?.closest('input, textarea, select, [contenteditable]')) return;
@@ -256,10 +256,10 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
       if (squadSet.has(d.actor) && !squadSet.has(d.target) && d.dmg) setMeter(m => ({ ...m, [d.actor!]: (m[d.actor!] ?? 0) + d.dmg! }));
       const w = d.key != null ? words.current[d.key] : undefined;
       if (d.index === 0 && w) popAt(d.target, w, 'word');
-      if (d.index === 0 && squadSet.has(d.target) && Math.random() < 0.5) speak(first.current.roster.mercs.find(m => m.id === d.target), 'hurt', true);
-      else if (d.index === 0 && squadSet.has(d.actor) && Math.random() < 0.3) speak(first.current.roster.mercs.find(m => m.id === d.actor), 'attack');
+      if (d.index === 0 && squadSet.has(d.target) && Math.random() < 0.5) speak(squadUnit(first.current, d.target), 'hurt', true);
+      else if (d.index === 0 && squadSet.has(d.actor) && Math.random() < 0.3) speak(squadUnit(first.current, d.actor), 'attack');
     } else if (name === 'kill' && d.target && d.actor && squadSet.has(d.actor) && !squadSet.has(d.target)) credit(d.target, d.actor);
-    else if (name === 'say' && d.actor && squadSet.has(d.actor)) speak(first.current.roster.mercs.find(m => m.id === d.actor), (d.voice ?? 'base') as VoiceKey, true); // point 954: a line's grunt
+    else if (name === 'say' && d.actor && squadSet.has(d.actor)) speak(squadUnit(first.current, d.actor), (d.voice ?? 'base') as VoiceKey, true); // point 954: a line's grunt
     else if (name === 'check-roll') setRoll('go');
     else if (name === 'check-result') setRoll('done');
   };
@@ -416,7 +416,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
   const q = run.quest;
   const speeds = ([1, 2, 4] as const).map(n => ({ key: String(n), label: `${n}×`, tip: [`Speed ${n}×`] }));
   const gfx = (['low', 'medium', 'high'] as const).map(k => ({ key: k, label: cap(k), tip: ['Graphics', k === 'low' ? 'for integrated graphics' : k === 'high' ? 'full resolution, every particle' : 'the default'] }));
-  const mercs = squad.map(id => view.roster.mercs.find(m => m.id === id) ?? first.current.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m);
+  const mercs = squad.map(id => squadUnit(view, id) ?? squadUnit(first.current, id)).filter((m): m is Merc => !!m);
   const top = Math.max(1, ...Object.values(meter));
   const about = [q.title, `${cap(q.difficulty)} · level ${q.level} · ${q.foeType}`, q.place ? placeText(q) : null, q.weak ? `weak to ${typeLabel(q.weak)}, resists ${typeLabel(q.resist)}` : null];
   const cutMerc = cut ? mercs.find(m => m.id === cut.actor) : undefined;

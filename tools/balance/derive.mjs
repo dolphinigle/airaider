@@ -1531,11 +1531,11 @@ function deriveOnce(C) {
     const value = F.value.map(v => ({ step: v.step, wp: r2(embWp(v.level)), difficulty: v.difficulty, level: v.level }));
     const free = F.free.map(v => ({ step: v.step, L: v.level, upkeep: FREE * embWp(v.level) }));
     // D-1103 point 1239: the decay is one curve of favour (straight lines between points, held past the last): at each value step (40 / 160
-    // / 640) the value lane's WP + the free lane's upkeep at the highest free step reached, over favourWp, whole favour (point 1231); 10 (none)
-    // and 1000 (100) the designer's ("your proposal is ok but for 1000 should be 100"; "we want decay rate at 40 to be maintained"). The gift
+    // / 640) the value lane's WP + the free lane's upkeep at the highest free step reached, over favourWp, whole favour (point 1231); 20 (none; D-1103 point 1248: "20 should be the new threshold for decays,
+    // no decay at 20 or lower", was 10) and 1000 (100) the designer's ("your proposal is ok but for 1000 should be 100"; "we want decay rate at 40 to be maintained"). The gift
     // lane fills by the decay's worth less that upkeep (factions/index.ts giftRate), so the two match at every favour
     const upkeepAt = step => free.filter(x => x.step <= step).at(-1)?.upkeep ?? 0;
-    const curve = [[10, 0], ...value.map(v => [v.step, Math.round((v.wp + upkeepAt(v.step)) / F.favourWp + 1e-9)]), [1000, 100]];
+    const curve = [[20, 0], ...value.map(v => [v.step, Math.round((v.wp + upkeepAt(v.step)) / F.favourWp + 1e-9)]), [1000, 100]];
     const along = fav => { if (fav < curve[0][0]) return 0; for (let i = 1; i < curve.length; i++) { const [x0, y0] = curve[i - 1], [x1, y1] = curve[i]; if (fav <= x1) return y0 + ((y1 - y0) * (fav - x0)) / (x1 - x0); } return curve.at(-1)[1]; };
     const decay = F.ladder.map(along); // the curve read at each ladder step (the table)
     const workers = F.ladder.map((step, i) => { const L = [...value, ...free.map(f => ({ step: f.step, level: f.L }))].filter(x => x.step <= step).reduce((a, x) => Math.max(a, x.level), 0);
