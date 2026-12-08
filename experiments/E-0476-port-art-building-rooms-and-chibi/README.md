@@ -2,10 +2,10 @@
 id: E-0476
 title: Port art: building, rooms and chibi
 date: 2026-12-08
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Does E-0471's pipeline, filled with a Port row and run on Batch at medium, give the new Prestige building a full set that matches the Armory's files one for one?
-verdict:                  # one line, filled in when done: the answer
+verdict: Yes: one pass on Batch at medium gave the Port's top-view sheet, 12 room views and 6 chibi icons, all passing Haiku's check (7-8/10), $0.0612, no re-roll
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -24,8 +24,19 @@ D-1103 point 1268 adds the Port (Shipwright, Crafting; ground floor or undergrou
 
 ## Result
 
-(running)
+One pass, no re-roll, $0.0612 in all (cost.json): the building sheet and both room sheets in one batch ($0.0483), the chibi sheet in a second (it takes the T6 room view as its reference, $0.0129).
+
+Haiku's check (check.py, out-check.json), all pass:
+
+| set | quality | reads as a dock | note |
+|---|---|---|---|
+| building (4 top-view tiles) | 7 | 8 | slivers of props peek over the bottom seam of T1/T2; quay clutter shifts a little between tiers |
+| room above (6) | 8 | 7 | Armory's framing and layout; reads as a boatyard, the boat is a rowboat |
+| room below (6) | 8 | - | none |
+| chibi (6) | 8 | 7 | T1 and T2 the closest pair; the boat is small at icon size |
+
+Files: v5/public/img/buildings/port-t1..t4.jpg (committed); /home/irvan/airaider-assets/hold/rooms/port-{above,below}-t1..t6.webp and hold/chibi/port-t1..t6.webp (the folders' `img/hold` link).
 
 ## Verdict
 
-(running)
+Yes. E-0471's pipeline with one new row gives a new building its full set in one pass for about $0.06, as it did for the Armory. The building sheet's seam slivers are small enough to leave; a re-roll is the designer's pick.

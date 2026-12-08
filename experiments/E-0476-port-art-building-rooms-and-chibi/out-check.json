@@ -1,0 +1,58 @@
+{
+ "building": {
+  "reads_as_a_dock": 8,
+  "legible_at_game_size": 8,
+  "same_art_style_as_reference": 8,
+  "same_framing_and_view_as_reference": 8,
+  "same_layout_every_tier": 7,
+  "tiers_step_up_distinct": 8,
+  "any_text_letters_or_numbers_in_art": false,
+  "any_people_or_animals": false,
+  "anything_broken_or_cut_badly": "Small object slivers peek over the bottom edge of T1 and T2 at the seam; otherwise none",
+  "quality": 7,
+  "notes": "Clear top-down dock: water channel, quay, boats, crane, crates, workbench, and a tier-by-tier build-up from bare to gold and teal. Sails are cream in T1-T3 and teal only in T4; T3's awning is blue and white, not sea green. Room footprint, walls, and bottom gate match the reference, but the quay and clutter shift a bit between tiers.",
+  "fail": false
+ },
+ "room-above": {
+  "reads_as_a_dock": 7,
+  "legible_at_game_size": 7,
+  "same_art_style_as_reference": 9,
+  "same_framing_and_view_as_reference": 9,
+  "same_layout_every_tier": 9,
+  "tiers_step_up_distinct": 8,
+  "any_text_letters_or_numbers_in_art": false,
+  "any_people_or_animals": false,
+  "anything_broken_or_cut_badly": "none",
+  "quality": 8,
+  "notes": "Same side-on framing, painterly style and fixed layout (crane left, boat in channel, wheel and anchor right) as the Armory. Tiers run from log cabin to teal magic hall. Reads as a boatyard more than a ship build: the boat is a small rowboat, not a hull under construction. Small props like the crane and barrels are clear at thumbnail size.",
+  "fail": false
+ },
+ "room-below": {
+  "reads_as_a_dock": 7,
+  "legible_at_game_size": 8,
+  "same_art_style_as_reference": 9,
+  "same_framing_and_view_as_reference": 8,
+  "same_layout_every_tier": 9,
+  "tiers_step_up_distinct": 8,
+  "any_text_letters_or_numbers_in_art": false,
+  "any_people_or_animals": false,
+  "anything_broken_or_cut_badly": "none obvious",
+  "quality": 8,
+  "notes": "Same side-view framing, layout and lighting-tier progression as the Armory set: wood/dim, warm plaster, grey stone, dark wood with arches, gold marble, ice-blue magic. Ship, crane, quay, gangplank, barrels and wheel are all readable. The water channel is a thin strip, so it reads more as a ship in a hall than an active dock. T2 and T3 are the closest pair.",
+  "fail": false
+ },
+ "chibi": {
+  "reads_as_a_dock": 7,
+  "legible_at_game_size": 7,
+  "same_art_style_as_reference": 9,
+  "same_framing_and_view_as_reference": 8,
+  "same_layout_every_tier": 8,
+  "tiers_step_up_distinct": 8,
+  "any_text_letters_or_numbers_in_art": false,
+  "any_people_or_animals": false,
+  "anything_broken_or_cut_badly": "none",
+  "quality": 8,
+  "notes": "Front-on room view matches the Armory set. Ship, crane, barrels and helm stay in the same spot every tier. Tiers escalate from log walls to timber, stone, paneled wood with a rug, gold marble, and blue magic. T1 and T2 are the closest pair. The water channel and plank read as a dock, though the boat is small at icon size.",
+  "fail": false
+ }
+}

@@ -1,0 +1,78 @@
+[
+ {
+  "at": "2026-12-08T17:54:52.080Z",
+  "id": "building-port",
+  "batch": "batch_6b18347257488190b553d19f80f2053b",
+  "usage": {
+   "input_tokens": 457,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 457
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 896
+  },
+  "cost": 0.00773
+ },
+ {
+  "at": "2026-12-08T17:54:52.139Z",
+  "id": "room-port-above",
+  "batch": "batch_6b18347257488190b553d19f80f2053b",
+  "usage": {
+   "input_tokens": 986,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 986
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2182
+  },
+  "cost": 0.0204
+ },
+ {
+  "at": "2026-12-08T17:54:52.202Z",
+  "id": "room-port-below",
+  "batch": "batch_6b18347257488190b553d19f80f2053b",
+  "usage": {
+   "input_tokens": 906,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 906
+   },
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "image_tokens": 1196,
+    "text_tokens": 0
+   },
+   "total_tokens": 2102
+  },
+  "cost": 0.02021
+ },
+ {
+  "at": "2026-12-08T19:10:54.964Z",
+  "id": "chibi-port",
+  "batch": "batch_6b184475e6f48190866a4415a9b697cd",
+  "usage": {
+   "input_tokens": 2194,
+   "input_tokens_details": {
+    "image_tokens": 1512,
+    "text_tokens": 682
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2537
+  },
+  "cost": 0.0129
+ }
+]

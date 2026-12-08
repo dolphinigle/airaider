@@ -29,7 +29,13 @@
    ],
    "est": 0.012,
    "at": "2026-12-08T17:55:02.129Z",
-   "saved": false
+   "saved": true,
+   "status": "completed",
+   "result": {
+    "saved": 1,
+    "failed": 0,
+    "cost": 0.0129
+   }
   }
  ]
 }
