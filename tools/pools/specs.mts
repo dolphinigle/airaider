@@ -1,0 +1,295 @@
+// The pools of the samples SOP (docs/design/samples.md, sections 6-7; E-0478): one spec each. A spec gives its keys (read from the
+// game's data, so a new archetype, background or foe type is a new key with no edit here), the writer's system prompt, the user message
+// for one key, the size kept per key and the code checks. Every pool is v6 text (the designer, 2026-12-09: "remember we want this to be
+// v6 quality" / "it will be used in v6"): the offline game's own text and the AI's dealt examples.
+import { readFileSync } from 'node:fs';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
+const json = <T,>(p: string): T => JSON.parse(readFileSync(join(REPO, p), 'utf8')) as T;
+const DATA = 'v5/src/engine/data', OUT = 'v5/src/engine/data/pools';
+
+export interface Key { key: string; brief: string }
+export interface PoolSpec {
+  name: string; kind: 'short' | 'everyday' | 'long'; out: string;
+  size: number; over?: number; // kept per key; asked size × over (default 1.15)
+  keys: () => Key[];
+  system: string;
+  user: (k: Key, ask: number) => string;
+  words: [number, number]; chars: number; // per item, after cleaning (text pools)
+  spoken?: boolean; // the spoken-line filters (figures of speech, forms of address)
+  slots?: string[]; // every item must hold these
+  tags?: (key: string) => string[]; // items written "tag | item", filed under key/tag
+  explained?: boolean; // items written "item | why": the why is dropped
+  json?: boolean; // one JSON object per line
+  fields?: string[]; // a JSON row keeps these keys only
+  unwrap?: (key: string) => RegExp; // an item the writer wrapped (the good's name before it): the capture is kept
+  check?: (x: never, key: string) => boolean;
+}
+
+// ------------------------------------------------------------ the game's data the keys come from
+
+const FOES = json<{ types: { name: string; people: boolean; look: string }[] }>(`${DATA}/foes.json`).types;
+const LOOKS = json<Record<string, [string, string]>>(`${DATA}/foe-looks.json`);
+const lookKeys = (type: string): [string, [string, string]][] => Object.entries(LOOKS).filter(([k]) => k.startsWith(`${type.toLowerCase().replace(/ /g, '-')}--`));
+/** a foe type's fighters as the art draws them (no bosses; the elite's "of <clan>" dropped), or its bosses */
+const looksOf = (type: string, boss = false): string[] => [...new Set(lookKeys(type).filter(([k]) => k.endsWith('--boss') === boss).map(([, v]) => v[0].split(',')[0]!.replace(/ of [A-Z][\w'-]+$/, '')))];
+const bossGenders = (type: string): Set<string> => new Set(Object.entries(LOOKS).filter(([k]) => k.startsWith(`${type.toLowerCase().replace(/ /g, '-')}--`) && k.endsWith('--boss')).map(([, v]) => v[1]).filter(Boolean));
+const content = readFileSync(join(REPO, `${DATA}/content.ts`), 'utf8');
+const BACKGROUNDS = Object.keys(Function(`return ${/export const BACKGROUNDS[^=]*= (\{[\s\S]*?\n\});/.exec(content)![1]!.replace(/\/\/.*$/gm, '')}`)() as object);
+const FIGHT = Function(`return ${/export const FIGHT_STYLES[^=]*= (\{[\s\S]*?\n\});/.exec(content)![1]}`)() as Record<string, string[]>;
+const RELICS = Function(`return ${/export const RELIC_SUBTYPES[^=]*= (\{[\s\S]*?\n\});/.exec(content)![1]!.replace(/\/\/.*$/gm, '')}`)() as Record<string, string[]>;
+const GOODS = Object.values(json<{ quarters: { pools: Record<string, string[]> } }>(`${DATA}/ledger.json`).quarters.pools).flat();
+const LOCS = json<{ types: Record<string, unknown>; locations: { type: string; name: string }[] }>(`${DATA}/locations.json`);
+const ART = json<Record<string, unknown>>('v5/src/unitart/data/pools.json');
+const BOSS_WORDS = { any: ['Warden', 'Butcher', 'Brute', 'Glutton', 'Hunter', 'Tyrant', 'Jailer'], person: ['Captain', 'Hermit', 'Prophet', 'Saint', 'Smith', 'Fool', 'Shepherd'], man: ['King', 'Baron', 'Bishop', 'Knight'], woman: ['Widow', 'Hag', 'Matron', 'Queen'] };
+const TEMPERAMENTS = ['Defiant', 'Menacing', 'Shy', 'Devoted', 'Docile', 'Obsessive', 'Captured noble', 'Unruffled', 'Cheerful survivor', 'Charmer', 'Schemer', 'Enduring', 'Resigned', 'Earnest worker', 'Serene', 'Dramatic', 'Cold', 'Fearful', 'Resentful', 'Masochistic'];
+
+// ------------------------------------------------------------ the shared writing rules
+
+const SHIP = 'You write text that ships in a finished fantasy mercenary game: it is the game\'s own text when its AI is off, and the examples its AI writer is shown. Write to the standard of a well-edited commercial game: natural, clear and specific; every item usable exactly as it stands; nothing a player would find odd, forced, cheesy or embarrassing.';
+const SET = 'Every item differs from every other in its words and its idea: cover the whole range the brief gives instead of making variations on a few ideas, and vary how items open. Output only the items, one per line: no numbering, no headings, no blank lines, no comments before or after.';
+const SPEAK = 'These are spoken lines: what a real person would actually say out loud, in plain everyday words and short sentences (the bar is Animal Crossing dialogue). Every word means what it says, and things do only what they really do (a mule kicks, the wind is cold, a rope burns your hands). Nothing clever, quotable, poetic or wise-sounding. They speak to the leader as "you", or with no address at all, and name nobody.';
+const ART_RULES = 'The art rules (the game\'s unit art): every character is a grown adult with an adult build, a mature face and an adult manner, and is drawn hot but safe for work: attractive, confident, appealing; a deep neckline, a bare chest on a man or a thigh window is fine, but the cloth over the bust and the crotch is opaque and structural (a laced bodice, a vest over a shirt, a breastband, wrapped cloth), never sheer, thin, unlaced or open there. A skirt or a slit reaches no higher than mid-thigh, with shorts or leggings under a short skirt. No fetish gear. No readable writing on anything (tally marks or a plain brand mark instead). Catkin and wolfkin men may be furry anthros and dragonkin men scaled; women of those races are human-skinned with ears, tails or horns.';
+/** a crude double meaning in a name ("Frank Prick", "Cold Cock" in the E-0478 pilot) */
+const CRUDE = /\b(prick|cock|balls?|nuts?|screw|dick|wang|tits?|booty|ass|arse|bang|knob|willy|wiener|sack)\b/i;
+const TITLE = (x: string): boolean => !CRUDE.test(x) && x.split(/[ -]/).every(w => /^[A-Z]/.test(w) || ['of', 'the', 'and', 'in', 'on', 'from', 'to', 'a'].includes(w));
+const LOWER = (x: string): boolean => /^[a-z]/.test(x);
+const GENDERED = /\b(maiden|boy|girl|lad|lass|wife|widow|husband|mother|father|son|daughter)\b/i;
+const PRONOUN = /\b(I|me|my|mine|he|she|his|her|him|hers)\b/i;
+const lines = (ask: number, what: string): string => `Write ${ask} ${what}.`;
+
+// ------------------------------------------------------------ short items: 1000 a key (the designer: "for the short items make them 1000 instead for ultimate variety")
+
+const foeNames: PoolSpec = {
+  name: 'foe-names', kind: 'short', out: `${OUT}/foe-names.json`, size: 1000, over: 1.1,
+  keys: () => FOES.map(t => ({ key: t.name, brief: `Foe type: ${t.name}. ${t.people ? 'They are people' : 'They are creatures'}: ${t.look}. Its fighters, as the game draws them: ${looksOf(t.name).join(', ')}.` })),
+  system: [SHIP, 'Write names for one kind of foe the squad meets on a quest: what the mercenaries and the game call one foe of that kind, as "Bone Hound" for a skeletal dog, "Road Cutthroat" for a highway robber or "Ash Crawler" for a burrowing beetle. Each name is one to three words, singular, in Title Case: a kind of foe, never one person\'s own name. Plain fantasy-game names a player understands at once: familiar English words put together freshly; no invented words, no apostrophes. Cover the whole foe type: all of its creatures or people, their roles, sizes and ranks, their weapons, looks, habits and haunts.', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, 'foe names for this foe type')}`,
+  words: [1, 3], chars: 28, check: (x: string) => TITLE(x),
+};
+
+/** what a weapon field names, by class and style (ai/prompts/abilities.ts WEAPON) */
+const weaponWhat = (cls: string, style: string): string =>
+  style === 'Animal companion' ? 'the animal companion that fights beside them, as "grey hunting wolf" or "one-eyed war hawk"'
+    : style === 'Natural weapons' ? 'their own natural weapons (they are wolfkin, catfolk or dragonkin), as "hooked black claws" or "barbed tail and fangs"'
+      : style === 'Beast form' ? 'the beast form they change into to fight, as "shaggy cave-bear form" or "great grey wolf shape"'
+        : style === 'Unorthodox' ? `an odd, unexpected ${cls === 'Magic' ? 'focus for magic' : cls === 'Spirit' ? 'thing to call spirit power through' : cls === 'Ranged' ? 'missile weapon' : 'weapon'} that still works, as ${cls === 'Melee' ? '"iron frying pan" or "ship\'s anchor chain"' : cls === 'Ranged' ? '"sling of plaited hair" or "bag of loaded dice"' : '"cracked hand mirror" or "conductor\'s baton"'}`
+          : cls === 'Melee' ? 'the weapon they fight with, as "notched war axe"'
+            : cls === 'Ranged' ? 'the missile weapon they fight with, as "worn yew bow"'
+              : cls === 'Magic' ? 'the focus or weapon they cast through, as "rune-cut staff"' : 'what they call on or carry, as "old oak charm"';
+const weapons: PoolSpec = {
+  name: 'weapons', kind: 'short', out: `${OUT}/weapons.json`, size: 1000, over: 1.1,
+  keys: () => Object.entries(FIGHT).flatMap(([cls, styles]) => styles.map(s => ({ key: `${cls}: ${s}`, brief: `Class: ${cls}. Fighting style: ${s}. Each item names ${weaponWhat(cls, s)}.` }))),
+  system: [SHIP, 'Write the names of what a mercenary fights with, as the game shows it on their card: two to four words, all in lower case, a concrete thing a player can picture, with a material, a make, a mark of wear or an origin where it helps. Fits the fighting style given. Cover the real range of that style: every kind and size of weapon or focus it can use, every material and maker, every people of the world (northern, western, eastern and southern humans, elves, orcs, dragonkin, wolfkin, catfolk), new, old, plain, fine, battered or odd. Plain words; nothing magical in the name unless the style is magic or spirit.', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, 'items for this fighting style')}`,
+  words: [1, 5], chars: 38, check: (x: string) => LOWER(x),
+};
+
+/** the 29 moves in plain words (foes.json abilities: the game's rule text is for the code, not the writer) */
+const MOVES: Record<string, string> = {
+  'Attack': 'a plain hit on the foe in front', 'Heavy Attack': 'a slow, very heavy blow on the foe in front', 'Quick Attack': 'fast, light hits on the foe in front',
+  'Cleave': 'a blow that hits the foe in front and carries into the next', 'Slow Cleave': 'a slow, heavy blow through two foes in a row', 'Double Attack': 'hits the front two foes at once',
+  'Area Attack': 'hits every foe at once', 'Slow Area Attack': 'a slow, heavy blow on every foe at once', 'Stun': 'knocks the foe in front off its stride',
+  'Area Stun': 'knocks every foe off its stride', 'Weaken': 'leaves the foe in front weaker, so it hits softer', 'Area Weaken': 'leaves every foe weaker',
+  'Mark': 'marks the foe in front so the whole squad hits it harder', 'Guard': 'blocks part of the next hit it takes', 'Shield Wall': 'blocks a big part of the next hit it takes',
+  'Brace': 'braces to take the next hit lighter', 'Spikes': 'hurts whatever strikes it', 'Self Heal': 'heals itself as it fights', 'Heal': 'heals the most hurt ally as it fights',
+  'Ward': 'shields the ally in front from the next hit', 'Rally': 'spurs the other allies to act sooner', 'Inspire': 'makes every other ally hit harder',
+  'Empower': 'makes one ally hit harder', 'DoT': 'a hit that keeps hurting after it lands (poison, fire, bleeding)', 'Pure DoT': 'a light touch that does its harm over time',
+  'Slow Pure DoT': 'a slow, strong curse or poison that works over time', 'Area DoT': 'hurts every foe over time', 'Execute': 'hits harder the more hurt the foe is', 'Berserk': 'hits harder the more hurt the user is',
+};
+const MANNERS = ['humble', 'proud', 'cruel'];
+const moveNames: PoolSpec = {
+  name: 'move-names', kind: 'short', out: `${OUT}/move-names.json`, size: 300, over: 3.4, // written ~1000, the first 100 a manner kept (E-0478 pilot: the tail of a thousand names for one move turns odd); keeping all is a re-merge
+  keys: () => Object.entries(MOVES).map(([k, v]) => ({ key: k, brief: `The move: ${k}: ${v}.` })),
+  system: [SHIP, 'Write the names a mercenary gives their signature move, as shown on their card: two or three words in Title Case saying what it does, as a fantasy game names a skill ("Shield Bash", "Twin Fang", "Mending Light"). Three manners, a third each, mixed through the list: humble (a plain merc names it plainly, "Steady Swing"), proud (a proud merc names it grandly, "Crown Breaker") and cruel (a cruel merc names it menacingly, "Gut Opener"). Each name says what the move looks like or does: the motion, the part of the weapon or body used, where it lands, or what it leaves behind. Fits any weapon, element or fighting style that move could be done with, or names a common one. Words a player connects with fighting at once; no random nouns (places, weather, gems, food, trades) unless the motion clearly calls them up; no invented words, no apostrophes.', 'Write each line as the manner, a bar, the name, a bar, and in a few words what the move looks like: "humble | Steady Swing | an even, patient cut at the chest". The game keeps only the manner and the name; the description is there so every name means something.', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, 'names for this move, a third in each manner, each with what it looks like')}`,
+  words: [1, 4], chars: 30, tags: () => MANNERS, explained: true, check: (x: string) => TITLE(x),
+};
+
+/** what an epithet is earned for (engine/names/epithets.ts milestones): a skill mastered or held at 5★, or ten years' service */
+const SKILLS = ['Melee', 'Ranged', 'Magic', 'Spirit', 'Nature', 'Athletics', 'Cooking', 'Crafting', 'Tailoring', 'Mining', 'Artistry', 'Negotiation', 'Leadership', 'Intimidation', 'Lore', 'Smithing', 'Roguery', 'Animal Handling', 'Doctor', 'Alchemy', 'Survival'];
+const epithets: PoolSpec = {
+  name: 'epithets', kind: 'short', out: `${OUT}/epithets.json`, size: 1000, over: 1.1,
+  keys: () => [...SKILLS.map(k => ({ key: k, brief: `The deed: became one of the best in the company at ${SKILL_TASKS[k] ?? (k === 'Melee' ? 'fighting hand to hand' : k === 'Ranged' ? 'shooting and throwing: bows, crossbows, knives, firearms' : k === 'Magic' ? 'battle magic: fire, frost, lightning and dark spells' : 'spirit power: holy, nature, fae and animal spirits')}.` })),
+    { key: 'service', brief: 'The deed: served the company for ten years.' }],
+  system: [SHIP, 'Write nicknames a mercenary company gives one of its own for the deed given, said after the first name ("Bryn the Anvil", "Ada Two-Pots"): one to three words in Title Case, often starting with "the". The way soldiers really nickname each other: blunt, earthy, sometimes wry or teasing, sometimes a plain description, drawn from a deed, a habit, a look, a mishap or the tools of that skill. Each makes sense on its own, without its story, to a player who knows only the deed: "Two-Pots" on a cook, "Iron Knuckles" on a brawler. No bare object or animal that needs the story to make sense, no game words (skill names, levels). Never grand, mystical or edgy; no personal names; no invented words; no apostrophes except in a common word.', 'After each nickname write a bar and, in a few words, the story behind it, as "Two-Pots | carried two cook pots into a fight". The game keeps only the nickname; the story is there so every nickname has one.', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, 'nicknames for this deed, each with its story')}`,
+  words: [1, 3], chars: 24, explained: true, check: (x: string) => TITLE(x),
+};
+
+const trades: PoolSpec = {
+  name: 'trades', kind: 'short', out: `${OUT}/trades.json`, size: 1000, over: 1.15,
+  keys: () => BACKGROUNDS.map(b => ({ key: b, brief: `The background: ${b.toLowerCase()}.` })),
+  system: [SHIP, 'Write a mercenary\'s exact former trade, a specific kind of the background given, as the game shows it on their card: one to three words, all in lower case, as "squire", "pike sergeant" or "garrison cook" for a soldier. Real jobs, ranks, posts and specialities within that walk of life, from every kind of place, people and station in a fantasy world (city and village, army and guild, rich and poor, north, south, east and west); plain words a player knows; no invented words. Each fits a man or a woman (no maiden, boy, girl, lad, lass, wife or widow).', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, 'former trades within this background')}`,
+  words: [1, 3], chars: 30, check: (x: string) => LOWER(x) && !GENDERED.test(x),
+};
+
+const quartersUses: PoolSpec = {
+  name: 'quarters-uses', kind: 'short', out: `${OUT}/quarters-uses.json`, size: 1000, over: 1.1,
+  keys: () => GOODS.map(g => ({ key: g, brief: `The good: ${g}.` })),
+  system: [SHIP, 'A mercenary keeps a good in their room at the fort. Write why they want it or what they do with it: the game shows it in brackets after the good\'s name, so write only the words that go inside the brackets, as "for a woodcarving hobby" (iron tools) or "to remember a lost sister" (flowers): two to six plain words, all in lower case, never naming the good itself. Written about them, not in their voice and not naming them: no I, me, my, he, she, his or her. Plain and concrete: an actual use or a real reason, never a mood, an omen or a saying. Cover every kind of reason: hobbies and crafts, comforts and habits, vanity and looks, memories and keepsakes, faith and luck, plans and ambitions, small secrets, gifts for someone, the old trade.', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, 'reasons for keeping this good')}`,
+  words: [2, 7], chars: 42, unwrap: key => new RegExp(`^${key}\\s*\\((.*)\\)$`, 'i'), check: (x: string, key: string) => LOWER(x) && !PRONOUN.test(x) && !x.toLowerCase().includes(key.toLowerCase()),
+};
+
+const relicNames: PoolSpec = {
+  name: 'relic-names', kind: 'short', out: `${OUT}/relic-names.json`, size: 1000, over: 1.1,
+  keys: () => Object.entries(RELICS).flatMap(([t, subs]) => subs.map(s => ({ key: s, brief: `The relic: a ${s.toLowerCase()} (${t.toLowerCase()}).` }))),
+  system: [SHIP, 'A mercenary company finds old, notable things on its quests and keeps them as relics. Write relic names: two to four words in Title Case naming the thing as its kind, with its look, make, material, age or origin, as "Moth-Eaten Velvet Cape", "Dented Brass Lantern" or "Admiral\'s Sea Chest". Concrete, picturable things; no claims of power or magic (its effects are shown elsewhere); no invented words. Cover every people, station and age of a fantasy world, from humble to royal, new to ancient, fine to battered.', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, 'relic names of this kind')}`,
+  words: [2, 5], chars: 36, check: (x: string) => TITLE(x),
+};
+
+// ------------------------------------------------------------ everyday: 100 a key
+
+const bossNames: PoolSpec = {
+  name: 'boss-names', kind: 'everyday', out: `${OUT}/boss-names.json`, size: 100, over: 1.2,
+  keys: () => FOES.map(t => { const g = bossGenders(t.name); return { key: t.name, brief: `Foe type: ${t.name}. ${t.people ? 'They are people' : 'They are creatures'}: ${t.look}. Its bosses, as the game draws them: ${looksOf(t.name, true).join(', ')}.${g.size ? ` Bosses of this type are ${[...g].map(x => x === 'man' ? 'men' : 'women').join(' or ')}.` : ' Bosses of this type are beasts or things.'}` }; }),
+  system: [SHIP, 'Write the names of a quest\'s boss, the foe at the end of the quest, each built on one of the words given: the word with a fitting descriptor, two to four words in Title Case, as "Mire Warden", "Old Gristle the Butcher" or "Gravel Queen". The descriptor fits the foe type: its look, its haunt, a habit, a wound, a trophy, a nickname. Plain, picturable words a player reads at once; no invented words, no apostrophes except in a common word. Spread the words evenly.', 'Write each line as the word, a bar, then the name: "Warden | Mire Warden".', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\nThe words: ${bossWordsOf(k.key).join(', ')}.\n\n${lines(n, 'boss names for this foe type, about as many on each word')}`,
+  words: [1, 5], chars: 32, tags: key => bossWordsOf(key), check: (x: string) => TITLE(x),
+};
+function bossWordsOf(type: string): string[] {
+  const g = bossGenders(type);
+  return g.size ? [...BOSS_WORDS.any, ...BOSS_WORDS.person, ...(g.has('man') ? BOSS_WORDS.man : []), ...(g.has('woman') ? BOSS_WORDS.woman : [])] : BOSS_WORDS.any;
+}
+
+/** what a quest check of each skill asks (the curios of locations.json, in plain words) */
+const SKILL_TASKS: Record<string, string> = {
+  Nature: 'reading the land: safe plants and bad ones, the weather, a way through thick growth, an animal trail', Athletics: 'the body: climbing, jumping a gap, swimming, lifting or forcing something heavy, running',
+  Cooking: 'food: stretching rations, judging what is safe to eat, cooking a meal that wins someone over', Crafting: 'hands-on fixing: a jammed winch, a broken bridge plank, a cart wheel, a makeshift raft',
+  Tailoring: 'cloth and rope: mending a sail, a disguise, knotting a rope ladder, stitching torn gear', Mining: 'rock: a cave-in, a weak tunnel wall, a seam to break through, loose stone',
+  Artistry: 'performing: a song or a show to calm, charm or distract someone', Negotiation: 'talk and trade: a toll, a bribe, a deal, a price, a guard to talk round',
+  Leadership: 'leading: rallying scared people, giving orders in a crisis, keeping a crowd in hand', Intimidation: 'threat: scaring someone off, making someone talk, facing someone down',
+  Lore: 'old knowledge: old script, a seal, a puzzle of the old world, a ritual, a map', Smithing: 'metal: a rusted gate, a chain, a lock mechanism, a weapon rack, a broken hinge',
+  Roguery: 'stealth and tricks: a lock, a trap, sneaking past, a pocket, a hidden door', 'Animal Handling': 'animals: calming a beast, a pack mule, a guard dog, a spooked horse',
+  Doctor: 'healing: patching a wound, a fever, a poisoned bite, a sick villager', Alchemy: 'mixtures: an unknown potion, a poison, a reagent, a bubbling vat, a strange smell',
+  Survival: 'the wild: tracking, finding water, a shelter, a snare, a way through hard country',
+};
+const CHECK_PARTS: Record<string, string> = {
+  sure: 'said as they step up to it, sure of themselves (their odds are good): what they see and what they will do, how it goes not yet known',
+  unsure: 'said as they step up to it, unsure (their odds are poor): what they see and what they will do, how it goes not yet known',
+  pass: 'said right after they pulled it off',
+  fail: 'said right after they failed at it (they may be hurt, or the way stays shut)',
+};
+const checkLines: PoolSpec = {
+  name: 'check-lines', kind: 'everyday', out: `${OUT}/check-lines.json`, size: 100, over: 1.2,
+  keys: () => Object.entries(SKILL_TASKS).flatMap(([s, t]) => Object.entries(CHECK_PARTS).map(([p, d]) => ({ key: `${s}/${p}`, brief: `The skill: ${s}, for ${t}. The line: ${d}.` }))),
+  system: [SHIP, SPEAK, 'Write what a mercenary says on a quest when they take on a task that needs one skill: one bubble, two to ten words. Each line fits any task of that skill, so it calls the thing "this", "it", "that" or a general word, and covers the whole range of tasks given, each about as often. Vary the openings: at most a quarter of the lines start with "I".', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, 'lines')}`,
+  words: [2, 10], chars: 60, spoken: true,
+};
+
+const PLACE_PARTS: Record<string, string> = {
+  start: 'said as the squad sets out to the place or arrives at it, about the place or the job ahead',
+  win: 'said as the squad leaves the place after winning the quest',
+  retreat: 'said as the squad pulls out of the place, beaten back, the quest lost but everyone alive',
+};
+const placeLines: PoolSpec = {
+  name: 'place-lines', kind: 'everyday', out: `${OUT}/place-lines.json`, size: 100, over: 1.2,
+  keys: () => Object.keys(LOCS.types).flatMap(t => Object.entries(PLACE_PARTS).map(([p, d]) => ({ key: `${t}/${p}`, brief: `The kind of place: ${t}, such as ${LOCS.locations.filter(l => l.type === t).filter((_, i) => i % 4 === 0).slice(0, 8).map(l => l.name.replace(/^The /, 'the ')).join(', ')}. The line: ${d}.` }))),
+  system: [SHIP, SPEAK, 'Write what a mercenary says about a quest\'s place: one bubble, two to ten words. Each line fits any place of the kind given, so it names the place only by a general word ("these woods", "this place", "the ruins") and covers the whole range of such places, their look, smell, sound, cold or heat, and how the squad feels about them.', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, 'lines')}`,
+  words: [2, 10], chars: 60, spoken: true,
+};
+
+/** the paper's comment kinds (events/post.ts commentLine): one key each, slots where the line names a building or a region */
+const COMMENTS: Record<string, string> = {
+  'output-slow': 'the {building} will produce less this week (fewer of the goods it makes: food, timber, tools, cloth and the like; not money)', 'output-good': 'the {building} will produce more this week (more of the goods it makes: food, timber, tools, cloth and the like; not money)',
+  'drain-less': 'the company will use up less of one of its stores (food, drink, firewood or the like) this week', 'drain-more': 'the company will use up more of one of its stores (food, drink, firewood or the like) than usual this week',
+  'drain-double': 'the company will use up twice its usual amount of one of its stores (food, drink, firewood or the like) this week', free: 'one of the company\'s weekly costs is paid for this week',
+  'market-closed': 'the market is closed this week', 'quest-region-gold': 'quests in {region} pay more this week',
+  'quest-region-hard': 'quests in {region} are harder but pay better this week', 'quest-hard': 'every quest is harder this week',
+  winter: 'winter has come', 'give-goods': 'goods fell into the company\'s hands through someone else\'s bad luck',
+  'give-favour': 'the company gained a favour with someone who matters', 'give-other': 'the company gained new hands or something to sell',
+  bad: 'some other bad news for the company', good: 'some other good news for the company',
+};
+const paperComments: PoolSpec = {
+  name: 'paper-comments', kind: 'everyday', out: `${OUT}/paper-comments.json`, size: 100, over: 1.2,
+  keys: () => Object.entries(COMMENTS).map(([k, v]) => ({ key: k, brief: `The news: ${v}.${/\{(building|region)\}/.test(v) ? ` Every line uses ${/\{building\}/.test(v) ? '{building}' : '{region}'} exactly as written, where the name goes (the game fills it in).` : ''}` })),
+  system: [SHIP, SPEAK, 'The company\'s weekly paper prints each piece of news with one mercenary\'s comment under it. Write those comments: three to fourteen words, one or two short sentences, reacting to the news as a member of the company would: glad, worried, practical, grumbling, joking, planning.', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, 'comments on this news')}`,
+  words: [3, 14], chars: 90, spoken: true, check: (x: string, key: string) => !/\{(building|region)\}/.test(COMMENTS[key]!) || x.includes(/\{building\}/.test(COMMENTS[key]!) ? '{building}' : '{region}'),
+};
+
+const MOMENT_AT: Record<string, string> = { fort: 'around the fort', building: 'at the {building} (any workplace of the fort: a kitchen, a smithy, a farm, a library, a tavern…)', quest: 'on a quest, in the field' };
+const moments: PoolSpec = {
+  name: 'moments', kind: 'everyday', out: `${OUT}/moments.json`, size: 100, over: 1.2,
+  keys: () => ['good', 'bad'].flatMap(g => Object.entries(MOMENT_AT).map(([w, d]) => ({ key: `${g}/${w}`, brief: `A ${g} moment, ${d}.` }))),
+  system: [SHIP, 'The company\'s weekly paper prints the moment of the week: one plain sentence, ten to twenty words, in the past tense, telling what happened between two mercenaries, {a} and {b}, and where, {at}. Write it with {a}, {b} and {at} exactly as written; the game fills in the two first names and the place ("around the fort", "at the Kitchen", "on the quest \\"Rats in the cellar\\""). A small, real, specific happening between two people who live and work together: help, a laugh, a shared job, a kindness, a gift, a secret, a rivalry, an argument, a prank gone wrong, a slight, a misunderstanding. Plain, warm or wry, never grand; no names but {a} and {b}.', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, 'moment lines')}`,
+  words: [9, 24], chars: 150, slots: ['{a}', '{b}', '{at}'],
+};
+
+const relicLines: PoolSpec = {
+  name: 'relic-lines', kind: 'everyday', out: `${OUT}/relic-lines.json`, size: 100, over: 1.2,
+  keys: () => Object.entries(RELICS).flatMap(([t, subs]) => subs.map(s => ({ key: s, brief: `The relic: a ${s.toLowerCase()} (${t.toLowerCase()}).` }))),
+  system: [SHIP, 'A mercenary company finds old, notable things on its quests and keeps them as relics. Write the first sentence of a relic\'s card: what the piece is and how it looks, one plain sentence of eight to sixteen words, as "A heavy brass lantern, its glass cracked and its handle wrapped in old rope." Concrete and picturable: its make, material, wear, marks and age. It says nothing of what it does (the card says that after), and claims no power or magic.', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, 'first sentences for a relic of this kind')}`,
+  words: [6, 20], chars: 120,
+};
+
+// ------------------------------------------------------------ long examples: 100 a key, left open for the AI to play with
+
+const bios: PoolSpec = {
+  name: 'bios', kind: 'long', out: `${OUT}/bios.json`, size: 100, over: 1.2,
+  keys: () => BACKGROUNDS.map(b => ({ key: b, brief: `The background: ${b.toLowerCase()}.` })),
+  system: [SHIP, 'Write the bio on a mercenary\'s card: a short noun phrase that begins "A" or "An", eight to twenty words, rooted in their former trade and their life so far, as "A border guide who led caravans and smugglers through the marshes for a price." It fits anyone of the background given, of any people, man or woman: no race, no "he" or "she", no names (anyone else is a role: a mentor, a captain, a sister). These are examples the game\'s AI writer is shown to write its own, so each is a different take: vary the shape (a trade and a turn, a reputation, a mistake, a habit, a loss, a lucky break, an odd specialty, how they ended up a mercenary) and the opening words. Plain, specific and human: facts, not a punchline, a witty twist or a quotable turn; no grand or tragic clichés.', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, 'bios for this background')}`,
+  words: [7, 24], chars: 140, check: (x: string) => /^An? /.test(x) && !/\b(he|she|his|her|him)\b/i.test(x),
+};
+
+const ART_KEYS = (): Key[] => Object.keys(ART).map(k => { const [race, g] = k.split('-'); return { key: k, brief: `Race: ${race === 'northerner' ? 'a Northern human (Nordic or Slavic)' : race === 'westerner' ? 'a Western human (European or Greco-Roman)' : race === 'easterner' ? 'an Eastern human (East Asian)' : race === 'southerner' ? 'a Southern human (Persian, Polynesian or island)' : race}. Gender: ${g}.` }; });
+const thrallLooks: PoolSpec = {
+  name: 'thrall-looks', kind: 'long', out: `${OUT}/thrall-looks.json`, size: 100, over: 1.2,
+  keys: ART_KEYS,
+  system: [SHIP, ART_RULES, 'Write the art concept rows for thralls: captives kept to work at a mercenary fort, drawn like RimWorld or Kenshi prisoner workers, still hot and appealing. Each row is a new character (not a merc in chains). Each row is one JSON object on its own line, with these keys: "look": an archetype label, a colon, and one line about them as a thrall (10 to 25 words); "rags": their prisoner clothes, top to feet, plain undyed cloth, worn but whole, shaped by who they were (12 to 30 words, the bust and crotch covered as the art rules say); "keepsake": one small thing they keep from their old life (3 to 8 words). No restraints and nothing that reads as one (no collar of any kind; the game adds them), no tools (the game adds the work piece), no colours by name. Vary the archetypes, former lives and builds across the set: popular, attractive types weighted over odd ones.', 'Example row (another race): {"look": "fallen duelist: a proud swordsman sold for debts, still standing straight in the yard", "rags": "a torn linen shirt tied shut at the waist, a laced work vest over it, rough wool trousers rolled at the calf, bare feet", "keepsake": "a cracked fencing medal on a cord"}', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, 'thrall rows for this race and gender, one JSON object per line')}`,
+  words: [0, 0], chars: 0, json: true, fields: ['look', 'rags', 'keepsake'],
+  check: (o: Record<string, unknown>) => ['look', 'rags', 'keepsake'].every(f => typeof o[f] === 'string' && (o[f] as string).length > 3 && !/\d/.test(o[f] as string)) && /:/.test(o.look as string) && !/\b(sheer|see-through|transparent|nude|naked|chains?|collar|shackles?|manacles?|fetters?|irons|slit to the (hip|thigh))\b/i.test(`${o.rags as string} ${o.keepsake as string}`),
+};
+
+const expressions: PoolSpec = {
+  name: 'expressions', kind: 'long', out: `${OUT}/expressions.json`, size: 100, over: 1.2,
+  keys: () => TEMPERAMENTS.map(t => ({ key: t, brief: `The temperament: ${t}.` })),
+  system: [SHIP, ART_RULES, 'Write the look on a character\'s face in their splash art, for a captive worker (a thrall) of the temperament given: five to ten words, all lower case, what the eye sees (the eyes, the brows, the mouth, a blush, the set of the jaw), as "a sly half-smile, the eyes narrowed and amused". Literal words only, since an image model draws them as written: no fire, sparks, ice, light or colour in the eyes, nothing burning, blazing or glowing, no eye colour, nothing about the viewer. Attractive and in character; an adult face. Cover the whole range of that temperament.', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, 'expressions for this temperament')}`,
+  words: [4, 13], chars: 85, check: (x: string) => LOWER(x),
+};
+
+/** the jobs per trade (E-0213 work-redo/brief.md): what the trade's building does */
+const WORK_JOBS: Record<string, string> = {
+  Alchemy: 'Alchemy Lab: presses oil, then makes soap, salves and potions (pestle and mortar, a small oil press, pouring into a vial, stirring a small flask over a burner); not their own ammunition',
+  'Animal handling': 'Pasture: milks, shears, feeds and grooms livestock; Zoo: feeds or grooms a strange beast for the crowd; a small animal at the feet is the one object',
+  Artistry: 'Common Room: performance only: plays music, sings, dances, juggles, does tricks; not painting, sculpting or sketching',
+  Athletics: 'Work Yard: splits logs, hauls and stacks timber, carries loads, digs',
+  Cooking: 'Kitchen: gruel, bread, cheese, meals; Mess Hall: serves the food',
+  Crafting: 'Workshop: woodenware, rope and planks (planing a plank, sawing, carving a bowl or spoon, twisting rope, hammering a stool joint); not their own gear',
+  Doctor: 'Infirmary: rolling bandages, grinding a remedy, laying out instruments, filling a dose (no patient in the picture); Bathhouse: heats water, folds towels, scrubs a tub',
+  Intimidation: 'Torture Chamber, the thrall master: cracks a whip, rattles keys, glowers with a club (no second person); Training Pit: trains fighters',
+  Leadership: 'Guild Hall steward: lays a long table, pours for guests, rings a bell; Inn recruiter: writes a hiring poster, stamps a contract, waves recruits in; Training Ground: calls cadence, points with a baton, blows a whistle (alone in the picture)',
+  Lore: 'Library scribe: writes in a ledger, copies a page, files a scroll, stamps a record; Museum curator: dusts and labels a relic; Tavern barkeep: pours and serves drinks; not reading for themselves',
+  Mining: 'Mine: coal, stone, ore and gems (a pick at a small rock, a sack of ore, a sieve)',
+  Nature: 'Farm: hoeing, planting, watering, harvesting vegetables, flax, grain or fruit; Garden: pruning, watering flowers; not foraging',
+  Negotiation: 'Market trader: weighs goods, counts coin, shows wares, haggles (alone); Contracts Office broker: seals a contract, tallies a ledger',
+  Roguery: 'Salon courtier: court charm, not crime: pours wine with a flourish, deals or shuffles cards, a fan and a curtsy, a tray of sweets, a toast, a bow with a rose',
+  Smithing: 'Smithy: forges iron, steel and tools at a small anvil; Armory quartermaster: sharpens, oils and racks the company\'s weapons',
+  Survival: 'Hunter\'s Lodge: picks herbs into a basket, skins or scrapes a hide, guts a fish, hangs game, sets a snare; not splitting logs or camp chores',
+  Tailoring: 'Tailor: weaves at a small hand loom, sews a shirt or boots, cuts cloth, rolls bandages; Laundry: scrubs on a washboard, wrings, hangs a sheet',
+};
+const workPoses: PoolSpec = {
+  name: 'work-poses', kind: 'long', out: `${OUT}/work-poses.json`, size: 100, over: 1.2,
+  keys: () => Object.entries(WORK_JOBS).map(([k, v]) => ({ key: k, brief: `The trade: ${k}. The job (what the trade's building does): ${v}.` })),
+  system: [SHIP, ART_RULES, 'Write work-pose ideas for a game\'s unit sprites: a mercenary or thrall shown doing their trade\'s real job at the fort, as one repeating motion that loops in two frames, A and B. Any character of any build, race or gender may be given the idea, so it says "the weapon" for whatever they carry and names no outfit.',
+    'Each row is one JSON object on its own line, with these keys: "name": the idea in three to six words ("kneading bread dough"); "line": one line of 30 to 60 words in all: where the feet are first (standing with feet apart, kneeling on one knee, sitting cross-legged, crouched), then the hands, the tool and the one small object, the weapon\'s place ("the weapon slung on the back", "leaning upright beside them"), the look on the face; then " A: " and the motion\'s start, " / B: " and its end, each naming the tool and the object again.',
+    'The rules of a sprite box: the character alone (no second person, no patient, no customer); the whole body in a box taller than wide, so the pose is compact, long things upright and close; hands and tools at head height or below (never over the shoulder, overhead or raised high); a tool in hand and at most one small object (a rock, a small anvil, a bucket, a pouch), the room comes from the building; no smoke, glow, sparks or other effects; the clothes unchanged (nothing taken off, rolled up or put on). The job is the trade\'s real job, not exercise, weapon drill, reading for oneself or a hobby. Vary the tasks across the set: cover every task the job lists, each about as often.',
+    'Example row (another trade): {"name": "kneading bread dough", "line": "Kneeling upright on both knees over one small floured board, kneading one round of dough, the weapon slung on the back, flour on the cheek. A: the heels of the hands pushed into the dough / B: the dough folded back over on the board"}', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, 'work-pose rows for this trade, one JSON object per line')}`,
+  words: [0, 0], chars: 0, json: true, fields: ['name', 'line'],
+  check: (o: Record<string, unknown>) => typeof o.name === 'string' && typeof o.line === 'string' && / A: .+ \/ B: /.test(o.line) && !/\b(over (his|her|the|their) shoulders?|on (his|her|their) shoulders?|across (his|her|their) shoulders|overhead|above (his|her|their) head|raised high|held high|high above|skyward)\b/i.test(o.line) && (o.line.split(' ').length >= 25 && o.line.split(' ').length <= 66),
+};
+
+export const POOLS: PoolSpec[] = [foeNames, weapons, moveNames, epithets, trades, quartersUses, relicNames, bossNames, checkLines, placeLines, paperComments, moments, relicLines, bios, thrallLooks, expressions, workPoses];

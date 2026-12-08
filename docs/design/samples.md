@@ -28,24 +28,33 @@ A label example ("as "Stoic himbo"", "as "blunt, few words"") was copied under 1
 5. **Deal by hash, never by `s.rng`.** The key is the seed, the unit or quest and the field (`hashPick(\`${key}:<field>:<archetype>\`, pool)`), so a reload deals the same and no two units of a kind share a line by design.
 6. **Deal for the voice that speaks.** When the AI picks the voice (the recruit call), deal one line beside each choice, labelled, so the example for the picked voice is there; when the engine knows the speaker, deal from that speaker's key only.
 7. **Carried lines are samples too.** A unit's saved `speechExamples` and greeting ride every later run, moment and report call as its voice. A bad line on a card repeats for the whole game, so the pools that make cards get the strictest review.
-8. **Pools live in data.** `v5/src/engine/data/<pool>.json`, keyed (`{ "<key>": ["line", …] }`); the writer script and its raw answers in the experiment that made it; the registry (section 5) names every pool. v6 reads the same files.
+8. **Pools live in data.** `v5/src/engine/data/pools/<pool>.json`, keyed (`{ "<key>": ["line", …] }`; a tagged pool keys `<key>/<tag>`, as `Attack/proud`); the spec in `tools/pools/specs.mts`, the raw answers in E-0478's `raw/` (E-0474's greetings, E-0475's remarks and E-0477's small talk sit in `data/` from before); the registry (section 6) names every pool. v6 reads the same files.
 
 ## 3. Writing a pool
 
-1. **Open the experiment** (`rec.mjs experiment`), as E-0474/E-0475/E-0477. Copy `run.mts` from E-0477: `run` (writer), `review`, `merge`.
-2. **The writer prompt** (Sonnet through the local claude CLI, one job per key, two processes of two):
-   - who speaks and when, in one sentence; the bar: "Animal Crossing dialogue: what a real person would actually say, plain everyday words, fillers welcome";
-   - the line's length (the field's own), and "about one small, real thing, said plainly: every word means what it says, and things do only what they really do (a mule kicks, the wind is cold, a rope burns your hands)";
-   - "fits anyone of that kind": no names, trade, skill, weapon, place or number unless as a slot;
-   - the subjects or situations to spread over, each about as often, and the shapes to vary (statement, question, complaint, aside, thanks); "most lines open with something other than "I"";
-   - 3-5 register samples from **other** keys (never the key's own voice);
-   - the key's own description and talk cue; ask 20% more lines than kept.
-3. **Mechanical checks in `merge`:** the field's word and character limits, no digit or markup, no capital mid-sentence (a name or a place; the key's own cue words and the chuunibyou titles excepted, E-0474), once per key (case and punctuation aside).
-4. **The review** (`review`, Sonnet; Opus refused these calls through the CLI on 2026-12-09): one call per key with its numbered lines. Keep a line only when: it says one small, real thing plainly, every word meaning what it says (a rope does not bite, walls do not listen, the wind does not howl at anyone); it reads clearly the first time, nothing odd, forced, clever or quotable; it sounds like the kind of person; it fits any leader and company (no "my lord", "sir", "captain" that fixes the leader's sex or rank, no names). The reviewer lists the failures with a reason; `merge` drops them. E-0477's first three keys: 4, 27 and 48 of about 120 dropped ("Walls listen", "Bed's calling", "kicked the bucket", 46 "my lord").
-5. **Art pools carry the unit-art rules.** A writer and a reviewer for any art pool (looks, clothes, gear, poses, expressions, thrall rows) take their rules from the art tables and AGENTS.md's art section: hot but SFW, adults only and never childlike, popular archetypes weighted over variety, the bulge, cleavage, hurt-pose and furry rules, no fetish gear, thrall rows as new characters with rags, a job piece, a keepsake and the restraint materials (the designer, 2026-12-09: "for the art, do ensure the guideline for making them from the table, eg "must be hot" and stufs"; memory: character-art-appeal, E-0041, E-0354, D-0861). The reviewer rejects a row that breaks one.
-6. **Top up** any key under its size with a second writer run that names what was dropped, then review again.
-7. **Show the designer about 20 lines** from different keys before wiring it (the tone is the designer's, AGENTS.md).
-8. **Record:** the experiment's Setup, Result (sizes, drops, samples), a findings line; the registry row (section 5) in the same commit.
+**The bar is v6** (the designer, 2026-12-09: "remember we want this to be v6 quality" / "it will be used in v6"): every pool ships in the Steam game as its offline text and its AI examples. Write and read it as finished game writing, never as prototype scaffolding.
+
+**The tool is `tools/pools.mts`** (E-0478), one spec a pool in `tools/pools/specs.mts`. Run from `v5`:
+
+| Command | What it does |
+|---|---|
+| `npx tsx ../tools/pools.mts list` | every pool: kind, keys, size, how many written |
+| `npx tsx ../tools/pools.mts write <pool\|all> [keyRegex] [--first] [--tag p1] [--nothink]` | one Sonnet call a key through the local claude CLI (the subscription), plain text out, four at once; a written key is skipped (`--force` rewrites); `--first` only the first key (the pilot) |
+| `npx tsx ../tools/pools.mts show <pool> [n] [keyRegex] [--tag p1]` | n kept items a key, spread through the list: what to read |
+| `npx tsx ../tools/pools.mts merge <pool\|all>` | the code checks, then the first `size` kept a key into the pool's file in `v5/src/engine/data/pools/`; keys with no answer keep what the file holds |
+| `npx tsx ../tools/pools.mts cost [--tag p1]` | tokens a pool and the API-price dollars, and the estimate for all its keys |
+
+1. **A spec** gives the pool's keys from the game's own data (so a new archetype, background or foe type is a new key with no edit to the spec), the writer's system prompt, the user message for one key, the size kept a key and the code checks (word and character limits, lower or Title Case, slots, JSON fields).
+2. **The writer prompt** is built from the shared parts in `specs.mts`: `SHIP` (it ships in a finished game: natural, clear, specific, nothing odd, forced, cheesy or embarrassing), `SET` (every item different in words and idea, cover the whole range, one item a line and nothing else), `SPEAK` for spoken lines (what a real person says out loud, Animal Crossing plain, every word literal, "you" or no address, no names), `ART_RULES` for art pools (section 3b). Then the field's own job, its length, the subjects or tasks to spread over, a register example, and what the key is. Ask 10-20% more than kept.
+3. **No AI review pass** (the designer, 2026-12-09: "just dont have reviews etc"; it dropped 6% of E-0477's lines once the writer prompt was fixed). The faults a review caught live in code instead: the spoken-line filters (`FIGURATIVE`: a rope that "bites", walls that listen; `ADDRESS`: "my lord", "captain"), a gender or a pronoun where the line must fit anyone, digits, markup, an unfilled slot, a duplicate.
+4. **Thinking off** (`--nothink`, `MAX_THINKING_TOKENS=0`): a list of a thousand short items spent 20-55 output tokens an item thinking at low effort; with thinking off, about 9 (E-0478). Use it for every bulk run once the pilot reads well with it.
+5. **The pilot: one key of every pool, read in full.** `write all --first --tag p1`, then `show` each pool and read it yourself for quality and cringe (the designer: "for the pilot, do check quality, cringe-ness, etc."): the nonsense pair ("Wrong Flag" as a nickname), the random noun ("Barley Cut" as a move), the figure an image model would draw literally ("eyes ablaze"), the wrong reading of the brief ("the Smithy makes less" read as money). Fix the prompt for the class of fault, never the one item (AGENTS.md), and pilot again under a new tag until it reads as finished writing. Then the bulk: `write all --nothink`, `merge all`.
+6. **Show the designer** about 20 items of each pool before wiring it (the tone is the designer's, AGENTS.md).
+7. **Record:** the experiment's Setup, Result (sizes, costs, samples), a findings line; the registry row (section 6) in the same commit.
+
+### 3b. Art pools
+
+Art pools (thrall looks, expressions, work poses) carry the unit-art rules: `ART_RULES` in `specs.mts`, from AGENTS.md's art section and the art tables (hot but safe for work, adults only, the opaque structural covers, no fetish gear, no readable writing, the furry and scaled races), and for poses the pose writer rules in full (E-0206 `pose-writer-rules.md`: the feet first, one cell, hands at head height or below, the weapon placed, the same clothes, no effects, the trade's real job). The designer, 2026-12-09: "for the art, do ensure the guideline for making them from the table, eg "must be hot" and stufs".
 
 ## 4. Showing samples in a prompt
 
@@ -58,7 +67,7 @@ A label example ("as "Stoic himbo"", "as "blunt, few words"") was copied under 1
 
 ## 4b. Adding a key later
 
-A new archetype, background, foe type, fighting style, good or relic kind gets its own lines in every pool keyed by that kind, before it ships: add it to its data file (`archetypes.json`, `content.ts`, `foes.json`), then for each pool in the registry keyed by it run the pool's writer for that key alone (`run.mts run '^<key>$'`), its review (`run.mts review '^<key>$'`), the top-up if under size, and `merge`; show the designer a few lines; tick the key in the registry. A key with no lines deals nothing and shows nothing offline, so a test (`samples.test.ts`, with the first pool built) fails when a pool lacks a key its kind has.
+A new archetype, background, foe type, fighting style, good, relic kind, location type, temperament or trade gets its own lines in every pool keyed by that kind, before it ships. Add it to its data file (`archetypes.json`, `content.ts`, `foes.json`, `locations.json`, `ledger.json`); the specs read their keys from there. Then, from `v5`, for each pool the registry keys by that kind: `npx tsx ../tools/pools.mts write <pool> '^<key>$' --nothink`, read it with `show <pool> 20 '^<key>$'`, and `merge <pool>`. `list` shows every pool with a key unwritten. A key with no lines deals nothing and shows nothing offline.
 
 ## 5. Measuring
 
@@ -99,7 +108,7 @@ Every AI-written field the player sees, by call. **Pool**: what is dealt to the 
 |---|---|---|---|---|
 | bubbles | two fixed sample lines | REPORT_LINES, 33 note kinds × 5-6 | ❌ / 🟡 | pool per archetype × note group (~20 per group), the speaker's dealt |
 | paper comments | same two | `commentLine`, ~16 fixed | ❌ | pool per event effect (~20) |
-| epithet | none | none (the player types one) | ❌ | pool per background and per trait (~20), "Draw on their background" kept |
+| epithet | none | `pools/epithets.json`, by the deed (21 skills and ten years' service), dealt at the award (D-1103 point 1284) | 🟡 (building, E-0478) | deal one from the deed's pool as the AI's example too |
 
 ### moment, abilities, relic, theme
 
@@ -124,13 +133,14 @@ Not AI fields, already offline: quest card titles and hooks (`quest-cards.json`,
 
 ## 7. Order (the designer, 2026-12-09)
 
-"i think you should try with the short items, everyday, and long eexamples first. if it works well, then you can do the ultra long unit speech one."
+"i think you should try with the short items, everyday, and long eexamples first. if it works well, then you can do the ultra long unit speech one." Then: "make improvements on pilot, once you are satisfied and the cost is good, go ahead and do everything overnight".
 
-1. Finish E-0477 (everyday remarks, per archetype): review, top-up, merge, lab, wire.
-2. **Short items, 1000 per key:** foe names (36 foe types), weapons (29 fighting styles), ability names (29 moves), epithets and trades (28 backgrounds each), quarters uses (60 goods), relic names (34 relic kinds). About 244 keys.
-3. **Everyday subject pools, 100 per key:** boss names, challenge and pass/fail lines per check skill, location start/win/retreat/wipe lines, paper comments per event effect, moments, relic lines. About 199 keys.
-4. **Long examples, 100 per key:** bios per background, thrall looks per race × gender, expressions per temperament, work poses per trade (art rows under the art rules). About 84 keys.
-5. Wire each pool into its prompt (one dealt example) and into the AI-off text, measure (section 5), show the designer.
-6. **Then, if those work well, the unit speech per archetype × situation** (about 20-39 situations × 150 archetypes × 100; the reply lines dealt by the engine with no AI). Merge the situations to about 20 first.
+1. Finish E-0477 (everyday remarks, per archetype): merge (the review's drops for the 91 it read, the code filters for all), top-up, lab, wire.
+2. **E-0478: the pilot**, one key of every pool, read for quality and cringe, prompts fixed for each class of fault (section 3 step 5), then **the bulk**, every key of the 17 pools:
+   - **short items, 1000 a key:** foe names (36 foe types), weapons (29 fighting styles), move names (29 moves, about 1000 written, the first 100 a manner kept), epithets (21 skills and ten years' service), trades (28 backgrounds), quarters uses (56 goods), relic names (34 relic kinds);
+   - **everyday, 100 a key:** boss names (36 foe types, on the boss words), check lines (17 skills × sure, unsure, pass, fail), place lines (10 location types × start, win, retreat), paper comments (16 news kinds, with `{building}` and `{region}`), moments (good or bad × around the fort, at a building, on a quest, with `{a}` `{b}` `{at}`), relic lines (34 relic kinds);
+   - **long examples, 100 a key:** bios (28 backgrounds), thrall looks (18 race × gender tables), expressions (20 temperaments), work poses (17 trades).
+3. Wire each pool into its prompt (one dealt example) and into the AI-off text, measure (section 5), show the designer.
+4. **Then, if those work well, the unit speech per archetype × situation** (about 20 situations × 150 archetypes × 100; the reply lines dealt by the engine with no AI). Merge the situations to about 20 first.
 
-Cost at API prices (Sonnet 5.5, $2 / $10 per million, through the subscription, measured on E-0477: about 1,700 tokens in and 34 out per everyday line, thinking included): steps 2-4 about $90 (short items about $56 at 1000 per key); step 6 about $210 at 20 situations, $405 at 39.
+**Cost** at API prices (Sonnet 5.5, $2 / $10 per million, through the subscription), measured in E-0478's pilot with thinking off: a short-item key about 13,000-40,000 output tokens (relic names the dearest), an everyday key about 2,000-10,000, a long key about 8,000-30,000. The bulk of step 2 is about $60-75; the unit speech of step 4 about $85 at 20 situations.
