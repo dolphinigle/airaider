@@ -31,7 +31,7 @@ const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--save
        cli calib --seeds N --weeks N [--every 3] [--runs 40] [--node-runs 6] [--from S] [--set k=v]   shown odds against the real run (calibration bins)
        cli curve --seeds N --weeks N [--every 2] [--from S] [--set k=v]   the board's odds by week, squad size and difficulty (the fighter curve)
        cli theme <building> <text...>        theme a building (free text; the AI writes the rest)
-       cli epithet <unit> <number> [new name...]   display an earned epithet, or rename it
+       cli epithet <unit> <number>   display an earned epithet
        cli edit <unit> name|ability|height|archetype|lore|look<Line> <text...>   change a unit's name, its ability's name, height (cm), archetype (one or two, comma-separated), lore (empty clears it)
                                              or a line of its written look (lookName, lookBody, lookClothes, lookPose, lookHappy, ...: the card lists them; empty undoes); no AI call
                                              a thrall's or captive's disposition: edit th1 disposition Docile (one of the thrall table's 20)

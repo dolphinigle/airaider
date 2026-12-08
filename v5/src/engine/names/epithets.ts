@@ -1,8 +1,29 @@
-// Milestones belong to the unit. The AI supplies only the nickname, and the player chooses which one to wear.
+// Milestones belong to the unit. The AI supplies only the nickname, and the player chooses which one to wear. D-1103 point 1284 (the
+// designer: "epithet should not be changeable but instead a merc has a LIST of obtained epiteht they can switch between" / "by default
+// they use their first epithet, if any"): no rename; an award takes a word from the epithet pool by the deed it was earned for at once (the
+// offline game's word; keyed by the deed: the skill or ten years' service), and the week's report call names it once in its place.
 import { remember, memoryText } from '../chronicle';
+import POOL from '../data/pools/epithets.json';
 import { P } from '../params';
 import type { Command, EarnedEpithet, EpithetNaming, GameEvent, GameState, Merc } from '../types';
-import { allUnits, err, info } from '../util';
+import { allUnits, err, hash, info } from '../util';
+
+const EPITHETS = POOL as Record<string, string[]>;
+
+/** the epithet pool's key for an earned title: the skill it was earned in ("star-Cooking", "reached Cooking level 10"), or "service" */
+const deedKey = (t: { id: string; why: string }): string =>
+  t.id === 'service' ? 'service' : t.id.startsWith('star-') ? t.id.slice(5) : /^reached (.+) level \d+$/.exec(t.why)?.[1] ?? '';
+
+/** an untaken word from the pool of the deed it was earned for (else every deed's), by hash of the seed, unit and milestone; '' with none */
+export function pooledEpithet(s: GameState, m: Merc, t: { id: string; why: string }): string {
+  const own = EPITHETS[deedKey(t)] ?? [], xs = own.length ? own : Object.values(EPITHETS).flat();
+  const taken = new Set([...allUnits(s), ...(s.roster.pens ?? []), ...s.roster.met].flatMap(u => earnedEpithets(u).map(e => e.word.toLowerCase())));
+  for (let i = 0; i < Math.min(xs.length, 50); i++) {
+    const w = xs[hash(`${s.seed}:${m.id}:${t.id}:epithet:${i}`) % xs.length]!;
+    if (!taken.has(w.toLowerCase())) return w;
+  }
+  return '';
+}
 
 export function earnedEpithets(m: Merc): EarnedEpithet[] {
   if (m.epithets) return m.epithets;
@@ -70,9 +91,10 @@ export function epithetWeek(s: GameState): { naming: EpithetNaming; line: string
   }
   if (!best) return;
   const { m, feat } = best;
-  m.epithets = [...earnedEpithets(m), { id: feat.id, why: feat.why, word: '', week: s.week, rarity: feat.rarity }];
+  const word = pooledEpithet(s, m, feat);
+  m.epithets = [...earnedEpithets(m), { id: feat.id, why: feat.why, word, week: s.week, rarity: feat.rarity, ...(word ? { pooled: true } : {}) }];
   delete m.epithet;
-  const memory = remember(s, { kind: 'epithet', people: [{ id: m.id, role: 'who' }], about: { ref: feat.id }, line: feat.why, rarity: feat.rarity });
+  const memory = remember(s, { kind: 'epithet', people: [{ id: m.id, role: 'who' }], about: { ref: feat.id, ...(word ? { name: word } : {}) }, line: feat.why, rarity: feat.rarity });
   const detail = m.backstory || // D-1103 point 1039: m.lore is now the image generation instructions, not a story line
      m.persona || m.traits.find(t => t.kind === 'background')?.name || '';
   const naming = { unit: m.id, milestone: feat.id, name: m.name, feat: feat.feat, detail };
@@ -87,6 +109,7 @@ export function nameEpithet(s: GameState, m: Merc, id: string, name: string): bo
   const taken = living.some(u => earnedEpithets(u).some(t => (u.id !== m.id || t.id !== id) && t.word.toLowerCase() === name.toLowerCase()));
   if (taken) return false;
   title.word = name;
+  delete title.pooled;
   m.epithets = titles;
   delete m.epithet;
   const log = s.chronicle ?? [];
@@ -104,15 +127,9 @@ export function nameEpithet(s: GameState, m: Merc, id: string, name: string): bo
   return true;
 }
 
-export function editEpithet(s: GameState, m: Merc, cmd: Extract<Command, { t: 'epithet' }>, ev: GameEvent[]): void {
+export function editEpithet(_s: GameState, m: Merc, cmd: Extract<Command, { t: 'epithet' }>, ev: GameEvent[]): void {
   const title = earnedEpithets(m).find(t => t.id === cmd.milestone);
   if (!title) return err(ev, 'Choose an earned epithet.');
-  if (cmd.name === undefined) {
-    m.displayedEpithet = title.id;
-    return info(ev, `Displaying the epithet for ${title.why}.`);
-  }
-  const name = cmd.name.trim().replace(/\s+/g, ' ');
-  if (!name || name.length > P.epithets.titleChars) return err(ev, `An epithet needs 1 to ${P.epithets.titleChars} characters.`);
-  if (!nameEpithet(s, m, title.id, name)) return err(ev, 'That epithet is already in use.');
-  return info(ev, `Epithet renamed to ${name}.`);
+  m.displayedEpithet = title.id;
+  return info(ev, `Displaying the epithet for ${title.why}.`);
 }

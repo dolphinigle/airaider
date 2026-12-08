@@ -186,7 +186,7 @@ describe('rare personal epithets', () => {
     m.skills.Doctor = { level: 20, star: 4, xp: 0 };
     expect(epithetWeek(s)).toBeUndefined();
     s.week = m.joined + P.epithets.minWeeks;
-    expect(epithetWeek(s)?.line).toBe(`${m.name} earned an epithet: reached Cooking level 10.`);
+    expect(epithetWeek(s)?.line).toBe(`The company started calling ${m.name} ${earnedEpithets(m)[0]!.word}: reached Cooking level 10.`); // D-1103 point 1284: the pool's word at once
     expect(epithetWeek(s)).toBeUndefined();
     s.week++;
     expect(epithetWeek(s)?.line).toContain('Doctor level 20');
@@ -218,46 +218,50 @@ describe('rare personal epithets', () => {
     expect(displayedEpithet(veteran)?.id).toBe('service');
   });
 
-  it('lands personal AI text once, preserves player renames and keeps the chosen title through a saved game', () => {
+  it('an award takes the pool\'s word at once; the report call names it once in its place; the player switches titles but never renames one (D-1103 point 1284)', () => {
     let s = company();
     const m = s.roster.mercs[0]!;
     m.backstory = 'A sailmaker who sews wounds.';
     m.skills.Doctor = { star: 5, level: 10, xp: 0 };
     s.week = 10;
     const request = reportWithAward(s);
+    const pooled = earnedEpithets(s.roster.mercs[0]!)[0]!;
+    expect(pooled.word).not.toBe('');
+    expect(pooled.pooled).toBe(true);
     expect(promptFor(request).user).toContain(m.backstory);
     expect(promptFor(request).user).toContain('Doctor');
-    const original = s;
     s = step(s, { t: 'aiText', id: request.id, out: { title: 'Sailstitch' } }).state;
     expect(withEpithet(s.roster.mercs[0]!)).toBe(m.name.replace(/^(\S+)/, '$1 "Sailstitch"')); // D-1103 point 1003: First "Epithet" Last
-    expect(original.chronicle?.find(e => e.kind === 'epithet')?.about?.name).toBeUndefined();
+    expect(earnedEpithets(s.roster.mercs[0]!)[0]!.pooled).toBeUndefined();
     expect(s.report?.topics?.company?.[0]?.text).toContain('Sailstitch');
+    s = step(s, { t: 'aiText', id: request.id, out: { title: 'Twice Named' } }).state; // named once
+    expect(displayedEpithet(s.roster.mercs[0]!)?.word).toBe('Sailstitch');
     s.week++;
     const late = reportWithAward(s);
-    s = epithetCmd(s, ['m1', '2', 'Red', 'Thread'], () => {});
-    expect(displayedEpithet(s.roster.mercs[0]!)?.word).toBe('Sailstitch');
-    expect(step(s, { t: 'epithet', merc: m.id, milestone: 'level-10', name: 'sailstitch' }).events[0]?.t).toBe('error');
+    const second = earnedEpithets(s.roster.mercs[0]!)[1]!;
+    expect(second.word).not.toBe('');
+    expect(displayedEpithet(s.roster.mercs[0]!)?.word).toBe('Sailstitch'); // the first stays displayed
     const output: string[] = [];
     s = epithetCmd(s, ['m1', '2'], line => output.push(line));
-    expect(output.join(' ')).toContain('Epithet 2 [displayed]: Red Thread');
-    s = step(JSON.parse(JSON.stringify(s)), { t: 'aiText', id: late.id, out: { title: 'Too Late' } }).state;
+    expect(output.join(' ')).toContain(`Epithet 2 [displayed]: ${second.word}`);
+    s = step(JSON.parse(JSON.stringify(s)), { t: 'aiText', id: late.id, out: { title: 'Red Thread' } }).state;
     expect(displayedEpithet(s.roster.mercs[0]!)).toMatchObject({ word: 'Red Thread', why: 'reached Doctor level 10' });
     expect(memoryText(s, s.chronicle!.filter(e => e.kind === 'epithet')[1]!)).toContain('Red Thread');
     expect(step(s, { t: 'epithet', merc: m.id, milestone: 'service' }).events[0]?.t).toBe('error');
   });
 
-  it('keeps an old title and leaves an offline or rejected award available for the player to name', () => {
+  it('keeps an old title; an offline or rejected award keeps the pool\'s word', () => {
     let s = company();
     const m = s.roster.mercs[0]!;
     m.epithet = { word: 'Old Hand', why: 'won 25 quests', rarity: 2, week: 8 };
     m.skills.Cooking!.level = 10;
     s.week = 12;
     const req = reportWithAward(s);
+    const word = earnedEpithets(s.roster.mercs[0]!)[1]!.word;
     s = step(s, { t: 'aiText', id: req.id, out: { title: '<bad>' } }).state;
     expect(displayedEpithet(s.roster.mercs[0]!)?.word).toBe('Old Hand');
-    expect(earnedEpithets(s.roster.mercs[0]!)[1]?.word).toBe('');
-    s = epithetCmd(s, ['m1', '2', 'Longshovel'], () => {});
-    expect(earnedEpithets(s.roster.mercs[0]!)[1]?.word).toBe('Longshovel');
+    expect(word).not.toBe('');
+    expect(earnedEpithets(s.roster.mercs[0]!)[1]?.word).toBe(word);
   });
 
   it('credits a level-ten epithet earned under the earlier rules', () => {
@@ -287,7 +291,14 @@ describe('rare personal epithets', () => {
     expect(s.chronicle?.filter(e => e.kind === 'epithet')).toHaveLength(1);
   });
 
-  it('the AI hears an epithet only on a boss win, in the departure call', async () => {
+  it('the moment call names a merc\'s displayed epithet (D-1103 point 1284)', async () => {
+    const moment = await import('../src/ai/prompts/moment');
+    const p = moment.momentPrompt({ id: 'm', kind: 'moment', ref: '1', week: 1, good: true, place: 'around the fort', fallback: { line: '' },
+      pair: [{ name: 'Bryn Holt', persona: '', traits: [], examples: [], tie: '', epithet: 'Two-Pots' }, { name: 'Ada Vell', persona: '', traits: [], examples: [], tie: '' }] } as never);
+    expect(p.user).toContain('The company calls them Bryn Two-Pots.');
+  });
+
+  it('the run call carries the displayed epithet (D-1103 point 1284: every run, was a boss win only)', async () => {
     const run = await import('../src/ai/prompts/run');
     const p = run.runPrompt({ id: 'x', kind: 'run', ref: 'q', week: 1, title: 'T', hook: 'H.', foeType: 'Bandits', place: 'a ford', foes: ['Bandit'], boss: 'Big Bandit', nodes: [], speaking: [],
       party: [{ id: 'm1', name: 'Bryn Holt', persona: '', speech: '', traits: [], epithet: 'the Unbroken' }], fallback: {},

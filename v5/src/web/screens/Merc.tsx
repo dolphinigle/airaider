@@ -126,7 +126,7 @@ function EpithetLine({ m, send }: { m: Merc; send: Send }) {
   if (!selected) return null;
   return <div className="mc-epithets" data-testid="merc-epithet">{earnedEpithets(m).map(t =>
     <p className="mc-epithet" key={m.id + t.id}>
-      <Edit m={m} field="epithet" epithet={t} send={send} what="epithet">{t.word || 'Unnamed epithet'}</Edit>
+      <b>{t.word || 'Unnamed epithet'}</b>
       {' '}<small className="note">· {t.why}</small>{' '}
       {t.id === selected.id ? <small>Displayed</small> :
         <button type="button" className="btn small" onClick={() => send({ id: 'epithet', label: 'Display epithet', cmd: { t: 'epithet', merc: m.id, milestone: t.id } })}>Display</button>}

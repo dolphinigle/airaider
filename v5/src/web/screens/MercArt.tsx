@@ -59,14 +59,14 @@ function current(m: Merc, field: Field): string {
  * A pencil beside a fact; pressed, an inline editor in its place: Enter or ✓ sends the edit, Esc or ✕ closes. The height takes a
  * whole cm in the race's range (the engine clamps); the archetype one or two from the list; the lore up to LORE_MAX letters.
  */
-export function Edit({ m, field, send, what, children, epithet, initial }: { m: Merc; send: Send; what: string; children: ReactNode; initial?: string } & ({ field: Field; epithet?: never } | { field: 'epithet'; epithet: EarnedEpithet })) {
+export function Edit({ m, field, send, what, children, initial }: { m: Merc; field: Field; send: Send; what: string; children: ReactNode; initial?: string }) {
   const [open, setOpen] = useState(false), [v, setV] = useState('');
   const t = field === 'height' ? artTable(traitOf(m, 'race'), traitOf(m, 'gender')) : undefined;
-  const start = (): void => { setV(field === 'epithet' ? epithet.word : initial ?? current(m, field)); setOpen(true); };
+  const start = (): void => { setV(initial ?? current(m, field)); setOpen(true); };
   const ok = field === 'lore' || LOOK_FIELD.has(field) || FLAVOR_FIELD.has(field) || !!SHOWN[field] || (field === 'archetype' ? !!v.split(',')[0]?.trim() : !!v.trim()); // an empty lore clears it
   const save = (): void => {
     if (!ok) return;
-    send({ id: 'edit', label: `Change ${what}`, cmd: field === 'epithet' ? { t: 'epithet', merc: m.id, milestone: epithet.id, name: v } : { t: 'edit', merc: m.id, field, value: v } });
+    send({ id: 'edit', label: `Change ${what}`, cmd: { t: 'edit', merc: m.id, field, value: v } });
     setOpen(false);
   };
   const long = LOOK_FIELD.has(field) || field === 'lore' || field === 'bio' || (FLAVOR_FIELD.has(field) && field !== 'voice'); // the long text fields (point 1090; the flavor lines, point 1259)
@@ -96,7 +96,7 @@ export function Edit({ m, field, send, what, children, epithet, initial }: { m: 
         : LIST_FIELD.has(field) ? `one line each, up to ${SAY_LINES}; empty: the stock lines` : FLAVOR_FIELD.has(field) ? 'empty: none, or the stock line' : undefined} />;
   } else {
     input = <input className="txt" autoFocus aria-label={cap(what)} value={v} onKeyDown={keys} onChange={e => setV(e.target.value)}
-      {...(field === 'height' ? { type: 'number', min: t?.minCm, max: t?.maxCm, step: 1 } : { maxLength: field === 'epithet' ? P.epithets.titleChars : field === 'name' ? NAME_MAX : field === 'ability' ? ABILITY_NAME_MAX : SHOWN[field] ? SHOWN_MAX : LOOK_FIELD.has(field) ? LOOK_MAX : LORE_MAX })}
+      {...(field === 'height' ? { type: 'number', min: t?.minCm, max: t?.maxCm, step: 1 } : { maxLength: field === 'name' ? NAME_MAX : field === 'ability' ? ABILITY_NAME_MAX : SHOWN[field] ? SHOWN_MAX : LOOK_FIELD.has(field) ? LOOK_MAX : LORE_MAX })}
       placeholder={String(field) === 'lore' ? 'what the next redraw should show, e.g. a scar over one eye, red hair' : LOOK_FIELD.has(field) ? 'empty: back to the drawn text' : SHOWN[field] ? traitOf(m, SHOWN[field]!) : undefined} />;
   }
   if (long) return ( // point 1090: the long fields edit in a window with room to read and write (the card's column is narrow)

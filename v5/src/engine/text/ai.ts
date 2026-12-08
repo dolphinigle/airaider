@@ -139,12 +139,6 @@ export function runAfterRequest(s: GameState, run: Run): void {
     speaking.push(n.index);
     facts.push(factWords(s, n, q.bossName, node.kind === 'check' && node.prize ? prizeWords(node.prize) : undefined)); // D-1191: the prompt names the node from `nodes`
   }
-  // D-1186 (names-spec.md section 5 rule 6): a boss beaten is a big moment: each merc's epithet is handed over, to be said at most once
-  const big = f.result === 'win' && q.difficulty !== 'easy';
-  if (big) base.party = base.party.map(p => {
-    const merc = findMerc(s, p.id), word = merc && displayedEpithet(merc)?.word;
-    return word ? { ...p, epithet: word } : p;
-  });
   put(s, { ...base, id: `runAfter:${q.id}`, speaking, after: { facts, end: endWords(s, run), alive: run.squad, talk: Object.fromEntries(Object.entries(endTalk(s, run)).map(([id, t]) => [id, t.words])) }, fallback: {} });
 }
 
@@ -177,7 +171,8 @@ function runReq(s: GameState, run: Run, quirk = false): RunReq {
     party: run.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean).map(m => {
       const speech = quirkSpeech(m.speech ?? '', `${s.seed}:${q.id}:${m.id}:quirk`);
       const ties = tiesAmong(s, m.id, run.squad); // D-1123 (point 442): one phrase for each squadmate with family or a status
-      return { id: m.id, name: m.name, gender: traitOf(m, 'gender'), persona: m.persona ?? '', speech: quirk ? speech : speech.split(';')[0]!.trim(), speechExamples: voiceExamples(m), traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name), ...(isAvatar(m) && m.title ? { leader: m.title } : {}), ...(ties.length ? { ties } : {}) };
+      const epithet = displayedEpithet(m)?.word; // D-1103 point 1284 (the designer: "epithets were never referenced in dialgoues"): every run call, not only a boss win (D-1186 rule 6)
+      return { id: m.id, name: m.name, gender: traitOf(m, 'gender'), persona: m.persona ?? '', speech: quirk ? speech : speech.split(';')[0]!.trim(), speechExamples: voiceExamples(m), traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name), ...(isAvatar(m) && m.title ? { leader: m.title } : {}), ...(ties.length ? { ties } : {}), ...(epithet ? { epithet } : {}) };
     }),
     speaking: Object.keys(run.dialogue ?? {}).map(Number),
     fallback: Object.fromEntries(Object.entries(run.dialogue ?? {}).map(([i, x]) => [`n${Number(i) + 1}`, x])),
@@ -367,7 +362,7 @@ export const momentPlace = (i: Pick<Interaction, 'where' | 'at'>): string =>
 export function momentRequest(s: GameState, i: Interaction, fallback: string): void {
   const a = findMerc(s, i.a), b = findMerc(s, i.b);
   if (!a || !b) return;
-  const who = (x: Merc, y: Merc): MomentReq['pair'][number] => ({ name: x.name, persona: x.persona ?? '', traits: x.traits.filter(t => t.kind === 'personality').map(t => t.name), examples: voiceExamples(x), tie: blurb(s, x.id, y.id), ...(isAvatar(x) && x.title ? { leader: x.title } : {}) }); // D-1103 point 914
+  const who = (x: Merc, y: Merc): MomentReq['pair'][number] => ({ name: x.name, persona: x.persona ?? '', traits: x.traits.filter(t => t.kind === 'personality').map(t => t.name), examples: voiceExamples(x), tie: blurb(s, x.id, y.id), ...(isAvatar(x) && x.title ? { leader: x.title } : {}), ...(displayedEpithet(x)?.word ? { epithet: displayedEpithet(x)!.word } : {}) }); // D-1103 point 914; point 1284: the epithet
   put(s, { id: `moment:${s.week}`, kind: 'moment', ref: String(s.week), week: s.week + 1, good: i.good, place: momentPlace(i), pair: [who(a, b), who(b, a)], fallback: { line: fallback } });
 }
 
@@ -749,7 +744,7 @@ function applyTheme(s: GameState, req: Req<'theme'>, ok: Record<string, unknown>
 function applyReport(s: GameState, req: Req<'report'>, ok: Record<string, unknown>): void {
   if (req.epithet && typeof ok.title === 'string') {
     const { unit, milestone } = req.epithet, m = anyUnit(s, unit);
-    if (m && earnedEpithets(m).some(t => t.id === milestone && !t.word)) nameEpithet(s, m, milestone, ok.title);
+    if (m && earnedEpithets(m).some(t => t.id === milestone && (!t.word || t.pooled))) nameEpithet(s, m, milestone, ok.title); // D-1103 point 1284: in the pool's word's place, once
   }
   req.speakers.forEach((x, i) => { // D-1187: a paper speaker's line lands on its headline's comment (the template stands for a field that failed)
     const v = ok[`n${i + 1}`] as { text: string; face?: string } | undefined, e = v && paperHead(s, x);

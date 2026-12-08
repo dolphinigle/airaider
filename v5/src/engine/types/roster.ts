@@ -255,7 +255,7 @@ export type RosterCommand =
   | { t: 'starUp'; unit: string; skill: SkillName } // D-0308, D-0468, D-0474: raise one held skill of a merc or thrall ½★ for gold and goods (the Library first)
   // D-1216: the player's edits, stored as typed, no AI call (free text: outside choices, like theme); any unit on the roster or in the pens
   | { t: 'edit'; merc: string; field: EditField; value: string }
-  | { t: 'epithet'; merc: string; milestone: string; name?: string } // omit name to display this earned title
+  | { t: 'epithet'; merc: string; milestone: string } // D-1103 point 1284: display this earned title (the player never renames one)
   | { t: 'artDrawn'; merc: string; look: UnitLook; art: ArtSet } // D-1215: a regenerate's result (the server's, async like aiText): waits as artNew
   | { t: 'artKeep'; merc: string; keep: 'new' | 'old' }           // the player's pick while artNew waits (Claude's proposal, unit-art.md section 3)
   | { t: 'lookWritten'; merc: string; edits: LookEdits };          // D-1103 point 1083: a Look only write's whole look, as the unit's look edits (no image; the art stays)
@@ -286,7 +286,8 @@ export type RosterEvent =
 /** D-1186 (E-0418 names-spec.md section 5): a unit's epithet ("the Unbroken"), flavor only: its words, why it was earned (the card's line
  *  under it), the week, and its rarity tier (the chronicle's). */
 export interface Epithet { word: string; why: string; week: number; rarity: number }
-export interface EarnedEpithet extends Epithet { id: string }
+/** D-1103 point 1284: `pooled` while its word is the offline pool's (data/pools/epithets.json), until the report call names it once. */
+export interface EarnedEpithet extends Epithet { id: string; pooled?: boolean }
 
 /** D-1186: the names dealt in this game (engine/names): every given name and family name, lower-case, so none comes back; and the one
  *  envoy and the one leader of each faction, the same person all game. */

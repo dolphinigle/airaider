@@ -51,11 +51,11 @@ export function editCmd(s: GameState, args: string[], out: Out): GameState {
 }
 
 export function epithetCmd(s: GameState, args: string[], out: Out): GameState {
-  const [who = '', number = '', ...words] = args, m = unitArg(s, who);
+  const [who = '', number = ''] = args, m = unitArg(s, who);
   if (!m) { out(NOT_FOUND(who)); return s; }
   const title = earnedEpithets(m)[Number(number) - 1];
   if (!title) { out('! Choose an earned epithet by its number on the unit card.'); return s; }
-  const r = step(s, { t: 'epithet', merc: m.id, milestone: title.id, ...(words.length ? { name: words.join(' ') } : {}) });
+  const r = step(s, { t: 'epithet', merc: m.id, milestone: title.id }); // D-1103 point 1284: display only, no rename
   for (const e of r.events) out(eventLine(e));
   const result = onCard(r.state, m);
   show(result, out);
