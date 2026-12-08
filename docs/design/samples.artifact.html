@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samples SOP</title>
+<meta name="claude:search" content="The standing procedure for the example lines a fantasy mercenary game gives its AI: why single examples get copied, the rules for dealt sample pools that double as the offline text, how to write and review a pool, how prompts show samples, and a registry of every AI-written field with its pool status and a proposal. A tabbed style guide with tables.">
+<style>
+/* VOICE: a studio's house style guide, calm and exact.
+   IDEA: a writer's bible, one ruled tab per chapter, like a binder's index tabs.
+   PICTURE: the status registry: green, amber and red marks down each table.
+   COLOUR and TYPE: parchment white and deep ink, one oxblood accent; Fraunces titles, Source Sans 3 body.
+   LAYOUT: title band, a row of tabs, one chapter at a time, tables full width. */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Source+Sans+3:wght@400;600&display=swap');
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f1,#16130f);--ink:light-dark(#1d1a16,#ece5d8);--mut:light-dark(#6b6357,#a59c8c);--line:light-dark(#e3dccd,#3a342b);--acc:light-dark(#8c2f2a,#e0837a);--zone:light-dark(#f2ecdf,#211d17)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 'Source Sans 3',system-ui,sans-serif;overflow-x:clip}
+header{padding:clamp(24px,4vw,52px) max(5vw,16px) 18px;border-bottom:1px solid var(--line)}
+h1{font:600 clamp(28px,4.4vw,46px)/1.08 Fraunces,Georgia,serif;margin:0 0 10px;text-wrap:balance;max-width:24ch}
+header p{margin:0;color:var(--mut);max-width:78ch}
+nav{display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px);border-bottom:1px solid var(--line);background:var(--zone);position:sticky;top:0;z-index:2}
+nav a{flex:none;padding:12px 14px;color:var(--mut);text-decoration:none;font-weight:600;border-bottom:3px solid transparent;min-height:44px}
+nav a[aria-current=true]{color:var(--ink);border-bottom-color:var(--acc)}
+nav a:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
+main{padding:clamp(20px,3vw,40px) max(5vw,16px) 64px;max-width:1240px}
+section{display:none}section.on{display:block}
+h2{font:600 clamp(24px,3vw,34px)/1.1 Fraunces,Georgia,serif;margin:0 0 18px}
+h3{font:600 20px/1.2 Fraunces,Georgia,serif;margin:30px 0 10px}
+p,li{max-width:80ch}
+a{color:var(--acc)}
+code{font-size:.9em;background:var(--zone);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+.tw{overflow-x:auto;margin:12px 0 22px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--mut);background:var(--zone)}
+.st{font-weight:400}
+.intro{background:var(--zone);border-left:3px solid var(--acc);padding:12px 16px;margin:0 0 6px;font-size:15px;color:var(--mut)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:7px 6px}}
+</style></head><body>
+<header><h1>Samples: how the game's AI examples are written, shown and checked</h1><p>How the game writes its samples (dealt pools of example lines), how a prompt shows them, how they are checked, and the registry of every AI-written field with its pool. <strong>Read this page before writing or changing any prompt</strong> (AGENTS.md). Draft for the designer's review, 2026-12-09 (D-1103 point 1281; E-0477).</p></header>
+<nav aria-label="Chapters"><a href="#why" data-t="why">Why</a><a href="#rules" data-t="rules">The rules</a><a href="#writing" data-t="writing">Writing a pool</a><a href="#prompts" data-t="prompts">Showing samples in a prompt</a><a href="#measuring" data-t="measuring">Measuring</a><a href="#registry" data-t="registry">The registry</a><a href="#order" data-t="order">Proposed order</a></nav>
+<main><div class="intro"><p>The designer, 2026-12-09, verbatim: "ok i think lets do this properly, fit for v6. pls find ALL of the things in the game where we give examples. anything, dialogue, enemy naems, ANYTHING. read through all prompts we send. then create an artifact that will serve as the key "sample" documents, and propose" / "in particular the "samples" we make will be used for the offline version of the game" / "the goal is to make the SOP for creating samples, so that whenever i ask u to write prompt you will always read that". Earlier the same day, on "Mind the rope, it bites": "make sure they are high quality then, no more of the "bites" thing and other weird ass stuffs". The rule behind it (D-1103 point 1213): "create like 100-200 lines PER ARCHETYPE then engine can randomly give some it to the ai as inspiration" / "in general pls record that this is the preferred way of making ai texts better."</p></div><section id="p-why" data-p="why"><h2>1. Why: what one fixed example does</h2><p>Measured on the designer's own log (<code>v5/saves/ai-calls.jsonl</code> in the play folder, 9,974 calls, 2026-11 to 2026-12-08; <code>experiments/E-0477-*/before.py</code> and the audit in its README):</p>
+<table>
+<thead>
+<tr>
+<th>A fixed or small-pool example</th>
+<th>What the AI did with it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>recruit Remark, 8 fixed lines, one "That grey mule bit me."</td>
+<td>12% of cards carried their Remark's motif, 65 near word for word; the mule became "Mind the rope, it bites", "That mule's got a mean bite", and spread into 59 later run and moment prompts as the unit's voice</td>
+</tr>
+<tr>
+<td>recruit reply lines, one example "Fine. I'll get started."</td>
+<td>copied on 135 cards; "I'll put it to good use." on 171, "I'll see it through." on 139: most of the company answers alike</td>
+</tr>
+<tr>
+<td>run challenge, one example ending "Someone has to cross first."</td>
+<td>"someone has to" in 103 of 105 run answers</td>
+</tr>
+<tr>
+<td>abilities weapon, one per class ("worn yew bow", "old oak charm")</td>
+<td>copied whole 8-12 times each; "notched" and "scarred" open the rest</td>
+</tr>
+<tr>
+<td>report sample "We earned this one."</td>
+<td>"A small name, eh?" 28 times, "I hit harder now." 22</td>
+</tr>
+<tr>
+<td>bio example "A border guide who…"</td>
+<td>few copies, but 200 bios open "A former", 177 "A scarred"</td>
+</tr>
+</tbody>
+</table>
+<p>A label example ("as "Stoic himbo"", "as "blunt, few words"") was copied under 1%, and a pool dealt per archetype (E-0474's greetings, 23,794 lines) brought self-introductions from 35 of 36 to 9 with no line copied. <strong>A single example becomes the output; a pool dealt per key gives the shape without the words.</strong></p></section><section id="p-rules" data-p="rules"><h2>2. The rules</h2><ol>
+<li><strong>One pool, two uses.</strong> Every piece of text the AI writes for the player has a written pool. With the AI on, the engine deals a few lines from it into the call as examples; with the AI off (the offline game, v6 FT-086/FT-087), the engine shows a line from the same pool directly. So every pool line must stand on its own: general (no names, places or numbers), or with the engine's slots (<code>{n}</code> a unit's name, <code>{place}</code>, <code>{foe}</code>, <code>{c}</code> a curio) that the engine fills.</li>
+<li><strong>No single fixed example for spoken or descriptive text.</strong> A fixed example is allowed only for a short label or a format (a persona label, tone words, a JSON shape), and only while its copy rate stays under 2%.</li>
+<li><strong>Key the pool by what changes the text.</strong> The speaker's archetype for anything a unit says (150 archetypes, <code>archetypes.json</code>); the situation (the quest's start, a fight won, a check failed, the week's note kind); the subject (a location, a foe type, a relic subtype, a fighting style). A line must fit every unit or thing under its key.</li>
+<li><strong>Size by how often the player sees it.</strong> Lines heard every week (speech, quest bubbles, replies): about 100 per key. Lines seen now and then (bios, epithets, weapons, relic names): 30-50 per key. Never under 20.</li>
+<li><strong>Deal by hash, never by <code>s.rng</code>.</strong> The key is the seed, the unit or quest and the field (<code>hashPick(\</code>${key}:<field>:<archetype>`, pool)`), so a reload deals the same and no two units of a kind share a line by design.</li>
+<li><strong>Deal for the voice that speaks.</strong> When the AI picks the voice (the recruit call), deal one line beside each choice, labelled, so the example for the picked voice is there; when the engine knows the speaker, deal from that speaker's key only.</li>
+<li><strong>Carried lines are samples too.</strong> A unit's saved <code>speechExamples</code> and greeting ride every later run, moment and report call as its voice. A bad line on a card repeats for the whole game, so the pools that make cards get the strictest review.</li>
+<li><strong>Pools live in data.</strong> <code>v5/src/engine/data/&lt;pool&gt;.json</code>, keyed (<code>{ "&lt;key&gt;": ["line", …] }</code>); the writer script and its raw answers in the experiment that made it; the registry (section 5) names every pool. v6 reads the same files.</li>
+</ol></section><section id="p-writing" data-p="writing"><h2>3. Writing a pool</h2><ol>
+<li><strong>Open the experiment</strong> (<code>rec.mjs experiment</code>), as E-0474/E-0475/E-0477. Copy <code>run.mts</code> from E-0477: <code>run</code> (writer), <code>review</code>, <code>merge</code>.</li>
+<li><strong>The writer prompt</strong> (Sonnet through the local claude CLI, one job per key, two processes of two):
+   - who speaks and when, in one sentence; the bar: "Animal Crossing dialogue: what a real person would actually say, plain everyday words, fillers welcome";
+   - the line's length (the field's own), and "about one small, real thing, said plainly: every word means what it says, and things do only what they really do (a mule kicks, the wind is cold, a rope burns your hands)";
+   - "fits anyone of that kind": no names, trade, skill, weapon, place or number unless as a slot;
+   - the subjects or situations to spread over, each about as often, and the shapes to vary (statement, question, complaint, aside, thanks); "most lines open with something other than "I"";
+   - 3-5 register samples from <strong>other</strong> keys (never the key's own voice);
+   - the key's own description and talk cue; ask 20% more lines than kept.</li>
+<li><strong>Mechanical checks in <code>merge</code>:</strong> the field's word and character limits, no digit or markup, no capital mid-sentence (a name or a place; the key's own cue words and the chuunibyou titles excepted, E-0474), once per key (case and punctuation aside).</li>
+<li><strong>The review</strong> (<code>review</code>, Sonnet; Opus refused these calls through the CLI on 2026-12-09): one call per key with its numbered lines. Keep a line only when: it says one small, real thing plainly, every word meaning what it says (a rope does not bite, walls do not listen, the wind does not howl at anyone); it reads clearly the first time, nothing odd, forced, clever or quotable; it sounds like the kind of person; it fits any leader and company (no "my lord", "sir", "captain" that fixes the leader's sex or rank, no names). The reviewer lists the failures with a reason; <code>merge</code> drops them. E-0477's first three keys: 4, 27 and 48 of about 120 dropped ("Walls listen", "Bed's calling", "kicked the bucket", 46 "my lord").</li>
+<li><strong>Top up</strong> any key under its size with a second writer run that names what was dropped, then review again.</li>
+<li><strong>Show the designer about 20 lines</strong> from different keys before wiring it (the tone is the designer's, AGENTS.md).</li>
+<li><strong>Record:</strong> the experiment's Setup, Result (sizes, drops, samples), a findings line; the registry row (section 5) in the same commit.</li>
+</ol></section><section id="p-prompts" data-p="prompts"><h2>4. Showing samples in a prompt</h2><ul>
+<li><strong>Say what the example is for, and that the words are new:</strong> "an everyday remark shaped like the Remark shown for the voice you took, in new words" (E-0477); "in a tone like: …" (E-0475). Never "like the X below" alone.</li>
+<li><strong>One example per field per call</strong> (two or three for a field whose variety matters, as E-0475's three remark lines), from the speaker's key.</li>
+<li><strong>The instruction itself sets no fixed words.</strong> "what someone has to do" put "Someone has to" in 98% of challenges; describe the content ("what is in the way, and what it takes"), and let the dealt example carry the shape.</li>
+<li><strong>Examples from other keys show register only</strong>, labelled so ("from another company, to show the style only"), and never the unit's own voice.</li>
+<li><strong>Prompts stay short (AGENTS.md):</strong> a dealt line replaces a rule, never sits beside it; give the word count with every change.</li>
+<li><strong>Render and cold-read</strong> every touched prompt (<code>npm run -s cli -- prompts</code>; a zero-context reader explains every field).</li>
+</ul></section><section id="p-measuring" data-p="measuring"><h2>5. Measuring</h2><ul>
+<li><strong>Lab</strong> (per change): the live call on Haiku (never OpenAI), 36 cases, single-shot; per field: a copy (70% or more of its words in the dealt line), a motif carried (a content word shared with the dealt line), a figurative word (bite, sting, howl, whisper…), first-word spread. Targets: copies under 5%, motifs under 10%.</li>
+<li><strong>Log audit</strong> (per playtest): the same measures over the designer's <code>ai-calls.jsonl</code>, and per field the share of the ten most common answers (E-0477 <code>before.py</code>, the sameness audit in its README). A field whose top ten answers are over 15% of all is a pool to write or grow.</li>
+</ul></section><section id="p-registry" data-p="registry"><h2>6. The registry</h2><p>Every AI-written field the player sees, by call. <strong>Pool</strong>: what is dealt to the AI now. <strong>Offline</strong>: what shows with the AI off now. Status: <b class="st ok">✅</b> a keyed pool; <b class="st mid">🟡</b> a small or fixed set; <b class="st bad">❌</b> one fixed example or none.</p>
+<h3>recruit (a recruit's card; <code>ai/prompts/recruit.ts</code>)</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Pool now</th>
+<th>Offline now</th>
+<th>Status</th>
+<th>Proposal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>greeting</td>
+<td><code>greetings.json</code>, 150 archetypes × ~160 (E-0474)</td>
+<td>OPENER × HOOK template (8 × 42)</td>
+<td><b class="st ok">✅</b> / <b class="st mid">🟡</b></td>
+<td>offline: deal from <code>greetings.json</code> by the voice</td>
+</tr>
+<tr>
+<td>speechExamples[1] remark</td>
+<td><code>small-talk.json</code>, 150 × ~100 (E-0477, in progress; was 8 fixed)</td>
+<td>none</td>
+<td><b class="st ok">✅</b> (building)</td>
+<td>offline: deal by the voice</td>
+</tr>
+<tr>
+<td>speechExamples[0] card line</td>
+<td><code>gold-samples.json</code>, 30 personas, one dealt from another persona</td>
+<td>CARD pool, 25 traits × 2-3</td>
+<td><b class="st mid">🟡</b></td>
+<td>a "leader drops by" pool per archetype, ~100, beside the remark</td>
+</tr>
+<tr>
+<td>lines.job / quest / gift</td>
+<td>one fixed "Fine. I'll get started."</td>
+<td>BARK, 4 voices × 3 × 3</td>
+<td><b class="st bad">❌</b></td>
+<td>pool per archetype × kind, ~50 each; <strong>the engine deals a line each time, no AI</strong> (generic by design; the call shrinks)</td>
+</tr>
+<tr>
+<td>bio</td>
+<td>one fixed bio</td>
+<td>template: race, background, place, turn</td>
+<td><b class="st bad">❌</b></td>
+<td>pool per background group (~30), with <code>{race}</code> <code>{place}</code> slots; dealt one as example</td>
+</tr>
+<tr>
+<td>persona, speech</td>
+<td>fixed labels</td>
+<td>archetype name; none</td>
+<td><b class="st ok">✅</b> labels (copy under 1%)</td>
+<td>keep; offline speech from the archetype's talk cue</td>
+</tr>
+<tr>
+<td>quartersUse</td>
+<td>two fixed</td>
+<td>none</td>
+<td><b class="st mid">🟡</b></td>
+<td>pool per good (~10 each), offline shown beside the good</td>
+</tr>
+</tbody>
+</table>
+<h3>run (a quest's bubbles and foe names; <code>ai/prompts/run.ts</code>)</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Pool now</th>
+<th>Offline now</th>
+<th>Status</th>
+<th>Proposal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>intro</td>
+<td>one fixed line; a merc's match remark from <code>remarks.json</code> (150 × 60 × sure/worried, E-0475)</td>
+<td>INTRO pools, 16 lines</td>
+<td><b class="st mid">🟡</b></td>
+<td>pool per archetype × situation (quest start), ~50; deal one for each speaker</td>
+</tr>
+<tr>
+<td>fight before / after</td>
+<td>fixed squad and solo lines</td>
+<td>AFTER tables, 28 fact kinds × 5</td>
+<td><b class="st bad">❌</b> / <b class="st mid">🟡</b></td>
+<td>pool per archetype × fact group (win, hurt, down, close, quick…), ~20 each; deal the speaker's</td>
+</tr>
+<tr>
+<td>check before / after</td>
+<td>CHECK_EX, 5 fixed pairs ("Someone has to")</td>
+<td>CHECK_BEFORE 5 bands × 6; AFTER 8 per result</td>
+<td><b class="st mid">🟡</b></td>
+<td>pool per check skill × odds band × result, ~20; rewrite the challenge instruction without fixed words</td>
+</tr>
+<tr>
+<td>reward end (home talk)</td>
+<td>one fixed</td>
+<td>END_LINES, 21 topics × 5</td>
+<td><b class="st mid">🟡</b></td>
+<td>pool per archetype × topic group, ~20</td>
+</tr>
+<tr>
+<td>foe names</td>
+<td>one fixed "Bone Hound"</td>
+<td>the foe's look in title case</td>
+<td><b class="st bad">❌</b></td>
+<td>pool per foe type (~20 names, <code>foes.json</code> types); offline deals one per foe</td>
+</tr>
+<tr>
+<td>boss name</td>
+<td>a dealt boss word</td>
+<td>type + boss word</td>
+<td><b class="st mid">🟡</b></td>
+<td>keep the word; a pool of ~10 boss names per foe type × word group</td>
+</tr>
+<tr>
+<td>line (room and challenge prose), start, win, retreat, wipe</td>
+<td>inputs only (rooms, curio acts from <code>locations.json</code>)</td>
+<td>location text</td>
+<td><b class="st mid">🟡</b></td>
+<td><code>locations.json</code> already holds the acts; add start/win/wipe lines per location type (~20)</td>
+</tr>
+</tbody>
+</table>
+<h3>report (the week's bubbles, the paper's comments, the epithet; <code>ai/prompts/report.ts</code>)</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Pool now</th>
+<th>Offline now</th>
+<th>Status</th>
+<th>Proposal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>bubbles</td>
+<td>two fixed sample lines</td>
+<td>REPORT_LINES, 33 note kinds × 5-6</td>
+<td><b class="st bad">❌</b> / <b class="st mid">🟡</b></td>
+<td>pool per archetype × note group (~20 per group), the speaker's dealt</td>
+</tr>
+<tr>
+<td>paper comments</td>
+<td>same two</td>
+<td><code>commentLine</code>, ~16 fixed</td>
+<td><b class="st bad">❌</b></td>
+<td>pool per event effect (~20)</td>
+</tr>
+<tr>
+<td>epithet</td>
+<td>none</td>
+<td>none (the player types one)</td>
+<td><b class="st bad">❌</b></td>
+<td>pool per background and per trait (~20), "Draw on their background" kept</td>
+</tr>
+</tbody>
+</table>
+<h3>moment, abilities, relic, theme</h3>
+<table>
+<thead>
+<tr>
+<th>Call / field</th>
+<th>Pool now</th>
+<th>Offline now</th>
+<th>Status</th>
+<th>Proposal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>moment line</td>
+<td>one fixed ("Bryn burned the stew again…")</td>
+<td>6 templates</td>
+<td><b class="st bad">❌</b></td>
+<td>pool of ~100 two-person moments with <code>{a}</code> <code>{b}</code> <code>{at}</code> slots, by tone (good, bad, plain)</td>
+</tr>
+<tr>
+<td>abilities weapon</td>
+<td>one fixed per class</td>
+<td>none (the style alone)</td>
+<td><b class="st bad">❌</b></td>
+<td>pool per fighting style (~30), offline shown as the weapon</td>
+</tr>
+<tr>
+<td>abilities name</td>
+<td>tone rule only</td>
+<td>the generic move name</td>
+<td><b class="st bad">❌</b></td>
+<td>pool per move × manner (humble, proud, cruel), ~10 each</td>
+</tr>
+<tr>
+<td>relic kind, name, line</td>
+<td>none</td>
+<td>adjective + subtype; the ticket line</td>
+<td><b class="st bad">❌</b></td>
+<td>pool per subtype: ~20 names and ~20 lines</td>
+</tr>
+<tr>
+<td>theme title, flavor</td>
+<td>none (the player's own theme)</td>
+<td>the Job name; none</td>
+<td>n/a</td>
+<td>keep: it rewrites the player's text, no offline pool needed</td>
+</tr>
+</tbody>
+</table>
+<h3>art (the Redraw writer; <code>unitart/write.ts</code>)</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Pool now</th>
+<th>Offline now</th>
+<th>Status</th>
+<th>Proposal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>look, clothes, gear, appearance, colours</td>
+<td><code>pools.json</code>, 18 race × gender tables × 45 rows, 4 dealt (3 for looks)</td>
+<td>the shared set's spec</td>
+<td><b class="st ok">✅</b></td>
+<td>keep</td>
+</tr>
+<tr>
+<td>poses, faces</td>
+<td><code>poses.json</code>, 12-15 ideas per slot, 3 dealt; work per trade 3-6</td>
+<td>the shared set</td>
+<td><b class="st ok">✅</b> / <b class="st mid">🟡</b></td>
+<td>grow work ideas to ~10 per trade; the unused <code>Medicine</code> list goes</td>
+</tr>
+<tr>
+<td>thrall look, clothes</td>
+<td>none (fall back to merc rows the writer never saw)</td>
+<td>the shared set</td>
+<td><b class="st bad">❌</b></td>
+<td>a thrall table per race × gender (rags, job piece, keepsake), ~20</td>
+</tr>
+<tr>
+<td>expression</td>
+<td>none</td>
+<td><code>''</code></td>
+<td><b class="st bad">❌</b></td>
+<td>~10 per temperament</td>
+</tr>
+</tbody>
+</table>
+<p>Not AI fields, already offline: quest card titles and hooks (<code>quest-cards.json</code>, 5,185, E-0470) and side-quest clients (<code>quest-givers.json</code>, E-0470).</p></section><section id="p-order" data-p="order"><h2>7. Proposed order</h2><ol>
+<li>Finish E-0477 (remarks), with its review and top-up.</li>
+<li>The reply lines (job, quest, gift): pool per archetype, dealt by the engine, cut from the recruit call.</li>
+<li>The run's bubbles: intro, fight, check, home talk, per archetype × situation (the bulk of FT-087's offline speech).</li>
+<li>The run's challenge wording and check pool; foe names per foe type.</li>
+<li>The week's bubbles and paper comments; the moment pool.</li>
+<li>Weapons, ability names, epithets, bios, quarters uses, relic names and lines.</li>
+<li>The art gaps (thrall looks, expressions, work ideas).</li>
+</ol></section></main>
+<script>{
+const ps=[...document.querySelectorAll('section')],ls=[...document.querySelectorAll('nav a')];
+document.querySelectorAll('main table').forEach(t=>{const w=document.createElement('div');w.className='tw';t.replaceWith(w);w.append(t)});
+const show=()=>{const h=location.hash.slice(1),id=ps.some(p=>p.dataset.p===h)?h:ps[0].dataset.p;ps.forEach(p=>p.classList.toggle('on',p.dataset.p===id));ls.forEach(a=>a.setAttribute('aria-current',a.dataset.t===id))};
+addEventListener('hashchange',show);show();
+}</script></body></html>
