@@ -9,6 +9,7 @@ import { injuryWords, prizeWords } from './foresee';
 import { momentWords } from './moments';
 import { checkChance, checkItem, checker } from './run';
 import { factionTie } from '../factions/relations';
+import { estimateQuest } from '../fight';
 
 const bareName = (name: string): string => name.replace(/^The /, '');
 
@@ -502,13 +503,28 @@ const INTRO_ITEM = ['Brought something, just in case.', 'I packed a little extra
  *  the quest's client, {client} its name, {people} the merc's own faction */
 const INTRO_OWN = ['The {client} sent this one. My own people.', "This one's for my people. Let's do it right.", "I know the {client}. They'll pay what they promised.", "My people asked for us. I won't let them down."];
 const INTRO_RIVAL = ['Working for the {client}? My people are fighting them.', "{client} coin. I don't like it.", "The {client}. Fine. But I won't pretend I'm happy.", "If the {people} hear I took this job, I'm in trouble."];
+/** D-1103 point 1329 (the designer: "add another possible start of battle comment: if injury rate is >90% and >50% and >20%"): the
+ *  squad's injury odds as the board shows them (estimateQuest's `hurt`: someone goes down in that share of runs), in three bands */
+export const RISK_AT = [0.2, 0.5, 0.9] as const;
+export function riskTier(s: GameState, run: Pick<Run, 'squad' | 'quest' | 'items'>): { tier: 0 | 1 | 2 | 3; hurt: number } {
+  const hurt = run.squad.length ? estimateQuest(s, run.quest, [...run.squad], P.fight.oddsRuns, run.items).hurt : 0;
+  return { tier: RISK_AT.filter(x => hurt > x).length as 0 | 1 | 2 | 3, hurt };
+}
+/** the opener on a risky job, by band (over 20%, 50%, 90%) */
+const INTRO_RISK: readonly (readonly string[])[] = [[],
+  ['Could get rough out there.', 'Stay sharp. Somebody might get hurt.', "This isn't an easy one. Careful.", "Let's not get careless on this one."],
+  ['Odds are one of us gets hurt.', 'Watch yourselves. This could go badly.', "I'd bet on a few bruises at least.", 'Keep the bandages close.'],
+  ["We're not all walking out of this one unhurt.", 'Get the bandages ready. We will need them.', "Somebody's going down on this job. Count on it.", 'This one is going to hurt. Brace yourselves.'],
+];
 export function stockIntro(s: GameState, run: Run): SpeechLine[] {
   const place = run.quest.deal?.place ?? '', key = `${s.seed}:${run.quest.id}:intro`, sq = run.squad;
   const open = INTRO_OPEN.filter(l => place || !l.includes('{place}'));
   const tied = sq.map(id => { const m = findUnit(s, id); return m ? { id, tie: factionTie(s, m, run.quest.faction?.id) } : null; }).find(x => x?.tie);
+  // point 1329: on a risky job, half the time (hashed) the opener is about the odds of getting hurt; a faction tie still comes first
+  const risk = !tied?.tie && hash(`${key}:risk`) % 2 === 0 ? riskTier(s, run).tier : 0;
   const out: SpeechLine[] = tied?.tie
     ? [{ speaker: tied.id, text: hashPick(`${key}:tie`, tied.tie.kind === 'own' ? INTRO_OWN : INTRO_RIVAL).replace('{client}', bareName(tied.tie.client.name)).replace('{people}', bareName(tied.tie.people.name)) }]
-    : [{ speaker: sq[hash(key) % sq.length] ?? '', text: hashPick(`${key}:open`, open).replace('{place}', place) }];
+    : [{ speaker: sq[hash(key) % sq.length] ?? '', text: risk ? hashPick(`${key}:riskline`, INTRO_RISK[risk]!) : hashPick(`${key}:open`, open).replace('{place}', place) }];
   if (sq.length > 1) {
     const who = sq.filter(id => id !== out[0]!.speaker)[hash(`${key}:who`) % (sq.length - 1)]!, kit = !!run.items?.[who] && hash(`${key}:kit`) % 2 === 0;
     out.push({ speaker: who, text: hashPick(`${key}:reply`, kit ? INTRO_ITEM : INTRO_REPLY) });

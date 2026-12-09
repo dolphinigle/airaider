@@ -9,7 +9,7 @@
 import pool from '../data/remarks.json';
 import { raceLabel } from '../data/content';
 import { answersWeird, fightMerc, matchups, placeBonus } from '../fight';
-import { checkOdds } from '../quest/dialogue';
+import { RISK_AT, checkOdds, riskTier } from '../quest/dialogue';
 import { checker } from '../quest/run';
 import { archetypeName, maxHp, unitArchetypes } from '../roster';
 import type { GameState, Merc, Quest, Run } from '../types';
@@ -82,10 +82,13 @@ export function squadMatches(s: GameState, run: Pick<Run, 'squad' | 'quest' | 'i
   return out;
 }
 
+const RISK = ['', 'someone may well get hurt on this job', 'someone will more likely than not get hurt on this job', 'someone will almost surely get hurt on this job'];
 /** D-1103 point 1176: the quest's own odd terms (a faction's weird mod no squad merc answers, the foes' elite mod), as rumour or the client's wish */
-function questOdd(s: GameState, q: Quest, squad: readonly string[]): string[] {
+export function questOdd(s: GameState, q: Quest, squad: readonly string[], items?: Run['items']): string[] {
   const w = q.faction?.weird, answered = !!w && squad.some(id => { const m = findMerc(s, id); return !!m && answersWeird(m, w); });
+  const risk = riskTier(s, { quest: q, squad: [...squad], ...(items ? { items } : {}) }).tier; // D-1103 point 1329: the injury odds, over 20 / 50 / 90%
   return [
+    risk ? `the odds say ${RISK[risk]} (someone goes down in over ${Math.round(RISK_AT[risk - 1]! * 100)}% of runs)` : '',
     w && !answered ? `the client wants it done their way: ${w.kind === 'skill' ? `a merc who fights with ${w.skill} will shine` : `${raceLabel(w.race)} mercs will shine`}, the rest will struggle` : '',
     q.elite ? ODD_ELITE[q.elite] ?? '' : '',
   ].filter(Boolean);
@@ -104,7 +107,7 @@ const LIKE = 3;
  */
 export function dealRemarks(s: GameState, run: Pick<Run, 'squad' | 'quest' | 'items'>): Remark[] {
   const q = run.quest, key = `${s.seed}:${q.id}:${run.squad.join(',')}:remark`;
-  const all: Remark[] = [...questOdd(s, q, run.squad).map(about => ({ about })), ...squadMatches(s, run)];
+  const all: Remark[] = [...questOdd(s, q, run.squad, run.items).map(about => ({ about })), ...squadMatches(s, run)];
   const order = all.map(r => [r, hash(`${key}:${r.about}`)] as const).sort((a, b) => Number(!!b[0].tie) - Number(!!a[0].tie) || a[1] - b[1]).map(x => x[0]); // point 1311: a faction tie first
   const n = run.squad.length > 1 && hash(`${key}:two`) % 2 === 0 ? 2 : 1, out: Remark[] = [];
   for (const r of order) if (out.length < n && !out.some(x => x.id === r.id)) out.push(r);

@@ -145,3 +145,23 @@ describe('D-1103 point 1317: a merc in the wrong place in the line says so', () 
     expect(seen).toBeGreaterThan(0);
   });
 });
+
+describe('D-1103 point 1329: the injury odds as a start-of-quest comment', () => {
+  it("bands the board's injury odds (over 20 / 50 / 90%) into the quest's odd terms; none at 20% or under", async () => {
+    const { riskTier, RISK_AT } = await import('../src/engine/quest/dialogue');
+    const { questOdd } = await import('../src/engine/text/remarks');
+    const seen = new Set<number>();
+    for (let seed = 1; seed <= 6; seed++) for (const qi of [0, 1, 2]) {
+      const s = depart(seed, qi), run = s.quest.run!;
+      for (const level of [run.quest.level, run.quest.level + 12]) {
+        const q = { ...run.quest, level }, { tier, hurt } = riskTier(s, { ...run, quest: q });
+        seen.add(tier);
+        expect(tier).toBe(RISK_AT.filter(x => hurt > x).length);
+        const said = questOdd(s, q, run.squad, run.items).filter(x => x.startsWith('the odds say'));
+        expect(said).toHaveLength(tier ? 1 : 0);
+        if (tier) expect(said[0]).toContain(`over ${Math.round(RISK_AT[tier - 1]! * 100)}% of runs`);
+      }
+    }
+    expect(seen.has(3)).toBe(true); // a quest far over the squad's level: someone almost surely goes down
+  });
+});
