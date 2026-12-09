@@ -99,9 +99,14 @@ function GoodCard({ s, good, h, n, set }: { s: GameState; good: string; h?: Held
 function Short({ s, held, order, set, rows }: { s: GameState; held: Map<string, Held>; order: Order; set: (g: string, n: number) => void; rows: string[] }) {
   if (!rows.length) return null;
   const fams = stallFamilies(s), built = !!s.base.buildings.Market, closed = marketClosed(s);
+  // D-1103 point 1301 (the designer: "add a market button to buy all shortage", ""add to basket" all shortage"): every short good on sale, its Cover amount
+  const covers = rows.flatMap(g => { const h = held.get(g)!, f = fams.find(x => x.goods.includes(g)), n = shortOf(h); return built && !closed && f?.open && n > (order[g] ?? 0) ? [{ g, n }] : []; });
+  const coverGold = covers.reduce((a, x) => a + stallCost(s, x.g, x.n), 0);
   return (
     <div className="mk-short" data-testid="mk-short">
-      <h3 className="uh">⚠ Running short <small>run out within {P.food.lowWeeks} weeks · "Cover" buys what this week lacks, "+1 wk" a week of what you use</small></h3>
+      <h3 className="uh">⚠ Running short <small>run out within {P.food.lowWeeks} weeks · "Cover" buys what this week lacks, "+1 wk" a week of what you use</small>
+        {covers.length > 0 && <button type="button" className="btn small go" data-testid="mk-cover-all" onClick={() => covers.forEach(x => set(x.g, x.n))}
+          {...tip(['Add every shortage to the basket', covers.map(x => `${x.g} ${x.n}`).join(', '), `about 🪙${coverGold}`])}>🧺 Add all shortages: {covers.length} · 🪙{coverGold}</button>}</h3>
       {rows.map(g => {
         const h = held.get(g)!, f = fams.find(x => x.goods.includes(g)), sold = built && !closed && !!f?.open, wk = wkOf(h), cover = shortOf(h);
         return (

@@ -171,7 +171,9 @@ function sync() {
 }
 
 export function setGameMusic(homeSeason: string | null, questPlace: string | null, opensInCombat = false) {
-  if (victoryCue || place !== questPlace || (!!season !== !!homeSeason)) {
+  // D-1103 point 1301 (the designer: "it is still playing in spring. i think theres a bug where season change doesnt change the bg music"):
+  // a new season at home fades the old season's song out for one of its own (was: only home vs quest changed it)
+  if (victoryCue || place !== questPlace || season !== homeSeason) {
     clearScene();
     combat = !!questPlace && opensInCombat;
   }
