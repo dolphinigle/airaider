@@ -20,7 +20,7 @@ import { pensOpen } from '../roster/captives';
 import { ticketLine } from '../text';
 import { CAPTIVE_MARKET } from '../base/tree';
 import { EMBASSY, favourKey, factionsOpen, hasBlueprint, raceBlueprint, t5Blueprint } from './keys';
-import { forecastRelations, relationText, runningRelations } from './relations';
+import { forecastRelations, originOf, relationText, runningRelations } from './relations';
 import { postEvent } from '../events/post';
 import { POSTS } from '../events/data';
 import { dealOdds, dealWeight, factionPeopleLine } from './deals';
@@ -272,13 +272,7 @@ export function blueprintNews(b: BlueprintGot): { title: string; headline: strin
 
 // ------------------------------------------------------------ a merc's origin (point 425)
 
-/** D-1122 (Claude's reading of point 425): a unit's origin faction, flavour only: its race's faction, or the factionless
- *  (P.factions.factionless of the time), read from the seed and its id (no rng draw, so every seed plays as before). */
-export function originOf(s: GameState, m: Pick<Merc, 'id' | 'traits'>): FactionDef | null {
-  const race = m.traits.find(t => t.kind === 'race')?.name, f = race ? FACTION_OF_RACE[race as keyof typeof FACTION_OF_RACE] : undefined;
-  if (!f) return null;
-  return (hash(`${s.seed}:origin:${m.id}`) % 1000) / 1000 < P.factions.factionless ? null : f;
-}
+export { originOf } from './relations'; // moved beside factionTie (D-1103 point 1311)
 export const originText = (s: GameState, m: Pick<Merc, 'id' | 'traits'>): string => originOf(s, m)?.name ?? NO_FACTION;
 
 // ------------------------------------------------------------ the views both UIs read

@@ -249,7 +249,7 @@ export function App() {
   // the Morale button: offered where a door or a way back is listed; the path itself is found on the press (it steps copies)
   const toScreen = (screen: 'needs' | 'terror'): boolean => game.phase === 'plan' && game.screen.name !== screen && cs.some(c => c.cmd.t === 'back' || (c.cmd.t === 'open' && c.cmd.screen === screen));
   const toNeeds = toScreen('needs'), toTerror = toScreen('terror');
-  const props: ScreenProps = { s: game, cs, send, act, toast, prefs, setPrefs, aiOn: ai.mode !== 'off', aiWait, prepping: ai.enabled && ai.mode !== 'off' ? prepPending(game) > 0 : null, reportWriting: ai.enabled && ai.mode !== 'off' ? reportPending(game) > 0 : null };
+  const props: ScreenProps = { s: game, cs, send, act, toast, prefs, setPrefs, ...(game.report && game.phase === 'plan' ? { onLast: () => setLastReport(true) } : {}), aiOn: ai.mode !== 'off', aiWait, prepping: ai.enabled && ai.mode !== 'off' ? prepPending(game) > 0 : null, reportWriting: ai.enabled && ai.mode !== 'off' ? reportPending(game) > 0 : null };
   const trayOn = !showRun && game.phase === 'plan', endC = cs.find(c => c.id === 'end');
   const lastOn = lastReport && trayOn && !!game.report; // D-1103 point 1296: last week's report, read only, over the screen
   const weekOpen = !showRun && !pull && game.phase === 'plan';
@@ -264,7 +264,7 @@ export function App() {
         onPens={!showRun && game.phase === 'plan' && game.screen.name !== 'pens' ? () => act({ t: 'open', screen: 'pens' }) : undefined}
         onMorale={!showRun && toNeeds ? () => { for (const c of topPath(gameRef.current ?? game, 'needs') ?? []) act(c.cmd); } : undefined}
         onTerror={!showRun && toTerror ? () => { for (const c of topPath(gameRef.current ?? game, 'terror') ?? []) act(c.cmd); } : undefined} />
-      <main className={`stagewrap${showRun ? '' : ' withres'}${trayOn ? ' withtray' : ''}${!showRun && (game.screen.name === 'base' || game.screen.name === 'jobs') ? ' wide' : ''}`}>
+      <main className={`stagewrap${showRun ? '' : ' withres'}${trayOn && !lastOn ? ' withtray' : ''}${!showRun && !lastOn && (game.screen.name === 'base' || game.screen.name === 'jobs') ? ' wide' : ''}`}>
         {/* D-0451, D-0452 (E-0123): the resource rail; hidden while the run plays, so the battle takes the full width */}
         {!showRun && <ResourcePanel s={game} cs={cs} act={act} send={send} />}
         <div className="stagecol">
@@ -274,7 +274,7 @@ export function App() {
             : View ? <View key={`${game.screen.name}:${game.screen.id ?? ""}`} {...props} /> : <Stub {...props} />}
         </div>
         {/* D-0700: the merc panel on the right, mirroring the stock panel (every planning screen; not the run, the reward, the report) */}
-        {trayOn && <Tray s={game} cs={cs} />}
+        {trayOn && !lastOn && <Tray s={game} cs={cs} />}{/* D-1103 point 1312: last week's report is laid out as in the report phase (no tray) */}
       </main>
       <ToastLayer />
       {barkPop && (() => { const m = game.roster.mercs.find(x => x.id === barkPop.unit); return m ? <div className="barkpop" key={barkPop.n}><SpeechBubble m={m} line={barkPop.line} testid="bark" voice={null} /></div> : null; })()}

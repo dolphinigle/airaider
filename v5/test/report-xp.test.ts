@@ -98,6 +98,7 @@ describe('report skill level-ups (D-0543)', () => {
     m.level = Math.max(...Object.values(m.skills).map(v => v!.level));
     for (const o of s.roster.mercs) if (o.id !== m.id) for (const v of Object.values(o.skills)) v!.xp = 0; // nobody else levels up at End week: level-ups outrank skill-ups for the comments, and one skill-up comment is taken
     s.events.active = []; // no event this week: an event's comment outranks a skill-up (the fixture's week 3 moved with D-0804's dice)
+    s.base.prestige.rungs = 99; // no Prestige rung paid this week: a rung's comment outranks it too (the fixture's week 3 paid one once T1 purchases held 2, D-1103 point 1310)
     resolveWeek(s, [], []);
     expect(sk.level).toBeGreaterThanOrEqual(2); // D-1158 (D-1103 point 644): the Lv 1 bar's week x its boost may carry past Lv 2
     expect(s.report!.skillUps).toContainEqual({ unit: m.id, skill, from: 1, to: sk.level });

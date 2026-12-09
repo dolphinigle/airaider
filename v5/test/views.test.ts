@@ -294,8 +294,10 @@ describe('week/views: a good stopped for want of an input', () => {
     expect(k.value).toBeGreaterThan(0);
   });
   it('is empty when the good reached its target and was then eaten, with its inputs in stock', () => {
-    // a Tailor making linen (flax) to 1; linen is a ration good, so the week's needs eat some after it is made
+    // a Tailor making linen (flax) to 1; the Laundry's need uses linen, so the week eats some after it is made (the test builds the Laundry:
+    // the auto-player's week 9 had one until T1 purchases held 2 Prestige, D-1103 point 1310)
     const s = clone(s0), id = takeWorker(s);
+    s.base.buildings.Laundry ??= makeBuilding('Laundry');
     const tw = s.roster.mercs.find(m => m.id === id)!;
     tw.skills.Tailoring = { star: 3, level: 5, xp: 0 }; tw.moraleLevel = 20; // enough work to reach the target (D-1080 re-dealt the skills; E-0383: its Morale no cap on the work)
     const b = makeBuilding('Tailor');

@@ -127,9 +127,9 @@ function simulate1(x) {
     // bought at the stall (D-1087 point 2: the purchases' materials, at the T1 markup)
     const gen = [0, 0], s1 = stepT1.share;
     const spendMats = (wp, mix) => { for (const [g, sh] of Object.entries(mix)) { if (HOME.has(g)) st[g] = (st[g] ?? 0) - wp * sh; else gold -= wp * sh * T.GOODS_MARKUP[0] * T.WP_TO_GOLD; } };
-    while (bought < capBuys && free() >= 1) {
+    while (bought < capBuys) {
       const h = pool[0] > 1e-9 ? 0 : half && pool[1] > 1e-9 ? 1 : -1;
-      if (h < 0) break;
+      if (h < 0 || free() < held1 * holdShare[h] - 1e-9) break; // the engine's gate: the purchase's own Prestige free (was free() >= 1, right only while a T1 purchase held 1; point 1310)
       inUse += held1 * holdShare[h]; gen[h]++; bought++; pool[h]--; // the half's holding share: the people buildings' purchases hold none (D-1103 point 1267)
       if (h === 0) { gold -= priceT1[1]; spendMats(priceT1[0], mixT1); }
       else { gold -= (1 - s1) * priceT15[1] + s1 * stepPrice[1]; spendMats((1 - s1) * priceT15[0] + s1 * stepPrice[0], mixT15); } }

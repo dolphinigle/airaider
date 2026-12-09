@@ -98,3 +98,32 @@ describe('D-1103 point 1216: the deal', () => {
     }
   });
 });
+
+describe('D-1103 point 1311: faction quests trigger the mercs\' own comments', () => {
+  it('a merc of the client\'s people, or of its foe in a running conflict, is the remark dealt first, and opens the stock intro', async () => {
+    const { originOf, factionTie } = await import('../src/engine/factions/relations');
+    const { stockIntro } = await import('../src/engine/quest/dialogue');
+    let own = 0, rival = 0;
+    for (let seed = 1; seed <= 8; seed++) {
+      const s = depart(seed, 0), run = s.quest.run!, m = findMerc(s, run.squad[0]!)!, o = originOf(s, m);
+      if (!o) continue;
+      // the client is the merc's own people
+      const q1 = { ...run.quest, faction: { id: o.id, envoy: 'x', favour: {} } }, r1 = { ...run, quest: q1 };
+      expect(factionTie(s, m, o.id)?.kind).toBe('own');
+      expect(dealRemarks(s, r1)[0]).toMatchObject({ id: m.id, sure: true, about: expect.stringContaining('own people') });
+      expect(dealRemarks(s, r1)[0]).not.toHaveProperty('tie');
+      expect(stockIntro(s, r1)[0]!.speaker).toBe(m.id);
+      own++;
+      // a client at war with the merc's people
+      const foe = ['jarldom', 'kingdom', 'woods', 'horde'].find(id => id !== o.id)!;
+      s.factions = { lanes: {}, blueprints: [], relations: [{ id: 'r', a: foe, b: o.id, kind: 'military', stance: 'conflict', announced: 1, starts: 1, ends: 99 }] };
+      const r2 = { ...run, quest: { ...run.quest, faction: { id: foe, envoy: 'x', favour: {} } } };
+      expect(factionTie(s, m, foe)).toMatchObject({ kind: 'rival', shape: 'War' });
+      expect(dealRemarks(s, r2)[0]).toMatchObject({ id: m.id, sure: false, about: expect.stringContaining('war with them') });
+      expect(stockIntro(s, r2)[0]!.speaker).toBe(m.id);
+      rival++;
+    }
+    expect(own).toBeGreaterThan(0);
+    expect(rival).toBeGreaterThan(0);
+  });
+});

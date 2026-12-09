@@ -595,7 +595,7 @@ export const P = {
     // one week back at the recount of every week number that is a multiple of `refillWeeks` (12, 24, ...), before that week's spend.
     grace: { weeks: 3, refillWeeks: 12 },
     roomPrestige: 0,        // E-0357 (D-0854: "the MANPOWER should be the main gate not this"): a room or cell holds this much Prestige (was 1 + copies past the start: rooms waited on Prestige, the rungs' own currency, and stood full while the limit had space 50-70% of weeks 1-20)
-    purchase: [1, 8, 20, 45], // balance-numbers.md "time": the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier); was [1, 5, 15, 33]
+    purchase: [2, 7, 20, 45], // balance-numbers.md "time": the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier); D-1103 point 1310: T1 at least 2 (raw 1.95), the tiers above re-derived; was [1, 8, 20, 45]
   },
 
   // ------------------------------------------------------------ mercs, thralls, relics (mercs.md, D-0298, D-0299, D-0304; balance.md "Mercs")

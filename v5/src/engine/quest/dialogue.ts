@@ -8,6 +8,9 @@ import { attackSkill, avatarTitle, isAvatar } from '../roster';
 import { injuryWords, prizeWords } from './foresee';
 import { momentWords } from './moments';
 import { checkChance, checkItem, checker } from './run';
+import { factionTie } from '../factions/relations';
+
+const bareName = (name: string): string => name.replace(/^The /, '');
 
 /** The nodes that may speak: the line before its treasure node (D-1103 point 153: the treasure has no roll and no bubble). */
 export const speakingLength = (q: { nodes: readonly { kind: string }[] }): number => q.nodes.filter(n => n.kind !== 'treasure').length;
@@ -495,10 +498,17 @@ const INTRO_OPEN = ['Right, off to {place}.', 'So this is the job.', "I've heard
 const INTRO_REPLY = ["Stay close and we'll be fine.", "Let's get paid.", 'Lead the way.', "I'm ready when you are.", 'Quiet now. Move.', 'Could be worse.'];
 /** designer 2026-11-20: the reply by a merc who packed a battle item, half the time (hashed) */
 const INTRO_ITEM = ['Brought something, just in case.', 'I packed a little extra.', 'Came prepared this time.', 'Got my kit. Ready.'];
+/** D-1103 point 1311 (the designer: "faction quests can also trigger specific comments from the mercs"): the opener of a merc tied to
+ *  the quest's client, {client} its name, {people} the merc's own faction */
+const INTRO_OWN = ['The {client} sent this one. My own people.', "This one's for my people. Let's do it right.", "I know the {client}. They'll pay what they promised.", "My people asked for us. I won't let them down."];
+const INTRO_RIVAL = ['Working for the {client}? My people are fighting them.', "{client} coin. I don't like it.", "The {client}. Fine. But I won't pretend I'm happy.", "If the {people} hear I took this job, I'm in trouble."];
 export function stockIntro(s: GameState, run: Run): SpeechLine[] {
   const place = run.quest.deal?.place ?? '', key = `${s.seed}:${run.quest.id}:intro`, sq = run.squad;
   const open = INTRO_OPEN.filter(l => place || !l.includes('{place}'));
-  const out: SpeechLine[] = [{ speaker: sq[hash(key) % sq.length] ?? '', text: hashPick(`${key}:open`, open).replace('{place}', place) }];
+  const tied = sq.map(id => { const m = findUnit(s, id); return m ? { id, tie: factionTie(s, m, run.quest.faction?.id) } : null; }).find(x => x?.tie);
+  const out: SpeechLine[] = tied?.tie
+    ? [{ speaker: tied.id, text: hashPick(`${key}:tie`, tied.tie.kind === 'own' ? INTRO_OWN : INTRO_RIVAL).replace('{client}', bareName(tied.tie.client.name)).replace('{people}', bareName(tied.tie.people.name)) }]
+    : [{ speaker: sq[hash(key) % sq.length] ?? '', text: hashPick(`${key}:open`, open).replace('{place}', place) }];
   if (sq.length > 1) {
     const who = sq.filter(id => id !== out[0]!.speaker)[hash(`${key}:who`) % (sq.length - 1)]!, kit = !!run.items?.[who] && hash(`${key}:kit`) % 2 === 0;
     out.push({ speaker: who, text: hashPick(`${key}:reply`, kit ? INTRO_ITEM : INTRO_REPLY) });

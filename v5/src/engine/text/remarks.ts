@@ -15,11 +15,15 @@ import { archetypeName, maxHp, unitArchetypes } from '../roster';
 import type { GameState, Merc, Quest, Run } from '../types';
 import { findMerc, hash } from '../util';
 import { hashDeal } from './atoms';
+import { factionTie } from '../factions/relations';
+
+/** a faction's name without its leading article ("the The Throne" never) */
+export const bare = (name: string): string => name.replace(/^The /, '');
 
 /** a squad merc's match on the quest: who, what it is in words, and whether it suits them (sure) or works against them */
-export interface Match { id: string; about: string; sure: boolean }
+export interface Match { id: string; about: string; sure: boolean; tie?: boolean } // tie: a faction tie (point 1311), dealt first
 /** a dealt remark: a merc's match with lines from its archetype's pool, or (no id) the quest's own odd term */
-export interface Remark { id?: string; about: string; sure?: boolean; like?: string[] }
+export interface Remark { id?: string; about: string; sure?: boolean; like?: string[]; tie?: boolean }
 
 const POOL: Readonly<Record<string, { sure: readonly string[]; worried: readonly string[] }>> = pool;
 /** D-1103 point 1178: a damage type as the thing a merc brings */
@@ -63,6 +67,11 @@ export function squadMatches(s: GameState, run: Pick<Run, 'squad' | 'quest' | 'i
     const f = first(m);
     for (const k of skills) if (checker(mercs, k)?.id === m.id && checkOdds(s, run, k) === 'very likely') out.push({ id: m.id, about: `a step ahead needs ${k}, and ${f} is good at it`, sure: true });
     if (w && answersWeird(m, w)) out.push({ id: m.id, about: w.kind === 'skill' ? `the client wants the fighting done with ${w.skill}, and that is how ${f} fights` : `the client wants ${raceLabel(w.race)} mercs, and ${f} is one`, sure: true });
+    // D-1103 point 1311 (the designer: "faction quests can also trigger specific comments from the mercs"): the client is the merc's own
+    // people, or its people's foe in a conflict running now
+    const tie = factionTie(s, m, q.faction?.id);
+    if (tie) out.push(tie.kind === 'own' ? { id: m.id, about: `the job comes from the ${bare(tie.client.name)}, ${f}'s own people`, sure: true, tie: true }
+      : { id: m.id, about: `the job comes from the ${bare(tie.client.name)}, and ${f}'s people, the ${bare(tie.people.name)}, are in a ${tie.shape!.toLowerCase()} with them`, sure: false, tie: true });
     const fm = fightMerc(s, m, maxHp(m));
     for (const c of matchups(fm, q)) { const about = chipWords(c.trait, c.good, f, fm.cls, fm.type ?? ''); if (about) out.push({ id: m.id, about, sure: c.good }); }
   }
@@ -92,11 +101,12 @@ const LIKE = 3;
 export function dealRemarks(s: GameState, run: Pick<Run, 'squad' | 'quest' | 'items'>): Remark[] {
   const q = run.quest, key = `${s.seed}:${q.id}:${run.squad.join(',')}:remark`;
   const all: Remark[] = [...questOdd(s, q, run.squad).map(about => ({ about })), ...squadMatches(s, run)];
-  const order = all.map(r => [r, hash(`${key}:${r.about}`)] as const).sort((a, b) => a[1] - b[1]).map(x => x[0]);
+  const order = all.map(r => [r, hash(`${key}:${r.about}`)] as const).sort((a, b) => Number(!!b[0].tie) - Number(!!a[0].tie) || a[1] - b[1]).map(x => x[0]); // point 1311: a faction tie first
   const n = run.squad.length > 1 && hash(`${key}:two`) % 2 === 0 ? 2 : 1, out: Remark[] = [];
   for (const r of order) if (out.length < n && !out.some(x => x.id === r.id)) out.push(r);
   return out.map(r => {
     const m = r.id ? findMerc(s, r.id) : undefined, p = m && poolOf(s, m);
-    return p ? { ...r, like: hashDeal(`${key}:${r.id}:like`, r.sure ? p.sure : p.worried, LIKE) } : r;
+    const { tie: _t, ...rest } = r; // the prompt's remark carries no flag
+    return p ? { ...rest, like: hashDeal(`${key}:${r.id}:like`, r.sure ? p.sure : p.worried, LIKE) } : rest;
   });
 }

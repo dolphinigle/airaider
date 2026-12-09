@@ -871,14 +871,17 @@ function deriveOnce(C) {
   // a tier holds = the Prestige held at the tier's peak (the jump level), less what the lower tiers' purchases hold, over the holding
   // purchases the tier buys (the tree's purchases a week x the holding share x the tier's weeks). Replaces pass 1's "what the tier's
   // tightest level can hold" (Claude's, never ruled).
+  // D-1103 point 1310 (the designer: "it feels 1 is too low for T1. 8 and 20 feels about right", then "yes." to 2 / 7 / 20 / 45): a T1
+  // purchase holds at least 2 (its raw 1.95 rounded down to 1 halved it); the tiers above re-derive from what T1 then holds
+  const holdOf = (i, x) => Math.max(i === 0 ? 2 : 1, Math.floor(x));
   pr.purchaseRaw = []; pr.tight = [];
   for (let i = 0, lower = 0; i < 4; i++) {
     const Lp = T.TIER_PEAK[i], rate = (D.treePer[i] * D.count[i].holding) / D.count[i].all, wk = sum(LEVELS.filter(L => tierOf(L) === i + 1).map(L => D.weeks[L - 1]));
     const x = (pr.held[Math.min(Lp, T.MAX_LEVEL - 1)] - lower) / Math.max(1e-9, rate * wk); // held at the end of the peak (pr.held[L] is row L + 1)
     pr.purchaseRaw.push(x); pr.tight.push(Lp);
-    lower += Math.max(1, Math.floor(x)) * rate * wk;
+    lower += holdOf(i, x) * rate * wk;
   }
-  pr.purchase = pr.purchaseRaw.map(x => Math.max(1, Math.floor(x))); // whole Prestige (rounded down, so the held at the peak covers the tier's holds); 1 the least (D-1061)
+  pr.purchase = pr.purchaseRaw.map((x, i) => holdOf(i, x)); // whole Prestige (rounded down, so the held at the peak covers the tier's holds); 1 the least (D-1061), T1 at least 2 (point 1310)
   pr.purchase.forEach((x, i) => { if (pr.purchaseRaw[i] < 0.5) bad('R40', `a T${i + 1} purchase would hold ${r2(pr.purchaseRaw[i])} Prestige`, 'PRESTIGE_STAFF or BOUGHT'); });
   pr.purchase.forEach((x, i) => { if (i && x <= pr.purchase[i - 1]) bad('R40', `a T${i + 1} purchase holds ${x} Prestige, not more than a T${i} one`, 'PRESTIGE_STAFF'); });
   // D-1103 point 1279: the Port's bonus reads the gold earned over the game, 90% at X = the gold the table's company takes in by Lv 21 (the

@@ -161,7 +161,7 @@ function Seg<T extends string>({ label, value, items, onPick, testid }: { label:
 
 type Cam = { k: number; fx: number; fy: number; anim?: boolean };
 
-export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) {
+export function Hold({ s, cs, send, act, toast, prefs, setPrefs, onLast }: ScreenProps) {
   const v: HoldView = { ...VIEW, ...prefs.hold };
   const set = <K extends keyof HoldView>(k: K, x: HoldView[K]): void => setPrefs(p => ({ ...p, hold: { ...VIEW, ...p.hold, [k]: x } }));
   const season = dev('season', 4) ?? seasonAt(s, s.week).index + 1, tier = dev('tier', 6), biome = baseBiome(s);
@@ -342,6 +342,7 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
         <nav className="hdoors hui" data-testid="doors" aria-label="Doors">
           {doors.map(d => <span key={d.id} className="door" data-door={d.id}><IconBtn icon={d.icon} tip={[d.label]} c={d.c} send={send}
             badge={d.id === 'board' && noQuestThisWeek(s) ? { kind: 'warn', tip: ['Nobody on a quest this week', s.quest.plan.quest ? 'the squad is not full' : 'no quest picked', 'Open the board'] } : d.id === 'unknowns' && s.roster.tickets.length ? s.roster.tickets.length : d.id === 'inventory' ? (s.inv?.stacks ?? []).reduce((n, x) => n + x.n, 0) || undefined : d.id === 'relics' ? s.roster.relics.filter(r => !r.holder).length || undefined : undefined} /></span>)}
+          {onLast && <span className="door" data-door="last" data-testid="door-last-report"><IconBtn icon="📜" tip={['Last week', `Reread the week ${s.report?.week ?? ''} end-of-week report`]} onClick={onLast} /></span>}{/* D-1103 point 1312 (the designer: "i still dont see it from the menu above, ie the world map, news, etc") */}
           {!relicMenuOpen(s) && <span className="door" data-door="relics-locked" data-testid="relics-locked"><IconBtn icon="🏺" tip={['Relics', relicMenuState(s).state]} why={relicMenuState(s).state} badge={{ kind: 'lock' }} onClick={undefined} /></span>}
           {!inventoryOpen(s) && <span className="door" data-door="inventory-locked" data-testid="inventory-locked"><IconBtn icon="🎒" tip={['Inventory', inventoryLine(s)]} why={inventoryLine(s)} badge={{ kind: 'lock' }} onClick={undefined} /></span>}
         </nav>

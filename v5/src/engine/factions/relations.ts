@@ -9,8 +9,8 @@
 // calendar; for now its line goes to the week's report.
 
 import { P } from '../params';
-import { FACTION, FACTIONS } from '../data/factions';
-import type { FactionsState, GameEvent, GameState, RelationEvent, RelationKind, RelationStance } from '../types';
+import { FACTION, FACTIONS, FACTION_OF_RACE, type FactionDef } from '../data/factions';
+import type { FactionsState, GameEvent, GameState, Merc, RelationEvent, RelationKind, RelationStance } from '../types';
 import { chance, int, pick, seedRng } from '../rng';
 import { hash } from '../util';
 import { postEvent } from '../events/post';
@@ -96,4 +96,24 @@ export function relationWeek(s: GameState, ev: GameEvent[]): string[] {
   }
   if (kept.length || s.factions?.relations) stateOf(s).relations = kept;
   return lines;
+}
+
+/** D-1122 (Claude's reading of point 425): a unit's origin faction, flavour only: its race's faction, or the factionless
+ *  (P.factions.factionless of the time), read from the seed and its id (no rng draw, so every seed plays as before). */
+export function originOf(s: GameState, m: Pick<Merc, 'id' | 'traits'>): FactionDef | null {
+  const race = m.traits.find(t => t.kind === 'race')?.name, f = race ? FACTION_OF_RACE[race as keyof typeof FACTION_OF_RACE] : undefined;
+  if (!f) return null;
+  return (hash(`${s.seed}:origin:${m.id}`) % 1000) / 1000 < P.factions.factionless ? null : f;
+}
+/**
+ * D-1103 point 1311 (the designer: "faction quests can also trigger specific comments from the mercs"): a unit's tie to a faction quest's
+ * client: `own` its own people (its origin faction, originOf), `rival` its people are in a conflict with the client this week (a running
+ * relation event, conflict stance; `shape` its name, "War"). Null: no tie, no client, or a factionless unit.
+ */
+export function factionTie(s: GameState, m: Pick<Merc, 'id' | 'traits'>, client: string | undefined): { kind: 'own' | 'rival'; client: FactionDef; people: FactionDef; shape?: string } | null {
+  const c = client ? FACTION[client] : undefined, o = c ? originOf(s, m) : null;
+  if (!c || !o) return null;
+  if (o.id === c.id) return { kind: 'own', client: c, people: o };
+  const e = runningRelations(s).find(x => x.stance === 'conflict' && [x.a, x.b].includes(o.id) && [x.a, x.b].includes(c.id));
+  return e ? { kind: 'rival', client: c, people: o, shape: shapeName(e) } : null;
 }
