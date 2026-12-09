@@ -13,6 +13,7 @@ const DATA = 'v5/src/engine/data', OUT = 'v5/src/engine/data/pools';
 export interface Key { key: string; brief: string }
 export interface PoolSpec {
   name: string; kind: 'short' | 'everyday' | 'long'; out: string;
+  exp?: string; // the experiment folder its raw answers go in (default E-0478)
   size: number; over?: number; // kept per key; asked size × over (default 1.15)
   keys: () => Key[];
   system: string;
@@ -292,4 +293,92 @@ const workPoses: PoolSpec = {
   check: (o: Record<string, unknown>) => typeof o.name === 'string' && typeof o.line === 'string' && / A: .+ \/ B: /.test(o.line) && !/\b(over (his|her|the|their) shoulders?|on (his|her|their) shoulders?|across (his|her|their) shoulders|overhead|above (his|her|their) head|raised high|held high|high above|skyward)\b/i.test(o.line) && (o.line.split(' ').length >= 25 && o.line.split(' ').length <= 66),
 };
 
-export const POOLS: PoolSpec[] = [foeNames, weapons, moveNames, epithets, trades, quartersUses, relicNames, bossNames, checkLines, placeLines, paperComments, moments, relicLines, bios, thrallLooks, expressions, workPoses];
+// ------------------------------------------------------------ names from parts (E-0479; the designer, 2026-12-09: "boss names: ok sounds good. move names:
+// modifier: have like 150 for every personality and every ability mod, action word list also best if we can get 100 ish for each (COMBAT STYLE x move name)")
+const E0479 = 'E-0479-names-from-parts-boss-descriptors-per-foe-type-move-modifier';
+const PAIRS = Function(`return ${/export const PERSONALITY_PAIRS[^=]*= (\[[\s\S]*?\n\]);/.exec(content)![1]}`)() as [string, string][];
+const AMODS = Function(`return ${/export const ABILITY_MODS = (\[[^\]]*\])/.exec(content)![1]}`)() as string[];
+const PMODS = Object.keys(Function(`return ${/export const PASSIVE_MODS = (\{[^}]*\})/.exec(content)![1]}`)() as object);
+/** each ability mod in plain words (fight/view.ts modText, without its numbers) */
+const MOD_WORDS: Record<string, string> = {
+  Potent: 'the move hits harder', Keen: 'the move lands critical hits more often', Quick: 'the move comes faster', Heavy: 'the move comes slower but hits much harder',
+  Guarded: 'each use also blocks part of the next hit the user takes', Leeching: 'each use heals the user a little', Poisonous: 'each hit poisons',
+  Stunning: 'each use knocks the foe in front off its stride', Weakening: 'each use leaves the foe in front weaker for a while', Strengthening: 'each use makes another ally hit harder for a while',
+  Berserking: 'the move hits harder the more hurt the user is', Executioner: 'the move hits harder on hurt foes', 'Slow Start': 'the move hits a little harder with every use',
+  Lumbering: 'the move hits hardest at first and less with every use',
+  Strong: 'the user is stronger', Dexterous: 'the user is quicker of hand', Clever: 'the user is cleverer', Charming: 'the user is more charming', Hardy: 'the user is hardier',
+};
+const CAPS = (x: string): boolean => !CRUDE.test(x) && x.split(/[ -]/).every(w => /^[A-Z]/.test(w));
+
+const bossDescriptors: PoolSpec = {
+  name: 'boss-descriptors', kind: 'short', exp: E0479, out: `${OUT}/boss-descriptors.json`, size: 100, over: 1.3, explained: true,
+  keys: bossNames.keys,
+  system: [SHIP, 'Write the first half of a quest boss\'s name, the foe at the end of a quest. The game puts it before the boss\'s title word, which it deals from the words given: "<first half> <title word>", as "Mire" with "Warden", "Queen" or "Butcher" makes "Mire Warden", "Mire Queen", "Mire Butcher". Each first half is one word, two at most, in Title Case: an adjective or a noun used like one, and it makes a good name with every one of the title words given. It fits the foe type: its look, its haunt, a habit, a wound, a trophy, its size or age, what it eats or keeps. Plain, picturable words a player reads at once; no invented words, no apostrophes, no person\'s own name, never one of the title words.', 'Write each line as the first half, a bar, then in a few words why it fits this foe type: "Mire | it lairs in the bog".', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\nThe title words: ${bossWordsOf(k.key).join(', ')}.\n\n${lines(n, 'first halves for this foe type\'s bosses, each with why it fits')}`,
+  words: [1, 2], chars: 16, check: (x: string, key: string) => CAPS(x) && !bossWordsOf(key).some(w => x.split(' ').includes(w)),
+};
+
+const MOD_FRONT = 'Write words a mercenary\'s signature move is named with: the game puts one before the move\'s own name on their card, "<word> <move>", as "Furious Cleave", "Gentle Mending", "Venom Volley". Each is one word, two at most, in Title Case: an adjective or a noun used like one. It must read well before ANY move (a blow, a volley, a spell, a heal, a guard, a curse) done with any weapon, element or fighting style. It sounds like a fantasy game\'s skill name, a word a player is glad to see on their own merc\'s card: a strong, common word of one to three syllables that shows the trait or mod in a fight (a kind merc\'s move is "Merciful" or "Sparing", a wrathful one\'s "Furious" or "Savage", a poisonous one\'s "Venom" or "Blight"). Plain words a player reads at once; no invented words, no apostrophes; never a move or weapon word itself (Strike, Slash, Blade, Arrow, Bolt).';
+const moveModifiers: PoolSpec = {
+  name: 'move-modifiers', kind: 'short', exp: E0479, out: `${OUT}/move-modifiers.json`, size: 150, over: 1.25, explained: true,
+  keys: () => [
+    ...PAIRS.flatMap(([a, b]) => [[a, b], [b, a]]).map(([t, o]) => ({ key: t!, brief: `The merc's nature: ${t} (the opposite of ${o}). The word shows a ${t.toLowerCase()} merc in how they fight: the way a ${t.toLowerCase()} person would do the move, or name it.` })),
+    ...[...AMODS, ...PMODS].map(m => ({ key: m, brief: `The move's mod: ${m}: ${MOD_WORDS[m]}. The word shows what the mod adds to the move.` })),
+  ],
+  system: [SHIP, MOD_FRONT, 'Write each line as the word, a bar, then in a few words why it fits: "Furious | swings in a rage".', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, 'words for the front of a move\'s name, each with why it fits')}`,
+  words: [1, 2], chars: 16, check: (x: string) => CAPS(x),
+};
+
+const moveActions: PoolSpec = {
+  name: 'move-actions', kind: 'short', exp: E0479, out: `${OUT}/move-actions.json`, size: 100, over: 1.25, explained: true,
+  keys: () => Object.entries(FIGHT).flatMap(([cls, styles]) => styles.flatMap(st => Object.entries(MOVES).map(([mv, d]) => ({
+    key: `${cls}/${st}/${mv}`, brief: `Class: ${cls}. Fighting style: ${st}; they fight with ${weaponWhat(cls, st)}. The move: ${mv}: ${d}.`,
+  })))),
+  system: [SHIP, 'Write names for one move done in one fighting style: the second half of a mercenary\'s move name, as shown on their card. The game puts a word before it from the merc\'s nature or the move\'s mod ("Furious ...", "Gentle ...", "Venom ..."), so each name is a noun or two nouns, one or two words in Title Case, that reads well with such a word in front: "Volley" makes "Furious Volley", "Shield Bash" makes "Gentle Shield Bash", "Ember Lash" makes "Venom Ember Lash". It names the move itself: the blow, the shot, the spell or the blessing, as a noun of action (Bash, Thrust, Volley, Burst, Mending) or the thing thrown, cast or swung (Arrow Rain, Ember Lash, Fae Light), never an object that only sits nearby. It opens with a noun, never with a describing word (the front word describes). Each says what the move looks like in this style: the motion, the part of the weapon or body used, the element, where it lands, what it leaves behind. Words a player connects with fighting at once, as a fantasy game names a skill; no random nouns (places, weather, gems, food, trades) unless the move clearly calls them up; no invented words, no apostrophes.', 'Write each line as the name, a bar, then in a few words what the move looks like: "Shield Bash | the shield\'s rim driven into a face".', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, 'names for this move in this style, each with what it looks like')}`,
+  words: [1, 2], chars: 20, check: (x: string) => CAPS(x),
+};
+
+// relic names from parts (the designer, 2026-12-09: "relics should have compound names too. for example, it can have at most 3 prefix and at
+// most one suffix. eg [prefixes] [object name] [suffix]. for example, create 300 prefix and 100 suffix for every mod. then it deals randomly.
+// the reason: this is more for the offline version. for example: shipwright spectable of frost, or electrifying aerial elixir of doom. -- for
+// the object name keep about 1000 per SUBTYPE"). E-0479 pilot: three parts stack into word salad ("Pit Fighter Miracle Rancher Tonic Locket"); the designer:
+// "oke one prefx/suffx probably best. in that case just make the number of prefix and sfufx generated the same instead of heavily towards prefix".
+// So a name is [prefix] <object> [of ...], each part from a different mod; the object is bare, so the parts do the describing.
+const RELIC_BUILDINGS = Function(`return ${/export const RELIC_MOD_BUILDINGS = (\[[^\]]*\])/.exec(readFileSync(join(REPO, `${DATA}/relicMods.ts`), 'utf8'))![1]}`)() as string[];
+const ATTR_WORDS: Record<string, string> = { Strong: 'Strength', Dexterous: 'Dexterity', Clever: 'Intelligence', Charming: 'Charisma', Hardy: 'Constitution' };
+const RELIC_MOD_KEYS = (): Key[] => [
+  ...SKILLS.map(k => ({ key: k, brief: `The mod: ${k}. Whoever holds the relic is better at ${k}${SKILL_WHAT[k] ? ` (${SKILL_WHAT[k]})` : ''}.` })),
+  ...Object.entries(ATTR_WORDS).map(([n, a]) => ({ key: n, brief: `The mod: ${n}. Whoever holds the relic gains ${a}.` })),
+  ...RELIC_BUILDINGS.map(b => ({ key: b, brief: `The mod: ${b}. Whoever holds the relic gets more done working at the ${b}.` })),
+  { key: 'Damage', brief: 'The mod: Damage. Whoever holds the relic hits harder in a fight.' },
+  { key: 'HP', brief: 'The mod: HP. Whoever holds the relic can take more hurt in a fight before falling.' },
+  { key: 'Morale', brief: 'The mod: Morale. Whoever holds the relic keeps their spirits up.' },
+  { key: 'Thrifty', brief: 'The mod: Thrifty. Whoever holds the relic uses fewer goods to keep.' },
+];
+const SKILL_WHAT: Record<string, string> = { Melee: 'close fighting', Ranged: 'shooting and throwing', Magic: 'spellcasting', Spirit: 'calling on spirits and gods', 'Animal Handling': 'tending and taming beasts', Doctor: 'healing the hurt', Roguery: 'sneaking, locks and tricks', Lore: 'old knowledge and reading', Artistry: 'making art' };
+const RELIC_FRAME = 'A mercenary company finds old, notable things on its quests and keeps them as relics; each relic has up to three mods. The game names a relic from parts: a word in front for one mod, the thing itself, and an "of ..." for another mod, as "Shipwright Spectacles of Frost" or "Crackling Elixir of Ruin". Each part shows its mod, so a player reading the name can guess what the relic does.';
+const relicPrefixes: PoolSpec = {
+  name: 'relic-prefixes', kind: 'short', exp: E0479, out: `${OUT}/relic-prefixes.json`, size: 200, over: 1.2, explained: true,
+  keys: RELIC_MOD_KEYS,
+  system: [SHIP, RELIC_FRAME, 'Write the words that go in front of the thing\'s name for one mod: one word, two at most, in Title Case: an adjective or a noun used like one, that shows the mod. It must fit ANY relic, a chair, a cape, a sword, a potion, a book or a statue, and read well before any thing\'s name ("Shipwright Lantern", "Shipwright Elixir"). Plain words a player reads at once, the way a fantasy game names loot; no invented words, no apostrophes.', 'Write each line as the word, a bar, then in a few words how it shows the mod: "Shipwright | a shipbuilder\'s, good for building work".', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, 'front words for this mod, each with how it shows the mod')}`,
+  words: [1, 2], chars: 16, check: (x: string) => CAPS(x),
+};
+const relicSuffixes: PoolSpec = {
+  name: 'relic-suffixes', kind: 'short', exp: E0479, out: `${OUT}/relic-suffixes.json`, size: 200, over: 1.2, explained: true,
+  keys: RELIC_MOD_KEYS,
+  system: [SHIP, RELIC_FRAME, 'Write the "of ..." endings for one mod: "of" and one to three words in Title Case after it, that show the mod, as "of Frost", "of the Forge", "of Ruin". It must fit ANY relic, a chair, a cape, a sword, a potion, a book or a statue. Plain words a player reads at once, the way a fantasy game names loot; no invented words, no apostrophes, no person\'s own name.', 'Write each line as the ending, a bar, then in a few words how it shows the mod: "of the Forge | the smith\'s fire, good for smithing".', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, '"of ..." endings for this mod, each with how it shows the mod')}`,
+  words: [2, 4], chars: 24, check: (x: string) => /^of (?:the )?[A-Z]/.test(x) && TITLE(x),
+};
+const relicObjects: PoolSpec = {
+  name: 'relic-objects', kind: 'short', exp: E0479, out: `${OUT}/relic-objects.json`, size: 1000, over: 1.1,
+  keys: relicNames.keys,
+  system: [SHIP, RELIC_FRAME, 'Write the middle part: the thing itself, one or two words in Title Case, as "Spectacles", "Elixir", "Brass Lantern", "Rocking Chair": the kind of thing, with at most one word of material, make or kind, never a describing word of age, wear or feeling (the parts around it describe). Concrete, picturable things a player knows at once; no invented words, no apostrophes. Cover every kind and form of this sort of thing a fantasy world holds, every people\'s make, humble to royal.', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, 'names of the thing itself, of this kind')}`,
+  words: [1, 2], chars: 22, check: (x: string) => CAPS(x),
+};
+
+export const POOLS: PoolSpec[] = [foeNames, weapons, moveNames, epithets, trades, quartersUses, relicNames, bossNames, checkLines, placeLines, paperComments, moments, relicLines, bios, thrallLooks, expressions, workPoses, bossDescriptors, moveModifiers, moveActions, relicPrefixes, relicSuffixes, relicObjects];

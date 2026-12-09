@@ -18,13 +18,14 @@ import { fileURLToPath } from 'node:url';
 import { POOLS, type PoolSpec } from './pools/specs.mts';
 
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const RAW = join(REPO, 'experiments/E-0478-sample-pools-for-v6-every-short-everyday-and-long-pool-writt/raw');
+const RAW0 = 'E-0478-sample-pools-for-v6-every-short-everyday-and-long-pool-writt'; // a spec's `exp` names a later experiment's folder
 const args = process.argv.slice(2), flag = (f: string): string | undefined => { const i = args.indexOf(f); return i >= 0 ? args[i + 1] : undefined; };
 const has = (f: string): boolean => args.includes(f);
 const pos = args.filter((a, i) => !a.startsWith('--') && !(i > 0 && ['--tag', '--effort'].includes(args[i - 1]!)));
 const TAG = flag('--tag') ?? 'main', EFFORT = flag('--effort') ?? 'low', NOTHINK = has('--nothink');
 const slug = (k: string): string => k.replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, '').toLowerCase();
-const rawFile = (p: PoolSpec, key: string, tag = TAG): string => join(RAW, p.name, tag, `${slug(key)}.json`);
+const rawDir = (p: PoolSpec): string => join(REPO, 'experiments', p.exp ?? RAW0, 'raw', p.name);
+const rawFile = (p: PoolSpec, key: string, tag = TAG): string => join(rawDir(p), tag, `${slug(key)}.json`);
 const pools = (name: string | undefined): PoolSpec[] => {
   if (!name) throw new Error('name a pool, or all');
   const xs = name === 'all' ? POOLS : POOLS.filter(p => p.name === name);
@@ -146,7 +147,8 @@ if (cmd === 'list') {
       const { p, k } = jobs[next++]!, f = rawFile(p, k.key), ask = Math.ceil(p.size * (p.over ?? 1.15));
       mkdirSync(dirname(f), { recursive: true });
       // a writer that stops short (it happens with thinking off: "I realize I'm drifting…") is asked again, up to three times; the fullest answer stays
-      let best = -1, spent = { tokensIn: 0, tokensOut: 0 };
+      const had = existsSync(f) ? Object.values(keptOfFile(p, k.key, f)!.by).reduce((a, x) => a + x.length, 0) : -1; // --force never swaps a fuller answer for a worse one
+      let best = had, spent = { tokensIn: 0, tokensOut: 0 };
       for (let tries = 0; tries < 3; tries++) {
         try {
           const r = await callClaude(p.system, p.user(k, ask), EFFORT), tmp = `${f}.try`;
@@ -158,7 +160,7 @@ if (cmd === 'list') {
           if (best >= p.size * 0.6) break;
         } catch (e) { console.log(`${p.name} ${k.key} failed: ${String(e).slice(0, 200)}`); }
       }
-      if (best >= 0) { const r = JSON.parse(readFileSync(f, 'utf8')) as Record<string, unknown>; writeFileSync(f, JSON.stringify({ ...r, spentIn: spent.tokensIn, spentOut: spent.tokensOut })); }
+      if (best >= 0 && existsSync(f)) { const r = JSON.parse(readFileSync(f, 'utf8')) as Record<string, unknown>; writeFileSync(f, JSON.stringify({ ...r, spentIn: spent.tokensIn, spentOut: spent.tokensOut })); }
       done++;
     }
   };
@@ -198,7 +200,7 @@ if (cmd === 'list') {
 } else if (cmd === 'cost') {
   let ti = 0, to = 0;
   for (const p of POOLS) {
-    const dir = join(RAW, p.name, TAG);
+    const dir = join(rawDir(p), TAG);
     if (!existsSync(dir)) continue;
     let i = 0, o = 0, items = 0, calls = 0;
     for (const f of readdirSync(dir)) {
