@@ -28,7 +28,7 @@ import type {
   AbilityMod, AiRequest, Foe, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, RelicMod, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, findUnit, hash, hashPick, voiceExamples } from '../util';
-import { ART_PENDING, avatarTitle, dealtGreeting, dealtRemark, dispositionOf, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, mainTieKey, styleOf, topSkill, unitArchetypes } from '../roster';
+import { ART_PENDING, avatarTitle, dealtGreeting, dealtRemark, dispositionOf, isAnySkill, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, mainTieKey, styleOf, topSkill, unitArchetypes } from '../roster';
 import { ATOMS, GOALS, QUIRKS, hashDeal } from './atoms';
 import { dealRemarks } from './remarks';
 import { blurb, tiesAmong } from '../relations';
@@ -687,6 +687,9 @@ function repick(s: GameState, m: Merc, work: SkillName[], battle: BattleSkill[])
   m.battle = c.battle;
   m.traits = [...m.traits.filter(t => t.kind !== 'style'), ...c.styles];
   d.picked = { work: [...work], battle: [...battle] };
+  // D-1103 point 1325: the one-skill lean's raised star moved with the picks: name the skill that holds it now
+  const anyL = m.leans?.find(l => l.hit && isAnySkill(l) && l.got != null);
+  if (anyL && m.skills[anyL.on as SkillName]?.star !== anyL.got) { const k = ALL_SKILLS.find(x => m.skills[x]?.star === anyL.got); if (k) anyL.on = k; }
   const imp = improvisedAttack(s.seed, m); // D-0631: dealt again from the picked skills (hashed: the same deal while its class and star stand)
   if (imp) m.improvised = imp; else delete m.improvised;
 }

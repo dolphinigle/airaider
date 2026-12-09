@@ -8,7 +8,7 @@ import { P } from '../params';
 import { ALL_SKILLS, BASE_GLYPH, isBattleSkill, raceLabel, skillGlyph, traitGlyph, type SkillName } from '../data';
 import type { GameEvent, GameState, LeanResult, Merc, TicketKind } from '../types';
 import { starText } from '../text';
-import { leanChance, leanChipText, leanIcon, leanResultText, minStar, starCurve, strengthText } from './tickets';
+import { isAnySkill, leanChance, leanChipText, leanIcon, leanResultText, minStar, starCurve, strengthText } from './tickets';
 import { unitStar } from './index';
 import { valueStar } from './value';
 import { modText } from './relics';
@@ -67,7 +67,7 @@ function cardOf(s: GameState, e: RevealEvent): PullCard {
 
 /** A unit's starred skills (best first, the common 1★ ones left out) and who they are (race, gender, body, marks), each marked when a lean gave it. */
 export function unitIcons(m: Merc): { skills: PullSkill[]; traits: PullTrait[] } {
-  const leaned = (k: string): boolean => (m.leans ?? []).some(l => l.hit && l.group === 'Skill' && l.name === k);
+  const leaned = (k: string): boolean => (m.leans ?? []).some(l => l.hit && l.group === 'Skill' && (l.name === k || (isAnySkill(l) && l.on === k))); // D-1103 point 1325: the skill a one-skill lean raised
   const traitLean = (kind: string, name: string): boolean => (m.leans ?? []).some(l => l.hit && l.group === 'Trait' && l.kind === kind && l.name === name);
   const skills = ALL_SKILLS.filter(k => (m.skills[k]?.star ?? 0) > 1).map(k => ({ name: k, star: m.skills[k]!.star, battle: isBattleSkill(k), lean: leaned(k), icon: skillGlyph(k) }))
     .sort((a, b) => b.star - a.star || Number(b.battle) - Number(a.battle));
@@ -180,6 +180,10 @@ export function revealSteps(c: PullCard): RevealStep[] {
   }
   for (const l of c.promised) {
     if (!l.hit || l.star == null || l.got == null) continue;
+    if (isAnySkill(l)) { // D-1103 point 1325: no curve: the skill picked at random is raised to the star (never lowered)
+      out.push({ k: 'floor', lean: l, floor: l.got, dist: [[l.got, 1]], got: l.got, p: 1, text: `${leanIcon(l)} one skill at random: ${l.on ?? 'a skill'} ${l.got > l.star ? `already ${starText(l.got)}, above the promise` : `raised to ${starText(l.got)}`}` });
+      continue;
+    }
     const floor = relic ? l.star : Math.max(l.star, minStar(l.name as SkillName));
     const dist = relic ? starCurve(floor, 5, 1) : starCurve(floor);
     const p = dist.find(([x]) => x === l.got)?.[1] ?? 0;

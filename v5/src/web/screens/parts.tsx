@@ -193,6 +193,7 @@ export function UnitRelic({ s, u, cs, act, compact }: { s: GameState; u: Merc; c
       {f?.works && <span className="ur-works">works from week {f.works}</span>}
       {!r && !compact && <span className="ur-line note small">{line}</span>}
       {go && !compact && <button type="button" className="btn small" data-testid="unit-relic-menu" onClick={go}>🏺 Relic menu ▸</button>}
+      {r && act && s.phase === 'plan' && !compact && <button type="button" className="btn small" data-testid="unit-relic-take" onClick={() => act({ t: 'takeRelic', relic: r.id })} {...tip(['Take off', `${r.name} goes back to the stock; it stops at once`])}>Take off</button>}{/* D-1103 point 1327 */}
     </span>
   );
 }

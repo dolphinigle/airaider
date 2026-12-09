@@ -28,7 +28,7 @@ import { drawKind, marketPrice, newRelic, relicLine } from './relics';
 import { outsideValue, valueStar } from './value';
 import { backstoryLine, recruitRequest, starText, ticketLine, ticketPrefix } from '../text';
 import { dealName } from '../names';
-import { STRENGTH_WORD, pickRace, dealUnitLeans, leanResultsText, minStar, promiseLean, rollCurve, rollLeans, starWorth, ticketFlavor, ticketShown, ticketValue, unitTicketStar } from './tickets';
+import { STRENGTH_WORD, isAnySkill, pickRace, dealUnitLeans, leanResultsText, minStar, promiseLean, rollCurve, rollLeans, starWorth, ticketFlavor, ticketShown, ticketValue, unitTicketStar } from './tickets';
 
 export * from './relics';
 export * from './captives';
@@ -616,6 +616,17 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   handStars(r, work, workStars.slice(0, work.length)).forEach((st, i) => { skills[work[i]!] = { star: st, level: 1, xp: 0 }; });
   const pStars = handStars(r, picked, battleStars);
   picked.forEach((b, i) => { skills[b] = { star: pStars[i]!, level: 1, xp: 0 }; });
+  // D-1103 point 1325: a one-skill lean that applied raises one of the rolled unit's starred skills, picked evenly, to its star (never
+  // lowered). A free-rolled skill's raised star goes into its deal's stars too, so the AI's picks move it with the skills (text/ai repick)
+  const anyL = hit.find(isAnySkill), starred = ALL_SKILLS.filter(k => (skills[k]?.star ?? 0) > 1);
+  let anyOn: SkillName | undefined;
+  if (anyL?.star != null && starred.length) {
+    const k = pick(r, starred), v = skills[k]!.star, to = Math.max(v, anyL.star);
+    const pool = (work as SkillName[]).includes(k) ? workStars : (picked as SkillName[]).includes(k) ? battleStars : null, at = pool ? pool.indexOf(v) : -1;
+    if (pool && at >= 0) pool[at] = to;
+    skills[k] = { ...skills[k]!, star: to };
+    anyOn = k;
+  }
   const body = hit.filter(l => l.group === 'Trait' && l.kind === 'body').map(l => l.name);
   // the draws keep their order: abilities, then traits (D-1179: no room wants)
   const main = topSkill({ skills }, ART_PENDING, mainTieKey(s.seed, id)); // D-1103 points 1019, 1200 (a tie at the top star: one at random): the main skill, the art's (the AI's picks may move it before they land)
@@ -630,7 +641,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
     orientation: rollOrientation(s.seed, id), // D-1123 (point 436): hashed at the real-life rates, so no s.rng draw moves
     quarters: dealQuarters(s.seed, id), // D-1136: its own Quarters goods, hashed
     // the result never claims a skill the unit lacks (a third battle lean on an old ticket finds no slot: no)
-    ...(leans.length ? { leans: leans.map(l => (l.group !== 'Skill' ? l : skills[l.name as SkillName] ? { ...l, got: skills[l.name as SkillName]!.star } : { ...l, hit: false })) } : {}),
+    ...(leans.length ? { leans: leans.map(l => (l.group !== 'Skill' ? l : isAnySkill(l) ? (l.hit && anyOn ? { ...l, got: skills[anyOn]!.star, on: anyOn } : { ...l, hit: false }) : skills[l.name as SkillName] ? { ...l, got: skills[l.name as SkillName]!.star } : { ...l, hit: false })) } : {}),
     // ui-ai.md: the deals stay on the merc, so the reveal call picks from them (engine/text/ai.ts)
     // D-0466: a lean's skill is outside the deal (a given fact), so the AI's picks never move it
     deal: {

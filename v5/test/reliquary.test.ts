@@ -224,3 +224,13 @@ describe('D-1179: the auto-player and the Relic menu', () => {
     expect(relicOf(s, m.id)?.id).toBe(`r8${m.id.slice(1)}`);
   });
 });
+
+describe('D-1103 point 1327: a held relic comes off while planning', () => {
+  it('is refused outside the planning phase, with no change', () => {
+    const s = newGame({ seed: 2 });
+    s.roster.relics.push({ id: 'r777', name: 'Test Charm', star: 1, holder: s.roster.mercs[0]!.id, mods: [], type: 'Charm', value: 10 } as never);
+    s.phase = 'report' as never;
+    const r = step(s, { t: 'takeRelic', relic: 'r777' });
+    expect(r.state.roster.relics.find(x => x.id === 'r777')!.holder).toBe(s.roster.mercs[0]!.id);
+  });
+});

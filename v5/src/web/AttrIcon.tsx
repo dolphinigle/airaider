@@ -3,7 +3,7 @@
 // missing. Tooltips and the text UI keep the emoji.
 
 import { useState, type ReactNode } from 'react';
-import { ATTR_GLYPH, TYPE_GLYPH } from '../engine/index';
+import { ANY_SKILL, ATTR_GLYPH, TYPE_GLYPH } from '../engine/index';
 import { SkillIcon } from './SkillIcon';
 import { TypeIcon } from './TypeIcon';
 
@@ -17,5 +17,5 @@ export function AttrIcon({ attr }: { attr: string }) {
 
 /** A quality's or lean's icon by its group: an attribute's, a skill's or a relic Type lean's (a Trait-group lean named for a Type) image, else the given glyph. */
 export const qualityIcon = (group: string, value: string, glyph: string): ReactNode =>
-  group === 'Attribute' && ATTR_GLYPH[value] ? <AttrIcon attr={value} /> : group === 'Skill' ? <SkillIcon skill={value} />
+  group === 'Attribute' && ATTR_GLYPH[value] ? <AttrIcon attr={value} /> : group === 'Skill' && value !== ANY_SKILL ? <SkillIcon skill={value} />
     : (group === 'Trait' || group === 'Relic Type') && value in TYPE_GLYPH ? <TypeIcon type={value} /> : glyph;

@@ -113,8 +113,18 @@ export function dealUnitLeans(r: RngState, quality: number): Lean[] {
  * A unit ticket that is sold or paid as a star (a Prestige prize "a 3★ recruit", a premium Market ticket, D-0329) carries one,
  * so its computed star is at least that.
  */
-export const promiseLean = (r: RngState, star: number): Lean =>
-  ({ group: 'Skill', name: pick(r, [...BATTLE_SKILLS, ...WORK_SKILLS].filter(k => minStar(k) <= star)), star, strength: 'guaranteed' });
+/** D-1103 point 1325 (the designer: "instead of rolling the recurit THEN attaching the guarnateed skill, instead first roll the recruit, THEN
+ *  replace one of the skills with it", which skill: "Any of its skills at random"): the one-skill lean's name. The unit rolls as it would
+ *  with no such lean; then one of its starred skills, picked evenly, is raised to the lean's star (never lowered; newMerc). */
+export const ANY_SKILL = 'any skill';
+export const ANY_SKILL_GLYPH = '🎲';
+export const isAnySkill = (l: Pick<Lean, 'group' | 'name'>): boolean => l.group === 'Skill' && l.name === ANY_SKILL;
+/** A ticket's promise (the Inn's, the Captive Market's, a drop's, a gift's, a prize's): its rolled star on one of the unit's skills, Guaranteed.
+ *  It still takes the one draw the old named-skill promise took, so every caller's later dice stay as they were. */
+export function promiseLean(r: RngState, star: number): Lean {
+  pick(r, [...BATTLE_SKILLS, ...WORK_SKILLS].filter(k => minStar(k) <= star));
+  return { group: 'Skill', name: ANY_SKILL, star, strength: 'guaranteed' };
+}
 
 /** D-0466 item 1: roll each lean's strength (the reveal's first draws): a Guaranteed lean draws nothing. */
 export const rollLeans = (r: RngState, leans: readonly Lean[]): LeanResult[] => leans.map(l => ({ ...l, hit: chance(r, leanChance(l)) }));
@@ -153,6 +163,7 @@ export const plainTicketValue = (kind: TicketKind, level: number): number => tic
 export const STAR_NUM = (n: number): string => `${Math.floor(n)}${n % 1 ? '½' : ''}★`;
 /** A lean's name as a chip reads: "4★ Doctoring", "wolfkin". */
 export function leanName(l: Lean): string {
+  if (isAnySkill(l)) return `${STAR_NUM(l.star ?? 1)} in one skill`; // D-1103 point 1325
   if (l.group === 'Skill') return l.star != null ? `${STAR_NUM(l.star)} ${l.name}` : `Skill ${l.name}`;
   return l.kind === 'race' ? raceLabel(l.name) : l.name;
 }
@@ -160,7 +171,7 @@ export function leanName(l: Lean): string {
 export const leanLabel = (l: Pick<Lean, 'name' | 'kind'>): string => (l.kind === 'race' ? raceLabel(l.name) : l.name.charAt(0).toUpperCase() + l.name.slice(1));
 /** X2 (E-0127, the one icon registry): a lean's glyph. */
 export function leanIcon(l: Pick<Lean, 'group' | 'name' | 'kind'>): string {
-  return l.group === 'Skill' ? skillGlyph(l.name) : traitGlyph(l.kind ?? 'body', l.name);
+  return isAnySkill(l) ? ANY_SKILL_GLYPH : l.group === 'Skill' ? skillGlyph(l.name) : traitGlyph(l.kind ?? 'body', l.name);
 }
 /** A lean's icon tile shape (the GUI's group border): skill, battle, trait. */
 export function leanShape(l: Pick<Lean, 'group' | 'name' | 'kind'>): IconShape {
@@ -179,6 +190,11 @@ export const strengthText = (k: Strength): string => `${STRENGTH_WORD[k]} (${Mat
  * and after the reveal "Hit: landed 4½★, above the floor" or "Missed" (", but the free rolls gave it anyway").
  */
 export function leanTip(l: Lean | LeanResult): string[] {
+  if (isAnySkill(l)) { // D-1103 point 1325: no skill named until the unit is rolled
+    const out = [`One skill: one of its starred skills, picked at random once it is rolled, raised to ${STAR_NUM(l.star ?? 1)} (never lowered)`, strengthText(l.strength)];
+    if ('hit' in l) out.push(l.hit && l.on ? `Hit: ${l.on} at ${STAR_NUM(l.got ?? l.star ?? 1)}` : 'Missed');
+    return out;
+  }
   const out = [`${leanGroupLabel(l)}: ${leanLabel(l)}${l.star != null ? `, ${STAR_NUM(l.star)} or better` : ''}`, strengthText(l.strength)];
   // D-1102 point 3 (the designer: "still can't hover over skills in unknow menu to know what its STR/DEX alignments are"): a skill lean names its attribute
   if (l.group === 'Skill' && (SKILL_ATTR as Record<string, string>)[l.name]) out.splice(1, 0, `based on ${SKILL_ATTR[l.name as SkillName]} (${ATTR_NAME[SKILL_ATTR[l.name as SkillName]]})`);
@@ -195,6 +211,7 @@ export const leanChipText = (l: Lean): string => `${STRENGTH_GLYPH[l.strength]} 
 export const leansText = (ls: readonly Lean[] | undefined): string => (ls?.length ? ls.map(leanChipText).join(' · ') : 'no leans (everything rolls free)');
 /** A lean after the reveal: "● Guaranteed 4★ Doctor 🩺: yes, 4½★", "◔ Maybe man ♂️: no". */
 export function leanResultText(l: LeanResult): string {
+  if (isAnySkill(l)) return `${leanChipText(l)}: ${l.hit && l.on ? `yes, ${l.on} ${STAR_NUM(l.got ?? l.star ?? 1)}` : 'no'}`; // D-1103 point 1325
   if (!l.hit) return `${leanChipText(l)}: no${l.got != null && l.star != null && l.got >= l.star ? ` (rolled ${STAR_NUM(l.got)} anyway)` : ''}`;
   return `${leanChipText(l)}: yes${l.got != null ? `, ${STAR_NUM(l.got)}${l.star != null && l.got > l.star ? ' (above the floor)' : ''}` : ''}`;
 }

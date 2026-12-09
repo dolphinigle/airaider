@@ -86,7 +86,7 @@ const Gain = ({ g, holds }: { g: number; holds?: boolean }) =>
  * what it holds now, Give or Swap, and the relic's mods lit where they work for it (dimmed where they do nothing), with what it holds now.
  * A drop for a dragged relic too.
  */
-function GainRow({ s, u, r, e, pop, onGive }: { s: GameState; u: Merc; r: Relic; e: number; pop: boolean; onGive: () => void }) {
+function GainRow({ s, u, r, e, pop, onGive, onTake }: { s: GameState; u: Merc; r: Relic; e: number; pop: boolean; onGive: () => void; onTake: () => void }) {
   const f = relicFor(s, u, r), cur = relicOf(s, u.id), holds = r.holder === u.id;
   const g = relicPower(u, r) - (cur ? relicPower(u, cur) : 0);
   const net = swapNet(u, r, cur, e); // D-1103 point 1102: the net change, a skill as its level now + the change
@@ -95,7 +95,7 @@ function GainRow({ s, u, r, e, pop, onGive }: { s: GameState; u: Merc; r: Relic;
       <PortraitCard m={u} size="xs" level={false} name={false} tip={[u.name]} />
       <span className="rl-gwho"><b>{u.name}</b><Dots f={f} n={r.mods.length} /></span>
       <Gain g={g} holds={holds} />
-      {holds ? <span className="rl-gnote">holds it</span> : <button type="button" className="btn small go" data-testid="relic-give" onClick={onGive}>{cur ? 'Swap' : 'Give'}</button>}
+      {holds ? <button type="button" className="btn small" data-testid="relic-take" onClick={onTake} {...tip(['Take off', `${r.name} goes back to the stock; it stops at once`])}>Take off</button> : <button type="button" className="btn small go" data-testid="relic-give" onClick={onGive}>{cur ? 'Swap' : 'Give'}</button>}
       <span className="rl-gline"><ModSlots mods={r.mods} e={e} lands={f.lands} small row />
         {cur && !holds && <span className="rl-gnow" {...tip(['Holds now', cur.name])}>now <RelicArt r={cur} className="sm" /><StarRow n={cur.star} size="xs" tip={false} /></span>}</span>
       {!holds && <span className="rl-gnet" data-testid="relic-net" {...tip([cur ? `Net change, ${cur.name} off` : 'What it gives', 'a skill: its level now + the change'])}>{cur ? 'change: ' : 'gives: '}{net.parts.length ? net.parts.map((x, i) => <span key={x.label} className={x.d < 0 ? 'dn' : 'up'}>{i ? ', ' : ''}{x.text}</span>) : 'no change'}</span>}
@@ -123,9 +123,9 @@ function CompanyRow({ s, u, e, picked, pop, works, onPick, children }: { s: Game
 
 /** D-1103 point 1009: the picked relic's card: its face in full, who holds it, Sell and Take off, every orb that works on it (a press uses it,
  *  or drag one on), and the hunt. A drop for a dragged orb. */
-function RelicCard({ s, r, e, orbs, orbTargets, spin, hunting, sell, take, send, onOrb, onHunt, onClose }: {
+function RelicCard({ s, r, e, orbs, orbTargets, spin, hunting, sell, onTake, send, onOrb, onHunt, onClose }: {
   s: GameState; r: Relic; e: number; orbs: InvRow[]; orbTargets: (key: string) => UseTarget | undefined; spin: Spin | null; hunting: boolean;
-  sell?: Choice; take?: Choice; send: Send; onOrb: (key: string) => void; onHunt: () => void; onClose: () => void;
+  sell?: Choice; onTake?: () => void; send: Send; onOrb: (key: string) => void; onHunt: () => void; onClose: () => void;
 }) {
   const holder = r.holder ? unitOf(s, r.holder) : undefined, price = (sell?.preview as { gold?: number } | undefined)?.gold;
   const usable = orbs.filter(o => orbTargets(o.key)?.ok);
@@ -143,7 +143,7 @@ function RelicCard({ s, r, e, orbs, orbTargets, spin, hunting, sell, take, send,
           <OrbBall row={o} /><StarRow n={o.star ?? 1} size="xs" tip={false} /><b className="rl-orbn">×{o.n}</b></button>)}
         <button type="button" className={`btn small${hunting ? ' on' : ''}`} data-testid="relic-hunt-open" onClick={onHunt}>🎯 Hunt</button>
         <span className="rl-sp" />
-        {take && <ChoiceBtn c={take} send={send} kind="small">Take off</ChoiceBtn>}
+        {onTake && <button type="button" className="btn small" data-testid="relic-card-take" onClick={onTake}>Take off</button>}
         {sell && <ChoiceBtn c={sell} send={send} kind="small">Sell 🪙{price ?? ''}</ChoiceBtn>}
       </div>
     </section>
@@ -338,6 +338,11 @@ export function Relics({ s, cs, send, act, toast }: ScreenProps) {
     const ev = direct({ t: 'giveRelic', relic, unit });
     if (ev) { sfx('drop'); toast(ev); setPop({ unit, n: Date.now() }); }
   };
+  /** D-1103 point 1327 (the designer: "you cant unqueip relic from mercs?"): take a held relic off at once, wherever it shows. */
+  const takeOff = (relic: string): void => {
+    const ev = direct({ t: 'takeRelic', relic });
+    if (ev) { sfx('drop'); toast(ev); }
+  };
   const pick = (u: Merc): void => {
     setSel(null);
     const c = picked?.id === u.id ? byId(cs, 'rpux') : num(cs, 'rpu', u.id);
@@ -489,12 +494,12 @@ export function Relics({ s, cs, send, act, toast }: ScreenProps) {
         <section className="rl2-col rl2-side" data-testid="relic-side">
           {selRelic ? <>
             <RelicCard s={s} r={selRelic} e={e} orbs={orbs} orbTargets={k => cardOrbTargets.get(k)} spin={spin} hunting={hunting}
-              sell={num(cs, 'rsl', selRelic.id)} take={selRelic.holder ? num(cs, 'rtk', selRelic.id) : undefined} send={send}
+              sell={num(cs, 'rsl', selRelic.id)} onTake={selRelic.holder ? () => takeOff(selRelic.id) : undefined} send={send}
               onOrb={k => useOrb(k, selRelic.id)} onHunt={() => setHunting(h => !h)} onClose={() => { setSel(null); setHunting(false); }} />
             {hunting ? <HuntPanel key={selRelic.id} s={s} r={selRelic} e={e} unit={picked} listed={huntListed} res={hunted} onHunt={c => hunt(selRelic.id, c.cmd)} onClose={() => setHunting(false)} /> : <>
             <h4 className="rl2-h" data-testid="relic-gains-head">Who gains <span className="rl2-n">{gains.rows.length}</span>{gains.none > 0 && <span className="rl2-none" data-testid="relic-gains-none">· {gains.none} nothing</span>}</h4>
             <div className="rl2-scroll" data-testid="relic-gains">
-              {gains.rows.map(u => <GainRow key={u.id} s={s} u={u} r={selRelic} e={e} pop={pop?.unit === u.id} onGive={() => giveTo(selRelic.id, u.id)} />)}
+              {gains.rows.map(u => <GainRow key={u.id} s={s} u={u} r={selRelic} e={e} pop={pop?.unit === u.id} onGive={() => giveTo(selRelic.id, u.id)} onTake={() => takeOff(selRelic.id)} />)}
               {!gains.rows.length && <p className="note">Nothing on it works for anyone now.</p>}
             </div></>}
           </> : <>

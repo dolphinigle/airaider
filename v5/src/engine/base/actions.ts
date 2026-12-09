@@ -1058,8 +1058,9 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       info(ev, `${u.name} holds ${r.name}${was ? ` (from ${was.name})` : ''}${cur ? `; ${cur.name} goes back to the stock` : ''}. It works at once.`); // D-1103 point 1033
       return u.thrall ? undefined : bark(s, u, 'gift', ev); // D-0626: given a relic
     }
-    case 'takeRelic': {
+    case 'takeRelic': { // D-1103 point 1327: offered wherever a held relic shows (the Relic menu's card and Who gains, the merc card)
       const r = s.roster.relics.find(x => x.id === cmd.relic), u = r ? holderOf(s, r) : undefined;
+      if (s.phase !== 'plan') return err(ev, 'Relics are taken off while planning.');
       if (!r?.holder) return err(ev, 'Nobody holds that relic.');
       r.holder = null; delete r.given;
       return info(ev, `${r.name} taken off${u ? ` ${u.name}` : ''}, back to the stock.`);
