@@ -73,7 +73,7 @@ describe('D-1126: the tables (the Event list tab, as reviewed)', () => {
     expect(condOf('out.mine.down.disaster').weeks).toBe(4);
     for (const e of EVENTS) {
       expect(e.class, e.id).toBe('headline');
-      expect(e.forecast, e.id).toBe(e.good ? 0 : e.key === 'outputDisaster' ? 2 : 1);
+      expect(e.forecast, e.id).toBe(e.good || e.key === 'escape' ? 0 : e.key === 'outputDisaster' ? 2 : 1); // point 1302: the escape attempt has no forecast
     }
     expect(['danger.moon', 'danger.fog', 'region.north.bad', 'market.closed', 'free.recruit', 'free.recruit.rare', 'free.recruit.top', 'free.refugees'].map(star)).toEqual([2.5, 2, 1.5, 1, 2, 3, 4, 2]);
     // point 478: Blood Moon's extra foe is cut; every danger that strengthens foes raises the rewards by the same share

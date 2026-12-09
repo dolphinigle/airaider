@@ -185,8 +185,10 @@ function build(): EventDef[] {
         flavor: `Your fame reached far: ${what[t]} of real note comes to you.` },
     );
   }
-  // D-1127 (point 487): the escape attempt, from the bad pool while captives or thralls are held; it deals a threat card (events/threats.ts)
-  out.push({ id: ESCAPE, title: 'Escape Attempt', good: false, key: 'escape', target: 'threat:escape', star: 3, class: 'headline', forecast: E.forecast.bad,
+  // D-1127 (point 487): the escape attempt, from the bad pool while captives or thralls are held; it deals a threat card (events/threats.ts).
+  // D-1103 point 1302 (the designer: "escape attempt start date should not be forecast table lol it behaves like raider at gate where it has a
+  // deadline instead"): no forecast; it turns up as its card with its deadline, as the raiders do
+  out.push({ id: ESCAPE, title: 'Escape Attempt', good: false, key: 'escape', target: 'threat:escape', star: 3, class: 'headline', forecast: 0,
     flavor: 'A prisoner slips their bonds in the night and runs for the hills.' });
   // D-1127 (point 494): company mood, the director's mood roll: minor headlines, the bad ones forecast a week ahead
   for (const [id, title, good, star, moodlet, who, season, flavor] of MOODS) {

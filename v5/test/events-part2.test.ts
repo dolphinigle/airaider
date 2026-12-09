@@ -157,7 +157,7 @@ describe('D-1127 threats: the debt collectors (points 481, 486-488)', () => {
 describe('D-1127 threats: the escape attempt (points 482, 487)', () => {
   it('drawn from the bad pool only while captives or thralls are held; its card names the unit; left by its deadline, the unit is gone', () => {
     const s = newGame({ seed: 4 }), d = EVENT_BY_ID[ESCAPE]!;
-    expect([d.class, d.star, d.forecast, d.good]).toEqual(['headline', 3, 1, false]);
+    expect([d.class, d.star, d.forecast, d.good]).toEqual(['headline', 3, 0, false]); // D-1103 point 1302: no forecast (its card carries the deadline)
     expect(fit(s, d)).toBe(0); // nobody held
     const c = { ...s.roster.mercs[2]!, id: 'c9', name: 'Varo Kett', captive: true } as Merc;
     s.roster.mercs = s.roster.mercs.slice(0, 2);
