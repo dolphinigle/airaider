@@ -920,6 +920,10 @@ innRows: [
     // and gender leans are the Kin notices' (roster's KIN_STRENGTHS: 80 / 95 / 99%, P.tickets.strength)
     innSeekStrength: 'probably' as 'guaranteed' | 'likely' | 'probably' | 'maybe',
     goodsMarkup: [1.5, 2, 3, 4] as number[], // D-1025, D-1085: the Market's goods markup by tier; was [2, 3, 4, 5]
+    // D-1103 point 1294: the goods the Market sells from the start, before the company makes them (the designer: "only water and vegetables
+    // (because they cause mercs to leave if unfulfilled), and wood (partly because building materila)"; "which ones unlcok from start will be
+    // depending on the scenario btw": a scenario sets its own)
+    stallBasics: ['water', 'vegetables', 'wood'] as string[],
     tierStart: [1, 7, 12, 17], // balance-numbers.md "quests": the level each tier starts at (TIER_START): a quest's materials are its level's tier's (D-1054)
     // D-1097 points 13, 14: half a card's value is gold, the other half a loot pull (P.loot; engine/loot): the drop slots, their kinds and the
     // discount (D-1088) are gone

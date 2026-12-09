@@ -10,17 +10,17 @@
 // as a make-until target: the web's amount box, the text UI's `buy <good> <n>`).
 
 import type { GameEvent, GameState, WorkLine } from '../types';
+import { P } from '../params';
 import { GOODS } from '../data';
 import { marketMult } from '../calendar';
 import { marketClosed } from '../events/read';
 import { tally } from '../util';
-import { RATION_GOOD } from '../stock';
 import { materialUnits, prestigeCovers, prestigeFree } from './rules';
 import { MARKET, STALL_FAMILIES, familyGoods, goodFamily, goodValue, stallGold, type Cost } from './tree';
 
-/** Point 1294: the goods on the stall from the start (the designer's "intiital basic needs, e..g, water/wood/vegetables"): the basic
- *  needs' rations and wood. */
-export const STALL_BASICS: readonly string[] = [...new Set([...Object.values(RATION_GOOD), 'wood'])];
+/** Point 1294: the goods on the stall from the start (P.quest.stallBasics: water and vegetables, whose lack makes mercs leave, and wood;
+ *  "linen and herbs should not appear from start"; a scenario may set its own). */
+export const STALL_BASICS: readonly string[] = P.quest.stallBasics;
 /** A goods tier is open: the Market stands at that tier or higher. */
 export const tierOpen = (s: GameState, tier: number): boolean => (s.base.buildings[MARKET]?.tier ?? 0) >= tier;
 /** A good is ready for the stall: a basic, or first made by the company's buildings in a week before this one. */

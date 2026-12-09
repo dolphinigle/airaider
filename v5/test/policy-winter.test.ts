@@ -103,7 +103,8 @@ describe('W1 review: a maker held back by the leave makers\' gold does not hold 
       let s = newGame({ seed });
       s.base.buildings.Infirmary = makeBuilding('Infirmary');
       s.screen = { name: 'base' }; s.base.research.push("Hunter's Lodge"); s.stock.wood = 10; s.stock.herbs = 0; s.gold = 2 * P.base.cost.half![0]![1] - 2; // the Farm's and the water yield's gold and the herbs' (E-0376: priced from the table); D-1165: at the half-tier T1 price, 4 under the old 2 x price + 2, so the leave makers' gold stays not spare whatever the T1 price
-      s.base.buildings.Market = makeBuilding('Market'); // D-1138: herbs (T1 Food and Drink) come with the Market; was a herbs ware at 2 gold
+      s.base.buildings.Market = makeBuilding('Market'); // D-1138: herbs (T1) on the stall; D-1103 point 1294: once made, so made in an earlier week here
+      s.base.firstMade = { herbs: 0 };
       s.gold += stallCost(s, 'herbs', stallLot(s)) - 2; // the herbs lot's real price in place of the old ware's 2
       const bought: string[] = [];
       for (let i = 0; i < 120; i++) {
@@ -138,7 +139,8 @@ describe('D-0458 review, D-0546: the Hygiene and Clothing rations are bought, bu
     let s = newGame({ seed: 1 });
     s.screen = { name: 'base' }; s.gold = 40; s.stock.linen = 0; // gold for the ration's two reserves, short of a pile (spare gold buys goods anyway)
     if (laundry) s.base.buildings.Laundry = makeBuilding('Laundry');
-    s.base.buildings.Market = makeBuilding('Market'); // D-1103 point 1294: linen is a basic (a ration): on the stall from the start
+    s.base.buildings.Market = makeBuilding('Market'); // D-1103 point 1294: linen sells once made (not a basic): made in an earlier week here
+    s.base.firstMade = { linen: 0 };
     s.gold += stallCost(s, 'linen', stallLot(s)) - 1; // the linen lot's real price in place of the old ware's 1
     for (let i = 0; i < 120; i++) {
       const c = autoPick(s, choices(s));
