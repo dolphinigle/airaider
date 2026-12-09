@@ -6,7 +6,7 @@ import { hardGame, openBeds, roomyHold } from './unlock-helpers';
 import { choices, dealtStar, injuryStarText, newGame, step } from '../src/engine';
 import { newInjury } from '../src/engine/roster';
 import { estimateFight } from '../src/engine/fight';
-import { applyBaseCommand, costText, makeBuilding, seedShort, shortOf } from '../src/engine/base';
+import { applyBaseCommand, costText, makeBuilding, shortOf } from '../src/engine/base';
 import type { Cost } from '../src/engine/base/tree';
 import { dealName } from '../src/engine/names';
 import { line } from '../src/engine/text/ai';
@@ -26,26 +26,18 @@ describe('E-0039 playtest r2 fixes', () => {
     expect(s.names!.given).toContain(first.toLowerCase());
   });
 
-  it('a cost line with the state shows the seed short and the materials held when short', () => {
+  it('a cost line with the state shows the materials held when short (no seed since D-1103 point 1293)', () => {
     const s = newGame({ seed: 1 });
-    const c: Cost = { prestige: 1, gold: 15, wp: 4, materials: ['wood'], seed: { good: 'water', units: 3 }, tier: 1 };
-    s.stock.water = 0;
+    const c: Cost = { prestige: 1, gold: 15, wp: 4, materials: ['wood'], tier: 1 };
     s.stock.wood = 1;
     const short = costText(c, s);
-    // D-1103 point 617 ("upgrades dont autobuy"): a short seed is short in goods, never its gold at the Market price
-    expect(seedShort(s, c)).toBe(3);
-    expect(short).toContain('water 3 (the seed; short: 3 water)');
     expect(short).not.toContain(' g at the Market');
-    expect(shortOf(s, c)).toContain('3 water (the seed)');
     expect(short).toContain('have 1');
-    s.stock.water = 3;
     s.stock.wood = c.wp / goodValue('wood'); // D-1103 point 977: wood's units for the cost's WP (a unit is 0.379 WP now; was 10 at 1 WP)
     const ok = costText(c, s);
-    expect(ok).toContain('water 3 (the seed, in stock)'); // D-0491: game words, the good first ("seed 3 water" read as weird)
     const r1 = (x: number): number => Math.round(x * 10) / 10;
     expect(ok).toContain(`wood ${r1(c.wp / goodValue('wood'))}`); // one material in its units, not "4 WP of wood" (D-1103 point 977: 10.6 units, was 4 at 1 WP)
     expect(ok).not.toContain('have');
-    expect(costText(c)).toContain('water 3 (the seed)'); // without the state
     expect(costText({ ...c, materials: ['iron', 'clay'] })).toContain(`iron ${r1(c.wp / 2 / goodValue('iron'))} · clay ${r1(c.wp / 2 / goodValue('clay'))}`); // D-1136: several, each required: each its share in its units (D-1103 point 977: the units re-sized)
   });
 

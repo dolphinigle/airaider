@@ -14,7 +14,7 @@ s.base.buildings.Library = makeBuilding('Library');
 s.base.buildings.Market = makeBuilding('Market');
 if (!s.base.research.includes('Market')) s.base.research.push('Market');
 s.base.prestige.held = 20; s.gold = 1000; s.stock.stone = 0; s.stock.clay = 0;
-const b = BUILDING_NAMES.find(x => !s.base.buildings[x] && !s.base.research.includes(x) && buildCost(x).wp > 0 && !buildCost(x).seed && buildCost(x).materials.every(g => stallGoods(s).includes(g)))!;
+const b = BUILDING_NAMES.find(x => !s.base.buildings[x] && !s.base.research.includes(x) && buildCost(x).wp > 0 && buildCost(x).materials.every(g => stallGoods(s).includes(g)))!;
 s.base.research.push(b);
 for (const g of buildCost(b).materials) s.stock[g] = 0;
 s.screen = { name: 'base' };

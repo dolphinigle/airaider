@@ -13,7 +13,7 @@ import { loanedOut } from '../contracts/read';
 import { haltsGood } from '../calendar';
 import { RATION_GOOD, rationUnlocked } from '../stock';
 import {
-  activeNodes, activeSlots, applyEff, holderOf, jobsOf, prestigeDimmable, prestigeInUse, relicHolders, relicOf, relicsInUse, relicWorks, nodeEffs, workJob,
+  activeNodes, activeSlots, applyEff, holderOf, jobsOf, prestigeDimmable, prestigeInUse, prestigeShare, relicHolders, relicOf, relicsInUse, relicWorks, nodeEffs, workJob,
 } from './rules';
 import { TRAINING, lessonLines } from './training';
 import { PIT } from '../roster';
@@ -247,9 +247,8 @@ export function recountPrestige(s: GameState, ev: GameEvent[], week = false): vo
   if (week) graceWeek(s); // D-1103 point 612: the week's one read of the grace pool, before the dims
   applyEff(s);
   const inUse = prestigeInUse(s), on = !!s.base.prestige.grace?.on;
-  // name what dims, so a Morale or output drop has its cause on the report (E-0039 playtest r4)
-  const dim = s.base.prestige.entries.filter(e => e.eff < 1 - EPS).map(e => `${e.label} ${Math.round(e.eff * 100)}%`).join(', ');
-  if (ev.length || before !== s.base.prestige.held) ev.push({ t: 'prestige', held: s.base.prestige.held, inUse, text: `Prestige held ${s.base.prestige.held} (in use ${inUse}${inUse > s.base.prestige.held ? `, ${inUse - s.base.prestige.held} short: ${on ? 'on grace, nothing dims' : `dims ${dim}`}` : ''}).` });
+  const share = Math.round(prestigeShare(s) * 100); // point 1291: a shortfall's cost, named on the report
+  if (ev.length || before !== s.base.prestige.held) ev.push({ t: 'prestige', held: s.base.prestige.held, inUse, text: `Prestige held ${s.base.prestige.held} (in use ${inUse}${inUse > s.base.prestige.held ? `, ${inUse - s.base.prestige.held} short: ${on ? 'on grace, no Morale or Terror lost' : `Morale and Terror at ${share}%`}` : ''}).` });
   const g = week ? graceLine(s) : null;
   if (g) ev.push({ t: 'prestige', held: s.base.prestige.held, inUse, grace: s.base.prestige.grace?.left ?? 0, text: `${g}.` });
 }
@@ -289,10 +288,10 @@ export function graceView(s: GameState): { left: number; weeks: number; on: bool
  *  "Prestige short: grace 2 of 3 weeks left (nothing dims, the manpower limit holds this week)". */
 export function graceLine(s: GameState): string | null {
   const G = P.prestige.grace, v = graceView(s);
-  if (v.on) return `Prestige short: grace ${v.left} of ${G.weeks} weeks left (nothing dims, the manpower limit holds this week)`;
+  if (v.on) return `Prestige short: grace ${v.left} of ${G.weeks} weeks left (no Morale or Terror lost, the manpower limit holds this week)`;
   const sh = graceShort(s);
   if (!sh.dims && sh.falls == null) return null;
-  const what = [sh.dims ? 'the newest Prestige entries dim' : '', sh.falls != null ? `the manpower limit falls to ${mpText(sh.falls)}` : ''].filter(Boolean).join(' and ');
+  const what = [sh.dims ? `Morale and Terror fall to ${Math.round(prestigeShare(s) * 100)}%` : '', sh.falls != null ? `the manpower limit falls to ${mpText(sh.falls)}` : ''].filter(Boolean).join(' and ');
   return `Prestige short: no grace left (0 of ${G.weeks}; one week back every ${G.refillWeeks} weeks): ${what}`;
 }
 
@@ -664,6 +663,7 @@ export const unmetPenaltyOf = (need: string, _level?: number): number => P.moral
 export function setMorale(s: GameState, ev: GameEvent[]): void {
   syncIdle(s); // D-1103 point 1031: the week's rungs lost keep the work within the manpower limit
   const held = weekControlShare(s); // D-1063: the thralls' Terror at Control / their summed Defiance (at most 1)
+  const pr = prestigeShare(s); // D-1103 point 1291: Morale and Terror at the Prestige held / in use while short
   for (const m of allUnits(s)) {
     let v = Object.values(m.needs).reduce((a, b) => a + b, 0) + relicMorale(s, m);
     if (!m.thrall) {
@@ -671,11 +671,12 @@ export function setMorale(s: GameState, ev: GameEvent[]): void {
       v += unmetMorale(m).reduce((a, x) => a + x.v, 0);
       v += moodletMorale(m, s.week); // D-1123 (point 444): the Morale moodlets, one more term
     } else v *= held;
+    if (v > 0) v *= pr;
     m.morale = Math.round(v * 100) / 100;
     const before = m.moraleLevel;
     m.moraleLevel = moraleLevelFor(m.morale, m.thrall ? P.morale.terrorForLevel ?? P.morale.forLevel : P.morale.forLevel); // D-1060: Terror's own table
     const lv = supported(m), was = supported(m, before);
-    ev.push({ t: 'morale', unit: m.id, morale: m.morale, level: lv, text: `${m.name}: ${m.thrall ? 'Terror' : 'Morale'} ${round1(m.morale)}${m.thrall && held < 1 - EPS ? ` (at ${Math.round(held * 100)}%: Control short of the thralls' Defiance)` : ''} (supports Lv ${lv}${lv !== was ? `, was ${was}` : ''}).` });
+    ev.push({ t: 'morale', unit: m.id, morale: m.morale, level: lv, text: `${m.name}: ${m.thrall ? 'Terror' : 'Morale'} ${round1(m.morale)}${m.thrall && held < 1 - EPS ? ` (at ${Math.round(held * 100)}%: Control short of the thralls' Defiance)` : ''}${pr < 1 - EPS ? ` (at ${Math.round(pr * 100)}%: Prestige short of what is in use)` : ''} (supports Lv ${lv}${lv !== was ? `, was ${was}` : ''}).` });
   }
 }
 

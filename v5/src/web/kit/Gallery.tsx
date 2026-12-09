@@ -24,7 +24,7 @@ const cost = (kind: CostItem['kind'], icons: string[], need: number, have: numbe
 export const SAMPLE = {
   gold: 120, wood: 12, prestigeFree: 2, out: 17.8, outDelta: 3.5, foodDelta: -1.3, prestigeOut: 4.9, served: 3.3,
   costOk: [cost('goods', ['🪵'], 2, 12, 'Wood'), cost('gold', ['🪙'], 25, 120, 'Gold')],
-  costShort: [cost('gold', ['🪙'], 250, 120, 'Gold'), cost('prestige', ['◆'], 6, 2, 'Prestige'), cost('goods', ['🪵', '🪨', '🧱'], 16.4, 30, 'Build materials'), cost('seed', ['🌾'], 3, 0, 'Grain (the seed)')],
+  costShort: [cost('gold', ['🪙'], 250, 120, 'Gold'), cost('prestige', ['◆'], 6, 2, 'Prestige'), cost('goods', ['🪵', '🪨', '🧱'], 16.4, 30, 'Build materials')],
   delta: { from: 889, to: 904 }, deltaDown: { from: 12, to: 9.5 }, deltaSame: { from: 40, to: 40 },
   morale: { value: 25, max: 40, need: 30, ghost: 28 }, moraleDown: { value: 31, max: 40, need: 30, ghost: 27 },
   prestige: { inUse: 6, free: 9, max: 20, rung: 20, projected: 17 },

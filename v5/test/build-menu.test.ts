@@ -94,7 +94,7 @@ describe('each building\'s own screen, from the build menu (D-1192)', () => {
     expect(treeNodes(buildingTree(t, B)).filter(n => n.branch !== 'build' && n.key !== 'build').every(n => n.state !== 'ready')).toBe(true); // the rest after Build
   });
 
-  it('a built building\'s screen lists its buys, gold levels and Prestige switches; its card links back to it', () => {
+  it('a built building\'s screen lists its buys and gold levels (no Prestige switch, point 1291); its card links back to it', () => {
     let s = libraryOnly();
     s = step(s, { t: 'build', building: B }).state;
     s = step(s, choices(s).find(x => x.id === researchId(B))!.cmd).state;
@@ -102,7 +102,7 @@ describe('each building\'s own screen, from the build menu (D-1192)', () => {
     expect(cs.some(c => c.cmd.t === 'buy' && c.cmd.building === B)).toBe(true);
     expect(cs.every(c => (c.cmd.t !== 'buy' && c.cmd.t !== 'boost' && c.cmd.t !== 'goldLevel') || (c.cmd as { building: string }).building === B)).toBe(true); // its own buys only
     for (const n of nodes.filter(x => x.state === 'ready')) expect(cs.find(c => c.id === n.choice)?.cmd).toEqual(n.cmd);
-    expect(cs.some(c => c.cmd.t === 'disable')).toBe(true); // its research's entry: switch off here
+    expect(cs.some(c => c.cmd.t === 'disable')).toBe(false); // D-1103 point 1291: no Disable
     const card = step(s, cs.find(c => c.id === 'card')!.cmd).state;
     expect(choices(card).find(c => c.id === 'research')?.cmd).toEqual({ t: 'open', screen: 'research', id: B });
   });

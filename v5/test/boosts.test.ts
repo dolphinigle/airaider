@@ -76,7 +76,7 @@ describe('D-1018 (amends D-0453, D-0549): a production good\'s gold levels, +10%
       const c = boostCost('wood', k);
       expect(c.gold).toBe(Math.round(P.base.goldBranch.baseGold * P.base.goldBranch.growth ** k));
       expect(c.prestige).toBe(0);
-      expect(c.wp).toBe(0); expect(c.materials).toEqual([]); expect(c.seed).toBeNull();
+      expect(c.wp).toBe(0); expect(c.materials).toEqual([]);
     }
     const s = base();
     s.gold = 1e9;
@@ -237,19 +237,14 @@ describe('D-0491, D-1018: no Effectiveness node; a building-wide gold level, gol
     run(s, { t: 'goldLevel', building: 'Mess Hall' });
     expect(prestigeInUse(s) - u3).toBe(2 * g.prestige + g.prestigeStep);
   });
-  it('is held like every Prestige cost: a shortfall dims the newest level first, Disable switches one off (D-0292, D-0307)', () => {
+  it('is held like every Prestige cost; a shortfall dims nothing (D-1103 point 1291) and no level can be switched off', () => {
     const s = base(), mess = (() => { run(s, { t: 'build', building: 'Mess Hall' }); return s.base.buildings['Mess Hall']!; })();
     for (let k = 0; k < 2; k++) run(s, { t: 'goldLevel', building: 'Mess Hall' });
-    const es = s.base.prestige.entries.filter(e => e.kind === 'level'), newest = es.at(-1)!, part = (): number => buildingMods(s, mess, activeNodes(s, mess), 0);
-    const full = part();
-    s.base.prestige.held = prestigeInUse(s) - Math.round(newest.cost / 2);
+    const part = (): number => buildingMods(s, mess, activeNodes(s, mess), 0), full = part();
+    s.base.prestige.held = prestigeInUse(s) / 2;
     applyEff(s);
-    expect(newest.eff).toBeCloseTo(1 - Math.round(newest.cost / 2) / newest.cost);
-    expect(es[0]!.eff).toBe(1);
-    expect(part()).toBeCloseTo(full - P.base.goldBranch.pct * (1 - newest.eff), 9);
-    s.base.prestige.held = 1000; applyEff(s);
-    run(s, { t: 'disable', entry: newest.id });
-    expect(part()).toBeCloseTo(full - P.base.goldBranch.pct, 9);
+    expect(s.base.prestige.entries.filter(e => e.kind === 'level').every(e => e.eff === 1)).toBe(true);
+    expect(part()).toBeCloseTo(full, 9);
   });
   it('is short of Prestige when the free Prestige cannot hold it', () => {
     const s = base();

@@ -287,7 +287,7 @@ export const copyTier = (n: NodeDef, copy: number): number => (n.copyTiers ? n.c
 
 // ------------------------------------------------------------ costs (balance.md §3)
 
-export interface Cost { prestige: number; gold: number; wp: number; materials: string[]; seed: { good: string; units: number } | null; tier: number }
+export interface Cost { prestige: number; gold: number; wp: number; materials: string[]; tier: number }
 
 /** balance.md: a building's Build node tier is its intro tier: its starting good's tier, or the stated exceptions; else 1. */
 export function buildTier(name: string): number {
@@ -332,7 +332,7 @@ export function nodeHalf(building: string, n: NodeDef, copies = 0): number | nul
 
 /** D-1136 (FT-048), D-1165: a cost of half `half` at `building` pays its WP in every material of the building's line's half (data costMaterials). */
 const priced = (building: string, row: [number, number], half: number, mult = 1, prestige = 0): Cost => ({
-  prestige, gold: Math.round(row[1] * mult), wp: row[0] * mult, materials: costMaterials(building, half), seed: null, tier: halfTier(half),
+  prestige, gold: Math.round(row[1] * mult), wp: row[0] * mult, materials: costMaterials(building, half), tier: halfTier(half),
 });
 
 /** D-0301, D-0307: Build costs goods and gold, no Prestige; D-1165: a whole-tier (TX) purchase at its building's opening tier. */
@@ -399,10 +399,8 @@ function nodeCostAt(building: string, n: NodeDef, copies: number): Cost {
       // D-1068: the Kin notices are cosmetic: no Prestige
       // D-1103 point 959: the own comforts are priced as the servings of their tier, no Prestige either
       const cost = priced(building, c.half![h!]!, h!, 1, /^special:(portions|own)\d$/.test(n.id) || building === P.items.building || KIN_NODES.includes(n.id) ? 0 : held(nt));
-      // D-0305, D-0308: a gathered good's yield upgrade costs some of that good (a seed); recipes and starting goods do not.
-      // D-1103 point 319: only a good grown from its own stock (P.base.seedGoods: the crops, the mushrooms' spawn)
-      const src = n.good ? GOODS[n.good]?.sources.find(x => x.building === building) : undefined;
-      if (src && src.gathered && src.recipes.length === 0 && P.base.seedGoods.includes(n.good!)) cost.seed = { good: n.good!, units: P.base.seedUnits };
+      // D-1103 point 1293 (the designer: "pls remove all \"seeding\" materials. for example, iirc to unlock grain now you have to pay grain,
+      // remove it."): no yield upgrade costs its own good any more (D-0305's seed, point 319's crops and mushrooms)
       return cost;
     }
   }
@@ -437,7 +435,7 @@ export const hasGoldBranch = (name: string): boolean => !!BUILDINGS[name] && !is
  *  ×growth) and, on a non-production building (`prestige`), Prestige held too (its first, each next +prestigeStep: linear); never goods. */
 export function goldLevelCost(levels: number, prestige = true): Cost {
   const g = P.base.goldBranch;
-  return { prestige: prestige ? g.prestige + g.prestigeStep * Math.max(0, levels) : 0, gold: Math.round(g.baseGold * Math.pow(g.growth, Math.max(0, levels))), wp: 0, materials: [], seed: null, tier: g.fromTier };
+  return { prestige: prestige ? g.prestige + g.prestigeStep * Math.max(0, levels) : 0, gold: Math.round(g.baseGold * Math.pow(g.growth, Math.max(0, levels))), wp: 0, materials: [], tier: g.fromTier };
 }
 /** The cap on a building's gold levels at its tier: a Prestige building P.base.goldBranch.prestigeCap a named step it stands at
  *  (Build the first; the brief's settled lean, so endless gold never buys endless Prestige, D-0453); null: no cap. */
@@ -485,7 +483,7 @@ export const RELIQUARY = 'Reliquary';
 /** D-1103 point 1224: each production building's own Auto tiles upgrades (gold only): level 1 at its tier 2, level 2 (II) at its tier 4. */
 export const AUTO_NODE = 'Auto tiles';
 export const autoNodeName = (level: number): string => (level >= 2 ? `${AUTO_NODE} II` : AUTO_NODE);
-export const autoNodeCost = (level: number): Cost => ({ prestige: 0, gold: P.base.tile.autoGold[level - 1] ?? 0, wp: 0, materials: [], seed: null, tier: P.base.tile.autoTier[level - 1] ?? 4 });
+export const autoNodeCost = (level: number): Cost => ({ prestige: 0, gold: P.base.tile.autoGold[level - 1] ?? 0, wp: 0, materials: [], tier: P.base.tile.autoTier[level - 1] ?? 4 });
 
 export const researchDepth = (id: string): number => {
   let d = 0, n = RESEARCH_NODES[id];

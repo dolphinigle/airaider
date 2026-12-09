@@ -1417,7 +1417,7 @@ export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: 
 
 /**
  * D-1112: a merc reaches 0 HP in a fight and takes a down of `star` (the quest's dealtStar), rolled from s.rng (injury.ts landInjury: a
- * random kind; a held kind stacks a star above). No death (D-0305's 4th injury no longer kills). Returns the injury's label.
+ * random kind; a held kind stacks to the lowest star worth both, point 1292). No death (D-0305's 4th injury no longer kills). Returns the injury's label.
  */
 export function injure(s: GameState, id: string, star: number, ev: GameEvent[]): string {
   const m = findUnit(s, id);

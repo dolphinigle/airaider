@@ -183,7 +183,7 @@ function LevelBlock({ s, m }: { s: GameState; m: Merc; lv?: Choice; send?: Send 
   const short = g.need != null && g.morale < g.need;
   const moraleTip = [
     g.stat, `now ${num(g.morale)} → ${num(g.projected)} after this week`, ...(g.ahead.length ? g.ahead.map(a => `Lv ${a.level} needs ${a.need != null ? num(a.need) : '(out of reach)'}`) : ['top level']),
-    `needs ${num(parts.total - parts.own)}${parts.traits.map(t => ` · ${t.name} ${sign(round1(t.v))}`).join('')}${parts.relic ? ` · relic ${sign(round1(parts.relic))}` : ''}${parts.unmet.map(x => ` · no ${x.need} ${sign(round1(x.v))}`).join('')}${parts.control ? ` · Control short ${sign(round1(parts.control))}` : ''}${parts.moodlets.map(x => ` · ${x.label} ${sign(x.morale)}`).join('')}`,
+    `needs ${num(parts.total - parts.own)}${parts.traits.map(t => ` · ${t.name} ${sign(round1(t.v))}`).join('')}${parts.relic ? ` · relic ${sign(round1(parts.relic))}` : ''}${parts.unmet.map(x => ` · no ${x.need} ${sign(round1(x.v))}`).join('')}${parts.control ? ` · Control short ${sign(round1(parts.control))}` : ''}${parts.prestige ? ` · Prestige short ${sign(round1(parts.prestige))}` : ''}${parts.moodlets.map(x => ` · ${x.label} ${sign(x.morale)}`).join('')}`,
     terror ? `Defiance ${num(defianceOf(m))} (its level); ${controlView(s).text}` : null, // D-1063
   ];
   const boost = xpBoostText(m); // D-1158: the top skill's XP is faster while it sits 2+ levels under its level cap

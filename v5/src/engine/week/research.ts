@@ -272,7 +272,6 @@ function shortWhy(s: GameState, c: Cost): string[] {
     if (it.kind === 'prestige') out.push(`Need ${gap} more ◆ free`);
     else if (it.kind === 'gold') out.push(`Need ${gap} more gold`);
     else if (it.kind === 'goods') out.push(`Need ${gap} more ${it.tip[0] ?? 'goods'}`); // D-1136: one chip a material, each required
-    else out.push(`Need ${gap} more ${c.seed?.good ?? 'goods'} (the seed)`); // D-1103 point 617: the purchase never buys it
   }
   if (!out.length && shortOf(s, c).length) out.push(`Short of ${shortOf(s, c).join(', ')}`);
   return out;
@@ -731,7 +730,7 @@ function lend(s: GameState, c: Cost | null): GameState {
   const goldGap = c.gold - s.gold;
   if (goldGap > 0) t = { ...t, gold: s.gold + goldGap };
   // D-1136: each material its own units; D-1103 point 617: the seed is a good like them (lent, never bought)
-  const need = [...(c.wp > EPS ? materialUnits(c.materials, c.wp) : []), ...(c.seed ? [c.seed] : [])];
+  const need = c.wp > EPS ? materialUnits(c.materials, c.wp) : [];
   for (const { good: g, units } of need) {
     const gap = units - (t.stock[g] ?? 0);
     if (gap > EPS) t = { ...t, stock: { ...t.stock, [g]: (t.stock[g] ?? 0) + gap + EPS } };
@@ -817,15 +816,13 @@ export interface UpkeepRow { id: string; index: number; name: string; building: 
 /** The Prestige upkeep drawer (research-screen.md "Navigation"): each holding by building, newest first, with Switch off / on. The
  *  choice ids are the engine's dis<k> / en<k> (k: its place oldest first); Switch on is listed only while ◆ free covers it. */
 export function upkeep(s: GameState): UpkeepRow[] {
-  const free = prestigeFree(s);
   return s.base.prestige.entries.map((e, i): UpkeepRow => {
     const node = e.node?.split('#')[0], copy = e.node?.split('#')[1];
     const def = node && e.building ? treeOf(e.building).find(n => n.id === node) : undefined;
     const name = e.kind === 'research' ? e.building : def ? `${nodeName(e.building, def)}${copy ? ` ${Number(copy) + 1}` : ''}` : e.label;
-    const on = e.disabled && prestigeCovers(e.cost, free);
     return {
       id: e.id, index: i + 1, name, building: e.building, icon: e.building ? namesOf(e.building).icon : '🏺', cost: e.cost, eff: e.eff, disabled: e.disabled,
-      choice: e.disabled ? (on ? `en${i + 1}` : null) : `dis${i + 1}`, switchOn: e.disabled ? 'on' : 'off',
+      choice: null, switchOn: e.disabled ? 'on' : 'off', // D-1103 point 1291: no Disable or Enable; every upgrade stays on
     };
   }).reverse();
 }

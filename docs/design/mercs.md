@@ -300,7 +300,7 @@ None.
 11b. Every combat skill has an attribute (Melee STR, Ranged DEX, Magic INT, Spirit CHA), and the card lists it with its class rule, move, mods and style (D-0332, D-0556).
 12. A merc has exactly one race, one gender and one background, 1–3 personality traits and never both ends of a pair (D-0298).
 13. A background has no gameplay effect beyond the skill deal (D-0298).
-14. A merc at 0 HP takes a down of its quest's star on a random kind (a held kind stacks a star over the higher of the two, up to 5★; with 3 injuries always a held one); an injury is −1 to its attribute a star until healed; no injury kills (D-0298, D-0305, D-1112).
+14. A merc at 0 HP takes a down of its quest's star on a random kind (a held kind stacks to the lowest star whose fee is at least the two injuries' fees together, up to 5★ (D-1103 point 1292: "the new severity should be the lowest thats at least the value of A plus the value of B"); with 3 injuries always a held one); an injury is −1 to its attribute a star until healed; no injury kills (D-0298, D-0305, D-1112).
 14a. HP is full when the squad comes home, unless every Medicine good is out of stock: then the wounded keep their HP into next week, shown as "no medicine: the wounded stay wounded" (D-0305, D-0451, built). *D-1047 (designer: "the "herbs heal wounded mercs" mechanic should be removed."): the Medicine-shortage exception is gone; the squad always comes home whole.*
 15. A merc's room has one relic slot and a thrall's cell has one, both Type-gated; no equipped slot (D-0300, D-0427, D-0428, D-1022).
 16. A Skill or Attribute quality on a room or cell relic applies to its unit, a fractional amount a star kept in tenths, no cap, on top of the slot's Morale or Terror (D-0427, D-0457, D-1022).

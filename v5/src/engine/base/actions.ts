@@ -356,7 +356,7 @@ function openChoices(s: GameState): Choice[] {
     cmd: { t: 'openSlot', col: c.col, floor: c.floor }, preview: { gold: openPrice(c) },
   }));
 }
-const slotCost = (c: Cell): Cost => ({ prestige: 0, gold: openPrice(c), wp: 0, materials: [], seed: null, tier: 1 });
+const slotCost = (c: Cell): Cost => ({ prestige: 0, gold: openPrice(c), wp: 0, materials: [], tier: 1 });
 /** A floor in words: "the ground floor", "floor +1", "floor -2". */
 export const floorName = (floor: number): string => (floor === 0 ? 'the ground floor' : `floor ${floor > 0 ? '+' : ''}${floor}`);
 /** A slot in words: "column 2, floor -1". */
@@ -422,14 +422,8 @@ function boostChoices(s: GameState): Choice[] {
 }
 
 /** Disable / Enable for the in-use entries that pass `keep` (dis<k>/en<k>, k = the entry's place in the list). */
-function entryChoices(s: GameState, keep: (e: PrestigeEntry) => boolean): Choice[] {
-  const free = prestigeFree(s), out: Choice[] = [];
-  s.base.prestige.entries.forEach((e, i) => {
-    if (!keep(e)) return;
-    if (!e.disabled) out.push({ id: `dis${i + 1}`, label: `Disable ${e.label} (frees ◆${e.cost}; no refund)`, group: 'prestige', cmd: { t: 'disable', entry: e.id } });
-    else if (prestigeCovers(e.cost, free)) out.push({ id: `en${i + 1}`, label: `Enable ${e.label} (◆${e.cost})`, group: 'prestige', cmd: { t: 'enable', entry: e.id } });
-  });
-  return out;
+function entryChoices(_s: GameState, _keep: (e: PrestigeEntry) => boolean): Choice[] {
+  return []; // D-1103 point 1291 (the designer: "Remove Disable"): every upgrade bought stays on
 }
 
 /** D-0324: the listed "make until" step: the current target (or stock, if higher) plus targetStepWp of the good, to a multiple of 5. */

@@ -156,8 +156,6 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // R125, the designer's law (D-1103 point 980): "we want roughly even workers at the production buildings at T4": the band each production
   // building's places at Lv 21 sit in (Claude's, to confirm); the Tailor two (point 976), the Scriptorium its accepted 0.4 (point 977)
   LAW2_BAND: { each: [0.6, 1.45], Tailor: [1.6, 2.4], Scriptorium: [0.35, 1.45] },
-  // D-1103 point 977: a seeded yield upgrade costs its good's SEED_WP (D-0305, D-0308's 3 units of a 1 WP gathered good) in units: 8 at X1
-  SEED_WP: 3,
 
   // ---- quests (designer's one quest table)
   // pack: the balanced pack's item tiers, one item a merc of the difficulty's squad (D-1104: medium one T1 a merc; D-1105: medium's squad

@@ -17,7 +17,7 @@ import { injuryFee, newInjury, sellables } from '../src/engine/roster';
 import { stallCost, stallGoods, stallUnit } from '../src/engine/base';
 import { healFee } from '../src/engine/base/week';
 import { clone } from '../src/engine/util';
-import { applyEff, buildingMods, entryEffs, shortOf } from '../src/engine/base/rules';
+import { applyEff, buildingMods, prestigeShare, shortOf } from '../src/engine/base/rules';
 import { toggleShown } from '../src/engine/base/wp';
 import { housingCapAt, inputUnits, itemDrawShare as itemDrawAt100, itemPoints, rationDraw as rationAt100, stallGold } from '../src/engine/base/tree';
 import { P as PH, rowPay } from '../src/engine/params';
@@ -263,7 +263,6 @@ describe('work and production (B9–B14, B28)', () => {
   });
   it('B11, D-0549: the work fills the tiles in grid order, a WP a tile; a tile with no hands idles', () => {
     const s = rich(), m = plain(s.roster.mercs[0]!, { Athletics: 9 }), wy = s.base.buildings['Work Yard']!;
-    s.stock.water = P.base.seedUnits; // a raw gatherable's yield takes a seed (B13)
     run(s, { t: 'buy', building: 'Work Yard', node: 'yield:water' });
     run(s, { t: 'assign', unit: m.id, building: 'Work Yard', job: 0 });
     wy.tiles = [null, null, null]; // three tiles (D-0555 builds with two)
@@ -284,7 +283,6 @@ describe('work and production (B9–B14, B28)', () => {
   });
   it('D-0324, D-0549: a tile whose good is at its target is skipped and its work moves on', () => {
     const s = rich(), m = plain(s.roster.mercs[0]!, { Athletics: 9 }), wy = s.base.buildings['Work Yard']!;
-    s.stock.water = P.base.seedUnits;
     run(s, { t: 'buy', building: 'Work Yard', node: 'yield:water' });
     run(s, { t: 'assign', unit: m.id, building: 'Work Yard', job: 0 });
     wy.tiles = ['water', 'water', 'wood', 'wood', 'wood'];
@@ -343,33 +341,17 @@ describe('work and production (B9–B14, B28)', () => {
     expect(made).toBeGreaterThan(0);
     expect(s.base.flows.flax!.used).toBeCloseTo(made * inputUnits('linen', ['flax'], 'flax')); // D-0915 (E-0368): an input at the recipe's share
   });
-  it('B13: a raw gatherable\'s yield upgrade of tier 2 or above costs some of that good; a workshop recipe and a tier-1 good do not (D-0644)', () => {
+  it('D-1103 point 1293: no yield upgrade costs its own good (no seed): the grain yield with no grain in stock', () => {
     const grain = nodeCost('Farm', treeOf('Farm').find(n => n.id === 'yield:grain')!, 0);
-    expect(grain.seed).toEqual({ good: 'grain', units: P.base.seedUnits });
-    expect(nodeCost('Tailor', treeOf('Tailor').find(n => n.id === 'yield:leather')!, 0).seed).toBeNull();
-    // D-0644: the first water (and flax) never costs itself: a base at zero water can always start it
-    expect(nodeCost('Work Yard', treeOf('Work Yard').find(n => n.id === 'yield:water')!, 0).seed).toBeNull();
-    expect(nodeCost('Farm', treeOf('Farm').find(n => n.id === 'yield:flax')!, 0).seed).toBeNull();
+    expect('seed' in grain).toBe(false);
     const s = rich();
     run(s, { t: 'buy', building: 'Farm', node: 't2' });
+    s.stock.grain = 0;
     const g0 = s.gold;
-    s.gold = 0; // no grain and no gold for it
-    expect(refused(s, { t: 'buy', building: 'Farm', node: 'yield:grain' })).toBe(true);
-    s.gold = g0;
-    s.stock.grain = P.base.seedUnits; // D-1103 point 977: the seed is 8 units now (was 3)
     run(s, { t: 'buy', building: 'Farm', node: 'yield:grain' });
-    expect(s.stock.grain).toBe(0);
     expect(g0 - s.gold).toBe(grain.gold);
-    // D-1103 point 617 ("game should not autobuy missing resoures when upgrading"): a seed the stock lacks is short, never bought in
-    // gold (it was paid at the Market price): refused with all the gold in the world, nothing spent
-    const t = rich();
-    run(t, { t: 'buy', building: 'Farm', node: 't2' });
-    const before = t.gold;
-    t.stock.grain = 1;
-    expect(refused(t, { t: 'buy', building: 'Farm', node: 'yield:grain' })).toBe(true);
-    expect(t.gold).toBe(before);
-    expect(t.stock.grain).toBe(1);
-    expect(shortOf(t, grain)).toEqual([`${P.base.seedUnits - 1} grain (the seed)`]); // D-1103 point 977: seedUnits 8 (was 3)
+    expect(s.stock.grain).toBe(0);
+    expect(shortOf(s, grain)).toEqual([]);
   });
   it('D-0644: a new game at zero water can buy the water yield with what it starts with', () => {
     const s = newGame({ seed: 3 });
@@ -686,71 +668,25 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     s.stock.flax = 10; // its seed (D-0305)
     run(s, { t: 'buy', building: 'Farm', node: 'yield:flax' });
   });
-  it('P8, P9: the newest entry dims in proportion to the shortfall; past its cost the rest carries back', () => {
+  it('D-1103 point 1291: a shortfall dims nothing; every merc\'s Morale and thrall\'s Terror is scaled by held / in use; no Disable is listed', () => {
     const s = rich();
-    const baseline = prestigeInUse(s);
-    const cM = P.prestige.purchase[0]!, cT = cM; // one Prestige price a tier (balance-numbers.md "Time")
     build(s, 'Mess Hall'); build(s, 'Tavern');
-    s.base.prestige.held = baseline + cM / 2; // cT + cM / 2 short: Tavern to 0%, Mess Hall at half (D-1049: a T1 purchase may hold 1)
-    applyEff(s);
-    const [a, b] = s.base.prestige.entries.filter(e => ['Mess Hall', 'Tavern'].includes(e.building));
-    expect(b!.eff).toBe(0);
-    expect(a!.eff).toBeCloseTo(0.5);
-    expect(s.base.buildings.Tavern!.eff).toBe(0);
-    s.base.prestige.held = baseline + cM + cT / 2; // half the Tavern short
-    applyEff(s);
-    expect(s.base.buildings.Tavern!.eff).toBeCloseTo(0.5);
-    expect(s.base.prestige.entries[0]!.eff).toBe(1);
-  });
-  it('P8: 6 short on a 30 entry leaves it at 80%', () => {
-    const e = (cost: number) => ({ id: '', kind: 'upgrade' as const, building: '', node: null, label: '', cost, disabled: false, eff: 1, week: 1 });
-    expect(entryEffs([e(10), e(30)], 34)).toEqual([1, 0.8]);
-    expect(entryEffs([e(10), e(30)], 5)).toEqual([0.5, 0]);
-  });
-  it('D-1103 point 1037: short, a Prestige building\'s entries cost nothing and never dim; the rest carries the shortfall', () => {
-    const e = (cost: number, building = '') => ({ id: '', kind: 'upgrade' as const, building, node: null, label: '', cost, disabled: false, eff: 1, week: 1 });
-    // a Library entry newest: it would have dimmed first; now it runs at full and the shortfall counts without it
-    expect(entryEffs([e(10), e(30), e(20, 'Library')], 34)).toEqual([1, 0.8, 1]); // 40 that can dim, 6 short: the Library's 20 counts for nothing
-    expect(entryEffs([e(10), e(30), e(20, 'Library')], 45)).toEqual([1, 1, 1]);   // 60 in use over 45 held, but the 40 that can dim fit
-    expect(entryEffs([e(20, 'Museum'), e(10), e(30)], 5)).toEqual([1, 0.5, 0]);
-    expect(entryEffs([e(10), e(20, 'Library')], 50)).toEqual([1, 1]);            // within: as before
-  });
-  it('P10, P11, P12: Disable frees Prestige and darkens the subtree, no refund; Enable re-holds it as the newest', () => {
-    const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 3 });
-    run(s, { t: 'assign', unit: m.id, building: 'Farm', job: 0 });
-    run(s, { t: 'buy', building: 'Farm', node: 't2' });
-    run(s, { t: 'buy', building: 'Farm', node: 'toggle:Fertilizing' }); // D-1136: the Farm's T2 toggle
-    s.stock.flax = 10; // its seed (D-0305)
-    run(s, { t: 'buy', building: 'Farm', node: 'yield:flax' });
-    const t2 = s.base.prestige.entries.find(e => e.node === 't2')!, inUse = prestigeInUse(s), gold = s.gold;
-    run(s, { t: 'disable', entry: t2.id });
-    expect(prestigeInUse(s)).toBe(inUse - t2.cost);
-    expect(s.gold).toBe(gold);
-    const act = activeNodes(s, s.base.buildings.Farm!);
-    expect(act.t2).toBeUndefined();
-    expect(act['toggle:Fertilizing']).toBeUndefined(); // after t2 in the tree: dark
-    expect(act['yield:flax']).toBe(1); // under Build, not t2: lit
-    expect(s.base.buildings.Farm!.tier).toBe(2); // stays built
-    run(s, { t: 'enable', entry: t2.id });
-    expect(s.gold).toBe(gold);
-    expect(s.base.prestige.entries.at(-1)!.id).toBe(t2.id);
-    expect(activeNodes(s, s.base.buildings.Farm!)['toggle:Fertilizing']).toBe(1);
-    build(s, 'Mess Hall');
-    run(s, { t: 'disable', entry: s.base.prestige.entries.find(e => e.building === 'Mess Hall')!.id });
-    expect(s.base.buildings['Mess Hall']!.eff).toBe(0); // disabled research darkens its building
-  });
-  it('P11: disabling a tier darkens the slot copies that opened at it', () => {
-    const s = rich();
-    build(s, 'Smithy'); // Smith copies open at T1 T1 T1 T2 T2 T3 (D-1066: P.base.slotCopyTiers); D-1103 point 1267: a Captives building's tiers hold no Prestige, so no entry to disable
-    s.gold = 1e6;
-    for (const t of ['t2', 't3']) run(s, { t: 'buy', building: 'Smithy', node: t });
-    for (let i = 0; i < 6; i++) run(s, { t: 'buy', building: 'Smithy', node: 'slot0' });
-    const cr = s.base.buildings['Smithy']!;
-    expect(activeNodes(s, cr).slot0).toBe(6);
-    run(s, { t: 'disable', entry: s.base.prestige.entries.find(e => e.building === 'Smithy' && e.node === 't3')!.id });
-    expect(activeNodes(s, cr).slot0).toBe(5);
-    run(s, { t: 'disable', entry: s.base.prestige.entries.find(e => e.building === 'Smithy' && e.node === 't2')!.id });
-    expect(activeNodes(s, cr).slot0).toBe(3);
+    const inUse = prestigeInUse(s);
+    expect(inUse).toBeGreaterThan(0);
+    s.base.prestige.grace = { left: 0, week: s.week, on: false };
+    s.base.prestige.held = inUse;
+    applyEff(s); setMorale(s, []);
+    const full = s.roster.mercs.map(m => m.morale);
+    expect(prestigeShare(s)).toBe(1);
+    s.base.prestige.held = inUse / 2;
+    applyEff(s); setMorale(s, []);
+    expect(prestigeShare(s)).toBeCloseTo(0.5);
+    expect(s.base.prestige.entries.every(e => e.eff === 1)).toBe(true);
+    expect(s.base.buildings.Tavern!.eff).toBe(1);
+    s.roster.mercs.forEach((m, i) => expect(m.morale).toBeCloseTo(full[i]! > 0 ? full[i]! / 2 : full[i]!, 1));
+    s.base.prestige.grace = { left: 1, week: s.week, on: true }; // a week on grace is not short
+    expect(prestigeShare(s)).toBe(1);
+    for (const id of ['Mess Hall', 'Tavern']) { s.screen = { name: 'building', id } as never; expect(choices(s).some(c => c.cmd.t === 'disable' || c.cmd.t === 'enable')).toBe(false); }
   });
   it.skip('P13: repeatable nodes buy up to max and cost only the next copy (D-0809 point 3: a room has no max, the price past the cap is the cap)', () => {
     const s = rich(), room = treeOf('Dormitory').find(n => n.id === 'room')!;

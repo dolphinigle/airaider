@@ -61,7 +61,7 @@ function treeLines(s: GameState, t: RTree): string[] {
   });
   if (t.gold.length) { out.push('GOLD LEVELS, again and again'); for (const n of t.gold) out.push(`    ${nodeLine(n)}`); }
   const held = upkeep(s).filter(r => r.building === t.building);
-  if (held.length) out.push(`PRESTIGE HELD HERE (◆ ${held.filter(r => !r.disabled).reduce((a, r) => a + r.cost, 0)}; if the base falls short, the newest switch off first)`, ...held.map(r => `    ◆${r.cost} ${r.name}${upkeepState(r) ? ` · ${upkeepState(r)}` : ''}${r.choice ? ` [${r.choice}] switch ${r.switchOn}` : r.disabled ? ` · needs ◆${r.cost} free to switch on` : ''}`));
+  if (held.length) out.push(`PRESTIGE HELD HERE (◆ ${held.filter(r => !r.disabled).reduce((a, r) => a + r.cost, 0)}; if the base falls short, Morale and Terror fall to held / in use)`, ...held.map(r => `    ◆${r.cost} ${r.name}${upkeepState(r) ? ` · ${upkeepState(r)}` : ''}${r.choice ? ` [${r.choice}] switch ${r.switchOn}` : r.disabled ? ` · needs ◆${r.cost} free to switch on` : ''}`));
   const card = choices(s).find(c => c.cmd.t === 'open' && c.cmd.screen === 'building' && c.cmd.id === t.building);
   out.push(`show research look <id> shows the before and after · do <id> buys it${card ? ` · its card: do ${card.id}` : ''}`);
   return out;

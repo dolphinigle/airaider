@@ -208,16 +208,6 @@ describe('week/views: costs, the level gate, the Pit', () => {
       if (c.wp > 0 && c.materials.length > 1) { several++; c.materials.forEach((g, k) => expect(mats[k]!.need * goodValue(g)).toBeCloseTo(c.wp / c.materials.length, 9)); }
     }
     expect(several).toBeGreaterThan(0);
-    // a seed the stock lacks (a research yield step's cost): D-1103 point 617 ("upgrades dont autobuy"): its chip is red whatever the
-    // gold (it was red only when the Market's gold for the rest was short)
-    const seeded = { prestige: 0, gold: 0, wp: 0, materials: [], seed: { good: 'wood', units: 5 }, tier: 1 };
-    for (const gold of [1e6, 0]) {
-      s.gold = gold;
-      const items = costView(s, seeded), chip = items.find(i => i.kind === 'seed')!;
-      expect(chip.need).toBeGreaterThan(chip.have);
-      expect(chip.short).toBe(true);
-      expect(items.some(i => i.short)).toBe(shortOf(s, seeded).length > 0);
-    }
   });
   it('levelGate: never a click to press (D-1094 point 33); its need is the Morale the top skill\'s next level needs', () => {
     const s = clone(s0);

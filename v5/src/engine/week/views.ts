@@ -10,7 +10,7 @@ import { worldLevel, worldSquad } from '../quest/board';
 import { stallFamilies } from '../base/stall';
 import { setMoraleProjector } from '../base/training';
 import { holdOrder, boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungReward, rungsPaid, relicMorale, RELIQUARY, graceLine, graceView, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
-import { jobsOf, materialUnits, placeTier, prestigeCovers } from '../base/rules';
+import { jobsOf, materialUnits, placeTier, prestigeCovers, prestigeShare } from '../base/rules';
 import { OWN_NODE, goodValue, inputUnits, isPrestigeBuilding, needItems } from '../base/tree';
 import { uniqueBonus } from '../base/bonus';
 import { buildingTicketOdds, ticketIrs, moraleNeed, innLookFor, looksLines, reliquaryE, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
@@ -146,19 +146,22 @@ export interface MoraleParts {
   relic: number;                          // the room (cell) relic
   unmet: { need: string; v: number }[];   // D-0546: each basic need left unmet this week and its penalty (negative)
   control: number;                        // D-1063: a thrall's Terror lost to the Control shortfall (0 or negative; mercs 0)
+  prestige: number;                       // D-1103 point 1291: the Morale (Terror) lost to the Prestige shortfall (0 or negative)
   moodlets: MoodletRow[];                 // D-1123: its Morale moodlets this week (mercs), each with its Morale
-  own: number;                            // traits + relic + unmet + control + moodlets: the parts that are not needs
+  own: number;                            // traits + relic + unmet + control + prestige + moodlets: the parts that are not needs
   total: number;                          // the projected Morale (Terror)
 }
 export function moraleParts(s: GameState, m: Merc): MoraleParts {
   const p = projectWeek(s), u = allUnits(p.projected).find(x => x.id === m.id);
-  if (!u) return { needs: { ...m.needs }, traits: [], relic: 0, unmet: [], control: 0, moodlets: [], own: 0, total: m.morale }; // leaves this week: no projection
+  if (!u) return { needs: { ...m.needs }, traits: [], relic: 0, unmet: [], control: 0, prestige: 0, moodlets: [], own: 0, total: m.morale }; // leaves this week: no projection
   const traits = u.thrall ? [] : u.traits.flatMap(t => (P.morale.traitMorale[t.name] ? [{ name: t.name, v: traitPointOf(t.name, u.level) }] : [])); // D-1054
   const relic = relicMorale(p.projected, u), unmet = unmetMorale(u), total = p.morale[m.id] ?? u.morale;
   // D-1063: the thrall's Terror is its needs and relic x Control / Defiance: the cut is its own row (setMorale's rounding stays in it)
-  const control = u.thrall ? Math.min(0, Math.round((total - Object.values(u.needs).reduce((a, b) => a + b, 0) - relic) * 100) / 100) : 0;
+  // D-1103 point 1291: then the whole (when above 0) x the Prestige held / in use while short: its cut is its own row
+  const ps = prestigeShare(p.projected), unscaled = ps < 1 - EPS && total > 0 ? total / Math.max(ps, 1e-9) : total, prestige = Math.round((total - unscaled) * 100) / 100;
+  const control = u.thrall ? Math.min(0, Math.round((unscaled - Object.values(u.needs).reduce((a, b) => a + b, 0) - relic) * 100) / 100) : 0;
   const moodlets = u.thrall ? [] : moodletRows(u, p.projected.week); // D-1123: setMorale's moodlet term, row by row
-  return { needs: { ...u.needs }, traits, relic, unmet, control, moodlets, own: traits.reduce((a, t) => a + t.v, 0) + relic + unmet.reduce((a, x) => a + x.v, 0) + control + moodlets.reduce((a, x) => a + x.morale, 0), total };
+  return { needs: { ...u.needs }, traits, relic, unmet, control, prestige, moodlets, own: traits.reduce((a, t) => a + t.v, 0) + relic + unmet.reduce((a, x) => a + x.v, 0) + control + prestige + moodlets.reduce((a, x) => a + x.morale, 0), total };
 }
 
 /** D-0546: each basic need this week as planned leaves unmet, with the mercs it leaves unmet (names; the projection's consumeNeeds). */
@@ -224,6 +227,7 @@ export function moraleSources(s: GameState, m: Merc): MoraleSources {
   if (Math.abs(parts.relic) >= 0.005) rows.push({ kind: 'relic', label: 'Relic', icon: RUNG_GLYPH.relic!, value: parts.relic, tip: ['the Morale mod of the relic it holds'] });
   // D-1063: the Control shortfall cuts every thrall's Terror to Control / Defiance
   if (terror && parts.control <= -0.005) rows.push({ kind: 'penalty', label: controlView(s).text, icon: '🔗', value: parts.control, tip: ['Control short: more Thrall masters at the Torture Chamber (or its Effectiveness) bring it back'] });
+  if (parts.prestige <= -0.005) rows.push({ kind: 'penalty', label: 'Prestige short', icon: '◆', value: parts.prestige, tip: [`Prestige held is short of the Prestige in use: ${terror ? 'Terror' : 'Morale'} at held / in use`, 'more Prestige (Prestige buildings, rungs) brings it back'] }); // D-1103 point 1291
   // The designer, 2026-11-15: "change \"no food\" to \"no mess hall\" or osmething, its misleading": the penalty row names its cause
   // ("Mess Hall has no worker", "Tavern not built"), or that the need's goods ran out, never a bare "No Food"
   for (const x of parts.unmet) rows.push({ kind: 'penalty', label: whys[x.need] ?? `${x.need} goods ran out`, icon: NEED_GLYPH[x.need] ?? '•', value: x.v, tip: x.need === 'Food' ? ['no Food Morale this week', ...(whys.Food ? [whys.Food] : [])] : [`got none of its ${x.need} goods this week: all out`] });
@@ -271,6 +275,7 @@ export function moraleBreakdown(s: GameState, who: 'mercs' | 'thralls' = 'mercs'
   rows.push({ kind: 'traits', label: 'Traits', icon: TRAIT_KIND_GLYPH.personality!, value: mean(ps.map(x => traits(x.p))), low: least(traits) });
   rows.push({ kind: 'relic', label: 'Relics', icon: RUNG_GLYPH.relic!, value: mean(ps.map(x => x.p.relic)), low: least(p => p.relic) });
   if (terror) rows.push({ kind: 'penalty', label: controlView(s).text, icon: '🔗', value: mean(ps.map(x => x.p.control)), low: [] }); // D-1063
+  if (ps.some(x => x.p.prestige <= -0.005)) rows.push({ kind: 'penalty', label: 'Prestige short', icon: '◆', value: mean(ps.map(x => x.p.prestige)), low: [] }); // D-1103 point 1291
   const mood = (p: MoraleParts): number => p.moodlets.reduce((a, x) => a + x.morale, 0); // D-1123
   if (!terror) rows.push({ kind: 'moodlet', label: 'Moodlets', icon: '☺', value: mean(ps.map(x => mood(x.p))), low: least(mood) });
   const unmet = [...new Set(ps.flatMap(x => x.p.unmet.map(u => u.need)))];
@@ -642,7 +647,7 @@ export function ladderView(s: GameState, ahead = LADDER_AHEAD): LadderView {
 
 /** One chip of a cost: the kit's Cost part (v5/src/web/kit/chips.tsx) takes these. `need` and `have` in the item's own unit. */
 /** goods: the goods the icons stand for (D-1103 point 632: the GUI draws each one's picture, GoodIcon; icons stay the text UI's emoji). */
-export interface CostItem { kind: 'gold' | 'prestige' | 'goods' | 'seed'; icons: string[]; goods?: string[]; need: number; have: number; short: boolean; tip: string[] }
+export interface CostItem { kind: 'gold' | 'prestige' | 'goods'; icons: string[]; goods?: string[]; need: number; have: number; short: boolean; tip: string[] }
 const haveLine = (have: number, need: number, word = 'have'): string => `${word} ${n1(have)}${need > have + EPS ? ` · short ${n1(need - have)}` : ''}`;
 
 /**
@@ -661,10 +666,6 @@ export function costView(s: GameState, c: Cost): CostItem[] {
   if (c.wp > EPS && c.materials.length) for (const { good: g, units: need } of materialUnits(c.materials, c.wp)) {
     const have = s.stock[g] ?? 0;
     out.push({ kind: 'goods', icons: [goodGlyph(g)], goods: [g], need, have, short: need > have + EPS, tip: [g, haveLine(have, need)] });
-  }
-  if (c.seed) {
-    const { good, units } = c.seed, have = s.stock[good] ?? 0;
-    out.push({ kind: 'seed', icons: [goodGlyph(good)], goods: [good], need: units, have, short: units > have + EPS, tip: [`${good} (the seed)`, haveLine(have, units)] });
   }
   return out;
 }

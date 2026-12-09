@@ -27,33 +27,33 @@ export function ownGoods(s: GameState): Set<string> {
 // ------------------------------------------------------------ Prestige: in use, free, efficiency (D-0292, D-0307, D-0308)
 
 /** Prestige held by the in-use list's enabled entries (prestige.md). */
-export const prestigeInUse = (s: GameState): number => s.base.prestige.entries.reduce((a, e) => a + (e.disabled || shielded(e) ? 0 : e.cost), 0); // point 1289: a Prestige building's entries hold none (an older save's too)
+/** D-1103 point 1291 (the designer: "the negative prestige penalty doesnt really work well ... probably just the usual: morale/terror penalty" /
+ *  "i think just do it like how terror is scaled off control vs defiance"): while the Prestige held is short of the Prestige in use, every
+ *  merc's Morale and every thrall's Terror is scaled by held / in use (0 to 1), as Control / Defiance scales Terror (D-1063); a week on grace
+ *  (point 612) is not short. Upgrades never dim. */
+export const prestigeShare = (s: GameState): number => {
+  const use = prestigeInUse(s), held = s.base.prestige.held;
+  return s.base.prestige.grace?.on || held >= use - 1e-9 ? 1 : use > 1e-9 ? Math.max(0, held) / use : 1;
+};
+export const prestigeInUse = (s: GameState): number => s.base.prestige.entries.reduce((a, e) => a + (shielded(e) ? 0 : e.cost), 0); // point 1289: a Prestige building's entries hold none (an older save's too); point 1291: no Disable, every entry counts
 export const prestigeFree = (s: GameState): number => s.base.prestige.held - prestigeInUse(s);
 /** D-1101 point 7 (the designer: "lack of prestige should not prevent options taht cost 0 presiget such as laborer place"): free Prestige
  *  covers a cost; a cost of 0 is always covered, even with Prestige held under the in-use list (free below 0). */
 export const prestigeCovers = (cost: number, free: number): boolean => cost <= 1e-9 || cost <= free + 1e-9;
 
-/** D-1103 point 1037: a Prestige building's entry (its research, upgrades, gold levels) costs nothing while the company is Prestige-short. */
+/** D-1103 points 1037, 1289: a Prestige building's entry (its research, upgrades, gold levels) holds no Prestige. */
 const shielded = (e: GameState['base']['prestige']['entries'][number]): boolean => isPrestigeBuilding(e.building);
-/** The Prestige the entries that can dim hold: in use, less the Prestige buildings' entries (they never dim, point 1037). */
-export const prestigeDimmable = (s: GameState): number => s.base.prestige.entries.reduce((a, e) => a + (e.disabled || shielded(e) ? 0 : e.cost), 0);
+/** What a shortfall is read against: the Prestige in use (point 1291: nothing dims, so every entry counts alike). */
+export const prestigeDimmable = (s: GameState): number => prestigeInUse(s);
 
 /**
- * Each entry's efficiency from the shortfall (held below in use), newest first: D-0292 "6 short on a 30 entry leaves 80%";
- * a bigger shortfall takes it to 0% and carries the rest to the one before (D-0308). A disabled entry runs at 0% (D-0307).
- * D-1103 point 1037 (the designer: "when prestige is negative, do NOT disable prestige buildings. instead, make all prestige buildings
- * cost zero prestige"): while short, a Prestige building's entries cost 0 and run at full; the shortfall is the rest's over held.
+ * Each entry's efficiency: 1. D-1103 point 1291 (the designer: "the negative prestige penalty doesnt really work well. i think instead of
+ * making the upgrades inactive (probably way too complicated), we have to think of anohter better way" / "probably just the usual:
+ * morale/terror penalty"): the dimming of D-0292, D-0308 and point 1037 is gone, and Disable with it; a shortfall scales Morale and
+ * Terror instead (prestigeShare). The efficiency plumbing stays, every entry at 1.
  */
-export function entryEffs(entries: GameState['base']['prestige']['entries'], held: number): number[] {
-  let short = entries.reduce((a, e) => a + (e.disabled || shielded(e) ? 0 : e.cost), 0) - held;
-  const out = entries.map(() => 1);
-  for (let i = entries.length - 1; i >= 0; i--) {
-    const e = entries[i]!;
-    if (e.disabled) { out[i] = 0; continue; }
-    if (shielded(e)) continue;
-    if (short > 0) { out[i] = Math.max(0, 1 - short / e.cost); short -= e.cost; }
-  }
-  return out;
+export function entryEffs(entries: GameState['base']['prestige']['entries'], _held: number): number[] {
+  return entries.map(() => 1); // D-1103 point 1291: nothing dims any more; a shortfall scales Morale and Terror (prestigeShare)
 }
 
 /**
@@ -70,7 +70,7 @@ export function applyEff(s: GameState): void {
 }
 
 /** Is an upgrade entry dark: disabled (D-0307), or dimmed to 0% (D-0292: 0% is what Disable gives, so they act alike). */
-const darkEntry = (e: GameState['base']['prestige']['entries'][number]): boolean => e.disabled || e.eff <= 1e-9;
+const darkEntry = (_e: GameState['base']['prestige']['entries'][number]): boolean => false; // point 1291: no entry goes dark (no dimming, no Disable)
 
 /**
  * Each active node's efficiency (D-0292: an upgrade's efficiency scales what it unlocked, and a node unlocked after a dimmed one
@@ -281,31 +281,19 @@ export const coveredWp = (s: Pick<GameState, 'stock'>, mats: readonly string[], 
 export const materialUnits = (mats: readonly string[], wp: number): { good: string; units: number }[] =>
   mats.map(g => ({ good: g, units: materialShare(mats, wp) / goodValue(g) }));
 
-/**
- * The units of a cost's seed the stock lacks (balance.md "Seed": 3 units of the good; base.md: it comes from a quest drop or the
- * Market's stall). D-1103 point 617 ("game should not autobuy missing resoures when upgrading"; "(1) upgrades dont autobuy,
- * correct."): a missing seed is a goods shortfall like a material's: the player gets it first, never paid in gold by the purchase.
- */
-export function seedShort(s: Pick<GameState, 'stock'>, c: { seed?: Cost['seed'] }): number {
-  const missing = c.seed ? c.seed.units - (s.stock[c.seed.good] ?? 0) : 0;
-  return missing > 1e-9 ? missing : 0;
-}
 const r1 = (x: number): number => Math.round(x * 10) / 10;
-/** What a cost is short of: Prestige, gold, goods (materials), the seed ("3 grain (the seed)", D-1103 point 617); [] if affordable. */
+/** What a cost is short of: Prestige, gold, goods (materials); [] if affordable. */
 export function shortOf(s: GameState, c: Cost): string[] {
   const out: string[] = [];
   if (!prestigeCovers(c.prestige, prestigeFree(s))) out.push('Prestige');
   if (c.gold > s.gold) out.push('gold');
   if (c.wp > coveredWp(s, c.materials, c.wp) + 1e-9) out.push(c.materials.join(' + '));
-  const ss = seedShort(s, c);
-  if (ss) out.push(`${r1(ss)} ${c.seed!.good} (the seed)`);
   return out;
 }
 /** Pay gold and goods (never refunded, D-0307, D-0308): D-1136, each material its even share of the WP. The Prestige is held by the entry. */
 export function pay(s: GameState, c: Cost): void {
   s.gold -= c.gold; // D-1103 point 617: never a missing good's price (shortOf refuses a cost short of its seed)
   for (const { good: g, units } of materialUnits(c.materials, c.wp)) s.stock[g] = (s.stock[g] ?? 0) - Math.min(s.stock[g] ?? 0, units);
-  if (c.seed) s.stock[c.seed.good] = Math.max(0, (s.stock[c.seed.good] ?? 0) - c.seed.units);
   for (const g of Object.keys(s.stock)) if (Math.abs(s.stock[g]!) < 1e-9) s.stock[g] = 0;
 }
 /**
@@ -322,9 +310,5 @@ export function costText(c: Cost, s?: GameState): string {
     parts.push(`${g} ${r1(need)}${have < need - 1e-9 ? ` (have ${r1(have)})` : ''}`);
   } else if (c.wp) parts.push(`work worth ${r1(c.wp)}`);
   if (c.gold) parts.push(`${c.gold} g`);
-  if (c.seed) {
-    const ss = s ? seedShort(s, c) : 0;
-    parts.push(`${c.seed.good} ${c.seed.units} (the seed${!s ? '' : ss ? `; short: ${r1(ss)} ${c.seed.good}` : ', in stock'})`);
-  }
   return parts.join(' · ') || 'free';
 }

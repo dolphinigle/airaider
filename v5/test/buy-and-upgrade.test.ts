@@ -62,7 +62,7 @@ describe('D-1157: buy and upgrade, offered', () => {
     const s = base(true);
     s.screen = { name: 'base' };
     // a building not yet built whose build takes only goods on the open shelves, researched, with none of them in stock
-    const b = BUILDING_NAMES.find(x => !s.base.buildings[x] && buildCost(x).wp > 0 && !buildCost(x).seed && buildCost(x).materials.every(g => stallGoods(s).includes(g)))!;
+    const b = BUILDING_NAMES.find(x => !s.base.buildings[x] && buildCost(x).wp > 0 && buildCost(x).materials.every(g => stallGoods(s).includes(g)))!;
     s.base.research.push(b);
     for (const g of buildCost(b).materials) s.stock[g] = 0;
     const t = topUpFor(s, b);

@@ -232,7 +232,7 @@ describe('mercs.md checklist: rolling a merc', () => {
 });
 
 describe('mercs.md checklist: injuries, dismissal, thralls', () => {
-  it('M14 (D-1112): a down lands on a random kind; a held kind stacks a star over the higher of the two; three held, it always stacks; nobody dies', () => {
+  it('M14 (D-1112, point 1292): a down lands on a random kind; a held kind stacks to the lowest star worth both; three held, it always stacks; nobody dies', () => {
     const s = game(), m = s.roster.mercs[0]!, ev: GameEvent[] = [];
     for (let i = 0; i < 12; i++) expect(injure(s, m.id, 1.5, ev)).toMatch(/★$/);
     expect(s.roster.mercs.find(x => x.id === m.id)).toBe(m);
@@ -242,7 +242,8 @@ describe('mercs.md checklist: injuries, dismissal, thralls', () => {
     expect(m.injuries.reduce((a, i) => a + i.star, 0)).toBeGreaterThan(1.5 * m.injuries.length); // twelve downs: some stacked
     const full = { ...m, injuries: [newInjury('arm', 1, 1), newInjury('leg', 2, 1), newInjury('head', 5, 1)] };
     expect(landingKinds(full).sort()).toEqual(['arm', 'head', 'leg']);
-    expect([stackedStar(2, 1), stackedStar(1, 3), stackedStar(1.5, 1), stackedStar(5, 5)]).toEqual([3, 4, 2.5, 5]);
+    expect([stackedStar(2, 1), stackedStar(1, 3), stackedStar(1.5, 1), stackedStar(3, 3), stackedStar(5, 5)]).toEqual([2.5, 3.5, 2, 4, 5]); // fees 74+20, 20+280, 38+20, 280+280
+    for (const a of [1, 2, 3.5]) for (const b of [1, 2.5, 4]) { const x = stackedStar(a, b); expect(injuryFee(x)).toBeGreaterThanOrEqual(Math.min(injuryFee(5), injuryFee(a) + injuryFee(b))); if (x > 1) expect(injuryFee(x - 0.5)).toBeLessThan(injuryFee(a) + injuryFee(b)); }
     expect(attrTenths({ ...m, injuries: [newInjury('arm', 3, 1)] }, 'STR')).toBe(Math.max(Math.min(attrTenths({ ...m, injuries: [] }, 'STR'), 50), attrTenths({ ...m, injuries: [] }, 'STR') - 30));
   });
   it('D-1112: a down deals the highest star whose fee fits the difficulty\'s cap of the whole reward (1★ when none fits)', () => {

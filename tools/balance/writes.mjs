@@ -16,7 +16,6 @@ export function writes(D, C) {
     // start.gold and start.stock are the designer's since D-1103 point 1277 ("current starting rss feels fine. just need to round them to a
     // good number"): the paper's opening simulation still derives its own (shown, R118), never written
     // ---- base: work, mods, prices
-    { path: 'base.seedUnits', value: Math.round(T.SEED_WP / D.goods[P0.base.seedGoods[0]].value), cite: `${doc('goods')}: a seeded yield upgrade costs SEED_WP (${T.SEED_WP}, D-0305, D-0308's 3 units of a 1 WP gathered good) of its good, in its units (a gathered unit is X1, R79; D-1103 point 977), whole units` },
     { path: 'base.wpPerLevel', value: T.INCREMENT, cite: `${doc('key-table')}: base WP = 1 + INCREMENT x (skill - 1), the key table's increment (D-1051)` },
     { path: 'base.needStanding', value: 0, cite: `${doc('morale')}: Morale IS the WP spent on it, so an empty Morale building gives none` },
     { path: 'base.tierStepMod', value: D.eff.tierStep, cite: `${doc('effectiveness')}: a tier step, T1 to T4`, from: B },

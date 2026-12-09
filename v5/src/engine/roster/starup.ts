@@ -21,7 +21,7 @@ export const starUpTier = (to: number): number => Math.min(4, Math.max(1, Math.c
 /** D-0474: what raising a skill to `to` costs: gold and WP of the target tier's cost-rung materials, both × growth a half star; never Prestige. */
 export function starUpCost(to: number): Cost {
   const c = P.starUp, k = stepOf(to) - 1, tier = starUpTier(to);
-  return { prestige: 0, gold: Math.round(c.gold * c.goldGrowth ** k), wp: Math.round(c.wp * c.wpGrowth ** k * 10) / 10, materials: costMaterials(P.starUp.building, tierHalf(tier, true)), seed: null, tier }; // D-1136: its building's line; D-1165: no upgrade, so its tier's TX.5 row (Claude's: the old tier rows past T1)
+  return { prestige: 0, gold: Math.round(c.gold * c.goldGrowth ** k), wp: Math.round(c.wp * c.wpGrowth ** k * 10) / 10, materials: costMaterials(P.starUp.building, tierHalf(tier, true)), tier }; // D-1136: its building's line; D-1165: no upgrade, so its tier's TX.5 row (Claude's: the old tier rows past T1)
 }
 
 /** D-0474: Skill Star-up is open once its building stands; D-0632: only while P.starUp.on (off: stars rise by a rare endgame item, not built). */

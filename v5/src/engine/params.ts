@@ -361,11 +361,6 @@ export const P = {
     },
     thrallHousing: 0.5,      // D-0810, D-0813, D-0843 (was 0.75, D-0816): a thrall takes this much of the overall manpower limit (a merc 1), so a Thrall master and his four thralls take three; captives in the pens take none
     targetStepWp: 40,        // D-0324 (Claude's reading): the listed "make until" choice raises a target by 40 WP of the good (40 wood, 10 iron)
-    seedUnits: 8, // balance-numbers.md "goods": a seeded yield upgrade costs SEED_WP (3, D-0305, D-0308's 3 units of a 1 WP gathered good) of its good, in its units (a gathered unit is X1, R79; D-1103 point 977), whole units; was 3
-    // D-1103 point 319 (the designer: "remove these \"seeds\" for building materials, such as hide requiring hde and fish requiring fish. that
-    // design is obsolete." / "only have them if it makes sense"): only a good grown from its own stock takes a seed: the Farm's crops and the
-    // mushrooms' spawn; hides, fish, stone, ore, coal, gems, sand, clay and fertilizer no longer do (was every gathered good of tier 2 and up, D-0644)
-    seedGoods: ['grain', 'fruit', 'flowers', 'mushrooms'] as string[],
     // balance.md: a building's Build node tier is its intro tier: the tier of its starting good by default (need, Prestige and
     // quest buildings 1); these are the stated exceptions.
     buildTier: {

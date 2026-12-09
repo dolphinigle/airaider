@@ -83,7 +83,7 @@ export function Chip({ icon, n, text, delta, tone = 'plain', short, size = 'md',
 }
 
 /** One cost line as the engine's `costView(s, cost)` returns it (week/views.ts); the reads stage's helper returns this shape. */
-export interface CostItem { kind: 'gold' | 'prestige' | 'goods' | 'seed'; icons: string[]; goods?: string[]; need: number; have: number; short: boolean; tip: string[] }
+export interface CostItem { kind: 'gold' | 'prestige' | 'goods'; icons: string[]; goods?: string[]; need: number; have: number; short: boolean; tip: string[] }
 
 /** A cost as a row of Chips, never a sentence: each item red when short, "have 2 · short 4" in its tip (the engine's lines). A good is
  *  drawn as its one picture (GoodIcon, D-1103 point 632); the emoji only as its missing file's fallback. */

@@ -1,5 +1,5 @@
 // D-1112: injuries with stars. A down deals one fixed star (the highest whose fee fits the quest's cap) on a random kind; a kind held
-// stacks a star above; a Patient bed or a healing potion heals one whole. No death. Design: docs/design/mercs.md "Injuries".
+// stacks to the lowest star worth both (point 1292); a Patient bed or a healing potion heals one whole. No death. Design: docs/design/mercs.md "Injuries".
 
 import { P } from '../params';
 import { pick, type RngState } from '../rng';
@@ -28,8 +28,13 @@ export const injuryName = (kind: InjuryKind, star: number): string => INJURY_KIN
 export const newInjury = (kind: InjuryKind, star: number, week: number): Injury => ({ kind, star, name: injuryName(kind, star), attr: INJURY_KINDS[kind].attr, week });
 /** Raises a held injury to a star (its name follows). */
 export const setInjuryStar = (i: Injury, star: number): void => { i.star = star; i.name = injuryName(i.kind, star); };
-/** D-1112: a kind already held rises to one star over the higher of the dealt star and its own, up to 5★. */
-export const stackedStar = (held: number, dealt: number): number => Math.min(INJURY_TOP, Math.max(held, dealt) + 1);
+/** D-1103 point 1292 (the designer: "so say merc X got injury A. then it got another injury B. the new severity should be the lowest thats at
+ *  least the value of A plus the value of B"; was D-1112's one star over the higher): a kind already held rises to the lowest star whose
+ *  value (its fee) is at least the two injuries' values together, up to 5★. */
+export const stackedStar = (held: number, dealt: number): number => {
+  const want = injuryFee(held) + injuryFee(dealt);
+  return INJURY_STARS.find(x => injuryFee(x) >= want - 1e-9) ?? INJURY_TOP;
+};
 /** An injury's attribute cost in tenths (−10 a star). */
 export const injuryTenths = (i: Pick<Injury, 'star'>): number => Math.round(P.roster.injuryAttrTenths * i.star);
 

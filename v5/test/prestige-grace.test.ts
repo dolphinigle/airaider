@@ -1,9 +1,10 @@
-// D-1103 point 612 (the designer's): a Prestige-short week (in use over held, which dims; or held under a paid manpower rung, D-1076)
+// D-1103 point 612 (the designer's): a Prestige-short week (in use over held, which scales Morale and Terror since point 1291; or held under a paid manpower rung, D-1076)
 // spends one week of a grace pool, and that week nothing dims and no manpower falls. The pool holds 3 weeks, starts full, and gets one
 // week back every 12 weeks. Read once a week at the week's recount; a preview reads it on its copy and never moves the real pool.
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, prestigeBar, previewWeek } from '../src/engine';
 import { graceView, manpowerAt, manpowerLimit, recountPrestige } from '../src/engine/base';
+import { prestigeShare } from '../src/engine/base/rules';
 import { resolveWeek } from '../src/engine/week';
 import { header } from '../src/cli/screen';
 import type { GameEvent, GameState } from '../src/engine/types';
@@ -42,7 +43,7 @@ describe('D-1103 point 612: the Prestige grace pool', () => {
     const ev = week(s, 2);
     expect(g(s)).toMatchObject({ left: 2, on: true, week: 2 });
     expect(entry(s).eff).toBe(1);
-    expect(ev.map(e => e.text)).toContain('Prestige short: grace 2 of 3 weeks left (nothing dims, the manpower limit holds this week).');
+    expect(ev.map(e => e.text)).toContain('Prestige short: grace 2 of 3 weeks left (no Morale or Terror lost, the manpower limit holds this week).');
     expect(header(s)).toContain('grace 2/3 (on grace this week)');
   });
 
@@ -55,15 +56,17 @@ describe('D-1103 point 612: the Prestige grace pool', () => {
     expect(g(s).left).toBe(2);
   });
 
-  it('three short weeks empty it; the fourth dims as before', () => {
+  it('three short weeks empty it; the fourth scales Morale and Terror (D-1103 point 1291: nothing dims)', () => {
     const s = game();
     overspend(s);
-    for (const w of [2, 3, 4]) { week(s, w); expect(entry(s).eff).toBe(1); }
+    for (const w of [2, 3, 4]) { week(s, w); expect(prestigeShare(s)).toBe(1); }
     expect(g(s)).toMatchObject({ left: 0, on: true });
     const ev = week(s, 5);
     expect(g(s)).toMatchObject({ left: 0, on: false });
-    expect(entry(s).eff).toBeLessThan(1);
-    expect(ev.map(e => e.text)).toContain('Prestige short: no grace left (0 of 3; one week back every 12 weeks): the newest Prestige entries dim.');
+    expect(entry(s).eff).toBe(1);
+    const share = prestigeShare(s);
+    expect(share).toBeLessThan(1);
+    expect(ev.map(e => e.text)).toContain(`Prestige short: no grace left (0 of 3; one week back every 12 weeks): Morale and Terror fall to ${Math.round(share * 100)}%.`);
   });
 
   it('held under a paid manpower rung: the limit holds on grace and falls once the pool is empty', () => {
@@ -109,7 +112,7 @@ describe('D-1103 point 612: the Prestige grace pool', () => {
   it('a preview shows the spend and never moves the pool; End week warns (text UI and GUI read the same line)', () => {
     const s = game();
     overspend(s);
-    const line = 'Prestige short: grace 2 of 3 weeks left (nothing dims, the manpower limit holds this week)';
+    const line = 'Prestige short: grace 2 of 3 weeks left (no Morale or Terror lost, the manpower limit holds this week)';
     expect(previewWeek(s).grace).toBe(line);
     expect(prestigeBar(s).grace.coming).toBe(line);
     expect(choices(s).find(c => c.id === 'end')!.label).toContain(line);
@@ -123,7 +126,7 @@ describe('D-1103 point 612: the Prestige grace pool', () => {
     const ev: GameEvent[] = [];
     resolveWeek(s, [], ev);
     expect(g(s)).toMatchObject({ left: 2, on: true, week: s.week });
-    expect(s.report!.lines).toContain('Prestige short: grace 2 of 3 weeks left (nothing dims, the manpower limit holds this week).');
+    expect(s.report!.lines).toContain('Prestige short: grace 2 of 3 weeks left (no Morale or Terror lost, the manpower limit holds this week).');
     expect(entry(s).eff).toBe(1);
   });
 });

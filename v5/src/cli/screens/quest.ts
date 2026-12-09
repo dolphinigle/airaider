@@ -56,7 +56,7 @@ function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[]
     `     mods: ${modChips(q).map(c => `${c.mod} (${c.text})`).join(' · ') || 'none'} · budget ${rewardBudget(q)}`, // R99: the counter mods, on every foe, no stars; the budget as paid, with the quest's roll (D-1103 point 628)
     `     REWARD on a win: ${rewardText(q)} (the reward check's prize if passed; the fights' gold as won, the rest at the treasure after the last fight; gold × the squad's CHA)`,
     ...(q.conds?.length ? [`     CONDITIONS: ${q.conds.join(', ')}: ${[q.foeMult ? `foes ×${q.foeMult}` : '', q.rewardMult ? `rewards ×${q.rewardMult}` : '', q.goldMult ? `gold ×${q.goldMult}` : ''].filter(Boolean).join(', ') || 'see the paper'}`] : []), // D-1126: the card's "why"
-    `     INJURY: ${downCostText(q)} (a held kind stacks a star over; a bed heals it for that fee)`, // D-1112
+    `     INJURY: ${downCostText(q)} (a held kind stacks to the lowest star worth both; a bed heals it for that fee)`, // D-1112
     ...(traitWants(q).length ? [`     wants: ${traitWants(q).map(w => `${w.trait} ${w.wants}`).join(' · ')}`] : []), // D-0556 item 7
     `     place: ${placeText(q)}`, // D-1114: the LOCATION, its type, the one weather and the hour it starts
     ...(questRoute(s, q) ? [`     map: pin ${i + 1} · ${questRoute(s, q)!.line}`] : atHome(q) ? [`     map: ${HOME_LINE}`] : []), // D-1146: the board's map pin, the way from the base in words; D-1103 point 887: a raid at home has none
