@@ -368,7 +368,8 @@ export function momentRequest(s: GameState, i: Interaction, fallback: string): v
   const a = findMerc(s, i.a), b = findMerc(s, i.b);
   if (!a || !b) return;
   const who = (x: Merc, y: Merc): MomentReq['pair'][number] => ({ name: x.name, persona: x.persona ?? '', traits: x.traits.filter(t => t.kind === 'personality').map(t => t.name), examples: voiceExamples(x), tie: blurb(s, x.id, y.id), ...(isAvatar(x) && x.title ? { leader: x.title } : {}), ...(displayedEpithet(x)?.word ? { epithet: displayedEpithet(x)!.word } : {}) }); // D-1103 point 914; point 1284: the epithet
-  put(s, { id: `moment:${s.week}`, kind: 'moment', ref: String(s.week), week: s.week + 1, good: i.good, place: momentPlace(i), pair: [who(a, b), who(b, a)], fallback: { line: fallback } });
+  const places = i.where === 'quest' ? undefined : [...Object.keys(s.base.buildings), 'outdoors']; // point 1297: the writer sets it at the fort (a dozen words)
+  put(s, { id: `moment:${s.week}`, kind: 'moment', ref: String(s.week), week: s.week + 1, good: i.good, place: places ? 'at the fort' : momentPlace(i), ...(places ? { places } : {}), pair: [who(a, b), who(b, a)], fallback: { line: fallback } });
 }
 
 // ------------------------------------------------------------ checking a reply against its request (request-only, pure)
@@ -545,7 +546,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
         f(`n${i + 1}`, text ? { text, ...(face ? { face } : {}) } : null);
       });
       break;
-    case 'moment': f('line', line(out.line, 160, { min: 10 })); break; // D-1127: one plain sentence
+    case 'moment': { f('line', line(out.line, 160, { min: 10 })); const w = req.places ? pickOne(out.where, req.places) : null; if (w) f('where', w); break; } // D-1127: one plain sentence; point 1297: its place
     case 'theme': {
       f('title', nameOf(out.title, 28, 3));
       f('flavor', line(out.flavor, 150, { min: 8 }));
@@ -597,6 +598,7 @@ function applyMoment(s: GameState, req: Req<'moment'>, ok: Record<string, unknow
   const wk = Number(req.ref), e = s.events?.log?.find(x => x.id === 'moment' && x.week === wk), m = (s.chronicle ?? []).find(x => x.kind === 'moment' && x.week === wk);
   if (e) e.line = ok.line;
   if (m) m.line = ok.line;
+  if (e && typeof ok.where === 'string') e.room = ok.where; // point 1297: the writer's place at the fort
 }
 
 

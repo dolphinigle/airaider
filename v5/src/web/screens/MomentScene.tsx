@@ -25,7 +25,7 @@ export const soloMark = (id: string): string => SOLO_MARKS[id.replace(/^solo\./,
  * 0 nobody speaks yet, then one bubble a step; at the last a pair reacts (a good moment: both cheer for a beat; a bad one: both stand
  * serious) and the scene holds.
  */
-export function MomentScene({ units, good, marks, speed = 1, testid, small }: { units: Merc[]; good: boolean; marks: readonly string[]; speed?: number; testid?: string; small?: boolean }) {
+export function MomentScene({ units, good, marks, speed = 1, testid, small, backdrop }: { units: Merc[]; good: boolean; marks: readonly string[]; speed?: number; testid?: string; small?: boolean; backdrop?: string[] }) {
   const n = units.length, end = n + 1, [step, setStep] = useState(() => (reduced() ? end : 0));
   const key = units.map(u => u.id).join('|') + marks.join('');
   useEffect(() => { setStep(reduced() ? end : 0); }, [key]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -39,7 +39,8 @@ export function MomentScene({ units, good, marks, speed = 1, testid, small }: { 
   const pose: Act = n > 1 && step >= n ? (good ? (step === n ? 'celebrate' : 'idle') : 'serious') : 'idle';
   const click = (): void => { if (!done) setStep(end); else if (!reduced()) setStep(0); };
   return (
-    <button type="button" className={`msc${small ? ' small' : ''}${n === 1 ? ' solo' : ''}`} data-testid={testid} data-step={done ? 'end' : String(step)}
+    <button type="button" className={`msc${small ? ' small' : ''}${n === 1 ? ' solo' : ''}${backdrop?.length ? ' room' : ''}`} data-testid={testid} data-step={done ? 'end' : String(step)}
+      style={backdrop?.length ? { backgroundImage: backdrop.map(u => `url(${u})`).join(', ') } : undefined} // D-1103 point 1297: the moment's room or the fort outdoors, front layer first
       aria-label={done ? 'Play the scene again' : 'Skip to the end of the scene'} onClick={click}>
       {units.map((u, i) => (
         <span key={u.id} className={`msc-u${i === 1 ? ' flip' : ''}`} style={{ left: n === 1 ? '50%' : i === 0 ? '30%' : '70%' }}>

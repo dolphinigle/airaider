@@ -5,10 +5,21 @@ import type { CSSProperties } from 'react';
 import { aheadView, conditions, effectText, eventBanner, nextThreat, paperView, yearView, type AheadCell, type ConditionView } from '../../engine/index';
 import { ScreenHead, eventPath } from './common';
 import type { ScreenProps } from './props';
-import type { Merc } from '../../engine/types';
+import type { GameState, Merc } from '../../engine/types';
 import type { MomentChange } from '../../engine/index';
 import { unitById, type Mood } from '../look';
 import { MomentScene, PAIR_MARKS, SaysLine, soloMark } from './MomentScene';
+import { entranceTier, holdImg, holdRoomSpec } from '../hold/art';
+import { baseBiome, seasonAt } from '../../engine/index';
+
+/** D-1103 point 1297: the moment's backdrop layers, front first: a building's hold room (the open slot's picture behind it, if missing), or
+ *  outdoors the Entrance over its biome's panorama this season; none on a quest. */
+function momentBackdrop(s: GameState, room: string | null): string[] | undefined {
+  if (!room) return undefined;
+  if (room === 'outdoors') return [holdImg(`entrance/entrance-t${entranceTier(s)}`), holdImg(`pano/${baseBiome(s)}-s${seasonAt(s, s.week).index + 1}`)];
+  const r = holdRoomSpec(s, room);
+  return [r.src, ...(r.fallback ? [r.fallback] : [])];
+}
 import type { PaperCondition, PaperItem } from '../../engine/events/paper';
 import type { EventChip } from '../../engine/events/banner';
 import { Chip, PortraitCard, useUnitCard } from '../kit';
@@ -82,7 +93,7 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
         {<>
           {v.moment && <div className="pp-card pp-moment" data-testid="paper-moment" data-card="moment" style={at()}>{/* D-1127 (point 492): the moment of the week */}
             <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">💬</span>Moment of the week<span className="pp-sub">{v.moment.names.join(' and ')}</span></h3>
-            {pair.length === 2 && <MomentScene units={pair} good={v.moment.good} marks={PAIR_MARKS[v.moment.good ? 'good' : 'bad']} speed={speed} testid="paper-moment-scene" />}
+            {pair.length === 2 && <MomentScene units={pair} good={v.moment.good} marks={PAIR_MARKS[v.moment.good ? 'good' : 'bad']} speed={speed} testid="paper-moment-scene" backdrop={momentBackdrop(s, v.moment.room)} />}
             <p className="pp-mline">{v.moment.line}</p>
             {v.moment.change && <MomentChangeLine c={v.moment.change} />}
           </div>}

@@ -54,7 +54,7 @@ export interface PaperView {
 /** D-1155 (D-1103 point 639): what the moment's interaction changed: the pair's opinion of each other (shared both ways, D-1123) by its
  * recorded moodlet, the opinion now, and a tie it tipped this week ("became friends"); `text` the one line both UIs print. */
 export interface MomentChange { points: number; now: number; tie: { text: string; good: boolean } | null; text: string }
-export interface PaperMoment { names: string[]; ids: string[]; good: boolean; line: string; change: MomentChange | null }
+export interface PaperMoment { names: string[]; ids: string[]; good: boolean; line: string; change: MomentChange | null; room: string | null } // room: point 1297
 
 const item = (s: GameState, e: PostedEvent): PaperItem => ({
   id: e.id, title: e.title, line: e.line, star: e.star, ...(e.good != null ? { good: e.good } : {}), ...(e.gave ? { gave: e.gave } : {}),
@@ -176,7 +176,7 @@ export function paperView(s: GameState): PaperView {
     coming, abroad,
     company: notices.map(e => `${STAR(e.star)} ${e.title}`),
     notices: notices.map(e => item(s, e)),
-    moment: moment ? { names: (moment.people ?? []).map(id => nameOf(s, id)), ids: moment.people ?? [], good: moment.good !== false, line: moment.line, change: momentChange(s, moment) } : null,
+    moment: moment ? { names: (moment.people ?? []).map(id => nameOf(s, id)), ids: moment.people ?? [], good: moment.good !== false, line: moment.line, change: momentChange(s, moment), room: moment.room ?? null } : null,
   };
 }
 
@@ -224,7 +224,7 @@ export function paperLines(s: GameState): string[] {
   for (const c of v.coming) out.push(`  ${c.date} (${c.in === 1 ? 'next week' : `in ${c.in} weeks`}): ${c.title}: ${c.text}`);
   out.push('', 'ABROAD');
   out.push(...(v.abroad.length ? v.abroad.map(a => `  ${a}`) : ['  All quiet between the factions.']));
-  if (v.moment) out.push('', `MOMENT OF THE WEEK (${v.moment.names.join(' and ')})`, `  ${v.moment.line}`, ...(v.moment.change ? [`  ${v.moment.change.text}`] : []));
+  if (v.moment) out.push('', `MOMENT OF THE WEEK (${v.moment.names.join(' and ')}${v.moment.room ? `, ${v.moment.room === 'outdoors' ? 'outdoors at the fort' : `in the ${v.moment.room}`}` : ''})`, `  ${v.moment.line}`, ...(v.moment.change ? [`  ${v.moment.change.text}`] : []));
   out.push('', 'IN THE COMPANY');
   out.push(...(v.company.length ? v.company.map(a => `  ${a}`) : ['  Nothing new.']));
   return out;

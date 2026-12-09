@@ -30,6 +30,7 @@ export interface PostedEvent {
   id: string; week: number; paper: number; poster: Poster; class: EventClass; star: number;
   title: string; line: string; good?: boolean;
   conds?: string[]; gave?: string; people?: string[]; faction?: string;
+  room?: string; // D-1103 point 1297: the moment of the week's place at the fort (a building's room, or 'outdoors'); none: on a quest
   deals?: string[];        // the work it put on the board (quest ids; part 2's threats)
   about?: { event: string; week: number };
   flavor?: string; comment?: { unit: string; line: string; face?: string }; // D-1187: the line the week report's call wrote ahead (its face), else the template

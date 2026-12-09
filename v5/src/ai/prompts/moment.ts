@@ -4,7 +4,7 @@
 
 import type { MomentReq } from '../../engine/types';
 import type { AiPrompt } from '../types';
-import { SYSTEM, obj, str } from './common';
+import { SYSTEM, obj, str, strEnum } from './common';
 
 /** a merc as one plain line: name, persona and traits, how they stand to the other, their own sample lines; empty parts left out */
 function who(m: MomentReq['pair'][number]): string {
@@ -18,8 +18,9 @@ export function momentPrompt(r: MomentReq): AiPrompt {
     ...r.pair.map(who),
     '',
     // the zero-context reader check (D-1127): the first names given (a name like "Xiu Li" is unclear), the example's use said plainly
+    ...(r.places ? [`where: where at the fort it happened, one of: ${r.places.join(', ')}.`] : []), // D-1103 point 1297: a building's room or outdoors
     `line: one plain sentence, ten to twenty words, telling what happened between them there, in the past tense, naming them ${r.pair.map(m => m.name.split(' ')[0]).join(' and ')}. It fits who they are.`,
     'An example from another company, to match its length and plainness only: Bryn burned the stew again, and Tomas ate it anyway.',
   ].join('\n');
-  return { name: 'moment', system: SYSTEM, user, schema: obj({ line: str }) };
+  return { name: 'moment', system: SYSTEM, user, schema: obj({ ...(r.places ? { where: strEnum(r.places) } : {}), line: str }) };
 }

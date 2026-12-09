@@ -13,7 +13,7 @@ import { EVENT_BY_ID, REGION, type CondEffect } from './data';
 
 export interface PostInput {
   id: string; poster: Poster; class: EventClass; star: number; title: string; line: string;
-  good?: boolean; conds?: string[]; gave?: string; people?: string[]; faction?: string;
+  good?: boolean; conds?: string[]; gave?: string; people?: string[]; faction?: string; room?: string; // room: D-1103 point 1297
   /** The work it dealt (quest ids on the board; part 2's threat cards). */
   deals?: string[];
   about?: { event: string; week: number };
@@ -31,7 +31,7 @@ export function postEvent(s: GameState, x: PostInput, ev?: GameEvent[]): PostedE
   const e: PostedEvent = {
     id: x.id, week: s.week, paper: x.start ? s.week : s.week + 1, poster: x.poster, class: x.class, star: x.star, title: x.title, line: x.line,
     ...(x.good != null ? { good: x.good } : {}), ...(x.conds?.length ? { conds: x.conds } : {}), ...(x.gave ? { gave: x.gave } : {}),
-    ...(x.people?.length ? { people: x.people } : {}), ...(x.deals?.length ? { deals: x.deals } : {}), ...(x.faction ? { faction: x.faction } : {}), ...(x.about ? { about: x.about } : {}),
+    ...(x.people?.length ? { people: x.people } : {}), ...(x.deals?.length ? { deals: x.deals } : {}), ...(x.faction ? { faction: x.faction } : {}), ...(x.about ? { about: x.about } : {}), ...(x.room ? { room: x.room } : {}), // D-1103 point 1297
     ...(x.start ? { start: true } : {}), ...(x.memory === false ? { memory: false } : {}), ...(x.review ? { review: x.review } : {}),
   };
   const c = x.class === 'headline' ? comment(s, e) : null;

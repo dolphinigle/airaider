@@ -38,3 +38,5 @@
   border: solid #1e1a15; border-width: 0 0 2px 2px; transform: rotate(45deg); }
 @keyframes says-pop { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .says-b { animation: none; } }
+/* D-1103 point 1297: the moment of the week in its place at the fort: a hold room, or the Entrance over its panorama; cover, bottom-anchored */
+.msc.room { background-size: cover; background-position: 50% 100%; background-repeat: no-repeat; }

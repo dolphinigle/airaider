@@ -234,6 +234,8 @@ function momentOfWeek(s: GameState): void {
   const i = pick(seedRng(hash(`${s.seed}:moment:${s.week}`)), tied.length ? tied : xs), line = momentTemplate(s, i);
   const dir = i.where === 'quest' && s.quest.run ? questDir(s.quest.run.quest) : undefined;
   remember(s, { kind: 'moment', people: [{ id: i.a, role: 'who' }, { id: i.b, role: 'who' }], ...(dir ? { place: dir } : {}), line, rarity: starTier(POSTS.moment.star) });
-  postEvent(s, { id: POSTS.moment.id, poster: 'relations', class: POSTS.moment.class, star: POSTS.moment.star, title: POSTS.moment.title, line, good: i.good, people: [i.a, i.b], memory: false });
+  // D-1103 point 1297 (the designer: "moment of the week should use a building's room or when outdoors in the outdoor section of rhte fort. ai can choose where but dont use too much tokens added to the prompt"): a moment at home is set in a room or outdoors; with the AI off its building's room (one built), else outdoors
+  const room = i.where === 'quest' ? undefined : i.where === 'building' && i.at && s.base.buildings[i.at] ? i.at : 'outdoors';
+  postEvent(s, { id: POSTS.moment.id, poster: 'relations', class: POSTS.moment.class, star: POSTS.moment.star, title: POSTS.moment.title, line, good: i.good, people: [i.a, i.b], memory: false, ...(room ? { room } : {}) });
   momentRequest(s, i, line);
 }

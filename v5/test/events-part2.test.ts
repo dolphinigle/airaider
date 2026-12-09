@@ -246,9 +246,12 @@ describe('D-1127 merc moments (point 492)', () => {
     const mem = s.chronicle!.find(x => x.kind === 'moment')!;
     expect([mem.line, mem.people.map(p => p.id)]).toEqual([MOMENT_LINE, [a, c]]);
     const req = aiRequests(s).find(r => r.kind === 'moment')!;
-    expect(req).toMatchObject({ id: 'moment:1', ref: '1', week: 2, good: true, place: 'at the Farm', fallback: { line: MOMENT_LINE } });
+    expect(req).toMatchObject({ id: 'moment:1', ref: '1', week: 2, good: true, place: 'at the fort', fallback: { line: MOMENT_LINE } }); // D-1103 point 1297: the writer picks the place
+    expect((req as { places?: string[] }).places).toEqual([...Object.keys(s.base.buildings), 'outdoors']);
+    expect(e.room).toBe(s.base.buildings.Farm ? 'Farm' : 'outdoors'); // the template's place, with the AI off
     // the AI's line lands on the paper item and the memory; the next paper shows it
-    const t = step(s, { t: 'aiText', id: 'moment:1', out: { line: 'Hugh showed Ines how to plant beans in straight rows at the Farm.' } }).state;
+    const t = step(s, { t: 'aiText', id: 'moment:1', out: { where: 'outdoors', line: 'Hugh showed Ines how to plant beans in straight rows at the Farm.' } }).state;
+    expect(t.events.log!.find(x => x.id === 'moment')!.room).toBe('outdoors');
     expect([t.events.log!.find(x => x.id === 'moment')!.line, t.chronicle!.find(x => x.kind === 'moment')!.line]).toEqual(['Hugh showed Ines how to plant beans in straight rows at the Farm.', 'Hugh showed Ines how to plant beans in straight rows at the Farm.']);
     t.week = 2;
     expect(paperLines(t).slice(paperLines(t).indexOf(paperLines(t).find(l => l.startsWith('MOMENT OF THE WEEK'))!), -2)).toEqual(MOMENT_PAPER);
@@ -384,7 +387,7 @@ const DEBT_COUNTS = [360, 24, 10]; // 24 cards in 360 weeks (26 before point 125
 const SOLO_N = 37;
 const SOLO_FIRST: [number, string, string][] = [[2, 'solo.comrade', 'm3'], [3, 'solo.comrade', 'm1'], [7, 'solo.comrade', 'm2'], [8, 'solo.comrade', 'm3']];
 const MOMENT_LINE = 'Bion and Thruk worked well together at the Farm.'; // D-1212: the RNG stream moved (two fewer body axes): the third starter (was Nymphidia); D-1186: the engine's names (was Hugh and Isabel); D-1179 before it
-const MOMENT_PAPER: string[] = ['MOMENT OF THE WEEK (Bion Albucius and Thruk Scarclub)', '  Hugh showed Ines how to plant beans in straight rows at the Farm.', ''];
+const MOMENT_PAPER: string[] = ['MOMENT OF THE WEEK (Bion Albucius and Thruk Scarclub, outdoors at the fort)', '  Hugh showed Ines how to plant beans in straight rows at the Farm.', ''];
 const MOOD_COUNTS = [596, 51, 50]; // 101 in the 564 weeks from week 10: 0.18 a week, the one roll's mood side (D-1153, D-1103 point 635: one random roll a week from week 10; was 64 / 50 on D-1127's own mood roll from week 6)
 const STANDING_LINE = 'Elven Woods favour reached 20: their quests and requests open; their free lane: a 2½★ unit of their people every 10.5 weeks, or a blueprint.';
 const RAID_PAPER: string[] = [
