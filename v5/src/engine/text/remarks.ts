@@ -15,7 +15,7 @@ import { archetypeName, maxHp, unitArchetypes } from '../roster';
 import type { GameState, Merc, Quest, Run } from '../types';
 import { findMerc, hash } from '../util';
 import { hashDeal } from './atoms';
-import { factionTie } from '../factions/relations';
+import { factionTie, questWar } from '../factions/relations';
 
 /** a faction's name without its leading article ("the The Throne" never) */
 export const bare = (name: string): string => name.replace(/^The /, '');
@@ -107,7 +107,10 @@ const LIKE = 3;
  */
 export function dealRemarks(s: GameState, run: Pick<Run, 'squad' | 'quest' | 'items'>): Remark[] {
   const q = run.quest, key = `${s.seed}:${q.id}:${run.squad.join(',')}:remark`;
-  const all: Remark[] = [...questOdd(s, q, run.squad, run.items).map(about => ({ about })), ...squadMatches(s, run)];
+  // D-1103 point 1330: a quest taking a side in a conflict is a remark any merc may make, dealt first with the faction ties
+  const war = questWar(s, q.faction);
+  const all: Remark[] = [...(war ? [{ about: `the job takes the ${bare(war.client.name)}'s side in their ${war.shape.toLowerCase()} with the ${bare(war.foe.name)}`, tie: true }] : []),
+    ...questOdd(s, q, run.squad, run.items).map(about => ({ about })), ...squadMatches(s, run)];
   const order = all.map(r => [r, hash(`${key}:${r.about}`)] as const).sort((a, b) => Number(!!b[0].tie) - Number(!!a[0].tie) || a[1] - b[1]).map(x => x[0]); // point 1311: a faction tie first
   const n = run.squad.length > 1 && hash(`${key}:two`) % 2 === 0 ? 2 : 1, out: Remark[] = [];
   for (const r of order) if (out.length < n && !out.some(x => x.id === r.id)) out.push(r);

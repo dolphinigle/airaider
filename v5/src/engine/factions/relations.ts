@@ -105,6 +105,16 @@ export function originOf(s: GameState, m: Pick<Merc, 'id' | 'traits'>): FactionD
   if (!f) return null;
   return (hash(`${s.seed}:origin:${m.id}`) % 1000) / 1000 < P.factions.factionless ? null : f;
 }
+/** D-1103 point 1330 (the designer: "when a quest is a faction pitted against another faction, also let mercs comment"): a quest dealt
+ *  by a conflict relation event (its favour stamp pays the other side negative) is the client's side against that foe; `shape` the
+ *  conflict's name ("War", "Trade war", "Cold war"), "War" if the event is gone. Read only; no squad tie needed. */
+export function questWar(s: GameState, d: { id: string; event?: string; favour: Record<string, number> } | undefined): { client: FactionDef; foe: FactionDef; shape: string } | null {
+  const client = d ? FACTION[d.id] : undefined, foeId = d && Object.entries(d.favour).find(([id, n]) => id !== d.id && n < 0)?.[0];
+  const foe = foeId ? FACTION[foeId] : undefined;
+  if (!client || !foe) return null;
+  const e = relationsOf(s).find(x => x.id === d!.event);
+  return { client, foe, shape: e ? shapeName(e) : SHAPE.military.conflict };
+}
 /**
  * D-1103 point 1311 (the designer: "faction quests can also trigger specific comments from the mercs"): a unit's tie to a faction quest's
  * client: `own` its own people (its origin faction, originOf), `rival` its people are in a conflict with the client this week (a running

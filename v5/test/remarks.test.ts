@@ -165,3 +165,31 @@ describe('D-1103 point 1329: the injury odds as a start-of-quest comment', () =>
     expect(seen.has(3)).toBe(true); // a quest far over the squad's level: someone almost surely goes down
   });
 });
+
+describe('D-1103 point 1330: a quest taking a side in a conflict gets the mercs\' comment', () => {
+  it('a client at war with another faction: a war remark dealt first for any squad, and the stock intro opens on it', async () => {
+    const { originOf, questWar } = await import('../src/engine/factions/relations');
+    const { FACTIONS } = await import('../src/engine/data/factions');
+    const { stockIntro } = await import('../src/engine/quest/dialogue');
+    let n = 0;
+    for (let seed = 1; seed <= 6; seed++) {
+      const s = depart(seed, 0), run = s.quest.run!;
+      const mine = new Set(run.squad.map(id => originOf(s, findMerc(s, id)!)?.id));
+      const [client, foe] = FACTIONS.map(f => f.id).filter(id => !mine.has(id));
+      if (!client || !foe) continue;
+      s.factions = { lanes: {}, blueprints: [], relations: [{ id: 'r', a: client, b: foe, kind: 'military', stance: 'conflict', announced: 1, starts: 1, ends: 99 }] };
+      const r = { ...run, quest: { ...run.quest, faction: { id: client, envoy: 'x', event: 'r', favour: { [client]: 3, [foe]: -2 } } } };
+      expect(questWar(s, r.quest.faction)).toMatchObject({ client: { id: client }, foe: { id: foe }, shape: 'War' });
+      expect(dealRemarks(s, r)[0]!.about).toMatch(/side in their war with the /);
+      const open = stockIntro(s, r)[0]!;
+      expect(run.squad).toContain(open.speaker);
+      expect(open.text).not.toMatch(/[{}]/);
+      // a plain faction quest (no foe in its favour) has neither
+      const plain = { ...run, quest: { ...run.quest, faction: { id: client, envoy: 'x', favour: { [client]: 3 } } } };
+      expect(questWar(s, plain.quest.faction)).toBeNull();
+      expect(dealRemarks(s, plain).some(x => x.about.includes('side in their'))).toBe(false);
+      n++;
+    }
+    expect(n).toBeGreaterThan(0);
+  });
+});
