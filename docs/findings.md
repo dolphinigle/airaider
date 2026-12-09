@@ -238,6 +238,7 @@ Rules:
 - **A merc's match on the quest as a plain fact plus three dealt lines of its archetype's sure or worried pool makes that merc say it in voice.** Haiku, live run call: the named merc spoke it 34 of 34, on topic 32, no stat words, 1 pool line copied whole. (E-0475)
 - **A dealt pool line per archetype varies the recruit greetings.** Each of the six archetypes shown with one of its 144-171 written first greetings, the greeting asked as the voice's line in new words with the skill worked in: self-introduction openings fell from 35 to 9 of 36 on Haiku, none copied; the old wording (name, then what they do) was the cause (E-0474)
 - **A pool per archetype dealt one beside each archetype ends a fixed example's motif.** E-0477: 150 pools of 75-100 everyday remarks in the recruit call; asked for the dealt remark's manner about a different small thing, Haiku near-copied 2 of 36 and used no figurative word (the 8 fixed lines had put the mule's bite in 12% of cards) (E-0477)
+- **A short reason after each item, kept out of the pool, makes names that need a story make sense.** E-0478: epithets with "name | why" read "Stone Soup", "Burnt Brows" where bare lists gave "Wrong Flag"; one Sonnet call a key with code filters, thinking off and a pilot key a pool wrote 218,816 items for $71 (E-0478)
 
 ## Doesn't work
 
@@ -338,6 +339,7 @@ Rules:
 - **A sharper layout template does not sharpen gpt-image's transparent output (clean line art +0%); only a template holding the character's own finished art helps (+27%, still under opaque), so the blur comes from the transparent mode, not the template** (E-0462)
 - **Removing every background/transparency word from the sheet prompt does not sharpen gpt-image's transparent output (-1%); the flag alone gives the same alpha and softness.** Without those words the opaque flag paints plain black, not a checkerboard (E-0462)
 - **Switching the image model at medium does not fix soft transparent sprites: 2.5-flare and 2.6-flare draw like 2.5-sunburst; 2.6-sunburst is ~1.5x sharper but returns a hazy background and broken layout lines at 1.7x the price (/bin/bash.063 vs /bin/bash.037 a sheet)** (E-0462)
+- **A thousand items a key pads out for epithets and move names.** E-0478: past a few hundred a deed's epithets turn to synonym runs ("Sly, Cunning, Crafty, Wily"); keep the first 300 (lists put their best first). Names that vary by parts (foes, weapons, trades, relics) stay usable to a thousand (E-0478)
 
 ## Open
 
