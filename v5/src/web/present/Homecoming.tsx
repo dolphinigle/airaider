@@ -96,13 +96,17 @@ export function Homecoming({ s }: { s: GameState }) {
     const c = cards[n - 1]!;
     for (let i = 0; i < 3; i++) setTimeout(() => live.current && playOnce('xp-tick', 0.6), 120 + i * 140);
     if (c.leveled) setTimeout(() => { if (!live.current) return; playOnce('level-up'); if (stage?.actors.has(c.unit)) void stage.play([{ t: 'status', actor: c.unit, set: { ring: '#e8c25a' } }]); }, 700);
-    if (c.line && stage?.actors.has(c.unit)) void stage.play([{ t: 'say', actor: c.unit, text: c.line, ms: 2200 }]);
+    if (c.line && stage?.actors.has(c.unit)) void stage.play([{ t: 'say', actor: c.unit, text: c.line, ms: Infinity }]); // D-1103 point 1308 (the designer: "end of quest screen text bublbes shouldnt disapper"): each line stays up
     const t = setTimeout(() => setN(x => x + 1), CARD_MS);
     return () => clearTimeout(t);
   }, [n, skipped]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const done = skipped || n > cards.length;
-  const skip = (): void => { skipRef.current = true; setSkipped(true); setN(cards.length + 1); stage?.skip(); for (const c of cards) if (stage) hold(stage, [c.unit], c.badges.some(b => b.kind === 'hurt') ? 'hurt' : win ? 'celebrate' : null); };
+  const skip = (): void => {
+    skipRef.current = true; setSkipped(true); setN(cards.length + 1); stage?.skip();
+    for (const c of cards) if (stage) hold(stage, [c.unit], c.badges.some(b => b.kind === 'hurt') ? 'hurt' : win ? 'celebrate' : null);
+    if (stage) void stage.play(cards.filter(c => c.line && stage.actors.has(c.unit)).map(c => ({ t: 'say' as const, actor: c.unit, text: c.line!, ms: Infinity }))); // point 1308: a skip shows every line, kept up
+  };
   return (
     <section className="hm" data-testid="homecoming">
       <div className="hm-stage">

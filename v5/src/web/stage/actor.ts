@@ -162,6 +162,18 @@ function small(img: HTMLImageElement): HTMLCanvasElement {
 export interface Status { dot: Element | null; stun: boolean; weak: boolean; mark: boolean; glow: Element | null; look: 'aura' | 'lit' | 'both'; aura: 'elite' | 'boss' | 'str' | null; ring: string | null; sources: boolean; breath: boolean }
 export interface Bars { hp: number; max: number; shield?: number; ready?: number; cd?: number } // ready: the fight second it acts next, cd its cooldown (D-1103 point 787) // shield: a Block or Ward's pool, drawn blue after the HP (D-1103 point 780)
 
+/** A speech bubble's widest line (world px) and its word wrap (point 1308). */
+const BUBBLE_W = 230;
+function wrapText(ctx: CanvasRenderingContext2D, text: string, w: number): string[] {
+  const out: string[] = []; let cur = '';
+  for (const word of text.split(/\s+/).filter(Boolean)) {
+    const next = cur ? `${cur} ${word}` : word;
+    if (cur && ctx.measureText(next).width > w) { out.push(cur); cur = word; } else cur = next;
+  }
+  if (cur) out.push(cur);
+  return out.length ? out : [''];
+}
+
 export class Actor {
   S: Sheet; fh: number; k: number; gx0: number; H: number;
   force: string | null = null; loop: { roles: string[]; ms: number } = { roles: ['idle', 'idle-b'], ms: 520 }; lt = Math.random() * 500; role = 'idle';
@@ -396,10 +408,14 @@ export class Actor {
     if (this.say) {
       const s = this.say, a = Math.min(1, s.age * 6, (s.life - s.age) * 4); ctx.save(); ctx.globalAlpha = Math.max(0, a);
       ctx.font = '600 15px Inter, system-ui, sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-      const tw = ctx.measureText(s.text).width + 18, y = top - 36, x = this.x;
-      ctx.fillStyle = 'rgba(250,247,240,.96)'; ctx.beginPath(); ctx.roundRect(x - tw / 2, y - 13, tw, 26, 9); ctx.fill();
-      ctx.beginPath(); ctx.moveTo(x - 6, y + 12); ctx.lineTo(x, y + 21); ctx.lineTo(x + 6, y + 12); ctx.fill();
-      ctx.fillStyle = '#1b2230'; ctx.fillText(s.text, x, y + 1); ctx.restore();
+      // D-1103 point 1308 (the designer: "text bubbles sometimes go off screen, probably just make them text wrap"): the line wraps at
+      // BUBBLE_W and the bubble stays inside the visible stage (its tail still points at the speaker)
+      const lines = wrapText(ctx, s.text, BUBBLE_W), lh = 19, tw = Math.max(...lines.map(l => ctx.measureText(l).width)) + 18, bh = lines.length * lh + 8;
+      const m = ctx.getTransform(), xMin = -m.e / m.a + 6, xMax = (ctx.canvas.width - m.e) / m.a - 6, yMin = -m.f / m.d + 4;
+      const x = this.x, bx = clamp(x - tw / 2, xMin, Math.max(xMin, xMax - tw)), by = Math.max(yMin, top - 23 - bh), tx = clamp(x, bx + 12, bx + tw - 12);
+      ctx.fillStyle = 'rgba(250,247,240,.96)'; ctx.beginPath(); ctx.roundRect(bx, by, tw, bh, 9); ctx.fill();
+      ctx.beginPath(); ctx.moveTo(tx - 6, by + bh - 1); ctx.lineTo(tx, by + bh + 8); ctx.lineTo(tx + 6, by + bh - 1); ctx.fill();
+      ctx.fillStyle = '#1b2230'; lines.forEach((l, i) => ctx.fillText(l, bx + tw / 2, by + 4 + lh * (i + 0.5) + 1)); ctx.restore();
     }
   }
 }
