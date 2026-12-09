@@ -22,7 +22,7 @@ describe('D-1103 point 333: the ladder\'s reward table', () => {
     expect(items.filter(([, it]) => it?.kind === 'skillXp').every(([, it]) => it!.form === 'generic')).toBe(true); // D-1103 points 1149, 1152: only any-skill Skill XP is left; no named skill's
     expect(table.filter(([, x]) => x.startsWith('gold:'))).toEqual([]);
     const orbs = items.filter(([, it]) => it?.kind === 'reroll' || it?.kind === 'exalt');
-    expect(orbs).toHaveLength(24); // D-1103 point 1278: the 155-rung ladder's 24 gold rungs (was 65 on the 318-rung one)
+    expect(orbs).toHaveLength(23); // D-1103 point 1334: the 151-rung ladder's 23 gold rungs (point 1278's 155-rung ladder 24; 65 on the 318-rung one)
     expect(orbs.map(([, it], i) => it!.kind === 'exalt' ? i % 5 : -1).filter(i => i >= 0).every(i => i === 4)).toBe(true); // every fifth
     expect(orbs.every(([, it]) => it!.star! >= P.relic.orbFrom)).toBe(true);
   });
@@ -47,9 +47,9 @@ describe('D-1103 point 333: the ladder\'s reward table', () => {
   });
   it('D-1103 points 1149, 1152: the 88 named-skill and random-skill Skill XP rungs are lootboxes, worth the item each replaced, their stars rising with the ladder; one opens at once', () => {
     const boxes = table.filter(([, x]) => x.startsWith('box:')).map(([k, x]) => [k, ...x.split(':').slice(1).map(Number)] as [number, number, number]);
-    expect(boxes).toHaveLength(33); // D-1103 point 1278: on the 155-rung ladder (was 88)
+    expect(boxes).toHaveLength(32); // D-1103 point 1334: on the 151-rung ladder (point 1278's 155-rung one 33; was 88)
     expect(new Set(boxes.map(b => b[2]))).toEqual(new Set([37, 49])); // the 1★ named-skill and random-skill Skill XP items' worth
-    expect(items.filter(([, it]) => it?.kind === 'skillXp')).toHaveLength(16); // point 1152: the any-skill ones are Skill XP again (point 1278: 16 on the 155-rung ladder, was 43)
+    expect(items.filter(([, it]) => it?.kind === 'skillXp')).toHaveLength(15); // point 1152: the any-skill ones are Skill XP again (point 1334: 15 on the 151-rung ladder; point 1278's 16, was 43)
     expect(boxes.every((b, i) => i === 0 || b[1] >= boxes[i - 1]![1])).toBe(true);
     const [k, star, worth] = boxes[0]!;
     expect(rung(k)).toMatchObject({ kind: 'box', star, worth, prize: false });

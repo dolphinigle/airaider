@@ -240,7 +240,8 @@ describe('the board and the office (D-1103 points 397-402)', () => {
     // D-1103 point 1120 (the office's fewer, standing offers: the ticket weights refitted 1.42 / 0.273 / 6.13 / 1.16): the kinds moved again
     // D-1103 point 1151 (a box's relic and stretched Skill XP or potion only on its first draw): the box contents' draws moved the rng
     // D-1103 point 1276 (medium's odds 44.5 / 44.5 / 10 / 1, adding to 100): the kinds moved again
-    expect(kinds).toEqual({ box: 24, favour: 37, goods: 41, heal: 4, 'raise:best': 4, 'raise:specific': 6, recruit: 26, relic: 69,
+    // D-1103 point 1334 (the paper re-applied after point 1310: the ticket weights refitted 1.54 / 0.295 / 6.63 / 1.16): the kinds moved again
+    expect(kinds).toEqual({ box: 26, favour: 38, goods: 43, heal: 2, 'raise:best': 6, 'raise:specific': 6, recruit: 25, relic: 70,
       'skillXp:generic': 4, 'skillXp:random': 28, 'skillXp:specific': 19 });
   });
   it('a won faction quest pays its free favour; a lost one pays none', () => {

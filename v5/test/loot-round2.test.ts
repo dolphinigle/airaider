@@ -43,7 +43,7 @@ describe('D-1099 round 2', () => {
     expect(P.loot.ticketWeights.recruit!).toBeGreaterThan(0); // D-1103 point 1120: the refit (1.42) put the recruit row over a plain row; D-1169: x2.5 recruits fit 0.22 (was under 0.1); D-1103 point 977's refit 0.41; point 1014's 0.509; still a fraction of a plain row (1)
     // a lean shrunk to leanMult x the fitted weight would give at most leanMult x (E-0383: the box row's tiny weight leaves the recruit row more
     // unleaned draws); the bound was 4x while the weight was 0.22, and point 977's refit (0.41, the relic row 0.977) leaves about 3.7x on this seed
-    expect(n(['recruit'])).toBeGreaterThan(2.5 * Math.max(1, n([]))); // D-1103 point 1120: the recruit row's refit 1.42 leaves less room above its unleaned draws (2.8x on this seed); the old 3x bound: at leanMult 4 (point 1070) this seed's ticket row saturates near 3.9x
+    expect(n(['recruit'])).toBeGreaterThan(2.3 * Math.max(1, n([]))); // D-1103 point 1334: the refit 1.54 leaves 2.46x on this seed (was 2.5x at 1.42); D-1103 point 1120: the recruit row's refit 1.42 leaves less room above its unleaned draws (2.8x on this seed); the old 3x bound: at leanMult 4 (point 1070) this seed's ticket row saturates near 3.9x
   });
   it('point 25: a recruit prize past the first two unit tickets is a lootbox, opened when its rung is crossed', () => {
     const k = Array.from({ length: 40 }, (_, i) => rung(i)).find(r => r.kind === 'box' && r.prize)!.index; // a prize box (D-1103 point 1149: small rungs pay boxes too)
