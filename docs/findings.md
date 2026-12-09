@@ -240,6 +240,7 @@ Rules:
 - **A pool per archetype dealt one beside each archetype ends a fixed example's motif.** E-0477: 150 pools of 75-100 everyday remarks in the recruit call; asked for the dealt remark's manner about a different small thing, Haiku near-copied 2 of 36 and used no figurative word (the 8 fixed lines had put the mule's bite in 12% of cards) (E-0477)
 - **A short reason after each item, kept out of the pool, makes names that need a story make sense.** E-0478: epithets with "name | why" read "Stone Soup", "Burnt Brows" where bare lists gave "Wrong Flag"; one Sonnet call a key with code filters, thinking off and a pilot key a pool wrote 218,816 items for $71 (E-0478)
 - **Names from parts work when each part is a plain word that fits any partner.** Boss descriptors (one per foe type) with the dealt boss word read well at once; move modifiers x action words and relic front word + thing + ending read well from each list's head, but a long list's tail brings rare or clashing words, and two noun words stacked read as word salad (a front word takes a one-word thing) (E-0479)
+- **A boss art's disgusting look came from its own row's words.** The Plague Fountain's throat-sac and well-mouth drew as a huge chin, and a colour named "dried blood" and rot-sacs drew blood and sores; rewriting the row (and renaming the colour, same hex) fixed it in three splashes (E-0480)
 
 ## Doesn't work
 

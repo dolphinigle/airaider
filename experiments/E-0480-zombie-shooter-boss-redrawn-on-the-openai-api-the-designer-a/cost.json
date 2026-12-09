@@ -1,0 +1,86 @@
+[
+ {
+  "at": "2026-12-09T06:18:47.570Z",
+  "tag": "zombies--shooter--boss-splash",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 666,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 666
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1105
+  },
+  "seconds": 27.603,
+  "cost": 0.0165
+ },
+ {
+  "at": "2026-12-09T06:19:47.113Z",
+  "tag": "zombies--shooter--boss-splash",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 665,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 665
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1104
+  },
+  "seconds": 23.404,
+  "cost": 0.016495
+ },
+ {
+  "at": "2026-12-09T06:20:33.138Z",
+  "tag": "zombies--shooter--boss-splash",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 665,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 665
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1104
+  },
+  "seconds": 22.465,
+  "cost": 0.016495
+ },
+ {
+  "at": "2026-12-09T06:21:03.342Z",
+  "tag": "zombies--shooter--boss-sheet",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 3979,
+   "input_tokens_details": {
+    "image_tokens": 2368,
+    "text_tokens": 1611
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "image_tokens": 376,
+    "text_tokens": 0
+   },
+   "total_tokens": 4355
+  },
+  "seconds": 21.825,
+  "cost": 0.038279
+ }
+]

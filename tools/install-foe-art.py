@@ -148,7 +148,7 @@ def install(run, wanted, no_ai=False, refresh=False, reviewed_crowding=False):
                 row = job['row']
                 hint = ', '.join(row[k] for k in ('name', 'archetype', 'gear', 'item'))
                 subprocess.run(['python3', str(ROOT / 'tools/fx-read.py'), str(stage), f'{id}={stage / id}:foe3|{hint}'],
-                               env={**os.environ, 'AIRAIDER_VISION': 'luna'}, check=True)
+                               env={**os.environ, 'AIRAIDER_VISION': os.environ.get('AIRAIDER_VISION', 'luna')}, check=True)  # Luna by default; AIRAIDER_VISION=haiku when Codex is out (E-0480)
                 if len(json.loads(fx.read_text())['frames']) != 10:
                     raise ValueError(f'{id}: incomplete Luna effects read')
                 files.append(fx)

@@ -15,6 +15,11 @@ import json, os, re, subprocess, sys, tempfile, threading
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
+
+
+def latin(t):
+    """PIL's default font draws Latin-1 only: a curly quote or a dash in a label must not stop the read."""
+    return str(t).replace('\u2019', "'").replace('\u2018', "'").replace('\u2014', '-').encode('latin-1', 'replace').decode('latin-1')
 from scipy import ndimage
 from art_vision import read_luna, use_luna
 
@@ -345,14 +350,14 @@ def overlay(frames, arcs, flags, out, name):
             if k.startswith('_'): continue
             col = (255, 80, 80) if k in f['points'].get('_fallback', []) else (255, 210, 40)
             d.ellipse([p[0] - R, p[1] - R, p[0] + R, p[1] + R], fill=col, outline=(0, 0, 0))
-            d.text((p[0] + R + 2, p[1] - R), k, fill=(255, 255, 255), stroke_width=2, stroke_fill=(0, 0, 0))
+            d.text((p[0] + R + 2, p[1] - R), latin(k), fill=(255, 255, 255), stroke_width=2, stroke_fill=(0, 0, 0))
         for it in f['items']:
             col = (60, 220, 255) if it['ok'] else (255, 60, 60)
             e = END[it['shape']]
             if 'grip' in it and e in it: d.line([tuple(it['grip']), tuple(it[e])], fill=col, width=R)
             for k in ['grip', e, 'rim']:
                 if k in it: d.ellipse([it[k][0] - R, it[k][1] - R, it[k][0] + R, it[k][1] + R], fill=col, outline=(0, 0, 0))
-            if e in it: d.text((it[e][0] + R + 2, it[e][1]), f"{it['slot']} {it['shape']}", fill=col, stroke_width=2, stroke_fill=(0, 0, 0))
+            if e in it: d.text((it[e][0] + R + 2, it[e][1]), latin(f"{it['slot']} {it['shape']}"), fill=col, stroke_width=2, stroke_fill=(0, 0, 0))
             for x, y, r in it.get('glow', []):
                 d.ellipse([x - r, y - r, x + r, y + r], outline=(255, 150, 40) if it.get('glowFrom') == 'read' else (255, 80, 200), width=max(2, R // 2))
         for key, arc in arcs.items():
@@ -377,14 +382,14 @@ def overlay(frames, arcs, flags, out, name):
         row.append((r, c)); x += c.width + 8
     rows.append(row)
     sheet = Image.new('RGB', (min(1600, W), len(rows) * 330 + 30 + 16 * min(len(flags), 12)), (30, 32, 38)); d = ImageDraw.Draw(sheet)
-    d.text((8, 6), f'{name}: {len(flags)} flags', fill=(255, 255, 255))
+    d.text((8, 6), latin(f'{name}: {len(flags)} flags'), fill=(255, 255, 255))
     y = 26
     for rw in rows:
         x = 0
         for r, c in rw:
-            sheet.paste(c, (x, y + 18)); d.text((x + 4, y + 2), r, fill=(255, 230, 120)); x += c.width + 8
+            sheet.paste(c, (x, y + 18)); d.text((x + 4, y + 2), latin(r), fill=(255, 230, 120)); x += c.width + 8
         y += 330
-    for i, fl in enumerate(flags[:12]): d.text((8, y + 4 + 16 * i), fl, fill=(255, 140, 140))
+    for i, fl in enumerate(flags[:12]): d.text((8, y + 4 + 16 * i), latin(fl), fill=(255, 140, 140))
     sheet.save(out, quality=85)
 
 
