@@ -134,12 +134,14 @@ export const relicSubtype = (s: GameState, id: string, type: string): string => 
  *  [of ...]: the object dealt from its subtype's pool, a front word from one mod's pool and an ending from another's (one mod: either);
  *  no mods (or no parts yet), a plain word and the object. `mods` are RELIC_MOD ids. */
 export function relicName(s: GameState, id: string, type: string, subtype = relicSubtype(s, id, type), mods: readonly string[] = []): string {
-  const k = `${s.seed}:${id}`, objs = (RELIC_OBJECTS as Record<string, string[]>)[subtype], obj = objs?.length ? hashPick(`${k}:o`, objs) : subtype;
+  const k = `${s.seed}:${id}`, objs = (RELIC_OBJECTS as Record<string, string[]>)[subtype] ?? [];
   const pre = RELIC_PREFIXES as Record<string, string[]>, suf = RELIC_SUFFIXES as Record<string, string[]>;
   const ms = mods.map(x => RELIC_MOD[x]?.name ?? '').filter(x => pre[x]?.length && suf[x]?.length);
-  if (!ms.length) return `${hashPick(`${k}:a`, RELIC_ADJ)} ${obj}`;
-  const i = hash(`${k}:p`) % ms.length, front = ms.length > 1 || hash(`${k}:f`) % 2 ? ms[i] : undefined;
+  const i = hash(`${k}:p`) % Math.max(1, ms.length), front = ms.length > 1 || (ms.length === 1 && hash(`${k}:f`) % 2) ? ms[i] : undefined;
   const end = ms.length > 1 ? ms[(i + 1 + (hash(`${k}:s`) % (ms.length - 1))) % ms.length] : front ? undefined : ms[0];
+  // E-0479 read: a front word before a two-word thing stacks ("Javelin Satyr Greaves"), so a name with one takes a one-word thing
+  const short = objs.filter(x => !x.includes(' ')), pool = (front || !ms.length) && short.length ? short : objs, obj = pool.length ? hashPick(`${k}:o`, pool) : subtype;
+  if (!ms.length) return `${hashPick(`${k}:a`, RELIC_ADJ)} ${obj}`;
   return [front && hashPick(`${k}:pw`, pre[front]!), obj, end && hashPick(`${k}:sw`, suf[end]!)].filter(Boolean).join(' ');
 }
 
