@@ -33,6 +33,7 @@ import { ATOMS, GOALS, QUIRKS, hashDeal } from './atoms';
 import { dealRemarks } from './remarks';
 import { blurb, tiesAmong } from '../relations';
 import { bossGender, bossWord, questPlace, ticketPrefix } from './index';
+import { pooledMoveName } from '../names/moves';
 import { FACTION } from '../data/factions';
 import { envoyTitle } from '../factions/deals';
 import { displayedEpithet, earnedEpithets, nameEpithet } from '../names/epithets';
@@ -160,7 +161,7 @@ function runReq(s: GameState, run: Run, quirk = false): RunReq {
     ...(remarks.length ? { remarks } : {}), // D-1103 points 1176, 1178, 1216 (E-0475): the quest's odd terms and the squad's matches, one or two dealt
     // D-1103 point 1187 (the designer: "for foe selection, let engine do it. for foe naming, let the quest runner prompt name them"): asked
     // once, before the first fight plays
-    ...(run.at === 0 && !run.named && foeLooks(q).length === q.foeNames.length && foeLooks(q).every(Boolean) ? { naming: { looks: foeLooks(q), ...(q.difficulty !== 'easy' ? { bossWord: bossWord(s, q) } : {}) } } : {}),
+    ...(run.at === 0 && !run.named && foeLooks(q).length === q.foeNames.length && foeLooks(q).every(Boolean) ? { naming: { looks: foeLooks(q), ...(q.difficulty !== 'easy' ? { bossWord: bossWord(s, q), bossLike: q.bossName } : {}) } } : {}),
     // the line before its treasure node (D-1103 point 153: the treasure never speaks), so the indices stay the nodes'; D-1114: each node's
     // room and a hazard's kind, so the lines narrate the room, the curio and what rides on it (D-1103 point 221); D-1156: a check's odds for its goer; D-1103 point 1158: its curio action
     nodes: q.nodes.flatMap((n, i): RunReq['nodes'] => {
@@ -237,13 +238,16 @@ export const ruleWords = (rule: string): string => rule.replace(/\s*\([^)]*\)/g,
 export function abilitiesRequest(s: GameState, m: Merc, b: BattleSkillState, week = s.week): void {
   if (!b.deal) return;
   const st = styleOf(m), improvised = !m.battle.length;
+  // E-0479: the name from parts (the merc's nature or the move's mod, then the move in its style); the player's own name stays
+  const pooled = b.named || improvised ? undefined : pooledMoveName(s.seed, m, b.skill, st?.name ?? b.deal.styles[0], b.ability, b.mods.filter(x => x.mod !== 'to').map(x => x.mod));
   put(s, {
     id: `abilities:${m.id}:${b.skill}`, kind: 'abilities', ref: m.id, week, skill: b.skill, name: m.name, who: abilitiesWho(m), // D-0721 `week`: a prepared recruit's second call lives as long as its first
     ...(improvised ? { uses: improvisedSkill(m) } : {}),
     rule: ruleWords(CLASS_RULE[b.skill].split(';')[0]!), elements: (b.deal.elements ?? []).map(typeLabel), // the class rule's first clause (its counter-mod notes are the UIs')
     deal: b.deal.abilities.map(id => ({ name: FOE_ABILITIES[id]?.name ?? id, text: ABILITY_WORDS[id] ?? '' })), // R102: the generic name and its rule in plain words
     offer: b.deal.offer.map(modLabel), take: b.deal.take, styles: b.deal.styles,
-    fallback: { ...(b.deal.styles.length ? { style: st?.name ?? b.deal.styles[0]!, weapon: st?.skin ?? '' } : {}), ...(b.type && b.deal.elements ? { element: typeLabel(b.type) } : {}), move: FOE_ABILITIES[b.ability]?.name ?? b.ability, mods: b.mods.map(modLabel), name: b.name },
+    fallback: { ...(b.deal.styles.length ? { style: st?.name ?? b.deal.styles[0]!, weapon: st?.skin ?? '' } : {}), ...(b.type && b.deal.elements ? { element: typeLabel(b.type) } : {}), move: FOE_ABILITIES[b.ability]?.name ?? b.ability, mods: b.mods.map(modLabel), name: pooled ?? b.name },
+    ...(pooled ? { nameLike: { move: FOE_ABILITIES[b.ability]?.name ?? b.ability, name: pooled } } : {}), // E-0479: the offline name, the writer's one dealt example
   });
 }
 

@@ -96,7 +96,7 @@ export function runPrompt(...reqs: RunReq[]): AiPrompt {
     `Quest: ${r.title}. ${r.hook}`,
     `Place: ${r.place}.${r.weather ? ` Weather: ${r.weather}.` : ''} Foes: ${foeWords(r.foeType)}.`,
     ...(r.remarks ?? []).filter(x => !x.id).map(x => `Worth a remark: ${x.about}.`), // D-1103 points 1176, 1178: the quest's odd terms
-    ...(naming ? [`What to call the foes: ${naming.looks.map((l, i) => `f${i + 1} ${l}`).join('; ')}.${naming.bossWord ? ` The boss: a name built on "${naming.bossWord}".` : ''}`] : []), // point 1187 // D-1114: the LOCATION and its one weather
+    ...(naming ? [`What to call the foes: ${naming.looks.map((l, i) => `f${i + 1} ${l}`).join('; ')}.${naming.bossWord ? ` The boss: a name built on "${naming.bossWord}"${naming.bossLike ? `, in the manner of "${naming.bossLike}"` : ''}.` : ''}`] : []), // point 1187 // D-1114: the LOCATION and its one weather
     'Mercs:',
     ...r.party.map(mercLine),
     ...(before ? r.party.flatMap(m => (r.remarks ?? []).filter(x => x.id === m.id).map(x => remarkLine(m, x))) : []), // D-1103 point 1216: a merc's own remark, for the intro, in squad order

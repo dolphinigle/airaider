@@ -3,11 +3,16 @@
 // the AI on or off).
 
 import type { Foe, GameState, Lean, Quest, Ticket } from '../types';
-import { hashPick } from '../util';
+import { hash, hashPick } from '../util';
 import { defaultFoeName } from '../fight/foes';
 import { RELIC_SUBTYPES, raceWord, typeSingular, type RelicType } from '../data';
 import { BOSS_WORDS } from './atoms';
 import { foeLook } from '../data/foeLooks';
+import BOSS_DESCRIPTORS from '../data/pools/boss-descriptors.json';
+import RELIC_OBJECTS from '../data/pools/relic-objects.json';
+import RELIC_PREFIXES from '../data/pools/relic-prefixes.json';
+import RELIC_SUFFIXES from '../data/pools/relic-suffixes.json';
+import { RELIC_MOD } from '../data/relicMods';
 
 export {
   abilitiesRequest, ruleWords, aiRequests, applyAiText, auditAi, checkReply, line, relicRequest, modLabel, NAME, pruneAi,
@@ -36,6 +41,12 @@ export const bossWord = (s: GameState, q: Pick<Quest, 'id' | 'foeType' | 'nodes'
   const g = bossGender(q), W = BOSS_WORDS;
   return hashPick(`${s.seed}:${q.id}:boss`, g ? [...W.any, ...W.person, ...W[g]] : W.any);
 };
+/** E-0479 (the designer, 2026-12-09, names from parts: "boss names: ok sounds good"): the first half of the boss's name, dealt by hash from its
+ *  foe type's descriptor pool (data/pools/boss-descriptors.json, each fitting every boss word): "Pyre" + "Widow"; a type with none, its singular */
+export const bossDescriptor = (s: GameState, q: Pick<Quest, 'id' | 'foeType'>): string => {
+  const xs = (BOSS_DESCRIPTORS as Record<string, string[]>)[q.foeType];
+  return xs?.length ? hashPick(`${s.seed}:${q.id}:bossd`, xs) : typeSingular(q.foeType);
+};
 /** FT-074: the boss's gender as its art draws it ('' a beast or a thing, or a quest with no boss) */
 export const bossGender = (q: Pick<Quest, 'foeType' | 'nodes'>): '' | 'man' | 'woman' => {
   const b = q.nodes.flatMap(n => (n.kind === 'fight' ? n.line ?? [] : [])).find(f => f.boss);
@@ -54,7 +65,7 @@ const artFoeName = (type: string, arch: string | undefined, ver: Foe['ver']): st
 };
 export function questFoes(s: GameState, q: Pick<Quest, 'id' | 'foeType' | 'nodes'>): { foeNames: string[]; bossName: string } {
   const foeNames = q.nodes.flatMap(n => (n.kind === 'fight' ? (n.line ?? []).filter(f => !f.boss).map(f => artFoeName(q.foeType, f.arch, f.ver) ?? defaultFoeName(q.foeType, f.arch)) : []));
-  return { foeNames, bossName: `${typeSingular(q.foeType)} ${bossWord(s, q)}` };
+  return { foeNames, bossName: `${bossDescriptor(s, q)} ${bossWord(s, q)}` }; // E-0479: was the type's singular ("Skeleton Widow")
 }
 
 const STAR = (n: number): string => '★'.repeat(Math.floor(n)) + (n % 1 ? '½' : '');
@@ -119,7 +130,16 @@ const RELIC_ADJ = ['Old', 'Worn', 'Fine', 'Carved', 'Gilded', 'Plain', 'Painted'
 /** D-1178: a relic's subtype with the AI off, hashed from its id: one of its Type's subtypes (RELIC_SUBTYPES). */
 export const relicSubtype = (s: GameState, id: string, type: string): string => hashPick(`${s.seed}:${id}:n`, RELIC_SUBTYPES[type as RelicType] ?? [type]);
 /** A relic's fallback name (D-0427): a plain adjective and its subtype (the subtypes are the nouns; D-1237: no Style or Element to lead). */
-export function relicName(s: GameState, id: string, type: string, subtype = relicSubtype(s, id, type)): string {
-  return `${hashPick(`${s.seed}:${id}:a`, RELIC_ADJ)} ${subtype}`;
+/** E-0479 (the designer, 2026-12-09: "relics should have compound names too" ... "oke one prefx/suffx probably best"): [prefix] <object>
+ *  [of ...]: the object dealt from its subtype's pool, a front word from one mod's pool and an ending from another's (one mod: either);
+ *  no mods (or no parts yet), a plain word and the object. `mods` are RELIC_MOD ids. */
+export function relicName(s: GameState, id: string, type: string, subtype = relicSubtype(s, id, type), mods: readonly string[] = []): string {
+  const k = `${s.seed}:${id}`, objs = (RELIC_OBJECTS as Record<string, string[]>)[subtype], obj = objs?.length ? hashPick(`${k}:o`, objs) : subtype;
+  const pre = RELIC_PREFIXES as Record<string, string[]>, suf = RELIC_SUFFIXES as Record<string, string[]>;
+  const ms = mods.map(x => RELIC_MOD[x]?.name ?? '').filter(x => pre[x]?.length && suf[x]?.length);
+  if (!ms.length) return `${hashPick(`${k}:a`, RELIC_ADJ)} ${obj}`;
+  const i = hash(`${k}:p`) % ms.length, front = ms.length > 1 || hash(`${k}:f`) % 2 ? ms[i] : undefined;
+  const end = ms.length > 1 ? ms[(i + 1 + (hash(`${k}:s`) % (ms.length - 1))) % ms.length] : front ? undefined : ms[0];
+  return [front && hashPick(`${k}:pw`, pre[front]!), obj, end && hashPick(`${k}:sw`, suf[end]!)].filter(Boolean).join(' ');
 }
 

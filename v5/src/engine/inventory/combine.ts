@@ -71,7 +71,7 @@ export function combineWeek(s: GameState, ev: GameEvent[]): string[] {
   const mods = shuffle(r, [...pool.values()]).slice(0, Math.max(1, Math.min(pool.size, P.relic.slots, rollCount(r, star))));
   const id = newId(s, 'r');
   const relic: Relic = {
-    id, name: relicName(s, id, type), type, subtype: relicSubtype(s, id, type), star, value, mods, holder: null,
+    id, name: relicName(s, id, type, relicSubtype(s, id, type), mods.map(m => m.mod)), type, subtype: relicSubtype(s, id, type), star, value, mods, holder: null,
     text: `Combined from ${a.name} and ${b.name}.`, found: { week: s.week },
   };
   const ahead = v.combineAhead;

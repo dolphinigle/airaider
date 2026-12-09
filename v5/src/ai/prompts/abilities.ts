@@ -39,7 +39,7 @@ export function abilitiesPrompt(r: AbilitiesReq): AiPrompt {
     lines.push(`mods: ${r.take === 1 ? 'the touch that shapes' : `${num(r.take)} different touches that shape`} the move, from: ${list(r.offer.map(modGloss))}.${once.map(x => ` At most one ${x}.`).join('')}`);
     props.mods = arr(strEnum(r.offer), r.take);
   }
-  lines.push(NAMING);
+  lines.push(NAMING + (r.nameLike ? ` For example, ${r.nameLike.move} might be "${r.nameLike.name}".` : ''));
   props.name = str;
   return { name: 'abilities', system: SYSTEM, user: lines.join('\n'), schema: obj(props) };
 }

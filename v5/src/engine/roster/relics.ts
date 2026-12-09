@@ -89,7 +89,7 @@ export function rollMods(r: RngState, star: number, value: number, n: number): R
 export function newRelic(s: GameState, star: number, value: number, text: string): Relic {
   const id = newId(s, 'r'), mods = rollMods(s.rng, star, value, rollCount(s.rng, star)), type = pick(s.rng, RELIC_TYPES);
   const subtype = relicSubtype(s, id, type);
-  const relic: Relic = { id, name: relicName(s, id, type, subtype), type, subtype, star, value: Math.round(value), mods, holder: null, text };
+  const relic: Relic = { id, name: relicName(s, id, type, subtype, mods.map(m => m.mod)), type, subtype, star, value: Math.round(value), mods, holder: null, text };
   s.roster.relics.push(relic);
   relicRequest(s, relic);
   return relic;

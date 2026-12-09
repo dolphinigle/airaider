@@ -20,7 +20,7 @@ export interface RunReq extends ReqBase {
   // D-1103 points 1176, 1178, 1216 (E-0475): one or two dealt remarks: the quest's odd terms (no id), or a squad merc's match on the quest
   // (id: that merc says it; sure: it suits them, else it works against them; like: lines of its archetype's pool in that tone), plain words
   remarks?: { id?: string; about: string; sure?: boolean; like?: string[] }[];
-  naming?: { looks: string[]; bossWord?: string }; // D-1103 point 1187: the foes to name (each one's look, in order) and the boss's word; the card call did it
+  naming?: { looks: string[]; bossWord?: string; bossLike?: string }; // D-1103 point 1187: the foes to name (each one's look, in order) and the boss's word; the card call did it
   foes: string[]; boss: string; bossIs?: string; // bossIs: FT-074, the boss's gender as its art draws it
   // foes: E-0387, the fight's own foes (not the boss); a check: its curio's name (place), the reward check (prize) or a hazard (D-1103
   // point 154) and its kind (D-1114); room: D-1114, the room of the LOCATION the node plays in; odds: D-1156, the check's pass chance for
@@ -65,6 +65,7 @@ export interface AbilitiesReq extends ReqBase {
   rule: string;                                  // the class's rule in words
   elements: string[];                            // D-0562: a Magic merc's two dealt elements by their labels ('Fire', 'Dark'): pick one; else []
   deal: { name: string; text: string }[];       // the three moves, rules in words
+  nameLike?: { move: string; name: string };    // E-0479: the offline name of one move (from parts), the writer's dealt example
   offer: string[]; take: number;                 // mods: take `take` of the offer (at most one "to X")
   styles: string[];                              // the three styles: pick one ([] for an improvised attack: no style)
 }
