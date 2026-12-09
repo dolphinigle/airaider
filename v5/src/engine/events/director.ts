@@ -164,7 +164,7 @@ export function dealNow(s: GameState, d: EventDef, finds: Ticket[]): string | un
   // D-1101 point 3: an event's free Unknown draws its star at the rarity odds of the hardest quest the board deals now (easy in T1); D-1126
   // (point 478): a rarer version that many difficulties higher, up to the nightmare's
   const oddsAt = (step: number): number[] => difficultyOdds(DIFFS[Math.min(DIFFS.length - 1, hardest(s) + step)]!);
-  const recruit = (odds: number[]): Ticket => { const star = drawStarAtOdds(s, 'recruit', odds); return newTicket(s, 'recruit', star, 1, 'inn', [...(star >= 1.5 ? [promiseLean(s.rng, star)] : []), ...innLeans(s)], false); };
+  const recruit = (odds: number[]): Ticket => { const star = drawStarAtOdds(s, 'recruit', odds); return newTicket(s, 'recruit', star, 1, 'inn', innLeans(s, star >= 1.5 ? [promiseLean(s.rng, star)] : []), false); };
   const other = (kind: 'relic' | 'captive', odds: number[]): Ticket => {
     const star = drawStarAtOdds(s, kind === 'captive' ? 'captive' : 'recruit', odds);
     return newTicket(s, kind, star, median(s.roster.mercs.map(m => m.level)), 'market', kind !== 'relic' && star >= 1.5 ? [promiseLean(s.rng, star)] : [], kind === 'relic');

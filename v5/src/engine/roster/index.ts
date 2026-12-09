@@ -28,7 +28,7 @@ import { drawKind, marketPrice, newRelic, relicLine } from './relics';
 import { outsideValue, valueStar } from './value';
 import { backstoryLine, recruitRequest, starText, ticketLine, ticketPrefix } from '../text';
 import { dealName } from '../names';
-import { STRENGTH_WORD, isAnySkill, pickRace, dealUnitLeans, leanResultsText, minStar, promiseLean, rollCurve, rollLeans, starWorth, ticketFlavor, ticketShown, ticketValue, unitTicketStar } from './tickets';
+import { STRENGTH_WORD, pickRace, dealUnitLeans, leanResultsText, minStar, promiseLean, rollCurve, rollLeans, starWorth, ticketFlavor, ticketShown, ticketValue, unitTicketStar } from './tickets';
 
 export * from './relics';
 export * from './captives';
@@ -616,17 +616,6 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   handStars(r, work, workStars.slice(0, work.length)).forEach((st, i) => { skills[work[i]!] = { star: st, level: 1, xp: 0 }; });
   const pStars = handStars(r, picked, battleStars);
   picked.forEach((b, i) => { skills[b] = { star: pStars[i]!, level: 1, xp: 0 }; });
-  // D-1103 point 1325: a one-skill lean that applied raises one of the rolled unit's starred skills, picked evenly, to its star (never
-  // lowered). A free-rolled skill's raised star goes into its deal's stars too, so the AI's picks move it with the skills (text/ai repick)
-  const anyL = hit.find(isAnySkill), starred = ALL_SKILLS.filter(k => (skills[k]?.star ?? 0) > 1);
-  let anyOn: SkillName | undefined;
-  if (anyL?.star != null && starred.length) {
-    const k = pick(r, starred), v = skills[k]!.star, to = Math.max(v, anyL.star);
-    const pool = (work as SkillName[]).includes(k) ? workStars : (picked as SkillName[]).includes(k) ? battleStars : null, at = pool ? pool.indexOf(v) : -1;
-    if (pool && at >= 0) pool[at] = to;
-    skills[k] = { ...skills[k]!, star: to };
-    anyOn = k;
-  }
   const body = hit.filter(l => l.group === 'Trait' && l.kind === 'body').map(l => l.name);
   // the draws keep their order: abilities, then traits (D-1179: no room wants)
   const main = topSkill({ skills }, ART_PENDING, mainTieKey(s.seed, id)); // D-1103 points 1019, 1200 (a tie at the top star: one at random): the main skill, the art's (the AI's picks may move it before they land)
@@ -641,7 +630,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
     orientation: rollOrientation(s.seed, id), // D-1123 (point 436): hashed at the real-life rates, so no s.rng draw moves
     quarters: dealQuarters(s.seed, id), // D-1136: its own Quarters goods, hashed
     // the result never claims a skill the unit lacks (a third battle lean on an old ticket finds no slot: no)
-    ...(leans.length ? { leans: leans.map(l => (l.group !== 'Skill' ? l : isAnySkill(l) ? (l.hit && anyOn ? { ...l, got: skills[anyOn]!.star, on: anyOn } : { ...l, hit: false }) : skills[l.name as SkillName] ? { ...l, got: skills[l.name as SkillName]!.star } : { ...l, hit: false })) } : {}),
+    ...(leans.length ? { leans: leans.map(l => (l.group !== 'Skill' ? l : skills[l.name as SkillName] ? { ...l, got: skills[l.name as SkillName]!.star } : { ...l, hit: false })) } : {}),
     // ui-ai.md: the deals stay on the merc, so the reveal call picks from them (engine/text/ai.ts)
     // D-0466: a lean's skill is outside the deal (a given fact), so the AI's picks never move it
     deal: {
@@ -855,12 +844,25 @@ export const innSeekOpen = (s: GameState): boolean => seekOpen(s, 'Inn');
 /** The skill a building's Wanted notice names this week, null while off (its upgrade not bought or dark, or nothing named). */
 export const seekOf = (s: GameState, building: string): SkillName | null => (seekOpen(s, building) ? (s.base.buildings[building]!.seek as SkillName | undefined) ?? null : null);
 export const innSeek = (s: GameState): SkillName | null => seekOf(s, 'Inn');
-/** D-0939: the Wanted notice's lean on every Unknown its building brings, free: the named skill at P.quest.innSeekStrength from its lowest star up. */
-export function seekLeans(s: GameState, building: string): Lean[] {
-  const k = seekOf(s, building);
-  return k ? [{ group: 'Skill', name: k, star: minStar(k), strength: P.quest.innSeekStrength }] : [];
+/**
+ * D-0939; D-1103 point 1325 (the designer: "the TICKET should be rolled first, then, if the ticket has guarantees, one of them is randomly
+ * replaced with the target guarantee. if it doesnt have guarantee then you can roll one", and on an example: "the guaranteed 3* smithing is
+ * replaced with 3* cooking at 75% chance (the lean chance of the building, higher if upgrades are bought)"): the Wanted notice on an Unknown
+ * its building brings, free. `given` is the Unknown as rolled (its guaranteed promise, a prize's leans); one of its Guaranteed skill leans,
+ * picked at random, becomes the Wanted skill at that star (its lowest star if higher) at the notice's strength (P.quest.innSeekStrength).
+ * None Guaranteed: the Wanted skill is added from its lowest star. One already on the Wanted skill stays as it is.
+ */
+export function seekLeans(s: GameState, building: string, given: readonly Lean[] = []): Lean[] {
+  const k = seekOf(s, building), out = [...given];
+  if (!k || out.some(l => l.group === 'Skill' && l.name === k && l.strength === 'guaranteed')) return out;
+  const sure = out.map((l, i) => (l.group === 'Skill' && l.strength === 'guaranteed' ? i : -1)).filter(i => i >= 0);
+  const at = sure.length > 1 ? pick(s.rng, sure) : sure[0];
+  const wanted = (star: number): Lean => ({ group: 'Skill', name: k, star: Math.max(star, minStar(k)), strength: P.quest.innSeekStrength });
+  if (at == null) return [...out.filter(l => !(l.group === 'Skill' && l.name === k)), wanted(minStar(k))];
+  out[at] = wanted(out[at]!.star ?? minStar(k));
+  return out.filter((l, i) => i === at || !(l.group === 'Skill' && l.name === k));
 }
-export const innLeans = (s: GameState): Lean[] => seekLeans(s, 'Inn');
+export const innLeans = (s: GameState, given: readonly Lean[] = []): Lean[] => seekLeans(s, 'Inn', given);
 
 // D-1068 (the designer: "unlockable at T2 for ZERO prestige (its cosmetics). Allows you to tick / untick gender / races / inn only or
 // all ... the lean value is 80% (if multiple races are selected, they are equally probable to be the lean). A T3 upgrade ... 80 or 95.
@@ -915,7 +917,8 @@ export const timesText = (k: Strength): string => `${Math.round((P.tickets.stren
 export function looksLines(s: GameState, building: string): string[] {
   const q = P.quest, k = seekOf(s, building), out: string[] = [], kb = KIN_BUILDINGS[building];
   const noun = kb?.noun ?? 'recruit';
-  if (seekOpen(s, building)) out.push(k ? `Wanted notice: looking for ${k}. A ${noun} has it ${timesText(q.innSeekStrength)}, at no cost to the odds.` : `Wanted notice: not looking for a skill. Name one and a ${noun} has it ${timesText(q.innSeekStrength)}, at no cost to the odds.`);
+  // D-1103 point 1325: the Wanted skill takes the place of the Unknown's guaranteed skill, at its star
+  if (seekOpen(s, building)) out.push(k ? `Wanted notice: looking for ${k}. Each ${noun}'s guaranteed skill becomes ${k} at the same star, ${timesText(q.innSeekStrength)}; free.` : `Wanted notice: not looking for a skill. Name one and each ${noun}'s guaranteed skill becomes it at the same star, ${timesText(q.innSeekStrength)}; free.`);
   if (kb && kinOpen(s, building)) {
     const races = !!s.factions?.blueprints.some(b => b.startsWith('race:')), w = kinWords(s, building), kin = kinOf(s, building), scope = kin.all ? `every ${noun} Unknown` : `${building === 'Inn' ? 'the Inn\'s recruits' : `the ${building}'s captives`} only`;
     out.push(w ? `Kin notice: looking for ${w}, on ${scope}. Each ticked kind is a lean ${timesText(kinStrength(s, building))}; several ticked, each as likely. Free.` : `Kin notice: nothing ticked. Tick ${races ? 'races and genders' : 'genders'} and each ${noun} leans to them ${timesText(kinStrength(s, building))}, free.${races ? '' : ' A race joins once its faction sends its search blueprint (the Embassy).'}`);
@@ -930,7 +933,7 @@ export const innLooks = (s: GameState): string[] => looksLines(s, 'Inn');
  */
 export function innTicket(s: GameState, ir = ticketIr(s, 'Inn')): Ticket { // point 1251: one a Recruiter, at its own rarity (ticketIrs)
   const star = drawTicketStar(s, 'recruit', ir);
-  return newTicket(s, 'recruit', star, 1, 'inn', [...(star >= 1.5 ? [promiseLean(s.rng, star)] : []), ...innLeans(s)], false);
+  return newTicket(s, 'recruit', star, 1, 'inn', innLeans(s, star >= 1.5 ? [promiseLean(s.rng, star)] : []), false);
 }
 /** D-1068: the Captive Market stands: it opens selling captives. */
 export const captiveMarketOpen = (s: GameState): boolean => !!s.base.buildings[CAPTIVE_MARKET];
@@ -942,7 +945,7 @@ export const captiveMarketOpen = (s: GameState): boolean => !!s.base.buildings[C
 export function captiveMarketTicket(s: GameState, ir = ticketIr(s, CAPTIVE_MARKET)): Ticket | null {
   if (buildingOutput(s, CAPTIVE_MARKET) <= 0 || !pensOpen(s)) return null;
   const star = drawTicketStar(s, 'captive', ir);
-  return newTicket(s, 'captive', star, 1, 'captiveMarket', [...(star >= 1.5 ? [promiseLean(s.rng, star)] : []), ...seekLeans(s, CAPTIVE_MARKET)], false);
+  return newTicket(s, 'captive', star, 1, 'captiveMarket', seekLeans(s, CAPTIVE_MARKET, star >= 1.5 ? [promiseLean(s.rng, star)] : []), false);
 }
 /** Point 1251: the Captive Market's tickets this week, one a Trafficker at work, each at its own rarity (none before the pens). */
 export const captiveMarketTickets = (s: GameState): Ticket[] => (pensOpen(s) ? ticketIrs(s, CAPTIVE_MARKET).map(ir => captiveMarketTicket(s, ir)).filter((x): x is Ticket => !!x) : []);

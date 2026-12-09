@@ -127,12 +127,8 @@ describe('X2: the pull result reads the engine\'s reveal (the state is already u
     expect(steps[0]!.k).toBe('start');
     expect(steps.at(-1)!.k).toBe('card');
     const floor = steps.find(x => x.k === 'floor');
-    // D-1103 point 1325: the ticket's promise is a one-skill lean: no curve, its picked skill raised to the star (100%)
-    if (floor?.k === 'floor' && floor.lean.name === 'any skill') { expect(floor.dist).toEqual([[floor.got, 1]]); expect(floor.got).toBeGreaterThanOrEqual(4); expect(floor.text).toContain(floor.lean.on!); }
-    else {
-      expect(floor && floor.k === 'floor' && floor.dist).toEqual(starCurve(Math.max(4, floor && floor.k === 'floor' ? floor.floor : 4)));
-      if (floor?.k === 'floor') expect(floor.p).toBeCloseTo(floor.dist.find(([x]) => x === floor.got)![1]);
-    }
+    expect(floor && floor.k === 'floor' && floor.dist).toEqual(starCurve(Math.max(4, floor && floor.k === 'floor' ? floor.floor : 4)));
+    if (floor?.k === 'floor') expect(floor.p).toBeCloseTo(floor.dist.find(([x]) => x === floor.got)![1]);
     expect(pullOrRevealText([c!])[0]).toBe('=== REVEAL ===');
   });
   it('D-1178, D-1237: a relic\'s card shows its star (the ticket\'s), its Type and subtype, its mods', () => {

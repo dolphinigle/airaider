@@ -532,7 +532,7 @@ function buildingChoices(s: GameState, b: BuildingState): Choice[] {
   if (KIN_BUILDINGS[b.name] && act[INN_SEEK_NODE]) {
     const odds = timesText(P.quest.innSeekStrength), noun = KIN_BUILDINGS[b.name]!.noun, on = b.name === 'Inn' ? {} : { building: b.name }; // the Inn's command names no building
     if (b.seek) out.push({ id: 'skx', label: `Stop looking for ${b.seek}`, group: 'seek', cmd: { t: 'innSeek', skill: null, ...on } });
-    ALL_SKILLS.forEach((k, i) => { if (k !== b.seek) out.push({ id: `sk${i + 1}`, label: `Look for ${k} ${noun}s (a ${noun} has ${k} ${odds}, free)`, group: 'seek', cmd: { t: 'innSeek', skill: k, ...on } }); });
+    ALL_SKILLS.forEach((k, i) => { if (k !== b.seek) out.push({ id: `sk${i + 1}`, label: `Look for ${k} ${noun}s (the guaranteed skill becomes ${k} at its star ${odds}, free)`, group: 'seek', cmd: { t: 'innSeek', skill: k, ...on } }); });
   }
   // D-1068: the Kin notice, once bought: tick or untick each race (rc<n>, by RACES) and gender (gd<n>, by GENDERS); its scope (ksa: every
   // Unknown of its kind, kso: its own only); with the Sharp and Exact notices its strength (kst<n>, n its place in kinStrengths)

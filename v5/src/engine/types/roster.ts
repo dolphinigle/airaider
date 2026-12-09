@@ -188,7 +188,7 @@ export type LeanGroup = 'Skill' | 'Trait';
 /** D-0466: one lean, shown as data (D-0467): (group, name, optional star, strength). `kind` names a Trait lean's kind. */
 export interface Lean { group: LeanGroup; name: string; star?: Star; strength: Strength; kind?: 'race' | 'gender' | 'body' }
 /** A unit's lean after its reveal (D-0466 item 3): `hit` its strength roll; `got` the star a skill lean's skill landed on (absent: not held). */
-export interface LeanResult extends Lean { hit: boolean; got?: Star; on?: string } // on: D-1103 point 1325, the skill a one-skill lean raised
+export interface LeanResult extends Lean { hit: boolean; got?: Star }
 
 /**
  * D-0466: an Unknown is its leans (shown as chips with strengths, D-0467). A unit ticket's star is computed from its leans, a
