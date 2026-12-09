@@ -1627,6 +1627,16 @@
    ],
    "talk": "fussy and delighted; remarks on something beautiful, or ugly",
    "temperament": "Dramatic"
+  },
+  {
+   "name": "scary softie",
+   "what": "Scarred, glaring and rough-spoken, but melts over small animals, sweets and pretty little things; hides it badly.",
+   "gender": "any",
+   "clashes": [
+    "Cruel"
+   ],
+   "talk": "gruff, short and glaring; goes soft and awkward around anything small or cute, then denies it",
+   "temperament": "Menacing"
   }
  ],
  "byTrait": {
@@ -1692,7 +1702,8 @@
    "curmudgeon",
    "blood knight",
    "rival",
-   "berserker"
+   "berserker",
+   "scary softie"
   ],
   "Humble": [
    "nice guy",
@@ -1806,7 +1817,8 @@
    "saint",
    "silent protector",
    "penitent",
-   "reluctant hero"
+   "reluctant hero",
+   "scary softie"
   ],
   "Cruel": [
    "ice queen",
