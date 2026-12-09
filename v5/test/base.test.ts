@@ -784,6 +784,12 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     s.base.prestige.entries.push({ id: 'half', kind: 'upgrade', building: '', node: 'x', label: 'x', cost: endPrestige() / 2, disabled: false, eff: 1, week: 1 });
     expect(uniqueBonus(s, 'Library')!.eff).toBeCloseTo(P.prestige.bonusEff / 2, 9);
     expect(buildingWp(s, 'Library').parts.find(x => x.label === 'Unique bonus')?.value).toBeCloseTo(P.prestige.bonusEff / 2, 9); // in the Effectiveness
+    // D-1103 point 1314: the card's Special bonus box reads it: now, its most, the share of the way, what it grows with; and the line both UIs print
+    const { specialBonus, workDoes } = await import('../src/engine/week/views');
+    expect(specialBonus(s, 'Library')).toMatchObject({ max: P.prestige.bonusEff, grows: 'the Prestige spent' });
+    expect(specialBonus(s, 'Library')!.share).toBeCloseTo(0.5, 9);
+    expect(specialBonus(s, 'Farm')).toBeNull();
+    expect(workDoes(s, 'Library')![0]).toMatch(/^Special bonus: \+15% Effectiveness \(more Prestige from its work\), growing with the Prestige spent: .* \(\+30% at the most\)\.$/);
     s.base.prestige.entries.push({ id: 'all', kind: 'upgrade', building: '', node: 'x', label: 'x', cost: 10 * endPrestige(), disabled: false, eff: 1, week: 1 });
     expect(uniqueBonus(s, 'Library')!.share).toBe(1); // never past the end's
     const gh = uniqueBonus(s, 'Guild Hall')!, co = uniqueBonus(s, 'Colosseum')!;

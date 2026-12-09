@@ -23,6 +23,8 @@ import {
   BATTLE_ITEM, eliteLine, itemLabel, itemOptions, itemSlots, itemText, arsenalOpen, packOf, RARITY_COLOR, LOOT_RARITY, dropLabel, dropWords, type ItemOption,
   dealtStar, downCostText, downText, injuryLabel, injuryStarText, baseCell, questRoute, wonPlaces, atHome, HOME_LINE,
 } from '../../engine/index';
+import { onStall, stallCost } from '../../engine/index'; // D-1103 point 1315
+import { presetBasket } from './Market';
 import { answersWeird, broughtBy, factionOf, factionsOpen, favourWords, weirdMerc, weirdNeeds, weirdText } from '../../engine/index'; // D-1124
 import { dueText, threatLine } from '../../engine/events'; // D-1127
 import { KIND_ICON, MOD_ICON, TYPE_ICON, PROPS, byId, findChoice, foeTypeImg, pct, subtypeImg, typeImg } from '../look';
@@ -389,7 +391,26 @@ function ItemPicker({ s, q, id, cs, send }: { s: GameState; q: Quest; id: string
             );
           })}
         </span>
+        <MarketShortcut s={s} opts={opts} cs={cs} send={send} />
       </Popover>
+    </span>
+  );
+}
+
+/** D-1103 point 1315 (the designer: "add a shortcut from quest menu to buy from market rss for cmbat items"): under the item grid, for
+ *  each item short of goods the stall sells, a button that puts what it lacks in the Market's basket and opens the Market. */
+function MarketShortcut({ s, opts, cs, send }: { s: GameState; opts: ItemOption[]; cs: Choice[]; send: Send }) {
+  const go = byId(cs, 'market');
+  if (!go) return null;
+  const rows = opts.flatMap(o => { const gs = Object.entries(o.short); return gs.length && gs.every(([g]) => onStall(s, g)) ? [{ o, gs }] : []; });
+  if (!rows.length) return null;
+  return (
+    <span className="qb-imkt" data-testid="item-market">
+      {rows.map(({ o, gs }) => (
+        <button key={o.id} type="button" className="btn small" data-testid="item-market-buy" data-item={o.id}
+          {...tip([`Buy for ${o.name}`, gs.map(([g, n]) => `${n} ${g}`).join(', '), `about 🪙${Math.round(gs.reduce((a, [g, n]) => a + stallCost(s, g, n), 0))}`, 'into the Market basket'])}
+          onClick={() => { presetBasket(Object.fromEntries(gs)); send(go); }}>🛒 {o.name}: buy {gs.map(([g, n]) => `${n} ${g}`).join(', ')}</button>
+      ))}
     </span>
   );
 }

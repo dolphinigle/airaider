@@ -67,7 +67,7 @@ export const packText = (c: Record<string, number>): string => Object.entries(c)
  * Can `unit` pack `d` on the planned quest? D-0993: unlocked, a slot (not easy), its class, and the stock covering its upkeep with
  * the rest of the pack's (the other mercs' items) taken first. `why` says what stops it (greyed in both UIs).
  */
-export function canPack(s: GameState, q: Quest, unit: string, d: BattleItemDef, items = s.quest.plan.items ?? {}): { ok: boolean; why: string; cost: Record<string, number> } {
+export function canPack(s: GameState, q: Quest, unit: string, d: BattleItemDef, items = s.quest.plan.items ?? {}): { ok: boolean; why: string; cost: Record<string, number>; short?: Record<string, number> } {
   const cost = itemCost(s, q, d), m = findUnit(s, unit);
   if (!itemSlots(q)) return { ok: false, why: 'this quest carries no items', cost };
   if (!unlockedItems(s).includes(d)) return { ok: false, why: arsenalOpen(s) ? `unlock it at the Arsenal (${d.unlock})` : 'build the Arsenal', cost };
@@ -77,7 +77,7 @@ export function canPack(s: GameState, q: Quest, unit: string, d: BattleItemDef, 
   if (mapBy) return { ok: false, why: `one Map a quest: ${findUnit(s, mapBy)?.name ?? 'another merc'} carries it`, cost };
   const others = packCost(s, q, Object.fromEntries(Object.entries(items).filter(([u]) => u !== unit)));
   const short = Object.entries(cost).filter(([g, n]) => (s.stock[g] ?? 0) - (others[g] ?? 0) < n - EPS);
-  if (short.length) return { ok: false, why: short.map(([g, n]) => `needs ${n} ${g}, you have ${Math.round(Math.max(0, (s.stock[g] ?? 0) - (others[g] ?? 0)) * 10) / 10}${madeAt(g) ? ` (from ${madeAt(g)})` : ''}`).join('; '), cost };
+  if (short.length) return { ok: false, short: Object.fromEntries(short.map(([g, n]) => [g, Math.ceil(n - Math.max(0, (s.stock[g] ?? 0) - (others[g] ?? 0)) - EPS)])), why: short.map(([g, n]) => `needs ${n} ${g}, you have ${Math.round(Math.max(0, (s.stock[g] ?? 0) - (others[g] ?? 0)) * 10) / 10}${madeAt(g) ? ` (from ${madeAt(g)})` : ''}`).join('; '), cost };
   return { ok: true, why: '', cost };
 }
 
@@ -104,14 +104,14 @@ export function answers(s: GameState, q: Quest, d: BattleItemDef, unit?: string)
 }
 
 /** One row of a merc's item picker (both UIs): every item the Arsenal unlocked that it could carry, pickable or greyed with why. */
-export interface ItemOption { id: string; k: number; name: string; tier: number; who: string; text: string; cost: Record<string, number>; costText: string; ok: boolean; why: string; counters: string[]; helps: string[]; picked: boolean }
+export interface ItemOption { id: string; k: number; name: string; tier: number; who: string; text: string; cost: Record<string, number>; costText: string; ok: boolean; why: string; counters: string[]; helps: string[]; picked: boolean; short: Record<string, number> } // short: the goods it lacks to pack, whole units (point 1315: the Market shortcut)
 export function itemOptions(s: GameState, unit: string): ItemOption[] {
   const q = s.quest.board.find(x => x.id === s.quest.plan.quest), m = findUnit(s, unit);
   if (!q || !m || !itemSlots(q)) return [];
   const picked = s.quest.plan.items?.[unit];
   return unlockedItems(s).filter(d => canCarry(m, d)).map(d => {
     const p = canPack(s, q, unit, d);
-    return { id: d.id, k: BATTLE_ITEMS.indexOf(d) + 1, name: d.name, tier: d.tier, who: d.who, text: d.text, cost: p.cost, costText: packText(p.cost), ok: p.ok || picked === d.id, why: picked === d.id ? '' : p.why, ...answers(s, q, d, unit), picked: picked === d.id };
+    return { id: d.id, k: BATTLE_ITEMS.indexOf(d) + 1, name: d.name, tier: d.tier, who: d.who, text: d.text, cost: p.cost, costText: packText(p.cost), ok: p.ok || picked === d.id, why: picked === d.id ? '' : p.why, ...answers(s, q, d, unit), picked: picked === d.id, short: picked === d.id ? {} : p.short ?? {} };
   });
 }
 

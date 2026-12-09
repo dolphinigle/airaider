@@ -810,3 +810,11 @@ Options to try in v6 (Godot 4), cheapest first:
 6. **A crossfade or smear between the two frames:** trivial, ghosts; usually worse than the clean swap.
 
 Suggested plan: tweens and shaders everywhere as the baseline, mesh deformation where it shows most (the splash and idle), the frame swap kept for big poses (attack, hurt). First step: a small Godot scene with one unit's splash rigged both ways, for the designer to compare.
+
+## FT-092 — Grab more PeriTune songs for the soundtrack
+
+**Status:** open · **Reported:** 2026-12-09
+
+The designer, verbatim: “peritune songs are high quality” and “add a todo to grab more peritune songs”.
+
+The catalog holds about 197 PeriTune recordings (`v6/apps/game/music/library.json`). Add more, following `v6/tools/music/README.md` (CC BY 4.0 only for originals published before March 2026, the publisher's licence notice; instrumental for the hold; no duplicates of the catalog). When a track is replaced after a playtest, prefer a PeriTune piece. The free catalog (the site's music-material category, 24 pages) had 477 posts on 2026-12-09, 455 from before March 2026; the game holds 196 of them, so **259 are not in yet** (some are jingles, vocal songs or battle pieces: sort them by the page's tags). Gentle ones met in a first tag scan (check each before adding): Harvest4, Prairie3, Prairie4 (a battle piece), Minstrel2, Folk Roma, Positive Happy, Whistling Winds, Gentle Theme (guitar or music box), Recollection, Limpid Water, Silvery Sea, Raindrop, Moonforest, Misty Hollow, Cerulean Relics, Quiet Ocean, Nook Nights, Soaring, Tir Sonas and Sceal Realta (both have invented-language vocals: battle or menu, not the hold).

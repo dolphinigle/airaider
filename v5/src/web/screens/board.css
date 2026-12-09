@@ -117,6 +117,7 @@
 .qb-itag.counters { color: var(--ok); background: var(--ok-soft); } /* D-1001: switches one of the card's mods off */
 .qb-itag.helps { color: var(--ink); background: var(--hair); }      /* D-1001: indirect help against the card */
 .qb-iwhy { color: var(--bad); }
+.qb-imkt { display: flex; flex-wrap: wrap; gap: var(--s1); margin-top: var(--s2); } /* D-1103 point 1315: buy a short item's goods at the Market */
 
 /* ---------------------------------------------------------------- D-1146, D-1150: the board on the world map */
 /* the quests first, the map behind the whole board: dimmed behind the cards (the cards are solid; the dim keeps the gaps quiet), clear in

@@ -690,6 +690,17 @@ export function innResult(s: GameState): { came: GameState['roster']['tickets'];
   return { came, line: buildingOutput(s, 'Inn') > 0 ? 'The Inn: nobody came this week (the road was quiet).' : 'The Inn: nobody came. It needs someone working in it.' };
 }
 
+/** D-1103 point 1314 (the designer: "building menu on prestige buildings should tell what the special bonuses are"): a Prestige building's
+ *  special (unique) bonus as the card shows it: the Effectiveness it adds now, its most, its share of the way (0 to 1), what it grows
+ *  with and where that stands. Null for any other building. */
+export function specialBonus(s: GameState, name: string): { eff: number; max: number; share: number; grows: string; now: string } | null {
+  const u = isPrestigeBuilding(name) ? uniqueBonus(s, name) : null;
+  if (!u) return null;
+  const max = name === 'Guild Hall' || name === 'Colosseum' ? P.prestige.bonusPairEff : P.prestige.bonusEff;
+  return { eff: u.eff, max, share: Math.min(1, u.eff / max), grows: u.words, now: u.now };
+}
+const pct1 = (x: number): string => `${Math.round(x * 1000) / 10}%`;
+
 /**
  * The designer, 2026-11-15 ("inn should explain what WP does"; D-0664: a number's rule is shown in the open): what a service
  * building's work buys, in plain lines both UIs print. The Inn and the Market turn work into the quality star of what turns up
@@ -706,8 +717,8 @@ export function workDoes(s: GameState, name: string): string[] | null {
     `One trainee at a time${name === 'Training Pit' ? ' (a captive or a thrall)' : ' (a merc)'}; a second Trainer place opens at tier 3. A Trainer works at the skill it teaches${name === 'Training Pit' ? ' (a captive\'s Obedience on Intimidation)' : ''}, and its work becomes ${P.training.xpPerWp} skill XP a week for every point, up to its own level in that skill.`,
     ...(name === 'Training Pit' ? [`Every captive request asks Obedience at its level (a thrall has none). It also makes a captive a thrall (a Trainer with any Intimidation, 1 week) or wins it over as a merc (any Trainer, more weeks). This week's lessons: ${pitXp(s)} skill XP.`] : ['More work teaches faster; two Trainers on one trainee add their XP.']),
   ];
-  if (isPrestigeBuilding(name)) { const u = uniqueBonus(s, name); if (u) return [ // D-1103 point 1181
-    `Unique bonus: +${Math.round(u.eff * 1000) / 10}% Effectiveness from ${u.words}: ${u.now} (+${Math.round((name === 'Guild Hall' || name === 'Colosseum' ? P.prestige.bonusPairEff : P.prestige.bonusEff) * 100)}% at the most).`] ; }
+  if (isPrestigeBuilding(name)) { const b = specialBonus(s, name); if (b) return [ // D-1103 point 1181; point 1314: "special bonus", the designer's word
+    `Special bonus: +${pct1(b.eff)} Effectiveness (more Prestige from its work), growing with ${b.grows}: ${b.now} (+${pct1(b.max)} at the most).`] ; }
   if (name === 'Contracts Office') {
     return [ // D-1019, D-1035; D-1096 point 38: no Job
       "The office's Effectiveness raises what every offer pays over its worth; the Second Offer upgrade (tier 2) adds a second side quest.", // D-1103 point 1164

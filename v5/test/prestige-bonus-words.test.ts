@@ -12,7 +12,8 @@ describe('D-1103 point 1189: the unique bonus in words', () => {
       const u = uniqueBonus(s, name)!;
       expect(u.words).toBe(BONUS_WORDS[name]);
       const lines = workDoes(s, name)!.join(' ');
-      expect(lines).toContain(`Effectiveness from ${BONUS_WORDS[name]}: ${u.now}`);
+      expect(lines).toContain(`Special bonus: `); // D-1103 point 1314: the designer's word
+      expect(lines).toContain(`growing with ${BONUS_WORDS[name]}: ${u.now}`);
       expect(lines).toMatch(/at the most\)/);
     }
   });

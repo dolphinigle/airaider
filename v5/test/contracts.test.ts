@@ -334,6 +334,7 @@ describe('D-0405: Merc loan', () => {
     expect(loanCandidates(s, o1).map(m => m.id)).not.toContain(b.id);
     let t = open(s, 'contracts');
     const toA = pick(t, c => c.cmd.t === 'offer' && c.cmd.offer === 'o902' && c.cmd.unit === a.id);
+    expect(step(t, toA.cmd).events).toContainEqual(expect.objectContaining({ t: 'bark', unit: a.id, on: 'quest' })); // D-1103 point 1313: the loaned merc says its quest line
     t = play(t, toA);
     expect(loanCandidates(t, o2 as LoanOffer).map(m => m.id)).not.toContain(a.id);
     expect(t.contracts.offers[0]).toMatchObject({ status: 'accepted', unit: a.id });

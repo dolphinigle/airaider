@@ -11,7 +11,7 @@
 import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportSkillXp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { weekNotes } from './notes';
 import { weekTopics } from './topics';
-import { TRAINING, recordFirstMade, overWork, holdOrder, relicMenuOpen, terrorOpen, consumeNeeds, taughtStudents, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, endFinishedLessons, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
+import { TRAINING, stallSelling, recordFirstMade, overWork, holdOrder, relicMenuOpen, terrorOpen, consumeNeeds, taughtStudents, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, endFinishedLessons, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
 import { seedNextMorale } from '../base/training';
 import { PENS, PIT, supported, convertWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, skillBar, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, NEEDS, type LeaveNeed } from '../data';
@@ -233,6 +233,7 @@ export function weekChoices(s: GameState): Choice[] {
     if (sc === 'board' || sc === 'roster') out.push({ id: 'chronicle', label: LABEL.chronicle!, group: 'open', cmd: { t: 'open', screen: 'chronicle' } }); // D-1121: also from the board and the Roster
     if (sc === 'board') out.push({ id: 'map', label: LABEL.map!, group: 'open', cmd: { t: 'open', screen: 'map' } }); // D-1125: the map shows the board's quests as pins
     if (sc === 'board' || sc === 'paper' || sc === 'conditions' || sc === 'calendar') for (const n of ['paper', 'conditions', 'calendar'] as const) if (n !== sc) out.push({ id: n, label: LABEL[n]!, group: 'open', cmd: { t: 'open', screen: n } }); // D-1126: from the board too, and from each other
+    if (sc === 'board' && stallSelling(s)) out.push({ id: 'market', label: 'Market (buy the goods a battle item needs)', group: 'open', cmd: { t: 'open', screen: 'market' } }); // D-1103 point 1315
     if (sc === 'board') out.push({ id: 'weekplan', label: 'Week plan: who does what this week', group: 'open', cmd: { t: 'open', screen: 'weekplan' } });
     // the Week plan's fix links: one open choice per warning that says where it is fixed (D-0405 slice B)
     if (sc === 'weekplan') weekPlan(s).warnings.forEach((w, i) => { if (w.fix) out.push({ id: `wf${i + 1}`, label: `${w.fix.label}: ${w.text}`, group: 'fix', cmd: { t: 'open', screen: w.fix.screen, ...(w.fix.id ? { id: w.fix.id } : {}) } }); });

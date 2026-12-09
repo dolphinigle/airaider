@@ -20,6 +20,7 @@ import { activeNodes, activeTier, workBlock, workFits, buildingEff, dropLessons,
 import { worldLevel, worldSquad } from '../quest/board';
 import { baseLevel, captivePrice, gainSkillXp, goneCard, obedienceOf, organicXp, pensOpen, thingPrice } from '../roster';
 import { OFFICE, loansOf, offerById } from './read';
+import { bark } from '../quest/dialogue';
 import { difficultyOdds, dropWords, goldChance, grantDrops, loot } from '../loot';
 import { goldShare } from '../loot/table';
 import { factionLoot, leanPick, payFavour, relationSlot, rollDeal, senderOf, stampDeal, type DealPick } from '../factions';
@@ -403,6 +404,7 @@ export function applyContractsCommand(s: GameState, cmd: ContractsCommand, ev: G
     o.unit = m.id;
     setOver(o, loanOver(o, m)); // D-1177: the merc's own week, not the asked level's
     ev.push({ t: 'info', text: `${m.name} will go to ${o.client} for the week (${payWords(o)} and ${o.xp} ${o.skill} XP at End week).` });
+    bark(s, m, 'quest', ev); // D-1103 point 1313 (the designer: "merc should say their accept quest line when assigned to merc loans too")
     return;
   }
 }

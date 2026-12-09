@@ -174,6 +174,11 @@ function Sign() {
 
 // ------------------------------------------------------------ the screen
 
+/** D-1103 point 1315 (the designer: "add a shortcut from quest menu to buy from market rss for cmbat items"): goods another screen puts
+ *  in the basket before it opens the Market (the quest board's battle items); taken once, as the Market opens. */
+let preset: Record<string, number> | null = null;
+export const presetBasket = (goods: Record<string, number>): void => { preset = { ...goods }; };
+
 export function Market({ s, cs, send, act }: ScreenProps) {
   const b = s.base.buildings.Market;
   const open = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'building' && c.cmd.id === 'Market');
@@ -181,8 +186,9 @@ export function Market({ s, cs, send, act }: ScreenProps) {
   const held = useMemo(() => { const e = previewWeek(s), need = weekNeed(s, e); return new Map(stockView(s, e).goods.map(g => [g.good, { stock: g.stock, use: need[g.good] ?? Math.max(0, -g.net), weeks: g.weeks, low: g.low || (e.notEnough ?? []).includes(g.good), ne: (e.notEnough ?? []).includes(g.good) }] as const)); }, [s]);
   const short = [...held].filter(([, h]) => h.low && h.use > 0).sort((a, c) => (a[1].stock - c[1].stock) || ((a[1].weeks ?? 0) - (c[1].weeks ?? 0))).map(([g]) => g);
   const fams = stallFamilies(s), firstShort = fams.find(f => f.open && short.some(g => f.goods.includes(g)))?.family;
-  const [fam, setFam] = useState<string>(firstShort ?? fams.find(f => f.open)?.family ?? fams[0]?.family ?? '');
-  const [order, setOrder] = useState<Order>({});
+  const [order, setOrder] = useState<Order>(() => { const o = preset ?? {}; preset = null; return o; });
+  const firstAsked = fams.find(f => f.open && Object.keys(order).some(g => f.goods.includes(g)))?.family; // point 1315: the preset basket's family first
+  const [fam, setFam] = useState<string>(firstAsked ?? firstShort ?? fams.find(f => f.open)?.family ?? fams[0]?.family ?? '');
   const set = (g: string, n: number): void => setOrder(o => { const x = { ...o }; if (n > 0) x[g] = n; else delete x[g]; return x; });
   const mk = P.quest.goodsMarkup;
   return (

@@ -195,6 +195,8 @@ describe('D-0993: battle items are picked on the quest screen; their upkeep come
     const o = itemOptions(s, b).find(x => x.id === 'bandages')!;
     expect(o.ok).toBe(false);
     expect(o.why).toMatch(/needs .* herbs, you have/);
+    expect(o.short).toEqual({ herbs: Math.ceil(need - need * 0.5 - 1e-9) }); // D-1103 point 1315: what it lacks, whole units, for the Market shortcut
+    expect(itemOptions(s, a).find(x => x.id === 'bandages')!.short).toEqual({}); // packed: nothing lacking
     expect(choices(s).some(c => c.cmd.t === 'packItem' && c.cmd.unit === b && c.cmd.item === 'bandages')).toBe(false);
     expect(step(s, { t: 'packItem', unit: b, item: 'bandages' }).events.some(e => e.t === 'error')).toBe(true);
   });

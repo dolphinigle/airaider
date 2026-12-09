@@ -11,7 +11,7 @@ import type { BuildingState, Choice, GameState } from '../../engine/types';
 import type { BuildingKey } from '../../engine/index';
 import { BUILDINGS, raceLabel } from '../../engine/data';
 import { BuildingIcon } from '../BuildingIcon';
-import { OFFICE, P, PIT, PENS, RESOURCE_GLYPH, TORTURE, buildingFlows, controlView, needName, officeLines, assignAdd, figText, workNote, buildingKey, goodGlyph, penCap, pitXp, lessonsOf, lessonStatus, lessonLine, buildingTree, skillGlyph, treeOf, prestigeFormula, workDoes, leanIcon, gendersWord, looksLines, ticketShown, CAPTIVE_MARKET, timesText, RELIQUARY, relicMenuOpen, EMBASSY
+import { OFFICE, P, PIT, PENS, RESOURCE_GLYPH, TORTURE, buildingFlows, controlView, needName, officeLines, assignAdd, figText, workNote, buildingKey, goodGlyph, penCap, pitXp, lessonsOf, lessonStatus, lessonLine, buildingTree, skillGlyph, treeOf, prestigeFormula, workDoes, specialBonus, leanIcon, gendersWord, looksLines, ticketShown, CAPTIVE_MARKET, timesText, RELIQUARY, relicMenuOpen, EMBASSY
 } from '../../engine/index';
 
 import { KIND_ICON, buildingImg, byId, cap, findChoice } from '../look';
@@ -55,7 +55,7 @@ const partFig = (p: BuildingKey['parts'][number]): string => (p.kind === 'base' 
  * sum (engine prestigeFormula: Prestige a point of work × its work, the unique bonus; D-0665, D-0666).
  */
 function AddsUp({ s, name, k }: { s: GameState; name: string; k: BuildingKey }) {
-  const parts = k.parts.filter(p => Math.abs(p.value) > 1e-9), pf = k.kind === 'prestige' ? prestigeFormula(s, name) : null, does = workDoes(s, name);
+  const parts = k.parts.filter(p => Math.abs(p.value) > 1e-9), pf = k.kind === 'prestige' ? prestigeFormula(s, name) : null, does = specialBonus(s, name) ? null : workDoes(s, name); // point 1314: a Prestige building's bonus has its own box (SpecialBonus)
   if (!parts.length && !pf && !does && !k.goodsWhy) return null;
   return (
     <div className="bs-adds" data-testid="adds-up">
@@ -74,6 +74,22 @@ function AddsUp({ s, name, k }: { s: GameState; name: string; k: BuildingKey }) 
         </ul>
       )}
       {k.goodsWhy && <ul className="bs-addsl" data-testid="adds-biome"><li><span className="fig">{k.goodsWhy.split(' ')[0]}</span><span>{k.goodsWhy.slice(k.goodsWhy.indexOf(' ') + 1)}</span></li></ul>}
+    </div>
+  );
+}
+
+/** D-1103 point 1314 (the designer: "building menu on prestige buildings should tell what the special bonuses are"): a Prestige
+ *  building's special bonus in its own box under the key number: the Effectiveness it adds now over its most (a gauge), what it grows
+ *  with and where that stands. Nothing for any other building. */
+function SpecialBonus({ s, name }: { s: GameState; name: string }) {
+  const b = specialBonus(s, name);
+  if (!b) return null;
+  const pc = (x: number): string => `${Math.round(x * 1000) / 10}%`;
+  return (
+    <div className="bs-adds bs-bonus" data-testid="special-bonus">
+      <b className="bs-addsh">✨ Special bonus: +{pc(b.eff)} Effectiveness <small>(up to +{pc(b.max)})</small></b>
+      <Gauge tone="prestige" value={b.share} max={1} tip={['Special bonus', `+${pc(b.eff)} of +${pc(b.max)}`, `grows with ${b.grows}`]} />
+      <span>More Prestige from its work, growing with {b.grows}. Now: {b.now}.</span>
     </div>
   );
 }
@@ -106,6 +122,7 @@ function KeyNumber({ s, name, cs }: { s: GameState; name: string; cs: Choice[] }
         </div>
       )}
       {note && <p className="bs-note" data-testid="work-note">{note}</p>}
+      <SpecialBonus s={s} name={name} />
       {k.kind !== 'housing' && k.kind !== 'none' && !k.staffless && <AddsUp s={s} name={name} k={k} />}
       {k.kind === 'goods' && k.goods.length > 1 && (
         <div className="bs-goods">{k.goods.map(g => <Chip key={g.good} size="sm" icon={<GoodIcon good={g.good} />} n={g.units} tip={[g.good, `this week ${num(g.units)}`, `last week ${num(g.last)}`]} />)}</div>
