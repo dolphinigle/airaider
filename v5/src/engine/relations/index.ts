@@ -454,7 +454,8 @@ export function tiesAmong(s: GameState, id: string, group: readonly string[]): s
 // ------------------------------------------------------------ the card's Relations row (both UIs)
 
 /** One chip row: the other's name, the blurb, the status, opinion and chemistry with its reason, the family word, the last interaction. */
-export interface RelationRow { id: string; name: string; blurb: string; status: string; family: string | null; opinion: number | null; chem: number | null; why: string; last: string | null; where: string }
+/** `kin`: what the other is to this unit ("father"), the family badge's word (D-1103 point 1331); `family` the other way (the blurb's). */
+export interface RelationRow { id: string; name: string; blurb: string; status: string; family: string | null; kin: string | null; opinion: number | null; chem: number | null; why: string; last: string | null; where: string }
 export interface RelationsView { orientation: string; rows: RelationRow[]; distant: number }
 /** A unit's Relations: every merc it has a tie, family or a felt opinion with (strongest first), then its family elsewhere (the pens, gone,
  *  off-screen); `distant` counts the colleagues left out (no tie, opinion within ±4). */
@@ -468,7 +469,7 @@ export function relationsView(s: GameState, id: string): RelationsView {
       if (o.id === id) continue;
       const p = pairOf(s, id, o.id), c = chemParts(s, u, o), op = opinion(s, u, o), fam = kinWord(s, id, o.id), st = statusWord(s, id, o.id);
       if (!fam && !st && Math.abs(op) < R_.terms - EPS) { distant++; continue; }
-      mine.push({ id: o.id, name: o.name, blurb: blurb(s, id, o.id), status: st, family: fam, opinion: Math.round(op), chem: c.total, why: chemWhy(c), last: lastText(p?.last), where: '',
+      mine.push({ id: o.id, name: o.name, blurb: blurb(s, id, o.id), status: st, family: fam, kin: fam ? kinWord(s, o.id, id) : null, opinion: Math.round(op), chem: c.total, why: chemWhy(c), last: lastText(p?.last), where: '',
         k: (isCouple(p) ? 1000 : 0) + (fam ? 500 : 0) + Math.abs(op) });
     }
     rows.push(...mine.sort((x, y) => y.k - x.k).map(({ k: _k, ...r }) => r));
@@ -477,7 +478,7 @@ export function relationsView(s: GameState, id: string): RelationsView {
     if (s.roster.mercs.some(m => m.id === k) && u && !u.thrall && !u.captive) continue; // a merc kin is a row above
     const fam = kinWord(s, id, k);
     if (!fam) continue;
-    rows.push({ id: k, name: nameOf(s, k), blurb: blurb(s, id, k), status: '', family: fam, opinion: null, chem: null, why: '', last: null, where: kinWhere(s, k) });
+    rows.push({ id: k, name: nameOf(s, k), blurb: blurb(s, id, k), status: '', family: fam, kin: kinWord(s, k, id), opinion: null, chem: null, why: '', last: null, where: kinWhere(s, k) });
   }
   return { orientation: u ? orientationOf(u) : 'Straight', rows, distant };
 }

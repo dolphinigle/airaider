@@ -325,3 +325,18 @@ describe('D-1123 relationships in the week step', () => {
     expect([s.relations!.pairs[pairKey('a', 'b')]?.status, s.relations!.notices.length]).toEqual([1, 0]);
   });
 });
+
+describe('D-1103 point 1331: family is marked clearly in the relations panel', () => {
+  it("a family row carries the other's kin word (the badge's) and the text view marks it [family], family first", async () => {
+    const { relationsView } = await import('../src/engine');
+    const { relationLines } = await import('../src/cli/screens/relations');
+    const s = company(s => unit(s, 'a', 'elf', 'woman', 'Monk', []), s => unit(s, 'b', 'elf', 'man', 'Monk', []), s => unit(s, 'c', 'elf', 'man', 'Monk', []));
+    s.relations!.kin = { k1: { id: 'k1', parents: [], unit: false, gender: 'man', name: 'Bran Holt' }, a: { id: 'a', parents: ['k1'], unit: true, gender: 'woman' }, b: { id: 'b', parents: ['k1'], unit: true, gender: 'man' } };
+    const v = relationsView(s, 'a'), dad = v.rows.find(r => r.id === 'k1')!, bro = v.rows.find(r => r.id === 'b')!;
+    expect([dad.family, dad.kin, bro.kin]).toEqual(['daughter', 'father', 'brother']);
+    expect(v.rows.find(r => r.id === 'c')?.kin ?? null).toBeNull();
+    const lines = relationLines(s, 'a').slice(1), fam = lines.filter(l => l.includes('[family]'));
+    expect(fam).toHaveLength(2);
+    expect(lines.slice(0, 2)).toEqual(fam);
+  });
+});

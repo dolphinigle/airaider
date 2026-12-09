@@ -12,7 +12,8 @@ export function relationLines(s: GameState, id: string): string[] {
   if (!v.rows.length && !v.distant) return [`  Relations (${v.orientation}): none yet`];
   return [
     `  Relations (${v.orientation}):`,
-    ...v.rows.map(r => `    ${r.blurb}${r.opinion != null ? ` · opinion ${sg(r.opinion)}` : ''}${r.chem != null ? ` · chemistry ${sg(r.chem)}${r.why ? ` (${r.why})` : ''}` : ''}${r.last ? ` · last: ${r.last}` : ''}`),
+    // D-1103 point 1331: family first, each row marked [family]
+    ...[...v.rows.filter(r => r.family), ...v.rows.filter(r => !r.family)].map(r => `    ${r.family ? '[family] ' : ''}${r.blurb}${r.opinion != null ? ` · opinion ${sg(r.opinion)}` : ''}${r.chem != null ? ` · chemistry ${sg(r.chem)}${r.why ? ` (${r.why})` : ''}` : ''}${r.last ? ` · last: ${r.last}` : ''}`),
     ...(v.distant ? [`    ${v.distant} distant colleague${v.distant === 1 ? '' : 's'} (no tie, opinion near 0)`] : []),
   ];
 }

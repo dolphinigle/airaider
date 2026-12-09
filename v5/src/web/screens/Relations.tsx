@@ -23,23 +23,34 @@ const STRONG = /good friend|best friend|nemesis/i;
 export const relIntensity = (r: Row): number => Math.max(0.15, Math.min(1, Math.abs(r.opinion ?? 0) / 100));
 export const relStrong = (r: Row): boolean => LOVE.has(r.status) || STRONG.test(r.status) || Math.abs(r.opinion ?? 0) >= 40;
 
+/** D-1103 point 1331 (the designer: "families should be indicated clearly too in the relationship panel of mercs"): family rows come
+ *  first under their own "Family" heading, each with a blue kin badge ahead of its blurb naming who the other is ("👪 Father" by "daughter of Bran Holt"), whatever its tone (a brother can
+ *  be a rival); the rest under "Others". */
+const cap = (w: string): string => w.charAt(0).toUpperCase() + w.slice(1);
+function RelRow({ r }: { r: Row }) {
+  return (
+    <li className={`chr-row chr-rel${relTone(r) ? ` tone-${relTone(r)}` : ''}${relStrong(r) ? ' strong' : ''}${r.family ? ' kin' : ''}`} style={{ '--int': relIntensity(r) } as CSSProperties} data-testid="relation" data-tone={relTone(r) || undefined} data-family={r.family || undefined}>
+      <span className="chr-text">{r.family && <span className="chip kin-badge" data-testid="relation-kin" title={`Family: your ${r.kin ?? 'kin'}`}>👪 {cap(r.kin ?? 'kin')}</span>}{r.blurb}</span>
+      {r.opinion != null && <span className={`chip op${r.opinion > 0 ? ' up' : r.opinion < 0 ? ' down' : ''}`} title="Opinion: shared both ways, −100 to +100">opinion {sg(r.opinion)}</span>}
+      {r.chem != null && <span className="chip" title="Chemistry: the odds an interaction goes well">chemistry {sg(r.chem)}{r.why ? ` · ${r.why}` : ''}</span>}
+      {r.last && <span className="note small">last: {r.last}</span>}
+    </li>
+  );
+}
+
 export function Relations({ s, id }: { s: GameState; id: string }) {
-  const v = relationsView(s, id);
+  const v = relationsView(s, id), fam = v.rows.filter(r => r.family), rest = v.rows.filter(r => !r.family);
   return (
     <div className="chr-mem" data-testid="merc-relations">
       <h3 className="chr-h">Relations <span className="note small">({v.orientation})</span></h3>
-      {v.rows.length ? (
-        <ul className="chr-list">{v.rows.map(r => (
-          <li key={r.id} className={`chr-row chr-rel${relTone(r) ? ` tone-${relTone(r)}` : ''}${relStrong(r) ? ' strong' : ''}`} style={{ '--int': relIntensity(r) } as CSSProperties} data-testid="relation" data-tone={relTone(r) || undefined}>
-            <span className="chr-text">{r.blurb}</span>
-            {r.opinion != null && <span className={`chip op${r.opinion > 0 ? ' up' : r.opinion < 0 ? ' down' : ''}`} title="Opinion: shared both ways, −100 to +100">opinion {sg(r.opinion)}</span>}
-            {r.chem != null && <span className="chip" title="Chemistry: the odds an interaction goes well">chemistry {sg(r.chem)}{r.why ? ` · ${r.why}` : ''}</span>}
-            {r.last && <span className="note small">last: {r.last}</span>}
-          </li>
-        ))}</ul>
-      ) : <p className="note">No ties yet.</p>}
+      {fam.length > 0 && <>
+        <h4 className="chr-sub kin" data-testid="relations-family">👪 Family</h4>
+        <ul className="chr-list">{fam.map(r => <RelRow key={r.id} r={r} />)}</ul>
+      </>}
+      {fam.length > 0 && rest.length > 0 && <h4 className="chr-sub">Others</h4>}
+      {rest.length > 0 && <ul className="chr-list">{rest.map(r => <RelRow key={r.id} r={r} />)}</ul>}
+      {!v.rows.length && <p className="note">No ties yet.</p>}
       {v.distant > 0 && <p className="note small">{v.distant} distant colleague{v.distant === 1 ? '' : 's'} (no tie, opinion near 0)</p>}
     </div>
   );
 }
-

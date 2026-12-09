@@ -16,5 +16,10 @@
 .chr-rel.tone-ex { border-color: var(--warn); background: var(--warn-soft); }
 .chr-rel.tone-love { border-color: #d0508f; background: color-mix(in srgb, #d0508f 16%, transparent); }
 .chr-rel.tone-kin { border-color: #4f86c6; background: color-mix(in srgb, #4f86c6 16%, transparent); }
+/* D-1103 point 1331: family is always marked, whatever the row's tone: the badge, and a blue outline on the right */
+.chr-rel .kin-badge { background: #4f86c6; color: #fff; font-weight: 800; margin-right: 6px; border-color: #3a6aa3; }
+.chr-rel.kin { box-shadow: inset -3px 0 0 #4f86c6; }
+.chr-sub { margin: 6px 0 2px; font-size: .85em; text-transform: uppercase; letter-spacing: .04em; opacity: .85; }
+.chr-sub.kin { color: #4f86c6; opacity: 1; }
 .chip.op.up { color: color-mix(in srgb, var(--ok) calc(45% + var(--int, .5) * 55%), var(--muted)); font-weight: 700; }
 .chip.op.down { color: color-mix(in srgb, var(--bad) calc(45% + var(--int, .5) * 55%), var(--muted)); font-weight: 700; }
