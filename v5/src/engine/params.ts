@@ -882,7 +882,9 @@ export const P = {
     checkSlope: 0.9,
     // D-1103 point 790 (the designer: "for hazard checks, remove the minimum 5% and upper 5% chances, just make it able to go to 100% or 0%"): was 5-95%;
     // then "make the other chance 1-99% instead": 1-99%: no skill 1% (0.85 - 0.9 < 0), and 99% from about 1.16 x the quest level
-    checkClamp: [0.01, 0.99],
+    // D-1103 point 1321 (the designer: "make it so the lower chance of skill checks is 1% while uper is 100%", "losing on a 99% forced lose is not good", "or make it 99.9%"):
+    // 1-100%: a check at the top band always passes (100%, not 99.9%: shown rounded, a 99.9% loss would read as a lost 100%)
+    checkClamp: [0.01, 1],
     // D-1103 points 153-158 (balance.md R101; Quest Play "Skill checks"): the checks a quest, rolled when the card is dealt and shown on it
     // (point 158): easy 1, medium 1-2, hard 2-3, nightmare 2-3. The first is the reward check, the rest deterrents (point 154). Replaces
     // length's checks and the old check gold (a pass +10% of the budget, a fail −5%: checkReward, checkStake, gone)
