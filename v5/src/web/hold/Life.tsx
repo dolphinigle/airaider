@@ -40,6 +40,11 @@ type Trip = { id: string; path: Path; t0: number; kind: 'move' | 'out' | 'back' 
 type Brk = { id: string; to: string; phase: 'out' | 'stay' | 'back' };
 /** Each merc's last spot this session (it outlives the screen: a job changed on the Jobs screen walks when the hold shows again). */
 const seen = new Map<string, { week: string; room: string } & Spot>(); // week: `${seed}:${week}` (a new game starts afresh)
+/** Point 1309: the units back home this week: last week's report has them on the quest or on a loan. */
+const cameBack = (s: GameState): Set<string> => {
+  const r = s.report;
+  return new Set(r && r.week === s.week - 1 ? Object.entries(r.xp ?? {}).filter(([, x]) => x.did === 'quest' || x.did === 'loan').map(([id]) => id) : []);
+};
 const calmNow = (): boolean => typeof window !== 'undefined' && !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
 /** The life layer: `posts` (draw after the rooms) and `walkers` (after the stairs), each memoized so the world's pans don't redraw them. */
@@ -54,10 +59,17 @@ export function useLife({ s, fr, items, on, breaks, root }: { s: GameState; fr: 
 
   // a merc whose room changed this week walks from its last spot to its new one
   useEffect(() => {
-    const add: Trip[] = [], calm = calmNow(), week = `${s.seed}:${s.week}`;
+    const add: Trip[] = [], calm = calmNow(), week = `${s.seed}:${s.week}`, back = cameBack(s), t0 = performance.now();
+    let k = 0;
     for (const b of bodies) {
       const sp = spotOf(b), was = seen.get(b.id);
       seen.set(b.id, { week, room: b.room, ...sp });
+      // D-1103 point 1309 (the designer: "mercs who just finished behing loaned or from quests, should start their day from the gate and walk
+      // into the fort (flavor only)"): the week's first sight of a unit back from last week's quest or loan walks it in from the gate, one by one
+      if (on && !calm && (!was || was.week !== week) && back.has(b.id) && b.room !== GATE) {
+        const p = walk(spotOf({ room: GATE, cell: b.cell, i: 0, n: 1 }), sp);
+        if (p) { add.push({ id: b.id, path: p, t0: t0 + 900 * k++, kind: 'move' }); continue; }
+      }
       if (!on || calm || !was || was.week !== week || was.room === b.room) continue;
       const p = walk(was, sp);
       if (p) add.push({ id: b.id, path: p, t0: performance.now(), kind: 'move' });
