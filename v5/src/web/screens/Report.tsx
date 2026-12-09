@@ -547,14 +547,16 @@ const HEADICON: Record<string, string> = { win: '⚔', retreat: '↩', wipe: '�
  *  week's news, the base at work, the XP. */
 type Page = 'week' | 'base' | 'xp';
 
-export function Report({ s, cs, send, aiWait, prepping }: ScreenProps) {
+export function Report({ s, cs, send, aiWait, prepping, onClose }: ScreenProps & { onClose?: () => void }) {
   const r = s.report, next = byId(cs, 'next');
   const [moraleOpen, setMoraleOpen] = useState(false);
   const [page, setPage] = useState<Page>('week');
   const [notesOpen, setNotesOpen] = useState(false);
   // D-1101 point 2 (the designer: "end of week disable next week until the net week is written"): Next week waits, disabled, until next week's
   // quest cards are back; with the AI off it never waits
-  const cta = aiWait || prepping
+  const cta = onClose // D-1103 point 1296: last week's report, reread from the next week: read only
+    ? <button type="button" className="btn big" data-testid="last-report-close" onClick={onClose}>Close ✕</button>
+    : aiWait || prepping
     ? <button type="button" className="btn go big" disabled data-testid="next-wait" {...tip(['Writing next week\'s quests', 'Next week opens once they are written'], { named: true })}><span className="tray-spin" aria-hidden="true" /> ✍ Writing next week…</button>
     : <ChoiceBtn c={next} send={send} kind="go big">Next week ▸</ChoiceBtn>;
   if (!r) return <section className="screen wr"><div className="row end">{cta}</div></section>;

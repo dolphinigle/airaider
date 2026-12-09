@@ -12,7 +12,7 @@ import { applySets, bench } from './bench';
 import { baselineBench } from './bench-cache';
 import { availableParallelism } from 'node:os';
 import { calib, curve } from './calib';
-import { eventLine, itemLines, openByName, renderScreen, textChoices } from './screen';
+import { eventLine, itemLines, openByName, renderScreen, textChoices, lastReportText } from './screen';
 import { endWeekText } from './screens/contracts';
 import { aiOptions, printAiLog, renderPrompts, settleAi } from './ai';
 import { artCmd, editCmd, epithetCmd, regenCmd } from './unitart';
@@ -51,6 +51,7 @@ const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--save
        cli tile <building> <n|a-b|all> <good|recipe key|none>   paint tiles (free; a good with several recipes is painted by one key, "oil/fish": the card lists them) · cli tile buy <building>   buy the next tile · cli tile auto <building> on|off   the Auto planner (once its own Auto tiles is bought) · cli tile key <building> <recipe key> on|off   check a recipe tile for Auto · cli tile floor <building> <good> <n|off> · cli tile prio <building> <good> <1-3>   a good's lower limit and priority (Auto tiles II)
        cli inv [n]                           the Inventory (consumables, rarest first); n opens one: its targets, lit or dimmed with the reason, and the odds
        cli use <n> on <k>                    use consumable n of \`inv\` on its target k (as listed by \`inv n\`)
+       cli report                             reread last week's end-of-week report (D-1103 point 1296)
        cli slots [save <n> [name...] [yes] | load <n> | del <n> [yes] | auto <week>]   the save slots (FT-060, the GUI's) and the 3 week autosaves: list them, save the game to slot n (yes: overwrite),
                                              load slot n as the game (it replaces the --save file), delete one (yes: confirm); files beside the save (saves/slot.N.json)
        cli ailog [--n 20] [--full] [--provider haiku] [--reset]   the AI call log (saves/ai-calls.jsonl); --reset empties it
@@ -358,6 +359,7 @@ async function main(): Promise<void> {
       return;
     }
     case 'slots': slotsCmd(path, rest); return;
+    case 'report': console.log(lastReportText(load(path))); return; // D-1103 point 1296: reread last week's report
     case 'ailog': printAiLog(flags); return;
     case 'prompts': renderPrompts(Number(flags.seed ?? 7)); return;
     default:

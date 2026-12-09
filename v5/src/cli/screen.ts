@@ -141,6 +141,11 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
 const RENDER: Partial<Record<GameState['screen']['name'], Render>> = { ...WEEK_SCREENS, ...BASE_SCREENS, ...ROSTER_SCREENS, ...QUEST_SCREENS, ...CONTRACT_SCREENS, ...CHRONICLE_SCREENS, factions: factionLines, map: mapLines, paper: paperLines, conditions: conditionLines, calendar: calendarLines }; // D-1122: the engine words the Factions screen; D-1125: the world map's places; D-1126: the paper, the Conditions panel and the calendar
 
 /** The whole screen: header, the screen's lines (generic fallback: the screen name), numbered choices. */
+/** D-1103 point 1296 (the designer: "make it possible to reread last weeks end of week report"): the last week's report, read only (the
+ *  engine keeps s.report until the next week resolves). */
+export function lastReportText(s: GameState): string {
+  return s.report ? (WEEK_SCREENS.report!(s) ?? []).join('\n') : '(no report yet: no week has ended)';
+}
 export function renderScreen(s: GameState, cs: Choice[], view?: string[]): string {
   const body = [...(RENDER[s.screen.name] ?? (() => [`(${s.screen.name}: no text view yet)`]))(s, view), ...(FIGHT_EXTRAS[s.screen.name]?.(s) ?? [])];
   // A building's upgrade screen prints its buys and Prestige switches inline with their ids, and the Base screen's build menu its

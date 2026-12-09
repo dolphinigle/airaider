@@ -40,7 +40,7 @@ type EndPreview = {
 };
 
 /** The End-week preview's warnings as icon chips (the old End-week dock's), then End week (its spinner while the AI writes). */
-export function EndGroup({ s, end, send, wait }: { s: GameState; end: Choice; send: Send; wait?: boolean }) {
+export function EndGroup({ s, end, send, wait, onLast }: { s: GameState; end: Choice; send: Send; wait?: boolean; onLast?: () => void }) {
   const pv = end.preview as EndPreview | undefined;
   const hungry = (need: 'Food' | 'Drink') => (pv?.hunger ?? []).filter(h => h.need === need && !h.leaving);
   const leaving = (pv?.hunger ?? []).filter(h => h.leaving);
@@ -57,6 +57,7 @@ export function EndGroup({ s, end, send, wait }: { s: GameState; end: Choice; se
       {pv?.prestige && <Chip size="sm" icon={RESOURCE_GLYPH.prestige} n={`${num(s.base.prestige.held)} → ${num(pv.prestige.held)}`} tone="prestige"
         tip={['Prestige next week', `now ${num(s.base.prestige.held)}, about ${num(pv.prestige.held)} after this week`, pv.prestige.dims.length ? `dims ${pv.prestige.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}` : null]} />}
       </span>
+      {onLast && <button type="button" className="btn small" data-testid="last-report" onClick={onLast} {...tip([`Week ${s.report?.week ?? ''} report`, 'reread last week\'s end-of-week report'], { named: true })}>📜</button>}{/* D-1103 point 1296 */}
       {wait // the squad's lines are still being written: End week goes on once they are back (at most 20 s)
         ? <button type="button" className="btn go tray-endbtn" disabled data-testid="end-wait" {...tip(['Writing the squad\'s lines', 'End week goes on by itself'], { named: true })}><span className="tray-spin" aria-hidden="true" /> End week</button>
         : pv?.over // D-1103 point 1121: End week waits while more units work than the manpower limit

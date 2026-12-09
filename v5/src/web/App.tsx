@@ -116,6 +116,8 @@ export function App() {
   const [game, setGame] = useState<GameState | null>(null);
   const gameRef = useRef<GameState | null>(null);
   const [runHold, setRunHold] = useState(false); // the run screen stays while its last events play (the engine has moved to the Reward)
+  const [lastReport, setLastReport] = useState(false); // D-1103 point 1296: last week's report open over the screen
+  useEffect(() => setLastReport(false), [game?.week, game?.phase]); // a new week or phase closes it
   // D-0625, D-0626: a merc's line as the player gives it a job, a quest or a relic; gone after a few seconds or on the next action
   const [barkPop, setBarkPop] = useState<{ unit: string; line: string; n: number } | null>(null);
   useEffect(() => { if (!barkPop) return; const t = setTimeout(() => setBarkPop(null), BARK_MS); return () => clearTimeout(t); }, [barkPop]);
@@ -249,6 +251,7 @@ export function App() {
   const toNeeds = toScreen('needs'), toTerror = toScreen('terror');
   const props: ScreenProps = { s: game, cs, send, act, toast, prefs, setPrefs, aiOn: ai.mode !== 'off', aiWait, prepping: ai.enabled && ai.mode !== 'off' ? prepPending(game) > 0 : null, reportWriting: ai.enabled && ai.mode !== 'off' ? reportPending(game) > 0 : null };
   const trayOn = !showRun && game.phase === 'plan', endC = cs.find(c => c.id === 'end');
+  const lastOn = lastReport && trayOn && !!game.report; // D-1103 point 1296: last week's report, read only, over the screen
   const weekOpen = !showRun && !pull && game.phase === 'plan';
   quietRef.current = weekOpen && introDone !== introKey && !eventBanner(game).length; // D-1126: no headline: the paper opens by itself
   const View = SCREENS[game.screen.name];
@@ -256,7 +259,7 @@ export function App() {
     <UnitCardHost s={showRun ? runBar.current ?? game : game} act={act} send={send}>
     <TrayDragProvider s={game} act={act} toast={toast}>
     <div className="app">
-      <TopBar week={trayOn && endC ? <EndGroup s={game} end={endC} send={send} wait={aiWait} /> : undefined} s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} lower={cs.filter(c => c.cmd.t === 'difficulty')} send={send} onPrestige={!showRun && prestige ? () => send(prestige) : undefined}
+      <TopBar week={trayOn && endC ? <EndGroup s={game} end={endC} send={send} wait={aiWait} onLast={game.report ? () => setLastReport(x => !x) : undefined} /> : undefined} s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} lower={cs.filter(c => c.cmd.t === 'difficulty')} send={send} onPrestige={!showRun && prestige ? () => send(prestige) : undefined}
         onManpower={!showRun && (prestige || game.screen.name === 'prestige') ? () => { askLadder(); if (prestige) send(prestige); } : undefined}
         onPens={!showRun && game.phase === 'plan' && game.screen.name !== 'pens' ? () => act({ t: 'open', screen: 'pens' }) : undefined}
         onMorale={!showRun && toNeeds ? () => { for (const c of topPath(gameRef.current ?? game, 'needs') ?? []) act(c.cmd); } : undefined}
@@ -267,6 +270,7 @@ export function App() {
         <div className="stagecol">
           {showRun
             ? <Run key={`run-${game.week}`} {...props} hold={setRunHold} />
+            : lastOn ? <Report key="last-report" {...props} cs={[]} send={() => {}} onClose={() => setLastReport(false)} />
             : View ? <View key={`${game.screen.name}:${game.screen.id ?? ""}`} {...props} /> : <Stub {...props} />}
         </div>
         {/* D-0700: the merc panel on the right, mirroring the stock panel (every planning screen; not the run, the reward, the report) */}
