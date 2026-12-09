@@ -19,7 +19,9 @@ import { ambOf, wxOf, stepSound, type SoundCue, type SoundHook, type SoundName }
 const PXCM = 0.85, Z = UNIT_H / (180 * PXCM), WW = W / Z, GY = FOOT / Z;
 /** D-1103 point 1046: the boss finisher's timing in real seconds: the freeze frame, the slow motion after it, the whole. */
 const FIN = { freeze: 1.1, slow: 1.4, total: 2.9 };
-const SQUAD_X = (i: number): number => WW * (0.37 - i * 0.11), FOE_X = (i: number): number => WW * (0.62 + i * 0.13);
+// D-1103 point 1303 (the designer: "in quests mercs should be spaced a bit wider, thres still space to the left"): 0.14 apart (was 0.11),
+// closer only when more than three stand on the squad's side, so the last keeps clear of the left edge
+const SQUAD_X = (i: number, n = 3): number => WW * (0.37 - i * Math.min(0.14, 0.28 / Math.max(1, n - 1))), FOE_X = (i: number): number => WW * (0.62 + i * 0.13);
 
 export interface ActorSpec { id: string; side: 'squad' | 'foe'; sheet: SheetRef; slot?: number; at?: number; facing?: 1 | -1; hp?: number; max?: number; boss?: boolean; status?: Partial<Status> }
 /** A timeline beat. The quest player builds a list of these from the sim's events and hands it to `play`. */
@@ -242,7 +244,7 @@ export class Stage implements BeatHost {
     this.syncLoops();
   }
   private squad(): Actor[] { return [...this.actors.values()].filter((a) => a.side === 'squad' && !a.dead); }
-  private slotX(a: Actor): number { if (a.at !== undefined) return WW * a.at; const list = [...this.actors.values()].filter((u) => u.side === a.side), i = list.indexOf(a); return a.side === 'squad' ? SQUAD_X(a.slot ?? i) : FOE_X(a.slot ?? i); }
+  private slotX(a: Actor): number { if (a.at !== undefined) return WW * a.at; const list = [...this.actors.values()].filter((u) => u.side === a.side), i = list.indexOf(a); return a.side === 'squad' ? SQUAD_X(a.slot ?? i, list.length) : FOE_X(a.slot ?? i); }
   private walkTo(a: Actor, to: number, ms: number): (dt: number) => boolean { // returns a stepper: true when arrived
     const from = a.x; let t = 0; a.loop = a.has('walk') ? { roles: ['walk', 'walk-b'], ms: 190 } : { roles: ['idle', 'idle-b'], ms: 260 };
     a.f = to >= from ? (a.side === 'squad' ? 1 : 1) : -1;
