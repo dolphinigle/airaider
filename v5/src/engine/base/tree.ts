@@ -213,13 +213,10 @@ function buildTree(name: string): NodeDef[] {
   if (name === P.base.decaySlow.building) out.push({ id: DECAY_NODE, label: P.base.decaySlow.label, kind: 'special', tier: 4, parent: 't4', max: P.base.decaySlow.levels, copyTiers: [4] });
   // D-1023: the supplies upgrade of tier 3 / 4 lets the building's switched-on goods be raised to that tier's step (their -/+ bars)
   for (let t = 3; t <= 4; t++) if (out.some(n => n.kind === 'toggle' && !n.item && n.tier < t)) out.push({ id: TOGGLE_LIFT(t), label: SUPPLIES_NAME(t), kind: 'special', tier: t, parent: tierParent(t), max: 1 });
-  // D-1138 (FT-049): the Market's stall upgrades, one per goods family per tier that has goods, each opening that family's goods of that tier
-  if (name === MARKET) for (let t = 1; t <= 4; t++) for (const f of STALL_FAMILIES) if (!stallFree(f.name, t) && familyGoods(f.name, t).length) {
-    out.push({ id: STALL_NODE(f.name, t), label: stallLabel(f.name, t), kind: 'special', tier: t, parent: tierParent(t), max: 1 });
-  }
+  // D-1103 point 1294 (the designer: "market has no upgrades except for direct tier upgrades"): no stall upgrades (D-1138's), no T5, no gold levels
   // the tier-1 step (balance-numbers.md "The target split over the sources": a step a tier, T1 to T4): a named tier-1 upgrade, last so the other nodes keep their places
   // D-1122 (D-1103 point 368): every building's one T5 upgrade, +P.factions.t5Mod Effectiveness, bought at tier 4 once its blueprint is owned; last, so every other node keeps its place
-  out.push({ id: T5_NODE, label: 'T5 upgrade', kind: 'special', tier: 4, parent: 't4', max: 1 });
+  if (name !== MARKET) out.push({ id: T5_NODE, label: 'T5 upgrade', kind: 'special', tier: 4, parent: 't4', max: 1 });
   // D-1103 point 981 (the designer: "do add the T5 upgrade option that increases consumption of goods to T4 level for T3 or less needs, for that
   // building (each building has a separate upgradd)" / "nah just put it in T5. we dont have a faction giving T5 morale building yet its fine"):
   // a need building's Lavish servings, a T5 upgrade behind the building's T5 blueprint like its T5 upgrade, lets its goods rise to tier 4's
@@ -243,9 +240,6 @@ export const STALL_FAMILIES: readonly { name: string; icon: string; makers: read
   { name: 'Cloth and Remedies', icon: '🧵', makers: ['Tailor', 'Alchemy Lab', 'Apothecary'] },
   { name: 'Arts and Rites', icon: '🕯️', makers: ['Shrine', 'Mage Tower', 'Scriptorium', 'Atelier'] },
 ];
-/** D-1138: the families' tiers that come with building the Market (the opening's needs and wood): T1 Food and Drink, T1 Materials. */
-export const STALL_START: readonly [string, number][] = [['Food and Drink', 1], ['Materials', 1]];
-export const stallFree = (family: string, tier: number): boolean => STALL_START.some(([f, t]) => f === family && t === tier);
 const FAMILY_OF = new Map<string, string | null>();
 /** A good's stall family: its first maker the family table names (null: none). */
 export function goodFamily(good: string): string | null {
@@ -254,9 +248,6 @@ export function goodFamily(good: string): string | null {
 }
 /** A family's goods of one tier, in ledger order. */
 export const familyGoods = (family: string, tier: number): string[] => Object.values(GOODS).filter(g => g.tier === tier && goodFamily(g.name) === family).map(g => g.name);
-/** The upgrade that opens a family's goods of a tier ("Stall: Cloth and Remedies, T1") and its node id. */
-export const stallLabel = (family: string, tier: number): string => `Stall: ${family}, T${tier}`;
-export const STALL_NODE = (family: string, tier: number): string => slug('special', stallLabel(family, tier));
 
 /** The tier-1 step: an upgrade that adds a tier step's Effectiveness (P.base.tierStepMod) without raising the tier. Every building whose
  *  Effectiveness is the building mods' (rules.ts buildingModParts): not housing (none), nor the Warehouse or the Arsenal,
@@ -430,7 +421,7 @@ export const boostCost = (good: string, copies: number): Cost => ({ ...goldLevel
 // ------------------------------------------------------------ gold levels elsewhere (D-0491, D-1018)
 
 /** D-0491, D-1018: a building with one gold level for the whole building: neither production (its gold levels are per good) nor housing (no effectiveness). */
-export const hasGoldBranch = (name: string): boolean => !!BUILDINGS[name] && !isProduction(name) && hasEff(name) && name !== P.inventory.building && name !== P.items.building; // D-0968: the Warehouse has no output for a gold level to raise; D-0978: nor the Arsenal
+export const hasGoldBranch = (name: string): boolean => !!BUILDINGS[name] && !isProduction(name) && hasEff(name) && name !== P.inventory.building && name !== P.items.building && name !== MARKET; // point 1294: the Market has only its tier steps; D-0968: the Warehouse has no output for a gold level to raise; D-0978: nor the Arsenal
 /** D-0491, D-1018: the next gold level's cost (one system): gold (P.base.goldBranch's first price, one tier-4 purchase, each next
  *  ×growth) and, on a non-production building (`prestige`), Prestige held too (its first, each next +prestigeStep: linear); never goods. */
 export function goldLevelCost(levels: number, prestige = true): Cost {

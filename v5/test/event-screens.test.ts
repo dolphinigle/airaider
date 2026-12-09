@@ -38,10 +38,11 @@ describe('D-1126: Market Closed on both UIs (D-1103 point 478: was Washed-Out Ro
   });
   it("open: the stall's own wording (D-1122: no Trader; D-1138: goods only, any amount, its families) and its goods", () => {
     const t = week(false);
-    expect(stallGoods(t).length).toBeGreaterThanOrEqual(5); // T1 Food and Drink and T1 Materials
+    expect(stallGoods(t).length).toBeGreaterThanOrEqual(3); // D-1103 point 1294: the basics (rations and wood)
     expect(gui(Market, t)).not.toContain('Needs the Trader');
     expect(renderScreen(t, choices(t))).toContain('Market stall: goods in any amount'); // D-1138
-    expect(renderScreen(t, choices(t))).toContain('LOCKED Cloth and Remedies T1');
+    expect(renderScreen(t, choices(t))).toContain('LOCKED Food and Drink T2'); // point 1294: a tier opens with the Market's tier
+    expect(renderScreen(t, choices(t))).toContain('not made yet');
     const buy = choices(t).find(c => c.cmd.t === 'buyGoods');
     expect(step(t, buy!.cmd).events.some(e => e.t === 'error')).toBe(false);
   });

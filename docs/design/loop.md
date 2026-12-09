@@ -35,7 +35,7 @@ The screens run in a fixed loop: **Quest board → Base grid (End week) → Ques
 - **Needs and access:** which goods each merc gets (D-0300). Detail: [base.md](base.md).
 - **Captives** (once the pens are built): keep into a pen, train it at the Training Pit, sell it (the Captive Market pays half its worth), fill a Broker's Hall request (captives.md), or make it a thrall or win it over into a merc in its Training Pit conversion lesson (D-0428, D-1188, D-1244). Detail: [mercs.md](mercs.md).
 - **Reveal Unknowns** (meet, identify), several at once, instant in game time; put an identified Material on the Forge with its order and give it a Forger; the relic is made as the week resolves ([forge.md](forge.md), D-0304, D-0320, D-0427, D-0802).
-- **Market:** buy goods (D-1138). It sells nothing back (D-1103 points 1165, 1234, 1282): relics sell in the Relic menu, captives on the pens, Unknowns on the Unknowns screen (at their floor value). Goods, mercs and recruit Strangers never sell (D-0291, D-0300). Detail: [quests.md](quests.md).
+- **Market:** buy goods (D-1138): each tier the Market stands at, the goods the company has made, from the week after it first made them, and the basics from the start (D-1103 point 1294). It sells nothing back (D-1103 points 1165, 1234, 1282): relics sell in the Relic menu, captives on the pens, Unknowns on the Unknowns screen (at their floor value). Goods, mercs and recruit Strangers never sell (D-0291, D-0300). Detail: [quests.md](quests.md).
 - **Rooms and relics:** place relics in rooms, cells and buildings (D-0291, D-0299). Detail: [mercs.md](mercs.md).
 
 ### How the week resolves

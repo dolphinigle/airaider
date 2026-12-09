@@ -189,6 +189,7 @@ export type NoteKind = 'death' | 'left' | 'leveled' | 'held' | 'hurt' | 'rung' |
   | 'shortage' | 'runout' | 'request' | 'event' | 'season' | 'rare' // D-0629, D-0630
   | 'taste' | 'enjoy' // D-1103 point 1183: a need good served the first time; now and then, a good a merc uses
   | 'healed' // D-0642: an injury healed this week
+  | 'stall' // D-1103 point 1294: a good made the first time, on the Market's stall from next week
   | 'raised' | 'tie'; // D-1103 point 768: a building raised a tier (a new one is 'built'); a relationship notice
 /** D-0600: one of the week's notable things and who speaks of it: `why` in plain words, no numbers (the reason beside the bubble and the
  *  AI's `about`), its rank (higher first) and the stock line said with the AI off or until its reply lands. */
@@ -206,7 +207,7 @@ export interface TopicFact {
 }
 /** D-1184: what a report fact is about (the web draws each kind its own way; the text UI prints `text`). */
 export type FactKind = 'level' | 'held' | 'demoted' | 'skill' | 'rung' | 'box' | 'next' | 'quest' | 'found' | 'mvp' | 'hurt' | 'idle' | 'nothing' | 'patient'
-  | 'healed' | 'out' | 'unmet' | 'hunger' | 'runout' | 'swing' | 'joined' | 'left' | 'loan' | 'request' | 'bought' | 'notice' | 'built' | 'event' | 'season';
+  | 'healed' | 'out' | 'unmet' | 'hunger' | 'runout' | 'swing' | 'joined' | 'left' | 'loan' | 'request' | 'bought' | 'notice' | 'built' | 'event' | 'season' | 'stall'; // D-1103 point 1294: goods new at the Market next week
 /** D-1184: one chip of a fact: a picture (an icon, a good's or a skill's), a word, a number, or a change `from → to`. */
 export interface FactPart { icon?: string; good?: string; skill?: string; text?: string; n?: number | string; from?: number | string; to?: number | string; tone?: 'good' | 'bad' | 'warn' }
 /** D-0540: a unit's merc XP this week (weeklyXp's `got`: 0 with the bar full or frozen), its bar before and after and the next level's need. */

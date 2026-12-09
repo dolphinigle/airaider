@@ -149,6 +149,8 @@ export interface GoodAccess { mode: AccessMode; recruits: boolean }
 
 export interface BaseState {
   buildings: Record<string, BuildingState>; // built buildings by name
+  firstMade?: Record<string, number>; // D-1103 point 1294: the week each good was first made by the company's buildings (the stall sells it from the next)
+  newOnStall?: { good: string; unit: string }[]; // point 1294: the goods first made this week that sell from next week, a worker who made each
   tasted?: string[];       // D-1103 point 1183: the need goods the mercs ('m:<good>') and thralls ('t:<good>') have been served, ever
   tastes?: { good: string; unit: string; need: string }[]; // point 1183: the goods served the first time this week, a unit who got each
   servedNow?: Record<string, { good: string; need: string }[]>; // point 1183: this week's goods by unit (the rare remark on one)

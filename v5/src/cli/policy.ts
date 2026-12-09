@@ -2627,14 +2627,11 @@ function pushes(s: GameState, c: Candidate, goods: Set<string>): boolean {
 }
 /** The buildings that make what a goal lacks in goods (its cost materials or its seed). */
 /** A Market tier step toward the tier whose standing stock holds a wall good (gold can then buy what the hands make slowly). */
-/** D-1138: a Market node opens a wanted good on the stall: its family upgrade's goods, or for a tier step a locked family's goods of that tier. */
+/** D-1103 point 1294: a Market tier step opens a wanted good on the stall: one of that tier the company has made (the Market has no other node). */
 function marketTierServes(s: GameState, c: Candidate, goods: Set<string>): boolean {
   const n = treeOf(MARKET).find(x => x.id === c.node);
-  if (!n) return false;
-  const opens = (family: string, tier: number): boolean => !familyOpen(s, family, tier) && stallFamilies(s).some(f => f.family === family && f.tier === tier && f.goods.some(g => goods.has(g)));
-  if (n.kind === 'tier') return stallFamilies(s).some(f => f.tier === n.tier && opens(f.family, f.tier));
-  const f = stallFamilies(s).find(x => x.node === n.id);
-  return !!f && opens(f.family, f.tier);
+  if (!n || n.kind !== 'tier' || familyOpen(s, '', n.tier)) return false;
+  return stallFamilies(s).some(f => f.tier === n.tier && f.goods.some(g => goods.has(g)));
 }
 /** D-1138: the goods the auto-player would buy at the stall: the wall's, the rations it draws and makes none of, the food pinch's, the packs'. */
 function stallWants(s: GameState, wall: Set<string>): Set<string> {

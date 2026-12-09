@@ -1,37 +1,43 @@
 // engine/base/stall: the Market's stall (D-1138, FT-049; the designer, D-1103 point 585: "no longer has purchasing limit, can buy as many
-// as you want and no goods restriction: each upgrade unlocks more goods to buy, now that markets can only be used to purchase goods").
-// The stall sells goods only, in any amount, at a good's stall price: its value x its tier's P.quest.goodsMarkup (D-1025), food x
-// P.calendar.winterFoodMult in a halt week (D-0426). What it sells is the goods of its open families (base/tree.ts STALL_FAMILIES): building
-// the Market opens T1 Food and Drink and T1 Materials; each other family's tier opens with its upgrade on the Market's research tree
-// ("Stall: Cloth and Remedies, T1"), bought at that tier like any node. Nothing here draws from s.rng: the stall is read from the state.
+// as you want and no goods restriction"). The stall sells goods only, in any amount, at a good's stall price: its value x its tier's
+// P.quest.goodsMarkup (D-1025), food x P.calendar.winterFoodMult in a halt week (D-0426). D-1103 point 1294 (the designer: "market has no
+// upgrades except for direct tier upgrades", "each tier unlocks new tier of goods, but they are not buyable at first (except for the
+// intiital basic needs, e..g, water/wood/vegetables)", "each material / goods is unlocked the week after the first time you produce those
+// mats", only what the company's own buildings make): a goods tier opens with the Market's own tier (built: T1; its tier steps: T2-T4), and
+// a good of an open tier sells from the week after the company first made it, the opening's basics (STALL_BASICS) from the start. Goods
+// stay grouped by family (base/tree.ts STALL_FAMILIES) for the screens. Nothing here draws from s.rng: the stall is read from the state.
 // Choice ids (the market screen): w<n> buys one unit of the n-th open good; any amount is the `buyGoods` command (outside the choices,
 // as a make-until target: the web's amount box, the text UI's `buy <good> <n>`).
 
-import type { GameEvent, GameState } from '../types';
+import type { GameEvent, GameState, WorkLine } from '../types';
 import { GOODS } from '../data';
 import { marketMult } from '../calendar';
 import { marketClosed } from '../events/read';
 import { tally } from '../util';
-import { activeNodes, materialUnits, prestigeCovers, prestigeFree } from './rules';
-import { MARKET, STALL_FAMILIES, STALL_NODE, familyGoods, goodFamily, goodValue, stallFree, stallGold, stallLabel, type Cost } from './tree';
+import { RATION_GOOD } from '../stock';
+import { materialUnits, prestigeCovers, prestigeFree } from './rules';
+import { MARKET, STALL_FAMILIES, familyGoods, goodFamily, goodValue, stallGold, type Cost } from './tree';
 
-/** One family's goods of one tier on the stall: open or not, and the upgrade that opens it (null: it comes with the Market). */
-export interface StallFamilyView { family: string; icon: string; tier: number; goods: string[]; open: boolean; node: string | null; label: string | null }
+/** Point 1294: the goods on the stall from the start (the designer's "intiital basic needs, e..g, water/wood/vegetables"): the basic
+ *  needs' rations and wood. */
+export const STALL_BASICS: readonly string[] = [...new Set([...Object.values(RATION_GOOD), 'wood'])];
+/** A goods tier is open: the Market stands at that tier or higher. */
+export const tierOpen = (s: GameState, tier: number): boolean => (s.base.buildings[MARKET]?.tier ?? 0) >= tier;
+/** A good is ready for the stall: a basic, or first made by the company's buildings in a week before this one. */
+export const stallReady = (s: GameState, good: string): boolean => STALL_BASICS.includes(good) || (s.base.firstMade?.[good] ?? Infinity) < s.week;
 
-/** A family tier is open: the Market stands and it came with it, or its upgrade is bought and lit (a dark tier step's upgrades are off). */
-export function familyOpen(s: GameState, family: string, tier: number): boolean {
-  const b = s.base.buildings[MARKET];
-  if (!b) return false;
-  return stallFree(family, tier) || (activeNodes(s, b)[STALL_NODE(family, tier)] ?? 0) > 0;
-}
+/** One family's goods of one tier on the stall: `open` its tier (the Market's), `goods` those on sale now, `later` those not made yet. */
+export interface StallFamilyView { family: string; icon: string; tier: number; goods: string[]; later: string[]; open: boolean; label: string | null } // label: what opens a shut tier
+
+/** A family tier is open: the Market stands at that tier (point 1294: every family alike). */
+export const familyOpen = (s: GameState, _family: string, tier: number): boolean => tierOpen(s, tier);
 /** Every family tier that has goods, in family then tier order, for both UIs' stall lists. */
 export function stallFamilies(s: GameState): StallFamilyView[] {
   const out: StallFamilyView[] = [];
   for (const f of STALL_FAMILIES) for (let t = 1; t <= 4; t++) {
-    const goods = familyGoods(f.name, t);
-    if (!goods.length) continue;
-    const free = stallFree(f.name, t);
-    out.push({ family: f.name, icon: f.icon, tier: t, goods, open: familyOpen(s, f.name, t), node: free ? null : STALL_NODE(f.name, t), label: free ? null : stallLabel(f.name, t) });
+    const all = familyGoods(f.name, t);
+    if (!all.length) continue;
+    out.push({ family: f.name, icon: f.icon, tier: t, goods: all.filter(g => stallReady(s, g)), later: all.filter(g => !stallReady(s, g)), open: tierOpen(s, t), label: tierOpen(s, t) ? null : t === 1 ? 'build the Market' : `the Market's tier ${t}` });
   }
   return out;
 }
@@ -41,8 +47,8 @@ export const stallSelling = (s: GameState): boolean => !!s.base.buildings[MARKET
 export const stallGoods = (s: GameState): string[] => (stallSelling(s) ? stallFamilies(s).filter(f => f.open).flatMap(f => f.goods) : []);
 /** A good is on the stall now. */
 export const onStall = (s: GameState, good: string): boolean => {
-  const f = goodFamily(good), t = GOODS[good]?.tier;
-  return !!f && !!t && stallSelling(s) && familyOpen(s, f, t);
+  const t = GOODS[good]?.tier;
+  return !!goodFamily(good) && !!t && stallSelling(s) && tierOpen(s, t) && stallReady(s, good);
 };
 /** One unit's stall price now, in gold (fractional): the tier's markup, the winter's x2 on food in a halt week. */
 export const stallUnit = (s: GameState, good: string): number => stallGold(good) * marketMult(s, good);
@@ -52,7 +58,7 @@ export const stallCost = (s: GameState, good: string, qty: number): number => Ma
 export function buyWhy(s: GameState, good: string, qty: number): string | null {
   if (!s.base.buildings[MARKET]) return 'no Market built';
   if (marketClosed(s)) return 'the Market is closed this week';
-  if (!onStall(s, good)) return goodFamily(good) ? `${good} is not on the stall yet (${stallLabel(goodFamily(good)!, GOODS[good]?.tier ?? 1)})` : `the stall never sells ${good}`;
+  if (!onStall(s, good)) return !goodFamily(good) ? `the stall never sells ${good}` : !tierOpen(s, GOODS[good]?.tier ?? 1) ? `${good} is a tier ${GOODS[good]?.tier} good: the Market's tier ${GOODS[good]?.tier} opens it` : `${good} sells from the week after the company first makes it`;
   if (!Number.isInteger(qty) || qty < 1) return 'buy a whole number of units, 1 or more';
   if (s.gold < 0) return 'in debt';
   if (s.gold < stallCost(s, good, qty)) return 'not enough gold';
@@ -105,4 +111,20 @@ export const topUpGoodsText = (t: StallTopUp): string => {
 export function buyTopUp(s: GameState, t: StallTopUp, forWhat: string, ev: GameEvent[]): void {
   for (const x of t.goods) { s.gold -= x.gold; s.stock[x.good] = (s.stock[x.good] ?? 0) + x.units; tally(s, 'buy'); }
   ev.push({ t: 'market', text: `Bought ${topUpGoodsText(t)} at the stall (${t.gold} g) for ${forWhat}.` });
+}
+
+/**
+ * Point 1294: after the week's home work, each good made for the first time is recorded (its week), so it sells from the next week; the
+ * ones that will then be on sale (an open tier, a family, not a basic) are this week's news (`newOnStall`, a worker who made each: the
+ * report's line and its comment, week/topics.ts and notes.ts). A save from before the record counts its first week without news.
+ */
+export function recordFirstMade(s: GameState, work: WorkLine[]): void {
+  const fresh = s.base.firstMade === undefined, fm = (s.base.firstMade ??= {});
+  s.base.newOnStall = [];
+  for (const [g, f] of Object.entries(s.base.flows)) {
+    if (!(f.made > 1e-9) || fm[g] != null) continue;
+    fm[g] = s.week;
+    if (fresh || STALL_BASICS.includes(g) || !goodFamily(g) || !tierOpen(s, GOODS[g]?.tier ?? 9)) continue;
+    s.base.newOnStall.push({ good: g, unit: work.find(w => (w.made[g] ?? 0) > 1e-9)?.unit ?? '' });
+  }
 }

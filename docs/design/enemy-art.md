@@ -8,6 +8,7 @@ The build handover for the enemy images on the v76 setup (D-1222). It covers wha
 - **Tested:** E-0431 ran three rounds of four sheets on the template. The setup below is the one that passed: round 3 drew 40 of 40 frames clear, with no painted effects and every corpse inside its cell.
 - **Done (E-0433, D-1223):** the 208 normal sheets of the 13 new types drawn on Batch ($3.13, no refusals), cut on the v76 layout (canvases 960 / 1,600, body on x 480) and wired into `foe-arch.json`; the engine's 36 types built. Open: section 7.
 - **Not drawn yet:** boss art, the first 22 types' redraw and the 13 new types' LOCATIONs. Decided (D-1228): drawn on Codex, section 0.
+- **Designer redraws (do first when Codex is back):** `zombies--shooter--boss`, The Plague Fountain (D-1103 point 1295, the designer: "the shooter zombie boss looks disgusting, the mouth thing looks wrong, pls reraw (the one with large chin)"). Its throat-sac and well-mouth drew as a huge chin; E-0432's table and poses for it are rewritten (puffed cheeks, pressed lips, an ordinary jaw). Redraw its splash and sheet from the new row, replacing `img/units/foes/arch/zombies--shooter--boss*`.
 
 ## 0. Start here: the Codex run (D-1228, 2026-12-02)
 

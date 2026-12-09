@@ -11,7 +11,7 @@
 import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportSkillXp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { weekNotes } from './notes';
 import { weekTopics } from './topics';
-import { TRAINING, overWork, holdOrder, relicMenuOpen, terrorOpen, consumeNeeds, taughtStudents, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, endFinishedLessons, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
+import { TRAINING, recordFirstMade, overWork, holdOrder, relicMenuOpen, terrorOpen, consumeNeeds, taughtStudents, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, endFinishedLessons, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
 import { seedNextMorale } from '../base/training';
 import { PENS, PIT, supported, convertWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, skillBar, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, NEEDS, type LeaveNeed } from '../data';
@@ -332,6 +332,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const gone = [...away, ...loanedOut(s).filter(u => !away.includes(u))]; // the squad and the mercs on loan (D-0405): their Job slots idle
   liftDims(s, gone);                              // 3a. a restaffed shortfall lifts its dims (prestige.md Open details)
   const work: WorkLine[] = runHomeWork(s, away, ev, away.length ? s.quest.run?.upkeep : undefined); // 3. home work; D-0993: the pack's upkeep drawn first (D-0302, D-0320; runHomeWork adds the loans itself)
+  recordFirstMade(s, work);                       // 3'. D-1103 point 1294: a good made the first time sells at the Market from next week
   const ev3c = ev.length, combineLines = combineWeek(s, ev); // 3c'. D-0968: the Warehouse's combinator (its own dice stream)
   const combined = ev.slice(ev3c).find((e): e is Extract<GameEvent, { t: 'combined' }> => e.t === 'combined');
   const lessons0 = [...(s.base.lessons ?? [])];

@@ -6,7 +6,7 @@ import { describe, expect, it } from 'vitest';
 import { choices, newGame, step } from '../src/engine';
 import type { Choice, GameState } from '../src/engine/types';
 import { BUILDING_NAMES } from '../src/engine/data';
-import { STALL_NODE, buildCost, stallGoods, makeBuilding, materialUnits, nodeCost, stallTopUp, stallUnit, treeOf } from '../src/engine/base';
+import { STALL_BASICS, buildCost, stallGoods, makeBuilding, materialUnits, nodeCost, stallTopUp, stallUnit, treeOf } from '../src/engine/base';
 import { buildId, buyId, topUpFor } from '../src/engine/base/actions';
 
 const T2 = treeOf('Work Yard').find(n => n.id === 't2')!;
@@ -15,6 +15,7 @@ function base(market: boolean): GameState {
   const s = newGame({ seed: 3 });
   s.base.buildings.Library = makeBuilding('Library');
   if (market) s.base.buildings.Market = makeBuilding('Market');
+  s.base.firstMade = { stone: 0, clay: 0 }; // D-1103 point 1294: the stall sells what the company has made (the opening's quarry)
   s.base.prestige.held = 20;
   s.phase = 'plan'; s.screen = { name: 'research', id: 'Work Yard', from: 'base' }; s.gold = 1000; // D-1192: the Work Yard's own upgrade screen
   s.stock.stone = 0; s.stock.wood = 50; s.stock.clay = 50; // D-1165: the T2 step is T1.5, the Yard line's clay + stone
@@ -40,15 +41,16 @@ describe('D-1157: buy and upgrade, offered', () => {
     p.base.prestige.held = 0;
     expect(topUpFor(p, 'Work Yard', 't2')).toBeNull();
   });
-  it('only when every missing good is on an open shelf: linen waits on the Cloth and Remedies upgrade', () => {
-    const s = base(true), c = { prestige: 0, gold: 10, wp: 4, materials: ['stone', 'linen'], seed: null, tier: 1 };
-    s.stock.linen = 0;
+  it('only when every missing good is on an open shelf: a good never made waits (D-1103 point 1294)', () => {
+    const g = 'flax', c = { prestige: 0, gold: 10, wp: 4, materials: ['stone', g], tier: 1 }, s = base(true);
+    expect(STALL_BASICS).not.toContain(g);
+    s.stock[g] = 0;
     expect(stallTopUp(s, c)).toBeNull();
-    s.stock.linen = 99;
-    expect(stallTopUp(s, c)?.goods.map(x => x.good)).toEqual(['stone']); // linen in stock: only the stone is bought
-    s.stock.linen = 0;
-    s.base.buildings.Market!.nodes[STALL_NODE('Cloth and Remedies', 1)] = 1;
-    expect(stallTopUp(s, c)?.goods.map(x => x.good).sort()).toEqual(['linen', 'stone']);
+    s.stock[g] = 99;
+    expect(stallTopUp(s, c)?.goods.map(x => x.good)).toEqual(['stone']); // in stock: only the stone is bought
+    s.stock[g] = 0;
+    s.base.firstMade![g] = 0; // made in an earlier week
+    expect(stallTopUp(s, c)?.goods.map(x => x.good).sort()).toEqual([g, 'stone'].sort());
   });
   it('only when the gold covers the cost\'s gold and the stall\'s price on top', () => {
     const s = base(true), cost = nodeCost('Work Yard', T2, 0), t = topUpFor(s, 'Work Yard', 't2')!.topUp;

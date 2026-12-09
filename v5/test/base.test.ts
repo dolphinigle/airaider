@@ -945,6 +945,7 @@ describe('D-0800: one value for every price, the cheapest recipe, toggles charge
     for (const b of Object.values(s.base.buildings)) b.tier = 4; // every tier's goods on the stall
     const m = s.base.buildings.Market!; // D-1138: every family's upgrade bought
     for (const n of treeOf('Market')) m.nodes[n.id] = 1;
+    m.tier = 4; s.base.firstMade = Object.fromEntries(Object.keys(GOODS).map(g => [g, 0])); // D-1103 point 1294: every tier open, every good made before
     const seen = new Set<string>();
     for (const g of stallGoods(s)) if (!FOOD_GOODS.has(g)) {
       seen.add(g);

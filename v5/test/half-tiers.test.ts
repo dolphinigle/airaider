@@ -18,7 +18,6 @@ describe('D-1165: the half-tier classification', () => {
     expect(half('Work Yard', 'yield:bricks')).toBe('T2');
     expect(half('Dormitory', 'room')).toBe('T1');
     expect(half('War Room', 'special:Medium quests')).toBe('T2');
-    expect(half('Market', treeOf('Market').find(n => n.id.startsWith('special:Stall:') && n.tier === 2)!.id)).toBe('T2');
     expect(half('Farm', 't2')).toBe('T1.5');
     expect(half('Farm', 't3')).toBe('T2.5');
     expect(half('Farm', 'special:T5')).toBe('T4.5');

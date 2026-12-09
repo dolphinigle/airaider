@@ -455,16 +455,16 @@
   "gender": "none",
   "height_cm": 265,
   "build": "hulking",
-  "body": "a huge swollen dead body, a vast throat-sac hanging to the chest, the belly and flanks hung with rot-sacs, thick stubby legs",
-  "face": "a wide head with a mouth like a well, a slack jaw, white eyes half sunk in swollen flesh",
-  "expression": "a vast, gurgling menace",
+  "body": "a huge bloated dead body, a round swollen belly, the flanks hung with small rot-sacs, thick stubby legs, a short thick neck",
+  "face": "a broad round head with puffed-out cheeks and tight-pressed grey lips, a small ordinary jaw, white eyes half sunk in swollen flesh",
+  "expression": "a sullen, bloated menace",
   "archetype_family": "devourer",
   "twist": "drank from the plague well until it was the plague well",
   "personality": "rears back and spits gob after gob in quick volleys across the field",
   "clothing_family": "worn",
   "clothes": "a mouldering brown sackcloth smock belted with well rope, bare feet",
-  "details": "a rusted well bucket chained to its belt, mould down the throat-sac",
-  "gear": "its own vast throat-sac and wide mouth, spitting volleys",
+  "details": "a rusted well bucket chained to its belt, mould spots down the belly",
+  "gear": "its own puffed cheeks, spitting gobs of green bile in quick volleys",
   "item": "natural (mouth) · spits from the mouth",
   "colors": [
    [
@@ -480,10 +480,11 @@
     "#8a7a5a"
    ]
   ],
-  "look": "A terrifying, huge plague bloat with a vast throat-sac",
+  "look": "A terrifying, huge bloated plague zombie with puffed cheeks",
   "tone": "fearsome",
-  "signature": "a vast throat-sac that refills between volleys",
-  "change": ""
+  "signature": "cheeks that swell between volleys",
+  "change": "",
+  "redraw": "D-1103 point 1295: the designer, \"the shooter zombie boss looks disgusting, the mouth thing looks wrong, pls reraw (the one with large chin)\": the throat-sac and the well-mouth (read as a huge chin) are gone"
  },
  {
   "type": "Zombies",

@@ -24,7 +24,7 @@ import { needName } from '../data/content';
 const NOTE_RANK: Record<NoteKind, number> = {
   death: 100, left: 95, leveled: 90, rare: 88, demoted: 86, held: 85, hurt: 80, built: 78, rung: 75, healed: 72, ticket: 70, rich: 65, event: 62, skill: 60, win: 55, loss: 55,
   request: 54, newcomer: 50, raised: 45, shortage: 42, runout: 41, hungry: 40, sank: 36, cheered: 35, tie: 30, season: 21, lesson: 20, loan: 18, patient: 16,
-  taste: 63, enjoy: 52, // D-1103 point 1183: a new need good above the week's event (else it never got a speaker); a good enjoyed (dealt P.ai.enjoyShare of the weeks) above a newcomer
+  taste: 63, enjoy: 52, stall: 58, // D-1103 point 1294: a good new at the Market, just under a skill up // D-1103 point 1183: a new need good above the week's event (else it never got a speaker); a good enjoyed (dealt P.ai.enjoyShare of the weeks) above a newcomer
   idle: 12, work: 10, // D-0629, D-0630: shortage, runout, request, event, season (just above the plain weeks), rare; D-1103 point 768: a new
   // building with the big news (was 45, raised's now); point 769: a relationship notice low (tie)
 };
@@ -38,7 +38,7 @@ export const TOPIC_OF: Record<NoteKind, ReportTopic> = {
   idle: 'work', patient: 'work', healed: 'work',
   hungry: 'needs', shortage: 'needs', runout: 'needs', cheered: 'needs', sank: 'needs', taste: 'needs', enjoy: 'needs',
   newcomer: 'company', left: 'company', loan: 'company', request: 'company', tie: 'company', raised: 'base',
-  built: 'base', event: 'base', season: 'base', work: 'base', lesson: 'base',
+  built: 'base', stall: 'base', event: 'base', season: 'base', work: 'base', lesson: 'base',
 };
 const OUTCOME: Record<string, string> = { win: 'won', retreat: 'pulled back from', wipe: 'barely lived through', failed: 'failed' };
 // E-0218 G (the designer: "dont mention "ticket" on dialogues etc."): a find in the player's words; the relic as the Unknowns screen names it
@@ -150,6 +150,8 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
   }
   // D-1103 point 1183: a need good served the first time, by a unit who got it (a merc's need good, a thrall's dread good); and now and then
   // (P.ai.enjoyShare of the weeks, by hash) a merc of a good it used this week
+  // D-1103 point 1294: a good made the first time, by a unit who made it (merc or thrall): the Market sells it from next week
+  for (const x of s.base.newOnStall ?? []) if (findUnit(s, x.unit)) raw.push({ kind: 'stall', why: `made ${x.good} for the first time: the Market sells it from next week`, who: [x.unit] });
   for (const t of s.base.tastes ?? []) if (findUnit(s, t.unit)) raw.push({ kind: 'taste', why: `started getting ${t.good} (${needName(t.need)}) for the first time`, who: [t.unit] });
   if (hash(`${s.seed}:${r.week}:enjoy`) % 1000 < P.ai.enjoyShare * 1000) {
     const got = order(Object.keys(s.base.servedNow ?? {}).filter(id => findMerc(s, id) && !findMerc(s, id)!.thrall));

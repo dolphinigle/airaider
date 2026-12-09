@@ -321,6 +321,7 @@ const REPORT_LINES: Record<NoteKind, readonly string[]> = {
   request: ['Job done for the client.', 'They paid on time, at least.', "That's the order filled.", "Good. That one's off the list.", 'Another customer happy.'],
   event: ['What a week that was.', 'Did you hear what happened?', 'Strange week, this one.', 'Well, that was something.', 'Everyone was talking about it.'],
   season: ["The season's turning.", "Weather's changing again.", 'New season already?', 'Time goes fast here.', 'Feels different out there.'],
+  stall: ['First batch done. Not bad.', 'Made something new this week.', 'The Market can sell that now.', 'Took a few tries, but it works.', 'Now we know how to make it.'], // D-1103 point 1294
   taste: ['Something new this week. Nice.', "Now that's a change.", 'Where did this come from?', 'I could get used to this.', 'Finally, something different.'], // D-1103 point 1183
   enjoy: ['Little things make the week.', 'That was nice.', 'I needed that.', 'Small comforts.', 'Good stuff, this.'],
   rare: ['Did you see the new one?', 'That one looks special.', 'We got lucky there.', "Now that's a find.", "I've got a good feeling about that one."],

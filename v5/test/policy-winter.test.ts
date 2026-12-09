@@ -6,7 +6,7 @@
 import { describe, expect, it } from 'vitest';
 import { P, awayIds, choices, isHalt, newGame, step } from '../src/engine';
 import { autoPick, stallLot } from '../src/cli/policy';
-import { STALL_NODE, makeBuilding, stallCost } from '../src/engine/base';
+import { makeBuilding, stallCost } from '../src/engine/base';
 
 describe('D-0426: the auto-player survives the first winter', () => {
   for (const seeds of [[1, 2, 3], [4, 5, 6]]) {
@@ -138,8 +138,7 @@ describe('D-0458 review, D-0546: the Hygiene and Clothing rations are bought, bu
     let s = newGame({ seed: 1 });
     s.screen = { name: 'base' }; s.gold = 40; s.stock.linen = 0; // gold for the ration's two reserves, short of a pile (spare gold buys goods anyway)
     if (laundry) s.base.buildings.Laundry = makeBuilding('Laundry');
-    s.base.buildings.Market = makeBuilding('Market'); // D-1138: linen is T1 Cloth and Remedies: its upgrade is bought (was a linen ware)
-    s.base.buildings.Market.nodes[STALL_NODE('Cloth and Remedies', 1)] = 1;
+    s.base.buildings.Market = makeBuilding('Market'); // D-1103 point 1294: linen is a basic (a ration): on the stall from the start
     s.gold += stallCost(s, 'linen', stallLot(s)) - 1; // the linen lot's real price in place of the old ware's 1
     for (let i = 0; i < 120; i++) {
       const c = autoPick(s, choices(s));

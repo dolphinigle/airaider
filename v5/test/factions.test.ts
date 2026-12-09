@@ -5,7 +5,7 @@
 import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, step } from '../src/engine';
 import type { GameState, LaneReward } from '../src/engine/types';
-import { makeBuilding, nodeState, treeOf, KIN_NODE } from '../src/engine/base';
+import { makeBuilding, nodeState, treeOf, KIN_NODE, STALL_BASICS } from '../src/engine/base';
 import { buildingModParts, activeNodes } from '../src/engine/base/rules';
 import { goodValue } from '../src/engine/base/tree';
 import { tileYield } from '../src/engine/base/tiles';
@@ -252,13 +252,13 @@ describe('a merc\'s origin (point 425) and the Market without a Trader (point 35
     expect(Math.abs(none / 1000 - P.factions.factionless)).toBeLessThan(0.04);
   });
   // D-1138 (FT-049) replaces "its tier + 1 is the top tier of its goods": building it opens T1 Food and Drink and T1 Materials, upgrades the rest
-  it('the Market has no Job and no toggles; built, it sells the T1 goods of Food and Drink and of Materials', () => {
+  it('the Market has no Job and no toggles; built, it sells the basics (D-1103 point 1294)', () => {
     const s = newGame({ seed: 9 });
     s.base.buildings.Market = makeBuilding('Market');
     expect(s.base.buildings.Market.jobs).toEqual([]);
     expect(treeOf('Market').some(n => n.kind === 'toggle')).toBe(false);
     const gs = stallGoods(s);
-    expect(gs.every(g => GOODS[g]!.tier === 1 && ['Food and Drink', 'Materials'].includes(goodFamily(g)!))).toBe(true);
+    expect(gs.every(g => GOODS[g]!.tier === 1 && STALL_BASICS.includes(g))).toBe(true);
     expect(gs).toContain('wood');
   });
 });

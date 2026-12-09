@@ -2,7 +2,7 @@
 
 import type { Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
-import { P, boardMix, mediumOpen, mixText, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardBudget, rewardText, rareDrops, starText, targetingOpen, ticketShown, stallFamilies, stallGoods, stallUnit, stockView, placeTier, marketClosed, marketClosing, isHalt, projectDims, placeBonus, holderOf, takeOffPreview, traitWants, homecoming, homeCardText, recapText, squadPower, targetPower, worldView, lockedPlaces, weeksLeft, eliteLine, questRoute, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, BATTLE_ITEM, modChips, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
+import { P, boardMix, mediumOpen, mixText, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardBudget, rewardText, rareDrops, starText, targetingOpen, ticketShown, stallFamilies, stallGoods, stallUnit, onStall, buyWhy, stockView, placeTier, marketClosed, marketClosing, isHalt, projectDims, placeBonus, holderOf, takeOffPreview, traitWants, homecoming, homeCardText, recapText, squadPower, targetPower, worldView, lockedPlaces, weeksLeft, eliteLine, questRoute, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, BATTLE_ITEM, modChips, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
 import { mercLine, skillXpLines, unitName, type Render } from './common';
 import { foeText, makeFoes, HAZARD_WORD, hazardText, placeText, roomName, atHome, HOME_LINE, HOME_BACK } from '../../engine/index';
 import { threatLine } from '../../engine/events';
@@ -178,13 +178,14 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     if (isHalt(s)) out.push(`Winter: food costs x${P.calendar.winterFoodMult} this week (no food is gathered).`);
     // D-1103 point 978 (the GUI's Running short): the goods this week uses that run out within P.food.lowWeeks, first, with a week's use
     const short = stockView(s).goods.filter(g => g.low && g.net < -1e-9);
-    if (short.length) out.push(`RUNNING SHORT (out within ${P.food.lowWeeks} weeks): ${short.map(g => { const wk = Math.max(1, Math.ceil(-g.net)), f = stallFamilies(s).find(x => x.goods.includes(g.good)); const cover = Math.max(0, Math.ceil(g.used - g.stock - 1e-9)), n = cover || wk; // D-1103 point 1065: OUT / SHORTAGE apart; buy to cover the shortage
-      return `${g.good} have ${Math.round(g.stock * 10) / 10}, use ${Math.round(-g.net * 10) / 10}/wk, ${g.stock <= 1e-9 ? 'OUT' : g.notEnough ? 'SHORTAGE' : `${g.weeks} wk left`}${b && f?.open && !marketClosed(s) ? ` (buy ${g.good} ${n} = ${cover ? 'covers this week' : 'a week'}, ${Math.round(n * stallUnit(s, g.good))}g)` : f?.label ? ` (not sold yet: ${f.label})` : ''}`; }).join(' · ')}`);
+    if (short.length) out.push(`RUNNING SHORT (out within ${P.food.lowWeeks} weeks): ${short.map(g => { const wk = Math.max(1, Math.ceil(-g.net)), onSale = onStall(s, g.good); const cover = Math.max(0, Math.ceil(g.used - g.stock - 1e-9)), n = cover || wk; // D-1103 point 1065: OUT / SHORTAGE apart; buy to cover the shortage
+      return `${g.good} have ${Math.round(g.stock * 10) / 10}, use ${Math.round(-g.net * 10) / 10}/wk, ${g.stock <= 1e-9 ? 'OUT' : g.notEnough ? 'SHORTAGE' : `${g.weeks} wk left`}${b && onSale ? ` (buy ${g.good} ${n} = ${cover ? 'covers this week' : 'a week'}, ${Math.round(n * stallUnit(s, g.good))}g)` : b && !marketClosed(s) ? ` (not sold: ${buyWhy(s, g.good, 1)})` : ''}`; }).join(' · ')}`);
     if (b) {
       const open = stallGoods(s);
       for (const f of stallFamilies(s)) {
-        if (!f.open) { out.push(`  LOCKED ${f.family} T${f.tier}: ${f.goods.join(', ')} · opens with the upgrade "${f.label}" (Research)`); continue; }
-        out.push(`  ${f.family} T${f.tier}: ${f.goods.map(g => `w${open.indexOf(g) + 1} ${g} ${Math.round(stallUnit(s, g) * 100) / 100}g (have ${Math.round((s.stock[g] ?? 0) * 10) / 10})`).join(' · ')}`);
+        if (!f.open) { out.push(`  LOCKED ${f.family} T${f.tier}: ${[...f.goods, ...f.later].join(', ')} · opens with ${f.label}, then each good the week after your buildings first make it`); continue; }
+        if (f.goods.length) out.push(`  ${f.family} T${f.tier}: ${f.goods.map(g => `w${open.indexOf(g) + 1} ${g} ${Math.round(stallUnit(s, g) * 100) / 100}g (have ${Math.round((s.stock[g] ?? 0) * 10) / 10})`).join(' · ')}`);
+        if (f.later.length) out.push(`  ${f.family} T${f.tier}, not made yet (each sells the week after your buildings first make it): ${f.later.join(', ')}`); // D-1103 point 1294
       }
     }
     // D-0292, D-1179: a held relic's sale takes it off its unit; its projected effect is shown before the sale, as the GUI's confirm does

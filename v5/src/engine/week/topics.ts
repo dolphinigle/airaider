@@ -151,6 +151,10 @@ export function weekTopics(s: GameState, r: WeekReport, away: string[], evs: Gam
 
   // Around the base: what was built, the week's event, the season's turn
   for (const b of s.raised ?? []) add('base', { icon: '🔨', tone: 'good', text: `The ${b.building} was ${b.built ? 'built' : 'raised a tier'}.`, kind: 'built', building: b.building, short: b.built ? 'built' : 'raised' });
+  // D-1103 point 1294 (the designer: "unlocking a new goods in market should be notified in end of week screen btw. mercs and thralls can
+  // comment on it"): the goods first made this week, on the stall from next week
+  const fresh = s.base.newOnStall ?? [];
+  if (fresh.length) add('base', { icon: '🏪', tone: 'good', text: `New at the Market from next week: ${fresh.map(x => x.good).join(', ')} (first made this week).`, kind: 'stall', short: 'new at the Market', parts: fresh.map(x => ({ good: x.good, text: x.good })) });
   const ev0 = activeDefs(s)[0];
   if (ev0) add('base', { icon: '📣', text: `This week's event: ${ev0.title}. ${ev0.flavor}`, kind: 'event', short: ev0.title, more: ev0.flavor });
   const se = seasonAt(s, r.week);
