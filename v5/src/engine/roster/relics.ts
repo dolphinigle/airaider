@@ -5,7 +5,7 @@
 //
 // Hook contract as in index.ts: commands get the state step() cloned; randomness only from s.rng (an orb's use: its own dice).
 
-import { P } from '../params';
+import { P, terrorScale } from '../params';
 import { float, pick, weighted, type RngState } from '../rng';
 import { HALF_STARS, RELIC_MOD, RELIC_MODS, RELIC_TYPES, isWorkSkill, type Attr, type RelicModDef, type SkillName } from '../data';
 import type { GameState, Merc, Relic, RelicMod, TicketKind, WornEffect } from '../types';
@@ -134,7 +134,7 @@ export function relicEffect(r: Pick<Relic, 'id' | 'mods'>, u: Merc, e = 1): Worn
       case 'building': (out.work ??= {})[d.building!] = (out.work?.[d.building!] ?? 0) + x * z.building; break;
       case 'damage': out.damage = (out.damage ?? 0) + x * z.damage; break;
       case 'hp': out.hp = (out.hp ?? 0) + x * z.hp; break;
-      case 'morale': out.morale = (out.morale ?? 0) + x * (u.thrall ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint); break;
+      case 'morale': out.morale = (out.morale ?? 0) + x * (u.thrall ? P.morale.cellRelicPerPoint * terrorScale() : P.morale.roomRelicPerPoint) /* D-1103 point 1328 */; break;
       case 'thrifty': out.thrifty = Math.min(0.9, (out.thrifty ?? 0) + x * z.thrifty); break;
     }
   }

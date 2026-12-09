@@ -1417,3 +1417,14 @@ export function levelValue(level: number, key: 'foeHp' | 'foeDps' | 'mercHp' | '
   const a = t[i - 1]![key], b = (t[i] ?? t[i - 1]!)[key];
   return a + (b - a) * f;
 }
+
+/**
+ * D-1103 point 1328 (the designer: "i think you want to SCALE terror so it matched morale. just add a multiplier of 1/(the ratio). it
+ * should auto adjust depending on the ratio. this is so player has easier way to track without needing to mental math"): every Terror
+ * figure (dread goods, the Morale staff's service, a held relic, the level table) is shown on Morale's scale, x 1 / the thrall share
+ * (P.morale.thrallWeight, derived by point 1269), so a thrall's Terror for a level reads about as a merc's Morale for it. The paper's
+ * terrorForLevel and dreadLevelWp stay in raw units; the scale is read live, so a re-derived share moves it.
+ */
+export const terrorScale = (): number => 1 / P.morale.thrallWeight;
+/** Terror to reach each level on Morale's scale (P.morale.terrorForLevel x terrorScale), to two decimals. */
+export const terrorTable = (): number[] => P.morale.terrorForLevel.map(x => Math.round(x * terrorScale() * 100) / 100);

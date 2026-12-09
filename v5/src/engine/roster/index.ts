@@ -11,7 +11,7 @@
 // best skill star, display and flavor only (D-0464 item 2): no rule reads it (unitStar).
 
 import { editEpithet, recordSkillMilestone } from '../names/epithets';
-import { P, levelRow, workW } from '../params';
+import { P, levelRow, terrorTable, workW } from '../params';
 import { chance, float, int, pick, seedRng, shuffle, weighted, type RngState } from '../rng';
 import {
   ABILITY_MODS, ALL_SKILLS, BATTLE_ITEMS, ATTRS, BACKGROUNDS, BACKGROUND_STYLES, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, ELEMENTS, FIGHT_STYLES, GENDERS, styleFits, GOODS, JOBS, LEDGER,
@@ -197,7 +197,7 @@ export const supported = (m: Merc, own: number = m.moraleLevel): number => Math.
 /** D-0298: the Morale (Terror) Lv `level` needs now: the table's figure (Infinity past the table). */
 export const moraleNeed = (m: Merc, level: number): number => { const t = levelTable(m); return level >= P.roster.topLevel ? Infinity : t[Math.min(level, t.length - 1)] ?? Infinity; }; // point 1319: past the table, its last row
 /** D-1060: a thrall's Terror reads its own table (derived from a thrall's upkeep, as Morale's is from a merc's); a merc's Morale P.morale.forLevel. */
-export const levelTable = (m: Pick<Merc, 'thrall'>): number[] => (m.thrall ? P.morale.terrorForLevel ?? P.morale.forLevel : P.morale.forLevel);
+export const levelTable = (m: Pick<Merc, 'thrall'>): number[] => (m.thrall ? terrorTable() : P.morale.forLevel); // D-1103 point 1328: on Morale's scale
 /** D-0390: the highest level a unit's Morale (a thrall's Terror) supports now, from its score, through `supported`. */
 export function supportLevel(m: Merc): number {
   let lv = 1;

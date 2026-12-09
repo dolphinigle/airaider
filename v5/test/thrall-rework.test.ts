@@ -181,7 +181,7 @@ describe('D-1063, D-1179: a thrall\'s relic mirrors a merc\'s, Terror for Morale
     const r: Relic = { id: 'r1', name: 'Old Chain', type: 'Metalwork', star: 2, value: 0, mods: [{ mod: 'morale', star: 2 }], holder: t!.id, given: 0, text: '' };
     s.roster.relics.push(r);
     syncWorn(s);
-    expect(relicMorale(s, t!)).toBeCloseTo(2 * P.morale.cellRelicPerPoint * reliquaryE(s)); // D-1237
+    expect(relicMorale(s, t!)).toBeCloseTo(2 * P.morale.cellRelicPerPoint * reliquaryE(s) / P.morale.thrallWeight); // D-1237; D-1103 point 1328: Terror on Morale's scale
   });
 });
 

@@ -2,7 +2,7 @@
 // (3b), consumption (4), Morale and Terror (5). Design: base.md ("Work points and output", "Production", "Toggles",
 // "Morale: the six needs", "Terror"), prestige.md ("Where Prestige comes from", "Spending, shortfall and Disable").
 
-import { P } from '../params';
+import { P, terrorTable } from '../params';
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, LEAVE_NEEDS, NEED_BUILDING, NEEDS, needName, type LeaveNeed } from '../data';
 import type { AccessMode, BuildingState, FlowLine, GoodAccess, GameEvent, GameState, Merc, PrestigeDetail, TilePlan, WorkLine, Wp } from '../types';
 import { allUnits, round1 } from '../util';
@@ -674,7 +674,7 @@ export function setMorale(s: GameState, ev: GameEvent[]): void {
     if (v > 0) v *= pr;
     m.morale = Math.round(v * 100) / 100;
     const before = m.moraleLevel;
-    m.moraleLevel = moraleLevelFor(m.morale, m.thrall ? P.morale.terrorForLevel ?? P.morale.forLevel : P.morale.forLevel); // D-1060: Terror's own table
+    m.moraleLevel = moraleLevelFor(m.morale, m.thrall ? terrorTable() : P.morale.forLevel); // D-1060: Terror's own table (point 1328: on Morale's scale)
     const lv = supported(m), was = supported(m, before);
     ev.push({ t: 'morale', unit: m.id, morale: m.morale, level: lv, text: `${m.name}: ${m.thrall ? 'Terror' : 'Morale'} ${round1(m.morale)}${m.thrall && held < 1 - EPS ? ` (at ${Math.round(held * 100)}%: Control short of the thralls' Defiance)` : ''}${pr < 1 - EPS ? ` (at ${Math.round(pr * 100)}%: Prestige short of what is in use)` : ''} (supports Lv ${lv}${lv !== was ? `, was ${was}` : ''}).` });
   }

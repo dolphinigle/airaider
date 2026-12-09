@@ -3,7 +3,7 @@
 // Morale service points read it, buildingKey and both UIs show it, so the same figure appears everywhere.
 
 import { T5_NODE } from '../factions/keys';
-import { P, workW } from '../params';
+import { P, terrorScale, workW } from '../params';
 import type { BuildingState, GameState, Merc, TilePlan, Wp, WpPart } from '../types';
 import { allUnits } from '../util';
 import { skillLevel } from '../roster';
@@ -161,9 +161,10 @@ export function servicePoints(s: GameState, name: string): number {
   const out = s.base.output[name] ?? 0; // last stored buildingWp figure (runHomeWork)
   return hasWorkerJob(name) ? (out * P.morale.pointsPerWp) / Math.max(1, s.roster.mercs.length + P.morale.thrallWeight * s.roster.thralls.length) : out;
 }
-/** D-1067: the Terror a thrall gets from the Morale buildings' staff: each staffed merc need building's service, at a thrall's weight (point 1269). */
+/** D-1067: the Terror a thrall gets from the Morale buildings' staff: each staffed merc need building's service, at a thrall's weight (point 1269),
+ *  on Morale's scale (point 1328: x terrorScale, so a thrall's Terror from it reads as a merc's Morale from it). */
 export function staffTerror(s: GameState): number {
-  return P.morale.thrallWeight * Object.keys(s.base.buildings).filter(n => NEED_OF[n] && !isDread(NEED_OF[n]!) && hasWorkerJob(n)).reduce((a, n) => a + servicePoints(s, n), 0);
+  return P.morale.thrallWeight * terrorScale() * Object.keys(s.base.buildings).filter(n => NEED_OF[n] && !isDread(NEED_OF[n]!) && hasWorkerJob(n)).reduce((a, n) => a + servicePoints(s, n), 0);
 }
 
 // ------------------------------------------------------------ what an upgrade raises (D-0492 rule 5, D-0503)

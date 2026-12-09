@@ -5,7 +5,7 @@
 // The designer: "it should be a background effect and the game notifies that exactly", "in general all these \"share of\" should all
 // be based on maximum possible on T21".
 import type { GameState } from '../types';
-import { P } from '../params';
+import { P, terrorTable } from '../params';
 import { GOODS, GOOD_NAMES } from '../data';
 import { FACTIONS } from '../data/factions';
 import { favour } from '../factions';
@@ -63,9 +63,9 @@ export function uniqueBonus(s: GameState, name: string): BonusRead | null {
       share = sum / (FACTIONS.length * cap); now = `${Math.round(sum)} favour of ${FACTIONS.length * cap}`; break;
     }
     case 'Zoo': {
-      const mo = avg(s.roster.mercs.map(m => m.morale ?? 0)) / top(P.morale.forLevel), te = avg(s.roster.thralls.map(m => m.morale ?? 0)) / top(P.morale.terrorForLevel);
+      const mo = avg(s.roster.mercs.map(m => m.morale ?? 0)) / top(P.morale.forLevel), te = avg(s.roster.thralls.map(m => m.morale ?? 0)) / top(terrorTable());
       share = Math.max(mo, te);
-      now = te > mo ? `Terror ${Math.round(te * top(P.morale.terrorForLevel))} of ${top(P.morale.terrorForLevel)}` : `Morale ${Math.round(mo * top(P.morale.forLevel))} of ${top(P.morale.forLevel)}`;
+      now = te > mo ? `Terror ${Math.round(te * top(terrorTable()))} of ${Math.round(top(terrorTable()))}` : `Morale ${Math.round(mo * top(P.morale.forLevel))} of ${top(P.morale.forLevel)}`;
       break;
     }
     case 'Tournament Grounds': { // D-1103 point 1189: the company's average level against P.prestige.bonusLevel (the designer:

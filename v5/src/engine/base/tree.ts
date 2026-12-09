@@ -2,7 +2,7 @@
 // prestige.md "Each building's own tree"), node costs (balance.md "Prestige cost", "Build and upgrade costs"), goods' values
 // and unit work (D-0302), need and dread items (base.md "Morale", "Terror"). Pure; reads P and data only.
 
-import { P } from '../params';
+import { P, terrorScale } from '../params';
 import { ARSENAL_FREE, BUILDINGS, DREADS, GOODS, JOBS, LEDGER, NEED_BUILDING, RESEARCH_NODES, costMaterials, halfTier, tierHalf, type JobDef } from '../data';
 import balanceJson from '../data/balance.json';
 import { EMBASSY, FAVOUR_KEYS, T5_NODE, isFavourKey } from '../factions/keys';
@@ -94,7 +94,7 @@ export function itemDrawShare(need: string, good: string, level: number, own = l
   return (itemWp(need, level, own) / goodValue(good)) * (P.base.durableGoods.includes(good) ? P.base.durableRate : 1);
 }
 /** A need item's (dread item's) points a unit at a spending level: P.morale.pointsPerWp a WP it draws. */
-export const itemPoints = (need: string, level: number, own = level): number => Math.round(P.morale.pointsPerWp * itemWp(need, level, own) * 100) / 100;
+export const itemPoints = (need: string, level: number, own = level): number => Math.round(P.morale.pointsPerWp * itemWp(need, level, own) * (isDread(need) ? terrorScale() : 1) * 100) / 100; // D-1103 point 1328: a dread item's Terror on Morale's scale
 /** D-0451, D-1045: the units of its good a ration draws a unit-week (a basic need with no building serving): the tier-1 item it stands in for, no Morale. */
 export const rationDraw = (good: string, need?: string): number => itemWp(need ?? '', 1) / goodValue(good); // a thrall's ration its tier-1 dread item (E-0378 audit)
 
