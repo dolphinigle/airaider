@@ -17,7 +17,7 @@ import './embassy.css';
 type Send = ScreenProps['send'];
 
 /** A faction's banner, drawn from its two colours (the Factions screen's stand-in, D-1103 point 414). */
-function Banner({ f, size = 22 }: { f: FactionDef; size?: number }) {
+export function Banner({ f, size = 22 }: { f: FactionDef; size?: number }) {
   const h = Math.round(size * 1.36), m = Math.round(h * 0.62), tail = Math.round(h * 0.8);
   return (
     <svg className="em-banner" width={size} height={h} viewBox={`0 0 ${size} ${h}`} aria-hidden="true">

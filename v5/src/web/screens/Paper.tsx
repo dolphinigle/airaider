@@ -10,7 +10,8 @@ import type { MomentChange } from '../../engine/index';
 import { unitById, type Mood } from '../look';
 import { MomentScene, PAIR_MARKS, SaysLine, soloMark } from './MomentScene';
 import { entranceTier, holdImg, holdRoomSpec } from '../hold/art';
-import { baseBiome, seasonAt } from '../../engine/index';
+import { baseBiome, seasonAt, FACTION } from '../../engine/index';
+import { Banner } from './Embassy';
 
 /** D-1103 point 1297: the moment's backdrop layers, front first: a building's hold room (the open slot's picture behind it, if missing), or
  *  outdoors the Entrance over its biome's panorama this season; none on a quest. */
@@ -122,6 +123,16 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
           {v.abroad.length > 0 && <div className="pp-card" data-testid="paper-abroad" data-card="abroad" style={at()}>
             <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">🏳️</span>Abroad<b className="pp-n">{v.abroad.length}</b></h3>
             <ul className="pp-rows">{v.abroad.map((a, k) => <li key={k} className="pp-row"><span className="pp-tic" aria-hidden="true">🏳️</span><span className="pp-line">{a}</span></li>)}</ul>
+          </div>}
+          {v.gifts && <div className="pp-card" data-testid="paper-gifts" data-card="gifts" style={at()}>{/* D-1103 point 1324: the factions' gifts under way, once the Embassy is built */}
+            <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">🎁</span>Faction gifts<b className="pp-n">{v.gifts.length}</b></h3>
+            {v.gifts.length ? <ul className="pp-rows">{v.gifts.map((g, k) => (
+              <li key={k} className="pp-row" data-testid="paper-gift">
+                <span className="pp-when"><b>{g.weeks === 1 ? 'next' : `~${g.weeks}`}</b><span>{g.weeks === 1 ? 'week' : 'wk'}</span></span>
+                <span className="pp-tic" aria-hidden="true">{FACTION[g.faction] ? <Banner f={FACTION[g.faction]!} size={18} /> : '🏳️'}</span>
+                <span className="pp-tbody"><b className="pp-tt">{g.lane === 'gift' ? '🎁' : '🧑'} {g.name}</b><span className="pp-line">{g.text} (step {g.step})</span></span>
+              </li>
+            ))}</ul> : <p className="note">None under way: raise favour at the Embassy.</p>}
           </div>}
         </>}
       </aside>

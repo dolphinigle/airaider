@@ -287,6 +287,24 @@ const laneView = (lane: LaneState | undefined, step: number, rate: number, unit:
   if (!lane?.cur && !lane?.saved.length && !step) return null;
   return { step: lane?.cur?.step ?? step, fill: lane?.cur?.fill ?? 0, need: lane?.cur?.need ?? 0, unit, saved: (lane?.saved ?? []).map(x => ({ step: x.step, fill: x.fill, need: x.need })), rate };
 };
+/** D-1103 point 1324: a gift under way, for the week's paper (once the Embassy is built): the faction, the lane (`gift` the value lane's quest
+ *  loot, `unit` the free lane's hidden unit or blueprint), its step and the weeks left at this week's rate (the Embassy's own count). */
+export interface GiftAhead { faction: string; name: string; lane: 'gift' | 'unit'; step: number; weeks: number; text: string }
+/** Every running lane's next reward, soonest first; null before the Embassy (the paper shows no column). Paused lanes (favour under
+ *  their step) are left out: the Embassy names them. */
+export function giftsAhead(s: GameState): GiftAhead[] | null {
+  if (!factionsOpen(s)) return null;
+  const out: GiftAhead[] = [];
+  for (const f of FACTIONS) {
+    const v = factionView(s, f);
+    if (v.value?.need && v.value.rate > 0) {
+      const row = P.factions.value.find(x => x.step === v.value!.step);
+      out.push({ faction: f.id, name: f.name, lane: 'gift', step: v.value.step, weeks: weeksFor(v.value.need - v.value.fill, v.value.rate), text: `${row?.difficulty ?? 'quest'} quest loot` });
+    }
+    if (v.free?.need && v.free.rate > 0) out.push({ faction: f.id, name: f.name, lane: 'unit', step: v.free.step, weeks: weeksFor(v.free.need - v.free.fill, v.free.rate), text: 'a unit of their people, or a blueprint' });
+  }
+  return out.sort((a, b) => a.weeks - b.weeks || a.name.localeCompare(b.name));
+}
 /** One faction as both UIs show it: favour, its worth, the step and the next, the week's decay, both lanes' meters, the Embassy tiles lobbying it. */
 export function factionView(s: GameState, f: FactionDef): FactionView {
   const fav = favour(s, f.id), ln = s.factions?.lanes[f.id], v = valueLaneRow(fav), fr = freeLaneRow(fav), b = s.base.buildings[EMBASSY];

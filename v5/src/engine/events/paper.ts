@@ -13,6 +13,7 @@ import { NEED_BUILDING } from '../data';
 import { servedItems, unlockedGoods } from '../base';
 import { relationText, relationsOf, shapeName } from '../factions/relations';
 import { interactionChange } from '../relations';
+import { giftsAhead, type GiftAhead } from '../factions';
 import { MEMORY_KINDS } from '../chronicle';
 import { CALENDAR_EVENTS, ESCAPE, EVENT_BY_ID, POSTS, SOLO, WINTER, moodText } from './data';
 import { effectChips, postChips, type EventChip } from './banner';
@@ -47,6 +48,7 @@ export interface PaperView {
   thisWeek: PaperCondition[];
   coming: PaperComing[];
   abroad: string[];
+  gifts: GiftAhead[] | null; // D-1103 point 1324: the factions' gifts under way, soonest first; null before the Embassy (no column)
   company: string[];       // the notices as the text UI prints them ("★★ Ren Sato joined the company: ...")
   notices: PaperItem[];    // D-1187: the same notices as items (their people's faces, their star)
   moment: PaperMoment | null; // D-1127 (point 492): the moment of the week (its line the AI's, written ahead; a template with the AI off)
@@ -173,7 +175,7 @@ export function paperView(s: GameState): PaperView {
     news: now.filter(e => e.class === 'news' && e.id !== 'rumour' && !(e.poster === 'factions' && e.id.startsWith('rel.')) && e.id !== CALENDAR_EVENTS.newYear.id).map(e => item(s, e)),
     thisWeek: conditions(s).map(c => ({ name: c.name, good: c.good, text: effectText(c.effect), left: leftText(c, s.week), source: c.source, answer: conditionAnswer(s, c),
       chips: effectChips(s, c.effect, Math.max(1, c.to - s.week + 1), c.good), ...answerParts(s, c) })),
-    coming, abroad,
+    coming, abroad, gifts: giftsAhead(s),
     company: notices.map(e => `${STAR(e.star)} ${e.title}`),
     notices: notices.map(e => item(s, e)),
     moment: moment ? { names: (moment.people ?? []).map(id => nameOf(s, id)), ids: moment.people ?? [], good: moment.good !== false, line: moment.line, change: momentChange(s, moment), room: moment.room ?? null } : null,
@@ -224,6 +226,7 @@ export function paperLines(s: GameState): string[] {
   for (const c of v.coming) out.push(`  ${c.date} (${c.in === 1 ? 'next week' : `in ${c.in} weeks`}): ${c.title}: ${c.text}`);
   out.push('', 'ABROAD');
   out.push(...(v.abroad.length ? v.abroad.map(a => `  ${a}`) : ['  All quiet between the factions.']));
+  if (v.gifts) out.push('', 'FACTION GIFTS (under way)', ...(v.gifts.length ? v.gifts.map(g => `  ${g.name}: ${g.text} (step ${g.step}), ${g.weeks === 1 ? 'next week' : `in ~${g.weeks} weeks`}`) : ['  None under way: raise favour at the Embassy.']));
   if (v.moment) out.push('', `MOMENT OF THE WEEK (${v.moment.names.join(' and ')}${v.moment.room ? `, ${v.moment.room === 'outdoors' ? 'outdoors at the fort' : `in the ${v.moment.room}`}` : ''})`, `  ${v.moment.line}`, ...(v.moment.change ? [`  ${v.moment.change.text}`] : []));
   out.push('', 'IN THE COMPANY');
   out.push(...(v.company.length ? v.company.map(a => `  ${a}`) : ['  Nothing new.']));
