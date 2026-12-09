@@ -3,7 +3,7 @@
 import { displayedEpithet, earnedEpithets } from '../../engine/names/epithets';
 import type { GameState, Merc } from '../../engine/types';
 import { ALL_SKILLS, ATTRS, bodyShown, isBattleSkill, traitKindLabel, type SkillName } from '../../engine/data';
-import { TEMPERAMENTS, archetypeName, archetypeShown, dispositionOf, mainSkill, originText, voiceExamples } from '../../engine/index';
+import { TEMPERAMENTS, levelWords, archetypeName, archetypeShown, dispositionOf, mainSkill, originText, voiceExamples } from '../../engine/index';
 import {
   P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, freePens, controlView, defianceOf, joinBlock, manpowerWarn, pensFull, pensLines,
   relicLine, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, skillXpNeed, captivePrice, marketSale, captiveWants, brokerLines, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
@@ -57,7 +57,7 @@ function moraleLines(s: GameState, m: Merc): string[] {
     `  ${ms.stat} after this week, where it comes from:`,
     ...ms.rows.map(r => `    ${r.icon} ${r.label} ${sg(r.value)}${tips(r) ? ` (${tips(r)})` : ''}`),
     ...(m.thrall ? [`    Defiance ${r1(defianceOf(m))} (by its earned Lv ${m.level}; the thralls' Defiance against the Torture Chamber's Control: ${controlView(s).text})`] : []), // D-1063
-    `    Total ${moraleArrowText(ms.now, ms.total)} · supports Lv ${ms.support}${ms.level >= P.roster.maxLevel ? ' (top level)' : ms.need == null ? ` · Lv ${ms.level + 1} out of reach` : ` · Lv ${ms.level + 1} needs ${r1(ms.need)}${ms.short > 0 ? ` (${r1(ms.short)} short)` : ' ✓'}`}`,
+    `    Total ${moraleArrowText(ms.now, ms.total)} · supports ${levelWords(ms.support)}${ms.level >= P.roster.topLevel ? ' (top level)' : ms.need == null ? ` · Lv ${ms.level + 1} out of reach` : ` · Lv ${ms.level + 1} needs ${r1(ms.need)}${ms.short > 0 ? ` (${r1(ms.short)} short)` : ' ✓'}`}`,
   ];
 }
 

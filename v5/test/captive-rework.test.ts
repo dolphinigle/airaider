@@ -12,11 +12,13 @@ import type { CaptiveRequest, Choice, GameEvent, GameState, Merc } from '../src/
 const play = (s: GameState, c: Choice): GameState => { const r = step(s, c.cmd); expect(r.events.filter(e => e.t === 'error')).toEqual([]); return r.state; };
 
 describe('the skill XP table (D-1094 point 30, D-1096 point 43; captives.md section 1)', () => {
-  it('XP to reach a level = w(L) x 10 x (WP(L) - WP(1)): Lv 6 36, Lv 11 240, Lv 16 620, Lv 21 1,500 (250% at Lv 21, D-1100 point 17); each bar the step between', () => {
-    expect([6, 11, 16, 21].map(skillXpTo)).toEqual([36, 240, 620, 1500]);
+  it('XP to reach a level = w(L) x 10 x (WP(L) - WP(1)): Lv 6 36, Lv 11 240, Lv 16 620; from the Lv 20 soft cap each bar 3x (D-1103 point 1319: Lv 21 1,288 + 3 x 194 = 1,870); each bar the step between', () => {
+    expect([6, 11, 16, 20, 21].map(skillXpTo)).toEqual([36, 240, 620, 1288, 1870]);
+    expect([20, 21, 22].map(skillXpNeed)).toEqual([3, 9, 27].map(k => k * skillXpNeed(19))); // 100, 300, 900, 2700
     expect(skillXpTo(1)).toBe(0);
-    for (let L = 1; L < P.roster.maxLevel; L++) expect(skillXpNeed(L)).toBe(skillXpTo(L + 1) - skillXpTo(L));
-    expect(skillXpNeed(P.roster.maxLevel)).toBe(Infinity);
+    for (let L = 1; L < 30; L++) expect(skillXpNeed(L)).toBe(skillXpTo(L + 1) - skillXpTo(L));
+    expect(Number.isFinite(skillXpNeed(P.roster.maxLevel))).toBe(true); // point 1319: Lv 21 is no top
+    expect(skillXpNeed(P.roster.topLevel)).toBe(Infinity); // only the code's ceiling
     expect(P.training.xpPerWp).toBe(10); // r: 1 skill XP = 1 gold at 10 gold a WP
   });
 });

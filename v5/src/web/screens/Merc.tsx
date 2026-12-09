@@ -10,7 +10,7 @@ import { displayedEpithet, earnedEpithets, withEpithet } from '../../engine/name
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, Command, GameState, Merc, StepResult } from '../../engine/types';
 import { ATTRS, ATTR_NAME, JOBS, bodyShown, raceLabel, traitGlyph, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
-import { mainSkill, originText } from '../../engine/index';
+import { levelWords, mainSkill, originText } from '../../engine/index';
 import {
   controlView, defianceOf,
   P, awayIds, jobOf, TYPE_GLYPH, quartersPicks, abilityLevel, attrEffects, attrTenths, attrText, captivePrice, marketSale, captiveWants, lessonsFor, lessonStatus, skillXpNeed, costView, effLevel, fightMerc,
@@ -171,7 +171,7 @@ function MoodRows({ s, m }: { s: GameState; m: Merc }) {
           </div>
         ))}
         <div className="mc-mlrow total" data-testid="morale-total" {...tip(['Total', 'after this week as planned', `now ${num(ms.now)}`])}><span className="mc-mlic" aria-hidden="true">{ms.stat === 'Terror' ? '⛓' : '🙂'}</span><span className="mc-mlname">Total</span><b className="mc-mlv"><MoraleArrow now={ms.now} after={ms.total} /></b></div>
-        <div className="mc-mlneed" data-testid="morale-need">{`Supports Lv ${ms.support} · `}{ms.level >= P.roster.maxLevel ? 'Top level' : ms.need == null ? `Lv ${ms.level + 1} out of reach` : `Lv ${ms.level + 1} needs ${num(ms.need)}${ms.short > 0 ? ` · ${num(ms.short)} short` : ' ✓'}`}</div>
+        <div className="mc-mlneed" data-testid="morale-need">{`Supports ${levelWords(ms.support)} · `}{ms.level >= P.roster.topLevel ? 'Top level' : ms.need == null ? `Lv ${ms.level + 1} out of reach` : `Lv ${ms.level + 1} needs ${num(ms.need)}${ms.short > 0 ? ` · ${num(ms.short)} short` : ' ✓'}`}</div>
       </div>
   );
 }

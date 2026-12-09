@@ -600,7 +600,12 @@ export const P = {
 
   // ------------------------------------------------------------ mercs, thralls, relics (mercs.md, D-0298, D-0299, D-0304; balance.md "Mercs")
   roster: {
-    maxLevel: 21, // balance-numbers.md "key-table": the T4 peak row is a level a merc reaches (D-1031); was 20
+    maxLevel: 21, // balance-numbers.md "key-table": the T4 peak row is a level a merc reaches (D-1031); was 20. The key table's last row, no longer the top (point 1319)
+    // D-1103 point 1319 (the designer: "lv 21 being maximum is bad. 20 is the \"soft\" cap. so from 20 onwards, the xp requirement should
+    // multiply", "say to go from 19 to 20 is 100 xp. then 20 to 21 is 300 xp, then 900, then 2700", "3x", "so its just something absurd,
+    // possible, but unlikely"): from softCap on, a level's XP is the 19 -> 20 bar x pastSoftXp, x pastSoftXp again each level more.
+    // topLevel: the code's ceiling only (no skill reaches it: its bar would be 3^79 times the 19 -> 20 one).
+    softCap: 20, pastSoftXp: 3, topLevel: 99,
     metWeeks: 3,             // D-0605: a met Stranger waits this many weeks (the week it is met and two more), then leaves at the week's end
     // D-1094 point 33 (captives.md section 2): a unit's level is its highest skill level (Obedience not counted); character XP is gone.
     // The key table's Merc WP by level (index L; base x (1 + the row's Effectiveness)), the skill XP table's WP(L) (P.training.lessonWeeks).

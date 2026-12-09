@@ -451,7 +451,7 @@ function reportSkillXp(s: GameState, evs: GameEvent[], ups: ReportSkillUp[]): Re
     if (!m || !sk) continue;
     const bar = skillBar(m, o.skill as SkillName);
     Object.assign(o, { level: sk.level, xp: bar.xp, need: bar.need });
-    if (o.stop && !bar.full && !bar.frozen && sk.level < P.roster.maxLevel) delete o.stop;
+    if (o.stop && !bar.full && !bar.frozen && sk.level < P.roster.topLevel) delete o.stop;
   }
   return out;
 }

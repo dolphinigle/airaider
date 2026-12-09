@@ -150,7 +150,7 @@ describe('the Training Pit (D-1096 points 21 to 24, 40; captives.md section 3)',
     c.skills.Cooking = { star: 3, level: 1, xp: 0 };
     s.base.lessons = [{ building: PIT, student: c.id, trainer: t.id, skill: 'Cooking', target: 5 }];
     expect(c.obedience!.level).toBe(1);
-    expect(skillCap(c, 'Cooking')).toBe(P.roster.maxLevel);
+    expect(skillCap(c, 'Cooking')).toBe(P.roster.topLevel); // point 1319: no top but the code's ceiling
     expect(lessonStatus(s, s.base.lessons[0]!).teaching).toBe(true);
     let x = s;
     for (let w = 0; w < 4; w++) x = week(x).s;

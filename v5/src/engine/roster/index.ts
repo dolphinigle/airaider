@@ -102,7 +102,7 @@ export function attrEffects(m: Merc, a: Attr): { own: number; skills: number } {
 /** D-0298: soft star cap on the trained level: 4 a star plus 1, floor 5; 5★ none. */
 export function starCap(star: number): number {
   const c = P.roster.starCap;
-  return star >= 5 ? P.roster.maxLevel : Math.max(c.floor, Math.round(c.perStar * star + c.plus));
+  return star >= 5 ? P.roster.topLevel : Math.max(c.floor, Math.round(c.perStar * star + c.plus)); // point 1319: 5★ has no star cap (the soft cap past Lv 20 is its brake)
 }
 
 /** The trained part after its caps: Morale's (Terror's) level (D-0298); a captive has none (it never works; D-1244: Obedience caps no skill). */
@@ -195,7 +195,7 @@ export function wage(m: Merc): number {
  */
 export const supported = (m: Merc, own: number = m.moraleLevel): number => Math.max(1, own);
 /** D-0298: the Morale (Terror) Lv `level` needs now: the table's figure (Infinity past the table). */
-export const moraleNeed = (m: Merc, level: number): number => levelTable(m)[level] ?? Infinity;
+export const moraleNeed = (m: Merc, level: number): number => { const t = levelTable(m); return level >= P.roster.topLevel ? Infinity : t[Math.min(level, t.length - 1)] ?? Infinity; }; // point 1319: past the table, its last row
 /** D-1060: a thrall's Terror reads its own table (derived from a thrall's upkeep, as Morale's is from a merc's); a merc's Morale P.morale.forLevel. */
 export const levelTable = (m: Pick<Merc, 'thrall'>): number[] => (m.thrall ? P.morale.terrorForLevel ?? P.morale.forLevel : P.morale.forLevel);
 /** D-0390: the highest level a unit's Morale (a thrall's Terror) supports now, from its score, through `supported`. */
@@ -203,6 +203,7 @@ export function supportLevel(m: Merc): number {
   let lv = 1;
   const t = levelTable(m);
   for (let L = 2; L < t.length; L++) if (m.morale >= t[L]!) lv = L; else break;
+  if (lv === t.length - 1) lv = P.roster.topLevel; // point 1319: the table's last row supports every level past it
   return supported(m, lv);
 }
 
@@ -240,9 +241,23 @@ export const mercWpAt = (level: number): number => { const t = P.roster.mercWp; 
  * D-1094 point 30, D-1096 point 43 (captives.md section 1): the skill XP to reach level L from Lv 1, rounded: w(L) x r x (WP(L) - WP(1)),
  * r = P.training.xpPerWp. Lv 6 36, Lv 11 240, Lv 16 620, Lv 21 1,456. 1 skill XP = 1 gold (r = 10 XP a WP at 10 gold a WP).
  */
-export const skillXpTo = (level: number): number => (level <= 1 ? 0 : Math.round(lessonWeeksAt(level) * P.training.xpPerWp * (mercWpAt(level) - mercWpAt(1))));
-/** The XP a skill's bar takes from `level` to the next (Infinity at the top level). */
-export const skillXpNeed = (level: number): number => (level >= P.roster.maxLevel ? Infinity : Math.max(1, skillXpTo(level + 1) - skillXpTo(level)));
+const tableXpTo = (level: number): number => (level <= 1 ? 0 : Math.round(lessonWeeksAt(level) * P.training.xpPerWp * (mercWpAt(level) - mercWpAt(1))));
+/** The table's XP to `level`; from the soft cap on (point 1319) the soft cap's plus every bar past it. */
+export const skillXpTo = (level: number): number => {
+  const soft = P.roster.softCap;
+  if (level <= soft) return tableXpTo(level);
+  let x = tableXpTo(soft);
+  for (let l = soft; l < level; l++) x += skillXpNeed(l);
+  return x;
+};
+/** The XP a skill's bar takes from `level` to the next: the table's step below the soft cap; from it on (D-1103 point 1319) the 19 -> 20
+ *  bar x P.roster.pastSoftXp, x that again each level more (100, 300, 900, 2700); Infinity only at the code's ceiling (topLevel). */
+export const skillXpNeed = (level: number): number => {
+  const R = P.roster, soft = R.softCap;
+  if (level >= R.topLevel) return Infinity;
+  if (level < soft) return Math.max(1, tableXpTo(level + 1) - tableXpTo(level));
+  return Math.max(1, tableXpTo(soft) - tableXpTo(soft - 1)) * R.pastSoftXp ** (level - soft + 1);
+};
 /** The XP a skill state holds: its level's table XP plus its bar (a captive's price reads it, D-1094 point 11). */
 export const heldXp = (sk: { level: number; xp: number } | undefined): number => (sk ? skillXpTo(sk.level) + sk.xp : 0);
 /**
@@ -256,6 +271,8 @@ export function organicXp(level: number): number {
 /** D-1094 point 36c: a quest's skill XP in weeks of organic XP: its multiplier over the easy one's (today's per-difficulty share of the bar). */
 export const questWeeks = (difficulty: string): number => (P.quest.mult[difficulty] ?? P.quest.mult.easy!) / P.quest.mult.easy!;
 
+/** D-1103 point 1319: a supported level in words: "Lv 12", or "every level" once Morale (Terror) is past the table's last row. */
+export const levelWords = (lv: number): string => (lv >= P.roster.topLevel ? 'every level' : `Lv ${lv}`);
 /** D-1094 point 33: a unit's level is its highest skill level (Obedience not counted); Lv 1 with none. */
 export const topLevel = (m: Pick<Merc, 'skills'>): number => Math.max(1, ...Object.values(m.skills).map(k => k?.level ?? 1));
 /** The skill that sets the level (the highest, then the fullest bar; ties by ALL_SKILLS order): its bar is the unit's XP bar. */
@@ -289,7 +306,7 @@ export interface XpBar {
   why: string;              // a ready line for the screens: "" when nothing stops the bar
 }
 export function xpBar(m: Merc): XpBar {
-  const k = topSkillOf(m), sk = k ? m.skills[k]! : { level: 1, xp: 0 }, maxed = sk.level >= P.roster.maxLevel, support = supportLevel(m);
+  const k = topSkillOf(m), sk = k ? m.skills[k]! : { level: 1, xp: 0 }, maxed = sk.level >= P.roster.topLevel, support = supportLevel(m);
   const need = maxed ? Infinity : skillXpNeed(sk.level), top = skillTop(m);
   const needMorale = maxed ? null : (Number.isFinite(moraleNeed(m, sk.level + 1)) ? moraleNeed(m, sk.level + 1) : null);
   const full = !maxed && sk.xp >= need - 1e-9, frozen = !maxed && sk.level > top;
@@ -305,7 +322,7 @@ export function xpBar(m: Merc): XpBar {
  * Obedience caps nothing); its lessons are held by the Trainer's level and its star's soft cap slows it.
  */
 const skillTop = (m: Merc, skill?: string): number => {
-  const max = P.roster.maxLevel;
+  const max = P.roster.topLevel; // point 1319: no top but the code's ceiling
   return skill === OBEDIENCE || m.captive ? max : Math.min(max, supportLevel(m));
 };
 /**
@@ -314,7 +331,7 @@ const skillTop = (m: Merc, skill?: string): number => {
  */
 export function skillBar(m: Merc, skill: string): { full: boolean; frozen: boolean; level: number; xp: number; need: number | null } {
   const sk = skillStateOf(m, skill);
-  if (!sk || sk.level >= P.roster.maxLevel) return { full: false, frozen: false, level: sk?.level ?? 0, xp: sk?.xp ?? 0, need: null };
+  if (!sk || sk.level >= P.roster.topLevel) return { full: false, frozen: false, level: sk?.level ?? 0, xp: sk?.xp ?? 0, need: null };
   return { full: sk.xp >= skillXpNeed(sk.level) * P.roster.xpBank, frozen: sk.level > skillTop(m, skill), level: sk.level, xp: sk.xp, need: skillXpNeed(sk.level) };
 }
 
@@ -1110,7 +1127,7 @@ export const baseLevel = (m: Merc, skill: string): number => skillStateOf(m, ski
 export const skillCap = (m: Merc, skill?: string): number => skillTop(m, skill);
 export function skillCapWhy(m: Merc, skill?: string): string {
   const top = skillTop(m, skill), stat = m.thrall ? 'Terror' : 'Morale';
-  if (top >= P.roster.maxLevel) return `Lv ${P.roster.maxLevel} is the most`;
+  if (top >= P.roster.topLevel) return `${stat} ${round1(m.morale)} supports every level`; // point 1319
   return `${stat} ${round1(m.morale)} supports Lv ${top}`;
 }
 /** D-0405: the raw XP (before the star-cap cut) that takes a skill from where it stands to `goal`; 0 if it is there. */
@@ -1118,7 +1135,7 @@ export function skillXpToReach(m: Merc, skill: string, goal: number): number {
   const sk = skillStateOf(m, skill);
   if (!sk) return 0;
   let raw = 0;
-  for (let lv = sk.level; lv < Math.min(goal, P.roster.maxLevel); lv++) raw += Math.max(0, skillXpNeed(lv) - (lv === sk.level ? sk.xp : 0)) / skillRate(sk.star, lv);
+  for (let lv = sk.level; lv < Math.min(goal, P.roster.topLevel); lv++) raw += Math.max(0, skillXpNeed(lv) - (lv === sk.level ? sk.xp : 0)) / skillRate(sk.star, lv);
   return raw;
 }
 /**
@@ -1151,7 +1168,7 @@ export function gainSkillXp(m: Merc, skill: string, amount: number, ev: GameEven
   if (amount <= 0) return;
   // D-1020: a check taken in a skill the unit does not hold trains nothing; said, so the player sees why
   if (!sk) { ev.push({ t: 'skillXp', unit: m.id, skill, gained: 0, level: 0, xp: 0, need: null, ...(why ? { why } : {}), stop: 'not learned', text: `${m.name}'s ${skill} no XP: not learned.` }); return; }
-  const top = skillTop(m, skill), max = P.roster.maxLevel;
+  const top = skillTop(m, skill), max = P.roster.topLevel;
   // D-1020: every gain is an event, the ones that come to nothing too, with the stop in the player's words
   let got = 0, slowed = false, fast = 1;
   const say = (stop?: string): void => {
@@ -1159,8 +1176,8 @@ export function gainSkillXp(m: Merc, skill: string, amount: number, ev: GameEven
     ev.push({ t: 'skillXp', unit: m.id, skill, gained: got, level: sk.level, xp: sk.xp, need, ...(why ? { why } : {}), ...(slowed ? { slowed } : {}), ...(stop ? { stop } : {}),
       text: `${m.name}'s ${skill} ${got > 0 ? `+${round1(got)} XP` : 'no XP'} (${bar})${fast > 1 && got > 0 ? `, x${round1(fast)} under its cap` : ''}${slowed ? ', slowed past its ★ cap' : ''}${stop ? `: ${stop}` : ''}.` });
   };
-  const stopWhy = (): string => (top >= max ? `Lv ${max} is the most` : `${m.thrall ? 'Terror' : 'Morale'} supports Lv ${top}`);
-  if (sk.level >= max) return say(`Lv ${max} is the most`);
+  const stopWhy = (): string => `${m.thrall ? 'Terror' : 'Morale'} supports ${levelWords(top)}`;
+  if (sk.level >= max) return say('the highest level there is');
   if (sk.level > top) return say(stopWhy()); // D-0390: earned above support: no XP accrues
   // D-1158: a Job's or a quest's XP (`boosted`) goes at boostAt(the level cap - the level) on each level it fills, so a carry slows as it
   // nears the cap; a level past the star cap keeps its cut alone (h is 0 there)
@@ -1390,7 +1407,7 @@ export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: 
     if (!m) continue;
     if (w.note === 'convert') continue; // D-1244: a captive in its conversion learns nothing (its Trainer's line carries the Job XP)
     if (w.note === 'lesson') {
-      if (w.skill && skillStateOf(m, w.skill)) gainSkillXp(m, w.skill, Math.min(P.training.xpPerWp * w.wp, skillXpToReach(m, w.skill, w.target ?? P.roster.maxLevel)), ev, m.captive || m.thrall ? 'pit' : 'lesson');
+      if (w.skill && skillStateOf(m, w.skill)) gainSkillXp(m, w.skill, Math.min(P.training.xpPerWp * w.wp, skillXpToReach(m, w.skill, w.target ?? P.roster.topLevel)), ev, m.captive || m.thrall ? 'pit' : 'lesson');
       continue;
     }
     const job = JOBS[w.building]?.find(j => j.name === w.job);

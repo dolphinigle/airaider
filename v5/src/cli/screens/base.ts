@@ -3,7 +3,7 @@
 
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
 import { traitMoraleOf } from '../../engine/base/week';
-import { EMBASSY, stallUnlock, buildingFlows, buildingFlowsText, embassyLines } from '../../engine/index';
+import { EMBASSY, levelWords, stallUnlock, buildingFlows, buildingFlowsText, embassyLines } from '../../engine/index';
 import { payWords } from '../../engine/contracts';
 import { BATTLE_ITEMS, BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUILDING, NEEDS, decorName, needName } from '../../engine/data';
 import {
@@ -408,7 +408,7 @@ const needsScreen = (who: 'mercs' | 'thralls'): Render => s => {
     const scores = [...Object.entries(m.needs).map(([k, v]) => `${needName(k)} ${r1(v)}`), ...(traits ? [`traits ${sign(traits)}`] : []), ...(Math.abs(rest) >= 0.05 ? [`${m.thrall ? 'relic/Control' : 'relic/unmet'} ${sign(rest)}${m.unmet?.length ? ` (no ${m.unmet.join(', no ')})` : ''}`] : [])].join(', ') || 'none';
     // D-0450: [#] marks a good that cannot be switched off (the merc's last good of a basic need)
     const acc = tab ? [...new Set(rationItems(s, tab).flatMap(i => i.goods))].map(g => `${!hasAccess(s, m.id, g) ? '[ ]' : accessLock(s, m.id, g) ? '[#]' : '[x]'} ${g}`).join(' ') || '(no goods)' : '';
-    out.push(`  ${m.name} Lv${m.level}: ${gate} · supports Lv${supported(m)}${m.thrall ? ` · Defiance ${r1(defianceOf(m))}` : ''} · ${tab ? acc : scores}`);
+    out.push(`  ${m.name} Lv${m.level}: ${gate} · supports ${levelWords(supported(m))}${m.thrall ? ` · Defiance ${r1(defianceOf(m))}` : ''} · ${tab ? acc : scores}`);
   }
   return out;
 };

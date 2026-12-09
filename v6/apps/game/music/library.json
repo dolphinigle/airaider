@@ -5568,15 +5568,14 @@
         "source_sha256": "71fcef204297b7cdbfd85b287687ab32cba65f08dd4d2f66299a041f370ac945"
       },
       "battle": {
-        "id": "quest-boss-battle-theme",
-        "title": "Boss Battle Theme",
-        "artist": "Cleyton Kauffman",
-        "license": "CC0 1.0",
-        "source": "https://opengameart.org/content/boss-battle-theme",
-        "download": "https://opengameart.org/sites/default/files/CleytonRX%20-%20Battle%20RPG%20Theme_1.mp3",
-        "source_sha256": "207453cb5b4926c6b3e94a1627002b747e1001792e751c6eff473e210cc6cae4",
-        "entry_seconds": 0.0,
-        "credit_note": "Music by Cleyton Kauffman – https://soundcloud.com/cleytonkauffman"
+        "id": "quest-peritune-havoc",
+        "title": "Havoc",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2018/08/01/havoc/",
+        "download": "https://peritune.com/music/PerituneMaterial_Havoc.mp3",
+        "source_sha256": "69afcc635f2269b3e823d5420021dfe27c06eda8162c5ae2a0ecb34db1936116",
+        "entry_seconds": 0.0
       }
     },
     {

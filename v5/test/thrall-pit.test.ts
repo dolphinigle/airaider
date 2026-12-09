@@ -62,7 +62,7 @@ describe('D-1244: no Obedience on mercs or thralls, and it caps nothing', () => 
     c.skills.Cooking = { star: 3, level: 7, xp: 0 };
     expect(c.obedience!.level).toBe(1);
     expect(trainedLevel(c, 'Cooking')).toBe(7);
-    expect(skillCap(c, 'Cooking')).toBe(P.roster.maxLevel);
+    expect(skillCap(c, 'Cooking')).toBe(P.roster.topLevel); // point 1319
   });
 });
 

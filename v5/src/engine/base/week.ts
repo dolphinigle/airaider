@@ -634,7 +634,7 @@ function needScore(s: GameState, b: Basket): number {
 export function moraleLevelFor(morale: number, table: number[] = P.morale.forLevel): number {
   let lv = 1;
   for (let L = 2; L < table.length; L++) if (morale + EPS >= table[L]!) lv = L; else break;
-  return lv;
+  return lv === table.length - 1 ? P.roster.topLevel : lv; // D-1103 point 1319: the last row supports every level past it
 }
 
 /** D-1237: the Morale (a thrall's Terror) the relic a unit holds adds, its Morale mod (worn: x the Reliquary's Effectiveness), once it works. */

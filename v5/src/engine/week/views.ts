@@ -107,10 +107,10 @@ export interface LevelGate {
 }
 /** A unit's level gate for the Morale gauge's next-level tick and the level-up button's missing piece (ui-language.md section 5). */
 export function levelGate(s: GameState, m: Merc): LevelGate {
-  const xp = xpBar(m), ready = false, top = m.level >= P.roster.maxLevel;
+  const xp = xpBar(m), ready = false, top = m.level >= P.roster.topLevel;
   const need = top ? null : xp.needMorale;
   const blockedBy = top ? null : xp.frozen || xp.blocked ? 'morale' : 'xp';
-  const ahead = [1, 2].map(k => m.level + k).filter(l => l <= P.roster.maxLevel).map(l => ({ level: l, need: l === m.level + 1 ? need : (Number.isFinite(moraleNeed(m, l)) ? moraleNeed(m, l) : null) }));
+  const ahead = [1, 2].map(k => m.level + k).filter(l => l <= P.roster.topLevel).map(l => ({ level: l, need: l === m.level + 1 ? need : (Number.isFinite(moraleNeed(m, l)) ? moraleNeed(m, l) : null) }));
   return { level: m.level, stat: m.thrall ? 'Terror' : 'Morale', morale: m.morale, need, projected: previewMorale(s)[m.id] ?? m.morale, xp, xpFull: xp.full, ready, blockedBy, ahead };
 }
 

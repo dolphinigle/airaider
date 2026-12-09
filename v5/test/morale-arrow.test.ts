@@ -26,11 +26,13 @@ describe('moraleArrow', () => {
     expect(g.ahead[1]!.need).toBe(moraleNeed(m, m.level + 2));
     expect(gateText(s, m)).toBe(`Morale ${moraleArrowText(g.morale, g.projected)} · Lv ${m.level + 1} needs ${g.need} · Lv ${m.level + 2} needs ${moraleNeed(m, m.level + 2)}`);
   });
-  it('the +2 level is left out at the level below the top, both at the top (D-1189)', () => {
+  it('the +2 level is left out at the level below the top, both at the top (D-1189; point 1319: the top is the code\'s ceiling, Lv 21 shows 22 and 23)', () => {
     const s = newGame({ seed: 7 }), m = s.roster.mercs[0]!;
-    m.level = P.roster.maxLevel - 1;
-    expect(levelGate(s, m).ahead.map(a => a.level)).toEqual([P.roster.maxLevel]);
     m.level = P.roster.maxLevel;
+    expect(levelGate(s, m).ahead.map(a => a.level)).toEqual([P.roster.maxLevel + 1, P.roster.maxLevel + 2]);
+    m.level = P.roster.topLevel - 1;
+    expect(levelGate(s, m).ahead.map(a => a.level)).toEqual([P.roster.topLevel]);
+    m.level = P.roster.topLevel;
     expect(levelGate(s, m).ahead).toEqual([]);
     expect(gateText(s, m)).toMatch(/\(top level\)$/);
   });
