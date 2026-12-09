@@ -126,7 +126,7 @@ function begun(s: GameState, id: string): void {
 describe('the head start (D-1103 point 1299)', () => {
   it('each lane\'s first reward starts P.factions.headStart full, the next from empty; the Embassy shows it before favour opens the lane', () => {
     const s = withEmbassy(5);
-    expect(embassyView(s, []).rows.find(r => r.def.id === 'woods')!.gift).toMatchObject({ fill: 0.5, need: 1, text: 'Starts at 40, 50% done' });
+    expect(embassyView(s, []).rows.find(r => r.def.id === 'woods')!.gift).toMatchObject({ fill: 0.5, need: 1, text: 'Starts at 40' });
     s.stock[favourKey('woods')] = 40;
     week(s, 'woods', holdAdd(40));
     const v = s.factions!.lanes.woods!.value.cur!, f = s.factions!.lanes.woods!.free.cur!;

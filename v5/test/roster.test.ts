@@ -238,7 +238,7 @@ describe('mercs.md checklist: injuries, dismissal, thralls', () => {
     expect(s.roster.mercs.find(x => x.id === m.id)).toBe(m);
     expect(m.injuries.length).toBeLessThanOrEqual(P.roster.maxInjuries);
     expect(new Set(m.injuries.map(i => i.kind)).size).toBe(m.injuries.length);
-    for (const inj of m.injuries) expect(inj.name).toBe(INJURY_KINDS[inj.kind].names[Math.floor(inj.star) - 1]);
+    for (const inj of m.injuries) expect(INJURY_KINDS[inj.kind].names[Math.round((inj.star - 1) * 2)]).toContain(inj.name); // point 1300: one of its star's names (half stars their own)
     expect(m.injuries.reduce((a, i) => a + i.star, 0)).toBeGreaterThan(1.5 * m.injuries.length); // twelve downs: some stacked
     const full = { ...m, injuries: [newInjury('arm', 1, 1), newInjury('leg', 2, 1), newInjury('head', 5, 1)] };
     expect(landingKinds(full).sort()).toEqual(['arm', 'head', 'leg']);

@@ -22,12 +22,18 @@ export const dealtStar = (q: { budget: number; difficulty: Difficulty }): number
   return INJURY_STARS.reduce((b, x) => (injuryFee(x) <= cap ? x : b), INJURY_STARS[0]!);
 };
 
-/** The injury's name at its star (a half star takes the whole star's name below). */
-export const injuryName = (kind: InjuryKind, star: number): string => INJURY_KINDS[kind].names[Math.max(0, Math.min(4, Math.floor(star) - 1))]!;
-/** A new injury of a kind and star, this week. */
-export const newInjury = (kind: InjuryKind, star: number, week: number): Injury => ({ kind, star, name: injuryName(kind, star), attr: INJURY_KINDS[kind].attr, week });
-/** Raises a held injury to a star (its name follows). */
-export const setInjuryStar = (i: Injury, star: number): void => { i.star = star; i.name = injuryName(i.kind, star); };
+/** D-1103 point 1300: an injury's name at its star, one of that star's names (half stars have their own) by `seed` (a hash: no RNG draw,
+ *  so the game's other draws stay where they were); no seed, the first. */
+export const injuryName = (kind: InjuryKind, star: number, seed = ''): string => {
+  const names = INJURY_KINDS[kind].names[Math.max(0, Math.min(INJURY_STARS.length - 1, Math.round((star - 1) * 2)))]!;
+  let h = 0;
+  for (const ch of seed) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  return names[seed ? h % names.length : 0]!;
+};
+/** A new injury of a kind and star, this week; `seed` picks its name (a unit's id with the week). */
+export const newInjury = (kind: InjuryKind, star: number, week: number, seed = ''): Injury => ({ kind, star, name: injuryName(kind, star, seed), attr: INJURY_KINDS[kind].attr, week });
+/** Raises a held injury to a star (its name follows, dealt anew). */
+export const setInjuryStar = (i: Injury, star: number, seed = ''): void => { i.star = star; i.name = injuryName(i.kind, star, seed); };
 /** D-1103 point 1292 (the designer: "so say merc X got injury A. then it got another injury B. the new severity should be the lowest thats at
  *  least the value of A plus the value of B"; was D-1112's one star over the higher): a kind already held rises to the lowest star whose
  *  value (its fee) is at least the two injuries' values together, up to 5★. */
@@ -48,9 +54,10 @@ export const landingKinds = (m: Pick<Merc, 'injuries'>): InjuryKind[] =>
  */
 export function landInjury(r: RngState, m: Merc, star: number, week: number): { injury: Injury; from: number | null } {
   const kind = pick(r, landingKinds(m)), held = m.injuries.find(i => i.kind === kind);
-  if (!held) { const injury = newInjury(kind, star, week); m.injuries.push(injury); return { injury, from: null }; }
+  const seed = `${m.id}:${kind}:${week}:${m.injuries.length}`; // point 1300: which of the star's names
+  if (!held) { const injury = newInjury(kind, star, week, seed); m.injuries.push(injury); return { injury, from: null }; }
   const from = held.star;
-  setInjuryStar(held, stackedStar(from, star));
+  setInjuryStar(held, stackedStar(from, star), seed);
   held.week = week;
   return { injury: held, from };
 }

@@ -9,10 +9,12 @@
 .chr-rel > .chr-text { flex-basis: 100%; }
 /* D-1103 point 941: a relation's colour by its tie (Relations.tsx relTone) */
 .chr-rel[data-tone] { padding: 4px 8px; margin: 3px 0; border-bottom: 0; border-left: 4px solid; border-radius: 6px; }
-.chr-rel.tone-friend { border-color: var(--ok); background: var(--ok-soft); }
-.chr-rel.tone-foe { border-color: var(--bad); background: var(--bad-soft); }
+.chr-rel.tone-friend { border-color: color-mix(in srgb, var(--ok) calc(35% + var(--int, .5) * 65%), transparent); background: color-mix(in srgb, var(--ok) calc(6% + var(--int, .5) * 34%), transparent); } /* D-1103 point 1300: by the opinion's size */
+.chr-rel.tone-foe { border-color: color-mix(in srgb, var(--bad) calc(35% + var(--int, .5) * 65%), transparent); background: color-mix(in srgb, var(--bad) calc(6% + var(--int, .5) * 34%), transparent); }
+.chr-rel[data-tone] { border-left-width: calc(2px + var(--int, .5) * 6px); }
+.chr-rel.strong > .chr-text { font-weight: 800; }
 .chr-rel.tone-ex { border-color: var(--warn); background: var(--warn-soft); }
 .chr-rel.tone-love { border-color: #d0508f; background: color-mix(in srgb, #d0508f 16%, transparent); }
 .chr-rel.tone-kin { border-color: #4f86c6; background: color-mix(in srgb, #4f86c6 16%, transparent); }
-.chip.op.up { color: var(--ok); font-weight: 700; }
-.chip.op.down { color: var(--bad); font-weight: 700; }
+.chip.op.up { color: color-mix(in srgb, var(--ok) calc(45% + var(--int, .5) * 55%), var(--muted)); font-weight: 700; }
+.chip.op.down { color: color-mix(in srgb, var(--bad) calc(45% + var(--int, .5) * 55%), var(--muted)); font-weight: 700; }

@@ -401,7 +401,7 @@ export function embassyView(s: GameState, flows: readonly { good: string; made: 
     const jobs = w ? `${Math.round((w / Math.max(1, weights)) * 100)}% of faction quests and offers are theirs` : fav < 0 ? 'In debt: no quests from them' : `No quests from them under ${F.questsAt}`;
     const lane = (l: LaneView | null, open: number, unit: 'gift' | 'unit', fresh: boolean): EmbassyLane => {
       const hs = Math.round(P.factions.headStart * 100); // point 1299: the first reward is already part done
-      if ((!l || !l.need) && fresh) return { fill: P.factions.headStart, need: 1, text: `Starts at ${open}, ${hs}% done`, tip: `Starts when favour reaches ${open}, already ${hs}% done.` };
+      if ((!l || !l.need) && fresh) return { fill: P.factions.headStart, need: 1, text: `Starts at ${open}`, tip: `Starts when favour reaches ${open}, already ${hs}% done.` };
       if (!l || !l.need) return { fill: 0, need: 0, text: `Starts at ${open}`, tip: `Starts when favour reaches ${open}.` };
       const left = l.need - l.fill, text = l.rate ? `In ~${weeksFor(left, l.rate)} wk` : `Paused under ${l.step}`;
       return unit === 'gift'

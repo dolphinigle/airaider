@@ -153,13 +153,65 @@ export const MOODS = ['Depressive', 'Pessimist', 'Optimist', 'Sanguine'] as cons
 
 /** D-1112: an injury's kind, one a body part, each on one attribute (INJURY_KINDS). */
 export type InjuryKind = 'arm' | 'leg' | 'head' | 'face' | 'chest';
-/** D-1112: the injury kinds, one a body part and attribute, each with a name a whole star (1★ to 5★; a half star takes the name below). */
-export const INJURY_KINDS: Record<InjuryKind, { attr: Attr; names: readonly [string, string, string, string, string] }> = {
-  arm: { attr: 'STR', names: ['Pulled Muscle', 'Torn Muscle', 'Broken Arm', 'Shattered Shoulder', 'Crushed Limb'] },
-  leg: { attr: 'DEX', names: ['Twisted Ankle', 'Sprained Knee', 'Broken Leg', 'Shattered Knee', 'Severed Tendons'] },
-  head: { attr: 'INT', names: ['Ringing Ears', 'Concussion', 'Cracked Skull', 'Brain Swelling', 'Shattered Skull'] },
-  face: { attr: 'CHA', names: ['Black Eye', 'Split Lip', 'Broken Nose', 'Slashed Face', 'Ruined Face'] },
-  chest: { attr: 'CON', names: ['Bruised Ribs', 'Cracked Ribs', 'Deep Gash', 'Punctured Lung', 'Gut Wound'] },
+/** D-1112: the injury kinds, one a body part and attribute; D-1103 point 1300 (the designer: "make the half star has its own names", "make
+ *  three-four random options per each. in particular CON ones can be diseases too"): each star, the half stars too (1★ to 5★, the
+ *  INJURY_STARS order), has four names, one dealt at random when the injury lands or changes star. */
+export const INJURY_KINDS: Record<InjuryKind, { attr: Attr; names: readonly (readonly string[])[] }> = {
+  arm: { attr: 'STR', names: [
+    ['Pulled Muscle', 'Strained Wrist', 'Bruised Arm', 'Stiff Shoulder'], // 1★
+    ['Jammed Fingers', 'Sprained Wrist', 'Wrenched Elbow', 'Deep Bruise'], // 1½★
+    ['Torn Muscle', 'Sprained Shoulder', 'Cracked Knuckles', 'Gashed Forearm'], // 2★
+    ['Dislocated Shoulder', 'Broken Fingers', 'Torn Bicep', 'Cracked Wrist'], // 2½★
+    ['Broken Arm', 'Broken Wrist', 'Snapped Collarbone', 'Cracked Elbow'], // 3★
+    ['Broken Forearm', 'Crushed Hand', 'Torn Shoulder', 'Split Bone'], // 3½★
+    ['Shattered Shoulder', 'Shattered Elbow', 'Mangled Hand', 'Splintered Arm'], // 4★
+    ['Shattered Arm', 'Torn Ligaments', 'Crushed Elbow', 'Ruined Hand'], // 4½★
+    ['Crushed Limb', 'Mangled Arm', 'Severed Fingers', 'Ruined Shoulder'], // 5★
+  ] },
+  leg: { attr: 'DEX', names: [
+    ['Twisted Ankle', 'Stubbed Toes', 'Cramped Calf', 'Bruised Shin'], // 1★
+    ['Rolled Ankle', 'Pulled Hamstring', 'Bruised Hip', 'Blistered Feet'], // 1½★
+    ['Sprained Knee', 'Sprained Ankle', 'Torn Calf', 'Gashed Thigh'], // 2★
+    ['Torn Hamstring', 'Cracked Shin', 'Dislocated Knee', 'Broken Toes'], // 2½★
+    ['Broken Leg', 'Broken Ankle', 'Cracked Hip', 'Torn Knee'], // 3★
+    ['Broken Shin', 'Fractured Hip', 'Torn Heel Tendon', 'Crushed Foot'], // 3½★
+    ['Shattered Knee', 'Shattered Ankle', 'Broken Hip', 'Splintered Shin'], // 4★
+    ['Shattered Hip', 'Crushed Knee', 'Mangled Foot', 'Shattered Leg'], // 4½★
+    ['Severed Tendons', 'Crushed Leg', 'Ruined Knee', 'Mangled Leg'], // 5★
+  ] },
+  head: { attr: 'INT', names: [
+    ['Ringing Ears', 'Headache', 'Bumped Head', 'Dizzy Spells'], // 1★
+    ['Mild Concussion', 'Pounding Headache', 'Blurred Vision', 'Scalp Cut'], // 1½★
+    ['Concussion', 'Split Scalp', 'Double Vision', 'Head Fever'], // 2★
+    ['Bad Concussion', 'Burst Eardrum', 'Memory Gaps', 'Swamp Delirium'], // 2½★
+    ['Cracked Skull', 'Skull Fracture', 'Severe Concussion', 'Brain Fever'], // 3★
+    ['Dented Skull', 'Bleeding Ear', 'Lost Memories', 'Sleeping Sickness'], // 3½★
+    ['Brain Swelling', 'Shattered Temple', 'Lost Years', 'Brain Bleed'], // 4★
+    ['Caved Skull', 'Seizures', 'Deep Brain Bleed', 'Mind Rot'], // 4½★
+    ['Shattered Skull', 'Broken Mind', 'Crushed Skull', 'Brain Rot'], // 5★
+  ] },
+  face: { attr: 'CHA', names: [
+    ['Black Eye', 'Fat Lip', 'Scratched Cheek', 'Bloody Nose'], // 1★
+    ['Swollen Eye', 'Chipped Tooth', 'Cut Brow', 'Bruised Jaw'], // 1½★
+    ['Split Lip', 'Missing Tooth', 'Cut Cheek', 'Swollen Jaw'], // 2★
+    ['Broken Teeth', 'Torn Ear', 'Gashed Brow', 'Cracked Cheekbone'], // 2½★
+    ['Broken Nose', 'Broken Jaw', 'Burned Face', 'Torn Lip'], // 3★
+    ['Smashed Nose', 'Lost Ear', 'Scalded Face', 'Shattered Teeth'], // 3½★
+    ['Slashed Face', 'Lost Eye', 'Shattered Jaw', 'Branded Face'], // 4★
+    ['Torn Cheek', 'Severed Nose', 'Acid Scars', 'Crushed Cheekbone'], // 4½★
+    ['Ruined Face', 'Flayed Face', 'Mauled Face', 'Shattered Face'], // 5★
+  ] },
+  chest: { attr: 'CON', names: [
+    ['Bruised Ribs', 'Bad Cough', 'Winded Chest', 'Head Cold'], // 1★
+    ['Stomach Bug', 'Chest Cold', 'Cracked Rib', 'Fever'], // 1½★
+    ['Cracked Ribs', 'Flu', 'Food Poisoning', 'Shallow Stab'], // 2★
+    ['Broken Rib', 'Swamp Fever', 'Infected Cut', 'Dysentery'], // 2½★
+    ['Deep Gash', 'Broken Ribs', 'Pneumonia', 'Camp Fever'], // 3★
+    ['Stab Wound', 'Blood Poisoning', 'Bloody Flux', 'Festering Wound'], // 3½★
+    ['Punctured Lung', 'Lung Rot', 'Gangrene', 'Spotted Fever'], // 4★
+    ['Pierced Gut', 'Consumption', 'Black Lung', 'Wasting Sickness'], // 4½★
+    ['Gut Wound', 'Plague', 'Spilled Guts', 'Black Rot'], // 5★
+  ] },
 };
 
 // ------------------------------------------------------------ combat content (combat.md)
