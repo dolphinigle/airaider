@@ -715,7 +715,7 @@ function deriveOnce(C) {
   for (const b of C.buildings) {
     // the research holds the Prestige, the Build takes the price; a building researched at the start (the engine's START_RESEARCH: the
     // Library) holds none, its Build still bought (the audit, 2026-12-09)
-    if (!starts.has(b.name)) add(b.name, 'research + build', b.buildHalf ?? tierHalf(b.buildTier), 'build', !(C.startResearch ?? []).includes(b.name));
+    if (!starts.has(b.name)) add(b.name, 'research + build', b.buildHalf ?? tierHalf(b.buildTier), 'build', !(C.startResearch ?? []).includes(b.name) && !b.prestige); // D-1103 point 1289: a Prestige building's research holds none
     for (const n of b.nodes) {
       // a need's (dread's) items and servings are one-time purchases like any other (the designer, 2026-11-19: "the goods should be one
       // time purchases right?"); counted in their own column. They hold Prestige as the engine's nodeCost has it (items yes,

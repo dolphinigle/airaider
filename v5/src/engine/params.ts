@@ -334,8 +334,8 @@ export const P = {
       pct: 0.1, // balance-numbers.md "effectiveness": a gold level (D-1023); was +5%, D-0549): a good's tiles (production) or the building's mods (rules.ts buildingMods)
       baseGold: 2336, // balance-numbers.md "effectiveness": the first gold level costs one T4 purchase; was 2530
       growth: 1.5, // balance-numbers.md "effectiveness": each next gold level
-      prestige: 33, // balance-numbers.md "effectiveness": off production a gold level holds the T4 Prestige price; was 23
-      prestigeStep: 17, // balance-numbers.md "effectiveness": each next half of it more; was 12
+      prestige: 45, // balance-numbers.md "effectiveness": off production a gold level holds the T4 Prestige price; was 33
+      prestigeStep: 23, // balance-numbers.md "effectiveness": each next half of it more; was 17
       prestigeCap: 5,        // a Prestige building's levels are capped at this many a named step it stands at (Build counts as the first; the 2026-11-09 brief's settled lean)
     },
     // D-0549: every gatherer and workshop has tiles the workers' Base WP fills (tiles.ts); placeholders for the balancer
@@ -595,7 +595,7 @@ export const P = {
     // one week back at the recount of every week number that is a multiple of `refillWeeks` (12, 24, ...), before that week's spend.
     grace: { weeks: 3, refillWeeks: 12 },
     roomPrestige: 0,        // E-0357 (D-0854: "the MANPOWER should be the main gate not this"): a room or cell holds this much Prestige (was 1 + copies past the start: rooms waited on Prestige, the rungs' own currency, and stood full while the limit had space 50-70% of weeks 1-20)
-    purchase: [1, 5, 15, 33], // balance-numbers.md "time": the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier); was [1, 3, 9, 21]
+    purchase: [1, 8, 20, 45], // balance-numbers.md "time": the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier); was [1, 5, 15, 33]
   },
 
   // ------------------------------------------------------------ mercs, thralls, relics (mercs.md, D-0298, D-0299, D-0304; balance.md "Mercs")
