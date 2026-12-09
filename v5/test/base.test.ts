@@ -242,7 +242,7 @@ describe('work and production (B9–B14, B28)', () => {
   it.skip('B10: output = Σ[W × (1 + worker mods)] × (1 + building mods), W = 1 + 0.35(skill − 1)', () => {
     const s = rich(), [a, b] = s.roster.mercs.map(m => plain(m, { Nature: 5 }));
     a!.traits.push({ kind: 'personality', name: 'Diligent' });
-    a!.attrs.INT = 130; // Nature's attribute: D-0325, level 5 works at 5 × 1.15 = 5.75, × 1.03 for INT's own 1% a point (D-0334)
+    a!.attrs.CON = 130; // Nature's attribute (CON since D-1103 point 1304; was INT): D-0325, level 5 works at 5 × 1.15 = 5.75
     s.base.buildings.Farm!.tiles = Array(8).fill('vegetables'); // D-0549: tiles enough for all the work
     run(s, { t: 'buy', building: 'Farm', node: 'slot0' });
     run(s, { t: 'assign', unit: a!.id, building: 'Farm', job: 0 });

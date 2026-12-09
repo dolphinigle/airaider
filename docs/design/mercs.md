@@ -68,7 +68,7 @@ Built: the Food ladder (D-0426, D-0439), and the Drink ladder, the count from ga
 ### Skills
 - **Three kinds** (D-0296, D-0298); the list can grow with buildings.
   - **Combat (4), each a class with one attribute** (D-0556, D-0561 item 2): **Melee** (STR), **Ranged** (DEX), **Magic** (INT), **Spirit** (CHA). CON has none and still gives HP. The 15 old battle skills map to them (Two-handed, Polearm, Weapon and Shield, Dual Wield, Single Weapon, Unarmed, Berserk → Melee; Shooting, Throwing → Ranged; Fire, Frost, Lightning, Dark Magic → Magic; Holy Magic, Animal Companion → Spirit); data that named one (background skews, ticket leans, relic umbrellas, art, the magic workshops' Jobs: the Laboratory's Mage needs Magic, the Shrine's Priest Spirit, D-0574) reads the class.
-  - **Common (3), every merc has them:** Nature (CON; was INT, D-1103 point 1304), Athletics (CON), Survival (DEX) (D-1046: Survival replaces Mining, so the Work Yard, the Farm and the Hunter's Lodge, the early basic-needs producers, take any merc).
+  - **Common (3), every merc has them:** Nature (CON; was INT, [D-1249](../decisions/D-1249-nature-is-a-con-skill.md)), Athletics (CON), Survival (DEX) (D-1046: Survival replaces Mining, so the Work Yard, the Farm and the Hunter's Lodge, the early basic-needs producers, take any merc).
   - **Specific (14), only with a star:** Cooking (CON), Crafting (DEX), Tailoring (DEX), Mining (STR), Artistry (CHA), Negotiation (CHA), Leadership (CHA), Intimidation (STR), Lore (INT), Smithing (STR), Roguery (DEX), Animal Handling (CHA), Doctor (INT), Alchemy (INT).
 - **Minimum stars** (D-0298): a skill can only be held at or above them.
 
