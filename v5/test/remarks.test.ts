@@ -127,3 +127,21 @@ describe('D-1103 point 1311: faction quests trigger the mercs\' own comments', (
     expect(rival).toBeGreaterThan(0);
   });
 });
+
+describe('D-1103 point 1317: a merc in the wrong place in the line says so', () => {
+  it('a Ranged merc at the front, or a Melee one at the back, is a worried match; the right place is none', async () => {
+    const { placeBonus } = await import('../src/engine/fight');
+    let seen = 0;
+    for (let seed = 1; seed <= 10; seed++) {
+      const s = depart(seed, 2), run = s.quest.run!;
+      if (run.squad.length < 2) continue;
+      for (let i = 0; i < run.squad.length; i++) {
+        const order = [run.squad[i]!, ...run.squad.filter((_, j) => j !== i)], m = findMerc(s, order[0]!)!;
+        const got = squadMatches(s, { ...run, squad: order }).filter(x => x.id === m.id && /of the line/.test(x.about));
+        if (placeBonus(m, 0) < 0) { expect(got).toEqual([expect.objectContaining({ sure: false, about: expect.stringContaining('at the front of the line') })]); seen++; }
+        else expect(got).toEqual([]);
+      }
+    }
+    expect(seen).toBeGreaterThan(0);
+  });
+});

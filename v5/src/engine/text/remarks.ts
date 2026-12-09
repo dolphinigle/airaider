@@ -8,7 +8,7 @@
 
 import pool from '../data/remarks.json';
 import { raceLabel } from '../data/content';
-import { answersWeird, fightMerc, matchups } from '../fight';
+import { answersWeird, fightMerc, matchups, placeBonus } from '../fight';
 import { checkOdds } from '../quest/dialogue';
 import { checker } from '../quest/run';
 import { archetypeName, maxHp, unitArchetypes } from '../roster';
@@ -63,7 +63,7 @@ function chipWords(trait: string, good: boolean, f: string, cls: string, type: s
 export function squadMatches(s: GameState, run: Pick<Run, 'squad' | 'quest' | 'items'>): Match[] {
   const q = run.quest, mercs = run.squad.map(id => findMerc(s, id)).filter((m): m is Merc => !!m), w = q.faction?.weird, out: Match[] = [];
   const skills = [...new Set(q.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : [])))];
-  for (const m of mercs) {
+  mercs.forEach((m, pos) => {
     const f = first(m);
     for (const k of skills) if (checker(mercs, k)?.id === m.id && checkOdds(s, run, k) === 'very likely') out.push({ id: m.id, about: `a step ahead needs ${k}, and ${f} is good at it`, sure: true });
     if (w && answersWeird(m, w)) out.push({ id: m.id, about: w.kind === 'skill' ? `the client wants the fighting done with ${w.skill}, and that is how ${f} fights` : `the client wants ${raceLabel(w.race)} mercs, and ${f} is one`, sure: true });
@@ -74,7 +74,11 @@ export function squadMatches(s: GameState, run: Pick<Run, 'squad' | 'quest' | 'i
       : { id: m.id, about: `the job comes from the ${bare(tie.client.name)}, and ${f}'s people, the ${bare(tie.people.name)}, are in a ${tie.shape!.toLowerCase()} with them`, sure: false, tie: true });
     const fm = fightMerc(s, m, maxHp(m));
     for (const c of matchups(fm, q)) { const about = chipWords(c.trait, c.good, f, fm.cls, fm.type ?? ''); if (about) out.push({ id: m.id, about, sure: c.good }); }
-  }
+    // D-1103 point 1317 (the designer: "add another possible merc comment: commenting due to being the wrong position (eg archer at front)"):
+    // the squad's order is the line, front first; a merc standing where its class hits weaker (P.fight.place: Ranged at the front, Melee
+    // at the back) says so
+    if (placeBonus(m, pos) < 0) out.push({ id: m.id, about: `${f} stands ${pos === 0 ? 'at the front of the line' : 'at the back of the line'}, where ${f}'s ${CLASS_HITS[fm.cls] ?? 'blows'} land weaker: ${fm.cls === 'Ranged' ? 'a ranged fighter wants the back' : 'a close fighter wants the front'}`, sure: false });
+  });
   return out;
 }
 
