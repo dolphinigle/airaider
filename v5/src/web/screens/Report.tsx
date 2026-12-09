@@ -16,8 +16,8 @@ import { faceKey, useSpeakOnShow } from '../voice';
 import type { FactKind, FactPart, GameState, Merc, ReportSkillUp, RungPaid, TopicFact, WorkLine } from '../../engine/types';
 import type { ReportTalk } from '../../engine/quest/dialogue';
 import { BUILDINGS } from '../../engine/data';
-import { NEED_OF, P, moraleNeed, RESOURCE_GLYPH, RUNG_GLYPH, decayText, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, reportSections, rungsPaid, standingAt, questRoute, atHome, HOME_BACK, xpPct, type PrestigeBar } from '../../engine/index';
-import { KIND_ICON, SKILL_ICON, buildingImg, byId, goodIcon, mercImg, mercPlay, r1, unitById, type Act, type Mood } from '../look';
+import { NEED_OF, P, moraleNeed, RESOURCE_GLYPH, RUNG_GLYPH, decayText, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, stallNews, reportSections, rungsPaid, standingAt, questRoute, atHome, HOME_BACK, xpPct, type PrestigeBar } from '../../engine/index';
+import { KIND_ICON, SKILL_ICON, buildingImg, byId, cap, goodIcon, mercImg, mercPlay, r1, unitById, type Act, type Mood } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TicketChips } from '../icons';
 import { TypeIcon } from '../TypeIcon';
@@ -72,6 +72,25 @@ function InnResult({ s }: { s: GameState }) {
       <span aria-hidden="true">🍺</span>
       <span>{r.line}</span>
       {r.came.map(t => <TicketChips key={t.id} t={t} kindIcon={KIND_ICON[t.kind] ?? '❔'} />)}
+    </div>
+  );
+}
+
+/** D-1103 point 1299 (the designer: "new at market ... its tiny. should be its own card", "should be labeled as first time produced (now available
+ *  in market)"): the goods first produced this week, and the goods a Market build or tier up opened, as one card of goods. */
+function MarketNews({ s }: { s: GameState }) {
+  const n = stallNews(s);
+  if (!n.made.length && !n.opened.length) return null;
+  const row = (title: string, sub: string | null, goods: string[], testid: string) => goods.length > 0 && (
+    <div className="wr-mk-row" data-testid={testid}>
+      <h3 className="wr-mk-h">🏪 {title}{sub && <span className="wr-mk-sub">{sub}</span>}</h3>
+      <div className="wr-mk-goods">{goods.map(g => <span key={g} className="wr-mk-good" {...tip([cap(g), 'on sale at the Market'])}><GoodIcon good={g} /><b>{cap(g)}</b></span>)}</div>
+    </div>
+  );
+  return (
+    <div className="wr-mk" data-testid="report-market">
+      {row('First time produced', '(now available in the Market)', n.made, 'market-made')}
+      {row('The Market now sells', null, n.opened, 'market-opened')}
     </div>
   );
 }
@@ -419,7 +438,7 @@ function factBlocks(facts: TopicFact[]): ({ one: TopicFact } | { kind: FactKind;
 }
 
 function Sections({ s }: { s: GameState }) {
-  const secs = reportSections(s.report!);
+  const secs = reportSections(s.report!).map(x => ({ ...x, facts: x.facts.filter(f => f.kind !== 'stall') })); // point 1299: the Market news is its own card (MarketNews)
   const first = secs.flatMap(x => x.talk)[0], fm = first ? unitById(s, first.unit) : undefined;
   useSpeakOnShow(fm, first ? faceKey((first.face as Mood | undefined) ?? TALK_MOOD[first.about ?? ''] ?? 'neutral') : null, `${s.report!.week}:${first?.unit}`); // D-0785
   if (!secs.length) return null;
@@ -668,6 +687,7 @@ export function Report({ s, cs, send, aiWait, prepping, onClose }: ScreenProps &
         </div>
       )}
       {news.length > 0 && <div className="wr-news" data-testid="report-news">{news.map((x, i) => <div key={i} className="wr-new"><span className="wr-newic" aria-hidden="true">{x.icon}</span><span>{x.l.replace(/ \(D-\d+\)/g, '')}</span></div>)}</div>}
+      <MarketNews s={s} />
       <InnResult s={s} />
       <div className="wr-pagebar">
         <span className="wr-pages" role="tablist">{pages.map(p => (

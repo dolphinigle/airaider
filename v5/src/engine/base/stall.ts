@@ -116,15 +116,33 @@ export function buyTopUp(s: GameState, t: StallTopUp, forWhat: string, ev: GameE
 /**
  * Point 1294: after the week's home work, each good made for the first time is recorded (its week), so it sells from the next week; the
  * ones that will then be on sale (an open tier, a family, not a basic) are this week's news (`newOnStall`, a worker who made each: the
- * report's line and its comment, week/topics.ts and notes.ts). A save from before the record counts its first week without news.
+ * report's line and its comment, week/topics.ts and notes.ts). Point 1299: the first week announces too.
  */
 export function recordFirstMade(s: GameState, work: WorkLine[]): void {
-  const fresh = s.base.firstMade === undefined, fm = (s.base.firstMade ??= {});
+  const fm = (s.base.firstMade ??= {}); // point 1299: a game's first week announces too (no old-save guard: no save compatibility yet)
   s.base.newOnStall = [];
   for (const [g, f] of Object.entries(s.base.flows)) {
     if (!(f.made > 1e-9) || fm[g] != null) continue;
     fm[g] = s.week;
-    if (fresh || STALL_BASICS.includes(g) || !goodFamily(g) || !tierOpen(s, GOODS[g]?.tier ?? 9)) continue;
+    if (STALL_BASICS.includes(g) || !goodFamily(g) || !tierOpen(s, GOODS[g]?.tier ?? 9)) continue;
     s.base.newOnStall.push({ good: g, unit: work.find(w => (w.made[g] ?? 0) > 1e-9)?.unit ?? '' });
   }
+}
+
+/** D-1103 point 1299: the week's Market news, both UIs: `made`, the goods first produced this week (on sale from next week; the designer: "should
+ *  be labeled as first time produced (now available in market)"); `opened`, the goods of a tier the Market opened this week (built or a tier
+ *  up) that were already made. */
+export function stallNews(s: GameState): { made: string[]; opened: string[] } {
+  const made = (s.base.newOnStall ?? []).map(x => x.good), mk = (s.raised ?? []).some(b => b.building === MARKET), mt = s.base.buildings[MARKET]?.tier ?? 0;
+  const opened = mk ? stallFamilies(s).filter(f => f.open && f.tier === mt).flatMap(f => f.goods).filter(g => !STALL_BASICS.includes(g) && !made.includes(g)) : [];
+  return { made, opened };
+}
+
+/** D-1103 point 1299 (the designer: "the tiles menu in production should indicate if doing that tile will unlock a new market item"): a good
+ *  never made that the Market will sell once it is (a family good, not a basic); null otherwise. `now`: its tier is open, so it sells
+ *  from the week after it is first made; else it waits for the Market's tier too. */
+export function stallUnlock(s: GameState, good: string): { now: boolean; text: string } | null {
+  if (STALL_BASICS.includes(good) || !goodFamily(good) || s.base.firstMade?.[good] != null) return null;
+  const t = GOODS[good]?.tier ?? 9, now = tierOpen(s, t);
+  return { now, text: now ? 'First time produced: the Market sells it from next week' : `First time produced: the Market sells it once it reaches tier ${t}` };
 }

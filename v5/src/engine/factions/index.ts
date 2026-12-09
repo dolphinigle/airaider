@@ -131,6 +131,11 @@ function startFree(s: GameState, f: FactionDef, step: number): LaneReward {
   const better = chance(r, F.betterChance), star = F.free.find(v => v.step === step)!.star + (better ? 0.5 : 0);
   return { step, need: better ? F.freeWeeks.better : F.freeWeeks.usual, fill: 0, kind: 'unit', star };
 }
+/** D-1103 point 1299: a lane's first reward starts P.factions.headStart filled (to draw the player to the Embassy). */
+function head(lane: LaneState, r: LaneReward): LaneReward {
+  if (!lane.begun) { r.fill = r.need * P.factions.headStart; lane.begun = true; }
+  return r;
+}
 /** Point 382: the saved reward of the highest step favour has reached again, taken off the saved list. */
 function resume(lane: LaneState, step: number): LaneReward | null {
   let at = -1;
@@ -145,7 +150,7 @@ function resume(lane: LaneState, step: number): LaneReward | null {
 function advance(s: GameState, f: FactionDef, lane: LaneState, step: number, rate: number, start: (step: number) => LaneReward, ev: GameEvent[], lines: string[]): void {
   if (lane.cur && lane.cur.step > step) { lane.saved.push(lane.cur); lane.cur = null; }
   if (!step) return;
-  lane.cur ??= resume(lane, step) ?? start(step);
+  if (!lane.cur) lane.cur = resume(lane, step) ?? head(lane, start(step));
   lane.cur.fill += rate;
   while (lane.cur && lane.cur.fill + EPS >= lane.cur.need) {
     const done = lane.cur, left = done.fill - done.need;
@@ -270,6 +275,7 @@ export interface LaneView { step: number; fill: number; need: number; unit: 'WP'
 export interface FactionView {
   def: FactionDef; favour: number; worthWp: number; step: number; next: number | null; decay: number; questsOpen: boolean; debt: boolean;
   value: LaneView | null; free: LaneView | null; tiles: number; target: number | null;
+  fresh: { value: boolean; free: boolean }; // point 1299: the lane's first reward has not started (it starts P.factions.headStart filled)
 }
 const laneView = (lane: LaneState | undefined, step: number, rate: number, unit: LaneView['unit']): LaneView | null => {
   if (!lane?.cur && !lane?.saved.length && !step) return null;
@@ -283,10 +289,11 @@ export function factionView(s: GameState, f: FactionDef): FactionView {
     questsOpen: questsOpen(s, f.id), debt: fav < 0,
     value: laneView(ln?.value, v?.step ?? 0, giftRate(fav), 'WP'), free: laneView(ln?.free, fr?.step ?? 0, fr ? 1 : 0, 'weeks'),
     tiles: b?.tiles.filter(k => k === favourKey(f)).length ?? 0, target: b?.targets?.[favourKey(f)] ?? null,
+    fresh: { value: !ln?.value.begun, free: !ln?.free.begun },
   };
 }
-const meter = (l: LaneView | null, what: string): string => {
-  if (!l) return `${what}: not reached`;
+const meter = (l: LaneView | null, what: string, fresh = false): string => {
+  if (!l) return `${what}: not reached${fresh ? `, starts ${Math.round(P.factions.headStart * 100)}% done` : ''}`;
   const saved = l.saved.length ? ` · saved: ${l.saved.map(x => `${x.step}'s ${r1(x.fill)}/${r1(x.need)}`).join(', ')}` : '';
   const unit = l.unit === 'WP' ? '⚒ work' : l.unit; // D-1103 point 1230: no WP on the faction screens
   return l.need ? `${what} (${l.step}): ${r1(l.fill)} / ${r1(l.need)} ${unit}${l.rate ? ` (+${r1(l.rate)} a week)` : ' (paused: favour below its step)'}${saved}` : `${what}: paused${saved}`;
@@ -305,7 +312,7 @@ export function factionLines(s: GameState): string[] {
     const v = factionView(s, f);
     out.push(
       `${i + 1}. ${f.name} [banner ${f.banner.join(' / ')}: ${f.mark}] · ${raceLabel(f.race)} · favour ${whole(favourShown(v.favour))}${v.debt ? ' (DEBT)' : ''}${dealWeight(s, f.id) ? ` · ${dealWeight(s, f.id)} share${dealWeight(s, f.id) === 1 ? '' : 's'} of faction work` : ''} (worth ${Math.round(v.worthWp * P.base.wpToGold)} gold) · step ${v.step || 'none'}${v.next ? `, next ${v.next}` : ''} · ${v.decay > 0.005 ? `decay −${Math.round(v.decay)} a week` : 'no decay'}${v.questsOpen ? ' · quests open' : ''} · ${v.tiles} Embassy tile${v.tiles === 1 ? '' : 's'}${v.target != null ? `, until ${v.target}` : ''}`,
-      `     ${meter(v.value, 'Gift')} · ${meter(v.free, 'Unit')}`,
+      `     ${meter(v.value, 'Gift', v.fresh.value)} · ${meter(v.free, 'Unit', v.fresh.free)}`,
       `     ${factionPeopleLine(s, f)}. ${f.home}. ${f.story}`,
       `     Leans: ${f.lean ?? 'no loot lean'}; its skills ${f.skills.join(', ')}; T5 blueprint: ${f.t5}${hasBlueprint(s, t5Blueprint(f.t5)) ? ' (OWNED)' : ''}; ${raceLabel(f.race)} search blueprint${hasBlueprint(s, raceBlueprint(f.race)) ? raceSearched(s, f.race) ? ' (owned, search bought)' : ' (OWNED: buy the free search)' : ' (not yet)'}`,
     );
@@ -392,7 +399,9 @@ export function embassyView(s: GameState, flows: readonly { good: string; made: 
     else [tone, status] = ['muted', 'Steady'];
     const w = dealWeight(s, f.id);
     const jobs = w ? `${Math.round((w / Math.max(1, weights)) * 100)}% of faction quests and offers are theirs` : fav < 0 ? 'In debt: no quests from them' : `No quests from them under ${F.questsAt}`;
-    const lane = (l: LaneView | null, open: number, unit: 'gift' | 'unit'): EmbassyLane => {
+    const lane = (l: LaneView | null, open: number, unit: 'gift' | 'unit', fresh: boolean): EmbassyLane => {
+      const hs = Math.round(P.factions.headStart * 100); // point 1299: the first reward is already part done
+      if ((!l || !l.need) && fresh) return { fill: P.factions.headStart, need: 1, text: `Starts at ${open}, ${hs}% done`, tip: `Starts when favour reaches ${open}, already ${hs}% done.` };
       if (!l || !l.need) return { fill: 0, need: 0, text: `Starts at ${open}`, tip: `Starts when favour reaches ${open}.` };
       const left = l.need - l.fill, text = l.rate ? `In ~${weeksFor(left, l.rate)} wk` : `Paused under ${l.step}`;
       return unit === 'gift'
@@ -413,7 +422,7 @@ export function embassyView(s: GameState, flows: readonly { good: string; made: 
     return {
       def: f, favour: fav, gain, decay, net, step: v.step, next: v.next, from: fav < 0 ? debt : v.step, to: fav < 0 ? 0 : v.next ?? v.step,
       tone, status, why, jobs, lean: f.lean ? `Their gifts lean to ${f.lean}s` : 'Their gifts lean to nothing', tiles: v.tiles, target: v.target, steps,
-      gift: lane(v.value, F.value[0]!.step, 'gift'), unit: lane(v.free, F.free[0]!.step, 'unit'), saved, blueprints,
+      gift: lane(v.value, F.value[0]!.step, 'gift', v.fresh.value), unit: lane(v.free, F.free[0]!.step, 'unit', v.fresh.free), saved, blueprints,
     };
   });
   return {

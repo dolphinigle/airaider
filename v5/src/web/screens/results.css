@@ -401,3 +401,10 @@
   .wr-page { justify-content: center; gap: var(--s1); padding: var(--s1) var(--s2); white-space: nowrap; }
   .wr-page .wr-pgic { display: none; } /* the label says it; three pages fit one row at 420 */
 }
+/* D-1103 point 1299: the Market news card (first time produced; a Market tier opened) */
+.wr-mk { display: grid; gap: var(--s2); padding: var(--s3); border: 2px solid var(--ok); border-radius: var(--r); background: var(--panel); }
+.wr-mk-h { margin: 0; font: 700 var(--t-md)/1.2 var(--body); }
+.wr-mk-sub { margin-left: var(--s2); font: 600 var(--t-sm) var(--body); color: var(--ink-2, var(--ink)); }
+.wr-mk-goods { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.wr-mk-good { display: inline-flex; align-items: center; gap: var(--s2); padding: var(--s1) var(--s3) var(--s1) var(--s1); border: 1px solid var(--edge); border-radius: var(--r-pill); background: var(--card); font: 600 var(--t-sm) var(--body); }
+.wr-mk-good img, .wr-mk-good svg { width: 40px; height: 40px; }

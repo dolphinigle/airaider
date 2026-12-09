@@ -3,7 +3,7 @@
 
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
 import { traitMoraleOf } from '../../engine/base/week';
-import { EMBASSY, buildingFlows, buildingFlowsText, embassyLines } from '../../engine/index';
+import { EMBASSY, stallUnlock, buildingFlows, buildingFlowsText, embassyLines } from '../../engine/index';
 import { payWords } from '../../engine/contracts';
 import { BATTLE_ITEMS, BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUILDING, NEEDS, decorName, needName } from '../../engine/data';
 import {
@@ -159,8 +159,8 @@ function tileLines(s: GameState, b: BuildingState, cs: Choice[]): string[] {
   out.push('  Production this week:');
   for (const g of v.goods) {
     const ins = g.inputs.length ? ` · ${g.ratio ?? 'eats'} (in stock: ${g.inputs.map(x => `${x.good} ${r1(x.have)}`).join(', ')})` : '';
-    const many = g.picks.length > 1;
-    out.push(`    ${g.good}${g.gateText ? ` [${g.gateText}${g.met ? '' : `; best here ${v.best}`}]` : ''}: ${g.tiles} tile${g.tiles === 1 ? '' : 's'}${many ? '' : ` (+${r1(g.perTile)} a full tile)`} · +${r1(g.units)} this week · stock ${r1(g.stock)}${g.target != null ? `/${g.target}` : ' (no target)'}${many ? '' : ins}`);
+    const many = g.picks.length > 1, un = stallUnlock(s, g.good); // D-1103 point 1299: a good never made that opens at the Market
+    out.push(`    ${g.good}${un ? ` [${un.text}]` : ''}${g.gateText ? ` [${g.gateText}${g.met ? '' : `; best here ${v.best}`}]` : ''}: ${g.tiles} tile${g.tiles === 1 ? '' : 's'}${many ? '' : ` (+${r1(g.perTile)} a full tile)`} · +${r1(g.units)} this week · stock ${r1(g.stock)}${g.target != null ? `/${g.target}` : ' (no target)'}${many ? '' : ins}`);
     // D-0871: a good with several recipes here: one tile pick a recipe, each with its key to paint
     if (many) for (const k of g.picks) out.push(`      ${k.label} [paint "${k.key}"]: ${k.tiles} tile${k.tiles === 1 ? '' : 's'} (+${r1(k.perTile)} a full tile) · ${k.ratio} (in stock: ${k.inputs.map(x => `${x.good} ${r1(x.have)}`).join(', ')})`);
   }

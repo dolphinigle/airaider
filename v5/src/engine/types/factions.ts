@@ -9,7 +9,7 @@
  */
 export interface LaneReward { step: number; need: number; fill: number; kind: 'pull' | 'unit' | 'race' | 't5'; star?: number }
 /** A lane: the reward in progress and the rewards saved when favour fell below their step (point 382: resumed on a climb back). */
-export interface LaneState { cur: LaneReward | null; saved: LaneReward[] }
+export interface LaneState { cur: LaneReward | null; saved: LaneReward[]; begun?: boolean } // begun: its first reward has started (it starts P.factions.headStart filled)
 export interface FactionLanes { value: LaneState; free: LaneState }
 
 export interface FactionsState {

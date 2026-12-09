@@ -130,7 +130,7 @@ main.stagewrap.wide { position: relative; display: block; max-width: none; paddi
    look; D-1103 point 1223 parted them): Build's slots to open (dashed, teal), "+ Build here" on open slots, the dragged room's ghost and
    its green or red target, its help tray; Decorate's decorations' names and the chest tray under the stage. Build's rooms and stairs,
    Decorate's decorations take the pointer to be dragged. */
-.hold[data-layer="build"] .hworld > .hroom[data-building], .hold[data-layer="build"] .hworld > .hstair, .hold[data-layer="decor"] .hworld > .hdecor { pointer-events: auto; cursor: grab; }
+.hold[data-layer="build"] .hworld > .hroom[data-building], .hold[data-layer="decor"] .hworld > .hstair, .hold[data-layer="decor"] .hworld > .hdecor { pointer-events: auto; cursor: grab; }
 .hpill { display: inline-flex; align-items: center; gap: 4px; min-height: 30px; padding: 0 14px; border-radius: 15px; border: 1.5px solid #f3ece0; background: #1d1712; color: #fff;
   font: 700 var(--t-sm)/1 var(--body); white-space: nowrap; cursor: pointer; box-shadow: var(--sh1); }
 .hpill:hover:not(:disabled), .hpill:focus-visible { filter: brightness(1.25); }

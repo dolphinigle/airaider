@@ -29,7 +29,7 @@ import { lessonFor } from '../base/training';
 import { awayNow, trainerOutput, trainersOf } from '../base/training';
 import { INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, meanTicketStar, reliquaryE, ticketIrs, timesText } from '../roster/index';
 import { stallFamilies } from '../base/stall';
-import { liftLevel } from '../base/tree';
+import { liftLevel, MARKET } from '../base/tree';
 import { choices, step } from '../index';
 
 const EPS = 1e-9;
@@ -355,7 +355,9 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
       const parts = [raisesText(rs)];
       if (name === OFFICE) parts.push(officeText(n.tier, n.tier - 1)); // D-0644: the office's board grows with its tier steps
       if (name === 'War Room') parts.push('quests pay more'); // D-1019: its Effectiveness raises the reward budget
+      if (name === MARKET) parts.push(`sells tier ${n.tier} goods`); // D-1103 point 1294: a Market tier step opens its tier of goods, each from the week after the company first makes it
       if (opened) parts.push(opened);
+      if (name === MARKET) return { effect: e('opens', `goods:T${n.tier}`, 0, '', null, opens.map(o => o.id)), line: parts.filter(Boolean).join(' · ') }; // point 1294: no Effectiveness
       return { effect: e('eff', 'building', rs[0]?.amount ?? 0, '%', null, opens.map(o => o.id)), line: parts.filter(Boolean).join(' · ') };
     }
     case 'slot': {

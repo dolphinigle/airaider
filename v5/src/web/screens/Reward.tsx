@@ -16,7 +16,7 @@ import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon, pct, squadUnit, unit
 import { GoodIcon } from '../GoodIcon';
 import { ChoiceBtn } from '../ui';
 import { Rest } from './parts';
-import { LeanChips, TicketStar, BaseStar } from '../icons';
+import { LeanChips, TicketStar, BaseStar, ValueChip } from '../icons';
 import type { ScreenProps } from './props';
 import { Badge, Chip, CountUp, NodeChip, Panel, PortraitCard, tip } from '../kit';
 import './results.css';
@@ -35,7 +35,7 @@ function TicketCard({ t, c, send, rare }: { t: Ticket; c?: Choice; send: ScreenP
     <div className={`rw-ticket rc-${starColor(t.star)}${c ? '' : ' opened'}${rare ? ' rare' : ''}`} data-testid="ticket-card" {...tip([c?.label ?? 'Opened', `Lv ${t.level}`])}>
       {rare && <span className="rw-tbadge"><Badge kind="new" tip={['Rare find']} /></span>}
       <span className="rw-tkind" aria-hidden="true">{KIND_ICON[t.kind] ?? '❔'}</span>
-      {mat ? <BaseStar n={t.star} /> : <TicketStar kind={t.kind} star={t.star} size="xs" />}
+      {mat ? <><BaseStar n={t.star} />{t.value != null && <ValueChip value={t.value} />}</> : <TicketStar kind={t.kind} star={t.star} size="xs" />}{/* D-1103 point 1299: a relic reward shows its Value */}
       <LeanChips leans={t.leans ?? []} />
       {c ? <ChoiceBtn c={c} send={send} kind="small">Open</ChoiceBtn> : <span className="rw-topen" aria-label="opened">✓</span>}
     </div>

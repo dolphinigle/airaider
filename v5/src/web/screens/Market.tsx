@@ -122,7 +122,7 @@ function Short({ s, held, order, set, rows }: { s: GameState; held: Map<string, 
   );
 }
 /** D-1138 (FT-049): the stall by family (tabs), the open tiers' goods as cards, each locked tier one line with what opens it; D-1103 point 1294:
- *  an open tier's goods not made yet listed under the shelf (each sells from the week after the company first makes it). */
+ *  a good sells from the week after the company first makes it, and one not made yet is not listed (the designer: "dont bother telling which goods are not made yet"). */
 function Stall({ s, held, order, set, fam, setFam }: { s: GameState; held: Map<string, Held>; order: Order; set: (g: string, n: number) => void; fam: string; setFam: (f: string) => void }) {
   const all = stallFamilies(s), closed = marketClosed(s), closing = marketClosing(s);
   const names = [...new Set(all.map(f => f.family))], tiers = all.filter(f => f.family === fam), open = tiers.filter(f => f.open), shut = tiers.filter(f => !f.open);
@@ -134,7 +134,6 @@ function Stall({ s, held, order, set, fam, setFam }: { s: GameState; held: Map<s
       {open.length > 0 && !closed && <div className="mk-shelf">{open.flatMap(f => f.goods.map(g => <GoodCard key={g} s={s} good={g} h={held.get(g)} n={order[g] ?? 0} set={set} />))}</div>}
       <div className="mk-locks">
         {open.map(f => <span key={f.tier} hidden data-testid="stall-family" data-open="yes" />)}
-        {open.filter(f => f.later.length).map(f => <span key={`l${f.tier}`} className="mk-lockline" data-testid="stall-later" {...tip([`${f.family}, tier ${f.tier}: not made yet`, f.later.map(cap).join(', '), 'each sells from the week after your buildings first make it'])}>⏳ T{f.tier} · not made yet: {f.later.map(cap).join(', ')}</span>)}
         {shut.map(f => <span key={f.tier} className="mk-lockline" data-testid="stall-family" data-open="no" {...tip([`${f.family}, tier ${f.tier}`, [...f.goods, ...f.later].map(cap).join(', '), `opens with ${f.label}, then each good the week after your buildings first make it`])}>🔒 T{f.tier} · {f.goods.length + f.later.length} goods{open.length ? '' : <> · <b>{f.label}</b></>}</span>)}
       </div>
     </div>

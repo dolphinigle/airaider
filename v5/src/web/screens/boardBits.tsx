@@ -7,7 +7,7 @@ import type { FactionDef } from '../../engine/data/factions';
 import { itemLabel, itemText, ticketShown, RARITY_COLOR, LOOT_RARITY, dropLabel, dropWords, factionOf } from '../../engine/index';
 import { KIND_ICON, PROPS, subtypeImg, typeImg } from '../look';
 import { GoodIcon } from '../GoodIcon';
-import { StarRow } from '../icons';
+import { StarRow, ValueChip } from '../icons';
 import { tip } from '../kit';
 
 /** Drawn marks (no emoji): the coin, a skull, an empty squad seat. */
@@ -53,6 +53,6 @@ export function Loot({ d, short, note, testid = 'reward-drop' }: { d: Drop; shor
     : [d.ticket.kind === 'relic' ? <img src={typeImg()} alt="" draggable={false} /> : <Seat />, d.ticket.kind[0]!.toUpperCase() + d.ticket.kind.slice(1), d.ticket.star,
       [`${KIND_ICON[d.ticket.kind] ?? ''} ${ticketShown(d.ticket)}`, 'part of the reward: an Unknown, comes home when its node is passed']];
   return <span className={`qb-loot rar-${rar}${short ? ' short' : ''}`} data-testid={testid} data-kind={d.kind} {...(d.kind === 'goods' ? { 'data-good': d.good } : {})} {...tip(note ? [...lines.slice(0, -1), note] : lines)}>
-    <span className="qb-lpic">{pic}</span>{short ? (d.kind === 'goods' ? <b>{d.qty}</b> : null) : <span className="qb-lname"><b>{label}</b>{stars ? <StarRow n={stars} size="xs" tip={false} /> : null}</span>}</span>;
+    <span className="qb-lpic">{pic}</span>{short ? (d.kind === 'goods' ? <b>{d.qty}</b> : null) : <span className="qb-lname"><b>{label}</b>{stars ? <StarRow n={stars} size="xs" tip={false} /> : null}{d.kind === 'ticket' && d.ticket.kind === 'relic' && d.ticket.value != null ? <ValueChip value={d.ticket.value} /> : null}</span>}</span>; // D-1103 point 1299: a relic reward shows its Value
 }
 

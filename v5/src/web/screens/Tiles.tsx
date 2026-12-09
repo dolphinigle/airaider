@@ -6,7 +6,8 @@
 
 import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
-import { AUTO_NODE, AUTO_WHAT, RESOURCE_GLYPH, autoLevel, autoNodeCost, autoNodeName, autoNodeReady, autoOn, stepName, buildingFlows, previewWeek, stockView, tileView, tileWaste, type TileCell, type TileGood, type TilePick, type TileView } from '../../engine/index';
+import { AUTO_NODE, AUTO_WHAT, RESOURCE_GLYPH, autoLevel, autoNodeCost, autoNodeName, autoNodeReady, autoOn, stallUnlock, stepName, buildingFlows, previewWeek, stockView, tileView, tileWaste, type TileCell, type TileGood, type TilePick, type TileView } from '../../engine/index';
+import { GOODS } from '../../engine/data';
 import { factionOfGood, goodBg, goodImg, mercImg, mercPlay, tileImg } from '../look';
 import { Frames } from '../ui';
 import { GoodIcon } from '../GoodIcon';
@@ -93,20 +94,21 @@ function Mode({ s, b, cs, send }: { s: GameState; b: BuildingState; cs: Choice[]
 }
 
 /** The tile picker: the building's recipe tiles (D-0871: one a recipe, "oil ← fish"; icon, name, a full tile's units) and Clear. */
-function Picker({ b, v, at, tile, onClose, send }: { b: BuildingState; v: TileView; at: HTMLElement | null; tile: number; onClose: () => void; send: Send }) {
+function Picker({ s, b, v, at, tile, onClose, send }: { s: GameState; b: BuildingState; v: TileView; at: HTMLElement | null; tile: number; onClose: () => void; send: Send }) {
   const paint = (key: string | null, label?: string): void => { onClose(); send({ id: 'paint', label: `Paint tile ${tile + 1} ${label ?? 'empty'}`, cmd: { t: 'paint', building: b.name, tile, good: key } }); };
   return (
     <Popover anchor={at} open={!!at} onClose={onClose} title={`Tile ${tile + 1}`} testid="tile-picker">
       <div className="tl-picks">
         {v.picks.map(g => {
+          const un = stallUnlock(s, g.good); // point 1299: a tile that would open a Market good says so
           return (
             <button key={g.key} type="button" className={`tl-pick${b.tiles[tile] === g.key ? ' on' : ''}`} onClick={() => paint(g.key, g.label)} data-testid="tile-pick" data-key={g.key}
-              {...tip([cap1(g.label), g.ratio ?? 'made from nothing', g.inputs.length ? `in stock: ${g.inputs.map(x => `${x.good} ${num(x.have)}`).join(', ')}` : null])}>
+              {...tip([cap1(g.label), g.ratio ?? 'made from nothing', g.inputs.length ? `in stock: ${g.inputs.map(x => `${x.good} ${num(x.have)}`).join(', ')}` : null, un?.text])}>
               {/* E-0441: a recipe's row shows its own tile picture (the cow, the goat), a single-recipe good its icon */}
               {g.key.includes('/') && tileImg(b.name, g.key)?.includes('--')
                 ? <span className="tl-pic tl-ptile" style={{ backgroundImage: `url(${tileImg(b.name, g.key)})` }} aria-hidden="true" />
                 : <span className="tl-pic" style={{ background: goodBg(g.good) }}><GoodIcon good={g.good} /></span>}
-              <span className="tl-pname">{cap1(g.label)}{g.gateText && <small className={`tl-pgate${g.met ? '' : ' no'}`}>{g.met ? g.gateText : `Needs ${g.gateText} · best here ${v.best}`}</small>}</span>
+              <span className="tl-pname">{cap1(g.label)}{g.gateText && <small className={`tl-pgate${g.met ? '' : ' no'}`}>{g.met ? g.gateText : `Needs ${g.gateText} · best here ${v.best}`}</small>}{un && <small className={`tl-pmk${un.now ? '' : ' later'}`} data-testid="tile-pick-market">🏪 {un.now ? 'new at the Market' : `Market tier ${GOODS[g.good]?.tier ?? ''}`}</small>}</span>
               <Chip size="sm" icon={<GoodIcon good={g.good} />} n={`+${num(g.perTile)}`} tip={[cap1(g.label), `a full tile makes ${num(g.perTile)} a week`]} />
             </button>
           );
@@ -219,7 +221,7 @@ export function TileGrid({ s, b, cs, send, cols: fixed, side, under }: { s: Game
       {side === undefined ? <BuildingGoods s={s} b={b} v={v} cs={cs} send={send} /> : side}
       </div>
       {v.warns.length > 0 && <p className="tl-warn" data-testid="tile-warn">{v.warns.join(' · ')}</p>}
-      {at && <Picker b={b} v={v} at={at.el} tile={at.i} onClose={() => setAt(null)} send={send} />}
+      {at && <Picker s={s} b={b} v={v} at={at.el} tile={at.i} onClose={() => setAt(null)} send={send} />}
     </Panel>
   );
 }

@@ -1242,6 +1242,7 @@ innRows: [
       { step: 1000, star: 4, level: 21, share: 3.85 },
     ] as { step: number; star: number; level: number; share: number }[], // share: D-1103 point 1239, the unit lane's part of the decay in WP a week (0.1 of an Embassy worker at its row, balance-numbers.md "factions"); the gift lane fills by the rest
     freeWeeks: { usual: 10.5, better: 16.5, blueprint: 12 },
+    headStart: 0.5,          // D-1103 point 1299 (the designer: "to motivate players for embassy, all the tracks should at start of game start at 50% filled"): each lane's first reward starts this full
     betterChance: 0.25,      // D-1103 point 429: one time in 4 half a star above
     // D-1103 points 428-429: recruit : captive 2 : 1 (the designer's "captives half of the recruits"), its loot lean 5 (Recruit lean 5 : 1,
     // Captive lean 2 : 5); with no pens always a recruit

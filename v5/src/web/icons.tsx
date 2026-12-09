@@ -158,8 +158,8 @@ export function WhoIcons({ m }: { m: Merc }) {
   return traits.length ? <span className="sks who-icons">{traits.map(t => <TraitIcon key={t.name} kind={t.kind} name={t.name} lean={t.lean} />)}</span> : null;
 }
 /** A ticket in one inline run (a line of other things, the Run's banked line): kind icon, its star, its lean chips; no flavor. */
-export const TicketChips = ({ t, kindIcon, no }: { t: { kind: string; star: number; leans?: Lean[] }; kindIcon: string; no?: number }) => (
-  <span className="chips"><TicketNo no={no} /><span aria-hidden="true">{kindIcon}</span>{t.kind === 'relic' ? <BaseStar n={t.star} /> : <><TicketStar kind={t.kind} star={t.star} size="xs" /><LeanChips leans={t.leans ?? []} /></>}</span>
+export const TicketChips = ({ t, kindIcon, no }: { t: { kind: string; star: number; leans?: Lean[]; value?: number }; kindIcon: string; no?: number }) => (
+  <span className="chips"><TicketNo no={no} /><span aria-hidden="true">{kindIcon}</span>{t.kind === 'relic' ? <><BaseStar n={t.star} />{t.value != null && <ValueChip value={t.value} />}</> : <><TicketStar kind={t.kind} star={t.star} size="xs" /><LeanChips leans={t.leans ?? []} /></>}</span>
 );
 
 // ------------------------------------------------------------ the tooltip layer: instant on hover and focus, long-press on touch

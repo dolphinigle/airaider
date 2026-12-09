@@ -47,7 +47,7 @@ export { LIFT_NODE, PORTIONS_NAME, TOGGLE_LIFT, SUPPLIES_NAME, nodeRecipes, reci
 export { AUTO_NODE, autoNodeName, BEDS_NODE, bedWord, housingCapAt, CAPTIVE_MARKET, KIN_NODE, SHARP_NODE, EXACT_NODE, KIN_NODES, PLACE_NODE, hasPlaceNode, isPlaceNode, placeBuyName, placeName, placeShut, YARD_NAME, PRISON, DECAY_NODE, ESCAPE_NODE, RELIQUARY, autoNodeCost, baseSlots, boostCost, boostPct, boostGoods, buildCost, buildTier, goodValue, stallGold, hasEff, isHousing, itemDrawShare, isProduction, needItems, nodeCost, treeOf, unitWork, inputUnits, itemPoints, itemWp, rationDraw, NEED_OF } from './tree';
 export type { Cost } from './tree';
 export { MARKET, STALL_FAMILIES, familyGoods, goodFamily } from './tree';
-export { STALL_BASICS, buyGoods, buyTopUp, buyWhy, familyOpen, onStall, recordFirstMade, stallReady, tierOpen, stallCost, stallFamilies, stallGoods, stallSelling, stallTopUp, stallUnit, topUpGoodsText, type StallFamilyView, type StallTopUp, type TopUpGood } from './stall';
+export { STALL_BASICS, buyGoods, buyTopUp, buyWhy, familyOpen, onStall, recordFirstMade, stallNews, stallUnlock, stallReady, tierOpen, stallCost, stallFamilies, stallGoods, stallSelling, stallTopUp, stallUnit, topUpGoodsText, type StallFamilyView, type StallTopUp, type TopUpGood } from './stall';
 
 // ------------------------------------------------------------ the opening
 

@@ -71,7 +71,7 @@ describe('embassyView (the Embassy page)', () => {
     expect(r.steps.map(x => x.gives.map(g => `${g.text} ${g.tip}`).join(' ')).join(' ')).not.toMatch(/WP|lane|share/);
     s.factions!.blueprints.push(raceBlueprint('elf'));
     expect(row(s, 'woods').steps[1]!.gives.map(g => g.text).join(' ')).not.toMatch(/search/);
-    expect(r.gift.text).toBe('Starts at 40'); // no lane has run yet
+    expect(r.gift.text).toBe('Starts at 40, 50% done'); // no lane has run yet; D-1103 point 1299: its first reward starts half full
     expect(r.from).toBe(160); expect(r.to).toBe(320);
   });
 

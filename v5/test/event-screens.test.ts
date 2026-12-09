@@ -42,7 +42,7 @@ describe('D-1126: Market Closed on both UIs (D-1103 point 478: was Washed-Out Ro
     expect(gui(Market, t)).not.toContain('Needs the Trader');
     expect(renderScreen(t, choices(t))).toContain('Market stall: goods in any amount'); // D-1138
     expect(renderScreen(t, choices(t))).toContain('LOCKED Food and Drink T2'); // point 1294: a tier opens with the Market's tier
-    expect(renderScreen(t, choices(t))).toContain('not made yet');
+    expect(renderScreen(t, choices(t))).not.toContain('not made yet'); // the designer: "dont bother telling which goods are not made yet"
     const buy = choices(t).find(c => c.cmd.t === 'buyGoods');
     expect(step(t, buy!.cmd).events.some(e => e.t === 'error')).toBe(false);
   });

@@ -14,7 +14,7 @@ import { lootTable, factionOnlyRows } from '../src/engine/loot';
 import { goodFamily, stallGoods } from '../src/engine/base';
 import {
   EMBASSY, FACTION, FACTIONS, T5_NODE, addFavour, decayAt, deliverReward, giftRate, factionGoldChance, factionLoot, factionLootRows, factionWeek, favour, favourKey,
-  isFavourKey, originOf, raceBlueprint, stepAt, t5Blueprint,
+  embassyView, isFavourKey, originOf, raceBlueprint, stepAt, t5Blueprint,
 } from '../src/engine/factions';
 
 /** A game with the Embassy built (factions open). */
@@ -118,9 +118,28 @@ describe('the Embassy (D-1103 points 351-355, 364, 379)', () => {
   });
 });
 
+/** Both lanes of a faction past their first reward, so a test reads the usual rhythm (point 1299: the first starts half full). */
+function begun(s: GameState, id: string): void {
+  (s.factions ??= { lanes: {}, blueprints: [], searches: [] }).lanes[id] = { value: { cur: null, saved: [], begun: true }, free: { cur: null, saved: [], begun: true } };
+}
+
+describe('the head start (D-1103 point 1299)', () => {
+  it('each lane\'s first reward starts P.factions.headStart full, the next from empty; the Embassy shows it before favour opens the lane', () => {
+    const s = withEmbassy(5);
+    expect(embassyView(s, []).rows.find(r => r.def.id === 'woods')!.gift).toMatchObject({ fill: 0.5, need: 1, text: 'Starts at 40, 50% done' });
+    s.stock[favourKey('woods')] = 40;
+    week(s, 'woods', holdAdd(40));
+    const v = s.factions!.lanes.woods!.value.cur!, f = s.factions!.lanes.woods!.free.cur!;
+    expect(v.fill).toBeCloseTo(v.need * P.factions.headStart + giftRate(40), 6);
+    expect(f.fill).toBeCloseTo(f.need * P.factions.headStart + 1, 6);
+    expect(s.factions!.lanes.woods!.value.begun).toBe(true);
+  });
+});
+
 describe('the value lane (points 375, 381-382, 427)', () => {
   it('fills by the step\'s WP a week toward a pull worth 8 weeks of it (±10%), then pays from the faction\'s table', () => {
     const s = withEmbassy(5), lines: string[] = [];
+    begun(s, 'woods');
     s.stock[favourKey('woods')] = 40;
     for (let w = 1; w <= 16; w++) lines.push(...week(s, 'woods', holdAdd(40)).map(l => `week ${w}: ${l}`)); // favour held at 40 by its decay
     const gifts = lines.filter(l => l.includes('sends a gift'));
@@ -142,6 +161,7 @@ describe('the value lane (points 375, 381-382, 427)', () => {
 describe('the free lane (points 383, 399, 428-430)', () => {
   it('counts weeks: the race blueprint first (90% while not owned), then a unit of the race at the step\'s star, half a star above one time in 4 (slower)', () => {
     const s = withEmbassy(5), lines: string[] = [];
+    begun(s, 'woods');
     s.stock[favourKey('woods')] = 20;
     for (let w = 1; w <= 40; w++) lines.push(...week(s, 'woods', holdAdd(20)).map(l => `week ${w}: ${l}`)); // favour held at 20
     expect(lines).toEqual([

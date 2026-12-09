@@ -18,7 +18,7 @@ export const bedWord = (name: string): string => (name === 'Dormitory' ? 'beds' 
 export const isHousing = (name: string): boolean => name === 'Dormitory' || name === PRISON;
 /** D-1136 (D-1103 point 531): the Dormitory is housing AND Quarters' need building, with a need building's Effectiveness, tiers and
  *  Job; the Prison stays housing only (D-0300: no Effectiveness, no gold level). */
-export const hasEff = (name: string): boolean => !isHousing(name) || name === 'Dormitory';
+export const hasEff = (name: string): boolean => (!isHousing(name) || name === 'Dormitory') && name !== MARKET; // point 1294: the Market's tier steps open goods tiers, no Effectiveness
 // D-1122: the Embassy is a production building too (D-1103 point 351: its tiles make favour, a good), listed last in the ledger
 export const isProduction = (name: string): boolean => ['Gatherers', 'Workshops'].includes(BUILDINGS[name]?.category ?? '') || name === EMBASSY;
 export const isPrestigeBuilding = (name: string): boolean => BUILDINGS[name]?.category === 'Prestige';

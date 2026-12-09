@@ -185,7 +185,6 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
       for (const f of stallFamilies(s)) {
         if (!f.open) { out.push(`  LOCKED ${f.family} T${f.tier}: ${[...f.goods, ...f.later].join(', ')} · opens with ${f.label}, then each good the week after your buildings first make it`); continue; }
         if (f.goods.length) out.push(`  ${f.family} T${f.tier}: ${f.goods.map(g => `w${open.indexOf(g) + 1} ${g} ${Math.round(stallUnit(s, g) * 100) / 100}g (have ${Math.round((s.stock[g] ?? 0) * 10) / 10})`).join(' · ')}`);
-        if (f.later.length) out.push(`  ${f.family} T${f.tier}, not made yet (each sells the week after your buildings first make it): ${f.later.join(', ')}`); // D-1103 point 1294
       }
     }
     // D-0292, D-1179: a held relic's sale takes it off its unit; its projected effect is shown before the sale, as the GUI's confirm does

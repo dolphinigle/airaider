@@ -259,7 +259,7 @@ export function App() {
     <UnitCardHost s={showRun ? runBar.current ?? game : game} act={act} send={send}>
     <TrayDragProvider s={game} act={act} toast={toast}>
     <div className="app">
-      <TopBar week={trayOn && endC ? <EndGroup s={game} end={endC} send={send} wait={aiWait} onLast={game.report ? () => setLastReport(x => !x) : undefined} /> : undefined} s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} lower={cs.filter(c => c.cmd.t === 'difficulty')} send={send} onPrestige={!showRun && prestige ? () => send(prestige) : undefined}
+      <TopBar week={trayOn && endC ? <EndGroup s={game} end={endC} send={send} wait={aiWait} onLast={game.report ? () => setLastReport(x => !x) : undefined} /> : undefined} onLast={game.report && game.phase === 'plan' ? () => setLastReport(true) : undefined} s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} lower={cs.filter(c => c.cmd.t === 'difficulty')} send={send} onPrestige={!showRun && prestige ? () => send(prestige) : undefined}
         onManpower={!showRun && (prestige || game.screen.name === 'prestige') ? () => { askLadder(); if (prestige) send(prestige); } : undefined}
         onPens={!showRun && game.phase === 'plan' && game.screen.name !== 'pens' ? () => act({ t: 'open', screen: 'pens' }) : undefined}
         onMorale={!showRun && toNeeds ? () => { for (const c of topPath(gameRef.current ?? game, 'needs') ?? []) act(c.cmd); } : undefined}

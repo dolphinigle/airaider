@@ -102,6 +102,8 @@
 .tl.skip.w-skill .tl-cap { background: linear-gradient(transparent, rgba(165, 79, 21, .92) 55%); }
 .tl-pname small { display: block; font: 600 var(--t-xs) var(--body); color: var(--muted); }
 .tl-pgate.no { color: var(--bad); }
+.tl-pname .tl-pmk { color: var(--ok); font-weight: 700; } /* D-1103 point 1299: a tile that opens a Market good */
+.tl-pname .tl-pmk.later { color: var(--muted); }
 /* D-0572: a D-0565 worker stands on its tile playing the work loop (ui.tsx Frames), feet on the tile's lower edge */
 .tl-faces:has(.tl-worker) { left: 2px; right: 2px; bottom: 12px; align-items: flex-end; justify-content: center; }
 .tl-worker { position: relative; display: block; height: 62cqw; min-height: 52px; aspect-ratio: 341 / 512; }

@@ -230,7 +230,7 @@ function CaptivesChip({ s, onPens }: { s: GameState; onPens?: () => void }) {
   return <span data-testid="captives-chip"><Chip icon="⛓" n={`${n}/${cap}`} text="captives" short={n > cap} tip={lines} onClick={onPens} /></span>;
 }
 
-export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, onTerror, onManpower, onPens, week, lower, send }: { s: GameState; ai: GuiAi; aiBusy: number; onTitle: () => void; onLoad: (g: GameState) => void; lower?: Choice[]; send?: (c: Choice) => void; onPrestige?: () => void; onMorale?: () => void; onTerror?: () => void; onManpower?: () => void; onPens?: () => void; week?: ReactNode }) {
+export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, onTerror, onManpower, onPens, onLast, week, lower, send }: { s: GameState; ai: GuiAi; aiBusy: number; onTitle: () => void; onLoad: (g: GameState) => void; lower?: Choice[]; send?: (c: Choice) => void; onPrestige?: () => void; onMorale?: () => void; onTerror?: () => void; onManpower?: () => void; onPens?: () => void; onLast?: () => void; week?: ReactNode }) {
   const b = topBar(s), pb = prestigeBar(s), all = levelSummary(s), live = s.phase === 'plan' || s.phase === 'run';
   // D-1103 point 1082: the level counts split, the mercs' on Morale, the thralls' on Terror
   const thrall = new Set(s.roster.thralls.map(m => m.id)), part = (on: boolean): LevelSummary => ({ ready: all.ready.filter(id => thrall.has(id) === on), blocked: all.blocked.filter(x => thrall.has(x.id) === on) });
@@ -265,6 +265,7 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, o
         <span data-testid="settings-btn"><IconBtn icon="⚙" kind="on-dark" tip={['Settings', 'AI writer, AI log, sound, saves']} onClick={() => setMenu(true)} /></span>
       </span>
       <Drawer open={menu} onClose={close} title="Settings" icon="⚙" testid="settings">
+        {onLast && <Panel icon="📜" title="Last week"><button type="button" className="btn small" data-testid="menu-last-report" onClick={() => { close(); onLast(); }}>📜 Reread the week {s.report?.week ?? ''} report</button></Panel>}{/* D-1103 point 1299: the last report, top of the menu */}
         <AiMenu ai={ai} busy={ai.mode !== 'off' ? aiBusy : 0} />
         <Panel icon="🔊" title="Sound"><SoundControl /></Panel>
         <DifficultyPanel s={s} lower={lower ?? []} send={c => { close(); send?.(c); }} />
