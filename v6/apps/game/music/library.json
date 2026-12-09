@@ -3401,16 +3401,17 @@
       ]
     },
     {
-      "id": "hold-peritune-amenoshita3",
-      "title": "Amenoshita3",
-      "source": "https://peritune.com/blog/2020/08/13/amenoshita3/",
-      "download": "https://peritune.com/music/PerituneMaterial_Amenoshita3.mp3",
-      "artist": "PeriTune",
-      "license": "CC BY 4.0",
+      "id": "hold-nakarada-oro-se-do-bheatha-abhaile",
+      "title": "Óró sé do bheatha abhaile (100BPM)",
+      "source": "https://creatorchords.com/music/oro-se-do-bheatha-abhaile-100bpm/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/%C3%93r%C3%B3_S%C3%A9_do_Bheatha_Bhaile_100BPM.mp3",
       "seasons": [
         "summer"
       ],
-      "source_sha256": "0e56f6867f396ae7239c9d357df555d3b7f05fc8e668233d855700ebdc62cc61"
+      "license": "CC BY 4.0",
+      "artist": "Alexander Nakarada",
+      "source_sha256": "0981f50ea8f6c51514929355fd928bf8e99ded9471323a3c226180e56e358285",
+      "credit_note": "Music: Óró sé do bheatha abhaile (100BPM) by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
     },
     {
       "id": "hold-peritune-ametsuchi",
@@ -6022,13 +6023,13 @@
       "id": "stronghold-02",
       "terrain": "stronghold",
       "exploration": {
-        "id": "quest-borgar",
-        "title": "Borgar",
-        "artist": "Alexander Nakarada",
+        "id": "quest-peritune-strategy6",
+        "title": "Strategy6",
+        "artist": "PeriTune",
         "license": "CC BY 4.0",
-        "source": "https://creatorchords.com/music/borgar/",
-        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Borgar.mp3",
-        "source_sha256": "d74c069d6ac9cba02b343178b21555861ea57cb8dbba2c0121b7c9c64e7bdf8d"
+        "source": "https://peritune.com/blog/2019/05/01/strategy6/",
+        "download": "https://peritune.com/music/PerituneMaterial_Strategy6.mp3",
+        "source_sha256": "a3988f7e4b404f1d06c5296835e1c5d61fbba10d1e6577cebde3931e9f9c0479"
       },
       "battle": {
         "id": "quest-peritune-epicbattle",
