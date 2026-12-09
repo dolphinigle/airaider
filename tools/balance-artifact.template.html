@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Airaider Balance Book</title>
+<meta name="claude:search" content="The balance book of a base-building game prototype: the core balancing table level by level, the Effectiveness split by source, every written balance rule with its status, the derived number blocks, the method and the open questions. A tabbed reference page with a searchable rule list and wide numeric tables, generated from the game's balance document.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a reference the designer and the balancer both read, dense and ordered
+   IDEA a transit authority's timetable book: one spine (the level), every number on it, the rules as numbered bylaws
+   PICTURE the Effectiveness split as stacked bars at the four tier peaks, beside the merc's WP climbing Lv 1-21
+   COLOUR deep green ground for the first band, white below, lime-white tint, coral for flags
+   TYPE Inter Tight 700 for titles and figures, Inter for text
+   LAYOUT finding + figures + two charts on the first screen; tabs below; phone stacks title, charts, figures */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1412);--ink:light-dark(#14201d,#e4ece8);--mut:light-dark(#5b6b66,#93a59f);--line:light-dark(#dde5e2,#24312d);--soft:light-dark(#f3f8ee,#14201c);--green:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--c1:light-dark(#00463c,#7fd1b9);--c2:light-dark(#4f9a5a,#a8d97a);--c3:light-dark(#c98a1b,#f0c25a);--c4:light-dark(#ff6f59,#ff8b78)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4,.fig-n{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--green);color:#fff}
+.top h1{font-size:clamp(32px,4.4vw,50px);line-height:1.05;margin:0 0 10px;text-wrap:balance;max-width:20ch}
+.top p{margin:0;color:var(--lime);max-width:70ch}
+.top a{color:var(--lime)}
+.top code{background:rgba(255,255,255,.14);color:var(--lime)}
+.stab{width:100%;border-collapse:collapse;font-size:13px;margin-top:12px}
+.stab th,.stab td{padding:4px 6px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.stab th:first-child,.stab td:first-child{text-align:left}
+.stab th{background:none;position:static;font-weight:600;color:var(--mut)}
+.stamp{font-size:13px;color:#b9d9cc;margin-top:14px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:1px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.18);margin-top:24px}
+.figs div{background:var(--green);padding:12px 14px}
+.fig-n{font-size:clamp(24px,3vw,34px);font-weight:700;white-space:nowrap}
+.fig-l{font-size:13px;color:#cfe6dc}
+.charts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:24px}
+.panel{background:#fff;color:#14201d;border-radius:6px;padding:16px 18px}
+:root[data-theme=dark] .panel{background:#10201b;color:#e4ece8}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .panel{background:#10201b;color:#e4ece8}}
+.panel h2{font-size:18px;margin:0 0 4px}
+.panel .sub{font-size:13px;color:var(--mut);margin:0 0 12px}
+.srow{display:grid;grid-template-columns:3.2em minmax(0,1fr) 3.4em;align-items:center;gap:8px;margin:8px 0;font-size:14px}
+.sbar{display:flex;height:26px;border-radius:3px;overflow:hidden;background:var(--line)}
+.sbar span{display:block;height:100%}
+.sv{text-align:right;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.key{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;margin-top:10px}
+.key i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.fig{position:relative;min-height:240px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:12px Inter,sans-serif;fill:currentColor;paint-order:stroke;stroke:var(--panel-bg,#fff);stroke-width:3px}
+nav.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:2px;overflow-x:auto;padding:0 max(5vw,16px)}
+nav.tabs a{flex:none;padding:14px 14px 12px;color:var(--mut);text-decoration:none;font-weight:600;font-size:15px;border-bottom:3px solid transparent}
+nav.tabs a[aria-current]{color:var(--ink);border-bottom-color:var(--coral)}
+nav.tabs a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--coral);outline-offset:2px}
+.tab{display:none}.tab.on{display:block}
+.tab h2{font-size:clamp(26px,3vw,34px);line-height:1.1;margin:0 0 12px}
+.tab h3{font-size:21px;margin:28px 0 8px}
+.tab h4{font-size:17px;margin:20px 0 6px}
+.tab p,.tab li{max-width:82ch}
+.lead{color:var(--mut);max-width:75ch}
+.scroll{overflow-x:auto;margin:10px 0 16px;border:1px solid var(--line);border-radius:4px}
+table{border-collapse:collapse;font-size:13.5px;width:max-content;min-width:100%}
+th,td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600;position:sticky;top:0}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+#tab-table table td:first-child,#tab-table table th:first-child{position:sticky;left:0;background:var(--soft);font-weight:600}
+#tab-table table th{max-width:11em;white-space:normal;font-size:12.5px;vertical-align:bottom}
+tbody tr:hover td{background:color-mix(in srgb,var(--lime) 45%,transparent)}
+code{font-size:.9em;background:var(--soft);padding:1px 4px;border-radius:3px;overflow-wrap:anywhere}
+a{color:var(--c1)}a.rl{font-weight:600;text-decoration:none;border-bottom:1px dotted}
+.subnav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}
+.subnav a{font-size:13px;padding:5px 10px;border:1px solid var(--line);border-radius:20px;text-decoration:none;color:var(--ink)}
+.find{display:flex;gap:10px;align-items:center;margin:0 0 14px;flex-wrap:wrap}
+.find input{font:16px Inter,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:5px;background:var(--bg);color:var(--ink);width:min(100%,26em)}
+.find span{font-size:13px;color:var(--mut)}
+details.rule{border:1px solid var(--line);border-radius:5px;margin:6px 0;background:var(--bg)}
+details.rule[data-tone=bad]{border-color:var(--coral)}
+details.rule>summary{cursor:pointer;display:grid;grid-template-columns:3.6em minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:10px 12px;list-style:none}
+details.rule>summary::-webkit-details-marker{display:none}
+.rn{font-family:"Inter Tight",sans-serif;font-weight:700;color:var(--c1)}
+.rt{font-weight:600}
+.st{font-size:12.5px;padding:2px 8px;border-radius:12px;white-space:nowrap}
+.st.ok{background:color-mix(in srgb,var(--c2) 22%,transparent)}.st.bad{background:var(--coral);color:#fff}.st.mid{background:var(--soft)}
+.rb{padding:0 14px 10px;border-top:1px solid var(--line)}
+.blk{border-top:2px solid var(--line);margin-top:26px}
+.flags{margin:0;padding-left:1.2em}.flags li{margin:4px 0}
+.note{font-size:13px;color:var(--mut)}
+blockquote{margin:8px 0;padding:6px 12px;border-left:3px solid var(--c2);background:var(--soft)}
+@media(max-width:820px){.charts{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:5px 6px}details.rule>summary{grid-template-columns:3em minmax(0,1fr)}.st{grid-column:2;justify-self:start}}
+@media(prefers-reduced-motion:no-preference){.sbar span{transition:width .5s ease}}
+</style>
+</head>
+<body>
+<header class="top band">
+<div class="wrap">
+<h1>The balance paper and the game agree: {{FLAGTEXT}}</h1>
+<p>One book for balancing: the Core Balancing Table, the Effectiveness split, all {{RULECOUNT}} rules with their status, every derived block, the method and the open questions. Every pass starts and ends here.</p>
+<div class="figs" id="figs"></div>
+<div class="charts">
+<div class="panel"><h2>Effectiveness by source at the tier peaks</h2><p class="sub">Net Effectiveness a typical production building has at the end of each tier (R16, R17)</p><div id="split"></div><div class="key" id="splitkey"></div><table class="stab" id="splittab"></table></div>
+<div class="panel"><h2>A merc's WP a week, Lv 1 to 21</h2><p class="sub">Base WP (1 + 0.5 a level) × (1 + the row's Effectiveness), the spine every number hangs on</p><div class="fig" id="wpfig"><svg id="wp"></svg></div></div>
+</div>
+<p class="stamp">{{STAMP}}. Source of truth: the repo's balance.md and tools/balance; this page is regenerated after every pass.</p>
+</div>
+</header>
+<nav class="tabs" aria-label="Sections">
+<a href="#summary">Summary</a><a href="#table">Core table</a><a href="#effectiveness">Effectiveness</a><a href="#rules">Rules</a><a href="#derived">Derived blocks</a><a href="#method">Method</a><a href="#questions">Open questions</a>
+</nav>
+<main class="band"><div class="wrap">
+<section class="tab" id="tab-summary">
+<h2>Where the balance stands</h2>
+<p class="lead">What <code>node tools/balance-table.mjs --check</code> reports. A flag is a rule the paper cannot meet, or a game number that differs from the paper.</p>
+<ul class="flags">{{FLAGS}}</ul>
+<h3>The anchor levels</h3>
+<div class="scroll"><table id="anchors"></table></div>
+<p class="note">{{OPENQ}} open questions for the designer, {{SETTLEDQ}} settled (the Open questions tab).</p>
+</section>
+<section class="tab" id="tab-table"><h2>The Core Balancing Table</h2>{{TABLE}}</section>
+<section class="tab" id="tab-effectiveness"><h2>Effectiveness</h2><p class="lead">The target each level reaches (R16), the sources it is split over (R17), and how each source is sized and opened.</p><div class="scroll"><table id="efflv"></table></div>{{EFF}}</section>
+<section class="tab" id="tab-rules"><h2>The rules</h2>
+<div class="find"><input id="q" type="search" placeholder="Find a rule: a word, R17, toggle, Prestige" aria-label="Find a rule"><span id="qn"></span></div>
+<div class="subnav">{{RULESNAV}}</div>{{RULES}}</section>
+<section class="tab" id="tab-derived"><h2>Derived blocks</h2><div class="subnav">{{DERIVEDNAV}}</div>{{DERIVED}}</section>
+<section class="tab" id="tab-method"><h2>Method: start here</h2>{{START}}<h2 style="margin-top:36px">Core principles</h2>{{PRINCIPLES}}</section>
+<section class="tab" id="tab-questions"><h2>Open questions for the designer</h2>{{OPEN}}</section>
+</div></main>
+<script id="data" type="application/json">{{DATA}}</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const K = D.key, at = lv => K.find(r => r.lv === lv) || {};
+const f1 = x => x == null || isNaN(x) ? '–' : (Math.round(x * 10) / 10).toLocaleString('en');
+// the figures
+const l21 = at(21), l11 = at(11);
+document.getElementById('figs').innerHTML = [
+  [`${f1(l21.eff)}%`, 'Effectiveness at Lv 21'], [f1(l11.wp), 'merc WP a week at Lv 11'], [f1(l21.wp), 'merc WP a week at Lv 21'],
+  [f1(l21.mp), 'manpower at Lv 21'], [f1(l21.wk), 'weeks to reach Lv 21'], [String(D.flags.length), D.flags.length === 1 ? 'flag open' : 'flags open']
+].map(([n, l]) => `<div><div class="fig-n">${n}</div><div class="fig-l">${l}</div></div>`).join('');
+// the split bars
+const SRC = [['steps', 'Tier steps', '--c1'], ['toggles', 'Toggles (net)', '--c2'], ['relics', "Relics (the merc's)", '--c3'], ['gold', 'Gold levels', '--c4']];
+const top = Math.max(...D.split.map(r => r.target), 1);
+document.getElementById('split').innerHTML = D.split.map(r => `<div class="srow"><span>Lv ${r.lv}</span><div class="sbar" style="width:${(r.target / top) * 100}%">${SRC.map(([k, n, c]) => r[k] ? `<span title="${n}: ${r[k]}%" style="width:${(r[k] / r.target) * 100}%;background:var(${c})"></span>` : '').join('')}</div><span class="sv">${r.target}%</span></div>`).join('');
+document.getElementById('splittab').innerHTML = `<thead><tr><th>Lv</th>${SRC.map(([, n]) => `<th>${n.replace(" (the merc's)", '').replace(' (net)', '')}</th>`).join('')}<th>Target</th></tr></thead><tbody>${D.split.map(r => `<tr><td>${r.lv}</td>${SRC.map(([k]) => `<td>${r[k]}%</td>`).join('')}<td><b>${r.target}%</b></td></tr>`).join('')}</tbody>`;
+document.getElementById('splitkey').innerHTML = SRC.map(([, n, c]) => `<span><i style="background:var(${c})"></i>${n}</span>`).join('');
+// the WP curve
+const s = document.getElementById('wp');
+const draw = () => {
+  const W = s.clientWidth, H = s.clientHeight, m = { l: 34, r: 16, t: 14, b: 26 };
+  if (!W || !H) return;
+  const max = Math.ceil(Math.max(...K.map(r => r.wp)) / 10) * 10, x = lv => m.l + ((lv - 1) / 20) * (W - m.l - m.r), y = v => H - m.b - (v / max) * (H - m.t - m.b);
+  const pts = K.map(r => `${x(r.lv).toFixed(1)},${y(r.wp).toFixed(1)}`).join(' ');
+  const tiers = [[1, 6], [7, 11], [12, 16], [17, 21]];
+  const bands = tiers.map(([a, b], i) => `<rect x="${x(a) - (i ? (x(2) - x(1)) / 2 : 0)}" y="${m.t}" width="${x(b) - x(a) + (x(2) - x(1)) / (i ? 1 : 2)}" height="${H - m.t - m.b}" fill="var(--c2)" opacity="${i % 2 ? 0.08 : 0.02}"/><text x="${(x(a) + x(b)) / 2}" y="${m.t + 14}" text-anchor="middle" font-weight="600">T${i + 1}</text>`).join('');
+  const ticks = [0, max / 2, max].map(v => `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="currentColor" opacity=".12"/><text x="${m.l - 6}" y="${y(v) + 4}" text-anchor="end">${v}</text>`).join('');
+  const lx = (W < 520 ? [1, 11, 21] : [1, 6, 11, 16, 21]).map(lv => `<text x="${x(lv)}" y="${H - 8}" text-anchor="middle">Lv ${lv}</text>`).join('');
+  const area = `${x(1)},${y(0)} ${pts} ${x(21)},${y(0)}`;
+  s.innerHTML = `${bands}${ticks}<polygon points="${area}" fill="var(--c1)" opacity=".14"/><polyline points="${pts}" fill="none" stroke="var(--c1)" stroke-width="2.5"/>${[6, 11, 16, 21].map(lv => `<circle cx="${x(lv)}" cy="${y(at(lv).wp)}" r="3.5" fill="var(--c1)"/>`).join('')}<text x="${x(21) - 4}" y="${y(at(21).wp) - 8}" text-anchor="end" font-weight="600">${f1(at(21).wp)} WP</text>${lx}`;
+};
+const ro = new ResizeObserver(draw); ro.observe(s);
+// the anchor table and the Effectiveness by level
+const cols = [['lv', 'Lv'], ['tier', 'Tier'], ['eff', 'Effectiveness %'], ['wp', 'Merc WP'], ['mp', 'Manpower'], ['co', 'Company WP'], ['wk', 'Week reached']];
+const tbl = (id, rows) => { document.getElementById(id).innerHTML = `<thead><tr>${cols.map(([, n], i) => `<th${i > 1 ? ' class="n"' : ''}>${n}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${cols.map(([k], i) => `<td${i > 1 ? ' class="n"' : ''}>${i > 1 ? f1(r[k]) : r[k]}</td>`).join('')}</tr>`).join('')}</tbody>`; };
+tbl('anchors', [1, 6, 11, 16, 21].map(at));
+tbl('efflv', K);
+// tabs on the hash; a rule or a block id opens its tab
+const tabs = [...document.querySelectorAll('.tab')], links = [...document.querySelectorAll('nav.tabs a')];
+const show = () => {
+  const h = decodeURIComponent(location.hash.slice(1)) || 'summary';
+  let tab = document.getElementById('tab-' + h), el = null;
+  if (!tab) { el = document.getElementById(h); tab = el ? el.closest('.tab') : document.getElementById('tab-summary'); }
+  for (const t of tabs) t.classList.toggle('on', t === tab);
+  for (const a of links) a.toggleAttribute('aria-current', a.getAttribute('href') === '#' + tab.id.slice(4));
+  if (el) { if (el.tagName === 'DETAILS') el.open = true; el.scrollIntoView(); } else if (location.hash) window.scrollTo(0, document.querySelector('nav.tabs').offsetTop);
+};
+addEventListener('hashchange', show); show();
+// the rule search
+const q = document.getElementById('q'), qn = document.getElementById('qn'), rules = [...document.querySelectorAll('details.rule')];
+const filter = () => {
+  const w = q.value.trim().toLowerCase(); let n = 0;
+  for (const r of rules) { const hit = !w || r.id.toLowerCase() === w || r.textContent.toLowerCase().includes(w); r.hidden = !hit; if (hit) n++; if (w && hit && r.id.toLowerCase() === w) r.open = true; }
+  qn.textContent = w ? `${n} of ${rules.length} rules` : `${rules.length} rules`;
+};
+q.addEventListener('input', filter); filter();
+}
+</script>
+</body>
+</html>
