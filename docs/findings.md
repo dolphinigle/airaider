@@ -241,6 +241,7 @@ Rules:
 - **A short reason after each item, kept out of the pool, makes names that need a story make sense.** E-0478: epithets with "name | why" read "Stone Soup", "Burnt Brows" where bare lists gave "Wrong Flag"; one Sonnet call a key with code filters, thinking off and a pilot key a pool wrote 218,816 items for $71 (E-0478)
 - **Names from parts work when each part is a plain word that fits any partner.** Boss descriptors (one per foe type) with the dealt boss word read well at once; move modifiers x action words and relic front word + thing + ending read well from each list's head, but a long list's tail brings rare or clashing words, and two noun words stacked read as word salad (a front word takes a one-word thing) (E-0479)
 - **A boss art's disgusting look came from its own row's words.** The Plague Fountain's throat-sac and well-mouth drew as a huge chin, and a colour named "dried blood" and rot-sacs drew blood and sores; rewriting the row (and renaming the colour, same hex) fixed it in three splashes (E-0480)
+- **A Frontline Mage boss needs its element in the weapon's own description (a blade OF seawater), not a glow on a plain weapon.** The Mermen boss's 'the saw glows' drew as a plain brute with no magic; the redesign reads as water magic on Haiku (E-0481)
 
 ## Doesn't work
 

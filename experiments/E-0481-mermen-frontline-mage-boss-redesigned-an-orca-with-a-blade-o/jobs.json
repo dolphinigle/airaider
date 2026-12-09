@@ -1,0 +1,136 @@
+[
+ {
+  "id": "mermen--frontline-mage--boss",
+  "slug": "mermen",
+  "oldIndex": -1,
+  "row": {
+   "type": "Mermen",
+   "archetype": "Frontline Mage",
+   "rank": "boss",
+   "name": "The Maelstrom Blade",
+   "member": "humanoid merfolk and sharkfolk",
+   "people": true,
+   "race": "orcafolk",
+   "gender": "man",
+   "height_cm": 240,
+   "build": "hunk",
+   "body": "a tall anthro orca man, a hunk build, broad shoulders, a big chest and a narrow waist, sleek glossy black skin with a clean white chest and belly and a white patch above each eye, a tall black dorsal fin, a strong black-and-white orca tail",
+   "face": "a handsome orca's head, a rounded black snout, small sharp dark eyes under the white eye patches, a confident mouth",
+   "expression": "a calm, cold, focused glare",
+   "archetype_family": "stoic swordmaster",
+   "twist": "drowned in a maelstrom as a boy and came back up holding a piece of it",
+   "personality": "calm, proud, relentless",
+   "clothing_family": "revealing",
+   "clothes": "a bare chest, one pauldron of a white nautilus shell on his left shoulder, a wide sea-green sash at the waist, fitted black breeches",
+   "details": "a thin gold ring in his dorsal fin, a pearl bead on a cord at his throat",
+   "gear": "a great two-handed sword whose blade is a torrent of living seawater pouring up from a sunken-gold hilt, white foam along its edges",
+   "item": "blade: the water blade glows tide aqua",
+   "colors": [
+    [
+     "orca black",
+     "#1c1f26"
+    ],
+    [
+     "orca white",
+     "#eef2f4"
+    ],
+    [
+     "sunken gold",
+     "#c8a03a"
+    ]
+   ],
+   "signature": "a greatsword of living seawater and the orca's clean black-and-white body",
+   "change": "",
+   "held": [
+    "water blade"
+   ],
+   "poses": {
+    "idle": "feet apart, the water blade held upright before him in both hands, the gold hilt at his chest, the tail low behind, a calm cold glare right",
+    "hurt": "stepping back on his left foot, the nautilus pauldron cracked and hanging loose, the sash torn, the water blade dipped low and splashing, the jaw set",
+    "cry": "feet planted apart, the water blade raised upright in his right fist above his head, the left fist clenched, the mouth open in a shout",
+    "kneel": "down on his right knee, the water blade planted point-down before him, both hands on the hilt, the head bowed, glaring right",
+    "windup": "feet apart, the water blade drawn back over his right shoulder in both hands, the body turned, the water streaming behind it",
+    "attack": "a long lunge to the right, the water blade swept level at full reach in both hands, a crescent of spray flying off its edge",
+    "corpse": "curled dead on his side, the knees drawn up, the tail limp, the eyes blank, the gold hilt fallen beside his open hand, its blade spilled into a puddle",
+    "castWindup": "feet apart, the water blade held upright before his face in both hands, the water spinning faster up the blade, the eyes narrowed",
+    "cast": "a step to the right, the water blade thrust straight out at full reach in both hands, a jet of seawater bursting from its point at the enemy"
+   },
+   "splash": {
+    "expression": "a calm, cold, focused glare at the viewer, the mouth set",
+    "pose": "a wide fighting stance, the water blade swept up across the panel in both hands, a ribbon of seawater curling off its edge around him, the tail swung round"
+   }
+  },
+  "cast": [
+   "tide aqua",
+   "#4ad8ff"
+  ],
+  "kind": "splash"
+ },
+ {
+  "id": "mermen--frontline-mage--boss",
+  "slug": "mermen",
+  "oldIndex": -1,
+  "row": {
+   "type": "Mermen",
+   "archetype": "Frontline Mage",
+   "rank": "boss",
+   "name": "The Maelstrom Blade",
+   "member": "humanoid merfolk and sharkfolk",
+   "people": true,
+   "race": "orcafolk",
+   "gender": "man",
+   "height_cm": 240,
+   "build": "hunk",
+   "body": "a tall anthro orca man, a hunk build, broad shoulders, a big chest and a narrow waist, sleek glossy black skin with a clean white chest and belly and a white patch above each eye, a tall black dorsal fin, a strong black-and-white orca tail",
+   "face": "a handsome orca's head, a rounded black snout, small sharp dark eyes under the white eye patches, a confident mouth",
+   "expression": "a calm, cold, focused glare",
+   "archetype_family": "stoic swordmaster",
+   "twist": "drowned in a maelstrom as a boy and came back up holding a piece of it",
+   "personality": "calm, proud, relentless",
+   "clothing_family": "revealing",
+   "clothes": "a bare chest, one pauldron of a white nautilus shell on his left shoulder, a wide sea-green sash at the waist, fitted black breeches",
+   "details": "a thin gold ring in his dorsal fin, a pearl bead on a cord at his throat",
+   "gear": "a great two-handed sword whose blade is a torrent of living seawater pouring up from a sunken-gold hilt, white foam along its edges",
+   "item": "blade: the water blade glows tide aqua",
+   "colors": [
+    [
+     "orca black",
+     "#1c1f26"
+    ],
+    [
+     "orca white",
+     "#eef2f4"
+    ],
+    [
+     "sunken gold",
+     "#c8a03a"
+    ]
+   ],
+   "signature": "a greatsword of living seawater and the orca's clean black-and-white body",
+   "change": "",
+   "held": [
+    "water blade"
+   ],
+   "poses": {
+    "idle": "feet apart, the water blade held upright before him in both hands, the gold hilt at his chest, the tail low behind, a calm cold glare right",
+    "hurt": "stepping back on his left foot, the nautilus pauldron cracked and hanging loose, the sash torn, the water blade dipped low and splashing, the jaw set",
+    "cry": "feet planted apart, the water blade raised upright in his right fist above his head, the left fist clenched, the mouth open in a shout",
+    "kneel": "down on his right knee, the water blade planted point-down before him, both hands on the hilt, the head bowed, glaring right",
+    "windup": "feet apart, the water blade drawn back over his right shoulder in both hands, the body turned, the water streaming behind it",
+    "attack": "a long lunge to the right, the water blade swept level at full reach in both hands, a crescent of spray flying off its edge",
+    "corpse": "curled dead on his side, the knees drawn up, the tail limp, the eyes blank, the gold hilt fallen beside his open hand, its blade spilled into a puddle",
+    "castWindup": "feet apart, the water blade held upright before his face in both hands, the water spinning faster up the blade, the eyes narrowed",
+    "cast": "a step to the right, the water blade thrust straight out at full reach in both hands, a jet of seawater bursting from its point at the enemy"
+   },
+   "splash": {
+    "expression": "a calm, cold, focused glare at the viewer, the mouth set",
+    "pose": "a wide fighting stance, the water blade swept up across the panel in both hands, a ribbon of seawater curling off its edge around him, the tail swung round"
+   }
+  },
+  "cast": [
+   "tide aqua",
+   "#4ad8ff"
+  ],
+  "kind": "sheet"
+ }
+]
