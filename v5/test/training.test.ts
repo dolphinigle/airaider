@@ -188,7 +188,7 @@ describe('D-0405: the week', () => {
     const { s, student } = ground();
     student.skills.Cooking = { star: 1, level: 5, xp: 0 };
     weeklyXp(s, [{ unit: student.id, building: TRAINING, job: 'Student', wp: 1, made: {}, note: 'lesson', skill: 'Cooking', target: 8 }], false, []);
-    expect(student.skills.Cooking!.xp).toBeCloseTo(P.training.xpPerWp * P.roster.pastCapXp[0]!, 6);
+    expect(student.skills.Cooking!.xp).toBeCloseTo(P.training.xpPerWp * P.roster.pastCapXp.first, 6);
   });
 
   it('the preview weeks match the weeks the real rules take', () => {

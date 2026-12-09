@@ -84,7 +84,13 @@ describe('mercs.md checklist: levels, XP and Morale', () => {
     m.skills.Mining = { star: 1, level: 4, xp: skillXpNeed(4) - 8 };
     gainSkillXp(m, 'Mining', 18, ev);
     expect(m.skills.Mining!.level).toBe(5);
-    expect(m.skills.Mining!.xp).toBeCloseTo(10 * P.roster.pastCapXp[0]!);
+    expect(m.skills.Mining!.xp).toBeCloseTo(10 * P.roster.pastCapXp.first);
+    // D-1103 point 1318 (the designer: "it should continue, so next is 0.0002"): each level further past the cap cuts ten times more
+    for (const [past, cut] of [[0, 0.2], [1, 0.02], [2, 0.002], [3, 0.0002], [4, 0.00002]] as const) {
+      m.skills.Mining = { star: 1, level: 5 + past, xp: 0 };
+      gainSkillXp(m, 'Mining', 1, ev);
+      expect(m.skills.Mining!.xp).toBeCloseTo(cut, 9);
+    }
   });
 
   it.skip('M6: star caps follow the table', () => {

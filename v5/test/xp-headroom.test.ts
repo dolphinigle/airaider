@@ -63,7 +63,7 @@ describe('D-1158: XP faster far under the skill\'s level cap', () => {
     expect(skillLevelCap(at, 'Mining')).toBe(cap);
     expect(skillXpBoost(at, 'Mining')).toBe(1);
     gainSkillXp(at, 'Mining', 10, [], 'work', true);
-    expect(mining(at).xp).toBeCloseTo(10 * P.roster.pastCapXp[0]!, 9);
+    expect(mining(at).xp).toBeCloseTo(10 * P.roster.pastCapXp.first, 9);
     // under it the star cap, not Morale, sets the headroom
     expect(skillHeadroom(merc(cap - 3, cap + 4, 1).m, 'Mining')).toBe(3);
   });

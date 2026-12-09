@@ -1081,7 +1081,7 @@ export function settleSkills(m: Merc, ev: GameEvent[]): void {
 }
 
 /** D-0298: the share of XP a level takes: full below the star cap, cut for the 1st, 2nd, 3rd+ level past it. */
-const skillRate = (star: number, lv: number): number => { const cuts = P.roster.pastCapXp, past = lv - starCap(star); return past >= 0 ? cuts[Math.min(past, cuts.length - 1)]! : 1; };
+const skillRate = (star: number, lv: number): number => { const c = P.roster.pastCapXp, past = lv - starCap(star); return past >= 0 ? c.first * c.step ** past : 1; }; // point 1318: 0.2, 0.02, 0.002, 0.0002 …
 
 /**
  * D-1158 (D-1103 point 644): a skill's level cap now: the lower of what Morale (Terror) lets it reach (skillTop) and its star's
