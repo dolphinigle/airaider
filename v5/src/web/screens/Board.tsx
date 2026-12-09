@@ -378,7 +378,8 @@ function ItemPicker({ s, q, id, cs, send }: { s: GameState; q: Quest; id: string
           {opts.map(o => {
             const c = pickOf(o), odds = o.ok && !o.picked ? estimateQuest(s, q, sq, undefined, { ...items, [id]: o.id }).win : null;
             return (
-              <button type="button" key={o.id} className={`qb-iopt${o.picked ? ' picked' : ''}${o.ok ? '' : ' dim'}`} data-testid="item-opt" data-item={o.id} disabled={!c}
+              <span key={o.id} className="qb-icell">
+              <button type="button" className={`qb-iopt${o.picked ? ' picked' : ''}${o.ok ? '' : ' dim'}`} data-testid="item-opt" data-item={o.id} disabled={!c}
                 onClick={() => pick(c)}>
                 <span className="qb-isq"><ItemIcon id={o.id} /></span>
                 <span className="qb-iname">{o.name}{o.picked ? ' ✓' : ''}</span>
@@ -386,32 +387,37 @@ function ItemPicker({ s, q, id, cs, send }: { s: GameState; q: Quest; id: string
                 <span className="qb-itext">{o.text}</span>
                 {o.counters.length > 0 && <span className="qb-itag counters" data-testid="item-counters">counters {o.counters.join(', ')}</span>}
                 {o.helps.length > 0 && <span className="qb-itag helps" data-testid="item-helps">helps {o.helps.join(', ')}</span>}
-                {o.why && <span className="qb-iwhy">{o.why}</span>}
+                {o.why && !buyable(s, o) && <span className="qb-iwhy">{o.why}</span>}
               </button>
+              <BuyChip s={s} o={o} go={byId(cs, 'market')} send={send} />
+              </span>
             );
           })}
         </span>
-        <MarketShortcut s={s} opts={opts} cs={cs} send={send} />
       </Popover>
     </span>
   );
 }
 
-/** D-1103 point 1315 (the designer: "add a shortcut from quest menu to buy from market rss for cmbat items"): under the item grid, for
- *  each item short of goods the stall sells, a button that puts what it lacks in the Market's basket and opens the Market. */
-function MarketShortcut({ s, opts, cs, send }: { s: GameState; opts: ItemOption[]; cs: Choice[]; send: Send }) {
-  const go = byId(cs, 'market');
-  if (!go) return null;
-  const rows = opts.flatMap(o => { const gs = Object.entries(o.short); return gs.length && gs.every(([g]) => onStall(s, g)) ? [{ o, gs }] : []; });
-  if (!rows.length) return null;
+/** An item short only of goods the stall sells (point 1315): its lack can be bought at the Market. */
+const buyable = (s: GameState, o: ItemOption): boolean => { const gs = Object.keys(o.short); return gs.length > 0 && gs.every(g => onStall(s, g)); };
+/**
+ * D-1103 point 1315 (the designer: "add a shortcut from quest menu to buy from market rss for cmbat items", then "should have much much
+ * better ui"): under a short item's tile, one chip: 🛒, each missing good as its icon and count, the gold, "Buy". A press puts what it
+ * lacks in the Market's basket and opens the Market.
+ */
+function BuyChip({ s, o, go, send }: { s: GameState; o: ItemOption; go?: Choice; send: Send }) {
+  if (!go || !buyable(s, o)) return null;
+  const gs = Object.entries(o.short), gold = Math.round(gs.reduce((a, [g, n]) => a + stallCost(s, g, n), 0));
   return (
-    <span className="qb-imkt" data-testid="item-market">
-      {rows.map(({ o, gs }) => (
-        <button key={o.id} type="button" className="btn small" data-testid="item-market-buy" data-item={o.id}
-          {...tip([`Buy for ${o.name}`, gs.map(([g, n]) => `${n} ${g}`).join(', '), `about 🪙${Math.round(gs.reduce((a, [g, n]) => a + stallCost(s, g, n), 0))}`, 'into the Market basket'])}
-          onClick={() => { presetBasket(Object.fromEntries(gs)); send(go); }}>🛒 {o.name}: buy {gs.map(([g, n]) => `${n} ${g}`).join(', ')}</button>
-      ))}
-    </span>
+    <button type="button" className="qb-ibuy" data-testid="item-market-buy" data-item={o.id}
+      {...tip([`Short for ${o.name}`, ...gs.map(([g, n]) => `${n} ${g}: you have ${Math.max(0, Math.floor((s.stock[g] ?? 0) * 10) / 10)}`), `about 🪙${gold} at the Market`, 'Puts them in the basket and opens the Market'])}
+      onClick={() => { presetBasket(Object.fromEntries(gs)); send(go); }}>
+      <span className="qb-ibcart" aria-hidden="true">🛒</span>
+      {gs.map(([g, n]) => <span key={g} className="qb-ibgood"><GoodIcon good={g} />×{n}</span>)}
+      <span className="qb-ibgold">🪙{gold}</span>
+      <span className="qb-ibgo">Buy ▸</span>
+    </button>
   );
 }
 

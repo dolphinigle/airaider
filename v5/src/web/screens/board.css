@@ -117,7 +117,17 @@
 .qb-itag.counters { color: var(--ok); background: var(--ok-soft); } /* D-1001: switches one of the card's mods off */
 .qb-itag.helps { color: var(--ink); background: var(--hair); }      /* D-1001: indirect help against the card */
 .qb-iwhy { color: var(--bad); }
-.qb-imkt { display: flex; flex-wrap: wrap; gap: var(--s1); margin-top: var(--s2); } /* D-1103 point 1315: buy a short item's goods at the Market */
+.qb-icell { display: grid; gap: 0; align-content: start; }
+.qb-icell .qb-iopt:has(+ .qb-ibuy) { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+/* D-1103 point 1315: a short item's buy chip, joined under its tile: the cart, each missing good's icon and count, the gold, Buy */
+.qb-ibuy { display: flex; align-items: center; gap: var(--s1); padding: 4px var(--s2); border: 1px solid var(--gold); border-top: none; border-radius: 0 0 var(--r-sm) var(--r-sm);
+  background: color-mix(in srgb, var(--gold-l) 30%, var(--card)); color: var(--ink); font: 700 var(--t-sm)/1.2 var(--body); cursor: pointer; }
+.qb-ibuy:hover { background: var(--gold-l); }
+.qb-ibcart { font-size: 1.1em; }
+.qb-ibgood { display: inline-flex; align-items: center; gap: 2px; font-variant-numeric: tabular-nums; }
+.qb-ibgood svg, .qb-ibgood img { width: 18px; height: 18px; }
+.qb-ibgold { font-variant-numeric: tabular-nums; }
+.qb-ibgo { margin-left: auto; }
 
 /* ---------------------------------------------------------------- D-1146, D-1150: the board on the world map */
 /* the quests first, the map behind the whole board: dimmed behind the cards (the cards are solid; the dim keeps the gaps quiet), clear in
