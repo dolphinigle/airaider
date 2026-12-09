@@ -12,6 +12,7 @@ import { BUILDINGS, JOBS } from '../src/engine/data';
 import { canWork } from '../src/engine/base/rules';
 import { BUILDING_NAMES_DATA } from '../src/engine/data/names';
 import { applyBaseCommand } from '../src/engine/base';
+import { isPrestigeBuilding } from '../src/engine/base/tree';
 import type { BaseCommand, GameEvent, GameState } from '../src/engine/types';
 import { renderScreen, textChoices } from '../src/cli/screen';
 import { roomyHold } from './unlock-helpers';
@@ -221,7 +222,7 @@ describe('the build menu (D-1192; D-1103 point 797: a tree, each sector a specia
       if (c.choice) expect(cs.find(x => x.id === c.choice)?.cmd, c.building).toEqual(c.room ? { t: 'buy', building: c.building, node: 'room' } : { t: 'build', building: c.building });
       if (c.built && !c.room) expect(c.chips).toEqual([]);
       else if (c.room) expect(c.chips.some(x => x.kind === 'gold'), c.building).toBe(true);
-      else expect(c.chips.some(x => x.kind === 'prestige') || s.base.research.includes(c.building), c.building).toBe(true); // its research's Prestige on the card
+      else expect(c.chips.some(x => x.kind === 'prestige') || s.base.research.includes(c.building) || isPrestigeBuilding(c.building), c.building).toBe(true); // its research's Prestige on the card (a Prestige building's none: D-1103 point 1289)
     }
     expect(m.flatMap(l => l.cards).find(c => c.building === 'Apothecary')!).toMatchObject({ state: 'locked', gate: 'after the Tailor' }); // point 1208: the Shrine follows the Work Yard now; the Apothecary waits on the Tailor
   });

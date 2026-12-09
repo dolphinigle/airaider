@@ -64,6 +64,7 @@ export const buildable = (s: GameState): string[] =>
 
 /** D-0307: research costs Prestige only: one Prestige price a tier (P.prestige.purchase, balance-numbers.md "Time"), read at the building's build tier. */
 export function researchCost(_s: GameState, id: string): number {
+  if (isPrestigeBuilding(id)) return 0; // D-1103 point 1289 (the designer, 2026-12-09: "prestige buildings should not cost prestige to build/upgrade, otherwise they can lock you in a death spiral")
   return P.prestige.purchase[nodeBuildTier(id) - 1] ?? 0;
 }
 /** D-1192 (D-1103 points 778, 796): the build menu's one purchase: the build's goods and gold (buildCost) and, until the building is
@@ -203,7 +204,7 @@ export function goldLevelView(s: GameState): GoldLevelView[] {
   for (const name of BUILDING_NAMES) {
     const b = s.base.buildings[name];
     if (!b || !hasGoldBranch(name)) continue;
-    const levels = b.goldLevels ?? 0, cap = goldLevelCap(name, b.tier), cost = goldLevelCost(levels);
+    const levels = b.goldLevels ?? 0, cap = goldLevelCap(name, b.tier), cost = goldLevelCost(levels, !isPrestigeBuilding(name)); // point 1289
     const sh = shortOf(s, cost);
     const blocked = !libraryOpen(s) ? firstPrestigeText : b.tier < P.base.goldBranch.fromTier ? goldLevelGate : cap != null && levels >= cap ? 'capped' : sh.length ? `short of ${sh.join(' and ')} (${costText(cost, s)}; ◆${prestigeFree(s)} free, ${s.gold} g)` : null;
     out.push({ building: name, levels, cap, cost, blocked, id: goldLevelId(name) });

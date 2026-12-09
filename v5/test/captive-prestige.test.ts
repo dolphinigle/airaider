@@ -7,10 +7,11 @@ import { newGame } from '../src/engine';
 
 describe('D-1103 point 1267: Morale and thrall buildings hold no Prestige past their research', () => {
   const captives = [...Object.keys(BUILDINGS).filter(b => ['Morale', 'Captives'].includes(BUILDINGS[b]!.category)), 'Inn', 'Training Ground', 'Training Pit'];
-  it('every node of every Morale and Captives building costs 0 Prestige; the Inn and both training grounds too; a production, Prestige, quest or trade building\'s still cost it', () => {
+  it('every node of every Morale and Captives building costs 0 Prestige; the Inn and both training grounds too; a production, quest or trade building\'s still cost it (a Prestige building\'s none: D-1103 point 1289)', () => {
     expect(captives.length).toBeGreaterThan(10);
     for (const b of captives) for (const n of treeOf(b)) for (const k of [0, 1, 2]) expect(nodeCost(b, n, k).prestige, `${b} ${n.id}`).toBe(0);
-    for (const b of ['Smithy', 'Garden', 'War Room', 'Market']) expect(nodeCost(b, treeOf(b).find(n => n.id === 't3')!, 0).prestige, b).toBeGreaterThan(0);
+    for (const b of ['Smithy', 'War Room', 'Market']) expect(nodeCost(b, treeOf(b).find(n => n.id === 't3')!, 0).prestige, b).toBeGreaterThan(0);
+    expect(nodeCost('Garden', treeOf('Garden').find(n => n.id === 't3')!, 0).prestige).toBe(0);
   });
   it('researching a Morale or Captives building still costs Prestige', () => {
     const s = newGame({ seed: 1 });

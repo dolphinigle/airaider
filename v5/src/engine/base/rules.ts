@@ -27,7 +27,7 @@ export function ownGoods(s: GameState): Set<string> {
 // ------------------------------------------------------------ Prestige: in use, free, efficiency (D-0292, D-0307, D-0308)
 
 /** Prestige held by the in-use list's enabled entries (prestige.md). */
-export const prestigeInUse = (s: GameState): number => s.base.prestige.entries.reduce((a, e) => a + (e.disabled ? 0 : e.cost), 0);
+export const prestigeInUse = (s: GameState): number => s.base.prestige.entries.reduce((a, e) => a + (e.disabled || shielded(e) ? 0 : e.cost), 0); // point 1289: a Prestige building's entries hold none (an older save's too)
 export const prestigeFree = (s: GameState): number => s.base.prestige.held - prestigeInUse(s);
 /** D-1101 point 7 (the designer: "lack of prestige should not prevent options taht cost 0 presiget such as laborer place"): free Prestige
  *  covers a cost; a cost of 0 is always covered, even with Prestige held under the in-use list (free below 0). */

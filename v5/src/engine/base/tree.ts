@@ -353,7 +353,7 @@ const PEOPLE_BUILDINGS = new Set(['Inn', 'Training Ground', 'Training Pit']);
 export const holdsNoPrestige = (building: string): boolean => ['Morale', 'Captives'].includes(BUILDINGS[building]?.category ?? '') || PEOPLE_BUILDINGS.has(building);
 export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
   const cost = nodeCostAt(building, n, copies);
-  return holdsNoPrestige(building) ? { ...cost, prestige: 0 } : cost;
+  return holdsNoPrestige(building) || isPrestigeBuilding(building) ? { ...cost, prestige: 0 } : cost; // D-1103 point 1289 (the designer, 2026-12-09: "prestige buildings should not cost prestige to build/upgrade, otherwise they can lock you in a death spiral")
 }
 function nodeCostAt(building: string, n: NodeDef, copies: number): Cost {
   const pr = P.prestige, c = P.base.cost;

@@ -209,11 +209,11 @@ describe('D-0491, D-1018: no Effectiveness node; a building-wide gold level, gol
     const t2 = allBuys(s).find(c => c.cmd.t === 'buy' && c.cmd.building === 'Farm' && c.cmd.node === 't2')!;
     expect(t2.id).toMatch(/^ru\d+n2$/);
   });
-  it('a level costs gold (×growth) and Prestige held (linear), an entry each, adds P.base.goldBranch.pct to the output; id gb<n>', () => {
+  it('a level costs gold (×growth), an entry each, adds P.base.goldBranch.pct to the output; id gb<n>; a Prestige building\'s holds no Prestige (D-1103 point 1289)', () => {
     const s = base(), lib = s.base.buildings.Library!, n = s.base.prestige.entries.length, g = P.base.goldBranch;
     const c0 = allBuys(s).find(c => c.cmd.t === 'goldLevel' && c.cmd.building === 'Library')!;
     expect(c0.id).toMatch(/^gb\d+$/);
-    expect(c0.preview).toMatchObject({ gold: g.baseGold, prestige: g.prestige });
+    expect(c0.preview).toMatchObject({ gold: g.baseGold, prestige: 0 });
     expect(allBuys(s).some(c => c.cmd.t === 'goldLevel' && ['Farm', 'Work Yard', 'Prison'].includes(c.cmd.building))).toBe(false); // D-1136: the Dormitory (Quarters' building) has gold levels now
     // D-1103 point 1189: the level spends Prestige, so the Library's unique bonus (Prestige spent) moves too; the gold levels' own part here
     const own = (): number => sumMods(buildingModParts(s, lib, activeNodes(s, lib), 0).filter(p => p.label !== 'Unique bonus'));
@@ -222,13 +222,20 @@ describe('D-0491, D-1018: no Effectiveness node; a building-wide gold level, gol
     expect(lib.goldLevels).toBe(1);
     expect(s.gold).toBe(gold - g.baseGold);
     expect(s.base.prestige.entries).toHaveLength(n + 1);
-    expect(s.base.prestige.entries.at(-1)).toMatchObject({ kind: 'level', building: 'Library', cost: g.prestige });
-    expect(prestigeInUse(s) - inUse).toBe(g.prestige);
+    expect(s.base.prestige.entries.at(-1)).toMatchObject({ kind: 'level', building: 'Library', cost: 0 });
+    expect(prestigeInUse(s) - inUse).toBe(0);
     expect(own()).toBeCloseTo(before + g.pct, 9);
     const g2 = s.gold, u2 = prestigeInUse(s);
     run(s, { t: 'goldLevel', building: 'Library' });
     expect(g2 - s.gold).toBe(Math.round(g.baseGold * g.growth));
-    expect(prestigeInUse(s) - u2).toBe(g.prestige + g.prestigeStep);
+    expect(prestigeInUse(s) - u2).toBe(0);
+    // any other building's level holds Prestige, linear
+    run(s, { t: 'build', building: 'Mess Hall' });
+    const u3 = prestigeInUse(s);
+    run(s, { t: 'goldLevel', building: 'Mess Hall' });
+    expect(prestigeInUse(s) - u3).toBe(g.prestige);
+    run(s, { t: 'goldLevel', building: 'Mess Hall' });
+    expect(prestigeInUse(s) - u3).toBe(2 * g.prestige + g.prestigeStep);
   });
   it('is held like every Prestige cost: a shortfall dims the newest level first, Disable switches one off (D-0292, D-0307)', () => {
     const s = base(), mess = (() => { run(s, { t: 'build', building: 'Mess Hall' }); return s.base.buildings['Mess Hall']!; })();
@@ -246,10 +253,12 @@ describe('D-0491, D-1018: no Effectiveness node; a building-wide gold level, gol
   });
   it('is short of Prestige when the free Prestige cannot hold it', () => {
     const s = base();
+    run(s, { t: 'build', building: 'Mess Hall' });
     s.base.prestige.held = prestigeInUse(s) + 1;
-    expect(allBuys(s).some(c => c.cmd.t === 'goldLevel' && c.cmd.building === 'Library')).toBe(false);
+    expect(allBuys(s).some(c => c.cmd.t === 'goldLevel' && c.cmd.building === 'Mess Hall')).toBe(false);
+    expect(allBuys(s).some(c => c.cmd.t === 'goldLevel' && c.cmd.building === 'Library')).toBe(true); // point 1289: a Prestige building's level needs none
     const ev: GameEvent[] = [];
-    applyBaseCommand(s, { t: 'goldLevel', building: 'Library' }, ev);
+    applyBaseCommand(s, { t: 'goldLevel', building: 'Mess Hall' }, ev);
     expect(ev.find(e => e.t === 'error')).toBeDefined();
   });
   it('a Prestige building is capped at P.base.goldBranch.prestigeCap levels a named step; its next step raises the cap; others have none', () => {
