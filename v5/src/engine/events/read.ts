@@ -98,6 +98,12 @@ export function drainMult(s: GameState, need: string): number {
 export const needFree = (s: GameState, need: string): boolean => of(s, 'free').some(c => c.effect.need === need);
 /** D-1126 (point 478, was Washed-Out Road): the Market is closed this week: no stall, nothing to buy (sales of relics and Unknowns still go through). */
 export const marketClosed = (s: GameState): boolean => of(s, 'marketClosed').length > 0;
+/** D-1103 point 1287 (the designer: "market closed event should ALWAYS have advance warning"): the weeks until the next rumoured Market
+ *  Closed (1: next week), 0 when none is coming; the Market's screens show it beside the paper's Coming up. */
+export const marketClosing = (s: GameState): number => {
+  const ins = (s.events?.ahead ?? []).filter(p => p.week > s.week && rumoured(p, s.week) && EVENT_BY_ID[p.id]?.condition?.effect.kind === 'marketClosed').map(p => p.week - s.week);
+  return ins.length ? Math.min(...ins) : 0;
+};
 
 /** A quest's region (a biome group of its LOCATION's biome, read straight from locations.json). */
 export function questRegion(q: Pick<Quest, 'place'>): string | undefined {

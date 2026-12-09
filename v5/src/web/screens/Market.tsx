@@ -12,7 +12,7 @@
 
 import { useMemo, useState } from 'react';
 import type { GameState, Ticket } from '../../engine/types';
-import { P, buyWhy, choices, isHalt, marketClosed, marketMult, stallCost, stallFamilies, stallUnit, stockView, previewWeek, weekNeed, starColor } from '../../engine/index';
+import { P, buyWhy, choices, isHalt, marketClosed, marketClosing, marketMult, stallCost, stallFamilies, stallUnit, stockView, previewWeek, weekNeed, starColor } from '../../engine/index';
 import { KIND_ICON, buildingImg, cap } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { IconKey, TicketStar, starNum } from '../icons';
@@ -123,12 +123,13 @@ function Short({ s, held, order, set, rows }: { s: GameState; held: Map<string, 
 }
 /** D-1138 (FT-049): the stall by family (tabs), the open tiers' goods as cards, each locked tier one line with the upgrade that opens it. */
 function Stall({ s, held, order, set, fam, setFam }: { s: GameState; held: Map<string, Held>; order: Order; set: (g: string, n: number) => void; fam: string; setFam: (f: string) => void }) {
-  const all = stallFamilies(s), closed = marketClosed(s);
+  const all = stallFamilies(s), closed = marketClosed(s), closing = marketClosing(s);
   const names = [...new Set(all.map(f => f.family))], tiers = all.filter(f => f.family === fam), open = tiers.filter(f => f.open), shut = tiers.filter(f => !f.open);
   return (
     <div className="mk-stall" data-testid="market-stall">
       <Tabs items={names.map(n => { const f = all.find(x => x.family === n)!, any = all.some(x => x.family === n && x.open); return { key: n, icon: f.icon, label: `${n}${any ? '' : ' 🔒'}` }; })} value={fam} onChange={setFam} />
       {closed && <p className="note bad">🚫 The Market is closed this week: nothing to buy.</p>}
+      {!closed && closing > 0 && <p className="note bad" data-testid="market-closing">⚠️ The Market closes {closing === 1 ? 'next week' : `in ${closing} weeks`}: stock up now.</p>}
       {open.length > 0 && !closed && <div className="mk-shelf">{open.flatMap(f => f.goods.map(g => <GoodCard key={g} s={s} good={g} h={held.get(g)} n={order[g] ?? 0} set={set} />))}</div>}
       <div className="mk-locks">
         {open.map(f => <span key={f.tier} hidden data-testid="stall-family" data-open="yes" />)}
@@ -184,10 +185,11 @@ export function Market({ s, cs, send, act }: ScreenProps) {
         right={<><span className="coin-chip" data-testid="mk-gold"><Chip icon="🪙" n={Math.round(s.gold)} tone="gold" tip={['Gold']} /></span>
           <Chip icon="🏷" text={`T1 ×${mk[0]} · T2 ×${mk[1]} · T3 ×${mk[2]} · T4 ×${mk[3]}`} tip={['Stall prices', "a good's value times its tier's markup", 'goods never sell back']} />
           <IconKey /><Upgrades s={s} name="Market" cs={cs} send={send} /><MoreMenu cs={cs} send={send} handled={['buyGoods', 'sell', 'reveal']} skip={[...(open ? [open.id] : []), 'research']} testid="market-more" /></>} />
-      {(isHalt(s) || marketClosed(s) || s.roster.tickets.length > 0 || s.roster.met.length > 0) && <div className="mk-head">
+      {(isHalt(s) || marketClosed(s) || marketClosing(s) > 0 || s.roster.tickets.length > 0 || s.roster.met.length > 0) && <div className="mk-head">
         <span className="mk-hl">
           {isHalt(s) && <span data-testid="market-winter"><Chip icon="❄️" text={`🍞 ×${num(P.calendar.winterFoodMult)}`} tone="warn" tip={['Winter', `food costs ×${num(P.calendar.winterFoodMult)} this week`, 'no food is gathered']} /></span>}
           {marketClosed(s) && <Chip icon="🚫" text="Closed" tone="bad" tip={['Market Closed', 'a condition this week: no goods to buy']} />}
+          {!marketClosed(s) && marketClosing(s) > 0 && <Chip icon="⚠️" text={marketClosing(s) === 1 ? 'Closes next week' : `Closes in ${marketClosing(s)} weeks`} tone="bad" tip={['Market Closed ahead', 'the paper\'s rumour: no goods to buy that week', 'stock up now']} />}
         </span>
         <Fan s={s} cs={cs} send={send} act={act} />
       </div>}

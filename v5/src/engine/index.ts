@@ -117,7 +117,7 @@ export type { CombineView, InvRow, UseTarget } from './inventory';
 export { OFFICE, awayIds, boardSize, closedReason, goldValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, officeLines, officeText, officeTier, officePay, effTarget, payRule, supplyUnit, saleMatches, relicOfferMatches, salePay, saleAskText, eventKinds, sideShown } from './contracts';
 // D-1094 points 25 to 35: the Broker's Hall (engine/contracts/broker)
 export { BROKER, BROKER_HARD, BROKER_MEDIUM, BROKER_NIGHTMARE, BROKER_TARGET, brokerEff, brokerScale, requestMult, requestAskText, askLevels, askWeeks, askXpOf, askedLevel, brokerDiffs, brokerLines, brokerOpen, brokerTargeting, captiveWants, lowerLevel, openRequests, requestBudget, requestMatches, requestNear, requestPay, requestShort, requestPayWords, requestWeeksLeft, sliderTop } from './contracts';
-export { EVENTS, KEY_EVENTS, aheadLine, aheadView, bannerLines, calendarLines, conditionLines, conditions, drainMult, effectText, eventBanner, marketClosed, momentChange, needFree, nextThreat, outputMult, outputWhy, paperLines, paperView, yearView } from './events';
+export { EVENTS, KEY_EVENTS, aheadLine, aheadView, bannerLines, calendarLines, conditionLines, conditions, drainMult, effectText, eventBanner, marketClosed, marketClosing, momentChange, needFree, nextThreat, outputMult, outputWhy, paperLines, paperView, yearView } from './events';
 export type { AheadCell, CalendarCell, ComingKind, ConditionView, EventBanner, EventChip, EventDef, MomentChange, PaperView } from './events';
 export { aiRequests, auditAi, checkReply, modLabel, starText } from './text';
 export { mercCardLine, greetingOf, rewardComment, sendOffLine, reportComment, reportTalk, type ReportTalk } from './quest/dialogue';

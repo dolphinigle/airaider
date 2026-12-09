@@ -42,7 +42,7 @@ import {
 import { BASIC_NEEDS, BUILDINGS, BUILDING_NAMES, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, tierMaterials, type SkillName } from '../engine/data';
 import { findUnit, sameCmd } from '../engine/util';
 import { marketSale } from '../engine/roster';
-import { raidTake, rumoured } from '../engine/events';
+import { marketClosing, raidTake } from '../engine/events';
 import { levelTier } from '../engine/loot/table';
 import { EMBASSY, decayAt, favourKey } from '../engine/factions';
 import { TOGGLE_LIFT, baseSlots, goodLevel, levelCap, hasWorkerJob, workerW, workerWp, itemDrawShare, rationDraw, needItems, needServing, seedShort, servedItems, toggleCap, toggleLevel, toggleUnits, unlockedGoods } from '../engine/base';
@@ -431,9 +431,9 @@ const useOf = (s: GameState, g: string): number => Math.max(s.base.flows[g]?.use
  * basket is Morale.
  */
 const rationBuyFor = (s: GameState, need: string): number =>
-  (LEAVE_NEEDS as readonly string[]).includes(need) || need === 'Medicine' || (P.morale.unmetPenalty[need] ?? 0) > 0 || s.base.buildings[NEED_BUILDING[need as keyof typeof NEED_BUILDING]] ? (HABITS.rationBuyWeeks[need] ?? 0) + (marketClosing(s) ? HABITS.closedMarketWeeks : 0) : 0;
+  (LEAVE_NEEDS as readonly string[]).includes(need) || need === 'Medicine' || (P.morale.unmetPenalty[need] ?? 0) > 0 || s.base.buildings[NEED_BUILDING[need as keyof typeof NEED_BUILDING]] ? (HABITS.rationBuyWeeks[need] ?? 0) + (closingNext(s) ? HABITS.closedMarketWeeks : 0) : 0;
 /** D-1126: a player who reads the paper: the Market's closing next week is rumoured now (forecasts come true), so the rations are stocked further. */
-const marketClosing = (s: GameState): boolean => (s.events?.ahead ?? []).some(p => p.id === 'market.closed' && p.week === s.week + 1 && rumoured(p, s.week));
+const closingNext = (s: GameState): boolean => marketClosing(s) === 1;
 /** D-0458: a good drawn only by a ration that costs nothing short now (rationBuyFor 0) and used by nothing else last week. */
 const freeRationOnly = (s: GameState, g: string): boolean => {
   const d = rationDraws(s).get(g);

@@ -6,7 +6,7 @@
 export { CALENDAR_EVENTS, ESCAPE, EVENTS, EVENT_BY_ID, KEY_EVENTS, POSTS, REGION, REGIONS, SOLO, WINTER, moodText, regionOfBiome } from './data';
 export type { CondEffect, ConditionDef, EventDef, EventGive, EventKey, EventMood, KeyEventDef } from './data';
 export { dealNow, drawEvents, fit, pickEvent, prestigeTier } from './director';
-export { CONDITIONS, activeDefs, conditionLine, conditions, drainMult, effectText, leftText, marketClosed, needFree, outputMult, outputParts, outputWhy, questConds, questRegion, questSky, questStamp, rumoured, spawnCondition, startHpShare, type ConditionView } from './read';
+export { CONDITIONS, activeDefs, conditionLine, conditions, drainMult, effectText, leftText, marketClosed, marketClosing, needFree, outputMult, outputParts, outputWhy, questConds, questRegion, questSky, questStamp, rumoured, spawnCondition, startHpShare, type ConditionView } from './read';
 export { postEvent, pruneLog, rememberStart, type PostInput } from './post';
 export { aheadLine, aheadView, comingNextWeek, calendarLines, conditionAnswer, conditionLines, momentChange, nextThreat, paperLines, paperView, yearView, type AheadCell, type CalendarCell, type ComingKind, type MomentChange, type PaperComing, type PaperCondition, type PaperItem, type PaperView } from './paper';
 export { bannerLines, eventBanner, eventTitles } from './banner';

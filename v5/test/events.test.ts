@@ -7,7 +7,7 @@ import { choices, eventBanner, makeFoes, newGame, P, step } from '../src/engine'
 import { autoPick } from '../src/cli/policy';
 import { goodValue, makeBuilding, runHomeWork, consumeNeeds, setMorale } from '../src/engine/base';
 import {
-  CONDITIONS, EVENTS, EVENT_BY_ID, aheadLine, calendarLines, conditionLines, conditions, dealNow, drawEvents, fit, outputMult, outputWhy, paperLines, paperView, pickEvent,
+  CONDITIONS, EVENTS, EVENT_BY_ID, aheadLine, calendarLines, conditionLines, conditions, dealNow, drawEvents, fit, marketClosing, outputMult, outputWhy, paperLines, paperView, pickEvent,
   REGIONS, postEvent, questRegion, questStamp, spawnCondition, startHpShare, yearView,
 } from '../src/engine/events';
 import { makeBoard } from '../src/engine/quest';
@@ -222,6 +222,15 @@ describe('D-0406, D-1126: the director (drawn ahead, the pacing kept)', () => {
     expect(fit(m, EVENT_BY_ID['need.discipline.drain']!)).toBe(0); // no thralls held
     expect(fit(m, EVENT_BY_ID['market.closed']!, 40)).toBe(1);
     expect(fit(m, EVENT_BY_ID['market.closed']!, 45)).toBe(0); // a winter week: the Market is winter's answer for food
+  });
+  it("point 1287: a coming Market Closed is warned on the Market's own screens, never only in the paper", () => {
+    const m = mid(1, 40);
+    m.events = { active: [], past: [], ahead: [{ week: 41, id: 'market.closed', target: 'market', good: false }] };
+    expect(marketClosing(m)).toBe(1);
+    m.events.ahead = [{ week: 42, id: 'market.closed', target: 'market', good: false }];
+    expect(marketClosing(m)).toBe(0); // its rumour is one week ahead: not out yet
+    m.events.ahead = [];
+    expect(marketClosing(m)).toBe(0);
   });
   it('determinism: the same seed and commands deal the same events; a saved state draws what the live one does', () => {
     const play = (): string[][] => {
