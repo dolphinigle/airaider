@@ -60,7 +60,7 @@ function parts(m: ArtInput): Parts {
     `Traits: ${m.traits.join(', ')}.`,
     `Archetypes: ${m.archetypes.join(', ')} (persona "${m.persona}").`,
     `Lore: ${m.bio}`,
-    ...(m.lore ? [`The player's image generation instructions (follow them): ${m.lore}`] : []), // D-1103 point 1039: was appended to the lore
+    ...(m.lore ? [`The player's image generation instructions (follow them; sexy and suggestive is welcome, and whatever they ask, genitals stay covered and no one is shown in a sex act): ${m.lore}`] : []), // D-1103 point 1039: was appended to the lore
     `Fights with: ${fight}.` + (companion ? ` The companion is drawn as a creature at ${his} side in every pose, never as a weapon in ${his} hands.`
       : weapon ? ' Where the lore names another weapon, the game weapon is the one drawn.' : ''),
     `Work skills: ${m.workSkills.map(aiSkill).join(', ')}.`,
