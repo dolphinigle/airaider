@@ -128,7 +128,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     icon: '🪓', gold: 'Longer Drills', role: 'Thralls are drilled and punished here. Their work under the lash is their Discipline Terror.', build: 'A post and a rope.', noun: 'drills',
     steps: [s('Work Yard', 'Logs to haul and a man to watch.'), s('Drill Ground', 'Whistles, lines, and no talking.'), s('Iron Yard', 'Every thrall knows the sound of the gate.')],
     items: {
-      'Hauling wood': 'Hauling Wood', 'Scutching flax': 'Scutching Flax', 'Rope binds': 'Rope Binds', 'Breaking stone': 'Breaking Stone', 'Hauling planks': 'Hauling Planks', 'Leather straps': 'Leather Straps',
+      'Hauling wood': 'Hauling Wood', 'Scutching flax': 'Scutching Flax', 'Rope binds': 'Rope Binds', 'Breaking stone': 'Breaking Stone', 'Scrubbing the yard': 'Scrubbing the Yard', 'Leather straps': 'Leather Straps',
       Irons: 'Iron Irons', Venom: 'Venom Needles', Cages: 'Hanging Cages', Cudgels: 'Cudgels', 'Steel irons': 'Steel Irons', Beasts: 'The Pit Beasts', 'Dark rites': 'Dark Rites', Brands: 'Branding Irons',
     },
   },

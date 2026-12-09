@@ -2792,9 +2792,9 @@
    },
    {
     "tier": 2,
-    "label": "Hauling planks",
+    "label": "Scrubbing the yard",
     "goods": [
-     "planks"
+     "lye"
     ]
    },
    {
@@ -6464,10 +6464,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Hauling planks",
+     "name": "Scrubbing the yard",
      "tier": 2,
      "consumes": [
-      "planks"
+      "lye"
      ]
     },
     {
