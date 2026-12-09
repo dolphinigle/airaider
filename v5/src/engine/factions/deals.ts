@@ -58,6 +58,21 @@ export function rollDeal(s: GameState, slot: 'quest' | 'offer', n: number, kinds
   return null;
 }
 
+/**
+ * D-1103 point 1333 (the designer: "when a cold war / conflict opens, it should GUARANTEE one of their quests at that week (i.e., guaranteed
+ * conflict quest on conflict opening week)"): each conflict starting this week (a War, a Trade war, a Cold war) deals one of its own works
+ * this week for sure: the first card or offer of its slot is its deal, from one of its sides past 10 (point 408: a faction below 10 deals
+ * none, so with neither side past 10 nothing is guaranteed). An offer slot needs one of the event's kinds the office can deal (`kinds`).
+ * The callers put these first and roll the rest as before (rollDeal).
+ */
+export function openingDeals(s: GameState, slot: 'quest' | 'offer', kinds: readonly string[] = []): DealPick[] {
+  return runningRelations(s).filter(e => e.stance === 'conflict' && e.starts === s.week).flatMap(e => {
+    const at = relationSlot(e), sides = [e.a, e.b].filter(id => questsOpen(s, id));
+    if (at.slot !== slot || (at.kinds && !at.kinds.some(k => kinds.includes(k))) || !sides.length) return [];
+    return [{ faction: FACTION[sides.length > 1 ? pick(s.rng, sides) : sides[0]!]!, event: e }];
+  });
+}
+
 // ------------------------------------------------------------ leans (points 401-402, 429)
 
 /** Point 429: a roll a faction deal makes weighs the faction's favoured rows x5 (no faction: an even pick). */

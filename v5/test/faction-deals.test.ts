@@ -323,3 +323,43 @@ describe('D-1103 point 1180: the Broker\'s Hall\'s requests come from factions t
     expect(Array.from({ length: 60 }, () => dealRequest(t, 'easy')).some(r => r.faction)).toBe(false);
   });
 });
+
+describe('D-1103 point 1333: a conflict deals one of its works for sure in its opening week', () => {
+  const ev = (kind: RelationEvent['kind'], starts: number): RelationEvent => ({ id: 'rOpen', a: 'woods', b: 'horde', kind, stance: 'conflict', announced: starts - 3, starts, ends: starts + 8 });
+  it('a War starting this week: a board card is its quest, every seed; the week after, only the usual odds', () => {
+    for (let seed = 1; seed <= 12; seed++) {
+      const s = withFavour({ woods: 20, horde: 20 }, seed);
+      s.factions!.relations = [ev('military', s.week)];
+      s.rng = seedRng(900 + seed);
+      const cards = makeBoard(s).filter(q => q.faction?.event === 'rOpen');
+      expect(cards.length).toBeGreaterThanOrEqual(1);
+      expect(['woods', 'horde']).toContain(cards[0]!.faction!.id);
+    }
+    // neither side past 10: nothing guaranteed (point 408)
+    const low = withFavour({ woods: 5, horde: 5 });
+    low.factions!.relations = [ev('military', low.week)];
+    expect(makeBoard(low).some(q => q.faction?.event === 'rOpen')).toBe(false);
+  });
+  it('a Trade war starting this week: a new office offer is its Supply request, every seed (a Cold war the same, its loan from an office tier 2 on)', () => {
+    for (let seed = 1; seed <= 12; seed++) {
+      const s = withFavour({ woods: 20, horde: 20 }, seed);
+      s.base.buildings[OFFICE] = makeBuilding(OFFICE);
+      s.factions!.relations = [ev('trade', s.week)];
+      s.rng = seedRng(700 + seed);
+      if (s.contracts) s.contracts.offers = [];
+      dealBoard(s, []);
+      const got = s.contracts.offers.filter(o => o.faction?.event === 'rOpen');
+      expect(got.length).toBeGreaterThanOrEqual(1);
+      expect(got[0]!.kind).toBe('supply');
+    }
+    // a Cold war at a tier-1 office (Supply only, no captive in the pens): nothing it could deal, so nothing guaranteed
+    for (let seed = 1; seed <= 3; seed++) {
+      const s = withFavour({ woods: 20, horde: 20 }, seed);
+      s.base.buildings[OFFICE] = makeBuilding(OFFICE);
+      s.factions!.relations = [ev('intelligence', s.week)];
+      if (s.contracts) s.contracts.offers = [];
+      dealBoard(s, []);
+      expect(s.contracts.offers.some(o => o.faction?.event === 'rOpen')).toBe(false);
+    }
+  });
+});

@@ -23,7 +23,7 @@ import { OFFICE, loansOf, offerById } from './read';
 import { bark } from '../quest/dialogue';
 import { difficultyOdds, dropWords, goldChance, grantDrops, loot } from '../loot';
 import { goldShare } from '../loot/table';
-import { factionLoot, leanPick, payFavour, relationSlot, rollDeal, senderOf, stampDeal, type DealPick } from '../factions';
+import { factionLoot, leanPick, openingDeals, payFavour, relationSlot, rollDeal, senderOf, stampDeal, type DealPick } from '../factions';
 import { FACTION } from '../data/factions';
 import { raceWord } from '../data';
 
@@ -232,10 +232,11 @@ export function dealBoard(s: GameState, ev: GameEvent[]): void {
   // D-0644: the kinds the office's tier deals (P.contracts.byTier)
   const pay = officePay(s), allowed = officeRow(officeTier(s)).kinds, kinds = Object.keys(P.contracts.kindWeights).filter(k => allowed.includes(k)) as OfferKind[];
   const n = boardSize(s), fresh0 = s.contracts.offers.length;
+  const opening = openingDeals(s, 'offer', [...kinds, ...eventKinds(s)]); // D-1103 point 1333: a Trade or Cold war starting this week deals one of the new offers for sure
   for (let i = fresh0; i < n; i++) {
     // D-1124 (D-1103 point 402): each offer first rolls faction-or-not; a relation event's offer is one of its kinds (trade a Supply or a relic
     // request, intelligence a loan or a captive sale; D-1137: the event's captive and relic kinds at any office tier, while the base holds one)
-    const can = [...kinds, ...eventKinds(s)], dealt = rollDeal(s, 'offer', n, can);
+    const can = [...kinds, ...eventKinds(s)], dealt = opening[i - fresh0] ?? rollDeal(s, 'offer', n, can);
     const ek = dealt?.event ? (relationSlot(dealt.event).kinds ?? []).filter(k => can.includes(k)) : [];
     const kind = ek.length ? (ek.length > 1 ? pick(s.rng, ek) : ek[0]!) : weighted(s.rng, kinds, k => P.contracts.kindWeights[k]!); // D-1137: an event's kinds at even odds
     const o = kind === 'captive' ? dealCaptiveSale(s, pay, dealt!) : kind === 'relic' ? dealRelicSale(s, pay, dealt!) : kind === 'supply' ? dealSupply(s, pay, dealt) : dealLoan(s, pay, dealt);
