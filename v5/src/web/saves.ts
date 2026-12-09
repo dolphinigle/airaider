@@ -62,20 +62,54 @@ export function saveErrorText(e: unknown, chars: number): string {
 /** Save a game to slot n (overwrites it). Returns null when saved, else the message to show; a failed save leaves the slot as it was. */
 export function writeSlot(kv: KV, n: number, g: GameState, name = '', now = Date.now()): string | null {
   if (!validSlot(n)) return `There is no slot ${n} (1 to ${SLOTS}).`;
-  const body = JSON.stringify(g), meta = JSON.stringify(slotMeta(n, g, name, now));
+  return writeKeys(kv, slotKey(n), metaKey(n), g, slotMeta(n, g, name, now));
+}
+/** a game and its meta under two keys; on a failure the old game goes back (or the pair is cleared) */
+function writeKeys(kv: KV, key: string, mkey: string, g: GameState, m: SlotMeta): string | null {
+  const body = JSON.stringify(g), meta = JSON.stringify(m);
   let old: string | null = null;
-  try { old = kv.getItem(slotKey(n)); } catch { /* unreadable: nothing to put back */ }
+  try { old = kv.getItem(key); } catch { /* unreadable: nothing to put back */ }
   let wrote = false;
   try {
-    kv.setItem(slotKey(n), body); wrote = true;
-    kv.setItem(metaKey(n), meta);
+    kv.setItem(key, body); wrote = true;
+    kv.setItem(mkey, meta);
     return null;
   } catch (e) {
-    if (wrote) { // the game went in, its meta did not (the old meta stands): put the old game back, or clear the slot
-      try { if (old != null) kv.setItem(slotKey(n), old); else kv.removeItem(slotKey(n)); } catch { deleteSlot(kv, n); }
+    if (wrote) { // the game went in, its meta did not (the old meta stands): put the old game back, or clear the pair
+      try { if (old != null) kv.setItem(key, old); else kv.removeItem(key); } catch { kv.removeItem(key); kv.removeItem(mkey); }
     }
     return saveErrorText(e, body.length);
   }
+}
+
+// D-1103 point 1288 (the designer, 2026-12-09: "add an autosave save slot that autosaves at the start of every weeks, and last 3 weeks is
+// kept"): three autosave slots beside the manual ones, written when a week starts (the week number goes up), the oldest overwritten.
+export const AUTOS = 3;
+const AUTO = 'airaider.v5.auto.';
+export const autoKey = (n: number): string => `${AUTO}${n}`;
+export const autoMetaKey = (n: number): string => `${AUTO}${n}.meta`;
+/** Autosaves 1..AUTOS in their slot order (newest first is the caller's sort); an empty one is null. */
+export function listAutos(kv: KV): (SlotMeta | null)[] {
+  const out: (SlotMeta | null)[] = [];
+  for (let n = 1; n <= AUTOS; n++) {
+    try {
+      const raw = kv.getItem(autoMetaKey(n)), m = raw ? (JSON.parse(raw) as SlotMeta) : null;
+      out.push(m && typeof m.week === 'number' ? { ...m, n } : null);
+    } catch { out.push(null); }
+  }
+  return out;
+}
+/** The autosaves that hold a game, newest first. */
+export const autosNewest = (kv: KV): SlotMeta[] => listAutos(kv).filter((m): m is SlotMeta => !!m).sort((a, b) => b.savedAt - a.savedAt);
+export function readAuto(kv: KV, n: number): GameState | null {
+  if (!(Number.isInteger(n) && n >= 1 && n <= AUTOS)) return null;
+  try { const raw = kv.getItem(autoKey(n)), g: unknown = raw ? JSON.parse(raw) : null; return isSave(g) ? g : null; } catch { return null; }
+}
+/** A week's start: the game goes to an empty autosave slot, else over the oldest, so the last AUTOS weeks are kept. */
+export function writeAuto(kv: KV, g: GameState, now = Date.now()): string | null {
+  const list = listAutos(kv), empty = list.findIndex(m => !m);
+  const n = empty >= 0 ? empty + 1 : list.reduce((a, m, i) => (m!.savedAt < list[a]!.savedAt ? i : a), 0) + 1;
+  return writeKeys(kv, autoKey(n), autoMetaKey(n), g, slotMeta(n, g, `Week ${g.week} (autosave)`, now));
 }
 
 export function deleteSlot(kv: KV, n: number): void {

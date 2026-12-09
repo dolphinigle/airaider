@@ -2,7 +2,7 @@
 // and a failed save leaving the slot as it was.
 import { describe, expect, it } from 'vitest';
 import { newGame } from '../src/engine/index';
-import { SLOTS, deleteSlot, isQuota, listSlots, metaKey, readSlot, savedAtText, slotKey, slotLine, writeSlot, type KV } from '../src/web/saves';
+import { SLOTS, autosNewest, readAuto, writeAuto, deleteSlot, isQuota, listSlots, metaKey, readSlot, savedAtText, slotKey, slotLine, writeSlot, type KV } from '../src/web/saves';
 
 const mem = (limit = Infinity): KV & { m: Map<string, string> } => {
   const m = new Map<string, string>();
@@ -74,5 +74,13 @@ describe('save slots (FT-060)', () => {
   });
   it('writes the saved time as local date and minute', () => {
     expect(savedAtText(new Date(2026, 0, 2, 3, 4).getTime())).toBe('2026-01-02 03:04');
+  });
+  it('point 1288: the week autosaves keep the last 3 weeks, the oldest overwritten, beside the manual slots', () => {
+    const kv = mem();
+    for (const week of [4, 5, 6, 7, 8]) expect(writeAuto(kv, { ...g, week }, 1000 + week)).toBeNull();
+    const autos = autosNewest(kv);
+    expect(autos.map(m => m.week)).toEqual([8, 7, 6]);
+    expect(readAuto(kv, autos[0]!.n)?.week).toBe(8);
+    expect(listSlots(kv)).toEqual(Array(SLOTS).fill(null)); // the manual slots untouched
   });
 });

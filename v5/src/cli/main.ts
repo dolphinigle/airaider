@@ -17,7 +17,7 @@ import { endWeekText } from './screens/contracts';
 import { aiOptions, printAiLog, renderPrompts, settleAi } from './ai';
 import { artCmd, editCmd, epithetCmd, regenCmd } from './unitart';
 import type { AiOptions } from '../ai/index';
-import { SLOTS, deleteSlot, listSlots, readSlot, slotLine, writeSlot, type KV } from '../web/saves';
+import { SLOTS, autosNewest, deleteSlot, listSlots, readAuto, readSlot, slotLine, writeAuto, writeSlot, type KV } from '../web/saves';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const DEFAULT_SAVE = resolve(ROOT, 'saves/cli.json');
@@ -51,7 +51,7 @@ const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--save
        cli tile <building> <n|a-b|all> <good|recipe key|none>   paint tiles (free; a good with several recipes is painted by one key, "oil/fish": the card lists them) · cli tile buy <building>   buy the next tile · cli tile auto <building> on|off   the Auto planner (once its own Auto tiles is bought) · cli tile key <building> <recipe key> on|off   check a recipe tile for Auto · cli tile floor <building> <good> <n|off> · cli tile prio <building> <good> <1-3>   a good's lower limit and priority (Auto tiles II)
        cli inv [n]                           the Inventory (consumables, rarest first); n opens one: its targets, lit or dimmed with the reason, and the odds
        cli use <n> on <k>                    use consumable n of \`inv\` on its target k (as listed by \`inv n\`)
-       cli slots [save <n> [name...] [yes] | load <n> | del <n> [yes]]   the save slots (FT-060, the GUI's): list them, save the game to slot n (yes: overwrite),
+       cli slots [save <n> [name...] [yes] | load <n> | del <n> [yes] | auto <week>]   the save slots (FT-060, the GUI's) and the 3 week autosaves: list them, save the game to slot n (yes: overwrite),
                                              load slot n as the game (it replaces the --save file), delete one (yes: confirm); files beside the save (saves/slot.N.json)
        cli ailog [--n 20] [--full] [--provider haiku] [--reset]   the AI call log (saves/ai-calls.jsonl); --reset empties it
        cli prompts [--seed 7]                render one prompt of each AI call kind to test/prompts/*.txt
@@ -68,11 +68,18 @@ function parseArgs(argv: string[]): { cmd: string; rest: string[]; flags: Record
   return { cmd: rest.shift() ?? 'show', rest, flags };
 }
 
+let loaded: { seed: number; week: number } | null = null; // the game this command loaded (D-1103 point 1288: a week's start autosaves)
 const load = (path: string): GameState => {
   if (!existsSync(path)) throw new Error(`No save at ${path}. Run: npm run -s cli -- new --seed 7`);
-  return JSON.parse(readFileSync(path, 'utf8')) as GameState; // D-0449: no save migration (the designer: "ignore OLD SAVES")
+  const g = JSON.parse(readFileSync(path, 'utf8')) as GameState; // D-0449: no save migration (the designer: "ignore OLD SAVES")
+  loaded = { seed: g.seed, week: g.week };
+  return g;
 };
-const save = (path: string, s: GameState): void => { mkdirSync(dirname(path), { recursive: true }); writeFileSync(path, JSON.stringify(s)); };
+const save = (path: string, s: GameState): void => {
+  mkdirSync(dirname(path), { recursive: true }); writeFileSync(path, JSON.stringify(s));
+  if (loaded && loaded.seed === s.seed && s.week === loaded.week + 1) { const err = writeAuto(fileKv(dirname(path)), s); if (err) console.log(`! Week autosave failed: ${err}`); }
+  loaded = { seed: s.seed, week: s.week };
+};
 
 /** FT-060: the GUI's slot keys as files beside the save (airaider.v5.slot.2 → slot.2.json); setItem may throw like a full localStorage */
 const fileKv = (dir: string): KV => {
@@ -86,8 +93,18 @@ const fileKv = (dir: string): KV => {
 function slotsCmd(path: string, rest: string[]): void {
   const kv = fileKv(dirname(path)), [what, nArg, ...more] = rest, n = Number(nArg), list = listSlots(kv);
   const yes = more.at(-1) === 'yes', words = (yes ? more.slice(0, -1) : more).join(' ');
-  const show = (): void => { console.log(`SAVE SLOTS (${SLOTS}; the game in play is ${path})`); listSlots(kv).forEach((m, i) => console.log(`  ${slotLine(i + 1, m)}`)); };
+  const show = (): void => {
+    console.log(`SAVE SLOTS (${SLOTS}; the game in play is ${path})`); listSlots(kv).forEach((m, i) => console.log(`  ${slotLine(i + 1, m)}`));
+    const autos = autosNewest(kv);
+    console.log(`AUTOSAVES (the start of each of the last 3 weeks; cli slots auto <week> loads one)${autos.length ? '' : ': none yet'}`);
+    for (const m of autos) console.log(`  week ${m.week} · ${m.gold} gold · ${m.mercs} mercs`);
+  };
   if (!what) { show(); return; }
+  if (what === 'auto') { // D-1103 point 1288
+    const m = autosNewest(kv).find(x => x.week === n), g = m ? readAuto(kv, m.n) : null;
+    if (!g) { console.log(`! No autosave of week ${nArg ?? '?'}.`); show(); return; }
+    loaded = null; save(path, g); console.log(`Loaded the autosave of week ${n}.`); console.log(renderScreen(g, textChoices(g))); return;
+  }
   if (!Number.isInteger(n) || n < 1 || n > SLOTS) { console.log(`! Name a slot 1-${SLOTS}: cli slots ${what} <n>`); return; }
   const m = list[n - 1] ?? null;
   if (what === 'save') {
@@ -98,7 +115,7 @@ function slotsCmd(path: string, rest: string[]): void {
   if (what === 'load') {
     const g = readSlot(kv, n);
     if (!g) { console.log(`! Slot ${n} holds no game this version can load.`); return; }
-    save(path, g); console.log(`Loaded slot ${n}${m ? `: ${m.name} (week ${m.week})` : ''}.`); console.log(renderScreen(g, textChoices(g))); return;
+    loaded = null; save(path, g); console.log(`Loaded slot ${n}${m ? `: ${m.name} (week ${m.week})` : ''}.`); console.log(renderScreen(g, textChoices(g))); return;
   }
   if (what === 'del') {
     if (!m) { console.log(`! Slot ${n} is empty.`); return; }

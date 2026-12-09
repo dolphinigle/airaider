@@ -786,3 +786,11 @@ The designer on a winter closing in the default game, 2026-12-08, verbatim: “a
 The designer, verbatim: “add todo to create images for events”.
 
 Every event (events.md: the random events, milestones, the calendar's, threats and raids, faction, relationship and merc moments) gets a picture on its card, as the quests have their room scenes. Events have no art today (no image path in `v5/src/engine/events/`). Make the set like the other art sets: a prompt per event kind from E-0471's pipeline, on Batch at medium, checked by Haiku.
+
+## FT-090 — Remove the Infirmary's Patient Beds upgrade
+
+**Status:** open · **Reported:** 2026-12-09
+
+The designer, verbatim: “pls add todo to remove the patient beds upgrade -- verya nnoying”.
+
+Today the Infirmary's patient places open only with its tier-1 Patient beds upgrade (D-0799; `params.ts` the Infirmary's places, `base/actions.ts` "needs Patient beds", `base/rules.ts`, `data/names.ts` specials). Remove the upgrade: the beds come with the Infirmary. Redo the Infirmary's tier-1 upgrade list and its costs on paper (a node goes; whatever the beds' worth was folds into the building), and check the auto-player no longer buys it.

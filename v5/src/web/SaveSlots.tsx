@@ -4,12 +4,12 @@
 import { useEffect, useRef, useState } from 'react';
 import type { GameState } from '../engine/types';
 import { Chip, pushToast } from './kit';
-import { SLOTS, deleteSlot, listSlots, readSlot, savedAtText, writeSlot, type KV, type SlotMeta } from './saves';
+import { SLOTS, autosNewest, deleteSlot, listSlots, readAuto, readSlot, savedAtText, writeSlot, type KV, type SlotMeta } from './saves';
 import './saves.css';
 
 const store = (): KV | null => { try { return typeof localStorage === 'undefined' ? null : localStorage; } catch { return null; } };
 
-type Ask = { n: number; what: 'save' | 'load' | 'del' };
+type Ask = { n: number; what: 'save' | 'load' | 'del' | 'auto' }; // auto: load autosave n
 
 /** game: the game in play (its slots can be saved to; loading replaces it, so it asks first); none on the title screen. */
 export function SaveSlots({ game, onLoad }: { game?: GameState; onLoad: (g: GameState) => void }) {
@@ -38,10 +38,18 @@ export function SaveSlots({ game, onLoad }: { game?: GameState; onLoad: (g: Game
     setMsg(''); onLoad(g);
   };
   const del = (n: number): void => { deleteSlot(kv, n); setAsk(null); setMsg(''); refresh(); };
-  const go = (a: Ask): void => (a.what === 'save' ? save(a.n) : a.what === 'load' ? load(a.n) : del(a.n));
+  const loadAuto = (n: number): void => {
+    setAsk(null);
+    const g = readAuto(kv, n);
+    if (!g) { setMsg('That autosave holds no game this version can load.'); return; }
+    setMsg(''); onLoad(g);
+  };
+  const go = (a: Ask): void => (a.what === 'save' ? save(a.n) : a.what === 'load' ? load(a.n) : a.what === 'auto' ? loadAuto(a.n) : del(a.n));
+  const autos = autosNewest(kv);
 
   const question = (a: Ask, m: SlotMeta | null): string =>
     a.what === 'save' ? `Overwrite ${m?.name ?? `slot ${a.n}`}?` : a.what === 'del' ? `Delete ${m?.name ?? `slot ${a.n}`}?` : 'Load it? It replaces the game in play (save that to a slot first to keep it).';
+  const askingAuto = (n: number): Ask | null => (ask?.what === 'auto' && ask.n === n ? ask : null);
 
   return (
     <div className="saveslots" data-testid="save-slots">
@@ -78,6 +86,28 @@ export function SaveSlots({ game, onLoad }: { game?: GameState; onLoad: (g: Game
           );
         })}
       </ol>
+      {autos.length > 0 && <>
+        <h4 className="ss-autohead">Autosaves · the start of each of the last 3 weeks</h4>
+        <ol className="ss-list" data-testid="autosaves">
+          {autos.map(m => {
+            const asking = askingAuto(m.n);
+            return (
+              <li key={`a${m.n}`} className="ss-row" data-testid={`auto-${m.week}`}>
+                <span className="ss-head"><b className="ss-title"><span className="ss-n">⟳</span>Week {m.week}</b><span className="ss-when">{savedAtText(m.savedAt)}</span></span>
+                <span className="ss-chips">
+                  <Chip size="sm" icon="🪙" n={m.gold} tone="gold" tip={['Gold']} />
+                  <Chip size="sm" icon="👥" n={m.mercs} text="mercs" tip={['Mercs']} />
+                </span>
+                {asking
+                  ? <span className="ss-ask"><span>{question(asking, m)}</span>
+                      <button type="button" className="btn small" onClick={() => setAsk(null)}>No</button>
+                      <button type="button" className="btn small go" data-testid={`auto-yes-${m.week}`} onClick={() => go(asking)}>Yes</button></span>
+                  : <span className="ss-btns"><button type="button" className="btn small go" data-testid={`auto-load-${m.week}`} onClick={() => (game ? setAsk({ n: m.n, what: 'auto' }) : loadAuto(m.n))}>📂 Load</button></span>}
+              </li>
+            );
+          })}
+        </ol>
+      </>}
     </div>
   );
 }

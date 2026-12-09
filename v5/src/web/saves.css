@@ -16,3 +16,4 @@
 .ss-n { display: inline-grid; place-items: center; min-width: 1.4em; height: 1.4em; margin-right: var(--s2); border-radius: var(--r-pill); background: var(--ink); color: var(--panel); font-size: .8rem; }
 .ss-msg { margin: 0; padding: var(--s2); border: 1px solid currentColor; border-radius: var(--r); font-weight: 600; }
 .ss-ask .btn { min-height: 32px; min-width: 56px; }
+.saveslots .ss-autohead { margin: 0.8em 0 0.3em; font-size: 0.95em; }

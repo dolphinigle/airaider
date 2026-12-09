@@ -13,7 +13,7 @@ import type { Choice, Command, GameDifficulty, GameEvent, GameState, ScreenName,
 import { createGuiAi } from '../ai/browser';
 import { ResourcePanel, TopBar, StartScreen, stepToasts } from './shell';
 import { ToastLayer, pushToast } from './kit';
-import { isQuota } from './saves';
+import { isQuota, writeAuto } from './saves';
 import { Board } from './screens/Board';
 import { Hold, type HoldView } from './hold/Hold';
 import { markWeekEnd } from './hold/life';
@@ -122,10 +122,15 @@ export function App() {
   const [pull, setPull] = useState<GameEvent[] | null>(null); // X2 (E-0127): a step's reveal events: the result screen or the careful reveal, over every screen
   useEffect(() => store(PREFS, prefs), [prefs]);
   // the autosave (FT-060: the save slots are extra); a failed write says so once, until a write works again
-  const autoFailed = useRef(false);
+  const autoFailed = useRef(false), lastWeek = useRef<{ seed: number; week: number } | null>(null);
   useEffect(() => {
+    const was = gameRef.current;
     gameRef.current = game;
-    if (!game) return;
+    if (!game) { lastWeek.current = null; return; }
+    // D-1103 point 1288: a week's start (the same game's week went up) writes an autosave slot; loading a save or a new game does not
+    const prev = lastWeek.current ?? (was ? { seed: was.seed, week: was.week } : null);
+    if (prev && prev.seed === game.seed && game.week === prev.week + 1) { const err = writeAuto(localStorage, game); if (err) pushToast({ icon: '⚠️', tone: 'bad', sound: 'deny', text: `Week autosave failed: ${err}` }); }
+    lastWeek.current = { seed: game.seed, week: game.week };
     try { localStorage.setItem(SAVE, JSON.stringify(game)); autoFailed.current = false; } catch (e) {
       if (!autoFailed.current) pushToast({ icon: '⚠️', tone: 'bad', sound: 'deny', text: isQuota(e) ? 'Autosave failed: storage is full. Delete a save slot (⚙ Settings) or export the save.' : 'Autosave failed: this browser keeps no storage.' });
       autoFailed.current = true;
