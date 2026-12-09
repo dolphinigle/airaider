@@ -304,7 +304,7 @@ function deriveOnce(C) {
   // E-0380: the decay share: the mean of the goods and perishable rates (the designer: "average the
   // perishable/non perishables") over the Warehouse's Effectiveness on the table (from its build tier: the Arsenal's formula, D-1069, plus the
   // Guild Vaults levels the time table counts in T4, T.UNLIMITED_COUNT x perLevel by Lv 21; none before: E 1)
-  { const dc = C.P.base.decay, avg = (dc.goods + dc.perishable) / 2, wT = C.P.base.buildTier?.Warehouse ?? 2, ds = C.P.base.decaySlow;
+  { const dc = C.P.base.decay, avg = (dc.goods + dc.perishable) / 2, wT = C.P.base.buildTier?.Warehouse ?? 2, /* D-1103 point 1336 (the audit): the engine's Warehouse is tier 1 since point 311, but reading it so moves R124's law values (0.1%): kept at 2 until the designer rules (section 6) */ ds = C.P.base.decaySlow;
     const WAREHOUSE_E = L => (tierOf(L) >= wT ? ARSENAL_E(L) + lerp({ 1: 0, 16: 0, 21: T.UNLIMITED_COUNT * ds.perLevel }, L) : 1);
     DEC = L => avg / WAREHOUSE_E(L); }
   const D = { T, indicators: [], notes: [] };
@@ -1184,6 +1184,7 @@ function deriveOnce(C) {
     const OUT = new Set([...T.OPENING_OUT.map(n => NEED_GOOD[n]), 'flax']); // flax: the Farm's yield's own input to linen, never a starting good
     D.simZeroArgs = { ...simArgs, stock0: {}, gold0: 0, bio: {} };
     let runs = runAll({}, 0); const goodsL = Object.keys(runs[0].lo).filter(g => g !== 'gold');
+    const zeroRuns = runs; // D-1103 point 1336 (the audit): each biome's lowest point from no stock, the winter block's and R105's (was overwritten below with the dips left from the written opening, always 0)
     const units = Object.fromEntries(goodsL.map(g => [g, OUT.has(g) ? 0 : Math.ceil((Math.max(...runs.map(r => -r.lo[g])) / val(g)) * 100 - 1e-9) / 100]));
     const lowUnits = { ...units }; units.wood = Math.max(D.startWood, units.wood ?? 0);
     let g0 = Math.ceil(-Math.min(...runs.map(r => r.lo.gold)) / 5) * 5;
@@ -1201,7 +1202,7 @@ function deriveOnce(C) {
     D.start = { ...D.start, stock: written, gold: g0, goldWp: g0 / T.WP_TO_GOLD, woodWp: written.wood * val('wood'), goodsWp: sum(Object.entries(written).filter(([g]) => g !== 'wood').map(([g, n]) => n * val(g))), derivedWood: (lowUnits.wood ?? 0) * val('wood'), lows: Object.fromEntries(goodsL.map(g => [g, (lowUnits[g] ?? 0) * val(g)])) };
     D.weekly = sim.weeks.map(w => ({ week: w.week, L: w.L, work: w.work, made: w.made, stock: Object.fromEntries(D.ledgerGoods.map(g => [g, w.stock[g] ?? 0])), gold: w.gold / T.WP_TO_GOLD }));
     D.haltWeeks = sim.weeks.map(w => w.halt);
-    D.winter = { ...D.winter, lows: runs.map(r => Object.fromEntries(D.ledgerGoods.map(g => [g, Math.max(0, -(r.lo[g] ?? 0))]))) };
+    D.winter = { ...D.winter, lows: zeroRuns.map(r => Object.fromEntries(D.ledgerGoods.map(g => [g, Math.max(0, -(r.lo[g] ?? 0))]))) };
     D.ledgerCheck = { stockLo: Math.min(...runs.flatMap(r => goodsL.filter(g => !OUT.has(g)).map(g => r.lo[g]))), goldLo: Math.min(...runs.map(r => r.lo.gold)) }; }
   // Terror's table, Morale's three checks (D-1062)
   { const tf = th.forLevel, ga = th.getsAt;

@@ -242,6 +242,7 @@ Rules:
 - **Names from parts work when each part is a plain word that fits any partner.** Boss descriptors (one per foe type) with the dealt boss word read well at once; move modifiers x action words and relic front word + thing + ending read well from each list's head, but a long list's tail brings rare or clashing words, and two noun words stacked read as word salad (a front word takes a one-word thing) (E-0479)
 - **A boss art's disgusting look came from its own row's words.** The Plague Fountain's throat-sac and well-mouth drew as a huge chin, and a colour named "dried blood" and rot-sacs drew blood and sores; rewriting the row (and renaming the colour, same hex) fixed it in three splashes (E-0480)
 - **A Frontline Mage boss needs its element in the weapon's own description (a blade OF seawater), not a glow on a plain weapon.** The Mermen boss's 'the saw glows' drew as a plain brute with no magic; the redesign reads as water magic on Haiku (E-0481)
+- **Status lines drift after every re-derive; a two-agent zero-context audit plus a verify-before-edit agent found 42 stale lines and 12 rule-text misses with no formula wrong, and the verifier caught four auditor errors.** Run it after each apply (E-0482)
 
 ## Doesn't work
 
