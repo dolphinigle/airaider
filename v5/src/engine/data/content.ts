@@ -27,14 +27,14 @@ export const WORK_SKILLS: readonly WorkSkill[] = [...COMMON_SKILLS, ...SPECIFIC_
 export const ALL_SKILLS: readonly SkillName[] = [...BATTLE_SKILLS, ...WORK_SKILLS];
 
 /**
- * Every skill's attribute (D-0298 for the work skills, D-0332 for the battle skills, three per attribute): the attribute
+ * Every skill's attribute (D-0298 for the work skills, D-0332 for the battle skills; D-1103 point 1304: Nature is CON): the attribute
  * scales the skill's level through D-0325's rule (roster `effLevel`). A new skill must be added here (the Record type checks it).
  */
 export const SKILL_ATTR: Record<SkillName, Attr> = {
   // D-0556, D-0561 item 2: the combat skills (CON has none and still gives HP)
   Melee: 'STR', Ranged: 'DEX', Magic: 'INT', Spirit: 'CHA',
   // D-0298: the work skills
-  Nature: 'INT', Athletics: 'CON', Mining: 'STR',
+  Nature: 'CON', Athletics: 'CON', Mining: 'STR', // D-1103 point 1304 (the designer: "move Nature to CON since its essentially farming"; was INT)
   Cooking: 'CON', Crafting: 'DEX', Tailoring: 'DEX', Survival: 'DEX', Artistry: 'CHA', Negotiation: 'CHA', Leadership: 'CHA',
   Intimidation: 'STR', Lore: 'INT', Smithing: 'STR', Roguery: 'DEX', 'Animal Handling': 'CHA', Doctor: 'INT', Alchemy: 'INT',
 };

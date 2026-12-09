@@ -5,7 +5,7 @@ import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, skillAttrText, skillSplit } from '../src/engine';
-import { SKILL_ATTR, type SkillName } from '../src/engine/data';
+import { SKILL_ATTR, isBattleSkill, type SkillName } from '../src/engine/data';
 import { renderScreen } from '../src/cli/screen';
 import { MercInspect } from '../src/web/screens/Merc';
 import { clone } from '../src/engine/util';
@@ -29,7 +29,9 @@ describe('a skill names the attribute it is based on', () => {
   });
 
   it('D-1103 point 1034: the level reads base + bonus, the bonus explicit (attributes, relic), both UIs', () => {
-    const s = newGame({ seed: 3 }), m = s.roster.mercs[0]!, k = Object.keys(m.skills)[0] as SkillName, a = SKILL_ATTR[k];
+    const s = newGame({ seed: 3 }), m = s.roster.mercs[0]!;
+    // a work skill the inspect card shows (its top four; D-1103 point 1304 moved Nature to CON, so the first skill held may not be on it)
+    const shown = renderToStaticMarkup(createElement(MercInspect, { s, m })), k = (Object.keys(m.skills) as SkillName[]).find(x => !isBattleSkill(x) && shown.includes(`data-skill="${x}"`))!, a = SKILL_ATTR[k];
     m.traits = []; // the race and traits move attributes too
     for (const x of ['STR', 'DEX', 'CON', 'INT', 'CHA'] as const) m.attrs[x] = 100; // tenths
     expect(skillSplit(m, k).bonus).toBe(0);
