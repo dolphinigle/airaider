@@ -278,7 +278,7 @@ describe('D-1126: conditions (one list; stacking, refresh, nothing below zero; t
     const s = newGame({ seed: 2 });
     s.week = 10;
     expect(conditions(s).map(c => [c.name, c.from, c.to, c.source])).toEqual([['Winter', 9, 11, 'Winter Comes']]);
-    s.factions = { lanes: {}, blueprints: [], searches: [], relations: [{ id: 'rel1', a: 'woods', b: 'horde', kind: 'military', stance: 'conflict', announced: 6, starts: 10, ends: 18 }] };
+    s.factions = { lanes: {}, blueprints: [], relations: [{ id: 'rel1', a: 'woods', b: 'horde', kind: 'military', stance: 'conflict', announced: 6, starts: 10, ends: 18 }] };
     expect(conditions(s).map(c => c.name)).toEqual(['War', 'Winter']);
     expect(Object.keys(CONDITIONS)).not.toContain('Raided');
   });
@@ -392,7 +392,7 @@ describe('D-1126: the week\'s paper and the calendar', () => {
     s.week = 7;
     s.events.drawn = 10;
     s.events.ahead = [{ week: 9, id: 'out.mine.down.strong', target: 'building:Mine', good: false }, { week: 10, id: 'region.north.bad', target: 'region:north', good: false }, { week: 10, id: 'free.goods', target: 'free:goods', good: true }];
-    s.factions = { lanes: {}, blueprints: [], searches: [], relations: [{ id: 'rel5', a: 'woods', b: 'horde', kind: 'military', stance: 'conflict', announced: 5, starts: 9, ends: 18 }] };
+    s.factions = { lanes: {}, blueprints: [], relations: [{ id: 'rel5', a: 'woods', b: 'horde', kind: 'military', stance: 'conflict', announced: 5, starts: 9, ends: 18 }] };
     s.week = 8; drawEvents(s, []);
     s.week = 9; drawEvents(s, []);
     return s;

@@ -14,7 +14,7 @@ import { lootTable, factionOnlyRows } from '../src/engine/loot';
 import { goodFamily, stallGoods } from '../src/engine/base';
 import {
   EMBASSY, FACTION, FACTIONS, T5_NODE, addFavour, decayAt, deliverReward, giftRate, factionGoldChance, factionLoot, factionLootRows, factionWeek, favour, favourKey,
-  embassyView, isFavourKey, originOf, raceBlueprint, stepAt, t5Blueprint,
+  blueprintNews, embassyView, isFavourKey, originOf, raceBlueprint, stepAt, t5Blueprint,
 } from '../src/engine/factions';
 
 /** A game with the Embassy built (factions open). */
@@ -35,7 +35,7 @@ const holdAdd = (fav: number): number => { let d = decayAt(fav); for (let i = 0;
 describe('favour and the ladder (D-1103 points 375-382, 425)', () => {
   it('decays on the curve (D-1103 points 1239, 1252), never below 20 (point 1248); a debt and favour at 20 or under stay', () => {
     const s = withEmbassy(), k = favourKey('woods');
-    const after = (fav: number): number => { s.stock[k] = fav; s.factions = { lanes: {}, blueprints: [], searches: [] }; factionWeek(s, []); return Math.round(s.stock[k]! * 1000) / 1000; };
+    const after = (fav: number): number => { s.stock[k] = fav; s.factions = { lanes: {}, blueprints: [] }; factionWeek(s, []); return Math.round(s.stock[k]! * 1000) / 1000; };
     // D-1103 point 1239: straight lines through (20, 0) (point 1248; was 10), (40, 19), (160, 39), (640, 81), (1000, 100) (was the step's own: 0, 1, 19, 20, 39, 41, 81, 85)
     expect(P.factions.decayCurve).toEqual([[20, 1], [40, 1], [40, 19], [160, 39], [640, 81], [1000, 100]]); // point 1252: 1 from 20 to 40, the free lane's 0.385 WP / 0.5
     expect(P.factions.ladder.map(after)).toEqual([10, 20, 21, 54.333, 121, 267, 559, 900]);
@@ -120,7 +120,7 @@ describe('the Embassy (D-1103 points 351-355, 364, 379)', () => {
 
 /** Both lanes of a faction past their first reward, so a test reads the usual rhythm (point 1299: the first starts half full). */
 function begun(s: GameState, id: string): void {
-  (s.factions ??= { lanes: {}, blueprints: [], searches: [] }).lanes[id] = { value: { cur: null, saved: [], begun: true }, free: { cur: null, saved: [], begun: true } };
+  (s.factions ??= { lanes: {}, blueprints: [] }).lanes[id] = { value: { cur: null, saved: [], begun: true }, free: { cur: null, saved: [], begun: true } };
 }
 
 describe('the head start (D-1103 point 1299)', () => {
@@ -165,7 +165,7 @@ describe('the free lane (points 383, 399, 428-430)', () => {
     s.stock[favourKey('woods')] = 20;
     for (let w = 1; w <= 40; w++) lines.push(...week(s, 'woods', holdAdd(20)).map(l => `week ${w}: ${l}`)); // favour held at 20
     expect(lines).toEqual([
-      'week 12: Elven Woods sends the Elf search blueprint: the Elf search is a free upgrade on the Factions screen; then the Inn\'s and the Captive Market\'s Kin notices can tick Elf.',
+      'week 12: Elven Woods sends the Elf search blueprint: the Inn\'s and the Captive Market\'s Kin notices can now tick Elf.',
       'week 29: Elven Woods sends a 3★ elf recruit Unknown (favour 20): it waits on Unknowns.', // D-1237: the RNG stream moved; the one-in-4 better half star (3★ in 16½ weeks after the blueprint; was 2½★ at weeks 23 and 33)
       'week 39: Elven Woods sends a 2½★ elf recruit Unknown (favour 20): it waits on Unknowns.', // 10 weeks on: the ½ week left over carried
     ]);
@@ -184,7 +184,7 @@ describe('the free lane (points 383, 399, 428-430)', () => {
 describe('saved rewards and leftover fill (point 382)', () => {
   it('a reward is saved when favour falls below its step, resumed on the climb back; a climb finishes the one in progress first', () => {
     const s = withEmbassy(5), k = favourKey('throne');
-    s.factions = { lanes: { throne: { value: { cur: { step: 40, need: 70, fill: 30, kind: 'pull' }, saved: [] }, free: { cur: null, saved: [] } } }, blueprints: [raceBlueprint('dragonkin')], searches: [] };
+    s.factions = { lanes: { throne: { value: { cur: { step: 40, need: 70, fill: 30, kind: 'pull' }, saved: [] }, free: { cur: null, saved: [] } } }, blueprints: [raceBlueprint('dragonkin')] };
     s.stock[k] = 30; factionWeek(s, []);                 // below 40: saved, no fill
     const ln = s.factions.lanes.throne!;
     expect(ln.value.cur).toBeNull();
@@ -204,7 +204,7 @@ describe('saved rewards and leftover fill (point 382)', () => {
 });
 
 describe('blueprints (points 368, 385, 399, 409)', () => {
-  it('the race blueprint makes the race search a free upgrade; bought, the Inn\'s Kin notice can tick that race', () => {
+  it('the race blueprint unlocks the race at once: the Inn\'s Kin notice can tick it (point 1306)', () => {
     let s = withEmbassy(41);
     s.base.buildings.Inn = makeBuilding('Inn');
     Object.assign(s.base.buildings.Inn.nodes, { t2: 1, [KIN_NODE]: 1 }); // a tier-2 node runs under its tier step
@@ -213,10 +213,7 @@ describe('blueprints (points 368, 385, 399, 409)', () => {
     expect(raceTicks(s)).toEqual([]);
     expect(step(s, { t: 'kinTick', building: 'Inn', axis: 'race', value: 'elf', on: true }).events.some(e => e.t === 'error')).toBe(true);
     deliverReward(s, FACTION.woods!, { step: 20, need: 12, fill: 12, kind: 'race' }, []);
-    const buy = choices(s).find(c => c.cmd.t === 'raceSearch')!;
-    expect(buy.id).toBe(`fs${RACES.indexOf('elf') + 1}`);
-    s = step(s, buy.cmd).state;
-    expect(raceTicks(s)).toEqual(['elf']);
+    expect(raceTicks(s)).toEqual(['elf']); // D-1103 point 1306: the blueprint unlocks the race at once, no upgrade to click
     expect(step(s, { t: 'kinTick', building: 'Inn', axis: 'race', value: 'elf', on: true }).events.some(e => e.t === 'error')).toBe(false);
   });
   it('the T5 upgrade: blocked without its blueprint; bought, +10% Effectiveness flat', () => {
@@ -231,6 +228,19 @@ describe('blueprints (points 368, 385, 399, 409)', () => {
     b.nodes[T5_NODE] = 1;
     const part = buildingModParts(s, b, activeNodes(s, b), 0).find(p => p.label === 'T5 upgrade')!;
     expect(part.value).toBeCloseTo(0.1, 9);
+  });
+  it('a blueprint is the report\'s popup (D-1103 point 1305): its event carries it, its words say how to use it; a gift of goods carries none', () => {
+    const s = withEmbassy(41), ev: Parameters<typeof deliverReward>[3] = [];
+    deliverReward(s, FACTION.woods!, { step: 20, need: 12, fill: 12, kind: 'race' }, ev);
+    deliverReward(s, FACTION.woods!, { step: 1000, need: 12, fill: 12, kind: 't5' }, ev);
+    deliverReward(s, FACTION.woods!, { step: 20, need: 12, fill: 12, kind: 'pull' }, ev);
+    const got = ev.flatMap(e => (e.t === 'info' && e.blueprint ? [e.blueprint] : []));
+    expect(got).toEqual([{ kind: 'race', faction: 'woods', name: 'elf' }, { kind: 't5', faction: 'woods', name: 'Library' }]);
+    const race = blueprintNews(got[0]!), t5 = blueprintNews(got[1]!);
+    expect(race.headline).toBe('The Elf search');
+    expect(race.lines.join(' ')).toMatch(/Kin notices can now tick Elf/);
+    expect(t5.headline).toBe('The Library T5 upgrade');
+    expect(t5.lines.join(' ')).toMatch(/\+10% Effectiveness.*tier 4/);
   });
 });
 

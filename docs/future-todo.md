@@ -794,3 +794,19 @@ Every event (events.md: the random events, milestones, the calendar's, threats a
 The designer, verbatim: “pls add todo to remove the patient beds upgrade -- verya nnoying”.
 
 Today the Infirmary's patient places open only with its tier-1 Patient beds upgrade (D-0799; `params.ts` the Infirmary's places, `base/actions.ts` "needs Patient beds", `base/rules.ts`, `data/names.ts` specials). Remove the upgrade: the beds come with the Infirmary. Redo the Infirmary's tier-1 upgrade list and its costs on paper (a node goes; whatever the beds' worth was folds into the building), and check the auto-player no longer buys it.
+
+## FT-091 — v6 experiment: smoother unit animation without more sprite frames
+
+**Status:** open · **Reported:** 2026-12-09
+
+The designer asked whether the two-sprite idle can be made smoother without drawing many more frames, then, verbatim: “ok just keep the options for v6 expeirments when we get there then, good poinst.”
+
+Options to try in v6 (Godot 4), cheapest first:
+1. **Procedural tweens and shaders (no new art):** breathing scale, bob and sway, squash and stretch on hit, a vertex shader bending the upper body with the feet held (`Tween` plus a `CanvasItem` shader). Alive, but no limb moves.
+2. **Mesh deformation on the single image:** a polygon mesh over the art, bones with painted weights (Godot's `Polygon2D` + `Skeleton2D`, or Spine with its official Godot runtime). Chest, hair and cloth move, the head tilts; works on our one-image AI art with no cutting; one rig per archetype can carry many units. **Claude's pick for the splash and idle.**
+3. **Cut-out (paper doll):** parts on bones (Spine, Darkest Dungeon). Smoothest, but each character must be layered and its hidden edges painted: against the one-image-per-pose pipeline.
+4. **Live2D** (community Godot plugin): the anime breathing portrait; costly to author each, portraits only.
+5. **AI in-betweening** (RIFE, FILM, ToonCrafter): frames between our two sprites, offline; fine for small moves like the idle, blurs and morphs on big pose changes and softens outlines.
+6. **A crossfade or smear between the two frames:** trivial, ghosts; usually worse than the clean swap.
+
+Suggested plan: tweens and shaders everywhere as the baseline, mesh deformation where it shows most (the splash and idle), the frame swap kept for big poses (attack, hurt). First step: a small Godot scene with one unit's splash rigged both ways, for the designer to compare.

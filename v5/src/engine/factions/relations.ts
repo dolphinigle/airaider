@@ -27,7 +27,7 @@ export const SHAPE: Record<RelationKind, Record<RelationStance, string>> = {
 /** D-1103 points 387, 390-391: what a running event deals: military combat quests; trade Supply and relic requests; intelligence Merc loans and captive sales (D-1137). */
 export const KIND_DEALS: Record<RelationKind, string> = { military: 'combat quests', trade: 'Supply and relic requests', intelligence: 'Merc loan requests and captive sales' };
 
-const stateOf = (s: GameState): FactionsState => (s.factions ??= { lanes: {}, blueprints: [], searches: [] });
+const stateOf = (s: GameState): FactionsState => (s.factions ??= { lanes: {}, blueprints: [] });
 /** The relation events forecast or running. */
 export const relationsOf = (s: GameState): RelationEvent[] => s.factions?.relations ?? [];
 /** The relation events running this week (starts <= week <= ends). */

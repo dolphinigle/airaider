@@ -13,7 +13,7 @@ import { renderScreen } from '../src/cli/screen';
 function withEmbassy(): GameState {
   const s = newGame({ seed: 5 });
   s.base.buildings[EMBASSY] = makeBuilding(EMBASSY);
-  s.factions = { lanes: {}, blueprints: [], searches: [] };
+  s.factions = { lanes: {}, blueprints: [] };
   return s;
 }
 const row = (s: GameState, id: string, gain = 0) => embassyView(s, gain ? [{ good: favourKey(id), made: gain }] : []).rows.find(r => r.def.id === id)!;

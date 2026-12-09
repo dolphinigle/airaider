@@ -9,17 +9,17 @@
 
 import { P } from '../params';
 import { FACTION, FACTIONS, FACTION_OF_RACE, NO_FACTION, type FactionDef } from '../data/factions';
-import { RACES, raceLabel, raceWord } from '../data';
-import type { Choice, FactionsCommand, FactionsState, GameEvent, GameState, LaneReward, LaneState, Lean, Merc, Ticket } from '../types';
+import { raceLabel, raceWord } from '../data';
+import type { BlueprintGot, Choice, FactionsState, GameEvent, GameState, LaneReward, LaneState, Lean, Merc, Ticket } from '../types';
 import { chance, float, weighted } from '../rng';
-import { err, hash, info, tally, earnGold } from '../util';
+import { hash, tally, earnGold } from '../util';
 import { difficultyOdds, dropLabel, factionOnlyRows, goldChance, grantDrops, loot, lootTable, type LootPull, type LootRow } from '../loot';
 import { newTicket, prepareUnit } from '../roster';
 import { promiseLean } from '../roster/tickets';
 import { pensOpen } from '../roster/captives';
 import { ticketLine } from '../text';
 import { CAPTIVE_MARKET } from '../base/tree';
-import { EMBASSY, favourKey, factionsOpen, hasBlueprint, raceBlueprint, raceSearched, t5Blueprint } from './keys';
+import { EMBASSY, favourKey, factionsOpen, hasBlueprint, raceBlueprint, t5Blueprint } from './keys';
 import { forecastRelations, relationText, runningRelations } from './relations';
 import { postEvent } from '../events/post';
 import { POSTS } from '../events/data';
@@ -114,7 +114,7 @@ export function factionLoot(s: GameState, id: string, budget: number, o: { diffi
 
 // ------------------------------------------------------------ the two lanes (points 375, 381-384, 399, 428-430)
 
-const factionsState = (s: GameState): FactionsState => (s.factions ??= { lanes: {}, blueprints: [], searches: [] });
+const factionsState = (s: GameState): FactionsState => (s.factions ??= { lanes: {}, blueprints: [] });
 const emptyLane = (): LaneState => ({ cur: null, saved: [] });
 
 /** A value reward: a pull worth P.factions.valueWeeks of the step's WP, its meter ±P.loot.variance (point 384: it fluctuates). */
@@ -227,7 +227,7 @@ function unitKind(s: GameState, f: FactionDef): 'recruit' | 'captive' {
  */
 export function deliverReward(s: GameState, f: FactionDef, r: LaneReward, ev: GameEvent[]): string {
   const st = factionsState(s), race = raceLabel(f.race);
-  let text: string;
+  let text: string, bp: BlueprintGot | undefined;
   if (r.kind === 'pull') {
     const row = P.factions.value.find(v => v.step === r.step) ?? P.factions.value[0]!;
     const pull = factionLoot(s, f.id, r.need * P.base.wpToGold, { difficulty: row.difficulty, level: row.level });
@@ -236,9 +236,11 @@ export function deliverReward(s: GameState, f: FactionDef, r: LaneReward, ev: Ga
     text = `${f.name} sends a gift (favour ${r.step}): ${[...pull.drops.map(dropLabel), ...(gold ? [`${gold} gold`] : [])].join(' + ') || 'nothing'}.`;
   } else if (r.kind === 'race' && !hasBlueprint(s, raceBlueprint(f.race))) {
     st.blueprints.push(raceBlueprint(f.race));
-    text = `${f.name} sends the ${race} search blueprint: the ${race} search is a free upgrade on the Factions screen; then the Inn's and the ${CAPTIVE_MARKET}'s Kin notices can tick ${race}.`;
+    bp = { kind: 'race', faction: f.id, name: f.race };
+    text = `${f.name} sends the ${race} search blueprint: the Inn's and the ${CAPTIVE_MARKET}'s Kin notices can now tick ${race}.`; // point 1306: no upgrade to click
   } else if (r.kind === 't5' && !hasBlueprint(s, t5Blueprint(f.t5))) {
     st.blueprints.push(t5Blueprint(f.t5));
+    bp = { kind: 't5', faction: f.id, name: f.t5 };
     text = `${f.name} sends the ${f.t5} T5 blueprint: its T5 upgrade (+${Math.round(P.factions.t5Mod * 100)}% Effectiveness) can be bought at tier 4.`;
   } else {
     const row = P.factions.free.find(v => v.step === r.step) ?? P.factions.free[0]!, star = r.star ?? row.star, kind = unitKind(s, f);
@@ -251,11 +253,21 @@ export function deliverReward(s: GameState, f: FactionDef, r: LaneReward, ev: Ga
     tally(s, 'unknown');
     text = `${f.name} sends a ${Math.floor(star)}${star % 1 ? '½' : ''}★ ${raceWord(f.race)} ${kind} Unknown (favour ${r.step}): it waits on Unknowns.`;
   }
-  ev.push({ t: 'info', text });
-  // D-1126 (points 468, 381): a lane's gift arrives as an event, news (never a popup), its star the prize's (a unit's star; a blueprint 3★, the T5 one 5★; a pull 1★ to its best piece's)
+  ev.push({ t: 'info', text, ...(bp ? { blueprint: bp } : {}) }); // point 1305: a blueprint is the report's popup (once a playthrough)
+  // D-1126 (points 468, 381): a lane's gift arrives as an event, news (a blueprint also the report's popup, point 1305), its star the prize's (a unit's star; a blueprint 3★, the T5 one 5★; a pull 1★ to its best piece's)
   const star = r.kind === 'unit' ? r.star ?? 1 : r.kind === 'race' ? 3 : r.kind === 't5' ? 5 : 1;
   postEvent(s, { id: `faction.gift.${r.kind}`, poster: 'factions', class: 'news', star, title: `A gift from ${f.name}`, line: text, good: true, faction: f.id });
   return text;
+}
+
+/** D-1103 point 1305: a blueprint's popup words (both UIs): what arrived, from whom, and how to use it. */
+export function blueprintNews(b: BlueprintGot): { title: string; headline: string; lines: string[] } {
+  const f = FACTIONS.find(x => x.id === b.faction), from = `A gift from ${f?.name ?? 'a faction'}`;
+  if (b.kind === 'race') {
+    const race = raceLabel(b.name);
+    return { title: 'Blueprint received!', headline: `The ${race} search`, lines: [from, `The Inn's and the ${CAPTIVE_MARKET}'s Kin notices can now tick ${race}: their Unknowns lean ${race}.`] };
+  }
+  return { title: 'Blueprint received!', headline: `The ${b.name} T5 upgrade`, lines: [from, `+${Math.round(P.factions.t5Mod * 100)}% Effectiveness for the ${b.name}.`, `Its T5 upgrade can be bought once the ${b.name} is tier 4.`] };
 }
 
 // ------------------------------------------------------------ a merc's origin (point 425)
@@ -314,7 +326,7 @@ export function factionLines(s: GameState): string[] {
       `${i + 1}. ${f.name} [banner ${f.banner.join(' / ')}: ${f.mark}] · ${raceLabel(f.race)} · favour ${whole(favourShown(v.favour))}${v.debt ? ' (DEBT)' : ''}${dealWeight(s, f.id) ? ` · ${dealWeight(s, f.id)} share${dealWeight(s, f.id) === 1 ? '' : 's'} of faction work` : ''} (worth ${Math.round(v.worthWp * P.base.wpToGold)} gold) · step ${v.step || 'none'}${v.next ? `, next ${v.next}` : ''} · ${v.decay > 0.005 ? `decay −${Math.round(v.decay)} a week` : 'no decay'}${v.questsOpen ? ' · quests open' : ''} · ${v.tiles} Embassy tile${v.tiles === 1 ? '' : 's'}${v.target != null ? `, until ${v.target}` : ''}`,
       `     ${meter(v.value, 'Gift', v.fresh.value)} · ${meter(v.free, 'Unit', v.fresh.free)}`,
       `     ${factionPeopleLine(s, f)}. ${f.home}. ${f.story}`,
-      `     Leans: ${f.lean ?? 'no loot lean'}; its skills ${f.skills.join(', ')}; T5 blueprint: ${f.t5}${hasBlueprint(s, t5Blueprint(f.t5)) ? ' (OWNED)' : ''}; ${raceLabel(f.race)} search blueprint${hasBlueprint(s, raceBlueprint(f.race)) ? raceSearched(s, f.race) ? ' (owned, search bought)' : ' (OWNED: buy the free search)' : ' (not yet)'}`,
+      `     Leans: ${f.lean ?? 'no loot lean'}; its skills ${f.skills.join(', ')}; T5 blueprint: ${f.t5}${hasBlueprint(s, t5Blueprint(f.t5)) ? ' (OWNED)' : ''}; ${raceLabel(f.race)} search blueprint${hasBlueprint(s, raceBlueprint(f.race)) ? ' (OWNED: the Kin notices can tick it)' : ' (not yet)'}`,
     );
   });
   return out;
@@ -410,10 +422,10 @@ export function embassyView(s: GameState, flows: readonly { good: string; made: 
     };
     const saved = [...(v.value?.saved ?? []).map(x => ({ ...x, what: 'gift' })), ...(v.free?.saved ?? []).map(x => ({ ...x, what: 'unit' }))]
       .map(x => `The ${x.step} ${x.what} waits until favour is back at ${x.step}`);
-    const race = raceLabel(f.race), bp = hasBlueprint(s, raceBlueprint(f.race)), searched = bp && raceSearched(s, f.race), t5 = hasBlueprint(s, t5Blueprint(f.t5));
+    const race = raceLabel(f.race), bp = hasBlueprint(s, raceBlueprint(f.race)), t5 = hasBlueprint(s, t5Blueprint(f.t5));
     const blueprints = [
-      { text: `${race} search${searched ? ': bought' : bp ? ': buy it on Factions' : ''}`, owned: bp,
-        tip: searched ? `Bought: the Kin notices can pick ${race}.` : bp ? `Blueprint owned: buy the free ${race} search on the Factions screen.` : `Not yet: their unit gifts from ${F.free[0]!.step} send it.` },
+      { text: `${race} search`, owned: bp,
+        tip: bp ? `Owned: the Kin notices can pick ${race}.` : `Not yet: their unit gifts from ${F.free[0]!.step} send it.` },
       { text: `${f.t5} T5`, owned: t5, tip: t5 ? `Owned: the T5 upgrade (+${Math.round(F.t5Mod * 100)}% Effectiveness) at tier 4.` : `Not yet: their unit gifts at ${F.free.at(-1)!.step} send it (+${Math.round(F.t5Mod * 100)}% Effectiveness).` },
     ];
     const steps = F.ladder.map((x): EmbassyStep => ({
@@ -466,29 +478,12 @@ export function relationLines(s: GameState): string[] {
     ...run.map(e => `  RUNNING ${relationText(s, e)}`), ...fc.map(e => `  FORECAST ${relationText(s, e)}`)];
 }
 
-// ------------------------------------------------------------ choices and the command (the free race search, point 385)
+// ------------------------------------------------------------ choices
 
-const KIN_SCREENS = ['Inn', CAPTIVE_MARKET];
-/** fs<n>: buy race n's free search (its place in RACES, 1-based), once its blueprint is owned; on the Factions screen and the Inn's and Captive Market's cards. emb: open the Embassy. */
+/** emb: open the Embassy, from the Factions screen (point 1306: a race's search is no choice: its blueprint unlocks it). */
 export function factionsChoices(s: GameState): Choice[] {
   if (s.phase !== 'plan') return [];
-  const sc = s.screen, here = sc.name === 'factions' || (sc.name === 'building' && KIN_SCREENS.includes(sc.id ?? ''));
-  if (!here) return [];
-  const out: Choice[] = [];
-  RACES.forEach((race, i) => {
-    if (hasBlueprint(s, raceBlueprint(race)) && !raceSearched(s, race)) out.push({ id: `fs${i + 1}`, label: `Buy the ${raceLabel(race)} search (free; the Kin notices can then tick ${raceLabel(race)})`, group: 'factions', cmd: { t: 'raceSearch', race } });
-  });
+  const sc = s.screen, out: Choice[] = [];
   if (sc.name === 'factions' && s.base.buildings[EMBASSY]) out.push({ id: 'emb', label: `Open the ${EMBASSY} (set each tile to the faction it lobbies)`, group: 'open', cmd: { t: 'open', screen: 'building', id: EMBASSY } });
   return out;
-}
-export function applyFactionsCommand(s: GameState, cmd: FactionsCommand, ev: GameEvent[]): void {
-  switch (cmd.t) {
-    case 'raceSearch': {
-      if (!hasBlueprint(s, raceBlueprint(cmd.race))) return err(ev, `No ${raceLabel(cmd.race)} search blueprint yet.`);
-      if (raceSearched(s, cmd.race)) return err(ev, `The ${raceLabel(cmd.race)} search is already bought.`);
-      factionsState(s).searches.push(cmd.race);
-      tally(s, 'upgrade');
-      return info(ev, `Bought the ${raceLabel(cmd.race)} search: the Inn's and the ${CAPTIVE_MARKET}'s Kin notices can tick ${raceLabel(cmd.race)}.`);
-    }
-  }
 }

@@ -24,5 +24,5 @@ export const T5_NODE = 'special:T5';
 export const raceBlueprint = (race: string): string => `race:${race}`;
 export const t5Blueprint = (building: string): string => `t5:${building}`;
 export const hasBlueprint = (s: GameState, key: string): boolean => !!s.factions?.blueprints.includes(key);
-/** Point 385: a race the Kin notices may tick: its free search upgrade clicked (it needs the race's blueprint). */
-export const raceSearched = (s: GameState, race: string): boolean => !!s.factions?.searches.includes(race);
+/** Point 385, point 1306: a race the Kin notices may tick: its faction sent its blueprint (it unlocks at once, no upgrade to click). */
+export const raceSearched = (s: GameState, race: string): boolean => hasBlueprint(s, raceBlueprint(race));

@@ -1,6 +1,6 @@
 // D-1122: factions, part 1, the favour economy (docs/design/factions.artifact.html). Favour itself is a good in `s.stock` under its
 // faction's favour key (factions/index.ts favourKey), so the Embassy's tiles make it as any workshop makes its goods; this state holds
-// the two lanes' meters and what the lanes have given for good (the blueprints, the race searches bought).
+// the two lanes' meters and what the lanes have given for good (the blueprints; a race's blueprint opens its Kin notice tick, point 1306).
 
 /**
  * One lane reward in progress (D-1103 points 381-383): `step` the ladder step it was rolled at, `need` its meter's size (the value
@@ -15,7 +15,6 @@ export interface FactionLanes { value: LaneState; free: LaneState }
 export interface FactionsState {
   lanes: Record<string, FactionLanes>; // by faction id
   blueprints: string[];    // owned for good: 'race:<race>' (a race's search, point 385), 't5:<building>' (its T5 upgrade, point 368)
-  searches: string[];      // the races whose free search upgrade was clicked (the Kin notice may tick them)
   relations?: RelationEvent[]; // D-1124: the relation events forecast or running (at most P.factionDeals.relation.max)
   standing?: Record<string, { best: number; band: 'ok' | 'out' | 'debt' }>; // D-1127: each faction's highest ladder step reached and its band (10 up, under 10, −10 down), for the standing notices
 }
@@ -38,5 +37,3 @@ export type WeirdMod = { kind: 'skill'; skill: string } | { kind: 'race'; race: 
  */
 export interface DealFaction { id: string; envoy: string; event?: string; weird?: WeirdMod; favour: Record<string, number> }
 
-/** D-1122: the free race search upgrade (point 385), clicked once its blueprint is owned. */
-export type FactionsCommand = { t: 'raceSearch'; race: string };

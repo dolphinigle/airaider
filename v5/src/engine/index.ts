@@ -12,7 +12,7 @@ import { applyQuestCommand, latchSquad, makeBoard, newQuestState, questChoices }
 import { BROKER, OFFICE, applyContractsCommand, brokerChoices, contractsChoices, dealBoard, dealBroker, newContracts } from './contracts';
 import { applyAiText, pruneAi, recruitRequest } from './text';
 import { applyInventoryCommand, inventoryChoices, newInventory } from './inventory';
-import { FACTIONS, applyFactionsCommand, factionsChoices } from './factions';
+import { FACTIONS, factionsChoices } from './factions';
 import { chronicleStep, rememberFounders } from './chronicle';
 import { dealFactionPeople } from './names';
 import { newRelations, relationsStep, seedPairs } from './relations';
@@ -126,7 +126,7 @@ export { TOPICS, reportSections, sectionLines, weekTopics, type ReportSection } 
 // D-1122 (engine/factions): factions, part 1: the roster, favour, the ladder, the lanes, each faction's loot table, a unit's origin
 export {
   EMBASSY, FACTION, FACTIONS, FACTION_OF_RACE, FAVOUR_KEYS, NO_FACTION, T5_NODE, addFavour, decayAt, deliverReward, factionLines, factionLoot, factionLootRows, factionGoldChance,
-  factionView, factionWeek, factionsOpen, favour, favourKey, favourWp, freeLaneRow, hasBlueprint, isFavourKey, nextStep, originOf, originText, questsOpen, raceBlueprint, raceSearched,
+  blueprintNews, factionView, factionWeek, factionsOpen, favour, favourKey, favourWp, freeLaneRow, hasBlueprint, isFavourKey, nextStep, originOf, originText, questsOpen, raceBlueprint, raceSearched,
   stepAt, t5Blueprint, valueLaneRow, type FactionDef, type FactionView, type LaneView,
   stepDecayText, stepGiftText, giftRate, embassyLines, embassyView, favourShown, type EmbassyGive, type EmbassyLane, type EmbassyRow, type EmbassyStep, type EmbassyView, // the Embassy page (Mock C)
   // D-1124: factions, part 2: faction quests and requests, weird mods, relation events
@@ -154,7 +154,6 @@ const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 
   aiText: 'text',
   offer: 'contracts', declineOffer: 'contracts', cancelLoan: 'contracts', brokerFill: 'contracts', brokerReroll: 'contracts', brokerLevel: 'contracts', brokerLean: 'contracts',
   useItem: 'inventory', combine: 'inventory', sellItem: 'inventory', hunt: 'inventory',
-  raceSearch: 'factions',
 };
 /** Commands that carry free text or come from the AI: never listed in choices(); their module checks them (v4's rename / aiText). */
 const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil', 'autoFloor', 'move', 'stair', 'decor', 'paint', 'buyGoods', 'edit', 'epithet', 'artDrawn', 'lookWritten', 'hunt', 'giveRelic', 'bestFit']); // hunt: D-1237, any skill mod at any star (the handler checks it; the Relic menu lists the relic's own star) // free text (D-1216's edits); the regenerate's art (D-1215); D-0324's make-until target, D-1200's room move, stair slide and decoration spot and D-0549's tile paint take any number (any slot, any spot, any tile, any good)
@@ -211,7 +210,6 @@ export function step(input: GameState, cmd: Command, listed?: Choice[]): StepRes
     case 'contracts': applyContractsCommand(s, cmd as Parameters<typeof applyContractsCommand>[1], ev); break;
     case 'text': applyAiText(s, cmd as Extract<Command, { t: 'aiText' }>, ev); break;
     case 'inventory': applyInventoryCommand(s, cmd as Parameters<typeof applyInventoryCommand>[1], ev); break;
-    case 'factions': applyFactionsCommand(s, cmd as Parameters<typeof applyFactionsCommand>[1], ev); break;
     default: err(ev, `unrouted command ${cmd.t}`);
   }
   if (ev.some(e => e.t === 'error')) return { state: input, events: ev }; // a module refused: nothing changes

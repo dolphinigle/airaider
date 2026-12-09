@@ -11,7 +11,7 @@ import type { AiState, EpithetNaming, TextCommand } from './text';
 import type { EventsState, PostedEvent } from './events';
 import type { BrokerState, ContractsCommand, ContractsEvent, ContractsState } from './contracts';
 import type { InventoryCommand, InventoryEvent, InventoryState } from './inventory';
-import type { FactionsCommand, FactionsState } from './factions';
+import type { FactionsState } from './factions';
 import type { Memory } from './chronicle';
 import type { RelationsState } from './relations';
 import type { MapState } from './world';
@@ -114,7 +114,7 @@ export type WeekCommand =
   | { t: 'difficulty'; to: GameDifficulty };       // FT-036 (D-1103 point 971): lower the difficulty setting (never raise it)
 
 /** Every player action, tagged by `t`. index.ts routes each tag to its module (ROUTE). */
-export type Command = WeekCommand | BaseCommand | RosterCommand | QuestCommand | TextCommand | ContractsCommand | InventoryCommand | FactionsCommand;
+export type Command = WeekCommand | BaseCommand | RosterCommand | QuestCommand | TextCommand | ContractsCommand | InventoryCommand;
 export type CommandTag = Command['t'];
 
 /** One legal action: a complete command plus what the player must see before picking it (D-0323). */
@@ -126,7 +126,9 @@ export interface Choice {
   preview?: Record<string, unknown>; // numbers the player sees first (cost, odds, Prestige after, dims …); computed by the engine
 }
 
-export interface CoreEvent { t: 'info' | 'error' | 'screen' | 'week' | 'event'; text: string; week?: number; event?: string }
+export interface CoreEvent { t: 'info' | 'error' | 'screen' | 'week' | 'event'; text: string; week?: number; event?: string; blueprint?: BlueprintGot }
+/** D-1103 point 1305: a blueprint a faction sent this week (once a playthrough each): the report's popup. `name` the race or the building. */
+export interface BlueprintGot { kind: 'race' | 't5'; faction: string; name: string }
 /** Emitted in the order things happen; every event has a ready `text` line (CLI, log); the GUI animates from the fields. */
 /** D-0625, D-0626: what a merc is spoken to about: given a job, sent on a quest, given a relic (for itself or its room) */
 export type BarkOn = 'job' | 'quest' | 'gift';
@@ -164,6 +166,7 @@ export interface WeekReport {
   skillXp?: ReportSkillXp[];             // D-1020: each skill a merc or thrall trained this week, or tried to (from the week's skillXp events)
   combined?: { relic: string } | null;   // D-0968: the relic the Warehouse combined this week (the foresee copy's AI name, week/index.ts prepareWeek)
   rungs?: RungPaid[];                    // D-0593: the Prestige rungs paid this week, in order (the popup; the line stays in lines)
+  blueprints?: BlueprintGot[];           // D-1103 point 1305: the blueprints the factions sent this week (a popup each; the line stays in lines)
   epithet?: EpithetNaming;  // this week’s award, named on the report call
   company?: string[];                    // D-1123: "In the company": the relationship notices posted since the last report (engine/relations)
 }

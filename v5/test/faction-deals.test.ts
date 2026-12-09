@@ -27,7 +27,7 @@ import {
 function withFavour(fav: Record<string, number>, seed = 5): GameState {
   const s = newGame({ seed });
   s.base.buildings[EMBASSY] = makeBuilding(EMBASSY);
-  s.factions = { lanes: {}, blueprints: [], searches: [] };
+  s.factions = { lanes: {}, blueprints: [] };
   for (const [id, n] of Object.entries(fav)) s.stock[favourKey(id)] = n;
   return s;
 }

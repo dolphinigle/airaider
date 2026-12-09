@@ -847,7 +847,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (cmd.t === 'kinTick') {
         const all: readonly string[] = cmd.axis === 'race' ? RACES : GENDERS, list = cmd.axis === 'race' ? 'races' : 'genders';
         if (!all.includes(cmd.value)) return err(ev, `No ${cmd.axis} ${cmd.value}.`);
-        // D-1122 (D-1103 point 385): a race is ticked only once its free search is bought (its blueprint from its faction's free lane)
+        // D-1122 (D-1103 points 385, 1306): a race is ticked only once its faction sent its blueprint (its free lane)
         if (cmd.axis === 'race' && cmd.on && !raceSearched(s, cmd.value)) return err(ev, `The ${raceLabel(cmd.value)} search needs its blueprint (from the ${FACTION_OF_RACE[cmd.value as keyof typeof FACTION_OF_RACE]?.name ?? 'race\'s faction'}).`);
         k[list] = cmd.on ? [...k[list].filter(x => x !== cmd.value), cmd.value] : k[list].filter(x => x !== cmd.value);
         const word = cmd.axis === 'race' ? raceLabel(cmd.value) : gendersWord(cmd.value);

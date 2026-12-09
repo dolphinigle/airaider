@@ -16,7 +16,7 @@ import { faceKey, useSpeakOnShow } from '../voice';
 import type { FactKind, FactPart, GameState, Merc, ReportSkillUp, RungPaid, TopicFact, WorkLine } from '../../engine/types';
 import type { ReportTalk } from '../../engine/quest/dialogue';
 import { BUILDINGS } from '../../engine/data';
-import { NEED_OF, P, moraleNeed, RESOURCE_GLYPH, RUNG_GLYPH, decayText, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, stallNews, reportSections, rungsPaid, standingAt, questRoute, atHome, HOME_BACK, xpPct, type PrestigeBar } from '../../engine/index';
+import { NEED_OF, P, blueprintNews, moraleNeed, RESOURCE_GLYPH, RUNG_GLYPH, decayText, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, stallNews, reportSections, rungsPaid, standingAt, questRoute, atHome, HOME_BACK, xpPct, type PrestigeBar } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, buildingImg, byId, cap, goodIcon, mercImg, mercPlay, r1, unitById, type Act, type Mood } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TicketChips } from '../icons';
@@ -536,7 +536,8 @@ function WeekPopups({ s, pb }: { s: GameState; pb: PrestigeBar }) {
     return lv || skills.length ? [{ m, lv, skills }] : [];
   });
   const leveled = ups.filter(u => u.lv).length;
-  const n = rungs.length + (ups.length ? 1 : 0);
+  const bps = r.blueprints ?? []; // D-1103 point 1305: a blueprint is once a playthrough: its own loud popup
+  const n = rungs.length + bps.length + (ups.length ? 1 : 0);
   const [i, setI] = useState(() => { const v = readSeen(); return v && v.seed === s.seed && v.week === r.week ? v.done : 0; });
   if (i >= n || unseenBoxes(s) > 0) return null; // D-1099: the week's lootbox reveals first
   const close = () => { saveSeen({ seed: s.seed, week: r.week, done: i + 1 }); setI(i + 1); };
@@ -548,6 +549,14 @@ function WeekPopups({ s, pb }: { s: GameState; pb: PrestigeBar }) {
       <RewardPopup key={i} open onClose={close} testid="rung-popup" loud={g.prize} sound="success" button={g.prize ? 'Wonderful!' : 'Nice!'}
         title={<>{P_ICON} Prestige {num(g.at)} reached</>} art={<RungArt r={g} />} headline={g.reward}
         lines={[<span key="st" className="rwp-line" data-testid="rung-standing">🏅 {fresh ? `A new standing: ${st.name}!` : st.name}</span>, g.prize ? '🎁 A big prize' : null, g.detail ?? null, g.limit != null ? <span key="mp" className="rwp-line" data-testid="rung-manpower">👥 The manpower limit rises to {mpText(g.limit)}</span> : null, after ? <span className="rwp-line next" data-testid="rung-next">next: {P_ICON} {num(after.at)}: {after.reward}</span> : null]} />
+    );
+  }
+  if (j < rungs.length + bps.length) {
+    const b = bps[j - rungs.length]!, w = blueprintNews(b);
+    return (
+      <RewardPopup key={i} open onClose={close} testid="blueprint-popup" loud sound="success" button="Wonderful!"
+        title={<>📐 {w.title}</>} art={<span aria-hidden="true">📐</span>} headline={w.headline}
+        lines={w.lines.map((l, k) => <span key={k} className="rwp-line" data-testid="blueprint-line">{l}</span>)} />
     );
   }
   return (
