@@ -1,0 +1,1136 @@
+{
+  "looks": [
+    {
+      "look": "catkin-man/spirit-nature-3",
+      "failed_pose": "celebrate",
+      "native_contact": {
+        "left": {
+          "pixels": 2,
+          "max_alpha": 255,
+          "opaque_pixels": 2,
+          "span": [
+            359,
+            360
+          ]
+        },
+        "right": {
+          "pixels": 16,
+          "max_alpha": 255,
+          "opaque_pixels": 15,
+          "span": [
+            194,
+            209
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "e9441bf41c18d3b86e38ec9309970a22bf0ef37ee2349357f4503dfb2f15dba8",
+        "sheet.png": "072c93da286a373e924a984fd2fe6ae247d4119209508d934e54ba68790bbe8b",
+        "report.json": "bdc545aa220e8ff6d6b418a1e2864d1b5ce095a6038c76130aeaa2c1b1c1b49b",
+        "result.json": "a49b447b092a43f0eb8cc0ee83b1ec9d622c09606377c812b599ea3126246272",
+        "sprite-review.log": "396e7d0c554843bb24a9d5451bb5665595f021b41011d361320e724c45ced9ff"
+      },
+      "original_sha256": {
+        "splash.png": "e9441bf41c18d3b86e38ec9309970a22bf0ef37ee2349357f4503dfb2f15dba8",
+        "sheet.png": "072c93da286a373e924a984fd2fe6ae247d4119209508d934e54ba68790bbe8b",
+        "spec.json": "0da49d51e3ccc0a936742490400fcfd4a50832077a0b821acfeaaf43ed54ccae",
+        "concept.json": "17d0df36140e20fcf28b7717ad5119017fbfe1aedbc7fb39cd404faef55bf030",
+        "splash-prompt.txt": "6ca165523e6d686e28a42cfc9a7b165928b195d804e7be29037b62e692f2e0fa",
+        "sheet-prompt.txt": "b9b4e6e543fc8034e474f4a91d4463edaea04a6a6e6cefab898656c44d50fda1",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c",
+        "u-idle.webp": "810bde65455a9b405a2bd0cc36243cbe4d3921aa169e70f8c5710f8983b27cf8",
+        "u-idle-b.webp": "67822b0f06813c943d31df6610c68afe9ace51f396075cab1e43570ab9c81b72",
+        "u-walk.webp": "1cc3aae76843f9cfe06ff2aed54ee975e001402a6c05558e2b9051a747f729c8",
+        "u-walk-b.webp": "169679ac4b5542ed2d0a88c39cac8058e41b29d2f7a270da9828c60af1813d6c",
+        "u-rest.webp": "cad50ce20612188913fd748efab13be656076ebfa22488acbc6243676db10b7a",
+        "u-rest-b.webp": "90ec995c56939198766a50450692705e6e406509bbf6cb915456d903fdef27ba",
+        "u-work.webp": "e59a8cc89159d66668c8524022823875fc92954429a03bf6662ed50094015e6b",
+        "u-work-b.webp": "7510dabd0fba37720d52bdef42173d774ca3eae0b2b362d1c3c2d8f8ef364204",
+        "u-leisure.webp": "1d03881aa981c90a8a11d4947fe62aa2038d692da601f79832e9f7ea1191af02",
+        "u-serious.webp": "1c1f8dc93ebf6326c951b5821813a56244fbfd0c9e73b2bdb89dabfedc5808c4",
+        "u-celebrate.webp": "72eeb140003ae55154ae9f236c2d3933f0a3c0d19d31844611b661cf1e5b7207",
+        "u-hurt.webp": "8509bcb1e9fd9a44169cc280728a1282368e1c68f2c4a75ddf5176f6bf6aef9b",
+        "u-windup.webp": "465e92c1e3e501fe626f1dfd738063f1184dd2b674ce6a670dd9a914356be00e",
+        "u-attack.webp": "e06a1cbd2f2e26d3df9f57ec887885f7f8e2b8485fb5fc86c7c729e6aa35c0bf",
+        "u-splash.webp": "183e25a5bfaf758ce98991b348be12e2e6fc4c4ed60b1820bd44646f41e33456",
+        "u-face.webp": "46f8b9db5a6c2857673ae9d5554c38a90f8f3274a70fa70207a189b80a381cbc",
+        "u-face-happy.webp": "939fdd64b990cae81864eaca5be800db040cf5cb6811e2216fe0214a29171e6f",
+        "u-face-serious.webp": "d35130d7304890c010c2af8ac66512a3330fede3b56a05471eabcc09b10ead59",
+        "u-face-shocked.webp": "2c8c0f60c46ab292541a09e48354229a0fe1bfcb5ad3f990d084bcbca2058e99",
+        "report.json": "bdc545aa220e8ff6d6b418a1e2864d1b5ce095a6038c76130aeaa2c1b1c1b49b",
+        "result.json": "a49b447b092a43f0eb8cc0ee83b1ec9d622c09606377c812b599ea3126246272",
+        "sprite-review.log": "396e7d0c554843bb24a9d5451bb5665595f021b41011d361320e724c45ced9ff",
+        "splash-request.json": "b4f098a3f9750ac88e95b473c7fd9b7ea5e6e09cffb2ebfd82bf29efeab5475b",
+        "splash-outcome.json": "438788d50595ce76ea3ec4318ec60f2a018118553dd1d163fa31c14f5f5f3afc",
+        "sheet-request.json": "ba208be492e102b8a7b71a0e96e8fad13c02d637e6a3e85070f91378ae92ae89",
+        "sheet-outcome.json": "e486e87f731d6802765923506ebda668e1982e74cafeaad8b4fbae78ebe05867"
+      },
+      "pose_box": [
+        567,
+        367,
+        843,
+        728
+      ],
+      "prompt_sha256": "c05f4d5d9b6f9d20abe32306e55c6e02ee2e41d55c9a166b33e2a314dbc74a2c",
+      "prompt_words": 228
+    },
+    {
+      "look": "dragonkin-woman/fae-3",
+      "failed_pose": "hurt",
+      "native_contact": {
+        "top": {
+          "pixels": 1,
+          "max_alpha": 255,
+          "opaque_pixels": 1,
+          "span": [
+            0,
+            0
+          ]
+        },
+        "left": {
+          "pixels": 17,
+          "max_alpha": 255,
+          "opaque_pixels": 17,
+          "span": [
+            0,
+            361
+          ]
+        },
+        "right": {
+          "pixels": 1,
+          "max_alpha": 255,
+          "opaque_pixels": 1,
+          "span": [
+            361,
+            361
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "ae24d72debd4fa944c196bcf53d2461d9e2096b1cbc16b9052591eeab41ce168",
+        "sheet.png": "c5fba78572b1575ba536b4dc840c0962f368cabea27fa3789d1e8033402f33a0",
+        "report.json": "941462a3266d91612cb761b7f69d28bcc028851fee70cbd4f614472b8fdbbd2e",
+        "result.json": "3c14269d612e260349377b9ad2f33c71774732ec3c29e36f9e3bbb464f0ac6ba",
+        "sprite-review.log": "d236d908b9df1bb8a3e9bb239db86fa1fb2a8d8b4a18b64fd42fd002b2113774"
+      },
+      "original_sha256": {
+        "splash.png": "ae24d72debd4fa944c196bcf53d2461d9e2096b1cbc16b9052591eeab41ce168",
+        "sheet.png": "c5fba78572b1575ba536b4dc840c0962f368cabea27fa3789d1e8033402f33a0",
+        "spec.json": "014849faf6e231a80656fe3db7070b756f5cb8d7dce01b77461e59ac7017ee63",
+        "concept.json": "044f51fea665385722545aeb9de4945876b80da40fd1e73bc7c6fcbb4a799fa2",
+        "splash-prompt.txt": "6961978bd48c5346af18cf090f0187903befb82b61272a5b657bdf98ab9af677",
+        "sheet-prompt.txt": "8c5cb6882181b6fca404f6485135e2b8d02528effa7784d48cc15e9bcf38316c",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c",
+        "u-idle.webp": "235314a235633a66706b7e574e3ad63608f2f0ced78405ba218ff7247ed7801f",
+        "u-idle-b.webp": "ddbbcbcf468e85d809fefa47bc4a66f905d525a5cc881fa6db1141c99c3b193b",
+        "u-walk.webp": "a5dc2c97ba16c962278349304989d39aae1c213c6aa9ceabd149217aa12a911b",
+        "u-walk-b.webp": "3c1073a63dbd03b6f8f581f904f5fc42e9fbf418ac4d37dc767834aaf398dc6e",
+        "u-rest.webp": "4b319e045be89d36cdba3027f1d883d61ee85cc485ac9c18f63411d4679447e0",
+        "u-rest-b.webp": "e8361b1b770683b38dbca32d605661590ac842594f3d6410daa5711fde7208e6",
+        "u-work.webp": "c53672006ca5483262404ccb9703d03a7e6adaab4bd40063e6589f673e5f5946",
+        "u-work-b.webp": "a78b087497165cdc518d462002e99414f780938d899e0b059935d84801a3ea2f",
+        "u-leisure.webp": "b1257f6ffd1ba5fc0a24f42917365f2a9af2350d056f6e725b155c65eb815028",
+        "u-serious.webp": "f7731b9ebe0364f0e6a94cfaf75988427d29fd5479ce8d6e7648bff795d6d368",
+        "u-celebrate.webp": "62295aca97ece86bfc54ab628de8474947c054f5126139e54cc7bd9e7be3959c",
+        "u-hurt.webp": "894e20b526b5a48ddd4afbc23d027253e62601c4f0165a74d2181d7484786d94",
+        "u-windup.webp": "475fba4f2a40d87aba266e7d04711a2fd8d13d99f33fd916272e9998ba455735",
+        "u-attack.webp": "10f9f4875566f0912ad7d99cb8c808ea2d708f833d401f9a54a0b04432797dc7",
+        "u-splash.webp": "c12c4887362d097778b17b3b67095c733ad15a3406687bbc5fe57216791f667f",
+        "u-face.webp": "ee71cbcc527b8c736b071337854446cfa26aeab195db67b4e3b075c099fa0806",
+        "u-face-happy.webp": "e489173c2b95900d3432ff09568d5a2f486050f05811705a9bca5feb29330115",
+        "u-face-serious.webp": "37d1d5b38ae35689b2db8e5f90c9b25bb50ae4fc0ac3fda2604cf6735cbc5806",
+        "u-face-shocked.webp": "dcf595f8752e401d5e7c2fe9595896f9cfc1a9fb62b63cf5ea73eb5f78f90904",
+        "report.json": "941462a3266d91612cb761b7f69d28bcc028851fee70cbd4f614472b8fdbbd2e",
+        "result.json": "3c14269d612e260349377b9ad2f33c71774732ec3c29e36f9e3bbb464f0ac6ba",
+        "sprite-review.log": "d236d908b9df1bb8a3e9bb239db86fa1fb2a8d8b4a18b64fd42fd002b2113774",
+        "splash-request.json": "28d240521ca507442fdcc0acc0f50663e486dffe6dd1db14ca2c12cc88a0e4e5",
+        "splash-outcome.json": "f4fb7cfa8f47e684200375c97c8b1ad9a0ebc7fa77e92d14e2aa003fabddce38",
+        "sheet-request.json": "2d5f0729566a0b974da8291d6d0f33a9182dcc6c46ee407b26fc37449c311016",
+        "sheet-outcome.json": "cfe4a2f5734899f2806cd3b6e89c95941176cbde294efcd55fb0dbf52858dabf"
+      },
+      "pose_box": [
+        280,
+        367,
+        558,
+        729
+      ],
+      "prompt_sha256": "4f7478daff83d9932d8cbc1820a1a7265ddfa387f9843ba7fba9ea6f33ca0952",
+      "prompt_words": 217
+    },
+    {
+      "look": "easterner-woman/animal-companion-2",
+      "failed_pose": "idle",
+      "native_contact": {
+        "top": {
+          "pixels": 4,
+          "max_alpha": 255,
+          "opaque_pixels": 4,
+          "span": [
+            0,
+            279
+          ]
+        },
+        "left": {
+          "pixels": 5,
+          "max_alpha": 255,
+          "opaque_pixels": 5,
+          "span": [
+            0,
+            4
+          ]
+        },
+        "right": {
+          "pixels": 190,
+          "max_alpha": 255,
+          "opaque_pixels": 190,
+          "span": [
+            0,
+            364
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "27235c314e7a16c71d2325d9b6d85f37b16cad5adfc969d6e013db88bc6a7855",
+        "sheet.png": "fd17272ef6d1dba94e56ee4347ff790295e22c89c43c213e0c66feef45edf575",
+        "report.json": "36167106ace463946b375e2d5f69202722a685e22d48d5e0e532314b7d6f89ac",
+        "result.json": "812db531143037407493008f8a6a5846eaa889c1bd7ecfd21066c92e08cee9a9",
+        "sprite-review.log": "a7adcdc37150841656b51c13072e0e8f62e5b036e71a418866b134f01a8dc2c1"
+      },
+      "original_sha256": {
+        "splash.png": "27235c314e7a16c71d2325d9b6d85f37b16cad5adfc969d6e013db88bc6a7855",
+        "sheet.png": "fd17272ef6d1dba94e56ee4347ff790295e22c89c43c213e0c66feef45edf575",
+        "spec.json": "01e8409164ec8857bdfcbbaad89265b8eee837da0b8938fb7e461b94c429fadd",
+        "concept.json": "8284063a0c416590271c99ebc640afcc8a69d6fafa2531afac09b28bb15bfdaa",
+        "splash-prompt.txt": "37a377ea32645fffc46b51376245f2aa423b5e4b6d150302dcd438cd4b32c69f",
+        "sheet-prompt.txt": "7191812852924b7eae1f377684ddf5b120a51dd268a87de9246bcaa17149aae0",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c",
+        "u-idle.webp": "5b7c96c6013373440fa3b2a60b6b1cb894e311567b5984a774b379cceb4c1fec",
+        "u-idle-b.webp": "1a7017e7e4f2d5c90d30f8f908a9d308ee646be096c1ff85be6a751598dee84d",
+        "u-walk.webp": "925b2b5151ef0ab2d73fe90e838bde45c6a2f2e38151c55823e60e916e77bb22",
+        "u-walk-b.webp": "cb2ddba1ab07d0f6c4ebfdc0cb29197da4c66822f09f322be05f1eb7a60a039d",
+        "u-rest.webp": "a87214395b0ac5d08f4ca943dc6538df69c178e77a5ad2171f9bc6633a174bd2",
+        "u-rest-b.webp": "957acfd3f970a97629e7b1e6ef09828d21f5be4042b57f3fcc6280490259a042",
+        "u-work.webp": "6b7052ada918c39ecda398e42b5968524d053b3538c23f4ac0b4cf25b42515c6",
+        "u-work-b.webp": "137f26d4b20e8ce507cd1782010220c2543f798e7b0c64e0c4503589121ce208",
+        "u-leisure.webp": "e4756dd4117742ae985cf0dd687436184edd6bcba96382e85b2f8b5861fcee74",
+        "u-serious.webp": "8de12e694272a1a5a168b371f97ebcc0c431f6b9678f8918ee2101a0a25e5da6",
+        "u-celebrate.webp": "08f65824b9b57e85940ff94c332f6b9f0d8a464b41b927e7dd0c97e8d936ba6c",
+        "u-hurt.webp": "2559e075cb3baec389ceeecee469420a3a5e7fa21c47aa197c5a2b702a574293",
+        "u-windup.webp": "421c35cc45111197e735e18bb0973aa6de5f642c7b6ccd42f0b546397eb4c538",
+        "u-attack.webp": "646ca4fd06d9da20294bc022cbb0887d20d1bfc7bc2260108e5306d7b165cf12",
+        "u-splash.webp": "f7465176d5c5401c5f913249de2c638686d5b8dbd429c616e4b7318b272e03c8",
+        "u-face.webp": "fe06d70cb36a646c55248bb82f1659eec5ed89b76788474179089c4815fddb9f",
+        "u-face-happy.webp": "803dcb6482fabcc4a09be4bf64cb0ca8401da804ae0832c2e06a63dba2c25ad9",
+        "u-face-serious.webp": "86e13a215c8de4ba4a49e95628bac2af8e89ed571a7f870a7cd8a95eeb3d87f2",
+        "u-face-shocked.webp": "6a192f46003835b490e0bccab01bc1c639eef522ab230b31fdbd181cb088254d",
+        "report.json": "36167106ace463946b375e2d5f69202722a685e22d48d5e0e532314b7d6f89ac",
+        "result.json": "812db531143037407493008f8a6a5846eaa889c1bd7ecfd21066c92e08cee9a9",
+        "sprite-review.log": "a7adcdc37150841656b51c13072e0e8f62e5b036e71a418866b134f01a8dc2c1",
+        "splash-request.json": "dff938de06fe33f9111cd3a54d92fa2de2642f48c0892e1b638b31467fc16f5a",
+        "splash-outcome.json": "027161c1a62e0093a09b423d1c20c48756106ddffc4251968ae6ddcfc5cee120",
+        "sheet-request.json": "af3e2d763cf5125d3e1a3a0a7df93868048a57b4a062f94056f50d743134b001",
+        "sheet-outcome.json": "1ad12843c5a02fce77cad8fb13cb5ecfad35d3c195a3de84a2c7e9f273335a43"
+      },
+      "pose_box": [
+        0,
+        0,
+        280,
+        365
+      ],
+      "prompt_sha256": "e8808567e492a2c30b74fda4e58132dbd00a9a82869855d039c5e5b60b296c3c",
+      "prompt_words": 222
+    },
+    {
+      "look": "easterner-woman/beast-form-2",
+      "failed_pose": "windup",
+      "native_contact": {
+        "left": {
+          "pixels": 8,
+          "max_alpha": 234,
+          "opaque_pixels": 8,
+          "span": [
+            302,
+            309
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "07fd82e28d29ab3ab385df7f20821becec7df3f1f6504569a7c6ad3be36d058f",
+        "sheet.png": "ce9cdb4221622383a2958318ed915763d90dcbbf128212f42cf245882cb80bed",
+        "report.json": "17bbe0bc44010659e5c39def68840fdd2926479400f3fbf4a3cb84550e49ffbd",
+        "result.json": "75c84e9adee2e3a839e18c1a3406e57f36fd40b349723ad960c76a28da25b5d8",
+        "sprite-review.log": "e74555f6bf7aa28ed70a341eea7db7c5da8deaa57dadd5a0ccc139774946f5e8"
+      },
+      "original_sha256": {
+        "splash.png": "07fd82e28d29ab3ab385df7f20821becec7df3f1f6504569a7c6ad3be36d058f",
+        "sheet.png": "ce9cdb4221622383a2958318ed915763d90dcbbf128212f42cf245882cb80bed",
+        "spec.json": "8701906633a7d9691f5d2c4e4b264b5d3c27eefe15424a47c2ba27e32ce03dd8",
+        "concept.json": "755551bf16b463727ceb85df1a32ee4ec26f0bfd25e7ec99735bfbc3f3c8f017",
+        "splash-prompt.txt": "c53c02a446bd993aa8beae936c6769070c4cc502d0d030067ea7cbf1a9bddffb",
+        "sheet-prompt.txt": "1e81264d2d05321150bea65842f24e7e1bfbbbb5c4d48a6d019acd7171d9426b",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c",
+        "u-idle.webp": "d170534412948690177b5e001cc48e59ef9b41eed035c84e146d2225e7802a75",
+        "u-idle-b.webp": "fbd5386cdc48584d3d53051845a1d2aebbd0fd2e121b2857f8c35f8a696353c4",
+        "u-walk.webp": "e166a6b9f6f6da603daf8bd77742aaf2ac176daf2e53ca8f403a86a18c50cb1b",
+        "u-walk-b.webp": "c1e73330929a21e78b8b6e3289fdf355d9eac640c7984e6d730e842320c60e00",
+        "u-rest.webp": "159bb6c6bcaf3a1ef641664bc6fa83bab5dacefb4d473227fa9fc68e0e09fa00",
+        "u-rest-b.webp": "0b710159e64669522bea3ca72481d41711121ae402830fb5f0b6880b907d6e51",
+        "u-work.webp": "dddc9ca1427da4e129224685329e17fcb03d38e3effd9fe7b5aa5e5f0d4b67cd",
+        "u-work-b.webp": "cbb102041ad782574134eac231e1d79c235e10c9bc42f364e2eee5378468e97d",
+        "u-leisure.webp": "c9c87bc7bad40f353cbd48bbca63ae90c3050e481b8f28119bb235336ebbd668",
+        "u-serious.webp": "1da80cc323b3f43d1edc2db11c71a77584275972896a1ec1b687cddca5b036d3",
+        "u-celebrate.webp": "532f647f4fc660ddd6ac1749c096d090968fd1f00e64f5879ce7b3a1155debd7",
+        "u-hurt.webp": "75dc9eaa72bb726312cf439d774d92c2baf76070c6c7e7e8b6def923a0e3c262",
+        "u-windup.webp": "0f13f3c5d8c581445690c5f371e73ac59a26ae1eeb7d9797d233c41f50104389",
+        "u-attack.webp": "72144bc263614818de69790d14cc3928b474f585e6e9a90dea031dae4737dca9",
+        "u-splash.webp": "9c953da1b44d63397a7a86ede315a9003bfb3cdbcdef571c221c1f8a2b648dc2",
+        "u-face.webp": "d28260a156e091600b31f57f93097d49936c4fd860dc85a52a64c199c600ebec",
+        "u-face-happy.webp": "bc565853b8660f859461e97c26d99d316d83fb328d71d6f8bae17546845fc44b",
+        "u-face-serious.webp": "078191c7aa189147c9902e701b6fd7d5d559371f71e53d45565cf9ea181d9293",
+        "u-face-shocked.webp": "e63f24bc9cae863251032ff171eeadc3e388f672cfec14250b9dafff4f9be39b",
+        "report.json": "17bbe0bc44010659e5c39def68840fdd2926479400f3fbf4a3cb84550e49ffbd",
+        "result.json": "75c84e9adee2e3a839e18c1a3406e57f36fd40b349723ad960c76a28da25b5d8",
+        "sprite-review.log": "e74555f6bf7aa28ed70a341eea7db7c5da8deaa57dadd5a0ccc139774946f5e8",
+        "splash-request.json": "d638b5151c2c8f4e3b238f2094866ab51fd5dd4e5466dadd88069371a6ac4a23",
+        "splash-outcome.json": "b52218788665febcc6c94f40f3401fd8680ba8cf8f2a89c39760d75caff247c7",
+        "sheet-request.json": "9075aecb55f0f45586b7351ff9c8c8119ea31ca4c419378685cd461a7f68410b",
+        "sheet-outcome.json": "68be36075a92107b819f677b26f965df6068dbbb4ee34204627a5ca9ded3eb42"
+      },
+      "pose_box": [
+        562,
+        740,
+        836,
+        1122
+      ],
+      "prompt_sha256": "4ff9f3830c897a4911dac5ecef93901ee27307c54981494ea71391989893cbc8",
+      "prompt_words": 217
+    },
+    {
+      "look": "elf-man/firearm-3",
+      "failed_pose": "windup",
+      "native_contact": {
+        "left": {
+          "pixels": 1,
+          "max_alpha": 202,
+          "opaque_pixels": 1,
+          "span": [
+            294,
+            294
+          ]
+        },
+        "right": {
+          "pixels": 7,
+          "max_alpha": 249,
+          "opaque_pixels": 7,
+          "span": [
+            161,
+            167
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "fa68afd2edb9c2e75713409ae9d02e9ed6d41adee59d628cf8f5948d0ac59279",
+        "sheet.png": "4d33bef193affe55e1b766b2f2b83639b7960c16a14e939931abfc3f6da20cf4",
+        "report.json": "30550ba38bc960cd0e3dc9bdfca868d764835fb46ac95063b9e101c3aca43370",
+        "result.json": "29168f3e170548d3d58caf6ac6aca59f6df2c999ea339be30eda31e3c404916f",
+        "sprite-review.log": "9d4e43b9ff07f67ea3ac863f0896f98a5fcea1a05522eb0554ba46019825dfa8"
+      },
+      "original_sha256": {
+        "splash.png": "fa68afd2edb9c2e75713409ae9d02e9ed6d41adee59d628cf8f5948d0ac59279",
+        "sheet.png": "4d33bef193affe55e1b766b2f2b83639b7960c16a14e939931abfc3f6da20cf4",
+        "spec.json": "06d57eedea36869e05529fbff10192923f60cfc0c5618cb2e7934f20fe6f3008",
+        "concept.json": "00e7580b073b6085580dadb324836ce5fa4346ca935c837b9d115ca6813f71db",
+        "splash-prompt.txt": "3530fa2cfac165ad2f9d0527641f187f5d5a262bd44b8092c8bd5546bf1c4987",
+        "sheet-prompt.txt": "fc754bf2dcee55a6b055b38e6792d4c7348c81628a98a083a6190356fafa8c8c",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c",
+        "u-idle.webp": "4065171dfd1dca6b3ca5e4715dc4defec7c95abd2ea774b40a9e394ade55ed9a",
+        "u-idle-b.webp": "7dcff80442b19a4a12fd380c863f37f1f73f2786233992c75f4fa136962dcf3c",
+        "u-walk.webp": "34125a20ee3b012b76321df4c29ea1a7985c5ac122626264b295b6b4c48a96e4",
+        "u-walk-b.webp": "3ba27248923888ffd1a2718b9f14ac9594b8d07c4834fe3c387cc33c308b64be",
+        "u-rest.webp": "80731fc2fd53f1ce97c1a8f392a139dcb53126174811cf0a12e80e2050397474",
+        "u-rest-b.webp": "a0e4bff8db577d9eaf6330284a78899e2b7ab24a30fee3086c7e55ea34329c7d",
+        "u-work.webp": "7ee489be4bf85e45ba5e567a9af69dc5e777bcb939d86762c3ba2352dc9b38e7",
+        "u-work-b.webp": "d051bd41e1d089809db8061a6673183d75a9990483ca454116ad96987b0270a6",
+        "u-leisure.webp": "fdbf6a8f846e266db3b632382b2a023b1cbed9a3afef341402d371d8eba8a270",
+        "u-serious.webp": "33e198dff688141aaf527b70133afcdafb13518d6ee40109efff072567694b18",
+        "u-celebrate.webp": "47d5531e05725b77fa53aa97c34a6a84829f2d9f3d24304561e5f8fbcbf90327",
+        "u-hurt.webp": "d007bb4b59e8fe0b595d81a49e187b88302cc8c4e06b5146adba09ccef35da12",
+        "u-windup.webp": "1cdc2dce1e7df01b92d3ea152bc4188e18b537eacc49b350029833e8c1446ad9",
+        "u-attack.webp": "77fddbe1b7bcd1cfd67b08bb325f0d135df5059cca5f3d85dbb6cd62303b6613",
+        "u-splash.webp": "eab2bf45f2880fa338ac835a7081e6bb141fb212788c9f24f763281a425e4b6f",
+        "u-face.webp": "e8d200593fa8b282b1988346aad55a211305c3e46dd8a3c2ae7c4defc7eacf5c",
+        "u-face-happy.webp": "b64c0e5b9865615480b8ca30dbf6c2811b4e8ba0ab96f3a60f7888141b2f6c46",
+        "u-face-serious.webp": "7092bbfb66e5a40c86278199600df2df998108ed8b1da3416f55a0773696188e",
+        "u-face-shocked.webp": "94f73a4a8a0e14556daa3396c70b4b22180c5cd343dc9770112ff77b95c9519f",
+        "report.json": "30550ba38bc960cd0e3dc9bdfca868d764835fb46ac95063b9e101c3aca43370",
+        "result.json": "29168f3e170548d3d58caf6ac6aca59f6df2c999ea339be30eda31e3c404916f",
+        "sprite-review.log": "9d4e43b9ff07f67ea3ac863f0896f98a5fcea1a05522eb0554ba46019825dfa8",
+        "splash-request.json": "7697d128a2e3940e7983e79e7dece374c3f36531233b297243be9bd54b5b2e1d",
+        "splash-outcome.json": "404b361832394fc805719164094473664f74c27174429a8f7e90433ff853316e",
+        "sheet-request.json": "328aba24b4783804dacf4f3f1f1a3e7bef3db59e53da0134c1572aca1152a9d3",
+        "sheet-outcome.json": "b8bdd246d41c3ea53cc632e99089722832c99ac6d3b3777a4a1140bb30407c22"
+      },
+      "pose_box": [
+        565,
+        739,
+        843,
+        1113
+      ],
+      "prompt_sha256": "81aad28bcc97cbce794c1a3530272f6f1772ba0e8a33936df9f187516b00cf5e",
+      "prompt_words": 213
+    },
+    {
+      "look": "elf-woman/unarmed-2",
+      "failed_pose": "work",
+      "native_contact": {
+        "right": {
+          "pixels": 24,
+          "max_alpha": 255,
+          "opaque_pixels": 24,
+          "span": [
+            335,
+            358
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "5504a8ffa22c521fe2fe3469574001ff936edd62bb9651ac88fbda2c05f0d714",
+        "sheet.png": "e77978dd79766f9ce59f8d1715be72dce2077e6d4f38db3a7101705e0e0d6108",
+        "report.json": "1087d62ed57f9ec2c3145b1ba6bba07db2bd479f7a0ff0a84fdbac8b15b88799",
+        "result.json": "75edd9172dffae9079776ff64ef428906e9cf043895fde6df8d5ec5e12b8ba37",
+        "sprite-review.log": "a4dbf810169b7e17f6f355f45e5d0f5c783625e756025980416b1ca02f6b188e"
+      },
+      "original_sha256": {
+        "splash.png": "5504a8ffa22c521fe2fe3469574001ff936edd62bb9651ac88fbda2c05f0d714",
+        "sheet.png": "e77978dd79766f9ce59f8d1715be72dce2077e6d4f38db3a7101705e0e0d6108",
+        "spec.json": "4bc7240eb78ad3839a9f674cb28511351a74ed751aa76c8aed0480e3b00cd6f7",
+        "concept.json": "53d7d5572658dead7d33ff40b056414ffb9e793bad167e3f06030f56d5f54143",
+        "splash-prompt.txt": "7665b9b88fa66a7ecba1e24eada2ec256c56c928686aac577709ad3610d932ed",
+        "sheet-prompt.txt": "3ab68903753edcdf943d0390974582d36525cbbbe612b8260295aece5a982919",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c",
+        "u-idle.webp": "c26bebd5dd56cacc3ac37efd0d60c59004e43adff55d0363cd9ede5a78ed9df0",
+        "u-idle-b.webp": "b039930d548de2d551e23014e67001933b2f1ba4a7993cfeafb416f29af2df3c",
+        "u-walk.webp": "00465a01316d3e832d56cd12e9d6ce0ed7336e6e9ec4ff15a533410ef9551bce",
+        "u-walk-b.webp": "4fcd0e916ea2a53b0f1c82b56a65c5ab6214030fd4384945e6f0c08f2ffd349b",
+        "u-rest.webp": "dd29ca0c6cf8753c2135cf880a31db777a652e73e133d6ba23d24a03044c28be",
+        "u-rest-b.webp": "a26b50062e818d5ebd5659996c77ef6192112235e642bfce498f9208600ceb70",
+        "u-work.webp": "98c3059cb38f3f92917a859cf5ca3b7afd4fffe9beca5d3c75d90c15df618224",
+        "u-work-b.webp": "59708560aad48cc70c2236abbf696a68f4ffe4ed566ee46f98b4147e8d585e61",
+        "u-leisure.webp": "5208aba7497eee85ec9c78398a0d6a8967b6af01a7c68aff1ed10d6594b41d15",
+        "u-serious.webp": "d3463a84a4d8e3d86d1461098f73ac2a5cce6a9f13fd8e74971261fbb048814a",
+        "u-celebrate.webp": "6a69be9178cffe77c27ac74ff848a3385059ab62fc226e6c4ba2d2cfc6eb569d",
+        "u-hurt.webp": "27890ef9dd6e29a1397690764cb3f9943265fdfcd11795b6790006e056ddcf80",
+        "u-windup.webp": "a5c9c347d561eff8233b2d2a7d5ab6005908b8b7ceab617772e4b450cf9d9908",
+        "u-attack.webp": "df16ee739d9d2173144b6fbe26e486507d18bb1728fee2df208d7198f26563e5",
+        "u-splash.webp": "0a296fb214f38c6c4f90d880097e2bd82c0b327666e7e4a9115c665bdfe5f928",
+        "u-face.webp": "33b2e5d61a9cde8620e468853f8b542205123797af93699e4987acb1a8f31f20",
+        "u-face-happy.webp": "66e340646296778aafb0627f8d22d70b1bec5c567c69d60cd6f6477aef332968",
+        "u-face-serious.webp": "81e7f0908f0ce317f90c5487777bdd9f03f08550b1b951aa799275672db4570c",
+        "u-face-shocked.webp": "73df0f737934083ee48e63fed7fe6c2864e519e972d94987cd868ffaed2c6ec9",
+        "report.json": "1087d62ed57f9ec2c3145b1ba6bba07db2bd479f7a0ff0a84fdbac8b15b88799",
+        "result.json": "75edd9172dffae9079776ff64ef428906e9cf043895fde6df8d5ec5e12b8ba37",
+        "sprite-review.log": "a4dbf810169b7e17f6f355f45e5d0f5c783625e756025980416b1ca02f6b188e",
+        "splash-request.json": "7be668fd5edf5e9f930f5bcab335407d473425284633def1c4042386cfdcfa68",
+        "splash-outcome.json": "7ddaaa0cf325d328801198898220fd2ed6a59bc5c8a5816629508aa7807d0a11",
+        "sheet-request.json": "c892424b3ac29cc132b8ce8f93023830af80a96d1efcce1c1207804bdbcffa94",
+        "sheet-outcome.json": "939c8f49e3eada38a6e1daa57089adca1855884363aae502819531f06686ea96"
+      },
+      "pose_box": [
+        850,
+        368,
+        1128,
+        729
+      ],
+      "prompt_sha256": "703a57eb95af72f7055f77350f38443178d687f652c03aa3506679d1ecf60141",
+      "prompt_words": 225
+    },
+    {
+      "look": "northerner-man/dual-wield-2",
+      "failed_pose": "windup",
+      "native_contact": {
+        "left": {
+          "pixels": 11,
+          "max_alpha": 255,
+          "opaque_pixels": 11,
+          "span": [
+            360,
+            370
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "b0d458e3e8a3a59579043341f26e9a69ffcf58e57b1d765070bd44a7f1cc4d9b",
+        "sheet.png": "0a845947ac85e684b986e2993d4110286348ee8d513f1eebbffcc131e6ac3ab2",
+        "report.json": "942ca17ecc11bc4484ef8f2fcbc4eb0662ba0e462ee13627a02844928e139965",
+        "result.json": "cc95cfe7cbb61c5c57ad00ec5325e0937c8c9b04308e355d62b69c23df8251bc",
+        "sprite-review.log": "6961318c413af07878b4d331f4e8081c2647072e6bf4f92d63a565a760437090"
+      },
+      "original_sha256": {
+        "splash.png": "b0d458e3e8a3a59579043341f26e9a69ffcf58e57b1d765070bd44a7f1cc4d9b",
+        "sheet.png": "0a845947ac85e684b986e2993d4110286348ee8d513f1eebbffcc131e6ac3ab2",
+        "spec.json": "4481e1ca81547bb36c8831132de36b8d41dbe1d3ed4729f513d60ddab765ee04",
+        "concept.json": "2b2da5f5c7d17e32c865e5481dcf41007d83ef6a67cde3a226592218143caba6",
+        "splash-prompt.txt": "888cb11e08261055446efd4e3fe5351816a43fc79f58bcf4d2f922965528bc28",
+        "sheet-prompt.txt": "290b56c6c5a08a936d1d921944de016e64efffa5d6a807acc6a6a6d66f1a61d0",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c",
+        "u-idle.webp": "f38da6645db014a5bec70303ba5baf149c17c5c92858f995f5868f40a20fb13e",
+        "u-idle-b.webp": "8d866461063a05cdd62de89dc1c0f7b0752c0bfaf9d32e5d7ef41a10d2c3bbf4",
+        "u-walk.webp": "3d87d6c37ee579598077755724a910c95851c05d5702a29d127ca0f5267d6a31",
+        "u-walk-b.webp": "dda588f5b45608023bd045bf1a07eb3a9246689ca908d08720dcdf91685f8345",
+        "u-rest.webp": "cb1764f6c5522e7ebde35e1213dfe6d8980a9df00b1f5b3309f00ab30a317259",
+        "u-rest-b.webp": "dedf1a709b2cdb4fccd9a07f59cfe2e9210532119da57bc12caf9ceba40c3211",
+        "u-work.webp": "001e2df9f144b407b21c477e107890f0b5c5dc0d3138dbb92abb20245b0b3971",
+        "u-work-b.webp": "c894e9a61e8585b94bcfd42d809d8e25bd93aba9141caf7fccdc0c8ef36bb410",
+        "u-leisure.webp": "df7eeb8d1b2b4b754a572d32167fc37b5cfbd72dcec6f65c12ad130a04330ff8",
+        "u-serious.webp": "50283300eac02b2a7a8b9d480b5c424502c6154176bfc9272bca9a2b0b6391b5",
+        "u-celebrate.webp": "c0ebbb63df4c966ecb51f7896d872a77c5a5302f4817a5fea8355aa871a66787",
+        "u-hurt.webp": "fa32df01573318e70292ba3542ab44b13db608a8847b2c6af0f9852e87dbee6a",
+        "u-windup.webp": "8a2e2aba6fabac6fc2980b0643684050972c4175c9e0e0cdca58486bb56b98ee",
+        "u-attack.webp": "87dd1ad270b5bbfd6f474b76e04e6d3d899f02453c5577f881e1507d8f84ca34",
+        "u-splash.webp": "377b5048c050b30b4e57a645219dc97eef2747a53fa82d3cf5403aa3b8f1b442",
+        "u-face.webp": "96077c67807f54550ee0302921bd64b7c1f7356984ea8833a0cb926033e2e3f3",
+        "u-face-happy.webp": "3f459f6c968419cfdd444a72b5e79ec5947b5328009c84b83e4ab14e4a753912",
+        "u-face-serious.webp": "5d58bd04b4f6bb4034b3045f2148cf385dc14b0b5bd9623eadb114b1b9b41898",
+        "u-face-shocked.webp": "ed1755c9ec1e0a02242dc9fa28dc60e7307a8e572a44c0eabfa14d2b60937c41",
+        "report.json": "942ca17ecc11bc4484ef8f2fcbc4eb0662ba0e462ee13627a02844928e139965",
+        "result.json": "cc95cfe7cbb61c5c57ad00ec5325e0937c8c9b04308e355d62b69c23df8251bc",
+        "sprite-review.log": "6961318c413af07878b4d331f4e8081c2647072e6bf4f92d63a565a760437090",
+        "splash-request.json": "055fb2d3310718f795430e84f0e9991aeb06a4efa05aa26e50433a69069b441e",
+        "splash-outcome.json": "895d2772c4655f71422e44f07476a68eb86386a49af3aac3fb5a2c1247291e7c",
+        "sheet-request.json": "714274a30cb1739fe5568bda89df72881899816c63a9035eb581030b5e744d82",
+        "sheet-outcome.json": "1e739e6eb358c03647becee40e63b7f2f8f0a9dbb1f750a3f0b3a19126eb318a"
+      },
+      "pose_box": [
+        567,
+        736,
+        844,
+        1113
+      ],
+      "prompt_sha256": "4bd10e2163114dda61a13a75afe2c353d612d08f04e2a0a7391cc9c7bbe17aae",
+      "prompt_words": 214
+    },
+    {
+      "look": "northerner-man/faith-2",
+      "failed_pose": "attack",
+      "native_contact": {
+        "right": {
+          "pixels": 4,
+          "max_alpha": 239,
+          "opaque_pixels": 2,
+          "span": [
+            160,
+            163
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "eda796eb61545ecc7f7e766338e553b548f1b91cacd6b1a5b09b1aca9637661c",
+        "sheet.png": "50a9d9c5fea60f8b9e2520eedfb276b2095522dc97cc660ea0daafff664dfa4b",
+        "report.json": "e72b19ec2323a46e9eb0fdb65a6df442b5a51cc2422b4541ac835d24ef3a9fe9",
+        "result.json": "fc14db012ad1236117fa1dc0353067f7eb5c979745b1a966e676ebc9bf38bf4d",
+        "sprite-review.log": "7da4a9f825c2eca929e4e7396cba841c12cca81e20baf8aca2581d25bbe99f5e"
+      },
+      "original_sha256": {
+        "splash.png": "eda796eb61545ecc7f7e766338e553b548f1b91cacd6b1a5b09b1aca9637661c",
+        "sheet.png": "50a9d9c5fea60f8b9e2520eedfb276b2095522dc97cc660ea0daafff664dfa4b",
+        "spec.json": "1c6a77cf3a79b2ba19a897e0c5e0002745c3765f8175b6e924a7d4b115fc8881",
+        "concept.json": "349d1e068fb9f82109aa75d2a039121324206bbf0a9e970882585e7a86450b2e",
+        "splash-prompt.txt": "d9249aa2adebd7b8cd1040a339cf83c3d2f7f36665a8609e2c4ee6dd75c53d31",
+        "sheet-prompt.txt": "3ac9f0e9854bac83a7abd71dca176903759a916fe2a9f5d6eba1f843adcfb87a",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c",
+        "u-idle.webp": "b8ce8f7f215ce3120fb46aa509b73a96cd23001c7da4df9d521052aed7a24bd0",
+        "u-idle-b.webp": "baf870df78901bd192d5a39e23c69710ab855fc86deb8b3864b1e2ddc6d35270",
+        "u-walk.webp": "5426ec86d20597e2c8e06aea8f29a9b650d1d15473c8aec894653158ca362cd0",
+        "u-walk-b.webp": "3a6904696fc0ea3c32eb2bb76593b3ad92b0debd6d5178be0ba97d7c49dc80e2",
+        "u-rest.webp": "3f814c495cdf5e33363d9e7255f445269f59eb8999846af663bb40da1f30114e",
+        "u-rest-b.webp": "109f2f548e07e06bac5e11393f86b8834ea7adf1a109f3a0ae83aa305abffe69",
+        "u-work.webp": "9eb0b045adcd821feb8325f8b1937a3fc6f0259609c030941e84e5b2c4e2f860",
+        "u-work-b.webp": "9f789d34a5aa12cd8c565eec614ec0586fc168b9c64992a27b3aa801fae5dbbe",
+        "u-leisure.webp": "191b0bbd54c3af03b10d3fef7b6a8d22491279167e63e78702fbe2b299ab292a",
+        "u-serious.webp": "0b6705f7f018e0f1fc36435d8956cf692bb30e1ed3370910f07a4d2a1b2ba987",
+        "u-celebrate.webp": "1b368cd878c123b37a34c9d1b6a2bbb3b290f7dd38b2084cc833199b2ec015be",
+        "u-hurt.webp": "1424061aef001dc922ffafdefadd6055d4ddbd1091a87ac465622f3ad11b8ee6",
+        "u-windup.webp": "d95b3f3cbf04836834d29a2df06131002a26aefaa3bd972720b32f54b13ac7c9",
+        "u-attack.webp": "072d91d67793ad97d59d3d6475cf80eed2ccdd00ac66048eba6309d0e2aeafcd",
+        "u-splash.webp": "f78cdfe3c3523be648fe40ac7d420e2f326950ac23f3a976c9ca9b00259f968e",
+        "u-face.webp": "5c94497101eb81b49c040d3dacbf823d22bbd2ad340cbd37c5ce7b088bb3ca4f",
+        "u-face-happy.webp": "be87929617c91734c832ed61c7b2cf26164d51e64b657cf6585acc4d68507b1d",
+        "u-face-serious.webp": "19d2d12344a6f1fa93e90bceb315c74258ffbc85d7bd1cea77c7178e12c30ef2",
+        "u-face-shocked.webp": "4eb514e3bad14939196390230734b242f6984b2af5a454693829b5f264b8720c",
+        "report.json": "e72b19ec2323a46e9eb0fdb65a6df442b5a51cc2422b4541ac835d24ef3a9fe9",
+        "result.json": "fc14db012ad1236117fa1dc0353067f7eb5c979745b1a966e676ebc9bf38bf4d",
+        "sprite-review.log": "7da4a9f825c2eca929e4e7396cba841c12cca81e20baf8aca2581d25bbe99f5e",
+        "splash-request.json": "9a07e01481b5a04505991653c59d82c93e92b0c24230d03ff1c2b112e33795bb",
+        "splash-outcome.json": "b88930e84fad42a7491f1aa19a0e4f04d831bf09f04d5244d5f76b4f389be34b",
+        "sheet-request.json": "54618a1a1ee4372da306a5e1d44c0b1202a71a6ef68b4dc8d268e694132f9f58",
+        "sheet-outcome.json": "84a1ce165fec03b4ab9bb834d1c2f5329760aa01bf8798a5e9f4d03cae039e2a"
+      },
+      "pose_box": [
+        835,
+        735,
+        1413,
+        1113
+      ],
+      "prompt_sha256": "29e009e55559b2233ca8e55671d994b12bf4cc4442b7b44f89fa97b76a44bcc6",
+      "prompt_words": 227
+    },
+    {
+      "look": "northerner-man/spirit-nature-3",
+      "failed_pose": "windup",
+      "native_contact": {
+        "left": {
+          "pixels": 7,
+          "max_alpha": 254,
+          "opaque_pixels": 7,
+          "span": [
+            297,
+            303
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "7bd031e9a66308260d2e182b56013c8dce947b1c65144ca0909222a16c661caa",
+        "sheet.png": "9a5bf4795bfe4a1815aa34e95b4dbdb6ae9aa72caedd07f0a69fad799f242ffa",
+        "report.json": "37d94ea09785f9c415dba00cfc208b4f7721d375555b80bc862dde668fe4d05f",
+        "result.json": "c704ee45d479933f949885a690c4836b0eecef8079f44d1eff60855a39c14c26",
+        "sprite-review.log": "0491ed2903cb1d156c7ddd5dea058e952599bb718c2ef16cc126ed42055655c2"
+      },
+      "original_sha256": {
+        "splash.png": "7bd031e9a66308260d2e182b56013c8dce947b1c65144ca0909222a16c661caa",
+        "sheet.png": "9a5bf4795bfe4a1815aa34e95b4dbdb6ae9aa72caedd07f0a69fad799f242ffa",
+        "spec.json": "718fa9c969b8604493dd62843d7e88664585e8d127f2e7c17a8fca496004b530",
+        "concept.json": "15ab6a52fa8e8ab21feea4fbab255aee4ecd3601af7488b68e3e57f4e2988a5c",
+        "splash-prompt.txt": "42cada4a9e54a1d04c1cf69dfdb4d3806c72003db1c42c19f5cdfeeac282b725",
+        "sheet-prompt.txt": "255ad8f3a02b00e94bb6071df582af9e6fb4fd1b616bc4ed5fbe46885fc94f40",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c",
+        "u-idle.webp": "4d5cb6bf284977cb8a0a0abfd0547a0e35979f91e86906c1c8144e7ec080af7d",
+        "u-idle-b.webp": "057d7ee7719375b57def19f3f62cf385c31705bc11935016ae9715fb9ee9ba4c",
+        "u-walk.webp": "64682ccff5f4ae2ec2865fb3d8bd417a1de1b8c8402e57a309249ab9a6d5eb68",
+        "u-walk-b.webp": "a4e3ae7b6026769e044ec84d6ff63f66ad798ebfc93ff58edb821c08e57e9ff2",
+        "u-rest.webp": "236926a9af1f703ed2e08134296686f2c36c3d67b4d5f87be21762c959b121d4",
+        "u-rest-b.webp": "153c4caad61b279d125048a424ccb31e1630554db20724a0ac25bf6d0035d667",
+        "u-work.webp": "46707ede2fc53f7be05b59b5b1fb07aa08cafa7322e4a85b812af6695837b0c9",
+        "u-work-b.webp": "ef336c1908763d99410ef90428e0a09e6f3984eaf336ddf453e097e697066a2c",
+        "u-leisure.webp": "33cd0da03b16ecf31f30e80452fd38d141a78c9f1c19632a047908560d6ab5dd",
+        "u-serious.webp": "25cf854994a4d260db7995824e40ed391c6277c96c36f6c563a7e836d2920f46",
+        "u-celebrate.webp": "f839b7ccb6cd26ee40864981fb3f13d5baca8b21cf88c8e26d142b0aa5a0d220",
+        "u-hurt.webp": "dea7324caee7a2598b88ae221a486ebfc06c3109154a74e3957c025780cd1bfd",
+        "u-windup.webp": "c66c42999f988c75104e93bf4e54ddcfda0a52b238fc1b4e1459e496d052db06",
+        "u-attack.webp": "a3f0a8cb1012ae4e370ec4d73254dfeb3d9aa1e293aeab4a090fe5c57b6e60e3",
+        "u-splash.webp": "afbeb6f4eab0252bfce1c17894b980e56e937fff37c0fca6faf06b0f079e9670",
+        "u-face.webp": "faaf01a47daf67fb4c979e5615103639e1d7b232c752d39b1a29b4ce0b33317a",
+        "u-face-happy.webp": "c8be152c5f9267233ef066660f5ca1dadf1abd4a0e38d5939115b2312570396a",
+        "u-face-serious.webp": "9c51d1bce1eb92ce7244204f47d9cd4514bfb62d6de4f73fcbbb1666dde92678",
+        "u-face-shocked.webp": "726245d3f0bbafe0f0e1f4f8641d33ed5731c5b91a2d2a33564e6d2c0d0d5372",
+        "report.json": "37d94ea09785f9c415dba00cfc208b4f7721d375555b80bc862dde668fe4d05f",
+        "result.json": "c704ee45d479933f949885a690c4836b0eecef8079f44d1eff60855a39c14c26",
+        "sprite-review.log": "0491ed2903cb1d156c7ddd5dea058e952599bb718c2ef16cc126ed42055655c2",
+        "splash-request.json": "b866568a7ae258b9b7fae7c4ec9275ebeaadd3d9bfa04b277af0167d7cf1a81b",
+        "splash-outcome.json": "11d46a1ace915502e4c899df6b7bf96cf2c83c9af45c9c0e66059b3db8063103",
+        "sheet-request.json": "1d6a666f3f59e8c772e3b663e09fb1cd7f7e328f94edfa988a76644a3c615289",
+        "sheet-outcome.json": "777946cd59b290997a855a156953b9ce19bd08294e1c05cdbcfe0bd217631cb7"
+      },
+      "pose_box": [
+        567,
+        735,
+        844,
+        1113
+      ],
+      "prompt_sha256": "7a1eefc89356b53c5a0c7a7261c8a73a1eaedb8f8b7eae443f61701d79d02874",
+      "prompt_words": 220
+    },
+    {
+      "look": "northerner-man/two-handed-heavy-2",
+      "failed_pose": "hurt",
+      "native_contact": {
+        "left": {
+          "pixels": 24,
+          "max_alpha": 255,
+          "opaque_pixels": 24,
+          "span": [
+            73,
+            361
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "aaf70e06cf154925cb39197733a073ac65083f91eee4a90b47af674d43da2a62",
+        "sheet.png": "438c760a85a0b6f3e35c65c0d1086929f7223afdb2fa4d3c2a0ae7ba007201d6",
+        "report.json": "32d3740f4d46b8858cf7fcd8ad7714c272d88b5a0b60190b81f116141fd1d3f2",
+        "result.json": "b03c1614e36aab2835cf2aa29cbaf77c6f2b7669a7f7054c369d5240601fe8db",
+        "sprite-review.log": "92a1fc61ebf1c558e9e174554118cf4ef797206e787578e8522cea4032b38e2c"
+      },
+      "original_sha256": {
+        "splash.png": "aaf70e06cf154925cb39197733a073ac65083f91eee4a90b47af674d43da2a62",
+        "sheet.png": "438c760a85a0b6f3e35c65c0d1086929f7223afdb2fa4d3c2a0ae7ba007201d6",
+        "spec.json": "e591aa8ffd83806053fce4b1af6dfbe49f8bb4162bf135fb357c8cafa74f1371",
+        "concept.json": "4c81d70db16a3e1a7b900865579850c95ba515b5adb00f1e4bf2ca6626f00e15",
+        "splash-prompt.txt": "98db7c0f76769d1fe3ea45c1ae4b3baeeccb1956a561d905955026a881e7c54a",
+        "sheet-prompt.txt": "2ffcebe8c6aa83a45bd954831ca3f73fcd10f49657939febb188ecdd74b2d556",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c",
+        "u-idle.webp": "d323358f728cbb46c8c6366b473656be472906b4c45e34bd93c0260a549cc1d4",
+        "u-idle-b.webp": "df4dcfae2f1d2a9019a3d87c25b8935eca4cf86d34a4b75257048e9c65c38760",
+        "u-walk.webp": "0bd1602387d04c25a291e8780733fc464728678a1f084253727d78a54e8a5998",
+        "u-walk-b.webp": "cb0d84c3b798f18cff141c06b89559b560d699978c02b41102d6a2476e3c4f32",
+        "u-rest.webp": "569f7a27e58f82251c912009237dba80754a7b5bf8f69a34ecaa50328962fd82",
+        "u-rest-b.webp": "c7353a868ba423ec03962733b41fbf048eafe3d7618ecdc6e5c71171fc0b4f91",
+        "u-work.webp": "9ae84edccdc540926cef3e8d447c58a5c54d909567468d64aaa688a7420013ef",
+        "u-work-b.webp": "a86e299de9af5aa88bf2221aec8dbda424a34597c6ce645b01747b23c1bc189c",
+        "u-leisure.webp": "47876f3ee31a2fad60f76e0df6bc1110dff053368f643b434af874a1d65d3664",
+        "u-serious.webp": "db584ad48e9ae862c7c79d5b46686aecfff06e50218a61e847fb7837572700b2",
+        "u-celebrate.webp": "4cc49bea439fbeb37268ba06151171c79a6ac3954f34880edfad13690a49b5c5",
+        "u-hurt.webp": "cf6e40ad6559832c7d401bfa98ee3937de41b0a840cae807180e40e90e894da4",
+        "u-windup.webp": "c3b048ccf283309891390621a8375bef2568a5338813e961acbe9b9173971a48",
+        "u-attack.webp": "b70866acdbd135355754acb0ba3a3b5e9aaf391509eb64e5b44e83c1c7ff5985",
+        "u-splash.webp": "bd737eee457b05acd70fa65858ec443e4a2d7ad0d8647d2615f54caad1dd76fe",
+        "u-face.webp": "f6bc8ee531d795566cdbdfb954d039c457310758ebad31a5a8c3bf0198579748",
+        "u-face-happy.webp": "124f9cb7ba1f47d2e1a9a9106bc58d12523e9a194cdb1db4b3fc475edba44a47",
+        "u-face-serious.webp": "f6deee3385d22d0c96fc15f91a4efecd36a94fa92a1209cd97a4e4110a3c1d4b",
+        "u-face-shocked.webp": "3624c0984c87ef9dc061d6e264b6981336ae7b322d616008526dde6d141e6c8e",
+        "report.json": "32d3740f4d46b8858cf7fcd8ad7714c272d88b5a0b60190b81f116141fd1d3f2",
+        "result.json": "b03c1614e36aab2835cf2aa29cbaf77c6f2b7669a7f7054c369d5240601fe8db",
+        "sprite-review.log": "92a1fc61ebf1c558e9e174554118cf4ef797206e787578e8522cea4032b38e2c",
+        "splash-request.json": "6e64420a7c4eff0317478be580f8cc6c8530f5db02def28b67dfa06bd61ad843",
+        "splash-outcome.json": "f6d49d8de3ace0c40cd231a06493da08af01075128a5ea3b799926ec8318ea5b",
+        "sheet-request.json": "1a07cf3699b18accbedacb1fda376542bd1c421b87f38fe4794dffa5a2edb7ee",
+        "sheet-outcome.json": "cbb08faa32b6770c392a0c700d51872143ee4a0f3d515cd4b147a6ad2b424fe5"
+      },
+      "pose_box": [
+        282,
+        367,
+        560,
+        729
+      ],
+      "prompt_sha256": "99f6cdd5a381dc1bf1e6d7193ca0ed783ac9a2b3d30107f14cb52dff5b99bdb8",
+      "prompt_words": 219
+    },
+    {
+      "look": "northerner-woman/faith-2",
+      "failed_pose": "windup",
+      "native_contact": {
+        "left": {
+          "pixels": 8,
+          "max_alpha": 249,
+          "opaque_pixels": 8,
+          "span": [
+            293,
+            300
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "3836eff255dc9b39e35a03e10e826294966e6c2ca149d0707350960b2b48b064",
+        "sheet.png": "632d35ae7d85357c3c1351b45ed4bf160dd2ef6d7ffb83668c4c3735ee6457bd",
+        "report.json": "9e7ce362d902c1ad2cf454cefefa71537d3b63f29abc1c32efc83ec239bb7a36",
+        "result.json": "d0ca4e8420f9929b1e33559e111a980fa2f046f373ad0e17d0ba782750c09083",
+        "sprite-review.log": "b0fd60185d40c1aaeaa5739efc5a64736a8c6bdb5ac5ba2352eca160eb37edbf"
+      },
+      "original_sha256": {
+        "splash.png": "3836eff255dc9b39e35a03e10e826294966e6c2ca149d0707350960b2b48b064",
+        "sheet.png": "632d35ae7d85357c3c1351b45ed4bf160dd2ef6d7ffb83668c4c3735ee6457bd",
+        "spec.json": "92f631cf68ed5d68c8a23138cbe1201d23774738d771a8812407c9b0c3d4761a",
+        "concept.json": "16700e7cba860c790c850d18c2d0c84dc320cfb67573ddf990bbce7168923ff4",
+        "splash-prompt.txt": "3d5e9559a3fe640063af377a420ed32ade20334c18a0134aa56038014da6f0ff",
+        "sheet-prompt.txt": "0de9a22225cc164cbb6b841ada8f4b197534510752e0fc6f9950c4124eb26b51",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c",
+        "u-idle.webp": "51d4c1e5bd0edd48c5a755c98e4ae5e7707f94cc3ea9a7b4d115738087f2d780",
+        "u-idle-b.webp": "5dccb974a2ddc270e1c43f38e5216b8e150f2e71f4d1d92f113666fdd5afdb1d",
+        "u-walk.webp": "fb9e643e036afab5dfd19934367989890791f2d711e6b5373cd880ced75a6032",
+        "u-walk-b.webp": "f01c28ea39e4470b8f51d05228e570b8bf7cf20173305ffd00c8aba331257bea",
+        "u-rest.webp": "a1836db9471e730bcf74fb124ffc82c8882123316ede00e0e5455a883b766da4",
+        "u-rest-b.webp": "b24ef358ec9fcbbd0b0255401bbb7df55385c9a0269a79d87dae3797f71d9051",
+        "u-work.webp": "423bfba810da9d9a5a9bc5067cd58e201322b9527c24248f6da67a6a968b72f3",
+        "u-work-b.webp": "140e3d4504e898070fba3b2a1c51c90d495e191a4265f220d1f6877e10cbb36c",
+        "u-leisure.webp": "830c4ee3dc89b2aeeae41882b45622d345842e4acc7f9ae6b53b91ff7a94f24b",
+        "u-serious.webp": "b98c345474d14bf5277e0d28b602ed5523763a94706eebe78080191d2562237f",
+        "u-celebrate.webp": "197677156e1f872a40119a128d96ff8402be52844387a45352dc7784f18c9e5b",
+        "u-hurt.webp": "e3ec4933196baebe5ac1d71b0c51d7b71b500bb0b34f692739421cf28404018f",
+        "u-windup.webp": "042c723e17726a70ac9617c89f9585d5399d017099270e4605fae2db4a28441b",
+        "u-attack.webp": "65a9ed74f9e3d80230488defa7c5df5dd78dd1d2cc08f2012db23f32c17d2e91",
+        "u-splash.webp": "b7fc4712da161467fcdc09fa8d108e5706d3dc0355f50cd406b7c1b04fdbe9d1",
+        "u-face.webp": "1f2aadbe71e0bebf7b919f4d19f3e1840cdcaadfd3bb799aecbd1b4ccfbd8ced",
+        "u-face-happy.webp": "82a440babb8c95858f31d0a36c9b48f18929bda2acbf7f799b000156c5d1749c",
+        "u-face-serious.webp": "a9e9e974d208e90cfc734b0bac7dd94752ae1795fabed6ff3c101cf9f266ff81",
+        "u-face-shocked.webp": "05dbddab21f08bd6d0672f0ecf680b848872e4dfd7c23c239d1b4b1a8a7528a0",
+        "report.json": "9e7ce362d902c1ad2cf454cefefa71537d3b63f29abc1c32efc83ec239bb7a36",
+        "result.json": "d0ca4e8420f9929b1e33559e111a980fa2f046f373ad0e17d0ba782750c09083",
+        "sprite-review.log": "b0fd60185d40c1aaeaa5739efc5a64736a8c6bdb5ac5ba2352eca160eb37edbf",
+        "splash-request.json": "2838eab6d97eb41470cebc117763ec466d7d7de1b462d509ee435fc12d2f5980",
+        "splash-outcome.json": "bc7656d990de5b6bcd77772720e0c0c3cd3c6c3c023a91672442ed617475c331",
+        "sheet-request.json": "106ac99359fa01c369f6a2a238df1c373fe5b452b24fc0415a1d8e132a46ffa5",
+        "sheet-outcome.json": "f20bb7c62aa1771304937378bcb2650ec8b0bd98e4b9801e9fdafd48a1ce10f4"
+      },
+      "pose_box": [
+        565,
+        734,
+        842,
+        1113
+      ],
+      "prompt_sha256": "e4b2061d60f9b86dc61ea0465495052bab73b2e94f8c4b563bb37b82111d2eb5",
+      "prompt_words": 222
+    },
+    {
+      "look": "southerner-woman/throwing-3",
+      "failed_pose": "work",
+      "native_contact": {
+        "left": {
+          "pixels": 1,
+          "max_alpha": 255,
+          "opaque_pixels": 1,
+          "span": [
+            363,
+            363
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "5a737c7da702ee4ecae69183247638ffc0d139a4dcd4b4b340d6ee6af6c5dfd7",
+        "sheet.png": "fe66c4748a2a3d0b6f6eecbc7fc9c22ab1f22c95342000fd527ba17dd72fc2db",
+        "report.json": "7b39d23001ebba5447f2afcbf062e9d35548af3c76106250eb4a0cd6fde90070",
+        "result.json": "f271a5e592a65b32aa640ae6ec58c1c3349ba7331955117c1be009adfc180710",
+        "sprite-review.log": "1961919cec0c9688e6dd285cae46b397b37fb9a2057b557b1844e81f9f89ea56"
+      },
+      "original_sha256": {
+        "splash.png": "5a737c7da702ee4ecae69183247638ffc0d139a4dcd4b4b340d6ee6af6c5dfd7",
+        "sheet.png": "fe66c4748a2a3d0b6f6eecbc7fc9c22ab1f22c95342000fd527ba17dd72fc2db",
+        "spec.json": "b8f5ee6c4e2ee71a437f09e7c9400be51f28fa91041aeb6b34e38ffaec703afd",
+        "concept.json": "dac9d1ee972a2f28b530c7159649e874d7302568c96496df94ea844fbe7d302d",
+        "splash-prompt.txt": "37ce042e9715bd4c83b400f8547da6afdd63be98a6188f13ded3190420e109ac",
+        "sheet-prompt.txt": "f18a84b1edd470a2f4f1466185e5abb3ce224994d0d9a8beb5045db84d1e7318",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c",
+        "u-idle.webp": "f38929cddecb716d36445c0d46ba21e95b7bf5ed3efff8fa25909cf1f0201d09",
+        "u-idle-b.webp": "b220e36954da229bf086a24b63af382d745e95f5e8ba6231d5527c0f985aca8e",
+        "u-walk.webp": "e4eaa4fe2fd870c4ef4d5b09afc84a2b8fa74c9ee827a65d8a81f956de369d36",
+        "u-walk-b.webp": "47d4b8d0746ec2901bda6a28b579abaffc5592edeb39a55e6a1414bf8c81e4e7",
+        "u-rest.webp": "9c8f99cef3626b1aa27c6ce9cbcb875320f9e932545b5d5ad046bab78d77933a",
+        "u-rest-b.webp": "59e9b2959c42557065974870a1eb3d51b699dd4bf9ef8e2acd53448c94575389",
+        "u-work.webp": "ab8dab78b5d5111bbe635b3dcd77261ef35267d50882e5a9d44fa3ca08fad649",
+        "u-work-b.webp": "40c53c397d5eb75cbad1dbda49c966e414c011440d609a58a592e9eeb34590f6",
+        "u-leisure.webp": "10bb906ed6830a78de5b8e3ff8f11aff72b444a7a1b29719a3ec1731307e8890",
+        "u-serious.webp": "0d570300467f50c374d61c9d019090b7c055d9ca21d62179a0dc3832510f9391",
+        "u-celebrate.webp": "956bbc6d60c16fc0f150ec34beabde4bec75a482cddc54395f44557deed5c217",
+        "u-hurt.webp": "8f6637d07bd34be92b9bd3bac5dfeb2c9201c897db617193c394b60660d48a7e",
+        "u-windup.webp": "402015412a02076dbddb3defd9bf49134e059364e5e964c9654d639c057070f1",
+        "u-attack.webp": "f182f3cc6472e4000aac7f958f4468269a38cf254c3bfdbdb83ccb3d2dd49345",
+        "u-splash.webp": "f1b5b470e0288270a40716aeff3321aba06c4e9016354ee1ef410fa14d7d49dc",
+        "u-face.webp": "ab37bb480e03c86d9d082bb9abc524147d098bbd5e2b502579f7795305b62b3b",
+        "u-face-happy.webp": "1565f7904e7b7d69951a8125cc3b2e7444ff8831e82ee1b6e52a8e6b18f584f6",
+        "u-face-serious.webp": "d733bd6929f36ca363e8f26eb2f174cb00fc3bc20bd4bd5015b86081485a7b3c",
+        "u-face-shocked.webp": "cb5c1c8aaf192db2af9dc7797e8a3a7474b63445d8cd7e7b431d6c17a93e9a18",
+        "report.json": "7b39d23001ebba5447f2afcbf062e9d35548af3c76106250eb4a0cd6fde90070",
+        "result.json": "f271a5e592a65b32aa640ae6ec58c1c3349ba7331955117c1be009adfc180710",
+        "sprite-review.log": "1961919cec0c9688e6dd285cae46b397b37fb9a2057b557b1844e81f9f89ea56",
+        "splash-request.json": "6b00ab5c6c5ad8e973f9d71a6bb93bcc74106256cb599945870b23ee73a93a1f",
+        "splash-outcome.json": "2eb158fa046a3b5a52ca3e11057420f5bd3d3cd07a331deab31bf63efdb9eedf",
+        "sheet-request.json": "c95b092188f2adde00be3571316ecfbf7d8cf2a06d01bd905e607baaf9716b97",
+        "sheet-outcome.json": "01e8c045174cf79a8b132562eebb8f47148e84d4febbaa3ea578716763d81195"
+      },
+      "pose_box": [
+        843,
+        370,
+        1119,
+        734
+      ],
+      "prompt_sha256": "6fc6f34b2836e4b27f04646b06ca9d79a0596673a39a6d334c026c35a9bd7bfd",
+      "prompt_words": 241
+    },
+    {
+      "look": "westerner-man/beast-form-3",
+      "failed_pose": "windup",
+      "native_contact": {
+        "left": {
+          "pixels": 14,
+          "max_alpha": 253,
+          "opaque_pixels": 14,
+          "span": [
+            357,
+            370
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "677c8023a46ba1756baf1714ac94215d59310076558ef6b1cc89a8cccdf494a2",
+        "sheet.png": "20e64645ffed66f79610103adb7da996edcfebf2953ae2b753a894cd6f81053d",
+        "report.json": "df8a5fdb9189b4d2407ba0fe20a5468bbd72f81ce376500153ee8b8b96c6bde2",
+        "result.json": "61ccbb1abe6774a205ce1ec14d6347eb144b835c7dc1fe89c763235f7ad411fd",
+        "sprite-review.log": "bfce2f12900c989abb558c75512e67ff541e897643b305023bb8ec5d3318c4c1"
+      },
+      "original_sha256": {
+        "splash.png": "677c8023a46ba1756baf1714ac94215d59310076558ef6b1cc89a8cccdf494a2",
+        "sheet.png": "20e64645ffed66f79610103adb7da996edcfebf2953ae2b753a894cd6f81053d",
+        "spec.json": "975939927863a1a6b6c302829d3bd29241c037fd3e37b13cdbceac2ee4e257c8",
+        "concept.json": "809e1df14c0286b820b974b5eec6bf78913db2bf4f60fa590f18a3c50d1e58a0",
+        "splash-prompt.txt": "7bcc3c03e43c871d17728becd3ee05bb2daf708c78893405d57cb34a0aa4fef5",
+        "sheet-prompt.txt": "b69d62e415c816a43e74ebd3deae8e6492cb12c96d5821578352335422beb1e8",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c",
+        "u-idle.webp": "0b195948e12f8a97c4a506c7bfa150b192c40799ca8316d9bd84d8d6db34dfd5",
+        "u-idle-b.webp": "0fc2f1da9b5599a8fd2aa2d8b8aee8eb7faf043aed4e57574512377576ea3576",
+        "u-walk.webp": "3aa001114200f8a8df047e61d8df0155861c7e640389a9937d6ba9baef1ae8c4",
+        "u-walk-b.webp": "662798c9887976e2bfb66cc16cebea3cc7949dc4f64b9b0c6b089a0146bebc00",
+        "u-rest.webp": "0b709dfa69715dbd38ce12e87f569b1c82433b09e6473448967cb0d322c1dd21",
+        "u-rest-b.webp": "8dc01df423c4bafaca787543a4a49d842c8d04a96a8f34244c1a3d590edf8cb8",
+        "u-work.webp": "f7489fc3a8bd304d4e1714f14ba1684efb32503e4aface591ca39fea22dedcfa",
+        "u-work-b.webp": "e73672e45d1da82c60af5c4a4d0ee7e51d56352a3330e9008129e60cbc7470c1",
+        "u-leisure.webp": "6389f85ef0166253ffc0cc39226671fc939a79eb7cf0e0f60d0bb54031737f34",
+        "u-serious.webp": "4d9d7cbd0db9ac29ab953356763e31cc933c166eac84d27bba191a9912151d3d",
+        "u-celebrate.webp": "329e39f34ceee43000c9fd1bffb797b177b1ce20a4131f5c38681946c0026275",
+        "u-hurt.webp": "65c4757bcc766e8fdee1bdffca87cfe1ec340126682c43d18a3d391fb8f7b819",
+        "u-windup.webp": "1f3fa64865fa7a65cd2c7c2a8c96d64e62c5bb05c0edd55eeb4410f6b0f5bf26",
+        "u-attack.webp": "92114e363ab81466ab179db72aa975601e3126769f883b175289c72577321ea6",
+        "u-splash.webp": "f18b123a8a5ecf9a520141b12215463caab90da90054a849f3401ef68674455e",
+        "u-face.webp": "36ae7b75dca578b7367acf5a003cd97f5a90f01f47641ea8e7e2f1c3ade0fa4e",
+        "u-face-happy.webp": "bf59046b457ec0ed4aee3f244ad2c39ff16dde08763d5ed72433802d257cf6da",
+        "u-face-serious.webp": "8b36aa8f93423e59bd459dfabf3cdc177ef574127994b3f9c612faf1d09a579d",
+        "u-face-shocked.webp": "d14c7286baf844595b3107a8521464512674aef2477d5d4556e8fabb7b5a0a80",
+        "report.json": "df8a5fdb9189b4d2407ba0fe20a5468bbd72f81ce376500153ee8b8b96c6bde2",
+        "result.json": "61ccbb1abe6774a205ce1ec14d6347eb144b835c7dc1fe89c763235f7ad411fd",
+        "sprite-review.log": "bfce2f12900c989abb558c75512e67ff541e897643b305023bb8ec5d3318c4c1",
+        "splash-request.json": "1e2c5ae8b7059c731fbaf840369ab0a98b7d7088275ed4a08f4d357dbf02b076",
+        "splash-outcome.json": "12dba80ed3d9f96c8cebbddd75d7f1d1984efa89146d7474ec250af694bd52b9",
+        "sheet-request.json": "018304ee34a9e447b4e42b1537fc06e5fe931237a93e2f6545720979bf5c4718",
+        "sheet-outcome.json": "df6a1885a68b16a5b6b316b86a36cf89698e8cd751129a0f9436d0c5d0f7b834"
+      },
+      "pose_box": [
+        562,
+        740,
+        837,
+        1122
+      ],
+      "prompt_sha256": "144223673b1a5d891fb764fae22983da327a8b176c969f33c2db3c1661ac3aa2",
+      "prompt_words": 219
+    },
+    {
+      "look": "westerner-woman/frost-magic-3",
+      "failed_pose": "windup",
+      "native_contact": {
+        "left": {
+          "pixels": 16,
+          "max_alpha": 255,
+          "opaque_pixels": 16,
+          "span": [
+            306,
+            381
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "3fe11264407e49cae73164ef390861c58627c4aa20c05ba79f3e5ded17bdf777",
+        "sheet.png": "3f0841308a9b623909d49f9ddf12fcf4831ab225a00b859d6aa272049905fa15",
+        "report.json": "649b2a755950945aec5a8c2258983c09ec75c879f67e1792401f660b0d6620f7",
+        "result.json": "a8be3cd388a7b5c4d25e054f79d392b80f2916bd97674866b11a9854664b5c7a",
+        "sprite-review.log": "c9dd1fed6a1e34f61bb9e422ce68760994b4f4e8825db0345f0343a0f85cfdc1"
+      },
+      "original_sha256": {
+        "splash.png": "3fe11264407e49cae73164ef390861c58627c4aa20c05ba79f3e5ded17bdf777",
+        "sheet.png": "3f0841308a9b623909d49f9ddf12fcf4831ab225a00b859d6aa272049905fa15",
+        "spec.json": "e96b74fe97e45b7adf848dd83c836c39e64332b8b6344b68ff561de2bcfd5012",
+        "concept.json": "8c958b5e730858877d08191792a66cef6cb15efbd58c1d2d15c8a08cccf04406",
+        "splash-prompt.txt": "cf17150d9a807cae389a8ce9e61fbaf39c97076d8cb246a73c8fdd60c0782589",
+        "sheet-prompt.txt": "46cf2d6648a8525cf1d15f1c82edb678834f684c1d3a41fb14908885c8c5b66f",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c",
+        "u-idle.webp": "1970c4eb0144629bd3d53157dbcda8fed961d0a71c2b3a34d6c7130e34772431",
+        "u-idle-b.webp": "5adcf4707b9f2e2c01dc945742ba71c463af8e9cabd20822b4ba2daa124e2322",
+        "u-walk.webp": "b4dcdcdde499e301e1420af63db608648da39d94a492440442456d2f5398c94b",
+        "u-walk-b.webp": "13026636ca0ad85002b33955ca3ad7b08bdb61a8373a4b8a5eae71aa992c0962",
+        "u-rest.webp": "e4fad91c7eeaef1568bed988d802933a0e8f2902cfe165d93b1a407be3759744",
+        "u-rest-b.webp": "5feb953886a280739bfeaa6e3b1c783b9b150467c0461602df1d6dd46d784093",
+        "u-work.webp": "1c119d520af7e17b5a11eeadf321ea7de63b5a6d18e7a839016edc5498a37973",
+        "u-work-b.webp": "fa883645d4b9db6bf493aacf19ffe67b0d5352bc16920ad8ca5038d51b5e36cc",
+        "u-leisure.webp": "8b59adf22c070c3e23797788879679e55c64e853cca694df4dbb8298983dc8ed",
+        "u-serious.webp": "3789156018c9db53bc18c75df278ec85f71e99559ee9e04407b6ff92e52bfe80",
+        "u-celebrate.webp": "a863f67a275b17315cd826bac5ff2053dfbc63b1c5ade0939f3c92bb8688c738",
+        "u-hurt.webp": "24695fcb97f2a063a860959bdfd8c6c52afac1a4a7d6569358a9d75d24d11512",
+        "u-windup.webp": "88aef69341a25ab6c7e057ceb5231dbe73342892c320876909966a1bad475d78",
+        "u-attack.webp": "a316e21ea6ca50e4244ed4d2eea9f0136d5a24f309f39152de2709215556e1b3",
+        "u-splash.webp": "b1d3545c46f969735b61fcfa0846c8d2b1fd50b2eae0533788b1f1bba3896ccd",
+        "u-face.webp": "d1b181ad535609b13de98dae00c21214cf2517e1cc683b392f19cc13dcc99005",
+        "u-face-happy.webp": "b915494d02f5e27d251408d1624ba0e24bc86c94e8b946df1958d6a2b5ca915c",
+        "u-face-serious.webp": "6c261cd2a06f95bdb6fddd1018728b97eaf5c399f72462a8336b98a9e868e4d8",
+        "u-face-shocked.webp": "99a1810d88e82c8addef285ae474bcc2d6ea50dde015b0877b25055b6c74d833",
+        "report.json": "649b2a755950945aec5a8c2258983c09ec75c879f67e1792401f660b0d6620f7",
+        "result.json": "a8be3cd388a7b5c4d25e054f79d392b80f2916bd97674866b11a9854664b5c7a",
+        "sprite-review.log": "c9dd1fed6a1e34f61bb9e422ce68760994b4f4e8825db0345f0343a0f85cfdc1",
+        "splash-request.json": "64a11df0ba4c7a0022fa7beb1f0f5c805f8d95320f5bb16b89613717b28de2cc",
+        "splash-outcome.json": "cacd309e89f3388afcf4def403d8b76aac3429f362732ade615cc3c020c73300",
+        "sheet-request.json": "3dfc3aed679fa285d8184c593a618f959beee5368b7146f249c80fcc3cf9d5e5",
+        "sheet-outcome.json": "36a1350b41f37cc430fdcb8cdb67b4c244bda1758fc3b18b0516505509d5800f"
+      },
+      "pose_box": [
+        562,
+        740,
+        837,
+        1122
+      ],
+      "prompt_sha256": "076be593e6ba6493c46efc05fff3d5f0c44c797d10652428f55f1881ab31140f",
+      "prompt_words": 221
+    },
+    {
+      "look": "wolfkin-man/natural-weapons-2",
+      "failed_pose": "walk",
+      "native_contact": {
+        "right": {
+          "pixels": 5,
+          "max_alpha": 252,
+          "opaque_pixels": 5,
+          "span": [
+            336,
+            340
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "e126f269e92d6e595f47ad0d7e54c70eaadb58163fa4139a62248df10792ed60",
+        "sheet.png": "0723fb1bf99d7c5d538187b2bcab7604450e7381af5ebf0104489757d4c66128",
+        "report.json": "4d431ff15648c9ac03e9b4e8166bb8edcec16c2c708b846ad596207582e0a88e",
+        "result.json": "ec59e7334b2d1b936902428dec5b8926d92772c2eb409bb2e581cd35e42ba847",
+        "sprite-review.log": "13f406eb80c62922562a9ee0a23cbbb57cec5bbf96195496e853a922af4e4cb8"
+      },
+      "original_sha256": {
+        "splash.png": "e126f269e92d6e595f47ad0d7e54c70eaadb58163fa4139a62248df10792ed60",
+        "sheet.png": "0723fb1bf99d7c5d538187b2bcab7604450e7381af5ebf0104489757d4c66128",
+        "spec.json": "7268971ee7cbf8db5b02039f65697f8c82c4c754f00d30a40bf06593e2fee204",
+        "concept.json": "3893c518a4db8be649388cae8ea6e311b8d8c55543912e37914a70e91ee91698",
+        "splash-prompt.txt": "d6ebfc78da7165fdbf5fbe9b78bab1e869fc6217df5457124c5e399f4d9c774e",
+        "sheet-prompt.txt": "ba8917f6421503c89ac86174f00f667f2e1dc52dee67ecc005e5184cc4c31e55",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c",
+        "u-idle.webp": "f80bed15ae3a81e1c051e0bd6f340f0dc694d2b8cd191b0582df6ebf3dd11c21",
+        "u-idle-b.webp": "f042dffbc78cb54b973cc53245964e93e749912bde99fca2970bae8472024b95",
+        "u-walk.webp": "74a90331d70b3179190235d148eb865e5a49b3b6dba0f2f63a2f26c57e972b0b",
+        "u-walk-b.webp": "331f06474f29525ff9895b797b30d9dc79dde6089491065fbe40ff0dafc3baeb",
+        "u-rest.webp": "fec3e79c85da359c9bc44213982a8a031c98ecbe27400762fc28d85f86aced35",
+        "u-rest-b.webp": "c81771fb9d0ccec31a558254ae70d7a9802aca16662a7d0c5e823ec8f8883d19",
+        "u-work.webp": "ed97f31fdf0eec920e2eb192da88cf3a22d556b54131ff3be3be0cbe0d4e4d35",
+        "u-work-b.webp": "8e900d8eb0a1a71ffca27f64360471a37793f0b44b4b7cc2e875dffc3e60d003",
+        "u-leisure.webp": "c05ac8a2587260072a5b67ee3f0629c2071e0976b88bbc5a26b441d3a96e19cd",
+        "u-serious.webp": "f92d84b42ad91197478698b22b18901d10be9327f8e8119e7410e8e6240cdf4e",
+        "u-celebrate.webp": "fefdf756610659f760d1c21fec6f8fe9a1f3f34317b241ce91b885cc10449cae",
+        "u-hurt.webp": "67f9cf5142a5b097d83b8c078543aa44c6cad8a8b3c905ad062eb446db9f4f7f",
+        "u-windup.webp": "fa452b85b9a7f25021d2f230b6e9095020f7f2630345a5399781338c2ac29c36",
+        "u-attack.webp": "f3c6396c55b0eb5a727fa64faf741592f0caab7b2f98947351b07814886ed229",
+        "u-splash.webp": "c1a9b6dfbcf371e37fc8bdddeae092b20c20e38ab72ae4699e8505e83331c4ef",
+        "u-face.webp": "71dc14cb60064139cb1e7a08560a4a6acfe1a44bf315da0296654198bc1bb9e0",
+        "u-face-happy.webp": "d1ae54075a13dcad64424da36487d48a6ee48a65fea25b2dd3c78fb77b425b03",
+        "u-face-serious.webp": "e7c3eb5316ed46d0e310fe1314f8f05ac076d800422e139be50785cbc87a7346",
+        "u-face-shocked.webp": "f7d429f2245d0b378561d188df625c80d47becdafa8f6a30431ab3bb0e93fab7",
+        "report.json": "4d431ff15648c9ac03e9b4e8166bb8edcec16c2c708b846ad596207582e0a88e",
+        "result.json": "ec59e7334b2d1b936902428dec5b8926d92772c2eb409bb2e581cd35e42ba847",
+        "sprite-review.log": "13f406eb80c62922562a9ee0a23cbbb57cec5bbf96195496e853a922af4e4cb8",
+        "splash-request.json": "8f0c20069e72dc24d67bd066d32ccd2fde9b517bda9477d45285e602649fcd9e",
+        "splash-outcome.json": "549b18fa4421f74420cdf6563c541e51c7abcec9d2bf5ed39a41aadf5d5e2462",
+        "sheet-request.json": "3471dc9975db1845eeeb44e55001006c3556b3bc2ece736d18c4e048426a8382",
+        "sheet-outcome.json": "140700e524d620853ea8b3d68da7649460293afd6aba4074e2fff0a1457455c2"
+      },
+      "pose_box": [
+        0,
+        735,
+        275,
+        1113
+      ],
+      "prompt_sha256": "5a8860abd66b40bcc5d81ad54f1ef40209d396d08fe9e660e365939336cfcb34",
+      "prompt_words": 230
+    },
+    {
+      "look": "wolfkin-woman/draconic-3",
+      "failed_pose": "windup",
+      "native_contact": {
+        "left": {
+          "pixels": 47,
+          "max_alpha": 255,
+          "opaque_pixels": 47,
+          "span": [
+            7,
+            304
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "1aa9e644188148c80d62ca4c1c4a8a4d47e6d131588775100a540458fcf434ef",
+        "sheet.png": "1640538ed051f58aef0190f2f40b91670ea04c2fb93d308d0fefa94366acb2c7",
+        "report.json": "3e47a254b988e174320386cc41f83bdd3475f9415e646a375f12545e9ed04b4a",
+        "result.json": "e75a8c73a2f1fff0ec5f64bbe7968b339b29d7871cc1dc7a1b48487b824e431f",
+        "sprite-review.log": "2c097d14f9a6f0fac4eaa495515d2f41762fe8d61fe76e63bbc5357759195252"
+      },
+      "original_sha256": {
+        "splash.png": "1aa9e644188148c80d62ca4c1c4a8a4d47e6d131588775100a540458fcf434ef",
+        "sheet.png": "1640538ed051f58aef0190f2f40b91670ea04c2fb93d308d0fefa94366acb2c7",
+        "spec.json": "011da1e85943a6c7f212c6889d543d06b488429f8d41a0cef2a6f7846069fc04",
+        "concept.json": "a96f49194cf97a01993a2e8b2a5f1556705b6b6e9cbcea39f2d6dadce8fcf451",
+        "splash-prompt.txt": "af5cb463465f3d702afee7636ee85a525adb3138f6ee57b0e50d5d363da16179",
+        "sheet-prompt.txt": "4a182897c4dd90e6659cb2eea8b3669e82da1a17bcef7d049c6956a2152950ea",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c",
+        "u-idle.webp": "ec82798158814b8a2bd95de48d54140a6bfdbecfbfb48cd91c2f58e97ec67217",
+        "u-idle-b.webp": "ee3d4f6c044e32a03b72c3d0c2da49e03c5e75cd4fa6224625a0391f8340bbae",
+        "u-walk.webp": "de6322ddaad185a156d8f23f09c550fdb48b70569dd62718ecaf569a12746508",
+        "u-walk-b.webp": "6e7943610a5ffc61a2babffdb987317811de9f0031f27fac11490a43a76f126d",
+        "u-rest.webp": "06727c125531bf60324a63d60ce6f1567a77cc621029233be63f8d4649bbfbfa",
+        "u-rest-b.webp": "4ad8f8b038b53ea1850536d76ffcb19f9ffa82218ea0a43532155e9ace170260",
+        "u-work.webp": "a8e4fa2c0ed7c2d7df2e9c4a148cea3ad92d29df713636592b63fc380a7f103c",
+        "u-work-b.webp": "1b118c00f1f27408ecfde3adc3abd4612039152f7f8cdcb53c17b8d73f435e6b",
+        "u-leisure.webp": "143640deff7f073e27b5bce5a34b2e59a134af7bd821f79c469a2f8e3905706d",
+        "u-serious.webp": "ec9cbea5e178e48471ce67b5ff31bc496f766a057022a2d21ef3b5b93c05f12b",
+        "u-celebrate.webp": "41d92032398e7449425e7983bb9f241ae949ccd7467a7cbe84f3058f021a8b88",
+        "u-hurt.webp": "3cd2436feae3ef0478976c4e6ed2ae02f6c71574ef305ef3eecff49ed638127a",
+        "u-windup.webp": "cf49ccfbe8ed3bd4da0dd662368b2208866b25d0c0d61629832524190cd1e035",
+        "u-attack.webp": "576d7cc9547502dc4aa255e06031caccd51e5f58d7f9eb5f946523293aac8fe1",
+        "u-splash.webp": "8301c1113026b9a6417d88db7a7a1ea7226fedc68118ab333d0e0bdc675baa16",
+        "u-face.webp": "db75d092c36b82a76c47a47cfaf25e001467a24bf37eddb3d793c48b6d5f60dd",
+        "u-face-happy.webp": "667b9e3f7143a436b651b4a4223c073f7c10491495f92db6e59083aec50277f1",
+        "u-face-serious.webp": "4522a3e15007858e728d8123dd1b44b172f6a432f56d1ae34d74aeeeb2a89101",
+        "u-face-shocked.webp": "5895ad3e95591e51db5b920628c782cbc41939847c4d9be1c4a5ca216a47f3cf",
+        "report.json": "3e47a254b988e174320386cc41f83bdd3475f9415e646a375f12545e9ed04b4a",
+        "result.json": "e75a8c73a2f1fff0ec5f64bbe7968b339b29d7871cc1dc7a1b48487b824e431f",
+        "sprite-review.log": "2c097d14f9a6f0fac4eaa495515d2f41762fe8d61fe76e63bbc5357759195252",
+        "splash-request.json": "2e619681a3ab9db03140a8443c68255d5d5cbb870bd9be547c698a6f06a88de8",
+        "splash-outcome.json": "e26401e3a43d710ffabe12f5058d3ca35bd97d03a46b1199b94b250ea431b18e",
+        "sheet-request.json": "28711b72a964c3dd30a20e2e7dea3f97c6b4e28e2a5c31fe45911c358909e923",
+        "sheet-outcome.json": "9fd8d8179181e84b76ba04a2ebb7c24165be55a102974a6335ad55896a58225c"
+      },
+      "pose_box": [
+        558,
+        735,
+        831,
+        1113
+      ],
+      "prompt_sha256": "996fd6b0b8b0048bf6f0d9da90a0648f726cbabf5bfdf69382537e1f4bd0c74d",
+      "prompt_words": 213
+    }
+  ],
+  "excluded": [
+    "catkin-man/bow-3",
+    "orc-man/animal-companion-2",
+    "southerner-man/crossbow-3"
+  ],
+  "worker_count": 1,
+  "maximum_image_calls": 16,
+  "maximum_combined_reads": 16,
+  "prepared_at": "2026-12-10T20:34:47.772018+00:00",
+  "code": {
+    "tooling": {
+      "experiments/E-0450-shared-offline-merc-looks-by-race-gender-skill-and-primary-a/draw-pair.sh": "256ad188c176ce1755a1f938b66c67e41fae16ec38e9155939f7befb0f85fae1",
+      "v5/src/unitart/prompts.ts": "73ade940cbd70bb7ad470c0bca8468b292030b5c26bec76a563aa26afbc30cf0",
+      "v5/server/unitart/cut.py": "d8434d8c69b4a44781590a739f0d319a1fea1dae37c38e67fb70a8d2d2261ba5",
+      "v5/server/unitart/magenta_key.py": "3ccdc0f1177eae72d64542c95ed4fa984c4024671d77e79b45530f1fa41b20dc",
+      "tools/art_vision.py": "fda608d0b3b61e1f39a6b9218661ff56e216ec1f23088f2b6d31830f759a7f76",
+      "tools/fx-read.py": "08d4486b784e0ed25b8ee4222e44d61082b9c8975a8a525e9083e731cf88d5dc",
+      "v6/tools/merc-looks/cut.py": "9b68033d945ce8df58a0935c14ac1627256d2c22d3a375ff05dac76822723df1",
+      "v6/tools/merc-looks/delivery.py": "693b7bb1bb400a513352bbe1250224b652c0fd9677e4a4975684f1444859d387",
+      "v6/tools/merc-looks/height.py": "46f2e87e6b503e0e0bc2dabbc2318c00c7b68a242a9a32b55aa2aabb8fa6d3e6",
+      "v6/tools/merc-looks/install.py": "e0f47afccfcfc52ada470b82c1f6688b684b928a597e43ad2dab6db639b73f94",
+      "v6/tools/merc-looks/motion.py": "899db5417bc69c2184e46eb1627b159b0d0b6a44da56d203824fdb48f5e7ffc9",
+      "v6/tools/merc-looks/patch_repair.py": "6bb920ab74997c8bfabceab3ec7fa4521114d7088c3951ec36e158105e36de0e",
+      "v6/tools/merc-looks/reconcile_lowered_work.py": "3ad3a2357d289ee551a97a18289fe3d3ae9f442b1178bb1b5189bdb5273c582b",
+      "v6/tools/merc-looks/repair.py": "f9a9dbb2d7c81b2f1357c0751fab50e630a09b32dd03c1ae17ee2edf77bf6812",
+      "v6/tools/merc-looks/review.py": "7ce8b98f8418997a9d1126fa8b79bcbf628777dbddc4d211530c9c136efeb93c",
+      "v6/tools/merc-looks/scale_review.py": "5fe2a154a0a6c73359355265ae6532591dd253017a096c46db71980eec07267c",
+      "v6/tools/merc-looks/sprite_review.py": "4686cbfd4f08f3b15df0e7a20b15da1118874f4d30d345a5a11cb4d9e304ce7e"
+    },
+    "files": {
+      "targeted-queue.py": "2a02566ef234454fbf5379d279dd47c6463af7cc1cb66271100836a99ecaf4b1",
+      "targeted-pose.py": "47e0ba3a8a565a316f1ec4c1f8e1e6d8971eafa80cf6da1f46fc558ef1b1b67b",
+      "targeted-contact.py": "bdccb694edeec4312579800259a84e21de64618f614eef5d7440c8a601afe2ad",
+      "targeted-contact-candidates.json": "cdca052ab3adc646a6ba409572c613d92509b72070e6b29b06466820797ec857"
+    },
+    "audit_sha256": "d4842c12277240480935a402787145079969d30d673f75b241c0ea9fae19250f"
+  },
+  "raw_plan_sha256": "724399751e240e47046434858ffd2980985cd436008abbf09b524879b61e84c8"
+}
