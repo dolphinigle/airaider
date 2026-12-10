@@ -1085,7 +1085,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1228](D-1228-enemy-art-is-drawn-on-the-codex-cli-image-tool-every-boss-s-.md) | Enemy art is drawn on the Codex CLI image tool: every boss's splash and sheet, the first 22 types redrawn on the v76 setup, the 13 new types' locations | accepted, amended by D-1231 | designer | 2026-12-02 |
 | [D-1229](D-1229-personal-epithets-commemorate-rare-skill-and-service-milesto.md) | Personal epithets commemorate rare skill and service milestones | accepted | designer | 2026-12-03 |
 | [D-1230](D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) | v6 production architecture and the Ubuntu renderer choice | accepted | codex | 2026-12-03 |
-| [D-1231](D-1231-codex-owns-game-art-and-uses-luna-for-vision-normal-elite-an.md) | Codex owns game art and uses Luna for vision across all enemy ranks | accepted | designer | 2026-12-03 |
+| [D-1231](D-1231-codex-owns-game-art-and-uses-luna-for-vision-normal-elite-an.md) | Codex owns game art and uses Luna for vision across all enemy ranks | accepted, amended by D-1251 | designer | 2026-12-03 |
 | [D-1232](D-1232-godot-4-net-is-the-confirmed-engine-for-the-v6-steam-client.md) | Godot 4 .NET is the confirmed engine for the v6 Steam client | accepted | designer | 2026-12-03 |
 | [D-1233](D-1233-one-hold-melody-through-four-seasons-and-a-battle-cue-per-lo.md) | One hold melody through four seasons and a battle cue per location type | accepted, amended by D-1240 | designer | 2026-12-04 |
 | [D-1234](D-1234-play-the-shared-soundtrack-in-v5-for-the-hold-and-watched-fi.md) | Play the shared soundtrack in v5 for the hold and watched fights | accepted, amended by D-1239 | designer | 2026-12-04 |
@@ -1103,5 +1103,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1246](D-1246-double-the-seasonal-base-rotation-and-location-quest-scores.md) | Double the seasonal base rotation and location quest scores | accepted | designer | 2026-12-06 |
 | [D-1247](D-1247-game-media-lives-in-its-own-repo-airaider-assets-cloned-once.md) | Game media lives in its own repo airaider-assets, cloned once at ~/airaider/assets and linked into every folder | accepted | designer | 2026-12-06 |
 | [D-1249](D-1249-nature-is-a-con-skill.md) | Nature is a CON skill | accepted | designer | 2026-12-09 |
-| [D-1250](D-1250-combat-mercs-share-six-looks-per-race-gender-and-fighting-st.md) | Combat mercs share six looks per race gender and fighting style with older art kept for later redraw | proposed | designer | 2026-12-10 |
+| [D-1250](D-1250-combat-mercs-share-six-looks-per-race-gender-and-fighting-st.md) | Combat mercs share six looks per race gender and fighting style with older art kept for later redraw | accepted | designer | 2026-12-10 |
+| [D-1251](D-1251-every-generated-art-asset-gets-one-combined-vision-call-for-.md) | Every generated art asset gets one combined vision call for metadata and quality | accepted | designer | 2026-12-10 |
 <!-- index:end -->
