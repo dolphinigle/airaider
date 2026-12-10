@@ -60,7 +60,10 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // (Claude's reading, D-1144, to confirm): the early plateau 8 -> 9 (Lv 4), and past it the limit is the company's row + MANPOWER_LIMIT_OVER
   // D-1161 (D-1103 point 648), the designer: "we increased manpower by about 1 to 9 right early? so new room price should remain same 1->9.
   // actually lets just use 10 for good number.": the early plateau 9 -> 10 (Lv 4)
-  MANPOWER_LIMIT: { 1: 5, 2: 6, 3: 7, 4: 10 },
+  // D-1103 point 1358, the designer: "yes that early carrot thing is wrong. the early carrot is the 4* early recruit. manpower pls smoothen
+  // it." (on the +1 at 31, 35, 39, then nothing to 66): the start stays 5 (D-1081's "start with 5"), the early plateau (6 / 7 / 10 at Lv 2-4)
+  // is gone, so the limit is the larger of 5 and the company's row from Lv 1
+  MANPOWER_LIMIT: { 1: 5 },
   MANPOWER_LIMIT_OVER: 0, // D-1103 point 1348: the limit is the row from Lv 5 (the free units are in it); was 1
   // D-1161, the designer: "the above table should finish as 36.": the limit at Lv 21 (was the row 34 + 1); the last tier's levels are
   // smoothed from Lv 16's limit to it (principle 12), never under the row + MANPOWER_LIMIT_OVER
@@ -234,7 +237,16 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // E-0382 step 4, round 2: QUEST_MATERIAL_CAP, QUEST_DISCOUNT (D-1088) and MATERIAL_WEEKS (D-1056) retired: the drop slots are gone (D-1097, D-1098)
 
   // ---- the Prestige ladder (designer: an outside bonus, "rewarded every few weeks")
-  RUNG_WEEKS: 3,
+  RUNG_WEEKS: 3, // the old ladder's pace (a rung every 3 weeks); D-1103 point 1358 places the rungs by the manpower steps and SUB_RUNGS
+  // D-1103 point 1358 ("add few things between manpower limit changes as sub rewards"; "a reward about every 3 weeks is w/e and up to u"):
+  // the sub rungs between two main rungs, Claude's; one count for every span keeps the gaps from shrinking ("the delta never decreases")
+  SUB_RUNGS: 2,
+  // D-1103 point 1358 (the designer: "the prestige name changes should happen like 12 times, e.g., first at level 4, then 6, 8 10, 12,
+  // 14, 16, 17, 18, 19, 20, 21"): the standings' changes, each on the first main rung paid at or after the level's reach
+  STANDING_LEVELS: [4, 6, 8, 10, 12, 14, 16, 17, 18, 19, 20, 21],
+  // D-0629's ten names, three added (Claude's, to rename at will) for the 13 standings: the start and the 12 changes
+  STANDING_NAMES: ['Nobodies', 'A Name in the Village', 'Known in the Valley', 'Talk of the Town', 'A Trusted Company', 'A Respected Company', 'A Famed Company',
+    'Sung of in Taverns', 'Renowned Across the Realm', 'Feared and Honoured', 'Legends', 'Living Legends', 'Legends of the Age'],
   // D-1099 point 15, the designer: "we want most of the good recruits to be from lootboxes / quests. so lets aim for 300% at 21": the Inn's
   // and the Captive Market's ticket IR at the Lv 21 row (staff of the row's base WP, the no-toggle buildings' Effectiveness); k derived
   INN_IR_TOP: 4.5, // D-1103 point 1131 (the designer: "so it is still increased but by 50% instead of 100%"): the first value 3 x 1.5; point 1114 had doubled it to 6

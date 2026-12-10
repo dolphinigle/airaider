@@ -11,6 +11,7 @@
 //  3. D-1237: the gold rungs become orbs, every fifth an exalt, at the star of the last best-skill raise before it (2★ before the first);
 //  4. D-1103 points 1149 and 1152 (xpboxes.mts): the specific and random Skill XP rungs become 'box:<star>:<worth>' (worth the item
 //     replaced, star by the landing level: derive.mjs lo.rungStar); any-skill Skill XP stays itself.
+// D-1103 point 1358: the raises and rares go on the MAIN rungs (each +1 manpower) as extras, at most two a rung; the rest on the sub rungs.
 // A rule that cannot be met (two things want one rung) takes the next free consumable rung; the script prints each such move.
 // Run from v5: npx tsx ../experiments/E-0406-prestige-ladder-rewards-table/rescale.mts [--write] [--rungs rungs.json]
 //   --write: replace the rewards array in v5/src/engine/params.ts. --rungs <file>: place on an old rungs file instead (rungs.json: the check
@@ -26,7 +27,10 @@ import type { Item } from '../../v5/src/engine/types';
 const SHARE = 0.00876; // E-0406's share of the company's week (fitted in November to the drawn ladder's total; kept)
 const here = (f: string) => new URL(`./${f}`, import.meta.url);
 const arg = (k: string) => { const i = process.argv.indexOf(k); return i < 0 ? null : process.argv[i + 1]!; };
-const Lad = P.prestige.ladder, cyc = Lad.cycle;
+const Lad = P.prestige.ladder;
+// D-1103 point 1358: a main rung (each +1 manpower; rung 0 the first) pays a prize and, where placed, a big extra (a raise or a rare copy);
+// the sub rungs between pay the consumables
+const isMain = (k: number) => k === 0 || (Lad.rungs[k]?.[1] ?? 0) > 0;
 const D: any = derive(loadContent({ fresh: true }));
 const starAt = (L: number) => [1, 6, 11, 16, 21].filter(x => L >= x).length; // derive.mjs lo.rungStar's rule (the tier rows)
 
@@ -40,7 +44,7 @@ if (old) {
   const end = D.reach[T.MAX_LEVEL - 1], lvAt = (t: number) => [...Array(T.MAX_LEVEL).keys()].map(i => i + 1).filter(L => D.reach[L - 1] <= t + 1e-9).at(-1)!;
   rows = Lad.rungs.map(([at], k) => {
     const week = Math.min(D.prestige.rungPay[k] ?? end, end), lv = lvAt(week), wp = D.rows[lv - 1].company;
-    const prize = k === 0 || cyc[(k - 1) % cyc.length] === 'prize';
+    const prize = isMain(k);
     return { cls: prize ? 'r-prize' : 'r-filler', k, at, week: Math.round(week * 10) / 10, lv, wp: Math.round(wp * 10) / 10,
       val: prize ? 'prize' : String(Math.max(20, Math.round(SHARE * wp * T.WP_TO_GOLD))), prop: prize ? 'prize' : 'filler' };
   });
@@ -48,17 +52,19 @@ if (old) {
   boxStar = k => stars[k] ?? stars.at(-1)!;
 }
 const lvOf = (k: number) => rows.find(r => r.k === k)!.lv;
-const cons = rows.filter(r => r.cls !== 'r-prize');
+const cons = rows.filter(r => r.cls !== 'r-prize'), mains = rows.filter(r => r.cls === 'r-prize' && r.k > 0);
 const key = (it: Item): string => ['item', it.kind, it.form, it.star].filter(x => x != null).join(':');
 const out = new Map<number, string>(), why = new Map<number, string>(), moved: string[] = [];
 // the first free consumable rung at or after level L (a taken one moves the thing on, reported)
+// D-1103 point 1358: the big rewards on the main rungs: the first free main rung at or after level L; where every one from L is taken,
+// the one from L with the fewest extras (a main rung may pay two)
+const xtra = new Map<number, string[]>();
 const place = (L: number, it: string, label: string): number => {
-  const i = cons.findIndex(r => r.lv >= L);
-  if (i < 0) throw new Error(`${label}: no consumable rung at Lv ${L} or later`);
-  let j = i; while (j < cons.length && out.has(cons[j]!.k)) j++;
-  if (j >= cons.length) throw new Error(`${label}: no free consumable rung from Lv ${L}`);
-  if (j > i) moved.push(`${label}: rung ${cons[i]!.k} (Lv ${cons[i]!.lv}) taken by ${why.get(cons[i]!.k)}; on rung ${cons[j]!.k} (Lv ${cons[j]!.lv})`);
-  out.set(cons[j]!.k, it); why.set(cons[j]!.k, label); return cons[j]!.k;
+  const from = mains.filter(r => r.lv >= L);
+  if (!from.length) throw new Error(`${label}: no main rung at Lv ${L} or later`);
+  const r = from.find(r => !xtra.has(r.k)) ?? [...from].sort((a, b) => (xtra.get(a.k)?.length ?? 0) - (xtra.get(b.k)?.length ?? 0))[0]!;
+  if (r !== from[0]) moved.push(`${label}: rung ${from[0]!.k} (Lv ${from[0]!.lv}) taken by ${why.get(from[0]!.k)}; on rung ${r.k} (Lv ${r.lv})${xtra.has(r.k) ? ' (its second)' : ''}`);
+  xtra.set(r.k, [...(xtra.get(r.k) ?? []), it]); why.set(r.k, [why.get(r.k), label].filter(Boolean).join(' + ')); return r.k;
 };
 
 // the raises (R87): the (X−½)★ cap's last level is the cusp
@@ -110,7 +116,7 @@ for (const [i, r] of filler.entries()) {
   const best = itemStars('skillXp', form).map(st => ({ st, d: Math.abs(Math.log(itemValue({ kind: 'skillXp', form, star: st }) / v)) })).sort((a, b) => a.d - b.d)[0]!;
   out.set(r.k, key({ kind: 'skillXp', form, star: best.st }));
 }
-const placed = [...out.entries()].sort((a, b) => a[0] - b[0]);
+const placed = [...out.entries(), ...[...xtra.entries()].flatMap(([k, xs]) => xs.map(x => [k, x] as [number, string]))].sort((a, b) => a[0] - b[0]);
 // D-1237: the gold rungs become orbs, every fifth an exalt, at the star of the last best-skill raise before it (2★ before the first)
 let g = 0;
 const table: [number, string][] = placed.map(([k, x]) => {

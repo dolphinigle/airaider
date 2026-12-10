@@ -1005,15 +1005,8 @@ function deriveOnce(C) {
   pr.bonusGold = Math.round(sum(rows.filter(r => r.L < T.MAX_LEVEL).map(r => D.weeks[r.L - 1] * r.goldIn * T.WP_TO_GOLD)) / 100) * 100;
   pr.buildingMax = Math.round(T.POINTS_PER_WP * BASE(T.MAX_LEVEL) * (1 + EFF(T.MAX_LEVEL) + smooth(T.TOGGLES, T.MAX_LEVEL)));
   pr.rungs = [];
-  { // a rung every RUNG_WEEKS on the table's timeline, to the week the last level is reached; the engine repeats the last row for ever,
-    // so the table ends on a row that adds no manpower (the limit stops at the last row's manpower).
-    // D-1101 points 1 and 5 (the designer: "the 20 -> 50 prestige gap is very noticable in the ladder, why?" / "option 1 is fine."): a
-    // rung's price is the Prestige held the week it falls due (a rung every RUNG_WEEKS), the rows' held linear in weeks between the levels'
-    // reach; the rows' Prestige staff are smoothed (keyRow), so held climbs evenly and so do the prices and the pacing. Replaces D-1053's
-    // T1 step a level (held flat through a level: +1 twins 19, 20 / 50, 51) and point 1's line over the jump levels alone (the pacing broke
-    // from T2: a rung every 1.4 weeks at Lv 16, 6 at Lv 8). Its manpower brings the limit to the row's manpower at the level reached
-    // RUNG_WEEKS later, so every level has its row's manpower when it is reached (the designer: "the rungs paid by each level give the key
-    // table's manpower").
+  { // the ladder (D-1103 point 1358 below; the held read as D-1101 points 1 and 5 had it)
+    // D-1101 points 1 and 5: the held read at a week, linear in weeks between the levels' reach (the rows' Prestige staff smoothed, keyRow)
     const levelAt = t => LEVELS.filter(L => D.reach[L - 1] <= t + 1e-9).at(-1);
     const heldAt = t => onTime(r => r.prestige * T.POINTS_PER_WP, t);
     const grid = [...new Set([...D.reach, ...Array.from({ length: Math.ceil(D.reach[T.MAX_LEVEL - 1] * 20) }, (_, i) => i / 20)])].sort((a, b) => a - b);
@@ -1026,26 +1019,48 @@ function deriveOnce(C) {
     const L4 = T.TIER_PEAK[2];
     const limM = L => (L <= L4 ? limRow(L) : Math.max(limRow(L), Math.round(lerp({ [L4]: limRow(L4), [T.MAX_LEVEL]: T.MANPOWER_LIMIT_TOP }, L))));
     pr.limitRow = LEVELS.map(limM);
-    const cap = limM(T.MAX_LEVEL), end = D.reach[T.MAX_LEVEL - 1];
-    let lastAt = 0, lastM = limM(1), step = 1;
-    const ats = [];
-    for (let k = 0; T.RUNG_WEEKS * (k + 1) <= end; k++) {
-      const want = Math.floor(heldAt(T.RUNG_WEEKS * (k + 1)) + 1e-9);
-      // R41's pacing (D-1101 point 5): held rises at least 1 a rung, so no rung is a +1 twin of the one before
-      if (k && want <= lastAt) bad('R41', `rung ${k}: the smoothed held at week ${T.RUNG_WEEKS * (k + 1)} is ${want}, not above rung ${k - 1}'s ${lastAt} (a +1 twin)`, 'RUNG_WEEKS');
-      ats.push((lastAt = Math.max(lastAt + 1, want)));
+    const cap = limM(T.MAX_LEVEL), end = D.reach[T.MAX_LEVEL - 1], base = limM(1);
+    // D-1103 point 1358 (the designer: "make prestige rederived from manpower limit: there should be a RUNG for every manpower limit
+    // increase, then you add few things between manpower limit changes as sub rewards. the big rewards should all coincide with manpower
+    // changes"; "prestige rungs should be DERIVED from the core balancing table, not the other way around"; "the rewards should be spread
+    // nicely so when someone reads the reward, the points between is spaced well (i.e., the delta never decreases)"; "PUT each level
+    // increase by the core balancing table as a prestige tier"). A MAIN rung at each +1 of the limit, at the Prestige held the week the
+    // table's manpower (the rows' m + MANPOWER_LIMIT_OVER, linear in weeks between the levels' reach; past the T3 peak the lift to
+    // MANPOWER_LIMIT_TOP) reaches the step less a half (where the whole limit steps up); the prices taken to their greatest convex minorant
+    // from the start (0 Prestige at the starting limit), so the gaps between main rungs never shrink. Between two main rungs SUB_RUNGS sub
+    // rungs, evenly spaced (Claude's: the same count in every span keeps every gap of the whole ladder from shrinking; a varying count
+    // cannot, as a span's gaps are its main gap / (count + 1)). After the last main rung, sub rungs at the last gap on to the Prestige held
+    // at the last level's reach, then a closing row that adds nothing (the engine repeats the last row's step and manpower for ever).
+    const mc = L => (L <= L4 ? row(L).m + T.MANPOWER_LIMIT_OVER : Math.max(row(L).m + T.MANPOWER_LIMIT_OVER, lerp({ [L4]: limRow(L4), [T.MAX_LEVEL]: T.MANPOWER_LIMIT_TOP }, L)));
+    const mAt = t => { const i = LEVELS.findIndex(L => D.reach[L - 1] > t + 1e-9); if (i < 0) return mc(T.MAX_LEVEL); if (i === 0) return mc(1);
+      const a = D.reach[i - 1], b = D.reach[i]; return mc(i) + ((mc(i + 1) - mc(i)) * (t - a)) / (b - a); };
+    const raw = [[base, 0]];
+    for (let k = base + 1; k <= cap; k++) { const t = grid.find(x => mAt(x) + 1e-9 >= k - 0.5) ?? end; raw.push([k, heldAt(t)]); }
+    const hull = []; // the lower convex hull of (manpower, Prestige)
+    for (const p of raw) { while (hull.length >= 2) { const [a, b] = hull.slice(-2); if ((b[1] - a[1]) * (p[0] - a[0]) >= (p[1] - a[1]) * (b[0] - a[0])) hull.pop(); else break; } hull.push(p); }
+    const hullAt = k => { const i = hull.findIndex(p => p[0] >= k); const [a, b] = [hull[i - 1] ?? hull[0], hull[i]]; return b[0] === a[0] ? b[1] : a[1] + ((b[1] - a[1]) * (k - a[0])) / (b[0] - a[0]); };
+    // every rung's exact price: the mains on the hull, SUB_RUNGS evenly between, the tail at the last gap to the held at the last reach
+    const exact = [], isMain = [];
+    for (let k = base + 1; k <= cap; k++) {
+      const p0 = k === base + 1 ? null : hullAt(k - 1), p1 = hullAt(k);
+      if (p0 != null) for (let j = 1; j <= T.SUB_RUNGS; j++) { exact.push(p0 + ((p1 - p0) * j) / (T.SUB_RUNGS + 1)); isMain.push(false); }
+      exact.push(p1); isMain.push(true);
     }
+    { const g = exact.at(-1) - exact.at(-2), top = heldAt(end); while (exact.at(-1) + g <= top + 1e-9) { exact.push(exact.at(-1) + g); isMain.push(false); } }
+    // whole Prestige: each gap the exact one rounded against the whole price before it, never under the gap before (R41: no gap shrinks)
+    const ats = []; let gap = 0;
+    exact.forEach((x, j) => { if (!j) { ats.push(Math.max(1, Math.round(x))); return; } const prev = ats[j - 1]; gap = Math.max(gap, Math.round(x) - prev, 1); ats.push(prev + gap); }); // the first rung's own price is no gap
     pr.rungPay = ats.map(payWeek);
-    // R41's pacing (D-1101 point 5): every rung pays RUNG_WEEKS ± 1 after the one before (two paying together, or a long wait, fails)
     pr.gaps = pr.rungPay.slice(1).map((w, k) => w - pr.rungPay[k]);
-    pr.gaps.forEach((g, k) => { if (pr.rungPay[k + 1] < end - 1e-9 && (g < T.RUNG_WEEKS - 1 || g > T.RUNG_WEEKS + 1)) bad('R41', `rung ${k + 1} pays ${r1(g)} weeks after rung ${k} (week ${r1(pr.rungPay[k + 1])})`, 'RUNG_WEEKS'); });
-    lastAt = 0;
-    ats.forEach((at, k) => { // the limit holds until the next rung pays: the row's manpower at the level reached just before that week
-      const until = k + 1 < ats.length ? pr.rungPay[k + 1] - 1e-6 : end, add = Math.max(0, Math.min(cap, limM(levelAt(Math.max(pr.rungPay[k], until)))) - lastM);
-      pr.rungs.push([at, add]); step = at - lastAt; lastAt = at; lastM += add; });
-    if (cap - lastM > 0.005) { pr.rungs.push([lastAt + step, cap - lastM]); lastAt += step; }
-    pr.rungs.push([lastAt + step, 0]);
-    pr.rungs = spaceManpower(pr.rungs); // D-1103 point 1052: +1 a rung at most, the rest spaced out
+    pr.rungs = ats.map((at, j) => [at, isMain[j] ? 1 : 0]);
+    pr.rungs.push([ats.at(-1) + gap, 0]);
+    pr.mainRungs = pr.rungs.map((r, k) => k).filter(k => isMain[k]);
+    pr.mainRaw = raw.slice(1).map(([k, h]) => ({ k, held: r1(h), at: pr.rungs[pr.mainRungs[k - base - 1]][0] }));
+    { const g = pr.rungs.slice(1).map(([a], k) => a - pr.rungs[k][0]); g.forEach((x, k) => { if (k && x < g[k - 1] && k < g.length - 1) bad('R41', `rung ${k + 1}'s gap ${x} is under rung ${k}'s ${g[k - 1]}`, 'SUB_RUNGS'); }); }
+    // the standings (D-0629's names; D-1103 point 1358: "the prestige name changes should happen like 12 times, e.g., first at level 4, then
+    // 6, 8 10, 12, 14, 16, 17, 18, 19, 20, 21"): each change on the first main rung the paper pays at or after that level's reach (a big
+    // moment with the manpower); Lv 21, past the last main rung, on the last rung paid by its reach
+    pr.standingRungs = [0, ...T.STANDING_LEVELS.map(L => { const k = pr.mainRungs.find(k => pr.rungPay[k] + 1e-9 >= D.reach[L - 1]); return k ?? pr.rungPay.filter(w => w <= end + 1e-9).length - 1; })];
     // D-1103 point 895 (the designer: "use the core balancing table to find the step points"): the Entrance's art tier steps at the rung due
     // when the table reaches T2, T3 and T4 (their first rows), T4's half boundary (HS) and the cap (Lv 21): the first rung priced at or over
     // the Prestige held there (the engine's entranceTier: a step once more rungs are paid than its index). Derived since the audit
@@ -1527,8 +1542,9 @@ function deriveOnce(C) {
   // the ladder's tickets (base/ladder.ts rung(): rung 0 a recruit, every cycle's prize relic / captive / recruit; the first two unit
   // tickets recruits; a captive a recruit while no pens stand; D-1178: the first relic prize a finished relic, the later ones relic
   // tickets, the `mat` count), paid on the paper's rung weeks
-  { const Lad = C.P.prestige.ladder, c = Lad.cycle, per = c.filter(x => x === 'prize').length, end = D.reach[T.MAX_LEVEL - 1];
-    const before = k => Math.floor((k - 1) / c.length) * per + c.slice(0, (k - 1) % c.length).filter(x => x === 'prize').length;
+  { const Lad = C.P.prestige.ladder, end = D.reach[T.MAX_LEVEL - 1];
+    // D-1103 point 1358: the prizes on the main rungs (each +1 of the limit), rung 0 the first; the n-th prize after it prizes[n % 3]
+    const main = k => k === 0 || (pr.rungs[k]?.[1] ?? 0) > 0, before = k => pr.rungs.slice(1, k).filter((r, j) => main(j + 1)).length;
     const lvAt = t => LEVELS.filter(L => D.reach[L - 1] <= t + 1e-9).at(-1);
     // D-1099 points 23, 25: past the first recruitTickets unit tickets a recruit prize is a lootbox worth a week of progress where it lands
     // (the row's progress x WP_TO_GOLD at the level the paper reaches the rung), its star by that level's tier row (1★ Lv 1, 2★ 6, 3★ 11, 4★ 16, 5★ 21)
@@ -1538,7 +1554,7 @@ function deriveOnce(C) {
     pr.rungPay.forEach((wk, k) => { if (wk > end + 1e-9) return; const un = lootUnlocks(lvAt(wk)), t = tierOf(lvAt(wk));
       let kind = null;
       if (k === 0) kind = 'rec';
-      else if (c[(k - 1) % c.length] === 'prize') { const n = before(k), dealt = Lad.prizes[n % Lad.prizes.length], tickets = 1 + Array.from({ length: n }, (_, i) => Lad.prizes[i % Lad.prizes.length]).filter(x => x !== 'relic').length;
+      else if (main(k)) { const n = before(k), dealt = Lad.prizes[n % Lad.prizes.length], tickets = 1 + Array.from({ length: n }, (_, i) => Lad.prizes[i % Lad.prizes.length]).filter(x => x !== 'relic').length;
         kind = dealt === 'relic' ? 'mat' : /* D-1103 point 1168: every relic prize a relic Unknown */ tickets < Lad.recruitTickets || (dealt === 'captive' && !un.pens) ? 'rec' : dealt === 'captive' ? 'cap' : 'box';
         if (kind === 'box') { const L = lvAt(wk); lo.prizeBoxes.push([k, starAt(L), weekWorth(L)]); }
         if (dealt === 'relic') firstRelic = false; }

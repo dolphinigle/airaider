@@ -4,6 +4,17 @@ Open designer feedback from the current v5 playtest. Keep this list curated as m
 
 ## Open
 
+### BT-026 — Test and tune the new Prestige ladder (2026-12-10, D-1103 points 1358-1359)
+
+Built on paper only (the designer: "just paper balance it, no need for tests etc to save tokens. you can add a todo (among others) after token reset tmr to test it adjust etc, i just wanna play now"). After the token reset:
+- Run the suite and fix what the ladder broke: `test/ladder-rewards.test.ts` and `test/decor.test.ts` read the old `cycle` (now unused, kept for them); drop `P.prestige.ladder.cycle` once they read `isMainRung`.
+- `rules.mjs` R41/R87 still describe the time-based rungs and the cycle; re-word them to the principles (prestige.md "The ladder's principles") and check them.
+- The ladder's total rewards fell from 115 (65,115 g) to 91 (50,021 g), and boxes from 32 to 22 (99 rungs, was 155). Check that the outside bonus still feels right.
+- Late pacing: a rung every 13 weeks at Lv 20 (Lv 3: every 1-2 weeks). `quest.worldPerRung` (0.202) assumes rungs spread evenly over levels; with the new spacing the world level lags the table mid-game (rung 24 ≈ world 5.8 at Lv 8). Re-derive it from the rungs' landing levels.
+- The 4★ sub-rung boxes are worth 37-49 gold (the Skill XP they replaced): too small for 4★. Re-size them from the landing level's week.
+- Ask the designer: are the three added standing names fine, and is "the middle +1 manpower on a minor rung" read right (a +1 with a prize, no title change)?
+- Then a fresh audit of the mechanisms (memory rule 13).
+
 ### BT-025 — The starting goods, after every Food item draws a full portion (2026-12-10, D-1103 points 1356-1357)
 
 **Priority:** with the T1 walkthrough rebuild · **Status:** open

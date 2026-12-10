@@ -396,7 +396,7 @@ export const P = {
     first: 10,               // D-1103 point 1059 (the designer: "it should be 10 20 30 40 50 etc. toherwise thrall builds are at disadvatnage"): a slot costs this x its floors from the ground, up or down (was point 928's doubling)
     // D-1103 point 895: the Entrance's art tier (1-6) rises on the Prestige ladder, one tier at each step rung paid: the rung due when the
     // Core Balancing Table reaches T2, T3 and T4, T4's half boundary and Lv 21 (derived on paper since 2026-12-09, D-1103 point 1272)
-    entranceRungs: [17, 41, 84, 108, 153], // balance-numbers.md "prestige": D-1103 point 895: the Entrance's art steps, the first rung priced at or over the Prestige held at T2's, T3's and T4's first rows, T4's half boundary and Lv 21; was [17, 41, 84, 108, 152]
+    entranceRungs: [19, 46, 74, 84, 98], // balance-numbers.md "prestige": D-1103 point 895: the Entrance's art steps, the first rung priced at or over the Prestige held at T2's, T3's and T4's first rows, T4's half boundary and Lv 21; was [17, 41, 84, 108, 153]
   },
 
   // ------------------------------------------------------------ Morale and Terror (base.md, D-0291, D-0300; balance.md "Mercs", "Baskets")
@@ -497,25 +497,19 @@ export const P = {
       // rung 1) at the new unit (x 10 / 31, prestige.buildingPerW), 0.4 manpower a rung (D-0847). D-1103 points 1052, 1053: at most +1 a rung, a
       // rung's units spread evenly over the rungs since the last one (the first rungs' run on to the next): derive.mjs spaceManpower
       rungs: [
-        [15, 1], [25, 1], [31, 1], [35, 1], [39, 1], [43, 0], [46, 0], [51, 0], [56, 0], [61, 0],
-        [66, 1], [71, 0], [77, 0], [83, 0], [90, 0], [97, 0], [104, 1], [112, 0], [122, 0], [132, 0],
-        [143, 0], [153, 1], [166, 0], [179, 1], [193, 0], [207, 1], [221, 0], [238, 0], [256, 1], [274, 0],
-        [292, 1], [312, 0], [334, 0], [356, 1], [379, 0], [401, 1], [427, 0], [454, 0], [481, 1], [508, 0],
-        [534, 1], [552, 0], [569, 0], [586, 0], [603, 1], [621, 0], [638, 0], [655, 0], [672, 1], [691, 0],
-        [712, 0], [733, 0], [755, 0], [776, 0], [797, 0], [819, 0], [840, 0], [861, 1], [886, 0], [913, 0],
-        [940, 0], [967, 0], [994, 1], [1021, 0], [1049, 0], [1076, 0], [1103, 1], [1137, 0], [1172, 0], [1208, 0],
-        [1243, 1], [1279, 0], [1314, 0], [1350, 0], [1385, 1], [1422, 0], [1469, 0], [1517, 0], [1565, 0], [1612, 1],
-        [1660, 0], [1708, 0], [1756, 0], [1803, 1], [1849, 0], [1888, 0], [1928, 0], [1968, 0], [2007, 0], [2047, 0],
-        [2087, 1], [2126, 0], [2166, 0], [2205, 0], [2245, 0], [2285, 0], [2324, 0], [2364, 1], [2410, 0], [2459, 0],
-        [2508, 0], [2557, 0], [2605, 0], [2654, 0], [2703, 1], [2752, 0], [2801, 0], [2850, 0], [2899, 0], [2948, 0],
-        [2997, 0], [3046, 1], [3104, 0], [3161, 0], [3219, 0], [3277, 0], [3334, 0], [3392, 0], [3450, 1], [3507, 0],
-        [3565, 0], [3623, 0], [3681, 0], [3738, 0], [3796, 1], [3846, 0], [3878, 0], [3910, 0], [3943, 0], [3975, 0],
-        [4008, 0], [4040, 0], [4073, 0], [4105, 0], [4137, 0], [4170, 0], [4202, 0], [4235, 0], [4267, 1], [4299, 0],
-        [4332, 0], [4364, 0], [4397, 0], [4429, 0], [4461, 0], [4494, 0], [4526, 0], [4559, 0], [4591, 0], [4624, 0],
-        [4656, 0], [4688, 0], [4721, 1], [4754, 0],
+        [12, 1], [16, 0], [20, 0], [24, 1], [28, 0], [32, 0], [36, 1], [40, 0], [44, 0], [49, 1],
+        [54, 0], [60, 0], [66, 1], [72, 0], [78, 0], [84, 1], [91, 0], [98, 0], [105, 1], [113, 0],
+        [122, 0], [131, 1], [140, 0], [149, 0], [158, 1], [169, 0], [180, 0], [192, 1], [204, 0], [216, 0],
+        [228, 1], [243, 0], [258, 0], [273, 1], [290, 0], [307, 0], [324, 1], [341, 0], [360, 0], [379, 1],
+        [401, 0], [423, 0], [445, 1], [467, 0], [491, 0], [515, 1], [541, 0], [568, 0], [595, 1], [624, 0],
+        [653, 0], [682, 1], [715, 0], [750, 0], [785, 1], [821, 0], [858, 0], [895, 1], [938, 0], [982, 0],
+        [1026, 1], [1073, 0], [1121, 0], [1169, 1], [1225, 0], [1281, 0], [1337, 1], [1399, 0], [1462, 0], [1525, 1],
+        [1594, 0], [1664, 0], [1734, 1], [1813, 0], [1893, 0], [1973, 1], [2063, 0], [2153, 0], [2244, 1], [2345, 0],
+        [2446, 0], [2547, 1], [2658, 0], [2770, 0], [2882, 1], [3002, 0], [3124, 0], [3246, 1], [3376, 0], [3508, 0],
+        [3640, 1], [3779, 0], [3918, 0], [4057, 1], [4205, 0], [4353, 0], [4501, 1], [4649, 0], [4797, 0],
       ] as [number, number][],
       firstStar: 4,            // D-1103 point 327 (the designer: "the FIRST recruit ticket reward should be a 4*, after that it can decrease again. this is to make player get the early dopamine"); was 3 (D-0366)
-      cycle: ['item', 'item', 'item', 'prize'] as ('item' | 'prize')[], // D-0976: the three small rungs pay a consumable each (was gold, goods, gold: D-0426 item 4), then a prize
+      cycle: ['item', 'item', 'item', 'prize'] as ('item' | 'prize')[], // UNUSED since D-1103 point 1358 (the prizes are on the main rungs, base/ladder.ts isMainRung; old tests still read it). D-0976: the three small rungs pay a consumable each (was gold, goods, gold: D-0426 item 4), then a prize
       // D-0426 item 4: the n-th prize rung pays prizes[n % 3]. D-1027, D-1178: the first relic prize is a finished relic, the later ones a
       // relic Unknown at the prize's star. A captive pays a recruit while no pens stand (D-0428)
       prizes: ['relic', 'captive', 'recruit'] as ('relic' | 'captive' | 'recruit')[],
@@ -524,10 +518,10 @@ export const P = {
       // big to break the game at that point"): box rungs, each between ladder rung `after` and the next (its Prestige midway, the main
       // ladder's places unmoved), paying a lootbox of `star` worth `worth` gold, opened at once. PLACEHOLDER worths and places: derived by
       // agent 4 (paper), each pegged to the economy where the paper reaches that rung
-      boxes: [{ after: 0, at: 1, star: 1, worth: 9 }, { after: 11, at: 73, star: 2, worth: 69 }, { after: 35, at: 407, star: 3, worth: 311 }, { after: 74, at: 1419, star: 4, worth: 740 }, { after: 152, at: 4721, star: 5, worth: 2944 }] as { after: number; at?: number; star: number; worth: number }[], // balance-numbers.md "loot": D-1099 point 4: a box of each star at the key table's star row (Lv 1 / 6 / 11 / 16 / 21), after the last rung the paper pays by that level's reach, worth a week of progress at that level (D-1099 point 23: the row's progress x WP_TO_GOLD)
+      boxes: [{ after: 0, at: 1, star: 1, worth: 9 }, { after: 13, at: 73, star: 2, worth: 69 }, { after: 40, at: 407, star: 3, worth: 311 }, { after: 67, at: 1419, star: 4, worth: 741 }, { after: 97, at: 4721, star: 5, worth: 2942 }] as { after: number; at?: number; star: number; worth: number }[], // balance-numbers.md "loot": D-1099 point 4: a box of each star at the key table's star row (Lv 1 / 6 / 11 / 16 / 21), after the last rung the paper pays by that level's reach, worth a week of progress at that level (D-1099 point 23: the row's progress x WP_TO_GOLD)
       // D-1099 point 25 (the designer: "the ladder keeps only its first two recruit prizes"): every later recruit prize is a lootbox, [rung, star,
       // worth gold]: a week of progress at the level the paper reaches that rung, its star by that level's tier row (D-1099 point 23). Written by the paper
-      prizeBoxes: [[12, 2, 69], [24, 2, 200], [36, 3, 311], [48, 3, 465], [60, 3, 560], [72, 3, 641], [84, 4, 1650], [96, 4, 1650], [108, 4, 1930], [120, 4, 2241], [132, 4, 2586], [144, 4, 2586]] as [number, number, number][], // balance-numbers.md "loot": D-1099 points 23, 25: each recruit prize past the first two unit tickets (D-1028) is a box: [rung, star by the landing level's tier row, a week of progress at that level x WP_TO_GOLD]
+      prizeBoxes: [[9, 1, 57], [18, 2, 69], [27, 2, 200], [36, 2, 267], [45, 3, 311], [54, 3, 506], [63, 3, 641], [72, 4, 741], [81, 4, 1929], [90, 4, 2240]] as [number, number, number][], // balance-numbers.md "loot": D-1099 points 23, 25: each recruit prize past the first two unit tickets (D-1028) is a box: [rung, star by the landing level's tier row, a week of progress at that level x WP_TO_GOLD]
       // D-1103 point 333 (the designer: "too many healing potions: instead just give more skill XP of various kinds. id suggest ditribution
       // is like 18 healing potions (2 copies of each star), 50 gold, 100 skill XP or something like that"): every consumable rung's reward,
       // [rung, reward]: 'item:kind[:form][:star]' (the loot table's spelling; a specific Skill XP item's skill drawn from the rung's own
@@ -547,34 +541,29 @@ export const P = {
       // again (worth 216 each, the same value); the 88 from named-skill and random-skill Skill XP stay boxes, so no named skill's XP is left
       // D-1103 point 1278 (2026-12-09): re-placed on the 155-rung ladder (116 consumable rungs) by the same rules and levels, E-0406 rescale.mts: 16 any-skill Skill XP, 33 boxes, 20 reroll and 4 exalt orbs (2★ before rung 26)
       rewards: [
-        [1, 'item:heal:1'], [2, 'item:heal:1'], [3, 'item:heal:1.5'], [5, 'box:1:37'], [6, 'box:1:49'], [7, 'item:reroll:2'],
-        [9, 'item:skillXp:generic:1'], [10, 'item:heal:1.5'], [11, 'box:1:37'], [13, 'item:reroll:2'], [14, 'box:2:49'], [15, 'item:skillXp:generic:1'],
-        [17, 'item:raise:generic:2'], [18, 'item:heal:2'], [19, 'item:heal:2'], [21, 'item:heal:2.5'], [22, 'item:reroll:2'], [23, 'box:2:37'],
-        [25, 'item:heal:2.5'], [26, 'item:raise:best:2.5'], [27, 'box:2:49'], [29, 'item:reroll:2.5'], [30, 'item:skillXp:generic:1'], [31, 'item:raise:generic:2.5'],
-        [33, 'item:heal:3'], [34, 'box:2:37'], [35, 'item:heal:3'], [37, 'item:raise:best:3'], [38, 'item:attrTrade'], [39, 'item:exalt:3'],
-        [41, 'item:raise:generic:3'], [42, 'item:rerollAttack'], [43, 'item:heal:3.5'], [45, 'box:3:49'], [46, 'item:skillXp:generic:1'], [47, 'item:reroll:3'],
-        [49, 'item:raise:best:3.5'], [50, 'box:3:37'], [51, 'box:3:49'], [53, 'item:reroll:3.5'], [54, 'item:skillXp:generic:1'], [55, 'box:3:37'],
-        [57, 'item:reroll:3.5'], [58, 'item:raise:generic:3.5'], [59, 'item:attrTrade'], [61, 'box:3:49'], [62, 'item:heal:3.5'], [63, 'item:skillXp:generic:1'],
-        [65, 'item:reroll:3.5'], [66, 'box:3:37'], [67, 'item:raise:best:4'], [69, 'item:rerollAttack'], [70, 'box:3:49'], [71, 'item:exalt:4'],
-        [73, 'item:skillXp:generic:1'], [74, 'box:3:37'], [75, 'item:reroll:4'], [77, 'item:raise:generic:4'], [78, 'item:annul'], [79, 'item:addSkill:craft:1'],
-        [81, 'box:4:49'], [82, 'item:skillXp:generic:1'], [83, 'item:reroll:4'], [85, 'item:raise:best:4.5'], [86, 'item:addSkill:martial:1'], [87, 'item:heal:4'],
-        [89, 'item:heal:4'], [90, 'item:heal:4.5'], [91, 'box:4:37'], [93, 'box:4:49'], [94, 'item:reroll:4.5'], [95, 'item:skillXp:generic:1'],
-        [97, 'box:4:37'], [98, 'item:raise:generic:4.5'], [99, 'item:attrTrade'], [101, 'item:reroll:4.5'], [102, 'box:4:49'], [103, 'item:skillXp:generic:1'],
-        [105, 'item:exalt:4.5'], [106, 'item:heal:4.5'], [107, 'box:4:37'], [109, 'box:4:49'], [110, 'item:reroll:4.5'], [111, 'item:skillXp:generic:1'],
-        [113, 'item:raise:best:5'], [114, 'item:rerollAttack'], [115, 'item:addSkill:craft:3'], [117, 'box:4:37'], [118, 'item:reroll:5'], [119, 'box:4:49'],
-        [121, 'item:skillXp:generic:1'], [122, 'item:reroll:5'], [123, 'box:4:37'], [125, 'item:raise:generic:5'], [126, 'item:addSkill:martial:3'], [127, 'item:annul'],
-        [129, 'item:heal:5'], [130, 'box:4:49'], [131, 'item:reroll:5'], [133, 'item:skillXp:generic:1'], [134, 'box:4:37'], [135, 'item:exalt:5'],
-        [137, 'box:4:49'], [138, 'item:skillXp:generic:1'], [139, 'item:reroll:5'], [141, 'item:heal:5'], [142, 'box:4:37'], [143, 'box:4:49'],
-        [145, 'item:reroll:5'], [146, 'item:skillXp:generic:1'], [147, 'box:4:37'], [149, 'item:reroll:5'], [150, 'box:4:49'], [151, 'item:skillXp:generic:1'],
-        [153, 'item:reroll:5'],
+        [1, 'item:heal:1'], [2, 'item:heal:1'], [4, 'box:1:37'], [5, 'item:heal:1.5'], [7, 'box:1:49'], [8, 'item:reroll:2'],
+        [10, 'item:skillXp:generic:1'], [11, 'item:heal:1.5'], [13, 'box:1:37'], [14, 'item:reroll:2'], [16, 'box:2:49'], [17, 'item:skillXp:generic:1'],
+        [19, 'item:heal:2'], [20, 'item:heal:2'], [21, 'item:raise:generic:2'], [22, 'item:heal:2.5'], [23, 'item:reroll:2'], [25, 'box:2:37'],
+        [26, 'box:2:49'], [28, 'item:heal:2.5'], [29, 'item:reroll:2'], [30, 'item:raise:best:2.5'], [31, 'item:skillXp:generic:1'], [32, 'box:2:37'],
+        [34, 'item:exalt:2.5'], [35, 'item:heal:3'], [36, 'item:raise:generic:2.5'], [37, 'box:2:49'], [38, 'item:skillXp:generic:1'], [40, 'item:heal:3'],
+        [41, 'item:reroll:2.5'], [42, 'item:raise:best:3'], [43, 'box:3:37'], [44, 'box:3:49'], [45, 'item:attrTrade'], [46, 'item:heal:3.5'],
+        [47, 'item:reroll:3'], [48, 'item:raise:generic:3'], [49, 'item:skillXp:generic:1'], [50, 'box:3:37'], [51, 'item:rerollAttack'], [52, 'item:reroll:3'],
+        [53, 'box:3:49'], [54, 'item:raise:best:3.5'], [55, 'item:skillXp:generic:1'], [56, 'item:reroll:3.5'], [57, 'item:raise:generic:3.5'], [58, 'box:3:37'],
+        [59, 'item:heal:3.5'], [60, 'item:attrTrade'], [61, 'box:3:49'], [62, 'item:exalt:3.5'], [63, 'item:raise:best:4'], [64, 'item:skillXp:generic:1'],
+        [65, 'box:3:37'], [66, 'item:rerollAttack'], [67, 'item:reroll:4'], [68, 'box:4:49'], [69, 'item:raise:generic:4'], [70, 'item:skillXp:generic:1'],
+        [71, 'item:reroll:4'], [72, 'item:annul'], [73, 'box:4:37'], [74, 'item:heal:4'], [75, 'item:raise:best:4.5'], [76, 'item:heal:4'],
+        [77, 'item:heal:4.5'], [78, 'item:addSkill:craft:1'], [79, 'box:4:49'], [80, 'item:reroll:4.5'], [81, 'item:raise:generic:4.5'], [82, 'item:skillXp:generic:1'],
+        [83, 'box:4:37'], [84, 'item:addSkill:martial:1'], [85, 'item:heal:4.5'], [86, 'item:reroll:4.5'], [87, 'item:raise:best:5'], [87, 'item:addSkill:craft:3'],
+        [88, 'box:4:49'], [89, 'item:skillXp:generic:1'], [90, 'item:attrTrade'], [91, 'item:exalt:5'], [92, 'item:heal:5'], [93, 'item:raise:generic:5'],
+        [93, 'item:addSkill:martial:3'], [94, 'box:4:37'], [95, 'item:heal:5'], [96, 'item:rerollAttack'], [96, 'item:annul'], [97, 'box:4:49'],
+        [98, 'item:reroll:5'],
       ] as [number, string][],
       prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's or a relic ticket's); +½★ each full round of the prizes, up to 4★
     },
     // D-0629 (the designer: "for prestige one do comment on WHAT prestige tier it is up. if its unnamed you should name them"): the
     // company's standing by rungs paid, lowest to highest: [rungs paid at least, name]. Bands from the ladder's pace (E-0260's
     // note: about 25 rungs by week 60 and 37 to 39 by week 120), so the last is reached near the end of a long game. Tuned in play.
-    standings: [[0, 'Nobodies'], [1, 'A Name in the Village'], [3, 'Known in the Valley'], [6, 'Talk of the Town'], [10, 'A Respected Company'],
-      [14, 'A Famed Company'], [19, 'Renowned Across the Realm'], [25, 'Feared and Honoured'], [31, 'Legends'], [37, 'Living Legends']] as [number, string][],
+    standings: [[0, 'Nobodies'], [6, 'A Name in the Village'], [15, 'Known in the Valley'], [24, 'Talk of the Town'], [36, 'A Trusted Company'], [48, 'A Respected Company'], [57, 'A Famed Company'], [69, 'Sung of in Taverns'], [75, 'Renowned Across the Realm'], [81, 'Feared and Honoured'], [87, 'Legends'], [93, 'Living Legends'], [97, 'Legends of the Age']] as [number, string][], // balance-numbers.md "prestige": D-1103 point 1358: the start and a change on the first main rung paid at or after Lv 4 / 6 / 8 / 10 / 12 / 14 / 16 / 17 / 18 / 19 / 20 / 21
     // D-1103 point 1189 (the designer: "i think you can increase their shares from 20% to 30%. pls add half of this into the core balancing
     // table and make note of it"): a Prestige building's unique bonus is Effectiveness, bonusEff x its share (0 to 1, against the most at
     // the end of the game: base/bonus.ts); the Guild Hall's and the Colosseum's shares split the roster, so each scales to bonusPairEff
@@ -859,7 +848,7 @@ export const P = {
     // squad's level flattens after week 60; a level over the squad costs 50-90 points of played-out odds, one under costs only pay, so
     // the clamp is asymmetric: the easy card never sits above the squad's level)
     worldBase: 1, // balance-numbers.md "misc": the world level = 1 + worldPerRung x rungs, never under the squad's level; was 5
-    worldPerRung: 0.13, // balance-numbers.md "misc": the game's rungs spread over its levels; was 0.131
+    worldPerRung: 0.202, // balance-numbers.md "misc": the game's rungs spread over its levels; was 0.13
     worldClampDown: 0, // balance-numbers.md "quests": the budget is read at the squad's level, never under it; was 1
     worldClampUp: 1,
     // R88 (D-1103 point 51, the designer: "drop level offset"; E-0387 build spec section 9): every card at the world level (the squad's); the
@@ -1147,7 +1136,7 @@ innRows: [
     // D-1098 point 37, D-1099 points 9 and 11: the ticket rows' weights, fitted on paper to the counts a game the key table needs (recruits:
     // the manpower rows less the ladder's; captives: half of that, the designer's "captive tickets per game to be half of mercs for now";
     // relics: the relic slots the Effectiveness split fills). Written by tools/balance-apply.mjs; a row's own `weight` stands where absent
-    ticketWeights: { recruit: 2.19, captive: 0.423, relic: 10.3, box: 1.24 } as Record<string, number>, // balance-numbers.md "loot": D-1098 point 37, D-1099 points 9 and 11: each ticket row's weight fitted so loot deals the tickets a game the rows need: recruits = (the Lv 21 manpower less the starters) x RECRUIT_FACTOR (2.5, D-1169) less the ladder's recruits; captives = half (the manpower the rows add less the ladder's recruits); relics (D-1179) = RELICS_PER_MERC (1.5, D-1103 point 1073) relics a merc on the manpower row at each anchor's star from T1, less the ladder's relic Unknowns, each tier (the Reliquary's outside, as the Inn's: D-1103 point 710); the box row's so no difficulty deals a box in more than 10% of its quests at any level (R61, D-1100 point 14); was { recruit: 2.12, captive: 0.409, relic: 9.89, box: 1.2 }
+    ticketWeights: { recruit: 2.19, captive: 0.423, relic: 10.8, box: 1.24 } as Record<string, number>, // balance-numbers.md "loot": D-1098 point 37, D-1099 points 9 and 11: each ticket row's weight fitted so loot deals the tickets a game the rows need: recruits = (the Lv 21 manpower less the starters) x RECRUIT_FACTOR (2.5, D-1169) less the ladder's recruits; captives = half (the manpower the rows add less the ladder's recruits); relics (D-1179) = RELICS_PER_MERC (1.5, D-1103 point 1073) relics a merc on the manpower row at each anchor's star from T1, less the ladder's relic Unknowns, each tier (the Reliquary's outside, as the Inn's: D-1103 point 710); the box row's so no difficulty deals a box in more than 10% of its quests at any level (R61, D-1100 point 14); was { recruit: 2.19, captive: 0.423, relic: 10.3, box: 1.24 }
     // D-1097 points 8, 15: the easy quest's whole reward (gold) at each level, Lv 1 to 21: an item's value is this at its level. Written by
     // tools/balance-apply.mjs from the paper's quest('easy', L) (2 mercs to Lv 11, 3 from Lv 12, at the threat a level below, x 1.75 x 10 gold a WP)
     easyReward: [22, 33, 88, 112, 137, 166, 199, 237, 281, 331, 387, 448, 514, 589, 678, 786, 919, 1078, 1258, 1453, 1655] as number[], // D-1097 points 8, 15: the easy quest's whole reward (gold) at each level, Lv 1 to 21: an item's value is this at its level (the paper's quest('easy', L))

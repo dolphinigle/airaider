@@ -290,8 +290,8 @@ export function checkRules(D, C, ops) {
   // D-1161 (D-1103 point 648: "actually lets just use 10 for good number."; "the above table should finish as 36."): 10 by Lv 4, then the
   // row + 1, 36 at Lv 21 (Lv 17-20 smoothed from Lv 16's), whole and never falling
   const lr = D.prestige.limitRow;
-  if (!eqJ(T.MANPOWER_LIMIT, { 1: 5, 2: 6, 3: 7, 4: 10 }) || T.MANPOWER_LIMIT_OVER !== 0 || T.MANPOWER_LIMIT_TOP !== 38 || D.prestige.manpowerBase !== 5 || lr.at(-1) !== 38) bad('R77', `the limit starts at ${D.prestige.manpowerBase}, ${lr.at(-1)} at Lv 21`, 'MANPOWER_LIMIT'); // D-1103 point 1052: +1 a rung, so 10 comes at ◆47, not by Lv 4
-  lr.forEach((x, i) => { if (x !== Math.round(x) || (i && x < lr[i - 1]) || (i >= 4 && x < Math.round(row(i + 1).m) + T.MANPOWER_LIMIT_OVER)) bad('R77', `Lv ${i + 1}: the limit row is ${x} (whole, never falling, at least the row + ${T.MANPOWER_LIMIT_OVER})`, 'MANPOWER_LIMIT_TOP'); });
+  if (!eqJ(T.MANPOWER_LIMIT, { 1: 5 }) /* D-1103 point 1358: the early plateau gone */ || T.MANPOWER_LIMIT_OVER !== 0 || T.MANPOWER_LIMIT_TOP !== 38 || D.prestige.manpowerBase !== 5 || lr.at(-1) !== 38) bad('R77', `the limit starts at ${D.prestige.manpowerBase}, ${lr.at(-1)} at Lv 21`, 'MANPOWER_LIMIT'); // D-1103 point 1052: +1 a rung, so 10 comes at ◆47, not by Lv 4
+  lr.forEach((x, i) => { if (x !== Math.round(x) || (i && x < lr[i - 1]) || (x < Math.round(row(i + 1).m) + T.MANPOWER_LIMIT_OVER)) bad('R77', `Lv ${i + 1}: the limit row is ${x} (whole, never falling, at least the row + ${T.MANPOWER_LIMIT_OVER})`, 'MANPOWER_LIMIT_TOP'); });
   for (let L = 5; L <= T.MAX_LEVEL; L++) if (D.prestige.limitAt[L - 1] + 1e-9 < Math.round(row(L).m) + T.MANPOWER_LIMIT_OVER) bad('R77', `Lv ${L}: the rungs paid by its reach give ${D.prestige.limitAt[L - 1]} manpower, the row + ${T.MANPOWER_LIMIT_OVER} is ${row(L).m + T.MANPOWER_LIMIT_OVER}`, 'RUNG_WEEKS');
   // R121 (D-1103 point 930: "dorm prices go progressively up instead of on ladders"; D-1161: "thrall rooms should be the same"): room k at the
   // key table's price at the first level whose manpower row passes the beds it adds to, so each room costs more than the one before

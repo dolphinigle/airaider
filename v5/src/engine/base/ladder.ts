@@ -5,7 +5,7 @@
 // rewards"). D-1027, D-1178: the first relic prize is a finished relic, the later ones a relic Unknown; D-1028: the first two unit tickets are recruits.
 // Held is never accumulated and a rung is paid once (the claimed count only grows), so a fall in held takes no prize back; the manpower
 // a rung adds lasts only while held still reaches it (D-1076: no rushing high to bank the limit). The rungs
-// (the Prestige each needs, the manpower it adds) are a table the balancer fills: P.prestige.ladder.rungs; the cycle is prestige.md's.
+// (the Prestige each needs, the manpower it adds) are a table the balancer fills: P.prestige.ladder.rungs; D-1103 point 1358: the prizes on the main rungs (each +1 manpower), consumables on the sub rungs between.
 
 import { P } from '../params';
 import type { GameEvent, GameState, RungPaid } from '../types';
@@ -27,10 +27,11 @@ export interface Rung {
   star: number;            // a ticket's quality (a unit's promised lean star), a relic's or a relic Unknown's star; 0 for a consumable
   worth?: number;          // D-1099 point 25: a box prize's worth in gold
   item?: Item;             // D-1103 point 333: the consumable rung's consumable (P.prestige.ladder.rewards; rungFor draws a specific Skill XP item's skill)
-  prize: boolean;          // D-0426 item 4: a big prize (rung 0 and every `prize` place in the cycle)
+  prize: boolean;          // D-0426 item 4: a big prize: a main rung (D-1103 point 1358: each one adding manpower; rung 0 the first)
   text: string;            // what it pays, for the screens and the report
   note?: string;           // why it pays this now (a gated prize's fallback), shown with the next rung only
-  decor?: number;          // D-1200: a cycle prize also pays the next decoration (data/decor DECOR's number), while the catalogue lasts
+  decor?: number;          // D-1200: a prize also pays the next decoration (data/decor DECOR's number), while the catalogue lasts
+  extra?: Item[];          // D-1103 point 1358: a main rung's big extra (a raise or a rare copy, P.prestige.ladder.rewards), given beside its prize
 }
 
 /** Rung k's Prestige level, from the table (P.prestige.ladder.rungs); past its last row the last step repeats. */
@@ -48,10 +49,14 @@ export function manpowerAt(rungs: number, s?: Pick<GameState, 'difficulty'>): nu
   return Math.round(x * 100) / 100;
 }
 
-/** How many prize rungs come before rung k (k ≥ 1) in the cycle: the next prize's place in P.prestige.ladder.prizes. */
+/** D-1103 point 1358 (the designer: "there should be a RUNG for every manpower limit increase ... the big rewards should all coincide
+ *  with manpower changes"): a main rung adds manpower (rung 0, the opening's bait, is one); the rest are sub rungs paying a consumable. */
+export const isMainRung = (k: number): boolean => k === 0 || (k < P.prestige.ladder.rungs.length && rungManpower(k) > 0);
+/** How many prize (main) rungs come after rung 0 and before rung k: the next prize's place in P.prestige.ladder.prizes. */
 function prizesBefore(k: number): number {
-  const c = P.prestige.ladder.cycle, per = c.filter(x => x === 'prize').length, i = k - 1;
-  return Math.floor(i / c.length) * per + c.slice(0, i % c.length).filter(x => x === 'prize').length;
+  let n = 0;
+  for (let j = 1; j < k; j++) if (isMainRung(j)) n++;
+  return n;
 }
 
 const ticketText = (kind: string, star: number): string => `a ${starNum(star)} ${kind} Unknown`;
@@ -64,10 +69,16 @@ const withDecor = (r: Rung, n: number): Rung => (n < DECOR.length ? { ...r, deco
 
 /** Rung k (0 is the first): its Prestige level and its reward, before the base's state decides a gated prize or the consumable. */
 export function rung(k: number): Rung {
+  const r = rungBase(k);
+  if (!r.prize) return r;
+  // D-1103 point 1358: a main rung also pays its big extra, when the table names one (a skill raise at a star cap's cusp, a rare copy)
+  const extra = P.prestige.ladder.rewards.filter(e => e[0] === k).map(e => parseItem(e[1])).filter((x): x is Item => !!x);
+  return extra.length ? { ...r, extra, text: [r.text, ...extra.map(itemLabel)].join(' + ') } : r;
+}
+function rungBase(k: number): Rung {
   const L = P.prestige.ladder, at = rungAt(k), index = k;
   if (k === 0) return { index, at, kind: 'recruit', amount: 1, star: L.firstStar, prize: true, text: ticketText('recruit', L.firstStar) };
-  const slot = L.cycle[(k - 1) % L.cycle.length]!;
-  if (slot === 'item') {
+  if (!isMainRung(k)) {
     // D-1103 point 333: the rung's fixed reward (P.prestige.ladder.rewards); past the table the last gold rung's (D-1237: reroll orb's)
     const t = L.rewards, x = t.find(r => r[0] === k)?.[1] ?? (k > (t.at(-1)?.[0] ?? 0) ? t.filter(r => r[1].startsWith('gold:') || r[1].startsWith('item:reroll')).at(-1)?.[1] : undefined) ?? 'gold:0';
     // D-1103 point 1149 (the designer: "prestige ladder should give more lootboes instead of gneric rewards"): 'box:<star>:<worth gold>', a
@@ -79,7 +90,7 @@ export function rung(k: number): Rung {
   }
   const n = prizesBefore(k), dealt = L.prizes[n % L.prizes.length]!;
   const star = Math.min(L.prizeStarMax, L.prizeStar + L.prizeStarStep * Math.floor(n / L.prizes.length));
-  // D-1028: the first P.prestige.ladder.recruitTickets unit tickets are recruits (rung 0's is the first), whatever the cycle deals
+  // D-1028: the first P.prestige.ladder.recruitTickets unit tickets are recruits (rung 0's is the first), whatever the prizes deal
   const tickets = 1 + Array.from({ length: n }, (_, i) => L.prizes[i % L.prizes.length]!).filter(x => x !== 'relic').length;
   // D-1027, D-1178: the first relic prize is a finished relic, every later one a relic Unknown at the prize's star
   // D-1103 point 1168 (the designer: "all prestige reward that give relic should give relic tickets instaed"): every relic prize a relic Unknown (D-1178's first finished relic goes)
@@ -95,9 +106,9 @@ export function rung(k: number): Rung {
 
 /** D-0799: the first ladder rung that pays a relic (the first prize rung whose prize is a relic); -1 if the ladder pays none. */
 export function firstRelicRung(): number {
-  const L = P.prestige.ladder, per = L.cycle.filter(x => x === 'prize').length;
-  if (!per || !L.prizes.includes('relic')) return -1;
-  for (let k = 1; k < 1 + L.cycle.length * L.prizes.length; k++) if (L.cycle[(k - 1) % L.cycle.length] === 'prize' && L.prizes[prizesBefore(k) % L.prizes.length] === 'relic') return k;
+  const L = P.prestige.ladder;
+  if (!L.prizes.includes('relic')) return -1;
+  for (let k = 1; k < L.rungs.length; k++) if (isMainRung(k) && L.prizes[prizesBefore(k) % L.prizes.length] === 'relic') return k;
   return -1;
 }
 
@@ -244,6 +255,7 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
       paid.detail = `Lv ${t.level}: reveal it on Unknowns`;
       if (r.prize) find = () => pushFind(ev, 'prize', t.kind, t.star, t.id, `${ticketShown(t)} (Lv ${t.level}): reveal it on Unknowns.`);
     }
+    for (const x of r.extra ?? []) giveItem(s, x); // D-1103 point 1358: the main rung's raise or rare copy, to the Inventory
     if (r.decor) { s.base.hold.chest.push(r.decor); paid.decor = r.decor; paid.detail = `${paid.detail}; ${decorName(r.decor)} waits in the chest: place it in the hold`; } // D-1200
     (p.paidLog ??= [])[k] = { week: s.week, reward: rungReward(r) }; // the Ladder view's past rungs: the week and what it paid
     const text = `Prestige ${r.at} reached: ${r.text}${where}${decorText(r)}. The manpower limit rises to ${Math.round(limitAfter(k, s) * 100) / 100}.`; // D-0815
